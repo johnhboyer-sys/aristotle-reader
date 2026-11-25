@@ -1,0 +1,96 @@
+{
+ "items": [
+  {
+   "id": "s10-1",
+   "verdict": "proposal",
+   "rows": [
+    {
+     "tokens": [
+      "b8.6"
+     ],
+     "lit": [
+      327
+     ],
+     "loose": [],
+     "sup": [
+      328,
+      348,
+      349,
+      361,
+      362
+     ]
+    },
+    {
+     "tokens": [
+      "b9.1"
+     ],
+     "lit": [
+      341,
+      342
+     ],
+     "loose": [],
+     "sup": [
+      346,
+      347,
+      359,
+      360
+     ]
+    },
+    {
+     "tokens": [
+      "b9.3"
+     ],
+     "lit": [
+      344,
+      345
+     ],
+     "loose": [],
+     "sup": [
+      346,
+      347,
+      359,
+      360
+     ]
+    },
+    {
+     "tokens": [
+      "b9.8"
+     ],
+     "lit": [
+      350,
+      351,
+      352
+     ],
+     "loose": [],
+     "sup": []
+    },
+    {
+     "tokens": [
+      "b10.5"
+     ],
+     "lit": [
+      363,
+      364,
+      365
+     ],
+     "loose": [],
+     "sup": []
+    },
+    {
+     "tokens": [
+      "b10.7"
+     ],
+     "lit": [
+      367,
+      368
+     ],
+     "loose": [],
+     "sup": []
+    }
+   ],
+   "reason": "“To secure” restates “λαβεῖν καὶ σῴζειν”, so sharing it as Supplied across both infinitives fits rule 8; “the good” repeats the understood head of “τὸ τῆς πόλεως”, not the predicative “μεῖζόν … τελειότερον”. “τἀνθρώπινον ἀγαθόν” supplies that head’s earlier sense, but b8.6 is its nearest local expression, so the card can use it without repeating the modifier “τῆς πόλεως”.",
+   "sources": []
+  }
+ ],
+ "new": []
+}

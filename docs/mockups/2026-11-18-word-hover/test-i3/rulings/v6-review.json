@@ -1,0 +1,140 @@
+{
+  "findings": [
+    {
+      "kind": "placement",
+      "rule": "a pronoun goes under the noun it stands for",
+      "lines": [
+        "I3 word 60 they — gold: b16.5 εἶναι",
+        "I3 word 259 it — gold: a1.3+a1.4 ὁ πεπαιδευμένος",
+        "I3 word 290 he — gold: a3.1 ἄπειρος",
+        "I3 word 316 he — gold: a4.9 ὢν",
+        "I3 word 341 he — gold: a6.6 νέος",
+        "I2 word 149 it — gold: a26.0 τίνος",
+        "I2 word 174 which — gold: a27.1 μάλιστα",
+        "I2 word 260 it — gold: b5.2 νομοθετούσης",
+        "I2 word 274 they — gold: b5.8 ἀπέχεσθαι"
+      ],
+      "problem": "These pronouns belong to a local predicate or modifier in the gold, rather than to their antecedent: the new rule instead points to the fine and just things (60), field (259), the young man (290, 316, 341), the Good/End (149), science (174), Politics (260), and people (274). Some antecedents, such as the supplied field and people, have no Greek noun of their own, so the rule also fails to give a single clear destination for every case.",
+      "fix": "Limit antecedent placement to pronouns in an added repeat of an earlier clause; keep subjects added to local predicates there, and state how to handle an antecedent that is itself Supplied."
+    },
+    {
+      "kind": "placement",
+      "rule": "a word repeated from elsewhere goes under the Greek word it repeats, even when that word stands in another clause",
+      "lines": [
+        "I3 word 108 subjects — gold: b19.7+b19.8 περὶ τοιούτων",
+        "I3 word 332 kind — gold: a5.5+a5.6 τὸ τέλος",
+        "I3 word 333 of — gold: a5.5+a5.6 τὸ τέλος",
+        "I3 word 334 study — gold: a5.5+a5.6 τὸ τέλος",
+        "I3 word 415 subject — gold: a11.4+a11.5 περὶ τούτων"
+      ],
+      "problem": "The gold keeps these contextual completions local, although subjects/subject recalls the earlier subjects and kind of study repeats the earlier kind of study (whose supplied words 194–195 belong to καθ' ἕκαστον γένος). The new rule does not distinguish that reuse of a topic or noun phrase from the repeated predicate illustrated by is wise, so it would send these completions back to their earlier source units under a broad reading.",
+      "fix": "Exclude nouns and noun phrases that complete the current expression from the repeat rule; restrict that rule to a repeated predicate or clause."
+    },
+    {
+      "kind": "placement",
+      "rule": "a word repeated from elsewhere goes under the Greek word it repeats, even when that word stands in another clause",
+      "lines": [
+        "I2 word 69 End — gold: a21.9 τοῦτ'",
+        "I2 word 86 Supreme — gold: a23.1 αὐτοῦ",
+        "I2 word 87 Good — gold: a23.1 αὐτοῦ",
+        "I2 word 138 Supreme — gold: a25.5 αὐτὸ",
+        "I2 word 139 Good — gold: a25.5 αὐτὸ",
+        "I2 word 159 supreme — gold: a26.5 δόξειε",
+        "I2 word 160 End — gold: a26.5 δόξειε",
+        "I2 word 163 the — gold: a26.5 δόξειε",
+        "I2 word 164 object — gold: a26.5 δόξειε",
+        "I2 word 169 of — gold: a26.8+a26.9 τῆς κυριωτάτης",
+        "I2 word 170 the — gold: a26.8+a26.9 τῆς κυριωτάτης",
+        "I2 word 171 sciences — gold: a26.8+a26.9 τῆς κυριωτάτης",
+        "I2 word 173 science — gold: a27.2 ἀρχιτεκτονικῆς",
+        "I2 word 184 science — gold: a27.5+a27.6 ἡ πολιτικὴ",
+        "I2 word 204 branches — gold: b1.1 ποίας",
+        "I2 word 205 of — gold: b1.1 ποίας",
+        "I2 word 206 knowledge — gold: b1.1 ποίας",
+        "I2 word 243 political — gold: b3.0+b3.1 ὑπὸ ταύτην",
+        "I2 word 244 science — gold: b3.0+b3.1 ὑπὸ ταύτην",
+        "I2 word 283 science — gold: b6.1 ταύτης",
+        "I2 word 287 ends — gold: b6.5 τὰ",
+        "I2 word 299 the — gold: b6.9 τοῦτ'",
+        "I2 word 300 end — gold: b6.9 τοῦτ'",
+        "I2 word 301 of — gold: b6.9 τοῦτ'",
+        "I2 word 302 the — gold: b6.9 τοῦτ'",
+        "I2 word 303 science — gold: b6.9 τοῦτ'",
+        "I2 word 304 of — gold: b6.9 τοῦτ'",
+        "I2 word 305 Politics — gold: b6.9 τοῦτ'",
+        "I2 word 314 the — gold: b7.8 ἐστιν",
+        "I2 word 315 Good — gold: b7.8 ἐστιν",
+        "I2 word 328 good — gold: b8.6 τὸ",
+        "I2 word 339 good — gold: b8.2 μεῖζόν",
+        "I2 word 339 good — gold: b8.5 τελειότερον"
+      ],
+      "problem": "These are local expansions of pronouns, articles, adjectives, or an understood subject/complement in the gold, although they recall an earlier End, Good, science, or object. Applying the repeat rule to such expansions moves them toward τέλος, τἀγαθόν/τὸ ἄριστον, ἐπιστημῶν, πολιτική, or the earlier owner of object; it also removes the gold's shared ownership of good (339).",
+      "fix": "Say that naming an understood noun locally is not the cross-clause repetition covered by this rule, and retain rule 8 for a noun supplied once for two adjectives."
+    },
+    {
+      "kind": "placement",
+      "rule": "a word repeated from elsewhere goes under the Greek word it repeats, even when that word stands in another clause",
+      "lines": [
+        "I2 word 346 To — gold: b9.8 ἑνὶ",
+        "I2 word 347 secure — gold: b9.8 ἑνὶ",
+        "I2 word 348 the — gold: b9.8 ἑνὶ",
+        "I2 word 349 good — gold: b9.8 ἑνὶ",
+        "I2 word 359 to — gold: b10.5 ἔθνει",
+        "I2 word 360 secure — gold: b10.5 ἔθνει",
+        "I2 word 361 the — gold: b10.5 ἔθνει",
+        "I2 word 362 good — gold: b10.5 ἔθνει",
+        "I2 word 359 to — gold: b10.7 πόλεσιν",
+        "I2 word 360 secure — gold: b10.7 πόλεσιν",
+        "I2 word 361 the — gold: b10.7 πόλεσιν",
+        "I2 word 362 good — gold: b10.7 πόλεσιν"
+      ],
+      "problem": "These repeats of securing the good belong to the local beneficiaries in the gold, including a shared phrase under nation and states. The new rule instead sends the repeated action toward the earlier attainment verb and good toward its earlier noun source, so even its intended repeated-predicate use does not fit all the gold.",
+      "fix": "Add an explicit exception for repeated actions that the gold attaches to their local beneficiary; preserve their shared ownership under rule 8."
+    },
+    {
+      "kind": "placement",
+      "rule": "a word repeated from elsewhere goes under the Greek word it repeats, even when that word stands in another clause",
+      "lines": [
+        "I3 word 252 is — gold: a1.3+a1.4 ὁ πεπαιδευμένος",
+        "I2 word 150 is — gold: a26.0 τίνος"
+      ],
+      "problem": "Both copulas complete a local clause in the gold, but both can also count as repetitions of an earlier explicit copula, which would send them to ἐστὶν or ἐστὶ respectively. The new repeat instruction and its local clause-completion instruction give different owners without stating which wins.",
+      "fix": "Keep a copula that completes a new local predication there; specify when a copula instead belongs with an entire repeated predicate."
+    },
+    {
+      "kind": "placement",
+      "rule": "a verb or subject that completes a clause goes under the word of that clause it completes",
+      "lines": [
+        "I2 word 158 this — gold: a26.5 δόξειε",
+        "I2 word 159 supreme — gold: a26.5 δόξειε",
+        "I2 word 160 End — gold: a26.5 δόξειε",
+        "I2 word 161 must — gold: a26.5 δόξειε",
+        "I2 word 162 be — gold: a26.5 δόξειε",
+        "I2 word 175 is — gold: a27.1 μάλιστα"
+      ],
+      "problem": "The gold places the added subject and must be of the clause after would seem under δόξειε, whereas the new instruction points to that added clause's own predicate, not its governing verb. Likewise, is completes the master-craft predication but the gold puts it under pre-eminently (μάλιστα); the new wording does not explain either choice.",
+      "fix": "State the intended owner for a supplied clause after seem and for a copula next to a predicate adverb; do not present local clause completion as a rule that already accounts for these gold entries."
+    },
+    {
+      "kind": "internal",
+      "rule": "a word repeated from elsewhere goes under the Greek word it repeats, even when that word stands in another clause; a pronoun goes under the noun it stands for",
+      "lines": [
+        "Rule 3: ἐστιν 'the soul is' (the soul named only in an earlier sentence) → 'is' Literal, 'the soul' Supplied.",
+        "Rule 3: πλουτῶν 'since he is rich' → 'since … is rich' Literal, 'he' Supplied."
+      ],
+      "problem": "Rule 3 attaches an added subject to its local predicate, including the named soul repeated from an earlier sentence, while rule 4 now sends that repeated noun or its pronoun back to the antecedent. Rule 12 requires one owner and gives no exception for these two competing placements.",
+      "fix": "Give rule 3's local-subject placement priority, with a narrow exception for pronouns or nouns supplied as part of an entire repeated clause."
+    },
+    {
+      "kind": "internal",
+      "rule": "And ἡ φιλία … ὠφελεῖ 'friendship … it helps': 'it' Supplied under ἡ φιλία.",
+      "lines": [
+        "New rule 4 friendship example: it",
+        "Rule 2: a pronoun subject that spells out a finite verb's person ending (γράφει 'he writes': 'he' Literal)."
+      ],
+      "problem": "ὠφελεῖ is a finite third-person singular verb, so if it helps renders that verb, rule 2 makes it Literal for ὠφελεῖ, even when friendship supplies its referent. The ellipses do not show an added English clause whose whole predicate lacks a Greek counterpart, so the example does not establish the claimed Supplied reading; compare [Smyth §906](https://services.perseids.org/sg/body.1_div1.4_div2.2.html) and [§931](https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.7.html).",
+      "fix": "Make the clause boundaries explicit and show that it belongs to an added repeat of a whole predicate, rather than the English clause rendering ὠφελεῖ."
+    }
+  ],
+  "checked": "Read prompt_v5.py and prompt_v6.py in full, compared their INSTRUCTIONS, and checked all 119 Supplied dump lines as text (40 I3, 79 I2); inspected only the greek arrays of i3.json and i2.json for leaks, finding no content-word overlap with either new example; found no case, accent, or gloss error in the new Greek, checking σοφός with περί against [LSJ](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n95661/), omitted copulas against [Smyth §§944–948](https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.9.html), and help against [Middle Liddell](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Amiddle-liddell.perseus-eng2-n36478/); could not retrieve LSJ's full ὠφελέω entry or resolve the unspecified clause structure hidden by the friendship example's ellipses; rules 8 and 12 already allow shared words, and rule 9 can accommodate an earlier unit's own repeated meaning, so cross-clause placement alone does not directly contradict those rules (the rule 3 ownership conflict remains)."
+}

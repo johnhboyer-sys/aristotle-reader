@@ -106,6 +106,13 @@ def i2(book):
 REVIEWS = {
     "i3": {"where": "Book I · Chapter 3", "num": "3", "title": "The limitations of ethics and politics",
            "bekker": "1094b11–1095a13", "cols": ("1094b", "1095a"), "page": "Alignment Review, NE I.3"},
+    "i4": {"where": "Book I · Chapter 4", "num": "4", "title": "Happiness is the good, but many views are held about it",
+           "bekker": "1095a14–1095b13", "cols": ("1095a", "1095b"), "page": "Alignment Review, NE I.4", "dir": "test-i4"},
+    "i5": {"where": "Book I · Chapter 5", "num": "5", "title": "Various views on the highest good",
+           "bekker": "1095b14–1096a10", "cols": ("1095b", "1096a"), "page": "Alignment Review, NE I.5", "dir": "test-i5"},
+    "cat-1-4": {"where": "Categories · Chapters 1–4", "num": "1–4", "title": "Equivocals, univocals, paronyms; what is said of and in a subject; the ten categories",
+                "bekker": "1a1–2a10", "cols": ("1a", "1b"), "page": "Alignment Review, Categories 1–4", "dir": "production/review",
+                "translator": "E. M. Edghill, 1928", "work": "Categories"},
     "i2o": {"where": "Book I · Chapter 2", "num": "2", "title": "Politics as the master science of the good",
             "bekker": "1094a18–1094b10", "cols": ("1094a", "1094b"), "page": "Alignment Review, NE I.2 (Ostwald)"},
 }
@@ -115,23 +122,27 @@ def review_from(ch, files, base, seed=1095):
     """A review page that starts from one aligner's reading (`base`, a label in
     `files`) for every unit. Dotted: units where `base` and the first other
     aligner in `files` disagree. John checks every word regardless."""
-    T3 = HERE / "test-i3"
     cfg = REVIEWS[ch]
+    T3 = HERE / cfg.get("dir", "test-i3")
     d = json.loads((T3 / f"{ch}.json").read_text())
     form = dict(d["greek"])
     greek = review_greek(d, cfg)
-    got = {}
+    got, sups = {}, {}
     for label, f in files.items():
         r = json.loads((T3 / f).read_text())
-        lit, loose, units = {}, {}, []
+        lit, loose, units, sup = {}, {}, [], {}
         for x in r.get("units") or []:
             g = [k for k in x["g"] if k in form]
             if len(g) > 1: units.append(tuple(g))
             for k in g:
-                lit[k] = sorted(set(x["lit"])); loose[k] = sorted(set(x["loose"]) - set(x["lit"]))
+                lit[k] = sorted(set(x["lit"]))
+                sup[k] = sorted(set(x.get("sup", [])) - set(x["lit"]))          # v5+ outputs carry Supplied
+                loose[k] = sorted(set(x["loose"]) - set(x["lit"]) - set(sup[k]))
         got[label] = (lit, loose, units)
+        sups[label] = {k: v for k, v in sup.items() if v}
     aligns = {label: {k: v for k, v in lit.items() if v} for label, (lit, _, _) in got.items()}
-    groups = {label: [[[k], sorted(set(lit[k]) | set(loose[k]))] for k in loose if loose[k]] for label, (lit, loose, _) in got.items()}
+    groups = {label: [[[k], sorted(set(lit[k]) | set(loose[k]) | set(sups[label].get(k, [])))] for k in loose if loose[k] or sups[label].get(k)]
+              for label, (lit, loose, _) in got.items()}
     bl, bo, bunits = got[base]
     other = next(l for l in files if l != base)
     ol, oo, _ = got[other]
@@ -141,15 +152,17 @@ def review_from(ch, files, base, seed=1095):
         u = unit_of.get(g, (g,))
         if u in seen: continue
         seen.add(u)
-        if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) for k in u):
+        if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) and sups[base].get(k) == sups[other].get(k) for k in u):
             todo.extend(u)
     order = [base] + [l for l in files if l != base]
     return {
         "head": {"where": cfg["where"], "num": cfg["num"], "title": cfg["title"],
-                 "bekker": cfg["bekker"], "translator": "Martin Ostwald, 1962", "cols": list(cfg["cols"])},
+                 "bekker": cfg["bekker"], "translator": cfg.get("translator", "Martin Ostwald, 1962"), "cols": list(cfg["cols"]),
+                 **({"work": cfg["work"]} if "work" in cfg else {})},
         "greek": greek, "english": d["english"], "paras": [i + 1 for i, c in enumerate(d["english"]) if c == "\n"],
         "ticks": d["ticks"], "aligns": {l: aligns[l] for l in order}, "groups": {l: groups[l] for l in order},
         "units": [list(u) for u in bunits], "base": base, "correct": {"todo": todo},
+        **({"sups": {l: sups[l] for l in order}} if any(sups.values()) else {}),
     }, {"units": len(seen), "dotted_units": len({unit_of.get(k, (k,)) for k in todo}), "dotted_tokens": len(todo)}
 
 
@@ -167,8 +180,10 @@ def review_greek(d, cfg):
             at = text.index(f, pos); out.append([f, at, int(g.split(".")[1])]); pos = at + len(f)
         if re.search(r"\w", text[pos:]):
             text = text[:pos + 1]
-        n = int(ln[1:])
-        label = cfg["cols"][0 if ln[0] == d["greek"][0][0][0] else 1] if n == 1 else (str(n) if n % 5 == 0 else "")
+        pg, n = re.match(r"(\d*[ab])(\d+)$", ln).groups(); n = int(n)
+        if pg in ("a", "b"):                      # old cuts: column letter only, page from cfg["cols"]
+            pg = cfg["cols"][0 if ln[0] == d["greek"][0][0][0] else 1]
+        label = pg if n == 1 else (str(n) if n % 5 == 0 else "")
         greek.append({"id": ln, "label": label, "text": text, "toks": out})
     return greek
 
@@ -195,8 +210,10 @@ def review(ch="i3"):
             at = text.index(f, pos); out.append([f, at, int(g.split(".")[1])]); pos = at + len(f)
         if re.search(r"\w", text[pos:]):          # the next chapter opens mid-line: keep the stop
             text = text[:pos + 1]
-        n = int(ln[1:])
-        label = cfg["cols"][0 if ln[0] == d["greek"][0][0][0] else 1] if n == 1 else (str(n) if n % 5 == 0 else "")
+        pg, n = re.match(r"(\d*[ab])(\d+)$", ln).groups(); n = int(n)
+        if pg in ("a", "b"):                      # old cuts: column letter only, page from cfg["cols"]
+            pg = cfg["cols"][0 if ln[0] == d["greek"][0][0][0] else 1]
+        label = pg if n == 1 else (str(n) if n % 5 == 0 else "")
         greek.append({"id": ln, "label": label, "text": text, "toks": out})
 
     def per_token(name):
@@ -262,7 +279,30 @@ if __name__ == "__main__":
         dr, info = review_from("i3", V4, "Opus 5.5")
         page(dr, HERE / "test-i3" / "page" / "index.html", REVIEWS["i3"]["page"])
         print("i3 from Opus v4", info)
+    # I.4, the held-out test for prompt v6 (2026-11-23): every unit starts at Opus's v6 reading
+    V6 = {"Opus 5.5": "out6-i4-claude-opus-5-5.json", "GPT-6.1 Sol": "out6-i4-codex.json", "Sonnet 5.5": "out6-i4-claude-sonnet-5-5.json"}
+    if all((HERE / "test-i4" / f).exists() for f in V6.values()):
+        dr, info = review_from("i4", V6, "Opus 5.5")
+        (HERE / "test-i4" / "page").mkdir(exist_ok=True)
+        page(dr, HERE / "test-i4" / "page" / "index.html", REVIEWS["i4"]["page"])
+        print("i4 from Opus v6", info)
+    # I.5, the second held-out chapter (2026-11-23): every unit starts at Sonnet's v6 reading, so Opus is scored fairly;
+    # dotted where Sonnet and Codex disagree
+    V6s = {"Sonnet 5.5": "out6-i5-claude-sonnet-5-5.json", "GPT-6.1 Sol": "out6-i5-codex.json", "Opus 5.5": "out6-i5-claude-opus-5-5.json"}
+    if all((HERE / "test-i5" / f).exists() for f in V6s.values()):
+        dr, info = review_from("i5", V6s, "Sonnet 5.5")
+        (HERE / "test-i5" / "page").mkdir(exist_ok=True)
+        page(dr, HERE / "test-i5" / "page" / "index.html", REVIEWS["i5"]["page"])
+        print("i5 from Sonnet v6", info)
+    # Categories 1-4 (Edghill), John's test of a second work (2026-11-23): starts from the production reading
+    # (Opus units, Literal = Opus ∩ Codex, Loose/Supplied from Opus), so his corrections measure what would ship
+    CAT = {"Production": "cat-1-4-merged.json", "Opus 5.5": "cat-1-4-claude-opus-5-5.json", "GPT-6.1 Sol": "cat-1-4-codex.json"}
+    if all((HERE / "production" / "review" / f).exists() for f in CAT.values()):
+        dr, info = review_from("cat-1-4", CAT, "Production")
+        page(dr, HERE / "production" / "review" / "index.html", REVIEWS["cat-1-4"]["page"])
+        print("cat-1-4 from production reading", info)
     for ch, cfg in REVIEWS.items():
+        if ch in ("i4", "i5", "cat-1-4"): continue
         if ch == "i3" and all((HERE / "test-i3" / f).exists() for f in V4.values()): continue
         if not (HERE / "test-i3" / f"out2-{ch}-codex.json").exists(): continue
         dr, info = review(ch)

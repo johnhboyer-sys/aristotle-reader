@@ -2,6 +2,7 @@
 
   python3 -I score2.py        # prompt v2: prints the table, writes scores2-i2.json
   python3 -I score2.py out3   # prompt v3 (with crib): writes scores3-i2.json
+  python3 -I score2.py out5   # prompt v5: its "sup" list counts as Loose
 
 Gold is John's reviewed I.2 (see test-i2/score_john.py). Units used as worked
 examples in prompt_v2 are left out: the prompt shows their answers. For
@@ -44,7 +45,7 @@ def load2(name):
             if k in seen: dup.add(k)
             seen.add(k)
             lit[k] = {w for w in x["lit"] if 0 <= w < nwords}
-            loose[k] = {w for w in x["loose"] if 0 <= w < nwords} - lit[k]
+            loose[k] = {w for w in x["loose"] + x.get("sup", []) if 0 <= w < nwords} - lit[k]   # v5 "sup" scored as Loose (I.2 gold has no Supplied)
     per = {u: (set().union(*(lit.get(k, set()) for k in u)), set().union(*(loose.get(k, set()) for k in u))) for u in units}
     multi_gold = [u for u in SJ.units if len(u) > 1 and not set(u) & EXAMPLES]
     found = sum(1 for u in multi_gold if any(set(u) <= set(m) for m in munits))

@@ -1,0 +1,338 @@
+{
+  "items": [
+    {
+      "id": "s1-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b14.0",
+            "b14.2"
+          ],
+          "lit": [],
+          "loose": [
+            1,
+            2
+          ],
+          "sup": []
+        },
+        {
+          "tokens": [
+            "b14.3"
+          ],
+          "lit": [
+            6,
+            7
+          ],
+          "loose": [
+            3,
+            4,
+            5
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "LSJ confirms that ὅθεν means “from whom or which”; assign the recast “to the point” once, under that unit. Claude’s “whence” gloss is correct, but the claim that rule 8 allows this duplication is wrong: these units are not coordinated.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ὅθεν",
+          "url": "",
+          "quote": "from whom or which"
+        },
+        {
+          "ref": "LSJ s.v. ὅθεν",
+          "url": "",
+          "quote": "whence"
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b16.0"
+          ],
+          "lit": [],
+          "loose": [
+            17,
+            41,
+            43
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "LSJ gives “assume or understand a thing to be so and so”; “identify … with” recasts that sense. Put “with” in the same Loose frame as “identify” so it has a unit.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ὑπολαμβάνω",
+          "url": "",
+          "quote": "assume or understand a thing to be so and so"
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "verdict": "john",
+      "rows": [
+        {
+          "tokens": [
+            "b16.1",
+            "b16.3"
+          ],
+          "lit": [
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "loose": [],
+          "sup": []
+        },
+        {
+          "tokens": [
+            "b19.4",
+            "b19.7"
+          ],
+          "lit": [
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Claude quotes LSJ correctly: οἱ πολλοί can mean “the people, the commonalty.” “The common run of people” expresses that sense as an English idiom, so John’s rule allows the whole phrase to stay Literal in both places.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. πολύς",
+          "url": "",
+          "quote": "οἱ πολλοί the people, the commonalty"
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b21.3",
+            "b21.4",
+            "b22.0"
+          ],
+          "lit": [
+            102,
+            108,
+            109,
+            110
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Smyth §2034 b says “After prepositions” and lists διά, so join διά with its articular-infinitive object under John’s unit rule. LSJ’s causal sense supports Literal “because”; Claude’s Smyth quotation is accurate apart from capitalization.",
+      "sources": [
+        {
+          "ref": "Smyth §2034",
+          "url": "",
+          "quote": "After prepositions:"
+        },
+        {
+          "ref": "Smyth §2034",
+          "url": "",
+          "quote": "Furthermore, after διά, ἐπί, κατά, μετά, περί."
+        },
+        {
+          "ref": "LSJ s.v. διά",
+          "url": "",
+          "quote": "of things, to express the Cause, Occasion, or Purpose"
+        }
+      ]
+    },
+    {
+      "id": "s5-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b26.0"
+          ],
+          "lit": [
+            174
+          ],
+          "loose": [
+            173
+          ],
+          "sup": []
+        },
+        {
+          "tokens": [
+            "b26.1"
+          ],
+          "lit": [
+            172
+          ],
+          "loose": [],
+          "sup": [
+            175
+          ]
+        }
+      ],
+      "reason": "LSJ confirms Claude’s “one’s own” gloss for οἰκεῖος and gives τις the force of “a, an.” Keep “own” Literal, “man’s” Loose, and “a” Literal under τι; the specific noun “possession” is Supplied there, once.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. οἰκεῖος",
+          "url": "",
+          "quote": "oneʼs own, personal, private"
+        },
+        {
+          "ref": "LSJ s.v. τις",
+          "url": "",
+          "quote": "serving as the Indef. Art. a, an"
+        }
+      ]
+    },
+    {
+      "id": "s6-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b31.5"
+          ],
+          "lit": [
+            250
+          ],
+          "loose": [
+            255
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Smyth’s optative formation and potential-optative rule support Claude’s reading of ὑπολάβοι as a finite optative. Keep “to” once in the existing Loose “go so far as to” frame; rule 8 gives no grounds to share it with a unit that is not coordinated with that frame.",
+      "sources": [
+        {
+          "ref": "Smyth §630",
+          "url": "",
+          "quote": "ο-ῑ becoming οι"
+        },
+        {
+          "ref": "Smyth §1824",
+          "url": "",
+          "quote": "The potential optative with ἄν states a future possibility, propriety, or likelihood"
+        },
+        {
+          "ref": "LSJ s.v. ὑπολαμβάνω",
+          "url": "",
+          "quote": "take up a notion, assume, suppose"
+        }
+      ]
+    },
+    {
+      "id": "s7-1",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "b33.8",
+            "b33.9"
+          ],
+          "lit": [
+            289,
+            290
+          ],
+          "loose": [],
+          "sup": []
+        },
+        {
+          "tokens": [
+            "a1.0"
+          ],
+          "lit": [
+            294
+          ],
+          "loose": [
+            288,
+            291
+          ],
+          "sup": []
+        },
+        {
+          "tokens": [
+            "a1.2"
+          ],
+          "lit": [
+            296
+          ],
+          "loose": [
+            288,
+            291
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Accept “while undergoing” as the shared Loose frame for κακοπαθεῖν and ἀτυχεῖν, whose LSJ senses are “to be in ill plight” and “to be unfortunate.” But LSJ gives πρός an additive sense with the dative, including π. τούτοισι, so “in addition” may stay Literal under John’s English-idiom rule.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. κακοπαθέω",
+          "url": "",
+          "quote": "to be in ill plight, be in distress"
+        },
+        {
+          "ref": "LSJ s.v. ἀτυχέω",
+          "url": "",
+          "quote": "to be unfortunate, fail, miscarry"
+        },
+        {
+          "ref": "LSJ s.v. πρός",
+          "url": "",
+          "quote": "to express union or addition"
+        },
+        {
+          "ref": "LSJ s.v. πρός",
+          "url": "",
+          "quote": "π. τούτοισι besides this"
+        }
+      ]
+    },
+    {
+      "id": "s8-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a4.0"
+          ],
+          "lit": [
+            321,
+            322
+          ],
+          "loose": [
+            324
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Claude quotes εἴρω’s “say, speak, tell” gloss correctly; LSJ’s linked entry ἐρῶ records the perfect passive εἴρημαι. Keep “has been” Literal for that form and mark “treated” Loose under John’s rule for another verb.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. εἴρω (B)",
+          "url": "",
+          "quote": "say, speak, tell"
+        },
+        {
+          "ref": "LSJ s.v. ἐρῶ",
+          "url": "",
+          "quote": "Pass., pf. εἴρημαι"
+        }
+      ]
+    }
+  ],
+  "new": []
+}

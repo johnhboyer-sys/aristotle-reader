@@ -1,0 +1,35 @@
+{
+ "gold_lines": 36,
+ "live": {
+  "n": 36,
+  "missing": 0,
+  "in_line_pct": 58.3,
+  "early_pct": 30.6,
+  "late_pct": 11.1,
+  "median_dist": 0.0
+ },
+ "haiku_first": {
+  "n": 36,
+  "missing": 0,
+  "in_line_pct": 52.8,
+  "early_pct": 33.3,
+  "late_pct": 13.9,
+  "median_dist": 0.0
+ },
+ "haiku_min": {
+  "n": 36,
+  "missing": 0,
+  "in_line_pct": 44.4,
+  "early_pct": 44.4,
+  "late_pct": 11.1,
+  "median_dist": 7.5
+ },
+ "haiku_bulk": {
+  "n": 36,
+  "missing": 0,
+  "in_line_pct": 50.0,
+  "early_pct": 38.9,
+  "late_pct": 11.1,
+  "median_dist": 2.5
+ }
+}

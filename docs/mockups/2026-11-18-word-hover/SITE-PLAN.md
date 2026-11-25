@@ -1,0 +1,47 @@
+# Word hover on the site: plan (2026-11-23)
+
+Goal: on the reader page, pointing at a Greek word lights the English that renders it, and pointing at an English word lights its Greek. First scope: Nicomachean Ethics Book I in Ostwald (merged production alignments for I.1, I.2, I.6–I.13; John's reviewed golds for I.3–I.5), then the Categories in Edghill if his test passes.
+
+Nothing here is built. The reader lives in `shared/components/Reader.svelte`; book data is `https://aristotle-data.johnhboyer.com/<work>/book-NN.json`, written by `pipeline/aristotle_pipeline/stage7_emit.py`. Build from origin/main (the local main checkout is behind it: Cloudflare move).
+
+## 1. Data: one alignment file per book, loaded only when needed
+
+- New file next to the book: `<work>/align-NN-<translation>.json` (for example `EN/align-01-ostwald.json`). It is fetched only when that translation is on screen, so book files and other readers don't grow.
+- Each entry is a Greek unit and its English, as positions in the text the reader already has:
+  - Greek: `[segment, line, token index]` for each token of the unit.
+  - English: `[segment, piece, start, end, word]` for each word, with a kind (Literal, Loose, Supplied). `piece` is the index of the chapter piece in `segment.third` (Ostwald) or the segment's own `english` text (Edghill). `start`/`end` are character offsets in that raw text, footnote markers included, so they match what the reader renders. `word` is the word itself.
+- The reader checks `word` against the text at `start:end` and skips any link that doesn't match. A later correction to the English then loses only the links it touches, never shows a wrong one.
+- Production rule in the file (decided 2026-11-23): Literal = what Opus and Codex both give; Loose and Supplied from Opus. John's golds are used as they are where they exist.
+
+## 2. Pipeline: a converter, run with the corpus build
+
+- A new step turns the alignments (cut word numbers) into the file above. The cutter already knows where each cut word sits in the raw text; the converter re-walks the same pieces to map word number → `(segment, piece, start, end)`.
+- If the English has changed since the cut (the English-corrections track edits Ostwald), the converter lines up the old cut's words with the current text word by word and moves each link; words that changed are dropped and counted.
+- Gates, written failing case first (CLAUDE.md: a gate that compares a thing to itself is green forever):
+  - every emitted word matches the text at its offsets;
+  - every Greek token in the file exists in the book;
+  - the report says how many links were checked, dropped, and moved, and fails when it checked none.
+- Alignment sources (cuts, model outputs, golds) stay off git where they hold translation text, as now. The emitted file holds offsets and single words only. Ostwald is already public on the site, so this leaks nothing new; a gated translation (Ackrill) would never get a file.
+
+## 3. Reader: what changes
+
+- Greek tokens get a small data attribute (segment, line, token index), so a token can be found from the file.
+- In the aligned translation only, English is wrapped word by word (`<span>` per word), keeping footnote buttons and Bekker ticks where they are. Other translations render exactly as now.
+- Behaviour, as already decided for the mock-ups: hovering a Greek word marks its Greek sentence and the matching English sentence, fills the matched words, and dims the rest; the reverse from an English word. No labels or explanations on the page.
+- Phone (tap, no hover): a tap on a Greek word already opens the dictionary popup. The tap would also light the English, with the popup open; tapping elsewhere clears both. In landscape the English column stays visible beside the Greek.
+- Only where a file exists, and only when the aligned translation is visible (Both view, or English view; in Compare, the column that shows it).
+- Desktop app: it shares `shared/`; follow-ups only, as for the redesign (desktop parity is low priority).
+
+## 4. Order of work
+
+1. Mock-up of the marking on the real reader page (fill / underline / sentence dim; Loose and Supplied shown or not; phone landscape), for John to choose from pictures.
+2. Converter + gates, producing `EN/align-01-ostwald.json` from what exists; report.
+3. Reader changes on a branch from origin/main; checked in the browser on Book I, phone and desktop.
+4. Cross-family review (Codex) of the converter and reader changes; John's look; then the normal deploy (data to R2 with the book files).
+5. Later: more books and works, each translator with its own test chapter first; port to the Plato and Homer readers (shared/ is copied there per hunk).
+
+## 5. Decisions for John
+
+- Marking: which of the mock-up options, and whether Loose and Supplied English show at all (Literal only is the plainest).
+- Phone: is lighting the English together with the dictionary popup right, or should the hover be its own mode?
+- Scope of the first release: Book I alone, or wait for more books.
