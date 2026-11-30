@@ -36508,6 +36508,30 @@
    "kind": "changed words",
    "confidence": "print-checked",
    "note": "Beare prints this passage in Latin, in quotation marks. The English came with the MIT page; its translator is unknown, and it is not Beare's. Set as printed: line-end hyphens joined, spaces before semicolons closed, footnote marks 1 and 2 (his Greek notes) not carried, as elsewhere."
+  },
+  {
+   "work": "APr",
+   "book": 2,
+   "column": "65b",
+   "find": "diameter of a square is commensurate with its side",
+   "replace": "diameter of a square is incommensurate with its side",
+   "source": "organonorlogicalt01aris (O. F. Owen, Organon vol. I, Bohn 1853), APr. II.17, leaves n230-n231 (\"incom-\" ends p. 219)",
+   "dir": "apr-owen",
+   "kind": "dropped words",
+   "confidence": "print-checked",
+   "note": "first half of a word split across a page break dropped ('in-'); found while aligning words, 2026-11-30"
+  },
+  {
+   "work": "APr",
+   "book": 2,
+   "column": "69a",
+   "find": "equally or more probable than Ac, we have a reduction",
+   "replace": "equally or more probable than AC, we have a reduction",
+   "source": "worksofaristotle0001unse_w4d6 (A. J. Jenkinson, Oxford 1928), APr. 69a27, leaf n221",
+   "dir": "apr-jenkinson",
+   "kind": "changed words",
+   "confidence": "print-checked",
+   "note": "lower-case 'c' for 'C'; found while aligning words, 2026-11-30"
   }
  ]
 }
