@@ -42,13 +42,10 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
    - Copy the cuts to `~/Developer/word-hover-cuts/organon/`. They were made in a cloud session and are not in git. To remake them, fetch `Cat/book-01.json` and `Int/book-01.json` from aristotle-data.johnhboyer.com into `cuts-src/`, run `cd organon && python3 -I prep.py ../cuts-src`, and check that `cuts/index.json` matches `organon/cut-index.json`. If a hash differs, the live text changed and the outputs no longer line up.
    - Build a review page for a column or two from `organon/out/` with the existing template, if John wants to look.
    - Ask John whether to fix Taylor's Cat 14a text, which has an Archytas note inline.
-   - Workers reported these slips in the Analytics English. Check each against the printed translation before changing the site text; some may be the translator's own.
-     - APo 80b, Bouchier: "he" for "be" (word 358).
-     - APo 87a, Owen: "arithmetic then harmonic science" ("then" for "than"). Bouchier, same column: "all B be C" and "If then C be acknowledged to be A", with letters that don't match the Greek.
-     - APo 96b4, Owen: "triangle" for τριάδι (triad).
-     - APr 62b21, Jenkinson: "to some B" where the Greek has παντὶ (all).
-     - APr 65b, Owen: "commensurate" for ἀσύμμετρος (incommensurate).
-     - APr 69a28–29, Owen: "assuming A C" where the Greek has Α Β. Jenkinson, same place: "a new term" for "the knowledge AB".
+   - Slips the workers found in the Analytics English. John ruled on them on the review page https://claude.ai/artifact/9GutuG6Quja5p5WN98pTsG (rulings in its `rulings` collection), and each was checked against the page images (2026-11-30):
+     - Fixed, as site errors: APr 65b Owen "commensurate" → "incommensurate" (the "incom-" was lost at a page break); APr 69a Jenkinson "Ac" → "AC". Both are in `sources/english-corrections.json`.
+     - In the print itself, so the site follows it: Bouchier "he" for "be" (APo 80b), "all B be C" and "C be acknowledged to be A" (APo 87a); Owen "then" for "than" (APo 87a), "triangle" for τριάδι (APo 96b). John marked these "fix" before he knew they were printed; ask whether to emend the print. The sweep's rule so far keeps the print.
+     - Edition differences, not slips: at APr 62b21 Bekker and Waitz print τὸ Γ τινὶ τῷ Β, which Owen and Jenkinson translate; the site's Greek (Ross, OCT 1964) has the manuscripts' παντὶ. At APr 69a28 Bekker and Waitz print τὴν ΑΓ ἐπιστήμην, which Owen translates; the site has ΑΒ. Jenkinson's "a new term" there is his own rendering; leave it.
 5. **Later:**
    - The route to corpus scale: a priced LLM Batch (Opus ≈ $0.00024 a Greek word, ~$135 for primary translations only) or an embedding aligner.
    - Phone portrait.
