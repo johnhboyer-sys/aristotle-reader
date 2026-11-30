@@ -1,6 +1,7 @@
 """Opus against Sonnet on the baseline outputs, by work and translation.
 
-  python3 -I agree.py            # prints a table; writes agree.json
+  python3 -I agree.py            # prints a table
+  python3 -I agree.py --write    # also writes agree.json (once the run is done)
 
 For each Greek token: same unit members, and the same Literal and Loose word
 sets. "exact" = all three match; "lit" = same unit and Literal set only.
@@ -50,4 +51,5 @@ out = {}
 for (w, t), (n, ex, li, em, ch) in sorted(agg.items()):
     print(f"{w:5} {t:9} {ch:4} {n:7} {ex/n:6.2f} {li/n:8.2f} {em/n:10.2f}")
     out[f"{w}-{t}"] = {"columns": ch, "tokens": n, "exact": round(ex / n, 4), "unit_lit": round(li / n, 4), "both_empty": round(em / n, 4)}
-(HERE / "agree.json").write_text(json.dumps(out, indent=1))
+import sys
+if "--write" in sys.argv: (HERE / "agree.json").write_text(json.dumps(out, indent=1))
