@@ -32,7 +32,7 @@ def load(cid, t, m):
 done = defaultdict(int)
 agg = defaultdict(lambda: [0, 0, 0, 0, 0])   # tokens, exact, lit, both-empty, chunks
 for c in idx["chunks"]:
-    for t in TR:
+    for t in c["words"]:
         a, b = (load(c["id"], t, m) for m in MODELS)
         for m, x in zip(MODELS, (a, b)):
             if x: done[(c["work"], m)] += 1
@@ -44,8 +44,9 @@ for c in idx["chunks"]:
             r[1] += a[g] == b[g]
             r[2] += a[g][:2] == b[g][:2]
             r[3] += not (a[g][1] or a[g][2]) and not (b[g][1] or b[g][2])
-print("validated outputs:", {f"{w}-{m}": n for (w, m), n in sorted(done.items())},
-      f"of {sum(1 for c in idx['chunks'] if c['work']=='Cat')*3} Cat and {sum(1 for c in idx['chunks'] if c['work']=='Int')*3} Int per model")
+need = defaultdict(int)
+for c in idx["chunks"]: need[c["work"]] += len(c["words"])
+print("validated outputs:", {f"{w}-{m}": f"{n}/{need[w]}" for (w, m), n in sorted(done.items())})
 print(f"{'work':5} {'translation':9} {'cols':>4} {'tokens':>7} {'exact':>6} {'unit+lit':>8} {'both empty':>10}")
 out = {}
 for (w, t), (n, ex, li, em, ch) in sorted(agg.items()):
