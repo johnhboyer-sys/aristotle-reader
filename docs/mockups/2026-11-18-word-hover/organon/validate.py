@@ -50,7 +50,7 @@ if probs:
 order = {g: i for i, g in enumerate(want)}
 units.sort(key=lambda u: min(order[g] for g in u["g"]))
 out = {"chunk": cid, "translation": trans, "model": model, "prompt": "v4 + column-edge note (organon/gen_prompts.py)",
-       "words_sha256": idx[cid]["words_sha256"][trans], "units": units}
+       "words_sha256": idx[cid]["words_sha256"][trans], "via": d.get("via", "subagent"), "units": units}
 (HERE / "out" / name).write_text(json.dumps(out, ensure_ascii=False))
 if f == pend: pend.unlink()
 f = HERE / "out" / name
