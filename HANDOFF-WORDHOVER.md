@@ -10,9 +10,10 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
 - **Prompt v4 is the best aligner prompt.** On I.2 it gets 117–123 of 159 units exact. The main error left is too many Loose links.
 - **The review page is settled.** John likes it. Don't redesign it. Add only what he asks for. Version 3 added a Supplied brush and Join/Split.
 - **Analytics baseline (2026-11-30, complete):** the Prior and Posterior Analytics are aligned in every public translation (APr: Jenkinson, Owen; APo: Mure, Bouchier, Owen; 156 columns, chunk ids `APr1-24a` etc.) by both models. With the Organon run, `organon/out/` holds 1,034 validated files: four works, every translation, Opus and Sonnet.
-  - Each file's `via` field says how it was made. Subagents did the Categories, De Interpretatione and part of the Prior Analytics. The Batch API did most of the rest (`organon/run_batch.py`, $83 or so of API credit, effort `medium`).
-  - **The batch Sonnet files are weaker.** `medium` is Opus 5.5's default but a step below Sonnet 5.5's (`high`). The 209 batch-made Sonnet files (170 APo, 39 APr) agree with Opus on 53–61% of tokens, against 67–77% for subagent-made Sonnet, and link fewer units. 16 batch Sonnet requests also stopped partway and were redone by subagents. Batch Opus matches subagent Opus. To even out the Sonnet set, redo the 209 files whose `via` starts with `batch` and whose model is sonnet, with subagents or with the batch at effort `high`.
-  - `organon/WORKER.md` is the brief for a subagent worker.
+  - Each file's `via` field says how it was made. Every Sonnet file is now subagent-made. 335 Opus files came from the Batch API (`organon/run_batch.py`, $83 or so of API credit, effort `medium`); batch Opus matches subagent Opus.
+  - **Batch Sonnet was weaker, and has been redone.** `medium` is Opus 5.5's default but a step below Sonnet 5.5's (`high`). The 209 batch-made Sonnet files (170 APo, 39 APr) were redone by Sonnet subagents on 2026-11-30. The old files are kept in `organon/out-batch-sonnet-medium/` for comparison; `organon/compare_redo.py` scores both against Opus. Exact agreement with Opus rose from 47% to 65% (APo Bouchier), 47% to 63% (Mure), 64% to 76% (APo Owen), 55% to 74% (Jenkinson) and 66% to 78% (APr Owen). The share of Greek tokens with no English fell back to Opus's level (Bouchier: 27% old, 15% redo, 16% Opus). `run_batch.py` now uses each model's own default effort.
+  - Agreement over the whole Organon set is in `organon/agree.json`: APr Jenkinson 75%, APr Owen 78%; APo Mure 63%, Bouchier 65%, Owen 76%.
+  - `organon/WORKER.md` is the brief for a subagent worker. Many workers wrote a small script that gives every Greek token they left out a unit with no English, so a forgotten token passes the validator. The empty-token shares above match Opus, so this did not happen much.
 - **Nothing is deployed**, and no site code has changed. This is all a mock-up and benchmark folder.
 - **Organon baseline (2026-11-30):** every Bekker column of the Categories and De Interpretatione is aligned, in Edghill, Taylor and Owen, by both Opus and Sonnet, with prompt v4. That makes 288 validated files in `docs/mockups/2026-11-18-word-hover/organon/out/`. PROCESS.md, "Organon baseline", has the method. No ruling of John's checks it yet.
   - Opus and Sonnet agree exactly (same unit, same Literal and Loose words) on 67% of Greek tokens in Cat Edghill, 77% in Taylor and 78% in Owen. In Int the figures are 63%, 76% and 78% (`organon/agree.json`). Edghill, the freest of the three, splits the models most.
@@ -41,6 +42,13 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
    - Copy the cuts to `~/Developer/word-hover-cuts/organon/`. They were made in a cloud session and are not in git. To remake them, fetch `Cat/book-01.json` and `Int/book-01.json` from aristotle-data.johnhboyer.com into `cuts-src/`, run `cd organon && python3 -I prep.py ../cuts-src`, and check that `cuts/index.json` matches `organon/cut-index.json`. If a hash differs, the live text changed and the outputs no longer line up.
    - Build a review page for a column or two from `organon/out/` with the existing template, if John wants to look.
    - Ask John whether to fix Taylor's Cat 14a text, which has an Archytas note inline.
+   - Workers reported these slips in the Analytics English. Check each against the printed translation before changing the site text; some may be the translator's own.
+     - APo 80b, Bouchier: "he" for "be" (word 358).
+     - APo 87a, Owen: "arithmetic then harmonic science" ("then" for "than"). Bouchier, same column: "all B be C" and "If then C be acknowledged to be A", with letters that don't match the Greek.
+     - APo 96b4, Owen: "triangle" for τριάδι (triad).
+     - APr 62b21, Jenkinson: "to some B" where the Greek has παντὶ (all).
+     - APr 65b, Owen: "commensurate" for ἀσύμμετρος (incommensurate).
+     - APr 69a28–29, Owen: "assuming A C" where the Greek has Α Β. Jenkinson, same place: "a new term" for "the knowledge AB".
 5. **Later:**
    - The route to corpus scale: a priced LLM Batch (Opus ≈ $0.00024 a Greek word, ~$135 for primary translations only) or an embedding aligner.
    - Phone portrait.
