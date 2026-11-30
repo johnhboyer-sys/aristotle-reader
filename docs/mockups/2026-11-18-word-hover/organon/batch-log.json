@@ -1674,7 +1674,936 @@
    "in": 13869,
    "out": 18237,
    "stop": "end_turn"
+  },
+  "APo1-81b--owen--sonnet": {
+   "in": 13296,
+   "out": 9170,
+   "stop": "end_turn"
+  },
+  "APo1-75a--bouchier--sonnet": {
+   "in": 14529,
+   "out": 9153,
+   "stop": "end_turn"
+  },
+  "APo1-72a--owen--sonnet": {
+   "in": 12807,
+   "out": 8549,
+   "stop": "end_turn"
+  },
+  "APo1-74b--bouchier--sonnet": {
+   "in": 13349,
+   "out": 8766,
+   "stop": "end_turn"
+  },
+  "APo2-90a--owen--sonnet": {
+   "in": 12748,
+   "out": 9390,
+   "stop": "end_turn"
+  },
+  "APo2-100b--owen--sonnet": {
+   "in": 6928,
+   "out": 3945,
+   "stop": "end_turn"
+  },
+  "APo2-93b--owen--sonnet": {
+   "in": 13136,
+   "out": 9035,
+   "stop": "end_turn"
+  },
+  "APo1-71a--bouchier--sonnet": {
+   "in": 12414,
+   "out": 7711,
+   "stop": "end_turn"
+  },
+  "APo2-90b--bouchier--sonnet": {
+   "in": 13167,
+   "out": 8596,
+   "stop": "end_turn"
+  },
+  "APo1-87b--bouchier--sonnet": {
+   "in": 13558,
+   "out": 8868,
+   "stop": "end_turn"
+  },
+  "APo2-96b--mure--sonnet": {
+   "in": 13256,
+   "out": 1823,
+   "stop": "end_turn"
+  },
+  "APo1-79a--mure--sonnet": {
+   "in": 13762,
+   "out": 8778,
+   "stop": "end_turn"
+  },
+  "APo1-72a--mure--sonnet": {
+   "in": 13373,
+   "out": 381,
+   "stop": "end_turn"
+  },
+  "APo2-90b--owen--sonnet": {
+   "in": 12942,
+   "out": 8799,
+   "stop": "end_turn"
+  },
+  "APo1-76b--bouchier--sonnet": {
+   "in": 13894,
+   "out": 9727,
+   "stop": "end_turn"
+  },
+  "APo1-84b--mure--sonnet": {
+   "in": 13568,
+   "out": 23746,
+   "stop": "end_turn"
+  },
+  "APo1-85a--mure--sonnet": {
+   "in": 13799,
+   "out": 8968,
+   "stop": "end_turn"
+  },
+  "APo1-80b--mure--sonnet": {
+   "in": 13183,
+   "out": 9791,
+   "stop": "end_turn"
+  },
+  "APo2-97a--mure--sonnet": {
+   "in": 13156,
+   "out": 9027,
+   "stop": "end_turn"
+  },
+  "APo1-86a--owen--sonnet": {
+   "in": 12877,
+   "out": 8989,
+   "stop": "end_turn"
+  },
+  "APo1-72b--mure--sonnet": {
+   "in": 13588,
+   "out": 9147,
+   "stop": "end_turn"
+  },
+  "APo1-79a--owen--sonnet": {
+   "in": 13530,
+   "out": 9241,
+   "stop": "end_turn"
+  },
+  "APo2-89b--bouchier--sonnet": {
+   "in": 7945,
+   "out": 4485,
+   "stop": "end_turn"
+  },
+  "APo2-98a--bouchier--sonnet": {
+   "in": 13038,
+   "out": 8635,
+   "stop": "end_turn"
+  },
+  "APo2-95b--mure--sonnet": {
+   "in": 13308,
+   "out": 8805,
+   "stop": "end_turn"
+  },
+  "APo2-99b--bouchier--sonnet": {
+   "in": 13594,
+   "out": 9379,
+   "stop": "end_turn"
+  },
+  "APo2-92b--owen--sonnet": {
+   "in": 12590,
+   "out": 9147,
+   "stop": "end_turn"
+  },
+  "APo1-74a--owen--sonnet": {
+   "in": 13385,
+   "out": 9473,
+   "stop": "end_turn"
+  },
+  "APo2-92a--mure--sonnet": {
+   "in": 13357,
+   "out": 8209,
+   "stop": "end_turn"
+  },
+  "APo1-80a--owen--sonnet": {
+   "in": 13013,
+   "out": 9133,
+   "stop": "end_turn"
+  },
+  "APo2-96b--bouchier--sonnet": {
+   "in": 13622,
+   "out": 8297,
+   "stop": "end_turn"
+  },
+  "APo1-71b--mure--sonnet": {
+   "in": 12181,
+   "out": 8143,
+   "stop": "end_turn"
+  },
+  "APo2-98b--bouchier--sonnet": {
+   "in": 14068,
+   "out": 8925,
+   "stop": "end_turn"
+  },
+  "APo2-90a--mure--sonnet": {
+   "in": 14027,
+   "out": 9570,
+   "stop": "end_turn"
+  },
+  "APo2-92a--owen--sonnet": {
+   "in": 13046,
+   "out": 8886,
+   "stop": "end_turn"
+  },
+  "APo2-92b--mure--sonnet": {
+   "in": 13005,
+   "out": 9262,
+   "stop": "end_turn"
+  },
+  "APo1-73a--bouchier--sonnet": {
+   "in": 14200,
+   "out": 9195,
+   "stop": "end_turn"
+  },
+  "APo2-98a--owen--sonnet": {
+   "in": 12426,
+   "out": 8225,
+   "stop": "end_turn"
+  },
+  "APo2-89b--owen--sonnet": {
+   "in": 7598,
+   "out": 4352,
+   "stop": "end_turn"
+  },
+  "APo1-87a--mure--sonnet": {
+   "in": 13525,
+   "out": 8612,
+   "stop": "end_turn"
+  },
+  "APo1-77b--mure--sonnet": {
+   "in": 13348,
+   "out": 8656,
+   "stop": "end_turn"
+  },
+  "APo1-88b--mure--sonnet": {
+   "in": 12516,
+   "out": 8166,
+   "stop": "end_turn"
+  },
+  "APo2-89b--mure--sonnet": {
+   "in": 8155,
+   "out": 4563,
+   "stop": "end_turn"
+  },
+  "APo1-76b--mure--sonnet": {
+   "in": 14083,
+   "out": 9638,
+   "stop": "end_turn"
+  },
+  "APo1-73a--owen--sonnet": {
+   "in": 13744,
+   "out": 9554,
+   "stop": "end_turn"
+  },
+  "APo2-94a--bouchier--sonnet": {
+   "in": 13175,
+   "out": 8343,
+   "stop": "end_turn"
+  },
+  "APo1-82a--mure--sonnet": {
+   "in": 13310,
+   "out": 9680,
+   "stop": "end_turn"
+  },
+  "APo2-93a--bouchier--sonnet": {
+   "in": 14242,
+   "out": 10505,
+   "stop": "end_turn"
+  },
+  "APo1-86b--mure--sonnet": {
+   "in": 12659,
+   "out": 2602,
+   "stop": "end_turn"
+  },
+  "APo1-88b--bouchier--sonnet": {
+   "in": 12483,
+   "out": 7983,
+   "stop": "end_turn"
+  },
+  "APo1-79b--owen--sonnet": {
+   "in": 13432,
+   "out": 10165,
+   "stop": "end_turn"
+  },
+  "APo2-98b--owen--sonnet": {
+   "in": 13637,
+   "out": 9658,
+   "stop": "end_turn"
+  },
+  "APo1-79b--mure--sonnet": {
+   "in": 13397,
+   "out": 9831,
+   "stop": "end_turn"
+  },
+  "APo1-76a--owen--sonnet": {
+   "in": 13614,
+   "out": 9188,
+   "stop": "end_turn"
+  },
+  "APo1-73b--bouchier--sonnet": {
+   "in": 13710,
+   "out": 9553,
+   "stop": "end_turn"
+  },
+  "APo1-81a--owen--sonnet": {
+   "in": 12579,
+   "out": 397,
+   "stop": "end_turn"
+  },
+  "APo2-100b--mure--sonnet": {
+   "in": 7479,
+   "out": 4018,
+   "stop": "end_turn"
+  },
+  "APo2-91b--mure--sonnet": {
+   "in": 13554,
+   "out": 8605,
+   "stop": "end_turn"
+  },
+  "APo2-92b--bouchier--sonnet": {
+   "in": 12781,
+   "out": 9442,
+   "stop": "end_turn"
+  },
+  "APo2-93a--owen--sonnet": {
+   "in": 13962,
+   "out": 10496,
+   "stop": "end_turn"
+  },
+  "APo1-86a--bouchier--sonnet": {
+   "in": 13126,
+   "out": 8501,
+   "stop": "end_turn"
+  },
+  "APo2-97a--bouchier--sonnet": {
+   "in": 13321,
+   "out": 9141,
+   "stop": "end_turn"
+  },
+  "APo1-76a--bouchier--sonnet": {
+   "in": 14316,
+   "out": 541,
+   "stop": "end_turn"
+  },
+  "APo1-76a--mure--sonnet": {
+   "in": 13934,
+   "out": 8988,
+   "stop": "end_turn"
+  },
+  "APo2-91b--bouchier--sonnet": {
+   "in": 13853,
+   "out": 8921,
+   "stop": "end_turn"
+  },
+  "APo1-83a--owen--sonnet": {
+   "in": 12577,
+   "out": 8702,
+   "stop": "end_turn"
+  },
+  "APo2-90a--bouchier--sonnet": {
+   "in": 13639,
+   "out": 9691,
+   "stop": "end_turn"
+  },
+  "APo2-100a--mure--sonnet": {
+   "in": 7145,
+   "out": 3984,
+   "stop": "end_turn"
+  },
+  "APo2-96b--owen--sonnet": {
+   "in": 12807,
+   "out": 8755,
+   "stop": "end_turn"
+  },
+  "APo1-77b--bouchier--sonnet": {
+   "in": 13033,
+   "out": 8416,
+   "stop": "end_turn"
+  },
+  "APo1-71a--mure--sonnet": {
+   "in": 12303,
+   "out": 7769,
+   "stop": "end_turn"
+  },
+  "APo2-96a--owen--sonnet": {
+   "in": 13088,
+   "out": 8864,
+   "stop": "end_turn"
+  },
+  "APo2-97a--owen--sonnet": {
+   "in": 12919,
+   "out": 9262,
+   "stop": "end_turn"
+  },
+  "APo1-82b--mure--sonnet": {
+   "in": 13609,
+   "out": 9303,
+   "stop": "end_turn"
+  },
+  "APo2-91a--owen--sonnet": {
+   "in": 13647,
+   "out": 19945,
+   "stop": "end_turn"
+  },
+  "APo2-92a--bouchier--sonnet": {
+   "in": 13869,
+   "out": 8229,
+   "stop": "end_turn"
+  },
+  "APo1-75a--owen--sonnet": {
+   "in": 13657,
+   "out": 16485,
+   "stop": "end_turn"
+  },
+  "APo2-97b--bouchier--sonnet": {
+   "in": 13258,
+   "out": 9020,
+   "stop": "end_turn"
+  },
+  "APo1-73a--mure--sonnet": {
+   "in": 13999,
+   "out": 9609,
+   "stop": "end_turn"
+  },
+  "APo2-100b--bouchier--sonnet": {
+   "in": 7444,
+   "out": 4132,
+   "stop": "end_turn"
+  },
+  "APo1-88b--owen--sonnet": {
+   "in": 12112,
+   "out": 8113,
+   "stop": "end_turn"
+  },
+  "APo1-89a--mure--sonnet": {
+   "in": 13435,
+   "out": 9248,
+   "stop": "end_turn"
+  },
+  "APo2-99a--bouchier--sonnet": {
+   "in": 14188,
+   "out": 9126,
+   "stop": "end_turn"
+  },
+  "APo1-89b--owen--sonnet": {
+   "in": 8020,
+   "out": 4660,
+   "stop": "end_turn"
+  },
+  "APo1-78b--mure--sonnet": {
+   "in": 13404,
+   "out": 8999,
+   "stop": "end_turn"
+  },
+  "APo1-87a--owen--sonnet": {
+   "in": 13353,
+   "out": 9119,
+   "stop": "end_turn"
+  },
+  "APo1-72b--owen--sonnet": {
+   "in": 13047,
+   "out": 9024,
+   "stop": "end_turn"
+  },
+  "APo1-84a--mure--sonnet": {
+   "in": 13194,
+   "out": 8433,
+   "stop": "end_turn"
+  },
+  "APo1-85b--bouchier--sonnet": {
+   "in": 14079,
+   "out": 1151,
+   "stop": "end_turn"
+  },
+  "APo1-87a--bouchier--sonnet": {
+   "in": 13551,
+   "out": 9267,
+   "stop": "end_turn"
+  },
+  "APo1-77a--mure--sonnet": {
+   "in": 13839,
+   "out": 9356,
+   "stop": "end_turn"
+  },
+  "APo1-80a--bouchier--sonnet": {
+   "in": 13253,
+   "out": 9376,
+   "stop": "end_turn"
+  },
+  "APo2-95a--mure--sonnet": {
+   "in": 13387,
+   "out": 8805,
+   "stop": "end_turn"
+  },
+  "APo1-89b--mure--sonnet": {
+   "in": 8217,
+   "out": 4730,
+   "stop": "end_turn"
+  },
+  "APo2-94a--owen--sonnet": {
+   "in": 12524,
+   "out": 9375,
+   "stop": "end_turn"
+  },
+  "APo1-72a--bouchier--sonnet": {
+   "in": 13052,
+   "out": 8530,
+   "stop": "end_turn"
+  },
+  "APo1-83a--bouchier--sonnet": {
+   "in": 13170,
+   "out": 8951,
+   "stop": "end_turn"
+  },
+  "APo2-95b--bouchier--sonnet": {
+   "in": 13424,
+   "out": 8631,
+   "stop": "end_turn"
+  },
+  "APo1-81b--mure--sonnet": {
+   "in": 13514,
+   "out": 8766,
+   "stop": "end_turn"
+  },
+  "APo1-86b--owen--sonnet": {
+   "in": 12431,
+   "out": 9183,
+   "stop": "end_turn"
+  },
+  "APo1-85a--bouchier--sonnet": {
+   "in": 13717,
+   "out": 9211,
+   "stop": "end_turn"
+  },
+  "APo1-71a--owen--sonnet": {
+   "in": 11808,
+   "out": 7895,
+   "stop": "end_turn"
+  },
+  "APo1-80a--mure--sonnet": {
+   "in": 13358,
+   "out": 9363,
+   "stop": "end_turn"
+  },
+  "APo2-99b--mure--sonnet": {
+   "in": 13984,
+   "out": 984,
+   "stop": "end_turn"
+  },
+  "APo1-74a--bouchier--sonnet": {
+   "in": 14170,
+   "out": 9169,
+   "stop": "end_turn"
+  },
+  "APo1-81a--mure--sonnet": {
+   "in": 12875,
+   "out": 9646,
+   "stop": "end_turn"
+  },
+  "APo1-78a--bouchier--sonnet": {
+   "in": 13937,
+   "out": 8462,
+   "stop": "end_turn"
+  },
+  "APo1-73b--mure--sonnet": {
+   "in": 14560,
+   "out": 9253,
+   "stop": "end_turn"
+  },
+  "APo1-78b--owen--sonnet": {
+   "in": 13048,
+   "out": 8978,
+   "stop": "end_turn"
+  },
+  "APo2-93b--mure--sonnet": {
+   "in": 13223,
+   "out": 8946,
+   "stop": "end_turn"
+  },
+  "APo2-97b--mure--sonnet": {
+   "in": 13082,
+   "out": 9223,
+   "stop": "end_turn"
+  },
+  "APo1-86b--bouchier--sonnet": {
+   "in": 12802,
+   "out": 8538,
+   "stop": "end_turn"
+  },
+  "APo1-75b--owen--sonnet": {
+   "in": 13861,
+   "out": 9047,
+   "stop": "end_turn"
+  },
+  "APo2-99a--owen--sonnet": {
+   "in": 13548,
+   "out": 9450,
+   "stop": "end_turn"
+  },
+  "APo1-78a--mure--sonnet": {
+   "in": 13822,
+   "out": 8414,
+   "stop": "end_turn"
+  },
+  "APo2-100a--owen--sonnet": {
+   "in": 7361,
+   "out": 3858,
+   "stop": "end_turn"
+  },
+  "APo2-94b--bouchier--sonnet": {
+   "in": 12853,
+   "out": 19051,
+   "stop": "end_turn"
+  },
+  "APo2-100a--bouchier--sonnet": {
+   "in": 7484,
+   "out": 4035,
+   "stop": "end_turn"
+  },
+  "APo2-99a--mure--sonnet": {
+   "in": 13794,
+   "out": 9292,
+   "stop": "end_turn"
+  },
+  "APo1-85a--owen--sonnet": {
+   "in": 13005,
+   "out": 9039,
+   "stop": "end_turn"
+  },
+  "APo1-82a--bouchier--sonnet": {
+   "in": 13715,
+   "out": 9636,
+   "stop": "end_turn"
+  },
+  "APo2-96a--bouchier--sonnet": {
+   "in": 13188,
+   "out": 9033,
+   "stop": "end_turn"
+  },
+  "APo2-98a--mure--sonnet": {
+   "in": 12792,
+   "out": 8060,
+   "stop": "end_turn"
+  },
+  "APo1-83b--bouchier--sonnet": {
+   "in": 13067,
+   "out": 9624,
+   "stop": "end_turn"
+  },
+  "APo1-89a--bouchier--sonnet": {
+   "in": 13698,
+   "out": 9154,
+   "stop": "end_turn"
+  },
+  "APo1-81a--bouchier--sonnet": {
+   "in": 13125,
+   "out": 8885,
+   "stop": "end_turn"
+  },
+  "APo2-91a--bouchier--sonnet": {
+   "in": 13588,
+   "out": 9457,
+   "stop": "end_turn"
+  },
+  "APo2-93a--mure--sonnet": {
+   "in": 14493,
+   "out": 30171,
+   "stop": "end_turn"
+  },
+  "APo2-94b--mure--sonnet": {
+   "in": 12651,
+   "out": 7597,
+   "stop": "end_turn"
+  },
+  "APo1-75b--mure--sonnet": {
+   "in": 14182,
+   "out": 9414,
+   "stop": "end_turn"
+  },
+  "APo1-87b--mure--sonnet": {
+   "in": 13101,
+   "out": 8355,
+   "stop": "end_turn"
+  },
+  "APo1-81b--bouchier--sonnet": {
+   "in": 13345,
+   "out": 8893,
+   "stop": "end_turn"
+  },
+  "APo2-99b--owen--sonnet": {
+   "in": 12778,
+   "out": 9002,
+   "stop": "end_turn"
+  },
+  "APo1-82b--bouchier--sonnet": {
+   "in": 13507,
+   "out": 9185,
+   "stop": "end_turn"
+  },
+  "APo2-96a--mure--sonnet": {
+   "in": 13405,
+   "out": 8855,
+   "stop": "end_turn"
+  },
+  "APo1-75b--bouchier--sonnet": {
+   "in": 14412,
+   "out": 9612,
+   "stop": "end_turn"
+  },
+  "APo2-95b--owen--sonnet": {
+   "in": 12778,
+   "out": 8759,
+   "stop": "end_turn"
+  },
+  "APo1-84b--owen--sonnet": {
+   "in": 13384,
+   "out": 9461,
+   "stop": "end_turn"
+  },
+  "APo1-74b--owen--sonnet": {
+   "in": 12947,
+   "out": 8501,
+   "stop": "end_turn"
+  },
+  "APo1-88a--owen--sonnet": {
+   "in": 12237,
+   "out": 7913,
+   "stop": "end_turn"
+  },
+  "APo2-98b--mure--sonnet": {
+   "in": 13718,
+   "out": 9365,
+   "stop": "end_turn"
+  },
+  "APo1-74b--mure--sonnet": {
+   "in": 13345,
+   "out": 8391,
+   "stop": "end_turn"
+  },
+  "APo1-77b--owen--sonnet": {
+   "in": 12580,
+   "out": 8534,
+   "stop": "end_turn"
+  },
+  "APo1-84a--bouchier--sonnet": {
+   "in": 13244,
+   "out": 8161,
+   "stop": "end_turn"
+  },
+  "APo1-79a--bouchier--sonnet": {
+   "in": 13940,
+   "out": 9293,
+   "stop": "end_turn"
+  },
+  "APo1-80b--owen--sonnet": {
+   "in": 13034,
+   "out": 9157,
+   "stop": "end_turn"
+  },
+  "APo1-89a--owen--sonnet": {
+   "in": 13273,
+   "out": 9245,
+   "stop": "end_turn"
+  },
+  "APo2-95a--bouchier--sonnet": {
+   "in": 13354,
+   "out": 8581,
+   "stop": "end_turn"
+  },
+  "APo1-78b--bouchier--sonnet": {
+   "in": 13628,
+   "out": 20305,
+   "stop": "end_turn"
+  },
+  "APo1-82a--owen--sonnet": {
+   "in": 13385,
+   "out": 9747,
+   "stop": "end_turn"
+  },
+  "APo1-77a--bouchier--sonnet": {
+   "in": 14280,
+   "out": 10044,
+   "stop": "end_turn"
+  },
+  "APo1-74a--mure--sonnet": {
+   "in": 14355,
+   "out": 1802,
+   "stop": "end_turn"
+  },
+  "APo1-89b--bouchier--sonnet": {
+   "in": 8402,
+   "out": 4758,
+   "stop": "end_turn"
+  },
+  "APo1-78a--owen--sonnet": {
+   "in": 13472,
+   "out": 8735,
+   "stop": "end_turn"
+  },
+  "APo1-85b--mure--sonnet": {
+   "in": 14277,
+   "out": 9330,
+   "stop": "end_turn"
+  },
+  "APo1-82b--owen--sonnet": {
+   "in": 12999,
+   "out": 9426,
+   "stop": "end_turn"
+  },
+  "APo1-86a--mure--sonnet": {
+   "in": 13057,
+   "out": 9147,
+   "stop": "end_turn"
+  },
+  "APo1-73b--owen--sonnet": {
+   "in": 13094,
+   "out": 9367,
+   "stop": "end_turn"
+  },
+  "APo1-85b--owen--sonnet": {
+   "in": 13467,
+   "out": 10026,
+   "stop": "end_turn"
+  },
+  "APo1-84a--owen--sonnet": {
+   "in": 12847,
+   "out": 8585,
+   "stop": "end_turn"
+  },
+  "APo1-83b--owen--sonnet": {
+   "in": 12830,
+   "out": 9716,
+   "stop": "end_turn"
+  },
+  "APo2-91b--owen--sonnet": {
+   "in": 12995,
+   "out": 8559,
+   "stop": "end_turn"
+  },
+  "APo2-94b--owen--sonnet": {
+   "in": 12674,
+   "out": 7742,
+   "stop": "end_turn"
+  },
+  "APo1-77a--owen--sonnet": {
+   "in": 13706,
+   "out": 9874,
+   "stop": "end_turn"
+  },
+  "APo1-79b--bouchier--sonnet": {
+   "in": 13662,
+   "out": 9986,
+   "stop": "end_turn"
+  },
+  "APo1-88a--bouchier--sonnet": {
+   "in": 13042,
+   "out": 7944,
+   "stop": "end_turn"
+  },
+  "APo1-71b--bouchier--sonnet": {
+   "in": 12162,
+   "out": 7997,
+   "stop": "end_turn"
+  },
+  "APo2-91a--mure--sonnet": {
+   "in": 13933,
+   "out": 9326,
+   "stop": "end_turn"
+  },
+  "APo1-75a--mure--sonnet": {
+   "in": 14341,
+   "out": 8863,
+   "stop": "end_turn"
+  },
+  "APo1-80b--bouchier--sonnet": {
+   "in": 13204,
+   "out": 9503,
+   "stop": "end_turn"
+  },
+  "APo1-71b--owen--sonnet": {
+   "in": 11776,
+   "out": 7853,
+   "stop": "end_turn"
+  },
+  "APo2-95a--owen--sonnet": {
+   "in": 13138,
+   "out": 9149,
+   "stop": "end_turn"
+  },
+  "APo2-94a--mure--sonnet": {
+   "in": 12756,
+   "out": 8393,
+   "stop": "end_turn"
+  },
+  "APo1-83a--mure--sonnet": {
+   "in": 13123,
+   "out": 8895,
+   "stop": "end_turn"
+  },
+  "APo2-93b--bouchier--sonnet": {
+   "in": 13536,
+   "out": 9011,
+   "stop": "end_turn"
+  },
+  "APo2-90b--mure--sonnet": {
+   "in": 13376,
+   "out": 8507,
+   "stop": "end_turn"
+  },
+  "APo1-88a--mure--sonnet": {
+   "in": 12789,
+   "out": 7956,
+   "stop": "end_turn"
+  },
+  "APo1-84b--bouchier--sonnet": {
+   "in": 13452,
+   "out": 9602,
+   "stop": "end_turn"
+  },
+  "APo1-87b--owen--sonnet": {
+   "in": 12880,
+   "out": 8726,
+   "stop": "end_turn"
+  },
+  "APo1-83b--mure--sonnet": {
+   "in": 13278,
+   "out": 9481,
+   "stop": "end_turn"
+  },
+  "APo2-97b--owen--sonnet": {
+   "in": 12560,
+   "out": 8984,
+   "stop": "end_turn"
+  },
+  "APo1-72b--bouchier--sonnet": {
+   "in": 13502,
+   "out": 8909,
+   "stop": "end_turn"
+  },
+  "APo1-76b--owen--sonnet": {
+   "in": 13874,
+   "out": 9673,
+   "stop": "end_turn"
   }
  },
- "failed": {}
+ "failed": {
+  "APo2-96b--mure--sonnet": "FAIL APo2-96b-mure-sonnet.json\n304 tokens in no unit: 96b8.0 96b8.1 96b8.2 96b8.3 96b8.4 96b8.5 96b8.6 96b8.7 96b8.8 96b9.0 96b9.1 96b9.2 96b9.3 96b9.4 96b9.5 96b9.6 96b9.7 96b9.8 96b10.0 96b10.1 96b10.2 96b10.3 96b10.4 96b10.5 96b10.6 96b10.7 96b10.8 96b11.0 96b11.1 96b11.2 96b11.3 96b11.4 96b11.5 96b11.6 96b11.7 96b11.8 96b11.9 96b12.0 96b12.1 96b12.2 \u2026",
+  "APo1-72a--mure--sonnet": "FAIL APo1-72a-mure-sonnet.json\n339 tokens in no unit: 72a3.0 72a3.1 72a3.2 72a3.3 72a3.4 72a3.5 72a3.6 72a4.0 72a4.1 72a4.2 72a4.3 72a4.4 72a4.5 72a4.6 72a4.7 72a5.0 72a5.1 72a5.2 72a5.3 72a5.4 72a5.5 72a5.6 72a5.7 72a5.8 72a5.9 72a6.0 72a6.1 72a6.2 72a6.3 72a6.4 72a6.5 72a6.6 72a6.7 72a6.8 72a6.9 72a7.0 72a7.1 72a7.2 72a7.3 72a7.4 \u2026",
+  "APo1-80a--owen--sonnet": "FAIL APo1-80a-owen-sonnet.json\n2 tokens in no unit: 80a19.6 80a19.7",
+  "APo1-87a--mure--sonnet": "FAIL APo1-87a-mure-sonnet.json\nunit 133: unknown token id 87a16.9",
+  "APo1-76b--mure--sonnet": "FAIL APo1-76b-mure-sonnet.json\nunit 52: unknown token id 76b7.2x",
+  "APo1-86b--mure--sonnet": "FAIL APo1-86b-mure-sonnet.json\n274 tokens in no unit: 86b10.0 86b10.1 86b10.2 86b10.3 86b10.4 86b10.5 86b10.6 86b11.0 86b11.1 86b11.2 86b11.3 86b11.4 86b11.5 86b11.6 86b12.0 86b12.1 86b12.2 86b12.3 86b12.4 86b12.5 86b12.6 86b12.7 86b12.8 86b12.9 86b12.10 86b13.0 86b13.1 86b13.2 86b13.3 86b13.4 86b13.5 86b13.6 86b13.7 86b13.8 86b14.0 86b14.1 86b14.2 86b14.3 86b14.4 86b14.5 \u2026",
+  "APo1-79b--owen--sonnet": "FAIL APo1-79b-owen-sonnet.json\ntoken 79b23.0 in units 208 and 210",
+  "APo1-81a--owen--sonnet": "FAIL APo1-81a-owen-sonnet.json\n383 tokens in no unit: 81a2.0 81a2.1 81a2.2 81a2.3 81a2.4 81a2.5 81a2.6 81a2.7 81a2.8 81a2.9 81a2.10 81a2.11 81a2.12 81a2.13 81a2.14 81a3.0 81a3.1 81a3.2 81a3.3 81a3.4 81a3.5 81a3.6 81a3.7 81a3.8 81a3.9 81a4.0 81a5.0 81a5.1 81a5.2 81a5.3 81a5.4 81a5.5 81a5.6 81a5.7 81a6.0 81a6.1 81a6.2 81a6.3 81a6.4 81a6.5 \u2026",
+  "APo1-76a--bouchier--sonnet": "FAIL APo1-76a-bouchier-sonnet.json\n367 tokens in no unit: 76a4.0 76a4.1 76a4.2 76a4.3 76a4.4 76a4.5 76a4.6 76a5.0 76a5.1 76a5.2 76a5.3 76a5.4 76a5.5 76a5.6 76a5.7 76a5.8 76a6.0 76a6.1 76a6.2 76a6.3 76a6.4 76a6.5 76a6.6 76a6.7 76a6.8 76a6.9 76a6.10 76a7.0 76a7.1 76a7.2 76a7.3 76a7.4 76a7.5 76a7.6 76a7.7 76a7.8 76a7.9 76a8.0 76a8.1 76a8.2 \u2026",
+  "APo1-85b--bouchier--sonnet": "FAIL APo1-85b-bouchier-sonnet.json\n355 tokens in no unit: 85b6.0 85b6.1 85b6.2 85b6.3 85b6.4 85b6.5 85b6.6 85b6.7 85b6.8 85b6.9 85b6.10 85b7.0 85b7.1 85b7.2 85b7.3 85b7.4 85b7.5 85b7.6 85b7.7 85b7.8 85b7.9 85b7.10 85b7.11 85b7.12 85b8.0 85b8.1 85b8.2 85b8.3 85b8.4 85b8.5 85b8.6 85b8.7 85b8.8 85b8.9 85b8.10 85b9.0 85b9.1 85b9.2 85b9.3 85b9.4 \u2026",
+  "APo2-99b--mure--sonnet": "FAIL APo2-99b-mure-sonnet.json\n339 tokens in no unit: 99b4.0 99b4.1 99b4.2 99b4.3 99b4.4 99b4.5 99b4.6 99b4.7 99b4.8 99b4.9 99b4.10 99b5.0 99b5.1 99b5.2 99b5.3 99b5.4 99b5.5 99b5.6 99b5.7 99b5.8 99b6.0 99b6.1 99b6.2 99b6.3 99b6.4 99b6.5 99b6.6 99b6.7 99b6.8 99b6.9 99b6.10 99b6.11 99b7.0 99b7.1 99b7.2 99b7.3 99b7.4 99b7.5 99b7.6 99b7.7 \u2026",
+  "APo1-89a--bouchier--sonnet": "FAIL APo1-89a-bouchier-sonnet.json\n1 tokens in no unit: 89a23.3",
+  "APo1-74a--mure--sonnet": "FAIL APo1-74a-mure-sonnet.json\n312 tokens in no unit: 74a9.0 74a9.1 74a9.2 74a9.3 74a9.4 74a9.5 74a9.6 74a9.7 74a9.8 74a9.9 74a10.0 74a10.1 74a10.2 74a10.3 74a10.4 74a10.5 74a10.6 74a10.7 74a10.8 74a10.9 74a10.10 74a11.0 74a11.1 74a11.2 74a11.3 74a11.4 74a11.5 74a11.6 74a11.7 74a11.8 74a11.9 74a12.0 74a12.1 74a12.2 74a12.3 74a12.4 74a12.5 74a12.6 74a12.7 74a12.8 \u2026"
+ }
 }
