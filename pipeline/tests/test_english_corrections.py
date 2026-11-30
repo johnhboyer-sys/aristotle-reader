@@ -105,7 +105,8 @@ def test_the_list_is_read():
     # (test_taylor_1812.py); then, found against Genie's OCR and read on the
     # page (2026-11-07): 9 in De Mundo (vol. III), 1 in VV (vol. IX), 12 in
     # the Oeconomica (vol. X); and On Dreams 459b27-460a23 set in Beare's Latin.
-    assert len(CORRECTIONS) == 3063
+    # 2026-11-30: 2 found while aligning words (APr 65b Owen, 69a Jenkinson).
+    assert len(CORRECTIONS) == 3065
     old = [c for c in CORRECTIONS if not c.get("dir")]
     assert len(old) == 62
     assert {c["work"] for c in old} == {
