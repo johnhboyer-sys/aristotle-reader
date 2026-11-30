@@ -106,6 +106,22 @@ no translation is removed from the site; every error is fixed; Ostwald waits.
   Taylor's 1812 page images (`pipeline/tools/build_taylor_1812.py`), and the
   30 corrections made to the CLAA text were retired.
 - Not swept: the gated translations (Ackrill, Tredennick, Irwin, Rackham).
+- **Errors in the print itself, to consider later** (found 2026-11-30 while aligning
+  words; checked on the page images; the site follows the print, so the sweep's
+  rule leaves them). Whether to emend the print is John's call, deferred:
+  - Bouchier, APo 80b: "it can never he converted" ("he" for "be"); page n43 of
+    `aristotlesposte00arisgoog`.
+  - Bouchier, APo 87a: "let no B be A, and all B be C" (the Greek gives "all C be
+    B") and "If then C be acknowledged to be A" (the Greek gives "to be B"); page n69.
+  - Owen, APo 87a: "arithmetic then harmonic science" ("then" for "than");
+    `organonorlogicalt01aris` n318.
+  - Owen, APo 96b4: "thus assumed of a triangle" for τριάδι (triad; he says "the
+    triad" two lines later); n351.
+  If emended, record each in `english-corrections.json` with a kind that says the
+  print was corrected, so it is not mistaken for a copying fix.
+- **Not errors** (2026-11-30): APr 62b21 "C to some B" (Jenkinson, Owen) and APr
+  69a28 "assuming A C" (Owen) translate Bekker's and Waitz's Greek (τινὶ; ΑΓ); the
+  site's Greek follows Ross (παντὶ; ΑΒ).
 - The alignment review pages under `alignment-results/*/review/` are generated
   and still show old labels.
 
