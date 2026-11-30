@@ -1,0 +1,507 @@
+{
+ "_about": "Real text for the mockups. Aristotle: Ross (Greek), J. A. Smith 1931 (English). Commentators' Greek: CAG via Open Greek and Latin cag-dev (OCR, lightly corrected). Aquinas's Latin: Corpus Thomisticum. All English of the commentators is a draft translation made for these mockups (label it 'AI translation'); Aquinas's English is a working draft. Use only this text; do not invent commentary. 'status' says how much text we hold: full = the excerpt given is all we show; excerpt = longer in the source, '…' marks cuts; lemma-only = we have only the lemma and the note's length.",
+ "aristotle": {
+  "work": "De anima",
+  "book": "I",
+  "chapter": "1",
+  "chapterTitle": "The study of the soul",
+  "lines": [
+   {
+    "loc": "402a1",
+    "gr": "Τῶν καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες, μᾶλλον",
+    "en": "Holding as we do that, while knowledge of any kind is a thing to be honoured and prized, "
+   },
+   {
+    "loc": "402a2",
+    "gr": "δ’ ἑτέραν ἑτέρας ἢ κατ’ ἀκρίβειαν ἢ τῷ βελτιόνων τε",
+    "en": "one kind of it may, either by reason of its greater exactness or of a higher dignity "
+   },
+   {
+    "loc": "402a3",
+    "gr": "καὶ θαυμασιωτέρων εἶναι, δι’ ἀμφότερα ταῦτα τὴν περὶ τῆς ψυχῆς",
+    "en": "and greater wonderfulness in its objects, be more honourable and precious than another, on both "
+   },
+   {
+    "loc": "402a4",
+    "gr": "ἱστορίαν εὐλόγως ἂν ἐν πρώτοις τιθείημεν. δοκεῖ δὲ καὶ",
+    "en": "accounts we should naturally be led to place in the front rank the study of the soul. "
+   },
+   {
+    "loc": "402a5",
+    "gr": "πρὸς ἀλήθειαν ἅπασαν ἡ γνῶσις αὐτῆς μεγάλα συμβάλλεσθαι,",
+    "en": "The knowledge of the soul admittedly contributes greatly to the advance of truth in general, "
+   },
+   {
+    "loc": "402a6",
+    "gr": "μάλιστα δὲ πρὸς τὴν φύσιν· ἔστι γὰρ οἷον ἀρχὴ",
+    "en": "and, above all, to our understanding of Nature, for the soul is in some "
+   },
+   {
+    "loc": "402a7",
+    "gr": "τῶν ζῴων. ἐπιζητοῦμεν δὲ θεωρῆσαι καὶ γνῶναι τήν τε φύσιν",
+    "en": "sense the principle of animal life. Our aim is to grasp and understand, first its essential "
+   },
+   {
+    "loc": "402a8",
+    "gr": "αὐτῆς καὶ τὴν οὐσίαν, εἶθ’ ὅσα συμβέβηκε περὶ αὐτήν·",
+    "en": "nature, and secondly its properties; of these some are thought to be affections "
+   },
+   {
+    "loc": "402a9",
+    "gr": "ὧν τὰ μὲν ἴδια πάθη τῆς ψυχῆς εἶναι δοκεῖ, τὰ δὲ δι’",
+    "en": "proper to the soul itself, while others are considered to attach to the animal "
+   },
+   {
+    "loc": "402a10",
+    "gr": "ἐκείνην καὶ τοῖς ζῴοις ὑπάρχειν. πάντῃ δὲ πάντως ἐστὶ τῶν",
+    "en": "owing to the presence within it of soul. To attain any assured knowledge "
+   },
+   {
+    "loc": "402a11",
+    "gr": "χαλεπωτάτων λαβεῖν τινα πίστιν περὶ αὐτῆς. καὶ γάρ, ὄντος",
+    "en": "about the soul is one of the most difficult things in the world. As the "
+   },
+   {
+    "loc": "402a12",
+    "gr": "κοινοῦ τοῦ ζητήματος καὶ πολλοῖς ἑτέροις, λέγω δὲ τοῦ περὶ",
+    "en": "form of question which here presents itself, viz. the question ‘What is it?’, "
+   },
+   {
+    "loc": "402a13",
+    "gr": "τὴν οὐσίαν καὶ τὸ τί ἐστι, τάχ’ ἄν τῳ δόξειε μία τις εἶναι",
+    "en": "recurs in other fields, it might be supposed that there was some single "
+   }
+  ],
+  "sentences": [
+   {
+    "from": "402a1",
+    "to": "402a4",
+    "gr": "Τῶν καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες, μᾶλλον δ’ ἑτέραν ἑτέρας ἢ κατ’ ἀκρίβειαν ἢ τῷ βελτιόνων τε καὶ θαυμασιωτέρων εἶναι, δι’ ἀμφότερα ταῦτα τὴν περὶ τῆς ψυχῆς ἱστορίαν εὐλόγως ἂν ἐν πρώτοις τιθείημεν.",
+    "en": "Holding as we do that, while knowledge of any kind is a thing to be honoured and prized, one kind of it may, either by reason of its greater exactness or of a higher dignity and greater wonderfulness in its objects, be more honourable and precious than another, on both accounts we should naturally be led to place in the front rank the study of the soul."
+   },
+   {
+    "from": "402a4",
+    "to": "402a7",
+    "gr": "δοκεῖ δὲ καὶ πρὸς ἀλήθειαν ἅπασαν ἡ γνῶσις αὐτῆς μεγάλα συμβάλλεσθαι, μάλιστα δὲ πρὸς τὴν φύσιν· ἔστι γὰρ οἷον ἀρχὴ τῶν ζῴων.",
+    "en": "The knowledge of the soul admittedly contributes greatly to the advance of truth in general, and, above all, to our understanding of Nature, for the soul is in some sense the principle of animal life."
+   },
+   {
+    "from": "402a7",
+    "to": "402a10",
+    "gr": "ἐπιζητοῦμεν δὲ θεωρῆσαι καὶ γνῶναι τήν τε φύσιν αὐτῆς καὶ τὴν οὐσίαν, εἶθ’ ὅσα συμβέβηκε περὶ αὐτήν· ὧν τὰ μὲν ἴδια πάθη τῆς ψυχῆς εἶναι δοκεῖ, τὰ δὲ δι’ ἐκείνην καὶ τοῖς ζῴοις ὑπάρχειν.",
+    "en": "Our aim is to grasp and understand, first its essential nature, and secondly its properties; of these some are thought to be affections proper to the soul itself, while others are considered to attach to the animal owing to the presence within it of soul."
+   },
+   {
+    "from": "402a10",
+    "to": "402a13",
+    "gr": "πάντῃ δὲ πάντως ἐστὶ τῶν χαλεπωτάτων λαβεῖν τινα πίστιν περὶ αὐτῆς. καὶ γάρ, ὄντος κοινοῦ τοῦ ζητήματος καὶ πολλοῖς ἑτέροις, λέγω δὲ τοῦ περὶ τὴν οὐσίαν καὶ τὸ τί ἐστι, τάχ’ ἄν τῳ δόξειε μία τις εἶναι …",
+    "en": "To attain any assured knowledge about the soul is one of the most difficult things in the world. As the form of question which here presents itself, viz. the question ‘What is it?’, recurs in other fields, it might be supposed that there was some single …"
+   }
+  ]
+ },
+ "commentators": [
+  {
+   "id": "themistius",
+   "name": "Themistius",
+   "dates": "c. 317–388",
+   "edition": "CAG V.3, ed. Heinze 1899",
+   "kind": "paraphrase, no lemmata",
+   "lang": "grc",
+   "color": "#6d4675"
+  },
+  {
+   "id": "philoponus",
+   "name": "Philoponus",
+   "dates": "c. 490–570",
+   "edition": "CAG XV, ed. Hayduck 1897",
+   "kind": "lemma commentary",
+   "lang": "grc",
+   "color": "#2b5a85"
+  },
+  {
+   "id": "simplicius",
+   "name": "Simplicius (?)",
+   "dates": "6th c.",
+   "edition": "CAG XI, ed. Hayduck 1882",
+   "kind": "lemma commentary; the author may be Priscian of Lydia",
+   "lang": "grc",
+   "color": "#a5661a"
+  },
+  {
+   "id": "aquinas",
+   "name": "Aquinas",
+   "dates": "1267–68",
+   "edition": "Sententia libri De anima; Latin from Corpus Thomisticum",
+   "kind": "lectio commentary on Moerbeke's Latin translation; Latin, comes later than the Greek commentators",
+   "lang": "la",
+   "color": "#4f5b66",
+   "later": true
+  },
+  {
+   "id": "alexander",
+   "name": "Alexander of Aphrodisias",
+   "dates": "fl. c. 200",
+   "edition": "lost",
+   "kind": "commentary lost; known only through reports in later commentators",
+   "lang": "grc",
+   "lost": true
+  }
+ ],
+ "notes": [
+  {
+   "id": "them-1",
+   "by": "themistius",
+   "from": "402a1",
+   "to": "402a22",
+   "lemma": null,
+   "cite": "In De an. 1,—2,— (Heinze)",
+   "status": "excerpt",
+   "orig": "Φησὶ δὲ ἀρχόμενος εὐθὺς τοῦ λόγου πᾶσαν μὲν γνῶσιν καὶ ἐπιστήμην καλὴν καὶ τιμίαν ὑπάρχειν, πλεονεκτεῖν δὲ ἑτέραν ἑτέρας ἢ τῇ τῶν ἀποδείξεων ἀκριβείᾳ ἢ τῇ τιμιότητι τῶν ὑποκειμένων πραγμάτων·\n\nὃ πεπόνθασι πρὸς ἀλλήλας γεωμετρία τε καὶ ἀστρονομία· τῆς μὲν γὰρ πλέον τὸ ἀκριβές, τῆς δὲ πλέον τὸ θαυμάσιον διὰ τὴν ὑποκειμένην φύσιν, περὶ ἧς πραγματεύεται, ἐπεὶ μαλακώτεραί γε αἱ ἀποδείξεις ἀστρονομίας· τῷ γὰρ ἔγγιστα χρῆται ἐπὶ πολλῶν.\n\nμόνῃ δὲ τῇ περὶ ψυχῆς ἐπιστήμῃ συντρέχειν ἄμφω ταῦτα ἀνάγκη καὶ νικᾶν αὐτὴν καὶ τῷ ἀκριβεῖ καὶ τῷ θαυμασίῳ· τῷ μὲν ἀκριβεῖ, διότι καὶ ταῖς ἄλλαις ἐπιστήμαις παρὰ ψυχῆς ἡ ἀκρίβεια. τῷ θαυμασίῳ δέ, ὅτι σχεδὸν διὰ πάντων διήκει τῶν ὄντων ἡ τῆς ψυχῆς φύσις ἀπὸ τῆς ἐσχάτης ἀρχομένοις τῆς φυτικῆς μέχρι τῆς πρώτης, λέγω δὲ τοῦ νοῦ …",
+   "en": "At the very start he says that all cognition and science is fine and honourable, but that one surpasses another either in the exactness of its demonstrations or in the worth of the things it deals with.\n\nSo stand geometry and astronomy to each other: the one has more exactness, the other more wonder, from the nature it studies, since the demonstrations of astronomy are softer; in many cases it makes do with approximation.\n\nBut in the science of the soul alone both must meet, and it must win on both counts: on exactness, because the other sciences too get their exactness from soul; on wonder, because the nature of soul runs through nearly all beings, from the lowest, the vegetative, up to the first, I mean intellect …",
+   "parts": [
+    {
+     "from": "402a1",
+     "to": "402a4",
+     "note": "the first part of the paragraph (the text above) answers 402a1–4"
+    },
+    {
+     "from": "402a4",
+     "to": "402a7",
+     "orig": "τρίτον ἡμᾶς πρὸς τούτοις παρακαλεῖ πρὸς τὴν προκειμένην φροντίδα, ὅτι εἰ μὲν περὶ ἄλλου του μάθοιμεν τἀληθές, οὐκ ἔστιν ἡμῖν τὸ ἀληθὲς τοῦτο πρὸς τὰ λοιπὰ ὁρμητήριον· εἰ δέ τι περὶ ψυχῆς ἀληθὲς κατανοήσαιμεν, πάμμεγα ἂν ἐφόδιον εἴη τοῦτο πρὸς σύμπασαν τὴν ἀλήθειαν.\n\n… τὴν δὲ περὶ φύσεως θεωρίαν, ὅτι πηγὴ καὶ ἀρχὴ πάσης κινήσεως ἡ ψυχὴ ἴσως μὲν καὶ πᾶσι τοῖς σώμασι, μάλιστα δὲ τοῖς τῶν ζώων καὶ τῶν φυτῶν.",
+     "en": "A third thing he adds to call us to the task: if we learned the truth about something else, that truth would be no starting point for the rest; but if we grasp some truth about the soul, it would be a great provision for the whole of truth.\n\n… for the study of nature, because the soul is the source and principle of all motion, perhaps in all bodies, but above all in those of animals and plants."
+    },
+    {
+     "from": "402a10",
+     "to": "402a13",
+     "orig": "οὐ μὴν ῥᾷστόν γε τὸ ἔργον, ἀλλὰ καὶ σχεδὸν χαλεπώτατον. αὐτὸ γὰρ πρῶτον τὸ γνῶναι τί ἐστι καὶ τὸν ὁρισμὸν αὐτῆς ἀποδοῦναι, οὐ λίαν πρόχειρον οὐδὲ εὐπετές.",
+     "en": "Yet the task is not easy; it is close to the hardest of all. First, to know what the soul is and to give its definition is neither ready to hand nor simple."
+    }
+   ]
+  },
+  {
+   "id": "phil-1",
+   "by": "philoponus",
+   "from": "402a1",
+   "to": "402a1",
+   "lemma": "τῶν καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες",
+   "cite": "In De an. 21,8",
+   "lines": 44,
+   "status": "excerpt",
+   "orig": "Τὸ προοίμιον ἐγκώμιον ἔχει τῆς περὶ ψυχῆς θεωρίας καὶ προτροπὴν εἰς τὴν ταύτης γνῶσιν, μᾶλλον δὲ προτροπὴν μὲν τῶν σπουδαίων τε καὶ ἀξίων τῆς τοιαύτης θεωρίας, ἀποτροπὴν δὲ τῶν ἐναντίων τούτοις. δύο γὰρ θεὶς προοίμια δοκεῖ διὰ μὲν τοῦ ἑνὸς προτρέπειν, ἀποτρέπειν δὲ διὰ τοῦ λοιποῦ.\n\nεἰπὼν γὰρ ὅτι ἡ εἴδησις καλή ἐστι καὶ τιμία καὶ ὅτι τιμιωτάτη καὶ ἀκριβεστάτη ἡ περὶ ψυχῆς θεωρία, δοκεῖ πάντας ἀνθρώπους προτρέπειν ἐπὶ ταύτην· πάλιν δὲ εἰπὼν ὅτι πάντῃ δὲ πάντως χαλεπώτατόν ἐστι λαβεῖν τινα πίστιν περὶ αὐτῆς, ἀποτρέπειν δοκεῖ.\n\nὁ μὲν οὖν Ἀλέξανδρος, ὥς φησιν ὁ Πλούταρχος, … φησὶ γὰρ ἐλλιπῶς εἰρῆσθαι· ‘τί ὑπολαμβάνοντες; προσυπακουστέον οὖν καλήν τε καὶ τιμίαν εἶναι’. οὕτω μὲν οὖν ὁ Ἀλέξανδρος· οἱ δὲ Ἀττικοὶ ἐξηγηταὶ αὐτοφυέστερον ἐξηγήσαντο τοῦτο· τὴν γὰρ εἴδησιν, φασί, τῶν καλῶν καὶ τιμίων εἶναι ὑπολαμβάνομεν.\n\nἡ δὲ εἴδησις λέγεται τριχῶς· ἢ γὰρ ἡ ἐπιστήμη λέγεται εἴδησις, ὥς φησιν ὁ Πλάτων ἐν τῷ Φαίδωνι … ἢ πάλιν τὴν ὁλοσχερῆ καὶ παχυμερεστέραν γνῶσιν, ὥς φησιν αὐτὸς ἐν τοῖς Φυσικοῖς … ἢ τὴν κοινῶς ἐπὶ πάσης γνώσεως λεγομένην, ἣν καὶ ἐνταῦθα καὶ ἐν τοῖς Μετὰ τὰ φυσικὰ παρέλαβεν.",
+   "en": "The preface holds a praise of the study of the soul and an urging toward knowing it; or rather, it urges on those who are serious and worthy of such study, and turns away those who are not. For he seems to set down two prefaces, urging by the one and turning away by the other.\n\nHaving said that knowing is fine and honourable, and that the study of the soul is the most honourable and most exact, he seems to urge everyone toward it; but when he says again that “in every way it is most difficult to gain any assurance about it” (402a10), he seems to turn them away.\n\nAlexander, as Plutarch says, … holds that the phrase is elliptical: “holding what? One must supply ‘to be fine and honourable’.” So Alexander. But the Attic exegetes took it more naturally: “we hold knowing to be among the fine and honourable things.”\n\n“Knowing” is said in three ways. Science is called knowing, as Plato says in the Phaedo (75d) … Or again the rough, coarser kind of cognition, as he himself says in the Physics (184a10) … Or the kind said in common of all cognition, which he has taken here and in the Metaphysics.",
+   "reports": [
+    {
+     "of": "alexander",
+     "what": "takes the phrase as elliptical and supplies ‘to be fine and honourable’",
+     "via": "Plutarch"
+    },
+    {
+     "of": "attic-exegetes",
+     "what": "‘we hold knowing to be among the fine and honourable things’"
+    }
+   ],
+   "quotes": [
+    {
+     "ref": "De an. 402a10",
+     "orig": "πάντῃ δὲ πάντως χαλεπώτατόν ἐστι λαβεῖν τινα πίστιν περὶ αὐτῆς",
+     "en": "“in every way it is most difficult to gain any assurance about it”",
+     "aristotle": [
+      {
+       "loc": "402a10",
+       "gr": "πάντῃ δὲ πάντως",
+       "en": "To attain any assured knowledge"
+      },
+      {
+       "loc": "402a11",
+       "gr": "λαβεῖν τινα πίστιν περὶ αὐτῆς",
+       "en": "about the soul is one of the most difficult things in the world."
+      }
+     ],
+     "variants": [
+      {
+       "his": "χαλεπώτατόν ἐστι",
+       "text": "ἐστὶ τῶν χαλεπωτάτων"
+      }
+     ]
+    },
+    {
+     "ref": "Plato, Phd. 75d"
+    },
+    {
+     "ref": "Phys. 184a10"
+    },
+    {
+     "ref": "Meta. 980a21"
+    }
+   ]
+  },
+  {
+   "id": "phil-2",
+   "by": "philoponus",
+   "from": "402a1",
+   "to": "402a4",
+   "lemma": "μᾶλλον δ’ ἑτέραν ἑτέρας … ἐν πρώτοις τιθείημεν",
+   "cite": "In De an. 22,17",
+   "lines": 46,
+   "status": "excerpt",
+   "orig": "Ἡ ὅλη τοῦ προοιμίου διάνοια ὧδε ἔχει. πᾶσαν μὲν γνῶσιν, φησί, καλὴν καὶ τιμίαν εἶναι ὑπολαμβάνομεν. εἶναι δὲ ἄλλην ἄλλης τιμιωτέραν τε καὶ καλλίω δι’ αἰτίας δύο, ἢ τῷ τὸ ὑποκείμενον περὶ οὗ ἡ γνῶσις κρεῖττον εἶναι ἢ τῷ τὴν γνῶσιν ἀκριβεστέραν·\n\nοἷον ἀστρονομίαν ἰατρικῆς καλλίω, διότι περὶ τιμιώτερον ἔχει ὑποκείμενον· ἡ μὲν γὰρ περὶ τὰ οὐράνια, ἡ δὲ περὶ τὰ ἀνθρώπινα σώματα. ἀλλὰ καὶ ἀκριβεστέρα κατὰ τὴν γνῶσιν ἡ ἀστρονομία τῆς ἰατρικῆς· ὥστε κατὰ ἀμφότερα τιμιωτέρα ἰατρικῆς ἡ ἀστρονομία, καὶ κατὰ τὸ ὑποκείμενον καὶ κατὰ τὸ εἶδος τῆς γνώσεως. πάλιν γεωμετρία μηχανικῆς τιμιωτέρα κατ’ ἄμφω …",
+   "en": "The whole sense of the preface is this. All cognition, he says, we take to be fine and honourable; but one is finer and more honourable than another for two reasons: either because the subject the cognition is about is better, or because the cognition is more exact.\n\nSo astronomy is finer than medicine, since its subject is more honourable: the one is about the heavens, the other about human bodies. But astronomy is also more exact in its cognition than medicine, so it is more honourable than medicine on both counts, by its subject and by the kind of cognition. Again, geometry is more honourable than mechanics on both counts …"
+  },
+  {
+   "id": "phil-3",
+   "by": "philoponus",
+   "from": "402a6",
+   "to": "402a6",
+   "lemma": "μάλιστα δὲ πρὸς τὴν φύσιν",
+   "cite": "In De an. 25",
+   "lines": 14,
+   "status": "excerpt",
+   "orig": "Τὸ μάλιστα δὲ πρὸς τὴν φύσιν προσέθηκεν, ὅτι τὸ συμβαλλόμενον ἕτερόν ἐστι τοῦ ᾧ συμβάλλεται. ἐν μὲν οὖν τῇ ἠθικῇ πραγματείᾳ καὶ τῇ θεολογίᾳ οὐ συμβάλλεται, ἀλλ’ αὐτόθεν τοῦ προκειμένου ἐστὶ θεωρία ἡ περὶ ψυχῆς θεωρία … ἐν δὲ τῇ φυσικῇ πραγματείᾳ συμβάλλεται· ἄλλη γὰρ ἡ φύσις καὶ ἄλλη ἡ ψυχή. πῶς οὖν συμβάλλεται ἐπήγαγεν.",
+   "en": "He added “most of all toward nature” because what contributes is other than what it contributes to. In the ethical treatise and in theology the study of the soul does not contribute; it is itself part of the subject … But in the treatise on nature it does contribute, for nature is one thing and soul another. How it contributes, he adds next."
+  },
+  {
+   "id": "phil-4",
+   "by": "philoponus",
+   "from": "402a6",
+   "to": "402a7",
+   "lemma": "ἔστιν γὰρ οἷον ἀρχὴ τῶν ζῴων",
+   "cite": "In De an. 25",
+   "lines": 31,
+   "status": "excerpt",
+   "orig": "Ἀρχὴ καὶ ὡς ποιητικὴ καὶ ὡς εἰδικὴ καὶ ὡς τελική· αὗται γάρ εἰσιν αἱ κυρίως ἀρχαί. ὡς μὲν οὖν ποιητικὴ ἀρχή, ὅτι αὕτη κινεῖ τὸ ζῷον μόνῃ τῇ βουλήσει …",
+   "en": "A principle as maker, as form and as end: for these are the principles in the strict sense. A making principle, because it alone moves the animal, by will alone …"
+  },
+  {
+   "id": "phil-5",
+   "by": "philoponus",
+   "from": "402a7",
+   "to": "402a8",
+   "lemma": "ἐπιζητοῦμεν δὲ θεωρῆσαι καὶ γνῶναι τήν τε φύσιν",
+   "cite": "In De an. 26",
+   "lines": 18,
+   "status": "lemma-only"
+  },
+  {
+   "id": "phil-6",
+   "by": "philoponus",
+   "from": "402a8",
+   "to": "402a8",
+   "lemma": "ἔπειτα ὅσα συμβέβηκε περὶ αὐτήν",
+   "cite": "In De an. 26",
+   "lines": 12,
+   "status": "lemma-only"
+  },
+  {
+   "id": "phil-7",
+   "by": "philoponus",
+   "from": "402a9",
+   "to": "402a10",
+   "lemma": "ὧν τὰ μὲν ἴδια πάθη τῆς ψυχῆς εἶναι δοκεῖ",
+   "cite": "In De an. 27",
+   "lines": 39,
+   "status": "lemma-only"
+  },
+  {
+   "id": "phil-8",
+   "by": "philoponus",
+   "from": "402a10",
+   "to": "402a11",
+   "lemma": "πάντῃ δὲ πάντως χαλεπώτατόν ἐστι λαβεῖν τινα πίστιν",
+   "cite": "In De an. 28",
+   "lines": 44,
+   "status": "lemma-only"
+  },
+  {
+   "id": "phil-9",
+   "by": "philoponus",
+   "from": "402a11",
+   "to": "402a12",
+   "lemma": "καὶ γὰρ ὄντος κοινοῦ τοῦ ζητήματος πολλοῖς ἑτέροις",
+   "cite": "In De an. 29",
+   "lines": 6,
+   "status": "lemma-only"
+  },
+  {
+   "id": "phil-10",
+   "by": "philoponus",
+   "from": "402a12",
+   "to": "402a13",
+   "lemma": "λέγω δὴ τοῦ περὶ τὴν οὐσίαν, καὶ τοῦ τί ἐστι",
+   "cite": "In De an. 29",
+   "lines": 9,
+   "status": "lemma-only"
+  },
+  {
+   "id": "simp-1",
+   "by": "simplicius",
+   "from": "402a1",
+   "to": "402a1",
+   "lemma": "τῶν καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες",
+   "cite": "In De an. 6,18",
+   "lines": 17,
+   "status": "excerpt",
+   "orig": "τὸ προοίμιον τὸν σκοπόν τε ἅμα τῆς προκειμένης πραγματείας ὁρίζει καὶ ὡς περισπούδαστον ἀνθρώποις ἅπασι γεραίρει. ἔτι τε συντείνει τὸν ἀκροατὴν τὸ δύσληπτον καθόλου τε τῆς τῶν οὐσιῶν θεωρίας καὶ ἰδίως τῆς ψυχικῆς ἐκφαῖνον.\n\nπᾶσαν μὲν οὖν εἴδησιν ἐν τοῖς καλοῖς τε καὶ τιμίοις τάττει, οὐ τὴν ὁποιανοῦν γνῶσιν εἴδησιν προσαγορεύων, ἀλλὰ τὴν ἐπιστημονικήν· κατὰ γὰρ ταύτην ἡμῖν τὸ εἰδέναι, κατὰ δὲ δόξαν τὸ οἴεσθαι.\n\nἀπολείπονται δὲ καὶ φαντασίαι καὶ αἰσθήσεις τῆς εἰδήσεως, συμβεβηκότων ἀεὶ καὶ οὐδεμιᾶς οὐσίας ἀντιλαμβανόμεναι.",
+   "en": "The preface defines the aim of the treatise before us and honours it as worth everyone’s effort. It also braces the listener by showing how hard to grasp is the study of substances in general, and of soul in particular.\n\nHe places all knowing among things fine and honourable, calling not just any cognition “knowing” but scientific cognition: by this we know, by opinion we only suppose.\n\nImaginings and perceptions fall short of knowing, since they always grasp accidents and no substance."
+  },
+  {
+   "id": "simp-2",
+   "by": "simplicius",
+   "from": "402a2",
+   "to": "402a3",
+   "lemma": "μᾶλλον δ’ ἑτέραν ἑτέρας ἢ κατὰ ἀκρίβειαν ἢ τῷ βελτιόνων τε καὶ θαυμασιωτέρων εἶναι",
+   "cite": "In De an. 6,35",
+   "lines": 14,
+   "status": "excerpt",
+   "orig": "Ἅπασα μὲν γὰρ ἐπιστήμη καλή τε καὶ τιμία, ἄλλη δὲ ἄλλης καλλίων τε καὶ τιμιωτέρα ἢ τῷ ἀκριβεστέρα εἶναι, ὡς γεωμετρία ἔχει πρὸς τὴν τῶν ἐν οὐρανῷ φαινομένων καταληπτικὴν ἀστρονομίαν, διὰ τὴν πόρρω αὐτῶν ἀπόστασιν ἀπολιμπανομένην τοῦ ἀκριβοῦς, ἢ τῷ βελτιόνων εἶναι, ὡς ἀνάπαλιν ἔχει ἀστρονομία καὶ ἡ περὶ τὰ φαινόμενα πρὸς ὀπτικὴν γεωμετρικήν τινα ὑπάρχουσαν.",
+   "en": "Every science is fine and honourable, but one is finer and more honourable than another either by being more exact, as geometry is to astronomy, which grasps what appears in the heavens and falls short of exactness because they are so far off; or by being about better things, as astronomy in turn is to optics, which is a kind of geometry."
+  },
+  {
+   "id": "simp-3",
+   "by": "simplicius",
+   "from": "402a3",
+   "to": "402a4",
+   "lemma": "δι’ ἀμφότερα ταῦτα τὴν περὶ ψυχῆς ἱστορίαν εὐλόγως ἂν ἐν πρώτοις τιθείημεν",
+   "cite": "In De an. 7,15",
+   "lines": 21,
+   "status": "excerpt",
+   "orig": "Διά τε ἀκρίβειαν καὶ διὰ τὸ περὶ βελτίω καὶ θαυμάσια ἔχειν. διὰ γὰρ τὴν πρὸς ἑαυτὴν αὐτῆς τῆς ψυχῆς οἰκειότητα ἐγγυτάτῳ ὂν τῷ γινώσκοντι τὸ γνωστὸν ἐναργῆ παρέχεται καὶ ἀκριβῆ τὴν τῶν συνθέτων γνῶσιν … ἡ δὲ ἱστορία ἀντὶ τῆς ἐπιστήμης εἴληπται νῦν· ἴσμεν γάρ φαμεν ὅσα ἀκριβῶς γινώσκομεν.",
+   "en": "For exactness, and for being about better and wonderful things. Because the soul is akin to itself, the thing known lies nearest the knower, and so it gives a clear and exact knowledge of the composite … Here “inquiry” (ἱστορία) stands for science: we say we know what we grasp exactly."
+  },
+  {
+   "id": "simp-4",
+   "by": "simplicius",
+   "from": "402a4",
+   "to": "402a7",
+   "lemma": "δοκεῖ δὲ καὶ πρὸς ἀλήθειαν ἅπασαν ἡ γνῶσις αὐτῆς μεγάλα συμβάλλεσθαι",
+   "cite": "In De an. 7,—8,—",
+   "lines": 30,
+   "status": "excerpt",
+   "orig": "Καὶ καθ’ αὑτὴν μὲν ἡ περὶ ψυχῆς εἴδησις καλή τε καὶ τιμία ὡς εἴρηται, μειζόνως δὲ εἰ καὶ πρὸς πᾶσαν ἀλήθειαν μεγάλα ἡ γνῶσις αὐτῆς συντελεῖ, τουτέστι πρὸς τὴν τῶν ὄντων ἐπιστημονικὴν γνῶσιν. ἀλήθειαν γὰρ νῦν οὐ τὴν αἰσθητικὴν οὐδὲ τὴν δοξαστικὴν ἀκουστέον, ἀλλὰ τὴν ἐπιστημονικὴν καὶ τὴν τῶν οὐσιῶν …",
+   "en": "In itself the knowing of the soul is fine and honourable, as was said; more so if its knowledge contributes greatly to all truth, that is, to scientific knowledge of the things that are. For “truth” here means not the truth of perception or of opinion but scientific truth, the truth of substances …"
+  },
+  {
+   "id": "aq-1",
+   "by": "aquinas",
+   "from": "402a1",
+   "to": "402a4",
+   "lemma": "Bonorum et honorabilium notitiam opinantes …",
+   "lemmaNote": "Moerbeke's Latin of 402a1–4",
+   "cite": "In De an. I, l. 1, n. 3–6",
+   "status": "excerpt",
+   "orig": "Circa primum sciendum est, quod omnis scientia bona est: et non solum bona, verum etiam honorabilis. Nihilominus tamen una scientia in hoc superexcellit aliam.\n\n… Sic ergo, si consideretur scientia, seu actus eius, ex obiecto, patet, quod illa scientia est nobilior, quae est meliorum et honorabiliorum. Si vero consideretur ex qualitate seu modo, sic scientia illa est nobilior, quae est certior. … Nihilominus tamen illa est melior quae de rebus melioribus et honorabilioribus est.\n\n… Haec autem scientia, scilicet de anima, utrumque habet: quia et certa est, hoc enim quilibet experitur in seipso, quod scilicet habeat animam, et quod anima vivificet.\n\nEt quia est nobilior: anima enim est nobilior inter inferiores creaturas. Et hoc est quod dicit, nos opinantes notitiam, idest scientiam speculativam omnium esse bonorum … Et dicit historiam, quia in quadam summa tractat de anima, non perveniendo ad finalem inquisitionem omnium quae pertinent ad ipsam animam.",
+   "en": "About the first, one should know that every science is good, and not only good but honourable; yet one science surpasses another in this.\n\n… So if a science, or its act, is considered from its object, the science of better and more honourable things is plainly the nobler. If it is considered from its quality or manner, the more certain science is the nobler. … Even so, the one about better and more honourable things is the better.\n\n… This science, the science of the soul, has both. It is certain, for everyone finds in himself that he has a soul and that the soul gives life.\n\nAnd it is nobler, for the soul is the noblest among the lower creatures. This is what he says: “We, holding knowledge”, that is, speculative science, “to be among goods” … He says “history” because in this treatise he treats the soul in a kind of summary, without reaching a final inquiry into all that belongs to it."
+  },
+  {
+   "id": "aq-2",
+   "by": "aquinas",
+   "from": "402a4",
+   "to": "402a7",
+   "lemma": "Videtur autem et ad veritatem omnem …",
+   "lemmaNote": "Moerbeke's Latin of 402a4–7",
+   "cite": "In De an. I, l. 1, n. 7–8",
+   "status": "lemma-only"
+  }
+ ],
+ "lens": {
+  "_about": "Word-level readings, as used in design D. 'gloss' is an editor's one-line summary of the excerpt.",
+  "words": [
+   {
+    "word": "εἴδησις",
+    "at": "402a1",
+    "latin": "notitia",
+    "entries": [
+     {
+      "by": "themistius",
+      "gloss": "all cognition and science",
+      "orig": "πᾶσαν μὲν γνῶσιν καὶ ἐπιστήμην καλὴν καὶ τιμίαν ὑπάρχειν",
+      "en": "that all cognition and science is fine and honourable"
+     },
+     {
+      "by": "philoponus",
+      "gloss": "three senses; here, cognition of any kind",
+      "orig": "ἡ δὲ εἴδησις λέγεται τριχῶς … ἢ τὴν κοινῶς ἐπὶ πάσης γνώσεως λεγομένην, ἣν καὶ ἐνταῦθα … παρέλαβεν",
+      "en": "“Knowing” is said in three ways … or the kind said in common of all cognition, which he has taken here"
+     },
+     {
+      "by": "simplicius",
+      "gloss": "scientific cognition only",
+      "orig": "οὐ τὴν ὁποιανοῦν γνῶσιν εἴδησιν προσαγορεύων, ἀλλὰ τὴν ἐπιστημονικήν",
+      "en": "calling not just any cognition “knowing”, but scientific cognition"
+     },
+     {
+      "by": "aquinas",
+      "gloss": "speculative science",
+      "orig": "nos opinantes notitiam, idest scientiam speculativam",
+      "en": "we, holding knowledge, that is, speculative science"
+     },
+     {
+      "by": "alexander",
+      "reportedBy": "philoponus",
+      "gloss": "the phrase is elliptical; supply ‘to be fine and honourable’"
+     }
+    ]
+   },
+   {
+    "word": "ἀκρίβεια",
+    "at": "402a2",
+    "latin": "certitudo",
+    "entries": [
+     {
+      "by": "themistius",
+      "gloss": "exactness of demonstrations; geometry more exact, astronomy more wonderful",
+      "orig": "πλεονεκτεῖν δὲ ἑτέραν ἑτέρας ἢ τῇ τῶν ἀποδείξεων ἀκριβείᾳ ἢ τῇ τιμιότητι τῶν ὑποκειμένων πραγμάτων· … τῆς μὲν γὰρ πλέον τὸ ἀκριβές, τῆς δὲ πλέον τὸ θαυμάσιον",
+      "en": "one surpasses another either in the exactness of its demonstrations or in the worth of the things it deals with … the one has more exactness, the other more wonder"
+     },
+     {
+      "by": "philoponus",
+      "gloss": "astronomy beats medicine on both counts, exactness included; so does geometry over mechanics",
+      "orig": "ἀλλὰ καὶ ἀκριβεστέρα κατὰ τὴν γνῶσιν ἡ ἀστρονομία τῆς ἰατρικῆς· ὥστε κατὰ ἀμφότερα τιμιωτέρα ἰατρικῆς ἡ ἀστρονομία, καὶ κατὰ τὸ ὑποκείμενον καὶ κατὰ τὸ εἶδος τῆς γνώσεως.",
+      "en": "But astronomy is also more exact in its cognition than medicine, so it is more honourable than medicine on both counts, by its subject and by the kind of cognition."
+     },
+     {
+      "by": "simplicius",
+      "gloss": "geometry more exact than astronomy, the heavens being far off",
+      "orig": "ἢ τῷ ἀκριβεστέρα εἶναι, ὡς γεωμετρία ἔχει πρὸς … ἀστρονομίαν",
+      "en": "by being more exact, as geometry is to astronomy"
+     },
+     {
+      "by": "aquinas",
+      "gloss": "certainty is the manner; the object counts for more",
+      "orig": "Si vero consideretur ex qualitate seu modo, sic scientia illa est nobilior, quae est certior. … Nihilominus tamen illa est melior quae de rebus melioribus et honorabilioribus est.",
+      "en": "If it is considered from its quality or manner, the more certain science is the nobler. … Even so, the one about better and more honourable things is the better."
+     }
+    ]
+   },
+   {
+    "word": "ἱστορία",
+    "at": "402a4",
+    "latin": "historia",
+    "entries": [
+     {
+      "by": "themistius",
+      "gloss": "says ‘the science of the soul’",
+      "orig": "μόνῃ δὲ τῇ περὶ ψυχῆς ἐπιστήμῃ",
+      "en": "in the science of the soul alone"
+     },
+     {
+      "by": "philoponus",
+      "gloss": null,
+      "unaligned": true
+     },
+     {
+      "by": "simplicius",
+      "gloss": "stands for science",
+      "orig": "ἡ δὲ ἱστορία ἀντὶ τῆς ἐπιστήμης εἴληπται νῦν",
+      "en": "here ‘inquiry’ stands for science"
+     },
+     {
+      "by": "aquinas",
+      "gloss": "a summary account, short of a full inquiry",
+      "orig": "dicit historiam, quia in quadam summa tractat de anima",
+      "en": "he says ‘history’ because he treats the soul in a kind of summary"
+     }
+    ]
+   }
+  ]
+ }
+}

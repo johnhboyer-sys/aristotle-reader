@@ -1,0 +1,1068 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare commentaries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Sofia+Sans:wght@400;500;600;650;700&display=swap">
+<style>
+:root{
+  --paper:#fbfbf9;--ink:#141413;--mid:#5d5c57;--faint:#6c6b66;--rule:#d9d8d2;--hair:#e6e5e0;--edge:#858479;
+  --red:#b42419;--hl:#f3e2a4;--band:#f4f4f1;--chip:#efeee9;
+  --pad:64px;--head:56px;--strip:0px;--colh:38px;
+  --ui:"Sofia Sans",system-ui,sans-serif;--rd:Literata,Georgia,serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--rd);-webkit-text-size-adjust:100%}
+a{color:var(--red)}a:hover{color:#8a1b12}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+h1,h2{margin:0;font-weight:inherit}
+.lab{font:700 12.5px/1.2 var(--ui);letter-spacing:.09em;text-transform:uppercase;color:var(--ink);margin:0}
+.cite{font:500 13px/1.4 var(--ui);color:var(--mid)}
+.sw{display:inline-block;width:9px;height:9px;flex:0 0 9px}
+.sp{flex:1}
+.bk{text-transform:none;letter-spacing:.02em}
+
+/* header */
+.rh{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px 18px;height:var(--head);padding:0 24px;border-bottom:1px solid var(--ink);background:var(--paper);font-family:var(--ui)}
+.rh-w{font:650 18px/1 var(--ui);text-transform:uppercase;letter-spacing:.01em;white-space:nowrap}
+.rh-ch{font:600 14.5px/1 var(--ui);color:var(--red);display:flex;gap:10px;align-items:baseline;white-space:nowrap}
+.rh-ch i{font:italic 400 16.5px/1.2 var(--rd);color:var(--mid)}
+.rh-m{font:600 14.5px/1 var(--ui);color:var(--mid);padding-left:18px;border-left:1px solid var(--rule)}
+.flip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:none;color:var(--ink);font:600 14px/1 var(--ui);padding:0 14px;min-height:40px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flip:hover{background:var(--band);color:var(--ink)}
+.set[hidden]{display:none!important}
+.set{border:1px solid var(--edge);background:none;font:600 14px/1 var(--ui);min-height:44px;min-width:44px;padding:0 12px;cursor:pointer;white-space:nowrap}
+.mb{border:0;background:none;color:var(--ink);font:600 14.5px/1 var(--ui);padding:0 4px;min-height:44px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.mb b{color:var(--red);font-weight:650}
+.chev{width:10px;height:10px}
+
+/* toolbar (desktop) and segmented choices */
+.tb{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:8px var(--pad);border-bottom:1px solid var(--rule);font-family:var(--ui)}
+.ctl{display:inline-flex;align-items:center;gap:10px}
+.ctl-l{font:600 14px/1 var(--ui);color:var(--ink)}
+.seg{display:inline-flex;border:1px solid var(--edge)}
+.seg button{border:0;background:none;color:var(--mid);font:600 14px/1 var(--ui);padding:0 12px;min-height:36px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--edge)}
+.seg button[aria-checked="true"]{background:var(--ink);color:var(--paper)}
+.seg button[aria-checked="false"]:hover{background:var(--band);color:var(--ink)}
+
+/* settings */
+.panel{position:absolute;z-index:30;top:0;left:calc(var(--pad) - 4px);width:470px;background:var(--paper);border:1px solid var(--ink);padding:0 18px 14px;box-shadow:0 10px 30px rgba(20,20,19,.08);font-family:var(--ui);overscroll-behavior:contain}
+.panel[hidden]{display:none}
+.ph-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;background:var(--paper);margin:0 -18px 10px;padding:8px 18px;border-bottom:1px solid var(--rule)}
+.pset{display:grid;gap:10px;margin:0 0 16px}
+.pset .ctl{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px}
+.pset .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
+.ph-head{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 6px}
+.chl{list-style:none;margin:0 0 14px;padding:0}
+.chl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:9px 0;border-top:1px solid var(--hair)}
+.chl label{display:flex;align-items:center;gap:9px;font:650 14.5px/1.25 var(--ui);cursor:pointer;min-height:32px}
+.chl input{width:18px;height:18px;margin:0;accent-color:var(--ink)}
+.chl .sub{grid-column:1;font:500 13px/1.4 var(--ui);color:var(--mid);padding-left:27px}
+.mv{display:inline-flex;grid-row:1/span 2;grid-column:2;align-self:start}
+.mv button{border:1px solid var(--edge);background:none;width:34px;height:32px;cursor:pointer;font:600 15px/1 var(--ui);color:var(--ink)}
+.mv button+button{margin-left:-1px}
+.mv button:disabled{color:var(--faint);border-style:dashed;cursor:default}
+.lost{font:500 13.5px/1.6 var(--ui);color:var(--mid);margin:0;padding:11px 0;border-top:1px solid var(--hair)}
+.lost b{color:var(--ink);font-weight:650}
+.tx-btn{border:0;background:none;padding:0;min-height:44px;font:600 13.5px/1 var(--ui);color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--edge);cursor:pointer}
+.tx-btn:hover{text-decoration-color:var(--ink)}
+.il{display:inline-block;min-height:0;min-width:44px;padding:13px 0 13px 16px;margin:-13px 0 -13px -16px;font-size:inherit;line-height:18px;text-align:right}
+.done{border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:600 14px/1 var(--ui);min-height:44px;min-width:44px;padding:0 18px;cursor:pointer}
+
+main.held{visibility:hidden}
+
+/* Aristotle's passage */
+.psg{background:var(--band);border-bottom:1px solid var(--rule);padding:10px var(--pad) 12px}
+.psg-h{display:flex;align-items:center;gap:12px;margin:0 0 4px;min-height:36px}
+.psg-h h1{font:650 14px/1.2 var(--ui)}
+.step{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--edge);background:var(--paper);font:600 13.5px/1 var(--ui);color:var(--ink);min-height:34px;padding:0 12px;cursor:pointer;white-space:nowrap}
+.step:hover{border-color:var(--ink)}
+.step:disabled{color:var(--faint);border-style:dashed;cursor:default}
+.pk{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:48px;align-items:start}
+.pk.one{grid-template-columns:minmax(0,1fr)}
+.gl{position:relative;font-size:17px;line-height:1.62;white-space:nowrap}
+.gl[role]{cursor:pointer}
+.gl .n{position:absolute;left:-52px;width:42px;text-align:right;font:500 12.5px/1 var(--ui);color:var(--faint);top:.62em}
+.gl .x{color:var(--faint)}
+.gl[role]:hover .m{text-decoration:underline;text-decoration-color:var(--edge);text-underline-offset:4px}
+.gl[data-hl="true"] .m,.sl[data-hl="true"] .m{background:var(--hl)}
+.gl[data-hl="true"] .n{color:var(--red)}
+.gl.sel .n{font-weight:700}
+.gl.sel .m{box-shadow:0 2px 0 var(--red)}
+.pe{margin:0;font-size:15.5px;line-height:1.58;color:var(--ink);max-width:760px}
+.ret{border:1px solid var(--ink);background:var(--paper);font:600 13.5px/1 var(--ui);min-height:36px;padding:0 12px;cursor:pointer;white-space:nowrap}
+
+/* the slim strip that keeps Aristotle's lines in view while reading (desktop) */
+.strip{position:fixed;left:0;right:0;top:var(--head);z-index:15;background:var(--band);border-bottom:1px solid var(--rule);padding:5px var(--pad) 6px;font-size:14.5px;line-height:1.4}
+.strip[hidden]{display:none}
+.sl{position:relative;white-space:nowrap}
+.sl .n{position:absolute;left:-46px;width:38px;text-align:right;font:500 12.5px/1.6 var(--ui);color:var(--faint)}
+.sl .x{color:var(--faint)}
+
+/* span chart */
+.cen{padding:16px var(--pad) 0}
+.crow{display:grid;grid-template-columns:180px minmax(0,1fr) 92px;column-gap:20px;align-items:start;border-top:1px solid var(--rule);padding:7px 0}
+.crow.ruler{border-top:0;padding:4px 0}
+.who{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:3px 0;min-width:0}
+.who .nm{display:flex;align-items:flex-start;gap:8px;font:700 13px/1.25 var(--ui);letter-spacing:.06em;text-transform:uppercase;overflow-wrap:anywhere}
+.who .nm .sw{margin-top:3px}
+.who .sb{font:500 13px/1.3 var(--ui);color:var(--mid);padding-left:17px}
+.map{display:grid;grid-auto-rows:28px;row-gap:4px;position:relative;min-width:0}
+.map .g{grid-row:1/-1;border-left:1px solid var(--hair)}
+.map .g.sel{background:rgba(243,226,164,.38)}
+.map .g:last-of-type{border-right:1px solid var(--hair)}
+.rc{font:600 13px/1 var(--ui);color:var(--faint);padding:0 0 0 6px;border-left:1px solid var(--hair);height:22px;display:flex;align-items:center}
+.rc.sel{color:var(--red)}
+.rcb{border:1px solid var(--edge);background:none;font:600 14.5px/1 var(--ui);height:44px;margin:0 1px;color:var(--ink);cursor:pointer;min-width:0}
+.rcb[aria-pressed="true"]{color:var(--red);font-weight:700;background:var(--hl)}
+.bar{position:relative;z-index:1;margin:0 3px;min-width:0;display:flex;align-items:center;gap:7px;border:1px solid var(--edge);border-left:3px solid var(--c);background:var(--chip);padding:0 8px;font:600 13px/1 var(--ui);color:var(--ink);text-align:left;white-space:nowrap;overflow:hidden;cursor:pointer}
+.bar span{flex:none}
+.bar .bl{display:flex;gap:6px;align-items:center;flex:0 1 auto;min-width:0;overflow:hidden;white-space:nowrap}
+.bar .ct{color:var(--mid);font-weight:500}
+.bar .lm{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;font:italic 400 13px/1 var(--rd);color:var(--mid)}
+.bl.f1 .ct,.bl.f2 .pg,.bl.f3 .ar{display:none}
+.bar:hover{border-color:var(--ink);border-left-color:var(--c)}
+.bar.cr{background:var(--paper);color:var(--mid);font-weight:500;border-left-color:var(--edge)}
+.bar.lo{background:var(--paper);border-style:dashed;border-left-style:solid}
+.bar.ph{background:var(--paper);border-style:dashed;color:var(--mid);font-weight:500}
+.bar.cur{background:var(--ink);color:var(--paper);border-color:var(--ink);border-left-color:var(--c)}
+.bar.cur .ct,.bar.cur .lm{color:#d9d8d2}
+.bar.cur.lo{border-color:#d9d8d2;border-left-color:var(--c)}
+.bar:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+.nn{grid-row:1;align-self:center;justify-self:start;position:relative;z-index:1;background:var(--paper);font:500 13px/1 var(--ui);color:var(--faint);padding:2px 6px;margin-left:2px;white-space:nowrap;max-width:calc(100% - 4px);overflow:hidden}
+.nn.all{grid-column:1/-1}
+.tog{justify-self:end;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--edge);background:none;min-height:34px;padding:0 10px;font:600 13.5px/1 var(--ui);cursor:pointer}
+.tog:hover{border-color:var(--ink)}
+.tog[aria-expanded="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.tog[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.also{list-style:none;border-top:1px solid var(--rule);padding:6px 0 0;margin:0;font:500 13.5px/1.6 var(--ui);color:var(--ink)}
+.also li{padding:11px 0}
+.also .q{color:var(--mid)}
+.key{margin:4px 0 0;font:500 13px/1.5 var(--ui);color:var(--faint)}
+.key .k-lo{border:1px dashed var(--edge);padding:0 4px}
+
+/* who comments on one line */
+.wc{border-top:2px solid var(--ink);padding:12px 0 6px;margin:0 0 18px;font-family:var(--ui)}
+.wc-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0 0 6px}
+.wc-h h2{font:700 12.5px/1.2 var(--ui);letter-spacing:.09em;text-transform:uppercase}
+.wc-h h2 b{color:var(--red)}
+.wc-h .gk{font:400 16px/1.4 var(--rd);flex:1 1 280px}
+.wl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:22px;font-family:var(--ui)}
+.wl li{display:contents}
+.wl li > *{padding:7px 0;border-top:1px solid var(--hair);font:500 14px/1.45 var(--ui)}
+.wl .nmw{font-weight:650}
+.wl .q{color:var(--mid)}
+.wl [lang]{font-family:var(--rd);font-style:italic}
+.clear{border:1px solid var(--ink);background:none;font:600 13.5px/1 var(--ui);min-height:36px;padding:0 12px;cursor:pointer}
+
+/* reading: columns on desktop, aligned by the line each note begins on */
+.rd{padding:22px var(--pad) 10px}
+.rd-empty{font:500 14px/1.5 var(--ui);color:var(--mid);border-top:2px solid var(--ink);padding:14px 0 0;margin:0}
+.notshown{font:500 14px/1.5 var(--ui);color:var(--mid);margin:0 0 14px}
+.cols{display:grid;gap:0 32px;align-items:start}
+.col{min-width:0;display:flex;flex-direction:column}
+.col-h{position:sticky;top:calc(var(--head) + var(--strip));z-index:5;background:var(--paper);border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);height:var(--colh);display:flex;align-items:center;gap:10px}
+.col-h h2{display:flex;align-items:center;gap:8px;font:700 13px/1.2 var(--ui);letter-spacing:.08em;text-transform:uppercase;flex:1;min-width:0}
+.x-btn{border:1px solid var(--edge);background:none;font:600 13px/1 var(--ui);min-height:28px;padding:0 10px;cursor:pointer}
+.cell{border-top:1px solid var(--hair)}
+.cell:empty{border-top-color:transparent}
+.cst{font:500 13.5px/1.45 var(--ui);color:var(--mid);margin:0;padding:12px 0}
+.col-end{font:500 13px/1.4 var(--ui);color:var(--faint);border-top:1px solid var(--rule);padding:10px 0 0;margin:0}
+.note{padding:14px 0 16px 12px;margin-left:-14px;border-left:2px solid transparent;scroll-margin-top:calc(var(--head) + var(--strip) + var(--colh) + 8px)}
+.note + .note{border-top:1px solid var(--rule)}
+.note.cur{border-left-color:var(--ink)}
+.nwho{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font:700 12.5px/1.3 var(--ui);letter-spacing:.08em;text-transform:uppercase;margin:0 0 4px}
+.nwho .bv{margin-left:auto;display:inline-block;padding:6px 0 18px 16px;margin-top:-6px;margin-bottom:-18px;font:600 13.5px/20px var(--ui);letter-spacing:0;text-transform:none}
+.nwho .nc{font-weight:600;letter-spacing:0;text-transform:none;color:var(--mid);font-size:13.5px}
+.meta{font:600 13px/1.45 var(--ui);color:var(--mid);margin:0 0 6px}
+.meta .r{color:var(--ink)}
+.meta .came{color:var(--red)}
+.lem{font-size:17.5px;line-height:1.4;color:var(--red);margin:0 0 4px}
+.lem[lang="la"]{font-style:italic}
+.lv{text-decoration:underline solid var(--red);text-decoration-thickness:1px;text-underline-offset:6px}
+.lemn{font:500 13px/1.4 var(--ui);color:var(--mid);margin:0 0 4px}
+.cmp .lem{font-size:15.5px}
+.txt{margin-top:10px}
+.txt p{margin:0 0 .75em}
+.tw{position:relative;margin:6px 0 0}
+.tw.tg{font-size:16.5px;line-height:1.66}
+.tw.te{font-size:16px;line-height:1.62}
+.tw .txt p{margin:0}
+.rif{position:relative;display:flex;margin:-22px 0 0 auto;height:44px;min-width:44px;border:0;background:none;padding:0;align-items:flex-end;cursor:pointer}
+.rif span{display:block;box-sizing:border-box;height:22px;border:1px solid var(--edge);background:var(--paper);font:600 14px/20px var(--ui);color:var(--ink);padding:0 10px}
+.rif:hover span{border-color:var(--ink)}
+.txt.short{display:block;margin-top:0;height:6lh;overflow:hidden;padding-left:.25em;margin-left:-.25em;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 1.2lh),rgba(0,0,0,.14));mask-image:linear-gradient(to bottom,#000 calc(100% - 1.2lh),rgba(0,0,0,.14))}
+.g{font-size:16.5px;line-height:1.66;overflow-wrap:break-word}
+.e{font-size:16px;line-height:1.62;overflow-wrap:break-word}
+.tl{font:500 13px/1.3 var(--ui);color:var(--mid);margin:0 0 4px!important}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
+.lo-msg{font:500 14px/1.5 var(--ui);color:var(--mid);margin:8px 0 0}
+.more{display:inline-flex;align-items:center;border:1px solid var(--edge);background:none;font:600 14px/1 var(--ui);min-height:44px;padding:0 14px;margin:4px 0 6px;cursor:pointer}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin-top:4px;font:500 13px/1.4 var(--ui);color:var(--mid)}
+.foot a{font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.reps{margin:10px 0 0;padding:10px 0 0;border-top:1px dotted var(--rule);font:500 13.5px/1.5 var(--ui);color:var(--ink)}
+.reps p{margin:0 0 4px}
+.reps b{font-weight:650}
+.quotes{font:500 13.5px/1.6 var(--ui);color:var(--mid);margin:12px 0 2px}
+.qref{display:inline-block;border:0;background:none;padding:6px 0 18px;margin:-6px 0 -18px;font:inherit;color:var(--red);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* next / previous passage */
+.nx{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px var(--pad) 40px;border-top:2px solid var(--ink);padding-top:14px}
+.nx button{display:block;text-align:left;border:0;background:none;padding:6px 0;cursor:pointer;min-height:44px}
+.nx .k{display:block;font:650 14px/1.3 var(--ui);color:var(--ink)}
+.nx .q{display:block;font-size:16px;line-height:1.45;margin:4px 0 2px}
+.nx .c{display:block;font:500 13px/1.4 var(--ui);color:var(--mid)}
+.nx .r{text-align:right;grid-column:2}
+.nx button:hover .k{text-decoration:underline;text-underline-offset:3px}
+
+/* phone reading: one stream by Aristotle line */
+.grp{margin:0 -16px;padding:0 16px 8px;scroll-margin-top:var(--head)}
+.lg{position:sticky;top:var(--head);z-index:6;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:2px;background:var(--band);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:3px 6px;margin:0 -16px}
+.lgt{margin:0;min-height:44px;border:0;background:none;text-align:left;font:400 15.5px/1.35 var(--rd);color:var(--ink);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;padding:.3em 0 0 .2em;cursor:pointer}
+.lgn{font:650 13px/1 var(--ui);color:var(--red)}
+.stp{min-width:44px;min-height:44px;border:0;background:none;font:600 20px/1 var(--ui);color:var(--ink);cursor:pointer;padding:0 8px}
+.stp.wide{font-size:13.5px;white-space:nowrap}
+.pw{list-style:none;margin:10px 0 2px;padding:0;font:500 14px/1.45 var(--ui);color:var(--mid)}
+.pw li{padding:11px 0}
+.pw b{color:var(--ink);font-weight:650}
+.pw [lang]{font-family:var(--rd);font-style:italic}
+.phone-only{display:none}
+
+@media (max-width:1200px){:root{--pad:52px}.crow{grid-template-columns:160px minmax(0,1fr) 88px}.gl{font-size:15.5px;line-height:1.55}.gl .n{left:-48px;width:40px}.pe{font-size:14.5px;line-height:1.5}.pk{column-gap:32px}}
+@media (max-width:1100px){.rh-m{display:none}}
+
+/* phone */
+@media (max-width:700px){
+  :root{--pad:16px;--head:48px}
+  .desk-only{display:none!important}
+  .phone-only{display:revert}
+  .rh{height:var(--head);padding:0 6px 0 10px;gap:6px}
+  .rh .flip{min-height:44px;padding:0 10px;font-size:14px;min-width:0;flex:0 1 auto}
+  .set{padding:0 10px}
+  .panel{position:fixed;top:0;bottom:0;left:0;right:0;width:auto;overflow:auto;border:0;box-shadow:none;padding:0 16px 16px}
+  .ph-top{margin:0 -16px 10px;padding:4px 16px}
+  .lab{font-size:13px}
+  .psg{padding:10px 16px 12px 54px}
+  .psg-h{margin-left:-38px;min-height:28px}
+  .psg-h h1{font-size:13px}
+  .gl{white-space:normal;font-size:17px;line-height:1.48;padding:1px 0}
+  .gl .n{left:-50px;width:42px;top:.65em}
+  .pk{grid-template-columns:minmax(0,1fr);row-gap:8px}
+  .pe{font-size:15.5px;line-height:1.5}
+  .cen{padding:12px 16px 0}
+  .crow{grid-template-columns:minmax(0,1fr);padding:6px 0 8px;row-gap:4px}
+  .crow.ruler{padding:0 0 4px}
+  .who{padding:0}
+  .who .sb{display:none}
+  .pg{display:none}
+  .bar{margin:0 1px;padding:0 5px;gap:4px}
+  .bar .lm{display:none}
+  .map{grid-auto-rows:44px;row-gap:4px}
+  .nn{padding-left:4px}
+  .also{font-size:14px}
+  .rd{padding:0 16px}
+  .seg button{min-height:44px;padding:0 12px;font-size:14.5px}
+  .tx-btn{font-size:14px}
+  .clear{min-height:44px;font-size:14px}
+  .quotes{font-size:14px}
+  .foot{font-size:14px}
+  .meta,.lemn,.tl{font-size:13.5px}
+  .chl label{min-height:44px;font-size:15.5px}
+  .chl .sub{font-size:13.5px}
+  .mv button{width:44px;height:44px}
+  .lost{font-size:14px}
+  .wl{grid-template-columns:minmax(0,1fr)}
+  .wl li{display:block;border-top:1px solid var(--hair);padding:7px 0}
+  .wl li > *{border:0;padding:0;display:block;font-size:14.5px}
+  .note{margin-left:-8px;padding-left:6px;scroll-margin-top:calc(var(--head) + 58px)}
+  .lem{font-size:16.5px}
+  .g{font-size:17px}.e{font-size:16.5px}
+  .tw.tg{font-size:17px}.tw.te{font-size:16.5px}
+  .txt.short{height:2lh;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - .75lh),rgba(0,0,0,.3));mask-image:linear-gradient(to bottom,#000 calc(100% - .75lh),rgba(0,0,0,.3))}
+  .lem{margin-bottom:1px}
+  .note{padding-top:6px;padding-bottom:4px}
+  .tw{margin-top:2px}
+  .rif{height:44px}
+  .nwho{line-height:1.2}
+  .meta{line-height:1.35}
+  .note .meta{margin-bottom:3px}
+  .nwho{margin-bottom:2px}
+  .quotes{margin-top:8px}
+  .nx{margin:24px 16px 40px;grid-template-columns:1fr}
+  .nx .r{text-align:left;grid-column:1}
+  .step{min-height:44px;min-width:44px;padding:0 14px;font-size:18px}
+  .psg-h .ret{display:none}
+  .ret{min-height:44px}
+}
+@media (max-width:360px){.rh .flip{padding:0 8px;font-size:13.5px}.set{padding:0 8px;font-size:13.5px}.gl{font-size:16px;line-height:1.42}.psg{padding-left:52px}.psg-h{margin-left:-36px}.gl .n{left:-49px;width:42px}.also li{padding:9px 0}.also li:has(button){padding:11px 0}}
+@media print{.rh,.tb,.tog,.x-btn,.nx,.strip{display:none!important}.col-h{position:static}}
+</style>
+</head>
+<body>
+<header class="rh">
+  <span class="rh-w desk-only">De anima</span>
+  <span class="rh-ch desk-only" id="rhch"></span>
+  <span class="rh-m desk-only">Comparing commentaries</span>
+  <span class="sp desk-only"></span>
+  <a class="flip" id="back" href="#" data-test="back"></a>
+  <span class="sp phone-only"></span>
+  <button class="set phone-only" type="button" id="nextTop" data-test="next-passage"></button>
+  <button class="set phone-only" type="button" id="optBtn" data-test="settings" aria-expanded="false" aria-controls="panel">Settings</button>
+</header>
+<div class="tb desk-only" id="tb"></div>
+<div class="panel" id="panel" hidden role="dialog" aria-modal="true" aria-label="Settings"></div>
+<div class="strip desk-only" id="strip" hidden aria-hidden="true"></div>
+<main>
+  <section class="psg" id="psg" data-test="passage"></section>
+  <section class="cen" id="cen" data-test="chart"></section>
+  <section class="rd" id="rd" data-test="reading"></section>
+  <nav class="nx" id="nx" aria-label="Passages"></nav>
+  <div id="spacer"></div>
+</main>
+
+<script src="../../data/commentary.js"></script>
+<script>
+(function(){
+const D = window.DATA, A = D.aristotle;
+/* core */
+// Shared by D (one commentary read as a book) and B (commentaries compared), byte-identical in both pages.
+// Pure functions over the data: Bekker numbers, ranges, citations, commentators, units, reports, lemma check.
+// No DOM, no page state. Use: const {num, rng, UNITS, ...} = CORE;
+const CORE = (function (DATA) {
+  const A = DATA.aristotle;
+
+  /* ---------- Bekker numbers and ranges ---------- */
+  function parse(loc) { const m = /^(\d+)([ab])(\d+)$/.exec(loc || ''); return m ? {pg: +m[1], col: m[2], ln: +m[3]} : null; }
+  function num(loc) { const p = parse(loc); return p ? p.pg * 2000 + (p.col === 'b' ? 1000 : 0) + p.ln : 0; }
+  const LINES = A.lines.map(l => Object.assign({n: num(l.loc)}, l));
+  const lineAt = n => LINES.find(l => l.n === n) || null;
+  const locOf = n => { const l = lineAt(n); return l ? l.loc : ''; };
+  // a range written short: 402a1–4, 402a10–b2, 402a1
+  function rng(f, t) {
+    if (!t || f === t) return f;
+    const a = parse(f), b = parse(t);
+    if (a && b && a.pg === b.pg && a.col === b.col) return f + '–' + b.ln;
+    if (a && b && a.pg === b.pg) return f + '–' + b.col + b.ln;
+    return f + '–' + t;
+  }
+  // a line without its page: a4
+  const shortLoc = loc => { const p = parse(loc); return p ? p.col + p.ln : loc; };
+
+  /* ---------- citations: "1,—2,—" in the data means the line numbers are not yet checked ---------- */
+  function citeInfo(cite) {
+    const c = cite || '';
+    return {full: c.replace(/(\d+),—(\d+),—/, 'pp. $1–$2').replace(/(\d+),—/g, 'p. $1'), unchecked: /,—/.test(c)};
+  }
+  // the citation in full, with the caution: "In De an. pp. 1–2 (Heinze), line numbers to be checked"
+  function citeText(cite) { const ci = citeInfo(cite); return ci.full + (ci.unchecked ? ', line numbers to be checked' : ''); }
+  // the citation without the work, keeping the caution short: "21,8", "n. 3–6", "pp. 1–2, lines unchecked"
+  function citeShort(cite) {
+    const ci = citeInfo(cite);
+    let c = ci.full.replace(/^In De an\.\s*/, '').replace(/\s*\([^)]*\)\s*$/, '');
+    const n = c.indexOf('n.'); if (n > 0) c = c.slice(n);
+    return c + (ci.unchecked ? ', lines unchecked' : '');
+  }
+
+  /* ---------- commentators ---------- */
+  const CM = {}; DATA.commentators.forEach(c => { CM[c.id] = c; });
+  const LIVE = DATA.commentators.filter(c => !c.lost).map(c => c.id);
+  const LOST = DATA.commentators.filter(c => c.lost).map(c => c.id);
+  const nameOf = id => CM[id] ? CM[id].name : String(id).replace(/-/g, ' ').replace(/^./, s => s.toUpperCase());
+  const editorOf = c => { const m = /ed\.\s*([A-Z][\w-]+)/.exec((c && c.edition) || ''); return m ? m[1] : ''; };
+  const langOf = c => c && c.lang === 'la' ? 'la' : 'grc';
+
+  /* ---------- units: a note, or one part of a paraphrase with parts (them-1-p2) ---------- */
+  const UNITS = [];
+  DATA.notes.forEach(n => {
+    if (n.parts && n.parts.length) n.parts.forEach((pt, k) => UNITS.push({
+      id: n.id + '-p' + (k + 1), note: n, by: n.by, from: pt.from, to: pt.to,
+      orig: pt.orig != null ? pt.orig : (k === 0 ? n.orig : null),
+      en: pt.en != null ? pt.en : (k === 0 ? n.en : null),
+      part: k + 1, nparts: n.parts.length, status: n.status
+    }));
+    else UNITS.push({id: n.id, note: n, by: n.by, from: n.from, to: n.to, orig: n.orig, en: n.en, status: n.status});
+  });
+  UNITS.forEach((u, i) => { u.f = num(u.from); u.t = num(u.to); u.i = i; });
+  const UBY = {}; UNITS.forEach(u => { UBY[u.id] = u; });
+  const unitsOf = cid => UNITS.filter(u => u.by === cid);
+  const overlaps = (u, f, t) => u.f <= t && u.t >= f;
+  const hasText = u => u.status !== 'lemma-only' && !!(u.orig || u.en);
+  // a note id or a unit id; a paraphrase's id gives its first part
+  function findUnit(id) {
+    if (!id) return null;
+    if (UBY[id]) return UBY[id];
+    const n = DATA.notes.find(x => x.id === id);
+    return n ? UNITS.find(u => u.note === n) || null : null;
+  }
+  // where commentator cid stands at line n: his note covering n that starts latest (ties: first in his book);
+  // if none covers it, his first note after it; failing that, his last. para: his paraphrase running through n, if any.
+  function placeOf(cid, n) {
+    const us = unitsOf(cid);
+    if (!us.length) return {u: null, covers: false, para: null};
+    const cov = us.filter(u => u.f <= n && u.t >= n);
+    const para = DATA.notes.find(x => x.by === cid && x.parts && num(x.from) <= n && num(x.to) >= n) || null;
+    if (cov.length) return {u: cov.reduce((a, b) => b.f > a.f ? b : a), covers: true, para};
+    return {u: us.find(u => u.f > n) || us[us.length - 1], covers: false, para};
+  }
+
+  /* ---------- reports of other readers ---------- */
+  // reports belong to a note; a paraphrase's reports are shown with its first part
+  const reportsIn = u => (u.note.reports && !(u.part > 1)) ? u.note.reports : [];
+  const reporterOf = of => UNITS.find(u => reportsIn(u).some(r => r.of === of)) || null;
+  const reportOf = (u, of) => reportsIn(u).find(r => r.of === of) || null;
+  // "reported by Philoponus 21,8, who cites Plutarch": the source is the data's reports[].via, never the translation
+  function reportedBy(u, r) {
+    return `reported by ${nameOf(u.by)} ${citeShort(u.note.cite)}` + (r && r.via ? `, who cites ${r.via}` : '');
+  }
+  // the paragraph of the note that names the reported reader (1-based; 0 if not found). Location only.
+  function reportPara(u, of) {
+    const key = nameOf(of).split(/\s+/)[0], ps = (u.en || '').split(/\n\s*\n/);
+    return ps.findIndex(p => p.includes(key)) + 1;
+  }
+
+  /* ---------- words ---------- */
+  const norm = w => String(w).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ς/g, 'σ').replace(/[’'ʼ]/g, '');
+  const WORD = /[\p{L}\p{M}’ʼ']+/gu;
+  function toks(s) {
+    const out = []; let m; WORD.lastIndex = 0;
+    while ((m = WORD.exec(s || ''))) out.push({w: m[0], k: norm(m[0]), el: /[’'ʼ]$/.test(m[0]), i: m.index, j: m.index + m[0].length});
+    return out;
+  }
+  // the same word: equal, or an elided form of it (δ’ for δέ), or with movable nu (ἔστιν for ἔστι)
+  const same = (a, b) => a.k === b.k || (a.el && b.k.startsWith(a.k)) || (b.el && a.k.startsWith(b.k)) || a.k + 'ν' === b.k || b.k + 'ν' === a.k;
+
+  // the lemma checked against the lines of the note's own range (one line either side, for a word split at a line end).
+  // No word alignment: each part of the lemma (between "…") is walked along the text, each word looked for at most
+  // two words ahead. Returns the lemma's words with variant = true where they differ from the text, and the text's
+  // matched words by line (hits[loc] = token indexes), or null for a note without a Greek lemma.
+  function lemmaCheck(u) {
+    const lem = u.note.lemma;
+    if (!lem || langOf(CM[u.by]) !== 'grc') return null;
+    const text = [];
+    LINES.filter(l => l.n >= u.f - 1 && l.n <= u.t + 1).forEach(l => toks(l.gr).forEach((t, k) => text.push(Object.assign({loc: l.loc, k2: k}, t))));
+    const words = [];
+    let pos = 0, from = 0;
+    lem.split('…').forEach(seg => {
+      const st = toks(seg).map(t => Object.assign({}, t, {i: t.i + pos, j: t.j + pos}));
+      pos += seg.length + 1;
+      if (!st.length) return;
+      const walk = s => {
+        let p = s; const m = [];
+        st.forEach(w => { let q = -1; for (let d = 0; d < 3 && p + d < text.length; d++) if (same(w, text[p + d])) { q = p + d; break; } m.push(q); if (q >= 0) p = q + 1; });
+        return m;
+      };
+      let best = null, bestN = -1;
+      for (let s = from; s < text.length; s++) { const m = walk(s), k = m.filter(x => x >= 0).length; if (k > bestN) { best = m; bestN = k; } }
+      if (!best || bestN <= 0) { st.forEach(w => words.push(Object.assign(w, {variant: false, hit: -1}))); return; }
+      const out = st.map((w, x) => Object.assign(w, {variant: best[x] < 0, hit: best[x]}));
+      // a gap in the text between two matched words: a word left out (mark both sides) or moved (mark the one before)
+      let prev = -1;
+      out.forEach((w, x) => {
+        if (w.hit < 0) return;
+        if (prev >= 0 && w.hit > out[prev].hit + 1) {
+          const between = out.slice(prev + 1, x).some(v => v.hit < 0);
+          if (!between) {
+            const skipped = text.slice(out[prev].hit + 1, w.hit), loose = out.filter(v => v.hit < 0);
+            const moved = skipped.some(t => loose.some(v => v.k.slice(0, 5) === t.k.slice(0, 5)));
+            out[prev].variant = true; if (!moved) w.variant = true;
+          }
+        }
+        prev = x;
+      });
+      out.forEach(w => words.push(w));
+      from = Math.max(...out.map(w => w.hit)) + 1;
+    });
+    const hits = {};
+    words.forEach(w => { if (w.hit >= 0) { const t = text[w.hit]; (hits[t.loc] = hits[t.loc] || new Set()).add(t.k2); } });
+    return {words, hits};
+  }
+
+  return {A, parse, num, LINES, lineAt, locOf, rng, shortLoc, citeInfo, citeText, citeShort, CM, LIVE, LOST, nameOf, editorOf, langOf,
+    UNITS, UBY, unitsOf, overlaps, hasText, findUnit, placeOf, reportsIn, reporterOf, reportOf, reportedBy, reportPara,
+    norm, toks, same, lemmaCheck};
+})(window.DATA);
+/* /core */
+
+const {parse, num, rng, citeInfo, citeText, citeShort: coreCite, locOf, CM, LIVE, nameOf, UNITS, UBY, lemmaCheck} = CORE;
+const BOOK = '../D/index.html';
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const mq = matchMedia('(max-width:700px)'), narrow = matchMedia('(max-width:339px)');
+const phone = () => mq.matches;
+const pgWrap = s => { const p = /^(\d+)/.exec(s); return p ? `<span class="pg">${p[1]}</span>` + s.slice(p[1].length) : s; };
+const shortCite = cite => coreCite(cite);          // "21,8", "pp. 1–2, lines unchecked"
+const citeShort = cite => esc(coreCite(cite));
+const citeFull = cite => esc(citeText(cite));
+
+/* ---------- commentators ---------- */
+const theName = id => CM[id] ? CM[id].name : 'the ' + id.replace(/-/g, ' ');
+const transLabel = c => c.lang === 'la' ? 'Draft translation' : 'AI translation';
+const shortKind = c => c.lang === 'la' ? 'Latin, on Moerbeke' : (c.kind || '').split(';')[0];
+const REPORTS = []; D.notes.forEach(n => (n.reports || []).forEach(r => REPORTS.push({of: r.of, via: r.via || null, what: r.what, note: n})));
+
+/* ---------- passages ---------- */
+const P = A.sentences.map((s, i) => { const f = num(s.from), t = num(s.to); return Object.assign({}, s, {i, f, t, lines: A.lines.filter(l => num(l.loc) >= f && num(l.loc) <= t)}); });
+// a line two passages share belongs to the passage that opens on it
+const passageOfLine = n => { let k = -1; P.forEach(p => { if (n >= p.f && n <= p.t) k = p.i; }); return k; };
+
+/* ---------- units ---------- */
+UNITS.forEach(u => { let h = -1; P.forEach(p => { if (u.f >= p.f && u.f <= p.t) h = p.i; }); if (h < 0) h = P.findIndex(p => u.t >= p.f); u.home = h; });
+const PH = {};
+// the lines a commentator's notes are held for in this reader
+const HELD = {}; LIVE.forEach(cid => { const ns = D.notes.filter(n => n.by === cid); if (ns.length) HELD[cid] = {f: Math.min(...ns.map(n => num(n.from))), t: Math.max(...ns.map(n => num(n.to))), from: ns.map(n => n.from).sort((a, b) => num(a) - num(b))[0], to: ns.map(n => n.to).sort((a, b) => num(b) - num(a))[0]}; });
+const held = (cid, n) => HELD[cid] && n >= HELD[cid].f && n <= HELD[cid].t;
+
+function rel(u, p){ return u.ph ? 'ph' : u.home < p.i ? 'up' : u.home > p.i ? 'down' : 'home'; }
+function unitsIn(p, cid){
+  const out = UNITS.filter(u => u.by === cid && (u.home === p.i || (u.home < p.i && u.t >= p.f) || (u.home > p.i && u.f <= p.t)));
+  D.notes.filter(n => n.by === cid && n.parts).forEach(n => {
+    const own = out.filter(u => u.note === n);
+    if (num(n.from) <= p.t && num(n.to) > p.f && !own.some(u => u.home === p.i)) {
+      const lo = Math.max(num(n.from), p.f, ...own.filter(u => u.home < p.i).map(u => u.t + 1));
+      const hi = Math.min(num(n.to), p.t, ...own.filter(u => u.home > p.i).map(u => u.f - 1));
+      const id = n.id + '-ph' + p.i;
+      if (!PH[id]) PH[id] = {id, ph: true, note: n, by: cid, f: lo, t: hi, home: p.i};
+      if (lo <= hi) out.push(PH[id]);
+    }
+  });
+  const order = {up: 0, home: 1, ph: 1, down: 2};
+  return out.sort((a, b) => order[rel(a, p)] - order[rel(b, p)] || a.f - b.f || a.t - b.t);
+}
+const touches = (u, n) => u.f <= n && n <= u.t;
+const reportsAt = (p, ids) => REPORTS.filter(r => passageOfLine(num(r.note.from)) === p.i && ids.concat(hiddenInOrder()).includes(r.note.by));
+
+/* ---------- lemma: words that differ from Aristotle's text are marked (the shared lemmaCheck) ---------- */
+function lemmaHTML(u){
+  const lem = u.note.lemma, chk = lemmaCheck(u);
+  if (!chk) return esc(lem);
+  let out = '', at = 0;
+  chk.words.forEach(w => { if (!w.variant) return; out += esc(lem.slice(at, w.i)) + `<span class="lv" data-test="lemma-variant" title="Not as in Aristotle’s text here">${esc(lem.slice(w.i, w.j))}</span>`; at = w.j; });
+  return out + esc(lem.slice(at));
+}
+
+/* ---------- state ---------- */
+const DEFAULT_CHOSEN = LIVE.filter(id => !CM[id].later);
+const S = {};
+let arrival = null;   // {id} when the page opens on a note, or {at, off} when it reopens where it was
+function load(){
+  Object.assign(S, {p: 0, order: LIVE.slice(), chosen: DEFAULT_CHOSEN.slice(), open: [], ar: phone() ? 'gr' : 'both', cm: 'both',
+    len: phone() ? 'short' : 'full', from: UNITS[0].id, cur: null, exp: [], line: null, ret: null});
+  let storedOrder = false;
+  try { const j = JSON.parse(localStorage.getItem('compare-b7') || 'null');
+    if (j && j.phone === phone()) { ['order', 'chosen', 'ar', 'cm', 'len'].forEach(k => { if (j[k] != null) S[k] = j[k]; }); storedOrder = !!j.order; }
+  } catch (e) {}
+  S.order = S.order.filter(id => LIVE.includes(id)).concat(LIVE.filter(id => !S.order.includes(id)));
+  S.chosen = S.chosen.filter(id => LIVE.includes(id));
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('c')) S.chosen = h.get('c').split(',').filter(id => LIVE.includes(id));
+  if (h.get('order')) { const o = h.get('order').split(',').filter(id => LIVE.includes(id)); S.order = o.concat(LIVE.filter(id => !o.includes(id))); }
+  ['ar', 'cm', 'len'].forEach(k => { if (h.get(k)) S[k] = h.get(k); });
+  const nid = h.get('note') || h.get('from');
+  if (nid && UBY[nid]) S.from = nid;
+  else if (nid && UNITS.some(u => u.note.id === nid)) S.from = UNITS.find(u => u.note.id === nid).id;
+  else if (h.get('by') && LIVE.includes(h.get('by'))) S.from = (UNITS.find(u => u.by === h.get('by')) || UNITS[0]).id;
+  if (!S.chosen.length) S.chosen = DEFAULT_CHOSEN.slice();
+  const fu = UBY[S.from];
+  S.fromBy = fu.by;
+  if (!S.chosen.includes(fu.by)) S.chosen = S.chosen.concat(fu.by);
+  if (!storedOrder && !h.get('order')) S.order = [fu.by].concat(S.order.filter(id => id !== fu.by));
+  S.p = h.get('p') ? Math.max(0, Math.min(P.length - 1, (+h.get('p') || 1) - 1)) : fu.home;
+  if (h.get('l')) { const n = num(h.get('l')); if (P[S.p].lines.some(l => num(l.loc) === n)) S.line = n; }
+  if (h.get('exp')) S.exp = h.get('exp').split(',').filter(id => UBY[id]);
+  const p = P[S.p], lang = CM[fu.by].lang;
+  const partner = S.order.filter(cid => S.chosen.includes(cid) && cid !== fu.by && UNITS.some(u => u.by === cid && u.f <= fu.t && u.t >= fu.f));
+  void lang;
+  S.open = h.get('open') != null ? h.get('open').split(',').filter(id => LIVE.includes(id)) : [fu.by].concat(partner);
+  if ((h.get('note') || h.get('by')) && !S.open.includes(fu.by)) S.open = [fu.by].concat(S.open);
+  S.cur = h.get('cur') && UBY[h.get('cur')] ? h.get('cur') : (fu.home === S.p ? fu.id : null);
+  arrival = h.get('at') && UBY[h.get('at')] ? {at: h.get('at'), off: +h.get('off') || 0} : (h.get('note') || h.get('by')) && fu.home === S.p ? {id: fu.id} : null;
+}
+function save(){
+  try { localStorage.setItem('compare-b7', JSON.stringify({order: S.order, chosen: S.chosen, ar: S.ar, cm: S.cm, len: S.len, phone: phone()})); } catch (e) {}
+  const h = new URLSearchParams();
+  h.set('p', S.p + 1); if (S.line) h.set('l', locOf(S.line));
+  h.set('c', S.chosen.join(',')); h.set('order', S.order.join(','));
+  if (!phone()) h.set('open', S.open.join(','));   // columns exist only on the wider layout
+  h.set('ar', S.ar); h.set('cm', S.cm); h.set('len', S.len);
+  if (S.exp.length) h.set('exp', S.exp.join(','));
+  h.set('from', S.from); if (S.cur) h.set('cur', S.cur);
+  if (S.at) { h.set('at', S.at); h.set('off', S.off); }
+  try { history.replaceState(null, '', '#' + h.toString()); } catch (e) {}
+}
+const chosenInOrder = () => S.order.filter(id => S.chosen.includes(id));
+const hiddenInOrder = () => S.order.filter(id => !S.chosen.includes(id));
+const openInOrder = () => chosenInOrder().filter(id => S.open.includes(id) && unitsIn(P[S.p], id).length);
+// ↑ and ↓ notes are drawn in the chart; in the reading they appear only for a picked line
+const shown = (p, cid) => unitsIn(p, cid).filter(u => S.line == null ? ['home', 'ph'].includes(rel(u, p)) : touches(u, S.line));
+const bookUrl = u => `${BOOK}#by=${encodeURIComponent(u.by)}&note=${encodeURIComponent(u.id)}&cm=${S.cm}&ar=${S.ar}`;
+
+/* ---------- header, toolbar, settings ---------- */
+function renderHeader(){
+  const u = UBY[S.from], ci = citeInfo(u.note.cite);
+  const what = ci.unchecked ? rng(u.from, u.to) : shortCite(u.note.cite);
+  const label = `${nameOf(u.by)} ${what}${u.part ? `, part ${u.part}` : ''}`;
+  $('rhch').innerHTML = `${esc(A.book)}.${esc(A.chapter)} <i>${esc(A.chapterTitle)}</i>`;
+  const back = $('back');
+  back.href = bookUrl(u);
+  back.dataset.book = u.id;
+  back.textContent = phone() ? (narrow.matches ? '‹ Back' : `‹ ${label}`) : `Back to ${label}`;
+  back.setAttribute('aria-label', `Back to ${label} in the book view`);
+  const b = P[S.p + 1], nt = $('nextTop');
+  nt.hidden = !b;
+  if (b) { nt.textContent = `${rng(b.from, b.to).replace(/^\d+/, '')} ›`; nt.setAttribute('aria-label', `Next passage, ${rng(b.from, b.to)}`); nt.dataset.go = '1'; }
+}
+function seg(key, label, opts, test){
+  return `<div class="ctl"><span class="ctl-l" id="l-${key}">${label}</span><div class="seg" role="radiogroup" aria-labelledby="l-${key}"${test ? ` data-test="${test}"` : ''}>` +
+    opts.map(([v, t]) => `<button type="button" role="radio" data-set="${key}" data-val="${v}" aria-checked="${S[key] === v}" tabindex="${S[key] === v ? 0 : -1}"${key === 'cm' ? ` data-test="cm-choice" data-value="${v}"` : ''}>${t}</button>`).join('') + `</div></div>`;
+}
+const SEG_AR = () => seg('ar', 'Aristotle', [['gr', 'Greek'], ['both', 'Both'], ['en', 'English']]);
+const SEG_CM = () => seg('cm', 'Notes', [['orig', 'Original'], ['both', 'Both'], ['en', 'English']]);
+const SEG_LEN = () => seg('len', 'Long notes', [['full', 'In full'], ['short', 'First lines']], 'len');
+function renderToolbar(){
+  $('tb').innerHTML = `<button class="mb" type="button" id="chBtn" data-test="settings" aria-expanded="${!$('panel').hidden}" aria-controls="panel">Commentators: <b>${S.chosen.length} of ${LIVE.length}</b><svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>` + SEG_AR() + SEG_CM();
+}
+function reportLine(r, where){
+  // "reported by Philoponus 21,8, who cites Plutarch, on 402a1"
+  return `reported by ${esc(nameOf(r.note.by))} <button type="button" class="tx-btn il" data-goto="${r.note.id}" data-rp="1" aria-label="${esc(nameOf(r.note.by))} ${esc(shortCite(r.note.cite))}, his report of ${esc(theName(r.of))}${where ? ', ' + where : ''}">${esc(shortCite(r.note.cite))}</button>${r.via ? `, who cites ${esc(r.via)}` : ''}`;
+}
+function renderPanel(){
+  const ord = S.order;
+  const items = ord.map((id, k) => { const c = CM[id];
+    return `<li><label><input type="checkbox" data-ch="${id}" ${S.chosen.includes(id) ? 'checked' : ''}><span class="sw" style="background:${c.color}"></span>${esc(c.name)}</label>
+      <span class="mv"><button type="button" data-mv="${id}" data-d="-1" ${k === 0 ? 'disabled' : ''} aria-label="Move ${esc(c.name)} up">↑</button><button type="button" data-mv="${id}" data-d="1" ${k === ord.length - 1 ? 'disabled' : ''} aria-label="Move ${esc(c.name)} down">↓</button></span>
+      <span class="sub">${esc(c.dates)} · ${esc(c.kind)}</span></li>`; }).join('');
+  const readers = [...new Set(REPORTS.map(r => r.of))].map(of => { const c = CM[of];
+    return REPORTS.filter(r => r.of === of).map(r => `<p class="lost"><b>${esc(nameOf(of))}</b>${c ? `, ${esc(c.dates)}. Commentary lost` : ''}: ${reportLine(r, 'in Settings')}, on ${rng(r.note.from, r.note.to)}.</p>`).join(''); }).join('');
+  $('panel').innerHTML = `<div class="ph-top"><p class="lab">Settings</p><button class="done" type="button" data-act="done" data-test="settings-close">Close</button></div>
+    <div class="pset">${phone() ? SEG_AR() + SEG_CM() : ''}${SEG_LEN()}</div>
+    <div class="ph-head"><p class="lab">Commentators and order</p><button class="tx-btn" type="button" data-act="oldest">Oldest first</button></div>
+    <ul class="chl">${items}</ul>${readers}`;
+}
+
+/* ---------- Aristotle's passage ---------- */
+function lineParts(line, p){
+  let g = line.gr, pre = '', post = '';
+  if (line.loc === p.from) for (let k = 0; k < g.length; k++) { if (k === 0 || g[k - 1] === ' ') { const tail = g.slice(k).trim(); if (tail && p.gr.startsWith(tail)) { pre = g.slice(0, k); g = g.slice(k); break; } } }
+  if (line.loc === p.to) { const s = p.gr.replace(/\s*…\s*$/, ''); for (let k = g.length; k > 0; k--) { if (k === g.length || g[k] === ' ') { const head = g.slice(0, k).trim(); if (head && s.endsWith(head)) { post = g.slice(k); g = g.slice(0, k); break; } } } }
+  return [pre, g, post];
+}
+const lineHTML = (l, p, k, cls) => { const [pre, m, post] = lineParts(l, p); return `<span class="n">${k === 0 ? l.loc : parse(l.loc).ln}</span>${pre ? `<span class="x">${esc(pre)}</span>` : ''}<span class="m">${esc(m)}</span>${post ? `<span class="x">${esc(post)}</span>` : ''}`; };
+function retBtn(){ return S.ret && S.ret.p !== S.p ? `<button type="button" class="ret" data-act="ret">‹ Back to ${rng(P[S.ret.p].from, P[S.ret.p].to)}</button>` : ''; }
+function renderPassage(){
+  const p = P[S.p], pick = !phone();   // on the wider layout Aristotle's lines pick a line; on the phone the line row does
+  const greek = p.lines.map((l, k) => { const n = num(l.loc);
+    return `<div class="gl${S.line === n ? ' sel' : ''}" data-test="passage-line" data-line="${l.loc}" data-n="${n}"${pick ? ` role="button" tabindex="0" aria-pressed="${S.line === n}" aria-label="Who comments on ${l.loc}"` : ''}>${lineHTML(l, p, k)}</div>`; }).join('');
+  const showG = S.ar !== 'en', showE = S.ar !== 'gr';
+  $('psg').innerHTML = `<div class="psg-h"><h1 tabindex="-1">De anima <span data-test="passage-label">${rng(p.from, p.to)}<span class="desk-only"> · passage ${S.p + 1} of ${P.length}</span></span></h1><span class="sp"></span>${retBtn()}
+      <button class="step" type="button" data-go="-1" ${S.p === 0 ? 'disabled' : ''} aria-label="Previous passage">‹<span class="desk-only">&nbsp;Previous</span></button>
+      <button class="step" type="button" data-go="1" ${S.p === P.length - 1 ? 'disabled' : ''} aria-label="Next passage"><span class="desk-only">Next&nbsp;</span>›</button></div>
+     <div class="pk ${showG && showE ? '' : 'one'}">${showG ? `<div lang="grc">${greek}</div>` : ''}${showE ? `<p class="pe">${esc(p.en)}</p>` : ''}</div>`;
+  $('strip').innerHTML = `<div lang="grc">${p.lines.map((l, k) => `<div class="sl" data-n="${num(l.loc)}">${lineHTML(l, p, k)}</div>`).join('')}</div>`;
+}
+
+/* ---------- span chart ---------- */
+function tracks(units){ const ends = []; return units.map(u => { let k = ends.findIndex(e => e < u.f); if (k < 0) { k = ends.length; ends.push(0); } ends[k] = u.t; return k; }); }
+function colOf(p, n){ const k = p.lines.findIndex(l => num(l.loc) === n); return k < 0 ? (n < p.f ? 0 : p.lines.length - 1) : k; }
+function gridCells(p){ return p.lines.map((l, k) => `<span class="g${S.line === num(l.loc) ? ' sel' : ''}" style="grid-column:${k + 1}"></span>`).join(''); }
+function lemmaStart(n){ const w = (n.lemma || '').split(' '), cut = w.indexOf('…'), k = cut >= 0 && cut < 5 ? cut : 5; return n.lemma ? w.slice(0, k).join(' ') + (w.length > k ? ' …' : '') : ''; }
+function barHTML(p, u, k){
+  const c = CM[u.by], a = colOf(p, Math.max(u.f, p.f)), b = colOf(p, Math.min(u.t, p.t));
+  const n = u.note, r = rel(u, p), lo = u.status === 'lemma-only', cur = S.cur === u.id;
+  const pos = `grid-column:${a + 1}/${b + 2};grid-row:${k + 1};--c:${c.color}`;
+  const attrs = `type="button" data-test="bar" data-note-id="${u.id}" data-bar="${u.id}" data-by="${u.by}" data-f="${u.f}" data-t="${u.t}" tabindex="${u.id === tabBar ? 0 : -1}"`;
+  if (r === 'ph') return `<button ${attrs} class="bar ph" style="${pos}" aria-label="${esc(nameOf(u.by))}: his paragraph on ${rng(n.from, n.to)} runs on through these lines; no part matched"><span class="bl" data-test="bar-label"><span>¶ runs on</span><span class="ct">no part matched</span></span></button>`;
+  const rg = pgWrap(rng(u.from, u.to));
+  const ct = (u.part ? `our part ${u.part}, ` : '') + citeShort(n.cite);
+  const ar = r === 'up' ? '<span class="ar">↑</span>' : r === 'down' ? '<span class="ar">↓</span>' : '';
+  const lab = `<span class="bl" data-test="bar-label">${r === 'up' ? ar : ''}<span class="rg">${rg}</span>${r === 'down' ? ar : ''}<span class="ct">${ct}</span></span>` +
+    (n.lemma && r === 'home' && a !== b ? `<span class="lm" lang="${c.lang}">${esc(lemmaStart(n))}</span>` : '');
+  const al = `${nameOf(u.by)}, ${citeInfo(n.cite).full}${citeInfo(n.cite).unchecked ? ', line numbers to be checked' : ''}, on ${rng(u.from, u.to)}` + (n.lemma ? `: ${n.lemma}` : '') + (lo ? ', lemma only' : '') +
+    (r === 'up' ? ', begun in the passage before' : r === 'down' ? ', read with the next passage' : '');
+  return `<button ${attrs} class="bar${cur ? ' cur' : ''}${lo ? ' lo' : ''}${r !== 'home' ? ' cr' : ''}" style="${pos}" aria-label="${esc(al)}" aria-pressed="${cur}">${lab}</button>`;
+}
+let tabBar = null;   // the one bar the Tab key reaches; arrow keys move from it to the others
+function renderCensus(){
+  const p = P[S.p], ids = chosenInOrder();
+  const all = ids.flatMap(cid => unitsIn(p, cid).filter(u => rel(u, p) !== 'down'));
+  tabBar = (all.find(u => u.id === S.cur) || all[0] || {}).id;
+  const tpl = `grid-template-columns:repeat(${p.lines.length},minmax(0,1fr))`;
+  let html = `<h2 class="lab">How each divides <span class="bk">${rng(p.from, p.to)}</span></h2>`;
+  html += `<div class="crow ruler" data-test="ruler"><span class="desk-only"></span><div class="map" style="${tpl};grid-auto-rows:auto"${phone() ? ' role="group" aria-label="Who comments on one line"' : ''}>` +
+    p.lines.map(l => { const n = num(l.loc);
+      return phone() ? `<button type="button" class="rcb" data-test="line-pick" data-line="${l.loc}" data-n="${n}" aria-pressed="${S.line === n}" aria-label="Who comments on ${l.loc}">${pgWrap(l.loc)}</button>`
+        : `<span class="rc${S.line === n ? ' sel' : ''}" data-n="${n}">${pgWrap(l.loc)}</span>`; }).join('') + `</div><span class="desk-only"></span></div>`;
+  ids.forEach(cid => {
+    // a note that begins on the line this passage shares with the next is drawn with the next passage
+    const every = unitsIn(p, cid), us = every.filter(u => rel(u, p) !== 'down'), tr = tracks(us);
+    // a note that begins on the line this passage shares with the next is drawn where a track has room
+    const ends = []; us.forEach((u, k) => { ends[tr[k]] = Math.max(ends[tr[k]] || 0, u.t); });
+    every.filter(u => rel(u, p) === 'down').forEach(u => { const k = ends.findIndex(e => e < u.f); if (k >= 0) { us.push(u); tr.push(k); ends[k] = u.t; } });
+    const c = CM[cid], open = S.open.includes(cid) && every.length;
+    const silent = p.lines.map((l, k) => ({n: num(l.loc), k})).filter(x => !every.some(u => touches(u, x.n)));
+    const allOut = silent.length === p.lines.length && silent.every(x => !held(cid, x.n));
+    html += `<div class="crow" data-row="${cid}" data-test="column" data-by="${cid}" data-open="${!!open}">
+      <div class="who"><span class="nm" data-test="chart-name"><span class="sw" style="background:${c.color}"></span><span>${esc(c.name)}</span></span><span class="sb">${esc(c.dates)} · ${esc(shortKind(c))}</span></div>
+      <div class="map" style="${tpl}">${gridCells(p)}${us.map((u, k) => barHTML(p, u, tr[k])).join('')}` +
+      (allOut ? `<span class="nn all">not held here</span>` : silent.map(x => `<span class="nn" style="grid-column:${x.k + 1}">${held(cid, x.n) ? 'no note' : 'not held'}</span>`).join('')) + `</div>`;
+    if (!phone()) html += us.length ? `<button type="button" class="tog" data-tog="${cid}" aria-expanded="${!!open}" aria-label="${open ? 'Close' : 'Open'} ${esc(c.name)}">${open ? 'Close' : 'Open'}<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>` : '<span></span>';
+    html += `</div>`;
+  });
+  // under the chart: commentators not shown, readers reported in this passage, Themistius's parts
+  const foot = [];
+  hiddenInOrder().forEach(cid => { const us = unitsIn(p, cid).filter(u => rel(u, p) === 'home');
+    if (us.length) foot.push(`<li>${esc(nameOf(cid))}, not shown: ${us.map(u => `${citeShort(u.note.cite)} on ${rng(u.from, u.to)}`).join(', ')} · <button type="button" class="tx-btn il" data-show="${cid}" aria-label="Show ${esc(nameOf(cid))}">Show</button></li>`); });
+  reportsAt(p, ids).forEach(r => foot.push(`<li>${esc(nameOf(r.of))}${CM[r.of] ? ' (commentary lost)' : ''}: ${reportLine(r, 'under the chart')}</li>`));
+  D.notes.filter(n => n.parts && ids.includes(n.by) && unitsIn(p, n.by).length).forEach(n =>
+    foot.push(`<li>${esc(nameOf(n.by))} writes one paragraph on ${rng(n.from, n.to)} without lemmata; the division into parts is ours.</li>`));
+  if (foot.length) html += `<ul class="also" data-test="chart-foot">${foot.join('')}</ul>`;
+  const key = [];
+  key.push('<span class="k-lo">dashed</span> lemma only', '↑ begun in the passage before');
+  if (ids.some(cid => unitsIn(p, cid).some(u => !u.ph && lemmaCheck(u) && lemmaCheck(u).words.some(w => w.variant)))) key.push('<span class="lv">underlined</span> in a lemma: the lemma differs from Aristotle’s text here');
+  const out = ids.filter(cid => HELD[cid] && (HELD[cid].f > p.f || HELD[cid].t < p.t));
+  if (out.length) key.push(`not held: no notes held for these lines (${out.map(cid => `${esc(nameOf(cid))}: notes held on ${rng(HELD[cid].from, HELD[cid].to)} only`).join('; ')})`);
+  html += `<p class="key" data-test="chart-key">${key.join(' · ')}</p>`;
+  $('cen').innerHTML = html;
+}
+
+/* ---------- who comments on one line ---------- */
+function whoItems(p, n, tag){
+  const d = u => {
+    const r = rel(u, p);
+    if (r === 'ph') return `<span class="q">his paragraph on ${rng(u.note.from, u.note.to)} runs on here; no part matched</span>`;
+    let s = `${citeFull(u.note.cite)}${u.part ? `, part ${u.part}` : ''} on ${rng(u.from, u.to)}`;
+    if (u.note.lemma) s += `, <span lang="${CM[u.by].lang}">${esc(lemmaStart(u.note))}</span>`;
+    if (u.status === 'lemma-only') s += ', lemma only';
+    if (r === 'up') s += `, begun at ${u.from}`;
+    if (r === 'down') s += `, read with the next passage`;
+    return s;
+  };
+  const row = (cid, hidden) => {
+    const us = unitsIn(p, cid).filter(u => touches(u, n));
+    const txt = us.length ? us.map(d).join('; ') : `<span class="q">${held(cid, n) ? 'no note listed' : 'not held here'}</span>`;
+    return tag === 'wl' ? `<li><span class="nmw">${esc(nameOf(cid))}${hidden ? ' <span class="q">(not shown)</span>' : ''}</span><span>${txt}${hidden && us.length ? ` · <button type="button" class="tx-btn il" data-show="${cid}" aria-label="Show ${esc(nameOf(cid))}">Show</button>` : ''}</span></li>`
+      : `<li><b>${esc(nameOf(cid))}</b>${hidden ? ' <span class="q">(not shown)</span>' : ''}: ${txt}${hidden && us.length ? ` · <button type="button" class="tx-btn il" data-show="${cid}" aria-label="Show ${esc(nameOf(cid))}">Show</button>` : ''}</li>`;
+  };
+  let list = chosenInOrder().map(cid => row(cid, false)).join('') + hiddenInOrder().filter(cid => unitsIn(p, cid).some(u => touches(u, n))).map(cid => row(cid, true)).join('');
+  reportsAt(p, S.order).filter(r => num(r.note.from) <= n && n <= num(r.note.to)).forEach(r => {
+    const x = `${esc(nameOf(r.of))}${CM[r.of] ? ' <span class="q">(lost)</span>' : ''}`;
+    list += tag === 'wl' ? `<li><span class="nmw">${x}</span><span>${reportLine(r, 'in the list for ' + locOf(n))}</span></li>` : `<li><b>${x}</b>: ${reportLine(r, 'in the list for ' + locOf(n))}</li>`;
+  });
+  return list;
+}
+function whoHTML(p){
+  if (S.line == null || phone()) return '';
+  const n = S.line, l = p.lines.find(x => num(x.loc) === n);
+  return `<div class="wc" data-test="who-list"><div class="wc-h"><h2 tabindex="-1">Who comments on <b class="bk">${l.loc}</b></h2><span class="gk" lang="grc">${esc(lineParts(l, p)[1])}</span><button type="button" class="clear" data-act="clearline">Show the whole passage</button></div><ul class="wl">${whoItems(p, n, 'wl')}</ul></div>`;
+}
+
+/* ---------- notes ---------- */
+const paras = s => (s || '').split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+// "(402a10)" in a translation becomes a link to that line when the line is in this reader
+const linkRefs = h => h.replace(/\((\d+[ab]\d+)\)/g, (m, loc) => passageOfLine(num(loc)) >= 0 ? `(<button type="button" class="qref" data-jump="${num(loc)}" aria-label="Go to De anima ${loc}">${loc}</button>)` : m);
+const isShort = u => S.len === 'short' && !S.exp.includes(u.id);
+function textHTML(u, c, layout){
+  const lg = c.lang, G = paras(u.orig), E = paras(u.en), short = isShort(u);
+  const g = x => `<p class="g" lang="${lg}" data-test="note-orig">${esc(x)}</p>`, e = x => `<p class="e" data-test="note-en">${short ? esc(x) : linkRefs(esc(x))}</p>`;
+  const tl = `<p class="tl">${transLabel(c)}</p>`;
+  let body;
+  if (S.cm === 'orig') body = G.map(g).join('');
+  else if (S.cm === 'en') body = tl + E.map(e).join('');
+  else if (layout === 'pair' && !short) body = G.length === E.length ? `<div class="pair"><p></p>${tl}${G.map((x, k) => g(x) + e(E[k])).join('')}</div>` : `<div class="pair"><p></p>${tl}<div>${G.map(g).join('')}</div><div>${E.map(e).join('')}</div></div>`;
+  else body = G.length === E.length ? G.map((x, k) => g(x) + (k === 0 ? tl : '') + e(E[k])).join('') : G.map(g).join('') + tl + E.map(e).join('');
+  if (short) {
+    // first lines: the opening paragraph in the language shown, readable as text; the box is a whole number of
+    // lines plus the label's height, so the label sits on the faded line below the last whole one
+    const first = S.cm === 'en' ? e(E[0] || '') : g(G[0] || '');
+    return (S.cm === 'en' ? tl : '') + `<div class="tw ${S.cm === 'en' ? 'te' : 'tg'}"><div class="txt short" id="tx-${u.id}">${first}</div><button type="button" class="rif" data-more="${u.id}" aria-expanded="false" aria-controls="tx-${u.id}"><span>Read in full</span></button></div>`;
+  }
+  return `<div class="txt" id="tx-${u.id}">${body}</div>${S.len === 'short' ? `<button class="more" type="button" data-less="${u.id}" aria-expanded="true" aria-controls="tx-${u.id}">Show less</button>` : ''}`;
+}
+function noteHTML(u, layout){
+  const c = CM[u.by], n = u.note, p = P[S.p], r = rel(u, p), ph = phone();
+  // on the phone the note's head carries the way to the book view, so it is there while the note is shortened
+  const head = ph ? `<p class="nwho"><span class="sw" style="background:${c.color}"></span>${esc(c.name)}<span class="nc">${citeShort(n.cite)}</span>${u.ph ? '' : `<a class="bv" href="${bookUrl(u)}" data-book="${u.id}" aria-label="Open ${esc(nameOf(u.by))} ${esc(shortCite(n.cite))}${u.part ? `, part ${u.part},` : ''} in the book view">Book view</a>`}</p>` : '';
+  if (r === 'ph') return `<article class="note" id="n-${u.id}" data-note-id="${n.id}">${head}<p class="meta" data-test="note-meta">His paragraph on <span class="r">${rng(n.from, n.to)}</span> runs on through ${rng(locOf(u.f), locOf(u.t))}; no part matched.</p></article>`;
+  const compact = (r === 'up' || r === 'down') && !S.exp.includes(u.id), cur = S.cur === u.id;
+  const bits = [`<span class="r">${r === 'up' ? '↑ ' : ''}${rng(u.from, u.to)}${r === 'down' ? ' ↓' : ''}</span>`];
+  if (!ph) bits.push(citeFull(n.cite));
+  if (u.part) bits.push(`part ${u.part} of ${u.nparts}`);
+  bits.push(u.status === 'lemma-only' ? 'lemma only' : n.lines ? `excerpt, ${n.lines} lines in print` : 'excerpt');
+  if (r === 'up') bits.push(`begun at ${u.from}`);
+  if (r === 'down') bits.push('read with the next passage');
+  if (u.id === S.from) bits.push('<span class="came">you came from this note</span>');
+  let h = `<article class="note${cur ? ' cur' : ''}${compact ? ' cmp' : ''}" id="n-${u.id}" tabindex="-1" data-note-id="${u.id}"${cur ? ' data-current="true"' : ''}>${head}<p class="meta" data-test="note-meta">${bits.join(' · ')}</p>`;
+  if (n.lemma) h += `<p class="lem" lang="${c.lang}" data-test="lemma">${lemmaHTML(u).replace(/ …$/, ' …')}</p>`;
+  if (compact) return h + `<div class="foot"><button class="tx-btn" type="button" data-more="${u.id}">Read it here</button><button class="tx-btn" type="button" data-goto="${u.id}">Go to ${rng(P[u.home].from, P[u.home].to)}</button></div></article>`;
+  if (n.lemmaNote) h += `<p class="lemn">${esc(n.lemmaNote)}</p>`;
+  if (u.status === 'lemma-only') h += `<p class="lo-msg">Only the lemma is in this reader so far${n.lines ? `. The note runs ${n.lines} lines in print` : ''}.</p>`;
+  else h += textHTML(u, c, layout);
+  const full = !isShort(u) || u.status === 'lemma-only', first = !u.part || u.part === 1;
+  if (full && n.reports && n.reports.length && first) h += `<div class="reps" id="r-${u.id}"><p class="lab" style="color:var(--mid);margin-bottom:6px">Reports</p>` +
+    n.reports.map(rp => `<p><b>${esc(nameOf(rp.of))}</b>${CM[rp.of] ? ' (commentary lost)' : ''}, reported by ${esc(nameOf(n.by))} ${esc(shortCite(n.cite))}${rp.via ? `, who cites ${esc(rp.via)}` : ''}: ${esc(rp.what)}</p>`).join('') + `</div>`;
+  if (n.quotes && n.quotes.length && first) h += `<p class="quotes">Quotes: ${n.quotes.map(q => {
+    const m = /^De an\. (\d+[ab]\d+)$/.exec(q.ref);
+    return m && passageOfLine(num(m[1])) >= 0 ? `<button type="button" class="qref" data-jump="${num(m[1])}" data-test="quote-ref" data-ref="${m[1]}" aria-label="Go to De anima ${m[1]}, quoted by ${esc(nameOf(u.by))}">${esc(q.ref)}</button>` : esc(q.ref); }).join(' · ')}</p>`;
+  if (!ph) h += `<div class="foot"><a href="${bookUrl(u)}" data-book="${u.id}">Open in the book view</a><button class="tx-btn" type="button" data-copy="${u.id}" data-test="copy-ref">Copy reference</button></div>`;
+  else if (full) h += `<div class="foot"><button class="tx-btn" type="button" data-copy="${u.id}" data-test="copy-ref">Copy reference</button></div>`;
+  return h + `</article>`;
+}
+
+/* ---------- reading ---------- */
+function renderReading(){
+  const p = P[S.p], rd = $('rd');
+  if (phone()) { rd.innerHTML = phoneReading(p); return; }
+  const who = whoHTML(p);
+  let ids = openInOrder();
+  if (S.line != null) ids = ids.filter(cid => shown(p, cid).length);
+  if (!ids.length) { rd.innerHTML = who + (S.line == null ? `<p class="rd-empty">No commentator is open. Open one above.</p>` : ''); return; }
+  const w = innerWidth, max = w >= 1200 ? 3 : w >= 900 ? 2 : 1;
+  const show = ids.slice(0, max), rest = ids.slice(max), single = show.length === 1;
+  const units = show.map(cid => shown(p, cid));
+  const rows = [...new Set(units.flat().map(u => Math.max(u.f, p.f)))].sort((a, b) => a - b);
+  const notice = rest.length ? `<p class="notshown" data-test="not-shown">Also open, not shown side by side: ${rest.map(nameOf).map(esc).join(', ')}. Close a column to read ${rest.length > 1 ? 'them' : 'him'} here.</p>` : '';
+  rd.innerHTML = who + notice + `<div class="cols" style="grid-template-columns:repeat(${show.length},minmax(0,1fr))">` + show.map((cid, k) => {
+    const c = CM[cid];
+    return `<section class="col" data-test="read-col" data-by="${cid}" aria-label="${esc(c.name)}"><div class="col-h" data-test="col-head"><h2><span class="sw" style="background:${c.color}"></span>${esc(c.name)}</h2><button class="x-btn" type="button" data-tog="${cid}" aria-label="Close ${esc(c.name)}">Close</button></div>` +
+      // each row: his notes that begin there, or where he stands on that line; the column ends with his last note or status
+      cellsFor(p, cid, units[k], rows, single).join('') +
+      `<p class="col-end" data-test="col-end">No more notes from ${esc(c.name)} on these lines.</p></section>`;
+  }).join('') + `</div>`;
+}
+function standing(p, cid, f){
+  const us = unitsIn(p, cid).filter(u => touches(u, f) && Math.max(u.f, p.f) < f || (u.ph && touches(u, f)));
+  const down = unitsIn(p, cid).find(u => rel(u, p) === 'down' && u.f === f);
+  if (us.some(u => u.ph)) { const n = us.find(u => u.ph).note; return `His paragraph on ${rng(n.from, n.to)} runs on through this line.`; }
+  const u = us.filter(x => !x.ph).sort((a, b) => b.f - a.f)[0];
+  if (u) return `Still on ${rng(u.from, u.to)}, ${citeShort(u.note.cite)}${rel(u, p) === 'up' ? `, begun at ${u.from}` : ''}.`;
+  if (down) return `${rng(down.from, down.to)}, ${citeShort(down.note.cite)}, begins here; it is read with the next passage.`;
+  return '';
+}
+function cellsFor(p, cid, units, rows, single){
+  // within a row the note you came from leads, so it starts level with the other columns' notes on that line
+  const cells = rows.map(f => { const here = units.filter(u => Math.max(u.f, p.f) === f).sort((a, b) => (b.id === S.from) - (a.id === S.from) || a.t - b.t);
+    if (here.length) return {f, h: here.map(u => noteHTML(u, single ? 'pair' : 'col')).join(''), on: true};
+    const st = S.line == null || touches({f, t: f}, S.line) ? standing(p, cid, f) : '';
+    return {f, h: st ? `<p class="cst" data-test="col-status">${st}</p>` : '', on: !!st}; });
+  let last = -1; cells.forEach((c, i) => { if (c.on) last = i; });
+  return cells.slice(0, last + 1).map(c => `<div class="cell" data-row="${c.f}">${c.h}</div>`);
+}
+/* notes that begin on the same Bekker line begin level across the columns */
+function alignRows(){
+  if (phone()) return;
+  const cells = [...document.querySelectorAll('.cols .cell')];
+  cells.forEach(c => c.style.minHeight = '');
+  const rows = {}; cells.forEach(c => (rows[c.dataset.row] = rows[c.dataset.row] || []).push(c));
+  Object.values(rows).forEach(cs => { const h = Math.max(...cs.map(c => c.offsetHeight)); cs.forEach(c => c.style.minHeight = h + 'px'); });
+}
+/* phone: each Aristotle line in turn; a picked line opens with who comments on it */
+function lineBar(p, k){
+  const l = p.lines[k], txt = S.ar === 'en' ? l.en : lineParts(l, p)[1];
+  const prev = k > 0 ? `<button type="button" class="stp" data-step="${num(p.lines[k - 1].loc)}" aria-label="Previous line, ${p.lines[k - 1].loc}">‹</button>` :
+    S.p > 0 ? `<button type="button" class="stp wide" data-go="-1" aria-label="Previous passage">‹ ${rng(P[S.p - 1].from, P[S.p - 1].to).replace(/^\d+/, '')}</button>` : `<span class="stp"></span>`;
+  const next = k < p.lines.length - 1 ? `<button type="button" class="stp" data-step="${num(p.lines[k + 1].loc)}" aria-label="Next line, ${p.lines[k + 1].loc}">›</button>` :
+    S.p < P.length - 1 ? `<button type="button" class="stp wide" data-go="1" aria-label="Next passage">${rng(P[S.p + 1].from, P[S.p + 1].to).replace(/^\d+/, '')} ›</button>` : `<span class="stp"></span>`;
+  return `<div class="lg">${prev}<button type="button" class="lgt" data-test="to-chart" data-act="chart" aria-label="${l.loc}: back to the chart"><span class="lgn">${l.loc}</span> <span ${S.ar === 'en' ? '' : 'lang="grc"'}>${esc(txt)}</span></button>${next}</div>`;
+}
+function phoneReading(p){
+  const ids = chosenInOrder();
+  return p.lines.map((l, k) => {
+    const n = num(l.loc), notes = [];
+    ids.forEach((cid, ci) => unitsIn(p, cid).filter(u => rel(u, p) === 'home' && u.f === n).forEach(u => notes.push({u, ci})));
+    notes.sort((a, b) => (b.u.id === S.from) - (a.u.id === S.from) || a.u.t - b.u.t || a.ci - b.ci);
+    const who = S.line === n ? `<ul class="pw" data-test="who-list" aria-label="Who comments on ${l.loc}">${whoItems(p, n, 'pw')}</ul>` : '';
+    const ret = S.ret && S.ret.n === n ? `<p>${retBtn()}</p>` : '';
+    return `<section class="grp" id="g-${n}" aria-label="Notes on ${l.loc}">${lineBar(p, k)}${ret}${who}${notes.map(x => noteHTML(x.u, 'col')).join('')}</section>`;
+  }).join('');
+}
+
+function countLine(p){
+  return chosenInOrder().map(cid => { const us = unitsIn(p, cid).filter(u => rel(u, p) === 'home'), ph = unitsIn(p, cid).some(u => u.ph);
+    return `${nameOf(cid)} ${us.length ? us.length : ph ? '¶ runs on' : 'none'}`; }).join(' · ');
+}
+function renderNext(){
+  const a = P[S.p - 1], b = P[S.p + 1], inc = q => esc(q.gr.split(' ').slice(0, 6).join(' ')) + ' …';
+  $('nx').innerHTML = (a ? `<button type="button" data-go="-1"><span class="k">‹ Previous passage, ${rng(a.from, a.to)}</span><span class="q" lang="grc">${inc(a)}</span><span class="c">${countLine(a)}</span></button>` : '<span></span>') +
+    (b ? `<button type="button" class="r" data-go="1"><span class="k">Next passage, ${rng(b.from, b.to)} ›</span><span class="q" lang="grc">${inc(b)}</span><span class="c">${countLine(b)}</span></button>` : `<p class="cite" style="margin:6px 0 0">End of the sample text (402a13).</p>`);
+}
+
+/* ---------- highlight: a picked line wins over the pointer ---------- */
+let hover = null;
+function paint(){
+  let r = S.line != null ? [S.line, S.line] : hover;
+  if (!r && S.cur && UBY[S.cur]) { const u = UBY[S.cur]; if (unitsIn(P[S.p], u.by).includes(u)) r = [u.f, u.t]; }
+  document.querySelectorAll('.gl,.sl').forEach(el => { const n = +el.dataset.n, on = !!r && n >= r[0] && n <= r[1]; if (el.classList.contains('gl')) el.dataset.hl = String(on); else el.dataset.hl = String(on); });
+}
+
+/* ---------- layout helpers ---------- */
+function fitLabels(){ document.querySelectorAll('.bl').forEach(e => { e.classList.remove('f1', 'f2', 'f3'); for (const c of ['f1', 'f2', 'f3']) { if (e.scrollWidth <= e.clientWidth + 1) break; e.classList.add(c); } }); }
+function stripSize(){
+  if (phone()) { document.documentElement.style.setProperty('--strip', '0px'); return; }
+  const s = $('strip'), was = s.hidden; s.style.visibility = 'hidden'; s.hidden = false;
+  document.documentElement.style.setProperty('--strip', s.offsetHeight + 'px');
+  s.hidden = was; s.style.visibility = '';
+}
+function onScroll(){
+  if (!phone()) $('strip').hidden = $('psg').getBoundingClientRect().bottom > parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--head'));
+  clearTimeout(onScroll.t); onScroll.t = setTimeout(rememberPlace, 250);
+}
+/* the note in view and how far into it, so a reload comes back to the same place */
+function rememberPlace(){
+  const top = stickyBottom() + 20, el = document.elementFromPoint(innerWidth / 2, top), n = el && el.closest('article[data-note-id]');
+  if (n && UBY[n.dataset.noteId]) { S.at = n.dataset.noteId; S.off = Math.round(top - n.getBoundingClientRect().top); } else { S.at = null; }
+  save();
+}
+function stickyBottom(){ let b = 0; document.querySelectorAll('.rh,.lg,.strip,.col-h').forEach(e => { const cs = getComputedStyle(e); if ((cs.position === 'sticky' || cs.position === 'fixed') && !e.hidden && cs.display !== 'none') { const r = e.getBoundingClientRect(); if (r.top <= 220 && r.bottom > 0 && r.height > 1 && r.top >= 0) b = Math.max(b, r.bottom); } }); return b; }
+function scrollUnder(el, off){
+  // put el's top just under the sticky bars, making room below the page end if needed
+  const sp = $('spacer'); sp.style.height = '0px';
+  const bars = phone() ? parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--head')) + 58 : parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--head')) + $('strip').offsetHeight + (el.closest('.col') ? 38 : 0);
+  const want = el.getBoundingClientRect().top + scrollY - bars - 8 + (off || 0);
+  const room = document.documentElement.scrollHeight - innerHeight;
+  if (want > room) sp.style.height = (want - room) + 'px';
+  window.scrollTo(0, Math.max(0, want));
+  onScroll();
+}
+function landArrival(){
+  if (!arrival) return;
+  const id = arrival.id || arrival.at, el = $('n-' + id);
+  if (el) { if (!phone()) { $('strip').hidden = false; } scrollUnder(el, arrival.at ? arrival.off - 12 : 0); }
+}
+function render(){
+  renderHeader(); if (!phone()) renderToolbar(); renderPanel(); renderPassage(); renderCensus(); renderReading(); renderNext();
+  fitLabels(); stripSize(); alignRows(); paint(); save();
+}
+
+/* ---------- actions ---------- */
+function toggle(cid){ S.open = S.open.includes(cid) ? S.open.filter(x => x !== cid) : S.open.concat(cid); }
+function go(d){ const k = S.p + d; if (k < 0 || k >= P.length) return; S.p = k; S.line = null; S.ret = null; hover = null; if (S.cur && !(UBY[S.cur] && UBY[S.cur].home === k)) S.cur = null; $('spacer').style.height = '0px'; render(); window.scrollTo(0, 0);
+  const h = document.querySelector('#psg h1'); if (h) h.focus({preventScroll: true}); }
+function setLine(n){
+  S.line = S.line === n ? null : n;
+  render();
+  if (S.line == null) return;
+  if (phone()) { const g = $('g-' + n); if (g) g.scrollIntoView({block: 'start'}); }
+  else { const w = document.querySelector('.wc'); if (w) { scrollUnder(w); const h = w.querySelector('h2'); if (h) h.focus({preventScroll: true}); } }
+}
+function gotoUnit(id, rp){
+  const u = UBY[id]; if (!u) return;
+  if (S.p !== u.home) { S.p = u.home; S.line = null; window.scrollTo(0, 0); }
+  if (!S.chosen.includes(u.by)) S.chosen = S.chosen.concat(u.by);
+  if (!S.open.includes(u.by)) S.open = S.open.concat(u.by);
+  S.cur = id; if (!S.exp.includes(id)) S.exp = S.exp.concat(id);
+  if (S.line != null && !touches(u, S.line)) S.line = null;
+  render();
+  requestAnimationFrame(() => { const r = rp && $('r-' + id), el = $('n-' + id); if (r) r.scrollIntoView({block: 'center'}); else if (el) scrollUnder(el); if (el) el.focus({preventScroll: true}); });
+}
+function keepStart(id){ const n = $('n-' + id); if (!n) return; const top = n.getBoundingClientRect().top, cover = stickyBottom(); if (top < cover || top > innerHeight * 0.7) window.scrollBy(0, top - cover - 8); }
+let heldY = null;
+function setPanel(open){
+  const pn = $('panel'), was = !pn.hidden; pn.hidden = !open;
+  document.querySelector('main').classList.toggle('held', open);
+  if (phone() && open && !was) { heldY = scrollY; document.body.style.cssText = `position:fixed;top:-${heldY}px;left:0;right:0`; }
+  if (!open && heldY != null) { document.body.style.cssText = ''; window.scrollTo(0, heldY); heldY = null; }
+  if (!phone()) { const tb = $('tb'); pn.style.top = (tb.offsetTop + tb.offsetHeight - 4) + 'px'; } else pn.style.top = '';
+  const b = phone() ? $('optBtn') : $('chBtn'); if (b) b.setAttribute('aria-expanded', String(open));
+  if (open) { const f = pn.querySelector('[data-act="done"]'); if (f) f.focus({preventScroll: true}); }
+}
+function copyText(t, done){
+  const fallback = () => { const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (x) {} ta.remove(); ok ? done() : prompt('Reference', t); };
+  try { navigator.clipboard.writeText(t).then(done, fallback); } catch (e) { fallback(); }
+}
+function reference(u){
+  const c = CM[u.by], ci = citeInfo(u.note.cite);
+  const cite = ci.full.replace(/\s*\((\w+)\)$/, (m, ed) => c.edition.includes(ed) ? '' : m);   // the editor is named once, in the edition
+  const where = u.part ? `paraphrase of De anima ${rng(u.note.from, u.note.to)}, part on ${rng(u.from, u.to)}` : `on De anima ${rng(u.from, u.to)}`;
+  return `${nameOf(u.by)}, ${cite}${ci.unchecked ? ', line numbers to be checked' : ''} (${c.edition.split(';')[0]}), ${where}`;
+}
+
+document.addEventListener('click', e => {
+  const t = e.target, pn = $('panel');
+  if (!pn.hidden && !pn.contains(t) && !t.closest('#chBtn,#optBtn')) setPanel(false);
+  let el;
+  if ((el = t.closest('#chBtn')) || (el = t.closest('#optBtn'))) { setPanel(pn.hidden); return; }
+  if ((el = t.closest('[data-set]'))) { S[el.dataset.set] = el.dataset.val; const inPanel = !!el.closest('.panel'), key = el.dataset.set; render(); if (inPanel) setPanel(true); const nb = document.querySelector(`${inPanel ? '.panel ' : '#tb '}[data-set="${key}"][aria-checked="true"]`); if (nb) nb.focus({preventScroll: true}); return; }
+  if ((el = t.closest('[data-step]'))) { const g = $('g-' + el.dataset.step); if (g) g.scrollIntoView({block: 'start'}); return; }
+  if ((el = t.closest('[data-go]'))) { go(+el.dataset.go); return; }
+  if ((el = t.closest('[data-line]')) && (el.matches('.rcb') || el.matches('.gl[role]'))) { setLine(num(el.dataset.line)); return; }
+  if ((el = t.closest('[data-jump]'))) {
+    const n = +el.dataset.jump, k = passageOfLine(n); if (k < 0) return;
+    if (k !== S.p) S.ret = {p: S.p, y: scrollY, n};
+    S.p = k; S.cur = null; S.line = null; render(); window.scrollTo(0, 0);
+    if (phone()) { const g = $('g-' + n); if (g) g.scrollIntoView({block: 'start'}); } else setLine(n);
+    return;
+  }
+  if ((el = t.closest('[data-goto]'))) { setPanel(false); gotoUnit(el.dataset.goto, !!el.dataset.rp); return; }
+  if ((el = t.closest('[data-show]'))) { const cid = el.dataset.show; S.chosen = S.chosen.concat(cid); if (!S.open.includes(cid)) S.open = S.open.concat(cid); render(); return; }
+  if ((el = t.closest('[data-tog]'))) { const cid = el.dataset.tog, y = scrollY; toggle(cid); if (!S.open.includes(cid) && UBY[S.cur] && UBY[S.cur].by === cid) S.cur = null; render(); window.scrollTo(0, y); return; }
+  if ((el = t.closest('[data-bar]'))) { const id = el.dataset.bar; if (UBY[id]) gotoUnit(id); else { const g = $('g-' + el.dataset.f); if (g && phone()) g.scrollIntoView({block: 'start'}); } return; }
+  if ((el = t.closest('[data-more]'))) { const id = el.dataset.more; S.exp = S.exp.concat(id); render(); keepStart(id); const n = $('n-' + id), f = n && (n.querySelector('[data-less]') || n); if (f) f.focus({preventScroll: true}); return; }
+  if ((el = t.closest('[data-less]'))) { const id = el.dataset.less; S.exp = S.exp.filter(x => x !== id); render(); keepStart(id); const n = $('n-' + id), f = n && (n.querySelector('.rif') || n); if (f) f.focus({preventScroll: true}); return; }
+  if ((el = t.closest('[data-act]'))) {
+    const a = el.dataset.act;
+    if (a === 'chart') { const c = $('cen'); window.scrollTo(0, c.getBoundingClientRect().top + scrollY - stickyBottom()); return; }
+    if (a === 'ret' && S.ret) { const r = S.ret; S.ret = null; S.p = r.p; S.line = null; render(); window.scrollTo(0, r.y); return; }
+    if (a === 'oldest') S.order = LIVE.slice();
+    if (a === 'clearline') S.line = null;
+    if (a === 'done') { setPanel(false); const b = phone() ? $('optBtn') : $('chBtn'); if (b) b.focus({preventScroll: true}); return; }
+    render(); if (a === 'oldest') setPanel(true);
+    return;
+  }
+  if ((el = t.closest('[data-mv]'))) {
+    const id = el.dataset.mv, d = +el.dataset.d, o = S.order.slice(), k = o.indexOf(id), j = k + d;
+    if (j < 0 || j >= o.length) return;
+    [o[k], o[j]] = [o[j], o[k]]; S.order = o; render(); setPanel(true);
+    const nb = $('panel').querySelector(`[data-mv="${id}"][data-d="${d}"]:not(:disabled)`) || $('panel').querySelector(`[data-mv="${id}"]:not(:disabled)`); if (nb) nb.focus();
+    return;
+  }
+  if ((el = t.closest('[data-copy]'))) { const b = el; copyText(reference(UBY[b.dataset.copy]), () => { b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy reference'; }, 1600); }); return; }
+  if ((el = t.closest('[data-book]'))) { S.from = el.dataset.book; S.fromBy = UBY[S.from] ? UBY[S.from].by : S.fromBy; save(); }
+});
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.matches('[data-ch]')) {
+    const id = t.dataset.ch;
+    if (t.checked) S.chosen = S.chosen.concat(id);
+    else if (S.chosen.length > 1) { S.chosen = S.chosen.filter(x => x !== id); S.open = S.open.filter(x => x !== id); }
+    else t.checked = true;
+    render(); setPanel(true); const nb = $('panel').querySelector(`[data-ch="${id}"]`); if (nb) nb.focus();
+  }
+});
+document.addEventListener('keydown', e => {
+  const t = e.target;
+  if (e.key === 'Escape' && !$('panel').hidden) { setPanel(false); const b = phone() ? $('optBtn') : $('chBtn'); if (b) b.focus({preventScroll: true}); return; }
+  if (t.matches && t.matches('[data-test="bar"]') && /^(Arrow(Left|Right|Up|Down)|Home|End)$/.test(e.key)) {
+    e.preventDefault(); const bs = [...document.querySelectorAll('#cen [data-test="bar"]')], k = bs.indexOf(t);
+    const j = e.key === 'Home' ? 0 : e.key === 'End' ? bs.length - 1 : Math.max(0, Math.min(bs.length - 1, k + (/Right|Down/.test(e.key) ? 1 : -1)));
+    bs.forEach(b => b.tabIndex = -1); bs[j].tabIndex = 0; bs[j].focus(); return;
+  }
+  // arrows inside a choice group move the choice
+  if (t.matches && t.matches('.seg [role=radio]') && /^Arrow(Left|Right|Up|Down)$/.test(e.key)) {
+    e.preventDefault(); const bs = [...t.parentElement.children], k = bs.indexOf(t), j = (k + (/Right|Down/.test(e.key) ? 1 : bs.length - 1)) % bs.length; bs[j].click(); return;
+  }
+  if ((e.key === 'Enter' || e.key === ' ') && t.matches && t.matches('.gl[role]')) { e.preventDefault(); setLine(num(t.dataset.line)); return; }
+  if (t !== document.body && t.closest && t.closest('a,button,input,select,textarea,[role],[tabindex]')) return;   // a control has the keys
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === 'ArrowLeft') go(-1);
+  if (e.key === 'ArrowRight') go(1);
+  if (e.key === 'Escape' && S.line != null) { S.line = null; render(); }
+});
+function onOver(e){ const el = e.target.closest && e.target.closest('[data-f]'); const r = el ? [+el.dataset.f, +el.dataset.t] : null; if (String(r) !== String(hover)) { hover = r; paint(); } }
+document.addEventListener('mouseover', onOver);
+document.addEventListener('focusin', onOver);
+window.addEventListener('scroll', onScroll, {passive: true});
+let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { renderReading(); fitLabels(); stripSize(); alignRows(); paint(); }, 120); });
+let wasPhone = phone();
+mq.addEventListener('change', () => { if (phone() === wasPhone) return; wasPhone = phone(); setPanel(false); render(); });
+window.addEventListener('hashchange', () => { load(); render(); window.scrollTo(0, 0); landArrival(); });
+
+load(); render(); landArrival();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { renderReading(); fitLabels(); stripSize(); alignRows(); paint(); landArrival(); arrival = null; });
+})();
+</script>
+</body>
+</html>

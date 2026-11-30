@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&amp;family=Sofia+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#fbfbf9;color:#141413;font-family:Literata,Georgia,serif}
+a{color:#b42419}a:hover{color:#8a1b12}
+.rh{position:sticky;top:0;z-index:6;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;min-height:60px;padding:8px 24px;box-sizing:border-box;border-bottom:1px solid #141413;background:#fbfbf9;font-family:"Sofia Sans",system-ui,sans-serif}
+.rh-w{font:650 18px/1 "Sofia Sans",sans-serif;text-transform:uppercase}
+.rh-ch{font:600 14.5px/1 "Sofia Sans",sans-serif;color:#b42419;display:flex;gap:12px;align-items:baseline}
+.rh-ch i{font:italic 400 16.5px/1.2 Literata,serif;color:#5d5c57}
+.mb{border:0;background:none;color:#141413;font:600 14.5px/1 "Sofia Sans",sans-serif;padding:0 4px;min-height:44px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.mb b{color:#b42419;font-weight:650}
+.seg{display:inline-flex;border:1px solid #d9d8d2}
+.seg button{border:0;background:none;color:#5d5c57;font:600 14px/1 "Sofia Sans",sans-serif;padding:0 12px;min-height:36px;cursor:pointer}
+.seg button+button{border-left:1px solid #d9d8d2}
+.seg button[aria-pressed="true"]{background:#141413;color:#fbfbf9}
+.flip{display:inline-flex;align-items:center;gap:8px;border:1px solid #141413;background:none;color:#141413;font:600 14px/1 "Sofia Sans",sans-serif;padding:0 14px;min-height:40px;cursor:pointer}
+.lab{font:700 12px/1 "Sofia Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#b42419}
+.cite{font:500 13px/1.35 "Sofia Sans",sans-serif;color:#5d5c57}
+.toc > a{display:flex;gap:10px;align-items:baseline;padding:9px 0;border-top:1px solid #e6e5e0;color:#141413;text-decoration:none;font-size:15px;line-height:1.35}
+.toc > a .k{font:600 12.5px/1.35 "Sofia Sans",sans-serif;color:#6c6b66;min-width:44px}
+.toc > a[aria-current="true"]{color:#b42419}
+.toc > a[aria-current="true"] .k{color:#b42419}
+.peek{position:sticky;top:60px;z-index:4;background:#f4f4f1;border-bottom:1px solid #d9d8d2;padding:14px 0 14px}
+.pk{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:40px}
+.gl{position:relative;font-size:16.5px;line-height:1.6;white-space:nowrap}
+.ln{position:absolute;left:-52px;width:38px;text-align:right;font:500 12px/1 "Sofia Sans",sans-serif;color:#6c6b66;top:.55em}
+.hl{background:#f3e2a4}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;padding:0 0 18px}
+.g{font-size:17.5px;line-height:1.7;margin:0}
+.e{font-size:17px;line-height:1.65;margin:0}
+.q{text-decoration:underline dotted #b42419;text-underline-offset:4px}
+.ref{font:600 11.5px/1 "Sofia Sans",sans-serif;color:#b42419;background:#fbe9e6;padding:3px 5px;margin-left:4px;text-decoration:none;white-space:nowrap;vertical-align:1px}
+.ai{font:700 10.5px/1 "Sofia Sans",sans-serif;letter-spacing:.07em;color:#b42419;border:1px solid #b42419;padding:4px 6px;text-decoration:none}
+</style>
+
+<div style="width: 100%; min-height: 1300px; background: #fbfbf9">
+<header class="rh">
+<span class="rh-w">Philoponus</span>
+<span class="rh-ch">on De anima I <i>Τῶν καλῶν καὶ τιμίων</i></span>
+<button class="mb" type="button">Book I <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+<span style="flex: 1"></span>
+<div class="seg" role="group" aria-label="Commentary language"><button type="button" aria-pressed="false">Greek</button><button type="button" aria-pressed="true">Both</button><button type="button" aria-pressed="false">English</button></div>
+<button class="mb" type="button">Aristotle above: <b>Greek + English</b> <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+<button class="flip" type="button"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 5h9l-2.5-2.5M13 11H4l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg>Read Aristotle here</button>
+</header>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start">
+<nav class="toc" aria-label="Philoponus, Book I: lemmata" style="flex: 0 0 280px; box-sizing: border-box; padding: 30px 24px 40px 32px">
+<p class="lab" style="color: #141413; margin: 0 0 4px">Book I · lemmata</p>
+<p class="cite" style="margin: 0 0 14px">CAG XV, Hayduck 1897 · <a class="ai" href="#method">AI translation</a></p>
+<a href="#p1" aria-current="true"><span class="k">402a1</span><span>τῶν καλῶν καὶ τιμίων τὴν εἴδησιν</span></a>
+<a href="#p2"><span class="k">402a1</span><span>μᾶλλον δ’ ἑτέραν ἑτέρας</span></a>
+<a href="#p3"><span class="k">402a6</span><span>μάλιστα δὲ πρὸς τὴν φύσιν</span></a>
+<a href="#p4"><span class="k">402a6</span><span>ἔστι γὰρ οἷον ἀρχὴ τῶν ζῴων</span></a>
+<a href="#p5"><span class="k">402a7</span><span>ἐπιζητοῦμεν δὲ θεωρῆσαι</span></a>
+<a href="#p6"><span class="k">402a8</span><span>ἔπειτα ὅσα συμβέβηκε</span></a>
+<a href="#p7"><span class="k">402a9</span><span>ὧν τὰ μὲν ἴδια πάθη</span></a>
+<a href="#p8"><span class="k">402a10</span><span>πάντῃ δὲ πάντως χαλεπώτατον</span></a>
+<a href="#p9"><span class="k">402a11</span><span>καὶ γὰρ ὄντος κοινοῦ</span></a>
+<a href="#p10"><span class="k">402a12</span><span>λέγω δὴ τοῦ περὶ τὴν οὐσίαν</span></a>
+<div style="margin-top: 22px">
+<p class="cite" style="margin: 0 0 8px">Where you are in Book I (402a1–411b30)</p>
+<div style="position: relative; height: 8px; background: #e6e5e0" aria-hidden="true"><div style="position: absolute; left: 0; top: 0; width: 3%; height: 8px; background: #b42419"></div></div>
+</div>
+</nav>
+
+<main style="flex: 999 1 640px; min-width: 0; padding: 0 40px 100px 64px; border-left: 1px solid #e6e5e0">
+<section class="peek" aria-label="Aristotle, De anima 402a1–4">
+<div style="display: flex; align-items: baseline; gap: 12px; margin: 0 0 8px"><span class="lab" style="color: #141413">Aristotle</span><span class="cite">De an. 402a1–4 · the lines this note discusses</span><span style="flex: 1"></span><a href="#more" class="cite" style="color: #141413">2 lines before · after</a></div>
+<div class="pk">
+<div>
+<div class="gl"><span class="ln" style="color: #b42419">402a</span><span class="hl">Τῶν καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες</span>, μᾶλλον</div>
+<div class="gl">δ’ ἑτέραν ἑτέρας ἢ κατ’ ἀκρίβειαν ἢ τῷ βελτιόνων τε</div>
+<div class="gl">καὶ θαυμασιωτέρων εἶναι, δι’ ἀμφότερα ταῦτα τὴν περὶ τῆς ψυχῆς</div>
+<div class="gl">ἱστορίαν εὐλόγως ἂν ἐν πρώτοις τιθείημεν.</div>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5d5c57"><span class="hl" style="color: #141413">Holding as we do that, while knowledge of any kind is a thing to be honoured and prized,</span> one kind of it may, either by reason of its greater exactness or of a higher dignity and greater wonderfulness in its objects, be more honourable and precious than another …</p>
+</div>
+</section>
+
+<div style="padding: 34px 0 18px">
+<p class="cite" style="margin: 0 0 6px">402a1 · In De an. 21,8</p>
+<p style="margin: 0; font-size: 24px; line-height: 1.3; color: #b42419">τῶν καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες</p>
+</div>
+
+<div class="row">
+<p class="g">Τὸ προοίμιον ἐγκώμιον ἔχει τῆς περὶ ψυχῆς θεωρίας καὶ προτροπὴν εἰς τὴν ταύτης γνῶσιν, μᾶλλον δὲ προτροπὴν μὲν τῶν σπουδαίων τε καὶ ἀξίων τῆς τοιαύτης θεωρίας, ἀποτροπὴν δὲ τῶν ἐναντίων τούτοις. δύο γὰρ θεὶς προοίμια δοκεῖ διὰ μὲν τοῦ ἑνὸς προτρέπειν, ἀποτρέπειν δὲ διὰ τοῦ λοιποῦ. εἰπὼν γὰρ ὅτι ἡ εἴδησις καλή ἐστι καὶ τιμία καὶ ὅτι τιμιωτάτη καὶ ἀκριβεστάτη ἡ περὶ ψυχῆς θεωρία, δοκεῖ πάντας ἀνθρώπους προτρέπειν ἐπὶ ταύτην· πάλιν δὲ εἰπὼν ὅτι <span class="q">πάντῃ δὲ πάντως χαλεπώτατόν ἐστι λαβεῖν τινα πίστιν περὶ αὐτῆς</span><a class="ref" href="#a10">402a10</a>, ἀποτρέπειν δοκεῖ.</p>
+<p class="e">The preface holds a praise of the study of the soul and an urging toward knowing it; or rather, it urges on those who are serious and worthy of such study, and turns away those who are not. For he seems to set down two prefaces, urging by the one and turning away by the other. Having said that knowing is fine and honourable, and that the study of the soul is the most honourable and most exact, he seems to urge everyone toward it; but when he says again that <span class="q">"in every way it is most difficult to gain any assurance about it"</span><a class="ref" href="#a10">402a10</a>, he seems to turn them away.</p>
+</div>
+<div class="row">
+<p class="g">ὁ μὲν οὖν Ἀλέξανδρος, ὥς φησιν ὁ Πλούταρχος, … φησὶ γὰρ ἐλλιπῶς εἰρῆσθαι· ‘τί ὑπολαμβάνοντες; προσυπακουστέον οὖν καλήν τε καὶ τιμίαν εἶναι’. οὕτω μὲν οὖν ὁ Ἀλέξανδρος· οἱ δὲ Ἀττικοὶ ἐξηγηταὶ αὐτοφυέστερον ἐξηγήσαντο τοῦτο.</p>
+<p class="e">Alexander, as Plutarch says, … holds that the phrase is elliptical: "holding what? One must supply 'to be fine and honourable'." So Alexander. But the Attic exegetes took it more naturally.</p>
+</div>
+<div class="row">
+<p class="g">τοῦτο δὲ καὶ σύνηθες τῷ Ἀριστοτέλει τὸ τὴν εἴδησιν ἐγκωμιάζειν· διὸ καὶ ἐν τοῖς Μετὰ τὰ φυσικὰ οὕτως ἤρξατο <span class="q">“πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει· σημεῖον δὲ ἡ τῶν αἰσθήσεων ἀγάπησις”</span><a class="ref" href="#meta">Meta. 980a21</a>.</p>
+<p class="e">It is Aristotle's habit, too, to praise knowing; so he began the Metaphysics thus: <span class="q">"All men by nature desire to know; a sign of this is the love of the senses"</span><a class="ref" href="#meta">Meta. 980a21</a>.</p>
+</div>
+<div class="row">
+<p class="g">ἡ δὲ εἴδησις λέγεται τριχῶς· ἢ γὰρ ἡ ἐπιστήμη λέγεται εἴδησις, ὥς φησιν ὁ Πλάτων ἐν τῷ Φαίδωνι <span class="q">‘τὸ γὰρ εἰδέναι τοῦτό ἐστι, τὸ λαβόντα του ἐπιστήμην ἔχειν’</span><a class="ref" href="#phd">Phd. 75d</a> … ἢ πάλιν τὴν ὁλοσχερῆ καὶ παχυμερεστέραν γνῶσιν, ὥς φησιν αὐτὸς ἐν τοῖς Φυσικοῖς<a class="ref" href="#phys">Phys. 184a10</a> … ἢ τὴν κοινῶς ἐπὶ πάσης γνώσεως λεγομένην, ἣν καὶ ἐνταῦθα καὶ ἐν τοῖς Μετὰ τὰ φυσικὰ παρέλαβεν.</p>
+<p class="e">"Knowing" is said in three ways. Science is called knowing, as Plato says in the Phaedo: <span class="q">"this is knowing, to have got knowledge of something"</span><a class="ref" href="#phd">Phd. 75d</a> … Or again the rough, coarser kind of cognition, as he himself says in the Physics<a class="ref" href="#phys">Phys. 184a10</a> … Or the kind said in common of all cognition, which he has taken here and in the Metaphysics.</p>
+</div>
+<p class="cite" style="margin: 6px 0 0">Red tags open the passage quoted: in this reader for Aristotle, in the Plato reader for Plato. Dotted text is the quotation itself.</p>
+
+<div style="margin-top: 34px; padding-top: 16px; border-top: 2px solid #141413; display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: baseline">
+<span class="lab" style="color: #141413">Also on 402a1</span>
+<a href="#s" style="font: 600 14.5px/1 'Sofia Sans', sans-serif; color: #141413">Simplicius (?) 6,18</a>
+<a href="#t" style="font: 600 14.5px/1 'Sofia Sans', sans-serif; color: #141413">Themistius 1</a>
+<a href="#a" style="font: 600 14.5px/1 'Sofia Sans', sans-serif; color: #5d5c57">Aquinas n. 3–6 · Latin</a>
+<span class="cite">Pick a word in the strip above to compare them on it.</span>
+</div>
+</main>
+</div>
+</div>
+</body></html>
