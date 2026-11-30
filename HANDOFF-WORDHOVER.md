@@ -10,7 +10,8 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
 - **Prompt v4 is the best aligner prompt.** On I.2 it gets 117–123 of 159 units exact. The main error left is too many Loose links.
 - **The review page is settled.** John likes it. Don't redesign it. Add only what he asks for. Version 3 added a Supplied brush and Join/Split.
 - **Nothing is deployed**, and no site code has changed. This is all a mock-up and benchmark folder.
-- **Organon baseline (2026-11-30):** every Bekker column of the Categories and De Interpretatione is aligned, in Edghill, Taylor and Owen, by both Opus and Sonnet, with prompt v4. That makes 288 validated files (the last Opus De Interpretatione columns were still running at this commit) in `docs/mockups/2026-11-18-word-hover/organon/out/`. PROCESS.md, "Organon baseline", has the method. No ruling of John's checks it yet.
+- **Organon baseline (2026-11-30):** every Bekker column of the Categories and De Interpretatione is aligned, in Edghill, Taylor and Owen, by both Opus and Sonnet, with prompt v4. That makes 288 validated files in `docs/mockups/2026-11-18-word-hover/organon/out/`. PROCESS.md, "Organon baseline", has the method. No ruling of John's checks it yet.
+  - Opus and Sonnet agree exactly (same unit, same Literal and Loose words) on 67% of Greek tokens in Cat Edghill, 77% in Taylor and 78% in Owen. In Int the figures are 63%, 76% and 78% (`organon/agree.json`). Edghill, the freest of the three, splits the models most.
 
 ## Next
 

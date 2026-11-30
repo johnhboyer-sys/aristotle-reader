@@ -1,0 +1,44 @@
+{
+ "Cat-edghill": {
+  "columns": 30,
+  "tokens": 10205,
+  "exact": 0.6676,
+  "unit_lit": 0.7514,
+  "both_empty": 0.1498
+ },
+ "Cat-owen": {
+  "columns": 30,
+  "tokens": 10205,
+  "exact": 0.778,
+  "unit_lit": 0.8163,
+  "both_empty": 0.1075
+ },
+ "Cat-taylor": {
+  "columns": 30,
+  "tokens": 10205,
+  "exact": 0.7665,
+  "unit_lit": 0.812,
+  "both_empty": 0.0779
+ },
+ "Int-edghill": {
+  "columns": 18,
+  "tokens": 6076,
+  "exact": 0.6317,
+  "unit_lit": 0.7362,
+  "both_empty": 0.1287
+ },
+ "Int-owen": {
+  "columns": 18,
+  "tokens": 6076,
+  "exact": 0.7758,
+  "unit_lit": 0.8252,
+  "both_empty": 0.0867
+ },
+ "Int-taylor": {
+  "columns": 18,
+  "tokens": 6076,
+  "exact": 0.7551,
+  "unit_lit": 0.8155,
+  "both_empty": 0.0525
+ }
+}
