@@ -1,0 +1,825 @@
+{
+ "translations": {
+  "edghill": "E. M. Edghill (Oxford, 1928)",
+  "taylor": "Thomas Taylor (1812)",
+  "owen": "O. F. Owen (Bohn, 1853)"
+ },
+ "chunks": [
+  {
+   "id": "Cat-1a",
+   "work": "Cat",
+   "column": "1a",
+   "greek_tokens": 260,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 356,
+    "taylor": 391,
+    "owen": 338
+   },
+   "words_sha256": {
+    "edghill": "ef07c987af93277fe272eecfb5e3b8dcd0adc63a7af272496a770204401a299e",
+    "taylor": "8a4725f72ec6244f7b5a2984754a204c05a9ffc39a02068fc44453d6e3e8497a",
+    "owen": "09f1cb04aaf24a42484de90043d710d80f73cd3e189c7a2da7664dbf64193dc4"
+   }
+  },
+  {
+   "id": "Cat-1b",
+   "work": "Cat",
+   "column": "1b",
+   "greek_tokens": 253,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 309,
+    "taylor": 361,
+    "owen": 291
+   },
+   "words_sha256": {
+    "edghill": "e1298f42654f15e5ff535fa3462a0f3ed999ad8ed20d3043795335becbd97ce2",
+    "taylor": "462ae38a8cb719f2aab344e45e773da78e054329d6b1624aeb3dbd7e4a02f296",
+    "owen": "6dc7f2b4004252dde6d57de0798752c394366db2471ce6776d9b296c13a0f4e8"
+   }
+  },
+  {
+   "id": "Cat-2a",
+   "work": "Cat",
+   "column": "2a",
+   "greek_tokens": 327,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 453,
+    "taylor": 481,
+    "owen": 442
+   },
+   "words_sha256": {
+    "edghill": "0561f708aeb7c66602cfea37e6f91a7698436336b2c397841f9d5eca7bac6f44",
+    "taylor": "13d6a3e811ac45b69bedb6e03ebf4474725bf0b5eeb7d287262be9d30d317316",
+    "owen": "cf9e13b75ef44bad71658d7eaaa9a69258a4d638cd2de545e9d68356ce9216ea"
+   }
+  },
+  {
+   "id": "Cat-2b",
+   "work": "Cat",
+   "column": "2b",
+   "greek_tokens": 368,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 507,
+    "taylor": 500,
+    "owen": 431
+   },
+   "words_sha256": {
+    "edghill": "dbb34b14b16b9601b8e2b8e2a2e95b57b9e89eedf254ab7ea403248b1b8de1be",
+    "taylor": "da04916dd6b9dea5f2371e4e3c6bf9b8ae6ae6d59e6e11fbe918e3dce8a9e78c",
+    "owen": "b18f347254f5811795c5dd2d1b210d37522b30aea80ba146346a7f67b143a807"
+   }
+  },
+  {
+   "id": "Cat-3a",
+   "work": "Cat",
+   "column": "3a",
+   "greek_tokens": 362,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 493,
+    "taylor": 467,
+    "owen": 481
+   },
+   "words_sha256": {
+    "edghill": "d0eee09f98f90ea934115c124b9b1f67bc3510dd7e003ef916df2a1a68f32e6a",
+    "taylor": "3971e40294a7278c04a4f1b7e777bdcf66b47f0e16e55c028374ffbfb4f617f4",
+    "owen": "c1993d1a32f3e3af913948c8d1056efd717facc35d428c013ac790263918a2de"
+   }
+  },
+  {
+   "id": "Cat-3b",
+   "work": "Cat",
+   "column": "3b",
+   "greek_tokens": 370,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 498,
+    "taylor": 444,
+    "owen": 356
+   },
+   "words_sha256": {
+    "edghill": "78820fddb32c09a5507d760ffe0463c3d527bac6fa0f8cee7b94897a1318d83d",
+    "taylor": "7aa50496e795878b8418909f7665d61d3b3687bf64fa9b81c2d7c43dc5060c7e",
+    "owen": "070036217619dae533f1af0eae26b243bcb45ffa943ccb9861b24e7e07cb6a8f"
+   }
+  },
+  {
+   "id": "Cat-4a",
+   "work": "Cat",
+   "column": "4a",
+   "greek_tokens": 342,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 452,
+    "taylor": 474,
+    "owen": 519
+   },
+   "words_sha256": {
+    "edghill": "cf7a012d7c9a057d53369b44cc61b2ca669ac73ab43cbf8ef0b1595d49e224f8",
+    "taylor": "6605780731cf0f5515f7affee774db57eddfb4f126cb3b40b95671f477c2d21f",
+    "owen": "89e450f923824e2cc33f101f143902654c4fd7622c687bdf1b8b3566a52a7dac"
+   }
+  },
+  {
+   "id": "Cat-4b",
+   "work": "Cat",
+   "column": "4b",
+   "greek_tokens": 351,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 470,
+    "taylor": 437,
+    "owen": 426
+   },
+   "words_sha256": {
+    "edghill": "9626e9c70ef732657bed7a29905a2827fab13451ece87794683a5fdf78c2ffe8",
+    "taylor": "c67bbee87a4ca3098ee1b8f6e6c1fc7dad934dbafc40df14dcd467f193334496",
+    "owen": "b3ea9e54bbe36d99262781fd3d886adcef5b03be58e4dbf4513c011764826a1b"
+   }
+  },
+  {
+   "id": "Cat-5a",
+   "work": "Cat",
+   "column": "5a",
+   "greek_tokens": 381,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 527,
+    "taylor": 545,
+    "owen": 451
+   },
+   "words_sha256": {
+    "edghill": "18c040be9216617e42b8e802e93ac18c269c99484642c163bd0460afa7485c59",
+    "taylor": "964fd20f17313e2d7089f8564cd5db4a2b9a5058c56305e63c140ea330d2715f",
+    "owen": "d9b151ec7d4839e1bd4f8749f95e360b0636323c44246b03590ead698baa5894"
+   }
+  },
+  {
+   "id": "Cat-5b",
+   "work": "Cat",
+   "column": "5b",
+   "greek_tokens": 382,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 492,
+    "taylor": 536,
+    "owen": 509
+   },
+   "words_sha256": {
+    "edghill": "b39463d880322e3a4a59b538d00b41d18b94101e10329b8770f4bb6ec671e20a",
+    "taylor": "a6c9d532879a1e7885b2b979a4cc670f9a5210987d43c5227decfbd62f4d4799",
+    "owen": "1842bb1b3abcee179f1c18a8aa694bacbb38e9f9d34bfd9fa57ee99d34b52393"
+   }
+  },
+  {
+   "id": "Cat-6a",
+   "work": "Cat",
+   "column": "6a",
+   "greek_tokens": 377,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 507,
+    "taylor": 525,
+    "owen": 474
+   },
+   "words_sha256": {
+    "edghill": "46f7510b10773f2bda7d9a2634470ee73ec2acc0a15fbab5704a90adfa599f00",
+    "taylor": "fb4dad59dcafd6a5386965e069237317a30f641dc5143d074c2f26c5406792a6",
+    "owen": "6ff04017d9e1f7c3a96f126e178d4475ca8c48fd6fb6631212641c41df378094"
+   }
+  },
+  {
+   "id": "Cat-6b",
+   "work": "Cat",
+   "column": "6b",
+   "greek_tokens": 350,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 497,
+    "taylor": 515,
+    "owen": 400
+   },
+   "words_sha256": {
+    "edghill": "9aca93fdcf2c0f500456673a5be651a81eb15eb7a77e6eece8de8b0289facb2e",
+    "taylor": "b90366c4f7f4575a79a7bf152449472c8eb1591a18d25b3b7f2e94bc434e5083",
+    "owen": "0337711cab898f4f72ea22b7c69d5be8a16d4c268e8df4ca6346bd85d3ba691c"
+   }
+  },
+  {
+   "id": "Cat-7a",
+   "work": "Cat",
+   "column": "7a",
+   "greek_tokens": 339,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 551,
+    "taylor": 561,
+    "owen": 546
+   },
+   "words_sha256": {
+    "edghill": "bad074e2a36c5611dc9f39ab86fe76beadfbe441c7fdfed455760e818d41f473",
+    "taylor": "e3df0fb2a7b48c85052de06f92dd01dd900fd9bba38296658a7638a23fff387c",
+    "owen": "bc4f61de89a88d5f489a75b4df5743d6bb599ed2a41d7fefac44a657f8766eee"
+   }
+  },
+  {
+   "id": "Cat-7b",
+   "work": "Cat",
+   "column": "7b",
+   "greek_tokens": 347,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 535,
+    "taylor": 517,
+    "owen": 492
+   },
+   "words_sha256": {
+    "edghill": "5e735cc89379e306c8c385b6c7d6f96be7ad2e936ad6a1a03c7a49a0e23eecbe",
+    "taylor": "24b19326dc2805f1bfbe4d3452026fa66af751f5c1714dd9b94b5b37882efa6b",
+    "owen": "7868af5ea29c7deab7c4dece9c1c0425e847f4b09a961581e8d3d718c8841c28"
+   }
+  },
+  {
+   "id": "Cat-8a",
+   "work": "Cat",
+   "column": "8a",
+   "greek_tokens": 390,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 502,
+    "taylor": 555,
+    "owen": 544
+   },
+   "words_sha256": {
+    "edghill": "7b50c9dce9886251fa62d543993810f45db4350e7a9ba4ed7c96434dfdff9fca",
+    "taylor": "b58883efd81704b57b6a15942ab72f507f684d2da42a61b7eede613617518902",
+    "owen": "c334fb1715eb71c77d92a9fb10588641e97abf237cd29c5c091e80bec2b996aa"
+   }
+  },
+  {
+   "id": "Cat-8b",
+   "work": "Cat",
+   "column": "8b",
+   "greek_tokens": 356,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 523,
+    "taylor": 516,
+    "owen": 462
+   },
+   "words_sha256": {
+    "edghill": "3080ded1f2a66847493a18e1da63988017b1e29a567d3084779cb13336da0c24",
+    "taylor": "52d6f2af06fda4069af4540fc8180740b1c7b6dacd4cb92b96db20a59f8e0f14",
+    "owen": "6fe035f52d673342765253850b98b33d3cfba84da9c704d55a5fb57b0702314d"
+   }
+  },
+  {
+   "id": "Cat-9a",
+   "work": "Cat",
+   "column": "9a",
+   "greek_tokens": 310,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 477,
+    "taylor": 440,
+    "owen": 349
+   },
+   "words_sha256": {
+    "edghill": "677030ca1812a5fd2c539062ba6e7cd583201376c83d2714ff31d1ec9e744fa8",
+    "taylor": "cdc2803400a36e86e13a7971ccb576737a6852bcb22f84ff319fc4fdcfc9c3d5",
+    "owen": "aa2f8e5c34d524fdaf7ecbcfc1206cb46482b1f70eb4c3cf70fc275ae98174db"
+   }
+  },
+  {
+   "id": "Cat-9b",
+   "work": "Cat",
+   "column": "9b",
+   "greek_tokens": 305,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 422,
+    "taylor": 433,
+    "owen": 398
+   },
+   "words_sha256": {
+    "edghill": "c7f699e5c7e0f6a513ef7335b28a543e4ae2a4439b81e9c24de0e1f51a52fc04",
+    "taylor": "f38fde23f06c6e079a7f0e28340e206ee391e58851d6d4e7ab4d5649dd474f1d",
+    "owen": "f09334fbfdb470d83afda3a970883659dd070a663337491fe8b7dc5acb6e30e7"
+   }
+  },
+  {
+   "id": "Cat-10a",
+   "work": "Cat",
+   "column": "10a",
+   "greek_tokens": 307,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 448,
+    "taylor": 443,
+    "owen": 419
+   },
+   "words_sha256": {
+    "edghill": "6a56265f93345a1c9e82de61dedf1c777580e6f752c7b231e868727bd497d8ca",
+    "taylor": "0220cf25c7c7a11963a8a62a8238cb8e3a456440e1865c3ebb7f2c18f942ee30",
+    "owen": "50fc0caebf85f8fc568ccb950b1aff68ca248c54255d61292d013aa429e75a3e"
+   }
+  },
+  {
+   "id": "Cat-10b",
+   "work": "Cat",
+   "column": "10b",
+   "greek_tokens": 303,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 461,
+    "taylor": 427,
+    "owen": 346
+   },
+   "words_sha256": {
+    "edghill": "42a355fd61444931062d6c80eeedb84db4e589fad3dc9c0446f3ba91614e9a92",
+    "taylor": "f8e476e1ecca702ca53178aa15e4023cc6750782942344c89d8466fd0169545f",
+    "owen": "9ff298bfca34707bbfa3cb28086e439f14e55a9f7f88eb307031a749f370d00c"
+   }
+  },
+  {
+   "id": "Cat-11a",
+   "work": "Cat",
+   "column": "11a",
+   "greek_tokens": 343,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 472,
+    "taylor": 516,
+    "owen": 450
+   },
+   "words_sha256": {
+    "edghill": "2bb7c3fd4e5cdbe9bf11e70a1d2db8352ec8a7dd607cca8aca5e2d83fa3b830e",
+    "taylor": "8e9f9c9bfd6d135d32dbff442f70a72f377dd358a026708df8c6a04e71ce1369",
+    "owen": "21f082d33d1422e8801c63198c52a2d5b60577ad4757fff6a1c3ce46c586541a"
+   }
+  },
+  {
+   "id": "Cat-11b",
+   "work": "Cat",
+   "column": "11b",
+   "greek_tokens": 363,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 472,
+    "taylor": 515,
+    "owen": 462
+   },
+   "words_sha256": {
+    "edghill": "1beae06b81036fde05d987d64c6644e8ea176a56311a8855c7f8d151a4f2660c",
+    "taylor": "5413328d20c62a13a19a542e11b18ec15a4eede15bac38e2e175ccb67d0af9c2",
+    "owen": "358f72acac59843db46a575a92e803b809f54171df6f446812c629558830472c"
+   }
+  },
+  {
+   "id": "Cat-12a",
+   "work": "Cat",
+   "column": "12a",
+   "greek_tokens": 397,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 577,
+    "taylor": 584,
+    "owen": 511
+   },
+   "words_sha256": {
+    "edghill": "d7e8912e3e2df5b86fe852ae4b198106722655c6862075a30e98e85016ca6cca",
+    "taylor": "e560a7abca4f44e11521d73ea423f820c713887245ff48129da98d79eb080c47",
+    "owen": "384bdf319db6c87ee12a14f8d4bd5c9c0d2d8d881305b16824d1ee0e22f0e98b"
+   }
+  },
+  {
+   "id": "Cat-12b",
+   "work": "Cat",
+   "column": "12b",
+   "greek_tokens": 366,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 548,
+    "taylor": 532,
+    "owen": 451
+   },
+   "words_sha256": {
+    "edghill": "d75ae35a714fa0deae98489c904ec3a234a7d12836a3d9995e3060c6e764ece2",
+    "taylor": "15f52d6bf4fff94d950df3f36546031de9b2309a6005facb2255a0a789698b1e",
+    "owen": "a0f8ec696b8f852ef6aea5439c0641a98df7f44dc39ef3207687ee64089543a3"
+   }
+  },
+  {
+   "id": "Cat-13a",
+   "work": "Cat",
+   "column": "13a",
+   "greek_tokens": 334,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 491,
+    "taylor": 518,
+    "owen": 455
+   },
+   "words_sha256": {
+    "edghill": "6e5705b9fd3a74b816bfc944e17ca935eb9b12e13f02f6897de9111ca84ba2d1",
+    "taylor": "749042db6bb09b5ed584f16d97d7aad76bef6ca17b83ad3ebe7f588ac39a66c3",
+    "owen": "f88598a3662f5cbaa0c68d2951aa6960cf8c41c0dd03a4ce929dc8237a25a04b"
+   }
+  },
+  {
+   "id": "Cat-13b",
+   "work": "Cat",
+   "column": "13b",
+   "greek_tokens": 353,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 536,
+    "taylor": 502,
+    "owen": 437
+   },
+   "words_sha256": {
+    "edghill": "062dd83f0d23477381d757afc11778846841205dbd9b4602fd9fa3ebaf9d6aeb",
+    "taylor": "ad2470289be154009fc14a5c1c8e7a04c7dc4b9cf5892679de6edc15cae33f79",
+    "owen": "a4c345eb41a224440cc82930c3fb6f873b5f3dd47ca6b9f2bd2f1343974c5171"
+   }
+  },
+  {
+   "id": "Cat-14a",
+   "work": "Cat",
+   "column": "14a",
+   "greek_tokens": 353,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 456,
+    "taylor": 753,
+    "owen": 392
+   },
+   "words_sha256": {
+    "edghill": "773bb7eed69f6c5cb1755f8df8f2f43c2b72e8a5c48fc6cf8d4a8301ab8f41a8",
+    "taylor": "6960d267b199733b718fa11076213208ebd4b645adce0bbe7dc03b6622361837",
+    "owen": "5fc8841f19a0c7c2a148d40f4145a6a5064bf71d65435175437c9b9ed9b03b95"
+   }
+  },
+  {
+   "id": "Cat-14b",
+   "work": "Cat",
+   "column": "14b",
+   "greek_tokens": 337,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 538,
+    "taylor": 496,
+    "owen": 477
+   },
+   "words_sha256": {
+    "edghill": "bf9e226a99f6d551c009e513dcd31e35b5fbf981f5193c8b4c2631329c8052bb",
+    "taylor": "2678879ad9c162e27e44bf65807f7d2aeb9258c585dde39113575a9a02d9e529",
+    "owen": "0bbf63b1003c13d4df1f2320bf147e26261b6a762d9f46f11130c07227d400f6"
+   }
+  },
+  {
+   "id": "Cat-15a",
+   "work": "Cat",
+   "column": "15a",
+   "greek_tokens": 282,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 418,
+    "taylor": 398,
+    "owen": 359
+   },
+   "words_sha256": {
+    "edghill": "2f04489a1ec3850afd7ea1d8327f69e06fe3f23b8e27133a0f79c7e505f9e3cc",
+    "taylor": "2ba2f8e8c43dccdf3606b05d7d522a566cab5d2fb62a3a9fbc700f64793af036",
+    "owen": "8ccbca394a796e479b4881e4c53c4ad112727847772f0f32f9d5479b540ada02"
+   }
+  },
+  {
+   "id": "Cat-15b",
+   "work": "Cat",
+   "column": "15b",
+   "greek_tokens": 297,
+   "source_sha256": "e4848532942a6f9b31b0e17b5080b6b33d4b57bd4651b7218cd53696ad87fe00",
+   "words": {
+    "edghill": 454,
+    "taylor": 430,
+    "owen": 348
+   },
+   "words_sha256": {
+    "edghill": "ab9dcffa218b330ac1d0c7e6fbf279e0cfab14163a01b4587cad23710be8c856",
+    "taylor": "2933cd012451513bcf5641b11944173cd3b5319fab2283fcd47d3ef545a5ab61",
+    "owen": "13417e8fac58ef5236ae1d1d25330cac83e275b4717b336604daca8b686ff98b"
+   }
+  },
+  {
+   "id": "Int-16a",
+   "work": "Int",
+   "column": "16a",
+   "greek_tokens": 306,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 407,
+    "taylor": 434,
+    "owen": 396
+   },
+   "words_sha256": {
+    "edghill": "2e741eff329e62c135867e6fb416805c85c9f9db5841b3bba1cf565f5db718d2",
+    "taylor": "a9ff5cccf8864c51cf23d3b3645c4829e2ad97e5d46610551ffc05c97847e7ec",
+    "owen": "4adb4a2f8fddf623d8741531c8c68186b5fcf47b30695e3b3a49d79115268677"
+   }
+  },
+  {
+   "id": "Int-16b",
+   "work": "Int",
+   "column": "16b",
+   "greek_tokens": 299,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 491,
+    "taylor": 520,
+    "owen": 444
+   },
+   "words_sha256": {
+    "edghill": "8d17c5e52a0bdd2c980a676107a4070929f23f2cf54e1bf04be2341ad6b56025",
+    "taylor": "e5d576db9cbbf90f46b2ce302c780b95ef3c1993ec9bc3480e2386c99694ba27",
+    "owen": "f22e59101fe77888f4819a8c1a802a3f237205c7ebf25c7236133a7d3667b09c"
+   }
+  },
+  {
+   "id": "Int-17a",
+   "work": "Int",
+   "column": "17a",
+   "greek_tokens": 358,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 543,
+    "taylor": 524,
+    "owen": 498
+   },
+   "words_sha256": {
+    "edghill": "f903083b82f26cab9ef6bbf11a0f42116f2ee0ed3a8e6f70884602de94ea4aad",
+    "taylor": "46f3a44c16692348141dcb35f8edbbb907b158f5279e250f90a1d2e08def535d",
+    "owen": "144f6a2735c3b5bddf9ce0c6b2fb32e718a7fe9287b5cdb745984c8e2c57e56d"
+   }
+  },
+  {
+   "id": "Int-17b",
+   "work": "Int",
+   "column": "17b",
+   "greek_tokens": 353,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 602,
+    "taylor": 501,
+    "owen": 433
+   },
+   "words_sha256": {
+    "edghill": "339c06f4ed443e15264152c885f7ba483a758db09ebd46785360b04c47b1b1cf",
+    "taylor": "d60ba941f7f825b06ac8114933f3ffff107f0045a555cfd4e192f8c1a4197907",
+    "owen": "d03f30b2bfac79d82d879f678e8d616daa69fcf4b5d9e037c859876718c258d4"
+   }
+  },
+  {
+   "id": "Int-18a",
+   "work": "Int",
+   "column": "18a",
+   "greek_tokens": 370,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 599,
+    "taylor": 543,
+    "owen": 466
+   },
+   "words_sha256": {
+    "edghill": "2e6c755c2bd3b518e1a442734b66da1df37a69094b53e9c2b5794d6a8bfdb237",
+    "taylor": "23601b9df6401d4fd20969aac53b6799859c2c19679a59aaf5514696b8fe0741",
+    "owen": "10b2f782ea3dad31e2bea0751b6a16ea2f9f91d8502ce4b393b7777fa35ea76b"
+   }
+  },
+  {
+   "id": "Int-18b",
+   "work": "Int",
+   "column": "18b",
+   "greek_tokens": 391,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 642,
+    "taylor": 615,
+    "owen": 599
+   },
+   "words_sha256": {
+    "edghill": "1aa2f6f4f8c74f6012ca73b06506ab52ba9e5629b0a4cbfa6cda2f54db295d59",
+    "taylor": "d8600259b3b0240c9d21803c40c8b0386511715155b89d4d59df5e2723507a4f",
+    "owen": "576b300c04f052cffcb6b200e322d341d4d56541b463f22317e461a64ae74f18"
+   }
+  },
+  {
+   "id": "Int-19a",
+   "work": "Int",
+   "column": "19a",
+   "greek_tokens": 392,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 643,
+    "taylor": 621,
+    "owen": 500
+   },
+   "words_sha256": {
+    "edghill": "261e873680387138671f299dda0f32c090a7886fd45a17d906dd6613be05def7",
+    "taylor": "fbf67f402f14015cbddde179d82715cf3ed992e6dec018733e72081d37e4c4f5",
+    "owen": "cd4754bfe9a835a9e576e5070d964902448c7c8459f03f870e1013c2be26858f"
+   }
+  },
+  {
+   "id": "Int-19b",
+   "work": "Int",
+   "column": "19b",
+   "greek_tokens": 385,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 598,
+    "taylor": 562,
+    "owen": 528
+   },
+   "words_sha256": {
+    "edghill": "85f58583e9206dbd26a7477573f2f31b80f65d4734922a08b12d3f2ff6af70b3",
+    "taylor": "1fef1ebb588f58b4ea689d6df1ca7db6c8890f4c50db093520b4c01ee222324d",
+    "owen": "078964c48d70977699ddf617aa7fa7d059bdbda9c3a34f7fe339f579500de892"
+   }
+  },
+  {
+   "id": "Int-20a",
+   "work": "Int",
+   "column": "20a",
+   "greek_tokens": 382,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 586,
+    "taylor": 493,
+    "owen": 500
+   },
+   "words_sha256": {
+    "edghill": "4320d0b597869cb5ad4df778a5016aa136b4148135d81881c57c43de4277c54c",
+    "taylor": "14a12e5aa1ba6bb7272434a8c28b87e851953226684dc5c6d478d3535ed4e081",
+    "owen": "598e4e696545e94e7eb5e018d7adba9f8b6e27beab85563d16dc0572193f7754"
+   }
+  },
+  {
+   "id": "Int-20b",
+   "work": "Int",
+   "column": "20b",
+   "greek_tokens": 389,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 653,
+    "taylor": 564,
+    "owen": 532
+   },
+   "words_sha256": {
+    "edghill": "50c8176b8a747babf70fdc3f6de94e2f66dcfb41ec2e453c490bdbdda6a325c0",
+    "taylor": "1fa632948e2b45b8672c3b0620507e928e8dd6ca2d6f0e36111f69a5feca3728",
+    "owen": "dee3f33f029566f654b56b612257ea2af2589e3fdbb93745f6cdf574b04f1523"
+   }
+  },
+  {
+   "id": "Int-21a",
+   "work": "Int",
+   "column": "21a",
+   "greek_tokens": 361,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 643,
+    "taylor": 556,
+    "owen": 461
+   },
+   "words_sha256": {
+    "edghill": "eeacb9073c3527ff0d7abb320cf070f3e44e87f753c8fe4fa45bddda68235bba",
+    "taylor": "b6a8215f2d8032ba9463144de84c6e8e1bd3631796fe8fa33247fad57af2c36f",
+    "owen": "37a22759881344471fb4c13fd9a9815f227ece96e10f4a74916e1dcd887125e4"
+   }
+  },
+  {
+   "id": "Int-21b",
+   "work": "Int",
+   "column": "21b",
+   "greek_tokens": 347,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 545,
+    "taylor": 592,
+    "owen": 590
+   },
+   "words_sha256": {
+    "edghill": "07c9e41efa66310cc849b3cd704931c0ce6583c45de374e36913fe3358845d7d",
+    "taylor": "0bda0f5dc209e28d2332cb628e2bba18f3e1fb484d1d675fd3c6b0acdaa00349",
+    "owen": "50f29b5db204e39b0fa9516be64dd1983c789bea07561b917e173350a36445d7"
+   }
+  },
+  {
+   "id": "Int-22a",
+   "work": "Int",
+   "column": "22a",
+   "greek_tokens": 339,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 663,
+    "taylor": 581,
+    "owen": 575
+   },
+   "words_sha256": {
+    "edghill": "d24b84969e7e18d8a784aeb44f55bcff8ca2fa2a893d4dde5978d0e8c40d07a6",
+    "taylor": "879add150ffadf22f7172b9946179830ae6d4b4dec4a01803c913c9719afd37a",
+    "owen": "36bfaa1270d29eaaad08fe0c18c5a9cbfa38701f3aa764725cb9588e4b2fb57e"
+   }
+  },
+  {
+   "id": "Int-22b",
+   "work": "Int",
+   "column": "22b",
+   "greek_tokens": 382,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 632,
+    "taylor": 620,
+    "owen": 505
+   },
+   "words_sha256": {
+    "edghill": "7f51e64e302e1b89f4217707ce52dced2fdc2e50f60c2a94235c99812972bcb4",
+    "taylor": "c521010abcefaeebab588586c1422c93ea35ffbf3ecd48b1b655032913d072ad",
+    "owen": "4f2066b8955492ebbba6d4804bf6c53d084a9d8c189b44595d4b49df05c5bf92"
+   }
+  },
+  {
+   "id": "Int-23a",
+   "work": "Int",
+   "column": "23a",
+   "greek_tokens": 394,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 652,
+    "taylor": 587,
+    "owen": 575
+   },
+   "words_sha256": {
+    "edghill": "41815b298ea58977394b4bf5629c1609e195a0136ff266aa6a1118b6e11c1394",
+    "taylor": "d11ace5ebc4970a293a2273e193ff9dce56939d34457f4c876c46ddd127974f5",
+    "owen": "ac4bf0bd2793a609dc59e545d3d533e08ab15215182d42192c09ed5e237313b0"
+   }
+  },
+  {
+   "id": "Int-23b",
+   "work": "Int",
+   "column": "23b",
+   "greek_tokens": 433,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 701,
+    "taylor": 700,
+    "owen": 650
+   },
+   "words_sha256": {
+    "edghill": "52eee571384f22b02212e30a9f3c64e26e2f15acbfffb3c73d733cf628c681f4",
+    "taylor": "e47930374d96e43d704a5e391cebaccaf232c486f3cc1e54379f905acd252338",
+    "owen": "2e1e2eb4b2fd7e21b36774eafc240faee937c678996c46c60015cb05c17400d1"
+   }
+  },
+  {
+   "id": "Int-24a",
+   "work": "Int",
+   "column": "24a",
+   "greek_tokens": 100,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 159,
+    "taylor": 135,
+    "owen": 102
+   },
+   "words_sha256": {
+    "edghill": "7414ce6d84597e53bfd1e21051a48f5fbcffb00ff5a89a4c0c5b37c663a6c755",
+    "taylor": "151de48602fdd21015645255fe01e2b3b1591cce8e3f5790922fbfcdbd0105d0",
+    "owen": "225f614a0ed9f469a178319a70561b5b3eb4641b5e608ff7435cc723fd5294f4"
+   }
+  },
+  {
+   "id": "Int-24b",
+   "work": "Int",
+   "column": "24b",
+   "greek_tokens": 95,
+   "source_sha256": "8ee3d33f63a7e0268aaca3d3ef60bea2fb491cd836b615a9eddbbfb6e715ff1c",
+   "words": {
+    "edghill": 139,
+    "taylor": 149,
+    "owen": 135
+   },
+   "words_sha256": {
+    "edghill": "0eb3a02beb148b38c21da1656ea9187fea5c3e7a7f441026f4c654c97f18f406",
+    "taylor": "b76e27dde52a42d313b9ce1068dd08a3923a32ccad913135300e38feadd40d80",
+    "owen": "9e47ffdb711f4425c8c63668b427ec20e76577973bafd8f7793f474a0b03f8e4"
+   }
+  }
+ ]
+}

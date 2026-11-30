@@ -41,6 +41,21 @@ The handoff for the track is `HANDOFF-WORDHOVER.md` at the repo root. This file 
 
    Scoring each list's recall of his changes tells us how much of a chapter he would need to check in future.
 
+## Organon baseline (2026-11-30)
+
+A first alignment of the whole of the Categories and De Interpretatione, in every public translation, by two models. It is a baseline: no ruling of John's checks it.
+
+- **Translations:** Edghill (the book file's `english`, printed ticks), Taylor (`ross`, printed ticks), Owen (`overlays.owen`, estimated ticks). Ackrill is gated and left out.
+- **Chunks:** one per Bekker column, 48 in all (30 Cat, 18 Int; 16,281 Greek tokens). `organon/prep.py` cuts them from the live book files. The English edge is the site's own cut at the tick, so a few words at each edge belong to the next column; the prompt tells the aligner to leave those unlinked. Owen's edges are rougher, since his ticks are estimates.
+- **Ids:** `<col><line><sub>.<tok>`, e.g. `1a1.0`. Cat 2b and 6a split a Bekker line into sub-lines (`2b6a`, `6a28a`), so the sub-letter is part of the id.
+- **Prompt:** v4 unchanged, plus a note on the column edge (`organon/gen_prompts.py`).
+- **Runs:** one subagent per chunk and model (Opus 5.5 and Sonnet 5.5), each doing the three translations in turn, by reading, with code only to write out the JSON. Each agent wrote to `organon/pending/` (gitignored), and `organon/validate.py` moved a file to `organon/out/` only once every Greek token sat in exactly one unit and every word number was in range.
+- **Outputs:** `organon/out/<work>-<col>-<translation>-<model>.json`, 288 files. Each carries the `words_sha256` of the word list it numbers against, and `organon/cut-index.json` holds every chunk's hashes and the book files' hashes. A later re-cut must match these before anything is scored or shown against it.
+- **Agreement:** `organon/agree.py` compares Opus and Sonnet token by token (`agree.json`).
+- **Known gaps:**
+  - The word regex (`[A-Za-z’'-]+`, shared with `template.html`) skips Greek-script words inside the English. Owen and Taylor quote Greek in Int 16a–16b (τραγέλαφος, Φίλωνος …), and those words cannot be linked.
+  - Taylor's Cat 14a English carries about 320 words of an inserted note (an Archytas passage) inline. That is a fault in the site text, not the alignment.
+
 ## The review page
 
 John likes this page and uses it as it is. **Do not redesign it, restyle it, or replace it with a new tool.** Changes go in only when he asks for a specific feature. Supplied and Join/Split were added that way.
@@ -126,3 +141,6 @@ In the book file, `english` is Rackham, `ross` is Ross, `third` is Ostwald, and 
 | `test-i3/john-db/` | Snapshot of John's I.3 corrections and units |
 | `test-i3/crib/crib-i2.json` | The literal crib from the v3 test |
 | `compare/` | Four-translation comparison: prep, Opus notes (`compare-i2.json`, `compare-i3.json`), and the page builder |
+| `organon/prep.py`, `gen_prompts.py`, `validate.py`, `agree.py` | Organon baseline: cut by column, write prompts, check and stamp outputs, compare models |
+| `organon/cut-index.json` | Word counts and hashes of every Organon chunk, and of the book files they came from |
+| `organon/out/` | The 288 baseline alignments (Cat and Int × three translations × Opus and Sonnet) |
