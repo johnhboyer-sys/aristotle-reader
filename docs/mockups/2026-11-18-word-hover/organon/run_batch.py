@@ -1,7 +1,8 @@
 """Send the alignments not yet in out/ to the Message Batches API (50% price).
 
 Same prompt files as the subagent workers (cuts/prompts/, prompt v4 + the
-column-edge note), same JSON schema, effort medium as in the v4 benchmark.
+column-edge note), same JSON schema. Effort is each model's own default
+(Opus medium, Sonnet high); --effort overrides it.
 Results go through validate.py exactly like a worker's file.
 
 Setup (the cuts are gitignored, so make them first):
@@ -28,7 +29,9 @@ from prompt_v2 import SCHEMA  # noqa: E402
 
 MODELS = {"opus": "claude-opus-5-5", "sonnet": "claude-sonnet-5-5"}
 PRICE = {"opus": (4.0, 20.0), "sonnet": (2.0, 10.0)}   # $/MTok in, out; Batch is half
-EFFORT = "medium"
+# Each model's own default. On 2026-11-30 Sonnet ran at "medium", a step below
+# its default, and came out weaker (HANDOFF-WORDHOVER.md); don't lower it again.
+EFFORT = {"opus": "medium", "sonnet": "high"}
 BATCHES = HERE / "batches.json"
 LOG = HERE / "batch-log.json"
 
@@ -83,11 +86,11 @@ def submit(args):
     client = anthropic.Anthropic()
     reqs = [Request(custom_id=cid, params=MessageCreateParamsNonStreaming(
         model=MODELS[m], max_tokens=32000,
-        output_config={"effort": EFFORT, "format": {"type": "json_schema", "schema": SCHEMA}},
+        output_config={"effort": args.effort or EFFORT[m], "format": {"type": "json_schema", "schema": SCHEMA}},
         messages=[{"role": "user", "content": prompt_text(c, t)}])) for cid, c, t, m in items]
     b = client.messages.batches.create(requests=reqs)
     rec = load(BATCHES, [])
-    rec.append({"id": b.id, "ids": [r["custom_id"] for r in reqs], "effort": EFFORT, "fetched": False})
+    rec.append({"id": b.id, "ids": [r["custom_id"] for r in reqs], "effort": args.effort or EFFORT, "fetched": False})
     BATCHES.write_text(json.dumps(rec, indent=1))
     print("submitted", b.id, len(reqs), "requests;", b.processing_status)
 
@@ -152,5 +155,6 @@ if __name__ == "__main__":
     ap.add_argument("--models", default="opus,sonnet", type=lambda s: s.split(","))
     ap.add_argument("--works", default="APr,APo", type=lambda s: s.split(","))
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--effort", default=None, help="override every model's default effort")
     a = ap.parse_args()
     {"plan": plan, "submit": submit, "status": status, "fetch": fetch}[a.cmd](a)
