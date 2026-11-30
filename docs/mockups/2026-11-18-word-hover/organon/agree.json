@@ -1,4 +1,39 @@
 {
+ "APo-bouchier": {
+  "columns": 61,
+  "tokens": 22671,
+  "exact": 0.4774,
+  "unit_lit": 0.5622,
+  "both_empty": 0.1308
+ },
+ "APo-mure": {
+  "columns": 61,
+  "tokens": 22671,
+  "exact": 0.4904,
+  "unit_lit": 0.5803,
+  "both_empty": 0.1184
+ },
+ "APo-owen": {
+  "columns": 61,
+  "tokens": 22671,
+  "exact": 0.6492,
+  "unit_lit": 0.7053,
+  "both_empty": 0.0764
+ },
+ "APr-jenkinson": {
+  "columns": 95,
+  "tokens": 37553,
+  "exact": 0.7152,
+  "unit_lit": 0.779,
+  "both_empty": 0.1006
+ },
+ "APr-owen": {
+  "columns": 95,
+  "tokens": 37553,
+  "exact": 0.7538,
+  "unit_lit": 0.7989,
+  "both_empty": 0.0876
+ },
  "Cat-edghill": {
   "columns": 30,
   "tokens": 10205,
