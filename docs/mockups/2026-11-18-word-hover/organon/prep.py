@@ -15,8 +15,8 @@ The column edge in the English is the site's own cut at the Bekker tick. Where
 a sentence straddles two columns, a few words at the edge may fall in the
 neighbour chunk. Owen's ticks are estimates, so his edges are rougher.
 
-Token ids are "<col><line>.<tok>" (1a1.0), the token's index in the site's
-Greek line. Word numbers follow the page builder's regex, so template.html
+Token ids are "<col><line><sub>.<tok>" (1a1.0; 2b6a.3 where the site splits a
+line into sub-lines), the token's index in the site's Greek line. Word numbers follow the page builder's regex, so template.html
 finds the same words. Each translation's word list is hashed into
 index.json; scoring or rebuilding against a later re-cut must check the hash.
 Never re-cut over saved alignments without that check (PROCESS.md, Rebuild).
@@ -47,8 +47,11 @@ for work in ("Cat", "Int"):
     src_hash = hashlib.sha256((SRC / f"{work}-book-01.json").read_bytes()).hexdigest()
     for seg in j["segments"]:
         col = seg["column"]
-        greek = [[f"{col}{l['n']}.{i}", t["t"]] for l in seg["greek"] for i, t in enumerate(l["tokens"])]
-        lines = {f"{col}{l['n']}": l["text"] for l in seg["greek"]}
+        # A line the edition splits (2b6, 2b6a, 2b6b …) keeps its sub-letter in the id.
+        lid = lambda l: f"{col}{l['n']}{l.get('sub', '')}"
+        greek = [[f"{lid(l)}.{i}", t["t"]] for l in seg["greek"] for i, t in enumerate(l["tokens"])]
+        assert len({g for g, _ in greek}) == len(greek), (work, col, "duplicate token ids")
+        lines = {lid(l): l["text"] for l in seg["greek"]}
         texts = {
             "edghill": [seg["english"]["text"]],
             "taylor": [c["text"] for c in seg["ross"]],
