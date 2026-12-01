@@ -49,7 +49,15 @@ cache = {}
 def lm(letter):
     if letter not in cache: cache[letter] = json.load(open(f'tools/sitedata/lm-{letter}.json'))
     return cache[letter]
-forms = {}; unk = set()
+forms = {}; unk = set(); byhead = []
+# the lemma map holds only forms Aristotle uses, so a commentator's form that is itself the headword of one of
+# Aristotle's words is matched to it as well (εἴδησις: Aristotle has only εἴδησιν)
+HEAD = {}
+for i, (disp, g) in lem.items(): HEAD.setdefault(norm(disp), []).append(i)
+# forms of Aristotle's words that the lemma map lacks and are not the headword, placed by hand from Morpheus
+# (Perseus greek-analyses: ei)dh/sews fem gen sg of ei)/dhsis; qaumasi/w| masc/neut dat sg of qauma/sios)
+HAND = {'ειδησεωσ': ['eidhsis'], 'θαυμασιω': ['qaumasios']}
+for k, v in HAND.items(): assert all(i in lem for i in v), k
 texts = []
 for n in d['notes']:
     if n['by'] in ('themistius', 'philoponus', 'simplicius'):
@@ -60,12 +68,15 @@ for txt in texts:
         k = norm(m.group(0)); l = latin(k)
         if not l or k in forms: continue
         ls = lm(l[0]).get(l) if l[0] in 'abgdezhqiklmncoprstufxyw' else None
+        if not ls and k in HEAD: ls = HEAD[k]; byhead.append(k)
+        if not ls and k in HAND: ls = HAND[k]; byhead.append(k)
         if ls: forms[k] = ls
         else: unk.add(k)
 out = {'_about': "Lens data. ari: Bekker line -> for each word of the line (in order), its dictionary forms (ids: letters without accents), from the site's analyses of De anima. lem: id -> [dictionary form, gloss] from the same analyses. forms: each Greek form in the commentators' notes (no accents) -> dictionary form ids, from the site's lemma map. Forms not in the lemma map are left out.",
        'ari': ari, 'lem': lem, 'forms': forms}
 json.dump(out, open('data/lens.json', 'w'), ensure_ascii=False)
 open('data/lens.js', 'w').write('window.LENS = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
+print('matched by headword or by hand', byhead, file=sys.stderr)
 print('lines', len(ari), 'lemmas', len(lem), 'forms', len(forms), 'unmatched forms', len(unk), file=sys.stderr)
 amb = [(loc, i, c) for loc, r in ari.items() for i, c in enumerate(r) if len(c) > 1]
 print('ambiguous Aristotle words', len(amb), file=sys.stderr)

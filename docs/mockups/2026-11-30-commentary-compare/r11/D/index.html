@@ -240,7 +240,7 @@ body.lens-on .wrap > .toc{display:none}
 .lx-r{margin:0}
 .lx-r a{font:600 13px/1 var(--ui);margin-left:6px;display:inline-flex;align-items:center;min-height:32px}
 .lx-n{margin:0 0 8px}
-mark.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
+mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
 .le{padding:14px 0;border-top:1px solid var(--rule)}
 .le-h{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;margin:0 0 8px}
 .le-h .nm{display:flex;align-items:center;gap:8px;min-width:0;min-height:44px}
@@ -741,7 +741,7 @@ function rich(s, marks){
   // data-t: a lemma with its Greek target; data-x: a lemma whose lines this lectio does not hold (no Bekker mark)
   return esc(s).replace(/&lt;(\/?)i&gt;/g, '<$1i>').replace(/&lt;q data-([tx])=&quot;([\w ]+)&quot;&gt;([\s\S]*?)&lt;\/q&gt;/g, (m, kind, k, inner) => {
     const at = kind === 't' ? tgtRange(k) : '';
-    return `<span class="q"><span class="vh">quoting Aristotle${at ? ' ' + at : ''}: </span>${inner}</span>` + (marks && at ? `<span class="bkm" aria-hidden="true">${esc(at)}</span>` : '');
+    return `<span class="q" data-k="${esc(k)}"><span class="vh">quoting Aristotle${at ? ' ' + at : ''}: </span>${inner}</span>` + (marks && at ? `<span class="bkm" aria-hidden="true">${esc(at)}</span>` : '');
   });
 }
 function lecHTML(){
@@ -855,7 +855,7 @@ const lecKeep = () => isLecture() && scrollY > 300 ? S.n : 0;
 function lecRestore(n){ if (n) requestAnimationFrame(() => lecScrollTo(n)); else pinCheck(); }
 
 /* ---------- state ---------- */
-const S = {u: null, lang: 'both', ar: 'both', more: false, peekOpen: !compact(), pinOpen: false, lens: null, lem: '', lensFrom: null, quoted: null, notice: '', para: 0,
+const S = {u: null, lang: 'both', ar: 'both', more: false, peekOpen: !compact(), pinOpen: false, lens: null, lem: '', lensFrom: null, quoted: null, notice: '', para: 0, w: '',
   am: 'whole', tr: '', lecOpen: false, n: 0, go: 0, shut: new Set()};
 try { const j = JSON.parse(localStorage.getItem('d-reader') || 'null'); if (j) { if (j.lang) S.lang = j.lang; if (j.ar) S.ar = j.ar; if (j.am) S.am = j.am; if (j.tr) S.tr = j.tr; } } catch (e) {}
 const savePrefs = () => { try { localStorage.setItem('d-reader', JSON.stringify({lang: S.lang, ar: S.ar, am: S.am, tr: S.tr})); } catch (e) {} };
@@ -880,6 +880,7 @@ function fromHash(){
   if (TRS.some(x => x.id === h.get('tr'))) { S.tr = h.get('tr'); savePrefs(); }
   S.go = +h.get('n') || 0;
   S.para = +h.get('para') || 0;
+  S.w = LX.lem[h.get('w')] ? h.get('w') : '';   // a word to mark in the note, carried by the lens's Open links
   if (h.has('lens')) { const m = /^(\d+[ab]\d+)\.(\d+)$/.exec(h.get('lens')); S.lens = m && lensWord(m[1], +m[2]) ? h.get('lens') : null; S.lem = S.lens ? h.get('lem') || '' : ''; }
   const by = h.get('by');
   // a lost commentator: open the note that reports him, at the report, saying so
@@ -1186,7 +1187,7 @@ function lemmaHTML(u, c){
   return h + esc(nb(lem.slice(pos)));
 }
 function renderNote(){
-  if (isLecture()) { $('note').innerHTML = lecHTML(); return; }
+  if (isLecture()) { $('note').innerHTML = lecHTML(); markWord(); return; }
   const u = S.u, n = u.note, c = CM[u.by], lang = langOf(c);
   const used = new Set(), range = rng(u.from, u.to), ed = editorOf(c), text = hasText(u);
   // Owner, 2026-12-01 ("too much text"): the range is said once (in the heading when there is no lemma), the kind of
@@ -1250,6 +1251,7 @@ function renderNote(){
   h += '</nav>';
   h += alsoHTML(u);
   $('note').innerHTML = h;
+  markWord();
 }
 
 // one row per commentator (his own other notes too) and one per reported reader; each entry: range, citation, what it is on
@@ -1369,7 +1371,7 @@ function renderLens(){
     const span = held.length ? rng(held[0].from, held.reduce((a, u) => u.t > a.t ? u : a).to) : '';
     h += `<section class="lx-s" data-test="lens-row" data-by="${by}">` + head(c, mine.length, `does not use it in the text held here${span ? ` (${span})` : ''}`);
     mine.forEach(x => {
-      const here = x.u === S.u, href = hrefFor(x.u) + '&para=' + x.para;
+      const here = x.u === S.u, href = hrefFor(x.u) + '&para=' + x.para + '&w=' + encodeURIComponent(id);
       h += `<div class="lx-e"><p class="lo-g" lang="grc">${mark(x)}</p><p class="cite lx-r"><span class="bk">${esc(rng(x.u.from, x.u.to))}</span> · ${esc(citeShort(x.u.note.cite))}${x.u.part ? `, part ${x.u.part}` : ''}${here ? ' · the note you are reading' : ''} <a href="${href}" data-lensgo="1" aria-label="Open ${esc(c.name)} on ${esc(rng(x.u.from, x.u.to))} at this place">Open</a></p></div>`;
     });
     h += '</section>';
@@ -1380,7 +1382,7 @@ function renderLens(){
     if (aq.length) h += `<p class="cite lx-n">Aquinas read Aristotle in Moerbeke's Latin; marked is the Latin he quotes for <span lang="grc">${esc(w.w)}</span>.</p>`;
     aq.forEach(x => {
       const u = unitOfPara(x.p.n);
-      h += `<div class="lx-e"><p class="lo-g" lang="la">${x.html}</p><p class="cite lx-r">In De an. I, l. 1, n. ${x.p.n} <a href="${hrefFor(u)}&n=${x.p.n}" data-lensgo="1" aria-label="Open Aquinas at n. ${x.p.n}">Open</a></p></div>`;
+      h += `<div class="lx-e"><p class="lo-g" lang="la">${x.html}</p><p class="cite lx-r">In De an. I, l. 1, n. ${x.p.n} <a href="${hrefFor(u)}&n=${x.p.n}&w=${encodeURIComponent(id)}" data-lensgo="1" aria-label="Open Aquinas at n. ${x.p.n}">Open</a></p></div>`;
     });
     h += '</section>';
   }
@@ -1388,6 +1390,31 @@ function renderLens(){
   L.hidden = false;
   syncSide();
   syncScrim();
+}
+// Opened from the lens, the note marks the word the lens was on, as the lens marks it: in a Greek commentator, every
+// form of it in his text; in Aquinas, the Latin he quotes for it.
+function markWord(){
+  if (!S.w) return;
+  if (isLecture()) {
+    const keys = Object.keys(LEC.targets).filter(k => LEC.targets[k].some(t => {
+      const l = lineAt(num(t.loc)), ts = l ? toks(l.gr) : [], ws = toks(t.gr), row = LX.ari[t.loc] || [];
+      const i = ts.findIndex((x, a) => ws.every((w, b) => ts[a + b] && same(w, ts[a + b])));
+      return i >= 0 && ws.some((w, b) => (row[i + b] || []).includes(S.w));
+    }));
+    document.querySelectorAll('#note .q[data-k]').forEach(q => { if (q.dataset.k.split(/\s+/).some(k => keys.includes(k))) q.classList.add('lx'); });
+    return;
+  }
+  document.querySelectorAll('#note [data-test="note-orig"][lang="grc"]').forEach(p => {
+    const tw = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentElement.closest('.vh') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT});
+    const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
+    nodes.forEach(n => {
+      const hits = toks(n.data).filter(t => (LX.forms[t.k] || []).includes(S.w));
+      if (!hits.length) return;
+      const f = document.createDocumentFragment(); let pos = 0;
+      hits.forEach(t => { f.append(n.data.slice(pos, t.i)); const m = document.createElement('mark'); m.className = 'lx'; m.textContent = n.data.slice(t.i, t.j); f.append(m); pos = t.j; });
+      f.append(n.data.slice(pos)); n.replaceWith(f);
+    });
+  });
 }
 // the words keep their state in place, so focus can return to them
 function markLensWords(){ document.querySelectorAll('.wd').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lens === S.lens))); }
