@@ -276,7 +276,6 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
 
 /* ---------- Aquinas's lecture (built from D's parts) ---------- */
 .lec-la{margin:8px 0 2px;font:italic 400 17px/1.5 var(--rd);color:var(--ink)}
-.am{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:16px 0 0}
 .whole{background:var(--band);margin:6px calc(-1 * var(--mr)) 26px calc(-1 * var(--ml));padding:16px var(--mr) 10px var(--ml);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .whole > h2{margin:0}
 .whole > .cite{margin:2px 0 8px}
@@ -412,7 +411,6 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   .ph-side .both .row:not([data-n]),.ph-side .both .pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:16px}
   .ph-side .both .row .e{margin-top:0}
   .ph-side .both .pc + .pc{margin-top:16px}
-  .am .seg button{min-height:44px}
   .dvt{min-width:44px;flex-basis:44px}
   .dvt-sp{flex-basis:44px}
   .wsec-h .tx{min-height:44px}
@@ -436,6 +434,7 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   <button class="who" id="whoBtn" data-test="commentators" type="button" aria-expanded="false"><span class="rh-w" id="whoName" data-test="title"></span><svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
   <span class="rh-ch" id="work"></span>
   <span class="sp"></span>
+  <div class="seg dk-only" role="group" aria-label="Aristotle in this lecture" id="amSeg" hidden></div>
   <div class="seg dk-only" role="group" aria-label="Commentary language" id="langSeg"></div>
   <a class="flip" id="cmpBtn" data-test="compare" href="../B/index.html"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 5h9l-2.5-2.5M13 11H4l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Compare</a>
   <button class="ib ph-only aa" id="aaBtn" data-test="text-button" type="button" aria-label="Text settings" aria-haspopup="dialog">Aa</button>
@@ -777,7 +776,6 @@ function lecHTML(){
   h += `<p class="cite">In De an. I, l. 1 · n. 1–${PARAS.length} · De an. ${esc(rng(lc.start, lc.end))} · ${esc(c.edition)} · Draft translation</p>`;
   h += `<h1 class="lem" data-test="note-heading" tabindex="-1">Lectio ${lc.l}</h1>`;
   h += `<p class="lem-n lec-la" lang="la">${esc(lc.la)}</p><p class="cite">${esc(lc.en)}</p>`;
-  h += `<div class="am"><span class="cite" id="amL">Aristotle in this lecture</span><div class="seg" role="group" aria-labelledby="amL"><button type="button" data-am="whole" aria-pressed="${S.am === 'whole'}">Whole passage first</button><button type="button" data-am="section" aria-pressed="${S.am === 'section'}">Section in view</button></div></div>`;
   h += '</header>';
   if (S.am === 'whole') {
     h += `<section class="whole" id="wholeP" aria-labelledby="wholeH"><div class="pk-h"><h2 class="lab" id="wholeH">The text this lecture treats</h2>${arNames()}<span class="cite">De an. ${esc(rng(lc.start, lc.end))}, set out in Aquinas's division</span></div>`;
@@ -929,6 +927,7 @@ function fromHash(){
 
 /* ---------- header ---------- */
 const langOpts = () => [['orig', CM[S.u.by].lang === 'la' ? 'Latin' : 'Greek'], ['both', 'Both'], ['en', 'English']];
+const amButtons = () => [['whole', 'Whole passage first'], ['section', 'Section in view']].map(([k, l]) => `<button type="button" data-am="${k}" aria-pressed="${S.am === k}">${l}</button>`).join('');
 const langButtons = () => langOpts().map(([k, l]) => `<button type="button" data-lang="${k}" aria-pressed="${S.lang === k}">${l}</button>`).join('');
 const AR = [['gr', 'Greek'], ['both', 'Both'], ['en', 'English']];
 const arOpts = () => isLecture() ? [['gr', 'Greek'], ['la', 'Latin'], ['both', 'Both'], ['en', 'English']] : AR;
@@ -949,6 +948,8 @@ function renderHeader(){
   $('work').innerHTML = `on ${esc(A.work)} ${esc(A.book)}${u.from ? ` <span class="rh-bk">${esc(rng(u.from, u.to))}</span>` : ''}`;
   $('whoBtn').setAttribute('aria-label', `${c.name}, ${rng(u.from, u.to)}. Choose another commentator`);
   $('langSeg').innerHTML = langButtons();
+  // how Aristotle is given in a lecture: in the header while a lecture is read (owner, 2026-12-01); on phones, in Aa
+  $('amSeg').hidden = !isLecture(); $('amSeg').innerHTML = isLecture() ? amButtons() : '';
   // the Aristotle switch now lives in the strip it controls (owner, 2026-11-30)
   $('cmpBtn').href = compareHref(u);
   document.title = `${c.name} on ${A.work} ${A.book}, ${rng(u.from, u.to)}`;
@@ -1523,6 +1524,7 @@ function openSheet(kind, btn){
   if (kind === 'aa') {
     title = 'Text';
     body = `<div class="set-g"><p class="cite" style="margin:0 0 8px">Commentary</p><div class="seg" role="group" aria-label="Commentary language">${langButtons()}</div></div>
+    ${isLecture() ? `<div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle in this lecture</p><div class="seg" role="group" aria-label="Aristotle in this lecture">${amButtons()}</div></div>` : ''}
     <div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle above</p><div class="seg" role="group" aria-label="Aristotle above">${arButtons()}</div></div>
     <div class="set-g"><p class="cite" style="margin:0 0 8px">${langOf(CM[S.u.by]) === 'la' ? 'Latin' : 'Greek'} and English</p><div class="seg" role="group" aria-label="${langOf(CM[S.u.by]) === 'la' ? 'Latin' : 'Greek'} and English">${[['side', 'Side by side'], ['stack', 'One after the other']].map(([k, l]) => `<button type="button" data-pl="${k}" aria-pressed="${S.pl === k}">${l}</button>`).join('')}</div></div>`;
   }
