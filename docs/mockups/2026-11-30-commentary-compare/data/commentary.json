@@ -1125,7 +1125,17 @@
        "to": null,
        "la": "Sicut docet philosophus in undecimo de animalibus, in quolibet genere rerum necesse est prius considerare communia et seorsum, et postea propria unicuique illius generis: quem quidem modum Aristoteles servat in philosophia prima. In metaphysicae enim primo tractat et considerat communia entis inquantum ens, postea vero considerat propria unicuique enti. Cuius ratio est, quia nisi hoc fieret, idem diceretur frequenter. Rerum autem animatarum omnium quoddam genus est; et ideo in consideratione rerum animatarum oportet prius considerare ea quae sunt communia omnibus animatis, postmodum vero illa quae sunt propria cuilibet rei animatae. Commune autem omnibus rebus animatis est anima: in hoc enim omnia animata conveniunt. Ad tradendum igitur de rebus animatis scientiam, necessarium fuit primo tradere scientiam de anima tamquam communem eis. Aristoteles ergo volens tradere scientiam de ipsis rebus animatis, primo tradit scientiam de anima, postmodum vero determinat de propriis singulis animatis in sequentibus libris.",
        "en": "As the Philosopher teaches in the eleventh book <i>On Animals</i>, in any genus of things one must first consider what is common, and separately, and afterwards what is proper to each member of that genus. Aristotle keeps to this method in first philosophy: in the first book of the <i>Metaphysics</i> he treats and considers what is common to being as being, and afterwards what is proper to each being. The reason is that, were this not done, the same things would be said again and again. Now all living things make up a kind of genus; so in considering living things one must first consider what is common to all of them, and afterwards what is proper to each. What is common to all living things is the soul: in this they all agree. To hand on a science of living things, then, it was necessary first to hand on the science of the soul, as what is common to them. So Aristotle, wishing to hand on a science of living things, first hands on the science of the soul, and afterwards, in the books that follow, settles what is proper to each kind.",
-       "unit": null
+       "unit": null,
+       "cuts": [
+        {
+         "la": "Rerum autem animatarum",
+         "en": "Now all living things"
+        },
+        {
+         "la": "Ad tradendum igitur",
+         "en": "To hand on a science"
+        }
+       ]
       },
       {
        "n": 2,
@@ -1133,7 +1143,21 @@
        "to": "403a2",
        "la": "In tractatu autem de anima, quem habemus prae manibus, primo ponit prooemium, in quo facit tria quae necessaria sunt in quolibet prooemio. Qui enim facit prooemium tria intendit. Primo enim ut auditorem reddat benevolum. Secundo ut reddat docilem. Tertio ut reddat attentum. Benevolum quidem reddit, ostendendo utilitatem scientiae: docilem, praemittendo ordinem et distinctionem tractatus: attentum attestando difficultatem tractatus. Quae quidem tria Aristoteles facit in prooemio huius tractatus. Primo enim ostendit dignitatem huius scientiae. Secundo vero ordinem huius tractatus, quis sit, scilicet, et qualiter sit tractandum de anima, ibi, <q data-t=\"inq\">inquirimus autem</q>. Tertio vero ostendit difficultatem huius scientiae, ibi, <q data-t=\"omn\">omnino autem et penitus, et difficillimorum et cetera</q>. Circa primum duo facit. Primo enim ostendit dignitatem huius scientiae. Secundo utilitatem eius, ibi, <q data-t=\"vid1\">videtur autem et ad veritatem, et cetera</q>.",
        "en": "In the treatise on the soul which we have in hand, he first sets down a preface, in which he does the three things any preface needs. Whoever writes a preface intends three things: first, to make the hearer well disposed; second, teachable; third, attentive. He makes him well disposed by showing the usefulness of the science; teachable, by setting out beforehand the order and division of the treatise; attentive, by bearing witness to its difficulty. Aristotle does all three in this preface. First he shows the dignity of this science. Second, the order of the treatise, what it is and how the soul is to be treated, at <q data-t=\"inq\">We seek</q>. Third, he shows the difficulty of this science, at <q data-t=\"omn\">Altogether and in every way, and of the most difficult</q>. About the first he does two things: first he shows the dignity of this science; second, its usefulness, at <q data-t=\"vid1\">It seems also to contribute to all truth</q>.",
-       "unit": null
+       "unit": null,
+       "cuts": [
+        {
+         "la": "Benevolum quidem reddit",
+         "en": "He makes him well disposed"
+        },
+        {
+         "la": "Quae quidem tria Aristoteles",
+         "en": "Aristotle does all three"
+        },
+        {
+         "la": "Circa primum duo facit",
+         "en": "About the first he does two things"
+        }
+       ]
       },
       {
        "n": 3,
@@ -1141,7 +1165,17 @@
        "to": "402a4",
        "la": "Circa primum sciendum est, quod omnis scientia bona est: et non solum bona, verum etiam honorabilis. Nihilominus tamen una scientia in hoc superexcellit aliam. Quod autem omnis scientia sit bona, patet; quia bonum rei est illud, secundum quod res habet esse perfectum: hoc enim unaquaeque res quaerit et desiderat. Cum igitur scientia sit perfectio hominis, inquantum homo, scientia est bonum hominis. Inter bona autem quaedam sunt laudabilia, illa scilicet quae sunt utilia in ordine ad finem aliquem: laudamus enim bonum equum, quia bene currit; quaedam vero sunt etiam honorabilia, illa scilicet quae sunt propter seipsa; honoramus enim fines. In scientiis autem quaedam sunt practicae, et quaedam speculativae: et hae differunt, quia practicae sunt propter opus, speculativae autem propter seipsas. Et ideo scientiarum, speculativae, et bonae sunt et honorabiles, practicae vero laudabiles tantum. Omnis ergo scientia speculativa bona est et honorabilis.",
        "en": "About the first, one should know that every science is good, and not only good but honourable; yet one science surpasses another in this. That every science is good is plain: the good of a thing is that by which it has its perfect being, for this is what each thing seeks and desires. Since science is a perfection of man as man, science is a good of man. Among goods, some are praiseworthy, namely those useful for some end: we praise a good horse because it runs well. Others are also honourable, namely those that are for their own sake: for we honour ends. Among the sciences some are practical and some speculative, and they differ in that the practical are for the sake of a work, the speculative for their own sake. So the speculative sciences are both good and honourable, the practical only praiseworthy. Every speculative science, therefore, is good and honourable.",
-       "unit": "aq-1"
+       "unit": "aq-1",
+       "cuts": [
+        {
+         "la": "Inter bona autem",
+         "en": "Among goods, some"
+        },
+        {
+         "la": "In scientiis autem",
+         "en": "Among the sciences some"
+        }
+       ]
       },
       {
        "n": 4,
@@ -1149,7 +1183,13 @@
        "to": "402a4",
        "la": "Sed et in ipsis scientiis speculativis invenitur gradus quantum ad bonitatem et honorabilitatem. Scientia namque omnis ex actu laudatur: omnis autem actus laudatur ex duobus: ex obiecto et qualitate seu modo: sicut aedificare est melius quam facere lectum, quia obiectum aedificationis est melius lecto. In eodem autem, respectu eiusdem rei, ipsa qualitas gradum quemdam facit; quia quanto modus aedificii est melior, tanto melius est aedificium. Sic ergo, si consideretur scientia, seu actus eius, ex obiecto, patet, quod illa scientia est nobilior, quae est meliorum et honorabiliorum. Si vero consideretur ex qualitate seu modo, sic scientia illa est nobilior, quae est certior. Sic ergo dicitur una scientia magis nobilis altera, aut quia est meliorum et honorabiliorum, aut quia est magis certa.",
        "en": "But among the speculative sciences themselves there are degrees of goodness and honour. Every science is praised for its act, and every act is praised on two counts: from its object, and from its quality or manner. Building is better than making a bed, because the object of building is better than a bed. And in the same act, with respect to the same thing, the quality itself makes a degree: the better the manner of building, the better the building. So if a science, or its act, is considered from its object, the science of better and more honourable things is plainly the nobler. If it is considered from its quality or manner, the more certain science is the nobler. So one science is called nobler than another either because it is about better and more honourable things, or because it is more certain.",
-       "unit": "aq-1"
+       "unit": "aq-1",
+       "cuts": [
+        {
+         "la": "Sic ergo, si consideretur",
+         "en": "So if a science"
+        }
+       ]
       },
       {
        "n": 5,
@@ -1157,7 +1197,13 @@
        "to": "402a4",
        "la": "Sed hoc est in quibusdam scientiis diversum: quia aliquae sunt magis certae aliis, et tamen sunt de rebus minus honorabilibus: aliae vero sunt de rebus magis honorabilibus et melioribus, et tamen sunt minus certae. Nihilominus tamen illa est melior quae de rebus melioribus et honorabilioribus est. Cuius ratio est, quia sicut dicit philosophus in Lib. undecimo de animalibus, magis concupiscimus scire modicum de rebus honorabilibus et altissimis, etiam si topice et probabiliter illud sciamus, quam scire multum, et per certitudinem, de rebus minus nobilibus. Hoc enim habet nobilitatem ex se et ex sua substantia, illud vero ex modo et ex qualitate.",
        "en": "But in some sciences these come apart: some are more certain than others and yet about less honourable things, while others are about more honourable and better things and yet less certain. Even so, the one about better and more honourable things is the better. The reason is that, as the Philosopher says in the eleventh book <i>On Animals</i>, we long more to know a little about honourable and very high things, even if we know it only by probable argument, than to know much, and with certainty, about less noble things. The one has its nobility of itself and from its substance; the other from its manner and quality.",
-       "unit": "aq-1"
+       "unit": "aq-1",
+       "cuts": [
+        {
+         "la": "Cuius ratio est",
+         "en": "The reason is that"
+        }
+       ]
       },
       {
        "n": 6,
@@ -1165,7 +1211,25 @@
        "to": "402a4",
        "la": "Haec autem scientia, scilicet de anima, utrumque habet: quia et certa est, hoc enim quilibet experitur in seipso, quod scilicet habeat animam, et quod anima vivificet. Et quia est nobilior: anima enim est nobilior inter inferiores creaturas. Et hoc est quod dicit, <q data-t=\"not\">nos opinantes notitiam</q>, idest scientiam speculativam <q data-t=\"bon\">omnium esse bonorum</q>, id est de numero bonorum, <q data-t=\"bon\">et honorabilium</q>. Sed altera scientia est magis bona et honorabilis altera dupliciter. Aut quia est magis certa, ut dictum est: unde dicit <q data-t=\"cert\">secundum certitudinem</q>, aut ex eo quod <q data-t=\"mel\">meliorum</q>, illorum scilicet quae sunt in sua natura bona, <q data-t=\"mir\">et mirabiliorum</q>, idest illorum quorum causa ignoratur, <q data-t=\"utr\">propter utraque</q>, idest propter haec duo <q data-t=\"hist\">animae historiam</q>. Et dicit <q data-t=\"hist\">historiam</q>, quia in quadam summa tractat de anima, non perveniendo ad finalem inquisitionem omnium quae pertinent ad ipsam animam, in hoc tractatu. Hoc enim est de ratione historiae. <q data-t=\"prim\">In primis</q> hoc si accipiatur quantum ad totam scientiam naturalem, non dicit ordinem, sed dignitatem. Si vero ad scientiam de rebus animatis tantum, sic <q data-t=\"prim\">in primis</q> dicit ordinem.",
        "en": "This science, the science of the soul, has both. It is certain, for everyone finds in himself that he has a soul and that the soul gives life. And it is nobler, for the soul is the noblest among the lower creatures. This is what he says: <q data-t=\"not\">We, holding knowledge</q>, that is, speculative science, <q data-t=\"bon\">to be among goods</q>, that is, in the number of goods, <q data-t=\"bon\">and honourable ones</q>. But one science is better and more honourable than another in two ways: either because it is more certain, as was said, so he says <q data-t=\"cert\">by certainty</q>; or from its being <q data-t=\"mel\">of better things</q>, those good in their own nature, <q data-t=\"mir\">and more wonderful</q>, those whose cause is unknown. <q data-t=\"utr\">On both counts</q>, that is, for these two reasons, <q data-t=\"hist\">the history of the soul</q>. He says <q data-t=\"hist\">history</q> because in this treatise he treats the soul in a kind of summary, without reaching a final inquiry into all that belongs to it; and that is what a history is. <q data-t=\"prim\">Among the first</q>: taken with respect to the whole of natural science, this names not order but dignity; taken with respect to the science of living things alone, <q data-t=\"prim\">among the first</q> names order.",
-       "unit": "aq-1"
+       "unit": "aq-1",
+       "cuts": [
+        {
+         "la": "Et hoc est quod dicit",
+         "en": "This is what he says"
+        },
+        {
+         "la": "Sed altera scientia",
+         "en": "But one science is better"
+        },
+        {
+         "la": "Et dicit ",
+         "en": "He says "
+        },
+        {
+         "la": "In primis",
+         "en": "Among the first"
+        }
+       ]
       },
       {
        "n": 7,
@@ -1173,7 +1237,21 @@
        "to": "402a7",
        "la": "Consequenter cum dicit <q data-t=\"vid1\">videtur autem</q> reddit auditorem benevolum ex utilitate huius scientiae: dicens, quod cognitio de anima videtur multum proficere ad omnem veritatem, quae traditur in aliis scientiis. Ad omnes enim partes philosophiae insignes dat occasiones. Quia si ad philosophiam primam attendamus, non possumus devenire in cognitionem divinarum et altissimarum causarum, nisi per ea quae ex virtute intellectus possibilis acquirimus. Si enim natura intellectus possibilis esset nobis ignota, non possemus scire ordinem substantiarum separatarum, sicut dicit Commentator super undecimo metaphysicae. Si vero attendatur quantum ad moralem, non possumus perfecte ad scientiam moralem pervenire, nisi sciamus potentias animae. Et inde est, quod philosophus in Ethicis attribuit quaslibet virtutes diversis potentiis animae. Ad naturalem vero utilis est, quia magna pars naturalium est habens animam, et ipsa anima est fons et principium omnis motus in rebus animatis. <q data-t=\"tamq princ\">Est enim</q> anima <q data-t=\"tamq princ\">tamquam principium animalium</q>. Ly <q data-t=\"tamq\">tamquam</q> non ponitur similitudinarie, sed expressive.",
        "en": "Next, at <q data-t=\"vid1\">It seems also</q>, he makes the hearer well disposed from the usefulness of this science, saying that knowledge of the soul seems to contribute much to all the truth handed on in the other sciences. It gives striking openings to every part of philosophy. If we look to first philosophy, we cannot come to know the divine and highest causes except through what we acquire by the power of the possible intellect: were its nature unknown to us, we could not know the order of the separate substances, as the Commentator says on the eleventh book of the <i>Metaphysics</i>. If we look to moral philosophy, we cannot reach moral science perfectly unless we know the powers of the soul; hence the Philosopher in the <i>Ethics</i> assigns the virtues to different powers of the soul. And it serves natural philosophy, because a great part of natural things have a soul, and the soul is the source and principle of all motion in living things. <q data-t=\"tamq princ\">For it is</q> the soul <q data-t=\"tamq princ\">as it were the principle of animals</q>. The word <q data-t=\"tamq\">as it were</q> is put not to make a likeness but to state a fact.",
-       "unit": "aq-2"
+       "unit": "aq-2",
+       "cuts": [
+        {
+         "la": "Quia si ad philosophiam",
+         "en": "If we look to first philosophy"
+        },
+        {
+         "la": "Si vero attendatur",
+         "en": "If we look to moral"
+        },
+        {
+         "la": "Ad naturalem vero",
+         "en": "And it serves natural"
+        }
+       ]
       },
       {
        "n": 8,
@@ -1181,7 +1259,13 @@
        "to": "402a10",
        "la": "Consequenter cum dicit <q data-t=\"inq\">inquirimus autem</q> ostendit ordinem huius tractatus: dicens, quod intendimus <q data-t=\"cons\">considerare</q> per signa scilicet, <q data-t=\"cogn\">et cognoscere</q> per demonstrationem scilicet, quid sit anima, seu naturam ipsius et substantiam, <q data-t=\"acc\">et postea quaecumque accidunt circa ipsam</q>, idest passiones eius. Et in hoc est quaedam diversitas: quia quaedam videntur passiones animae tantum, sicut intelligentia et speculatio: quaedam vero per ipsam animam inesse videntur communiter animalibus, sicut delectatio et tristitia, sensus et phantasia.",
        "en": "Next, at <q data-t=\"inq\">We seek</q>, he shows the order of this treatise, saying that we intend <q data-t=\"cons\">to consider</q>, that is, through signs, <q data-t=\"cogn\">and to know</q>, that is, through demonstration, what the soul is, its nature and substance, <q data-t=\"acc\">and afterwards whatever happens to it</q>, that is, its attributes. And here there is a difference: some seem to be attributes of the soul alone, such as understanding and contemplation; others seem to belong through the soul to animals in common, such as pleasure and sorrow, sensation and imagination.",
-       "unit": "aq-3"
+       "unit": "aq-3",
+       "cuts": [
+        {
+         "la": "Et in hoc est quaedam",
+         "en": "And here there is a difference"
+        }
+       ]
       },
       {
        "n": 9,
@@ -1189,7 +1273,17 @@
        "to": "402a19",
        "la": "Consequenter cum dicit <q data-t=\"omn\">omnino autem</q> ostendit difficultatem huius tractatus. Et hoc quantum ad duo. Primo quantum ad cognoscendum substantiam animae. Secundo quantum ad cognoscendum accidentia, seu proprias passiones, ibi, <q data-x=\"dub\">dubitationem autem, et cetera</q>. Quantum autem ad primum, ostendit duplicem difficultatem. Et primo quantum ad modum definiendi ipsam. Secundo quantum ad ea quae intrant definitionem, ibi, <q data-t=\"prim2\">primum autem fortassis, et cetera</q>. Dicit ergo: quamvis sit utilis scientia de anima, tamen difficile est scire de anima quid est: et haec est difficultas in qualibet re, cum sit una communis quaestio animae et multis aliis, circa substantiam eorum, et circa quod quid est. Est ergo prima difficultas, quia nos nescimus per quam viam procedendum sit ad definitionem: quia quidam dicunt, quod demonstrando: quidam, quod dividendo: quidam vero, quod componendo. Aristoteles autem voluit, quod componendo.",
        "en": "Next, at <q data-t=\"omn\">Altogether</q>, he shows the difficulty of this treatise, and that on two heads: first, as to knowing the substance of the soul; second, as to knowing its accidents, or proper attributes, at <q data-x=\"dub\">There is doubt also about the attributes</q>. As to the first he shows a twofold difficulty: first, as to the way of defining it; second, as to what enters the definition, at <q data-t=\"prim2\">First, perhaps</q>. He says, then: though the science of the soul is useful, it is hard to know what the soul is; and this difficulty belongs to anything whatever, since the question about substance and about what a thing is is common to the soul and to many other things. The first difficulty is that we do not know by what road to proceed to a definition: some say by demonstrating, some by dividing, some by composing. Aristotle held: by composing.",
-       "unit": "aq-4"
+       "unit": "aq-4",
+       "cuts": [
+        {
+         "la": "Dicit ergo",
+         "en": "He says, then"
+        },
+        {
+         "la": "Est ergo prima difficultas",
+         "en": "The first difficulty is"
+        }
+       ]
       },
       {
        "n": 10,
@@ -1197,7 +1291,13 @@
        "to": "402a22",
        "la": "Secunda difficultas est de his quae ponuntur in definitione. Definitio enim notificat essentiam rei, quae non potest sciri nisi sciantur principia: sed diversorum sunt diversa principia: et ideo difficile est scire, ex quibus sumantur principia. Illa ergo quae ingerunt difficultatem ponentibus et inquirentibus definitionem, reducuntur ad tria, quorum primum est circa substantiam animae; secundum circa partes eius; tertium circa adiutorium, quod necessarium est in definitionibus ex accidentibus animae.",
        "en": "The second difficulty concerns what is placed in the definition. A definition makes known the essence of a thing, which cannot be known unless its principles are known; but different things have different principles, so it is hard to know from what the principles are to be taken. What makes difficulty for those who lay down and seek a definition comes, then, to three things: the first concerns the substance of the soul; the second, its parts; the third, the help from the soul’s accidents that defining needs.",
-       "unit": "aq-4b"
+       "unit": "aq-4b",
+       "cuts": [
+        {
+         "la": "Illa ergo quae ingerunt",
+         "en": "What makes difficulty"
+        }
+       ]
       },
       {
        "n": 11,
@@ -1205,7 +1305,17 @@
        "to": "402b3",
        "la": "Circa substantiam est dubitatio de genere. Hoc enim primo quaerimus in definitione cuiuslibet rei, ut scilicet sciamus genus. Et ideo quaerendum est in quo genere sit ponenda anima; utrum scilicet in genere substantiae, vel in quanto, vel in quali. Et non solum est accipere genus supremum, sed propinquum. Neque enim quando hominem definimus, substantiam accipimus, sed animal. Et si anima invenitur in genere substantiae, adhuc, cum unumquodque genus dicatur dupliciter, hoc quidem potentia, hoc autem actu, quaerendum erit utrum sit potentia, vel actus. Item quia substantiarum quaedam sunt compositae, quaedam simplices, quaerendum erit, utrum anima sit composita, aut simplex; et utrum partibilis vel impartibilis. Est etiam quaestio utrum sit unius speciei omnis anima ad omnem animam, aut non. Et si non sit unius speciei, adhuc est quaestio utrum differant etiam genere, vel non. Item adhuc dubitatio est circa ea quae participant definitione. Quaedam enim definiuntur ut genus, quaedam vero ut species. Et ideo videtur esse quaestio, utrum definitio animae sit sicut generis, aut sicut speciei specialissimae.",
        "en": "About the substance there is the doubt of its genus. This is the first thing we seek in defining anything: to know its genus. So we must ask in what genus the soul is to be placed: substance, quantity, or quality. And we must take not only the highest genus but the nearest: when we define man we take not substance but animal. And if the soul is found in the genus of substance, then, since each genus is said in two ways, in potency and in act, we must ask whether it is potency or act. Again, since some substances are composite and some simple, we must ask whether the soul is composite or simple, and whether divisible or indivisible. There is also the question whether every soul is of one species with every other, or not; and if not, whether they differ even in genus. There is a further doubt about what shares in the definition: some things are defined as a genus, others as a species. So the question seems to be whether the definition of soul is that of a genus or of a most specific species.",
-       "unit": "aq-5"
+       "unit": "aq-5",
+       "cuts": [
+        {
+         "la": "Et si anima invenitur",
+         "en": "And if the soul is found"
+        },
+        {
+         "la": "Est etiam quaestio",
+         "en": "There is also the question"
+        }
+       ]
       },
       {
        "n": 12,
@@ -1213,7 +1323,17 @@
        "to": "402b7",
        "la": "Nam aliqui quaerentes de anima videntur intendere solum de anima humana. Et quia apud antiquos philosophos erat duplex opinio de anima. Platonici enim, qui ponebant universalia separata, scilicet quod essent formae et ideae, et erant causae rebus particularibus cognitionis et esse, volebant quod esset quaedam anima separata per se, quae esset causa et idea animabus particularibus; et quod quicquid invenitur in eis, derivetur ab illa. Naturales autem philosophi volebant, quod non essent substantiae universales nisi particulares tantum, et quod universalia nihil sint in rerum natura. Et propter hoc est quaestio, utrum sit quaerenda solum una communis ratio animae, sicut dicebant Platonici: vel huius vel illius animae, sicut dicebant naturales, scilicet ut animae equi, vel hominis, aut <q data-t=\"dei\">Dei</q>. Et dicit Dei quia credebant corpora caelestia esse deos, et dicebant ea esse animata.",
        "en": "For some who inquire about the soul seem to aim only at the human soul. And among the ancient philosophers there were two opinions about the soul. The Platonists, who posited separate universals, forms and ideas that were causes of knowing and of being to particular things, held that there was a soul separate in itself, the cause and idea of particular souls, from which whatever is found in them is derived. The natural philosophers held that there are no universal substances but only particular ones, and that universals are nothing in the nature of things. Hence the question whether one should seek only one common account of the soul, as the Platonists said, or an account of this soul or that, as the natural philosophers said: the soul of a horse, of a man, or of a god. He says <q data-t=\"dei\">of a god</q> because they believed the heavenly bodies were gods, and said they were alive.",
-       "unit": "aq-5"
+       "unit": "aq-5",
+       "cuts": [
+        {
+         "la": "Platonici enim, qui",
+         "en": "The Platonists, who"
+        },
+        {
+         "la": "Et propter hoc est quaestio",
+         "en": "Hence the question"
+        }
+       ]
       },
       {
        "n": 13,
@@ -1221,7 +1341,17 @@
        "to": "402b8",
        "la": "Aristoteles autem vult quod quaeratur ratio utriusque: et communis animae, et cuiuslibet speciei. Quod autem circa hoc dicit <q data-t=\"univ\">animal autem universale, aut nihil est, aut posterius</q>: sciendum est, quod de animali universali possumus loqui dupliciter: quia aut secundum quod est universale, quod scilicet est unum in multis aut de multis: aut secundum quod est animal: et hoc, vel secundum quod in rerum natura, vel secundum quod est in intellectu. Secundum autem quod est in rerum natura, Plato voluit animal universale aliquid esse, et esse prius particulari; quia, ut dictum est, posuit universalia separata et ideas. Aristoteles autem vult quod ut sic, nihil est in rerum natura. Et si aliquid est, dixit illud esse posterius. Si autem accipiamus naturam animalis non secundum quod subiacet intentioni universalitatis, sic aliquid est, et prius, sicut quod est in potentia, prius est, quam id quod est actu.",
        "en": "Aristotle wants the account of both to be sought: of soul in common, and of each species. As to his saying here, <q data-t=\"univ\">but the universal animal either is nothing or is posterior</q>: we can speak of the universal animal in two ways, either as universal, one in many or said of many, or as animal; and this either as it is in the nature of things or as it is in the intellect. As it is in the nature of things, Plato held that the universal animal is something, and prior to the particular, because, as was said, he posited separate universals and ideas. Aristotle holds that the universal as such is nothing in the nature of things; and if it is something, he said it is posterior. But if we take the nature of animal not as it falls under the intention of universality, then it is something, and prior, as what is in potency is prior to what is in act.",
-       "unit": "aq-5"
+       "unit": "aq-5",
+       "cuts": [
+        {
+         "la": "Secundum autem quod est in rerum",
+         "en": "As it is in the nature of things"
+        },
+        {
+         "la": "Si autem accipiamus",
+         "en": "But if we take"
+        }
+       ]
       },
       {
        "n": 14,
@@ -1229,7 +1359,17 @@
        "to": "402b16",
        "la": "Consequenter cum dicit <q data-t=\"ampl\">amplius autem</q> tangit difficultates, quae emergunt circa potentias animae. In anima enim sunt partes potentiales, scilicet intellectivum, sensitivum et vegetativum. Est ergo quaestio, utrum hae sint diversae animae, sicut Platonici volebant, et etiam ponebant: an sint partes potentiales animae. Et si sint partes potentiales animae, quaeritur etiam, utrum primo debeamus quaerere potentias ipsas quam actus, aut primo actus quam potentias, ut intelligere ante intellectum, et sentire, quod est actus, ante sensitivum quod est potentia, et similiter in aliis potentiis et actibus. Et si primo debemus quaerere actus quam potentias, adhuc erit quaestio utrum sint prius quaerenda obiecta horum actuum quam potentiae, ut puta prius debeat quaeri sensibile quam sensitivum, aut intelligibile quam intellectivum.",
        "en": "Next, at <q data-t=\"ampl\">Further</q>, he touches the difficulties that arise about the powers of the soul. In the soul there are potential parts: the intellective, the sensitive, and the vegetative. So the question is whether these are different souls, as the Platonists held, or potential parts of one soul. And if they are potential parts, one asks further whether we ought first to inquire into the powers themselves or into their acts: understanding before intellect, sensing (an act) before the sensitive power (a potency), and likewise for the other powers and acts. And if acts come before powers, there is still the question whether the objects of these acts should be inquired into before the powers: the sensible, for example, before the sensitive power, or the intelligible before the intellective.",
-       "unit": "aq-6"
+       "unit": "aq-6",
+       "cuts": [
+        {
+         "la": "Et si sint partes potentiales",
+         "en": "And if they are potential parts"
+        },
+        {
+         "la": "Et si primo debemus",
+         "en": "And if acts come before powers"
+        }
+       ]
       },
       {
        "n": 15,
@@ -1237,7 +1377,21 @@
        "to": "403a2",
        "la": "Consequenter etiam cum dicit <q data-t=\"vid2\">videtur autem</q> ponit difficultates, quae emergunt quantum ad illa quae sunt in adiutorium definitionis animae. Quia in definitione oportet non solum cognoscere principia essentialia, sed etiam accidentalia. Si enim recte definirentur et possent cognosci principia essentialia, definitio non indigeret accidentibus. Sed quia principia essentialia rerum sunt nobis ignota, ideo oportet quod utamur differentiis accidentalibus in designatione essentialium: bipes enim non est essentiale, sed ponitur in designatione essentialis. Et per eas, scilicet per differentias accidentales, devenimus in cognitionem essentialium. Et ideo difficile est, quia oportet nos prius cognoscere quod quid est animae, ad cognoscendum facilius accidentia animae: sicut in mathematicis valde utile est praeaccipere quodquid erat esse recti et curvi et plani ad cognoscendum quod rectis trianguli anguli sint aequales. E converso etiam accidentia, si praeaccipiantur, multum conferunt ad cognoscendum quod quid erat esse, ut dictum est. Si quis ergo assignet definitionem, per quam non deveniatur in cognitionem accidentium rei definitae, illa definitio non est realis, sed remota et dialectica. Sed illa definitio per quam devenitur in cognitionem accidentium, est realis, et ex propriis, et essentialibus rei.",
        "en": "Next too, at <q data-t=\"vid2\">It seems</q>, he sets out the difficulties that arise about what helps toward a definition of the soul. In a definition one must know not only the essential principles but also the accidental ones. If the essential principles could be rightly defined and known, a definition would need no accidents. But because the essential principles of things are unknown to us, we must use accidental differences to point out the essential ones: two-footed is not essential, but it is used to point out what is. Through accidental differences we come to know the essential. So the difficulty is this: we must first know what the soul is in order to know its accidents more easily, as in mathematics it helps greatly to grasp beforehand what straight and curved and plane are, in order to know that the angles of a triangle equal two right angles. Conversely, the accidents, if grasped beforehand, contribute much to knowing what a thing is. So a definition that does not lead to knowledge of the accidents of the thing defined is not real but remote and dialectical; a definition that does lead to it is real, and drawn from what is proper and essential to the thing.",
-       "unit": "aq-7"
+       "unit": "aq-7",
+       "cuts": [
+        {
+         "la": "Sed quia principia essentialia",
+         "en": "But because the essential principles"
+        },
+        {
+         "la": "Et ideo difficile est",
+         "en": "So the difficulty is this"
+        },
+        {
+         "la": "Si quis ergo assignet",
+         "en": "So a definition that does not"
+        }
+       ]
       }
      ],
      "div": {

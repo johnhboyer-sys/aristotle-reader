@@ -408,6 +408,10 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   .pnm{position:static;display:block;margin:0 0 4px;text-align:left;width:auto}
   .bkm{position:static;margin:0 0 0 4px;width:auto;vertical-align:1px}
   .lec .row .e{margin-top:10px}
+  .pc + .pc{margin-top:18px}
+  .ph-side .both .row:not([data-n]),.ph-side .both .pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:16px}
+  .ph-side .both .row .e{margin-top:0}
+  .ph-side .both .pc + .pc{margin-top:16px}
   .am .seg button{min-height:44px}
   .dvt{min-width:44px;flex-basis:44px}
   .dvt-sp{flex-basis:44px}
@@ -743,8 +747,28 @@ function rich(s, marks){
   // data-t: a lemma with its Greek target; data-x: a lemma whose lines this lectio does not hold (no Bekker mark)
   return esc(s).replace(/&lt;(\/?)i&gt;/g, '<$1i>').replace(/&lt;q data-([tx])=&quot;([\w ]+)&quot;&gt;([\s\S]*?)&lt;\/q&gt;/g, (m, kind, k, inner) => {
     const at = kind === 't' ? tgtRange(k) : '';
-    return `<span class="q" data-k="${esc(k)}"><span class="vh">quoting Aristotle${at ? ' ' + at : ''}: </span>${inner}</span>` + (marks && at ? `<span class="bkm" aria-hidden="true">${esc(at)}</span>` : '');
+    const shown = compact() && S.pl === 'side' && S.lang === 'both' ? at.replace(/\d{3}(?=[ab])/g, '') : at;   // a1 for 402a1: the header gives the page
+    return `<span class="q" data-k="${esc(k)}"><span class="vh">quoting Aristotle${at ? ' ' + at : ''}: </span>${inner}</span>` + (marks && at ? `<span class="bkm" aria-hidden="true">${esc(shown)}</span>` : '');
   });
+}
+/* Owner, 2026-12-01: on phones a paragraph of Aquinas comes in pieces, cut where a Latin and an English sentence end
+   together (the data's cuts: the first words of each new piece in each language), so the two stay close: side by side
+   by default, or one after the other (Aa). A cut before a quotation takes its opening mark with it. */
+function cutAt(raw, w, from){
+  let i = raw.indexOf(w, from);
+  if (i < 0) return -1;
+  const m = /<q data-[tx]="[\w ]+">$/.exec(raw.slice(0, i));
+  return m ? i - m[0].length : i;
+}
+function piecesOf(p){
+  const cs = p.cuts || [], ia = [0], ie = [0];
+  for (const c of cs) {
+    const a = cutAt(p.la, c.la, ia[ia.length - 1] + 1), b = cutAt(p.en, c.en, ie[ie.length - 1] + 1);
+    if (a < 0 || b < 0) { console.error('cut not found in n. ' + p.n + ': ' + (a < 0 ? c.la : c.en)); return [{la: p.la, en: p.en}]; }
+    ia.push(a); ie.push(b);
+  }
+  ia.push(p.la.length); ie.push(p.en.length);
+  return ia.slice(1).map((x, k) => ({la: p.la.slice(ia[k], x).trim(), en: p.en.slice(ie[k], ie[k + 1]).trim()}));
 }
 function lecHTML(){
   const c = CM.aquinas, lc = LEC.lectiones.find(l => l.l === 1), ar = arNow();
@@ -791,8 +815,12 @@ function lecHTML(){
     const nd = nodeFor(p.n);
     (nd ? pathOf(nd) : []).forEach(x => { if (!shown.has(x)) { shown.add(x); h += divHead(x); } });
     h += `<div class="row" id="n-${p.n}" data-n="${p.n}"><span class="pnm">n. ${p.n}</span>`;
-    if (showO) h += `<p class="g" lang="la" data-test="note-orig">${rich(p.la, true)}</p>`;
-    if (showE) h += `<p class="e" lang="en" data-test="note-en">${rich(p.en, !showO)}</p>`;
+    (compact() && two ? piecesOf(p) : [{la: p.la, en: p.en}]).forEach((pc, k, all) => {
+      if (all.length > 1) h += '<div class="pc">';
+      if (showO) h += `<p class="g" lang="la" data-test="note-orig">${rich(pc.la, true)}</p>`;
+      if (showE) h += `<p class="e" lang="en" data-test="note-en">${rich(pc.en, !showO)}</p>`;
+      if (all.length > 1) h += '</div>';
+    });
     h += '</div>';
     // after the last paragraph of a unit, the other commentators on its lines, as D gives them under a note
     const u = p.unit && UBY[p.unit], nx = PARAS[i + 1];
@@ -858,9 +886,9 @@ function lecRestore(n){ if (n) requestAnimationFrame(() => lecScrollTo(n)); else
 
 /* ---------- state ---------- */
 const S = {u: null, lang: 'both', ar: 'both', more: false, peekOpen: !compact(), pinOpen: false, lens: null, lem: '', lensFrom: null, quoted: null, notice: '', para: 0, w: '',
-  am: 'whole', tr: '', lecOpen: false, n: 0, go: 0, shut: new Set()};
-try { const j = JSON.parse(localStorage.getItem('d-reader') || 'null'); if (j) { if (j.lang) S.lang = j.lang; if (j.ar) S.ar = j.ar; if (j.am) S.am = j.am; if (j.tr) S.tr = j.tr; } } catch (e) {}
-const savePrefs = () => { try { localStorage.setItem('d-reader', JSON.stringify({lang: S.lang, ar: S.ar, am: S.am, tr: S.tr})); } catch (e) {} };
+  am: 'whole', tr: '', pl: 'side', lecOpen: false, n: 0, go: 0, shut: new Set()};
+try { const j = JSON.parse(localStorage.getItem('d-reader') || 'null'); if (j) { if (j.lang) S.lang = j.lang; if (j.ar) S.ar = j.ar; if (j.am) S.am = j.am; if (j.tr) S.tr = j.tr; if (j.pl) S.pl = j.pl; } } catch (e) {}
+const savePrefs = () => { try { localStorage.setItem('d-reader', JSON.stringify({lang: S.lang, ar: S.ar, am: S.am, tr: S.tr, pl: S.pl})); } catch (e) {} };
 const hrefFor = u => '#by=' + encodeURIComponent(u.by) + '&note=' + encodeURIComponent(u.id);
 const lostHref = id => '#by=' + encodeURIComponent(id);
 // keep the hash in step with what is shown (no new history entry, no hashchange)
@@ -1495,7 +1523,8 @@ function openSheet(kind, btn){
   if (kind === 'aa') {
     title = 'Text';
     body = `<div class="set-g"><p class="cite" style="margin:0 0 8px">Commentary</p><div class="seg" role="group" aria-label="Commentary language">${langButtons()}</div></div>
-    <div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle above</p><div class="seg" role="group" aria-label="Aristotle above">${arButtons()}</div></div>`;
+    <div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle above</p><div class="seg" role="group" aria-label="Aristotle above">${arButtons()}</div></div>
+    <div class="set-g"><p class="cite" style="margin:0 0 8px">${langOf(CM[S.u.by]) === 'la' ? 'Latin' : 'Greek'} and English</p><div class="seg" role="group" aria-label="${langOf(CM[S.u.by]) === 'la' ? 'Latin' : 'Greek'} and English">${[['side', 'Side by side'], ['stack', 'One after the other']].map(([k, l]) => `<button type="button" data-pl="${k}" aria-pressed="${S.pl === k}">${l}</button>`).join('')}</div></div>`;
   }
   if (kind === 'quote') {
     const q = quoteOf(S.quoted);
@@ -1576,6 +1605,8 @@ function syncTocBtn(){
   else { b.removeAttribute('aria-haspopup'); b.setAttribute('aria-controls', 'toc'); b.setAttribute('aria-expanded', String(!document.body.classList.contains('toc-off'))); }
 }
 syncTocBtn(); mqMid.addEventListener('change', syncTocBtn);
+function syncPl(){ document.body.classList.toggle('ph-side', S.pl !== 'stack'); }
+syncPl();
 document.addEventListener('click', ev => {
   const at = ev.target.closest && ev.target.closest('.also-t');
   if (at) { const body = document.getElementById(at.getAttribute('aria-controls')); const op = at.getAttribute('aria-expanded') !== 'true'; at.setAttribute('aria-expanded', String(op)); if (body) body.hidden = !op; return; }
@@ -1596,6 +1627,7 @@ document.addEventListener('click', ev => {
   if (t.dataset.lang) { S.lang = t.dataset.lang; savePrefs(); render(false); return; }
   if (t.dataset.ar) { S.ar = t.dataset.ar; savePrefs(); render(false); return; }
   if (t.dataset.tr) { S.tr = t.dataset.tr; savePrefs(); render(false); syncHash(); return; }
+  if (t.dataset.pl) { S.pl = t.dataset.pl; savePrefs(); syncPl(); render(false); return; }
   if (t.dataset.am) { S.am = t.dataset.am; savePrefs(); S.pinOpen = pinStays(); syncHash(); const y = lecKeep(); render(false); lecRestore(y); return; }
   if (t.dataset.dv) { S.shut.has(t.dataset.dv) ? S.shut.delete(t.dataset.dv) : S.shut.add(t.dataset.dv); const id = t.dataset.dv, inSheet = !!t.closest('#sheet');
     if (inSheet) openSheet('toc', sheetFor && sheetFor.btn); else $('toc').innerHTML = tocHTML(false);
@@ -1631,7 +1663,7 @@ document.addEventListener('keydown', ev => {
 $('scrim').addEventListener('click', () => { if (!closeSheet() && S.lens) closeLens(); });
 addEventListener('hashchange', go);
 addEventListener('resize', () => { closePop(); syncScrim(); pinCheck(); });
-mq.addEventListener('change', () => { closeSheet(); syncScrim(); S.peekOpen = !compact(); renderPeek(); });
+mq.addEventListener('change', () => { closeSheet(); syncScrim(); S.peekOpen = !compact(); renderPeek(); renderNote(); });
 
 go();
 })();
