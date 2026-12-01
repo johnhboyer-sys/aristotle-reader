@@ -733,7 +733,8 @@ function renderCensus(){
   if (out.length) key.push(`not held: no notes held for these lines (${out.map(cid => `${esc(nameOf(cid))}: notes held on ${rng(HELD[cid].from, HELD[cid].to)} only`).join('; ')})`);
   chartKey = key;
   html += `<p class="key" data-test="chart-key" id="ckey"></p>`;
-  $('cen').innerHTML = html;
+  // Owner, 2026-12-01: the chart did not work on phones ("ditch it altogether"); nothing is drawn
+  $('cen').innerHTML = ''; $('cen').hidden = true;
 }
 let chartKey = [];
 // "underlined" is named only when a lemma on the page carries the mark, so the key is filled after the notes are drawn
@@ -834,7 +835,7 @@ function renderReading(){
   const who = whoHTML(p);
   let ids = openInOrder();
   if (S.line != null) ids = ids.filter(cid => shown(p, cid).length);
-  if (!ids.length) { rd.innerHTML = who + (S.line == null ? `<p class="rd-empty">No commentator is open. Open one above.</p>` : ''); return; }
+  if (!ids.length) { rd.innerHTML = who + (S.line == null ? `<p class="rd-empty">No commentator is open. Choose one under Commentators.</p>` : ''); return; }
   const w = innerWidth, max = w >= 1200 ? 3 : w >= 900 ? 2 : 1;
   // a commentator asked for by his bar takes the place of the last column that is not the one you came from
   let show = ids.slice(0, max);
@@ -846,7 +847,7 @@ function renderReading(){
   const rest = ids.filter(cid => !show.includes(cid)), single = show.length === 1;
   const units = show.map(cid => shown(p, cid));
   const rows = [...new Set(units.flat().map(u => Math.max(u.f, p.f)))].sort((a, b) => a - b);
-  const notice = rest.length ? `<p class="notshown" data-test="not-shown">Also open, not shown side by side: ${rest.map(nameOf).map(esc).join(', ')}. Choose ${rest.length > 1 ? 'a' : 'his'} bar in the chart to read ${rest.length > 1 ? 'one' : 'him'} here in place of a column.</p>` : '';
+  const notice = rest.length ? `<p class="notshown" data-test="not-shown">Also open, not shown side by side: ${rest.map(nameOf).map(esc).join(', ')}. Close a column to read ${rest.length > 1 ? 'one of them' : 'him'} here.</p>` : '';
   rd.innerHTML = who + notice + `<div class="cols" style="grid-template-columns:repeat(${show.length},minmax(0,1fr))">` + show.map((cid, k) => {
     const c = CM[cid];
     return `<section class="col" data-test="read-col" data-by="${cid}" aria-label="${esc(c.name)}"><div class="col-h" data-test="col-head"><h2><span class="sw" style="background:${c.color}"></span>${esc(c.name)}</h2><button class="x-btn" type="button" data-tog="${cid}" aria-label="Close ${esc(c.name)}">Close</button></div>` +
@@ -890,7 +891,7 @@ function lineBar(p, k){
     S.p > 0 ? `<button type="button" class="stp wide" data-go="-1" aria-label="Previous passage">‹ ${rng(P[S.p - 1].from, P[S.p - 1].to).replace(/^\d+/, '')}</button>` : `<span class="stp"></span>`;
   const next = k < p.lines.length - 1 ? `<button type="button" class="stp" data-step="${num(p.lines[k + 1].loc)}" aria-label="Next line, ${p.lines[k + 1].loc}">›</button>` :
     S.p < P.length - 1 ? `<button type="button" class="stp wide" data-go="1" aria-label="Next passage">${rng(P[S.p + 1].from, P[S.p + 1].to).replace(/^\d+/, '')} ›</button>` : `<span class="stp"></span>`;
-  return `<div class="lg">${prev}<button type="button" class="lgt" data-test="to-chart" data-act="chart" aria-label="${l.loc}: back to the chart"><span class="lgn">${l.loc}</span> <span ${S.ar === 'en' ? '' : 'lang="grc"'}>${esc(txt)}</span></button>${next}</div>`;
+  return `<div class="lg">${prev}<span class="lgt"><span class="lgn">${l.loc}</span> <span ${S.ar === 'en' ? '' : 'lang="grc"'}>${esc(txt)}</span></span>${next}</div>`;
 }
 function phoneReading(p){
   const ids = chosenInOrder();
@@ -966,7 +967,7 @@ function render(){
 }
 
 /* ---------- actions ---------- */
-function toggle(cid){ S.open = S.open.includes(cid) ? S.open.filter(x => x !== cid) : S.open.concat(cid); }
+function toggle(cid){ S.open = S.open.includes(cid) ? S.open.filter(x => x !== cid) : S.open.concat(cid); if (S.open.includes(cid) && !S.chosen.includes(cid)) S.chosen = S.chosen.concat(cid); }
 function go(d){ const k = S.p + d; if (k < 0 || k >= P.length) return; S.p = k; S.line = null; S.ret = null; hover = null; if (S.cur && !(UBY[S.cur] && UBY[S.cur].home === k)) S.cur = null; $('spacer').style.height = '0px'; render(); window.scrollTo(0, 0);
   const h = document.querySelector('#psg h1'); if (h) h.focus({preventScroll: true}); }
 function setLine(n){
@@ -1056,7 +1057,7 @@ document.addEventListener('change', e => {
   const t = e.target;
   if (t.matches('[data-ch]')) {
     const id = t.dataset.ch;
-    if (t.checked) S.chosen = S.chosen.concat(id);
+    if (t.checked) { S.chosen = S.chosen.concat(id); if (!S.open.includes(id)) S.open = S.open.concat(id); }
     else if (S.chosen.length > 1) { S.chosen = S.chosen.filter(x => x !== id); S.open = S.open.filter(x => x !== id); }
     else t.checked = true;
     render(); setPanel(true); const nb = $('panel').querySelector(`[data-ch="${id}"]`); if (nb) nb.focus();
