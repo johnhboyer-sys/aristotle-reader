@@ -1,48 +1,48 @@
-# Handoff — commentary layer (Aquinas study, texts and translations)
+# Handoff — commentary layer (design, texts and translations)
 
-Track: the commentary layer's design and its sources (plan in `docs/commentary-layer-plan.md`, data model in `docs/commentary-layer-decisions.md`). Last session 2026-11-04/05; its files went in with this handoff.
+Track: the commentary layer's design and its sources (plan in `docs/commentary-layer-plan.md`, data model in `docs/commentary-layer-decisions.md`). Last session 2026-11-30 to 12-01.
 
 ## State
 
-- **Mockup, round 2, v19**: https://claude.ai/artifact/MDTtX4Y1nUxFKsHJPhKVaU. Comment threads: https://claude.ai/code/artifact/a3b444d7-4fcb-470e-b57d-4f24d344ccd5. Aquinas on De anima, lectio 1, as one document folded on his division. Five texts: Greek, Smith, Moerbeke's Latin, Aquinas's Latin, an English of Aquinas.
-- **Source** is now in `docs/aquinas-commentary/mockup/`: `python3 build2.py` inside that folder joins `template2.html` + `aquinas-data.js` + `round2-data.js` + `aristotle.json` into `aquinas-r2.html` (the page that was published; a rebuild on 2026-11-05 matched it byte for byte) and `preview2.html` (the same, wrapped for local viewing). Round 1 (`template.html`, `build.py`, `aquinas-commentary.html`) is kept too. The edit scripts there (`swap_ct.py`, `no_moen.py`, `declutter.py`) each record one round of changes.
-- **The commentary pages' design is not settled** (John, 2026-11-05). His verdict on round 2 is still to come. Ingest nothing past saving sources until it is.
+- **Mockups**: `docs/mockups/2026-11-30-commentary-compare/` (its README says what is where). Two views on De anima 402a1–403a2 with Themistius, Philoponus, Simplicius and Aquinas: the book view (D), one commentary read as a book, and the comparison view (B). Rounds 0–10 were scored by Claude critics against a brief and a written rubric; round 10 reached 87–88 of 90 on both. `r11/` is current and unscored: it follows the owner's comments since.
+- **Published for review** (private): https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3, version 17. The owner comments in the threads at https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8. `python3 bundle.py r11` in the mockup folder builds what is published.
+- The earlier Aquinas-only mockup (round 2, `docs/aquinas-commentary/mockup/`) is superseded by the book view; its data (`aquinas-data.js`: paragraphs, Moerbeke, divisio, lemma targets) feeds the new one.
+
+## Order of work (John, 2026-11-30)
+
+1. Whole commentaries, each readable on its own as a book (D). Current.
+2. Comparison: several commentators on one passage (B).
+3. Commentary beside the Greek in the main reader view, last. A quiet link from the reader page (perhaps a margin mark by lines that have commentary) is undecided.
+
+Navigation must be intuitive and must not overload the page. Every commentary is to be navigable by Bekker line and by modern chapter.
 
 ## Decided, and why
 
-1. **No English of Moerbeke**, for now (v18): "if someone is looking at moerbeke's latin, he probably can read latin."
-2. **Aquinas's Latin comes from Corpus Thomisticum** ("Yes, use it"), word for word. v19 swapped lectio 1. CT claims rights only "quoad hanc editionem"; the words are Aquinas's. CT's De anima is the Turin 1959 (Marietti) text: pre-critical, not Gauthier's Leonine. Moerbeke's Latin still comes from Parma, which CT lacks.
-3. **Parma vs CT is not worth worrying about** (John). The whole-work collation found about 60–65 real-word differences in 90,700 words. The report, https://claude.ai/artifact/SVKyvD6FD548pKKjN7nfvZ, says 55: a matching flaw hid a few insertions (n. 13 *in actu*). Scripts are in `docs/aquinas-commentary/collation/`; the scans and OCR they ran on (about 300 MB) stayed in the scratchpad and are gone.
-4. **How CT was proofed**: Alarcón, *Anuario Filosófico* 35 (2002) 791–801. CT is Busa's Index Thomisticus tapes, converted by program; he claims no errata from the transfer. He describes no check of Busa's keying against the printed books. Our test of De anima found no non-word typos.
-5. **English of Aquinas**:
-   - De anima: Foster–Humphries (1951), **cleared** (2026-11-05).
-   - Metaphysics: Rowan (Regnery 1961), **free to host** (registered A538676, no 1989 renewal found). Text taken from isidore, to be checked against the 1961 print ("Yes, from isidore"); not yet checked.
-   - Translations still in copyright (Litzinger's 1964 Ethics, White's 2005 De sensu, Larcher's 1970 Posterior Analytics, Pasnau 1999): John thinks them "fair game (for our purposes)" but is "not going to go yolo and say go". Not authorized.
-   - Greek commentators: the labelled AI translation of the plan's pilot stands.
-6. **isidore.co is grey**: it mirrors Joseph Kenny's old site, which the Dominicans pulled over copyright. John is "fine with grey, personally speaking". So isidore may supply the text of a translation we have cleared; it never makes an uncleared one hostable.
-7. **Divisions**: "We can check divisions later." My weak points in the lectio 1 divisio are listed in the memory note.
+1. **Uniformity.** Aquinas uses D's design: same page, header, strip and controls, with only the contents and units fitted to how he wrote.
+2. **Aquinas is read lecture by lecture**, his numbered paragraphs in order, never cut at lemmata (John: he reads "as a continuous comment on the passage the lecture addresses"). His division of the text is the map, named in plain English headings, not Latin words pulled from his text (John, 2026-12-01). The three parts of his preface (dignity, order, difficulty) stand out.
+3. **Two ways to show Aristotle in a lecture**: the whole passage first, set out in his division, or the section in view following the reader. Both are kept; whole passage is the default.
+4. **Lens**, rebuilt at John's request: any word of Aristotle opens the commentators' own sentences using it in any form, the word marked. No summary of ours. Dictionary forms come from the site's analyses and lemma map.
+5. **Aristotle's English switches by translator's name, as in search** (Smith · Wallace, under the English so the first lines stay level). Wallace's sentences are placed by hand at the Greek: the site's own five-line estimate misplaced four.
+6. **Less text.** No footnote-style lists (Quotes, Reports removed: "we embrace digital presentation"). Each fact is said once. The "Other commentary on …" list is collapsible, closed inside a lecture.
+7. **Sources and rights** (from the 2026-11-05 session, unchanged): Aquinas's Latin from Corpus Thomisticum; no English of Moerbeke; Foster–Humphries (De anima) cleared 2026-11-05; Rowan (Metaphysics) free to host, unchecked against the 1961 print; later Aquinas translations not authorized; isidore.co may supply text of a cleared translation only. Greek commentators: the labelled AI translation.
 
-## Files from this session
+## Waiting on John
 
-- `docs/translation-base-texts.md`: what every hosted Aristotle translation was made from (translator's own words, archive.org ids, 32 quotes checked against the scans). Also the Aquinas translations: Foster–Humphries, Regnery, and what isidore.co and aquinas.cc host.
-- `sources/aquinas-meta-rowan/`: Rowan from isidore, English alone and Latin beside the English, Books I–XII, with a README. 2,648 of Cathala's 2,663 numbers carry numbers. Seven unnumbered paragraphs look present; 749–750 look missing. Unchecked against print.
-- `docs/aquinas-commentary/`: the mockup and collation sources above.
+- **B, the comparison view**: he called the three-column reading "distracting" and the division chart "a bit much". Proposed: one commentator at a time, full width, in D's layout, with three plain lines (each commentator and the ranges he divides the passage into) serving as the switch. No answer yet; B waits on D in any case.
 
 ## Next
 
-1. John's verdict on round 2, then settle how the commentary pages work.
-2. Mockup: swap the drafted English of Aquinas for Foster–Humphries, now cleared.
-3. Add this handoff to the list of live handoffs in `CLAUDE.md` (left out because another session had uncommitted edits on that line). `docs/commentary-layer-plan.md` unknown 3 now records decisions 2 and 5.
-4. Open questions:
-   - Foster–Humphries' Latin base is unconfirmed. One lead: numbered to Pirotta's Marietti edition, 1925.
-   - Check Rowan against the 1961 print, starting with 749–750.
-   - Which English aquinas.cc carries for the commentaries other than De anima.
-5. Parked by John: how to show Aristotle translations made from a different Greek text than the one on screen. Only Meta, EN and EE translate the Greek we show (Mete nearly); the rest follow Bekker, Biehl, Prantl, Apelt and others.
+1. D: mark the lens word inside a note opened from the lens.
+2. D: on phones, Aquinas's whole passage gives up to 45 lines of Greek before any English (checks D-R6, D-P3); give each section's English after its Greek.
+3. Rewrite the acceptance checks written for the old lens (list in `r11/D/NOTES.md`); the D-F1 check needs its start point moved.
+4. Swap the drafted English of Aquinas for Foster–Humphries, which is cleared. The mockup still says "draft translation", and a thread reply of 2026-11-30 wrongly said the copyright question was open; corrected in that thread.
+5. Then B, on John's answer. Then the Codex review he deferred ("we do codex after"): `CODEX-PROMPT.md` in the mockup folder, still written for round 9.
+6. Carried over: confirm Foster–Humphries' Latin base (lead: Pirotta's Marietti, 1925); check Rowan against print, starting with 749–750.
 
 ## Gotchas
 
-- aquinas.cc's root URL hangs on "Loading…"; a lectio URL such as `https://aquinas.cc/la/en/~DeAn.Bk1.L1` loads. It names no translator or edition. Its De anima English is Foster–Humphries revised, and its Latin looks Leonine.
-- Bot checks: the Navarra journal pages and Stanford's renewal database. Don't try to get around them. NYPL's `cce-renewals` TSVs on GitHub and the Catalog of Copyright Entries scans on archive.org cover renewals and registrations.
-- Python urllib fails SSL on this machine; use curl.
-- The Chrome extension dropped out late in the session; the built-in browser worked.
-- Detail beyond this file is in memory, `commentary-layer-design.md`, items (9)–(12).
+- The site's R2 data refuses Python urllib (403); use curl.
+- Greek in the site data uses U+0387 (ano teleia), not U+00B7, as its raised stop.
+- In the mockup, `/* core */ … /* /core */` must stay byte-identical in D and B (`rN/core.txt`). Names the page uses outside the core must be in the destructuring after it.
+- A check that cannot find what it tests reports "examined nothing"; after a redesign, read those as unfit checks, not passes or real failures.
+- The owner's artifact comments arrive in this session as wakes; reply in the thread, not the session.

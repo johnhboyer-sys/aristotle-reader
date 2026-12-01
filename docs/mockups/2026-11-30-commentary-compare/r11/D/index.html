@@ -1,0 +1,1538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commentary reader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Sofia+Sans:wght@400;500;600;650;700&display=swap">
+<style>
+:root{
+  --paper:#fbfbf9;--ink:#141413;--mid:#5d5c57;--faint:#6c6b66;--rule:#d9d8d2;--hair:#e6e5e0;--edge:#85847e;
+  --red:#b42419;--hl:#f3e2a4;--band:#f4f4f1;--tag:#fbe9e6;
+  --ui:"Sofia Sans",system-ui,sans-serif;--rd:Literata,Georgia,serif;
+  --hh:60px;--ml:64px;--mr:40px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-anchor:none}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--rd)}
+a{color:var(--red)}a:hover{color:#8a1b12}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+[hidden]{display:none!important}
+.lab{font:700 12.5px/1.2 var(--ui);letter-spacing:.09em;text-transform:uppercase;color:var(--ink);margin:0}
+.cite{font:500 13px/1.4 var(--ui);color:var(--mid)}
+.bk{font-family:var(--ui);font-style:normal}
+.lab .bk{text-transform:none;letter-spacing:.02em}
+.sw{display:inline-block;width:9px;height:9px;flex:0 0 9px}
+.chev{width:10px;height:10px;flex:0 0 10px}
+.skip{position:absolute;left:12px;top:-80px;z-index:60;background:var(--ink);color:var(--paper);font:600 14px/1 var(--ui);padding:15px 16px;min-height:44px;text-decoration:none}
+.skip:focus{top:8px;color:var(--paper)}
+
+/* ---------- header ---------- */
+.rh{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px 18px;height:var(--hh);padding:0 24px;border-bottom:1px solid var(--ink);background:var(--paper);font-family:var(--ui)}
+.who{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:0 4px;min-height:44px;cursor:pointer;min-width:0}
+.rh-w{font:650 18px/1 var(--ui);text-transform:uppercase;letter-spacing:.01em;white-space:nowrap}
+.rh-ch{font:600 14.5px/1 var(--ui);color:var(--red);display:flex;gap:12px;align-items:baseline;white-space:nowrap}
+.rh-ch i{font:italic 400 16.5px/1.2 var(--rd);color:var(--mid)}
+.rh-ch .rh-bk{font:600 14.5px/1 var(--ui);color:var(--ink);font-variant-numeric:tabular-nums}
+.sp{flex:1}
+.ctl{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 var(--ui);color:var(--ink)}
+.seg{display:inline-flex;border:1px solid var(--edge)}
+.seg button{border:0;background:none;color:var(--mid);font:600 14px/1 var(--ui);padding:0 12px;min-height:36px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--edge)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.seg button:not([aria-pressed="true"]):hover{background:var(--band);color:var(--ink)}
+.flip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:none;color:var(--ink);font:600 14px/1 var(--ui);padding:0 14px;min-height:40px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.flip:hover{background:var(--band);color:var(--ink)}
+.ib{display:inline-flex;align-items:center;justify-content:center;border:0;background:none;min-width:44px;min-height:44px;padding:0;cursor:pointer;color:var(--ink)}
+.aa{font:400 22px/1 var(--rd)}
+.ph-only,.mid-only{display:none}
+/* Contents rail can be hidden on wide screens (owner, 2026-11-30); the Contents button brings it back */
+.pk-seg{margin-left:12px;flex:none}
+.pk-seg button{min-height:32px;padding:0 10px;font-size:13px}
+.toc-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.bkgo{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:10px 0 12px}
+.bkgo input{width:96px;min-height:36px;padding:0 8px;border:1px solid var(--edge);background:var(--paper);color:var(--ink);font:500 14px/1 var(--ui);border-radius:0}
+.bkgo input:focus-visible{outline:2px solid var(--ink);outline-offset:0}
+.bkgo-m{flex:1 0 100%;margin:0}
+.bkgo-m:empty{display:none}
+.toc li.chh{border:0}
+.toc .chh h3{font:700 12.5px/1.3 var(--ui);color:var(--ink);margin:12px 0 2px;letter-spacing:.02em}
+.toc .chh .cht{font-weight:500;color:var(--mid)}
+.toc .chh .bk{font-weight:500;color:var(--faint);white-space:nowrap}
+.toc-hide{border:0;background:none;padding:0 2px;min-height:32px;font:600 13px/1 var(--ui);color:var(--mid);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.toc-hide:hover{color:var(--ink)}
+body.toc-off .wrap > .toc{display:none}
+body.toc-off main{border-left:0}
+@media (min-width:1101px){ body.toc-off #tocBtn{display:inline-flex} }
+
+/* the commentator list (desktop popover) */
+.pop{position:fixed;z-index:40;background:var(--paper);border:1px solid var(--ink);box-shadow:0 10px 30px rgba(20,20,19,.08);font-family:var(--ui);padding:6px 0;min-width:240px;max-width:min(400px,calc(100vw - 24px))}
+.opt{display:flex;flex-direction:column;align-items:flex-start;gap:3px;width:100%;border:0;background:none;text-align:left;padding:10px 16px;min-height:44px;cursor:pointer;font:600 14.5px/1.25 var(--ui);color:var(--ink);text-decoration:none}
+.opt:hover{background:var(--band);color:var(--ink)}
+.opt[aria-current="true"]{box-shadow:inset 3px 0 0 var(--ink)}
+.opt .o-h{display:flex;align-items:center;gap:8px}
+.opt small{font:500 13px/1.35 var(--ui);color:var(--mid)}
+
+/* ---------- body layout ---------- */
+.wrap{display:flex;align-items:flex-start}
+.toc{flex:0 0 280px;position:sticky;top:var(--hh);max-height:calc(100vh - var(--hh));overflow-y:auto;padding:30px 24px 40px 32px;font-family:var(--rd)}
+.toc-h{margin:0 0 4px}
+.toc-c{margin:0 0 14px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:9px 0;min-height:44px;border-top:1px solid var(--hair);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.35}
+.toc a:hover .t{text-decoration:underline;text-decoration-color:var(--mid);text-underline-offset:3px}
+.toc .k{font:600 12.5px/1.35 var(--ui);color:var(--faint);flex:0 0 66px}
+.toc .t{min-width:0}
+.toc .lo{display:block;font:500 12.5px/1.4 var(--ui);color:var(--faint);margin-top:2px}
+.toc a[aria-current="true"],.toc a[aria-current="true"] .k{color:var(--red)}
+.toc-f{margin:18px 0 0}
+
+main{flex:1 1 640px;min-width:0;padding:0 var(--mr) 100px var(--ml);border-left:1px solid var(--hair)}
+main:focus{outline:none}
+
+/* ---------- Aristotle strip: in the page at the top; once it has scrolled away, a slim bar pinned under the header ---------- */
+.peek{background:var(--band);border-bottom:1px solid var(--rule);margin:0 calc(-1 * var(--mr)) 0 calc(-1 * var(--ml));padding:12px var(--mr) 14px var(--ml)}
+.pk-h{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin:0 0 6px}
+.pk-h .lab{flex:0 0 auto}
+.tx{border:0;background:none;padding:0;min-height:32px;min-width:44px;font:600 13px/1 var(--ui);color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--mid);cursor:pointer}
+.tx:hover{text-decoration-color:var(--ink)}
+.pk{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:40px;align-items:start}
+body.lens-on .pk,.pk.one{grid-template-columns:minmax(0,1fr);row-gap:8px}
+.gl{position:relative;font-size:16.5px;line-height:1.6;padding-left:1.2em;text-indent:-1.2em}
+.ln{position:absolute;text-indent:0;left:-56px;width:46px;text-align:right;font:500 12.5px/1 var(--ui);color:var(--faint);top:.6em}
+.gl.out,.el.out,.ot{color:var(--faint)}
+.gl.cur .ln{color:var(--red)}
+.ens{font-family:var(--rd);font-size:15px;line-height:1.6;color:var(--ink);margin:0;padding-top:2px}
+.el{display:inline}
+.tr-names{display:flex;flex-wrap:wrap;align-items:center;margin:-8px 0 2px;font:600 13px/1 var(--ui)}
+.tr-name{border:0;background:none;padding:0 6px;min-height:36px;min-width:0;font:inherit;color:var(--mid)}
+.tr-names .tr-name:first-child{padding-left:0;min-width:0}
+span.tr-name{min-height:36px;display:inline-flex;align-items:center}
+button.tr-name{cursor:pointer}
+button.tr-name:hover{color:var(--ink)}
+button.tr-name[aria-pressed="true"]{font-weight:700;color:var(--ink);text-decoration:underline 1px;text-underline-offset:4px}
+button.tr-name:focus-visible{outline:2px solid var(--ink);outline-offset:-6px}
+.tr-dot{color:var(--faint);padding:0}
+.enw .tr-names{margin:6px 0 -8px}
+.ar-names{display:inline-flex;margin:0 8px 0 4px}
+.pk-h .ar-names .tr-name{min-height:32px}
+.hl{background:var(--hl)}
+.lw{border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline solid var(--faint);text-decoration-thickness:1.5px;text-underline-offset:5px;background-clip:content-box}
+.lw:hover,.lw[aria-pressed="true"]{background-color:var(--hl)}
+.pk-bar{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;border:0;background:none;padding:0;text-align:left;cursor:pointer;color:var(--ink);font-family:var(--rd)}
+.pk-bar .r{font:600 14px/1 var(--ui);color:var(--red);flex:0 0 auto}
+.pk-bar .s{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:16px}
+.pk-bar .chev{width:12px;height:12px;flex-basis:12px}
+.peek > .pk-bar{display:none}
+.pinwrap{position:sticky;top:var(--hh);height:0;z-index:20;margin:0 calc(-1 * var(--mr)) 0 calc(-1 * var(--ml))}
+.pin{position:absolute;left:0;right:0;top:0;background:var(--band);border-bottom:1px solid var(--rule);padding:0 var(--mr) 0 var(--ml);visibility:hidden}
+.pin.on{visibility:visible}
+.pin[data-open="true"] .pk-bar .chev{transform:rotate(180deg)}
+.pin-body{max-height:calc(100vh - var(--hh) - 64px);overflow-y:auto;padding:0 0 14px;margin-left:calc(-1 * var(--ml));padding-left:var(--ml)}
+
+/* the quoted line (desktop popover; phone sheet) */
+.qpop{position:fixed;z-index:25;top:var(--hh);right:0;bottom:0;width:440px;background:var(--band);border-left:1px solid var(--ink);overflow-y:auto;padding:22px 28px 40px;font-family:var(--ui);overscroll-behavior:contain}
+.nw{white-space:nowrap}
+.qpop .pk-h{margin:0 0 8px}
+.qs .gl{padding-left:0;text-indent:0}
+.qs .gl .ln{position:static;display:inline;margin-right:8px}
+.qs .ens{padding:0;margin-top:8px}
+.qsp{text-decoration:underline dotted var(--red);text-decoration-thickness:1.5px;text-underline-offset:4px}
+
+/* ---------- the note ---------- */
+.nh{padding:34px 0 18px}
+.nh .cite{margin:0 0 6px}
+.lem{margin:0;font-weight:400;font-size:24px;line-height:1.3;color:var(--red)}
+.lem:focus{outline:none}
+.lem.la{font-style:italic}
+.lv{text-decoration:underline solid var(--red);text-decoration-thickness:1px;text-underline-offset:6px}
+.lem-n{margin:6px 0 0}
+.colh{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;margin:0 0 8px}
+.colh .cite{margin:0}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;padding:0 0 18px}
+.one-col .row,.one-col .colh{grid-template-columns:minmax(0,1fr)}
+.one-col .row{max-width:46em}
+.g{font-size:17.5px;line-height:1.7;margin:0}
+.e{font-size:17px;line-height:1.65;margin:0}
+.q{text-decoration:underline dotted var(--red);text-decoration-thickness:1.5px;text-underline-offset:4px}
+.ref{display:inline-block;border:0;background:none;padding:0;margin:0 0 0 4px;font:600 12.5px/1 var(--ui);color:var(--red);white-space:nowrap;vertical-align:1px;text-indent:0}
+.ref .rt{display:inline-block;background:var(--tag);padding:3px 5px}
+button.ref{cursor:pointer;min-width:44px;padding:13px 0;margin:-13px 0 -13px 4px}
+button.ref .rt{text-decoration:underline;text-underline-offset:2px}
+button.ref:hover .rt{background:#f6d3cd}
+.notice{margin:0 0 10px;font:600 13.5px/1.4 var(--ui);color:var(--red)}
+.held{margin:6px 0 0;max-width:46em}
+.row.at{box-shadow:-14px 0 0 -11px var(--red)}
+.empty{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:18px 0;margin:0 0 8px;max-width:40em}
+.empty p{margin:0;font-size:17px;line-height:1.6}
+.empty .cite{margin-top:6px}
+.inote{margin:20px 0 0;display:grid;gap:6px;max-width:52em}
+.inote p{margin:0;font:500 14px/1.5 var(--ui);color:var(--ink)}
+.inote b{font-weight:650}
+.inote .lab{display:inline;margin-right:10px}
+
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 0}
+.pn a{display:flex;flex-direction:column;gap:4px;border:1px solid var(--edge);padding:12px 14px;min-height:56px;text-decoration:none;color:var(--ink)}
+.pn a:hover{border-color:var(--ink)}
+.pn a.nx{text-align:right;align-items:flex-end;grid-column:2}
+.pn .d{font:600 13px/1 var(--ui);color:var(--mid)}
+.pn .t{font-size:15.5px;line-height:1.35}
+
+.also{margin-top:34px;padding-top:14px;border-top:2px solid var(--ink)}
+.also h2{margin:0 0 8px}
+.also-t{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left;cursor:pointer}
+.also-t:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.also-n{font:500 13px/1 var(--ui);letter-spacing:0;text-transform:none;color:var(--mid)}
+.also-c{margin-left:auto;transition:none}
+.also-t[aria-expanded="true"] .also-c{transform:rotate(180deg)}
+.also-lec{margin-top:14px;padding-top:4px;border-top:1px solid var(--hair)}
+.also-lec .also-h{margin:0}
+.also ul{list-style:none;margin:0;padding:0}
+.also li{padding:10px 0;border-top:1px solid var(--hair);font:500 14.5px/1.4 var(--ui)}
+.also li:first-child{border-top:0}
+.ar-n{display:flex;align-items:center;gap:8px;height:22px;font-weight:650;white-space:nowrap}
+.ar-n small{font:500 13px/1 var(--ui);color:var(--mid)}
+.ar-e,.ar-x{display:block;min-height:36px;padding:8px 0 8px 17px;color:var(--ink)}
+.ar-e{text-decoration:underline;text-decoration-color:var(--mid);text-underline-offset:3px}
+.ar-e:hover{text-decoration-color:var(--ink);color:var(--ink)}
+.ar-x{color:var(--mid)}
+.ar-e .g1{font:400 15.5px/1.35 var(--rd)}
+/* Also on, wider screens: name and entries on one line each, no indented second line (owner, 2026-11-30: "too much wasted space") */
+@media (min-width:700px){
+  .also{margin-top:26px;padding-top:10px}
+  .also li{display:grid;grid-template-columns:minmax(170px,280px) minmax(0,1fr);column-gap:18px;align-items:baseline;padding:2px 0}
+  .also li>.ar-n{grid-column:1;grid-row:1;height:auto;min-height:32px;white-space:normal;flex-wrap:wrap;row-gap:0;padding:6px 0}
+  .also li>.ar-e,.also li>.ar-x{grid-column:2;min-height:32px;padding:6px 0}
+}
+.words{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:16px 0 0}
+.wbs{display:flex;gap:8px}
+.wb{border:1px solid var(--edge);background:none;min-height:44px;padding:0 14px;font:400 17px/1 var(--rd);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--ink)}
+.wb small{font:600 12.5px/1 var(--ui);color:var(--faint)}
+.wb:hover{border-color:var(--ink)}
+
+/* ---------- lens (desktop side panel; phone bottom sheet) ---------- */
+.lens{position:fixed;z-index:25;top:var(--hh);right:0;bottom:0;width:440px;background:var(--band);border-left:1px solid var(--ink);overflow-y:auto;padding:22px 28px 40px;font-family:var(--ui);overscroll-behavior:contain}
+body.lens-on main{padding-right:480px;border-left:0}
+body.lens-on{--mr:480px}
+body.lens-on .wrap > .toc{display:none}
+.lens-h{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.lens-h h2{color:var(--red)}
+.lens-h h2:focus{outline:none}
+.lens-w{display:flex;gap:8px;margin:0}
+.lens-w button{flex:1 1 auto;min-width:0;justify-content:center;border:1px solid var(--edge);background:var(--paper);min-height:44px;padding:0 8px;font:400 19px/1 var(--rd);cursor:pointer;display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.lens-w button small{font:600 12.5px/1 var(--ui);color:var(--faint)}
+.lens-w button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.lens-w button[aria-pressed="true"] small{color:#d6d5cf}
+.lens-n{margin:12px 0 0}
+.wd{border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-align:inherit;border-radius:0}
+.wd:hover{text-decoration:underline dotted var(--mid) 1px;text-underline-offset:5px}
+.wd[aria-pressed="true"]{background:var(--ink);color:var(--paper);box-shadow:0 0 0 2px var(--ink)}
+.wd:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.lx-w{margin:0;font:400 24px/1.25 var(--rd)}
+.lx-w .cite{font-size:14px}
+.lx-at{margin:4px 0 0}
+.lx-f{margin:4px 0 -6px}
+.lx-s{padding:14px 0 4px;border-top:1px solid var(--rule)}
+.lx-c{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 6px;font:inherit}
+.lx-e{margin:0 0 12px}
+.lx-e .lo-g{margin:0 0 2px}
+.lx-r{margin:0}
+.lx-r a{font:600 13px/1 var(--ui);margin-left:6px;display:inline-flex;align-items:center;min-height:32px}
+.lx-n{margin:0 0 8px}
+mark.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
+.le{padding:14px 0;border-top:1px solid var(--rule)}
+.le-h{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;margin:0 0 8px}
+.le-h .nm{display:flex;align-items:center;gap:8px;min-width:0;min-height:44px}
+.le-h a{font:600 13.5px/1 var(--ui);display:inline-flex;align-items:center;justify-content:flex-end;min-height:44px;min-width:44px;white-space:nowrap}
+.le-h .le-c{grid-column:1 / -1;margin-top:-6px}
+.q,.qsp{position:relative}
+.vh{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.qhis{margin:0 0 4px;font:400 17px/1.5 var(--rd)}
+.qhis .cite{margin-right:6px}
+.qkey{margin:0 0 10px}
+.nouse{margin:0 0 6px;font:italic 400 15px/1.5 var(--rd);color:var(--mid)}
+.gloss{margin:0 0 8px;font:600 14.5px/1.4 var(--ui)}
+.lo-g{margin:0 0 6px;font:400 17px/1.55 var(--rd)}
+.lo-e{margin:0;font:400 15.5px/1.55 var(--rd);color:var(--mid)}
+.rep{margin-top:6px;padding-top:12px;border-top:2px solid var(--ink)}
+.rep > h3{margin:0}
+.rep .le:first-of-type{border-top:0}
+.lens .x{margin-left:auto}
+.scrim{position:fixed;inset:0;z-index:44;background:rgba(20,20,19,.32)}
+
+/* ---------- bottom sheets ---------- */
+.sheet{position:fixed;z-index:45;left:0;right:0;bottom:0;max-height:86vh;overflow-y:auto;background:var(--paper);border-top:1px solid var(--ink);padding:0 16px 28px;font-family:var(--ui);overscroll-behavior:contain;max-width:640px;margin:0 auto}
+.sh-h{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:10px;background:inherit;padding:8px 0;border-bottom:1px solid var(--rule);margin:0 0 6px}
+.sh-h h2{flex:1}
+.sheet .toc{position:static;max-height:none;overflow:visible;padding:0;flex:none}
+.sheet .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;width:100%}
+.sheet .seg button{min-height:44px;font-size:15px}
+.set-g{margin:14px 0 18px}
+.set-g .lab{margin:0 0 8px}
+
+
+/* ---------- Aquinas's lecture (built from D's parts) ---------- */
+.lec-la{margin:8px 0 2px;font:italic 400 17px/1.5 var(--rd);color:var(--ink)}
+.am{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:16px 0 0}
+.whole{background:var(--band);margin:6px calc(-1 * var(--mr)) 26px calc(-1 * var(--ml));padding:16px var(--mr) 10px var(--ml);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.whole > h2{margin:0}
+.whole > .cite{margin:2px 0 8px}
+.wsec{padding:10px 0 14px;border-top:1px solid var(--rule)}
+.wsec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;margin:0 0 6px}
+.wsec-h .bk{font:600 13px/1.3 var(--ui);color:var(--red)}
+.wsec-h i{font:italic 400 16px/1.3 var(--rd)}
+.wsec-h .tx{margin-left:auto;display:inline-flex;align-items:center;justify-content:flex-end}
+.moer{max-width:46em}
+.lec .row{position:relative}
+.lec .g,.lec .e{position:relative}
+.pnm{position:absolute;left:calc(-1 * var(--ml));width:calc(var(--ml) - 14px);top:.5em;text-align:right;font:600 12.5px/1 var(--ui);color:var(--faint)}
+.bkm{position:absolute;right:-52px;width:46px;margin-top:.5em;font:500 12.5px/1 var(--ui);color:var(--faint);white-space:nowrap;text-indent:0}
+.dvh{margin:28px 0 14px;padding-top:12px;border-top:1px solid var(--rule)}
+.dvh-l{margin:0;font:600 18px/1.35 var(--rd);color:var(--red)}
+.dvh-l .bk{font:600 13px/1 var(--ui);color:var(--faint);margin-left:6px}
+.dvh .cite{margin:4px 0 0}
+.toc .lect,.toc .dv,.toc .dvi ol,.toc .dvo{list-style:none;margin:0;padding:0}
+.lsel{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;margin:0 0 6px}
+.lsel-b{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:0;min-height:44px;font:600 16px/1 var(--rd);color:var(--ink);cursor:pointer}
+.lsel-b .lsel-of{font:500 13px/1 var(--ui);color:var(--mid)}
+.lsel-b .chev{width:12px;height:12px;transition:transform .15s}
+.lsel-b[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.lsel-b:hover > span:first-child{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--mid)}
+.toc .lect{margin:0 0 10px;border-bottom:1px solid var(--hair)}
+.toc .lect .t{font-size:14px}
+.chh3{font:700 12.5px/1.3 var(--ui);color:var(--ink);margin:12px 0 2px;letter-spacing:.02em}
+.chh3 .cht{font-weight:500;color:var(--mid)}
+.chh3 .bk{font-weight:500;color:var(--faint);white-space:nowrap}
+.toc .dvl{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:baseline;padding:9px 0;min-height:44px;border-top:1px solid var(--hair);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.35}
+.toc .dvo .t{padding-left:calc(var(--d,0) * 10px)}
+.toc .dvo .k{flex:none;white-space:nowrap;text-align:right;font-size:12px}
+.toc .dvo .na .dvl{color:var(--mid)}
+.toc .dvo .dv1{font-weight:600}
+.toc .dvo .t{font-family:var(--ui);font-size:14px}
+.toc .dvi ol{padding-left:12px}
+.toc .lt-x{display:flex;gap:10px;align-items:baseline;padding:9px 0;min-height:44px;border-top:1px solid var(--hair);font-size:15px;line-height:1.35;color:var(--mid)}
+.toc .dvr{display:flex;align-items:flex-start;border-top:1px solid var(--hair)}
+.toc .dvr > .dva{border-top:0;flex:1;min-width:0;flex-direction:column;gap:2px}
+.toc .dv .k{flex:none}
+.toc .dva.na{display:flex;padding:9px 0;font-size:15px;line-height:1.35;color:var(--mid)}
+.dvt{min-width:32px;flex:0 0 32px;align-self:stretch}
+.dvt[aria-expanded="false"] .chev{transform:rotate(-90deg)}
+.dvt-sp{flex:0 0 32px}
+/* ---------- mid widths ---------- */
+@media (max-width:1240px){
+  .rh-ch i{display:none}
+  .lens,.qpop{width:360px;padding:20px 22px 40px}
+  body.lens-on{--mr:392px;--ml:40px}
+  body.lens-on main{padding-right:392px}
+  body.lens-on .row,body.lens-on .colh{grid-template-columns:minmax(0,1fr)}
+  body.lens-on .colh{display:none}
+  body.lens-on .row{max-width:40em}
+  body.lens-on .row .e{margin-top:10px;border-left:2px solid var(--rule);padding-left:14px}
+}
+@media (max-width:1100px){
+  :root{--ml:56px;--mr:32px}
+  .wrap > .toc{display:none}
+  main{border-left:0}
+  .mid-only{display:inline-flex}
+  .rh{gap:8px 14px;padding-left:12px}
+  .rh-ch{display:none}
+}
+
+/* ---------- phone ---------- */
+@media (max-width:900px){
+  :root{--hh:56px;--ml:20px;--mr:20px}
+  body.lens-on{--ml:20px;--mr:20px}
+  .rh{padding:0 6px 0 4px;gap:2px}
+  .rh-ch,.dk-only{display:none!important}
+  .ph-only{display:inline-flex}
+  .who{padding:0 6px;gap:8px;flex:0 1 auto;min-width:0}
+  .rh-w{font-size:16.5px;white-space:normal;line-height:1.05;text-align:left}
+  .flip{min-height:44px;padding:0 12px;border-color:var(--edge)}
+  .wrap{display:block}
+  main{padding:0 20px 80px}
+  body.lens-on main{padding-right:20px;padding-left:20px}
+  .peek{padding-top:0;padding-bottom:0}
+  .peek > .pk-bar{display:flex}
+  .peek[data-open="true"] > .pk-bar .chev{transform:rotate(180deg)}
+  .peek[data-open="false"] > .pk-body{display:none}
+  .pk-body{padding:0 0 12px}
+  .ln{position:static;display:inline-block;width:36px;margin-right:8px;text-align:right;text-indent:0;top:0;vertical-align:1px}
+  .gl{white-space:normal;padding-left:44px;text-indent:-44px}
+  .ens{padding-left:44px}
+  .pk.one .ens,.qs .ens{padding-left:0}
+  .pk:not(.one) .enw .tr-names{padding-left:44px}
+  .lx-r a{min-height:44px;min-width:44px}
+  .bkgo input,.bkgo button{min-height:44px}
+  .tx{min-height:44px}
+  .le-h a{min-height:44px;padding:0 0 0 12px}
+  .pk{grid-template-columns:minmax(0,1fr);row-gap:8px}
+  .pin-body{margin-left:0;padding-left:0}
+  .lw,.wd{display:inline-block;padding:9px 0;margin:-9px 0;text-indent:0}
+  .pk-h{margin:2px 0 8px}
+  .nh{padding:22px 0 12px}
+  .lem{font-size:21px}
+  .colh{display:none}
+  .row{display:block;padding:0 0 22px}
+  .row .e{margin-top:10px}
+  .both .row .e{border-left:2px solid var(--rule);padding-left:12px}
+  .g{font-size:17.5px;line-height:1.65}
+  .e{font-size:17px;line-height:1.6}
+  .pn{grid-template-columns:1fr;gap:8px}
+  .pn a.nx{grid-column:1}
+  .lens{scroll-padding-top:130px;top:auto;left:0;right:0;bottom:0;width:auto;max-height:82vh;border-left:0;border-top:1px solid var(--ink);padding:0 16px 28px;z-index:45}
+  .lens-top{position:sticky;top:0;z-index:1;background:var(--band);padding:4px 0 10px;border-bottom:1px solid var(--rule)}
+  .lens .lens-h{margin:0 0 6px}
+  .lens-w button{flex:1 1 0;padding:0 4px;font-size:18px}
+  .ar-e,.ar-x{min-height:44px}
+  .words .cite{flex:0 0 100%}
+  .wbs{flex:1 1 100%;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+  .wb{padding:0 6px;min-width:0}
+  .pnm{position:static;display:block;margin:0 0 4px;text-align:left;width:auto}
+  .bkm{position:static;margin:0 0 0 4px;width:auto;vertical-align:1px}
+  .lec .row .e{margin-top:10px}
+  .am .seg button{min-height:44px}
+  .dvt{min-width:44px;flex-basis:44px}
+  .dvt-sp{flex-basis:44px}
+  .wsec-h .tx{min-height:44px}
+}
+@media (max-width:380px){
+  .rh .flip{padding:0 8px;gap:5px}
+  .who{padding:0 4px;gap:6px}
+}
+@media (max-width:360px){
+  .lens-w button,.wb{font-size:15.5px;gap:4px}
+  .rh .flip svg{display:none}
+  .rh-w{font-size:14.5px}
+  .who{gap:4px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#note" id="skip" data-test="skip-link">Skip to the note</a>
+<header class="rh" id="hdr">
+  <button class="ib ph-only mid-only" id="tocBtn" data-test="contents-button" type="button" aria-label="Contents" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <button class="who" id="whoBtn" data-test="commentators" type="button" aria-expanded="false"><span class="rh-w" id="whoName" data-test="title"></span><svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  <span class="rh-ch" id="work"></span>
+  <span class="sp"></span>
+  <div class="seg dk-only" role="group" aria-label="Commentary language" id="langSeg"></div>
+  <a class="flip" id="cmpBtn" data-test="compare" href="../B/index.html"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 5h9l-2.5-2.5M13 11H4l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Compare</a>
+  <button class="ib ph-only aa" id="aaBtn" data-test="text-button" type="button" aria-label="Text settings" aria-haspopup="dialog">Aa</button>
+</header>
+
+<div class="wrap">
+  <nav class="toc" id="toc" data-test="contents" aria-labelledby="tocH"></nav>
+  <main id="main">
+    <section class="peek" id="peek" data-test="strip" aria-labelledby="pkH" data-open="true"></section>
+    <div class="pinwrap"><div class="pin" id="pin" data-open="false"></div></div>
+    <article id="note" data-test="note" tabindex="-1"></article>
+  </main>
+</div>
+
+<aside class="lens" id="lens" data-test="lens" hidden aria-labelledby="lensH"></aside>
+<div class="pop" id="pop" hidden></div>
+<aside class="qpop" id="qpop" hidden aria-labelledby="qH"></aside>
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" data-test="sheet" hidden role="dialog" aria-modal="true"></div>
+
+<script src="../../data/commentary.js"></script>
+<script src="../../data/lens.js"></script>
+<script>
+/* core */
+// Shared by D (one commentary read as a book) and B (commentaries compared), byte-identical in both pages.
+// Pure functions over the data: Bekker numbers, ranges, citations, commentators, units, reports, lemma check.
+// No DOM, no page state. Use: const {num, rng, UNITS, ...} = CORE;
+const CORE = (function (DATA) {
+  const A = DATA.aristotle;
+
+  /* ---------- Bekker numbers and ranges ---------- */
+  function parse(loc) { const m = /^(\d+)([ab])(\d+)$/.exec(loc || ''); return m ? {pg: +m[1], col: m[2], ln: +m[3]} : null; }
+  function num(loc) { const p = parse(loc); return p ? p.pg * 2000 + (p.col === 'b' ? 1000 : 0) + p.ln : 0; }
+  const LINES = A.lines.map(l => Object.assign({n: num(l.loc)}, l));
+  const lineAt = n => LINES.find(l => l.n === n) || null;
+  const locOf = n => { const l = lineAt(n); return l ? l.loc : ''; };
+  // a range written short: 402a1–4, 402a10–b2, 402a1
+  function rng(f, t) {
+    if (!t || f === t) return f;
+    const a = parse(f), b = parse(t);
+    if (a && b && a.pg === b.pg && a.col === b.col) return f + '–' + b.ln;
+    if (a && b && a.pg === b.pg) return f + '–' + b.col + b.ln;
+    return f + '–' + t;
+  }
+  // a line without its page: a4
+  const shortLoc = loc => { const p = parse(loc); return p ? p.col + p.ln : loc; };
+
+  /* ---------- citations: "1,—2,—" in the data means the line numbers are not yet checked ---------- */
+  function citeInfo(cite) {
+    const c = cite || '';
+    return {full: c.replace(/(\d+),—(\d+),—/, 'pp. $1–$2').replace(/(\d+),—/g, 'p. $1'), unchecked: /,—/.test(c)};
+  }
+  // the citation in full, with the caution: "In De an. pp. 1–2 (Heinze), line numbers to be checked"
+  function citeText(cite) { const ci = citeInfo(cite); return ci.full + (ci.unchecked ? ', line numbers to be checked' : ''); }
+  // the citation without the work, keeping the caution short: "21,8", "n. 3–6", "pp. 1–2, lines unchecked"
+  function citeShort(cite) {
+    const ci = citeInfo(cite);
+    let c = ci.full.replace(/^In De an\.\s*/, '').replace(/\s*\([^)]*\)\s*$/, '');
+    const n = c.indexOf('n.'); if (n > 0) c = c.slice(n);
+    return c + (ci.unchecked ? ', lines unchecked' : '');
+  }
+
+  /* ---------- commentators ---------- */
+  const CM = {}; DATA.commentators.forEach(c => { CM[c.id] = c; });
+  const LIVE = DATA.commentators.filter(c => !c.lost).map(c => c.id);
+  const LOST = DATA.commentators.filter(c => c.lost).map(c => c.id);
+  const nameOf = id => CM[id] ? CM[id].name : String(id).replace(/-/g, ' ').replace(/^./, s => s.toUpperCase());
+  const editorOf = c => { const m = /ed\.\s*([A-Z][\w-]+)/.exec((c && c.edition) || ''); return m ? m[1] : ''; };
+  const langOf = c => c && c.lang === 'la' ? 'la' : 'grc';
+
+  /* ---------- units: a note, or one part of a paraphrase with parts (them-1-p2) ---------- */
+  const UNITS = [];
+  DATA.notes.forEach(n => {
+    if (n.parts && n.parts.length) n.parts.forEach((pt, k) => UNITS.push({
+      id: n.id + '-p' + (k + 1), note: n, by: n.by, from: pt.from, to: pt.to,
+      orig: pt.orig != null ? pt.orig : (k === 0 ? n.orig : null),
+      en: pt.en != null ? pt.en : (k === 0 ? n.en : null),
+      part: k + 1, nparts: n.parts.length, status: n.status
+    }));
+    else UNITS.push({id: n.id, note: n, by: n.by, from: n.from, to: n.to, orig: n.orig, en: n.en, status: n.status});
+  });
+  UNITS.forEach((u, i) => { u.f = num(u.from); u.t = num(u.to); u.i = i; });
+  const UBY = {}; UNITS.forEach(u => { UBY[u.id] = u; });
+  const unitsOf = cid => UNITS.filter(u => u.by === cid);
+  const overlaps = (u, f, t) => u.f <= t && u.t >= f;
+  const hasText = u => u.status !== 'lemma-only' && !!(u.orig || u.en);
+  // a note id or a unit id; a paraphrase's id gives its first part
+  function findUnit(id) {
+    if (!id) return null;
+    if (UBY[id]) return UBY[id];
+    const n = DATA.notes.find(x => x.id === id);
+    return n ? UNITS.find(u => u.note === n) || null : null;
+  }
+  // where commentator cid stands at line n: his note covering n that starts latest (ties: first in his book);
+  // if none covers it, his first note after it; failing that, his last. para: his paraphrase running through n, if any.
+  function placeOf(cid, n) {
+    const us = unitsOf(cid);
+    if (!us.length) return {u: null, covers: false, para: null};
+    const cov = us.filter(u => u.f <= n && u.t >= n);
+    const para = DATA.notes.find(x => x.by === cid && x.parts && num(x.from) <= n && num(x.to) >= n) || null;
+    if (cov.length) return {u: cov.reduce((a, b) => b.f > a.f ? b : a), covers: true, para};
+    return {u: us.find(u => u.f > n) || us[us.length - 1], covers: false, para};
+  }
+
+  /* ---------- reports of other readers ---------- */
+  // reports belong to a note; a paraphrase's reports are shown with its first part
+  const reportsIn = u => (u.note.reports && !(u.part > 1)) ? u.note.reports : [];
+  const reporterOf = of => UNITS.find(u => reportsIn(u).some(r => r.of === of)) || null;
+  const reportOf = (u, of) => reportsIn(u).find(r => r.of === of) || null;
+  // "reported by Philoponus 21,8, who cites Plutarch": the source is the data's reports[].via, never the translation
+  function reportedBy(u, r) {
+    return `reported by ${nameOf(u.by)} ${citeShort(u.note.cite)}` + (r && r.via ? `, who cites ${r.via}` : '');
+  }
+  // the paragraph of the note that names the reported reader (1-based; 0 if not found). Location only.
+  function reportPara(u, of) {
+    const key = nameOf(of).split(/\s+/)[0], ps = (u.en || '').split(/\n\s*\n/);
+    return ps.findIndex(p => p.includes(key)) + 1;
+  }
+
+  /* ---------- words ---------- */
+  const norm = w => String(w).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ς/g, 'σ').replace(/[’'ʼ]/g, '');
+  const WORD = /[\p{L}\p{M}’ʼ']+/gu;
+  function toks(s) {
+    const out = []; let m; WORD.lastIndex = 0;
+    while ((m = WORD.exec(s || ''))) out.push({w: m[0], k: norm(m[0]), el: /[’'ʼ]$/.test(m[0]), i: m.index, j: m.index + m[0].length});
+    return out;
+  }
+  // the same word: equal, or an elided form of it (δ’ for δέ), or with movable nu (ἔστιν for ἔστι)
+  const same = (a, b) => a.k === b.k || (a.el && b.k.startsWith(a.k)) || (b.el && a.k.startsWith(b.k)) || a.k + 'ν' === b.k || b.k + 'ν' === a.k;
+
+  // the lemma checked against the lines of the note's own range (one line either side, for a word split at a line end).
+  // No word alignment: each part of the lemma (between "…") is walked along the text, each word looked for at most
+  // two words ahead. Returns the lemma's words with variant = true where they differ from the text, and the text's
+  // matched words by line (hits[loc] = token indexes), or null for a note without a Greek lemma.
+  function lemmaCheck(u) {
+    const lem = u.note.lemma;
+    if (!lem || langOf(CM[u.by]) !== 'grc') return null;
+    const text = [];
+    LINES.filter(l => l.n >= u.f - 1 && l.n <= u.t + 1).forEach(l => toks(l.gr).forEach((t, k) => text.push(Object.assign({loc: l.loc, k2: k}, t))));
+    const words = [];
+    let pos = 0, from = 0;
+    lem.split('…').forEach(seg => {
+      const st = toks(seg).map(t => Object.assign({}, t, {i: t.i + pos, j: t.j + pos}));
+      pos += seg.length + 1;
+      if (!st.length) return;
+      const walk = s => {
+        let p = s; const m = [];
+        st.forEach(w => { let q = -1; for (let d = 0; d < 3 && p + d < text.length; d++) if (same(w, text[p + d])) { q = p + d; break; } m.push(q); if (q >= 0) p = q + 1; });
+        return m;
+      };
+      let best = null, bestN = -1;
+      for (let s = from; s < text.length; s++) { const m = walk(s), k = m.filter(x => x >= 0).length; if (k > bestN) { best = m; bestN = k; } }
+      if (!best || bestN <= 0) { st.forEach(w => words.push(Object.assign(w, {variant: false, hit: -1}))); return; }
+      const out = st.map((w, x) => Object.assign(w, {variant: best[x] < 0, hit: best[x]}));
+      // a gap in the text between two matched words: a word left out (mark both sides) or moved (mark the one before)
+      let prev = -1;
+      out.forEach((w, x) => {
+        if (w.hit < 0) return;
+        if (prev >= 0 && w.hit > out[prev].hit + 1) {
+          const between = out.slice(prev + 1, x).some(v => v.hit < 0);
+          if (!between) {
+            const skipped = text.slice(out[prev].hit + 1, w.hit), loose = out.filter(v => v.hit < 0);
+            const moved = skipped.some(t => loose.some(v => v.k.slice(0, 5) === t.k.slice(0, 5)));
+            out[prev].variant = true; if (!moved) w.variant = true;
+          }
+        }
+        prev = x;
+      });
+      out.forEach(w => words.push(w));
+      from = Math.max(...out.map(w => w.hit)) + 1;
+    });
+    const hits = {};
+    words.forEach(w => { if (w.hit >= 0) { const t = text[w.hit]; (hits[t.loc] = hits[t.loc] || new Set()).add(t.k2); } });
+    return {words, hits};
+  }
+
+  return {A, parse, num, LINES, lineAt, locOf, rng, shortLoc, citeInfo, citeText, citeShort, CM, LIVE, LOST, nameOf, editorOf, langOf,
+    UNITS, UBY, unitsOf, overlaps, hasText, findUnit, placeOf, reportsIn, reporterOf, reportOf, reportedBy, reportPara,
+    norm, toks, same, lemmaCheck};
+})(window.DATA);
+/* /core */
+
+(function(){
+const D = window.DATA;
+const {A, num, LINES, lineAt, rng, shortLoc, citeInfo, citeText, citeShort, CM, LIVE, nameOf, editorOf, langOf,
+  UNITS, UBY, unitsOf, overlaps, hasText, findUnit, placeOf, reportsIn, reporterOf, reportOf, reportedBy, reportPara,
+  toks, norm, same, lemmaCheck} = CORE;
+const COMPARE = '../B/index.html';
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const mq = matchMedia('(max-width:900px)'), mqMid = matchMedia('(max-width:1100px)');
+const compact = () => mq.matches;
+const CHEV = '<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
+const CLOSE = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+const nb = s => String(s || '').replace(/ …/g, ' …');
+const bk = s => `<span class="bk">${esc(s)}</span>`;
+const firstWords = (s, k) => { const w = String(s || '').replace(/…/g, ' ').split(/\s+/).filter(Boolean); return w.slice(0, k).join(' ').replace(/[,·.;]+$/, '') + (w.length > k ? ' …' : ''); };
+const incipit = s => s ? firstWords(s, 5) : 'No text held';
+const trLabel = c => c.lang === 'la' ? 'draft translation' : 'AI translation';
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+// the full reference, edition included; an editor's name in the citation is dropped when the edition names him
+const fullRef = (u, c) => citeText(c.edition ? u.note.cite.replace(/\s*\([^)]*\)\s*$/, '') : u.note.cite) + (c.edition ? ' · ' + c.edition : '');
+
+/* ---------- Aquinas, lecture by lecture ----------
+   A commentator with a lecture structure in the data is read as one continuous lectio: his numbered paragraphs in
+   order, his divisio textus as the contents, the strip following the section of the paragraph in view. His units
+   (aq-1 …) point into the lecture; a link to one opens the lecture at its first paragraph. */
+const LEC = D.lectures && D.lectures.aquinas, L1 = LEC && LEC.lectio && LEC.lectio[1];
+const PARAS = L1 ? L1.paras : [];
+const DIVS = [];   // the divisio flattened: each node with its parent and depth
+const shortLabel = la => la.replace(/,\s*ibi\s*«[^»]*»/, '');
+if (L1) (function walk(n, parent, depth) { n.parent = parent; n.depth = depth; n.short = n.en;   // Owner, 2026-12-01: the parts are named by English headings, not Latin words pulled from the text
+  DIVS.push(n); (n.kids || []).forEach(k => walk(k, n, depth + 1)); })(L1.div, null, 0);
+const LEAVES = DIVS.filter(n => !n.kids && !n.lectio);
+const lineCount = (f, t) => LINES.filter(l => l.n >= num(f) && l.n <= num(t)).length;
+function isLecture(){ return !!(L1 && S.u && S.u.by === 'aquinas' && S.u.note.lectio); }
+const paraOf = n => PARAS.find(p => p.n === n) || null;
+const unitOfPara = n => { const p = paraOf(n); return (p && p.unit && UBY[p.unit]) || unitsOf('aquinas').find(u => u.note.lectio) || null; };
+const paraRange = ns => ns.length > 1 ? `n. ${ns[0]}–${ns[ns.length - 1]}` : `n. ${ns[0]}`;
+// the deepest part of the division that this paragraph expounds
+function nodeFor(n){ let best = null; DIVS.forEach(d => { if ((d.go || []).includes(n) && (!best || d.depth > best.depth)) best = d; }); return best; }
+function pathOf(node){ const out = []; for (let x = node; x; x = x.parent) out.unshift(x); return out; }
+// the lines the strip shows for the paragraph in view: its section's, or the paragraph's own where the section is long
+function lecSection(){
+  const n = S.n || 1, p = paraOf(n), node = nodeFor(n), path = node ? pathOf(node) : [];
+  if (!node || !p || !p.from) return {none: `n. ${n} is on the science of the soul as a whole; it comments on no lines of the text.`, node: node || {short: 'Before the division'}, path, range: ''};
+  let from = node.from, to = node.to;
+  if (lineCount(from, to) > 14) { from = p.from; to = p.to; }
+  if (lineCount(from, to) > 14) return {none: `n. ${n} sets out how the whole passage, ${rng(p.from, p.to)}, is divided; the lines are given at the start of the lecture.`, node, path, range: rng(p.from, p.to)};
+  return {node, path, from, to, f: num(from), t: num(to), range: rng(from, to)};
+}
+function stripUnit(){
+  if (!isLecture()) return S.u;
+  const sec = lecSection();
+  return {id: 'sec', by: 'aquinas', from: sec.from, to: sec.to, f: sec.f, t: sec.t, note: {lemma: null}};
+}
+// Moerbeke's Latin for a run of lines: the sentences that begin in it
+function moerIn(f, t){
+  return ((L1 && L1.moerbeke) || []).filter(m => num(m.from) >= f && num(m.from) <= t).map(m => m.t.replace(/<[^>]+>/g, '')).join(' ') || 'No sentence of Moerbeke begins in these lines.';
+}
+/* Aristotle's English: the translations the data holds, switched by name as in search (a click shows that one,
+   remembered). Smith is held line by line; Wallace by sentence, each filed at the Greek words it renders (loc, and f,
+   how far into that line). A run of lines holds the Wallace sentences whose Greek begins in it; one beginning partway
+   through the run's last line belongs to the run after. */
+const TRS = (A.translations && A.translations.length) ? A.translations : [{id: 'smith', label: 'Smith', title: ''}];
+const trNow = () => TRS.some(x => x.id === S.tr) ? S.tr : TRS[0].id;
+const WAL = (A.wallace || []).map(x => Object.assign({n: num(x.loc)}, x));
+const waIn = (f, t) => WAL.filter(x => x.n >= f && x.n <= t && !(x.n === t && x.f > 0 && t > f));
+const waAt = n => WAL.filter(x => x.n <= n).pop() || null;   // the sentence a line falls in
+function trNames(){
+  if (TRS.length === 1) return `<p class="tr-names"><span class="tr-name">${esc(TRS[0].label)}</span></p>`;
+  return '<p class="tr-names" role="group" aria-label="English translation">' + TRS.map((x, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-tr="${esc(x.id)}" data-test="tr-choice" aria-pressed="${trNow() === x.id}" title="${esc(x.title)}">${esc(x.label)}</button>`).join('') + '</p>';
+}
+// the English of lines f..t (Bekker numbers as num()); for Wallace, `own` (f..t of the lines discussed) keeps those
+// sentences in ink and greys the rest, as the strip greys the lines around a note's own
+function enOf(f, t, own){
+  if (trNow() !== 'wallace') return LINES.filter(l => l.n >= f && l.n <= t).map(l => own ? `<span class="el${l.n >= own[0] && l.n <= own[1] ? '' : ' out'}">${esc(l.en)}</span>` : esc(l.en)).join('');
+  let ss = waIn(f, t);
+  const mine = own ? waIn(own[0], own[1]) : ss;
+  if (!mine.length) { const c = waAt(own ? own[0] : f); if (c) { mine.push(c); if (!ss.includes(c)) ss = [c].concat(ss).sort((a, b) => a.n - b.n || a.f - b.f); } }
+  return ss.map(x => `<span class="el${mine.includes(x) ? '' : ' out'}">${esc(x.t)}</span>`).join('');
+}
+// in "Section in view" the strip stays open under the header on wide screens, unless the reader folds it
+function pinStays(){ return isLecture() && S.am === 'section' && !compact() && !S.pinFold; }
+// Aquinas's text: his marks for <i> and for a lemma he quotes from Moerbeke (dotted, with its Bekker line beside it)
+// a quotation may name several targets ("tamq princ"): take the span from the first line of the first to the last of the last
+const tgtRange = k => { const ts = String(k).trim().split(/\s+/).map(x => LEC.targets[x] || []).flat(); return ts.length ? rng(ts[0].loc, ts[ts.length - 1].loc) : ''; };
+function rich(s, marks){
+  // data-t: a lemma with its Greek target; data-x: a lemma whose lines this lectio does not hold (no Bekker mark)
+  return esc(s).replace(/&lt;(\/?)i&gt;/g, '<$1i>').replace(/&lt;q data-([tx])=&quot;([\w ]+)&quot;&gt;([\s\S]*?)&lt;\/q&gt;/g, (m, kind, k, inner) => {
+    const at = kind === 't' ? tgtRange(k) : '';
+    return `<span class="q"><span class="vh">quoting Aristotle${at ? ' ' + at : ''}: </span>${inner}</span>` + (marks && at ? `<span class="bkm" aria-hidden="true">${esc(at)}</span>` : '');
+  });
+}
+function lecHTML(){
+  const c = CM.aquinas, lc = LEC.lectiones.find(l => l.l === 1), ar = arNow();
+  const showO = S.lang !== 'en', showE = S.lang !== 'orig', two = showO && showE;
+  let h = '<header class="nh" data-test="note-head">';
+  h += `<p class="cite">In De an. I, l. 1 · n. 1–${PARAS.length} · De an. ${esc(rng(lc.start, lc.end))} · ${esc(c.edition)} · Draft translation</p>`;
+  h += `<h1 class="lem" data-test="note-heading" tabindex="-1">Lectio ${lc.l}</h1>`;
+  h += `<p class="lem-n lec-la" lang="la">${esc(lc.la)}</p><p class="cite">${esc(lc.en)}</p>`;
+  h += `<div class="am"><span class="cite" id="amL">Aristotle in this lecture</span><div class="seg" role="group" aria-labelledby="amL"><button type="button" data-am="whole" aria-pressed="${S.am === 'whole'}">Whole passage first</button><button type="button" data-am="section" aria-pressed="${S.am === 'section'}">Section in view</button></div></div>`;
+  h += '</header>';
+  if (S.am === 'whole') {
+    h += `<section class="whole" id="wholeP" aria-labelledby="wholeH"><div class="pk-h"><h2 class="lab" id="wholeH">The text this lecture treats</h2>${arNames()}<span class="cite">De an. ${esc(rng(lc.start, lc.end))}, set out in Aquinas's division</span></div>`;
+    LEAVES.forEach((nd, li) => {
+      const lines = LINES.filter(l => l.n >= num(nd.from) && l.n <= num(nd.to)), go = nd.go || [];
+      const u = unitOfPara(go[0]), gr = ar === 'gr' || ar === 'both', en = ar === 'en' || ar === 'both';
+      h += `<div class="wsec"><div class="wsec-h"><span class="bk">${esc(rng(nd.from, nd.to))}</span><span class="wsec-t">${esc(nd.en)}</span><a class="tx" href="${hrefFor(u)}&n=${go[0]}">${esc(paraRange(go))}</a></div>`;
+      if (ar === 'la') h += `<p class="ens moer" lang="la">${esc(moerIn(num(nd.from), num(nd.to)))}</p>`;
+      else {
+        h += `<div class="pk${gr && en ? '' : ' one'}">`;
+        if (gr) h += `<div lang="grc"${WGROUP}>` + lines.map((l, i) => greekLine(l, {out: {}, hits: {}}, 'cur', i === 0, true)).join('') + '</div>';
+        // the translators' names once, under the first section's English, as in the strip
+        if (en) h += '<div class="enw"><p class="ens">' + enOf(num(nd.from), num(nd.to)) + '</p>' + (li ? '' : trNames()) + '</div>';
+        h += '</div>';
+      }
+      h += '</div>';
+    });
+    h += '</section>';
+  }
+  h += `<div class="${two ? 'both' : 'one-col'} lec">`;
+  if (two) h += `<div class="colh"><p class="cite">Latin, Corpus Thomisticum</p><p class="cite">English, draft translation</p></div>`;
+  let prev = null;
+  PARAS.forEach((p, i) => {
+    const nd = nodeFor(p.n);
+    if (nd && nd !== prev) {
+      h += `<div class="dvh"><h2 class="dvh-l"><span>${esc(nd.en)}</span>${nd.from ? ` <span class="bk">${esc(rng(nd.from, nd.to))}</span>` : ''}</h2></div>`;
+      prev = nd;
+    }
+    h += `<div class="row" id="n-${p.n}" data-n="${p.n}"><span class="pnm">n. ${p.n}</span>`;
+    if (showO) h += `<p class="g" lang="la" data-test="note-orig">${rich(p.la, true)}</p>`;
+    if (showE) h += `<p class="e" lang="en" data-test="note-en">${rich(p.en, !showO)}</p>`;
+    h += '</div>';
+    // after the last paragraph of a unit, the other commentators on its lines, as D gives them under a note
+    const u = p.unit && UBY[p.unit], nx = PARAS[i + 1];
+    if (u && (!nx || nx.unit !== p.unit)) h += alsoHTML(u, true);
+  });
+  h += '</div>';
+  const later = LEC.lectiones.find(l => l.l === 2);
+  if (later) h += `<p class="cite held">Lectio ${later.l} begins at ${esc(later.start)}, <i lang="la">${esc(later.inc)} …</i> It is not in this reader yet.</p>`;
+  return h;
+}
+/* Aquinas's contents. Owner, 2026-11-30: the first attempt ("divisio and lectio list") was not doing it. Now the same
+   shape as the lemma list: the division of the lectio being read, one line a part, its Bekker range in the left column
+   and Aquinas's short label on the right, nesting by indent only, the part in view marked. The lectiones are one line
+   above it, "Lectio 1 of 14", which opens the list of all fourteen. */
+function lecTocHTML(inSheet){
+  const lc = LEC.lectiones.find(l => l.l === 1), here = lecSection().node, sid = inSheet ? 'S' : '';
+  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · Aquinas</h2><button type="button" class="toc-hide" id="tocHide" aria-controls="toc" aria-expanded="true">Hide</button></div>`;
+  h += `<p class="cite toc-c">${esc(CM.aquinas.edition)} · English: draft translation</p>` + bkGoHTML(inSheet);
+  h += `<div class="lsel"><button type="button" class="lsel-b" data-lecl="1" aria-expanded="${!!S.lecOpen}" aria-controls="lecList${sid}"><span>Lectio ${lc.l} <span class="lsel-of">of ${LEC.lectiones.length}</span></span>${CHEV}</button><span class="cite">${esc(rng(lc.start, lc.end))} · n. 1–${PARAS.length}</span></div>`;
+  h += `<ol class="lect" id="lecList${sid}"${S.lecOpen ? '' : ' hidden'}>` + LEC.lectiones.map(l => {
+    const ch = l.start && chapterOf(num(l.start)), range = l.start ? (l.end ? rng(l.start, l.end) : `from ${l.start}`) : '';
+    const t = `<span class="k">l. ${l.l}</span><span class="t">${esc(l.en || l.la || '')}<span class="lo">${ch ? `chapter ${ch.n} · ` : ''}${esc(range)}${l.held ? '' : ' · not in this reader yet'}</span></span>`;
+    return l.held ? `<li><a href="${hrefFor(unitOfPara(1))}&n=1" aria-current="true">${t}</a></li>` : `<li class="na"><div class="lt-x">${t}</div></li>`;
+  }).join('') + '</ol>';
+  const c1 = chapterOf(num(lc.start));
+  if (c1) h += `<h3 class="chh3">${chapterName(c1)}</h3>`;
+  h += '<ol class="dvo">' + DIVS.map(nd => {
+    const go = nd.go || [], u = go.length ? unitOfPara(go[0]) : null;
+    // Aquinas's label first, indented by depth; the Bekker range at the right, on one line
+    const body = `<span class="t${nd.depth === 1 ? ' dv1' : ''}" style="--d:${nd.depth}">${esc(nd.short)}${nd.lectio ? `<span class="lo">in lectio ${nd.lectio}, not in this reader yet</span>` : ''}</span><span class="k">${esc(rng(nd.from, nd.to))}</span>`;
+    return nd.lectio || !u ? `<li class="na"><span class="dvl">${body}</span></li>`
+      : `<li><a class="dvl" data-node="${esc(nd.id)}" href="${hrefFor(u)}&n=${go[0]}"${nd === here ? ' aria-current="true"' : ''}>${body}</a></li>`;
+  }).join('') + '</ol>';
+  return h + heldNote();
+}
+// follow the paragraph in view: the strip's section, the header's Compare, the contents and the address
+let lecTick = false;
+function lecTrack(){
+  if (!isLecture() || lecTick) return;
+  lecTick = true;
+  requestAnimationFrame(() => {
+    lecTick = false;
+    const rows = [...document.querySelectorAll('#note .row[data-n]')]; if (!rows.length) return;
+    const pin = $('pin'), lim = $('hdr').getBoundingClientRect().bottom + (pin.classList.contains('on') ? pin.getBoundingClientRect().height : 0) + 40;
+    // a paragraph is in view once it, or the division heading set above it, reaches the top
+    const topOf = r => { const h = r.previousElementSibling; return (h && h.classList.contains('dvh') ? h : r).getBoundingClientRect().top; };
+    let cur = rows[0]; for (const r of rows) { if (topOf(r) <= lim) cur = r; else break; }
+    const n = +cur.dataset.n; if (n === S.n) return;
+    S.n = n; const u = unitOfPara(n); if (u) S.u = u;
+    renderPin(); $('cmpBtn').href = compareHref(S.u); syncHash();
+    const path = new Set(pathOf(lecSection().node && lecSection().node.id ? lecSection().node : null).map(x => x.id));
+    document.querySelectorAll('.dva[data-node]').forEach(a => { if (path.has(a.dataset.node)) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  });
+}
+function lecScrollTo(n){
+  const row = $('n-' + n); if (!row) return;
+  const head = row.previousElementSibling && row.previousElementSibling.classList.contains('dvh') ? row.previousElementSibling : row;
+  const place = () => scrollTo(0, head.getBoundingClientRect().top + scrollY - $('hdr').getBoundingClientRect().bottom - ($('pin').classList.contains('on') ? $('pin').getBoundingClientRect().height : 49) - 12);
+  place(); pinCheck(); place(); S.n = 0; lecTrack();
+}
+const lecKeep = () => isLecture() && scrollY > 300 ? S.n : 0;
+function lecRestore(n){ if (n) requestAnimationFrame(() => lecScrollTo(n)); else pinCheck(); }
+
+/* ---------- state ---------- */
+const S = {u: null, lang: 'both', ar: 'both', more: false, peekOpen: !compact(), pinOpen: false, lens: null, lem: '', lensFrom: null, quoted: null, notice: '', para: 0,
+  am: 'whole', tr: '', lecOpen: false, n: 0, go: 0, shut: new Set()};
+try { const j = JSON.parse(localStorage.getItem('d-reader') || 'null'); if (j) { if (j.lang) S.lang = j.lang; if (j.ar) S.ar = j.ar; if (j.am) S.am = j.am; if (j.tr) S.tr = j.tr; } } catch (e) {}
+const savePrefs = () => { try { localStorage.setItem('d-reader', JSON.stringify({lang: S.lang, ar: S.ar, am: S.am, tr: S.tr})); } catch (e) {} };
+const hrefFor = u => '#by=' + encodeURIComponent(u.by) + '&note=' + encodeURIComponent(u.id);
+const lostHref = id => '#by=' + encodeURIComponent(id);
+// keep the hash in step with what is shown (no new history entry, no hashchange)
+function syncHash(){
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (S.lens) h.set('lens', S.lens); else h.delete('lens');
+  if (S.lens && S.lem) h.set('lem', S.lem); else h.delete('lem');
+  if (S.tr && S.tr !== TRS[0].id) h.set('tr', S.tr); else h.delete('tr');
+  if (isLecture()) { h.set('note', S.u.id); if (S.n) h.set('n', S.n); h.set('am', S.am); }
+  const s = h.toString();
+  if (s !== location.hash.slice(1)) try { history.replaceState(null, '', '#' + s); } catch (e) {}
+}
+
+function fromHash(){
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (['orig', 'both', 'en'].includes(h.get('cm'))) { S.lang = h.get('cm'); savePrefs(); }
+  if (['gr', 'la', 'both', 'en'].includes(h.get('ar'))) { S.ar = h.get('ar'); savePrefs(); }
+  if (['whole', 'section'].includes(h.get('am'))) { S.am = h.get('am'); savePrefs(); }
+  if (TRS.some(x => x.id === h.get('tr'))) { S.tr = h.get('tr'); savePrefs(); }
+  S.go = +h.get('n') || 0;
+  S.para = +h.get('para') || 0;
+  if (h.has('lens')) { const m = /^(\d+[ab]\d+)\.(\d+)$/.exec(h.get('lens')); S.lens = m && lensWord(m[1], +m[2]) ? h.get('lens') : null; S.lem = S.lens ? h.get('lem') || '' : ''; }
+  const by = h.get('by');
+  // a lost commentator: open the note that reports him, at the report, saying so
+  if (by && CM[by] && CM[by].lost) {
+    const src = reporterOf(by);
+    if (src) {
+      S.para = reportPara(src, by);
+      S.notice = `${CM[by].name}'s commentary is lost. His reading is ${reportedBy(src, reportOf(src, by))}.`;
+      return src;
+    }
+  }
+  let u = findUnit(h.get('note'));
+  if (by && LIVE.includes(by) && (!u || u.by !== by)) u = u ? placeOf(by, u.f).u : unitsOf(by)[0];
+  return u || findUnit('phil-1') || UNITS[0];
+}
+
+/* ---------- header ---------- */
+const langOpts = () => [['orig', CM[S.u.by].lang === 'la' ? 'Latin' : 'Greek'], ['both', 'Both'], ['en', 'English']];
+const langButtons = () => langOpts().map(([k, l]) => `<button type="button" data-lang="${k}" aria-pressed="${S.lang === k}">${l}</button>`).join('');
+const AR = [['gr', 'Greek'], ['both', 'Both'], ['en', 'English']];
+const arOpts = () => isLecture() ? [['gr', 'Greek'], ['la', 'Latin'], ['both', 'Both'], ['en', 'English']] : AR;
+// Moerbeke's Latin is held only for Aquinas's lecture; elsewhere that choice reads as Greek
+const arNow = () => S.ar === 'la' && !isLecture() ? 'gr' : S.ar;
+// in the strip and the passage head: Aristotle's languages as plain names beside his label, as the translators' names
+// are set, so they do not echo the commentary's boxed switch in the header above
+const arNames = () => '<span class="tr-names ar-names dk-only" role="group" aria-label="Aristotle\'s text">' + arOpts().map(([k, l], i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-ar="${k}" data-test="ar-choice" aria-pressed="${arNow() === k}"${k === 'la' ? ' aria-label="Moerbeke\'s Latin"' : ''}>${l}</button>`).join('') + '</span>';
+const arButtons = () => arOpts().map(([k, l]) => `<button type="button" data-ar="${k}" data-test="ar-choice" aria-pressed="${arNow() === k}"${k === 'la' ? ' aria-label="Moerbeke\'s Latin"' : ''}>${l}</button>`).join('');
+function compareHref(u){
+  const h = new URLSearchParams();
+  h.set('by', u.by); h.set('note', u.id); h.set('cm', S.lang); h.set('ar', arNow() === 'la' ? 'gr' : arNow());
+  return COMPARE + '#' + h.toString();
+}
+function renderHeader(){
+  const u = S.u, c = CM[u.by];
+  $('whoName').textContent = c.name;
+  $('work').innerHTML = `on ${esc(A.work)} ${esc(A.book)}${u.from ? ` <span class="rh-bk">${esc(rng(u.from, u.to))}</span>` : ''}`;
+  $('whoBtn').setAttribute('aria-label', `${c.name}, ${rng(u.from, u.to)}. Choose another commentator`);
+  $('langSeg').innerHTML = langButtons();
+  // the Aristotle switch now lives in the strip it controls (owner, 2026-11-30)
+  $('cmpBtn').href = compareHref(u);
+  document.title = `${c.name} on ${A.work} ${A.book}, ${rng(u.from, u.to)}`;
+}
+
+/* ---------- contents ---------- */
+/* Chapters and finding a line. The modern chapters are later than the commentators, but a reader who does not
+   know Bekker numbers finds a passage by them; a reader who does types the line. */
+const CHS = (A.chapters || []).map(c => Object.assign({f: num(c.from), t: num(c.to)}, c));
+const chapterOf = n => CHS.find(c => n >= c.f && n <= c.t) || null;
+const chapterName = c => `Chapter ${c.n}${c.n === +A.chapter && A.chapterTitle ? ` <span class="cht">${esc(A.chapterTitle)}</span>` : ''} <span class="bk">${esc(rng(c.from, c.to))}</span>`;
+function heldNote(){
+  const held = CHS.filter(c => c.f <= LINES[LINES.length - 1].n && c.t >= LINES[0].n), rest = CHS.filter(c => !held.includes(c));
+  const span = rest.length ? (rest.length > 1 ? `Chapters ${rest[0].n}–${rest[rest.length - 1].n}` : `Chapter ${rest[0].n}`) : '';
+  return `<p class="cite toc-f">Held here: ${esc(rng(LINES[0].loc, LINES[LINES.length - 1].loc))}.${span ? ` ${span} of ${esc(A.work)} ${esc(A.book)} are not in this mockup.` : ''}</p>`;
+}
+function bkGoHTML(inSheet){
+  const id = inSheet ? 'bkInS' : 'bkIn';
+  return `<form class="bkgo" data-test="bekker-go" novalidate><label class="cite" for="${id}">Go to line</label><input id="${id}" name="loc" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="402a10" aria-describedby="${id}-m"><button type="submit" class="tx">Go</button><p class="cite bkgo-m" id="${id}-m" role="status"></p></form>`;
+}
+// "402a10", "402 a 10", "402a": the comment of the commentator open now that covers that line, the narrowest first;
+// in Aquinas's lecture, the paragraph that expounds it
+function findLine(raw){
+  const m = String(raw).trim().toLowerCase().replace(/\s+/g, '').match(/^(\d{3,4})([ab])(\d{1,2})?$/);
+  if (!m) return {msg: 'Type a Bekker line, such as 402a10.'};
+  const loc = m[1] + m[2] + (m[3] || '1'), n = num(loc), first = LINES[0], last = LINES[LINES.length - 1];
+  if (n < first.n || n > last.n) { const c = chapterOf(n); return {msg: `${loc}${c ? ` (chapter ${c.n})` : ''} is not in this mockup, which holds ${rng(first.loc, last.loc)}.`}; }
+  // a comment that starts at the line comes first, then the narrowest
+  const by = S.u.by, narrow = (a, b) => (b.f === n) - (a.f === n) || (a.t - a.f) - (b.t - b.f);
+  if (by === 'aquinas' && L1) {
+    const ps = PARAS.filter(p => p.from && num(p.from) <= n && num(p.to) >= n).map(p => ({p, f: num(p.from), t: num(p.to)})).sort(narrow);
+    if (ps.length) { const u = unitOfPara(ps[0].p.n); return {href: hrefFor(u) + '&n=' + ps[0].p.n}; }
+  }
+  const us = unitsOf(by).filter(u => u.f <= n && u.t >= n).sort(narrow);
+  if (us.length) return {href: hrefFor(us[0])};
+  const all = unitsOf(by), next = all.filter(u => u.f > n).sort((a, b) => a.f - b.f)[0];
+  if (next) return {href: hrefFor(next), msg: `${nameOf(by)} has no comment on ${loc}; this is his next, on ${rng(next.from, next.to)}.`};
+  const lo = all.reduce((a, u) => u.f < a.f ? u : a, all[0]), hi = all.reduce((a, u) => u.t > a.t ? u : a, all[0]);
+  return {msg: `This mockup holds ${nameOf(by)} only on ${rng(lo.from, hi.to)}.`};
+}
+document.addEventListener('submit', ev => {
+  const f = ev.target.closest && ev.target.closest('form.bkgo'); if (!f) return;
+  ev.preventDefault();
+  const r = findLine(f.loc.value), m = f.querySelector('.bkgo-m');
+  if (r.msg) { pendingNotice = ''; if (m) m.textContent = r.msg; }
+  if (r.href) { if (r.msg) pendingNotice = r.msg; if (f.closest('#sheet')) closeSheet(); if (location.hash === r.href) go(); else location.hash = r.href; }
+});
+function tocHTML(inSheet){
+  if (isLecture()) return lecTocHTML(inSheet);
+  const c = CM[S.u.by], us = unitsOf(c.id);
+  const kind = us.some(u => u.part) ? 'parts of the paraphrase' : 'lemmata';
+  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · ${kind}</h2><button type="button" class="toc-hide" id="tocHide" aria-controls="toc" aria-expanded="true">Hide</button></div>`;
+  h += `<p class="cite toc-c">${esc(c.edition)} · English: ${trLabel(c)}</p>`;
+  if (us.some(u => u.part)) { const p0 = us.find(u => u.part); h += `<p class="cite toc-c">${esc(c.name)} paraphrases without lemmata, in one paragraph on ${esc(rng(p0.note.from, p0.note.to))}; the parts below are ours.</p>`; }
+  h += bkGoHTML(inSheet);
+  let ch = null;
+  h += '<ol>';
+  us.forEach(u => {
+    const t = u.note.lemma ? u.note.lemma : incipit(u.orig);
+    const lo = u.status === 'lemma-only' ? '<span class="lo">Lemma only</span>' : '';
+    const cu = chapterOf(u.f);
+    if (cu && cu !== ch) { h += `<li class="chh"><h3>${chapterName(cu)}</h3></li>`; ch = cu; }
+    h += `<li><a href="${hrefFor(u)}" data-go="${u.id}"${u === S.u ? ' aria-current="true"' : ''}><span class="k">${esc(rng(u.from, u.to))}</span><span class="t" lang="${langOf(c)}">${esc(nb(t))}${lo}</span></a></li>`;
+  });
+  return h + '</ol>' + heldNote();
+}
+
+/* ---------- the Aristotle strip ---------- */
+// the sentence or sentences that hold the note's lines (a sentence that only touches its first or last line is a
+// neighbour's); if that runs long, the note's own lines. "2 lines before and after" widens the lines shown only.
+function stripInfo(u){
+  let ss = A.sentences.filter(s => num(s.from) <= u.t && num(s.to) >= u.f);
+  if (ss.length > 1 && num(ss[0].to) === u.f && u.t > u.f) ss = ss.slice(1);
+  if (ss.length > 1 && num(ss[ss.length - 1].from) === u.t && u.t > u.f) ss = ss.slice(0, -1);
+  if (ss.length > 1 && u.t === u.f) { const own = ss.filter(x => num(x.from) === u.f); if (own.length) ss = own; }
+  let f = u.f, t = u.t, sents = null;
+  // whole sentences only where they cover the lines asked for (the sentence data ends at 402a13)
+  if (ss.length) { const sf = Math.min(...ss.map(s => num(s.from))), st = Math.max(...ss.map(s => num(s.to))); if (st - sf <= 5 && sf <= u.f && st >= u.t) { f = sf; t = st; sents = ss; } }
+  if (S.more) { f -= 2; t += 2; }
+  let lines = LINES.filter(l => l.n >= f && l.n <= t);
+  if (!lines.length) lines = LINES.filter(l => l.n >= u.f && l.n <= u.t);
+  return {lines, sents, whole: !!sents && !S.more};
+}
+// per line: which words fall outside the note's sentence (grey) and which the lemma matches (highlight)
+function stripMarks(u, info){
+  const out = {}, all = [];
+  info.lines.forEach(l => toks(l.gr).forEach((t, k) => all.push({loc: l.loc, k, t})));
+  if (info.sents) {
+    const first = toks(info.sents[0].gr), last = toks(info.sents[info.sents.length - 1].gr);
+    const seqAt = (seq, from) => { for (let i = from; i <= all.length - seq.length; i++) if (seq.every((w, j) => all[i + j].t.k === w.k)) return i; return -1; };
+    const s0 = seqAt(first.slice(0, 3), 0), tail = last.slice(-3), e0 = seqAt(tail, Math.max(0, s0));
+    all.forEach((x, i) => { if ((s0 > 0 && i < s0) || (e0 >= 0 && i >= e0 + tail.length)) (out[x.loc] = out[x.loc] || new Set()).add(x.k); });
+  }
+  const lc = lemmaCheck(u);
+  return {out, hits: lc ? lc.hits : {}};
+}
+function greekLine(l, marks, cls, first, lensBtns){
+  const ts = toks(l.gr), out = marks.out[l.loc] || new Set(), hit = marks.hits[l.loc] || new Set();
+  let h = '', pos = 0, open = '';
+  const state = k => out.has(k) ? 'ot' : hit.has(k) ? 'hl' : '';
+  const tag = st => st === 'hl' ? '<span class="hl" data-test="lemma-match">' : '<span class="ot">';
+  ts.forEach((t, k) => {
+    const st = state(k), gap = esc(l.gr.slice(pos, t.i));
+    if (open && open !== st) { h += '</span>' + gap; open = ''; } else h += gap;
+    if (st && open !== st) { h += tag(st); open = st; }
+    const key = l.loc + '.' + k, lw = lensBtns && lensWord(l.loc, k);
+    h += lw ? `<button class="wd" type="button" data-lens="${key}" tabindex="-1" aria-pressed="${S.lens === key}">${esc(t.w)}</button>` : esc(t.w);
+    pos = t.j;
+  });
+  if (open) h += '</span>';
+  h += esc(l.gr.slice(pos));
+  return `<div class="gl ${cls}"><span class="ln">${esc(first ? l.loc : shortLoc(l.loc))}</span>${h}</div>`;
+}
+function stripBody(withIds){
+  if (isLecture()) { const sec = lecSection(); if (sec.none) return `<div class="pk-h"><h2 class="lab"${withIds ? ' id="pkH"' : ''}>Aristotle</h2>${withIds ? arNames() : ''}<span class="cite">${esc(sec.none)}</span><span class="sp"></span></div>`; }
+  const u = stripUnit(), info = stripInfo(u), lines = info.lines, marks = stripMarks(u, info);
+  const f = lines[0].loc, t = lines[lines.length - 1].loc, inRange = l => l.n >= u.f && l.n <= u.t;
+  const what = isLecture() ? `the section in view: ${lecSection().node.short}` : (lines[0].n === u.f && lines[lines.length - 1].n === u.t) ? 'the lines this note discusses' : `this note is on ${rng(u.from, u.to)}`;
+  const canMore = S.more || LINES.some(l => l.n < lines[0].n || l.n > lines[lines.length - 1].n);
+  const ar = arNow(), gr = ar === 'gr' || ar === 'both', en = ar === 'en' || ar === 'both';
+  if (ar === 'la') return b0(u, lines, f, t, what, withIds, canMore) + `<p class="ens moer" lang="la">${esc(moerIn(lines[0].n, lines[lines.length - 1].n))}</p>`;
+  let b = b0(u, lines, f, t, what, withIds, canMore);
+  b += `<div class="pk${gr && en ? '' : ' one'}">`;
+  if (gr) b += `<div lang="grc"${withIds ? WGROUP : ''}>` + lines.map((l, i) => greekLine(l, marks, inRange(l) ? 'cur' : 'out', i === 0, withIds)).join('') + '</div>';
+  // the translators' names under the English, so its first line stays level with the first line of the Greek
+  if (en) b += '<div class="enw">' + (info.whole && trNow() === 'smith' ? `<p class="ens">${info.sents.map(s => esc(s.en)).join(' ')}</p>`
+    : '<p class="ens">' + enOf(lines[0].n, lines[lines.length - 1].n, info.whole ? null : [u.f, u.t]) + '</p>') + trNames() + '</div>';
+  return b + '</div>';
+}
+function b0(u, lines, f, t, what, withIds, canMore){
+  return `<div class="pk-h"><h2 class="lab"${withIds ? ' id="pkH"' : ''}>Aristotle</h2>${withIds ? arNames() : ''}<span class="cite">De an. ${esc(rng(f, t))} · ${esc(what)}</span><span class="sp"></span>${canMore ? `<button class="tx" type="button" data-more="1"${withIds ? ' data-test="more-lines"' : ''}>${S.more ? 'Fewer lines' : '2 lines before and after'}</button>` : ''}</div>`;
+}
+function barHTML(open, id){
+  if (isLecture()) { // the divisio path of the paragraph in view, with its lines
+    const sec = lecSection(), pp = sec.path.slice(1), path = (pp.length > 1 ? [pp[0], pp[pp.length - 1]] : pp).map(x => x.short).join(' › ') || sec.node.short || 'Before the division';
+    return `<button class="pk-bar" type="button" id="${id}" aria-expanded="${open}" aria-label="${open ? 'Hide' : 'Show'} Aristotle, ${esc(sec.range || 'no lines')}: ${esc(path)}"><span class="r">${esc(sec.range || 'n. ' + S.n)}</span><span class="s">${esc(path)}</span>${CHEV}</button>`;
+  }
+  const u = S.u, own = rng(u.from, u.to), info = stripInfo(u), marks = stripMarks(u, info);
+  const l = info.lines.find(x => x.n >= u.f && x.n <= u.t) || info.lines[0], out = marks.out[l.loc] || new Set();
+  const ts = toks(l.gr), k0 = ts.findIndex((t, k) => !out.has(k));
+  const i = info.lines.indexOf(l);
+  const text = [k0 > 0 ? l.gr.slice(ts[k0].i) : l.gr].concat(info.lines.slice(i + 1, i + 3).map(x => x.gr)).join(' ');
+  return `<button class="pk-bar" type="button" id="${id}" aria-expanded="${open}" aria-label="${open ? 'Hide' : 'Show'} Aristotle, ${esc(own)}"><span class="r">${esc(own)}</span><span class="s" lang="grc">${esc(text)}</span>${CHEV}</button>`;
+}
+function renderPeek(){
+  const p = $('peek');
+  p.hidden = isLecture() && S.am === 'whole';
+  p.dataset.open = String(S.peekOpen);
+  p.innerHTML = barHTML(S.peekOpen, 'pkBar') + `<div class="pk-body" id="pkBody">${stripBody(true)}</div>`;
+  renderPin();
+}
+function renderPin(){
+  const p = $('pin');
+  p.dataset.open = String(S.pinOpen);
+  p.innerHTML = barHTML(S.pinOpen, 'pinBar') + (S.pinOpen ? `<div class="pin-body">${stripBody(false)}</div>` : '');
+  pinCheck();
+}
+// the pinned bar shows once the strip has scrolled away under the header
+let pinFrom = 0;
+function pinCheck(){
+  const anchor = isLecture() && S.am === 'whole' ? ($('wholeP') || $('peek')) : $('peek');
+  const pk = anchor.getBoundingClientRect(), hb = $('hdr').getBoundingClientRect().bottom;
+  const on = pk.bottom < hb + 1;
+  $('pin').classList.toggle('on', on);
+  if (!on && S.pinOpen && !pinStays()) { S.pinOpen = false; renderPin(); }
+}
+addEventListener('scroll', () => {
+  if (popFor) closePop();
+  if (S.pinOpen && !pinStays() && Math.abs(scrollY - pinFrom) > 60) { S.pinOpen = false; renderPin(); return; }
+  pinCheck(); lecTrack();
+}, {passive: true});
+
+/* ---------- quotations ---------- */
+const deAn = ref => (/^De an\.\s*(\d+[ab]\d+)$/.exec(ref) || [])[1] || null;
+function tagFor(ref, used){
+  const own = deAn(ref);
+  used.add(ref);
+  const label = own || ref.replace(/^[A-Z][a-z]+,\s*/, '');
+  if (own && lineAt(num(own))) return `<button class="ref" type="button" data-quote="${own}" data-test="quote-ref" data-ref="${own}" aria-label="Show De an. ${own}, the line quoted"><span class="rt">${esc(label)}</span></button>`;
+  return `<span class="ref" title="${esc(ref)}"><span class="rt">${esc(label)}</span></span>`;
+}
+// a span held in the data, exact, is dotted; in the English a reference in brackets becomes a tag
+function markSpan(html, span){
+  const e = esc(span), i = html.indexOf(e);
+  return i < 0 ? {html, hit: false} : {html: html.slice(0, i) + `<span class="q"><span class="vh">quotation: </span>${e}<span class="vh"> (end of quotation)</span></span>` + html.slice(i + e.length), hit: true};
+}
+const keepPunct = h => h.replace(/(<button class="ref"[^>]*><span class="rt">[^<]*<\/span><\/button>|<span class="ref"[^>]*><span class="rt">[^<]*<\/span><\/span>)([,.;:·])/g, '<span class="nw">$1$2</span>');
+function markEnglish(text, quotes, used){
+  let h = esc(text);
+  (quotes || []).forEach(q => { if (q.en) h = markSpan(h, q.en).html; });
+  return h.replace(/\s?\(([^()]{1,30})\)/g, (m, inner) => {
+    const q = (quotes || []).find(r => r.ref.endsWith(inner.trim()));
+    return q ? tagFor(q.ref, used) : m;
+  });
+}
+function markOrig(text, quotes, used){
+  let h = esc(text);
+  (quotes || []).forEach(q => {
+    if (!q.orig) return;
+    const r = markSpan(h, q.orig);
+    if (r.hit) { const e = '<span class="vh"> (end of quotation)</span></span>', i = r.html.indexOf(e) + e.length; h = r.html.slice(0, i) + tagFor(q.ref, used) + r.html.slice(i); }
+  });
+  return h;
+}
+// the quoted lines of Aristotle, with the words the note quotes marked from the data's spans
+function quotedHTML(q, stacked){
+  const loc = deAn(q.ref), spans = q.aristotle || [];
+  const gr = S.ar !== 'en', en = S.ar !== 'gr';
+  // dotted, and said for screen readers: the words the note takes over as Aristotle has them
+  const mark = (s, sps) => {
+    let e = esc(s);
+    sps.filter(Boolean).forEach(sp => { const x = esc(sp), i = e.indexOf(x); if (i >= 0) e = e.slice(0, i) + `<span class="qsp" data-test="quoted-span"><span class="vh">quoted: </span>${x}</span>` + e.slice(i + x.length); });
+    return e;
+  };
+  const locs = spans.length ? [...new Set(spans.map(sp => sp.loc))] : [loc];
+  const lines = locs.map(lc => ({l: lineAt(num(lc)), sp: spans.filter(sp => sp.loc === lc)})).filter(x => x.l);
+  let h = `<div class="qs" data-test="quoted-line">`;
+  if (q.orig && gr) {
+    let his = esc(q.orig);
+    (q.variants || []).forEach(v => { const x = esc(v.his); his = his.replace(x, `<span class="lv" data-test="quote-variant">${x}</span>`); });
+    const diff = (q.variants || []).map(v => `${esc(v.his)} for Aristotle's ${esc(v.text)}`).join('; ');
+    h += `<p class="qhis"><span class="cite">${esc(nameOf(S.u.by))} writes</span> <span lang="grc">${his}</span></p>`;
+    h += `<p class="cite qkey">Dotted below: his words as Aristotle has them.${diff ? ` Underlined: where his wording differs (${diff}).` : ''}</p>`;
+  }
+  h += `<div class="pk${gr && en && !stacked ? '' : ' one'}">`;
+  if (gr) h += '<div lang="grc">' + lines.map(({l, sp}, i) => `<div class="gl cur"><span class="ln">${esc(i ? shortLoc(l.loc) : l.loc)}</span>${mark(l.gr, sp.map(x => x.gr))}</div>`).join('') + '</div>';
+  if (en) h += trNow() === 'wallace' && lines.length ? '<p class="ens">' + enOf(lines[0].l.n, lines[lines.length - 1].l.n) + '</p>'
+    : '<p class="ens">' + lines.map(({l, sp}) => mark(l.en, sp.map(x => x.en))).join('') + '</p>';
+  return h + '</div></div>';
+}
+const quoteOf = loc => (S.u.note.quotes || []).find(q => deAn(q.ref) === loc);
+const quoteRange = q => { const a = q.aristotle; return a && a.length ? rng(a[0].loc, a[a.length - 1].loc) : deAn(q.ref); };
+// desktop: the quoted line opens in the side panel the lens uses (one at a time), beside the text, never over it
+function syncSide(){ document.body.classList.toggle('lens-on', !!S.lens || !$('qpop').hidden); }
+function openQuote(btn){
+  const q = quoteOf(btn.dataset.quote); if (!q) return;
+  S.quoted = btn.dataset.quote; S.quoteFrom = btn;
+  if (compact()) { openSheet('quote', btn); return; }
+  if (S.lens) { S.lens = null; S.lensFrom = null; syncHash(); renderLens(); markLensWords(); }
+  const p = $('qpop');
+  p.innerHTML = `<div class="pk-h"><h2 class="lab" id="qH" tabindex="-1">Quoted</h2><span class="cite">De an. ${esc(quoteRange(q))}</span><span class="sp"></span><button class="tx" type="button" id="qClose">Hide</button></div>${quotedHTML(q, true)}`;
+  p.hidden = false; syncSide();
+  const r = btn.getBoundingClientRect();
+  if (r.top < $('hdr').getBoundingClientRect().bottom + 60 || r.bottom > innerHeight - 20) btn.scrollIntoView({block: 'center'});
+  $('qH').focus({preventScroll: true});
+}
+function closeQuote(back){
+  if ($('qpop').hidden) return false;
+  $('qpop').hidden = true; S.quoted = null; syncSide();
+  const b = S.quoteFrom; S.quoteFrom = null;
+  if (back !== false && b && document.contains(b)) b.focus({preventScroll: true});
+  return true;
+}
+
+/* ---------- the note ---------- */
+function lemmaHTML(u, c){
+  const lem = u.note.lemma, lc = lemmaCheck(u);
+  if (!lc || !lc.words.some(w => w.variant)) return esc(nb(lem));
+  let h = '', pos = 0;
+  lc.words.forEach(w => { if (!w.variant) return; h += esc(nb(lem.slice(pos, w.i))) + `<span class="lv" data-test="lemma-variant">${esc(w.w)}</span>`; pos = w.j; });
+  return h + esc(nb(lem.slice(pos)));
+}
+function renderNote(){
+  if (isLecture()) { $('note').innerHTML = lecHTML(); return; }
+  const u = S.u, n = u.note, c = CM[u.by], lang = langOf(c);
+  const used = new Set(), range = rng(u.from, u.to), ed = editorOf(c), text = hasText(u);
+  // Owner, 2026-12-01 ("too much text"): the range is said once (in the heading when there is no lemma), the kind of
+  // translation only when the column heads do not say it, and the paraphrase and its parts are explained once, in the contents
+  const two = S.lang === 'both' && u.orig && u.en;
+  const cline = [n.lemma ? esc(range) : '', esc(fullRef(u, c)), n.lines ? `${n.lines} lines in ${esc(ed || 'the edition')}` : '', text && !two ? cap(trLabel(c)) : ''].filter(Boolean).join(' · ');
+  let h = '<header class="nh" data-test="note-head">';
+  if (S.notice && !S.para) h += `<p class="notice" data-test="notice">${esc(S.notice)}</p>`;
+  h += `<p class="cite">${cline}</p>`;
+  if (n.lemma) h += `<h1 class="lem${lang === 'la' ? ' la' : ''}" lang="${lang}" data-test="note-heading" tabindex="-1">${lemmaHTML(u, c)}</h1>`;
+  else h += `<h1 class="lem" data-test="note-heading" tabindex="-1">On ${bk(range)}</h1>`;
+  const sub = [];
+  if (n.lemmaNote) sub.push(n.lemmaNote + '.');
+  const lc = lemmaCheck(u);
+  if (lc && lc.words.some(w => w.variant)) sub.push('Underlined: the lemma differs here from the text in the strip.');
+  if (sub.length) h += `<p class="cite lem-n">${sub.map(esc).join(' ')}</p>`;
+  h += '</header>';
+
+  if (!text) {
+    h += `<div class="empty"><p>Only the lemma of this note is held here, not its text.</p><p class="cite">${n.lines ? `In ${esc(ed || 'the edition')} the note runs ${n.lines} lines (${esc(citeText(n.cite))}).` : `In the edition: ${esc(citeText(n.cite))}.`}</p></div>`;
+  } else {
+    const showO = S.lang !== 'en' && u.orig, showE = S.lang !== 'orig' && u.en;
+    const go = (u.orig || '').split(/\n\s*\n/), ge = (u.en || '').split(/\n\s*\n/);
+    const k = Math.max(showO ? go.length : 0, showE ? ge.length : 0), two = showO && showE;
+    let rows = '';
+    for (let i = 0; i < k; i++) {
+      const o = showO ? (i === k - 1 ? go.slice(i).join(' ') : go[i]) : null;
+      const e = showE ? (i === k - 1 ? ge.slice(i).join(' ') : ge[i]) : null;
+      if (o == null && e == null) continue;
+      if (S.para === i + 1) {
+        const here = reportsIn(u).filter(r => reportPara(u, r.of) === i + 1).map(r => nameOf(r.of) + (CM[r.of] && CM[r.of].lost ? ' (commentary lost)' : '') + (r.via ? `, as ${r.via} reports him` : ''));
+        const msg = S.notice || (here.length ? `${c.name} reports ${here.join(' and ')} here.` : '');
+        if (msg) rows += `<p class="notice" data-test="notice">${esc(msg)}</p>`;
+      }
+      rows += `<div class="row${S.para === i + 1 ? ' at' : ''}" id="para-${i + 1}">`;
+      if (showO) rows += `<p class="g" lang="${lang}" data-test="note-orig">${o != null ? keepPunct(markOrig(o, n.quotes, used)) : ''}</p>`;
+      if (showE) rows += `<p class="e" lang="en" data-test="note-en">${e != null ? keepPunct(markEnglish(e, n.quotes, used)) : ''}</p>`;
+      rows += '</div>';
+    }
+    h += `<div class="${two ? 'both' : 'one-col'}">`;
+    if (two) h += `<div class="colh"><p class="cite">${lang === 'la' ? 'Latin' : 'Greek'}${ed ? ', ' + esc(ed) : ''}</p><p class="cite">English, ${trLabel(c)}</p></div>`;
+    h += rows + '</div>';
+    const cut = /…/.test((showO ? u.orig : '') + (showE ? u.en : ''));
+    const held = [n.lines ? `The note runs ${n.lines} lines in ${ed || 'the edition'}; this is an excerpt.` : (u.status === 'excerpt' ? 'This is an excerpt.' : ''), cut ? '… marks a cut.' : ''].filter(Boolean).join(' ');
+    if (held) h += `<p class="cite held">${esc(held)}</p>`;
+  }
+
+  // what the note quotes and reports
+  const bits = [];
+  // The Quotes line is gone (owner, 2026-11-30): quotations are marked where they stand in the text, so a list of them is not needed.
+  // The Reports line is gone too (owner, 2026-11-30): the text itself names Alexander and the Attic exegetes; they stay findable under
+  // "Other commentary" and in the lens, each linking to this paragraph.
+  if (bits.length) h += `<div class="inote">${bits.join('')}</div>`;
+
+  // the book goes on: previous and next note of this commentator, then the others on these lines
+  const us = unitsOf(u.by), i = us.indexOf(u), pv = us[i - 1], nx = us[i + 1];
+  const lbl = x => x.note.lemma ? x.note.lemma : incipit(x.orig);
+  h += '<nav class="pn" aria-label="Previous and next note">';
+  if (pv) h += `<a href="${hrefFor(pv)}" class="pv"><span class="d">Previous · ${esc(rng(pv.from, pv.to))}</span><span class="t" lang="${lang}">${esc(nb(lbl(pv)))}</span></a>`;
+  if (nx) h += `<a href="${hrefFor(nx)}" class="nx" data-test="next-note"><span class="d">Next · ${esc(rng(nx.from, nx.to))}</span><span class="t" lang="${lang}">${esc(nb(lbl(nx)))}</span></a>`;
+  h += '</nav>';
+  h += alsoHTML(u);
+  $('note').innerHTML = h;
+}
+
+// one row per commentator (his own other notes too) and one per reported reader; each entry: range, citation, what it is on
+function entryHTML(x){
+  const c = CM[x.by], what = x.part ? 'paraphrase' : x.note.lemma ? `<span class="g1" lang="${langOf(c)}">${esc(firstWords(x.note.lemma, 4))}</span>` : '';
+  return `<a class="ar-e" href="${hrefFor(x)}" data-test="also-note"><span class="bk">${esc(rng(x.from, x.to))}</span> · <span>${esc(citeShort(x.note.cite))}${x.part ? `, part ${x.part}` : ''}</span>${what ? ' · ' + what : ''}${x.status === 'lemma-only' ? ' · lemma only' : ''}</a>`;
+}
+function alsoHTML(u, inLecture){
+  let li = '';
+  LIVE.forEach(id => {
+    const c = CM[id], mine = id === u.by;
+    if (mine && inLecture) return;
+    const hits = unitsOf(id).filter(x => x !== u && overlaps(x, u.f, u.t));
+    if (mine && !hits.length) return;
+    const name = `<div class="ar-n"><span class="sw" style="background:${esc(c.color || '#888')}" aria-hidden="true"></span>${esc(c.name)}${mine ? ' <small>this commentary</small>' : c.lang === 'la' ? ' <small>Latin</small>' : ''}</div>`;
+    let body = hits.map(entryHTML).join('');
+    if (!hits.length) {
+      const pl = placeOf(id, u.f);
+      body = `<div class="ar-x">${pl.para ? `<span class="bk">${esc(rng(pl.para.from, pl.para.to))}</span>&nbsp;· his paragraph runs on here; no part matched to these lines` : 'no note held on these lines'}</div>`;
+    }
+    li += `<li data-test="also-row" data-by="${esc(id)}">${name}${body}</li>`;
+  });
+  // readers known only through reports
+  const seen = new Set();
+  UNITS.filter(x => overlaps(x, u.f, u.t)).forEach(x => reportsIn(x).forEach(r => {
+    if (seen.has(r.of)) return; seen.add(r.of);
+    const lost = CM[r.of] && CM[r.of].lost, href = lost ? lostHref(r.of) : hrefFor(x) + '&para=' + reportPara(x, r.of);
+    li += `<li data-test="also-row" data-by="${esc(r.of)}"><div class="ar-n">${esc(nameOf(r.of))}${lost ? ' <small>commentary lost</small>' : ''}</div><a class="ar-e" href="${href}" data-test="also-note"><span class="bk">${esc(rng(x.from, x.to))}</span> · ${esc(reportedBy(x, r))}${x.note.lemma ? ` · <span class="g1" lang="${langOf(CM[x.by])}">${esc(firstWords(x.note.lemma, 4))}</span>` : ''}</a></li>`;
+  }));
+  const hid = inLecture ? 'alsoH-' + u.id : 'alsoH';
+  // Owner, 2026-11-30: in Aquinas's continuous lecture the list interrupted the reading; it is now a section that can be
+  // opened and closed, closed by default inside a lecture and open on a single note, renamed "Other commentary on …".
+  const nRows = (li.match(/data-test="also-row"/g) || []).length, open = !inLecture;
+  let h = `<section class="also${inLecture ? ' also-lec' : ''}" data-test="also" aria-labelledby="${hid}"><h2 class="lab also-h" id="${hid}"><button type="button" class="also-t" aria-expanded="${open}" aria-controls="${hid}-b">Other commentary on ${bk(rng(u.from, u.to))} <span class="also-n">${nRows} ${nRows === 1 ? 'reader' : 'readers'}</span><svg class="also-c" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5l3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></h2><div class="also-b" id="${hid}-b"${open ? '' : ' hidden'}><ul>${li}</ul>`;
+  return h + '</div></section>';
+}
+
+/* ---------- the lens ----------
+   Owner, 2026-11-30: open it from any word of Aristotle; any word; the commentators' own sentences, no summary of ours.
+   Any Greek word in the strip or the passage (not the little words) opens it. It lists, commentator by commentator,
+   the sentences of his notes held here in which he uses that word in any form, the word marked, each linking to its
+   place in the note. The word's dictionary form comes from the site's analyses of De anima; a commentator's forms are
+   matched through the site's lemma map. For Aquinas, the places where he quotes Moerbeke's Latin for that word. */
+const LX = window.LENS || {ari: {}, lem: {}, forms: {}};
+const LITTLE = new Set('o kai de te gar men h oun ws ou mh an ana ean en eis ek kata peri pros dia dio epi upo para meta apo autos outos ekeinos os tis eimi alla ei oti oude mhde kan egw su hmeis umeis toinun ge dh eite outws ama pws pou'.split(' '));
+const WGROUP = ' role="group" aria-label="Aristotle\'s Greek. Choose a word to see where the commentators use it."';
+// the commentators' sentences, tokenised once: [{u, para, text, toks:[{i, j, lems}]}]
+let LXS = null;
+function lensSentences(){
+  if (LXS) return LXS;
+  LXS = [];
+  ['themistius', 'philoponus', 'simplicius'].forEach(by => unitsOf(by).forEach(u => {
+    if (!u.orig || u.status === 'lemma-only') return;
+    u.orig.split(/\n\s*\n/).forEach((par, pi) => {
+      const re = /[^.;··]+[.;··]*\s*/g; let m;
+      while ((m = re.exec(par))) {
+        const text = m[0].trim(); if (!text) continue;
+        LXS.push({u, by, para: pi + 1, text, toks: toks(text).map(t => ({i: t.i, j: t.j, lems: LX.forms[t.k] || []}))});
+      }
+    });
+  }));
+  return LXS;
+}
+// a word of Aristotle's line: its dictionary forms, or null for a little word or one the site has not analysed
+function lensWord(loc, k){
+  const row = LX.ari[loc], c = row && row[k];
+  if (!c || !c.length || LITTLE.has(c[0])) return null;
+  const l = lineAt(num(loc)), t = l && toks(l.gr)[k];
+  return t ? {loc, k, w: t.w, cands: c} : null;
+}
+// which dictionary form: the one sharing most letters at the start with Aristotle's word (ψυχῆς: ψυχή, not ψυχάζω),
+// then the one the commentators use most. Another is offered only where some commentator's form can be only that one
+// and not the first (καλεῖ for καλέω), so forms the analyses list but nobody uses stay out.
+const LAT = {α: 'a', β: 'b', γ: 'g', δ: 'd', ε: 'e', ζ: 'z', η: 'h', θ: 'q', ι: 'i', κ: 'k', λ: 'l', μ: 'm', ν: 'n', ξ: 'c', ο: 'o', π: 'p', ρ: 'r', σ: 's', τ: 't', υ: 'u', φ: 'f', χ: 'x', ψ: 'y', ω: 'w'};
+const latinOf = k => [...k].map(c => LAT[c] || '').join('');
+const prefix = (a, b) => { let i = 0; while (i < a.length && i < b.length && a[i] === b[i]) i++; return i; };
+function lensForms(w){
+  const ss = lensSentences(), lk = latinOf(norm(w.w));
+  const n = id => ss.reduce((a, s) => a + s.toks.filter(t => t.lems.includes(id)).length, 0);
+  const rank = w.cands.map((id, i) => ({id, p: prefix(lk, id), n: n(id), i})).sort((a, b) => b.p - a.p || b.n - a.n || a.i - b.i);
+  const first = rank[0].id;
+  const alone = id => ss.some(s => s.toks.some(t => t.lems.includes(id) && !t.lems.includes(first)));
+  return [first].concat(rank.slice(1).filter(x => x.n && alone(x.id)).map(x => x.id));
+}
+function aquinasPlaces(w){
+  if (!L1) return [];
+  const keys = Object.keys(LEC.targets).filter(k => LEC.targets[k].some(t => t.loc === w.loc && toks(t.gr).some(x => same(x, {k: norm(w.w), el: /[’'ʼ]$/.test(w.w)}))));
+  if (!keys.length) return [];
+  const out = [];
+  PARAS.forEach(p => {
+    const re = /<q data-t="([\w ]+)">([\s\S]*?)<\/q>/g; let m;
+    while ((m = re.exec(p.la))) if (m[1].split(/\s+/).some(k => keys.includes(k))) {
+      // the Latin sentence that holds the quotation, the quoted words marked
+      const plain = p.la.replace(/<\/?i>/g, ''), at = plain.indexOf(m[0]);
+      const st = Math.max(plain.lastIndexOf('. ', at) + 1, 0), en0 = plain.indexOf('. ', at + m[0].length), en = en0 < 0 ? plain.length : en0 + 1;
+      out.push({p, html: esc(plain.slice(st, en).trim()).replace(/&lt;q data-t=&quot;[\w ]+&quot;&gt;([\s\S]*?)&lt;\/q&gt;/g, (x, inner) => inner === esc(m[2]) ? `<mark class="lx">${inner}</mark>` : inner)});
+    }
+  });
+  return out;
+}
+function renderLens(){
+  const L = $('lens');
+  const m = S.lens && /^(\d+[ab]\d+)\.(\d+)$/.exec(S.lens), w = m && lensWord(m[1], +m[2]);
+  if (!w) { L.hidden = true; syncSide(); syncScrim(); return; }
+  const forms = lensForms(w), id = forms.includes(S.lem) ? S.lem : forms[0], lm = LX.lem[id] || [id, ''];
+  let h = `<div class="lens-top" data-test="lens-top"><div class="lens-h"><h2 class="lab" id="lensH" tabindex="-1">Where the commentators use</h2><button class="ib x" type="button" id="lensX" aria-label="Close">${CLOSE}</button></div>`;
+  h += `<p class="lx-w"><span lang="grc" class="lx-dict">${esc(lm[0])}</span>${lm[1] ? ` <span class="cite">${esc(lm[1])}</span>` : ''}</p>`;
+  h += `<p class="cite lx-at">From <span lang="grc">${esc(w.w)}</span>, De an. ${esc(w.loc)}. Any form of the word counts.</p>`;
+  if (forms.length > 1) h += '<p class="tr-names lx-f" role="group" aria-label="Which word">' + forms.map((f, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-lem="${esc(f)}" aria-pressed="${f === id}" lang="grc">${esc((LX.lem[f] || [f])[0])}</button>`).join('') + '</p>';
+  h += '</div>';
+  const ss = lensSentences().filter(x => x.toks.some(t => t.lems.includes(id)));
+  const mark = x => { let o = '', pos = 0; x.toks.forEach(t => { if (t.lems.includes(id)) { o += esc(x.text.slice(pos, t.i)) + `<mark class="lx">${esc(x.text.slice(t.i, t.j))}</mark>`; pos = t.j; } }); return o + esc(x.text.slice(pos)); };
+  const head = (c, n, what) => `<h3 class="lx-c"><span class="sw" style="background:${esc(c.color || '#888')}" aria-hidden="true"></span><span class="lab">${esc(c.name)}</span> <span class="cite">${n ? `${n} ${n === 1 ? 'place' : 'places'}` : what}</span></h3>`;
+  ['themistius', 'philoponus', 'simplicius'].forEach(by => {
+    const c = CM[by]; if (!c) return;
+    const mine = ss.filter(x => x.by === by), held = unitsOf(by).filter(u => u.orig && u.status !== 'lemma-only');
+    const span = held.length ? rng(held[0].from, held.reduce((a, u) => u.t > a.t ? u : a).to) : '';
+    h += `<section class="lx-s" data-test="lens-row" data-by="${by}">` + head(c, mine.length, `does not use it in the text held here${span ? ` (${span})` : ''}`);
+    mine.forEach(x => {
+      const here = x.u === S.u, href = hrefFor(x.u) + '&para=' + x.para;
+      h += `<div class="lx-e"><p class="lo-g" lang="grc">${mark(x)}</p><p class="cite lx-r"><span class="bk">${esc(rng(x.u.from, x.u.to))}</span> · ${esc(citeShort(x.u.note.cite))}${x.u.part ? `, part ${x.u.part}` : ''}${here ? ' · the note you are reading' : ''} <a href="${href}" data-lensgo="1" aria-label="Open ${esc(c.name)} on ${esc(rng(x.u.from, x.u.to))} at this place">Open</a></p></div>`;
+    });
+    h += '</section>';
+  });
+  const aq = aquinasPlaces(w);
+  if (CM.aquinas) {
+    h += `<section class="lx-s" data-test="lens-row" data-by="aquinas">` + head(CM.aquinas, aq.length, 'quotes no Latin for this word in lectio 1');
+    if (aq.length) h += `<p class="cite lx-n">Aquinas read Aristotle in Moerbeke's Latin; marked is the Latin he quotes for <span lang="grc">${esc(w.w)}</span>.</p>`;
+    aq.forEach(x => {
+      const u = unitOfPara(x.p.n);
+      h += `<div class="lx-e"><p class="lo-g" lang="la">${x.html}</p><p class="cite lx-r">In De an. I, l. 1, n. ${x.p.n} <a href="${hrefFor(u)}&n=${x.p.n}" data-lensgo="1" aria-label="Open Aquinas at n. ${x.p.n}">Open</a></p></div>`;
+    });
+    h += '</section>';
+  }
+  L.innerHTML = h;
+  L.hidden = false;
+  syncSide();
+  syncScrim();
+}
+// the words keep their state in place, so focus can return to them
+function markLensWords(){ document.querySelectorAll('.wd').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lens === S.lens))); }
+function openLens(key, from){
+  closeQuote(false);
+  if (!S.lens) S.lensFrom = from ? from.dataset.lens : null;
+  if (S.lens !== key) S.lem = '';
+  S.lens = key; syncHash();
+  renderLens(); markLensWords();
+  $('lens').scrollTop = 0;
+  $('lensH').focus({preventScroll: true});
+}
+function closeLens(){
+  const w = S.lens, from = S.lensFrom;
+  S.lens = null; S.lem = ''; S.lensFrom = null; syncHash();
+  renderLens(); markLensWords();
+  const back = document.querySelector(`.wd[data-lens="${CSS.escape(from || w || '')}"]`);
+  if (back) { rove(back); back.focus({preventScroll: true}); const r = back.getBoundingClientRect(); if (r.top < $('hdr').getBoundingClientRect().bottom || r.bottom > innerHeight) back.scrollIntoView({block: 'center'}); }
+}
+// one tab stop per block of Greek; the arrow keys move between its words
+function rove(b){ const g = b.closest('[role="group"]'); if (!g) return; g.querySelectorAll('.wd').forEach(x => x.tabIndex = x === b ? 0 : -1); }
+function initRove(){ document.querySelectorAll('[role="group"][lang="grc"]').forEach(g => { const ws = [...g.querySelectorAll('.wd')]; if (!ws.length) return; const cur = ws.find(x => x.getAttribute('aria-pressed') === 'true') || ws[0]; ws.forEach(x => x.tabIndex = x === cur ? 0 : -1); }); }
+document.addEventListener('keydown', ev => {
+  const t = ev.target; if (!t.classList || !t.classList.contains('wd')) return;
+  const ws = [...t.closest('[role="group"]').querySelectorAll('.wd')], i = ws.indexOf(t);
+  const j = {ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: ws.length - 1}[ev.key];
+  if (j == null) return;
+  ev.preventDefault(); const b = ws[Math.max(0, Math.min(ws.length - 1, j))]; rove(b); b.focus();
+});
+new MutationObserver(() => initRove()).observe(document.body, {childList: true, subtree: true});
+
+/* ---------- the commentator list, sheets ---------- */
+let popFor = null;
+function closePop(){ $('pop').hidden = true; if (popFor) popFor.setAttribute('aria-expanded', 'false'); popFor = null; }
+function openPop(btn, html){
+  if (popFor === btn) { closePop(); return; }
+  closePop();
+  const p = $('pop'); p.innerHTML = html; p.hidden = false;
+  const r = btn.getBoundingClientRect();
+  p.style.top = (r.bottom + 6) + 'px';
+  p.style.left = Math.max(12, Math.min(r.left, innerWidth - p.offsetWidth - 12)) + 'px';
+  btn.setAttribute('aria-expanded', 'true'); popFor = btn;
+  const first = p.querySelector('a,button'); if (first) first.focus();
+}
+function whoHTML(){
+  const u = S.u, here = rng(u.from, u.to);
+  let h = '';
+  D.commentators.forEach(c => {
+    if (c.lost) {
+      const src = reporterOf(c.id), r = src && reportOf(src, c.id);
+      h += src ? `<a class="opt" href="${lostHref(c.id)}" data-test="switch-${esc(c.id)}"><span class="o-h">${esc(c.name)}</span><small>Commentary lost. ${esc(cap(reportedBy(src, r)))}; opens the report</small></a>`
+               : `<div class="opt"><span class="o-h">${esc(c.name)}</span><small>Commentary lost</small></div>`;
+      return;
+    }
+    let target = u, where = 'reading now', miss = '';
+    if (c.id !== u.by) {
+      const pl = placeOf(c.id, u.f);
+      target = pl.u;
+      if (!target) where = 'no notes held';
+      else if (pl.covers) where = `his ${target.part ? 'part' : 'note'} on ${rng(target.from, target.to)}`;
+      else if (pl.para) { where = `his paragraph on ${rng(pl.para.from, pl.para.to)} runs on at ${u.from}; no part matched there. Opens his part on ${rng(target.from, target.to)}`; miss = `${c.name}'s paragraph on ${rng(pl.para.from, pl.para.to)} runs on at ${u.from}, but no part of it is matched to that line. This is his next part.`; }
+      else { where = `no note held on ${u.from}. Opens his next, on ${rng(target.from, target.to)}`; miss = `${c.name} has no note held on ${u.from}. This is his next note.`; }
+    }
+    h += `<a class="opt" href="${target ? hrefFor(target) : '#'}" data-test="switch-${esc(c.id)}"${miss ? ` data-miss="${esc(miss)}"` : ''}${c.id === u.by ? ' aria-current="true"' : ''}><span class="o-h"><span class="sw" style="background:${esc(c.color || '#888')}" aria-hidden="true"></span>${esc(c.name)}${c.lang === 'la' ? ' · Latin' : ''}</span><small>${esc(c.dates)} · ${esc(where)}</small></a>`;
+  });
+  return h;
+}
+
+let sheetFor = null;
+function openSheet(kind, btn){
+  closePop();
+  const s = $('sheet');
+  let title = '', body = '', titleHTML = '';
+  if (kind === 'toc') { const us = unitsOf(S.u.by); title = `${CM[S.u.by].name}: ${isLecture() ? 'contents' : us.some(u => u.part) ? 'parts' : 'lemmata'}`; body = `<div class="toc" data-test="contents">${tocHTML(true)}</div>`; }
+  if (kind === 'who') { title = 'Commentator'; body = whoHTML(); }
+  if (kind === 'aa') {
+    title = 'Text';
+    body = `<div class="set-g"><p class="cite" style="margin:0 0 8px">Commentary</p><div class="seg" role="group" aria-label="Commentary language">${langButtons()}</div></div>
+    <div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle above</p><div class="seg" role="group" aria-label="Aristotle above">${arButtons()}</div></div>`;
+  }
+  if (kind === 'quote') {
+    const q = quoteOf(S.quoted);
+    title = `Quoted: De an. ${quoteRange(q)}`; titleHTML = `Quoted: De an. ${bk(quoteRange(q))}`;
+    body = quotedHTML(q);
+  }
+  s.innerHTML = `<div class="sh-h"><h2 class="lab" id="shH">${titleHTML || esc(title)}</h2><button class="ib" type="button" id="sheetX" aria-label="Close">${CLOSE}</button></div>${body}`;
+  s.hidden = false; sheetFor = {kind, btn};
+  s.setAttribute('aria-labelledby', 'shH');
+  syncScrim();
+  const cur = s.querySelector('[aria-current="true"]');
+  if (cur && kind === 'toc') cur.scrollIntoView({block: 'center'});
+  $('sheetX').focus({preventScroll: true});
+}
+function closeSheet(){
+  const s = $('sheet'); if (s.hidden) return false;
+  s.hidden = true; const b = sheetFor && sheetFor.btn;
+  if (sheetFor && sheetFor.kind === 'quote') S.quoted = null;
+  sheetFor = null; syncScrim();
+  if (b && document.contains(b)) b.focus({preventScroll: true});
+  return true;
+}
+function syncScrim(){ $('scrim').hidden = !(!$('sheet').hidden || (compact() && !$('lens').hidden)); document.body.style.overflow = $('scrim').hidden ? '' : 'hidden'; }
+// while a sheet (or the phone lens) is open, Tab stays inside it
+function trapBox(){ if (!$('sheet').hidden) return $('sheet'); if (compact() && !$('lens').hidden) return $('lens'); return null; }
+
+/* ---------- render ---------- */
+function render(scroll){
+  // keep focus on a control that is redrawn (a language, Aristotle, translation or lecture choice), wherever it sits
+  // (header, strip, passage, sheet), and keep it where it was on screen
+  const a = document.activeElement, kd = a && a.dataset && ['lang', 'ar', 'tr', 'am'].find(k => a.dataset[k]);
+  const key = kd ? `[data-${kd}="${a.dataset[kd]}"]` : null, idx = key ? [...document.querySelectorAll(key)].indexOf(a) : -1, top0 = key ? a.getBoundingClientRect().top : 0;
+  renderHeader();
+  $('toc').innerHTML = tocHTML(false);
+  renderPeek();
+  renderNote();
+  renderLens();
+  if (sheetFor && sheetFor.kind === 'aa') openSheet('aa', sheetFor.btn);
+  if (key) { const b = document.querySelectorAll(key)[idx] || document.querySelector(key); if (b) { b.focus({preventScroll: true}); const d = b.getBoundingClientRect().top - top0; if (!scroll && Math.abs(d) > 1) scrollBy(0, d); } }
+  if (scroll) {
+    scrollTo(0, 0);
+    const cur = $('toc').querySelector('[aria-current="true"]');
+    if (cur && !mqMid.matches) { const t = $('toc'), r = cur.getBoundingClientRect(), tr = t.getBoundingClientRect(); if (r.top < tr.top || r.bottom > tr.bottom) t.scrollTop += r.top - tr.top - 120; }
+  }
+}
+const placeKey = () => 'd-place:' + (S.u ? S.u.id : '');
+let placeT = 0;
+addEventListener('scroll', () => { clearTimeout(placeT); placeT = setTimeout(() => { try { sessionStorage.setItem(placeKey(), String(Math.round(scrollY))); } catch (e) {} }, 150); }, {passive: true});
+addEventListener('pagehide', () => { try { sessionStorage.setItem(placeKey(), String(Math.round(scrollY))); } catch (e) {} });
+let pendingNotice = '';
+function go(){
+  S.notice = '';
+  const u = fromHash(), moved = u !== S.u, first = !S.u;
+  if (!S.notice) S.notice = pendingNotice;
+  pendingNotice = '';
+  S.u = u; closeQuote(false);
+  if (moved) { S.more = false; S.pinOpen = false; S.peekOpen = !compact(); }
+  if (isLecture()) { const p0 = S.go || (moved || first ? (u.note.para || 1) : S.n || u.note.para); S.n = p0; S.pinOpen = pinStays(); }
+  syncHash();
+  render(moved);
+  let at = S.para && document.getElementById('para-' + S.para);
+  if (at && at.previousElementSibling && at.previousElementSibling.classList.contains('notice')) at = at.previousElementSibling;
+  if (moved && !first) { const h1 = document.querySelector('#note h1'); if (h1) h1.focus({preventScroll: true}); }
+  let back = 0;
+  if (first && !at) { try { back = +sessionStorage.getItem(placeKey()) || 0; } catch (e) {} }
+  if (back) document.fonts.ready.then(() => requestAnimationFrame(() => { scrollTo(0, back); pinCheck(); lecTrack(); }));
+  else if (isLecture() && (S.go || u.note.para || 1) > 1) { const n = S.go || u.note.para; document.fonts.ready.then(() => requestAnimationFrame(() => lecScrollTo(n))); }
+  if (at) requestAnimationFrame(() => { scrollTo(0, at.getBoundingClientRect().top + scrollY - $('hdr').getBoundingClientRect().bottom - 64); pinCheck(); });
+  else pinCheck();
+}
+
+/* ---------- events ---------- */
+try { if (localStorage.getItem('d-toc-off') === '1') document.body.classList.add('toc-off'); } catch (e) {}
+document.addEventListener('click', ev => {
+  const at = ev.target.closest && ev.target.closest('.also-t');
+  if (at) { const body = document.getElementById(at.getAttribute('aria-controls')); const op = at.getAttribute('aria-expanded') !== 'true'; at.setAttribute('aria-expanded', String(op)); if (body) body.hidden = !op; return; }
+  const t = ev.target.closest('button,a');
+  if (!t) { if (!ev.target.closest('#pop')) closePop(); return; }
+  if (t.id === 'skip') { ev.preventDefault(); const h = document.querySelector('#note h1'); (h || $('note')).focus(); return; }
+  if (t.id === 'whoBtn') { compact() ? openSheet('who', t) : openPop(t, whoHTML()); return; }
+  if (t.id === 'tocHide') { document.body.classList.add('toc-off'); try { localStorage.setItem('d-toc-off', '1'); } catch (e) {} const b = $('tocBtn'); if (b) b.focus(); return; }
+  if (t.id === 'tocBtn' && innerWidth > 1100 && document.body.classList.contains('toc-off')) { document.body.classList.remove('toc-off'); try { localStorage.removeItem('d-toc-off'); } catch (e) {} const f = document.querySelector('#toc a, #toc button'); if (f) f.focus(); return; }
+  if (t.id === 'tocBtn') { openSheet('toc', t); return; }
+  if (t.id === 'aaBtn') { openSheet('aa', t); return; }
+  if (t.id === 'sheetX') { closeSheet(); return; }
+  if (t.id === 'pkBar') { S.peekOpen = !S.peekOpen; renderPeek(); return; }
+  if (t.id === 'pinBar') { S.pinOpen = !S.pinOpen; pinFrom = scrollY; if (isLecture() && S.am === 'section') S.pinFold = !S.pinOpen; renderPin(); return; }
+  if (t.dataset.more) { S.more = !S.more; renderPeek(); return; }
+  if (t.id === 'qClose') { closeQuote(); return; }
+  if (t.id === 'lensX') { closeLens(); return; }
+  if (t.dataset.lang) { S.lang = t.dataset.lang; savePrefs(); render(false); return; }
+  if (t.dataset.ar) { S.ar = t.dataset.ar; savePrefs(); render(false); return; }
+  if (t.dataset.tr) { S.tr = t.dataset.tr; savePrefs(); render(false); syncHash(); return; }
+  if (t.dataset.am) { S.am = t.dataset.am; savePrefs(); S.pinOpen = pinStays(); syncHash(); const y = lecKeep(); render(false); lecRestore(y); return; }
+  if (t.dataset.dv) { S.shut.has(t.dataset.dv) ? S.shut.delete(t.dataset.dv) : S.shut.add(t.dataset.dv); const id = t.dataset.dv, inSheet = !!t.closest('#sheet');
+    if (inSheet) openSheet('toc', sheetFor && sheetFor.btn); else $('toc').innerHTML = tocHTML(false);
+    const b = document.querySelector(`${inSheet ? '#sheet' : '#toc'} [data-dv="${id}"]`); if (b) b.focus({preventScroll: true}); return; }
+  if (t.dataset.lens) { openLens(t.dataset.lens, t.closest('#lens') ? null : t); return; }
+  if (t.dataset.lecl) { S.lecOpen = !S.lecOpen; document.querySelectorAll('[data-lecl]').forEach(x => { x.setAttribute('aria-expanded', String(S.lecOpen)); const l = document.getElementById(x.getAttribute('aria-controls')); if (l) l.hidden = !S.lecOpen; }); return; }
+  if (t.dataset.lem) { S.lem = t.dataset.lem; syncHash(); renderLens(); const b = $('lens').querySelector(`[data-lem="${CSS.escape(t.dataset.lem)}"]`); if (b) b.focus(); return; }
+  if (t.dataset.quote) { openQuote(t); return; }
+  if (t.tagName === 'A' && (t.getAttribute('href') || '').startsWith('#by=')) {
+    pendingNotice = t.dataset.miss || '';
+    closePop(); closeSheet();
+    if (compact() && t.dataset.lensgo) { S.lens = null; S.lensFrom = null; }
+    if (t.getAttribute('href') === location.hash) { ev.preventDefault(); go(); }
+  }
+});
+document.addEventListener('keydown', ev => {
+  if (ev.key === 'Tab') {
+    const box = trapBox(); if (!box) return;
+    const f = [...box.querySelectorAll('a[href],button,input,[tabindex="0"]')].filter(e => e.offsetParent !== null || e === document.activeElement);
+    if (!f.length) return;
+    const i = f.indexOf(document.activeElement);
+    ev.preventDefault();
+    f[(i + (ev.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    return;
+  }
+  if (ev.key !== 'Escape') return;
+  if (!$('pop').hidden) { const b = popFor; closePop(); if (b) b.focus(); return; }
+  if (closeQuote()) return;
+  if (closeSheet()) return;
+  if (S.pinOpen) { S.pinOpen = false; renderPin(); return; }
+  if (S.lens) closeLens();
+});
+$('scrim').addEventListener('click', () => { if (!closeSheet() && S.lens) closeLens(); });
+addEventListener('hashchange', go);
+addEventListener('resize', () => { closePop(); syncScrim(); pinCheck(); });
+mq.addEventListener('change', () => { closeSheet(); syncScrim(); S.peekOpen = !compact(); renderPeek(); });
+
+go();
+})();
+</script>
+</body>
+</html>

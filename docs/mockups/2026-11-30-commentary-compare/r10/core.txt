@@ -1,0 +1,158 @@
+/* core */
+// Shared by D (one commentary read as a book) and B (commentaries compared), byte-identical in both pages.
+// Pure functions over the data: Bekker numbers, ranges, citations, commentators, units, reports, lemma check.
+// No DOM, no page state. Use: const {num, rng, UNITS, ...} = CORE;
+const CORE = (function (DATA) {
+  const A = DATA.aristotle;
+
+  /* ---------- Bekker numbers and ranges ---------- */
+  function parse(loc) { const m = /^(\d+)([ab])(\d+)$/.exec(loc || ''); return m ? {pg: +m[1], col: m[2], ln: +m[3]} : null; }
+  function num(loc) { const p = parse(loc); return p ? p.pg * 2000 + (p.col === 'b' ? 1000 : 0) + p.ln : 0; }
+  const LINES = A.lines.map(l => Object.assign({n: num(l.loc)}, l));
+  const lineAt = n => LINES.find(l => l.n === n) || null;
+  const locOf = n => { const l = lineAt(n); return l ? l.loc : ''; };
+  // a range written short: 402a1–4, 402a10–b2, 402a1
+  function rng(f, t) {
+    if (!t || f === t) return f;
+    const a = parse(f), b = parse(t);
+    if (a && b && a.pg === b.pg && a.col === b.col) return f + '–' + b.ln;
+    if (a && b && a.pg === b.pg) return f + '–' + b.col + b.ln;
+    return f + '–' + t;
+  }
+  // a line without its page: a4
+  const shortLoc = loc => { const p = parse(loc); return p ? p.col + p.ln : loc; };
+
+  /* ---------- citations: "1,—2,—" in the data means the line numbers are not yet checked ---------- */
+  function citeInfo(cite) {
+    const c = cite || '';
+    return {full: c.replace(/(\d+),—(\d+),—/, 'pp. $1–$2').replace(/(\d+),—/g, 'p. $1'), unchecked: /,—/.test(c)};
+  }
+  // the citation in full, with the caution: "In De an. pp. 1–2 (Heinze), line numbers to be checked"
+  function citeText(cite) { const ci = citeInfo(cite); return ci.full + (ci.unchecked ? ', line numbers to be checked' : ''); }
+  // the citation without the work, keeping the caution short: "21,8", "n. 3–6", "pp. 1–2, lines unchecked"
+  function citeShort(cite) {
+    const ci = citeInfo(cite);
+    let c = ci.full.replace(/^In De an\.\s*/, '').replace(/\s*\([^)]*\)\s*$/, '');
+    const n = c.indexOf('n.'); if (n > 0) c = c.slice(n);
+    return c + (ci.unchecked ? ', lines unchecked' : '');
+  }
+
+  /* ---------- commentators ---------- */
+  const CM = {}; DATA.commentators.forEach(c => { CM[c.id] = c; });
+  const LIVE = DATA.commentators.filter(c => !c.lost).map(c => c.id);
+  const LOST = DATA.commentators.filter(c => c.lost).map(c => c.id);
+  const nameOf = id => CM[id] ? CM[id].name : String(id).replace(/-/g, ' ').replace(/^./, s => s.toUpperCase());
+  const editorOf = c => { const m = /ed\.\s*([A-Z][\w-]+)/.exec((c && c.edition) || ''); return m ? m[1] : ''; };
+  const langOf = c => c && c.lang === 'la' ? 'la' : 'grc';
+
+  /* ---------- units: a note, or one part of a paraphrase with parts (them-1-p2) ---------- */
+  const UNITS = [];
+  DATA.notes.forEach(n => {
+    if (n.parts && n.parts.length) n.parts.forEach((pt, k) => UNITS.push({
+      id: n.id + '-p' + (k + 1), note: n, by: n.by, from: pt.from, to: pt.to,
+      orig: pt.orig != null ? pt.orig : (k === 0 ? n.orig : null),
+      en: pt.en != null ? pt.en : (k === 0 ? n.en : null),
+      part: k + 1, nparts: n.parts.length, status: n.status
+    }));
+    else UNITS.push({id: n.id, note: n, by: n.by, from: n.from, to: n.to, orig: n.orig, en: n.en, status: n.status});
+  });
+  UNITS.forEach((u, i) => { u.f = num(u.from); u.t = num(u.to); u.i = i; });
+  const UBY = {}; UNITS.forEach(u => { UBY[u.id] = u; });
+  const unitsOf = cid => UNITS.filter(u => u.by === cid);
+  const overlaps = (u, f, t) => u.f <= t && u.t >= f;
+  const hasText = u => u.status !== 'lemma-only' && !!(u.orig || u.en);
+  // a note id or a unit id; a paraphrase's id gives its first part
+  function findUnit(id) {
+    if (!id) return null;
+    if (UBY[id]) return UBY[id];
+    const n = DATA.notes.find(x => x.id === id);
+    return n ? UNITS.find(u => u.note === n) || null : null;
+  }
+  // where commentator cid stands at line n: his note covering n that starts latest (ties: first in his book);
+  // if none covers it, his first note after it; failing that, his last. para: his paraphrase running through n, if any.
+  function placeOf(cid, n) {
+    const us = unitsOf(cid);
+    if (!us.length) return {u: null, covers: false, para: null};
+    const cov = us.filter(u => u.f <= n && u.t >= n);
+    const para = DATA.notes.find(x => x.by === cid && x.parts && num(x.from) <= n && num(x.to) >= n) || null;
+    if (cov.length) return {u: cov.reduce((a, b) => b.f > a.f ? b : a), covers: true, para};
+    return {u: us.find(u => u.f > n) || us[us.length - 1], covers: false, para};
+  }
+
+  /* ---------- reports of other readers ---------- */
+  // reports belong to a note; a paraphrase's reports are shown with its first part
+  const reportsIn = u => (u.note.reports && !(u.part > 1)) ? u.note.reports : [];
+  const reporterOf = of => UNITS.find(u => reportsIn(u).some(r => r.of === of)) || null;
+  const reportOf = (u, of) => reportsIn(u).find(r => r.of === of) || null;
+  // "reported by Philoponus 21,8, who cites Plutarch": the source is the data's reports[].via, never the translation
+  function reportedBy(u, r) {
+    return `reported by ${nameOf(u.by)} ${citeShort(u.note.cite)}` + (r && r.via ? `, who cites ${r.via}` : '');
+  }
+  // the paragraph of the note that names the reported reader (1-based; 0 if not found). Location only.
+  function reportPara(u, of) {
+    const key = nameOf(of).split(/\s+/)[0], ps = (u.en || '').split(/\n\s*\n/);
+    return ps.findIndex(p => p.includes(key)) + 1;
+  }
+
+  /* ---------- words ---------- */
+  const norm = w => String(w).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ς/g, 'σ').replace(/[’'ʼ]/g, '');
+  const WORD = /[\p{L}\p{M}’ʼ']+/gu;
+  function toks(s) {
+    const out = []; let m; WORD.lastIndex = 0;
+    while ((m = WORD.exec(s || ''))) out.push({w: m[0], k: norm(m[0]), el: /[’'ʼ]$/.test(m[0]), i: m.index, j: m.index + m[0].length});
+    return out;
+  }
+  // the same word: equal, or an elided form of it (δ’ for δέ), or with movable nu (ἔστιν for ἔστι)
+  const same = (a, b) => a.k === b.k || (a.el && b.k.startsWith(a.k)) || (b.el && a.k.startsWith(b.k)) || a.k + 'ν' === b.k || b.k + 'ν' === a.k;
+
+  // the lemma checked against the lines of the note's own range (one line either side, for a word split at a line end).
+  // No word alignment: each part of the lemma (between "…") is walked along the text, each word looked for at most
+  // two words ahead. Returns the lemma's words with variant = true where they differ from the text, and the text's
+  // matched words by line (hits[loc] = token indexes), or null for a note without a Greek lemma.
+  function lemmaCheck(u) {
+    const lem = u.note.lemma;
+    if (!lem || langOf(CM[u.by]) !== 'grc') return null;
+    const text = [];
+    LINES.filter(l => l.n >= u.f - 1 && l.n <= u.t + 1).forEach(l => toks(l.gr).forEach((t, k) => text.push(Object.assign({loc: l.loc, k2: k}, t))));
+    const words = [];
+    let pos = 0, from = 0;
+    lem.split('…').forEach(seg => {
+      const st = toks(seg).map(t => Object.assign({}, t, {i: t.i + pos, j: t.j + pos}));
+      pos += seg.length + 1;
+      if (!st.length) return;
+      const walk = s => {
+        let p = s; const m = [];
+        st.forEach(w => { let q = -1; for (let d = 0; d < 3 && p + d < text.length; d++) if (same(w, text[p + d])) { q = p + d; break; } m.push(q); if (q >= 0) p = q + 1; });
+        return m;
+      };
+      let best = null, bestN = -1;
+      for (let s = from; s < text.length; s++) { const m = walk(s), k = m.filter(x => x >= 0).length; if (k > bestN) { best = m; bestN = k; } }
+      if (!best || bestN <= 0) { st.forEach(w => words.push(Object.assign(w, {variant: false, hit: -1}))); return; }
+      const out = st.map((w, x) => Object.assign(w, {variant: best[x] < 0, hit: best[x]}));
+      // a gap in the text between two matched words: a word left out (mark both sides) or moved (mark the one before)
+      let prev = -1;
+      out.forEach((w, x) => {
+        if (w.hit < 0) return;
+        if (prev >= 0 && w.hit > out[prev].hit + 1) {
+          const between = out.slice(prev + 1, x).some(v => v.hit < 0);
+          if (!between) {
+            const skipped = text.slice(out[prev].hit + 1, w.hit), loose = out.filter(v => v.hit < 0);
+            const moved = skipped.some(t => loose.some(v => v.k.slice(0, 5) === t.k.slice(0, 5)));
+            out[prev].variant = true; if (!moved) w.variant = true;
+          }
+        }
+        prev = x;
+      });
+      out.forEach(w => words.push(w));
+      from = Math.max(...out.map(w => w.hit)) + 1;
+    });
+    const hits = {};
+    words.forEach(w => { if (w.hit >= 0) { const t = text[w.hit]; (hits[t.loc] = hits[t.loc] || new Set()).add(t.k2); } });
+    return {words, hits};
+  }
+
+  return {A, parse, num, LINES, lineAt, locOf, rng, shortLoc, citeInfo, citeText, citeShort, CM, LIVE, LOST, nameOf, editorOf, langOf,
+    UNITS, UBY, unitsOf, overlaps, hasText, findUnit, placeOf, reportsIn, reporterOf, reportOf, reportedBy, reportPara,
+    norm, toks, same, lemmaCheck};
+})(window.DATA);
+/* /core */

@@ -1863,6 +1863,255 @@ check('B-H9', 'B chart: Themistius is not shown as silent on any line of passage
   return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
 });
 
+/* =====================================================================
+   Added r10: points withheld on r9 (critique-17, critique-18)
+   ===================================================================== */
+const plutarchBad = t => /(citing|from) Plutarch/i.test(t) || (/Alexander/.test(t) && /Plutarch/.test(t) && !/who cites Plutarch|as Plutarch (reports|says)|via Plutarch|Plutarch reports/i.test(t));
+
+check('D-H11', 'D: in the 402a10 quoted-line view the English marks only words Philoponus takes over, or none; never "one of the most difficult things" (1440, iPhone 13) (added r10)', async () => {
+  const bad = []; let n = 0;
+  for (const dev of ['1440', 'iPhone 13']) {
+    const p = await open(dev, 'D', 'by=philoponus&note=phil-1&ar=both');
+    if (!(await act(p, `[data-test="quote-ref"][data-ref="402a10"]`, 500))) { bad.push(`${dev}: no 402a10 tag`); await p.done(); continue; }
+    const r = await p.evaluate(() => { const ql = A2.q1('[data-test="quoted-line"]'); if (!ql) return null; return { en: A2.q('[data-test="quoted-span"]', ql).map(A2.text).filter(t => /[A-Za-z]{3}/.test(t)), text: A2.text(ql) }; });
+    await p.done();
+    if (!r) { bad.push(`${dev}: no quoted line`); continue; }
+    n++; const j = r.en.join(' | ');
+    if (/most difficult|one of the|in the world/i.test(j)) bad.push(`${dev}: English marked as his: "${j.slice(0, 120)}"`);
+  }
+  return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
+});
+
+check('D-H5', 'D and B: wherever a reported reader\'s source is named, the reporter cites it ("who cites Plutarch", "as Plutarch reports"), never "Alexander … citing Plutarch" (D phil-1, D #by=alexander, B Settings) (tightened r10)', async () => {
+  const bad = []; let n = 0;
+  for (const [pg, dev, hash, before] of [['D', '1440', 'by=philoponus&note=phil-1', null], ['D', 'iPhone 13', 'by=philoponus&note=phil-1', null], ['D', '1440', 'by=alexander', null], ['B', '1440', 'by=philoponus&note=phil-1', p => act(p, T('B', 'settings'), 300)]]) {
+    const p = await open(dev, pg, hash); if (before) await before(p);
+    const blocks = await p.evaluate(() => { const s = new Set(); A2.texts().forEach(({ n, e }) => { if (/Plutarch/.test(n.data) || /Plutarch/.test(A2.text(e.closest('li,p') || e))) s.add(A2.text(e.closest('li,p,dd,div') || e)); }); return [...s].filter(t => /Plutarch/.test(t)); });
+    await p.done();
+    n += blocks.length; blocks.filter(plutarchBad).forEach(t => bad.push(`${pg} ${dev} ${hash.split('&').pop()}: "${t.slice(0, 90)}"`));
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} blocks naming Plutarch; ` + short([...new Set(bad)], 3) };
+});
+
+check('D-F15', 'D desktop: choosing a commentator from the header menu by keyboard puts focus on the new note\'s heading (1440, 1024) (added r10; D-F1 met in letter only)', async () => {
+  const bad = []; let n = 0;
+  for (const dev of ['1440', '1024']) {
+    const p = await open(dev, 'D', 'by=philoponus&note=phil-1');
+    await p.locator('[data-test="commentators"]').first().focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(350);
+    let on = false;
+    for (let i = 0; i < 15 && !on; i++) { on = await p.evaluate(() => !!document.activeElement && document.activeElement.matches('[data-test="switch-simplicius"]')); if (!on) await p.keyboard.press('Tab'); }
+    if (!on) { bad.push(`${dev}: Simplicius not reached by Tab in the menu`); await p.done(); continue; }
+    await p.keyboard.press('Enter'); await p.waitForTimeout(600);
+    const r = await p.evaluate(h => { const a = document.activeElement; return { h: !!a && (a.matches(h) || !!a.closest(h)), act: a ? a.tagName : 'none', note: (/note=([\w-]+)/.exec(location.hash) || [])[1] }; }, T('D', 'note-heading'));
+    await p.done(); n++;
+    if (!r.h) bad.push(`${dev}: ${r.note} opened, focus on ${r.act}`);
+  }
+  return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
+});
+
+check('D-U12', 'D: a reference tag keeps the punctuation after it beside it, on the same line (phil-1, English only and both; iPhone SE, Pixel 7, 1440) (added r10)', async () => {
+  const bad = new Set(); let n = 0;
+  for (const dev of ['iPhone SE', 'Pixel 7', '1440']) for (const cm of ['en', 'both']) {
+    const p = await open(dev, 'D', `by=philoponus&note=phil-1&cm=${cm}`);
+    const r = await p.evaluate(([o, e]) => {
+      const out = []; let n = 0; const rg = document.createRange();
+      for (const para of A2.q(`${o}, ${e}`)) for (const el of para.querySelectorAll('*')) {
+        const t = el.nextSibling; if (!t || t.nodeType !== 3) continue;
+        const m = /^(\s*)([,.;:])/.exec(t.data); if (!m) continue;
+        const vis = [el, ...el.querySelectorAll('*')].reverse().find(x => { const c = A2.col(getComputedStyle(x).backgroundColor); return c && c.a >= 0.5; }) || el;
+        const b = vis.getBoundingClientRect(); if (!b.width) continue;
+        rg.setStart(t, m[1].length); rg.setEnd(t, m[1].length + 1); const pr = rg.getClientRects()[0]; if (!pr) continue; n++;
+        let sp = 0; if (m[1].length) { rg.setStart(t, 0); rg.setEnd(t, m[1].length); const s = rg.getClientRects()[0]; sp = s ? s.width : 0; }
+        const cy = (pr.top + pr.bottom) / 2, line = cy > b.top - 2 && cy < b.bottom + 2;
+        if (!line) out.push(`"${A2.text(el).slice(0, 12)}${m[2]}" punctuation starts the next line`);
+        else if (pr.left - b.right - sp > 2.5) out.push(`"${A2.text(el).slice(0, 12)}${m[2]}" ${(pr.left - b.right - sp).toFixed(1)}px apart`);
+      }
+      return { n, out };
+    }, [T('D', 'note-orig'), T('D', 'note-en')]);
+    n += r.n; r.out.forEach(x => bad.add(`${dev} cm=${cm}: ${x}`)); await p.done();
+  }
+  return { ok: n > 0 && !bad.size, n, detail: `${n} tags followed by punctuation; ` + short([...bad], 4) };
+});
+
+check('D-F16', 'D phone: "Open" in the lens leaves focus on something on screen in the opened note, not the body (iPhone 13) (added r10)', async () => {
+  const p = await open('iPhone 13', 'D', 'by=themistius&note=them-1-p1');
+  await act(p, wordSel('εἴδησις'), 450);
+  const ok1 = await act(p, `:is(${T('D', 'lens')}) a[href]`, 700);
+  const r = ok1 ? await p.evaluate(() => { const a = document.activeElement; return { body: !a || a === document.body, vis: !!a && a !== document.body && A2.inView(a), act: a ? `${a.tagName} "${A2.name(a).slice(0, 20)}"` : 'none', note: (/note=([\w-]+)/.exec(location.hash) || [])[1] }; }) : null;
+  await p.done();
+  return { ok: !!r && !r.body && r.vis, n: r ? 1 : 0, detail: r ? `${r.note} opened; focus on ${r.act}` : 'no lens link' };
+});
+
+check('D-F17', 'D phone: Back from B returns D to the reader\'s scroll position (phil-1 at y=1500, iPhone 13) (added r10)', async () => {
+  const p = await open('iPhone 13', 'D', 'by=philoponus&note=phil-1');
+  await p.evaluate(() => scrollTo(0, 1500)); await p.waitForTimeout(400);
+  const y0 = await p.evaluate(() => scrollY);
+  const cmp = p.locator('[data-test="compare"]').first(); await cmp.tap(); await p.waitForTimeout(1200);
+  const inB = await p.evaluate(() => /\/B\/index\.html/.test(location.pathname));
+  let y1 = null;
+  if (inB) { await p.locator('[data-test="back"]').first().tap(); await p.waitForTimeout(1200); y1 = await p.evaluate(() => /\/D\/index\.html/.test(location.pathname) ? scrollY : null); }
+  await p.done();
+  return { ok: y1 != null && Math.abs(y1 - y0) <= 150, n: inB ? 1 : 0, detail: !inB ? 'Compare did not open B' : `left D at y=${Math.round(y0)}, came back at y=${y1 == null ? '(not D)' : Math.round(y1)}` };
+});
+
+check('D-U13', 'D desktop: while the quoted line is open it never lies over Quotes, Reports or Next, at any scroll position where they are on screen (1440, 1024) (added r10)', async () => {
+  const bad = []; let n = 0;
+  for (const dev of ['1440', '1024']) {
+    const p = await open(dev, 'D', 'by=philoponus&note=phil-1');
+    if (!(await act(p, `[data-test="quote-ref"][data-ref="402a10"]`, 450))) { bad.push(`${dev}: no 402a10 tag`); await p.done(); continue; }
+    const r = await p.evaluate(nx => {
+      const note = document.querySelector('[data-test="note"]') || document.body;
+      const ts = [...A2.q('*', note)].filter(e => /^(quotes|reports)$/i.test((e.textContent || '').trim()) && e.children.length === 0).map(e => ({ name: e.textContent.trim(), el: e.closest('p,li,div') || e }));
+      const nxe = A2.q1(nx); if (nxe) ts.push({ name: 'Next', el: nxe });
+      const out = new Set(); let n = 0; const max = document.documentElement.scrollHeight - innerHeight;
+      for (let y = 0; y <= max + 1; y += 60) {
+        scrollTo(0, Math.min(y, max)); const q = A2.q1('[data-test="quoted-line"]'); if (!q) break;
+        for (const { name, el } of ts) { const r = el.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight || !r.height) continue; n++;
+          for (const [x, yy] of [[r.left + 6, r.top + Math.min(r.height / 2, 12)], [r.left + r.width / 2, r.top + Math.min(r.height / 2, 12)]]) { if (yy < 0 || yy > innerHeight) continue; const h = document.elementFromPoint(x, yy); if (h && q.contains(h)) { out.add(`${name} under the quoted line at y=${Math.min(y, max)}`); break; } } }
+      }
+      return { names: ts.map(t => t.name), n, out: [...out] };
+    }, T('D', 'next-note'));
+    await p.done();
+    n += r.n; if (r.names.length < 3) bad.push(`${dev}: found ${r.names.join(', ') || 'nothing'}`);
+    r.out.slice(0, 3).forEach(x => bad.push(`${dev}: ${x}`));
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} views of the targets; ` + short(bad, 4) };
+});
+
+check('B-P10', 'B phone: on arrival from D no chart text shows between the header and the passage band (every note, every phone) (added r10)', async () => {
+  const bad = []; let n = 0;
+  for (const dev of PHONES) for (const u of UNITS) {
+    const p = await open(dev, 'B', `by=${u.by}&note=${u.id}&cm=both&ar=both`);
+    const r = await p.evaluate(() => {
+      const hdr = document.querySelector('header'); if (!hdr) return null;
+      const hb = hdr.getBoundingClientRect().bottom;
+      const next = A2.q('body *').filter(e => { const cs = getComputedStyle(e); if (cs.position !== 'sticky' && cs.position !== 'fixed') return false; const r = e.getBoundingClientRect(); return !hdr.contains(e) && r.top >= hb - 1 && r.top < hb + 80 && r.width > innerWidth * 0.5; }).map(e => e.getBoundingClientRect().top);
+      if (!next.length) return { gap: 0, hits: [] };
+      const nt = Math.min(...next); if (nt - hb < 1) return { gap: nt - hb, hits: [] };
+      const hits = []; const rg = document.createRange();
+      for (const { n: t, e } of A2.texts()) { if (hdr.contains(e)) continue; rg.selectNodeContents(t);
+        for (const rc of rg.getClientRects()) { const a = Math.max(rc.top, hb), b = Math.min(rc.bottom, nt); if (b - a <= 1) continue;
+          const h = document.elementFromPoint(rc.left + Math.min(rc.width / 2, 10), (a + b) / 2); if (h && (h === e || e.contains(h) || h.contains(e))) { hits.push(t.data.trim().slice(0, 24)); break; } } }
+      return { gap: Math.round(nt - hb), hits };
+    });
+    await p.done(); n++;
+    if (!r) bad.push(`${dev} ${u.id}: no header`); else if (r.hits.length) bad.push(`${dev} ${u.id}: ${r.gap}px gap shows "${r.hits[0]}"`);
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} arrivals; ${bad.length} show text in the gap: ` + short(bad, 3) };
+});
+
+async function hiddenColBar(p) {
+  return p.evaluate(() => {
+    const open = (new URLSearchParams(location.hash.slice(1)).get('open') || '').split(',').filter(Boolean);
+    const shown = A2.q('[data-test="read-col"]').map(c => c.dataset.by);
+    const bar = A2.q('[data-test="bar"]').find(b => open.includes(b.dataset.by) && !shown.includes(b.dataset.by) && /^[a-z]+-\d+(-p\d)?$/.test(b.dataset.noteId || ''));
+    if (!bar) return null; bar.setAttribute('data-a2hid', '1'); return { id: bar.dataset.noteId, by: bar.dataset.by, open, shown };
+  });
+}
+const noteSeen = (p, id) => p.evaluate(i => { const e = document.querySelector(`[data-note-id="${i}"]:not([data-test="bar"])`); if (!A2.shown(e)) return { seen: false }; const r = e.getBoundingClientRect(), sb = A2.stickyBottom(); const a = document.activeElement; return { seen: r.top < innerHeight - 40 && r.bottom > sb + 20, focus: !!a && e.contains(a) }; }, id);
+check('B-F15', 'B desktop: a bar for a commentator who is open but not shown side by side brings his note into view, by mouse and by keyboard (1024 default; 1440 with four open) (added r10)', async () => {
+  const bad = []; let n = 0;
+  for (const [dev, hash] of [['1024', 'by=philoponus&note=phil-1&cm=both&ar=both'], ['1440', 'p=1&c=themistius,philoponus,simplicius,aquinas&open=themistius,philoponus,simplicius,aquinas&from=phil-1']]) for (const how of ['mouse', 'keyboard']) {
+    const p = await open(dev, 'B', hash);
+    const h = await hiddenColBar(p);
+    if (!h) { bad.push(`${dev}: no open commentator left out of the columns, or no bar for him`); await p.done(); continue; }
+    if (how === 'mouse') await p.locator('[data-a2hid]').click();
+    else { await p.locator('[data-a2hid]').evaluate(b => b.focus()); await p.keyboard.press('Enter'); }
+    await p.waitForTimeout(800);
+    const r = await noteSeen(p, h.id); await p.done(); n++;
+    if (!r.seen) bad.push(`${dev} ${how}: ${h.id} (${h.by}) not brought into view`);
+    else if (how === 'keyboard' && !r.focus) bad.push(`${dev} keyboard: ${h.id} shown but focus not in it`);
+  }
+  return { ok: n === 4 && !bad.length, n, detail: short(bad, 4) };
+});
+
+check('B-F16', 'B desktop: jumps from the top of the page land below all sticky bars: a bar (click, Enter) shows the note\'s citation line and lemma; a line pick shows the "Who comments on" heading and first row (1440, 1024) (added r10; B-F5 and B-F13 met in letter only)', async () => {
+  const bad = []; let n = 0;
+  const H = 'p=1&c=themistius,philoponus,simplicius&open=themistius,philoponus,simplicius&from=phil-1';
+  for (const dev of ['1440', '1024']) {
+    for (const how of ['click', 'enter']) {
+      const p = await open(dev, 'B', H);
+      const b = p.locator(barSel('simp-2')).first();
+      if (!(await b.count())) { bad.push(`${dev}: no simp-2 bar`); await p.done(); continue; }
+      if (how === 'click') await b.click(); else { await b.evaluate(e => e.focus()); await p.keyboard.press('Enter'); }
+      await p.waitForTimeout(900);
+      const r = await p.evaluate(([m, l]) => { const note = document.querySelector('[data-note-id="simp-2"]:not([data-test="bar"])'); if (!A2.shown(note)) return null; const mt = A2.q1(m, note), lm = A2.q1(l, note), sb = A2.stickyBottom(); return { sb, mt: mt ? Math.round(mt.getBoundingClientRect().top) : null, lm: lm ? Math.round(lm.getBoundingClientRect().bottom) : null, H: innerHeight }; }, [T('B', 'note-meta'), T('B', 'lemma')]);
+      await p.done(); n++;
+      if (!r) bad.push(`${dev} ${how}: simp-2 not shown`);
+      else if (r.mt == null || r.mt < r.sb - 1 || r.lm == null || r.lm > r.H) bad.push(`${dev} bar ${how}: citation at ${r.mt}px, lemma ends ${r.lm}px, bars end ${r.sb}px`);
+    }
+    for (const [loc, how] of [['402a2', 'click'], ['402a3', 'enter']]) {
+      const p = await open(dev, 'B', H);
+      const l = p.locator(lineSel(loc)).first();
+      if (how === 'click') await l.click(); else { await l.focus(); await p.keyboard.press('Enter'); }
+      await p.waitForTimeout(900);
+      const r = await p.evaluate(w => { const W = A2.q1(w); if (!W) return null; const h = A2.q1('h1,h2,h3,h4,[role=heading]', W) || W, li = W.querySelector('li'); const sb = A2.stickyBottom(); return { sb, h: Math.round(h.getBoundingClientRect().top), li: li ? Math.round(li.getBoundingClientRect().top) : null, H: innerHeight }; }, T('B', 'who-list'));
+      await p.done(); n++;
+      if (!r) bad.push(`${dev} line ${loc}: no who-list`);
+      else if (r.h < r.sb - 1 || r.li == null || r.li < r.sb - 1 || r.li > r.H - 20) bad.push(`${dev} line ${loc} ${how}: heading at ${r.h}px, first row at ${r.li}px, bars end ${r.sb}px`);
+    }
+  }
+  return { ok: n === 8 && !bad.length, n, detail: short(bad, 5) };
+});
+
+check('B-F17', 'B: after "Read in full" by keyboard, focus is on something on screen at the start of the note (phil-1; 1440, iPhone 13) (added r10; B-F14 met in letter only)', async () => {
+  const bad = []; let n = 0;
+  for (const dev of ['1440', 'iPhone 13']) {
+    const p = await open(dev, 'B', 'by=philoponus&note=phil-1&cm=both&ar=both&len=short');
+    const ok1 = await p.evaluate(() => { const note = document.querySelector('[data-note-id="phil-1"]:not([data-test="bar"])'); const b = note && A2.q('button', note).find(x => /in full/i.test(A2.name(x) + ' ' + A2.text(x))); if (!b) return false; b.setAttribute('data-a2more', '1'); return true; });
+    if (!ok1) { bad.push(`${dev}: no Read in full`); await p.done(); continue; }
+    await p.locator('[data-a2more]').focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(700);
+    const r = await p.evaluate(() => { const note = document.querySelector('[data-note-id="phil-1"]:not([data-test="bar"])'), a = document.activeElement; if (!note || !a || a === document.body) return { body: true }; const nr = note.getBoundingClientRect(), ar = a.getBoundingClientRect(); return { vis: ar.bottom > 0 && ar.top < innerHeight && ar.height > 0, off: Math.round(ar.top - nr.top), name: A2.name(a).slice(0, 20) }; });
+    await p.done(); n++;
+    if (r.body) bad.push(`${dev}: focus on BODY`);
+    else if (!r.vis || r.off > 300) bad.push(`${dev}: focus on "${r.name}", ${r.off}px below the note's top${r.vis ? '' : ', off screen'}`);
+  }
+  return { ok: n === 2 && !bad.length, n, detail: short(bad, 3) };
+});
+
+check('B-U15', 'B [iPhone SE]: every segmented control in Settings fits inside its frame (added r10)', async () => {
+  const p = await open('iPhone SE', 'B', 'by=philoponus&note=phil-1');
+  await act(p, '[data-test="settings"]', 400);
+  const r = await p.evaluate(() => {
+    const dlg = A2.q('[role=dialog], [aria-modal="true"]').pop() || document.body; const out = []; let n = 0;
+    for (const g of A2.q('[role=radiogroup], [role=group], .seg', dlg)) { const gr = g.getBoundingClientRect(); const cs = A2.controls(g); if (cs.length < 2) continue; n++;
+      cs.forEach(c => { const r = c.getBoundingClientRect(); if (r.right > gr.right + 0.5 || r.left < gr.left - 0.5) out.push(`"${A2.name(c).slice(0, 12)}" ends ${r.right.toFixed(1)}px, frame ${gr.right.toFixed(1)}px`); }); }
+    return { n, out };
+  });
+  await p.done();
+  return { ok: r.n > 0 && !r.out.length, n: r.n, detail: `${r.n} groups; ` + short(r.out, 4) };
+});
+
+check('B-F18', 'B: a "Still on …" status links to the note it names (simp-3 arrival; 1440, iPhone 13) (added r10)', async () => {
+  const bad = []; let n = 0;
+  for (const dev of ['1440', 'iPhone 13']) {
+    const p = await open(dev, 'B', 'by=simplicius&note=simp-3&cm=both&ar=both');
+    const r = await p.evaluate(() => { const els = new Set(); A2.texts().forEach(({ n, e }) => { if (/still on/i.test(n.data)) els.add(e.closest('li,p,div,span') || e); }); return [...els].map(e => ({ t: A2.text(e).slice(0, 50), ctl: A2.controls(e).length || (e.closest('a,button') ? 1 : 0) })); });
+    await p.done();
+    n += r.length; r.filter(x => !x.ctl).forEach(x => bad.push(`${dev}: "${x.t}" is plain text`));
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} statuses; ` + short(bad, 3) };
+});
+
+check('B-X3', 'B: the chart key names only marks that the chart or notes show (passages 1–4, 1440) (added r10)', async () => {
+  const bad = []; let n = 0;
+  for (const k of [1, 2, 3, 4]) {
+    const p = await open('1440', 'B', `p=${k}&by=philoponus&note=phil-1`);
+    const r = await p.evaluate(([ky, ch]) => {
+      const key = A2.q(ky).map(A2.text).join(' '); const C = A2.q1(ch); if (!C) return null;
+      const cc = C.cloneNode(true); cc.querySelectorAll('[data-test="chart-key"]').forEach(x => x.remove()); const chartText = A2.text(C).replace(key, '');
+      const bars = A2.q('[data-test="bar"]', C);
+      const has = { dashed: bars.some(b => getComputedStyle(b).borderTopStyle === 'dashed'), up: /↑/.test(chartText), down: /↓/.test(chartText), underlined: A2.q('[data-test="lemma-variant"]').length > 0, notheld: /not held/i.test(chartText), para: /¶/.test(chartText) };
+      const says = { dashed: /dashed/i.test(key), up: /↑/.test(key), down: /↓/.test(key), underlined: /underlined/i.test(key), notheld: /not held/i.test(key) && !/held on|notes held/i.test(key.replace(/not held here[^·]*/i, '')), para: /¶/.test(key) };
+      return { key: key.slice(0, 80), extra: Object.keys(says).filter(x => says[x] && !has[x]), n: Object.keys(says).filter(x => says[x]).length };
+    }, [T('B', 'chart-key'), T('B', 'chart')]);
+    await p.done();
+    if (!r) { bad.push(`p${k}: no chart`); continue; }
+    n += r.n; r.extra.forEach(x => bad.push(`p${k}: key names "${x}" but none is shown`));
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} key entries; ` + short(bad, 5) };
+});
+
 // Added 2026-11-30 (critique-16 D1): every lens excerpt must be text the page holds in that commentator's notes,
 // so a lens row never quotes something the reader cannot open. Splits excerpts at "…" and ignores pieces under 9 chars.
 check('DATA-lens', 'data: every lens excerpt occurs in the held text of its commentator\'s notes', async () => {

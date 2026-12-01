@@ -22,3 +22,28 @@ Every edit to commentary.json. No commentary wording is changed or added.
 ## 2026-11-30, round 9
 
 - phil-1 quotes[De an. 402a10]: `aristotle` now marks only the words Philoponus takes over as Aristotle has them (πάντῃ δὲ πάντως in 402a10; λαβεῖν τινα πίστιν περὶ αὐτῆς in 402a11), no longer ἐστὶ τῶν χαλεπωτάτων. Added `variants`: [{his: "χαλεπώτατόν ἐστι" (exact substring of the quote's `orig`), text: "ἐστὶ τῶν χαλεπωτάτων" (Aristotle's words, 402a10–11)}]. No commentary wording changed.
+
+## 2026-11-30, round 10
+
+- phil-1 quotes[De an. 402a10]: removed `en` from each `aristotle` span. Philoponus quotes Aristotle's Greek, not Smith's English, so no English words are marked as his.
+
+- 2026-11-30 (orchestrator): aq-1: restored ", in hoc tractatu" at the end of the last sentence (Corpus Thomisticum; the English already translated it). critique-20 H1.
+
+- 2026-11-30 (orchestrator): phil-1: restored a silent cut in Philoponus's report of Alexander: the words Alexander calls elliptical (τῶν γὰρ καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες) and Philoponus's φησίν, per CAG XV 21 (OGL text); English redrafted to match. Found by checking every Greek excerpt against the CAG source.
+- 2026-11-30 (orchestrator): OCR corrections made silently in earlier rounds, now recorded: them-1 πᾶσαι → πᾶσαν; phil-1 οὗν → οὖν, κλῶν → καλῶν (lemma), εἴσησιν → εἴδησιν; simp-1 θεωρίς → θεωρίας, and the doubled "φέρει· φέρει·" reduced to "διαφέρει·" (not shown); simp-1 τῶνκαλῶν → τῶν καλῶν (lemma); simp-2 ἤ → ἢ, Μαλλὸν → Μᾶλλον. Every other Greek segment matches the CAG text verbatim (25 segments checked).
+
+
+## 2026-11-30, round 11 (Aquinas lecture by lecture)
+
+- aristotle.lines: added 41 lines, 402a14–403a2, Greek and Smith's English from docs/aquinas-commentary/mockup/aristotle.json (straight apostrophes set as ’, as in 402a1–13). aristotle.sentences unchanged.
+- lectures.aquinas: dropped the stray space between a closing lemma mark and the punctuation after it (12 places, e.g. "notitiam</q> , idest"); no words changed.
+- lectures.aquinas: added. Book I lectiones (all 14; held: true only for lectio 1), lectio 1 paragraphs n. 1–15 (Latin and English as in the source, with their <q data-t> lemma marks and Bekker ranges), the divisio tree, Moerbeke's sentences with spans, and the lemma targets (Greek words and Bekker lines; elision set as ’ to match the lines).
+- notes: Aquinas's units now follow the divisio leaves and hold the full paragraphs (markup removed, words unchanged): aq-1 n. 3–6 (402a1–4, was an excerpt), aq-2 n. 7 (402a4–7, was lemma-only), aq-3 n. 8 (402a7–10), aq-4 n. 9–10 (402a10–22), aq-5 n. 11–13 (402a23–b8), aq-6 n. 14 (402b9–16), aq-7 n. 15 (402b16–403a2). Each has lectio, para (first paragraph) and paras. n. 1 and n. 2 are in the lecture only. n. 10 goes with aq-4 because its range, 402a19–22, lies in the leaf "Quantum ad modum definiendi".
+
+## 2026-11-30, translation switch
+
+- aristotle.translations: added, Smith (J. A. Smith, Oxford 1931; the English already in `lines`) and Wallace (Edwin Wallace, Cambridge 1882), the two English versions of De anima the site holds (manifests/DA.yaml).
+- aristotle.wallace: added, Wallace's English for 402a1–403a2 as 18 sentences, copied from the live site data (DA/book-01.json, key `ross`, columns 402a and 402b), each with `loc` and `f`: the Bekker line and the fraction of that Greek line where the Greek it renders begins. The site marks Wallace only every 5 lines and its estimate between marks put four sentences on the wrong line (one into lectio 2), so each was placed by hand against the Greek; the table is in sitedata/wallace.py, which fails if a sentence is left unplaced. Text unchanged except a space added at the 402a/402b join, where the site's column text has none.
+- aristotle.chapters: added, the five chapters of De anima I with their Bekker ranges, from the live site data (DA/book-01.json, `chapterStarts`). Only chapter 1 is held in the mockup.
+
+- 2026-12-01: lectures.aquinas divisio `en` labels rewritten as short English headings, which now name the parts everywhere (owner: the division should be English headings for the key divisions, not Latin words pulled out). Was → now: dign1: “Its dignity: certain, and of noble things” → “Its certainty and noble subject”; subst: “In knowing the soul’s substance” → “In knowing what the soul is”; intr: “What enters the definition” → “What its definition needs”; gen: “Its genus, act or potency, species” → “Its genus, potency or act, species”; adj: “The help its accidents give” → “How its attributes help”. `la` unchanged.
