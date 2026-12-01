@@ -16,6 +16,8 @@ Track: the commentary layer's design and its sources (plan in `docs/commentary-l
 
 Navigation must be intuitive and must not overload the page. Every commentary is to be navigable by Bekker line and by modern chapter.
 
+Idea to weigh for steps 2 and 3 (passed on by John, 2026-12-01, from a friend's post): dynamic marginalia, with commentaries in parallel columns beside the text that the reader opens only when wanted and can resize. Open only on request, it keeps the default page light.
+
 ## Decided, and why
 
 1. **Uniformity.** Aquinas uses D's design: same page, header, strip and controls, with only the contents and units fitted to how he wrote.
@@ -28,7 +30,7 @@ Navigation must be intuitive and must not overload the page. Every commentary is
 
 ## Waiting on John
 
-- **B, the comparison view**: he called the three-column reading "distracting" and the division chart "a bit much". Proposed: one commentator at a time, full width, in D's layout, with three plain lines (each commentator and the ranges he divides the passage into) serving as the switch. No answer yet; B waits on D in any case.
+- **B, the comparison view**: he called the three-column reading "distracting"; the division chart is gone (2026-12-01, it failed on phones). Proposed: one commentator at a time, full width, in D's layout, with three plain lines (each commentator and the ranges he divides the passage into) serving as the switch. No answer yet; B waits on D in any case.
 
 ## Next
 
