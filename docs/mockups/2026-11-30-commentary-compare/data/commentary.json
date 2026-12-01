@@ -134,7 +134,7 @@
    {
     "loc": "402a26",
     "gr": "δυνάμει ὄντων ἢ μᾶλλον ἐντελέχειά τις· διαφέρει γὰρ οὔ τι",
-    "en": "potential existents, or is it not rather an actuality? Our answer to this question is of the greatest importance."
+    "en": "potential existents, or is it not rather an actuality? Our answer to this question is of the greatest importance. "
    },
    {
     "loc": "402b1",
@@ -1274,7 +1274,12 @@
            4,
            5,
            6
-          ]
+          ],
+          "start": "Τῶν καλῶν καὶ τιμίων",
+          "smith": {
+           "loc": "402a1",
+           "at": "Holding as we do"
+          }
          },
          {
           "id": "util",
@@ -1285,10 +1290,20 @@
           "said": 2,
           "go": [
            7
-          ]
+          ],
+          "start": "δοκεῖ δὲ καὶ",
+          "smith": {
+           "loc": "402a5",
+           "at": "The knowledge of the soul"
+          }
          }
         ],
-        "how": "by showing the dignity and usefulness of the science"
+        "how": "by showing the dignity and usefulness of the science",
+        "start": "Τῶν καλῶν καὶ τιμίων",
+        "smith": {
+         "loc": "402a1",
+         "at": "Holding as we do"
+        }
        },
        {
         "id": "ord",
@@ -1300,7 +1315,12 @@
         "go": [
          8
         ],
-        "how": "by setting out the order of the treatise"
+        "how": "by setting out the order of the treatise",
+        "start": "ἐπιζητοῦμεν δὲ",
+        "smith": {
+         "loc": "402a7",
+         "at": "Our aim is"
+        }
        },
        {
         "id": "diff",
@@ -1333,7 +1353,12 @@
             "said": 9,
             "go": [
              9
-            ]
+            ],
+            "start": "πάντῃ δὲ πάντως",
+            "smith": {
+             "loc": "402a10",
+             "at": "To attain any"
+            }
            },
            {
             "id": "intr",
@@ -1357,7 +1382,12 @@
                11,
                12,
                13
-              ]
+              ],
+              "start": "πρῶτον δ’ ἴσως",
+              "smith": {
+               "loc": "402a23",
+               "at": "First, no doubt"
+              }
              },
              {
               "id": "part",
@@ -1368,7 +1398,12 @@
               "said": 10,
               "go": [
                14
-              ]
+              ],
+              "start": "ἔτι δέ, εἰ μὴ",
+              "smith": {
+               "loc": "402b8",
+               "at": "Further, if what exists"
+              }
              },
              {
               "id": "adj",
@@ -1379,11 +1414,26 @@
               "said": 10,
               "go": [
                15
-              ]
+              ],
+              "start": "ἔοικε δ’",
+              "smith": {
+               "loc": "402b16",
+               "at": "It "
+              }
              }
-            ]
+            ],
+            "start": "ἐὰν δὲ φανερὸν",
+            "smith": {
+             "loc": "402a19",
+             "at": "If to this there be"
+            }
            }
-          ]
+          ],
+          "start": "πάντῃ δὲ πάντως",
+          "smith": {
+           "loc": "402a10",
+           "at": "To attain any"
+          }
          },
          {
           "id": "accid",
@@ -1395,9 +1445,19 @@
           "lectio": 2
          }
         ],
-        "how": "by bearing witness to the difficulty of the inquiry"
+        "how": "by bearing witness to the difficulty of the inquiry",
+        "start": "πάντῃ δὲ πάντως",
+        "smith": {
+         "loc": "402a10",
+         "at": "To attain any"
+        }
        }
-      ]
+      ],
+      "start": "Τῶν καλῶν καὶ τιμίων",
+      "smith": {
+       "loc": "402a1",
+       "at": "Holding as we do"
+      }
      },
      "moerbeke": [
       {

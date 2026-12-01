@@ -62,11 +62,9 @@ button{font:inherit;color:inherit}
 .toc .chh h3{font:700 12.5px/1.3 var(--ui);color:var(--ink);margin:12px 0 2px;letter-spacing:.02em}
 .toc .chh .cht{font-weight:500;color:var(--mid)}
 .toc .chh .bk{font-weight:500;color:var(--faint);white-space:nowrap}
-.toc-hide{border:0;background:none;padding:0 2px;min-height:32px;font:600 13px/1 var(--ui);color:var(--mid);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.toc-hide:hover{color:var(--ink)}
 body.toc-off .wrap > .toc{display:none}
 body.toc-off main{border-left:0}
-@media (min-width:1101px){ body.toc-off #tocBtn{display:inline-flex} }
+@media (min-width:1101px){ #tocBtn{display:inline-flex} }
 
 /* the commentator list (desktop popover) */
 .pop{position:fixed;z-index:40;background:var(--paper);border:1px solid var(--ink);box-shadow:0 10px 30px rgba(20,20,19,.08);font-family:var(--ui);padding:6px 0;min-width:240px;max-width:min(400px,calc(100vw - 24px))}
@@ -653,6 +651,27 @@ const SECTIONS = DIVS.filter(n => !n.lectio && n.from).map(n => {
   const k0 = n.kids[0], i = LINES.findIndex(l => l.n === num(k0.from));
   return n.go && n.go.length && num(n.from) < num(k0.from) && i > 0 ? {nd: n, from: n.from, to: LINES[i - 1].loc} : null;
 }).filter(Boolean);
+// Where a section begins: the word of its line where its Greek starts (node.start), and the place in Smith's English
+// where his rendering of it starts (node.smith, which may fall in the line before). A line shared by two sections
+// is cut there, so no Greek or English shows twice; Wallace is placed by sentence already.
+function startWord(nd){
+  const l = lineAt(num(nd.from)), ts = l ? toks(l.gr) : [], ws = toks(nd.start || '');
+  const k = ws.length ? ts.findIndex((t, i) => ws.every((w, j) => ts[i + j] && same(w, ts[i + j]))) : 0;
+  if (k < 0) console.error('Greek start of ' + nd.id + ' not found in ' + nd.from);
+  return {n: num(nd.from), k: Math.max(k, 0)};
+}
+const SMITH = (() => { let s = ''; const off = {}; LINES.forEach(l => { off[l.n] = s.length; s += l.en; }); return {s, off}; })();
+function smithAt(nd){
+  const sm = nd.smith || {loc: nd.from, at: ''}, l = lineAt(num(sm.loc)), i = l ? l.en.indexOf(sm.at) : -1;
+  if (i < 0) console.error('Smith start of ' + nd.id + ' not found in ' + sm.loc);
+  return (SMITH.off[num(sm.loc)] || 0) + Math.max(i, 0);
+}
+function secEn(li){
+  const sc = SECTIONS[li], nx = SECTIONS[li + 1];
+  if (trNow() === 'wallace') return enOf(num(sc.from), num(sc.to));
+  const last = lineAt(num(sc.to)), end = nx ? smithAt(nx.nd) : SMITH.off[last.n] + last.en.length;
+  return esc(SMITH.s.slice(smithAt(sc.nd), end).trim());
+}
 // Owner, 2026-12-01: the preface does three things (n. 2); dignity and usefulness are the two halves of the first.
 // The three parts are numbered and headed wherever the division shows, so they never read as one list with their subparts.
 const PARTS = L1 ? (L1.div.kids || []) : [];
@@ -750,9 +769,11 @@ function lecHTML(){
       if (ar === 'la') h += `<p class="ens moer" lang="la">${esc(moerIn(num(sc.from), num(sc.to)))}</p>`;
       else {
         h += `<div class="pk${gr && en ? '' : ' one'}">`;
-        if (gr) h += `<div lang="grc"${WGROUP}>` + lines.map((l, i) => greekLine(l, {out: {}, hits: {}}, 'cur', i === 0, true)).join('') + '</div>';
+        const a = startWord(nd), z = SECTIONS[li + 1] ? startWord(SECTIONS[li + 1].nd) : null;
+        const cut = l => [l.n === a.n ? a.k : 0, z && l.n === z.n ? z.k : Infinity];
+        if (gr) h += `<div lang="grc"${WGROUP}>` + lines.filter(l => cut(l)[0] < cut(l)[1]).map((l, i) => greekLine(l, {out: {}, hits: {}}, 'cur', i === 0, true, cut(l))).join('') + '</div>';
         // the translators' names once, under the first section's English, as in the strip
-        if (en) h += '<div class="enw"><p class="ens">' + enOf(num(sc.from), num(sc.to)) + '</p>' + (li ? '' : trNames()) + '</div>';
+        if (en) h += '<div class="enw"><p class="ens">' + secEn(li) + '</p>' + (li ? '' : trNames()) + '</div>';
         h += '</div>';
       }
       h += '</div>';
@@ -786,7 +807,7 @@ function lecHTML(){
    above it, "Lectio 1 of 14", which opens the list of all fourteen. */
 function lecTocHTML(inSheet){
   const lc = LEC.lectiones.find(l => l.l === 1), here = lecSection().node, sid = inSheet ? 'S' : '';
-  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · Aquinas</h2><button type="button" class="toc-hide" id="tocHide" aria-controls="toc" aria-expanded="true">Hide</button></div>`;
+  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · Aquinas</h2></div>`;
   h += `<p class="cite toc-c">${esc(CM.aquinas.edition)} · English: draft translation</p>` + bkGoHTML(inSheet);
   h += `<div class="lsel"><button type="button" class="lsel-b" data-lecl="1" aria-expanded="${!!S.lecOpen}" aria-controls="lecList${sid}"><span>Lectio ${lc.l} <span class="lsel-of">of ${LEC.lectiones.length}</span></span>${CHEV}</button><span class="cite">${esc(rng(lc.start, lc.end))} · n. 1–${PARAS.length}</span></div>`;
   h += `<ol class="lect" id="lecList${sid}"${S.lecOpen ? '' : ' hidden'}>` + LEC.lectiones.map(l => {
@@ -948,7 +969,7 @@ function tocHTML(inSheet){
   if (isLecture()) return lecTocHTML(inSheet);
   const c = CM[S.u.by], us = unitsOf(c.id);
   const kind = us.some(u => u.part) ? 'parts of the paraphrase' : 'lemmata';
-  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · ${kind}</h2><button type="button" class="toc-hide" id="tocHide" aria-controls="toc" aria-expanded="true">Hide</button></div>`;
+  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · ${kind}</h2></div>`;
   h += `<p class="cite toc-c">${esc(c.edition)} · English: ${trLabel(c)}</p>`;
   if (us.some(u => u.part)) { const p0 = us.find(u => u.part); h += `<p class="cite toc-c">${esc(c.name)} paraphrases without lemmata, in one paragraph on ${esc(rng(p0.note.from, p0.note.to))}; the parts below are ours.</p>`; }
   h += bkGoHTML(inSheet);
@@ -993,12 +1014,17 @@ function stripMarks(u, info){
   const lc = lemmaCheck(u);
   return {out, hits: lc ? lc.hits : {}};
 }
-function greekLine(l, marks, cls, first, lensBtns){
+// cut: [k0, k1], show only words k0..k1-1 of the line (a line shared by two sections of Aquinas's division);
+// the words keep their own numbers, so the lens keys stay the line's
+function greekLine(l, marks, cls, first, lensBtns, cut){
   const ts = toks(l.gr), out = marks.out[l.loc] || new Set(), hit = marks.hits[l.loc] || new Set();
-  let h = '', pos = 0, open = '';
+  const k0 = cut ? cut[0] : 0, k1 = cut ? cut[1] : ts.length;
+  const end = k1 < ts.length ? ts[k1].i : l.gr.length;
+  let h = '', pos = k0 > 0 ? ts[k0].i : 0, open = '';
   const state = k => out.has(k) ? 'ot' : hit.has(k) ? 'hl' : '';
   const tag = st => st === 'hl' ? '<span class="hl" data-test="lemma-match">' : '<span class="ot">';
   ts.forEach((t, k) => {
+    if (k < k0 || k >= k1) return;
     const st = state(k), gap = esc(l.gr.slice(pos, t.i));
     if (open && open !== st) { h += '</span>' + gap; open = ''; } else h += gap;
     if (st && open !== st) { h += tag(st); open = st; }
@@ -1007,7 +1033,7 @@ function greekLine(l, marks, cls, first, lensBtns){
     pos = t.j;
   });
   if (open) h += '</span>';
-  h += esc(l.gr.slice(pos));
+  h += esc(k1 < ts.length ? l.gr.slice(pos, end).trimEnd() : l.gr.slice(pos));
   return `<div class="gl ${cls}"><span class="ln">${esc(first ? l.loc : shortLoc(l.loc))}</span>${h}</div>`;
 }
 function stripBody(withIds){
@@ -1514,6 +1540,13 @@ function go(){
 
 /* ---------- events ---------- */
 try { if (localStorage.getItem('d-toc-off') === '1') document.body.classList.add('toc-off'); } catch (e) {}
+// Owner, 2026-12-01: the Contents button stays in the header at every width; on wide screens it shows and hides the rail
+function syncTocBtn(){
+  const b = $('tocBtn'); if (!b) return;
+  if (mqMid.matches) { b.setAttribute('aria-haspopup', 'dialog'); b.removeAttribute('aria-expanded'); b.removeAttribute('aria-controls'); }
+  else { b.removeAttribute('aria-haspopup'); b.setAttribute('aria-controls', 'toc'); b.setAttribute('aria-expanded', String(!document.body.classList.contains('toc-off'))); }
+}
+syncTocBtn(); mqMid.addEventListener('change', syncTocBtn);
 document.addEventListener('click', ev => {
   const at = ev.target.closest && ev.target.closest('.also-t');
   if (at) { const body = document.getElementById(at.getAttribute('aria-controls')); const op = at.getAttribute('aria-expanded') !== 'true'; at.setAttribute('aria-expanded', String(op)); if (body) body.hidden = !op; return; }
@@ -1521,8 +1554,7 @@ document.addEventListener('click', ev => {
   if (!t) { if (!ev.target.closest('#pop')) closePop(); return; }
   if (t.id === 'skip') { ev.preventDefault(); const h = document.querySelector('#note h1'); (h || $('note')).focus(); return; }
   if (t.id === 'whoBtn') { compact() ? openSheet('who', t) : openPop(t, whoHTML()); return; }
-  if (t.id === 'tocHide') { document.body.classList.add('toc-off'); try { localStorage.setItem('d-toc-off', '1'); } catch (e) {} const b = $('tocBtn'); if (b) b.focus(); return; }
-  if (t.id === 'tocBtn' && innerWidth > 1100 && document.body.classList.contains('toc-off')) { document.body.classList.remove('toc-off'); try { localStorage.removeItem('d-toc-off'); } catch (e) {} const f = document.querySelector('#toc a, #toc button'); if (f) f.focus(); return; }
+  if (t.id === 'tocBtn' && !mqMid.matches) { const off = document.body.classList.toggle('toc-off'); try { off ? localStorage.setItem('d-toc-off', '1') : localStorage.removeItem('d-toc-off'); } catch (e) {} syncTocBtn(); return; }
   if (t.id === 'tocBtn') { openSheet('toc', t); return; }
   if (t.id === 'aaBtn') { openSheet('aa', t); return; }
   if (t.id === 'sheetX') { closeSheet(); return; }
