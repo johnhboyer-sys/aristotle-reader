@@ -26,7 +26,7 @@ In B, aq-5 to aq-7 open passage 1, because B's passages end at 402a13. B also la
 - D-F1 measures scroll from before it focuses the Aristotle switch. The owner asked for that switch to sit in the strip, not the header, so focusing it scrolls the page to the strip before any choice is made. Measured from after the focus, the choice keeps focus on the control and the page still (fixed in render(): focus is kept for any redrawn choice, wherever it sits, and its place on screen held). The check should take y0 after the focus.
 - D-R6 and D-P3 fail on the whole passage at the head of Aquinas's lecture: on phones each divisio section's Greek (up to 13 lines, 34 wrapped on iPhone 13) comes before its English. Not fixed yet.
 - B-F9, B-H1, B-C6 fail on Aquinas's new units (aq-3 to aq-7) in the comparison view; D-U13 on the quoted line over Next. From the r11 lecture build; not fixed yet.
-- Translation switch (Smith · Wallace) added to the strip and the whole passage; data in data/CHANGES.md.
+- Translation switch (Smith · Wallace) added to the strip and the whole passage; data in data/CHANGES.md. Since 2026-12-01 it sits under every section of the whole passage (owner, thread 9322ac92).
 
 ## 2026-12-01, lens rebuilt and Aquinas contents (owner's go-ahead)
 

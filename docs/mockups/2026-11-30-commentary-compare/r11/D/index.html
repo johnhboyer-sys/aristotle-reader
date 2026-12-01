@@ -798,8 +798,8 @@ function lecHTML(){
         const a = startWord(nd), z = SECTIONS[li + 1] ? startWord(SECTIONS[li + 1].nd) : null;
         const cut = l => [l.n === a.n ? a.k : 0, z && l.n === z.n ? z.k : Infinity];
         if (gr) h += `<div lang="grc"${WGROUP}>` + lines.filter(l => cut(l)[0] < cut(l)[1]).map((l, i) => greekLine(l, {out: {}, hits: {}}, 'cur', i === 0, true, cut(l))).join('') + '</div>';
-        // the translators' names once, under the first section's English, as in the strip
-        if (en) h += '<div class="enw"><p class="ens">' + secEn(li) + '</p>' + (li ? '' : trNames()) + '</div>';
+        // the translators' names under every section's English (owner, 2026-12-01: so the reader can switch after scrolling)
+        if (en) h += '<div class="enw"><p class="ens">' + secEn(li) + '</p>' + trNames() + '</div>';
         h += '</div>';
       }
       h += '</div>';
