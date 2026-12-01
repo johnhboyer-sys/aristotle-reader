@@ -869,8 +869,9 @@ function lecTrack(){
     const n = +cur.dataset.n; if (n === S.n) return;
     S.n = n; const u = unitOfPara(n); if (u) S.u = u;
     renderPin(); $('cmpBtn').href = compareHref(S.u); syncHash();
-    const path = new Set(pathOf(lecSection().node && lecSection().node.id ? lecSection().node : null).map(x => x.id));
-    document.querySelectorAll('.dva[data-node]').forEach(a => { if (path.has(a.dataset.node)) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    // the contents mark only the part being read, as they are drawn (the links are .dvl since the contents were rebuilt)
+    const here = lecSection().node && lecSection().node.id;
+    document.querySelectorAll('.dvl[data-node]').forEach(a => { if (a.dataset.node === here) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
   });
 }
 function lecScrollTo(n){
@@ -1078,9 +1079,13 @@ function stripBody(withIds){
   if (ar === 'la') return b0(u, lines, f, t, what, withIds, canMore) + `<p class="ens moer" lang="la">${esc(moerIn(lines[0].n, lines[lines.length - 1].n))}</p>`;
   let b = b0(u, lines, f, t, what, withIds, canMore);
   b += `<div class="pk${gr && en ? '' : ' one'}">`;
-  if (gr) b += `<div lang="grc"${withIds ? WGROUP : ''}>` + lines.map((l, i) => greekLine(l, marks, inRange(l) ? 'cur' : 'out', i === 0, withIds)).join('') + '</div>';
+  // in a lecture, a section of the division shown alone is cut where it begins and ends, as in the whole passage
+  const li = isLecture() && !S.more ? SECTIONS.findIndex(sc => sc.from === u.from && sc.to === u.to) : -1;
+  const a = li >= 0 ? startWord(SECTIONS[li].nd) : null, z = li >= 0 && SECTIONS[li + 1] ? startWord(SECTIONS[li + 1].nd) : null;
+  const cut = l => a ? [l.n === a.n ? a.k : 0, z && l.n === z.n ? z.k : Infinity] : undefined;
+  if (gr) b += `<div lang="grc"${withIds ? WGROUP : ''}>` + lines.filter(l => !a || cut(l)[0] < cut(l)[1]).map((l, i) => greekLine(l, marks, inRange(l) ? 'cur' : 'out', i === 0, withIds, cut(l))).join('') + '</div>';
   // the translators' names under the English, so its first line stays level with the first line of the Greek
-  if (en) b += '<div class="enw">' + (info.whole && trNow() === 'smith' ? `<p class="ens">${info.sents.map(s => esc(s.en)).join(' ')}</p>`
+  if (en) b += '<div class="enw">' + (li >= 0 ? `<p class="ens">${secEn(li)}</p>` : info.whole && trNow() === 'smith' ? `<p class="ens">${info.sents.map(s => esc(s.en)).join(' ')}</p>`
     : '<p class="ens">' + enOf(lines[0].n, lines[lines.length - 1].n, info.whole ? null : [u.f, u.t]) + '</p>') + trNames() + '</div>';
   return b + '</div>';
 }
