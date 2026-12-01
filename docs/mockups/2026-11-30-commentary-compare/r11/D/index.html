@@ -52,7 +52,9 @@ button{font:inherit;color:inherit}
 /* Contents rail can be hidden on wide screens (owner, 2026-11-30); the Contents button brings it back */
 .pk-seg{margin-left:12px;flex:none}
 .pk-seg button{min-height:32px;padding:0 10px;font-size:13px}
-.toc-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.toc-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-12px 0 0}
+.toc-x{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:44px;min-height:44px;margin-right:-12px;border:0;background:none;padding:0;color:var(--mid);cursor:pointer}
+.toc-x:hover{color:var(--ink)}
 .bkgo{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:10px 0 12px}
 .bkgo input{width:96px;min-height:36px;padding:0 8px;border:1px solid var(--edge);background:var(--paper);color:var(--ink);font:500 14px/1 var(--ui);border-radius:0}
 .bkgo input:focus-visible{outline:2px solid var(--ink);outline-offset:0}
@@ -807,7 +809,7 @@ function lecHTML(){
    above it, "Lectio 1 of 14", which opens the list of all fourteen. */
 function lecTocHTML(inSheet){
   const lc = LEC.lectiones.find(l => l.l === 1), here = lecSection().node, sid = inSheet ? 'S' : '';
-  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · Aquinas</h2></div>`;
+  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · Aquinas</h2><button type="button" class="toc-x" id="tocX" aria-controls="toc" aria-label="Close contents"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3.5M8 4.5L3.5 9 8 13.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>`;
   h += `<p class="cite toc-c">${esc(CM.aquinas.edition)} · English: draft translation</p>` + bkGoHTML(inSheet);
   h += `<div class="lsel"><button type="button" class="lsel-b" data-lecl="1" aria-expanded="${!!S.lecOpen}" aria-controls="lecList${sid}"><span>Lectio ${lc.l} <span class="lsel-of">of ${LEC.lectiones.length}</span></span>${CHEV}</button><span class="cite">${esc(rng(lc.start, lc.end))} · n. 1–${PARAS.length}</span></div>`;
   h += `<ol class="lect" id="lecList${sid}"${S.lecOpen ? '' : ' hidden'}>` + LEC.lectiones.map(l => {
@@ -970,7 +972,7 @@ function tocHTML(inSheet){
   if (isLecture()) return lecTocHTML(inSheet);
   const c = CM[S.u.by], us = unitsOf(c.id);
   const kind = us.some(u => u.part) ? 'parts of the paraphrase' : 'lemmata';
-  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · ${kind}</h2></div>`;
+  let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · ${kind}</h2><button type="button" class="toc-x" id="tocX" aria-controls="toc" aria-label="Close contents"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3.5M8 4.5L3.5 9 8 13.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>`;
   h += `<p class="cite toc-c">${esc(c.edition)} · English: ${trLabel(c)}</p>`;
   if (us.some(u => u.part)) { const p0 = us.find(u => u.part); h += `<p class="cite toc-c">${esc(c.name)} paraphrases without lemmata, in one paragraph on ${esc(rng(p0.note.from, p0.note.to))}; the parts below are ours.</p>`; }
   h += bkGoHTML(inSheet);
@@ -1581,6 +1583,7 @@ document.addEventListener('click', ev => {
   if (!t) { if (!ev.target.closest('#pop')) closePop(); return; }
   if (t.id === 'skip') { ev.preventDefault(); const h = document.querySelector('#note h1'); (h || $('note')).focus(); return; }
   if (t.id === 'whoBtn') { compact() ? openSheet('who', t) : openPop(t, whoHTML()); return; }
+  if (t.id === 'tocX') { document.body.classList.add('toc-off'); try { localStorage.setItem('d-toc-off', '1'); } catch (e) {} syncTocBtn(); $('tocBtn').focus(); return; }
   if (t.id === 'tocBtn' && !mqMid.matches) { const off = document.body.classList.toggle('toc-off'); try { off ? localStorage.setItem('d-toc-off', '1') : localStorage.removeItem('d-toc-off'); } catch (e) {} syncTocBtn(); return; }
   if (t.id === 'tocBtn') { openSheet('toc', t); return; }
   if (t.id === 'aaBtn') { openSheet('aa', t); return; }

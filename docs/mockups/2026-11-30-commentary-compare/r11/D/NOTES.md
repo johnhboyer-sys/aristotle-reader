@@ -38,7 +38,7 @@ In B, aq-5 to aq-7 open passage 1, because B's passages end at 402a13. B also la
 ## 2026-12-01, second session
 
 - "The text this lecture treats": a Bekker line shared by two parts of Aquinas's division is cut at the first Greek word of the later part (divisio `start`), and Smith's English at the words that render it (divisio `smith`); data in data/CHANGES.md. Wallace was already placed by sentence. Checked in screenshots at 1440 and on a phone, Smith and Wallace, no console errors.
-- The Contents button stays in the header at every width (owner, thread 4a25bb72). On wide screens it shows and hides the rail (`aria-expanded`, `aria-controls="toc"`), and the choice is remembered; below 1100px it opens the sheet as before. The "Hide" link is gone.
+- The Contents button stays in the header at every width (owner, thread 4a25bb72). On wide screens it shows and hides the rail (`aria-expanded`, `aria-controls="toc"`), and the choice is remembered; below 1100px it opens the sheet as before. The "Hide" link is gone; a ← at the top of the rail closes it (owner, same thread), focus going to the Contents button.
 - `node accept2.js r11` after the first change (before the Contents change): 52 of 146 fail. None come from that change. Beyond the lists above:
   - B checks that test the removed chart or text that sat under it: B-C2, B-C3 (both), B-F8 (counts an h2 for the chart), B-H3 (reported readers under the chart), B-H4 (the editors'-division line), B-H5 (a fifth commentator's chart row), B-H6 (both), B-H7, B-H9, B-U4, B-U12, B-X1 (chart key), B-X3. All unfit now.
   - D-H4 expects Themistius's heading to say the division is the editors'; the owner had that said once, in the contents, instead (thread e07c6682). Unfit.
