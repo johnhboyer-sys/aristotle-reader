@@ -5,7 +5,7 @@ Track: the commentary layer's design and its sources (plan in `docs/commentary-l
 ## State
 
 - **Mockups**: `docs/mockups/2026-11-30-commentary-compare/` (its README says what is where). Two views on De anima 402a1–403a2 with Themistius, Philoponus, Simplicius and Aquinas: the book view (D), one commentary read as a book, and the comparison view (B). Rounds 0–10 were scored by Claude critics against a brief and a written rubric; round 10 reached 87–88 of 90 on both. `r11/` is current and unscored: it follows the owner's comments since.
-- **Published for review** (private): https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3, version 17. The owner comments in the threads at https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8. `python3 bundle.py r11` in the mockup folder builds what is published.
+- **Published for review** (private): https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3, version 20. The owner comments in the threads at https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8. `python3 bundle.py r11` in the mockup folder builds what is published; publish `publish/index.html` with `compare.html`, `commentary.js` and `lens.js` to that URL. A new session must watch the artifact (ArtifactComments, action watch) to be woken by John's comments; replies go in the threads.
 - The earlier Aquinas-only mockup (round 2, `docs/aquinas-commentary/mockup/`) is superseded by the book view; its data (`aquinas-data.js`: paragraphs, Moerbeke, divisio, lemma targets) feeds the new one.
 
 ## Order of work (John, 2026-11-30)
@@ -35,11 +35,13 @@ Idea to weigh for steps 2 and 3 (passed on by John, 2026-12-01, from a friend's 
 ## Next
 
 1. D: mark the lens word inside a note opened from the lens.
-2. D: on phones, Aquinas's whole passage gives up to 45 lines of Greek before any English (checks D-R6, D-P3); give each section's English after its Greek.
-3. Rewrite the acceptance checks written for the old lens (list in `r11/D/NOTES.md`); the D-F1 check needs its start point moved.
-4. Swap the drafted English of Aquinas for Foster–Humphries, which is cleared. The mockup still says "draft translation", and a thread reply of 2026-11-30 wrongly said the copyright question was open; corrected in that thread.
-5. Then B, on John's answer. Then the Codex review he deferred ("we do codex after"): `CODEX-PROMPT.md` in the mockup folder, still written for round 9.
-6. Carried over: confirm Foster–Humphries' Latin base (lead: Pirotta's Marietti, 1925); check Rowan against print, starting with 749–750.
+2. D: in "The text this lecture treats", Smith's English is held line by line, so a line shared by two sections shows in both ("Its usefulness" opens with the end of 402a4's sentence). Use the Wallace rule: a section holds what begins in it.
+3. D: Aquinas's division was checked against n. 2, 9 and 10 on 2026-12-01 (log in `data/CHANGES.md`); after John's corrections, the preface's three parts are the three things every preface does: making the hearer well disposed (dignity, usefulness), teachable (the order), attentive (the difficulty). Open question for John: n. 9 points the second difficulty at «primum autem fortassis» (402a23), but n. 10 already expounds 402a19–22 as that difficulty; the part now starts at 402a19. Get the division right before anything else: John checks it closely.
+4. D: on phones, Aquinas's whole passage gives up to 45 lines of Greek before any English (checks D-R6, D-P3); give each section's English after its Greek.
+5. Rewrite the acceptance checks written for the old lens and the comparison chart (list in `r11/D/NOTES.md`); the D-F1 check needs its start point moved.
+6. Add Foster–Humphries beside the drafted English of Aquinas, switched by name as Smith · Wallace are, for Foster–Humphries; it is cleared. The mockup still says "draft translation", and a thread reply of 2026-11-30 wrongly said the copyright question was open; corrected in that thread.
+7. Then B, on John's answer (and the resizable-marginalia idea above). B on phones still shows a "Quotes:" line under each note, removed from D; ask. Then the Codex review he deferred ("we do codex after"): `CODEX-PROMPT.md` in the mockup folder, still written for round 9.
+8. Carried over: confirm Foster–Humphries' Latin base (lead: Pirotta's Marietti, 1925); check Rowan against print, starting with 749–750.
 
 ## Gotchas
 
