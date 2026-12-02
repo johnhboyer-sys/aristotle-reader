@@ -650,7 +650,7 @@ if (L1) (function walk(n, parent, depth) { n.parent = parent; n.depth = depth; n
   DIVS.push(n); (n.kids || []).forEach(k => walk(k, n, depth + 1)); })(L1.div, null, 0);
 const LEAVES = DIVS.filter(n => !n.kids && !n.lectio);
 // the sections of the passage, in order: each smallest part, and a part whose own paragraphs expound lines before its
-// first subpart (n. 10 on 402a19–22 opens "what enters the definition" before its three subparts begin at 402a23)
+// first subpart (n. 10 on 402a20–22 opens "what enters the definition" before its three subparts begin at 402a23)
 const SECTIONS = DIVS.filter(n => !n.lectio && n.from).map(n => {
   if (!n.kids) return {nd: n, from: n.from, to: n.to};
   const k0 = n.kids[0], i = LINES.findIndex(l => l.n === num(k0.from));
@@ -722,9 +722,10 @@ function stripUnit(){
   const sec = lecSection();
   return {id: 'sec', by: 'aquinas', from: sec.from, to: sec.to, f: sec.f, t: sec.t, note: {lemma: null}};
 }
-// Moerbeke's Latin for a run of lines: the sentences that begin in it
-function moerIn(f, t){
-  return ((L1 && L1.moerbeke) || []).filter(m => num(m.from) >= f && num(m.from) <= t).map(m => m.t.replace(/<[^>]+>/g, '')).join(' ') || 'No sentence of Moerbeke begins in these lines.';
+// Moerbeke's Latin for a run of lines: the sentences that begin in it. shared: the next section begins partway through
+// line t, so a sentence beginning on t is that section's
+function moerIn(f, t, shared){
+  return ((L1 && L1.moerbeke) || []).filter(m => num(m.from) >= f && (num(m.from) < t || num(m.from) === t && !shared)).map(m => m.t.replace(/<[^>]+>/g, '')).join(' ') || 'No sentence of Moerbeke begins in these lines.';
 }
 /* Aristotle's English: the translations the data holds, switched by name as in search (a click shows that one,
    remembered). Smith is held line by line; Wallace by sentence, each filed at the Greek words it renders (loc, and f,
@@ -802,7 +803,8 @@ function lecHTML(){
       const lines = LINES.filter(l => l.n >= num(sc.from) && l.n <= num(sc.to)), go = nd.go || [];
       const u = unitOfPara(go[0]), gr = ar === 'gr' || ar === 'both', en = ar === 'en' || ar === 'both';
       h += `<div class="wsec"><div class="wsec-h" style="--d:${nd.kids ? nd.depth - 1 : Math.max(0, nd.depth - 2)}"><span class="bk">${esc(rng(sc.from, sc.to))}</span><span class="wsec-t">${esc(nd.kids ? '' : nd.depth === 1 ? subjectOf(nd) : nd.en)}</span><a class="tx" href="${hrefFor(u)}&n=${go[0]}">${esc(paraRange(go))}</a></div>`;
-      if (ar === 'la') h += `<p class="ens moer" lang="la">${esc(moerIn(num(sc.from), num(sc.to)))}</p>`;
+      const zl = SECTIONS[li + 1] ? startWord(SECTIONS[li + 1].nd) : null;
+      if (ar === 'la') h += `<p class="ens moer" lang="la">${esc(moerIn(num(sc.from), num(sc.to), !!zl && zl.n === num(sc.to) && zl.k > 0))}</p>`;
       else {
         h += `<div class="pk${gr && en ? '' : ' one'}">`;
         const a = startWord(nd), z = SECTIONS[li + 1] ? startWord(SECTIONS[li + 1].nd) : null;
@@ -1089,7 +1091,7 @@ function stripBody(withIds){
   const what = isLecture() ? `n. ${S.n || 1}` : (lines[0].n === u.f && lines[lines.length - 1].n === u.t) ? 'the lines this note discusses' : `this note is on ${rng(u.from, u.to)}`;
   const canMore = S.more || LINES.some(l => l.n < lines[0].n || l.n > lines[lines.length - 1].n);
   const ar = arNow(), gr = ar === 'gr' || ar === 'both', en = ar === 'en' || ar === 'both';
-  if (ar === 'la') return b0(u, lines, f, t, what, withIds, canMore) + `<p class="ens moer" lang="la">${esc(moerIn(lines[0].n, lines[lines.length - 1].n))}</p>`;
+  if (ar === 'la') return b0(u, lines, f, t, what, withIds, canMore) + `<p class="ens moer" lang="la">${esc(moerIn(lines[0].n, lines[lines.length - 1].n, !!(sec && sec.z && sec.z.k > 0)))}</p>`;
   let b = b0(u, lines, f, t, what, withIds, canMore);
   b += `<div class="pk${gr && en ? '' : ' one'}">`;
   const a = sec && sec.a, z = sec && sec.z;
