@@ -772,21 +772,28 @@ function cutAt(raw, w, from){
   const m = /<q data-[tx]="[\w ]+">$/.exec(raw.slice(0, i));
   return m ? i - m[0].length : i;
 }
+/* Aquinas's English switches by translator's name, as Aristotle's does: Foster and Humphries (Yale 1951, from Pirotta's
+   Latin; cleared) and the draft, which follows the Corpus Thomisticum Latin sentence by sentence. Each cut names where
+   a piece begins in each; where Foster and Humphries run on (null), the Latin runs on with them. */
+const ATRS = [{id: 'fh', label: 'Foster–Humphries', title: 'Kenelm Foster and Silvester Humphries, 1951, from Pirotta’s Latin'}, {id: 'draft', label: 'Draft', title: 'Draft translation of the Corpus Thomisticum Latin'}];
+const atrNow = () => ATRS.some(x => x.id === S.atr) ? S.atr : ATRS[0].id;
+const enKey = p => atrNow() === 'fh' && p.fh ? 'fh' : 'en';
+const atrNames = () => '<span class="tr-names ar-names" role="group" aria-label="English of Aquinas">' + ATRS.map((x, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-atr="${x.id}" data-test="atr-choice" aria-pressed="${atrNow() === x.id}" title="${esc(x.title)}">${esc(x.label)}</button>`).join('') + '</span>';
 function piecesOf(p){
-  const cs = p.cuts || [], ia = [0], ie = [0];
+  const key = enKey(p), en = p[key], cs = (p.cuts || []).filter(c => c[key] != null), ia = [0], ie = [0];
   for (const c of cs) {
-    const a = cutAt(p.la, c.la, ia[ia.length - 1] + 1), b = cutAt(p.en, c.en, ie[ie.length - 1] + 1);
-    if (a < 0 || b < 0) { console.error('cut not found in n. ' + p.n + ': ' + (a < 0 ? c.la : c.en)); return [{la: p.la, en: p.en}]; }
+    const a = cutAt(p.la, c.la, ia[ia.length - 1] + 1), b = cutAt(en, c[key], ie[ie.length - 1] + 1);
+    if (a < 0 || b < 0) { console.error('cut not found in n. ' + p.n + ': ' + (a < 0 ? c.la : c[key])); return [{la: p.la, en}]; }
     ia.push(a); ie.push(b);
   }
-  ia.push(p.la.length); ie.push(p.en.length);
-  return ia.slice(1).map((x, k) => ({la: p.la.slice(ia[k], x).trim(), en: p.en.slice(ie[k], ie[k + 1]).trim()}));
+  ia.push(p.la.length); ie.push(en.length);
+  return ia.slice(1).map((x, k) => ({la: p.la.slice(ia[k], x).trim(), en: en.slice(ie[k], ie[k + 1]).trim()}));
 }
 function lecHTML(){
   const c = CM.aquinas, lc = LEC.lectiones.find(l => l.l === 1), ar = arNow();
   const showO = S.lang !== 'en', showE = S.lang !== 'orig', two = showO && showE;
   let h = '<header class="nh" data-test="note-head">';
-  h += `<p class="cite">In De an. I, l. 1 · n. 1–${PARAS.length} · De an. ${esc(rng(lc.start, lc.end))} · ${esc(c.edition)} · Draft translation</p>`;
+  h += `<p class="cite">In De an. I, l. 1 · n. 1–${PARAS.length} · De an. ${esc(rng(lc.start, lc.end))} · ${esc(c.edition)}</p>`;
   h += `<h1 class="lem" data-test="note-heading" tabindex="-1">Lectio ${lc.l}</h1>`;
   h += `<p class="lem-n lec-la" lang="la">${esc(lc.la)}</p><p class="cite">${esc(lc.en)}</p>`;
   h += '</header>';
@@ -819,7 +826,7 @@ function lecHTML(){
     h += '</section>';
   }
   h += `<div class="${two ? 'both' : 'one-col'} lec">`;
-  if (two) h += `<div class="colh"><p class="cite">Latin, Corpus Thomisticum</p><p class="cite">English, draft translation</p></div>`;
+  if (showE) h += `<div class="colh">${two ? '<p class="cite">Latin, Corpus Thomisticum</p>' : ''}<p class="cite">English ${atrNames()}</p></div>`;
   // every level of the division is headed where it opens: the preface, its three numbered parts, and the parts within
   // them, each a step smaller, so a subpart is never read as level with its parent
   const shown = new Set();
@@ -827,7 +834,7 @@ function lecHTML(){
     const nd = nodeFor(p.n);
     (nd ? pathOf(nd) : []).forEach(x => { if (!shown.has(x)) { shown.add(x); h += divHead(x); } });
     h += `<div class="row" id="n-${p.n}" data-n="${p.n}"><span class="pnm">n. ${p.n}</span>`;
-    (compact() && two ? piecesOf(p) : [{la: p.la, en: p.en}]).forEach((pc, k, all) => {
+    (compact() && two ? piecesOf(p) : [{la: p.la, en: p[enKey(p)]}]).forEach((pc, k, all) => {
       if (all.length > 1) h += '<div class="pc">';
       if (showO) h += `<p class="g" lang="la" data-test="note-orig">${rich(pc.la, true)}</p>`;
       if (showE) h += `<p class="e" lang="en" data-test="note-en">${rich(pc.en, !showO)}</p>`;
@@ -850,7 +857,7 @@ function lecHTML(){
 function lecTocHTML(inSheet){
   const lc = LEC.lectiones.find(l => l.l === 1), here = lecSection().node, sid = inSheet ? 'S' : '';
   let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · Aquinas</h2><button type="button" class="toc-x" id="tocX" aria-controls="toc" aria-label="Close contents"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3.5M8 4.5L3.5 9 8 13.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>`;
-  h += `<p class="cite toc-c">${esc(CM.aquinas.edition)} · English: draft translation</p>` + bkGoHTML(inSheet);
+  h += `<p class="cite toc-c">${esc(CM.aquinas.edition)} · English: ${esc(ATRS.find(x => x.id === atrNow()).label)}</p>` + bkGoHTML(inSheet);
   h += `<div class="lsel"><button type="button" class="lsel-b" data-lecl="1" aria-expanded="${!!S.lecOpen}" aria-controls="lecList${sid}"><span>Lectio ${lc.l} <span class="lsel-of">of ${LEC.lectiones.length}</span></span>${CHEV}</button><span class="cite">${esc(rng(lc.start, lc.end))} · n. 1–${PARAS.length}</span></div>`;
   h += `<ol class="lect" id="lecList${sid}"${S.lecOpen ? '' : ' hidden'}>` + LEC.lectiones.map(l => {
     const ch = l.start && chapterOf(num(l.start)), range = l.start ? (l.end ? rng(l.start, l.end) : `from ${l.start}`) : '';
@@ -899,9 +906,9 @@ function lecRestore(n){ if (n) requestAnimationFrame(() => lecScrollTo(n)); else
 
 /* ---------- state ---------- */
 const S = {u: null, lang: 'both', ar: 'both', more: false, peekOpen: !compact(), pinOpen: false, lens: null, lem: '', lensFrom: null, quoted: null, notice: '', para: 0, w: '',
-  am: 'whole', tr: '', pl: 'side', lecOpen: false, n: 0, go: 0, shut: new Set()};
-try { const j = JSON.parse(localStorage.getItem('d-reader') || 'null'); if (j) { if (j.lang) S.lang = j.lang; if (j.ar) S.ar = j.ar; if (j.am) S.am = j.am; if (j.tr) S.tr = j.tr; if (j.pl) S.pl = j.pl; } } catch (e) {}
-const savePrefs = () => { try { localStorage.setItem('d-reader', JSON.stringify({lang: S.lang, ar: S.ar, am: S.am, tr: S.tr, pl: S.pl})); } catch (e) {} };
+  am: 'whole', tr: '', pl: 'side', atr: '', lecOpen: false, n: 0, go: 0, shut: new Set()};
+try { const j = JSON.parse(localStorage.getItem('d-reader') || 'null'); if (j) { if (j.lang) S.lang = j.lang; if (j.ar) S.ar = j.ar; if (j.am) S.am = j.am; if (j.tr) S.tr = j.tr; if (j.pl) S.pl = j.pl; if (j.atr) S.atr = j.atr; } } catch (e) {}
+const savePrefs = () => { try { localStorage.setItem('d-reader', JSON.stringify({lang: S.lang, ar: S.ar, am: S.am, tr: S.tr, pl: S.pl, atr: S.atr})); } catch (e) {} };
 const hrefFor = u => '#by=' + encodeURIComponent(u.by) + '&note=' + encodeURIComponent(u.id);
 const lostHref = id => '#by=' + encodeURIComponent(id);
 // keep the hash in step with what is shown (no new history entry, no hashchange)
@@ -1542,6 +1549,7 @@ function openSheet(kind, btn){
   if (kind === 'aa') {
     title = 'Text';
     body = `<div class="set-g"><p class="cite" style="margin:0 0 8px">Commentary</p><div class="seg" role="group" aria-label="Commentary language">${langButtons()}</div></div>
+    ${isLecture() && S.lang !== 'orig' ? `<div class="set-g"><p class="cite" style="margin:0 0 8px">English of Aquinas</p><div class="seg" role="group" aria-label="English of Aquinas">${ATRS.map(x => `<button type="button" data-atr="${x.id}" aria-pressed="${atrNow() === x.id}">${esc(x.label)}</button>`).join('')}</div></div>` : ''}
     ${isLecture() ? `<div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle in this lecture</p><div class="seg" role="group" aria-label="Aristotle in this lecture">${amButtons()}</div></div>` : ''}
     <div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle above</p><div class="seg" role="group" aria-label="Aristotle above">${arButtons()}</div></div>
     <div class="set-g"><p class="cite" style="margin:0 0 8px">${langOf(CM[S.u.by]) === 'la' ? 'Latin' : 'Greek'} and English</p><div class="seg" role="group" aria-label="${langOf(CM[S.u.by]) === 'la' ? 'Latin' : 'Greek'} and English">${[['side', 'Side by side'], ['stack', 'One after the other']].map(([k, l]) => `<button type="button" data-pl="${k}" aria-pressed="${S.pl === k}">${l}</button>`).join('')}</div></div>`;
@@ -1575,7 +1583,7 @@ function trapBox(){ if (!$('sheet').hidden) return $('sheet'); if (compact() && 
 function render(scroll){
   // keep focus on a control that is redrawn (a language, Aristotle, translation or lecture choice), wherever it sits
   // (header, strip, passage, sheet), and keep it where it was on screen
-  const a = document.activeElement, kd = a && a.dataset && ['lang', 'ar', 'tr', 'am'].find(k => a.dataset[k]);
+  const a = document.activeElement, kd = a && a.dataset && ['lang', 'ar', 'tr', 'am', 'atr'].find(k => a.dataset[k]);
   const key = kd ? `[data-${kd}="${a.dataset[kd]}"]` : null, idx = key ? [...document.querySelectorAll(key)].indexOf(a) : -1, top0 = key ? a.getBoundingClientRect().top : 0;
   renderHeader();
   $('toc').innerHTML = tocHTML(false);
@@ -1647,6 +1655,7 @@ document.addEventListener('click', ev => {
   if (t.dataset.lang) { S.lang = t.dataset.lang; savePrefs(); render(false); return; }
   if (t.dataset.ar) { S.ar = t.dataset.ar; savePrefs(); render(false); return; }
   if (t.dataset.tr) { S.tr = t.dataset.tr; savePrefs(); render(false); syncHash(); return; }
+  if (t.dataset.atr) { S.atr = t.dataset.atr; savePrefs(); const y = lecKeep(); render(false); lecRestore(y); return; }
   if (t.dataset.pl) { S.pl = t.dataset.pl; savePrefs(); syncPl(); render(false); return; }
   if (t.dataset.am) { S.am = t.dataset.am; savePrefs(); S.pinOpen = pinStays(); syncHash(); const y = lecKeep(); render(false); lecRestore(y); return; }
   if (t.dataset.dv) { S.shut.has(t.dataset.dv) ? S.shut.delete(t.dataset.dv) : S.shut.add(t.dataset.dv); const id = t.dataset.dv, inSheet = !!t.closest('#sheet');

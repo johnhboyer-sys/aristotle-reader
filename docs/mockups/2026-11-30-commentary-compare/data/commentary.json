@@ -1129,13 +1129,16 @@
        "cuts": [
         {
          "la": "Rerum autem animatarum",
-         "en": "Now all living things"
+         "en": "Now all living things",
+         "fh": "Now living beings taken all together"
         },
         {
          "la": "Ad tradendum igitur",
-         "en": "To hand on a science"
+         "en": "To hand on a science",
+         "fh": "In conveying knowledge, therefore,"
         }
-       ]
+       ],
+       "fh": "In studying any class of things, it is first of all necessary, as the Philosopher says in the De Animalibus [I, 5], to consider separately what is common to the class as a whole, and afterwards what is proper to particular members of the class. Such is Aristotle’s method in First Philosophy; for at the beginning of the Metaphysics he investigates the common properties of being as such, and only then does he go on to the particular kinds of being. The reason for this procedure is that it saves frequent repetition.\n\nNow living beings taken all together form a certain class of being; hence in studying them the first thing to do is to consider what living things have in common, and afterwards what each has peculiar to itself. What they have in common is a life-principle or soul; in this they are all alike. In conveying knowledge, therefore, about living things one must first convey it about the soul as that which is common to them all. Thus when Aristotle sets out to treat of living things, he begins with the soul; after which, in subsequent books, he defines the properties of particular living beings."
       },
       {
        "n": 2,
@@ -1147,17 +1150,21 @@
        "cuts": [
         {
          "la": "Benevolum quidem reddit",
-         "en": "He makes him well disposed"
+         "en": "He makes him well disposed",
+         "fh": "The first object one achieves"
         },
         {
          "la": "Quae quidem tria Aristoteles",
-         "en": "Aristotle does all three"
+         "en": "Aristotle does all three",
+         "fh": "And all this Aristotle does here."
         },
         {
          "la": "Circa primum duo facit",
-         "en": "About the first he does two things"
+         "en": "About the first he does two things",
+         "fh": "Under the first point he explains"
         }
-       ]
+       ],
+       "fh": "In the present treatise on the soul we find, first, an Introduction: in which the author does the three things that should be done in any Introduction. For in writing an Introduction one has three objects in view: first, to gain the reader’s good will; secondly, to dispose him to learn; thirdly, to win his attention. The first object one achieves by showing the reader the value of the knowledge in question; the second by explaining the plan and divisions of the treatise; the third by warning him of its difficulties. And all this Aristotle does here. First, he points out the high value of the science he is introducing. Secondly, at <q data-t=\"inq\">We seek then</q>, he explains the plan of the treatise. Thirdly, at <q data-t=\"omn\">To ascertain anything reliable</q> he warns of its difficulty. Under the first point he explains, first the dignity of this science, and then, at <q data-t=\"vid1\">Indeed, an acquaintance</q>, its utility."
       },
       {
        "n": 3,
@@ -1169,13 +1176,16 @@
        "cuts": [
         {
          "la": "Inter bona autem",
-         "en": "Among goods, some"
+         "en": "Among goods, some",
+         "fh": "Now of good things some"
         },
         {
          "la": "In scientiis autem",
-         "en": "Among the sciences some"
+         "en": "Among the sciences some",
+         "fh": "Of the sciences some are practical"
         }
-       ]
+       ],
+       "fh": "As regards, then, the said dignity we should note that, while all knowledge is good and even honourable, one science can surpass another in this respect. All knowledge is obviously good because the good of anything is that which belongs to the fulness of being which all things seek after and desire; and man as man reaches fulness of being through knowledge. Now of good things some are just valuable, namely, those which are useful in view of some end—as we value a good horse because it runs well; whilst other good things are also honourable: namely, those that exist for their own sake; for we give honour to ends, not means. Of the sciences some are practical, others speculative; the difference being that the former are for the sake of some work to be done, while the latter are for their own sake. The speculative sciences are therefore honourable as well as good, but the practical are only valuable. Every speculative science is both good and honourable."
       },
       {
        "n": 4,
@@ -1187,9 +1197,11 @@
        "cuts": [
         {
          "la": "Sic ergo, si consideretur",
-         "en": "So if a science"
+         "en": "So if a science",
+         "fh": "Considering then science"
         }
-       ]
+       ],
+       "fh": "Yet even among the speculative sciences there are degrees of goodness and honourableness. Every science is valued first of all as a kind of activity, and the worth of any activity is reckoned in two ways: from its object and from its mode or quality. Thus building is a better activity than bed-making because its object is better. But where the activities are the same in kind, and result in the same thing, the quality alone makes a difference; if a building is better built it will be a better building. Considering then science, or its activity, from the point of view of the object, that science is nobler which is concerned with better and nobler things; but from the point of view of mode or quality, the nobler science is that which is more certain. One science, then, is reckoned nobler than another, either because it concerns better and nobler objects or because it is more certain."
       },
       {
        "n": 5,
@@ -1201,9 +1213,11 @@
        "cuts": [
         {
          "la": "Cuius ratio est",
-         "en": "The reason is that"
+         "en": "The reason is that",
+         "fh": null
         }
-       ]
+       ],
+       "fh": "Now there is this difference between sciences, that some excel in certainty and yet are concerned with inferior objects, while others with higher and better objects are nevertheless less certain. All the same, that science is the better which is about things; because, as the Philosopher observes in Book XI of the De Animalibus, we have a greater desire for even a little knowledge of noble and exalted things—even for a conjectural and probable sort of knowledge—than for a great and certain knowledge of inferior things. For the former is noble in itself and essential, but the latter only through its quality or mode."
       },
       {
        "n": 6,
@@ -1215,21 +1229,26 @@
        "cuts": [
         {
          "la": "Et hoc est quod dicit",
-         "en": "This is what he says"
+         "en": "This is what he says",
+         "fh": "This is what Aristotle means here"
         },
         {
          "la": "Sed altera scientia",
-         "en": "But one science is better"
+         "en": "But one science is better",
+         "fh": "And one science is better and nobler"
         },
         {
          "la": "Et dicit ",
-         "en": "He says "
+         "en": "He says ",
+         "fh": "He uses the term"
         },
         {
          "la": "In primis",
-         "en": "Among the first"
+         "en": "Among the first",
+         "fh": "As to the words"
         }
-       ]
+       ],
+       "fh": "Now this science of the soul has both merits. It has certainty; for everyone knows by experience that he has a soul which is his life-principle. Also it has a high degree of nobility; for among lower things the soul has a special nobility. This is what Aristotle means here when he says, <q data-t=\"not\">Holding as we do that knowledge</q>, i.e. speculative science, <q data-t=\"bon\">is good and honourable</q>. And one science is better and nobler than another in two ways: either, as we have seen, because it is more certain—hence he says <q data-t=\"cert\">more certain</q>,—or because it is about <q data-t=\"mel\">more excellent</q> things, i.e. things that are good in themselves, and <q data-t=\"mir\">more wonderful things</q>, i.e. things whose cause is unknown. <q data-t=\"utr\">For both these reasons</q>, he goes on to say, <q data-t=\"hist prim\">we give a primary place to an enquiry about the soul</q>. He uses the term <q data-t=\"hist\">enquiry</q> because he is going to discuss the soul in a general way, without attempting, in this treatise, a thorough examination of all its properties. As to the words <q data-t=\"prim\">a primary place</q>, if they are taken as applying to the whole of Natural Science, then they refer to superiority in dignity and not to priority in order; but if they refer to the science of living things only, they mean priority of order."
       },
       {
        "n": 7,
@@ -1241,17 +1260,21 @@
        "cuts": [
         {
          "la": "Quia si ad philosophiam",
-         "en": "If we look to first philosophy"
+         "en": "If we look to first philosophy",
+         "fh": "In First Philosophy it is impossible"
         },
         {
          "la": "Si vero attendatur",
-         "en": "If we look to moral"
+         "en": "If we look to moral",
+         "fh": "Again, as regards Moral Philosophy."
         },
         {
          "la": "Ad naturalem vero",
-         "en": "And it serves natural"
+         "en": "And it serves natural",
+         "fh": "So, too, it is useful"
         }
-       ]
+       ],
+       "fh": "Then, with <q data-t=\"vid1\">Indeed an acquaintance etc</q>., he gains the reader’s good will by showing the utility of this science. Some knowledge of the soul he says, would seem to be very useful in all the other sciences. It can be of considerable service to philosophy in general. In First Philosophy it is impossible to attain knowledge of the divine and highest causes except through what we can acquire by actualising our intellectual power; and if we knew nothing about the nature of this power we should know nothing about the immaterial substances, as the Commentator remarks à propos of Book XI of the Metaphysics. Again, as regards Moral Philosophy. We cannot master the science of morals unless we know the powers of the soul; thus in the Ethics the Philosopher assigns the virtues to the different powers. So, too, it is useful for the Natural Scientist, because many of the things he studies are animate things, all of whose movements originate in the soul: <q data-t=\"tamq princ\">for it is</q>, says Aristotle, <q data-t=\"tamq princ\">as it were, the principle of living things</q>: the phrase <q data-t=\"tamq\">as it were</q> does not express a comparison; it is descriptive."
       },
       {
        "n": 8,
@@ -1263,9 +1286,11 @@
        "cuts": [
         {
          "la": "Et in hoc est quaedam",
-         "en": "And here there is a difference"
+         "en": "And here there is a difference",
+         "fh": "But in the latter a diversity appears"
         }
-       ]
+       ],
+       "fh": "Next, at <q data-t=\"inq\">We seek then</q>, he states the plan of his treatise, saying that we are <q data-t=\"cons\">to consider</q>, i.e. by way of outward symptoms, and <q data-t=\"cogn\">to understand</q>, i.e. by way of demonstration, what the soul really is in its nature and essence; and then whatever qualities belong to it or affect it. But in the latter a diversity appears: for while some of the soul’s modifications, such as understanding and speculative knowledge, seem to belong to the soul of and in itself, others, such as pleasure and pain, the senses and imagination, though they depend on some soul or other, seem to be common to all animals."
       },
       {
        "n": 9,
@@ -1277,13 +1302,16 @@
        "cuts": [
         {
          "la": "Dicit ergo",
-         "en": "He says, then"
+         "en": "He says, then",
+         "fh": "He remarks, therefore,"
         },
         {
          "la": "Est ergo prima difficultas",
-         "en": "The first difficulty is"
+         "en": "The first difficulty is",
+         "fh": null
         }
-       ]
+       ],
+       "fh": "Then at <q data-t=\"omn\">To ascertain</q>, he introduces the difficulty of this study; and this from two points of view. It is hard, first, to know the essence of the soul, and secondly to know its accidents or characteristic qualities. As to the essence, there is a double difficulty: first, as to how it ought to be defined, and then as to the elements of the definition (this point comes at <q data-t=\"prim2\">Perhaps the first thing needed</q>).\n\nHe remarks, therefore, that while knowledge of the soul would be valuable, it is not easy to know just what the soul is. Now this is a difficulty in studying anything; for the question about substance and essence is common to the study of soul and of many other things; the first difficulty being that we do not know what method to use; for some say we should use deductive demonstration, others the method of elimination, others one of comparison. Aristotle himself preferred the method of comparison."
       },
       {
        "n": 10,
@@ -1295,9 +1323,11 @@
        "cuts": [
         {
          "la": "Illa ergo quae ingerunt",
-         "en": "What makes difficulty"
+         "en": "What makes difficulty",
+         "fh": "Hence, in formulating"
         }
-       ]
+       ],
+       "fh": "The second difficulty concerns the elements of the definition. A definition manifests a thing’s essence; and this cannot be grasped apart from the principles on which it depends. But different things have different principles, and it is hard to see which principle is involved in any particular thing. Hence, in formulating or seeking for a definition of soul we encounter three main difficulties: (a) concerning its essence; (b) concerning its parts; (c) concerning that necessary contribution to a definition which comes from knowing the soul’s accidental qualities."
       },
       {
        "n": 11,
@@ -1309,13 +1339,16 @@
        "cuts": [
         {
          "la": "Et si anima invenitur",
-         "en": "And if the soul is found"
+         "en": "And if the soul is found",
+         "fh": "And if soul is found"
         },
         {
          "la": "Est etiam quaestio",
-         "en": "There is also the question"
+         "en": "There is also the question",
+         "fh": "There is also the question"
         }
-       ]
+       ],
+       "fh": "As regards the essence of soul, there is a doubt about that which is the first thing to be looked for in defining anything, i.e. the genus to which it belongs. What is the genus of soul? Is it a substance or a quantity or a quality? And not only must we decide upon the ultimate genus, but also on the proximate one; thus we do not define man as a substance, but as an animal. And if soul is found to belong to the genus of substance we shall still have to decide whether it is actual or potential substance, since every genus can be regarded both as potential and as actual. Also, since substances are either composite or simple, we shall have to ask which is one or the other and whether it is divisible or indivisible. There is also the question whether all souls are of the same species or not; and if they are not, whether they are generically different or not. Again there is uncertainty as to what is to be included in the definition, some things being defined in terms of genus, some as species; hence the question whether we should define soul in terms of genus or as the specification of a species."
       },
       {
        "n": 12,
@@ -1327,13 +1360,16 @@
        "cuts": [
         {
          "la": "Platonici enim, qui",
-         "en": "The Platonists, who"
+         "en": "The Platonists, who",
+         "fh": "The Platonists, holding"
         },
         {
          "la": "Et propter hoc est quaestio",
-         "en": "Hence the question"
+         "en": "Hence the question",
+         "fh": "And this raises the question"
         }
-       ]
+       ],
+       "fh": "For some enquirers seem to have in view only the human soul. Among the earlier philosophers there were two opinions about soul. The Platonists, holding that universals existed separately as the Forms or Ideas that caused knowledge and being in individual things, maintained that there was a Soul-in-Itself which was the cause and ‘idea’ of particular souls and from which all that we find in these drew its origin. On the other hand were the Natural Philosophers who maintained that no universal substances existed in the real world, that the only real things were individuals. And this raises the question for us, whether we, like the Platonists, ought to look for one common idea of Soul; or rather, as the Natural Philosophers said, study this or that particular soul, e.g. of horse or man, or god. He says <q data-t=\"dei\">or god</q> because at that time men believed that the heavenly bodies were gods, and that they were alive."
       },
       {
        "n": 13,
@@ -1345,13 +1381,16 @@
        "cuts": [
         {
          "la": "Secundum autem quod est in rerum",
-         "en": "As it is in the nature of things"
+         "en": "As it is in the nature of things",
+         "fh": "As regards existence in the real world"
         },
         {
          "la": "Si autem accipiamus",
-         "en": "But if we take"
+         "en": "But if we take",
+         "fh": "But if we regard the nature"
         }
-       ]
+       ],
+       "fh": "However, Aristotle chose to seek a definition of both—of Soul in general and of each kind of soul. But when he says, on this point, that <q data-t=\"univ\">animal as universal is nothing real, or is secondary</q>, we must understand that one can speak of a ‘universal animal’ in two ways: either as universal, i.e. as one nature existing in, or predicated of, many individuals; or as animal. And both these aspects can be regarded either in relation to existence in the real world or as existing in the mind. As regards existence in the real world, Plato held that the universal animal did so exist and existed prior to particular animals; because, as has been said, he thought that there were universals and ideas with an independent existence. Aristotle, however, said that the universal as such had no real existence, and that if it was anything at all it came after the individual thing. But if we regard the nature of animals from a different point of view, i.e. not as a universal, then it is indeed something real, and it precedes the individual animal as the potential precedes the actual."
       },
       {
        "n": 14,
@@ -1363,13 +1402,16 @@
        "cuts": [
         {
          "la": "Et si sint partes potentiales",
-         "en": "And if they are potential parts"
+         "en": "And if they are potential parts",
+         "fh": "And if they are potencies"
         },
         {
          "la": "Et si primo debemus",
-         "en": "And if acts come before powers"
+         "en": "And if acts come before powers",
+         "fh": "And if we take the acts first"
         }
-       ]
+       ],
+       "fh": "Then, at <q data-t=\"ampl\">Further, if there are not many</q>, Aristotle touches on the difficulties that arise concerning the soul’s potentialities. For in the soul are ‘parts’ that exist as potencies: the intellectual and sensitive and vegetative ‘parts’. The question is whether these are different souls, as the Platonists liked to think (and even maintained), or are only potencies in the soul. And if they are potencies, we must further decide whether to enquire first into the potencies themselves, and then into their acts, or into the acts first and then the potencies—e.g. into the act of understanding before the intellect. And if we take the acts first, there is still the question whether the objects of these acts should be studied before the faculties, e.g. the sense-object before the sense-faculty or the thing understood before the understanding."
       },
       {
        "n": 15,
@@ -1381,17 +1423,21 @@
        "cuts": [
         {
          "la": "Sed quia principia essentialia",
-         "en": "But because the essential principles"
+         "en": "But because the essential principles",
+         "fh": null
         },
         {
          "la": "Et ideo difficile est",
-         "en": "So the difficulty is this"
+         "en": "So the difficulty is this",
+         "fh": "It would indeed be easier"
         },
         {
          "la": "Si quis ergo assignet",
-         "en": "So a definition that does not"
+         "en": "So a definition that does not",
+         "fh": "If, therefore, one were"
         }
-       ]
+       ],
+       "fh": "Next, at <q data-t=\"vid2\">Now it seems</q>, he states the difficulties that arise with regard to those accidental qualities which contribute to a definition of the soul. These are relevant here because a definition ought to reveal a thing’s accidental qualities, as well as its essential principles. If indeed the latter could be known and correctly defined there would be no need to define the former; but since the essential principles of things are hidden from us we are compelled to make use of accidental differences as indications of what is essential. Thus to be two-footed is not of the essence of anything, yet it helps to indicate an essence. By such accidental differences we are led towards knowledge of the essential ones. It would indeed be easier to grasp even what is accidental to the soul if we could only first understand its essence, just as in mathematics, it is a great help towards understanding that the angles of a triangle are equal to (two) right angles to know first what is meant by straight, curved and plane. Hence the difficulty of our present position. On the other hand a prior examination of the accidental factors is a considerable help towards knowing the essence, as has been said. If, therefore, one were to propose a definition from which no knowledge of the accidental attributes of the defined thing could be derived, such a definition would not be real, but abstract and hypothetical. But one from which a knowledge of the accidents flows is a real definition, based on what is proper and essential to the thing."
       }
      ],
      "div": {
