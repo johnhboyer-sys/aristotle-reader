@@ -524,7 +524,7 @@
    "lines": 44,
    "status": "excerpt",
    "orig": "Τὸ προοίμιον ἐγκώμιον ἔχει τῆς περὶ ψυχῆς θεωρίας καὶ προτροπὴν εἰς τὴν ταύτης γνῶσιν, μᾶλλον δὲ προτροπὴν μὲν τῶν σπουδαίων τε καὶ ἀξίων τῆς τοιαύτης θεωρίας, ἀποτροπὴν δὲ τῶν ἐναντίων τούτοις. δύο γὰρ θεὶς προοίμια δοκεῖ διὰ μὲν τοῦ ἑνὸς προτρέπειν, ἀποτρέπειν δὲ διὰ τοῦ λοιποῦ.\n\nεἰπὼν γὰρ ὅτι ἡ εἴδησις καλή ἐστι καὶ τιμία καὶ ὅτι τιμιωτάτη καὶ ἀκριβεστάτη ἡ περὶ ψυχῆς θεωρία, δοκεῖ πάντας ἀνθρώπους προτρέπειν ἐπὶ ταύτην· πάλιν δὲ εἰπὼν ὅτι πάντῃ δὲ πάντως χαλεπώτατόν ἐστι λαβεῖν τινα πίστιν περὶ αὐτῆς, ἀποτρέπειν δοκεῖ.\n\nὁ μὲν οὖν Ἀλέξανδρος, ὥς φησιν ὁ Πλούταρχος, … φησὶ γὰρ ἐλλιπῶς εἰρῆσθαι τῶν γὰρ καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες· ‘τί ὑπολαμβάνοντες;’ φησίν· ‘προσυπακουστέον οὖν καλήν τε καὶ τιμίαν εἶναι’. οὕτω μὲν οὖν ὁ Ἀλέξανδρος· οἱ δὲ Ἀττικοὶ ἐξηγηταὶ αὐτοφυέστερον ἐξηγήσαντο τοῦτο· τὴν γὰρ εἴδησιν, φασί, τῶν καλῶν καὶ τιμίων εἶναι ὑπολαμβάνομεν.\n\nἡ δὲ εἴδησις λέγεται τριχῶς· ἢ γὰρ ἡ ἐπιστήμη λέγεται εἴδησις, ὥς φησιν ὁ Πλάτων ἐν τῷ Φαίδωνι … ἢ πάλιν τὴν ὁλοσχερῆ καὶ παχυμερεστέραν γνῶσιν, ὥς φησιν αὐτὸς ἐν τοῖς Φυσικοῖς … ἢ τὴν κοινῶς ἐπὶ πάσης γνώσεως λεγομένην, ἣν καὶ ἐνταῦθα καὶ ἐν τοῖς Μετὰ τὰ φυσικὰ παρέλαβεν.",
-   "en": "The preface holds a praise of the study of the soul and an urging toward knowing it; or rather, it urges on those who are serious and worthy of such study, and turns away those who are not. For he seems to set down two prefaces, urging by the one and turning away by the other.\n\nHaving said that knowing is fine and honourable, and that the study of the soul is the most honourable and most exact, he seems to urge everyone toward it; but when he says again that “in every way it is most difficult to gain any assurance about it” (402a10), he seems to turn them away.\n\nAlexander, as Plutarch says, … says that “for, holding knowing among things fine and honourable” is stated elliptically: “holding what?” he says; “one must supply ‘to be fine and honourable’.” So Alexander. But the Attic exegetes took it more naturally: “we hold knowing to be among the fine and honourable things.”\n\n“Knowing” is said in three ways. Science is called knowing, as Plato says in the Phaedo (75d) … Or again the rough, coarser kind of cognition, as he himself says in the Physics (184a10) … Or the kind said in common of all cognition, which he has taken here and in the Metaphysics.",
+   "en": "The preface holds a praise of the study of the soul and an urging toward knowing it; or rather, it urges on those who are serious and worthy of such study, and turns away those who are not. For he seems to set down two prefaces, urging by the one and turning away by the other.\n\nHaving said that knowing is fine and honourable, and that the study of the soul is the most honourable and most exact, he seems to urge everyone toward it; but when he says again that “in every way it is most difficult to gain any assurance about it” (402a10), he seems to turn them away.\n\nAlexander, as Plutarch says, … says that “for, holding knowing among things fine and honourable” is stated elliptically: “holding what?” he says; “one must supply ‘to be fine and honourable’.” So Alexander. But the Attic exegetes took it more naturally: “we hold knowing to be among the fine and honourable things.”\n\n“Knowing” is said in three ways. Science is called knowing, as Plato says in the Phaedo (75d) … Or again the rough, coarser kind of cognition, as he himself says in the Physics (184a10) … Or the kind said in common of all cognition, which he has taken here and in the Metaphysics (980a21).",
    "reports": [
     {
      "of": "alexander",
@@ -559,13 +559,16 @@
      ]
     },
     {
-     "ref": "Plato, Phd. 75d"
+     "ref": "Plato, Phd. 75d",
+     "after": "ἐν τῷ Φαίδωνι"
     },
     {
-     "ref": "Phys. 184a10"
+     "ref": "Phys. 184a10",
+     "after": "ἐν τοῖς Φυσικοῖς"
     },
     {
-     "ref": "Meta. 980a21"
+     "ref": "Meta. 980a21",
+     "after": "ἐν τοῖς Μετὰ τὰ φυσικὰ"
     }
    ]
   },
@@ -1907,6 +1910,115 @@
      }
     ]
    }
+  }
+ },
+ "others": {
+  "Phys. 184a10": {
+   "work": "Physics",
+   "ed": "Ross (Oxford 1950)",
+   "tr": "Hardie and Gaye (Oxford 1930)",
+   "cited": [
+    "184a10"
+   ],
+   "lines": [
+    {
+     "loc": "184a10",
+     "gr": "Ἐπειδὴ τὸ εἰδέναι καὶ τὸ ἐπίστασθαι συμβαίνει περὶ πάσας"
+    },
+    {
+     "loc": "184a11",
+     "gr": "τὰς μεθόδους, ὧν εἰσὶν ἀρχαὶ ἢ αἴτια ἢ στοιχεῖα, ἐκ"
+    },
+    {
+     "loc": "184a12",
+     "gr": "τοῦ ταῦτα γνωρίζειν (τότε γὰρ οἰόμεθα γιγνώσκειν ἕκαστον,"
+    },
+    {
+     "loc": "184a13",
+     "gr": "ὅταν τὰ αἴτια γνωρίσωμεν τὰ πρῶτα καὶ τὰς ἀρχὰς τὰς"
+    },
+    {
+     "loc": "184a14",
+     "gr": "πρώτας καὶ μέχρι τῶν στοιχείων), δῆλον ὅτι καὶ τῆς περὶ"
+    },
+    {
+     "loc": "184a15",
+     "gr": "φύσεως ἐπιστήμης πειρατέον διορίσασθαι πρῶτον τὰ περὶ"
+    },
+    {
+     "loc": "184a16",
+     "gr": "τὰς ἀρχάς. πέφυκε δὲ ἐκ τῶν γνωριμωτέρων ἡμῖν ἡ ὁδὸς"
+    }
+   ],
+   "en": "When the objects of an inquiry, in any department, have principles, conditions, or elements, it is through acquaintance with these that knowledge, that is to say scientific knowledge, is attained. For we do not think that we know a thing until we are acquainted with its primary conditions or first principles, and have carried our analysis as far as its simplest elements. Plainly therefore in the science of Nature, as in other branches of study, our first task will be to try to determine what relates to its principles."
+  },
+  "Meta. 980a21": {
+   "work": "Metaphysics",
+   "ed": "Ross (Oxford 1953)",
+   "tr": "Ross (Oxford 1928)",
+   "cited": [
+    "980a21"
+   ],
+   "lines": [
+    {
+     "loc": "980a21",
+     "gr": "Πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει. σημεῖον δ’"
+    },
+    {
+     "loc": "980a22",
+     "gr": "ἡ τῶν αἰσθήσεων ἀγάπησις· καὶ γὰρ χωρὶς τῆς χρείας"
+    },
+    {
+     "loc": "980a23",
+     "gr": "ἀγαπῶνται δι’ αὑτάς, καὶ μάλιστα τῶν ἄλλων ἡ διὰ τῶν"
+    },
+    {
+     "loc": "980a24",
+     "gr": "ὀμμάτων. οὐ γὰρ μόνον ἵνα πράττωμεν ἀλλὰ καὶ μηθὲν"
+    },
+    {
+     "loc": "980a25",
+     "gr": "μέλλοντες πράττειν τὸ ὁρᾶν αἱρούμεθα ἀντὶ πάντων ὡς εἰπεῖν"
+    },
+    {
+     "loc": "980a26",
+     "gr": "τῶν ἄλλων. αἴτιον δ’ ὅτι μάλιστα ποιεῖ γνωρίζειν ἡμᾶς"
+    },
+    {
+     "loc": "980a27",
+     "gr": "αὕτη τῶν αἰσθήσεων καὶ πολλὰς δηλοῖ διαφοράς. φύσει"
+    }
+   ],
+   "en": "All men by nature desire to know. An indication of this is the delight we take in our senses; for even apart from their usefulness they are loved for themselves; and above all others the sense of sight. For not only with a view to action, but even when we are not going to do anything, we prefer seeing (one might say) to everything else. The reason is that this, most of all the senses, makes us know and brings to light many differences between things."
+  },
+  "Plato, Phd. 75d": {
+   "work": "Plato, Phaedo",
+   "ed": "Burnet (Oxford 1900)",
+   "tr": "Fowler (Loeb 1914)",
+   "cited": [],
+   "lines": [
+    {
+     "loc": "75d7",
+     "gr": "Καὶ εἰ μέν γε λαβόντες ἑκάστοτε μὴ ἐπιλελήσμεθα,"
+    },
+    {
+     "loc": "75d8",
+     "gr": "εἰδότας ἀεὶ γίγνεσθαι καὶ ἀεὶ διὰ βίου εἰδέναι· τὸ γὰρ"
+    },
+    {
+     "loc": "75d9",
+     "gr": "εἰδέναι τοῦτ’ ἔστιν, λαβόντα του ἐπιστήμην ἔχειν καὶ μὴ"
+    },
+    {
+     "loc": "75d10",
+     "gr": "ἀπολωλεκέναι· ἢ οὐ τοῦτο λήθην λέγομεν, ὦ Σιμμία, ἐπιστήμης"
+    },
+    {
+     "loc": "75d11",
+     "gr": "ἀποβολήν;"
+    }
+   ],
+   "en": "And if after acquiring it we have not, in each case, forgotten it, we must always be born knowing these things, and must know them throughout our life; for to know is to have acquired knowledge and to have retained it without losing it, and the loss of knowledge is just what we mean when we speak of forgetting, is it not, Simmias?"
   }
  }
 }

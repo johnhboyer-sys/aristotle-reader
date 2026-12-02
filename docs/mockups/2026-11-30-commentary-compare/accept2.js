@@ -286,6 +286,39 @@ check('D-R3', 'D: the quoted-line view marks only the words the note quotes (402
   return { ok: !bad.length && seen.length === 2, n: seen.length, detail: bad.join('; ') };
 });
 
+// Owner, 2026-12-02 (thread on Phys. 184a10): a reference to another work shows in the Greek as well as the English, and opens
+// the passage with a few lines round it, as a De anima reference does. Expected tags come from the data: every quote whose ref has
+// a passage in data.others, once in the Greek (where it names the work, q.after) and once in the English.
+check('D-Q1', 'D: a reference to another work is a tag in both columns and opens the passage, its Greek in the reading face', async () => {
+  const want = [];
+  data.notes.forEach(n => (n.quotes || []).forEach(q => { if ((data.others || {})[q.ref]) want.push({ note: n.id, by: n.by, q, o: data.others[q.ref], en: (n.en.match(/\(([^()]{1,30})\)/g) || []).some(m => q.ref.endsWith(m.slice(1, -1).trim())) }); }));
+  if (!want.length) return { ok: false, n: 0, detail: 'the data holds no reference to another work with its passage; nothing to examine' };
+  const bad = [], seen = [];
+  for (const dev of ['1440', 'iPhone 13']) for (const w of want) {
+    const p = await open(dev, 'D', `by=${w.by}&note=${w.note}&ar=both`);
+    const sel = `[data-test="quote-ref"][data-ref="${w.q.ref}"]`;
+    const cols = await p.$$eval(sel, xs => xs.map(x => (x.closest('[lang]') || {}).lang));
+    const need = (w.q.after ? ['grc'] : []).concat(w.en ? ['en'] : []);
+    need.forEach(l => { if (!cols.includes(l)) bad.push(`${dev} ${w.q.ref}: no tag in the ${l === 'grc' ? 'Greek' : 'English'}`); });
+    if (!(await act(p, sel, 400))) { bad.push(`${dev} ${w.q.ref}: no tag to open`); await p.done(); continue; }
+    const r = await p.evaluate(() => {
+      const ql = A2.q('[data-test="quoted-line"]').find(A2.shown); if (!ql) return { err: 'nothing opened' };
+      const g = ql.querySelector('[lang=grc] .gl');
+      return { t: A2.text(ql), f: g ? getComputedStyle(g).fontFamily : '' };
+    });
+    if (r.err) bad.push(`${dev} ${w.q.ref}: ${r.err}`);
+    else {
+      seen.push(`${dev} ${w.q.ref}`);
+      const g0 = w.o.lines[0].gr.normalize('NFC'), e0 = w.o.en.slice(0, 30);
+      if (!r.t.normalize('NFC').includes(g0)) bad.push(`${dev} ${w.q.ref}: its first line "${g0.slice(0, 30)}" not shown`);
+      if (!r.t.includes(e0)) bad.push(`${dev} ${w.q.ref}: its English "${e0}" not shown`);
+      if (!/^"?Literata/.test(r.f)) bad.push(`${dev} ${w.q.ref}: Greek set in ${r.f}`);
+    }
+    await p.done();
+  }
+  return { ok: !bad.length && seen.length === 2 * want.length, n: seen.length, detail: bad.length ? short(bad, 8) : seen.join(', ') };
+});
+
 async function smallType(pg, dev, hash, before, chartMin) {
   const p = await open(dev, pg, hash);
   if (before) await before(p);

@@ -69,3 +69,9 @@ In B, aq-5 to aq-7 open passage 1, because B's passages end at 402a13. B also la
 - Still failing, for the owner: D-P3, Foster–Humphries run n. 5 and n. 15 straight through where the draft cuts, so one after the other on an iPhone 13 their Latin runs 17 lines (an iPhone SE was over 13 in eight pieces before). D-X3, the lens's own words run to 99 characters against 80; "Any form of the word counts." is most of the excess.
 - Retired with B's chart: 24 B checks, each with its reason. B's other failures stay live for B's turn: B-F9, B-C6, and X-1 (accept.js: B's sticky chrome on phones).
 - Owner, 2026-12-02 ("Do your recs", on https://claude.ai/artifact/QQ7kA3A2j3nqu8oTY712cc): Foster and Humphries' English in n. 5 and n. 15 breaks at a semicolon where Aquinas's Latin turns (data/CHANGES.md), so no piece runs over 13 lines on an iPhone 13; and "Any form of the word counts." is cut from the lens, which brings its own words to 71 characters (D-X3 passes). D-P3 still fails on an iPhone SE: nine pieces run 14 to 16 lines in both translations. The ruling did not reach that.
+
+## 2026-12-02, references to other works (owner's comment on Phys. 184a10)
+
+He asked why the Physics tag was in the English only, and said these should open the quoted passage with its context in the sidebar. A reference to another work is now a tag in both columns. In the Greek it goes after the words that name the work (data `after`), because the excerpt cuts the quoted words. It opens the same panel or phone sheet as a De anima reference, with the work's Greek by line, the cited line's number in red, and the English, from `data.others` (see data/CHANGES.md). Check D-Q1 covers it and fails on a copy without the buttons or without the font fix.
+
+The panel's Greek was set in the interface face, whose polytonic accents float on phones (the De anima panel too). It is now in the reading face. Ten De anima lines in aristotle.lines are not NFC; they were left alone.

@@ -138,6 +138,7 @@ button.tr-name:focus-visible{outline:2px solid var(--ink);outline-offset:-6px}
 .nw{white-space:nowrap}
 .qpop .pk-h{margin:0 0 8px}
 .qs .gl{padding-left:0;text-indent:0}
+.qs [lang=grc]{font-family:var(--rd)}   /* the panel is set in the UI face, whose Greek floats its accents */
 .qs .gl .ln{position:static;display:inline;margin-right:8px}
 .qs .ens{padding:0;margin-top:8px}
 .qsp{text-decoration:underline dotted var(--red);text-decoration-thickness:1.5px;text-underline-offset:4px}
@@ -1156,11 +1157,14 @@ addEventListener('scroll', () => {
 
 /* ---------- quotations ---------- */
 const deAn = ref => (/^De an\.\s*(\d+[ab]\d+)$/.exec(ref) || [])[1] || null;
+// Owner, 2026-12-02: a reference to another work opens like a De anima one, the passage with a few lines round it (data.others)
+const OTH = D.others || {};
 function tagFor(ref, used){
   const own = deAn(ref);
   used.add(ref);
   const label = own || ref.replace(/^[A-Z][a-z]+,\s*/, '');
   if (own && lineAt(num(own))) return `<button class="ref" type="button" data-quote="${own}" data-test="quote-ref" data-ref="${own}" aria-label="Show De an. ${own}, the line quoted"><span class="rt">${esc(label)}</span></button>`;
+  if (OTH[ref]) return `<button class="ref" type="button" data-quote="${esc(ref)}" data-test="quote-ref" data-ref="${esc(ref)}" aria-label="Show ${esc(ref)}, the passage cited"><span class="rt">${esc(label)}</span></button>`;
   return `<span class="ref" title="${esc(ref)}"><span class="rt">${esc(label)}</span></span>`;
 }
 // a span held in the data, exact, is dotted; in the English a reference in brackets becomes a tag
@@ -1184,10 +1188,23 @@ function markOrig(text, quotes, used){
     const r = markSpan(h, q.orig);
     if (r.hit) { const e = '<span class="vh"> (end of quotation)</span></span>', i = r.html.indexOf(e) + e.length; h = r.html.slice(0, i) + tagFor(q.ref, used) + r.html.slice(i); }
   });
+  (quotes || []).forEach(q => {
+    if (q.orig || !q.after) return;
+    const x = esc(q.after), i = h.indexOf(x);
+    if (i >= 0) h = h.slice(0, i + x.length) + tagFor(q.ref, used) + h.slice(i + x.length);
+  });
   return h;
 }
 // the quoted lines of Aristotle, with the words the note quotes marked from the data's spans
+function otherHTML(q, stacked){
+  const o = OTH[q.ref], gr = S.ar !== 'en', en = S.ar !== 'gr';
+  let h = `<div class="qs" data-test="quoted-line"><p class="cite qkey">${esc(o.work)}${gr ? ', ' + esc(o.ed) : ''}${en ? `; English, ${esc(o.tr)}` : ''}</p><div class="pk${gr && en && !stacked ? '' : ' one'}">`;
+  if (gr) h += '<div lang="grc">' + o.lines.map(l => `<div class="gl${o.cited.includes(l.loc) ? ' cur' : ''}"><span class="ln">${esc(l.loc)}</span>${esc(l.gr)}</div>`).join('') + '</div>';
+  if (en) h += `<p class="ens">${esc(o.en)}</p>`;
+  return h + '</div></div>';
+}
 function quotedHTML(q, stacked){
+  if (OTH[q.ref]) return otherHTML(q, stacked);
   const loc = deAn(q.ref), spans = q.aristotle || [];
   const gr = S.ar !== 'en', en = S.ar !== 'gr';
   // dotted, and said for screen readers: the words the note takes over as Aristotle has them
@@ -1212,7 +1229,8 @@ function quotedHTML(q, stacked){
     : '<p class="ens">' + lines.map(({l, sp}) => mark(l.en, sp.map(x => x.en))).join('') + '</p>';
   return h + '</div></div>';
 }
-const quoteOf = loc => (S.u.note.quotes || []).find(q => deAn(q.ref) === loc);
+const quoteOf = loc => (S.u.note.quotes || []).find(q => deAn(q.ref) === loc || (OTH[q.ref] && q.ref === loc));
+const quoteCite = q => OTH[q.ref] ? q.ref : 'De an. ' + quoteRange(q);
 const quoteRange = q => { const a = q.aristotle; return a && a.length ? rng(a[0].loc, a[a.length - 1].loc) : deAn(q.ref); };
 // desktop: the quoted line opens in the side panel the lens uses (one at a time), beside the text, never over it
 function syncSide(){ document.body.classList.toggle('lens-on', !!S.lens || !$('qpop').hidden); }
@@ -1222,7 +1240,7 @@ function openQuote(btn){
   if (compact()) { openSheet('quote', btn); return; }
   if (S.lens) { S.lens = null; S.lensFrom = null; syncHash(); renderLens(); markLensWords(); }
   const p = $('qpop');
-  p.innerHTML = `<div class="pk-h"><h2 class="lab" id="qH" tabindex="-1">Quoted</h2><span class="cite">De an. ${esc(quoteRange(q))}</span><span class="sp"></span><button class="tx" type="button" id="qClose">Hide</button></div>${quotedHTML(q, true)}`;
+  p.innerHTML = `<div class="pk-h"><h2 class="lab" id="qH" tabindex="-1">Quoted</h2><span class="cite">${esc(quoteCite(q))}</span><span class="sp"></span><button class="tx" type="button" id="qClose">Hide</button></div>${quotedHTML(q, true)}`;
   p.hidden = false; syncSide();
   const r = btn.getBoundingClientRect();
   if (r.top < $('hdr').getBoundingClientRect().bottom + 60 || r.bottom > innerHeight - 20) btn.scrollIntoView({block: 'center'});
@@ -1562,7 +1580,7 @@ function openSheet(kind, btn){
   }
   if (kind === 'quote') {
     const q = quoteOf(S.quoted);
-    title = `Quoted: De an. ${quoteRange(q)}`; titleHTML = `Quoted: De an. ${bk(quoteRange(q))}`;
+    title = `Quoted: ${quoteCite(q)}`; titleHTML = OTH[q.ref] ? `Quoted: ${bk(q.ref)}` : `Quoted: De an. ${bk(quoteRange(q))}`;
     body = quotedHTML(q);
   }
   s.innerHTML = `<div class="sh-h"><h2 class="lab" id="shH">${titleHTML || esc(title)}</h2><button class="ib" type="button" id="sheetX" aria-label="Close">${CLOSE}</button></div>${body}`;
