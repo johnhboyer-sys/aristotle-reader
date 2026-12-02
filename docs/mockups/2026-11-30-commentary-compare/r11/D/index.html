@@ -834,11 +834,13 @@ function lecHTML(){
     const nd = nodeFor(p.n);
     (nd ? pathOf(nd) : []).forEach(x => { if (!shown.has(x)) { shown.add(x); h += divHead(x); } });
     h += `<div class="row" id="n-${p.n}" data-n="${p.n}"><span class="pnm">n. ${p.n}</span>`;
-    (compact() && two ? piecesOf(p) : [{la: p.la, en: p[enKey(p)]}]).forEach((pc, k, all) => {
-      if (all.length > 1) h += '<div class="pc">';
+    // on a phone every paragraph comes in pieces, one piece where the English runs straight through (Foster–Humphries, n. 5)
+    const cut = compact() && two;
+    (cut ? piecesOf(p) : [{la: p.la, en: p[enKey(p)]}]).forEach(pc => {
+      if (cut) h += '<div class="pc">';
       if (showO) h += `<p class="g" lang="la" data-test="note-orig">${rich(pc.la, true)}</p>`;
       if (showE) h += `<p class="e" lang="en" data-test="note-en">${rich(pc.en, !showO)}</p>`;
-      if (all.length > 1) h += '</div>';
+      if (cut) h += '</div>';
     });
     h += '</div>';
     // after the last paragraph of a unit, the other commentators on its lines, as D gives them under a note
@@ -1354,12 +1356,14 @@ function alsoHTML(u, inLecture){
 const LX = window.LENS || {ari: {}, lem: {}, forms: {}};
 const LITTLE = new Set('o kai de te gar men h oun ws ou mh an ana ean en eis ek kata peri pros dia dio epi upo para meta apo autos outos ekeinos os tis eimi alla ei oti oude mhde kan egw su hmeis umeis toinun ge dh eite outws ama pws pou'.split(' '));
 const WGROUP = ' role="group" aria-label="Aristotle\'s Greek. Choose a word to see where the commentators use it."';
+// the Greek commentators with text held here, in the data's order (so a fifth one has his row too)
+const LXBY = LIVE.filter(by => langOf(CM[by]) === 'grc' && unitsOf(by).some(u => u.orig && u.status !== 'lemma-only'));
 // the commentators' sentences, tokenised once: [{u, para, text, toks:[{i, j, lems}]}]
 let LXS = null;
 function lensSentences(){
   if (LXS) return LXS;
   LXS = [];
-  ['themistius', 'philoponus', 'simplicius'].forEach(by => unitsOf(by).forEach(u => {
+  LXBY.forEach(by => unitsOf(by).forEach(u => {
     if (!u.orig || u.status === 'lemma-only') return;
     u.orig.split(/\n\s*\n/).forEach((par, pi) => {
       const re = /[^.;··]+[.;··]*\s*/g; let m;
@@ -1421,14 +1425,16 @@ function renderLens(){
   const ss = lensSentences().filter(x => x.toks.some(t => t.lems.includes(id)));
   const mark = x => { let o = '', pos = 0; x.toks.forEach(t => { if (t.lems.includes(id)) { o += esc(x.text.slice(pos, t.i)) + `<mark class="lx">${esc(x.text.slice(t.i, t.j))}</mark>`; pos = t.j; } }); return o + esc(x.text.slice(pos)); };
   const head = (c, n, what) => `<h3 class="lx-c"><span class="sw" style="background:${esc(c.color || '#888')}" aria-hidden="true"></span><span class="lab">${esc(c.name)}</span> <span class="cite">${n ? `${n} ${n === 1 ? 'place' : 'places'}` : what}</span></h3>`;
-  ['themistius', 'philoponus', 'simplicius'].forEach(by => {
+  // each Open link is named by its place, so a list of them read out of order still tells them apart
+  const nth = (k, all) => all > 1 ? `, place ${k + 1} of ${all}` : '';
+  LXBY.forEach(by => {
     const c = CM[by]; if (!c) return;
     const mine = ss.filter(x => x.by === by), held = unitsOf(by).filter(u => u.orig && u.status !== 'lemma-only');
     const span = held.length ? rng(held[0].from, held.reduce((a, u) => u.t > a.t ? u : a).to) : '';
     h += `<section class="lx-s" data-test="lens-row" data-by="${by}">` + head(c, mine.length, `does not use it in the text held here${span ? ` (${span})` : ''}`);
-    mine.forEach(x => {
+    mine.forEach((x, k) => {
       const here = x.u === S.u, href = hrefFor(x.u) + '&para=' + x.para + '&w=' + encodeURIComponent(id);
-      h += `<div class="lx-e"><p class="lo-g" lang="grc">${mark(x)}</p><p class="cite lx-r"><span class="bk">${esc(rng(x.u.from, x.u.to))}</span> · ${esc(citeShort(x.u.note.cite))}${x.u.part ? `, part ${x.u.part}` : ''}${here ? ' · the note you are reading' : ''} <a href="${href}" data-lensgo="1" aria-label="Open ${esc(c.name)} on ${esc(rng(x.u.from, x.u.to))} at this place">Open</a></p></div>`;
+      h += `<div class="lx-e"><p class="lo-g" lang="grc">${mark(x)}</p><p class="cite lx-r"><span class="bk">${esc(rng(x.u.from, x.u.to))}</span> · ${esc(citeShort(x.u.note.cite))}${x.u.part ? `, part ${x.u.part}` : ''}${here ? ' · the note you are reading' : ''} <a href="${href}" data-lensgo="1" aria-label="Open ${esc(c.name)} on ${esc(rng(x.u.from, x.u.to))}${nth(k, mine.length)}">Open</a></p></div>`;
     });
     h += '</section>';
   });
@@ -1436,9 +1442,9 @@ function renderLens(){
   if (CM.aquinas) {
     h += `<section class="lx-s" data-test="lens-row" data-by="aquinas">` + head(CM.aquinas, aq.length, 'quotes no Latin for this word in lectio 1');
     if (aq.length) h += `<p class="cite lx-n">Aquinas read Aristotle in Moerbeke's Latin; marked is the Latin he quotes for <span lang="grc">${esc(w.w)}</span>.</p>`;
-    aq.forEach(x => {
+    aq.forEach((x, k) => {
       const u = unitOfPara(x.p.n);
-      h += `<div class="lx-e"><p class="lo-g" lang="la">${x.html}</p><p class="cite lx-r">In De an. I, l. 1, n. ${x.p.n} <a href="${hrefFor(u)}&n=${x.p.n}&w=${encodeURIComponent(id)}" data-lensgo="1" aria-label="Open Aquinas at n. ${x.p.n}">Open</a></p></div>`;
+      h += `<div class="lx-e"><p class="lo-g" lang="la">${x.html}</p><p class="cite lx-r">In De an. I, l. 1, n. ${x.p.n} <a href="${hrefFor(u)}&n=${x.p.n}&w=${encodeURIComponent(id)}" data-lensgo="1" aria-label="Open Aquinas at n. ${x.p.n}${nth(k, aq.length)}">Open</a></p></div>`;
     });
     h += '</section>';
   }
@@ -1615,7 +1621,12 @@ function go(){
   render(moved);
   let at = S.para && document.getElementById('para-' + S.para);
   if (at && at.previousElementSibling && at.previousElementSibling.classList.contains('notice')) at = at.previousElementSibling;
-  if (moved && !first) { const h1 = document.querySelector('#note h1'); if (h1) h1.focus({preventScroll: true}); }
+  // focus goes where the page goes: to the paragraph a link opened (the lens's Open), else to the heading
+  if (moved && !first) {
+    const gn = isLecture() ? (S.go || u.note.para || 1) : 0;
+    const to = at || (gn > 1 && $('n-' + gn)) || document.querySelector('#note h1');
+    if (to) { if (!to.matches('a,button,[tabindex]')) to.tabIndex = -1; to.focus({preventScroll: true}); }
+  }
   let back = 0;
   if (first && !at) { try { back = +sessionStorage.getItem(placeKey()) || 0; } catch (e) {} }
   if (back) document.fonts.ready.then(() => requestAnimationFrame(() => { scrollTo(0, back); pinCheck(); lecTrack(); }));

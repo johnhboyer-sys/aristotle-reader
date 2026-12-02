@@ -32,4 +32,4 @@ Codex writes `codex-review.md` here. If Chromium will not start inside Codex's s
 
 ## Running the tests
 
-`node accept.js r11` and `node accept2.js r11` (the second takes about 10 to 20 minutes and runs the first). On r11, 27 of 146 checks fail; most were written for the old lens, which the owner had rebuilt (see `r11/D/NOTES.md`).
+`node accept.js r11` and `node accept2.js r11` (the second takes about 10 to 20 minutes and runs the first). On r11, 6 of 128 checks fail and 27 are retired, each printed with its reason (see `r11/D/NOTES.md`, 2026-12-02).

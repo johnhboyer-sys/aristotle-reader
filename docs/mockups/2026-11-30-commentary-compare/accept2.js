@@ -12,7 +12,8 @@
 //     lemma-match (strip words highlighted as matching the lemma), lemma-variant (lemma words that differ from the text shown),
 //     also ("Also on" section), also-row (one per commentator or reported reader, data-by="<id>"), also-note (each note entry, a link),
 //     lens (the lens panel or sheet), lens-top (the lens's fixed top), lens-row (one per commentator, data-by="<id>"),
-//     lens-open (each word button under the note, data-word="<Greek word>"), lens-words (the block holding those buttons),
+//     (since 2026-11-30 the lens opens from any Greek word of Aristotle, a button .wd with data-lens="<line>.<word>";
+//     its links to the notes are a[data-lensgo]; the old hooks lens-open and lens-words are gone with the word buttons),
 //     ar-menu (the control opening the "Aristotle above" choices, if they are behind one), ar-choice (each choice),
 //     contents (the contents list), contents-button (phone), text-button (phone text settings), sheet (the phone sheet),
 //     skip-link, notice, next-note (link to the next note of the same commentator), more-lines ("2 lines before and after").
@@ -57,7 +58,6 @@ data.notes.forEach(n => {
   if (n.parts) n.parts.forEach((pt, k) => UNITS.push({ id: `${n.id}-p${k + 1}`, by: n.by, status: n.status, text: k === 0 ? !!n.orig : !!pt.orig, lemma: n.lemma }));
   else UNITS.push({ id: n.id, by: n.by, status: n.status, text: n.status !== 'lemma-only' && !!(n.orig || n.en), lemma: n.lemma });
 });
-const STATUS = Object.fromEntries(UNITS.map(u => [u.id, u.status]));
 const TEXTUNITS = UNITS.filter(u => u.text);
 const NAME = Object.fromEntries(data.commentators.map(c => [c.id, c.name]));
 
@@ -79,9 +79,15 @@ const LEG = {
 };
 const T = (pg, name) => `[data-test="${name}"]` + (LEGACY && LEG[pg][name] ? `, ${LEG[pg][name]}` : '');
 const lineSel = loc => `[data-test="passage-line"][data-line="${loc}"]` + (LEGACY ? `, #psg .gl[data-line="${num(loc)}"]` : '');
-const pickSel = loc => `[data-test="line-pick"][data-line="${loc}"]` + (LEGACY ? `, .rcb[data-line="${num(loc)}"]` : '');
-const barSel = id => `[data-test="bar"][data-note-id="${id}"]` + (LEGACY ? `, [data-bar="${id}"]` : '');
-const wordSel = w => `[data-test="lens-open"][data-word="${w}"]` + (LEGACY ? `, #note .wb[data-lens="${w}"]` : '');
+// The lens was rebuilt on 2026-11-30 (thread dff726e8): any Greek word of Aristotle opens it, each a button .wd keyed
+// by line and word (data-lens="402a1.5"); there are no word buttons under the note any more. The three words the
+// checks use, by where they stand in the text: εἴδησιν 402a1, ἀκρίβειαν 402a2, ἱστορίαν 402a4.
+const LENSKEY = { 'εἴδησις': '402a1.5', 'ἀκρίβεια': '402a2.5', 'ἱστορία': '402a4.0' };
+const wordSel = w => LEGACY ? `#note .wb[data-lens="${w}"]` : `${T('D', 'strip')} .wd[data-lens="${LENSKEY[w]}"]`;
+const LENSW = LEGACY ? '#note .wb' : `${T('D', 'strip')} .wd[data-lens]`;   // any word in the strip that opens the lens
+// checks retired because what they test is gone at the owner's word; printed, never counted as passed
+const retired = [];
+const retire = (id, title, why) => retired.push({ id, title, why });
 const cmSel = v => `[data-test="cm-choice"][data-value="${v}"]` + (LEGACY ? `, [data-set="cm"][data-val="${v}"]` : '');
 const curSel = '[data-note-id]:not([data-test="bar"])[data-current="true"]:not([data-test="bar"])' + (LEGACY ? ', .note.cur' : '');
 
@@ -177,6 +183,11 @@ async function open(dev, pg, hash, o = {}) {
 }
 // tap on a phone, click on desktop; false if nothing to act on
 async function act(p, sel, wait = 400) {
+  // a word of the strip on a phone: the strip is folded until opened (owner, 2026-12-01), so open it first
+  if (/\.wd\[data-lens/.test(sel) && !(await p.locator(sel).filter({ visible: true }).count())) {
+    const bar = p.locator(':is(#pkBar, #pinBar)[aria-expanded="false"]').filter({ visible: true }).first();
+    if (await bar.count()) { p._touch ? await bar.tap().catch(() => {}) : await bar.click().catch(() => {}); await p.waitForTimeout(300); }
+  }
   const loc = p.locator(sel).filter({ visible: true }).first();
   if (!(await loc.count())) return false;
   await loc.scrollIntoViewIfNeeded({ timeout: 3000 }).catch(() => {});
@@ -194,6 +205,7 @@ function variant(name, mutate) {
   fs.rmSync(root, { recursive: true, force: true });
   fs.mkdirSync(path.join(root, 'data'), { recursive: true });
   fs.cpSync(path.join(HILL, round), path.join(root, round), { recursive: true });
+  fs.cpSync(path.join(HILL, 'data'), path.join(root, 'data'), { recursive: true });   // lens.js and the rest; the commentary is rewritten below
   const d = JSON.parse(JSON.stringify(data)); mutate(d);
   fs.writeFileSync(path.join(root, 'data/commentary.json'), JSON.stringify(d));
   fs.writeFileSync(path.join(root, 'data/commentary.js'), 'window.DATA = ' + JSON.stringify(d) + ';\n');
@@ -234,7 +246,7 @@ check('D-R1', 'D desktop: sticky header and strip cover at most 30% once scrolle
     const p = await open(dev, 'D', 'by=philoponus&note=phil-1');
     let ok = true;
     if (st === 'quote') ok = await act(p, `[data-test="quote-ref"][data-ref="402a10"]`);
-    if (st === 'lens') ok = await act(p, T('D', 'lens-open'));
+    if (st === 'lens') ok = await act(p, LENSW);
     if (st === 'more') ok = await act(p, T('D', 'more-lines'));
     if (!ok) { bad.push(`${dev} ${st}: control not found`); await p.done(); continue; }
     await p.evaluate(() => scrollTo(0, 600)); await p.waitForTimeout(450);
@@ -291,20 +303,41 @@ async function smallType(pg, dev, hash, before, chartMin) {
 }
 for (const dev of PHONES) check('D-R4', `D [${dev}]: no text under 12.5px (note, tags, Reports, lens open, word buttons)`, async () => {
   const a = await smallType('D', dev, 'by=philoponus&note=phil-1');
-  const b = await smallType('D', dev, 'by=philoponus&note=phil-1', p => act(p, T('D', 'lens-open'), 500));
+  let lensOpen = false;
+  const b = await smallType('D', dev, 'by=philoponus&note=phil-1', async p => { lensOpen = await act(p, LENSW, 500) && !!(await has(p, T('D', 'lens'))); });
   const small = [...new Set(a.small.concat(b.small))];
-  return { ok: !small.length, n: a.n + b.n, detail: `${a.n + b.n} text nodes; ` + short(small, 6) };
+  return { ok: lensOpen && !small.length, n: a.n + b.n, detail: `${a.n + b.n} text nodes${lensOpen ? '' : '; the lens did not open'}; ` + short(small, 6) };
 });
 
-for (const dev of ['iPhone 13', 'iPhone SE']) check(dev === 'iPhone 13' ? 'D-R6' : 'D-P3', `D [${dev}]: no Greek block runs more than 13 lines before its English`, async () => {
+// Rewritten 2026-12-02. Owner, 2026-12-01: on phones each paragraph (Aquinas's in the pieces its cuts make) sets its
+// Greek or Latin and its English side by side by default, or one after the other, chosen in Aa (kept as pl).
+// Side by side, every commentator's English starts level with its text. One after the other, the old limit holds
+// for the commentator in hand, Aquinas (owner, 2026-12-02: one commentator at a time; the others wait).
+const AQUNIT = TEXTUNITS.find(u => u.by === 'aquinas');
+const D_PAGES = [...new Map(TEXTUNITS.map(u => [u.by === 'aquinas' ? 'aquinas' : u.id, u])).values()];
+for (const dev of ['iPhone 13', 'iPhone SE']) check('D-R6', `D [${dev}]: side by side (the default), each paragraph's English starts level with its Greek or Latin, beside it (every note)`, async () => {
   const bad = []; let n = 0;
-  for (const u of TEXTUNITS) {
+  for (const u of D_PAGES) {
     const p = await open(dev, 'D', `by=${u.by}&note=${u.id}&cm=both`);
-    const ls = await p.evaluate(s => A2.q(s).map(g => Math.round(A2.lines(g))), T('D', 'note-orig'));
-    n += ls.length; const m = Math.max(0, ...ls); if (m > 13) bad.push(`${u.id} ${m} lines`);
+    const r = await p.evaluate(([o, e]) => A2.q(o).map(g => {
+      const en = g.nextElementSibling; if (!en || !en.matches(e)) return 'no English beside it';
+      const a = g.getBoundingClientRect(), b = en.getBoundingClientRect();
+      return Math.abs(a.top - b.top) > 2 ? `English starts ${Math.round(b.top - a.top)}px lower` : a.right > b.left + 1 ? 'English below, not beside' : '';
+    }), [T('D', 'note-orig'), T('D', 'note-en')]);
+    n += r.length; const f = r.filter(Boolean); if (f.length) bad.push(`${u.id}: ${f.length} of ${r.length} (${f[0]})`);
     await p.done();
   }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} Greek/Latin blocks; ` + short(bad, 8) };
+  return { ok: n > 0 && !bad.length, n, detail: `${n} paragraphs or pieces; ` + short(bad, 6) };
+});
+for (const dev of ['iPhone 13', 'iPhone SE']) check('D-P3', `D [${dev}]: one after the other, no piece of Aquinas runs more than 13 lines of Latin before its English`, async () => {
+  const p = await open(dev, 'D', `by=aquinas&note=${AQUNIT.id}&cm=both`, { init: () => localStorage.setItem('d-reader', JSON.stringify({ pl: 'stack' })) });
+  const r = await p.evaluate(([o, e]) => A2.q(o).map(g => {
+    const en = g.nextElementSibling, row = g.closest('[data-n]');
+    return { n: row ? row.dataset.n : '?', l: Math.round(A2.lines(g)), below: !!en && en.matches(e) && en.getBoundingClientRect().top >= g.getBoundingClientRect().bottom - 1 };
+  }), [T('D', 'note-orig'), T('D', 'note-en')]);
+  await p.done();
+  const bad = r.filter(x => x.l > 13).map(x => `n. ${x.n}: ${x.l} lines`).concat(r.filter(x => !x.below).map(x => `n. ${x.n}: English not below its Latin`));
+  return { ok: r.length > 0 && !bad.length, n: r.length, detail: `${r.length} pieces; ` + short(bad, 8) };
 });
 
 check('D-R7', 'D: a Bekker number in the note heading is set in the interface face (them-1-p1, "On 402a1–4")', async () => {
@@ -342,20 +375,18 @@ check('D-C2', 'D: "Also on" lists the commentator\'s own overlapping notes (phil
   return { ok: !!r && r.some(h => /note=phil-2\b/.test(h)), n: r ? r.length : 0, detail: r ? `${r.length} links; phil-2 ${r.some(h => /note=phil-2\b/.test(h)) ? '' : 'not '}among them` : 'no Also on section' };
 });
 
-async function lensRow(p, by) {
-  return p.evaluate(([rowS, by, name]) => {
-    const rows = A2.q(rowS);
-    const row = rows.find(r => r.dataset.by === by) || rows.find(r => A2.text(r).toLowerCase().startsWith(name.toLowerCase()));
-    return row ? A2.text(row) : null;
-  }, [T('D', 'lens-row'), by, NAME[by]]);
-}
-check('D-C3', 'D lens: a row with nothing to show says so plainly (ἱστορία, Philoponus)', async () => {
+// Rewritten 2026-12-02 for the new lens: a commentator's row lists the sentences where he uses the word; with none,
+// one line says so and names the lines of his text held here, so the claim reaches no further than the text.
+const NOUSE = /does not use it in the text held here \(\d{3}[ab]\d+(–[ab]?\d+)?\)/i;
+check('D-C3', 'D lens: a row with nothing to show says so in one line naming the lines held, and shows no entries (ἱστορία: Themistius and Philoponus; Simplicius and Aquinas use it)', async () => {
   const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
   const ok1 = await act(p, wordSel('ἱστορία'), 500);
-  const t = ok1 ? await lensRow(p, 'philoponus') : null;
+  const rows = ok1 ? await p.evaluate(s => A2.q(s).map(r => ({ by: r.dataset.by, t: A2.text(r), k: r.querySelectorAll('.lx-e').length })), T('D', 'lens-row')) : [];
   await p.done();
-  const ok = !!t && /excerpt/i.test(t) && !/No passage on this word in the text held here/i.test(t);
-  return { ok, n: t ? 1 : 0, detail: t ? `row reads "${t.slice(0, 110)}"` : 'lens or row not found' };
+  const bad = [];
+  for (const by of ['themistius', 'philoponus']) { const r = rows.find(x => x.by === by); if (!r) bad.push(`${by}: no row`); else if (!NOUSE.test(r.t) || r.k) bad.push(`${by} reads "${r.t.slice(0, 90)}", ${r.k} entries`); }
+  for (const by of ['simplicius', 'aquinas']) { const r = rows.find(x => x.by === by); if (!r) bad.push(`${by}: no row`); else if (!r.k || /does not use|quotes no/i.test(r.t)) bad.push(`${by}: ${r.k} entries, reads "${r.t.slice(0, 60)}"`); }
+  return { ok: rows.length > 0 && !bad.length, n: rows.length, detail: rows.length ? short(bad, 4) : 'lens or rows not found' };
 });
 
 check('D-C4', 'D: changing commentator opens his note on the current note\'s first line', async () => {
@@ -375,12 +406,15 @@ check('D-C4', 'D: changing commentator opens his note on the current note\'s fir
 check('D-F1', 'D desktop: choosing "Aristotle above" by keyboard keeps focus on the control and the page still', async () => {
   const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
   await p.evaluate(() => scrollTo(0, 300)); await p.waitForTimeout(200);
-  const y0 = await p.evaluate(() => scrollY);
   const menu = p.locator(T('D', 'ar-menu')).filter({ visible: true }).first();
   if (await menu.count()) { await menu.focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(250); }
   const before = await p.evaluate(s => A2.text(A2.q1(s)), T('D', 'strip'));
   const picked = await p.evaluate(s => { const c = A2.q(s).find(b => b.getAttribute('aria-pressed') !== 'true' && b.getAttribute('aria-checked') !== 'true'); if (!c) return false; c.setAttribute('data-a2pick', '1'); c.focus(); return true; }, T('D', 'ar-choice'));
   if (!picked) { await p.done(); return { ok: false, n: 0, detail: 'no Aristotle-above choice found' }; }
+  // measured once focus is on the choice: the choices now sit in the strip, and reaching one by Tab scrolls it into
+  // view, as any focus does; the check is that choosing it moves nothing (rewritten 2026-12-02)
+  await p.waitForTimeout(150);
+  const y0 = await p.evaluate(() => scrollY);
   await p.keyboard.press(' '); await p.waitForTimeout(400);
   const r = await p.evaluate(([m, c, s]) => { const a = document.activeElement; return { y: scrollY, onCtl: !!a && a !== document.body && (a.matches(m) || a.matches(c)), act: a ? a.tagName + '#' + a.id : 'none', changed: A2.text(A2.q1(s)) }; }, [T('D', 'ar-menu'), T('D', 'ar-choice'), T('D', 'strip')]);
   await p.done();
@@ -412,7 +446,7 @@ check('D-F2', 'D desktop: no menu roles without menu keys (role=menu and ArrowDo
 
 check('D-F3', 'D desktop: Enter on a word button puts focus in the lens; Escape closes it and returns focus to the button', async () => {
   const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
-  const b = p.locator(T('D', 'lens-open')).filter({ visible: true }).first();
+  const b = p.locator(LENSW).filter({ visible: true }).first();
   if (!(await b.count())) { await p.done(); return { ok: false, n: 0, detail: 'no word button' }; }
   await b.evaluate(e => e.setAttribute('data-a2word', '1'));
   await b.focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
@@ -425,7 +459,7 @@ check('D-F3', 'D desktop: Enter on a word button puts focus in the lens; Escape 
 
 check('D-F4', 'D phone: contents, commentator, text and lens sheets keep focus inside while open (14 Tabs)', async () => {
   const bad = [], seen = [];
-  for (const [name, opener, box] of [['contents', T('D', 'contents-button'), T('D', 'sheet')], ['commentators', '[data-test="commentators"]', T('D', 'sheet')], ['text', T('D', 'text-button'), T('D', 'sheet')], ['lens', T('D', 'lens-open'), T('D', 'lens')]]) {
+  for (const [name, opener, box] of [['contents', T('D', 'contents-button'), T('D', 'sheet')], ['commentators', '[data-test="commentators"]', T('D', 'sheet')], ['text', T('D', 'text-button'), T('D', 'sheet')], ['lens', LENSW, T('D', 'lens')]]) {
     const p = await open('iPhone 13', 'D', 'by=philoponus&note=phil-1');
     if (!(await act(p, opener, 450))) { bad.push(`${name}: opener not found`); await p.done(); continue; }
     if (!(await has(p, box))) { bad.push(`${name}: no open sheet`); await p.done(); continue; }
@@ -486,7 +520,7 @@ check('D-F7', 'D desktop: the first Tab reaches a visible "Skip to the note" lin
 check('D-F8', 'D desktop: one h1, and an h2 for the strip, "Also on", the contents and the lens', async () => {
   const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
   const r1 = await p.evaluate(([s, a, c]) => ({ h1: A2.q('h1').length, strip: A2.q(`:is(${s}) h2`).length, also: A2.q(`:is(${a}) h2`).length, toc: A2.q(`:is(${c}) h2`).length }), [T('D', 'strip'), T('D', 'also'), T('D', 'contents')]);
-  await act(p, T('D', 'lens-open'), 400);
+  await act(p, LENSW, 400);
   const lens = await p.evaluate(l => A2.q(`:is(${l}) h2`).length, T('D', 'lens'));
   await p.done();
   const ok = r1.h1 === 1 && r1.strip >= 1 && r1.also >= 1 && r1.toc >= 1 && lens >= 1;
@@ -554,20 +588,53 @@ for (const dev of ['iPhone 13', 'iPhone SE']) check('D-U1', `D [${dev}]: "Also o
   return { ok: n > 0 && !bad.length, n, detail: bad.length ? bad.join('; ') : all.join(' | ') };
 });
 
-check('D-U2', 'D phone: the contents sheet has one heading', async () => {
+// Rewritten 2026-12-02: the contents now heads each chapter's notes with the chapter (an h3 inside the list). Those
+// head groups of the list; the sheet itself still has one heading.
+check('D-U2', 'D phone: the contents sheet has one heading of its own; any others head groups of entries inside its list', async () => {
   const p = await open('iPhone 13', 'D', 'by=philoponus&note=phil-1');
   const ok1 = await act(p, T('D', 'contents-button'), 400);
-  const r = ok1 ? await p.evaluate(s => { const sh = A2.q1(s); if (!sh) return null; const hs = new Set(A2.q('h1,h2,h3,h4,[role=heading]', sh)); A2.q('*', sh).forEach(e => { if (getComputedStyle(e).textTransform === 'uppercase' && A2.text(e) && !e.closest('a,button')) hs.add(e.closest('h1,h2,h3,h4,[role=heading]') || e); }); return [...hs].map(A2.text); }, T('D', 'sheet')) : null;
+  const r = ok1 ? await p.evaluate(s => {
+    const sh = A2.q1(s); if (!sh) return null;
+    const hs = new Set(A2.q('h1,h2,h3,h4,[role=heading]', sh));
+    A2.q('*', sh).forEach(e => { if (getComputedStyle(e).textTransform === 'uppercase' && A2.text(e) && !e.closest('a,button')) hs.add(e.closest('h1,h2,h3,h4,[role=heading]') || e); });
+    const all = [...hs];
+    return { top: all.filter(h => !h.closest('li')).map(A2.text), group: all.filter(h => h.closest('li')).map(h => { const nx = h.closest('li').nextElementSibling; return { t: A2.text(h), heads: !!nx && !!nx.querySelector('a[href]') }; }) };
+  }, T('D', 'sheet')) : null;
   await p.done();
-  return { ok: !!r && r.length === 1, n: r ? r.length : 0, detail: r ? `headings: ${r.map(x => '"' + x.slice(0, 30) + '"').join(', ')}` : 'contents sheet not opened' };
+  const ok = !!r && r.top.length === 1 && r.group.every(g => g.heads);
+  return { ok, n: r ? r.top.length + r.group.length : 0, detail: r ? `sheet: ${r.top.map(x => '"' + x.slice(0, 30) + '"').join(', ')}; groups: ${r.group.map(g => '"' + g.t.slice(0, 24) + '"' + (g.heads ? '' : ' (no entries under it)')).join(', ') || 'none'}` : 'contents sheet not opened' };
 });
 
-check('D-U3', 'D lens: "Editor\'s summary" is said once, not before every entry', async () => {
-  const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
-  await act(p, wordSel('εἴδησις'), 400);
-  const r = await p.evaluate(s => { const l = A2.q1(s); return l ? (A2.text(l).match(/editor/gi) || []).length : null; }, T('D', 'lens'));
-  await p.done();
-  return { ok: r != null && r <= 1, n: r == null ? 0 : 1, detail: r == null ? 'lens not open' : `"editor" ${r} times` };
+// Rewritten 2026-12-02. Owner, 2026-11-30 (thread dff726e8): the lens gives the commentators' own sentences, no
+// summary of ours. Each entry must be a sentence of the text held (his notes; Aquinas's Latin), with the word marked.
+const HELD = (() => {
+  const flat = s => (s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ');
+  const out = {};
+  data.notes.forEach(n => { out[n.by] = (out[n.by] || '') + ' ' + flat(n.orig) + ' ' + (n.parts || []).map(pt => flat(pt.orig)).join(' '); });
+  const L = data.lectures && data.lectures.aquinas && data.lectures.aquinas.lectio[1];
+  if (L) out.aquinas = (out.aquinas || '') + ' ' + L.paras.map(p => flat(p.la)).join(' ');
+  return out;
+})();
+check('D-U3', 'D lens: every entry is a sentence of the commentator\'s own text held here, in his Greek or Latin, with the word marked; no editor\'s summary (εἴδησις, ἀκρίβεια, ἱστορία)', async () => {
+  const bad = []; let n = 0;
+  for (const w of Object.keys(LENSKEY)) {
+    const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
+    if (!(await act(p, wordSel(w), 400))) { bad.push(`${w}: no word to open it`); await p.done(); continue; }
+    const r = await p.evaluate(([s, row]) => {
+      const L = A2.q1(s); if (!L) return null;
+      return { ed: /editor|summary/i.test(A2.text(L)), es: A2.q('.lx-e', L).map(e => { const t = e.querySelector('[lang="grc"],[lang="la"]'), rw = e.closest(row); return { by: rw ? rw.dataset.by : '', t: t ? t.textContent.replace(/\s+/g, ' ').trim() : '', mark: !!(t && t.querySelector('mark')) }; }) };
+    }, [T('D', 'lens'), T('D', 'lens-row')]);
+    await p.done();
+    if (!r) { bad.push(`${w}: lens not open`); continue; }
+    n += r.es.length;
+    if (r.ed) bad.push(`${w}: speaks of an editor or a summary`);
+    r.es.forEach(e => {
+      if (!e.t) bad.push(`${w} ${e.by}: an entry with no Greek or Latin`);
+      else if (!e.mark) bad.push(`${w} ${e.by}: "${e.t.slice(0, 30)}" has no word marked`);
+      else if (!(HELD[e.by] || '').includes(e.t)) bad.push(`${w} ${e.by}: "${e.t.slice(0, 40)}" is not in his text held here`);
+    });
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} entries; ` + short(bad, 4) };
 });
 
 async function borders(pg, dev, hash) {
@@ -619,7 +686,7 @@ for (const pg of ['D', 'B']) check(pg === 'D' ? 'D-U5' : 'B-U10', `${pg}: underl
 
 check('D-U6', 'D [iPhone SE]: the lens\'s fixed top takes at most 25% of the screen', async () => {
   const p = await open('iPhone SE', 'D', 'by=philoponus&note=phil-1');
-  const ok1 = await act(p, T('D', 'lens-open'), 450);
+  const ok1 = await act(p, LENSW, 450);
   const r = ok1 ? await p.evaluate(s => { const l = A2.q1(s); if (!l) return null; let h = 0; A2.q('*', l).forEach(e => { const cs = getComputedStyle(e); if (cs.position === 'sticky' || cs.position === 'fixed') h = Math.max(h, e.getBoundingClientRect().height); }); return { h: Math.round(h), H: innerHeight }; }, T('D', 'lens')) : null;
   await p.done();
   return { ok: !!r && r.h <= 0.25 * r.H, n: r ? 1 : 0, detail: r ? `${r.h}px of ${r.H}` : 'lens not opened' };
@@ -644,12 +711,7 @@ for (const pg of ['D', 'B']) check(pg === 'D' ? 'D-U7' : 'B-R3', `${pg}: all tex
   return { ok: n > 0 && !bad.size, n, detail: `${n} text nodes; ` + short([...bad], 5) };
 });
 
-check('D-P1', 'D [iPhone SE]: each word button keeps its line tag, at 12.5px or more', async () => {
-  const p = await open('iPhone SE', 'D', 'by=philoponus&note=phil-1');
-  const r = await p.evaluate(s => A2.q(s).map(b => { const t = A2.texts(b).find(x => /\b(402)?a\d+\b/.test(x.n.data)); return t ? parseFloat(getComputedStyle(t.e).fontSize) : 0; }), T('D', 'lens-open'));
-  await p.done();
-  return { ok: r.length > 0 && r.every(x => x >= 12.5), n: r.length, detail: `${r.length} word buttons; tag sizes ${r.map(x => x ? x + 'px' : 'hidden').join(', ')}` };
-});
+retire('D-P1', 'D [iPhone SE]: each word button keeps its line tag, at 12.5px or more', 'the word buttons and their line tags went with the old lens (thread dff726e8); the words of the strip open the lens now, and D-R4 measures their type');
 
 check('D-P2', 'D [iPhone 13]: the next note is one tap from the end of the text, before "Also on"', async () => {
   const p = await open('iPhone 13', 'D', 'by=philoponus&note=phil-1');
@@ -662,23 +724,26 @@ check('D-P2', 'D [iPhone 13]: the next note is one tap from the end of the text,
   return { ok: !!r && r.before && r.gap <= 300, n: r ? 1 : 0, detail: r ? `next-note link ${r.before ? 'before' : 'after'} "Also on", ${r.gap}px below the end of the text` : 'no next-note link or no text' };
 });
 
-check('D-H1', 'D lens: no "does not use the word" where he uses another form (ἀκρίβεια, Aquinas: certior)', async () => {
+// Rewritten 2026-12-02 for the new lens: Aquinas's row gives the places where he quotes Moerbeke's Latin for the word.
+check('D-H1', 'D lens: where Aquinas quotes Moerbeke\'s Latin for a word, his row gives the place with the Latin marked, not "quotes no Latin" (ἀκρίβεια: certitudo, n. 6)', async () => {
   const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
   await act(p, wordSel('ἀκρίβεια'), 400);
-  const t = await lensRow(p, 'aquinas'); await p.done();
-  return { ok: !!t && !/does not use/i.test(t), n: t ? 1 : 0, detail: t ? `Aquinas row: "${t.slice(0, 90)}"` : 'row not found' };
+  const r = await p.evaluate(s => { const row = A2.q(s).find(x => x.dataset.by === 'aquinas'); if (!row) return null; return { t: A2.text(row), marks: [...row.querySelectorAll('.lx-e mark')].map(m => m.textContent), hrefs: [...row.querySelectorAll('a[href]')].map(a => a.getAttribute('href')) }; }, T('D', 'lens-row'));
+  await p.done();
+  const ok = !!r && !/quotes no Latin|does not use/i.test(r.t) && r.marks.some(m => /certitudin/i.test(m)) && r.hrefs.some(h => /[#&]n=6\b/.test(h));
+  return { ok, n: r ? 1 : 0, detail: r ? `marked ${r.marks.join(', ') || 'nothing'}; links ${r.hrefs.map(h => (/n=\d+/.exec(h) || [''])[0]).join(', ')}; reads "${r.t.slice(0, 60)}"` : 'no Aquinas row' };
 });
 
-check('D-H2', 'D lens: "does not use" lines speak of the excerpt, not "here"', async () => {
+check('D-H2', 'D lens: every "does not use" line keeps to the text held here and names its lines (εἴδησις, ἀκρίβεια, ἱστορία)', async () => {
   const rows = [];
-  for (const w of ['εἴδησις', 'ἀκρίβεια', 'ἱστορία']) {
+  for (const w of Object.keys(LENSKEY)) {
     const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
     await act(p, wordSel(w), 400);
-    rows.push(...await p.evaluate(s => A2.q(s).map(A2.text).filter(t => /does not use|not use the word|no form of/i.test(t)), T('D', 'lens-row')));
+    rows.push(...await p.evaluate(s => A2.q(s).map(A2.text).filter(t => /does not use|not use the word|no form of|quotes no/i.test(t)), T('D', 'lens-row')));
     await p.done();
   }
-  const bad = rows.filter(t => !/excerpt/i.test(t));
-  return { ok: rows.length > 0 && !bad.length, n: rows.length, detail: `${rows.length} such rows; ` + short(bad.map(t => '"' + t.slice(0, 60) + '"'), 3) };
+  const bad = rows.filter(t => !NOUSE.test(t) && !/quotes no Latin for this word in lectio \d+/i.test(t));
+  return { ok: rows.length >= 4 && !bad.length, n: rows.length, detail: `${rows.length} such rows (4 expected: Themistius on εἴδησις and ἱστορία, Philoponus on ἀκρίβεια and ἱστορία); ` + short(bad.map(t => '"' + t.slice(0, 70) + '"'), 3) };
 });
 
 check('D-H3', 'D: a fifth live commentator fits (test data: list, "Also on", lens; 390 and 1440)', async () => {
@@ -707,11 +772,17 @@ check('D-H3', 'D: a fifth live commentator fits (test data: list, "Also on", len
   return { ok: n > 0 && !bad.length, n, detail: short(bad, 6) };
 });
 
-check('D-H4', 'D: Themistius parts say the division is the editors\', not his (them-1-p2)', async () => {
+// Rewritten 2026-12-02. Owner (thread e07c6682): that the parts of Themistius's paraphrase are ours, not his, is said
+// once, in the contents, and not again in the head of each part.
+check('D-H4', 'D: that Themistius\'s parts are ours, not his, is said once, in the contents, and not in the note head (them-1-p2, 1440)', async () => {
   const p = await open('1440', 'D', 'by=themistius&note=them-1-p2');
-  const t = await p.evaluate(s => A2.text(A2.q1(s)), T('D', 'note-head')); await p.done();
-  const ok = /division/i.test(t) && /\b(ours|editors?['’]?)\b/i.test(t) && !/this reader/i.test(t);
-  return { ok, n: t ? 1 : 0, detail: `head reads "${t.slice(0, 140)}"` };
+  const r = await p.evaluate(([c, h]) => {
+    const toc = A2.q1(c), head = A2.q1(h), says = t => (t.match(/parts? (below )?(are|is) ours|editors?['’] division|division is (ours|the editors)/gi) || []).length;
+    return { toc: toc ? says(A2.text(toc)) : null, head: head ? A2.text(head) : null, page: says(document.body.innerText) };
+  }, [T('D', 'contents'), T('D', 'note-head')]);
+  await p.done();
+  const ok = r.toc === 1 && r.page === 1 && r.head != null && !/\bours\b|editor|division/i.test(r.head);
+  return { ok, n: r.toc == null ? 0 : 1, detail: `said ${r.toc} times in the contents, ${r.page} on the page; head reads "${(r.head || '').slice(0, 90)}"` };
 });
 
 check('D-H5', 'D: a reported reader\'s row cannot be read as a citation of his source (phil-2, Alexander)', async () => {
@@ -808,14 +879,7 @@ check('D-X1', 'D: no instruction sentence about red tags and dotted text', async
   return { ok: !/Red tags/i.test(t) && /\S/.test(t), n: 1, detail: /Red tags/i.test(t) ? 'the sentence is there' : '' };
 });
 
-check('D-X2', 'D: the word buttons carry at most a one-word label, and "on one word" is said at most once with the lens open', async () => {
-  const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
-  const pre = await p.evaluate(s => { const w = A2.q1(s); if (!w) return null; const c = w.cloneNode(true); c.querySelectorAll('button').forEach(b => b.remove()); return A2.text(c); }, T('D', 'lens-words'));
-  await act(p, T('D', 'lens-open'), 400);
-  const k = (await p.evaluate(() => document.body.innerText)).match(/on one word/gi) || [];
-  await p.done();
-  return { ok: pre != null && pre.length <= 30 && k.length <= 1, n: pre == null ? 0 : 1, detail: pre == null ? 'no word-button block' : `label "${pre.slice(0, 80)}" (${pre.length} characters); "on one word" ${k.length} times` };
-});
+retire('D-X2', 'D: the word buttons carry at most a one-word label, and "on one word" is said at most once with the lens open', 'the block of word buttons and its label went with the old lens (thread dff726e8); D-X3 still bounds the lens\'s own words');
 
 check('D-X3', 'D lens: everything in the lens besides the commentator rows, the word buttons and Close is at most 80 characters (εἴδησις; 1440 and iPhone SE) (tightened r8)', async () => {
   const bad = []; let n = 0;
@@ -828,6 +892,157 @@ check('D-X3', 'D lens: everything in the lens besides the commentator rows, the 
     n++; if (t.length > 80) bad.push(`${dev}: ${t.length} characters: "${t.slice(0, 120)}"`);
   }
   return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
+});
+
+/* ---------- Aquinas, lecture 1: the commentator in hand (added 2026-12-02) ----------
+   Owner, 2026-12-02: finish the book view for De anima one commentator at a time, Aquinas first. These checks hold
+   his division to his own words and the lines, and the page to the rulings of 2026-12-01 and 12-02. */
+const LECT = data.lectures && data.lectures.aquinas && data.lectures.aquinas.lectio && data.lectures.aquinas.lectio[1];
+const ALINES = data.aristotle.lines;
+const lineAt2 = loc => ALINES.find(l => l.loc === loc);
+const lnIdx = loc => ALINES.findIndex(l => l.loc === loc);
+// the line after: by the text where both lines are in it, else by number (403a2 → 403a3; a column ends at a line the text holds)
+const nextLine = (a, b) => lnIdx(a) >= 0 && lnIdx(b) >= 0 ? lnIdx(b) === lnIdx(a) + 1 : num(b) === num(a) + 1;
+const NORM = w => w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ς/g, 'σ').replace(/[’'ʼ]/g, '');
+const WORDS = s => (String(s).replace(/<[^>]+>/g, ' ').match(/[\p{L}\p{M}’ʼ']+/gu) || []).map(NORM);
+const DNODES = []; if (LECT) (function walk(n, parent, depth) { DNODES.push({ n, parent, depth }); (n.kids || []).forEach(k => walk(k, n, depth + 1)); })(LECT.div, null, 0);
+const PARA = n => LECT.paras.find(p => p.n === n);
+const deepest = n => DNODES.filter(x => (x.n.go || []).includes(n)).sort((a, b) => b.depth - a.depth)[0];
+// where a part's Greek starts in its first line: 0 for the line's first word
+const startAt = nd => { const l = lineAt2(nd.from), ts = l ? WORDS(l.gr) : [], ws = WORDS(nd.start || ''); return ws.length ? ts.findIndex((t, i) => ws.every((w, j) => ts[i + j] === w)) : 0; };
+const sameRun = (a, b, k = 6) => { const s = new Set(); for (let i = 0; i + k <= a.length; i++) s.add(a.slice(i, i + k).join(' ')); for (let i = 0; i + k <= b.length; i++) if (s.has(b.slice(i, i + k).join(' '))) return b.slice(i, i + k).join(' '); return ''; };
+
+check('DATA-div', 'data: Aquinas\'s division tiles the lines with no gap or overlap, each part starting at a word of its line, each paragraph inside the parts it expounds; and the owner\'s ruling holds (the second difficulty from 402a20, n. 10; its first part from 402a23, n. 11)', async () => {
+  if (!LECT) return { ok: false, n: 0, detail: 'no lecture in the data' };
+  const bad = []; let n = 0;
+  for (const { n: nd } of DNODES) {
+    if (!nd.from || nd.lectio) continue;
+    n++;
+    if (nd.start && startAt(nd) < 0) bad.push(`${nd.id}: "${nd.start}" is not in ${nd.from}`);
+    (nd.go || []).forEach(k => { const p = PARA(k); if (!p) bad.push(`${nd.id}: n. ${k} is not in the lecture`); else if (p.from && (num(p.from) < num(nd.from) || num(p.to) > num(nd.to))) bad.push(`${nd.id} (${nd.from}–${nd.to}): n. ${k} runs ${p.from}–${p.to}, outside it`); });
+    const ks = nd.kids || []; if (!ks.length) continue;
+    const k0 = ks[0];
+    if (k0.from !== nd.from) {
+      // lines before the first subpart must be the part's own paragraphs' (n. 10 on 402a20–22, before 402a23)
+      const own = (nd.go || []).map(PARA).filter(p => p && p.from === nd.from && nextLine(p.to, k0.from));
+      if (!own.length) bad.push(`${nd.id}: starts ${nd.from}, its first part ${k0.from}, and no paragraph of its own covers the lines between`);
+    }
+    if (ks[ks.length - 1].to !== nd.to) bad.push(`${nd.id}: ends ${nd.to}, its last part ${ks[ks.length - 1].to}`);
+    for (let i = 1; i < ks.length; i++) {
+      const a = ks[i - 1], b = ks[i];
+      if (b.from === a.to) { if (!(startAt(b) > 0)) bad.push(`${a.id}/${b.id} share ${b.from}, but ${b.id} starts at its first word`); }
+      else if (!nextLine(a.to, b.from)) bad.push(`${a.id} ends ${a.to}, ${b.id} starts ${b.from}: ${num(b.from) > num(a.to) ? 'a gap' : 'an overlap'}`);
+    }
+  }
+  LECT.paras.forEach(p => { if (p.n > 1 && !p.from) bad.push(`n. ${p.n} has no lines`); if (p.from && (lnIdx(p.from) < 0 || lnIdx(p.to) < 0)) bad.push(`n. ${p.n} (${p.from}–${p.to}) runs outside the passage`); });
+  const node = id => (DNODES.find(x => x.n.id === id) || {}).n || {};
+  const intr = node('intr'), gen = node('gen');
+  if (intr.from !== '402a20' || !(intr.go || []).includes(10)) bad.push(`ruling: the second difficulty should start at 402a20 with n. 10; it starts ${intr.from} with n. ${(intr.go || []).join(', ')}`);
+  if (gen.from !== '402a23' || !(gen.go || []).includes(11)) bad.push(`ruling: its first part should start at 402a23 with n. 11; it starts ${gen.from}`);
+  return { ok: n > 0 && !bad.length, n, detail: `${n} parts; ` + short(bad, 6) };
+});
+
+check('D-A1', 'D Aquinas, the whole passage (1440): every Greek word of 402a1–403a2 once, in order; Smith\'s English once, in order; each sentence of Moerbeke\'s Latin once', async () => {
+  const p = await open('1440', 'D', 'by=aquinas&note=aq-1&n=1');
+  const r = await p.evaluate(() => {
+    const w = document.getElementById('wholeP'); if (!w) return null;
+    const txt = sel => A2.q(sel, w).map(e => { const c = e.cloneNode(true); c.querySelectorAll('.ln, .vh').forEach(x => x.remove()); return c.textContent; }).join(' ');
+    return { secs: A2.q('.wsec', w).length, gr: txt('.wsec [lang="grc"] .gl'), en: txt('.wsec .ens:not(.moer)') };
+  });
+  let la = null;
+  if (r && await act(p, '#wholeP [data-ar="la"]', 400)) la = await p.evaluate(() => A2.q('#wholeP .moer').map(e => e.textContent).join(' ').replace(/\s+/g, ' '));
+  await p.done();
+  if (!r) return { ok: false, n: 0, detail: 'no whole passage' };
+  const bad = [];
+  const cmp = (name, got, want) => {
+    if (got.join(' ') === want.join(' ')) return;
+    let i = 0; while (i < got.length && got[i] === want[i]) i++;
+    bad.push(`${name}: ${got.length} words for ${want.length}; differs at word ${i + 1}: shows "${got.slice(i, i + 5).join(' ')}", text has "${want.slice(i, i + 5).join(' ')}"`);
+  };
+  const span = ALINES.slice(lnIdx('402a1'), lnIdx('403a2') + 1);
+  cmp('Greek', WORDS(r.gr), WORDS(span.map(l => l.gr).join(' ')));
+  cmp('English', WORDS(r.en), WORDS(span.map(l => l.en).join(' ')));
+  if (la == null) bad.push('Latin: no Latin choice in the whole passage');
+  else LECT.moerbeke.forEach(m => { const t = m.t.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(), k = la.split(t).length - 1; if (k !== 1) bad.push(`Latin ${m.from}–${m.to} shown ${k} times: "${t.slice(0, 40)}"`); });
+  return { ok: !bad.length, n: r.secs, detail: `${r.secs} sections; ` + short(bad, 4) };
+});
+
+// Owner, 2026-12-01 (thread 300d69fa): in the lecture the strip is folded until the reader opens it, and opened shows
+// only the paragraph's lines, at most a third of the screen. Where a paragraph's first or last line is shared with
+// another part of the division, the strip cuts it at the word where that part begins, in the Greek and in Smith.
+check('D-A2', 'D Aquinas strip (1440, 1024): folded on arrival; opened, it shows the paragraph\'s lines, cited with its number, in at most a third of the screen (n. 3–15)', async () => {
+  const bad = []; let n = 0;
+  for (const dev of ['1440', '1024']) for (const pa of LECT.paras.filter(x => x.from && lnIdx(x.to) - lnIdx(x.from) < 14)) {
+    const p = await open(dev, 'D', `by=aquinas&note=aq-1&n=${pa.n}`);
+    const f = await p.evaluate(() => { const b = document.getElementById('pinBar'); return b ? { open: b.getAttribute('aria-expanded'), body: A2.q('#pin .gl').length } : null; });
+    if (!f) { bad.push(`${dev} n. ${pa.n}: no strip`); await p.done(); continue; }
+    if (f.open !== 'false' || f.body) bad.push(`${dev} n. ${pa.n}: not folded on arrival`);
+    await act(p, '#pinBar', 350);
+    const o = await p.evaluate(() => ({ h: document.getElementById('pin').getBoundingClientRect().height, H: innerHeight, ln: A2.q('#pin .gl .ln').map(A2.text), cite: A2.text(A2.q1('#pin .pk-h .cite')) }));
+    await p.done(); n++;
+    const want = lnIdx(pa.to) - lnIdx(pa.from) + 1;
+    if (o.ln.length !== want || o.ln[0] !== pa.from) bad.push(`${dev} n. ${pa.n}: shows ${o.ln.length} lines from ${o.ln[0] || 'none'}, wants ${want} from ${pa.from}`);
+    if (!new RegExp(`n\\. ${pa.n}\\b`).test(o.cite)) bad.push(`${dev} n. ${pa.n}: cited "${o.cite}"`);
+    if (o.h > o.H / 3 + 1) bad.push(`${dev} n. ${pa.n}: ${Math.round(o.h)}px of ${o.H}`);
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} paragraphs opened; ` + short(bad, 6) };
+});
+
+check('D-A3', 'D Aquinas strip (1440): where two parts of the division share a line, neighbouring paragraphs\' strips show no Greek or English twice (n. 6/7, 7/8, 8/9, 9/10, 14/15)', async () => {
+  const pairs = [];
+  for (let i = 1; i < LECT.paras.length; i++) { const a = LECT.paras[i - 1], b = LECT.paras[i]; if (a.from && b.from && a.to === b.from && deepest(a.n) && deepest(b.n) && deepest(a.n).n !== deepest(b.n).n) pairs.push([a.n, b.n]); }
+  const strip = async k => {
+    const p = await open('1440', 'D', `by=aquinas&note=aq-1&n=${k}`);
+    await act(p, '#pinBar', 350);
+    const r = await p.evaluate(() => { const t = sel => A2.q(sel).map(e => { const c = e.cloneNode(true); c.querySelectorAll('.ln').forEach(x => x.remove()); return c.textContent; }).join(' '); return { gr: t('#pin .gl'), en: t('#pin .ens') }; });
+    await p.done(); return r;
+  };
+  const bad = [], seen = {};
+  for (const [a, b] of pairs) {
+    seen[a] = seen[a] || await strip(a); seen[b] = seen[b] || await strip(b);
+    const g = sameRun(WORDS(seen[a].gr), WORDS(seen[b].gr), 3), e = sameRun(WORDS(seen[a].en), WORDS(seen[b].en), 5);
+    if (!WORDS(seen[a].gr).length || !WORDS(seen[b].gr).length) bad.push(`n. ${a}/${b}: a strip shows no Greek`);
+    if (g) bad.push(`n. ${a}/${b}: Greek "${g}" in both`);
+    if (e) bad.push(`n. ${a}/${b}: English "${e}" in both`);
+  }
+  return { ok: pairs.length >= 5 && !bad.length, n: pairs.length, detail: `${pairs.length} pairs: ${pairs.map(x => x.join('/')).join(', ')}; ` + short(bad, 4) };
+});
+
+// Owner, 2026-12-02: Foster and Humphries' English beside the draft, theirs first; the choice is kept.
+const OPEN6 = s => WORDS(s).slice(0, 6).join(' ');
+check('D-A4', 'D Aquinas English: Foster–Humphries on arrival, Draft on choosing it, every paragraph; the choice survives a reload (1440; iPhone 13 through Aa)', async () => {
+  const bad = []; let n = 0;
+  const rows = p => p.evaluate(e => [...document.querySelectorAll('#note .row[data-n]')].map(r => { const x = r.querySelector(e); if (!x) return { n: +r.dataset.n, t: '' }; const c = x.cloneNode(true); c.querySelectorAll('.bkm, .vh').forEach(y => y.remove()); return { n: +r.dataset.n, t: c.textContent }; }), T('D', 'note-en'));
+  const want = (key, got, label, dev) => got.forEach(r => { const pa = PARA(r.n), w = pa && OPEN6(pa[key] || pa.en); n++; if (!pa || OPEN6(r.t) !== w) bad.push(`${dev} ${label} n. ${r.n}: "${OPEN6(r.t)}", wants "${w}"`); });
+  for (const dev of ['1440', 'iPhone 13']) {
+    const p = await open(dev, 'D', 'by=aquinas&note=aq-1&n=1');
+    const pressed = await p.evaluate(() => (A2.q('[data-atr][aria-pressed="true"]')[0] || {}).dataset);
+    if (dev === '1440' && (!pressed || pressed.atr !== 'fh')) bad.push(`${dev}: Foster–Humphries not chosen on arrival`);
+    want('fh', await rows(p), 'arrival', dev);
+    if (dev !== '1440' && !(await act(p, T('D', 'text-button'), 400))) { bad.push(`${dev}: no Aa`); await p.done(); continue; }
+    if (!(await act(p, '[data-atr="draft"]', 400))) { bad.push(`${dev}: no Draft choice`); await p.done(); continue; }
+    if (dev !== '1440') await p.keyboard.press('Escape');
+    want('en', await rows(p), 'Draft', dev);
+    await p.reload(); await p.waitForTimeout(600);
+    want('en', await rows(p), 'Draft after reload', dev);
+    await p.done();
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} paragraphs read; ` + short(bad, 5) };
+});
+
+check('D-A5', 'D Aquinas on a phone (iPhone 13): each paragraph comes in the pieces its cuts make for the English shown, every piece with Latin and English (both translations)', async () => {
+  const bad = []; let n = 0;
+  for (const key of ['fh', 'en']) {
+    const p = await open('iPhone 13', 'D', 'by=aquinas&note=aq-1&n=1', key === 'en' ? { init: () => localStorage.setItem('d-reader', JSON.stringify({ atr: 'draft' })) } : {});
+    const r = await p.evaluate(([o, e]) => [...document.querySelectorAll('#note .row[data-n]')].map(row => ({ n: +row.dataset.n, pcs: [...row.querySelectorAll('.pc')].map(pc => ({ la: A2.text(pc.querySelector(o) || document.createElement('p')), en: A2.text(pc.querySelector(e) || document.createElement('p')) })) })), [T('D', 'note-orig'), T('D', 'note-en')]);
+    await p.done();
+    r.forEach(x => {
+      const pa = PARA(x.n), want = (pa.cuts || []).filter(c => c[key] != null).length + 1; n++;
+      if (x.pcs.length !== want) bad.push(`${key} n. ${x.n}: ${x.pcs.length} pieces, wants ${want}`);
+      x.pcs.forEach((pc, i) => { if (!pc.la || !pc.en) bad.push(`${key} n. ${x.n} piece ${i + 1}: ${pc.la ? '' : 'no Latin '}${pc.en ? '' : 'no English'}`); });
+    });
+  }
+  return { ok: n > 0 && !bad.length, n, detail: `${n} paragraphs; ` + short(bad, 5) };
 });
 
 /* =====================================================================
@@ -923,33 +1138,9 @@ check('B-C1', 'B [iPhone 13]: two notes on the same line are read against each o
   return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
 });
 
-check('B-C2', 'B [iPhone 13]: picking a line answers "who comments on it" first, within 300px under the bar', async () => {
-  const p = await open('iPhone 13', 'B', 'by=philoponus&note=phil-1');
-  const ok1 = await act(p, pickSel('402a2'), 600);
-  const chosen = ['Themistius', 'Philoponus', 'Simplicius'];
-  const r = ok1 ? await p.evaluate(([s, leg]) => {
-    let w = A2.q1(s); if (!w && leg) w = A2.q1(leg);
-    if (!w) return null;
-    const sb = A2.stickyBottom(), r = w.getBoundingClientRect();
-    const firstNote = A2.q('[data-note-id]:not([data-test="bar"])').find(n => A2.top(n) > scrollY + sb);
-    return { t: A2.text(w), off: Math.round(r.top - sb), beforeNotes: !firstNote || A2.top(firstNote) >= A2.top(w) };
-  }, [T('B', 'who-list'), LEGACY ? `#g-${num('402a2')} .st` : null]) : null;
-  await p.done();
-  if (!r) return { ok: false, n: 0, detail: ok1 ? 'no who-list shown' : 'no line button for 402a2' };
-  const miss = chosen.filter(c => !r.t.includes(c));
-  return { ok: !miss.length && r.off >= -2 && r.off <= 300 && r.beforeNotes, n: 1, detail: `list ${r.off}px under the bars, ${r.beforeNotes ? 'before' : 'after'} note text; missing ${miss.join(', ') || 'none'}` };
-});
+retire('B-C2', 'B [iPhone 13]: picking a line answers "who comments on it" first, within 300px under the bar', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it measured the who-list under the chart bar. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-C3', 'B [iPhone 13]: every chart bar label shows a range or citation, not a bare arrow (passages 1–4)', async () => {
-  const bad = []; let n = 0;
-  for (const k of [1, 2, 3, 4]) {
-    const p = await open('iPhone 13', 'B', `p=${k}&c=themistius,philoponus,simplicius,aquinas&from=phil-1`);
-    const r = await p.evaluate(() => A2.q('[data-test="bar-label"]').map(A2.text));
-    n += r.length; r.filter(t => !/\d|¶/.test(t)).forEach(t => bad.push(`p${k} "${t}"`));
-    await p.done();
-  }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} labels; ` + short(bad, 5) };
-});
+retire('B-C3', 'B [iPhone 13]: every chart bar label shows a range or citation, not a bare arrow (passages 1–4)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the chart bar labels. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-C4', 'B desktop: "Who comments on 402a2" names what each note is on (first words of the lemma)', async () => {
   const p = await open('1440', 'B', 'by=philoponus&note=phil-1');
@@ -1075,13 +1266,7 @@ for (const dev of ['1440', 'iPhone 13']) check('B-F7', `B [${dev}]: controls lab
   return { ok: n > 0 && !bad.size, n, detail: `${n} number-only controls; ` + short([...bad], 4) };
 });
 
-check('B-F8', 'B desktop: one h1 naming the work and passage, and an h2 for the chart and each column', async () => {
-  const p = await open('1440', 'B', 'by=philoponus&note=phil-1');
-  const r = await p.evaluate(c => ({ h1: A2.q('h1').map(A2.text), h2: A2.q('h2').length, cols: A2.q(c).length, colH2: A2.q(c).filter(x => x.querySelector('h2')).length }), T('B', 'read-col'));
-  await p.done();
-  const ok = r.h1.length === 1 && /De anima/i.test(r.h1[0]) && /402a\d/.test(r.h1[0]) && r.cols > 0 && r.colH2 === r.cols && r.h2 >= r.cols + 1;
-  return { ok, n: 1, detail: `h1: ${r.h1.map(x => '"' + x.slice(0, 40) + '"').join(', ') || 'none'}; h2 ${r.h2}; columns ${r.cols} (${r.colH2} with an h2)` };
-});
+retire('B-F8', 'B desktop: one h1 naming the work and passage, and an h2 for the chart and each column', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it wanted an h2 for the chart. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-F9', 'B: arriving from D, the note you came from starts just under the sticky bars (every note on iPhone 13 and 1440; five on SE, Pixel 7, 1024)', async () => {
   const bad = []; let n = 0;
@@ -1114,18 +1299,7 @@ check('B-F10', 'B [iPhone 13]: a reload keeps notes opened with "Read in full" a
   return { ok: a.open && b.open && a.at === b.at && !!a.at, n: 1, detail: `before reload: ${a.at} in view, ${id} ${a.open ? 'open' : 'short'}; after: ${b.at} in view, ${id} ${b.open ? 'open' : 'short'}` };
 });
 
-check('B-F11', 'B desktop: a picked line keeps the highlight while the pointer rests on a bar (402a10 picked, pointer on 402a11–12)', async () => {
-  const p = await open('1440', 'B', 'by=philoponus&note=phil-8');
-  const ok1 = await act(p, lineSel('402a10'), 500);
-  await p.evaluate(() => scrollTo(0, 0)); await p.waitForTimeout(200);
-  const bar = p.locator(barSel('phil-9')).filter({ visible: true }).first();
-  if (!ok1 || !(await bar.count())) { await p.done(); return { ok: false, n: 0, detail: ok1 ? 'no bar for phil-9' : 'line 402a10 not found' }; }
-  await bar.hover(); await p.waitForTimeout(400);
-  const hl = await p.evaluate(leg => A2.q('[data-test="passage-line"]').filter(l => l.dataset.hl === 'true').map(l => l.dataset.line)
-    .concat(leg ? A2.q('#psg .gl.on').map(l => { const n = +l.dataset.n, c = n % 2000 >= 1000 ? 'b' : 'a'; return Math.floor(n / 2000) + c + (n % 1000); }) : []), LEGACY);
-  await p.done();
-  return { ok: hl.length === 1 && hl[0] === '402a10', n: 1, detail: `with 402a10 picked and the pointer on 402a11–12, highlighted: ${hl.join(', ') || 'none'}` };
-});
+retire('B-F11', 'B desktop: a picked line keeps the highlight while the pointer rests on a bar (402a10 picked, pointer on 402a11–12)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it rested the pointer on a chart bar. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-F12', 'B: Copy reference keeps every caution and repeats nothing (them-1-p1, simp-4)', async () => {
   const bad = []; let n = 0;
@@ -1171,15 +1345,7 @@ for (const dev of PHONES) check('B-P3', `B [${dev}]: no text under 12.5px, none 
   return { ok: !small.length, n: a.n + b.n + c.n, detail: `${a.n + b.n + c.n} text nodes; ` + short(small, 6) };
 });
 
-check('B-P5', 'B [iPhone 13]: after a bar takes you to a note, one tap brings back the chart', async () => {
-  const p = await open('iPhone 13', 'B', 'by=philoponus&note=phil-1');
-  const ok1 = await act(p, barSel('simp-2'), 600);
-  const r = ok1 ? await p.evaluate(s => { const b = A2.q(s).find(A2.inView); if (!b) return false; b.setAttribute('data-a2chart', '1'); return true; }, '[data-test="to-chart"]') : false;
-  let top = null;
-  if (r) { await p.locator('[data-a2chart]').tap(); await p.waitForTimeout(500); top = await p.evaluate(s => { const c = A2.q1(s); return c ? Math.round(c.getBoundingClientRect().top) : null; }, T('B', 'chart')); }
-  await p.done();
-  return { ok: r && top != null && top >= 0 && top < 400, n: ok1 ? 1 : 0, detail: !ok1 ? 'no bar for simp-2' : !r ? 'no to-chart control on screen after the jump' : `chart top at ${top}px after one tap` };
-});
+retire('B-P5', 'B [iPhone 13]: after a bar takes you to a note, one tap brings back the chart', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it tapped a chart bar. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-U1', 'B desktop: every column ends with an end mark', async () => {
   const p = await open('1440', 'B', 'by=philoponus&note=phil-1&c=themistius,philoponus,simplicius&open=themistius,philoponus,simplicius');
@@ -1189,35 +1355,11 @@ check('B-U1', 'B desktop: every column ends with an end mark', async () => {
   return { ok: r.length > 0 && !bad.length, n: r.length, detail: `${r.length} columns; without an end mark: ${bad.join(', ') || 'none'}` };
 });
 
-check('B-U3', 'B [iPhone SE]: lemma-only bars are filled, so the chart\'s column rules do not cross their labels (passage 4)', async () => {
-  const p = await open('iPhone SE', 'B', 'p=4&by=philoponus&note=phil-8');
-  const r = await p.evaluate(([st, leg]) => {
-    const bars = A2.q('[data-test="bar"]').map(b => ({ b, id: b.dataset.noteId })).concat(leg ? A2.q('[data-bar]').map(b => ({ b, id: b.dataset.bar })) : []);
-    const lo = bars.filter(x => st[x.id] === 'lemma-only');
-    return { n: lo.length, bad: lo.filter(x => { const c = A2.col(getComputedStyle(x.b).backgroundColor); return !c || c.a < 0.99; }).map(x => x.id) };
-  }, [STATUS, LEGACY]);
-  await p.done();
-  return { ok: r.n > 0 && !r.bad.length, n: r.n, detail: `${r.n} lemma-only bars; transparent: ${r.bad.join(', ') || 'none'}` };
-});
+retire('B-U3', 'B [iPhone SE]: lemma-only bars are filled, so the chart\'s column rules do not cross their labels (passage 4)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it measured the lemma-only chart bars. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-U4', 'B [iPhone 13]: chart names do not clip before the fonts load (fonts blocked)', async () => {
-  const p = await open('iPhone 13', 'B', 'by=philoponus&note=phil-1', { blockFonts: true, wait: 600 });
-  const r = await p.evaluate(s => { const els = A2.q(s); return { n: els.length, bad: els.filter(e => [e, ...e.querySelectorAll('*')].some(x => x.scrollWidth > x.clientWidth + 1) || (e.parentElement && e.parentElement.scrollWidth > e.parentElement.clientWidth + 1)).map(A2.text), sw: document.documentElement.scrollWidth > innerWidth }; }, T('B', 'chart-name'));
-  await p.done();
-  return { ok: r.n > 0 && !r.bad.length && !r.sw, n: r.n, detail: `${r.n} names; clipped: ${r.bad.join(', ') || 'none'}${r.sw ? '; page scrolls sideways' : ''}` };
-});
+retire('B-U4', 'B [iPhone 13]: chart names do not clip before the fonts load (fonts blocked)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it measured the chart names. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-U5', 'B: the line under the chart is a list, one entry a line (1440 and iPhone 13)', async () => {
-  const bad = []; let n = 0;
-  for (const dev of ['1440', 'iPhone 13']) {
-    const p = await open(dev, 'B', 'by=philoponus&note=phil-1');
-    const r = await p.evaluate(s => { const f = A2.q1(s); if (!f) return null; const li = A2.q('li', f); return { li: li.length, tops: new Set(li.map(x => Math.round(A2.top(x)))).size }; }, T('B', 'chart-foot'));
-    await p.done();
-    if (!r) { bad.push(`${dev}: nothing under the chart`); continue; }
-    n++; if (r.li < 2 || r.tops !== r.li) bad.push(`${dev}: ${r.li} list entries on ${r.tops} lines`);
-  }
-  return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
-});
+retire('B-U5', 'B: the line under the chart is a list, one entry a line (1440 and iPhone 13)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the list under the chart. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-U6', 'B: punctuation after an inline button sits at normal spacing (passages 1–4, Settings; 1440 and iPhone 13)', async () => {
   const bad = new Set(); let n = 0;
@@ -1261,69 +1403,15 @@ check('B-U9', 'B [iPhone 13]: the current-note rule sits inside the 16px gutter,
   return { ok: r != null && r >= 6 && r <= 16, n: r == null ? 0 : 1, detail: r == null ? 'no current note marked' : `current note's left edge at ${r}px` };
 });
 
-check('B-H1', 'B: the chart tells "nothing held here" from silence (passage 4: Simplicius and Aquinas; key gives held ranges)', async () => {
-  const bad = []; let n = 0;
-  for (const dev of ['1440', 'iPhone 13']) {
-    const p = await open(dev, 'B', 'p=4&c=themistius,philoponus,simplicius,aquinas&by=philoponus&note=phil-8');
-    const r = await p.evaluate(() => ['simplicius', 'aquinas'].map(by => { const row = A2.q1(`[data-test="column"][data-by="${by}"]`); return { by, t: row ? A2.text(row) : null }; }));
-    r.forEach(x => { if (x.t == null) bad.push(`${dev} ${x.by}: no chart row`); else { n++; if (/none listed|\bnone\b|no note listed/i.test(x.t) || !/not held/i.test(x.t)) bad.push(`${dev} ${x.by}: "${x.t.slice(0, 50)}"`); } });
-    if (dev === '1440') { const k = await p.evaluate(s => A2.q(s).map(A2.text).join(' '), T('B', 'chart-key')); if (!/402a1–7/.test(k)) bad.push('key does not give Simplicius\'s held range 402a1–7'); }
-    await p.done();
-  }
-  return { ok: n === 4 && !bad.length, n, detail: short(bad, 5) };
-});
+retire('B-H1', 'B: the chart tells "nothing held here" from silence (passage 4: Simplicius and Aquinas; key gives held ranges)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the chart rows and key. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-H3', 'B: reported readers are listed under the chart only on the passage where they are reported, and in Settings', async () => {
-  const bad = []; let n = 0;
-  for (const k of [1, 2, 3, 4]) {
-    const p = await open('1440', 'B', `p=${k}&by=philoponus&note=phil-1`);
-    const t = await p.evaluate(s => A2.text(A2.q1(s)), T('B', 'chart')); n++;
-    if ((k === 1) !== /Alexander/.test(t)) bad.push(`passage ${k}: Alexander ${/Alexander/.test(t) ? 'listed' : 'missing'}`);
-    if (k === 4) { await act(p, T('B', 'settings'), 300); if (!/Alexander/.test(await p.evaluate(() => document.body.innerText))) bad.push('not in Settings'); }
-    await p.done();
-  }
-  return { ok: !bad.length, n, detail: bad.join('; ') };
-});
+retire('B-H3', 'B: reported readers are listed under the chart only on the passage where they are reported, and in Settings', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the reported readers under the chart. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-H4', 'B: Themistius\'s parts are called the editors\' division, not "this reader\'s"', async () => {
-  const p = await open('1440', 'B', 'by=themistius&note=them-1-p1');
-  const t = await p.evaluate(() => document.body.innerText); await p.done();
-  const ok = /division/i.test(t) && /(division (into parts )?is ours|editors?['’]? division)/i.test(t) && !/this reader/i.test(t);
-  return { ok, n: 1, detail: /this reader/i.test(t) ? 'says "this reader\'s division"' : '' };
-});
+retire('B-H4', 'B: Themistius\'s parts are called the editors\' division, not "this reader\'s"', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the editors\' division line under the chart. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-H5', 'B: a fifth live commentator fits (test data: chart, Settings, columns at 390, 1024, 1440)', async () => {
-  const root = variant('five', FIVE);
-  const bad = []; let n = 0;
-  for (const dev of ['iPhone 13', '1024', '1440']) {
-    const p = await open(dev, 'B', 'p=1&c=themistius,philoponus,simplicius,testfive,aquinas&open=themistius,philoponus,simplicius,testfive,aquinas&from=phil-1', { root });
-    const r = await p.evaluate(([nm, col]) => ({ sw: document.documentElement.scrollWidth > innerWidth, row: !!A2.q1('[data-test="column"][data-by="testfive"]') || A2.q(nm).some(e => /Testfive/i.test(A2.text(e))), clip: A2.q(nm).filter(e => e.scrollWidth > e.clientWidth + 1).map(A2.text), tops: new Set(A2.q(col).map(c => Math.round(A2.top(c) / 4))).size }), [T('B', 'chart-name'), T('B', 'read-col')]);
-    n++;
-    if (p._errs.length) bad.push(`${dev}: script error ${p._errs[0]}`);
-    if (r.sw) bad.push(`${dev}: sideways scroll`);
-    if (!r.row) bad.push(`${dev}: no chart row for Testfive`);
-    if (r.clip.length) bad.push(`${dev}: clipped ${r.clip.join(', ')}`);
-    if (r.tops > 1) bad.push(`${dev}: columns wrap onto ${r.tops} rows`);
-    await act(p, p._touch ? '[data-test="settings"]' : T('B', 'settings'), 300);
-    if (!/testfive/i.test(await p.evaluate(() => document.body.innerText))) bad.push(`${dev}: Testfive not in Settings`);
-    await p.done();
-  }
-  return { ok: n === 3 && !bad.length, n, detail: short(bad, 6) };
-});
+retire('B-H5', 'B: a fifth live commentator fits (test data: chart, Settings, columns at 390, 1024, 1440)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it wanted a chart row for the fifth commentator. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-H6', 'B: bars of lemma-only notes are dashed, also when they run in from another passage (passage 3)', async () => {
-  const bad = []; let n = 0;
-  for (const dev of ['1440', 'iPhone 13']) {
-    const p = await open(dev, 'B', 'p=3&c=themistius,philoponus,simplicius,aquinas&by=philoponus&note=phil-1');
-    const r = await p.evaluate(([st, leg]) => {
-      const bars = A2.q('[data-test="bar"]').map(b => ({ b, id: b.dataset.noteId })).concat(leg ? A2.q('[data-bar]').map(b => ({ b, id: b.dataset.bar })) : []);
-      return bars.filter(x => st[x.id] === 'lemma-only').map(x => ({ id: x.id, s: getComputedStyle(x.b).borderTopStyle }));
-    }, [STATUS, LEGACY]);
-    n += r.length; r.filter(x => x.s !== 'dashed').forEach(x => bad.push(`${dev} ${x.id} ${x.s}`));
-    await p.done();
-  }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} lemma-only bars; not dashed: ` + short(bad, 4) };
-});
+retire('B-H6', 'B: bars of lemma-only notes are dashed, also when they run in from another passage (passage 3)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the dashed chart bars. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-H7', 'B: lemma words that differ from the text are marked; elision alone is not', async () => {
   const bad = []; let n = 0;
@@ -1360,21 +1448,7 @@ check('B-B2', 'B: no dead CSS (every class in the stylesheet is used by the page
   return { ok: classes.length > 0 && !dead.length, n: classes.length, detail: `${classes.length} classes; unused: ${dead.join(', ') || 'none'}` };
 });
 
-check('B-X1', 'B desktop: explanations said once (division at most once, no paraphrase notice in notes, short meta, one-line key)', async () => {
-  const p = await open('1440', 'B', 'by=themistius&note=them-1-p1&c=themistius,philoponus,simplicius&open=themistius,philoponus');
-  const r = await p.evaluate(([rd, mt, ky]) => {
-    const body = document.body.innerText, read = A2.text(A2.q1(rd));
-    const keys = A2.q(ky);
-    return { div: (body.match(/division/gi) || []).length, para: /no lemma|division/i.test(read), meta: A2.q(mt).some(m => /the full note runs/i.test(A2.text(m))), keys: keys.length, keyLines: keys.map(k => Math.round(A2.lines(k) * 10) / 10) };
-  }, [T('B', 'reading'), T('B', 'note-meta'), T('B', 'chart-key')]);
-  await p.done();
-  const bad = [];
-  if (r.div > 1) bad.push(`"division" ${r.div} times`);
-  if (r.para) bad.push('the paraphrase notice is repeated in the notes');
-  if (r.meta) bad.push('meta says "the full note runs"');
-  if (r.keys !== 1 || r.keyLines[0] > 1.3) bad.push(`key: ${r.keys} blocks, ${r.keyLines.join(', ')} lines`);
-  return { ok: !bad.length, n: 1, detail: bad.join('; ') };
-});
+retire('B-X1', 'B desktop: explanations said once (division at most once, no paraphrase notice in notes, short meta, one-line key)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it counted the lines of the chart key. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-X2', 'B: the key holds symbols only, no "pick a line" instruction', async () => {
   const p = await open('1440', 'B', 'by=philoponus&note=phil-1');
@@ -1395,7 +1469,7 @@ for (const pg of ['D', 'B']) check(pg === 'D' ? 'D-U8' : 'B-U11', `${pg}: Bekker
   const states = pg === 'D'
     ? [['1440', 'by=philoponus&note=phil-1', null], ['iPhone 13', 'by=philoponus&note=phil-1', null],
        ['iPhone 13', 'by=philoponus&note=phil-1', p => act(p, `[data-test="quote-ref"][data-ref="402a10"]`, 500)],
-       ['iPhone 13', 'by=philoponus&note=phil-1', p => act(p, T('D', 'lens-open'), 500)]]
+       ['iPhone 13', 'by=philoponus&note=phil-1', p => act(p, LENSW, 500)]]
     : [1, 2, 3, 4].flatMap(k => [['1440', `p=${k}&by=philoponus&note=phil-1`, null], ['iPhone 13', `p=${k}&by=philoponus&note=phil-1`, null]])
         .concat([['iPhone 13', 'by=philoponus&note=phil-1', p => act(p, '[data-test="settings"]', 300)]]);
   const bad = new Set(); let n = 0;
@@ -1448,20 +1522,7 @@ check('D-P5', 'D phone: every control in every sheet and panel state is at least
   return { ok: seen === 21 && !bad.size, n, detail: `${seen} states, ${n} controls; ` + short([...bad], 4) };
 });
 
-check('B-F5', 'B desktop: the chart bars are reachable and usable by keyboard (Tab reaches a bar, an arrow key moves to another, Enter goes to its note) (tightened r8)', async () => {
-  const p = await open('1440', 'B', 'by=philoponus&note=phil-1');
-  let k = 0, onBar = false;
-  for (; k < 40 && !onBar; k++) { await p.keyboard.press('Tab'); onBar = await p.evaluate(() => !!document.activeElement && document.activeElement.matches('[data-test="bar"]')); }
-  if (!onBar) { await p.done(); return { ok: false, n: 1, detail: 'no bar reached in 40 Tabs' }; }
-  const a = await p.evaluate(() => document.activeElement.dataset.noteId);
-  let b = a;
-  for (const key of ['ArrowRight', 'ArrowDown']) { if (b !== a) break; await p.keyboard.press(key); await p.waitForTimeout(150); b = await p.evaluate(() => document.activeElement && document.activeElement.matches('[data-test="bar"]') ? document.activeElement.dataset.noteId : null); }
-  await p.keyboard.press('Enter'); await p.waitForTimeout(600);
-  const c = await p.evaluate(() => { const e = document.activeElement; const n = e && e.closest('[data-note-id]:not([data-test="bar"])'); return n ? n.dataset.noteId : (e ? e.tagName : 'none'); });
-  await p.done();
-  const ok = !!b && b !== a && c === b;
-  return { ok, n: 1, detail: `first bar after ${k} Tabs (${a}); arrow moved to ${b || 'nothing'}; Enter put focus in ${c}` };
-});
+retire('B-F5', 'B desktop: the chart bars are reachable and usable by keyboard (Tab reaches a bar, an arrow key moves to another, Enter goes to its note) (tightened r8)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it walked the chart bars by keyboard. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-R3', 'B: all text reaches 4.5:1 on arrival from a lemma-only note, the current bar included (phil-8; 1440 and iPhone 13) (tightened r8)', async () => {
   const bad = new Set(); let n = 0;
@@ -1482,37 +1543,9 @@ check('B-R3', 'B: all text reaches 4.5:1 on arrival from a lemma-only note, the 
   return { ok: n > 0 && !bad.size, n, detail: `${n} text nodes; ` + short([...bad], 5) };
 });
 
-check('B-C3', 'B: every bar label shows its range in readable ink, also the current bar on arrival from a lemma-only note (phil-8, aq-2; 1440 and iPhone 13) (tightened r8)', async () => {
-  const bad = []; let n = 0;
-  for (const dev of ['1440', 'iPhone 13']) for (const [by, id] of [['philoponus', 'phil-8'], ['aquinas', 'aq-2']]) {
-    const p = await open(dev, 'B', `by=${by}&note=${id}&cm=both&ar=both&c=themistius,philoponus,simplicius,aquinas`);
-    const r = await p.evaluate(() => A2.q('[data-test="bar-label"]').map(l => {
-      const ok = A2.texts(l).some(({ n, e }) => /\d/.test(n.data) && A2.ratio(A2.col(getComputedStyle(e).color), A2.bg(e)) >= 3);
-      return { t: A2.text(l), ok, bar: (l.closest('[data-note-id]') || {}).dataset ? l.closest('[data-note-id]').dataset.noteId : '' };
-    }));
-    n += r.length; r.filter(x => !x.ok).forEach(x => bad.push(`${dev} ${id}: bar ${x.bar} "${x.t}"`));
-    await p.done();
-  }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} labels; no readable range: ` + short(bad, 4) };
-});
+retire('B-C3', 'B: every bar label shows its range in readable ink, also the current bar on arrival from a lemma-only note (phil-8, aq-2; 1440 and iPhone 13) (tightened r8)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the chart bar labels. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-U12', 'B: on arrival from each lemma-only note the current bar shows its range, all its text at 4.5:1 (1440 and iPhone 13) (added r8)', async () => {
-  const bad = []; let n = 0;
-  const ids = UNITS.filter(u => u.status === 'lemma-only').map(u => u.id);
-  for (const dev of ['1440', 'iPhone 13']) for (const id of ids) {
-    const u = UNITS.find(x => x.id === id);
-    const p = await open(dev, 'B', `by=${u.by}&note=${id}&cm=both&ar=both`);
-    const r = await p.evaluate(i => {
-      const b = A2.q(`[data-test="bar"][data-note-id="${i}"]`)[0]; if (!b) return null;
-      const t = A2.texts(b); const low = t.filter(({ e }) => A2.ratio(A2.col(getComputedStyle(e).color), A2.bg(e)) < 4.5).map(({ n }) => n.data.trim());
-      return { digit: t.some(({ n }) => /\d/.test(n.data)), low };
-    }, id);
-    await p.done();
-    if (!r) { bad.push(`${dev} ${id}: no bar`); continue; }
-    n++; if (!r.digit || r.low.length) bad.push(`${dev} ${id}: ${r.digit ? '' : 'no range; '}faint: ${r.low.join(' ') || 'none'}`);
-  }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} current bars; ` + short(bad, 4) };
-});
+retire('B-U12', 'B: on arrival from each lemma-only note the current bar shows its range, all its text at 4.5:1 (1440 and iPhone 13) (added r8)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the current chart bar. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-U13', 'B: "Read in full" does not cut through a line of text (phones; 1440 with First lines) (added r8)', async () => {
   const bad = new Set(); let n = 0;
@@ -1629,24 +1662,7 @@ check('B-C6', 'B desktop: arriving from D opens a second commentator whenever on
   return { ok: n > 0 && !bad.length, n, detail: `${n} arrivals; ${bad.length} open one column: ` + short(bad, 3) };
 });
 
-check('B-H7', 'B: the variant mark looks like D\'s, not like D\'s quotation mark, and its meaning is in visible text (simp-3; 1440 and iPhone 13) (tightened r8)', async () => {
-  const bad = []; let n = 0;
-  const sig = (p, sel) => p.evaluate(s => { const e = A2.q1(s); if (!e) return null; const x = [e, ...e.querySelectorAll('*')].map(getComputedStyle).find(cs => /underline/.test(cs.textDecorationLine)) || getComputedStyle(e); return `${x.textDecorationLine}|${x.textDecorationStyle}|${x.textDecorationColor}`; }, sel);
-  for (const dev of ['1440', 'iPhone 13']) {
-    const d = await open(dev, 'D', 'by=simplicius&note=simp-3'); const dv = await sig(d, '[data-test="lemma-variant"]'); await d.done();
-    const q = await open(dev, 'D', 'by=philoponus&note=phil-1'); await act(q, `[data-test="quote-ref"][data-ref="402a10"]`, 500); const dq = await sig(q, '[data-test="quoted-span"]'); await q.done();
-    const b = await open(dev, 'B', 'by=simplicius&note=simp-3&cm=both&ar=both');
-    const bv = await sig(b, '[data-note-id="simp-3"] [data-test="lemma-variant"]');
-    const said = await b.evaluate(() => /lemma differs|differs from (the |Aristotle|Ross)|not as in (the |Aristotle)/i.test(document.body.innerText));
-    await b.done();
-    if (!bv) { bad.push(`${dev}: no variant shown on simp-3`); continue; }
-    n++;
-    if (dv && bv !== dv) bad.push(`${dev}: B marks variants with ${bv}, D with ${dv}`);
-    if (dq && bv === dq) bad.push(`${dev}: B's variant mark is D's quotation mark (${dq})`);
-    if (!said) bad.push(`${dev}: no visible text says what the mark means`);
-  }
-  return { ok: n === 2 && !bad.length, n, detail: short(bad, 4) };
-});
+retire('B-H7', 'B: the variant mark looks like D\'s, not like D\'s quotation mark, and its meaning is in visible text (simp-3; 1440 and iPhone 13) (tightened r8)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); the words saying what the variant mark means stood in the chart key. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 /* =====================================================================
    Added r9: points withheld on r8 (critique-15, critique-16)
@@ -1657,7 +1673,7 @@ check('D-F13', 'D desktop: closing the lens opened from a strip word returns foc
   const bad = []; let n = 0;
   for (const dev of ['1440', '1024']) for (const how of ['Escape', 'Close']) {
     const p = await open(dev, 'D', 'by=philoponus&note=phil-1');
-    const w = await p.evaluate(s => { const b = A2.q(`:is(${s}) button`).find(b => /lens/i.test(A2.name(b))); if (!b) return null; b.setAttribute('data-a2strip', '1'); return A2.text(b); }, T('D', 'strip'));
+    const w = await p.evaluate(s => { const b = A2.q(`:is(${s}) .wd[data-lens]`)[0]; if (!b) return null; b.setAttribute('data-a2strip', '1'); return A2.text(b); }, T('D', 'strip'));
     if (!w) { bad.push(`${dev}: no lens word in the strip`); await p.done(); continue; }
     await p.locator('[data-a2strip]').focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(450);
     if (how === 'Escape') await p.keyboard.press('Escape');
@@ -1712,9 +1728,9 @@ check('D-H10', 'D: the quoted-line view marks only words Philoponus writes and s
   return { ok: n > 0 && !bad.length, n, detail: `${n} marked Greek words; ` + short(bad, 4) };
 });
 
-check('D-U11', 'D lens: no link wraps alone onto its own line (each word; 390, 375, 1024) (added r9)', async () => {
+check('D-U11', 'D lens: no link wraps alone onto its own line (each word; iPhone 13, iPhone SE, 1024) (added r9; SE for "375", which was no device here, 2026-12-02)', async () => {
   const bad = new Set(); let n = 0;
-  for (const dev of ['iPhone 13', '375', '1024']) for (const w of ['εἴδησις', 'ἀκρίβεια', 'ἱστορία']) {
+  for (const dev of ['iPhone 13', 'iPhone SE', '1024']) for (const w of ['εἴδησις', 'ἀκρίβεια', 'ἱστορία']) {
     const p = await open(dev, 'D', 'by=themistius&note=them-1-p1');
     if (!(await act(p, wordSel(w), 450))) { bad.add(`${dev} ${w}: no word button`); await p.done(); continue; }
     const r = await p.evaluate(rowS => {
@@ -1768,29 +1784,7 @@ check('B-C6', 'B 1440: arriving from each note, every column opened shows its he
   return { ok: n > 0 && !bad.length, n, detail: `${n} arrivals; ` + short(bad, 4) };
 });
 
-check('B-H6', 'B: the current bar of a lemma-only note still shows its lemma-only mark (a dashed edge in visible contrast; arrivals phil-5…phil-10, aq-2; 1440 and iPhone 13) (tightened r9)', async () => {
-  const bad = []; let n = 0;
-  const ids = UNITS.filter(u => u.status === 'lemma-only').map(u => u.id);
-  for (const dev of ['1440', 'iPhone 13']) for (const id of ids) {
-    const u = UNITS.find(x => x.id === id);
-    const p = await open(dev, 'B', `by=${u.by}&note=${id}&cm=both&ar=both`);
-    const r = await p.evaluate(i => {
-      const b = A2.q(`[data-test="bar"][data-note-id="${i}"]`)[0]; if (!b) return null;
-      const fill = A2.col(getComputedStyle(b).backgroundColor); const bg = fill && fill.a >= 0.5 ? fill : A2.bg(b.parentElement);
-      const els = [b, ...b.querySelectorAll('*')]; let best = 0;
-      for (const e of els) for (const pe of [null, '::before', '::after']) {
-        const cs = getComputedStyle(e, pe);
-        for (const s of ['Top', 'Right', 'Bottom', 'Left']) if (cs['border' + s + 'Style'] === 'dashed' && parseFloat(cs['border' + s + 'Width']) >= 1) best = Math.max(best, A2.ratio(A2.col(cs['border' + s + 'Color']), bg));   // a dash is seen against the fill between dashes
-        if (/dashed/.test(cs.outlineStyle) && parseFloat(cs.outlineWidth) >= 1) best = Math.max(best, A2.ratio(A2.col(cs.outlineColor), bg));
-      }
-      return { best: Math.round(best * 100) / 100 };
-    }, id);
-    await p.done();
-    if (!r) { bad.push(`${dev} ${id}: no bar`); continue; }
-    n++; if (r.best < 3) bad.push(`${dev} ${id}: dashed mark ${r.best ? r.best + ':1' : 'absent'}`);
-  }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} current lemma-only bars; ` + short(bad, 4) };
-});
+retire('B-H6', 'B: the current bar of a lemma-only note still shows its lemma-only mark (a dashed edge in visible contrast; arrivals phil-5…phil-10, aq-2; 1440 and iPhone 13) (tightened r9)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the dashed current chart bar. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-F14', 'B: "Read in full" and "Show less" keep focus on the note, the preview is readable, and aria-expanded tells the state (phil-1, 1440 and iPhone 13) (added r9)', async () => {
   const bad = []; let n = 0;
@@ -1821,47 +1815,9 @@ check('B-F14', 'B: "Read in full" and "Show less" keep focus on the note, the pr
   return { ok: n === 2 && !bad.length, n, detail: short(bad, 5) };
 });
 
-check('B-U14', 'B chart: no rule or bar border runs through text (passages 1–4 on every phone; iPhone SE passage 4 "not held here") (added r9)', async () => {
-  const bad = new Set(); let n = 0;
-  for (const dev of PHONES) for (const k of [1, 2, 3, 4]) {
-    const p = await open(dev, 'B', `p=${k}&by=philoponus&note=phil-1&c=themistius,philoponus,simplicius,aquinas`);
-    const r = await p.evaluate(ch => {
-      const C = A2.q1(ch); if (!C) return null;
-      const rules = [];
-      for (const e of A2.q('*', C)) { const cs = getComputedStyle(e), r = e.getBoundingClientRect();
-        if (parseFloat(cs.borderLeftWidth) >= 1 && cs.borderLeftStyle !== 'none') rules.push({ e, x: r.left + parseFloat(cs.borderLeftWidth) / 2, t: r.top, b: r.bottom });
-        if (parseFloat(cs.borderRightWidth) >= 1 && cs.borderRightStyle !== 'none') rules.push({ e, x: r.right - parseFloat(cs.borderRightWidth) / 2, t: r.top, b: r.bottom }); }
-      const out = []; let n = 0; const rg = document.createRange();
-      for (const { n: t, e } of A2.texts(C)) {
-        // text on its own opaque fill is drawn over any rule behind it
-        let covered = false; for (let x = e; x && x !== C; x = x.parentElement) { const c = A2.col(getComputedStyle(x).backgroundColor); if (c && c.a >= 0.99) { covered = true; break; } }
-        if (covered) continue;
-        for (let i = 0; i < t.length; i++) {
-          if (!t.data[i].trim()) continue; rg.setStart(t, i); rg.setEnd(t, i + 1); const c = rg.getClientRects()[0]; if (!c || !c.width) continue; n++;
-          const hit = rules.find(R => !R.e.contains(e) && R.x > c.left + 0.5 && R.x < c.right - 0.5 && R.t < c.bottom - 1 && R.b > c.top + 1);
-          if (hit) { out.push(`"${t.data.trim().slice(0, 18)}"`); break; }
-        }
-      }
-      return { n, out };
-    }, T('B', 'chart'));
-    await p.done();
-    if (!r) { bad.add(`${dev} p${k}: no chart`); continue; }
-    n += r.n; r.out.forEach(x => bad.add(`${dev} p${k}: rule through ${x}`));
-  }
-  return { ok: n > 0 && !bad.size, n, detail: `${n} glyphs; ` + short([...bad], 4) };
-});
+retire('B-U14', 'B chart: no rule or bar border runs through text (passages 1–4 on every phone; iPhone SE passage 4 "not held here") (added r9)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it traced the chart rules. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-H9', 'B chart: Themistius is not shown as silent on any line of passage 3, where part 2 ends and part 3 starts at 402a10 (1440 and iPhone 13) (added r9)', async () => {
-  const bad = []; let n = 0;
-  for (const dev of ['1440', 'iPhone 13']) {
-    const p = await open(dev, 'B', 'p=3&c=themistius,philoponus,simplicius&by=philoponus&note=phil-1');
-    const t = await p.evaluate(() => { const r = A2.q1('[data-test="column"][data-by="themistius"]'); return r ? A2.text(r) : null; });
-    await p.done();
-    if (t == null) { bad.push(`${dev}: no Themistius row`); continue; }
-    n++; const m = t.match(/no note[^·]*|\bnone\b[^·]*|not held[^·]*/i); if (m) bad.push(`${dev}: row says "${m[0].trim().slice(0, 30)}"`);
-  }
-  return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
-});
+retire('B-H9', 'B chart: Themistius is not shown as silent on any line of passage 3, where part 2 ends and part 3 starts at 402a10 (1440 and iPhone 13) (added r9)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read Themistius\'s chart row. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 /* =====================================================================
    Added r10: points withheld on r9 (critique-17, critique-18)
@@ -1954,14 +1910,15 @@ check('D-F17', 'D phone: Back from B returns D to the reader\'s scroll position 
   return { ok: y1 != null && Math.abs(y1 - y0) <= 150, n: inB ? 1 : 0, detail: !inB ? 'Compare did not open B' : `left D at y=${Math.round(y0)}, came back at y=${y1 == null ? '(not D)' : Math.round(y1)}` };
 });
 
-check('D-U13', 'D desktop: while the quoted line is open it never lies over Quotes, Reports or Next, at any scroll position where they are on screen (1440, 1024) (added r10)', async () => {
+check('D-U13', 'D desktop: while the quoted line is open it never lies over Next or "Also on", at any scroll position where they are on screen (1440, 1024) (added r10; Quotes and Reports went 2026-11-30)', async () => {
   const bad = []; let n = 0;
   for (const dev of ['1440', '1024']) {
     const p = await open(dev, 'D', 'by=philoponus&note=phil-1');
     if (!(await act(p, `[data-test="quote-ref"][data-ref="402a10"]`, 450))) { bad.push(`${dev}: no 402a10 tag`); await p.done(); continue; }
-    const r = await p.evaluate(nx => {
+    const r = await p.evaluate(([nx, al0]) => {
       const note = document.querySelector('[data-test="note"]') || document.body;
-      const ts = [...A2.q('*', note)].filter(e => /^(quotes|reports)$/i.test((e.textContent || '').trim()) && e.children.length === 0).map(e => ({ name: e.textContent.trim(), el: e.closest('p,li,div') || e }));
+      const ts = [];
+      const al = A2.q1(`:is(${al0}) h2`); if (al) ts.push({ name: 'Also on', el: al });
       const nxe = A2.q1(nx); if (nxe) ts.push({ name: 'Next', el: nxe });
       const out = new Set(); let n = 0; const max = document.documentElement.scrollHeight - innerHeight;
       for (let y = 0; y <= max + 1; y += 60) {
@@ -1970,9 +1927,9 @@ check('D-U13', 'D desktop: while the quoted line is open it never lies over Quot
           for (const [x, yy] of [[r.left + 6, r.top + Math.min(r.height / 2, 12)], [r.left + r.width / 2, r.top + Math.min(r.height / 2, 12)]]) { if (yy < 0 || yy > innerHeight) continue; const h = document.elementFromPoint(x, yy); if (h && q.contains(h)) { out.add(`${name} under the quoted line at y=${Math.min(y, max)}`); break; } } }
       }
       return { names: ts.map(t => t.name), n, out: [...out] };
-    }, T('D', 'next-note'));
+    }, [T('D', 'next-note'), T('D', 'also')]);
     await p.done();
-    n += r.n; if (r.names.length < 3) bad.push(`${dev}: found ${r.names.join(', ') || 'nothing'}`);
+    n += r.n; if (r.names.length < 2) bad.push(`${dev}: found ${r.names.join(', ') || 'nothing'}`);
     r.out.slice(0, 3).forEach(x => bad.push(`${dev}: ${x}`));
   }
   return { ok: n > 0 && !bad.length, n, detail: `${n} views of the targets; ` + short(bad, 4) };
@@ -2000,59 +1957,10 @@ check('B-P10', 'B phone: on arrival from D no chart text shows between the heade
   return { ok: n > 0 && !bad.length, n, detail: `${n} arrivals; ${bad.length} show text in the gap: ` + short(bad, 3) };
 });
 
-async function hiddenColBar(p) {
-  return p.evaluate(() => {
-    const open = (new URLSearchParams(location.hash.slice(1)).get('open') || '').split(',').filter(Boolean);
-    const shown = A2.q('[data-test="read-col"]').map(c => c.dataset.by);
-    const bar = A2.q('[data-test="bar"]').find(b => open.includes(b.dataset.by) && !shown.includes(b.dataset.by) && /^[a-z]+-\d+(-p\d)?$/.test(b.dataset.noteId || ''));
-    if (!bar) return null; bar.setAttribute('data-a2hid', '1'); return { id: bar.dataset.noteId, by: bar.dataset.by, open, shown };
-  });
-}
 const noteSeen = (p, id) => p.evaluate(i => { const e = document.querySelector(`[data-note-id="${i}"]:not([data-test="bar"])`); if (!A2.shown(e)) return { seen: false }; const r = e.getBoundingClientRect(), sb = A2.stickyBottom(); const a = document.activeElement; return { seen: r.top < innerHeight - 40 && r.bottom > sb + 20, focus: !!a && e.contains(a) }; }, id);
-check('B-F15', 'B desktop: a bar for a commentator who is open but not shown side by side brings his note into view, by mouse and by keyboard (1024 default; 1440 with four open) (added r10)', async () => {
-  const bad = []; let n = 0;
-  for (const [dev, hash] of [['1024', 'by=philoponus&note=phil-1&cm=both&ar=both'], ['1440', 'p=1&c=themistius,philoponus,simplicius,aquinas&open=themistius,philoponus,simplicius,aquinas&from=phil-1']]) for (const how of ['mouse', 'keyboard']) {
-    const p = await open(dev, 'B', hash);
-    const h = await hiddenColBar(p);
-    if (!h) { bad.push(`${dev}: no open commentator left out of the columns, or no bar for him`); await p.done(); continue; }
-    if (how === 'mouse') await p.locator('[data-a2hid]').click();
-    else { await p.locator('[data-a2hid]').evaluate(b => b.focus()); await p.keyboard.press('Enter'); }
-    await p.waitForTimeout(800);
-    const r = await noteSeen(p, h.id); await p.done(); n++;
-    if (!r.seen) bad.push(`${dev} ${how}: ${h.id} (${h.by}) not brought into view`);
-    else if (how === 'keyboard' && !r.focus) bad.push(`${dev} keyboard: ${h.id} shown but focus not in it`);
-  }
-  return { ok: n === 4 && !bad.length, n, detail: short(bad, 4) };
-});
+retire('B-F15', 'B desktop: a bar for a commentator who is open but not shown side by side brings his note into view, by mouse and by keyboard (1024 default; 1440 with four open) (added r10)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it clicked a chart bar. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
-check('B-F16', 'B desktop: jumps from the top of the page land below all sticky bars: a bar (click, Enter) shows the note\'s citation line and lemma; a line pick shows the "Who comments on" heading and first row (1440, 1024) (added r10; B-F5 and B-F13 met in letter only)', async () => {
-  const bad = []; let n = 0;
-  const H = 'p=1&c=themistius,philoponus,simplicius&open=themistius,philoponus,simplicius&from=phil-1';
-  for (const dev of ['1440', '1024']) {
-    for (const how of ['click', 'enter']) {
-      const p = await open(dev, 'B', H);
-      const b = p.locator(barSel('simp-2')).first();
-      if (!(await b.count())) { bad.push(`${dev}: no simp-2 bar`); await p.done(); continue; }
-      if (how === 'click') await b.click(); else { await b.evaluate(e => e.focus()); await p.keyboard.press('Enter'); }
-      await p.waitForTimeout(900);
-      const r = await p.evaluate(([m, l]) => { const note = document.querySelector('[data-note-id="simp-2"]:not([data-test="bar"])'); if (!A2.shown(note)) return null; const mt = A2.q1(m, note), lm = A2.q1(l, note), sb = A2.stickyBottom(); return { sb, mt: mt ? Math.round(mt.getBoundingClientRect().top) : null, lm: lm ? Math.round(lm.getBoundingClientRect().bottom) : null, H: innerHeight }; }, [T('B', 'note-meta'), T('B', 'lemma')]);
-      await p.done(); n++;
-      if (!r) bad.push(`${dev} ${how}: simp-2 not shown`);
-      else if (r.mt == null || r.mt < r.sb - 1 || r.lm == null || r.lm > r.H) bad.push(`${dev} bar ${how}: citation at ${r.mt}px, lemma ends ${r.lm}px, bars end ${r.sb}px`);
-    }
-    for (const [loc, how] of [['402a2', 'click'], ['402a3', 'enter']]) {
-      const p = await open(dev, 'B', H);
-      const l = p.locator(lineSel(loc)).first();
-      if (how === 'click') await l.click(); else { await l.focus(); await p.keyboard.press('Enter'); }
-      await p.waitForTimeout(900);
-      const r = await p.evaluate(w => { const W = A2.q1(w); if (!W) return null; const h = A2.q1('h1,h2,h3,h4,[role=heading]', W) || W, li = W.querySelector('li'); const sb = A2.stickyBottom(); return { sb, h: Math.round(h.getBoundingClientRect().top), li: li ? Math.round(li.getBoundingClientRect().top) : null, H: innerHeight }; }, T('B', 'who-list'));
-      await p.done(); n++;
-      if (!r) bad.push(`${dev} line ${loc}: no who-list`);
-      else if (r.h < r.sb - 1 || r.li == null || r.li < r.sb - 1 || r.li > r.H - 20) bad.push(`${dev} line ${loc} ${how}: heading at ${r.h}px, first row at ${r.li}px, bars end ${r.sb}px`);
-    }
-  }
-  return { ok: n === 8 && !bad.length, n, detail: short(bad, 5) };
-});
+retire('B-F16', 'B desktop: jumps from the top of the page land below all sticky bars: a bar (click, Enter) shows the note\'s citation line and lemma; a line pick shows the "Who comments on" heading and first row (1440, 1024) (added r10; B-F5 and B-F13 met in letter only)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it jumped from a chart bar. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 check('B-F17', 'B: after "Read in full" by keyboard, focus is on something on screen at the start of the note (phil-1; 1440, iPhone 13) (added r10; B-F14 met in letter only)', async () => {
   const bad = []; let n = 0;
@@ -2093,40 +2001,11 @@ check('B-F18', 'B: a "Still on …" status links to the note it names (simp-3 ar
   return { ok: n > 0 && !bad.length, n, detail: `${n} statuses; ` + short(bad, 3) };
 });
 
-check('B-X3', 'B: the chart key names only marks that the chart or notes show (passages 1–4, 1440) (added r10)', async () => {
-  const bad = []; let n = 0;
-  for (const k of [1, 2, 3, 4]) {
-    const p = await open('1440', 'B', `p=${k}&by=philoponus&note=phil-1`);
-    const r = await p.evaluate(([ky, ch]) => {
-      const key = A2.q(ky).map(A2.text).join(' '); const C = A2.q1(ch); if (!C) return null;
-      const cc = C.cloneNode(true); cc.querySelectorAll('[data-test="chart-key"]').forEach(x => x.remove()); const chartText = A2.text(C).replace(key, '');
-      const bars = A2.q('[data-test="bar"]', C);
-      const has = { dashed: bars.some(b => getComputedStyle(b).borderTopStyle === 'dashed'), up: /↑/.test(chartText), down: /↓/.test(chartText), underlined: A2.q('[data-test="lemma-variant"]').length > 0, notheld: /not held/i.test(chartText), para: /¶/.test(chartText) };
-      const says = { dashed: /dashed/i.test(key), up: /↑/.test(key), down: /↓/.test(key), underlined: /underlined/i.test(key), notheld: /not held/i.test(key) && !/held on|notes held/i.test(key.replace(/not held here[^·]*/i, '')), para: /¶/.test(key) };
-      return { key: key.slice(0, 80), extra: Object.keys(says).filter(x => says[x] && !has[x]), n: Object.keys(says).filter(x => says[x]).length };
-    }, [T('B', 'chart-key'), T('B', 'chart')]);
-    await p.done();
-    if (!r) { bad.push(`p${k}: no chart`); continue; }
-    n += r.n; r.extra.forEach(x => bad.push(`p${k}: key names "${x}" but none is shown`));
-  }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} key entries; ` + short(bad, 5) };
-});
+retire('B-X3', 'B: the chart key names only marks that the chart or notes show (passages 1–4, 1440) (added r10)', 'B\'s chart went at the owner\'s word on 2026-12-01 ("ditch it altogether"); it read the chart key. To be rewritten when B\'s turn comes (owner, 2026-12-02: one commentator at a time)');
 
 // Added 2026-11-30 (critique-16 D1): every lens excerpt must be text the page holds in that commentator's notes,
 // so a lens row never quotes something the reader cannot open. Splits excerpts at "…" and ignores pieces under 9 chars.
-check('DATA-lens', 'data: every lens excerpt occurs in the held text of its commentator\'s notes', async () => {
-  const dd = JSON.parse(fs.readFileSync(path.join(HILL, 'data/commentary.json'), 'utf8'));
-  const flat = s => (s || '').replace(/\s+/g, ' ');
-  const held = by => dd.notes.filter(n => n.by === by).map(n => flat(n.orig) + ' ' + (n.parts || []).map(p => flat(p.orig)).join(' ')).join(' ');
-  const bad = []; let n = 0;
-  for (const w of dd.lens.words) for (const e of w.entries) {
-    if (!e.orig) continue;
-    for (const seg of e.orig.split('…').map(s => flat(s).trim().replace(/^[·\s]+|[·\s]+$/g, '')).filter(s => s.length > 8)) {
-      n++; if (!held(e.by).includes(seg)) bad.push(`${w.word}/${e.by}: ${seg.slice(0, 40)}`);
-    }
-  }
-  return { ok: n > 0 && !bad.length, n, detail: bad.length ? short(bad, 4) : '' };
-});
+retire('DATA-lens', 'data: every lens excerpt occurs in the held text of its commentator\'s notes', 'no page reads data.lens since the lens was rebuilt; the lens takes whole sentences from the notes, and D-U3 checks each one against the text held');
 
 // Added 2026-11-30 after a builder put the notes before the chart in the source and moved them back with CSS
 // so that note lookups would not hit chart bars: screen order and source order (keyboard, screen readers) must agree.
@@ -2174,6 +2053,8 @@ check('X-1', 'accept.js still passes on this round', async () => {
   }
   await br.close();
   fs.rmSync(TMP, { recursive: true, force: true });
-  console.log(fails ? `\n${fails} of ${ran} FAILED` : `\nALL ${ran} PASSED`);
+  for (const r of retired) if (!filter || filter.test(r.id)) console.log(`RETIRED  [${r.id}] ${r.title}  — ${r.why}`);
+  const nr = retired.filter(r => !filter || filter.test(r.id)).length;
+  console.log((fails ? `\n${fails} of ${ran} FAILED` : `\nALL ${ran} PASSED`) + (nr ? `; ${nr} retired, not run` : ''));
   process.exit(fails ? 1 : 0);
 })();
