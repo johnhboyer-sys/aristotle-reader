@@ -1419,7 +1419,7 @@ function renderLens(){
   const forms = lensForms(w), id = forms.includes(S.lem) ? S.lem : forms[0], lm = LX.lem[id] || [id, ''];
   let h = `<div class="lens-top" data-test="lens-top"><div class="lens-h"><h2 class="lab" id="lensH" tabindex="-1">Where the commentators use</h2><button class="ib x" type="button" id="lensX" aria-label="Close">${CLOSE}</button></div>`;
   h += `<p class="lx-w"><span lang="grc" class="lx-dict">${esc(lm[0])}</span>${lm[1] ? ` <span class="cite">${esc(lm[1])}</span>` : ''}</p>`;
-  h += `<p class="cite lx-at">From <span lang="grc">${esc(w.w)}</span>, De an. ${esc(w.loc)}. Any form of the word counts.</p>`;
+  h += `<p class="cite lx-at">From <span lang="grc">${esc(w.w)}</span>, De an. ${esc(w.loc)}.</p>`;
   if (forms.length > 1) h += '<p class="tr-names lx-f" role="group" aria-label="Which word">' + forms.map((f, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-lem="${esc(f)}" aria-pressed="${f === id}" lang="grc">${esc((LX.lem[f] || [f])[0])}</button>`).join('') + '</p>';
   h += '</div>';
   const ss = lensSentences().filter(x => x.toks.some(t => t.lems.includes(id)));
