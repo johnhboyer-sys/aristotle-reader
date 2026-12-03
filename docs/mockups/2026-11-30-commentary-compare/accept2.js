@@ -434,7 +434,7 @@ check('D-C1', 'D: "Also on" gives one row per other commentator (none for the op
     // Owner, 2026-12-02: the section lists other commentators only, never the one whose note is open
     if (keys.includes(by)) bad.push(`${id}: ${by}'s own notes listed under Other commentary`);
     r.forEach(row => row.notes.forEach(x => { if (!/\d/.test(x.t) || !(A2greek(x.t) || /paraphrase|lemma only/i.test(x.t) || x.la)) bad.push(`${id}: entry "${x.t.slice(0, 40)}" does not say what the note is on`); }));
-    if (id === 'phil-1') { const s = r.find(x => /simplicius/.test(x.by)); if (!s || !/6,18/.test(s.t) || !/τῶν καλῶν/.test(s.t)) bad.push(`phil-1: Simplicius row reads "${s ? s.t.slice(0, 60) : '(none)'}"`); }
+    if (id === 'phil-1') { const s = r.find(x => /simplicius/.test(x.by)); if (!s || !/6,18/.test(s.t) || !/[Ττ]ῶν καλῶν/.test(s.t)) bad.push(`phil-1: Simplicius row reads "${s ? s.t.slice(0, 60) : '(none)'}"`); }
     await p.done();
   }
   return { ok: n > 0 && !bad.length, n, detail: `${n} rows; ` + short(bad, 5) };

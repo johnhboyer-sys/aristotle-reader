@@ -1147,48 +1147,340 @@
    "by": "simplicius",
    "from": "402a1",
    "to": "402a1",
-   "lemma": "τῶν καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες",
-   "cite": "In De an. 6,18",
-   "lines": 17,
-   "status": "excerpt",
-   "orig": "τὸ προοίμιον τὸν σκοπόν τε ἅμα τῆς προκειμένης πραγματείας ὁρίζει καὶ ὡς περισπούδαστον ἀνθρώποις ἅπασι γεραίρει. ἔτι τε συντείνει τὸν ἀκροατὴν τὸ δύσληπτον καθόλου τε τῆς τῶν οὐσιῶν θεωρίας καὶ ἰδίως τῆς ψυχικῆς ἐκφαῖνον.\n\nπᾶσαν μὲν οὖν εἴδησιν ἐν τοῖς καλοῖς τε καὶ τιμίοις τάττει, οὐ τὴν ὁποιανοῦν γνῶσιν εἴδησιν προσαγορεύων, ἀλλὰ τὴν ἐπιστημονικήν· κατὰ γὰρ ταύτην ἡμῖν τὸ εἰδέναι, κατὰ δὲ δόξαν τὸ οἴεσθαι.\n\nἀπολείπονται δὲ καὶ φαντασίαι καὶ αἰσθήσεις τῆς εἰδήσεως, συμβεβηκότων ἀεὶ καὶ οὐδεμιᾶς οὐσίας ἀντιλαμβανόμεναι.",
-   "en": "The preface defines the aim of the treatise before us and honours it as worth everyone’s effort. It also braces the listener by showing how hard to grasp is the study of substances in general, and of soul in particular.\n\nHe places all knowing among things fine and honourable, calling not just any cognition “knowing” but scientific cognition: by this we know, by opinion we only suppose.\n\nImaginings and perceptions fall short of knowing, since they always grasp accidents and no substance."
+   "lemma": "Τῶν καλῶν καὶ τιμίων τὴν εἴδησιν ὑπολαμβάνοντες",
+   "cite": "In De an. 6,18–34",
+   "status": "full",
+   "orig": "Τὸ προοίμιον τὸν σκοπόν τε ἅμα τῆς προκειμένης πραγματείας ὁρίζει καὶ ὡς περισπούδαστον ἀνθρώποις ἅπασι γεραίρει. ἔτι τε συντείνει τὸν ἀκροατὴν τὸ δύσληπτον καθόλου τε τῆς τῶν οὐσιῶν θεωρίας καὶ ἰδίως τῆς ψυχικῆς ἐκφαῖνον. πᾶσαν μὲν οὖν εἴδησιν ἐν τοῖς καλοῖς τε καὶ τιμίοις τάττει, οὐ τὴν ὁποιανοῦν γνῶσιν εἴδησιν προσαγορεύων, ἀλλὰ τὴν ἐπιστημονικήν· κατὰ γὰρ ταύτην ἡμῖν τὸ εἰδέναι, κατὰ δὲ δόξαν τὸ οἴεσθαι. ἀπολείπονται δὲ καὶ φαντασίαι καὶ αἰσθήσεις τῆς εἰδήσεως, συμβεβηκότων ἀεὶ καὶ οὐδεμιᾶς οὐσίας ἀντιλαμβανόμεναι. εἴδησις μὲν οὖν ἡ ἐπιστημονική ἐστι γνῶσις.\n\nκαλὰ δὲ καὶ τίμια τῷ μὲν ὑποκειμένῳ συντρέχει (καὶ γὰρ πᾶν τὸ ὄντως τίμιον καλόν, καὶ πᾶν τὸ καλὸν τίμιον), τῷ δὲ λόγῳ διαφέρει· καλὸν μὲν γάρ ἐστιν ὡς ἐραστὸν καὶ δι’ αὑτὸ αἱρετόν, τίμιον δὲ διὰ τὸ σεμνὸν καὶ ὑπερέχον, ὑποκλινομένων αὐτῷ τῶν ἄλλων οἷς ἐστι τίμιον. εἰκότως ἄρα ἄνθρωποι ὄντες καὶ κατὰ λόγον οὐσιωμένοι τῶν καλῶν καὶ τιμίων εἶναι ὑπολαμβάνομεν τὴν ἐπιστημονικὴν θεωρίαν, ὡς τὴν ἀρίστην οὖσαν τοῦ λόγου τελειότητα καὶ διὰ τοῦτο ἐφετήν τε αὐτῷ καθ’ αὑτὴν οὖσαν καὶ ἐγγενομένην τὸ ὑπερέχον αὐτῷ δωρουμένην.",
+   "en": "The preface defines the aim of the treatise before us and honours it as worth everyone’s effort. It also braces the listener by showing how hard to grasp is the study of substances in general, and of soul in particular. He places all knowing among things fine and honourable, calling not just any cognition “knowing” but scientific cognition: by this we know, by opinion we only suppose. Imaginings and perceptions fall short of knowing, since they always grasp accidents and no substance. Knowing, then, is scientific cognition.\n\nFine and honourable coincide in their subject (for everything truly honourable is fine, and everything fine is honourable), but differ in account: a thing is fine as lovable and choiceworthy for its own sake, honourable for its dignity and pre-eminence, the others to whom it is honourable bowing before it. Fittingly, then, since we are human and have our substance in reason, we suppose scientific study to be among things fine and honourable, as the best perfection of reason, and so desirable to reason for its own sake and, once present in it, giving it pre-eminence."
   },
   {
    "id": "simp-2",
    "by": "simplicius",
    "from": "402a2",
    "to": "402a3",
-   "lemma": "μᾶλλον δ’ ἑτέραν ἑτέρας ἢ κατὰ ἀκρίβειαν ἢ τῷ βελτιόνων τε καὶ θαυμασιωτέρων εἶναι",
-   "cite": "In De an. 6,35",
-   "lines": 14,
-   "status": "excerpt",
-   "orig": "Ἅπασα μὲν γὰρ ἐπιστήμη καλή τε καὶ τιμία, ἄλλη δὲ ἄλλης καλλίων τε καὶ τιμιωτέρα ἢ τῷ ἀκριβεστέρα εἶναι, ὡς γεωμετρία ἔχει πρὸς τὴν τῶν ἐν οὐρανῷ φαινομένων καταληπτικὴν ἀστρονομίαν, διὰ τὴν πόρρω αὐτῶν ἀπόστασιν ἀπολιμπανομένην τοῦ ἀκριβοῦς, ἢ τῷ βελτιόνων εἶναι, ὡς ἀνάπαλιν ἔχει ἀστρονομία καὶ ἡ περὶ τὰ φαινόμενα πρὸς ὀπτικὴν γεωμετρικήν τινα ὑπάρχουσαν.",
-   "en": "Every science is fine and honourable, but one is finer and more honourable than another either by being more exact, as geometry is to astronomy, which grasps what appears in the heavens and falls short of exactness because they are so far off; or by being about better things, as astronomy in turn is to optics, which is a kind of geometry."
+   "lemma": "Μᾶλλον δ’ ἑτέραν ἑτέρας ἢ κατὰ ἀκρίβειαν ἢ τῷ βελτιόνων τε καὶ θαυμασιωτέρων εἶναι",
+   "cite": "In De an. 6,35–7,14",
+   "status": "full",
+   "orig": "Ἅπασα μὲν γὰρ ἐπιστήμη καλή τε καὶ τιμία, ἄλλη δὲ ἄλλης καλλίων τε καὶ τιμιωτέρα ἢ τῷ ἀκριβεστέρα εἶναι, ὡς γεωμετρία ἔχει πρὸς τὴν τῶν ἐν οὐρανῷ φαινομένων καταληπτικὴν ἀστρονομίαν, διὰ τὴν πόρρω αὐτῶν ἀπόστασιν ἀπολιμπανομένην τοῦ ἀκριβοῦς, ἢ τῷ βελτιόνων εἶναι, ὡς ἀνάπαλιν ἔχει ἀστρονομία καὶ ἡ περὶ τὰ φαινόμενα πρὸς ὀπτικὴν γεωμετρικήν τινα ὑπάρχουσαν. ἀλλ’ αὗται μὲν μαθηματικαὶ οὖσαι πραγματεῖαι τῶν κυρίως ἀπολείπονται ἐπιστημῶν, ὡς μήτε οὐσίας οὖσαι μήτε ἐκ τῶν ἀληθινῶν ἀρχόμεναι αἰτίων· ἀληθινὰ γὰρ τὰ οὐσιώδη εἴδη.\n\nεἶεν δ’ ἂν καὶ ἐν ταῖς τῶν οὐσιῶν θεωρητικαῖς ἀκριβέστερον μὲν ἡμῖν τῆς περὶ τῶν οὐρανίων φυσιολογίας ἐγγινομένη ἡ περὶ ζῴων διὰ τὸ προσεχὲς οὐ λανθάνουσα, ἐκείνη δὲ ταύτης τῷ περὶ βελτιόνων εἶναι. βέλτιον μὲν οὖν ἐστι τοῦ ποτὲ ὄντος τὸ ἀίδιον, καὶ τὸ αἰτιώτερον ὡς τέλος ἢ ὡς ποιοῦν ἢ ὡς εἶδος τοῦ αἰτιατοῦ, καὶ ὅλως τὸ θεοῖς πλησιάζον τοῦ μᾶλλον ἀπωτέρω κατ’ οὐσίαν. ἀκριβεστέρα δὲ γνῶσις ἡ ἀναγκαία καὶ ἀπαράλειπτος καὶ ἡ οἰκεία τῷ γνωστῷ.",
+   "en": "Every science is fine and honourable, but one is finer and more honourable than another either by being more exact, as geometry is to astronomy, which grasps what appears in the heavens and falls short of exactness because they are so far off; or by being about better things, as astronomy and the study of the phenomena in turn are to optics, which is a kind of geometry. But these, being mathematical disciplines, fall short of the sciences in the strict sense, since they are not about substances and do not start from the true causes; for it is the essential forms that are true causes.\n\nAmong the sciences that study substances, too, the science of animals would come to us more exactly than the natural philosophy of the heavenly bodies, since, being close at hand, it does not escape us; but the study of the heavens would excel the study of animals by being about better things. Now the eternal is better than what exists at some time; what is more of a cause, as end or as maker or as form, is better than what it causes; and in general what is near the gods is better than what is further removed in substance. And the more exact cognition is the one that is necessary, that leaves nothing out, and that is proper to what is known."
   },
   {
    "id": "simp-3",
    "by": "simplicius",
    "from": "402a3",
    "to": "402a4",
-   "lemma": "δι’ ἀμφότερα ταῦτα τὴν περὶ ψυχῆς ἱστορίαν εὐλόγως ἂν ἐν πρώτοις τιθείημεν",
-   "cite": "In De an. 7,15",
-   "lines": 21,
-   "status": "excerpt",
-   "orig": "Διά τε ἀκρίβειαν καὶ διὰ τὸ περὶ βελτίω καὶ θαυμάσια ἔχειν. διὰ γὰρ τὴν πρὸς ἑαυτὴν αὐτῆς τῆς ψυχῆς οἰκειότητα ἐγγυτάτῳ ὂν τῷ γινώσκοντι τὸ γνωστὸν ἐναργῆ παρέχεται καὶ ἀκριβῆ τὴν τῶν συνθέτων γνῶσιν … ἡ δὲ ἱστορία ἀντὶ τῆς ἐπιστήμης εἴληπται νῦν· ἴσμεν γάρ φαμεν ὅσα ἀκριβῶς γινώσκομεν.",
-   "en": "For exactness, and for being about better and wonderful things. Because the soul is akin to itself, the thing known lies nearest the knower, and so it gives a clear and exact knowledge of the composite … Here “inquiry” (ἱστορία) stands for science: we say we know what we grasp exactly."
+   "lemma": "Δι’ ἀμφότερα ταῦτα τὴν περὶ ψυχῆς ἱστορίαν εὐλόγως ἂν ἐν πρώτοις τιθείημεν",
+   "cite": "In De an. 7,15–28",
+   "status": "full",
+   "orig": "Διά τε ἀκρίβειαν καὶ διὰ τὸ περὶ βελτίω καὶ θαυμάσια ἔχειν. διὰ γὰρ τὴν πρὸς ἑαυτὴν αὐτῆς τῆς ψυχῆς οἰκειότητα ἐγγυτάτω ὂν τῷ γινώσκοντι τὸ γνωστὸν ἐναργῆ παρέχεται καὶ ἀκριβῆ τὴν τῶν συνθέτων γνῶσιν· καὶ γὰρ ἡ τῶν συνθέτων ἡμῶν αὐτῶν συναίσθησις ἐναργής τε καὶ ἀκριβής. ἡ δὲ κατὰ νοῦν καὶ λόγον τῆς ψυχῆς αὐτῆς εἰς ἑαυτὴν ἐπιστροφὴ ἀπαθῶς γινομένη ἔτι ἐναργεστέρα καὶ ἀκριβεστέρα. ἀλλὰ καὶ αὐτῇ τῇ πρὸς ἑαυτὴν ἐπιστροφῇ ἀσώματον καὶ χωριστὴν σωμάτων ἑαυτὴν εὑρίσκουσα καὶ γνωστικὴν καὶ ἑαυτῆς κυρίαν διὰ τὸ κατὰ βούλησιν ζῆν καὶ ἀρχικὴν ὡς βελτίστην θαυμάσεται ὡς οὐκ ἀπεσπασμένην τῶν πρώτων αἰτίων. οὐ γὰρ ὡς αὐτόθεν πρώτην, ἀλλ’ ὡς ἐν τοῖς πρώτοις φησί, διὰ τὴν οἷον συνεχῆ πρὸς αὐτὰ ὑπόβασιν. ἡ δὲ ἱστορία ἀντὶ τῆς ἐπιστήμης εἴληπται νῦν· ἴσμεν γάρ φαμεν ὅσα ἀκριβῶς γινώσκομεν.",
+   "en": "For exactness, and for being about better and wonderful things. Because the soul is akin to itself, the thing known lies nearest the knower, and so it gives a clear and exact cognition of the composite; for our awareness of ourselves as composites is also clear and exact. But the reversion of the soul itself upon itself by intellect and reason, which takes place without affection, is clearer and more exact still. Moreover, finding itself, in this very reversion upon itself, to be incorporeal and separable from bodies, cognitive, master of itself because it lives by will, and fit to rule, it will wonder at itself as best, since it is not torn away from the first causes. For he says not that it is first outright, but that it is “among the first”, because its descent from them is, as it were, continuous. Here “inquiry” (ἱστορία) stands for science: we say we know what we grasp exactly."
   },
   {
    "id": "simp-4",
    "by": "simplicius",
    "from": "402a4",
    "to": "402a7",
-   "lemma": "δοκεῖ δὲ καὶ πρὸς ἀλήθειαν ἅπασαν ἡ γνῶσις αὐτῆς μεγάλα συμβάλλεσθαι",
-   "cite": "In De an. 7,—8,—",
-   "lines": 30,
-   "status": "excerpt",
-   "orig": "Καὶ καθ’ αὑτὴν μὲν ἡ περὶ ψυχῆς εἴδησις καλή τε καὶ τιμία ὡς εἴρηται, μειζόνως δὲ εἰ καὶ πρὸς πᾶσαν ἀλήθειαν μεγάλα ἡ γνῶσις αὐτῆς συντελεῖ, τουτέστι πρὸς τὴν τῶν ὄντων ἐπιστημονικὴν γνῶσιν. ἀλήθειαν γὰρ νῦν οὐ τὴν αἰσθητικὴν οὐδὲ τὴν δοξαστικὴν ἀκουστέον, ἀλλὰ τὴν ἐπιστημονικὴν καὶ τὴν τῶν οὐσιῶν …",
-   "en": "In itself the knowing of the soul is fine and honourable, as was said; more so if its knowledge contributes greatly to all truth, that is, to scientific knowledge of the things that are. For “truth” here means not the truth of perception or of opinion but scientific truth, the truth of substances …"
+   "lemma": "Δοκεῖ δὲ καὶ πρὸς ἀλήθειαν ἅπασαν ἡ γνῶσις αὐτῆς μεγάλα συμβάλλεσθαι, μάλιστα δὲ πρὸς τὴν φύσιν· ἔστι γὰρ οἷον ἀρχὴ τῶν ζῴων",
+   "cite": "In De an. 7,29–8,22",
+   "status": "full",
+   "orig": "Καὶ καθ’ αὑτὴν μὲν ἡ περὶ ψυχῆς εἴδησις καλή τε καὶ τιμία ὡς εἴρηται, μειζόνως δὲ εἰ καὶ πρὸς πᾶσαν ἀλήθειαν μεγάλα ἡ γνῶσις αὐτῆς συντελεῖ, τουτέστι πρὸς τὴν τῶν ὄντων ἐπιστημονικὴν γνῶσιν. ἀλήθειαν γὰρ νῦν οὐ τὴν αἰσθητικὴν οὐδὲ τὴν δοξαστικὴν ἀκουστέον, ἀλλὰ τὴν ἐπιστημονικὴν καὶ τὴν τῶν οὐσιῶν, πρὸς ἣν οὐ μόνον συμβάλλεται ἡ τῆς ψυχῆς γνῶσις, ἀλλὰ καὶ μεγάλως· πρὸς μὲν τὴν περὶ τῶν ὄντων, ἐπειδὴ ὡς ἐν τοῖς Περὶ ζῴων μορίων ἔφη, οὐκ ἄνευ τῆς τοῦ νοῦ γνώσεως τὸ νοητὸν οἷόν τε γνῶναι, οὐδ’ ἄνευ τῆς τοῦ ἡμετέρου νοῦ, εἴ γε ἡμῖν ὁπωσοῦν γνωστὰ τὰ νοητά.\n\nὁμοίως μὲν οὖν οὐδὲ τὰ αἰσθητὰ ἄνευ τῆς τοῦ αἰσθητικοῦ, ἀλλ’ ἐπεὶ οὐκ ἐπιστητὰ οὐδὲ οὐσίαι, λόγος δὲ καὶ νοῦς ὁ τῶν οὐσιῶν καὶ τῶν φυσικῶν θεωρητικός, ἡ τούτου γνῶσις καὶ πρὸς τὴν τῶν φυσικῶν γνῶσιν ὡς ἐπιστητῶν ἱκανῶς συντελεῖ. ἔτι διὰ τὸ μέσην τῶν τε ἀληθῶς νοητῶν καὶ τῶν φυσικῶς ὄντων καὶ τῶν ἀμερίστων τε καὶ μεριστῶν εἶναι τὴν ψυχὴν καὶ ἡ περὶ αὐτῆς θεωρία ἱκανὴ πρὸς τὰς τῶν ἄκρων συμβάλλεσθαι φιλοσοφίας· πρὸς μὲν τὴν πρώτην διὰ τὴν πρὸς τὰ ἄλλα τῆς ψυχῆς ὁμοιότητα (ἐκ γὰρ τῶν μέσων ῥᾴων ἡ πρὸς τὰ κρείττω ἀναφορά), πρὸς δὲ τὴν φυσικὴν μάλιστα διὰ τὸ ὡς ἐξ αἰτίας τὰ αἰτιατὰ γινώσκειν ἐπιστημονικὸν ὑπάρχειν.\n\nεἰκότως οὖν μάλιστα πρὸς τὴν φύσιν, διότι ἡ ἐξ αἰτίων τῶν αἰτιατῶν γνῶσις κυριωτέρα τῆς ἐκ τῶν αἰτιατῶν εἰς τὰ αἴτια ἀναγομένης. ἐκ δὲ τῆς ψυχῆς τὰ φυσικὰ ὡς ἐξ ἀρχῆς ἤρτηται· κυριώτατα γὰρ τῶν φυσικῶν τὰ ζῷα, ὧν οἷον ἀρχή, φησίν, ἡ ψυχή, τὸ οἷον προσθείς, ὅτι τὸ εἶδος καὶ ἡ νοερὰ καὶ ἡ ἀμέριστος οὐσία ὄντως ἀρχή, ἡ δὲ ψυχὴ ἐκβᾶσα τῆς ἀμερίστου καθαρῶς οὐσίας καὶ τῆς ἀληθῶς ἀρχῆς ἀπολείπεται. καὶ γὰρ ἡ εἰδητικὴ ἀρχὴ ἀμέριστος (πᾶν γὰρ εἶδος ὅρος καὶ οὗ ἕνεκα· τελειότης γάρ) καὶ τὸ ὅθεν ἡ ἀρχὴ τῆς κινήσεως· νοῦς γὰρ τὸ πρώτως κινοῦν. δοκεῖ δὲ ἔφη οὐχ ὡς ἀμφισβητῶν, ἀλλ’ ὡς καὶ ὑπὸ τῶν ἄλλων ὁμολογούμενον.",
+   "en": "In itself the knowing of the soul is fine and honourable, as was said; more so if its cognition contributes greatly to all truth, that is, to scientific cognition of the things that are. For “truth” here means not the truth of perception or of opinion but scientific truth, the truth of substances, to which the cognition of the soul contributes, and contributes greatly. It contributes to the truth about the things that are, since, as he said in the Parts of Animals (641b1), the intelligible cannot be known without the cognition of intellect, and not without that of our own intellect, if intelligibles are knowable to us in any way at all.\n\nIn the same way, sensibles are not known without the cognition of the perceptive power either; but since they are not objects of science, nor substances, while reason and intellect are what study substances and natural things, the cognition of this contributes amply to the cognition of natural things too, as objects of science. Again, because the soul is intermediate between what is truly intelligible and what exists by nature, and between the indivisible and the divisible, the study of it is able to contribute to the philosophies of the extremes: to first philosophy through the soul’s likeness to the other things (for from intermediates the ascent to what is higher is easier), and most of all to natural philosophy, because it is scientific to know what is caused as from its cause.\n\nFittingly, then, “most of all to nature”, since cognition of what is caused from its causes is more proper than cognition that ascends from what is caused to the causes. And natural things depend on the soul as on a principle; for the chief natural things are animals, of which the soul is, he says, “a sort of principle”. He adds “a sort of” because form, the intellective and indivisible substance, is truly a principle, whereas the soul, having stepped out of the purely indivisible substance, falls short of the true principle. For the formal principle is indivisible (for every form is a limit and that for the sake of which, since it is a perfection), and so is that from which the principle of motion comes; for intellect is what first moves. He said “it seems” not as disputing it, but as something others also agree on.",
+   "quotes": [
+    {
+     "ref": "PA 641b1",
+     "after": "ὡς ἐν τοῖς Περὶ ζῴων μορίων ἔφη"
+    }
+   ]
+  },
+  {
+   "id": "simp-5",
+   "by": "simplicius",
+   "from": "402a7",
+   "to": "402a8",
+   "lemma": "Ἐπιζητοῦμεν δὲ θεωρῆσαι καὶ γνῶναι τήν τε φύσιν αὐτῆς καὶ τὴν οὐσίαν",
+   "cite": "In De an. 8,23–33",
+   "status": "full",
+   "orig": "Σαφέστερον τὸν σκοπὸν ἐκτίθεται διὰ τούτων, τῆς τε ψυχικῆς οὐσίας καὶ τῶν καθ’ αὑτὰ ὑπαρχόντων αὐτῇ τε τῇ ψυχῇ καὶ δι’ ἐκείνην τοῖς ζῴοις ὄντα θεωρητικόν τε καὶ γνωστικόν. δηλοῖ δὲ ἡ μὲν θεωρία τὴν ἐκ τῆς ἐναργείας καὶ ἐκ τῶν τῇ αἰσθήσει φαινομένων ἀναφορὰν εἰς τὴν περὶ αὐτῆς ἀλήθειαν, ἡ δὲ γνῶσις τὴν κατὰ λόγον ἐπιστημονικὴν κατάληψιν. ἡ δὲ φύσις οὔτε τὸ γένος δοκεῖ μοι δηλοῦν (οὐ γὰρ συνήθης ἡ χρῆσις) οὔτε ἐκ παραλλήλου ταὐτὸν τῇ οὐσίᾳ σημαίνει· ἀλλ’ ἡ μὲν τὸ ὅσον αὐτῆς πρὸς τὰ φυσικῶς ὄντα ἀποκλῖνον δηλοῖ, ἡ δὲ οὐσία τὸ πρὸς τὰ νοητὰ συγγενὲς καὶ χωριστόν.",
+   "en": "He sets out his aim more clearly in these words: to study and to know the substance of the soul and what belongs in its own right to the soul itself and, through it, to animals. “Study” indicates the ascent from what is evident and from what appears to perception to the truth about the soul; “know”, the scientific grasp by reason. “Nature” does not seem to me to mean the genus (for that use is not customary), nor does it mean the same as “substance”, as a synonym set beside it; rather, “nature” indicates as much of the soul as inclines towards the things that exist by nature, and “substance” what in it is akin to the intelligibles and separable."
+  },
+  {
+   "id": "simp-6",
+   "by": "simplicius",
+   "from": "402a8",
+   "to": "402a8",
+   "lemma": "Εἶθ’ ὅσα συμβέβηκε",
+   "cite": "In De an. 8,34–9,14",
+   "status": "full",
+   "orig": "Τὰ καθ’ αὑτὰ δηλαδή· τὰ γὰρ ὡς ψυχῇ. καὶ ἐπεὶ προηγεῖται κατὰ τὴν ἐξ αἰτίων γνῶσιν ἐπιστημονικὴν οὖσαν ἡ τῆς οὐσίας τῆς τῶν συμβεβηκότων, βουλόμεθα δὲ γενέσθαι ἐπιστήμονες, εἰκότως ἐπιζητοῦμεν πρότερον γνῶναι τὴν οὐσίαν, εἶθ’ ὅσα συμβέβηκεν. ἀλλ’ ἐπεὶ ἐκ τῶν ἡμῖν γνωριμωτέρων ἐπὶ τὰ φύσει πρότερα ἡ μάθησις, ἀναγκαίως ἐν τῇ διδασκαλίᾳ ἀπὸ τῶν συμβεβηκότων τὴν οὐσίαν αἱρεῖ, ὧν τὰ μὲν ἴδια πάθη τῆς ψυχῆς εἶναι δοκεῖ, πάθη λέγων οὐ τὰ ὁπωσοῦν αὐτῇ ὑπάρχοντα (οὐ γὰρ καὶ τὰς μονίμους αὐτῆς νοερὰς ἐνεργείας), ἀλλ’ ὅσα τῷ παθεῖν τι αὐτὴν ὑπάρχει, οἵα ἡ εἰς σῶμα ῥοπὴ καὶ ὅλως ἡ κατὰ προβολὴν ζωή· ἐν γὰρ ἀποστάσει πως τῇ ἀφ’ ἑαυτῆς, τοῦτο δὲ πάθος· ἐπεὶ ἡ μόνιμος ἐνέργεια ἡ αὐτὴ τῇ οὐσίᾳ καὶ οὐ συμβεβηκός.\n\nτῶν δὲ συμβεβηκότων, ἃ καὶ πάθη ἔφη, τὰ μέν ἐστιν ἴδια τῆς ψυχῆς, ὡς ἡ θεωρητικὴ αὐτῆς γνῶσις οὐδὲν αἰσθήσει ἢ φαντασίᾳ ἢ ὅλως τῷ σώματι χρωμένη· ὅση δὲ αἰσθητικὴ καὶ φανταστικὴ καὶ ἡ ταύταις χρωμένη πρακτικὴ γνῶσις, κοινὴ καὶ τοῖς ἄλλοις ζῴοις ὑπάρχει. οὐδὲ μόνων ἐστὶ τῶν ζῴων, ἅπερ ἐστὶ τὰ σύνθετα, ἀλλὰ καὶ αὐτῆς τῆς ψυχῆς. ὡς γὰρ ἐρεῖ, ἢ ἄρχεται ἐξ αὐτῆς ἢ λήγει εἰς αὐτήν.",
+   "en": "That is, those that belong to it in its own right; for these belong to it as soul. And since, in cognition from causes, which is scientific, cognition of the substance comes before that of the accidents, and we wish to have science, we fittingly seek first to know the substance, “then whatever belongs” to it. But since learning proceeds from what is better known to us to what is prior by nature, in teaching he must reach the substance from the accidents, “of which some seem to be affections proper to the soul” (402a9). By affections he means not whatever belongs to it in any way at all (for he does not mean its abiding intellective activities as well), but whatever belongs to it through its being affected in some way, such as its inclination towards body and, in general, the life of projection; for this lies in a kind of departure from itself, and that is an affection; since the abiding activity is the same as the substance, and not an accident.\n\nOf the accidents, which he also called affections, some are proper to the soul, such as its theoretical cognition, which makes no use of perception or imagination or of the body at all; but all perceptive and imaginative cognition, and the practical cognition that uses these, belongs in common to the other animals as well. Nor do these belong to animals alone, that is, to the composites, but also to the soul itself. For, as he will say, they either begin from it or end in it.",
+   "quotes": [
+    {
+     "ref": "De an. 402a9",
+     "orig": "ὧν τὰ μὲν ἴδια πάθη τῆς ψυχῆς εἶναι δοκεῖ",
+     "en": "“of which some seem to be affections proper to the soul”",
+     "aristotle": [
+      {
+       "loc": "402a9",
+       "gr": "ὧν τὰ μὲν ἴδια πάθη τῆς ψυχῆς εἶναι δοκεῖ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simp-7",
+   "by": "simplicius",
+   "from": "402a10",
+   "to": "402a11",
+   "lemma": "Πάντῃ δὲ καὶ πάντως ἐστὶ τῶν χαλεπωτάτων λαβεῖν τινα πίστιν περὶ αὐτῆς",
+   "cite": "In De an. 9,15–10,9",
+   "status": "full",
+   "orig": "Αἱρετὴν ἐκ τῶν εἰρημένων τὴν περὶ ψυχῆς ἐπιδείξας θεωρίαν καὶ ὅτι μάλιστα ἐπιζητοῦμεν τὴν οὐσίαν αὐτῆς γνῶναι προειπών, συντείνων τοὺς φιλοθεάμονας τῶν ὄντων, τὸ δύσληπτον πρῶτον μὲν καθόλου τῆς τῶν οὐσιῶν γνωστικῆς μεθόδου ὑπομιμνήσκει. οὔτε γὰρ εἰ μία ἢ πλείους ῥᾴδιον γνῶναι· καὶ γὰρ ἂν μία δόξειεν, ἐπεὶ καὶ αὐτὴ ἡ ζητουμένη οὐσία κοινὴ καὶ μία τις ἐν πᾶσιν εἶναι δοκεῖ καὶ ἡ τοῦ ὄντος κοινωνία, καὶ διὰ τὸ μίαν παραδίδοσθαι μέθοδον, ἐπὶ μὲν τῶν ἁπλῶν ἰδιοτήτων τὴν κατ’ ἐπιβολὴν σύνεσιν, ᾗ τοὺς ὅρους γινώσκομεν, ἐπὶ δὲ τῶν ἐκ πλειόνων τὴν ὡς ἐκ γένους καὶ διαφορῶν· καὶ πλείους αὖ διὰ τὴν ἑτερότητα τῶν τε γενῶν καὶ τῶν διαφορῶν καὶ δηλονότι καὶ τῶν εἰδῶν. εἴτε δὲ μία εἴτε πλείους εἴτε, ὅπερ ἀληθές, καὶ μία καὶ πλείους, οὐκ εὔκολος αὐτῆς ἡ κατάληψις, ἐπειδὴ καὶ πᾶσα ἐπιστημονικὴ ἕξις δύσληπτος, φύσεώς τε δεομένη ἐπιτηδείας καὶ γυμνασίας μακρᾶς καὶ διακεκαθαρμένης τῆς λογικῆς ζωῆς, εἰ μέλλοιμεν ὀρθῶς πάντως τοῦ προτιθεμένου τὴν οὐσίαν εὐέκτως αἱρεῖν.\n\nἀλλὰ τοῦτο τὸ ζήτημα οὐκ ἴδιον τῆς περὶ ψυχῆς θεωρίας, κοινὸν δέ φησι πολλοῖς ἑτέροις, ἐφ’ ὅσων τὸ τί ἐστι ζητοῦμεν· κοινὴ γὰρ τούτων ἁπάντων ἡ ὁριστική. εἶτα ὅτι μία μετὰ παραμυθίας ὑποθέμενος (ὡς γὰρ μία ἡ τῶν καθ’ αὑτὰ ὑπαρχόντων ἐπιστήμη, ἥπερ ἐστὶν ἡ ἀποδεικτική, οὕτω καὶ ἡ τοῦ τί ἦν εἶναι μία ἡ ὁριστική, ἐπεὶ καὶ ἡ διαιρετικὴ μία καὶ ἡ ἀναλυτικὴ ὡσαύτως), ζητητέον φησὶ τὴν μέθοδον ταύτην οὕτω δηλαδὴ ὡς ἕξιν κτήσασθαι ὁριστικήν.\n\nἐπεὶ δὲ καὶ πολλαὶ τρόπον τινὰ (ὑπέμνησεν δὲ καὶ τοῦτο διὰ τοῦ δεήσει γὰρ λαβεῖν περὶ ἕκαστον τίς ὁ τρόπος· δεῖ γὰρ ἐφ’ ἑκάστου ἰδιοτρόπως τῇ κοινῇ χρήσασθαι μεθόδῳ)· ἐπεὶ οὖν καὶ πολλαί, ἔτι χαλεπώτερον γίνεται τὸ πραγματευθῆναι, τουτέστι τὸ τὴν ἴδιον ἑκάστου ἑλεῖν οὐσίαν. τὸ δὲ ἐπιφερόμενον τὸ ἐὰν δὲ φανερὸν ᾖ, πότερον ἀπόδειξις καὶ τὰ ἑξῆς ἐξήγησις εἶναί μοι τοῦ προειρημένου δοκεῖ τοῦ δεήσει γὰρ λαβεῖν περὶ ἕκαστον τίς ὁ τρόπος, ὡς ἑπομένου τούτου καὶ τοῖς μίαν ἡντιναοῦν τὴν τοῦ τί ἐστιν ὁμολογοῦσι μέθοδον. ἕπεται γὰρ καὶ τούτοις ζητεῖν, ἐκ τίνων ἀρχῶν ὁ ἴδιος ἑκάστου ἀποδοθήσεται ὁρισμός.",
+   "en": "Having shown from what has been said that the study of the soul is worth choosing, and having said beforehand that it is above all its substance that we seek to know, he rouses those who love the spectacle of the things that are, and first reminds us in general how hard to grasp is the method for knowing substances. For it is not easy to know whether it is one or many. It might seem one, since the substance sought is itself thought to be common and some one thing in all, as is the sharing in being, and because one method is handed down: for simple properties, the understanding by direct apprehension, by which we know the terms; for things made of several, the one as from genus and differentiae. And again it might seem many, because of the otherness of the genera and of the differentiae and, plainly, of the species. But whether it is one or many or, as is true, both one and many, it is not easy to grasp, since every scientific state too is hard to acquire, needing a suitable nature, long training, and a purified rational life, if we are to seize the substance of what is set before us rightly on every count and with a sound disposition.\n\nBut this question, he says, is not peculiar to the study of the soul; it is common to many others, all those in which we seek the what-it-is; for the definitional method is common to them all. Then, having supposed, with a word of support, that it is one (for as the science of what belongs to things in their own right is one, namely the demonstrative, so the science of the essence, the definitional, is one, since the method of division too is one, and likewise the method of analysis), he says that this method must be sought, plainly so as to acquire a definitional state.\n\nBut since the methods are also in a way many (he reminded us of this too with the words “for we shall have to grasp, for each thing, what the manner is” (402a18), since in each case one must use the common method in a manner peculiar to it), since, then, they are also many, “it becomes still harder to deal with” (402a17), that is, to seize the substance peculiar to each. The words that come next, “and if it is clear whether it is demonstration” (402a19) and the rest, seem to me an explanation of the earlier “for we shall have to grasp, for each thing, what the manner is”, on the ground that this follows even for those who agree that the method of the what-it-is is one, whichever it may be. For it follows for them too to inquire from what principles the definition peculiar to each will be given.",
+   "quotes": [
+    {
+     "ref": "De an. 402a18",
+     "orig": "δεήσει γὰρ λαβεῖν περὶ ἕκαστον τίς ὁ τρόπος",
+     "en": "“for we shall have to grasp, for each thing, what the manner is”",
+     "aristotle": [
+      {
+       "loc": "402a18",
+       "gr": "δεήσει γὰρ λαβεῖν περὶ ἕκαστον"
+      },
+      {
+       "loc": "402a19",
+       "gr": "τίς ὁ τρόπος"
+      }
+     ]
+    },
+    {
+     "ref": "De an. 402a17",
+     "orig": "ἔτι χαλεπώτερον γίνεται τὸ πραγματευθῆναι",
+     "en": "“it becomes still harder to deal with”",
+     "aristotle": [
+      {
+       "loc": "402a17",
+       "gr": "ἔτι χαλεπώτερον"
+      },
+      {
+       "loc": "402a18",
+       "gr": "γίνεται τὸ πραγματευθῆναι"
+      }
+     ]
+    },
+    {
+     "ref": "De an. 402a19",
+     "orig": "ἐὰν δὲ φανερὸν ᾖ, πότερον ἀπόδειξις",
+     "en": "“and if it is clear whether it is demonstration”",
+     "aristotle": [
+      {
+       "loc": "402a19",
+       "gr": "ἐὰν δὲ φανερὸν ᾖ πότερον ἀπόδειξίς"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simp-8",
+   "by": "simplicius",
+   "from": "402a21",
+   "to": "402a22",
+   "lemma": "Ἄλλαι γὰρ ἄλλων ἀρχαί",
+   "cite": "In De an. 10,10–18",
+   "status": "full",
+   "orig": "Ἕτεραι γοῦν ἀριθμῶν καὶ ἕτεραι ἐπιπέδων καὶ ἄλλαι τῶν φυσικῶν καὶ ἐπὶ πάντων ὁμοίως. κατὰ συμβεβηκὸς δὲ ἴδια τὰ ἀποδεικνύμενα λέγεται, κἂν οὐσιώδη ᾖ, ὅτι ὡς ἄλλο ἄλλου κατηγορεῖται πᾶν δεικνύμενον καὶ διὰ τοῦτο μὲν συμβεβηκὸς ὡς σὺν ἄλλῳ βεβηκός· ἴδιον δέ, ἐπειδὴ καὶ τὸ κοινὸν πλειόνων ἰδιοτρόπως χρὴ γινώσκεσθαι διὰ τῆς ἀποδείξεως. οὕτω μὲν οὖν πρῶτον κοινῇ τὸ δύσληπτον τῆς ὁριστικῆς ὑπέμνησεν ἕξεως. προςτίθησι δὲ καὶ τὴν ἴδιον ἐπὶ τῆς ψυχικῆς οὐσίας χαλεπότητα, ἅμα καὶ τὰ προβλήματα ἐκτιθέμενος περὶ ὅσων ζητήσει διὰ τοῦ·",
+   "en": "Numbers, at any rate, have some principles, planes others, natural things others again, and so in every case. The things demonstrated are called “incidental properties”, even if they are essential, because everything shown is predicated as one thing of another; for this reason they are accidents, as having come along with something else; and properties, since even what is common to several must be known through demonstration in a manner peculiar to each. In this way, then, he first reminded us, in common terms, how hard the definitional state is to acquire. He adds the difficulty peculiar to the substance of the soul, at the same time setting out the problems, all that he will inquire about, in the words:"
+  },
+  {
+   "id": "simp-9",
+   "by": "simplicius",
+   "from": "402a22",
+   "to": "402a23",
+   "lemma": "Πρῶτον δ’ ἴσως ἀναγκαῖον διελεῖν, ἐν τίνι τῶν γενῶν καὶ τί ἐστιν",
+   "cite": "In De an. 10,19–35",
+   "status": "full",
+   "orig": "Ἐπείπερ ἐν τοῖς ὁριστικοῖς λόγοις πρὸ πάντων ἐστὶ τὸ γένος λαμβανόμενον καὶ τότε ἡ διαφορά, διότι ἀμέριστον τὸ εἶδος καὶ ἀμερίστως τό τε ὡρισμένον καὶ χαρακτηριστικὸν συνειληφός, ὁ λόγος ἅμα τε διαιρῶν καὶ συνάγων ἰδίᾳ πρῶτον αὐτοῦ ἐμφαίνει τὸ ὡρισμένον, ἔπειτα δὲ τὸ χαρακτηριστικόν, ὧν τὸ μὲν ἐν τῷ τί ἐστι, τὸ δὲ ἐν τῷ ὁποῖόν τί ἐστι γινώσκεταί τε καὶ λέγεται. διὸ καὶ αὐτὸς εἰπὼν ἐν τίνι τῶν γενῶν ἀναγκαῖον διελεῖν προστέθεικε καὶ τί ἐστι, σαφηνίζων τί δηλοῖ τὸ ἐν γένει εἶναι, ὅτι καθ’ ὅ τί ἐστιν, ὥσπερ ἐν διαφοραῖς καθ’ ὃ τοιόνδε.\n\nἀμφισβητεῖται δὲ ἐπὶ ψυχῆς, εἰ τὸ γένος αὐτῆς οὐσία ἢ ποιὸν ἢ ποσόν. διὸ καὶ τούτων εἰδικῶς τῶν τριῶν ἐμνήσθη κατηγοριῶν, ὡς ἐν ταῖς φερομέναις δόξαις τῶν τριῶν λεγομένων, προσθεὶς δὲ τὸ ἢ καί τις ἄλλη τῶν διαιρεθεισῶν κατηγοριῶν διὰ τὸ ἐνδέχεσθαί τινας καὶ ὑπ’ ἄλλην αὐτὴν ἄγειν. οἱ μὲν οὖν Πυθαγόρειοι καὶ Πλάτων οὐσίαν αὐτήν φασιν· οἱ δὲ ἁρμονίαν σωμάτων εἰπόντες καὶ οἱ τοιάνδε κρᾶσιν ἐν τῷ ποιῷ τίθενται. Ξενοκράτης δὲ ἀριθμὸν αὐτὴν θέμενος ἐν ποσῷ δοκεῖ.",
+   "en": "Since in definitional accounts the genus is taken before all else and then the differentia, because the species is indivisible and has taken together, indivisibly, both what is determinate and what is distinctive, the account, at once dividing and gathering, first displays separately the species’ determinate element and then its distinctive one; of these, the first is known and stated in the what-it-is, the second in the what-sort-of-thing-it-is. That is why he too, having said that it is necessary to determine “in which of the genera” it is, added “and what it is”, making clear what being in a genus signifies, namely being in it in respect of what a thing is, just as being in differentiae is in respect of being of such a kind.\n\nIn the case of the soul it is disputed whether its genus is substance or quality or quantity. That is why he mentioned these three categories specifically, since these three are named in the opinions on record, and added “or some other of the categories we have distinguished” (402a24), because some might bring it under another category too. The Pythagoreans and Plato say it is a substance; those who called it a harmony of bodies, and those who called it a blend of a certain sort, place it in quality. Xenocrates, by making it a number, seems to put it in quantity.",
+   "quotes": [
+    {
+     "ref": "De an. 402a24",
+     "orig": "ἢ καί τις ἄλλη τῶν διαιρεθεισῶν κατηγοριῶν",
+     "en": "“or some other of the categories we have distinguished”",
+     "aristotle": [
+      {
+       "loc": "402a24",
+       "gr": "ἢ καί τις"
+      },
+      {
+       "loc": "402a25",
+       "gr": "ἄλλη τῶν διαιρεθεισῶν κατηγοριῶν"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simp-10",
+   "by": "simplicius",
+   "from": "402a25",
+   "to": "402a26",
+   "lemma": "Ἔτι δὲ πότερον τῶν ἐν δυνάμει ἢ μᾶλλον ἐντελέχειά τις· διαφέρει γὰρ οὔ τι σμικρόν",
+   "cite": "In De an. 11,1–24",
+   "status": "full",
+   "orig": "Ἡ μὲν πρώτη καὶ εἰλικρινὴς ἐντελέχεια τὸ εἶδός ἐστιν· ἡ γὰρ ἐνέργεια καὶ ἡ τελειότης τὸ εἶδος. ἐν δυνάμει δὲ ὂν οὐχ ἡ ὕλη μόνη ὡς ἀτελὴς καθ’ αὑτὴν ἐν τῷ δεκτικῷ τῶν εἰδῶν οὐσιωμένη, ἀλλὰ καὶ πᾶν τὸ εἰδοπεποιημένον, μάλιστα δὲ τὸ σύνθετον διὰ τὴν πρὸς ὕλην κοινωνίαν· ἤδη δὲ καὶ πᾶν τὸ σῶμα κἂν ἄυλον ᾖ, ὡς μὴ καθ’ ἑαυτὸ μηδ’ ὑφ’ ἑαυτοῦ ζῶν, ἀλλ’ ἑτέρωθεν· οὐ γὰρ ὡς σῶμα. ἡ δὲ ψυχὴ κατὰ μὲν ἀλήθειαν μέση τῶν εἰδῶν καὶ τῶν εἰδοπεποιημένων ὡς ὅλη δι’ ὅλης ἑαυτῆς τὴν πρὸς ἑκάτερον ἐμφαίνουσα κοινωνίαν. ἀξιοῦται δὲ ὑπὸ Ἀριστοτέλους διὰ τὸ ἀφ’ ἑαυτῆς ζῆν τε καὶ ἐγείρεσθαι, καὶ ὡς κινητικὴ τῶν σωμάτων ἀρχὴ οὐ πρὸς τὸ ὁριζόμενον ἀλλὰ πρὸς τὸ ὁρίζον ἀποκλίνειν.\n\nδιὸ καὶ οὕτω πως ἔφη ἢ μᾶλλον ἐντελέχεια, ἐπειδὴ οὐκ εἰλικρινῶς οὐδὲ ἁπλῶς, εἴ γε καὶ ἡ λογικὴ ψυχὴ καὶ ὁ μετεχόμενος ὑπ’ αὐτῆς νοῦς δυνάμει τε καὶ ὑλικὸς λέγεται. διὰ τὴν αὐτὴν δὲ αἰτίαν καὶ τὸ τὶς πρόσκειται, ὅτι μὴ ἀπροσδιορίστως καὶ ἁπλῶς ἐστιν ἐντελέχεια, ἀλλ’ ὑποβεβηκότως. ὅθεν οὐδὲ ἀεὶ κατὰ τὴν τελείαν ἵσταται ἐνέργειαν, ἀλλ’ ἐνίοτε κατὰ τὴν ἀτελεστέραν τὴν κατὰ τὴν ἕξιν.\n\nἐν δυνάμει δὲ ὂν καὶ τὸ εἰδοποιούμενον θέμενος, ὅπερ ἐντελεχείᾳ μέν ἐστιν, οὐ μὴν ἐντελέχεια (αὕτη γὰρ τὸ εἶδος), εἰκότως τῷ ἐν δυνάμει οὐ τὸ ἐντελεχείᾳ, ἀλλὰ τὴν ἐντελέχειαν ἀντιτέθεικεν. ἐν μὲν γὰρ ἐντελεχείᾳ τὸ εἰδοποιηθέν, τὸ δὲ εἶδος οὐκ ἐν αὐτῇ, ἀλλ’ αὐτή, ὅπερ οὐ σμικρὸν διαφέρει. ἡ μὲν γάρ ἐστι καθ’ αὑτὴν οὐσία, ὡς ἐν τῷ Ζ τῆς Μετὰ τὰ φυσικὰ μανθάνομεν, ἡ δὲ καθ’ ἕτερον, καὶ ἡ μὲν πρώτη ἡ δὲ δευτέρα, καὶ ἡ μὲν αἰτία ἡ δὲ αἰτιατή.",
+   "en": "The first and pure actuality is the form; for the activity and the perfection are the form. What is potentially is not only matter, incomplete in itself and having its substance in being receptive of forms, but also everything that has been given form, and above all the composite, because of its sharing with matter; and indeed every body too, even an immaterial one, since it does not live of itself or by itself but from elsewhere; for it does not live as body. The soul in truth is midway between forms and things given form, as displaying through the whole of itself, entire, its sharing with each. But Aristotle holds that, because it lives and is roused from itself, and as the principle that moves bodies, it leans not towards what is bounded but towards what bounds.\n\nThat is why he spoke somewhat in this way, “or rather an actuality”, since it is not so purely or simply, if indeed even the rational soul and the intellect it participates in are called potential and material. For the same reason “a sort of” is added: it is an actuality not without qualification and simply, but at a lower level. Hence it does not always stand in complete activity, but sometimes in the less complete activity, that of the state.\n\nHaving counted among things that are potentially even what is given form, which is in actuality but is not an actuality (for actuality is the form), he was right to set against what is “potentially” not what is in actuality but “actuality”. For what has been given form is in actuality, but the form is not in actuality; it is actuality, and that “makes no small difference”. For the one is substance in its own right, as we learn in book Z of the Metaphysics, the other through something else; the one is first, the other second; the one is cause, the other caused."
+  },
+  {
+   "id": "simp-11",
+   "by": "simplicius",
+   "from": "402b1",
+   "to": "402b1",
+   "lemma": "Σκεπτέον δὲ καὶ εἰ μεριστὴ ἢ ἀμερής",
+   "cite": "In De an. 11,25–37",
+   "status": "full",
+   "orig": "Μεριστὴ μὲν ἁπλῶς ἡ σωματικὴ οὐσία πᾶσα, ἄλλων ἀλλαχοῦ τῶν μορίων κειμένων· ἀμέριστος δὲ εἰλικρινῶς ἡ νοερά· πολὺ δὲ βάθος ἔχουσα καὶ ἡ μεταξὺ ἀμφοῖν οὐσία, ἐν ᾗ καὶ ἡ ψυχή. δηλοῖ δὲ τὴν μὲν εἰς τὸ μεριστὸν αὐτῆς ὑπόβασιν ἡ κατὰ ἀπόστασιν τοῦ γνωστοῦ ἀντίληψις καὶ ἡ ἀφ’ ἑτέρων εἰς ἕτερα μετάβασις καὶ ἡ κατὰ μέρος ἐπὶ τῶν ζητουμένων διέξοδος· τὴν δὲ τοῦ ἀμερίστου μέθεξιν ἡ κατὰ τὸ γνωστὸν τῆς γνώσεως στάσις (ἕνωσις γὰρ ἀμφοῖν ἥδε ἀμερής) καὶ ἡ καθ’ ὅρους ἀεὶ ἐν τῇ μεταβολῇ βάσις καὶ ἡ μετὰ τὴν κατὰ μέρος διέξοδον εἰς ἓν συναγωγή. ὁ δὲ Ἀριστοτέλης ὥσπερ πρὸς τῷ εἴδει, οὕτω καὶ πρὸς τῷ ἀμερίστῳ μᾶλλον τίθεται τὴν ψυχήν, τοῦτο μὲν ὡς οὐ μεριστήν, τοῦτο δὲ ὡς οὐ μόνον τῶν μεριστῶν, ἀλλὰ καὶ τῆς περὶ τὰ σώματα μεριζομένης οὐσίας ἐξῃρημένης τῆς λογικῆς ψυχῆς.",
+   "en": "All bodily substance is divisible without qualification, its parts lying in different places; intellective substance is purely indivisible; and the substance between the two, to which the soul also belongs, has great depth. Its descent into the divisible is shown by its apprehending what is known at a distance, by its passing from some things to others, and by its working part by part through the things it inquires into; its participation in the indivisible, by the coming to rest of cognition in what is known (for this union of the two is without parts), by its always taking its footing on fixed terms in the course of change, and by its gathering into one after working through part by part. Aristotle, as he places the soul nearer to form, so places it nearer to the indivisible: on the one hand as not divisible, on the other because the rational soul transcends not only divisible things but also the substance divided about bodies."
+  },
+  {
+   "id": "simp-12",
+   "by": "simplicius",
+   "from": "402b1",
+   "to": "402b2",
+   "lemma": "Καὶ πότερον ὁμοειδὴς ἅπασα ψυχὴ ἢ οὔ",
+   "cite": "In De an. 12,1–23",
+   "status": "full",
+   "orig": "Καὶ τοῦτο εἰς ζήτησιν προβάλλεται, εἰ ὁμοειδεῖς ἀλλήλαις αἱ ψυχαὶ πᾶσαι, ἡ φυτικὴ ἡ αἰσθητικὴ ἡ λογική. ὁμοειδῆ δὲ δηλαδὴ τὰ καθ’ ἓν τὸ εἰδικώτατον ὁριζόμενα εἶδος· τὰ γὰρ κατά τι κοινότερον ὁμογενῆ, οὐχ ὁμοειδῆ. ζητήσεως δὲ τὸ προκείμενον ἀξιοῦται διὰ τοὺς τὴν διαφορὰν ἐν τοῖς συνθέτοις ἀπὸ τῆς ὕλης, ἀλλὰ μὴ ἐκ τοῦ εἴδους εἰσάγοντας, ὡς ἐπὶ τῶν αὐλῶν, φασί, διάφοροι οἱ ἐκ τῶν ἔγγιον καὶ τῶν ἀπωτέρω τρήσεων ἀποδίδονται ἦχοι, ἑνὸς ὅμως ὄντος τοῦ ἐμφυσωμένου πνεύματος.\n\nἀλλ’ οὐ κατ’ εἶδος οὐδὲ κατ’ οὐσίαν, φήσομεν, ἡ διαφορά. ὡς γὰρ τὸ μακρότερον καὶ βραχύτερον οὐ ποιεῖ κατ’ εἶδος ἐν τοῖς ἀνθρώποις ἐναλλαγήν, οὕτως οὐδὲ τὸ βαρύτερον καὶ ὀξύτερον τὸν αὐλητικὸν ἦχον κατ’ εἶδος ἐξαλλάττει, ἐπεὶ πᾶσα οὐσία καὶ τὸ εἶναι καὶ τὸ τοιάδε εἶναι κατά τι ἔχουσα εἶδος κατὰ τοῦτο ἂν καὶ τὴν πρὸς τὰς ἄλλας ἔχοι ἑτερότητα. καὶ γὰρ ἡ ἐν τοῖς ὀργάνοις καὶ ἡ ἐν ταῖς ὕλαις ἑτερότης ἢ ἐκ τῶν διαφόρων ἥκει εἰδῶν ἢ ἐκ τῶν ἐν τῷ ἑνὶ εἴδει διαφόρων λόγων.\n\nἕπεται δὲ τῷ ὁμοειδεῖς τὰς ψυχὰς ὑποτιθεμένῳ τὸ καὶ τὰς διαφόρους ἐν μιᾷ ψυχῇ δυνάμεις ὁμοειδεῖς ὑποτίθεσθαι, ὡς εἶναι κατ’ εἶδος ἐν ἡμῖν ἀδιάφορον τὴν φυτικήν τε καὶ αἰσθητικὴν καὶ λογικὴν καὶ ὅσαι ἄλλαι. οὐ μὴν εἰ ἀνομοειδεῖς αἱ τῶν διαφόρων ζῴων οἷον ἡ ἵππου αἰσθητικὴ τῆς ἀνθρώπου (ἡ μὲν γὰρ ἄλογος ἡ δὲ λογική), ἤδη καὶ αἱ ἐν ἀνθρώπῳ πλείους δυνάμεις ἀνομοειδεῖς, ἡ αἰσθητικὴ φέρε καὶ ἡ δοξαστική· πᾶσαι γὰρ ἀνθρώπειαι καὶ καθ’ ἓν εἰδικώτατον τὸ ἀνθρώπειον χαρακτηρίζονται εἶδος, ἀλλὰ λόγοις διαφόροις· πολλοὶ γὰρ οἱ καθ’ ἕκαστον εἶδος λόγοι.",
+   "en": "This too he puts forward for inquiry: whether all souls, the vegetative, the perceptive, and the rational, are of one species with each other. Things of one species are, plainly, those defined by a single lowest species; for those defined by something more common are of one genus, not of one species. The question is thought worth inquiring into because of those who bring in the difference in composites from matter and not from form: as with pipes, they say, different sounds come from the nearer holes and the farther ones, though the breath blown in is one.\n\nBut the difference, we shall say, is not one of species or of substance. For as being taller or shorter makes no change of species among men, so being deeper or higher does not alter the sound of the pipe in species, since every substance, having both its being and its being such in virtue of some form, would also have its otherness from the others in virtue of that form. For the otherness in instruments and in materials comes either from different forms or from different reason-principles within the one form.\n\nWhoever supposes souls to be of one species must also suppose the different powers in one soul to be of one species, so that in us the vegetative, the perceptive, the rational, and any others there are do not differ in species. Yet if the souls of different animals are of different species, as a horse’s perceptive soul is from a man’s (for the one is non-rational, the other rational), it does not follow that the several powers in a man are also of different species, the perceptive, say, and the opinative; for all are human and are marked by the single lowest species, the human, though by different reason-principles; for the reason-principles in each species are many."
+  },
+  {
+   "id": "simp-13",
+   "by": "simplicius",
+   "from": "402b2",
+   "to": "402b3",
+   "lemma": "Εἰ δὲ μὴ ὁμοειδής, πότερον εἴδει διαφέρουσα ἢ γένει",
+   "cite": "In De an. 12,24–28",
+   "status": "full",
+   "orig": "Κἂν γὰρ πᾶσαι ψυχαὶ καὶ ζωαί τινες, ἀλλὰ κατὰ τὸ πρότερον καὶ ὕστερον ἀλλήλων διαφέρουσαι οὐδ’ ἂν ὑφ’ ἓν τελοῖεν γένος· τοιαῦτα γὰρ τὰ ὁμοταγῆ, τὰ δὲ ὕστερα τοῖς πρώτοις ὡς τὰ ἀφ’ ἑνὸς καὶ πρὸς ἓν κοινωνεῖ.",
+   "en": "For even if all are souls and lives of a kind, still, since they differ from one another by prior and posterior, they would not fall under one genus either; for things of that kind are coordinate, while the later share with the first as things that are from one and towards one."
+  },
+  {
+   "id": "simp-14",
+   "by": "simplicius",
+   "from": "402b3",
+   "to": "402b4",
+   "lemma": "Νῦν μὲν γὰρ οἱ λέγοντες καὶ ζητοῦντες περὶ ψυχῆς περὶ τῆς ἀνθρώπου μόνον ἐοίκασιν ἐπισκοπεῖν",
+   "cite": "In De an. 12,29–36",
+   "status": "full",
+   "orig": "Εἰς τὸν Τίμαιον ἔοικεν ἀποτείνεσθαι, εἰς τὸν ἄνθρωπον ἐν τῇ φυσιολογίᾳ καὶ τὰς τούτου ζωὰς καταλήξαντα, ὡς αὐτὸς καὶ ἐπὶ τὰς τῶν ἄλλων ζῴων τε καὶ φυτῶν ψυχὰς διατείνειν τὴν θεωρίαν μέλλων. δοκεῖ δέ μοι καὶ ὁ Τίμαιος ἀφιέναι τὸν ἴδιον περὶ τῶν ἐν τοῖς ἄλλοις λόγον ὡς ἐκ παραδείγματος τοῦ δευτέρου καὶ τρίτου μέρους τῆς ἀνθρωπείας ἀξιῶν τὰς ἐν τοῖς ἄλλοις αἱρεῖν.",
+   "en": "He seems to be aiming at the Timaeus (27a), which ended its natural philosophy with man and his lives, since he himself means to extend the study to the souls of the other animals and of plants as well. But it seems to me that Timaeus too leaves aside a proper account of the souls in the other beings, because he thinks it right to grasp those in the others from the example of the second and third part of the human soul.",
+   "quotes": [
+    {
+     "ref": "Plato, Tim. 27a",
+     "after": "Εἰς τὸν Τίμαιον ἔοικεν ἀποτείνεσθαι"
+    }
+   ]
+  },
+  {
+   "id": "simp-15",
+   "by": "simplicius",
+   "from": "402b5",
+   "to": "402b6",
+   "lemma": "Εὐλαβητέον δὲ, ὅπως μὴ λαθάνῃ, πότερον εἷς ὁ λόγος αὐτῆς ἐστι, καθάπερ ζῴου",
+   "cite": "In De an. 13,1–5",
+   "status": "full",
+   "orig": "Εἰ μὲν γὰρ ὁμοειδεῖς πᾶσαι, εἷς ἔσται πάσης λόγος, ὥσπερ καὶ ἀνθρώπου καὶ ὡς αὐτὸς ἔφη ζῴου, εἰ δὲ ἀνομοειδεῖς, καθ’ ἕκαστον εἶδος ἕτερος ἀποδοθήσεται λόγος.",
+   "en": "For if all are of one species, there will be one account of all soul, as there is of man and, as he himself said, “of animal”; but if they are not of one species, a different account will be given for each species."
+  },
+  {
+   "id": "simp-16",
+   "by": "simplicius",
+   "from": "402b6",
+   "to": "402b7",
+   "lemma": "Οἷον ἵππου κυνός ἀνθρώπου θεοῦ",
+   "cite": "In De an. 13,6–9",
+   "status": "full",
+   "orig": "Θεοῦ τοῦ οὐρανίου λέγων ζῴου. ἐπεὶ δὲ καὶ τῶν ἀνομοειδῶν ἑκάστου ὁ τοῦ γένους κατηγορεῖται λόγος, τὴν διαφορὰν ὑπογράφων τοῦ εἰδητικοῦ λόγου πρὸς τὸν τοῦ γένους ἐπάγει·",
+   "en": "By “god” he means the heavenly animal. And since the account of the genus is predicated also of each of the things not of one species, he adds, sketching the difference between the account of the species and that of the genus:"
+  },
+  {
+   "id": "simp-17",
+   "by": "simplicius",
+   "from": "402b7",
+   "to": "402b8",
+   "lemma": "Τὸ δὲ ζῷον τὸ καθόλου ἤτοι οὐδέν ἐστιν ἢ ὕστερον",
+   "cite": "In De an. 13,10–20",
+   "status": "full",
+   "orig": "Ἅπαν μὲν γὰρ εἰδικώτατον εἶδος οὐσίας αὐτοτελῆ δηλοῖ ὕπαρξιν καὶ καθ’ ἑαυτὴν οὐσιωμένην, κἂν ἔνυλον ᾖ, οὐκ οὐσιωμένον ἐκ τῆς ὕλης ἢ τοῦ συνθέτου, ἀλλ’ αὐτὸ οὐσιοῦν μὲν τὰ σύνθετα, τελειοῦν δὲ τὴν ὕλην εἰς ἐνέργειαν τὸ δεκτικὸν αὐτῆς ἄγον. τὸ δὲ γένος ὡς καθ’ αὑτὸ μὲν ἄνευ τῶν εἰδῶν ὑφεστὼς οὐδέν ἐστιν (ἀεὶ γὰρ μετά τινος εἴδους τοῦ οὐρανίου ἢ ἀνθρωπείου ἢ ἱππίου ἤ τινος ἄλλου) ἢ ὕστερον· τὸ γὰρ ἐν ἑκάστῳ εἴδει γένος μετὰ τὸ εἶδος, ἐπειδὴ τὸ μὲν εἶδος ἀμερίστως ἐστὶ τὸ ὅλον, τὸ δὲ γένος καθ’ ἕνα λόγον μερικὸν τῶν ἐν τῷ εἴδει περιεχομένων ὁρίζεται. διὸ ὡς μὲν καθ’ αὑτὸ ὑφεστὼς οὐδέν ἐστιν, ὡς δὲ μερικὸς λόγος ἐν τῷ εἴδει περιεχόμενος ὕστερος τοῦ εἴδους.",
+   "en": "For every lowest species of substance shows a self-complete existence, made a substance by itself, even if it is in matter: not made a substance by the matter or by the composite, but itself making the composites substances and perfecting the matter, by leading its receptive capacity to actuality. But the genus, taken as existing by itself apart from the species, “is nothing” (for it is always with some species, the heavenly or the human or the equine or some other), “or later”; for the genus in each species comes after the species, since the species is the whole without division, while the genus is defined by one partial account of the things contained in the species. Hence as existing by itself it is nothing, but as a partial account contained in the species it is later than the species."
+  },
+  {
+   "id": "simp-18",
+   "by": "simplicius",
+   "from": "402b8",
+   "to": "402b8",
+   "lemma": "Ὁμοίως δὲ κἂν εἴ τι ἄλλο κοινὸν κατηγοροῖτο",
+   "cite": "In De an. 13,21–24",
+   "status": "full",
+   "orig": "Οὐ μόνον εἴ τι ἄλλο ὡς γένος κατηγοροῖτο ὡς τὸ φυτόν, ἀλλ’ ἔτι μᾶλλον καὶ εἴ τι ὡς ἐν προτέροις καὶ ὑστέροις κοινὸν ὑπάρχον· οὐδὲ γὰρ τὸ κοινὸν καθαρῶς ἐν τούτοις, ἀλλ’ ὅ τι ἂν φῇς, μετὰ ἐξαλλαγῆς.",
+   "en": "Not only if something else were predicated as a genus, as plant is, but still more if something is present as common in things prior and posterior; for in these the common is not found pure either, but whatever you name is there with variation."
+  },
+  {
+   "id": "simp-19",
+   "by": "simplicius",
+   "from": "402b9",
+   "to": "402b10",
+   "lemma": "Ἔτι δὲ εἰ μὴ πολλαὶ ψυχαί, ἀλλὰ μόρια, πότερον δεῖ ζητεῖν πρότερον τὴν ὅλην ψυχὴν ἢ τὰ μόρια;",
+   "cite": "In De an. 13,25–14,13",
+   "status": "full",
+   "orig": "Εἰ μὴ πολλαὶ ψυχαί φησιν, τουτέστιν εἰ μὴ κατ’ εἶδος ἀλλήλων διαφέροιεν αἵ τε ἐν τοῖς διαφόροις καὶ ἐν ἑνὶ τῷ ἀνθρώπῳ, ἀλλὰ μόρια τὸ διάφορον οὐ κατ’ εἶδος ἔχοντα διὰ τὸ ἑνὸς εἶναι μόρια, ἀλλὰ κατὰ λόγους, ὡς τὸ κοῦφον καὶ φωτιστικὸν τοῦ πυρός. τοῦτο δὲ ἐπὶ μὲν ἑνὸς ζῴου εἴτε ἀνθρώπου εἴτε τινὸς ἄλλου ἀληθές, ἵνα μία ἡ ἑνὸς ἑκάστου ᾖ ψυχή. εἴτε οὖν μόρια εἴτε δυνάμεις τὰς πολλὰς ἐν ἑκάστῳ λεκτέον ζωάς, ὁμοειδεῖς μὲν κατὰ λόγον δὲ διαφερούσας ῥητέον. τὰς δὲ ἐν τοῖς ἀνομοειδέσι ζῴοις κατ’ εἶδος ἐξηλλαγμένας θετέον, ἵνα καὶ προηγουμένως τὸ κατ’ εἶδος αὐτῶν διάφορον ἐκ τῶν ψυχῶν ἐφήκῃ.\n\nἐφ’ ὧν δ’ οὖν μόρια τὰ πολλά, προτίθεται ζητεῖν, πότερον τὸ ὅλον πρότερον ἢ τὰ μόρια θεωρητέον, καὶ ποῖα μὲν τῶν μορίων ἀληθῶς ἐστιν ἀλλήλων ἕτερα, ποῖα δὲ οὐχί. οἷον τὸ φυτικὸν μὲν ἕτερον τοῦ ὀρεκτικοῦ, τὸ δὲ θρεπτικὸν καὶ αὐξητικὸν καὶ γεννητικὸν οὐ πλείω, ἀλλ’ ἓν πάντα. χαλεπὸς δὲ ὁ περὶ τούτων διορισμός, διότι κατὰ ἀλήθειαν καὶ τῇ οὐσίᾳ μία καὶ πολλαὶ ἡ ψυχή, καὶ καθ’ ὅλην ἑαυτὴν καὶ καθ’ ἑκάστην ζωήν. καὶ γὰρ ἑκάστη μία καὶ πολλαί, μεριστή τέ πως καὶ ἀμέριστος διὰ τὴν μεσότητα, καὶ οὔτε τὸ ταὐτὸν εἰλικρινῶς δι’ ὅλης ἔχουσα ἑαυτῆς οὔτε τὸ ἕτερον διεσπασμένον ἢ ὅλως μεριστὸν παντελῶς. χαλεπὴ δὴ διὰ ταῦτα καὶ δυσδιάκριτος ἐπὶ τῶν μέσων ἡ τῶν ἀντικειμένων θέα διὰ τὴν πρὸς τὰ ἄκρα τῶν μεταξὺ κοινωνίαν.",
+   "en": "“If not many souls,” he says, that is, if the souls in different animals and in one man do not differ from one another in species, “but parts”, which have their difference not in species, because they are parts of one thing, but in their accounts, as do the lightness and the illuminating power of fire. This is true in the case of one animal, whether man or any other, so that the soul of each one is one. So whether we should call the many lives in each one parts or powers, we must say that they are of one species but differ in account. But the souls in animals not of one species must be taken to vary in species, so that the difference in species of these animals too may come in the first place from their souls.\n\nIn the cases, then, where the many are parts, he proposes to inquire whether the whole or the parts must be studied first, and which of the parts are truly other than one another and which are not. For instance, the vegetative is other than the appetitive, but the nutritive, the growing, and the reproductive are not several but all one. The distinguishing of these is difficult, because in truth the soul is both one and many in its substance, both in respect of its whole self and in respect of each life. For each is one and many, in a way both divisible and without parts because of its middle position, and holds neither sameness purely through the whole of itself nor otherness torn apart or wholly and entirely divisible. For these reasons, then, in the case of middle things the view of opposites is difficult and hard to discern, because of what the intermediates share with the extremes."
+  },
+  {
+   "id": "simp-20",
+   "by": "simplicius",
+   "from": "402b11",
+   "to": "402b12",
+   "lemma": "Καὶ πότερον τὰ μόρια χρὴ ζητεῖν πρότερα ἢ τὰ ἔργα αὐτῶν",
+   "cite": "In De an. 14,14–24",
+   "status": "full",
+   "orig": "Ἐπιστημονικὴ μὲν ἡ ἐκ τῆς οὐσίας τῶν ἐνεργειῶν γνωστική, πρὸς ἡμᾶς δὲ σαφεστέρα ἡ ἀνάπαλιν. ἀλλὰ καὶ τὰς ἐνεργείας πρός τι οὔσας διὰ τὴν ἢ ὡς πρὸς γνωστὸν ἢ ὡς πρὸς πρὸς ὀρεκτὸν ἢ ὡς πρὸς τὸ τρέφον ἀπότασιν οὐκ ἂν γνοίημεν ἄνευ τῶν πρὸς ἃ λέγεται· ἅπερ ἀντικείμενα κατὰ τὴν τῶν πρός τι ἀντίθεσιν, οἷον ἀντίβασίν τε καὶ ἀντέρεισιν οὖσαν καὶ σὺν ἀλλήλοις ὑπόστασιν. καὶ ἐναργεστέρα τῆς περὶ τῶν ἐνεργειῶν γνώσεως ἡ περὶ τῶν ἀντικειμένων, ὅταν αἰσθητικώτερα ᾖ τὰ ἀντικείμενα, ὡς αὐτὸ τὸ αἰσθητὸν καὶ τὸ ἐν τούτοις ὀρεκτὸν καὶ ὅσον ἐν τοῖς αἰσθητοῖς νοητόν. τὸ δέ γε ἐξῃρημένον τοῦ ἡμετέρου νοῦ ἐκ τοῦ νοῦ ληψόμεθα μᾶλλον.",
+   "en": "The scientific way of knowing goes from the substance to the activities, but the reverse is clearer to us. Yet we would not know the activities either, since they are relative because they are directed either at something knowable or at something desirable or at what nourishes, without the things in relation to which they are spoken of; and these are opposed to them by the opposition of relatives, which is a counter-stance, a mutual bracing, and an existence together with each other. And the cognition of the opposed objects is plainer than that of the activities, when the objects are more perceptible, such as the perceptible itself, the desirable among perceptibles, and whatever is intelligible in perceptibles. But what transcends our intellect we shall grasp rather from the intellect."
+  },
+  {
+   "id": "simp-21",
+   "by": "simplicius",
+   "from": "402b16",
+   "to": "402b18",
+   "lemma": "Ἔοικε δὲ οὐ μόνον τὸ τί ἐστιν γνῶναι χρήσιμον εἶναι πρὸς τὸ θεωρῆσαι τὰς αἰτίας τῶν συμβεβηκότων καὶ ἑξῆς",
+   "cite": "In De an. 14,25–15,7",
+   "status": "full",
+   "orig": "Ἐπειδὴ τὰ προβλήματα ἐκτιθέμενος καὶ τὴν χαλεπότητα τῆς θεωρίας ἐξέφαινε, τὸ μετὰ τοῦτο εὐπορίας ἀφορμὰς παραδίδωσι, καὶ πρῶτον εἰς τὴν παντὸς ὁρισμοῦ εὕρεσιν. ἐπιστημονικὸν μὲν γὰρ ἐκ τοῦ τί ἐστι τουτέστιν ἐκ τοῦ τὸ εἶναι ἐκφαίνοντος ὁρισμοῦ τὰ καθ’ αὑτὰ συμβεβηκότα θεωρεῖν ταῖς οὐσίαις, διότι ἐξ αἰτίου ἡ θεωρία· αἰτία γὰρ τῶν συμβεβηκότων ἡ οὐσία. οὐσίαν δὲ ἀκουστέον νῦν κοινότερον πᾶν εἶδος, κἂν ὑπὸ ἡντιναοῦν τελῇ κατηγορίαν. τὸ γοῦν εὐθὺ καὶ τὸ τρίγωνον εἴληπται, οἷς τὰ συμβαίνοντα ἐκ τοῦ ὁρισμοῦ αὐτῶν γνωρίζομεν. ὁ γὰρ ὁρισμὸς οἰκείως τὸ εἶναι αὐτῶν ἐκφαίνων παρασκευάζει ἡμᾶς ῥᾳδίως καὶ τὰ καθ’ αὑτὰ ὑπάρχοντα τῷ τοιῷδε ὄντι γνωρίζειν. ἐπιστημονικὸν οὖν τοῦτο, ἐπειδὴ τὸ ἑκάστου ὂν τῶν ὑπαρχόντων αὐτῷ αἴτιον.\n\nἀλλὰ τὸ ὂν ἐνίοτε οὐκ ἐξ ἑαυτοῦ ὂν γνώριμον ἀνάπαλιν ἐκ τῶν καθ’ αὑτὰ συμβεβηκότων αὐτῷ, ὧν καὶ ἡ αἴσθησις καὶ ἡ φαντασία ἀντιληπτική, γινώσκεται. ἐπὶ μὲν οὖν τῶν μαθημάτων γνώριμον τὸ τί ἦν εἶναι ἑκάστου διὰ τὸ ποσὰ ἄττα ἢ ποιὰ εἶναι τὰ ὁριζόμενα, ὧν καὶ ἡ αἴσθησις καὶ ἡ φαντασία ἀντιληπτική. ὅσα δὲ οὐσίαι, ὧν λόγος καὶ νοῦς θεωρητικός, οὐκ ἐξ αὐτῶν φανερὰ τοῖς κατ’ αἴσθησιν ζῶσιν, ἀλλ’ ἐκ τῶν συμβεβηκότων αὐτοῖς ἡ ἐπ’ αὐτὰ ἀναφορά· ὃς δὴ τρόπος ἐπὶ ψυχῆς ἀναγκαῖος. ἐν δὲ τῷ·",
+   "en": "Since by setting out the problems he was also showing the difficulty of the study, he next hands on starting-points for a way through, and first for the discovery of every definition. For it is scientific to study the accidents that belong in themselves to substances from the what-it-is, that is, from the definition that shows their being, because then the study proceeds from a cause; for the substance is the cause of the accidents. Here “substance” must be taken more broadly, as every form, even if it falls under any category whatever. At any rate, “the straight” and “the triangle” have been taken, whose attributes we come to know from their definition. For the definition, showing properly their being, prepares us to come to know easily also what belongs in itself to a thing of that kind. This then is scientific, since the being of each thing is the cause of what belongs to it.\n\nBut sometimes the being is not knowable from itself, and is known the other way round, from its accidents in themselves, which perception and imagination can both grasp. In mathematics, then, what it is to be each thing is knowable, because the things defined are certain quantities or qualities, which perception and imagination both grasp. But whatever things are substances, which reason and theoretical intellect apprehend, are not evident from themselves to those who live by perception; rather we are referred to them from their accidents. This way is necessary in the case of the soul. And in the words:"
+  },
+  {
+   "id": "simp-22",
+   "by": "simplicius",
+   "from": "402b25",
+   "to": "402b26",
+   "lemma": "Πάσης γὰρ ἀποδείξεως ἀρχὴ τὸ τί ἐστιν",
+   "cite": "In De an. 15,8–23",
+   "status": "full",
+   "orig": "ὁ αἰτιολογικὸς πρόσκειται σύνδεσμος δηλῶν ὡς καὶ διὰ τοῦτο περισπούδαστος ἡ τῆς οὐσίας θεωρία διὰ τὸ καὶ ἀρχὴν ἔχειν ἀποδείξεως. ἀπόδειξις δὲ ἡ ἐκ τοῦ τί ἐστι τὰ συμβεβηκότα συλλογιζομένη, ἀλλ’ οὐχὶ ἀνάπαλιν ἡ ἐκ τούτων εἰς τὴν οὐσίαν ἀναδρομή. φησὶν οὖν ὡς ἕξομέν τι λέγειν περὶ τῆς οὐσίας κάλλιστα, ἵνα καὶ ἀποδείξεως ἡμῖν ἀρχὴ ᾖ τὸ τί ἐστιν.\n\nἐφ’ οἷς οἷον πόρισμα ἐπάγει πρὸς διάκρισιν τῶν τε ὀρθῶς καὶ τῶν οἷον ὑπογραφικῶς καὶ ἐπιπολαίως ἀποδιδομένων ὁρισμῶν. ἐκ μὲν γὰρ τῶν τῆς φύσεως τοῦ ὑποκειμένου ἐχομένων ὅρων ἢ ἐναργέστερον ἢ ἀμυδρότερον ἀκολουθεῖ ἡ τῶν συμβεβηκότων γνῶσις· εἰ δὲ μὴ ἕπεται, διαλεκτικῶς εἴρηνται καὶ κενῶς ἀντὶ τοῦ λογικῶς καὶ οὐ φυσικῶς. εἴωθε γὰρ τῷ φυσικῶς ἀντιδιαστέλλειν τὸ λογικῶς τὸ κατὰ τὸ φαινόμενον καὶ ἔνδοξον, ἀλλ’ οὐ κατὰ τὴν φύσιν καὶ τὸ εἶναι τῶν πραγμάτων εἰλημμένον· οὐ γὰρ ἐπὶ τῆς πραγματειώδους, ἀλλ’ ἐπὶ τῆς ἐνδόξου γνώσεως τὸ τῆς διαλεκτικῆς αὐτὸς φέρει ὄνομα. καὶ ὡς τῆς φύσεως καὶ τοῦ βάθους τῶν ὄντων ἀποπίπτον κενὸν προσαγορεύει.",
+   "en": "the causal conjunction is added, showing that the study of substance deserves zeal for this reason too, because it also holds the principle of demonstration. Demonstration is the reasoning that deduces the accidents from the what-it-is, not, the other way round, the ascent from these to the substance. He says, then, that “we shall be able to speak” about the substance “in the finest way”, so that the what-it-is may be for us the principle of demonstration as well.\n\nOn top of this he adds, as a corollary, a means of telling the definitions that are rightly given from those given in outline, as it were, and superficially. For from definitions that hold to the nature of the subject the cognition of the accidents follows, either more plainly or more dimly; but if it does not follow, they have been stated “dialectically and emptily” (403a2), which means logically and not physically. For he is used to contrasting “logically” with “physically”, meaning what is taken by appearance and reputable opinion, not by the nature and being of things; for he himself gives the name of dialectic not to cognition that deals with the facts but to cognition from reputable opinion. And he calls it empty as falling short of the nature and depth of beings.",
+   "quotes": [
+    {
+     "ref": "De an. 403a2",
+     "orig": "διαλεκτικῶς εἴρηνται καὶ κενῶς",
+     "en": "“dialectically and emptily”",
+     "aristotle": [
+      {
+       "loc": "403a2",
+       "gr": "διαλεκτικῶς εἴρηνται καὶ κενῶς"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "aq-1",
@@ -3242,6 +3534,81 @@
     }
    ],
    "en": "But we must go on to collect the facts bearing on the origin of it, both those which raise no difficulties and those which seem paradoxical. Hail is ice, and water freezes in winter; yet hailstorms occur chiefly in spring and autumn and less often in the late summer, but rarely in winter and then only when the cold is less intense. And in general hailstorms occur in warmer, and snow in colder places."
+  },
+  "PA 641b1": {
+   "work": "Parts of Animals",
+   "ed": "Louis (Budé 1956)",
+   "tr": "Ogle (Oxford 1912)",
+   "cited": [
+    "641b1",
+    "641b2"
+   ],
+   "lines": [
+    {
+     "loc": "641a33",
+     "gr": "δ’ ἄν τις εἰς τὸ νῦν λεχθὲν ἐπιβλέψας, πότερον περὶ πάσης"
+    },
+    {
+     "loc": "641a34",
+     "gr": "ψυχῆς τῆς φυσικῆς ἐστι τὸ εἰπεῖν ἢ περί τινος. Εἰ"
+    },
+    {
+     "loc": "641a35",
+     "gr": "γὰρ περὶ πάσης, οὐδεμία λείπεται παρὰ τὴν φυσικὴν"
+    },
+    {
+     "loc": "641a36",
+     "gr": "ἐπιστήμην φιλοσοφία. Ὁ γὰρ νοῦς τῶν νοητῶν. Ὥστε περὶ"
+    },
+    {
+     "loc": "641b1",
+     "gr": "πάντων ἡ φυσικὴ γνῶσις ἂν εἴη· τῆς γὰρ αὐτῆς περὶ νοῦ"
+    },
+    {
+     "loc": "641b2",
+     "gr": "καὶ τοῦ νοητοῦ θεωρῆσαι, εἴπερ πρὸς ἄλληλα, καὶ ἡ αὐτὴ"
+    },
+    {
+     "loc": "641b3",
+     "gr": "θεωρία τῶν πρὸς ἄλληλα πάντων, καθάπερ καὶ περὶ αἰσθήσεως"
+    },
+    {
+     "loc": "641b4",
+     "gr": "καὶ τῶν αἰσθητῶν. Ἢ οὐκ ἔστι πᾶσα ἡ ψυχὴ κινήσεως"
+    }
+   ],
+   "en": "What has been said suggests the question, whether it is the whole soul or only some part of it, the consideration of which comes within the province of natural science. Now if it be of the whole soul that this should treat, then there is no place for any other philosophy beside it. For as it belongs in all cases to one and the same science to deal with correlated subjects-one and the same science, for instance, deals with sensation and with the objects of sense-and as therefore the intelligent soul and the objects of intellect, being correlated, must belong to one and the same science, it follows that natural science will have to include the whole universe in its province."
+  },
+  "Plato, Tim. 27a": {
+   "work": "Plato, Timaeus",
+   "ed": "Burnet (Oxford 1902)",
+   "tr": "Bury (Loeb 1929)",
+   "cited": [
+    "27a6"
+   ],
+   "lines": [
+    {
+     "loc": "27a2",
+     "gr": "Σκόπει δὴ τὴν τῶν ξενίων σοι διάθεσιν, ὦ Σώκρατες,"
+    },
+    {
+     "loc": "27a3",
+     "gr": "ᾗ διέθεμεν. ἔδοξεν γὰρ ἡμῖν Τίμαιον μέν, ἅτε ὄντα ἀστρονομικώτατον"
+    },
+    {
+     "loc": "27a4",
+     "gr": "ἡμῶν καὶ περὶ φύσεως τοῦ παντὸς εἰδέναι"
+    },
+    {
+     "loc": "27a5",
+     "gr": "μάλιστα ἔργον πεποιημένον, πρῶτον λέγειν ἀρχόμενον ἀπὸ"
+    },
+    {
+     "loc": "27a6",
+     "gr": "τῆς τοῦ κόσμου γενέσεως, τελευτᾶν δὲ εἰς ἀνθρώπων φύσιν·"
+    }
+   ],
+   "en": "Consider now, Socrates, the order of the feast as we have arranged it. Seeing that Timaeus is our best astronomer and has made it his special task to learn about the nature of the Universe, it seemed good to us that he should speak first, beginning with the origin of the Cosmos and ending with the generation of mankind."
   }
  }
 }
