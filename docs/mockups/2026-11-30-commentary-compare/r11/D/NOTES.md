@@ -75,3 +75,23 @@ In B, aq-5 to aq-7 open passage 1, because B's passages end at 402a13. B also la
 He asked why the Physics tag was in the English only, and said these should open the quoted passage with its context in the sidebar. A reference to another work is now a tag in both columns. In the Greek it goes after the words that name the work (data `after`), because the excerpt cuts the quoted words. It opens the same panel or phone sheet as a De anima reference, with the work's Greek by line, the cited line's number in red, and the English, from `data.others` (see data/CHANGES.md). Check D-Q1 covers it and fails on a copy without the buttons or without the font fix.
 
 The panel's Greek was set in the interface face, whose polytonic accents float on phones (the De anima panel too). It is now in the reading face. Ten De anima lines in aristotle.lines are not NFC; they were left alone.
+
+## 2026-12-02, "Other commentary" lists other commentators only
+
+The owner asked why the commentary on screen also appeared in its own "Other commentary" section. The row was the same commentator's overlapping notes, labelled "this commentary". He agreed to drop it: Previous and Next already reach those notes. `alsoHTML` now skips the open note's commentator, and D-C1 fails if that row comes back (proven on the old code: phil-1 and them-1-p1 both failed).
+
+## 2026-12-02, the Greek column head gives the edition
+
+Owner: 'Do we really need to say "GREEK" here? just give edition: CAG XV, ed. Hayduck (1897)'. With both columns showing, the Greek head is now the edition, year in brackets (`edShow`), and the English head is just "AI translation" (or "Draft translation"). The reference above the lemma drops the edition then, so it is printed once; with one column it stays in the reference. D-F12 was rewritten to check this, and failed on the old page. Aquinas's lecture heads are unchanged.
+
+## 2026-12-02, "AI translation (Draft)", and no Draft for Aquinas
+
+Owner: the label is "AI translation (Draft)", and a click on it explains that we use AI because the published translations are under copyright. "For aquinas, just the actual translation. No ai translation when there is human translation hosted."
+
+- `trLabel`/`trBtn`: the label is a button; on a laptop it opens the small popover (`openPop`), on a phone a sheet ('ai'). It sits in the English column head, or in the reference line when the heads are hidden (one column, a phone, the lens open at mid width: the `.wcol` spans). The same `.wcol` rule now keeps the edition visible on a phone, which the Greek-head change had dropped there.
+- Aquinas: `ATRS` holds Foster–Humphries only (it covers all 15 paragraphs); with one choice the head shows his name as text, and the Aa sheet no longer offers a choice. A saved `atr: 'draft'` falls back to Foster–Humphries. The draft English stays in the data, unused.
+- Checks: D-A4 rewritten (Foster–Humphries every paragraph, no choice, nothing named Draft or AI, also with the old choice saved), D-A5 reads Foster–Humphries only, new D-T1 (label and note, laptop and phone), D-F12 now also on iPhone 13. All failed on the old page first.
+
+## 2026-12-02, no yellow in the strip; plain "Simplicius"
+
+Owner: "drop the yellow. plain simplicius." The yellow marked the lemma's words in the Aristotle strip; it repeated the red lemma heading a few lines below and read as "these are the words he discusses". The strip now marks only black (the lines the note discusses) and grey (context). `stripMarks` returns `{out}` only; `.hl` is gone. D-H7 rewritten: no word in the strip has a background, laptop and phone, and failed on the old page first. The "(?)" after Simplicius is dropped in the data (see data/CHANGES.md).

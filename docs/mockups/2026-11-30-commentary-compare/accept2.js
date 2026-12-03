@@ -9,7 +9,7 @@
 //  D: strip (the Aristotle strip), note (the note article), note-head (the block holding the note's citation line and lemma),
 //     note-heading (the h1), note-orig / note-en (each paragraph of the commentator's Greek or Latin / English),
 //     quoted-span (inside quoted-line: the words of the quoted line that the note quotes),
-//     lemma-match (strip words highlighted as matching the lemma), lemma-variant (lemma words that differ from the text shown),
+//     lemma-variant (lemma words that differ from the text shown),
 //     also ("Also on" section), also-row (one per commentator or reported reader, data-by="<id>"), also-note (each note entry, a link),
 //     lens (the lens panel or sheet), lens-top (the lens's fixed top), lens-row (one per commentator, data-by="<id>"),
 //     (since 2026-11-30 the lens opens from any Greek word of Aristotle, a button .wd with data-lens="<line>.<word>";
@@ -65,7 +65,7 @@ const NAME = Object.fromEntries(data.commentators.map(c => [c.id, c.name]));
 const LEG = {
   D: {
     strip: '#peek', note: '#note', 'note-head': '#note .nh', 'note-heading': '#note h1', 'note-orig': '#note .g', 'note-en': '#note .e',
-    'lemma-match': '#peek .hl', also: '.also', 'also-row': '.also li', 'also-note': '.also li a',
+    also: '.also', 'also-row': '.also li', 'also-note': '.also li a',
     lens: '#lens', 'lens-top': '#lens .lens-top', 'lens-row': '#lens .le', 'lens-open': '#note .wb', 'lens-words': '#note .words',
     'ar-menu': '#arBtn', 'ar-choice': '#pop [data-ar]', contents: '#toc', 'contents-button': '#tocBtn', 'text-button': '#aaBtn',
     sheet: '#sheet', notice: '.notice', 'next-note': '.pn a.nx', 'more-lines': '#moreBtn',
@@ -381,7 +381,7 @@ check('D-R7', 'D: a Bekker number in the note heading is set in the interface fa
   return { ok, n: r ? r.length : 0, detail: r ? `digits set in: ${[...new Set(r)].join(' | ')}` : 'no note heading' };
 });
 
-check('D-C1', 'D: "Also on" gives one row per commentator, each note named by citation and what it is on', async () => {
+check('D-C1', 'D: "Also on" gives one row per other commentator (none for the open note\'s own), each note named by citation and what it is on', async () => {
   const bad = []; let n = 0;
   for (const [id, by] of [['them-1-p1', 'themistius'], ['phil-1', 'philoponus']]) {
     const p = await open('1440', 'D', `by=${by}&note=${id}`);
@@ -393,6 +393,8 @@ check('D-C1', 'D: "Also on" gives one row per commentator, each note named by ci
     const keys = r.map(x => x.by), dup = keys.filter((k, i) => keys.indexOf(k) !== i);
     if (!r.length) bad.push(`${id}: no rows`);
     if (dup.length) bad.push(`${id}: ${[...new Set(dup)].join(', ')} on more than one row (${r.length} rows)`);
+    // Owner, 2026-12-02: the section lists other commentators only, never the one whose note is open
+    if (keys.includes(by)) bad.push(`${id}: ${by}'s own notes listed under Other commentary`);
     r.forEach(row => row.notes.forEach(x => { if (!/\d/.test(x.t) || !(A2greek(x.t) || /paraphrase|lemma only/i.test(x.t) || x.la)) bad.push(`${id}: entry "${x.t.slice(0, 40)}" does not say what the note is on`); }));
     if (id === 'phil-1') { const s = r.find(x => /simplicius/.test(x.by)); if (!s || !/6,18/.test(s.t) || !/τῶν καλῶν/.test(s.t)) bad.push(`phil-1: Simplicius row reads "${s ? s.t.slice(0, 60) : '(none)'}"`); }
     await p.done();
@@ -401,12 +403,7 @@ check('D-C1', 'D: "Also on" gives one row per commentator, each note named by ci
 });
 const A2greek = s => /[Ͱ-Ͽἀ-῿]/.test(s);
 
-check('D-C2', 'D: "Also on" lists the commentator\'s own overlapping notes (phil-1 lists Philoponus 22,17)', async () => {
-  const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
-  const r = await p.evaluate(s => { const a = A2.q1(s); return a ? [...a.querySelectorAll('a[href]')].map(x => x.getAttribute('href')) : null; }, T('D', 'also'));
-  await p.done();
-  return { ok: !!r && r.some(h => /note=phil-2\b/.test(h)), n: r ? r.length : 0, detail: r ? `${r.length} links; phil-2 ${r.some(h => /note=phil-2\b/.test(h)) ? '' : 'not '}among them` : 'no Also on section' };
-});
+retire('D-C2', 'D: "Also on" lists the commentator\'s own overlapping notes (phil-1 lists Philoponus 22,17)', 'the owner said yes on 2026-12-02 (thread c88fba14) to dropping his own row from Other commentary; D-C1 now fails if it comes back');
 
 // Rewritten 2026-12-02 for the new lens: a commentator's row lists the sentences where he uses the word; with none,
 // one line says so and names the lines of his text held here, so the claim reaches no further than the text.
@@ -593,15 +590,25 @@ check('D-F11', 'D: choosing Alexander from the commentator list gives the same n
   return { ok: !!ta && ta === tb, n: ta ? 1 : 0, detail: `#by=alexander: "${ta.slice(0, 70)}" | from the list: "${tb.slice(0, 70)}"` };
 });
 
-check('D-F12', 'D: the note head prints the full reference, edition included', async () => {
+for (const dev of ['1440', 'iPhone 13']) check('D-F12', `D [${dev}]: the edition is printed once: in the Greek column head when both columns show and the heads are shown, else in the note head (phil-1, them-1-p1)`, async () => {
+  // Owner, 2026-12-02: 'Do we really need to say "GREEK" here? just give edition: CAG XV, ed. Hayduck (1897)'
   const bad = []; let n = 0;
-  for (const [by, id, re] of [['philoponus', 'phil-1', [/21,8/, /CAG XV/]], ['themistius', 'them-1-p1', [/CAG V\.3/, /to be checked/]]]) {
-    const p = await open('1440', 'D', `by=${by}&note=${id}`);
-    const t = await p.evaluate(s => A2.text(A2.q1(s)), T('D', 'note-head')); await p.done();
-    if (t) n++;
-    re.forEach(r => { if (!r.test(t)) bad.push(`${id}: head lacks ${r.source}`); });
+  for (const [by, id, ed, re] of [['philoponus', 'phil-1', 'CAG XV, ed. Hayduck (1897)', [/21,8/]], ['themistius', 'them-1-p1', 'CAG V.3, ed. Heinze (1899)', [/to be checked/]]]) {
+    for (const cm of ['both', 'orig']) {
+      const p = await open(dev, 'D', `by=${by}&note=${id}&cm=${cm}`);
+      const r = await p.evaluate(([hs]) => ({ head: A2.text(A2.q1(hs)), colh: A2.q('#note .colh .cite').filter(A2.shown).map(A2.text) }), [T('D', 'note-head')]); await p.done();
+      if (!r.head) { bad.push(`${id} ${cm}: no note head`); continue; }
+      n++;
+      re.forEach(x => { if (!x.test(r.head)) bad.push(`${id} ${cm}: head lacks ${x.source}`); });
+      const all = r.head + ' | ' + r.colh.join(' | '), times = all.split(ed).length - 1;
+      if (times !== 1) bad.push(`${id} ${cm}: "${ed}" printed ${times} times`);
+      if (cm === 'both' && dev === '1440') {
+        if (r.colh[0] !== ed) bad.push(`${id}: Greek column head is "${r.colh[0]}"`);
+        if (r.colh.some(t => /^(Greek|English)\b/.test(t))) bad.push(`${id}: column head names the language (${r.colh.join(' | ')})`);
+      } else if (r.colh.length) bad.push(`${id} ${cm}: column heads shown`);
+    }
   }
-  return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
+  return { ok: n === 4 && !bad.length, n, detail: bad.join('; ') };
 });
 
 for (const dev of ['iPhone 13', 'iPhone SE']) check('D-U1', `D [${dev}]: "Also on" rows are laid out alike (first range at the same place in every row; phil-1, them-1-p1)`, async () => {
@@ -838,16 +845,18 @@ check('D-H6', 'D: lemma words that differ from the text are marked; elision alon
   return { ok: n === 6 && !bad.length, n, detail: bad.join('; ') };
 });
 
-check('D-H7', 'D: the strip highlights only words that are in the lemma (phil-8, phil-1)', async () => {
+// Owner, 2026-12-02 ("what is highlighting? Is he just talking about the highlighted words?"): "drop the yellow".
+// Black in the strip is what the note discusses, grey the context; nothing else is marked.
+check('D-H7', 'D: the strip marks no words with a background, laptop or phone (phil-8, phil-1, simp-4)', async () => {
   const bad = []; let n = 0;
-  for (const id of ['phil-8', 'phil-1']) {
-    const lem = data.notes.find(x => x.id === id).lemma;
-    const p = await open('1440', 'D', `by=philoponus&note=${id}`);
-    const r = await p.evaluate(([s, lem]) => { const L = new Set(A2.toks(lem)); const w = A2.q(s).flatMap(e => A2.toks(A2.text(e))); return { w: w.length, out: w.filter(x => !L.has(x)) }; }, [T('D', 'lemma-match'), lem]);
+  for (const dev of ['1440', 'iPhone 13']) for (const [by, id] of [['philoponus', 'phil-8'], ['philoponus', 'phil-1'], ['simplicius', 'simp-4']]) {
+    const p = await open(dev, 'D', `by=${by}&note=${id}`);
+    if (dev !== '1440') await act(p, '#pkBar', 300);
+    const r = await p.evaluate(() => { const g = A2.q('#peek [lang=grc] span, #peek [lang=grc] mark'); return { n: g.length, lit: g.filter(e => { const c = getComputedStyle(e).backgroundColor; return c && c !== 'transparent' && !/rgba\(.*,\s*0\)$/.test(c); }).map(A2.text) }; });
     await p.done();
-    n += r.w; if (!r.w) bad.push(`${id}: nothing highlighted`); if (r.out.length) bad.push(`${id}: highlighted but not in the lemma: ${r.out.join(' ')}`);
+    n += r.n; if (!r.n) bad.push(`${dev} ${id}: no Greek words in the strip`); if (r.lit.length) bad.push(`${dev} ${id}: marked ${r.lit.slice(0, 3).join(' | ')}`);
   }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} highlighted words; ` + bad.join('; ') };
+  return { ok: n > 0 && !bad.length, n, detail: `${n} words read; ` + bad.join('; ') };
 });
 
 check('D-H8', 'D: "… marks a cut" appears only where the text shown has a cut', async () => {
@@ -1041,32 +1050,46 @@ check('D-A3', 'D Aquinas strip (1440): where two parts of the division share a l
   return { ok: pairs.length >= 5 && !bad.length, n: pairs.length, detail: `${pairs.length} pairs: ${pairs.map(x => x.join('/')).join(', ')}; ` + short(bad, 4) };
 });
 
-// Owner, 2026-12-02: Foster and Humphries' English beside the draft, theirs first; the choice is kept.
+// Owner, 2026-12-02: "For aquinas, just the actual translation. No ai translation when there is human translation hosted"
 const OPEN6 = s => WORDS(s).slice(0, 6).join(' ');
-check('D-A4', 'D Aquinas English: Foster–Humphries on arrival, Draft on choosing it, every paragraph; the choice survives a reload (1440; iPhone 13 through Aa)', async () => {
+check('D-A4', 'D Aquinas English: Foster–Humphries in every paragraph and no other English offered, even with the old Draft choice saved (1440; iPhone 13 with Aa open)', async () => {
   const bad = []; let n = 0;
   const rows = p => p.evaluate(e => [...document.querySelectorAll('#note .row[data-n]')].map(r => { const x = r.querySelector(e); if (!x) return { n: +r.dataset.n, t: '' }; const c = x.cloneNode(true); c.querySelectorAll('.bkm, .vh').forEach(y => y.remove()); return { n: +r.dataset.n, t: c.textContent }; }), T('D', 'note-en'));
-  const want = (key, got, label, dev) => got.forEach(r => { const pa = PARA(r.n), w = pa && OPEN6(pa[key] || pa.en); n++; if (!pa || OPEN6(r.t) !== w) bad.push(`${dev} ${label} n. ${r.n}: "${OPEN6(r.t)}", wants "${w}"`); });
-  for (const dev of ['1440', 'iPhone 13']) {
-    const p = await open(dev, 'D', 'by=aquinas&note=aq-1&n=1');
-    const pressed = await p.evaluate(() => (A2.q('[data-atr][aria-pressed="true"]')[0] || {}).dataset);
-    if (dev === '1440' && (!pressed || pressed.atr !== 'fh')) bad.push(`${dev}: Foster–Humphries not chosen on arrival`);
-    want('fh', await rows(p), 'arrival', dev);
-    if (dev !== '1440' && !(await act(p, T('D', 'text-button'), 400))) { bad.push(`${dev}: no Aa`); await p.done(); continue; }
-    if (!(await act(p, '[data-atr="draft"]', 400))) { bad.push(`${dev}: no Draft choice`); await p.done(); continue; }
-    if (dev !== '1440') await p.keyboard.press('Escape');
-    want('en', await rows(p), 'Draft', dev);
-    await p.reload(); await p.waitForTimeout(600);
-    want('en', await rows(p), 'Draft after reload', dev);
+  const want = (got, label, dev) => got.forEach(r => { const pa = PARA(r.n), w = pa && OPEN6(pa.fh); n++; if (!pa || OPEN6(r.t) !== w) bad.push(`${dev} ${label} n. ${r.n}: "${OPEN6(r.t)}", wants "${w}"`); });
+  for (const dev of ['1440', 'iPhone 13']) for (const saved of [false, true]) {
+    const p = await open(dev, 'D', 'by=aquinas&note=aq-1&n=1', saved ? { init: () => localStorage.setItem('d-reader', JSON.stringify({ atr: 'draft' })) } : {});
+    const label = saved ? 'Draft saved' : 'arrival';
+    want(await rows(p), label, dev);
+    if (dev !== '1440' && !(await act(p, T('D', 'text-button'), 400))) bad.push(`${dev}: no Aa`);
+    const r = await p.evaluate(() => ({ atr: document.querySelectorAll('[data-atr]').length, txt: A2.text(document.getElementById('note')) + ' ' + A2.text(document.getElementById('sheet') || document.body) }));
+    if (r.atr) bad.push(`${dev} ${label}: ${r.atr} translation choices offered`);
+    if (/\bDraft\b|AI translation/.test(r.txt)) bad.push(`${dev} ${label}: the page still names a draft or AI translation`);
     await p.done();
   }
   return { ok: n > 0 && !bad.length, n, detail: `${n} paragraphs read; ` + short(bad, 5) };
 });
 
-check('D-A5', 'D Aquinas on a phone (iPhone 13): each paragraph comes in the pieces its cuts make for the English shown, every piece with Latin and English (both translations)', async () => {
+// Owner, 2026-12-02: "AI translation (Draft)", and a pop-up on click saying why: the published translations are under copyright
+for (const dev of ['1440', 'iPhone 13']) check('D-T1', `D [${dev}]: the English of a Greek commentator is labelled "AI translation (Draft)", and the label opens a note on why (phil-1, both columns and English alone)`, async () => {
   const bad = []; let n = 0;
-  for (const key of ['fh', 'en']) {
-    const p = await open('iPhone 13', 'D', 'by=aquinas&note=aq-1&n=1', key === 'en' ? { init: () => localStorage.setItem('d-reader', JSON.stringify({ atr: 'draft' })) } : {});
+  for (const cm of ['both', 'en']) {
+    const p = await open(dev, 'D', `by=philoponus&note=phil-1&cm=${cm}`);
+    const b = await p.evaluate(() => [...document.querySelectorAll('#note [data-test=ai-note]')].filter(A2.shown).map(x => ({ t: A2.text(x), tag: x.tagName })));
+    if (b.length !== 1) { bad.push(`${cm}: ${b.length} labels`); await p.done(); continue; }
+    if (b[0].t !== 'AI translation (Draft)' || b[0].tag !== 'BUTTON') bad.push(`${cm}: label "${b[0].t}" on a ${b[0].tag}`);
+    if (!(await p.evaluate(() => { const x = [...document.querySelectorAll('#note [data-test=ai-note]')].find(A2.shown); if (x) x.click(); return !!x; }))) { bad.push(`${cm}: label would not click`); await p.done(); continue; }
+    const t = await p.evaluate(() => { const v = [document.getElementById('pop'), document.getElementById('sheet')].find(x => x && !x.hidden); return v ? A2.text(v) : ''; });
+    n++;
+    if (!/copyright/i.test(t)) bad.push(`${cm}: no note on copyright opened ("${t.slice(0, 60)}")`);
+    await p.done();
+  }
+  return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
+});
+
+check('D-A5', 'D Aquinas on a phone (iPhone 13): each paragraph comes in the pieces its cuts make for the English shown, every piece with Latin and English', async () => {
+  const bad = []; let n = 0;
+  for (const key of ['fh']) {
+    const p = await open('iPhone 13', 'D', 'by=aquinas&note=aq-1&n=1');
     const r = await p.evaluate(([o, e]) => [...document.querySelectorAll('#note .row[data-n]')].map(row => ({ n: +row.dataset.n, pcs: [...row.querySelectorAll('.pc')].map(pc => ({ la: A2.text(pc.querySelector(o) || document.createElement('p')), en: A2.text(pc.querySelector(e) || document.createElement('p')) })) })), [T('D', 'note-orig'), T('D', 'note-en')]);
     await p.done();
     r.forEach(x => {

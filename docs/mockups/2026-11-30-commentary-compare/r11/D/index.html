@@ -112,6 +112,10 @@ body.lens-on .pk,.pk.one{grid-template-columns:minmax(0,1fr);row-gap:8px}
 .tr-names .tr-name:first-child{padding-left:0;min-width:0}
 span.tr-name{min-height:36px;display:inline-flex;align-items:center}
 button.tr-name{cursor:pointer}
+.tr-ai{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;min-height:36px}
+.ai-p{margin:0;padding:10px 16px;font:400 15px/1.5 var(--ui);color:var(--ink)}
+.sheet .ai-p{padding:4px 0 0}
+.wcol{display:none}
 button.tr-name:hover{color:var(--ink)}
 button.tr-name[aria-pressed="true"]{font-weight:700;color:var(--ink);text-decoration:underline 1px;text-underline-offset:4px}
 button.tr-name:focus-visible{outline:2px solid var(--ink);outline-offset:-6px}
@@ -119,7 +123,6 @@ button.tr-name:focus-visible{outline:2px solid var(--ink);outline-offset:-6px}
 .enw .tr-names{margin:6px 0 -8px}
 .ar-names{display:inline-flex;margin:0 8px 0 4px}
 .pk-h .ar-names .tr-name{min-height:32px}
-.hl{background:var(--hl)}
 .lw{border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline solid var(--faint);text-decoration-thickness:1.5px;text-underline-offset:5px;background-clip:content-box}
 .lw:hover,.lw[aria-pressed="true"]{background-color:var(--hl)}
 .pk-bar{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;border:0;background:none;padding:0;text-align:left;cursor:pointer;color:var(--ink);font-family:var(--rd)}
@@ -344,6 +347,7 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   body.lens-on main{padding-right:392px}
   body.lens-on .row,body.lens-on .colh{grid-template-columns:minmax(0,1fr)}
   body.lens-on .colh{display:none}
+  body.lens-on .wcol{display:inline}
   body.lens-on .row{max-width:40em}
   body.lens-on .row .e{margin-top:10px;border-left:2px solid var(--rule);padding-left:14px}
 }
@@ -382,6 +386,7 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   .lx-r a{min-height:44px;min-width:44px}
   .bkgo input,.bkgo button{min-height:44px}
   .tx{min-height:44px}
+  .tr-ai{min-height:44px;padding:0 2px}
   .le-h a{min-height:44px;padding:0 0 0 12px}
   .pk{grid-template-columns:minmax(0,1fr);row-gap:8px}
   .pin-body{margin-left:0;padding-left:0;max-height:calc(100vh - var(--hh) - 64px)}
@@ -390,6 +395,7 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   .nh{padding:22px 0 12px}
   .lem{font-size:21px}
   .colh{display:none}
+  .wcol{display:inline}
   .row{display:block;padding:0 0 22px}
   .row .e{margin-top:10px}
   .both .row .e{border-left:2px solid var(--rule);padding-left:12px}
@@ -634,10 +640,16 @@ const nb = s => String(s || '').replace(/ …/g, ' …');
 const bk = s => `<span class="bk">${esc(s)}</span>`;
 const firstWords = (s, k) => { const w = String(s || '').replace(/…/g, ' ').split(/\s+/).filter(Boolean); return w.slice(0, k).join(' ').replace(/[,·.;]+$/, '') + (w.length > k ? ' …' : ''); };
 const incipit = s => s ? firstWords(s, 5) : 'No text held';
-const trLabel = c => c.lang === 'la' ? 'draft translation' : 'AI translation';
+// Owner, 2026-12-02: "AI translation (Draft)", and a click says why (every published translation is under copyright)
+const trLabel = () => 'AI translation (Draft)';
+const trBtn = () => `<button type="button" class="tr-ai" data-test="ai-note" aria-haspopup="dialog">${trLabel()}</button>`;
+const AI_NOTE = 'Every published English translation of these commentaries is under copyright, so none can be shown here. This English is a machine translation of the Greek of the edition, made for this reader. It is a draft.';
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 // the full reference, edition included; an editor's name in the citation is dropped when the edition names him
-const fullRef = (u, c) => citeText(c.edition ? u.note.cite.replace(/\s*\([^)]*\)\s*$/, '') : u.note.cite) + (c.edition ? ' · ' + c.edition : '');
+// the edition as the owner writes it, the year in brackets: CAG XV, ed. Hayduck (1897)
+const edShow = c => (c.edition || '').replace(/ (\d{4})$/, ' ($1)');
+// noEd: the Greek column head names the edition, so the reference above it leaves it out (owner, 2026-12-02)
+const fullRef = (u, c, noEd) => citeText(c.edition ? u.note.cite.replace(/\s*\([^)]*\)\s*$/, '') : u.note.cite) + (c.edition && !noEd ? ' · ' + edShow(c) : '');
 
 /* ---------- Aquinas, lecture by lecture ----------
    A commentator with a lecture structure in the data is read as one continuous lectio: his numbered paragraphs in
@@ -776,10 +788,11 @@ function cutAt(raw, w, from){
 /* Aquinas's English switches by translator's name, as Aristotle's does: Foster and Humphries (Yale 1951, from Pirotta's
    Latin; cleared) and the draft, which follows the Corpus Thomisticum Latin sentence by sentence. Each cut names where
    a piece begins in each; where Foster and Humphries run on (null), the Latin runs on with them. */
-const ATRS = [{id: 'fh', label: 'Foster–Humphries', title: 'Kenelm Foster and Silvester Humphries, 1951, from Pirotta’s Latin'}, {id: 'draft', label: 'Draft', title: 'Draft translation of the Corpus Thomisticum Latin'}];
+// Owner, 2026-12-02: "No ai translation when there is human translation hosted": the Draft went; Foster–Humphries covers the lecture
+const ATRS = [{id: 'fh', label: 'Foster–Humphries', title: 'Kenelm Foster and Silvester Humphries, 1951, from Pirotta’s Latin'}];
 const atrNow = () => ATRS.some(x => x.id === S.atr) ? S.atr : ATRS[0].id;
 const enKey = p => atrNow() === 'fh' && p.fh ? 'fh' : 'en';
-const atrNames = () => '<span class="tr-names ar-names" role="group" aria-label="English of Aquinas">' + ATRS.map((x, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-atr="${x.id}" data-test="atr-choice" aria-pressed="${atrNow() === x.id}" title="${esc(x.title)}">${esc(x.label)}</button>`).join('') + '</span>';
+const atrNames = () => ATRS.length < 2 ? `<span class="tr-name" title="${esc(ATRS[0].title)}">${esc(ATRS[0].label)}</span>` : '<span class="tr-names ar-names" role="group" aria-label="English of Aquinas">' + ATRS.map((x, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-atr="${x.id}" data-test="atr-choice" aria-pressed="${atrNow() === x.id}" title="${esc(x.title)}">${esc(x.label)}</button>`).join('') + '</span>';
 function piecesOf(p){
   const key = enKey(p), en = p[key], cs = (p.cuts || []).filter(c => c[key] != null), ia = [0], ie = [0];
   for (const c of cs) {
@@ -817,7 +830,7 @@ function lecHTML(){
         h += `<div class="pk${gr && en ? '' : ' one'}">`;
         const a = startWord(nd), z = SECTIONS[li + 1] ? startWord(SECTIONS[li + 1].nd) : null;
         const cut = l => [l.n === a.n ? a.k : 0, z && l.n === z.n ? z.k : Infinity];
-        if (gr) h += `<div lang="grc"${WGROUP}>` + lines.filter(l => cut(l)[0] < cut(l)[1]).map((l, i) => greekLine(l, {out: {}, hits: {}}, 'cur', i === 0, true, cut(l))).join('') + '</div>';
+        if (gr) h += `<div lang="grc"${WGROUP}>` + lines.filter(l => cut(l)[0] < cut(l)[1]).map((l, i) => greekLine(l, {out: {}}, 'cur', i === 0, true, cut(l))).join('') + '</div>';
         // the translators' names under every section's English (owner, 2026-12-01: so the reader can switch after scrolling)
         if (en) h += '<div class="enw"><p class="ens">' + secEn(li) + '</p>' + trNames() + '</div>';
         h += '</div>';
@@ -1027,7 +1040,7 @@ function tocHTML(inSheet){
   const c = CM[S.u.by], us = unitsOf(c.id);
   const kind = us.some(u => u.part) ? 'parts of the paraphrase' : 'lemmata';
   let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · ${kind}</h2><button type="button" class="toc-x" id="tocX" aria-controls="toc" aria-label="Close contents"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3.5M8 4.5L3.5 9 8 13.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>`;
-  h += `<p class="cite toc-c">${esc(c.edition)} · English: ${trLabel(c)}</p>`;
+  h += `<p class="cite toc-c">${esc(edShow(c))} · English: ${trLabel()}</p>`;
   if (us.some(u => u.part)) { const p0 = us.find(u => u.part); h += `<p class="cite toc-c">${esc(c.name)} paraphrases without lemmata, in one paragraph on ${esc(rng(p0.note.from, p0.note.to))}; the parts below are ours.</p>`; }
   h += bkGoHTML(inSheet);
   let ch = null;
@@ -1068,18 +1081,18 @@ function stripMarks(u, info){
     const s0 = seqAt(first.slice(0, 3), 0), tail = last.slice(-3), e0 = seqAt(tail, Math.max(0, s0));
     all.forEach((x, i) => { if ((s0 > 0 && i < s0) || (e0 >= 0 && i >= e0 + tail.length)) (out[x.loc] = out[x.loc] || new Set()).add(x.k); });
   }
-  const lc = lemmaCheck(u);
-  return {out, hits: lc ? lc.hits : {}};
+  // Owner, 2026-12-02: "drop the yellow": the lemma's words are no longer marked here; black is what the note discusses
+  return {out};
 }
 // cut: [k0, k1], show only words k0..k1-1 of the line (a line shared by two sections of Aquinas's division);
 // the words keep their own numbers, so the lens keys stay the line's
 function greekLine(l, marks, cls, first, lensBtns, cut){
-  const ts = toks(l.gr), out = marks.out[l.loc] || new Set(), hit = marks.hits[l.loc] || new Set();
+  const ts = toks(l.gr), out = marks.out[l.loc] || new Set();
   const k0 = cut ? cut[0] : 0, k1 = cut ? cut[1] : ts.length;
   const end = k1 < ts.length ? ts[k1].i : l.gr.length;
   let h = '', pos = k0 > 0 ? ts[k0].i : 0, open = '';
-  const state = k => out.has(k) ? 'ot' : hit.has(k) ? 'hl' : '';
-  const tag = st => st === 'hl' ? '<span class="hl" data-test="lemma-match">' : '<span class="ot">';
+  const state = k => out.has(k) ? 'ot' : '';
+  const tag = () => '<span class="ot">';
   ts.forEach((t, k) => {
     if (k < k0 || k >= k1) return;
     const st = state(k), gap = esc(l.gr.slice(pos, t.i));
@@ -1269,7 +1282,10 @@ function renderNote(){
   // Owner, 2026-12-01 ("too much text"): the range is said once (in the heading when there is no lemma), the kind of
   // translation only when the column heads do not say it, and the paraphrase and its parts are explained once, in the contents
   const two = S.lang === 'both' && u.orig && u.en;
-  const cline = [n.lemma ? esc(range) : '', esc(fullRef(u, c)), n.lines ? `${n.lines} lines in ${esc(ed || 'the edition')}` : '', text && !two ? cap(trLabel(c)) : ''].filter(Boolean).join(' · ');
+  // with both columns, the edition and the translation are said in the column heads; where the heads are hidden
+  // (a phone, or the lens open at mid width) the .wcol copies in this line show instead, so each is printed once
+  const wc = two && text, cline = [n.lemma ? esc(range) : '', esc(fullRef(u, c, wc && !!c.edition)), n.lines ? `${n.lines} lines in ${esc(ed || 'the edition')}` : '', text && !two && S.lang !== 'orig' ? trBtn() : ''].filter(Boolean).join(' · ')
+    + (wc ? (c.edition ? `<span class="wcol"> · ${esc(edShow(c))}</span>` : '') + `<span class="wcol"> · ${trBtn()}</span>` : '');
   let h = '<header class="nh" data-test="note-head">';
   if (S.notice && !S.para) h += `<p class="notice" data-test="notice">${esc(S.notice)}</p>`;
   h += `<p class="cite">${cline}</p>`;
@@ -1304,7 +1320,7 @@ function renderNote(){
       rows += '</div>';
     }
     h += `<div class="${two ? 'both' : 'one-col'}">`;
-    if (two) h += `<div class="colh"><p class="cite">${lang === 'la' ? 'Latin' : 'Greek'}${ed ? ', ' + esc(ed) : ''}</p><p class="cite">English, ${trLabel(c)}</p></div>`;
+    if (two) h += `<div class="colh"><p class="cite">${c.edition ? esc(edShow(c)) : lang === 'la' ? 'Latin' : 'Greek'}</p><p class="cite">${trBtn()}</p></div>`;
     h += rows + '</div>';
     const cut = /…/.test((showO ? u.orig : '') + (showE ? u.en : ''));
     const held = [n.lines ? `The note runs ${n.lines} lines in ${ed || 'the edition'}; this is an excerpt.` : (u.status === 'excerpt' ? 'This is an excerpt.' : ''), cut ? '… marks a cut.' : ''].filter(Boolean).join(' ');
@@ -1338,11 +1354,10 @@ function entryHTML(x){
 function alsoHTML(u, inLecture){
   let li = '';
   LIVE.forEach(id => {
-    const c = CM[id], mine = id === u.by;
-    if (mine && inLecture) return;
-    const hits = unitsOf(id).filter(x => x !== u && overlaps(x, u.f, u.t));
-    if (mine && !hits.length) return;
-    const name = `<div class="ar-n"><span class="sw" style="background:${esc(c.color || '#888')}" aria-hidden="true"></span>${esc(c.name)}${mine ? ' <small>this commentary</small>' : c.lang === 'la' ? ' <small>Latin</small>' : ''}</div>`;
+    // Owner, 2026-12-02: other commentators only; his own neighbouring notes are reached by Previous and Next
+    if (id === u.by) return;
+    const c = CM[id], hits = unitsOf(id).filter(x => x !== u && overlaps(x, u.f, u.t));
+    const name = `<div class="ar-n"><span class="sw" style="background:${esc(c.color || '#888')}" aria-hidden="true"></span>${esc(c.name)}${c.lang === 'la' ? ' <small>Latin</small>' : ''}</div>`;
     let body = hits.map(entryHTML).join('');
     if (!hits.length) {
       const pl = placeOf(id, u.f);
@@ -1570,10 +1585,11 @@ function openSheet(kind, btn){
   let title = '', body = '', titleHTML = '';
   if (kind === 'toc') { const us = unitsOf(S.u.by); title = `${CM[S.u.by].name}: ${isLecture() ? 'contents' : us.some(u => u.part) ? 'parts' : 'lemmata'}`; body = `<div class="toc" data-test="contents">${tocHTML(true)}</div>`; }
   if (kind === 'who') { title = 'Commentator'; body = whoHTML(); }
+  if (kind === 'ai') { title = trLabel(); body = `<p class="ai-p">${AI_NOTE}</p>`; }
   if (kind === 'aa') {
     title = 'Text';
     body = `<div class="set-g"><p class="cite" style="margin:0 0 8px">Commentary</p><div class="seg" role="group" aria-label="Commentary language">${langButtons()}</div></div>
-    ${isLecture() && S.lang !== 'orig' ? `<div class="set-g"><p class="cite" style="margin:0 0 8px">English of Aquinas</p><div class="seg" role="group" aria-label="English of Aquinas">${ATRS.map(x => `<button type="button" data-atr="${x.id}" aria-pressed="${atrNow() === x.id}">${esc(x.label)}</button>`).join('')}</div></div>` : ''}
+    ${isLecture() && S.lang !== 'orig' && ATRS.length > 1 ? `<div class="set-g"><p class="cite" style="margin:0 0 8px">English of Aquinas</p><div class="seg" role="group" aria-label="English of Aquinas">${ATRS.map(x => `<button type="button" data-atr="${x.id}" aria-pressed="${atrNow() === x.id}">${esc(x.label)}</button>`).join('')}</div></div>` : ''}
     ${isLecture() ? `<div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle in this lecture</p><div class="seg" role="group" aria-label="Aristotle in this lecture">${amButtons()}</div></div>` : ''}
     <div class="set-g"><p class="cite" style="margin:0 0 8px">Aristotle above</p><div class="seg" role="group" aria-label="Aristotle above">${arButtons()}</div></div>
     <div class="set-g"><p class="cite" style="margin:0 0 8px">${langOf(CM[S.u.by]) === 'la' ? 'Latin' : 'Greek'} and English</p><div class="seg" role="group" aria-label="${langOf(CM[S.u.by]) === 'la' ? 'Latin' : 'Greek'} and English">${[['side', 'Side by side'], ['stack', 'One after the other']].map(([k, l]) => `<button type="button" data-pl="${k}" aria-pressed="${S.pl === k}">${l}</button>`).join('')}</div></div>`;
@@ -1670,6 +1686,7 @@ document.addEventListener('click', ev => {
   const t = ev.target.closest('button,a');
   if (!t) { if (!ev.target.closest('#pop')) closePop(); return; }
   if (t.id === 'skip') { ev.preventDefault(); const h = document.querySelector('#note h1'); (h || $('note')).focus(); return; }
+  if (t.dataset.test === 'ai-note') { compact() ? openSheet('ai', t) : openPop(t, `<p class="ai-p">${AI_NOTE}</p>`); return; }
   if (t.id === 'whoBtn') { compact() ? openSheet('who', t) : openPop(t, whoHTML()); return; }
   if (t.id === 'tocX') { document.body.classList.add('toc-off'); try { localStorage.setItem('d-toc-off', '1'); } catch (e) {} syncTocBtn(); $('tocBtn').focus(); return; }
   if (t.id === 'tocBtn' && !mqMid.matches) { const off = document.body.classList.toggle('toc-off'); try { off ? localStorage.setItem('d-toc-off', '1') : localStorage.removeItem('d-toc-off'); } catch (e) {} syncTocBtn(); return; }
