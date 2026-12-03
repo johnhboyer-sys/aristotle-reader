@@ -48,6 +48,15 @@ def test_cat_4_has_no_latin_list():
                           "either signifies essence, or a quantity")
 
 
+def test_cat_11_archytas_note_stays_in_its_note():
+    # Leaf n140 (p. 125): the foot of the page finishes note 42 (Archytas, from n139). It was
+    # once read as body text and split "Socrates is ill" from "will not exist" (14a12).
+    ch11 = _prose("Cat")[11]
+    assert "For that Socrates is well existing, that Socrates is ill will not exist." in ch11
+    assert "Archytas" not in ch11
+    assert "he has been followed by Aristotle." in _notes("cat-taylor")["42"]
+
+
 def test_int_2_kalos_ippos():
     assert "kalos ippos (i. e. a beautiful horse)" in _prose("Int")[2]
 
