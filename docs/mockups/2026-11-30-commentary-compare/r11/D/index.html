@@ -845,7 +845,7 @@ function lecHTML(){
     h += '</section>';
   }
   h += `<div class="${two ? 'both' : 'one-col'} lec">`;
-  if (showE) h += `<div class="colh">${two ? '<p class="cite">Latin, Corpus Thomisticum</p>' : ''}<p class="cite">English ${atrNames()}</p></div>`;
+  if (showE) h += `<div class="colh">${two ? '<p class="cite">Corpus Thomisticum</p>' : ''}<p class="cite">English ${atrNames()}</p></div>`;
   // every level of the division is headed where it opens: the preface, its three numbered parts, and the parts within
   // them, each a step smaller, so a subpart is never read as level with its parent
   const shown = new Set();

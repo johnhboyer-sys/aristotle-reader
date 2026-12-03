@@ -123,3 +123,8 @@ Every De anima commentary in the TLG is now held whole for 402a1–403a2: Themis
 Page (outside the core): a part of a paraphrase now has its own `cite` (Heinze's or Hayduck's page and line), read by `citeOf` in the note head, "Also on" and the lens; and its own `quotes`, read by `quotesOf` (Themistius's Plato, Sophonias's Physics). The contents line no longer says Themistius treats the passage "in one paragraph" (Heinze has six). A lens entry's "Open" link now keeps the word before it (`glueLast`): with the longer part citations it wrapped alone (D-U11 caught it at SE and 1024).
 
 Checks: D-Q1 and D-Q2 read quotations from parts too (`quoteUnits`). D-F12 looks for Themistius's checked citation (1,11–24), not "to be checked". NOUSE takes a range across columns (402a1–403a2). Retired, having nothing left to examine: D-H8 (no excerpt has a cut), D-H9 and B-H2 (no unchecked citation).
+
+## 2026-12-03, owner's rulings: SE and the Latin head
+
+- iPhone SE: "Keep it in the checks but we don't make sitewide changes for a small percentage of phones." The SE stays in the layout checks; D-P3 (no Aquinas piece over 13 lines of Latin before its English) is judged at iPhone 13 only. Apple stopped selling the SE in 2025; 375-point screens are older phones.
+- Aquinas's Latin column head reads "Corpus Thomisticum", no longer "Latin, Corpus Thomisticum" (thread e96cecae: "it's obvious it's latin"), as the Greek heads give the edition only. New check D-F19, which failed on the old head first.

@@ -404,7 +404,8 @@ for (const dev of ['iPhone 13', 'iPhone SE']) check('D-R6', `D [${dev}]: side by
   }
   return { ok: n > 0 && !bad.length, n, detail: `${n} paragraphs or pieces; ` + short(bad, 6) };
 });
-for (const dev of ['iPhone 13', 'iPhone SE']) check('D-P3', `D [${dev}]: one after the other, no piece of Aquinas runs more than 13 lines of Latin before its English`, async () => {
+// Owner, 2026-12-03: the SE stays in the layout checks, but no change across the site for a small share of phones; piece length is judged at 390 and up
+for (const dev of ['iPhone 13']) check('D-P3', `D [${dev}]: one after the other, no piece of Aquinas runs more than 13 lines of Latin before its English`, async () => {
   const p = await open(dev, 'D', `by=aquinas&note=${AQUNIT.id}&cm=both`, { init: () => localStorage.setItem('d-reader', JSON.stringify({ pl: 'stack' })) });
   const r = await p.evaluate(([o, e]) => A2.q(o).map(g => {
     const en = g.nextElementSibling, row = g.closest('[data-n]');
@@ -655,6 +656,16 @@ for (const dev of ['iPhone 13', 'iPhone SE', '1440']) check('D-F18', `D [${dev}]
     if (r.gap != null && r.gap > 1.8 * r.fs) bad.push(`${id}: ${r.gap}px from the Greek line to the English line at ${r.fs}px type`);
   }
   return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
+});
+
+// Owner, 2026-12-03 (thread e96cecae): "it's obvious it's latin" — Aquinas's Latin column head gives the source only, as the Greek heads give the edition only
+check('D-F19', 'D 1440: Aquinas\'s Latin column head names the source only, not the language (lectio 1, Both)', async () => {
+  const p = await open('1440', 'D', 'by=aquinas&note=aq-1&cm=both');
+  const heads = await p.evaluate(() => A2.q('.colh .cite').filter(A2.shown).map(A2.text)); await p.done();
+  const bad = [];
+  if (!heads.length) bad.push('no column heads shown');
+  else if (heads[0] !== 'Corpus Thomisticum') bad.push(`Latin head reads "${heads[0]}"`);
+  return { ok: heads.length > 0 && !bad.length, n: heads.length, detail: bad.join('; ') || heads.join(' | ') };
 });
 
 for (const dev of ['1440', 'iPhone 13']) check('D-F12', `D [${dev}]: the edition is printed once: in the Greek column head when both columns show and the heads are shown, else in the note head (phil-1, them-1-p1)`, async () => {
