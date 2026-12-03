@@ -4,6 +4,7 @@ English words, for word-hover alignment. Generalizes test-i*/prep.py (2026-11-23
   python3 -I production/cut.py <book.json> <out.json> --chapters 6 [7 ...] --slot third|english [--title "..."]
 
 --slot third    per-chapter pieces (EN: Ostwald), footnote markers [^..] removed
+--slot ross     the same, from the field the corpus names "ross" (Top, SE: Owen)
 --slot english  one text per Bekker page with chapterStarts[].engOffset (Cat: Edghill)
 Token ids are "<page><line>.<i>" with the full Bekker page (e.g. 1096a11.0, 1a16.3), so a
 passage over several pages has unique ids. Also writes the parts used for prompting:
@@ -14,7 +15,7 @@ import json, re, sys, argparse
 ap = argparse.ArgumentParser()
 ap.add_argument("book"); ap.add_argument("out")
 ap.add_argument("--chapters", nargs="+", required=True)
-ap.add_argument("--slot", choices=["third", "english"], required=True)
+ap.add_argument("--slot", choices=["third", "ross", "english"], required=True)
 ap.add_argument("--translator", required=True)
 ap.add_argument("--part", type=int, default=320)
 a = ap.parse_args()
@@ -38,7 +39,7 @@ for si, s in enumerate(segs):
     for l in s["greek"]:
         keep = [(i, t["t"]) for i, t in enumerate(l["tokens"]) if inside(si, l["n"], i)]
         if not keep: continue
-        lid = f"{page(s)}{l['n']}"
+        lid = f"{page(s)}{l['n']}{l.get('sub', '')}"   # sub-lines (Top 114b19a) get their letter
         lines[lid] = l["text"]
         for i, t in keep: greek.append([f"{lid}.{i}", t])
 
@@ -68,9 +69,9 @@ def add(raw, bek, lo, hi, pg):
             ticks.append([label, base + max(0, newpos[t["offset"]] - lo2 - lead), t["real"]])
     english = (english + " " if english else "") + piece.strip()
 
-if a.slot == "third":
+if a.slot in ("third", "ross"):
     for s in segs:
-        for c in s.get("third") or []:
+        for c in s.get(a.slot) or []:
             if c["chapter"] in chs: add(c["text"], c.get("bekker", []), 0, len(c["text"]), page(s))
 else:
     for si, s in enumerate(segs):

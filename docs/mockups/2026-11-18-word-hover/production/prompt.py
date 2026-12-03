@@ -1,6 +1,6 @@
 """Write the v6 prompt for each part of a cut (2026-11-23).
 
-  python3 -I production/prompt.py production/cuts/<cut>.json "<title>"   # writes production/prompts/<cut>-p<k>.txt
+  python3 -I production/prompt.py production/cuts/<cut>.json "<title>" [<out dir>]   # writes production/prompts/<cut>-p<k>.txt
 
 v6's INSTRUCTIONS are used unchanged. A passage longer than the tested chapters (264-306 tokens)
 is aligned in parts; each part's prompt gives the whole passage's Greek and English for context
@@ -14,7 +14,7 @@ from prompt_v6 import INSTRUCTIONS
 
 cut = Path(sys.argv[1]); title = sys.argv[2]
 d = json.loads(cut.read_text()); form = dict(d["greek"])
-out = HERE / "prompts"; out.mkdir(exist_ok=True)
+out = Path(sys.argv[3]) if len(sys.argv) > 3 else HERE / "prompts"; out.mkdir(exist_ok=True)
 greek_text = "\n".join(f"{k}: {v}" for k, v in d["lines"].items())
 words = " ".join(f"{i}:{w}" for i, w in enumerate(d["words"]))
 n = len(d["parts"])
