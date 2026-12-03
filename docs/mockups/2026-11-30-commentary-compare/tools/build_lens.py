@@ -58,9 +58,10 @@ for i, (disp, g) in lem.items(): HEAD.setdefault(norm(disp), []).append(i)
 # (Perseus greek-analyses: ei)dh/sews fem gen sg of ei)/dhsis; qaumasi/w| masc/neut dat sg of qauma/sios)
 HAND = {'ειδησεωσ': ['eidhsis'], 'θαυμασιω': ['qaumasios']}
 for k, v in HAND.items(): assert all(i in lem for i in v), k
+GREEK = {c['id'] for c in d['commentators'] if c.get('lang') == 'grc' and not c.get('lost')}   # every Greek commentator we hold
 texts = []
 for n in d['notes']:
-    if n['by'] in ('themistius', 'philoponus', 'simplicius'):
+    if n['by'] in GREEK:
         texts.append(n.get('orig') or '')
         for p in n.get('parts', []) or []: texts.append(p.get('orig') or '')
 for txt in texts:

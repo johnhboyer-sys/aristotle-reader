@@ -21,7 +21,7 @@ import re
 import sys
 import unicodedata
 
-LINE = re.compile(r'<div type="page" n="(\d+)">|<l n="([^"]+)"([^>]*)>(.*?)</l>', re.S)
+LINE = re.compile(r'<div type="[Pp]age" n="(\d+)">|<l n="([^"]+)"([^>]*)>(.*?)</l>', re.S)
 HEAD = re.compile(r'<label type="head"[^>]*>(.*?)</label>', re.S)
 SPACED = re.compile(r'<hi rend="letter-spacing">(.*?)</hi>', re.S)
 BEK = re.compile(r'^p\.\s*(\d{3}[ab]\d+)\s*')

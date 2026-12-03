@@ -652,7 +652,9 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 // the edition as the owner writes it, the year in brackets: CAG XV, ed. Hayduck (1897)
 const edShow = c => (c.edition || '').replace(/ (\d{4})$/, ' ($1)');
 // noEd: the Greek column head names the edition, so the reference above it leaves it out (owner, 2026-12-02)
-const fullRef = (u, c, noEd) => citeText(c.edition ? u.note.cite.replace(/\s*\([^)]*\)\s*$/, '') : u.note.cite) + (c.edition && !noEd ? ' · ' + edShow(c) : '');
+// a part of a paraphrase has its own pages and lines in the edition (Themistius, 2026-12-03)
+const citeOf = u => (u.part && u.note.parts[u.part - 1].cite) || u.note.cite;
+const fullRef = (u, c, noEd) => citeText(c.edition ? citeOf(u).replace(/\s*\([^)]*\)\s*$/, '') : citeOf(u)) + (c.edition && !noEd ? ' · ' + edShow(c) : '');
 
 /* ---------- Aquinas, lecture by lecture ----------
    A commentator with a lecture structure in the data is read as one continuous lectio: his numbered paragraphs in
@@ -1044,7 +1046,7 @@ function tocHTML(inSheet){
   const kind = us.some(u => u.part) ? 'parts of the paraphrase' : 'lemmata';
   let h = inSheet ? '' : `<div class="toc-top"><h2 class="lab toc-h" id="tocH">${esc(A.work)} ${esc(A.book)} · ${kind}</h2><button type="button" class="toc-x" id="tocX" aria-controls="toc" aria-label="Close contents"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9H3.5M8 4.5L3.5 9 8 13.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>`;
   h += `<p class="cite toc-c">${esc(edShow(c))} · English: ${trLabel()}</p>`;
-  if (us.some(u => u.part)) { const p0 = us.find(u => u.part); h += `<p class="cite toc-c">${esc(c.name)} paraphrases without lemmata, in one paragraph on ${esc(rng(p0.note.from, p0.note.to))}; the parts below are ours.</p>`; }
+  if (us.some(u => u.part)) { h += `<p class="cite toc-c">${esc(c.name)} paraphrases without lemmata; the parts below are ours.</p>`; }
   h += bkGoHTML(inSheet);
   let ch = null;
   h += '<ol>';
@@ -1249,7 +1251,11 @@ function quotedHTML(q, stacked){
     : '<p class="ens">' + lines.map(({l, sp}) => mark(l.en, sp.map(x => x.en))).join('') + '</p>';
   return h + '</div></div>';
 }
-const quoteOf = loc => (S.u.note.quotes || []).find(q => deAn(q.ref) === loc || (OTH[q.ref] && q.ref === loc));
+// a part of a paraphrase carries its own quotations and references (Themistius, 2026-12-03)
+// the last word before a link goes with it, so the link never wraps onto a line alone (D-U11)
+const glueLast = (text, link) => { const i = text.lastIndexOf(' '); return `${text.slice(0, i + 1)}<span class="nw">${text.slice(i + 1)} ${link}</span>`; };
+const quotesOf = u => (u.part ? u.note.parts[u.part - 1].quotes : u.note.quotes) || [];
+const quoteOf = loc => quotesOf(S.u).find(q => deAn(q.ref) === loc || (OTH[q.ref] && q.ref === loc));
 const quoteCite = q => OTH[q.ref] ? q.ref : 'De an. ' + quoteRange(q);
 const quoteRange = q => { const a = q.aristotle; return a && a.length ? rng(a[0].loc, a[a.length - 1].loc) : deAn(q.ref); };
 // desktop: the quoted line opens in the side panel the lens uses (one at a time), beside the text, never over it
@@ -1323,8 +1329,8 @@ function renderNote(){
         if (msg) rows += `<p class="notice" data-test="notice">${esc(msg)}</p>`;
       }
       rows += `<div class="row${S.para === i + 1 ? ' at' : ''}" id="para-${i + 1}">`;
-      if (showO) rows += `<p class="g" lang="${lang}" data-test="note-orig">${o != null ? keepPunct(markOrig(o, n.quotes, used)) : ''}</p>`;
-      if (showE) rows += `<p class="e" lang="en" data-test="note-en">${e != null ? keepPunct(markEnglish(e, n.quotes, used)) : ''}</p>`;
+      if (showO) rows += `<p class="g" lang="${lang}" data-test="note-orig">${o != null ? keepPunct(markOrig(o, quotesOf(u), used)) : ''}</p>`;
+      if (showE) rows += `<p class="e" lang="en" data-test="note-en">${e != null ? keepPunct(markEnglish(e, quotesOf(u), used)) : ''}</p>`;
       rows += '</div>';
     }
     h += `<div class="${two ? 'both' : 'one-col'}">`;
@@ -1357,7 +1363,7 @@ function renderNote(){
 // one row per commentator (his own other notes too) and one per reported reader; each entry: range, citation, what it is on
 function entryHTML(x){
   const c = CM[x.by], what = x.part ? 'paraphrase' : x.note.lemma ? `<span class="g1" lang="${langOf(c)}">${esc(firstWords(x.note.lemma, 4))}</span>` : '';
-  return `<a class="ar-e" href="${hrefFor(x)}" data-test="also-note"><span class="bk">${esc(rng(x.from, x.to))}</span> · <span>${esc(citeShort(x.note.cite))}${x.part ? `, part ${x.part}` : ''}</span>${what ? ' · ' + what : ''}${x.status === 'lemma-only' ? ' · lemma only' : ''}</a>`;
+  return `<a class="ar-e" href="${hrefFor(x)}" data-test="also-note"><span class="bk">${esc(rng(x.from, x.to))}</span> · <span>${esc(citeShort(citeOf(x)))}${x.part ? `, part ${x.part}` : ''}</span>${what ? ' · ' + what : ''}${x.status === 'lemma-only' ? ' · lemma only' : ''}</a>`;
 }
 function alsoHTML(u, inLecture){
   let li = '';
@@ -1476,7 +1482,7 @@ function renderLens(){
     h += `<section class="lx-s" data-test="lens-row" data-by="${by}">` + head(c, mine.length, `does not use it in the text held here${span ? ` (${span})` : ''}`);
     mine.forEach((x, k) => {
       const here = x.u === S.u, href = hrefFor(x.u) + '&para=' + x.para + '&w=' + encodeURIComponent(id);
-      h += `<div class="lx-e"><p class="lo-g" lang="grc">${mark(x)}</p><p class="cite lx-r"><span class="bk">${esc(rng(x.u.from, x.u.to))}</span> · ${esc(citeShort(x.u.note.cite))}${x.u.part ? `, part ${x.u.part}` : ''}${here ? ' · the note you are reading' : ''} <a href="${href}" data-lensgo="1" aria-label="Open ${esc(c.name)} on ${esc(rng(x.u.from, x.u.to))}${nth(k, mine.length)}">Open</a></p></div>`;
+      h += `<div class="lx-e"><p class="lo-g" lang="grc">${mark(x)}</p><p class="cite lx-r"><span class="bk">${esc(rng(x.u.from, x.u.to))}</span> · ${glueLast(esc(citeShort(citeOf(x.u))) + (x.u.part ? `, part ${x.u.part}` : '') + (here ? ' · the note you are reading' : ''), `<a href="${href}" data-lensgo="1" aria-label="Open ${esc(c.name)} on ${esc(rng(x.u.from, x.u.to))}${nth(k, mine.length)}">Open</a>`)}</p></div>`;
     });
     h += '</section>';
   });

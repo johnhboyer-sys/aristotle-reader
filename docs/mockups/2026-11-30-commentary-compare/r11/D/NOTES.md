@@ -115,3 +115,11 @@ Fixed in D: where two quotations share a paragraph, each tag went after the firs
 ## 2026-12-03, Simplicius whole, with his quotations and references
 
 Simplicius now has all 22 of his notes on 402a1–403a2 (CAG XI 6,18–15,23), Greek from the TLG, English an AI draft read against the Greek by Grok, all by the Philoponus route (data/CHANGES.md). No page code changed. His quotations of De anima beyond his lemma and the two works he names with a passage we can find (Parts of Animals, Timaeus) are marked by the same rule; D-Q1 and D-Q2, being data-driven, now examine 50 and 36 cases. D-C1 looked for the lemma "τῶν καλῶν" in lower case; Hayduck's lemma, now used, prints "Τῶν", so the check takes either. B-F12 now fails because simp-4 is no longer an excerpt with a check flag; it is B's, and waits with B.
+
+## 2026-12-03, Themistius whole; Sophonias added
+
+Every De anima commentary in the TLG is now held whole for 402a1–403a2: Themistius (21 parts) and Sophonias (new, fifth commentator, 19 parts) join Philoponus and Simplicius (data/CHANGES.md). The paraphrasers have no lemmata, so their parts are ours, cut where they move on to the next thing Aristotle says; a part keeps its true range even where he takes Aristotle out of order, so two of Themistius's and one of Sophonias's sit out of Bekker order.
+
+Page (outside the core): a part of a paraphrase now has its own `cite` (Heinze's or Hayduck's page and line), read by `citeOf` in the note head, "Also on" and the lens; and its own `quotes`, read by `quotesOf` (Themistius's Plato, Sophonias's Physics). The contents line no longer says Themistius treats the passage "in one paragraph" (Heinze has six). A lens entry's "Open" link now keeps the word before it (`glueLast`): with the longer part citations it wrapped alone (D-U11 caught it at SE and 1024).
+
+Checks: D-Q1 and D-Q2 read quotations from parts too (`quoteUnits`). D-F12 looks for Themistius's checked citation (1,11–24), not "to be checked". NOUSE takes a range across columns (402a1–403a2). Retired, having nothing left to examine: D-H8 (no excerpt has a cut), D-H9 and B-H2 (no unchecked citation).

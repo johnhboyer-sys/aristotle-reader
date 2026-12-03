@@ -289,9 +289,13 @@ check('D-R3', 'D: the quoted-line view marks only the words the note quotes (402
 // Owner, 2026-12-02 (thread on Phys. 184a10): a reference to another work shows in the Greek as well as the English, and opens
 // the passage with a few lines round it, as a De anima reference does. Expected tags come from the data: every quote whose ref has
 // a passage in data.others, once in the Greek (where it names the work, q.after) and once in the English.
+// each unit that can carry quotations: a note, or one part of a paraphrase (them-1-p13), with its own English
+const quoteUnits = () => data.notes.flatMap(n => n.parts && n.parts.length
+  ? n.parts.map((pt, k) => ({ id: `${n.id}-p${k + 1}`, by: n.by, en: pt.en != null ? pt.en : (k === 0 ? n.en : ''), quotes: pt.quotes }))
+  : [{ id: n.id, by: n.by, en: n.en, quotes: n.quotes }]);
 check('D-Q1', 'D: a reference to another work is a tag in both columns and opens the passage, its Greek in the reading face', async () => {
   const want = [];
-  data.notes.forEach(n => (n.quotes || []).forEach(q => { if ((data.others || {})[q.ref]) want.push({ note: n.id, by: n.by, q, o: data.others[q.ref], en: (n.en.match(/\(([^()]{1,30})\)/g) || []).some(m => q.ref.endsWith(m.slice(1, -1).trim())) }); }));
+  quoteUnits().forEach(n => (n.quotes || []).forEach(q => { if ((data.others || {})[q.ref]) want.push({ note: n.id, by: n.by, q, o: data.others[q.ref], en: (n.en.match(/\(([^()]{1,30})\)/g) || []).some(m => q.ref.endsWith(m.slice(1, -1).trim())) }); }));
   if (!want.length) return { ok: false, n: 0, detail: 'the data holds no reference to another work with its passage; nothing to examine' };
   const bad = [], seen = [];
   for (const dev of ['1440', 'iPhone 13']) for (const w of want) {
@@ -325,7 +329,7 @@ check('D-Q1', 'D: a reference to another work is a tag in both columns and opens
 // lines held (412b4, 429a27, 431b17) opens from data.others, its tag keyed by the whole ref.
 check('D-Q2', 'D: every quotation of a De anima line is dotted and tagged in both columns and opens that line marked', async () => {
   const want = [];
-  data.notes.forEach(n => (n.quotes || []).forEach(q => { const loc = (q.ref.match(/^De an\. (\S+)$/) || [])[1]; if (loc && q.orig) want.push({ n, q, loc: (data.others || {})[q.ref] ? q.ref : loc }); }));
+  quoteUnits().forEach(n => (n.quotes || []).forEach(q => { const loc = (q.ref.match(/^De an\. (\S+)$/) || [])[1]; if (loc && q.orig) want.push({ n, q, loc: (data.others || {})[q.ref] ? q.ref : loc }); }));
   if (!want.length) return { ok: false, n: 0, detail: 'the data holds no quotation of a De anima line; nothing to examine' };
   const bad = [], seen = [];
   for (const dev of ['1440', 'iPhone 13']) for (const { n, q, loc } of want) {
@@ -445,7 +449,7 @@ retire('D-C2', 'D: "Also on" lists the commentator\'s own overlapping notes (phi
 
 // Rewritten 2026-12-02 for the new lens: a commentator's row lists the sentences where he uses the word; with none,
 // one line says so and names the lines of his text held here, so the claim reaches no further than the text.
-const NOUSE = /does not use it in the text held here \(\d{3}[ab]\d+(–[ab]?\d+)?\)/i;
+const NOUSE = /does not use it in the text held here \(\d{3}[ab]\d+(–(\d{3})?[ab]?\d+)?\)/i;   // 402a1–22, or across a column, 402a1–403a2
 check('D-C3', 'D lens: a row with nothing to show says so in one line naming the lines held, and shows no entries (ἱστορία: Themistius; Philoponus, Simplicius and Aquinas use it; Philoponus whole since 2026-12-02)', async () => {
   const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
   const ok1 = await act(p, wordSel('ἱστορία'), 500);
@@ -656,7 +660,7 @@ for (const dev of ['iPhone 13', 'iPhone SE', '1440']) check('D-F18', `D [${dev}]
 for (const dev of ['1440', 'iPhone 13']) check('D-F12', `D [${dev}]: the edition is printed once: in the Greek column head when both columns show and the heads are shown, else in the note head (phil-1, them-1-p1)`, async () => {
   // Owner, 2026-12-02: 'Do we really need to say "GREEK" here? just give edition: CAG XV, ed. Hayduck (1897)'
   const bad = []; let n = 0;
-  for (const [by, id, ed, re] of [['philoponus', 'phil-1', 'CAG XV, ed. Hayduck (1897)', [/21,8/]], ['themistius', 'them-1-p1', 'CAG V.3, ed. Heinze (1899)', [/to be checked/]]]) {
+  for (const [by, id, ed, re] of [['philoponus', 'phil-1', 'CAG XV, ed. Hayduck (1897)', [/21,8/]], ['themistius', 'them-1-p1', 'CAG V.3, ed. Heinze (1899)', [/1,11–24/]]]) {
     for (const cm of ['both', 'orig']) {
       const p = await open(dev, 'D', `by=${by}&note=${id}&cm=${cm}`);
       const r = await p.evaluate(([hs]) => ({ head: A2.text(A2.q1(hs)), colh: A2.q('#note .colh .cite').filter(A2.shown).map(A2.text) }), [T('D', 'note-head')]); await p.done();
@@ -922,37 +926,9 @@ check('D-H7', 'D: the strip marks no words with a background, laptop or phone (p
   return { ok: n > 0 && !bad.length, n, detail: `${n} words read; ` + bad.join('; ') };
 });
 
-check('D-H8', 'D: "… marks a cut" appears only where the text shown has a cut', async () => {
-  const bad = []; let n = 0;
-  for (const u of TEXTUNITS) {
-    const p = await open('1440', 'D', `by=${u.by}&note=${u.id}`);
-    const r = await p.evaluate(([n, o, e]) => ({ says: /marks a cut/.test(A2.text(A2.q1(n))), cut: A2.q(o).concat(A2.q(e)).some(x => /…/.test(A2.text(x))) }), [T('D', 'note'), T('D', 'note-orig'), T('D', 'note-en')]);
-    await p.done();
-    if (r.says) { n++; if (!r.cut) bad.push(u.id); }
-  }
-  return { ok: n > 0 && !bad.length, n, detail: `${n} notes say it; no cut in ${bad.join(', ') || 'none'}` };
-});
-
-for (const [pg, id, hashes] of [['D', 'D-H9', ['by=themistius&note=them-1-p1', 'by=philoponus&note=phil-1', 'by=simplicius&note=simp-4']], ['B', 'B-H2', ['by=themistius&note=them-1-p1', 'by=simplicius&note=simp-4']]])
-  check(id, `${pg}: every unchecked citation (pp. 1–2, pp. 7–8) carries "line numbers to be checked" (1440 and iPhone 13)`, async () => {
-    const bad = new Set(); let n = 0;
-    for (const dev of ['1440', 'iPhone 13']) for (const h of hashes) {
-      const p = await open(dev, pg, h);
-      const r = await p.evaluate(() => {
-        const out = []; let n = 0;
-        for (const { n: t, e } of A2.texts()) {
-          if (!/\bpp?\.\s?\d/.test(t.data)) continue;
-          n++;
-          const blk = e.closest('li,p,button,a,[data-test="bar-label"],[data-test="bar"],h1,h2,h3,td,dd') || e;
-          if (/to be checked|unchecked/i.test(A2.text(blk)) || blk.querySelector('[data-test="unchecked"]')) continue;
-          out.push(`"${A2.text(blk).slice(0, 40)}"`);
-        }
-        return { n, out };
-      });
-      n += r.n; r.out.forEach(x => bad.add(`${dev} ${x}`)); await p.done();
-    }
-    return { ok: n > 0 && !bad.size, n, detail: `${n} citations; unmarked: ` + short([...bad], 4) };
-  });
+retire('D-H8', 'D: "… marks a cut" appears only where the text shown has a cut', 'every note held is whole since 2026-12-03 (Philoponus, Simplicius, Themistius, Sophonias from the TLG), so no text has a cut and nothing says so; the check examined nothing. Restore it if an excerpt comes back.');
+retire('D-H9', 'D: every unchecked citation (pp. 1–2, pp. 7–8) carries "line numbers to be checked" (1440 and iPhone 13)', 'every citation is checked since 2026-12-03 (Themistius\'s parts carry Heinze\'s page and line), so none says "to be checked"; the check examined nothing. Restore it if an unchecked citation comes back.');
+retire('B-H2', 'B: every unchecked citation (pp. 1–2, pp. 7–8) carries "line numbers to be checked" (1440 and iPhone 13)', 'every citation is checked since 2026-12-03 (Themistius\'s parts carry Heinze\'s page and line), so none says "to be checked"; the check examined nothing. Restore it if an unchecked citation comes back.');
 
 for (const pg of ['D', 'B']) check(pg === 'D' ? 'D-B1' : 'B-B1', `${pg}: a reported reader's source comes from the data field reports[].via (test data: via "Testvia", English reworded)`, async () => {
   const root = variant('via', VIA);
