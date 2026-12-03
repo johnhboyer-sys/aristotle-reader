@@ -68,7 +68,7 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
      - **Paused 2026-12-02 ~17:00 for an app update** (John). At the pause, Opus: 595 of 862 prompts, all valid (Cat 108/108, Int 81/81, APr 352/352, APo 54/321, columns 71a–76a). Codex: none yet. To resume: `python3 -I validate.py --all` (counts and failures), then `rm scratch/claimed.txt` (claims from before the pause would skip stems an interrupted agent left unwritten), then `scratch/next.py 2 APr,APo` and one Opus agent per pair of columns, five at a time. Claude's weekly use went 4% → 13% for the first 425 Opus prompts.
      - Order: Cat and Int first (189 prompts), check the budget board, then APr and APo. Then merge per pair with `../merge.py` and rescore the pilot columns with `../score_cat_v4.py` (it picks up the v6 Cat 1a–1b Edghill files).
    - Ask John whether to fix Taylor's Cat 14a text, which has an Archytas note inline.
-   - The two Analytics English fixes are PR #245 (branch `claude/english-apr-fixes`, opened 2026-12-02), with the print's own errors noted in HANDOFF-ENGLISH.md.
+   - The two Analytics English fixes were merged to main 2026-12-02 (PR #245, 4a6c5d24eb; not yet deployed), with the print's own errors noted in HANDOFF-ENGLISH.md.
 6. **Later:**
    - The route to corpus scale: a priced LLM Batch (Opus ≈ $0.00024 a Greek word, ~$135 for primary translations only) or an embedding aligner.
    - Phone portrait.
