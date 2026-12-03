@@ -1,0 +1,114 @@
+{
+ "all units through 1b3.1": {
+  "Production": {
+   "exact": 156,
+   "wrong": 4,
+   "missing": 22,
+   "units": 182
+  },
+  "Opus 5.5": {
+   "exact": 149,
+   "wrong": 16,
+   "missing": 18,
+   "units": 182
+  },
+  "GPT-6.1 Sol": {
+   "exact": 141,
+   "wrong": 38,
+   "missing": 4,
+   "units": 182
+  },
+  "v4 opus": {
+   "exact": 101,
+   "wrong": 53,
+   "missing": 28,
+   "units": 182
+  },
+  "v4 sonnet": {
+   "exact": 111,
+   "wrong": 61,
+   "missing": 15,
+   "units": 182
+  },
+  "v4 opus∩sonnet": {
+   "exact": 105,
+   "wrong": 43,
+   "missing": 35,
+   "units": 182
+  },
+  "v6 col opus": {
+   "exact": 146,
+   "wrong": 17,
+   "missing": 21,
+   "units": 182
+  },
+  "v6 col codex": {
+   "exact": 132,
+   "wrong": 30,
+   "missing": 32,
+   "units": 182
+  },
+  "v6 col opus∩codex": {
+   "exact": 138,
+   "wrong": 8,
+   "missing": 39,
+   "units": 182
+  }
+ },
+ "units he touched": {
+  "Production": {
+   "exact": 127,
+   "wrong": 4,
+   "missing": 22,
+   "units": 153
+  },
+  "Opus 5.5": {
+   "exact": 121,
+   "wrong": 15,
+   "missing": 18,
+   "units": 153
+  },
+  "GPT-6.1 Sol": {
+   "exact": 119,
+   "wrong": 31,
+   "missing": 4,
+   "units": 153
+  },
+  "v4 opus": {
+   "exact": 79,
+   "wrong": 47,
+   "missing": 27,
+   "units": 153
+  },
+  "v4 sonnet": {
+   "exact": 90,
+   "wrong": 54,
+   "missing": 14,
+   "units": 153
+  },
+  "v4 opus∩sonnet": {
+   "exact": 84,
+   "wrong": 37,
+   "missing": 33,
+   "units": 153
+  },
+  "v6 col opus": {
+   "exact": 120,
+   "wrong": 15,
+   "missing": 20,
+   "units": 153
+  },
+  "v6 col codex": {
+   "exact": 110,
+   "wrong": 25,
+   "missing": 29,
+   "units": 153
+  },
+  "v6 col opus∩codex": {
+   "exact": 113,
+   "wrong": 7,
+   "missing": 36,
+   "units": 153
+  }
+ }
+}

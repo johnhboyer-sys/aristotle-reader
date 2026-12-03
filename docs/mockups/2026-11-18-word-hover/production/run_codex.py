@@ -1,7 +1,9 @@
 """Run prompt files through Codex (GPT-6.1 Sol, effort medium, as for Book I), a few at a time
 (2026-11-25). Same brief as production/codex-briefs.txt; output production/out/<stem>-codex.json.
 
-  python3 -I production/run_codex.py '<glob>' [--per 8] [--jobs 4]
+  python3 -I production/run_codex.py '<glob>' [--per 8] [--jobs 4] [--dir production/organon]
+
+--dir points it at another folder with the same prompts/ out/ codex-logs/ layout (the Organon rerun).
 
 Skips prompts whose output exists, so a rerun picks up only what is missing. Logs go to
 production/codex-logs/.
@@ -11,6 +13,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+_d = next((sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == "--dir"), None)
+if _d: HERE = Path(_d).resolve()
 COMP = sorted(Path.home().glob(".claude/plugins/cache/openai-codex/codex/*/scripts/codex-companion.mjs"))[-1]
 arg = lambda k, d: int(next((sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == k), d))
 PER, JOBS = arg("--per", 8), arg("--jobs", 4)
@@ -33,7 +37,7 @@ def run(i_chunk):
     log = HERE / "codex-logs" / f"{chunk[0]}--{chunk[-1]}.log"
     t = time.time()
     r = subprocess.run(["node", str(COMP), "task", "--write", "--fresh", "--model", "gpt-6.1-sol", "--effort", "medium", brief(chunk)],
-                       capture_output=True, text=True, cwd=HERE.parents[3])
+                       capture_output=True, text=True, cwd=Path(__file__).resolve().parents[4])
     log.write_text(r.stdout + "\n--- stderr ---\n" + r.stderr)
     done = sum((HERE / "out" / f"{s}-codex.json").exists() for s in chunk)
     print(f"[{time.strftime('%H:%M')}] chunk {i + 1}/{len(chunks)} {chunk[0]}..{chunk[-1]}: {done}/{len(chunk)} written, rc {r.returncode}, {time.time() - t:.0f}s", flush=True)
