@@ -116,6 +116,7 @@ button.tr-name{cursor:pointer}
 .ai-p{margin:0;padding:10px 16px;font:400 15px/1.5 var(--ui);color:var(--ink)}
 .sheet .ai-p{padding:4px 0 0}
 .wcol{display:none}
+.wcol span{display:block}
 button.tr-name:hover{color:var(--ink)}
 button.tr-name[aria-pressed="true"]{font-weight:700;color:var(--ink);text-decoration:underline 1px;text-underline-offset:4px}
 button.tr-name:focus-visible{outline:2px solid var(--ink);outline-offset:-6px}
@@ -161,6 +162,7 @@ button.tr-name:focus-visible{outline:2px solid var(--ink);outline-offset:-6px}
 .one-col .row{max-width:46em}
 .g{font-size:17.5px;line-height:1.7;margin:0}
 .e{font-size:17px;line-height:1.65;margin:0}
+.row .g,.row .e{overflow-wrap:break-word;hyphens:auto}   /* "incommensurable" in a half-width column on a 320px phone */
 .q{text-decoration:underline dotted var(--red);text-decoration-thickness:1.5px;text-underline-offset:4px}
 .ref{display:inline-block;border:0;background:none;padding:0;margin:0 0 0 4px;font:600 12.5px/1 var(--ui);color:var(--red);white-space:nowrap;vertical-align:1px;text-indent:0}
 .ref .rt{display:inline-block;background:var(--tag);padding:3px 5px}
@@ -347,7 +349,7 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   body.lens-on main{padding-right:392px}
   body.lens-on .row,body.lens-on .colh{grid-template-columns:minmax(0,1fr)}
   body.lens-on .colh{display:none}
-  body.lens-on .wcol{display:inline}
+  body.lens-on .wcol{display:block}
   body.lens-on .row{max-width:40em}
   body.lens-on .row .e{margin-top:10px;border-left:2px solid var(--rule);padding-left:14px}
 }
@@ -386,7 +388,8 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   .lx-r a{min-height:44px;min-width:44px}
   .bkgo input,.bkgo button{min-height:44px}
   .tx{min-height:44px}
-  .tr-ai{min-height:44px;padding:0 2px}
+  .lx-f .tr-name{min-height:44px}
+  .tr-ai{min-height:44px;padding:0 2px;margin:-12px 0;vertical-align:middle}   /* a 44px target that does not open the line */
   .le-h a{min-height:44px;padding:0 0 0 12px}
   .pk{grid-template-columns:minmax(0,1fr);row-gap:8px}
   .pin-body{margin-left:0;padding-left:0;max-height:calc(100vh - var(--hh) - 64px)}
@@ -395,7 +398,7 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   .nh{padding:22px 0 12px}
   .lem{font-size:21px}
   .colh{display:none}
-  .wcol{display:inline}
+  .wcol{display:block}
   .row{display:block;padding:0 0 22px}
   .row .e{margin-top:10px}
   .both .row .e{border-left:2px solid var(--rule);padding-left:12px}
@@ -1046,7 +1049,8 @@ function tocHTML(inSheet){
   let ch = null;
   h += '<ol>';
   us.forEach(u => {
-    const t = u.note.lemma ? u.note.lemma : incipit(u.orig);
+    // Hayduck prints whole lemmata, some 25 words; the contents give their first words (the note head gives all)
+    const t = u.note.lemma ? firstWords(u.note.lemma, 8) : incipit(u.orig);
     const lo = u.status === 'lemma-only' ? '<span class="lo">Lemma only</span>' : '';
     const cu = chapterOf(u.f);
     if (cu && cu !== ch) { h += `<li class="chh"><h3>${chapterName(cu)}</h3></li>`; ch = cu; }
@@ -1283,9 +1287,10 @@ function renderNote(){
   // translation only when the column heads do not say it, and the paraphrase and its parts are explained once, in the contents
   const two = S.lang === 'both' && u.orig && u.en;
   // with both columns, the edition and the translation are said in the column heads; where the heads are hidden
-  // (a phone, or the lens open at mid width) the .wcol copies in this line show instead, so each is printed once
+  // (a phone, or the lens open at mid width) the .wcol lines under it show instead, so each is printed once.
+  // Owner, 2026-12-02: on a phone they are labelled, "Greek: CAG XV, ed. Hayduck (1897)" and "English: AI translation (Draft)"; no labels on a desktop
   const wc = two && text, cline = [n.lemma ? esc(range) : '', esc(fullRef(u, c, wc && !!c.edition)), n.lines ? `${n.lines} lines in ${esc(ed || 'the edition')}` : '', text && !two && S.lang !== 'orig' ? trBtn() : ''].filter(Boolean).join(' · ')
-    + (wc ? (c.edition ? `<span class="wcol"> · ${esc(edShow(c))}</span>` : '') + `<span class="wcol"> · ${trBtn()}</span>` : '');
+    + (wc ? `</p><p class="cite wcol">${c.edition ? `<span>${lang === 'la' ? 'Latin' : 'Greek'}: ${esc(edShow(c))}</span>` : ''}<span>English: ${trBtn()}</span>` : '');
   let h = '<header class="nh" data-test="note-head">';
   if (S.notice && !S.para) h += `<p class="notice" data-test="notice">${esc(S.notice)}</p>`;
   h += `<p class="cite">${cline}</p>`;
@@ -1453,8 +1458,9 @@ function renderLens(){
   let h = `<div class="lens-top" data-test="lens-top"><div class="lens-h"><h2 class="lab" id="lensH" tabindex="-1">Where the commentators use</h2><button class="ib x" type="button" id="lensX" aria-label="Close">${CLOSE}</button></div>`;
   h += `<p class="lx-w"><span lang="grc" class="lx-dict">${esc(lm[0])}</span>${lm[1] ? ` <span class="cite">${esc(lm[1])}</span>` : ''}</p>`;
   h += `<p class="cite lx-at">From <span lang="grc">${esc(w.w)}</span>, De an. ${esc(w.loc)}.</p>`;
-  if (forms.length > 1) h += '<p class="tr-names lx-f" role="group" aria-label="Which word">' + forms.map((f, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-lem="${esc(f)}" aria-pressed="${f === id}" lang="grc">${esc((LX.lem[f] || [f])[0])}</button>`).join('') + '</p>';
   h += '</div>';
+  // the choice of word scrolls with the list, so the fixed top stays small on a phone (it first showed when Philoponus was held whole)
+  if (forms.length > 1) h += '<p class="tr-names lx-f" role="group" aria-label="Which word">' + forms.map((f, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-lem="${esc(f)}" aria-pressed="${f === id}" lang="grc">${esc((LX.lem[f] || [f])[0])}</button>`).join('') + '</p>';
   const ss = lensSentences().filter(x => x.toks.some(t => t.lems.includes(id)));
   const mark = x => { let o = '', pos = 0; x.toks.forEach(t => { if (t.lems.includes(id)) { o += esc(x.text.slice(pos, t.i)) + `<mark class="lx">${esc(x.text.slice(t.i, t.j))}</mark>`; pos = t.j; } }); return o + esc(x.text.slice(pos)); };
   const head = (c, n, what) => `<h3 class="lx-c"><span class="sw" style="background:${esc(c.color || '#888')}" aria-hidden="true"></span><span class="lab">${esc(c.name)}</span> <span class="cite">${n ? `${n} ${n === 1 ? 'place' : 'places'}` : what}</span></h3>`;
@@ -1655,6 +1661,9 @@ function go(){
   render(moved);
   let at = S.para && document.getElementById('para-' + S.para);
   if (at && at.previousElementSibling && at.previousElementSibling.classList.contains('notice')) at = at.previousElementSibling;
+  // a paragraph opened from the lens can be taller than a phone screen (Philoponus whole): go to the word itself
+  const mk = at && S.w && at.querySelector('mark.lx, .q.lx');
+  if (mk) at = mk;
   // focus goes where the page goes: to the paragraph a link opened (the lens's Open), else to the heading
   if (moved && !first) {
     const gn = isLecture() ? (S.go || u.note.para || 1) : 0;

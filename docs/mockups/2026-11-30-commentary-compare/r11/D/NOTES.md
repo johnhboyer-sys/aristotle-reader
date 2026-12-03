@@ -95,3 +95,13 @@ Owner: the label is "AI translation (Draft)", and a click on it explains that we
 ## 2026-12-02, no yellow in the strip; plain "Simplicius"
 
 Owner: "drop the yellow. plain simplicius." The yellow marked the lemma's words in the Aristotle strip; it repeated the red lemma heading a few lines below and read as "these are the words he discusses". The strip now marks only black (the lines the note discusses) and grey (context). `stripMarks` returns `{out}` only; `.hl` is gone. D-H7 rewritten: no word in the strip has a background, laptop and phone, and failed on the old page first. The "(?)" after Simplicius is dropped in the data (see data/CHANGES.md).
+
+## 2026-12-02, Philoponus whole on 402a1–403a2
+
+27 notes from the TLG (data/CHANGES.md has the source, the ids, and the translation). What the page needed for it:
+- Phone labels (owner, on the phone reference line: "too big a gap here... and label them on mobile as Greek: CAG XV, ed. Hayduck (1897); English: AI Translation (Draft). No need for the lang labels on desktop"): with both columns and the heads hidden, the `.wcol` line under the reference gives "Greek: …" and "English: …", one per line; the 44px label button takes `margin:-12px 0`, so the line keeps its height. D-F18, failing first on both phones.
+- Contents: the first eight words of a lemma (Hayduck prints some of 25 words); the note head gives it whole.
+- The lens's "Which word" choice (εἴδησις · εἴδομαι, first seen now that Philoponus's whole text has forms of both) moved below the fixed top, and its buttons are 44px on phones (D-U6, D-P5 failed on it).
+- "Open" from the lens focuses and scrolls to the marked word, not its paragraph, which can now be taller than a phone screen (D-F16).
+- Long English words break in a half-width column at 320px ("incommensurable", X-1).
+- D-C3 and D-H2 had the old excerpts' gaps written in (Philoponus "does not use" ἱστορία, ἀκρίβεια); updated to the whole text. The lens data was rebuilt from the notes (tools/build_lens.py).

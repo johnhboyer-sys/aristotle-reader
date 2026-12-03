@@ -408,14 +408,14 @@ retire('D-C2', 'D: "Also on" lists the commentator\'s own overlapping notes (phi
 // Rewritten 2026-12-02 for the new lens: a commentator's row lists the sentences where he uses the word; with none,
 // one line says so and names the lines of his text held here, so the claim reaches no further than the text.
 const NOUSE = /does not use it in the text held here \(\d{3}[ab]\d+(–[ab]?\d+)?\)/i;
-check('D-C3', 'D lens: a row with nothing to show says so in one line naming the lines held, and shows no entries (ἱστορία: Themistius and Philoponus; Simplicius and Aquinas use it)', async () => {
+check('D-C3', 'D lens: a row with nothing to show says so in one line naming the lines held, and shows no entries (ἱστορία: Themistius; Philoponus, Simplicius and Aquinas use it; Philoponus whole since 2026-12-02)', async () => {
   const p = await open('1440', 'D', 'by=philoponus&note=phil-1');
   const ok1 = await act(p, wordSel('ἱστορία'), 500);
   const rows = ok1 ? await p.evaluate(s => A2.q(s).map(r => ({ by: r.dataset.by, t: A2.text(r), k: r.querySelectorAll('.lx-e').length })), T('D', 'lens-row')) : [];
   await p.done();
   const bad = [];
-  for (const by of ['themistius', 'philoponus']) { const r = rows.find(x => x.by === by); if (!r) bad.push(`${by}: no row`); else if (!NOUSE.test(r.t) || r.k) bad.push(`${by} reads "${r.t.slice(0, 90)}", ${r.k} entries`); }
-  for (const by of ['simplicius', 'aquinas']) { const r = rows.find(x => x.by === by); if (!r) bad.push(`${by}: no row`); else if (!r.k || /does not use|quotes no/i.test(r.t)) bad.push(`${by}: ${r.k} entries, reads "${r.t.slice(0, 60)}"`); }
+  for (const by of ['themistius']) { const r = rows.find(x => x.by === by); if (!r) bad.push(`${by}: no row`); else if (!NOUSE.test(r.t) || r.k) bad.push(`${by} reads "${r.t.slice(0, 90)}", ${r.k} entries`); }
+  for (const by of ['philoponus', 'simplicius', 'aquinas']) { const r = rows.find(x => x.by === by); if (!r) bad.push(`${by}: no row`); else if (!r.k || /does not use|quotes no/i.test(r.t)) bad.push(`${by}: ${r.k} entries, reads "${r.t.slice(0, 60)}"`); }
   return { ok: rows.length > 0 && !bad.length, n: rows.length, detail: rows.length ? short(bad, 4) : 'lens or rows not found' };
 });
 
@@ -588,6 +588,31 @@ check('D-F11', 'D: choosing Alexander from the commentator list gives the same n
   if (await act(b, '[data-test="commentators"]') && await act(b, '[data-test="switch-alexander"]', 600)) tb = await b.evaluate(s => A2.q(s).map(A2.text).join(' '), T('D', 'notice'));
   await b.done();
   return { ok: !!ta && ta === tb, n: ta ? 1 : 0, detail: `#by=alexander: "${ta.slice(0, 70)}" | from the list: "${tb.slice(0, 70)}"` };
+});
+
+// Owner, 2026-12-02 (on a phone): "too big a gap here... and label them on mobile as Greek: CAG XV, ed. Hayduck (1897);
+// English: AI Translation (Draft). No need for the lang labels on desktop"
+for (const dev of ['iPhone 13', 'iPhone SE', '1440']) check('D-F18', `D [${dev}]: with Greek and English both shown, a phone labels them "Greek: <edition>" and "English: AI translation (Draft)", one per line at normal line spacing; a desktop gives no such labels (phil-12, simp-4)`, async () => {
+  const bad = []; let n = 0;
+  for (const [by, id, ed] of [['philoponus', 'phil-12', 'CAG XV, ed. Hayduck (1897)'], ['simplicius', 'simp-4', 'CAG XI, ed. Hayduck (1882)']]) {
+    const p = await open(dev, 'D', `by=${by}&note=${id}&cm=both`);
+    const r = await p.evaluate(([hs]) => {
+      const head = A2.q1(hs); if (!head) return null;
+      const lines = A2.q('p', head).flatMap(e => A2.text(e).split(/\n/)).map(t => t.trim()).filter(Boolean);
+      const gr = A2.q('*', head).find(e => /^Greek: /.test(A2.text(e)) && !A2.q('*', e).some(c => /^Greek: /.test(A2.text(c)) && c !== e));
+      const en = A2.q('*', head).find(e => /^English: /.test(A2.text(e)) && !A2.q('*', e).some(c => /^English: /.test(A2.text(c)) && c !== e));
+      const fs = parseFloat(getComputedStyle(head.querySelector('p.cite') || head).fontSize);
+      return { text: A2.text(head), gr: gr ? A2.text(gr) : null, en: en ? A2.text(en) : null, gap: gr && en ? Math.round(en.getBoundingClientRect().top - gr.getBoundingClientRect().top) : null, fs };
+    }, [T('D', 'note-head')]);
+    await p.done();
+    if (!r) { bad.push(`${id}: no note head`); continue; }
+    n++;
+    if (dev === '1440') { if (/\b(Greek|English):/.test(r.text)) bad.push(`${id}: desktop head has a language label ("${r.text.slice(0, 120)}")`); continue; }
+    if (r.gr !== `Greek: ${ed}`) bad.push(`${id}: Greek line reads "${r.gr}"`);
+    if (r.en !== 'English: AI translation (Draft)') bad.push(`${id}: English line reads "${r.en}"`);
+    if (r.gap != null && r.gap > 1.8 * r.fs) bad.push(`${id}: ${r.gap}px from the Greek line to the English line at ${r.fs}px type`);
+  }
+  return { ok: n === 2 && !bad.length, n, detail: bad.join('; ') };
 });
 
 for (const dev of ['1440', 'iPhone 13']) check('D-F12', `D [${dev}]: the edition is printed once: in the Greek column head when both columns show and the heads are shown, else in the note head (phil-1, them-1-p1)`, async () => {
@@ -783,7 +808,7 @@ check('D-H2', 'D lens: every "does not use" line keeps to the text held here and
     await p.done();
   }
   const bad = rows.filter(t => !NOUSE.test(t) && !/quotes no Latin for this word in lectio \d+/i.test(t));
-  return { ok: rows.length >= 4 && !bad.length, n: rows.length, detail: `${rows.length} such rows (4 expected: Themistius on εἴδησις and ἱστορία, Philoponus on ἀκρίβεια and ἱστορία); ` + short(bad.map(t => '"' + t.slice(0, 70) + '"'), 3) };
+  return { ok: rows.length >= 2 && !bad.length, n: rows.length, detail: `${rows.length} such rows (2 expected: Themistius on εἴδησις and ἱστορία; Philoponus, whole since 2026-12-02, uses all three); ` + short(bad.map(t => '"' + t.slice(0, 70) + '"'), 3) };
 });
 
 check('D-H3', 'D: a fifth live commentator fits (test data: list, "Also on", lens; 390 and 1440)', async () => {
