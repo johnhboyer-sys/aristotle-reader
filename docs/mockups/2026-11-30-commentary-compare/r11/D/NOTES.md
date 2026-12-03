@@ -105,3 +105,9 @@ Owner: "drop the yellow. plain simplicius." The yellow marked the lemma's words 
 - "Open" from the lens focuses and scrolls to the marked word, not its paragraph, which can now be taller than a phone screen (D-F16).
 - Long English words break in a half-width column at 320px ("incommensurable", X-1).
 - D-C3 and D-H2 had the old excerpts' gaps written in (Philoponus "does not use" ἱστορία, ἀκρίβεια); updated to the whole text. The lens data was rebuilt from the notes (tools/build_lens.py).
+
+## 2026-12-02, Philoponus: quotations, references, reports
+
+Marked through 403a2 (data/CHANGES.md lists each). One rule for all commentators: a quotation of De anima is dotted with its line tag after it; a reference to another work is a tag after the words that name it, or after the quotation where he names none, opening the passage beside the text. Words he quotes from his own lemma are not tagged, since the lemma stands just above. In 402b9 he walks through the next six lines, so that note carries six tags.
+
+Fixed in D: where two quotations share a paragraph, each tag went after the first quotation's end. markSpan now returns where its own span ends. D-Q2 (new) checks every De anima quotation in the data: dotted in both columns, its tag directly after it, and the line opening with his words marked and any variant underlined. It failed on the old D and on a copy without dots and underlines, and passes now.

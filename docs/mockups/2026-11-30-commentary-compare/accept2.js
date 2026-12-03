@@ -319,6 +319,44 @@ check('D-Q1', 'D: a reference to another work is a tag in both columns and opens
   return { ok: !bad.length && seen.length === 2 * want.length, n: seen.length, detail: bad.length ? short(bad, 8) : seen.join(', ') };
 });
 
+// 2026-12-02, Philoponus whole: his quotations of De anima beyond his own lemma (402b3, 402b10–16, 402b24) are dotted in both
+// columns with a line tag after them, and the tag opens the line with his words marked as Aristotle has them, any difference
+// underlined. Expected quotations come from the data: every quote of De anima with its words (`orig`); a line outside the
+// lines held (412b4, 429a27, 431b17) opens from data.others, its tag keyed by the whole ref.
+check('D-Q2', 'D: every quotation of a De anima line is dotted and tagged in both columns and opens that line marked', async () => {
+  const want = [];
+  data.notes.forEach(n => (n.quotes || []).forEach(q => { const loc = (q.ref.match(/^De an\. (\S+)$/) || [])[1]; if (loc && q.orig) want.push({ n, q, loc: (data.others || {})[q.ref] ? q.ref : loc }); }));
+  if (!want.length) return { ok: false, n: 0, detail: 'the data holds no quotation of a De anima line; nothing to examine' };
+  const bad = [], seen = [];
+  for (const dev of ['1440', 'iPhone 13']) for (const { n, q, loc } of want) {
+    const p = await open(dev, 'D', `by=${n.by}&note=${n.id}&ar=both`);
+    const r = await p.evaluate(([loc, orig, en]) => {
+      const col = l => A2.q(`[data-test="note-${l}"]`);
+      const span = l => col(l).flatMap(e => [...e.querySelectorAll('.q')]).find(s => s.textContent.normalize('NFC').includes(l === 'orig' ? orig : en));
+      // the tag stands right after its own quotation: the next element, with nothing but space or a stop between
+      const sel = `[data-test="quote-ref"][data-ref="${loc}"]`;
+      const tagAfter = s => { const nx = s && s.nextElementSibling; if (!nx || !(nx.matches(sel) || nx.querySelector(sel))) return false;
+        const r = document.createRange(); r.setStartAfter(s); r.setEndBefore(nx); return /^[\s,.;:·]*$/.test(r.toString()); };
+      const g = span('orig'), e = span('en');
+      return { dg: !!g, de: !en || !!e, tg: tagAfter(g), te: !en || tagAfter(e) };
+    }, [loc, q.orig.normalize('NFC'), q.en || '']);
+    const tag = `${dev} ${n.id} ${loc}`;
+    if (!r.dg) bad.push(`${tag}: Greek not dotted`); if (!r.de) bad.push(`${tag}: English not dotted`);
+    if (!r.tg) bad.push(`${tag}: no tag right after the Greek quotation`); if (!r.te) bad.push(`${tag}: no tag right after the English quotation`);
+    if (!(await act(p, `[data-test="note-orig"] [data-test="quote-ref"][data-ref="${loc}"]`, 500))) { bad.push(`${tag}: tag does not open`); await p.done(); continue; }
+    const o = await p.evaluate(() => {
+      const ql = A2.q('[data-test="quoted-line"]').find(A2.shown); if (!ql) return { err: 'nothing opened' };
+      return { sp: A2.q('[data-test="quoted-span"]', ql).map(s => s.textContent.replace(/^quoted: /, '').normalize('NFC')), v: A2.q('[data-test="quote-variant"]', ql).map(A2.text) };
+    });
+    if (o.err) { bad.push(`${tag}: ${o.err}`); await p.done(); continue; }
+    seen.push(tag);
+    (q.aristotle || []).forEach(a => { if (!o.sp.includes(a.gr.normalize('NFC'))) bad.push(`${tag}: "${a.gr.slice(0, 24)}" not marked in ${a.loc}`); });
+    (q.variants || []).forEach(v => { if (!o.v.includes(v.his)) bad.push(`${tag}: his "${v.his}" not underlined`); });
+    await p.done();
+  }
+  return { ok: !bad.length && seen.length === 2 * want.length, n: seen.length, detail: bad.length ? short(bad, 8) : seen.join(', ') };
+});
+
 async function smallType(pg, dev, hash, before, chartMin) {
   const p = await open(dev, pg, hash);
   if (before) await before(p);

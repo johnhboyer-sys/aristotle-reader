@@ -1187,7 +1187,9 @@ function tagFor(ref, used){
 // a span held in the data, exact, is dotted; in the English a reference in brackets becomes a tag
 function markSpan(html, span){
   const e = esc(span), i = html.indexOf(e);
-  return i < 0 ? {html, hit: false} : {html: html.slice(0, i) + `<span class="q"><span class="vh">quotation: </span>${e}<span class="vh"> (end of quotation)</span></span>` + html.slice(i + e.length), hit: true};
+  if (i < 0) return {html, hit: false};
+  const w = `<span class="q"><span class="vh">quotation: </span>${e}<span class="vh"> (end of quotation)</span></span>`;
+  return {html: html.slice(0, i) + w + html.slice(i + e.length), hit: true, end: i + w.length};
 }
 const keepPunct = h => h.replace(/(<button class="ref"[^>]*><span class="rt">[^<]*<\/span><\/button>|<span class="ref"[^>]*><span class="rt">[^<]*<\/span><\/span>)([,.;:·])/g, '<span class="nw">$1$2</span>');
 function markEnglish(text, quotes, used){
@@ -1203,7 +1205,8 @@ function markOrig(text, quotes, used){
   (quotes || []).forEach(q => {
     if (!q.orig) return;
     const r = markSpan(h, q.orig);
-    if (r.hit) { const e = '<span class="vh"> (end of quotation)</span></span>', i = r.html.indexOf(e) + e.length; h = r.html.slice(0, i) + tagFor(q.ref, used) + r.html.slice(i); }
+    // the tag goes after this quotation's own end, not the paragraph's first (several quotations can share a paragraph)
+    if (r.hit) h = r.html.slice(0, r.end) + tagFor(q.ref, used) + r.html.slice(r.end);
   });
   (quotes || []).forEach(q => {
     if (q.orig || !q.after) return;
