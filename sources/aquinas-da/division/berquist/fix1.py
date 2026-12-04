@@ -11,6 +11,8 @@ F = {
  'I.2.2.2': 'Objections to the soul as principle of knowing',
  'I.2.2.2.1': 'Objections to Empedocles: the soul made of the elements',
  'I.2.2.2.2': 'Objections to the soul as in the elements',
+ 'I.2.2.1.1.1.2.1.1': 'Democritus’s opinion',  # John's wording
+ 'I.2.2.1.1.1.2.1.2': 'Objections to Democritus’s opinion',  # matches its sibling
  'I.2.2.1.1.1.1.2': 'Six arguments that the soul is not moved per se',  # n. 74: probat sex rationibus
 }
 O = json.load(open('out-1.json'))
