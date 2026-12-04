@@ -30,6 +30,8 @@ for i, o in enumerate(order):
     while j < len(order) and order[j]['d'] > o['d']: j += 1
     nxt = order[j] if j < len(order) else None
     o['last'] = nxt['first'] - 1 if nxt else max(P)
+    bk = max(P[x['first']]['book'] for x in order[i:j])  # a part ends with its own book: n. 564-565 open Book III, they do not close Book II
+    o['last'] = min(o['last'], max(n for n in P if P[n]['book'] == bk))
     o['to'] = lines[pos[nxt['from']] - 1] if nxt and pos[nxt['from']] > pos[o['from']] else (o['from'] if nxt else lines[END])
 def bl(n): p = P[n]; return (p['book'], p['lectio'])
 def lname(k): return f'{ROM[k[0]-1]}.{k[1]}'
