@@ -2,7 +2,23 @@
 
 Track: Greek ↔ English word hover for the reader and search pages, and the word-level alignment it needs. The work lives in `docs/mockups/2026-11-18-word-hover/`. **Read `PROCESS.md` there first.** It explains the method, John's rulings, and how the review page works.
 
-## State (2026-11-30)
+## State (2026-12-03)
+
+- **Production standard** (John, 2026-11-23): prompt v6 (`test-i3/prompt_v6.py`), run by Opus and by Codex (GPT-6.1-Sol, effort medium); a unit's Literal English is the words both give; Loose, Supplied, and units from Opus (`production/merge.py`). John (2026-12-03): stay with Codex, not Grok, as the second model, even though Codex's five-hour window stops it after about 25 prompts. No GPT-6.2-Sol run has been made on alignments, so there is no token comparison; the standard's numbers were measured on 6.1.
+- **Organon rerun** (`production/organon/`, column cuts, Cat/Int in Edghill, Taylor, Owen; APr Jenkinson, Owen; APo Mure, Bouchier, Owen):
+  - Opus: 862/862 prompts, all valid (done 2026-12-02).
+  - Codex: Cat 108/108, Int 81/81 (done 2026-12-03 17:39), APr 25/352, APo 0/321: 214/862. Stopped by the five-hour window at 17:48; that window resets 22:15. Weekly use 17% (resets Thu 12-10 10:39); one spare reset left (expires 12-12), for John to apply when the week runs out.
+  - `codex_loop.sh` is running (log `organon/codex-logs/loop-2026-12-03.log`): it retries every 30 minutes after a pass writes nothing, and exits 2 when the board shows Codex's week ≥90% (ask John for the spare reset, then start it again with no argument). If it is not running, start it the same way.
+  - **Cat and Int merged** 2026-12-03: `organon/merged/<col>-<trans>.json`, 144 files; 5.6% of Opus Literal words dropped for want of Codex agreement (Book I ran 3–12%). Merge the Analytics the same way when Codex finishes them (a loop over `organon/cuts/`, parts p1..pk, `merge.py <cut> <out> --opus … --codex …`).
+  - **Pilot rescored** (`production/score_cat_v4.py --organon=<dir>`; the default `~/Developer/aristotle-reader-hover` is gone, so build `<dir>` with `cuts` → `~/Developer/word-hover-cuts/organon/cuts` and `out/Cat-{1a,1b,2a}-edghill-{opus,sonnet}.json` from `git show origin/claude/funny-mendel-xyr4vb:docs/mockups/2026-11-18-word-hover/organon/out/…`): column Opus∩Codex **76/4/21** on John's Cat gold through 1b3.1, unchanged, against chapter-cut production 86/2/12. The gold covers only Cat 1a–1b3, so finishing the rest of Cat cannot move this number. Open: whether the column cut or run-to-run variance costs the missing words.
+- **Topics and Sophistical Refutations** (`production/topse/`, started 2026-12-03, John: "proceed to other works"): Pickard-Cambridge (the per-page `english` slot) and Owen (the per-chapter slot the corpus names `ross`), cut by chapter with `production/cut.py` (which scored better than column cuts on the Cat pilot). Book files frozen 2026-12-03 in `~/Developer/word-hover-cuts/top-se/src-2026-12-03/`; `topse/prep.py` makes 234 cuts and 476 prompts (stem `<work><book>-<ch>-<trans>`, e.g. `Top1-01-pickard`; copies of the cuts in `word-hover-cuts/top-se/cuts/`). `topse/validate.py --all` counts and checks. Opus runs as subagents from `topse/WORKER.md`, about 6–8 prompts per agent, five at a time; `topse/scratch/next.py <n>` claims whole chapters in book order (`scratch/claimed.txt`; delete it before resuming after an interruption). At 18:20: Opus 99/476 (Top I–II done, III–IV running), all valid; empty units 6.8% (Organon 11–14%: column edges). Claude's week 25% → 28% for the first ~100. Codex for Top/SE has not started; it queues behind the Analytics, so it needs further Codex weeks.
+  - `cut.py` changes for this: `--slot ross`; sub-lines (Top 114b19a, 120b29a, 131a32a) get their letter in the line id. Cat 1–4 and NE II.1 re-cut byte-identical.
+- **Not yet aligned under v6 anywhere:** the Ethics in Ross and Peters (only Ostwald is done); every work outside the Ethics and the Organon.
+- **Taylor's Categories** (John, 2026-12-03, "fix taylor"): his Archytas note (note 42) had run into the text at 14a12; fixed in the transcript (`pipeline/data/taylor1812/n140.txt`), PR #246 merged to main (c0e1832fdd), not deployed. The Organon's `Cat-14a-taylor` alignment was made on the old text (note included); when hover data is built, the word diff will leave the note's English unlinked.
+- **Site:** nothing built. John (2026-11-23): "We still aren't close enough to launch a new feature."
+- **Git:** `claude/word-hover-i3-score`, pushed (no PR). Cuts, prompts, scratch, and Codex logs are gitignored; cuts live in `~/Developer/word-hover-cuts/`.
+
+### Background (State as of 2026-11-30)
 
 - **Prompt v6** (`test-i3/prompt_v6.py`) is the aligner prompt. Production rule (John, 2026-11-23): Opus and Codex both run v6; a unit's Literal English is what both give; Loose, Supplied, and units come from Opus.
 - **Golds** (John's own readings): I.2 Rackham (`test-i3/rulings-i2/gold2.py`, three rulings rounds), I.3 Ostwald (`test-i3/john-snap-7`), I.4 Ostwald (`test-i4/john-snap-3`), I.5 Ostwald (`test-i5/john-snap-2`).
@@ -67,7 +83,7 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
      - **Opus finished 2026-12-02 18:07: all 862 prompts, every one valid** (Cat 108, Int 81, APr 352, APo 321). Claude's weekly use 4% → 20% for the whole Opus side. Worker scratch folders deleted.
      - **Paused 2026-12-02 ~17:00 for an app update** (John). At the pause, Opus: 595 of 862 prompts, all valid (Cat 108/108, Int 81/81, APr 352/352, APo 54/321, columns 71a–76a). Codex: none yet. To resume: `python3 -I validate.py --all` (counts and failures), then `rm scratch/claimed.txt` (claims from before the pause would skip stems an interrupted agent left unwritten), then `scratch/next.py 2 APr,APo` and one Opus agent per pair of columns, five at a time. Claude's weekly use went 4% → 13% for the first 425 Opus prompts.
      - Order: Cat and Int first (189 prompts), check the budget board, then APr and APo. Then merge per pair with `../merge.py` and rescore the pilot columns with `../score_cat_v4.py` (it picks up the v6 Cat 1a–1b Edghill files).
-   - Ask John whether to fix Taylor's Cat 14a text, which has an Archytas note inline.
+   - Taylor's Cat 14a Archytas note: fixed on main 2026-12-03 (PR #246; see State).
    - The two Analytics English fixes were merged to main 2026-12-02 (PR #245, 4a6c5d24eb; not yet deployed), with the print's own errors noted in HANDOFF-ENGLISH.md.
 6. **Later:**
    - The route to corpus scale: a priced LLM Batch (Opus ≈ $0.00024 a Greek word, ~$135 for primary translations only) or an embedding aligner.
