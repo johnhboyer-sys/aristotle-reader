@@ -4,7 +4,8 @@ English words, for word-hover alignment. Generalizes test-i*/prep.py (2026-11-23
   python3 -I production/cut.py <book.json> <out.json> --chapters 6 [7 ...] --slot third|english [--title "..."]
 
 --slot third    per-chapter pieces (EN: Ostwald), footnote markers [^..] removed
---slot ross     the same, from the field the corpus names "ross" (Top, SE: Owen)
+--slot ross     the same, from the field the corpus names "ross" (Top, SE: Owen; EN: Ross)
+--slot peters   the same, from overlays.peters (EN: Peters)
 --slot english  one text per Bekker page with chapterStarts[].engOffset (Cat: Edghill)
 Token ids are "<page><line>.<i>" with the full Bekker page (e.g. 1096a11.0, 1a16.3), so a
 passage over several pages has unique ids. Also writes the parts used for prompting:
@@ -15,7 +16,7 @@ import json, re, sys, argparse
 ap = argparse.ArgumentParser()
 ap.add_argument("book"); ap.add_argument("out")
 ap.add_argument("--chapters", nargs="+", required=True)
-ap.add_argument("--slot", choices=["third", "ross", "english"], required=True)
+ap.add_argument("--slot", choices=["third", "ross", "peters", "english"], required=True)
 ap.add_argument("--translator", required=True)
 ap.add_argument("--part", type=int, default=320)
 a = ap.parse_args()
@@ -69,9 +70,9 @@ def add(raw, bek, lo, hi, pg):
             ticks.append([label, base + max(0, newpos[t["offset"]] - lo2 - lead), t["real"]])
     english = (english + " " if english else "") + piece.strip()
 
-if a.slot in ("third", "ross"):
+if a.slot in ("third", "ross", "peters"):
     for s in segs:
-        for c in s.get(a.slot) or []:
+        for c in ((s.get("overlays") or {}).get("peters") if a.slot == "peters" else s.get(a.slot)) or []:
             if c["chapter"] in chs: add(c["text"], c.get("bekker", []), 0, len(c["text"]), page(s))
 else:
     for si, s in enumerate(segs):
