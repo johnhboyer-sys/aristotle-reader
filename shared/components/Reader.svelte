@@ -311,6 +311,14 @@
   // Full Greek lines are opt-in; the default grid keeps equal columns.
   let fullGreek = false;
   let fullGreekFits = false;
+  // Continuous prose ("Greek lines" in the Aa menu) is opt-in: the default keeps one Bekker line to a line,
+  // which wraps line by line once the column is narrower than a line. With it
+  // on, the lines run together as one paragraph and each number stays in the
+  // margin where its line starts.
+  let runningGreek = false;
+  function saveRunningGreek() {
+    try { if (runningGreek) localStorage.setItem('reader-running-greek', '1'); else localStorage.removeItem('reader-running-greek'); } catch {}
+  }
   function saveFullGreek() {
     try { if (fullGreek) localStorage.setItem('reader-full-greek', '1'); else localStorage.removeItem('reader-full-greek'); } catch {}
   }
@@ -319,7 +327,7 @@
     const body = document.querySelector<HTMLElement>('.reader-body');
     if (!body) return;
     fullGreekFits = false;
-    if (!fullGreek || view === 'english') return;
+    if (!fullGreek || runningGreek || view === 'english') return;
     body.classList.add('gw-measure');
     let w = 0;
     try {
@@ -534,6 +542,10 @@
   }
   // B's line numbers: a segment opens on its column ("1094a", red), line 1
   // reads as the column; other lines as the live reader numbers them.
+  // A running-Greek chit: the column letter and the line, as cited ("a5", "b10").
+  function chitLabel(column: string, line: RLine): string {
+    return nonBekker ? lineRef(line.n, line.sub) : `${column.slice(-1)}${lineRef(line.n, line.sub)}`;
+  }
   function lineLabel(column: string, line: RLine, first: boolean): string {
     if (line.cont) return '';
     if (!b || nonBekker) return showLineNum(line.n, line.sub);
@@ -613,7 +625,7 @@
   let ctxB = { n: '', title: '' };
   let mounted = false;
   $: if (mounted) syncHead(view, trans, compareLeft, compareRight, settingsOpen, pickerOpen, ctxB);
-  $: if (mounted) scheduleEven(view, trans, compareLeft, compareRight, fsScale, lhScale, colScale, gfont, efont, !!popup, wpOver, vw, fullGreek, bookNum, enrichedSegments);
+  $: if (mounted) scheduleEven(view, trans, compareLeft, compareRight, fsScale, lhScale, colScale, gfont, efont, !!popup, wpOver, vw, fullGreek, runningGreek, bookNum, enrichedSegments);
 
   $: fsGreek = (FS_GREEK_BASE * fsScale).toFixed(3);
   $: fsEng   = (FS_ENG_BASE   * fsScale).toFixed(3);
@@ -638,7 +650,7 @@
       localStorage.removeItem(FS_KEY); localStorage.removeItem(LH_KEY);
       localStorage.removeItem(COLW_KEY); localStorage.removeItem(CITE_KEY);
     } catch {}
-    if (b) { setGFont('gentium'); setEFont('gentium'); setWp(false); fullGreek = false; saveFullGreek(); }
+    if (b) { setGFont('gentium'); setEFont('gentium'); setWp(false); fullGreek = false; saveFullGreek(); runningGreek = false; saveRunningGreek(); }
   }
 
   // ── Citation shown in the controls strip ─────────────────────────────────
@@ -1439,6 +1451,7 @@
       setEFont(fonts.efont);
       wpOver = (() => { try { return localStorage.getItem(WP_KEY) === 'over'; } catch { return false; } })();
       fullGreek = (() => { try { return localStorage.getItem('reader-full-greek') === '1'; } catch { return false; } })();
+      runningGreek = (() => { try { return localStorage.getItem('reader-running-greek') === '1'; } catch { return false; } })();
       bHead();
     }
 
@@ -1795,24 +1808,32 @@
                   </tbody></table>
                 {:else}
                   {@const num = lineLabel(seg.column, item.line, bi === 0 && li === 0)}
-                  <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={!item.line.cont && targetId === lineAnchor(seg.column, item.line.n, item.line.sub)} class:cont={item.line.cont} class:b-gl={b}>
-                    <span class="line-num" class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span>
-                    <!-- The siglum sits in the margin at the gutter's edge; when the
-                         line also carries a Bekker number, it slides left of it —
-                         the number never yields its slot. -->
-                    <!-- A quotation's `lo` is a bare line number, so it belongs
-                         to the unlettered line: without the `sub` guard a
-                         quotation starting at 244b5 drew its sigla twice, once
-                         on 5 and again on 5a. -->
-                    {#if !item.line.cont && !item.line.sub && quoteStarts.has(`${seg.column}:${item.line.n}`)}
-                      <span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}>
-                        {#each quoteStarts.get(`${seg.column}:${item.line.n}`) ?? [] as q}
-                          <QuotationMarker quotation={q} />
-                        {/each}
-                      </span>
-                    {/if}
-                    <span class="line-text" class:b-lt={b} lang="grc">{@render greekToks(lineParts(item.line))}</span>
-                  </div>
+                  <!-- No whitespace between the parts below: with Running Greek the
+                       lines are inline, and a space between the margin number, the
+                       chit and the text would let a line break land between them,
+                       leaving the number and chit at the end of the line before. The
+                       one space is the {' '} at the END of the line, a real space rather
+                       than CSS content so a copied passage keeps its words apart. It
+                       belongs to the line it ends: a selection that stops in it cites
+                       and paints that line, not the next one.
+                       The siglum sits in the margin at the gutter's edge; when the
+                       line also carries a Bekker number, it slides left of it —
+                       the number never yields its slot. A quotation's `lo` is a
+                       bare line number, so it belongs to the unlettered line:
+                       without the `sub` guard a quotation starting at 244b5 drew its
+                       sigla twice, once on 5 and again on 5a.
+                       The chit (Running Greek only) is the line's own citation
+                       ("a5") in the text where the line starts. It comes before the
+                       number because Chrome sets an empty-width number left alone after
+                       a break on the line before; held to the chit's text it cannot.
+                       Drawn from data-chit by ::before so copying and the offset
+                       walkers never see it. -->
+                  <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={!item.line.cont && targetId === lineAnchor(seg.column, item.line.n, item.line.sub)} class:cont={item.line.cont} class:b-gl={b}
+                    >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
+                    >{#if !item.line.cont && !item.line.sub && quoteStarts.has(`${seg.column}:${item.line.n}`)}<span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}
+                      >{#each quoteStarts.get(`${seg.column}:${item.line.n}`) ?? [] as q}<QuotationMarker quotation={q} />{/each}</span
+                    >{/if}<span class="line-text" class:b-lt={b} lang="grc">{@render greekToks(lineParts(item.line))}</span
+                  >{#if b && runningGreek}{' '}{/if}</div>
                 {/if}
               {/each}
   {/snippet}
@@ -1920,7 +1941,8 @@
 
   <div class="reader-body view-{view} trans-{trans}" role="main"
     class:b-text={b}
-    class:full-greek={b && fullGreek && fullGreekFits}
+    class:full-greek={b && fullGreek && fullGreekFits && !runningGreek}
+    class:running-greek={b && runningGreek}
     class:wp-over={b && wpOver}
     data-body={b ? '' : undefined}
     data-view={b ? view : undefined}
@@ -2169,7 +2191,14 @@
       <label class="b-sl"><span>Line spacing</span><output>{Math.round(lhScale * 100)}%</output><input type="range" min="0.8" max="1.4" step="0.05" bind:value={lhScale} on:change={saveLh} /></label>
       {#if vw > 700}
         <label class="b-sl"><span>Column width</span><output>{Math.round(colScale * 100)}%</output><input type="range" min="0.75" max="1.3" step="0.05" bind:value={colScale} on:change={saveColw} /></label>
-        <label class="b-chk b-full-greek" data-view={view}><input type="checkbox" bind:checked={fullGreek} on:change={saveFullGreek} /><span>Full Greek lines</span></label>
+        {#if !runningGreek}<label class="b-chk b-full-greek" data-view={view}><input type="checkbox" bind:checked={fullGreek} on:change={saveFullGreek} /><span>Full Greek lines</span></label>{/if}
+      {/if}
+      {#if view !== 'english'}
+        <p class="b-mk">Greek lines</p>
+        <div class="b-seg wide b-gf" role="group" aria-label="Greek lines">
+          <button type="button" aria-pressed={!runningGreek} on:click={() => { runningGreek = false; saveRunningGreek(); }}>Line by line</button>
+          <button type="button" aria-pressed={runningGreek} on:click={() => { runningGreek = true; saveRunningGreek(); }}>Continuous prose</button>
+        </div>
       {/if}
       {#if vw >= 961}
         <p class="b-mk">Word panel</p>

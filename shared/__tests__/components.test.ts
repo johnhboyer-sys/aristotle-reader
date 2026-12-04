@@ -1138,6 +1138,7 @@ describe('B reader fonts', () => {
     localStorage.removeItem('reader-gfont');
     localStorage.removeItem('reader-efont');
     localStorage.removeItem('reader-full-greek');
+    localStorage.removeItem('reader-running-greek');
     document.querySelectorAll('link[data-reader-font]').forEach((link) => link.remove());
     const settings = (window as unknown as Window).happyDOM.settings;
     settings.disableCSSFileLoading = cssLoadingDisabled;
@@ -1230,6 +1231,74 @@ describe('B reader fonts', () => {
     await fireEvent.click(screen.getByRole('button', { name: /Reset/ }));
     expect(screen.getByLabelText('Full Greek lines')).not.toBeChecked();
     expect(localStorage.getItem('reader-full-greek')).toBeNull();
+  });
+
+  it('keeps Bekker lines by default and runs them together, with chits, only when asked', async () => {
+    const { container, unmount } = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
+    const body = container.querySelector('.reader-body')!;
+    expect(body).not.toHaveClass('running-greek');
+    expect(container.querySelector('.b-chit')).toBeNull();
+    await fireEvent(window, new CustomEvent('toggle-settings'));
+    const layout = screen.getByRole('group', { name: 'Greek lines' });
+    expect(within(layout).getByRole('button', { name: 'Line by line' })).toHaveAttribute('aria-pressed', 'true');
+    await fireEvent.click(within(layout).getByRole('button', { name: 'Continuous prose' }));
+    expect(within(layout).getByRole('button', { name: 'Continuous prose' })).toHaveAttribute('aria-pressed', 'true');
+    expect(body).toHaveClass('running-greek');
+    expect(localStorage.getItem('reader-running-greek')).toBe('1');
+    // Full Greek lines means nothing while the lines run together.
+    expect(screen.queryByLabelText('Full Greek lines')).toBeNull();
+    // A chit for every numbered line, as cited: the column's letter and the line.
+    const numbered = [...container.querySelectorAll('.b-gc .b-gl')].filter(g => g.querySelector('.b-ln')!.textContent);
+    expect(numbered.length).toBeGreaterThan(0);
+    for (const g of numbered) expect(g.querySelector('.b-chit')?.getAttribute('data-chit')).toMatch(/^[ab]\d+[a-z]?$/);
+    // The chit carries no text, so a copied passage never holds it; each line
+    // opens with a real space so copied lines keep their words apart.
+    expect(container.querySelector('.b-chit')!.textContent).toBe('');
+    expect(container.querySelector('.b-gc .b-gl')!.textContent!.endsWith(' ')).toBe(true);
+    unmount();
+    const again = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
+    expect(again.container.querySelector('.reader-body')).toHaveClass('running-greek');
+    await fireEvent(window, new CustomEvent('toggle-settings'));
+    await fireEvent.click(screen.getByRole('button', { name: /Reset/ }));
+    expect(again.container.querySelector('.reader-body')).not.toHaveClass('running-greek');
+    expect(localStorage.getItem('reader-running-greek')).toBeNull();
+  });
+
+  it('cites the line a running-Greek selection ends on, not the next, when it stops between lines', async () => {
+    // The space between two run-together lines belongs to the line it ends.
+    // When it opened the next line instead, a selection released in the gap
+    // cited (and the desktop painted) a line none of whose words it held.
+    localStorage.setItem('reader-running-greek', '1');
+    const book: BookData = structuredClone(fixtureBook);
+    book.segments[0].greek = [
+      { n: 1, text: 'λόγος ἀρετή', tokens: [{ t: 'λόγος', o: 0, k: 'logos' }, { t: 'ἀρετή', o: 6, k: 'areth' }] },
+      { n: 2, text: 'ψυχή', tokens: [{ t: 'ψυχή', o: 0, k: 'psuxh' }] },
+    ];
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, b: true } });
+    const first = container.querySelector<HTMLElement>('#L1094a-1')!;
+    const toks = first.querySelectorAll('.tok');
+    const last = toks[toks.length - 1];
+    // The text node holding the one space between the two lines, wherever it sits.
+    const walker = document.createTreeWalker(container.querySelector('.b-gc')!, NodeFilter.SHOW_TEXT);
+    let gap: Node | null = null;
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      if (n.textContent === ' ' && (last.compareDocumentPosition(n) & Node.DOCUMENT_POSITION_FOLLOWING)
+        && (n.parentNode as HTMLElement).classList.contains('greek-line')) { gap = n; break; }
+    }
+    expect(gap).not.toBeNull();
+    const range = document.createRange();
+    range.setStart(toks[0].firstChild!, 0);
+    range.setEnd(gap!, 1);
+    const selection = window.getSelection()!;
+    selection.removeAllRanges();
+    selection.addRange(range);
+    const setData = vi.fn();
+    await fireEvent.copy(first, { clipboardData: { setData } });
+    expect(setData).toHaveBeenCalled();
+    const copied = setData.mock.calls[0][1] as string;
+    expect(copied).toMatch(/1094a1\)$/);
+    expect(copied).not.toContain('1094a2');
+    selection.removeAllRanges();
   });
 
   it('restores and loads saved Cardo and EB Garamond faces once', async () => {
