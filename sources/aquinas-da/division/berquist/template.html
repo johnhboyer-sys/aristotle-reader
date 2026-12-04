@@ -1,4 +1,4 @@
-<title>Book I division, redrawn</title>
+<title>Aquinas’s division of De anima</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600&display=swap">
 <style>
@@ -21,6 +21,7 @@ h3{font-size:21px;font-weight:600;margin:0 0 4px}
 .bar button{font:inherit;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
 .bar button[aria-pressed=true]{border-color:var(--red);color:var(--red)}
 .toc{display:flex;flex-wrap:wrap;gap:2px}
+.toc .bk{min-height:44px;display:grid;place-items:center;padding:0 4px 0 12px;font-weight:600}
 .toc a{color:var(--red);text-decoration:none;min-width:34px;min-height:44px;display:grid;place-items:center}
 ol{list-style:none;margin:0;padding:0}
 .broad li{display:grid;grid-template-columns:2.4em 1fr;margin:0 0 10px calc(var(--d)*1.6em)}
@@ -37,11 +38,11 @@ section{border-top:1px solid var(--line);padding-top:18px;margin-top:22px;scroll
 @media(max-width:600px){body{font-size:17px}.broad li{margin-left:calc(var(--d)*.9em);grid-template-columns:2.1em 1fr}.sub li{margin-left:calc(var(--d)*.8em)}h1{font-size:30px}}
 </style>
 <div class="band">
-  <h1>Aquinas’s division of De anima, Book I</h1>
-  <p class="lede">Redrawn on Berquist’s model: a part only where Aquinas says what Aristotle does (“circa hoc tria facit”, “primo… secundo…”). The broad outline ({{NB}} parts) goes to the lecture; below it, every subdivision inside each lecture, and the arguments where Aquinas numbers them ({{NS}} more). Grey is Aquinas’s own sentence behind each heading. Draft.</p>
+  <h1>Aquinas’s division of De anima, {{BOOKS}}</h1>
+  <p class="lede">Redrawn on Berquist’s model: a part only where Aquinas says what Aristotle does (“circa hoc tria facit”, “primo… secundo…”). The broad outline ({{NB}} parts) goes to the lecture; below it, every subdivision inside each lecture ({{NS}}), and the arguments where Aquinas numbers them ({{NA}}). Grey is Aquinas’s own sentence behind each heading. Draft.</p>
   <div class="bar">
     <button type="button" id="latin" aria-pressed="true">Latin</button>
-    <span>Lectio</span><nav class="toc">{{TOC}}</nav>
+    <nav class="toc">{{TOC}}</nav>
   </div>
   <h2>The outline</h2>
   <ol class="broad">
