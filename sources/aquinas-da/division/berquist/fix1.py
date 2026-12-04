@@ -4,8 +4,8 @@ F = {
  'I.2.2.1': 'Objections to the soul as principle of motion',
  'I.2.2.1.1': 'Objections to the soul as simply principle of motion',
  'I.2.2.1.1.1': 'Objections to the soul as moved in moving the body',
- 'I.2.2.1.1.1.1': 'Objections to the soul’s motion in general',
- 'I.2.2.1.1.1.2': 'Objections to particular opinions on the soul’s motion',
+ 'I.2.2.1.1.1.1': 'General objections to the soul being moved',  # John's wording
+ 'I.2.2.1.1.1.2': 'Particular objections to the soul being moved',  # n. 69: in speciali; matches its sibling
  'I.2.2.1.1.2': 'Whether the soul is moved in its own works',
  'I.2.2.1.2': 'Objections to the soul as self-moving number',
  'I.2.2.2': 'Objections to the soul as principle of knowing',
