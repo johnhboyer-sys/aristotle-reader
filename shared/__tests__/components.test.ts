@@ -1239,9 +1239,10 @@ describe('B reader fonts', () => {
     expect(body).not.toHaveClass('running-greek');
     expect(container.querySelector('.b-chit')).toBeNull();
     await fireEvent(window, new CustomEvent('toggle-settings'));
-    const box = screen.getByLabelText('Run Greek lines together');
-    expect(box).not.toBeChecked();
-    await fireEvent.click(box);
+    const layout = screen.getByRole('group', { name: 'Greek lines' });
+    expect(within(layout).getByRole('button', { name: 'Line by line' })).toHaveAttribute('aria-pressed', 'true');
+    await fireEvent.click(within(layout).getByRole('button', { name: 'Continuous prose' }));
+    expect(within(layout).getByRole('button', { name: 'Continuous prose' })).toHaveAttribute('aria-pressed', 'true');
     expect(body).toHaveClass('running-greek');
     expect(localStorage.getItem('reader-running-greek')).toBe('1');
     // Full Greek lines means nothing while the lines run together.

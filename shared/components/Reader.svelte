@@ -311,7 +311,7 @@
   // Full Greek lines are opt-in; the default grid keeps equal columns.
   let fullGreek = false;
   let fullGreekFits = false;
-  // Running Greek is opt-in too: the default keeps one Bekker line to a line,
+  // Continuous prose ("Greek lines" in the Aa menu) is opt-in: the default keeps one Bekker line to a line,
   // which wraps line by line once the column is narrower than a line. With it
   // on, the lines run together as one paragraph and each number stays in the
   // margin where its line starts.
@@ -2193,7 +2193,11 @@
         {#if !runningGreek}<label class="b-chk b-full-greek" data-view={view}><input type="checkbox" bind:checked={fullGreek} on:change={saveFullGreek} /><span>Full Greek lines</span></label>{/if}
       {/if}
       {#if view !== 'english'}
-        <label class="b-chk b-running-greek"><input type="checkbox" bind:checked={runningGreek} on:change={saveRunningGreek} /><span>Run Greek lines together</span></label>
+        <p class="b-mk">Greek lines</p>
+        <div class="b-seg wide b-gf" role="group" aria-label="Greek lines">
+          <button type="button" aria-pressed={!runningGreek} on:click={() => { runningGreek = false; saveRunningGreek(); }}>Line by line</button>
+          <button type="button" aria-pressed={runningGreek} on:click={() => { runningGreek = true; saveRunningGreek(); }}>Continuous prose</button>
+        </div>
       {/if}
       {#if vw >= 961}
         <p class="b-mk">Word panel</p>

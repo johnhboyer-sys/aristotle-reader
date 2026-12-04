@@ -320,7 +320,7 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 .dir-b .b-lt { flex: none; white-space: normal; overflow-wrap: anywhere; }
 .dir-b .gw-measure .b-lt { display: inline-block; text-indent: 0; }
 .dir-b .gw-measure .b-lt, .dir-b .gw-measure .b-lt * { white-space: nowrap !important; }
-/* Running Greek (opt-in, Aa menu): the Bekker lines run together as one
+/* Continuous prose (Aa menu, Greek lines; opt-in): the Bekker lines run together as one
    paragraph. A number keeps the gutter: absolute against the column, with no
    top, it sits on the text line where its Bekker line starts, as the English
    numbers do. The chit gives the same line inline ("a5"), from data-chit so it
