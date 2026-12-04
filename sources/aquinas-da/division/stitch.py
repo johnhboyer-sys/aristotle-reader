@@ -43,6 +43,6 @@ for p, ks in kids.items():
     for a, b in zip(ks, ks[1:]):
         if b['first'] < a['first']: bad.append(f'{p}: {b["id"]} n.{b["first"]} before {a["id"]} n.{a["first"]}')
 print(len(out), 'parts;', 'order problems:', bad or 'none')
-json.dump(out, open('whole.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(out, open('whole-with-arguments.json', 'w'), ensure_ascii=False, indent=1)
 for n in out:
     if n['depth'] <= 4 and not n['id'].startswith('I.1.'): print('  ' * n['depth'] + n['id'], n['from'], 'B' + str(n['book']), 'L' + str(n['lectio']), '|', n['en'])
