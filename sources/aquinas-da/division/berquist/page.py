@@ -42,7 +42,7 @@ def la(o): return f'<p class="la">n. {o["said"]}: {E(o["la"])}' + (f' <span clas
 def label(depth, i):
     a, r = 'abcdefghijklmnopqrstuvwxyz', ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x']
     s = [['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][i], chr(65 + i), str(i + 1), a[i], r[i], f'({i+1})', f'({a[i]})', f'({r[i]})']
-    return (s[depth] if depth < len(s) else str(i + 1)) + '.'
+    return s[depth % len(s)] + '.'  # the series repeats below the eighth level; the indent tells them apart
 
 out = []
 def broad(o, depth, i):

@@ -9,4 +9,7 @@ John's model: Berquist's "Aquinas's Division of the Text of the Posterior Analyt
 - `fix1.py`: John's first comments (2026-12-04): the examination's parts are Aristotle's objections ("disputat contra", "improbat"), so headed "Objections to …"; ten headings. Then "Six arguments that the soul is not moved per se" (n. 74, "probat … sex rationibus"): the count named, the arguments not made parts.
 - `fix2.py`: John: "subdivide into list of arguments when aquinas numbers them. First argument (n. 75); Second argument (n. 78)". The 44 numbered arguments `../prune.py` dropped, and Plato's three sayings (n. 46), come back as `arg: true` children headed "First argument" …; 151 nodes, check OK. n. 10's three difficulties stay out (they sort problems, not argue).
 
-Draft: awaiting John's reading of Book I before Books II and III.
+- Books II and III (`BRIEF-23.md`, `out-2.json` 285 nodes, `out-3.json` 221 nodes, by `make_out2.py`, `make_out3.py`): drawn on finished Book I with John's rules; `check2.py` (with `book23.json` and the `context-bookN.json` ancestors) OK. Each agent's doubts are in the session report; the main ones: counts of divisions, conclusions, impediments, signs, questions, doubts, and middle terms listed like arguments; Book II restored two draft parts that `prune.py` had wrongly dropped (n. 214's two divisions; the voice subtree, n. 466–475); n. 565 and n. 309 disagree on where the intellective part hangs (kept n. 309).
+- `page.py` builds the whole work as one tree (children sorted by paragraph) from whichever `out-N.json` exist.
+
+Draft: awaiting John's reading of Books II and III.
