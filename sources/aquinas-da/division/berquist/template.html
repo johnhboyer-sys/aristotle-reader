@@ -1,0 +1,57 @@
+<title>Book I division, redrawn</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600&display=swap">
+<style>
+/* VOICE work
+   IDEA the book's own front-matter outline (Berquist, Dumb Ox), then the commentary's finer division lectio by lectio
+   PICTURE the broad outline itself, set as a printed page
+   COLOUR white paper, black ink, grey for Aquinas's Latin, the reader's red only for links
+   TYPE EB Garamond throughout
+   LAYOUT one reading column of about 70ch; outline first, then fourteen lectio sections; phone the same, indents shallower */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#151515,#ececec);--mute:light-dark(#666,#a3a3a3);--line:light-dark(#ddd,#333);--red:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:18px/1.45 "EB Garamond",Georgia,serif;overflow-x:clip;margin:0}
+.band{max-width:780px;margin:0 auto;padding-block:32px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:36px;line-height:1.1;letter-spacing:-.01em;font-weight:600;margin:0 0 8px}
+h2{font-size:24px;font-weight:600;margin:40px 0 14px;text-align:center}
+h3{font-size:21px;font-weight:600;margin:0 0 4px}
+.lede{color:var(--mute);margin:0 0 14px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font:15px/1.3 system-ui,sans-serif}
+.bar button{font:inherit;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+.bar button[aria-pressed=true]{border-color:var(--red);color:var(--red)}
+.toc{display:flex;flex-wrap:wrap;gap:2px}
+.toc a{color:var(--red);text-decoration:none;min-width:34px;min-height:44px;display:grid;place-items:center}
+ol{list-style:none;margin:0;padding:0}
+.broad li{display:grid;grid-template-columns:2.4em 1fr;margin:0 0 10px calc(var(--d)*1.6em)}
+.lab{text-align:right;padding-right:.5em}
+.r{color:var(--mute);font-size:16px;white-space:nowrap}
+.la{color:var(--mute);font-size:15px;line-height:1.35;margin:2px 0 0;font-family:system-ui,sans-serif}
+.ibi{white-space:nowrap}
+body.nola .la{display:none}
+section{border-top:1px solid var(--line);padding-top:18px;margin-top:22px;scroll-margin-top:12px}
+.chain{color:var(--mute);font-size:16px;margin:0 0 10px}
+.sub li{margin:0 0 8px calc(var(--d)*1.4em);padding-left:.7em;border-left:1px solid var(--line)}
+.sub li.b .h{font-weight:600}
+@media(max-width:600px){body{font-size:17px}.broad li{margin-left:calc(var(--d)*.9em);grid-template-columns:2.1em 1fr}.sub li{margin-left:calc(var(--d)*.8em)}h1{font-size:30px}}
+</style>
+<div class="band">
+  <h1>Aquinas’s division of De anima, Book I</h1>
+  <p class="lede">Redrawn on Berquist’s model: a part only where Aquinas says what Aristotle does (“circa hoc tria facit”, “primo… secundo…”). The broad outline ({{NB}} parts) goes to the lecture; below it, every subdivision inside each lecture ({{NS}} more). Grey is Aquinas’s own sentence behind each heading. Draft.</p>
+  <div class="bar">
+    <button type="button" id="latin" aria-pressed="true">Latin</button>
+    <span>Lectio</span><nav class="toc">{{TOC}}</nav>
+  </div>
+  <h2>The outline</h2>
+  <ol class="broad">
+{{BROAD}}
+  </ol>
+  <h2>Inside each lecture</h2>
+{{SUBS}}
+</div>
+<script>
+{
+const b = document.getElementById('latin');
+b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); document.body.classList.toggle('nola', !on); });
+}
+</script>
