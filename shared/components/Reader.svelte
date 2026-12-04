@@ -1812,9 +1812,10 @@
                        lines are inline, and a space between the margin number, the
                        chit and the text would let a line break land between them,
                        leaving the number and chit at the end of the line before. The
-                       one space is the {' '} BEFORE the chit and number, a real space rather
-                       than CSS content so a copied passage keeps its words apart; at
-                       a paragraph's start it collapses away.
+                       one space is the {' '} at the END of the line, a real space rather
+                       than CSS content so a copied passage keeps its words apart. It
+                       belongs to the line it ends: a selection that stops in it cites
+                       and paints that line, not the next one.
                        The siglum sits in the margin at the gutter's edge; when the
                        line also carries a Bekker number, it slides left of it —
                        the number never yields its slot. A quotation's `lo` is a
@@ -1828,11 +1829,11 @@
                        Drawn from data-chit by ::before so copying and the offset
                        walkers never see it. -->
                   <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={!item.line.cont && targetId === lineAnchor(seg.column, item.line.n, item.line.sub)} class:cont={item.line.cont} class:b-gl={b}
-                    >{#if b && runningGreek}{' '}{#if num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}{/if}<span class="line-num" class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
+                    >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
                     >{#if !item.line.cont && !item.line.sub && quoteStarts.has(`${seg.column}:${item.line.n}`)}<span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}
                       >{#each quoteStarts.get(`${seg.column}:${item.line.n}`) ?? [] as q}<QuotationMarker quotation={q} />{/each}</span
                     >{/if}<span class="line-text" class:b-lt={b} lang="grc">{@render greekToks(lineParts(item.line))}</span
-                  ></div>
+                  >{#if b && runningGreek}{' '}{/if}</div>
                 {/if}
               {/each}
   {/snippet}

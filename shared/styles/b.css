@@ -330,7 +330,10 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 .dir-b .b-text.running-greek[data-view] .b-gl,
 .dir-b .b-text.running-greek[data-view] .b-gl.cont { display: inline; position: static; padding: 0; text-indent: 0; line-height: inherit; }
 .dir-b .b-text.running-greek[data-view] .b-gl .b-ln { top: auto; margin-top: var(--b-number-top); }
-.dir-b .b-text.running-greek .b-gc .quotation-sigla { top: auto; margin-top: .3em; }
+/* The siglum must be inline-level before it is taken out of flow, or its
+   static position is the next line (global.css makes it flex). Not selectable:
+   it sits between two lines' words, and copied it splits them. */
+.dir-b .b-text.running-greek .b-gc .quotation-sigla { top: auto; margin-top: .3em; display: inline; -webkit-user-select: none; user-select: none; }
 .dir-b .b-chit::before { content: attr(data-chit); margin-right: .25em; font: 500 .58em/1 var(--sans); vertical-align: .55em; color: var(--faint); }
 /* Baseline from a text line's top: Btext = L/2 + (A-D)*T/2.
    T = 19.5px * --fs (18px on phones), L = T * 1.72 * --lh.
