@@ -13,3 +13,6 @@ John's model: Berquist's "Aquinas's Division of the Text of the Posterior Analyt
 - `page.py` builds the whole work as one tree (children sorted by paragraph) from whichever `out-N.json` exist.
 
 Draft: awaiting John's reading of Books II and III.
+
+## 2026-12-04, John's comments on the Finder mock-up (`fix3.py`)
+Sixteen headings renamed, each from the Latin it renders: the philosophers' "diverse ways" into the soul (n. 31, 33: "a motu", "a cognitione seu sensu", "ex utroque"); "Sense in all animals _simpliciter_" (n. 851), with `_word_` marking a Latin word that the page prints in italics (his rule: where the Latin says simpliciter, print it); "the principle of local motion" in place of "the mover in place" (n. 796, 808), and Book III's fourth part "The part of the soul that moves the animal locally" (n. 309); "Objections to some philosophers' division of the soul's powers", "The division stated", "Objections to the division" (n. 796). `page.py` renders `_word_` in italics. checks: OK on all three books.

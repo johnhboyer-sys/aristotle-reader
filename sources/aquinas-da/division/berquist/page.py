@@ -1,6 +1,6 @@
 """Build page/index.html: Aquinas's division of De anima, the broad outline (Berquist's form) and each lectio's subdivisions.
 Reads out-1.json, out-2.json and out-3.json (those present), book1-3.json and greek.txt from this folder."""
-import json, html, os
+import json, html, os, re
 here = os.path.dirname(os.path.abspath(__file__))
 O, P = [], {}
 for b in (1, 2, 3):
@@ -11,6 +11,7 @@ lines = [l.split('  ', 1)[0] for l in open(f'{here}/greek.txt', encoding='utf-8'
 pos = {}
 for i, l in enumerate(lines): pos.setdefault(l, i)
 E = html.escape
+def H(s): return re.sub(r'_(\w+)_', r'<i>\1</i>', E(s))  # _word_: a Latin word, in italics
 ROM = ['I', 'II', 'III']
 byid = {o['id']: o for o in O}
 kids = {}
@@ -48,7 +49,7 @@ def label(depth, i):
 
 out = []
 def broad(o, depth, i):
-    out.append(f'<li style="--d:{depth}"><span class="lab">{label(depth, i)}</span><div><span class="h">{E(o["en"])}</span>, <span class="r">{ref(o)}</span>{la(o)}</div></li>')
+    out.append(f'<li style="--d:{depth}"><span class="lab">{label(depth, i)}</span><div><span class="h">{H(o["en"])}</span>, <span class="r">{ref(o)}</span>{la(o)}</div></li>')
     for j, k in enumerate([k for k in kids.get(o['id'], []) if k['broad']]): broad(k, depth + 1, j)
 for i, k in enumerate([k for k in kids[root['id']] if k['broad']]): broad(k, 0, i)
 BROAD = '\n'.join(out)
@@ -66,8 +67,8 @@ for key in sorted({bl(n) for n in P}):
     for o in ns:
         cls = 'b' if o['broad'] else 'a' if o.get('arg') else 's'
         end = rng(o['first'], o['last']) if bl(o['last']) == key else f'{o["first"]}–'
-        rows.append(f'<li class="{cls}" style="--d:{o["d"] - base}"><div><span class="h">{E(o["en"])}</span> <span class="r">{o["from"]} · n. {end}</span>{la(o)}</div></li>')
-    ch = ' › '.join(E(c['en']) for c in chain)
+        rows.append(f'<li class="{cls}" style="--d:{o["d"] - base}"><div><span class="h">{H(o["en"])}</span> <span class="r">{o["from"]} · n. {end}</span>{la(o)}</div></li>')
+    ch = ' › '.join(H(c['en']) for c in chain)
     sid = f'l{key[0]}-{key[1]}'
     secs.append(f'<section id="{sid}"><h3>{["Book I", "Book II", "Book III"][key[0]-1]}, lectio {key[1]} <span class="r">n. {min(pars)}–{max(pars)}</span></h3>' + (f'<p class="chain">{ch}</p>' if ch else '') + f'<ol class="sub">{"".join(rows)}</ol></section>')
     toc.append((key, sid))
