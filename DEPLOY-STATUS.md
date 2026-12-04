@@ -15,6 +15,34 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-04 — DEPLOYED to Cloudflare: main at 7118bc172c (#245–#247)
+
+On John's "Just do it yourself then", after he asked for a redeploy. App-only build
+(`PUBLIC_SHOW_PRIVATE=0 PUBLIC_DATA_ROOT=https://aristotle-data.johnhboyer.com npm run build`, Node 22.23.1)
+in a fresh worktree on origin/main. `build/dist` is the `data/` of CI's `aristotle-bundle` artifact for
+that same commit (run 47442409984, the `site` job's full `build:public` on Linux), so the corpus was built
+off the Mac. Its 9,770 data files differ from R2 in exactly the 100 the script uploaded.
+
+**What shipped:** #245, two print-checked English fixes in the Prior Analytics (65b Owen "incommensurate",
+69a Jenkinson "AC"); #246, Taylor's Categories 14a, where the Archytas passage is back whole in note 42 and out
+of the text; #247, running Greek (a quotation siglum sits on its word's line, and the gap between two
+run-together lines cites the line it ends). #237 and #240–#244 are docs.
+
+**Gates (the script's):** pages 7,560 in the build against 7,559 in the live sitemap; link integrity 0 broken
+(7,563 pages, 421,968 links); leak check, gated slots, held works, search indexes, and search shards all ok.
+Data: 100 files uploaded and read back, all changed, none new: `APr/` book 2, rows and English search;
+`Cat/` book 1, footnotes, rows, and English search; 92 English search shards. Before the upload, all 344
+English shards were compared with live as JSON: the 90 that differ differ only in the `APr/secondary` and
+`Cat/secondary` postings. The 22 keys in the bucket and not the build (20 stale English shards) are kept.
+App: 7,567 assets, Worker version `ad8d38ea`. Tag `deploy/2026-12-04` at 7118bc172c, pushed by the script.
+
+**Live-verified:** `/`, `/APr/book/2/`, `/Cat/book/1/`, `/EN/book/1/`, `/search/`, `/lemma/chorion/` 200;
+`/bonitz/` 404. `APr/book-02.json`, `Cat/book-01.json`, `Cat/footnotes.json`, and `search-shards/english/ab.json`
+on R2 are byte-identical to the build; live `APr/book-02.json` reads "incommensurate with its side" and
+"than AC, we have" (the old readings 0 times); live `Cat/footnotes.json` carries the end of the Archytas
+passage. `/EN/book/1/` names `_astro/Reader.BJaO_9EQ.js`, byte-identical to the build's (the first fetch,
+seconds after the deploy, still named the old bundle).
+
 ## 2026-11-23 — DEPLOYED to Cloudflare: main at c5084cdb7f (#238, #239)
 
 On John's "Let's go". App-only build (`PUBLIC_SHOW_PRIVATE=0
