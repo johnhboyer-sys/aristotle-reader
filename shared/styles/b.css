@@ -320,6 +320,18 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 .dir-b .b-lt { flex: none; white-space: normal; overflow-wrap: anywhere; }
 .dir-b .gw-measure .b-lt { display: inline-block; text-indent: 0; }
 .dir-b .gw-measure .b-lt, .dir-b .gw-measure .b-lt * { white-space: nowrap !important; }
+/* Running Greek (opt-in, Aa menu): the Bekker lines run together as one
+   paragraph. A number keeps the gutter: absolute against the column, with no
+   top, it sits on the text line where its Bekker line starts, as the English
+   numbers do. The chit gives the same line inline ("a5"), from data-chit so it
+   is never selected or copied. */
+.dir-b .b-text.running-greek .b-gc { position: relative; }
+.dir-b .b-text.running-greek .column-lines { display: inline; }
+.dir-b .b-text.running-greek[data-view] .b-gl,
+.dir-b .b-text.running-greek[data-view] .b-gl.cont { display: inline; position: static; padding: 0; text-indent: 0; line-height: inherit; }
+.dir-b .b-text.running-greek[data-view] .b-gl .b-ln { top: auto; margin-top: var(--b-number-top); }
+.dir-b .b-text.running-greek .b-gc .quotation-sigla { top: auto; margin-top: .3em; }
+.dir-b .b-chit::before { content: attr(data-chit); margin-right: .25em; font: 500 .58em/1 var(--sans); vertical-align: .55em; color: var(--faint); }
 /* Baseline from a text line's top: Btext = L/2 + (A-D)*T/2.
    T = 19.5px * --fs (18px on phones), L = T * 1.72 * --lh.
    (A-D)/2 per face, from hhea (--b-text-ad): Literata 1177/308 per 1000 = .4345;

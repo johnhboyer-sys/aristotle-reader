@@ -1138,6 +1138,7 @@ describe('B reader fonts', () => {
     localStorage.removeItem('reader-gfont');
     localStorage.removeItem('reader-efont');
     localStorage.removeItem('reader-full-greek');
+    localStorage.removeItem('reader-running-greek');
     document.querySelectorAll('link[data-reader-font]').forEach((link) => link.remove());
     const settings = (window as unknown as Window).happyDOM.settings;
     settings.disableCSSFileLoading = cssLoadingDisabled;
@@ -1230,6 +1231,36 @@ describe('B reader fonts', () => {
     await fireEvent.click(screen.getByRole('button', { name: /Reset/ }));
     expect(screen.getByLabelText('Full Greek lines')).not.toBeChecked();
     expect(localStorage.getItem('reader-full-greek')).toBeNull();
+  });
+
+  it('keeps Bekker lines by default and runs them together, with chits, only when asked', async () => {
+    const { container, unmount } = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
+    const body = container.querySelector('.reader-body')!;
+    expect(body).not.toHaveClass('running-greek');
+    expect(container.querySelector('.b-chit')).toBeNull();
+    await fireEvent(window, new CustomEvent('toggle-settings'));
+    const box = screen.getByLabelText('Run Greek lines together');
+    expect(box).not.toBeChecked();
+    await fireEvent.click(box);
+    expect(body).toHaveClass('running-greek');
+    expect(localStorage.getItem('reader-running-greek')).toBe('1');
+    // Full Greek lines means nothing while the lines run together.
+    expect(screen.queryByLabelText('Full Greek lines')).toBeNull();
+    // A chit for every numbered line, as cited: the column's letter and the line.
+    const numbered = [...container.querySelectorAll('.b-gc .b-gl')].filter(g => g.querySelector('.b-ln')!.textContent);
+    expect(numbered.length).toBeGreaterThan(0);
+    for (const g of numbered) expect(g.querySelector('.b-chit')?.getAttribute('data-chit')).toMatch(/^[ab]\d+[a-z]?$/);
+    // The chit carries no text, so a copied passage never holds it; each line
+    // opens with a real space so copied lines keep their words apart.
+    expect(container.querySelector('.b-chit')!.textContent).toBe('');
+    expect(container.querySelector('.b-gc .b-gl')!.textContent!.startsWith(' ')).toBe(true);
+    unmount();
+    const again = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
+    expect(again.container.querySelector('.reader-body')).toHaveClass('running-greek');
+    await fireEvent(window, new CustomEvent('toggle-settings'));
+    await fireEvent.click(screen.getByRole('button', { name: /Reset/ }));
+    expect(again.container.querySelector('.reader-body')).not.toHaveClass('running-greek');
+    expect(localStorage.getItem('reader-running-greek')).toBeNull();
   });
 
   it('restores and loads saved Cardo and EB Garamond faces once', async () => {
