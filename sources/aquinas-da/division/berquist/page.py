@@ -63,7 +63,7 @@ for L in sorted({p['lectio'] for p in P.values()}):
     rows = []
     for o in ns:
         d = o['depth'] - base
-        rows.append(f'<li class="{"b" if o["broad"] else "s"}" style="--d:{d}"><div><span class="h">{E(o["en"])}</span> <span class="r">{o["from"]} · n. {rng(o["first"], o["last"]) if o["l_end"] == L else str(o["first"]) + "–"}</span>{la(o)}</div></li>')
+        rows.append(f'<li class="{"b" if o["broad"] else "a" if o.get("arg") else "s"}" style="--d:{d}"><div><span class="h">{E(o["en"])}</span> <span class="r">{o["from"]} · n. {rng(o["first"], o["last"]) if o["l_end"] == L else str(o["first"]) + "–"}</span>{la(o)}</div></li>')
     secs.append(f'<section id="l{L}"><h3>Lectio {L} <span class="r">n. {lo}–{hi}</span></h3>' + (f'<p class="chain">{ch}</p>' if ch else '') + f'<ol class="sub">{"".join(rows)}</ol></section>')
 SUBS = '\n'.join(secs)
 nb = sum(o['broad'] for o in O)
