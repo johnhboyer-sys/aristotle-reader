@@ -144,15 +144,15 @@ def review_from(ch, files, base, seed=1095):
     groups = {label: [[[k], sorted(set(lit[k]) | set(loose[k]) | set(sups[label].get(k, [])))] for k in loose if loose[k] or sups[label].get(k)]
               for label, (lit, loose, _) in got.items()}
     bl, bo, bunits = got[base]
-    other = next(l for l in files if l != base)
-    ol, oo, _ = got[other]
+    other = next((l for l in files if l != base), None)   # one reading only: every unit is dotted
+    ol, oo, _ = got[other] if other else ({}, {}, [])
     unit_of = {k: u for u in bunits for k in u}
     todo, seen = [], set()
     for g, _ in d["greek"]:
         u = unit_of.get(g, (g,))
         if u in seen: continue
         seen.add(u)
-        if not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) and sups[base].get(k) == sups[other].get(k) for k in u):
+        if not other or not all(bl.get(k) == ol.get(k) and bo.get(k) == oo.get(k) and sups[base].get(k) == sups[other].get(k) for k in u):
             todo.extend(u)
     order = [base] + [l for l in files if l != base]
     return {
