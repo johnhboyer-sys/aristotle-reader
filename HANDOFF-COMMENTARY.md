@@ -1,52 +1,48 @@
 # Handoff — commentary layer (design, texts and translations)
 
-Track: the commentary layer's design and its sources (plan in `docs/commentary-layer-plan.md`, data model in `docs/commentary-layer-decisions.md`). Last session 2026-11-30 to 12-01.
+Track: the commentary layer's design and its sources (plan in `docs/commentary-layer-plan.md`, data model in `docs/commentary-layer-decisions.md`). Branch `claude/charming-pasteur-j0kmh9` (worktree `.claude/worktrees/commentary`); commit and push there only. Last session 2026-12-02 to 12-03.
 
-## State
+## Where it stands
 
-- **Mockups**: `docs/mockups/2026-11-30-commentary-compare/` (its README says what is where). Two views on De anima 402a1–403a2 with Themistius, Philoponus, Simplicius and Aquinas: the book view (D), one commentary read as a book, and the comparison view (B). Rounds 0–10 were scored by Claude critics against a brief and a written rubric; round 10 reached 87–88 of 90 on both. `r11/` is current and unscored: it follows the owner's comments since.
-- **Published for review** (private): https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3, version 20. The owner comments in the threads at https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8. `python3 bundle.py r11` in the mockup folder builds what is published; publish `publish/index.html` with `compare.html`, `commentary.js` and `lens.js` to that URL. A new session must watch the artifact (ArtifactComments, action watch) to be woken by John's comments; replies go in the threads.
-- The earlier Aquinas-only mockup (round 2, `docs/aquinas-commentary/mockup/`) is superseded by the book view; its data (`aquinas-data.js`: paragraphs, Moerbeke, divisio, lemma targets) feeds the new one.
+- **Mock-ups only.** Nothing of the commentary layer is in `app/`. John: finish the mock-ups, then build in a fresh session (memory: commentary-one-at-a-time).
+- **The book view (D)** is `docs/mockups/2026-11-30-commentary-compare/r11/D/` (README in the mockup folder; design log in `r11/D/NOTES.md`; data log in `data/CHANGES.md`). Published privately at https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3, version 44. Build: `python3 bundle.py r11` in the mockup folder, then publish `publish/index.html` with `compare.html`, `commentary.js` and `lens.js` to that URL (root = the mockup folder). John's threads are on the same artifact, reachable as https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8; watch it (ArtifactComments, action watch) and reply in the threads.
+- **Checks**: `node accept2.js r11 [regex]` in the mockup folder (Playwright; `npx playwright install chromium` if the browser cache was cleared). Every D check passes. B's fail, by design: B waits.
+- **Texts held for De anima 402a1–403a2**: Themistius (paraphrase, CAG V.3 1,11–5,30, 21 parts), Philoponus (CAG XV 21,8–44,17, 27 notes), Simplicius (CAG XI 6,18–15,23, 22 notes), Sophonias (CAG XXIII.1 3,11–7,14, 19 parts; new 2026-12-03), all whole, Greek from the TLG through the Diogenes export (`tools/tlg_notes.py`; raw TLG stays out of the repo), English an AI draft by Opus agents, read against the Greek by Grok, each finding checked against the Greek and logged. These are every De anima commentary the TLG holds. Aquinas: lectio 1 in the reader, Latin (CT) beside Foster–Humphries.
+- **Aquinas whole**: `sources/aquinas-da/` holds the Corpus Thomisticum Latin and Isidore's Foster–Humphries for all 874 of Pirotta's paragraphs, joined in `aquinas-de-anima.json` (README there: how they were matched; Kenny's numbering slips; CT's text is Marietti, ed. Pirotta, Turin 1959).
+- **Aquinas's division of the whole work**: `sources/aquinas-da/division/` (README there). Built by three Opus agents (one a book), joined by Aquinas's own words (n. 31, 309, 350), read part by part by Grok, findings applied or declined in `FIXES.md`. Then John: "This isn't a divisio" of the counted arguments (Aquinas's ten against Empedocles), so `prune.py` drops every counted argument: 652 → 574 parts. **It is not settled** (see Waiting).
 
-## Order of work (John, 2026-11-30)
+## Rulings this session (each logged in NOTES.md or CHANGES.md)
 
-1. Whole commentaries, each readable on its own as a book (D). Current.
-2. Comparison: several commentators on one passage (B).
-3. Commentary beside the Greek in the main reader view, last. A quiet link from the reader page (perhaps a margin mark by lines that have commentary) is undecided.
-
-Navigation must be intuitive and must not overload the page. Every commentary is to be navigable by Bekker line and by modern chapter.
-
-Idea to weigh for steps 2 and 3 (passed on by John, 2026-12-01, from a friend's post): dynamic marginalia, with commentaries in parallel columns beside the text that the reader opens only when wanted and can resize. Open only on request, it keeps the default page light.
-
-## Decided, and why
-
-1. **Uniformity.** Aquinas uses D's design: same page, header, strip and controls, with only the contents and units fitted to how he wrote.
-2. **Aquinas is read lecture by lecture**, his numbered paragraphs in order, never cut at lemmata (John: he reads "as a continuous comment on the passage the lecture addresses"). His division of the text is the map, named in plain English headings, not Latin words pulled from his text (John, 2026-12-01). The three parts of his preface (dignity, order, difficulty) stand out.
-3. **Two ways to show Aristotle in a lecture**: the whole passage first, set out in his division, or the section in view following the reader. Both are kept; whole passage is the default.
-4. **Lens**, rebuilt at John's request: any word of Aristotle opens the commentators' own sentences using it in any form, the word marked. No summary of ours. Dictionary forms come from the site's analyses and lemma map.
-5. **Aristotle's English switches by translator's name, as in search** (Smith · Wallace, under the English so the first lines stay level). Wallace's sentences are placed by hand at the Greek: the site's own five-line estimate misplaced four.
-6. **Less text.** No footnote-style lists (Quotes, Reports removed: "we embrace digital presentation"). Each fact is said once. The "Other commentary on …" list is collapsible, closed inside a lecture.
-7. **Sources and rights** (from the 2026-11-05 session, unchanged): Aquinas's Latin from Corpus Thomisticum; no English of Moerbeke; Foster–Humphries (De anima) cleared 2026-11-05; Rowan (Metaphysics) free to host, unchecked against the 1961 print; later Aquinas translations not authorized; isidore.co may supply text of a cleared translation only. Greek commentators: the labelled AI translation.
+- Quotations: option G. A quiet hairline under quoted words in both columns; a quotation of a line inside the note's own stretch gets the short tag (b10, not 402b10); tag close to its words, tap area kept at 44px.
+- Aquinas, "Whole passage first": the passage head stays pinned under the top bar, its switch at the right, reading "Aristotle · De an. 402a1–403a2"; "n. 7" beside its heading.
+- Credits: Latin "Marietti, ed. Pirotta (1959)" ("Give the edition", not Corpus Thomisticum; "Latin:" not "Latin from"); translators with their year of first publication: Smith (1931), Wallace (1882), Foster–Humphries (1951).
+- iPhone SE: kept in the layout checks, but "we don't make sitewide changes for a small percentage of phones" (D-P3 judged at iPhone 13).
+- Aquinas's Latin column head names the source only ("it's obvious it's latin").
+- The comparison view (B) can wait.
+- The paraphrasers (Themistius, Sophonias) have parts of ours, tied to the lines they paraphrase; a part keeps its true range even where they take Aristotle out of order.
+- Only references that are named or quoted, with the passage found, are marked; De anima quotations from beyond the note's own lemma are marked.
 
 ## Waiting on John
 
-- **B, the comparison view**: he called the three-column reading "distracting"; the division chart is gone (2026-12-01, it failed on phones). Proposed: one commentator at a time, full width, in D's layout, with three plain lines (each commentator and the ranges he divides the passage into) serving as the switch. No answer yet; B waits on D in any case.
+- **The division (the next thing).** He will give his own version of Aquinas's divisio for a lectio, or show the Dumb Ox reissue's outline, when he has the book (he was at home). From it come two rules: what counts as a part (counted arguments are not; "descriptions of what Aristotle is doing" is the test, and the current headings are not that: "About its substance" names a topic), and how headings are worded (my "He asks…" sentences: "those suck"). Then every part and heading is tested against the rules, a different model sorts them, and John sees only the doubtful residue on a tap-only page plus a random sample of passes. Do not rewrite headings or build the outline into the reader before that.
+- **Sidebar and whole-division views (designs, not built).** John: the whole 19-level division viewable as its own expandable view, "like Finder on desktop", drill-down on phone; the sidebar shows all divisions within the lecture and the divisions around it, with indents relative to the lectures before and after. Mock-ups: https://claude.ai/artifact/9esG5TdGEPhffmFkpy3vGj (outline + columns, working, from `division.json`), https://claude.ai/artifact/MhHTXqeTKDL1iUtdTotu4s (lecture-centred sidebar pictures). Open: how far the neighbours reach; capping indent inside a deep lecture; shortening the chain above.
+- Threads still open on the main artifact: bc1f633d (settled by G; resolve when John says), 9322ac92 (settled by the pinned head), e96cecae (done), 00a926ef and 7e2efd77 (B).
+- Print checks when he has the books: Foster–Humphries n. 5 "about things"; Isidore's slips in lectio 1 (n. 4, 7, 11–15); Simplicius CAG XI p. 14, πρὸς πρὸς ὀρεκτόν; Rowan against the 1961 print (other track).
+- Whether to delete the unused Aquinas draft English in the data (my suggestion: delete).
 
-## Next
+## Next, after the division
 
-1. D: mark the lens word inside a note opened from the lens.
-2. D: in "The text this lecture treats", Smith's English is held line by line, so a line shared by two sections shows in both ("Its usefulness" opens with the end of 402a4's sentence). Use the Wallace rule: a section holds what begins in it.
-3. D: Aquinas's division was checked against n. 2, 9 and 10 on 2026-12-01 (log in `data/CHANGES.md`); after John's corrections, the preface's three parts are the three things every preface does: making the hearer well disposed (dignity, usefulness), teachable (the order), attentive (the difficulty). Open question for John: n. 9 points the second difficulty at «primum autem fortassis» (402a23), but n. 10 already expounds 402a19–22 as that difficulty; the part now starts at 402a19. Get the division right before anything else: John checks it closely.
-4. D: on phones, Aquinas's whole passage gives up to 45 lines of Greek before any English (checks D-R6, D-P3); give each section's English after its Greek.
-5. Rewrite the acceptance checks written for the old lens and the comparison chart (list in `r11/D/NOTES.md`); the D-F1 check needs its start point moved.
-6. Add Foster–Humphries, which is cleared, beside the drafted English of Aquinas, switched by name as Smith · Wallace are. The mockup still says "draft translation", and a thread reply of 2026-11-30 wrongly said the copyright question was open; corrected in that thread.
-7. Then B, on John's answer (and the resizable-marginalia idea above). B on phones still shows a "Quotes:" line under each note, removed from D; ask. Then the Codex review he deferred ("we do codex after"): `CODEX-PROMPT.md` in the mockup folder, still written for round 9.
-8. Carried over: confirm Foster–Humphries' Latin base (lead: Pirotta's Marietti, 1925); check Rowan against print, starting with 749–750.
+1. Build the division rules' results into the reader: the lecture-centred sidebar and the whole-division view, on John's ruling of the pictures.
+2. B, the comparison view, brought up to D (one commentator at a time in D's layout was proposed; John has called the three columns "distracting").
+3. HANDOFF for the build session (app/).
 
 ## Gotchas
 
 - The site's R2 data refuses Python urllib (403); use curl.
-- Greek in the site data uses U+0387 (ano teleia), not U+00B7, as its raised stop.
-- In the mockup, `/* core */ … /* /core */` must stay byte-identical in D and B (`rN/core.txt`). Names the page uses outside the core must be in the destructuring after it.
-- A check that cannot find what it tests reports "examined nothing"; after a redesign, read those as unfit checks, not passes or real failures.
-- The owner's artifact comments arrive in this session as wakes; reply in the thread, not the session.
+- Greek in the site data uses U+0387 (ano teleia), not U+00B7, as its raised stop. The site's lineation of De anima uses a few labels twice (416b25, 417a30, 428b20, 430b20, 434a30); keep every line.
+- In the mockup, `/* core */ … /* /core */` must stay byte-identical in D and B. markSpan, markOrig, tagFor, citeOf, quotesOf and glueLast are outside it.
+- A check that cannot find what it tests reports "examined nothing"; D-H8, D-H9 and B-H2 were retired for that reason (no excerpts, no unchecked citations left).
+- A gate that checks against the builder's own rule cannot catch a wrong rule: Grok confirmed every counted argument was "announced", because the brief said announced meant a part. Put the rule itself to John first.
+- Unquoted shell heredocs run backticks as commands: a brief containing `orig` lost words that way once. Quote the heredoc ('EOF').
+- Under heavy load, full suite runs crawl and pages time out (load ~10); rerun a timed-out check alone before reading it as a failure.
+- The owner's artifact comments arrive as wakes; the automatic reply sometimes misreads (it said the reader's code was not in the session, and that CT was the Leonine): correct it in the thread.
