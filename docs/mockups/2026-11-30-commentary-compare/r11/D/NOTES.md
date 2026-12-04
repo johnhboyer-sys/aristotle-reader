@@ -128,3 +128,17 @@ Checks: D-Q1 and D-Q2 read quotations from parts too (`quoteUnits`). D-F12 looks
 
 - iPhone SE: "Keep it in the checks but we don't make sitewide changes for a small percentage of phones." The SE stays in the layout checks; D-P3 (no Aquinas piece over 13 lines of Latin before its English) is judged at iPhone 13 only. Apple stopped selling the SE in 2025; 375-point screens are older phones.
 - Aquinas's Latin column head reads "Corpus Thomisticum", no longer "Latin, Corpus Thomisticum" (thread e96cecae: "it's obvious it's latin"), as the Greek heads give the edition only. New check D-F19, which failed on the old head first.
+
+## 2026-12-03, quotations: option G
+
+Owner, on Philoponus at 402b9–16 ("a bit much"), after seven pictures (https://claude.ai/artifact/Lt8RnNG7ndsd9fJhhuuqm5): "G. let's do that." Not the dots (dots and italic and letter-spacing all looked at and turned down: "not e"; the italic Greek "aren't the most attractive").
+
+- A quotation of Aristotle has a quiet underline in both columns: thin, solid, a pale tint of the text colour, set 5px below, where it was a red dotted line.
+- A quotation of a line inside the note's own stretch (its first line up to the next note's) gets the short tag, b10 not 402b10 (`STRETCH`, `stretchOf`, set when the note is drawn and read by `tagFor`). Lines elsewhere in De anima and other works keep the full tag.
+- The tag sits 3px from its words. It was a 44px-wide button with a short label centred in it, which left a gap; now the button is as wide as its label and an invisible `::before` reaches 10px either side, so the tap area stays 44px or more.
+- D-Q2 rewritten to say all three (solid hairline, the short or full label as the stretch requires, the tag within 9px of its words and reached by a tap just left of its label); it failed on the old page first.
+
+## 2026-12-03, owner's rulings: the passage head in a lecture, and the credits
+
+- "Whole passage first" (https://claude.ai/artifact/7RUFvgsWHsWDqBgnwxV9fK): Greek · Latin · Both · English under every section was "too much"; the passage head stays pinned under the top bar while the passage scrolls instead, the switch at its right end (laptop; on a phone the switch is in the Aa sheet and the head does not pin). Its copy "The text this lecture treats · De an. 402a1–403a2, set out in Aquinas's division" is now "Aristotle · De an. 402a1–403a2" ("Good"). A section's "n. 7" sits by its heading, no longer pushed to the far end of the row. New check D-F20, failed on the old page first.
+- Credits: the Latin column head and the contents give the edition, "Marietti, ed. Pirotta (1959)" (`AQ_ED`; data/CHANGES.md), with "Latin:" not "Latin from"; translators carry the year of first publication: Smith (1931), Wallace (1882), Foster–Humphries (1951). D-F19 rewritten to say so, failed on the old page first.

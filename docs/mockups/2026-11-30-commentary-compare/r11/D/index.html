@@ -97,6 +97,9 @@ main:focus{outline:none}
 .peek{background:var(--band);border-bottom:1px solid var(--rule);margin:0 calc(-1 * var(--mr)) 0 calc(-1 * var(--ml));padding:12px var(--mr) 14px var(--ml)}
 .pk-h{display:flex;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin:0 0 6px}
 .pk-h .lab{flex:0 0 auto}
+/* "Whole passage first": the passage head stays pinned under the top bar, Aristotle's switch at its right end (owner, 2026-12-03) */
+#wholeP>.pk-h{position:sticky;top:var(--hh);z-index:20;background:var(--paper);padding:10px 0;border-bottom:1px solid var(--hair)}
+#wholeP>.pk-h .ar-names{margin-left:auto}
 .tx{border:0;background:none;padding:0;min-height:32px;min-width:44px;font:600 13px/1 var(--ui);color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--mid);cursor:pointer}
 .tx:hover{text-decoration-color:var(--ink)}
 .pk{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:40px;align-items:start}
@@ -163,10 +166,12 @@ button.tr-name:focus-visible{outline:2px solid var(--ink);outline-offset:-6px}
 .g{font-size:17.5px;line-height:1.7;margin:0}
 .e{font-size:17px;line-height:1.65;margin:0}
 .row .g,.row .e{overflow-wrap:break-word;hyphens:auto}   /* "incommensurable" in a half-width column on a 320px phone */
-.q{text-decoration:underline dotted var(--red);text-decoration-thickness:1.5px;text-underline-offset:4px}
-.ref{display:inline-block;border:0;background:none;padding:0;margin:0 0 0 4px;font:600 12.5px/1 var(--ui);color:var(--red);white-space:nowrap;vertical-align:1px;text-indent:0}
+.q{text-decoration:underline solid color-mix(in srgb,currentColor 28%,transparent);text-decoration-thickness:1px;text-underline-offset:5px}
+.ref{display:inline-block;border:0;background:none;padding:0;margin:0 0 0 3px;font:600 12.5px/1 var(--ui);color:var(--red);white-space:nowrap;vertical-align:1px;text-indent:0}
 .ref .rt{display:inline-block;background:var(--tag);padding:3px 5px}
-button.ref{cursor:pointer;min-width:44px;padding:13px 0;margin:-13px 0 -13px 4px}
+button.ref{cursor:pointer;position:relative;padding:13px 0;margin:-13px 0 -13px 3px}
+/* the label sits close to its words; an invisible margin keeps the tap area 44px or more (owner, option G, 2026-12-03) */
+button.ref::before{content:'';position:absolute;top:0;bottom:0;left:-10px;right:-10px}
 button.ref .rt{text-decoration:underline;text-underline-offset:2px}
 button.ref:hover .rt{background:#f6d3cd}
 .notice{margin:0 0 10px;font:600 13.5px/1.4 var(--ui);color:var(--red)}
@@ -289,7 +294,7 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
 .wsec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;margin:0 0 6px;padding-left:calc(var(--d,0) * 14px)}
 .wsec-h .bk{font:600 13px/1.3 var(--ui);color:var(--red)}
 .wsec-h i{font:italic 400 16px/1.3 var(--rd)}
-.wsec-h .tx{margin-left:auto;display:inline-flex;align-items:center;justify-content:flex-end}
+.wsec-h .tx{display:inline-flex;align-items:center}
 .moer{max-width:46em}
 .lec .row{position:relative}
 .lec .g,.lec .e{position:relative}
@@ -368,6 +373,7 @@ mark.lx,.q.lx{background:var(--hl,#f3e2a8);color:inherit;padding:0 1px}
   body.lens-on{--ml:20px;--mr:20px}
   .rh{padding:0 6px 0 4px;gap:2px}
   .rh-ch,.dk-only{display:none!important}
+  #wholeP>.pk-h{position:static;padding:0;border:0}   /* the switch is in the Aa sheet on a phone; nothing to pin */
   .ph-only{display:inline-flex}
   .who{padding:0 6px;gap:8px;flex:0 1 auto;min-width:0}
   .rh-w{font-size:16.5px;white-space:normal;line-height:1.05;text-align:left}
@@ -794,7 +800,9 @@ function cutAt(raw, w, from){
    Latin; cleared) and the draft, which follows the Corpus Thomisticum Latin sentence by sentence. Each cut names where
    a piece begins in each; where Foster and Humphries run on (null), the Latin runs on with them. */
 // Owner, 2026-12-02: "No ai translation when there is human translation hosted": the Draft went; Foster–Humphries covers the lecture
-const ATRS = [{id: 'fh', label: 'Foster–Humphries', title: 'Kenelm Foster and Silvester Humphries, 1951, from Pirotta’s Latin'}];
+const ATRS = [{id: 'fh', label: 'Foster–Humphries (1951)', title: 'Kenelm Foster and Silvester Humphries, 1951, from Pirotta’s Latin'}];
+// Owner, 2026-12-03: "Give the edition", not Corpus Thomisticum, whose own head says "Textum Taurini 1959 editum": Marietti, ed. Pirotta
+const AQ_ED = 'Marietti, ed. Pirotta (1959)';
 const atrNow = () => ATRS.some(x => x.id === S.atr) ? S.atr : ATRS[0].id;
 const enKey = p => atrNow() === 'fh' && p.fh ? 'fh' : 'en';
 const atrNames = () => ATRS.length < 2 ? `<span class="tr-name" title="${esc(ATRS[0].title)}">${esc(ATRS[0].label)}</span>` : '<span class="tr-names ar-names" role="group" aria-label="English of Aquinas">' + ATRS.map((x, i) => `${i ? '<span class="tr-dot" aria-hidden="true">·</span>' : ''}<button type="button" class="tr-name" data-atr="${x.id}" data-test="atr-choice" aria-pressed="${atrNow() === x.id}" title="${esc(x.title)}">${esc(x.label)}</button>`).join('') + '</span>';
@@ -817,7 +825,7 @@ function lecHTML(){
   h += `<p class="lem-n lec-la" lang="la">${esc(lc.la)}</p><p class="cite">${esc(lc.en)}</p>`;
   h += '</header>';
   if (S.am === 'whole') {
-    h += `<section class="whole" id="wholeP" aria-labelledby="wholeH"><div class="pk-h"><h2 class="lab" id="wholeH">The text this lecture treats</h2>${arNames()}<span class="cite">De an. ${esc(rng(lc.start, lc.end))}, set out in Aquinas's division</span></div>`;
+    h += `<section class="whole" id="wholeP" aria-labelledby="wholeH"><div class="pk-h"><h2 class="lab" id="wholeH">Aristotle</h2><span class="cite">De an. ${esc(rng(lc.start, lc.end))}</span>${arNames()}</div>`;
     const wShown = new Set();
     SECTIONS.forEach((sc, li) => {
       const nd = sc.nd;
@@ -845,7 +853,7 @@ function lecHTML(){
     h += '</section>';
   }
   h += `<div class="${two ? 'both' : 'one-col'} lec">`;
-  if (showE) h += `<div class="colh">${two ? '<p class="cite">Corpus Thomisticum</p>' : ''}<p class="cite">English ${atrNames()}</p></div>`;
+  if (showE) h += `<div class="colh">${two ? `<p class="cite">${esc(AQ_ED)}</p>` : ''}<p class="cite">English ${atrNames()}</p></div>`;
   // every level of the division is headed where it opens: the preface, its three numbered parts, and the parts within
   // them, each a step smaller, so a subpart is never read as level with its parent
   const shown = new Set();
@@ -1178,10 +1186,14 @@ addEventListener('scroll', () => {
 const deAn = ref => (/^De an\.\s*(\d+[ab]\d+)$/.exec(ref) || [])[1] || null;
 // Owner, 2026-12-02: a reference to another work opens like a De anima one, the passage with a few lines round it (data.others)
 const OTH = D.others || {};
+// the stretch of Aristotle the open note works through, its first line to the next note's: a quotation inside it gets the short tag, b10 not 402b10
+let STRETCH = null;
+const stretchOf = u => { const us = unitsOf(u.by), nx = us.find(x => x.f > u.f); return [u.f, nx ? nx.f : Infinity]; };
 function tagFor(ref, used){
   const own = deAn(ref);
   used.add(ref);
-  const label = own || ref.replace(/^[A-Z][a-z]+,\s*/, '');
+  const inside = own && STRETCH && num(own) >= STRETCH[0] && num(own) < STRETCH[1];
+  const label = inside ? own.replace(/^\d{3}/, '') : own || ref.replace(/^[A-Z][a-z]+,\s*/, '');
   if (own && lineAt(num(own))) return `<button class="ref" type="button" data-quote="${own}" data-test="quote-ref" data-ref="${own}" aria-label="Show De an. ${own}, the line quoted"><span class="rt">${esc(label)}</span></button>`;
   if (OTH[ref]) return `<button class="ref" type="button" data-quote="${esc(ref)}" data-test="quote-ref" data-ref="${esc(ref)}" aria-label="Show ${esc(ref)}, the passage cited"><span class="rt">${esc(label)}</span></button>`;
   return `<span class="ref" title="${esc(ref)}"><span class="rt">${esc(label)}</span></span>`;
@@ -1292,6 +1304,7 @@ function renderNote(){
   if (isLecture()) { $('note').innerHTML = lecHTML(); markWord(); return; }
   const u = S.u, n = u.note, c = CM[u.by], lang = langOf(c);
   const used = new Set(), range = rng(u.from, u.to), ed = editorOf(c), text = hasText(u);
+  STRETCH = stretchOf(u);
   // Owner, 2026-12-01 ("too much text"): the range is said once (in the heading when there is no lemma), the kind of
   // translation only when the column heads do not say it, and the paraphrase and its parts are explained once, in the contents
   const two = S.lang === 'both' && u.orig && u.en;

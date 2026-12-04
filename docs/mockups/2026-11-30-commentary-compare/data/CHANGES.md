@@ -117,3 +117,8 @@ Made by `build_refs_s.py` (session scratchpad), with the same checks as the Phil
 - `quotes` on part 17: Phys. 210b32, after ἐν τοῖς Φυσικοῖς (the account of place hunted from its attributes; the passage phil-23 opens). Hayduck spaces none of his words; no De anima quotation marked. Left out: the straight line "whose middle screens the ends" (Plato, Parm. 137e, or Aristotle's report of it, Top. 148b27: not sure which), Euclid's definition, Porphyry's account of accident, the Platonists, the moon's phases (none named).
 - lens: `tools/build_lens.py` took its commentators from a fixed list of three; it now takes every Greek commentator held, so Sophonias's words are matched (forms 1994 → 2140).
 - `_about`: the commentators' Greek is now from the TLG, not the Open Greek and Latin OCR.
+
+## 2026-12-03, owner's rulings: credits
+
+- commentators.aquinas `edition`: "Sententia libri De anima; Latin from Corpus Thomisticum" → "Sententia libri De anima; Latin: Marietti, ed. Pirotta (1959)" (owner: "Corpus Thomisticum? No. Give the edition." "And "Latin: " not "Latin from ""). Corpus Thomisticum's own head says "Textum Taurini 1959 editum", i.e. Pirotta's Marietti edition, which is why its paragraphs follow Pirotta's numbers; the words are still taken from CT, as sources/aquinas-da/README.md says.
+- aristotle.translations `label`: "Smith" → "Smith (1931)", "Wallace" → "Wallace (1882)" (owner: "add year in parentheses after translator", "year of first pub"). Foster–Humphries is labelled "Foster–Humphries (1951)" in the page.

@@ -327,7 +327,13 @@ check('D-Q1', 'D: a reference to another work is a tag in both columns and opens
 // columns with a line tag after them, and the tag opens the line with his words marked as Aristotle has them, any difference
 // underlined. Expected quotations come from the data: every quote of De anima with its words (`orig`); a line outside the
 // lines held (412b4, 429a27, 431b17) opens from data.others, its tag keyed by the whole ref.
-check('D-Q2', 'D: every quotation of a De anima line is dotted and tagged in both columns and opens that line marked', async () => {
+// Owner, 2026-12-03 (option G, https://claude.ai/artifact/Lt8RnNG7ndsd9fJhhuuqm5): a quiet underline in both columns (thin, solid, a pale tint of the
+// text, not the red dots); a quotation of a line inside the note's own stretch (its first line to the next note's) gets the short tag, b10 not 402b10;
+// the tag sits close to its words and keeps a tap area of 44px or more.
+const bkKey = l => { const m = /^(\d+)([ab])(\d+)$/.exec(l); return m ? +m[1] * 200 + (m[2] === 'b' ? 100 : 0) + +m[3] : NaN; };
+const stretchOf = n => { const us = quoteUnits().filter(u => u.by === n.by), src = data.notes.find(x => x.id === n.id) || {}, i = us.findIndex(u => u.id === n.id);
+  const nx = us.slice(i + 1).map(u => data.notes.find(x => x.id === u.id)).find(x => x && bkKey(x.from) > bkKey(src.from)); return [bkKey(src.from), nx ? bkKey(nx.from) : Infinity]; };
+check('D-Q2', 'D: every quotation of a De anima line is quietly underlined and tagged in both columns (short tag inside the note\'s stretch), the tag close and easy to tap, and opens that line marked', async () => {
   const want = [];
   quoteUnits().forEach(n => (n.quotes || []).forEach(q => { const loc = (q.ref.match(/^De an\. (\S+)$/) || [])[1]; if (loc && q.orig) want.push({ n, q, loc: (data.others || {})[q.ref] ? q.ref : loc }); }));
   if (!want.length) return { ok: false, n: 0, detail: 'the data holds no quotation of a De anima line; nothing to examine' };
@@ -342,8 +348,22 @@ check('D-Q2', 'D: every quotation of a De anima line is dotted and tagged in bot
       const tagAfter = s => { const nx = s && s.nextElementSibling; if (!nx || !(nx.matches(sel) || nx.querySelector(sel))) return false;
         const r = document.createRange(); r.setStartAfter(s); r.setEndBefore(nx); return /^[\s,.;:·]*$/.test(r.toString()); };
       const g = span('orig'), e = span('en');
-      return { dg: !!g, de: !en || !!e, tg: tagAfter(g), te: !en || tagAfter(e) };
+      const look = s => { if (!s) return null; const cs = getComputedStyle(s), w = s.nextElementSibling, t = w && (w.matches(sel) ? w : w.querySelector(sel)), rt = t && (t.querySelector('.rt') || t);
+        if (t) t.scrollIntoView({ block: 'center' });   // a point off screen reaches nothing
+        const a = s.getClientRects(), last = a[a.length - 1], r = rt.getBoundingClientRect(), btn = t.getBoundingClientRect();
+        const hit = document.elementFromPoint(Math.max(1, r.left - 6), (r.top + r.bottom) / 2);
+        return { style: cs.textDecorationStyle, line: cs.textDecorationLine, thick: parseFloat(cs.textDecorationThickness) || 0, label: rt.textContent.trim(),
+          gap: Math.abs(last.top - r.top) < 30 ? Math.round(r.left - last.right) : null, tapW: Math.round(btn.width), hitOwn: !!(hit && hit.closest('[data-test="quote-ref"]') === t) }; };
+      return { dg: !!g, de: !en || !!e, tg: tagAfter(g), te: !en || tagAfter(e), lg: look(g), le: en ? look(e) : null };
     }, [loc, q.orig.normalize('NFC'), q.en || '']);
+    const [f0, f1] = stretchOf(n), k = bkKey(loc), inside = k >= f0 && k < f1, want = inside ? loc.replace(/^\d{3}/, '') : loc.replace(/^De an\. /, '');
+    for (const [w, L] of [['Greek', r.lg], ['English', r.le]]) {
+      if (!L) continue;
+      if (L.line !== 'underline' || L.style !== 'solid' || L.thick > 1.5) bad.push(`${dev} ${n.id} ${loc}: ${w} underline is ${L.style} ${L.line} ${L.thick}px, not a quiet solid hairline`);
+      if (L.label !== want) bad.push(`${dev} ${n.id} ${loc}: ${w} tag reads "${L.label}", want "${want}"${inside ? ' (inside the note\'s stretch)' : ''}`);
+      if (L.gap != null && L.gap > 9) bad.push(`${dev} ${n.id} ${loc}: ${w} tag ${L.gap}px from its words`);
+      if (!L.hitOwn) bad.push(`${dev} ${n.id} ${loc}: ${w} tag not reached by a tap just left of its label`);
+    }
     const tag = `${dev} ${n.id} ${loc}`;
     if (!r.dg) bad.push(`${tag}: Greek not dotted`); if (!r.de) bad.push(`${tag}: English not dotted`);
     if (!r.tg) bad.push(`${tag}: no tag right after the Greek quotation`); if (!r.te) bad.push(`${tag}: no tag right after the English quotation`);
@@ -659,13 +679,41 @@ for (const dev of ['iPhone 13', 'iPhone SE', '1440']) check('D-F18', `D [${dev}]
 });
 
 // Owner, 2026-12-03 (thread e96cecae): "it's obvious it's latin" — Aquinas's Latin column head gives the source only, as the Greek heads give the edition only
-check('D-F19', 'D 1440: Aquinas\'s Latin column head names the source only, not the language (lectio 1, Both)', async () => {
-  const p = await open('1440', 'D', 'by=aquinas&note=aq-1&cm=both');
-  const heads = await p.evaluate(() => A2.q('.colh .cite').filter(A2.shown).map(A2.text)); await p.done();
+// Owner, 2026-12-03 (https://claude.ai/artifact/7RUFvgsWHsWDqBgnwxV9fK, "Head pinned"; copy: "Good"): in "Whole passage first" the passage head stays pinned
+// under the top bar while the passage scrolls, reads "Aristotle · De an. 402a1–403a2", and carries Aristotle's switch at its right end; a section's "n. 7" sits by its heading
+check('D-F20', 'D 1440: in Whole passage first, the passage head ("Aristotle · De an. …") stays pinned with its switch at the right; each section\'s n. link sits by its heading', async () => {
+  const p = await open('1440', 'D', 'by=aquinas&note=aq-1&am=whole');
+  const r = await p.evaluate(() => {
+    const W = document.getElementById('wholeP'), head = W && W.querySelector('.pk-h'); if (!head) return { err: 'no passage head' };
+    const secs = [...W.querySelectorAll('.wsec')]; secs[Math.min(3, secs.length - 1)].scrollIntoView({ block: 'center' });
+    const bar = document.querySelector('.rh').getBoundingClientRect(), h = head.getBoundingClientRect(), sw = head.querySelector('.ar-names'), s = sw && sw.getBoundingClientRect();
+    const label = (head.querySelector('h2') || {}).textContent || '', cite = (head.querySelector(':scope > .cite') || {}).textContent || '';
+    const gaps = secs.map(x => { const t = x.querySelector('.wsec-h .wsec-t, .wsec-h .bk'), a = x.querySelector('.wsec-h .tx'); if (!t || !a) return null;
+      const tt = [...x.querySelectorAll('.wsec-h > :not(.tx)')].map(e => e.getBoundingClientRect()).filter(b => b.width).reduce((m, b) => Math.max(m, b.right), 0); return Math.round(a.getBoundingClientRect().left - tt); }).filter(v => v != null);
+    return { pinned: Math.abs(h.top - bar.bottom) < 3, top: Math.round(h.top), bar: Math.round(bar.bottom), right: s ? Math.round(h.right - s.right) : null, label: label.trim(), cite: cite.trim(), gaps };
+  }); await p.done();
+  if (r.err) return { ok: false, n: 0, detail: r.err };
   const bad = [];
-  if (!heads.length) bad.push('no column heads shown');
-  else if (heads[0] !== 'Corpus Thomisticum') bad.push(`Latin head reads "${heads[0]}"`);
-  return { ok: heads.length > 0 && !bad.length, n: heads.length, detail: bad.join('; ') || heads.join(' | ') };
+  if (!r.pinned) bad.push(`head at ${r.top}px after scrolling, bar ends at ${r.bar}px`);
+  if (r.right == null || r.right > 40) bad.push(`switch ${r.right}px from the head's right end`);
+  if (!/^Aristotle$/i.test(r.label)) bad.push(`label reads "${r.label}"`);
+  if (!/^De an\. \d{3}[ab]\d+–(\d{3})?[ab]?\d+$/.test(r.cite)) bad.push(`range reads "${r.cite}"`);
+  const far = r.gaps.filter(g => g > 40); if (!r.gaps.length) bad.push('no section n. links found'); else if (far.length) bad.push(`n. link ${Math.max(...far)}px from its heading`);
+  return { ok: !bad.length, n: r.gaps.length + 1, detail: bad.join('; ') || `head pinned at ${r.top}px; ${r.gaps.length} n. links by their headings` };
+});
+
+check('D-F19', 'D 1440: Aquinas\'s credits give the edition and the translators\' years: Latin head "Marietti, ed. Pirotta (1959)", English "Foster–Humphries (1951)", the contents line "Latin: … · English: …", and Smith (1931) · Wallace (1882)', async () => {
+  // Owner, 2026-12-03: "Corpus THomisticum? No. Give the edition." "And "Latin: " not "Latin from "". "add year in parentheses after translator" (year of first publication).
+  // CT's own head: "Textum Taurini 1959 editum" = Marietti, ed. Pirotta.
+  const p = await open('1440', 'D', 'by=aquinas&note=aq-1&cm=both');
+  const r = await p.evaluate(() => ({ heads: A2.q('.colh .cite').filter(A2.shown).map(A2.text), toc: A2.q('.toc-c').map(A2.text), tr: A2.q('.tr-names button, .tr-names .tr-name, .tr-name').map(A2.text) })); await p.done();
+  const bad = [], all = r.heads.join(' | ');
+  if (r.heads[0] !== 'Marietti, ed. Pirotta (1959)') bad.push(`Latin head reads "${r.heads[0]}"`);
+  if (!/English Foster–Humphries \(1951\)/.test(all)) bad.push(`English head reads "${r.heads[1]}"`);
+  if (!r.toc.some(t => /Latin: Marietti, ed\. Pirotta \(1959\) · English: Foster–Humphries \(1951\)/.test(t))) bad.push(`contents line reads "${r.toc[0]}"`);
+  if (/Corpus Thomisticum|Latin from/.test(all + r.toc.join(' '))) bad.push('Corpus Thomisticum or "Latin from" still shown');
+  if (!r.tr.includes('Smith (1931)') || !r.tr.includes('Wallace (1882)')) bad.push(`translator names read ${r.tr.join(' / ')}`);
+  return { ok: r.heads.length > 0 && !bad.length, n: r.heads.length + r.toc.length, detail: bad.join('; ') || all };
 });
 
 for (const dev of ['1440', 'iPhone 13']) check('D-F12', `D [${dev}]: the edition is printed once: in the Greek column head when both columns show and the heads are shown, else in the note head (phil-1, them-1-p1)`, async () => {
