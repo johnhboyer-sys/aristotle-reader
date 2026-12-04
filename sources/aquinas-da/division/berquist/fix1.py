@@ -18,4 +18,6 @@ F = {
 O = json.load(open('out-1.json'))
 for o in O:
     if o['id'] in F: print(o['id'], o['en'], '→', F[o['id']]); o['en'] = F[o['id']]
+for o in O:  # John: "to the", "generally"
+    if o['en'].startswith('Solution of '): o['en'] = 'Solution to ' + o['en'][12:]
 json.dump(O, open('out-1.json', 'w'), ensure_ascii=False, indent=1)
