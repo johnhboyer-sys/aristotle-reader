@@ -35,11 +35,11 @@ for i, o in enumerate(order):
     o['last'] = min(o['last'], max(n for n in P if P[n]['book'] == bk))
     o['to'] = lines[pos[nxt['from']] - 1] if nxt and pos[nxt['from']] > pos[o['from']] else (o['from'] if nxt else lines[END])
 def bl(n): p = P[n]; return (p['book'], p['lectio'])
-def lname(k): return f'{ROM[k[0]-1]}.{k[1]}'
+def lname(k): return f'Book {ROM[k[0]-1]}, lect. {k[1]}'  # John: I.2, III.13 are kept for Aristotle's chapters
 def rng(a, b): return str(a) if a == b else f'{a}–{b}'
 def lec(o):
     a, b = bl(o['first']), bl(o['last'])
-    return lname(a) if a == b else lname(a) + '–' + (str(b[1]) if a[0] == b[0] else lname(b))
+    return lname(a) if a == b else lname(a) + ('–' + str(b[1]) if a[0] == b[0] else ' – ' + lname(b))
 def ref(o): return f'{lec(o)} · {rng(o["from"], o["to"])} · n. {rng(o["first"], o["last"])}'
 def la(o): return f'<p class="la">n. {o["said"]}: {E(o["la"])}' + (f' <span class="ibi">ibi “{E(o["ibi"])}”</span>' if o.get('ibi') else '') + '</p>'
 def label(depth, i):
