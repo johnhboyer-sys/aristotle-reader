@@ -2,7 +2,9 @@
 n. 179: "dicebant, quod anima erat composita ex omnibus elementis ... philosophus principaliter hic reprobat opinionem suam"; n. 180 "Improbat autem opinionem Empedoclis decem rationibus"."""
 import json, os
 here = os.path.dirname(os.path.abspath(__file__))
-F = {'I.2.2.2.1': 'Objections to Empedocles’s opinion that the soul is composed of all the elements'}
+F = {'I.2.2.2.1': 'Objections to Empedocles’s opinion that the soul is composed of all the elements',
+     # thread 58b5f95d: "against soul as \"self-moving number\"" ("the soul", as in "Objections to the soul as self-moving number" above it)
+     'I.2.2.1.2.1.1': 'Arguments against the soul as “self-moving number”'}
 seen = set()
 for b in (1, 2, 3):
     p = f'{here}/out-{b}.json'; O = json.load(open(p))
