@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aquinas on De anima: lectures</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Sofia+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE work: the commentary reader's own rail, at its real size
+   IDEA Aquinas's fifty-six lectures as the table of contents of the book, the open one showing its division
+   PICTURE the rail itself beside the lecture's text; four settings flipped in place
+   COLOUR the reader's paper, ink and red; a pale band for the rail
+   TYPE Sofia Sans for the rail and labels, Literata for the lecture's text
+   LAYOUT laptop: bar, then rail (320px) and text; phone: text, the rail over it from a Lectures button */
+:root{color-scheme:light;--paper:#fbfbf9;--ink:#141413;--mid:#5d5c57;--faint:#6c6b66;--rule:#d9d8d2;--hair:#e6e5e0;--red:#b42419;--band:#f4f4f1;--ui:"Sofia Sans",system-ui,sans-serif;--rd:Literata,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.4 var(--ui);display:flex;flex-direction:column;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.bar{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;padding:10px max(20px,env(safe-area-inset-left,0px)) 10px;border-bottom:1px solid var(--ink)}
+.bar h1{margin:0;font:700 15px/1.2 var(--ui);letter-spacing:.04em;text-transform:uppercase}
+.open{display:none;font:600 15px/1 var(--ui);border:1px solid var(--ink);padding:10px 14px;min-height:44px}
+.seg{display:flex;gap:4px;align-items:center;margin-left:auto;flex-wrap:wrap}
+.seg span{font-size:13px;color:var(--mid);margin-right:4px}
+.seg button{font:600 14px/1 var(--ui);border:1px solid var(--rule);padding:8px 12px;min-height:40px;min-width:40px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.what{flex-basis:100%;margin:0;font-size:14px;color:var(--mid)}
+.what b{color:var(--ink)}
+.wrap{flex:1;display:flex;overflow:hidden}
+.rail{flex:0 0 320px;overflow-y:auto;background:var(--band);border-right:1px solid var(--hair);padding:6px 0 60px}
+.rail h2{margin:16px 16px 4px;font:600 12px/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.lr{display:grid;grid-template-columns:auto 1fr;column-gap:8px;width:100%;padding:8px 16px;min-height:52px;border-left:3px solid transparent}
+.lr .ln{font-weight:600}
+.lr .lc{color:var(--red);font-weight:600;justify-self:end}
+.lr .ls{grid-column:1/3;color:var(--mid);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lr:hover .ln{color:var(--red)}
+.lr[aria-current=true]{border-left-color:var(--red);background:var(--paper)}
+.dv{list-style:none;margin:0 0 8px;padding:2px 0 8px;background:var(--paper);border-left:3px solid var(--red)}
+.dv li{margin:0}
+.dv button{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:6px;width:100%;padding:5px 14px 5px calc(13px + var(--i,0)*16px);font-size:14px;line-height:1.3;min-height:34px;align-items:baseline}
+.dv .m{color:var(--faint);font-size:12.5px;min-width:1.6em;text-align:right}
+.dv .a button{color:var(--mid);font-size:13px;min-height:30px}
+.dv button[aria-current=true]{color:var(--red);font-weight:600;background:var(--band)}
+.dv button:hover{color:var(--red)}
+.g{display:inline-block;align-self:stretch;width:calc(var(--r)*6px);background:repeating-linear-gradient(to right,var(--rule) 0 1px,transparent 1px 6px)}
+.dv.B button{grid-template-columns:auto minmax(0,1fr);padding-left:13px}
+.dv .pth button{color:var(--mid);font-size:13px;min-height:28px;padding-top:2px;padding-bottom:2px}
+.dv .pth .m{color:var(--faint)}
+.txt{flex:1;overflow-y:auto;padding:28px max(5vw,20px) 80px}
+.col{max-width:680px;margin:0 auto}
+.kick{margin:0;font:600 13px/1.3 var(--ui);color:var(--faint);letter-spacing:.04em;text-transform:uppercase}
+.txt h2{margin:4px 0 6px;font:600 30px/1.15 var(--rd);text-wrap:balance}
+.meta{margin:0 0 6px;font-size:15px;color:var(--mid)}
+.meta b{color:var(--red);font-weight:600}
+.nav{display:flex;justify-content:space-between;gap:10px;margin:14px 0 22px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.nav button{min-height:48px;padding:8px 0;font-weight:600;max-width:48%}
+.nav button span{display:block;font-weight:400;color:var(--mid);font-size:13px}
+.nav .nx{text-align:right;margin-left:auto}
+.head{margin:0 0 26px;padding:14px 0 6px;border-top:1px solid var(--ink)}
+.head .lab{margin:0 0 8px;font:600 12px/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.head ol{list-style:none;margin:0;padding:0}
+.head button{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:6px;padding:4px 0 4px calc(var(--i,0)*18px);font-size:15px;min-height:32px;align-items:baseline;width:100%}
+.head .m{color:var(--faint);font-size:13px;min-width:1.6em;text-align:right}
+.head .a button{color:var(--mid);font-size:14px}
+.head button[aria-current=true]{color:var(--red);font-weight:600}
+.p{margin:0 0 16px;font:400 17.5px/1.6 var(--rd);scroll-margin-top:16px}
+.p .n{font:600 12.5px/1 var(--ui);color:var(--faint);margin-right:6px}
+.p.on .n{color:var(--red)}
+.src{margin:28px 0 0;font-size:13px;color:var(--faint)}
+@media (max-width:760px){
+  .open{display:inline-block}
+  .seg{margin-left:0}
+  .rail{display:none;position:fixed;inset:0;z-index:5;flex:none;padding-top:0}
+  body.ro .rail{display:block}
+  .rail .x{display:flex;position:sticky;top:0;z-index:1;width:100%;min-height:52px;padding:12px 16px;font:600 16px/1.2 var(--ui);color:var(--red);background:var(--band);border-bottom:1px solid var(--hair)}
+  .lr{min-height:56px;scroll-margin-top:56px}
+  .dv button{min-height:44px;font-size:15px}
+  .dv .pth button{min-height:40px}
+  .txt{padding:20px 18px 60px}
+  .txt h2{font-size:25px}
+}
+@media (min-width:761px){.rail .x{display:none}}
+</style></head><body>
+<header class="bar">
+  <button class="open" type="button" id="open">Lectures</button>
+  <h1>Aquinas on De anima</h1>
+  <div class="seg" role="group" aria-label="Setting"><span>Setting</span><button type="button" data-m="A">A</button><button type="button" data-m="B">B</button><button type="button" data-m="C">C</button><button type="button" data-m="D">D</button></div>
+  <p class="what" id="what"></p>
+</header>
+<div class="wrap">
+  <nav class="rail" id="rail" aria-label="Lectures"></nav>
+  <main class="txt" id="txt"></main>
+</div>
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T = s => esc(s).replace(/_(\w+)_/g, '<i>$1</i>');
+const ROM = {1: 'I', 2: 'II', 3: 'III'};
+const WHAT = {
+  A: '<b>A</b> · The division in the rail: a mark for each level, the indent stopping after three steps.',
+  B: '<b>B</b> · The division in the rail: no indent; thin bars at the left count the levels.',
+  C: '<b>C</b> · The division in the rail, as “you are here”: the path above, then the part being read with its neighbours and its parts.',
+  D: '<b>D</b> · The rail lists lectures only; the division of the lecture heads its text.'};
+const SER = [i => ['I','II','III','IV','V','VI','VII','VIII','IX','X'][i], i => String.fromCharCode(65 + i), i => String(i + 1), i => 'abcdefghijklmnopqrstuvwxyz'[i], i => ['i','ii','iii','iv','v','vi','vii','viii','ix','x'][i], i => `(${i + 1})`, i => `(${'abcdefghijklmnopqrstuvwxyz'[i]})`, i => `(${['i','ii','iii','iv','v','vi','vii','viii','ix','x'][i]})`, i => `${i + 1})`, i => `${'abcdefghijklmnopqrstuvwxyz'[i]})`];  // ten marks: a lecture runs at most ten levels
+let L = [], P = [], BY = {}, KIDS = {}, PARA = {}, mode = 'A', cur = null, part = null, rail = document.getElementById('rail'), txt = document.getElementById('txt');
+const key = x => `${x.b}-${x.l}`;
+const inLec = k => P.filter(p => key(p) === k);
+const rng = (a, z) => a === z ? a : `${a}–${a.slice(0, 3) === z.slice(0, 3) ? (a[3] === z[3] ? z.slice(4) : z.slice(3)) : z}`;
+function mark(p, r){ const sib = KIDS[p.p] || [], i = sib.indexOf(p); if (p.a) return ''; const t = SER[r % SER.length](i) || ''; return t.endsWith(')') ? t : t + '.'; }
+function chainIn(id, ps){ const s = new Set(ps.map(p => p.id)), out = []; let x = BY[id]; while (x && s.has(x.id)) { out.unshift(x); x = BY[x.p]; } return out; }
+function row(p, r, cls, ind){
+  const c = part === p.id ? ' aria-current="true"' : '', g = mode === 'B' ? `<span class="g" style="--r:${r}"></span>` : `<span class="m">${mark(p, r)}</span>`;
+  return `<li class="${p.a ? 'a ' : ''}${cls || ''}"><button type="button" data-p="${esc(p.id)}" style="--i:${ind}"${c}>${g}<span>${T(p.en)}</span></button></li>`;
+}
+function division(k, where){
+  const ps = inLec(k); if (!ps.length) return '';
+  const base = Math.min(...ps.map(p => p.d));
+  if (mode === 'C') {
+    const ch = chainIn(part || ps[0].id, ps), on = ch[ch.length - 1], top = ch[0];
+    let h = '';
+    for (const t of ps.filter(p => p.d === base)) {
+      h += row(t, 0, t === top && ch.length > 1 ? 'pth' : '', 0);
+      if (t !== top) continue;
+      ch.slice(1, -1).forEach(x => h += row(x, x.d - base, 'pth', 0));
+      if (on !== top) (KIDS[on.p] || []).filter(s => ps.includes(s)).forEach(s => h += row(s, s.d - base, '', 1));
+      (KIDS[on.id] || []).filter(s => ps.includes(s)).forEach(s => h += row(s, s.d - base, '', on === top ? 1 : 2));
+    }
+    return h;
+  }
+  return ps.map(p => { const r = p.d - base; return row(p, r, '', where === 'head' ? r : mode === 'B' ? 0 : Math.min(r, 3)); }).join('');
+}
+function drawRail(){
+  let h = '<button class="x" type="button" data-close>‹ Back to the lecture</button>';
+  for (const b of [1, 2, 3]) {
+    h += `<h2>Book ${ROM[b]}</h2>`;
+    for (const x of L.filter(x => x.b === b)) {
+      const k = key(x), on = k === cur;
+      h += `<button class="lr" type="button" data-l="${k}"${on ? ' aria-current="true"' : ''}><span class="ln">Lect. ${x.l}</span><span class="lc">De an. ${x.ch}</span><span class="ls">${T(x.subj)}</span></button>`;
+      if (on && mode !== 'D') h += `<ol class="dv ${mode}">${division(k, 'rail')}</ol>`;
+    }
+  }
+  const st = rail.scrollTop; rail.innerHTML = h; rail.scrollTop = st;
+}
+function drawText(){
+  const i = L.findIndex(x => key(x) === cur), x = L[i], pv = L[i - 1], nx = L[i + 1];
+  const nb = (y, cls) => y ? `<button class="${cls}" type="button" data-l="${key(y)}">${cls === 'pv' ? '‹ ' : ''}Lect. ${y.l}${y.b !== x.b ? ', Book ' + ROM[y.b] : ''}${cls === 'nx' ? ' ›' : ''}<span>De an. ${y.ch}</span></button>` : '<span></span>';
+  let h = `<div class="col"><p class="kick">Book ${ROM[x.b]} · Lecture ${x.l}</p><h2>${T(x.subj)}</h2><p class="meta"><b>Aristotle, De anima ${x.ch}</b> · ${esc(rng(x.from, x.to))} · n. ${x.n0}–${x.n1}</p>`;
+  const nav = `<div class="nav">${nb(pv, 'pv')}${nb(nx, 'nx')}</div>`;
+  h += nav;
+  if (mode === 'D') h += `<div class="head"><p class="lab">Division of this lecture</p><ol>${division(cur, 'head')}</ol></div>`;
+  h += (PARA[cur] || []).map(p => `<p class="p" id="n${p.n}" data-n="${p.n}"><span class="n">${p.n}</span>${esc(p.en)}</p>`).join('');
+  h += nav + `<p class="src">English: Foster–Humphries (1951), paragraphs numbered as in Marietti, ed. Pirotta (1959).</p></div>`;
+  txt.innerHTML = h;
+  txt.scrollTop = 0; spy();
+}
+function openLec(k, pid){
+  cur = k; part = pid || (inLec(k)[0] || {}).id || null;
+  if (location.hash.slice(1) !== 'l-' + k) history.replaceState(null, '', '#l-' + k);
+  drawText(); drawRail();
+  const on = rail.querySelector('.lr[aria-current=true]'); if (on) on.scrollIntoView({block: 'start'});
+  if (pid) goPart(pid);
+}
+function goPart(pid){
+  part = pid; const el = document.getElementById('n' + BY[pid].n0);
+  if (el) { lock = Date.now(); el.scrollIntoView({block: 'start'}); }
+  paint();
+}
+function paint(){
+  if (mode === 'C') drawRail(); else rail.querySelectorAll('.dv [data-p]').forEach(b => b.setAttribute('aria-current', b.dataset.p === part));
+  txt.querySelectorAll('.head [data-p]').forEach(b => b.setAttribute('aria-current', b.dataset.p === part));
+  const n0 = part ? BY[part].n0 : 0; txt.querySelectorAll('.p').forEach(p => p.classList.toggle('on', +p.dataset.n === n0));
+}
+let lock = 0, obs = null;
+function spy(){
+  if (obs) obs.disconnect();
+  const ps = inLec(cur);
+  obs = new IntersectionObserver(es => {
+    if (Date.now() - lock < 800) return;
+    const vis = [...txt.querySelectorAll('.p')].filter(p => { const r = p.getBoundingClientRect(), t = txt.getBoundingClientRect(); return r.bottom > t.top + 40 && r.top < t.top + t.height * 0.45; });
+    if (!vis.length) return;
+    const n = +vis[0].dataset.n, here = ps.filter(p => p.n0 <= n).pop();
+    if (here && here.id !== part) { part = here.id; paint(); }
+  }, {root: txt, threshold: [0, 1]});
+  txt.querySelectorAll('.p').forEach(p => obs.observe(p));
+}
+function setMode(m){
+  mode = m; try { localStorage.setItem('rail-mode', m); } catch (e) {}
+  document.querySelectorAll('[data-m]').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
+  document.getElementById('what').innerHTML = WHAT[m];
+  if (cur) { const st = txt.scrollTop; drawText(); txt.scrollTop = st; drawRail(); paint(); }
+}
+document.addEventListener('click', e => {
+  const m = e.target.closest('[data-m]'); if (m) { setMode(m.dataset.m); return; }
+  const l = e.target.closest('[data-l]'); if (l) { document.body.classList.remove('ro'); openLec(l.dataset.l); return; }
+  const p = e.target.closest('[data-p]'); if (p) { document.body.classList.remove('ro'); goPart(p.dataset.p); return; }
+  if (e.target.closest('#open')) { document.body.classList.add('ro'); const on = rail.querySelector('.lr[aria-current=true]'); if (on) on.scrollIntoView({block: 'start'}); return; }
+  if (e.target.closest('[data-close]')) { document.body.classList.remove('ro'); return; }
+});
+fetch('rail.json').then(r => r.json()).then(d => {
+  L = d.lectures; P = d.parts;
+  P.forEach(p => { BY[p.id] = p; (KIDS[p.p] = KIDS[p.p] || []).push(p); });
+  d.paras.forEach(p => (PARA[`${p.b}-${p.l}`] = PARA[`${p.b}-${p.l}`] || []).push(p));
+  let m = 'A'; try { m = localStorage.getItem('rail-mode') || 'A'; } catch (e) {}
+  setMode('ABCD'.includes(m) ? m : 'A');
+  const h = location.hash.match(/^#l-(\d)-(\d+)$/);
+  openLec(h && PARA[`${h[1]}-${h[2]}`] ? `${h[1]}-${h[2]}` : '2-16');
+  addEventListener('hashchange', () => { const g = location.hash.match(/^#l-(\d)-(\d+)$/); if (g && `${g[1]}-${g[2]}` !== cur && PARA[`${g[1]}-${g[2]}`]) openLec(`${g[1]}-${g[2]}`); });
+}).catch(() => { txt.innerHTML = '<p class="col">The lectures could not be loaded.</p>'; });
+}
+</script>
+</body></html>
