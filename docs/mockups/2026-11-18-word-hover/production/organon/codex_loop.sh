@@ -3,7 +3,7 @@
 # "burn through codex and do the reset"). Order: Cat and Int, then APr, then APo.
 # A pass that writes nothing means a spent window: wait 30 minutes and try again.
 # Exits when all are done, or when a pass writes nothing and the board shows Codex's
-# week at 90% or more (time for John's spare reset), or after 60 hours.
+# week at STOP_AT% or more (default 90; time for John's spare reset), or after 60 hours.
 cd "${0:A:h}/../.."   # docs/mockups/2026-11-18-word-hover
 O=production/organon
 n() { ls $O/out | grep -c -- '-codex\.json$' }
@@ -21,7 +21,7 @@ while (( $(date +%s) < end )); do
   if (( after == before )); then
     wk=$(node ~/.claude/usage/report.mjs 2>/dev/null | sed -n 's/^Codex \([0-9]*\)% used.*/\1/p' | head -1)
     echo "[$(date +%H:%M)] nothing written; Codex week ${wk:-?}%"
-    [[ -n $wk ]] && (( wk >= 90 )) && { echo "week spent: ask John for the spare reset"; exit 2 }
+    [[ -n $wk ]] && (( wk >= ${STOP_AT:-90} )) && { echo "week spent: ask John for the spare reset"; exit 2 }
     sleep 1800
   fi
 done
