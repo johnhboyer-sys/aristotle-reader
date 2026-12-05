@@ -38,11 +38,13 @@ Track: the commentary layer's design and its sources (plan in `docs/commentary-l
 
   Five questions were put to him on 2026-12-04. The fifth is ruled: asked in the division page's thread d6f8f333 whether the possessive should apply everywhere, he wrote "yes" (the automatic reply misread it; corrected in the thread on 12-05). Applied by `fix4.py`: 14 headings, "Democritus's opinion", "Refutation of Plato's opinion …"; the division page is now version 13.
 
-  The other four are on a tap page, https://claude.ai/artifact/PpSYNspJGmfi7j5ZECW8Z7 (`rulings.py`). Each form is drawn on the real outline, and his taps save to its db as `rulings/q1`–`q4`; read them with `db_get`, and take no ruling from chat. The questions, with the suggestion marked on the page:
-  1. Other series Aquinas counts (divisions, conclusions, impediments, signs, questions, middle terms, doubts; 18 items in Books II and III) listed like the arguments. He counts each himself ("duas dubitationes", n. 720; "signum huius est duplex", n. 478; "tres divisiones", n. 214). Suggested: A, list them.
-  2. Depth: A every level indented; B every level, the indent stopping at the sixth; C the broad outline stopping at the sixth level, the rest only inside the lectures. Shown on the chain down to voice, 13 levels. Suggested: B.
-  3. The intellective part: A under n. 309, the third of four treatises (as now); B under n. 565, the third part of the section that opens Book III. Suggested: A.
-  4. The count in every heading over a numbered list ("Ten objections to Empedocles …"). Suggested: B, the count. Only the three shown have their count wording drafted.
+  The other four went on a tap page, https://claude.ai/artifact/PpSYNspJGmfi7j5ZECW8Z7 (`rulings.py`; taps in its db, `rulings/q1`–`q4`, read with `db_get`). John ruled three on 2026-12-05:
+  1. **A**: every series Aquinas counts is listed like the arguments. Books II and III already did. Book I had left out n. 10's three ("reducuntur ad tria"), and `fix6.py` adds them, headed "First, about the soul's substance", and so on.
+  3. **A**: the intellective part stays where n. 309 puts it (as now).
+  4. **A**: headings as now. The count is not added to every heading over a list.
+  2. **Open**: the depth (A every level indented; B the indent stopping at the sixth level; C the outline stopping at the sixth level). He asked whether it is only for phones: no. The column is page-width, so desktop suffers too, and C is also about how much the outline says. I offered to draw phone B with desktop A.
+
+  Heading changes from his comments on the tap page: "Objections to Empedocles's opinion that the soul is composed of all the elements" (n. 179–180) and "Arguments against the soul as “self-moving number”" (`fix5.py`). The division page is now at version 16.
 
   After his rulings: apply them, run a cross-family (Grok) read of every heading against its Latin, then the reader.
 - **Sidebar and whole-division views (designs, not built).** John wants the whole division viewable on its own, "like Finder on desktop", with drill-down on a phone. The sidebar is to show every division in the lecture and the divisions around it, indented relative to the lectures before and after. The mock-ups were redrawn on 2026-12-04 from the Berquist division, with the numbered arguments. Their sources are in `docs/mockups/2026-12-04-division-views/` (README there).
