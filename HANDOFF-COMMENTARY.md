@@ -36,12 +36,13 @@ Track: the commentary layer's design and its sources (plan in `docs/commentary-l
 
   All three books are redrawn in `sources/aquinas-da/division/berquist/` (README there; 657 nodes, 567 parts and 89 numbered items; `fix1.py`–`fix3.py` hold his heading rulings; the checks pass). The page is https://claude.ai/artifact/8M9p8EUfBsUcfR5i6SEePe (version 12, built by `page.py`). Book I has been read and commented on by John ("much better now"); II and III are drafts.
 
-  Put to him on 2026-12-04 and still unanswered, each with my recommendation:
-  1. Other numbered series (divisions, conclusions, signs, doubts) listed like the arguments: yes, where Aquinas counts them himself.
-  2. A depth cap: the outline runs to 13 levels against Berquist's 5; cap it at 6.
-  3. Where the intellective part hangs: n. 309 and n. 565 disagree, and I kept n. 309.
-  4. The count in every heading ("Ten objections to Empedocles"): yes.
-  5. The possessive for every opinion ("Democritus's opinion"): yes.
+  Five questions were put to him on 2026-12-04. The fifth is ruled: asked in the division page's thread d6f8f333 whether the possessive should apply everywhere, he wrote "yes" (the automatic reply misread it; corrected in the thread on 12-05). Applied by `fix4.py`: 14 headings, "Democritus's opinion", "Refutation of Plato's opinion …"; the division page is now version 13.
+
+  The other four are on a tap page, https://claude.ai/artifact/PpSYNspJGmfi7j5ZECW8Z7 (`rulings.py`). Each form is drawn on the real outline, and his taps save to its db as `rulings/q1`–`q4`; read them with `db_get`, and take no ruling from chat. The questions, with the suggestion marked on the page:
+  1. Other series Aquinas counts (divisions, conclusions, impediments, signs, questions, middle terms, doubts; 18 items in Books II and III) listed like the arguments. He counts each himself ("duas dubitationes", n. 720; "signum huius est duplex", n. 478; "tres divisiones", n. 214). Suggested: A, list them.
+  2. Depth: A every level indented; B every level, the indent stopping at the sixth; C the broad outline stopping at the sixth level, the rest only inside the lectures. Shown on the chain down to voice, 13 levels. Suggested: B.
+  3. The intellective part: A under n. 309, the third of four treatises (as now); B under n. 565, the third part of the section that opens Book III. Suggested: A.
+  4. The count in every heading over a numbered list ("Ten objections to Empedocles …"). Suggested: B, the count. Only the three shown have their count wording drafted.
 
   After his rulings: apply them, run a cross-family (Grok) read of every heading against its Latin, then the reader.
 - **Sidebar and whole-division views (designs, not built).** John wants the whole division viewable on its own, "like Finder on desktop", with drill-down on a phone. The sidebar is to show every division in the lecture and the divisions around it, indented relative to the lectures before and after. The mock-ups were redrawn on 2026-12-04 from the Berquist division, with the numbered arguments. Their sources are in `docs/mockups/2026-12-04-division-views/` (README there).

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Division: four rulings</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600&display=swap">
+<style>
+/* VOICE work, quiet: a set of proofs sent to the author for his marks
+   IDEA the division page's own outline, set once per option, each a proof he can flip and initial
+   PICTURE the real outline lines, as on the division page, in every form asked about
+   COLOUR white paper, black ink, grey Latin; the reader's red for the chosen proof only
+   TYPE EB Garamond as on the division page; system sans for controls
+   LAYOUT one column of about 70ch; a question, its letters, the proof, the Rule button; phone the same */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#151515,#ececec);--mute:light-dark(#666,#a3a3a3);--line:light-dark(#ddd,#333);--red:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:18px/1.45 "EB Garamond",Georgia,serif;overflow-x:clip;margin:0}
+.band{max-width:820px;margin:0 auto;padding-block:28px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:34px;line-height:1.1;font-weight:600;margin:0 0 6px;text-wrap:balance}
+h2{font-size:24px;font-weight:600;margin:0 0 4px}
+.lede{color:var(--mute);margin:0 0 12px}
+.lq{display:block;font:15px/1.4 system-ui,sans-serif;margin:4px 0}
+section{border-top:1px solid var(--line);padding-top:22px;margin-top:28px;scroll-margin-top:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;font:15px/1.3 system-ui,sans-serif;margin:0 0 12px}
+button{font:15px/1.3 system-ui,sans-serif;min-height:44px;min-width:44px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.tab[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.tab.ruled{border-color:var(--red);color:var(--red)}
+.pic{border:1px solid var(--line);border-radius:8px;padding:14px 16px 16px}
+.pic.ruled{border-color:var(--red)}
+.cap{font-weight:600;margin:0 0 10px}
+ol{list-style:none;margin:0 0 14px;padding:0}
+.broad li{display:grid;grid-template-columns:2.6em 1fr;margin:0 0 8px calc(var(--d)*1.6em)}
+.lab{text-align:right;padding-right:.5em}
+.r{color:var(--mute);font-size:15px}
+.list li.p{margin:12px 0 4px}.list li.p:first-child{margin-top:0}
+.list li.a{margin:0 0 4px 1.2em;padding-left:.7em;border-left:1px dotted var(--mute);font-size:16px}
+.la{color:var(--mute);font:14px/1.35 system-ui,sans-serif;margin:2px 0 0}
+.rule{font-weight:600}
+.rule[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--bg)}
+.got{font:15px/1.3 system-ui,sans-serif;color:var(--red);min-height:1.3em;margin:8px 0 0}
+.note{font:15px/1.4 system-ui,sans-serif;color:var(--mute)}
+@media(max-width:600px){body{font-size:17px}.broad li{margin-left:calc(var(--d)*.8em);grid-template-columns:2.2em 1fr}h1{font-size:28px}}
+</style></head><body>
+<div class="band">
+  <h1>Aquinas’s division of De anima: four rulings</h1>
+  <p class="lede">Each letter shows the outline in that form. Rule saves your choice.</p>
+  <p class="note" id="state"></p>
+{{SECS}}
+</div>
+<script>
+{
+const show = (sec, o) => {
+  sec.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-pressed', t.dataset.o === o));
+  sec.querySelectorAll('.pic').forEach(p => p.hidden = p.dataset.o !== o);
+};
+const mark = (sec, o) => {
+  sec.querySelectorAll('.tab').forEach(t => t.classList.toggle('ruled', t.dataset.o === o));
+  sec.querySelectorAll('.pic').forEach(p => p.classList.toggle('ruled', p.dataset.o === o));
+  sec.querySelectorAll('.rule').forEach(b => b.setAttribute('aria-pressed', b.dataset.o === o));
+  sec.querySelector('.got').textContent = o ? 'Ruled: ' + o : '';
+};
+const secs = [...document.querySelectorAll('section[data-q]')];
+secs.forEach(sec => sec.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => show(sec, t.dataset.o))));
+const state = document.getElementById('state');
+let db = null, busy = {};
+const save = async (sec, o) => {
+  const q = sec.dataset.q;
+  if (!db) { state.textContent = 'Choices cannot be saved in this view.'; return; }
+  if (busy[q]) return;
+  busy[q] = true; const before = sec.querySelector('.got').textContent;
+  sec.querySelector('.got').textContent = 'Saving…';
+  try { await db.doc('rulings/' + q).set({ choice: o, at: new Date().toISOString() }); mark(sec, o); }
+  catch (e) { sec.querySelector('.got').textContent = before + ' Not saved (' + (e && e.code || 'error') + ').'; }
+  busy[q] = false;
+};
+secs.forEach(sec => sec.querySelectorAll('.rule').forEach(b => b.addEventListener('click', () => save(sec, b.dataset.o))));
+const timer = setTimeout(() => { if (!db) state.textContent = 'Saved choices cannot be reached yet.'; }, 10000);
+(async () => {
+  try { db = await (window.claude && window.claude.use ? window.claude.use('db') : null); } catch (e) { db = null; }
+  clearTimeout(timer);
+  if (!db) { state.textContent = 'Choices cannot be saved in this view.'; return; }
+  for (const sec of secs) {
+    try { const s = await db.doc('rulings/' + sec.dataset.q).get(); const d = s.exists ? s.data() : null; if (d && typeof d.choice === 'string') { mark(sec, d.choice); show(sec, d.choice); } }
+    catch (e) { state.textContent = 'Saved choices cannot be read just now.'; }
+  }
+})();
+}
+</script>
+</body></html>
