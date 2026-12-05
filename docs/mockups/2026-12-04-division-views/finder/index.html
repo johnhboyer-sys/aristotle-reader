@@ -1,0 +1,121 @@
+<title>Aquinas’s division of De anima</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Sofia+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE work: a reference instrument inside the reader
+   IDEA an outline of Aquinas's division, with the chosen part's text beside it
+   COLOUR the reader's paper, ink and red; a pale band for the text panel
+   TYPE Sofia Sans for rows and labels, Literata for the panel heading and Aquinas's Latin
+   LAYOUT laptop: title bar, then the outline with the panel on the right; phone: the outline, and the panel over it when a part is chosen */
+:root{color-scheme:light;--paper:#fbfbf9;--ink:#141413;--mid:#5d5c57;--faint:#6c6b66;--rule:#d9d8d2;--hair:#e6e5e0;--red:#b42419;--band:#f4f4f1;--ui:"Sofia Sans",system-ui,sans-serif;--rd:Literata,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.4 var(--ui);display:flex;flex-direction:column;overflow:hidden}
+.bar{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap;padding:14px max(24px,env(safe-area-inset-left,0px)) 12px;border-bottom:1px solid var(--ink)}
+.bar h1{margin:0;font:700 15px/1.2 var(--ui);letter-spacing:.04em;text-transform:uppercase}
+.bar .ed{font-size:13px;color:var(--mid)}
+.seg{display:flex;gap:4px;align-items:center;margin-left:auto}
+.seg span{font-size:12.5px;color:var(--mid);margin-right:4px}
+.seg button{font:600 13px/1 var(--ui);color:var(--ink);background:none;border:1px solid var(--rule);padding:8px 11px;min-height:36px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.wrap{flex:1;display:flex;overflow:hidden}
+.tree{flex:1;overflow-y:auto;padding:10px max(24px,env(safe-area-inset-left,0px)) 60px}
+.tree ul{list-style:none;margin:0;padding:0}
+.tree li li{padding-left:18px;border-left:1px solid var(--hair)}
+.tn{display:grid;grid-template-columns:18px minmax(0,1fr) auto;column-gap:4px;align-items:baseline;padding:4px 0}
+.tn .tw{font:inherit;font-size:12px;color:var(--faint);background:none;border:0;padding:0;width:18px;height:22px;cursor:pointer}
+.tn .tt{font:inherit;color:var(--ink);background:none;border:0;padding:2px 0;text-align:left;cursor:pointer}
+.tn .tt:hover{color:var(--red)}
+.tn .k{font-size:12px;color:var(--faint);white-space:nowrap;padding-left:12px}
+.tn .k i{font-style:normal;color:var(--rule)}
+.tree .d0 > .tn .tt{font:600 18px/1.3 var(--rd)}
+.tree .d1 > .tn .tt{font-weight:600}
+.tn.on{background:var(--band);box-shadow:inset 3px 0 0 var(--red)}
+.tn.on .tt{color:var(--red);font-weight:600}
+.pv{flex:0 0 420px;overflow-y:auto;padding:22px 26px 40px;background:var(--band);border-left:1px solid var(--hair)}
+.pv h2{margin:0 0 4px;font:600 22px/1.25 var(--rd)}
+.pv .meta{margin:0 0 16px;font-size:13px;color:var(--mid)}
+.pv .meta b{color:var(--red);font-weight:600}
+.pv .la{margin:0 0 6px;font:italic 400 16px/1.5 var(--rd)}
+.pv .cite{margin:0 0 18px;font-size:12.5px;color:var(--faint)}
+.pv .gr{margin:0 0 18px;font:400 17px/1.5 var(--rd)}
+.pv .lab{margin:0 0 4px;font:600 11.5px/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--faint)}
+.pv ol{margin:0 0 18px;padding:0;list-style:none}
+.pv ol button{font:inherit;color:var(--ink);background:none;border:0;padding:5px 0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.pv .go{display:inline-block;margin-top:4px;font:600 14px/1 var(--ui);color:var(--ink);padding:12px 16px;border:1px solid var(--ink);text-decoration:none}
+.pv .na{font-size:13px;color:var(--mid)}
+.pv .x{display:none}
+@media (max-width:1000px){ .pv{flex-basis:340px} .tn{grid-template-columns:18px minmax(0,1fr)} .tn .k{grid-column:2;padding-left:0} }
+@media (max-width:760px){
+  .bar{padding:12px 16px 10px}
+  .seg{margin-left:0}
+  .tree{padding:8px 12px 40px}
+  .tree li li{padding-left:12px}
+  .tn .tw{width:22px;height:32px}
+  .tn{grid-template-columns:22px minmax(0,1fr)}
+  .pv{display:none;position:fixed;inset:0;z-index:5;padding:0 16px 32px;border:0}
+  body.pv-open .pv{display:block}
+  .pv .x{display:flex;align-items:center;width:calc(100% + 32px);margin:0 -16px 14px;font:600 15px/1.2 var(--ui);color:var(--ink);background:var(--paper);border:0;border-bottom:1px solid var(--hair);padding:12px 16px;min-height:48px;cursor:pointer;text-align:left;position:sticky;top:0}
+}
+</style>
+<header class="bar"><h1>Aquinas’s division of De anima</h1><span class="ed">Sententia libri De anima · 567 parts, 89 numbered arguments · Latin: Marietti, ed. Pirotta (1959)</span>
+<div class="seg" role="group" aria-label="Open to"><span>Open to</span><button type="button" data-lv="2">2</button><button type="button" data-lv="3">3</button><button type="button" data-lv="4">4</button><button type="button" data-lv="6">6</button><button type="button" data-lv="99">all</button></div></header>
+<div class="wrap">
+<main class="tree" id="tree" aria-label="The whole division, as an outline"></main>
+<aside class="pv" id="pv" aria-label="The chosen part"></aside>
+</div>
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ROM = {1: 'I', 2: 'II', 3: 'III'};
+const T = s => esc(s).replace(/_(\w+)_/g, '<i>$1</i>');   // _word_: a Latin word, in italics
+const rng = (a, z) => a === z ? a : `${a}–${a.slice(0, 3) === z.slice(0, 3) ? (a[3] === z[3] ? z.slice(4) : z.slice(3)) : z}`;
+let N = [], BY = {}, KIDS = {}, cur = null;
+const chain = id => { const out = []; let x = BY[id]; while (x && x.id !== 'W') { out.unshift(x.id); x = BY[x.p]; } return out; };
+function preview(n){
+  const ks = KIDS[n.id] || [];
+  const lec = n.b === n.b1 ? `Book ${ROM[n.b]}, lect. ${n.l}${n.l1 > n.l ? '–' + n.l1 : ''}` : `Book ${ROM[n.b]}, lect. ${n.l} – Book ${ROM[n.b1]}, lect. ${n.l1}`;
+  let h = `<button class="x" type="button" data-close>‹ Back to the outline</button><h2>${T(n.en)}</h2><p class="meta"><b>De an. ${esc(rng(n.from, n.to))}</b> · ${esc(lec)} · n. ${n.n0}${n.n1 > n.n0 ? '–' + n.n1 : ''}</p>`;
+  h += `<p class="lab">Aquinas</p><p class="la" lang="la">${esc(n.la)}</p><p class="cite">n. ${n.said}</p>`;
+  h += `<p class="lab">Aristotle begins</p><p class="gr" lang="grc">${esc(n.gr)} …</p>`;
+  if (ks.length) h += `<p class="lab">Its parts</p><ol>${ks.map(k => `<li><button type="button" data-tt="${esc(k.id)}">${T(k.en)}</button></li>`).join('')}</ol>`;
+  h += n.b === 1 && n.l === 1 ? `<a class="go" href="#">Read in the reader</a>` : `<p class="na">Book ${ROM[n.b]}, lect. ${n.l} is not in this mockup yet.</p>`;
+  return h;
+}
+// the outline: the whole division, each part open or closed; "Open to" sets how many levels stand open
+const OPEN = new Set();
+const DEP = {}; const depthOf = id => DEP[id] != null ? DEP[id] : (DEP[id] = id === 'W' ? -1 : depthOf(BY[id].p) + 1);
+function openTo(lv){ OPEN.clear(); N.forEach(n => { if (depthOf(n.id) < lv) OPEN.add(n.id); }); chain(cur).slice(0, -1).forEach(id => OPEN.add(id)); drawTree(); }
+function branch(n){
+  const ks = KIDS[n.id] || [], open = OPEN.has(n.id), on = n.id === cur;
+  const lec = n.b === n.b1 ? `Book ${ROM[n.b]}, lect. ${n.l}${n.l1 > n.l ? '–' + n.l1 : ''}` : `Book ${ROM[n.b]}, lect. ${n.l} – Book ${ROM[n.b1]}, lect. ${n.l1}`;
+  let h = `<li class="d${depthOf(n.id)}"><div class="tn${on ? ' on' : ''}"><button class="tw" type="button" data-tw="${esc(n.id)}" aria-expanded="${open}" ${ks.length ? '' : 'disabled aria-hidden="true"'}>${ks.length ? (open ? '▾' : '▸') : ''}</button>`
+    + `<button class="tt" type="button" data-tt="${esc(n.id)}"${on ? ' aria-current="true"' : ''}>${T(n.en)}</button><span class="k">${esc(rng(n.from, n.to))} <i>·</i> ${esc(lec)}</span></div>`;
+  if (ks.length && open) h += '<ul>' + ks.map(branch).join('') + '</ul>';
+  return h + '</li>';
+}
+function drawTree(){ document.getElementById('tree').innerHTML = '<ul>' + (KIDS.W || []).map(branch).join('') + '</ul>'; }
+function show(id, fromPanel){
+  cur = id; chain(id).slice(0, -1).forEach(x => OPEN.add(x));
+  if (location.hash.slice(1) !== id.replace(/\./g, '-')) history.replaceState(null, '', '#' + id.replace(/\./g, '-'));
+  drawTree();
+  const pv = document.getElementById('pv'); pv.innerHTML = preview(BY[id]); pv.scrollTop = 0;
+  if (fromPanel) { const on = document.querySelector('.tn.on'); if (on) on.scrollIntoView({ block: 'nearest' }); }
+}
+document.addEventListener('click', e => {
+  const l = e.target.closest('[data-lv]'); if (l) { document.querySelectorAll('[data-lv]').forEach(x => x.setAttribute('aria-pressed', x === l)); openTo(+l.dataset.lv); return; }
+  const w = e.target.closest('[data-tw]'); if (w) { const id = w.dataset.tw; OPEN.has(id) ? OPEN.delete(id) : OPEN.add(id); drawTree(); return; }
+  const t = e.target.closest('[data-tt]'); if (t) { const inPanel = !!t.closest('.pv'); show(t.dataset.tt, inPanel); document.body.classList.add('pv-open'); return; }
+  if (e.target.closest('[data-close]')) { document.body.classList.remove('pv-open'); return; }
+});
+fetch('division.json').then(r => r.json()).then(d => {
+  N = d; N.forEach(n => { BY[n.id] = n; (KIDS[n.p] = KIDS[n.p] || []).push(n); });
+  const want = (location.hash.slice(1) || '').replace(/-/g, '.');
+  cur = BY[want] ? want : (BY['I.1.1'] || N[1]).id;
+  document.querySelector('[data-lv="3"]').setAttribute('aria-pressed', 'true');
+  openTo(3); show(cur, true);
+  addEventListener('hashchange', () => { const w = location.hash.slice(1).replace(/-/g, '.'); if (BY[w] && w !== cur) show(w, true); });
+}).catch(() => { document.getElementById('tree').innerHTML = '<p style="padding:24px">The division could not be loaded.</p>'; });
+}
+</script>

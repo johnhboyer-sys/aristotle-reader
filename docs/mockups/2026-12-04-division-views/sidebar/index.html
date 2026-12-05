@@ -1,0 +1,65 @@
+<title>Aquinas division, as shown</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work
+   IDEA a proof sheet: one note, four settings, flipped in place
+   PICTURE the reader's own screenshot, full width
+   COLOUR white ground, black ink, the reader's red for the current choice
+   TYPE system sans
+   LAYOUT title, option tabs and device tabs on one row, the picture under them; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151515);--ink:light-dark(#111,#eee);--mute:light-dark(#555,#aaa);--red:#b3261e;--line:light-dark(#ddd,#333)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:24px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));max-width:1500px;margin:0 auto}
+h1{font-size:32px;line-height:1.1;letter-spacing:-.02em;margin:0 0 6px}
+.lede{color:var(--mute);margin:0 0 18px;max-width:70ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;margin-bottom:12px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer}
+.seg button[aria-pressed=true]{border-color:var(--red);color:var(--red);font-weight:600;box-shadow:inset 0 -3px 0 var(--red)}
+.seg button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.what{font-size:17px;margin:0 0 14px;max-width:80ch}
+.what b{color:var(--red)}
+figure{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+figure img{display:block;width:100%;height:auto}
+figure.phone{max-width:420px}
+figure.side{max-width:300px}
+</style>
+<div class="band">
+  <h1>Aquinas’s division, as shown</h1>
+  <p class="lede">The sidebar centred on the lecture you are reading: the chain of parts above it, every division inside the lecture (open), and the parts of the lectures before and after (closed). Indent starts from the shallowest part shown. Drawn from the Berquist redraw of all three books, with the numbered arguments listed. Not in the reader yet.</p>
+  <div class="bar">
+    <div class="seg" id="opt" role="group" aria-label="View">
+      <button type="button" data-k="lec-2-16">Book II, lectio 16 (deep)</button>
+      <button type="button" data-k="lec-1-6">Book I, lectio 6 (arguments)</button>
+      <button type="button" data-k="lec-1-1">Book I, lectio 1</button>
+    </div>
+    
+  </div>
+  <p class="what" id="what"></p>
+  <figure id="fig"><img id="img" alt=""></figure>
+</div>
+<script>
+{
+const WHAT = {
+  'lec-2-16': '<b>Book II, lectio 16</b> (sound): its parts sit 12 to 20 levels down in the whole division. Inside the lecture alone they run 9 levels, so the deepest headings wrap to two or three words a line, and the chain above is 11 parts long. A cap on the outline’s depth would cure this at the source; failing that, the sidebar could indent at most 5 steps and show only the last few links of the chain.',
+  'lec-1-6': '<b>Book I, lectio 6</b>: the six arguments that the soul is not moved per se, listed under their part as you asked, with the current one in red.',
+  'lec-1-1': '<b>Book I, lectio 1</b>: shallow, so it reads easily, with lectio 2’s parts closed below it.'
+};
+let k = 'lec-2-16', dev = 'desk';
+const show = () => {
+  document.getElementById('what').innerHTML = WHAT[k];
+  const img = document.getElementById('img');
+  img.src = k + '.png?v=5';
+  img.alt = 'Option ' + k + ', ' + (dev === 'desk' ? 'laptop' : 'phone');
+  document.getElementById('fig').className = 'side';
+  document.querySelectorAll('#opt button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
+  
+};
+document.getElementById('opt').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { k = b.dataset.k; show(); } });
+
+document.addEventListener('keydown', e => { const ks = Object.keys(WHAT), i = ks.indexOf(k); if (e.key === 'ArrowRight') { k = ks[(i + 1) % ks.length]; show(); } if (e.key === 'ArrowLeft') { k = ks[(i + ks.length - 1) % ks.length]; show(); } });
+show();
+}
+</script>

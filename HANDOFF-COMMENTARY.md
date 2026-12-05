@@ -1,6 +1,6 @@
 # Handoff — commentary layer (design, texts and translations)
 
-Track: the commentary layer's design and its sources (plan in `docs/commentary-layer-plan.md`, data model in `docs/commentary-layer-decisions.md`). Branch `claude/charming-pasteur-j0kmh9` (worktree `.claude/worktrees/commentary`); commit and push there only. Last session 2026-12-02 to 12-03.
+Track: the commentary layer's design and its sources (plan in `docs/commentary-layer-plan.md`, data model in `docs/commentary-layer-decisions.md`). Branch `claude/charming-pasteur-j0kmh9` (worktree `.claude/worktrees/commentary`); commit and push there only. Last session 2026-12-02 to 12-05.
 
 ## Where it stands
 
@@ -9,7 +9,7 @@ Track: the commentary layer's design and its sources (plan in `docs/commentary-l
 - **Checks**: `node accept2.js r11 [regex]` in the mockup folder (Playwright; `npx playwright install chromium` if the browser cache was cleared). Every D check passes. B's fail, by design: B waits.
 - **Texts held for De anima 402a1–403a2**: Themistius (paraphrase, CAG V.3 1,11–5,30, 21 parts), Philoponus (CAG XV 21,8–44,17, 27 notes), Simplicius (CAG XI 6,18–15,23, 22 notes), Sophonias (CAG XXIII.1 3,11–7,14, 19 parts; new 2026-12-03), all whole, Greek from the TLG through the Diogenes export (`tools/tlg_notes.py`; raw TLG stays out of the repo), English an AI draft by Opus agents, read against the Greek by Grok, each finding checked against the Greek and logged. These are every De anima commentary the TLG holds. Aquinas: lectio 1 in the reader, Latin (CT) beside Foster–Humphries.
 - **Aquinas whole**: `sources/aquinas-da/` holds the Corpus Thomisticum Latin and Isidore's Foster–Humphries for all 874 of Pirotta's paragraphs, joined in `aquinas-de-anima.json` (README there: how they were matched; Kenny's numbering slips; CT's text is Marietti, ed. Pirotta, Turin 1959).
-- **Aquinas's division of the whole work**: `sources/aquinas-da/division/` (README there). Built by three Opus agents (one a book), joined by Aquinas's own words (n. 31, 309, 350), read part by part by Grok, findings applied or declined in `FIXES.md`. Then John: "This isn't a divisio" of the counted arguments (Aquinas's ten against Empedocles), so `prune.py` drops every counted argument: 652 → 574 parts. **It is not settled** (see Waiting).
+- **Aquinas's division of the whole work**: `sources/aquinas-da/division/` (README there). Built by three Opus agents (one a book), joined by Aquinas's own words (n. 31, 309, 350), read part by part by Grok, findings applied or declined in `FIXES.md`. That first build is superseded by the Berquist redraw in `division/berquist/` (see Waiting).
 
 ## Rulings this session (each logged in NOTES.md or CHANGES.md)
 
@@ -24,9 +24,32 @@ Track: the commentary layer's design and its sources (plan in `docs/commentary-l
 
 ## Waiting on John
 
-- **The division (the next thing).** 2026-12-04 John gave the model, Berquist's division of Aquinas on the Posterior Analytics (Dumb Ox), and the rules: a part only where Aquinas says what Aristotle does ("circa hoc n facit", "primo … secundo …"); both levels, the broad outline and every subdivision in each lectio; numbered arguments listed under their part ("First argument (n. 75)"); objections headed as objections; "Solution to". All three books are redrawn in `sources/aquinas-da/division/berquist/` (README there; 657 nodes), page https://claude.ai/artifact/8M9p8EUfBsUcfR5i6SEePe. Book I was read and commented on by John ("much better now"); II and III are drafts. Open for him: other numbered series (conclusions, signs, doubts) listed like arguments; the outline runs 13 levels deep against Berquist's 5 (cap it?); n. 309 vs n. 565 on where the intellective part hangs; the count in every heading; the possessive everywhere. After his rulings: a Grok read of headings against the Latin, then the reader.
+- **The division (the next thing).** On 2026-12-04 John gave the model: Berquist's division of Aquinas on the Posterior Analytics (Dumb Ox). With it came the rules:
+  - a part exists only where Aquinas says what Aristotle does ("circa hoc n facit", "primo … secundo …");
+  - both levels: the broad outline, and every subdivision in each lectio;
+  - numbered arguments are listed under their part ("First argument (n. 75)");
+  - objections are headed as objections;
+  - "Solution to", never "Solution of";
+  - _simpliciter_ in italics where the Latin has it, never "simply";
+  - Aquinas's own terms, said plainly ("the principle of local motion", not "mover in place");
+  - lectio ranges written "Book I, lect. 3–14" (I.2 and III.13 are kept for Aristotle's chapters).
 
-- **Sidebar and whole-division views (designs, not built).** John: the whole 19-level division viewable as its own expandable view, "like Finder on desktop", drill-down on phone; the sidebar shows all divisions within the lecture and the divisions around it, with indents relative to the lectures before and after. Mock-ups, both redrawn 2026-12-04 from the Berquist division with the numbered arguments: https://claude.ai/artifact/9esG5TdGEPhffmFkpy3vGj (outline + columns, working, version 4), https://claude.ai/artifact/MhHTXqeTKDL1iUtdTotu4s (lecture-centred sidebar pictures for I.1, I.6, and II.16, version 5). II.16 shows why the depth question matters: inside the lecture it runs 9 levels, and the chain above it is 11 parts long. Open: how far the neighbours reach; capping indent inside a deep lecture; shortening the chain above.
+  All three books are redrawn in `sources/aquinas-da/division/berquist/` (README there; 657 nodes, 567 parts and 89 numbered items; `fix1.py`–`fix3.py` hold his heading rulings; the checks pass). The page is https://claude.ai/artifact/8M9p8EUfBsUcfR5i6SEePe (version 12, built by `page.py`). Book I has been read and commented on by John ("much better now"); II and III are drafts.
+
+  Put to him on 2026-12-04 and still unanswered, each with my recommendation:
+  1. Other numbered series (divisions, conclusions, signs, doubts) listed like the arguments: yes, where Aquinas counts them himself.
+  2. A depth cap: the outline runs to 13 levels against Berquist's 5; cap it at 6.
+  3. Where the intellective part hangs: n. 309 and n. 565 disagree, and I kept n. 309.
+  4. The count in every heading ("Ten objections to Empedocles"): yes.
+  5. The possessive for every opinion ("Democritus's opinion"): yes.
+
+  After his rulings: apply them, run a cross-family (Grok) read of every heading against its Latin, then the reader.
+- **Sidebar and whole-division views (designs, not built).** John wants the whole division viewable on its own, "like Finder on desktop", with drill-down on a phone. The sidebar is to show every division in the lecture and the divisions around it, indented relative to the lectures before and after. The mock-ups were redrawn on 2026-12-04 from the Berquist division, with the numbered arguments. Their sources are in `docs/mockups/2026-12-04-division-views/` (README there).
+  - https://claude.ai/artifact/9esG5TdGEPhffmFkpy3vGj is the outline with a side panel, version 8. The Columns view John called "unwieldy" was taken out.
+  - https://claude.ai/artifact/MhHTXqeTKDL1iUtdTotu4s holds the lecture-centred sidebar pictures for Book I lect. 1 and 6 and Book II lect. 16, version 5.
+
+  Book II lect. 16 shows why the depth question matters: inside the lecture it runs 9 levels, and the chain above it is 11 parts long. Still open: how far the neighbours reach, capping the indent inside a deep lecture, and shortening the chain above.
+- **John's threads on the division pages.** The division page has 7 and the Finder has 6. All are answered and applied, and all are left open for him to resolve. The sidebar page has none.
 - Threads still open on the main artifact: bc1f633d (settled by G; resolve when John says), 9322ac92 (settled by the pinned head), e96cecae (done), 00a926ef and 7e2efd77 (B).
 - Print checks when he has the books: Foster–Humphries n. 5 "about things"; Isidore's slips in lectio 1 (n. 4, 7, 11–15); Simplicius CAG XI p. 14, πρὸς πρὸς ὀρεκτόν; Rowan against the 1961 print (other track).
 - Whether to delete the unused Aquinas draft English in the data (my suggestion: delete).

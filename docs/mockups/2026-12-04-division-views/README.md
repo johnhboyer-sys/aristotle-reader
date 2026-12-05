@@ -1,0 +1,6 @@
+# Division views (2026-12-04)
+
+Two mock-ups of Aquinas's division of De anima, both drawn from the Berquist redraw in `sources/aquinas-da/division/berquist/` (`out-1..3.json`, 657 nodes). Neither is in the reader.
+
+- `finder/`: the whole division as an outline, with the chosen part's Latin, the Greek it starts with, its Bekker range, and its parts in a panel beside it; on a phone the panel covers the outline. It is published at https://claude.ai/artifact/9esG5TdGEPhffmFkpy3vGj (version 8) as `index.html` with `division.json`. The Columns view was taken out on 2026-12-04, leaving the outline and panel. `build.py` writes `division.json`. It was run from a scratch folder beside `div2/`, which held `out-N.json`, `bookN.json`, and `greek.txt` (see the berquist README), so set its `S` path before rerunning it. `shot.js` takes Playwright screenshots.
+- `sidebar/`: the sidebar centred on the lecture being read. It shows the chain of parts above the lecture, every part inside it, and the neighbouring lectures' parts closed. The pictures are of Book I lect. 1 and 6 and Book II lect. 16. They are published at https://claude.ai/artifact/MhHTXqeTKDL1iUtdTotu4s (version 5). `gen4.py B L` writes the HTML for one lecture from `../finder/division.json`. The pictures were made by injecting that HTML into the D mock-up (`../2026-11-30-commentary-compare/r11/D/`).
