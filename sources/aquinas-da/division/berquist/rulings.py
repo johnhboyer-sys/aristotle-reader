@@ -73,8 +73,8 @@ L565 = cut(565, 'Dividitur ergo pars ista in partes tres', 'ibi, de parte autem 
 Q = [
  ('q1', 'Other series Aquinas counts', 'Divisions, conclusions, impediments, signs, questions, middle terms, and doubts: 18 items in Books II and III.',
   [('A', 'Listed one by one, like the arguments', q1['A']), ('B', 'Named in the heading only', q1['B'])], 'A', 'list'),
- ('q2', 'How deep the outline is drawn', f'The broad outline runs {deep} levels deep here (Book II, the proper sensibles); Berquist’s runs 5. Shown: the chain down to voice.',
-  [('A', 'Every level, indented', q2['A']), ('B', 'Every level; the indent stops at the sixth', q2['B']), ('C', 'The outline stops at the sixth level; the rest only inside the lectures', q2['C'])], 'B', 'broad'),
+ ('q2', 'How deep the outline is drawn', f'Here the outline runs {deep} levels deep (Book II, the chain down to voice); Berquist’s runs 5. Each level steps right, so on a phone the deepest headings start halfway across. The question: what to do below the sixth level.',
+  [('A', 'As now: every level steps right', q2['A']), ('B', 'Every heading kept; below the sixth level they stop stepping right, and only the letter shows the level', q2['B']), ('C', 'Headings below the sixth level left out of this outline; they appear in each lecture’s own division further down the page', q2['C'])], 'B', 'broad'),
  ('q3', 'Where the intellective part hangs', f'<span class="lq">n. 309: {L309}</span><span class="lq">n. 565: {L565}</span>',
   [('A', 'n. 309: the third of four treatises (as now)', q3['A']), ('B', 'n. 565: the third part of the section that opens Book III', q3['B'])], 'A', 'broad'),
  ('q4', 'The count in the heading', 'Every heading over a numbered list; three shown.',
