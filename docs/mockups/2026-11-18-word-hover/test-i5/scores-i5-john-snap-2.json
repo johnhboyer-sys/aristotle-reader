@@ -29,6 +29,20 @@
    "sup_r": 0.696969696969697
   },
   {
+   "aligner": "GPT-6.2 Sol",
+   "exact": 135,
+   "exact_sup_as_loose": 139,
+   "units": 194,
+   "joins": 40,
+   "multi": 53,
+   "lit_p": 0.9240506329113924,
+   "lit_r": 0.876,
+   "loose_p": 0.6376811594202898,
+   "loose_r": 0.7457627118644068,
+   "sup_p": 0.5846153846153846,
+   "sup_r": 0.5757575757575758
+  },
+  {
    "aligner": "Sonnet 5.5",
    "exact": 152,
    "exact_sup_as_loose": 157,
