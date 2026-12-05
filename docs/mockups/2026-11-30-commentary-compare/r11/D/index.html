@@ -707,7 +707,7 @@ const incipit = s => s ? firstWords(s, 5) : 'No text held';
 // Owner, 2026-12-02: "AI translation (Draft)", and a click says why (every published translation is under copyright)
 const trLabel = () => 'AI translation (Draft)';
 const trBtn = () => `<button type="button" class="tr-ai" data-test="ai-note" aria-haspopup="dialog">${trLabel()}</button>`;
-const AI_NOTE = 'Every published English translation of these commentaries is under copyright, so none can be shown here. This English is a machine translation of the Greek of the edition, made for this reader. It is a draft.';
+const AI_NOTE = 'A draft, translated from the Greek by Claude Opus 5.5 and checked against the Greek by Grok. The published translations are under copyright.';
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 // the full reference, edition included; an editor's name in the citation is dropped when the edition names him
 // the edition as the owner writes it, the year in brackets: CAG XV, ed. Hayduck (1897)
