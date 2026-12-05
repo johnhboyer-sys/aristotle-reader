@@ -1,6 +1,7 @@
 """division.json for the Finder-style mock-up, from the Berquist redraw (div2/out-1..3.json), in reading order."""
 import json, os
-S = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/div2'
+import sys
+S = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/div2'  # the folder holding out-N.json, bookN.json and greek.txt
 O, P = [], {}
 for b in (1, 2, 3):
     O += json.load(open(f'{S}/out-{b}.json'))
