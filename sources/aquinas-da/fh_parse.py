@@ -9,6 +9,7 @@ for b in blocks:
     U = b.upper()
     if re.match(r'^ST\.? THOMAS(.S)? COMMENTARY', U): mode = 'c'; cur = None; continue
     if re.match(r'^(LECTIO|BOOK)\b', U): continue
+    if U == 'TEXT': mode = 'a'; cur = None; continue   # the head of the next section of Aristotle ("TEXT", its lines, its title): not the paragraph before
     if not b.startswith('§') and ARI_END.search(b): mode = 'a'; cur = None; continue
     m = re.match(r'^§\.?\s*(\d+)\s*[.,]\s*(.*)', b)
     if not m and mode == 'c' and cur is not None:   # the next number without the § sign or its stop ("61. Thirdly", "§ 691 With")

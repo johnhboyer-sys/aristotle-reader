@@ -16,6 +16,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 def fix(src, me):
     s = open(os.path.join(here, rnd, src, 'index.html'), encoding='utf-8').read()
     s = s.replace('../../data/commentary.js', 'commentary.js').replace('../../data/lens.js', 'lens.js')
+    s = s.replace('../../data/commentary-2-16.js', 'commentary-2-16.js').replace('../../data/lectures.js', 'lectures.js')
     s = s.replace('../B/index.html', 'compare.html').replace('../D/index.html', 'index.html')
     s = s.replace("prompt('Reference', ref)", "(el.textContent = ref, el.style.whiteSpace = 'normal')")
     # later rounds: show the reference on the focused button instead of prompt(), which the sandbox ignores
@@ -29,4 +30,6 @@ fix('D', 'index.html')
 fix('B', 'compare.html')
 shutil.copy(os.path.join(here, 'data', 'commentary.js'), os.path.join(out, 'commentary.js'))
 shutil.copy(os.path.join(here, 'data', 'lens.js'), os.path.join(out, 'lens.js'))
+# Book II, lect. 16 and the list of all the lectures (tools/lecture_2_16.py), read by D only
+for f in ('commentary-2-16.js', 'lectures.js'): shutil.copy(os.path.join(here, 'data', f), os.path.join(out, f))
 print('ok', sorted(os.listdir(out)))

@@ -122,3 +122,9 @@ Made by `build_refs_s.py` (session scratchpad), with the same checks as the Phil
 
 - commentators.aquinas `edition`: "Sententia libri De anima; Latin from Corpus Thomisticum" → "Sententia libri De anima; Latin: Marietti, ed. Pirotta (1959)" (owner: "Corpus Thomisticum? No. Give the edition." "And "Latin: " not "Latin from ""). Corpus Thomisticum's own head says "Textum Taurini 1959 editum", i.e. Pirotta's Marietti edition, which is why its paragraphs follow Pirotta's numbers; the words are still taken from CT, as sources/aquinas-da/README.md says.
 - aristotle.translations `label`: "Smith" → "Smith (1931)", "Wallace" → "Wallace (1882)" (owner: "add year in parentheses after translator", "year of first pub"). Foster–Humphries is labelled "Foster–Humphries (1951)" in the page.
+
+## 2026-12-05, Book II lect. 16 and the lectures in D's contents
+
+- `commentary-2-16.js` (new, `window.DATA216`, built by `tools/lecture_2_16.py` from the site's DA book-02.json and chapters.json and the Berquist division): Book II, lect. 16 in the shape of commentary.json, for D only. Greek 419b4–33 (Ross); Smith's English placed by line by hand, and the builder checks that the lines give back his text word for word. Aquinas n. 439–450: Latin from Corpus Thomisticum, English Foster–Humphries. Six notes (aq2-16-1…6), one per smallest part. The division comes from Berquist, with the parts in lect. 17–18 greyed, as lect. 1 greys "accid". `tail` gives where lect. 17 starts inside 419b33 (τὸ δὲ κενὸν), so that line is cut. Aquinas only; no Wallace and no Moerbeke.
+- `lectures.js` (new, `window.LECTURES`): the 56 lectures with their chapters, from the lectio-rail mock-up's rail.json. The two lectures held carry their address.
+- The Foster–Humphries English of the last paragraph of 53 lectures ended in the next section's head ("TEXT 419b33-420b5 HEARING. ITS MEDIUM…"). That is fixed at the source (`sources/aquinas-da/fh_parse.py`), and rail.json is rebuilt.
