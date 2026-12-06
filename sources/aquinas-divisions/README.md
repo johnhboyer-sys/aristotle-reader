@@ -10,4 +10,6 @@ The De anima's division is in `../aquinas-da/division/berquist/` and has been ru
 - `grok/`: a second reading by Grok of 275 sampled parts (README there): 86% passed; 34 headings changed, through `grok/fixes.json`.
 - `assemble.py` → `<Work>.json`, one tree per work: the files joined, root heading, the fixes, Bekker references, then `check.py` on the whole. `page.py` + `page-template.html` → `page/` (not tracked), the review page https://claude.ai/artifact/5KLBDqELVpNqF6ex3VAZy9.
 
+- `review/`: Fable's review of every part, 432 findings for the owner to rule on (README there).
+
 Not yet read by the owner.

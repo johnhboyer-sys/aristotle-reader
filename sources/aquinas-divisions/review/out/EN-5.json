@@ -1,0 +1,143 @@
+{
+ "chunk": "EN-5",
+ "parts_read": 485,
+ "lectiones_read": 30,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "9.12.12",
+   "la": "Deinde cum dicit: politice quidem igitur et cetera, ostendit secundum quam amicitiam dicuntur aliqui esse amici multorum",
+   "finding": "Aquinas marks a further part with \"cum dicit\" and its own cue, after the proof by experience; the draft has no part for it, so 9.12.12 falls under \"Proof by experience\".",
+   "proposed": "Add a part, said=first=9.12.12, ibi \"politice quidem igitur\", heading \"The friendship by which some are friends of many: political friendship\". Parent: E3:2.2.2.2.2.2.3.2.2.1.2.3 (the solution for friends by virtue), as its third child after \"Proof by experience\"; Aquinas does not number it, so it could instead be a fourth child of the solution, E3:2.2.2.2.2.2.3.2.2.1.2."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E3:2.2.2.2.2.2.3.2.2.2.3.2.3",
+   "key": "9.13.13",
+   "la": "Deinde cum dicit propter quod videbitur et cetera, infert quoddam corollarium ex dictis, continens in se quaedam documenta moralia",
+   "finding": "The draft gives this part no cue (ibi null) because 9.13.4 announces it without one, but Aquinas gives the cue where the part begins.",
+   "proposed": "ibi \"propter quod videbitur\"; said=9.13.13, la \"infert quoddam corollarium ex dictis, continens in se quaedam documenta moralia\" (first stays 9.13.13)."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E3:2.3.1.1.2.1.2.1.2.2",
+   "key": "10.2.15",
+   "la": "Deinde cum dicit: non videtur autem et cetera, ostendit quomodo obviabant rationi quae sumebatur ex parte tristitiae",
+   "finding": "The cue \"videtur autem\" is 10.2.11's clipped form of the lemma; where the part begins Aquinas quotes it as \"non videtur autem\". As drafted the cue is the same as that of the part at 10.2.7 (\"videtur autem\", the defect of Eudoxus's second argument) and would anchor to the wrong line of the text.",
+   "proposed": "ibi \"non videtur autem\"; said=10.2.15, la \"ostendit quomodo obviabant rationi quae sumebatur ex parte tristitiae\"."
+  },
+  {
+   "kind": "LIST",
+   "id": "E3:2.2.2.2.2.2.3.2.1.1.2.2",
+   "key": "9.8.5",
+   "la": "Secundo ibi: et reliqua et cetera, inducit pro hac parte id quod dictum est",
+   "finding": "The three listed \"arguments\" are not a counted series: Aquinas neither counts them nor calls them rationes, but says what is brought in at each cue (9.8.4 \"Primo quidem, quia sicut communiter homines dicunt\"; 9.8.5; 9.8.6 \"inducit ad idem quaedam proverbia\"). The same form is made parts for the other side (9.8.2-3) and at 9.10.2-3 (reason, proverb).",
+   "proposed": "Three parts under E3:2.2.2.2.2.2.3.2.1.1.2.2, keeping said, first, and ibi: \"The common saying that one should most love one's greatest friend\" (9.8.4); \"The marks of a friend as found most in a man toward himself\" (9.8.5); \"Proverbs agreeing that a man is most a friend to himself\" (9.8.6)."
+  },
+  {
+   "kind": "LIST",
+   "id": "E3:2.3.1.2.2.3.1",
+   "key": "10.10.4",
+   "la": "Secundo vero, ponit signa excellentiae intellectus per comparationem ad superiora",
+   "finding": "Settles the drafter's doubt: this is not a counted series of two signs. Aquinas says \"signa quaedam\" (10.10.2) and divides them by primo and secundo according to what the intellect is compared with; the second member is itself several signs (\"signa\"), so \"Second sign\" misstates it.",
+   "proposed": "Two parts under E3:2.3.1.2.2.3.1 in place of the listed members: \"Signs of the intellect's excellence from what is below the intellect\" (said=first=10.10.3); \"Signs of the intellect's excellence from what is above the intellect: divine things\" (said=first=10.10.4)."
+  },
+  {
+   "kind": "BROAD",
+   "id": "E3:2.3.1.2.2.3.2.1.1.2",
+   "key": "10.10.7",
+   "la": "Primo ostendit, quod felicitas consistit in operatione speculativa. Secundo ostendit qualiter se habeat ad hominem, ibi: talis autem utique erit et cetera",
+   "finding": "The broad outline goes inside lectio 11 (10.11.8) for a part of six paragraphs, the lowest of four two-member divisions announced together in 10.10.7; no major part begins there, and its broad sibling (E3:2.3.1.2.2.3.2.1.1.1) ends mid-lecture at 10.11.7 for the same reason.",
+   "proposed": "Make E3:2.3.1.2.2.3.2.1.1.1 and E3:2.3.1.2.2.3.2.1.1.2 parts, not broad; the broad leaf is E3:2.3.1.2.2.3.2.1.1, \"Perfect happiness as consisting in speculation\", X.10-11."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.3.1.1.2.1.1.3.2.1",
+   "key": "9.3.7",
+   "la": "Et primo proponit quaestionem: utrum scilicet homo statim debeat dissolvere amicitiam ad eum qui factus est malus",
+   "finding": "\"The question whether it is to be dissolved at once\": a pronoun without its noun; the heading cannot stand alone.",
+   "proposed": "\"The question whether friendship with one turned wicked is to be dissolved at once\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.3.1.2.2.3.2",
+   "key": "9.7.2",
+   "la": "movet super hoc quaestionem. Et dicit, quod hoc quod dictum est habet quaestionem, quia videtur praeter rationem contingere",
+   "finding": "\"The question how this can be, against reason\": \"this\" has no noun, and Aquinas says the fact seems to happen against reason, not that the question asks how it can be.",
+   "proposed": "\"The question about benefactors loving more: that it seems against reason\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.3.2.1.2.3.1",
+   "key": "9.10.8",
+   "la": "Et primo ostendit, quomodo verum dicant qui negant felicem indigere amicis. Secundo quomodo dicant falsum",
+   "finding": "\"How those who deny it speak truly\" and its sibling E3:2.2.2.2.2.2.3.2.1.2.3.2 \"How they speak falsely\" carry pronouns without their nouns (\"it\", \"they\").",
+   "proposed": "\"How those who deny that the happy man needs friends speak truly: no need of useful or pleasant friends\"; sibling: \"How those who deny that the happy man needs friends speak falsely: need of friends for virtue\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.3.2.1.2.2.2.2.2",
+   "key": "9.10.6",
+   "la": "concludit ex praemissis quamdam dubitationem",
+   "finding": "\"A doubt concluded from it\": a pronoun without its noun.",
+   "proposed": "\"A doubt concluded from the second argument: whether friends are needed more in good fortune or in bad\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.3.1.2.2.1.2.2.1.1",
+   "key": "9.5.7",
+   "la": "Primo ponit quod intendit. Et dicit, quod benevolentia per diuturnitatem et consuetudinem non perducitur ad veram speciem amicitiae, quae est propter utile aut delectabile",
+   "finding": "The bare heading \"Statement\" names no matter and cannot stand alone; its sibling E3:2.2.2.2.2.2.3.1.2.2.1.2.2.1.2, \"Proof: no benevolence in those friendships\", has \"those\" without its noun.",
+   "proposed": "\"Statement that benevolence does not lead to friendship for the useful or the pleasant\"; sibling: \"Proof: no place for benevolence in friendships for the useful or the pleasant\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.3.2.3.2.2.1",
+   "key": "10.16.16",
+   "la": "Et primo ostendit hoc sibi imminere. Et dicit, quod ex quo priores, id est sapientes, qui ante ipsum fuerunt, reliquerunt non bene perscrutatum illud, quod pertinet ad legis positionem",
+   "finding": "\"The task as falling to him\": \"him\" is Aristotle, a pronoun without its noun, and \"the task\" is not named.",
+   "proposed": "\"The need to treat legislation, left unexamined by earlier men\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.3.1.1.2.2.2.2.1.1.2",
+   "key": "10.7.1",
+   "la": "Primo ostendit per rationem, quod delectationes differunt specie secundum differentiam operationum. Secundo manifestat idem per signa",
+   "finding": "\"The same shown by signs\": \"the same\" stands for a noun the heading does not give, and the heading is not parallel to its sibling \"Proof by argument that pleasures differ in species as operations do\".",
+   "proposed": "\"Proof by signs that pleasures differ in species as operations do\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.3.1.2.1.2.1.3",
+   "key": "9.4.6",
+   "la": "Tertio manifestat principale propositum, ibi, iste enim et cetera",
+   "finding": "\"The principal point made plain\" is a vague heading that does not say what the point is; the first sibling names it (\"Statement: the works of friendship as belonging to the virtuous man toward himself\").",
+   "proposed": "\"Explanation: each work of friendship as belonging to the virtuous man toward himself\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.3.1.1.2.1.2",
+   "key": "9.3.1",
+   "la": "Secundo de dissolutione amicitiae ad eos qui in eodem statu permanent",
+   "finding": "\"Dissolution of friendship when one friend stays as he was and the other grows in virtue\" says more than Aquinas announces (the growth in virtue comes from 9.3.9) and is not parallel to its sibling \"Dissolution of friendship with those changed from their former condition\".",
+   "proposed": "\"Dissolution of friendship with those who remain in the same state\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.3.1.2.2.3.1",
+   "key": "10.10.1",
+   "la": "hic incipit ostendere cuius virtutis sit operatio. Et primo ostendit hoc in generali. Secundo in speciali",
+   "finding": "\"Happiness in general: the operation of the best virtue\" (and the sibling E3:2.3.1.2.2.3.2, \"Happiness in particular: …\") misrenders the Latin: what is shown in general and in particular is the virtue whose operation happiness is, not happiness. The children drop the parent's word (\"The virtue whose operation happiness is\").",
+   "proposed": "\"The virtue whose operation happiness is, in general: the best virtue\"; sibling: \"The virtue whose operation happiness is, in particular: speculative virtue\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.3.1.2.2.1.1.1",
+   "key": "9.5.1",
+   "la": "Primo ostendit quod benevolentia non est amicitia, quae significatur per modum habitus. Secundo, quod non est amatio, quae significatur per modum passionis",
+   "finding": "In \"Benevolence as not friendship, signified as a habit\" (and the sibling E3:2.2.2.2.2.2.3.1.2.2.1.1.2, \"Benevolence as not love, signified as a passion\") the participle reads as said of benevolence; in the Latin it is friendship that is signified as a habit and amatio as a passion.",
+   "proposed": "\"Benevolence as not friendship, which is signified as a habit\"; sibling: \"Benevolence as not love, which is signified as a passion\""
+  }
+ ]
+}

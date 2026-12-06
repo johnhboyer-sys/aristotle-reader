@@ -1,0 +1,247 @@
+{
+ "chunk": "Cael-2",
+ "parts_read": 396,
+ "lectiones_read": 36,
+ "findings": [
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.1.1.2.2.2",
+   "key": "2.1.5",
+   "la": "secundo quantum ad qualitatem motus eius",
+   "finding": "\"Its\" stands without its noun (rule 3): the heading does not say whose motion.",
+   "proposed": "Quality of the motion of the heaven: without labor"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.1.2.1.2",
+   "key": "2.2.1",
+   "la": "secundo secundum opinionem propriam",
+   "finding": "The heading names \"Aristotle\" (rule 3), and in the broad outline.",
+   "proposed": "Parts of the heaven by position, according to the truth (Aquinas: secundum opinionem propriam, against secundum opinionem aliorum)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.1.2.1.1.2.1.2.1",
+   "key": "2.2.4",
+   "la": "ostendit ordinem dictorum principiorum dupliciter. Primo quidem ex parte ipsarum dimensionum",
+   "finding": "\"Their\" stands without its noun (rule 3); the child should keep the parent's term.",
+   "proposed": "Order of the principles of position, from the dimensions"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.1.2.1.1.2.1.2.2",
+   "key": "2.2.5",
+   "la": "probat idem ex parte motuum",
+   "finding": "\"Their\" stands without its noun (rule 3).",
+   "proposed": "Order of the principles of position, from the motions"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.1.2.1.1.2.3",
+   "key": "2.2.8",
+   "la": "ostendit Pythagoricos male attribuisse caelo huiusmodi differentias",
+   "finding": "\"These differences\" needs the text to be understood (rule 7); the siblings say \"principles of position\".",
+   "proposed": "Faults of the Pythagoreans in attributing differences of position to the heaven"
+  },
+  {
+   "kind": "LIST",
+   "id": "2.2.1.1.1.2.1.1.2.3.1",
+   "key": "2.2.8",
+   "la": "et hoc tribus modis, qui ex superioribus accipi possunt",
+   "finding": "Aquinas counts three ways (\"Primus autem modus est\", \"Secundum modum ponit ibi\", \"Tertium modum ponit ibi\"); the draft makes them three parts headed \"First fault: …\" (also 2.2.1.1.1.2.1.1.2.3.2 and .3). Rule 2 lists a counted series under his word.",
+   "proposed": "Listed members \"First way\", \"Second way\", \"Third way\" under 2.2.1.1.1.2.1.1.2.3. The second way holds four listed arguments, and check.py forbids children under a listed member: the owner must rule whether a member with its own subparts stays a part."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.3.5",
+   "la": "excludit duas obiectiones: et primo ponit eas. Quarum prima talis est",
+   "finding": "Two counted objections (\"Quarum prima talis est\", \"Secunda obiectio est\") are not listed; the draft has only the part that states them.",
+   "proposed": "Under 2.2.1.1.1.2.1.2.1.2.1 list \"First objection\" and \"Second objection\" (both in 2.3.5; Aquinas gives no cue)."
+  },
+  {
+   "kind": "PLACE",
+   "id": "2.2.1.1.1.2.1.2.2.1",
+   "key": "2.3.8",
+   "la": "Et primo proponit quod intendit",
+   "finding": "The part's la quotes the sentence that announces its parent (\"ostendit secundum quam dimensionem caeli attendatur sursum et deorsum\"), not the words that announce the part. The same slip at 2.2.1.2.1.1.2.1 (2.10.2, \"Et primo proponit quod intendit\"), 2.2.1.2.1.2.2.1.2.1 (2.14.2, \"Et primo ostendit quomodo probabant quod corpora caelestia suo motu faciunt magnum sonum\"), and 2.2.2.2.2.1.1.1.3.3.2.1 (2.26.5, \"Et primo proponit ipsam\").",
+   "proposed": "la: \"Et primo proponit quod intendit\"; and the quoted words for the other three."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.4.7",
+   "la": "Secundo ibi: contrariorum enim et cetera, probat hoc duabus rationibus",
+   "finding": "Inside the third conditional Aquinas divides (\"Et primo proponit quod intendit\"; \"Secundo ibi: contrariorum enim\") and counts two arguments (2.4.8: \"Secundam rationem ponit ibi: et privatione\"). The draft has the conditional as a bare listed member.",
+   "proposed": "Under the third conditional (2.2.1.1.1.2.2.3.1.a3): \"Statement: if there is earth, there is fire\" (2.4.7) and \"Proof that if there is earth there is fire\" (2.4.7, cue contrariorum enim), with \"First argument\" (2.4.7) and \"Second argument\" (2.4.8, cue et privatione) listed."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.4.10",
+   "la": "Quod quidem probat duplici ratione. Quarum prima est",
+   "finding": "Two counted arguments for the fifth conditional are not listed (2.4.11: \"Secundam rationem ponit ibi: adhuc autem\").",
+   "proposed": "Under the fifth conditional (2.2.1.1.1.2.2.3.1.a5) list \"First argument\" (2.4.10) and \"Second argument\" (2.4.11, cue adhuc autem)."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.2.1.1.2.2.2.1",
+   "key": "2.8.3",
+   "la": "probat propositum quatuor rationibus. Quarum prima sumitur ex ipsa forma motus circularis",
+   "finding": "Four counted arguments for one conclusion are made four parts with describing headings (2.2.1.1.2.2.2.1 to .4), not listed members (rule 2). The cause seems to be that the fourth has three announced subparts and check.py forbids children under a listed member.",
+   "proposed": "\"First argument\" … \"Fourth argument\", listed, under \"Proof that the heaven moves regularly\"; the fourth keeps its three subparts if the owner allows a listed member to hold parts."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.2",
+   "key": "2.10.5",
+   "la": "ostendit hoc etiam esse consonum aliqualiter dictis aliorum",
+   "finding": "\"This\" stands without its noun (rule 3).",
+   "proposed": "Agreement of others' sayings that the stars are of the nature of their spheres"
+  },
+  {
+   "kind": "LIST",
+   "id": "2.2.1.2.1.2.1.1",
+   "key": "2.11.1",
+   "la": "ostendit stellas non per se moveri, sed deferri eas motu orbium, tribus rationibus",
+   "finding": "Three counted arguments for one conclusion are made parts with describing headings (2.2.1.2.1.2.1.1, .2, .3, in lectiones 11, 12, 13), not listed members (rule 2). The first two have announced subparts, which check.py forbids under a listed member.",
+   "proposed": "\"First argument\", \"Second argument\", \"Third argument\", listed, under 2.2.1.2.1.2.1; subparts kept if the owner allows it."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.11.4",
+   "la": "ostendit hoc esse irrationabile, ut supposuerat, cum dicit: non est autem et cetera",
+   "finding": "Inside the second member (2.11.3) Aquinas marks a second step with its cue; the draft has no part for it.",
+   "proposed": "Under 2.2.1.2.1.2.1.1.2: \"The consequence: star and circle of the same speed\" (2.11.3) and \"Unreasonableness of the same speed in star and circle\" (2.11.4, cue non est autem)."
+  },
+  {
+   "kind": "NESTING",
+   "id": "2.2.1.2.1.2.1.2.3",
+   "key": "2.12.4",
+   "la": "Deinde ostendit quod neutro horum motuum causetur motus qui in eis videtur. Et primo ostendit quod motus qui in stellis videtur, non sit motus circumgyrationis",
+   "finding": "The third step of the argument is \"neither motion\", and it has two members: \"Et primo\" spinning (2.12.4), \"Deinde\" rolling (2.12.8). The draft gives the third step's la to a part headed for spinning alone, and makes rolling (2.2.1.2.1.2.1.2.4) its sibling.",
+   "proposed": "2.2.1.2.1.2.1.2.3 \"Neither motion as the motion seen in the stars\" (2.12.4), with children \"The motion seen in the stars as not spinning\" (2.12.4, la \"Et primo ostendit quod motus qui in stellis videtur, non sit motus circumgyrationis\") and \"The stars as not moved by rolling\" (2.12.8, now 2.2.1.2.1.2.1.2.4)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.4.2.1",
+   "key": "2.16.5",
+   "la": "primo quidem per ea quae communiter ab omnibus considerantur",
+   "finding": "The two siblings are divided by the source of the evidence (what all observe; astronomers' observations, 2.16.8 \"per astrologicas observationes\"), and the headings give only the matter (rule 4).",
+   "proposed": "From what all commonly observe: the figures of the waxing and waning moon; and for 2.2.1.2.1.4.2.2, From astronomical observations: the crescent eclipses of the sun"
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.17.6",
+   "la": "Secundo, cum dicit: similiter autem et cetera, manifestat ordinem planetarum quantum ad alia, per ea quae alii viderunt",
+   "finding": "Aquinas divides the proof in two (\"Et primo quidem probat hoc quantum ad aliquid, per id quod ipse viderat\"; \"Secundo, cum dicit: similiter autem\"); the draft has no parts under 2.2.1.2.2.1.2.1.2.",
+   "proposed": "Under 2.2.1.2.2.1.2.1.2: \"Order of some planets, from the moon seen to pass under Mars\" (2.17.6) and \"Order of the other planets, from others' observations\" (2.17.6, cue similiter autem)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.18.3",
+   "la": "Secundo, ibi: et iterum et cetera, exemplificat quantum ad id quod dixit, multoties",
+   "finding": "Aquinas divides the example in two (\"Et primo quantum ad hoc quod dixit multa\"; \"Secundo, ibi: et iterum\"); the draft has no parts under 2.2.1.2.2.2.1.2.1.2.1.3.",
+   "proposed": "Under 2.2.1.2.2.2.1.2.1.2.1.3: \"Example as to many things\" (2.18.3) and \"Example as to many times\" (2.18.3, cue et iterum)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.2.2.1.1.2.1.2",
+   "key": "2.21.3",
+   "la": "inducit eius quod ultimo dictum est probationem, secundum eos",
+   "finding": "\"It\" stands without its noun (rule 3); what is proved is the last thing said, that many earthy bodies move about the middle unseen.",
+   "proposed": "The Pythagoreans' proof of many earths moved about the middle: the eclipses of the moon"
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.21.7",
+   "la": "Hoc autem argumentum excludit ibi: non attendentes et cetera",
+   "finding": "Aquinas marks with its cue the place where the first argument for the flat earth is excluded; the draft has no part for it.",
+   "proposed": "\"Exclusion of the first argument\" (2.21.7, cue non attendentes), after the first argument under 2.2.2.2.1.1.3.2."
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.2.2.2.1.2.3.2",
+   "key": "2.22.4",
+   "la": "ponit quinque solutiones praedictae dubitationis. Secunda incipit ibi: hi autem in aqua et cetera",
+   "finding": "Five counted solutions (rule 2 names solutions) are made five broad nodes, so the broad outline goes inside lectio 22 at 2.22.4 and 2.22.6, where one of five solutions begins and no major part.",
+   "proposed": "Broad leaf: \"False reasons given for the earth's rest\" (II.22–25). The five solutions not broad, headed by place and his word (\"First solution\" …), each keeping its statement and refutation if the owner allows a listed member to hold parts."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.2.2.2.2.1.1.1.3.1",
+   "key": "2.26.2",
+   "la": "ostendit quod impossibile est terram sic moveri, quatuor rationibus. In quarum prima",
+   "finding": "Four counted arguments for one conclusion are made parts with describing headings (2.2.2.2.2.1.1.1.3.1 to .4), not listed members (rule 2). The third has announced subparts, which check.py forbids under a listed member.",
+   "proposed": "\"First argument\" … \"Fourth argument\", listed, under \"Proof that the earth cannot be moved\"; the third keeps its subparts if the owner allows it."
+  },
+  {
+   "kind": "PLACE",
+   "id": "2.2.2.2.2.1.1.1.3.3.3",
+   "key": "2.26.7",
+   "la": "Deinde cum dicit: manifestum igitur et cetera, concludit propositum",
+   "finding": "The draft gives this part no cue (said 2.26.4, ibi null), but Aquinas gives one where the part begins.",
+   "proposed": "said 2.26.7, la \"concludit propositum\", ibi \"manifestum igitur\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.26.7",
+   "la": "Et infert duas conclusiones. Quarum prima est quod terra sit in medio mundi",
+   "finding": "Two counted conclusions (\"Quarum prima est\", \"Secunda conclusio est quod terra sit immobilis\") are not listed, and the heading of 2.2.2.2.2.1.1.1.3.3.3 (\"Conclusion: the earth not moved in the middle\") names only the second.",
+   "proposed": "Head 2.2.2.2.2.1.1.1.3.3.3 \"Two conclusions: the earth in the middle of the world, and immovable\"; list \"First conclusion\" and \"Second conclusion\" under it (both in 2.26.7)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.2.2.2.2.1.2",
+   "key": "2.27.1",
+   "la": "secundo ex figura motus ipsius",
+   "finding": "\"Its\" stands without its noun (rule 3), and the sibling says \"of the earth\" (rule 4).",
+   "proposed": "From the figure of the motion of the earth: heavy bodies falling at like angles"
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.27.7",
+   "la": "Secundo ponit solutionem, ibi: videre autem et cetera",
+   "finding": "Inside the second objection Aquinas divides (2.27.6 \"Et primo ponit ipsam obviationem\"; 2.27.7 \"Secundo ponit solutionem, ibi: videre autem\"); the draft has the objection as a bare listed member.",
+   "proposed": "Under the second objection (2.2.2.2.2.2.1.1.3.a2): \"The second objection stated\" (2.27.6) and \"Solution to the second objection\" (2.27.7, cue videre autem)."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.3.2.1.1.1.2.1.2.2.2.1",
+   "key": "3.3.6",
+   "la": "ponit speciales rationes ad improbandum positionem praedictam. Circa quarum primam duo facit",
+   "finding": "Five numbered arguments against one position (3.4.1 \"hic ponit secundam rationem\", then tertiam, quartam, quintam) are made parts with describing headings (2.3.2.1.1.1.2.1.2.2.2.1 to .5), not listed members (rule 2). The first has announced subparts, which check.py forbids under a listed member.",
+   "proposed": "\"First argument\" … \"Fifth argument\", listed, under \"Special arguments\"; the first keeps its subparts if the owner allows it."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.3.2.1.1.2.1.1.1.2",
+   "key": "3.5.2",
+   "la": "probat propositum duabus rationibus",
+   "finding": "The heading is word for word its parent's (2.3.2.1.1.2.1.1.1, \"Proof that natural bodies have natural motions\"), so the two cannot be told apart in a list (rule 7).",
+   "proposed": "Two arguments that natural bodies have natural motions"
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.3.2.1.1.2.1.1.2",
+   "key": "3.5.1",
+   "la": "secundo improbat quorundam philosophorum opiniones, circa hoc errantium, ibi: propter quod et Leucippo et cetera",
+   "finding": "This is marked broad though it begins inside lectio 5 (3.5.4) as the second half of a two-part division whose first half (2.3.2.1.1.2.1.1.1) is not broad; no major part begins there, and the broad outline shows it as an only child.",
+   "proposed": "broad: false. The broad leaf is its parent, \"Natural bodies as having natural motions\" (III.5–6)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.8.6",
+   "la": "Circa primum, ponit tres partes definitionis elementi. Quarum prima est",
+   "finding": "Three counted parts of the definition (\"Quarum prima est\", \"Secunda particula est\", \"Tertia particula est\") are not listed.",
+   "proposed": "Under 2.3.2.1.2.2.2.1.1 list \"First part\", \"Second part\", \"Third part\" (all in 3.8.6; Aquinas gives no cue)."
+  }
+ ]
+}

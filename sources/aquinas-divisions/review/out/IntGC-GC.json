@@ -1,0 +1,119 @@
+{
+ "chunk": "IntGC-GC",
+ "parts_read": 217,
+ "lectiones_read": 18,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.1.2",
+   "la": "secundo determinat de generatione et corruptione elementorum, et hoc in secundo libro, qui incipit ibi: de mixtione quidem igitur et cetera. Prima pars dividitur in duas: in prima determinat de generatione et corruptione in communi, et aliis motibus consequentibus; in secunda determinat de quibusdam quae ad hoc requiruntur, ibi: quoniam autem primum oportet de materia et cetera",
+   "finding": "Two major parts announced here have no node: the second part of the work (the elements) and the second part of 2.1 (what generation in common requires). Aquinas's text ends at I.17 before either, so the broad outline runs 2 > 2.1 > 2.1.1 as one-child chains, and the \"in themselves\" of 2.1.1 answers to a sibling that is not there.",
+   "proposed": "Add two broad parts, said 1.1.2, marked as announced and not expounded. Under 2: \"Generation and corruption of the elements\" (ibi: de mixtione quidem igitur). Under 2.1: \"What generation and corruption in common require\" (ibi: quoniam autem primum oportet de materia)."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.1.1.1.3.1.a1",
+   "key": "1.1.7",
+   "la": "Secundo ibi: hic quidem et cetera, ponit differentiam Anaxagorae a Democrito et Leucippo",
+   "finding": "The three differences are divided as parts of the text (\"et primo Empedoclis ad omnes alios\" 1.1.6, \"Secundo ibi ...\", \"Tertio ibi: contrarie autem ..., ponit differentiam Anaxagorae ab Empedocle\" 1.1.8), each with its cue and its own matter. Aquinas does not count them as a series, and \"First difference\" hides who is set against whom.",
+   "proposed": "Make a1 to a3 parts of 2.1.1.1.3.1: \"Difference of Empedocles from all the others\", \"Difference of Anaxagoras from Democritus and Leucippus\", \"Difference of Anaxagoras from Empedocles\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "2.1.1.1.3.2.2.2.a1",
+   "key": "1.2.6",
+   "la": "disputat contra Empedoclem specialiter, duabus rationibus. Circa quarum primam dicit quod Empedocles videtur contraria dicere",
+   "finding": "The draft's la for the first argument, \"Primo quidem ex natura ipsarum passionum\", does not open it: those words begin the first of two proofs inside the argument (\"Et quod talis transmutatio passionum fieri possit, probat dupliciter\").",
+   "proposed": "la: \"Circa quarum primam dicit quod Empedocles videtur contraria dicere\"; said and first stay 1.2.6."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.1.3.2.2.1.1",
+   "key": "1.2.4",
+   "la": "his qui ponunt multa principia, necesse est dicere quod generatio sit aliud praeter alterationem, ut dictum est: sed tamen hoc est impossibile subsistere secundum ea quae ab eis dicuntur",
+   "finding": "\"Statement that for them generation cannot be other than alteration\" has a pronoun without its noun (rule 3), and drops that these are the men who must say generation is other.",
+   "proposed": "\"Statement that generation cannot stand as other than alteration on what those positing many principles say\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.1.3.2.2.1.2",
+   "key": "1.2.4",
+   "la": "manifestat propositum duabus rationibus",
+   "finding": "\"Proof by two arguments\" gives a count and no matter (rule 3); the count need not be named (rule 2).",
+   "proposed": "\"Proof that generation cannot stand as other than alteration for those positing many principles\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.3.6",
+   "la": "Et primo praemittit duas quaestiones, quae necessariae sunt ad solvendum praedictam difficultatem",
+   "finding": "A counted series of two questions (\"inquiratur primo quidem, utrum ... Secundo autem oportet inquirere\") is not listed under 2.1.1.2.2.1.1.2.2.1, though the next parts are named from the count (\"prosequitur secundam\", \"prosequitur primam\", 1.3.7).",
+   "proposed": "List under 2.1.1.2.2.1.1.2.2.1, said and first 1.3.6: \"First question\" and \"Second question\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.4.4",
+   "la": "Quarto probatur primum praemissorum, scilicet quod non fiat resolutio in puncta",
+   "finding": "Aquinas divides this part into four steps, without cues: \"Et primo ostendit quod non remaneat magnitudo\", \"Secundo concludit quod ... divisio erit aut ex punctis ... aut ... omnino nihil\", \"Tertio ostendit hoc secundum esse impossibile\", \"Quarto probatur primum praemissorum\". 2.1.1.2.2.1.1.2.2.2.2.1.2.1 has no parts.",
+   "proposed": "Four parts under 2.1.1.2.2.1.1.2.2.2.2.1.2.1, said and first 1.4.4, ibi null: \"What remains as not a magnitude\"; \"Conclusion: the division ends in points or in nothing\"; \"Impossibility of a division ending in nothing\"; \"Proof that the division does not end in points\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1",
+   "key": "1.9.1",
+   "la": "in his quae non ex invicem transmutantur, quare unum dicitur generari simpliciter et alterum secundum quid",
+   "finding": "\"The principal question determined\" and its three children (\"The question raised\", \"The question solved\", \"Summary\") name no matter: read in a list, none says which question (rules 3 and 7).",
+   "proposed": "\"Why, in things not generated from one another, one is generated _simpliciter_ and another in a certain respect\"; children: \"Statement of the question\", \"Solution: what signifies substance is generated _simpliciter_\", \"Summary of generation _simpliciter_ and in a certain respect\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.10.2",
+   "la": "Ponit autem duo exempla: primum scilicet cum corpus animalis, idem manens, prius est sanum et postea infirmatur; secundum est, quod aes aut aliud metallum",
+   "finding": "A second counted series in this part, two examples, is not listed, though the two suppositions before it are (2.1.1.2.2.1.2.2.2.1.1.1.a1, a2).",
+   "proposed": "List under 2.1.1.2.2.1.2.2.2.1.1.1, after the suppositions, said and first 1.10.2: \"First example\" and \"Second example\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.12.3",
+   "la": "Secundo ibi: infinitas enim et cetera, ponit rationes deducentes ad inconveniens",
+   "finding": "Aquinas divides this part in two: \"Et primo proponit quod intendit\", then \"Secundo ibi: infinitas enim ...\". The draft hangs the two arguments straight on 2.1.1.2.2.2.2.2.1.2.1.1.2 and gives the cue of the second part to the first argument.",
+   "proposed": "Two parts under 2.1.1.2.2.2.2.2.1.2.1.1.2: \"Statement that many impossibilities follow if matter without magnitude is in a body\" (said and first 1.12.3, ibi null) and \"Arguments leading to the unfitting\" (ibi: infinitas enim), with the two listed arguments under the second."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.2.2.2.2.2.2.2.1.3",
+   "key": "1.14.4",
+   "la": "excludit quandam obviationem. Posset enim aliquis dicere quod augmentum fit nullo alio apposito",
+   "finding": "The answer excluded is that augmentation comes about with nothing added, as when air comes from water. \"That the common body grows\" is one step inside its exclusion (\"Sed nec ullius est augmentatio ... illius quod est commune utrique\").",
+   "proposed": "\"Exclusion of the answer that augmentation comes about with nothing added\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.14.4",
+   "la": "Quae quidem sunt tria. Quorum primum est, quod etiam supra positum est",
+   "finding": "A counted series, the three things that belong to the notion of what grows (\"Secundum etiam supra positum est ... Tertium autem est quod nunc ponit de novo\"), is not listed under 2.1.1.2.2.2.2.2.2.2.1.3.",
+   "proposed": "List under 2.1.1.2.2.2.2.2.2.2.1.3, said and first 1.14.4: \"First, every part made greater\"; \"Second, growth by something coming\"; \"Third, what grows remaining\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.15.1",
+   "la": "qua salventur tria quae supra dicta sunt de ratione augmenti. Quorum primum est quod id quod augetur, permaneat",
+   "finding": "The three things to be saved are numbered (\"primum ... secundum ... tertium\") just as the three impossibilities in the same paragraph are, yet only the impossibilities are listed (under 2.1.1.2.2.2.2.2.2.2.3.1.1.2).",
+   "proposed": "List under 2.1.1.2.2.2.2.2.2.2.3.1.1.1, said and first 1.15.1: \"First, what grows remaining\"; \"Second, growth by something coming\"; \"Third, every sensible part made greater\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.2.2.2.2.2.2.2.3.2.1.2.2.1.2",
+   "key": "1.17.2",
+   "la": "oportet illud quod advenit esse quidem aliquid quantum in actu, non autem carnem quantam, sed solum in potentia",
+   "finding": "\"What makes grow: something that comes to it\" has \"it\" without a noun, and the gloss leaves out what Aquinas says that thing is.",
+   "proposed": "\"What makes grow: a quantity in act, flesh of that quantity only in potency\"."
+  }
+ ]
+}

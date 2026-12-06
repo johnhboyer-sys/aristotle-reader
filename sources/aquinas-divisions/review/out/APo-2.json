@@ -1,0 +1,175 @@
+{
+ "chunk": "APo-2",
+ "parts_read": 272,
+ "lectiones_read": 20,
+ "findings": [
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.2.2.2.1.1",
+   "key": "2.8.6",
+   "la": "Sic igitur concludit quod illa quae dicta est, est una definitio definitionis, scilicet quod definitio est ratio ipsius quod quid est",
+   "finding": "The heading says the opposite of the Latin. The first kind of definition (\"definitionis significantis quid est\") signifies what the thing is; in this same paragraph Aquinas sets it apart from the account that only expounds a name (\"ratio expositiva significationis nominis\").",
+   "proposed": "Definition signifying what a thing is (sibling 2.2.1.2.1.1.2.2.2.2.1.2 then: Definition signifying why a thing is)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.2.1.2.2.2.3",
+   "key": "2.9.14",
+   "la": "concludit ex praemissis quod pervenire ad bonum est aut a natura aut ab arte",
+   "finding": "The heading states a different corollary. Aquinas's is that the good is reached by nature or by art, and that nothing comes about for the sake of an end by fortune (\"a fortuna non fit aliquid gratia huius\").",
+   "proposed": "Corollary: the good as reached by nature or by art, not by fortune"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.2.1.2.2.1.1.2.2",
+   "key": "2.15.5",
+   "la": "indigeat petere quod totum divisum contineatur sub membris divisionis; sed ipse dicit quod hoc non est necessarium",
+   "finding": "The heading misstates the error. Aquinas grants that the whole falls under the members when the opposites are immediate; the error is that the one who divides must beg (petere) this. The sibling 2.2.1.2.2.1.2.2.1.1.2.1 is also not parallel (\"the error\" beside \"the second error\").",
+   "proposed": "Refutation of the second error: that the divider must beg that the whole falls under the members of the division (sibling: Refutation of the first error: that the definer must know all things)"
+  },
+  {
+   "kind": "LIST",
+   "id": "2.2.1.2.2.2.2.1.2.1",
+   "key": "2.18.3",
+   "la": "et ponit ad hoc duas rationes. Quarum prima sumitur ex ratione causae et causati",
+   "finding": "Settles the drafter's doubt. Aquinas counts two arguments for one conclusion (\"duas rationes … Quarum prima … Secundam rationem ponit\", 2.18.3–4), which rule 2 lists. The draft makes them parts, 2.2.1.2.2.2.2.1.2.1 and 2.2.1.2.2.2.2.1.2.2, and the second heading has \"their\" without its noun. No listed member in the accepted De anima has parts under it, so the owner must rule on where the second argument's three parts go.",
+   "proposed": "List both under 2.2.1.2.2.2.2.1.2 as \"First argument\" and \"Second argument\", and keep the three parts of 2.18.4 under the second. If they stay parts, head the second \"The argument from cause and effect being demonstrated through each other\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.19.7",
+   "la": "Ultimo autem epilogat ea quae dicta sunt in tota doctrina analyticorum",
+   "finding": "Aquinas says what Aristotle does last, without a cue: he sums up the whole teaching of the Analytics. The draft has no part for it, so paragraph 2.19.7 falls under the doubt of 2.19.6 (2.2.1.2.2.2.2.2.2.3), where it does not belong. A borderline case under rule 1, since there is no \"ibi\"; the draft rightly makes no part of the closing summaries at 2.1.11 and 2.2.13, which stay inside their own parts.",
+   "proposed": "Add a part with said and first 2.19.7, ibi null, parent 2.2.1 (the last thing in the treatment of the middle): \"Summary of the whole teaching of the Analytics\""
+  },
+  {
+   "kind": "PLACE",
+   "id": "2.2.1.2.1.1.2.1.1.1.2",
+   "key": "2.2.4",
+   "la": "Deinde cum dicit: definitio quidem enim quod quid est et cetera, probat quod non omnium quorum est demonstratio, sit definitio",
+   "finding": "The division in 2.2.3 gives this part the cue \"dubitabit enim utique aliquis\", but Aquinas expounds that lemma under the intention (2.2.3: \"posset aliquis dubitare utrum…\") and opens this part at 2.2.4 with another cue. With first 2.2.4, the draft's ibi marks the wrong place in Aristotle.",
+   "proposed": "ibi \"definitio quidem enim quod quid est\" (the cue of 2.2.4), or keep the cue of 2.2.3 and record the conflict"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1.1.1.1",
+   "key": "2.2.3",
+   "la": "Quod quidem est de hoc quod posset aliquis dubitare utrum contingat idem et secundum idem scire per definitionem et demonstrationem",
+   "finding": "The heading gives the order of proceeding and leaves out the matter of the intention, which Aquinas names: the doubt whether the same thing is known by definition and by demonstration.",
+   "proposed": "The intention: whether the same thing is known by definition and by demonstration"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.2.1",
+   "key": "2.1.6",
+   "la": "nihil aliud quaerimus quam utrum aliquod medium ipsius quod quaerimus sit invenire vel non",
+   "finding": "The heading names how the questions are grouped, not the thesis. The thesis is that the questions whether it is so and whether it is ask whether there is a middle, and the questions why and what ask what the middle is (\"tunc quaerimus quid sit medium\").",
+   "proposed": "The thesis: every question asks whether there is a middle or what the middle is"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1",
+   "key": "2.7.1",
+   "la": "Postquam philosophus disputative inquisivit qualiter cognoscatur definitio et quod quid est, hic determinat veritatem",
+   "finding": "The heading names only the conclusion of the second child (lect. 3–6). The part also holds the disputation about definition (lect. 2); Aquinas says the disputation concerns how definition and what a thing is are known. A parent should name the terms of its children (rule 4).",
+   "proposed": "Disputation about definition and what a thing is (sibling 2.2.1.2.1.1.2.2 then: The truth about what a thing is and definition)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1.2.2.1",
+   "key": "2.3.3",
+   "la": "primo, excludit quosdam speciales modos, quibus posset videri quod possit demonstrari quod quid est",
+   "finding": "\"It\" has no noun (rule 3). The three children, all in the broad outline, are fragments (\"Not through convertible terms\" …) that cannot be read without this parent.",
+   "proposed": "Exclusion of special ways of demonstrating what a thing is; children: What a thing is as not demonstrated through convertible terms / … through division / … by taking what is required for what a thing is"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1.2.2.1.1.2.1.1",
+   "key": "2.3.5",
+   "la": "primo enim ostendit quid requiratur ad syllogismum concludentem quod quid est, ex eo quod est proprium; secundo, quid requiratur ex eo quod praedicatur in quid",
+   "finding": "\"Its\" has no noun in this heading or in the next sibling, 2.2.1.2.1.1.2.1.2.2.1.1.2.1.2; beside the parent it reads as the syllogism's. The Latin means what a thing is.",
+   "proposed": "What is required because what a thing is is proper (sibling: What is required because what a thing is is predicated in quid)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1.2.2.1.1.2.1.3",
+   "key": "2.3.5",
+   "la": "tertio, ostendit quod sine his talis syllogismus esse non possit",
+   "finding": "\"These\" has no noun, and \"such a syllogism\" needs the parent.",
+   "proposed": "Impossibility of a syllogism of what a thing is without both requirements"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1.2.2.1.1.3.1",
+   "key": "2.3.10",
+   "la": "Primo, ostendit modum quo convenienter hoc manifestetur",
+   "finding": "\"It\" has no noun (rule 3).",
+   "proposed": "The fitting way to make the absurdity manifest: two immediate propositions"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1.2.2.1.3.1.1.1.2",
+   "key": "2.5.3",
+   "la": "obiicit ad praedictam quaestionem duabus rationibus, ostendens quod non potest quod quid est praedicto modo demonstrari",
+   "finding": "\"Arguments against it\" is the fault rule 3 names: a pronoun without its noun.",
+   "proposed": "Arguments that what a thing is is not demonstrated from such a supposition"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1.2.2.1.3.2",
+   "key": "2.5.9",
+   "la": "Relinquitur ergo quod nullo modo possit demonstrari quod quid est",
+   "finding": "\"In none of these ways\" says less than the Latin and has no noun for \"these\". The conclusion also rules out induction and pointing to the senses: what a thing is can be demonstrated in no way (\"nullo modo\").",
+   "proposed": "Conclusion: what a thing is as in no way demonstrable"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.1.2.2.2.2.2.2",
+   "key": "2.6.7",
+   "la": "ostendit inconveniens esse quod definitio nihil sit aliud quam ratio exponens nominis significationem",
+   "finding": "The heading is a clause with a pronoun for its subject (\"that\"); it cannot stand alone.",
+   "proposed": "Absurdity of definition as only an account of the name"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.2.2.1.1",
+   "key": "2.7.2",
+   "la": "Et primo, ponit modum logicae probationis; secundo, modum demonstrativae probationis",
+   "finding": "The two siblings are not parallel (\"By logical proof\", \"Through demonstration\"), though Aquinas names them by one term, and neither stands alone.",
+   "proposed": "The way of logical proof (sibling 2.2.1.2.1.1.2.2.2.1.2: The way of demonstrative proof)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.2.1.2.2.2",
+   "key": "2.9.12",
+   "la": "plurima huiusmodi, quae scilicet sunt ex necessitate et fiunt propter finem, maxime inveniuntur in his quae subsistunt a natura",
+   "finding": "\"This\" has no noun (rule 3). Aquinas says what it is: things that are both of necessity and for an end.",
+   "proposed": "Where the same thing is both of necessity and for an end"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.2.2.2.1.3.2",
+   "key": "2.18.9",
+   "la": "ostendit in quibus necesse sit simul se consequi causam et causatum",
+   "finding": "\"They\" has no noun (rule 3).",
+   "proposed": "Where cause and effect always follow each other"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.2.2.2.2.2.3",
+   "key": "2.19.6",
+   "la": "utrum oporteat eam accipere ex parte universalis primi, puta ex parte ipsius a; vel ex parte singularium",
+   "finding": "A vague heading: it does not name the matter of the doubt, which Aquinas states.",
+   "proposed": "Doubt whether the cause of the several middles is taken from the first universal or from the singulars"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.2.2.1.3.2",
+   "key": "2.20.5",
+   "la": "obiicit ad contrarium. Si enim aliquis dicat quod accipimus de novo habitus principiorum",
+   "finding": "\"Its\" has no noun (rule 3), and neither this heading nor its sibling 2.2.2.2.1.3.1 is headed as an objection (rule 5).",
+   "proposed": "Objection to the habits of principles as newly acquired (sibling: Objection to the habits of principles as in us unawares)"
+  }
+ ]
+}

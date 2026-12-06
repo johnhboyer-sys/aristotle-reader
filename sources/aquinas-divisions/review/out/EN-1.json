@@ -1,0 +1,199 @@
+{
+ "chunk": "EN-1",
+ "parts_read": 424,
+ "lectiones_read": 31,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.16.14",
+   "la": "Deinde cum dicit: quid igitur prohibet et cetera, concludit suam sententiam de felicitate",
+   "finding": "Aquinas marks a part with its own cue, the conclusion of the solution to the principal doubt; the draft has no part beginning at 1.16.14. The three parts counted at 1.16.2 end at 1.16.13.",
+   "proposed": "Add a part under E1:2.1.2.2.1.2.3.1 (Solution to the principal doubt), after E1:2.1.2.2.1.2.3.1.2: \"Conclusion: who may be called happy in this life\"; said 1.16.14, first 1.16.14, ibi \"quid igitur prohibet\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.3.15",
+   "la": "Deinde cum dicit: quoniam quidem igitur et cetera, epilogat quae dicta sunt",
+   "finding": "Aquinas marks a closing summary with its own cue; the draft has no part beginning at 2.3.15. The summary covers lectiones 1-3 (that virtue is about pleasures and sorrows; that the same things generate and corrupt it; that the same things generate it and are done by it).",
+   "proposed": "Add a part \"Summary of what was said on the cause of virtue\", said 2.3.15, first 2.3.15, ibi \"quoniam quidem igitur\": last child of E1:2.2.2.1.1.1.1.1.2 (lect. 2-3), or a sibling after it under E1:2.2.2.1.1.1.1.1, as the owner rules."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.7.4",
+   "la": "In diffinitione autem virtutis quatuor ponit. Quorum primum est genus quod tangit cum dicit quod virtus est habitus",
+   "finding": "Aquinas counts four particles of the definition of virtue, each with its own cue from the text (\"cum dicit electivus\", \"existens in medietate quae ad nos\", \"determinata ratione\"); the draft lists none under E1:2.2.2.1.1.1.1.2.1.1.2.1. A judgment call: the series is of terms of a definition, not of arguments.",
+   "proposed": "If the owner counts it a series: four listed members under E1:2.2.2.1.1.1.1.2.1.1.2.1 (The definition stated), said 2.7.4: \"First particle: the genus, habit\"; \"Second particle: the act, choice\"; \"Third particle: the object, the mean relative to us\"; \"Fourth particle: the cause of goodness, determination by reason\"."
+  },
+  {
+   "kind": "LIST",
+   "id": "E1:2.2.2.1.1.1.1.2.1.1.1.2.2.2.3",
+   "key": "2.7.1",
+   "la": "Praemissis duabus rationibus, hic ponit philosophus tertiam, quae sumitur ex ratione boni et mali",
+   "finding": "Aquinas counts three arguments that virtue is in the mean (2.6.4: \"Et hoc tripliciter\"); the draft makes all three parts (E1:…2.2.2.1, .2, .3) and the drafter did not mark it. This is the known question: the second argument is divided into parts (2.6.5), so listing was not open to the drafter.",
+   "proposed": "If counted series with a divided member are to be listed: \"First argument\", \"Second argument\", \"Third argument\" under E1:2.2.2.1.1.1.1.2.1.1.1.2.2.2, the second keeping its three parts."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.1.2.1.2.1",
+   "key": "1.6.1",
+   "la": "Postquam philosophus improbavit opiniones ponentium felicitatem in aliquo manifestorum bonorum, hic improbat opinionem ponentium felicitatem in quodam bono separato",
+   "finding": "The two siblings are not parallel: this one is headed as bare opinions, the next (E1:2.1.2.1.2.2) as a refutation. Aquinas says \"improbavit\" of this part as he says \"improbat\" of the next.",
+   "proposed": "Refutation of the opinions placing happiness in some good of this life"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.1.2.1.2.1.2.2",
+   "key": "1.5.17",
+   "la": "Improbat autem eam Aristoteles duplici ratione",
+   "finding": "The two listed arguments under this part are arguments against the opinion, but the heading names only the opinion, so \"First argument\", \"Second argument\" read as arguments for placing happiness in money.",
+   "proposed": "The opinion further from the truth, happiness placed in money, and its refutation"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.1.2.2.1.2.2.3",
+   "key": "1.15.5",
+   "la": "Sed voluit dicere quod aliquis tunc cum homo moritur potest firmam sententiam dare de eo quod fuerit beatus, quia iam est extra periculum malorum et infortuniorum",
+   "finding": "The heading misstates the reply. The reply grants that the dead man is not happy; it says only that at death one can judge firmly that a man was happy, since he is then beyond misfortune.",
+   "proposed": "Exclusion of a reply: a man firmly judged at death to have been happy"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.1.2.2.1.1.1.2.2.1.2.1",
+   "key": "1.10.4",
+   "la": "Primo quidem per ea quae accidunt homini. Accidit enim homini, quod sit textor, vel coriarius",
+   "finding": "\"What belongs to man\" misrenders \"ea quae accidunt homini\": the proof is from what is accidental to man (being a weaver, a tanner), set against the proof from his parts.",
+   "proposed": "Proof of man's proper operation from what is accidental to man"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.1.2.1.2",
+   "key": "1.19.3",
+   "la": "Secundo ostendit qualiter debeat ea considerare",
+   "finding": "Two pronouns without their nouns (\"it\", \"them\"); the heading cannot be read without its sibling.",
+   "proposed": "How this science must consider the parts of the soul"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.1.2.1.1",
+   "key": "1.19.3",
+   "la": "Primo ostendit quod necesse est huic scientiae quod considerat quaedam de partibus animae",
+   "finding": "The heading is a that-clause, not a noun phrase, and says \"the political science\" where Aquinas says \"this science\".",
+   "proposed": "The necessity for this science to consider something of the parts of the soul"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.1.2.2.1.2.3.2.2.1",
+   "key": "1.17.4",
+   "la": "Primo ostendit quomodo differenter se habeat quantum ad hoc circa vivos et mortuos",
+   "finding": "\"In this\" has no noun; \"hoc\" is the redounding of friends' fortunes on a man, the matter of the parent.",
+   "proposed": "The difference between the living and the dead as to the fortunes of friends"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.1.2.2.1.1.1.2.3.2",
+   "key": "1.11.1",
+   "la": "Secundo quomodo id agere oporteat",
+   "finding": "A pronoun without its noun: \"it\" is what remains to be done, named only in the sibling heading.",
+   "proposed": "How what remains is to be done: certainty according to the matter"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.1.2.2.2.2.1.2.2.1",
+   "key": "1.18.8",
+   "la": "Et primo quantum ad ea quorum est aliquid melius laude. Secundo quantum ad ea quorum est laus",
+   "finding": "This heading and its sibling E1:2.1.2.2.2.2.1.2.2.2 open with \"As to\" and are not noun phrases; neither stands alone in a list.",
+   "proposed": "Things that have something better than praise (sibling: \"Things that have praise\")"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.1.2.1.1.1.1",
+   "key": "1.4.3",
+   "la": "Ponit ergo primo duo, in quibus omnes conveniunt secundum ultimum finem. Primo quidem in nomine",
+   "finding": "The heading gives one of the two things in which all agree; Aquinas counts two, the name and \"quamdam communem nominis rationem\".",
+   "proposed": "Agreement of all on the last end: the name of happiness and its common notion"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.2.1.1.1.1.2.1.2.2.1.3.2.3",
+   "key": "2.9.10",
+   "la": "circa reliquum delectabile quod est in vita quantum ad ea quae seriose aguntur",
+   "finding": "\"The rest of life's pleasures\" misrenders the Latin: the third virtue is about what is pleasant in the serious affairs of life, as against play (2.9.6: \"in seriosis\").",
+   "proposed": "Friendliness, about what is pleasant in serious matters"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.2.1.1.1.1.2.1.2.2.1.2.2",
+   "key": "2.9.5",
+   "la": "medium tamen consuevimus nominare mansuetum et medietatem mansuetudinem",
+   "finding": "The same virtue has two English names in the draft of this work: \"gentleness\" here, \"meekness\" in Book IV (E2:2.2.2.1.1.2.1.2.1.1.2.1.2.1.1, \"What belongs to meekness as a virtue\").",
+   "proposed": "Meekness, about external evils that provoke anger (or \"gentleness\" in Book IV too; one name throughout)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.2.1.1.1.1.3.2.1.a1",
+   "key": "2.11.3",
+   "la": "Circa primum ponit tria documenta",
+   "finding": "A listed member takes its place and Aquinas's word (rule 2). His word is \"documentum\", a teaching or instruction; \"precept\" is praeceptum. The same holds for a2 and a3.",
+   "proposed": "First instruction (a2 \"Second instruction\", a3 \"Third instruction\")"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.2.1.1.1.1.2.1.1.1",
+   "key": "2.5.1",
+   "la": "In prima investigat definitionem virtutis. In secunda concludit definitionem",
+   "finding": "The heading names the two children, not what Aquinas announces, and the draft's la (\"Circa primum duo facit\") is the next division, not the announcement. The sibling is \"The definition of virtue concluded\".",
+   "proposed": "The definition of virtue investigated; la \"In prima investigat definitionem virtutis\""
+  },
+  {
+   "kind": "PLACE",
+   "id": "E1:2.2.2.1",
+   "key": "2.1.1",
+   "la": "In prima determinat de ipsis virtutibus",
+   "finding": "Settles the drafter's doubt: Aquinas does name this first part in 2.1.1. The heading stands; the la quoted (\"Et dividitur in partes duas\") is the parent's division, not the announcement.",
+   "proposed": "la: \"In prima determinat de ipsis virtutibus\"; drop the unsure note."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E1:2.2.2.1.1.1.1.1",
+   "key": "2.1.1",
+   "la": "In prima inquirit de causa virtutis moralis",
+   "finding": "Settles the drafter's doubt: 2.1.1 names all three parts, the first among them. The heading stands; the la quoted (\"Prima autem pars dividitur in partes tres\") is the parent's division.",
+   "proposed": "la: \"In prima inquirit de causa virtutis moralis\"; drop the unsure note."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E1:2.1.2.2.1",
+   "key": "1.9.1",
+   "la": "In prima ostendit quid sit felicitas",
+   "finding": "The la quoted (\"Prima autem pars dividitur in partes duas\") is this part's own subdivision, not the words that announce it.",
+   "proposed": "la: \"In prima ostendit quid sit felicitas\" (first occurrence in 1.9.1)."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E1:2.2.2.1.1.1.1.2.1",
+   "key": "2.5.1",
+   "la": "In prima ostendit quid sit virtus",
+   "finding": "The la quoted (\"Prima autem pars dividitur in partes duas\") is this part's own subdivision, not the words that announce it.",
+   "proposed": "la: \"In prima ostendit quid sit virtus\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E1:2.2.2.1.1.1.1.2.1.1",
+   "key": "2.5.1",
+   "la": "In prima determinat quid est virtus in generali",
+   "finding": "The la quoted (\"Prima autem dividitur in partes duas\") is this part's own subdivision, not the words that announce it.",
+   "proposed": "la: \"In prima determinat quid est virtus in generali\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E1:2.1.2.2.1.2.3.1.2.2.1",
+   "key": "1.16.5",
+   "la": "Et hoc primo probat per ipsas operationes, ibi, semper enim et cetera",
+   "finding": "first is 1.16.5, the paragraph that announces the part and closes on its cue. The exposition of \"semper enim\" begins in 1.16.6 (\"Ille enim qui habet habitum perfectum, semper potest operari\").",
+   "proposed": "first: 1.16.6 (said stays 1.16.5)."
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "chunk": "SensMem-Sens",
+ "parts_read": 290,
+ "lectiones_read": 19,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.2.1",
+   "la": "Secundo determinat ea quae pertinent ad cognitionem sensitivam inferiorem, scilicet de memoria et reminiscentia, ibi, de memoria et reminiscentia.",
+   "finding": "Aquinas divides the treatise [2] in two, and the second member is the De memoria. The draft gives [2] one child only, [2.1], though the heading of [2] names both members.",
+   "proposed": "Add a broad node 2.2 under 2, said=1.2.1, ibi 'de memoria et reminiscentia': 'What belongs to the lower sensitive cognition: memory and recollection' (the text reads 'inferiorem'), with the De memoria's root joined there; or else cut 'and memory and recollection' from the heading of [2]."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.1.1.2.2.1.1",
+   "key": "1.3.9",
+   "la": "Primo proponit opinionem Platonis. Secundo Empedoclis, ibi, Empedocles autem videtur. Tertio opinionem Democriti, ibi, Democritus autem quoniam.",
+   "finding": "The three siblings are divided by the holder of the opinion, yet the first is headed 'Objections to Plato's opinion' and the other two 'Empedocles's opinion: …' and 'Democritus's opinion: …'. The first also repeats the heading of its own first child.",
+   "proposed": "'Plato's opinion on the organ of sight' (siblings: 'Empedocles's opinion on the organ of sight', 'Democritus's opinion on the organ of sight'). Its first child, from 'visus deberet videre in tenebris, sicut in luce': 'Objection to Plato's opinion: sight would see in the dark as in the light'."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.3.13",
+   "la": "Sed Aristoteles hoc reprobat ibi, si igitur.",
+   "finding": "Inside 'Refutation of Plato's reply' (2.1.2.1.1.2.2.1.1.2) Aquinas marks two more places by their cue and says what is done at each: 1.3.11 'et hoc probat ibi, quae enim' and 1.3.13. The draft has no part at either. He states no count here, so the owner may hold these are not parts.",
+   "proposed": "Under 2.1.2.1.1.2.2.1.1.2: 'Plato's reply: the light quenched in the dark' (1.3.10); 'Proof that darkness does not quench the light' (1.3.11, ibi 'quae enim'); 'Refutation of a further reply: the light too weak to be noticed' (1.3.12–13, ibi 'si igitur')."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.4.8",
+   "la": "Quod quidem aliqui posuerunt dupliciter. Uno modo, ut id quod egreditur ab oculo extendatur usque ad rem visam",
+   "finding": "Aquinas counts two opinions ('Primo proponit duas opiniones'; 1.4.9 'Alia opinio est Platonis'). The members are not listed, though the three opinions on savours at 1.9.6 are.",
+   "proposed": "Under 2.1.2.1.1.2.2.2.1 list 'First opinion' (1.4.8) and 'Second opinion' (1.4.9)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.4.11",
+   "la": "Et hoc tripliciter. Primo quidem, quia coniungi vel separari est proprie corporum",
+   "finding": "The refutation of the joining of inner and outer light runs by three counted arguments ('Primo quidem, quia …', 'Secundo improbat per hoc …', 'Tertio, quia …'). The draft stops at 'Second argument' (2.1.2.1.1.2.2.2.2.a2) and lists none of the three.",
+   "proposed": "Make the two refutations of 1.4.10–11 parts under 2.1.2.1.1.2.2.2.2: 'Refutation of the outer joining as posited in vain' (1.4.10) and 'Refutation of the joining of inner and outer light' (1.4.11, ibi 'sed hoc'), and under the second list 'First argument', 'Second argument', 'Third argument' (all 1.4.11)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.1.2.2.1.2.1",
+   "key": "1.5.10",
+   "la": "Primo ostendit odorativum esse in actu ignis.",
+   "finding": "Aquinas announces that smell in act belongs to fire ('ergo odoratus in actu fit per caliditatem, quae principaliter est in igne'). The heading leaves fire out and gives the potency of the organ, which is the matter of the next part ('quale debeat esse organum odoratus, quod est odoratus in potentia').",
+   "proposed": "'Smell in act as belonging to fire'; and the next sibling (2.1.2.1.2.2.1.2.2): 'The organ of smell, as smell in potency: about the brain'."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.1.1",
+   "key": "1.6.4",
+   "la": "In prima, ostendit quid sit color in communi.",
+   "finding": "The node quotes 'Prima autem pars dividitur in duas partes', which announces nothing; the announcing words are the next sentence. The heading drops 'in communi', the term that sets this part against its sibling on the differences of colours.",
+   "proposed": "la: 'In prima, ostendit quid sit color in communi.' Heading: 'What colour is in general'."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.7.9",
+   "la": "Et ponit duo exempla: primum in artificibus",
+   "finding": "Two counted examples of the second way (the painters; 'Aliud vero exemplum ponit in rebus naturalibus', the sun seen through smoke) are not listed, though the draft of the De memoria lists 'duo similia' and 'duas dispositiones'.",
+   "proposed": "Under 2.1.2.2.2.1.2.2.1.1.2.1 list 'First example' and 'Second example' (both 1.7.9)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.10.14",
+   "la": "Deinde cum dicit ducit enim manifestat definitionem saporis, et quantum ad ultimam partem eius",
+   "finding": "Inside 'Definition of savour' (2.1.2.2.2.2.2.1.1.2.2, first=1.10.13) Aquinas marks a new place by its cue and says what is done there. The draft has no part for it.",
+   "proposed": "Under 2.1.2.2.2.2.2.1.1.2.2: 'The definition of savour drawn from the foregoing' (1.10.13) and 'The last part of the definition shown: savour as bringing taste from potency to act' (1.10.14, ibi 'ducit enim')."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.2.2.1.2",
+   "key": "1.11.7",
+   "la": "secundo quantum ad hoc quod reducebant sensibilia propria ad sensibilia communia",
+   "finding": "'their' has no noun in the heading, the heading is not parallel with its sibling ('Objection to the ancients' reducing all sensibles to tangible qualities'), and it renders 1.11.8 rather than the announcing words.",
+   "proposed": "'Objection to the ancients' reducing proper sensibles to common sensibles'."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.1.2.2.2.3.1.1.2.1.a2",
+   "key": "1.12.6",
+   "la": "Secundo manifestat idem in lapidibus et lignis",
+   "finding": "Aquinas counts no series here and gives no word for its members: 'instance' is the drafter's (this holds for a1, a2, and a3). He says what is done first, second, and third ('Primo enim elementa omnia …', 'Secundo manifestat idem …', 'Tertio manifestat idem in metallis'), which by rule 1 makes parts named by their matter.",
+   "proposed": "Three parts under 2.1.2.2.2.3.1.1.2.1: 'The elements as lacking odour' (1.12.5), 'Odour in stones and woods' (1.12.6), 'Odour in metals' (1.12.7)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.3.2.2.3",
+   "key": "1.14.16",
+   "la": "Si odor non nutrit, ergo ad nihil est utilis.",
+   "finding": "The heading names no matter: it does not say what the objection is or what is answered ('licet non nutriat, tamen confert ad sanitatem').",
+   "proposed": "'Reply to a tacit objection: odour as useful for health, though not nourishing'."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.14.17",
+   "la": "Ultimo autem epilogando concludit quod dictum est de sensibilibus secundum unumquodque organum sensus.",
+   "finding": "Five closings where Aquinas says 'Ultimo autem epilogando concludit' or 'epilogat' have no part: 1.2.15, 1.5.18, 1.8.13, 1.11.14, 1.14.17 (1.18.16, 'Ultimo autem concludit … quod nullum tempus est insensibile', is like them). The one summary he counts in a division (1.19.17) has its part. None of the five is counted, so the owner may hold they are not parts; but each says what is done at a place in the text, and without a node those lines fall under the last argument before them.",
+   "proposed": "A last child 'Summary' in each place: under 2.1.1 (1.2.15, the power of each sense), 2.1.2.1 (1.5.18, the sense organs), 2.1.2.2.2.1 (1.8.13, colour), 2.1.2.2.2.2 (1.11.14, savour), 2.1.2.2 (1.14.17, the sensibles); and 'Conclusion: no time is imperceptible' under 2.1.3.3.2.2.2 (1.18.16)."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.1.3.2.3.1.a1",
+   "key": "1.16.13",
+   "la": "Prima pars dividitur in duas secundum duas differentias quas ponit. Secunda incipit, ibi, omnino autem, nec similiter.",
+   "finding": "Aquinas divides this part in two with a cue ('dividitur in duas'), in the same words by which the two ways of 1.7.2 were made parts ('Prima pars dividitur in duas, secundum duos modos'). Here the two members are listed (a1, a2) and not made parts.",
+   "proposed": "Two parts under 2.1.3.2.3.1: 'First difference: many successive motions in sound and odour, one motion in light' (1.16.13) and 'Second difference: local motion and alteration' (1.16.21, ibi 'omnino autem, nec similiter')."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.3.2.3.2",
+   "key": "1.16.29",
+   "la": "Deinde cum dicit rationabiliter autem concludit ex praemissis principale intentum.",
+   "finding": "The 'obiectio' shut out here is the question itself (raised at 'obiiciet utique aliquis'), not a new objection: Aquinas says the part concludes the chief point, that the medium is affected successively 'praeter quam in lumine'. 'Answer to an objection' reads as a side objection.",
+   "proposed": "'Conclusion: the medium moved successively in the other senses, but not in light'."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.17.2",
+   "la": "Circa primam rationem praemittit duas suppositiones. Quarum prima est, quod maior motus repellit minorem",
+   "finding": "Two counted suppositions of the first argument (the second at 1.17.3, 'Secunda suppositio est …') are not listed, though the two suppositions of 1.15.9 are.",
+   "proposed": "Under 2.1.3.3.2.1.a1 list 'First supposition' (1.17.2) and 'Second supposition' (1.17.3)."
+  }
+ ]
+}

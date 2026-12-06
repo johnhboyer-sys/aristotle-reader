@@ -1,0 +1,71 @@
+{
+ "chunk": "IntGC-Int",
+ "parts_read": 191,
+ "lectiones_read": 18,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.1.1",
+   "la": "secundo, quid accidat enunciationi ex hoc quod aliquid additur ad determinandum veritatem vel falsitatem compositionis; ibi: his vero determinatis et cetera; tertio, solvit quamdam dubitationem circa oppositiones enunciationum provenientem ex eo, quod additur aliquid simplici enunciationi; ibi: utrum autem contraria est affirmatio et cetera",
+   "finding": "Aquinas divides Book II into three parts, and the first of them into two (\"secundo, ostendit quid accidat circa enunciationem ex additione tollente unitatem; ibi: at vero unum de pluribus\"). The draft has only the first of each (2.2.2.2.1, 2.2.2.2.1.1), so the broad outline runs as one-child chains and hides the plan he states. His commentary breaks off at II.2, so the three parts have no exposition, but he announces each with its cue.",
+   "proposed": "Add three broad parts, said 2.1.1, marked as announced and not expounded. Under 2.2.2.2: \"Additions determining the truth or falsity of the composition\" (ibi: his vero determinatis) and \"Solution to a doubt on the opposition of enunciations arising from what is added to the simple enunciation\" (ibi: utrum autem contraria est affirmatio). Under 2.2.2.2.1: \"Addition that takes away the unity of the enunciation\" (ibi: at vero unum de pluribus)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.2.1",
+   "la": "secundo, manifestat quaedam quae circa eas dubia esse possent; ibi: quoniam vero contraria est et cetera. Circa primum duo facit: primo, agit de enunciationibus in quibus nomen praedicatur cum hoc verbo, est; secundo de enunciationibus in quibus alia verba ponuntur; ibi: in his vero in quibus et cetera",
+   "finding": "Four parts announced in this division have no node: the second part of 2.2.2.2.1.1.2, the second of 2.2.2.2.1.1.2.1, and the second and third of 2.2.2.2.1.1.2.1.1 (\"secundo de illis in quibus subiicitur nomen finitum universaliter sumptum; ibi: similiter autem se habent et cetera; tertio, de illis in quibus subiicitur nomen infinitum; ibi: aliae autem habent ad id quod est non homo\"). Aquinas's text ends before he reaches them.",
+   "proposed": "Add four parts, said 2.2.1, marked as announced and not expounded. Under 2.2.2.2.1.1.2: \"What could be doubtful about enunciations with a finite or infinite predicate\" (ibi: quoniam vero contraria est). Under 2.2.2.2.1.1.2.1: \"Enunciations in which other verbs are put\" (ibi: in his vero in quibus). Under 2.2.2.2.1.1.2.1.1: \"Enunciations with a finite subject taken universally\" (ibi: similiter autem se habent) and \"Enunciations with an infinite subject\" (ibi: aliae autem habent ad id quod est non homo)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.4.15",
+   "la": "Deinde cum dicit: ratio autem eius et cetera, ostendit consequenter quomodo se habeant obliqui casus ad nomen",
+   "finding": "After the exclusion of the cases (1.4.14) Aquinas marks a further part with its own cue and says what is done in it. The draft's 2.2.1.1.1.3.2 \"Exclusion of the cases of the noun\" has no part for it.",
+   "proposed": "Two parts under 2.2.1.1.1.3.2: \"Cases of the noun as not nouns\" (said 1.4.14, first 1.4.14) and \"Relation of the oblique cases to the noun\" (said 1.4.15, first 1.4.15, ibi: ratio autem eius)."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.2.1.2.1.a1",
+   "key": "1.6.3",
+   "la": "Secundo autem ponit id, in quo oratio differt a nomine et verbo, cum dicit: cuius partium aliquid significativum est separatim",
+   "finding": "Aquinas counts no series in the definition of speech (contrast \"quinque ponit\" for the noun, \"tres particulas\" for the verb). He divides the text by \"primo ponit ... cum dicit\" (1.6.2) and \"Secundo autem ponit ... cum dicit\", each with its cue and its own matter. a1 and a2 are parts, not listed members.",
+   "proposed": "Make them parts of 2.2.1.2.1: \"What speech has in common with the noun and the verb\" (said 1.6.2, cue: oratio est vox significativa) and \"Difference of speech from the noun and the verb\" (said 1.6.3, cue: cuius partium aliquid significativum est separatim)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.10.2",
+   "la": "Manifestat autem membra divisionis dupliciter: primo quidem per definitionem, quia universale est quod est aptum natum de pluribus praedicari",
+   "finding": "Aquinas says the members of the division are made known in two ways, the second marked \"secundo, manifestat per exemplum cum subdit quod homo est universale, Plato autem singulare\". 2.2.2.1.3.1.1.2.1.1 \"Division of the subject of enunciations\" has no parts.",
+   "proposed": "Two parts under 2.2.2.1.3.1.1.2.1.1, said and first 1.10.2: \"The universal and the singular made known by definition\" and \"The universal and the singular made known by example\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.14.2",
+   "la": "Et ex hoc ulterius inducit alia duo inconvenientia. Quorum primum est quod non oportebit de aliquo consiliari",
+   "finding": "A counted series (\"alia duo inconvenientia. Quorum primum est ... Secundum inconveniens est quod omnes actiones humanae ... erunt superfluae\") is not listed under 2.2.2.1.3.2.2.2.1.1.",
+   "proposed": "List under 2.2.2.1.3.2.2.2.1.1, said and first 1.14.2: \"First further absurdity\" and \"Second further absurdity\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.2.2.1.1.2.1.1.1.2.1",
+   "key": "2.2.5",
+   "la": "Et primo, ponit conclusionem numeri; secundo, ponit earum habitudinem; ibi: quarum duae quidem et cetera; tertio, rationem numeri explicat",
+   "finding": "\"Their number: four\" has a pronoun without its noun (rule 3); read in a list it does not say whose number.",
+   "proposed": "\"Number of such enunciations: four\"; and for the third sibling, \"Reason for the number of such enunciations\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.2.2.1.1.2.1.1.1.2.2",
+   "key": "2.2.5",
+   "la": "ostendit habitudinem praedictarum enunciationum ad invicem",
+   "finding": "\"Their relation, as privations to affirmation and negation\" has a pronoun without its noun, and its gloss gives half of what Aquinas reports (\"duae dictarum enunciationum se habent ... sicut privationes; aliae vero duae minime\"), a place he calls \"breviter et obscure dictum\".",
+   "proposed": "\"Relation of the four enunciations to one another\"."
+  }
+ ]
+}

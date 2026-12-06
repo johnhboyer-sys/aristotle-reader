@@ -1,0 +1,135 @@
+{
+ "chunk": "Phys-3",
+ "parts_read": 628,
+ "lectiones_read": 45,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "6.2.4",
+   "la": "Secundum proponit, ibi: si igitur necesse est et cetera",
+   "finding": "Aquinas counts two suppositions (\"Praemittit ergo primo duo. Primum est …\") and gives the second its own cue, but the draft leaves P2:2.1.1.2.2.1.3.1 (\"Preliminaries: two suppositions\") without members. At 8.9.2–3 the draft does divide the same formula (\"Praemittit autem duo … Secundo ibi\"). Other counted series of this kind go unlisted, there without cues, at 6.4.10, 6.9.2, 6.10.7 (\"duas suppositiones\"), and 8.5.3 (\"tria ponit\").",
+   "proposed": "Under P2:2.1.1.2.2.1.3.1 list \"First supposition\" (said and first 6.2.4, no cue) and \"Second supposition\" (said and first 6.2.4, ibi \"si igitur necesse est\"). \"Supposition\" is Aquinas's word for them at 6.2.5 (\"contra secundam suppositionem\") and 6.2.8 (\"contra primam suppositionem\"). One ruling on counted suppositions and points would settle the other four places."
+  },
+  {
+   "kind": "HEADING",
+   "id": "P2:2.1.1.2.2.2.1.1",
+   "key": "6.3.1",
+   "la": "Dicit ergo primo quod etiam tempus necesse est similiter esse divisibile et indivisibile, et componi ex indivisibilibus, sicut longitudo et motus",
+   "finding": "The heading is a bare \"The proposition\", which does not name the matter of the part (rule 3). The same fault recurs through the section: 12 parts are headed \"The proposition\", 15 \"Proof of the proposition\", 3 \"Proof\", 3 \"The proposition shown\", and 1 \"The proof\", while other parts in the same draft name the matter (\"The proposition: time and magnitude alike infinite\").",
+   "proposed": "Here: \"The proposition: time divisible as length and motion are\", and its sibling P2:2.1.1.2.2.2.1.2 \"Proof that time is divisible as length and motion are\". The other bare headings to be filled in the same way from each part's \"Dicit ergo primo\"."
+  },
+  {
+   "kind": "LIST",
+   "id": "P2:2.1.1.2.2.2.1.2.1",
+   "key": "6.3.2",
+   "la": "probat propositum tribus rationibus: quarum prima sumitur per aeque velocia; secunda per velocius et tardius",
+   "finding": "Three counted arguments for one conclusion are made parts headed \"Proof from …\" (this part and its siblings .2 and .3), against rule 2. The cause is that the second argument is itself divided and the drafters' checker lets a listed member have no children. The same was done at 6.1.3 (\"rationes duas\"), 6.11.4 (Zeno's \"quatuor rationes\", which the drafter marked), 8.17.1 (\"tres dubitationes\"), and 8.21.16 (\"duabus rationibus\").",
+   "proposed": "The owner to rule whether a listed member may itself be divided. If it may not, head these by place and his word: \"First argument: from equally swift mobiles\", \"Second argument: from the swifter and the slower\", \"Third argument: from one and the same mobile\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "P2:2.1.1.2.2.2.1.2.2.2.1",
+   "key": "6.3.9",
+   "la": "Secundum est, quod omne quod movetur, contingit moveri velocius et tardius",
+   "finding": "The heading gives only the first preliminary (\"all motion in time, and motion possible in any time\"). Aquinas counts a second, that whatever is moved can be moved more swiftly and more slowly, and the proof by turns from the swifter to the slower rests on it.",
+   "proposed": "Preliminaries: all motion in time, and whatever is moved able to be moved more swiftly and more slowly"
+  },
+  {
+   "kind": "LIST",
+   "id": "P2:2.2.2.1.2.2.1.a1",
+   "key": "6.10.6",
+   "la": "resumit quoddam quod supra probatum est, scilicet quod nihil quiescat in impartibili temporis; et resumit etiam duas rationes quibus hoc supra probatum est",
+   "finding": "The two listed members (a1 and a2) stand under \"No first in rest\" as if they were two arguments for that conclusion. They are the two reasons recalled for a premise, that nothing rests in an indivisible of time; the proof of the part's conclusion comes after them (\"Isto autem probato, procedit ulterius ad principale propositum ostendendum\").",
+   "proposed": "Head them \"First argument recalled, that nothing rests in an indivisible of time\" and \"Second argument recalled\", or drop the two members, since the part has one proof of its own conclusion."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "6.13.3",
+   "la": "Et primo ostendit quod non est similis ratio de loci mutatione et aliis mutationibus",
+   "finding": "Aquinas says what is done first on local motion, and at 6.13.4 what is done next (\"Unde consequenter hoc ostendit alia ratione\"); the draft leaves P2:2.2.2.2.3.1.2 (\"No infinite local motion\") undivided. This one is less sure than the others: he gives no \"secundo\" and no cue.",
+   "proposed": "Under P2:2.2.2.2.3.1.2 add \"Unlikeness of local motion to the other changes\" (said and first 6.13.3) and \"Proof by another argument that no local motion is infinite\" (said and first 6.13.4)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "7.4.3",
+   "la": "Deinde cum dicit: huic autem et cetera, probat secundum, quod in alteratione sensus alterans et alteratum sint simul",
+   "finding": "The proof by reason is a syllogism whose two premises Aquinas proves in turn: the first at 7.4.2 (\"Primum sic probat\"), the second here, with its own cue. The draft has neither part, and its heading for P2:3.1.3.1.2.2.2.2 (\"Proof by reason: alteration as by sensible qualities\") names only the first premise.",
+   "proposed": "Under P2:3.1.3.1.2.2.2.2 add \"Proof of the first premise: all alteration by sensible qualities\" (said and first 7.4.2) and \"Proof of the second premise: the altering and the altered together in alteration of sense\" (said and first 7.4.3, ibi \"huic autem\"). Parent heading: \"Proof by reason, from alteration of sense\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "P2:3.2.1.2.2.1",
+   "key": "7.7.3",
+   "la": "primo obiicit ad hoc quod motus circularis sit aeque velox motui recto; secundo obiicit in contrarium",
+   "finding": "\"Objection to circular motion as equal in speed to straight motion\" reads as an argument against comparing them. \"Obiicit ad hoc quod\" argues for it: the argument ends \"Videtur ergo quod similiter oporteat dicere quod motus rectus sit velocior aut tardior circulari\", and the argument against comes second (\"obiicit in contrarium\").",
+   "proposed": "\"Argument that circular motion is comparable in speed with straight motion\"; its child P2:3.2.1.2.2.1.1 \"The argument\" in place of \"The objection\"; its sibling P2:3.2.1.2.2.2 \"Argument to the contrary\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "7.8.9",
+   "la": "quaerit duas quaestiones: unam de specie, et aliam de definitione",
+   "finding": "A counted series of two questions (\"Quaerit ergo primo de specie\", \"Secundam quaestionem movet de definitione\") has no listed members under P2:3.2.1.3.2.3.1.3.3 (\"How difference of species is to be judged\").",
+   "proposed": "Under P2:3.2.1.3.2.3.1.3.3 list \"First question\" (la \"Quaerit ergo primo de specie\") and \"Second question\" (la \"Secundam quaestionem movet de definitione\"), both said and first 7.8.9, no cue."
+  },
+  {
+   "kind": "NESTING",
+   "id": "P2:3.2.1.3.2.3.2.2.3",
+   "key": "7.8.12",
+   "la": "movet quaestionem circa positam solutionem: et est quaestio quam primo movet, talis",
+   "finding": "The draft sets four siblings under \"What equal speed in alteration depends on\". Aquinas has two: the answer (\"Et primo ponit responsionem\", 7.8.11) and a question about it (\"Secundo ibi: utrum ergo\", 7.8.12). \"Quam primo movet\" opens a new count inside the second, which \"Secundo ibi: hic igitur\" (7.8.13) and \"Tertio ibi: sed utrum oporteat\" (7.8.14) carry on.",
+   "proposed": "Under P2:3.2.1.3.2.3.2.2 keep two parts: \"The answer: the same thing altered in equal time\" (7.8.11; its cue is \"sed sit idem\", from \"respondet cum subdit: sed sit idem\"), and \"The question on the answer: sameness of the affection or of the subject\" (7.8.12). Under the second: \"The question raised\" (7.8.12), \"Solution as to the affection\" (7.8.13, now P2:3.2.1.3.2.3.2.2.3), and \"The question as to the subject, and its solution\" (7.8.14, now P2:3.2.1.3.2.3.2.2.4)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "P2:4.1.2.2.1",
+   "key": "8.3.1",
+   "la": "primo ponit rationem contra eorum positionem; secundo contra rationem quam supponebant",
+   "finding": "\"Against their position: a fiction without reason\" and its sibling P2:4.1.2.2.2 \"Against the reason they assumed: that it is so by nature\" have \"their\", \"they\", and \"it\" without the nouns (rule 3), and read alone they do not say whose position is meant.",
+   "proposed": "\"Argument against the position of Anaxagoras and Empedocles: a fiction without reason\" and \"Argument against the reason Anaxagoras and Empedocles assumed: that motion is so by nature\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "P2:4.2.1.3.2.1.1.1.1.2.1",
+   "key": "8.7.4",
+   "la": "Et primo ostendit in quibus sit manifestum; secundo ostendit de iis in quibus est dubium",
+   "finding": "\"Where it is plain: …\" and its sibling P2:4.2.1.3.2.1.1.1.1.2.2 \"Where it is doubtful: …\" have \"it\" without its noun (rule 3); the noun is in 8.7.4's opening, \"omne quod movetur, ab alio moveri\".",
+   "proposed": "\"What is plainly moved by another: things moved by force and things that move themselves\" and \"What is doubtfully moved by another: heavy and light things moved by nature\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "8.9.3",
+   "la": "Et hoc patet per duas rationes. Quarum prima est, quod primum movens movet secundum movens, sed non e converso. Secunda ratio est",
+   "finding": "Two counted arguments for one conclusion, that the first mover moves more than the last, have no listed members under P2:4.2.1.3.2.1.1.1.2.1.1.1.1.2 (\"The first mover compared with the second\").",
+   "proposed": "Under P2:4.2.1.3.2.1.1.1.2.1.1.1.1.2 list \"First argument\" (la \"Quarum prima est\") and \"Second argument\" (la \"Secunda ratio est\"), both said and first 8.9.3, no cue."
+  },
+  {
+   "kind": "HEADING",
+   "id": "P2:4.2.1.3.2.1.1.2.2.2",
+   "key": "8.12.4",
+   "la": "secundo quod tale movens magis debet esse unum quam plura",
+   "finding": "\"Such a mover as rather one than many\" leans on the heading before it to say which mover; read alone in a list it does not stand (rule 7).",
+   "proposed": "The first everlasting mover as rather one than many"
+  },
+  {
+   "kind": "NESTING",
+   "id": "P2:4.2.1.3.2.2.1",
+   "key": "8.13.1",
+   "la": "tertio concludit solutionem cuiusdam dubitationis supra motae, ibi: manifestum igitur factum est ex dictis et cetera",
+   "finding": "By 8.13.1 this solution is the third of three parts whose first two are P2:4.2.1.3.2.1.2.1 (\"primo commemorat\") and P2:4.2.1.3.2.1.2.2 (\"secundo … accipit rationem\"). The draft sets it alone under \"The first mobile as always moved\", after that part's two listed arguments, where no word of Aquinas puts it. The drafter followed 8.7.1 for 8.13.7 against 8.13.5 (\"primo quod primum movens sit immobile; secundo quod primus motus sit sempiternus, ibi: at vero si aliquid est\"), and so also dropped that \"primo\" as a level.",
+   "proposed": "Inside lectio 13 follow 8.13.1 and 8.13.5: (1) Points recalled; (2) The argument, with (a) \"The first mover as immobile\" [proof; removal of an objection] and (b) \"The first motion as everlasting\" [two listed arguments, 8.13.7]; (3) \"Solution to the earlier question why some things are always moved and others not\" (8.13.9). If the owner keeps 8.7.1's plan and the broad part at 8.13.7, the solution should at least stand beside that part, not under it."
+  },
+  {
+   "kind": "HEADING",
+   "id": "P2:4.2.2.2.2.1.2.2.1.2",
+   "key": "8.21.17",
+   "la": "ponit quoddam per quod alicui videri posset quod in magnitudine infinita sit potentia finita",
+   "finding": "\"What might make it seem otherwise: …\" has \"it\" without its noun and \"otherwise\" without its term (rule 3); Aquinas names what might seem so.",
+   "proposed": "What might make a finite power seem to be in an infinite magnitude: a lesser magnitude with greater power"
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "chunk": "Mete",
+ "parts_read": 424,
+ "lectiones_read": 30,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.6.8",
+   "la": "Sextum autem signum est de quodam fonte aquae latae",
+   "finding": "Aquinas counts seven signs here (\"Quorum primum … Sextum autem signum est … Septimum autem signum est\"); the draft lists five under [2.2.1.2.1.1.2.2.2.2.3.2.3] and stops.",
+   "proposed": "Add two listed members under 2.2.1.2.1.1.2.2.2.2.3.2.3, said and first 2.6.8: \"Sixth sign\" (la \"Sextum autem signum est\") and \"Seventh sign\" (la \"Septimum autem signum est\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.8.3",
+   "la": "Et hoc manifestat per duo signa. Quorum unum est",
+   "finding": "Aquinas numbers two signs that wind gathers little by little; the draft lists none under [2.2.1.2.1.2.1.1.2.2.2], though it lists the like pair of signs at 1.5.9.",
+   "proposed": "Add listed members under 2.2.1.2.1.2.1.1.2.2.2, said and first 2.8.3: \"First sign\" (la \"Quorum unum est\") and \"Second sign\" (la \"Aliud signum est\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.14.13",
+   "la": "Huius ergo sunt duae causae. Una quidem",
+   "finding": "Aquinas numbers two causes why no frost falls on mountains (\"Una quidem … Secunda autem causa est\"); the draft lists none under [2.2.1.1.3.2.1.2.2.1.2.3.1.2], though it lists the three causes at 2.1.7. Less sure than the signs: the count is of causes of the sign, inside one paragraph.",
+   "proposed": "Add listed members under 2.2.1.1.3.2.1.2.2.1.2.3.1.2, said and first 1.14.13: \"First cause\" (la \"Una quidem\") and \"Second cause\" (la \"Secunda autem causa est\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.17.7",
+   "la": "Primo ponit tria exempla. Quorum primum est de terra Aegypti",
+   "finding": "Aquinas numbers three examples (\"Quorum primum … Secundum exemplum … Tertium exemplum\"); the draft keeps them in one heading under [2.2.1.1.3.2.2.2.2.3.1] and lists no members (rule 2).",
+   "proposed": "Add listed members under 2.2.1.1.3.2.2.2.2.3.1, said and first 1.17.7: \"First example\", \"Second example\" (la \"Secundum exemplum est\"), and \"Third example\" (la \"Tertium exemplum est\"); the parent may then read \"Three examples of land and sea exchanged\"."
+  },
+  {
+   "kind": "LIST",
+   "id": "1.1.a1",
+   "key": "1.1.3",
+   "la": "Unde tria facit. Primo ponit de quo sit actum in libro physicorum",
+   "finding": "Aquinas says \"tria facit\" and then says what each does, with a cue for each (\"cum dicit: de primis quidem igitur causis naturae\"); these are three parts, as the four of 1.1.5 are, but the draft lists them as a counted series headed \"First book\", \"Second book\", and \"Third book\" (1.1.a1–a3), which name nothing.",
+   "proposed": "Make 1.1.a1–a3 parts of 1.1: \"What was treated in the Physics\", \"What was treated in the De caelo\", and \"What was treated in the De generatione\"."
+  },
+  {
+   "kind": "NOT-A-PART",
+   "id": "2.2.1.1.3.1.2.2.2.2.1.1.1.1",
+   "key": "1.11.3",
+   "la": "Circa primum tria facit. Primo resumit quaedam superius dicta",
+   "finding": "Aquinas announces no \"first mode\": \"Circa primum\" points back to \"primo ostendit cometas apparere ex duabus causis\", so by his words the three parts (1.11.3–5) stand directly under [2.2.1.1.3.1.2.2.2.2.1.1.1], and \"assignat alium modum\" (1.11.6) follows them. The node \"First mode\" is the drafter's inference from \"alium modum\", and it was not marked unsure.",
+   "proposed": "Either drop the node and set its three children, then \"Another mode of the appearance of comets: the exhalation under one of the stars\" (1.11.6), under 2.2.1.1.3.1.2.2.2.2.1.1.1; or keep the grouping as an inference and mark it so. The owner should choose."
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.2.1.1.2.2.1",
+   "key": "1.3.3",
+   "la": "Et circa hoc tria facit. Primo movet quaestionem",
+   "finding": "This node and its sibling [2.2.1.1.2.2.2] (\"Things manifest about the order of the elements\") are marked broad, but both lie inside the one paragraph 1.3.3; no major part begins there. Only the third sibling [2.2.1.1.2.2.3] leads to a split by lecture (1.3.4–9, then lect. 4–5).",
+   "proposed": "Set broad to false on 2.2.1.1.2.2.1 and 2.2.1.1.2.2.2."
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.2.1.1.1",
+   "key": "1.3.1",
+   "la": "in prima dicit de quo est intentio",
+   "finding": "Five statements of intention are marked broad, each a sentence or one paragraph inside a lecture: [2.2.1.1.1] (1.3.1), [2.2.1.1.3.2.1.1] (1.14.2), [2.2.1.2.1.1.1] (2.1.2), [2.2.1.2.1.1.2.2.2.1] (2.2.1), and [2.2.1.2.1.2.2.1.1] (2.13.2). None begins a major part, and \"Statement of the intention\" recurs five times in the broad outline.",
+   "proposed": "Set broad to false on the five. Where the one broad sibling left then covers the same lectiones as its parent ([2.2.1.1.3.2.1.2], lect. 14–15), set it to false too, so that [2.2.1.1.3.2.1] is the leaf."
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.2.1.2.1.2.1",
+   "key": "2.7.1",
+   "la": "in secunda de speciebus ventorum, ibi: de positione et cetera",
+   "finding": "Four broad nodes have one child because Aquinas announces a second member that this commentary does not reach, and the outline does not say so: [2.2.1.2.1.2.1] (species of winds, lect. 11–12, absent from in/Mete.json, a gap in mid-work), [2.2] (the mixed body, \"in quarto libro\", 1.3.1), [2.2.1.2] (consequent passions, \"in tertio libro\", 2.1.1), and [2.2.1.2.1.2.2] (thunder, 2.13.1). As drawn, \"Winds in common\" reads as all of \"The winds themselves\".",
+   "proposed": "For the owner to rule: add a broad stub for each announced member, marked as not reached by the commentary (e.g. \"Species of winds (not in this commentary)\"), or say so in the parent heading."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.2.2.3.2.2.3.2.1.2",
+   "key": "1.5.8",
+   "la": "ignis qui ambit inferiores partes mundi, ex motu corporis caelestis, fertur quadam violentiam deorsum, et spargitur per aerem",
+   "finding": "The heading says \"the surrounding air set on fire\"; the Latin says the surrounding fire is carried down and scattered through the air.",
+   "proposed": "Second cause, proper to the sun's motion: the surrounding fire carried down"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.2.1.2.1.3.2",
+   "key": "1.14.6",
+   "la": "In prima enim transmutatione, secundum quam aqua subtiliatur et elevatur, medium est vapor",
+   "finding": "The heading names \"cloud and mist\" as the mean; Aquinas names vapor for the first transmutation and cloud for the second, and mist (nebula) is only what is left over from the cloud.",
+   "proposed": "The mean in these transmutations: vapor and cloud"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.2.2.1.2.1.2.1",
+   "key": "2.13.7",
+   "la": "sequitur quod ether naturaliter feratur uersus terram",
+   "finding": "The heading says ether is \"carried down into the earth\"; in Anaxagoras's opinion ether moves up by nature, the earth is above part of the heaven, and so ether enters the hollows of the earth's lower side (\"ether inclusus in terram mouet ipsam\").",
+   "proposed": "Anaxagoras's opinion: ether shut in the hollows of the earth, and its refutation"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.2.2.2.1.2.1",
+   "key": "2.2.3",
+   "la": "quare aqua maris non est dulcis et potabilis, sed salsa",
+   "finding": "The heading adds \"why rivers are fresh\"; the doubt Aquinas states asks only why sea water is salt and not sweet.",
+   "proposed": "Doubt against the sea as the natural place of water: why sea water is salt"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.2.2.2.2.2.3",
+   "key": "1.17.6",
+   "la": "assignat ex praedictis causam diuturnitatis fluviorum",
+   "finding": "\"Lastingness\" is an awkward coinage for diuturnitas (rule 6).",
+   "proposed": "Cause of the long duration of rivers"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.1.1",
+   "key": "1.6.1",
+   "la": "primo determinat de stellis cadentibus, et his quae similem habent causam",
+   "finding": "Parent [2.2.1.1.3.1.1] \"Falling stars and the like\" and this child \"Falling stars and other such things\" say the same thing, one under the other in the broad outline. Aquinas tells them apart: the parent takes in \"his quae similem habent causam\" (lect. 6–8), the child only \"stellis cadentibus et aliis huiusmodi\" (lect. 6–7).",
+   "proposed": "Parent 2.2.1.1.3.1.1: \"Falling stars and things with a like cause\"; child 2.2.1.1.3.1.1.1: \"Falling stars and the like\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.2.2.3.2.2.3.2.1",
+   "key": "1.5.5",
+   "la": "primo ponit quaestionis solutionem; secundo probat verum esse quod in quaestione supponebatur",
+   "finding": "Parent [2.2.1.1.2.2.3.2.2.3.2] \"The question solved\" and this child \"Solution to the question of heat\" cannot be told apart; the child should add its difference (rule 4).",
+   "proposed": "Parent 2.2.1.1.2.2.3.2.2.3.2: \"Solution to the question of heat\"; this child: \"The solution: two causes of heat from the heavenly bodies\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.2.2.2.2.1.2.1.2.3",
+   "key": "2.2.4",
+   "la": "tertio solvit dubitationem",
+   "finding": "Under \"Solution to the doubt\", the third child \"The doubt solved\" repeats the parent and adds nothing (rule 4); its siblings name their matter.",
+   "proposed": "The solution itself: sweet water raised, salt water left in the natural place of water"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.2.2.2.2",
+   "key": "1.11.2",
+   "la": "primo assignat causam de apparitione cometae; secundo de loco et tempore apparitionis",
+   "finding": "\"Cause of comets\" does not name the two terms its children take up, and three headings in a line then say nearly the same (\"Cause of comets\", \"Cause of the appearance of comets\", \"Cause of the appearance assigned\").",
+   "proposed": "Causes of the appearance of comets and of its place and time"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.3.2.1.1",
+   "key": "1.12.2",
+   "la": "quidam de numero philosophorum qui vocantur Pythagorici, dixerunt quod lacteus circulus est quaedam via",
+   "finding": "The three sibling opinions are not parallel: the second is headed by its holder, the first and third by their content, and the children of the first and third read only \"The opinion stated\" and \"Refutation of the opinion\". Aquinas names the first's holders (some Pythagoreans) and gives the second to \"sectatores Anaxagorae et Democriti\" (1.12.4).",
+   "proposed": "Siblings: \"Some Pythagoreans' opinion: the Milky Way as a path of a star or of the sun, and its refutation\"; \"Opinion of the followers of Anaxagoras and Democritus: the light of stars the sun does not look upon, and its refutation\"; \"The third opinion: a reflection of sight from stars to the sun, and its refutation\". Children: \"The Pythagoreans' opinion stated\", \"Refutation of the Pythagoreans' opinion\"; \"The third opinion recited\", \"Refutation of the third opinion\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.1.1.2.1",
+   "key": "1.6.2",
+   "la": "Primo praemittit causas generationis praedictorum",
+   "finding": "Pronoun without its noun: \"Causes of their generation\" (rule 3).",
+   "proposed": "Causes of the generation of falling stars and the like: the twofold exhalation"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.1.1.2.2.1",
+   "key": "1.6.3",
+   "la": "primo assignat rationem generationis harum passionum",
+   "finding": "Pronoun without its noun: \"Reason for their generation\" (rule 3).",
+   "proposed": "Reason for the generation of falling stars and the like"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.1.1.2.2.2.1",
+   "key": "1.7.4",
+   "la": "primo assignat rationem de modo motus huiusmodi astrorum cadentium",
+   "finding": "Pronoun without its noun: \"Their manner of motion\" (rule 3); Aquinas names the falling stars.",
+   "proposed": "Manner of motion of falling stars"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.1.1.2.2.2.2",
+   "key": "1.7.4",
+   "la": "secundo determinat locum generationis eorum",
+   "finding": "Pronoun without its noun: \"Their place of generation\" (rule 3).",
+   "proposed": "Place of generation of falling stars: below the moon"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.1.2.2.1",
+   "key": "1.8.2",
+   "la": "primo assignat causam quare appareant praedicta",
+   "finding": "Pronoun without its noun: \"Why these appear\" (rule 3).",
+   "proposed": "Why chasms, trenches, and blood-red colors appear"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.3.2.2.2.1.1",
+   "key": "1.13.3",
+   "la": "Primo ostendit causam apparitionis lactei circuli",
+   "finding": "Pronoun without its noun (\"Cause of its appearance\"), and with the noun put back the heading only repeats its parent, \"Cause of the appearance of the Milky Way\".",
+   "proposed": "Cause of the appearance of the Milky Way: exhalation gathered under the many stars"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.1.3.2.2.2.1.2",
+   "key": "1.13.4",
+   "la": "ostendit causam quare in hac determinata parte caeli circuli lactei claritas apparet",
+   "finding": "Pronoun without its noun: \"Cause of its appearance in this part of the heaven\" (rule 3); \"this part\" also needs the text.",
+   "proposed": "Why the brightness of the Milky Way appears in one determinate part of the heaven"
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.1.3.2.1.2.1.3",
+   "key": "1.14.5",
+   "la": "ostendit modum generationis horum de quibus intendit",
+   "finding": "Pronoun without its noun: \"The mode of their generation\" (rule 3).",
+   "proposed": "Mode of generation of the passions from the moist exhalation"
+  }
+ ]
+}

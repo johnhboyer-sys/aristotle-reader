@@ -1,0 +1,191 @@
+{
+ "chunk": "Meta-4",
+ "parts_read": 558,
+ "lectiones_read": 37,
+ "findings": [
+  {
+   "kind": "BROAD",
+   "id": "M4:2",
+   "key": "11.1.1",
+   "la": "primo sub quodam compendio recolligit ea quae dicta sunt tam in hoc libro, quam in libro physicorum, utilia ad cognitionem substantiarum separatarum. Secundo de ipsis substantiis separatis inquirit, circa medietatem sequentis libri, ibi, sed quoniam tres sunt substantiae.",
+   "finding": "The draft starts this part at XI.1 on the word of 11.1.1 but does not keep 11.1.1's two parts, the summary (XI.1-XII.4) and the inquiry into the separate substances themselves (XII.5-12): it pairs Book XI with the whole of Book XII, so the inquiry sits four levels down at M4:2.2.2.2.2. Its own la comes from 7.1.1, which starts the part \"in duodecimo libro, ibi, de substantia quidem\", against first=11.1.1 and ibi null.",
+   "proposed": "The drafter's doubt, settled as far as the Latin allows: 11.1.1 and 12.1.1-12.2.5 give two plans that cannot both stand, and the owner must choose. Either (a) follow 11.1.1: under M4:2, \"Summary of what serves the knowledge of the separate substances\" (XI.1-XII.4), with children \"What precedes the consideration of substance\" (XI) and \"What belongs to the consideration of substance\" (XII.1-4, ibi \"de substantia quidem theorica\"), then \"Inquiry into the separate substances themselves\" (XII.5-12, ibi \"sed quoniam tres sunt substantiae\"); or (b) keep Book XII's own nesting as drafted (it is what 12.2.5 says: \"primo de substantia sensibili. Secundo de substantiis immobilibus\") and take M4:2's la and said from 11.1.1 (\"accedit ad tractandum specialiter de substantiis separatis\"), so that first=11.1.1 agrees with the paragraph quoted. I lean to (b)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "10.4.34",
+   "la": "ponit tres modos eius quod est diversum. Quorum primus est quod diversum dicitur omne quod est aliud per oppositum ad idem.",
+   "finding": "Aquinas counts three modes of the diverse (\"Quorum primus est … Alius modus est … Tertius autem modus est\"), and the draft does not list them, though it lists the three ways of same and the four ways of like in the same lectio.",
+   "proposed": "Under M4:1.2.1.2.2.2.1 add listed members \"First way\", \"Second way\", \"Third way\", all at 10.4.34."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "10.4.42",
+   "la": "Deinde cum dicit quod autem probat per inductionem quod dixerat de ratione differentiae",
+   "finding": "Inside the part on the different (M4:1.2.1.2.2.2.2, from 10.4.37) Aquinas marks a second step with its own cue, the proof by induction; the draft has one undivided part.",
+   "proposed": "Under M4:1.2.1.2.2.2.2 add two parts: \"How difference differs from diversity\" (first 10.4.37, ibi \"differentia vero\") and \"Proof by induction of the notion of difference\" (first 10.4.42, ibi \"quod autem\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "10.8.7",
+   "la": "Deinde cum dicit uno quidem manifestat secundum, scilicet qualiter multa opponantur paucis",
+   "finding": "Aquinas divides the solution in two at 10.8.6 (\"Duo autem superius in obiiciendo tetigerat … Primo ergo manifestat primum\") and opens the second with a cue at 10.8.7; the draft leaves M4:1.2.2.1.1.2.2.2.2.1.1 undivided.",
+   "proposed": "Under M4:1.2.2.1.1.2.2.2.2.1.1 add \"How much is the same as many\" (first 10.8.6) and \"How the many are opposed to the few\" (first 10.8.7, ibi \"uno quidem\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "10.12.1",
+   "la": "Primo ergo praemittit duo ad ostendendum propositum: quorum primum est, quod contraria sunt diversa specie",
+   "finding": "Two premises are counted (the second at 10.12.2, \"Secundum est\") and not listed, though the draft lists counted premises at 11.9.1 and 12.11.7.",
+   "proposed": "Under M4:1.2.2.2.2.2.1 add listed members \"First premise\" (10.12.1) and \"Second premise\" (10.12.2)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "10.2.24",
+   "la": "Deinde cum dicit quod quidem epilogat quae dicta sunt",
+   "finding": "A closing summary that Aquinas marks with \"cum dicit\" and a cue has no part. The same holds at 10.9.15 (\"concludit epilogando quod supra de mediis dictum est\") and 10.11.9 (\"epilogat quod dixerat\"). A small matter, and one rule for the owner to give.",
+   "proposed": "Add \"Summary of the one as measure\" (10.2.24, ibi \"quod quidem\") as the last part of M4:1.1.2.1, \"Summary of intermediates\" (10.9.15) as the last part of M4:1.2.2.1.2, and \"Summary of the solution\" (10.11.9) as the last part of M4:1.2.2.2.2.1.2; or rule that an epilogue outside the announced plan makes no part."
+  },
+  {
+   "kind": "LIST",
+   "id": "M4:2.1.1.2.1.a2",
+   "key": "11.2.5",
+   "la": "Deinde cum dicit si autem movet aliam quaestionem, quae videtur sequi, si non sit aliqua substantia separata a sensibilibus.",
+   "finding": "The known question, reported once because here it hides matter: under the listed second doubt Aquinas marks two further questions with cues (11.2.4 \"adhuc autem\", 11.2.5 \"si autem\"), and the list cannot show them. Other places of the kind: 10.7.2-3 (first argument in two steps), 11.1.15-18 (the third question, then the return to the second), 11.10.26-36 (first argument from place).",
+   "proposed": "If a listed member may have children: under the second doubt add \"Whether something separable exists beside all sensible substances or beside some\" (11.2.4) and \"Whether matter or form is the first principle, if no substance is separate\" (11.2.5). If not, make the two doubts of 11.2.1 parts, so the two can hang under the second."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M4:1.2.2.1.1.1.2.2.1.3",
+   "key": "10.6.14",
+   "la": "Si itaque restat tertio ostendendum, quod contrarietas sit privatio",
+   "finding": "The la opens with Aristotle's cue, and ibi is null.",
+   "proposed": "ibi: \"Si itaque\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M4:2.1.2.1.1.1.2",
+   "key": "11.3.2",
+   "la": "Videtur itaque ostendit quod omnia reducuntur ad aliquid unum",
+   "finding": "The la opens with Aristotle's cue, and ibi is null.",
+   "proposed": "ibi: \"Videtur itaque\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M4:2.2.2.2.1.1.2.2.3.2",
+   "key": "12.3.14",
+   "la": "Palam itaque secundo excludit rationem propter quam ponebant ideas separatas",
+   "finding": "The la opens with Aristotle's cue, and ibi is null.",
+   "proposed": "ibi: \"Palam itaque\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M4:2.2.2.2.2.1.2.1.2.2",
+   "key": "12.8.16",
+   "la": "At vero secundo, quia supra ostenderat quod primum movens non movetur motu locali, ostendit consequenter quod nec etiam aliis motibus",
+   "finding": "The draft's la is only \"At vero secundo\", which is the cue and the ordinal and announces nothing; ibi is null.",
+   "proposed": "ibi: \"At vero\"; la: \"secundo, quia supra ostenderat quod primum movens non movetur motu locali, ostendit consequenter quod nec etiam aliis motibus\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M4:2.2.2.2.2.1.2.3.2.2.2.2.2",
+   "key": "12.12.31",
+   "la": "Si autem ostendit quod inconveniens sequitur ponentibus naturas quasdam separatas",
+   "finding": "The la opens with Aristotle's cue, and ibi is null.",
+   "proposed": "ibi: \"Si autem\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M4:2.1.2.1.2.2.2.1.2.1",
+   "key": "11.5.11",
+   "la": "Ponebat autem Heraclitus duo, scilicet quod affirmatio et negatio sit simul vera.",
+   "finding": "The exposition of the part against Heraclitus begins in the dividing paragraph itself, where Aquinas sets out Heraclitus's two positions; the draft gives first=11.5.12.",
+   "proposed": "first: 11.5.11 (its first child, M4:2.1.2.1.2.2.2.1.2.1.1, keeps 11.5.12)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:1.2.2.1.1.2.2.2.1.2",
+   "key": "10.8.2",
+   "la": "Probat enim, quod si unum opponitur multis, quod unum sit paucum vel pauca.",
+   "finding": "The heading (\"Proof that the many, taken without distinction, cannot be opposed to the one\") states a conclusion Aquinas does not draw here: what is proved is that the one would be few, and the next part shows that to be impossible.",
+   "proposed": "\"Proof that the one, if opposed to the many without distinction, is few\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:1.1.2.2.3.a1",
+   "key": "10.3.14",
+   "la": "Ostendit autem quod significat idem, tribus rationibus.",
+   "finding": "The three listed members are headed \"First reason\", \"Second reason\", \"Third reason\"; his word is ratio, which the owner's De anima and the other 31 listed members of this section render \"argument\".",
+   "proposed": "\"First argument\", \"Second argument\", \"Third argument\" (a1-a3)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:2.1.2.1.2.2.2.1.1",
+   "key": "11.5.4",
+   "la": "Primo disputat contra negantes hoc principium simpliciter.",
+   "finding": "The heading renders simpliciter as \"in general\"; rule 6 asks for _simpliciter_.",
+   "proposed": "\"Disputation against those who deny the first principle _simpliciter_\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:2.1.2.1.2.2.2.1.2.1.1",
+   "key": "11.5.12",
+   "la": "Primo ergo inducit rationem contra primum. Secundo contra secundum, ibi, adhuc autem.",
+   "finding": "\"Objection to his first position\" and its sibling \"Objection to his second position\" (M4:2.1.2.1.2.2.2.1.2.1.2) have a pronoun without its noun.",
+   "proposed": "\"Objection to Heraclitus's first position: affirmation and negation true together\" and \"Objection to Heraclitus's second position: a middle between affirmation and negation\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:2.1.2.1.2.2.2.2",
+   "key": "11.5.4",
+   "la": "excludit opinionem negantium illud principium",
+   "finding": "A broad heading, \"How the opinion can be answered\", does not say which opinion and cannot be read in the outline without the text.",
+   "proposed": "\"How the denial of the first principle can be answered\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:2.1.2.1.1.2.1",
+   "key": "11.3.9",
+   "la": "Primo exemplo geometriae ostendit, quod ad unam scientiam pertinet considerare omnia quae reducuntur ad ens",
+   "finding": "\"Shown by the example of geometry\" is a participle with no noun: it does not say what is shown. The same form recurs at M4:2.1.3.1.1.2.1.1.1, M4:2.1.3.1.1.2.1.2.1, M4:2.1.3.1.1.2.1.2.2 (\"Shown from its causes …\"), M4:2.2.2.2.1.1.2.2.3.1, and M4:2.1.3.2.1.2.5 (\"The same shown by examples\").",
+   "proposed": "\"Proof from the example of geometry that one science considers all things reduced to being\"; so too \"Proof by induction that no science considers being per accidens\", \"Proof from the definition of being per accidens\", \"Proof from the causes of being per accidens\", \"Proof from the difference of formal and moving causes\", \"Examples of the one act of mover and mobile\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:2.1.3.1.1.2.1.1",
+   "key": "11.8.2",
+   "la": "Primo ostendit quod nulla scientia considerat de ente per accidens. Secundo, quod nec considerare potest, ibi, quod autem neque contingens.",
+   "finding": "\"That no science considers being per accidens\" and its sibling \"That no science can consider being per accidens\" (M4:2.1.3.1.1.2.1.2) are bare that-clauses, not noun phrases. The same form is at M4:1.2.2.1.1.1.1.1.1.1 (\"That there is a greatest difference\") and M4:2.1.2.1.1.1.2.1.1 (\"That all are reduced to one\").",
+   "proposed": "\"Proof that no science considers being per accidens\" and \"Proof that no science can consider being per accidens\"; \"Proof that there is a greatest difference\"; \"The reduction of all beings to one\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:2.2.2.2.2.1.2.1.1.1",
+   "key": "12.7.5",
+   "la": "Primo ostendit perfectionem primi moventis ex eo quod est intelligibile.",
+   "finding": "\"Its perfection shown\" opens a run of eight headings in XII.7-8 that say \"its\" or \"it\" and never name the first mover (down to M4:2.2.2.2.2.1.2.1.1.1.2.3.1, \"Delight in the soul of the heaven that desires and understands it\"); Aquinas names it.",
+   "proposed": "\"Proof of the first mover's perfection\"; then \"What belongs to the first mover's perfection\", \"The first mover's perfection in itself, as intelligible and desirable\", \"… as intelligible\", \"… as desirable\", \"The first mover's perfection compared with the first mobile\", \"… compared with what desires and understands the first mover\", \"Delight in the soul of the heaven desiring and understanding the first mover\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:2.2.2.2.2.1.2.3.2.2.2.1.2",
+   "key": "12.12.14",
+   "la": "manifestat quomodo in praedictis tribus defecerunt",
+   "finding": "\"How they failed in these three\" has a pronoun without its noun and a \"these\" that leans on the sibling; its children and grandchildren (\"Their failing in …\", five headings) do the same.",
+   "proposed": "\"The three failings of those who say the principles are contraries made clear\", with children \"The failing in positing things from contraries\", \"The failing in positing all things from contraries\", \"The failing to say how things come from contraries\"; under M4:…1.2.2.3, \"The failing in general\" and \"The failing in particular opinions\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M4:2.2.2.2.2.1.2.3.1",
+   "key": "12.11.1",
+   "la": "In prima determinat quaedam dubia circa primam immaterialem substantiam, quantum ad hoc quod est bonum intelligibile et intellectus.",
+   "finding": "The heading says less than the la: Aquinas announces doubts about the first substance, and the draft's \"The first substance as intelligible good and intellect\" (and its sibling M4:2.2.2.2.2.1.2.3.2) reads as plain teaching.",
+   "proposed": "\"Doubts about the first substance as intelligible good and intellect\" and \"Doubts about the first substance as desirable good\"."
+  }
+ ]
+}

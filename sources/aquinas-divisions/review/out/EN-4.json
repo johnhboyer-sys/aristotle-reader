@@ -1,0 +1,159 @@
+{
+ "chunk": "EN-4",
+ "parts_read": 622,
+ "lectiones_read": 28,
+ "findings": [
+  {
+   "kind": "LIST",
+   "id": "E3:2.2.2.2.1.1.2.2",
+   "key": "7.2.2",
+   "la": "contra sex praedicta ponit sex dubitationes",
+   "finding": "The six difficulties are a counted series made parts because three are divided within (the general question, reported here once). It matters here: the solution headings of lect. 3-10 cite the difficulties by number (\"solution to the sixth difficulty\"), and the difficulty headings carry no number, so the reader cannot match them. The probable opinions have the same trouble: Aquinas cites them as first to sixth, the draft numbers them 1-3, 1-2, and one unnumbered.",
+   "proposed": "Whatever is ruled on parts against listed members, head each by its number and Aquinas's word: \"First difficulty: whether one who knows can be incontinent\", \"Second difficulty: the comparison of continence with prudence\", and so to the sixth; and let the probable opinions run first to sixth as 7.2.2 counts them."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.2.2.2",
+   "key": "7.2.9",
+   "la": "ostendit hoc esse inconveniens, duplici ratione",
+   "finding": "\"Proof that this is unfitting\" has a pronoun without its noun (rule 3).",
+   "proposed": "Proof that prudence in the incontinent is unfitting"
+  },
+  {
+   "kind": "PLACE",
+   "id": "E3:2.2.2.2.1.1.2.3.2.1.3.1.3.2.a1",
+   "key": "7.3.17",
+   "la": "Quorum primum est quod etiam illi qui sunt in passionibus praedictis",
+   "finding": "The first example opens in 7.3.17; the draft gives said=7.3.16 and, for la, the words that announce the pair (\"Et hoc probat per duo exempla\"), not the words that open the member.",
+   "proposed": "said=7.3.17; la \"Quorum primum est quod etiam illi qui sunt in passionibus praedictis\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.3.2.2",
+   "key": "7.3.3",
+   "la": "simul in hac parte ostendit differentiam temperantiae et continentiae, solvendo tertiam dubitationem",
+   "finding": "The drafter's doubt settled: the heading names only the sixth difficulty, but Aquinas says this part also solves the third and the fifth (\"solvendo quintam dubitationem\", same paragraph), and its children are so headed. Its sibling names both of its difficulties, so the two are not parallel.",
+   "proposed": "The matter of continence and incontinence: solution to the sixth, third, and fifth difficulties"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.3.2.2.1",
+   "key": "7.4.1",
+   "la": "Et primo ostendit quae sit materia utriusque",
+   "finding": "\"The matter of each\" has a pronoun without its noun, and stands in the broad outline. This is also where the sixth difficulty is solved (\"hanc dubitationem solvere intendens\", 7.4.1).",
+   "proposed": "The matter of continence and of incontinence: solution to the sixth difficulty"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2",
+   "key": "7.4.2",
+   "la": "exequitur propositum. Et primo proponit materiam generalem ut manifestam",
+   "finding": "\"The matter shown\" is a broad heading that cannot stand alone, and does not name the terms its children take up (the general matter, the special matter: rule 4). The broad child below it, \"The special matter\", has the same fault.",
+   "proposed": "\"The general and the special matter of continence and incontinence\"; and for E3:2.2.2.2.1.1.2.3.2.2.1.2.2, \"The special matter of continence and incontinence\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.1.1",
+   "key": "7.4.3",
+   "la": "Primo ostendit propositum. Secundo manifestat quaedam quae dixerat",
+   "finding": "\"The point shown\" names no matter (rule 3: a vague heading); its child then says \"about them\" with no noun above it.",
+   "proposed": "Continence and incontinence said diversely about the necessary and the not necessary pleasures"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.1.2.1",
+   "key": "7.4.10",
+   "la": "Et primo ostendit quare circa ea non sit simpliciter incontinentia",
+   "finding": "\"About them\": a pronoun without its noun, here and in three headings beside and under it (\"what zeal about them is like\", \"no vice or incontinence _simpliciter_ about them\", \"said about them with an addition\").",
+   "proposed": "\"Why there is no incontinence _simpliciter_ about the pleasures not necessary\"; and likewise \"Conclusion: the zeal of men about the pleasures not necessary\", \"Conclusion: no vice or incontinence _simpliciter_ about the pleasures not necessary\", \"Why incontinence about the pleasures not necessary is said with an addition\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.2.2.2.1",
+   "key": "7.5.10",
+   "la": "Et primo proponit quod intendit. Secundo manifestat propositum",
+   "finding": "\"Statement of the point\" and its sibling \"The point made plain\" name no matter, and the two parts under the first (\"Such desires …\", \"… mastered by them …\") then have no noun to lean on: nothing in this branch says the desires are the unnatural ones.",
+   "proposed": "\"Statement that incontinence about unnatural pleasures is not _simpliciter_\", with \"Unnatural desires as beyond the bounds of human vice\" and \"Mastery of unnatural desires as continence by likeness\" under it; sibling \"The statement about unnatural desires made plain\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.3.2.2.2.1.1.2.2.1",
+   "key": "7.7.10",
+   "la": "primo ostendit quis eorum sit melior",
+   "finding": "\"Which of them is better\": a pronoun without its noun; the paragraph says which (\"melior est continentia quam perseverantia. Mollities autem videtur peior quam incontinentia\").",
+   "proposed": "Continence as better than perseverance, softness as worse than incontinence"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.1.1.2.3.2.3.2.2.1.1.1.2",
+   "key": "7.10.6",
+   "la": "manifestat qualiter sint propinqui secundum rationem",
+   "finding": "\"How they are near in reason\", and the next sibling \"How they differ in choice\": pronouns without their nouns under a parent (\"The comparison stated\") that names neither.",
+   "proposed": "\"How the incontinent and the prudent are near in reason\"; \"How the incontinent and the prudent differ in choice\""
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "7.1.12",
+   "la": "Et ponit tres modos secundum quos aliqui fiunt bestiales. Quorum primus est ex conversatione gentis",
+   "finding": "A counted series (three modes) with no listed members. It lies inside the second argument, itself a listed member, so the draft checker would refuse it: the converse of the general question. The two examples at 7.6.3 (\"duo exempla. Quorum primum\"), inside the first argument there, are the same case; at 7.3.16-17 the drafter did list a pair of examples.",
+   "proposed": "If children are allowed under a listed member: under E3:2.2.2.2.1.1.1.1.2.2.2.2.a2, \"First mode\", \"Second mode\", \"Third mode\" (7.1.12); under E3:2.2.2.2.1.1.2.3.2.2.1.2.2.2.1.2.a1, \"First example\", \"Second example\" (7.6.3)."
+  },
+  {
+   "kind": "BROAD",
+   "id": "E3:2.2.2.2.1.2.2.1.1.2",
+   "key": "7.11.5",
+   "la": "Circa primum tria facit. Primo proponit opiniones impugnantium delectationes. Secundo inducit rationes eorum",
+   "finding": "Of three coordinate parts the draft leaves the first (7.11.5) out of the broad outline and makes the second broad, though it begins mid-lecture and is no major part. As the broad leaf for lect. 11 it says the lectio holds only the arguments.",
+   "proposed": "Either mark E3:2.2.2.2.1.2.2.1.1.1 (\"The opinions stated\") broad as well, or head this leaf for what lect. 11 holds: \"The opinions of those who attack pleasure, and the arguments for them\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "7.14.18",
+   "la": "Et haec duo exponit. Primo quidem, quid sit delectabile secundum accidens",
+   "finding": "Aquinas says what Aristotle does in two steps (\"Primo quidem … Consequenter autem exponit, quod delectabilia secundum naturam sunt illa quae faciunt operationem talis naturae\"); the draft has no parts under this one.",
+   "proposed": "Under E3:2.2.2.2.1.2.2.2.2.3.2.2 add two parts, said and first 7.14.18, ibi null: \"The pleasant by accident\"; \"The pleasant by nature\"."
+  },
+  {
+   "kind": "LIST",
+   "id": "E3:2.2.2.2.2.2.2.1.1.1.1.2.1.2.2.2.1",
+   "key": "8.3.11",
+   "la": "ostendit horum amicitias esse facile mutabiles dupliciter. Primo quidem ex parte delectabilium",
+   "finding": "Two ways of showing one conclusion, neither divided further, made parts (this and its sibling \"Change on the side of the lovers\"). Elsewhere the draft lists the same form: \"manifestat dupliciter\" (7.1.9), \"ostendit dupliciter\" (8.2.7), \"ostendit tripliciter\" (8.9.1).",
+   "proposed": "Listed members under E3:2.2.2.2.2.2.2.1.1.1.1.2.1.2.2.2: \"First way\" (8.3.11), \"Second way\" (8.3.12)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.2.1.1.1.2",
+   "key": "8.5.1",
+   "la": "hic determinat de eis per comparationem ad actum proprium amicitiae",
+   "finding": "\"Compared with the act of friendship\" misrenders \"per comparationem ad actum\": the species are treated in relation to the act, not set beside it. A broad heading.",
+   "proposed": "The three species in relation to the act of friendship"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.2.1.1.1.3",
+   "key": "8.6.1",
+   "la": "hic determinat de huiusmodi amicitiis per comparationem ad subiectum, quod sunt ipsi amici",
+   "finding": "The same misrendering of \"per comparationem ad\": \"compared with the subject\". A broad heading.",
+   "proposed": "The three species in relation to the subject, the friends themselves"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E3:2.2.2.2.2.2.2.1.2.2.1.2.1",
+   "key": "8.9.9",
+   "la": "Primo ostendit, quod omnes communicationes similitudinem habent cum communicatione politica",
+   "finding": "One Latin word, \"communicatio\", is \"communication\" and \"community\" in the same heading (\"All communications as like the political community\"). The mix runs through lect. 9-12: \"consists in communication\", \"political communities\", \"household community\", \"distinguished by communication\".",
+   "proposed": "One word throughout, e.g. \"All communities as like the political community\"; then \"All friendship as consisting in community\", \"Friendship as differing with the difference of community\", and so on (or \"communication\" throughout, if that is the owner's word)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "8.11.6",
+   "la": "Et ponit duo. Quorum unum est, quod omnes huiusmodi amicitiae consistunt in quodam superexcessu unius ad alterum",
+   "finding": "A counted pair (\"Quorum unum est … Aliud autem est\") with no listed members; the draft lists the same form at 7.7.1-2 (\"designat duas convenientias\") and 8.7.3 (\"assignat duas differentias\").",
+   "proposed": "Under E3:2.2.2.2.2.2.2.1.2.2.2.1.2.2.1.1.2.4, listed members \"First agreement\" and \"Second agreement\" (both 8.11.6)."
+  }
+ ]
+}

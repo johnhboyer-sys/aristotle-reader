@@ -1,0 +1,223 @@
+{
+ "chunk": "Cael-1",
+ "parts_read": 370,
+ "lectiones_read": 30,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.2.9",
+   "la": "ostendit quid ex praemissis manifestum sit vel non: et ponit tria. Quorum primum secundum se manifestum est",
+   "finding": "Aquinas counts three things set down here (primum, Secundum autem, Tertium), and the draft lists none under 2.1.1.1.1.3.",
+   "proposed": "Add three listed members under 2.1.1.1.1.3, all said=first=1.2.9: \"First point\" (every divisible magnitude is continuous), \"Second point\" (every continuum is divisible), \"Third point\" (no passage from body to another kind of magnitude). Aquinas gives no noun for the three, so the owner may prefer \"First\", \"Second\", \"Third\" with the matter, as in the De anima."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.13.6",
+   "la": "Praemittit ergo primo tres divisiones. Quarum prima est, quod necesse est omne corpus aut esse finitum aut infinitum.",
+   "finding": "Aquinas counts three divisions (prima, secunda divisio, tertia divisio); the draft has the part \"Divisions set down first\" (2.1.2.1.2.2.2.1.1.1) with no members listed.",
+   "proposed": "Add under 2.1.2.1.2.2.2.1.1.1, all said=first=1.13.6: \"First division\", \"Second division\", \"Third division\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.16.3",
+   "la": "Primo praemittit tres suppositiones. Quarum prima est, quod omnia corpora quiescunt et moventur tam secundum naturam, quam etiam secundum violentiam.",
+   "finding": "Aquinas counts three suppositions (prima, Secunda suppositio, Tertia suppositio); the draft heads the part \"Three suppositions\" (2.1.2.2.2.1.1.1.1.1) but lists no members, though it lists the three suppositions of 1.12.11.",
+   "proposed": "Add under 2.1.2.2.2.1.1.1.1.1, all said=first=1.16.3: \"First supposition\", \"Second supposition\", \"Third supposition\"; the parent can then be plain \"Suppositions\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.20.2",
+   "la": "Circa primum ponit tres significationes caeli. Uno enim modo dicitur caelum substantia quaedam",
+   "finding": "Aquinas counts three significations of \"heaven\" (Uno modo, Secundo modo, Tertio modo); the draft has the part \"How many ways heaven is said\" (2.1.2.2.2.2.3.2.1) with no members listed.",
+   "proposed": "Add under 2.1.2.2.2.2.3.2.1, all said=first=1.20.2: \"First signification\", \"Second signification\", \"Third signification\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.24.3",
+   "la": "Ponit autem primo quod hoc nomen ingenitum dicitur tribus modis. Quorum primus est",
+   "finding": "Aquinas counts three senses of \"ungenerated\" (primus, Secundo modo, Tertio modo), and again three each of \"generated\" (1.24.5 \"genitum dicitur tribus modis\"), \"corruptible\" (1.24.7 \"ponit tres modos corruptibilis\"), and \"incorruptible\" (1.24.9 \"Ponit enim tres modos\"). The draft lists none of the twelve.",
+   "proposed": "Add \"First sense\", \"Second sense\", \"Third sense\" as listed members under each of 2.1.2.3.2.1.1.2.1.1 (1.24.3), 2.1.2.3.2.1.1.2.1.2 (1.24.5), 2.1.2.3.2.1.1.2.2.1 (1.24.7), and 2.1.2.3.2.1.1.2.2.2 (1.24.9)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.9.8",
+   "la": "Secundo ibi: caelum autem videmus et cetera, probat destructionem consequentis dupliciter",
+   "finding": "Inside the first argument (2.1.2.1.2.1.1.2.a1) Aquinas divides with a cue: \"Primo ergo probat conditionalem sic\" (1.9.7), then \"Secundo ibi: caelum autem videmus\". The draft has neither part, though it makes the same pair (conditional, destruction of the consequent) into parts at 1.12.5. The accepted De anima gives listed arguments no children, so the owner must rule whether a listed member may carry parts.",
+   "proposed": "If listed members may carry parts, add under 2.1.2.1.2.1.1.2.a1: \"The conditional: an infinite body as not moved circularly\" (said=first=1.9.7, no cue) and \"Destruction of the consequent: the heaven moved circularly\" (said=first=1.9.8, ibi \"caelum autem videmus\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.11.4",
+   "la": "Secundo ibi: est autem et convertibiliter et cetera, format rationem e converso, ut sit probatio ostensiva.",
+   "finding": "Inside the sixth argument (2.1.2.1.2.1.1.2.a6) Aquinas divides with a cue: \"hanc quidem rationem format dupliciter: primo ducendo ad impossibile\" (1.11.3), then \"Secundo ibi: est autem et convertibiliter\" (1.11.4). The draft has neither part. Same question as at 1.9.8: may a listed argument carry parts.",
+   "proposed": "If listed members may carry parts, add under 2.1.2.1.2.1.1.2.a6: \"The argument as leading to the impossible\" (said=first=1.11.3) and \"The argument converted into an ostensive proof\" (said=first=1.11.4, ibi \"est autem et convertibiliter\")."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.1.2.2.2.1.1.1.1",
+   "key": "1.16.2",
+   "la": "Circa primum ponit tres rationes: secunda incipit ibi: adhuc necesse et cetera; tertia ibi: sed adhuc et cetera.",
+   "finding": "Aquinas numbers three arguments for one conclusion (one world). The draft makes them parts, not listed members, and heads them with more than place and word (\"First argument: from natural and violent motion and rest\"; so 2.1.2.2.2.1.1.1.2 and 2.1.2.2.2.1.1.1.3). Everywhere else in the section numbered arguments are listed.",
+   "proposed": "Make 2.1.2.2.2.1.1.1.1, .2, and .3 listed members of 2.1.2.2.2.1.1.1, headed \"First argument\", \"Second argument\", \"Third argument\". Each has parts Aquinas announces inside it (1.16.3, 1.16.6, 1.17.1): the owner must rule whether they stay as children of a listed member."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.1.2.1.2.1.2.2.2.1.2.2.1",
+   "key": "1.12.7",
+   "la": "excludit duas obviationes contra praemissam rationem: primo primam; secundo secundam, ibi: nec utique magnitudinem et cetera.",
+   "finding": "A counted pair of objections is made into two parts with descriptive headings (\"First objection: the lesser heaviness as not measuring the greater\"; so 2.1.2.1.2.1.2.2.2.1.2.2.2). By rule 2 a numbered series of objections is listed and headed by place and word only. Aquinas also says \"primo … secundo … ibi\" here, so the case is open to either reading.",
+   "proposed": "Owner to rule: either list them under 2.1.2.1.2.1.2.2.2.1.2.2 as \"First objection\" and \"Second objection\", or keep them as parts and drop the ordinal: \"Exclusion of the objection that the lesser heaviness does not measure the greater\", \"Exclusion of the objection from parts unequal in magnitude\"."
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.1.2.1.1",
+   "key": "1.9.1",
+   "la": "primo dicit prooemialiter de quo est intentio",
+   "finding": "A five-paragraph statement of intention inside lectio 9 is made a broad node. No major part begins there, and the like statements at 1.3.1 (2.1.1.2.1), 1.13.1 (2.1.2.1.2.2.1), and 1.16.1 (2.1.2.2.1) are ordinary parts.",
+   "proposed": "Mark 2.1.2.1.1 not broad; lectio 9 still falls under the broad leaf 2.1.2.1.2.1.1 (the body moved circularly, 1.9.6 to lectio 11)."
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.1.2.2.2.1.1.2",
+   "key": "1.16.2",
+   "la": "secundo probat quoddam quod supposuerat, ibi: quod autem est aliquid et cetera.",
+   "finding": "The broad outline goes inside lectiones 17 and 18: this node begins at 1.17.7 and its neighbor 2.1.2.2.2.1.2 at 1.18.5, both mid-lecture. The proof of something supposed is not a major part of the work.",
+   "proposed": "Let the broad outline stop at 2.1.2.2.2.1 \"Proof that there is only one world\" (lectiones 16 to 18), and mark 2.1.2.2.2.1.1, 2.1.2.2.2.1.1.1, 2.1.2.2.2.1.1.2, and 2.1.2.2.2.1.2 not broad."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.3.2",
+   "key": "1.22.1",
+   "la": "secundo determinat propositum secundum propriam opinionem",
+   "finding": "The heading names \"Aristotle\" (rule 3).",
+   "proposed": "\"Determination of the truth about the world's generation and corruption\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.3.2.2.2.2.1",
+   "key": "1.21.7",
+   "la": "primo concludit ex praemissis eorum qualitatem",
+   "finding": "\"Their\" has no noun (rule 3); the heading cannot stand alone.",
+   "proposed": "\"Condition of the beings outside the heaven, concluded from the premises\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.3.2.2.2.2.1.1",
+   "key": "1.21.7",
+   "la": "primo removet ab eis conditionem eorum quae sunt hic",
+   "finding": "\"Them\" has no noun (rule 3), and the Latin has one condition, not \"conditions\".",
+   "proposed": "\"Removal of the condition of the things here from the beings outside the heaven\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.3.2.2.2.2.1.2",
+   "key": "1.21.7",
+   "la": "secundo ostendit propriam conditionem eorum",
+   "finding": "\"Their\" has no noun (rule 3).",
+   "proposed": "\"Proper condition of the beings outside the heaven\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.3.2.2.2.2.1.2.1",
+   "key": "1.21.8",
+   "la": "Et primo ostendit eorum conditionem",
+   "finding": "\"Their\" has no noun (rule 3).",
+   "proposed": "\"The beings outside the heaven as unalterable, impassible, and living the best and most self-sufficient life\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.3.2.2.2.2.1.2.2",
+   "key": "1.21.9",
+   "la": "exponit nomen aeterni, quo usus fuerat",
+   "finding": "Aquinas's term is \"aeternum\" (he adds \"vel saeculum\"); \"aeon\" is the Greek behind it, not his word (rule 3: his terms in plain English).",
+   "proposed": "\"Explanation of the name “eternal”\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.3.2.2.2.2.1.2.3",
+   "key": "1.21.8",
+   "la": "tertio ostendit influentiam eorum in alia",
+   "finding": "\"Their\" has no noun (rule 3).",
+   "proposed": "\"Influence of the beings outside the heaven on other things\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.3.2.2.2.2.2",
+   "key": "1.21.7",
+   "la": "secundo ostendit idem ex his quae communiter dicuntur",
+   "finding": "\"Their\" has no noun (rule 3).",
+   "proposed": "\"Condition of the beings outside the heaven, shown from what is commonly said\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.2.2.2.3.2.2.2.2.2.2.2",
+   "key": "1.21.14",
+   "la": "sequi quod illud primum movens primum mobile, moveat motu incessabili",
+   "finding": "\"Its\" has no noun, and read with its siblings (\"the first and highest is unchangeable\") it gives unceasing motion to the first mover. Aquinas says the first mover moves the first mobile with unceasing motion.",
+   "proposed": "\"Conclusion: the first mobile moved with unceasing motion\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.3.1.2.2",
+   "key": "1.22.7",
+   "la": "ponit in quo differunt. Et tangit tres opiniones.",
+   "finding": "\"Them\" has no noun (rule 3), and the heading does not say on what the opinions differ.",
+   "proposed": "\"Disagreement of the earlier philosophers on the world's corruption\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.2.2.2.2",
+   "key": "1.8.2",
+   "la": "probat quoddam quod supposuerat, scilicet quod motui circulari non sit aliquis motus contrarius",
+   "finding": "This part and its second child (2.1.1.2.2.2.2.2) carry the same heading, \"Proof that no motion is contrary to circular motion\"; in a list the two cannot be told apart (rules 4 and 7).",
+   "proposed": "Head the parent by its matter, \"The supposition that no motion is contrary to circular motion\"; its children keep \"Statement that …\" and \"Proof that …\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.2.2.1.1.1.1.2.1.2",
+   "key": "1.3.5",
+   "la": "probat quod dixerat, per hoc quod motus simplices non sunt nisi duo, scilicet rectus et circularis",
+   "finding": "The proof Aquinas announces is from there being only two simple motions; the heading puts \"magnitudes\", which is the cause he gives afterward for that (\"huius causam assignat\").",
+   "proposed": "\"Proof from there being only two simple motions, straight and circular\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.1.2.2.2.2.1",
+   "key": "1.15.1",
+   "la": "Primo autem ostendit propositum de corpore infinito continuo; secundo de infinito non continuo",
+   "finding": "A bare \"The infinite continuous body\" reads as a body Aristotle holds to exist (rule 5); the part proves there is none. The same holds for its sibling 2.1.2.1.2.2.2.2.2, where Aquinas says \"ostendit non esse infinitum non continuum\" (1.15.6).",
+   "proposed": "\"Proof that there is no infinite continuous body\"; sibling: \"Proof that there is no infinite body divided by the void\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.3.1.1",
+   "key": "1.22.1",
+   "la": "primo dicit de quo est intentio",
+   "finding": "\"Statement of the intention\" names no matter (rule 3), and its first child is \"Intention and order of proceeding\". The same bare heading stands at 2.1.1.2.1 (1.3.1), 2.1.2.1.2.2.1 (1.13.1), and 2.1.2.2.1 (1.16.1).",
+   "proposed": "\"The question proposed: whether the world is generated or ungenerated, corruptible or incorruptible\". For the others: 2.1.1.2.1 \"The intention: the parts of the universe according to species\"; 2.1.2.1.2.2.1 \"The intention: a common proof that no body is infinite\"; 2.1.2.2.1 \"The intention: that there cannot be many worlds\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.2.2.1.2.2.1.1",
+   "key": "1.6.1",
+   "la": "Primo proponit quod intendit: et dicit quod sicut dictum est de quinto corpore quod caret gravitate et levitate, similiter rationabile est aestimare de ipso quod sit ingenitum et incorruptibile et inaugmentabile et inalterabile",
+   "finding": "Where Aquinas says \"proponit quod intendit\" the draft elsewhere writes \"Statement:\" and the thesis; here, and at 2.1.2.2.2.1.1.2.2.1 (1.18.1), it writes a bare \"Statement of the intention\", which names no matter (rule 3).",
+   "proposed": "\"Statement: the fifth body as ungenerated, incorruptible, without growth, and unalterable\". For 2.1.2.2.2.1.1.2.2.1: \"Statement: natural bodies as moved neither by another nor by violence\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.3.2.2.1.2.1.1.1.1.a1",
+   "key": "1.26.4",
+   "la": "oportet hinc sumere principium ad propositum ostendendum, quod impossibile et falsum non significant idem. Circa quod quatuor ponit. Quorum primum est",
+   "finding": "Aquinas names one principle (that impossible and false do not signify the same) and sets down four things about it; the draft heads the four \"First principle\" to \"Fourth principle\" (a1 to a4), which is not his word for them (rule 2).",
+   "proposed": "\"First point\", \"Second point\", \"Third point\", \"Fourth point\"; and the parent 2.1.2.3.2.2.1.2.1.1.1.1: \"The principle that impossible and false do not signify the same\"."
+  }
+ ]
+}

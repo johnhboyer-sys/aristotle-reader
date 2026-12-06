@@ -1,0 +1,191 @@
+{
+ "chunk": "EN-2",
+ "parts_read": 678,
+ "lectiones_read": 39,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.2.7",
+   "la": "Et primo resumit quaestionem principalem, scilicet qualia sint dicenda violenta. Secundo resumit responsionem quantum ad ea quae sunt absolute violenta",
+   "finding": "Aquinas divides the summary into four: \"primo resumit quaestionem principalem\", \"Secundo resumit responsionem\", \"Tertio resumit de operationibus mixtis\" (3.2.7), \"Quarto resumit quod dixerat de difficultate\" (3.2.8). The draft's E1:2.2.2.1.1.1.2.1.1.2.1.2.1.3 \"Summary on what is violent\" has no children.",
+   "proposed": "Under E1:2.2.2.1.1.1.2.1.1.2.1.2.1.3 add four parts, no cues: \"The principal question resumed: what is to be called violent\" (first 3.2.7); \"The answer resumed as to the absolutely violent\" (3.2.7); \"The answer resumed as to mixed operations\" (3.2.7); \"The difficulty in such operations resumed\" (first 3.2.8)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.2.1.1.1.2.1.2.1.2.2.1",
+   "key": "3.5.6",
+   "la": "Dicit autem philosophus, quod non videntur recte dicere, qui dicunt electionem esse aliquid horum.",
+   "finding": "\"Proponit quod intendit\": what is proposed is that choice is none of the four, not that some held it to be one of them. The heading reports the opinions and leaves out the thesis; the sibling \"Proof that choice is none of these\" then has \"these\" with no noun.",
+   "proposed": "\"The thesis that choice is not desire, anger, will, or opinion\"; and for E1:2.2.2.1.1.1.2.1.2.1.2.2.2, \"Proof that choice is not desire, anger, will, or opinion\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.2.1.1.1.2.1.2.2.1.1.2.1.1.5",
+   "key": "3.7.7",
+   "la": "sed nec etiam de omnibus rebus humanis",
+   "finding": "\"Nec etiam de omnibus\" is \"not even about all\". Beside its siblings (\"No counsel about eternal things\", \"No counsel about things from fortune\") the heading \"No counsel about all human things\" reads as if no human thing were counseled about.",
+   "proposed": "\"Counsel not about all human things\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.2.1.1.1.2.1.2.2.1.1.2.1.3",
+   "key": "3.7.9",
+   "la": "ostendit hoc sequi ex praemissis: quia scilicet praeter praemissa, de quibus dictum est quod non est consilium, ista sola sunt reliqua",
+   "finding": "\"That this follows from the premises: nothing else remains\" is a clause, with \"this\" lacking its noun; it cannot stand in a list. Aquinas adds how the proof goes: \"Et hoc probat dividendo causas\".",
+   "proposed": "\"Proof from the division of causes that counsel is about things in our power\""
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.8.3",
+   "la": "Circa quod tria ponit. Quorum primum est quod supposito aliquo fine, prima intentio consiliantium est qualiter",
+   "finding": "A counted series: \"tria ponit\", then \"prima intentio\", \"Secunda autem intentio\", \"Tertia autem intentio\". The draft's E1:2.2.2.1.1.1.2.1.2.2.1.2.1.1.2 \"What is sought in counsel: what is for the end\" lists no members.",
+   "proposed": "Under E1:2.2.2.1.1.1.2.1.2.2.1.2.1.1.2 add three listed members, said and first 3.8.3: \"First intention\", \"Second intention\", \"Third intention\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E1:2.2.2.1.1.2",
+   "key": "2.1.1",
+   "la": "In secunda determinat de virtutibus moralibus in speciali. Et hoc, ibi: quoniam quidem igitur medietas est",
+   "finding": "The drafter's doubt is unfounded: 2.1.1 does announce this part in words, and gives its cue. The draft takes said and la from 3.14.1, where the part is only resumed.",
+   "proposed": "said 2.1.1; la \"In secunda determinat de virtutibus moralibus in speciali\"; ibi \"quoniam quidem igitur medietas est\"; first stays 3.14.1. Heading stands."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E1:2.2.2.1.1.2.1.1.1.1.2.2.1.2.3",
+   "key": "3.14.8",
+   "la": "ostendit quod fortitudo non est circa quoscumque timores malorum personalium",
+   "finding": "\"Quoscumque\" is \"any and every\": courage is not about just any fear of personal evils. \"Not about fear of any personal evils whatever\" denies all of them, and death, which courage is about, is a personal evil (3.14.4).",
+   "proposed": "\"Courage as not about every fear of personal evils\""
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.18.12",
+   "la": "Deinde cum dicit: de fortitudine quidem igitur et cetera, epilogat quae dicta sunt.",
+   "finding": "Aquinas marks a closing part with a cue and says what is done in it; no part of the draft begins at 3.18.12. The division at 3.14.1 counts three parts of the treatment of courage and does not name this one, so its parent is open.",
+   "proposed": "Add \"Summary on courage\", said and first 3.18.12, ibi \"de fortitudine quidem igitur\", as the last child of E1:2.2.2.1.1.2.1.1.1 \"Courage\" (or of E1:2.2.2.1.1.2.1.1.1.3, if the owner keeps to the three counted parts)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.19.4",
+   "la": "Circa primum resumit tria quae supra in secundo dicta sunt. Quorum primum est quod temperantia medium tenet circa delectationes.",
+   "finding": "A counted series: \"resumit tria\", then \"Quorum primum est\", \"Secundum est\", \"Tertium autem\". The draft's E1:2.2.2.1.1.2.1.1.2.2.1.1 \"The matter of temperance in general: pleasures\" lists no members.",
+   "proposed": "Under E1:2.2.2.1.1.2.1.1.2.2.1.1 add three listed members, said and first 3.19.4: \"First, temperance as a mean about pleasures\", \"Second, temperance as about sorrows\", \"Third, intemperance as about pleasures and sorrows\" (or bare \"First\", \"Second\", \"Third\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.19.16",
+   "la": "Et hoc manifestat primo in sensu olfactus",
+   "finding": "Aquinas divides in three: \"manifestat primo in sensu olfactus\", \"Secundo ostendit idem in sensu auditus\", \"Tertio manifestat idem in visu\". The draft's E1:2.2.2.1.1.2.1.1.2.2.1.2.3.2.1.2 \"The pleasures of these senses as not belonging per se to other animals\" has no children.",
+   "proposed": "Under E1:2.2.2.1.1.2.1.1.2.2.1.2.3.2.1.2 add three parts, said and first 3.19.16, no cues: \"The pleasure of smell in other animals\", \"The pleasure of hearing in other animals\", \"The pleasure of sight in other animals\"."
+  },
+  {
+   "kind": "BROAD",
+   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.1",
+   "key": "4.1.10",
+   "la": "Circa primum duo facit. Primo ostendit quis sit praecipuus actus liberalitatis; secundo ostendit qualis esse debeat, ibi, quae autem secundum virtutem et cetera.",
+   "finding": "The broad outline goes four levels inside lectiones 4.1 and 4.2: E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1 \"The act of liberality\", E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.1 \"The chief act of liberality\" (4.1.10-17), E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.2 \"The quality of the acts of liberality\" (4.2.1-6), and E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2 \"Properties of liberality\" (4.2.7-12, begun mid-lecture). These are divisions of one small part, the liberal man; none is a major part of the work. The like parts of magnanimity (the operation, 4.9; the properties, 4.10) are whole lectiones.",
+   "proposed": "Make E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1 \"The liberal man\" the broad leaf (4.1.10-4.2.12), and mark E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1, E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.1, E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.2, and E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2 not broad."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "4.2.6",
+   "la": "et ponit tria. Quorum primum est, quod liberalis accipit unde oportet",
+   "finding": "Two counted series, neither listed. 4.2.5: \"Circa primum duo ponit. Quorum primum est ... Secundum est\" under E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.2.2.1 \"What the liberal man avoids in taking\". 4.2.6: \"ponit tria. Quorum primum est ... Secundum est ... Tertium est\" under E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.2.2.2 \"What the liberal man observes in taking\".",
+   "proposed": "Under E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.2.2.1 add two listed members (said and first 4.2.5), and under E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.1.2.2.2 three (said and first 4.2.6), headed \"First\", \"Second\", \"Third\" with their matter or bare."
+  },
+  {
+   "kind": "LIST",
+   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2.1",
+   "key": "4.2.7",
+   "la": "ponit quatuor proprietates liberalitatis",
+   "finding": "The one report of the known question. Aquinas counts four properties (\"Quarum prima\", \"Secundam proprietatem ponit\" ...) and divides the fourth (4.2.10 \"circa hoc tria facit\"), so the draft makes all four parts with their matter in the heading, while the same word is listed bare at 4.6.6, 4.7.15, 4.10.2-22, and 4.14.8. It matters here because the reader meets \"properties\" in two shapes. The same was done at 3.16.3 (\"tres gradus politicae fortitudinis\", E1:2.2.2.1.1.2.1.1.1.2.2.1.1 and its two siblings) and 4.17.9 (\"tres obviationes\", E2:2.2.2.1.1.2.1.2.2.1.2.2.2.1 and its two siblings). The other side of it: counted series under a listed member are dropped, at 4.10.7 (\"ponit duo exempla\", under E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.1.1.2.a4) and 4.10.20 (\"inducit duas rationes\", under E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.2.1.a2).",
+   "proposed": "List the four as \"First property\" ... \"Fourth property\" and let the fourth keep its three children, if the owner allows children under a listed member; the same ruling settles 3.16.3, 4.17.9, 4.10.7, and 4.10.20."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "4.2.9",
+   "la": "Et huius assignat duas rationes. Quarum prima est",
+   "finding": "Two counted reasons for one conclusion (\"Quarum prima est\", \"Secunda ratio est\"), not listed under E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2.3 \"Third property: those who inherit wealth as more liberal\". The like series at 4.4.7 and 4.5.1 are listed.",
+   "proposed": "Under E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2.3 add \"First reason\" and \"Second reason\", said and first 4.2.9."
+  },
+  {
+   "kind": "BROAD",
+   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.2.1.2",
+   "key": "4.3.1",
+   "la": "Circa primum duo facit. Primo determinat de eo prodigo absolute; secundo comparat prodigum illiberali",
+   "finding": "Of the two parts of E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.2.1 \"The wholly prodigal man\", the first (E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.2.1.1 \"The prodigal man absolutely\", 4.3.1-7) is a plain part and only the second is broad. The broad outline so skips 4.3.1-7 and names the comparison alone, which begins mid-lecture at 4.3.8 and is no major part.",
+   "proposed": "Mark E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.2.1.2 not broad, leaving E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.2.1 as the leaf (4.3.1-4.4.5) beside E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.2.2 (4.4.6-11); or stop at \"The prodigal man\" (4.3-4.4)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "4.5.4",
+   "la": "Et hoc propter duas rationes.",
+   "finding": "Two counted reasons why those deficient in giving do not take from others: 4.5.5 \"Quarum prima est\", 4.5.6 \"Secunda ratio est\". Not listed under E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.3.2.2 \"The species of illiberality by defect in giving\".",
+   "proposed": "Under E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.3.2.2 add \"First reason\" (said and first 4.5.5) and \"Second reason\" (said and first 4.5.6)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "4.7.5",
+   "la": "Et accipit hoc secundum duo. Primo quidem secundum quantitatem divitiarum.",
+   "finding": "Aquinas divides in two: \"Primo quidem secundum quantitatem divitiarum\" (4.7.5), \"Secundo autem accipit propositum per conditionem personarum\" (4.7.6). The draft's E2:2.2.2.1.1.2.1.2.1.1.1.1.2.2.1.2.1.1.2.3 \"The persons whom magnificent expenses befit, in particular\" has no children.",
+   "proposed": "Under E2:2.2.2.1.1.2.1.2.1.1.1.1.2.2.1.2.1.1.2.3 add \"The persons whom magnificent expenses befit by the quantity of their riches\" (first 4.7.5) and \"The persons whom magnificent expenses befit by their condition\" (said and first 4.7.6); no cues."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.1.2.1.2.1",
+   "key": "4.8.5",
+   "la": "vocatur chaymus, id est fumosus; quem possumus dicere ventosum, vel praesumptuosum",
+   "finding": "One vice has two names in the draft: \"vanity\" here, \"presumption\" at E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.2.2.2 and its children. Aquinas's own noun for it is \"praesumptio\" (4.11.7 \"chaymotes, id est praesumptio\").",
+   "proposed": "\"The vice of excess about great things: presumption\""
+  },
+  {
+   "kind": "NOT-A-PART",
+   "id": "E2:2.2.2.1.1.2.1.2.1.1.2.1.2.2.1.1",
+   "key": "4.13.5",
+   "la": "ideo consequenter ostendit quod defectus irae quandoque est vituperabilis triplici ratione",
+   "finding": "No division is announced here. Aquinas goes on within the one part on the vice of defect and counts three arguments; the draft puts a part between E2:2.2.2.1.1.2.1.2.1.1.2.1.2.2.1 \"The vice of defect in anger\" and the list, as its only child.",
+   "proposed": "Drop this node and list the three arguments under E2:2.2.2.1.1.2.1.2.1.1.2.1.2.2.1; if the Stoics should be named, name them there (\"The vice of defect in anger, blameworthy against the Stoics\")."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.1.2.1.1.2.2",
+   "key": "4.13.14",
+   "la": "respondet tacitae quaestioni: scilicet in quibus, et qualiter homo debeat irasci",
+   "finding": "\"In quibus\" is \"in what things\", not \"with whom\": the same paragraph goes on \"qualiter sit irascendum, et in quibus, vel qualibus rebus\".",
+   "proposed": "\"Reply to a tacit question: in what things and how one ought to be angry\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.1.2.1.2.1.1",
+   "key": "4.14.12",
+   "la": "licet apud nos possit affabilitas nominari",
+   "finding": "Aquinas gives the unnamed habit a name of his own, \"affabilitas\". The draft says \"friendliness\" here and at E2:2.2.2.1.1.2.1.2.1.2.1.1.2.1.1.3 and E2:2.2.2.1.1.2.1.2.1.2.1.2.1.3, a word that sits too near the friendship Aquinas distinguishes the virtue from (4.14.6).",
+   "proposed": "\"The virtue about pleasures and sorrows in serious acts: affability\"; E2:2.2.2.1.1.2.1.2.1.2.1.1.2.1.1.3 \"The difference of affability from true friendship\"; E2:2.2.2.1.1.2.1.2.1.2.1.2.1.3 \"The difference of the virtue about truth from affability\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.1.2.1.2.2.2.2.1.2.2",
+   "key": "4.16.12",
+   "la": "respondet quaestioni quantum ad secundum membrum",
+   "finding": "\"As to the second member\" and, in E2:2.2.2.1.1.2.1.2.1.2.2.2.2.1.2.3, \"as to the first member\" cannot be read without the text: the headings do not say what the members are (4.16.11: what is said, or the hearer's pain or pleasure).",
+   "proposed": "\"Reply as to the hearer's pain or pleasure: undetermined\"; E2:2.2.2.1.1.2.1.2.1.2.2.2.2.1.2.3 \"Reply as to what is said: not every reproach to be made\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "4.17.6",
+   "la": "Et hoc dupliciter. Uno modo per proprietatem iuventutis.",
+   "finding": "Aquinas divides the proof in two: \"Uno modo per proprietatem iuventutis\", \"Alio modo probat idem per humanam consuetudinem\". The same form is made parts at 4.17.2 and 3.14.11; here E2:2.2.2.1.1.2.1.2.2.1.2.1.2 \"Proof that shame befits youth\" has no children.",
+   "proposed": "Under E2:2.2.2.1.1.2.1.2.2.1.2.1.2 add \"Proof from the property of youth\" and \"Proof from human custom\", said and first 4.17.6, no cues."
+  }
+ ]
+}

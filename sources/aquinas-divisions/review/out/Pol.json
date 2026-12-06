@@ -1,0 +1,199 @@
+{
+ "chunk": "Pol",
+ "parts_read": 641,
+ "lectiones_read": 35,
+ "findings": [
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.2.a1",
+   "key": "1.2.6",
+   "la": "haec consideratio ad duo erit utilis",
+   "finding": "The two listed members are headed \"First reason\" and \"Second reason\", but Aquinas counts two uses of the consideration, not two reasons (ratio); rule 2 heads a listed member by its place and his word.",
+   "proposed": "\"First use\" and \"Second use\" (for .a1 and .a2)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.1.1.2.2.1.2.1",
+   "key": "1.3.3",
+   "la": "Primo enim proponit modum quo haec ostendenda sunt",
+   "finding": "\"The way of showing it\" has a pronoun without its noun (rule 3); \"haec\" are the two things just named, that some man is by nature a slave and that it is fitting for him to serve.",
+   "proposed": "\"The way of showing that some men are slaves by nature: from reason and from what happens\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.7.1",
+   "la": "Circa primum tria determinat de hac secunda parte possessivae. Primo enim determinat nomen eius",
+   "finding": "Aquinas divides the \"condition\" of money-making into three (Primo ... Secundo dicit de ea ... Tertio ponit comparationem huius possessivae ad praemissam); the draft leaves 2.1.2.1.2.1.2.2.2.2.1.3.1 without children, though it makes parts of the like threefold divisions at 1.1.23 and 2.10.1.",
+   "proposed": "Three parts under 2.1.2.1.2.1.2.2.2.2.1.3.1, all first=1.7.1, no cue: \"Name of money-making\"; \"Money-making as the reason riches seem to have no limit\"; \"Comparison of money-making with the first possessive art\"."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.2.a1",
+   "key": "1.8.5",
+   "la": "ideo haec pars dividitur in tres secundum tres abusiones quas ponit. Secunda pars incipit ibi, et altera species",
+   "finding": "The three abuses are listed members (.a1-.a3), but Aquinas says the part \"is divided into three\" and marks where the \"second part\" begins: by rule 1 these are parts. The first also holds the cause the parent announces, so \"First abuse\" alone under-describes it.",
+   "proposed": "Three parts under 2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.2: \"First abuse: money sought without limit, for want of a right care for living well\" (1.8.5); \"Second abuse: non-natural money-making taken into household management\" (1.8.6, cue \"et altera species\"); \"Third abuse: every power turned to getting money\" (1.8.7, cue \"et si pro non per pecuniativam\"). If the owner rules that a counted series stays listed even under \"dividitur in\", keep as is."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.2",
+   "key": "2.1.1",
+   "la": "Secundo incipit determinare de ea secundum propriam sententiam in tertio libro",
+   "finding": "\"The proper teaching on the city\" misrenders \"secundum propriam sententiam\" (according to his own judgment; \"proper teaching\" reads as \"the correct teaching\"), and it is not parallel with its sibling 2.2.1 \"Others' teachings on the political community\": \"ea\" is the same political community, and the terms that divide the two are \"ab aliis dicta\" and \"propriam sententiam\" (rule 4).",
+   "proposed": "Siblings on one pattern, e.g. 2.2.1 \"The political community according to others\" and 2.2.2 \"The political community according to the treatise's own judgment\" (the owner to choose the English for \"propriam sententiam\" that avoids naming Aristotle)."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.1.1.2.1",
+   "key": "2.1.8",
+   "la": "Et primo ostendit inconvenientiam praedictae positionis de communitate uxorum et possessionum",
+   "finding": "\"Unfittingness\" is an awkward coinage (rule 6); the accepted De anima headings render the same word \"Unfitness\". The heading also drops the holder that its sibling 2.2.1.2.1.1.1.1.2.2 (\"Insufficiency of Socrates's position\") keeps.",
+   "proposed": "\"Unfitness of Socrates's position on community of wives and possessions\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.4.1",
+   "la": "Et ponit tres modos: quorum primus est",
+   "finding": "Minor. A counted series (three ways possessions might be common: primus ... Secundus modus ... Tertius modus) is not listed under 2.2.1.2.1.1.1.1.2.1.2.1.3.",
+   "proposed": "Listed members under 2.2.1.2.1.1.1.1.2.1.2.1.3, all first=2.4.1: \"First way\", \"Second way\", \"Third way\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.1.2.2.2.1",
+   "key": "2.7.1",
+   "la": "hic improbat eam quantum ad ordinem civitatis. Et primo quantum ad populum. Secundo quantum ad principes",
+   "finding": "\"Socrates's ordering as to the people: a polity between democracy and oligarchy\" reads as plain exposition, but Aquinas says Aristotle refutes (improbat) the ordering first as to the people, then as to the rulers; the sibling is headed \"Objections to Socrates's ordering as to the rulers\" (rules 4 and 5).",
+   "proposed": "\"Objections to Socrates's ordering as to the people\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.7.3",
+   "la": "Deinde cum dicit siquidem igitur ut communissimam et cetera, ostendit quantum ad quid bene dixit, et quantum ad quid male",
+   "finding": "Aquinas marks a second step inside the part on the people (2.7.2 \"Dicit ergo primo\", then 2.7.3 \"Deinde cum dicit ... ostendit\"), with its own cue; the draft gives 2.2.1.2.1.1.1.2.2.2.1 no children. A scan of the work found no other \"Deinde cum dicit\" paragraph that begins no drafted part.",
+   "proposed": "Two parts under 2.2.1.2.1.1.1.2.2.2.1: \"Socrates's ordering of the people: a polity between democracy and oligarchy\" (first=2.7.2, no cue); \"Where Socrates spoke well of this ordering, and where badly\" (said and first 2.7.3, cue \"siquidem igitur ut communissimam\")."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.1.3.3.3.2.1.2",
+   "key": "2.12.6",
+   "la": "procedit ad contrarium. Et primo ostendit veritatem quaestionis",
+   "finding": "\"The contrary\" is a vague topic word and cannot stand alone beside its sibling \"Arguments that laws should be changed\" (rules 3 and 7).",
+   "proposed": "\"The contrary side: that laws should not lightly be changed\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.13.1",
+   "la": "duae considerationes incidunt circa politias Lacedaemoniorum et alias politias: quarum una est",
+   "finding": "Minor. A counted series (two considerations: una ... Alia consideratio est) is not listed under 2.2.1.2.1.2.1.1.",
+   "proposed": "Listed members under 2.2.1.2.1.2.1.1, both first=2.13.1: \"First consideration\", \"Second consideration\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.2.1.2.1.3.1.1",
+   "key": "2.13.9",
+   "la": "Primo proponit quod apud eos erat irregularitas possessionum",
+   "finding": "\"The inequality of possessions among them\": \"them\" has no noun (rule 3), and \"irregularitas\" is Aquinas's term for possessions left unregulated, which the heading turns into \"inequality\" (the parts 2.2.1.2.1.2.1.2.1.3.1 and .3.2, \"Unequal possessions as ...\", carry the same change).",
+   "proposed": "\"Irregularity of possessions among the Lacedaemonians\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.2.1.2.1.3.1.3",
+   "key": "2.13.9",
+   "la": "Tertio ostendit nocumentum quod ex hoc est secutum",
+   "finding": "\"Harm that followed from it\" has a pronoun without its noun (rule 3).",
+   "proposed": "\"Harm that followed from the irregularity of possessions\"; and the sibling .3.1.2 \"Source of the irregularity of possessions\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.2.1.2.2",
+   "key": "2.14.1",
+   "la": "hic prosequitur de eadem politia quantum ad ipsos cives",
+   "finding": "The heading adds \"Objections to\", which neither its \"la\" nor Aquinas's restatement says (agit, prosequitur), and so it is not parallel with its sibling 2.2.1.2.1.2.1.2.1 \"The Lacedaemonian polity as to what the citizens have\", where Aristotle refutes just as much (rule 4).",
+   "proposed": "\"The Lacedaemonian polity as to the order of the citizens\" (the children keep \"Objections ...\"); or else head both siblings \"Objections to the Lacedaemonian polity as to ...\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.15.7",
+   "la": "Improbat autem politiam istam quantum ad duo, quae etiam improbavit in politia Lacedaemonica: quorum unum est",
+   "finding": "Minor. A counted series (two things refuted in the Cretan statutes: unum ... Secundum autem est) is not listed under 2.2.1.2.1.2.2.2.1.1.",
+   "proposed": "Listed members under 2.2.1.2.1.2.2.2.1.1, both first=2.15.7: \"First objection\", \"Second objection\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.2.3.3.2",
+   "key": "2.16.3",
+   "la": "Secundo quantum ad hoc, quod non concordabat intentioni legislatoris",
+   "finding": "\"Objections to its departure ...\" has a pronoun without its noun (rule 3).",
+   "proposed": "\"Objections to the Carthaginian polity's departure from the lawgiver's intention\"; and the sibling .3.3.1 on the same pattern, \"Objection to what was not well established in the Carthaginian polity: kings from one family\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.1.2.3.3.2.2.1.2.1",
+   "key": "2.16.6",
+   "la": "Et primo rationem qua movebantur",
+   "finding": "\"Refutation of the reason for it\" has a pronoun without its noun (rule 3).",
+   "proposed": "\"Refutation of the reason for electing rulers for wealth\"; sibling .2 \"Refutation of the ordinance of electing rulers for wealth\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.17.1",
+   "la": "Ponit ergo primo, duas differentias eorum, qui de politiis vel legibus tractaverunt; quarum prima est",
+   "finding": "Minor. A counted series (two differences: prima ... Secunda differentia est) is not listed under 2.2.1.2.2.1.",
+   "proposed": "Listed members under 2.2.1.2.2.1, both first=2.17.1: \"First difference\", \"Second difference\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.1.2.2.3.2",
+   "key": "2.17.5",
+   "la": "Secundo, quas leges tulerint",
+   "finding": "\"What laws they made\" has a pronoun without its noun and is a clause, not a noun phrase (rule 3).",
+   "proposed": "\"The laws proper to each lawgiver\" (2.17.7: \"quid proprium unusquisque legislator instituit\")."
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.2.2.1",
+   "key": "3.1.1",
+   "la": "in secunda docet qualiter optima politia sit instituenda, in principio septimi libri",
+   "finding": "The drafter's doubt on 2.2.2, settled as a gap in the outline: Aquinas states a plan of two parts, and of the first again two (\"In secunda determinat de singulis earum, in quarto libro\"), but the commentary stops in Book III, so 2.2.2, 2.2.2.1, and 2.2.2.1.1 each have a single child and the outline does not show the plan he states.",
+   "proposed": "Either add the two announced parts as broad leaves with no text, marked as not reached by Aquinas (\"The institution of the best polity, Book VII\" under 2.2.2; \"Each polity singly, Book IV\" under 2.2.2.1), or drop the single-child levels 2.2.2.1 and 2.2.2.1.1 from the broad outline. The owner to rule."
+  },
+  {
+   "kind": "BROAD",
+   "id": "2.2.2.1.1.2.1",
+   "key": "3.5.1",
+   "la": "In secunda ostendit quid sit iustum in unaquaque politia, ibi, sumendum autem et cetera. Tertio ostendit quae politiarum sit potior",
+   "finding": "The drafter's doubt, the same gap: Aquinas divides this section in three, the commentary ends before the second, and 2.2.2.1.1.2 is left with one child. Its heading \"The number and kinds of polities\" also departs from \"In prima distinguit politias\".",
+   "proposed": "Treat as the finding on 2.2.2.1: add \"What is just in each polity\" and \"Which polity is better\" as broad leaves marked not reached, or merge 2.2.2.1.1.2.1 into its parent. If kept, head it \"The polities distinguished\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.1.5",
+   "la": "Est autem et quartus modus, in quo est eadem dubitatio et solutio",
+   "finding": "Aquinas counts a fourth way of being a citizen in a qualified sense (exiles and the infamous); the draft lists three ways under 2.2.2.1.1.1.2.1.1.1.1.",
+   "proposed": "Add listed member \"Fourth way\" (said and first 3.1.5) after 2.2.2.1.1.1.2.1.1.1.1.a3."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.2.2.1.1.1.2.1.2.1",
+   "key": "3.2.1",
+   "la": "Et ponit quatuor dubitationes se invicem consequentes",
+   "finding": "The known question, reported once: a counted series (\"quatuor dubitationes\") is made four parts headed \"First doubt\" ... \"Fourth doubt\" because the fourth is divided. The same was done at 2.8.9-2.8.10 (two arguments, the second divided: 2.2.1.2.1.1.2.3.1.1.1 and .2), at 1.9.13 (two examples), and at 2.16.5 (two points). It matters here and at 2.8.9 because the parts carry bare list headings.",
+   "proposed": "If the owner allows parts under a listed member: list the four doubts (and the two arguments at 2.8.9) and keep the fourth doubt's parts under it. If not: give these parts headings that name their matter, e.g. \"First doubt: those made citizens after a change of polity\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.2.1.1.1.2.2.1.2.3.2.1.1",
+   "key": "3.3.8",
+   "la": "Primo proponit quod intendit: et dicit, quod quia, sicut praedictum est, aliquando utrumque horum videtur",
+   "finding": "\"The point proposed\" is a vague topic word that cannot stand alone (rules 3 and 7).",
+   "proposed": "\"What is to be considered: how the ruler and the subject both need and need not learn the same things\"."
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "chunk": "Meta-1",
+ "parts_read": 526,
+ "lectiones_read": 38,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.4.11",
+   "la": "Et circa hanc rationem duo facit. Primo ponit rationem. Secundo excludit obiectionem quamdam, ibi, non enim simile et cetera.",
+   "finding": "Aquinas divides the third argument in two, with a cue, and opens the second part at 2.4.12 (\"Deinde cum dicit non enim excludit quamdam obviationem\"). The draft keeps the listed member \"Third argument\" (M1:2.2.1.2.2.2.1.4.2.a3) and drops the division. At 3.12.6 the draft does the opposite with a divided argument (see the LIST finding).",
+   "proposed": "Under M1:2.2.1.2.2.2.1.4.2.a3 add two parts: \"The third argument stated\" (said 2.4.11, first 2.4.11) and \"Exclusion of an objection to the third argument\" (said 2.4.11, first 2.4.12, ibi \"non enim simile\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.13.9",
+   "la": "Quartam rationem ponit ibi nam cum et primo ponit ipsam. Secundo manifestat eam in quodam simili, ibi, similiter autem se habet et cetera.",
+   "finding": "Aquinas divides the fourth argument in two, with a cue, and opens the second part at 3.13.12 (\"Deinde cum dicit similiter autem manifestat praedictam rationem in simili\"). The draft keeps the listed member \"Fourth argument\" (M1:2.2.2.1.2.2.3.2.1.2.2.3.a4) and drops the division.",
+   "proposed": "Under M1:2.2.2.1.2.2.3.2.1.2.2.3.a4 add two parts: \"The fourth argument stated\" (said 3.13.9, first 3.13.9) and \"The fourth argument shown by a likeness: the now in time\" (said 3.13.9, first 3.13.12, ibi \"similiter autem se habet\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.5.2",
+   "la": "hic ostendit quod ad praedictam rationem tripliciter philosophi se habuerunt",
+   "finding": "Aquinas counts three ways and takes them in turn (1.5.2 \"Illi enim, qui istam viam a principio tetigerunt\"; 1.5.3 \"Alii vero dicentes omnia unum esse\"; 1.5.4 \"Tertii fuerunt\"). The draft's part (M1:2.1.1.2.2.1.1.1.2.1.2) names \"three ways\" in its heading and lists no members.",
+   "proposed": "Under M1:2.1.1.2.2.1.1.1.2.1.2 add listed members \"First way\" (said and first 1.5.2), \"Second way\" (1.5.3), \"Third way\" (1.5.4)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.7.4",
+   "la": "Ostendit autem quod conveniebant cum eis in duobus. Primo quidem",
+   "finding": "Aquinas counts two points of agreement between Leucippus and Democritus and the ancients, the first at 1.7.4 and the second at 1.7.7 (\"Aliud vero in quo conveniebant isti philosophi cum antiquis\"). The draft lists the like series at 1.10.10 (\"Conveniebant autem in duabus positionibus\") but not this one.",
+   "proposed": "Under M1:2.1.1.2.2.1.1.2.1.1.2 add listed members \"First agreement\" (said and first 1.7.4) and \"Second agreement\" (said and first 1.7.7)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.12.3",
+   "la": "sequuntur duo inconvenientia. Quorum primum est",
+   "finding": "Aquinas counts two absurdities for Plato's and Pythagoras's side, the first at 3.12.3 and the second at 3.12.4 (\"Aliud inconveniens est\"). The draft's part (M1:2.2.2.1.2.2.3.2.1.2.1.3.1) has no members.",
+   "proposed": "Under M1:2.2.2.1.2.2.3.2.1.2.1.3.1 add listed members \"First absurdity\" (said and first 3.12.3) and \"Second absurdity\" (said and first 3.12.4)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.13.3",
+   "la": "Et hoc probat per duo media: quorum unum est",
+   "finding": "Aquinas counts two middle terms proving that surface, line, and point are more substance than body, the first at 3.13.3 and the second at 3.13.4 (\"Secundum medium est\"). The draft's part (M1:2.2.2.1.2.2.3.2.1.2.2.2.1.2) has no members.",
+   "proposed": "Under M1:2.2.2.1.2.2.3.2.1.2.2.2.1.2 add listed members \"First middle term\" (said and first 3.13.3) and \"Second middle term\" (said and first 3.13.4)."
+  },
+  {
+   "kind": "LIST",
+   "id": "M1:2.2.2.1.2.2.3.2.1.2.1.3.2.1",
+   "key": "3.12.6",
+   "la": "et ponit duas rationes, quarum secunda incipit ibi, amplius si indivisibile et cetera",
+   "finding": "Aquinas counts two arguments for the natural philosophers' side. The draft makes them parts with headings of its own (\"First argument: from Parmenides's reasoning\"; \"Second argument: from Zeno's supposition about the indivisible\", M1:2.2.2.1.2.2.3.2.1.2.1.3.2.2). By rule 2 they are listed members headed by place and his word alone. At 2.4.11 and 3.13.9 the draft keeps a divided argument as a listed member and drops its parts: the two treatments should be one.",
+   "proposed": "Make M1:2.2.2.1.2.2.3.2.1.2.1.3.2.1 and .2 listed members \"First argument\" and \"Second argument\", and keep the parts Aquinas announces inside each as their children."
+  },
+  {
+   "kind": "LIST",
+   "id": "M1:2.2.2.1.2.2.3.1.2.2.2.1.1",
+   "key": "3.9.5",
+   "la": "Circa primum, obiicit duplici via. Primo quidem ex hoc, quod ea quae sunt composita ex materia et forma sunt sensibilia",
+   "finding": "Aquinas counts two ways of objecting (the second at 3.9.6, \"secundo obiicit ex hoc quod composita ex materia et forma sunt mobilia\"). The draft makes them parts (\"Objection from composites as sensible\"; \"Objection from composites as mobile\", M1:2.2.2.1.2.2.3.1.2.2.2.1.2), though at 3.7.8 (\"obiicit tribus viis\") it lists \"First way\", \"Second way\", \"Third way\".",
+   "proposed": "Make the two listed members \"First way\" (first 3.9.5) and \"Second way\" (first 3.9.6); the second keeps its two parts, from matter and from form."
+  },
+  {
+   "kind": "NOT-A-PART",
+   "id": "M1:1.1.1.1.1.1.a1",
+   "key": "1.1.2",
+   "la": "Cuius ratio potest esse triplex",
+   "finding": "The three reasons (a1, a2, a3; 1.1.2-1.1.4) are Aquinas's own account of why Aristotle's proposition holds (\"potest esse\"), not a series Aristotle gives in the text; Aquinas turns back to the text only at 1.1.5 (\"Deinde ostendit quod proposuerat, per signum\"). The drafter's doubt is right.",
+   "proposed": "Drop the listed members a1, a2, a3; \"The natural desire of all men to know\" stands without children."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M1:2.1.1.2.2.2.2.2.3",
+   "key": "1.11.3",
+   "la": "Tertio quomodo causam formalem, ibi. Quod quid erat esse vero et cetera.",
+   "finding": "The cue is given: the edition puts a full stop after \"ibi\", and the draft took the cue for missing (ibi null). The part begins at 1.11.5 with the same words (\"Deinde cum dicit quod quid\").",
+   "proposed": "ibi: \"Quod quid erat esse vero\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M1:2.2.1.2.2.2.1.4.2",
+   "key": "2.4.5",
+   "la": "Secundo probat propositum, ibi: semper enim et cetera.",
+   "finding": "The cue is given after the colon; the draft has ibi null and says the Latin gives none. The part begins at 2.4.7 with the same words (\"Deinde cum dicit semper enim\").",
+   "proposed": "ibi: \"semper enim\"."
+  },
+  {
+   "kind": "BROAD",
+   "id": "M1:2.1.1.1",
+   "key": "1.4.1",
+   "la": "Primo resumit enumerationem causarum, quam in secundo physicorum diffusius fuerat prosecutus",
+   "finding": "A broad leaf of two paragraphs (1.4.2-1.4.3) inside lectio 4, where no major part of the plan begins. The draft makes the like short opening members plain parts (M1:2.1.1.2.1 at 1.4.4; M1:2.1.2.1.2.1 at 1.13.1).",
+   "proposed": "Set broad false on M1:2.1.1.1; lectio 4 still falls under the broad leaf \"Opinions of the ancients on the material cause\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.1.2.1.1.2.2",
+   "key": "1.12.10",
+   "la": "Et primo contra Empedoclem. Secundo contra Anaxagoram",
+   "finding": "Aquinas announces the part as against Anaxagoras, beside \"Objections to Empedocles's opinion\". The draft's \"Anaxagoras's opinion, as false and as true\" drops the objection (rule 5) and is not parallel with its sibling (rule 4).",
+   "proposed": "\"Objections to Anaxagoras's opinion\" (its two children keep \"as true and as false, in general\" and \"in particular\")."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.2.2.1.2.2.3.1.2.2.2.2",
+   "key": "3.9.11",
+   "la": "obiicit in contrarium. Si enim aliquis ponat aliquam formam esse separatam praeter singularia composita ex materia et forma, erit dubitatio in quibus hoc sit ponendum et in quibus non",
+   "finding": "\"Obiicit ad oppositum\" (3.9.5) means an argument for the opposite side, here against a separate form. \"Objection to the opposite\" reads as its contrary and cannot stand alone.",
+   "proposed": "\"Objection to positing a form separate from composites\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.2.2.1.2.2.3.1.1.1.2.1",
+   "key": "3.8.2",
+   "la": "Primo ostendit, quod ea, ex quibus primis aliquid componitur, sint principia et elementa. Secundo obiicit ad partem contrariam",
+   "finding": "One side of a disputation is headed as a bare thesis (\"The first components as principles and elements\"), which reads as settled teaching; its sibling is \"Arguments for the genera as principles\". Not parallel (rule 4).",
+   "proposed": "\"Arguments that the first components of a thing are its principles and elements\"; sibling \"Arguments that the genera are principles\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.2.2.1.2.2.1.2.3",
+   "key": "3.5.5",
+   "la": "obiicit ad aliam partem. Si enim dicatur, quod alia scientia sit, quae est de huiusmodi principiis, et alia, quae est de substantia, remanebit dubitatio quae ipsarum sit principalior et prior",
+   "finding": "\"Argument for the other side\" needs its sibling to be understood, and \"axioms\" is not the term the sibling and parent use (principles of demonstration). Not parallel with \"Arguments that the principles of demonstration and substance do not belong to one science\".",
+   "proposed": "\"Argument that the principles of demonstration and substance belong to one science\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:1.1.1.1.2.2",
+   "key": "1.1.9",
+   "la": "Et primo quantum ad bruta animalia. Secundo quantum ad homines",
+   "finding": "The siblings are divided by brute animals and men under \"The order of knowing\"; the draft heads one \"The order of knowing in brute animals\" and the other \"The grades of human knowing\" (rule 4).",
+   "proposed": "\"The order of knowing in men\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.1.1.2.2.1.1.1.1.1.1",
+   "key": "1.4.5",
+   "la": "Primo ponit quid senserunt de causa materiali. Secundo quid senserunt de rerum generatione, quod ex primo sequebatur",
+   "finding": "\"What they thought of the material cause\" and its sibling \"What they thought of the generation of things, as following from the first\" (M1:2.1.1.2.2.1.1.1.1.1.2) have a pronoun without its noun (rule 3).",
+   "proposed": "\"The ancients' opinion on the material cause\"; sibling \"The ancients' opinion on the generation of things, as following from the first\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.1.1.2.2.1.1.1.2.1.1",
+   "key": "1.5.1",
+   "la": "Primo ponit rationem cogentem ad ponendum causam moventem",
+   "finding": "\"The argument compelling them to posit a moving cause\": pronoun without its noun (rule 3); the Latin has none.",
+   "proposed": "\"The argument compelling the positing of a moving cause\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.1.1.2.2.1.1.1.2.2.1",
+   "key": "1.5.5",
+   "la": "Primo narrat eorum opiniones. Secundo ostendit in quo in ponendo causas defecerunt",
+   "finding": "\"Account of their opinions\" has a pronoun without its noun (rule 3); so do its children \"Reasons that moved them to posit a cause besides the material\" and \"Diverse ways of positing this cause\".",
+   "proposed": "\"Account of the opinions positing a cause of the good\"; children \"Reasons for positing a cause besides the material\" and \"Diverse ways of positing the cause of the good\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.1.1.2.2.1.1.1.2.2.2",
+   "key": "1.6.4",
+   "la": "praedicti philosophi, scilicet Anaxagoras et Empedocles",
+   "finding": "\"Where they fell short in positing the causes\" and its children \"Their shortcoming in general\" and \"Their shortcomings in particular\" have pronouns without their nouns (rule 3). Aquinas names the two.",
+   "proposed": "\"Shortcomings of Anaxagoras and Empedocles in positing the causes\"; children \"Shortcoming of both in general\" and \"Shortcomings of each in particular\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.1.1.2.2.1.1.2.2.1",
+   "key": "1.9.1",
+   "la": "Primo ponit eorum opiniones in communi",
+   "finding": "\"Their opinions in general\": pronoun without its noun (rule 3).",
+   "proposed": "\"The opinions positing one being, in general\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.1.1.2.2.2.2.2.1",
+   "key": "1.11.3",
+   "la": "Et primo quomodo tetigerunt causam materialem",
+   "finding": "\"How they touched the material cause\" and its three siblings (efficient, formal, final) have a pronoun without its noun (rule 3).",
+   "proposed": "\"The material cause as touched by the earlier philosophers\", and so for the efficient, formal, and final causes."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M1:2.1.2.1.2.1",
+   "key": "1.13.1",
+   "la": "Primo ostendit quod consideratio harum opinionum magis pertinet ad scientiam praesentem, quam praedictarum",
+   "finding": "\"These opinions as belonging more to the present science\" points at opinions the heading does not name, and drops the comparison Aquinas states.",
+   "proposed": "\"The opinions of Pythagoras and Plato as belonging to this science more than the natural philosophers'\"."
+  }
+ ]
+}

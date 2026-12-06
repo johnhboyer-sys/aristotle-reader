@@ -1,0 +1,39 @@
+{
+ "chunk": "SensMem-Mem",
+ "parts_read": 116,
+ "lectiones_read": 8,
+ "findings": [
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.1",
+   "key": "2.2.1",
+   "la": "In eodem etiam libro dictum est quod non contingit hominem sine phantasmate intelligere.",
+   "finding": "Two things are premised: what phantasia is, and that man does not understand without a phantasm. The heading gives only the first, yet the next two parts (the geometer's example, and what is left to another place) both take up the second.",
+   "proposed": "'Things premised: what phantasia is, and that man does not understand without a phantasm'."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.1.2",
+   "key": "2.2.2",
+   "la": "Deinde cum dicit accidit enim manifestat hoc quod ultimo dixerat.",
+   "finding": "'The premise' is vague, and wrong for the parent heading as it stands: the example shows only what was said last, that man does not understand without a phantasm.",
+   "proposed": "'The need of a phantasm in understanding shown by the example of the geometer'."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.2.2.2.1.1.2.2.1",
+   "key": "2.6.5",
+   "la": "Primo ostendit quod oportet reminiscentem incipere a principio. Secundo a quali principio, ibi, videtur autem.",
+   "finding": "The parent's heading ('The need to begin recollecting from a principle') repeats its first child's and leaves out its second (rule 4: a parent names the terms its children take up).",
+   "proposed": "'The principle from which recollecting must begin' (children: 'Need to begin from a principle', 'What kind of principle to begin from')."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.8.12",
+   "la": "Ultimo autem epilogando concludit quod dictum est de memoria et memorari quae sit natura ipsorum",
+   "finding": "Two closings have no part: 2.6.13 ('Ultimo autem epilogat, quod reminisci accidit secundum modum praemissum') and 2.8.12, the summary of the whole book. The summary Aquinas counts in a division (2.3.23, 'Tertio epilogat') has its part. Neither of the two is counted, so the owner may hold they are not parts; but each says what is done at a place in the text, and without a node those lines fall under 'Cause of recollecting wrongly' and 'Second disposition'.",
+   "proposed": "'Summary on the manner of recollecting' as last child of 2.2.2.2.1.1 (2.6.13); 'Summary of the book: memory and recollection' as last child of 2 (2.8.12)."
+  }
+ ]
+}

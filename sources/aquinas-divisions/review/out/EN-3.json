@@ -1,0 +1,159 @@
+{
+ "chunk": "EN-3",
+ "parts_read": 517,
+ "lectiones_read": 28,
+ "findings": [
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.1.3.3.2.3.3",
+   "key": "5.3.13",
+   "la": "Potest ergo esse dubitatio, utrum huiusmodi disciplina pertineat ad politicam, vel ad aliquam aliam scientiam",
+   "finding": "The heading states a different doubt. The doubt Aquinas reports is whether the discipline that makes a man good in himself belongs to political science or to another science; \"the good man and the good citizen\" comes from the answer he cites from Politics III in 5.3.14.",
+   "proposed": "A doubt: whether the discipline that makes a man good in himself belongs to political science"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.2.1.2",
+   "key": "5.16.1",
+   "la": "Postquam philosophus determinavit de iustitia communi, hic determinat de epiichia quae est communis iustitiae directiva",
+   "finding": "The heading puts \"legal justice\" where Aquinas says \"communis iustitia\": the justice he has treated in common in lect. 1-15. The draft's reading can be defended (5.16.13: equity is no other habit than legal justice; 5.16.5: it directs the legal just), but it is a gloss, and in this book \"legal justice\" is the name of the general virtue of lect. 2. The heading should keep his term.",
+   "proposed": "Equity, the directive of common justice"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.2.2.2.1.2.2.1.2",
+   "key": "6.9.6",
+   "la": "Et pro eodem accipitur synesis et eusynesia, id est bonus sensus, sicut et idem dicuntur synechi et eusynechi, id est sensati et bene sensati, quorum est bene iudicare",
+   "finding": "\"Understanding\" is the draft's word for intellectus (6.5 \"Understanding, about the principles of demonstration\"; in this same lectio \"Understanding as also about extremes\", 6.9.13). Used here for synesis it names two habits by one word. Aquinas glosses synesis as bonus sensus, whose work is to judge well.",
+   "proposed": "Good sense in judging (synesis)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.1.3.1.2",
+   "key": "5.13.1",
+   "la": "Secundo ostendit quando est iustificatio vel iniustificatio sine hoc quod ille qui operatur sit iustus vel iniustus",
+   "finding": "The heading says less than the Latin and is not parallel with its sibling (\"When there is the just or unjust without an act of justice or injustice\"): it drops the act of justice and the just agent.",
+   "proposed": "When there is an act of justice or injustice without the agent being just or unjust"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.2.1.2.2.1.2.2",
+   "key": "5.16.5",
+   "la": "Primo assignat rationem dubitationis. Secundo assignat rationem veritatis propositae",
+   "finding": "The parent is headed \"The reasons for the truth\", but its first child gives the reason for the doubt and only the second the reason for the truth. In 5.16.5 Aquinas says \"assignat rationem praedictorum\".",
+   "proposed": "The reasons for the doubt and for the truth about the equitable"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.2.1.1.2.3.2",
+   "key": "5.14.12",
+   "la": "Primo corrigit definitionem supra positam eius quod est iniustum facere. Et ex hoc concludit veritatem quaestionis",
+   "finding": "A bare \"Solution\" does not say what is solved; it cannot stand in a list. The part corrects the definition and answers the two arguments that not all suffering of injustice is involuntary. (The same bareness, less marked: \"The argument\" and \"The arguments\" beside it, \"The doubt\" at 6.11.12.)",
+   "proposed": "Solution to the arguments that not all suffering of injustice is involuntary"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.2.2.1.2.2",
+   "key": "5.17.13",
+   "la": "Secundo, quod iniustum facere per se est peius",
+   "finding": "Rule 6: per se is written plain, not in italics (the accepted De anima heading: \"Six arguments that the soul is not moved per se\"). The draft writes _per se_.",
+   "proposed": "Doing injustice as worse per se"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.2.1.1.1.2.2",
+   "key": "5.14.3",
+   "la": "utrum omne iniustum pati sit sic vel illo modo, ita scilicet quod vel omne iniustum pati sit voluntarium vel omne sit involuntarium",
+   "finding": "\"Alike\" does not name the matter of the question: alike in what? Aquinas spells it out, and the first argument that pursues it is headed in these terms.",
+   "proposed": "Whether all suffering of injustice is voluntary or all involuntary"
+  },
+  {
+   "kind": "HEADING",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.1.1.2",
+   "key": "5.11.3",
+   "la": "ostendit quamdam dubitationem iam esse solutam; scilicet qualiter se habeat contrapassum ad iustum",
+   "finding": "The heading does not say which question. Aquinas names it: how reciprocation stands to the just.",
+   "proposed": "Another question already determined: how reciprocation stands to the just"
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "6.1.9",
+   "la": "Maiorem autem propositionem probat ibi: si quidem secundum similitudinem et cetera",
+   "finding": "Aquinas marks with \"ibi\" a second step inside the proof of the division of the rational part (6.1.8-9): the argument, then the proof of its major. The draft leaves \"Proof of the division\" undivided.",
+   "proposed": "Under \"Proof of the division\" (parent of the new parts; said 6.1.8-9): \"The argument from objects differing in genus\" (first 6.1.8, no cue) and \"Proof of the major: knowledge by likeness to the thing known\" (said and first 6.1.9, ibi \"si quidem secundum similitudinem\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "5.2.9",
+   "la": "Et ad manifestationem praemissorum inducit duo quae communiter dicuntur sive proverbialiter",
+   "finding": "A counted series with no members listed: two sayings brought in to show that legal justice is most perfect (Bias's in 5.2.10, then \"Aliud autem proverbialiter dictum inducit\"). The accepted De anima lists sayings (\"First saying\", \"Second saying\"). Low weight: Aquinas gives no cue for either.",
+   "proposed": "Under \"Legal justice as most perfect virtue\": listed members \"First saying\" (said 5.2.9, first 5.2.10) and \"Second saying\" (said and first 5.2.10, \"Aliud autem proverbialiter dictum inducit\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "5.12.3",
+   "la": "Et primo manifestat iustum naturale dupliciter. Uno modo secundum effectum vel virtutem",
+   "finding": "A counted pair with no members listed: the natural just is made known in two ways, by its effect and (\"Alio modo manifestat hoc iustum secundum causam, cum dicit\") by its cause. The sibling part, the legal just, has its three differences listed. Low weight: no lemma cue.",
+   "proposed": "Under \"The natural just\": listed members \"First way: by its effect or power\" and \"Second way: by its cause\" (both said and first 5.12.3)."
+  },
+  {
+   "kind": "PLACE",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.1.3.1.2.3.1.a1",
+   "key": "5.13.12",
+   "la": "Et hoc consequenter, ibi, non enim et cetera. Probat duplici ratione. Quarum prima talis est",
+   "finding": "The first argument has ibi null, but Aquinas gives the cue where the two proofs begin.",
+   "proposed": "ibi: \"non enim\""
+  },
+  {
+   "kind": "PLACE",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.2.1.1.2.3.1.1",
+   "key": "5.14.8",
+   "la": "Circa primum ponit duas rationes. Circa quarum primam tria facit",
+   "finding": "The la quoted for the first argument (\"Circa primum ponit duas rationes\") announces the pair, which belongs to the parent; the first argument is announced by the next sentence. The same at 6.7.14 for \"First argument: the young become mathematicians but not prudent\" (\"Circa quarum primam duo facit\").",
+   "proposed": "la: \"Circa quarum primam tria facit\" (and at 6.7.14 \"Circa quarum primam duo facit\")"
+  },
+  {
+   "kind": "PLACE",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.1",
+   "key": "5.1.4",
+   "la": "Et primo distinguit iustitiam particularem a iustitia legali",
+   "finding": "The la is not word for word from the paragraph: the draft has \"Primo distinguit\" with a capital the text lacks. The same at 5.15.2, \"Objection for the false side\" (\"Et primo obiicit ad partem falsam\", draft \"Primo obiicit\").",
+   "proposed": "la: \"primo distinguit iustitiam particularem a iustitia legali\"; at 5.15.2 \"primo obiicit ad partem falsam\""
+  },
+  {
+   "kind": "PLACE",
+   "id": "E2:2.2.2.1.2.2.2.1.2.1.2.1.1.2.3.1.1",
+   "key": "6.4.1",
+   "la": "Primo ostendit quid sit prudentia; secundo ostendit differentiam eius ab arte, quantum ad rationem virtutis",
+   "finding": "The la runs on into the next part: \"Primo ostendit quid sit prudentia; secundo\".",
+   "proposed": "la: \"Primo ostendit quid sit prudentia\""
+  },
+  {
+   "kind": "BROAD",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.1.2.1.2.3.3",
+   "key": "5.8.7",
+   "la": "Et circa hoc tria facit. Primo ostendit, quod contrapassum oportet fieri in commutationibus secundum proportionalitatem. Secundo manifestat formam huius proportionalitatis",
+   "finding": "Aquinas gives three coordinate parts. Only the third is broad, because lectio 9 opens there; the first two are plain parts. Read alone, the broad outline shows \"Where and how reciprocation is just\" with one child and nothing for 5.8.7-13. The same gap, a broad node with a single broad child beside plain coordinate parts: \"Things needed for the solution\" > \"The just _simpliciter_\" > \"The treatment of the political just\" (5.11.4-5), and the chain reported under \"Moral virtue as not without prudence\".",
+   "proposed": "End the broad outline at \"Where and how reciprocation is just\" (V.8.7-V.9) and make \"How the form of proportionality can be kept\" a plain part; or mark all three parts broad."
+  },
+  {
+   "kind": "BROAD",
+   "id": "E2:2.2.2.1.2.2.2.2.2.1.2.2.2",
+   "key": "6.10.14",
+   "la": "Primo ostendit quod prudentia non possit esse sine virtute morali. Secundo ostendit quod virtus moralis non possit esse sine prudentia",
+   "finding": "Four broad levels (Solution to the doubt about usefulness > Solution proper to prudence > Prudence as needed for being virtuous > this part) each have one broad child, only so that lectio 11 gets a leaf. Each time the coordinate first half is a plain part, and the solution to the second doubt (6.11.16), coordinate with the broad solution to the first, is plain too. No major part begins at 6.10.12, 6.10.14 or 6.11.1.",
+   "proposed": "Broad: \"Solution to the doubts\" (VI.10.10-VI.11) with two broad children, the solution to the doubt about usefulness (6.10.10-6.11.15) and the solution to the doubt about the comparison (6.11.16-17); the parts below them plain."
+  },
+  {
+   "kind": "BROAD",
+   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.1.2.1.2.2",
+   "key": "5.8.1",
+   "la": "Primo proponit sententiam erroneam. Secundo improbat eam",
+   "finding": "A broad leaf of five paragraphs (5.8.2-6) that begins inside a lecture at a minor part, while its first sibling (5.8.1) is plain. The same at \"The difference of commutative from distributive justice\" (5.6.2-9), whose first sibling (5.6.1) is plain.",
+   "proposed": "Not broad. Let \"Exclusion of the opinion that the just is nothing but reciprocation\" (V.8-9) and \"The just mean in commutative justice\" (V.6-7) be the broad leaves, or give them only the children that open a lectio."
+  }
+ ]
+}

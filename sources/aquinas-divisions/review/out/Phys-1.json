@@ -1,0 +1,159 @@
+{
+ "chunk": "Phys-1",
+ "parts_read": 521,
+ "lectiones_read": 43,
+ "findings": [
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.5.8",
+   "la": "et sic restant quinque inconvenientia solvenda",
+   "finding": "Aquinas counts five absurdities to be solved and takes them one by one with cues (3.5.9 \"Dicit ergo primo\"; 3.5.10 \"solvit aliud inconveniens\"; 3.5.11 \"tertio respondet ad quintum inconveniens\"; 3.5.12 \"respondet ad quartum\"; 3.5.13 \"respondet ad tertium\"). The draft's \"Solution to the doubt\" (P1:3.1.1.2.1.1.2.1.2.3.2) has no children.",
+   "proposed": "Under P1:3.1.1.2.1.1.2.1.2.3.2 add five members, in Aquinas's order: Solution to the absurdity that the act of one is in another (first 3.5.9); Solution to the absurdity that one act belongs to two (3.5.10, ibi \"neque unum duobus\"); Solution to the fifth absurdity: that every teacher learns (3.5.11); Solution to the fourth absurdity: that to teach is to learn (3.5.12, ibi \"at vero neque si doctio\"); Solution to the third absurdity: that action is the same as passion (3.5.13, ibi \"omnino autem dicere est\"). Or list them First solution … Fifth solution."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.9.10",
+   "la": "Et circa hoc duo facit: primo praemittit quaedam ex quibus argumentatur; secundo ponit deductionem rationis, ibi: remota enim et cetera. Circa primum tria proponit.",
+   "finding": "Aquinas divides the third argument against Anaxagoras in two, with a cue, and counts three things laid down in the first. The draft keeps the listed member \"Third argument\" (P1:2.1.1.3.2.2.2.1.1.a3) and drops the division. At 3.9.1 the draft does the opposite with a divided argument (see the LIST finding).",
+   "proposed": "Under P1:2.1.1.3.2.2.2.1.1.a3 add: Premises of the third argument (said 1.9.10, first 1.9.10), with listed First, Second, Third premise; Deduction of the third argument (said 1.9.10, first 1.9.11, ibi \"remota enim\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "3.5.5",
+   "la": "sequuntur duo inconvenientia. Quorum primum est",
+   "finding": "Aquinas counts two absurdities under this member of the doubt (\"Quorum primum est … Postea sequetur aliud inconveniens\"). The draft lists the four absurdities of the next member (3.5.6) but not these two.",
+   "proposed": "Under P1:3.1.1.2.1.1.2.1.2.3.1.2.2 add listed members First absurdity and Second absurdity (both said and first 3.5.5)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "2.4.3",
+   "la": "movet circa praemissa dubitationem duplicem. Quarum prima est",
+   "finding": "Aquinas counts two doubts (\"Quarum prima est … Secunda dubitatio est\"). The draft's part \"The two doubts\" (P1:2.2.1.2.2.1.2.1) names the count but lists no members, though it lists like series in one paragraph elsewhere (2.5.7, 3.1.6).",
+   "proposed": "Under P1:2.2.1.2.2.1.2.1 add listed members First doubt and Second doubt (said and first 2.4.3)."
+  },
+  {
+   "kind": "LIST",
+   "id": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2.1",
+   "key": "3.9.1",
+   "la": "ostendit propositum quatuor rationibus. Secunda incipit ibi: omnino autem manifestum et cetera; tertia ibi: amplius omne corpus sensibile et cetera; quarta ibi: simpliciter autem si impossibile et cetera",
+   "finding": "Settles the drafter's doubt. Aquinas counts four arguments for one conclusion and calls each \"ratio\" (3.9.10 \"Secundam rationem ponit\", 3.9.11 \"Tertiam rationem ponit\", 3.9.12 \"Quartam rationem ponit\"); rule 2 lists them. The draft makes the four parts (…2.2.2.2.1 to …2.2.2.2.4) and gives each a description Aquinas does not announce (\"from natural place\", \"from heavy and light, up and the middle\"). The same case at 1.9.10 is treated the other way: listed, with Aquinas's division of the argument dropped.",
+   "proposed": "List the four under P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2 as First argument … Fourth argument, and keep Aquinas's three parts of the first argument beneath the first member. The owner must rule whether a listed member may carry parts; whichever he rules, 1.9.10 and 3.9.1 should be done the same way."
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:3.1.1.2.1.2.2.2.2.1.1.3",
+   "key": "3.11.5",
+   "la": "manifestum est quod melius dixit Parmenides quam Melissus",
+   "finding": "The heading states a conclusion Aquinas does not draw here. The conclusion of 3.11.5 is that Parmenides spoke better than Melissus: the whole universe is finite, because whole and infinite do not go together. \"Part\" is not said in the paragraph.",
+   "proposed": "Conclusion: Parmenides as speaking better than Melissus on the whole"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.1.1.3.2",
+   "key": "1.3.1",
+   "la": "hic disputat contra eos. Et primo contra illos qui non naturaliter de natura locuti sunt; secundo contra illos qui naturaliter de natura locuti sunt",
+   "finding": "Aquinas says Aristotle disputes against both groups. The first sibling is headed \"Objections to those who did not speak of nature naturally\"; this one drops the objection and reads as a bare report of opinions (rules 4 and 5).",
+   "proposed": "Objections to those who spoke of nature naturally"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.2.2.2.2.2.2.1",
+   "key": "2.12.1",
+   "la": "Post hoc autem dicendum est quomodo se habet necessarium in rebus naturalibus",
+   "finding": "The heading says less than the part. In 2.12.1 two things are proposed: that nature acts for an end, and how necessity stands in natural things. These are the two parts that follow (2.12.2). The heading names only the first.",
+   "proposed": "The intention: nature as acting for an end, and necessity in natural things"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.2.2.2.2.2.2.2",
+   "key": "2.12.2",
+   "la": "exequitur propositum. Et primo inquirit utrum natura agat propter aliquid; secundo quomodo necessarium in rebus naturalibus inveniatur",
+   "finding": "\"Pursuit of the end\" reads in English as seeking an end, not as carrying out what was proposed. A broad heading must be understood without the text.",
+   "proposed": "Determination of the end and necessity in nature"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2.1.3",
+   "key": "3.9.7",
+   "la": "Anaxagoras dixit infinitum quiescere, sed inconvenienter assignavit rationem quietis eius",
+   "finding": "\"The rest of the infinite\" reads as the remainder of the infinite. Aquinas means _quies_: Anaxagoras said the infinite is at rest and gave a bad reason for it. The two children (….1.3.1, ….1.3.2) repeat the phrase.",
+   "proposed": "Exclusion of Anaxagoras’s opinion on why the infinite is at rest (children: Anaxagoras’s opinion on why the infinite is at rest; Refutation of Anaxagoras’s opinion on why the infinite is at rest)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.2.2.2.2.2.2.2.1.2.2.1",
+   "key": "2.14.3",
+   "la": "Ad hoc ergo excludendum inducit quatuor rationes",
+   "finding": "Each of the three parts excludes a ground the adversaries argued from (2.14.7 \"excludit secundum\", 2.14.8 \"excludit tertium\"). Headed \"First ground: …\", \"Second ground: natural things as proceeding from prior principles\", and \"Third ground: nature as not deliberating\", they read as teaching, not as refutation (rule 5).",
+   "proposed": "Exclusion of the first ground: the sins of nature, such as monsters (siblings: Exclusion of the second ground: natural things as proceeding from prior principles; Exclusion of the third ground: nature as not deliberating)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.1.2.2.1.1.2.2.3",
+   "key": "1.12.12",
+   "la": "manifestum est quod in quolibet fieri sunt tria, scilicet subiectum et terminus factionis et oppositum eius",
+   "finding": "\"Concludit propositum\": what is concluded is the thing proposed at 1.12.6, that three are found in every natural becoming. The heading gives the step before it (what comes to be is composite).",
+   "proposed": "Conclusion: three things in every natural becoming"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.1.1.3.1.2.3.2.2.1",
+   "key": "1.7.4",
+   "la": "primo ostendendo quod non sequitur ex ratione Platonis quod non ens sit aliquid",
+   "finding": "\"Non-being as not following to be something\" is not English a reader can parse, and it drops Plato, whose argument is refuted. The sibling (P1:2.1.1.3.1.2.3.2.2.2, \"All things as not following to be one, without that position\") has the same fault and \"that position\" without its noun (1.7.6: \"non sequitur, si non ens quod est accidens non sit aliquid, quod omnia sint unum\").",
+   "proposed": "Proof that Plato’s argument does not make non-being something (sibling: Proof that all things are not one even if non-being is not something)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.2.1",
+   "key": "2.1.1",
+   "la": "Ea autem quae primo oportet cognoscere in aliqua scientia, sunt subiectum ipsius, et medium per quod demonstrat",
+   "finding": "Parent \"What natural science considers\" and its second child P1:2.2.1.2 \"Things natural science considers\" say the same thing, so the child does not add its difference (rule 4). Aquinas uses one phrase for both, but he gives the parent's term in this sentence: the subject of the science, as against the middle by which it demonstrates.",
+   "proposed": "The subject of natural science (P1:2.2.1.2 stays \"Things natural science considers\")"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.1.2.1.1.3.1",
+   "key": "1.10.5",
+   "la": "ostendit hic philosophus quomodo se habuerunt philosophi in ponendo principia esse contraria",
+   "finding": "\"Their\" has no noun in the heading (rule 3). The same in P1:2.1.2.1.1.3.2.1 and P1:2.1.2.1.1.3.2.2.",
+   "proposed": "The philosophers’ motive for positing contrary principles (also: The philosophers’ difference in positing contrary principles; The philosophers’ difference and agreement together)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.2.1.2.1.1",
+   "key": "2.3.1",
+   "la": "considerandum est in quo differat mathematicus a naturali philosopho",
+   "finding": "\"Their\" has no noun in the heading (rule 3). The same in P1:2.2.1.2.1.2, P1:2.2.1.2.1.3, and P1:2.2.1.2.1.3.2.1 (\"their definitions\").",
+   "proposed": "The question how the mathematician differs from the natural philosopher (also: Arguments on the question of the difference; Solution to the question of the difference; Confirmation from the definitions the mathematician and the natural philosopher assign)"
+  },
+  {
+   "kind": "HEADING",
+   "id": "P1:2.1.1.3.1.2.1",
+   "key": "1.5.1",
+   "la": "primo ostendit quomodo rationes eorum sunt solvendae",
+   "finding": "\"Their\" has no noun in the heading (rule 3).",
+   "proposed": "How Parmenides’s and Melissus’s arguments are to be solved"
+  },
+  {
+   "kind": "BROAD",
+   "id": "P1:2.2.2.1.2.2.1",
+   "key": "2.7.1",
+   "la": "primo dicit de quo est intentio; secundo prosequitur propositum",
+   "finding": "The broad outline goes inside a lecture for one paragraph in which Aristotle only says what he intends; no major part begins there. The same at P1:2.2.2.1.1 (2.5.1 alone), P1:2.2.2.2.2.2.2.1 (2.12.1 alone), and P1:3.1.1.1 (3.1.2–4). The draft itself leaves the like node P1:2.2.2.2.1 (2.11.1) out of the broad outline.",
+   "proposed": "Mark these four not broad; each lecture still falls under a broad leaf through the sibling that follows."
+  },
+  {
+   "kind": "BROAD",
+   "id": "P1:3.1.1.2.1.2.2.1.2.1",
+   "key": "3.7.7",
+   "la": "Primo ostendit quaestionem esse dubitabilem",
+   "finding": "Two broad nodes of one paragraph each inside lecture 7: this one (3.7.8) and P1:3.1.1.2.1.2.2.1.2.2, \"The ways in which the infinite is said\" (3.7.9). Neither is a major part; they prepare the arguments against the infinite.",
+   "proposed": "Mark both not broad. The broad outline then runs: Arguments that the infinite does not exist (3.7–9) → Arguments excluding the infinite, from 3.7.10."
+  }
+ ]
+}

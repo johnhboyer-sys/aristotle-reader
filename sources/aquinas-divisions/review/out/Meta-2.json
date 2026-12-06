@@ -1,0 +1,151 @@
+{
+ "chunk": "Meta-2",
+ "parts_read": 551,
+ "lectiones_read": 39,
+ "findings": [
+  {
+   "kind": "LIST",
+   "id": "M2:0.1.2.3.2.2.1.1.1",
+   "key": "4.7.1",
+   "la": "Circa primum ponit septem rationes. Secunda ibi, omnino vero destruunt.",
+   "finding": "Aquinas counts seven arguments for one conclusion, and the draft makes them seven parts with descriptive headings (\"First argument: from the signification of a name\" … \"Seventh argument: from the degrees of falsity\"); the like series at 4.13.1, 4.14.1, and 4.16.1 are listed. Four of the seven have parts of their own, and the drafters' check forbids children under a listed member, which is the likely cause.",
+   "proposed": "List them as \"First argument\" … \"Seventh argument\" under M2:0.1.2.3.2.2.1.1.1 and keep their sub-parts as children; or rule that a counted argument with parts of its own stays a part, and keep the draft."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M2:0.1",
+   "key": "4.1.1",
+   "la": "tam de his quae pertinent ad modum huius scientiae, scilicet ad quae se extendit huius scientiae consideratio, quam etiam de his quae sub consideratione huius scientiae cadunt",
+   "finding": "\"What this science considers\" and its sibling M2:0.2, \"The things that fall under the consideration of this science\", say the same thing in English. Aquinas divides the mode of the science (how far its consideration reaches) from the things it considers.",
+   "proposed": "M2:0.1 \"The mode of this science: what its consideration extends to\"; M2:0.2 \"The things this science considers\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M2:0.1.2.3.1.1",
+   "key": "4.5.1",
+   "la": "Primo movet quaestionem, quae est, utrum unius scientiae sit considerare de substantia et de principiis quae in scientiis mathematicis vocantur dignitates",
+   "finding": "\"The question raised\" names no matter and cannot stand alone; Aquinas states the question.",
+   "proposed": "\"The question whether one science considers substance and the axioms\"; its sibling M2:0.1.2.3.1.2 then \"Solution to the question: one science considers both\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M2:0.1.2.3.2.2.2",
+   "key": "4.7.1",
+   "la": "Secundo contra illos qui dicunt quod contingit ea simul esse falsa",
+   "finding": "The heading renders 4.16.1 (\"ponentes esse medium inter contradictionem\"), not its own announcing words, and is not parallel to its sibling \"Disputation against those who say that contradictories are true together\".",
+   "proposed": "\"Disputation against those who say that contradictories are false together\"; the middle between contradictories is then named first in its child M2:0.1.2.3.2.2.2.1."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M2:0.1.2.3.2.2.1.2",
+   "key": "4.10.1",
+   "la": "hic ostendit quomodo diversimode est procedendum, quo ad diversos, qui ex diversis viis in praedictum errorem devenerunt",
+   "finding": "\"Diverse holders\" has no object and is not Aquinas's term: the diverse are those who came to the error by diverse ways (from doubt, from obstinacy). The child M2:0.1.2.3.2.2.1.2.1 repeats the phrase.",
+   "proposed": "\"How to dispute in particular against those who came to this error by diverse ways\"; child M2:0.1.2.3.2.2.1.2.1 \"The need to proceed diversely against the doubting and the obstinate\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M2:0.2.1.2.2.1.1.2",
+   "key": "5.12.10",
+   "la": "hic distinguit secundarias partes pluralitatis, quae scilicet continentur sub differenti et diverso, quae sunt partes primae",
+   "finding": "\"The secondary parts of the one and of many\" says more than Aquinas: opposite, contrary, and diverse in species are secondary parts of plurality only, contained under the different and the diverse.",
+   "proposed": "\"The secondary parts of plurality\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "M2:0.2.1.2.2.1.1.2.2.3",
+   "key": "5.12.18",
+   "la": "ostendit qua de causa praedicta dicuntur multipliciter",
+   "finding": "\"Why these are said in many ways\" has a pronoun without its noun. Aquinas means same, diverse, and contrary, which are said in many ways because one and being are.",
+   "proposed": "\"The cause of the many senses of same, diverse, and contrary\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "4.3.6",
+   "la": "Deinde cum dicit palam ergo inducit conclusionem ex omnibus praecedentibus",
+   "finding": "Aquinas marks a conclusion at the cue \"palam ergo\"; the draft has no part for it, so the paragraph falls under \"The mode of considering these common things\".",
+   "proposed": "Add under M2:0.1.2.2.1, after M2:0.1.2.2.1.2: \"Conclusion: this science reasons about these common things and about substance\" (said and first 4.3.6, ibi \"palam ergo\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "4.4.15",
+   "la": "Palam igitur hic ostendit conversim, scilicet quod ista scientia considerat ens, quia considerat praedicta",
+   "finding": "Inside the third argument Aquinas marks three further steps by cue (4.4.12 \"entia vero\", 4.4.13 \"omnia vero\", 4.4.15 \"palam igitur\"), the last a distinct converse proof. The draft has none of them: a listed member may have no children.",
+   "proposed": "At least the step at 4.4.15, under the third argument M2:0.1.2.2.2.1.1.a3: \"Converse proof: this science considers being because it considers these common things\" (said and first 4.4.15, ibi \"palam igitur\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "4.8.13",
+   "la": "sequuntur quatuor inconvenientia: quorum unum est",
+   "finding": "In the fourth argument Aquinas counts two absurdities on one branch (4.8.11–12: \"sequuntur duo inconvenientia: quorum primum est\") and four on the other (4.8.13–16: \"Secundum est\", \"Tertium est\", \"Quartum sequitur\"). Neither counted series is listed.",
+   "proposed": "Under the fourth argument M2:0.1.2.3.2.2.1.1.1.4: \"First absurdity\", \"Second absurdity\" (4.8.11, 4.8.12), then \"First absurdity\" … \"Fourth absurdity\" (4.8.13–4.8.16); or rule that a series inside one argument is not listed."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "5.6.4",
+   "la": "Ex hac autem violenti definitione duas conclusiones inducit. Quarum prima est",
+   "finding": "A counted series, two conclusions drawn from the definition of the violent (5.6.4, 5.6.5 \"Secunda conclusio est\"), is not listed; the three conclusions at 5.6.13–15 are.",
+   "proposed": "Under the third sense M2:0.2.1.1.2.1.a3: \"First conclusion\" (5.6.4), \"Second conclusion\" (5.6.5)."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "5.7.15",
+   "la": "Deinde cum dicit secundum se prosequitur de illis quae sunt secundum se continua",
+   "finding": "Inside the first sense of one (one by continuity) Aquinas divides things continuous through another (5.7.9: \"Prosequitur ergo primo continua secundum aliud\") from things continuous per se (5.7.15, with a cue). The draft has neither part.",
+   "proposed": "Under M2:0.2.1.2.1.1.2.1.1.1.1.a1: \"Things continuous through another\" (first 5.7.9) and \"Things continuous per se\" (first 5.7.15, ibi \"secundum se\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "5.14.21",
+   "la": "Deinde cum dicit secundum metaphoram ostendit quomodo potentia sumatur metaphorice",
+   "finding": "Aquinas marks a part at the cue \"secundum metaphoram\"; the draft has none, so the paragraph falls under \"The possible opposed to the second impossible\".",
+   "proposed": "Add under M2:0.2.1.2.2.2.1.1.2.2, after M2:0.2.1.2.2.2.1.1.2.2.3: \"Potency said metaphorically, in geometry\" (said and first 5.14.21, ibi \"secundum metaphoram\")."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M2:0.2.1.3.2.2",
+   "key": "5.22.21",
+   "la": "Deinde cum dicit accidens est hic ultimo, distinguit nomen accidentis",
+   "finding": "`ibi` is null, but Aquinas gives the cue where the part begins. Without it the part takes its parent's place in Aristotle, the start of \"false\".",
+   "proposed": "ibi \"accidens est\" (from 5.22.21)."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M2:0.2.1.2.2.1.2.2.2.a3",
+   "key": "5.13.14",
+   "la": "Tertium modum ponit ibi amplius priora",
+   "finding": "`ibi` is null, but Aquinas gives the cue in the announcing sentence itself.",
+   "proposed": "ibi \"amplius priora\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M2:0.2.1.2.2.1.2.2.2.a2",
+   "key": "5.13.13",
+   "la": "Secundum modum ponit et secundum dicit",
+   "finding": "`ibi` is null, but Aquinas quotes the cue (\"et secundum\") after \"ponit\", without the word \"ibi\".",
+   "proposed": "ibi \"et secundum\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M2:0.2.1.2.2.1.2.2.1.1.a2",
+   "key": "5.13.5",
+   "la": "Alia secundum tempus secundus modus attenditur secundum ordinem temporis",
+   "finding": "`ibi` is null, but the paragraph opens with Aristotle's words as the cue.",
+   "proposed": "ibi \"alia secundum tempus\"."
+  },
+  {
+   "kind": "PLACE",
+   "id": "M2:0.2.1.2.2.1.2.2.1.1.a3",
+   "key": "5.13.7",
+   "la": "Alia secundum motum tertius modus est secundum ordinem in motu",
+   "finding": "`ibi` is null, but the paragraph opens with Aristotle's words as the cue.",
+   "proposed": "ibi \"alia secundum motum\"."
+  }
+ ]
+}

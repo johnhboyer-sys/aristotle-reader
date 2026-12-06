@@ -1,0 +1,135 @@
+{
+ "chunk": "APo-1",
+ "parts_read": 517,
+ "lectiones_read": 44,
+ "findings": [
+  {
+   "kind": "NESTING",
+   "id": "2.1.1.1.1.2.3.1.3",
+   "key": "1.13.1",
+   "la": "in prima, ostendit ex quibus procedat demonstratio propter quid; in secunda, ex quibus procedat demonstratio quia",
+   "finding": "The part on demonstration quia (lect. 23-25) hangs under \"The premises of demonstration propter quid\" as its third child. Aquinas makes the two the halves of one division, so they are siblings.",
+   "proposed": "parent = 2.1.1.1.1.2.3 (\"The premises from which demonstration proceeds\"), beside 2.1.1.1.1.2.3.1; the broad outline then shows propter quid (13-22) and quia (23-25) side by side."
+  },
+  {
+   "kind": "PLACE",
+   "id": "2.1.1.1.1.2.3.1.2",
+   "key": "1.15.1",
+   "la": "in secunda, determinat quae sint principia propria et quae communia; ibi: difficile autem et cetera",
+   "finding": "Settles the drafter's doubt. The part begins at 1.18.1, where the text commented opens \"difficile est\", but its cue is 1.13.1's \"quid quidem igitur prima significent\", which Aquinas himself expounds at 1.18.4 as the second half of a sub-part (\"Secundo, ibi: quid quidem igitur et cetera, ostendit convenientiam et differentiam inter principia et non principia\"). The cue would anchor the part some lines late.",
+   "proposed": "ibi = \"difficile autem\", said = 1.15.1 (la: \"in secunda, determinat quae sint principia propria et quae communia\"); first = 1.18.1 stays. For the owner: 1.15.1 makes this part the second half of the division that opens lect. 15 (beside lect. 15-17), 1.13.1 makes it the second half of propter quid (beside lect. 13-17); the draft follows 1.13.1."
+  },
+  {
+   "kind": "LIST",
+   "id": "2.1.1.1.1.2.3.1.2.2.1.2.2.2.1",
+   "key": "1.19.5",
+   "la": "distinguit definitiones a suppositionibus per duas rationes; quarum secunda incipit ibi: amplius petitio et cetera",
+   "finding": "Settles the drafter's doubt. Two numbered reasons for one conclusion are made parts with descriptive headings (this node and 2.1.1.1.1.2.3.1.2.2.1.2.2.2.2); rule 2 lists them. That Aquinas divides the first (\"Circa primum duo facit\") gives the first member two children; it does not turn the reasons into parts.",
+   "proposed": "Under 2.1.1.1.1.2.3.1.2.2.1.2.2.2 list \"First argument\" (1.19.5, keeping its two children: the argument stated, the doubt removed) and \"Second argument\" (1.19.7, cue \"amplius petitio\")."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.1.1.2.3.1.2.2.2.2.2.2.3.2.2.2",
+   "key": "1.22.7",
+   "la": "secundo, quod ex hoc modo non accidit deceptio in demonstrativis",
+   "finding": "\"No deception from it in the demonstrative sciences\": \"it\" has no noun (rule 3). Its two children lean on \"this way\" in the same manner.",
+   "proposed": "\"No deception from the paralogism of the consequent in the demonstrative sciences\"; in the children, name the way: \"syllogizing in the second figure from two affirmatives\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.1.2.2.1.1.1.1",
+   "key": "1.27.5",
+   "la": "primo, proponit modum, quo praedicta ignorantia communiter causatur",
+   "finding": "\"The common way it is caused\": \"it\" has no noun (rule 3).",
+   "proposed": "\"The common way the ignorance is caused\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.1.1.2.2.2.3.1.1.2",
+   "key": "1.11.6",
+   "la": "ostendit quid addat universale supra dici de omni et per se",
+   "finding": "\"What the universal adds to them: belonging first\": \"them\" has no noun (rule 3); Aquinas names both.",
+   "proposed": "\"What the universal adds to said of all and per se: belonging first\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.1.1.1.3.3",
+   "key": "1.7.5",
+   "la": "excludit falsas radices praedictarum rationum",
+   "finding": "\"Refutation of the roots of their reasons\": \"their\" has no noun (rule 3), and \"falsas\" is dropped.",
+   "proposed": "\"Refutation of the false roots of the reasons for the errors\""
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.1.3.1",
+   "key": "1.37.4",
+   "la": "Et primo, de comparatione demonstrationis particularis et universalis; secundo, de comparatione affirmativae et negativae",
+   "finding": "Three siblings announced in one form are headed in two (rule 4): this one names the comparison (\"Universal and particular demonstration compared\"), the other two name the verdict (\"Affirmative demonstration as better than negative\", \"Ostensive demonstration as better than ...\").",
+   "proposed": "\"Universal demonstration as better than particular\" (1.39.1: \"ostendit quod demonstratio universalis est potior quam particularis\"); or head all three \"Comparison of ...\"."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.2.1.3.1.2.a1",
+   "key": "1.37.7",
+   "la": "solvit praedictas rationes per ordinem. Et primo primam",
+   "finding": "\"First solution\" (and a2, a3) reads as the first of three solutions to one thing; Aquinas solves the first, second, and third arguments in turn. The draft heads the same case at 1.22.3 and 1.44.9 \"Solution to the first question\", \"Solution to the second doubt\", and makes them parts, as the De anima does.",
+   "proposed": "\"Solution to the first argument\", \"Solution to the second argument\", \"Solution to the third argument\"; as parts, if the owner holds to the De anima's usage."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.1.1.1.2.2",
+   "key": "1.6.1",
+   "la": "hic de eorum cognitione determinat",
+   "finding": "Parent and first child carry one heading (\"Immediate principles as better known than the conclusion\" / \"The principles as better known than the conclusion\"); the parent names only the first of its two children's terms (rule 4), the second being the falsity of the opposites.",
+   "proposed": "Parent: \"Knowledge of the immediate principles\"; the child keeps its heading."
+  },
+  {
+   "kind": "HEADING",
+   "id": "2.1.1.1.2.1",
+   "key": "1.27.1",
+   "la": "primo enim ostendit qualis ignorantia per syllogismum induci possit",
+   "finding": "\"The kinds of ignorance: of negation and of disposition\" names the distinction Aquinas uses, not what he announces: which ignorance a syllogism can bring about.",
+   "proposed": "\"The ignorance that a syllogism can induce: ignorance of disposition\""
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.40.6",
+   "la": "Consequenter cum dicit: non enim si contingit et cetera, removet quamdam obviationem.",
+   "finding": "A cued part inside the proof (lect. 40) that the draft lacks; the draft makes parts of the same act elsewhere (1.32.4, 1.36.6, 1.43.3).",
+   "proposed": "Add under 2.1.2.1.3.3.3 (\"Proof of the thesis\"): \"Refutation of an objection\", said and first 1.40.6, cue \"non enim si contingit\"."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.43.11",
+   "la": "Consequenter cum dicit: si autem dicat aliquis et cetera, excludit quamdam obviationem.",
+   "finding": "Settles the drafter's doubt at 2.1.2.2.1.2.2.2.2.a2. Two cued steps of the second analytic argument (1.43.11, and 1.43.12 \"si vero neque ex omnibus ... concludit propositum\") have no parts, though the draft makes parts of such unannounced \"Deinde cum dicit\" steps at 1.13.11 and 1.24.6.",
+   "proposed": "Add under 2.1.2.2.1.2.2.2.2.a2: \"Refutation of an objection\" (1.43.11, cue \"si autem dicat aliquis\") and \"Conclusion of the second argument\" (1.43.12, cue \"si vero neque ex omnibus\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.26.8",
+   "la": "Deinde cum dicit: manifestum igitur est et cetera, concludendo epilogat quod dictum est.",
+   "finding": "A cued summary that the draft lacks; it makes parts of the summaries at 1.24.6 and 1.36.12. The same holds at 1.10.8 (\"Deinde epilogat dicens: de omni quidem et cetera\").",
+   "proposed": "Add under 2.1.1.1.1.3.2: \"Summary: when a negative proposition is immediate\", said and first 1.26.8, cue \"manifestum igitur est\". At 1.10.8, a \"Summary of said of all and per se\", cue \"de omni quidem\", for the owner to place."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.8.6",
+   "la": "Deinde, cum dicit: cum enim et cetera, proponit formam argumentandi in tribus terminis",
+   "finding": "Inside the second argument against circular demonstration Aquinas marks three steps, two with cues (\"Primo enim, dicit ... Deinde, cum dicit: cum enim ... Deinde, cum dicit: si igitur cum sit a\"); the draft has none. Less sure: he states no \"n facit\", and the steps sit inside a listed argument; the owner to rule.",
+   "proposed": "Under 2.1.1.1.1.1.3.3.2.a2: \"The same proved through the same in circular demonstration\" (1.8.6), \"The form of arguing in three terms\" (cue \"cum enim\"), \"The same concluded through the same in two terms\" (cue \"si igitur cum sit a\")."
+  },
+  {
+   "kind": "MISSING",
+   "id": null,
+   "key": "1.34.2",
+   "la": "Primo ergo proponit duo: quorum unum est",
+   "finding": "A counted pair (\"duo: quorum unum est ... Secundum est\") whose members are not listed under 2.1.1.2.2.2.1.2.2.1.1.1, though the draft lists the like \"tria tangit\" at 1.31.2. Less sure.",
+   "proposed": "Under 2.1.1.2.2.2.1.2.2.1.1.1 list \"First supposition\" and \"Second supposition\" (both 1.34.2)."
+  }
+ ]
+}
