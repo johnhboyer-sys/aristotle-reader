@@ -66,8 +66,13 @@ Not pushed, not deployed: both wait for John's yes.
   transitioncancel from a replaced glide cut the new one short. Left: two timers can each run one idle rebuild
   (~70 ms, harmless); always-visible focus rings; a mark hidden by a view change.
 
+- John 12-06 06:47 ruled: push + PR yes; deploy after merge; reduced motion starts OFF; desktop app gets a switch.
+  Done: default = !prefers-reduced-motion, only a differing choice stored ('1'/'0'), Reset returns to the default;
+  the b gate removed so the desktop layout levels (deskchk.mjs: Pol I 28/28 rows in Chromium and WebKit; reduce →
+  0 rows, switch unticked); a Level columns switch in the desktop settings sidebar; fades fall back to --page-bg;
+  print rules cover both layouts.
+
 ## Open / ideas
-- Ask John: levelling under prefers-reduced-motion — on (as now, scroll-linked) or off by default?
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
 - Morning report page: docs/level-columns/report/ (template.html + data → index.html); publish after the reviews.
 - Rebuild cost: could skip clearLevel when rows and lead are unchanged (saves ~1 layout). Not done: risk > gain.

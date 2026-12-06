@@ -199,10 +199,15 @@
   let citeCopy = true;
   function saveCiteCopy() { try { localStorage.setItem(CITE_KEY, String(citeCopy)); } catch {} }
   let levelEnabled = true;
+  // On unless the reader has asked the system to reduce motion; either way the Aa menu (or the desktop sidebar) turns it
+  // on or off, and only a choice that differs from that default is stored.
+  function levelDefault(): boolean {
+    try { return !matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return true; }
+  }
   function saveLevel() {
     try {
-      if (levelEnabled) localStorage.removeItem(LEVEL_KEY);
-      else localStorage.setItem(LEVEL_KEY, '0');
+      if (levelEnabled === levelDefault()) localStorage.removeItem(LEVEL_KEY);
+      else localStorage.setItem(LEVEL_KEY, levelEnabled ? '1' : '0');
     } catch {}
   }
   // The last single-translation choice, remembered so leaving compare mode
@@ -519,8 +524,8 @@
     // Kept whether or not anything levels, so a phone's bars sliding never rebuild (see onLevelResize).
     levelViewport = document.documentElement.clientHeight || window.innerHeight;
     levelWidth = window.innerWidth;
-    // The site only: the desktop app has no setting to turn it off (rows whose columns stack are skipped in setupLevel).
-    if (readerBody && b && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {
+    // Rows whose columns stack are skipped in setupLevel.
+    if (readerBody && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {
       // The root's client height is the small viewport on phones: it does not change as the browser's bars
       // slide in and out, so the slide is not rebuilt mid-scroll.
       leveledRows = setupLevel(readerBody, levelAnchors, greekLeads, levelViewport);
@@ -584,7 +589,7 @@
       const owned = performance.now() - lastScrollAt < 150 || reflowPoint || citedJump;
       if (!owned && Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' });
     }
-    const levelApplies = b && levelEnabled && view === 'both' && Array.isArray(levelAnchors);
+    const levelApplies = levelEnabled && view === 'both' && Array.isArray(levelAnchors);
     const since = performance.now() - lastScrollAt;
     // Only levelling waits for the scroll to pause; everything else lays out at once.
     if (levelApplies && since < 150) {
@@ -837,7 +842,7 @@
   let mounted = false;
   $: if (mounted) syncHead(view, trans, compareLeft, compareRight, settingsOpen, pickerOpen, ctxB);
   // Only where it can apply: the site's two-column view.
-  $: if (mounted && b && view === 'both') loadLevel(work, bookNum);
+  $: if (mounted && view === 'both') loadLevel(work, bookNum);
   $: if (mounted) scheduleEven(view, trans, compareLeft, compareRight, fsScale, lhScale, colScale, gfont, efont, !!popup, wpOver, fullGreek, runningGreek, bookNum, enrichedSegments, greekTrack, levelEnabled, levelAnchors);
 
   $: fsGreek = (FS_GREEK_BASE * fsScale).toFixed(3);
@@ -858,7 +863,7 @@
   function saveLh() { try { localStorage.setItem(LH_KEY, String(lhScale)); } catch {} }
   function saveColw() { try { localStorage.setItem(COLW_KEY, String(colScale)); } catch {} }
   function resetSettings() {
-    fsScale = 1.0; lhScale = 1.0; colScale = 1.0; citeCopy = true; levelEnabled = true;
+    fsScale = 1.0; lhScale = 1.0; colScale = 1.0; citeCopy = true; levelEnabled = levelDefault();
     try {
       localStorage.removeItem(FS_KEY); localStorage.removeItem(LH_KEY);
       localStorage.removeItem(COLW_KEY); localStorage.removeItem(CITE_KEY); localStorage.removeItem(LEVEL_KEY);
@@ -1670,7 +1675,7 @@
     if (savedColw) { const v = parseFloat(savedColw); if (!isNaN(v)) colScale = v; }
     const savedCite = (() => { try { return localStorage.getItem(CITE_KEY); } catch { return null; } })();
     if (savedCite !== null) citeCopy = savedCite === 'true';
-    try { levelEnabled = localStorage.getItem(LEVEL_KEY) !== '0'; } catch {}
+    try { const saved = localStorage.getItem(LEVEL_KEY); levelEnabled = saved === null ? levelDefault() : saved !== '0'; } catch {}
     if (b) {
       // Mobile emulation can settle after the script's first width read.
       vw = window.innerWidth;
@@ -2745,6 +2750,19 @@
         <input type="range" min="0.75" max="1.3" step="0.05" bind:value={colScale} on:change={saveColw} aria-label="Column width" />
       </label>
     </div>
+
+    {#if view === 'both' && levelAnchors?.length}
+      <div class="settings-section">
+        <label class="settings-check-row">
+          <span class="settings-check-name">Level columns</span>
+          <span class="settings-pill">
+            <input type="checkbox" bind:checked={levelEnabled} on:change={saveLevel} aria-label="Level columns" />
+            <span class="settings-pill-track"></span>
+            <span class="settings-pill-thumb"></span>
+          </span>
+        </label>
+      </div>
+    {/if}
 
     <div class="settings-section">
       <div class="settings-section-label">Copying</div>

@@ -711,11 +711,13 @@ body {
   .lc-follower::before, .lc-follower::after {
     content: ""; position: absolute; z-index: 1; left: 0; right: 0; height: 2.6em; pointer-events: none;
   }
-  .lc-follower::before { top: 0; opacity: var(--lc-fade-top, 0); background: linear-gradient(var(--paper), transparent); }
-  .lc-follower::after { bottom: 0; opacity: var(--lc-fade-bottom, 0); background: linear-gradient(transparent, var(--paper)); }
+  .lc-follower::before { top: 0; opacity: var(--lc-fade-top, 0); background: linear-gradient(var(--paper, var(--page-bg)), transparent); }
+  .lc-follower::after { bottom: 0; opacity: var(--lc-fade-bottom, 0); background: linear-gradient(transparent, var(--paper, var(--page-bg))); }
 }
 @media print {
-  .lc-follower > .lc-content { animation: none !important; }
+  .lc-row > .lc-follower { height: auto; clip-path: none; }
+  .lc-follower > .lc-content { transform: none; animation: none !important; }
+  .lc-follower::before, .lc-follower::after { display: none; }
 }
 
 /* ── Greek lines ──────────────────────────────────────────────────── */
