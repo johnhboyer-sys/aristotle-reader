@@ -153,11 +153,13 @@ function keepPlace(el, fn) {
   const off = () => el.getBoundingClientRect().top - top;
   if (!SYNC) return scrollBy({ top: off(), behavior: 'instant' });
   // A word in the sliding column moves at its own rate as the page scrolls; step to it by the secant.
+  if (SD) { jsDrive = true; for (const s of level) s.inner.style.animation = 'none'; syncUpdate(); }
   let d = off(), rate = 1;
   for (let i = 0; i < 10 && Math.abs(d) > 0.5; i++) {
     const step = d / rate; scrollBy({ top: step, behavior: 'instant' }); syncUpdate();
     const d2 = off(); if (Math.abs(step) > 0.5 && d !== d2) rate = (d - d2) / step; d = d2;
   }
+  if (SD) { jsDrive = false; buildAnim(); }   // the same slide as a function of scroll, so no jump at the hand-back
 }
 function closePanel() { keepPlace(panelTok, () => { panel?.remove(); panel = null; panelTok = null; rb.classList.remove('word-open'); }); }
 function openPanel(el) { keepPlace(el, () => openPanel0(el)); }
@@ -226,6 +228,12 @@ document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { closePan
 // Literal English word, kept where both run forward (longest increasing run), with the chapter's ends pinned.
 const READ = 0.36;
 let level = [];
+// Where the browser supports scroll-driven animations, the slide is a CSS animation on the scroll timeline, so the
+// browser moves the follower in step with the scroll itself; driving it from scroll events lags a frame on phones
+// and stutters (John, 22:41, "Stuttery"). The slide is piecewise linear in the scroll position, so keyframes at its
+// breakpoints reproduce it exactly. Elsewhere, and while keepPlace steps the scroll, the script drives it.
+const SD = !new URLSearchParams(location.search).has('js') && CSS.supports && CSS.supports('animation-timeline: scroll()');
+let VH = innerHeight, sdSheet = null, jsDrive = false;
 function lis(pts) {                      // longest run increasing in both coordinates (pts sorted by the first)
   const tails = [], prev = new Array(pts.length), idx = [];
   pts.forEach((p, i) => {
@@ -245,7 +253,7 @@ function syncSetup() {
     if (!D.align[c] || !gc || !ec) continue;
     const [lead, fol] = SYNC === 'g' ? [gc, ec] : [ec, gc];
     for (const col of [gc, ec]) if (!col.querySelector(':scope > .wl-f')) { const w = document.createElement('div'); w.className = 'wl-f'; w.append(...col.childNodes); col.append(w); }
-    for (const col of [gc, ec]) { col.firstElementChild.style.transform = ''; col.style.height = ''; }
+    for (const col of [gc, ec]) { const st = col.firstElementChild.style; st.transform = ''; st.animation = ''; st.animationTimeline = ''; st.animationRange = ''; col.style.height = ''; }
     lead.classList.remove('wl-fol'); fol.classList.add('wl-fol');
     const inner = fol.firstElementChild;
     const L = lead.getBoundingClientRect(), F = inner.getBoundingClientRect();
@@ -277,11 +285,43 @@ function syncSetup() {
     for (const p of run) if (p[0] > anchors[anchors.length - 1][0] && p[1] > anchors[anchors.length - 1][1]) anchors.push(p);
     anchors.push([H, FH]);
     fol.style.height = H + 'px';
-    level.push({ lead, inner, anchors, H });
+    level.push({ lead, inner, anchors, H, T: L.top + scrollY });
   }
-  syncUpdate();
+  VH = innerHeight;
+  if (SD) buildAnim(); else syncUpdate();
+}
+function yAt(s, S) {                     // the reading line's place in the lead, at scroll position S
+  const vh = VH, R = vh * READ, top = s.T - S, B = top + s.H;
+  const Re = B >= 2 * vh - R ? R : B >= vh ? R + (2 * vh - R - B) : B;
+  return Math.max(0, Math.min(s.H, Re - top));
+}
+function tAt(s, S) {                     // the follower's slide at scroll position S
+  const y = yAt(s, S), a = s.anchors;
+  let i = 1; while (i < a.length - 1 && a[i][0] < y) i++;
+  const [x0, y0] = a[i - 1], [x1, y1] = a[i];
+  return y - (y0 + (y1 - y0) * (x1 > x0 ? (y - x0) / (x1 - x0) : 0));
+}
+function buildAnim() {
+  const css = [];
+  level.forEach((s, k) => {
+    const vh = VH, R = vh * READ, lo = Math.max(0, s.T - vh), hi = s.T + s.H;
+    const Ss = new Set([lo, hi, s.T + s.H - 2 * vh + R, s.T + s.H - vh, s.T - R]);
+    for (const [ay] of s.anchors) {      // invert y(S) (nondecreasing) at each anchor
+      let a = lo, b = hi; if (yAt(s, a) >= ay || yAt(s, b) < ay) continue;
+      for (let it = 0; it < 40; it++) { const m = (a + b) / 2; if (yAt(s, m) < ay) a = m; else b = m; }
+      Ss.add(b);
+    }
+    const pts = [...Ss].filter(x => x >= lo && x <= hi).sort((x, y) => x - y);
+    const kf = pts.map(S => `${(100 * (S - lo) / (hi - lo)).toFixed(5)}%{transform:translateY(${tAt(s, S).toFixed(2)}px)}`);
+    css.push(`@keyframes lc${k}{${kf.join('')}}`);
+    const st = s.inner.style; st.transform = '';
+    st.animation = `lc${k} linear both`; st.animationTimeline = 'scroll(root block)'; st.animationRange = `${lo.toFixed(1)}px ${hi.toFixed(1)}px`;
+  });
+  if (!sdSheet) { sdSheet = document.createElement('style'); document.head.append(sdSheet); }
+  sdSheet.textContent = css.join('\n');
 }
 function syncUpdate() {
+  if (SD && !jsDrive) return;
   const vh = innerHeight, R = vh * READ;
   for (const s of level) {
     // Over the last screen of a chapter the reading line slides down to the chapter's end, so the follower's last
