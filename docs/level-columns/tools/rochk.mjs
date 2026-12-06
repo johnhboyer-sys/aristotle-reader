@@ -1,0 +1,10 @@
+import { chromium } from '/Users/johnboyer/Developer/moerbeke/node_modules/playwright-core/index.mjs';
+const b = await chromium.launch({ executablePath: process.env.HOME + '/Library/Caches/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-mac-arm64/chrome-headless-shell' });
+const p = await b.newPage({ viewport: { width: 1280, height: 800 } });
+await p.addInitScript(() => localStorage.setItem('reader-view', 'both'));
+await p.goto('http://127.0.0.1:4391/Pol/book/1/', { waitUntil: 'networkidle', timeout: 180000 }); await p.waitForTimeout(2500);
+const state = () => p.evaluate(() => { const f = document.querySelector('.lc-follower'); const g = f?.closest('.seg-row').querySelector('.greek-col'); return { lc: f?.style.getPropertyValue('--lc-height'), lead: Math.round(g?.getBoundingClientRect().height), sheet: document.querySelector('style[id^="reader-level-"]')?.textContent.length }; });
+console.log('before', JSON.stringify(await state()));
+await p.evaluate(() => { document.querySelector('.reader-body').style.paddingRight = '260px'; }); await p.waitForTimeout(800);
+const s = await state(); console.log('narrowed', JSON.stringify(s), s.lc === s.lead + 'px' ? 'follower clip matches the new lead height' : 'STALE');
+await b.close();

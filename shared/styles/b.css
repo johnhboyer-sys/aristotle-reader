@@ -6,7 +6,9 @@
 :where(.dir-b) button { font: inherit; color: inherit; }
 :where(.dir-b) a { color: inherit; }
 .dir-b :focus-visible, .dir-b .b-search input:focus-visible, .dir-b .b-toc-go input:focus-visible, .dir-b .b-sq-f input:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) { .dir-b * { transition: none !important; animation: none !important; } }
+/* The level-columns slide is exempt: it moves only as the reader scrolls, like the page itself, and stopping it
+   froze the English with its clipped text out of reach. */
+@media (prefers-reduced-motion: reduce) { .dir-b * { transition: none !important; } .dir-b :not(.lc-content) { animation: none !important; } }
 
 /* Direction B. Fixed Oswald titles, side plates and paper in dark mode. */
 .frame.dir-b {
@@ -574,6 +576,8 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 /* Print: none of the reader's screen furniture. The book head prints under
    the masthead (global.css .print-head), set in the masthead's faces. */
 @media print {
+  .dir-b .b-row > .lc-follower { height: auto; clip-path: none; }
+  .dir-b .lc-follower > .lc-content { transform: none; }
   .dir-b .b-rh, .dir-b .b-toc, .dir-b .b-side, .dir-b .b-note, .dir-b .skip-to-text { display: none !important; }
   .frame.dir-b.pg-reader { container-type: normal; background: #fff; }
   .dir-b .b-bookh { margin: 0 0 0.9rem; }

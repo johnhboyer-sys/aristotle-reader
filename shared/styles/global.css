@@ -700,6 +700,26 @@ body {
   text-wrap: pretty;
 }
 
+.lc-content { display: contents; }
+@media screen {
+  .reader-body:has(.lc-row) { overflow-anchor: none; }
+  .lc-row > :is(.greek-col, .english-col) { align-self: start; }
+  .lc-row > :is(.greek-col, .english-col) > .lc-content { display: flow-root; position: relative; }
+  .lc-row > .lc-follower { height: var(--lc-height); clip-path: inset(0 -6rem 0 -6rem); }
+  .lc-follower > .lc-content { transform: translateY(var(--lc-y, 0px)); }
+  .lc-row > .lc-follower { position: relative; }
+  .lc-follower::before, .lc-follower::after {
+    content: ""; position: absolute; z-index: 1; left: 0; right: 0; height: 2.6em; pointer-events: none;
+  }
+  .lc-follower::before { top: 0; opacity: var(--lc-fade-top, 0); background: linear-gradient(var(--paper, var(--page-bg)), transparent); }
+  .lc-follower::after { bottom: 0; opacity: var(--lc-fade-bottom, 0); background: linear-gradient(transparent, var(--paper, var(--page-bg))); }
+}
+@media print {
+  .lc-row > .lc-follower { height: auto; clip-path: none; }
+  .lc-follower > .lc-content { transform: none; animation: none !important; }
+  .lc-follower::before, .lc-follower::after { display: none; }
+}
+
 /* ── Greek lines ──────────────────────────────────────────────────── */
 
 .greek-line {

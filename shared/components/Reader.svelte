@@ -2,7 +2,8 @@
   import { onMount, onDestroy, tick } from 'svelte';
   import { fade } from 'svelte/transition';
   import { rowGroups } from '../lib/row-groups';
-  import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
+  import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
+  import { animateLevel, clearLevel, setupLevel, stopLevelAnimation, updateLevel, type LeveledRow } from '../lib/level-layout';
   import { englishQueryUnits, greekFold } from '../lib/search';
   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
   import { measureGreekTrack as measureTrack, measuresGreekTrack } from '../lib/greek-track';
@@ -192,10 +193,30 @@
     && segments.some((seg) => shownTransIds.some((id) => transApprox(seg, id)));
   const TRANS_KEY = `reader-trans-${work}`;
   const CITE_KEY  = 'reader-cite-copy';
+  const LEVEL_KEY = 'reader-level';
   // The "ℹ︎ Bekker numbers" popover (upright = fixed, italic = estimate).
   let bekkerInfoOpen = false;
   let citeCopy = true;
   function saveCiteCopy() { try { localStorage.setItem(CITE_KEY, String(citeCopy)); } catch {} }
+  let levelEnabled = true;
+  // On unless the reader has asked the system to reduce motion; either way the Aa menu (or the desktop sidebar) turns it
+  // on or off, and only a choice that differs from that default is stored.
+  function levelDefault(): boolean {
+    try { return !matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return true; }
+  }
+  // The system setting changing while a book is open moves the default, unless the reader has chosen.
+  let motionQuery: MediaQueryList | null = null;
+  function onMotionChange() {
+    let saved: string | null = null;
+    try { saved = localStorage.getItem(LEVEL_KEY); } catch {}
+    if (saved === null) levelEnabled = levelDefault();
+  }
+  function saveLevel() {
+    try {
+      if (levelEnabled === levelDefault()) localStorage.removeItem(LEVEL_KEY);
+      else localStorage.setItem(LEVEL_KEY, levelEnabled ? '1' : '0');
+    } catch {}
+  }
   // The last single-translation choice, remembered so leaving compare mode
   // returns to it (and so the picker has something to display in compare).
   let lastSingle: string = trans;
@@ -295,7 +316,8 @@
   // sequencing defect it exists to prevent — measuring before the lines are
   // rendered — can be tested without mounting a reader.
   function measureGreekTrack(): boolean {
-    if (b) { scheduleEven(); return true; }
+    scheduleEven();
+    if (b) return true;
     // A chapter-section work takes no measured track: its sections wrap in the
     // bounded column global.css / desktop.css give it.
     if (!measuresGreekTrack(workMeta)) return false;
@@ -382,16 +404,219 @@
     for (const {a, b} of pairs) { a.remove(); b.remove(); }
     for (const {n, drop, bottom} of drops) if (Math.abs(drop) > 0.25) n.style.bottom = `${bottom + drop}px`;
   }
-  // The arguments are the reactive dependencies that call it; unused here.
+  let readerBody: HTMLElement;
+  let levelData: LevelData | null = null;
+  let levelRequest = 0;
+  let greekLeads = true;
+  let leveledRows: LeveledRow[] = [];
+  let scrollTimelineSupported = false;
+  let levelSheet: HTMLStyleElement | null = null;
+  let levelViewport = 0;
+  let levelWidth = 0;
+  let levelObserver: ResizeObserver | null = null;
+  let levelFrame = 0;
+  let levelResizeTimer: ReturnType<typeof setTimeout>;
+  let pinFrame = 0;
+  let reflowPoint: { pointY: () => number; startY: number } | null = null;
+
+  let levelBook = '';
+  async function loadLevel(workId: string, book: number) {
+    // Back in two columns on the same book: keep the anchors and the lead the reader chose.
+    if (`${workId}:${book}` === levelBook) return;
+    const request = ++levelRequest;
+    levelData = null;
+    greekLeads = true;
+    const data = await fetchLevel(workId, book);
+    if (request !== levelRequest) return;
+    levelData = data;
+    // Remembered only once loaded: after a failed fetch, coming back to two columns tries again.
+    if (data) levelBook = `${workId}:${book}`;
+  }
+
+  function playLevelAnimation() {
+    if (scrollTimelineSupported && leveledRows.length) {
+      levelSheet = animateLevel(leveledRows, levelSheet);
+    }
+  }
+
+  // The topmost lead-column line on screen and its top: levelling changes the heights of the rows above it, so
+  // setup puts it back where it was. Lines run down the page in DOM order, so bisect for the first one in view.
+  function leadMark() {
+    if (!readerBody) return null;
+    const lines = [...readerBody.querySelectorAll<HTMLElement>(greekLeads ? '.greek-col [id^="L"]' : '.english-col .overlay-prose')];
+    // The first line below the controls: one behind them is not what the reader is following.
+    const top = readingTop();
+    let lo = 0;
+    let hi = lines.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1;
+      if (lines[mid].getBoundingClientRect().bottom <= top) lo = mid + 1;
+      else hi = mid;
+    }
+    const el = lines[lo];
+    return el ? { el, top: el.getBoundingClientRect().top } : null;
+  }
+
+  // A cited passage still being scrolled to when the anchors arrive (see onMount). The reader taking over drops it.
+  let citedJump: HTMLElement | null = null;
+  // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
+  // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
+  const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
+  const dropCitedJump = (e: Event) => {
+    citedJump = null;
+    const scrolls = e.type === 'wheel' || e.type === 'touchstart'
+      // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
+      || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
+        && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
+    if (scrolls && reflowPoint) {
+      // The page has not reported this scroll yet: stamp it, so the rebuild waits for the gesture to end.
+      lastScrollAt = performance.now();
+      cancelAnimationFrame(pinFrame);
+      pinFrame = 0;
+      reflowPoint = null;
+      playLevelAnimation();
+      scheduleEven();
+    }
+  };
+  const takeoverEvents = ['wheel', 'touchstart', 'keydown', 'pointerdown'] as const;
+
+  // Content that changes height after setup (a figure or sidenote rendered late, a web font arriving) leaves the
+  // slide's ends wrong: watch each levelled column's content and rebuild when its height changes.
+  let contentObserver: ResizeObserver | null = null;
+  let contentTimer: ReturnType<typeof setTimeout>;
+  // Heights at setup, measured in the same task as setup itself: anything that renders before the observer's first
+  // report still counts as a change.
+  const contentHeights = new Map<Element, number>();
+  function watchContent() {
+    if (typeof ResizeObserver === 'undefined') return;
+    contentObserver ??= new ResizeObserver(entries => {
+      let changed = false;
+      for (const { target } of entries) {
+        const height = target.getBoundingClientRect().height;
+        const before = contentHeights.get(target);
+        contentHeights.set(target, height);
+        if (before !== undefined && Math.abs(height - before) > 1) changed = true;
+      }
+      if (changed) {
+        clearTimeout(contentTimer);
+        contentTimer = setTimeout(scheduleEven, 120);
+      }
+    });
+    contentHeights.clear();
+    if (!leveledRows.length || !readerBody) return;
+    // The body too: a sidenote or anything else that moves the rows without changing a column's height.
+    const watched: Element[] = [readerBody];
+    for (const { lead, follower } of leveledRows) {
+      for (const column of [lead, follower]) {
+        const content = column.querySelector(':scope > .lc-content');
+        if (content) watched.push(content);
+      }
+    }
+    for (const el of watched) {
+      contentHeights.set(el, el.getBoundingClientRect().height);
+      contentObserver.observe(el);
+    }
+  }
+
+  // What the current rows were levelled for: a change in any of these makes them stale at once.
+  let leveledFor: unknown[] = [];
+
+  function setupColumns(scriptDrive = reflowPoint !== null) {
+    if (citedJump && !citedJump.isConnected) citedJump = null;
+    const mark = scriptDrive || citedJump ? null : leadMark();
+    // Before clearing: an unlevelled .lc-content has no box, and its size change must not read as new content.
+    contentObserver?.disconnect();
+    // This setup measures afresh: a rebuild queued for an earlier content change is not needed.
+    clearTimeout(contentTimer);
+    clearLevel(leveledRows);
+    leveledRows = [];
+    // Kept whether or not anything levels, so a phone's bars sliding never rebuild (see onLevelResize).
+    levelViewport = document.documentElement.clientHeight || window.innerHeight;
+    levelWidth = window.innerWidth;
+    // Rows whose columns stack are skipped in setupLevel.
+    if (readerBody && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {
+      // The root's client height is the small viewport on phones: it does not change as the browser's bars
+      // slide in and out, so the slide is not rebuilt mid-scroll.
+      leveledRows = setupLevel(readerBody, levelAnchors, greekLeads, levelViewport);
+    }
+    leveledFor = [view, levelEnabled, levelAnchors];
+    watchContent();
+    if (citedJump && !scriptDrive && leveledRows.length) {
+      // The smooth scroll to a cited line aimed at where it was before the rows changed height: land on it now.
+      citedJump.scrollIntoView({ behavior: 'auto', block: 'center' });
+      citedJump = null;
+    } else if (mark?.el.isConnected) {
+      const moved = mark.el.getBoundingClientRect().top - mark.top;
+      if (Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' });
+    }
+    if (!leveledRows.length) {
+      levelSheet?.remove();
+      levelSheet = null;
+    } else if (scrollTimelineSupported && !scriptDrive) {
+      playLevelAnimation();
+    } else {
+      updateLevel(leveledRows);
+    }
+  }
+
+  // When the page last scrolled: setup's place-keeping scrollBy would stop a fling dead, so it waits for a pause.
+  let lastScrollAt = 0;
+  function onLevelScroll() {
+    lastScrollAt = performance.now();
+    // The scroll timeline drives the follower on supported browsers.
+    // Placement and reflow update it synchronously while the animation is off.
+    if (scrollTimelineSupported || !leveledRows.length || levelFrame) return;
+    levelFrame = requestAnimationFrame(() => {
+      levelFrame = 0;
+      updateLevel(leveledRows);
+    });
+  }
+
+  function onLevelResize() {
+    // A phone's bars sliding in or out resize the window without changing the layout.
+    if (window.innerWidth === levelWidth && (document.documentElement.clientHeight || window.innerHeight) === levelViewport) return;
+    clearTimeout(levelResizeTimer);
+    levelResizeTimer = setTimeout(scheduleEven, 120);
+  }
+
+  let evenScheduled = false;
+  // The arguments declare the reactive dependencies. Measure the level columns
+  // after full-Greek sizing and chapter number fitting have settled.
   function scheduleEven(..._deps: unknown[]) {
-    if (!b || typeof window === 'undefined') return;
-    // After the DOM reflects the change; synchronous within the frame, so the
-    // word the reader clicked can be pinned across the reflow.
-    tick().then(() => {
-      evenGreek();
-      tick().then(fitChapterNumbers);
+    if (!mounted || evenScheduled) return;
+    // Rows levelled for another view, translation, or setting are cleared at once, not after the scroll.
+    if (leveledRows.length && [view, levelEnabled, levelAnchors].some((x, i) => x !== leveledFor[i])) {
+      const mark = leadMark();
+      contentObserver?.disconnect();
+      clearLevel(leveledRows);
+      leveledRows = [];
+      levelSheet?.remove();
+      levelSheet = null;
+      // Rows above grow back to full height: keep the reader's line where it was, unless the page is still moving
+      // (a correction would stop a fling) or a word-panel pin or cited jump owns the scroll.
+      const moved = mark?.el.isConnected ? mark.el.getBoundingClientRect().top - mark.top : 0;
+      const owned = performance.now() - lastScrollAt < 150 || reflowPoint || citedJump;
+      if (!owned && Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' });
+    }
+    const levelApplies = levelEnabled && view === 'both' && Array.isArray(levelAnchors);
+    const since = performance.now() - lastScrollAt;
+    // Only levelling waits for the scroll to pause; everything else lays out at once.
+    if (levelApplies && since < 150) {
+      clearTimeout(levelResizeTimer);
+      levelResizeTimer = setTimeout(scheduleEven, 160 - since);
+      return;
+    }
+    evenScheduled = true;
+    tick().then(async () => {
+      if (b) {
+        evenGreek();
+        await tick();
+        fitChapterNumbers();
+      }
+      evenScheduled = false;
+      setupColumns();
       // The Greek's one tab stop follows it back into view.
-      if (!document.querySelector('.reader-body .b-gc .tok[tabindex="0"]')) rove(visibleToks()[0] ?? null);
+      if (b && readerBody && !readerBody.querySelector('.b-gc .tok[tabindex="0"]')) rove(visibleToks()[0] ?? null);
     });
   }
   // Wire the shell's head (B) to the reader's state.
@@ -408,7 +633,7 @@
       if (settingsOpen) closeSettings();
     };
     const onClose = () => { pickerOpen = false; };
-    const onResize = () => { vw = window.innerWidth; scheduleEven(); updateChapterContext(); if (pickerOpen) placeMenu('[data-reader-picker]'); if (settingsOpen) placeMenu('[data-aa]'); };
+    const onResize = () => { vw = window.innerWidth; updateChapterContext(); if (pickerOpen) placeMenu('[data-reader-picker]'); if (settingsOpen) placeMenu('[data-aa]'); };
     document.addEventListener('click', onClick);
     const onVisibility = () => { updateChapterContext(); if (spyArmed) setupScrollSpy(); };
     window.addEventListener('reader-head-visibility', onVisibility);
@@ -625,7 +850,9 @@
   let ctxB = { n: '', title: '' };
   let mounted = false;
   $: if (mounted) syncHead(view, trans, compareLeft, compareRight, settingsOpen, pickerOpen, ctxB);
-  $: if (mounted) scheduleEven(view, trans, compareLeft, compareRight, fsScale, lhScale, colScale, gfont, efont, !!popup, wpOver, vw, fullGreek, runningGreek, bookNum, enrichedSegments);
+  // Only where it can apply: the site's two-column view.
+  $: if (mounted && view === 'both') loadLevel(work, bookNum);
+  $: if (mounted) scheduleEven(view, trans, compareLeft, compareRight, fsScale, lhScale, colScale, gfont, efont, !!popup, wpOver, fullGreek, runningGreek, bookNum, enrichedSegments, greekTrack, levelEnabled, levelAnchors);
 
   $: fsGreek = (FS_GREEK_BASE * fsScale).toFixed(3);
   $: fsEng   = (FS_ENG_BASE   * fsScale).toFixed(3);
@@ -645,10 +872,10 @@
   function saveLh() { try { localStorage.setItem(LH_KEY, String(lhScale)); } catch {} }
   function saveColw() { try { localStorage.setItem(COLW_KEY, String(colScale)); } catch {} }
   function resetSettings() {
-    fsScale = 1.0; lhScale = 1.0; colScale = 1.0; citeCopy = true;
+    fsScale = 1.0; lhScale = 1.0; colScale = 1.0; citeCopy = true; levelEnabled = levelDefault();
     try {
       localStorage.removeItem(FS_KEY); localStorage.removeItem(LH_KEY);
-      localStorage.removeItem(COLW_KEY); localStorage.removeItem(CITE_KEY);
+      localStorage.removeItem(COLW_KEY); localStorage.removeItem(CITE_KEY); localStorage.removeItem(LEVEL_KEY);
     } catch {}
     if (b) { setGFont('gentium'); setEFont('gentium'); setWp(false); fullGreek = false; saveFullGreek(); runningGreek = false; saveRunningGreek(); }
   }
@@ -663,6 +890,8 @@
   $: selectedTrans = trans === 'compare'
     ? null
     : (translations.find(t => t.id === trans) ?? null);
+  $: levelKey = selectedTrans?.slot === 'overlay' ? `overlay:${selectedTrans.id}` : selectedTrans?.slot;
+  $: levelAnchors = levelKey ? levelData?.t[levelKey]?.a : undefined;
   const yearOf = (s: string) => { const m = s.match(/(\d{4})/); return m ? m[1] : ''; };
   const citeShort = (t: { short: string; name: string } | null | undefined) => {
     if (!t) return '';
@@ -974,10 +1203,24 @@
   onDestroy(() => {
     unHead?.();
     spyObserver?.disconnect();
+    levelRequest++;
+    clearTimeout(levelResizeTimer);
+    clearLevel(leveledRows);
+    levelSheet?.remove();
     if (typeof window !== 'undefined') {
       window.removeEventListener('scroll', onScrollArm);
       window.removeEventListener('scroll', onCtxScroll);
       window.removeEventListener('resize', onResize);
+      window.removeEventListener('resize', onLevelResize);
+      levelObserver?.disconnect();
+      motionQuery?.removeEventListener?.('change', onMotionChange);
+      contentObserver?.disconnect();
+      clearTimeout(contentTimer);
+      window.removeEventListener('scroll', onLevelScroll);
+      for (const type of takeoverEvents) window.removeEventListener(type, dropCitedJump);
+      readerBody?.removeEventListener('focusin', revealFocus);
+      if (levelFrame) cancelAnimationFrame(levelFrame);
+      if (pinFrame) cancelAnimationFrame(pinFrame);
       if (_onToggleSettings) window.removeEventListener('toggle-settings', _onToggleSettings);
       if (_onCloseSettings)  window.removeEventListener('close-settings',  _onCloseSettings);
       document.removeEventListener('mouseup', checkCopyBtn);
@@ -1427,6 +1670,7 @@
   }
 
   onMount(async () => {
+    scrollTimelineSupported = globalThis.CSS?.supports?.('animation-timeline: scroll()') ?? false;
     // Remember which book of this work was last open, for the work switcher —
     // and stamp the work's recency so hosts can offer "continue reading".
     try { localStorage.setItem(`reader-book-${work}`, String(bookNum)); } catch {}
@@ -1441,6 +1685,8 @@
     if (savedColw) { const v = parseFloat(savedColw); if (!isNaN(v)) colScale = v; }
     const savedCite = (() => { try { return localStorage.getItem(CITE_KEY); } catch { return null; } })();
     if (savedCite !== null) citeCopy = savedCite === 'true';
+    try { const saved = localStorage.getItem(LEVEL_KEY); levelEnabled = saved === null ? levelDefault() : saved !== '0'; } catch { levelEnabled = levelDefault(); }
+    try { motionQuery = matchMedia('(prefers-reduced-motion: reduce)'); motionQuery.addEventListener?.('change', onMotionChange); } catch {}
     if (b) {
       // Mobile emulation can settle after the script's first width read.
       vw = window.innerWidth;
@@ -1527,6 +1773,20 @@
       // citation in the hash, or a plain element-id hash.
       const hash = window.location.hash.slice(1);
       setTimeout(() => {
+        if (!readerBody) return;
+        // Panels that narrow the reader (the library rail, notes) rewrap the text without resizing the window.
+        if (typeof ResizeObserver !== 'undefined') {
+          let bodyWidth = 0;
+          levelObserver = new ResizeObserver(([entry]) => {
+            const width = entry.contentRect.width;
+            if (bodyWidth && Math.abs(width - bodyWidth) > 0.5) {
+              clearTimeout(levelResizeTimer);
+              levelResizeTimer = setTimeout(scheduleEven, 120);
+            }
+            bodyWidth = width;
+          });
+          levelObserver.observe(readerBody);
+        }
         if (targetId) {
           let el = document.getElementById(targetId);
           // Snap to the nearest existing line in the column if the exact
@@ -1546,7 +1806,13 @@
           // English tick) to the reading area's top; see scrollToCitation.
           // The section the nearest-line fallback resolved to, not the one cited.
           if (el && chapterSection && locCol && !Number.isNaN(locLine)) scrollToCitation(locCol, Number(/-(\d+)$/.exec(el.id)?.[1] ?? locLine));
-          else if (el) { suppressArmUntil = Date.now() + 1500; el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+          else if (el) {
+            suppressArmUntil = Date.now() + 1500;
+            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            const jump = el;
+            citedJump = jump;
+            setTimeout(() => { if (citedJump === jump) citedJump = null; }, 1500);
+          }
         } else if (hash) {
           const ref = parseBekker(hash);
           if (ref) {
@@ -1572,34 +1838,180 @@
         window.addEventListener('scroll', onScrollArm, { passive: true });
         window.addEventListener('scroll', onCtxScroll, { passive: true });
         window.addEventListener('resize', onResize);
+        window.addEventListener('resize', onLevelResize);
+        window.addEventListener('scroll', onLevelScroll, { passive: true });
+        for (const type of takeoverEvents) window.addEventListener(type, dropCitedJump, { passive: true });
+        readerBody.addEventListener('focusin', revealFocus);
         document.addEventListener('mouseup', checkCopyBtn);
         document.addEventListener('selectionchange', onSelectionChange);
         updateChapterContext();
-        if (b) {
-          mounted = true;
-          rove(visibleToks()[0] ?? null);
-        }
+        mounted = true;
+        if (b) rove(visibleToks()[0] ?? null);
       }, 0);
     }
   });
 
-  // Opening/closing the word sidebar changes the reader body's width (it gains
-  // padding-right to clear the panel), which reflows the text and shifts every
-  // line vertically — so the passage the reader was looking at jumps. Pin a
-  // given element to its current screen position by compensating scroll on each
-  // frame for the duration of the width transition. MUST be called BEFORE the
-  // `popup` state change so startTop is captured in the pre-reflow layout.
+  // A point in the follower moves at a different rate from the page. Use the
+  // change in screen position after each scroll to estimate the next step.
+  function restorePlace(pointY: () => number, startY: number) {
+    const offset = () => pointY() - startY;
+    let distance = offset();
+    if (!leveledRows.length) {
+      if (Math.abs(distance) > 0.5) window.scrollBy({ top: distance, behavior: 'instant' });
+      return;
+    }
+    let rate = 1;
+    for (let i = 0; i < 10 && Math.abs(distance) > 0.5; i++) {
+      const step = distance / rate;
+      window.scrollBy({ top: step, behavior: 'instant' });
+      updateLevel(leveledRows);
+      const next = offset();
+      if (Math.abs(step) > 0.5 && distance !== next) rate = (distance - next) / step;
+      if (distance === next) break;
+      distance = next;
+    }
+  }
+
+  // After a lead switch the clicked point stays put but the other column takes a new place: start each column on
+  // screen where it was and let it glide to the new place. `translate` adds to the slide's `transform`, and both run
+  // on the compositor.
+  function levelContents() {
+    const tops = new Map<HTMLElement, number>();
+    for (const { lead, follower } of leveledRows) {
+      for (const column of [lead, follower]) {
+        const content = column.querySelector<HTMLElement>(':scope > .lc-content');
+        const top = content?.getBoundingClientRect().top;
+        if (content && top !== undefined) tops.set(content, top);
+      }
+    }
+    return tops;
+  }
+
+  // Measure while the script places the follower: the scroll animation attached next is not applied until the
+  // next style pass, so a measurement after it reads the unslid column.
+  function glideShifts(before: Map<HTMLElement, number>) {
+    const moved: [HTMLElement, number][] = [];
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return moved;
+    for (const [content, top] of levelContents()) {
+      const from = before.get(content);
+      const shift = from === undefined ? 0 : from - top;
+      const box = content.parentElement!.getBoundingClientRect();
+      if (Math.abs(shift) > 1 && box.bottom > 0 && box.top < window.innerHeight) moved.push([content, shift]);
+    }
+    return moved;
+  }
+
+  // Each glide's cleanup, so a second switch mid-glide disposes of the first before starting its own.
+  const glideCleanup = new WeakMap<HTMLElement, () => void>();
+  function glide(moved: [HTMLElement, number][]) {
+    for (const [content] of moved) glideCleanup.get(content)?.();
+    for (const [content, shift] of moved) {
+      content.style.transition = 'none';
+      content.style.translate = `0 ${shift}px`;
+    }
+    if (!moved.length) return;
+    void document.body.offsetHeight;
+    for (const [content] of moved) {
+      content.style.transition = 'translate 0.32s cubic-bezier(0.2, 0.7, 0.2, 1)';
+      content.style.translate = '0 0';
+      // Ended or cancelled (a rebuild, levelling turned off): either way the inline styles go.
+      const done = (e?: Event) => {
+        if (glideCleanup.get(content) !== done) return;
+        // A cancel queued by the glide this one replaced arrives late: ignore it while this one still runs.
+        if (e?.type === 'transitioncancel' && content.getAnimations().some(a => a.playState === 'running')) return;
+        glideCleanup.delete(content);
+        content.style.removeProperty('transition');
+        content.style.removeProperty('translate');
+        content.removeEventListener('transitionend', done);
+        content.removeEventListener('transitioncancel', done);
+      };
+      glideCleanup.set(content, done);
+      content.addEventListener('transitionend', done);
+      content.addEventListener('transitioncancel', done);
+    }
+  }
+
+  // Keyboard focus moving into a follower's clipped text (arrowing through the Greek, tabbing to a footnote) makes
+  // that column lead, as a click does, so the focused thing is on screen.
+  function revealFocus(e: FocusEvent) {
+    const el = e.target instanceof HTMLElement ? e.target : null;
+    const follower = el?.closest<HTMLElement>('.lc-follower');
+    // Keyboard focus only: moving a control under a mouse press would lose its click.
+    if (!el || !follower || !el.matches(':focus-visible')) return;
+    const box = follower.getBoundingClientRect(), r = el.getBoundingClientRect();
+    if (r.top >= box.top && r.bottom <= box.bottom) return;
+    setLevelLead(follower.classList.contains('greek-col'), () => el.getBoundingClientRect().top);
+    el.scrollIntoView({ block: 'nearest' });
+  }
+
+  function setLevelLead(greek: boolean, pointY: () => number) {
+    if (!leveledRows.length || greek === greekLeads) return;
+    const startY = pointY();
+    const before = levelContents();
+    suppressArmUntil = Date.now() + 500;
+    greekLeads = greek;
+    setupColumns(true);
+    restorePlace(pointY, startY);
+    const moved = glideShifts(before);
+    if (reflowPoint) reflowPoint = { pointY, startY };
+    else playLevelAnimation();
+    glide(moved);
+  }
+
+  function onEnglishClick(e: MouseEvent) {
+    if (!leveledRows.length || !greekLeads || !(e.target instanceof Element)) return;
+    if (e.target.closest('button, a, [role="button"], [role="link"]') || window.getSelection()?.isCollapsed === false) return;
+    const column = e.target.closest<HTMLElement>('.seg-row > .english-col');
+    if (!column) return;
+    const { clientX, clientY } = e;
+    const position = document.caretPositionFromPoint?.(clientX, clientY);
+    const range = position ? document.createRange() : document.caretRangeFromPoint?.(clientX, clientY);
+    if (position && range) {
+      range.setStart(position.offsetNode, position.offset);
+      range.collapse(true);
+    }
+    if (range && column.contains(range.startContainer) && range.getBoundingClientRect().height) {
+      setLevelLead(false, () => range.getBoundingClientRect().top);
+    } else {
+      const content = column.firstElementChild!;
+      const pointTop = () => content.getBoundingClientRect().height
+        ? content.getBoundingClientRect().top : column.getBoundingClientRect().top;
+      const offset = clientY - pointTop();
+      setLevelLead(false, () => pointTop() + offset);
+    }
+  }
+
+  // Capture before changing popup, then compensate as its width change
+  // reflows the text. Refresh anchors again at the end of the transition.
   function pinAcrossReflow(el: HTMLElement | null) {
     if (!el || typeof window === 'undefined') return;
-    const startTop = el.getBoundingClientRect().top;
-    suppressArmUntil = Date.now() + 500;   // don't let our scrolls arm the spy
-    const until = Date.now() + 360;        // padding-right transition is 0.22s
+    if (pinFrame) cancelAnimationFrame(pinFrame);
+    const pointY = () => el.getBoundingClientRect().top;
+    reflowPoint = { pointY, startY: pointY() };
+    if (scrollTimelineSupported) {
+      stopLevelAnimation(leveledRows);
+      updateLevel(leveledRows);
+    }
+    suppressArmUntil = Date.now() + 500;
+    const until = Date.now() + 360;
     const step = () => {
-      const delta = el.getBoundingClientRect().top - startTop;
-      if (Math.abs(delta) >= 0.5) window.scrollBy(0, delta);
-      if (Date.now() < until) requestAnimationFrame(step);
+      if (!reflowPoint) return;
+      const { pointY, startY } = reflowPoint;
+      const reflowing = Date.now() < until;
+      if (!reflowing && levelData) setupColumns(true);
+      else if (leveledRows.length) updateLevel(leveledRows);
+      const delta = pointY() - startY;
+      if (Math.abs(delta) >= 0.5) {
+        if (leveledRows.length) restorePlace(pointY, startY);
+        else window.scrollBy(0, delta);
+      }
+      pinFrame = reflowing ? requestAnimationFrame(step) : 0;
+      if (!reflowing) {
+        reflowPoint = null;
+        playLevelAnimation();
+      }
     };
-    requestAnimationFrame(step);
+    pinFrame = requestAnimationFrame(step);
   }
 
   // The line currently at the top of the reading area — the fallback anchor to
@@ -1608,7 +2020,9 @@
     const ctrlBottom = b ? readingTop() : document.querySelector('.reader-controls')?.getBoundingClientRect().bottom ?? 0;
     const inset = ctrlBottom + 8;
     const greekVisible = view === 'greek' || view === 'both';
-    const els = document.querySelectorAll<HTMLElement>(greekVisible ? '.greek-line[id]' : '.segment[id]');
+    // With levelling, the column that leads: the follower's lines move at their own rate.
+    const els = document.querySelectorAll<HTMLElement>(leveledRows.length && !greekLeads ? '.english-col .overlay-prose'
+      : greekVisible ? '.greek-line[id]' : '.segment[id]');
     let best: HTMLElement | null = null, bestDiff = Infinity;
     for (const el of els) {
       const diff = Math.abs(el.getBoundingClientRect().top - inset);
@@ -1617,9 +2031,13 @@
     return best;
   }
 
+  // On screen below the controls, and inside its column's clip when that column follows.
   function inViewport(el: HTMLElement): boolean {
     const r = el.getBoundingClientRect();
-    return r.bottom > 0 && r.top < window.innerHeight;
+    const clip = el.closest('.lc-follower')?.getBoundingClientRect();
+    const top = Math.max(readingTop(), clip?.top ?? -Infinity);
+    const bottom = Math.min(window.innerHeight, clip?.bottom ?? Infinity);
+    return r.bottom > top && r.top < bottom;
   }
 
   // The word whose click opened the sidebar — pinned again on close so the
@@ -1631,12 +2049,13 @@
     if (!token) return;
     e.stopPropagation();
     const el = e.currentTarget as HTMLElement;
+    setLevelLead(true, () => el.getBoundingClientRect().top);
     const rect = el.getBoundingClientRect();
     // Only the first open reflows the body (adds .word-open); switching words
     // while the sidebar is already open changes nothing about the layout.
     // B at the top of the page keeps the page top still, as the kit does: the
     // book head stays where it was and the word moves with the reflow.
-    if (!popup) { pinnedTok = el; if (!b || window.scrollY > 0) pinAcrossReflow(el); }
+    if (!popup) { pinnedTok = el; if (leveledRows.length || !b || window.scrollY > 0) pinAcrossReflow(el); }
     if (b) { popupPlace = wordPlace(el); rove(el); }
     popup = { token, anchor: { x: rect.left, y: rect.bottom } };
   }
@@ -1939,7 +2358,10 @@
     {/if}
   {/snippet}
 
+  <!-- svelte-ignore a11y-click-events-have-key-events a11y-no-noninteractive-element-interactions -->
   <div class="reader-body view-{view} trans-{trans}" role="main"
+    bind:this={readerBody}
+    on:click={onEnglishClick}
     class:b-text={b}
     class:full-greek={b && fullGreek && fullGreekFits && !runningGreek}
     class:running-greek={b && runningGreek}
@@ -2079,40 +2501,44 @@
           <div class="seg-row" class:b-row={b} data-chapter={block.currentChapter} style={b ? `--n:${view === 'greek' ? 1 : (view === 'both' ? 1 : 0) + (trans === 'compare' ? 2 : 1)}` : undefined}>
             <!-- Greek column -->
             <div class="greek-col" class:b-gc={b} lang="grc">
-              {#if greekSpacerTitle}<div class="overlay-chapter-title overlay-chapter-title-spacer" aria-hidden="true">{titleText(greekSpacerTitle)}</div>{/if}
-              {#if block.sources}
-                {#each block.sources as source}
-                  <div class="column-lines" id={source.bi === 0 && source.seg.column !== seg.column && view !== 'english' ? `col-${source.seg.column}` : undefined}>
-                    {@render greekLines(source.seg, source.block, source.bi)}
-                  </div>
-                {/each}
-              {:else}
-                {@render greekLines(seg, block, bi)}
-              {/if}
+              <div class="lc-content">
+                {#if greekSpacerTitle}<div class="overlay-chapter-title overlay-chapter-title-spacer" aria-hidden="true">{titleText(greekSpacerTitle)}</div>{/if}
+                {#if block.sources}
+                  {#each block.sources as source}
+                    <div class="column-lines" id={source.bi === 0 && source.seg.column !== seg.column && view !== 'english' ? `col-${source.seg.column}` : undefined}>
+                      {@render greekLines(source.seg, source.block, source.bi)}
+                    </div>
+                  {/each}
+                {:else}
+                  {@render greekLines(seg, block, bi)}
+                {/if}
+              </div>
             </div>
 
             <!-- English column: the selected translation (single view), or the
                  left compare column. Prose laid out beside its Bekker-line
                  gutter — real anchors full weight, estimates lighter/italic. -->
             <div class="english-col" class:b-ec={b} data-trans={trans === 'compare' ? compareLeft : trans} data-t={b && trans === 'compare' ? transById(compareLeft)?.short : undefined}>
-              {#if trans === 'compare'}<div class="col-label">{transById(compareLeft)?.short ?? 'English'}</div>{/if}
-              <!-- A joined column with no English tick here: its link lands at the row. -->
-              {#if joinColumns && view === 'english'}{#each block.anchorless?.[trans === 'compare' ? compareLeft : trans] ?? [] as col}<span class="col-anchor" id={`col-${col}`}></span>{/each}{/if}
-              <!-- No title of its own, but the right column has one: take the
-                   gap at this column's own width so it wraps to the same
-                   height the visible title does. A column with no prose in
-                   this block gets nothing: there is no first line to hold
-                   level, and a gap would only stretch an empty cell. -->
-              {#if leftFlow.length && !leftTitle && rightTitle}<div class="overlay-chapter-title overlay-chapter-title-gap" aria-hidden="true">{titleText(rightTitle)}</div>{/if}
-              {@render transFlow(block, trans === 'compare' ? compareLeft : trans)}
-              <!-- Inline diagrams ([[figN]] markers), e.g. the Tree of Porphyry.
-                   Corpus HTML like a footnote, so it takes the same sanitizer
-                   the footnote and endnote panels apply before {@html}. -->
-              {#if busse && view !== 'greek' && block.figs.length}
-                {#each block.figs as fig}
-                  {#if figuresData[String(fig)]}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html b ? curlyEnglishHtml(sanitizeHtml(figuresData[String(fig)])) : sanitizeHtml(figuresData[String(fig)])}{/if}
-                {/each}
-              {/if}
+              <div class="lc-content">
+                {#if trans === 'compare'}<div class="col-label">{transById(compareLeft)?.short ?? 'English'}</div>{/if}
+                <!-- A joined column with no English tick here: its link lands at the row. -->
+                {#if joinColumns && view === 'english'}{#each block.anchorless?.[trans === 'compare' ? compareLeft : trans] ?? [] as col}<span class="col-anchor" id={`col-${col}`}></span>{/each}{/if}
+                <!-- No title of its own, but the right column has one: take the
+                     gap at this column's own width so it wraps to the same
+                     height the visible title does. A column with no prose in
+                     this block gets nothing: there is no first line to hold
+                     level, and a gap would only stretch an empty cell. -->
+                {#if leftFlow.length && !leftTitle && rightTitle}<div class="overlay-chapter-title overlay-chapter-title-gap" aria-hidden="true">{titleText(rightTitle)}</div>{/if}
+                {@render transFlow(block, trans === 'compare' ? compareLeft : trans)}
+                <!-- Inline diagrams ([[figN]] markers), e.g. the Tree of Porphyry.
+                     Corpus HTML like a footnote, so it takes the same sanitizer
+                     the footnote and endnote panels apply before {@html}. -->
+                {#if busse && view !== 'greek' && block.figs.length}
+                  {#each block.figs as fig}
+                    {#if figuresData[String(fig)]}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html b ? curlyEnglishHtml(sanitizeHtml(figuresData[String(fig)])) : sanitizeHtml(figuresData[String(fig)])}{/if}
+                  {/each}
+                {/if}
+              </div>
             </div>
 
             <!-- Right compare column: the second chosen translation beside the
@@ -2206,6 +2632,9 @@
           <button type="button" aria-pressed={!wpOver} on:click={() => setWp(false)}>Keep English visible</button>
           <button type="button" aria-pressed={wpOver} on:click={() => setWp(true)}>Over text</button>
         </div>
+      {/if}
+      {#if view === 'both' && levelAnchors?.length}
+        <label class="b-chk"><input type="checkbox" bind:checked={levelEnabled} on:change={saveLevel} /><span>Level columns</span></label>
       {/if}
       <label class="b-chk"><input type="checkbox" bind:checked={citeCopy} on:change={saveCiteCopy} /><span>Add the citation when I copy Greek</span></label>
       <p class="b-aa-f">
@@ -2338,6 +2767,19 @@
         <input type="range" min="0.75" max="1.3" step="0.05" bind:value={colScale} on:change={saveColw} aria-label="Column width" />
       </label>
     </div>
+
+    {#if view === 'both' && levelAnchors?.length}
+      <div class="settings-section">
+        <label class="settings-check-row">
+          <span class="settings-check-name">Level columns</span>
+          <span class="settings-pill">
+            <input type="checkbox" bind:checked={levelEnabled} on:change={saveLevel} aria-label="Level columns" />
+            <span class="settings-pill-track"></span>
+            <span class="settings-pill-thumb"></span>
+          </span>
+        </label>
+      </div>
+    {/if}
 
     <div class="settings-section">
       <div class="settings-section-label">Copying</div>

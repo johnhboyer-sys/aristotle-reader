@@ -473,6 +473,17 @@ def copy_quotations(*, work_id: str, out_dir: Path, data_dir: Path | None = None
         shutil.copy(src, out_dir / "quotations.json")
 
 
+def copy_level(*, work_id: str, out_dir: Path, data_dir: Path | None = None) -> None:
+    """Copy the work's checked-in level-column data when present."""
+    src = (data_dir or (REPO_ROOT / "pipeline" / "data" / "level")) / work_id
+    books = sorted(src.glob("*.json"))
+    if books:
+        dest = out_dir / "level"
+        dest.mkdir(exist_ok=True)
+        for book in books:
+            shutil.copy(book, dest / book.name)
+
+
 def emit_analyses(out_dir: Path) -> dict:
     analyses = _load("stage4/analyses.json")
     key_map = _load("stage4/key_map.json")
@@ -701,4 +712,5 @@ def run(manifest: Manifest) -> Path:
     # Curated quotation citations (Metaphysics pilot today). Separate from
     # reports/: a missing file is silence, not an error.
     copy_quotations(work_id=manifest.work_id, out_dir=out_dir)
+    copy_level(work_id=manifest.work_id, out_dir=out_dir)
     return out_dir

@@ -500,6 +500,43 @@ export function fetchQuotations(work: string): Promise<Quotation[]> {
   return _quotations(work);
 }
 
+export type LevelAnchor = [column: string, line: string, tok: number, chapter: string, word: number, text: string];
+export interface LevelData {
+  v: 1;
+  t: Record<string, { src: 'opus+codex' | 'opus' | 'haiku'; a: LevelAnchor[] }>;
+}
+
+async function loadLevelFile(work: string, n: number): Promise<LevelData | null> {
+  const book = String(n).padStart(2, '0');
+  try {
+    const response = await fetch(`${workBase(work)}/level/book-${book}.json`);
+    const data = response.ok ? await response.json() : null;
+    return data?.v === 1 && data.t ? data : null;
+  } catch {
+    return null;
+  }
+}
+
+// The last few books only: a desktop session can open many, and each file is up to a few hundred kB.
+const levelCache = new Map<string, Promise<LevelData | null>>();
+export function fetchLevel(work: string, n: number): Promise<LevelData | null> {
+  const key = `${work}:${n}`;
+  let hit = levelCache.get(key);
+  if (hit) levelCache.delete(key);
+  // A failed fetch is not kept, so the next call tries again.
+  else {
+    const request: Promise<LevelData | null> = loadLevelFile(work, n).then(data => {
+      // Only this request's own entry: a later request for the same book may have replaced it.
+      if (!data && levelCache.get(key) === request) levelCache.delete(key);
+      return data;
+    });
+    hit = request;
+  }
+  levelCache.set(key, hit);
+  while (levelCache.size > 3) levelCache.delete(levelCache.keys().next().value!);
+  return hit;
+}
+
 // The combo-search lemma picker: fold key -> the headwords a lemma slot can
 // match, commonest first. Sharded by fold-initial letter like the LSJ, so
 // typing into the picker fetches one small file rather than the whole
