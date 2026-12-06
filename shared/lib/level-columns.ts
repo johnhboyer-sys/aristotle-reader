@@ -237,7 +237,17 @@ interface WordRange<T> {
   node: T;
   start: number;
   end: number;
+  distance: number;  // words between the anchor's index and the match
 }
+
+// The share of a chapter's anchors whose word must sit within three words of its index for the anchors to be
+// trusted. On the right translation 95–100% do; on another translation of the same chapter 12–20% (Ethics,
+// Politics, Categories, Topics and Metaphysics I, 2026-12-05), so anchors made for one translation are never laid
+// on another's text (a private build puts Tredennick where the public one has Ross).
+export const MATCHED = 0.6;
+
+// The reader curls apostrophes; the anchors' words may have straight ones.
+const fold = (word: string) => word.toLowerCase().replace(/’/g, "'");
 
 // Call with one chapter's text nodes in DOM order. Offsets are local to each
 // node so the caller can create DOM ranges without inserting elements.
@@ -247,15 +257,15 @@ export function resolveWords<T extends { textContent: string | null }>(
 ): (WordRange<T> | null)[] {
   const words = nodes.flatMap(node =>
     [...(node.textContent ?? '').matchAll(/[A-Za-z’'-]+/g)].map(match => ({
-      node, start: match.index, end: match.index + match[0].length, text: match[0].toLowerCase(),
+      node, start: match.index, end: match.index + match[0].length, text: fold(match[0]),
     })),
   );
   return anchors.map(({ word, text }) => {
-    const target = text.toLowerCase();
+    const target = fold(text);
     for (let distance = 0; distance <= 12; distance++) {
       const hit = words[word - distance]?.text === target ? words[word - distance]
         : words[word + distance]?.text === target ? words[word + distance] : null;
-      if (hit) return { node: hit.node, start: hit.start, end: hit.end };
+      if (hit) return { node: hit.node, start: hit.start, end: hit.end, distance };
     }
     return null;
   });

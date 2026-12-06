@@ -1,5 +1,5 @@
 import type { LevelAnchor } from './data';
-import { buildAnchors, curveAt, levelCurve, levelKeyframes, resolveWords, type Curve, type Point } from './level-columns';
+import { buildAnchors, curveAt, levelCurve, levelKeyframes, resolveWords, MATCHED, type Curve, type Point } from './level-columns';
 
 export interface LeveledRow {
   row: HTMLElement;
@@ -78,6 +78,7 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], g
     const refs = chapters.get(chapter)!;
     const words = resolveWords(rows.flatMap(({ english }) => proseNodes(english)),
       refs.map(([, , , , word, text]) => ({ word, text })));
+    if (words.filter(word => word && word.distance <= 3).length < MATCHED * refs.length) continue;
     refs.forEach(([column, line, index], i) => {
       const token = lines.get(`L${column}-${line}`)?.[index];
       const word = words[i];
@@ -120,7 +121,8 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], g
   });
   const kept = [];
   for (const { row, lead, follower, height, followerHeight, points } of measured) {
-    if (!height || !followerHeight) {
+    // A row with no verified pair has nothing to level by: leave it in the normal flow.
+    if (!height || !followerHeight || !points.length) {
       row.classList.remove('lc-row');
       continue;
     }

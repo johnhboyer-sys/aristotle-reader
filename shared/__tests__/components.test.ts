@@ -1104,13 +1104,13 @@ describe('Reader level columns', () => {
     localStorage.removeItem('reader-level');
   });
 
-  async function mountLevelReader() {
+  async function mountLevelReader(fetches = true) {
     const { fetchLevel } = await import('../lib/data');
-    vi.mocked(fetchLevel).mockResolvedValueOnce({
+    vi.mocked(fetchLevel).mockReset().mockImplementation(async () => null).mockResolvedValueOnce({
       v: 1, t: { third: { src: 'haiku', a: [['1094a', '1', 0, '1', 2, 'virtue']] } },
     });
     const reader = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
-    await vi.waitFor(() => expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1));
+    if (fetches) await vi.waitFor(() => expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1));
     await fireEvent(window, new CustomEvent('toggle-settings'));
     return reader.container;
   }
@@ -1142,8 +1142,11 @@ describe('Reader level columns', () => {
     vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
       if (this.matches('.greek-col, .greek-col > .lc-content')) return new DOMRect(80, 0, 400, 500);
       if (this.matches('.english-col, .english-col > .lc-content')) return new DOMRect(544, 0, 400, 600);
+      if (this.matches('.tok')) return new DOMRect(100, 250, 30, 20);
       return new DOMRect();
     });
+    // the anchor's English word: a row is levelled only by verified pairs
+    vi.spyOn(Range.prototype, 'getBoundingClientRect').mockReturnValue(new DOMRect(560, 300, 40, 20));
     const container = await mountLevelReader();
     const english = container.querySelector<HTMLElement>('.english-col')!;
     const greek = container.querySelector<HTMLElement>('.greek-col')!;
@@ -1198,8 +1201,10 @@ describe('Reader level columns', () => {
     ['compare', '?trans=compare'],
   ])('leaves columns alone in %s mode', async (mode, query) => {
     window.history.replaceState(null, '', `/EN/book/1${query}`);
-    const container = await mountLevelReader();
+    const container = await mountLevelReader(mode !== 'greek');
     expect(container.querySelector(mode === 'greek' ? '.view-greek' : '.trans-compare')).toBeInTheDocument();
+    // Greek only: the anchors are not even fetched.
+    if (mode === 'greek') expect((await import('../lib/data')).fetchLevel).not.toHaveBeenCalled();
     expect(screen.queryByRole('checkbox', { name: 'Level columns' })).toBeNull();
     expectNoLevelling(container);
   });

@@ -111,10 +111,10 @@ describe('resolveWords', () => {
     const second = { textContent: ' three-part don’t four\'s' };
     expect(resolveWords([first, second], [
       { word: 1, text: 'two' }, { word: 2, text: 'THREE-PART' },
-      { word: 3, text: 'don’t' }, { word: 4, text: "four's" },
+      { word: 3, text: "don't" }, { word: 4, text: 'four’s' },
     ])).toEqual([
-      { node: first, start: 7, end: 10 }, { node: second, start: 1, end: 11 },
-      { node: second, start: 12, end: 17 }, { node: second, start: 18, end: 24 },
+      { node: first, start: 7, end: 10, distance: 0 }, { node: second, start: 1, end: 11, distance: 0 },
+      { node: second, start: 12, end: 17, distance: 0 }, { node: second, start: 18, end: 24, distance: 0 },
     ]);
   });
 
@@ -123,6 +123,6 @@ describe('resolveWords', () => {
     expect(resolveWords([node], [
       { word: 11, text: 'near' }, { word: 0, text: 'edge' },
       { word: 0, text: 'far' }, { word: 4, text: 'missing' },
-    ])).toEqual([{ node, start: 32, end: 36 }, { node, start: 27, end: 31 }, null, null]);
+    ])).toEqual([{ node, start: 32, end: 36, distance: 2 }, { node, start: 27, end: 31, distance: 12 }, null, null]);
   });
 });

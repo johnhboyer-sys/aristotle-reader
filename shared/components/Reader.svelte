@@ -401,6 +401,7 @@
   let levelSheet: HTMLStyleElement | null = null;
   let levelViewport = 0;
   let levelWidth = 0;
+  let levelObserver: ResizeObserver | null = null;
   let levelFrame = 0;
   let levelResizeTimer: ReturnType<typeof setTimeout>;
   let pinFrame = 0;
@@ -420,15 +421,44 @@
     }
   }
 
+  // The topmost lead-column line on screen and its top: levelling changes the heights of the rows above it, so
+  // setup puts it back where it was. Lines run down the page in DOM order, so bisect for the first one in view.
+  function leadMark() {
+    if (!readerBody) return null;
+    const lines = [...readerBody.querySelectorAll<HTMLElement>(greekLeads ? '.greek-col [id^="L"]' : '.english-col .overlay-prose')];
+    let lo = 0;
+    let hi = lines.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1;
+      if (lines[mid].getBoundingClientRect().bottom <= 0) lo = mid + 1;
+      else hi = mid;
+    }
+    const el = lines[lo];
+    return el ? { el, top: el.getBoundingClientRect().top } : null;
+  }
+
+  // A cited passage still being scrolled to when the anchors arrive (see onMount).
+  let citedJump: HTMLElement | null = null;
+
   function setupColumns(scriptDrive = reflowPoint !== null) {
+    const mark = scriptDrive || citedJump ? null : leadMark();
     clearLevel(leveledRows);
     leveledRows = [];
-    if (readerBody && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {   // rows whose columns stack are skipped in setupLevel
+    // The site only: the desktop app has no setting to turn it off (rows whose columns stack are skipped in setupLevel).
+    if (readerBody && b && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {
       // The root's client height is the small viewport on phones: it does not change as the browser's bars
       // slide in and out, so the slide is not rebuilt mid-scroll.
       levelViewport = document.documentElement.clientHeight || window.innerHeight;
       levelWidth = window.innerWidth;
       leveledRows = setupLevel(readerBody, levelAnchors, greekLeads, levelViewport);
+    }
+    if (citedJump?.isConnected && leveledRows.length) {
+      // The smooth scroll to a cited line aimed at where it was before the rows changed height: land on it now.
+      citedJump.scrollIntoView({ behavior: 'auto', block: 'center' });
+      citedJump = null;
+    } else if (mark?.el.isConnected) {
+      const moved = mark.el.getBoundingClientRect().top - mark.top;
+      if (Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' });
     }
     if (!leveledRows.length) {
       levelWidth = 0;
@@ -707,7 +737,8 @@
   let ctxB = { n: '', title: '' };
   let mounted = false;
   $: if (mounted) syncHead(view, trans, compareLeft, compareRight, settingsOpen, pickerOpen, ctxB);
-  $: if (mounted) loadLevel(work, bookNum);
+  // Only where it can apply: the site's two-column view.
+  $: if (mounted && b && view === 'both') loadLevel(work, bookNum);
   $: if (mounted) scheduleEven(view, trans, compareLeft, compareRight, fsScale, lhScale, colScale, gfont, efont, !!popup, wpOver, fullGreek, runningGreek, bookNum, enrichedSegments, greekTrack, levelEnabled, levelAnchors);
 
   $: fsGreek = (FS_GREEK_BASE * fsScale).toFixed(3);
@@ -1068,6 +1099,7 @@
       window.removeEventListener('scroll', onCtxScroll);
       window.removeEventListener('resize', onResize);
       window.removeEventListener('resize', onLevelResize);
+      levelObserver?.disconnect();
       window.removeEventListener('scroll', onLevelScroll);
       if (levelFrame) cancelAnimationFrame(levelFrame);
       if (pinFrame) cancelAnimationFrame(pinFrame);
@@ -1623,6 +1655,19 @@
       const hash = window.location.hash.slice(1);
       setTimeout(() => {
         if (!readerBody) return;
+        // Panels that narrow the reader (the library rail, notes) rewrap the text without resizing the window.
+        if (typeof ResizeObserver !== 'undefined') {
+          let bodyWidth = 0;
+          levelObserver = new ResizeObserver(([entry]) => {
+            const width = entry.contentRect.width;
+            if (bodyWidth && Math.abs(width - bodyWidth) > 0.5) {
+              clearTimeout(levelResizeTimer);
+              levelResizeTimer = setTimeout(scheduleEven, 120);
+            }
+            bodyWidth = width;
+          });
+          levelObserver.observe(readerBody);
+        }
         if (targetId) {
           let el = document.getElementById(targetId);
           // Snap to the nearest existing line in the column if the exact
@@ -1642,7 +1687,13 @@
           // English tick) to the reading area's top; see scrollToCitation.
           // The section the nearest-line fallback resolved to, not the one cited.
           if (el && chapterSection && locCol && !Number.isNaN(locLine)) scrollToCitation(locCol, Number(/-(\d+)$/.exec(el.id)?.[1] ?? locLine));
-          else if (el) { suppressArmUntil = Date.now() + 1500; el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+          else if (el) {
+            suppressArmUntil = Date.now() + 1500;
+            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            const jump = el;
+            citedJump = jump;
+            setTimeout(() => { if (citedJump === jump) citedJump = null; }, 1500);
+          }
         } else if (hash) {
           const ref = parseBekker(hash);
           if (ref) {

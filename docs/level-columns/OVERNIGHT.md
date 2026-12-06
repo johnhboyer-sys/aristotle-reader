@@ -55,3 +55,18 @@ Standing limits: no push, no deploy without John's yes (the push was refused by 
   neither width nor that height no longer rebuilds the slide mid-scroll.
 - Node 22.23.5 installed (Astro wants ≥ 22.23.4). Playwright's WebKit install deleted chromium_headless_shell-1255
   (used by the npx playwright-mcp); reinstalled it.
+
+### 23:35–23:45 — Codex's review findings (review-mxbddurh-yavglh)
+- a (short opening rows clipped): the reading point now reaches the top of the screen at the top of the page and
+  the bottom at the end, and the offset is 0 until the reading point reaches a row (previous commit).
+- b (desktop app has no off switch): levelling runs on the site layout only (`b`); the desktop app is untouched.
+  Follow-up if wanted: a setting in its sidebar.
+- c (citation lands wrong): setup now keeps the topmost on-screen lead line where it was, and a smooth jump to a
+  `?loc=` line still in flight is landed on its line. Before the fix (Chromium), cited lines ended 457–4,222 px
+  off; after, within 0–9 px of where they land unlevelled, Chromium and WebKit (tools/citechk.mjs).
+- d (panels narrow the reader without a window resize): a ResizeObserver on the reader body rebuilds (rochk.mjs).
+- e (anchors fetched when off/ineligible, unbounded cache): fetched only in the site's two-column view; the cache
+  keeps the last three books. (Still fetched when the setting is off, so the setting can show; ~100 kB a book.)
+- f (anchors laid on another translation's text): each chapter's anchors are used only if 60% of their words sit
+  within three words of their index. Right translation 95–100%, wrong one 12–20% (tools/trcheck.mjs, five
+  books). Rows with no verified pair stay in the normal flow. Word matching folds ’ to '.

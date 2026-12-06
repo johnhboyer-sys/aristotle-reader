@@ -506,10 +506,8 @@ export interface LevelData {
   t: Record<string, { src: 'opus+codex' | 'opus' | 'haiku'; a: LevelAnchor[] }>;
 }
 
-const _level = memoAsyncBy<string, LevelData | null>(async key => {
-  const at = key.lastIndexOf(':');
-  const work = key.slice(0, at);
-  const book = key.slice(at + 1).padStart(2, '0');
+async function loadLevelFile(work: string, n: number): Promise<LevelData | null> {
+  const book = String(n).padStart(2, '0');
   try {
     const response = await fetch(`${workBase(work)}/level/book-${book}.json`);
     const data = response.ok ? await response.json() : null;
@@ -517,10 +515,18 @@ const _level = memoAsyncBy<string, LevelData | null>(async key => {
   } catch {
     return null;
   }
-});
+}
 
+// The last few books only: a desktop session can open many, and each file is up to a few hundred kB.
+const levelCache = new Map<string, Promise<LevelData | null>>();
 export function fetchLevel(work: string, n: number): Promise<LevelData | null> {
-  return _level(`${work}:${n}`);
+  const key = `${work}:${n}`;
+  let hit = levelCache.get(key);
+  if (hit) levelCache.delete(key);
+  else hit = loadLevelFile(work, n);
+  levelCache.set(key, hit);
+  while (levelCache.size > 3) levelCache.delete(levelCache.keys().next().value!);
+  return hit;
 }
 
 // The combo-search lemma picker: fold key -> the headwords a lemma slot can
