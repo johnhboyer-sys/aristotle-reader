@@ -3,18 +3,29 @@
 // lab-menu                       the label in the translation menu, not the book head
 // eng-lit | eng-all              which English lights
 // tap-over | tap-left | tap-two  phone: what a tap on a Greek word does
+// round 2 (switch in Aa, off by default, label in the menu only):
+// nm-links | nm-w2w | nm-wbw | nm-linked   the name, in the Aa row
+// an-none | an-dot | an-aa | an-title     telling returning readers
+// edge-none | edge-mark                   an arrow at the column's edge when the lit words are off screen
 {
 const V = location.hash.slice(1) || 'ctl-none';
-const ctl = V.startsWith('ctl-') ? V.slice(4) : 'none';
+const SHOT = V.startsWith('shot');      // the explainer's screenshots: on, no rings, no label in the heading
+if (SHOT) document.documentElement.classList.add('wl-shot');
+const R2 = /^(nm|an|edge)-/.test(V) || SHOT;
+const ctl = V.startsWith('ctl-') ? V.slice(4) : R2 ? 'aa' : 'none';
 const eng = V === 'eng-lit' ? 'lit' : 'all';
 const tap = V.startsWith('tap-') ? V.slice(4) : null;
 const rb = document.querySelector('.reader-body');
 const rd = document.querySelector('.b-rd');
 let on = true, pinned = null, D = null, LEX = [];
+const NAMES = { links: 'Word links', w2w: 'Word to word', wbw: 'Word by word', linked: 'Linked words' };
+const NAME = NAMES[V.startsWith('nm-') ? V.slice(3) : 'links'];
+if (R2) on = V.startsWith('edge-') || SHOT;
+const edge = V === 'edge-mark' || V === 'shot-edge';
 
 // --- chrome for the option ------------------------------------------------------------------
 const head = document.querySelector('.b-bk-s');
-if (V !== 'lab-menu' && head) head.insertAdjacentHTML('beforeend', ` · <small class="wl-lab${V === 'lab-head' ? ' wl-spot' : ''}">Words linked (experimental)</small>`);
+if (!R2 && V !== 'lab-menu' && head) head.insertAdjacentHTML('beforeend', ` · <small class="wl-lab${V === 'lab-head' ? ' wl-spot' : ''}">Words linked (experimental)</small>`);
 const picker = document.querySelector('[data-reader-picker]');
 if (ctl === 'head') {
   picker.insertAdjacentHTML('afterend', '<span class="b-seg hide-s wl-seg" role="group" aria-label="Word links"><button type="button" aria-pressed="true" data-wl>Links</button></span>');
@@ -23,10 +34,11 @@ if (ctl === 'head') {
   b.addEventListener('click', () => { on = !on; b.setAttribute('aria-pressed', on); if (!on) { pinned = null; clear(); } });
 }
 if (ctl === 'aa') {
-  const aaBtn = document.querySelector('[data-aa]'); aaBtn.setAttribute('aria-expanded', 'true');
-  rd.insertAdjacentHTML('beforeend', `<div class="b-menu b-aa" role="group" aria-label="Text and view settings" style="top:68px;right:74px">
+  const open = V === 'ctl-aa' || V.startsWith('nm-') || V === 'shot-aa', spot = open ? ' wl-spot' : '';
+  const aaBtn = document.querySelector('[data-aa]'); aaBtn.setAttribute('aria-expanded', open);
+  rd.insertAdjacentHTML('beforeend', `<div class="b-menu b-aa" role="group" aria-label="Text and view settings" style="top:68px;right:74px"${open ? '' : ' hidden'}>
 <div class="b-seg wide" role="group" aria-label="Reading view"><button type="button" aria-pressed="false">Greek</button><button type="button" aria-pressed="true">Both</button><button type="button" aria-pressed="false">English</button></div>
-<div class="wl-spot"><p class="b-mk">Word links</p><div class="b-seg wide b-gf" role="group" aria-label="Word links"><button type="button" aria-pressed="true" data-wl="1">On</button><button type="button" aria-pressed="false" data-wl="0">Off</button></div></div>
+<div class="${spot}"><p class="b-mk">${NAME}${R2 ? ' <span class="wl-x">experimental</span>' : ''}</p><div class="b-seg wide b-gf" role="group" aria-label="${NAME}"><button type="button" aria-pressed="${on}" data-wl="1">On</button><button type="button" aria-pressed="${!on}" data-wl="0">Off</button></div></div>
 <p class="b-mk">Greek font</p><div class="b-seg wide b-gf" role="group" aria-label="Greek font"><button type="button" aria-pressed="false" style="font-family:Literata">Literata <span lang="grc">αβγ</span></button><button type="button" aria-pressed="true" style="font-family:'Gentium Book Plus'">Gentium <span lang="grc">αβγ</span></button><button type="button" aria-pressed="false" style="font-family:Cardo">Cardo <span lang="grc">αβγ</span></button></div>
 <p class="b-mk">English font</p><div class="b-seg wide b-gf" role="group" aria-label="English font"><button type="button" aria-pressed="true" style="font-family:'Gentium Book Plus'">Gentium <span lang="en">Abc</span></button><button type="button" aria-pressed="false" style="font-family:Literata">Literata <span lang="en">Abc</span></button><button type="button" aria-pressed="false" style="font-family:'EB Garamond'">EB Garamond <span lang="en">Abc</span></button></div>
 <label class="b-sl"><span>Text size</span><output>100%</output><input type="range" min="0.75" max="1.4" step="0.05" value="1"></label>
@@ -36,7 +48,23 @@ if (ctl === 'aa') {
     on = b.dataset.wl === '1'; menu.querySelectorAll('[data-wl]').forEach(x => x.setAttribute('aria-pressed', x === b));
     if (!on) { pinned = null; clear(); }
   }));
-  aaBtn.addEventListener('click', () => { menu.hidden = !menu.hidden; aaBtn.setAttribute('aria-expanded', !menu.hidden); });
+  aaBtn.addEventListener('click', () => {
+    menu.hidden = !menu.hidden; aaBtn.setAttribute('aria-expanded', !menu.hidden);
+    aaBtn.classList.remove('wl-dot'); document.querySelector('.wl-call')?.remove();
+  });
+}
+// telling returning readers: a dot on Aa, or a one-time note at Aa or under the book title
+if (V === 'an-dot') document.querySelector('[data-aa]').classList.add('wl-dot');
+if (V === 'an-aa' || V === 'an-title') {
+  const call = `<div class="wl-call${V === 'an-aa' ? ' wl-call-aa' : ''}" role="status"><p><b>New:</b> word links, experimental. ${V === 'an-aa' ? 'Turn them on here.' : 'Turn them on in Aa.'} <a href="about.html" target="_top">About</a></p><button type="button" class="wl-call-x" aria-label="Close"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.5" fill="none"></path></svg></button></div>`;
+  if (V === 'an-aa') {
+    document.body.insertAdjacentHTML('beforeend', call);
+    const r = document.querySelector('[data-aa]').getBoundingClientRect(), el = document.body.lastElementChild;
+    el.style.top = (r.bottom + 10) + 'px'; el.style.right = Math.max(12, innerWidth - r.right - 24) + 'px';
+    el.style.setProperty('--caret', (24 + r.width / 2 - 7) + 'px');   // caret under the middle of Aa
+  } else document.querySelector('.b-bookh').insertAdjacentHTML('beforeend', call);
+  const el = document.querySelector('.wl-call'); el.classList.add('wl-spot');
+  el.querySelector('.wl-call-x').addEventListener('click', () => el.remove());
 }
 if (V === 'lab-menu') {
   picker.setAttribute('aria-expanded', 'true');
@@ -53,7 +81,23 @@ const toks = [...rb.querySelectorAll('.tok')];
 const tokAt = {}, wordAt = {}, unitOfTok = {}, unitsOfWord = {};
 const marked = new Set();
 function mark(el, cls) { if (!el) return; el.classList.add(...cls); marked.add(el); }
-function clear() { for (const el of marked) el.classList.remove('mk-lit', 'mk-loose', 'mk-sup', 'mk-src', 'mk-ctx'); marked.clear(); rb.classList.remove('mk-on'); }
+let edgeTargets = [], edgeEl = null;
+function clear() { for (const el of marked) el.classList.remove('mk-lit', 'mk-loose', 'mk-sup', 'mk-src', 'mk-ctx'); marked.clear(); rb.classList.remove('mk-on'); edgeTargets = []; edgeUpdate(); }
+function edgeUpdate() {                  // the arrow at a column's edge, when every lit partner is off screen
+  edgeEl?.remove(); edgeEl = null;
+  if (!edge || !edgeTargets.length) return;
+  const top = document.querySelector('.b-rh').getBoundingClientRect().bottom, vh = innerHeight;
+  const rs = edgeTargets.map(e => e.getBoundingClientRect());
+  if (rs.some(r => r.bottom > top && r.top < vh)) return;
+  const below = rs[0].top >= vh, col = edgeTargets[0].closest('.english-col, .greek-col').getBoundingClientRect();
+  edgeEl = document.createElement('button'); edgeEl.type = 'button'; edgeEl.className = 'wl-edge wl-spot';
+  edgeEl.textContent = (below ? '↓ ' : '↑ ') + edgeTargets.slice(0, 3).map(e => e.textContent).join(' ');
+  edgeEl.style.left = (col.left + 24) + 'px';
+  if (below) edgeEl.style.bottom = '16px'; else edgeEl.style.top = (top + 12) + 'px';
+  edgeEl.addEventListener('click', () => edgeTargets[0].scrollIntoView({ block: 'center', behavior: 'smooth' }));
+  document.body.append(edgeEl);
+}
+addEventListener('scroll', edgeUpdate, { passive: true }); addEventListener('resize', edgeUpdate);
 function show(u, srcEl) {
   clear(); if (!u || !on) return;
   const c = u.c, gs = new Set(u.t.map(t => D.gsent[c][t])), es = new Set();
@@ -64,6 +108,11 @@ function show(u, srcEl) {
   D.esent[c].forEach((s, w) => { if (es.has(s)) mark(wordAt[c + ':' + w], ['mk-ctx']); });
   rb.classList.add('mk-on');
   if (srcEl) mark(srcEl, ['mk-src', 'mk-ctx']);
+  const greekSrc = !srcEl || srcEl.classList.contains('tok');
+  edgeTargets = greekSrc ? ['lit', 'loose', 'sup'].flatMap(k => u[k].map(w => wordAt[c + ':' + w])).filter(Boolean)
+                         : u.t.map(t => tokAt[c + ':' + t]).filter(Boolean);
+  edgeTargets.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+  edgeUpdate();
 }
 function unitFor(el) {
   if (!el || !el.dataset.c) return null;
@@ -148,6 +197,11 @@ Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r =
   const ink = getComputedStyle(rb.querySelector('.overlay-prose') || rb).color;
   document.documentElement.style.setProperty('--mk-ink', ink);
   document.documentElement.style.setProperty('--mk-faded', `color-mix(in srgb, ${ink} 30%, transparent)`);
+  if (V.startsWith('edge-') || V === 'shot-edge') {           // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
+    const el = tokAt['6:386']; scrollTo(0, el.getBoundingClientRect().top + scrollY - 170);
+    pinned = el; show(unitFor(el), el); return;
+  }
+  if (V === 'shot' || V === 'shot-aa') return;
   const first = tokAt['1:1'];
   pinned = first; show(unitFor(first), first);
   if (tap === 'over' || tap === 'left') openPanel(first);

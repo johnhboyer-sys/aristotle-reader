@@ -3,6 +3,9 @@
 const V = location.hash.slice(1) || 'wk-none';
 const ostwald = [...document.querySelectorAll('.b-edition-row')].find(a => /Ostwald/.test(a.textContent));
 if (V === 'wk-list' && ostwald) ostwald.firstElementChild.insertAdjacentHTML('beforeend', '<small class="wl-w wl-spot">words linked</small>');
+if (V === 'wk-link' && ostwald) {         // round 2: the note is its own link, to the explainer (the row stays a link to the reader)
+  ostwald.insertAdjacentHTML('afterend', '<a class="wl-wl wl-spot" href="about.html">word links, experimental</a>');
+}
 if (V === 'wk-start') { const p = document.querySelector('.b-reading-mode'); if (p) { p.textContent = 'Greek and English · Ostwald · words linked (experimental)'; p.classList.add('wl-spot'); } }
 if (V === 'wk-fact') {
   const dd = document.querySelector('.b-facts dd');

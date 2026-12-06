@@ -51,21 +51,38 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 <script>
 {
 const Q = [
- { g: 'Desktop', id: 'switch', q: 'Where is it turned on and off?', w: 1152, h: 663, o: [
+ { g: 'Name', id: 'name', q: 'What is the feature called?', w: 1152, h: 663, o: [
+   ['nm-links', 'Word links', 'The same name goes in the translation menu and beside the translation on the work page.'],
+   ['nm-w2w', 'Word to word', 'The same name goes in the translation menu and beside the translation on the work page.'],
+   ['nm-wbw', 'Word by word', 'The same name goes in the translation menu and beside the translation on the work page.'],
+   ['nm-linked', 'Linked words', 'The same name goes in the translation menu and beside the translation on the work page.']] },
+ { g: 'Announce', id: 'announce', q: 'How do returning readers learn it exists?', w: 1152, h: 663, o: [
+   ['an-none', 'Not at all', 'Only the translation menu, the work page, and the Aa row say it exists.'],
+   ['an-dot', 'Dot on Aa', 'A red dot on Aa until the panel is first opened.'],
+   ['an-aa', 'Note at Aa', 'Shown once per device, only in a translation that has links; opening Aa or closing it ends it for good.'],
+   ['an-title', 'Note under the title', 'The same note, under the book title. It does not point at the switch.']] },
+ { g: 'Arrow', id: 'arrow', q: 'The arrow when the lit words are off screen', w: 1152, h: 663, o: [
+   ['edge-mark', 'Arrow', 'χωρίσαντες (1096b13) is lit; its English is most of a screen down. Tap the arrow to scroll there. About 1 Greek word in 10 in Book I sits this far from its English at laptop size.'],
+   ['edge-none', 'No arrow', 'The same moment without it.']] },
+ { g: 'Explainer', id: 'explainer', q: 'The explainer page, first draft', w: 1152, h: 663, src: 'about.html', o: [
+   ['about', 'Draft 1', 'Scroll inside the frame. The screenshots are taken from this mock-up with a drawn cursor; a Screen Studio video can replace them later.']] },
+ { g: 'Explainer', id: 'worklink', q: 'The work page links to it', w: 1152, h: 663, src: 'work.html', o: [
+   ['wk-link', 'Linked note', 'The note beside Ostwald opens the explainer; the row itself still opens the reader.']] },
+ { g: 'Desktop (ruled)', id: 'switch', q: 'Where is it turned on and off?', w: 1152, h: 663, o: [
    ['ctl-none', 'No switch', 'Always on where a translation has links. Hover lights the English; a click opens the dictionary, as now, and holds the lit words.'],
    ['ctl-head', 'In the bar', 'A Links button beside the translation. On a phone the bar has no room, so there it would sit in Aa.'],
    ['ctl-aa', 'In Aa', 'On and Off under the reading view. Out of the way; a reader learns of it from the label or by hovering.']] },
- { g: 'Desktop', id: 'label', q: 'Where does “experimental” show?', w: 1152, h: 663, o: [
+ { g: 'Desktop (ruled)', id: 'label', q: 'Where does “experimental” show?', w: 1152, h: 663, o: [
    ['lab-head', 'Book heading', 'Once a book, after the translator’s name.'],
    ['lab-menu', 'Translation menu', 'Only in the menu, under the translation that has links.']] },
- { g: 'Desktop', id: 'english', q: 'Which English lights?', w: 1152, h: 663, o: [
+ { g: 'Desktop (ruled)', id: 'english', q: 'Which English lights?', w: 1152, h: 663, o: [
    ['eng-all', 'All three kinds', 'Literal filled, Loose underlined, Supplied dashed (τέχνη: “art”, with “or applied science” Loose).'],
    ['eng-lit', 'Literal only', 'Only the filled words; Loose and Supplied stay unmarked.']] },
- { g: 'Phone, sideways', id: 'tap', q: 'What does a tap on a Greek word do?', w: 812, h: 375, o: [
+ { g: 'Phone (ruled)', id: 'tap', q: 'What does a tap on a Greek word do?', w: 812, h: 375, o: [
    ['tap-over', 'Panel over the English', 'As live today: the dictionary covers the English column, so the lit words are hidden until it closes.'],
    ['tap-left', 'Panel over the Greek', 'The dictionary opens on the left; the English stays in view. The tapped word heads the panel.'],
    ['tap-two', 'Second tap opens it', 'The first tap lights the English; the same word tapped again opens the dictionary.']] },
- { g: 'Work page', id: 'work', q: 'How does the work page say a translation has links?', w: 1152, h: 663, src: 'work.html', o: [
+ { g: 'Work page (ruled)', id: 'work', q: 'How does the work page say a translation has links?', w: 1152, h: 663, src: 'work.html', o: [
    ['wk-none', 'Not at all', 'As now: readers find it in the reader.'],
    ['wk-list', 'In the translation list', 'A note beside Ostwald in “Open Greek and English with”.'],
    ['wk-start', 'Under Start reading', 'Added to the line that names what Start reading opens.'],

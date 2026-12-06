@@ -18,6 +18,7 @@ def get(url, path):
     return path
 reader = get(f"{SITE}/EN/book/1/", LIVE / "reader.html").read_text()
 work = get(f"{SITE}/EN/", LIVE / "work.html").read_text()
+attribution = get(f"{SITE}/attribution/", LIVE / "attribution.html").read_text()
 css = re.search(r'href="(/_astro/b\.[^"]+\.css)"', reader).group(1)
 assert css in work, "the work page links another stylesheet"
 get(SITE + css, OUT / "b.css")
@@ -62,12 +63,20 @@ def strip(page):
     page = page.replace(f'href="{css}"', 'href="b.css"').replace('<html lang="en">', '<html lang="en" data-theme="light">')
     page = re.sub(r'(src|srcset)="/plates/(desk|phone)/EN\.jpg"', r'\1="plates/\2/EN.jpg"', page)
     page = re.sub(r'<picture class="th-dark">.*?</picture>', "", page, flags=re.S)
+    page = re.sub(r'href="mailto:[^"]*"', 'href="#"', page)   # the mock carries no address
     return page
 mock = (HERE / "mock.css").read_text()
 r = strip(reader).replace("</body>", f'<style>{mock}</style><script src="reader.js"></script></body>')
 w = strip(work).replace("</body>", f'<style>{mock}</style><script src="work.js"></script></body>')
 for page, name in ((r, "reader"), (w, "work")):
     assert "<script" not in page.replace(f'<script src="{name}.js">', ""), f"{name}: a live script survived"
+# the explainer: the live attribution page's frame, its <main> replaced by about-body.html
+a = strip(attribution)
+a = re.sub(r"<main\b.*?</main>", lambda m: (HERE / "about-body.html").read_text(), a, count=1, flags=re.S)
+a = re.sub(r"<title>.*?</title>", "<title>Word links — Aristotle Reader</title>", a, count=1)
+a = a.replace("</body>", f"<style>{mock}</style></body>")
+assert "<script" not in a, "about: a live script survived"
+(OUT / "about.html").write_text(a)
 (OUT / "reader.html").write_text(r); (OUT / "work.html").write_text(w)
 (OUT / "align.json").write_text(json.dumps(data, separators=(",", ":")))
 (OUT / "lex.json").write_text(json.dumps(lex, ensure_ascii=False, separators=(",", ":")))

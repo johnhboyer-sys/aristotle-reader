@@ -1,0 +1,31 @@
+<main class="b-info attr-body wl-about">
+<h1 class="b-pc-h">Word links <span class="wl-exp">Experimental</span></h1>
+<p>In some translations the Greek and the English are linked word by word. Point at a Greek word and the English that renders it lights up. Point at an English word and its Greek lights up. The rest of the sentence stays dark, and everything else fades.</p>
+<figure><img src="shots/greek.png" alt="The cursor on the Greek word τέχνη; the English ‘art’ is filled, and ‘or applied science’ is underlined."><figcaption>Pointing at τέχνη (1094a1, Ostwald).</figcaption></figure>
+<figure><img src="shots/english.png" alt="The cursor on the English word ‘beyond’; the Greek παρ’ αὐτὰς is filled, and ‘the activity’ is underlined with dashes."><figcaption>Pointing at “beyond” (1094a4).</figcaption></figure>
+
+<h2 class="b-h2">What it is for</h2>
+<ul>
+<li><b>Reading the Greek.</b> See which English words render a Greek word, and which Greek lies behind an English phrase.</li>
+<li><b>Finding your place.</b> The two columns don’t run level: where the English runs longer than the Greek, or shorter, the matching words can sit a screen apart. The links show exactly where a Greek line falls in the English, which helps when you cite by Bekker line.</li>
+<li><b>Saving time.</b> No more reading down the other column to find the phrase.</li>
+</ul>
+<figure><img src="shots/edge.png" alt="The Greek word χωρίσαντες is lit near the top of the screen; at the bottom of the English column a button reads ‘↓ separate’."><figcaption>When the matching words are off the screen, an arrow at the edge of the column shows which way they are. Tap it to go there.</figcaption></figure>
+
+<h2 class="b-h2">The three marks</h2>
+<dl class="wl-kinds">
+<dt><span class="ex-lit">art</span></dt><dd><b>Literal.</b> The English word means what the Greek word means. τέχνη, “art”.</dd>
+<dt><span class="ex-loose">or applied science</span></dt><dd><b>Loose.</b> The translator’s phrasing for the Greek, not a word-for-word rendering. Ostwald renders τέχνη as “art or applied science”.</dd>
+<dt><span class="ex-sup">the activity</span></dt><dd><b>Supplied.</b> English the translator adds to finish the sentence, where the Greek leaves it understood. παρ’ αὐτάς, “beyond <i>the activity</i>”.</dd>
+</dl>
+
+<h2 class="b-h2">Turning them on</h2>
+<p>Word links are off until you turn them on: open <b>Aa</b>, then set <b>Word links</b> to On. The translation menu marks the translations that have them. On a phone, the first tap on a Greek word lights its English, and a second tap on the same word opens the dictionary. With word links off, one tap opens the dictionary, as before.</p>
+<figure class="wl-narrow"><img src="shots/aa.png" alt="The Aa panel, with a Word links row set to On."></figure>
+
+<h2 class="b-h2">How the links are made</h2>
+<p>Two AI models, Anthropic’s Claude and OpenAI’s GPT, each link every passage on their own, under the same written rules. An English word is marked Literal only where both models give it. The Loose and Supplied marks come from Claude.</p>
+<p>The rules come from passages I checked word by word, correcting every link: <i>Nicomachean Ethics</i> I.3–5 in Ostwald, <i>Categories</i> 1a1–1b3 in Edghill, and single chapters in Pickard-Cambridge’s <i>Topics</i> and Ross’s <i>Ethics</i>, with more under way. On the checked passages, the two models together lit a wrong English word for about 2 Greek words in 100, and left out a Literal word for about 1 in 10.</p>
+<figure><img src="shots/review.png" alt="The review page: Greek on the left, Pickard-Cambridge’s English on the right, each word marked Literal, Loose, or Supplied, with corrected words dotted."><figcaption>The page I check them on (<i>Topics</i> I.17, Pickard-Cambridge). A red underline marks each Greek word I have ruled on.</figcaption></figure>
+<p>Most chapters have not been checked by hand, which is why word links are marked experimental. If a link looks wrong, please send it with <b>Report an error</b>, at the foot of this page.</p>
+</main>
