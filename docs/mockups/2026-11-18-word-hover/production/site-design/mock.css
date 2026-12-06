@@ -1,0 +1,21 @@
+/* Mock-up only, on top of the live stylesheet: the link marks (as the Book I mock-up of 2026-11-23),
+   the switch, the label, and the dictionary panel on the Greek side. */
+:root { --mk-fill: #f1dc98; --mk-red: #b42419; --mk-gold: #b8901e; }
+.reader-body .w { border-radius: 2px; }
+.reader-body .tok.mk-lit, .reader-body .w.mk-lit { background: var(--mk-fill); }
+.reader-body .w.mk-loose { box-shadow: inset 0 -2px 0 var(--mk-gold); }
+.reader-body .w.mk-sup { text-decoration: underline dashed var(--mk-gold) 1.5px; text-underline-offset: 4px; }
+.reader-body .mk-src, .reader-body .tok.mk-src.mk-lit, .reader-body .w.mk-src.mk-lit { box-shadow: inset 0 -2px 0 var(--mk-red); }
+.reader-body.mk-on .line-text, .reader-body.mk-on .overlay-prose { color: var(--mk-faded); }
+.reader-body.mk-on .tok.mk-ctx, .reader-body.mk-on .w.mk-ctx { color: var(--mk-ink); }
+/* the live panel marks its word solid red; while links are lit, the link marks carry it */
+.reader-body.mk-on .tok.mk-src { color: var(--mk-ink) !important; background: var(--mk-fill) !important; }
+/* switch in the bar */
+.dir-b .b-rh .wl-seg { margin-left: 4px; }
+/* label in the book head and the translation menu */
+.wl-tag { white-space: nowrap; }
+.dir-b .b-pick small.wl-n { display: block; margin-top: 2px; color: var(--red-ink); }
+/* dictionary panel on the Greek side (phone, option b) */
+.dir-b .b-side.wl-left { right: auto; left: 0; border-left: 0; border-right: 1px solid var(--ink); box-shadow: 14px 0 40px #0000002e; }
+/* work page */
+.wl-w { margin-left: 10px; font: 500 13px/1 var(--sans, "Sofia Sans", sans-serif); color: var(--mid, #5d5c57); }

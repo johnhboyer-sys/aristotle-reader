@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Word Links Placement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Sofia+Sans:wght@400;500;650&display=swap">
+<style>
+/* VOICE  work: a ruling page, quiet, the options carry it
+   IDEA   the reader's own head bar: tabs underlined, one red for the chosen
+   PICTURE the live page with one option applied, at its real size, scaled to fit
+   COLOUR the site's paper #ebeae4, ink, its red for chosen
+   TYPE   Literata for the question, Sofia Sans for controls (the site's faces)
+   LAYOUT tabs, question, options, the page, then choose and the note; one column at every width */
+:root{color-scheme:light dark;--bg:light-dark(#ebeae4,#121211);--ink:light-dark(#141413,#e9e7e0);--mid:light-dark(#5d5c57,#a9a7a0);--line:light-dark(#cfcdc6,#3a3935);--red:light-dark(#b42419,#ff7b70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:20px max(16px,3vw) 40px}
+h1{font:600 22px/1.1 Literata,Georgia,serif;margin:0 0 14px;letter-spacing:-.01em}
+.row{display:flex;flex-wrap:wrap;gap:2px 4px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.row button{font:500 15px/1 "Sofia Sans",sans-serif;color:var(--mid);background:none;border:0;border-bottom:2px solid transparent;padding:12px 10px 10px;min-height:44px;cursor:pointer}
+.row button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.row button .ch{color:var(--red);margin-left:6px}
+.q{font:400 19px/1.3 Literata,Georgia,serif;margin:8px 0 6px}
+.opts{border:0}
+.opts button{font-size:15px}
+.opts b{font-weight:650;margin-right:6px}
+.fw{position:relative;border:1px solid var(--ink);overflow:hidden;background:#ebeae4}
+.fw iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#ebeae4}
+.act{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:10px 0 14px}
+.act button{font:650 15px/1 "Sofia Sans",sans-serif;min-height:44px;padding:0 18px;cursor:pointer;border:1px solid var(--ink);background:none;color:var(--ink)}
+.act button.pri{background:var(--red);border-color:var(--red);color:#fff}
+.act .st{color:var(--mid);font-size:14px}
+.note{max-width:70ch;color:var(--mid);margin:6px 0 0;font-size:15px}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>Word links on the site</h1>
+<div class="row" id="tabs" role="group" aria-label="Screens"></div>
+<div class="row" id="qs" role="group" aria-label="Questions"></div>
+<p class="q" id="qt"></p>
+<div class="row opts" id="opts" role="group" aria-label="Options"></div>
+<p class="note" id="note"></p>
+<div class="act"><button type="button" class="pri" id="take">Choose this</button><button type="button" id="none">None of these</button><span class="st" id="st"></span></div>
+<div class="fw" id="fw"><iframe id="fr" title="Option"></iframe></div>
+</main>
+<script>
+{
+const Q = [
+ { g: 'Desktop', id: 'switch', q: 'Where is it turned on and off?', w: 1152, h: 663, o: [
+   ['ctl-none', 'No switch', 'Always on where a translation has links. Hover lights the English; a click opens the dictionary, as now, and holds the lit words.'],
+   ['ctl-head', 'In the bar', 'A Links button beside the translation. On a phone the bar has no room, so there it would sit in Aa.'],
+   ['ctl-aa', 'In Aa', 'On and Off under the reading view. Out of the way; a reader learns of it from the label or by hovering.']] },
+ { g: 'Desktop', id: 'label', q: 'Where does “experimental” show?', w: 1152, h: 663, o: [
+   ['lab-head', 'Book heading', 'Once a book, after the translator’s name.'],
+   ['lab-menu', 'Translation menu', 'Only in the menu, under the translation that has links.']] },
+ { g: 'Desktop', id: 'english', q: 'Which English lights?', w: 1152, h: 663, o: [
+   ['eng-all', 'All three kinds', 'Literal filled, Loose underlined, Supplied dashed (τέχνη: “art”, with “or applied science” Loose).'],
+   ['eng-lit', 'Literal only', 'Only the filled words; Loose and Supplied stay unmarked.']] },
+ { g: 'Phone, sideways', id: 'tap', q: 'What does a tap on a Greek word do?', w: 812, h: 375, o: [
+   ['tap-over', 'Panel over the English', 'As live today: the dictionary covers the English column, so the lit words are hidden until it closes.'],
+   ['tap-left', 'Panel over the Greek', 'The dictionary opens on the left; the English stays in view. The tapped word heads the panel.'],
+   ['tap-two', 'Second tap opens it', 'The first tap lights the English; the same word tapped again opens the dictionary.']] },
+ { g: 'Work page', id: 'work', q: 'How does the work page say a translation has links?', w: 1152, h: 663, src: 'work.html', o: [
+   ['wk-none', 'Not at all', 'As now: readers find it in the reader.'],
+   ['wk-list', 'In the translation list', 'A note beside Ostwald in “Open Greek and English with”.'],
+   ['wk-start', 'Under Start reading', 'Added to the line that names what Start reading opens.'],
+   ['wk-fact', 'As a fact', 'A line of its own under Greek text.']] },
+];
+const groups = [...new Set(Q.map(x => x.g))];
+const pick = {}, ruled = {};
+let g = groups[0], qi = 0;
+const $ = id => document.getElementById(id);
+const qsOf = gg => Q.filter(x => x.g === gg);
+const cur = () => qsOf(g)[qi];
+function btn(label, pressed, on, extra = '') {
+  const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-pressed', pressed);
+  b.innerHTML = label + extra; b.addEventListener('click', on); return b;
+}
+function render() {
+  const q = cur(), k = pick[q.id] ?? 0, opt = q.o[k];
+  $('tabs').replaceChildren(...groups.map(x => btn(x, x === g, () => { g = x; qi = 0; render(); })));
+  const qs = qsOf(g); $('qs').hidden = qs.length < 2;
+  $('qs').replaceChildren(...qs.map((x, i) => btn(x.id[0].toUpperCase() + x.id.slice(1), i === qi, () => { qi = i; render(); }, ruled[x.id] ? '<span class="ch">✓</span>' : '')));
+  $('qt').textContent = q.q;
+  $('opts').replaceChildren(...q.o.map((o, i) => btn(`<b>${'ABCD'[i]}</b>${o[1]}`, i === k, () => { pick[q.id] = i; render(); }, ruled[q.id] === o[0] ? '<span class="ch">✓</span>' : '')));
+  const src = `${q.src || 'reader.html'}#${opt[0]}`;
+  const fr = $('fr');
+  if (fr.dataset.src !== src) { fr.dataset.src = src; fr.src = 'about:blank'; setTimeout(() => { fr.src = src; }, 0); }
+  fr.width = q.w; fr.height = q.h; fr.dataset.w = q.w; fr.dataset.h = q.h; fit();
+  $('note').textContent = opt[2];
+  const r = ruled[q.id];
+  $('st').textContent = !store ? 'Not saved in this view' : r === undefined ? '' : r === 'none' ? 'Chosen: none of these' : 'Chosen: ' + (q.o.find(o => o[0] === r)?.[1] || r);
+}
+function fit() {
+  const fr = $('fr'), w = +fr.dataset.w, h = +fr.dataset.h, s = Math.min(1, $('fw').clientWidth / w);
+  fr.style.transform = `scale(${s})`; $('fw').style.height = Math.round(h * s) + 'px';
+}
+const fitter = new ResizeObserver(fit); fitter.observe($('fw'));
+document.addEventListener('keydown', ev => {
+  const q = cur(), k = pick[q.id] ?? 0;
+  if (ev.key === 'ArrowRight' && k < q.o.length - 1) { pick[q.id] = k + 1; render(); }
+  if (ev.key === 'ArrowLeft' && k > 0) { pick[q.id] = k - 1; render(); }
+});
+let store = null;
+async function save(choice) {
+  const q = cur();
+  if (!store) { $('st').textContent = 'Not saved in this view'; return; }
+  $('st').textContent = 'Saving…';
+  try { await store.collection('rulings').doc(q.id).set({ choice, at: new Date().toString() }); ruled[q.id] = choice; render(); }
+  catch (e) { $('st').textContent = 'Not saved: ' + (e && e.message || e); }
+}
+$('take').addEventListener('click', () => { const q = cur(); save(q.o[pick[q.id] ?? 0][0]); });
+$('none').addEventListener('click', () => save('none'));
+render();
+(async () => {
+  const timer = setTimeout(() => { if (!store) render(); }, 10000);
+  try { store = await window.claude?.use?.('db'); } catch (e) { store = null; }
+  clearTimeout(timer);
+  if (!store) { render(); return; }
+  store.collection('rulings').onSnapshot(snap => {
+    for (const d of snap.docs) { const v = d.data(); if (v && v.choice) ruled[d.id] = v.choice; }
+    for (const q of Q) if (ruled[q.id] && ruled[q.id] !== 'none' && pick[q.id] === undefined) pick[q.id] = Math.max(0, q.o.findIndex(o => o[0] === ruled[q.id]));
+    render();
+  }, () => render());
+  render();
+})();
+}
+</script>
+</body>
+</html>
