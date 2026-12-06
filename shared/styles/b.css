@@ -208,6 +208,14 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 /* Menus under the head: the Book menu, Aa and the translations. */
 .dir-b .b-menu { position: fixed; z-index: 40; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); box-shadow: 0 14px 40px rgba(0,0,0,.16); padding: 14px; min-width: 260px; max-height: calc(100vh - var(--head-h) - 24px); overflow-y: auto; font-family: var(--sans); }
 .dir-b .b-bkm .b-menu { top: calc(var(--head-h) + 8px); left: var(--bkm-left, 24px); }
+/* The notice under Aa (Level columns, December 2026): a menu's paper and rule, with an arrow up to the button. */
+.dir-b .b-new { position: fixed; z-index: 39; display: flex; align-items: center; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); box-shadow: 0 14px 40px rgba(0,0,0,.16); font: 500 14.5px/1.2 var(--sans); }
+.dir-b .b-new::before { content: ""; position: absolute; top: -7px; right: var(--b-new-arrow, 14px); width: 12px; height: 12px; background: var(--paper); border-left: 1px solid var(--ink); border-top: 1px solid var(--ink); transform: rotate(45deg); }
+.dir-b .b-new button { min-height: 44px; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.dir-b .b-new-go { padding: 0 4px 0 14px; text-align: left; }
+.dir-b .b-new-go:hover, .dir-b .b-new-x:hover { color: var(--red-ink); }
+.dir-b .b-new-x { min-width: 44px; }
+@media print { .dir-b .b-new { display: none; } }
 .dir-b .b-bkm:not([open]) .b-menu { display: none; }
 .dir-b .b-bm { list-style: none; margin: 0; padding: 0; }
 .dir-b .b-bm a { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 40px; padding: 0 8px; color: var(--ink); font-size: 15.5px; font-weight: 500; }

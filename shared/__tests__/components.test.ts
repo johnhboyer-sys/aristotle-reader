@@ -1102,6 +1102,7 @@ describe('Reader level columns', () => {
   afterEach(() => {
     vi.unstubAllGlobals();
     localStorage.removeItem('reader-level');
+    localStorage.removeItem('reader-level-notice');
   });
 
   async function mountLevelReader(fetches = true, b = true) {
@@ -1178,6 +1179,46 @@ describe('Reader level columns', () => {
     await fireEvent.click(screen.getByRole('checkbox', { name: 'Level columns' }));
     await vi.waitFor(() => expectNoLevelling(container));
     expect(document.head.querySelector('style[id^="reader-level-"]')).toBeNull();
+  });
+
+  // The notice under Aa, for a month after Level columns shipped.
+  async function mountForNotice() {
+    const { fetchLevel } = await import('../lib/data');
+    vi.mocked(fetchLevel).mockReset().mockImplementation(async () => null).mockResolvedValueOnce({
+      v: 1, t: { third: { src: 'haiku', a: [['1094a', '1', 0, '1', 2, 'virtue']] } },
+    });
+    const reader = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
+    await vi.waitFor(() => expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1));
+    return reader;
+  }
+
+  it('shows the notice under Aa until it is dismissed, and not again', async () => {
+    const first = await mountForNotice();
+    const notice = await screen.findByRole('status');
+    expect(notice).toHaveTextContent('New in Aa: Level columns');
+    await fireEvent.click(screen.getByRole('button', { name: 'Dismiss' }));
+    await vi.waitFor(() => expect(first.container.querySelector('.b-new')).toBeNull());
+    expect(localStorage.getItem('reader-level-notice')).toBe('1');
+    first.unmount();
+    const second = await mountForNotice();
+    await new Promise(r => setTimeout(r, 50));
+    expect(second.container.querySelector('.b-new')).toBeNull();
+  });
+
+  it('opens Aa from the notice, which then stays gone', async () => {
+    const { container } = await mountForNotice();
+    await fireEvent.click(await screen.findByRole('button', { name: 'New in Aa: Level columns' }));
+    expect(await screen.findByRole('checkbox', { name: 'Level columns' })).toBeInTheDocument();
+    expect(container.querySelector('.b-new')).toBeNull();
+    expect(localStorage.getItem('reader-level-notice')).toBe('1');
+  });
+
+  it('shows no notice from 6 January 2027', async () => {
+    vi.spyOn(Date, 'now').mockReturnValue(Date.UTC(2027, 0, 6));
+    const { container } = await mountForNotice();
+    await new Promise(r => setTimeout(r, 50));
+    expect(container.querySelector('.b-new')).toBeNull();
+    vi.mocked(Date.now).mockRestore();
   });
 
   it('restores the off preference and clears it on reset', async () => {
