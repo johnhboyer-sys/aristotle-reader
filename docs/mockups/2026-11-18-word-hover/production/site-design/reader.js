@@ -247,12 +247,25 @@ function syncSetup() {
     const inner = fol.firstElementChild;
     const L = lead.getBoundingClientRect(), F = inner.getBoundingClientRect();
     const pts = [];
-    for (const u of D.align[c]) {
+    const Q = new URLSearchParams(location.search), every = +(Q.get('every') || 1), noise = +(Q.get('noise') || 0), sent = Q.has('sent');
+    let ui = 0;
+    for (const u of (sent ? [] : D.align[c])) {     // ?every=n keeps one unit in n; ?noise=p moves a share p of anchors to a random English word
       if (!u.lit.length || !u.t.length) continue;
-      const g = tokAt[c + ':' + u.t[0]], e = wordAt[c + ':' + u.lit[0]]; if (!g || !e) continue;
+      if (ui++ % every) continue;
+      if (noise && Math.random() < noise) { const ws = Object.keys(wordAt).filter(k => k.startsWith(c + ':')); u.__fake = u.__fake ?? +ws[Math.floor(Math.random() * ws.length)].split(':')[1]; }
+      const g = tokAt[c + ':' + u.t[0]], e = wordAt[c + ':' + (noise && u.__fake !== undefined ? u.__fake : u.lit[0])]; if (!g || !e) continue;
       const gr = g.getBoundingClientRect(), er = e.getBoundingClientRect();
       const [l, f] = SYNC === 'g' ? [gr, er] : [er, gr];
       pts.push([l.top + l.height / 2 - L.top, f.top + f.height / 2 - F.top]);
+    }
+    if (sent) {                                      // ?sent: sentence starts only, as a sentence alignment would give
+      const firstT = {}, firstW = {};
+      D.gsent[c].forEach((x, t) => { if (!(x in firstT)) firstT[x] = t; }); D.esent[c].forEach((x, w) => { if (!(x in firstW)) firstW[x] = w; });
+      for (const x of Object.keys(firstT)) if (x in firstW) {
+        const g = tokAt[c + ':' + firstT[x]], e = wordAt[c + ':' + firstW[x]]; if (!g || !e) continue;
+        const gr = g.getBoundingClientRect(), er = e.getBoundingClientRect(), [l, f] = SYNC === 'g' ? [gr, er] : [er, gr];
+        pts.push([l.top + l.height / 2 - L.top, f.top + f.height / 2 - F.top]);
+      }
     }
     pts.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
     const H = L.height, FH = F.height;
@@ -315,6 +328,7 @@ Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r =
   document.documentElement.style.setProperty('--mk-ink', ink);
   document.documentElement.style.setProperty('--mk-faded', `color-mix(in srgb, ${ink} 30%, transparent)`);
   if (SYNC) document.fonts.ready.then(syncSetup);
+  window.__D = D; window.__level = () => level.map(l => l.anchors.length);
   window.__unit = t => { const u = unitFor(t); return u ? u.lit.map(w => wordAt[u.c + ':' + w]).filter(Boolean) : null; };   // for the measuring script
   if (V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-') || V === 'shot-edge') {   // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
     const el = tokAt['6:386']; scrollTo(0, el.getBoundingClientRect().top + scrollY - 170);
