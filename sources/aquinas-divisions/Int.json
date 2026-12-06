@@ -1714,13 +1714,14 @@
  {
   "id": "2.2.2.1.3.1.2",
   "parent": "2.2.2.1.3.1",
-  "en": "One negation opposed to one affirmation",
+  "en": "Only one negation opposed to one affirmation",
   "la": "secundo, ostendit quod tantum una opponitur uni",
   "said": "1.9.1",
   "first": "1.12.1",
   "ibi": "manifestum est",
   "lectio": "1.12",
   "broad": true,
+  "en_draft": "One negation opposed to one affirmation",
   "depth": 7,
   "from": "17b38",
   "from_how": "cue"
@@ -1858,13 +1859,14 @@
  {
   "id": "2.2.2.1.3.1.2.1.3",
   "parent": "2.2.2.1.3.1.2.1",
-  "en": "Summary: one negation to one affirmation, contraries and contradictories",
+  "en": "Summary: one negation opposed to one affirmation",
   "la": "tertio, epilogat quae dicta sunt",
   "said": "1.12.1",
   "first": "1.12.6",
   "ibi": "manifestum est ergo",
   "lectio": "1.12",
   "broad": false,
+  "en_draft": "Summary: one negation to one affirmation, contraries and contradictories",
   "depth": 9,
   "from": "18a8",
   "from_how": "cue"
@@ -2142,13 +2144,14 @@
  {
   "id": "2.2.2.1.3.2.2.2",
   "parent": "2.2.2.1.3.2.2",
-  "en": "The consequences shown impossible, and the truth concluded",
+  "en": "The consequences that follow, shown impossible",
   "la": "secundo, ostendit illa esse impossibilia quae sequuntur",
   "said": "1.13.7",
   "first": "1.14.1",
   "ibi": "quare ergo contingunt inconvenientia",
   "lectio": "1.14",
   "broad": true,
+  "en_draft": "The consequences shown impossible, and the truth concluded",
   "depth": 8,
   "from": "18b33",
   "from_how": "child"
@@ -2296,13 +2299,14 @@
  {
   "id": "2.2.2.1.3.2.2.2.2",
   "parent": "2.2.2.1.3.2.2.2",
-  "en": "Conclusion of the truth about singular future contingents",
+  "en": "How the truth stands about singular future contingents",
   "la": "secundo, concludit quomodo circa haec se veritas habeat",
   "said": "1.14.1",
   "first": "1.15.1",
   "ibi": "igitur esse quod est",
   "lectio": "1.15",
   "broad": true,
+  "en_draft": "Conclusion of the truth about singular future contingents",
   "depth": 9,
   "from": "19a23",
   "from_how": "cue"

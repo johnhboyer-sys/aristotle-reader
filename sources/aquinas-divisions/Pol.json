@@ -1800,13 +1800,14 @@
  {
   "id": "2.1.2.1.1.2.2.2",
   "parent": "2.1.2.1.1.2.2",
-  "en": "Whether mastery is the same as political rule, and a science",
+  "en": "Whether mastery is the same as political rule",
   "la": "Secundo utrum dominativa sit idem quod politica",
   "said": "1.3.1",
   "first": "1.5.1",
   "ibi": "manifestum autem et ex his",
   "lectio": "1.5",
   "broad": true,
+  "en_draft": "Whether mastery is the same as political rule, and a science",
   "depth": 8,
   "from": "1255b16",
   "from_how": "cue"
@@ -3768,13 +3769,14 @@
  {
   "id": "2.2.1.2.1.1.1.1",
   "parent": "2.2.1.2.1.1.1",
-  "en": "The question of community, which Plato held most useful to the city",
+  "en": "The question of the ordering Plato held most useful to the city",
   "la": "Primo pertractat quamdam quaestionem de quadam ordinatione, quam Plato dixit esse utilissimam civitati",
   "said": "2.1.4",
   "first": "2.1.5",
   "ibi": null,
   "lectio": "2.1",
   "broad": true,
+  "en_draft": "The question of community, which Plato held most useful to the city",
   "depth": 8,
   "from": "1260b39",
   "from_how": "child"
@@ -4085,13 +4087,14 @@
  {
   "id": "2.2.1.2.1.1.1.1.2.1.1.2.2",
   "parent": "2.2.1.2.1.1.1.1.2.1.1.2",
-  "en": "Failure of the law to reach its end: the greatest unity not attained by it",
+  "en": "The city's failure to attain the end Socrates intended",
   "la": "Secundo ostendit quod per hanc legem civitas non posset consequi finem, quem Socrates intendebat",
   "said": "2.1.10",
   "first": "2.2.1",
   "ibi": "at vero neque si hoc optimum",
   "lectio": "2.2",
   "broad": true,
+  "en_draft": "Failure of the law to reach its end: the greatest unity not attained by it",
   "depth": 13,
   "from": "1261b16",
   "from_how": "cue"
@@ -6885,13 +6888,14 @@
  {
   "id": "2.2.1.2.1.2.1.2.2.1.1.1",
   "parent": "2.2.1.2.1.2.1.2.2.1.1",
-  "en": "Objection to the ephorate as to the persons appointed",
+  "en": "Objection to the ephorate as to the condition of the persons appointed",
   "la": "Primo quidem quantum ad conditionem personarum quae in hoc principatu constituebantur",
   "said": "2.14.1",
   "first": "2.14.1",
   "ibi": null,
   "lectio": "2.14",
   "broad": false,
+  "en_draft": "Objection to the ephorate as to the persons appointed",
   "depth": 12,
   "from": "1270b13",
   "from_how": "parent"
@@ -7877,7 +7881,7 @@
  {
   "id": "2.2.2",
   "parent": "2.2",
-  "en": "The proper teaching on polities",
+  "en": "The proper teaching on the city",
   "la": "Secundo incipit determinare de ea secundum propriam sententiam in tertio libro",
   "said": "2.1.1",
   "first": "3.1.1",
@@ -7885,6 +7889,7 @@
   "lectio": "3.1",
   "broad": true,
   "unsure": "3.1.1 announces two parts not reached: each polity in particular (Book IV) and the institution of the best polity (Book VII)",
+  "en_draft": "The proper teaching on polities",
   "depth": 3,
   "from": "1274b32",
   "from_how": "cue"

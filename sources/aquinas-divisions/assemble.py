@@ -3,6 +3,7 @@
 The root W gets the heading its drafting agent proposed. Children are ordered by the paragraph where their exposition
 begins, so the parts of several files fall into place. Repairs between files, each from the agents' reports:
 Meta-3's top node (VII-XII, announced at 6.1.1) hangs under M2:0.2.2, as 6.1.1 divides it, not under M2:0.
+Headings from grok/fixes.json replace the drafts' (the draft heading kept as en_draft).
 Then the Bekker anchoring of anchor.py, and check.py over the whole work.
 """
 import json
@@ -25,6 +26,7 @@ WORKS = {   # work: (root heading, files)
     'Pol': ('The science of the city', ['Pol']),
 }
 REPARENT = {'M3:0': 'M2:0.2.2'}
+FIXES = json.load(open(HERE / 'grok/fixes.json', encoding='utf-8'))   # headings changed on the second reading (grok/README.md)
 
 
 def main(only=None):
@@ -40,6 +42,10 @@ def main(only=None):
         nodes = [n for p in paths for n in json.load(open(p, encoding='utf-8'))]
         for n in nodes:
             n['parent'] = REPARENT.get(n['id'], n['parent'])
+        by_id = {n['id']: n for n in nodes}
+        for fw, fid, en in FIXES:
+            if fw == work:
+                by_id[fid]['en_draft'], by_id[fid]['en'] = by_id[fid]['en'], en
         first = paras[0]
         root = {'id': 'W', 'parent': None, 'en': head or 'ROOT HEADING WANTED', 'la': first['la'].split('.')[0],
                 'said': first['k'], 'first': first['k'], 'ibi': None, 'lectio': first['lectio'], 'broad': True}

@@ -1,9 +1,13 @@
 # Aquinas's division of the text: provisional drafts for the other eleven commentaries (2026-12-05)
 
-The De anima's division is in `../aquinas-da/division/berquist/` and has been ruled on by the owner. These are first drafts of the same for Int, APo, Phys, Cael, GC, Mete, Sens, Mem, Meta, EN and Pol, Aquinas's own text only (the continuators' parts are not divided). Drafted by Opus 5.5 agents, one per work or run of books, from the Latin alone; not yet read by the owner, nor by a second model family.
+The De anima's division is in `../aquinas-da/division/berquist/` and has been ruled on by the owner. These are first drafts of the same for Int, APo, Phys, Cael, GC, Mete, Sens, Mem, Meta, EN and Pol, Aquinas's own text only (the continuators' parts are not divided). Drafted by Opus 5.5 agents, one per work or run of books, from the Latin alone; a sample read by Grok (below).
 
 - `prep.py` → `in/` (not tracked): each work's paragraphs keyed `lib.lectio.n` (Mete `lib.cap.n`; Sens, Mem `tr.l.n`; `pr.N` a prooemium) from `../aquinas-latin/<Work>.json` (Corpus Thomisticum, corrections applied), and a cut of the sentences where a division is likely.
 - `BRIEF.md`: the brief every agent had: the owner's rules from the De anima (a part only where Aquinas says what Aristotle does; counted series listed; Berquist's heading style; objections as objections; "Solution to"; the possessive; _simpliciter_), the two levels (`broad` for Berquist's outline across lectures, the rest inside the lectio), and the output shape.
 - `check.py`: `python3 -I check.py <Work> <out.json> --books b,b --context ID,ID` (each part's `la` and `ibi` found word for word in its paragraph, order, nesting, every lectio under the broad outline; fails on an empty list).
 - `out/<Work>[-N].json` and the script beside each that wrote it: the drafts. Works drafted in several files hang their top parts on nodes of the first file (named in each brief, e.g. `E1:2.2.2.1`).
 - `anchor.py`: adds `from`, a Bekker reference, by finding each part's `ibi` cue in Moerbeke's Latin (`../moerbeke/<Work>.json`) and taking that block's reference (the block's start, so approximate); a part without a found cue takes its first child's or its parent's (`from_how`). The Posterior Analytics cues are often not found: Aquinas quotes a Latin version other than the one aquinas.cc prints.
+- `grok/`: a second reading by Grok of 275 sampled parts (README there): 86% passed; 34 headings changed, through `grok/fixes.json`.
+- `assemble.py` → `<Work>.json`, one tree per work: the files joined, root heading, the fixes, Bekker references, then `check.py` on the whole. `page.py` + `page-template.html` → `page/` (not tracked), the review page https://claude.ai/artifact/5KLBDqELVpNqF6ex3VAZy9.
+
+Not yet read by the owner.

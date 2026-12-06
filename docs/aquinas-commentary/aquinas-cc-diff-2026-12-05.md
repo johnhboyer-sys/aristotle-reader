@@ -72,3 +72,17 @@ Settled from the print the same night (archive.org): the Leonine Ethics (1969, v
 - Rowan: the 1961 print (`AquinasCommentaryOnTheMetaphysics`, Books I–V, open) reads "And there is also the problem". Applied.
 Every applied EN and Pol fix was also sought in the Leonine OCR: each one found there reads as corrected (the rest are lost to OCR breaks, none contradicted).
 The first readers were also unsure at ten more places (Phys, Meta, Mete, EN ×3, Pol ×2, Rowan ×2); see the private verdict files.
+
+## The print checked further (2026-12-06)
+
+**Rowan Books I–V against the 1961 print.** Isidore's pages (with the corrections above applied) were diffed word for word against the OCR of the 1961 print, vol. I (`~/Developer/aquinas-private/rowan_print.py`): 2,077 places, 172 left after OCR noise (footnote letters, running heads, Isidore's section letters) was set aside. A Sonnet reader judged each against both texts: 63 slips in Isidore, 83 noise, 19 where the print reads otherwise but Isidore's wording is no slip, 7 unsure. Grok read the slips: 58 agreed, 2 amended (the print's "(84:C 177)" and "[all]"), both confirmed in the OCR. 60 corrections added to `sources/aquinas-meta-rowan/corrections.json` (209 in all; three of the reader's were tidied by hand: junk kept, junk missed, two overlapping).
+Held for John:
+- Book III §§420–421 in Isidore repeat §§410–411; the print's §420 (third argument) and §421 (fourth) are missing. The only text to hand is the OCR, unchecked against the page.
+- Isidore lacks §274's three division paragraphs (Book II lect. 1) and §§749–750 (Book V lect. 1).
+- The 19 places where the print differs: 9 where the print ends a division sentence with the lemma ("Hence, since the term") and Isidore does not, 10 single words where Isidore reads as well or better, once against the print and with the Latin (Book I: print "sight and hearing", Isidore "sight and touch", *visus et tactus*). So Isidore's text is not the 1961 print as set: it was revised somewhere, by Kenny's editing or from the 1995 Dumb Ox reissue. Not settled. It bears on the rights ruling, which covers the 1961 text.
+- Unsure: three words the print has and Isidore lacks ("also", "out", "particular"), and the Greek prefix "αν" against the print's alpha (twice).
+- Books VI–XII are in the borrow-only vol. II and are not checked.
+
+**The 14 other Metaphysics fixes against Rowan.** (The three settled the night before are above.) A Sonnet reader found Rowan's English for each: 12 support the correction (e.g. #3 "his making the dyad" for facere, #35 "the intellect becomes actual inasmuch as it receives"), 2 cannot decide (#15 in potentiam/potentia, #21 huic/hunc: the English is the same either way), none contradicts. Verdicts in `~/Developer/aquinas-private/print-check/meta-verdicts.json`.
+
+**A possible CT slip in the De sensu**, seen by the division drafter: 1.2.1 reads "cognitionem sensitivam inferiorem" where "interiorem" is likely meant (memory as interior sense). Not checked against a print.
