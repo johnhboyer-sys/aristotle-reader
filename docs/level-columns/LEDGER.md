@@ -34,8 +34,19 @@ Not pushed, not deployed: both wait for John's yes.
 - Hard clip cut English lines in half at a row's edge → a 2.6em fade at each edge, its opacity on the same scroll
   timeline (compositor), shown only while text is hidden past that edge (fadeAt/fadeKeyframes). Pacing unchanged.
 
+- Lead switch jumped the other column → it glides 0.32 s from its old place (translate, compositor); the script's
+  --lc-y stays under the animation, which removes a one-frame unslid flash in Chromium (glide.mjs).
+- Grok review (reviews/grok-2026-12-06.md), checked one by one:
+  1 short pages started the reading point partway down (400–800 px at scroll 0) → straight ramp below 1.4 screens;
+    a page that cannot scroll is left unlevelled. 2 citedJump could yank the view after the reader took over →
+    dropped on wheel/touch/key, never applied while the script drives. 3 setup's scrollBy could land mid-fling →
+    setup waits for 150 ms without scrolling (flingchk.mjs: correction now lands after the gesture). 4 resize guard
+    off when nothing levelled → sizes kept always. 6 returning to two columns reset the lead → same book not
+    reloaded. 7 last keyframe could be 100.0000001% → ends written as 0 and 100.
+  Not changed: 5 (matches 4–12 words off): none occur on five books (measured with a switch); the ±12 search is
+  for drift between page and data. 8 (rows under 8 px): no such rows (a row is at least a line).
+
 ## Open / ideas
-- Grok review of cbc455b39a..a7b6b91226: reviews/grok-2026-12-06.log.
 - Bekker ticks in the English as anchors where no alignment exists.
 
 ## Checked, nothing to change

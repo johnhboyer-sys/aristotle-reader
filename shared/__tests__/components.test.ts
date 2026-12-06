@@ -1147,6 +1147,8 @@ describe('Reader level columns', () => {
     });
     // the anchor's English word: a row is levelled only by verified pairs
     vi.spyOn(Range.prototype, 'getBoundingClientRect').mockReturnValue(new DOMRect(560, 300, 40, 20));
+    // a page that scrolls: one that does not is left unlevelled
+    vi.spyOn(document.documentElement, 'scrollHeight', 'get').mockReturnValue(4000);
     const container = await mountLevelReader();
     const english = container.querySelector<HTMLElement>('.english-col')!;
     const greek = container.querySelector<HTMLElement>('.greek-col')!;

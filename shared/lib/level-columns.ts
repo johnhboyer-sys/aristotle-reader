@@ -68,6 +68,9 @@ function softMin(a: number, b: number, k: number) {
 // of the page and down to its bottom at the end, so that every row can be read whole at either end of the page.
 export function readingPoint(scroll: number, view: View): number {
   const { viewport, maxScroll } = view;
+  // A page that scrolls less than ~1.4 screens leaves no room for the reading line between the two ends (the rounded
+  // corners below would start it partway down the page): run straight from the page's top to its end instead.
+  if (maxScroll < viewport * 1.4) return maxScroll > 0 ? scroll * (maxScroll + viewport) / maxScroll : 0;
   const k = viewport / 2;
   const top = softMin(scroll + viewport * READ, 2 * scroll, k);
   return -softMin(-top, -(2 * scroll - maxScroll + viewport), k);
@@ -230,7 +233,9 @@ export function curveAt(curve: Curve, scroll: number): number {
 
 export function levelKeyframes(curve: Curve) {
   const { lo, hi, s, t } = curve;
-  return { lo, hi, frames: s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), translate: t[i] })) };
+  // The ends exactly 0 and 100: a stop a hair past 100 in floating point is dropped by CSS.
+  const offset = (i: number) => i === 0 ? 0 : i === s.length - 1 ? 100 : 100 * (s[i] - lo) / (hi - lo);
+  return { lo, hi, frames: s.map((_, i) => ({ offset: offset(i), translate: t[i] })) };
 }
 
 // The follower's edges fade where its text runs on past the clip, so a line cut in half reads as text continuing,
@@ -247,7 +252,9 @@ export function fadeAt(translate: number, height: number, followerHeight: number
 // ends: most of a row shows no fade, or a full one.
 export function fadeKeyframes(curve: Curve, height: number, followerHeight: number) {
   const { lo, hi, s, t } = curve;
-  const all = s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), ...fadeAt(t[i], height, followerHeight) }));
+  const all = s.map((scroll, i) => ({
+    offset: i === 0 ? 0 : i === s.length - 1 ? 100 : 100 * (scroll - lo) / (hi - lo), ...fadeAt(t[i], height, followerHeight),
+  }));
   const thin = (edge: 'top' | 'bottom') => all
     .filter((f, i) => i === 0 || i === all.length - 1 || f[edge] !== all[i - 1][edge] || f[edge] !== all[i + 1][edge])
     .map(f => ({ offset: f.offset, opacity: f[edge] }));

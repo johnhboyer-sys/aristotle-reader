@@ -138,6 +138,11 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], g
   // Clipping the followers changes the page's length: measure the tops and the scroll range afterwards.
   const scroll = window.scrollY;
   const view = { viewport, maxScroll: Math.max(0, document.documentElement.scrollHeight - viewport) };
+  // A page that does not scroll cannot slide anything into view: leave it as it was.
+  if (view.maxScroll < 1) {
+    clearLevel(kept as LeveledRow[]);
+    return [];
+  }
   return kept.map(row => ({
     ...row,
     curve: levelCurve({ top: row.lead.getBoundingClientRect().top + scroll, height: row.height,

@@ -145,3 +145,21 @@ describe('fades', () => {
     expect(bottom.map(f => f.opacity)).toEqual([1, 1, 0, 0]);
   });
 });
+
+describe('short pages', () => {
+  it('reads from the page’s top at scroll 0 to its end at the last scroll position', () => {
+    for (const maxScroll of [100, 400, 1000]) {
+      const view = { viewport: 800, maxScroll };
+      expect(readingPoint(0, view)).toBeLessThanOrEqual(0);
+      expect(readingPoint(maxScroll, view)).toBeCloseTo(maxScroll + 800, 0);
+    }
+    expect(readingPoint(0, { viewport: 800, maxScroll: 0 })).toBe(0);
+  });
+
+  it('ends its keyframes at exactly 0% and 100%', () => {
+    const curve = levelCurve({ top: 300, height: 777.7, followerHeight: 901.3, anchors: [[0, 0], [400, 500], [777.7, 901.3]] }, { viewport: 811, maxScroll: 3000.3 });
+    const { frames } = levelKeyframes(curve);
+    expect(frames[0].offset).toBe(0);
+    expect(frames.at(-1)!.offset).toBe(100);
+  });
+});

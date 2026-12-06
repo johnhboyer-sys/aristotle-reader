@@ -407,7 +407,11 @@
   let pinFrame = 0;
   let reflowPoint: { pointY: () => number; startY: number } | null = null;
 
+  let levelBook = '';
   async function loadLevel(workId: string, book: number) {
+    // Back in two columns on the same book: keep the anchors and the lead the reader chose.
+    if (`${workId}:${book}` === levelBook) return;
+    levelBook = `${workId}:${book}`;
     const request = ++levelRequest;
     levelData = null;
     greekLeads = true;
@@ -437,22 +441,25 @@
     return el ? { el, top: el.getBoundingClientRect().top } : null;
   }
 
-  // A cited passage still being scrolled to when the anchors arrive (see onMount).
+  // A cited passage still being scrolled to when the anchors arrive (see onMount). The reader taking over drops it.
   let citedJump: HTMLElement | null = null;
+  const dropCitedJump = () => { citedJump = null; };
 
   function setupColumns(scriptDrive = reflowPoint !== null) {
+    if (citedJump && !citedJump.isConnected) citedJump = null;
     const mark = scriptDrive || citedJump ? null : leadMark();
     clearLevel(leveledRows);
     leveledRows = [];
+    // Kept whether or not anything levels, so a phone's bars sliding never rebuild (see onLevelResize).
+    levelViewport = document.documentElement.clientHeight || window.innerHeight;
+    levelWidth = window.innerWidth;
     // The site only: the desktop app has no setting to turn it off (rows whose columns stack are skipped in setupLevel).
     if (readerBody && b && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {
       // The root's client height is the small viewport on phones: it does not change as the browser's bars
       // slide in and out, so the slide is not rebuilt mid-scroll.
-      levelViewport = document.documentElement.clientHeight || window.innerHeight;
-      levelWidth = window.innerWidth;
       leveledRows = setupLevel(readerBody, levelAnchors, greekLeads, levelViewport);
     }
-    if (citedJump?.isConnected && leveledRows.length) {
+    if (citedJump && !scriptDrive && leveledRows.length) {
       // The smooth scroll to a cited line aimed at where it was before the rows changed height: land on it now.
       citedJump.scrollIntoView({ behavior: 'auto', block: 'center' });
       citedJump = null;
@@ -461,7 +468,6 @@
       if (Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' });
     }
     if (!leveledRows.length) {
-      levelWidth = 0;
       levelSheet?.remove();
       levelSheet = null;
     } else if (scrollTimelineSupported && !scriptDrive) {
@@ -471,7 +477,10 @@
     }
   }
 
+  // When the page last scrolled: setup's place-keeping scrollBy would stop a fling dead, so it waits for a pause.
+  let lastScrollAt = 0;
   function onLevelScroll() {
+    lastScrollAt = performance.now();
     // The scroll timeline drives the follower on supported browsers.
     // Placement and reflow update it synchronously while the animation is off.
     if (scrollTimelineSupported || !leveledRows.length || levelFrame) return;
@@ -493,6 +502,12 @@
   // after full-Greek sizing and chapter number fitting have settled.
   function scheduleEven(..._deps: unknown[]) {
     if (!mounted || evenScheduled) return;
+    const since = performance.now() - lastScrollAt;
+    if (since < 150) {
+      clearTimeout(levelResizeTimer);
+      levelResizeTimer = setTimeout(scheduleEven, 160 - since);
+      return;
+    }
     evenScheduled = true;
     tick().then(async () => {
       if (b) {
@@ -1101,6 +1116,7 @@
       window.removeEventListener('resize', onLevelResize);
       levelObserver?.disconnect();
       window.removeEventListener('scroll', onLevelScroll);
+      for (const type of ['wheel', 'touchstart', 'keydown'] as const) window.removeEventListener(type, dropCitedJump);
       if (levelFrame) cancelAnimationFrame(levelFrame);
       if (pinFrame) cancelAnimationFrame(pinFrame);
       if (_onToggleSettings) window.removeEventListener('toggle-settings', _onToggleSettings);
@@ -1721,6 +1737,7 @@
         window.addEventListener('resize', onResize);
         window.addEventListener('resize', onLevelResize);
         window.addEventListener('scroll', onLevelScroll, { passive: true });
+        for (const type of ['wheel', 'touchstart', 'keydown'] as const) window.addEventListener(type, dropCitedJump, { passive: true });
         document.addEventListener('mouseup', checkCopyBtn);
         document.addEventListener('selectionchange', onSelectionChange);
         updateChapterContext();
