@@ -27,7 +27,7 @@ if (R2) on = V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-
 const edge = V === 'edge-mark' || V === 'shot-edge' || V.startsWith('dk-') || V.startsWith('sync-');
 const clickOnly = false;                 // 'a click does both' was struck by John, 2026-12-05 20:04
 const two = tap === 'two' || V === 'dk-two' || V.startsWith('sync-');
-const SYNC = V === 'sync-g' ? 'g' : V === 'sync-e' ? 'e' : null;
+const SYNC = V === 'sync-g' || V.startsWith('dk-') ? 'g' : V === 'sync-e' ? 'e' : null;   // the desktop-click options run on level columns (John 20:40)
 
 // --- chrome for the option ------------------------------------------------------------------
 const head = document.querySelector('.b-bk-s');
