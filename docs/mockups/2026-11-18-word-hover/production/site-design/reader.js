@@ -18,7 +18,7 @@ const tap = V.startsWith('tap-') ? V.slice(4) : null;
 const rb = document.querySelector('.reader-body');
 const rd = document.querySelector('.b-rd');
 let on = true, pinned = null, D = null, LEX = [];
-const NAMES = { links: 'Word links', w2w: 'Word to word', wbw: 'Word by word', linked: 'Linked words' };
+const NAMES = { links: 'Word links', w2w: 'Word to word', wbw: 'Word by word', linked: 'Linked words', ge: 'Greek–English links', gew: 'Greek–English word links' };
 const NAME = NAMES[V.startsWith('nm-') ? V.slice(3) : 'links'];
 if (R2) on = V.startsWith('edge-') || SHOT;
 const edge = V === 'edge-mark' || V === 'shot-edge';
