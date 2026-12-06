@@ -47,8 +47,15 @@ Not pushed, not deployed: both wait for John's yes.
   Not changed: 5 (matches 4–12 words off): none occur on five books (measured with a switch); the ±12 search is
   for drift between page and data. 8 (rows under 8 px): no such rows (a row is at least a line).
 
+- Grok round 2 (reviews/grok-2026-12-06-round2.md): 3 reduced motion froze the slide (the site's `.dir-b *
+  {animation:none!important}`): English stuck at 0 and clipped (rmchk.mjs: 0 0 0 → −328 −519 −906) → slide exempt.
+  2 fade opacity interpolated only between slide knots (full fade late on long straight pieces) → keyframes where
+  the hidden length crosses 0 and 32 px. 4 reading point switched rules at 1.4 screens (up to 80 px jump on a 1 px
+  height change) → blended over 1.2–1.6. 5 a failed fetch stuck for the book → neither cached nor remembered.
+  Not changed: 1 (fade vs compare label): three-column rows exist only in compare, which never levels.
+
 ## Open / ideas
-- Grok round 2 (fades, glide, round-1 fixes): reviews/grok-2026-12-06-round2.log when done.
+- Ask John: levelling under prefers-reduced-motion — on (as now, scroll-linked) or off by default?
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
 - Morning report page: docs/level-columns/report/ (template.html + data → index.html); publish after the reviews.
 - Rebuild cost: could skip clearLevel when rows and lead are unchanged (saves ~1 layout). Not done: risk > gain.

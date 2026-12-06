@@ -141,7 +141,8 @@ describe('fades', () => {
     const curve: Curve = { lo: 0, hi: 400, s: [0, 100, 200, 300, 400], t: [0, 0, -200, -400, -400] };
     const { top, bottom } = fadeKeyframes(curve, 600, 1000);
     expect(top.map(f => f.opacity)).toEqual([0, 0, 1, 1]);
-    expect(top.map(f => f.offset)).toEqual([0, 25, 50, 100]);
+    // full where 32 px are hidden, 29% of the way (not at the next knot, 50%)
+    expect(top.map(f => f.offset)).toEqual([0, 25, 29, 100]);
     expect(bottom.map(f => f.opacity)).toEqual([1, 1, 0, 0]);
   });
 });
@@ -150,7 +151,7 @@ describe('short pages', () => {
   it('reads from the page’s top at scroll 0 to its end at the last scroll position', () => {
     for (const maxScroll of [100, 400, 1000]) {
       const view = { viewport: 800, maxScroll };
-      expect(readingPoint(0, view)).toBeLessThanOrEqual(0);
+      expect(readingPoint(0, view)).toBeLessThan(1);   // the blend (1.2-1.6 screens) leaves under a pixel
       expect(readingPoint(maxScroll, view)).toBeCloseTo(maxScroll + 800, 0);
     }
     expect(readingPoint(0, { viewport: 800, maxScroll: 0 })).toBe(0);
@@ -161,5 +162,34 @@ describe('short pages', () => {
     const { frames } = levelKeyframes(curve);
     expect(frames[0].offset).toBe(0);
     expect(frames.at(-1)!.offset).toBe(100);
+  });
+});
+
+describe('review round 2', () => {
+  it('brings a fade in over FADE px of hidden text even on a long straight piece', () => {
+    // one straight piece from 0 to −800: the top fade is full once 32 px are hidden, 4% of the way along
+    const curve: Curve = { lo: 0, hi: 1000, s: [0, 1000], t: [0, -800] };
+    const { top } = fadeKeyframes(curve, 600, 1400);
+    const full = top.find(f => f.opacity === 1)!;
+    expect(full.offset).toBeCloseTo(4, 5);
+  });
+
+  it('moves the reading point by under a pixel when the page grows a pixel across the blend', () => {
+    for (const ratio of [1.2, 1.4, 1.6]) {
+      const a = { viewport: 1000, maxScroll: ratio * 1000 }, b = { viewport: 1000, maxScroll: ratio * 1000 + 1 };
+      for (const scroll of [0, 400, 800, 1200]) expect(Math.abs(readingPoint(scroll, a) - readingPoint(scroll, b))).toBeLessThan(1.5);
+    }
+  });
+
+  it('keeps the reading point rising with the scroll through the blend', () => {
+    for (const ratio of [1.1, 1.3, 1.5, 1.7]) {
+      const view = { viewport: 800, maxScroll: ratio * 800 };
+      let last = -Infinity;
+      for (let scroll = 0; scroll <= view.maxScroll; scroll += 4) {
+        const y = readingPoint(scroll, view);
+        expect(y).toBeGreaterThan(last);
+        last = y;
+      }
+    }
   });
 });

@@ -523,7 +523,8 @@ export function fetchLevel(work: string, n: number): Promise<LevelData | null> {
   const key = `${work}:${n}`;
   let hit = levelCache.get(key);
   if (hit) levelCache.delete(key);
-  else hit = loadLevelFile(work, n);
+  // A failed fetch is not kept, so the next call tries again.
+  else hit = loadLevelFile(work, n).then(data => { if (!data) levelCache.delete(key); return data; });
   levelCache.set(key, hit);
   while (levelCache.size > 3) levelCache.delete(levelCache.keys().next().value!);
   return hit;

@@ -70,10 +70,17 @@ export function readingPoint(scroll: number, view: View): number {
   const { viewport, maxScroll } = view;
   // A page that scrolls less than ~1.4 screens leaves no room for the reading line between the two ends (the rounded
   // corners below would start it partway down the page): run straight from the page's top to its end instead.
-  if (maxScroll < viewport * 1.4) return maxScroll > 0 ? scroll * (maxScroll + viewport) / maxScroll : 0;
+  if (maxScroll <= 0) return 0;
+  const straight = scroll * (maxScroll + viewport) / maxScroll;
+  // Blended over 1.2-1.6 screens, not switched at one length, so a page whose height changes by a pixel near the
+  // boundary does not move the slide.
+  const w = Math.min(1, Math.max(0, (maxScroll / viewport - 1.2) / 0.4));
+  if (w === 0) return straight;
   const k = viewport / 2;
   const top = softMin(scroll + viewport * READ, 2 * scroll, k);
-  return -softMin(-top, -(2 * scroll - maxScroll + viewport), k);
+  const curved = -softMin(-top, -(2 * scroll - maxScroll + viewport), k);
+  const blend = w * w * (3 - 2 * w);
+  return blend * curved + (1 - blend) * straight;
 }
 
 export interface RowGeometry {
@@ -252,8 +259,23 @@ export function fadeAt(translate: number, height: number, followerHeight: number
 // ends: most of a row shows no fade, or a full one.
 export function fadeKeyframes(curve: Curve, height: number, followerHeight: number) {
   const { lo, hi, s, t } = curve;
-  const all = s.map((scroll, i) => ({
-    offset: i === 0 ? 0 : i === s.length - 1 ? 100 : 100 * (scroll - lo) / (hi - lo), ...fadeAt(t[i], height, followerHeight),
+  // The slide is straight between knots, so the hidden length is too, and the opacity is straight between the
+  // points where the hidden length crosses 0 or FADE: add those points, or a long straight piece would bring the
+  // fade in across its whole length instead of over the first FADE px.
+  const points: { scroll: number; translate: number }[] = [];
+  for (let i = 0; i < s.length; i++) {
+    points.push({ scroll: s[i], translate: t[i] });
+    if (i === s.length - 1) continue;
+    const hidden = [(x: number) => -x, (x: number) => x + followerHeight - height];
+    const cuts: number[] = [];
+    for (const h of hidden) for (const level of [0, FADE]) {
+      const a = h(t[i]) - level, b = h(t[i + 1]) - level;
+      if (a * b < 0) cuts.push(a / (a - b));
+    }
+    for (const f of cuts.sort((x, y) => x - y)) points.push({ scroll: s[i] + f * (s[i + 1] - s[i]), translate: t[i] + f * (t[i + 1] - t[i]) });
+  }
+  const all = points.map(({ scroll, translate }, i) => ({
+    offset: i === 0 ? 0 : i === points.length - 1 ? 100 : 100 * (scroll - lo) / (hi - lo), ...fadeAt(translate, height, followerHeight),
   }));
   const thin = (edge: 'top' | 'bottom') => all
     .filter((f, i) => i === 0 || i === all.length - 1 || f[edge] !== all[i - 1][edge] || f[edge] !== all[i + 1][edge])

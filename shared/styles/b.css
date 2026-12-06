@@ -6,7 +6,9 @@
 :where(.dir-b) button { font: inherit; color: inherit; }
 :where(.dir-b) a { color: inherit; }
 .dir-b :focus-visible, .dir-b .b-search input:focus-visible, .dir-b .b-toc-go input:focus-visible, .dir-b .b-sq-f input:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) { .dir-b * { transition: none !important; animation: none !important; } }
+/* The level-columns slide is exempt: it moves only as the reader scrolls, like the page itself, and stopping it
+   froze the English with its clipped text out of reach. */
+@media (prefers-reduced-motion: reduce) { .dir-b * { transition: none !important; } .dir-b :not(.lc-content) { animation: none !important; } }
 
 /* Direction B. Fixed Oswald titles, side plates and paper in dark mode. */
 .frame.dir-b {

@@ -411,12 +411,14 @@
   async function loadLevel(workId: string, book: number) {
     // Back in two columns on the same book: keep the anchors and the lead the reader chose.
     if (`${workId}:${book}` === levelBook) return;
-    levelBook = `${workId}:${book}`;
     const request = ++levelRequest;
     levelData = null;
     greekLeads = true;
     const data = await fetchLevel(workId, book);
-    if (request === levelRequest) levelData = data;
+    if (request !== levelRequest) return;
+    levelData = data;
+    // Remembered only once loaded: after a failed fetch, coming back to two columns tries again.
+    if (data) levelBook = `${workId}:${book}`;
   }
 
   function playLevelAnimation() {
