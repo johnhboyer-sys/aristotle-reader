@@ -7,7 +7,8 @@
 // nm-links | nm-w2w | nm-wbw | nm-linked   the name, in the Aa row
 // an-none | an-dot | an-aa | an-title     telling returning readers
 // edge-none | edge-mark                   an arrow at the column's edge when the lit words are off screen
-// dk-hover | dk-click                     desktop: pointing lights and a click opens the dictionary, or a click does both
+// dk-hover | dk-two                       desktop: pointing lights; a click opens the dictionary (and holds the light),
+//                                          or the first click holds the light and a second opens the dictionary (as the phone)
 {
 const V = location.hash.slice(1) || 'ctl-none';
 const SHOT = V.startsWith('shot');      // the explainer's screenshots: on, no rings, no label in the heading
@@ -23,7 +24,8 @@ const NAMES = { links: 'Word links', w2w: 'Word to word', wbw: 'Word by word', l
 const NAME = NAMES[V.startsWith('nm-') ? V.slice(3) : 'links'];
 if (R2) on = V.startsWith('edge-') || V.startsWith('dk-') || SHOT;
 const edge = V === 'edge-mark' || V === 'shot-edge' || V.startsWith('dk-');
-const clickOnly = V === 'dk-click';
+const clickOnly = false;                 // 'a click does both' was struck by John, 2026-12-05 20:04
+const two = tap === 'two' || V === 'dk-two';
 
 // --- chrome for the option ------------------------------------------------------------------
 const head = document.querySelector('.b-bk-s');
@@ -174,7 +176,7 @@ rb.addEventListener('pointerleave', ev => {
 });
 rb.addEventListener('click', ev => {
   const el = target(ev);
-  if (!tap) {                                          // desktop
+  if (!tap && !two) {                                  // desktop, model A
     if (!el) { if (clickOnly && !panel) { pinned = null; clear(); } return; }
     if (el.classList.contains('tok')) { pinned = el; show(unitFor(el), el); openPanel(el); return; }   // the dictionary, as now; its word stays lit while it is open
     if (!clickOnly) return;                            // pointing already lights an English word's Greek
@@ -183,7 +185,7 @@ rb.addEventListener('click', ev => {
   }
   if (!el) { if (!panel) { pinned = null; clear(); } return; }
   const greek = el.classList.contains('tok');
-  if (tap === 'two' && greek) {                       // first tap lights; the same word again opens the panel
+  if (two && greek) {                                 // first tap or click holds the light; the same word again opens the panel
     if (pinned === el && !panel) { openPanel(el); return; }
     pinned = el; show(unitFor(el), el); if (panel) openPanel(el); return;
   }
