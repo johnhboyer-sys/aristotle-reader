@@ -44,3 +44,30 @@ Rerun after the house-style change (owner, 2026-12-05: "etc." spelled out, "ides
 | Sens | 34,421 | 92.3% | 8 / 61 / 32 / 193 / 3 | Marietti 1949 |
 
 Readings: where both give the same edition (Phys, Cael, GC, Meta) they agree to within a few words a work; those few words are where one site or the other has a slip. DA, Sens and Mem part where CT has Marietti and aquinas.cc the later Leonine (Gauthier); Int and APo where CT has the old Leonine and aquinas.cc the revised Leonine of 1989.
+
+## Errors found from the diffs (2026-12-05)
+
+Every place where two copies disagree was listed with its context (`~/Developer/aquinas-private/hunks.py`), and spelling habits were set aside (ae/e, ti/ci, y/i, set/sed, doubled letters, m/n, in quantum/inquantum, Roman numerals against number words; for Rowan, aquinas.cc's own rewordings: which/that, i.e./that is, added Bekker letters). That left 995 places (`candidates.py`). Each was judged by a first reader (Opus for the Latin, Sonnet for Rowan): our copy wrong, the other copy wrong, a real variant, or unsure. Every fix that the first reader proposed and that turned on judgment then went to a second reader of another family (Grok, a static read of the quoted passages). Where the two disagreed, a third witness decided when one existed: Moerbeke's Latin for a quoted cue, or Isidore's page itself. The rest are held for John.
+
+| Text | Places read | Our copy wrong (first reader) | Applied | Held |
+|---|---:|---:|---:|---:|
+| CT Latin: Phys, Cael, GC, Meta, Mete; continuators | 111 | 25 | 21 (Phys's repeat, two places, as one) | 3 |
+| CT Latin: EN | 241 | 20 | 18 | 2 |
+| CT Latin: Pol | 119 | 14 | 13 | 1 |
+| Rowan (Isidore) | 524 | 149 | 148 | 1 |
+
+The Latin fixes are in `sources/aquinas-latin/corrections.json`, applied by `build.py` (and by `../moerbeke/build.py` for the continuations); the Rowan fixes are in `sources/aquinas-meta-rowan/corrections.json`, checked by `sources/corrections.py`. Each entry gives the reason and who checked it. Each `old` must occur exactly once, or the build stops.
+
+What CT's slips look like: a wrong letter that makes another word (fundebatur for fodiebatur, paratas for separatas, animatis for inanimatis, utiliter for universaliter), a case the construction will not take (absque discretionem, per huic), a phrase keyed twice (Phys IV l.4 n.10, five in EN), and four eye-skips where a line dropped between two like words (Meta XII, EN ×3). Moerbeke's text of the quoted cues settled five disputes, each for the fix (Meta facere, inter, vim; Pol haec; EN circa). aquinas.cc's English often follows CT's slips against its own Latin ("virtue", "usefully", "and so also of the unjust"), so its translators worked from a CT-like text; it is no independent witness.
+
+Rowan on Isidore is unchecked OCR: "dear" for "clear", "foes" for "does", "wilt" for "will", "lionor", "inovrr", run-together words, letters for digits in the cross-references ("ig6i" for 1961). The diff only finds slips where aquinas.cc's text differs; the readers saw more nearby ("in.itself"). A word-list sweep of all twelve files, then the 1961 print, should come before Rowan is published.
+
+Held for John (the two readers disagree and nothing in hand settles it; the print should):
+- Meta IX l.4 n.3 "Aliud quod praetermittit est" (aquinas.cc praemittit).
+- Meta XI l.6 n.12 "non possit aliquid moveri secundum quantitatem" (aquinas.cc manere); both copies may also have quantitatem where the argument needs qualitatem.
+- Meta XII l.12 n.25 "Unde supra dixit quod generat mundum ex non ente" (aquinas.cc generant).
+- Pol I l.3 n.1 "alia pars dubitationis habet aliqualiter virtutem" (aquinas.cc veritatem).
+- EN: "circa naturalia" (aquinas.cc universalia): Litzinger's English follows naturalia, so this looks like two printed editions, not a slip.
+- EN: "Circa hoc autem tria facit. Primo ... duabus rationibus" lacks its Secundo and Tertio; aquinas.cc's rows there look rebuilt, so the wording and place need the print.
+- Rowan: "And here is also the problem" (aquinas.cc there).
+The first readers were also unsure at ten more places (Phys, Meta, Mete, EN ×3, Pol ×2, Rowan ×2); see the private verdict files.

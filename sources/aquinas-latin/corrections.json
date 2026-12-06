@@ -1,0 +1,470 @@
+[
+ {
+  "id": "ct-Phys#2",
+  "work": "Phys",
+  "ct_id": 71974,
+  "old": "oportet quod locus non sit, per hoc quia si est, oportet quod sit in alio",
+  "new": "oportet quod sit in alio",
+  "why": "A repeats 'locus non sit, per hoc quia si est, oportet quod' (dittography); with this and #3 deleted the sentence reads as B.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Phys#7",
+  "work": "Phys",
+  "ct_id": 72339,
+  "old": "quod motu dividatur",
+  "new": "quod motus dividatur",
+  "why": "'ostendit quod motu dividatur' lacks a subject; parallel 'secundo quod dividatur' and EN 'motion is divided' need 'motus'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-GC#1",
+  "work": "GC",
+  "ct_id": 71442,
+  "old": "ex nihil. Quod",
+  "new": "ex nihilo. Quod",
+  "why": "'ex nihil' is ungrammatical; next sentence has 'ex nihilo'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#3",
+  "work": "Meta",
+  "ct_id": 81730,
+  "old": "autem fere et",
+  "new": "autem facere et",
+  "why": "Lemma 'dualitatem autem fere' makes no sense; EN lemma 'but his making' reads 'facere'.",
+  "checked": "Moerbeke: \"Dualitatem autem facere\""
+ },
+ {
+  "id": "ct-Meta#8",
+  "work": "Meta",
+  "ct_id": 81939,
+  "old": "substantias paratas. Unde",
+  "new": "substantias separatas. Unde",
+  "why": "'paratas' is meaningless here; Platonists posit separate substances.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#14",
+  "work": "Meta",
+  "ct_id": 82176,
+  "old": "nec iterum et",
+  "new": "nec inter et",
+  "why": "Section answers those positing 'medium inter contradictionem' (l.16 n.1); lemma 'verum nec iterum' misreads 'inter'.",
+  "checked": "Moerbeke: \"Verum nec inter contradictiones\""
+ },
+ {
+  "id": "ct-Meta#15",
+  "work": "Meta",
+  "ct_id": 82332,
+  "old": "in potentiam. Magis",
+  "new": "in potentia. Magis",
+  "why": "State 'non est domus nisi in potentia' needs the ablative.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#16",
+  "work": "Meta",
+  "ct_id": 82394,
+  "old": "amplius enim dicit",
+  "new": "amplius vim dicit",
+  "why": "Lemma 'amplius enim' carries nothing; the gloss 'id quod infert violentiam' explains the lemma word 'vim'.",
+  "checked": "Moerbeke: \"Amplius vim faciens\""
+ },
+ {
+  "id": "ct-Meta#20",
+  "work": "Meta",
+  "ct_id": 82858,
+  "old": "esse reparabile et",
+  "new": "esse separabile et",
+  "why": "'esse reparabile' is meaningless; being separable and a this do not belong to matter.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#21",
+  "work": "Meta",
+  "ct_id": 83036,
+  "old": "Per huic enim",
+  "new": "Per hunc enim",
+  "why": "'Per huic modum' is ungrammatical; 'per' takes accusative.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#25",
+  "work": "Meta",
+  "ct_id": 83357,
+  "old": "anima, principium autem",
+  "new": "anima, principia autem",
+  "why": "'principium ... quae sunt ... non differunt' needs the plural; EN 'principles'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#26",
+  "work": "Meta",
+  "ct_id": 83357,
+  "old": "in animatis, ideo",
+  "new": "in inanimatis, ideo",
+  "why": "Body-principles of animate things do not differ from those of inanimate ones; 'in animatis' empties the contrast; next sentence has 'inanimatis'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#28",
+  "work": "Meta",
+  "ct_id": 83406,
+  "old": "intellectu, sine arte",
+  "new": "intellectu, sive arte",
+  "why": "'ab intellectu, sine arte' contradicts the next sentence about the artifex; EN 'intellect or art'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#31",
+  "work": "Meta",
+  "ct_id": 83516,
+  "old": "indivisibile, accipiens aliquid",
+  "new": "indivisibile, accipientes aliquid",
+  "why": "Subject 'mensurae aliorum generum' is plural; singular 'accipiens' agrees with nothing.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#33",
+  "work": "Meta",
+  "ct_id": 83860,
+  "old": "ibi, praetermittatur autem",
+  "new": "ibi, permutatur autem",
+  "why": "Lemma for division of motion; l.11 n.1 opens 'tribus modis aliquid permutatur'; 'praetermittatur' is senseless here.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#34",
+  "work": "Meta",
+  "ct_id": 84040,
+  "old": "et animal hominis",
+  "new": "et anima hominis",
+  "why": "Parallel 'fundamentum ... secundum materiam, anima ... secundum formam'; 'animal' is not man's form.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Meta#35",
+  "work": "Meta",
+  "ct_id": 84111,
+  "old": "inquantum recipit",
+  "new": "inquantum consequitur suam perfectionem, sequitur quod intellectus fiat in actu inquantum recipit",
+  "why": "Eye-skip between two 'inquantum'; A's 'Et quia...' clause has no main clause.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Mete#10",
+  "work": "Mete",
+  "ct_id": 91915,
+  "old": "quod id quod primo",
+  "new": "quod primo",
+  "why": "A reads 'si id quod id quod primo exalat' — dittography.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Mete#12",
+  "work": "Mete",
+  "ct_id": 91920,
+  "old": "uicina mafi fluxili",
+  "new": "uicina mari fluxili",
+  "why": "'uicina mafi fluxili' is a non-word; context 'impulsu maris'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Mete#22",
+  "work": "Mete",
+  "ct_id": 91932,
+  "old": "lumen el calidum",
+  "new": "lumen et calidum",
+  "why": "'lumen el calidum' — 'el' is a non-word; resumed as 'de lumine et calido'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "cont-GC#1",
+  "work": "GC",
+  "continuation_i": 882,
+  "old": "solutio ab obiecta",
+  "new": "solutio ad obiecta",
+  "why": "'solutio ab obiecta' is ungrammatical; the idiom is 'solutio ad obiecta'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#4",
+  "work": "EN",
+  "ct_id": 72881,
+  "old": "in alium et",
+  "new": "in malum et",
+  "why": "'de bono in alium' is meaningless; the pair 'de malo in bonum' that follows requires 'de bono in malum'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#18",
+  "work": "EN",
+  "ct_id": 73046,
+  "old": "temperantia inducit de temperantia. Et dicit quod temperantia est",
+  "new": "temperantia est",
+  "why": "Dittography: 'inducit de temperantia Et dicit quod temperantia' repeats the preceding words; delete.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#19",
+  "work": "EN",
+  "ct_id": 73068,
+  "old": "contrarietas est",
+  "new": "contrarietas importat maximam distantiam ut dictum est",
+  "why": "'quia contrarietas est' is an unfinished clause; Litzinger renders 'denotes the greatest distance, as was indicated'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#26",
+  "work": "EN",
+  "ct_id": 73105,
+  "old": "humanis et nihil sit",
+  "new": "humanis sit",
+  "why": "Dittography: 'et nihil in rebus humanis et nihil sit voluntarium' leaves the first 'nihil' without a verb; delete repeat.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#46",
+  "work": "EN",
+  "ct_id": 73285,
+  "old": "deteriores illi qui",
+  "new": "deteriores illis qui",
+  "why": "Comparative 'deteriores' needs ablative 'illis'; nominative 'illi' breaks the comparison (Litzinger: 'inferior to those').",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#48",
+  "work": "EN",
+  "ct_id": 73303,
+  "old": "autem tales",
+  "new": "autem circa tales",
+  "why": "The same lemma is quoted later in this lecture in CT itself as 'qui autem circa tales'.",
+  "checked": "Moerbeke: \"Qui autem circa tales delectationes\""
+ },
+ {
+  "id": "ct-EN#49",
+  "work": "EN",
+  "ct_id": 73317,
+  "old": "dictis: communissimus",
+  "new": "dictis: ibi communissimus",
+  "why": "Every other division member in the sentence cites its lemma with 'ibi'; A drops it before 'communissimus autem'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#51",
+  "work": "EN",
+  "ct_id": 73327,
+  "old": "absque discretionem, sicut",
+  "new": "absque discretione, sicut",
+  "why": "'absque' governs the ablative; 'absque discretionem' is ungrammatical.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#56",
+  "work": "EN",
+  "ct_id": 73396,
+  "old": "prima assignat duas rationes. Quarum prima talis est",
+  "new": "prima talis est",
+  "why": "Dittography: 'assignat duas rationes Quarum prima' repeated; keep only 'Quarum prima talis est'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#124",
+  "work": "EN",
+  "ct_id": 73833,
+  "old": "cetera, quia concludit",
+  "new": "cetera, concludit",
+  "why": "Stray 'quia' before 'concludit' leaves the sentence without a main verb clause; delete.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#132",
+  "work": "EN",
+  "ct_id": 73901,
+  "old": "ipsa lex positiva, id",
+  "new": "ipsa legis positiva, id",
+  "why": "Glossed as 'ratio recta secundum quam principes leges ponunt': the legislative art, which CT elsewhere calls 'legis positiva', not positive law.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#145",
+  "work": "EN",
+  "ct_id": 73958,
+  "old": "minus quasi ipsis",
+  "new": "minus quam ipsis",
+  "why": "'non minus quasi ipsis demonstrationibus' lacks the needed 'quam' of comparison; 'non minus quam' is required.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#151",
+  "work": "EN",
+  "ct_id": 74012,
+  "old": "et divini, id",
+  "new": "et dini, id",
+  "why": "Glossed 'id est ingeniosi', the Greek deinoi; CT elsewhere writes 'dinos, id est ingeniosos' and 'dini reputantur prudentes'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#169",
+  "work": "EN",
+  "ct_id": 74184,
+  "old": "sint ostendit quod non omnes delectationes sunt bonae",
+  "new": "sint bonae",
+  "why": "Dittography: 'ostendit quod non omnes delectationes sunt' repeats the preceding clause; delete.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#174",
+  "work": "EN",
+  "ct_id": 74214,
+  "old": "appetunt contrarium, quod scilicet non omnes appetunt eamdem",
+  "new": "appetunt eamdem",
+  "why": "Dittography: 'contrarium quod scilicet non omnes appetunt' repeats; 'non omnes appetunt contrarium' is nonsense; delete.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#183",
+  "work": "EN",
+  "ct_id": 74322,
+  "old": "quosdam dimos, id",
+  "new": "quosdam dinos, id",
+  "why": "'dimos' is no word; gloss 'id est industrios' is the Greek deinous, which CT elsewhere writes 'dinos'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#217",
+  "work": "EN",
+  "ct_id": 74649,
+  "old": "ad amicum",
+  "new": "ad se ipsum ita se habet ad amicum",
+  "why": "Eye-skip between 'se habet ad': 'Sicut... se habet ad amicum' has no main clause; Litzinger: 'as to himself, so to friend'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-EN#219",
+  "work": "EN",
+  "ct_id": 74669,
+  "old": "parte ipsius",
+  "new": "parte tristitiae quam ex parte ipsius",
+  "why": "Eye-skip between 'ex parte': 'non minus' lacks 'quam', and the contrary of pleasure is pain; Litzinger confirms.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#4",
+  "work": "Pol",
+  "ct_id": 79079,
+  "old": "dicit multitudinem enim",
+  "new": "dicit multitudine enim",
+  "why": "Ablative needed: the commentary goes on 'differunt solum multitudine et paucitate'; 'multitudinem' breaks the pair.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#5",
+  "work": "Pol",
+  "ct_id": 79080,
+  "old": "eius potestatem subsunt",
+  "new": "eius potestati subsunt",
+  "why": "'subsunt' takes a dative; 'quae eius potestatem subsunt' is ungrammatical, B's 'potestati' is right.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#26",
+  "work": "Pol",
+  "ct_id": 79102,
+  "old": "mali, ita et",
+  "new": "mali, iusti et",
+  "why": "Pairs run 'boni et mali, iusti et iniusti' and later 'iusto et iniusto'; 'ita et iniusti' drops 'iusti'.",
+  "checked": "Moerbeke: \"boni et mali, iusti et iniusti\""
+ },
+ {
+  "id": "ct-Pol#52",
+  "work": "Pol",
+  "ct_id": 79134,
+  "old": "variatur: ab eadem",
+  "new": "variatur: ad eadem",
+  "why": "'ab eadem' cannot be neuter plural and is answered by 'scilicet ad necessaria corpori'; read 'ad eadem'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#76",
+  "work": "Pol",
+  "ct_id": 79196,
+  "old": "et cibus, et",
+  "new": "et cibos, et",
+  "why": "Object of 'generat' with 'homines'; nominative 'cibus' breaks the grammar; B's 'cibos'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#80",
+  "work": "Pol",
+  "ct_id": 79204,
+  "old": "harum partum, ibi",
+  "new": "harum partium, ibi",
+  "why": "'partum' is genitive of partus (birth); the parts of pecuniativa need 'partium'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#82",
+  "work": "Pol",
+  "ct_id": 79206,
+  "old": "mercede pecuniarium. In",
+  "new": "mercede pecuniae. In",
+  "why": "'pecuniarium' agrees with nothing ('mercede' is feminine ablative); B's 'pecuniae' gives 'wage of money'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#83",
+  "work": "Pol",
+  "ct_id": 79208,
+  "old": "nunc utiliter de",
+  "new": "nunc universaliter de",
+  "why": "Contrast with 'particulariter de singulis' and the adversative 'esset autem utile' requires 'universaliter'; 'utiliter... autem utile' is incoherent.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#87",
+  "work": "Pol",
+  "ct_id": 79214,
+  "old": "quibus fundebatur. Unde",
+  "new": "quibus fodiebatur. Unde",
+  "why": "Iron is bought from mines in which it was dug: 'fodiebatur'; 'fundebatur' (was cast) does not fit mines.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#101",
+  "work": "Pol",
+  "ct_id": 79226,
+  "old": "quid dicere volunt",
+  "new": "quid discere volunt",
+  "why": "Asking husbands at home answers a wish to learn: 'si quid discere volunt ... interrogent'; 'dicere' does not fit.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#106",
+  "work": "Pol",
+  "ct_id": 79234,
+  "old": "ibi, et qui",
+  "new": "ibi, ei qui",
+  "why": "A's own lemma heading Book III (lib. 3 l. 1 n. 1) reads 'Ei qui de politia considerat'; 'et' is a keying slip.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#108",
+  "work": "Pol",
+  "ct_id": 79237,
+  "old": "Plato discipulis eius",
+  "new": "Plato discipulus eius",
+  "why": "'qui in suis libris Socratem loquentem introducit' needs Plato named as Socrates' disciple: 'discipulus eius', not 'discipulis'.",
+  "checked": "second reader (Grok) agreed"
+ },
+ {
+  "id": "ct-Pol#111",
+  "work": "Pol",
+  "ct_id": 79241,
+  "old": "ad hoc interimunt",
+  "new": "ad haec interimunt",
+  "why": "A's own lemma at lib. 2 l. 4 n. 9 reads 'et ad haec interimunt'; the cross-reference should match.",
+  "checked": "Moerbeke: \"Et ad haec interimunt\""
+ }
+]

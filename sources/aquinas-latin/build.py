@@ -14,12 +14,18 @@ Each row: {ct_id, cite, loc, head, la}
   la     the paragraph: tags dropped, entities undone, spaces collapsed. CT leaves a space where a
          lemma's markup ends ("notitiam , idest"); it is dropped, as in ../aquinas-da/build.py.
          House style: "etc." spelled out "et cetera", "idest" written "id est" (owner, 2026-12-05).
+         Then corrections.json is applied: CT's keying slips found by comparing it with aquinas.cc
+         (each {old, new} must occur once in its paragraph; see ../corrections.py).
 """
 import html
 import json
 import re
 import sys
 import unicodedata
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from corrections import apply, check_unused  # noqa: E402
 
 WORKS = {
     'Int': ['cpe'],
@@ -90,10 +96,17 @@ def page(name):
 
 def main():
     total = 0
+    fixes = [f for f in json.load(open('corrections.json', encoding='utf-8')) if 'ct_id' in f]
+    used = set()
     for work, pages in WORKS.items():
         rows = [r for p in pages for r in page(p)]
         if not rows:
             sys.exit(f'{work}: nothing read')
+        for r in rows:
+            fs = [f for f in fixes if f['work'] == work and f['ct_id'] == r['ct_id']]
+            if fs:
+                r['la'] = apply(r['la'], fs, f'{work} {r["cite"]}')
+                used.update(f['id'] for f in fs)
         ids = [r['ct_id'] for r in rows]
         if len(set(ids)) != len(ids):
             sys.exit(f'{work}: an Index Thomisticus number read twice')
@@ -105,7 +118,8 @@ def main():
             f.write('\n')
         print(f'{work:5s} {len(rows):5d} paragraphs {words:7d} words  ids {ids[0]}-{ids[-1]}  breaks in the id run: {gaps}  empty: {empty}')
         total += len(rows)
-    print(total, 'paragraphs')
+    check_unused(fixes, used, 'aquinas-latin/corrections.json')
+    print(total, 'paragraphs;', len(used), 'corrections applied')
 
 
 if __name__ == '__main__':

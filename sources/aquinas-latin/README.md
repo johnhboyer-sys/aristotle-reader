@@ -39,4 +39,5 @@ The continuations by others are not in CT. Their Latin, from aquinas.cc, is in `
 - Every bracketed Index Thomisticus number on a page is a paragraph read, and every anchor agrees with its bracket: 8,635 paragraphs, the same as the pages' count of titled paragraphs.
 - No number is read twice; inside each work the numbers run without a break (Meteora apart, above); no paragraph is empty; none carries the page footer.
 - `ct/can1.html` fetched again the same day is byte-identical to `../aquinas-da/ct/can1.html` (saved 2026-12-03).
+- Corrections: `corrections.json` (52 entries, 2026-12-05) fixes keying slips found by comparing CT with aquinas.cc, read by two models of different families, with Moerbeke's text deciding disputes over quoted cues (see docs/aquinas-commentary/aquinas-cc-diff-2026-12-05.md). `build.py` stops if an entry does not find its text exactly once, or is never used.
 - Not checked: the Latin against any printed edition.
