@@ -235,11 +235,42 @@ function levelKeyframes(curve       ) {
   return { lo, hi, frames: s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), translate: t[i] })) };
 }
 
+// The follower's edges fade where its text runs on past the clip, so a line cut in half reads as text continuing,
+// not as a fault. Each fade's opacity is the hidden length over FADE, capped at 1: the fade comes in over the first
+// FADE px of hidden text and is gone when nothing is hidden.
+const FADE = 32;
+
+function fadeAt(translate        , height        , followerHeight        ) {
+  const clamp = (x        ) => Math.round(100 * Math.min(1, Math.max(0, x / FADE))) / 100;
+  return { top: clamp(-translate), bottom: clamp(translate + followerHeight - height) };
+}
+
+// Opacity keyframes for both fades, over the same range as levelKeyframes. Runs of equal opacity keep only their
+// ends: most of a row shows no fade, or a full one.
+function fadeKeyframes(curve       , height        , followerHeight        ) {
+  const { lo, hi, s, t } = curve;
+  const all = s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), ...fadeAt(t[i], height, followerHeight) }));
+  const thin = (edge                  ) => all
+    .filter((f, i) => i === 0 || i === all.length - 1 || f[edge] !== all[i - 1][edge] || f[edge] !== all[i + 1][edge])
+    .map(f => ({ offset: f.offset, opacity: f[edge] }));
+  return { top: thin('top'), bottom: thin('bottom') };
+}
+
                         
           
                 
               
+                                                                      
  
+
+// The share of a chapter's anchors whose word must sit within three words of its index for the anchors to be
+// trusted. On the right translation 95–100% do; on another translation of the same chapter 12–20% (Ethics,
+// Politics, Categories, Topics and Metaphysics I, 2026-12-05), so anchors made for one translation are never laid
+// on another's text (a private build puts Tredennick where the public one has Ross).
+const MATCHED = 0.6;
+
+// The reader curls apostrophes; the anchors' words may have straight ones.
+const fold = (word        ) => word.toLowerCase().replace(/’/g, "'");
 
 // Call with one chapter's text nodes in DOM order. Offsets are local to each
 // node so the caller can create DOM ranges without inserting elements.
@@ -249,19 +280,19 @@ function resolveWords                                          (
 )                          {
   const words = nodes.flatMap(node =>
     [...(node.textContent ?? '').matchAll(/[A-Za-z’'-]+/g)].map(match => ({
-      node, start: match.index, end: match.index + match[0].length, text: match[0].toLowerCase(),
+      node, start: match.index, end: match.index + match[0].length, text: fold(match[0]),
     })),
   );
   return anchors.map(({ word, text }) => {
-    const target = text.toLowerCase();
+    const target = fold(text);
     for (let distance = 0; distance <= 12; distance++) {
       const hit = words[word - distance]?.text === target ? words[word - distance]
         : words[word + distance]?.text === target ? words[word + distance] : null;
-      if (hit) return { node: hit.node, start: hit.start, end: hit.end };
+      if (hit) return { node: hit.node, start: hit.start, end: hit.end, distance };
     }
     return null;
   });
 }
 
-return { lis, buildAnchors, followerAt, READ, readingPoint, STEP, SMOOTH, BEND, TOLERANCE, levelCurve, curveAt, levelKeyframes, resolveWords };
+return { lis, buildAnchors, followerAt, READ, readingPoint, STEP, SMOOTH, BEND, TOLERANCE, levelCurve, curveAt, levelKeyframes, FADE, fadeAt, fadeKeyframes, MATCHED, resolveWords };
 })();

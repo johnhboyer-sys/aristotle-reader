@@ -256,7 +256,7 @@ function syncSetup() {
     const [lead, fol] = SYNC === 'g' ? [gc, ec] : [ec, gc];
     for (const col of [gc, ec]) if (!col.querySelector(':scope > .wl-f')) { const w = document.createElement('div'); w.className = 'wl-f'; w.append(...col.childNodes); col.append(w); }
     for (const col of [gc, ec]) { const st = col.firstElementChild.style; st.transform = ''; st.animation = ''; st.animationTimeline = ''; st.animationRange = ''; col.style.height = ''; }
-    lead.classList.remove('wl-fol'); fol.classList.add('wl-fol');
+    lead.classList.remove('wl-fol'); fol.classList.add('wl-fol'); delete lead.dataset.lc;
     const inner = fol.firstElementChild;
     const L = lead.getBoundingClientRect(), F = inner.getBoundingClientRect();
     const pts = [];
@@ -307,13 +307,24 @@ function buildAnim() {
     css.push(`@keyframes lc${k}{${kf.join('')}}`);
     const st = s.inner.style; st.transform = '';
     st.animation = `lc${k} linear both`; st.animationTimeline = 'scroll(root block)'; st.animationRange = `${lo}px ${hi}px`;
+    // the edge fades, on the same timeline (as the reader's animateLevel)
+    const fades = LC.fadeKeyframes(s.curve, s.H, s.FH);
+    for (const [edge, pseudo] of [['top', '::before'], ['bottom', '::after']]) {
+      css.push(`@keyframes lc${k}-${edge}{${fades[edge].map(f => `${f.offset.toFixed(6)}%{opacity:${f.opacity}}`).join('')}}`);
+      css.push(`[data-lc="${k}"]${pseudo}{animation:lc${k}-${edge} linear both;animation-timeline:scroll(root block);animation-range:${lo}px ${hi}px}`);
+    }
+    s.inner.parentElement.dataset.lc = k;
   });
   if (!sdSheet) { sdSheet = document.createElement('style'); document.head.append(sdSheet); }
   sdSheet.textContent = css.join('\n');
 }
 function syncUpdate() {
   if (SD && !jsDrive) return;
-  for (const s of level) s.inner.style.transform = `translateY(${tAt(s, scrollY).toFixed(2)}px)`;
+  for (const s of level) {
+    const t = tAt(s, scrollY), f = LC.fadeAt(t, s.H, s.FH), fol = s.inner.parentElement;
+    s.inner.style.transform = `translateY(${t.toFixed(2)}px)`;
+    delete fol.dataset.lc; fol.style.setProperty('--lc-fade-top', f.top); fol.style.setProperty('--lc-fade-bottom', f.bottom);
+  }
 }
 if (SYNC) {
   addEventListener('scroll', syncUpdate, { passive: true });

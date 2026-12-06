@@ -59,3 +59,8 @@
 .wl-sync .seg-row > .greek-col, .wl-sync .seg-row > .english-col { align-self: start; }
 .wl-sync .wl-fol { clip-path: inset(0 -6rem 0 -6rem); }
 .wl-sync .wl-f { will-change: transform; }
+/* the edge fades, as the reader's global.css */
+.wl-sync .wl-fol { position: relative; }
+.wl-sync .wl-fol::before, .wl-sync .wl-fol::after { content: ""; position: absolute; z-index: 1; left: 0; right: 0; height: 2.6em; pointer-events: none; }
+.wl-sync .wl-fol::before { top: 0; opacity: var(--lc-fade-top, 0); background: linear-gradient(var(--paper), transparent); }
+.wl-sync .wl-fol::after { bottom: 0; opacity: var(--lc-fade-bottom, 0); background: linear-gradient(transparent, var(--paper)); }
