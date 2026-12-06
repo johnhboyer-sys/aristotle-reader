@@ -7,11 +7,12 @@
 // nm-links | nm-w2w | nm-wbw | nm-linked   the name, in the Aa row
 // an-none | an-dot | an-aa | an-title     telling returning readers
 // edge-none | edge-mark                   an arrow at the column's edge when the lit words are off screen
+// dk-hover | dk-click                     desktop: pointing lights and a click opens the dictionary, or a click does both
 {
 const V = location.hash.slice(1) || 'ctl-none';
 const SHOT = V.startsWith('shot');      // the explainer's screenshots: on, no rings, no label in the heading
 if (SHOT) document.documentElement.classList.add('wl-shot');
-const R2 = /^(nm|an|edge)-/.test(V) || SHOT;
+const R2 = /^(nm|an|edge|dk)-/.test(V) || SHOT;
 const ctl = V.startsWith('ctl-') ? V.slice(4) : R2 ? 'aa' : 'none';
 const eng = V === 'eng-lit' ? 'lit' : 'all';
 const tap = V.startsWith('tap-') ? V.slice(4) : null;
@@ -20,8 +21,9 @@ const rd = document.querySelector('.b-rd');
 let on = true, pinned = null, D = null, LEX = [];
 const NAMES = { links: 'Word links', w2w: 'Word to word', wbw: 'Word by word', linked: 'Linked words', ge: 'Greek–English links', gew: 'Greek–English word links' };
 const NAME = NAMES[V.startsWith('nm-') ? V.slice(3) : 'links'];
-if (R2) on = V.startsWith('edge-') || SHOT;
-const edge = V === 'edge-mark' || V === 'shot-edge';
+if (R2) on = V.startsWith('edge-') || V.startsWith('dk-') || SHOT;
+const edge = V === 'edge-mark' || V === 'shot-edge' || V.startsWith('dk-');
+const clickOnly = V === 'dk-click';
 
 // --- chrome for the option ------------------------------------------------------------------
 const head = document.querySelector('.b-bk-s');
@@ -95,8 +97,8 @@ function edgeUpdate() {                  // the arrow at a column's edge, when e
   edgeEl.style.left = (col.left + 24) + 'px';
   if (below) edgeEl.style.bottom = '16px'; else edgeEl.style.top = (top + 12) + 'px';
   edgeEl.addEventListener('pointerenter', () => clearTimeout(hoverTimer));
-  edgeEl.addEventListener('click', () => {      // a click holds the light, as a click on the word does, then goes there
-    clearTimeout(hoverTimer); if (litSrc) pinned = litSrc;
+  edgeEl.addEventListener('click', ev => {      // go there; the light stays until the mouse moves
+    clearTimeout(hoverTimer); still = { x: ev.clientX, y: ev.clientY };
     edgeTargets[0].scrollIntoView({ block: 'center', behavior: 'smooth' });
   });
   document.body.append(edgeEl);
@@ -155,20 +157,30 @@ const target = ev => ev.target.closest && ev.target.closest('.tok, .w');
 // While the arrow shows, the light holds until the cursor rests on another word, so the trip to the arrow
 // across other words does not move it (and leaving the text for the arrow does not clear it).
 const HOLD = 450;
-let hoverTimer = null;
+// `pinned` is held only while the dictionary is open (desktop) or by a tap (phone); after the arrow's jump the
+// light stays until the mouse moves (`still`). Nothing else holds it.
+let hoverTimer = null, still = null;
+document.addEventListener('pointermove', ev => { if (still && Math.hypot(ev.clientX - still.x, ev.clientY - still.y) > 6) still = null; });
 rb.addEventListener('pointerover', ev => {
-  if (tap || pinned || ev.pointerType === 'touch') return;
+  if (tap || clickOnly || pinned || still || ev.pointerType === 'touch') return;
   clearTimeout(hoverTimer);
   const el = target(ev); const u = unitFor(el); if (!u) return;
   if (edgeEl) hoverTimer = setTimeout(() => show(u, el), HOLD); else show(u, el);
 });
 rb.addEventListener('pointerleave', ev => {
   clearTimeout(hoverTimer);
-  if (pinned || tap || (edgeEl && ev.relatedTarget === edgeEl)) return;
+  if (pinned || tap || clickOnly || still || (edgeEl && ev.relatedTarget === edgeEl)) return;
   if (edgeEl) hoverTimer = setTimeout(() => { if (!pinned) clear(); }, HOLD); else clear();
 });
 rb.addEventListener('click', ev => {
   const el = target(ev);
+  if (!tap) {                                          // desktop
+    if (!el) { if (clickOnly && !panel) { pinned = null; clear(); } return; }
+    if (el.classList.contains('tok')) { pinned = el; show(unitFor(el), el); openPanel(el); return; }   // the dictionary, as now; its word stays lit while it is open
+    if (!clickOnly) return;                            // pointing already lights an English word's Greek
+    if (pinned === el) { pinned = null; clear(); } else { pinned = el; show(unitFor(el), el); }
+    return;
+  }
   if (!el) { if (!panel) { pinned = null; clear(); } return; }
   const greek = el.classList.contains('tok');
   if (tap === 'two' && greek) {                       // first tap lights; the same word again opens the panel
@@ -212,13 +224,13 @@ Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r =
   const ink = getComputedStyle(rb.querySelector('.overlay-prose') || rb).color;
   document.documentElement.style.setProperty('--mk-ink', ink);
   document.documentElement.style.setProperty('--mk-faded', `color-mix(in srgb, ${ink} 30%, transparent)`);
-  if (V.startsWith('edge-') || V === 'shot-edge') {           // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
+  if (V.startsWith('edge-') || V.startsWith('dk-') || V === 'shot-edge') {   // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
     const el = tokAt['6:386']; scrollTo(0, el.getBoundingClientRect().top + scrollY - 170);
-    pinned = el; show(unitFor(el), el); return;
+    show(unitFor(el), el); return;
   }
   if (V === 'shot' || V === 'shot-aa') return;
   const first = tokAt['1:1'];
-  pinned = first; show(unitFor(first), first);
+  if (tap) pinned = first; show(unitFor(first), first);   // shown as if pointed at; only a tap holds it
   if (tap === 'over' || tap === 'left') openPanel(first);
 });
 }
