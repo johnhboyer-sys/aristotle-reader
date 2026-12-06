@@ -15,7 +15,7 @@ for (const spec of process.argv.slice(2)) {
     const L = await import('/@fs' + SH + '/lib/level-layout.ts'), C = await import('/@fs' + SH + '/lib/level-columns.ts');
     const key = 'english';
     const lvl = await (await fetch(location.pathname.replace(/\/book\/(\d+)\/?$/, (m, n) => `/level/book-${n.padStart(2, '0')}.json`).replace(/^/, '/data'))).json();
-    const rows = L.setupLevel(document.querySelector('.reader-body'), lvl.t[key].a, true, document.documentElement.clientHeight);
+    const rows = L.setupLevel(document.querySelector('.reader-body'), lvl.t[key].a, document.documentElement.clientHeight, (matchMedia('(min-width: 701px) and (max-width: 960px) and (max-height: 500px)').matches ? 0 : document.querySelector('.b-rh')?.offsetHeight ?? 0)) // as Reader.svelte: viewport, then the control bar's inset;
     const contents = rows.map(r => r.follower.querySelector(':scope > .lc-content'));
     const animated = contents.filter(c => getComputedStyle(c).animationName !== 'none').length;
     const frame = () => new Promise(res => requestAnimationFrame(() => requestAnimationFrame(res)));

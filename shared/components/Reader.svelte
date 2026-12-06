@@ -3,7 +3,7 @@
   import { fade } from 'svelte/transition';
   import { rowGroups } from '../lib/row-groups';
   import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
-  import { animateLevel, clearLevel, setupLevel, stopLevelAnimation, updateLevel, type LeveledRow } from '../lib/level-layout';
+  import { animateLevel, clearLevel, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, type LeveledRow } from '../lib/level-layout';
   import { englishQueryUnits, greekFold } from '../lib/search';
   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
   import { measureGreekTrack as measureTrack, measuresGreekTrack } from '../lib/greek-track';
@@ -407,7 +407,6 @@
   let readerBody: HTMLElement;
   let levelData: LevelData | null = null;
   let levelRequest = 0;
-  let greekLeads = true;
   let leveledRows: LeveledRow[] = [];
   let scrollTimelineSupported = false;
   let levelSheet: HTMLStyleElement | null = null;
@@ -421,14 +420,15 @@
 
   let levelBook = '';
   async function loadLevel(workId: string, book: number) {
-    // Back in two columns on the same book: keep the anchors and the lead the reader chose.
+    // Back in two columns on the same book: keep the anchors.
     if (`${workId}:${book}` === levelBook) return;
     const request = ++levelRequest;
     levelData = null;
-    greekLeads = true;
     const data = await fetchLevel(workId, book);
     if (request !== levelRequest) return;
     levelData = data;
+    // Nothing will level: a cited line stays where the first jump put it.
+    if (!data) citedJump = null;
     // Remembered only once loaded: after a failed fetch, coming back to two columns tries again.
     if (data) levelBook = `${workId}:${book}`;
   }
@@ -439,12 +439,12 @@
     }
   }
 
-  // The topmost lead-column line on screen and its top: levelling changes the heights of the rows above it, so
-  // setup puts it back where it was. Lines run down the page in DOM order, so bisect for the first one in view.
+  // The topmost row on screen and its top, which setup puts back where it was. Rows run down the page in DOM order,
+  // so bisect for the first one in view.
   function leadMark() {
     if (!readerBody) return null;
-    const lines = [...readerBody.querySelectorAll<HTMLElement>(greekLeads ? '.greek-col [id^="L"]' : '.english-col .overlay-prose')];
-    // The first line below the controls: one behind them is not what the reader is following.
+    const lines = [...readerBody.querySelectorAll<HTMLElement>('.seg-row')];
+    // The first row reaching below the controls: one behind them is not what the reader is following.
     const top = readingTop();
     let lo = 0;
     let hi = lines.length;
@@ -457,8 +457,14 @@
     return el ? { el, top: el.getBoundingClientRect().top } : null;
   }
 
-  // A cited passage still being scrolled to when the anchors arrive (see onMount). The reader taking over drops it.
+  // A cited passage still being scrolled to when the anchors arrive (see onMount). Landed on by the setup that levels
+  // the rows; dropped by the reader taking over, by a book with no anchors, or after CITED_WAIT at the latest.
   let citedJump: HTMLElement | null = null;
+  const CITED_WAIT = 10000;
+  function holdCitation(el: HTMLElement) {
+    citedJump = el;
+    setTimeout(() => { if (citedJump === el) citedJump = null; }, CITED_WAIT);
+  }
   // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
   // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
   const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
@@ -537,13 +543,13 @@
     if (readerBody && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {
       // The root's client height is the small viewport on phones: it does not change as the browser's bars
       // slide in and out, so the slide is not rebuilt mid-scroll.
-      leveledRows = setupLevel(readerBody, levelAnchors, greekLeads, levelViewport);
+      leveledRows = setupLevel(readerBody, levelAnchors, levelViewport, levelInset());
     }
     leveledFor = [view, levelEnabled, levelAnchors];
     watchContent();
     if (citedJump && !scriptDrive && leveledRows.length) {
       // The smooth scroll to a cited line aimed at where it was before the rows changed height: land on it now.
-      citedJump.scrollIntoView({ behavior: 'auto', block: 'center' });
+      centreOn(citedJump);
       citedJump = null;
     } else if (mark?.el.isConnected) {
       const moved = mark.el.getBoundingClientRect().top - mark.top;
@@ -1104,6 +1110,13 @@
     ctxRaf = requestAnimationFrame(() => { ctxRaf = 0; updateChapterContext(); });
   }
 
+  // The controls over the top of the screen, which the shorter column's box keeps clear of; none on a phone held
+  // sideways, where the bar slides away as the reader scrolls on (ReaderShell.astro).
+  function levelInset(): number {
+    if (b && matchMedia('(min-width: 701px) and (max-width: 960px) and (max-height: 500px)').matches) return 0;
+    return readingTop();
+  }
+
   // The reading area starts below the sticky header AND the sticky controls
   // strip pinned beneath it, so the spy's detection band begins at the strip's bottom.
   function readingTop(): number {
@@ -1173,6 +1186,29 @@
   // Open at a Bekker citation from the URL hash: the exact Greek line if it's
   // present and visible, otherwise the owning column. Instant (no animation) so
   // it doesn't stream scroll-events, and suppressed so it doesn't self-arm.
+  // Keyboard focus moving to text the slide has carried off screen or under its column's clip (arrowing through the
+  // Greek, tabbing to a footnote): bring it into view, once the browser's own scroll to it has run.
+  function revealFocus(e: FocusEvent) {
+    const el = e.target instanceof HTMLElement ? e.target : null;
+    const follower = el?.closest<HTMLElement>('.lc-follower');
+    if (!el || !follower) return;
+    requestAnimationFrame(() => {
+      if (!el.isConnected || document.activeElement !== el) return;
+      const r = el.getBoundingClientRect();
+      const box = follower.getBoundingClientRect();
+      const shown = r.bottom > Math.max(readingTop(), box.top) && r.top < Math.min(window.innerHeight, box.bottom);
+      if (!shown) centreOn(el);
+    });
+  }
+
+  // Centre a line on screen. One in a shorter, sliding column moves at its own rate as the page scrolls: aim at
+  // the scroll that puts it there.
+  function centreOn(el: HTMLElement) {
+    const s = scrollToPlace(leveledRows, el, (window.innerHeight - el.getBoundingClientRect().height) / 2);
+    if (s === null) el.scrollIntoView({ behavior: 'auto', block: 'center' });
+    else window.scrollTo({ top: s, behavior: 'instant' });
+  }
+
   function scrollToCitation(column: string, line: number, sub?: string) {
     suppressArmUntil = Date.now() + 800;
     const lineEl = document.getElementById(lineAnchor(column, line, sub));
@@ -1189,7 +1225,7 @@
     // English view, rows joined: the English tick for that line, if it has one.
     const tickEl = sub ? null : document.querySelector<HTMLElement>(`.bk-num[data-cite="${column}${line}"]`);
     if (lineEl && (lineEl as HTMLElement).offsetParent !== null) {
-      lineEl.scrollIntoView({ behavior: 'auto', block: 'center' });
+      centreOn(lineEl as HTMLElement);
     } else if (tickEl && tickEl.offsetParent !== null) {
       tickEl.scrollIntoView({ behavior: 'auto', block: 'center' });
     } else {
@@ -1809,14 +1845,15 @@
           else if (el) {
             suppressArmUntil = Date.now() + 1500;
             el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            const jump = el;
-            citedJump = jump;
-            setTimeout(() => { if (citedJump === jump) citedJump = null; }, 1500);
+            holdCitation(el);
           }
         } else if (hash) {
           const ref = parseBekker(hash);
           if (ref) {
             scrollToCitation(ref.column, ref.line, ref.sub);
+            // The rows level when their anchors arrive, which moves a line in a sliding column: land on it again then.
+            const cited = chapterSection ? null : document.getElementById(lineAnchor(ref.column, ref.line, ref.sub));
+            if (cited) holdCitation(cited);
             lastCite = `${ref.column}${lineRef(ref.line, ref.sub)}`;
             // Tint the cited line so a shared link makes the passage obvious.
             targetId = lineAnchor(ref.column, ref.line, ref.sub);
@@ -1872,115 +1909,6 @@
     }
   }
 
-  // After a lead switch the clicked point stays put but the other column takes a new place: start each column on
-  // screen where it was and let it glide to the new place. `translate` adds to the slide's `transform`, and both run
-  // on the compositor.
-  function levelContents() {
-    const tops = new Map<HTMLElement, number>();
-    for (const { lead, follower } of leveledRows) {
-      for (const column of [lead, follower]) {
-        const content = column.querySelector<HTMLElement>(':scope > .lc-content');
-        const top = content?.getBoundingClientRect().top;
-        if (content && top !== undefined) tops.set(content, top);
-      }
-    }
-    return tops;
-  }
-
-  // Measure while the script places the follower: the scroll animation attached next is not applied until the
-  // next style pass, so a measurement after it reads the unslid column.
-  function glideShifts(before: Map<HTMLElement, number>) {
-    const moved: [HTMLElement, number][] = [];
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return moved;
-    for (const [content, top] of levelContents()) {
-      const from = before.get(content);
-      const shift = from === undefined ? 0 : from - top;
-      const box = content.parentElement!.getBoundingClientRect();
-      if (Math.abs(shift) > 1 && box.bottom > 0 && box.top < window.innerHeight) moved.push([content, shift]);
-    }
-    return moved;
-  }
-
-  // Each glide's cleanup, so a second switch mid-glide disposes of the first before starting its own.
-  const glideCleanup = new WeakMap<HTMLElement, () => void>();
-  function glide(moved: [HTMLElement, number][]) {
-    for (const [content] of moved) glideCleanup.get(content)?.();
-    for (const [content, shift] of moved) {
-      content.style.transition = 'none';
-      content.style.translate = `0 ${shift}px`;
-    }
-    if (!moved.length) return;
-    void document.body.offsetHeight;
-    for (const [content] of moved) {
-      content.style.transition = 'translate 0.32s cubic-bezier(0.2, 0.7, 0.2, 1)';
-      content.style.translate = '0 0';
-      // Ended or cancelled (a rebuild, levelling turned off): either way the inline styles go.
-      const done = (e?: Event) => {
-        if (glideCleanup.get(content) !== done) return;
-        // A cancel queued by the glide this one replaced arrives late: ignore it while this one still runs.
-        if (e?.type === 'transitioncancel' && content.getAnimations().some(a => a.playState === 'running')) return;
-        glideCleanup.delete(content);
-        content.style.removeProperty('transition');
-        content.style.removeProperty('translate');
-        content.removeEventListener('transitionend', done);
-        content.removeEventListener('transitioncancel', done);
-      };
-      glideCleanup.set(content, done);
-      content.addEventListener('transitionend', done);
-      content.addEventListener('transitioncancel', done);
-    }
-  }
-
-  // Keyboard focus moving into a follower's clipped text (arrowing through the Greek, tabbing to a footnote) makes
-  // that column lead, as a click does, so the focused thing is on screen.
-  function revealFocus(e: FocusEvent) {
-    const el = e.target instanceof HTMLElement ? e.target : null;
-    const follower = el?.closest<HTMLElement>('.lc-follower');
-    // Keyboard focus only: moving a control under a mouse press would lose its click.
-    if (!el || !follower || !el.matches(':focus-visible')) return;
-    const box = follower.getBoundingClientRect(), r = el.getBoundingClientRect();
-    if (r.top >= box.top && r.bottom <= box.bottom) return;
-    setLevelLead(follower.classList.contains('greek-col'), () => el.getBoundingClientRect().top);
-    el.scrollIntoView({ block: 'nearest' });
-  }
-
-  function setLevelLead(greek: boolean, pointY: () => number) {
-    if (!leveledRows.length || greek === greekLeads) return;
-    const startY = pointY();
-    const before = levelContents();
-    suppressArmUntil = Date.now() + 500;
-    greekLeads = greek;
-    setupColumns(true);
-    restorePlace(pointY, startY);
-    const moved = glideShifts(before);
-    if (reflowPoint) reflowPoint = { pointY, startY };
-    else playLevelAnimation();
-    glide(moved);
-  }
-
-  function onEnglishClick(e: MouseEvent) {
-    if (!leveledRows.length || !greekLeads || !(e.target instanceof Element)) return;
-    if (e.target.closest('button, a, [role="button"], [role="link"]') || window.getSelection()?.isCollapsed === false) return;
-    const column = e.target.closest<HTMLElement>('.seg-row > .english-col');
-    if (!column) return;
-    const { clientX, clientY } = e;
-    const position = document.caretPositionFromPoint?.(clientX, clientY);
-    const range = position ? document.createRange() : document.caretRangeFromPoint?.(clientX, clientY);
-    if (position && range) {
-      range.setStart(position.offsetNode, position.offset);
-      range.collapse(true);
-    }
-    if (range && column.contains(range.startContainer) && range.getBoundingClientRect().height) {
-      setLevelLead(false, () => range.getBoundingClientRect().top);
-    } else {
-      const content = column.firstElementChild!;
-      const pointTop = () => content.getBoundingClientRect().height
-        ? content.getBoundingClientRect().top : column.getBoundingClientRect().top;
-      const offset = clientY - pointTop();
-      setLevelLead(false, () => pointTop() + offset);
-    }
-  }
-
   // Capture before changing popup, then compensate as its width change
   // reflows the text. Refresh anchors again at the end of the transition.
   function pinAcrossReflow(el: HTMLElement | null) {
@@ -2020,9 +1948,7 @@
     const ctrlBottom = b ? readingTop() : document.querySelector('.reader-controls')?.getBoundingClientRect().bottom ?? 0;
     const inset = ctrlBottom + 8;
     const greekVisible = view === 'greek' || view === 'both';
-    // With levelling, the column that leads: the follower's lines move at their own rate.
-    const els = document.querySelectorAll<HTMLElement>(leveledRows.length && !greekLeads ? '.english-col .overlay-prose'
-      : greekVisible ? '.greek-line[id]' : '.segment[id]');
+    const els = document.querySelectorAll<HTMLElement>(greekVisible ? '.greek-line[id]' : '.segment[id]');
     let best: HTMLElement | null = null, bestDiff = Infinity;
     for (const el of els) {
       const diff = Math.abs(el.getBoundingClientRect().top - inset);
@@ -2049,7 +1975,6 @@
     if (!token) return;
     e.stopPropagation();
     const el = e.currentTarget as HTMLElement;
-    setLevelLead(true, () => el.getBoundingClientRect().top);
     const rect = el.getBoundingClientRect();
     // Only the first open reflows the body (adds .word-open); switching words
     // while the sidebar is already open changes nothing about the layout.
@@ -2358,10 +2283,8 @@
     {/if}
   {/snippet}
 
-  <!-- svelte-ignore a11y-click-events-have-key-events a11y-no-noninteractive-element-interactions -->
   <div class="reader-body view-{view} trans-{trans}" role="main"
     bind:this={readerBody}
-    on:click={onEnglishClick}
     class:b-text={b}
     class:full-greek={b && fullGreek && fullGreekFits && !runningGreek}
     class:running-greek={b && runningGreek}
