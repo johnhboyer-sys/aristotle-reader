@@ -1,12 +1,12 @@
 # Handoff — commentary layer (design, texts and translations)
 
-Track: the commentary layer's design and its sources (plan in `docs/commentary-layer-plan.md`, data model in `docs/commentary-layer-decisions.md`). Branch `claude/charming-pasteur-j0kmh9` (worktree `.claude/worktrees/commentary`); commit and push there only. Last session 2026-12-02 to 12-05.
+Track: the commentary layer's design and its sources (plan in `docs/commentary-layer-plan.md`, data model in `docs/commentary-layer-decisions.md`). Branch `claude/charming-pasteur-j0kmh9` (worktree `.claude/worktrees/commentary`); commit and push there only. Last session 2026-12-02 to 12-05 (ended 12-05 evening; John continues in a fresh session).
 
 ## Where it stands
 
 - **Mock-ups only.** Nothing of the commentary layer is in `app/`. John: finish the mock-ups, then build in a fresh session (memory: commentary-one-at-a-time).
-- **The book view (D)** is `docs/mockups/2026-11-30-commentary-compare/r11/D/` (README in the mockup folder; design log in `r11/D/NOTES.md`; data log in `data/CHANGES.md`). Published privately at https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3, version 48. Build: `python3 bundle.py r11` in the mockup folder, then publish `publish/index.html` with `compare.html`, `commentary.js` and `lens.js` to that URL (root = the mockup folder). John's threads are on the same artifact, reachable as https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8; watch it (ArtifactComments, action watch) and reply in the threads.
-- **Checks**: `node accept2.js r11 [regex]` in the mockup folder (Playwright; `npx playwright install chromium` if the browser cache was cleared). Every D check passes. B's fail, by design: B waits.
+- **The book view (D)** is `docs/mockups/2026-11-30-commentary-compare/r11/D/` (README in the mockup folder; design log in `r11/D/NOTES.md`; data log in `data/CHANGES.md`). Published privately at https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3, version 48 (version id 1796485390-b5d2). Build: `python3 bundle.py r11` in the mockup folder, then `publish_files` (patch mode, after `list_files`) of whichever of `publish/`'s six files changed: index.html, compare.html, commentary.js, lens.js, commentary-2-16.js, lectures.js. Compare `shasum -a 256 publish/*` with `list_files` to see which. John's threads are on the same artifact, reachable as https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8; watch it (ArtifactComments, action watch) and reply in the threads.
+- **Checks**: `node accept2.js r11 [regex]` in the mockup folder (Playwright; `npx playwright install chromium` if the browser cache was cleared). B's fail, by design: B waits. **Not run since the 12-05 changes** (the lecture rail in D, lect. 16, the phone path marks); John stopped the run at wrap-up. Run the D checks first thing; some may need updating for the new contents list. Screenshots at 1440 and 390 showed no console errors after each change.
 - **Texts held for De anima 402a1–403a2**: Themistius (paraphrase, CAG V.3 1,11–5,30, 21 parts), Philoponus (CAG XV 21,8–44,17, 27 notes), Simplicius (CAG XI 6,18–15,23, 22 notes), Sophonias (CAG XXIII.1 3,11–7,14, 19 parts; new 2026-12-03), all whole, Greek from the TLG through the Diogenes export (`tools/tlg_notes.py`; raw TLG stays out of the repo), English an AI draft by Opus agents, read against the Greek by Grok, each finding checked against the Greek and logged. These are every De anima commentary the TLG holds. Aquinas: lectio 1 in the reader, Latin (CT) beside Foster–Humphries.
 - **Aquinas whole**: `sources/aquinas-da/` holds the Corpus Thomisticum Latin and Isidore's Foster–Humphries for all 874 of Pirotta's paragraphs, joined in `aquinas-de-anima.json` (README there: how they were matched; Kenny's numbering slips; CT's text is Marietti, ed. Pirotta, Turin 1959).
 - **Aquinas's division of the whole work**: `sources/aquinas-da/division/` (README there). Built by three Opus agents (one a book), joined by Aquinas's own words (n. 31, 309, 350), read part by part by Grok, findings applied or declined in `FIXES.md`. That first build is superseded by the Berquist redraw in `division/berquist/` (see Waiting).
@@ -21,6 +21,13 @@ Track: the commentary layer's design and its sources (plan in `docs/commentary-l
 - The comparison view (B) can wait.
 - The paraphrasers (Themistius, Sophonias) have parts of ours, tied to the lines they paraphrase; a part keeps its true range even where they take Aristotle out of order.
 - Only references that are named or quoted, with the passage found, are marked; De anima quotations from beyond the note's own lemma are marked.
+
+## Done 12-05, late (from John's threads and chat; D is at version 48)
+
+- The "Lect. N" label in D's contents is 17px (was 13), on desktop and in the phone sheet.
+- **Phone only (≤900px):** every division heading in the text carries its whole path in small grey type ("3. a. i. The way of defining it"), with the same marks as the contents (1. a. i. (1) (a) (i) 1) a) i)), and no indent. The Bekker range goes on its own line under the heading; for a leaf, the n. link stays beside the heading and the red range goes underneath. Both "Whole passage first" and "Section in view". The deepest path in lect. 16 ("1. a. i. (1) (a) (ii) 2) a)") fits on a 390px line. Desktop is unchanged. I offered the paths on desktop too; no answer yet. John's idea, so a hypothesis: ask how it reads on his phone.
+- This may settle **depth ruling 2** (below): paths in place of the indent. Put it to him that way.
+- The AI translation note now reads: "A draft, translated from the Greek by Claude Opus 5.5 and checked against the Greek by Grok. The published translations are under copyright." (CHANGES.md and commit messages: the Opus agents ran in Opus 5.5 sessions; all four commentators were read by Grok. The Grok version is not recorded.)
 
 ## Waiting on John
 

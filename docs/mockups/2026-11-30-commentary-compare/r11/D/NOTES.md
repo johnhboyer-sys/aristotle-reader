@@ -142,3 +142,9 @@ Owner, on Philoponus at 402b9–16 ("a bit much"), after seven pictures (https:/
 
 - "Whole passage first" (https://claude.ai/artifact/7RUFvgsWHsWDqBgnwxV9fK): Greek · Latin · Both · English under every section was "too much"; the passage head stays pinned under the top bar while the passage scrolls instead, the switch at its right end (laptop; on a phone the switch is in the Aa sheet and the head does not pin). Its copy "The text this lecture treats · De an. 402a1–403a2, set out in Aquinas's division" is now "Aristotle · De an. 402a1–403a2" ("Good"). A section's "n. 7" sits by its heading, no longer pushed to the far end of the row. New check D-F20, failed on the old page first.
 - Credits: the Latin column head and the contents give the edition, "Marietti, ed. Pirotta (1959)" (`AQ_ED`; data/CHANGES.md), with "Latin:" not "Latin from"; translators carry the year of first publication: Smith (1931), Wallace (1882), Foster–Humphries (1951). D-F19 rewritten to say so, failed on the old page first.
+
+## 2026-12-05, owner's comments and chat on the lecture rail in D
+
+- Contents: the "Lect. N" label at 17px (was 13px), desktop and phone sheet (thread a621a949: "needs to be bigger").
+- Phone (≤900px): each division heading carries its whole path, `pathMark` (`.pm`, the rail's marks joined: "3. a. i."), in place of the indent; `.wsub` and `.wsec-h` lose their padding. The Bekker range goes under the heading (`.bk` as a block; in `.wsec-h` it is ordered last at full width). From John's chat: "having the level heading like I. A. i. 2. before description so we don't have to indent", then "put bekker under description". Desktop unchanged.
+- The AI translation note (`AI_NOTE`) shortened and the model named (thread 62a71207: "Wordy and awkward. Mention model").
