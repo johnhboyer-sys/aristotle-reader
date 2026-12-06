@@ -7,6 +7,8 @@
 // nm-links | nm-w2w | nm-wbw | nm-linked   the name, in the Aa row
 // an-none | an-dot | an-aa | an-title     telling returning readers
 // edge-none | edge-mark                   an arrow at the column's edge when the lit words are off screen
+// lv-none | lv-prop-{g,e,click} | lv-link-{g,e,click}   level columns with word links off (their own page): as now,
+//                                          in plain proportion within each chapter, or by the links; Greek, English, or the clicked language leads
 // sync-g | sync-e                         the columns kept level: one leads, the other slides so partners face each other
 // dk-hover | dk-two                       desktop: pointing lights; a click opens the dictionary (and holds the light),
 //                                          or the first click holds the light and a second opens the dictionary (as the phone)
@@ -14,7 +16,7 @@
 const V = location.hash.slice(1) || 'ctl-none';
 const SHOT = V.startsWith('shot');      // the explainer's screenshots: on, no rings, no label in the heading
 if (SHOT) document.documentElement.classList.add('wl-shot');
-const R2 = /^(nm|an|edge|dk|sync)-/.test(V) || SHOT;
+const R2 = /^(nm|an|edge|dk|sync|lv)-/.test(V) || SHOT;
 const ctl = V.startsWith('ctl-') ? V.slice(4) : R2 ? 'aa' : 'none';
 const eng = V === 'eng-lit' ? 'lit' : 'all';
 const tap = V.startsWith('tap-') ? V.slice(4) : null;
@@ -28,8 +30,9 @@ const edge = V === 'edge-mark' || V === 'shot-edge' || V.startsWith('dk-') || V.
 const clickOnly = false;                 // 'a click does both' was struck by John, 2026-12-05 20:04
 const two = tap === 'two' || V === 'dk-two' || V.startsWith('sync-');
 // Level columns: which language leads. sync-click and the desktop-click options: the language last clicked leads (John 20:40).
-let SYNC = V === 'sync-g' || V === 'sync-click' || V.startsWith('dk-') ? 'g' : V === 'sync-e' ? 'e' : null;
-const LEAD_CLICK = V === 'sync-click' || V.startsWith('dk-');
+const LV = V.startsWith('lv-') && V !== 'lv-none', PROP = V.startsWith('lv-prop');
+let SYNC = V === 'sync-g' || V === 'sync-click' || V.startsWith('dk-') || (LV && !V.endsWith('-e')) ? 'g' : V === 'sync-e' || (LV && V.endsWith('-e')) ? 'e' : null;
+const LEAD_CLICK = V === 'sync-click' || V.startsWith('dk-') || (LV && V.endsWith('-click'));
 
 // --- chrome for the option ------------------------------------------------------------------
 const head = document.querySelector('.b-bk-s');
@@ -249,7 +252,7 @@ function syncSetup() {
     const pts = [];
     const Q = new URLSearchParams(location.search), every = +(Q.get('every') || 1), noise = +(Q.get('noise') || 0), sent = Q.has('sent');
     let ui = 0;
-    for (const u of (sent ? [] : D.align[c])) {     // ?every=n keeps one unit in n; ?noise=p moves a share p of anchors to a random English word
+    for (const u of (sent || PROP ? [] : D.align[c])) {   // PROP: no anchors inside the chapter, plain proportion     // ?every=n keeps one unit in n; ?noise=p moves a share p of anchors to a random English word
       if (!u.lit.length || !u.t.length) continue;
       if (ui++ % every) continue;
       if (noise && Math.random() < noise) { const ws = Object.keys(wordAt).filter(k => k.startsWith(c + ':')); u.__fake = u.__fake ?? +ws[Math.floor(Math.random() * ws.length)].split(':')[1]; }
@@ -330,7 +333,7 @@ Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r =
   if (SYNC) document.fonts.ready.then(syncSetup);
   window.__D = D; window.__level = () => level.map(l => l.anchors.length);
   window.__unit = t => { const u = unitFor(t); return u ? u.lit.map(w => wordAt[u.c + ':' + w]).filter(Boolean) : null; };   // for the measuring script
-  if (V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-') || V === 'shot-edge') {   // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
+  if (V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-') || V.startsWith('lv-') || V === 'shot-edge') {   // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
     const el = tokAt['6:386']; scrollTo(0, el.getBoundingClientRect().top + scrollY - 170);
     show(unitFor(el), el); return;
   }

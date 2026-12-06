@@ -81,4 +81,13 @@ assert "<script" not in a, "about: a live script survived"
 (OUT / "align.json").write_text(json.dumps(data, separators=(",", ":")))
 (OUT / "lex.json").write_text(json.dumps(lex, ensure_ascii=False, separators=(",", ":")))
 for f in ("reader.js", "work.js", "index.html"): (OUT / f).write_text((HERE / f).read_text())
+# The level-columns page (its own artifact, 2026-12-05): the same flip page and reader, its own questions.
+import re as _re
+_flip = (HERE / "index.html").read_text()
+_q = _re.search(r"const Q = \[\n.*?\n\];", _flip, _re.S)
+assert _q, "flip page questions not found"
+_flip = _flip.replace(_q.group(0), (HERE / "level-questions.js").read_text().strip())
+_flip = _flip.replace("<title>Word Links Placement</title>", "<title>Level Columns</title>").replace("<h1>Word links on the site</h1>", "<h1>Greek and English kept level</h1>")
+assert "Level Columns" in _flip and "lv-none" in _flip
+(OUT / "level-index.html").write_text(_flip)
 print(f"reader.html {len(r) // 1024} KB, work.html {len(w) // 1024} KB, align.json {(OUT / 'align.json').stat().st_size // 1024} KB")
