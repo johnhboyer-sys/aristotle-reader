@@ -45,3 +45,14 @@ Nothing here is built. The reader lives in `shared/components/Reader.svelte`; bo
 - Marking: which of the mock-up options, and whether Loose and Supplied English show at all (Literal only is the plainest).
 - Phone: is lighting the English together with the dictionary popup right, or should the hover be its own mode?
 - Scope of the first release: Book I alone, or wait for more books.
+
+## 6. Placement, ruled by John 2026-12-05
+
+From his taps on https://claude.ai/artifact/2yaHmevziZ1sqkAEeDRtYF (snapshot `production/site-design/rulings-1.json`; options built by `production/site-design/build.py`):
+
+- **Switch:** in the Aa panel, an On/Off row under the reading view; on by default. No control in the head bar.
+- **"Experimental" label:** in the translation menu only, a line under each translation that has links. Nothing in the book heading.
+- **Work page:** a note beside that translation in "Open Greek and English with".
+- **English lit:** all three kinds (Literal filled, Loose underlined, Supplied dashed).
+- **Phone (tap):** the first tap on a Greek word lights the English; tapping the same word again opens the dictionary. This supersedes §3's "tap lights the English with the popup open": in landscape the panel covers the whole English column. Open point: whether the dictionary goes back to one tap when the switch is Off (the natural reading).
+- **Name:** open. "Words linked" was the page's placeholder; John doubts it. Candidates: word by word, aligned, matched words, paired words, word links.
