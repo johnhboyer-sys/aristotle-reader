@@ -174,8 +174,10 @@ export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElemen
     // The shorthand resets the timeline, so assign it afterwards.
     content.style.setProperty('animation-timeline', 'scroll(root block)');
     content.style.setProperty('animation-range', `${lo}px ${hi}px`);
-    follower.style.removeProperty('--lc-y');
   });
+  // The script's values stay underneath: a new animation is not applied until the browser starts it, and the frame
+  // before that would otherwise show the column unslid (Chromium, measured on a lead switch).
+  updateLevel(rows);
   return sheet;
 }
 

@@ -1159,7 +1159,8 @@ describe('Reader level columns', () => {
       expect(sheet?.textContent).toContain(`@keyframes ${sheet?.id}-0`);
       expect(englishContent.style.getPropertyValue('animation-timeline')).toBe('scroll(root block)');
       expect(englishContent.style.getPropertyValue('animation-range')).toBe('0px 500px');
-      expect(english.style.getPropertyValue('--lc-y')).toBe('');
+      // the script's value underneath, for the frame before the animation starts
+      expect(english.style.getPropertyValue('--lc-y')).toMatch(/px$/);
     } else {
       expect(sheet).toBeNull();
       expect(english.style.getPropertyValue('--lc-y')).not.toBe('');
@@ -1173,7 +1174,8 @@ describe('Reader level columns', () => {
     if (supportsTimeline) {
       expect(document.head.querySelector('style[id^="reader-level-"]')).toBe(sheet);
       expect(greekContent.style.getPropertyValue('animation-range')).toBe('0px 600px');
-      expect(greek.style.getPropertyValue('--lc-y')).toBe('');
+      // the script's value underneath, for the frame before the animation starts
+      expect(greek.style.getPropertyValue('--lc-y')).toMatch(/px$/);
     } else {
       expect(greek.style.getPropertyValue('--lc-y')).not.toBe('');
     }

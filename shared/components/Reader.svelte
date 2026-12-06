@@ -1751,15 +1751,64 @@
     }
   }
 
+  // After a lead switch the clicked point stays put but the other column takes a new place: start each column on
+  // screen where it was and let it glide to the new place. `translate` adds to the slide's `transform`, and both run
+  // on the compositor.
+  function levelContents() {
+    const tops = new Map<HTMLElement, number>();
+    for (const { lead, follower } of leveledRows) {
+      for (const column of [lead, follower]) {
+        const content = column.querySelector<HTMLElement>(':scope > .lc-content');
+        const top = content?.getBoundingClientRect().top;
+        if (content && top !== undefined) tops.set(content, top);
+      }
+    }
+    return tops;
+  }
+
+  // Measure while the script places the follower: the scroll animation attached next is not applied until the
+  // next style pass, so a measurement after it reads the unslid column.
+  function glideShifts(before: Map<HTMLElement, number>) {
+    const moved: [HTMLElement, number][] = [];
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return moved;
+    for (const [content, top] of levelContents()) {
+      const from = before.get(content);
+      const shift = from === undefined ? 0 : from - top;
+      const box = content.parentElement!.getBoundingClientRect();
+      if (Math.abs(shift) > 1 && box.bottom > 0 && box.top < window.innerHeight) moved.push([content, shift]);
+    }
+    return moved;
+  }
+
+  function glide(moved: [HTMLElement, number][]) {
+    for (const [content, shift] of moved) {
+      content.style.transition = 'none';
+      content.style.translate = `0 ${shift}px`;
+    }
+    if (!moved.length) return;
+    void document.body.offsetHeight;
+    for (const [content] of moved) {
+      content.style.transition = 'translate 0.32s cubic-bezier(0.2, 0.7, 0.2, 1)';
+      content.style.translate = '0 0';
+      content.addEventListener('transitionend', () => {
+        content.style.removeProperty('transition');
+        content.style.removeProperty('translate');
+      }, { once: true });
+    }
+  }
+
   function setLevelLead(greek: boolean, pointY: () => number) {
     if (!leveledRows.length || greek === greekLeads) return;
     const startY = pointY();
+    const before = levelContents();
     suppressArmUntil = Date.now() + 500;
     greekLeads = greek;
     setupColumns(true);
     restorePlace(pointY, startY);
+    const moved = glideShifts(before);
     if (reflowPoint) reflowPoint = { pointY, startY };
     else playLevelAnimation();
+    glide(moved);
   }
 
   function onEnglishClick(e: MouseEvent) {
