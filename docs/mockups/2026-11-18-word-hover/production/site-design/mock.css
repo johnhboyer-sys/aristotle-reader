@@ -36,8 +36,8 @@
 .b-bookh .wl-call { margin-top: 14px; }
 .wl-edge { position: fixed; z-index: 30; min-height: 40px; padding: 0 14px; background: var(--mk-fill); color: var(--ink); border: 1px solid var(--ink);
   font: 500 15px/1 var(--sans, "Sofia Sans", sans-serif); cursor: pointer; box-shadow: 0 6px 20px #0000001f; }
-.wl-wl { display: inline-block; margin: -2px 0 8px; padding: 4px 0; font: 500 13px/1.2 var(--sans, "Sofia Sans", sans-serif); color: var(--ink);
-  text-decoration: underline; text-decoration-color: var(--red-ink); text-underline-offset: 3px; }
+.wl-wl { padding: 10px 4px; margin: -10px -4px -10px 6px; cursor: pointer;   /* a full tap target without moving the row */
+   color: var(--ink); text-decoration: underline; text-decoration-color: var(--red-ink); text-underline-offset: 3px; }
 /* the explainer page */
 .wl-about { max-width: 760px; }
 .wl-about .wl-exp { margin-left: 12px; vertical-align: middle; font: 500 14px/1 var(--sans, "Sofia Sans", sans-serif); color: var(--red-ink); letter-spacing: 0; text-transform: none; }
