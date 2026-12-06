@@ -89,8 +89,11 @@ function render() {
   $('qt').textContent = q.q;
   $('opts').replaceChildren(...q.o.map((o, i) => btn(`<b>${'ABCD'[i]}</b>${o[1]}`, i === k, () => { pick[q.id] = i; render(); }, ruled[q.id] === o[0] ? '<span class="ch">✓</span>' : '')));
   const src = `${q.src || 'reader.html'}#${opt[0]}`;
-  const fr = $('fr');
-  if (fr.dataset.src !== src) { fr.dataset.src = src; fr.src = 'about:blank'; setTimeout(() => { fr.src = src; }, 0); }
+  let fr = $('fr');
+  if (fr.dataset.src !== src) {          // a new frame each time: a change after '#' alone would not reload the page
+    const nf = document.createElement('iframe'); nf.id = 'fr'; nf.title = 'Option'; nf.dataset.src = src; nf.src = src;
+    fr.replaceWith(nf); fr = nf;
+  }
   fr.width = q.w; fr.height = q.h; fr.dataset.w = q.w; fr.dataset.h = q.h; fit();
   $('note').textContent = opt[2];
   const r = ruled[q.id];

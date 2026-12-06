@@ -19,3 +19,6 @@
 .dir-b .b-side.wl-left { right: auto; left: 0; border-left: 0; border-right: 1px solid var(--ink); box-shadow: 14px 0 40px #0000002e; }
 /* work page */
 .wl-w { margin-left: 10px; font: 500 13px/1 var(--sans, "Sofia Sans", sans-serif); color: var(--mid, #5d5c57); }
+/* the ring that shows where an option changes the page (flip page only) */
+.wl-lab { font: inherit; color: inherit; }
+.wl-spot { outline: 2px solid #b42419; outline-offset: 4px; border-radius: 2px; }

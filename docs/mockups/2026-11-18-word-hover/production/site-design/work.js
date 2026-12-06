@@ -2,11 +2,11 @@
 {
 const V = location.hash.slice(1) || 'wk-none';
 const ostwald = [...document.querySelectorAll('.b-edition-row')].find(a => /Ostwald/.test(a.textContent));
-if (V === 'wk-list' && ostwald) ostwald.firstElementChild.insertAdjacentHTML('beforeend', '<small class="wl-w">words linked</small>');
-if (V === 'wk-start') { const p = document.querySelector('.b-reading-mode'); if (p) p.textContent = 'Greek and English · Ostwald · words linked (experimental)'; }
+if (V === 'wk-list' && ostwald) ostwald.firstElementChild.insertAdjacentHTML('beforeend', '<small class="wl-w wl-spot">words linked</small>');
+if (V === 'wk-start') { const p = document.querySelector('.b-reading-mode'); if (p) { p.textContent = 'Greek and English · Ostwald · words linked (experimental)'; p.classList.add('wl-spot'); } }
 if (V === 'wk-fact') {
   const dd = document.querySelector('.b-facts dd');
-  if (dd) dd.insertAdjacentHTML('afterend', '<dt>Words linked</dt><dd>Ostwald (experimental)</dd>');
+  if (dd) dd.insertAdjacentHTML('afterend', '<dt class="wl-spot">Words linked</dt><dd class="wl-spot">Ostwald (experimental)</dd>');
 }
 document.querySelectorAll('[data-books-open]').forEach(b => b.addEventListener('click', () => document.querySelectorAll('details.b-bk').forEach(d => d.open = true)));
 }
