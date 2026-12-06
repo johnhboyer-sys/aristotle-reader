@@ -338,7 +338,7 @@ Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r =
   window.__D = D; window.__ANCH = ANCH; window.__level = () => level.map(l => l.anchors.length);
   window.__unit = t => { const u = unitFor(t); return u ? u.lit.map(w => wordAt[u.c + ':' + w]).filter(Boolean) : null; };   // for the measuring script
   if (V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-') || V.startsWith('lv-') || V === 'shot-edge') {   // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
-    const el = tokAt['6:386']; scrollTo(0, el.getBoundingClientRect().top + scrollY - 170);
+    const el = tokAt['6:386']; if (el && !window.__LV_OTHER) scrollTo(0, el.getBoundingClientRect().top + scrollY - 170);
     show(unitFor(el), el); return;
   }
   if (V === 'shot' || V === 'shot-aa') return;
