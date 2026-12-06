@@ -8,7 +8,8 @@ private folder, outside git). Writes:
                                               commentary: rows {i, book, lecture, ref, la}
   ../aquinas-latin/continuations/<Work>.json  commentary rows by Cajetan, Peter of Auvergne or the
                                               anonymous authors: {i, author, book, lecture, ref, la}
-Text: tags dropped, entities undone, spaces collapsed, NFC. aquinas.cc's footnotes (its own notes,
+Text: tags dropped, entities undone, spaces collapsed, NFC; "etc." spelled out "et cetera" and
+"idest" written "id est" (house style, owner 2026-12-05). aquinas.cc's footnotes (its own notes,
 e.g. "The Leonine edition reads et") are left out. `i` is the row's place in aquinas.cc's work,
 so a row can be found again in the private copy.
 """
@@ -28,7 +29,15 @@ NAMES = {'Peri': 'Int', 'Post': 'APo', 'Phys': 'Phys', 'DeCael': 'Cael', 'DeGen'
 
 def plain(s):
     s = html.unescape(re.sub(r'<[^>]+>', '', s))
-    return unicodedata.normalize('NFC', re.sub(r'\s+', ' ', s)).strip()
+    return unicodedata.normalize('NFC', house(re.sub(r'\s+', ' ', s))).strip()
+
+
+def house(s):
+    """House style for Latin (owner, 2026-12-05): "etc." spelled out, "idest" as two words.
+    "etc." keeps its stop only where the sentence ends there (end of text, or a capital follows)."""
+    s = re.sub(r'\b([Ee])tc\.(?=\s*$|\s+[A-Z])', lambda m: m.group(1) + 't cetera.', s)
+    s = re.sub(r'\b([Ee])tc\.', lambda m: m.group(1) + 't cetera', s)
+    return re.sub(r'\b([Ii])dest\b', lambda m: m.group(1) + 'd est', s)
 
 
 def main():

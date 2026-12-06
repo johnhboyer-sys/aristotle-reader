@@ -26,19 +26,21 @@ Readings: the continuations' Latin is the same text on both sites. Rowan and Lit
 
 ## Aquinas's Latin: aquinas.cc against Corpus Thomisticum (the repo's text)
 
+Rerun after the house-style change (owner, 2026-12-05: "etc." spelled out, "idest" as "id est"; the diff counts those forms as equal).
+
 | Work | Words | Kept | Paragraphs identical / ≤3 / ≥95% / 80–95% / <80% | CT's text |
 |---|---:|---:|---|---|
-| Meta | 261,292 | 100.0% | 2,601 / 59 / 2 / 2 / 0 | Marietti 1950 |
-| Phys | 197,741 | 99.7% | 795 / 350 / 25 / 0 / 0 | Leonine (Turin 1954) |
-| Cael | 108,702 | 99.7% | 416 / 176 / 9 / 0 / 0 | Leonine 1886 |
-| GC | 21,981 | 99.6% | 65 / 51 / 2 / 0 / 0 | Leonine 1886 |
-| Mete | 39,856 | 98.9% | 202 / 2 / 5 / 18 / 0 | Leonine 1886; II.13–15 White 1992 |
-| Pol | 56,531 | 98.5% | not split | adjusted to the Leonine 1971 |
-| EN | 202,612 | 97.5% | 682 / 922 / 291 / 281 / 2 | adjusted to the Leonine 1969 |
-| APo | 87,011 | 96.9% | 67 / 244 / 151 / 128 / 5 | Leonine 1882 |
-| DA | 91,731 | 94.2% | 51 / 251 / 147 / 419 / 6 | Marietti 1959 |
-| Int | 31,859 | 93.4% | 6 / 44 / 51 / 118 / 6 | Leonine (Turin 1955) |
-| Mem | 10,888 | 93.4% | 5 / 23 / 19 / 65 / 0 | Marietti 1949 |
-| Sens | 34,129 | 92.6% | 8 / 57 / 39 / 190 / 3 | Marietti 1949 |
+| Phys | 199,679 | 100.0% | 1,159 / 11 / 0 / 0 / 0 | Leonine (Turin 1954) |
+| Cael | 109,724 | 100.0% | 584 / 16 / 1 / 0 / 0 | Leonine 1886 |
+| GC | 22,282 | 100.0% | 113 / 5 / 0 / 0 / 0 | Leonine 1886 |
+| Meta | 262,278 | 100.0% | 2,606 / 55 / 1 / 2 / 0 | Marietti 1950 |
+| EN | 203,759 | 99.0% | 1,428 / 564 / 102 / 82 / 2 | adjusted to the Leonine 1969 |
+| Pol | 57,010 | 99.0% | not split | adjusted to the Leonine 1971 |
+| Mete | 40,184 | 98.9% | 203 / 1 / 5 / 18 / 0 | Leonine 1886; II.13–15 White 1992 |
+| APo | 88,099 | 97.2% | 77 / 258 / 144 / 113 / 3 | Leonine 1882 |
+| Int | 31,866 | 94.4% | 12 / 54 / 59 / 96 / 4 | Leonine (Turin 1955) |
+| DA | 92,272 | 94.3% | 56 / 259 / 145 / 411 / 3 | Marietti 1959 |
+| Mem | 10,996 | 92.8% | 5 / 22 / 10 / 75 / 0 | Marietti 1949 |
+| Sens | 34,421 | 92.3% | 8 / 61 / 32 / 193 / 3 | Marietti 1949 |
 
-Readings: where both give the same edition, they agree: in Phys nearly every difference is "etc." against "et cetera" (601 of the 612 differing words); in Meta most are word division ("ad invicem", "sibi invicem"). DA, Sens and Mem part where CT has Marietti and aquinas.cc the later Leonine (Gauthier); Int and APo where CT has the old Leonine and aquinas.cc the revised Leonine of 1989. The normalization does not yet treat "etc."/"et cetera" or "id est"/"idest" as equal, so every figure is a little low.
+Readings: where both give the same edition (Phys, Cael, GC, Meta) they agree to within a few words a work; those few words are where one site or the other has a slip. DA, Sens and Mem part where CT has Marietti and aquinas.cc the later Leonine (Gauthier); Int and APo where CT has the old Leonine and aquinas.cc the revised Leonine of 1989.

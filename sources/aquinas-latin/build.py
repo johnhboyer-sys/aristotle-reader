@@ -13,6 +13,7 @@ Each row: {ct_id, cite, loc, head, la}
   head   the headings CT sets above the paragraph since the last one ("Liber 1", "Lectio 1"), if any
   la     the paragraph: tags dropped, entities undone, spaces collapsed. CT leaves a space where a
          lemma's markup ends ("notitiam , idest"); it is dropped, as in ../aquinas-da/build.py.
+         House style: "etc." spelled out "et cetera", "idest" written "id est" (owner, 2026-12-05).
 """
 import html
 import json
@@ -45,7 +46,15 @@ def text(s):
     s = html.unescape(s)
     s = re.sub(r'\s+', ' ', s).strip()
     s = re.sub(r'\s+([,.;:?!])', r'\1', s)
-    return unicodedata.normalize('NFC', s)
+    return unicodedata.normalize('NFC', house(s))
+
+
+def house(s):
+    """House style for Latin (owner, 2026-12-05): "etc." spelled out, "idest" as two words.
+    "etc." keeps its stop only where the sentence ends there (end of text, or a capital follows)."""
+    s = re.sub(r'\b([Ee])tc\.(?=\s*$|\s+[A-Z])', lambda m: m.group(1) + 't cetera.', s)
+    s = re.sub(r'\b([Ee])tc\.', lambda m: m.group(1) + 't cetera', s)
+    return re.sub(r'\b([Ii])dest\b', lambda m: m.group(1) + 'd est', s)
 
 
 def page(name):
