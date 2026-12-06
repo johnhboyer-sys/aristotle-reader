@@ -72,6 +72,10 @@ Not pushed, not deployed: both wait for John's yes.
   0 rows, switch unticked); a Level columns switch in the desktop settings sidebar; fades fall back to --page-bg;
   print rules cover both layouts.
 
+- Gated-text check before the PR (tools/levelsrc.py, against the live public book files): every slot of all 117
+  level files (181 slots) — 100% of its long anchor words are in its own public field; other translations of the
+  same book score 0.57–0.91. No Rackham/Tredennick/Ackrill/Irwin words in the level files.
+
 ## Open / ideas
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
 - Morning report page: docs/level-columns/report/ (template.html + data → index.html); publish after the reviews.
