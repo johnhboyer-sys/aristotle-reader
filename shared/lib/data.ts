@@ -524,7 +524,14 @@ export function fetchLevel(work: string, n: number): Promise<LevelData | null> {
   let hit = levelCache.get(key);
   if (hit) levelCache.delete(key);
   // A failed fetch is not kept, so the next call tries again.
-  else hit = loadLevelFile(work, n).then(data => { if (!data) levelCache.delete(key); return data; });
+  else {
+    const request: Promise<LevelData | null> = loadLevelFile(work, n).then(data => {
+      // Only this request's own entry: a later request for the same book may have replaced it.
+      if (!data && levelCache.get(key) === request) levelCache.delete(key);
+      return data;
+    });
+    hit = request;
+  }
   levelCache.set(key, hit);
   while (levelCache.size > 3) levelCache.delete(levelCache.keys().next().value!);
   return hit;

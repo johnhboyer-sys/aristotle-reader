@@ -445,11 +445,57 @@
 
   // A cited passage still being scrolled to when the anchors arrive (see onMount). The reader taking over drops it.
   let citedJump: HTMLElement | null = null;
-  const dropCitedJump = () => { citedJump = null; };
+  // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
+  // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
+  const dropCitedJump = (e: Event) => {
+    citedJump = null;
+    if ((e.type === 'wheel' || e.type === 'touchstart') && reflowPoint) {
+      cancelAnimationFrame(pinFrame);
+      pinFrame = 0;
+      reflowPoint = null;
+      playLevelAnimation();
+      scheduleEven();
+    }
+  };
+  const takeoverEvents = ['wheel', 'touchstart', 'keydown', 'pointerdown'] as const;
+
+  // Content that changes height after setup (a figure or sidenote rendered late, a web font arriving) leaves the
+  // slide's ends wrong: watch each levelled column's content and rebuild when its height changes.
+  let contentObserver: ResizeObserver | null = null;
+  // Each setup's own baseline: the first report after observe() is the height at setup.
+  const contentHeights = new Map<Element, number>();
+  function watchContent() {
+    if (typeof ResizeObserver === 'undefined') return;
+    contentObserver ??= new ResizeObserver(entries => {
+      let changed = false;
+      for (const entry of entries) {
+        const height = entry.contentRect.height;
+        const before = contentHeights.get(entry.target);
+        contentHeights.set(entry.target, height);
+        if (before !== undefined && Math.abs(height - before) > 1) changed = true;
+      }
+      if (changed) {
+        clearTimeout(levelResizeTimer);
+        levelResizeTimer = setTimeout(scheduleEven, 120);
+      }
+    });
+    contentHeights.clear();
+    for (const { lead, follower } of leveledRows) {
+      for (const column of [lead, follower]) {
+        const content = column.querySelector(':scope > .lc-content');
+        if (content) contentObserver.observe(content);
+      }
+    }
+  }
+
+  // What the current rows were levelled for: a change in any of these makes them stale at once.
+  let leveledFor: unknown[] = [];
 
   function setupColumns(scriptDrive = reflowPoint !== null) {
     if (citedJump && !citedJump.isConnected) citedJump = null;
     const mark = scriptDrive || citedJump ? null : leadMark();
+    // Before clearing: an unlevelled .lc-content has no box, and its size change must not read as new content.
+    contentObserver?.disconnect();
     clearLevel(leveledRows);
     leveledRows = [];
     // Kept whether or not anything levels, so a phone's bars sliding never rebuild (see onLevelResize).
@@ -461,6 +507,8 @@
       // slide in and out, so the slide is not rebuilt mid-scroll.
       leveledRows = setupLevel(readerBody, levelAnchors, greekLeads, levelViewport);
     }
+    leveledFor = [view, levelEnabled, levelAnchors];
+    watchContent();
     if (citedJump && !scriptDrive && leveledRows.length) {
       // The smooth scroll to a cited line aimed at where it was before the rows changed height: land on it now.
       citedJump.scrollIntoView({ behavior: 'auto', block: 'center' });
@@ -504,8 +552,18 @@
   // after full-Greek sizing and chapter number fitting have settled.
   function scheduleEven(..._deps: unknown[]) {
     if (!mounted || evenScheduled) return;
+    // Rows levelled for another view, translation, or setting are cleared at once, not after the scroll.
+    if (leveledRows.length && [view, levelEnabled, levelAnchors].some((x, i) => x !== leveledFor[i])) {
+      contentObserver?.disconnect();
+      clearLevel(leveledRows);
+      leveledRows = [];
+      levelSheet?.remove();
+      levelSheet = null;
+    }
+    const levelApplies = b && levelEnabled && view === 'both' && Array.isArray(levelAnchors);
     const since = performance.now() - lastScrollAt;
-    if (since < 150) {
+    // Only levelling waits for the scroll to pause; everything else lays out at once.
+    if (levelApplies && since < 150) {
       clearTimeout(levelResizeTimer);
       levelResizeTimer = setTimeout(scheduleEven, 160 - since);
       return;
@@ -1117,8 +1175,10 @@
       window.removeEventListener('resize', onResize);
       window.removeEventListener('resize', onLevelResize);
       levelObserver?.disconnect();
+      contentObserver?.disconnect();
       window.removeEventListener('scroll', onLevelScroll);
-      for (const type of ['wheel', 'touchstart', 'keydown'] as const) window.removeEventListener(type, dropCitedJump);
+      for (const type of takeoverEvents) window.removeEventListener(type, dropCitedJump);
+      readerBody?.removeEventListener('focusin', revealFocus);
       if (levelFrame) cancelAnimationFrame(levelFrame);
       if (pinFrame) cancelAnimationFrame(pinFrame);
       if (_onToggleSettings) window.removeEventListener('toggle-settings', _onToggleSettings);
@@ -1739,7 +1799,8 @@
         window.addEventListener('resize', onResize);
         window.addEventListener('resize', onLevelResize);
         window.addEventListener('scroll', onLevelScroll, { passive: true });
-        for (const type of ['wheel', 'touchstart', 'keydown'] as const) window.addEventListener(type, dropCitedJump, { passive: true });
+        for (const type of takeoverEvents) window.addEventListener(type, dropCitedJump, { passive: true });
+        readerBody.addEventListener('focusin', revealFocus);
         document.addEventListener('mouseup', checkCopyBtn);
         document.addEventListener('selectionchange', onSelectionChange);
         updateChapterContext();
@@ -1809,11 +1870,28 @@
     for (const [content] of moved) {
       content.style.transition = 'translate 0.32s cubic-bezier(0.2, 0.7, 0.2, 1)';
       content.style.translate = '0 0';
-      content.addEventListener('transitionend', () => {
+      // Ended or cancelled (a rebuild, levelling turned off): either way the inline styles go.
+      const done = () => {
         content.style.removeProperty('transition');
         content.style.removeProperty('translate');
-      }, { once: true });
+        content.removeEventListener('transitionend', done);
+        content.removeEventListener('transitioncancel', done);
+      };
+      content.addEventListener('transitionend', done);
+      content.addEventListener('transitioncancel', done);
     }
+  }
+
+  // Keyboard focus moving into a follower's clipped text (arrowing through the Greek, tabbing to a footnote) makes
+  // that column lead, as a click does, so the focused thing is on screen.
+  function revealFocus(e: FocusEvent) {
+    const el = e.target instanceof HTMLElement ? e.target : null;
+    const follower = el?.closest<HTMLElement>('.lc-follower');
+    if (!el || !follower) return;
+    const box = follower.getBoundingClientRect(), r = el.getBoundingClientRect();
+    if (r.top >= box.top && r.bottom <= box.bottom) return;
+    setLevelLead(follower.classList.contains('greek-col'), () => el.getBoundingClientRect().top);
+    el.scrollIntoView({ block: 'nearest' });
   }
 
   function setLevelLead(greek: boolean, pointY: () => number) {
