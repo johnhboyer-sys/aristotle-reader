@@ -62,12 +62,13 @@ What CT's slips look like: a wrong letter that makes another word (fundebatur fo
 
 Rowan on Isidore is unchecked OCR: "dear" for "clear", "foes" for "does", "wilt" for "will", "lionor", "inovrr", run-together words, letters for digits in the cross-references ("ig6i" for 1961). The diff only finds slips where aquinas.cc's text differs; the readers saw more nearby ("in.itself"). A word-list sweep of all twelve files, then the 1961 print, should come before Rowan is published.
 
-Held for John (the two readers disagree and nothing in hand settles it; the print should):
-- Meta IX l.4 n.3 "Aliud quod praetermittit est" (aquinas.cc praemittit).
-- Meta XI l.6 n.12 "non possit aliquid moveri secundum quantitatem" (aquinas.cc manere); both copies may also have quantitatem where the argument needs qualitatem.
-- Meta XII l.12 n.25 "Unde supra dixit quod generat mundum ex non ente" (aquinas.cc generant).
-- Pol I l.3 n.1 "alia pars dubitationis habet aliqualiter virtutem" (aquinas.cc veritatem).
-- EN: "circa naturalia" (aquinas.cc universalia): Litzinger's English follows naturalia, so this looks like two printed editions, not a slip.
-- EN: "Circa hoc autem tria facit. Primo ... duabus rationibus" lacks its Secundo and Tertio; aquinas.cc's rows there look rebuilt, so the wording and place need the print.
-- Rowan: "And here is also the problem" (aquinas.cc there).
+Settled from the print the same night (archive.org): the Leonine Ethics (1969, vol. 47, `operaomnia0047thom` and `_o0f2`) and Politics (1971, vol. 48, `operaomnia0048thom`) are open, CT's own bases for those works; the Marietti Metaphysics (1950) is borrow-only, but Rowan translated it, and his English shows what it read. The seven held places:
+- Meta IX l.4 n.3: Rowan "Another qualification which he lays down": praemittit. Applied.
+- Meta XI l.6 n.12: Rowan "no reason why a thing cannot be unchanging as to its quality": manere secundum qualitatem; CT was wrong in both words, aquinas.cc in the second. Applied.
+- Meta XII l.12 n.25: Rowan "he said above that they generate the world": generant. Applied.
+- Pol I l.3 n.1: Leonine "habet aliqualiter ueritatem". Applied.
+- EN: Leonine "circa uniuersalia puta geometriam". Applied.
+- EN "raras autem": the Leonine reads as CT does ("Circa hoc autem tria facit. Primo ostendit propositum duabus rationibus. Quarum..."): no omission; aquinas.cc supplied the division. No change.
+- Rowan: the 1961 print (`AquinasCommentaryOnTheMetaphysics`, Books I–V, open) reads "And there is also the problem". Applied.
+Every applied EN and Pol fix was also sought in the Leonine OCR: each one found there reads as corrected (the rest are lost to OCR breaks, none contradicted).
 The first readers were also unsure at ten more places (Phys, Meta, Mete, EN ×3, Pol ×2, Rowan ×2); see the private verdict files.

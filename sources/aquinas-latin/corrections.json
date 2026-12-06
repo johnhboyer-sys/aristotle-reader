@@ -466,5 +466,50 @@
   "new": "ad haec interimunt",
   "why": "A's own lemma at lib. 2 l. 4 n. 9 reads 'et ad haec interimunt'; the cross-reference should match.",
   "checked": "Moerbeke: \"Et ad haec interimunt\""
+ },
+ {
+  "id": "ct-Meta#27",
+  "work": "Meta",
+  "ct_id": 83388,
+  "old": "Aliud quod praetermittit est",
+  "new": "Aliud quod praemittit est",
+  "why": "\"praetermittit\" (omits) where Aquinas states the point.",
+  "checked": "Rowan 1961 (from Marietti 1950): \"Another qualification which he lays down\" (C 1817)"
+ },
+ {
+  "id": "ct-Meta#32",
+  "work": "Meta",
+  "ct_id": 83807,
+  "old": "non possit aliquid moveri secundum quantitatem",
+  "new": "non possit aliquid manere secundum qualitatem",
+  "why": "Having granted flux in quantity, the point is that a thing can stay the same in quality; aquinas.cc has manere but also quantitatem.",
+  "checked": "Rowan 1961 (from Marietti 1950): \"no reason why a thing cannot be unchanging as to its quality\" (C 2236)"
+ },
+ {
+  "id": "ct-Meta#37",
+  "work": "Meta",
+  "ct_id": 84222,
+  "old": "dixit, quod generat mundum",
+  "new": "dixit, quod generant mundum",
+  "why": "The subject is the plural \"poetae theologi\".",
+  "checked": "Rowan 1961 (from Marietti 1950): \"he said above that they generate the world\" (C 2651)"
+ },
+ {
+  "id": "ct-Pol#46",
+  "work": "Pol",
+  "ct_id": 79121,
+  "old": "habet aliqualiter virtutem",
+  "new": "habet aliqualiter veritatem",
+  "why": "The next lecture opens: the contrary opinion is in some way true.",
+  "checked": "Leonine 1971 (vol. 48, archive.org operaomnia0048thom): \"habet aliqualiter ueritatem\""
+ },
+ {
+  "id": "ct-EN#142",
+  "work": "EN",
+  "ct_id": 73954,
+  "old": "circa naturalia, puta",
+  "new": "circa universalia, puta",
+  "why": "Geometry and metaphysics are about universals, against prudence about singulars.",
+  "checked": "Leonine 1969 (vol. 47, archive.org operaomnia0047thom): \"circa uniuersalia puta geometriam\""
  }
 ]
