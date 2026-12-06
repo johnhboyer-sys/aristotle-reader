@@ -52,13 +52,13 @@ Not pushed, not deployed: both wait for John's yes.
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
 - Morning report page: docs/level-columns/report/ (template.html + data → index.html); publish after the reviews.
 - Rebuild cost: could skip clearLevel when rows and lead are unchanged (saves ~1 layout). Not done: risk > gain.
-- Bekker ticks in the English as anchors where no alignment exists (every public translation already has a level file, so only gap-filling; not measured).
 
 ## Checked, nothing to change
 - Opus over Haiku (John 23:50): already so. No chapter has both; Opus fills every chapter it covers (Organon 517
   merged with Codex, Ethics Ross+Peters 230, Ostwald, Topics/SE, Poetics); Haiku only the rest.
 
 ## Rejected (and why)
+- Bekker ticks as extra anchors: anchors already sit a median 50 px apart (90th 81–106, upright phone, five books), no gap over a screen.
 - Every anchor instead of every second (THIN=1): 0–3 px worse at the median, desktop and phone, scored on all
   anchors. The smoothing, not anchor spacing, sets the error.
 - Looser bend bar near row ends: −2 px error, but 5–12% of frames over the bar.
