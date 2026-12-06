@@ -50,9 +50,10 @@ Nothing here is built. The reader lives in `shared/components/Reader.svelte`; bo
 
 From his taps on https://claude.ai/artifact/2yaHmevziZ1sqkAEeDRtYF (snapshot `production/site-design/rulings-1.json`; options built by `production/site-design/build.py`):
 
-- **Switch:** in the Aa panel, an On/Off row under the reading view; on by default. No control in the head bar.
+- **Switch:** in the Aa panel, an On/Off row under the reading view. **Off by default** on every device (John, 19:41, superseding the page's "on by default"). No control in the head bar.
 - **"Experimental" label:** in the translation menu only, a line under each translation that has links. Nothing in the book heading.
 - **Work page:** a note beside that translation in "Open Greek and English with".
 - **English lit:** all three kinds (Literal filled, Loose underlined, Supplied dashed).
-- **Phone (tap):** the first tap on a Greek word lights the English; tapping the same word again opens the dictionary. This supersedes §3's "tap lights the English with the popup open": in landscape the panel covers the whole English column. Open point: whether the dictionary goes back to one tap when the switch is Off (the natural reading).
-- **Name:** open. "Words linked" was the page's placeholder; John doubts it. Candidates: word by word, aligned, matched words, paired words, word links.
+- **Phone (tap):** the first tap on a Greek word lights the English; tapping the same word again opens the dictionary. This supersedes §3's "tap lights the English with the popup open": in landscape the panel covers the whole English column. **With the switch Off, one tap opens the dictionary, as now** (John, 19:41).
+- **Name:** open. "Words linked" was the page's placeholder; John doubts it. His leaning (19:41): "words aligned" or "word by word alignment"; "experimental" shown wherever the name is.
+- **Under discussion (19:41):** the work-page note links to an explainer page (what it does, the three kinds, the method, screenshots of the review pages, worded so it never implies every chapter was human-checked); a way to tell returning readers once (dot on Aa, a one-time note at Aa, or at the book title).
