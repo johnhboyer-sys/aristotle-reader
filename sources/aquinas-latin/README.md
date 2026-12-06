@@ -27,7 +27,7 @@ CT's text is Busa's Index Thomisticus, converted by program and revised by Alarc
 
 ## What Aquinas did not finish (CT's editor's notes)
 
-The continuations by others are not in CT, and so not here.
+The continuations by others are not in CT. Their Latin, from aquinas.cc, is in `continuations/` (see `../moerbeke/README.md`).
 - Peri hermeneias stops at II, lect. 2; Cajetan finished it.
 - De caelo stops in III (lect. 8); Peter of Auvergne finished it.
 - De generatione stops in I (lect. 17); an unknown author finished it.
