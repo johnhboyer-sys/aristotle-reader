@@ -76,6 +76,15 @@ Not pushed, not deployed: both wait for John's yes.
   level files (181 slots) — 100% of its long anchor words are in its own public field; other translations of the
   same book score 0.57–0.91. No Rackham/Tredennick/Ackrill/Irwin words in the level files.
 
+- Codex desktop review (reviews/codex-2026-12-06-desktop.md) of 9a6e00bd33. Fixed: 3 leadMark keeps the first line
+  below the controls, not the window top; 4 closing the panel checks the word against the controls and its clip,
+  and the fallback takes the leading column; 7 the system motion setting is followed live while nothing is saved,
+  and when storage throws. Tested: 1 desktop saved places with the level file 1.5 s late land within 1 px of
+  levelling off (deskjump.mjs) — does not occur. Accepted: 6 (a Reset within 150 ms of a scroll skips the place
+  correction, as it does to spare a fling). Follow-ups, pre-existing desktop gaps: 2 the desktop's 1.1 s jump
+  verifier ignores a reader who scrolled away and counts lines under the toolbar as visible; 5 the desktop has no
+  keyboard word lookup, so a keyboard reader cannot hand the lead back to the Greek.
+
 ## Open / ideas
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
 - Morning report page: docs/level-columns/report/ (template.html + data → index.html); publish after the reviews.

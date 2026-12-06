@@ -204,6 +204,13 @@
   function levelDefault(): boolean {
     try { return !matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return true; }
   }
+  // The system setting changing while a book is open moves the default, unless the reader has chosen.
+  let motionQuery: MediaQueryList | null = null;
+  function onMotionChange() {
+    let saved: string | null = null;
+    try { saved = localStorage.getItem(LEVEL_KEY); } catch {}
+    if (saved === null) levelEnabled = levelDefault();
+  }
   function saveLevel() {
     try {
       if (levelEnabled === levelDefault()) localStorage.removeItem(LEVEL_KEY);
@@ -437,11 +444,13 @@
   function leadMark() {
     if (!readerBody) return null;
     const lines = [...readerBody.querySelectorAll<HTMLElement>(greekLeads ? '.greek-col [id^="L"]' : '.english-col .overlay-prose')];
+    // The first line below the controls: one behind them is not what the reader is following.
+    const top = readingTop();
     let lo = 0;
     let hi = lines.length;
     while (lo < hi) {
       const mid = (lo + hi) >> 1;
-      if (lines[mid].getBoundingClientRect().bottom <= 0) lo = mid + 1;
+      if (lines[mid].getBoundingClientRect().bottom <= top) lo = mid + 1;
       else hi = mid;
     }
     const el = lines[lo];
@@ -1204,6 +1213,7 @@
       window.removeEventListener('resize', onResize);
       window.removeEventListener('resize', onLevelResize);
       levelObserver?.disconnect();
+      motionQuery?.removeEventListener?.('change', onMotionChange);
       contentObserver?.disconnect();
       clearTimeout(contentTimer);
       window.removeEventListener('scroll', onLevelScroll);
@@ -1675,7 +1685,8 @@
     if (savedColw) { const v = parseFloat(savedColw); if (!isNaN(v)) colScale = v; }
     const savedCite = (() => { try { return localStorage.getItem(CITE_KEY); } catch { return null; } })();
     if (savedCite !== null) citeCopy = savedCite === 'true';
-    try { const saved = localStorage.getItem(LEVEL_KEY); levelEnabled = saved === null ? levelDefault() : saved !== '0'; } catch {}
+    try { const saved = localStorage.getItem(LEVEL_KEY); levelEnabled = saved === null ? levelDefault() : saved !== '0'; } catch { levelEnabled = levelDefault(); }
+    try { motionQuery = matchMedia('(prefers-reduced-motion: reduce)'); motionQuery.addEventListener?.('change', onMotionChange); } catch {}
     if (b) {
       // Mobile emulation can settle after the script's first width read.
       vw = window.innerWidth;
@@ -2009,7 +2020,9 @@
     const ctrlBottom = b ? readingTop() : document.querySelector('.reader-controls')?.getBoundingClientRect().bottom ?? 0;
     const inset = ctrlBottom + 8;
     const greekVisible = view === 'greek' || view === 'both';
-    const els = document.querySelectorAll<HTMLElement>(greekVisible ? '.greek-line[id]' : '.segment[id]');
+    // With levelling, the column that leads: the follower's lines move at their own rate.
+    const els = document.querySelectorAll<HTMLElement>(leveledRows.length && !greekLeads ? '.english-col .overlay-prose'
+      : greekVisible ? '.greek-line[id]' : '.segment[id]');
     let best: HTMLElement | null = null, bestDiff = Infinity;
     for (const el of els) {
       const diff = Math.abs(el.getBoundingClientRect().top - inset);
@@ -2018,9 +2031,13 @@
     return best;
   }
 
+  // On screen below the controls, and inside its column's clip when that column follows.
   function inViewport(el: HTMLElement): boolean {
     const r = el.getBoundingClientRect();
-    return r.bottom > 0 && r.top < window.innerHeight;
+    const clip = el.closest('.lc-follower')?.getBoundingClientRect();
+    const top = Math.max(readingTop(), clip?.top ?? -Infinity);
+    const bottom = Math.min(window.innerHeight, clip?.bottom ?? Infinity);
+    return r.bottom > top && r.top < bottom;
   }
 
   // The word whose click opened the sidebar — pinned again on close so the
