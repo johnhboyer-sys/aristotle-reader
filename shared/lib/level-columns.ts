@@ -56,6 +56,7 @@ export const READ = 0.36;
 export interface View {
   viewport: number;   // screen height, px
   maxScroll: number;  // the page's largest scroll position, px
+  inset?: number;     // px: the controls over the top of the screen, where they stay put
 }
 
 // A smooth minimum: min(a, b) with the corner rounded over width k.
@@ -125,6 +126,11 @@ export const SMOOTH = 700;      // px: the shortest wavelength the slide keeps w
 // fling’s own slowing.
 export const BEND = 0.03;
 export const TOLERANCE = 0.05;  // px: how far the keyframes may stray from the smooth curve
+// Screens: how gently the reading line, in each row, turns from the row's top to the reading line and from there to
+// the row's bottom (below).
+export const ROW_RAMP = 0.25;
+// px: the shortest wavelength the slide keeps where the box's edges hold it (below).
+export const KEEP = 1000;
 
 // The follower's offset as a function of scroll position. Exactly level at the reading line, the offset is
 // y − f(y), y being the lead position at the reading line and f the anchors' map. That target bends sharply at
@@ -133,6 +139,11 @@ export const TOLERANCE = 0.05;  // px: how far the keyframes may stray from the 
 // with λ stiffened, round by round, around every bend sharper than BEND. Outside the row the offset is fixed: 0
 // until the reading point reaches the row (the follower's start stays in view) and height − followerHeight once it
 // has passed (its end does).
+//
+// The follower is the shorter column, and two things must never show on screen: a gap, where it ends short of its
+// row's part on screen, and text cut off at an edge of its box that is on screen. So, in a row, the reading line runs
+// from the row's top, as that leaves the screen, to its bottom, as that comes on, as it does on the page; and the
+// curve is then fitted, as smoothly as it can be, within the offsets that show neither (keepInView).
 export function levelCurve(row: RowGeometry, view: View, smooth = SMOOTH): Curve {
   const { top, height, followerHeight, anchors } = row;
   const lo = Math.max(0, top - view.viewport);
@@ -146,7 +157,14 @@ export function levelCurve(row: RowGeometry, view: View, smooth = SMOOTH): Curve
   let i1 = -1;
   for (let i = 0; i < n; i++) {
     s[i] = lo + (hi - lo) * i / (n - 1);
-    const y = readingPoint(s[i], view) - top;
+    let y = readingPoint(s[i], view) - top;
+    if (end >= 0) {
+      // As on the page (readingPoint), at twice the scroll's speed: 0 as the row's top leaves the screen, the row's
+      // height as its bottom comes on.
+      const u = s[i] - top + (view.inset ?? 0);
+      const k = view.viewport * ROW_RAMP;
+      y = -softMin(-softMin(y, 2 * u, k), -(2 * (s[i] - top) - height + 2 * view.viewport), k);
+    }
     if (y <= 0) target[i] = 0;
     else if (y >= height) target[i] = end;
     else {
@@ -200,6 +218,7 @@ export function levelCurve(row: RowGeometry, view: View, smooth = SMOOTH): Curve
     if (!sharp) break;
     for (let k = 0; k < n; k++) lambda[k] = Math.min(base * 1e4, lambda[k] * stiffen[k]);
   }
+  if (end >= 0) keepInView(t, s, row, view);
   // Keyframes: the fewest knots whose straight pieces stay within TOLERANCE of the curve.
   const knots = [0];
   let from = 0;
@@ -221,6 +240,92 @@ export function levelCurve(row: RowGeometry, view: View, smooth = SMOOTH): Curve
   }
   if (knots.at(-1) !== n - 1) knots.push(n - 1);
   return { lo, hi, s: knots.map(k => s[k]), t: knots.map(k => Math.round(t[k] * 100) / 100) };
+}
+
+// The offsets, at scroll position `scroll`, that show neither a gap nor text cut off. In row coordinates, with the
+// row on screen from vt (below the controls) to vb:
+//   no gap:          offset ≤ vt and offset ≥ vb − followerHeight
+//   no text cut off: offset ≥ 0 and ≤ height − followerHeight, but only while that edge of the box is on screen:
+//                    past it the bound gives way as fast as the edge leaves (offset ≥ −vt, ≤ end + height − vb)
+// Where the follower is shorter than the row's part on screen, no offset avoids a gap; any from vt to
+// vb − followerHeight leaves the smallest.
+export function inView(scroll: number, row: RowGeometry, view: View): [low: number, high: number] {
+  const { top, height, followerHeight } = row;
+  const end = height - followerHeight;
+  const vt = Math.max(scroll - top + (view.inset ?? 0), 0);
+  const vb = Math.min(scroll - top + view.viewport, height);
+  const fill = vb - followerHeight;
+  const low = Math.max(Math.min(fill, vt), -vt);
+  const high = Math.min(Math.max(fill, vt), end + height - vb);
+  return [low, Math.max(low, high)];
+}
+
+// Fit the curve to the offsets in view: the spline nearest it, of wavelength KEEP, that keeps within them. Each
+// round holds every sample that strays past a bound to it, and lets go of one the fit pulls back inside; then what a
+// finite hold leaves past a bound (a hundredth of a pixel) is cut back.
+function keepInView(t: Float64Array, s: Float64Array, row: RowGeometry, view: View) {
+  const n = t.length;
+  const low = new Float64Array(n);
+  const high = new Float64Array(n);
+  let strays = false;
+  for (let i = 0; i < n; i++) {
+    [low[i], high[i]] = inView(s[i], row, view);
+    if (t[i] < low[i] - 0.01 || t[i] > high[i] + 0.01) strays = true;
+  }
+  if (!strays) return;
+  const mu = (KEEP / (2 * Math.PI * STEP)) ** 4;
+  const hold = mu * 1e4 + 1e6;
+  // The bending term's matrix, μ·ΔᵀΔ: diagonal D, off-diagonals E and F.
+  const D = new Float64Array(n);
+  const E = new Float64Array(n);
+  const F = new Float64Array(n);
+  const stencil = [1, -2, 1];
+  for (let k = 1; k + 1 < n; k++) {
+    for (let a = 0; a < 3; a++) {
+      for (let c = a; c < 3; c++) {
+        const v = mu * stencil[a] * stencil[c];
+        if (c === a) D[k - 1 + a] += v;
+        else if (c === a + 1) E[k - 1 + a] += v;
+        else F[k - 1 + a] += v;
+      }
+    }
+  }
+  const free = Float64Array.from(t);
+  const side = new Int8Array(n);  // +1 held at the upper bound, −1 at the lower
+  let x = free;
+  for (let round = 0; round < 400; round++) {
+    const d = new Float64Array(n);
+    const b = new Float64Array(n);
+    for (let i = 0; i < n; i++) {
+      const w = side[i] ? hold : 0;
+      d[i] = 1 + D[i] + w;
+      b[i] = free[i] + (side[i] > 0 ? w * high[i] : side[i] < 0 ? w * low[i] : 0);
+    }
+    x = solvePenta(d, E, F, b);
+    let changed = false;
+    for (let i = 0; i < n; i++) {
+      if (side[i]) {
+        // The fit's own pull at i, without the hold: let go where it points back inside.
+        let g = (1 + D[i]) * x[i] - free[i];
+        if (i >= 1) g += E[i - 1] * x[i - 1];
+        if (i >= 2) g += F[i - 2] * x[i - 2];
+        if (i + 1 < n) g += E[i] * x[i + 1];
+        if (i + 2 < n) g += F[i] * x[i + 2];
+        if ((side[i] > 0 && g > 1e-6) || (side[i] < 0 && g < -1e-6)) {
+          side[i] = 0;
+          changed = true;
+        }
+      } else if (x[i] > high[i] + 0.01) {
+        side[i] = 1;
+        changed = true;
+      } else if (x[i] < low[i] - 0.01) {
+        side[i] = -1;
+        changed = true;
+      }
+    }
+    if (!changed) break;
+  }
+  for (let i = 0; i < n; i++) t[i] = Math.min(Math.max(x[i], low[i]), high[i]);
 }
 
 // The follower's offset at a scroll position: the curve's straight pieces, as a linear CSS animation plays them.
