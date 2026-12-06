@@ -19,7 +19,8 @@ Not pushed, not deployed: both wait for John's yes.
 | Word distance at reading line, median/90th px (appmeasure.mjs) | — | Pol I desk 19/41 · EN I desk 23/58, phone 22/48 · Cat 18/55 |
 | Cited line landing, levelled vs not (citechk.mjs) | ≤ 10 px | 0–9 px (was up to 4,222) |
 | Frame pacing, 4× CPU slowdown (perf.mjs) | same as off | same |
-| Tests: shared / app | all pass | 2021+6 / 252 |
+| Tests: shared / app | all pass | 2031 / 252 (00:32) |
+| Rebuild cost after a resize, CPU 4× slow (setupcost.mjs) | — | +250–500 ms over the browser's own relayout; ~70 ms unthrottled, mostly 1.5 extra layouts |
 
 ## Fixed
 - Stutter on phone: script-driven slide → scroll-driven CSS animation (compositor thread).
@@ -47,7 +48,11 @@ Not pushed, not deployed: both wait for John's yes.
   for drift between page and data. 8 (rows under 8 px): no such rows (a row is at least a line).
 
 ## Open / ideas
-- Bekker ticks in the English as anchors where no alignment exists.
+- Grok round 2 (fades, glide, round-1 fixes): reviews/grok-2026-12-06-round2.log when done.
+- Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
+- Morning report page: docs/level-columns/report/ (template.html + data → index.html); publish after the reviews.
+- Rebuild cost: could skip clearLevel when rows and lead are unchanged (saves ~1 layout). Not done: risk > gain.
+- Bekker ticks in the English as anchors where no alignment exists (every public translation already has a level file, so only gap-filling; not measured).
 
 ## Checked, nothing to change
 - Opus over Haiku (John 23:50): already so. No chapter has both; Opus fills every chapter it covers (Organon 517
