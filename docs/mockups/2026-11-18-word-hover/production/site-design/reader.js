@@ -147,8 +147,10 @@ function loc(el) {
 }
 let panel = null, panelTok = null;
 // The dictionary narrows the text; the live site keeps the clicked word where it was on the screen, and so does this.
-function keepPlace(el, fn) {
+function keepPlace(el, fn, glide = false) {
   if (!el) return fn();
+  // glide (a lead switch): each column starts where it was and eases to its new place, as the reader's glideShifts
+  const before = new Map(glide ? [...rb.querySelectorAll('.wl-f')].map(f => [f, f.getBoundingClientRect().top]) : []);
   const top = el.getBoundingClientRect().top; fn(); if (SYNC) syncSetup();
   const off = () => el.getBoundingClientRect().top - top;
   if (!SYNC) return scrollBy({ top: off(), behavior: 'instant' });
@@ -159,7 +161,15 @@ function keepPlace(el, fn) {
     const step = d / rate; scrollBy({ top: step, behavior: 'instant' }); syncUpdate();
     const d2 = off(); if (Math.abs(step) > 0.5 && d !== d2) rate = (d - d2) / step; d = d2;
   }
+  const moved = matchMedia('(prefers-reduced-motion: reduce)').matches ? [] : [...before].map(([f, t0]) => [f, t0 - f.getBoundingClientRect().top])
+    .filter(([f, sh]) => { const r = f.parentElement.getBoundingClientRect(); return Math.abs(sh) > 1 && r.bottom > 0 && r.top < innerHeight; });
   if (SD) { jsDrive = false; buildAnim(); }   // the same slide as a function of scroll, so no jump at the hand-back
+  for (const [f, sh] of moved) { f.style.transition = 'none'; f.style.translate = `0 ${sh}px`; }
+  if (moved.length) void document.body.offsetHeight;
+  for (const [f] of moved) {
+    f.style.transition = 'translate 0.32s cubic-bezier(0.2, 0.7, 0.2, 1)'; f.style.translate = '0 0';
+    f.addEventListener('transitionend', () => { f.style.transition = ''; f.style.translate = ''; }, { once: true });
+  }
 }
 function closePanel() { keepPlace(panelTok, () => { panel?.remove(); panel = null; panelTok = null; rb.classList.remove('word-open'); }); }
 function openPanel(el) { keepPlace(el, () => openPanel0(el)); }
@@ -201,7 +211,7 @@ rb.addEventListener('click', ev => {
   const el = target(ev);
   if (LEAD_CLICK && el) {                             // the clicked language leads; the clicked word stays where it is
     const lead = el.classList.contains('tok') ? 'g' : 'e';
-    if (lead !== SYNC) keepPlace(el, () => { SYNC = lead; });
+    if (lead !== SYNC) keepPlace(el, () => { SYNC = lead; }, true);
   }
   if (!tap && !two) {                                  // desktop, model A
     if (!el) { if (clickOnly && !panel) { pinned = null; clear(); } return; }
@@ -305,7 +315,8 @@ function buildAnim() {
     const { lo, hi, frames } = LC.levelKeyframes(s.curve);
     const kf = frames.map(f => `${f.offset.toFixed(6)}%{transform:translateY(${f.translate}px)}`);
     css.push(`@keyframes lc${k}{${kf.join('')}}`);
-    const st = s.inner.style; st.transform = '';
+    // the script's place stays underneath for the frame before the animation starts (as the reader's animateLevel)
+    const st = s.inner.style; st.transform = `translateY(${LC.curveAt(s.curve, scrollY).toFixed(2)}px)`;
     st.animation = `lc${k} linear both`; st.animationTimeline = 'scroll(root block)'; st.animationRange = `${lo}px ${hi}px`;
     // the edge fades, on the same timeline (as the reader's animateLevel)
     const fades = LC.fadeKeyframes(s.curve, s.H, s.FH);
