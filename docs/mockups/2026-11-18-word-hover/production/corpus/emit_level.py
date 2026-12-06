@@ -17,7 +17,7 @@ Anchors are filtered to the longest run increasing in both Greek and English ord
 import json, re, sys, glob, difflib, collections
 from pathlib import Path
 
-H = Path(__file__).parent; PROD = H.parent
+H = Path(__file__).parent; PROD = H.parent; HERE = PROD.parent
 SRC = Path.home() / "Developer/word-hover-cuts/corpus/src-2026-12-05"
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else H / "level"
 THIN = 2
@@ -137,6 +137,13 @@ def parts(pattern):
 for c in sorted(glob.glob(str(H / "cuts/*.json"))):
     st = Path(c).stem; work, _, _, slot = st.split("-", 3)
     take(work, c, parts(str(H / f"out/{st}-p*-claude-haiku-5-5.json")), key_for(work, slot, None), "haiku")
+# Ethics Ostwald I.3-5, Opus v6 alone (the hand-checked chapters: test-i3..5, cut before the production cuts, whose
+# Greek ids add the Bekker page and whose words are the same). Before the merged chapters, so the book keeps their label.
+for n in (3, 4, 5):
+    old = json.load(open(HERE / f"test-i{n}/i{n}.json")); new = PROD / "cuts" / f"en-1-{n}.json"
+    full = {a[0]: b[0] for a, b in zip(old["greek"], json.load(open(new))["greek"])}
+    units = [{**u, "g": [full[g] for g in u["g"] if g in full]} for u in json.load(open(HERE / f"test-i{n}/out6-i{n}-claude-opus-5-5.json"))["units"]]
+    take("EN", new, units, "third", "opus")
 # Ethics Ostwald, Opus with Codex
 for c in sorted(glob.glob(str(PROD / "merged3/en-*.json"))):
     st = Path(c).stem
