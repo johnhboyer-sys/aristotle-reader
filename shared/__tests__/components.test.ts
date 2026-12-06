@@ -1137,7 +1137,7 @@ describe('Reader level columns', () => {
     expectNoLevelling(container);
   });
 
-  it.each([true, false])('switches lead and clears the follower on disable (scroll timeline supported: %s)', async (supportsTimeline) => {
+  it.each([true, false])('the taller column leads, nothing is clipped, and disabling clears it (scroll timeline supported: %s)', async (supportsTimeline) => {
     vi.stubGlobal('CSS', Object.assign(Object.create(CSS), { supports: () => supportsTimeline }));
     vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
       if (this.matches('.greek-col, .greek-col > .lc-content')) return new DOMRect(80, 0, 400, 500);
@@ -1152,35 +1152,25 @@ describe('Reader level columns', () => {
     const container = await mountLevelReader();
     const english = container.querySelector<HTMLElement>('.english-col')!;
     const greek = container.querySelector<HTMLElement>('.greek-col')!;
-    const englishContent = english.querySelector<HTMLElement>('.lc-content')!;
     const greekContent = greek.querySelector<HTMLElement>('.lc-content')!;
-    await vi.waitFor(() => expect(english).toHaveClass('lc-follower'));
-    expect(english).toHaveStyle('--lc-height: 500px');
+    // The English is the taller here: it leads, and the shorter Greek follows in a box as tall as the row.
+    await vi.waitFor(() => expect(greek).toHaveClass('lc-follower'));
+    expect(english).not.toHaveClass('lc-follower');
+    expect(greek).toHaveStyle('--lc-height: 600px');
     const sheet = document.head.querySelector('style[id^="reader-level-"]');
     if (supportsTimeline) {
       expect(sheet?.textContent).toContain(`@keyframes ${sheet?.id}-0`);
-      expect(englishContent.style.getPropertyValue('animation-timeline')).toBe('scroll(root block)');
-      expect(englishContent.style.getPropertyValue('animation-range')).toBe('0px 500px');
-      // the script's value underneath, for the frame before the animation starts
-      expect(english.style.getPropertyValue('--lc-y')).toMatch(/px$/);
-    } else {
-      expect(sheet).toBeNull();
-      expect(english.style.getPropertyValue('--lc-y')).not.toBe('');
-    }
-    await fireEvent.click(english.querySelector('.overlay-prose')!);
-    expect(english).not.toHaveClass('lc-follower');
-    expect(englishContent.style.getPropertyValue('animation')).toBe('');
-    expect(englishContent.style.getPropertyValue('animation-timeline')).toBe('');
-    expect(englishContent.style.getPropertyValue('animation-range')).toBe('');
-    expect(greek).toHaveStyle('--lc-height: 600px');
-    if (supportsTimeline) {
-      expect(document.head.querySelector('style[id^="reader-level-"]')).toBe(sheet);
+      expect(greekContent.style.getPropertyValue('animation-timeline')).toBe('scroll(root block)');
       expect(greekContent.style.getPropertyValue('animation-range')).toBe('0px 600px');
       // the script's value underneath, for the frame before the animation starts
       expect(greek.style.getPropertyValue('--lc-y')).toMatch(/px$/);
     } else {
+      expect(sheet).toBeNull();
       expect(greek.style.getPropertyValue('--lc-y')).not.toBe('');
     }
+    // A click in the English no longer changes anything.
+    await fireEvent.click(english.querySelector('.overlay-prose')!);
+    expect(greek).toHaveClass('lc-follower');
     await fireEvent(window, new CustomEvent('toggle-settings'));
     await fireEvent.click(screen.getByRole('checkbox', { name: 'Level columns' }));
     await vi.waitFor(() => expectNoLevelling(container));
@@ -1234,8 +1224,8 @@ describe('Reader level columns', () => {
     vi.spyOn(Range.prototype, 'getBoundingClientRect').mockReturnValue(new DOMRect(560, 300, 40, 20));
     vi.spyOn(document.documentElement, 'scrollHeight', 'get').mockReturnValue(4000);
     const container = await mountLevelReader(true, false);
-    const english = container.querySelector<HTMLElement>('.english-col')!;
-    await vi.waitFor(() => expect(english).toHaveClass('lc-follower'));
+    const greek = container.querySelector<HTMLElement>('.greek-col')!;
+    await vi.waitFor(() => expect(greek).toHaveClass('lc-follower'));
     const sidebar = document.querySelector<HTMLElement>('.settings-sidebar')!;
     const toggle = within(sidebar).getByRole('checkbox', { name: 'Level columns' });
     expect(toggle).toBeChecked();

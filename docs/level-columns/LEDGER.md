@@ -92,6 +92,27 @@ Not pushed, not deployed: both wait for John's yes.
   earlier sampler that ran before it showed one-frame misses of up to 30 px, which were the sampler's, not the
   page's). Not measurable headless: whether Firefox's compositor scrolls ahead of the script in a fast scroll.
 
+## 12-06 morning: the taller column leads (branch claude/level-columns-longer-leads, after #249 shipped)
+John, on the deployed site: English cut off at a row's bottom on an upright phone, and a gap where the Greek ended
+early. Fix:
+- The taller column of each row leads; the shorter one slides. No text is ever outside the page; clicks no longer
+  change the lead (setLevelLead, the glide, revealFocus removed).
+- The shorter column's box covers its row's part on screen (inView): no avoidable gap, no text cut off at an edge on
+  screen. The control bar counts where it stays put (not on a sideways phone, where it slides away).
+- In each row the reading line runs from the row's top to its bottom, as on the page (ROW_RAMP), so the follower
+  meets its box's ends as they show; then a box-constrained spline (active set, KEEP 1000 px) fits the curve to
+  the bounds. Tried and dropped: hard clamp (jerks near 1), target push-back (never settles: the spline smooths
+  out anything under ~700 px), sticky pins (alignment 90th up to 270), smoothing passes near the bounds.
+- Citations into a sliding column: scrollToPlace solves the scroll from the curve and the applied transform;
+  #hash jumps land again once the rows level (Cat #11a20 had landed at 1,205 px).
+Scores (browser, variants measurement): gaps over 20 px 0 and text cut off 0 in 11 page × screen runs (Cat, EN
+Ostwald, Pol; 390×844, 844×390, 1280×800); facing words median 20–34 px, 90th 53–97 (EN desktop 140: short rows).
+Curve on the fixtures (re-exported under the new lead): worst speed change 0.026 sideways phone; 0.37 at one tight
+row upright (a follower shorter than the screen must hold still); desktop rows of 1.5 screens and more 0.2, shorter
+ones ~0.3, which no gap-free curve beats. Citations land 0–8 px from the unlevelled place (citechk). spacechk,
+growchk, flingchk, deskchk, deskjump, fflag (0.0 px), rmchk (with levelling on) pass. cmpsmooth's compositor runs
+measured nothing (the wheel did not scroll the page headless).
+
 ## Open / ideas
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
 - Morning report page: docs/level-columns/report/ (template.html + data → index.html); publish after the reviews.

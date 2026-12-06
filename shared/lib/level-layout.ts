@@ -51,7 +51,9 @@ function proseNodes(column: HTMLElement): Text[] {
   return nodes;
 }
 
-export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], greekLeads: boolean, viewport: number): LeveledRow[] {
+// In each row the taller column leads, so the page keeps its height; the shorter one slides.
+// `inset`: the controls over the top of the screen, where they stay put.
+export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], viewport: number, inset = 0): LeveledRow[] {
   const chapters = new Map<string, LevelAnchor[]>();
   for (const anchor of anchors) {
     const chapter = anchor[3];
@@ -101,14 +103,15 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], g
       const e = english.getBoundingClientRect();
       // Stacked/hidden columns and DOMs without layout have no geometry to sync.
       if (!g.width || !e.width || !g.height || !e.height || (g.right > e.left && e.right > g.left)) continue;
-      const [lead, follower] = greekLeads ? [greek, english] : [english, greek];
-      candidates.push({ row, lead, follower });
+      candidates.push({ row, greek, english });
     }
   }
   // Set align-self before measuring natural heights so the grid does not
   // stretch the shorter column to the taller one's height.
   for (const { row } of candidates) row.classList.add('lc-row');
-  const measured = candidates.map(({ row, lead, follower }) => {
+  const measured = candidates.map(({ row, greek, english }) => {
+    const greekLeads = greek.getBoundingClientRect().height >= english.getBoundingClientRect().height;
+    const [lead, follower] = greekLeads ? [greek, english] : [english, greek];
     const height = lead.getBoundingClientRect().height;
     const l = lead.firstElementChild!.getBoundingClientRect();
     const f = follower.firstElementChild!.getBoundingClientRect();
@@ -137,7 +140,7 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], g
   }
   // Clipping the followers changes the page's length: measure the tops and the scroll range afterwards.
   const scroll = window.scrollY;
-  const view = { viewport, maxScroll: Math.max(0, document.documentElement.scrollHeight - viewport) };
+  const view = { viewport, maxScroll: Math.max(0, document.documentElement.scrollHeight - viewport), inset };
   // A page that does not scroll cannot slide anything into view: leave it as it was.
   if (view.maxScroll < 1) {
     clearLevel(kept as LeveledRow[]);
@@ -184,6 +187,32 @@ export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElemen
   // before that would otherwise show the column unslid (Chromium, measured on a lead switch).
   updateLevel(rows);
   return sheet;
+}
+
+// The scroll position that puts the top of `el`, a part of a follower, at `y` on screen; null if it is in none. A
+// follower moves at its own rate as the page scrolls, so solve for the place, by halves, from the row's curve: the
+// top on screen is its unslid place, less the scroll, plus the slide, and falls as the scroll grows (the slide never
+// gains on the page).
+export function scrollToPlace(rows: readonly LeveledRow[], el: Element, y: number): number | null {
+  const row = rows.find(({ follower }) => follower.contains(el));
+  if (!row) return null;
+  const scroll = window.scrollY;
+  // The slide applied now: none while setup has yet to place the follower, else the curve's at this scroll.
+  const content = row.follower.querySelector(':scope > .lc-content');
+  const transform = content ? getComputedStyle(content).transform : 'none';
+  const applied = transform && transform !== 'none' ? new DOMMatrixReadOnly(transform).m42 : 0;
+  const unslid = el.getBoundingClientRect().top + scroll - applied;
+  const top = (s: number) => unslid - s + curveAt(row.curve, s);
+  let lo = 0;
+  let hi = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  if (top(lo) <= y) return lo;
+  if (top(hi) >= y) return hi;
+  for (let i = 0; i < 40 && hi - lo > 0.25; i++) {
+    const mid = (lo + hi) / 2;
+    if (top(mid) > y) lo = mid;
+    else hi = mid;
+  }
+  return Math.round((lo + hi) / 2);
 }
 
 export function updateLevel(rows: readonly LeveledRow[]) {

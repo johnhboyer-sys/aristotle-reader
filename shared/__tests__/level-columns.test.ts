@@ -193,3 +193,44 @@ describe('review round 2', () => {
     }
   });
 });
+
+describe.each([0, 60])('the shorter follower covers its row on screen (controls %i px)', inset => {
+  // A row taller than the screen whose follower is shorter, with a stretch where the follower runs well ahead of the
+  // lead: wherever the follower can span the row's part on screen, no gap opens there, and no text is cut off at an
+  // edge of its box that is on screen.
+  const H = 2400, FH = 1500, vh = 800, top = 3000, end = H - FH;
+  const anchors: [number, number][] = [[0, 0], [600, 200], [1200, 900], [1800, 1100], [H, FH]];
+  const view = { viewport: vh, maxScroll: 20000, inset };
+  const curve = levelCurve({ top, height: H, followerHeight: FH, anchors }, view);
+  // what shows on screen at a scroll position for a given offset: the avoidable gap and the text cut off, px
+  const faults = (offset: number, scroll: number) => {
+    const u = scroll - top;
+    const vt = Math.max(u + inset, 0), vb = Math.min(u + vh, H);
+    const gap = Math.max(0, offset - vt) + Math.max(0, vb - (offset + FH));
+    const cut = Math.max(vt === 0 ? -offset : 0, vb === H ? offset - end : 0, 0);
+    return { gap: gap - Math.max(0, (vb - vt) - FH), cut, shown: vb > vt };
+  };
+
+  it('leaves no avoidable gap and cuts no text off on screen', () => {
+    let gap = 0, cut = 0;
+    for (let scroll = curve.lo; scroll <= curve.hi; scroll += 2) {
+      const f = faults(curveAt(curve, scroll), scroll);
+      if (!f.shown) continue;
+      gap = Math.max(gap, f.gap);
+      cut = Math.max(cut, f.cut);
+    }
+    expect(gap).toBeLessThan(2);
+    expect(cut).toBeLessThan(2);
+  });
+
+  it('finds gaps in the plain alignment it improves on (the check can fail)', () => {
+    let gap = 0;
+    for (let scroll = curve.lo; scroll <= curve.hi; scroll += 2) {
+      const y = scroll + vh * READ - top;
+      const offset = y <= 0 ? 0 : y >= H ? end : y - followerAt(y, anchors);
+      const f = faults(offset, scroll);
+      if (f.shown) gap = Math.max(gap, f.gap);
+    }
+    expect(gap).toBeGreaterThan(50);
+  });
+});
