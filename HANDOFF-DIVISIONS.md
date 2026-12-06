@@ -39,6 +39,17 @@ Written 2026-12-06. Branch `claude/charming-pasteur-j0kmh9` (worktree `.claude/w
   - Peri Hermeneias: Cajetan opens II.3 with Aquinas's next announced part, from 2.2.1.
   - Politics: Peter of Auvergne opens IV.1 and VII.1 as Aquinas's 3.1.1 said.
 
+## Also done in the same session (recorded in HANDOFF-COMMENTARY.md, not this track)
+
+- **Rowan's Metaphysics against the print:** Isidore's Rowan, Books I–V, checked against the 1961 print's OCR. 60 slips were fixed, so `sources/aquinas-meta-rowan/corrections.json` now holds 209 corrections.
+- **Held for John:**
+  - Book III §§420–421 repeat §§410–411.
+  - §274's division and §§749–750 are missing.
+  - 19 places show Isidore's text was revised from the 1961 print. That bears on the rights ruling, which covers only 1961.
+- **The 14 other Metaphysics Latin fixes:** Rowan supports 12, 2 are undecidable, and none is contradicted.
+- **Possible CT slip, unchecked against a print:** De sensu I lect. 2 reads "inferiorem", probably for "interiorem".
+- **Details:** `docs/aquinas-commentary/aquinas-cc-diff-2026-12-05.md`, last section.
+
 ## Commands
 
 From `sources/aquinas-divisions/`:
