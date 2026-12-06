@@ -81,7 +81,7 @@ const toks = [...rb.querySelectorAll('.tok')];
 const tokAt = {}, wordAt = {}, unitOfTok = {}, unitsOfWord = {};
 const marked = new Set();
 function mark(el, cls) { if (!el) return; el.classList.add(...cls); marked.add(el); }
-let edgeTargets = [], edgeEl = null;
+let edgeTargets = [], edgeEl = null, litSrc = null;
 function clear() { for (const el of marked) el.classList.remove('mk-lit', 'mk-loose', 'mk-sup', 'mk-src', 'mk-ctx'); marked.clear(); rb.classList.remove('mk-on'); edgeTargets = []; edgeUpdate(); }
 function edgeUpdate() {                  // the arrow at a column's edge, when every lit partner is off screen
   edgeEl?.remove(); edgeEl = null;
@@ -94,7 +94,11 @@ function edgeUpdate() {                  // the arrow at a column's edge, when e
   edgeEl.textContent = (below ? '↓ ' : '↑ ') + edgeTargets.slice(0, 3).map(e => e.textContent).join(' ');
   edgeEl.style.left = (col.left + 24) + 'px';
   if (below) edgeEl.style.bottom = '16px'; else edgeEl.style.top = (top + 12) + 'px';
-  edgeEl.addEventListener('click', () => edgeTargets[0].scrollIntoView({ block: 'center', behavior: 'smooth' }));
+  edgeEl.addEventListener('pointerenter', () => clearTimeout(hoverTimer));
+  edgeEl.addEventListener('click', () => {      // a click holds the light, as a click on the word does, then goes there
+    clearTimeout(hoverTimer); if (litSrc) pinned = litSrc;
+    edgeTargets[0].scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
   document.body.append(edgeEl);
 }
 addEventListener('scroll', edgeUpdate, { passive: true }); addEventListener('resize', edgeUpdate);
@@ -108,6 +112,7 @@ function show(u, srcEl) {
   D.esent[c].forEach((s, w) => { if (es.has(s)) mark(wordAt[c + ':' + w], ['mk-ctx']); });
   rb.classList.add('mk-on');
   if (srcEl) mark(srcEl, ['mk-src', 'mk-ctx']);
+  litSrc = srcEl || null;
   const greekSrc = !srcEl || srcEl.classList.contains('tok');
   edgeTargets = greekSrc ? ['lit', 'loose', 'sup'].flatMap(k => u[k].map(w => wordAt[c + ':' + w])).filter(Boolean)
                          : u.t.map(t => tokAt[c + ':' + t]).filter(Boolean);
@@ -147,11 +152,21 @@ function openPanel(el) {
 
 // --- events --------------------------------------------------------------------------------
 const target = ev => ev.target.closest && ev.target.closest('.tok, .w');
+// While the arrow shows, the light holds until the cursor rests on another word, so the trip to the arrow
+// across other words does not move it (and leaving the text for the arrow does not clear it).
+const HOLD = 450;
+let hoverTimer = null;
 rb.addEventListener('pointerover', ev => {
   if (tap || pinned || ev.pointerType === 'touch') return;
-  const el = target(ev); const u = unitFor(el); if (u) show(u, el);
+  clearTimeout(hoverTimer);
+  const el = target(ev); const u = unitFor(el); if (!u) return;
+  if (edgeEl) hoverTimer = setTimeout(() => show(u, el), HOLD); else show(u, el);
 });
-rb.addEventListener('pointerleave', () => { if (!pinned && !tap) clear(); });
+rb.addEventListener('pointerleave', ev => {
+  clearTimeout(hoverTimer);
+  if (pinned || tap || (edgeEl && ev.relatedTarget === edgeEl)) return;
+  if (edgeEl) hoverTimer = setTimeout(() => { if (!pinned) clear(); }, HOLD); else clear();
+});
 rb.addEventListener('click', ev => {
   const el = target(ev);
   if (!el) { if (!panel) { pinned = null; clear(); } return; }
