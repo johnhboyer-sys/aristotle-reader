@@ -70,3 +70,13 @@ Standing limits: no push, no deploy without John's yes (the push was refused by 
 - f (anchors laid on another translation's text): each chapter's anchors are used only if 60% of their words sit
   within three words of their index. Right translation 95–100%, wrong one 12–20% (tools/trcheck.mjs, five
   books). Rows with no verified pair stay in the normal flow. Word matching folds ’ to '.
+
+### 23:45–00:15
+- Tried a looser bend bar within 500 px of a row's ends (×2, ×3): reading-line error 14/42 → 14/40, but frames over
+  the fling bar rose from under 1% to 5–12%. Rejected. Base smoothing 400/1000 against 700: 400 halves no error
+  and adds keyframes; 1000 trims over-bar frames a little (3.0 → 1.3% at 2000 px/s) and costs 4 px of median error.
+  Kept 700.
+- Test on three real layouts (shared/__tests__/level-columns-smooth.test.ts, fixtures in fixtures/level-geo).
+- NE I.3–5 (Ostwald) had no anchors: the hand-checked chapters never went through the merge. Added from the Opus v6
+  runs (emit_level.py on claude/word-hover-i3-score); all 13 rows of NE I level, 23/58 px desktop, 22/48 phone.
+- Grok 4.7 adversarial review of cbc455b39a..a7b6b91226 running (reviews/grok-2026-12-06.log when done).
