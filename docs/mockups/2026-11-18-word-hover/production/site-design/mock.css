@@ -54,3 +54,8 @@
 .ex-sup { text-decoration: underline dashed var(--mk-gold) 1.5px; text-underline-offset: 4px; }
 @media (max-width: 600px) { .wl-kinds { grid-template-columns: minmax(0, 1fr); gap: 4px; } .wl-kinds dd { margin-bottom: 12px; } }
 .wl-shot .wl-spot { outline: 0; }
+/* level columns: both columns sit at the row's top; the follower is clipped to the lead's height (not at the sides,
+   where line numbers and ticks hang) and its content slides */
+.wl-sync .seg-row > .greek-col, .wl-sync .seg-row > .english-col { align-self: start; }
+.wl-sync .wl-fol { clip-path: inset(0 -6rem 0 -6rem); }
+.wl-sync .wl-f { will-change: transform; }

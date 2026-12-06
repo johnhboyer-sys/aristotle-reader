@@ -7,13 +7,14 @@
 // nm-links | nm-w2w | nm-wbw | nm-linked   the name, in the Aa row
 // an-none | an-dot | an-aa | an-title     telling returning readers
 // edge-none | edge-mark                   an arrow at the column's edge when the lit words are off screen
+// sync-g | sync-e                         the columns kept level: one leads, the other slides so partners face each other
 // dk-hover | dk-two                       desktop: pointing lights; a click opens the dictionary (and holds the light),
 //                                          or the first click holds the light and a second opens the dictionary (as the phone)
 {
 const V = location.hash.slice(1) || 'ctl-none';
 const SHOT = V.startsWith('shot');      // the explainer's screenshots: on, no rings, no label in the heading
 if (SHOT) document.documentElement.classList.add('wl-shot');
-const R2 = /^(nm|an|edge|dk)-/.test(V) || SHOT;
+const R2 = /^(nm|an|edge|dk|sync)-/.test(V) || SHOT;
 const ctl = V.startsWith('ctl-') ? V.slice(4) : R2 ? 'aa' : 'none';
 const eng = V === 'eng-lit' ? 'lit' : 'all';
 const tap = V.startsWith('tap-') ? V.slice(4) : null;
@@ -22,10 +23,11 @@ const rd = document.querySelector('.b-rd');
 let on = true, pinned = null, D = null, LEX = [];
 const NAMES = { links: 'Word links', w2w: 'Word to word', wbw: 'Word by word', linked: 'Linked words', ge: 'Greek–English links', gew: 'Greek–English word links' };
 const NAME = NAMES[V.startsWith('nm-') ? V.slice(3) : 'links'];
-if (R2) on = V.startsWith('edge-') || V.startsWith('dk-') || SHOT;
-const edge = V === 'edge-mark' || V === 'shot-edge' || V.startsWith('dk-');
+if (R2) on = V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-') || SHOT;
+const edge = V === 'edge-mark' || V === 'shot-edge' || V.startsWith('dk-') || V.startsWith('sync-');
 const clickOnly = false;                 // 'a click does both' was struck by John, 2026-12-05 20:04
-const two = tap === 'two' || V === 'dk-two';
+const two = tap === 'two' || V === 'dk-two' || V.startsWith('sync-');
+const SYNC = V === 'sync-g' ? 'g' : V === 'sync-e' ? 'e' : null;
 
 // --- chrome for the option ------------------------------------------------------------------
 const head = document.querySelector('.b-bk-s');
@@ -142,8 +144,15 @@ let panel = null, panelTok = null;
 // The dictionary narrows the text; the live site keeps the clicked word where it was on the screen, and so does this.
 function keepPlace(el, fn) {
   if (!el) return fn();
-  const top = el.getBoundingClientRect().top; fn();
-  scrollBy({ top: el.getBoundingClientRect().top - top, behavior: 'instant' });
+  const top = el.getBoundingClientRect().top; fn(); if (SYNC) syncSetup();
+  const off = () => el.getBoundingClientRect().top - top;
+  if (!SYNC) return scrollBy({ top: off(), behavior: 'instant' });
+  // A word in the sliding column moves at its own rate as the page scrolls; step to it by the secant.
+  let d = off(), rate = 1;
+  for (let i = 0; i < 10 && Math.abs(d) > 0.5; i++) {
+    const step = d / rate; scrollBy({ top: step, behavior: 'instant' }); syncUpdate();
+    const d2 = off(); if (Math.abs(step) > 0.5 && d !== d2) rate = (d - d2) / step; d = d2;
+  }
 }
 function closePanel() { keepPlace(panelTok, () => { panel?.remove(); panel = null; panelTok = null; rb.classList.remove('word-open'); }); }
 function openPanel(el) { keepPlace(el, () => openPanel0(el)); }
@@ -202,6 +211,71 @@ rb.addEventListener('click', ev => {
 });
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { closePanel(); pinned = null; clear(); } });
 
+// --- level columns ------------------------------------------------------------------------
+// One column (the lead) scrolls as the page does. The other is clipped to the lead's height and slid so that, at the
+// reading line, the words facing each other are partners. Anchors: each unit's first Greek token against its first
+// Literal English word, kept where both run forward (longest increasing run), with the chapter's ends pinned.
+const READ = 0.36;
+let level = [];
+function lis(pts) {                      // longest run increasing in both coordinates (pts sorted by the first)
+  const tails = [], prev = new Array(pts.length), idx = [];
+  pts.forEach((p, i) => {
+    let lo = 0, hi = tails.length;
+    while (lo < hi) { const m = (lo + hi) >> 1; if (pts[tails[m]][1] < p[1]) lo = m + 1; else hi = m; }
+    prev[i] = lo ? tails[lo - 1] : -1; tails[lo] = i;
+  });
+  for (let i = tails[tails.length - 1]; i >= 0 && i !== undefined; i = prev[i]) idx.unshift(i);
+  return idx.map(i => pts[i]);
+}
+function syncSetup() {
+  if (!SYNC || !D) return;
+  level = [];
+  rb.classList.add('wl-sync');
+  for (const row of rb.querySelectorAll('.seg-row[data-chapter]')) {
+    const c = row.dataset.chapter, gc = row.querySelector('.greek-col'), ec = row.querySelector('.english-col');
+    if (!D.align[c] || !gc || !ec) continue;
+    const [lead, fol] = SYNC === 'g' ? [gc, ec] : [ec, gc];
+    let inner = fol.querySelector(':scope > .wl-f');
+    if (!inner) { inner = document.createElement('div'); inner.className = 'wl-f'; inner.append(...fol.childNodes); fol.append(inner); fol.classList.add('wl-fol'); }
+    inner.style.transform = ''; fol.style.height = '';
+    const L = lead.getBoundingClientRect(), F = inner.getBoundingClientRect();
+    const pts = [];
+    for (const u of D.align[c]) {
+      if (!u.lit.length || !u.t.length) continue;
+      const g = tokAt[c + ':' + u.t[0]], e = wordAt[c + ':' + u.lit[0]]; if (!g || !e) continue;
+      const gr = g.getBoundingClientRect(), er = e.getBoundingClientRect();
+      const [l, f] = SYNC === 'g' ? [gr, er] : [er, gr];
+      pts.push([l.top + l.height / 2 - L.top, f.top + f.height / 2 - F.top]);
+    }
+    pts.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    const H = L.height, FH = F.height;
+    const run = lis(pts.filter(p => p[0] > 0 && p[0] < H && p[1] > 0 && p[1] < FH));
+    const anchors = [[0, 0]];
+    for (const p of run) if (p[0] > anchors[anchors.length - 1][0] && p[1] > anchors[anchors.length - 1][1]) anchors.push(p);
+    anchors.push([H, FH]);
+    fol.style.height = H + 'px';
+    level.push({ lead, inner, anchors, H });
+  }
+  syncUpdate();
+}
+function syncUpdate() {
+  const vh = innerHeight, R = vh * READ;
+  for (const s of level) {
+    // Over the last screen of a chapter the reading line slides down to the chapter's end, so the follower's last
+    // lines are shown before the next chapter begins, rather than clipped.
+    const top = s.lead.getBoundingClientRect().top, B = top + s.H;
+    const Re = B >= 2 * vh - R ? R : B >= vh ? R + (2 * vh - R - B) : B;
+    const y = Math.max(0, Math.min(s.H, Re - top)), a = s.anchors;
+    let i = 1; while (i < a.length - 1 && a[i][0] < y) i++;
+    const [x0, y0] = a[i - 1], [x1, y1] = a[i], f = y0 + (y1 - y0) * (x1 > x0 ? (y - x0) / (x1 - x0) : 0);
+    s.inner.style.transform = `translateY(${(y - f).toFixed(1)}px)`;
+  }
+}
+if (SYNC) {
+  addEventListener('scroll', syncUpdate, { passive: true });
+  let t = null; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(syncSetup, 120); });
+}
+
 // --- data, then the opening state: τέχνη pinned ("art", with "or applied science" Loose) --------
 Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r => r.json())]).then(([d, lex]) => {
   D = d; LEX = lex;
@@ -233,7 +307,9 @@ Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r =
   const ink = getComputedStyle(rb.querySelector('.overlay-prose') || rb).color;
   document.documentElement.style.setProperty('--mk-ink', ink);
   document.documentElement.style.setProperty('--mk-faded', `color-mix(in srgb, ${ink} 30%, transparent)`);
-  if (V.startsWith('edge-') || V.startsWith('dk-') || V === 'shot-edge') {   // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
+  if (SYNC) document.fonts.ready.then(syncSetup);
+  window.__unit = t => { const u = unitFor(t); return u ? u.lit.map(w => wordAt[u.c + ':' + w]).filter(Boolean) : null; };   // for the measuring script
+  if (V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-') || V === 'shot-edge') {   // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
     const el = tokAt['6:386']; scrollTo(0, el.getBoundingClientRect().top + scrollY - 170);
     show(unitFor(el), el); return;
   }
