@@ -1,0 +1,60 @@
+"""The review page for the drafted divisions: python3 -I page.py -> page/index.html, page/<Work>.json (not tracked).
+
+Each node: [depth, heading, range, bekker, broad, listed, latin, cue, paragraph, unsure]. The range runs from the
+lectio where the part's exposition begins to the lectio of the last paragraph before the next part that is not
+inside it ("Book I, lect. 3–5"; Meteora counts chapters; De sensu and De memoria one tractate each).
+"""
+import json
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+WORKS = [('Int', 'Peri hermeneias'), ('APo', 'Posterior Analytics'), ('Phys', 'Physics'), ('Cael', 'De caelo'),
+         ('GC', 'De generatione'), ('Mete', 'Meteora'), ('Sens', 'De sensu'), ('Mem', 'De memoria'),
+         ('Meta', 'Metaphysics'), ('EN', 'Ethics'), ('Pol', 'Politics')]
+ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']
+
+
+def lect_name(work, lec):
+    if lec == 'pr':
+        return 'Prooemium'
+    b, l = lec.split('.')
+    unit = 'cap.' if work == 'Mete' else 'lect.'
+    return f'{unit} {l}' if work in ('Sens', 'Mem') else f'Book {ROMAN[int(b)]}, {unit} {l}'
+
+
+def span(work, a, b):
+    if a == b:
+        return lect_name(work, a)
+    x, y = lect_name(work, a), lect_name(work, b)
+    if a != 'pr' and b != 'pr' and a.split('.')[0] == b.split('.')[0]:
+        return f"{x}–{y.split(' ')[-1]}"
+    return f'{x} – {y}'
+
+
+def main():
+    (HERE / 'page').mkdir(exist_ok=True)
+    counts = {}
+    for w, _ in WORKS:
+        nodes = json.load(open(HERE / f'{w}.json', encoding='utf-8'))
+        paras = json.load(open(HERE / f'in/{w}.json', encoding='utf-8'))
+        idx = {p['k']: i for i, p in enumerate(paras)}
+        rows = []
+        for i, n in enumerate(nodes):
+            end = len(paras) - 1
+            for m in nodes[i + 1:]:
+                if m['depth'] <= n['depth']:
+                    end = max(idx[n['first']], idx[m['first']] - 1)
+                    break
+            rng = span(w, n['lectio'] if n['lectio'] != 'pr' else 'pr', paras[end]['lectio'])
+            rows.append([n['depth'], n['en'], rng, n.get('from') or '', int(n['broad']), int(bool(n.get('arg'))),
+                         n['la'], n.get('ibi') or '', n['said'], n.get('unsure') or ''])
+        (HERE / f'page/{w}.json').write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        counts[w] = [len(rows), sum(r[4] for r in rows), sum(1 for r in rows if r[9])]
+    html = (HERE / 'page-template.html').read_text(encoding='utf-8')
+    html = html.replace('/*WORKS*/', json.dumps([[w, t, *counts[w]] for w, t in WORKS], ensure_ascii=False))
+    (HERE / 'page/index.html').write_text(html, encoding='utf-8')
+    print(counts)
+
+
+if __name__ == '__main__':
+    main()

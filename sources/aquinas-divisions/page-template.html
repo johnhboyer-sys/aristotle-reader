@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquinas's divisions, drafts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a scholar's working outline, quiet and exact.
+   IDEA: the printed outline at the front of a Dumb Ox volume (Berquist's division), set as a page you can open and close.
+   PICTURE: the outline itself, from the first line: marks I A 1 a i in the rubricator's red.
+   COLOUR and TYPE: white page, black ink, one red for marks and the doubtful; EB Garamond throughout.
+   LAYOUT: works as a row of tabs, one bar of controls, then the outline in one column to 980px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#1b1916,#ece6dc);--mute:light-dark(#5f5850,#a89f92);--rule:light-dark(#e4ded6,#2c2823);--red:light-dark(#a8201a,#e0675c);--hi:light-dark(#f6efe6,#221e1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+main{max-width:980px;margin:0 auto;padding:28px max(4vw,14px) 80px}
+h1{font-size:40px;line-height:1.05;font-weight:500;margin:0 0 6px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 18px}
+.works{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--rule);scrollbar-width:thin}
+.works button{flex:none;font:inherit;background:none;border:0;border-bottom:3px solid transparent;color:var(--mute);padding:10px 12px;min-height:44px;cursor:pointer}
+.works button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--bg);z-index:2}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.seg button,.bar>button{font:inherit;font-size:16px;background:none;border:0;color:var(--ink);padding:8px 12px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--hi);color:var(--red)}
+.bar>button{border:1px solid var(--rule);border-radius:6px}
+input[type=search]{font:inherit;font-size:16px;flex:1 1 180px;min-height:44px;padding:6px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.stat{color:var(--mute);font-size:16px;margin-left:auto}
+#tree{padding-top:6px}
+.r{display:grid;grid-template-columns:30px auto 1fr auto;gap:0 8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--rule)}
+.r.hid{display:none}
+.tw{font:inherit;background:none;border:0;color:var(--mute);width:30px;min-height:30px;cursor:pointer;padding:0;align-self:start}
+.tw:disabled{visibility:hidden}
+.mk{color:var(--red);font-variant-numeric:oldstyle-nums;white-space:nowrap}
+.h{cursor:pointer}
+.r.b>.h{font-weight:600}
+.r.arg>.h{font-style:italic;color:var(--mute)}
+.rg{color:var(--mute);font-size:16px;text-align:right;white-space:nowrap}
+.rg i{font-style:normal;color:var(--ink);opacity:.7;margin-left:6px}
+.dg{color:var(--red);margin-left:4px}
+.det{grid-column:3/5;font-size:17px;margin:6px 0 4px;padding:8px 12px;background:var(--hi);border-radius:6px}
+.det p{margin:0 0 4px}
+.la{font-style:italic;font-feature-settings:"locl" 0}
+.det .k{color:var(--mute)}
+.det .u{color:var(--red)}
+mark{background:none;color:var(--red);text-decoration:underline}
+.empty{color:var(--mute);padding:24px 0}
+@media(max-width:600px){h1{font-size:32px}.r{grid-template-columns:26px auto 1fr}.rg{grid-column:3;text-align:left}.det{grid-column:1/4}.stat{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<main>
+<h1>Aquinas's division of the text</h1>
+<p class="sub">Provisional drafts of eleven commentaries, from the Latin of Corpus Thomisticum. Not yet read.</p>
+<nav class="works" id="works" role="tablist" aria-label="Commentary"></nav>
+<div class="bar">
+  <span class="seg" role="group" aria-label="Depth"><button id="mOut" aria-pressed="true">Outline</button><button id="mAll" aria-pressed="false">Every part</button></span>
+  <button id="open">Open all</button><button id="shut">Close all</button>
+  <input type="search" id="q" placeholder="Find a heading" aria-label="Find a heading">
+  <span class="stat" id="stat"></span>
+</div>
+<div id="tree" aria-live="polite"><p class="empty">Loading…</p></div>
+</main>
+<script>
+{
+const WORKS=/*WORKS*/;
+const MK=[n=>'',n=>roman(n),n=>String.fromCharCode(64+n),n=>n,n=>String.fromCharCode(96+n),n=>romanLow(n),n=>'('+n+')',n=>'('+String.fromCharCode(96+n)+')',n=>'('+romanLow(n)+')',n=>n+')',n=>String.fromCharCode(96+n)+')',n=>romanLow(n)+')'];
+function roman(n){const v=[[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];let s='';for(const[a,b]of v)while(n>=a){s+=b;n-=a}return s}
+function romanLow(n){return roman(n).toLowerCase()}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>esc(s).replace(/_([^_]+)_/g,'<i>$1</i>');
+const tree=document.getElementById('tree'),q=document.getElementById('q'),stat=document.getElementById('stat');
+let rows=[],open=[],mode='out',cache={},work=null,par=[];
+function marks(){const cnt=[];return rows.map((r,i)=>{const d=r[0];cnt.length=d+1;cnt[d]=(cnt[d]||0)+1;if(r[5])return'';const f=MK[d]||(()=>'•');return d?String(f(cnt[d]))+(d<6&&d>0?'.':''):''})}
+function render(){
+  const m=marks();par=[];const st=[];
+  tree.innerHTML=rows.map((r,i)=>{while(st.length&&rows[st[st.length-1]][0]>=r[0])st.pop();par[i]=st.length?st[st.length-1]:-1;st.push(i);
+    const kids=i+1<rows.length&&rows[i+1][0]>r[0];
+    return `<div class="r${r[4]?' b':''}${r[5]?' arg':''}" data-i="${i}" style="padding-left:${Math.min(r[0],12)*(innerWidth<600?10:18)}px"><button class="tw" aria-label="Open or close" ${kids?'':'disabled'}>${open[i]?'▾':'▸'}</button><span class="mk">${m[i]}</span><span class="h" tabindex="0">${fmt(r[1])}${r[9]?'<span class="dg" title="unsure">†</span>':''}</span><span class="rg">${esc(r[2])}${r[3]?'<i>'+esc(r[3])+'</i>':''}</span></div>`}).join('');
+  show();
+}
+function show(){
+  const term=q.value.trim().toLowerCase(),vis=new Array(rows.length).fill(false);
+  if(term){rows.forEach((r,i)=>{if(r[1].toLowerCase().includes(term)){let j=i;while(j>=0&&!vis[j]){vis[j]=true;j=par[j]}}})}
+  else rows.forEach((r,i)=>{const p=par[i];vis[i]=p<0||(vis[p]&&open[p]&&(mode==='all'||r[4]))});
+  let n=0;tree.querySelectorAll('.r').forEach(el=>{const i=+el.dataset.i,v=vis[i];el.classList.toggle('hid',!v);if(v)n++;
+    const h=el.querySelector('.h');h.innerHTML=fmt(rows[i][1]).replace(term?new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'):/$^/,x=>'<mark>'+x+'</mark>')+(rows[i][9]?'<span class="dg" title="unsure">†</span>':'');
+    const t=el.querySelector('.tw');if(!t.disabled)t.textContent=open[i]?'▾':'▸'});
+  const w=WORKS.find(x=>x[0]===work);stat.textContent=`${n} shown · ${w[3]} broad, ${w[2]} parts · ${w[4]} marked †`;
+  tree.querySelector('.empty')?.remove();
+  if(!n)tree.insertAdjacentHTML('beforeend','<p class="empty">No heading matches.</p>');
+}
+function detail(el){const i=+el.dataset.i,r=rows[i],d=el.querySelector('.det');if(d){d.remove();return}
+  el.insertAdjacentHTML('beforeend',`<div class="det"><p class="la" lang="la">${esc(r[6])}</p>${r[7]?`<p><span class="k">ibi</span> <span class="la" lang="la">${esc(r[7])}</span></p>`:''}<p class="k">announced in ${esc(r[8])}${r[3]?' · Bekker '+esc(r[3]):''}</p>${r[9]?`<p class="u">† ${esc(r[9])}</p>`:''}</div>`)}
+tree.addEventListener('click',e=>{const el=e.target.closest('.r');if(!el)return;const i=+el.dataset.i;
+  if(e.target.closest('.tw')){open[i]=!open[i];show()}else if(e.target.closest('.h'))detail(el)});
+tree.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList.contains('h'))detail(e.target.closest('.r'))});
+function setMode(m){mode=m;document.getElementById('mOut').setAttribute('aria-pressed',m==='out');document.getElementById('mAll').setAttribute('aria-pressed',m==='all');show()}
+document.getElementById('mOut').onclick=()=>setMode('out');document.getElementById('mAll').onclick=()=>setMode('all');
+document.getElementById('open').onclick=()=>{open=rows.map(()=>true);show()};
+document.getElementById('shut').onclick=()=>{open=rows.map((r,i)=>r[0]===0);show()};
+q.addEventListener('input',show);
+async function load(w){work=w;document.querySelectorAll('.works button').forEach(b=>b.setAttribute('aria-selected',b.dataset.w===w));
+  if(location.hash.slice(1)!==w)history.replaceState(null,'','#'+w);
+  tree.innerHTML='<p class="empty">Loading…</p>';
+  try{rows=cache[w]||(cache[w]=await (await fetch(w+'.json')).json())}catch(e){tree.innerHTML='<p class="empty">Could not load this work.</p>';return}
+  open=rows.map(r=>r[4]===1);render()}
+document.getElementById('works').innerHTML=WORKS.map(([w,t])=>`<button role="tab" data-w="${w}">${esc(t)}</button>`).join('');
+document.getElementById('works').addEventListener('click',e=>{const b=e.target.closest('button');if(b)load(b.dataset.w)});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h!==work&&WORKS.some(x=>x[0]===h))load(h)});
+const h0=location.hash.slice(1);load(WORKS.some(x=>x[0]===h0)?h0:'Meta');
+}
+</script>
+</body>
+</html>
