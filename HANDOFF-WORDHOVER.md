@@ -43,7 +43,65 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
 - **Git (2026-12-02):** `claude/word-hover-i3-score`, pushed 2026-11-30 (no PR). Prompts with translation text (`production/judge/*.txt`) and run logs (`production/codex-logs/`) are gitignored. Every local-only file (682) is backed up in `~/Developer/word-hover-cuts/worktree-2026-11-30/` at its worktree path. The worktree is back at `.claude/worktrees/word-hover-i3` with those files restored; if it is removed again, check out the branch and copy that folder over it. The mock-up is served by `python3 -m http.server` from `production/mockup/`.
 - The dated entries under Next below are the detailed log, oldest first.
 
-## Next
+## Next (rewritten 2026-12-05, end of session)
+
+1. **Finish the judging pages.** Done: Pickard-Cambridge (Top I.17, 92/6/1) and Ross (EN VI.6, 99/0/1); see State, "Judging pages". Left, in the order given to John (Poetics first: Opus left about twice the Ethics and Topics rate of empty units there): Fyfe https://claude.ai/artifact/XuwDjFFCNf3HZ4dbdbS6g5, Butcher https://claude.ai/artifact/9NgwrMBHdUcnVSLD3n7KFC, Owen https://claude.ai/artifact/EQa6v5uWVLJ2V9XAmhcJsR, Peters https://claude.ai/artifact/B3L6iNEKU8FBVSQgnCFA86, Taylor https://claude.ai/artifact/9LH3yHtuakxWCLY1FU9Z9s. When John says one is done: `db_list` its `corrections` and `units` (limit 1000; get the slug from `get_artifact` on the link), pack them as `production/sample/<key>-snap-<n>.json` = {"corrections": {id: {lit, loose, sup, unit, ix?}}, "units": {id: {"u": [...]}}} (drop `at` and `word`), then `cd production/sample && python3 -I score_judging.py <key> <key>-snap-<n>.json`. It prints stale unit fields, unlinked and shared English words (show John any on the page, he wants to see to judge), the Literal score, and every unit he changed. Only the Pickard page uses the ":"/"=" word numbering (`ix: 2`); check each new snapshot for `ix` before trusting the numbers. Commit the snapshot, add a line to State.
+2. **Then decide with John:** the Parva (held until enough pages are scored; Fyfe, Butcher, and Owen were offered as enough); a prompt v7 from his patterns (Pickard: a supplied copula "is"/"stands"/"is related" goes Loose under the predicate phrase, not the subject; "in so far (as)" Loose; τὰ ὄντα "things" Literal, "which" Loose; Ross: "deal" Literal under τυγχάνουσιν), tested on the `RESERVE` chapters in `production/sample/build.py` before any production use; and whether Codex (gpt-6.1-sol, not 6.2: see State) starts the Ethics Ross/Peters (440 prompts) now or after v7. Codex's week resets Sat 12-12 09:28; no spare reset left.
+3. **Child session for the site** (Bekker placement and hover, experimental label): brief at `docs/mockups/2026-11-18-word-hover/SITE-BRIEF.md`; John starts it from the desktop app. Not started as of 12-05.
+- **Open questions for John (from I.3–I.5, still open):**
+   - Supplied adjectives ("all desire", "practical importance", "one ultimate").
+   - Whether "political" in ταύτην → "the political science" is Supplied.
+   - Whether an article with no noun of its own (τὰ τῶν ἄλλων, τὸ τῆς πόλεως) is a unit.
+   - Coordinated words under one article (τῶν ἐπιστημῶν ἢ δυνάμεων).
+- **Later:**
+   - The route to corpus scale: a priced LLM Batch (Opus ≈ $0.00024 a Greek word, ~$135 for primary translations only) or an embedding aligner.
+   - Phone portrait.
+   - Use on the search page.
+
+
+## Decided, and why
+
+- **Ostwald over Rackham for the gold.** John finds Rackham "too loose", and all three models agree Ostwald is more literal.
+- **The literal crib (prompt v3) was dropped.** It didn't help. Models miss John's conventions, not the meaning of words.
+- **John's review starts from Opus v4's reading.** He asked for that. He checks every word, so units he leaves alone count as accepted.
+- **A subject the English adds is Supplied, not Loose** (John, 2026-11-20). This reverses the I.2 reading that filed it as Loose on the verb ("the Good is" for ἐστιν). A pronoun that only spells out a finite verb's person ending (βουλόμεθα → "we") stays Literal (same day). So an English subject is Supplied when the Greek word has no person (infinitive, participle, -τέος, adjective), or when it names a noun the Greek leaves out. When scoring I.2, apply this to his older Loose subjects (πράττειν → "people", ἀπέχεσθαι → "they") instead of asking him to redo them.
+- **Loose and Supplied, defined** (John, 2026-11-20):
+  - **Loose:** a phrasing that doesn't match the literal Greek.
+  - **Supplied:** English the translator adds to make the sentence complete where a literal rendering would be ungrammatical. Its basis is the verb or the context before it.
+  - He is redoing I.3 from the start with these definitions. His first pass is in `test-i3/john-db/`, and the state partway through the redo is in `test-i3/john-snap-2/`. When he finishes, snapshot to a new folder, point `score_i3.py` at it, and compare it with the first pass as well.
+- **Supplied is scored as Loose** for any comparison with earlier rulings. Before 2026-11-19, he put supplied words under Loose.
+
+## Failed or watch out
+
+- **Review-page reading buttons once saved Supplied as Loose** (fixed 2026-11-23 in `template.html`; 65 I.4 words restored on John's typed yes). After any change to the page's data model, test adopting a reading, not just brushing.
+- **Parallel Opus aligners share the scratchpad** and overwrote each other's check scripts; give each its own scratch subfolder. In the Organon run a placeholder folder name ("C-M") was taken literally, with the same result; give each worker a full, distinct path.
+- **Batch effort defaults to `medium`,** below Sonnet 5.5's own default; the Organon's batch Sonnet files had to be redone.
+- **Greek lines can have sub-lines** (Cat 2b6, 2b6a, 2b6b). Put the sub-letter in any token id, or ids repeat.
+- **Two copies of this handoff once drifted apart** (a cloud session branched from the 11-19 state). Keep one: this branch's.
+- **zsh doesn't split a quoted list in `for c in $var`**: a Codex batch once went out with no files. Build briefs in Python.
+
+- **Don't republish a review page mid-review without a snapshot.** The database survives a republish, but a page bug could write bad rows.
+- **Model runs cost money.** Each priced run needs John's yes. The env `ANTHROPIC_API_KEY` is invalid, so use `env -u ANTHROPIC_API_KEY`. Haiku hit max_tokens on v2 and is out of the benchmark.
+- **The repo is public.** Built pages and plain copies of corpus text are gitignored. The chapter cuts can't safely be re-cut, so they live in `~/Developer/word-hover-cuts/`.
+- **Greek stops are U+0387 and U+037E.** Escape them in any regex.
+- **A token's `o` offset includes a leading bracket.** Find a word by text search from `o`.
+
+## Where things are
+
+- **Snapshots of a page's store are packed in git:** `<name>.json` = {collection: {doc id: doc}}. ArtifactData `list` with `out_dir` writes a folder; pack it with `python3 -I docs/mockups/2026-11-18-word-hover/snapshot.py pack <folder>` before committing. Every scorer and tool reads either form through `snapshot.coll()`. (`test-i2/john-db/` and `test-i3/john-db/` predate this and stay folders.)
+
+- **On main**, since PR #220 (2026-11-19).
+- **The chapter cuts every saved alignment counts against are off git**, in `~/Developer/word-hover-cuts/` (John's call: the repo is public). Copy them back before rebuilding or scoring (`PROCESS.md`, Rebuild). Never re-cut an existing chapter from the live site.
+- **Pages, all private artifacts:**
+  - I.3 review: https://claude.ai/artifact/B9zXqmvkpRQF6QAnEBMSKE
+  - Ostwald I.2 review: https://claude.ai/artifact/Km7zXfNjveQRR5cmgQtbna
+  - I.2 comparison: https://claude.ai/artifact/QaoGxFUD8f1wWC83vKyJWt
+  - I.3 comparison: https://claude.ai/artifact/HTpRa9VWNBW1EhNJrrEXKe
+  - I.2 Correct mode (Rackham): https://claude.ai/artifact/TD3Qdm1bUNWyFKgEQ8vZQX
+  - I.1 mock-up: https://claude.ai/artifact/PJWvpwrUwkPu8NBQHM69Xm
+  - Analytics English slips (ruled): https://claude.ai/artifact/9GutuG6Quja5p5WN98pTsG
+
+## Earlier Next list (to 2026-12-04, history)
 
 0. **All 61 rulings written (2026-11-22).** Through s13-1 on 2026-11-21: 38 cards became 97 documents (`john-snap-4` → live `john-snap-5`). The other 23 cards (15 Claude, 6 Codex, 2 kept his) followed after John's "Rulings done": 50 documents, pinned to `john-snap-6`. The live state, `john-snap-7`, matches the simulation, `john-snap-6-applied`, exactly (334 documents). Tool: `test-i3/rulings/apply.py <snapshot> <cut|end> [<first card to write>]`. It checks every ruled card for token conflicts but writes only from the first card given. No English word is unlinked now. Shared words: the two frames ("Problems of what is", "consist of") and one more, **"form" (305)**. That word is Loose under ἐκ τούτων (his reading, kept at s13-2) and under περὶ τούτων (Claude's s13-3, taken). My two cards had already shared it, and the build checks only Greek tokens for overlap, not English. "these actions form the basis and subject matter" may be another shared frame like "consist of"; **that is John's call**. `john-snap-7` is the candidate gold.
    Provisional whole-chapter score on `john-snap-7` (197 units): exact Opus 138, Codex 117, Sonnet 110. Loose precision: 0.61, 0.44, 0.48. He changed 73 units. A∪B catches 57 of them (0.78).
@@ -94,45 +152,3 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
    - The route to corpus scale: a priced LLM Batch (Opus ≈ $0.00024 a Greek word, ~$135 for primary translations only) or an embedding aligner.
    - Phone portrait.
    - Use on the search page.
-
-## Decided, and why
-
-- **Ostwald over Rackham for the gold.** John finds Rackham "too loose", and all three models agree Ostwald is more literal.
-- **The literal crib (prompt v3) was dropped.** It didn't help. Models miss John's conventions, not the meaning of words.
-- **John's review starts from Opus v4's reading.** He asked for that. He checks every word, so units he leaves alone count as accepted.
-- **A subject the English adds is Supplied, not Loose** (John, 2026-11-20). This reverses the I.2 reading that filed it as Loose on the verb ("the Good is" for ἐστιν). A pronoun that only spells out a finite verb's person ending (βουλόμεθα → "we") stays Literal (same day). So an English subject is Supplied when the Greek word has no person (infinitive, participle, -τέος, adjective), or when it names a noun the Greek leaves out. When scoring I.2, apply this to his older Loose subjects (πράττειν → "people", ἀπέχεσθαι → "they") instead of asking him to redo them.
-- **Loose and Supplied, defined** (John, 2026-11-20):
-  - **Loose:** a phrasing that doesn't match the literal Greek.
-  - **Supplied:** English the translator adds to make the sentence complete where a literal rendering would be ungrammatical. Its basis is the verb or the context before it.
-  - He is redoing I.3 from the start with these definitions. His first pass is in `test-i3/john-db/`, and the state partway through the redo is in `test-i3/john-snap-2/`. When he finishes, snapshot to a new folder, point `score_i3.py` at it, and compare it with the first pass as well.
-- **Supplied is scored as Loose** for any comparison with earlier rulings. Before 2026-11-19, he put supplied words under Loose.
-
-## Failed or watch out
-
-- **Review-page reading buttons once saved Supplied as Loose** (fixed 2026-11-23 in `template.html`; 65 I.4 words restored on John's typed yes). After any change to the page's data model, test adopting a reading, not just brushing.
-- **Parallel Opus aligners share the scratchpad** and overwrote each other's check scripts; give each its own scratch subfolder. In the Organon run a placeholder folder name ("C-M") was taken literally, with the same result; give each worker a full, distinct path.
-- **Batch effort defaults to `medium`,** below Sonnet 5.5's own default; the Organon's batch Sonnet files had to be redone.
-- **Greek lines can have sub-lines** (Cat 2b6, 2b6a, 2b6b). Put the sub-letter in any token id, or ids repeat.
-- **Two copies of this handoff once drifted apart** (a cloud session branched from the 11-19 state). Keep one: this branch's.
-- **zsh doesn't split a quoted list in `for c in $var`**: a Codex batch once went out with no files. Build briefs in Python.
-
-- **Don't republish a review page mid-review without a snapshot.** The database survives a republish, but a page bug could write bad rows.
-- **Model runs cost money.** Each priced run needs John's yes. The env `ANTHROPIC_API_KEY` is invalid, so use `env -u ANTHROPIC_API_KEY`. Haiku hit max_tokens on v2 and is out of the benchmark.
-- **The repo is public.** Built pages and plain copies of corpus text are gitignored. The chapter cuts can't safely be re-cut, so they live in `~/Developer/word-hover-cuts/`.
-- **Greek stops are U+0387 and U+037E.** Escape them in any regex.
-- **A token's `o` offset includes a leading bracket.** Find a word by text search from `o`.
-
-## Where things are
-
-- **Snapshots of a page's store are packed in git:** `<name>.json` = {collection: {doc id: doc}}. ArtifactData `list` with `out_dir` writes a folder; pack it with `python3 -I docs/mockups/2026-11-18-word-hover/snapshot.py pack <folder>` before committing. Every scorer and tool reads either form through `snapshot.coll()`. (`test-i2/john-db/` and `test-i3/john-db/` predate this and stay folders.)
-
-- **On main**, since PR #220 (2026-11-19).
-- **The chapter cuts every saved alignment counts against are off git**, in `~/Developer/word-hover-cuts/` (John's call: the repo is public). Copy them back before rebuilding or scoring (`PROCESS.md`, Rebuild). Never re-cut an existing chapter from the live site.
-- **Pages, all private artifacts:**
-  - I.3 review: https://claude.ai/artifact/B9zXqmvkpRQF6QAnEBMSKE
-  - Ostwald I.2 review: https://claude.ai/artifact/Km7zXfNjveQRR5cmgQtbna
-  - I.2 comparison: https://claude.ai/artifact/QaoGxFUD8f1wWC83vKyJWt
-  - I.3 comparison: https://claude.ai/artifact/HTpRa9VWNBW1EhNJrrEXKe
-  - I.2 Correct mode (Rackham): https://claude.ai/artifact/TD3Qdm1bUNWyFKgEQ8vZQX
-  - I.1 mock-up: https://claude.ai/artifact/PJWvpwrUwkPu8NBQHM69Xm
-  - Analytics English slips (ruled): https://claude.ai/artifact/9GutuG6Quja5p5WN98pTsG
