@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aquinas's divisions: four questions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Same voice as the drafts page: a scholar's working outline, white page, black ink, one red. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#1b1916,#ece6dc);--mute:light-dark(#5f5850,#a89f92);--rule:light-dark(#e4ded6,#2c2823);--red:light-dark(#a8201a,#e0675c);--hi:light-dark(#f6efe6,#221e1a);--new:light-dark(#fbeee9,#2a1d1a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+main{max-width:900px;margin:0 auto;padding:28px max(4vw,14px) 80px}
+h1{font-size:38px;line-height:1.05;font-weight:500;margin:0 0 22px;text-wrap:balance}
+section{border-top:1px solid var(--rule);padding:18px 0 26px}
+h2{font-size:26px;font-weight:500;margin:0 0 4px;line-height:1.15}
+h2 .n{color:var(--red);margin-right:10px}
+.q{margin:0 0 12px;color:var(--mute)}
+.where{font-size:16px;color:var(--mute);margin:0 0 10px}
+.la{font-style:italic}
+blockquote{margin:8px 0 12px;padding:8px 14px;background:var(--hi);border-radius:6px;font-size:17px}
+blockquote p{margin:0 0 6px}
+blockquote .k{font-style:normal;color:var(--mute);font-size:15px;margin-right:6px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 10px}
+.seg button{font:inherit;font-size:17px;background:none;border:1px solid var(--rule);border-radius:6px;color:var(--ink);padding:8px 14px;min-height:44px;cursor:pointer;text-align:left}
+.seg button[aria-pressed=true]{background:var(--hi);border-color:var(--red);color:var(--red)}
+.seg button .ch{color:var(--red);margin-left:6px}
+.say{margin:2px 0 10px;font-size:17px}
+.ol{border:1px solid var(--rule);border-radius:6px;padding:6px 10px}
+.r{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:baseline;padding:4px 0 4px 8px;border-left:3px solid transparent}
+.r+.r{border-top:1px solid var(--rule)}
+.r.b .h{font-weight:600}
+.r.arg .h{font-style:italic;color:var(--mute)}
+.r.new{border-left-color:var(--red);background:var(--new)}
+.r.gone .h{text-decoration:line-through;color:var(--mute)}
+.rg{color:var(--mute);font-size:16px;white-space:nowrap}
+.tag{display:block;font-size:15px;color:var(--red);font-style:normal}
+.pick{font:inherit;font-size:18px;margin-top:12px;min-height:48px;padding:8px 18px;border-radius:6px;border:1px solid var(--red);background:var(--red);color:var(--bg);cursor:pointer}
+.pick:disabled{opacity:.5;cursor:default}
+.done{display:none;font-size:17px}
+section.ruled .body{display:none}
+section.ruled .done{display:block}
+.done b{color:var(--red);font-weight:500}
+.done button{font:inherit;font-size:16px;background:none;border:0;color:var(--mute);text-decoration:underline;min-height:44px;cursor:pointer}
+.err{color:var(--red);font-size:16px}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:600px){h1{font-size:30px}.r{grid-template-columns:1fr}.rg{white-space:normal}}
+</style>
+</head>
+<body>
+<main>
+<h1>Aquinas's divisions: four questions</h1>
+<div id="qs"></div>
+</main>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>esc(s).replace(/_([^_]+)_/g,'<i>$1</i>');
+// row: [depth, heading, range, kind ('b' broad, 'arg' listed, ''), mark ('new' differs from the draft, 'gone' dropped), tag]
+const Q=[
+{id:'q1',title:'A counted argument that Aquinas divides further',
+ ask:'Aquinas counts the arguments, then divides one of them into parts. Is the series listed, and does the listed member keep its parts?',
+ where:'Metaphysics IX, lect. 8. 34 of the review\'s findings turn on the same case (Physics III.9, VI.3; De caelo I.16, II.8, II.11, II.26, III.3; Metaphysics IV.7, VII.15; and others). The drafts do it both ways.',
+ latin:[['9.8.1','ideo duabus rationibus in parte prima utitur ad propositum ostendendum. Quarum prima sumitur ex parte formae. Secunda ex parte finis, quae ponitur ibi, et quia omne ad principium vadit.'],
+        ['9.8.2','Primo proponit rationem … Secundo manifestat quoddam in ratione suppositum … Tertio determinat quoddam quod posset facere dubium circa praedicta.']],
+ opts:[
+  {k:'A',label:'Listed; the member keeps its parts',say:'"First argument", "Second argument", as rule 2 heads them, and Aquinas\'s three parts of the second argument stay beneath it.',rows:[
+   [0,'Proof from things now in potency, now in act','IX.8','',''],
+   [1,'First argument','1050a7','arg','new'],
+   [1,'Second argument','1050a7','arg','new'],
+   [2,'The argument stated: what comes to be goes to its end as to a principle','1050a7','',''],
+   [2,'Act as the end of potency','1050a10','',''],
+   [3,'In natural active potencies','1050a10','',''],[3,'In rational potencies','1050a11','',''],[3,'In passive potencies','1050a15','',''],[3,'By leading to an absurdity: the wise and the foolish not differing','1050a19','',''],
+   [2,'A doubt removed: act in the agent and act in the thing made','1050a23','',''],
+   [1,'Conclusion: substance and form as act, prior to potency in substance and in time','1050b2','','']]},
+  {k:'B',label:'Parts, headed by place and matter (as drafted here)',say:'The two arguments are parts like any other; the heading keeps the count and adds what Aquinas says each is taken from.',rows:[
+   [0,'Proof from things now in potency, now in act','IX.8','',''],
+   [1,'First argument: from the form','1050a7','',''],
+   [1,'Second argument: from the end','1050a7','',''],
+   [2,'The argument stated: what comes to be goes to its end as to a principle','1050a7','',''],
+   [2,'Act as the end of potency','1050a10','',''],
+   [3,'In natural active potencies','1050a10','',''],[3,'In rational potencies','1050a11','',''],[3,'In passive potencies','1050a15','',''],[3,'By leading to an absurdity: the wise and the foolish not differing','1050a19','',''],
+   [2,'A doubt removed: act in the agent and act in the thing made','1050a23','',''],
+   [1,'Conclusion: substance and form as act, prior to potency in substance and in time','1050b2','','']]},
+  {k:'C',label:'Listed; the member\'s parts dropped',say:'The De anima\'s shape: listed members have nothing under them, so Aquinas\'s division of the second argument is not shown.',rows:[
+   [0,'Proof from things now in potency, now in act','IX.8','',''],
+   [1,'First argument','1050a7','arg','new'],
+   [1,'Second argument','1050a7','arg','new'],
+   [2,'The argument stated …','','','gone'],[2,'Act as the end of potency (and its four parts)','','','gone'],[2,'A doubt removed …','','','gone'],
+   [1,'Conclusion: substance and form as act, prior to potency in substance and in time','1050b2','','']]}]},
+{id:'q2',title:'Parts Aquinas announces where another hand finished the work',
+ ask:'Aquinas states his plan, then stops before the later parts. The continuators take up exactly those parts, often in his words. How should the outline show them?',
+ where:'De generatione (Aquinas stops at I.17; an anonymous author wrote I.18–II.12). The same holds for Peri hermeneias (Cajetan, II.3–14), Meteora (anonymous, II.10–IV.16), and Politics (Peter of Auvergne, III.7–VIII.3).',
+ latin:[['Aquinas, GC 1.1.2','secundo determinat de generatione et corruptione elementorum, et hoc in secundo libro, qui incipit ibi: de mixtione quidem igitur … in secunda determinat de quibusdam quae ad hoc requiruntur, ibi: quoniam autem primum oportet de materia'],
+        ['Anonymous, I.18','incipit determinare de quibusdam quae ad haec requiruntur'],
+        ['Anonymous, II.1','nunc in secundo libro determinat de generatione et corruptione in speciali, scilicet de generatione et corruptione elementorum'],
+        ['Aquinas, Int 2.2.1','secundo de illis in quibus subiicitur nomen finitum universaliter sumptum; ibi: similiter autem se habent'],
+        ['Cajetan, II.3','hic intendit distinguere enunciationes, in quibus subiicitur nomen finitum universaliter sumptum'],
+        ['Aquinas, Pol 3.1.1','In secunda determinat de singulis earum, in quarto libro … in secunda docet qualiter optima politia sit instituenda, in principio septimi libri'],
+        ['Peter of Auvergne, IV.1 and VII.1','prosequitur de aliis politiis … intendit nunc declarare quomodo et ex quibus instituenda est simpliciter optima']],
+ opts:[
+  {k:'A',label:'Left out (as drafted)',say:'The outline ends where Aquinas\'s text ends; his plan shows only as single-child levels.',rows:[
+   [0,'Generation and corruption, in common and in the elements','I.1–17','b',''],
+   [1,'Generation and corruption in common, and the motions that follow','I.1–17','b',''],
+   [2,'Generation and the motions that follow, in themselves','I.1–17','b',''],
+   [3,'Whether generation differs from alteration: the ancients\' opinions','I.1–2','b',''],
+   [3,'Generation and the motions that follow, determined','I.3–17','b','']]},
+  {k:'B',label:'Shown, pointing to the continuation',say:'The parts Aquinas announces go in, in his words and with his cue, and lead to the continuator\'s lectures. They are not divided further (the continuators\' own divisions are not drafted).',rows:[
+   [0,'Generation and corruption, in common and in the elements','I.1–II.12','b',''],
+   [1,'Generation and corruption in common, and the motions that follow','I.1–25','b',''],
+   [2,'Generation and the motions that follow, in themselves','I.1–17','b',''],
+   [3,'Whether generation differs from alteration: the ancients\' opinions','I.1–2','b',''],
+   [3,'Generation and the motions that follow, determined','I.3–17','b',''],
+   [2,'What generation and corruption in common require','I.18–25','b','new','continued by an anonymous author'],
+   [1,'Generation and corruption of the elements','II.1–12','b','new','continued by an anonymous author']]},
+  {k:'C',label:'Shown, marked only as not reached',say:'The parts Aquinas announces go in, but lead nowhere: the outline stays within Aquinas\'s own text.',rows:[
+   [0,'Generation and corruption, in common and in the elements','I.1–17','b',''],
+   [1,'Generation and corruption in common, and the motions that follow','I.1–17','b',''],
+   [2,'Generation and the motions that follow, in themselves','I.1–17','b',''],
+   [3,'Whether generation differs from alteration: the ancients\' opinions','I.1–2','b',''],
+   [3,'Generation and the motions that follow, determined','I.3–17','b',''],
+   [2,'What generation and corruption in common require','','b','new','announced; not reached by Aquinas'],
+   [1,'Generation and corruption of the elements','','b','new','announced; not reached by Aquinas']]}]},
+{id:'q3',title:'A closing summary Aquinas does not announce',
+ ask:'At the end of a stretch Aquinas notes that Aristotle sums up ("Ultimo autem epilogando concludit"), but his division never counted it. Is it a part?',
+ where:'De sensu I, lect. 2. Sentences of this kind (epilogat, recapitulat) occur roughly 200 times; about 40 are already parts, where Aquinas announced them in his division.',
+ latin:[['1.2.15','Ultimo autem epilogando concludit quod dictum est de virtute, quam habet unusquisque sensus.']],
+ opts:[
+  {k:'A',label:'Not a part (as drafted)',say:'Rule 1 as written: no announcement, no part. The summary is read inside the last part.',rows:[
+   [0,'Comparison of sight and hearing as to these causes','I.2','',''],
+   [1,'The comparison stated','437a3','',''],
+   [1,'Proof of the comparison','437a5','',''],
+   [2,'Sight as better per se','437a5','',''],
+   [2,'Hearing as better per accidens','437a11','','']]},
+  {k:'B',label:'A part, as the last of its stretch',say:'Aquinas\'s "ultimo" is taken as a division word: the summary becomes the last part of what it sums up.',rows:[
+   [0,'Comparison of sight and hearing as to these causes','I.2','',''],
+   [1,'The comparison stated','437a3','',''],
+   [1,'Proof of the comparison','437a5','',''],
+   [2,'Sight as better per se','437a5','',''],
+   [2,'Hearing as better per accidens','437a11','',''],
+   [1,'Summary: the power of each sense','','','new']]}]},
+{id:'q4',title:'Metaphysics XI–XII: which of Aquinas\'s plans',
+ ask:'Aquinas gives three plans for the end of the work, and they do not agree. Which does the outline follow?',
+ where:'Book VII\'s opening puts the second part, the first principles of being, at Book XII. Book XI\'s opening sets a summary (XI.1–XII.4) against the separate substances themselves (XII.5–12). Book XII\'s own division pairs sensible with immobile substance.',
+ latin:[['7.1.1','In prima ergo parte determinatur de ente. In secunda de primis principiis entis, in duodecimo libro, ibi, de substantia quidem'],
+        ['11.1.1','primo sub quodam compendio recolligit ea quae dicta sunt tam in hoc libro, quam in libro physicorum, utilia ad cognitionem substantiarum separatarum. Secundo de ipsis substantiis separatis inquirit, circa medietatem sequentis libri, ibi, sed quoniam tres sunt substantiae.'],
+        ['12.2.5','Et primo de substantia sensibili. Secundo de substantiis immobilibus, ibi, sed quoniam tres sunt.']],
+ opts:[
+  {k:'A',label:'Book XII\'s plan (as drafted)',say:'Book XI is a summary; Book XII is one part, divided as Book XII divides itself. The separate substances sit five levels down.',rows:[
+   [0,'The first principles of being: the separate substances','XI.1–XII.12','b',''],
+   [1,'Summary of what precedes the consideration of substance','XI.1–13','b',''],
+   [2,'Summary of the doubts of Book III','XI.1–2','b',''],
+   [2,'Summary of what belongs to this science, from Book IV','XI.3–7','b',''],
+   [2,'Summary of imperfect being: being per accidens, motion, and the infinite','XI.8–13','b',''],
+   [1,'Summary and completion of the consideration of substance','XII.1–12','b',''],
+   [2,'Substance as the chief consideration of this science','XII.1','b',''],
+   [2,'Determination of substance','XII.2–12','b',''],
+   [3,'Division of substance: sensible corruptible, sensible eternal, and immobile','XII.2','b',''],
+   [3,'The parts of the division determined','XII.2–12','b',''],
+   [4,'Sensible substance','XII.2–4','b',''],
+   [4,'Immobile substances','XII.5–12','b','']]},
+  {k:'B',label:'Book XI\'s plan',say:'Two parts, as 11.1.1 states: the summary runs to XII.4, and the inquiry into the separate substances stands at the second level. Book XII\'s own division is split between them.',rows:[
+   [0,'The separate substances','XI.1–XII.12','b',''],
+   [1,'Summary of what serves the knowledge of the separate substances','XI.1–XII.4','b','new'],
+   [2,'What precedes the consideration of substance','XI.1–13','b',''],
+   [3,'The doubts of Book III','XI.1–2','b',''],
+   [3,'What belongs to this science, from Book IV','XI.3–7','b',''],
+   [3,'Imperfect being: being per accidens, motion, and the infinite','XI.8–13','b',''],
+   [2,'What belongs to the consideration of substance','XII.1–4','b','new'],
+   [3,'Substance as the chief consideration of this science','XII.1','b',''],
+   [3,'Division of substance: sensible corruptible, sensible eternal, and immobile','XII.2','b',''],
+   [3,'Sensible substance','XII.2–4','b',''],
+   [1,'Inquiry into the separate substances themselves','XII.5–12','b','new'],
+   [2,'Proof that there is an eternal, immobile substance separate from matter','XII.5–6','b',''],
+   [2,'The condition of this substance','XII.7–12','b','']]}]}
+];
+const state={},shown={};let db=null,saving=false,dbTried=false;
+function rows(rs){return '<div class="ol">'+rs.map(([d,h,rg,k,m,tag])=>`<div class="r${k?' '+k:''}${m?' '+m:''}" style="margin-left:${d*22}px"><span class="h">${fmt(h)}${tag?`<span class="tag">${esc(tag)}</span>`:''}</span><span class="rg">${esc(rg)}</span></div>`).join('')+'</div>'}
+function render(){
+  document.getElementById('qs').innerHTML=Q.map((q,i)=>{const cur=shown[q.id]||state[q.id]?.choice||q.opts[0].k,o=q.opts.find(x=>x.k===cur),ch=state[q.id];
+   return `<section id="${q.id}" class="${ch?'ruled':''}"><h2><span class="n">${i+1}</span>${fmt(q.title)}</h2>
+   <div class="done">Chosen: <b>${esc(ch?ch.choice+'. '+q.opts.find(x=>x.k===ch.choice).label:'')}</b> <button data-q="${q.id}" class="chg">Change</button></div>
+   <div class="body"><p class="q">${fmt(q.ask)}</p><p class="where">${fmt(q.where)}</p>
+   <blockquote>${q.latin.map(([k,t])=>`<p><span class="k">${esc(k)}</span><span class="la" lang="la">${esc(t)}</span></p>`).join('')}</blockquote>
+   <div class="seg" role="group" aria-label="Options">${q.opts.map(x=>`<button data-q="${q.id}" data-k="${x.k}" aria-pressed="${x.k===cur}">${x.k}. ${esc(x.label)}${ch&&ch.choice===x.k?'<span class="ch">✓</span>':''}</button>`).join('')}</div>
+   <p class="say">${fmt(o.say)}</p>${rows(o.rows)}
+   <button class="pick" data-q="${q.id}" data-k="${o.k}" ${db?'':'disabled'}>Choose ${o.k}</button>${db?'':'<p class="err">'+(dbTried?'Choices cannot be saved from this view.':'')+'</p>'}</div></section>`}).join('');
+}
+document.getElementById('qs').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const q=b.dataset.q;
+  if(b.classList.contains('chg')){delete state[q];shown[q]=undefined;render();document.getElementById(q).scrollIntoView({block:'start'});return}
+  if(b.classList.contains('pick')){if(!db||saving)return;saving=true;b.disabled=true;
+    try{await db.doc('rulings/'+q).set({choice:b.dataset.k,at:new Date().toISOString()});state[q]={choice:b.dataset.k};
+      const next=Q.find(x=>!state[x.id]);render();if(next)document.getElementById(next.id).scrollIntoView({block:'start',behavior:'smooth'})}
+    catch(err){b.disabled=false;b.insertAdjacentHTML('afterend','<p class="err">Not saved. Tap again.</p>')}
+    saving=false;return}
+  if(b.dataset.k){shown[q]=b.dataset.k;render()}});
+render();
+(async()=>{try{db=await claude.use('db')}catch(e){db=null}
+  dbTried=true;
+  if(!db){render();return}
+  const t=setTimeout(()=>render(),10000);
+  try{for(const q of Q){const s=await db.doc('rulings/'+q.id).get();const v=!s?null:typeof s.data==='function'?s.data():(s.data&&typeof s.data==='object'?s.data:s);if(v&&v.choice)state[q.id]={choice:v.choice}}}catch(e){}
+  clearTimeout(t);render()})();
+}
+</script>
+</body>
+</html>
