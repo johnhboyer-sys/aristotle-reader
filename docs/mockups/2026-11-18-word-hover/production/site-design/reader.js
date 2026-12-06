@@ -139,8 +139,15 @@ function loc(el) {
   return `Book ${ROMAN[1]}, chapter ${ch}${m ? ' · ' + m[1] + m[2] : ''}`;
 }
 let panel = null, panelTok = null;
-function closePanel() { panel?.remove(); panel = null; panelTok = null; rb.classList.remove('word-open'); }
-function openPanel(el) {
+// The dictionary narrows the text; the live site keeps the clicked word where it was on the screen, and so does this.
+function keepPlace(el, fn) {
+  if (!el) return fn();
+  const top = el.getBoundingClientRect().top; fn();
+  scrollBy({ top: el.getBoundingClientRect().top - top, behavior: 'instant' });
+}
+function closePanel() { keepPlace(panelTok, () => { panel?.remove(); panel = null; panelTok = null; rb.classList.remove('word-open'); }); }
+function openPanel(el) { keepPlace(el, () => openPanel0(el)); }
+function openPanel0(el) {
   closePanel(); panelTok = el;
   const i = toks.indexOf(el), x = LEX[i], word = el.textContent;
   rd.insertAdjacentHTML('beforeend', `<aside class="b-side${tap === 'left' ? ' wl-left' : ''}" role="dialog" tabindex="-1" aria-label="Word: ${esc(word)}">

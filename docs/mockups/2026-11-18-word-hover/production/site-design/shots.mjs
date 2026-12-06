@@ -42,20 +42,36 @@ p = await page(R + '#shot-aa');
 { const bx = await p.locator('.b-aa').boundingBox();       // the view row and the new row only
   await p.screenshot({ path: OUT + 'aa.png', clip: { x: bx.x, y: bx.y, width: bx.width, height: 160 } }); }
 await p.close();
-// 5. the review page, with John's saved corrections fed in
+// 5. the review page, with John's saved rulings fed in. This copy of the page numbers English words the old way
+// (":" and "=" are not words); rulings marked ix 2 use the new numbering, so map them back through words-ix2.json.
 const snap = JSON.parse(fs.readFileSync(new URL('../sample/pickard-snap-2.json', import.meta.url)));
-p = await b.newPage({ viewport: { width: 1152, height: 663 }, deviceScaleFactor: 2 });
-await p.addInitScript(snap => {
-  const coll = name => ({ onSnapshot(cb) { setTimeout(() => cb({ metadata: { fromCache: false }, docs: Object.entries(snap[name] || {}).map(([id, v]) => ({ id, data: () => v })) }), 50); return () => {}; },
-                          doc: () => ({ set: async () => {}, delete: async () => {} }) });
-  window.claude = { use: async () => ({ collection: coll }) };
-}, snap);
-await p.route('**/pickard/index.html', async route => {   // the local server sends no charset
-  const r = await route.fetch(); route.fulfill({ response: r, headers: { ...r.headers(), 'content-type': 'text/html; charset=utf-8' } });
-});
-await p.goto('http://localhost:8766/pickard/index.html', { waitUntil: 'load' }); await p.waitForTimeout(2500);
-await p.click('#c-on'); await p.waitForTimeout(500);                        // Correct on: his reading, with the brushes
-await point(p, '.text [data-k], .tok', 12);
-await p.screenshot({ path: OUT + 'review.png' }); await p.close();
+const { O2N } = JSON.parse(fs.readFileSync(new URL('../sample/pickard/words-ix2.json', import.meta.url)));
+const N2O = new Map(O2N.map((n, o) => [n, o]));
+for (const c of Object.values(snap.corrections)) if (c.ix === 2) {
+  for (const f of ['lit', 'loose', 'sup']) c[f] = c[f].filter(i => N2O.has(i)).map(i => N2O.get(i));
+  delete c.ix;
+}
+const review = async () => {
+  const p = await b.newPage({ viewport: { width: 1152, height: 663 }, deviceScaleFactor: 2 });
+  await p.addInitScript(snap => {
+    const coll = name => ({ onSnapshot(cb) { setTimeout(() => cb({ metadata: { fromCache: false }, docs: Object.entries(snap[name] || {}).map(([id, v]) => ({ id, data: () => v })) }), 50); return () => {}; },
+                            doc: () => ({ set: async () => {}, delete: async () => {} }) });
+    window.claude = { use: async () => ({ collection: coll }) };
+  }, snap);
+  await p.route('**/pickard/index.html', async route => {   // the local server sends no charset
+    const r = await route.fetch(); route.fulfill({ response: r, headers: { ...r.headers(), 'content-type': 'text/html; charset=utf-8' } });
+  });
+  await p.goto('http://localhost:8766/pickard/index.html', { waitUntil: 'load' }); await p.waitForTimeout(2500);
+  return p;
+};
+const EN = '.tok[data-k="108a10.3"]';              // ἐν in "as A is in B": John adds the copula "is" under it
+for (const [name, al] of [['review-opus', '#al-1'], ['review-yours', '#al-0']]) {
+  p = await review();
+  await p.click(al); await p.click(EN); await point(p, EN);
+  await p.screenshot({ path: OUT + name + '.png', clip: { x: 0, y: 0, width: 1152, height: 400 } }); await p.close();   // the bar and 108a7–11, so the change reads at page width
+}
+p = await review();                                // Correct on: his rulings underlined red, the word picked, the tools below
+await p.click('#c-on'); await p.waitForTimeout(400); await p.click(EN); await p.waitForTimeout(300); await point(p, EN);
+await p.screenshot({ path: OUT + 'review-correct.png' }); await p.close();
 await b.close();
 console.log(fs.readdirSync(OUT).join(' '));
