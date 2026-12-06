@@ -10,7 +10,7 @@ Reading: build toward an experimental release, labelled as such, and refine afte
 
 ## Read first
 
-- `docs/mockups/2026-11-18-word-hover/PROCESS.md` (method, rulings) and `SITE-PLAN.md` (the 2026-11-23 plan: data file per book, converter + gates, reader changes, decisions for John). Start from that plan, don't redo it.
+- `docs/mockups/2026-11-18-word-hover/PROCESS.md` (method, rulings) and `SITE-PLAN.md` (the 2026-11-23 plan: data file per book, converter + gates, reader changes, decisions for John). Start from that plan, don't redo it. Its §6 holds John's placement rulings of 2026-12-05 (switch, label, work page, phone tap); build to them.
 - `HANDOFF-WORDHOVER.md`, State section, on branch `claude/word-hover-i3-score` (what is aligned, by which models).
 - Repo `CLAUDE.md` (build/deploy invariants, gate rule: write the failing case first, a gate must say when it examined nothing).
 
