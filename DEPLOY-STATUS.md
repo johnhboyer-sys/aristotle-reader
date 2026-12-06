@@ -15,6 +15,34 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-06 — DEPLOYED to Cloudflare: main at 0bb9866605 (#249)
+
+On John's "Let's go". App-only build (`PUBLIC_SHOW_PRIVATE=0
+PUBLIC_DATA_ROOT=https://aristotle-data.johnhboyer.com npm run build`, **Node 22.23.5**: the dependency
+update 16955501f7 raised Astro's floor to 22.23.4, and 22.23.1 now refuses) in a fresh worktree on
+0bb9866605. `build/dist` is the `data/` of CI's `aristotle-bundle` artifact for that commit (run
+47657947041, the `site` job's full `build:public`), 9,887 files.
+
+**What shipped:** #249, level columns. In the two-column view the follower column slides so the words
+at the reading line face their translations (scroll-driven animation, script fallback in Firefox).
+There's a setting in Aa and in the desktop sidebar; it starts off under reduce motion. Data:
+`<Work>/level/book-NN.json`, 117 files over 41 works, copied by `stage7_emit.copy_level`. Before the
+PR, `docs/level-columns/tools/levelsrc.py` showed every slot's anchor words come from its public
+translation (no gated translation's words).
+
+**Gates (the script's):** pages 7,560 in the build against 7,559 in the live sitemap; link integrity 0
+broken (7,563 pages, 414,629 links); leak check, gated slots, held works, search indexes, and search
+shards all ok. Data: 117 files uploaded and read back, all new (the level files), none changed; bucket
+record 9,792 → 9,909 keys; the 22 keys in the bucket and not the build are kept. App: Worker version
+`b3411d88`. Tag `deploy/2026-12-06` at 0bb9866605, pushed by the script.
+
+**Live-verified:** `/`, `/Pol/book/1/`, `/EN/book/1/`, `/Cat/book/1/`, `/search/` 200; `/bonitz/` 404.
+`Pol/level/book-01.json`, `EN/level/book-01.json`, and `Top/level/book-08.json` on R2 are byte-identical
+to the build; `/Pol/book/1/` names `_astro/Reader.CHOXkDlW.js`, byte-identical to the build's. In
+Chromium, WebKit, and Firefox, live `/Pol/book/1/?loc=1256b:20` levels 15 of 15 rows at 1280×800 and
+844×390, and the cited line lands at the reading line (383 px; 164–165 sideways); under reduce motion,
+0 of 15.
+
 ## 2026-12-04 — DEPLOYED to Cloudflare: main at 7118bc172c (#245–#247)
 
 On John's "Just do it yourself then", after he asked for a redeploy. App-only build
