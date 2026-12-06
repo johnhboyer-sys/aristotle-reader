@@ -85,6 +85,13 @@ Not pushed, not deployed: both wait for John's yes.
   verifier ignores a reader who scrolled away and counts lines under the toolbar as visible; 5 the desktop has no
   keyboard word lookup, so a keyboard reader cannot hand the lead back to the Greek.
 
+- Firefox 151 (Playwright), 12-06 07:0x: no scroll timelines, so the script path. Rows levelled as in Chromium
+  (Pol 15/15, EN 13/13 and 12/12, Cat 18/19, Meta 15/15, Top 18/18); citations land 383–384 px as with levelling off;
+  clicks keep place (appinter); glide runs; Space keeps the word (362 → 363). Wheel scroll, 3,390 px: every painted
+  frame's slide equals its place at rest, 0.0 px (fflag.mjs, sampled after the reader's own frame callback; an
+  earlier sampler that ran before it showed one-frame misses of up to 30 px, which were the sampler's, not the
+  page's). Not measurable headless: whether Firefox's compositor scrolls ahead of the script in a fast scroll.
+
 ## Open / ideas
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
 - Morning report page: docs/level-columns/report/ (template.html + data → index.html); publish after the reviews.
