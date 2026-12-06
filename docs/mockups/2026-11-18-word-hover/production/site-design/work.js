@@ -5,7 +5,7 @@ const ostwald = [...document.querySelectorAll('.b-edition-row')].find(a => /Ostw
 if (V === 'wk-list' && ostwald) ostwald.firstElementChild.insertAdjacentHTML('beforeend', '<small class="wl-w wl-spot">words linked</small>');
 if (V === 'wk-link' && ostwald) {         // round 2: the note beside the name opens the explainer; the rest of the row still opens the reader.
   // (John 20:13: not below the name.) The row is itself a link, so the note is a span that takes the click.
-  ostwald.firstElementChild.insertAdjacentHTML('beforeend', '<span class="wl-w wl-wl wl-spot" role="link" tabindex="0">word links</span>');
+  ostwald.firstElementChild.insertAdjacentHTML('beforeend', '<span class="wl-w wl-wl" role="link" tabindex="0">word links</span>');
   const n = ostwald.querySelector('.wl-wl'), go = ev => { ev.preventDefault(); ev.stopPropagation(); location.href = 'about.html'; };
   n.addEventListener('click', go); n.addEventListener('keydown', ev => { if (ev.key === 'Enter') go(ev); });
 }

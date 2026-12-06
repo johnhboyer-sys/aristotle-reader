@@ -37,7 +37,8 @@
 .wl-edge { position: fixed; z-index: 30; min-height: 40px; padding: 0 14px; background: var(--mk-fill); color: var(--ink); border: 1px solid var(--ink);
   font: 500 15px/1 var(--sans, "Sofia Sans", sans-serif); cursor: pointer; box-shadow: 0 6px 20px #0000001f; }
 .wl-wl { padding: 10px 4px; margin: -10px -4px -10px 6px; cursor: pointer;   /* a full tap target without moving the row */
-   color: var(--ink); text-decoration: underline; text-decoration-color: var(--red-ink); text-underline-offset: 3px; }
+   color: var(--ink); text-decoration: underline; text-decoration-color: var(--red-ink); text-underline-offset: .32em; text-decoration-thickness: 2px; }   /* the site's link, as under the translator's name */
+.wl-wl:hover { color: var(--red-ink); }
 /* the explainer page */
 .wl-about { max-width: 760px; }
 .wl-about .wl-exp { margin-left: 12px; vertical-align: middle; font: 500 14px/1 var(--sans, "Sofia Sans", sans-serif); color: var(--red-ink); letter-spacing: 0; text-transform: none; }
