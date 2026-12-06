@@ -7,7 +7,7 @@ const W = +(process.env.W || 1280), H = +(process.env.H || 800);
 const b = await chromium.launch({ executablePath: process.env.HOME + '/Library/Caches/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-mac-arm64/chrome-headless-shell' });
 for (const spec of process.argv.slice(2)) {
   const [work, n, tid] = spec.split(':');
-  const ctx = await b.newContext({ viewport: { width: W, height: H } });
+  const ctx = await b.newContext({ viewport: { width: W, height: H }, isMobile: W < 900, hasTouch: W < 900, deviceScaleFactor: 3 });
   await ctx.addInitScript(() => { localStorage.setItem('reader-view', 'both'); localStorage.setItem('reader-level', '0'); });
   const p = await ctx.newPage();
   await p.goto(`http://127.0.0.1:4391/${work}/book/${n}/${tid ? '?trans=' + tid : ''}`, { waitUntil: 'networkidle', timeout: 120000 }); await p.waitForTimeout(2000);
@@ -16,8 +16,8 @@ for (const spec of process.argv.slice(2)) {
     const lvl = await (await fetch(`/data/${work}/level/book-${String(n).padStart(2, '0')}.json`)).json();
     // the key the reader uses: the translation shown in the English column
     const keys = Object.keys(lvl.t);
-    const key = keys.includes('english') ? 'english' : keys[0];
-    const rows = L.setupLevel(document.querySelector('.reader-body'), lvl.t[key].a, true);
+    const key = new URLSearchParams(location.search).get('k') || (keys.includes('english') ? 'english' : keys[0]); // ?k=third for Ostwald
+    const rows = L.setupLevel(document.querySelector('.reader-body'), lvl.t[key].a, document.documentElement.clientHeight) // no inset: the fixtures test the curve on the whole screen;
     const res = rows.map(r => ({ T: r.lead.getBoundingClientRect().top + scrollY, H: r.height, FH: r.anchors.at(-1)[1], anchors: r.anchors }));
     L.clearLevel(rows);
     return { key, vh: innerHeight, docH: document.documentElement.scrollHeight, rows: res };

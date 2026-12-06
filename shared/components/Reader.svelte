@@ -427,6 +427,8 @@
     const data = await fetchLevel(workId, book);
     if (request !== levelRequest) return;
     levelData = data;
+    // Nothing will level: a cited line stays where the first jump put it.
+    if (!data) citedJump = null;
     // Remembered only once loaded: after a failed fetch, coming back to two columns tries again.
     if (data) levelBook = `${workId}:${book}`;
   }
@@ -455,8 +457,14 @@
     return el ? { el, top: el.getBoundingClientRect().top } : null;
   }
 
-  // A cited passage still being scrolled to when the anchors arrive (see onMount). The reader taking over drops it.
+  // A cited passage still being scrolled to when the anchors arrive (see onMount). Landed on by the setup that levels
+  // the rows; dropped by the reader taking over, by a book with no anchors, or after CITED_WAIT at the latest.
   let citedJump: HTMLElement | null = null;
+  const CITED_WAIT = 10000;
+  function holdCitation(el: HTMLElement) {
+    citedJump = el;
+    setTimeout(() => { if (citedJump === el) citedJump = null; }, CITED_WAIT);
+  }
   // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
   // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
   const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
@@ -1178,6 +1186,21 @@
   // Open at a Bekker citation from the URL hash: the exact Greek line if it's
   // present and visible, otherwise the owning column. Instant (no animation) so
   // it doesn't stream scroll-events, and suppressed so it doesn't self-arm.
+  // Keyboard focus moving to text the slide has carried off screen or under its column's clip (arrowing through the
+  // Greek, tabbing to a footnote): bring it into view, once the browser's own scroll to it has run.
+  function revealFocus(e: FocusEvent) {
+    const el = e.target instanceof HTMLElement ? e.target : null;
+    const follower = el?.closest<HTMLElement>('.lc-follower');
+    if (!el || !follower) return;
+    requestAnimationFrame(() => {
+      if (!el.isConnected || document.activeElement !== el) return;
+      const r = el.getBoundingClientRect();
+      const box = follower.getBoundingClientRect();
+      const shown = r.bottom > Math.max(readingTop(), box.top) && r.top < Math.min(window.innerHeight, box.bottom);
+      if (!shown) centreOn(el);
+    });
+  }
+
   // Centre a line on screen. One in a shorter, sliding column moves at its own rate as the page scrolls: aim at
   // the scroll that puts it there.
   function centreOn(el: HTMLElement) {
@@ -1231,6 +1254,7 @@
       clearTimeout(contentTimer);
       window.removeEventListener('scroll', onLevelScroll);
       for (const type of takeoverEvents) window.removeEventListener(type, dropCitedJump);
+      readerBody?.removeEventListener('focusin', revealFocus);
       if (levelFrame) cancelAnimationFrame(levelFrame);
       if (pinFrame) cancelAnimationFrame(pinFrame);
       if (_onToggleSettings) window.removeEventListener('toggle-settings', _onToggleSettings);
@@ -1821,9 +1845,7 @@
           else if (el) {
             suppressArmUntil = Date.now() + 1500;
             el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            const jump = el;
-            citedJump = jump;
-            setTimeout(() => { if (citedJump === jump) citedJump = null; }, 1500);
+            holdCitation(el);
           }
         } else if (hash) {
           const ref = parseBekker(hash);
@@ -1831,10 +1853,7 @@
             scrollToCitation(ref.column, ref.line, ref.sub);
             // The rows level when their anchors arrive, which moves a line in a sliding column: land on it again then.
             const cited = chapterSection ? null : document.getElementById(lineAnchor(ref.column, ref.line, ref.sub));
-            if (cited) {
-              citedJump = cited;
-              setTimeout(() => { if (citedJump === cited) citedJump = null; }, 1500);
-            }
+            if (cited) holdCitation(cited);
             lastCite = `${ref.column}${lineRef(ref.line, ref.sub)}`;
             // Tint the cited line so a shared link makes the passage obvious.
             targetId = lineAnchor(ref.column, ref.line, ref.sub);
@@ -1859,6 +1878,7 @@
         window.addEventListener('resize', onLevelResize);
         window.addEventListener('scroll', onLevelScroll, { passive: true });
         for (const type of takeoverEvents) window.addEventListener(type, dropCitedJump, { passive: true });
+        readerBody.addEventListener('focusin', revealFocus);
         document.addEventListener('mouseup', checkCopyBtn);
         document.addEventListener('selectionchange', onSelectionChange);
         updateChapterContext();

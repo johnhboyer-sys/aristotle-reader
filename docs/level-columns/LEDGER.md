@@ -112,6 +112,14 @@ row upright (a follower shorter than the screen must hold still); desktop rows o
 ones ~0.3, which no gap-free curve beats. Citations land 0–8 px from the unlevelled place (citechk). spacechk,
 growchk, flingchk, deskchk, deskjump, fflag (0.0 px), rmchk (with levelling on) pass. cmpsmooth's compositor runs
 measured nothing (the wheel did not scroll the page headless).
+Codex review (gpt-6.2-sol, medium; reviews/codex-2026-12-06-longer-leads.md): fixed 1 scrollToPlace takes the
+crossing nearest the scroll on each straight piece of the curve; 2 keepInView's cap 60 → 400 rounds (fixtures need
+at most 183, 6–34 ms a page, insets 0/44/60); 3 a cited line stays pending until the rows level (10 s at most, or the
+reader scrolls, or the book has no anchors): lands at 383 px with the anchors 3 s late; 5 keyboard focus on text a
+slide carried off screen brings it into view; 6 export.mjs and verify.mjs call setupLevel as the reader does; 7 the
+click test now clicks the shorter Greek. Not changed: 4 on a sideways phone the curve takes the screen whole, as the
+bar is away while reading down; when it comes back (scrolling up), a row whose shorter column cannot fill the screen
+shows up to 44 px more gap below, and no one curve suits both bar positions there.
 
 ## Open / ideas
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.

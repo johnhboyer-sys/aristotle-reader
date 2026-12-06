@@ -1168,7 +1168,10 @@ describe('Reader level columns', () => {
       expect(sheet).toBeNull();
       expect(greek.style.getPropertyValue('--lc-y')).not.toBe('');
     }
-    // A click in the English no longer changes anything.
+    // A click no longer changes the lead: not on the shorter Greek (which once made it lead), nor in the English.
+    await fireEvent.click(greek.querySelector('.tok') ?? greekContent);
+    expect(greek).toHaveClass('lc-follower');
+    expect(english).not.toHaveClass('lc-follower');
     await fireEvent.click(english.querySelector('.overlay-prose')!);
     expect(greek).toHaveClass('lc-follower');
     await fireEvent(window, new CustomEvent('toggle-settings'));

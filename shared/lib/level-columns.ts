@@ -293,7 +293,7 @@ function keepInView(t: Float64Array, s: Float64Array, row: RowGeometry, view: Vi
   const free = Float64Array.from(t);
   const side = new Int8Array(n);  // +1 held at the upper bound, −1 at the lower
   let x = free;
-  for (let round = 0; round < 60; round++) {
+  for (let round = 0; round < 400; round++) {
     const d = new Float64Array(n);
     const b = new Float64Array(n);
     for (let i = 0; i < n; i++) {

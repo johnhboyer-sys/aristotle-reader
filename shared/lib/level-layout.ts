@@ -190,9 +190,9 @@ export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElemen
 }
 
 // The scroll position that puts the top of `el`, a part of a follower, at `y` on screen; null if it is in none. A
-// follower moves at its own rate as the page scrolls, so solve for the place, by halves, from the row's curve: the
-// top on screen is its unslid place, less the scroll, plus the slide, and falls as the scroll grows (the slide never
-// gains on the page).
+// follower moves at its own rate as the page scrolls: on screen its top is its unslid place, less the scroll, plus
+// the slide, which is straight between the curve's knots. So look on each straight piece for the place, and take
+// the one nearest the scroll now; failing any, the end that comes nearest.
 export function scrollToPlace(rows: readonly LeveledRow[], el: Element, y: number): number | null {
   const row = rows.find(({ follower }) => follower.contains(el));
   if (!row) return null;
@@ -202,17 +202,19 @@ export function scrollToPlace(rows: readonly LeveledRow[], el: Element, y: numbe
   const transform = content ? getComputedStyle(content).transform : 'none';
   const applied = transform && transform !== 'none' ? new DOMMatrixReadOnly(transform).m42 : 0;
   const unslid = el.getBoundingClientRect().top + scroll - applied;
-  const top = (s: number) => unslid - s + curveAt(row.curve, s);
-  let lo = 0;
-  let hi = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-  if (top(lo) <= y) return lo;
-  if (top(hi) >= y) return hi;
-  for (let i = 0; i < 40 && hi - lo > 0.25; i++) {
-    const mid = (lo + hi) / 2;
-    if (top(mid) > y) lo = mid;
-    else hi = mid;
+  const miss = (s: number) => unslid - s + curveAt(row.curve, s) - y;
+  const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  const knots = [0, ...row.curve.s.filter(s => s > 0 && s < max), max];
+  let best = NaN;
+  for (let k = 0; k + 1 < knots.length; k++) {
+    const [a, b] = [knots[k], knots[k + 1]];
+    const [ma, mb] = [miss(a), miss(b)];
+    if (ma * mb > 0) continue;
+    const s = ma === mb ? a : a + (b - a) * ma / (ma - mb);
+    if (Number.isNaN(best) || Math.abs(s - scroll) < Math.abs(best - scroll)) best = s;
   }
-  return Math.round((lo + hi) / 2);
+  if (Number.isNaN(best)) best = Math.abs(miss(0)) < Math.abs(miss(max)) ? 0 : max;
+  return Math.round(best);
 }
 
 export function updateLevel(rows: readonly LeveledRow[]) {
