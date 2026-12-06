@@ -2,7 +2,7 @@
 import json, glob, re
 from pathlib import Path
 H = Path(__file__).parent
-sent = {s for f in glob.glob(str(H / "batches/haiku-[1-4].json")) for s in json.load(open(f))["requests"]}
+sent = {s for f in glob.glob(str(H / "batches/haiku-[1-5].json")) for s in json.load(open(f))["requests"]}
 chapters = sorted({re.sub(r"-p\d+$", "", s) for s in sent})
 full = part = nopart = 0; bad_range = 0; gaps = []; covered = total = 0
 for st in chapters:

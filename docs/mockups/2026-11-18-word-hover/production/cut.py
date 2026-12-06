@@ -44,7 +44,7 @@ for si, s in enumerate(segs):
         lines[lid] = l["text"]
         for i, t in keep: greek.append([f"{lid}.{i}", t])
 
-FN = re.compile(r"\[\^[^\]]+\]")
+FN = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]\]")   # footnote markers; section markers [[s1]] (the Isagoge, 2026-12-05)
 def strip(raw):
     keep = [True] * len(raw)
     for m in FN.finditer(raw):
@@ -95,7 +95,9 @@ for g, f in greek:
     txt = lines[lid]
     pos = 0
     for k, (gg, ff) in enumerate([x for x in greek if x[0].rsplit(".", 1)[0] == lid]):
-        at = txt.index(ff, pos); pos = at + len(ff)
+        at = txt.find(ff, pos)
+        if at < 0: break   # token not in its line's text as printed (15 chapters, 2026-12-05): no sentence end here
+        pos = at + len(ff)
         if gg == g:
             if re.match(r"\s*[.·;·;]", txt[pos:]): ends.add(g)
             break
