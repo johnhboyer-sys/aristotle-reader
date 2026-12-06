@@ -252,7 +252,7 @@ function syncSetup() {
     const pts = [];
     const Q = new URLSearchParams(location.search), every = +(Q.get('every') || 1), noise = +(Q.get('noise') || 0), sent = Q.has('sent');
     let ui = 0;
-    for (const u of (sent || PROP ? [] : D.align[c])) {   // PROP: no anchors inside the chapter, plain proportion     // ?every=n keeps one unit in n; ?noise=p moves a share p of anchors to a random English word
+    for (const u of (sent || PROP ? [] : (ANCH || D.align)[c])) {   // PROP: no anchors inside the chapter, plain proportion     // ?every=n keeps one unit in n; ?noise=p moves a share p of anchors to a random English word
       if (!u.lit.length || !u.t.length) continue;
       if (ui++ % every) continue;
       if (noise && Math.random() < noise) { const ws = Object.keys(wordAt).filter(k => k.startsWith(c + ':')); u.__fake = u.__fake ?? +ws[Math.floor(Math.random() * ws.length)].split(':')[1]; }
@@ -300,8 +300,12 @@ if (SYNC) {
 }
 
 // --- data, then the opening state: τέχνη pinned ("art", with "or applied science" Loose) --------
-Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r => r.json())]).then(([d, lex]) => {
-  D = d; LEX = lex;
+// ?anchors=<file>: level columns take their anchors from another model's links (the file's align), while the
+// lights and the measuring scripts keep align.json (2026-12-05, the Haiku test)
+const ANCHF = new URLSearchParams(location.search).get('anchors'); let ANCH = null;
+Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r => r.json()),
+  ANCHF ? fetch(ANCHF).then(r => r.json()) : null]).then(([d, lex, an]) => {
+  D = d; LEX = lex; if (an) ANCH = an.align;
   let gi = 0;
   D.chapters.forEach((c, ci) => { for (let t = 0; t < D.ntoks[ci]; t++) { const el = toks[gi++]; el.dataset.c = c; el.dataset.t = t; tokAt[c + ':' + t] = el; } });
   const WORD = /[A-Za-z’'-]+/g, live = {};
@@ -331,7 +335,7 @@ Promise.all([fetch('align.json').then(r => r.json()), fetch('lex.json').then(r =
   document.documentElement.style.setProperty('--mk-ink', ink);
   document.documentElement.style.setProperty('--mk-faded', `color-mix(in srgb, ${ink} 30%, transparent)`);
   if (SYNC) document.fonts.ready.then(syncSetup);
-  window.__D = D; window.__level = () => level.map(l => l.anchors.length);
+  window.__D = D; window.__ANCH = ANCH; window.__level = () => level.map(l => l.anchors.length);
   window.__unit = t => { const u = unitFor(t); return u ? u.lit.map(w => wordAt[u.c + ':' + w]).filter(Boolean) : null; };   // for the measuring script
   if (V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-') || V.startsWith('lv-') || V === 'shot-edge') {   // NE I.6, 1096b: χωρίσαντες, whose English sits most of a screen below
     const el = tokAt['6:386']; scrollTo(0, el.getBoundingClientRect().top + scrollY - 170);

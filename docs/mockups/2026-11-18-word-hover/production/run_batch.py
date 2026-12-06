@@ -20,14 +20,20 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent / "test-i3"))
 from prompt_v6 import SCHEMA
 
-MODEL, EFFORT, MAXTOK = "claude-opus-5-5", "high", 64000
-OUT, BATCHES = HERE / "out", HERE / "batches"
+import os
+# Overrides for other runs (2026-12-05, the Haiku corpus run for level columns): BATCH_MODEL, BATCH_EFFORT,
+# BATCH_MAXTOK, and BATCH_DIR, a folder with its own prompts/, out/ and batches/ (default: this one).
+MODEL = os.environ.get("BATCH_MODEL", "claude-opus-5-5"); EFFORT = os.environ.get("BATCH_EFFORT", "high")
+MAXTOK = int(os.environ.get("BATCH_MAXTOK", 64000))
+RATES = {"claude-opus-5-5": (4, 20), "claude-haiku-5-5": (0.10, 0.50)}   # $ per million tokens, input / output
+DIR = Path(os.environ.get("BATCH_DIR", HERE)); PROMPTS = DIR / "prompts"
+OUT, BATCHES = DIR / "out", DIR / "batches"
 
 
 def params(stem):
     return dict(model=MODEL, max_tokens=MAXTOK,
                 output_config={"effort": EFFORT, "format": {"type": "json_schema", "schema": SCHEMA}},
-                messages=[{"role": "user", "content": (HERE / "prompts" / f"{stem}.txt").read_text()}])
+                messages=[{"role": "user", "content": (PROMPTS / f"{stem}.txt").read_text()}])
 
 
 def save(stem, msg):
@@ -49,9 +55,10 @@ def test(c, stem):
 
 
 def submit(c, pattern, name):
-    stems = sorted(Path(p).stem for p in glob.glob(str(HERE / "prompts" / f"{pattern}.txt")))
+    stems = sorted({Path(p).stem for pat in pattern.split(",") for p in glob.glob(str(PROMPTS / f"{pat}.txt"))})   # several patterns: comma-separated
     stems = [s for s in stems if not (OUT / f"{s}-{MODEL}.json").exists()]
     assert stems, "nothing to submit"
+    OUT.mkdir(exist_ok=True)
     b = c.messages.batches.create(requests=[Request(custom_id=s, params=MessageCreateParamsNonStreaming(**params(s))) for s in stems])
     BATCHES.mkdir(exist_ok=True)
     (BATCHES / f"{name}.json").write_text(json.dumps({"id": b.id, "requests": stems, "model": MODEL, "effort": EFFORT}))
@@ -72,7 +79,8 @@ def fetch(c, name):
         tin += out["usage"]["input_tokens"]; tout += out["usage"]["output_tokens"]
         if out["stop_reason"] != "end_turn" or "error" in out:
             bad += 1; print("BAD", r.custom_id, out["stop_reason"], out.get("error"))
-    print(f"input {tin:,} output {tout:,} tokens; ~${(tin * 4 + tout * 20) / 2e6:.2f} at batch rates; {bad} bad")
+    ri, ro = RATES[MODEL]
+    print(f"input {tin:,} output {tout:,} tokens; ~${(tin * ri + tout * ro) / 2e6:.2f} at batch rates; {bad} bad")
 
 
 if __name__ == "__main__":
