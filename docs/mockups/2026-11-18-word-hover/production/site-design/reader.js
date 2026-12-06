@@ -230,10 +230,12 @@ const READ = 0.36;
 let level = [];
 // Where the browser supports scroll-driven animations, the slide is a CSS animation on the scroll timeline, so the
 // browser moves the follower in step with the scroll itself; driving it from scroll events lags a frame on phones
-// and stutters (John, 22:41, "Stuttery"). The slide is piecewise linear in the scroll position, so keyframes at its
-// breakpoints reproduce it exactly. Elsewhere, and while keepPlace steps the scroll, the script drives it.
+// and stutters (John, 22:41, "Stuttery"). Elsewhere, and while keepPlace steps the scroll, the script drives it.
+// The slide itself is the reader's: lc.js is shared/lib/level-columns.ts (branch claude/level-columns) — a smooth
+// curve, so the follower's speed changes gently at any scrolling speed (John, 22:59, "buttery smooth").
 const SD = !new URLSearchParams(location.search).has('js') && CSS.supports && CSS.supports('animation-timeline: scroll()');
-let VH = innerHeight, sdSheet = null, jsDrive = false;
+const vhNow = () => document.documentElement.clientHeight || innerHeight;   // the small viewport: steady as a phone's bars slide
+let VH = vhNow(), VW = innerWidth, sdSheet = null, jsDrive = false;
 function lis(pts) {                      // longest run increasing in both coordinates (pts sorted by the first)
   const tails = [], prev = new Array(pts.length), idx = [];
   pts.forEach((p, i) => {
@@ -285,58 +287,37 @@ function syncSetup() {
     for (const p of run) if (p[0] > anchors[anchors.length - 1][0] && p[1] > anchors[anchors.length - 1][1]) anchors.push(p);
     anchors.push([H, FH]);
     fol.style.height = H + 'px';
-    level.push({ lead, inner, anchors, H, T: L.top + scrollY });
+    level.push({ lead, inner, anchors, H, FH });
   }
-  VH = innerHeight;
+  // Clipping the followers changes the page's length: measure the tops and the scroll range afterwards.
+  VH = vhNow(); VW = innerWidth;
+  const view = { viewport: VH, maxScroll: Math.max(0, document.documentElement.scrollHeight - VH) };
+  for (const s of level) {
+    s.T = s.lead.getBoundingClientRect().top + scrollY;
+    s.curve = LC.levelCurve({ top: s.T, height: s.H, followerHeight: s.FH, anchors: s.anchors }, view);
+  }
   if (SD) buildAnim(); else syncUpdate();
 }
-function yAt(s, S) {                     // the reading line's place in the lead, at scroll position S
-  const vh = VH, R = vh * READ, top = s.T - S, B = top + s.H;
-  const Re = B >= 2 * vh - R ? R : B >= vh ? R + (2 * vh - R - B) : B;
-  return Math.max(0, Math.min(s.H, Re - top));
-}
-function tAt(s, S) {                     // the follower's slide at scroll position S
-  const y = yAt(s, S), a = s.anchors;
-  let i = 1; while (i < a.length - 1 && a[i][0] < y) i++;
-  const [x0, y0] = a[i - 1], [x1, y1] = a[i];
-  return y - (y0 + (y1 - y0) * (x1 > x0 ? (y - x0) / (x1 - x0) : 0));
-}
+function tAt(s, S) { return LC.curveAt(s.curve, S); }   // the follower's slide at scroll position S
 function buildAnim() {
   const css = [];
   level.forEach((s, k) => {
-    const vh = VH, R = vh * READ, lo = Math.max(0, s.T - vh), hi = s.T + s.H;
-    const Ss = new Set([lo, hi, s.T + s.H - 2 * vh + R, s.T + s.H - vh, s.T - R]);
-    for (const [ay] of s.anchors) {      // invert y(S) (nondecreasing) at each anchor
-      let a = lo, b = hi; if (yAt(s, a) >= ay || yAt(s, b) < ay) continue;
-      for (let it = 0; it < 40; it++) { const m = (a + b) / 2; if (yAt(s, m) < ay) a = m; else b = m; }
-      Ss.add(b);
-    }
-    const pts = [...Ss].filter(x => x >= lo && x <= hi).sort((x, y) => x - y);
-    const kf = pts.map(S => `${(100 * (S - lo) / (hi - lo)).toFixed(5)}%{transform:translateY(${tAt(s, S).toFixed(2)}px)}`);
+    const { lo, hi, frames } = LC.levelKeyframes(s.curve);
+    const kf = frames.map(f => `${f.offset.toFixed(6)}%{transform:translateY(${f.translate}px)}`);
     css.push(`@keyframes lc${k}{${kf.join('')}}`);
     const st = s.inner.style; st.transform = '';
-    st.animation = `lc${k} linear both`; st.animationTimeline = 'scroll(root block)'; st.animationRange = `${lo.toFixed(1)}px ${hi.toFixed(1)}px`;
+    st.animation = `lc${k} linear both`; st.animationTimeline = 'scroll(root block)'; st.animationRange = `${lo}px ${hi}px`;
   });
   if (!sdSheet) { sdSheet = document.createElement('style'); document.head.append(sdSheet); }
   sdSheet.textContent = css.join('\n');
 }
 function syncUpdate() {
   if (SD && !jsDrive) return;
-  const vh = innerHeight, R = vh * READ;
-  for (const s of level) {
-    // Over the last screen of a chapter the reading line slides down to the chapter's end, so the follower's last
-    // lines are shown before the next chapter begins, rather than clipped.
-    const top = s.lead.getBoundingClientRect().top, B = top + s.H;
-    const Re = B >= 2 * vh - R ? R : B >= vh ? R + (2 * vh - R - B) : B;
-    const y = Math.max(0, Math.min(s.H, Re - top)), a = s.anchors;
-    let i = 1; while (i < a.length - 1 && a[i][0] < y) i++;
-    const [x0, y0] = a[i - 1], [x1, y1] = a[i], f = y0 + (y1 - y0) * (x1 > x0 ? (y - x0) / (x1 - x0) : 0);
-    s.inner.style.transform = `translateY(${(y - f).toFixed(1)}px)`;
-  }
+  for (const s of level) s.inner.style.transform = `translateY(${tAt(s, scrollY).toFixed(2)}px)`;
 }
 if (SYNC) {
   addEventListener('scroll', syncUpdate, { passive: true });
-  let t = null; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(syncSetup, 120); });
+  let t = null; addEventListener('resize', () => { if (innerWidth === VW && vhNow() === VH) return; clearTimeout(t); t = setTimeout(syncSetup, 120); });
 }
 
 // --- data, then the opening state: τέχνη pinned ("art", with "or applied science" Loose) --------
