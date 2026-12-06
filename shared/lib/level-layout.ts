@@ -1,0 +1,168 @@
+import type { LevelAnchor } from './data';
+import { buildAnchors, followerOffset, levelKeyframes, readingLine, resolveWords, READ, type Point } from './level-columns';
+
+export interface LeveledRow {
+  row: HTMLElement;
+  lead: HTMLElement;
+  follower: HTMLElement;
+  height: number;
+  anchors: Point[];
+}
+
+let nextAnimationId = 0;
+
+export function stopLevelAnimation(rows: readonly LeveledRow[]) {
+  for (const { lead, follower } of rows) {
+    for (const column of [lead, follower]) {
+      const style = column.querySelector<HTMLElement>(':scope > .lc-content')?.style;
+      style?.removeProperty('transform');
+      style?.removeProperty('animation');
+      style?.removeProperty('animation-timeline');
+      style?.removeProperty('animation-range');
+    }
+  }
+}
+
+export function clearLevel(rows: readonly LeveledRow[]) {
+  stopLevelAnimation(rows);
+  for (const { row, follower } of rows) {
+    row.classList.remove('lc-row');
+    follower.classList.remove('lc-follower');
+    follower.style.removeProperty('--lc-height');
+    follower.style.removeProperty('--lc-y');
+  }
+}
+
+function proseNodes(column: HTMLElement): Text[] {
+  const nodes: Text[] = [];
+  for (const prose of column.querySelectorAll('.overlay-prose')) {
+    const walker = document.createTreeWalker(prose, NodeFilter.SHOW_TEXT, {
+      acceptNode: node => node.parentElement?.closest('.fn-marker, .bk-num, .eng-table')
+        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT,
+    });
+    while (walker.nextNode()) nodes.push(walker.currentNode as Text);
+  }
+  return nodes;
+}
+
+export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], greekLeads: boolean): LeveledRow[] {
+  const chapters = new Map<string, LevelAnchor[]>();
+  for (const anchor of anchors) {
+    const chapter = anchor[3];
+    if (!chapters.has(chapter)) chapters.set(chapter, []);
+    chapters.get(chapter)!.push(anchor);
+  }
+  const rowsByChapter = new Map<string, { row: HTMLElement; greek: HTMLElement; english: HTMLElement }[]>();
+  for (const row of body.querySelectorAll<HTMLElement>('.seg-row[data-chapter]')) {
+    const chapter = row.dataset.chapter!;
+    if (!chapters.has(chapter)) continue;
+    const greek = row.querySelector<HTMLElement>(':scope > .greek-col');
+    const english = row.querySelector<HTMLElement>(':scope > .english-col');
+    if (!greek || !english) continue;
+    if (!rowsByChapter.has(chapter)) rowsByChapter.set(chapter, []);
+    rowsByChapter.get(chapter)!.push({ row, greek, english });
+  }
+
+  // Index both halves in DOM order. A continuation can live in another row.
+  const lines = new Map<string, HTMLElement[]>();
+  for (const line of body.querySelectorAll<HTMLElement>('.greek-col [id^="L"]')) {
+    const id = line.id.replace(/-c$/, '');
+    if (!lines.has(id)) lines.set(id, []);
+    lines.get(id)!.push(...line.querySelectorAll<HTMLElement>('.tok'));
+  }
+
+  const pairsByRow = new Map<HTMLElement, { token: HTMLElement; range: Range }[]>();
+  const candidates = [];
+  for (const [chapter, rows] of rowsByChapter) {
+    const refs = chapters.get(chapter)!;
+    const words = resolveWords(rows.flatMap(({ english }) => proseNodes(english)),
+      refs.map(([, , , , word, text]) => ({ word, text })));
+    refs.forEach(([column, line, index], i) => {
+      const token = lines.get(`L${column}-${line}`)?.[index];
+      const word = words[i];
+      const row = token?.closest<HTMLElement>('.seg-row');
+      if (!token || !word || !row || row !== word.node.parentElement?.closest('.seg-row')) return;
+      const range = document.createRange();
+      range.setStart(word.node, word.start);
+      range.setEnd(word.node, word.end);
+      if (!pairsByRow.has(row)) pairsByRow.set(row, []);
+      pairsByRow.get(row)!.push({ token, range });
+    });
+
+    for (const { row, greek, english } of rows) {
+      const g = greek.getBoundingClientRect();
+      const e = english.getBoundingClientRect();
+      // Stacked/hidden columns and DOMs without layout have no geometry to sync.
+      if (!g.width || !e.width || !g.height || !e.height || (g.right > e.left && e.right > g.left)) continue;
+      const [lead, follower] = greekLeads ? [greek, english] : [english, greek];
+      candidates.push({ row, lead, follower });
+    }
+  }
+  // Set align-self before measuring natural heights so the grid does not
+  // stretch the shorter column to the taller one's height.
+  for (const { row } of candidates) row.classList.add('lc-row');
+  const measured = candidates.map(({ row, lead, follower }) => {
+    const height = lead.getBoundingClientRect().height;
+    const l = lead.firstElementChild!.getBoundingClientRect();
+    const f = follower.firstElementChild!.getBoundingClientRect();
+    const points: Point[] = [];
+    if (height && f.height) {
+      for (const { token, range } of pairsByRow.get(row) ?? []) {
+        const g = token.getBoundingClientRect();
+        const e = range.getBoundingClientRect();
+        if (!g.height || !e.height) continue;
+        const [a, b] = greekLeads ? [g, e] : [e, g];
+        points.push([a.top + a.height / 2 - l.top, b.top + b.height / 2 - f.top]);
+      }
+    }
+    return { row, lead, follower, height, followerHeight: f.height, points };
+  });
+  const leveled: LeveledRow[] = [];
+  for (const { row, lead, follower, height, followerHeight, points } of measured) {
+    if (!height || !followerHeight) {
+      row.classList.remove('lc-row');
+      continue;
+    }
+    follower.classList.add('lc-follower');
+    follower.style.setProperty('--lc-height', `${height}px`);
+    leveled.push({ row, lead, follower, height, anchors: buildAnchors(points, height, followerHeight) });
+  }
+  return leveled;
+}
+
+export function animateLevel(rows: readonly LeveledRow[], viewport: number, sheet: HTMLStyleElement | null) {
+  if (!sheet) {
+    sheet = document.createElement('style');
+    sheet.id = `reader-level-${++nextAnimationId}`;
+    document.head.append(sheet);
+  }
+  const prefix = sheet.id;
+  const scroll = window.scrollY;
+  const curves = rows.map(({ lead, height, anchors }) =>
+    levelKeyframes({ top: lead.getBoundingClientRect().top + scroll, height, anchors }, viewport));
+
+  sheet.textContent = curves.map(({ frames }, i) => {
+    const keyframes = frames.map(({ offset, translate }) =>
+      `${offset}%{transform:translateY(${translate}px)}`).join('');
+    return `@keyframes ${prefix}-${i}{${keyframes}}`;
+  }).join('\n');
+
+  rows.forEach(({ follower }, i) => {
+    const content = follower.querySelector<HTMLElement>(':scope > .lc-content')!;
+    const { lo, hi } = curves[i];
+    content.style.setProperty('animation', `${prefix}-${i} linear both`);
+    // The shorthand resets the timeline, so assign it afterwards.
+    content.style.setProperty('animation-timeline', 'scroll(root block)');
+    content.style.setProperty('animation-range', `${lo}px ${hi}px`);
+    follower.style.removeProperty('--lc-y');
+  });
+  return sheet;
+}
+
+export function updateLevel(rows: readonly LeveledRow[], viewport: number) {
+  const offsets = rows.map(({ lead, height, anchors }) => {
+    const y = readingLine(viewport * READ, lead.getBoundingClientRect().top, height, viewport);
+    return followerOffset(y, anchors);
+  });
+  rows.forEach(({ follower }, i) => follower.style.setProperty('--lc-y', `${offsets[i]}px`));
+}

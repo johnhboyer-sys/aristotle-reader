@@ -500,6 +500,29 @@ export function fetchQuotations(work: string): Promise<Quotation[]> {
   return _quotations(work);
 }
 
+export type LevelAnchor = [column: string, line: string, tok: number, chapter: string, word: number, text: string];
+export interface LevelData {
+  v: 1;
+  t: Record<string, { src: 'opus+codex' | 'opus' | 'haiku'; a: LevelAnchor[] }>;
+}
+
+const _level = memoAsyncBy<string, LevelData | null>(async key => {
+  const at = key.lastIndexOf(':');
+  const work = key.slice(0, at);
+  const book = key.slice(at + 1).padStart(2, '0');
+  try {
+    const response = await fetch(`${workBase(work)}/level/book-${book}.json`);
+    const data = response.ok ? await response.json() : null;
+    return data?.v === 1 && data.t ? data : null;
+  } catch {
+    return null;
+  }
+});
+
+export function fetchLevel(work: string, n: number): Promise<LevelData | null> {
+  return _level(`${work}:${n}`);
+}
+
 // The combo-search lemma picker: fold key -> the headwords a lemma slot can
 // match, commonest first. Sharded by fold-initial letter like the LSJ, so
 // typing into the picker fetches one small file rather than the whole

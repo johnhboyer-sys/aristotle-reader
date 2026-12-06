@@ -700,6 +700,18 @@ body {
   text-wrap: pretty;
 }
 
+.lc-content { display: contents; }
+@media screen {
+  .reader-body:has(.lc-row) { overflow-anchor: none; }
+  .lc-row > :is(.greek-col, .english-col) { align-self: start; }
+  .lc-row > :is(.greek-col, .english-col) > .lc-content { display: flow-root; position: relative; }
+  .lc-row > .lc-follower { height: var(--lc-height); clip-path: inset(0 -6rem 0 -6rem); }
+  .lc-follower > .lc-content { transform: translateY(var(--lc-y, 0px)); }
+}
+@media print {
+  .lc-follower > .lc-content { animation: none !important; }
+}
+
 /* ── Greek lines ──────────────────────────────────────────────────── */
 
 .greek-line {

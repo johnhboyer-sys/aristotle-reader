@@ -68,6 +68,7 @@ vi.mock('../lib/data', async (importOriginal) => {
       '1': [{ chapter: '1', column: '1094a', line: '1', bekker: '1094a' }],
     })),
     fetchQuotations: vi.fn(async () => []),
+    fetchLevel: vi.fn(async () => null),
     fetchFigures: vi.fn(async () => ({})),
     fetchSidenotes: vi.fn(async () => ({})),
   };
@@ -1091,6 +1092,118 @@ describe('Reader.svelte', () => {
   });
 });
 
+
+describe('Reader level columns', () => {
+  beforeEach(() => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=ostwald');
+    vi.spyOn(window, 'innerWidth', 'get').mockReturnValue(1152);
+  });
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    localStorage.removeItem('reader-level');
+  });
+
+  async function mountLevelReader() {
+    const { fetchLevel } = await import('../lib/data');
+    vi.mocked(fetchLevel).mockResolvedValueOnce({
+      v: 1, t: { third: { src: 'haiku', a: [['1094a', '1', 0, '1', 2, 'virtue']] } },
+    });
+    const reader = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
+    await vi.waitFor(() => expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1));
+    await fireEvent(window, new CustomEvent('toggle-settings'));
+    return reader.container;
+  }
+
+  function expectNoLevelling(container: HTMLElement) {
+    expect(container.querySelector('.lc-row, .lc-follower')).toBeNull();
+    const columns = container.querySelectorAll<HTMLElement>('.greek-col, .english-col, .lc-content');
+    expect(columns.length).toBeGreaterThan(0);
+    for (const column of columns) {
+      expect(column.style.transform).toBe('');
+      expect(column.style.getPropertyValue('animation')).toBe('');
+      expect(column.style.getPropertyValue('animation-timeline')).toBe('');
+      expect(column.style.getPropertyValue('animation-range')).toBe('');
+      expect(column.style.height).toBe('');
+      expect(column.style.clipPath).toBe('');
+      expect(column.style.getPropertyValue('--lc-height')).toBe('');
+      expect(column.style.getPropertyValue('--lc-y')).toBe('');
+    }
+  }
+
+  it('defaults to on with matching data and settles with zero layout', async () => {
+    const container = await mountLevelReader();
+    expect(await screen.findByRole('checkbox', { name: 'Level columns' })).toBeChecked();
+    expectNoLevelling(container);
+  });
+
+  it.each([true, false])('switches lead and clears the follower on disable (scroll timeline supported: %s)', async (supportsTimeline) => {
+    vi.stubGlobal('CSS', Object.assign(Object.create(CSS), { supports: () => supportsTimeline }));
+    vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+      if (this.matches('.greek-col, .greek-col > .lc-content')) return new DOMRect(80, 0, 400, 500);
+      if (this.matches('.english-col, .english-col > .lc-content')) return new DOMRect(544, 0, 400, 600);
+      return new DOMRect();
+    });
+    const container = await mountLevelReader();
+    const english = container.querySelector<HTMLElement>('.english-col')!;
+    const greek = container.querySelector<HTMLElement>('.greek-col')!;
+    const englishContent = english.querySelector<HTMLElement>('.lc-content')!;
+    const greekContent = greek.querySelector<HTMLElement>('.lc-content')!;
+    await vi.waitFor(() => expect(english).toHaveClass('lc-follower'));
+    expect(english).toHaveStyle('--lc-height: 500px');
+    const sheet = document.head.querySelector('style[id^="reader-level-"]');
+    if (supportsTimeline) {
+      expect(sheet?.textContent).toContain(`@keyframes ${sheet?.id}-0`);
+      expect(englishContent.style.getPropertyValue('animation-timeline')).toBe('scroll(root block)');
+      expect(englishContent.style.getPropertyValue('animation-range')).toBe('0px 500px');
+      expect(english.style.getPropertyValue('--lc-y')).toBe('');
+    } else {
+      expect(sheet).toBeNull();
+      expect(english.style.getPropertyValue('--lc-y')).not.toBe('');
+    }
+    await fireEvent.click(english.querySelector('.overlay-prose')!);
+    expect(english).not.toHaveClass('lc-follower');
+    expect(englishContent.style.getPropertyValue('animation')).toBe('');
+    expect(englishContent.style.getPropertyValue('animation-timeline')).toBe('');
+    expect(englishContent.style.getPropertyValue('animation-range')).toBe('');
+    expect(greek).toHaveStyle('--lc-height: 600px');
+    if (supportsTimeline) {
+      expect(document.head.querySelector('style[id^="reader-level-"]')).toBe(sheet);
+      expect(greekContent.style.getPropertyValue('animation-range')).toBe('0px 600px');
+      expect(greek.style.getPropertyValue('--lc-y')).toBe('');
+    } else {
+      expect(greek.style.getPropertyValue('--lc-y')).not.toBe('');
+    }
+    await fireEvent(window, new CustomEvent('toggle-settings'));
+    await fireEvent.click(screen.getByRole('checkbox', { name: 'Level columns' }));
+    await vi.waitFor(() => expectNoLevelling(container));
+    expect(document.head.querySelector('style[id^="reader-level-"]')).toBeNull();
+  });
+
+  it('restores the off preference and clears it on reset', async () => {
+    localStorage.setItem('reader-level', '0');
+    const container = await mountLevelReader();
+    expect(await screen.findByRole('checkbox', { name: 'Level columns' })).not.toBeChecked();
+    expectNoLevelling(container);
+    await fireEvent.click(screen.getByRole('button', { name: /^Reset$/ }));
+    const checkbox = screen.getByRole('checkbox', { name: 'Level columns' });
+    expect(checkbox).toBeChecked();
+    expect(localStorage.getItem('reader-level')).toBeNull();
+    await fireEvent.click(checkbox);
+    expect(localStorage.getItem('reader-level')).toBe('0');
+  });
+
+  it.each([
+    ['greek', '?view=greek'],
+    ['compare', '?trans=compare'],
+  ])('leaves columns alone in %s mode', async (mode, query) => {
+    window.history.replaceState(null, '', `/EN/book/1${query}`);
+    const container = await mountLevelReader();
+    expect(container.querySelector(mode === 'greek' ? '.view-greek' : '.trans-compare')).toBeInTheDocument();
+    expect(screen.queryByRole('checkbox', { name: 'Level columns' })).toBeNull();
+    expectNoLevelling(container);
+  });
+});
 
 it('B rereads the settled viewport on mount before opening Aa', async () => {
   const width = vi.spyOn(window, 'innerWidth', 'get').mockReturnValueOnce(980).mockReturnValue(844);

@@ -574,6 +574,8 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 /* Print: none of the reader's screen furniture. The book head prints under
    the masthead (global.css .print-head), set in the masthead's faces. */
 @media print {
+  .dir-b .b-row > .lc-follower { height: auto; clip-path: none; }
+  .dir-b .lc-follower > .lc-content { transform: none; }
   .dir-b .b-rh, .dir-b .b-toc, .dir-b .b-side, .dir-b .b-note, .dir-b .skip-to-text { display: none !important; }
   .frame.dir-b.pg-reader { container-type: normal; background: #fff; }
   .dir-b .b-bookh { margin: 0 0 0.9rem; }

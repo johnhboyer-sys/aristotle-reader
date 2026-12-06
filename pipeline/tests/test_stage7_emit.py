@@ -7,7 +7,7 @@ report. A missing file is the normal case.
 import json
 from pathlib import Path
 
-from aristotle_pipeline.stage7_emit import copy_quotations
+from aristotle_pipeline.stage7_emit import copy_level, copy_quotations
 
 ROW = {
     "column": "1000b",
@@ -41,6 +41,30 @@ def test_quotations_file_absent_is_silent(tmp_path: Path):
     copy_quotations(work_id="EN", out_dir=out_dir, data_dir=tmp_path / "quotations")
 
     assert not (out_dir / "quotations.json").exists()
+
+
+def test_level_copies_only_json_for_the_requested_work(tmp_path: Path):
+    source = tmp_path / "input"
+    work = source / "EN"
+    work.mkdir(parents=True)
+    (work / "book-01.json").write_bytes(b'{"v":1,"t":{}}')
+    (work / "book-02.json").write_bytes(b'{"v":1,"t":{"english":{"a":[]}}}')
+    (work / "notes.txt").write_text("notes", encoding="utf-8")
+    out = tmp_path / "out"
+    out.mkdir()
+
+    copy_level(work_id="EN", out_dir=out, data_dir=source)
+
+    assert sorted(p.name for p in (out / "level").iterdir()) == ["book-01.json", "book-02.json"]
+    for book in (out / "level").iterdir():
+        assert book.read_bytes() == (work / book.name).read_bytes()
+
+
+def test_level_absent_work_is_silent(tmp_path: Path, capsys):
+    copy_level(work_id="EN", out_dir=tmp_path, data_dir=tmp_path / "input")
+
+    assert not (tmp_path / "level").exists()
+    assert capsys.readouterr() == ("", "")
 
 
 def test_chapter_range_ends_on_the_last_real_line_before_the_next_chapter():
