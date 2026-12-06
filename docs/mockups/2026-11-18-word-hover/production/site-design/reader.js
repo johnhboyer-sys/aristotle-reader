@@ -27,7 +27,9 @@ if (R2) on = V.startsWith('edge-') || V.startsWith('dk-') || V.startsWith('sync-
 const edge = V === 'edge-mark' || V === 'shot-edge' || V.startsWith('dk-') || V.startsWith('sync-');
 const clickOnly = false;                 // 'a click does both' was struck by John, 2026-12-05 20:04
 const two = tap === 'two' || V === 'dk-two' || V.startsWith('sync-');
-const SYNC = V === 'sync-g' || V.startsWith('dk-') ? 'g' : V === 'sync-e' ? 'e' : null;   // the desktop-click options run on level columns (John 20:40)
+// Level columns: which language leads. sync-click and the desktop-click options: the language last clicked leads (John 20:40).
+let SYNC = V === 'sync-g' || V === 'sync-click' || V.startsWith('dk-') ? 'g' : V === 'sync-e' ? 'e' : null;
+const LEAD_CLICK = V === 'sync-click' || V.startsWith('dk-');
 
 // --- chrome for the option ------------------------------------------------------------------
 const head = document.querySelector('.b-bk-s');
@@ -192,6 +194,10 @@ rb.addEventListener('pointerleave', ev => {
 });
 rb.addEventListener('click', ev => {
   const el = target(ev);
+  if (LEAD_CLICK && el) {                             // the clicked language leads; the clicked word stays where it is
+    const lead = el.classList.contains('tok') ? 'g' : 'e';
+    if (lead !== SYNC) keepPlace(el, () => { SYNC = lead; });
+  }
   if (!tap && !two) {                                  // desktop, model A
     if (!el) { if (clickOnly && !panel) { pinned = null; clear(); } return; }
     if (el.classList.contains('tok')) { pinned = el; show(unitFor(el), el); openPanel(el); return; }   // the dictionary, as now; its word stays lit while it is open
@@ -235,9 +241,10 @@ function syncSetup() {
     const c = row.dataset.chapter, gc = row.querySelector('.greek-col'), ec = row.querySelector('.english-col');
     if (!D.align[c] || !gc || !ec) continue;
     const [lead, fol] = SYNC === 'g' ? [gc, ec] : [ec, gc];
-    let inner = fol.querySelector(':scope > .wl-f');
-    if (!inner) { inner = document.createElement('div'); inner.className = 'wl-f'; inner.append(...fol.childNodes); fol.append(inner); fol.classList.add('wl-fol'); }
-    inner.style.transform = ''; fol.style.height = '';
+    for (const col of [gc, ec]) if (!col.querySelector(':scope > .wl-f')) { const w = document.createElement('div'); w.className = 'wl-f'; w.append(...col.childNodes); col.append(w); }
+    for (const col of [gc, ec]) { col.firstElementChild.style.transform = ''; col.style.height = ''; }
+    lead.classList.remove('wl-fol'); fol.classList.add('wl-fol');
+    const inner = fol.firstElementChild;
     const L = lead.getBoundingClientRect(), F = inner.getBoundingClientRect();
     const pts = [];
     for (const u of D.align[c]) {
