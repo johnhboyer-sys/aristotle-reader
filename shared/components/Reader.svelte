@@ -400,6 +400,7 @@
   let scrollTimelineSupported = false;
   let levelSheet: HTMLStyleElement | null = null;
   let levelViewport = 0;
+  let levelWidth = 0;
   let levelFrame = 0;
   let levelResizeTimer: ReturnType<typeof setTimeout>;
   let pinFrame = 0;
@@ -415,7 +416,7 @@
 
   function playLevelAnimation() {
     if (scrollTimelineSupported && leveledRows.length) {
-      levelSheet = animateLevel(leveledRows, levelViewport, levelSheet);
+      levelSheet = animateLevel(leveledRows, levelSheet);
     }
   }
 
@@ -423,16 +424,20 @@
     clearLevel(leveledRows);
     leveledRows = [];
     if (readerBody && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {   // rows whose columns stack are skipped in setupLevel
-      levelViewport = window.innerHeight;
-      leveledRows = setupLevel(readerBody, levelAnchors, greekLeads);
+      // The root's client height is the small viewport on phones: it does not change as the browser's bars
+      // slide in and out, so the slide is not rebuilt mid-scroll.
+      levelViewport = document.documentElement.clientHeight || window.innerHeight;
+      levelWidth = window.innerWidth;
+      leveledRows = setupLevel(readerBody, levelAnchors, greekLeads, levelViewport);
     }
     if (!leveledRows.length) {
+      levelWidth = 0;
       levelSheet?.remove();
       levelSheet = null;
     } else if (scrollTimelineSupported && !scriptDrive) {
       playLevelAnimation();
     } else {
-      updateLevel(leveledRows, levelViewport);
+      updateLevel(leveledRows);
     }
   }
 
@@ -442,11 +447,13 @@
     if (scrollTimelineSupported || !leveledRows.length || levelFrame) return;
     levelFrame = requestAnimationFrame(() => {
       levelFrame = 0;
-      updateLevel(leveledRows, levelViewport);
+      updateLevel(leveledRows);
     });
   }
 
   function onLevelResize() {
+    // A phone's bars sliding in or out resize the window without changing the layout.
+    if (window.innerWidth === levelWidth && (document.documentElement.clientHeight || window.innerHeight) === levelViewport) return;
     clearTimeout(levelResizeTimer);
     levelResizeTimer = setTimeout(scheduleEven, 120);
   }
@@ -1685,7 +1692,7 @@
     for (let i = 0; i < 10 && Math.abs(distance) > 0.5; i++) {
       const step = distance / rate;
       window.scrollBy({ top: step, behavior: 'instant' });
-      updateLevel(leveledRows, levelViewport);
+      updateLevel(leveledRows);
       const next = offset();
       if (Math.abs(step) > 0.5 && distance !== next) rate = (distance - next) / step;
       if (distance === next) break;
@@ -1736,7 +1743,7 @@
     reflowPoint = { pointY, startY: pointY() };
     if (scrollTimelineSupported) {
       stopLevelAnimation(leveledRows);
-      updateLevel(leveledRows, levelViewport);
+      updateLevel(leveledRows);
     }
     suppressArmUntil = Date.now() + 500;
     const until = Date.now() + 360;
@@ -1745,7 +1752,7 @@
       const { pointY, startY } = reflowPoint;
       const reflowing = Date.now() < until;
       if (!reflowing && levelData) setupColumns(true);
-      else if (leveledRows.length) updateLevel(leveledRows, levelViewport);
+      else if (leveledRows.length) updateLevel(leveledRows);
       const delta = pointY() - startY;
       if (Math.abs(delta) >= 0.5) {
         if (leveledRows.length) restorePlace(pointY, startY);

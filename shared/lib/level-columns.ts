@@ -36,7 +36,8 @@ export function buildAnchors(points: readonly Point[], height: number, followerH
   return anchors;
 }
 
-export function followerOffset(y: number, anchors: readonly Point[]): number {
+// The follower's position in the lead column's coordinates: piecewise linear between anchors.
+export function followerAt(y: number, anchors: readonly Point[]): number {
   let lo = 1;
   let hi = anchors.length - 1;
   while (lo < hi) {
@@ -46,65 +47,190 @@ export function followerOffset(y: number, anchors: readonly Point[]): number {
   }
   const [x0, y0] = anchors[lo - 1];
   const [x1, y1] = anchors[lo];
-  const followerY = y0 + (y1 - y0) * (x1 > x0 ? (y - x0) / (x1 - x0) : 0);
-  return y - followerY;
+  return y0 + (y1 - y0) * (x1 > x0 ? (y - x0) / (x1 - x0) : 0);
 }
 
+// The reading line sits this far down the screen.
 export const READ = 0.36;
 
-export function readingLine(line: number, top: number, height: number, viewport: number): number {
-  const bottom = top + height;
-  const rampStart = 2 * viewport - line;
-  const effective = bottom >= rampStart ? line : bottom >= viewport ? line + (rampStart - bottom) : bottom;
-  return Math.max(0, Math.min(height, effective - top));
+export interface View {
+  viewport: number;   // screen height, px
+  maxScroll: number;  // the page's largest scroll position, px
 }
 
-interface RowGeometry {
-  top: number;
-  height: number;
+// A smooth minimum: min(a, b) with the corner rounded over width k.
+function softMin(a: number, b: number, k: number) {
+  const h = Math.max(k - Math.abs(a - b), 0) / k;
+  return Math.min(a, b) - h * h * k / 4;
+}
+
+// The document position read at scroll position S: the reading line, pulled up to the top of the screen at the top
+// of the page and down to its bottom at the end, so that every row can be read whole at either end of the page.
+export function readingPoint(scroll: number, view: View): number {
+  const { viewport, maxScroll } = view;
+  const k = viewport / 2;
+  const top = softMin(scroll + viewport * READ, 2 * scroll, k);
+  return -softMin(-top, -(2 * scroll - maxScroll + viewport), k);
+}
+
+export interface RowGeometry {
+  top: number;             // the lead column's top in document px
+  height: number;          // the lead column's height
+  followerHeight: number;  // the follower's natural height
   anchors: readonly Point[];
 }
 
-export function yAt(row: RowGeometry, scroll: number, viewport: number): number {
-  return readingLine(viewport * READ, row.top - scroll, row.height, viewport);
+export interface Curve {
+  lo: number;   // scroll positions where the row enters and leaves the screen
+  hi: number;
+  s: number[];  // knots: scroll position ...
+  t: number[];  // ... and the follower's offset there
 }
 
-export function tAt(row: RowGeometry, scroll: number, viewport: number): number {
-  return followerOffset(yAt(row, scroll, viewport), row.anchors);
-}
-
-export function levelKeyframes(row: RowGeometry, viewport: number) {
-  const { top, height, anchors } = row;
-  const line = viewport * READ;
-  const lo = Math.max(0, top - viewport);
-  const hi = top + height;
-  const rampStart = hi - 2 * viewport + line;
-  const rampEnd = hi - viewport;
-  const startsMoving = top - line;
-  const breaks = new Set([lo, hi, rampStart, rampEnd, startsMoving]);
-  // For short rows the ramp begins while y is still clamped to zero.
-  if (rampStart < startsMoving) breaks.add(top + height / 2 - viewport);
-
-  const firstY = yAt(row, lo, viewport);
-  const lastY = yAt(row, hi, viewport);
-  // The ramp points already account for the first and last anchors.
-  for (let i = 1; i < anchors.length - 1; i++) {
-    const [leadY] = anchors[i];
-    if (firstY >= leadY || lastY < leadY) continue;
-    let left = lo;
-    let right = hi;
-    for (let step = 0; step < 40; step++) {
-      const mid = (left + right) / 2;
-      if (yAt(row, mid, viewport) < leadY) left = mid;
-      else right = mid;
-    }
-    breaks.add(right);
+// Solve a symmetric pentadiagonal system (diagonal d, first and second off-diagonals e and f) by LDLᵀ.
+function solvePenta(d: Float64Array, e: Float64Array, f: Float64Array, b: Float64Array) {
+  const n = d.length;
+  const D = new Float64Array(n);
+  const L1 = new Float64Array(n);
+  const L2 = new Float64Array(n);
+  const x = new Float64Array(n);
+  for (let i = 0; i < n; i++) {
+    let di = d[i];
+    if (i >= 1) di -= L1[i - 1] * L1[i - 1] * D[i - 1];
+    if (i >= 2) di -= L2[i - 2] * L2[i - 2] * D[i - 2];
+    D[i] = di;
+    if (i + 1 < n) L1[i] = (e[i] - (i >= 1 ? L2[i - 1] * L1[i - 1] * D[i - 1] : 0)) / di;
+    if (i + 2 < n) L2[i] = f[i] / di;
   }
+  for (let i = 0; i < n; i++) x[i] = b[i] - (i >= 1 ? L1[i - 1] * x[i - 1] : 0) - (i >= 2 ? L2[i - 2] * x[i - 2] : 0);
+  for (let i = 0; i < n; i++) x[i] /= D[i];
+  for (let i = n - 1; i >= 0; i--) x[i] -= (i + 1 < n ? L1[i] * x[i + 1] : 0) + (i + 2 < n ? L2[i] * x[i + 2] : 0);
+  return x;
+}
 
-  const frames = [...breaks].filter(scroll => scroll >= lo && scroll <= hi)
-    .sort((a, b) => a - b)
-    .map(scroll => ({ offset: 100 * ((scroll - lo) / (hi - lo)), translate: tAt(row, scroll, viewport) }));
-  return { lo, hi, frames };
+export const STEP = 4;          // px of scroll between samples
+export const SMOOTH = 700;      // px: the shortest wavelength the slide keeps where it need not bend more gently
+// The most the slide may bend over one sample step, px: its rate relative to the page then changes by at most
+// BEND / STEP² per px of scroll, about 3% of the page’s speed per frame at 1000 px/s and 60 Hz, as gentle as a
+// fling’s own slowing.
+export const BEND = 0.03;
+export const TOLERANCE = 0.05;  // px: how far the keyframes may stray from the smooth curve
+
+// The follower's offset as a function of scroll position. Exactly level at the reading line, the offset is
+// y − f(y), y being the lead position at the reading line and f the anchors' map. That target bends sharply at
+// every anchor, which makes the follower lurch. The slide is instead the smoothing spline through it that minimises
+//   Σ (t − target)² + Σ λₖ (Δ²t)ₖ²
+// with λ stiffened, round by round, around every bend sharper than BEND. Outside the row the offset is fixed: 0
+// until the reading point reaches the row (the follower's start stays in view) and height − followerHeight once it
+// has passed (its end does).
+export function levelCurve(row: RowGeometry, view: View, smooth = SMOOTH): Curve {
+  const { top, height, followerHeight, anchors } = row;
+  const lo = Math.max(0, top - view.viewport);
+  const hi = Math.max(lo + 1, top + height);
+  const n = Math.max(3, Math.ceil((hi - lo) / STEP) + 1);
+  const s = new Float64Array(n);
+  const target = new Float64Array(n);
+  const end = height - followerHeight;
+  // The reading point rises with scroll, so the samples inside the row are one run, i0..i1.
+  let i0 = n;
+  let i1 = -1;
+  for (let i = 0; i < n; i++) {
+    s[i] = lo + (hi - lo) * i / (n - 1);
+    const y = readingPoint(s[i], view) - top;
+    if (y <= 0) target[i] = 0;
+    else if (y >= height) target[i] = end;
+    else {
+      target[i] = y - followerAt(y, anchors);
+      i0 = Math.min(i0, i);
+      i1 = i;
+    }
+  }
+  const t = Float64Array.from(target);
+  const base = (smooth / (2 * Math.PI * STEP)) ** 4;
+  const lambda = new Float64Array(n).fill(base);
+  for (let round = 0; round < 20 && i1 >= i0; round++) {
+    // Solve for the samples inside the row; the fixed ones outside enter the right-hand side.
+    const m = i1 - i0 + 1;
+    const d = new Float64Array(m);
+    const e = new Float64Array(m);
+    const f = new Float64Array(m);
+    const b = new Float64Array(m);
+    for (let i = i0; i <= i1; i++) {
+      d[i - i0] = 1;
+      b[i - i0] = target[i];
+    }
+    const stencil = [1, -2, 1];
+    for (let k = Math.max(1, i0 - 1); k <= Math.min(n - 2, i1 + 1); k++) {
+      for (let a = 0; a < 3; a++) {
+        const ia = k - 1 + a;
+        if (ia < i0 || ia > i1) continue;
+        for (let c = 0; c < 3; c++) {
+          const ic = k - 1 + c;
+          const v = lambda[k] * stencil[a] * stencil[c];
+          if (ic < i0 || ic > i1) b[ia - i0] -= v * t[ic];
+          else if (ic === ia) d[ia - i0] += v;
+          else if (ic === ia + 1) e[ia - i0] += v;
+          else if (ic === ia + 2) f[ia - i0] += v;
+        }
+      }
+    }
+    const x = solvePenta(d, e, f, b);
+    for (let i = i0; i <= i1; i++) t[i] = x[i - i0];
+    // Stiffen a short stretch around each bend that is too sharp (the bend alone, and it only moves aside), a
+    // little each round: stiffening too much at once makes the follower lag far behind at the start of a row.
+    const stiffen = new Float64Array(n).fill(1);
+    let sharp = 0;
+    for (let k = 1; k + 1 < n; k++) {
+      const bend = Math.abs(t[k - 1] - 2 * t[k] + t[k + 1]);
+      if (bend <= BEND) continue;
+      sharp++;
+      const by = Math.min(4, bend / BEND);
+      for (let j = Math.max(0, k - 8); j <= Math.min(n - 1, k + 8); j++) stiffen[j] = Math.max(stiffen[j], by);
+    }
+    if (!sharp) break;
+    for (let k = 0; k < n; k++) lambda[k] = Math.min(base * 1e4, lambda[k] * stiffen[k]);
+  }
+  // Keyframes: the fewest knots whose straight pieces stay within TOLERANCE of the curve.
+  const knots = [0];
+  let from = 0;
+  let low = -Infinity;
+  let high = Infinity;
+  for (let j = 1; j < n; j++) {
+    const ds = s[j] - s[from];
+    const slope = (t[j] - t[from]) / ds;
+    if (j > from + 1 && (slope < low || slope > high)) {
+      knots.push(j - 1);
+      from = j - 1;
+      low = -Infinity;
+      high = Infinity;
+      j--;
+      continue;
+    }
+    low = Math.max(low, (t[j] - TOLERANCE - t[from]) / ds);
+    high = Math.min(high, (t[j] + TOLERANCE - t[from]) / ds);
+  }
+  if (knots.at(-1) !== n - 1) knots.push(n - 1);
+  return { lo, hi, s: knots.map(k => s[k]), t: knots.map(k => Math.round(t[k] * 100) / 100) };
+}
+
+// The follower's offset at a scroll position: the curve's straight pieces, as a linear CSS animation plays them.
+export function curveAt(curve: Curve, scroll: number): number {
+  const { s, t } = curve;
+  if (scroll <= s[0]) return t[0];
+  if (scroll >= s[s.length - 1]) return t[t.length - 1];
+  let lo = 0;
+  let hi = s.length - 1;
+  while (hi - lo > 1) {
+    const mid = (lo + hi) >> 1;
+    if (s[mid] <= scroll) lo = mid;
+    else hi = mid;
+  }
+  return t[lo] + (t[hi] - t[lo]) * (scroll - s[lo]) / (s[hi] - s[lo]);
+}
+
+export function levelKeyframes(curve: Curve) {
+  const { lo, hi, s, t } = curve;
+  return { lo, hi, frames: s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), translate: t[i] })) };
 }
 
 interface WordRange<T> {

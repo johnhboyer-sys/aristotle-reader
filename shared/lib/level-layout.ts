@@ -1,5 +1,5 @@
 import type { LevelAnchor } from './data';
-import { buildAnchors, followerOffset, levelKeyframes, readingLine, resolveWords, READ, type Point } from './level-columns';
+import { buildAnchors, curveAt, levelCurve, levelKeyframes, resolveWords, type Curve, type Point } from './level-columns';
 
 export interface LeveledRow {
   row: HTMLElement;
@@ -7,6 +7,7 @@ export interface LeveledRow {
   follower: HTMLElement;
   height: number;
   anchors: Point[];
+  curve: Curve;
 }
 
 let nextAnimationId = 0;
@@ -45,7 +46,7 @@ function proseNodes(column: HTMLElement): Text[] {
   return nodes;
 }
 
-export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], greekLeads: boolean): LeveledRow[] {
+export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], greekLeads: boolean, viewport: number): LeveledRow[] {
   const chapters = new Map<string, LevelAnchor[]>();
   for (const anchor of anchors) {
     const chapter = anchor[3];
@@ -117,7 +118,7 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], g
     }
     return { row, lead, follower, height, followerHeight: f.height, points };
   });
-  const leveled: LeveledRow[] = [];
+  const kept = [];
   for (const { row, lead, follower, height, followerHeight, points } of measured) {
     if (!height || !followerHeight) {
       row.classList.remove('lc-row');
@@ -125,21 +126,26 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], g
     }
     follower.classList.add('lc-follower');
     follower.style.setProperty('--lc-height', `${height}px`);
-    leveled.push({ row, lead, follower, height, anchors: buildAnchors(points, height, followerHeight) });
+    kept.push({ row, lead, follower, height, followerHeight, anchors: buildAnchors(points, height, followerHeight) });
   }
-  return leveled;
+  // Clipping the followers changes the page's length: measure the tops and the scroll range afterwards.
+  const scroll = window.scrollY;
+  const view = { viewport, maxScroll: Math.max(0, document.documentElement.scrollHeight - viewport) };
+  return kept.map(row => ({
+    ...row,
+    curve: levelCurve({ top: row.lead.getBoundingClientRect().top + scroll, height: row.height,
+      followerHeight: row.followerHeight, anchors: row.anchors }, view),
+  }));
 }
 
-export function animateLevel(rows: readonly LeveledRow[], viewport: number, sheet: HTMLStyleElement | null) {
+export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElement | null) {
   if (!sheet) {
     sheet = document.createElement('style');
     sheet.id = `reader-level-${++nextAnimationId}`;
     document.head.append(sheet);
   }
   const prefix = sheet.id;
-  const scroll = window.scrollY;
-  const curves = rows.map(({ lead, height, anchors }) =>
-    levelKeyframes({ top: lead.getBoundingClientRect().top + scroll, height, anchors }, viewport));
+  const curves = rows.map(({ curve }) => levelKeyframes(curve));
 
   sheet.textContent = curves.map(({ frames }, i) => {
     const keyframes = frames.map(({ offset, translate }) =>
@@ -159,10 +165,7 @@ export function animateLevel(rows: readonly LeveledRow[], viewport: number, shee
   return sheet;
 }
 
-export function updateLevel(rows: readonly LeveledRow[], viewport: number) {
-  const offsets = rows.map(({ lead, height, anchors }) => {
-    const y = readingLine(viewport * READ, lead.getBoundingClientRect().top, height, viewport);
-    return followerOffset(y, anchors);
-  });
-  rows.forEach(({ follower }, i) => follower.style.setProperty('--lc-y', `${offsets[i]}px`));
+export function updateLevel(rows: readonly LeveledRow[]) {
+  const scroll = window.scrollY;
+  for (const { follower, curve } of rows) follower.style.setProperty('--lc-y', `${curveAt(curve, scroll)}px`);
 }

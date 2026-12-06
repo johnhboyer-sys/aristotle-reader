@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildAnchors, followerOffset, levelKeyframes, lis, readingLine, resolveWords, tAt, yAt, READ, type Point } from '../lib/level-columns';
+import { buildAnchors, curveAt, followerAt, levelCurve, levelKeyframes, lis, readingPoint, resolveWords, READ, type Curve, type Point } from '../lib/level-columns';
 
 describe('level columns geometry', () => {
   it('finds the increasing follower run in lead order', () => {
@@ -16,49 +16,92 @@ describe('level columns geometry', () => {
 
   it('interpolates the follower position between anchors', () => {
     const anchors: Point[] = [[0, 0], [20, 50], [120, 70]];
-    expect(followerOffset(0, anchors)).toBe(0);
-    expect(followerOffset(10, anchors)).toBe(-15);
-    expect(followerOffset(20, anchors)).toBe(-30);
-    expect(followerOffset(70, anchors)).toBe(10);
-    expect(followerOffset(120, anchors)).toBe(50);
+    expect(followerAt(0, anchors)).toBe(0);
+    expect(followerAt(10, anchors)).toBe(25);
+    expect(followerAt(70, anchors)).toBe(60);
+    expect(followerAt(120, anchors)).toBe(70);
   });
 
-  it('ramps to the row end and clamps above and below the row', () => {
-    const line = 36, viewport = 100, height = 200;
-    expect(readingLine(line, 80, height, viewport)).toBe(0);
-    expect(readingLine(line, -20, height, viewport)).toBe(56);
-    expect(readingLine(line, -36, height, viewport)).toBe(72);
-    expect(readingLine(line, -60, height, viewport)).toBe(120);
-    expect(readingLine(line, -100, height, viewport)).toBe(200);
-    expect(readingLine(line, -300, height, viewport)).toBe(200);
+  it('reads at the reading line mid-page and at the screen ends at the ends of the page', () => {
+    const view = { viewport: 1000, maxScroll: 20000 };
+    expect(readingPoint(0, view)).toBeLessThanOrEqual(0);
+    expect(readingPoint(5000, view)).toBeCloseTo(5000 + 1000 * READ, 6);
+    expect(readingPoint(20000, view)).toBeGreaterThanOrEqual(21000);
+    for (let s = 0; s < 20000; s += 50) expect(readingPoint(s + 50, view)).toBeGreaterThan(readingPoint(s, view));
   });
 
-  it.each([
-    { top: 500, height: 300 },
-    { top: 500, height: 60 },
-    { top: 20, height: 300 },
-  ])('reproduces the script slide as keyframes for a row at $top with height $height', ({ top, height }) => {
-    const viewport = 100;
-    const anchors: Point[] = [[0, 0], [height / 5, 10], [height / 2, 80], [height, 120]];
-    const row = { top, height, anchors };
-    const { lo, hi, frames } = levelKeyframes(row, viewport);
-    const scriptY = (scroll: number) => readingLine(viewport * READ, top - scroll, height, viewport);
-    const scriptOffset = (scroll: number) => followerOffset(scriptY(scroll), anchors);
-    expect(lo).toBe(Math.max(0, top - viewport));
-    expect(hi).toBe(top + height);
+  // A long row whose English runs half again as long as the Greek, with a sharp bend in the middle.
+  const view = { viewport: 800, maxScroll: 30000 };
+  const row = { top: 5000, height: 4000, followerHeight: 6000,
+    anchors: [[0, 0], [1000, 1500], [1010, 1900], [2000, 2900], [4000, 6000]] as Point[] };
+  const sample = (curve: Curve) => {
+    const out: number[] = [];
+    for (let s = curve.lo; s <= curve.hi; s += 4) out.push(curveAt(curve, s));
+    return out;
+  };
+
+  it('changes the follower’s speed gradually even where the anchors bend sharply', () => {
+    const t = sample(levelCurve(row, view));
+    let worst = 0;
+    // the follower's rate relative to the page, per 16 px of scroll (a fast frame at 60 Hz is ~16-60 px)
+    for (let i = 8; i < t.length; i += 4) {
+      const before = (t[i - 4] - t[i - 8]) / 16, after = (t[i] - t[i - 4]) / 16;
+      worst = Math.max(worst, Math.abs(after - before));
+    }
+    expect(worst).toBeGreaterThan(0);
+    // BEND allows 3% per 16 px; the keyframes' straight pieces add a little. Piecewise-linear levelling made it 1.6.
+    expect(worst).toBeLessThan(0.04);
+  });
+
+  it('stays close to level at the reading line away from the row ends', () => {
+    // English half again as long, unevenly: the ratio wanders between 1.2 and 1.8 every 150 px of Greek.
+    const uneven = { ...row, anchors: Array.from({ length: 27 }, (_, i) =>
+      [i * 150, i * 225 + (i % 2 ? 45 : 0)] as Point).concat([[4000, 6000]]) };
+    const curve = levelCurve(uneven, view);
+    const errors: number[] = [];
+    for (let s = row.top + 400; s < row.top + row.height - 1200; s += 10) {
+      const y = s + view.viewport * READ - row.top;
+      errors.push(Math.abs(curveAt(curve, s) - (y - followerAt(y, uneven.anchors))));
+    }
+    errors.sort((a, b) => a - b);
+    expect(errors.length).toBeGreaterThan(100);
+    expect(errors[errors.length >> 1]).toBeLessThan(15);
+  });
+
+  it('never hides the follower’s start before it is read, nor its end after', () => {
+    const curve = levelCurve(row, view);
+    const end = row.height - row.followerHeight;
+    let checked = 0;
+    for (let s = curve.lo; s <= curve.hi; s += 4) {
+      const y = readingPoint(s, view) - row.top;
+      if (y <= 0) { expect(curveAt(curve, s)).toBeGreaterThanOrEqual(-0.2); checked++; }
+      if (y >= row.height) { expect(curveAt(curve, s)).toBeLessThanOrEqual(end + 0.2); checked++; }
+    }
+    expect(checked).toBeGreaterThan(100);
+    expect(curveAt(curve, curve.hi)).toBeCloseTo(end, 1);
+  });
+
+  it('shows a short row on the first screen whole: from its start at the top of the page to its end', () => {
+    // 900 px screen, the row at 200 px, its Greek 300 px tall and its English 450.
+    const first = { top: 200, height: 300, followerHeight: 450, anchors: [[0, 0], [300, 450]] as Point[] };
+    const curve = levelCurve(first, { viewport: 900, maxScroll: 5000 });
+    expect(curve.lo).toBe(0);
+    expect(curveAt(curve, 0)).toBeCloseTo(0, 1);
+    expect(curveAt(curve, curve.hi)).toBeCloseTo(-150, 1);
+  });
+
+  it('plays the same curve as keyframes and as the script', () => {
+    const curve = levelCurve(row, view);
+    const { lo, hi, frames } = levelKeyframes(curve);
+    expect([lo, hi]).toEqual([curve.lo, curve.hi]);
     expect(frames[0].offset).toBe(0);
-    expect(frames.at(-1)?.offset).toBe(100);
+    expect(frames.at(-1)?.offset).toBeCloseTo(100, 10);
     frames.forEach(({ offset, translate }, i) => {
-      const scroll = lo + offset / 100 * (hi - lo);
-      expect(yAt(row, scroll, viewport)).toBe(scriptY(scroll));
-      expect(tAt(row, scroll, viewport)).toBe(scriptOffset(scroll));
-      expect(translate).toBeCloseTo(scriptOffset(scroll), 8);
-      if (i === 0) return;
-      const previous = frames[i - 1];
-      expect(offset).toBeGreaterThan(previous.offset);
-      const middleScroll = lo + (previous.offset + offset) / 200 * (hi - lo);
-      expect((previous.translate + translate) / 2).toBeCloseTo(scriptOffset(middleScroll), 8);
+      expect(curveAt(curve, lo + offset / 100 * (hi - lo))).toBeCloseTo(translate, 6);
+      if (i) expect(offset).toBeGreaterThan(frames[i - 1].offset);
     });
+    // few enough to keep the style sheet small
+    expect(frames.length).toBeLessThan((hi - lo) / 8);
   });
 });
 
