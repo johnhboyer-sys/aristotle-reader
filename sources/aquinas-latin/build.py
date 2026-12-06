@@ -25,7 +25,8 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from corrections import apply, check_unused  # noqa: E402
+from corrections import apply, check_used_once, load  # noqa: E402
+from collections import Counter  # noqa: E402
 
 WORKS = {
     'Int': ['cpe'],
@@ -96,8 +97,9 @@ def page(name):
 
 def main():
     total = 0
-    fixes = [f for f in json.load(open('corrections.json', encoding='utf-8')) if 'ct_id' in f]
-    used = set()
+    # Each entry names ct_id (applied here) or continuation_i (applied by ../moerbeke/build.py), never both.
+    fixes = [f for f in load('corrections.json', ('ct_id', 'continuation_i')) if 'ct_id' in f]
+    used = Counter()
     for work, pages in WORKS.items():
         rows = [r for p in pages for r in page(p)]
         if not rows:
@@ -105,8 +107,7 @@ def main():
         for r in rows:
             fs = [f for f in fixes if f['work'] == work and f['ct_id'] == r['ct_id']]
             if fs:
-                r['la'] = apply(r['la'], fs, f'{work} {r["cite"]}')
-                used.update(f['id'] for f in fs)
+                r['la'] = apply(r['la'], fs, f'{work} {r["cite"]}', used)
         ids = [r['ct_id'] for r in rows]
         if len(set(ids)) != len(ids):
             sys.exit(f'{work}: an Index Thomisticus number read twice')
@@ -118,8 +119,8 @@ def main():
             f.write('\n')
         print(f'{work:5s} {len(rows):5d} paragraphs {words:7d} words  ids {ids[0]}-{ids[-1]}  breaks in the id run: {gaps}  empty: {empty}')
         total += len(rows)
-    check_unused(fixes, used, 'aquinas-latin/corrections.json')
-    print(total, 'paragraphs;', len(used), 'corrections applied')
+    check_used_once(fixes, used, 'aquinas-latin/corrections.json')
+    print(total, 'paragraphs;', sum(used.values()), 'corrections applied')
 
 
 if __name__ == '__main__':

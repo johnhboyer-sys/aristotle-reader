@@ -25,7 +25,8 @@ SRC = Path.home() / 'Developer/aquinas-private/aquinas-cc'
 HERE = Path(__file__).resolve().parent
 CONT = HERE.parent / 'aquinas-latin' / 'continuations'
 sys.path.insert(0, str(HERE.parent))
-from corrections import apply, check_unused  # noqa: E402
+from corrections import apply, check_used_once, load  # noqa: E402
+from collections import Counter  # noqa: E402
 NAMES = {'Peri': 'Int', 'Post': 'APo', 'Phys': 'Phys', 'DeCael': 'Cael', 'DeGen': 'GC', 'Meteor': 'Mete',
          'DeAn': 'DA', 'DeSen': 'Sens', 'DeMem': 'Mem', 'Metaph': 'Meta', 'Eth': 'EN', 'Polit': 'Pol'}
 
@@ -44,9 +45,9 @@ def house(s):
 
 
 def main():
-    fixes = [f for f in json.load(open(HERE.parent / 'aquinas-latin/corrections.json', encoding='utf-8'))
+    fixes = [f for f in load(HERE.parent / 'aquinas-latin/corrections.json', ('ct_id', 'continuation_i'))
              if 'continuation_i' in f]
-    used = set()
+    used = Counter()
     for src, work in NAMES.items():
         rows = json.load(open(SRC / f'{src}.json', encoding='utf-8'))
         moer = [{'i': r['i'], 'book': r['book'], 'lecture': r['lecture'], 'ref': r['ref'], 'la': plain(r['la'])}
@@ -63,8 +64,7 @@ def main():
         for r in cont:
             fs = [f for f in fixes if f['work'] == work and f['continuation_i'] == r['i']]
             if fs:
-                r['la'] = apply(r['la'], fs, f'{work} continuation row {r["i"]}')
-                used.update(f['id'] for f in fs)
+                r['la'] = apply(r['la'], fs, f'{work} continuation row {r["i"]}', used)
         if cont:
             CONT.mkdir(parents=True, exist_ok=True)
             (CONT / f'{work}.json').write_text(json.dumps(cont, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
@@ -72,8 +72,8 @@ def main():
         cw = sum(len(r['la'].split()) for r in cont)
         print(f'{work:5s} Aristotle {len(moer):5d} rows {words:7d} words (empty {empty})   '
               f'continuation {len(cont):5d} rows {cw:7d} words (empty {cempty})')
-    check_unused(fixes, used, 'aquinas-latin/corrections.json (continuations)')
-    print(len(used), 'continuation corrections applied')
+    check_used_once(fixes, used, 'aquinas-latin/corrections.json (continuations)')
+    print(sum(used.values()), 'continuation corrections applied')
 
 
 if __name__ == '__main__':
