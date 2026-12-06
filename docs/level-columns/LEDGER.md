@@ -60,6 +60,12 @@ Not pushed, not deployed: both wait for John's yes.
   for :focus-visible; each glide owns its cleanup. Left: a native scrollbar press may not reach window (no event
   exists for it; the 1.5 s jump window is short).
 
+- Codex verify 2 (reviews/codex-2026-12-06-verify2.md): 4 yes, 3 partly; 3 defects in the fixes. Fixed: Space
+  opening the word panel cancelled its own pin — the word jumped 2,400 px (spacechk.mjs: 362 → 2761, now 362 → 362);
+  the stale-row correction could stop a fling (skipped while scrolling or a pin/jump owns the scroll); a late
+  transitioncancel from a replaced glide cut the new one short. Left: two timers can each run one idle rebuild
+  (~70 ms, harmless); always-visible focus rings; a mark hidden by a view change.
+
 ## Open / ideas
 - Ask John: levelling under prefers-reduced-motion — on (as now, scroll-linked) or off by default?
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.

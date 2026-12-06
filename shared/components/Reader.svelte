@@ -451,7 +451,9 @@
   const dropCitedJump = (e: Event) => {
     citedJump = null;
     const scrolls = e.type === 'wheel' || e.type === 'touchstart'
-      || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !(e.target instanceof Element && e.target.closest('input, textarea, select, [contenteditable]')));
+      // A key the page handled itself (Space opening the word panel), or one typed or pressed on a control, is no scroll.
+      || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !e.defaultPrevented
+        && !(e.target instanceof Element && e.target.closest('input, textarea, select, button, a, [contenteditable], [role="button"], .tok')));
     if (scrolls && reflowPoint) {
       // The page has not reported this scroll yet: stamp it, so the rebuild waits for the gesture to end.
       lastScrollAt = performance.now();
@@ -576,9 +578,11 @@
       leveledRows = [];
       levelSheet?.remove();
       levelSheet = null;
-      // Rows above grow back to full height: keep the reader's line where it was.
+      // Rows above grow back to full height: keep the reader's line where it was, unless the page is still moving
+      // (a correction would stop a fling) or a word-panel pin or cited jump owns the scroll.
       const moved = mark?.el.isConnected ? mark.el.getBoundingClientRect().top - mark.top : 0;
-      if (Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' });
+      const owned = performance.now() - lastScrollAt < 150 || reflowPoint || citedJump;
+      if (!owned && Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' });
     }
     const levelApplies = b && levelEnabled && view === 'both' && Array.isArray(levelAnchors);
     const since = performance.now() - lastScrollAt;
@@ -1895,8 +1899,10 @@
       content.style.transition = 'translate 0.32s cubic-bezier(0.2, 0.7, 0.2, 1)';
       content.style.translate = '0 0';
       // Ended or cancelled (a rebuild, levelling turned off): either way the inline styles go.
-      const done = () => {
+      const done = (e?: Event) => {
         if (glideCleanup.get(content) !== done) return;
+        // A cancel queued by the glide this one replaced arrives late: ignore it while this one still runs.
+        if (e?.type === 'transitioncancel' && content.getAnimations().some(a => a.playState === 'running')) return;
         glideCleanup.delete(content);
         content.style.removeProperty('transition');
         content.style.removeProperty('translate');
