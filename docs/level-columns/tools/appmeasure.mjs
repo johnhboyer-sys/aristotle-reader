@@ -2,7 +2,7 @@
 // setting off vs on. Usage: node appmeasure.mjs Work:book:key[:transId] ... ; env W,H for the viewport.
 import { chromium } from '/Users/johnboyer/Developer/moerbeke/node_modules/playwright-core/index.mjs';
 import fs from 'fs';
-const LV = '/Users/johnboyer/Developer/aristotle-reader/.claude/worktrees/level-columns/pipeline/data/level';
+const LV = process.env.LV || '/Users/johnboyer/Developer/aristotle-reader/.claude/worktrees/level-columns/pipeline/data/level';
 const W = +(process.env.W || 1280), Hh = +(process.env.H || 800);
 const b = await chromium.launch({ executablePath: process.env.HOME + '/Library/Caches/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-mac-arm64/chrome-headless-shell' });
 for (const spec of process.argv.slice(2)) {

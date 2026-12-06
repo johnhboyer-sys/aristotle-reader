@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildAnchors, curveAt, followerAt, levelCurve, levelKeyframes, lis, readingPoint, resolveWords, READ, type Curve, type Point } from '../lib/level-columns';
+import { buildAnchors, curveAt, fadeAt, fadeKeyframes, FADE, followerAt, levelCurve, levelKeyframes, lis, readingPoint, resolveWords, READ, type Curve, type Point } from '../lib/level-columns';
 
 describe('level columns geometry', () => {
   it('finds the increasing follower run in lead order', () => {
@@ -124,5 +124,24 @@ describe('resolveWords', () => {
       { word: 11, text: 'near' }, { word: 0, text: 'edge' },
       { word: 0, text: 'far' }, { word: 4, text: 'missing' },
     ])).toEqual([{ node, start: 32, end: 36, distance: 2 }, { node, start: 27, end: 31, distance: 12 }, null, null]);
+  });
+});
+
+describe('fades', () => {
+  it('shows each fade only while text is hidden past that edge', () => {
+    // A follower 1000 px tall clipped to 600: offsets run from 0 (bottom hidden) to −400 (top hidden).
+    expect(fadeAt(0, 600, 1000)).toEqual({ top: 0, bottom: 1 });
+    expect(fadeAt(-400, 600, 1000)).toEqual({ top: 1, bottom: 0 });
+    expect(fadeAt(-200, 600, 1000)).toEqual({ top: 1, bottom: 1 });
+    expect(fadeAt(-FADE / 2, 600, 1000).top).toBe(0.5);
+    expect(fadeAt(-390, 600, 1000).bottom).toBeCloseTo(10 / FADE, 2);
+  });
+
+  it('keeps only the ends of equal runs, over the slide’s range', () => {
+    const curve: Curve = { lo: 0, hi: 400, s: [0, 100, 200, 300, 400], t: [0, 0, -200, -400, -400] };
+    const { top, bottom } = fadeKeyframes(curve, 600, 1000);
+    expect(top.map(f => f.opacity)).toEqual([0, 0, 1, 1]);
+    expect(top.map(f => f.offset)).toEqual([0, 25, 50, 100]);
+    expect(bottom.map(f => f.opacity)).toEqual([1, 1, 0, 0]);
   });
 });

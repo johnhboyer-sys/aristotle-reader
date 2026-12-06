@@ -1,11 +1,12 @@
 import type { LevelAnchor } from './data';
-import { buildAnchors, curveAt, levelCurve, levelKeyframes, resolveWords, MATCHED, type Curve, type Point } from './level-columns';
+import { buildAnchors, curveAt, fadeAt, fadeKeyframes, levelCurve, levelKeyframes, resolveWords, MATCHED, type Curve, type Point } from './level-columns';
 
 export interface LeveledRow {
   row: HTMLElement;
   lead: HTMLElement;
   follower: HTMLElement;
   height: number;
+  followerHeight: number;
   anchors: Point[];
   curve: Curve;
 }
@@ -21,6 +22,8 @@ export function stopLevelAnimation(rows: readonly LeveledRow[]) {
       style?.removeProperty('animation-timeline');
       style?.removeProperty('animation-range');
     }
+    // The fades follow --lc-fade-* from the script until the sheet's animations are attached again.
+    delete follower.dataset.lc;
   }
 }
 
@@ -31,6 +34,8 @@ export function clearLevel(rows: readonly LeveledRow[]) {
     follower.classList.remove('lc-follower');
     follower.style.removeProperty('--lc-height');
     follower.style.removeProperty('--lc-y');
+    follower.style.removeProperty('--lc-fade-top');
+    follower.style.removeProperty('--lc-fade-bottom');
   }
 }
 
@@ -149,13 +154,20 @@ export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElemen
   const prefix = sheet.id;
   const curves = rows.map(({ curve }) => levelKeyframes(curve));
 
-  sheet.textContent = curves.map(({ frames }, i) => {
+  const timeline = (lo: number, hi: number) => `animation-timeline:scroll(root block);animation-range:${lo}px ${hi}px`;
+  sheet.textContent = curves.map(({ frames, lo, hi }, i) => {
     const keyframes = frames.map(({ offset, translate }) =>
       `${offset}%{transform:translateY(${translate}px)}`).join('');
-    return `@keyframes ${prefix}-${i}{${keyframes}}`;
+    // The fades are pseudo-elements, which inline styles cannot reach: their rules go in the sheet.
+    const fades = fadeKeyframes(rows[i].curve, rows[i].height, rows[i].followerHeight);
+    const edge = (name: 'top' | 'bottom', pseudo: string) =>
+      `@keyframes ${prefix}-${i}-${name}{${fades[name].map(({ offset, opacity }) => `${offset}%{opacity:${opacity}}`).join('')}}` +
+      `[data-lc="${prefix}-${i}"]${pseudo}{animation:${prefix}-${i}-${name} linear both;${timeline(lo, hi)}}`;
+    return `@keyframes ${prefix}-${i}{${keyframes}}${edge('top', '::before')}${edge('bottom', '::after')}`;
   }).join('\n');
 
   rows.forEach(({ follower }, i) => {
+    follower.dataset.lc = `${prefix}-${i}`;
     const content = follower.querySelector<HTMLElement>(':scope > .lc-content')!;
     const { lo, hi } = curves[i];
     content.style.setProperty('animation', `${prefix}-${i} linear both`);
@@ -169,5 +181,11 @@ export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElemen
 
 export function updateLevel(rows: readonly LeveledRow[]) {
   const scroll = window.scrollY;
-  for (const { follower, curve } of rows) follower.style.setProperty('--lc-y', `${curveAt(curve, scroll)}px`);
+  for (const { follower, curve, height, followerHeight } of rows) {
+    const translate = curveAt(curve, scroll);
+    const fade = fadeAt(translate, height, followerHeight);
+    follower.style.setProperty('--lc-y', `${translate}px`);
+    follower.style.setProperty('--lc-fade-top', `${fade.top}`);
+    follower.style.setProperty('--lc-fade-bottom', `${fade.bottom}`);
+  }
 }

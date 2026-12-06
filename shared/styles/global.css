@@ -707,6 +707,12 @@ body {
   .lc-row > :is(.greek-col, .english-col) > .lc-content { display: flow-root; position: relative; }
   .lc-row > .lc-follower { height: var(--lc-height); clip-path: inset(0 -6rem 0 -6rem); }
   .lc-follower > .lc-content { transform: translateY(var(--lc-y, 0px)); }
+  .lc-row > .lc-follower { position: relative; }
+  .lc-follower::before, .lc-follower::after {
+    content: ""; position: absolute; z-index: 1; left: 0; right: 0; height: 2.6em; pointer-events: none;
+  }
+  .lc-follower::before { top: 0; opacity: var(--lc-fade-top, 0); background: linear-gradient(var(--paper), transparent); }
+  .lc-follower::after { bottom: 0; opacity: var(--lc-fade-bottom, 0); background: linear-gradient(transparent, var(--paper)); }
 }
 @media print {
   .lc-follower > .lc-content { animation: none !important; }

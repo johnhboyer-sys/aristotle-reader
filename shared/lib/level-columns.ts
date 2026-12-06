@@ -233,6 +233,27 @@ export function levelKeyframes(curve: Curve) {
   return { lo, hi, frames: s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), translate: t[i] })) };
 }
 
+// The follower's edges fade where its text runs on past the clip, so a line cut in half reads as text continuing,
+// not as a fault. Each fade's opacity is the hidden length over FADE, capped at 1: the fade comes in over the first
+// FADE px of hidden text and is gone when nothing is hidden.
+export const FADE = 32;
+
+export function fadeAt(translate: number, height: number, followerHeight: number) {
+  const clamp = (x: number) => Math.round(100 * Math.min(1, Math.max(0, x / FADE))) / 100;
+  return { top: clamp(-translate), bottom: clamp(translate + followerHeight - height) };
+}
+
+// Opacity keyframes for both fades, over the same range as levelKeyframes. Runs of equal opacity keep only their
+// ends: most of a row shows no fade, or a full one.
+export function fadeKeyframes(curve: Curve, height: number, followerHeight: number) {
+  const { lo, hi, s, t } = curve;
+  const all = s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), ...fadeAt(t[i], height, followerHeight) }));
+  const thin = (edge: 'top' | 'bottom') => all
+    .filter((f, i) => i === 0 || i === all.length - 1 || f[edge] !== all[i - 1][edge] || f[edge] !== all[i + 1][edge])
+    .map(f => ({ offset: f.offset, opacity: f[edge] }));
+  return { top: thin('top'), bottom: thin('bottom') };
+}
+
 interface WordRange<T> {
   node: T;
   start: number;
