@@ -70,9 +70,19 @@ function softMin(a        , b        , k        ) {
 // of the page and down to its bottom at the end, so that every row can be read whole at either end of the page.
 function readingPoint(scroll        , view      )         {
   const { viewport, maxScroll } = view;
+  // A page that scrolls less than ~1.4 screens leaves no room for the reading line between the two ends (the rounded
+  // corners below would start it partway down the page): run straight from the page's top to its end instead.
+  if (maxScroll <= 0) return 0;
+  const straight = scroll * (maxScroll + viewport) / maxScroll;
+  // Blended over 1.2-1.6 screens, not switched at one length, so a page whose height changes by a pixel near the
+  // boundary does not move the slide.
+  const w = Math.min(1, Math.max(0, (maxScroll / viewport - 1.2) / 0.4));
+  if (w === 0) return straight;
   const k = viewport / 2;
   const top = softMin(scroll + viewport * READ, 2 * scroll, k);
-  return -softMin(-top, -(2 * scroll - maxScroll + viewport), k);
+  const curved = -softMin(-top, -(2 * scroll - maxScroll + viewport), k);
+  const blend = w * w * (3 - 2 * w);
+  return blend * curved + (1 - blend) * straight;
 }
 
                               
@@ -232,7 +242,9 @@ function curveAt(curve       , scroll        )         {
 
 function levelKeyframes(curve       ) {
   const { lo, hi, s, t } = curve;
-  return { lo, hi, frames: s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), translate: t[i] })) };
+  // The ends exactly 0 and 100: a stop a hair past 100 in floating point is dropped by CSS.
+  const offset = (i        ) => i === 0 ? 0 : i === s.length - 1 ? 100 : 100 * (s[i] - lo) / (hi - lo);
+  return { lo, hi, frames: s.map((_, i) => ({ offset: offset(i), translate: t[i] })) };
 }
 
 // The follower's edges fade where its text runs on past the clip, so a line cut in half reads as text continuing,
@@ -249,7 +261,24 @@ function fadeAt(translate        , height        , followerHeight        ) {
 // ends: most of a row shows no fade, or a full one.
 function fadeKeyframes(curve       , height        , followerHeight        ) {
   const { lo, hi, s, t } = curve;
-  const all = s.map((scroll, i) => ({ offset: 100 * (scroll - lo) / (hi - lo), ...fadeAt(t[i], height, followerHeight) }));
+  // The slide is straight between knots, so the hidden length is too, and the opacity is straight between the
+  // points where the hidden length crosses 0 or FADE: add those points, or a long straight piece would bring the
+  // fade in across its whole length instead of over the first FADE px.
+  const points                                          = [];
+  for (let i = 0; i < s.length; i++) {
+    points.push({ scroll: s[i], translate: t[i] });
+    if (i === s.length - 1) continue;
+    const hidden = [(x        ) => -x, (x        ) => x + followerHeight - height];
+    const cuts           = [];
+    for (const h of hidden) for (const level of [0, FADE]) {
+      const a = h(t[i]) - level, b = h(t[i + 1]) - level;
+      if (a * b < 0) cuts.push(a / (a - b));
+    }
+    for (const f of cuts.sort((x, y) => x - y)) points.push({ scroll: s[i] + f * (s[i + 1] - s[i]), translate: t[i] + f * (t[i + 1] - t[i]) });
+  }
+  const all = points.map(({ scroll, translate }, i) => ({
+    offset: i === 0 ? 0 : i === points.length - 1 ? 100 : 100 * (scroll - lo) / (hi - lo), ...fadeAt(translate, height, followerHeight),
+  }));
   const thin = (edge                  ) => all
     .filter((f, i) => i === 0 || i === all.length - 1 || f[edge] !== all[i - 1][edge] || f[edge] !== all[i + 1][edge])
     .map(f => ({ offset: f.offset, opacity: f[edge] }));

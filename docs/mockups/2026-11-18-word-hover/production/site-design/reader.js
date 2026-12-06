@@ -155,7 +155,7 @@ function keepPlace(el, fn, glide = false) {
   const off = () => el.getBoundingClientRect().top - top;
   if (!SYNC) return scrollBy({ top: off(), behavior: 'instant' });
   // A word in the sliding column moves at its own rate as the page scrolls; step to it by the secant.
-  if (SD) { jsDrive = true; for (const s of level) s.inner.style.animation = 'none'; syncUpdate(); }
+  if (SD) { jsDrive = true; for (const s of level) delete s.inner.dataset.lcf; syncUpdate(); }
   let d = off(), rate = 1;
   for (let i = 0; i < 10 && Math.abs(d) > 0.5; i++) {
     const step = d / rate; scrollBy({ top: step, behavior: 'instant' }); syncUpdate();
@@ -265,7 +265,7 @@ function syncSetup() {
     if (!D.align[c] || !gc || !ec) continue;
     const [lead, fol] = SYNC === 'g' ? [gc, ec] : [ec, gc];
     for (const col of [gc, ec]) if (!col.querySelector(':scope > .wl-f')) { const w = document.createElement('div'); w.className = 'wl-f'; w.append(...col.childNodes); col.append(w); }
-    for (const col of [gc, ec]) { const st = col.firstElementChild.style; st.transform = ''; st.animation = ''; st.animationTimeline = ''; st.animationRange = ''; col.style.height = ''; }
+    for (const col of [gc, ec]) { const st = col.firstElementChild.style; st.transform = ''; delete col.firstElementChild.dataset.lcf; col.style.height = ''; }
     lead.classList.remove('wl-fol'); fol.classList.add('wl-fol'); delete lead.dataset.lc;
     const inner = fol.firstElementChild;
     const L = lead.getBoundingClientRect(), F = inner.getBoundingClientRect();
@@ -317,7 +317,10 @@ function buildAnim() {
     css.push(`@keyframes lc${k}{${kf.join('')}}`);
     // the script's place stays underneath for the frame before the animation starts (as the reader's animateLevel)
     const st = s.inner.style; st.transform = `translateY(${LC.curveAt(s.curve, scrollY).toFixed(2)}px)`;
-    st.animation = `lc${k} linear both`; st.animationTimeline = 'scroll(root block)'; st.animationRange = `${lo}px ${hi}px`;
+    // In the sheet, !important and specific enough to outrank the live site's reduced-motion rule (.dir-b * {animation:
+    // none !important}): the slide moves only as the reader scrolls (as the reader's b.css exemption)
+    css.push(`.dir-b .wl-sync [data-lcf="${k}"]{animation:lc${k} linear both!important;animation-timeline:scroll(root block)!important;animation-range:${lo}px ${hi}px!important}`);
+    s.inner.dataset.lcf = k;
     // the edge fades, on the same timeline (as the reader's animateLevel)
     const fades = LC.fadeKeyframes(s.curve, s.H, s.FH);
     for (const [edge, pseudo] of [['top', '::before'], ['bottom', '::after']]) {
