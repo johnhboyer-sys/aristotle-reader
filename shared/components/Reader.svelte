@@ -447,9 +447,14 @@
   let citedJump: HTMLElement | null = null;
   // The reader taking over the scroll (wheel, touch, keys, or a press such as on the scrollbar) drops a cited jump
   // still in flight, and a scroll ends the word panel's pin, whose steps would otherwise scroll back against it.
+  const SCROLL_KEYS = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
   const dropCitedJump = (e: Event) => {
     citedJump = null;
-    if ((e.type === 'wheel' || e.type === 'touchstart') && reflowPoint) {
+    const scrolls = e.type === 'wheel' || e.type === 'touchstart'
+      || (e instanceof KeyboardEvent && SCROLL_KEYS.has(e.key) && !(e.target instanceof Element && e.target.closest('input, textarea, select, [contenteditable]')));
+    if (scrolls && reflowPoint) {
+      // The page has not reported this scroll yet: stamp it, so the rebuild waits for the gesture to end.
+      lastScrollAt = performance.now();
       cancelAnimationFrame(pinFrame);
       pinFrame = 0;
       reflowPoint = null;
@@ -462,29 +467,38 @@
   // Content that changes height after setup (a figure or sidenote rendered late, a web font arriving) leaves the
   // slide's ends wrong: watch each levelled column's content and rebuild when its height changes.
   let contentObserver: ResizeObserver | null = null;
-  // Each setup's own baseline: the first report after observe() is the height at setup.
+  let contentTimer: ReturnType<typeof setTimeout>;
+  // Heights at setup, measured in the same task as setup itself: anything that renders before the observer's first
+  // report still counts as a change.
   const contentHeights = new Map<Element, number>();
   function watchContent() {
     if (typeof ResizeObserver === 'undefined') return;
     contentObserver ??= new ResizeObserver(entries => {
       let changed = false;
-      for (const entry of entries) {
-        const height = entry.contentRect.height;
-        const before = contentHeights.get(entry.target);
-        contentHeights.set(entry.target, height);
+      for (const { target } of entries) {
+        const height = target.getBoundingClientRect().height;
+        const before = contentHeights.get(target);
+        contentHeights.set(target, height);
         if (before !== undefined && Math.abs(height - before) > 1) changed = true;
       }
       if (changed) {
-        clearTimeout(levelResizeTimer);
-        levelResizeTimer = setTimeout(scheduleEven, 120);
+        clearTimeout(contentTimer);
+        contentTimer = setTimeout(scheduleEven, 120);
       }
     });
     contentHeights.clear();
+    if (!leveledRows.length || !readerBody) return;
+    // The body too: a sidenote or anything else that moves the rows without changing a column's height.
+    const watched: Element[] = [readerBody];
     for (const { lead, follower } of leveledRows) {
       for (const column of [lead, follower]) {
         const content = column.querySelector(':scope > .lc-content');
-        if (content) contentObserver.observe(content);
+        if (content) watched.push(content);
       }
+    }
+    for (const el of watched) {
+      contentHeights.set(el, el.getBoundingClientRect().height);
+      contentObserver.observe(el);
     }
   }
 
@@ -496,6 +510,8 @@
     const mark = scriptDrive || citedJump ? null : leadMark();
     // Before clearing: an unlevelled .lc-content has no box, and its size change must not read as new content.
     contentObserver?.disconnect();
+    // This setup measures afresh: a rebuild queued for an earlier content change is not needed.
+    clearTimeout(contentTimer);
     clearLevel(leveledRows);
     leveledRows = [];
     // Kept whether or not anything levels, so a phone's bars sliding never rebuild (see onLevelResize).
@@ -554,11 +570,15 @@
     if (!mounted || evenScheduled) return;
     // Rows levelled for another view, translation, or setting are cleared at once, not after the scroll.
     if (leveledRows.length && [view, levelEnabled, levelAnchors].some((x, i) => x !== leveledFor[i])) {
+      const mark = leadMark();
       contentObserver?.disconnect();
       clearLevel(leveledRows);
       leveledRows = [];
       levelSheet?.remove();
       levelSheet = null;
+      // Rows above grow back to full height: keep the reader's line where it was.
+      const moved = mark?.el.isConnected ? mark.el.getBoundingClientRect().top - mark.top : 0;
+      if (Math.abs(moved) > 0.5) window.scrollBy({ top: moved, behavior: 'instant' });
     }
     const levelApplies = b && levelEnabled && view === 'both' && Array.isArray(levelAnchors);
     const since = performance.now() - lastScrollAt;
@@ -1176,6 +1196,7 @@
       window.removeEventListener('resize', onLevelResize);
       levelObserver?.disconnect();
       contentObserver?.disconnect();
+      clearTimeout(contentTimer);
       window.removeEventListener('scroll', onLevelScroll);
       for (const type of takeoverEvents) window.removeEventListener(type, dropCitedJump);
       readerBody?.removeEventListener('focusin', revealFocus);
@@ -1860,7 +1881,10 @@
     return moved;
   }
 
+  // Each glide's cleanup, so a second switch mid-glide disposes of the first before starting its own.
+  const glideCleanup = new WeakMap<HTMLElement, () => void>();
   function glide(moved: [HTMLElement, number][]) {
+    for (const [content] of moved) glideCleanup.get(content)?.();
     for (const [content, shift] of moved) {
       content.style.transition = 'none';
       content.style.translate = `0 ${shift}px`;
@@ -1872,11 +1896,14 @@
       content.style.translate = '0 0';
       // Ended or cancelled (a rebuild, levelling turned off): either way the inline styles go.
       const done = () => {
+        if (glideCleanup.get(content) !== done) return;
+        glideCleanup.delete(content);
         content.style.removeProperty('transition');
         content.style.removeProperty('translate');
         content.removeEventListener('transitionend', done);
         content.removeEventListener('transitioncancel', done);
       };
+      glideCleanup.set(content, done);
       content.addEventListener('transitionend', done);
       content.addEventListener('transitioncancel', done);
     }
@@ -1887,7 +1914,8 @@
   function revealFocus(e: FocusEvent) {
     const el = e.target instanceof HTMLElement ? e.target : null;
     const follower = el?.closest<HTMLElement>('.lc-follower');
-    if (!el || !follower) return;
+    // Keyboard focus only: moving a control under a mouse press would lose its click.
+    if (!el || !follower || !el.matches(':focus-visible')) return;
     const box = follower.getBoundingClientRect(), r = el.getBoundingClientRect();
     if (r.top >= box.top && r.bottom <= box.bottom) return;
     setLevelLead(follower.classList.contains('greek-col'), () => el.getBoundingClientRect().top);

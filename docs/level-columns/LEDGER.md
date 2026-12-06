@@ -54,6 +54,12 @@ Not pushed, not deployed: both wait for John's yes.
   height change) → blended over 1.2–1.6. 5 a failed fetch stuck for the book → neither cached nor remembered.
   Not changed: 1 (fade vs compare label): three-column rows exist only in compare, which never levels.
 
+- Codex verify pass (reviews/codex-2026-12-06-verify.md): 4 of 8 fixes yes, 4 partly; 7 new. Fixed: baseline taken
+  at setup, not first report; the body watched too (sidenotes); a queued rebuild dropped when setup measures afresh;
+  reading line kept when stale rows are cleared; scroll keys end the pin, and stamp lastScrollAt; focus reveal only
+  for :focus-visible; each glide owns its cleanup. Left: a native scrollbar press may not reach window (no event
+  exists for it; the 1.5 s jump window is short).
+
 ## Open / ideas
 - Ask John: levelling under prefers-reduced-motion — on (as now, scroll-linked) or off by default?
 - Codex (gpt-6.2-sol, medium) after its five-hour window reopens at 01:13: the whole branch.
