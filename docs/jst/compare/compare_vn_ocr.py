@@ -157,7 +157,7 @@ def ocr_tokens(ocr_dir: Path, tome: str):
             lines = parse_hocr(d / f"p{p:04d}-{side}.hocr")
             body = list(lines)
             # running head: first line(s) near the top that are mostly capitals and numerals
-            while body and (body[0]["bbox"][1] < 0.06 * h or is_head(body[0])) and body[0]["bbox"][1] < 0.2 * h:
+            while body and is_head(body[0]) and body[0]["bbox"][1] < 0.2 * h:
                 body.pop(0); page_info["head_lines"] += 1
             sizes = sorted(ln["x_size"] for ln in body if ln["x_size"])
             med = sizes[len(sizes) // 2] if sizes else 0
@@ -236,7 +236,7 @@ SLIPS = {("e", "c"), ("c", "e"), ("t", "f"), ("f", "t"), ("t", "l"), ("ae", "z")
          ("ae", "s"), ("ae", "g"), ("ae", "e"), ("ae", "a"), ("ae", ""), ("ae", "se"), ("ae", "ze"), ("ae", "zc"),
          ("ae", "sc"), ("m", "rn"), ("rn", "m"), ("l", ""), ("", "l"), ("i", "l"), ("l", "i"), ("u", "ii"),
          ("n", "u"), ("u", "n"), ("h", "b"), ("b", "h"), ("", "s"), ("s", ""), ("t", ""), ("ci", "a"),
-         ("o", "e"), ("e", "o"), ("a", "e"), ("ni", "m"), ("m", "ni"), ("in", "m"), ("", "i"), ("i", "")}
+         ("a", "z"), ("a", ""), ("o", "e"), ("e", "o"), ("a", "e"), ("ni", "m"), ("m", "ni"), ("in", "m"), ("", "i"), ("i", "")}
 
 
 def slip(vn_word, ocr_word):
@@ -293,11 +293,12 @@ def main():
             if not ow and j1 > 0:
                 anchor = ocr[j1 - 1]
             cls = classify(vw, ow, lex)
-            is_slip = len(vw) == len(ow) and all(slip(x, y) for x, y in zip(vw, ow))
+            is_slip = bool(vw) and bool(ow) and slip("".join(vw), "".join(ow))
+            show = cls == "both-words" or not is_slip  # what goes to John's tap page
             stats[anchor["page"]][cls] += 1
             flags_f.write(json.dumps({
                 "tome": tome, "page": anchor["page"], "col": anchor["col"], "lbox": anchor["lbox"],
-                "class": cls, "ocr_slip": is_slip, "n_vn": len(vw), "n_ocr": len(ow),
+                "class": cls, "ocr_slip": is_slip, "show": show, "n_vn": len(vw), "n_ocr": len(ow),
                 "vn": " ".join(vn[k][1] for k in range(i1, i2)),
                 "ocr": " ".join(ocr[k]["raw"] for k in range(j1, j2)),
                 "vn_ctx": " ".join(vn[k][1] for k in range(max(0, i1 - 6), min(len(vn), i2 + 6))),
