@@ -22,9 +22,13 @@ Judge whether Vetera Novis's Latin of the Cursus Philosophicus is good enough to
 - VN's Latin is a normalised text, not a diplomatic one: æ printed as ae, line-end hyphens joined, footnotes moved inline and renumbered through the volume (print's 1) → VN 467.), gutter line numbers dropped. Ground truth for kraken needs the print's lines. Either rebuild them (re-hyphenate from Tesseract's line boxes, ae→æ where Reiser prints æ), or ask Julio for JST's diplomatic page files: his README calls the diplomatic layer the source of truth that the normalised text is derived from.
 - Tome III p. 184 (VN section with notes 467–468) checked by eye against the print: no VN error found; Tesseract's "à" for print "a" was Tesseract's.
 
+- Kaggle (John 12-07). Uploading the scans from the Mac ran at ~20 KB/s, so the notebook fetches the Lyceum zip itself and checks sha256: `docs/jst/kaggle-tesseract/` (`build_notebook.py OUT && kaggle kernels push -p OUT`), kernel `johnhboyer/jst-tesseract`, pushed 12-07 14:45. Output: one `jst-tesseract.tar.gz`.
+- `docs/jst/compare/compare_vn_ocr.py`: anchors on 4-grams unique in both, difflib between; classes vn-only, ocr-only, both-words, vn-nonword, ocr-nonword, neither (Diogenes `latin-analyses.txt` as lexicon), plus `ocr_slip` when Tesseract's usual confusions explain the pair.
+- Probe of p. 200 in each tome (12-07), each candidate judged on the image: t2 p. 200 has two VN errors, *videlicet* for print *scilicet* (a real word swapped in) and *NIHILMINUS* for *NIHILOMINUS*. VN right on *enuntiativae*, *perfectae* (print æ). Known bug: a hyphen at a column's foot is joined to the wrong word (t2 p. 200 L "ma-").
+
 ## Next
 
-1. Full Tesseract run, column-split, hOCR kept for line boxes: Jetstream2 or Kaggle, not the Mac.
+1. Fetch the Kaggle tarball; check every page has both hOCR files.
 2. Draw the 30-page sample (6 per VN part, body pages only, fixed seed, written to a file) BEFORE looking at any flag.
 3. Align VN to Tesseract per volume, normalise both, flag word disagreements; class each: Tesseract non-word vs both real Latin words (Diogenes Latin morphology).
 4. Tap page for John: each flag on a sampled page against the crop; plus about 5 whole pages proofread for errors both readers share.
