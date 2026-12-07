@@ -147,7 +147,7 @@ def ocr_tokens(ocr_dir: Path, tome: str):
     splits = json.loads((d / "split.json").read_text())
     if not splits:
         raise SystemExit(f"{tome}: split.json is empty")
-    toks, pages = [], {}
+    toks, pages, lines_out = [], {}, {}
     for rec in splits:
         if rec.get("noimage"):
             continue
@@ -168,13 +168,18 @@ def ocr_tokens(ocr_dir: Path, tome: str):
             for k, ln in enumerate(body):
                 if k > len(body) * 0.6 and is_note(ln):
                     page_info["note_lines"] += len(body) - k; body = body[:k]; break
+            off = gx if side == "R" else 0
             for li, ln in enumerate(body):
                 page_info["lines"] += 1
                 words = strip_gutter_numbers(ln["words"], side)
+                lk = f"{tome}-p{p:04d}-{side}-{li:02d}"
+                lbox = [ln["bbox"][0] + off, ln["bbox"][1], ln["bbox"][2] + off, ln["bbox"][3]]
+                lines_out[lk] = {"id": lk, "tome": tome, "page": p, "col": side, "line": li, "lbox": lbox,
+                                 "ocr": [[raw, [wb[0] + off, wb[1], wb[2] + off, wb[3]]] for raw, wb in words],
+                                 "vn": []}
                 for wi, (raw, wb) in enumerate(words):
-                    off = gx if side == "R" else 0
-                    toks.append({"raw": raw, "page": p, "col": side, "line": li,
-                                 "lbox": [ln["bbox"][0] + off, ln["bbox"][1], ln["bbox"][2] + off, ln["bbox"][3]],
+                    toks.append({"raw": raw, "page": p, "col": side, "line": li, "lk": lk, "lbox": lbox,
+                                 "wbox": [wb[0] + off, wb[1], wb[2] + off, wb[3]],
                                  "eol": wi == len(words) - 1})
         pages[p] = page_info
     # join words hyphenated at line ends
@@ -183,14 +188,63 @@ def ocr_tokens(ocr_dir: Path, tome: str):
         t = toks[i]
         if t["eol"] and re.search(r"[A-Za-zæœ][-¬]$", t["raw"]) and i + 1 < len(toks):
             nxt = toks[i + 1]
-            t = dict(t, raw=t["raw"][:-1] + nxt["raw"], joined=True)
+            t = dict(t, raw=t["raw"][:-1] + nxt["raw"], joined=True, first=t["raw"],
+                     second={"lk": nxt["lk"], "wbox": nxt["wbox"]})
             i += 1
         f = fold(t["raw"])
         if f:
             t["f"] = f
             out.append(t)
         i += 1
-    return out, pages
+    return out, pages, lines_out
+
+
+def split_at_letters(raw, k):
+    """raw cut after its k-th letter (as fold counts letters)."""
+    n = 0
+    for pos, c in enumerate(raw):
+        if n >= k:
+            return raw[:pos], raw[pos:]
+        n += len(fold(c))
+    return raw, ""
+
+
+def clip(t, n=400):
+    return t if len(t) <= n else t[:n] + " …"
+
+
+MAX_LOOSE = 6   # VN words Tesseract lacks, at most, put on the line before
+
+
+def place_vn(vn, ocr, ops, lines_out):
+    """Give each printed line the VN words that stand on it, each with the box of
+    the Tesseract word it lines up with (None when it has no partner)."""
+    def put(t, raw, box):
+        lines_out[t]["vn"].append([raw, box])
+
+    for tag, i1, i2, j1, j2 in ops:
+        if tag == "insert":
+            continue
+        if tag == "delete":                      # VN words Tesseract lacks: end of the line before
+            if j1 == 0 or j1 >= len(ocr) or i2 - i1 > MAX_LOOSE:
+                continue                         # a long run is a flag of its own, on no line
+            for k in range(i1, i2):
+                put(ocr[j1 - 1]["lk"], vn[k][1], None)
+            continue
+        same_len = (i2 - i1) == (j2 - j1)
+        if (i2 - i1) > 2 * (j2 - j1) + MAX_LOOSE:   # VN runs far past what Tesseract has: place none
+            continue
+        for n, k in enumerate(range(i1, i2)):
+            j = j1 + (n if same_len else n * (j2 - j1) // (i2 - i1))
+            t, raw = ocr[j], vn[k][1]
+            box = t["wbox"] if same_len else None
+            if t.get("joined") and same_len:
+                a, b = split_at_letters(raw, len(fold(t["first"][:-1])))
+                if a and b:
+                    put(t["lk"], a + "-", t["wbox"])
+                    lines_out[t["second"]["lk"]]["vn"].insert(0, [b, t["second"]["wbox"]])
+                    continue
+            put(t["lk"], raw, box)
 
 
 # ---------- alignment ----------
@@ -270,14 +324,16 @@ def main():
     lex = load_lexicon(a.lexicon)
     out = Path(a.out_dir); out.mkdir(parents=True, exist_ok=True)
     flags_f = open(out / "flags.jsonl", "w")
+    (out / "lines.jsonl").write_text("")
     page_stats = {}
     for tome in a.tomes.split(","):
         vn = vn_tokens(Path(a.vn_dir), tome)
-        ocr, pages = ocr_tokens(Path(a.ocr_dir), tome)
+        ocr, pages, lines_out = ocr_tokens(Path(a.ocr_dir), tome)
         va, ob = [t[0] for t in vn], [t["f"] for t in ocr]
         ops = opcodes(va, ob)
         matched_ocr = sum(j2 - j1 for tag, i1, i2, j1, j2 in ops if tag == "equal")
         stats = collections.defaultdict(lambda: collections.Counter())
+        shown_by_line = collections.Counter()
         for t in ocr:
             stats[t["page"]]["ocr_words"] += 1
         for tag, i1, i2, j1, j2 in ops:
@@ -295,15 +351,22 @@ def main():
             cls = classify(vw, ow, lex)
             is_slip = bool(vw) and bool(ow) and slip("".join(vw), "".join(ow))
             show = cls == "both-words" or not is_slip  # what goes to John's tap page
+            if show:
+                shown_by_line[anchor["lk"]] += 1
             stats[anchor["page"]][cls] += 1
             flags_f.write(json.dumps({
                 "tome": tome, "page": anchor["page"], "col": anchor["col"], "lbox": anchor["lbox"],
                 "class": cls, "ocr_slip": is_slip, "show": show, "n_vn": len(vw), "n_ocr": len(ow),
-                "vn": " ".join(vn[k][1] for k in range(i1, i2)),
-                "ocr": " ".join(ocr[k]["raw"] for k in range(j1, j2)),
-                "vn_ctx": " ".join(vn[k][1] for k in range(max(0, i1 - 6), min(len(vn), i2 + 6))),
+                "vn": clip(" ".join(vn[k][1] for k in range(i1, min(i2, i1 + 80)))),
+                "ocr": clip(" ".join(ocr[k]["raw"] for k in range(j1, min(j2, j1 + 80)))),
+                "vn_ctx": clip(" ".join(vn[k][1] for k in range(max(0, i1 - 6), min(len(vn), i1 + 6, i2 + 6)))),
                 "vn_section": vn[min(i1, len(vn) - 1)][3], "vn_part": vn[min(i1, len(vn) - 1)][2],
             }, ensure_ascii=False) + "\n")
+        place_vn(vn, ocr, ops, lines_out)
+        flagged = shown_by_line
+        with open(out / "lines.jsonl", "a") as lf:
+            for lk, rec in lines_out.items():
+                lf.write(json.dumps({**rec, "n_diff": flagged.get(lk, 0)}, ensure_ascii=False) + "\n")
         for p, info in pages.items():
             page_stats[f"{tome}:{p}"] = {**info, **stats.get(p, {})}
         print(f"{tome}: VN {len(va)} words, OCR {len(ob)} words, agree {matched_ocr} "

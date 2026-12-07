@@ -1,0 +1,72 @@
+
+body{margin:0;background:#f6f4ee;color:#1d1c1a;font:16px/1.4 -apple-system,
+  "Helvetica Neue",sans-serif}
+header{position:sticky;top:0;background:#1d1c1a;color:#f6f4ee;padding:.5rem 1rem;
+  z-index:5;font-size:.95rem}
+.card{background:#fff;border:1px solid #d9d4c7;border-radius:6px;margin:1rem;
+  padding:.8rem 1rem}
+.card{scroll-margin-top:3rem}
+.card.done{border-left:4px solid #2d6a3e}
+.card.done:not(.open) .scroll,.card.done:not(.open) .same,
+.card.done:not(.open) .note,.card.done:not(.open) .will,
+.card.done:not(.open) .btns,.card.done:not(.open) .palette{display:none}
+.loc{font:12px ui-monospace,Menlo,monospace;color:#6b675e;letter-spacing:.06em}
+.card.cur{border-color:#0a5d8a;box-shadow:0 0 0 2px #e6f2f8}
+.inkwrap{position:relative;display:inline-block;max-width:100%;margin:.4rem 0 .6rem}
+img.ink{display:block;max-width:100%;height:auto;image-rendering:auto}
+.hl{position:absolute;top:0;bottom:0;display:none;pointer-events:none;
+  background:rgba(255,200,0,.28);outline:2px solid rgba(200,140,0,.8)}
+th.take{cursor:pointer}
+th.take b{display:inline-block;min-width:1.2em;padding:0 .2em;border:1px solid #c9c3b4;
+  border-radius:3px;color:#1d1c1a;text-align:center;font-weight:600}
+th.take:hover b{background:#e6f2f8;border-color:#0a5d8a}
+tr.whole th.take b{background:#0a5d8a;color:#fff;border-color:#0a5d8a}
+td.lit{background:#fff3c4;border-radius:3px}
+.noink{color:#a33;margin:.5rem 0}
+.la{font-family:Charter,"Iowan Old Style",Georgia,serif}
+.scroll{overflow-x:auto;padding:.7rem 0 .3rem}
+table.rows{border-collapse:collapse;white-space:nowrap;font-size:1.6rem;
+  line-height:1.9}
+table.rows th{font:11px ui-monospace,Menlo,monospace;color:#8a857a;
+  text-align:right;padding:0 .7rem 0 0;position:sticky;left:0;background:#fff;
+  font-weight:400;vertical-align:middle}
+table.rows td{padding:.42rem .42rem .3rem 0;vertical-align:baseline}
+tr.text td{border-bottom:1px solid #d9d4c7;cursor:text}
+tr.text td.ed{color:#0a5d8a;background:#e6f2f8;border-radius:3px}
+tr.text td.gone{color:#aaa;text-decoration:line-through}
+td.alt{cursor:pointer}
+td.alt.taken{background:#e6f2f8;border-radius:3px}
+.dif{color:#c0392b;text-decoration:underline;text-decoration-color:#c0392b}
+.dif-gap{font-size:.8em;vertical-align:super;text-decoration:none}
+tr.text td input{font:inherit;border:1px solid #0a5d8a;border-radius:3px;
+  padding:0 .2rem;min-width:3ch}
+.same{font-size:.8rem;color:#8a857a;margin-top:.2rem}
+.note{font-size:.8rem;color:#7a5a00;margin-top:.2rem}
+.palette{display:none}
+.card.editing .palette{display:flex;flex-flow:row nowrap;gap:.3rem;
+  margin:.5rem 0 .1rem;overflow-x:auto;padding-bottom:.2rem}
+.palette .sort{display:inline-flex;flex-direction:column;align-items:center;
+  gap:.1rem;flex:0 0 auto;min-width:3.1rem;padding:.4rem .3rem;line-height:1.15;
+  border:1px solid #d9d4c7;border-radius:.35rem;background:#faf9f5;color:#1d1c1a;
+  font-weight:400}
+.palette .sort .la{font-size:1.25rem}
+.palette .sort small{font-size:10px;color:#8a857a;white-space:nowrap}
+.palette .sort.ok{border-color:#0a5d8a;color:#0a5d8a;margin-left:.6rem}
+.will{margin:.5rem 0 0;font-size:1.2rem;color:#0a5d8a;white-space:nowrap;
+  overflow-x:auto}
+.will:empty{display:none}
+.will:before{content:"will save: ";font:11px ui-monospace,Menlo,monospace;
+  color:#8a857a}
+.btns{margin-top:.7rem;display:flex;gap:.6rem;flex-wrap:wrap}
+button{font:600 1rem -apple-system,sans-serif;padding:.7rem 1.1rem;
+  border-radius:6px;border:1px solid #8a6d1d;background:#fff;color:#8a6d1d}
+button.corr{border-color:#0a5d8a;color:#0a5d8a}
+button.reset{border-color:#bbb;color:#777;font-weight:400}
+button:disabled{opacity:.35}
+.ruled{margin:.2rem 0 .4rem;padding:.4rem .6rem;background:#eef6ef;
+  border-radius:4px;color:#1d1c1a;font-size:1.4rem;display:flex;
+  align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.ruled b{font:600 .9rem -apple-system,sans-serif;color:#2d6a3e;white-space:nowrap}
+.ruled button.change{font-size:.85rem;padding:.25rem .7rem;border-color:#2d6a3e;
+  color:#2d6a3e;margin-left:auto}
+.card.open .ruled button.change{display:none}
