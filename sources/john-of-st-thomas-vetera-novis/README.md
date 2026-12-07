@@ -12,6 +12,8 @@ Not in a git repo: `julioalonzom/vetera-novis-diplomatic` holds diplomatic page 
 | `secunda-pars-philosophiae-naturalis` | II (2nd ed., 1948) | 104 | 102 | 22 |
 | `tertia-pars-philosophiae-naturalis` (De anima) | III (1937) | 72 | 72 | none |
 
+VN's slugs do not follow Reiser's part names. Reiser never published a *Philosophiae Naturalis Secunda Pars*: VN's `secunda-pars-philosophiae-naturalis` is Reiser's *Tertia Pars* (Lyceum's volume II-II), and VN's `tertia-pars-philosophiae-naturalis` is the *Quarta Pars*, De anima (Lyceum's III). Source: the Lyceum Institute's announcement of 2025-08-06.
+
 Sections without text are headings whose text sits in their children. Every section with Latin has English; no section is withheld. The export allows two languages a call, so each volume is two files: `.la-en.json` and `.es.json`.
 
 ## Rights

@@ -26,6 +26,9 @@ Judge whether Vetera Novis's Latin of the Cursus Philosophicus is good enough to
 - `docs/jst/compare/compare_vn_ocr.py`: anchors on 4-grams unique in both, difflib between; classes vn-only, ocr-only, both-words, vn-nonword, ocr-nonword, neither (Diogenes `latin-analyses.txt` as lexicon), plus `ocr_slip` when Tesseract's usual confusions explain the pair.
 - Probe of p. 200 in each tome (12-07), each candidate judged on the image: t2 p. 200 has two VN errors, *videlicet* for print *scilicet* (a real word swapped in) and *NIHILMINUS* for *NIHILOMINUS*. VN right on *enuntiativae*, *perfectae* (print æ). Known bug: a hyphen at a column's foot is joined to the wrong word (t2 p. 200 L "ma-").
 
+- Brian Kemple (Lyceum Institute, published the Reiser PDFs) is running John's Bonitz workflow on JST (John, 12-07). Questions for him: progress and which volumes; higher-resolution originals; whether his text fed VN's tome I; sharing our flags with his adjudication queue.
+- Julio's pipeline (exscriptor) transcribes with Gemini Flash; no Qwen or DeepSeek in its code. The JST export names no model; tome I's Latin is partly credited to a "Lyceum Institute Reiser transcription".
+
 ## Next
 
 1. Fetch the Kaggle tarball; check every page has both hOCR files.
