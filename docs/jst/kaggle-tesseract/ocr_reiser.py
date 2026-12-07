@@ -45,8 +45,11 @@ def read_page(job):
     with tempfile.TemporaryDirectory() as td:
         subprocess.run(["pdfimages", "-f", str(page), "-l", str(page), "-png", str(pdf), f"{td}/i"], check=True)
         imgs = sorted(Path(td).glob("i-*.png"))
-        if not imgs:
-            raise RuntimeError(f"{pdf.name} p{page}: no image")
+        if not imgs:  # a typeset cover or blank leaf: recorded, not read
+            rec = {"page": page, "noimage": True}
+            (outdir / f"{stem}.split").write_text(json.dumps(rec))
+            (outdir / f"{stem}-R.txt").write_text("")
+            return page, rec
         img = Image.open(max(imgs, key=lambda p: p.stat().st_size))
         w, h = img.size
         gx = gutter(img)
@@ -88,7 +91,8 @@ def main():
         if d.exists():
             recs = sorted((json.loads(p.read_text()) for p in d.glob("*.split")), key=lambda r: r["page"])
             (d / "split.json").write_text(json.dumps(recs, indent=0))
-            missing = [r["page"] for r in recs if not (d / f"p{r['page']:04d}-L.hocr").exists() or not (d / f"p{r['page']:04d}-R.hocr").exists()]
+            print(t, "pages without an image:", [r["page"] for r in recs if r.get("noimage")], flush=True)
+            missing = [r["page"] for r in recs if not r.get("noimage") and not ((d / f"p{r['page']:04d}-L.hocr").exists() and (d / f"p{r['page']:04d}-R.hocr").exists())]
             print(t, len(recs), "pages", "missing hocr:", missing, flush=True)
             if missing:
                 sys.exit(1)

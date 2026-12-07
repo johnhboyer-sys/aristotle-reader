@@ -149,6 +149,8 @@ def ocr_tokens(ocr_dir: Path, tome: str):
         raise SystemExit(f"{tome}: split.json is empty")
     toks, pages = [], {}
     for rec in splits:
+        if rec.get("noimage"):
+            continue
         p, h, gx = rec["page"], rec["h"], rec["gutter"]
         page_info = {"page": p, "lines": 0, "note_lines": 0, "head_lines": 0}
         for side in ("L", "R"):

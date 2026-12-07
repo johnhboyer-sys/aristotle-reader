@@ -33,7 +33,7 @@ assert got == want, got
 PDF_DIR = os.path.dirname(pdfs[0])
 print(PDF_DIR, len(pdfs), os.cpu_count())""",
     "%%writefile /tmp/ocr_reiser.py\n" + (HERE / "ocr_reiser.py").read_text(),
-    "!python /tmp/ocr_reiser.py \"$PDF_DIR\" /tmp/out --tessdata /tmp/tessdata",
+    "subprocess.run(['python', '/tmp/ocr_reiser.py', PDF_DIR, '/tmp/out', '--tessdata', '/tmp/tessdata'], check=True)",
     """import platform
 v = subprocess.run(['tesseract', '--version'], capture_output=True, text=True).stdout.splitlines()[0]
 json.dump({'tesseract': v, 'lat_sha256': sha('/tmp/tessdata/lat.traineddata'), 'pdf_sha256': got,
