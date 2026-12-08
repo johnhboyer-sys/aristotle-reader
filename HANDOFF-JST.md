@@ -48,11 +48,11 @@ Judge whether Vetera Novis's Latin of the Cursus Philosophicus is good enough to
 
 - Span triage (12-08): of 7,349 kraken flags inside VN's parts, the engines share blind spots that come from how the ground truth was drawn (Tesseract agreement left almost no ii, ff, or œ in it): ii read as i (potentiis, aliis, seen in the ink), ff as f, œ as æ, m as n. 445 flags whose only difference is one of these were set aside by rule, VN standing; 2,744 where Calamari = VN were set aside as kraken slips. Queue and triage: `scan/work/adj-queue/`.
 - Opus third reader (12-08): 4,043 flagged lines plus 826 following lines (a word split by a hyphen is read whole) read cold in 50 agents, 100 lines each (`scan/work/opus-read/adj/`), about 2% of the weekly Opus quota for the 50. `docs/jst/review/adjudicate_vn.py` decides each flag (`scan/work/adj-out/`): vn-wrong 1,645 (Opus has the engines' words and not VN's), vn-right 758, split 169 (the engines read half of a hyphenated word VN gives whole: no error), john 1,588 (VN additions, which may sit on the next line; Opus unsure; merged two-line crops; Opus agreeing with neither). The vn-wrong set mixes real slips (diversae for diversas, necessitat for necessitatur, dropped words) with VN's silent spelling changes (intrinsica for intrinseca); some may be the print's own misprints, kept as printed. Not yet checked by John.
+- John's spot check (12-08): 100 random vn-wrong lines, 102 flags, ruled against the ink (`docs/jst/rulings/spot-vn-wrong-100.json`, page `scan/work/spot-100/`). 101 confirmed VN wrong; 1 was VN right (t1 p. 410 "communius", which Opus and both engines read "communis"). 31 of the 101 are words broken at the line's end, scored with Opus's reading of the next line joined on, since the page showed one line. So the vn-wrong set is about 99% right.
 
 ## Next
 
-1. John spot-checks a random 100 of `adj-out/vn-wrong.jsonl` against the ink, to measure how often three readers against VN are right, before VN is corrected from it.
-2. Review pages for `adj-out/john.jsonl` (1,588), sorted so likely VN errors come first.
-3. Footnote lines: kraken read them (`kind: note`) but the comparison covers body text only.
-4. Ground truth for the blind spots (lines with ii, ff, œ), and retrain, if the set-aside 445 matter.
-5. House style for the final text (John, 12-08): no space between a word and a quotation mark, colon, or semicolon; applied after the text is settled, never in ground truth.
+1. Review pages for `adj-out/john.jsonl` (1,588), sorted so likely VN errors come first.
+2. Footnote lines: kraken read them (`kind: note`) but the comparison covers body text only.
+3. Ground truth for the blind spots (lines with ii, ff, œ), and retrain, if the set-aside 445 matter.
+4. House style for the final text (John, 12-08): no space between a word and a quotation mark, colon, or semicolon; applied after the text is settled, never in ground truth.
