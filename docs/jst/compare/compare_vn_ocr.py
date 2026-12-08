@@ -216,6 +216,18 @@ def split_at_letters(raw, k):
     return raw, ""
 
 
+def cut_letters(vn_fold, ocr_fold, k):
+    """Where Tesseract's k-th letter falls in VN's word. Tesseract reads æ as one
+    letter (z, c, g) where VN's fold has two, so counting letters alone cuts
+    "repræse-" for the print's "repræsen-"."""
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ocr_fold, vn_fold, autojunk=False).get_opcodes():
+        if tag == "insert" and i1 == k:     # letters Tesseract lacks at the break: they open the next line
+            return j1
+        if i1 <= k < i2 or (k == i2 and tag == "replace"):
+            return j1 + (k - i1) if tag == "equal" else (j2 if k == i2 else j1 + min(k - i1, j2 - j1))
+    return k
+
+
 def clip(t, n=400):
     return t if len(t) <= n else t[:n] + " …"
 
@@ -257,7 +269,7 @@ def place_vn(vn, ocr, ops, lines_out):
             t, raw = ocr[j], vn[k][1]
             box = t["wbox"] if same_len else None
             if t.get("joined") and same_len:
-                a, b = split_at_letters(raw, len(fold(t["first"][:-1])))
+                a, b = split_at_letters(raw, cut_letters(vn[k][0], t["f"], len(fold(t["first"][:-1]))))
                 if a and b:
                     put(t["lk"], a + "-", t["wbox"])
                     nxt = lines_out[t["second"]["lk"]]["vn"]
