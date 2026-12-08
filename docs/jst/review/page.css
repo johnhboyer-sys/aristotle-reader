@@ -62,6 +62,9 @@ button{font:600 1rem -apple-system,sans-serif;padding:.7rem 1.1rem;
   border-radius:6px;border:1px solid #8a6d1d;background:#fff;color:#8a6d1d}
 button.corr{border-color:#0a5d8a;color:#0a5d8a}
 button.reset{border-color:#bbb;color:#777;font-weight:400}
+button.flag{border-color:#a33;color:#a33;font-weight:400}
+.ruled.flagged{background:#f8ecea}
+.ruled.flagged b{color:#a33}
 button:disabled{opacity:.35}
 .ruled{margin:.2rem 0 .4rem;padding:.4rem .6rem;background:#eef6ef;
   border-radius:4px;color:#1d1c1a;font-size:1.4rem;display:flex;

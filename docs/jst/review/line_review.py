@@ -18,7 +18,7 @@ ruling replacing an earlier. Nothing is applied from here.
 """
 from __future__ import annotations
 
-import argparse, difflib, fcntl, html, json, os, random, re, subprocess, sys, tempfile, threading, unicodedata
+import argparse, difflib, fcntl, html, json, os, random, re, statistics, subprocess, sys, tempfile, threading, unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -155,7 +155,10 @@ def card_html(e, ruling):
             f'{marked(c["text"], " ".join(toks[c["i"]:c["i"] + c["n"]])) if c["text"] else "∅"}</td>'
             for c in align(toks, ruling["detail"].split())) + "</tr>")
     done = ""
-    if ruling and ruling.get("detail"):
+    if ruling and ruling.get("verdict") == "flag":
+        done = ('<div class="ruled flagged"><b>⚑ flagged</b> <span class="la"></span> '
+                '<button type="button" class="change" onclick="unfold(this)">change</button></div>')
+    elif ruling and ruling.get("detail"):
         done = (f'<div class="ruled"><b>✓ ruled</b> <span class="la">{esc(ruling["detail"])}</span> '
                 f'<button type="button" class="change" onclick="unfold(this)">change</button></div>')
     w, h = e["crop"]
@@ -174,6 +177,7 @@ def card_html(e, ruling):
     <button class="asis" onclick="accept(this,false)">Accept VN as is</button>
     <button class="corr" onclick="accept(this,true)" disabled>Accept corrections</button>
     <button class="reset" onclick="reset(this)" disabled>undo corrections</button>
+    <button class="flag" onclick="flagLine(this)">flag</button>
   </div>
 </div>'''
 
@@ -205,16 +209,18 @@ def page(entries, rulings, title):
 
 # ---------- rulings ----------
 
-def record(store: Path, sid: str, text: str, *, base: str) -> dict:
-    """One line's ruling; a later one replaces an earlier (as bonitz line_review.record)."""
+def record(store: Path, sid: str, text: str, *, base: str, flag: bool = False) -> dict:
+    """One line's ruling; a later one replaces an earlier (as bonitz line_review.record).
+    A flag is a ruling too: the line is set aside for investigation, its text unruled."""
     text, base = nfc(text).strip(), nfc(base).strip()
-    if not text:
+    if not text and not flag:
         raise ValueError(f"{sid}: a blank line is not a ruling")
     store.parent.mkdir(parents=True, exist_ok=True)
     with _WRITE, open(store.with_suffix(store.suffix + ".lock"), "a") as lk:
         fcntl.flock(lk, fcntl.LOCK_EX)
         have = json.loads(store.read_text(encoding="utf-8")) if store.exists() else {}
-        have[sid] = {"verdict": "accept", "detail": text, "as_is": text == base, "base": base}
+        have[sid] = ({"verdict": "flag", "detail": "", "base": base} if flag else
+                     {"verdict": "accept", "detail": text, "as_is": text == base, "base": base})
         tmp = store.with_suffix(store.suffix + ".tmp")
         tmp.write_text(json.dumps(have, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         os.replace(tmp, store)
@@ -251,6 +257,32 @@ def page_image(pdf: Path, page: int, cache: Path) -> Path:
                 raise SystemExit(f"{pdf.name} p{page}: no image")
             os.replace(imgs[-1], out)
     return out
+
+
+def column_edges(lines):
+    """Each column's left and right edge on its page: the median of its line boxes
+    (justified lines run edge to edge; a short last line or an indent cannot move it)."""
+    xs = {}
+    for l in lines:
+        xs.setdefault((l["tome"], l["page"], l["col"]), []).append(l["lbox"])
+    return {k: (statistics.median(b[0] for b in v), statistics.median(b[2] for b in v)) for k, v in xs.items()}
+
+
+def ink_box(e, cols, W, H, pad_y, margin=30):
+    """The ink a card shows: the whole width of its column and a margin past it,
+    never Tesseract's line box alone, which can stop mid-word ("su|nt") or start
+    in the next column (John, 2026-12-08: "why is the crop on this so tight?").
+    A heading VN runs on past the box (one centred over both columns) shows the
+    whole text width."""
+    x0, y0, x1, y1 = e["lbox"]
+    me = cols.get((e["tome"], e["page"], e["col"]), (x0, x1))
+    lo, hi = min(x0, me[0]), max(x1, me[1])
+    letters = [c for c in e["base"] if c.isalpha()]
+    if any(b is None for _, b in e["vn"]) and letters and all(c.isupper() for c in letters):
+        other = cols.get((e["tome"], e["page"], "R" if e["col"] == "L" else "L"))
+        if other:
+            lo, hi = min(lo, other[0]), max(hi, other[1])
+    return (max(0, int(lo) - margin), max(0, y0 - pad_y), min(W, int(hi) + margin), min(H, y1 + pad_y))
 
 
 def build(a):
@@ -298,11 +330,11 @@ def build(a):
     chosen = sorted(diff + agree, key=lambda e: (e["tome"], e["page"], e["col"], e["line"]))
     out = Path(a.out); (out / "crops").mkdir(parents=True, exist_ok=True)
     cache = out / "pages"; cache.mkdir(exist_ok=True)
-    pad_y, pad_x = 6, 10
+    pad_y = 6
+    cols = column_edges(lines)
     for e in chosen:
         img = Image.open(page_image(pdfs[e["tome"]], e["page"], cache))
-        x0, y0, x1, y1 = e["lbox"]
-        box = (max(0, x0 - pad_x), max(0, y0 - pad_y), min(img.width, x1 + pad_x), min(img.height, y1 + pad_y))
+        box = ink_box(e, cols, img.width, img.height, pad_y)
         img.crop(box).save(out / "crops" / f"{e['id']}.png")
         w = box[2] - box[0]
         e["crop"] = [w, box[3] - box[1]]
@@ -346,9 +378,9 @@ def serve(a):
             if self.path.rstrip("/").split("/")[-1] != "rule":
                 return self._send(404, b"", "text/plain")
             body = json.loads(self.rfile.read(int(self.headers.get("Content-Length") or 0)).decode())
-            if not (body.get("id") and (body.get("text") or "").strip()):
+            if not (body.get("id") and ((body.get("text") or "").strip() or body.get("flag"))):
                 return self._send(400, b'{"error":"empty"}', "application/json")
-            got = record(store, body["id"], body["text"], base=body.get("base", ""))
+            got = record(store, body["id"], body.get("text") or "", base=body.get("base", ""), flag=bool(body.get("flag")))
             self._send(200, json.dumps(got, ensure_ascii=False).encode(), "application/json")
 
     ip = subprocess.run(["ipconfig", "getifaddr", "en0"], capture_output=True, text=True).stdout.strip()

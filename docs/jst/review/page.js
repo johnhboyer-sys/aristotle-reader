@@ -169,10 +169,33 @@ async function accept(btn,corrected){
   d.querySelector('span').textContent=text;
   c.querySelector('tr.saved')?.remove(); c.dataset.kept='1';
   c.classList.add('done'); c.classList.remove('open'); count();
-  const next=[...document.querySelectorAll('.card:not(.done)')][0];
-  // at once, not smooth: mid-scroll the next card is not yet on screen and
-  // a key would fall to whichever card is
+  advance(c);
+}
+// the next card not ruled below this one, never back to one skipped above
+// (John, 2026-12-08: "page takes me back to the skipped card"); at the end,
+// round to the first left. At once, not smooth: mid-scroll the next card is
+// not yet on screen and a key would fall to whichever card is
+function advance(c){
+  const open=[...document.querySelectorAll('.card:not(.done)')];
+  const next=open.find(x=>c.compareDocumentPosition(x)&Node.DOCUMENT_POSITION_FOLLOWING)||open[0];
   if(next){next.scrollIntoView({block:'start'}); setCur(next)}
+}
+// set a line aside for investigation, its text unruled (John, 2026-12-08)
+async function flagLine(btn){
+  const c=card(btn); let r;
+  try{
+    r=await fetch('rule',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({id:c.dataset.sid,flag:true,base:c.dataset.base})});
+  }catch(e){alert('NOT SAVED — the server is not answering. Reload once it is back.');return}
+  if(!r.ok){alert('NOT SAVED — '+r.status);return}
+  let d=c.querySelector('.ruled');
+  if(!d){d=document.createElement('div');d.className='ruled';
+    c.querySelector('.inkwrap').after(d)}
+  d.classList.add('flagged');
+  d.innerHTML='<b>⚑ flagged</b> <button type="button" class="change" onclick="unfold(this)">change</button>';
+  c.querySelector('tr.saved')?.remove();
+  c.classList.add('done'); c.classList.remove('open'); count();
+  advance(c);
 }
 function count(){const all=document.querySelectorAll('.card').length,
   done=document.querySelectorAll('.card.done').length;
