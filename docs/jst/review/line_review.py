@@ -238,6 +238,8 @@ def number_notes(entries):
             n += 1
             return str(n).translate(SUP)
         e["base"] = re.sub("\u2020", num, e["base"])
+        # VN puts the note after a comma or semicolon; Reiser prints it before ("q. 3.⁵,")
+        e["base"] = re.sub(r"([,;:])([\u00b9\u00b2\u00b3\u2070\u2074-\u2079]+)", r"\2\1", e["base"])
 
 def page_image(pdf: Path, page: int, cache: Path) -> Path:
     out = cache / f"{pdf.stem[:40]}-p{page:04d}.png"

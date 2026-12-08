@@ -5,12 +5,15 @@ READ_DIR holds chunk-*.jsonl ({"id", "text", "unsure"}). Prints agreement, and w
 READ_DIR/differ.jsonl (lines where Opus and VN differ, or Opus was unsure) for John's queue.
 With --rulings, also scores Opus and VN against John's rulings where he has ruled.
 """
-import argparse, json, unicodedata
+import argparse, json, re, unicodedata
 from pathlib import Path
 
 
 def norm(s):
-    return " ".join(unicodedata.normalize("NFC", s).split())
+    """Spacing inside quotation marks is not counted: Reiser's is a thin space that
+    readers see inconsistently, and export_gt sets one spacing for all."""
+    s = " ".join(unicodedata.normalize("NFC", s).split())
+    return re.sub(r"\s+(?=[»”])|(?<=[«„“])\s+", "", s)
 
 
 def main():
