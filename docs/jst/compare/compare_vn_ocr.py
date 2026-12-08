@@ -209,6 +209,8 @@ def split_at_letters(raw, k):
     n = 0
     for pos, c in enumerate(raw):
         if n >= k:
+            if raw[pos - 1:pos + 1].lower() == "ae":   # Tesseract read æ- as a-: the print never splits æ
+                pos += 1
             return raw[:pos], raw[pos:]
         n += len(fold(c))
     return raw, ""
