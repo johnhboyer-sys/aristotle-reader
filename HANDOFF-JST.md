@@ -43,8 +43,6 @@ Judge whether Vetera Novis's Latin of the Cursus Philosophicus is good enough to
 
 ## Next
 
-1. John rules the review pages (served from `scan/work/<queue>f/queue.json`, rulings `docs/jst/rulings/<name>.json`): :8821 sample-30, :8822-8824 batches 1-3, :8825 æ 1, :8826-8827 batches 4-5 (more-1, more-2), :8828 æ 2. :8829 æ 3 (ae3-1), :8830 batch 6 (more3-1). Machine-agreed body lines: 4,319 over nine batches (plus 502 on the sample); footnote lines: 232.
-2. Export: `export_gt.py OUT QDIR:RULINGS ...` with each batch's queue (the `<batch>b` or `gq-<batch>` dir) paired with both its machine-agreed file and John's rulings file (John's last, so his wins).
-3. Train kraken on Jetstream2 (John unshelves): fine-tune a Latin print model on the exported lines; hold out a page set for scoring.
-4. More footnote lines, if the model is weak on small type: crop wider than Tesseract's box and re-read.
-5. Error rate for VN from the sample once John has ruled its 96 lines.
+1. All review pages ruled (12-08, through :8831). Exported: `scan/work/gt-train` (4,737 lines: machine-agreed body and notes plus John's rulings) and `scan/work/gt-test` (596: the 30 sample pages, held out). Bad crops are listed in `docs/jst/rulings/bad-crops.txt`; rerun the two `export_gt.py` calls (in this commit's history) after any new ruling.
+2. Train on Jetstream2 (John unshelves): fine-tune CATMuS-Print Large (`kraken get 10.5281/zenodo.10592716`, CC-BY-4.0, prints 16th-21st c., Latin in its mix). First score it untouched on gt-test, then `ketos train -f path -i catmus-print-fondue-large.mlmodel --resize union` on gt-train, and score again. Compare with VN: about 14 real errors in 3,043 sample words (~1 in 200), plus silent spelling changes (cælum for coelum).
+3. More footnote lines if the model is weak on small type: crop wider than Tesseract's box and re-read.
