@@ -272,13 +272,14 @@ def ink_box(e, cols, W, H, pad_y, margin=30):
     """The ink a card shows: the whole width of its column and a margin past it,
     never Tesseract's line box alone, which can stop mid-word ("su|nt") or start
     in the next column (John, 2026-12-08: "why is the crop on this so tight?").
-    A heading VN runs on past the box (one centred over both columns) shows the
-    whole text width."""
+    A line in capitals (a heading, a dedication) shows the whole text width:
+    one centred over both columns is cut at the gutter by Tesseract ("PEDUM EI|US",
+    t2 p. 555, John's flag 2026-12-08)."""
     x0, y0, x1, y1 = e["lbox"]
     me = cols.get((e["tome"], e["page"], e["col"]), (x0, x1))
     lo, hi = min(x0, me[0]), max(x1, me[1])
     letters = [c for c in e["base"] if c.isalpha()]
-    if any(b is None for _, b in e["vn"]) and letters and all(c.isupper() for c in letters):
+    if letters and all(c.isupper() for c in letters):
         other = cols.get((e["tome"], e["page"], "R" if e["col"] == "L" else "L"))
         if other:
             lo, hi = min(lo, other[0]), max(hi, other[1])
