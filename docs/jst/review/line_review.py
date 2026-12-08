@@ -194,6 +194,22 @@ def record(store: Path, sid: str, text: str, *, base: str) -> dict:
 
 # ---------- building a queue ----------
 
+SUP = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
+
+
+def number_notes(entries):
+    """VN's note markers (†) as the print's anchors: superscript numbers that
+    start again at 1 on each page, left column then right, top to bottom."""
+    n, page = 0, None
+    for e in sorted(entries, key=lambda e: (e["tome"], e["page"], e["col"], e["line"])):
+        if (e["tome"], e["page"]) != page:
+            n, page = 0, (e["tome"], e["page"])
+        def num(_):
+            nonlocal n
+            n += 1
+            return str(n).translate(SUP)
+        e["base"] = re.sub("\u2020", num, e["base"])
+
 def page_image(pdf: Path, page: int, cache: Path) -> Path:
     out = cache / f"{pdf.stem[:40]}-p{page:04d}.png"
     if not out.exists():
@@ -233,6 +249,7 @@ def build(a):
             continue
         base = " ".join(w for w, _ in kept)
         entries.append({**l, "base": base, "agree": l["n_diff"] == 0, "_vnbox": [b for _, b in kept]})
+    number_notes(entries)
     diff = [e for e in entries if not e["agree"]]
     agree = [e for e in entries if e["agree"]]
     if a.agree is not None:

@@ -134,9 +134,17 @@ function light(td){
 }
 function unlight(c){const hl=c.querySelector('.hl'); if(hl) hl.style.display='none';
   c.querySelectorAll('td.lit').forEach(x=>x.classList.remove('lit'))}
-document.addEventListener('mouseover',ev=>{
-  const td=ev.target.closest('table.rows td[data-i]');
-  if(td) light(td); else {const c=card(ev.target); if(c) unlight(c)}});
+// iOS Safari swallows a tap whose hover handler shows or hides anything, so a
+// touch screen lights the word on press, never on hover (John, 2026-12-07:
+// "taps aren't registering")
+if(matchMedia('(hover: hover) and (pointer: fine)').matches){
+  document.addEventListener('mouseover',ev=>{
+    const td=ev.target.closest('table.rows td[data-i]');
+    if(td) light(td); else {const c=card(ev.target); if(c) unlight(c)}});
+} else {
+  document.addEventListener('pointerdown',ev=>{
+    const td=ev.target.closest('table.rows td[data-i]'); if(td) light(td)},{passive:true});
+}
 async function accept(btn,corrected){
   commit(true);
   const c=card(btn);

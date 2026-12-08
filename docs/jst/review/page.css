@@ -70,3 +70,6 @@ button:disabled{opacity:.35}
 .ruled button.change{font-size:.85rem;padding:.25rem .7rem;border-color:#2d6a3e;
   color:#2d6a3e;margin-left:auto}
 .card.open .ruled button.change{display:none}
+
+/* iOS passes a tap on a cell to the page only if the cell looks clickable */
+table.rows td[data-i],th.take{cursor:pointer}
