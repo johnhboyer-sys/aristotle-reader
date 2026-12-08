@@ -52,7 +52,8 @@ Judge whether Vetera Novis's Latin of the Cursus Philosophicus is good enough to
 
 ## Next
 
-1. Review pages for `adj-out/john.jsonl` (1,588), sorted so likely VN errors come first.
-2. Footnote lines: kraken read them (`kind: note`) but the comparison covers body text only.
-3. Ground truth for the blind spots (lines with ii, ff, œ), and retrain, if the set-aside 445 matter.
-4. House style for the final text (John, 12-08): no space between a word and a quotation mark, colon, or semicolon; applied after the text is settled, never in ground truth.
+1. John rules `scan/work/john-q/p01`…`p12` (served one at a time, `line_review.py serve`, rulings `docs/jst/rulings/vn-adj-pNN.json`): the 1,588 undecided flags on 1,566 lines plus 181 next lines for split words, likeliest VN errors first. The 1,641 machine verdicts are `docs/jst/rulings/machine-vn-wrong-1.jsonl` (John 12-08: "probably" take them as corrections, on the spot check); nothing is applied to VN yet.
+2. Full-width pages (53: title pages, prefaces, indices; `adj-out/fullwidth-pages.json`, median gap between L and R line boxes under 12 px): Tesseract split them at the gutter, so every line there is half a line and the comparison drifts. Their 38 cards and 4 machine verdicts were dropped; they need a reading with L and R joined before they can be judged.
+3. Footnote lines: kraken read them (`kind: note`) but the comparison covers body text only.
+4. Ground truth for the blind spots (lines with ii, ff, œ), and retrain, if the set-aside 445 matter.
+5. House style for the final text (John, 12-08): no space between a word and a quotation mark, colon, or semicolon; applied after the text is settled, never in ground truth.
