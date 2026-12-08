@@ -53,13 +53,16 @@ def in_lex(w, lex):
 
 # ---------- VN side ----------
 
-def strip_notes(t: str) -> str:
+NOTE = "\u2020"   # where VN had an inline note: the print's superscript anchor
+
+
+def strip_notes(t: str, mark: str = "") -> str:
     out, i = [], 0
     while True:
         j = t.find("^[", i)
         if j < 0:
             out.append(t[i:]); break
-        out.append(t[i:j]); depth, k = 0, j + 1
+        out.append(t[i:j] + mark); depth, k = 0, j + 1
         while k < len(t):
             if t[k] == "[": depth += 1
             elif t[k] == "]":
@@ -79,11 +82,13 @@ def vn_tokens(vn_dir: Path, tome: str):
             for x in xs:
                 t = (x.get("texts") or {}).get("la")
                 if t:
-                    t = re.sub(r"^#+ .*$", " ", strip_notes(t), flags=re.M)
+                    t = re.sub(r"^#+ ", "", strip_notes(t, NOTE), flags=re.M)   # headings are printed: keep their words
                     for raw in t.split():
                         f = fold(raw)
                         if f:
-                            toks.append((f, raw, part, x["id"]))
+                            toks.append((f, raw, part, x["id"], []))
+                        elif toks:          # numbers, lone marks: shown after the word before
+                            toks[-1][4].append(raw)
                 walk(x.get("children") or [])
         walk(d["sections"])
     if not toks:
@@ -219,8 +224,9 @@ MAX_LOOSE = 6   # VN words Tesseract lacks, at most, put on the line before
 def place_vn(vn, ocr, ops, lines_out):
     """Give each printed line the VN words that stand on it, each with the box of
     the Tesseract word it lines up with (None when it has no partner)."""
-    def put(t, raw, box):
+    def put(t, raw, box, tail=()):
         lines_out[t]["vn"].append([raw, box])
+        lines_out[t]["vn"].extend([x, None] for x in tail)
 
     for tag, i1, i2, j1, j2 in ops:
         if tag == "insert":
@@ -229,8 +235,18 @@ def place_vn(vn, ocr, ops, lines_out):
             if j1 == 0 or j1 >= len(ocr) or i2 - i1 > MAX_LOOSE:
                 continue                         # a long run is a flag of its own, on no line
             for k in range(i1, i2):
-                put(ocr[j1 - 1]["lk"], vn[k][1], None)
+                put(ocr[j1 - 1]["lk"], vn[k][1], None, vn[k][4])
             continue
+        if tag == "replace" and i2 - i1 == 1 and j2 - j1 == 2 and ocr[j1]["lk"] != ocr[j1 + 1]["lk"]:
+            # a word broken at a line's end whose hyphen Tesseract missed ("partici" / "pati;")
+            f1, f2 = ocr[j1]["f"], ocr[j1 + 1]["f"]
+            k = len(f1) - 1 if vn[i1][0] == f1[:-1] + f2 else len(f1)   # "des" for "de-"
+            a, b = split_at_letters(vn[i1][1], k)
+            if a and b:
+                put(ocr[j1]["lk"], a + "-", ocr[j1]["wbox"])
+                nxt = lines_out[ocr[j1 + 1]["lk"]]["vn"]
+                nxt[0:0] = [[b, ocr[j1 + 1]["wbox"]]] + [[x, None] for x in vn[i1][4]]
+                continue
         same_len = (i2 - i1) == (j2 - j1)
         if (i2 - i1) > 2 * (j2 - j1) + MAX_LOOSE:   # VN runs far past what Tesseract has: place none
             continue
@@ -242,9 +258,10 @@ def place_vn(vn, ocr, ops, lines_out):
                 a, b = split_at_letters(raw, len(fold(t["first"][:-1])))
                 if a and b:
                     put(t["lk"], a + "-", t["wbox"])
-                    lines_out[t["second"]["lk"]]["vn"].insert(0, [b, t["second"]["wbox"]])
+                    nxt = lines_out[t["second"]["lk"]]["vn"]
+                    nxt[0:0] = [[b, t["second"]["wbox"]]] + [[x, None] for x in vn[k][4]]
                     continue
-            put(t["lk"], raw, box)
+            put(t["lk"], raw, box, vn[k][4])
 
 
 # ---------- alignment ----------
@@ -338,8 +355,9 @@ def main():
             stats[t["page"]]["ocr_words"] += 1
         for tag, i1, i2, j1, j2 in ops:
             if tag == "equal":
-                for t in ocr[j1:j2]:
+                for k, t in zip(range(i1, i2), ocr[j1:j2]):
                     stats[t["page"]]["agree"] += 1
+                    stats[t["page"]]["part:" + vn[k][2]] += 1
                 continue
             vw, ow = va[i1:i2], ob[j1:j2]
             # VN text outside the scanned pages (j at either end) is not a disagreement

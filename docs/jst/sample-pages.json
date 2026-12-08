@@ -1,0 +1,68 @@
+{
+ "seed": 20261207,
+ "rule": "6 pages per VN part, strictly inside the part span, p.200 and pages where Tesseract found no lines (blank leaves) excluded",
+ "spans": {
+  "prima-pars-artis-logicae": [
+   "t1",
+   43,
+   289,
+   245
+  ],
+  "secunda-pars-artis-logicae": [
+   "t1",
+   292,
+   882,
+   588
+  ],
+  "prima-pars-philosophiae-naturalis": [
+   "t2",
+   21,
+   549,
+   529
+  ],
+  "secunda-pars-philosophiae-naturalis": [
+   "t2",
+   554,
+   913,
+   355
+  ],
+  "tertia-pars-philosophiae-naturalis": [
+   "t3",
+   17,
+   441,
+   425
+  ]
+ },
+ "pages": [
+  "t1:70",
+  "t1:81",
+  "t1:83",
+  "t1:225",
+  "t1:248",
+  "t1:285",
+  "t2:47",
+  "t2:107",
+  "t2:168",
+  "t2:329",
+  "t2:341",
+  "t2:359",
+  "t1:304",
+  "t1:376",
+  "t1:444",
+  "t1:525",
+  "t1:619",
+  "t1:842",
+  "t2:619",
+  "t2:657",
+  "t2:662",
+  "t2:762",
+  "t2:778",
+  "t2:895",
+  "t3:122",
+  "t3:140",
+  "t3:212",
+  "t3:323",
+  "t3:332",
+  "t3:347"
+ ]
+}

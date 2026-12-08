@@ -29,10 +29,13 @@ Judge whether Vetera Novis's Latin of the Cursus Philosophicus is good enough to
 - Brian Kemple (Lyceum Institute; published the Reiser PDFs in 2025-08) told John in 2026-10 he was OCRing JST, with John's Bonitz workflow (John, 12-07). Not in `kempleb/lyceum-library` (all branches) or `kempleb/roman-reader` (main), by file names and commit messages, checked 12-07; Brian's only public repo is lyceum-library. Ask him where it lives. Whether VN's "Lyceum Institute Reiser transcription" (tome I) is his is unknown. Questions for him: progress and which volumes; higher-resolution originals; whether his text fed VN's tome I; sharing our flags with his adjudication queue.
 - Julio's pipeline (exscriptor) transcribes with Gemini Flash; no Qwen or DeepSeek in its code. The JST export names no model; tome I's Latin is partly credited to a "Lyceum Institute Reiser transcription".
 
+- Kaggle run finished 12-07: all 2,433 pages, every image page has both hOCR files (tesseract 5.3.4, MANIFEST.json in the tarball). Unpacked to `sources/john-of-st-thomas-vetera-novis/scan/work/out/` (gitignored). Image-less pages: t1 1-5, t2 1 and 550, t3 1 and 8. Blank leaves (no lines read): t1 20, 126, 246, 291; t2 20, 551, 553, 914; t3 6, 14, 442, 444.
+- Full comparison (`scan/work/cmp/`): Tesseract words that match VN: t1 85.5%, t2 87.8%, t3 63.6%. The low pages are front matter and Reiser's indices, which VN does not have (t3 445-637 is all index). Part spans by matched words, `scan/work/part-spans.json`: logic I t1 43-289, logic II t1 292-882, nat. I t2 21-549, nat. II (VN secunda = Reiser Tertia Pars) t2 554-913, nat. III t3 17-441.
+- John's probe (p. 200 of each tome, 280 printed lines, 56 lines ruled, `docs/jst/rulings/probe-p200.json`): three VN errors, all on t2 p. 200 (videlicet for scilicet, NIHILMINUS, intrinsice for intrinsece); none on t1 or t3 p. 200. His other corrections were my line placement: word fragments at line and page starts, a footnote mark, and VN's markdown headings, which the comparison had dropped (fixed: heading words now kept). Still wrong after the fixes: a hyphenated word's second half at a column top gets the whole word (t1 L-00 "consistit" for "sistit", t3 R-44 "parative" missing).
+- Review page taps failed on iPhone: Safari swallows a tap whose hover handler shows or hides anything. Touch screens now light a word on press.
+
 ## Next
 
-1. Fetch the Kaggle tarball; check every page has both hOCR files.
-2. Draw the 30-page sample (6 per VN part, body pages only, fixed seed, written to a file) BEFORE looking at any flag.
-3. Align VN to Tesseract per volume, normalise both, flag word disagreements; class each: Tesseract non-word vs both real Latin words (Diogenes Latin morphology).
-4. Tap page for John: each flag on a sampled page against the crop; plus about 5 whole pages proofread for errors both readers share.
+1. The 30-page sample is drawn (`docs/jst/sample-pages.json`, seed 20261207) and served: 598 lines (538 that differ, 60 that agree). John rules them into `docs/jst/rulings/sample-30.json`. Serve: `line_review.py serve --queue scan/work/sq/queue.json --rulings docs/jst/rulings/sample-30.json --port 8821` (rebuild the queue with the `build` line in the 12-07 session if scan/work is gone).
+2. From his rulings: VN's error rate per line, split into real-word swaps and non-words; and how often both readers agree on a wrong word (the 60 agreeing lines).
 5. Lines where VN and Tesseract agree are usable ground truth whatever the overall rate.
