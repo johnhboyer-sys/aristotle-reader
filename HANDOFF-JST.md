@@ -34,8 +34,17 @@ Judge whether Vetera Novis's Latin of the Cursus Philosophicus is good enough to
 - John's probe (p. 200 of each tome, 280 printed lines, 56 lines ruled, `docs/jst/rulings/probe-p200.json`): three VN errors, all on t2 p. 200 (videlicet for scilicet, NIHILMINUS, intrinsice for intrinsece); none on t1 or t3 p. 200. His other corrections were my line placement: word fragments at line and page starts, a footnote mark, and VN's markdown headings, which the comparison had dropped (fixed: heading words now kept). Still wrong after the fixes: a hyphenated word's second half at a column top gets the whole word (t1 L-00 "consistit" for "sistit", t3 R-44 "parative" missing).
 - Review page taps failed on iPhone: Safari swallows a tap whose hover handler shows or hides anything. Touch screens now light a word on press.
 
+- Ground truth by three readers (12-07, evening). Lines where VN and Tesseract agree letter for letter are drawn (`docs/jst/review/draw_gt.py`, 500 a batch, a third per tome, body pages, at most 5 a page); an Opus agent reads each line image cold, never seeing VN (`scan/work/opus-read/<batch>/chunk-N.jsonl`); `compare_opus.py` compares exactly (NFC, spacing inside quotation marks ignored); `split_opus.py` writes lines where Opus = VN to `docs/jst/rulings/machine-agreed-<batch>.json` (verdict "machine: opus+vn+tesseract", never John's) and the rest to a queue for John with Opus as the second reader. About 96% of lines agree.
+- Plain agreement excluded every æ (Tesseract reads æ as z, g, c), so `draw_gt.py --ae` draws lines whose only differences are Tesseract's slips; Opus decides those. æ batches agree about 93%.
+- Trust check: on the 67 sample lines John had ruled, Opus = VN was never wrong against the ink; twice John's "accept as is" let an error through (Prædicamentorum, a mis-split "edicatum"). A ruling that differs from the agreement goes back to John's queue.
+- Queue-builder fixes found by the Opus comparison: note numbers counted over the whole page (`--ids`), Reiser's small capitals (where Tesseract read capitals), a line-opening number moved off the line before, a space inside « », note number before a comma, æ never split at a break, and the break placed by alignment (Tesseract's one-letter æ had shifted it).
+- Known left for John: a one-letter word opening a line ("a corde") that Tesseract missed lands on the line before; VN's ae kept where Tesseract read ae but the print has æ.
+- Footnotes are not in any batch: the comparison lines up body text only. Kraken will need some small type.
+
 ## Next
 
-1. The 30-page sample is drawn (`docs/jst/sample-pages.json`, seed 20261207) and served: 598 lines (538 that differ, 60 that agree). John rules them into `docs/jst/rulings/sample-30.json`. Serve: `line_review.py serve --queue scan/work/sq/queue.json --rulings docs/jst/rulings/sample-30.json --port 8821` (rebuild the queue with the `build` line in the 12-07 session if scan/work is gone).
-2. From his rulings: VN's error rate per line, split into real-word swaps and non-words; and how often both readers agree on a wrong word (the 60 agreeing lines).
-5. Lines where VN and Tesseract agree are usable ground truth whatever the overall rate.
+1. John rules the review pages (served from `scan/work/<queue>f/queue.json`, rulings `docs/jst/rulings/<name>.json`): :8821 sample-30, :8822-8824 batches 1-3, :8825 æ 1, :8826-8827 batches 4-5 (more-1, more-2), :8828 æ 2. Batch æ 3 (ae3-1) and more3-1 are drawn; ae3-1 read by Opus 12-07, split pending; more3-1 built, not read.
+2. Export: `export_gt.py OUT QDIR:RULINGS ...` with each batch's queue (the `<batch>b` or `gq-<batch>` dir) paired with both its machine-agreed file and John's rulings file (John's last, so his wins).
+3. Train kraken on Jetstream2 (John unshelves): fine-tune a Latin print model on the exported lines; hold out a page set for scoring.
+4. Footnote lines: compare VN's note text with Tesseract's foot-of-column block, then the same Opus split.
+5. Error rate for VN from the sample once John has ruled its 96 lines.
