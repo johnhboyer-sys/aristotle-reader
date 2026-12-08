@@ -278,12 +278,24 @@ def ink_box(e, cols, W, H, pad_y, margin=30):
     x0, y0, x1, y1 = e["lbox"]
     me = cols.get((e["tome"], e["page"], e["col"]), (x0, x1))
     lo, hi = min(x0, me[0]), max(x1, me[1])
+    other = cols.get((e["tome"], e["page"], "R" if e["col"] == "L" else "L"))
     letters = [c for c in e["base"] if c.isalpha()]
     if letters and all(c.isupper() for c in letters):
-        other = cols.get((e["tome"], e["page"], "R" if e["col"] == "L" else "L"))
         if other:
             lo, hi = min(lo, other[0]), max(hi, other[1])
-    return (max(0, int(lo) - margin), max(0, y0 - pad_y), min(W, int(hi) + margin), min(H, y1 + pad_y))
+        return (max(0, int(lo) - margin), max(0, y0 - pad_y), min(W, int(hi) + margin), min(H, y1 + pad_y))
+    # the margin stops at the gutter's middle: on a narrow gutter 30 px shows the
+    # next column's first word ("risi", t1 p. 832; John 2026-12-08)
+    left, right = int(lo) - margin, int(hi) + margin
+    # a hard limit, even where Tesseract's own box runs into the other column
+    # but never inside a word VN places on the line: a line set past the gutter's
+    # middle keeps its last letter ("segregatas.", t2 p. 476)
+    vb = [b for _, b in e["vn"] if b]
+    if other and e["col"] == "L" and other[0] > me[1]:
+        right = min(right, max(int((me[1] + other[0]) / 2) - 1, max((b[2] for b in vb), default=0) + 2))
+    if other and e["col"] == "R" and me[0] > other[1]:
+        left = max(left, min(int((other[1] + me[0]) / 2) + 2, min((b[0] for b in vb), default=W) - 2))
+    return (max(0, left), max(0, y0 - pad_y), min(W, right), min(H, y1 + pad_y))
 
 
 def build(a):
