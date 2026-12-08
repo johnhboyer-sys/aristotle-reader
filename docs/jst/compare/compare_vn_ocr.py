@@ -1,6 +1,6 @@
 """Collate Vetera Novis's Latin against Tesseract's read of Reiser, tome by tome.
 
-Usage: python compare_vn_ocr.py VN_DIR OCR_DIR OUT_DIR [--tomes t1,t2,t3] [--lexicon PATH]
+Usage: python compare_vn_ocr.py VN_DIR OCR_DIR OUT_DIR [--tomes t1,t2,t3] [--lexicon PATH] [--kraken READ_DIR]
 
 VN_DIR holds the *.la-en.json exports; OCR_DIR holds t1/ t2/ t3/ with pNNNN-{L,R}.hocr
 and split.json from ocr_reiser.py.  Writes OUT_DIR/flags.jsonl (one disagreement a
@@ -147,7 +147,21 @@ def strip_gutter_numbers(words, side):
     return words
 
 
-def ocr_tokens(ocr_dir: Path, tome: str):
+def kraken_words(text, bbox):
+    """A kraken line read as (word, box) pairs: the line's box shared out by letter count."""
+    ws = text.split()
+    if not ws:
+        return []
+    x0, y0, x1, y1 = bbox
+    n = sum(len(w) for w in ws) + len(ws) - 1
+    out, pos = [], 0
+    for w in ws:
+        a = x0 + (x1 - x0) * pos // max(n, 1); pos += len(w)
+        out.append((w, [a, y0, x0 + (x1 - x0) * pos // max(n, 1), y1])); pos += 1
+    return out
+
+
+def ocr_tokens(ocr_dir: Path, tome: str, kraken: dict = None):
     d = ocr_dir / tome
     splits = json.loads((d / "split.json").read_text())
     if not splits:
@@ -176,8 +190,9 @@ def ocr_tokens(ocr_dir: Path, tome: str):
             off = gx if side == "R" else 0
             for li, ln in enumerate(body):
                 page_info["lines"] += 1
-                words = strip_gutter_numbers(ln["words"], side)
                 lk = f"{tome}-p{p:04d}-{side}-{li:02d}"
+                src = kraken_words(kraken[lk], ln["bbox"]) if kraken is not None and lk in kraken else ln["words"]
+                words = strip_gutter_numbers(src, side)
                 lbox = [ln["bbox"][0] + off, ln["bbox"][1], ln["bbox"][2] + off, ln["bbox"][3]]
                 lines_out[lk] = {"id": lk, "tome": tome, "page": p, "col": side, "line": li, "lbox": lbox,
                                  "ocr": [[raw, [wb[0] + off, wb[1], wb[2] + off, wb[3]]] for raw, wb in words],
@@ -351,6 +366,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("vn_dir"); ap.add_argument("ocr_dir"); ap.add_argument("out_dir")
     ap.add_argument("--tomes", default="t1,t2,t3"); ap.add_argument("--lexicon", default=LEXICON)
+    ap.add_argument("--kraken", help="dir of read_kraken.py output: its line text replaces Tesseract's words on body lines")
     a = ap.parse_args()
     lex = load_lexicon(a.lexicon)
     out = Path(a.out_dir); out.mkdir(parents=True, exist_ok=True)
@@ -359,7 +375,10 @@ def main():
     page_stats = {}
     for tome in a.tomes.split(","):
         vn = vn_tokens(Path(a.vn_dir), tome)
-        ocr, pages, lines_out = ocr_tokens(Path(a.ocr_dir), tome)
+        kr = None
+        if a.kraken:
+            kr = {r["id"]: r["text"] for r in map(json.loads, open(Path(a.kraken) / f"{tome}.jsonl", encoding="utf-8")) if r["kind"] == "body"}
+        ocr, pages, lines_out = ocr_tokens(Path(a.ocr_dir), tome, kr)
         va, ob = [t[0] for t in vn], [t["f"] for t in ocr]
         ops = opcodes(va, ob)
         matched_ocr = sum(j2 - j1 for tag, i1, i2, j1, j2 in ops if tag == "equal")
