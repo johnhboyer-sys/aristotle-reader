@@ -39,12 +39,12 @@ Judge whether Vetera Novis's Latin of the Cursus Philosophicus is good enough to
 - Trust check: on the 67 sample lines John had ruled, Opus = VN was never wrong against the ink; twice John's "accept as is" let an error through (Prædicamentorum, a mis-split "edicatum"). A ruling that differs from the agreement goes back to John's queue.
 - Queue-builder fixes found by the Opus comparison: note numbers counted over the whole page (`--ids`), Reiser's small capitals (where Tesseract read capitals), a line-opening number moved off the line before, a space inside « », note number before a comma, æ never split at a break, and the break placed by alignment (Tesseract's one-letter æ had shifted it).
 - Known left for John: a one-letter word opening a line ("a corde") that Tesseract missed lands on the line before; VN's ae kept where Tesseract read ae but the print has æ.
-- Footnotes are not in any batch: the comparison lines up body text only. Kraken will need some small type.
+- Footnotes (12-07): `draw_notes.py` takes foot-of-column lines whose Tesseract letters stand whole in one of VN's notes for that tome (519 such; t3 has only 43), draws 377, crops them; Opus reads cold; `split_notes.py` keeps a line when Opus is sure and its letters and digits equal Tesseract's: 232 lines, `docs/jst/rulings/machine-agreed-notes-1.json` (queue dir `scan/work/notes`). Punctuation in these rests on Opus alone. Tesseract's note-line boxes often stop inside the last or first letter; those lines fall out as unsure or differing. The "+" after "Lu" is printed as a plus (the apparatus sign), not a dagger.
 
 ## Next
 
-1. John rules the review pages (served from `scan/work/<queue>f/queue.json`, rulings `docs/jst/rulings/<name>.json`): :8821 sample-30, :8822-8824 batches 1-3, :8825 æ 1, :8826-8827 batches 4-5 (more-1, more-2), :8828 æ 2. Batch æ 3 (ae3-1) and more3-1 are drawn; ae3-1 read by Opus 12-07, split pending; more3-1 built, not read.
+1. John rules the review pages (served from `scan/work/<queue>f/queue.json`, rulings `docs/jst/rulings/<name>.json`): :8821 sample-30, :8822-8824 batches 1-3, :8825 æ 1, :8826-8827 batches 4-5 (more-1, more-2), :8828 æ 2. :8829 æ 3 (ae3-1), :8830 batch 6 (more3-1). Machine-agreed body lines: 4,319 over nine batches (plus 502 on the sample); footnote lines: 232.
 2. Export: `export_gt.py OUT QDIR:RULINGS ...` with each batch's queue (the `<batch>b` or `gq-<batch>` dir) paired with both its machine-agreed file and John's rulings file (John's last, so his wins).
 3. Train kraken on Jetstream2 (John unshelves): fine-tune a Latin print model on the exported lines; hold out a page set for scoring.
-4. Footnote lines: compare VN's note text with Tesseract's foot-of-column block, then the same Opus split.
+4. More footnote lines, if the model is weak on small type: crop wider than Tesseract's box and re-read.
 5. Error rate for VN from the sample once John has ruled its 96 lines.
