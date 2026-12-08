@@ -21,9 +21,13 @@ def main():
     for x in ("lines", "spans", "sample", "out"): ap.add_argument(x)
     ap.add_argument("--per-tome", type=int, default=500); ap.add_argument("--batches", type=int, default=3)
     ap.add_argument("--seed", type=int, default=20261207)
+    ap.add_argument("--ae", action="store_true", help="instead: lines with ae/æ where Tesseract's only differences are slips it is known for (æ read as z, g, c...), so Opus decides; Tesseract never agrees on æ, so the plain draw has none")
+    ap.add_argument("--skip", nargs="*", default=[], help="batch files whose lines are not drawn again")
+    ap.add_argument("--name", default="batch")
     a = ap.parse_args()
     spans = json.loads(Path(a.spans).read_text()).values()
     skip = set(json.loads(Path(a.sample).read_text())["pages"]) | {f"{t}:200" for t in ("t1", "t2", "t3")}
+    taken = {json.loads(l)["id"] for f in a.skip for l in open(f)}
     pool = defaultdict(lambda: defaultdict(list))   # tome -> page -> lines
     for l in open(a.lines):
         r = json.loads(l)
@@ -31,7 +35,9 @@ def main():
         if f"{t}:{p}" in skip or not any(t == s[0] and s[1] < p < s[2] for s in spans):
             continue
         ocr = " ".join(w for w, _ in r["ocr"]); vn = " ".join(w for w, _ in r["vn"])
-        if r["n_diff"] == 0 and len(r["ocr"]) >= 4 and fold(ocr) and fold(ocr) == fold(vn):
+        if r["id"] in taken or r["n_diff"] or len(r["ocr"]) < 4 or not fold(ocr):
+            continue
+        if (a.ae and "ae" in vn.lower() and fold(ocr) != fold(vn)) or (not a.ae and fold(ocr) == fold(vn)):
             pool[t][p].append(r)
     rng = random.Random(a.seed)
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
@@ -50,8 +56,8 @@ def main():
             batches[i % a.batches].append(r)
         print(t, sum(map(len, pool[t].values())), "candidates on", len(pool[t]), "pages; drew", len(got))
     for i, b in enumerate(batches, 1):
-        (out / f"batch-{i}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in b))
-        print(f"batch-{i}: {len(b)} lines on {len({(r['tome'], r['page']) for r in b})} pages")
+        (out / f"{a.name}-{i}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in b))
+        print(f"{a.name}-{i}: {len(b)} lines on {len({(r['tome'], r['page']) for r in b})} pages")
 
 
 if __name__ == "__main__":
