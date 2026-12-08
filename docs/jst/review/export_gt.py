@@ -8,6 +8,9 @@ NFC. Only ruled lines are written. Train with `ketos train -f path OUT_DIR/*.png
 import json, shutil, sys, unicodedata
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).parent))
+from line_review import guillemets  # noqa: E402
+
 
 def main():
     if len(sys.argv) < 3:
@@ -26,7 +29,8 @@ def main():
             if not crop.exists():
                 sys.exit(f"{crop}: missing")
             shutil.copyfile(crop, out / f"{sid}.png")
-            (out / f"{sid}.gt.txt").write_text(unicodedata.normalize("NFC", r["detail"]) + "\n", encoding="utf-8")
+            text = guillemets(" ".join(unicodedata.normalize("NFC", r["detail"]).split()))   # one spacing for all
+            (out / f"{sid}.gt.txt").write_text(text + "\n", encoding="utf-8")
             n += 1
         print(f"{rulings.name}: {n} of {len(ids)} queue lines ruled")
         total += n

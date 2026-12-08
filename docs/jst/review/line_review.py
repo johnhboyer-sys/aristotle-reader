@@ -42,9 +42,38 @@ def diplomatic(raw: str, partner: str = "") -> str:
     read a plain "ae" in the same word, VN's "ae" stays."""
     w = raw.replace("*", "")
     core = re.sub(r"^\W+|\W+$", "", w)
+    pcore = re.sub(r"[^A-Za-zÆŒæœ]", "", partner)
+    if len(pcore) > 1 and pcore.isupper() and not core.isupper():   # Reiser's small capitals
+        w = w.upper()
     if AE_KEEP.match(core) or "ae" in partner.lower():
         return w
     return w.replace("AE", "Æ").replace("Ae", "Æ").replace("ae", "æ")
+
+
+def guillemets(line: str) -> str:
+    """Reiser sets a space inside « »."""
+    return re.sub(r"(?<=\S)»", " »", re.sub(r"«(?=\S)", "« ", line))
+
+
+NUM = re.compile(r"^(\d+)\.")
+
+
+def lead_numbers(lines):
+    """A paragraph or reference number that opens a printed line rides, in VN's
+    tokens, at the end of the line before (a number has no letters to anchor it).
+    Move it down when Tesseract has it at the start of the next line and not at
+    the end of this one."""
+    at = {(l["tome"], l["page"], l["col"], l["line"]): l for l in lines}
+    for l in lines:
+        nxt = at.get((l["tome"], l["page"], l["col"], l["line"] + 1))
+        if not nxt or not nxt["ocr"] or not l["vn"]:
+            continue
+        m_next = NUM.match(nxt["ocr"][0][0])
+        last_ocr = NUM.match(l["ocr"][-1][0]) if l["ocr"] else None
+        raw, box = l["vn"][-1]
+        m = NUM.match(raw)
+        if box is None and m and m_next and m.group(1) == m_next.group(1) and not (last_ocr and last_ocr.group(1) == m.group(1)):
+            nxt["vn"].insert(0, l["vn"].pop())
 
 
 # ---------- the page ----------
@@ -117,7 +146,7 @@ def card_html(e, ruling):
             shown = marked(c["text"], under) if c["text"] else '<span class="dif">∅</span>'
             tds.append(f'<td class="alt" colspan="{c["n"]}" data-i="{c["i"]}" data-n="{c["n"]}" '
                        f'data-text="{esc(c["text"])}"{span_attr(x)}>{shown}</td>')
-    rows.append('<tr data-k="1"><th class="take" title="take this whole line (key 1)"><b>1</b> tesseract</th>'
+    rows.append('<tr data-k="1"><th class="take" title="take this whole line (key 1)"><b>1</b> ' + e.get("alt_name", "tesseract") + '</th>'
                 + "".join(tds) + "</tr>")
     if ruling and ruling.get("detail") and ruling["detail"].strip() != e["base"].strip():
         rows.insert(1, '<tr class="saved" data-k="2"><th class="take" title="take the line saved (key 2)">'
@@ -231,12 +260,18 @@ def build(a):
             if (m := re.search(r"\]-(\d)-", p.name))}
     if len(pdfs) != 3:
         raise SystemExit(f"{a.pdfs}: expected the three tome PDFs, found {sorted(pdfs)}")
+    only = None
+    if a.ids:   # these lines only, but note numbers and moves counted over their whole pages
+        only = {json.loads(l)["id"] for l in open(a.ids, encoding="utf-8")}
+        pages = {(l["tome"], l["page"]) for l in lines if l["id"] in only}
+        lines = [l for l in lines if (l["tome"], l["page"]) in pages]
     if a.pages:
         want = {(t, int(p)) for t, p in (x.split(":") for x in a.pages.split(","))}
         lines = [l for l in lines if (l["tome"], l["page"]) in want]
         missing = want - {(l["tome"], l["page"]) for l in lines}
         if missing:
             raise SystemExit(f"pages with no lines in {a.lines}: {sorted(missing)}")
+    lead_numbers(lines)
     entries = []
     for l in lines:
         vn = [w for w, _ in l["vn"]]
@@ -247,9 +282,13 @@ def build(a):
                 if (d := diplomatic(w, by_box.get(tuple(b), "") if b else "")).strip()]
         if not kept:
             continue
-        base = " ".join(w for w, _ in kept)
+        base = guillemets(" ".join(w for w, _ in kept))
         entries.append({**l, "base": base, "agree": l["n_diff"] == 0, "_vnbox": [b for _, b in kept]})
     number_notes(entries)
+    if only is not None:
+        entries = [e for e in entries if e["id"] in only]
+        if len(entries) != len(only):
+            raise SystemExit(f"--ids: {len(only) - len(entries)} lines not found or empty")
     diff = [e for e in entries if not e["agree"]]
     agree = [e for e in entries if e["agree"]]
     if a.agree is not None:
@@ -320,7 +359,7 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("build")
     b.add_argument("--lines", required=True); b.add_argument("--pdfs", required=True); b.add_argument("--out", required=True)
-    b.add_argument("--pages"); b.add_argument("--agree", type=int); b.add_argument("--seed", type=int, default=20261207)
+    b.add_argument("--pages"); b.add_argument("--ids", help="JSONL whose ids are the lines to queue; --lines is then the whole corpus"); b.add_argument("--agree", type=int); b.add_argument("--seed", type=int, default=20261207)
     b.add_argument("--title", default="John of St. Thomas · VN against the ink")
     s = sub.add_parser("serve")
     s.add_argument("--queue", required=True); s.add_argument("--rulings", required=True)
