@@ -241,7 +241,7 @@ def load_lines():
         for l in open(OLD_LINES, encoding="utf-8"):
             r = json.loads(l)
             if r["id"] in raw_vn and [w for w, _ in r["vn"]] != raw_vn[r["id"]]:
-                MOVED.add(r["id"])
+                MOVED[r["id"]] = ([w for w, _ in r["vn"]], raw_vn[r["id"]])
     for tome in by_tome:
         notes = footnote_lines(by_tome[tome])
         FOOTNOTE_IDS.update(notes)
@@ -635,8 +635,21 @@ FOOTNOTE_IDS = set()   # lines load_lines took for footnotes (footnote_lines)
 # The line build before the unread lines went in (find_unread.py): the machine verdicts were
 # made on it.  A line whose VN words differ in the current build has stale verdicts.
 OLD_LINES = VN_DIR / "scan/work/cmp-kraken/lines-tesseract.jsonl"
-MOVED = set()
+MOVED = {}    # line id -> (its VN words then, its VN words now)
 STALE = []    # machine verdicts on moved lines
+KEPT = []     # machine verdicts on moved lines that still hold (still_holds)
+
+
+def still_holds(vn, old, new):
+    """A machine verdict on a line whose VN words moved still holds when the move only took
+    words off, or put words on, at the line's edges (one word list is a run inside the
+    other: an unread line above took "ab" off "ab oculis adscendunt ...") and the verdict's
+    VN words lie in the part both share.  Words folded as compare_vn_ocr.fold folds them."""
+    f = lambda ws: [x for x in (C.fold(w) for w in ws) if x]
+    o, n, v = f(old), f(new), f(vn.split())
+    a, b = (o, n) if len(o) <= len(n) else (n, o)
+    run = lambda big, small: bool(small) and any(big[i:i + len(small)] == small for i in range(len(big) - len(small) + 1))
+    return run(b, a) and run(a, v)
 
 
 def reiser_pages():
@@ -1099,7 +1112,9 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
             stats["skip machine: line ruled by John"] += 1
             continue
         ln = lines[idx[lid]]
-        if lid in MOVED:
+        if lid in MOVED and still_holds(r["vn"], *MOVED[lid]):
+            KEPT.append(lid)
+        elif lid in MOVED:
             # made when other VN words sat on the line (before the unread lines went in): back to a card
             stats["skip machine: VN's words on the line moved since the verdict (stale-verdicts.jsonl)"] += 1
             STALE.append(r)
@@ -1507,6 +1522,16 @@ def section_with(vn_by_tome, phrase):
 
 
 def self_test(rows, misprints, vn_by_tome):
+    # a stale verdict holds when VN's words only moved at the line's edges, away from it
+    # (t3 pdf p. 150 R 0, t3 pdf p. 158 R 0), not when its own words moved (t2 pdf p. 370 L 45)
+    # or the line's words changed inside (t2 pdf p. 882 L 36, "fulminis. Si" became "ful-")
+    assert still_holds("adscendunt", "ab oculis adscendunt species ad sensum".split(),
+                       "oculis adscendunt species ad sensum".split())
+    assert still_holds("caelum", "ut caelum. Nam sol cum".split(), "distantia, ut caelum. Nam sol cum".split())
+    assert not still_holds("explicuimus quaest. seq.", "illis, ut explicuimus quaest. seq.".split(),
+                           "illis, ut explicuimus".split())
+    assert not still_holds("fulminis. Si", "laeso, quia non restitit vehementiae fulminis. Si".split(),
+                           "laeso, quia non restitit vehementiae ful-".split())
     vnb = [["a", [1]], ["continetur", [2]], ["in", None], ["materia", None]]
     assert hang_split(vnb, ["a", "contine-"]) == (["a", "continetur"], ["tur", "in", "materia"], True)
     assert hang_split(vnb, ["a", "continetur"]) == (["a", "continetur"], ["", "in", "materia"], True)
@@ -1708,7 +1733,8 @@ def main():
         {"made_from": str(LINES), "rows": by_line, "footnotes": sorted(FOOTNOTE_IDS)}, ensure_ascii=False))
     with open(VN_DIR / "scan/work/stale-verdicts.jsonl", "w", encoding="utf-8") as f:
         f.write("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in STALE))
-    print(f"lines whose VN words moved since {OLD_LINES.name}: {len(MOVED)}; "
+    print(f"lines whose VN words moved since {OLD_LINES.name}: {len(MOVED)} "
+          f"(verdicts on them kept where only the line's edges moved: {len(KEPT)}); "
           f"machine verdicts on them, back to cards: {len(STALE)} -> scan/work/stale-verdicts.jsonl")
     with open(OUT / "held-unread.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")

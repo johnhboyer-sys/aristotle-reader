@@ -19154,6 +19154,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53234,
+  "find": "oculis adscendunt species",
+  "replace": "oculis ascendunt species",
+  "print_location": "t3 p. 134 (pdf p. 150), right column, line 1",
+  "basis": "machine: kraken and Opus against VN, after the ink check (not spot-checked)",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53234,
   "find": "in caelo oculi",
   "replace": "in coelo oculi",
   "print_location": "t3 p. 139 (pdf p. 155), right column, line 39",
@@ -19166,6 +19175,15 @@
   "find": "ad caelum, pervenire",
   "replace": "ad coelum, pervenire",
   "print_location": "t3 p. 142 (pdf p. 158), left column, line 3",
+  "basis": "machine: ink check, kraken and Opus read cœl- where VN has cael- (John's rule: caelum for the print's cœlum is a VN error)",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53235,
+  "find": "ut caelum. Nam",
+  "replace": "ut coelum. Nam",
+  "print_location": "t3 p. 142 (pdf p. 158), right column, line 1",
   "basis": "machine: ink check, kraken and Opus read cœl- where VN has cael- (John's rule: caelum for the print's cœlum is a VN error)",
   "status": ""
  },
