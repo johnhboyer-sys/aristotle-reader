@@ -794,6 +794,7 @@ def compare_tome(tome, vn, lines, ruled, words, L, stats):
                 continue
             if tag == "insert" and (j1 == 0 or j2 == len(P)):
                 stats["skip: difference at the window's edge"] += 1
+                stats.setdefault("_edge", []).append((" ".join(win[l]["id"] for l in P[j1]["lines"]), " ".join(P[j]["text"] for j in range(j1, j2))))
                 continue
             # kraken's junk at the edges (a gutter number read as "l", a cut-off "ind"): drop it
             while j2 - j1 > 1 and not pruled(j1) and not words.ok(P[j1]["text"]):
@@ -1282,17 +1283,25 @@ def hand_fixes(L, vn_by_tome, line_by_id, stats):
     lines = [l for l in open(HAND, encoding="utf-8") if not l.startswith("#")]
     for e in csv.DictReader(lines, delimiter="\t"):
         act, at, match = e["action"], e["line"], e["match"]
-        if act.startswith("add"):
+        if act.startswith("add") or act == "insert":
             tome = at[:2]
             vn = vn_by_tome[tome]
-            hits = [(sid, m.start()) for sid, sec in vn.sections.items() for m in re.finditer(re.escape(match), sec["text"])]
+            phrase = match.replace("^", "")
+            hits = [(sid, m.start()) for sid, sec in vn.sections.items() for m in re.finditer(re.escape(phrase), sec["text"])]
             if len(hits) != 1:
-                raise SystemExit(f"hand fix: {match!r} is in VN {len(hits)} times")
+                raise SystemExit(f"hand fix: {phrase!r} is in VN {len(hits)} times")
             sid, at0 = hits[0]
-            o0 = at0 + match.index(e["vn_reads"])
-            o1 = o0 + len(e["vn_reads"])
-            ui = [i for i, u in enumerate(vn.units) if u["sid"] == sid and o0 <= u["o0"] and u["o1"] <= o1]
-            gspan = (ui[0], ui[-1] + 1)
+            if act == "insert":     # the print's words go in at ^, before VN's next word
+                o0 = o1 = at0 + match.index("^")
+                ui = [i for i, u in enumerate(vn.units) if u["sid"] == sid and u["o0"] == o0]
+                gspan = (ui[0], ui[0])
+                new = e["should_read"] + " "
+            else:
+                o0 = at0 + match.index(e["vn_reads"])
+                o1 = o0 + len(e["vn_reads"])
+                ui = [i for i, u in enumerate(vn.units) if u["sid"] == sid and o0 <= u["o0"] and u["o1"] <= o1]
+                gspan = (ui[0], ui[-1] + 1)
+                new = e["should_read"]
             text = vn.sections[sid]["text"]
             if not e["should_read"] and text[o1:o1 + 1] == " ":
                 o1 += 1
@@ -1302,9 +1311,11 @@ def hand_fixes(L, vn_by_tome, line_by_id, stats):
                    "vn_section": sid, "print_location": loc_str(tome, [ln]),
                    "sort": (tome, ln["page"], ln["col"], ln["line"], gspan[0]), "source_file": HAND.name,
                    "lines": [at], "vn_context": context(vn, gspan), "vn_reads": e["vn_reads"],
-                   "should_read": e["should_read"], "kind": "extra word" if not e["should_read"] else "word",
-                   "basis": BASIS_JOHN if e["why"].startswith("John") else "audit, checked on the page image",
-                   "status": f"hand fix: {e['why']}", "edit": (sid, o0, o1, e["should_read"])}
+                   "should_read": e["should_read"],
+                   "kind": "missing words" if act == "insert" else "extra word" if not e["should_read"] else "word",
+                   "basis": BASIS_JOHN if e["why"].startswith("John") else BASIS_MACHINE if e["why"].startswith("machine")
+                   else "audit, checked on the page image",
+                   "status": f"hand fix: {e['why']}", "edit": (sid, o0, o1, new)}
             (L.misprints if act == "add-misprint" else L.rows).append(row)
             stats[f"hand fix: {act}"] += 1
             continue
@@ -1571,7 +1582,7 @@ def main():
     for k, n in sorted(stats.items()):
         if k.startswith(("skip", "flag", "machine", "ruled lines whose")) and not k.startswith("_"):
             print(f"  {n:6d}  {k}")
-    for k in ("_overlap", "_machine_unfound", "_machine_unplaced"):
+    for k in ("_overlap", "_machine_unfound", "_machine_unplaced", "_edge"):
         if stats.get(k):
             print(f"{k[1:]}: {len(stats[k])}; first: {stats[k][:5]}")
 

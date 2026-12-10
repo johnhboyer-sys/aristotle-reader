@@ -3,7 +3,8 @@
 # 2026-12-09 audit (docs/jst/audit/rulings-audit-2026-12-09.md) and checked on the page image.
 # action: drop | should (new should_read) | misprint (to the misprint list) | respan (VN's
 # span and the print's words, for a word VN has in another place) | add / add-misprint
-# (match is a VN phrase, unique in the tome; vn_reads the words in it to change).
+# (match is a VN phrase, unique in the tome; vn_reads the words in it to change) | insert
+# (match is a VN phrase with ^ where the print's words go).
 action	line	match	vn_reads	should_read	why
 drop	t3-p0398-R	exThomae			machine join of a half-line kraken misread; VN right
 drop	t2-p0629-L	incompailis			ink incompa-|tibilis; VN right (audit 2e)
@@ -27,3 +28,9 @@ add	t1-p0221-L-29	sunt in materia contingentis,	contingentis	contingenti	ink (au
 add	t1-p0834-L-19	sicut e contra, in Theologia	e contra,		ink: sicut | in Theologia (audit 5d)
 add-misprint	t2-p0352-R-48	in dimensionibus habendis	habendis	habendi	John, p14: Reiser misprint
 add-misprint	t2-p0683-L-15	consequenter etiam res unitae	unitae	unita	John, p14: Reiser misprint
+misprint	t3-p0342-R	quidditarem			ink quiddita-|rem: a Reiser misprint; VN right (audit 8)
+insert	t1-p0259-L-06	nec unus ^terminus communis		terminus potest fieri alius, v. g.	machine: eye-skip terminus ... terminus; VN's words checked against kraken's lines
+insert	t1-p0410-R-12	ita et ^humanitas quaedam		humanitas est animalitas, quia	machine: eye-skip humanitas ... humanitas
+insert	t1-p0466-L-03	potentialitas ^ad multa		ad contraria et	machine: eye-skip ad ... ad
+insert	t1-p0811-R-38	Dicimus ^propositionem per se		enim, quod D. Thomas sumit	machine: VN leaves out the words between Dicimus and propositionem
+insert	t2-p0289-R-41	quia si ^nullo modo pertinebit		nullo modo attingitur,	machine: eye-skip nullo modo ... nullo modo

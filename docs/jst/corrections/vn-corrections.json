@@ -1720,6 +1720,15 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 10046,
+  "find": "unus terminus communis",
+  "replace": "unus terminus potest fieri alius, v. g. terminus communis",
+  "print_location": "t1 p. 217 (pdf p. 259), left column, line 7",
+  "basis": "machine: three readers against VN, spot-checked",
+  "status": "hand fix: machine: eye-skip terminus ... terminus; VN's words checked against kraken's lines"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 10048,
   "find": "est Aristoteles in",
   "replace": "est Aristotelis in",
@@ -3241,6 +3250,15 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 10944,
+  "find": "et humanitas quaedam",
+  "replace": "et humanitas est animalitas, quia humanitas quaedam",
+  "print_location": "t1 p. 367 (pdf p. 410), right column, line 13",
+  "basis": "machine: three readers against VN, spot-checked",
+  "status": "hand fix: machine: eye-skip humanitas ... humanitas"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 10945,
   "find": "est abstractum, quod est",
   "replace": "est abstractum respectu habentis illam, sed in albedine illud esse abstractum, quod est",
@@ -3796,6 +3814,15 @@
   "print_location": "t1 p. 420 (pdf p. 463), left column, line 43",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 10985,
+  "find": "potentialitas ad multa,",
+  "replace": "potentialitas ad contraria et ad multa,",
+  "print_location": "t1 p. 423 (pdf p. 466), left column, line 4",
+  "basis": "machine: three readers against VN, spot-checked",
+  "status": "hand fix: machine: eye-skip ad ... ad"
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
@@ -7715,6 +7742,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11220,
+  "find": "Dicimus propositionem per",
+  "replace": "Dicimus enim, quod D. Thomas sumit propositionem per",
+  "print_location": "t1 p. 768 (pdf p. 811), right column, line 39",
+  "basis": "machine: three readers against VN, spot-checked",
+  "status": "hand fix: machine: VN leaves out the words between Dicimus and propositionem"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 11220,
   "find": "ad demonstrationem de Deo",
   "replace": "ad demonstrationem sicut plura demonstrari possunt de Deo",
   "print_location": "t1 p. 769 (pdf p. 812), right column, line 7",
@@ -11608,6 +11644,15 @@
   "print_location": "t2 p. 269 (pdf p. 289), right column, line 21",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11358,
+  "find": "si nullo modo",
+  "replace": "si nullo modo attingitur, nullo modo",
+  "print_location": "t2 p. 269 (pdf p. 289), right column, line 42",
+  "basis": "machine: three readers against VN, spot-checked",
+  "status": "hand fix: machine: eye-skip nullo modo ... nullo modo"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
@@ -19357,15 +19402,6 @@
   "print_location": "t3 p. 318 (pdf p. 334), right column, line 30",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 53260,
-  "find": "ad quidditatem rei,",
-  "replace": "ad quidditarem rei,",
-  "print_location": "t3 p. 326 (pdf p. 342), right column, line 36",
-  "basis": "John, ruled against the print",
-  "status": "check: print reading may be a misprint VN emended"
  },
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
