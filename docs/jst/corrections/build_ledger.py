@@ -1395,6 +1395,7 @@ def hand_fixes(L, vn_by_tome, line_by_id, stats):
     more than one, stops the build, so a rebuild that changes the rows shows here."""
     lines = [l for l in open(HAND, encoding="utf-8") if not l.startswith("#")]
     for e in csv.DictReader(lines, delimiter="\t"):
+        e = {k: (v or "").replace("\\n", "\n") for k, v in e.items()}   # "\n" in a field: VN's paragraph break
         act, at, match = e["action"], e["line"], e["match"]
         if act.startswith("add") or act == "insert":
             tome = at[:2]
