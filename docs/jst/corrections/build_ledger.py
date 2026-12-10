@@ -644,12 +644,15 @@ def still_holds(vn, old, new):
     """A machine verdict on a line whose VN words moved still holds when the move only took
     words off, or put words on, at the line's edges (one word list is a run inside the
     other: an unread line above took "ab" off "ab oculis adscendunt ...") and the verdict's
-    VN words lie in the part both share.  Words folded as compare_vn_ocr.fold folds them."""
+    VN words lie in the part both share, once in each (Grok, 12-10: with "et non et" becoming
+    "non et", a verdict on "et" may be on the copy that left).  Words folded as
+    compare_vn_ocr.fold folds them."""
     f = lambda ws: [x for x in (C.fold(w) for w in ws) if x]
     o, n, v = f(old), f(new), f(vn.split())
     a, b = (o, n) if len(o) <= len(n) else (n, o)
-    run = lambda big, small: bool(small) and any(big[i:i + len(small)] == small for i in range(len(big) - len(small) + 1))
-    return run(b, a) and run(a, v)
+    count = lambda big, small: sum(big[i:i + len(small)] == small for i in range(len(big) - len(small) + 1)) if small else 0
+    # the verdict's words once in each list: a repeated word ("et") may have left with the move
+    return count(b, a) > 0 and count(o, v) == 1 and count(n, v) == 1
 
 
 def reiser_pages():
@@ -1530,6 +1533,7 @@ def self_test(rows, misprints, vn_by_tome):
     assert still_holds("caelum", "ut caelum. Nam sol cum".split(), "distantia, ut caelum. Nam sol cum".split())
     assert not still_holds("explicuimus quaest. seq.", "illis, ut explicuimus quaest. seq.".split(),
                            "illis, ut explicuimus".split())
+    assert not still_holds("et", ["et", "non", "et"], ["non", "et"])
     assert not still_holds("fulminis. Si", "laeso, quia non restitit vehementiae fulminis. Si".split(),
                            "laeso, quia non restitit vehementiae ful-".split())
     vnb = [["a", [1]], ["continetur", [2]], ["in", None], ["materia", None]]

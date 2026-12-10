@@ -81,7 +81,12 @@ def main():
         raise SystemExit("no cards: adj-john.jsonl and stale-verdicts.jsonl are empty")
     rbox = {r["id"]: r["rbox"] for r in map(json.loads, open(W / "unread/read.jsonl", encoding="utf-8"))}
     all_lines = [json.loads(l) for l in open(W / "cmp-kraken/lines.jsonl", encoding="utf-8")]
+    bad = sorted(i for i in ids if not opus.get(i, "").strip())
+    if bad:
+        raise SystemExit(f"no Opus reading for {bad}")
     empty = {l["id"] for l in all_lines if l["id"] in ids and not l["vn"]}
+    if any(i not in rbox for i in empty):    # a stale verdict's Tesseract line that VN's words all left
+        raise SystemExit(f"lines with no VN words that are not unread lines: {sorted(i for i in empty if i not in rbox)}")
     dropped(sorted(i for i in empty if not all_caps(opus[i])), all_lines, rbox, opus, Path(sys.argv[2]))
     print("headings VN places no words on, left out:", sorted(i for i in empty if all_caps(opus[i])))
     ids = [i for i in ids if i not in empty]

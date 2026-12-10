@@ -47,10 +47,12 @@ def fit(rows, box, h):
     band jumped to the line above on short lines such as "mini.") and its foot may run h/4
     past the box's."""
     h = int(round(h))
-    x0, y0, x1, y1 = box
+    x0, y0, x1, y1 = (int(round(v)) for v in box)
     if y1 - y0 <= h:
         return list(box)
     lo, hi = max(0, y0 - 2), min(len(rows) - h, y1 + h // 4 - h)
+    if lo > hi:                 # a box hanging off the image: read it as blla drew it
+        return list(box)
     best = max(range(lo, hi + 1), key=lambda t: (sum(rows[t:t + h]), -abs(t + h / 2 - (y0 + y1) / 2)))
     return [x0, best, x1, best + h]
 
@@ -123,8 +125,8 @@ def main():
             # running head (capitals, numbers, stops) is no body line either
             note = bool(re.match(r"^\W?[\dIl]{1,2}\)", p.prediction.strip()))
             # the printer's signature at a sheet's first page ("27. — IO. A S. THOMA, Cursus Phil., II.";
-            # kraken also reads it "A S. TROMA, Cursus Phu.")
-            note = note or bool(re.search(r"Cursus Ph", p.prediction))
+            # kraken also reads it "A S. TROMA, Cursus Phu."); not a body line that names the Cursus
+            note = note or bool(re.search(r"A\s*S\.\s*T[HR]OMA,?\s*Cursus", p.prediction))
             letters = [c for c in p.prediction if c.isalpha()]
             if "+t" in i and (not letters or sum(c.isupper() for c in letters) > 0.8 * len(letters)):
                 note = True
@@ -159,6 +161,9 @@ if __name__ == "__main__":
         for y in range(96, 101): rows[y] = 3
         for y in range(112, 130): rows[y] = 8
         assert fit(rows, [0, 96, 50, 130], 18) == [0, 112, 50, 130], fit(rows, [0, 96, 50, 130], 18)
+        # a box hanging off the image, or with float coordinates, does not stop the page
+        assert fit([0] * 100, [0, 95, 50, 140], 18) == [0, 95, 50, 140]
+        assert fit([0] * 200, [0, 100.0, 50, 130.0], 18)[1] in range(98, 113)
         # a box already as short as the line is kept
         assert fit(rows, [0, 112, 50, 128], 18) == [0, 112, 50, 128]
         print("selftest ok")

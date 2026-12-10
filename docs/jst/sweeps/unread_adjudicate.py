@@ -113,10 +113,12 @@ def decide_one(f, r, nxt):
     """f: the flag; r: Opus's read of its line; nxt: Opus's read of the next line or None."""
     if len(fold_words(f["vn"])) > SPILL or f["class"] == "vn-only" and f.get("last"):
         return "spill"
-    if re.match(r"\W?\d{1,2}\)", r["text"].strip()) or re.search(r"THOMA,? Cursus", r["text"]):
+    if re.match(r"\W?[\d¹²³⁴⁵⁶⁷⁸⁹⁰]{1,2}\)", r["text"].strip()) or re.search(r"A\s*S\.\s*T[HR]OMA,?\s*Cursus", r["text"]):
         return "note"           # a footnote or the printer's signature: no body line
     text = r["text"].rstrip()
     if text.endswith("-") and nxt:
+        if nxt["text"].lstrip()[:1].isupper():
+            return "john"       # "qua-" + "Confirmatur": a printed line between is unread
         text = text[:-1] + nxt["text"].lstrip()
     L = fold_words(text)
     has_v, has_o = holds(L, f["vn"]), holds(L, f["ocr"])
@@ -132,6 +134,9 @@ def decide_one(f, r, nxt):
         return "john"
     if f["class"] == "vn-only":
         return "john"
+    if f["class"] == "ocr-only" and raw[:len(fold_words(f["ocr"]))] == fold_words(f["ocr"]):
+        return "john"           # print-only words opening the line: the tail of a word VN has whole
+                                # on the line above ("tio" of "operatio") cannot be told from an omission
     letters = [c for c in f["ocr"] if c.isalpha()]
     if f["class"] == "ocr-only" and letters and all(c.isupper() for c in letters):
         return "john"           # a heading: VN sets its headings apart, and the ledger does not edit them
@@ -158,8 +163,14 @@ def decide():
         r = opus.get(f["id"])
         if r is None:
             missing += 1; continue
-        k = decide_one(f, r, opus.get(f.get("next")))
-        bins[k].append(dict(f, opus=r["text"], opus_unsure=r.get("unsure", [])))
+        n = opus.get(f.get("next"))
+        if not r["text"].strip():
+            raise SystemExit(f"{f['id']}: Opus's read is empty")
+        k = decide_one(f, r, n)
+        line = r["text"].rstrip()
+        if line.endswith("-") and n:     # the text the verdict rests on, so the ledger row can be checked
+            line = line + " | " + n["text"].strip()
+        bins[k].append(dict(f, opus=line, opus_unsure=r.get("unsure", [])))
     for k in ("spill", "note", "split", "vn-wrong", "vn-right", "john"):
         with open(U / f"adj-{k}.jsonl", "w", encoding="utf-8") as fo:
             fo.write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in bins[k]))
@@ -192,6 +203,17 @@ def selftest():
     assert decide_one({"vn": "", "ocr": "ET SUBICIBILI", "class": "ocr-only"}, {"text": "ET SUBICIBILI"}, None) == "john"
     assert decide_one({"vn": "qualitatum. Confirmatur", "ocr": "quaConfirmatur", "class": "ocr-nonword"},
                       {"text": "substantia qua-"}, {"text": "Confirmatur quia"}) == "john"
+    # Grok's review of e5195a2f98: a capital opening the next line stops the join; a superscript
+    # note number opens a footnote; print-only words opening the line may be a word's tail
+    assert decide_one({"vn": "qualitatum. Confirmatur", "ocr": "qua-Confirmatur", "class": "ocr-nonword"},
+                      {"text": "substantia qua-"}, {"text": "Confirmatur quia"}) == "john"
+    assert decide_one({"vn": "subiiciatur", "ocr": "subiciatur", "class": "vn-nonword"},
+                      {"text": "de substantia sub-"}, {"text": "Iciatur quod"}) == "john"
+    assert decide_one({"vn": "subiiciatur", "ocr": "subiciatur", "class": "vn-nonword"},
+                      {"text": "de substantia sub-"}, {"text": "iciatur quod"}) == "vn-wrong"
+    assert decide_one({"vn": "x", "ocr": "y", "class": "neither"}, {"text": "¹) c. 14."}, None) == "note"
+    assert decide_one({"vn": "", "ocr": "tio", "class": "ocr-only"}, {"text": "tio in omni creatura est"}, None) == "john"
+    assert decide_one({"vn": "", "ocr": "ei", "class": "ocr-only"}, {"text": "tio in omni creatura est aliquid ei"}, None) == "vn-wrong"
     print("selftest ok")
 
 
