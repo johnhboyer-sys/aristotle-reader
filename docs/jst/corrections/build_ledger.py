@@ -222,9 +222,11 @@ def load_lines():
         for r in map(json.loads, open(FULLWIDTH, encoding="utf-8")):
             fw[(r["tome"], r["page"])].append(r)
     by_tome = collections.defaultdict(list)
+    raw_vn = {}   # each line's VN words as the line build wrote them, before full-width pages are joined
     with open(LINES, encoding="utf-8") as f:
         for l in f:
             r = json.loads(l)
+            raw_vn[r["id"]] = [w for w, _ in r["vn"]]
             pg = (r["tome"], r["page"])
             if pg in fw:
                 rows, fw[pg] = fw[pg], []    # all of the page's joined lines, where its first half-line stood
@@ -236,10 +238,9 @@ def load_lines():
                                            "_vnb": r["vn"], "_kind": {"unread": "body"}.get(r.get("kind"), r.get("kind", "body")), "_fw": pg in fw,
                                            "_y": (r.get("lbox") or [0, None])[1], "_h": h(r)})
     if OLD_LINES.exists() and OLD_LINES.resolve() != Path(LINES).resolve():
-        now = {ln["id"]: ln["vn"] for t in by_tome for ln in by_tome[t]}
         for l in open(OLD_LINES, encoding="utf-8"):
             r = json.loads(l)
-            if r["id"] in now and [w for w, _ in r["vn"]] != now[r["id"]]:
+            if r["id"] in raw_vn and [w for w, _ in r["vn"]] != raw_vn[r["id"]]:
                 MOVED.add(r["id"])
     for tome in by_tome:
         notes = footnote_lines(by_tome[tome])
