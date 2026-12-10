@@ -27,6 +27,7 @@ correction is missing, a known misprint is in the ledger, a placement ruling
 on t2 pp. 25-26 made a row, a row differs only by VN's conventions, or an
 edit does not apply cleanly.
 """
+import os
 import collections, csv, difflib, glob, html, json, re, sys, unicodedata
 from pathlib import Path
 
@@ -35,7 +36,7 @@ sys.path.insert(0, str(ROOT / "docs/jst/compare"))
 import compare_vn_ocr as C  # noqa: E402
 
 VN_DIR = ROOT / "sources/john-of-st-thomas-vetera-novis"
-LINES = VN_DIR / "scan/work/cmp-kraken/lines.jsonl"
+LINES = Path(os.environ.get("JST_LINES", VN_DIR / "scan/work/cmp-kraken/lines.jsonl"))   # JST_LINES: try another line build
 FULLWIDTH = VN_DIR / "scan/work/fullwidth/lines-read.jsonl"
 WW_DIR = VN_DIR / "scan/work/ww"
 sys.path.insert(0, str(WW_DIR))
@@ -232,10 +233,11 @@ def load_lines():
             for r in rows:
                 by_tome[r["tome"]].append({"id": r["id"], "page": r["page"], "col": r["col"], "line": r["line"],
                                            "vn": [w for w, _ in r["vn"]], "ocr": [w for w, _ in r["ocr"]],
-                                           "_vnb": r["vn"], "_kind": r.get("kind", "body"), "_fw": pg in fw,
+                                           "_vnb": r["vn"], "_kind": {"unread": "body"}.get(r.get("kind"), r.get("kind", "body")), "_fw": pg in fw,
                                            "_y": (r.get("lbox") or [0, None])[1], "_h": h(r)})
     for tome in by_tome:
         notes = footnote_lines(by_tome[tome])
+        FOOTNOTE_IDS.update(notes)
         by_tome[tome] = [ln for ln in by_tome[tome] if ln["id"] not in notes]
     return by_tome
 
@@ -622,6 +624,7 @@ def loc_str(tome, lines):
 
 
 REISER = {}   # tome -> {pdf page: Reiser's printed page}
+FOOTNOTE_IDS = set()   # lines load_lines took for footnotes (footnote_lines)
 
 
 def reiser_pages():
@@ -1074,6 +1077,9 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
     for r in recs:
         by_id[r["id"]].append(r)
     taken = collections.defaultdict(set)
+    # lines beside a printed line Tesseract never read (find_unread.py): their verdicts were
+    # made when VN's words for that line sat on them, unboxed
+    beside_unread = {ln["id"].rsplit("+", 1)[0] for ln in lines if re.search(r"\+[ut]\d+$", ln["id"])}
     for r in recs:
         lid = r["id"]
         ins_note, ins_gaps = "", None
@@ -1123,6 +1129,9 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
             free = [s for s in (inside or hits) if (s, s + len(vk)) not in taken[lid]]
             s = (free or inside or hits)[0]
             gspan = (s, s + len(vk))
+            if lid in beside_unread and (gspan[0] < line_units[0] or gspan[1] - 1 > line_units[-1]):
+                stats["skip machine: verdict reaches off a line that now has an unread line beside it"] += 1
+                continue
             taken[lid].add(gspan)
         else:
             # where the print's words go: align VN's words on the line with Opus's line
@@ -1433,6 +1442,39 @@ def hand_fixes(L, vn_by_tome, line_by_id, stats):
         stats[f"hand fix: {act}"] += 1
 
 
+
+# ---------------- row gate ----------------
+
+def row_gate(rows, vn_by_tome, words):
+    """Rows with the shapes the 12-09 audit found wrong, listed on every build so a new
+    fault shows the day it appears (row-gate.tsv).  It lists; it removes nothing."""
+    out = []
+    for r in rows:
+        why = []
+        vw = UNIT.findall(vnconv(r["vn_reads"]).replace("*", ""))
+        pw = UNIT.findall(vnconv(r["should_read"]))
+        if len(vw) - len(pw) >= 2:
+            why.append(f"drops {len(vw) - len(pw)} VN words")
+        odd = [w for w in pw if re.search(r"[a-z][A-Z]", w) or (len(w) > 3 and not re.fullmatch(r"[IVXLCDM]+", w)
+                                                                and not words.ok(w) and not words.ok(w, corpus=False))]
+        if odd and "misprint" not in r["status"]:
+            why.append("print word in no word list: " + " ".join(odd[:3]))
+        if len(pw) >= 5 and len(pw) > 2 * len(vw):
+            text = C.fold(vn_by_tome[r["tome"]].sections[r["vn_section"]]["text"])
+            keys = [C.fold(w) for w in pw]
+            hit = sum(" ".join(keys[a:a + 5]) in text for a in range(0, len(keys) - 4, 5))
+            if hit:
+                why.append(f"VN's section already has {hit} of the inserted five-word runs")
+        if why:
+            out.append((r["n"], r["print_location"], r["basis"][:30], r["vn_reads"][:80], r["should_read"][:120], "; ".join(why)))
+    with open(OUT / "row-gate.tsv", "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(["n", "print_location", "basis", "vn_reads", "should_read", "why"])
+        for x in out:
+            w.writerow([str(v).replace("\n", "\\n").replace("\t", " ") for v in x])
+    c = collections.Counter(re.sub(r":.*|\d+ ", "", why) for x in out for why in x[5].split("; "))
+    print(f"row gate: {len(out)} rows to look at -> {OUT / 'row-gate.tsv'}: " + ", ".join(f"{k} {v}" for k, v in c.most_common()))
+
 # ---------------- self-test ----------------
 
 KNOWN = [  # (location prefix, VN reads, should read, phrase in the right VN section, kind)
@@ -1646,6 +1688,13 @@ def main():
             w.writerow(COLS)
             for r in rs:
                 w.writerow([str(r.get(c, "")).replace("\t", " ").replace("\n", "\\n") for c in COLS])
+    # for the review pages (prune_queue.py): which lines the ledger already corrects, and which are footnotes
+    by_line = collections.defaultdict(list)
+    for r in rows:
+        for lid in r.get("lines", []):
+            by_line[lid].append({"n": r["n"], "vn_reads": r["vn_reads"], "should_read": r["should_read"]})
+    (VN_DIR / "scan/work/ledger-lines.json").write_text(json.dumps(
+        {"made_from": str(LINES), "rows": by_line, "footnotes": sorted(FOOTNOTE_IDS)}, ensure_ascii=False))
     with open(OUT / "held-unread.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["tome", "line", "vn_reads", "print_reads", "from"])
@@ -1676,6 +1725,7 @@ def main():
         if stats.get(k):
             print(f"{k[1:]}: {len(stats[k])}; first: {stats[k][:5]}")
 
+    row_gate(rows, vn_by_tome, words)
     fails, conv, applied, failed = self_test(rows, mis, vn_by_tome)
     print(f"self-test: rows differing only by VN's conventions: {conv}")
     print(f"self-test: edits applied cleanly to a copy of VN: {applied} of {len(rows)}")

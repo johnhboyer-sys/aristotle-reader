@@ -129,6 +129,14 @@ def span_attr(x):
     return f' data-x="{x[0]:.4f},{x[1]:.4f}"' if x else ""
 
 
+def hl_at(e):
+    """A tall crop (tall_crops.py) shows the lines around: the word highlight stays on the card's line."""
+    if not e.get("line_y"):
+        return ""
+    t, b = e["line_y"]
+    return f' style="top:{t * 100:.2f}%;bottom:{b * 100:.2f}%"'
+
+
 def card_html(e, ruling):
     toks, ocr = e["base"].split(), [w for w, _ in e["ocr"]]
     vx, ox = e["vn_x"], [x for _, x in e["ocr"]]
@@ -168,7 +176,7 @@ def card_html(e, ruling):
     w, h = e["crop"]
     img = (f'<div class="inkwrap"><img class="ink" src="crops/{esc(e["id"])}.png" alt="the printed line" '
            f'style="width:{round(w * INK_H / (e.get("line_h") or h))}px">'   # line_h: a crop of several lines
-           f'<div class="hl"></div></div>')
+           f'<div class="hl"{hl_at(e)}></div></div>')
     if e.get("above") is not None:   # VN's lines around it, for flags
         rows.insert(0, f'<tr class="text" style="color:#888"><th>above</th><td colspan="{len(toks)}">{esc(e["above"])}</td></tr>')
         rows.insert(2, f'<tr class="text" style="color:#888"><th>below</th><td colspan="{len(toks)}">{esc(e["below"])}</td></tr>')

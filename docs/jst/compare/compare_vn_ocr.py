@@ -161,7 +161,25 @@ def kraken_words(text, bbox):
     return out
 
 
-def ocr_tokens(ocr_dir: Path, tome: str, kraken: dict = None):
+def with_extra(body_ids, extra):
+    """Reading order of a column: Tesseract's body lines (their ids, in Tesseract's
+    order, which never changes) with the unread lines put in after the line above them
+    ("<id>+uN") or before the line below ("<id>+tN").  Returns [(id, extra record or None)]."""
+    after = collections.defaultdict(list); before = collections.defaultdict(list)
+    for r in sorted(extra, key=lambda r: r["box"][1]):
+        a, mark = r["id"].rsplit("+", 1)
+        (after if mark[0] == "u" else before)[a].append(r)
+    out = []
+    for lk in body_ids:
+        out += [(r["id"], r) for r in before.pop(lk, [])]
+        out.append((lk, None))
+        out += [(r["id"], r) for r in after.pop(lk, [])]
+    if after or before:
+        raise SystemExit(f"unread lines whose neighbour is not a body line: {sorted(after) + sorted(before)}")
+    return out
+
+
+def ocr_tokens(ocr_dir: Path, tome: str, kraken: dict = None, extra: dict = None):
     d = ocr_dir / tome
     splits = json.loads((d / "split.json").read_text())
     if not splits:
@@ -188,15 +206,31 @@ def ocr_tokens(ocr_dir: Path, tome: str, kraken: dict = None):
                 if k > len(body) * 0.6 and is_note(ln):
                     page_info["note_lines"] += len(body) - k; body = body[:k]; break
             off = gx if side == "R" else 0
-            for li, ln in enumerate(body):
-                page_info["lines"] += 1
-                lk = f"{tome}-p{p:04d}-{side}-{li:02d}"
-                src = kraken_words(kraken[lk], ln["bbox"]) if kraken is not None and lk in kraken else ln["words"]
-                words = strip_gutter_numbers(src, side)
-                lbox = [ln["bbox"][0] + off, ln["bbox"][1], ln["bbox"][2] + off, ln["bbox"][3]]
+            ids = [f"{tome}-p{p:04d}-{side}-{li:02d}" for li in range(len(body))]
+            order = with_extra(ids, (extra or {}).get((p, side), []))
+            for lk, xr in order:
+                if xr is not None:
+                    # a printed line Tesseract never read (find_unread.py, read_unread.py): kraken's
+                    # text, its box shared out by letter count; line number half-way to its neighbour
+                    b = xr["box"]
+                    anchor, mark = lk.rsplit("+", 1)
+                    li = int(anchor[-2:]) + (0.5 if mark[0] == "u" else -0.5)
+                    words = [(w, [wb[0] - off, wb[1], wb[2] - off, wb[3]]) for w, wb in kraken_words(xr["text"], b)]
+                    lbox = list(b)
+                    kind = "unread"
+                else:
+                    li = int(lk[-2:])
+                    ln = body[li]
+                    page_info["lines"] += 1
+                    src = kraken_words(kraken[lk], ln["bbox"]) if kraken is not None and lk in kraken else ln["words"]
+                    words = strip_gutter_numbers(src, side)
+                    lbox = [ln["bbox"][0] + off, ln["bbox"][1], ln["bbox"][2] + off, ln["bbox"][3]]
+                    kind = None
                 lines_out[lk] = {"id": lk, "tome": tome, "page": p, "col": side, "line": li, "lbox": lbox,
                                  "ocr": [[raw, [wb[0] + off, wb[1], wb[2] + off, wb[3]]] for raw, wb in words],
                                  "vn": []}
+                if kind:
+                    lines_out[lk]["kind"] = kind
                 for wi, (raw, wb) in enumerate(words):
                     toks.append({"raw": raw, "page": p, "col": side, "line": li, "lk": lk, "lbox": lbox,
                                  "wbox": [wb[0] + off, wb[1], wb[2] + off, wb[3]],
@@ -367,6 +401,7 @@ def main():
     ap.add_argument("vn_dir"); ap.add_argument("ocr_dir"); ap.add_argument("out_dir")
     ap.add_argument("--tomes", default="t1,t2,t3"); ap.add_argument("--lexicon", default=LEXICON)
     ap.add_argument("--kraken", help="dir of read_kraken.py output: its line text replaces Tesseract's words on body lines")
+    ap.add_argument("--extra", help="read_unread.py output: printed lines Tesseract never read, put in the reading order")
     a = ap.parse_args()
     lex = load_lexicon(a.lexicon)
     out = Path(a.out_dir); out.mkdir(parents=True, exist_ok=True)
@@ -378,7 +413,12 @@ def main():
         kr = None
         if a.kraken:
             kr = {r["id"]: r["text"] for r in map(json.loads, open(Path(a.kraken) / f"{tome}.jsonl", encoding="utf-8")) if r["kind"] == "body"}
-        ocr, pages, lines_out = ocr_tokens(Path(a.ocr_dir), tome, kr)
+        ex = collections.defaultdict(list)
+        if a.extra:
+            for r in map(json.loads, open(a.extra, encoding="utf-8")):
+                if r["tome"] == tome and r["text"].strip() and not r.get("note"):
+                    ex[(r["page"], r["col"])].append(r)
+        ocr, pages, lines_out = ocr_tokens(Path(a.ocr_dir), tome, kr, ex)
         va, ob = [t[0] for t in vn], [t["f"] for t in ocr]
         ops = opcodes(va, ob)
         matched_ocr = sum(j2 - j1 for tag, i1, i2, j1, j2 in ops if tag == "equal")
