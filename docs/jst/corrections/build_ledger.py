@@ -233,8 +233,46 @@ def load_lines():
                 by_tome[r["tome"]].append({"id": r["id"], "page": r["page"], "col": r["col"], "line": r["line"],
                                            "vn": [w for w, _ in r["vn"]], "ocr": [w for w, _ in r["ocr"]],
                                            "_vnb": r["vn"], "_kind": r.get("kind", "body"), "_fw": pg in fw,
-                                           "_y": (r.get("lbox") or [0, None])[1]})
+                                           "_y": (r.get("lbox") or [0, None])[1], "_h": h(r)})
+    for tome in by_tome:
+        notes = footnote_lines(by_tome[tome])
+        by_tome[tome] = [ln for ln in by_tome[tome] if ln["id"] not in notes]
     return by_tome
+
+
+def h(r):
+    b = r.get("lbox")
+    return b[3] - b[1] if b else None
+
+
+def footnote_lines(lines):
+    """Ids of a column's footnote lines that VN places no words on: every line below
+    the footnote rule (a line with no words and under half the body's height), and
+    the run at the column's foot in small type (under 0.68 of the page's median body
+    line).  Tesseract read them as body lines; kraken's reading of them must never
+    stand in for body text (t2 pdf p. 260 R 42 "c. 25. (op. cit. XLI. 374)")."""
+    page_h = collections.defaultdict(list)
+    cols = collections.defaultdict(list)
+    for ln in lines:
+        if ln["_h"] and ln["_y"] is not None and not ln["_fw"]:
+            cols[(ln["page"], ln["col"])].append(ln)
+            if ln["vn"]:
+                page_h[ln["page"]].append(ln["_h"])
+    out = set()
+    for (page, _), col in cols.items():
+        hs = sorted(page_h[page])
+        if not hs:
+            continue
+        med = hs[len(hs) // 2]
+        col.sort(key=lambda ln: ln["_y"])
+        rule = next((n for n, ln in enumerate(col) if not ln["ocr"] and not ln["vn"] and ln["_h"] < 0.5 * med
+                     and n > len(col) // 2), None)
+        below = set(range(rule, len(col))) if rule is not None else set()
+        n = len(col) - 1
+        while n >= 0 and col[n]["_h"] < 0.68 * med:
+            below.add(n); n -= 1
+        out |= {col[n]["id"] for n in below if not col[n]["vn"]}
+    return out
 
 
 def apply_hang(by_tome, ruled_text):
@@ -276,7 +314,7 @@ def apply_hang(by_tome, ruled_text):
             ln["edge"] = edge_unboxed(bx, i in open_above, i in open_below)
             ln["nobox"] = {n for n, b in enumerate(bx) if not b}
         for ln in out:
-            for k in ("_vnb", "_kind", "_fw", "_y"):
+            for k in ("_vnb", "_kind", "_fw", "_y", "_h"):
                 ln.pop(k, None)
         by_tome[tome] = out
     return unsure
@@ -932,6 +970,20 @@ def emit(tome, vn, win, P, ptext, V, u0, vspan, pspan, pruled, vruled, words, L,
         L.held.append((tome, " ".join(win[l]["id"] for l in sorted({l for j in range(max(j1 - (j2 == j1), 0), min(max(j2, j1 + 1), len(P))) for l in P[j]["lines"]})),
                        " ".join(V[i]["text"] for i in range(i1, i2)), " ".join(P[j]["text"] for j in range(j1, j2)), "John"))
         return
+    # an insertion VN already has nearby: the line builder put VN's words for these printed
+    # lines elsewhere (t3 pdf p. 22 R: a full-width heading cut into the column), so the
+    # lines looked dropped.  Five print keys in a row found in VN within 800 units
+    if j2 - j1 >= 5 and j2 - j1 > 2 * (i2 - i1):
+        pk = [P[j]["key"] for j in range(j1, j2)]
+        g0 = u0 + i1
+        U_ = vn.units
+        lo, hi = max(g0 - 800, 0), min(g0 + 800, len(U_))
+        keys = [U_[g]["key"] for g in range(lo, hi)]
+        found = sum(any(keys[g:g + 5] == pk[a:a + 5] for g in range(len(keys) - 4)) for a in range(0, len(pk) - 4, 5))
+        if found >= max(1, (len(pk) // 5) // 2):
+            stats["skip: VN has the inserted words nearby (line builder misplaced them)"] += 1
+            stats.setdefault("_vn_has", []).append((win[P[j1]["lines"][0]]["id"], " ".join(P[j]["text"] for j in range(j1, min(j2, j1 + 8)))))
+            return
     lines_used = sorted({l for j in range(j1, j2) for l in P[j]["lines"] if win[l]["id"] in ruled_text})
     if not lines_used:   # deletion: the ruled line around it
         cand = [l for j in (j1 - 1, j1) if 0 <= j < len(P) for l in P[j]["lines"] if win[l]["id"] in ruled_text]
@@ -1620,7 +1672,7 @@ def main():
     for k, n in sorted(stats.items()):
         if k.startswith(("skip", "flag", "machine", "ruled lines whose")) and not k.startswith("_"):
             print(f"  {n:6d}  {k}")
-    for k in ("_overlap", "_machine_unfound", "_machine_unplaced", "_edge"):
+    for k in ("_overlap", "_machine_unfound", "_machine_unplaced", "_edge", "_vn_has"):
         if stats.get(k):
             print(f"{k[1:]}: {len(stats[k])}; first: {stats[k][:5]}")
 

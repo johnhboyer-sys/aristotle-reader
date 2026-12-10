@@ -1298,15 +1298,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9807,
-  "find": "quale quid».\n\n**FUNDAMENTUM**",
-  "replace": "quale quid». Igitur in sententia S. Thomae clare constat, quod haec divisio sit essentialis et univoca.\n\n**FUNDAMENTUM**",
-  "print_location": "t1 p. 162 (pdf p. 204), left column, lines 7–9",
-  "basis": "John, ruled against the print",
-  "status": "check: VN's punctuation before the insertion differs from the print's"
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
-  "section_id": 9807,
   "find": "quam negativa.\n\nQuod",
   "replace": "quam negativa. et eodem modo potest terminare iudicium assensus vel dissensus. Non enim minus verum est dicere affirmative: «Verbum Divinum est Deus» quam negative: « Verbum Divinum non est creatura »; « Homo est animal » quam: « Homo non est lapis». Ergo univoce conveniunt in significando verum vel falsum.\n\nQuod",
   "print_location": "t1 p. 162 (pdf p. 204), left column, lines 20–28",
@@ -4457,15 +4448,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11000,
-  "find": "autem seu mutatio ad",
-  "replace": "autem seu SUMMA TEXTUS ARISTOTELIS SUMMA CAP. 1.: DE AEQUIVOCIS ETC. TRES DEFINITIONES continet caput. Prima est aequivocorum hoc modo: Aequivoca dicuntur ea, quorum nomen commune est, ratio vero substantiae nomini accommodatae diversa; sicut canis dicitur de animali et de sidere, homo de vero et picto. Secunda definitio est univocorum et sic habet: Univoca dicuntur, quorum nomen commune est et ratio substantiae nomini mutatio ad",
-  "print_location": "t1 p. 474 (pdf p. 517), left column, lines 37–48",
-  "basis": "John, ruled against the print",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
-  "section_id": 11000,
   "find": "est rebus significantibus aequivoce",
   "replace": "est rebus significatis, non nominibus significantibus aequivoce",
   "print_location": "t1 p. 474 (pdf p. 517), right column, line 46",
@@ -6667,15 +6649,6 @@
   "print_location": "t1 p. 653 (pdf p. 696), right column, line 6",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
-  "section_id": 11182,
-  "find": "eius cognoscibilitate emendicata induit",
-  "replace": "eius cognoscibilitate significationem ex defectu apprehensionis relaquod nullus experitur. Si autem aeque pertecte ducit emendicata induit",
-  "print_location": "t1 p. 653 (pdf p. 696), right column, line 48",
-  "basis": "John, ruled against the print",
-  "status": "check: includes kraken's reading of a line John did not rule (significationem ex defectu apprehensionis)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
@@ -11189,15 +11162,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11348,
-  "find": "substantialiter uniatur, debet expellere",
-  "replace": "substantialiter uniatur, debet expellere aliam formam. Et cum hoc sit de intrinseco et essentiali conceptu formae substantialis, quatenus substantialis est, necessario debet expellere",
-  "print_location": "t2 p. 217 (pdf p. 237), right column, lines 4–8",
-  "basis": "John, ruled against the print",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 11348,
   "find": "quod constituit esse",
   "replace": "quod constituat esse",
   "print_location": "t2 p. 217 (pdf p. 237), right column, line 11",
@@ -11523,10 +11487,10 @@
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11352,
   "find": "vel formans.\n\nDIFFICULTAS",
-  "replace": "vel formans. c. 25. (op. cit. XLI. 374). tuito, ut cum ignis generat ignem, forma ignis non est idea.\n\nDIFFICULTAS",
-  "print_location": "t2 p. 241 (pdf p. 261), left column, lines 1–2",
+  "replace": "vel fortuito, ut cum ignis generat ignem, forma ignis non est idea.\n\nDIFFICULTAS",
+  "print_location": "t2 p. 240 (pdf p. 260), right column, line 42; t2 p. 241 (pdf p. 261), left column, lines 1–2",
   "basis": "John, ruled against the print",
-  "status": "check: includes kraken's reading of a line John did not rule (c 25 op cit XLI 374)"
+  "status": ""
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
@@ -16301,15 +16265,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11859,
-  "find": "operatur dispositive.\n\nAd",
-  "replace": "operatur dispositive. Ergo poterit ad creandum assumi instrumentum, quod operatur aliquid dispositive circa unum subiectum et nihil circa subiectum, quod creatur.\n\nAd",
-  "print_location": "t2 p. 526 (pdf p. 546), right column, lines 2–3",
-  "basis": "John, ruled against the print",
-  "status": "check: includes kraken's reading of a line John did not rule (Ergo poterit creandum assumi nihil circa subiectum quod creatur)"
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 11859,
   "find": "quas faciet vel",
   "replace": "quas facit vel",
   "print_location": "t2 p. 526 (pdf p. 546), right column, line 40",
@@ -16961,6 +16916,15 @@
   "find": "c. 1106. sq.]",
   "replace": "c. 1100. sq.]",
   "print_location": "t2 p. 619 (pdf p. 644), left column, footnote line 2",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 12613,
+  "find": "ergo huius sit indivisibilis",
+  "replace": "ergo huius latitudinis et contrarietatis inter aliquas formas potest per motum divisibilem acquiri qualitas, quae licet sit indivisibilis",
+  "print_location": "t2 p. 619 (pdf p. 644), right column, lines 45–47",
   "basis": "John, ruled against the print",
   "status": ""
  },
