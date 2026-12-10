@@ -1,0 +1,75 @@
+"""Cards for printed lines VN left out (eye-skip: t1 p. 496 R 8).
+
+    python3 -I docs/jst/review/dropped_cards.py IDS.json OUT_DIR
+
+IDS.json: a list of line ids (cmp-kraken ids). Each card's top row is kraken's
+reading of the printed line, the text to insert; row 1 is Tesseract's. The note
+shows VN's running text across the gap (‖), so the card shows both the ink and
+what VN joined. Accepting a card means: VN dropped this line, and it reads so.
+"""
+import json, sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import line_review as LR
+
+W = Path("sources/john-of-st-thomas-vetera-novis/scan/work")
+SCAN = Path("sources/john-of-st-thomas-vetera-novis/scan")
+
+
+def load(path, pages):
+    out = {}
+    for l in open(path, encoding="utf-8"):
+        r = json.loads(l)
+        if (r["tome"], r["page"]) in pages:
+            out[r["id"]] = r
+    return out
+
+
+def lid(r, k):
+    return f"{r['tome']}-p{r['page']:04d}-{r['col']}-{k:02d}"
+
+
+def main(ids_path, out_dir):
+    from PIL import Image
+    ids = json.load(open(ids_path))
+    pages = {(i[:2], int(i[4:8])) for i in ids}
+    kr = load(W / "cmp-kraken/lines.jsonl", pages)
+    ts = load(W / "cmp/lines.jsonl", pages)
+    missing = [i for i in ids if i not in kr or i not in ts]
+    if missing:
+        raise SystemExit(f"not in both line files: {missing}")
+    pdfs = {f"t{p.name.split(']-')[1][0]}": p for p in SCAN.glob("*.pdf") if "]-" in p.name}
+    if len(pdfs) != 3:
+        raise SystemExit(f"{SCAN}: expected three tome PDFs, found {sorted(pdfs)}")
+    cols = LR.column_edges(list(kr.values()))
+    out = Path(out_dir); (out / "crops").mkdir(parents=True, exist_ok=True)
+    cache = W / "john-q/pages"
+    entries = []
+    for i in ids:
+        r = kr[i]
+        if r["vn"]:
+            raise SystemExit(f"{i}: VN places words on this line; not a dropped line")
+        prev, nxt = kr.get(lid(r, r["line"] - 1)), kr.get(lid(r, r["line"] + 1))
+        note = ("VN: … " + " ".join(w for w, _ in (prev or {}).get("vn", [])) + "  ‖  "
+                + " ".join(w for w, _ in (nxt or {}).get("vn", [])) + " …")
+        e = {**r, "base": " ".join(w for w, _ in r["ocr"]), "base_name": "kraken",
+             "alt_name": "tesseract", "accept_label": "Accept: VN dropped this line", "note": note}
+        img = Image.open(LR.page_image(pdfs[r["tome"]], r["page"], cache))
+        box = LR.ink_box(e, cols, img.width, img.height, 6)
+        img.crop(box).save(out / "crops" / f"{i}.png")
+        w = box[2] - box[0]
+        frac = lambda b: None if not b else [max(0, (b[0] - box[0]) / w), min(1, (b[2] - box[0]) / w)]
+        e.update(crop=[w, box[3] - box[1]], crop_box=list(box),
+                 vn_x=[frac(b) for _, b in r["ocr"]],
+                 ocr=[[raw, frac(b)] for raw, b in ts[i]["ocr"]])
+        entries.append(e)
+    q = {"group": "JST · lines VN dropped (top row: kraken's reading of the print)",
+         "made_from": str(W / "cmp-kraken/lines.jsonl"), "seed": 0,
+         "n_diff": len(entries), "n_agree": 0, "entries": entries}
+    (out / "queue.json").write_text(json.dumps(q, ensure_ascii=False, indent=0))
+    print(f"{len(entries)} cards -> {out / 'queue.json'}")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:3])

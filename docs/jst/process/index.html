@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Correcting VN's Latin</title>
+<meta name="claude:search" content="A step-by-step record, with pictures, of how a digital Latin text of John of St. Thomas's Cursus Philosophicus is checked against scans of the printed edition. It shows the scanned page cut into lines, machine readers, a review page where each line is ruled, word-by-word checks against the ink, and the list of corrections. Reads like an illustrated lab notebook or a proofreading manual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* VOICE  work: a careful record for someone who will later film the method
+   IDEA   a printer's proof: black ink on white, corrections in proofreader's red
+   PICTURE the scan itself, with the check drawn on it (green: ink agrees; red: it doesn't)
+   COLOUR white ground, near-black ink, proof red #c8102e for errors, check green #1d7a4a
+   TYPE   Source Serif 4 for text and titles, Source Sans 3 for labels and numbers
+   LAYOUT first screen: finding and key figures left, the marked column right; steps below, text beside its picture; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#151515,#ececec);--mute:light-dark(#5c5c5c,#a8a8a8);--rule:light-dark(#e2e2e2,#2c2c2c);--red:light-dark(#c8102e,#ff5a6e);--green:light-dark(#1d7a4a,#4fc283);--panel:light-dark(#f6f6f4,#1b1b1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.08;letter-spacing:-.02em;margin:0 0 16px;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(24px,2.6vw,30px);line-height:1.15;letter-spacing:-.01em;margin:0 0 10px;font-weight:600;text-wrap:balance}
+p{margin:0 0 12px;max-width:66ch}
+.lede{font-size:19px}
+.sans,.k,.cap,nav{font-family:"Source Sans 3",system-ui,sans-serif}
+.first{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:start}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:18px 24px;margin:22px 0 8px;padding:18px 0 0;border-top:1px solid var(--rule)}
+.k b{display:block;font-size:clamp(26px,3vw,34px);line-height:1.1;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.k span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
+.k.red b{color:var(--red)}.k.green b{color:var(--green)}
+figure{margin:0}
+figure img{display:block;max-width:100%;height:auto;border:1px solid var(--rule);background:#fff}
+.cap{font-size:14px;color:var(--mute);margin-top:8px;line-height:1.4}
+.hero img{max-height:78vh;width:auto;margin-left:auto}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule);padding:10px max(5vw,16px);display:flex;gap:18px;overflow-x:auto;font-size:15px;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;flex:none}nav a:hover{color:var(--red)}
+.step{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--rule)}
+.step .n{font-family:"Source Sans 3",sans-serif;font-size:15px;color:var(--red);font-weight:600;margin-bottom:4px}
+.pics{display:grid;gap:22px}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+ul{margin:0 0 12px;padding-left:1.1em;max-width:64ch}li{margin:4px 0}
+.rule{background:var(--panel);padding:12px 16px;margin:10px 0 14px;border-left:3px solid var(--red);max-width:64ch;font-size:16px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font:15px/1.4 "Source Sans 3",sans-serif;width:100%}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute)}td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code{font-size:.9em;overflow-wrap:anywhere}
+del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600}
+.todo li::marker{color:var(--red)}
+@media(max-width:860px){.first,.step{grid-template-columns:minmax(0,1fr)}.hero img{max-height:none;width:100%}}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap first">
+  <div>
+    <h1>Correcting Vetera Novis's Latin against Reiser's print, one word at a time</h1>
+    <p class="lede">Vetera Novis (VN) publishes the Latin of John of St. Thomas's <i>Cursus Philosophicus</i> as digital text. This is how that text is being checked against the printed edition it was made from, Reiser's (Marietti, 1948 printing, Lyceum's scans), and what each step found.</p>
+    <p>The picture shows the newest step: every word VN has is laid on the ink and scored. Green: the ink agrees. Red: it does not. On this page two reds are VN errors (it has <i>videlicet</i> where the print has <i>scilicet</i>, and <i>NIHILMINUS</i>); the third, <i>libro</i>, is a letter that lost its dot.</p>
+    <div class="keys">
+      <div class="k"><b>2,433</b><span>printed pages in three tomes</span></div>
+      <div class="k"><b>1,036,463</b><span>VN words scored against the ink</span></div>
+      <div class="k red"><b>2,002</b><span>corrections listed for VN so far</span></div>
+      <div class="k green"><b>101 of 101</b><span>machine verdicts confirmed in John's spot check</span></div>
+    </div>
+  </div>
+  <figure class="hero"><a href="img/align-column.png"><img src="img/align-column.png" alt="A column of the scanned page with each word tinted green, and three words tinted red"></a>
+    <figcaption class="cap">Tome 2, p. 200 of the scan (Reiser p. 180), right column.</figcaption></figure>
+</div></header>
+
+<nav aria-label="Steps"><a href="#texts">1 Texts</a><a href="#lines">2 Lines</a><a href="#kraken">3 Reader</a><a href="#three">4 Three readers</a><a href="#cards">5 Review page</a><a href="#sweeps">6 Sweeps</a><a href="#overlay">7 Ink check</a><a href="#badbox">8 Bad boxes</a><a href="#fullwidth">9 Full-width pages</a><a href="#ledger">10 Corrections</a><a href="#next">Still to do</a></nav>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+
+<section class="step" id="texts"><div>
+  <div class="n">Step 1</div><h2>Two texts: VN's digital Latin and Reiser's printed page</h2>
+  <p>VN's text comes as JSON, one file per part, its Latin in sections and paragraphs. Reiser's edition comes as three scanned PDFs from the Lyceum Institute, 2,433 pages.</p>
+  <p>The goal is a text that matches the print. Where they differ, the print decides, read diplomatically:</p>
+  <div class="rule">Misprints are kept as printed. Broken type is read as the letter the printer meant. <i>j</i> is written only where the ink has it. VN's own conventions (<i>ae</i> for <i>æ</i>, joined hyphenated words, notes inline) are not errors.</div>
+</div><figure><a href="img/page-plain.png"><img src="img/page-plain.png" alt="A scanned page of two Latin columns"></a><figcaption class="cap">Tome 2, p. 200 of the scan, as Lyceum supplies it.</figcaption></figure></section>
+
+<section class="step" id="lines"><div>
+  <div class="n">Step 2</div><h2>Tesseract cuts each page into printed lines</h2>
+  <p>Tesseract finds every printed line and its box: 234,363 boxes in all. Every later step works line by line inside these boxes. On the page beside, body lines are blue, footnotes orange, the running head grey.</p>
+  <p>A box can be wrong: 933 lines (0.4%) stop short or reach into the other column, and lines bow slightly near the gutter. Those are handled as their own steps.</p>
+</div><figure><a href="img/page-lines.png"><img src="img/page-lines.png" alt="The same page with a coloured box over every line"></a><figcaption class="cap">Tome 2, p. 200: 96 line boxes.</figcaption></figure></section>
+
+<section class="step" id="kraken"><div>
+  <div class="n">Step 3</div><h2>A reader trained on this very type</h2>
+  <p>kraken, an open OCR engine, started from a model for printed Latin (CATMuS) and was trained further on 4,691 lines of this edition. On 590 lines it never saw, it reads 99.77% of letters and 99.02% of words right; the starting model read 68.88% of words.</p>
+  <p>Read in full and compared with VN, it flagged every line where VN differs from the print in that sample (72 of 72). Ten of its 82 flags were its own misreadings, which is why a flag is never a verdict alone.</p>
+</div><figure><a href="img/align-planted.png"><img src="img/align-planted.png" alt="A printed line and its text"></a><figcaption class="cap">The trained reader on a clean line (see step 7 for what the colours mean).</figcaption></figure></section>
+
+<section class="step" id="three"><div>
+  <div class="n">Step 4</div><h2>Three readers decide what the machines can</h2>
+  <p>Where kraken and VN disagree, two more readers look at the same line image: Calamari, a second OCR engine, and Claude Opus reading the image cold, without seeing VN. Where all three agree against VN, VN is taken as wrong; where they split, the line goes to a person.</p>
+  <p>John checked 100 random machine verdicts against the ink: 101 of 101 scored were right.</p>
+</div><figure><a href="img/review-card-desktop.png"><img src="img/review-card-desktop.png" alt="Review cards showing the printed line, VN's line, and Opus's reading"></a><figcaption class="cap">A card puts the ink above VN's line and a second reader's line; the differences are in red.</figcaption></figure></section>
+
+<section class="step" id="cards"><div>
+  <div class="n">Step 5</div><h2>A person rules what the machines cannot</h2>
+  <p>The rest go onto review pages, 150 cards a page. Each card shows the printed line, VN's text, and another reader's text with its differences marked. One tap accepts VN, takes the other reading, or retypes a word; "flag" sets a card aside for a closer look.</p>
+  <p>The pages work on a phone held sideways. Pages 1 and 2 are ruled; pages 3–11 wait.</p>
+</div><div class="pics"><div class="two">
+  <figure><a href="img/review-card-desktop.png"><img src="img/review-card-desktop.png" alt="The review page on a laptop"></a><figcaption class="cap">On a laptop.</figcaption></figure>
+  <figure><a href="img/review-card-phone.png"><img src="img/review-card-phone.png" alt="The review page on a phone held sideways"></a><figcaption class="cap">On a phone, sideways.</figcaption></figure>
+</div></div></section>
+
+<section class="step" id="sweeps"><div>
+  <div class="n">Step 6</div><h2>Sweeps catch what line-by-line comparison misses</h2>
+  <p>Sweeps read VN's text for patterns rather than lines. They serve two lists: errors in VN, and misprints in Reiser that VN copied, kept for later correction.</p>
+  <ul>
+    <li><b>Dropped lines:</b> VN skipped 27 printed lines where two lines end alike. All 27 ruled.</li>
+    <li><b>Grammar:</b> Opus read all 968,000 words of VN's Latin for forms that cannot be right: 1,048 flags. Every VN error among them was already flagged; 147 look like Reiser's own misprints.</li>
+    <li><b>Spelling and look-alikes:</b> rare spellings beside common ones, one-letter neighbours, prepositions with the wrong case.</li>
+    <li><b>Footnotes:</b> small-type digits defeat kraken, so Opus read 1,972 footnote lines cold; 41 VN errors settled, 359 left for a person.</li>
+  </ul>
+</div><figure><a href="img/align-broken.png"><img src="img/align-broken.png" alt="Two printed lines with damaged letters"></a><figcaption class="cap">Not every difference is an error: these two letters are broken type, and VN is right.</figcaption></figure></section>
+
+<section class="step" id="overlay"><div>
+  <div class="n">Step 7</div><h2>Every word VN has, checked against the ink</h2>
+  <p>John's idea: set the corrected text back on the page, word for word, and see where it does not fit. kraken does this letter by letter. Given VN's text for a line, it aligns each letter to the ink and says how well the ink supports it. A word scores its weakest letter.</p>
+  <p>Errors score near 0 and clean words above 0.98, with almost nothing between, so no tuning is needed. It found John's three known errors on tome 2 p. 200 and a stop on tome 1 p. 200 his proofing missed. Over the whole run it caught 426 of 427 one-letter errors planted to test it.</p>
+  <p>Run on Kaggle's GPUs over 2,148 pages. Of 13,907 low words, most were already flagged or are VN's conventions (small capitals, note numbers); 368 on 355 lines were new.</p>
+  <p>Opus read those 355 line images cold. Where Opus has VN's word, kraken misread and VN stands (161). Where Opus and kraken both read one other word, like VN's, VN is wrong (144; 45 new rows in the corrections file, the rest the second halves of split words already there). The rest were sorted before a person sees them: split-word halves already corrected, words the line builder put on the wrong line, and line breaks in different places. 17 lines remain for a person.</p>
+  <p>The same scores turned up a pattern. Reiser prints both <i>cœlum</i> and <i>cælum</i>; VN writes <i>caelum</i> for both. On 352 words the ink rejects VN's <i>cæl-</i> and kraken reads <i>cœl-</i>. John had already ruled <i>caelum</i> for the print's <i>cœlum</i> a VN error, so Opus read the 322 lines not yet read cold: it read <i>cœl-</i> on every one. That gave 319 more rows.</p>
+</div><div class="pics">
+  <figure><a href="img/align-line.png"><img src="img/align-line.png" alt="Three printed lines with VN's text under them, wrong letters in red"></a><figcaption class="cap">VN's letters set under the ink where the alignment puts them; red letters have no support in the ink.</figcaption></figure>
+  <figure><a href="img/align-planted.png"><img src="img/align-planted.png" alt="A clean line and the same line with one wrong letter"></a><figcaption class="cap">The test: one planted wrong letter turns red.</figcaption></figure>
+  <figure><a href="img/review-card-ink.png"><img src="img/review-card-ink.png" alt="Review cards for the ink check's doubts"></a><figcaption class="cap">What is left goes on a review page: the ink, VN's line, and Opus's reading.</figcaption></figure>
+  <figure><a href="img/align-scores.png"><img src="img/align-scores.png" alt="Bar chart of word scores"></a><figcaption class="cap">Nearly every word scores 0.98 or more; the reds are the ones to look at.</figcaption></figure>
+</div></section>
+
+<section class="step" id="badbox"><div>
+  <div class="n">Step 8</div><h2>Lines whose box was wrong</h2>
+  <p>Every check so far reads the print line by line, through a box drawn around each line. On 930 lines the box stopped short or ran into the next column, so kraken read half the line, and VN's words beyond the box looked missing from the print.</p>
+  <p>These lines were cut again, column edge to column edge, with a margin, and scored against the ink on Kaggle as in step 7. A first attempt with no margin cut off first letters (<i>ap. 10.</i> for <i>cap. 10.</i>); a margin fixed that, but made very short lines read empty, so a line counts as supported if either box supports it.</p>
+  <p>676 lines: the ink supports VN, and their old flags clear. 193 lines with a doubted word went to Opus, read cold. VN stands on 163; most of the rest are VN's headings and next-line words set on the line before. One new VN error (<i>caelesti</i> for <i>cœlesti</i>), and three lines where the print's word may be Reiser's misprint that VN fixed (<i>recipiunt</i>, <i>habendi</i>, <i>unita</i>) went to John on review page 14.</p>
+</div><div class="pics">
+  <figure><a href="img/badbox-boxes.png"><img src="img/badbox-boxes.png" alt="One printed line twice: a red box around its first two words, and a green box around the whole line"></a><figcaption class="cap">Red: the old box; kraken read <i>cipium generationi</i>. Green: the new box; kraken read the whole line, as VN has it.</figcaption></figure>
+  <figure><a href="img/review-badbox.png"><img src="img/review-badbox.png" alt="Review card with a wide view of the page"></a><figcaption class="cap">Page 14: the print's word or VN's. A wide view of the page, the doubted word boxed in red, helps judge a misprint.</figcaption></figure>
+</div></section>
+
+<section class="step" id="fullwidth"><div>
+  <div class="n">Step 9</div><h2>Pages set across the page</h2>
+  <p>The author's prefaces, one to each part, run across the whole page, not in two columns. Tesseract split every page at the middle, so each printed line there became two half-lines, and the comparison with VN never saw a whole line.</p>
+  <p>The halves were joined again (the two pieces at the same height), VN's words placed on the joined lines, and the lines read twice: kraken scored VN against the ink on Kaggle, and Opus read each line cold. Eight pages, 165 lines.</p>
+  <p>One short two-column page had been filed with them (t2 p. 405): Tesseract had cut it 40 px left of the gutter. It was cut again where the columns meet, and read the same way.</p>
+  <p>Four VN errors: <i>diffuere</i> for <i>diffluere</i>, <i>struxisse</i> for <i>studuisse</i>, and twice <i>cael-</i> for <i>cœl-</i>. Two lines went to John on review page 15: VN's <i>privativa, qua</i> and <i>negativa, qua</i>, where kraken and Opus read <i>privativæ, quæ</i> and <i>negativæ, quæ</i>.</p>
+</div><div class="pics">
+  <figure><a href="img/fullwidth-halves.png"><img src="img/fullwidth-halves.png" alt="One printed line twice: above, a red and a blue box meeting mid-word; below, one green box around the whole line"></a><figcaption class="cap">Above: Tesseract's two half-lines, cut through <i>ergo</i>. Below: the joined line. Its first word is <i>diffluere</i>; VN has <i>diffuere</i>.</figcaption></figure>
+  <figure><a href="img/fullwidth-gutter.png"><img src="img/fullwidth-gutter.png" alt="Two columns of print with a red line through the left column's last words and a green line in the gap between the columns"></a><figcaption class="cap">t2 p. 405. Red: where Tesseract cut. Green: the gutter.</figcaption></figure>
+  <figure><a href="img/review-fullwidth.png"><img src="img/review-fullwidth.png" alt="Review card: the printed line, VN's text, and kraken and Opus's reading with æ marked in red"></a><figcaption class="cap">Page 15: kraken and Opus against VN.</figcaption></figure>
+</div></section>
+
+<section class="step" id="ledger"><div>
+  <div class="n">Step 10</div><h2>A corrections file VN's editor can apply as it stands</h2>
+  <p>Every correction becomes one row: where it is in VN's own files and in the print, what VN has, what the print reads, who decided it, and an exact find-and-replace in VN's JSON. A script rebuilds the file from the rulings, so it never falls behind, and checks that every edit applies cleanly.</p>
+  <p>Reiser's misprints that VN silently fixed are kept apart: those are VN's improvements, not its errors.</p>
+</div><div class="scroll"><table>
+  <thead><tr><th>Print</th><th>VN has</th><th>Print reads</th><th>Decided by</th></tr></thead>
+  <tbody>
+    <tr><td>t2 p. 180 R 21</td><td><del>videlicet</del></td><td><ins>scilicet</ins></td><td>John</td></tr>
+    <tr><td>t1 p. 321 R 34</td><td><del>individua</del></td><td><ins>indivisa</ins></td><td>John</td></tr>
+    <tr><td>t1 p. 13 L 36</td><td><del>cuando</del></td><td><ins>quando</ins></td><td>three readers</td></tr>
+    <tr><td>t2 p. 293 L 46</td><td>(line missing)</td><td><ins>sine qua tamen bonum non movebit,</ins></td><td>John</td></tr>
+  </tbody></table>
+  <table style="margin-top:18px"><thead><tr><th>Corrections so far</th><th class="num">Rows</th></tr></thead><tbody>
+    <tr><td>Ruled by John</td><td class="num">324</td></tr>
+    <tr><td>Three readers against VN</td><td class="num">1,299</td></tr>
+    <tr><td>Ink check, bad boxes, and full-width pages: kraken and Opus against VN</td><td class="num">49</td></tr>
+    <tr><td>VN's <i>cael-</i> for the print's <i>cœl-</i>, John's rule</td><td class="num">319</td></tr>
+    <tr><td>VN's e for the print's œ (incepit for incœpit), John's rule</td><td class="num">10</td></tr>
+    <tr><td>VN's repeated <i>NIHILMINUS</i></td><td class="num">1</td></tr>
+    <tr><td>Reiser misprints VN fixed (kept apart)</td><td class="num">28</td></tr>
+  </tbody></table></div></section>
+
+<section class="step" id="next" style="grid-template-columns:minmax(0,1fr)"><div>
+  <h2>Still to do</h2>
+  <ul class="todo">
+    <li>Rule review pages 3–11, 14, and 15, and the footnote cards.</li>
+    <li>Extend the ink check to footnotes.</li>
+    <li>Decide three questions on the corrections file: quotation-mark style, word division, and the machine verdicts.</li>
+    <li>Apply the corrections, and send the file to VN.</li>
+  </ul>
+  <p class="cap">Updated 9 December 2026. Each new step is added here with its pictures as it is built.</p>
+</div></section>
+
+</div></main>
+</body>
+</html>

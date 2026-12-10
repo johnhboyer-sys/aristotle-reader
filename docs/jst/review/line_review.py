@@ -132,22 +132,26 @@ def span_attr(x):
 def card_html(e, ruling):
     toks, ocr = e["base"].split(), [w for w, _ in e["ocr"]]
     vx, ox = e["vn_x"], [x for _, x in e["ocr"]]
-    rows = ['<tr class="text"><th>VN</th>' + "".join(
+    rows = [f'<tr class="text"><th>{esc(e.get("base_name", "VN"))}</th>' + "".join(
         f'<td class="w" data-i="{i}"{span_attr(vx[i] if i < len(vx) else None)}>{esc(t)}</td>'
         for i, t in enumerate(toks)) + "</tr>"]
-    tds = []
-    for c in align(toks, ocr):
-        xs = [ox[k] for k in range(*c["b"]) if ox[k]]
-        x = [min(a for a, _ in xs), max(b for _, b in xs)] if xs else None
-        under = " ".join(toks[c["i"]:c["i"] + c["n"]])
-        if c["same"]:
-            tds.append(f'<td data-i="{c["i"]}" data-n="1"{span_attr(x)}>{esc(c["text"])}</td>')
-        else:
-            shown = marked(c["text"], under) if c["text"] else '<span class="dif">∅</span>'
-            tds.append(f'<td class="alt" colspan="{c["n"]}" data-i="{c["i"]}" data-n="{c["n"]}" '
-                       f'data-text="{esc(c["text"])}"{span_attr(x)}>{shown}</td>')
-    rows.append('<tr data-k="1"><th class="take" title="take this whole line (key 1)"><b>1</b> ' + e.get("alt_name", "tesseract") + '</th>'
+    def reading(words, wx, k, name):   # a reader's row, word under word, what differs in red
+        tds = []
+        for c in align(toks, words):
+            xs = [wx[j] for j in range(*c["b"]) if wx[j]]
+            x = [min(a for a, _ in xs), max(b for _, b in xs)] if xs else None
+            under = " ".join(toks[c["i"]:c["i"] + c["n"]])
+            if c["same"]:
+                tds.append(f'<td data-i="{c["i"]}" data-n="1"{span_attr(x)}>{esc(c["text"])}</td>')
+            else:
+                shown = marked(c["text"], under) if c["text"] else '<span class="dif">∅</span>'
+                tds.append(f'<td class="alt" colspan="{c["n"]}" data-i="{c["i"]}" data-n="{c["n"]}" '
+                           f'data-text="{esc(c["text"])}"{span_attr(x)}>{shown}</td>')
+        return (f'<tr data-k="{k}"><th class="take" title="take this whole line (key {k})"><b>{k}</b> {name}</th>'
                 + "".join(tds) + "</tr>")
+    rows.append(reading(ocr, ox, 1, e.get("alt_name", "tesseract")))
+    if e.get("alt2"):   # a second reader's line (John 2026-12-09: "show kraken readings along opus as choices")
+        rows.append(reading(e["alt2"], [None] * len(e["alt2"]), 3, e.get("alt2_name", "kraken")))
     if ruling and ruling.get("detail") and ruling["detail"].strip() != e["base"].strip():
         rows.insert(1, '<tr class="saved" data-k="2"><th class="take" title="take the line saved (key 2)">'
                        '<b>2</b> saved</th>' + "".join(
@@ -163,18 +167,25 @@ def card_html(e, ruling):
                 f'<button type="button" class="change" onclick="unfold(this)">change</button></div>')
     w, h = e["crop"]
     img = (f'<div class="inkwrap"><img class="ink" src="crops/{esc(e["id"])}.png" alt="the printed line" '
-           f'style="width:{round(w * INK_H / h)}px">'
+           f'style="width:{round(w * INK_H / (e.get("line_h") or h))}px">'   # line_h: a crop of several lines
            f'<div class="hl"></div></div>')
+    if e.get("above") is not None:   # VN's lines around it, for flags
+        rows.insert(0, f'<tr class="text" style="color:#888"><th>above</th><td colspan="{len(toks)}">{esc(e["above"])}</td></tr>')
+        rows.insert(2, f'<tr class="text" style="color:#888"><th>below</th><td colspan="{len(toks)}">{esc(e["below"])}</td></tr>')
+    if e.get("context"):   # a wider view of the page, for flags: the lines around, the doubted word boxed
+        img = (f'<img class="ctx" src="crops/{esc(e["id"])}-ctx.png" alt="the lines around it" '
+               f'style="display:block;max-width:100%;margin:6px 0 10px;border:1px solid #ccc">') + img
     return f'''
 <div class="card{' done' if done else ''}" id="{esc(e['id'])}" data-sid="{esc(e['id'])}" data-base="{esc(e['base'])}">
-  <div class="loc">tome {e['tome'][1:]} · p. {e['page']} · {e['col']} · line {e['line'] + 1}{' · agrees' if e.get('agree') else ''}</div>
+  <div class="loc">tome {e['tome'][1:]} · p. {e['page']} · {e['col']} · {f"lines {e['line'] + 1}–{e['line'] + len(e['gap']['lines'])}, the whole passage" if e.get('gap') else f"line {e['line'] + 1}"}{' · agrees' if e.get('agree') else ''}</div>
+  {f'<div class="loc la">{esc(e["note"])}</div>' if e.get("note") else ''}
   {img}
   {done}
   <div class="scroll"><table class="rows la">{''.join(rows)}</table></div>
   {PALETTE_HTML}
   <div class="will la"></div>
   <div class="btns">
-    <button class="asis" onclick="accept(this,false)">Accept VN as is</button>
+    <button class="asis" onclick="accept(this,false)">{esc(e.get("accept_label", "Accept VN as is"))}</button>
     <button class="corr" onclick="accept(this,true)" disabled>Accept corrections</button>
     <button class="reset" onclick="reset(this)" disabled>undo corrections</button>
     <button class="flag" onclick="flagLine(this)">flag</button>
@@ -197,12 +208,15 @@ PAGE_CSS = Path(__file__).with_name("page.css").read_text() if Path(__file__).wi
 PAGE_JS = Path(__file__).with_name("page.js").read_text() if Path(__file__).with_name("page.js").exists() else ""
 
 
-def page(entries, rulings, title):
+def page(entries, rulings, title, next_url=None):
     cards = "".join(card_html(e, rulings.get(e["id"])) for e in entries)
+    if next_url:
+        cards += (f'<p style="text-align:center;margin:3em 0 4em;font-size:1.3em">'
+                  f'<a href="{esc(next_url)}">next page →</a></p>')
     return (f'<!doctype html><html lang="la"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{esc(title)}</title><style>{PAGE_CSS}</style></head><body>'
-            f'<header>{esc(title)} · <span id="n"></span> · tap a red word to take it, 1 for Tesseract\'s whole line, '
+            f'<header>{esc(title)} · <span id="n"></span> · tap a red word to take it, 1 for row 1 whole, '
             f'any VN word to retype it · Enter accepts, u undoes · point at a word to see it on the ink</header>'
             f'{cards}<script>{PAGE_JS}</script></body></html>')
 
@@ -259,13 +273,19 @@ def page_image(pdf: Path, page: int, cache: Path) -> Path:
     return out
 
 
+class Edges(dict):
+    """column_edges' answer; .rows holds each column's line boxes, for ink_box."""
+
+
 def column_edges(lines):
     """Each column's left and right edge on its page: the median of its line boxes
     (justified lines run edge to edge; a short last line or an indent cannot move it)."""
     xs = {}
     for l in lines:
         xs.setdefault((l["tome"], l["page"], l["col"]), []).append(l["lbox"])
-    return {k: (statistics.median(b[0] for b in v), statistics.median(b[2] for b in v)) for k, v in xs.items()}
+    out = Edges({k: (statistics.median(b[0] for b in v), statistics.median(b[2] for b in v)) for k, v in xs.items()})
+    out.rows = xs
+    return out
 
 
 def ink_box(e, cols, W, H, pad_y, margin=30):
@@ -274,13 +294,17 @@ def ink_box(e, cols, W, H, pad_y, margin=30):
     in the next column (John, 2026-12-08: "why is the crop on this so tight?").
     A line in capitals (a heading, a dedication) shows the whole text width:
     one centred over both columns is cut at the gutter by Tesseract ("PEDUM EI|US",
-    t2 p. 555, John's flag 2026-12-08)."""
+    t2 p. 555, John's flag 2026-12-08), unless the other column has a line at the same
+    height: then the heading is its own column's ("ARTICULUS PRIMUS." beside body text,
+    t2 p. 533; John 2026-12-09: "why is left visible?")."""
     x0, y0, x1, y1 = e["lbox"]
     me = cols.get((e["tome"], e["page"], e["col"]), (x0, x1))
     lo, hi = min(x0, me[0]), max(x1, me[1])
     other = cols.get((e["tome"], e["page"], "R" if e["col"] == "L" else "L"))
     letters = [c for c in e["base"] if c.isalpha()]
-    if letters and all(c.isupper() for c in letters):
+    beside = [b for b in getattr(cols, "rows", {}).get((e["tome"], e["page"], "R" if e["col"] == "L" else "L"), [])
+              if min(b[3], y1) - max(b[1], y0) > 0.5 * (y1 - y0)]
+    if letters and all(c.isupper() for c in letters) and not beside:
         if other:
             lo, hi = min(lo, other[0]), max(hi, other[1])
         return (max(0, int(lo) - margin), max(0, y0 - pad_y), min(W, int(hi) + margin), min(H, y1 + pad_y))
@@ -385,7 +409,11 @@ def serve(a):
                 f = crops / Path(path).name
                 return self._send(200, f.read_bytes(), "image/png") if f.exists() else self._send(404, b"", "text/plain")
             rulings = json.loads(store.read_text(encoding="utf-8")) if store.exists() else {}
-            self._send(200, page(q["entries"], rulings, q.get("group", "JST lines")).encode(), "text/html; charset=utf-8")
+            nxt = None
+            if a.next_port:    # the next page's server, on the host this page was asked from
+                host = (self.headers.get("Host") or "localhost").rsplit(":", 1)[0]
+                nxt = f"http://{host}:{a.next_port}/"
+            self._send(200, page(q["entries"], rulings, q.get("group", "JST lines"), nxt).encode(), "text/html; charset=utf-8")
 
         def do_POST(self):
             if self.path.rstrip("/").split("/")[-1] != "rule":
@@ -411,6 +439,7 @@ def main(argv=None):
     s = sub.add_parser("serve")
     s.add_argument("--queue", required=True); s.add_argument("--rulings", required=True)
     s.add_argument("--port", type=int, default=8820)
+    s.add_argument("--next-port", type=int, help="port of the next review page, linked at the page's foot")
     a = ap.parse_args(argv)
     build(a) if a.cmd == "build" else serve(a)
 

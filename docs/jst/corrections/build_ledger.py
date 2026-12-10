@@ -1,0 +1,1313 @@
+#!/usr/bin/env python3
+"""Build the ledger of corrections to Vetera Novis's Latin of the Cursus Philosophicus.
+
+Usage: python3 docs/jst/corrections/build_ledger.py
+
+Reads John's rulings (docs/jst/rulings: vn-adj-p*, spot-vn-wrong-*, probe-p*,
+vn-dropped-lines*; never gt-*, machine-agreed-*, sample-30*), the machine
+verdicts (machine-vn-wrong-1.jsonl), VN's text, and the printed lines
+(scan/work/cmp-kraken/lines.jsonl; on the full-width preface pages the joined
+lines in scan/work/fullwidth/lines-read.jsonl).  Writes, next to this script:
+
+  vn-corrections.tsv        one row per correction, in print order
+  vn-corrections.json       the same edits as find/replace pairs for VN's JSON
+  vn-emended-misprints.tsv  places where Reiser's print has a misprint and VN
+                            already has the right word (not corrections)
+
+How a ruled line is compared: the ruled line and two printed lines on each
+side (John's reading where he ruled, kraken's elsewhere) are joined at line-end
+hyphens and aligned word by word with VN's words for those lines.  Only
+differences that rest on a ruled line count.  Words are compared with case
+dropped, æ/œ as ae/oe, and VN's stars, headings marks, and note marks and the
+print's superscript note numbers removed; accents count.  Punctuation is
+compared between words.
+
+The self-test runs every time and fails the build (exit 1) if a known
+correction is missing, a known misprint is in the ledger, a placement ruling
+on t2 pp. 25-26 made a row, a row differs only by VN's conventions, or an
+edit does not apply cleanly.
+"""
+import collections, csv, difflib, glob, html, json, re, sys, unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "docs/jst/compare"))
+import compare_vn_ocr as C  # noqa: E402
+
+VN_DIR = ROOT / "sources/john-of-st-thomas-vetera-novis"
+LINES = VN_DIR / "scan/work/cmp-kraken/lines.jsonl"
+FULLWIDTH = VN_DIR / "scan/work/fullwidth/lines-read.jsonl"
+WW_DIR = VN_DIR / "scan/work/ww"
+sys.path.insert(0, str(WW_DIR))
+import wwlex  # noqa: E402
+
+RULINGS = ROOT / "docs/jst/rulings"
+RULING_GLOBS = ["vn-adj-p*.json", "spot-vn-wrong-*.json", "probe-p*.json", "vn-dropped-lines*.json"]
+MACHINE = RULINGS / "machine-vn-wrong-1.jsonl"
+# later machine files carry their own "basis" per record (e.g. -2: the ink check, kraken and Opus)
+MACHINE_MORE = sorted(RULINGS.glob("machine-vn-wrong-[2-9].jsonl"))
+# footnote verdicts: VN's note word by its place, [section, note in section, word in note]
+# (docs/jst/sweeps/notes_lines.py), not by a body line
+NOTE_FILES = sorted(RULINGS.glob("notes-vn-wrong-*.jsonl"))
+OUT = Path(__file__).resolve().parent
+
+# t1 p. 496 R 8 has no card: VN dropped the whole line (eye-skip) and John's
+# re-rule of R 7 ("quando", vn-adj-p02-flags.json) rests on it.  HANDOFF-JST.md,
+# "Page 2 ruled": "the dropped line R 8 ... must be inserted".
+EXTRA = {"t1-p0496-R-08": ("comitatur ipsam naturam ubicum-", "HANDOFF-JST.md (page 2 flags; no card)")}
+DROPPED_FILES = ("vn-dropped-lines", "HANDOFF-JST.md")
+# unruled lines next to ruled ones whose kraken reading breaks a split word, as read on the
+# ink (Claude, 12-08): kraken dropped the hyphen of "indivisibi-" and read "quiddita-" with a colon
+SEEN = {"t2-p0664-L-29": "sed per hoc, quod aliqua indivisibi-",
+        "t3-p0342-R-34": "semper penetret usque ad quiddita-"}
+# pdf pages whose print is not the text VN gives there
+EXCLUDE_PAGES = {("t1", "p0093"): "diagram page (the rotuli): VN sets the figure out as a list",
+                 ("t1", "p0265"): "misbound leaf: the scan shows Reiser p. 233 where p. 223 belongs; "
+                                  "VN supplies p. 223 from Vivès and says so in a note"}
+
+BASIS_JOHN = "John, ruled against the print"
+BASIS_MACHINE = "machine: three readers against VN, spot-checked"
+STATUS_MISPRINT = "check: print reading may be a misprint VN emended"
+COLS = ["n", "vn_part", "vn_section", "vn_context", "vn_reads", "should_read", "kind", "print_location",
+        "basis", "source_file", "status", "find", "replace"]
+
+SUPERS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
+UNIT = re.compile(r"(?:[^\W_]|[̀-ͯ])+")
+NOT_PUNCT = set("*†#_" + SUPERS)
+
+
+def key(u):
+    u = unicodedata.normalize("NFC", u.lower()).replace("æ", "ae").replace("œ", "oe")
+    return u
+
+
+def punct(g):
+    return "".join(c for c in g if not c.isspace() and c not in NOT_PUNCT and not c.isalnum())
+
+
+def vnconv(s):
+    """Print text in VN's conventions: æ as ae, œ as oe, no note numbers, single spaces."""
+    s = re.sub(r"Æ(?=[a-zæœ])", "Ae", s).replace("Æ", "AE").replace("æ", "ae")
+    s = re.sub(r"Œ(?=[a-zæœ])", "Oe", s).replace("Œ", "OE").replace("œ", "oe")
+    s = s.translate({ord(c): None for c in SUPERS})
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def lev(a, b):
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
+        prev = cur
+    return prev[-1]
+
+
+def typo_shaped(pw, vw):
+    """The print's form looks like a slip of type for VN's: at most two letters apart,
+    and not just another ending of the same word (dubiola/dubia, impermixtae/impermixta:
+    a rare form the word lists lack, not a misprint)."""
+    p, v = C.fold("".join(pw)), C.fold("".join(vw))
+    if lev(p, v) > 2:
+        return False
+    k = 0
+    while k < min(len(p), len(v)) and p[k] == v[k]:
+        k += 1
+    return not (len(p) - k <= 3 and len(v) - k <= 3)
+
+
+# ---------------- VN side ----------------
+
+def strip_pos(t):
+    """C.strip_notes(t, C.NOTE) with, for each output char, its span in t."""
+    out, spans, i = [], [], 0
+    while True:
+        j = t.find("^[", i)
+        if j < 0:
+            for c in range(i, len(t)):
+                out.append(t[c]); spans.append((c, c + 1))
+            break
+        for c in range(i, j):
+            out.append(t[c]); spans.append((c, c + 1))
+        depth, k = 0, j + 1
+        while k < len(t):
+            if t[k] == "[": depth += 1
+            elif t[k] == "]":
+                depth -= 1
+                if depth == 0: break
+            k += 1
+        out.append(C.NOTE); spans.append((j, min(k + 1, len(t))))
+        i = k + 1
+    return out, spans
+
+
+class VN:
+    """VN's text for one tome: tokens as vn_tokens makes them, units (words), and
+    where each lies in its section's texts.la."""
+
+    def __init__(self, tome):
+        self.tome = tome
+        self.vt = C.vn_tokens(VN_DIR, tome)
+        self.sections = {}            # sid -> {"part", "file", "text"}
+        self.toks = []                # (stripped raw, sid, ostart, oend)
+        self.units = []               # dicts
+        for part in C.PARTS[tome]:
+            fname = f"cursus-philosophicus-thomisticus-{part}.la-en.json"
+            d = json.loads((VN_DIR / fname).read_text())
+
+            def walk(xs):
+                for x in xs:
+                    t = (x.get("texts") or {}).get("la")
+                    if t:
+                        self._section(t, x["id"], part, fname)
+                    walk(x.get("children") or [])
+            walk(d["sections"])
+        flat = []
+        self.vt2tok = []
+        for f, raw, part, sid, tail in self.vt:
+            self.vt2tok.append(len(flat)); flat.append(raw); flat.extend(tail)
+        mine = [t[0] for t in self.toks]
+        if flat != mine:
+            k = next(i for i, (a, b) in enumerate(zip(flat, mine)) if a != b)
+            raise SystemExit(f"{tome}: my VN tokens differ from vn_tokens at {k}: {flat[k]!r} vs {mine[k]!r}")
+        self.tok_units = collections.defaultdict(list)
+        for ui, u in enumerate(self.units):
+            self.tok_units[u["tok"]].append(ui)
+
+    def _section(self, t, sid, part, fname):
+        self.sections[sid] = {"part": part, "file": fname, "text": t}
+        out, spans = strip_pos(t)
+        s = "".join(out)
+        if s != C.strip_notes(t, C.NOTE):
+            raise SystemExit(f"section {sid}: strip_pos disagrees with strip_notes")
+        drop = set()
+        for m in re.finditer(r"^#+ ", s, flags=re.M):
+            drop.update(range(m.start(), m.end()))
+        out = [c for i, c in enumerate(out) if i not in drop]
+        spans = [sp for i, sp in enumerate(spans) if i not in drop]
+        s = "".join(out)
+        prev_unit = None
+        for m in re.finditer(r"\S+", s):
+            ti = len(self.toks)
+            self.toks.append((m.group(), sid, spans[m.start()][0], spans[m.end() - 1][1]))
+            for um in UNIT.finditer(m.group()):
+                a, b = m.start() + um.start(), m.start() + um.end()
+                u = {"text": um.group(), "key": key(um.group()), "sid": sid, "tok": ti,
+                     "s0": a, "s1": b, "o0": spans[a][0], "o1": spans[b - 1][1], "gap": None, "gapraw": None}
+                if prev_unit is not None:
+                    g = s[prev_unit["s1"]:a]
+                    prev_unit["gap"], prev_unit["gapraw"] = punct(g), g
+                    prev_unit["gap_o"] = (prev_unit["o1"], u["o0"])
+                self.units.append(u)
+                prev_unit = u
+        self._stripped = getattr(self, "_stripped", {})
+        self._stripped[sid] = s
+
+    def stripped(self, sid, a, b):
+        return self._stripped[sid][a:b].replace(C.NOTE, "")
+
+    def tok_text(self, ti):
+        return self.toks[ti][0].replace(C.NOTE, "")
+
+
+# ---------------- printed lines -> VN tokens ----------------
+
+def load_lines():
+    # the full-width preface pages: the joined lines (fullwidth_lines.py, with kraken's
+    # reading of the whole line from fullwidth_adjudicate.py) stand in for Tesseract's half-lines
+    fw = collections.defaultdict(list)
+    if FULLWIDTH.exists():
+        for r in map(json.loads, open(FULLWIDTH, encoding="utf-8")):
+            fw[(r["tome"], r["page"])].append(r)
+    by_tome = collections.defaultdict(list)
+    with open(LINES, encoding="utf-8") as f:
+        for l in f:
+            r = json.loads(l)
+            pg = (r["tome"], r["page"])
+            if pg in fw:
+                rows, fw[pg] = fw[pg], []    # all of the page's joined lines, where its first half-line stood
+            else:
+                rows = [r]
+            for r in rows:
+                by_tome[r["tome"]].append({"id": r["id"], "page": r["page"], "col": r["col"], "line": r["line"],
+                                           "vn": [w for w, _ in r["vn"]], "ocr": [w for w, _ in r["ocr"]]})
+    return by_tome
+
+
+def map_lines(lines, vn, stats):
+    """Each printed line's VN pieces, walked in order against vn_tokens: the set of
+    VN token indices (vt) on the line.  Pieces that cannot be found are counted."""
+    vt = vn.vt
+    ptr, pending = 0, None
+    for ln in lines:
+        ln["toks"] = []
+        bad = 0
+        pieces = [(raw, C.fold(raw)) for raw in ln["vn"]]
+        for pi, (raw, f) in enumerate(pieces):
+            if not f:
+                continue
+            first_half = raw.rstrip("*").endswith("-")
+            if pending is not None and vt[pending][0].endswith(f) and vt[pending][0] != f:
+                ln["toks"].append(pending); ptr = pending + 1; pending = None
+                continue
+            pending = None
+            nxt = next((g for _, g in pieces[pi + 1:] if g), None)
+
+            def ok(k):
+                if k < 0 or k >= len(vt):
+                    return False
+                t = vt[k][0]
+                hit = t == f or (first_half and t.startswith(f) and t != f)
+                if not hit:
+                    return False
+                if k - ptr > 3 and nxt is not None and k + 1 < len(vt):   # far jump: next piece must agree
+                    t2 = vt[k + 1][0]
+                    return t2 == nxt or t2.startswith(nxt)
+                return True
+            k = next((k for k in range(ptr, min(ptr + 400, len(vt))) if ok(k)), None)
+            if k is None:
+                k = next((k for k in range(ptr - 1, max(ptr - 30, -1), -1) if ok(k)), None)
+            if k is None:
+                bad += 1
+                continue
+            ln["toks"].append(k)
+            if first_half and vt[k][0] != f:
+                pending = k; ptr = k
+            else:
+                ptr = k + 1
+        ln["unmapped"] = bad
+        stats["pieces unmapped"] += bad
+        stats["lines with an unmapped VN piece"] += bool(bad)
+    return lines
+
+
+# ---------------- comparison ----------------
+
+def print_units(lines, ruled_text):
+    """Units of the printed text of `lines` (John's reading where ruled, kraken's
+    elsewhere), line-end hyphens joined; each unit knows its lines."""
+    chars, src = [], []
+    for li, ln in enumerate(lines):
+        words = (ruled_text[ln["id"]].split() if ln["id"] in ruled_text else
+                 SEEN[ln["id"]].split() if ln["id"] in SEEN else list(ln["ocr"]))
+        text = " ".join(words)
+        if not text.strip():               # kraken read nothing in the box: no line to join
+            continue
+        if ln["id"] not in ruled_text:     # kraken: a gutter number read after the line-end hyphen
+            text = re.sub(r"(?<=[^\W\d_][-¬])\s*[\dIlo]{1,2}$", "", text)
+        if chars:
+            prev = "".join(chars[-3:])
+            if re.search(r"[^\W\d_][-¬]$", prev):
+                chars.pop(); src.pop()
+            else:
+                chars.append(" "); src.append(None)
+        for c in text:
+            chars.append(c); src.append(li)
+    keep = [(c, s) for c, s in zip(chars, src) if c not in SUPERS]
+    s = "".join(c for c, _ in keep)
+    src = [x for _, x in keep]
+    units = []
+    for m in UNIT.finditer(s):
+        ls = sorted({src[i] for i in range(m.start(), m.end()) if src[i] is not None})
+        parts = {l: "".join(s[i] for i in range(m.start(), m.end()) if src[i] == l) for l in ls}
+        units.append({"text": m.group(), "key": key(m.group()), "a": m.start(), "b": m.end(), "lines": ls,
+                      "parts": parts})
+    for u, v in zip(units, units[1:]):
+        u["gapraw"] = s[u["b"]:v["a"]]
+        u["gap"] = punct(u["gapraw"])
+    return s, units
+
+
+def repair_splits(P, V, ruled_li, stats):
+    """Words split at a line's end, where the line list or kraken lost track of the split.
+
+    1. Two printed units at a line break whose join is VN's word (kraken dropped the
+       hyphen, or a gutter number stood after it): one unit.
+    2. A joined word whose first half begins a VN word and whose second half is a word VN
+       has next: the continuation line is missing from the line list (an empty or bad
+       box, or a line taken for a heading or note); the first half stands for VN's word.
+    3. A half word on a ruled line (first half at its end, second half at its start)
+       whose other half is on an unruled line, the ruled half agreeing with a VN word and
+       the join not: kraken misread or lost the other half; VN's word stands.
+    Repaired units take VN's key, so they compare equal and no row comes of them."""
+    vkeys = [u["key"] for u in V]
+    vset = set(vkeys)
+
+    def pick(cands, j, before=None, after=None):
+        """The candidate VN word with the right neighbour, else the one nearest in place."""
+        good = [i for i in cands if (before is None or (i > 0 and vkeys[i - 1] == before))
+                and (after is None or (i + 1 < len(vkeys) and vkeys[i + 1] == after))]
+        pool = good or cands
+        return min(pool, key=lambda i: abs(i / max(len(V), 1) - j / max(len(P), 1)))
+
+    def starts(h):
+        return [i for i, x in enumerate(vkeys) if x != h and x.startswith(h)]
+
+    def ends(h):
+        return [i for i, x in enumerate(vkeys) if x != h and x.endswith(h)]
+
+    out, j = [], 0
+    while j < len(P):
+        u = dict(P[j])
+        v = P[j + 1] if j + 1 < len(P) else None
+        w = P[j - 1] if j > 0 else None
+        if v is not None and len(u["lines"]) == 1 and len(v["lines"]) == 1 and v["lines"][0] > u["lines"][0] \
+                and not punct(u.get("gapraw", "")) and u["key"] + v["key"] in vset \
+                and not (u["key"] in vset and v["key"] in vset):
+            u.update({"key": u["key"] + v["key"], "text": u["text"] + v["text"], "lines": [u["lines"][0], v["lines"][0]],
+                      "parts": {u["lines"][0]: u["text"], v["lines"][0]: v["text"]}, "b": v["b"], "repaired": True})
+            u.pop("gapraw", None); u.pop("gap", None)
+            if "gapraw" in v:
+                u["gapraw"], u["gap"] = v["gapraw"], v["gap"]
+            stats["skip: split word rejoined across a line break (kraken lost the hyphen)"] += 1
+            out.append(u); j += 2
+            continue
+        if len(u["lines"]) == 2 and u["key"] not in vset:
+            l1, l2 = u["lines"]
+            h1, h2 = key(u["parts"][l1]), key(u["parts"][l2])
+            # only where VN's next word is that second half: else "com-|pars" against VN's
+            # "comparis" splits into "com" and an inserted "pars" (t2 p. 632 R 36)
+            c = [i for i in starts(h1) if i + 1 < len(vkeys) and vkeys[i + 1] == h2]
+            if h2 in vset and c and (l1 in ruled_li or l2 in ruled_li):
+                a = dict(u, key=vkeys[pick(c, j, after=h2)], text=u["parts"][l1], lines=[l1], repaired=True)
+                a.pop("gapraw", None); a.pop("gap", None)
+                b = dict(u, key=h2, text=u["parts"][l2], lines=[l2])
+                b["a"] = u["b"] - len(u["parts"][l2])
+                out += [a, b]; j += 1
+                stats["skip: split word whose continuation line is missing from the line list"] += 1
+                continue
+            r = [l for l in u["lines"] if l in ruled_li]
+            if len(r) == 1:
+                first = r[0] == l1
+                half = h1 if first else h2
+                c = starts(half) if first else ends(half)
+                if c:
+                    u["key"] = vkeys[pick(c, j, before=w["key"] if (w and first) else None,
+                                          after=v["key"] if (v and not first) else None)]
+                    u["repaired"] = True
+                    stats["skip: split word, ruled half agrees with VN, other half not ruled"] += 1
+        elif len(u["lines"]) == 1 and u["key"] not in vset and u["lines"][0] in ruled_li:
+            # a ruled line's first unit with an unruled line before it, or its last unit
+            # with an unruled line after it: a half word whose other half kraken lost
+            l = u["lines"][0]
+            if w is not None and w["lines"][-1] < l and w["lines"][-1] not in ruled_li and ends(u["key"]):
+                u["key"] = vkeys[pick(ends(u["key"]), j, before=w["key"])]
+                u["repaired"] = True
+                stats["skip: split word, ruled half agrees with VN, other half not ruled"] += 1
+            elif v is not None and v["lines"][0] > l and v["lines"][0] not in ruled_li and starts(u["key"]):
+                u["key"] = vkeys[pick(starts(u["key"]), j, after=v["key"])]
+                u["repaired"] = True
+                stats["skip: split word, ruled half agrees with VN, other half not ruled"] += 1
+        out.append(u)
+        j += 1
+    return out
+
+
+class Ledger:
+    def __init__(self):
+        self.rows, self.misprints = [], []
+        self.skips = collections.Counter()
+        self.taken = {}   # (tome, unit index) -> row, for overlap checks
+
+    def overlaps(self, tome, span):
+        a, b = span
+        keys = [i for i in range(a, b)] + [("ins", x) for x in range(a, b + 1)] if b > a else [("ins", a), a - 1, a]
+        return next((self.taken[(tome, k)] for k in keys if (tome, k) in self.taken), None)
+
+    def take(self, tome, span, row):
+        a, b = span
+        for k in (range(a, b) if b > a else [("ins", a)]):
+            self.taken[(tome, k)] = row
+
+
+def loc_str(tome, lines):
+    pages = sorted({(l["page"], l["col"]) for l in lines})
+    nums = sorted({l["line"] + 1 for l in lines})
+    p, c = lines[0]["page"], lines[0]["col"]
+    col = {"L": "left column", "R": "right column", "F": "full width"}[c]
+    if len(pages) > 1:
+        return "; ".join(loc_str(tome, [l for l in lines if (l["page"], l["col"]) == pc]) for pc in pages)
+    ln = f"line {nums[0]}" if len(nums) == 1 else f"lines {nums[0]}–{nums[-1]}"
+    rp = REISER.get(tome, {}).get(p)
+    page = f"p. {rp} (pdf p. {p})" if rp else f"pdf p. {p}"
+    return f"{tome} {page}, {col}, {ln}"
+
+
+REISER = {}   # tome -> {pdf page: Reiser's printed page}
+
+
+def reiser_pages():
+    """Reiser's printed page for each pdf page, from the page numbers in the running
+    heads (Tesseract's hOCR): the offset (pdf page - printed page) that most heads
+    within 12 pages agree on.  Pages with no heads near them get none."""
+    out = VN_DIR / "scan/work/out"
+    first = re.compile(r"<span class='ocr_(?:line|header|caption|textfloat)'(.*?)(?=<span class='ocr_(?:line|header|caption|textfloat)'|</p>)", re.S)
+    for tome in ("t1", "t2", "t3"):
+        obs = collections.defaultdict(list)
+        files = sorted((out / tome).glob("p*-[LR].hocr"))
+        if not files:
+            raise SystemExit(f"no hOCR in {out / tome}: needed for Reiser's page numbers")
+        for f in files:
+            pdf, side = int(f.name[1:5]), f.name[6]
+            m = first.search(f.read_text(encoding="utf-8"))
+            if not m:
+                continue
+            ws = [html.unescape(re.sub(r"<[^>]+>", "", w)) for w in re.findall(r"<span class='ocrx_word'[^>]*>(.*?)</span>", m.group(1), re.S)]
+            if ws and re.fullmatch(r"\d{1,3}", ws[0] if side == "L" else ws[-1]):
+                obs[pdf].append(pdf - int(ws[0] if side == "L" else ws[-1]))
+        # OCR misreads a digit now and then; the true offsets are the few that recur
+        # (front matter and plates make them small and rising)
+        tally = collections.Counter(o for v in obs.values() for o in v)
+        good = {o for o, n in tally.items() if n >= 40 and 0 <= o < 100}
+        pages = {}
+        last = max(int(f.name[1:5]) for f in files)
+        for p in range(1, last + 1):
+            near = collections.Counter(o for q in range(p - 12, p + 13) for o in obs.get(q, []) if o in good)
+            if near:
+                off, n = near.most_common(1)[0]
+                if n >= 3 and p - off > 0:
+                    pages[p] = p - off
+        REISER[tome] = pages
+        print(f"Reiser's page numbers, {tome}: offsets {sorted(good)}; {len(pages)} of {last} pdf pages numbered")
+
+
+class Words:
+    """Is a form Latin: Diogenes' form list, Whitaker's Words, or used at least
+    twice in VN's own text (scholastic coinages and comparatives the lists lack)."""
+    def __init__(self, vn_by_tome):
+        self.lex = C.load_lexicon(C.LEXICON)
+        self.ww = wwlex.Lex()
+        self.vn = collections.Counter(C.fold(u["text"]) for vn in vn_by_tome.values() for u in vn.units)
+
+    def ok(self, w, corpus=True):
+        """corpus=False for VN's own reading: VN repeats its own slips (NIHILMINUS)."""
+        if any(ch.isdigit() for ch in w):
+            return True
+        f = C.fold(w)
+        return (corpus and self.vn[f] >= 2) or C.in_lex(f, self.lex) or self.ww.ok(w)
+
+
+def make_edit(vn, span, new_text, gaps=None):
+    """Edit in VN's original text: VN units [i1, i2) replaced by new_text, or, when
+    i1 == i2, new_text inserted before unit i1 with the print's gaps before and
+    after it.  Returns ((sid, o0, o1, new), note)."""
+    U = vn.units
+    i1, i2 = span
+    if i2 > i1:
+        a, b = U[i1], U[i2 - 1]
+        if a["sid"] != b["sid"]:
+            return None, "check: spans two VN sections; no edit made"
+        if new_text == "":                                   # deletion: unit(s) and the gap after
+            if i2 < len(U) and U[i2]["sid"] == a["sid"]:
+                o0, o1 = a["o0"], U[i2]["o0"]
+            elif i1 > 0 and U[i1 - 1]["sid"] == a["sid"]:
+                o0, o1 = U[i1 - 1]["o1"], b["o1"]
+            else:
+                o0, o1 = a["o0"], b["o1"]
+        else:
+            o0, o1 = a["o0"], b["o1"]
+        old = vn.sections[a["sid"]]["text"][o0:o1]
+        note = "check: VN's note or italics inside the span" if ("^[" in old or "*" in old) and i2 - i1 > 1 else ""
+        return (a["sid"], o0, o1, new_text), note
+    # insertion before unit i1
+    gb, ga = gaps or (" ", " ")
+    gb = vnconv(gb.replace("\n", " ")) if gb.strip() else ""
+    ga = vnconv(ga.replace("\n", " ")) if ga.strip() else ""
+    prev = U[i1 - 1] if i1 > 0 else None
+    nxt = U[i1] if i1 < len(U) else None
+    if prev is not None and nxt is not None and prev["sid"] == nxt["sid"]:
+        g = vn.sections[prev["sid"]]["text"][prev["o1"]:nxt["o0"]]
+        if "^[" not in g and "*" not in g and "\n" not in g:
+            # VN's gap is plain: it takes the print's punctuation on both sides of the new words
+            return (prev["sid"], prev["o1"], nxt["o0"], gb + " " + new_text + ga + " "), ""
+        note = "" if punct(g) == punct(ga) else "check: VN's note, italics, or paragraph break beside the insertion"
+        return (nxt["sid"], nxt["o0"], nxt["o0"], new_text + (ga or "") + " "), note
+    return None, "check: insertion at a VN section boundary; no edit made"
+
+
+def rebuild_gap(vgap, pgap):
+    """VN's gap text with its punctuation replaced by the print's, VN's notes and stars kept."""
+    prot = []
+    for m in re.finditer(r"\^\[", vgap):
+        depth, k = 0, m.start() + 1
+        while k < len(vgap):
+            if vgap[k] == "[": depth += 1
+            elif vgap[k] == "]":
+                depth -= 1
+                if depth == 0: break
+            k += 1
+        prot.append((m.start(), k + 1))
+
+    def protected(i):
+        return any(a <= i < b for a, b in prot)
+    ws = [i for i, c in enumerate(vgap) if c.isspace() and not protected(i)]
+    cut1, cut2 = (ws[0], ws[-1] + 1) if ws else (len(vgap), len(vgap))
+    pws = [i for i, c in enumerate(pgap) if c.isspace()]
+    ptrail = punct(pgap[:pws[0]]) if pws else punct(pgap)
+    plead = punct(pgap[pws[0]:]) if pws else ""
+
+    def redo(seg, base, ins, at_end):
+        out, first = [], None
+        for i, c in enumerate(seg):
+            if not protected(base + i) and not c.isspace() and c not in NOT_PUNCT and not c.isalnum():
+                if first is None: first = len(out)
+                continue
+            out.append(c)
+        pos = first if first is not None else (len(out) if at_end else 0)
+        return "".join(out[:pos]) + ins + "".join(out[pos:])
+    head = redo(vgap[:cut1], 0, ptrail, True)
+    mid = vgap[cut1:cut2]
+    tail = redo(vgap[cut2:], cut2, plead, False) if ws else ""
+    if not ws:
+        return head + plead
+    return head + mid + tail
+
+
+def compare_tome(tome, vn, lines, ruled, words, L, stats):
+    """Rows from John's rulings in one tome."""
+    idx = {ln["id"]: i for i, ln in enumerate(lines)}
+    ruled_text = {lid: r["detail"] for lid, r in ruled.items() if lid in idx}
+    rids = sorted((idx[lid] for lid in ruled_text), key=int)
+    clusters = []
+    for i in rids:
+        if clusters and i - clusters[-1][-1] <= 3:
+            clusters[-1].append(i)
+        else:
+            clusters.append([i])
+    vt2tok = vn.vt2tok
+    for cl in clusters:
+        win = lines[max(cl[0] - 2, 0): cl[-1] + 3]
+        toks = []
+        for ln in win:
+            toks += [vt2tok[k] for k in ln["toks"]]
+        own = [vt2tok[k] for i in cl for k in lines[i]["toks"]]
+        centre = sorted(own)[len(own) // 2] if own else (sorted(toks)[len(toks) // 2] if toks else None)
+        if centre is None:
+            stats["ruled lines with no VN words near them"] += len(cl)
+            for i in cl:
+                stats.setdefault("_unplaced", []).append(lines[i]["id"])
+            continue
+        toks = [t for t in toks if abs(t - centre) <= 120]
+        t0, t1 = min(toks), max(toks)
+        # VN token range -> unit range; a token at the range edge split by a hyphen is kept whole
+        uis = [ui for t in range(t0, t1 + 1) for ui in vn.tok_units.get(t, [])]
+        if not uis:
+            continue
+        u0, u1 = uis[0], uis[-1] + 1
+        V = vn.units[u0:u1]
+        ptext, P = print_units(win, ruled_text)
+        ruled_li = {li for li, ln in enumerate(win) if ln["id"] in ruled_text}
+        tok_line = {}
+        for li, ln in enumerate(win):
+            for k in ln["toks"]:
+                tok_line.setdefault(vt2tok[k], li)
+
+        P = repair_splits(P, V, ruled_li, stats)
+        def pruled(j):
+            return any(l in ruled_li for l in P[j]["lines"])
+
+        def vruled(i):
+            return tok_line.get(V[i]["tok"]) in ruled_li
+        sm = difflib.SequenceMatcher(None, [u["key"] for u in V], [u["key"] for u in P], autojunk=False)
+        ops = sm.get_opcodes()
+        pairs = []    # (i, j) matched or 1:1 replaced, in order, for gaps
+        for tag, i1, i2, j1, j2 in ops:
+            if tag == "equal" or (tag == "replace" and i2 - i1 == j2 - j1):
+                for n in range(i2 - i1):
+                    pairs.append((i1 + n, j1 + n))
+                if tag == "equal":
+                    for n in range(i2 - i1):
+                        i, j = i1 + n, j1 + n
+                        if pruled(j) and not P[j].get("repaired"):
+                            if vnconv(P[j]["text"]) != V[i]["text"] and vnconv(P[j]["text"]).lower() == V[i]["text"].lower():
+                                stats["skip: case only"] += 1
+                            elif P[j]["text"] != V[i]["text"]:
+                                stats["skip: VN convention only (ae, stars, hyphen, note mark)"] += 1
+                    continue
+                for n in range(i2 - i1):
+                    i, j = i1 + n, j1 + n
+                    if V[i]["key"] == P[j]["key"]:
+                        continue
+                    if not pruled(j):
+                        stats["skip: difference not on a ruled line"] += 1
+                        continue
+                    emit(tome, vn, win, P, ptext, V, u0, (i, i + 1), (j, j + 1), pruled, vruled,
+                         words, L, stats, ruled, ruled_text)
+                continue
+            if tag == "delete":
+                # VN words the print lacks count only inside John's text: both print
+                # neighbours on ruled lines that follow one another
+                if 0 < j1 < len(P) and P[j1 - 1]["lines"][-1] in ruled_li and P[j1]["lines"][0] in ruled_li \
+                        and P[j1]["lines"][0] - P[j1 - 1]["lines"][-1] <= 1:
+                    emit(tome, vn, win, P, ptext, V, u0, (i1, i2), (j1, j1), pruled, vruled, words, L, stats, ruled, ruled_text)
+                else:
+                    stats["skip: VN words at a ruled line's edge (may belong to a line not ruled)"] += 1
+                continue
+            # insert, or replace of unequal length.  Print words from unruled lines at
+            # the edges are kept (an eye-skip often ends on a repeated word, and a fused
+            # word takes its halves from both sides) but the row says so.
+            if not any(pruled(j) for j in range(j1, j2)):
+                stats["skip: difference not on a ruled line"] += 1
+                continue
+            if tag == "insert" and (j1 == 0 or j2 == len(P)):
+                stats["skip: difference at the window's edge"] += 1
+                continue
+            # kraken's junk at the edges (a gutter number read as "l", a cut-off "ind"): drop it
+            while j2 - j1 > 1 and not pruled(j1) and not words.ok(P[j1]["text"]):
+                j1 += 1; stats["skip: kraken non-word at a difference's edge dropped"] += 1
+            while j2 - j1 > 1 and not pruled(j2 - 1) and not words.ok(P[j2 - 1]["text"]):
+                j2 -= 1; stats["skip: kraken non-word at a difference's edge dropped"] += 1
+            adj = {V[i1 - 1]["key"] if i1 > 0 else None, V[i1]["key"] if i1 < len(V) else None}
+            kr = [P[j]["text"] for j in range(j1, j2) if not pruled(j) and not (tag == "insert" and P[j]["key"] in adj)]
+            emit(tome, vn, win, P, ptext, V, u0, (i1, i2), (j1, j2), pruled, vruled, words, L, stats, ruled, ruled_text,
+                 note=f"check: includes kraken's reading of a line John did not rule ({' '.join(kr)})" if kr else "")
+        # punctuation between words
+        for (i, j), (i2_, j2_) in zip(pairs, pairs[1:]):
+            if i2_ != i + 1 or j2_ != j + 1:
+                continue
+            vu, pu = V[i], P[j]
+            if vu["gap"] is None or "gap" not in pu or vu["gap"] == pu["gap"]:
+                continue
+            src_line = pu["lines"][-1] if pu["lines"] else None
+            if src_line not in ruled_li:
+                continue
+            emit_punct(tome, vn, win, P, V, u0, i, j, src_line, L, stats, ruled)
+
+
+def row_base(tome, vn, win, lines_used, gspan, ruled):
+    U = vn.units
+    a, b = gspan
+    anchor = U[a] if b > a else U[max(a - 1, 0)]
+    sec = vn.sections[anchor["sid"]]
+    srcs = [ruled[win[l]["id"]]["file"] for l in lines_used if win[l]["id"] in ruled]
+    return {
+        "tome": tome, "vn_part": Path(sec["file"]).stem.replace(".la-en", ""), "vn_file": sec["file"],
+        "vn_section": anchor["sid"], "print_location": loc_str(tome, [win[l] for l in lines_used]),
+        "sort": (tome, win[lines_used[0]]["page"], win[lines_used[0]]["col"], win[lines_used[0]]["line"], a),
+        "source_file": srcs[0] if srcs else "", "lines": [win[l]["id"] for l in lines_used],
+    }
+
+
+def context(vn, gspan, mark=None):
+    U = vn.units
+    a, b = gspan
+    if b > a:
+        ta, tb = U[a]["tok"], U[b - 1]["tok"]
+        inner = " ".join(vn.tok_text(t) for t in range(ta, tb + 1))
+    else:
+        ta, tb = U[a]["tok"], U[a]["tok"] - 1   # insertion before token ta
+        inner = ""
+    before = " ".join(vn.tok_text(t) for t in range(max(ta - 6, 0), ta))
+    after = " ".join(vn.tok_text(t) for t in range(tb + 1, min(tb + 7, len(vn.toks))))
+    return f"{before} [[{mark if mark is not None else inner}]] {after}".strip()
+
+
+def emit(tome, vn, win, P, ptext, V, u0, vspan, pspan, pruled, vruled, words, L, stats, ruled, ruled_text, note=""):
+    i1, i2 = vspan
+    j1, j2 = pspan
+    # an uneven change that is one word in capitals for one, plus a number only one side
+    # has at its edge: kraken lost the number on an unruled line ("art. 3." above
+    # "NIHILMINUS", t2 pdf p. 197 L 7); the number is no difference John ruled, the word is
+    if i2 - i1 != j2 - j1:
+        a1, a2, b1, b2 = i1, i2, j1, j2
+        while a2 - a1 > b2 - b1 and V[a1]["text"].isdigit():
+            a1 += 1
+        while a2 - a1 > b2 - b1 and V[a2 - 1]["text"].isdigit():
+            a2 -= 1
+        while b2 - b1 > a2 - a1 and P[b1]["text"].isdigit():
+            b1 += 1
+        while b2 - b1 > a2 - a1 and P[b2 - 1]["text"].isdigit():
+            b2 -= 1
+        if (a2 - a1 == b2 - b1 == 1 and V[a1]["text"].isupper() and P[b1]["text"].isupper()
+                and (a1, a2, b1, b2) != (i1, i2, j1, j2)):
+            stats["number dropped from a capitals change (kraken lost it)"] += 1
+            i1, i2, j1, j2 = a1, a2, b1, b2
+    gspan = (u0 + i1, u0 + i2)
+    U = vn.units
+    if i2 > i1:
+        sid = U[gspan[0]]["sid"]
+        vn_reads = vn.stripped(sid, U[gspan[0]]["s0"], U[gspan[1] - 1]["s1"])
+    else:
+        vn_reads = ""
+    should = vnconv(ptext[P[j1]["a"]:P[j2 - 1]["b"]]) if j2 > j1 else ""
+    gaps = None
+    if i2 == i1:
+        gaps = (P[j1 - 1].get("gapraw", " "), P[j2 - 1].get("gapraw", " "))
+        should += punct(re.split(r"\s", gaps[1] + " ", maxsplit=1)[0])
+    # print headings where VN's sections meet: VN keeps headings as section titles
+    lo, hi = gspan[0] - (i2 == i1), max(gspan[1], gspan[0] + 1)
+    if 0 < hi <= len(U) and U[lo]["sid"] != U[hi - 1]["sid"]:
+        pw = [P[j]["text"] for j in range(j1, j2)]
+        if pw and all(w.isupper() or w.isdigit() for w in pw):
+            stats["skip: print heading where VN's sections meet"] += 1
+            return
+    # headings: VN keeps them as section titles and in its own order, so only a
+    # one-for-one word change in capitals (NIHILMINUS) is VN's text
+    pw = [P[j]["text"] for j in range(j1, j2)]
+    vw = [V[i]["text"] for i in range(i1, i2)]
+    if (i2 - i1) != (j2 - j1) and ((pw and all(w.isupper() or w.isdigit() for w in pw)) or
+                                   (vw and all(w.isupper() or w.isdigit() for w in vw))):
+        stats["skip: heading (VN keeps headings as section titles)"] += 1
+        return
+    lines_used = sorted({l for j in range(j1, j2) for l in P[j]["lines"] if win[l]["id"] in ruled_text})
+    if not lines_used:   # deletion: the ruled line around it
+        cand = [l for j in (j1 - 1, j1) if 0 <= j < len(P) for l in P[j]["lines"] if win[l]["id"] in ruled_text]
+        cand += [l for l, ln in enumerate(win) if ln["id"] in ruled_text and any(vruled(i) for i in range(i1, i2))]
+        lines_used = sorted(set(cand))[:1]
+    if not lines_used:
+        stats["skip: difference not on a ruled line"] += 1
+        return
+    dropped = any(ruled[win[l]["id"]]["file"].startswith(DROPPED_FILES) for l in lines_used)
+    if dropped and j2 - j1 > 1:
+        kind = "missing line"
+    elif i2 == i1:
+        kind = "missing word"
+    elif j2 == j1:
+        kind = "extra word"
+    else:
+        kind = "word"
+    status = note
+    misprint = False
+    if kind == "word":
+        pw = [P[j]["text"] for j in range(j1, j2)]
+        vw = [V[i]["text"] for i in range(i1, i2)]
+        p_ok = all(words.ok(w) for w in pw)
+        v_ok = all(words.ok(w, corpus=False) for w in vw)
+        if not p_ok:
+            if v_ok and typo_shaped(pw, vw):
+                misprint = True
+            elif v_ok:
+                status = status or STATUS_MISPRINT
+            else:
+                status = status or "check: neither reading is in the word lists"
+    row = row_base(tome, vn, win, lines_used, gspan, ruled)
+    prev_row = L.overlaps(tome, gspan)
+    if prev_row is not None:
+        if prev_row["should_read"] == should and prev_row["vn_reads"] == vn_reads:
+            stats["skip: same difference seen from a neighbouring ruling"] += 1
+        else:
+            stats["skip: overlaps a difference already listed"] += 1
+            stats.setdefault("_overlap", []).append((row["print_location"], vn_reads, should, prev_row["print_location"]))
+        return
+    if should and should.lower() == vn_reads.lower() and kind == "word":
+        stats["skip: case only"] += 1
+        return
+    edit, enote = make_edit(vn, gspan, should if i2 > i1 else vnconv(ptext[P[j1]["a"]:P[j2 - 1]["b"]]), gaps)
+    row.update({"vn_context": context(vn, gspan), "vn_reads": vn_reads, "should_read": should, "kind": kind,
+                "basis": BASIS_JOHN, "status": status or enote, "edit": edit})
+    if misprint:
+        row["status"] = ""
+        L.misprints.append(row)
+        stats["skip: Reiser misprint, VN has the intended word (misprint list)"] += 1
+        return
+    L.take(tome, gspan, row)
+    L.rows.append(row)
+
+
+def emit_punct(tome, vn, win, P, V, u0, i, j, src_line, L, stats, ruled):
+    gi = u0 + i
+    U = vn.units
+    vu = U[gi]
+    if gi + 1 >= len(U) or U[gi + 1]["sid"] != vu["sid"]:
+        return
+    # a word row on either side edits only that word's letters, so the gap is free,
+    # unless a word was inserted or removed there
+    if (tome, ("gap", gi)) in L.taken or (tome, ("ins", gi + 1)) in L.taken:
+        stats["skip: punctuation beside a listed difference"] += 1
+        return
+    text = vn.sections[vu["sid"]]["text"]
+    o0, o1 = vu["gap_o"]
+    vgap = text[o0:o1]
+    new_gap = rebuild_gap(vgap, P[j]["gapraw"])
+    nxt = U[gi + 1]
+    vn_reads = vn.stripped(vu["sid"], vu["s0"], nxt["s1"])
+    should = vnconv(vu["text"] + P[j]["gapraw"] + nxt["text"])
+    row = row_base(tome, vn, win, [src_line], (gi, gi + 1), ruled)
+    row.update({"vn_context": context(vn, (gi, gi + 2)), "vn_reads": vn_reads, "should_read": should,
+                "kind": "punctuation", "basis": BASIS_JOHN, "status": "",
+                "edit": (vu["sid"], o0, o1, new_gap)})
+    L.taken[(tome, ("gap", gi))] = row
+    L.rows.append(row)
+
+
+# ---------------- machine verdicts ----------------
+
+def machine(tome, vn, lines, ruled, words, L, stats, recs):
+    idx = {ln["id"]: i for i, ln in enumerate(lines)}
+    U = vn.units
+    by_id = collections.defaultdict(list)
+    for r in recs:
+        by_id[r["id"]].append(r)
+    taken = collections.defaultdict(set)
+    for r in recs:
+        lid = r["id"]
+        ins_note, ins_gaps = "", None
+        if lid not in idx:
+            continue
+        stats["machine verdicts read"] += 1
+        if lid in ruled:
+            stats["skip machine: line ruled by John"] += 1
+            continue
+        ln = lines[idx[lid]]
+        toks = sorted({vn.vt2tok[k] for k in ln["toks"]})
+        if not toks:
+            stats["skip machine: line has no VN words"] += 1
+            stats.setdefault("_machine_unplaced", []).append(lid)
+            continue
+        line_units = [ui for t in range(toks[0], toks[-1] + 1) for ui in vn.tok_units.get(t, [])]
+        r = dict(r, vn=r["vn"].replace(C.NOTE, "").translate({ord(c): None for c in SUPERS}),
+                 print=r["print"].translate({ord(c): None for c in SUPERS}))
+        vk = [key(m.group()) for m in UNIT.finditer(r["vn"])]
+        pm = list(UNIT.finditer(r["print"]))
+        pk = [key(m.group()) for m in pm]
+        if vk:
+            lo, hi = max(line_units[0] - 3, 0), min(line_units[-1] + 4, len(U))
+            hits = [s for s in range(lo, hi - len(vk) + 1) if [U[s + n]["key"] for n in range(len(vk))] == vk]
+            if not hits:
+                stats["skip machine: VN word not found on its line"] += 1
+                stats.setdefault("_machine_unfound", []).append((lid, r["vn"], r["print"]))
+                continue
+            inside = [s for s in hits if line_units[0] <= s <= line_units[-1]]
+            # two verdicts on one word repeated on the line (two caeli) take its occurrences in turn
+            free = [s for s in (inside or hits) if (s, s + len(vk)) not in taken[lid]]
+            s = (free or inside or hits)[0]
+            gspan = (s, s + len(vk))
+            taken[lid].add(gspan)
+        else:
+            # where the print's words go: align VN's words on the line with Opus's line
+            V = [U[ui] for ui in line_units]
+            opus = r["opus_line"].translate({ord(c): None for c in SUPERS})
+            om = list(UNIT.finditer(opus))
+            ok_ = [key(m.group()) for m in om]
+            if pk and ok_ and opus.rstrip().endswith("-") and pk[-1].startswith(ok_[-1]):
+                ok_[-1] = pk[-1]                     # the line ends in the first half of a word
+            if pk and ok_ and pk[0] != ok_[0] and pk[0].endswith(ok_[0]):
+                ok_[0] = pk[0]                       # the line opens with the second half of a word
+            vkeys = [u["key"] for u in V]
+            ops = difflib.SequenceMatcher(None, vkeys, ok_, autojunk=False).get_opcodes()
+            ins, at, m_op = None, None, None
+            for s0 in [s0 for s0 in range(len(ok_) - len(pk) + 1) if ok_[s0:s0 + len(pk)] == pk]:
+                for op in ops:
+                    tag, i1, i2, j1, j2 = op
+                    if tag in ("insert", "replace") and j1 <= s0 and s0 + len(pk) <= j2:
+                        if tag == "insert" or s0 == j1:
+                            ins = i1
+                        elif s0 + len(pk) == j2:
+                            ins = i2
+                        else:
+                            ins = i1; stats["machine: insertion inside a longer difference"] += 1
+                        at, m_op = s0, op
+                        break
+                if ins is not None:
+                    break
+            if ins is None:
+                stats["skip machine: insertion point not found"] += 1
+                stats.setdefault("_machine_unfound", []).append((lid, r["vn"], r["print"]))
+                continue
+            # other differences on the line that no verdict explains make the insertion doubtful
+            others = [o for o in ops if o[0] != "equal" and o != m_op and 0 < o[1] and o[2] < len(V)
+                      and not any([key(m.group()) for m in UNIT.finditer(x["vn"])] == vkeys[o[1]:o[2]] or
+                                  [key(m.group()) for m in UNIT.finditer(x["print"])] == ok_[o[3]:o[4]]
+                                  for x in by_id[lid] if x is not r)]
+            if others:
+                o = others[0]
+                ins_note = (f"check: Opus's line also differs from VN here, unruled: VN "
+                            f"'{' '.join(u['text'] for u in V[o[1]:o[2]])}' / Opus '{' '.join(m.group() for m in om[o[3]:o[4]])}'")
+            # Opus's punctuation around the new words, where its neighbours are VN's
+            e = at + len(pk)
+            gb = opus[om[at - 1].end():om[at].start()] if at > 0 and ins > 0 and ok_[at - 1] == vkeys[ins - 1] else " "
+            if e < len(om) and ins < len(vkeys) and ok_[e] == vkeys[ins]:
+                ga = opus[om[e - 1].end():om[e].start()]
+            else:
+                ga = r["print"][pm[-1].end():] + " "
+            ins_gaps = (gb, ga)
+            ins = line_units[0] + ins
+            gspan = (ins, ins)
+        if L.overlaps(tome, gspan) is not None:
+            stats["skip machine: covered by a listed difference"] += 1
+            continue
+        should = vnconv(r["print"][pm[0].start():pm[-1].end()]) if pm else ""
+        if gspan[1] > gspan[0]:
+            sid = U[gspan[0]]["sid"]
+            vn_reads = vn.stripped(sid, U[gspan[0]]["s0"], U[gspan[1] - 1]["s1"])
+        else:
+            vn_reads = ""
+        if should.lower() == vn_reads.lower() and should:
+            stats["skip machine: case only"] += 1
+            continue
+        kind = "missing word" if not vk else ("extra word" if not pk else "word")
+        status = ""
+        if punct(r["vn"]) != punct(r["print"]) and vk and pk:
+            status = f"check: punctuation also differs ({r['vn']} / {r['print']})"
+        misprint = False
+        if kind == "word":
+            pw = [m.group() for m in pm]
+            vw = [U[g]["text"] for g in range(*gspan)]
+            if not all(words.ok(w) for w in pw):
+                if all(words.ok(w, corpus=False) for w in vw) and typo_shaped(pw, vw):
+                    misprint = True
+                elif all(words.ok(w, corpus=False) for w in vw):
+                    status = status or STATUS_MISPRINT
+                else:
+                    status = status or "check: neither reading is in the word lists"
+        if ins_gaps:
+            should += punct(re.split(r"\s", ins_gaps[1] + " ", maxsplit=1)[0])
+        edit, enote = make_edit(vn, gspan, vnconv(r["print"][pm[0].start():pm[-1].end()]) if pm else "", ins_gaps)
+        status = r.get("status") or status or ins_note
+        anchor = U[gspan[0]] if gspan[1] > gspan[0] else U[max(gspan[0] - 1, 0)]
+        sec = vn.sections[anchor["sid"]]
+        row = {"tome": tome, "vn_part": Path(sec["file"]).stem.replace(".la-en", ""), "vn_file": sec["file"],
+               "vn_section": anchor["sid"], "print_location": loc_str(tome, [ln]),
+               "sort": (tome, ln["page"], ln["col"], ln["line"], gspan[0]), "source_file": r.get("source", MACHINE.name),
+               "lines": [lid], "vn_context": context(vn, gspan), "vn_reads": vn_reads, "should_read": should,
+               "kind": kind, "basis": r.get("basis", BASIS_MACHINE), "status": status or enote, "edit": edit}
+        if misprint:
+            L.misprints.append(row)
+            stats["skip machine: Reiser misprint, VN has the intended word (misprint list)"] += 1
+            continue
+        L.take(tome, gspan, row)
+        L.rows.append(row)
+
+
+# ---------------- footnotes ----------------
+
+def note_words(text, ni):
+    """The ni-th of VN's notes (^[...]) in a section's text, as notes_compare.vn_notes
+    reads them (VN's running number dropped): [(start, end)] of its words."""
+    i = n = 0
+    while (i := text.find("^[", i)) >= 0:
+        depth, k = 0, i + 1
+        while k < len(text):
+            depth += {"[": 1, "]": -1}.get(text[k], 0)
+            if depth == 0:
+                break
+            k += 1
+        if n == ni:
+            m = re.match(r"\s*\d+\.\s+", text[i + 2:k])
+            c = i + 2 + (m.end() if m else 0)
+            return [(c + w.start(), c + w.end()) for w in re.finditer(r"\S+", text[c:k])]
+        n += 1; i = k + 1
+    return None
+
+
+def notes(vn_by_tome, L, stats):
+    for f in NOTE_FILES:
+        recs = [json.loads(l) for l in open(f, encoding="utf-8") if l.strip()]
+        print(f"note verdicts: {f.name}: {len(recs)} records")
+        for r in recs:
+            tome = r["id"].split("-")[0]
+            vn = vn_by_tome[tome]
+            sid, ni, wi = r["pos"]
+            sec = vn.sections.get(sid)
+            ws = note_words(sec["text"], ni) if sec else None
+            n = len(r["vn"].split())
+            if not ws or wi + max(n, 1) > len(ws) + (n == 0):
+                stats["skip note: VN's note or word not found"] += 1; continue
+            text = sec["text"]
+            got = " ".join(text[a:b] for a, b in ws[wi:wi + n])
+            bare = lambda u: re.sub(r"[^\w]", "", key(u))   # the record keeps the word bare ("13" for "13."); edits touch letters and digits only
+            if n and bare(got) != bare(r["vn"]):
+                stats["skip note: VN's words differ from the verdict's"] += 1
+                stats.setdefault("_machine_unfound", []).append((r["id"], r["vn"], got)); continue
+            pu = list(UNIT.finditer(r["print"]))
+            new = vnconv(r["print"][pu[0].start():pu[-1].end()]) if pu else ""
+            if n:   # the words' letters and digits, VN's marks around them kept
+                fu = [m for m in UNIT.finditer(text, ws[wi][0], ws[wi + n - 1][1])]
+                o0, o1 = fu[0].start(), fu[-1].end()
+            else:   # VN lacks the print's word: before VN's word wi
+                o0 = o1 = ws[wi][0]; new = vnconv(r["print"]) + " "
+            t, pg, col, ln = r["id"].split("-")
+            before = " ".join(text[a:b] for a, b in ws[max(wi - 6, 0):wi])
+            after = " ".join(text[a:b] for a, b in ws[wi + n:wi + n + 6])
+            row = {"tome": tome, "vn_part": Path(sec["file"]).stem.replace(".la-en", ""), "vn_file": sec["file"],
+                   "vn_section": sid, "print_location": loc_str(tome, [{"page": int(pg[1:]), "col": col, "line": int(ln[1:])}])
+                   .replace(", line", ", footnote line").replace(", lines", ", footnote lines"),
+                   "sort": (tome, int(pg[1:]), col, 1000 + int(ln[1:]), 0), "source_file": f.name, "lines": [r["id"]],
+                   "vn_context": f"{before} [[{got}]] {after}".strip(), "vn_reads": r["vn"], "should_read": r["print"],
+                   "kind": "word" if n else "missing word", "basis": r["basis"], "status": r.get("status", ""),
+                   "edit": (sid, o0, o1, new)}
+            stats["note verdicts made rows"] += 1
+            L.rows.append(row)
+
+
+# ---------------- find / replace ----------------
+
+def count_occ(s, sub):
+    n, i = 0, s.find(sub)
+    while i >= 0:
+        n += 1; i = s.find(sub, i + 1)
+    return n
+
+
+def find_replace(rows, vn_by_tome):
+    """For each row, a find string unique in its section's current text and its
+    replacement; edits in one section are applied in row order."""
+    cur, applied = {}, collections.defaultdict(list)
+    for r in rows:
+        r["find"], r["replace"] = "", ""
+        if not r.get("edit"):
+            r["status"] = r["status"] or "check: no edit could be made"
+            continue
+        sid, o0, o1, new = r["edit"]
+        vn = vn_by_tome[r["tome"]]
+        if sid not in cur:
+            cur[sid] = vn.sections[sid]["text"]
+        clash = [x for x in applied[sid] if x[0] < o1 and o0 < x[1] or (o0 == o1 and x[0] <= o0 < x[1])]
+        if clash:
+            r["status"] = (r["status"] + "; " if r["status"] else "") + "check: overlaps an earlier edit in this section"
+            continue
+        shift = sum(x[2] for x in applied[sid] if x[1] <= o0)
+        t = cur[sid]
+        a, b = o0 + shift, o1 + shift
+        # whole words, then at least one word each side, then more until unique
+        while a > 0 and not t[a - 1].isspace():
+            a -= 1
+        while b < len(t) and not t[b].isspace():
+            b += 1
+
+        def grow_left(a):
+            while a > 0 and t[a - 1].isspace():
+                a -= 1
+            while a > 0 and not t[a - 1].isspace():
+                a -= 1
+            return a
+
+        def grow_right(b):
+            while b < len(t) and t[b].isspace():
+                b += 1
+            while b < len(t) and not t[b].isspace():
+                b += 1
+            return b
+        a, b = grow_left(a), grow_right(b)
+        side = 0
+        while count_occ(t, t[a:b]) > 1 and (a > 0 or b < len(t)):
+            if side % 2 == 0 and a > 0 or b >= len(t):
+                a = grow_left(a)
+            else:
+                b = grow_right(b)
+            side += 1
+        find = t[a:b]
+        rep = t[a:o0 + shift] + new + t[o1 + shift:b]
+        r["find"], r["replace"] = find, rep
+        cur[sid] = t[:o0 + shift] + new + t[o1 + shift:]
+        applied[sid].append((o0, o1, len(new) - (o1 - o0)))
+
+
+# ---------------- self-test ----------------
+
+KNOWN = [  # (location prefix, VN reads, should read, phrase in the right VN section, kind)
+    ("(pdf p. 200), right column", "videlicet", "scilicet", "alios gradus, videlicet vegetativum", None),
+    ("(pdf p. 200), right column", "NIHILMINUS", "NIHILOMINUS", "NIHILMINUS ASSERENDUM EST", None),
+    ("(pdf p. 200), left column", "intrinsice", "intrinsece", "formae intrinsice et per se", None),
+    ("(pdf p. 113), left column, line 10", "Febifecaxis", "Febiferaxis", "Febifecaxis obit terras", None),
+    ("(pdf p. 113), left column, line 15", "Febifecaxis", "Febiferaxis", "Febifecaxis* habet quinque", None),
+    ("(pdf p. 113), left column, line 10", "spherámque", "spheramque", "terras spherámque", None),
+    ("(pdf p. 496), right column", None, "comitatur ipsam naturam ubicumque", "convertentiam, quandoque sit", "missing line"),
+    ("(pdf p. 55), left column", "cuando", "quando", "cuando considerantur", None),
+]
+PLACEMENT_ONLY = {"t2-p0025-L-08", "t2-p0026-L-46", "t2-p0026-R-42"}
+
+
+def section_with(vn_by_tome, phrase):
+    hits = [(t, sid) for t, vn in vn_by_tome.items() for sid, s in vn.sections.items() if phrase in s["text"]]
+    return hits
+
+
+def self_test(rows, misprints, vn_by_tome):
+    fails = []
+    for loc, vr, sr, phrase, kind in KNOWN:
+        secs = section_with(vn_by_tome, phrase)
+        m = [r for r in rows if loc in r["print_location"] and sr in r["should_read"]
+             and (vr is None or vr in r["vn_reads"]) and (kind is None or r["kind"] == kind)]
+        if not m:
+            fails.append(f"known correction missing: {loc} {vr} -> {sr}")
+        elif len(secs) != 1:
+            fails.append(f"phrase {phrase!r} is in {len(secs)} VN sections, cannot check the section")
+        elif m[0]["vn_section"] != secs[0][1]:
+            fails.append(f"{loc} {vr}: section {m[0]['vn_section']}, phrase is in {secs[0][1]}")
+    if [r for r in rows if "(pdf p. 178), right column" in r["print_location"] and "continua" in r["vn_reads"]]:
+        fails.append("com-tinua (t2 p. 178) is in the ledger")
+    if not [r for r in misprints if "(pdf p. 178), right column" in r["print_location"] and "continua" in r["vn_reads"]]:
+        fails.append("com-tinua (t2 p. 178) is not in the misprint list")
+    bad = [r for r in rows if set(r["lines"]) & PLACEMENT_ONLY]
+    if bad:
+        fails.append(f"{len(bad)} rows from the t2 pp. 25-26 placement rulings: " + "; ".join(f"{r['vn_reads']}->{r['should_read']}" for r in bad))
+    # no row whose only difference is VN's conventions
+    conv = 0
+    for r in rows:
+        a = [key(u) for u in UNIT.findall(vnconv(r["vn_reads"]).replace("*", ""))]
+        b = [key(u) for u in UNIT.findall(vnconv(r["should_read"]))]
+        if a == b and (r["kind"] != "punctuation" or punct(r["vn_reads"]) == punct(r["should_read"])):
+            conv += 1
+            fails.append(f"row {r['n']} differs only by VN's conventions: {r['vn_reads']!r} / {r['should_read']!r}")
+    # apply every edit to a copy of VN's text, in order
+    texts = {}
+    for t, vn in vn_by_tome.items():
+        for sid, s in vn.sections.items():
+            texts[(s["file"], sid)] = s["text"]
+    applied, failed = 0, []
+    for r in rows:
+        if not r["find"]:
+            failed.append((r["n"], "no find string", r["status"]))
+            continue
+        k = (r["vn_file"], r["vn_section"])
+        t = texts[k]
+        c = count_occ(t, r["find"])
+        if c != 1:
+            failed.append((r["n"], f"find occurs {c} times", r["find"]))
+            continue
+        texts[k] = t.replace(r["find"], r["replace"], 1)
+        applied += 1
+    return fails, conv, applied, failed
+
+
+# ---------------- main ----------------
+
+def main():
+    stats = collections.Counter()
+    files = sorted({p for g in RULING_GLOBS for p in RULINGS.glob(g)})
+    files = [p for p in files if not p.name.startswith(("gt-", "machine-agreed-", "sample-30"))]
+
+    def tier(p):
+        return 3 if p.stem.endswith("-rerule") else 2 if p.stem.endswith("-flags") else 1
+    ruled = {}
+    print("rulings files read:")
+    for p in sorted(files, key=lambda p: (tier(p), p.name)):
+        d = json.loads(p.read_text())
+        c = collections.Counter(v.get("verdict") for v in d.values())
+        print(f"  {p.name}: {len(d)} ids ({dict(c)})")
+        for lid, v in d.items():
+            if v.get("verdict") != "accept":
+                stats["flag verdicts skipped (not a ruling)"] += 1
+                continue
+            old = ruled.get(lid)
+            if old and old["tier"] == tier(p) and old["detail"] != v["detail"]:
+                print(f"  WARNING {lid}: {old['file']} and {p.name} rule it differently; keeping {p.name}")
+            ruled[lid] = {"detail": v["detail"], "file": p.name, "tier": tier(p)}
+    if not files or not ruled:
+        print(f"no rulings read from {RULINGS}", file=sys.stderr)
+        return 1
+    for lid, (detail, src) in EXTRA.items():
+        ruled.setdefault(lid, {"detail": detail, "file": src, "tier": 0})
+    print(f"ids ruled (accept, after overrides): {len(ruled)} (+{len(EXTRA)} from HANDOFF-JST.md)")
+
+    recs = [json.loads(l) for l in open(MACHINE, encoding="utf-8")]
+    print(f"machine verdicts: {MACHINE.name}: {len(recs)} records")
+    for f in MACHINE_MORE:
+        more = [dict(json.loads(l), source=f.name) for l in open(f, encoding="utf-8")]
+        print(f"machine verdicts: {f.name}: {len(more)} records")
+        recs += more
+    by_tome = load_lines()
+    L = Ledger()
+    vn_by_tome, mapped = {}, {}
+    unmapped_ruled = []
+    for tome in ("t1", "t2", "t3"):
+        vn_by_tome[tome] = VN(tome)
+        mapped[tome] = map_lines(by_tome[tome], vn_by_tome[tome], stats)
+        unmapped_ruled += [ln["id"] for ln in mapped[tome] if ln["id"] in ruled and ln["unmapped"]]
+    words = Words(vn_by_tome)
+    reiser_pages()
+    for lid in list(ruled):
+        why = EXCLUDE_PAGES.get(tuple(lid.split("-")[:2]))
+        if why:
+            stats[f"skip: ruled line on an excluded page ({why})"] += 1
+            del ruled[lid]
+    recs_kept = []
+    for r in recs:
+        why = EXCLUDE_PAGES.get(tuple(r["id"].split("-")[:2]))
+        if why:
+            stats[f"skip machine: excluded page ({why})"] += 1
+        else:
+            recs_kept.append(r)
+    for tome in ("t1", "t2", "t3"):
+        vn, lines = vn_by_tome[tome], mapped[tome]
+        ids = {ln["id"] for ln in lines}
+        r_t = {k: v for k, v in ruled.items() if k in ids}
+        stats[f"ruled lines in {tome}"] = len(r_t)
+        compare_tome(tome, vn, lines, r_t, words, L, stats)
+        machine(tome, vn, lines, r_t, words, L, stats, [r for r in recs_kept if r["id"].startswith(tome + "-")])
+    notes(vn_by_tome, L, stats)
+    # ruled lines whose card showed VN words differing from John's line, yet no row and
+    # no misprint came of them: the line builder placed VN's words wrongly (or split a
+    # word wrongly at the line's end), VN's text is right
+    hit = {l for r in L.rows + L.misprints for l in r["lines"]}
+    placed = 0
+    for tome in ("t1", "t2", "t3"):
+        for ln in mapped[tome]:
+            if ln["id"] in ruled and ln["id"] not in hit:
+                a = [C.fold(w) for w in ln["vn"] if C.fold(w)]
+                b = [C.fold(w) for w in ruled[ln["id"]]["detail"].split() if C.fold(w)]
+                placed += a != b
+    stats["ruled lines whose card differed only by the line builder's placement"] = placed
+    missing = [k for k in ruled if not any(k in {l["id"] for l in by_tome[t]} for t in by_tome)]
+    if missing:
+        print(f"ruled ids not in lines.jsonl: {missing}")
+
+    # VN's editor already notes some of the print's misprints ("the print reads X; read Y"):
+    # where a row is one of those, VN is right and the row belongs in the misprint list
+    noted = 0
+    for r in list(L.rows):
+        text = vn_by_tome[r["tome"]].sections[r["vn_section"]]["text"]
+        for m in re.finditer(r"the print reads ([^;\]]+); read ([^\]]+?)\.?\]", text):
+            pr, vr = C.fold(m.group(1)), C.fold(m.group(2))
+            if pr and vr and pr in C.fold(r["should_read"]) and vr in C.fold(r["vn_reads"]):
+                L.rows.remove(r)
+                r["status"] = f"VN's note: the print reads {m.group(1)}; read {m.group(2)}"
+                L.misprints.append(r); noted += 1
+                break
+    stats["skip: misprint VN's own note already records (misprint list)"] = noted
+    rows = sorted(L.rows, key=lambda r: (r["sort"][0], r["sort"][1], r["sort"][2], r["sort"][3], r["sort"][4]))
+    for n, r in enumerate(rows, 1):
+        r["n"] = n
+    find_replace(rows, vn_by_tome)
+    mis = sorted(L.misprints, key=lambda r: r["sort"])
+    for n, r in enumerate(mis, 1):
+        r["n"] = n
+        r["find"] = r["replace"] = ""
+
+    OUT.mkdir(parents=True, exist_ok=True)
+    for path, rs in ((OUT / "vn-corrections.tsv", rows), (OUT / "vn-emended-misprints.tsv", mis)):
+        with open(path, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_MINIMAL)
+            w.writerow(COLS)
+            for r in rs:
+                w.writerow([str(r.get(c, "")).replace("\t", " ").replace("\n", "\\n") for c in COLS])
+    (OUT / "vn-corrections.json").write_text(json.dumps(
+        [{"file": r["vn_file"], "section_id": r["vn_section"], "find": r["find"], "replace": r["replace"],
+          "print_location": r["print_location"], "basis": r["basis"], "status": r["status"]} for r in rows],
+        ensure_ascii=False, indent=1) + "\n")
+
+    # ---- report ----
+    print(f"lines in lines.jsonl: {sum(len(v) for v in by_tome.values())}; "
+          f"with a VN piece that could not be mapped: {stats['lines with an unmapped VN piece']} "
+          f"({stats['pieces unmapped']} pieces)")
+    print(f"ruled lines with an unmapped VN piece: {len(unmapped_ruled)} {unmapped_ruled[:10]}")
+    print(f"ruled lines with no VN words near them: {stats['ruled lines with no VN words near them']} {stats.get('_unplaced', [])[:10]}")
+    print("ledger rows by basis and kind:")
+    for (b, k), n in sorted(collections.Counter((r["basis"], r["kind"]) for r in rows).items()):
+        print(f"  {n:5d}  {b} / {k}")
+    print(f"  {len(rows):5d}  total; with a check status: {sum(1 for r in rows if r['status'])}")
+    print(f"misprint list rows: {len(mis)}")
+    print("skipped, by reason:")
+    for k, n in sorted(stats.items()):
+        if k.startswith(("skip", "flag", "machine", "ruled lines whose")) and not k.startswith("_"):
+            print(f"  {n:6d}  {k}")
+    for k in ("_overlap", "_machine_unfound", "_machine_unplaced"):
+        if stats.get(k):
+            print(f"{k[1:]}: {len(stats[k])}; first: {stats[k][:5]}")
+
+    fails, conv, applied, failed = self_test(rows, mis, vn_by_tome)
+    print(f"self-test: rows differing only by VN's conventions: {conv}")
+    print(f"self-test: edits applied cleanly to a copy of VN: {applied} of {len(rows)}")
+    for f in failed[:30]:
+        print(f"  edit not applied: row {f[0]}: {f[1]}: {f[2]!r}")
+    for f in fails:
+        print(f"SELF-TEST FAIL: {f}")
+    if fails or failed:
+        return 1
+    print("self-test passed")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
