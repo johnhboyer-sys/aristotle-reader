@@ -230,8 +230,67 @@ def load_lines():
                 rows = [r]
             for r in rows:
                 by_tome[r["tome"]].append({"id": r["id"], "page": r["page"], "col": r["col"], "line": r["line"],
-                                           "vn": [w for w, _ in r["vn"]], "ocr": [w for w, _ in r["ocr"]]})
+                                           "vn": [w for w, _ in r["vn"]], "ocr": [w for w, _ in r["ocr"]],
+                                           "_vnb": r["vn"], "_kind": r.get("kind", "body"), "_fw": pg in fw})
     return by_tome
+
+
+def apply_hang(by_tome, ruled_text):
+    """Move VN's words for an unread column-foot line (see hang_split) onto a line of
+    their own after the column's last line.  The printed line's words are John's
+    reading where ruled, else kraken's.  Returns the ids whose line-end word is split
+    with a hyphen and does not begin VN's word: its other half is on the unread line,
+    so neither half can be compared; the caller sets their rulings aside."""
+    unsure = set()
+    for tome, lines in by_tome.items():
+        last = {}
+        for i, ln in enumerate(lines):
+            k = (ln["page"], ln["col"])
+            if ln["_kind"] == "body" and not ln["_fw"] and (k not in last or ln["line"] > lines[last[k]]["line"]):
+                last[k] = i
+        for i in sorted(last.values(), reverse=True):
+            ln = lines[i]
+            pw = (ruled_text[ln["id"]].split() if ln["id"] in ruled_text else
+                  SEEN[ln["id"]].split() if ln["id"] in SEEN else ln["ocr"])
+            keep, rest, sure = hang_split(ln["_vnb"], pw)
+            if rest:
+                ln["vn"] = keep
+                if not sure:
+                    unsure.add(ln["id"])
+                lines.insert(i + 1, {"id": ln["id"] + "+hang", "page": ln["page"], "col": ln["col"],
+                                     "line": ln["line"] + 0.5, "vn": rest[1:], "ocr": [w for w in rest if w]})
+        for ln in lines:
+            for k in ("_vnb", "_kind", "_fw"):
+                ln.pop(k, None)
+    return unsure
+
+
+def hang_split(vnb, pw):
+    """A column's last line whose VN words run on past the ink: Tesseract boxed no line
+    for the column's last printed line, so VN's words for it sit here with no box.
+    `pw` is the printed line's words.  VN's unboxed words up to the printed line's
+    word count stay (the box can miss the line's own last word); at least two more
+    must hang, or nothing moves.  Returns (VN words for this line, [stem rest,
+    *hanging words], sure).  The stem rest ends a word VN gives whole where the print
+    breaks it at the line's end, so the unread line's print starts with it and the
+    hyphen joins as usual; when the print's half does not begin VN's word, sure is
+    False and the rest is left empty."""
+    words = [w for w, _ in vnb]
+    k = len(vnb)
+    while k and vnb[k - 1][1] is None:
+        k -= 1
+    k = max(k, min(len(pw), len(words)))
+    if len(words) - k < 2:
+        return words, [], True
+    rest, sure = "", True
+    if pw and pw[-1].endswith(("-", "¬")) and k:
+        stem = pw[-1][:-1]
+        if words[k - 1].startswith(stem) and len(words[k - 1]) > len(stem):
+            rest = words[k - 1][len(stem):].lstrip("-¬")
+        elif words[k - 1].rstrip(".,;:") != stem:
+            sure = False
+    return words[:k], [rest] + words[k:], sure
+
 
 
 def map_lines(lines, vn, stats):
@@ -1114,6 +1173,14 @@ def section_with(vn_by_tome, phrase):
 
 
 def self_test(rows, misprints, vn_by_tome):
+    vnb = [["a", [1]], ["continetur", [2]], ["in", None], ["materia", None]]
+    assert hang_split(vnb, ["a", "contine-"]) == (["a", "continetur"], ["tur", "in", "materia"], True)
+    assert hang_split(vnb, ["a", "continetur"]) == (["a", "continetur"], ["", "in", "materia"], True)
+    assert hang_split(vnb, ["a", "continea-"]) == (["a", "continetur"], ["", "in", "materia"], False)
+    assert hang_split([["a", [1]], ["b", None]], ["a"]) == (["a", "b"], [], True)
+    # the box missed the line's own last word: it stays, the next two hang
+    assert hang_split([["de", [1]], ["explanaverat.", None], ["TERTIA", None], ["SPECIES.", None]],
+                      ["de", "explicaverat."]) == (["de", "explanaverat."], ["", "TERTIA", "SPECIES."], True)
     fails = []
     for loc, vr, sr, phrase, kind in KNOWN:
         secs = section_with(vn_by_tome, phrase)
@@ -1198,6 +1265,12 @@ def main():
         print(f"machine verdicts: {f.name}: {len(more)} records")
         recs += more
     by_tome = load_lines()
+    unsure = apply_hang(by_tome, {k: v["detail"] for k, v in ruled.items()})
+    for lid in unsure:
+        if ruled.pop(lid, None):
+            stats["skip: split word at a column's foot, other half on an unread line (foot read)"] += 1
+    stats["skip machine: split word at a column's foot, other half on an unread line"] += sum(r["id"] in unsure for r in recs)
+    recs = [r for r in recs if r["id"] not in unsure]
     L = Ledger()
     vn_by_tome, mapped = {}, {}
     unmapped_ruled = []
