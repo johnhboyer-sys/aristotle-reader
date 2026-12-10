@@ -166,7 +166,8 @@ def with_extra(body_ids, extra):
     order, which never changes) with the unread lines put in after the line above them
     ("<id>+uN") or before the line below ("<id>+tN").  Returns [(id, extra record or None,
     line number)]: a body line keeps its index; unread lines take tenths between their
-    neighbours (9.1, 9.2 after line 9; 3.8, 3.9 before line 4), so no two share a number."""
+    neighbours (9.1, 9.2 after line 9; 3.8, 3.9 before line 4), so no two share a number;
+    a gap of ten or more (index pages: t3 pdf p. 475 L has 11) takes hundredths."""
     after = collections.defaultdict(list); before = collections.defaultdict(list)
     for r in sorted(extra, key=lambda r: r["box"][1]):
         a, mark = r["id"].rsplit("+", 1)
@@ -174,11 +175,12 @@ def with_extra(body_ids, extra):
     out = []
     for li, lk in enumerate(body_ids):
         b = before.pop(lk, []); a = after.pop(lk, [])
-        if len(a) > 9 or len(b) > 9:
-            raise SystemExit(f"{lk}: more than nine unread lines in one gap")
-        out += [(r["id"], r, round(li - (len(b) - n) / 10, 1)) for n, r in enumerate(b)]
+        if len(a) > 99 or len(b) > 99:
+            raise SystemExit(f"{lk}: more than 99 unread lines in one gap")
+        sb, sa = (10 if len(b) <= 9 else 100), (10 if len(a) <= 9 else 100)
+        out += [(r["id"], r, round(li - (len(b) - n) / sb, 2)) for n, r in enumerate(b)]
         out.append((lk, None, li))
-        out += [(r["id"], r, round(li + (n + 1) / 10, 1)) for n, r in enumerate(a)]
+        out += [(r["id"], r, round(li + (n + 1) / sa, 2)) for n, r in enumerate(a)]
     if after or before:
         raise SystemExit(f"unread lines whose neighbour is not a body line: {sorted(after) + sorted(before)}")
     return out
@@ -419,7 +421,7 @@ def main():
         ex = collections.defaultdict(list)
         if a.extra:
             for r in map(json.loads, open(a.extra, encoding="utf-8")):
-                if r["tome"] == tome and r["text"].strip() and not r.get("note"):
+                if r["tome"] == tome and r["text"].strip() and not r.get("note") and not r.get("low"):
                     ex[(r["page"], r["col"])].append(r)
         ocr, pages, lines_out = ocr_tokens(Path(a.ocr_dir), tome, kr, ex)
         va, ob = [t[0] for t in vn], [t["f"] for t in ocr]

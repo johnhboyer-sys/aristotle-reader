@@ -9,12 +9,50 @@ Run it with the kraken environment's python.  Boxes get the training crops' marg
 Tesseract line, the line below plus "+tN"; Tesseract's own ids never change, so every
 ruling keyed on them still holds.  Pages already in OUT are skipped, so a stopped run
 resumes.
+
+blla's boxes run about 1.5 times the height of Tesseract's (they take in the line above's
+descenders), and the model, trained on Tesseract's boxes, misreads them: in a sample of 30
+body lines read from blla's boxes, 10 had slips and 1 clean line came out as garbage.  So
+each box is first fitted to the column's median Tesseract line height (from
+cmp-kraken/lines-tesseract.jsonl): the band of that height inside the box (or just past
+it) that holds the most ink.  The fitted box is recorded as "rbox"; "box" stays blla's.
 """
 import argparse, collections, json, re, subprocess, sys, tempfile
 from pathlib import Path
 
 PAD_Y, PAD_X = 6, 10
+LOW = 0.9
 SCAN = Path("sources/john-of-st-thomas-vetera-novis/scan")
+TESS_LINES = Path("sources/john-of-st-thomas-vetera-novis/scan/work/cmp-kraken/lines-tesseract.jsonl")
+
+
+def line_heights(path=TESS_LINES):
+    """Median Tesseract line-box height per (tome, page, col), and per tome as a fallback."""
+    import statistics
+    per, tome = collections.defaultdict(list), collections.defaultdict(list)
+    for l in open(path, encoding="utf-8"):
+        d = json.loads(l)
+        if d.get("lbox"):
+            h = d["lbox"][3] - d["lbox"][1]
+            per[(d["tome"], d["page"], d["col"])].append(h)
+            tome[d["tome"]].append(h)
+    return ({k: statistics.median(v) for k, v in per.items()},
+            {k: statistics.median(v) for k, v in tome.items()})
+
+
+def fit(rows, box, h):
+    """The band of height h with the most ink.  rows[y] = dark pixels in row y across the
+    box's width (whole image height).  The band's top may start at most 2 px above the box
+    (blla's box catches the line above, never the line's own top: allowed to rise h/2, the
+    band jumped to the line above on short lines such as "mini.") and its foot may run h/4
+    past the box's."""
+    h = int(round(h))
+    x0, y0, x1, y1 = box
+    if y1 - y0 <= h:
+        return list(box)
+    lo, hi = max(0, y0 - 2), min(len(rows) - h, y1 + h // 4 - h)
+    best = max(range(lo, hi + 1), key=lambda t: (sum(rows[t:t + h]), -abs(t + h / 2 - (y0 + y1) / 2)))
+    return [x0, best, x1, best + h]
 
 
 def ids(recs):
@@ -37,7 +75,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("model"); ap.add_argument("unread"); ap.add_argument("out")
     ap.add_argument("--device", default="cpu")
+    ap.add_argument("--no-fit", action="store_true", help="read blla's boxes as they are")
     a = ap.parse_args()
+    heights, tome_h = line_heights()
     by_page = collections.defaultdict(list)
     for l in open(a.unread, encoding="utf-8"):
         r = json.loads(l)
@@ -59,8 +99,20 @@ def main():
             png = sorted(Path(td).glob("i-*.png"), key=lambda p: p.stat().st_size)[-1]
             im = Image.open(png); im.load()
         recs = ids(by_page[(tome, page)])
+        gray = im.convert("L")
+        rbox = {}
+        for i, r in recs:
+            b = r["box"]
+            if a.no_fit:
+                rbox[i] = list(b)
+                continue
+            strip = gray.crop((b[0], 0, b[2], gray.height)).point(lambda v: 255 if v < 128 else 0)
+            w = strip.width
+            data = strip.tobytes()
+            rows = [data[y * w:(y + 1) * w].count(255) for y in range(strip.height)]
+            rbox[i] = fit(rows, b, heights.get((tome, page, r["col"]), tome_h[tome]))
         boxes = [(i, (max(0, b[0] - PAD_X), max(0, b[1] - PAD_Y), min(im.width, b[2] + PAD_X), min(im.height, b[3] + PAD_Y)))
-                 for i, b in ((i, r["box"]) for i, r in recs)]
+                 for i, b in ((i, rbox[i]) for i, r in recs)]
         seg = Segmentation(type="bbox", imagename=str(png), text_direction="horizontal-lr", script_detection=False,
                            lines=[BBoxLine(id=i, bbox=b) for i, b in boxes])
         rows = []
@@ -70,10 +122,15 @@ def main():
             # compare_vn_ocr.is_note tells one; a line above the column's first that reads like a
             # running head (capitals, numbers, stops) is no body line either
             note = bool(re.match(r"^\W?[\dIl]{1,2}\)", p.prediction.strip()))
+            # the printer's signature at a sheet's first page ("27. — IO. A S. THOMA, Cursus Phil., II.")
+            note = note or bool(re.search(r"THOMA,? Cursus", p.prediction))
             letters = [c for c in p.prediction if c.isalpha()]
             if "+t" in i and (not letters or sum(c.isupper() for c in letters) > 0.8 * len(letters)):
                 note = True
-            rows.append({**r, "id": i, "text": p.prediction, "conf": round(conf, 4), "note": note})
+            # under 0.9 the reads are mostly garble (bold footnote type, faint gap lines, rules):
+            # "low" keeps them out of compare_vn_ocr --extra, like notes
+            rows.append({**r, "id": i, "rbox": rbox[i], "text": p.prediction, "conf": round(conf, 4), "note": note,
+                         "low": conf < LOW})
         with open(a.out, "a", encoding="utf-8") as f:
             f.write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rows))
         if n % 25 == 0:
@@ -87,6 +144,22 @@ if __name__ == "__main__":
                                   {"col": "L", "box": [0, 30, 9, 40], "above": "a", "below": "b"},
                                   {"col": "L", "box": [0, 5, 9, 15], "above": None, "below": "c"}])]
         assert got == ["c+t1", "a+u1", "a+u2"], got
+        # a box of height 30 over rows 100-129 whose own line's ink is rows 112-129, with
+        # a few descender pixels of the line above at 100-104: the 18-row band is 112-129
+        rows = [0] * 200
+        for y in range(100, 105): rows[y] = 3
+        for y in range(112, 130): rows[y] = 40
+        assert fit(rows, [0, 100, 50, 130], 18) == [0, 112, 50, 130], fit(rows, [0, 100, 50, 130], 18)
+        # a short line ("mini.") whose box holds more of the line above's ink than its own:
+        # the band must not rise above the box
+        # (with the old h/2 rise the band went to 87-104, the line above)
+        rows = [0] * 200
+        for y in range(78, 96): rows[y] = 40
+        for y in range(96, 101): rows[y] = 3
+        for y in range(112, 130): rows[y] = 8
+        assert fit(rows, [0, 96, 50, 130], 18) == [0, 112, 50, 130], fit(rows, [0, 96, 50, 130], 18)
+        # a box already as short as the line is kept
+        assert fit(rows, [0, 112, 50, 128], 18) == [0, 112, 50, 128]
         print("selftest ok")
     else:
         main()

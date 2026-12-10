@@ -4178,6 +4178,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 10993,
+  "find": "idem, in qua conveniunt",
+  "replace": "idem, in quantum dicit unicam naturam, in qua conveniunt",
+  "print_location": "t1 p. 449 (pdf p. 492), right column, line 39",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (naturam)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 10993,
   "find": "differentia quorundam animalium,",
   "replace": "differentia quorumdam animalium,",
   "print_location": "t1 p. 450 (pdf p. 493), left column, line 20",
@@ -9650,6 +9659,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11318,
+  "find": "naturalis) continetur in",
+  "replace": "naturalis) contineatur in",
+  "print_location": "t2 p. 83 (pdf p. 103), right column, line 44",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11318,
   "find": "agetur art. seq. Et",
   "replace": "agetur seq. art. Et",
   "print_location": "t2 p. 85 (pdf p. 105), right column, line 21",
@@ -11027,8 +11045,8 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11347,
-  "find": "causare, ut duae manus",
-  "replace": "causare, ut cum agens repatitur a passo, ut duae manus",
+  "find": "aliquid causare, ut duae",
+  "replace": "aliquid causare, ut cum agens repatitur a passo, ut duae",
   "print_location": "t2 p. 209 (pdf p. 229), right column, line 44",
   "basis": "John, ruled against the print",
   "status": "check: includes kraken's reading of a line John did not rule (cum agens)"
@@ -11099,8 +11117,8 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11347,
-  "find": "in rationem causandi proprium",
-  "replace": "in rationem causandi, transeat. Sed hoc modo non se habent materia et forma, quia forma licet det esse materiae, non tamen illi dat ipsam potentialitatem vel rationem recipiendi aut modum causandi proprium",
+  "find": "rationem causandi proprium materiae,",
+  "replace": "rationem causandi, transeat. Sed hoc modo non se habent materia et forma, quia forma licet det esse materiae, non tamen illi dat ipsam potentialitatem vel rationem recipiendi aut modum causandi proprium materiae,",
   "print_location": "t2 p. 212 (pdf p. 232), right column, lines 2–6",
   "basis": "John, ruled against the print",
   "status": ""
@@ -17695,15 +17713,6 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 53377,
-  "find": "et insignabiles sunt.",
-  "replace": "et indesignabiles sunt.",
-  "print_location": "t2 p. 747 (pdf p. 772), right column, line 1",
-  "basis": "machine: three readers against VN, spot-checked",
-  "status": "check: neither reading is in the word lists"
- },
- {
-  "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53378,
   "find": "in caelo; tunc",
   "replace": "in coelo; tunc",
@@ -19145,15 +19154,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53234,
-  "find": "oculis adscendunt species",
-  "replace": "oculis ascendunt species",
-  "print_location": "t3 p. 134 (pdf p. 150), right column, line 1",
-  "basis": "machine: kraken and Opus against VN, after the ink check (not spot-checked)",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 53234,
   "find": "in caelo oculi",
   "replace": "in coelo oculi",
   "print_location": "t3 p. 139 (pdf p. 155), right column, line 39",
@@ -19166,15 +19166,6 @@
   "find": "ad caelum, pervenire",
   "replace": "ad coelum, pervenire",
   "print_location": "t3 p. 142 (pdf p. 158), left column, line 3",
-  "basis": "machine: ink check, kraken and Opus read cœl- where VN has cael- (John's rule: caelum for the print's cœlum is a VN error)",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 53235,
-  "find": "ut caelum. Nam",
-  "replace": "ut coelum. Nam",
-  "print_location": "t3 p. 142 (pdf p. 158), right column, line 1",
   "basis": "machine: ink check, kraken and Opus read cœl- where VN has cael- (John's rule: caelum for the print's cœlum is a VN error)",
   "status": ""
  },
