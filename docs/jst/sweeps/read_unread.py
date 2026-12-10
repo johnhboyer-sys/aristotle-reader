@@ -66,8 +66,13 @@ def main():
         rows = []
         for (i, r), p in zip(recs, net.predict(im, seg, cfg)):
             conf = sum(p.confidences) / len(p.confidences) if p.confidences else 0.0
-            # a numbered footnote ("1) c. 14. (1029 a 23)") that slipped past find_unread
-            note = bool(re.match(r"^\W{0,2}\d{0,2}\)\s", p.prediction))
+            # a numbered footnote ("1) c. 14. (1029 a 23)") that slipped past find_unread, as
+            # compare_vn_ocr.is_note tells one; a line above the column's first that reads like a
+            # running head (capitals, numbers, stops) is no body line either
+            note = bool(re.match(r"^\W?[\dIl]{1,2}\)", p.prediction.strip()))
+            letters = [c for c in p.prediction if c.isalpha()]
+            if "+t" in i and (not letters or sum(c.isupper() for c in letters) > 0.8 * len(letters)):
+                note = True
             rows.append({**r, "id": i, "text": p.prediction, "conf": round(conf, 4), "note": note})
         with open(a.out, "a", encoding="utf-8") as f:
             f.write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rows))

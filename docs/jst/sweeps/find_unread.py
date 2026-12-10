@@ -10,7 +10,8 @@ cut at the gutter (blla joins the two columns' lines at one height) and kept whe
 its column,
   - it overlaps no Tesseract line in height (half the smaller box) and sits mostly
     inside the column's width (x overlap at least half the box);
-  - it lies below the column's first body line (running heads above are not body);
+  - it lies no more than 1.3 line spacings above the column's first body line (a missed
+    first line; read_unread.py marks one that reads like a running head);
     below the last, only lines that follow on at under 1.45 line spacings each count
     (the footnotes start after a wider gap, at the rule);
   - it is not in small type: at least 0.7 of the median height of the blla boxes that
@@ -45,21 +46,46 @@ def x_inside(b, x0, x1):
     return max(0, min(b[2], x1) - max(b[0], x0)) >= 0.5 * (b[2] - b[0])
 
 
-def unread_on_page(K, T):
-    """K: blla boxes cut at the gutter, [(col, box)]; T: Tesseract body lines of the page.
+def merge(boxes):
+    """Boxes for one printed line (overlapping in height) as one, until none overlap."""
+    out = [list(b) for b in boxes]
+    joined = True
+    while joined:
+        joined = False
+        for i in range(len(out)):
+            for j in range(i + 1, len(out)):
+                if y_overlap(out[i], out[j]):
+                    a, b = out[i], out.pop(j)
+                    out[i] = [min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3])]
+                    joined = True
+                    break
+            if joined:
+                break
+    return out
+
+
+def unread_on_page(K, T, tome_step=30, tally=None):
+    """K: blla boxes cut at the gutter, [(col, box)]; T: Tesseract body lines of the page;
+    tome_step: the tome's median line spacing, for a column with under five lines.
     Returns [(col, box, above_id, below_id)]."""
+    tally = tally if tally is not None else collections.Counter()
     out = []
     for col in ("L", "R"):
         TC = sorted((d for d in T if d["col"] == col and d.get("lbox")), key=lambda d: d["lbox"][1])
         if not TC:
+            if any(c == col for c, _ in K):
+                tally["columns with blla lines and no Tesseract line (not examined)"] += 1
             continue
         KC = [b for c, b in K if c == col]
         x0, x1 = min(d["lbox"][0] for d in TC), max(d["lbox"][2] for d in TC)
         ys = [d["lbox"][1] for d in TC]
         steps = sorted(b - a for a, b in zip(ys, ys[1:]) if b > a)
-        step = steps[len(steps) // 2] if steps else 30
-        top, bottom = TC[0]["lbox"][1] - 0.5 * step, TC[-1]["lbox"][3] + 2 * step
+        # a short column's own spacing can be a gap's (unread_sides in build_ledger.py)
+        step = steps[len(steps) // 2] if len(steps) >= 4 else tome_step
+        top, bottom = TC[0]["lbox"][1] - 1.3 * step, TC[-1]["lbox"][3] + 2 * step
         matched = [b[3] - b[1] for b in KC if any(y_overlap(b, d["lbox"]) for d in TC)]
+        if not matched:
+            tally["columns where no blla box matches a Tesseract line (small-type test off)"] += 1
         hm = sorted(matched)[len(matched) // 2] if matched else 0
         keep = []
         for b in KC:
@@ -69,12 +95,8 @@ def unread_on_page(K, T):
                 continue
             if hm and b[3] - b[1] < 0.7 * hm:
                 continue
-            # blla can give one printed line two or three overlapping boxes: merge them
-            m = next((k for k in keep if y_overlap(b, k)), None)
-            if m:
-                m[:] = [min(m[0], b[0]), min(m[1], b[1]), max(m[2], b[2]), max(m[3], b[3])]
-            else:
-                keep.append(list(b))
+            keep.append(b)
+        keep = merge(keep)   # blla can give one printed line two or three overlapping boxes
         # below the last read line only lines that follow on at the column's spacing are
         # body; the footnotes start after a wider gap (the rule)
         foot_y, chained = TC[-1]["lbox"][1], []
@@ -102,6 +124,16 @@ def main(seg_dir, out_path):
             if "gutter" in r:
                 gut[(t, r["page"])] = r["gutter"]
     tally = collections.Counter()
+    tome_step = {}
+    for t in ("t1", "t2", "t3"):
+        st = []
+        for (tt, _), T in lines.items():
+            if tt != t:
+                continue
+            for c in ("L", "R"):
+                ys = sorted(d["lbox"][1] for d in T if d["col"] == c and d.get("lbox"))
+                st += [b - a for a, b in zip(ys, ys[1:]) if b > a]
+        tome_step[t] = sorted(st)[len(st) // 2] if st else 30
     with open(out_path, "w", encoding="utf-8") as f:
         for (tome, page), T in sorted(lines.items()):
             p = Path(seg_dir) / f"{tome}-{page:04d}.json"
@@ -116,7 +148,7 @@ def main(seg_dir, out_path):
                 tally["pages with no gutter"] += 1
                 continue
             tally["pages compared"] += 1
-            for col, b, above, below in unread_on_page(cut(boxes, gut[(tome, page)]), T):
+            for col, b, above, below in unread_on_page(cut(boxes, gut[(tome, page)]), T, tome_step[tome], tally):
                 f.write(json.dumps({"tome": tome, "page": page, "col": col, "box": b, "above": above, "below": below}) + "\n")
                 tally["unread lines"] += 1
     for k, v in tally.items():
@@ -136,6 +168,12 @@ def selftest():
     K += [("L", [500, 100 + 30 * 5, 800, 120 + 30 * 5])]          # outside the column's width
     K += [("L", [100, 104 + 30 * 5, 380, 126 + 30 * 5])]          # a second box for line 5: merged
     K += [("L", [380, 100 + 30 * 7 + 40, 395, 120 + 30 * 7 + 40])]  # a margin number: too narrow
+    assert merge([[0, 100, 9, 118], [0, 122, 9, 140], [0, 105, 9, 135]]) == [[0, 100, 9, 140]]
+    T2 = [{"id": "c-L-00", "col": "L", "lbox": [100, 100, 400, 120]}, {"id": "c-L-01", "col": "L", "lbox": [100, 130, 400, 150]},
+          {"id": "c-L-02", "col": "L", "lbox": [100, 190, 400, 210]}]
+    got2 = [(b[1], a, z) for _, b, a, z in unread_on_page([("L", [100, 70, 400, 90]), ("L", [100, 160, 400, 180]),
+                                                            ("L", [100, 240, 400, 260])], T2, tome_step=30)]
+    assert got2 == [(70, None, "c-L-00"), (160, "c-L-01", "c-L-02")], got2   # short column: the tome's spacing
     got = [(b[1], a, z) for _, b, a, z in unread_on_page(K, T)]
     assert got == [(250, "x-L-04", "x-L-06"), (400, "x-L-09", None)], got
     assert [b for _, b, _, _ in unread_on_page(K, T)][0] == [100, 250, 400, 276]

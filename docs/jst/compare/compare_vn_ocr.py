@@ -164,16 +164,21 @@ def kraken_words(text, bbox):
 def with_extra(body_ids, extra):
     """Reading order of a column: Tesseract's body lines (their ids, in Tesseract's
     order, which never changes) with the unread lines put in after the line above them
-    ("<id>+uN") or before the line below ("<id>+tN").  Returns [(id, extra record or None)]."""
+    ("<id>+uN") or before the line below ("<id>+tN").  Returns [(id, extra record or None,
+    line number)]: a body line keeps its index; unread lines take tenths between their
+    neighbours (9.1, 9.2 after line 9; 3.8, 3.9 before line 4), so no two share a number."""
     after = collections.defaultdict(list); before = collections.defaultdict(list)
     for r in sorted(extra, key=lambda r: r["box"][1]):
         a, mark = r["id"].rsplit("+", 1)
         (after if mark[0] == "u" else before)[a].append(r)
     out = []
-    for lk in body_ids:
-        out += [(r["id"], r) for r in before.pop(lk, [])]
-        out.append((lk, None))
-        out += [(r["id"], r) for r in after.pop(lk, [])]
+    for li, lk in enumerate(body_ids):
+        b = before.pop(lk, []); a = after.pop(lk, [])
+        if len(a) > 9 or len(b) > 9:
+            raise SystemExit(f"{lk}: more than nine unread lines in one gap")
+        out += [(r["id"], r, round(li - (len(b) - n) / 10, 1)) for n, r in enumerate(b)]
+        out.append((lk, None, li))
+        out += [(r["id"], r, round(li + (n + 1) / 10, 1)) for n, r in enumerate(a)]
     if after or before:
         raise SystemExit(f"unread lines whose neighbour is not a body line: {sorted(after) + sorted(before)}")
     return out
@@ -208,18 +213,16 @@ def ocr_tokens(ocr_dir: Path, tome: str, kraken: dict = None, extra: dict = None
             off = gx if side == "R" else 0
             ids = [f"{tome}-p{p:04d}-{side}-{li:02d}" for li in range(len(body))]
             order = with_extra(ids, (extra or {}).get((p, side), []))
-            for lk, xr in order:
+            for lk, xr, li in order:
                 if xr is not None:
                     # a printed line Tesseract never read (find_unread.py, read_unread.py): kraken's
-                    # text, its box shared out by letter count; line number half-way to its neighbour
+                    # text, its box shared out by letter count, in the column's own frame
                     b = xr["box"]
-                    anchor, mark = lk.rsplit("+", 1)
-                    li = int(anchor[-2:]) + (0.5 if mark[0] == "u" else -0.5)
-                    words = [(w, [wb[0] - off, wb[1], wb[2] - off, wb[3]]) for w, wb in kraken_words(xr["text"], b)]
+                    words = strip_gutter_numbers([(w, [wb[0] - off, wb[1], wb[2] - off, wb[3]])
+                                                  for w, wb in kraken_words(xr["text"], b)], side)
                     lbox = list(b)
                     kind = "unread"
                 else:
-                    li = int(lk[-2:])
                     ln = body[li]
                     page_info["lines"] += 1
                     src = kraken_words(kraken[lk], ln["bbox"]) if kraken is not None and lk in kraken else ln["words"]

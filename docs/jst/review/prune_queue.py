@@ -8,9 +8,8 @@ never touched.  Every other card first takes VN's words on its line afresh from
 cmp-kraken/lines.jsonl (a new line build can move them: find_unread.py's lines take the
 words VN had for them off the lines beside), and is then dropped when
   - footnote: the ledger takes its line for a footnote (the notes track reads those);
-  - heading:  its line is in capitals and VN's heading is not the reader's line (no word in
-              common) or is broken over the lines differently (one begins the other); a
-              line in capitals that differs inside ("NIHIL OMINUS") stays;
+  - heading:  its line is in capitals and VN and the print break the heading over two lines
+              at different words (the longer side's rest opens the other's next line);
   - same:     VN's line now reads as the card's reader does;
   - ledger:   the ledger's rows on the line already make VN read as the reader does;
   - split:    the only difference is where a word broken across the line end sits: the
@@ -39,22 +38,29 @@ def letters(s):
     return re.sub(r"[^\w]", "", s)
 
 
-def split_only(vn, rd, prev_vn, next_vn, next_rd):
-    """True when VN's line (vn) and the reader's (rd) differ only by a word broken at a line end."""
+def split_only(vn, rd, prev_vn, next_vn, next_rd, prev_rd=""):
+    """True when VN's line (vn) and the reader's (rd) differ only by where VN put a word
+    at the line's end or start; the print's neighbouring line (the reader's) must not have
+    the same letters too, or the print has them twice and VN once."""
     a, b = flat(vn), flat(rd)
     if a == b:
         return False
     nv, nr = letters(next_vn.split()[0]) if next_vn.split() else "", letters(next_rd.split()[0]) if next_rd.split() else ""
     pv = letters(prev_vn.split()[-1]) if prev_vn.split() else ""
-    # the reader's first half, VN's whole word on the next line
-    if b.startswith(a) and rd.rstrip().endswith("-") and len(letters(b[len(a):])) >= 2 and nv.startswith(letters(b[len(a):])):
+    pr = letters(flat(prev_rd).split()[-1]) if prev_rd.split() else ""
+    # the reader's first half, VN's whole word on the next line (and the print's next line has only the rest)
+    rest = letters(b[len(a):])
+    if b.startswith(a) and rd.rstrip().endswith("-") and len(rest) >= 2 and nv.startswith(rest) and not nr.startswith(rest):
         return True
     # VN's whole word on this line, the reader's first half; the print's next line starts with the rest
+    rest = letters(a[len(b):])
     if a.startswith(b) and rd.rstrip().endswith("-") and not a[len(b):].startswith(" ") \
-            and len(letters(a[len(b):])) >= 2 and nr.startswith(letters(a[len(b):])):
+            and len(rest) >= 2 and nr.startswith(rest) and not nv.startswith(rest):
         return True
-    # the same at the line's start: the reader's second half, VN's whole word on the line before
-    if b.endswith(a) and len(letters(b[: len(b) - len(a)])) >= 2 and pv.endswith(letters(b[: len(b) - len(a)])):
+    # at the line's start: the reader has letters VN put at the end of the line before
+    # ("tur" of educatur, or a whole word), and the print's line before does not end with them
+    head = letters(b[: len(b) - len(a)])
+    if b.endswith(a) and len(head) >= 2 and pv.endswith(head) and not pr.endswith(head):
         return True
     return False
 
@@ -74,6 +80,19 @@ def fresh_page(page_lines):
             ents.append({**l, "base": LR.guillemets(" ".join(w for w, _ in kept)), "_boxes": [b for _, b in kept]})
     LR.number_notes(ents)
     return {e["id"]: (e["vn"], e["base"], e["_boxes"]) for e in ents}
+
+
+def heading_broken(base, rd, next_rd, next_vn):
+    """A heading in capitals that VN and the print break over two lines at different words:
+    the longer side's rest opens the other side's next line ("SUMMA TEXTUS LIBRI PRIMI" |
+    "PHYSICORUM ARISTOTELIS" against VN's one line)."""
+    a, b = flat(base).rstrip("†.¹²³⁴⁵⁶⁷⁸⁹⁰"), flat(rd).rstrip(".")
+    for long, short, nxt in ((a, b, next_rd), (b, a, next_vn)):
+        if short and long != short and long.startswith(short + " "):
+            rest = letters(long[len(short):]).lower()
+            if rest and letters(nxt).lower().startswith(rest):
+                return True
+    return False
 
 
 def main():
@@ -127,22 +146,21 @@ def main():
         reason = None
         if e["id"] in foot:
             reason = "footnote"
-        elif len(caps) >= 4 and all(c.isupper() for c in caps) and (
-                not set(letters(w).lower() for w in base.split()) & set(letters(w).lower() for w in rd.split())
-                or flat(base).startswith(flat(rd).rstrip(".")) or flat(rd).startswith(flat(base).rstrip("†."))):
+        elif len(caps) >= 4 and all(c.isupper() for c in caps) and heading_broken(base, rd, rtext(nxt), vtext(nxt)):
             reason = "heading"
         elif not base.strip():
             reason = None
         elif flat(base) == flat(rd):
             reason = "same"
-        elif split_only(base, rd, vtext(prv), vtext(nxt), rtext(nxt)):
+        elif split_only(base, rd, vtext(prv), vtext(nxt), rtext(nxt), rtext(prv)):
             reason = "split"
         else:
             t = base
             for r in led["rows"].get(e["id"], []):
                 v = r["vn_reads"].replace("\\n", " ")
-                if v and v in t:
-                    t = t.replace(v, r["should_read"], 1)
+                pat = r"(?<!\w)" + re.escape(v) + r"(?!\w)"
+                if v and re.search(pat, t):
+                    t = re.sub(pat, lambda _: r["should_read"], t, count=1)
             if t != base and flat(t) == flat(rd):
                 reason = "ledger"
         if reason:
@@ -166,7 +184,11 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["--selftest"]:
         assert split_only("cometa generatur, magna copia", "cometa generatur, magna copia exhala-", "", "exhalationum maior", "")
         assert split_only("cometa generatur, magna copia exhalationum", "cometa generatur, magna copia exhala-", "", "", "tionum maior")
-        assert split_only("est in materia", "tur est in materia", "educatur", "", "")
+        assert split_only("est in materia", "tur est in materia", "educatur", "", "", "ex illa edu-")
+        assert not split_only("ratio", "est ratio", "quae est", "", "", "quae est")   # the print has "est" twice
+        assert heading_broken("SUMMA TEXTUS LIBRI PRIMI PHYSICORUM", "SUMMA TEXTUS LIBRI PRIMI", "PHYSICORUM ARISTOTELIS", "")
+        assert not heading_broken("DE ANIMA RATIONALI", "DE ANIMA", "Quaeritur, an", "")
+        assert not heading_broken("BONUM", "MALUM", "", "") and not heading_broken("NIHIL OMINUS", "NIHILOMINUS", "", "")
         assert not split_only("est in materia", "et est in materia", "educatur", "", "")
         assert not split_only("copia", "copia exhala-", "", "aliud", "")
         assert not split_only("cum ipsa met", "cum ipsa-", "", "", "met rei")   # VN's space may be the error

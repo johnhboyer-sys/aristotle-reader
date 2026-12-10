@@ -235,6 +235,12 @@ def load_lines():
                                            "vn": [w for w, _ in r["vn"]], "ocr": [w for w, _ in r["ocr"]],
                                            "_vnb": r["vn"], "_kind": {"unread": "body"}.get(r.get("kind"), r.get("kind", "body")), "_fw": pg in fw,
                                            "_y": (r.get("lbox") or [0, None])[1], "_h": h(r)})
+    if OLD_LINES.exists() and OLD_LINES.resolve() != Path(LINES).resolve():
+        now = {ln["id"]: ln["vn"] for t in by_tome for ln in by_tome[t]}
+        for l in open(OLD_LINES, encoding="utf-8"):
+            r = json.loads(l)
+            if r["id"] in now and [w for w, _ in r["vn"]] != now[r["id"]]:
+                MOVED.add(r["id"])
     for tome in by_tome:
         notes = footnote_lines(by_tome[tome])
         FOOTNOTE_IDS.update(notes)
@@ -625,6 +631,11 @@ def loc_str(tome, lines):
 
 REISER = {}   # tome -> {pdf page: Reiser's printed page}
 FOOTNOTE_IDS = set()   # lines load_lines took for footnotes (footnote_lines)
+# The line build before the unread lines went in (find_unread.py): the machine verdicts were
+# made on it.  A line whose VN words differ in the current build has stale verdicts.
+OLD_LINES = VN_DIR / "scan/work/cmp-kraken/lines-tesseract.jsonl"
+MOVED = set()
+STALE = []    # machine verdicts on moved lines
 
 
 def reiser_pages():
@@ -1077,9 +1088,6 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
     for r in recs:
         by_id[r["id"]].append(r)
     taken = collections.defaultdict(set)
-    # lines beside a printed line Tesseract never read (find_unread.py): their verdicts were
-    # made when VN's words for that line sat on them, unboxed
-    beside_unread = {ln["id"].rsplit("+", 1)[0] for ln in lines if re.search(r"\+[ut]\d+$", ln["id"])}
     for r in recs:
         lid = r["id"]
         ins_note, ins_gaps = "", None
@@ -1090,6 +1098,11 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
             stats["skip machine: line ruled by John"] += 1
             continue
         ln = lines[idx[lid]]
+        if lid in MOVED:
+            # made when other VN words sat on the line (before the unread lines went in): back to a card
+            stats["skip machine: VN's words on the line moved since the verdict (stale-verdicts.jsonl)"] += 1
+            STALE.append(r)
+            continue
         toks = sorted({vn.vt2tok[k] for k in ln["toks"]})
         if not toks:
             stats["skip machine: line has no VN words"] += 1
@@ -1129,9 +1142,6 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
             free = [s for s in (inside or hits) if (s, s + len(vk)) not in taken[lid]]
             s = (free or inside or hits)[0]
             gspan = (s, s + len(vk))
-            if lid in beside_unread and (gspan[0] < line_units[0] or gspan[1] - 1 > line_units[-1]):
-                stats["skip machine: verdict reaches off a line that now has an unread line beside it"] += 1
-                continue
             taken[lid].add(gspan)
         else:
             # where the print's words go: align VN's words on the line with Opus's line
@@ -1462,9 +1472,9 @@ def row_gate(rows, vn_by_tome, words):
         if len(pw) >= 5 and len(pw) > 2 * len(vw):
             text = C.fold(vn_by_tome[r["tome"]].sections[r["vn_section"]]["text"])
             keys = [C.fold(w) for w in pw]
-            hit = sum(" ".join(keys[a:a + 5]) in text for a in range(0, len(keys) - 4, 5))
+            hit = sum(" ".join(keys[a:a + 5]) in text for a in range(len(keys) - 4))
             if hit:
-                why.append(f"VN's section already has {hit} of the inserted five-word runs")
+                why.append(f"VN's section already has {hit} five-word runs of the insertion")
         if why:
             out.append((r["n"], r["print_location"], r["basis"][:30], r["vn_reads"][:80], r["should_read"][:120], "; ".join(why)))
     with open(OUT / "row-gate.tsv", "w", encoding="utf-8", newline="") as f:
@@ -1695,6 +1705,10 @@ def main():
             by_line[lid].append({"n": r["n"], "vn_reads": r["vn_reads"], "should_read": r["should_read"]})
     (VN_DIR / "scan/work/ledger-lines.json").write_text(json.dumps(
         {"made_from": str(LINES), "rows": by_line, "footnotes": sorted(FOOTNOTE_IDS)}, ensure_ascii=False))
+    with open(VN_DIR / "scan/work/stale-verdicts.jsonl", "w", encoding="utf-8") as f:
+        f.write("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in STALE))
+    print(f"lines whose VN words moved since {OLD_LINES.name}: {len(MOVED)}; "
+          f"machine verdicts on them, back to cards: {len(STALE)} -> scan/work/stale-verdicts.jsonl")
     with open(OUT / "held-unread.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["tome", "line", "vn_reads", "print_reads", "from"])
