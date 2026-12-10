@@ -23,7 +23,6 @@ respan	t1-p0572-L	realem	proprietatem realem	realem proprietatem	word order (aud
 respan	t1-p0684-R	per rationem sunt	in usu sunt	per rationem sunt in usu	VN has sunt after usu (audit 4)
 respan	t1-p0839-L	passionem	aliquam passionem	passionem aliquam	word order (audit 4)
 respan	t2-p0105-R	seq.	art. seq.	seq. art.	word order (audit 4)
-add	t2-p0330-L-18	q. 1. § *Ea dictis*	Ea	Ex	John's ruling; held back as a loss of the gutter number
 add	t1-p0221-L-29	sunt in materia contingentis,	contingentis	contingenti	ink (audit 5b)
 add	t1-p0834-L-19	sicut e contra, in Theologia	e contra,		ink: sicut | in Theologia (audit 5d)
 add-misprint	t2-p0352-R-48	in dimensionibus habendis	habendis	habendi	John, p14: Reiser misprint
@@ -34,3 +33,7 @@ insert	t1-p0410-R-12	ita et ^humanitas quaedam		humanitas est animalitas, quia	m
 insert	t1-p0466-L-03	potentialitas ^ad multa		ad contraria et	machine: eye-skip ad ... ad
 insert	t1-p0811-R-38	Dicimus ^propositionem per se		enim, quod D. Thomas sumit	machine: VN leaves out the words between Dicimus and propositionem
 insert	t2-p0289-R-41	quia si ^nullo modo pertinebit		nullo modo attingitur,	machine: eye-skip nullo modo ... nullo modo
+respan	t2-p0330-L	Ex	Ea	Ex	John's ruling; the row took the gutter number and § with it
+should	t1-p0177-R	Ut si formem talem definitionem: „Animal rationale quadrupes”, falsus est intellectus sic definiendo, propter quod falsus est in formando hanc compositionem: „Animal rationale est quadrupes		Ut si formem talem definitionem: „Animal rationale quadrupes”, falsus est intellectus sic definiendo, propter quod falsus est in formando hanc compositionem: „Animal rationale est quadrupes”. Ita	John p21: VN's Ita belongs to line 33 (Ita D. Thomas), which no one ruled; keep it
+should	t1-p0539-L	accommodatus ad alia, non potest conceptus ille in mente significare illa aliena ut supposita suae formae		voce accommodatus ad alia, non potest conceptus ille in mente significare illa aliena ut supposita suae formae,	John p21: VN's voce is on line 29 (kraken voceso); keep it
+drop	t2-p0237-L	non minus quam actio alterius causae particularis. Hoc tamen non tollit, quod idem effectus numero possit diversis instrumentis produci, v. g. si hoc animal occidatur a Petro vel Ioanne, idem cadaver fiet, quia occidens non			VN's words here sit on unruled lines L 0, 3, 6, 7 in another order; needs cards for those lines

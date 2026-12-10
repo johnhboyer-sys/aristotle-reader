@@ -56,6 +56,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 8544,
+  "find": "vocem „homo”.\n\nTERTIO",
+  "replace": "vocem „homo”. Conceptus non ultimatus seu medius est conceptus ipsius termini ut significantis, ut conceptus huius termini „homo”.\n\nTERTIO",
+  "print_location": "t1 p. 11 (pdf p. 53), left column, lines 1–3",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 8544,
   "find": "Aristoteles definit in",
   "replace": "Aristoteles definivit in",
   "print_location": "t1 p. 11 (pdf p. 53), right column, lines 4–5",
@@ -839,6 +848,24 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9801,
+  "find": "se». Ita D.",
+  "replace": "se». Ut si formem talem definitionem: „Animal rationale quadrupes”, falsus est intellectus sic definiendo, propter quod falsus est in formando hanc compositionem: „Animal rationale est quadrupes”. Ita D.",
+  "print_location": "t1 p. 135 (pdf p. 177), right column, lines 29–32",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (Ut si formem talem Animal rationale est quadrupes); hand fix: John p21: VN's Ita belongs to line 33 (Ita D. Thomas), which no one ruled; keep it"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9801,
+  "find": "D. Thomas.\n\n**DICO",
+  "replace": "D. Thomas. Ex cuius verbis constat, quomodo definitio possit dici vera vel falsa, nempe per accidens, id est per aliud, quatenus hoc ipso, quod coniungit complexe partes explicantes naturam definiti, ita convenienter debet illas coniungere, quod possint praedicari de tali definito et simul et unaquaeque seorsum. Ex illa autem praedicatione participat veritatem aut falsitatem definitio, quatenus ad illam dicit habitudinem et ordinem.\n\n**DICO",
+  "print_location": "t1 p. 135 (pdf p. 177), right column, lines 35–46",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (Ex cuius verbis)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9801,
   "find": "non repugnat definitionem inveniri",
   "replace": "non repugnat ex hac parte definitionem inveniri",
   "print_location": "t1 p. 137 (pdf p. 179), right column, line 17",
@@ -866,11 +893,29 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9802,
+  "find": "distribuendo manifestans. Ly „distribuens",
+  "replace": "distribuendo manifestans. Unde sicut in modo sciendi nomine orationis intelligimus, etiam terminum complexum, qui materialiter coincidit cum oratione imperfecta, ita et in praesenti intelligimus. Nam divisio sicut et definitio potest habere rationem praedicati in propositione categorica, atque adeo rationem termini complexi, et eodem modo pertinere potest ad primam operationem sicut et definitio. Rursus Ly „distribuens",
+  "print_location": "t1 p. 141 (pdf p. 183), left column, lines 29–39",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (Rursus)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9802,
   "find": "partes constitutivae, divisio",
   "replace": "partes constitutivas, divisio",
   "print_location": "t1 p. 141 (pdf p. 183), right column, line 1",
   "basis": "machine: kraken and Opus against VN, after the ink check (not spot-checked)",
   "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9802,
+  "find": "seu distributionis.\n\nDicitur",
+  "replace": "seu distributionis. Constat autem, quod habere partes convenit quidditati et quantitati, licet alio et alio modo. Unde definitio explicat definitum per partes non distribuendo, sed quasi constituendo, divisio autem tollit confusionem divisi distribuendo partes quantitatis seu totalitatis quantae.\n\nDicitur",
+  "print_location": "t1 p. 141 (pdf p. 183), right column, lines 6–12",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (Constat autem quod habere)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
@@ -1010,6 +1055,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9805,
+  "find": "quibus iudicat. Atque ita",
+  "replace": "quibus iudicat. Unde non explicatur actus iudicii per plures actus, sed unico actu explicante assertionem seu assensum intellectus, quando dicimus „ita est”. Atque ita",
+  "print_location": "t1 p. 151 (pdf p. 193), left column, lines 2–5",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (ita est)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9805,
   "find": "secundam operationem. Hoc constat",
   "replace": "secundam operationem quam haberet per primam. Hoc constat",
   "print_location": "t1 p. 151 (pdf p. 193), right column, line 24",
@@ -1064,11 +1118,11 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9805,
-  "find": "conceptum.\n\n**DICES** 1.",
-  "replace": "conceptum.\n\n**cum illa tunc adaequate utamur. DICES** 1.",
+  "find": "postulat conceptum.\n\n**DICES**",
+  "replace": "postulat conceptum. cum illa tunc adaequate utamur.\n\n**DICES**",
   "print_location": "t1 p. 152 (pdf p. 194), right column, line 27",
   "basis": "machine: three readers against VN, spot-checked",
-  "status": ""
+  "status": "check: VN's punctuation before the insertion differs from the print's"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
@@ -1154,9 +1208,36 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9806,
+  "find": "simultate prolationis.\n\n**DICO",
+  "replace": "simultate prolationis. unde consequenter solum analogice possunt propositiones dici. Erunt autem propositiones hypotheticae in rigore illae, quae connexionem duarum enuntiationum significant, sicut conditionalis, causalis et rationalis.\n\n**DICO",
+  "print_location": "t1 p. 157 (pdf p. 199), left column, lines 38–40; t1 p. 157 (pdf p. 199), right column, lines 1–3",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (unde consequenter solum)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9806,
   "find": "subdit,^[1. c. 87",
   "replace": "subdit,^[1. l. c. 87",
   "print_location": "t1 p. 157 (pdf p. 199), left column, footnote line 5",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9806,
+  "find": "quoad qualitatem; divisionem denique",
+  "replace": "quoad qualitatem, quia dividit ex parte praedicati, quod est quasi pars formalis respectu subiecti; divisionem denique",
+  "print_location": "t1 p. 157 (pdf p. 199), right column, lines 20–22",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9806,
+  "find": "quoad quantitatem. Sentit ergo",
+  "replace": "quoad quantitatem, quia dividit ex parte subiecti, quod est quasi materia propositionis, ad quam sequitur quantitas. Sentit ergo",
+  "print_location": "t1 p. 157 (pdf p. 199), right column, lines 25–27",
   "basis": "John, ruled against the print",
   "status": ""
  },
@@ -1198,6 +1279,15 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9806,
+  "find": "sunt domus.\n\n**Secundo",
+  "replace": "sunt domus. Et similia exempla multiplicari possunt in aliis artefactis.\n\n**Secundo",
+  "print_location": "t1 p. 160 (pdf p. 202), left column, lines 25–26",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9807,
   "find": "accidentalem.\n\n**NIHILMINUS** expressa",
   "replace": "accidentalem.\n\n**NIHILOMINUS** expressa",
@@ -1208,8 +1298,26 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9807,
-  "find": "totaliter.\n\n**DICO SECUNDO:",
-  "replace": "totaliter.\n\n**ergo etc. DICO SECUNDO:",
+  "find": "quale quid».\n\n**FUNDAMENTUM**",
+  "replace": "quale quid». Igitur in sententia S. Thomae clare constat, quod haec divisio sit essentialis et univoca.\n\n**FUNDAMENTUM**",
+  "print_location": "t1 p. 162 (pdf p. 204), left column, lines 7–9",
+  "basis": "John, ruled against the print",
+  "status": "check: VN's punctuation before the insertion differs from the print's"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9807,
+  "find": "quam negativa.\n\nQuod",
+  "replace": "quam negativa. et eodem modo potest terminare iudicium assensus vel dissensus. Non enim minus verum est dicere affirmative: «Verbum Divinum est Deus» quam negative: « Verbum Divinum non est creatura »; « Homo est animal » quam: « Homo non est lapis». Ergo univoce conveniunt in significando verum vel falsum.\n\nQuod",
+  "print_location": "t1 p. 162 (pdf p. 204), left column, lines 20–28",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (et)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9807,
+  "find": "illam totaliter.\n\n**DICO",
+  "replace": "illam totaliter. ergo etc.\n\n**DICO",
   "print_location": "t1 p. 162 (pdf p. 204), right column, line 5",
   "basis": "John, ruled against the print",
   "status": "check: includes kraken's reading of a line John did not rule (etc)"
@@ -1217,8 +1325,17 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9807,
-  "find": "essentialis.\n\n**Et SI",
-  "replace": "essentialis.\n\n**quia sine illis speciebus essentia, invenitur. Et SI",
+  "find": "convenire praedicatum. *Tum*",
+  "replace": "convenire praedicatum. Unde supponit enuntiationem constitutam et essentiam propositionis significantem ipsam veritatem complexam, quae per copulationem extremorum constituitur. *Tum*",
+  "print_location": "t1 p. 162 (pdf p. 204), right column, lines 32–36",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9807,
+  "find": "est essentialis.\n\n**Et",
+  "replace": "est essentialis. quia sine illis speciebus essentia, invenitur.\n\n**Et",
   "print_location": "t1 p. 162 (pdf p. 204), right column, line 42",
   "basis": "John, ruled against the print",
   "status": "check: includes kraken's reading of a line John did not rule (invenitur)"
@@ -2504,6 +2621,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 10739,
+  "find": "habitum scientiae, nondum tamen",
+  "replace": "habitum scientiae sine ordinatione expedita specierum, ut in illo, cui fit prima demonstratio, et generat habitum scientiae, nondum tamen",
+  "print_location": "t1 p. 284 (pdf p. 327), right column, lines 19–20",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (et generat habitum)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 10739,
   "find": "species et frequens",
   "replace": "species ob frequens",
   "print_location": "t1 p. 284 (pdf p. 327), right column, line 27",
@@ -3386,11 +3512,11 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 10975,
-  "find": "arguitur:** duo praedicabilia,",
-  "replace": "arguitur:** Sufficiunt duo praedicabilia,",
+  "find": "**Secundo arguitur:** duo",
+  "replace": "**Secundo arguitur:** Sufficiunt duo",
   "print_location": "t1 p. 381 (pdf p. 424), right column, line 16",
   "basis": "machine: three readers against VN, spot-checked",
-  "status": "check: VN's note, italics, or paragraph break beside the insertion"
+  "status": ""
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
@@ -4331,6 +4457,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11000,
+  "find": "autem seu mutatio ad",
+  "replace": "autem seu SUMMA TEXTUS ARISTOTELIS SUMMA CAP. 1.: DE AEQUIVOCIS ETC. TRES DEFINITIONES continet caput. Prima est aequivocorum hoc modo: Aequivoca dicuntur ea, quorum nomen commune est, ratio vero substantiae nomini accommodatae diversa; sicut canis dicitur de animali et de sidere, homo de vero et picto. Secunda definitio est univocorum et sic habet: Univoca dicuntur, quorum nomen commune est et ratio substantiae nomini mutatio ad",
+  "print_location": "t1 p. 474 (pdf p. 517), left column, lines 37–48",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 11000,
   "find": "est rebus significantibus aequivoce",
   "replace": "est rebus significatis, non nominibus significantibus aequivoce",
   "print_location": "t1 p. 474 (pdf p. 517), right column, line 46",
@@ -4489,6 +4624,15 @@
   "print_location": "t1 p. 495 (pdf p. 538), left column, footnote line 3",
   "basis": "machine: footnotes, ink check, kraken and Opus against VN (not spot-checked)",
   "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 11006,
+  "find": "in voce sed",
+  "replace": "in voce accommodatus ad alia, non potest conceptus ille in mente significare illa aliena ut supposita suae formae, sed",
+  "print_location": "t1 p. 496 (pdf p. 539), left column, lines 31–33",
+  "basis": "John, ruled against the print",
+  "status": "hand fix: John p21: VN's voce is on line 29 (kraken voceso); keep it"
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
@@ -6113,6 +6257,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11038,
+  "find": "ipsa forma et informatio",
+  "replace": "ipsa forma ratione informationis et denominationis intrinsecae non ponitur in alio praedicamento distincto a forma, quia forma et informatio",
+  "print_location": "t1 p. 622 (pdf p. 665), right column, lines 29–31",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 11038,
   "find": "rei extrinsecae, patet,",
   "replace": "rei extrinseca, patet,",
   "print_location": "t1 p. 623 (pdf p. 666), right column, line 15",
@@ -6514,6 +6667,15 @@
   "print_location": "t1 p. 653 (pdf p. 696), right column, line 6",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 11182,
+  "find": "eius cognoscibilitate emendicata induit",
+  "replace": "eius cognoscibilitate significationem ex defectu apprehensionis relaquod nullus experitur. Si autem aeque pertecte ducit emendicata induit",
+  "print_location": "t1 p. 653 (pdf p. 696), right column, line 48",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (significationem ex defectu apprehensionis)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
@@ -7139,8 +7301,8 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11208,
-  "find": "secundum* enervat illud,",
-  "replace": "secundum* non enervat illud,",
+  "find": "hoc secundum* enervat",
+  "replace": "hoc secundum* non enervat",
   "print_location": "t1 p. 715 (pdf p. 758), right column, line 18",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
@@ -7310,8 +7472,8 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11212,
-  "find": "*Antecedens* probatur: *Primo*",
-  "replace": "*Antecedens* vero probatur: *Primo*",
+  "find": "actum.\n\n*Antecedens* probatur:",
+  "replace": "actum.\n\n*Antecedens* vero probatur:",
   "print_location": "t1 p. 740 (pdf p. 783), left column, line 14",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
@@ -7805,8 +7967,8 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11220,
-  "find": "vel *universale*, notandum",
-  "replace": "vel *praedicatum universale*, notandum",
+  "find": "ipsum* vel *universale*,",
+  "replace": "ipsum* vel praedicatum *universale*,",
   "print_location": "t1 p. 772 (pdf p. 815), right column, line 18",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
@@ -7814,11 +7976,11 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11220,
-  "find": "omni. *Secunda*, ut",
-  "replace": "omni. *id est universaliter dicatur. Secunda*, ut",
+  "find": "de omni. *Secunda*,",
+  "replace": "de omni. id est universaliter dicatur. *Secunda*,",
   "print_location": "t1 p. 772 (pdf p. 815), right column, line 39",
   "basis": "machine: three readers against VN, spot-checked",
-  "status": ""
+  "status": "check: VN's punctuation before the insertion differs from the print's"
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
@@ -8044,6 +8206,15 @@
   "print_location": "t1 p. 796 (pdf p. 839), left column, line 36",
   "basis": "machine: three readers against VN, spot-checked",
   "status": "check: Opus's line also differs from VN here, unruled: VN 'passionem' / Opus ''; hand fix: word order (audit 4)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 11228,
+  "find": "principia eaque subalternans aliarum,",
+  "replace": "principia eaque defendit. Nec aliae scientiae perfecte resolvunt conclusiones nisi usque ad principia Metaphysicae. Ergo est subalternans aliarum,",
+  "print_location": "t1 p. 797 (pdf p. 840), left column, lines 11–12",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (principia Metaphysicæ Ergo est)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
@@ -8822,11 +8993,11 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 7929,
-  "find": "corpus, *contra hoc",
-  "replace": "corpus, *de quo formaliter non agit Physica; contra hoc",
+  "find": "seu corpus, *contra",
+  "replace": "seu corpus, de quo formaliter non agit Physica; *contra",
   "print_location": "t2 p. 13 (pdf p. 33), right column, line 23",
   "basis": "John, ruled against the print",
-  "status": "check: VN's note, italics, or paragraph break beside the insertion"
+  "status": ""
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
@@ -10954,6 +11125,15 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11347,
+  "find": "in rationem causandi proprium",
+  "replace": "in rationem causandi, transeat. Sed hoc modo non se habent materia et forma, quia forma licet det esse materiae, non tamen illi dat ipsam potentialitatem vel rationem recipiendi aut modum causandi proprium",
+  "print_location": "t2 p. 212 (pdf p. 232), right column, lines 2–6",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11348,
   "find": "quae afferuntur ad",
   "replace": "quae afferentur ad",
@@ -11003,6 +11183,15 @@
   "find": "et si ut",
   "replace": "et sic ut",
   "print_location": "t2 p. 217 (pdf p. 237), right column, line 4",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11348,
+  "find": "substantialiter uniatur, debet expellere",
+  "replace": "substantialiter uniatur, debet expellere aliam formam. Et cum hoc sit de intrinseco et essentiali conceptu formae substantialis, quatenus substantialis est, necessario debet expellere",
+  "print_location": "t2 p. 217 (pdf p. 237), right column, lines 4–8",
   "basis": "John, ruled against the print",
   "status": ""
  },
@@ -11113,6 +11302,15 @@
   "print_location": "t2 p. 222 (pdf p. 242), right column, line 7",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11348,
+  "find": "numero lucem conservari",
+  "replace": "numero conservare remoto sole, quia continet eminenter in sua virtute et actione illum effectum numero totaliter, non tamen poterit eadem numero lux conservari",
+  "print_location": "t2 p. 222 (pdf p. 242), right column, lines 18–20",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (conservare remoto eadem numero lux)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
@@ -11320,6 +11518,15 @@
   "print_location": "t2 p. 239 (pdf p. 259), right column, line 9",
   "basis": "machine: three readers against VN, spot-checked",
   "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11352,
+  "find": "vel formans.\n\nDIFFICULTAS",
+  "replace": "vel formans. c. 25. (op. cit. XLI. 374). tuito, ut cum ignis generat ignem, forma ignis non est idea.\n\nDIFFICULTAS",
+  "print_location": "t2 p. 241 (pdf p. 261), left column, lines 1–2",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (c 25 op cit XLI 374)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
@@ -11633,6 +11840,15 @@
   "find": "ut quantitates, relationes",
   "replace": "ut quantitas, relationes",
   "print_location": "t2 p. 268 (pdf p. 288), left column, line 15",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11358,
+  "find": "Et quando loquitur de",
+  "replace": "Et quando dicit D. Thomas 1. p. q. 77. art. 6., quod subiectum, in quantum est in actu, est productivum accidentis proprii, et in quantum in potentia, receptivum, loquitur de",
+  "print_location": "t2 p. 269 (pdf p. 289), left column, lines 16–19",
   "basis": "John, ruled against the print",
   "status": ""
  },
@@ -12030,7 +12246,7 @@
   "replace": "§ *Ex dictis*,",
   "print_location": "t2 p. 310 (pdf p. 330), left column, line 19",
   "basis": "John, ruled against the print",
-  "status": "hand fix: John's ruling; held back as a loss of the gutter number"
+  "status": "check: VN's note or italics inside the span; hand fix: John's ruling; the row took the gutter number and § with it"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
@@ -12818,20 +13034,38 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11510,
-  "find": "corpus, quod circumscriptive illas partes deberet locare, non",
-  "replace": "corpus, vel e contra. In corporibus autem, etiamsi, non",
-  "print_location": "t2 p. 350 (pdf p. 370), left column, line 42",
+  "find": "in actu, quod",
+  "replace": "in corporibus ad differentiam ubi definitivi in angelis, qui ita sunt in uno loco, quod",
+  "print_location": "t2 p. 350 (pdf p. 370), left column, lines 34–35",
   "basis": "John, ruled against the print",
-  "status": "check: includes kraken's reading of a line John did not rule (vel e contra In)"
+  "status": "check: includes kraken's reading of a line John did not rule (corporibus)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11510,
-  "find": "non est actu divisum ab illis,",
-  "replace": "non sint circumscripta, potest sumi ista distantia et mensura extensionis ad alia corpora, idque per motum localem illis,",
-  "print_location": "t2 p. 350 (pdf p. 370), left column, lines 42–43",
+  "find": "quod est modus propinquitatis vel",
+  "replace": "quod non in alio, sine aliqua tamen distantia vel",
+  "print_location": "t2 p. 350 (pdf p. 370), left column, lines 36–37",
   "basis": "John, ruled against the print",
-  "status": "check: includes kraken's reading of a line John did not rule (et mensura extensionis ad alia corpora idque per motum localem)"
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11510,
+  "find": "distantia vel distantiae, quem",
+  "replace": "distantia vel propinquitate positiva in ordine ad aliud, quia distantia mensurationem dicit extensionis, quae non potest desumi ab uno angelo ad unum corpus vel e contra. In corporibus autem, etiamsi non sint circumscripta, potest sumi ista distantiae, quem",
+  "print_location": "t2 p. 350 (pdf p. 370), left column, lines 37–43",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (unum corpus e contra In)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11510,
+  "find": "corpus, quod circumscriptive illas partes deberet locare, non",
+  "replace": "corpus, vel e contra. In corporibus autem, etiamsi, non",
+  "print_location": "t2 p. 350 (pdf p. 370), left column, line 41",
+  "basis": "machine: three readers against VN, spot-checked",
+  "status": "check: punctuation also differs (quod circumscriptive illas partes deberet locare, / vel e contra. In corporibus autem, etiamsi)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
@@ -15743,6 +15977,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11858,
+  "find": "thomisticae adhaeret.\n\n**QUANTUM",
+  "replace": "thomisticae sit sive totalis, unaquaeque suo modo. In quo consequenter fundatur causam vitalem in supernaturalibus actibus, qui excedunt propriam virtutem, agere instrumentaliter.\n\n**QUANTUM",
+  "print_location": "t2 p. 514 (pdf p. 534), right column, lines 10–12",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (sit sive totalis unaquæque suo modo In quo consequenter fundatur)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11858,
   "find": "agendum, elevare vero",
   "replace": "agendum, elevari vero",
   "print_location": "t2 p. 515 (pdf p. 535), left column, line 7",
@@ -16058,11 +16301,11 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11859,
-  "find": "dispositive.\n\nAd primam",
-  "replace": "dispositive.\n\nErgo poterit Ad primam",
-  "print_location": "t2 p. 526 (pdf p. 546), right column, line 1",
-  "basis": "machine: three readers against VN, spot-checked",
-  "status": "check: VN's note, italics, or paragraph break beside the insertion"
+  "find": "operatur dispositive.\n\nAd",
+  "replace": "operatur dispositive. Ergo poterit ad creandum assumi instrumentum, quod operatur aliquid dispositive circa unum subiectum et nihil circa subiectum, quod creatur.\n\nAd",
+  "print_location": "t2 p. 526 (pdf p. 546), right column, lines 2–3",
+  "basis": "John, ruled against the print",
+  "status": "check: includes kraken's reading of a line John did not rule (Ergo poterit creandum assumi nihil circa subiectum quod creatur)"
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
