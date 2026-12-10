@@ -122,8 +122,9 @@ def main():
             # compare_vn_ocr.is_note tells one; a line above the column's first that reads like a
             # running head (capitals, numbers, stops) is no body line either
             note = bool(re.match(r"^\W?[\dIl]{1,2}\)", p.prediction.strip()))
-            # the printer's signature at a sheet's first page ("27. — IO. A S. THOMA, Cursus Phil., II.")
-            note = note or bool(re.search(r"THOMA,? Cursus", p.prediction))
+            # the printer's signature at a sheet's first page ("27. — IO. A S. THOMA, Cursus Phil., II.";
+            # kraken also reads it "A S. TROMA, Cursus Phu.")
+            note = note or bool(re.search(r"Cursus Ph", p.prediction))
             letters = [c for c in p.prediction if c.isalpha()]
             if "+t" in i and (not letters or sum(c.isupper() for c in letters) > 0.8 * len(letters)):
                 note = True

@@ -382,7 +382,7 @@ def build(a):
         box = ink_box(e, cols, img.width, img.height, pad_y)
         img.crop(box).save(out / "crops" / f"{e['id']}.png")
         w = box[2] - box[0]
-        e["crop"] = [w, box[3] - box[1]]
+        e["crop"], e["crop_box"] = [w, box[3] - box[1]], list(box)   # crop_box: recrop_cards.py and tall_crops.py need it
         frac = lambda b: None if not b else [max(0, (b[0] - box[0]) / w), min(1, (b[2] - box[0]) / w)]
         e["vn_x"] = [frac(b) for b in e.pop("_vnbox")]
         e["ocr"] = [[raw, frac(b)] for raw, b in e["ocr"]]

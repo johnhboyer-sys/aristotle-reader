@@ -13,16 +13,20 @@ opus-read/unread/chunk-1/<id>.png.  Opus reads them with docs/jst/review/opus-re
 (chunk-50 -> unread/chunk-1).
 
 decide: per flag, comparing words folded as adjudicate_vn.py folds them:
-  spill     VN's side is over 8 words: VN's text for lines nobody read in order (a page's end
-            running into the next page's text), not a reading of this line; set aside
+  spill     VN's side is over 8 words, or VN-only words on a column's last line: VN's text
+            for lines nobody read in order (a page's end running into the next page's text),
+            not a reading of this line; set aside
+  note      Opus's line opens with a note number ("1)") or is the printer's signature
+            ("6. — IO. A S. THOMA, Cursus Phil., I."): no body line
   split     kraken's word is the line-start or line-end piece of VN's whole word
   vn-wrong  Opus's line holds kraken's reading as whole words and not VN's, neither side
             marked unsure, and the flag is a substitution or a print-only run (VN lacks words
             the print has): two readers of the ink against VN
   vn-right  Opus's line holds VN's reading and not kraken's (kraken misread)
-  john      anything else (VN-only words, which may stand on the next line; unsure; Opus with
+  john      headings kraken has and VN lacks; a word joined across the line end to a capital
+            ("quaConfirmatur", where a printed line between is unread); anything else (VN-only words, which may stand on the next line; unsure; Opus with
             neither): a card
-Writes unread/adj-{spill,split,vn-wrong,vn-right,john}.jsonl, and the vn-wrong ones to
+Writes unread/adj-{spill,note,split,vn-wrong,vn-right,john}.jsonl, and the vn-wrong ones to
 docs/jst/rulings/machine-vn-wrong-8.jsonl for the ledger (whole words, as
 machine-vn-wrong-2 has them), and prints the counts.
 """
@@ -83,6 +87,7 @@ def crops():
         want[l["id"]] = l
         text = " ".join(w for w, _ in l["ocr"])
         n = nxt.get(l["id"])
+        f["last"] = n is None       # the column's last line: what VN has past it is the next column's
         if text.rstrip().endswith("-") and n:
             want[n["id"]] = n
             f["next"] = n["id"]
@@ -106,8 +111,10 @@ def crops():
 
 def decide_one(f, r, nxt):
     """f: the flag; r: Opus's read of its line; nxt: Opus's read of the next line or None."""
-    if len(fold_words(f["vn"])) > SPILL:
+    if len(fold_words(f["vn"])) > SPILL or f["class"] == "vn-only" and f.get("last"):
         return "spill"
+    if re.match(r"\W?\d{1,2}\)", r["text"].strip()) or re.search(r"THOMA,? Cursus", r["text"]):
+        return "note"           # a footnote or the printer's signature: no body line
     text = r["text"].rstrip()
     if text.endswith("-") and nxt:
         text = text[:-1] + nxt["text"].lstrip()
@@ -125,6 +132,12 @@ def decide_one(f, r, nxt):
         return "john"
     if f["class"] == "vn-only":
         return "john"
+    letters = [c for c in f["ocr"] if c.isalpha()]
+    if f["class"] == "ocr-only" and letters and all(c.isupper() for c in letters):
+        return "john"           # a heading: VN sets its headings apart, and the ledger does not edit them
+    if re.search(r"[a-zæœ][A-Z]", f["ocr"]):
+        return "john"           # a word joined across the line end to a capital ("quaConfirmatur"):
+                                # a printed line between them is unread
     if has_o and not has_v:
         return "vn-wrong"
     if has_v and not has_o and f["class"] != "ocr-only":
@@ -147,7 +160,7 @@ def decide():
             missing += 1; continue
         k = decide_one(f, r, opus.get(f.get("next")))
         bins[k].append(dict(f, opus=r["text"], opus_unsure=r.get("unsure", [])))
-    for k in ("spill", "split", "vn-wrong", "vn-right", "john"):
+    for k in ("spill", "note", "split", "vn-wrong", "vn-right", "john"):
         with open(U / f"adj-{k}.jsonl", "w", encoding="utf-8") as fo:
             fo.write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in bins[k]))
     with open(ROOT / "docs/jst/rulings/machine-vn-wrong-8.jsonl", "w", encoding="utf-8") as fo:
@@ -174,6 +187,11 @@ def selftest():
     # a hyphen at the line's end: the next line's read completes the word
     g = {"vn": "continua", "ocr": "comtinua", "class": "neither"}
     assert decide_one(g, {"text": "et com-"}, {"text": "tinua sunt"}) == "vn-wrong"
+    assert decide_one({"vn": "permitti.", "ocr": "", "class": "vn-only", "last": True}, {"text": "x"}, None) == "spill"
+    assert decide_one({"vn": "x", "ocr": "y", "class": "neither"}, {"text": "1) Lu: ex eo"}, None) == "note"
+    assert decide_one({"vn": "", "ocr": "ET SUBICIBILI", "class": "ocr-only"}, {"text": "ET SUBICIBILI"}, None) == "john"
+    assert decide_one({"vn": "qualitatum. Confirmatur", "ocr": "quaConfirmatur", "class": "ocr-nonword"},
+                      {"text": "substantia qua-"}, {"text": "Confirmatur quia"}) == "john"
     print("selftest ok")
 
 

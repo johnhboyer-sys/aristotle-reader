@@ -8821,6 +8821,15 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 7892,
+  "find": "non compositive modo",
+  "replace": "non compositivo modo",
+  "print_location": "t2 p. 6 (pdf p. 26), right column, line 43.2",
+  "basis": "machine: kraken and Opus against VN, on the lines Tesseract never read (not spot-checked)",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 7929,
   "find": "ens naturale «habet in",
   "replace": "ens naturale id, quod« habet in",
@@ -10091,6 +10100,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11326,
+  "find": "realitatis substantialis,^[Lu substantiae.]",
+  "replace": "realitatis substantiali,^[Lu substantiae.]",
+  "print_location": "t2 p. 112 (pdf p. 132), left column, line 45.1",
+  "basis": "machine: kraken and Opus against VN, on the lines Tesseract never read (not spot-checked)",
+  "status": "check: punctuation also differs (substantialis, / substantiali)"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11326,
   "find": "et intrinsica denominatio",
   "replace": "et intrinseca denominatio",
   "print_location": "t2 p. 115 (pdf p. 135), left column, line 32",
@@ -10842,6 +10860,15 @@
   "replace": "ignotum, potest tamen",
   "print_location": "t2 p. 184 (pdf p. 204), right column, line 24",
   "basis": "machine: three readers against VN, spot-checked",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11341,
+  "find": "et intrinsice, sed",
+  "replace": "et intrinsece, sed",
+  "print_location": "t2 p. 185 (pdf p. 205), right column, line 42.2",
+  "basis": "machine: kraken and Opus against VN, on the lines Tesseract never read (not spot-checked)",
   "status": ""
  },
  {
@@ -11670,6 +11697,15 @@
   "replace": "forma genita, *contra",
   "print_location": "t2 p. 255 (pdf p. 275), right column, line 30",
   "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 11355,
+  "find": "est aliquid accidentale, sicut",
+  "replace": "est aliquid ei accidentale, sicut",
+  "print_location": "t2 p. 256 (pdf p. 276), right column, line 44.2",
+  "basis": "machine: kraken and Opus against VN, on the lines Tesseract never read (not spot-checked)",
   "status": ""
  },
  {
@@ -17714,6 +17750,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53378,
+  "find": "vel caelum, sed",
+  "replace": "vel coelum, sed",
+  "print_location": "t2 p. 751 (pdf p. 776), left column, line 46.1",
+  "basis": "machine: kraken and Opus against VN, on the lines Tesseract never read (not spot-checked)",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53378,
   "find": "in caelo; tunc",
   "replace": "in coelo; tunc",
   "print_location": "t2 p. 752 (pdf p. 777), left column, line 23",
@@ -17781,6 +17826,15 @@
   "replace": "materiam informatam forma",
   "print_location": "t2 p. 785 (pdf p. 810), left column, line 19",
   "basis": "machine: three readers against VN, spot-checked",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53382,
+  "find": "substantia subiiciatur formae,",
+  "replace": "substantia subiciatur formae,",
+  "print_location": "t2 p. 786 (pdf p. 811), left column, line 46.1",
+  "basis": "machine: kraken and Opus against VN, on the lines Tesseract never read (not spot-checked)",
   "status": ""
  },
  {
@@ -18933,6 +18987,15 @@
   "replace": "et coelum agit",
   "print_location": "t3 p. 62 (pdf p. 78), left column, line 45",
   "basis": "machine: ink check, kraken and Opus read cœl- where VN has cael- (John's rule: caelum for the print's cœlum is a VN error)",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53226,
+  "find": "ficte obiicitur et",
+  "replace": "ficte obicitur et",
+  "print_location": "t3 p. 78 (pdf p. 94), left column, line 43.1",
+  "basis": "machine: kraken and Opus against VN, on the lines Tesseract never read (not spot-checked)",
   "status": ""
  },
  {
