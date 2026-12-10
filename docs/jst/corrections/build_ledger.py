@@ -44,6 +44,7 @@ import wwlex  # noqa: E402
 RULINGS = ROOT / "docs/jst/rulings"
 RULING_GLOBS = ["vn-adj-p*.json", "spot-vn-wrong-*.json", "probe-p*.json", "vn-dropped-lines*.json"]
 MACHINE = RULINGS / "machine-vn-wrong-1.jsonl"
+HAND = Path(__file__).with_name("hand-fixes.tsv")
 # later machine files carry their own "basis" per record (e.g. -2: the ink check, kraken and Opus)
 MACHINE_MORE = sorted(RULINGS.glob("machine-vn-wrong-[2-9].jsonl"))
 # footnote verdicts: VN's note word by its place, [section, note in section, word in note]
@@ -231,66 +232,141 @@ def load_lines():
             for r in rows:
                 by_tome[r["tome"]].append({"id": r["id"], "page": r["page"], "col": r["col"], "line": r["line"],
                                            "vn": [w for w, _ in r["vn"]], "ocr": [w for w, _ in r["ocr"]],
-                                           "_vnb": r["vn"], "_kind": r.get("kind", "body"), "_fw": pg in fw})
+                                           "_vnb": r["vn"], "_kind": r.get("kind", "body"), "_fw": pg in fw,
+                                           "_y": (r.get("lbox") or [0, None])[1]})
     return by_tome
 
 
 def apply_hang(by_tome, ruled_text):
-    """Move VN's words for an unread column-foot line (see hang_split) onto a line of
-    their own after the column's last line.  The printed line's words are John's
-    reading where ruled, else kraken's.  Returns the ids whose line-end word is split
-    with a hyphen and does not begin VN's word: its other half is on the unread line,
-    so neither half can be compared; the caller sets their rulings aside."""
+    """Where Tesseract boxed no line for a column's last printed line, VN's words for it
+    sit at the end of the line above with no box: move them (hang_split) onto a line of
+    their own after it (`+hang`), never read, so no ruling or verdict can delete them.
+    Elsewhere nothing moves (words at a line's edge often belong to the next printed
+    line, which was read); each line records which of its VN words had no box at its
+    edges (`edge`), and the row writers protect those (protected_loss).  The printed
+    line's words are John's reading where ruled, else kraken's.  Returns the ids whose
+    line-end word is split with a hyphen that does not begin VN's word: its other half
+    is on the unread line, so neither half can be compared; the caller sets them aside."""
     unsure = set()
-    for tome, lines in by_tome.items():
+    for tome in by_tome:
+        lines = by_tome[tome]
         last = {}
         for i, ln in enumerate(lines):
             k = (ln["page"], ln["col"])
             if ln["_kind"] == "body" and not ln["_fw"] and (k not in last or ln["line"] > lines[last[k]]["line"]):
                 last[k] = i
-        for i in sorted(last.values(), reverse=True):
-            ln = lines[i]
-            pw = (ruled_text[ln["id"]].split() if ln["id"] in ruled_text else
-                  SEEN[ln["id"]].split() if ln["id"] in SEEN else ln["ocr"])
-            keep, rest, sure = hang_split(ln["_vnb"], pw)
-            if rest:
-                ln["vn"] = keep
+        lasts = set(last.values())
+        open_above, open_below = unread_sides(lines)
+        out = []
+        for i, ln in enumerate(lines):
+            out.append(ln)
+            if ln["_kind"] != "body" or ln["_fw"]:
+                continue
+            bx = [b is not None for _, b in ln["_vnb"]]
+            if i in lasts:
+                pw = (ruled_text[ln["id"]].split() if ln["id"] in ruled_text else
+                      SEEN[ln["id"]].split() if ln["id"] in SEEN else list(ln["ocr"]))
+                keep, hang, sure = hang_split(ln["_vnb"], pw)
+                if hang:
+                    ln["vn"], bx = keep, bx[:len(keep)]
+                    out.append({"id": ln["id"] + "+hang", "page": ln["page"], "col": ln["col"], "line": ln["line"] + 0.5,
+                                "vn": hang[1:], "ocr": [w for w in hang if w], "edge": set(range(len(hang) - 1))})
                 if not sure:
                     unsure.add(ln["id"])
-                lines.insert(i + 1, {"id": ln["id"] + "+hang", "page": ln["page"], "col": ln["col"],
-                                     "line": ln["line"] + 0.5, "vn": rest[1:], "ocr": [w for w in rest if w]})
-        for ln in lines:
-            for k in ("_vnb", "_kind", "_fw"):
+            ln["edge"] = edge_unboxed(bx, i in open_above, i in open_below)
+            ln["nobox"] = {n for n, b in enumerate(bx) if not b}
+        for ln in out:
+            for k in ("_vnb", "_kind", "_fw", "_y"):
                 ln.pop(k, None)
+        by_tome[tome] = out
     return unsure
 
 
+def unread_sides(lines):
+    """Indices of body lines with room for an unread line above them (a column's top,
+    or a gap over 1.6 line spacings to the line above) and below them (a column's
+    foot, or such a gap below)."""
+    cols = collections.defaultdict(list)
+    for i, ln in enumerate(lines):
+        if ln["_kind"] == "body" and not ln["_fw"] and ln["_y"] is not None:
+            cols[(ln["page"], ln["col"])].append(i)
+    above, below = set(), set()
+    for ix in cols.values():
+        ix.sort(key=lambda i: lines[i]["_y"])
+        ys = [lines[i]["_y"] for i in ix]
+        d = sorted(b - a for a, b in zip(ys, ys[1:]))
+        step = d[len(d) // 2] if d else 0
+        for n, i in enumerate(ix):
+            if n == 0 or ys[n] - ys[n - 1] > 1.6 * step:
+                above.add(i)
+            if n == len(ix) - 1 or ys[n + 1] - ys[n] > 1.6 * step:
+                below.add(i)
+    return above, below
+
+
+def edge_unboxed(boxed, top=True, foot=True):
+    """Indices of the words with no box in the runs at a line's start (when `top`)
+    and end (when `foot`)."""
+    out, i = set(), 0
+    while top and i < len(boxed) and not boxed[i]:
+        out.add(i); i += 1
+    i = len(boxed) - 1
+    while foot and i >= 0 and not boxed[i]:
+        out.add(i); i -= 1
+    return out
+
+
+def protected_loss(vk, pk, prot):
+    """A change that leaves VN fewer words than it had (vk: VN's word keys, pk: the
+    print's), where the words lost can be ones with no printed line under them: no
+    line read (`prot`: per VN word, True when it maps to no line or sat past the ink
+    at a line's edge).  A join of VN's split word (quod si / quodsi) is no loss."""
+    lost = len(vk) - len(pk)
+    if lost <= 0 or "".join(vk) == "".join(pk):
+        return False
+    return sum(prot) >= max(1, (lost + 1) // 2)   # half the loss: the unread line's edge word can map to a read line
+
+
+def rest_after(word, stem):
+    """What is left of `word` once the letters of `stem` (folded) are taken from its
+    start; None when `word` does not begin with `stem`."""
+    fs = C.fold(stem)
+    if not fs:
+        return None
+    for i in range(1, len(word) + 1):
+        f = C.fold(word[:i])
+        if f == fs:
+            rest = word[i:]
+            return rest if C.fold(rest) else None
+        if not fs.startswith(f):
+            return None
+    return None
+
+
 def hang_split(vnb, pw):
-    """A column's last line whose VN words run on past the ink: Tesseract boxed no line
-    for the column's last printed line, so VN's words for it sit here with no box.
-    `pw` is the printed line's words.  VN's unboxed words up to the printed line's
-    word count stay (the box can miss the line's own last word); at least two more
-    must hang, or nothing moves.  Returns (VN words for this line, [stem rest,
-    *hanging words], sure).  The stem rest ends a word VN gives whole where the print
-    breaks it at the line's end, so the unread line's print starts with it and the
-    hyphen joins as usual; when the print's half does not begin VN's word, sure is
-    False and the rest is left empty."""
+    """A column's last line whose VN words run on past the ink: VN's unboxed words up
+    to the printed line's word count stay (the box can miss the line's own last word); the rest move, if the unboxed
+    run was at least two.  Returns (VN words for this line, [stem rest, *hanging
+    words], sure).  The stem rest ends a word VN gives whole where the print breaks
+    it at the line's end; when the print's half does not begin VN's word (letters
+    folded: case, æ, VN's *), sure is False and the rest is left empty."""
     words = [w for w, _ in vnb]
-    k = len(vnb)
-    while k and vnb[k - 1][1] is None:
-        k -= 1
-    k = max(k, min(len(pw), len(words)))
-    if len(words) - k < 2:
+    kb = len(vnb)
+    while kb and vnb[kb - 1][1] is None:
+        kb -= 1
+    if len(words) - kb < 2:
+        return words, [], True
+    k = max(kb, min(len(pw), len(words)))
+    if len(words) - k < 1:
         return words, [], True
     rest, sure = "", True
     if pw and pw[-1].endswith(("-", "¬")) and k:
-        stem = pw[-1][:-1]
-        if words[k - 1].startswith(stem) and len(words[k - 1]) > len(stem):
-            rest = words[k - 1][len(stem):].lstrip("-¬")
-        elif words[k - 1].rstrip(".,;:") != stem:
+        r = rest_after(words[k - 1], pw[-1][:-1])
+        if r is not None:
+            rest = r
+        elif C.fold(words[k - 1]) != C.fold(pw[-1]):
             sure = False
     return words[:k], [rest] + words[k:], sure
-
 
 
 def map_lines(lines, vn, stats):
@@ -330,6 +406,10 @@ def map_lines(lines, vn, stats):
                 bad += 1
                 continue
             ln["toks"].append(k)
+            if pi in ln.get("edge", ()):
+                ln.setdefault("edge_toks", []).append(k)
+            if pi in ln.get("nobox", ()):
+                ln.setdefault("nobox_toks", []).append(k)
             if first_half and vt[k][0] != f:
                 pending = k; ptr = k
             else:
@@ -465,6 +545,7 @@ def repair_splits(P, V, ruled_li, stats):
 class Ledger:
     def __init__(self):
         self.rows, self.misprints = [], []
+        self.held = []    # changes held back: VN words with no printed line read under them
         self.skips = collections.Counter()
         self.taken = {}   # (tome, unit index) -> row, for overlap checks
 
@@ -634,6 +715,9 @@ def compare_tome(tome, vn, lines, ruled, words, L, stats):
         else:
             clusters.append([i])
     vt2tok = vn.vt2tok
+    mapped = {vt2tok[k] for ln in lines for k in ln["toks"]}
+    vn._prot = {vt2tok[k] for ln in lines for k in ln.get("edge_toks", [])} | (set(vn.tok_units) - mapped)
+    vn._nobox = {vt2tok[k] for ln in lines for k in ln.get("nobox_toks", [])}
     for cl in clusters:
         win = lines[max(cl[0] - 2, 0): cl[-1] + 3]
         toks = []
@@ -783,6 +867,25 @@ def emit(tome, vn, win, P, ptext, V, u0, vspan, pspan, pruled, vruled, words, L,
             i1, i2, j1, j2 = a1, a2, b1, b2
     gspan = (u0 + i1, u0 + i2)
     U = vn.units
+    # a line-end hyphen joined to the next line's first word into a non-word, where VN
+    # has a word that begins with the first half ("commu-" + "QUAPROPTER", VN communem):
+    # the half's other part is on a line no one read, or kraken misread it
+    joined = [P[j] for j in range(j1, j2) if len(P[j]["lines"]) == 2 and not words.ok(P[j]["text"])] if i2 - i1 > j2 - j1 else []
+    if any(C.fold(V[i]["text"]).startswith(C.fold(u["parts"][u["lines"][0]])) and C.fold(V[i]["text"]) != C.fold(u["text"])
+           and len(C.fold(V[i]["text"])) > len(C.fold(u["parts"][u["lines"][0]]))
+           for u in joined for i in range(max(i1 - 1, 0), min(i2 + 1, len(V)))):
+        stats["skip: hyphen joined across lines into a non-word (an unread line?)"] += 1
+        L.held.append((tome, " ".join(win[l]["id"] for l in joined[0]["lines"]), " ".join(V[i]["text"] for i in range(i1, i2)),
+                       " ".join(P[j]["text"] for j in range(j1, j2)), "John"))
+        return
+    if protected_loss([V[i]["key"] for i in range(i1, i2)], [P[j]["key"] for j in range(j1, j2)],
+                      [V[i]["tok"] in vn._prot for i in range(i1, i2)]):
+        stats["skip: VN words with no printed line read under them (an unread line?)"] += 1
+        L.held.append((tome, " ".join(win[l]["id"] for l in sorted({l for j in range(j1, j2) for l in P[j]["lines"]}) or [0]),
+                       " ".join(V[i]["text"] for i in range(i1, i2)), " ".join(P[j]["text"] for j in range(j1, j2)), "John"))
+        return
+    if (i2 - i1) - (j2 - j1) >= 2 and sum(V[i]["tok"] in vn._nobox for i in range(i1, i2)) >= 2:
+        note = note or "check: deletes VN words that had no box; is a printed line unread here?"
     if i2 > i1:
         sid = U[gspan[0]]["sid"]
         vn_reads = vn.stripped(sid, U[gspan[0]]["s0"], U[gspan[1] - 1]["s1"])
@@ -919,9 +1022,23 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
         vk = [key(m.group()) for m in UNIT.finditer(r["vn"])]
         pm = list(UNIT.finditer(r["print"]))
         pk = [key(m.group()) for m in pm]
+        half = ""
         if vk:
             lo, hi = max(line_units[0] - 3, 0), min(line_units[-1] + 4, len(U))
             hits = [s for s in range(lo, hi - len(vk) + 1) if [U[s + n]["key"] for n in range(len(vk))] == vk]
+            if not hits and len(vk) == 1 and len(pk) == 1:
+                # the verdict names the second half of a word split across a column break
+                # ("tivae" of constitutivae): VN's whole word opens the line or ends the one before
+                v = r["vn"].strip()
+                hits = [g for g in range(max(line_units[0] - 2, 0), line_units[0] + 1)
+                        if U[g]["text"].endswith(v) and U[g]["text"] != v][-1:]
+                if hits:
+                    # where the print breaks the word can differ from the verdict's VN half (u-|nientur
+                    # against VN's un|iuntur): a first half that makes a known word, nearest the verdict's split
+                    w, ph = U[hits[0]]["text"], vnconv(pm[0].group())
+                    half = max((w[:k] for k in range(1, len(w))),
+                               key=lambda h: (words.ok(h + ph), -abs(len(h) - len(w) + len(v))))
+                    stats["machine: second half of a word split across a column break"] += 1
             if not hits:
                 stats["skip machine: VN word not found on its line"] += 1
                 stats.setdefault("_machine_unfound", []).append((lid, r["vn"], r["print"]))
@@ -985,7 +1102,11 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
         if L.overlaps(tome, gspan) is not None:
             stats["skip machine: covered by a listed difference"] += 1
             continue
-        should = vnconv(r["print"][pm[0].start():pm[-1].end()]) if pm else ""
+        if protected_loss(vk, pk, [U[g]["tok"] in vn._prot for g in range(*gspan)]):
+            stats["skip machine: VN words with no printed line read under them (an unread line?)"] += 1
+            L.held.append((tome, lid, r["vn"], r["print"], "machine"))
+            continue
+        should = half + vnconv(r["print"][pm[0].start():pm[-1].end()]) if pm else ""
         if gspan[1] > gspan[0]:
             sid = U[gspan[0]]["sid"]
             vn_reads = vn.stripped(sid, U[gspan[0]]["s0"], U[gspan[1] - 1]["s1"])
@@ -1000,7 +1121,7 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
             status = f"check: punctuation also differs ({r['vn']} / {r['print']})"
         misprint = False
         if kind == "word":
-            pw = [m.group() for m in pm]
+            pw = [half + m.group() if n == 0 else m.group() for n, m in enumerate(pm)]
             vw = [U[g]["text"] for g in range(*gspan)]
             if not all(words.ok(w) for w in pw):
                 if all(words.ok(w, corpus=False) for w in vw) and typo_shaped(pw, vw):
@@ -1011,7 +1132,7 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
                     status = status or "check: neither reading is in the word lists"
         if ins_gaps:
             should += punct(re.split(r"\s", ins_gaps[1] + " ", maxsplit=1)[0])
-        edit, enote = make_edit(vn, gspan, vnconv(r["print"][pm[0].start():pm[-1].end()]) if pm else "", ins_gaps)
+        edit, enote = make_edit(vn, gspan, half + vnconv(r["print"][pm[0].start():pm[-1].end()]) if pm else "", ins_gaps)
         status = r.get("status") or status or ins_note
         anchor = U[gspan[0]] if gspan[1] > gspan[0] else U[max(gspan[0] - 1, 0)]
         sec = vn.sections[anchor["sid"]]
@@ -1152,6 +1273,70 @@ def find_replace(rows, vn_by_tome):
         applied[sid].append((o0, o1, len(new) - (o1 - o0)))
 
 
+
+# ---------------- hand fixes ----------------
+
+def hand_fixes(L, vn_by_tome, line_by_id, stats):
+    """Apply hand-fixes.tsv: rows no rule gets right.  An entry that matches no row, or
+    more than one, stops the build, so a rebuild that changes the rows shows here."""
+    lines = [l for l in open(HAND, encoding="utf-8") if not l.startswith("#")]
+    for e in csv.DictReader(lines, delimiter="\t"):
+        act, at, match = e["action"], e["line"], e["match"]
+        if act.startswith("add"):
+            tome = at[:2]
+            vn = vn_by_tome[tome]
+            hits = [(sid, m.start()) for sid, sec in vn.sections.items() for m in re.finditer(re.escape(match), sec["text"])]
+            if len(hits) != 1:
+                raise SystemExit(f"hand fix: {match!r} is in VN {len(hits)} times")
+            sid, at0 = hits[0]
+            o0 = at0 + match.index(e["vn_reads"])
+            o1 = o0 + len(e["vn_reads"])
+            ui = [i for i, u in enumerate(vn.units) if u["sid"] == sid and o0 <= u["o0"] and u["o1"] <= o1]
+            gspan = (ui[0], ui[-1] + 1)
+            text = vn.sections[sid]["text"]
+            if not e["should_read"] and text[o1:o1 + 1] == " ":
+                o1 += 1
+            ln = line_by_id[at]
+            sec = vn.sections[sid]
+            row = {"tome": tome, "vn_part": Path(sec["file"]).stem.replace(".la-en", ""), "vn_file": sec["file"],
+                   "vn_section": sid, "print_location": loc_str(tome, [ln]),
+                   "sort": (tome, ln["page"], ln["col"], ln["line"], gspan[0]), "source_file": HAND.name,
+                   "lines": [at], "vn_context": context(vn, gspan), "vn_reads": e["vn_reads"],
+                   "should_read": e["should_read"], "kind": "extra word" if not e["should_read"] else "word",
+                   "basis": BASIS_JOHN if e["why"].startswith("John") else "audit, checked on the page image",
+                   "status": f"hand fix: {e['why']}", "edit": (sid, o0, o1, e["should_read"])}
+            (L.misprints if act == "add-misprint" else L.rows).append(row)
+            stats[f"hand fix: {act}"] += 1
+            continue
+        m = [r for r in L.rows if r["should_read"] == match and any(l.startswith(at) for l in r["lines"])]
+        if len(m) != 1:
+            raise SystemExit(f"hand fix: {act} {at} {match!r} matches {len(m)} rows")
+        r = m[0]
+        if act == "drop":
+            L.rows.remove(r)
+        elif act == "misprint":
+            L.rows.remove(r); r["status"] = ""; L.misprints.append(r)
+        elif act == "should":
+            sid, o0, o1, _ = r["edit"]
+            r["should_read"], r["edit"] = e["should_read"], (sid, o0, o1, e["should_read"])
+        elif act == "respan":
+            sid, o0, o1, _ = r["edit"]
+            text = vn_by_tome[r["tome"]].sections[sid]["text"]
+            near = [x.start() for x in re.finditer(re.escape(e["vn_reads"]), text) if abs(x.start() - o0) < 150]
+            if len(near) != 1:
+                raise SystemExit(f"hand fix: {e['vn_reads']!r} is near {at} {len(near)} times")
+            a = near[0]
+            vn = vn_by_tome[r["tome"]]
+            ui = [i for i, u in enumerate(vn.units) if u["sid"] == sid and a <= u["o0"] and u["o1"] <= a + len(e["vn_reads"])]
+            r["vn_context"] = context(vn, (ui[0], ui[-1] + 1))
+            r.update({"vn_reads": e["vn_reads"], "should_read": e["should_read"], "kind": "word order",
+                      "edit": (sid, a, a + len(e["vn_reads"]), e["should_read"])})
+        else:
+            raise SystemExit(f"hand fix: unknown action {act}")
+        r["status"] = (r["status"] + "; " if r.get("status") else "") + f"hand fix: {e['why']}" if act != "misprint" else ""
+        stats[f"hand fix: {act}"] += 1
+
+
 # ---------------- self-test ----------------
 
 KNOWN = [  # (location prefix, VN reads, should read, phrase in the right VN section, kind)
@@ -1181,6 +1366,20 @@ def self_test(rows, misprints, vn_by_tome):
     # the box missed the line's own last word: it stays, the next two hang
     assert hang_split([["de", [1]], ["explanaverat.", None], ["TERTIA", None], ["SPECIES.", None]],
                       ["de", "explicaverat."]) == (["de", "explanaverat."], ["", "TERTIA", "SPECIES."], True)
+    # case and ae folded: VN's praeterea, VN's *qualitatem
+    assert hang_split([["Et", [1]], ["praeterea", None], ["x", None], ["y", None]], ["Et", "præ-"])[1:] == (["terea", "x", "y"], True)
+    assert hang_split([["in", [1]], ["*qualitatem", None], ["x", None], ["y", None]], ["in", "qua-"])[1:] == (["litatem", "x", "y"], True)
+    # a stray print token (a gutter number): what lies past the print's word count still moves
+    assert hang_split([["de", [1]], ["fine", [1]], ["TERTIA", None], ["SPECIES.", None]], ["de", "fine", "5"]) \
+        == (["de", "fine", "TERTIA"], ["", "SPECIES."], True)
+    assert edge_unboxed([False, True, False, False]) == {0, 2, 3} and edge_unboxed([True, True]) == set()
+    assert edge_unboxed([False, True, False, False], top=False) == {2, 3}
+    assert protected_loss(["fulminis", "si"], ["fulsi"], [True, True])
+    assert not protected_loss(["quod", "si"], ["quodsi"], [True, True])          # VN split a word the print joins
+    assert not protected_loss(["etiam", "enim"], ["etenim"], [False, False])     # words on a read line: ruled as usual
+    assert not protected_loss(["a"], ["b"], [True])                              # no words lost
+    # t2 p. 229: five words on no line and "effective", which maps to the next line
+    assert protected_loss(["calefaciunt", "ad", "inuicem", "ut", "stomachus", "effectiue"], [], [True] * 5 + [False])
     fails = []
     for loc, vr, sr, phrase, kind in KNOWN:
         secs = section_with(vn_by_tome, phrase)
@@ -1329,6 +1528,7 @@ def main():
                 L.misprints.append(r); noted += 1
                 break
     stats["skip: misprint VN's own note already records (misprint list)"] = noted
+    hand_fixes(L, vn_by_tome, {ln["id"]: ln for t in by_tome.values() for ln in t}, stats)
     rows = sorted(L.rows, key=lambda r: (r["sort"][0], r["sort"][1], r["sort"][2], r["sort"][3], r["sort"][4]))
     for n, r in enumerate(rows, 1):
         r["n"] = n
@@ -1345,6 +1545,12 @@ def main():
             w.writerow(COLS)
             for r in rs:
                 w.writerow([str(r.get(c, "")).replace("\t", " ").replace("\n", "\\n") for c in COLS])
+    with open(OUT / "held-unread.tsv", "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(["tome", "line", "vn_reads", "print_reads", "from"])
+        for h in L.held:
+            w.writerow([str(x).replace("\t", " ").replace("\n", "\\n") for x in h])
+    print(f"held back (VN words with no printed line read under them): {len(L.held)} -> {OUT / 'held-unread.tsv'}")
     (OUT / "vn-corrections.json").write_text(json.dumps(
         [{"file": r["vn_file"], "section_id": r["vn_section"], "find": r["find"], "replace": r["replace"],
           "print_location": r["print_location"], "basis": r["basis"], "status": r["status"]} for r in rows],

@@ -1,0 +1,29 @@
+# Hand fixes to the ledger: rows no rule in build_ledger.py gets right.  Each entry must
+# match exactly one row (or, for add, one VN phrase), or the build stops.  Found by the
+# 2026-12-09 audit (docs/jst/audit/rulings-audit-2026-12-09.md) and checked on the page image.
+# action: drop | should (new should_read) | misprint (to the misprint list) | respan (VN's
+# span and the print's words, for a word VN has in another place) | add / add-misprint
+# (match is a VN phrase, unique in the tome; vn_reads the words in it to change).
+action	line	match	vn_reads	should_read	why
+drop	t3-p0398-R	exThomae			machine join of a half-line kraken misread; VN right
+drop	t2-p0629-L	incompailis			ink incompa-|tibilis; VN right (audit 2e)
+drop	t2-p0221-R	ficiunt ad cuiuscumque rei constitudependent			Tesseract put the column's top line at its foot (audit 2f)
+should	t2-p0262-L	digibilem		dirigibilem	ink diri-|gibilem (audit 3)
+should	t1-p0073-R	materiaolitatis		materialitatis	ink materia-|litatis; kraken read the margin number (audit 3)
+should	t2-p0086-R	prioritates l		prioritates	no l on the ink (audit 3)
+should	t2-p0313-L	clarae. QUAESTIO XIV. DE MOTU ET ACTIONE		clarae	the heading is not body text (audit 3)
+misprint	t2-p0809-L	substantis separatiis (Pa			both are Reiser misprints; VN right (audit 3)
+respan	t1-p0064-R	seu praemissa	tamquam praemissa	seu praemissa tamquam	VN has praemissa after tamquam (audit 4)
+respan	t1-p0287-R	noster	intellectus noster	noster intellectus	word order (audit 4)
+respan	t1-p0382-R	genus	dicitur genus	genus dicitur	word order (audit 4)
+respan	t1-p0445-L	sic	sic etiam ex parte ipsius materiae	etiam ex parte ipsius materiae sic	word order (audit 4)
+respan	t1-p0498-R	propria,	propria non sint,	non sint propria,	word order (audit 4)
+respan	t1-p0572-L	realem	proprietatem realem	realem proprietatem	word order (audit 4)
+respan	t1-p0684-R	per rationem sunt	in usu sunt	per rationem sunt in usu	VN has sunt after usu (audit 4)
+respan	t1-p0839-L	passionem	aliquam passionem	passionem aliquam	word order (audit 4)
+respan	t2-p0105-R	seq.	art. seq.	seq. art.	word order (audit 4)
+add	t2-p0330-L-18	q. 1. § *Ea dictis*	Ea	Ex	John's ruling; held back as a loss of the gutter number
+add	t1-p0221-L-29	sunt in materia contingentis,	contingentis	contingenti	ink (audit 5b)
+add	t1-p0834-L-19	sicut e contra, in Theologia	e contra,		ink: sicut | in Theologia (audit 5d)
+add-misprint	t2-p0352-R-48	in dimensionibus habendis	habendis	habendi	John, p14: Reiser misprint
+add-misprint	t2-p0683-L-15	consequenter etiam res unitae	unitae	unita	John, p14: Reiser misprint
