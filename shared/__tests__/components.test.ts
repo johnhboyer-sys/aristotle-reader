@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, within } from '@testing-library/svelte';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/svelte';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Window } from 'happy-dom';
 import Reader from '../components/Reader.svelte';
@@ -273,7 +273,7 @@ describe('Search.svelte in the address bar', () => {
 
     // Back to any form: the default, so ef leaves the URL.
     await fireEvent.click(screen.getByLabelText('Any form of this word', { selector: 'input[name="engforms"]' }));
-    await fireEvent.click(screen.getByRole('button', { name: 'Search' }));
+    await fireEvent.click(await screen.findByRole('button', { name: 'Search' }));
     expect(window.location.search).toBe('?e=virtue');
     await vi.waitFor(() => expect(search).toHaveBeenCalledTimes(2));
     expect(vi.mocked(search).mock.calls[1][7]).toBe(true);
@@ -909,6 +909,97 @@ describe('Reader.svelte', () => {
     expect([...container.querySelectorAll('.english-col .bk-num')].map(b => b.textContent)).toEqual(['1', '2']);
   });
 
+  // A chapter that opens mid-column names its first line, in the Greek and the English.
+  const openingBook = (column: string, lines: number[], start: number, ticks: [number, number][]): BookData => {
+    const book: BookData = structuredClone(fixtureBook);
+    const seg = book.segments[0];
+    seg.column = column;
+    seg.greek = lines.map(n => ({ n, text: 'λόγος', tokens: [{ t: 'λόγος', o: 0, k: 'logos' }] }));
+    seg.english = {
+      text: 'Alpha one. Beta two. Gamma three.',
+      notes: [],
+      markers: [],
+      bekker: ticks.map(([n, offset]) => ({ n, offset, real: true })),
+    };
+    seg.chapterStarts = [
+      { chapter: '1', beforeLine: lines[0], wordIndex: 0, engOffset: 0, bekker: `${column}${lines[0]}` },
+      { chapter: '2', beforeLine: start, wordIndex: 0, engOffset: 11, bekker: `${column}${start}` },
+    ];
+    return book;
+  };
+
+  it("labels a chapter's first line with its column letter, in the Greek and the English", async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17], 16, [[14, 0], [16, 11], [17, 21]]);
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book } });
+    await screen.findByText(/Alpha/);
+    const line = container.querySelector('#L1a-16 .line-num');
+    expect(line?.textContent).toBe('a16');
+    expect(container.querySelector('#L1a-17 .line-num')?.textContent).toBe('');
+    const ticks = [...container.querySelectorAll('.english-col .bk-num')];
+    expect(ticks.map(t => t.textContent)).toEqual(['a14', 'a16', '17']);
+    expect(ticks[1]).toHaveAttribute('data-bekker-column', '1a');
+    expect(ticks[1]).toHaveAttribute('data-bekker-line', '16');
+    expect(line).toHaveAttribute('data-bekker-column', '1a');
+    expect(line).toHaveAttribute('data-bekker-line', '16');
+  });
+
+  it.each([false, true])("labels a chapter's first line in running Greek (B reader: %s)", async b => {
+    localStorage.setItem('reader-running-greek', '1');
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17], 16, [[14, 0], [16, 11], [17, 21]]);
+    try {
+      const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, b } });
+      await screen.findByText(/Alpha/);
+      expect(container.querySelector('#L1a-16 .line-num')?.textContent).toBe('a16');
+      expect(container.querySelector('#L1a-17 .line-num')?.textContent).toBe('');
+    } finally {
+      localStorage.removeItem('reader-running-greek');
+    }
+  });
+
+  it('adds the English opening tick when the English has none at the chapter start', async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17], 16, [[14, 0], [17, 21]]);
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book } });
+    await screen.findByText(/Alpha/);
+    const ticks = [...container.querySelectorAll('.english-col .bk-num')];
+    expect(ticks.map(t => t.textContent)).toEqual(['a14', 'a16', '17']);
+    expect(ticks[1]).toHaveAttribute('data-bekker-column', '1a');
+    expect(ticks[1]).toHaveAttribute('data-bekker-line', '16');
+    expect(ticks[1]).toHaveAttribute('data-bekker-open');
+  });
+
+  it('shows the lettered form when the chapter opens on a multiple of five', async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1b', [24, 25, 26], 25, [[24, 0], [25, 11], [26, 21]]);
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book } });
+    await screen.findByText(/Alpha/);
+    expect(container.querySelector('#L1b-25 .line-num')?.textContent).toBe('b25');
+    expect([...container.querySelectorAll('.english-col .bk-num')].map(t => t.textContent)).toEqual(['b24', 'b25', '26']);
+  });
+
+  it('adds no label when the chapter opens on line 1', async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1b', [1, 2, 3], 1, [[1, 0], [2, 11], [3, 21]]);
+    book.segments[0].chapterStarts = [book.segments[0].chapterStarts![0]];
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book } });
+    await screen.findByText(/Alpha/);
+    expect(container.querySelectorAll('[data-bekker-open]')).toHaveLength(0);
+    expect(container.querySelector('#L1b-1 .line-num')?.textContent).toBe('1');
+    expect([...container.querySelectorAll('.english-col .bk-num')].map(t => t.textContent)).toEqual(['1', '2', '3']);
+  });
+
+  it('leaves a non-Bekker work alone', async () => {
+    window.history.replaceState(null, '', '/Isa/book/1');
+    const book = openingBook('1a', [14, 15, 16, 17], 16, [[14, 0], [16, 11], [17, 21]]);
+    const { container } = render(Reader, { props: { work: 'Isa', bookNum: 1, bookData: book } });
+    await screen.findByText(/Alpha/);
+    expect(container.querySelectorAll('[data-bekker-open]')).toHaveLength(0);
+    expect([...container.querySelectorAll('.english-col .bk-num')].map(t => t.textContent)).toEqual(['14', '16', '17']);
+    expect(container.querySelector('#L1a-16 .line-num')?.textContent).toBe('');
+  });
+
   it('snaps ?loc= to the nearest Greek line when the cited line is not a line start', async () => {
     // LSJ cites its own editions' lineation, off by a line or two from ours
     // (docs/spec-lsj-citations.md decision 8), and the link gate lets those
@@ -1131,44 +1222,90 @@ describe('Reader level columns', () => {
     }
   }
 
+  // One Greek per chapter: a chapter that crosses a Bekker column, with a paragraph starting in the
+  // second, is one row (one curve, no break in the Greek) while levelling is on, and two with it off.
+  async function chapterAcrossColumns(level: boolean) {
+    const { fetchLevel } = await import('../lib/data');
+    vi.mocked(fetchLevel).mockReset().mockImplementation(async () => null).mockResolvedValue({
+      v: 1, t: { third: { src: 'haiku', a: [['1094a', '1', 0, '1', 2, 'virtue']] } },
+    });
+    if (!level) localStorage.setItem('reader-level', '0');
+    const first = fixtureBook.segments[0];
+    const book: BookData = { book: 1, segments: [first, {
+      id: 'seg2', column: '1094b', greek: [{ n: 1, text: 'δεύτερος', tokens: [] }, { n: 2, text: 'τρίτος', tokens: [] }],
+      english: { text: 'Second column starts a paragraph.', notes: [], markers: [], paraStart: true,
+        bekker: [{ n: 1, offset: 0, real: true }] },
+      third: [{ chapter: '1', cont: true, para: true, text: 'Ostwald continues here.',
+        bekker: [{ n: 1, offset: 0, real: true }] }],
+    }] };
+    const { container } = render(Reader, { props: { work: 'EN', bookData: book, b: true } });
+    await screen.findByText('Ostwald continues here.');
+    if (level) await vi.waitFor(() => expect(fetchLevel).toHaveBeenCalled());
+    await new Promise(r => setTimeout(r, 0));
+    return container;
+  }
+
+  it('renders a chapter that spans two Bekker columns as one row with levelling on, and two with it off', async () => {
+    let container = await chapterAcrossColumns(true);
+    await vi.waitFor(() => expect(container.querySelectorAll('.seg-row[data-chapter]')).toHaveLength(1));
+    const row = container.querySelector<HTMLElement>('.seg-row')!;
+    // One Greek column holds both Bekker columns, with their ids and line numbers intact.
+    expect(row.querySelectorAll(':scope > .greek-col').length).toBe(1);
+    expect(row.querySelectorAll('.greek-col .column-lines')).toHaveLength(2);
+    expect(row.querySelector('#col-1094b')).toBeTruthy();
+    expect(row.querySelector('.greek-col [id^="L1094b-"]')).toBeTruthy();
+    // The English keeps its paragraph break at the join.
+    expect(row.querySelectorAll('.english-col .para-br').length).toBeGreaterThan(0);
+    cleanup();
+    localStorage.removeItem('reader-level');
+
+    container = await chapterAcrossColumns(false);
+    expect(container.querySelectorAll('.seg-row[data-chapter]')).toHaveLength(2);
+    expect(container.querySelectorAll('.greek-col')).toHaveLength(2);
+  });
+
   it('defaults to on with matching data and settles with zero layout', async () => {
     const container = await mountLevelReader();
     expect(await screen.findByRole('checkbox', { name: 'Level columns' })).toBeChecked();
     expectNoLevelling(container);
   });
 
-  it.each([true, false])('the taller column leads, nothing is clipped, and disabling clears it (scroll timeline supported: %s)', async (supportsTimeline) => {
+  it.each([
+    { supportsTimeline: true, greekHeight: 500 },
+    { supportsTimeline: false, greekHeight: 800 },
+  ])('the English leads, the Greek follows at height $greekHeight with scroll timeline $supportsTimeline',
+    async ({ supportsTimeline, greekHeight }) => {
     vi.stubGlobal('CSS', Object.assign(Object.create(CSS), { supports: () => supportsTimeline }));
     vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
-      if (this.matches('.greek-col, .greek-col > .lc-content')) return new DOMRect(80, 0, 400, 500);
+      if (this.matches('.greek-col, .greek-col > .lc-content')) return new DOMRect(80, 0, 400, greekHeight);
       if (this.matches('.english-col, .english-col > .lc-content')) return new DOMRect(544, 0, 400, 600);
-      if (this.matches('.tok')) return new DOMRect(100, 250, 30, 20);
+      if (this.matches('.line-num')) return new DOMRect(80, 300, 12, 12);
+      if (this.matches('.bk-num')) return new DOMRect(950, 300, 12, 12);
       return new DOMRect();
     });
-    // the anchor's English word: a row is levelled only by verified pairs
-    vi.spyOn(Range.prototype, 'getBoundingClientRect').mockReturnValue(new DOMRect(560, 300, 40, 20));
     // a page that scrolls: one that does not is left unlevelled
     vi.spyOn(document.documentElement, 'scrollHeight', 'get').mockReturnValue(4000);
     const container = await mountLevelReader();
     const english = container.querySelector<HTMLElement>('.english-col')!;
     const greek = container.querySelector<HTMLElement>('.greek-col')!;
     const greekContent = greek.querySelector<HTMLElement>('.lc-content')!;
-    // The English is the taller here: it leads, and the shorter Greek follows in a box as tall as the row.
     await vi.waitFor(() => expect(greek).toHaveClass('lc-follower'));
     expect(english).not.toHaveClass('lc-follower');
-    expect(greek).toHaveStyle('--lc-height: 600px');
+    for (const marker of [greek.querySelector('.line-num'), english.querySelector('.bk-num')]) {
+      expect(marker).toHaveAttribute('data-bekker-column', '1094a');
+      expect(marker).toHaveAttribute('data-bekker-line', '1');
+    }
+    expect(greek).toHaveStyle(`--lc-height: ${Math.max(600, greekHeight)}px`);
     const sheet = document.head.querySelector('style[id^="reader-level-"]');
     if (supportsTimeline) {
       expect(sheet?.textContent).toContain(`@keyframes ${sheet?.id}-0`);
       expect(greekContent.style.getPropertyValue('animation-timeline')).toBe('scroll(root block)');
-      expect(greekContent.style.getPropertyValue('animation-range')).toBe('0px 600px');
-      // the script's value underneath, for the frame before the animation starts
-      expect(greek.style.getPropertyValue('--lc-y')).toMatch(/px$/);
+      expect(greekContent.style.getPropertyValue('animation-range')).toBe(`0px ${Math.max(600, greekHeight)}px`);
     } else {
       expect(sheet).toBeNull();
-      expect(greek.style.getPropertyValue('--lc-y')).not.toBe('');
     }
-    // A click no longer changes the lead: not on the shorter Greek (which once made it lead), nor in the English.
+    // The same opening position applies before a timeline starts and in script mode.
+    expect(greek.style.getPropertyValue('--lc-y')).toBe('0px');
     await fireEvent.click(greek.querySelector('.tok') ?? greekContent);
     expect(greek).toHaveClass('lc-follower');
     expect(english).not.toHaveClass('lc-follower');
@@ -1178,6 +1315,93 @@ describe('Reader level columns', () => {
     await fireEvent.click(screen.getByRole('checkbox', { name: 'Level columns' }));
     await vi.waitFor(() => expectNoLevelling(container));
     expect(document.head.querySelector('style[id^="reader-level-"]')).toBeNull();
+  });
+
+  it('shows the meeting-line carets in level mode in Both view only', async () => {
+    vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+      if (this.matches('.greek-col, .greek-col > .lc-content')) return new DOMRect(80, 0, 400, 900);
+      if (this.matches('.english-col, .english-col > .lc-content')) return new DOMRect(544, 0, 400, 600);
+      if (this.matches('.line-num')) return new DOMRect(80, 300, 12, 12);
+      if (this.matches('.bk-num')) return new DOMRect(950, 300, 12, 12);
+      return new DOMRect();
+    });
+    vi.spyOn(document.documentElement, 'scrollHeight', 'get').mockReturnValue(4000);
+    const container = await mountLevelReader();
+    await vi.waitFor(() => expect(container.querySelector('.greek-col')).toHaveClass('lc-follower'));
+    expect(container.querySelectorAll('.lc-caret[aria-hidden="true"]')).toHaveLength(2);
+    await fireEvent.click(screen.getByRole('checkbox', { name: 'Level columns' }));
+    await vi.waitFor(() => expectNoLevelling(container));
+    expect(container.querySelector('.lc-caret')).toBeNull();
+  });
+
+  it('reveals a citation and keyboard focus inside the taller Greek clip at 844×390', async () => {
+    // A 2 px Greek offset on the row's first lines partly clips the line, at the middle line this geometry was built for.
+    window.history.replaceState(null, '', '/EN/book/1?trans=ostwald&lcline=middle#1094a1');
+    vi.spyOn(window, 'innerWidth', 'get').mockReturnValue(844);
+    vi.spyOn(window, 'innerHeight', 'get').mockReturnValue(500);
+    vi.spyOn(document.documentElement, 'clientHeight', 'get').mockReturnValue(390);
+    vi.stubGlobal('CSS', Object.assign(Object.create(CSS), { supports: () => false }));
+    vi.spyOn(document.documentElement, 'scrollHeight', 'get').mockReturnValue(1500);
+    const rowTop = 1000;
+    let scroll = 860;
+    vi.spyOn(window, 'scrollY', 'get').mockImplementation(() => scroll);
+    const jump = vi.spyOn(window, 'scrollTo').mockImplementation((options?: ScrollToOptions | number) => {
+      if (typeof options === 'object' && options.top !== undefined) scroll = options.top;
+    });
+    const translate = (el: Element) =>
+      Number.parseFloat(el.closest<HTMLElement>('.greek-col')?.style.getPropertyValue('--lc-y') || '0');
+    const computed = window.getComputedStyle.bind(window);
+    vi.spyOn(window, 'getComputedStyle').mockImplementation((el, pseudo) => {
+      const style = computed(el, pseudo);
+      if (el.matches('.greek-line')) {
+        Object.defineProperties(style, {
+          fontSize: { configurable: true, value: '18px' },
+          lineHeight: { configurable: true, value: '24px' },
+        });
+      }
+      if (!el.matches('.greek-col > .lc-content')) return style;
+      Object.defineProperty(style, 'transform', { configurable: true, value: `matrix(1, 0, 0, 1, 0, ${translate(el)})` });
+      return style;
+    });
+    vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+      const y = rowTop - scroll;
+      if (this.matches('.greek-col')) return new DOMRect(40, y, 350, 380);
+      if (this.matches('.greek-col > .lc-content')) return new DOMRect(40, y + translate(this), 350, 380);
+      if (this.matches('.english-col, .english-col > .lc-content')) return new DOMRect(440, y, 350, 90);
+      if (this.matches('.line-num')) return new DOMRect(40, y + 8 + translate(this), 12, 12);
+      if (this.matches('.bk-num')) return new DOMRect(820, y + 6, 12, 12);
+      if (this.matches('.greek-line, .tok')) return new DOMRect(40, y + translate(this), 30, 20);
+      return new DOMRect();
+    });
+    const container = await mountLevelReader();
+    const greek = container.querySelector<HTMLElement>('.greek-col')!;
+    const citation = greek.querySelector<HTMLElement>('.greek-line')!;
+    const token = greek.querySelector<HTMLElement>('.tok')!;
+    await vi.waitFor(() => expect(greek).toHaveClass('lc-follower'));
+    const shown = (el: HTMLElement) => {
+      const rect = el.getBoundingClientRect();
+      const clip = greek.getBoundingClientRect();
+      return rect.top < Math.min(390, clip.bottom) && rect.bottom > Math.max(60, clip.top);
+    };
+    await vi.waitFor(() => expect(jump).toHaveBeenCalledWith(expect.objectContaining({ behavior: 'instant' })));
+    // The first lines are the row's first pair, so the Greek sits 2 px up from the row's start.
+    expect(scroll).toBeCloseTo(783);
+    expect(shown(citation)).toBe(true);
+
+    scroll = 851;
+    await fireEvent.scroll(window);
+    // Focus lands on a partially clipped line. It should move even though some text is visible.
+    await vi.waitFor(() => {
+      expect(shown(citation)).toBe(true);
+      expect(greek.getBoundingClientRect().top - citation.getBoundingClientRect().top).toBeCloseTo(2);
+    });
+    jump.mockClear();
+    token.focus();
+    await vi.waitFor(() => expect(jump).toHaveBeenCalledWith(expect.objectContaining({ behavior: 'instant' })));
+    expect(scroll).toBeCloseTo(783);
+    await fireEvent.scroll(window);
+    await vi.waitFor(() => expect(shown(citation)).toBe(true));
+    expect(shown(token)).toBe(true);
   });
 
   it('restores the off preference and clears it on reset', async () => {

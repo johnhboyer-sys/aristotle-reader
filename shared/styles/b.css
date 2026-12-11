@@ -381,6 +381,7 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 .dir-b .b-ec .para-br + .bk-seg::before { width: 1.3em; }
 .dir-b .b-ec .bk-num { position: absolute; left: -48px; width: 38px; transform: none; margin-top: var(--b-number-top); text-align: right; font: 400 var(--b-number-size)/1 var(--sans); color: var(--faint); text-indent: 0; }
 .dir-b .b-ec .bk-num.col-num { color: var(--red-ink); }
+.dir-b .b-ln, .dir-b .b-ec .bk-num[data-bekker-open] { white-space: nowrap; }
 .dir-b .b-ec .bk-num.approx { font-style: italic; opacity: 1; }
 .dir-b .b-row[style*="--n:1"] .b-ec .bk-num { left: -60px; width: 48px; }
 .dir-b .b-text.busse .bk-num { display: none; }
@@ -491,8 +492,6 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 
   .dir-b .b-text[data-view="both"] .b-ec { hyphens: auto; -webkit-hyphens: auto; }
   .dir-b .b-ec { hyphenate-limit-chars: 7 3 3; -webkit-hyphenate-limit-lines: 1; hyphenate-limit-lines: 1; }
-  .dir-b .b-text[data-view="both"] .b-ec .bk-num:not(.col-num) { display: none; }
-  .dir-b .b-text[data-view="both"] .b-ec .bk-num.col-num { right: -22px; }
   :root[data-theme="dark"] .dir-b .b-text[data-view="both"] .b-row { background-image: linear-gradient(#34332f, #34332f); }
 
   .dir-b .b-rh { padding: 0 8px; gap: 4px; }
@@ -536,7 +535,7 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
   .dir-b .b-note { width: 340px; }
 
   /* Rounds 4–7: phone parallel columns, hanging lines and margin labels. */
-  .dir-b .b-text[data-view="both"] { --hang: 20px; --chgap: 4px; padding-left: 48px; padding-right: 26px; }
+  .dir-b .b-text[data-view="both"] { --hang: 20px; --chgap: 4px; padding-left: 48px; padding-right: 30px; }
   .dir-b .b-text[data-view="both"] .b-row, .dir-b .b-text.chapter-section[data-view="both"] .b-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; column-gap: 14px; row-gap: 0; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 0; background: linear-gradient(#d9d7d0, #d9d7d0) no-repeat 50% 0 / 1px 100%; }
   .dir-b .b-text[data-view="both"] .b-ec { border: 0; padding: 0; color: var(--ink); }
   .dir-b .b-text[data-view="both"] .b-ec + .b-ec { margin-top: 4px; padding-top: 10px; border-top: 1px solid var(--line2); }
@@ -546,6 +545,9 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
   .dir-b .b-text[data-view="both"] .b-ln.col { top: var(--b-number-top); left: -40px; width: 34px; text-align: right; text-indent: 0; white-space: nowrap; }
   .dir-b .b-text[data-view="both"] .b-ec .bk-num { --b-number-size: 12px; left: auto; right: -24px; width: 20px; text-align: left; }
   .dir-b .b-text[data-view="english"] .b-row[style*="--n:2"] { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
+}
+@media (max-width: 700px), (max-width: 960px) and (max-height: 500px) {
+  .dir-b .b-text[data-view="both"] .b-ec .bk-num[data-overprinted] { visibility: hidden; }
 }
 /* Rounds 5–7: a phone held sideways. The bar stays sticky and hides on scroll. */
 @media (max-width: 960px) and (max-height: 500px) {
@@ -558,6 +560,8 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
   .dir-b .b-rh.b-rh-away::after { visibility: hidden; }
   .dir-b .b-text { padding-left: 60px; padding-right: 16px; }
   .dir-b .b-text[data-view="both"] .b-row { column-gap: 48px; }
+  .dir-b .b-text[data-view="both"] { padding-right: 52px; }
+  .dir-b .b-text[data-view="both"] .b-ec .bk-num { left: auto; right: -48px; width: 44px; text-align: left; }
   .dir-b .b-text[data-view="english"] { padding-left: max(60px, calc((100% - 664px) / 2)); }
   .dir-b .b-text[data-view="english"] .b-row { max-width: 664px; }
   .dir-b .b-text[data-view="greek"] { padding-left: max(52px, calc((100% - 600px) / 2)); }

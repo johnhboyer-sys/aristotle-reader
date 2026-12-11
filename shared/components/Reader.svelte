@@ -3,7 +3,8 @@
   import { fade } from 'svelte/transition';
   import { rowGroups } from '../lib/row-groups';
   import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
-  import { animateLevel, clearLevel, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, type LeveledRow } from '../lib/level-layout';
+  import { READ } from '../lib/level-columns';
+  import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
   import { englishQueryUnits, greekFold } from '../lib/search';
   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
   import { measureGreekTrack as measureTrack, measuresGreekTrack } from '../lib/greek-track';
@@ -537,7 +538,7 @@
     clearLevel(leveledRows);
     leveledRows = [];
     // Kept whether or not anything levels, so a phone's bars sliding never rebuild (see onLevelResize).
-    levelViewport = document.documentElement.clientHeight || window.innerHeight;
+    levelViewport = levelViewportHeight();
     levelWidth = window.innerWidth;
     // Rows whose columns stack are skipped in setupLevel.
     if (readerBody && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {
@@ -580,7 +581,7 @@
 
   function onLevelResize() {
     // A phone's bars sliding in or out resize the window without changing the layout.
-    if (window.innerWidth === levelWidth && (document.documentElement.clientHeight || window.innerHeight) === levelViewport) return;
+    if (window.innerWidth === levelWidth && levelViewportHeight() === levelViewport) return;
     clearTimeout(levelResizeTimer);
     levelResizeTimer = setTimeout(scheduleEven, 120);
   }
@@ -999,13 +1000,16 @@
   })();
 
   $: joinColumns = b && view !== 'greek' && !chapterSection && !busse;
+  // Levelled columns move the Greek as one piece, so a chapter's Greek is one row, whatever its English paragraphs.
+  $: wholeChapters = !!(levelEnabled && view === 'both' && Array.isArray(levelAnchors));
   $: displaySegments = joinColumns
-    ? rowGroups(segments, trans === 'compare' ? [compareLeft, compareRight] : [trans], translations)
+    ? rowGroups(segments, trans === 'compare' ? [compareLeft, compareRight] : [trans], translations, wholeChapters)
         .map(group => {
           const sources = group.map(r => ({
             seg: enrichedSegments[r.segmentIndex].seg,
             block: enrichedSegments[r.segmentIndex].blocks[r.blockIndex],
             bi: r.blockIndex,
+            paragraph: r.paragraph,
           }));
           const first = sources[0];
           const joinFlow = (id: string): FlowPart[] => sources.flatMap((source, i) => {
@@ -1019,7 +1023,9 @@
               ...(p.n === 1 && !p.para ? { column: source.seg.column } : {}),
               ...(j === firstTick ? { anchor: source.seg.column } : {}),
             }));
-            return i && marked.length ? [{ text: ' ', n: null, real: false }, ...marked] : marked;
+            // A paragraph start inside a joined row keeps its break in the English.
+            const join: FlowPart = source.paragraph ? { text: null, n: null, real: false, para: true } : { text: ' ', n: null, real: false };
+            return i && marked.length ? [join, ...marked] : marked;
           });
           const block: EnrichedBlock = {
             ...first.block,
@@ -1085,7 +1091,7 @@
   function updateChapterContext() {
     if (b) {
       // Name the chapter whose head reached 40% of the reading area.
-      const line = readingTop() + 0.4 * (window.innerHeight - readingTop());
+      const line = readingTop() + 0.4 * (levelViewportHeight() - readingTop());
       const heads = [...document.querySelectorAll<HTMLElement>('.reader-body .chapter-head')];
       let at = heads[0];
       for (const h of heads) {
@@ -1195,18 +1201,25 @@
     requestAnimationFrame(() => {
       if (!el.isConnected || document.activeElement !== el) return;
       const r = el.getBoundingClientRect();
-      const box = follower.getBoundingClientRect();
-      const shown = r.bottom > Math.max(readingTop(), box.top) && r.top < Math.min(window.innerHeight, box.bottom);
-      if (!shown) centreOn(el);
+      const area = { viewport: levelViewportHeight(), inset: levelInset() };
+      const row = leveledRows.find(row => row.follower === follower);
+      if (row && !focusIsVisible(row, r, area)) {
+        const s = scrollToPlace(leveledRows, el, area);
+        if (s === null) centreOn(el);
+        else window.scrollTo({ top: s, behavior: 'instant' });
+      }
     });
   }
 
   // Centre a line on screen. One in a shorter, sliding column moves at its own rate as the page scrolls: aim at
   // the scroll that puts it there.
   function centreOn(el: HTMLElement) {
-    const s = scrollToPlace(leveledRows, el, (window.innerHeight - el.getBoundingClientRect().height) / 2);
-    if (s === null) el.scrollIntoView({ behavior: 'auto', block: 'center' });
-    else window.scrollTo({ top: s, behavior: 'instant' });
+    const area = { viewport: levelViewportHeight(), inset: levelInset() };
+    const s = scrollToPlace(leveledRows, el, area);
+    if (s === null) {
+      const rect = el.getBoundingClientRect();
+      window.scrollTo({ top: window.scrollY + rect.top - centreTarget(rect.height, area), behavior: 'auto' });
+    } else window.scrollTo({ top: s, behavior: 'instant' });
   }
 
   function scrollToCitation(column: string, line: number, sub?: string) {
@@ -1354,13 +1367,13 @@
   // flowParts). A GreekLine may be a partial slice of a real line (cont = its
   // tail half, after a mid-line chapter split): it suppresses the repeated id.
   type RLine = GreekLine & { cont?: boolean };
-  interface Block { sources?: { seg: Segment; block: Block; bi: number }[]; chapter: string | null; bekker: string; lines: RLine[]; flow: FlowPart[]; oflows: Record<string, FlowPart[]>; otables: Record<string, { n: number; rows: string[][]; column?: string }[]>; sidenotes: number[]; figs: number[]; anchorless?: Record<string, string[]>; }
+  interface Block { sources?: { seg: Segment; block: Block; bi: number; paragraph: boolean }[]; chapter: string | null; bekker: string; lines: RLine[]; flow: FlowPart[]; oflows: Record<string, FlowPart[]>; otables: Record<string, { n: number; rows: string[][]; column?: string }[]>; sidenotes: number[]; figs: number[]; anchorless?: Record<string, string[]>; }
   // EnrichedBlock annotates each block with the chapter it belongs to (tracking
   // across segments so continuation blocks know their chapter too).
   interface EnrichedBlock extends Block { currentChapter: string; }
   // A flowing-prose part: either a text run (n null) or a Bekker margin marker
   // (text null) placed at an exact mid-sentence offset — no row break.
-  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; }
+  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string; }
 
   // The char position where token `w` begins in a line's text (0 at the start,
   // text.length at/after the end), so a cut preserves the verbatim
@@ -1450,7 +1463,7 @@
   // marks. (It also keeps `.para-br + .bk-seg` adjacency intact when a tick
   // lands exactly on a paragraph start.) Ticks with an attached table — or
   // with no following text run — keep the standalone rendering.
-  type Tick = { n: number | null; real: boolean; column?: string; sourceColumn?: string; anchor?: string };
+  type Tick = { n: number | null; real: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string };
   type RenderPart = FlowPart & { tick?: Tick };
   function attachTicks(parts: FlowPart[], tableNs: Set<string> = new Set()): RenderPart[] {
     const isText = (p: FlowPart | undefined): p is FlowPart => !!p && p.text !== null && p.text !== '\n';
@@ -1462,7 +1475,7 @@
       if (isTick && part.n !== null && !tableNs.has(`${part.sourceColumn ?? ''}:${part.n}`)) {
         const next = parts[i + 1];
         if (isText(next)) {
-          out.push({ ...next, tick: { n: part.n, real: part.real, column: part.column, sourceColumn: part.sourceColumn, anchor: part.anchor } });
+          out.push({ ...next, tick: { n: part.n, real: part.real, column: part.column, sourceColumn: part.sourceColumn, anchor: part.anchor, open: part.open, openRef: part.openRef } });
           i += 1;
           continue;
         }
@@ -1472,7 +1485,7 @@
         // previous-line attachment this helper exists to prevent).
         if (isBreak(next) && isText(parts[i + 2])) {
           out.push(next);
-          out.push({ ...parts[i + 2], tick: { n: part.n, real: part.real, column: part.column, sourceColumn: part.sourceColumn, anchor: part.anchor } });
+          out.push({ ...parts[i + 2], tick: { n: part.n, real: part.real, column: part.column, sourceColumn: part.sourceColumn, anchor: part.anchor, open: part.open, openRef: part.openRef } });
           i += 2;
           continue;
         }
@@ -1961,8 +1974,8 @@
   function inViewport(el: HTMLElement): boolean {
     const r = el.getBoundingClientRect();
     const clip = el.closest('.lc-follower')?.getBoundingClientRect();
-    const top = Math.max(readingTop(), clip?.top ?? -Infinity);
-    const bottom = Math.min(window.innerHeight, clip?.bottom ?? Infinity);
+    const top = Math.max(clip ? levelInset() : readingTop(), clip?.top ?? -Infinity);
+    const bottom = Math.min(levelViewportHeight(), clip?.bottom ?? Infinity);
     return r.bottom > top && r.top < bottom;
   }
 
@@ -1993,6 +2006,36 @@
     // Escape returns focus to the word the panel was showing (R-A4), after
     // the panel has handed focus back to where it opened.
     if (word) tick().then(() => word.focus({ preventScroll: true }));
+  }
+
+  // A chapter's first line always shows its Bekker reference ("a16", "b25"),
+  // in the Greek and in every English column, however the line is numbered.
+  // A chapter that opens on line 1 keeps its column label. Null for chapters
+  // of non-Bekker works and section-numbered ones.
+  function chapterOpen(column: string, block: Block): { n: number; ref: string; label: string } | null {
+    if (hideLineNums || nonBekker || chapterSection || !block.chapter) return null;
+    const l = block.lines[0];
+    if (!l || (l.n === 1 && !l.sub)) return null;
+    const ref = lineRef(l.n, l.sub);
+    return { n: l.n, ref, label: `${column.slice(-1)}${ref}` };
+  }
+  // The flow with the chapter's opening tick labelled, or added when the
+  // English has none at the chapter's first word. A later tick for the same
+  // line is dropped: the chapter has one line of that number.
+  function openFlow(flow: FlowPart[], column: string, block: Block): FlowPart[] {
+    const o = chapterOpen(column, block);
+    if (!o) return flow;
+    const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
+    const firstText = flow.findIndex(p => p.text !== null && p.text !== '\n');
+    const lead = firstText === -1 ? flow.length : firstText;
+    const at = flow.findIndex((p, i) => i < lead && isTick(p) && p.n === o.n);
+    const mark = { open: o.label, openRef: o.ref, real: true };
+    if (at !== -1) return flow.map((p, i) => i === at ? { ...p, ...mark } : p);
+    const dup = flow.findIndex((p, i) => i >= lead && isTick(p) && p.n === o.n);
+    const rest = flow.filter((_, i) => i !== dup);
+    const sourceColumn = flow.find(p => p.sourceColumn)?.sourceColumn;
+    const tick: FlowPart = { text: null, n: o.n, ...mark, ...(sourceColumn ? { sourceColumn } : {}) };
+    return [...rest.slice(0, lead), tick, ...rest.slice(lead)];
   }
 
   // Show line number only for multiples of 5 (and line 1). Suppressed entirely
@@ -2141,9 +2184,9 @@
                 {#if item.table}
                   <!-- Greek inline table (the TLG ⎪ column square, e.g. De Int 22a). -->
                   <table class="greek-table"><tbody>
-                    {#each item.rows as row}
+                    {#each item.rows as row, ri}
                       <tr id={lineAnchor(seg.column, row.n, row.sub)} class:target={targetId === lineAnchor(seg.column, row.n, row.sub)}>
-                        <td class="line-num">{showLineNum(row.n, row.sub)}</td>
+                        <td class="line-num" data-bekker-column={seg.column} data-bekker-line={lineRef(row.n, row.sub)}>{(li === 0 && ri === 0 ? chapterOpen(seg.column, block)?.label : undefined) ?? showLineNum(row.n, row.sub)}</td>
                         {#each (row.cells ?? []) as cell}
                           <td class="line-text" lang="grc">{@render greekToks(cellParts(cell))}</td>
                         {/each}
@@ -2151,7 +2194,8 @@
                     {/each}
                   </tbody></table>
                 {:else}
-                  {@const num = lineLabel(seg.column, item.line, bi === 0 && li === 0)}
+                  {@const opening = li === 0 ? chapterOpen(seg.column, block) : null}
+                  {@const num = opening?.label ?? lineLabel(seg.column, item.line, bi === 0 && li === 0)}
                   <!-- No whitespace between the parts below: with Running Greek the
                        lines are inline, and a space between the margin number, the
                        chit and the text would let a line break land between them,
@@ -2173,7 +2217,7 @@
                        Drawn from data-chit by ::before so copying and the offset
                        walkers never see it. -->
                   <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={!item.line.cont && targetId === lineAnchor(seg.column, item.line.n, item.line.sub)} class:cont={item.line.cont} class:b-gl={b}
-                    >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
+                    >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" data-bekker-column={seg.column} data-bekker-line={lineRef(item.line.n, item.line.sub)} class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
                     >{#if !item.line.cont && !item.line.sub && quoteStarts.has(`${seg.column}:${item.line.n}`)}<span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}
                       >{#each quoteStarts.get(`${seg.column}:${item.line.n}`) ?? [] as q}<QuotationMarker quotation={q} />{/each}</span
                     >{/if}<span class="line-text" class:b-lt={b} lang="grc">{@render greekToks(lineParts(item.line))}</span
@@ -2205,16 +2249,18 @@
        Bekker numbers. The footnote/table-bearing translation ('third' slot)
        uses renderThird + clickable `[^N]` markers + diagram tables; the rest
        use plain highlightEng. Works for any number of translations. -->
-  {#snippet bekkerNum(tick: Tick, block: Block, transId: string)}
+  {#snippet bekkerNum(tick: Tick, transId: string, column: string)}
     {@const spied = joinColumns && view === 'english' && transId === (trans === 'compare' ? compareLeft : trans)}
     {@const columnAnchor = spied && tick.anchor ? `col-${tick.anchor}` : undefined}
-    <span class="bk-num" class:col-num={!!tick.column} class:approx={!tick.real}
+    <span class="bk-num" use:watchBekkerTick={b} class:col-num={!!tick.column} class:approx={!tick.real}
       class:segment={!!columnAnchor} id={columnAnchor}
-      data-cite={spied && tick.sourceColumn && tick.n !== null ? `${tick.sourceColumn}${tick.n}` : undefined}>{tick.column && vw > 700 ? tick.column : tick.n}</span>
+      data-bekker-column={tick.sourceColumn ?? column} data-bekker-line={tick.openRef ?? tick.n}
+      data-bekker-open={tick.open ? '' : undefined}
+      data-cite={spied && tick.sourceColumn && tick.n !== null ? `${tick.sourceColumn}${tick.n}` : undefined}>{tick.open ?? (tick.column && vw > 700 ? tick.column : tick.n)}</span>
   {/snippet}
 
-  {#snippet transFlow(block: Block, transId: string)}
-    {@const flow = transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? [])}
+  {#snippet transFlow(block: Block, transId: string, column: string)}
+    {@const flow = openFlow(transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? []), column, block)}
     {#if flow.length}
       <!-- B heads the chapter with the title instead (chapterTitleB). -->
       {@const chTitle = b ? '' : importChapterTitle(transId, block.chapter)}
@@ -2249,11 +2295,11 @@
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else if part.text !== null}
               <span class="bk-seg"
-                >{#if part.tick}{@render bekkerNum(part.tick, block, transId)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html renderThird(part.text, transId, engMarks)}</span>
+                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html renderThird(part.text, transId, engMarks)}</span>
             {:else if part.para}
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else}
-              {@render bekkerNum(part, block, transId)}
+              {@render bekkerNum(part, transId, column)}
               {#each (block.otables[transId] ?? []).filter(t => t.n === part.n && (!part.sourceColumn || t.column === part.sourceColumn)) as tbl}
                 <table class="eng-table"><tbody>
                   {#each tbl.rows as trow}
@@ -2271,11 +2317,11 @@
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else if part.text !== null}
               <span class="bk-seg"
-                >{#if part.tick}{@render bekkerNum(part.tick, block, transId)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html highlightEng(part.text, engMarks)}</span>
+                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html highlightEng(part.text, engMarks)}</span>
             {:else if part.para}
               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
             {:else}
-              {@render bekkerNum(part, block, transId)}
+              {@render bekkerNum(part, transId, column)}
             {/if}
           {/each}
         </div>
@@ -2283,6 +2329,11 @@
     {/if}
   {/snippet}
 
+  {#if leveledRows.length}
+    <!-- Where each Bekker pair meets the English: readingPoint(0), a third down the window. -->
+    <i class="lc-caret lc-caret-l" aria-hidden="true" style="top: {levelViewport * READ}px"></i>
+    <i class="lc-caret lc-caret-r" aria-hidden="true" style="top: {levelViewport * READ}px"></i>
+  {/if}
   <div class="reader-body view-{view} trans-{trans}" role="main"
     bind:this={readerBody}
     class:b-text={b}
@@ -2452,7 +2503,7 @@
                      this block gets nothing: there is no first line to hold
                      level, and a gap would only stretch an empty cell. -->
                 {#if leftFlow.length && !leftTitle && rightTitle}<div class="overlay-chapter-title overlay-chapter-title-gap" aria-hidden="true">{titleText(rightTitle)}</div>{/if}
-                {@render transFlow(block, trans === 'compare' ? compareLeft : trans)}
+                {@render transFlow(block, trans === 'compare' ? compareLeft : trans, seg.column)}
                 <!-- Inline diagrams ([[figN]] markers), e.g. the Tree of Porphyry.
                      Corpus HTML like a footnote, so it takes the same sanitizer
                      the footnote and endnote panels apply before {@html}. -->
@@ -2473,7 +2524,7 @@
                      so Ostwald's heading would otherwise leave Ross's line 1
                      riding a line high. -->
                 {#if rightFlow.length && !rightTitle && leftTitle}<div class="overlay-chapter-title overlay-chapter-title-gap" aria-hidden="true">{titleText(leftTitle)}</div>{/if}
-                {@render transFlow(block, compareRight)}
+                {@render transFlow(block, compareRight, seg.column)}
               </div>
             {/if}
 

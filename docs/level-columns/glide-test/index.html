@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glide scroll test</title>
+<meta name="claude:search" content="A phone test sheet for two ways of scrolling a two-column Greek and English reader: the glide and the stop-and-wait design. Each card opens the reader at one passage, names one thing to do, and takes a one-tap answer. Fifteen cards with large buttons, a count of answers given, and saved answers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: one column of cards, each a passage, a step, and big answer buttons. */
+  --bg: #eef0ee;
+  --card: #ffffff;
+  --ink: #15191a;
+  --mid: #566063;
+  --line: #cfd5d2;
+  --glide: #b3271e;
+  --today: #2c5a78;
+  --pick: #15191a;
+  --pick-ink: #ffffff;
+  --sans: "Sofia Sans", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0f1213; --card: #181c1d; --ink: #eef1f0; --mid: #a3acae; --line: #2d3435;
+    --glide: #ff8a7d; --today: #8cc4e6; --pick: #eef1f0; --pick-ink: #101314;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1213; --card: #181c1d; --ink: #eef1f0; --mid: #a3acae; --line: #2d3435;
+  --glide: #ff8a7d; --today: #8cc4e6; --pick: #eef1f0; --pick-ink: #101314;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 20px/1.4 var(--sans); }
+main { max-width: 640px; margin: 0 auto; padding: 20px 16px 96px; display: flex; flex-direction: column; gap: 18px; }
+header { display: flex; flex-direction: column; gap: 8px; padding: 4px 2px 0; }
+h1 { margin: 0; font: 800 30px/1.1 var(--sans); text-wrap: balance; }
+header p { margin: 0; color: var(--mid); }
+.key { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 18px; }
+.key b { font-weight: 800; }
+.count { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 10px 2px; display: flex; justify-content: space-between; gap: 12px; font-weight: 600; font-variant-numeric: tabular-nums; border-bottom: 2px solid var(--line); }
+.count .save { color: var(--mid); font-weight: 400; }
+.count .save.off { color: var(--glide); font-weight: 600; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 16px; display: flex; flex-direction: column; gap: 14px; }
+.card.done { border-color: var(--ink); }
+.top { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.n { font: 800 22px/1 var(--sans); font-variant-numeric: tabular-nums; min-width: 1.6em; }
+.tag { font: 800 15px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
+.tag.glide { color: var(--glide); }
+.tag.today { color: var(--today); }
+.place { color: var(--mid); font-size: 18px; }
+.do { margin: 0; }
+.q { margin: 0; font-weight: 600; font-size: 21px; text-wrap: balance; }
+.open { display: flex; gap: 10px; flex-wrap: wrap; }
+.open a { flex: 1 1 150px; display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 10px 14px; border-radius: 8px; font: 800 19px/1.15 var(--sans); text-decoration: none; text-align: center; border: 2px solid currentColor; }
+.open a.glide { color: var(--glide); }
+.open a.today { color: var(--today); }
+.answers { display: flex; flex-direction: column; gap: 10px; }
+.answers button { min-height: 60px; padding: 12px 16px; border-radius: 8px; border: 2px solid var(--line); background: transparent; color: var(--ink); font: 600 20px/1.25 var(--sans); text-align: left; cursor: pointer; }
+.answers button[aria-pressed="true"] { background: var(--pick); color: var(--pick-ink); border-color: var(--pick); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--today); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Glide scroll test</h1>
+    <p>Each card opens the reader at one spot in the Categories. Do the step there, come back, and tap what you saw.</p>
+    <p class="key"><span><b style="color:var(--glide)">Glide</b> the Greek passes at its own pace</span><span><b style="color:var(--today)">Today's</b> the Greek rides, then stops and waits</span></p>
+  </header>
+  <div class="count"><span id="count">0 of 15 answered</span><span class="save" id="save">Saving…</span></div>
+  <div id="cards"></div>
+</main>
+<script>
+const BASE = 'http://10.163.24.63:4395/Cat/book/1/';
+const link = (version, loc) => BASE + '?' + [loc && 'loc=' + loc, version === 'glide' && 'lcglide=0'].filter(Boolean).join('&');
+const SAW = ["I didn't notice it", "I saw it, and it's fine", "I saw it, and it pulled my eye"];
+const QUESTIONS = [
+  { id: 'q01', tag: 'glide', place: 'Chapter 5, 2a 25 to 2b 5', open: [['glide', '2a:25']],
+    step: 'Scroll down slowly, at reading pace. Keep your eyes on the English.',
+    q: 'What did the Greek beside it do?',
+    a: ["I didn't notice it", "It drifted, and that's fine", 'It drifted, and it pulled my eye'] },
+  { id: 'q02', tag: 'glide', place: 'Chapter 5, 2a 25 to 2b 5', open: [['glide', '2a:25']],
+    step: 'The same scroll, but read the Greek this time.',
+    q: 'Could you read the Greek as it moved?',
+    a: ['Yes, like any scrolling', 'Yes, but it felt slow under my thumb', 'No, it was hard to follow'] },
+  { id: 'q03', tag: 'today', place: 'Chapter 5, 2a 25 to 2b 5', open: [['today', '2a:25']],
+    step: 'The same stretch in today\'s design. Scroll slowly, eyes on the English. The Greek stops and waits several times here.',
+    q: 'How were the stops?', a: SAW },
+  { id: 'q04', tag: 'both', place: 'Chapter 5, 2a 25 to 2b 5', open: [['glide', '2a:25'], ['today', '2a:25']],
+    step: 'Go back and forth between the two on this stretch if you need to.',
+    q: 'Which do you want here?',
+    a: ['Glide', "Today's", 'No real difference', 'Neither'] },
+  { id: 'q05', tag: 'glide', place: 'Chapter 5, 2b 5 to 2b 15', open: [['glide', '2b:5']],
+    step: 'Scroll steadily past 2b 10. Up to 10 the Greek runs a little faster than the English. After 10 it drops to about half speed.',
+    q: 'How was the change of speed at 10?', a: ["I didn't see it", "I saw it, and it's fine", 'It jerked'] },
+  { id: 'q06', tag: 'glide', place: 'Chapter 6, 5a 35 to 5b 5', open: [['glide', '5a:35']],
+    step: 'Scroll steadily to 5b 5. The Greek crawls for a long stretch, then rushes after 5b 1. A wrongly placed number causes it. This is the worst spot on the page.',
+    q: 'How was the rush?', a: ["I didn't see it", "I saw it, and it's fine", 'It was jarring'] },
+  { id: 'q07', tag: 'glide', place: 'Chapter 6, 5b 5 to 5b 35', open: [['glide', '5b:5']],
+    step: 'Read this stretch as you normally would. The glide is at its calmest here: the Greek holds nearly one pace.',
+    q: 'Is the glide at its calmest good enough to read by?',
+    a: ['Yes', 'Almost', 'No'] },
+  { id: 'q08', tag: 'glide', place: 'Chapter 5, from 3a 1', open: [['glide', '3a:1']],
+    step: 'Scroll on, and stop five times with an English number at the red marks.',
+    q: 'In how many of the five was the Greek number level with it?',
+    a: ['All five', 'Three or four', 'Two or fewer'] },
+  { id: 'q09', tag: 'glide', place: 'Chapter 5, 2a 25', open: [['glide', '2a:25']],
+    step: 'This is the pair from your picture. Bring the English 25 to the red marks.',
+    q: 'Is the Greek 25 level with it?',
+    a: ['Yes', 'Within a row', 'No'] },
+  { id: 'q10', tag: 'glide', place: 'Chapter 5, 2b 15 back up to 2a 25', open: [['glide', '2b:15']],
+    step: 'Scroll back up the page slowly.',
+    q: 'Going up, compared with going down?',
+    a: ['The same', 'Worse', 'Better'] },
+  { id: 'q11', tag: 'glide', place: 'Chapter 5, from 2a 11', open: [['glide', '2a:11']],
+    step: 'Flick hard down the page three or four times.',
+    q: 'What did you see?',
+    a: ['It looked normal', 'The Greek swam or lagged', 'Text went blank for a moment'] },
+  { id: 'q12', tag: 'glide', place: 'End of chapter 4 into chapter 5', open: [['glide', '2a:5']],
+    step: 'Scroll from the end of chapter 4 into the start of chapter 5.',
+    q: 'How was the change of chapter?',
+    a: ['Clean', "There was a gap beside the Greek, and that's fine", 'The gap or the start looked wrong'] },
+  { id: 'q13', tag: 'glide', place: 'Chapter 5, 2a 25 to 2b 5, sideways', open: [['glide', '2a:25']],
+    step: 'Turn the phone sideways and scroll the stretch slowly.',
+    q: 'How is the glide sideways?',
+    a: ['Good', 'Fine, but worse than upright', 'Bad'] },
+  { id: 'q14', tag: 'glide', place: 'Top of the page, then the end', open: [['glide', ''], ['glide', '15b:25']],
+    step: 'Look at the first screen. Then open the end and scroll to the very bottom.',
+    q: 'Are the two columns level at the top and at the end?',
+    a: ['Both level', 'The top is off', 'The end is off', 'Both are off'] },
+  { id: 'q15', tag: 'both', place: 'After all of the above', open: [['glide', '2a:11'], ['today', '2a:11']],
+    step: 'Read chapter 5 for a few minutes in each if you want one more look.',
+    q: 'Which should the reader use?',
+    a: ['Glide as it is', 'Glide, once its speed changes are softened', "Today's stop and wait", 'Neither yet'] },
+];
+const TAG = { glide: 'Glide', today: "Today's", both: 'Both' };
+const OPEN = { glide: 'Open glide', today: "Open today's" };
+const KEY = 'glide-test-answers';
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+let db = null;
+
+const cards = document.getElementById('cards');
+cards.style.display = 'flex'; cards.style.flexDirection = 'column'; cards.style.gap = '18px';
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function render() {
+  cards.replaceChildren(...QUESTIONS.map((item, i) => {
+    const picked = answers[item.id];
+    const card = el('section', 'card' + (picked ? ' done' : ''));
+    const top = el('div', 'top');
+    top.append(el('span', 'n', String(i + 1)), el('span', 'tag ' + item.tag, TAG[item.tag]), el('span', 'place', item.place));
+    const open = el('div', 'open');
+    for (const [version, loc] of item.open) {
+      const a = el('a', version, item.open.length > 1 && item.open[0][0] === item.open[1][0] ? (loc ? 'Open the end' : 'Open the top') : OPEN[version]);
+      a.href = link(version, loc); a.target = '_blank'; a.rel = 'noopener';
+      open.append(a);
+    }
+    const list = el('div', 'answers');
+    item.a.forEach((label, k) => {
+      const b = el('button', '', label);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(picked?.choice === k));
+      b.addEventListener('click', () => pick(item, k));
+      list.append(b);
+    });
+    card.append(top, el('p', 'do', item.step), open, el('p', 'q', item.q), list);
+    return card;
+  }));
+  const done = QUESTIONS.filter(item => answers[item.id]).length;
+  document.getElementById('count').textContent = `${done} of ${QUESTIONS.length} answered`;
+}
+function status(text, off) { const s = document.getElementById('save'); s.textContent = text; s.classList.toggle('off', !!off); }
+async function pick(item, k) {
+  const answer = { q: item.id, choice: k, label: item.a[k], at: new Date().toISOString() };
+  answers[item.id] = answer;
+  try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch {}
+  const y = window.scrollY;
+  render();
+  window.scrollTo(0, y);
+  if (!db) return;
+  try { await db.doc('answers/' + item.id).set(answer); status('Saved'); }
+  catch { status('Not saved. Tell Claude.', true); }
+}
+render();
+const waiting = setTimeout(() => { if (!db) status('Answers are not saving. Tell Claude.', true); }, 15000);
+(window.claude?.use ? window.claude.use('db') : Promise.resolve(null)).then(found => {
+  db = found;
+  if (!db) { clearTimeout(waiting); return status('Answers are not saving. Tell Claude.', true); }
+  db.collection('answers').onSnapshot(snap => {
+    clearTimeout(waiting);
+    let changed = false;
+    for (const doc of snap.docs) {
+      const data = doc.data();
+      if (!data || !data.q) continue;
+      const mine = answers[data.q];
+      if (!mine || String(data.at) > String(mine.at)) { answers[data.q] = { q: data.q, choice: data.choice, label: data.label, at: data.at }; changed = true; }
+    }
+    if (changed) { const y = window.scrollY; render(); window.scrollTo(0, y); }
+    status('Answers save as you tap');
+  }, () => status('Answers are not saving. Tell Claude.', true));
+}).catch(() => status('Answers are not saving. Tell Claude.', true));
+</script>
+</body>
+</html>
