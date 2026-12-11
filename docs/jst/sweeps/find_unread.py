@@ -82,14 +82,14 @@ def unread_on_page(K, T, tome_step=30, tally=None):
         steps = sorted(b - a for a, b in zip(ys, ys[1:]) if b > a)
         # a short column's own spacing can be a gap's (unread_sides in build_ledger.py)
         step = steps[len(steps) // 2] if len(steps) >= 4 else tome_step
-        top, bottom = TC[0]["lbox"][1] - 1.3 * step, TC[-1]["lbox"][3] + 2 * step
+        top = TC[0]["lbox"][1] - 1.3 * step
         matched = [b[3] - b[1] for b in KC if any(y_overlap(b, d["lbox"]) for d in TC)]
         if not matched:
             tally["columns where no blla box matches a Tesseract line (small-type test off)"] += 1
         hm = sorted(matched)[len(matched) // 2] if matched else 0
         keep = []
         for b in KC:
-            if not (top <= b[1] <= bottom) or not x_inside(b, x0, x1) or b[2] - b[0] < 0.12 * (x1 - x0):
+            if b[1] < top or not x_inside(b, x0, x1) or b[2] - b[0] < 0.12 * (x1 - x0):
                 continue
             if any(y_overlap(b, d["lbox"]) for d in TC):
                 continue
@@ -98,7 +98,8 @@ def unread_on_page(K, T, tome_step=30, tally=None):
             keep.append(b)
         keep = merge(keep)   # blla can give one printed line two or three overlapping boxes
         # below the last read line only lines that follow on at the column's spacing are
-        # body; the footnotes start after a wider gap (the rule)
+        # body, however many; the footnotes start after a wider gap (the rule).  No fixed
+        # depth bounds the foot: a bound of two spacings cut it at +u3 (t1 pdf p. 108 R)
         foot_y, chained = TC[-1]["lbox"][1], []
         for b in sorted(keep, key=lambda b: b[1]):
             if b[1] <= foot_y:
@@ -178,6 +179,19 @@ def selftest():
     assert got == [(250, "x-L-04", "x-L-06"), (400, "x-L-09", None)], got
     assert [b for _, b, _, _ in unread_on_page(K, T)][0] == [100, 250, 400, 276]
     assert cut([[100, 10, 700, 30]], 400) == [("L", [100, 10, 400, 30]), ("R", [400, 10, 700, 30])]
+    # Tesseract stops at line 9 of a column whose foot runs six lines more (t1 pdf p. 108 R):
+    # the whole foot is body, however far below the last read line; the footnotes after the
+    # rule (a gap of 2.3 spacings, body-height boxes included) are not
+    T3 = [{"id": f"f-R-{i:02d}", "col": "R", "lbox": [600, 100 + 30 * i, 900, 120 + 30 * i]} for i in range(10)]
+    K3 = [("R", [600, 100 + 30 * i, 900, 120 + 30 * i]) for i in range(16)]
+    K3 += [("R", [600, 619 + 30 * i, 900, 639 + 30 * i]) for i in range(2)]   # footnotes, body height
+    K3 += [("R", [600, 679, 900, 691])]                                       # a footnote in small type
+    got3 = [(b[1], a, z) for _, b, a, z in unread_on_page(K3, T3)]
+    assert got3 == [(100 + 30 * i, "f-R-09", None) for i in range(10, 16)], got3
+    # a gap of two spacings inside the foot ends it, as the rule does: blla's boxes cannot
+    # tell a missed line from the footnotes' gap, which is 2 to 2.5 spacings on most pages
+    K4 = [("R", [600, 100 + 30 * i, 900, 120 + 30 * i]) for i in (10, 11, 13, 14)]
+    assert [b[1] for _, b, _, _ in unread_on_page(K4, T3)] == [400, 430], unread_on_page(K4, T3)
     print("selftest ok")
 
 

@@ -168,6 +168,29 @@ check("8b VN's ae against the print's æ", got.get(0) == ["prae-"] and got.get(1
 got = col("sed componit. An vero", ["sed com-", "", "An vero"])
 check("10 align_column: no join across an empty line", got.get(2) == ["An", "vero"])
 
+# 11. footnotes at a column's foot: an unread line's height is blla's box, not the print's
+# type, so a tall one must not end the small-type run (t1 pdf p. 699 R: footnotes R 38-44,
+# then +u1-+u3 small, +u4 a tall box); unread body lines below a body line stay body
+def ln11(i, h, y, vn=True, uid=None):
+    return {"id": uid or f"t1-p0001-R-{i:02d}", "page": 1, "col": "R", "_h": h, "_y": y, "_fw": False,
+            "vn": ["w"] if vn else [], "ocr": ["w"]}
+body = [ln11(i, 26, 100 + 30 * i) for i in range(8)]
+foot = [ln11(8 + i, 16, 360 + 22 * i, vn=False) for i in range(3)]
+hang = [ln11(0, 16, 430 + 22 * k, vn=False, uid=f"t1-p0001-R-10+u{k + 1}") for k in range(3)]
+tall = [ln11(0, 37, 500, vn=False, uid="t1-p0001-R-10+u4")]
+got = B.footnote_lines(body + foot + hang + tall)
+check("11 a tall unread box does not end the footnotes",
+      got == {x["id"] for x in foot + hang + tall})
+ubody = [ln11(0, 30, 340 + 30 * k, vn=False, uid=f"t1-p0001-R-07+u{k + 1}") for k in range(4)]
+check("11b unread body lines below a body line stay body", B.footnote_lines(body + ubody) == set())
+speck = [ln11(8, 16, 340, vn=False)]                 # one small speck ("-") at the foot, then body
+ubody2 = [ln11(0, 50, 362, vn=False, uid="t1-p0001-R-08+u1")]
+check("11c a lone speck does not make the unread body line below it a footnote",
+      "t1-p0001-R-08+u1" not in B.footnote_lines(body + speck + ubody2))
+small_u = [ln11(0, 10, 20 + 3 * k, uid=f"t1-p0001-R-00+u{k + 1}") for k in range(12)]   # VN words, blla heights
+check("11d unread lines do not set the page's body height",
+      B.footnote_lines(body + foot + small_u) == {x["id"] for x in foot})
+
 if fails:
     print("FAIL:", *fails, sep="\n  ")
     sys.exit(1)

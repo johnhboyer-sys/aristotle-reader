@@ -267,7 +267,7 @@ def footnote_lines(lines):
     for ln in lines:
         if ln["_h"] and ln["_y"] is not None and not ln["_fw"]:
             cols[(ln["page"], ln["col"])].append(ln)
-            if ln["vn"]:
+            if ln["vn"] and "+u" not in ln["id"]:      # an unread line's height is blla's box
                 page_h[ln["page"]].append(ln["_h"])
     out = set()
     for (page, _), col in cols.items():
@@ -279,9 +279,16 @@ def footnote_lines(lines):
         rule = next((n for n, ln in enumerate(col) if not ln["ocr"] and not ln["vn"] and ln["_h"] < 0.5 * med
                      and n > len(col) // 2), None)
         below = set(range(rule, len(col))) if rule is not None else set()
+        # an unread line's (+uN) height is blla's box, not the print's type: a tall one does
+        # not end the run (t1 pdf p. 699 R +u4), and it is a footnote when its line is one
         n = len(col) - 1
-        while n >= 0 and col[n]["_h"] < 0.68 * med:
-            below.add(n); n -= 1
+        while n >= 0 and (col[n]["_h"] < 0.68 * med or "+u" in col[n]["id"]):
+            if col[n]["_h"] < 0.68 * med:
+                below.add(n)
+            n -= 1
+        ids = {col[n]["id"] for n in below}
+        if len(ids) >= 2:         # a run of notes, not one speck ("-") over a body line
+            below |= {n for n, ln in enumerate(col) if "+u" in ln["id"] and ln["id"].split("+")[0] in ids}
         out |= {col[n]["id"] for n in below if not col[n]["vn"]}
     return out
 
