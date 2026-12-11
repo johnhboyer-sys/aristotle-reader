@@ -42,6 +42,15 @@ def letters(w):
     return sum(c.isalpha() or c in "0123456789" for c in B.vnconv(w))
 
 
+WORDMARKS = "§—–"    # marks that stand as words of the text ("q. 6. § 2.", "speciem, — Sed")
+
+
+def akey(w):
+    """The alignment key: key(w); for § or a dash standing alone, the mark; None for a word of
+    other marks alone."""
+    return key(w) or "".join(c for c in w if c in WORDMARKS) or None
+
+
 def split_at(w, cut):
     """Where our word w breaks after `cut` letters (letters() counting), or None when no letter
     follows.  A cut inside a ligature (the reader's "pra-" / "eter" for "præ-" / "ter") falls
@@ -73,11 +82,11 @@ def place(ours, plines, breaks=()):
             elif (joins and letters(h) and key(h) + key(w) in vocab
                   and not (key(h) in vocab and key(w) in vocab)):
                 pw[-1] = (h + w, li - 1, letters(h), li)     # the reader missed the hyphen ("re" for "re-")
-            else:
+            elif akey(w) is not None:
                 pw.append((w, li, None, None))
-    # a word of marks alone keys as "": it would match any other such word, so it matches none
-    ops = C.opcodes([key(w) or f"\0o{i}" for i, (w, _) in enumerate(ours)],
-                    [key(x[0]) or f"\0p{j}" for j, x in enumerate(pw)])
+            # a word of other marks alone ("«", a speck read as ".") is no partner for our words
+    # a word of other marks alone has no key: it would match any other such word, so it matches none
+    ops = C.opcodes([akey(w) or f"\0o{i}" for i, (w, _) in enumerate(ours)], [akey(x[0]) for x in pw])
     line_of, matched, cut, rest = ([None] * len(ours) for _ in range(4))
     apart = [False] * len(ours)
     for tag, i1, i2, j1, j2 in ops:
@@ -172,8 +181,8 @@ def edge_numbers(col, words, raw):
     line has one more word at the gutter edge (an L line's end, an R line's start), a number
     with a period or comma ("q. 95.", t1 pdf p. 186 L 8).  Reiser's margin numbers are bare
     ("10"); those stay out.  Any other difference: the line build's words stand."""
-    if col == "L" and len(raw) == len(words) + 1 and raw[:-1] == words and re.match(r"^\d{1,4}[.,]$", raw[-1]):
-        prev = raw[-2] if len(raw) > 1 else ""
+    if col == "L" and len(raw) == len(words) + 1 and raw[:-1] == words and re.match(r"^\d{1,4}[.,]{1,2}$", raw[-1]):
+        prev = raw[-2] if len(raw) > 1 else "x"      # a number alone on the line: no citation
         # a citation follows a stop ("q. 95.") or a citation word ("in 6."); after a plain word
         # it is a note mark kraken read as a number ("dicetur 1." for "dicetur.¹")
         if prev[-1:] in ".,)" or prev.lower().strip(".,") in CITE:

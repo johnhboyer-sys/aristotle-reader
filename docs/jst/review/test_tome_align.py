@@ -120,8 +120,9 @@ check("21 cut inside a ligature", got == {0: ["præ-"], 1: ["ter", "vadit"]})
 got = run("alpha . beta gamma", ["alpha", "beta", ".", "gamma"])   # mark-only words match no other
 check("22 mark-only words", got.get(1) == ["beta"] and got.get(3) == ["gamma"] and "." in got.get(0, []))
 got = run("componit EXTRA sed", ["com-", ".", "ponit sed"])        # a line of marks alone: no join
-check("23 no join across a mark-only line", got.get(0) == ["componit"] and got.get(2)[-1] == "sed"
-      and not any(w.endswith("-") for v in got.values() for w in v))
+check("23 no join across a mark-only line", got == {0: ["componit"], 2: ["EXTRA", "sed"]})
+got = run("hello EXTRA world", ["hello-", ".", "world"])     # a speck takes none of our words
+check("23b a mark-only line holds none of ours", got == {0: ["hello", "EXTRA"], 2: ["world"]})
 got = run("ex-professo sed", ["ex-", "professo sed"])
 check("24 our own hyphen at the cut", got == {0: ["ex-"], 1: ["professo", "sed"]})
 got = run("12345 sed", ["123-", "45 sed"])
@@ -133,6 +134,14 @@ check("26 no join across a break", {k: [w for w, _, _ in v] for k, v in got.item
 got = run("præter one two three four five six sed", ["pra-", "eter sed"])
 check("27 run after a split word: its rest's line", got == {0: ["præ-"], 1: ["ter", "sed"]}
       and run.runs == [(1, ["one", "two", "three", "four", "five", "six"])])
+check("28 no number restored with no word before it", T.edge_numbers("L", [], ["1."]) == []
+      and T.edge_numbers("L", ["q."], ["q.", "95."]) == ["q.", "95."])
+got = run("q. 6. § 2. Alii vero", ["q. 6. §", "2. Alii vero"])   # § and a dash are words of the text
+check("29 § keeps its line", got == {0: ["q.", "6.", "§"], 1: ["2.", "Alii", "vero"]})
+got = run("speciem, — Sed contra", ["speciem,", "— Sed contra"])
+check("29b a dash keeps its line", got == {0: ["speciem,"], 1: ["—", "Sed", "contra"]})
+check("30 a number with stop and comma restored", T.edge_numbers("L", ["solutione", "ad"], ["solutione", "ad", "3.,"])
+      == ["solutione", "ad", "3.,"])
 
 if fails:
     print("FAIL:", *fails, sep="\n  ")
