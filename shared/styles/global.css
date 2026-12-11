@@ -708,16 +708,15 @@ body {
   .lc-row > .lc-follower { height: var(--lc-height); clip-path: inset(0 -6rem 0 -6rem); }
   .lc-follower > .lc-content { transform: translateY(var(--lc-y, 0px)); }
   .lc-row > .lc-follower { position: relative; }
-  .lc-follower::before, .lc-follower::after {
-    content: ""; position: absolute; z-index: 1; left: 0; right: 0; height: 2.6em; pointer-events: none;
+  .lc-follower::before {
+    content: ""; position: absolute; z-index: 1; left: 0; right: 0; height: min(32px, 25%); pointer-events: none;
   }
   .lc-follower::before { top: 0; opacity: var(--lc-fade-top, 0); background: linear-gradient(var(--paper, var(--page-bg)), transparent); }
-  .lc-follower::after { bottom: 0; opacity: var(--lc-fade-bottom, 0); background: linear-gradient(transparent, var(--paper, var(--page-bg))); }
 }
 @media print {
   .lc-row > .lc-follower { height: auto; clip-path: none; }
   .lc-follower > .lc-content { transform: none; animation: none !important; }
-  .lc-follower::before, .lc-follower::after { display: none; }
+  .lc-follower::before { display: none; }
 }
 
 /* ── Greek lines ──────────────────────────────────────────────────── */
@@ -2472,3 +2471,17 @@ body {
      padding hard — 4rem of empty page is most of a landscape screen. */
   .reader-body { padding: 0.9rem 0.8rem 1.5rem; }
 }
+
+/* Level columns: carets at the line where each Bekker pair meets the English (Reader.svelte). */
+.lc-caret {
+  position: fixed; z-index: 5; width: 0; height: 0; margin-top: -8px; pointer-events: none;
+  border-top: 8px solid transparent; border-bottom: 8px solid transparent;
+}
+.lc-caret-l { left: 0; border-left: 8px solid var(--red-ink, #c8372d); }
+.lc-caret-r { right: 0; border-right: 8px solid var(--red-ink, #c8372d); }
+@media (max-width: 700px), (max-height: 500px) {
+  .lc-caret { margin-top: -5px; border-top-width: 5px; border-bottom-width: 5px; }
+  .lc-caret-l { border-left-width: 5px; }
+  .lc-caret-r { border-right-width: 5px; }
+}
+@media print { .lc-caret { display: none; } }
