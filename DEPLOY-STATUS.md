@@ -15,6 +15,33 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-11 — DEPLOYED to Cloudflare: main at 873337be6d (#252)
+
+On John's "get everything fixed then merge when green then deploy". App-only build (`PUBLIC_SHOW_PRIVATE=0
+PUBLIC_DATA_ROOT=https://aristotle-data.johnhboyer.com npm run build`, Node 22.23.5) in the worktree
+`.claude/worktrees/deploy-2026-12-06`, moved to 873337be6d. Its `build/dist` is the 9,887 data files of the
+12-06 deploys; #252 touches no pipeline, corpus, or manifest file, and John said no full pipeline build was needed.
+
+**What shipped:** #252, Level columns rebuilt after John's phone tests. The Greek meets each Bekker pair at carets a
+third of the way down the window, one Greek block per chapter, each chapter's first line numbered in both columns.
+Before the merge, CI caught a test mock that happy-dom 21 refuses (a stale local install had passed it), and a Grok
+review found a dropped English tick in a chapter that runs over two columns; both are fixed in the PR
+(`docs/level-columns/reviews/grok-2026-12-11-pr252.md`). Codex was at 99% of its week, so Grok did the
+cross-family read.
+
+**Gates (the script's):** pages 7,560 in the build against 7,559 in the live sitemap; link integrity 0 broken
+(7,563 pages, 414,629 links); leak check, gated slots, held works, search indexes, and search shards all ok. Data:
+0 to upload (0 new, 0 changed); the 22 keys in the bucket and not the build are kept. App: 7,562 assets, Worker
+version `12ab9bb4`. Tag `deploy/2026-12-11` at 873337be6d, pushed by the script.
+
+**Live-verified:** `/`, `/Cat/book/1/`, `/EN/book/1/`, `/Pol/book/1/`, `/search/` 200; `/bonitz/` 404.
+`/Cat/book/1/` names `_astro/Reader.CAEJebXI.js`, byte-identical to the build's. In WebKit at 402x714 (John's
+phone), live `/Cat/book/1/` traces the same as the branch did: 15 rows, carets at 238 px, 244 pairs of which 187
+level, 41 held, and 16 missed (`docs/level-columns/tools/trace.mjs` with `ENGINE=webkit`).
+
+**Missing from this file:** the deploy of #251 (the taller column leads), tagged `deploy/2026-12-06.2` at
+a69f8c7f16, has no entry. That was what this deploy replaced.
+
 ## 2026-12-06 — DEPLOYED to Cloudflare: main at 0bb9866605 (#249)
 
 On John's "Let's go". App-only build (`PUBLIC_SHOW_PRIVATE=0

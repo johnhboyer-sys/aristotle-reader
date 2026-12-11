@@ -1,4 +1,4 @@
-# Handoff: Level columns (scrolling line lock), 2026-12-08
+# Handoff: Level columns (scrolling line lock), 2026-12-11
 
 The Both view on the site has a **Level columns** mode. The English scrolls normally. The Greek is moved so that each
 Bekker pair meets on the meeting line (the carets, a third of the way down the window). John wants it right "from
@@ -25,9 +25,10 @@ pair), so he can judge both on the phone.
 
 ## Where the work is
 
-- Worktree `/Users/johnboyer/Developer/aristotle-reader/.claude/worktrees/level-space`, branch `claude/level-space`
-  off main `a69f8c7f16` (#251, deployed 12-06). **Committed and pushed 12-11** on John's word ("we need to do a pr on
-  this current version (and then keep refining) and get it live"); the PR is open against main.
+- **Live since 12-11:** PR #252, merged at `873337be6d` and deployed the same day (DEPLOY-STATUS.md). What is live
+  is the stop-and-wait design below. The even glide is a dev-only flag and is not live.
+- Worktree `/Users/johnboyer/Developer/aristotle-reader/.claude/worktrees/level-space`, branch `claude/level-space`,
+  level with main after the merge. Start the next change on a new branch off main.
 - Code: `shared/lib/level-columns.ts`, `shared/lib/level-layout.ts`, `shared/lib/row-groups.ts`,
   `shared/components/Reader.svelte`, `shared/styles/b.css`, `shared/styles/global.css`.
 - Tests changed: `shared/__tests__/components.test.ts`, `level-columns.test.ts`, `level-columns-smooth.test.ts`,
@@ -157,9 +158,11 @@ nothing changes (the no-flag trace is knot for knot the same).
 
 ## Tests
 
-- `level-columns.test.ts` (38), `level-columns-smooth.test.ts` (75), `level-layout.test.ts` (33), `row-groups.test.ts`
-  (9), `components.test.ts` (91) pass, and `npm run check` in `shared/` is clean. Run one file at a time
+- `level-columns.test.ts` (46), `level-columns-smooth.test.ts` (75), `level-layout.test.ts` (34), `row-groups.test.ts`
+  (9), `components.test.ts` (93) pass, and `npm run check` in `shared/` is clean. Run one file at a time
   (`npx vitest run __tests__/<file>` in `shared/`, Node 22); the full suite and builds go to CI.
+- Run `npm ci` in `shared/` first in an old worktree. On 12-11 a stale install (happy-dom 20) passed a test that
+  CI's happy-dom 21 failed.
 - The fixture gate in `level-columns-smooth.test.ts` asserts, on all 18 pages: every lock level within a pixel with
   the Greek at page speed, waits late, speed and jolt caps, clip edges clear, first lines level, and a budget for
   missed pairs and turns by screen. The budgets are a ratchet set just above today's numbers.
@@ -183,17 +186,17 @@ nothing changes (the no-flag trace is knot for knot the same).
 
 ## Next steps
 
-1. The PR (#252): the review is read and its real findings fixed; CI must be green before the merge. Codex was at 99% of its week on
-   12-11, so Grok did the cross-family read; Codex's week resets Sat 12-12, 9:28 AM.
-2. Deploy on John's word (he gave it 12-11, "get it live"): merge, then DEPLOY-STATUS.md's recipe. Keep `/bonitz`
-   404, and the leak check must pass. What goes live is the stop-and-wait design. The even glide stays a dev-only
-   flag until John picks it on the test sheet (its last card).
-3. Keep refining: read his taps on the test sheet, soften the glide's corners if he picks that, and fix what he
-   finds. Screenshots for any look change, one change per picture.
+1. John keeps refining. Read his taps on the test sheet (its last card picks the design). If he picks the glide,
+   soften its corners first; it then needs a way to be on outside the dev server.
+2. The glide can only be tried on the dev server, which must listen on his Wi-Fi ("new wifi" is his yes; stop it
+   after). An option to put to him: let `?lcglide=` work on the live site, so he can test anywhere.
+3. Fix what he finds. Screenshots for any look change, one change per picture (the `text-wrap: pretty` question on
+   phones is the first).
+4. Each further PR and deploy needs his yes. Codex reviews once at the PR when it has budget; Grok when it does not.
 
 ## Rules that bind this track
 
-- No commit, push, or deploy without John's explicit yes. His 12-11 yes covers this PR and its deploy, not later ones.
+- No commit, push, or deploy without John's explicit yes. His 12-11 yes covered #252 and its deploy, not later ones.
 - His rulings come from taps in an artifact; chat is discussion. He won't rule from text: show options as pictures.
 - No explainer text in the reader. He reads on a phone, often sideways, with impaired vision: never shrink type or
   tap targets.
