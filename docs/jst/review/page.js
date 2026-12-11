@@ -20,7 +20,53 @@ function refresh(c){
   c.querySelector('.corr').disabled=!edited;
   c.querySelector('.reset').disabled=!edited;
   c.querySelector('.asis').disabled=edited;
+  inkAlign(c);
 }
+// On a wide screen each word sits under its ink (John, 2026-12-11): the picture
+// starts so that the first word's ink is over the first word column, and each
+// column widens until its word starts where its ink starts.  The words carry
+// their ink's place (data-x, a share of the crop's width).  A phone keeps the
+// plain layout: its picture is narrower than the words.
+const WIDE=900;
+function inkAlign(c){
+  const img=c.querySelector('img.ink'), wrap=c.querySelector('.inkwrap'),
+        tb=c.querySelector('table.rows'), ws=tokens(c);
+  if(!img||!tb||!ws.length) return;
+  let cg=tb.querySelector('colgroup');
+  if(!cg){cg=document.createElement('colgroup');
+    for(let i=0;i<=ws.length;i++) cg.appendChild(document.createElement('col'));
+    tb.prepend(cg)}
+  const cols=[...cg.children];
+  cols.forEach(k=>k.style.width=''); wrap.style.marginLeft=''; wrap.style.maxWidth='';
+  if(innerWidth<WIDE||tb.offsetParent===null||!img.naturalWidth) return;
+  const at=k=>{const x=ws[k].dataset.x; return x?+x.split(',')[0]:null};
+  // the picture is set back so the first word's ink is over the first word
+  // column; set back, it is narrowed to stay in the card, which rescales it
+  let left=0, W=0;
+  for(let pass=0;pass<3;pass++){
+    W=img.getBoundingClientRect().width; if(!W) return;
+    const f=(at(0)??0)*W; let th=ws[0].offsetLeft;
+    if(th<f){cols[0].style.width=f+'px'; th=ws[0].offsetLeft}
+    left=th-f;
+    wrap.style.marginLeft=left+'px'; wrap.style.maxWidth=`calc(100% - ${left}px)`;
+  }
+  W=img.getBoundingClientRect().width;
+  // each column widens until its word starts at its ink; measured again after
+  // each change, since a column's width is its widest cell's
+  for(let pass=0;pass<3;pass++){
+    let moved=false;
+    for(let i=1;i<ws.length;i++){
+      const t=at(i); if(t==null) continue;
+      const short=left+t*W-ws[i].offsetLeft;
+      if(short>0.5){const k=cols[i];   // cols[i] is word i-1's column
+        k.style.width=(ws[i-1].getBoundingClientRect().width+short)+'px'; moved=true}
+    }
+    if(!moved) break;
+  }
+}
+function alignAll(){document.querySelectorAll('.card').forEach(inkAlign)}
+addEventListener('load',alignAll);
+{let t; addEventListener('resize',()=>{clearTimeout(t); t=setTimeout(alignAll,150)})}
 function setTok(c,i,text){const td=tokens(c)[i]; td.dataset.now=text;}
 let ed=null;                       // the word open for typing
 function commit(keep){
@@ -99,7 +145,7 @@ function curCard(){
   if(cur&&document.body.contains(cur)&&live(cur)&&seen(cur)) return cur;
   setCur([...document.querySelectorAll('.card')].filter(live).find(seen)||null); return cur}
 // a ruled card unfolded to change it: its rows, buttons and keys come back
-function unfold(btn){const c=card(btn); c.classList.add('open'); setCur(c);
+function unfold(btn){const c=card(btn); c.classList.add('open'); setCur(c); inkAlign(c);
   // saved on this page since it loaded: the editor already holds that line
   const saved=c.querySelector('tr.saved'); if(saved&&!c.dataset.kept) takeRow(saved)}
 document.addEventListener('keydown',ev=>{
