@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fable vs Opus: six chapters</title>
+<meta name="claude:search" content="A judging page that sets two word-alignment models side by side on six chapters of Aristotle's natural philosophy in Oxford English translations. Each card shows a stretch of Greek, each model's units with linked English words marked Literal, Loose or Supplied, and buttons to record which model did better.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Sofia+Sans:wght@400;600;700&family=Oswald:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ebeae4,#121211);--paper:light-dark(#f7f6f1,#1a1a18);--ink:light-dark(#141413,#e0dfd9);--mid:light-dark(#5d5c57,#a7a59e);
+--line:light-dark(#d9d8d2,#2d2c29);--red:light-dark(#b42419,#ff7b70);--hl:light-dark(#f3e2a4,#5a4917);--grp:light-dark(#9a7a12,#d8b44a);
+--opus:light-dark(#24507a,#8fb8e0);--fable:light-dark(#2f6b3a,#8ccf98);
+--sans:"Sofia Sans",system-ui,sans-serif;--text:"Gentium Book Plus",Georgia,serif;--display:Oswald,"Sofia Sans",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--text);overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--ink);color:var(--bg)}
+header h1{font:700 clamp(32px,5vw,48px)/1.05 var(--display);margin:0 0 10px;color:var(--bg)}
+header p{margin:0 0 6px;max-width:70ch;font-family:var(--sans)}
+.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:22px}
+.bars h2{font:600 17px var(--sans);margin:0 0 8px;color:var(--bg)}
+.bars small{display:block;font:13px/1.4 var(--sans);opacity:.8;margin-bottom:8px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.5em;gap:8px;align-items:center;font:14px var(--sans);margin:4px 0}
+.bar i{display:block;height:14px;border-radius:2px}
+.bar .o{background:var(--opus)}.bar .f{background:var(--fable)}
+.bar b{font-weight:600;text-align:end}
+nav{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line);font-family:var(--sans)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px max(4vw,16px)}
+nav .grp{display:flex;gap:4px;flex-wrap:wrap}
+button{font:600 15px var(--sans);min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#prog{margin-left:auto;font-size:14px;color:var(--mid)}
+.key{font:14px var(--sans);color:var(--mid)}
+.lit{background:var(--hl);font-weight:700;padding:0 2px;border-radius:2px}
+.loose{font-style:italic;text-decoration:underline dotted var(--grp) 2px;text-underline-offset:3px}
+.sup{color:var(--mid)}.sup::before{content:"+"}
+.bad{text-decoration:underline wavy var(--red) 1.5px;text-underline-offset:4px}
+.miss{color:var(--red);font:13px var(--sans)}
+#note{font:15px var(--sans);color:var(--mid);margin:0 0 14px}
+article{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px;margin:0 0 14px}
+article h3{font:700 22px/1.2 var(--text);margin:0 0 2px}
+article h3 small{font:13px var(--sans);color:var(--mid);margin-left:8px}
+.ctx{font-size:16px;color:var(--mid);margin:6px 0 12px}
+.ctx .lit,.ctx .loose,.ctx .sup{color:var(--ink)}
+.rows{display:grid;grid-template-columns:7.5em minmax(0,1fr) 1.5em;gap:6px 10px;align-items:baseline}
+.rows .who{font:600 14px var(--sans)}
+.who.o{color:var(--opus)}.who.f{color:var(--fable)}.who.j{color:var(--ink)}
+.ok{font:700 15px var(--sans);color:var(--fable)}.no{font:700 15px var(--sans);color:var(--red)}
+.empty{font:13px var(--sans);color:var(--mid)}
+.vote{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;align-items:center}
+.vote span{font:13px var(--sans);color:var(--mid);margin-right:4px}
+#empty{font:16px var(--sans);color:var(--mid)}
+#save{font:13px var(--sans);color:var(--mid)}
+@media(max-width:600px){.rows{grid-template-columns:6em minmax(0,1fr) 1.2em}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<style>
+.unit{display:block;margin:2px 0}
+.unit .gk{font-weight:700;margin-right:6px}
+.unit .gk::after{content:" →";font-weight:400;color:var(--mid)}
+.rows{grid-template-columns:7.5em minmax(0,1fr)}
+.gline{font-size:17px;margin:4px 0 2px}
+.gline b{background:var(--hl);border-radius:2px;padding:0 2px}
+.cnt{font:13px var(--sans);color:var(--mid);margin-left:8px}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Fable or Opus? Six chapters</h1>
+<p>Each card is a stretch of Greek where Fable 5.2 and Opus 5.5 built different units or linked different English words. There is no reference reading here, so the judging is yours. Translations are the Oxford ones (Hardie and Gaye, Stocks, Joachim, Webster, and Smith).</p>
+<div class="bars" id="bars"></div>
+</div></header>
+<nav><div class="wrap">
+<div class="grp" role="group" aria-label="Chapter" id="chs"></div>
+<div class="grp" role="group" aria-label="Show"><button id="f-diff" aria-pressed="true">They differ</button><button id="f-all" aria-pressed="false">All</button></div>
+<button id="blind" aria-pressed="false">Hide model names</button>
+<span id="prog"></span>
+</div></nav>
+<main class="band"><div class="wrap">
+<p class="key">Key: <span class="lit">Literal</span> · <span class="loose">Loose</span> · <span class="sup">Supplied</span>. Greek words joined by a model into one unit share a line. <span id="save">Verdicts save once the page connects.</span></p>
+<div id="list"></div>
+<p id="empty" hidden>No regions match this filter.</p>
+</div></main>
+<script>
+{
+const DATA = __DATA__;
+const MODELS = [["fable", "Fable 5.2", "f"], ["opus", "Opus 5.5", "o"]];
+const KINDS = ["lit", "loose", "sup"];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const hash = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return h; };
+let ch = DATA[0].ch, filt = "diff", blind = false, store = null;
+const verdicts = {};
+
+document.getElementById("chs").innerHTML = DATA.map((c, i) =>
+  `<button data-ch="${esc(c.ch)}" aria-pressed="${i === 0}">${esc(c.title)}</button>`).join("");
+document.getElementById("bars").innerHTML = DATA.map(c => {
+  const n = c.regions.length, d = c.regions.filter(r => !r.same).length;
+  return `<div class="bar"><span>${esc(c.title)}</span><i class="f" style="width:${(100 * (n - d) / n).toFixed(1)}%"></i><b>${d} of ${n}</b></div>`;
+}).join("") + `<small style="grid-column:1/-1">Bar: share of regions where the two agree. Number: regions where they differ.</small>`;
+
+function eng(c, u) {
+  const kindOf = {}; [u[1], u[2], u[3]].forEach((s, i) => s.forEach(w => kindOf[w] = KINDS[i]));
+  const ws = Object.keys(kindOf).map(Number).sort((a, b) => a - b);
+  let out = "", prev = null;
+  for (const w of ws) {
+    out += prev === null ? "" : (w > prev + 1 ? " … " : " ");
+    out += `<span class="${kindOf[w]}">${esc(c.words[w])}</span>`; prev = w;
+  }
+  return out || `<span class="empty">nothing linked</span>`;
+}
+function side(c, r, m) {
+  return r[m].map(u => `<span class="unit"><span class="gk">${u[0].map(g => esc(c.form[g])).join(" ")}</span>${eng(c, u)}</span>`).join("");
+}
+function greekLine(c, r) {
+  const ids = Object.keys(c.form), set = new Set(r.g);
+  const at = ids.indexOf(r.g[0]), end = ids.indexOf(r.g[r.g.length - 1]);
+  const lo = Math.max(0, at - 6), hi = Math.min(ids.length - 1, end + 6);
+  let s = lo > 0 ? "… " : "";
+  for (let i = lo; i <= hi; i++) s += (set.has(ids[i]) ? `<b>${esc(c.form[ids[i]])}</b>` : esc(c.form[ids[i]])) + " ";
+  return s + (hi < ids.length - 1 ? "…" : "");
+}
+function engCtx(c, r) {
+  const all = [...r.fable, ...r.opus].flatMap(u => [...u[1], ...u[2], ...u[3]]);
+  if (!all.length) return "";
+  const lo = Math.max(0, Math.min(...all) - 6), hi = Math.min(c.words.length - 1, Math.max(...all) + 6);
+  let s = lo > 0 ? "… " : "";
+  for (let w = lo; w <= hi; w++) s += esc(c.words[w]) + " ";
+  return s + (hi < c.words.length - 1 ? "…" : "");
+}
+const key = r => ch + "-" + r.g.join("+");
+function order(r) { return blind && (hash(key(r)) & 1) ? [MODELS[1], MODELS[0]] : MODELS; }
+
+function card(c, r) {
+  const k = key(r), ord = order(r), v = verdicts[k]?.pick;
+  const name = (m, i) => blind ? "Model " + "AB"[i] : m[1];
+  const rows = ord.map((m, i) => `<span class="who ${blind ? "" : m[2]}">${esc(name(m, i))}</span><span>${side(c, r, m[0])}</span>`).join("");
+  const btn = (pick, text) => `<button data-k="${esc(k)}" data-pick="${pick}" aria-pressed="${v === pick}">${esc(text)}</button>`;
+  return `<article><h3>${r.g.map(g => esc(c.form[g])).join(" ")}<small>${esc(r.g[0])}${r.g.length > 1 ? "–" + esc(r.g[r.g.length - 1]) : ""}</small>${r.same ? '<span class="cnt">same</span>' : ""}</h3>
+<div class="gline">${greekLine(c, r)}</div><div class="ctx">${engCtx(c, r)}</div><div class="rows">${rows}</div>
+${r.same ? "" : `<div class="vote"><span>Better:</span>${ord.map((m, i) => btn(m[0], name(m, i))).join("")}${btn("tie", "Both fine")}${btn("neither", "Both wrong")}</div>`}</article>`;
+}
+const shown = c => c.regions.filter(r => filt === "all" || !r.same);
+
+function render() {
+  const c = DATA.find(x => x.ch === ch), rs = shown(c);
+  document.getElementById("list").innerHTML = rs.map(r => card(c, r)).join("");
+  document.getElementById("empty").hidden = rs.length > 0;
+  progress();
+}
+function progress() {
+  const c = DATA.find(x => x.ch === ch), rs = c.regions.filter(r => !r.same);
+  const done = rs.filter(r => verdicts[key(r)]).length;
+  const t = { opus: 0, fable: 0, tie: 0, neither: 0 }, all = { opus: 0, fable: 0, tie: 0, neither: 0 };
+  for (const [k, v] of Object.entries(verdicts)) { all[v.pick]++; if (k.startsWith(ch + "-")) t[v.pick]++; }
+  document.getElementById("prog").textContent = `${done} of ${rs.length} judged` +
+    (blind ? "" : ` · this chapter: Fable ${t.fable}, Opus ${t.opus}, fine ${t.tie}, wrong ${t.neither} · all: Fable ${all.fable}, Opus ${all.opus}`);
+}
+
+const press = (sel, on) => document.querySelectorAll(sel).forEach(b => b.setAttribute("aria-pressed", b === on));
+document.getElementById("chs").onclick = e => { const b = e.target.closest("button"); if (!b) return; ch = b.dataset.ch; press("#chs button", b); render(); window.scrollTo(0, 0); };
+for (const x of ["diff", "all"]) document.getElementById("f-" + x).onclick = e => { filt = x; press("#f-diff,#f-all", e.currentTarget); render(); };
+document.getElementById("blind").onclick = e => { blind = !blind; e.currentTarget.setAttribute("aria-pressed", blind); render(); };
+
+document.getElementById("list").onclick = async e => {
+  const b = e.target.closest("button[data-pick]"); if (!b) return;
+  const k = b.dataset.k, pick = verdicts[k]?.pick === b.dataset.pick ? null : b.dataset.pick;
+  if (pick) verdicts[k] = { pick, at: new Date().toISOString() }; else delete verdicts[k];
+  b.parentElement.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.pick === pick));
+  progress();
+  if (!store) return;
+  try { pick ? await store.doc("verdicts/" + k).set(verdicts[k]) : await store.doc("verdicts/" + k).delete(); }
+  catch (err) { document.getElementById("save").textContent = "Could not save the last verdict: " + err.message; }
+};
+
+render();
+(async () => {
+  const saveEl = document.getElementById("save");
+  const timer = setTimeout(() => { if (!store) saveEl.textContent = "Not connected: verdicts stay on this screen only."; }, 10000);
+  try {
+    store = window.claude?.use ? await window.claude.use("db") : null;
+    clearTimeout(timer);
+    if (!store) { saveEl.textContent = "Not connected: verdicts stay on this screen only."; return; }
+    const snap = await store.collection("verdicts").get();
+    for (const d of snap.docs) if (!verdicts[d.id]) verdicts[d.id] = { ...d.data() };
+    saveEl.textContent = "Verdicts save as you click.";
+    render();
+  } catch (err) { clearTimeout(timer); saveEl.textContent = "Not connected: " + err.message; }
+})();
+}
+</script>
+</body>
+</html>
