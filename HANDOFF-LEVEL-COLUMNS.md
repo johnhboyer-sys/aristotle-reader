@@ -151,8 +151,9 @@ nothing changes (the no-flag trace is knot for knot the same).
 - **Test sheet for John (12-10):** https://claude.ai/artifact/Wyqq9tUwYeCEqasBfSuuT9 (slug
   `f2c8c3d4-38fb-4de2-a265-40f1a9be862c`, db collection `answers`, doc = question id `q01`–`q15`,
   `{q, choice, label, at}`). Fifteen cards, each a deep link (`?loc=2a:25&lcglide=0`) and one-tap answers. His taps
-  there are his rulings; read them with `db_list`. The links bake in the Mac's address (10.163.24.63:4395 on 12-11): on a new
-  Wi-Fi, change `BASE` in `docs/level-columns/glide-test/index.html` and republish.
+  there are his rulings; read them with `db_list`. Since the 12-11 deploy its plain links open the live site. The glide links
+  still bake in the Mac's address (10.163.24.63:4395 on 12-11): on a new Wi-Fi, start the dev server, change `BASE`
+  in `docs/level-columns/glide-test/index.html`, and republish.
 - Next if John likes the glide on his phone: round the corners, decide the window, then rule it against the
   burst design from his own use; the placement track's better ticks help both.
 
