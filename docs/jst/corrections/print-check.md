@@ -8,6 +8,7 @@ flags a card for it. Strike an entry out (~~…~~) with the answer once it's che
 | Tome | Printed page (pdf) | Column, line | Look at | Readers saw | Why |
 |---|---|---|---|---|---|
 | 2 | 164 (184) | right, 2 | "prove-\|niat": is the last letter of "niat" a t? | print looks like "niaq"; VN "niat" | John's flag, page 3: a broken t, or a misprint |
+| 1 | 223 (265) | whole page, both columns | photograph the page: the scan has a misbound leaf (p. 233 again) where p. 223 belongs | no reader saw it; VN supplies p. 223 from Vivès and says so in a note | the scan lacks the page (12-11) |
 | 1 | 232 (274) | left, footnote line 2 | VN "6.", Opus "8."; VN "Le I. 20. n. 4.", Opus ""; VN "Le I. 20. n. 4.", kraken "" | VN: 2) Summa tot. Log. Arist. tract. 6. c. 3. (Pa XVII. 85 a). Le I. 20. n. 4. · Opus: 2) Summa tot. Log. Arist. tract. 8. c. 3. (Pa XVII. 85 a).; kraken: 2) Summa tot. Log. Arist. tract. 6. c. 3. (Pa XVII. 85 a). | ink too poor in the scan (John's flag, page 18) |
 | 1 | 342 (385) | left, footnote line 1 | VN "332", Opus "333"; VN "332", kraken "337" | VN: 1) Pa XVI. 332 a. · Opus: 1) Pa XVI. 333 a.; kraken: 1) Pa XVI. 337 a. | ink too poor in the scan (John's flag, page 18) |
 | 1 | 526 (569) | left, footnote line 1 | VN "I.", Opus "1." | VN: 1) Phil. nat. I. p. q. 7. art. 4. · Opus: 1) Phil. nat. 1. p. q. 7. art. 4. | ink too poor in the scan (John's flag, page 18) |
