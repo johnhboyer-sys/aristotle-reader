@@ -78,7 +78,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--today); outline
 </main>
 <script>
 const BASE = 'http://10.163.24.63:4395/Cat/book/1/';
-const link = (version, loc) => BASE + '?' + [loc && 'loc=' + loc, version === 'glide' && 'lcglide=0'].filter(Boolean).join('&');
+// Today's design is live since 12-11, so its links work on any network. The glide needs the dev server at BASE.
+const LIVE = 'https://aristotle.johnhboyer.com/Cat/book/1/';
+const link = (version, loc) => (version === 'glide' ? BASE : LIVE) + '?' + [loc && 'loc=' + loc, version === 'glide' && 'lcglide=0'].filter(Boolean).join('&');
 const SAW = ["I didn't notice it", "I saw it, and it's fine", "I saw it, and it pulled my eye"];
 const QUESTIONS = [
   { id: 'q01', tag: 'glide', place: 'Chapter 5, 2a 25 to 2b 5', open: [['glide', '2a:25']],
