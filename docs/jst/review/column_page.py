@@ -80,44 +80,67 @@ def words(s, tag):
     return res
 
 
-def main():
-    tome, page, col, out = sys.argv[1], int(sys.argv[2]), sys.argv[3], Path(sys.argv[4])
-    by_tome = B.load_lines()
-    vn = B.VN(tome)
-    lines = B.map_lines(by_tome[tome], vn, collections.Counter())
-    cl = sorted([ln for ln in lines if ln["page"] == page and ln["col"] == col], key=lambda l: l["line"])
-    if not cl:
-        raise SystemExit(f"no lines for {tome} p. {page} {col}")
+def letters(w):
+    return sum(c.isalpha() for c in B.vnconv(w))
+
+
+def align_column(vn, cl, edits, rt, head="", tail=""):
+    """Our text for one column (VN with the edits made), set to its printed lines: {line
+    index: [(word, edit state, matched)]}, and the print's words [(word, line index, cut)].
+    head: the previous column's last printed word, tail: the next column's first; a word the
+    print breaks from one column to the next is joined with them, and only this column's
+    part of it is shown."""
     toks = sorted({vn.vt2tok[k] for ln in cl for k in ln["toks"]})
-    edits = [e for e in json.load(open(W / "ledger-edits.json")) if e["tome"] == tome]
-    # VN's stretch for the column, section by section
+    # VN's stretch for the column, section by section, one word wider at each end (a word the
+    # print breaks across the column's edge may sit on the neighbouring column)
     spans = collections.OrderedDict()
     for t in toks:
         _, sid, o0, o1 = vn.toks[t]
         a, b = spans.get(sid, (o0, o1))
         spans[sid] = (min(a, o0), max(b, o1))
+    sids = list(spans)
+    first, last_ = sids[0], sids[-1]
+    t0 = vn.sections[first]["text"]
+    a, b = spans[first]
+    m = list(re.finditer(r"\S+", t0[:a]))
+    spans[first] = (m[-1].start() if m else a, b)
+    t1 = vn.sections[last_]["text"]
+    a, b = spans[last_]
+    m = re.search(r"\S+", t1[b:])
+    spans[last_] = (a, b + m.end() if m else b)
     ours = []
     for sid, (a, b) in spans.items():
         s, tag = corrected(vn, sid, a, b, edits)
         ours += words(s, tag)
     # the print's words, line by line; a word the print breaks at a line's end is one word
     # here, and remembers where it breaks ("instru-" + "mentis": cut after 6 letters)
-    rt = ruled_text()
-    pw = []
+    pw = []      # (word, line of its first part, letters in the first part or None, line of the rest)
+    if head.endswith("-"):
+        pw.append((head, -1, None, None))      # the previous column's half: shown there, not here
     for li, ln in enumerate(cl):
         ws = rt[ln["id"]].split() if ln["id"] in rt else list(ln["ocr"])
-        for n, w in enumerate(ws):
-            if n == 0 and pw and pw[-1][0].endswith("-") and pw[-1][1] == li - 1:
-                h, hl, _ = pw[-1]
-                pw[-1] = (h[:-1] + w, hl, sum(c.isalpha() for c in h))
+        for w in ws:
+            if pw and pw[-1][0].endswith("-") and pw[-1][2] is None and pw[-1][1] < li:
+                h, hl, _, _ = pw[-1]
+                pw[-1] = (h[:-1] + w, hl, letters(h[:-1]), li)
             else:
-                pw.append((w, li, None))
+                pw.append((w, li, None, None))
+    if tail and pw and pw[-1][0].endswith("-") and pw[-1][2] is None:
+        h, hl, _, _ = pw[-1]
+        pw[-1] = (h[:-1] + tail, hl, letters(h[:-1]), len(cl))   # the rest is the next column's
     k = lambda w: B.key(re.sub(r"[^\w]", "", B.vnconv(w)))
-    sm = difflib.SequenceMatcher(None, [k(w) for w, _ in ours], [k(w) for w, _, _ in pw], autojunk=False)
-    line_of, matched, cut = [None] * len(ours), [False] * len(ours), [None] * len(ours)
+    sm = difflib.SequenceMatcher(None, [k(w) for w, _ in ours], [k(x[0]) for x in pw], autojunk=False)
+    line_of, matched, cut, rest = [None] * len(ours), [False] * len(ours), [None] * len(ours), [None] * len(ours)
     for blk in sm.get_matching_blocks():
         for d in range(blk.size):
-            line_of[blk.a + d] = pw[blk.b + d][1]; matched[blk.a + d] = True; cut[blk.a + d] = pw[blk.b + d][2]
+            x = pw[blk.b + d]
+            line_of[blk.a + d], matched[blk.a + d], cut[blk.a + d], rest[blk.a + d] = x[1], True, x[2], x[3]
+    # the extra word at each end, where it matches nothing here, is the neighbour's
+    drop = set()
+    if ours and not matched[0]:
+        drop.add(0)
+    if ours and not matched[-1]:
+        drop.add(len(ours) - 1)
     last = 0
     for i in range(len(ours)):
         if line_of[i] is None:
@@ -125,6 +148,8 @@ def main():
         last = line_of[i]
     by_line = collections.defaultdict(list)
     for i, (w, st) in enumerate(ours):
+        if i in drop:
+            continue
         if cut[i]:
             # our word broken where the print breaks it: the first part on this line, the rest on the next
             n, at = 0, len(w)
@@ -134,9 +159,22 @@ def main():
                     at = j + 1
                     break
             by_line[line_of[i]].append((w[:at] + "-", st, matched[i]))
-            by_line[line_of[i] + 1].insert(0, (w[at:], st, matched[i])) if False else by_line[line_of[i] + 1].append((w[at:], st, matched[i]))
+            by_line[rest[i]].append((w[at:], st, matched[i]))
         else:
             by_line[line_of[i]].append((w, st, matched[i]))
+    return by_line, pw
+
+
+def main():
+    tome, page, col, out = sys.argv[1], int(sys.argv[2]), sys.argv[3], Path(sys.argv[4])
+    by_tome = B.load_lines()
+    vn = B.VN(tome)
+    lines = B.map_lines(by_tome[tome], vn, collections.Counter())
+    cl = sorted([ln for ln in lines if ln["page"] == page and ln["col"] == col], key=lambda l: l["line"])
+    if not cl:
+        raise SystemExit(f"no lines for {tome} p. {page} {col}")
+    edits = [e for e in json.load(open(W / "ledger-edits.json")) if e["tome"] == tome]
+    by_line, pw = align_column(vn, cl, edits, ruled_text())
     # the images
     img = Image.open(W / f"john-q/pages/{PAGES[tome]}-p{page:04d}.png").convert("L")
     boxes = [json.loads(l) for l in open(W / "cmp-kraken/lines.jsonl", encoding="utf-8")
@@ -174,7 +212,8 @@ p{{margin:4px 0 0;font-size:19px;line-height:1.35}}
 <span class="nomatch">red underline</span>: no matching word in the print's reading of the column</p>
 {"".join(rows)}
 </body></html>""")
-    print(f"wrote {out}: {len(rows)} lines, {len(ours)} words of ours, {sum(not m for m in matched)} unmatched")
+    allw = [x for v in by_line.values() for x in v]
+    print(f"wrote {out}: {len(rows)} lines, {len(allw)} words of ours, {sum(not m for _, _, m in allw)} unmatched")
 
 
 if __name__ == "__main__":

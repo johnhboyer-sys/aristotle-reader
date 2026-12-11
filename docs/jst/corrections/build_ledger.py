@@ -1669,7 +1669,7 @@ def row_gate(rows, vn_by_tome, words):
             why.append(f"drops {len(vw) - len(pw)} VN words")
         odd = [w for w in pw if re.search(r"[a-z][A-Z]", w) or (len(w) > 3 and not re.fullmatch(r"[IVXLCDM]+", w)
                                                                 and not words.ok(w) and not words.ok(w, corpus=False))]
-        if odd and "misprint" not in r["status"]:
+        if odd:   # a "may be a misprint" status is a doubt, not a pass (reperiru, t3 pdf p. 262)
             why.append("print word in no word list: " + " ".join(odd[:3]))
         if len(pw) >= 5 and len(pw) > 2 * len(vw):
             text = C.fold(vn_by_tome[r["tome"]].sections[r["vn_section"]]["text"])
