@@ -66,7 +66,7 @@ def merge(boxes):
 
 def unread_on_page(K, T, tome_step=30, tally=None):
     """K: blla boxes cut at the gutter, [(col, box)]; T: Tesseract body lines of the page;
-    tome_step: the tome's median line spacing, for a column with under five lines.
+    tome_step: the tome's median line spacing, for a column with under four lines.
     Returns [(col, box, above_id, below_id)]."""
     tally = tally if tally is not None else collections.Counter()
     out = []
@@ -81,7 +81,7 @@ def unread_on_page(K, T, tome_step=30, tally=None):
         ys = [d["lbox"][1] for d in TC]
         steps = sorted(b - a for a, b in zip(ys, ys[1:]) if b > a)
         # a short column's own spacing can be a gap's (unread_sides in build_ledger.py)
-        step = steps[len(steps) // 2] if len(steps) >= 4 else tome_step
+        step = steps[len(steps) // 2] if len(steps) >= 3 else tome_step
         top = TC[0]["lbox"][1] - 1.3 * step
         matched = [b[3] - b[1] for b in KC if any(y_overlap(b, d["lbox"]) for d in TC)]
         if not matched:
@@ -201,6 +201,16 @@ def selftest():
     # keeps the old bound of two spacings below the last line
     K6 = [("R", [600, 400 + 30 * i, 900, 412 + 30 * i]) for i in range(4)]            # no box over a read line
     assert [b[1] for _, b, _, _ in unread_on_page(K6, T3)] == [400, 430], unread_on_page(K6, T3)
+    # (Grok 12-11, 1) a column of four lines (three spacings) uses its own spacing, not the tome's
+    def col(tops, h):
+        T = [{"id": f"s-L-{i:02d}", "col": "L", "lbox": [100, y, 400, y + h]} for i, y in enumerate(tops)]
+        return T, [("L", d["lbox"]) for d in T]
+    T7, K7 = col([100, 150, 200, 250], 22)
+    K7 += [("L", [100, 50, 400, 72]), ("L", [100, 300, 400, 322])]   # one spacing above, one below
+    assert [b[1] for _, b, _, _ in unread_on_page(K7, T7, tome_step=30)] == [50, 300], unread_on_page(K7, T7, 30)
+    T8, K8 = col([100, 120, 140, 160], 14)
+    K8 += [("L", [100, 70, 400, 84]), ("L", [100, 80, 400, 94]), ("L", [100, 200, 400, 214])]
+    assert [b[1] for _, b, _, _ in unread_on_page(K8, T8, tome_step=30)] == [80], unread_on_page(K8, T8, 30)
     print("selftest ok")
 
 

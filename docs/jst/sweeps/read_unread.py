@@ -78,6 +78,22 @@ def pending(by_page, done_ids):
     return out
 
 
+def is_note(text, i):
+    """A read that is no body line.  A numbered footnote ("1) c. 14. (1029 a 23)") that slipped
+    past find_unread, as compare_vn_ocr.is_note tells one; a line above the column's first
+    (id +tN) that reads like a running head (capitals, numbers, stops)."""
+    note = bool(re.match(r"^\W?[\dIl]{1,2}\)", text.strip()))
+    # the printer's signature at a sheet's first page ("27. — IO. A S. THOMA, Cursus Phil., II.";
+    # kraken also reads it "TROMA", "TnoMA", "TBOMA", "THOMA. Curaus PhiI."): the sheet number's
+    # "— Io. A S." or the capitals' "A S. T..MA" and "Cu... Ph"; not a body line that names the Cursus
+    note = note or bool(re.search(r"—\s*[I1l][oO0]\.?\s*A\s*S\s*[.,]|A\s*S\.\s*T\w{1,3}MA[.,:]?\s*[CO]u\w{2,4}\s+Ph",
+                                  text))
+    letters = [c for c in text if c.isalpha()]
+    if "+t" in i and (not letters or sum(c.isupper() for c in letters) > 0.8 * len(letters)):
+        note = True
+    return note
+
+
 def check_count(key, lines, preds):
     """kraken must return one prediction per line; zip would drop the rest unseen."""
     if lines != preds:
@@ -139,16 +155,7 @@ def main():
         check_count((tome, page), len(recs), len(preds))
         for (i, r), p in zip(recs, preds):
             conf = sum(p.confidences) / len(p.confidences) if p.confidences else 0.0
-            # a numbered footnote ("1) c. 14. (1029 a 23)") that slipped past find_unread, as
-            # compare_vn_ocr.is_note tells one; a line above the column's first that reads like a
-            # running head (capitals, numbers, stops) is no body line either
-            note = bool(re.match(r"^\W?[\dIl]{1,2}\)", p.prediction.strip()))
-            # the printer's signature at a sheet's first page ("27. — IO. A S. THOMA, Cursus Phil., II.";
-            # kraken also reads it "A S. TROMA, Cursus Phu."); not a body line that names the Cursus
-            note = note or bool(re.search(r"A\s*S\.\s*T[HR]OMA,?\s*Cursus", p.prediction))
-            letters = [c for c in p.prediction if c.isalpha()]
-            if "+t" in i and (not letters or sum(c.isupper() for c in letters) > 0.8 * len(letters)):
-                note = True
+            note = is_note(p.prediction, i)
             # under 0.9 the reads are mostly garble (bold footnote type, faint gap lines, rules):
             # "low" keeps them out of compare_vn_ocr --extra, like notes
             rows.append({**r, "id": i, "rbox": rbox[i], "text": p.prediction, "conf": round(conf, 4), "note": note,
@@ -203,6 +210,18 @@ if __name__ == "__main__":
             raise AssertionError("short prediction list passed")
         except SystemExit as e:
             assert "2 lines" in str(e) and "1 predictions" in str(e), e
+        # the signature, as kraken reads it on the unread lines and on Tesseract's (read-ft2)
+        for sig in ("27. — 10. A S. THOMA, Cursus Phil., I.", "6. — 10. A S. TROMA, Cursus Phu., 1.",
+                    "35. — Io A S. TnoMA. Curaus PhiI. III.", "19. — 10. A S. TnOMA, Cursus Phil., II.",
+                    "39. — 10. A S. THOMA. Cursus Phil.. III.", "45. — I0. A S. THOMA, Curgus Phil., I.",
+                    "27. — I0. A S. THOMA, Oursus Phit., 1I.", "24. — 10. A S. TRoMA, Curns Phu., III.",
+                    "14. — 10. A S. TBOMA, Cursus Phil. II."):
+            assert is_note(sig, "x+u1"), sig
+        # body lines that name St. Thomas or the Cursus stay body
+        for body in ("ut docet S. Thomas 4. Contra Gent.", "S. Thomæ, ut in libris de Generat.",
+                     "Opera: Cursus theologicus, nova ed. Parisita", "tur in Cursu Carmel. hic disp. 19. q. 8.",
+                     "Ioannes a S. Thoma, Cursus Phil. I. p. 20"):
+            assert not is_note(body, "x+u1"), body
         print("selftest ok")
     else:
         main()
