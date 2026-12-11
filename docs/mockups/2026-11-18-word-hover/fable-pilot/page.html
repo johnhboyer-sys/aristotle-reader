@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fable vs Opus alignment</title>
+<meta name="claude:search" content="A judging page that sets two word-alignment models side by side on two chapters of Aristotle's Ethics in an English translation. Each Greek unit shows a reference reading and four model runs, with the linked English words marked as Literal, Loose or Supplied, and buttons to record which model did better. Looks like a scholarly review sheet with Greek and English type.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Sofia+Sans:wght@400;600;700&family=Oswald:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ebeae4,#121211);--paper:light-dark(#f7f6f1,#1a1a18);--ink:light-dark(#141413,#e0dfd9);--mid:light-dark(#5d5c57,#a7a59e);
+--line:light-dark(#d9d8d2,#2d2c29);--red:light-dark(#b42419,#ff7b70);--hl:light-dark(#f3e2a4,#5a4917);--grp:light-dark(#9a7a12,#d8b44a);
+--opus:light-dark(#24507a,#8fb8e0);--fable:light-dark(#2f6b3a,#8ccf98);
+--sans:"Sofia Sans",system-ui,sans-serif;--text:"Gentium Book Plus",Georgia,serif;--display:Oswald,"Sofia Sans",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--text);overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--ink);color:var(--bg)}
+header h1{font:700 clamp(32px,5vw,48px)/1.05 var(--display);margin:0 0 10px;color:var(--bg)}
+header p{margin:0 0 6px;max-width:70ch;font-family:var(--sans)}
+.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:22px}
+.bars h2{font:600 17px var(--sans);margin:0 0 8px;color:var(--bg)}
+.bars small{display:block;font:13px/1.4 var(--sans);opacity:.8;margin-bottom:8px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 4.5em;gap:8px;align-items:center;font:14px var(--sans);margin:4px 0}
+.bar i{display:block;height:14px;border-radius:2px}
+.bar .o{background:var(--opus)}.bar .f{background:var(--fable)}
+.bar b{font-weight:600;text-align:end}
+nav{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line);font-family:var(--sans)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:10px max(4vw,16px)}
+nav .grp{display:flex;gap:4px;flex-wrap:wrap}
+button{font:600 15px var(--sans);min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#prog{margin-left:auto;font-size:14px;color:var(--mid)}
+.key{font:14px var(--sans);color:var(--mid)}
+.lit{background:var(--hl);font-weight:700;padding:0 2px;border-radius:2px}
+.loose{font-style:italic;text-decoration:underline dotted var(--grp) 2px;text-underline-offset:3px}
+.sup{color:var(--mid)}.sup::before{content:"+"}
+.bad{text-decoration:underline wavy var(--red) 1.5px;text-underline-offset:4px}
+.miss{color:var(--red);font:13px var(--sans)}
+#note{font:15px var(--sans);color:var(--mid);margin:0 0 14px}
+article{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px;margin:0 0 14px}
+article h3{font:700 22px/1.2 var(--text);margin:0 0 2px}
+article h3 small{font:13px var(--sans);color:var(--mid);margin-left:8px}
+.ctx{font-size:16px;color:var(--mid);margin:6px 0 12px}
+.ctx .lit,.ctx .loose,.ctx .sup{color:var(--ink)}
+.rows{display:grid;grid-template-columns:7.5em minmax(0,1fr) 1.5em;gap:6px 10px;align-items:baseline}
+.rows .who{font:600 14px var(--sans)}
+.who.o{color:var(--opus)}.who.f{color:var(--fable)}.who.j{color:var(--ink)}
+.ok{font:700 15px var(--sans);color:var(--fable)}.no{font:700 15px var(--sans);color:var(--red)}
+.empty{font:13px var(--sans);color:var(--mid)}
+.vote{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;align-items:center}
+.vote span{font:13px var(--sans);color:var(--mid);margin-right:4px}
+#empty{font:16px var(--sans);color:var(--mid)}
+#save{font:13px var(--sans);color:var(--mid)}
+@media(max-width:600px){.rows{grid-template-columns:6em minmax(0,1fr) 1.2em}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Fable ties Opus on I.5</h1>
+<p>Exact units (Literal, Loose and Supplied all match John). Opus's two runs differ by more than Fable's lead, so the scores cannot pick a winner. Judge the units yourself below.</p>
+<div class="bars" id="bars"></div>
+</div></header>
+<nav><div class="wrap">
+<div class="grp" role="group" aria-label="Chapter"><button id="c-i5" aria-pressed="true">I.5</button><button id="c-i4" aria-pressed="false">I.4</button></div>
+<div class="grp" role="group" aria-label="Show"><button id="f-diff" aria-pressed="true">Opus and Fable differ</button><button id="f-miss" aria-pressed="false">Any run misses John</button><button id="f-all" aria-pressed="false">All</button></div>
+<button id="blind" aria-pressed="false">Hide model names</button>
+<span id="prog"></span>
+</div></nav>
+<main class="band"><div class="wrap">
+<p id="note"></p>
+<p class="key">Key: <span class="lit">Literal</span> · <span class="loose">Loose</span> · <span class="sup">Supplied</span> · <span class="bad">differs from John</span> · <span class="miss">missing: John's words the run left out</span>. <span id="save">Verdicts save once the page connects.</span></p>
+<div id="list"></div>
+<p id="empty" hidden>No units match this filter.</p>
+</div></main>
+<script>
+{
+const DATA = __DATA__;
+const RUNS = [["opus","Opus 5.5","o"],["opus2","Opus 5.5 r2","o"],["fable","Fable 5.2","f"],["fable2","Fable 5.2 r2","f"]];
+const KINDS = ["lit","loose","sup"];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const same = (a, b) => KINDS.every((_, i) => a[i].join() === b[i].join());
+const hash = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return h; };
+let ch = "i5", filt = "diff", blind = false, store = null;
+const verdicts = {};
+
+document.getElementById("bars").innerHTML = DATA.map(c => {
+  const max = c.scores[0].units;
+  return `<div><h2>${esc(c.title)}: exact units of ${max}</h2><small>${esc(c.note)}</small>` +
+    c.scores.map(r => `<div class="bar"><span>${esc(r.aligner)}</span><i class="${r.aligner.startsWith("Fable") ? "f" : "o"}" style="width:${(100 * r.exact / max).toFixed(1)}%"></i><b>${r.exact}</b></div>`).join("") + `</div>`;
+}).join("");
+
+function words(c, sets, john) {
+  const kindOf = {}; sets.forEach((s, i) => s.forEach(w => kindOf[w] = KINDS[i]));
+  const jk = {}; if (john) john.forEach((s, i) => s.forEach(w => jk[w] = KINDS[i]));
+  const ws = Object.keys(kindOf).map(Number).sort((a, b) => a - b);
+  let out = "", prev = null;
+  for (const w of ws) {
+    if (prev !== null && w > prev + 1) out += " … ";
+    else if (prev !== null) out += " ";
+    const bad = john && jk[w] !== kindOf[w] ? " bad" : "";
+    out += `<span class="${kindOf[w]}${bad}">${esc(c.words[w])}</span>`; prev = w;
+  }
+  if (john) {
+    const miss = Object.keys(jk).map(Number).filter(w => !(w in kindOf)).sort((a, b) => a - b);
+    if (miss.length) out += ` <span class="miss">missing: ${miss.map(w => esc(c.words[w])).join(" ")}</span>`;
+  }
+  return out || `<span class="empty">nothing linked</span>`;
+}
+
+function context(c, u) {
+  const all = [u.john, ...Object.values(u.runs)].flat(2);
+  if (!all.length) return "";
+  const lo = Math.max(0, Math.min(...all) - 5), hi = Math.min(c.words.length - 1, Math.max(...all) + 5);
+  const jk = {}; u.john.forEach((s, i) => s.forEach(w => jk[w] = KINDS[i]));
+  let s = lo > 0 ? "… " : "";
+  for (let w = lo; w <= hi; w++) s += (jk[w] ? `<span class="${jk[w]}">${esc(c.words[w])}</span>` : esc(c.words[w])) + " ";
+  return s + (hi < c.words.length - 1 ? "…" : "");
+}
+
+const key = u => ch + "-" + u.g.join("+");
+function pairs(u) {  // which pair is shown first, and its blind letter
+  const swap = blind && (hash(key(u)) & 1);
+  const o = RUNS.slice(0, 2), f = RUNS.slice(2);
+  return swap ? [[f, "A"], [o, "B"]] : [[o, "A"], [f, "B"]];
+}
+
+function card(c, u) {
+  const k = key(u), pr = pairs(u);
+  const label = (r, i, letter) => blind ? `Model ${letter} · run ${i + 1}` : r[1];
+  let rows = `<span class="who j">John</span><span>${words(c, u.john)}</span><span></span>`;
+  for (const [grp, letter] of pr) grp.forEach((r, i) => {
+    const ok = same(u.runs[r[0]], u.john);
+    rows += `<span class="who ${blind ? "" : r[2]}">${esc(label(r, i, letter))}</span><span>${words(c, u.runs[r[0]], u.john)}</span><span class="${ok ? "ok" : "no"}" aria-label="${ok ? "matches John" : "differs from John"}">${ok ? "✓" : "✗"}</span>`;
+  });
+  const v = verdicts[k]?.pick;
+  const nm = m => blind ? "Model " + pr.find(p => p[0][0][0].startsWith(m))[1] : (m === "opus" ? "Opus" : "Fable");
+  const btn = (pick, text) => `<button data-k="${esc(k)}" data-pick="${pick}" aria-pressed="${v === pick}">${esc(text)}</button>`;
+  const order = pr[0][0][0][0] === "opus" ? ["opus", "fable"] : ["fable", "opus"];
+  return `<article id="u-${esc(k)}"><h3>${u.g.map(g => esc(c.form[g])).join(" ")}<small>${esc(u.g.join(" "))}</small></h3>
+<div class="ctx">${context(c, u)}</div><div class="rows">${rows}</div>
+<div class="vote"><span>Better:</span>${btn(order[0], nm(order[0]))}${btn(order[1], nm(order[1]))}${btn("tie", "Both fine")}${btn("neither", "Both wrong")}</div></article>`;
+}
+
+function shown(c) {
+  return c.units.filter(u => {
+    const r = u.runs;
+    if (filt === "diff") return !(same(r.opus, r.fable) && same(r.opus2, r.fable2) && same(r.opus, r.opus2));
+    if (filt === "miss") return Object.values(r).some(x => !same(x, u.john));
+    return true;
+  });
+}
+
+function render() {
+  const c = DATA.find(x => x.ch === ch), us = shown(c);
+  document.getElementById("note").textContent = c.note;
+  document.getElementById("list").innerHTML = us.map(u => card(c, u)).join("");
+  document.getElementById("empty").hidden = us.length > 0;
+  progress();
+}
+function progress() {
+  const c = DATA.find(x => x.ch === ch), us = shown(c);
+  const done = us.filter(u => verdicts[key(u)]).length;
+  const t = { opus: 0, fable: 0, tie: 0, neither: 0 };
+  for (const [k, v] of Object.entries(verdicts)) if (k.startsWith(ch + "-")) t[v.pick]++;
+  document.getElementById("prog").textContent = `${done} of ${us.length} judged` + (blind ? "" : ` · Opus ${t.opus}, Fable ${t.fable}, fine ${t.tie}, wrong ${t.neither}`);
+}
+
+const press = (ids, on) => ids.forEach(id => document.getElementById(id).setAttribute("aria-pressed", id === on));
+for (const x of ["i5", "i4"]) document.getElementById("c-" + x).onclick = () => { ch = x; press(["c-i5", "c-i4"], "c-" + x); render(); };
+for (const x of ["diff", "miss", "all"]) document.getElementById("f-" + x).onclick = () => { filt = x; press(["f-diff", "f-miss", "f-all"], "f-" + x); render(); };
+document.getElementById("blind").onclick = e => { blind = !blind; e.currentTarget.setAttribute("aria-pressed", blind); render(); };
+
+document.getElementById("list").onclick = async e => {
+  const b = e.target.closest("button[data-pick]"); if (!b) return;
+  const k = b.dataset.k, pick = verdicts[k]?.pick === b.dataset.pick ? null : b.dataset.pick;
+  if (pick) verdicts[k] = { pick, at: new Date().toISOString() }; else delete verdicts[k];
+  b.parentElement.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.pick === pick));
+  progress();
+  if (!store) return;
+  try { pick ? await store.doc("verdicts/" + k).set(verdicts[k]) : await store.doc("verdicts/" + k).delete(); }
+  catch (err) { document.getElementById("save").textContent = "Could not save the last verdict: " + err.message; }
+};
+
+render();
+(async () => {
+  const saveEl = document.getElementById("save");
+  const timer = setTimeout(() => { if (!store) saveEl.textContent = "Not connected: verdicts stay on this screen only."; }, 10000);
+  try {
+    store = window.claude?.use ? await window.claude.use("db") : null;
+    clearTimeout(timer);
+    if (!store) { saveEl.textContent = "Not connected: verdicts stay on this screen only."; return; }
+    const snap = await store.collection("verdicts").get();
+    for (const d of snap.docs) if (!verdicts[d.id]) verdicts[d.id] = { ...d.data() };
+    saveEl.textContent = "Verdicts save as you click.";
+    render();
+  } catch (err) { clearTimeout(timer); saveEl.textContent = "Not connected: " + err.message; }
+})();
+}
+</script>
+</body>
+</html>
