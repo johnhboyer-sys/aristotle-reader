@@ -334,7 +334,8 @@ export function centreTarget(height: number, { viewport, inset }: ReadingArea): 
   const { read } = levelOptions();
   // At the middle line, centre in the reading area below the header.
   if (read === 1 / 2) return (viewport + inset - height) / 2;
-  return readingPoint(0, { viewport, read }) - height / 2;
+  // Never under the controls, where a short window puts the meeting line.
+  return Math.max(inset, readingPoint(0, { viewport, read }) - height / 2);
 }
 
 export function focusIsVisible(row: LeveledRow, rect: DOMRect, { viewport, inset }: ReadingArea): boolean {

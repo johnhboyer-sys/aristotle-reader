@@ -85,6 +85,13 @@ describe('Bekker row setup', () => {
     expect(centreTarget(20, { viewport, inset: 40 })).toBe(third ? 120 : 205);
   });
 
+  // Grok review of #252: in a short window the meeting line falls under the controls.
+  it('never puts a cited line under the controls', () => {
+    window.history.replaceState(null, '', '/');
+    expect(centreTarget(20, { viewport: 420, inset: 160 })).toBe(160);
+    expect(centreTarget(20, { viewport: 714, inset: 60 })).toBe(228);
+  });
+
   it('keeps the first ticks level when setting up the first visible row', () => {
     const { body, lead, tick } = row(1800, 1000, 180);
     tick('english', '1a', 1, 12);

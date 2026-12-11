@@ -2021,7 +2021,8 @@
   }
   // The flow with the chapter's opening tick labelled, or added when the
   // English has none at the chapter's first word. A later tick for the same
-  // line is dropped: the chapter has one line of that number.
+  // line of the same column is dropped: the column has one line of that
+  // number. A joined chapter's next column keeps its own.
   function openFlow(flow: FlowPart[], column: string, block: Block): FlowPart[] {
     const o = chapterOpen(column, block);
     if (!o) return flow;
@@ -2031,7 +2032,7 @@
     const at = flow.findIndex((p, i) => i < lead && isTick(p) && p.n === o.n);
     const mark = { open: o.label, openRef: o.ref, real: true };
     if (at !== -1) return flow.map((p, i) => i === at ? { ...p, ...mark } : p);
-    const dup = flow.findIndex((p, i) => i >= lead && isTick(p) && p.n === o.n);
+    const dup = flow.findIndex((p, i) => i >= lead && isTick(p) && p.n === o.n && (!p.sourceColumn || p.sourceColumn === column));
     const rest = flow.filter((_, i) => i !== dup);
     const sourceColumn = flow.find(p => p.sourceColumn)?.sourceColumn;
     const tick: FlowPart = { text: null, n: o.n, ...mark, ...(sourceColumn ? { sourceColumn } : {}) };

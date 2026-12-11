@@ -175,9 +175,15 @@ nothing changes (the no-flag trace is knot for knot the same).
 - Phone tolerance is one phone line (31 px). A Bekker line wraps to about three phone lines.
 - Issues 7, 10, and 14 were mostly data. Re-check after the placement track lands.
 
+- From the Grok review of #252 (`docs/level-columns/reviews/grok-2026-12-11-pr252.md`), left open: setting the
+  keyframe sheet takes about 0.2 s in WebKit on the Mac (the sheet's size is not the cause); the meeting line can sit
+  under the bar in a window under about 200 px tall; `REACH` caps a span at 96 pairs; a rewrap that keeps every
+  column's height is not seen. Its two real bugs are fixed (a dropped tick in a joined chapter, a cited line under
+  the controls).
+
 ## Next steps
 
-1. The PR: read the review, have Claude agents fix what it finds, and get CI green. Codex was at 99% of its week on
+1. The PR (#252): the review is read and its real findings fixed; CI must be green before the merge. Codex was at 99% of its week on
    12-11, so Grok did the cross-family read; Codex's week resets Sat 12-12, 9:28 AM.
 2. Deploy on John's word (he gave it 12-11, "get it live"): merge, then DEPLOY-STATUS.md's recipe. Keep `/bonitz`
    404, and the leak check must pass. What goes live is the stop-and-wait design. The even glide stays a dev-only
