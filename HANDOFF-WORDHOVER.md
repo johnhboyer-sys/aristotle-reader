@@ -7,6 +7,7 @@ Track: Greek ↔ English word hover for the reader and search pages, and the wor
 - **Pilot** (SITE-PLAN.md, "Fable pilot"): Fable 5.2 ties Opus on NE I.5 by the scores; John's own verdicts on the differing units, Fable 35, Opus 17. John (2026-12-11): "let's do fable ... the whole corpus that opus hasn't done", "every translation", natural philosophy first, then the Metaphysics; later "Bump it up" (ten workers at once).
 - **Run**: `production/fable/` on branch `claude/fable-hover-pilot`. `prep.py` cut 2,627 chapters into 4,577 v6 prompts from the live book files fetched 2026-12-11 (sha256 in `src-2026-12-11.sha256`; cuts and prompts gitignored, rebuild with `prep.py <src dir>`). Workers are Fable 5.2 subagents (`WORKER.md`), 6–9 prompts each; `claim.sh <tag>` claims the next stems in `next.py`'s order and prints the worker's message; `commit.sh` commits and pushes every output that validates. Outputs `out/<stem>-pK-fable.json` are tracked. After an interruption run `python3 -I next.py --reset` (keeps only finished stems as claimed).
 - Pace: about 70 s a prompt per worker.
+- **Stopped 2026-12-11** at 572 of 4,577 outputs, all validated and pushed: Phys, Cael, GC, and Mete done; DA partly (english mostly, ross begun). Fable's usage limit was hit; it resets 2026-12-15 03:00 UTC. Claims are reset, so `./claim.sh wNN` resumes at the first unfinished DA stem. The last worker tag used was w86. John has not yet chosen between waiting for Fable and finishing with Opus.
 
 ## State (2026-12-05)
 
