@@ -30,42 +30,57 @@ function refresh(c){
 const WIDE=900;
 function inkAlign(c){
   const img=c.querySelector('img.ink'), wrap=c.querySelector('.inkwrap'),
-        tb=c.querySelector('table.rows'), ws=tokens(c);
+        tb=c.querySelector('table.rows'), sc=c.querySelector('.scroll'), ws=tokens(c);
   if(!img||!tb||!ws.length) return;
   let cg=tb.querySelector('colgroup');
   if(!cg){cg=document.createElement('colgroup');
     for(let i=0;i<=ws.length;i++) cg.appendChild(document.createElement('col'));
     tb.prepend(cg)}
   const cols=[...cg.children];
-  cols.forEach(k=>k.style.width=''); wrap.style.marginLeft=''; wrap.style.maxWidth='';
-  if(innerWidth<WIDE||tb.offsetParent===null||!img.naturalWidth) return;
+  cols.forEach(k=>k.style.width='');
+  wrap.style.marginLeft=''; wrap.style.maxWidth=''; wrap.style.transform=''; sc.scrollLeft=0;
+  // a folded card, a phone, a line with no word placed on the ink: plain layout
   const at=k=>{const x=ws[k].dataset.x; return x?+x.split(',')[0]:null};
-  // the picture is set back so the first word's ink is over the first word
-  // column; set back, it is narrowed to stay in the card, which rescales it
+  const k0=ws.findIndex((_,k)=>at(k)!=null);
+  if(innerWidth<WIDE||tb.offsetParent===null||!img.naturalWidth||k0<0) return;
+  // the picture is set back so the first placed word's ink is over that word;
+  // set back, it is narrowed to stay in the card, which rescales it
   let left=0, W=0;
   for(let pass=0;pass<3;pass++){
     W=img.getBoundingClientRect().width; if(!W) return;
-    const f=(at(0)??0)*W; let th=ws[0].offsetLeft;
-    if(th<f){cols[0].style.width=f+'px'; th=ws[0].offsetLeft}
+    const f=at(k0)*W; let th=ws[k0].offsetLeft;
+    if(th<f){cols[k0].style.width=((k0?ws[k0-1].getBoundingClientRect().width:
+      ws[0].offsetLeft)+f-th)+'px'; th=ws[k0].offsetLeft}
     left=th-f;
     wrap.style.marginLeft=left+'px'; wrap.style.maxWidth=`calc(100% - ${left}px)`;
   }
   W=img.getBoundingClientRect().width;
-  // each column widens until its word starts at its ink; measured again after
-  // each change, since a column's width is its widest cell's
-  for(let pass=0;pass<3;pass++){
-    let moved=false;
-    for(let i=1;i<ws.length;i++){
+  // each column widens until its word starts at its ink.  All places are read
+  // first and all widths written after (one layout, not one per word): widening
+  // word i-1's column moves word i and every word after it by the same amount.
+  // A word whose column is already too wide (a long reading, a retyped word)
+  // stays right of its ink: a column is never narrower than its word.
+  for(let pass=0;pass<2;pass++){
+    const lx=ws.map(w=>w.offsetLeft), wd=ws.map(w=>w.getBoundingClientRect().width);
+    const set=[]; let moved=0;
+    for(let i=k0+1;i<ws.length;i++){
       const t=at(i); if(t==null) continue;
-      const short=left+t*W-ws[i].offsetLeft;
-      if(short>0.5){const k=cols[i];   // cols[i] is word i-1's column
-        k.style.width=(ws[i-1].getBoundingClientRect().width+short)+'px'; moved=true}
+      const short=left+t*W-(lx[i]+moved);
+      if(short>0.5){set.push([i,wd[i-1]+short]); moved+=short}
     }
-    if(!moved) break;
+    if(!set.length) break;
+    for(const [i,w] of set) cols[i].style.width=w+'px';   // cols[i] is word i-1's column
   }
 }
 function alignAll(){document.querySelectorAll('.card').forEach(inkAlign)}
+// the picture follows the words when their row is scrolled sideways
+document.addEventListener('scroll',ev=>{const sc=ev.target;
+  if(!(sc instanceof Element)||!sc.classList.contains('scroll')) return;
+  const wrap=card(sc)?.querySelector('.inkwrap');
+  if(wrap&&wrap.style.marginLeft) wrap.style.transform=`translateX(${-sc.scrollLeft}px)`},true);
 addEventListener('load',alignAll);
+// a picture that arrives late (or is reloaded) aligns its own card
+document.querySelectorAll('img.ink').forEach(i=>i.addEventListener('load',()=>inkAlign(card(i))));
 {let t; addEventListener('resize',()=>{clearTimeout(t); t=setTimeout(alignAll,150)})}
 function setTok(c,i,text){const td=tokens(c)[i]; td.dataset.now=text;}
 let ed=null;                       // the word open for typing
@@ -214,7 +229,7 @@ async function accept(btn,corrected){
     'class="change" onclick="unfold(this)">change</button>';
   d.querySelector('span').textContent=text;
   c.querySelector('tr.saved')?.remove(); c.dataset.kept='1';
-  c.classList.add('done'); c.classList.remove('open'); count();
+  c.classList.add('done'); c.classList.remove('open'); count(); inkAlign(c);
   advance(c);
 }
 // the next card not ruled below this one, never back to one skipped above
@@ -240,7 +255,7 @@ async function flagLine(btn){
   d.classList.add('flagged');
   d.innerHTML='<b>⚑ flagged</b> <button type="button" class="change" onclick="unfold(this)">change</button>';
   c.querySelector('tr.saved')?.remove();
-  c.classList.add('done'); c.classList.remove('open'); count();
+  c.classList.add('done'); c.classList.remove('open'); count(); inkAlign(c);
   advance(c);
 }
 function count(){const all=document.querySelectorAll('.card').length,

@@ -6,6 +6,7 @@ header{position:sticky;top:0;background:#1d1c1a;color:#f6f4ee;padding:.5rem 1rem
 .card{background:#fff;border:1px solid #d9d4c7;border-radius:6px;margin:1rem;
   padding:.8rem 1rem}
 .card{scroll-margin-top:3rem}
+.card{overflow-x:clip}   /* the picture, moved with a scrolled row, stays in the card */
 .card.done{border-left:4px solid #2d6a3e}
 .card.done:not(.open) .scroll,.card.done:not(.open) .same,
 .card.done:not(.open) .note,.card.done:not(.open) .will,
@@ -26,6 +27,7 @@ td.lit{background:#fff3c4;border-radius:3px}
 .la{font-family:Charter,"Iowan Old Style",Georgia,serif}
 .scroll{overflow-x:auto;padding:.7rem 0 .3rem}
 table.rows{border-collapse:collapse;white-space:nowrap;font-size:1.6rem;
+  width:max-content;   /* never squeezed: the columns set under the ink keep their widths */
   line-height:1.9}
 table.rows th{font:11px ui-monospace,Menlo,monospace;color:#8a857a;
   text-align:right;padding:0 .7rem 0 0;position:sticky;left:0;background:#fff;
