@@ -43,6 +43,9 @@ def chapter(stem, title):
             r[m] = sorted(([sorted(u["g"], key=order.get), u["lit"], u["loose"], u["sup"]] for u in us if ts & set(u["g"])),
                           key=lambda x: order[x[0][0]])
         r["same"] = r["fable"] == r["opus"]
+        f, o = r["fable"], r["opus"]
+        r["kind"] = ("same" if r["same"] else "split" if [u[0] for u in f] != [u[0] for u in o]
+                     else "labels" if [sorted(u[1] + u[2] + u[3]) for u in f] == [sorted(u[1] + u[2] + u[3]) for u in o] else "words")
         regions.append(r)
     return {"ch": stem, "title": title, "translator": cut["translator"], "form": form, "words": cut["words"], "regions": regions}
 

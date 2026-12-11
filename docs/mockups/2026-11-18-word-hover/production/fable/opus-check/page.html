@@ -72,12 +72,12 @@ article h3 small{font:13px var(--sans);color:var(--mid);margin-left:8px}
 <body>
 <header class="band"><div class="wrap">
 <h1>Fable or Opus? Six chapters</h1>
-<p>Each card is a stretch of Greek where Fable 5.2 and Opus 5.5 built different units or linked different English words. There is no reference reading here, so the judging is yours. Translations are the Oxford ones (Hardie and Gaye, Stocks, Joachim, Webster, and Smith).</p>
+<p>Each card is a stretch of Greek where Fable 5.2 and Opus 5.5 built different units, linked different English words, or labeled the same words differently. The first filter leaves out the label-only cases. There is no reference reading here, so the judging is yours. Translations are the Oxford ones (Hardie and Gaye, Stocks, Joachim, Webster, and Smith).</p>
 <div class="bars" id="bars"></div>
 </div></header>
 <nav><div class="wrap">
 <div class="grp" role="group" aria-label="Chapter" id="chs"></div>
-<div class="grp" role="group" aria-label="Show"><button id="f-diff" aria-pressed="true">They differ</button><button id="f-all" aria-pressed="false">All</button></div>
+<div class="grp" role="group" aria-label="Show"><button id="f-real" aria-pressed="true">Different words or units</button><button id="f-diff" aria-pressed="false">Any difference</button><button id="f-all" aria-pressed="false">All</button></div>
 <button id="blind" aria-pressed="false">Hide model names</button>
 <span id="prog"></span>
 </div></nav>
@@ -93,7 +93,7 @@ const MODELS = [["fable", "Fable 5.2", "f"], ["opus", "Opus 5.5", "o"]];
 const KINDS = ["lit", "loose", "sup"];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const hash = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) | 0; return h; };
-let ch = DATA[0].ch, filt = "diff", blind = false, store = null;
+let ch = DATA[0].ch, filt = "real", blind = false, store = null;
 const verdicts = {};
 
 document.getElementById("chs").innerHTML = DATA.map((c, i) =>
@@ -140,11 +140,11 @@ function card(c, r) {
   const name = (m, i) => blind ? "Model " + "AB"[i] : m[1];
   const rows = ord.map((m, i) => `<span class="who ${blind ? "" : m[2]}">${esc(name(m, i))}</span><span>${side(c, r, m[0])}</span>`).join("");
   const btn = (pick, text) => `<button data-k="${esc(k)}" data-pick="${pick}" aria-pressed="${v === pick}">${esc(text)}</button>`;
-  return `<article><h3>${r.g.map(g => esc(c.form[g])).join(" ")}<small>${esc(r.g[0])}${r.g.length > 1 ? "–" + esc(r.g[r.g.length - 1]) : ""}</small>${r.same ? '<span class="cnt">same</span>' : ""}</h3>
+  return `<article><h3>${r.g.map(g => esc(c.form[g])).join(" ")}<small>${esc(r.g[0])}${r.g.length > 1 ? "–" + esc(r.g[r.g.length - 1]) : ""}</small>${r.kind === "same" ? '<span class="cnt">same</span>' : r.kind === "labels" ? '<span class="cnt">labels only</span>' : r.kind === "split" ? '<span class="cnt">different units</span>' : ""}</h3>
 <div class="gline">${greekLine(c, r)}</div><div class="ctx">${engCtx(c, r)}</div><div class="rows">${rows}</div>
 ${r.same ? "" : `<div class="vote"><span>Better:</span>${ord.map((m, i) => btn(m[0], name(m, i))).join("")}${btn("tie", "Both fine")}${btn("neither", "Both wrong")}</div>`}</article>`;
 }
-const shown = c => c.regions.filter(r => filt === "all" || !r.same);
+const shown = c => c.regions.filter(r => filt === "all" || (filt === "diff" ? !r.same : r.kind === "words" || r.kind === "split"));
 
 function render() {
   const c = DATA.find(x => x.ch === ch), rs = shown(c);
@@ -153,7 +153,7 @@ function render() {
   progress();
 }
 function progress() {
-  const c = DATA.find(x => x.ch === ch), rs = c.regions.filter(r => !r.same);
+  const c = DATA.find(x => x.ch === ch), rs = shown(c).filter(r => !r.same);
   const done = rs.filter(r => verdicts[key(r)]).length;
   const t = { opus: 0, fable: 0, tie: 0, neither: 0 }, all = { opus: 0, fable: 0, tie: 0, neither: 0 };
   for (const [k, v] of Object.entries(verdicts)) { all[v.pick]++; if (k.startsWith(ch + "-")) t[v.pick]++; }
@@ -163,7 +163,7 @@ function progress() {
 
 const press = (sel, on) => document.querySelectorAll(sel).forEach(b => b.setAttribute("aria-pressed", b === on));
 document.getElementById("chs").onclick = e => { const b = e.target.closest("button"); if (!b) return; ch = b.dataset.ch; press("#chs button", b); render(); window.scrollTo(0, 0); };
-for (const x of ["diff", "all"]) document.getElementById("f-" + x).onclick = e => { filt = x; press("#f-diff,#f-all", e.currentTarget); render(); };
+for (const x of ["real", "diff", "all"]) document.getElementById("f-" + x).onclick = e => { filt = x; press("#f-real,#f-diff,#f-all", e.currentTarget); render(); };
 document.getElementById("blind").onclick = e => { blind = !blind; e.currentTarget.setAttribute("aria-pressed", blind); render(); };
 
 document.getElementById("list").onclick = async e => {
