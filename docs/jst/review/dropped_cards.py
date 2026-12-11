@@ -2,7 +2,8 @@
 
     python3 -I docs/jst/review/dropped_cards.py IDS.json OUT_DIR [--lines]
 
-IDS.json: a list of line ids (cmp-kraken ids). Each card's top row is kraken's
+IDS.json: a list of line ids (cmp-kraken ids), or {id: note} where the note is given (a long
+gap's lines have no VN words on either side; tome_align knows VN's text across it). Each card's top row is kraken's
 reading of the printed line, the text to insert; row 1 is Tesseract's. The note
 shows VN's running text across the gap (‖), so the card shows both the ink and
 what VN joined. Accepting a card means: VN dropped this line, and it reads so.
@@ -37,6 +38,8 @@ def lid(r, k):
 def main(ids_path, out_dir, lines=False):
     from PIL import Image
     ids = json.load(open(ids_path))
+    notes = ids if isinstance(ids, dict) else {}
+    ids = list(ids)
     pages = {(i[:2], int(i[4:8])) for i in ids}
     kr = load(W / "cmp-kraken/lines.jsonl", pages)
     ts = load(W / "cmp/lines.jsonl", pages)
@@ -55,7 +58,10 @@ def main(ids_path, out_dir, lines=False):
         if r["vn"] and not lines:
             raise SystemExit(f"{i}: VN places words on this line; not a dropped line")
         prev, nxt = kr.get(lid(r, r["line"] - 1)), kr.get(lid(r, r["line"] + 1))
-        if lines:
+        if i in notes:
+            note = notes[i]
+            label = "Accept: the print reads so" if lines else "Accept: VN dropped this line"
+        elif lines:
             note = "VN on this line: " + " ".join(w for w, _ in r["vn"])
             label = "Accept: the print reads so"
         else:

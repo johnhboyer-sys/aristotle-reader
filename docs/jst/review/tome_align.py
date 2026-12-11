@@ -1,0 +1,107 @@
+"""Our text (VN with every ledger edit made) set on the printed lines by one alignment over
+the whole tome, not column by column.
+
+column_page.align_column takes a column's words from the line build's placement of VN's
+tokens (map_lines); where that placement is off by a line or a column, the column's words
+are not ours to align, and the line check reports text differences that are placement
+(12-10: 450 of tome 1's lines held none of our words).  Here the print's lines, in reading
+order, and our words, section by section, are aligned once (compare_vn_ocr.opcodes: unique
+4-gram anchors, difflib between them), so a word goes to the line the print has it on.
+
+place() rules:
+  - a line-end hyphen joins the next line's first word only (that may be the next column's
+    or page's first line); a line no reader read breaks the join ("com-" / "" / "An vero").
+  - equal words: the print word's line; our word split where the print splits it.
+  - a replaced run (kraken's misreading, or VN's error): each of our words takes the line of
+    the print word at the same place in the run, so a misread first word stays on its line.
+  - our extra words: the line of the word before them (after a split word, its rest's line).
+  - a run of RUN or more of our words beyond what the print has there (a line the line list
+    lacks, an excluded page, a heading kraken did not read) goes on no line: it is returned
+    apart, after the line before it, and the print words of that block go without ours.
+"""
+import re, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path[:0] = [str(HERE.parent / "corrections"), str(HERE.parent / "compare")]
+import build_ledger as B  # noqa: E402
+import compare_vn_ocr as C  # noqa: E402
+
+RUN = 6      # about a printed line's words
+
+
+def key(w):
+    return B.key(re.sub(r"[^\w]", "", B.vnconv(w)))
+
+
+def letters(w):
+    return sum(c.isalpha() for c in B.vnconv(w))
+
+
+def split_at(w, cut):
+    """Where our word w breaks after `cut` letters (letters() counting), or None."""
+    n = 0
+    for j, c in enumerate(w):
+        n += letters(c)
+        if n >= cut:
+            return j + 1 if n == cut and j + 1 < len(w) else None
+    return None
+
+
+def place(ours, plines):
+    """ours: [(word, edit state)]; plines: each printed line's words, in reading order.
+    Returns ({line index: [(word, edit state, matched)]}, [(line before, [(word, edit state)])])."""
+    pw = []      # (word, line of its first part, letters in the first part or None, line of the rest)
+    for li, ws in enumerate(plines):
+        for n, w in enumerate(ws):
+            h = pw[-1][0] if pw else ""
+            if n == 0 and pw and h.endswith("-") and letters(h) and pw[-1][2] is None and pw[-1][1] == li - 1:
+                pw[-1] = (h[:-1] + w, li - 1, letters(h[:-1]), li)
+            else:
+                pw.append((w, li, None, None))
+    ops = C.opcodes([key(w) for w, _ in ours], [key(x[0]) for x in pw])
+    line_of, matched, cut, rest = ([None] * len(ours) for _ in range(4))
+    apart = [False] * len(ours)
+    for tag, i1, i2, j1, j2 in ops:
+        if tag in ("delete", "replace") and (i2 - i1) - (j2 - j1) >= RUN:
+            for i in range(i1, i2):
+                apart[i] = True
+        elif tag == "equal":
+            for d in range(i2 - i1):
+                x = pw[j1 + d]
+                line_of[i1 + d], matched[i1 + d], cut[i1 + d], rest[i1 + d] = x[1], True, x[2], x[3]
+        elif tag == "replace":
+            for t in range(i2 - i1):
+                x = pw[j1 + (t * (j2 - j1)) // (i2 - i1)]
+                line_of[i1 + t], matched[i1 + t] = x[1], False
+                if i2 - i1 == j2 - j1:          # one for one: a misread split word still splits
+                    cut[i1 + t], rest[i1 + t] = x[2], x[3]
+    last = 0
+    for i in range(len(ours)):
+        if line_of[i] is None:
+            line_of[i] = last
+        last = rest[i] if cut[i] else line_of[i]
+    by_line, runs = {}, []
+    for i, (w, st) in enumerate(ours):
+        if apart[i]:
+            if i == 0 or not apart[i - 1]:
+                runs.append(((rest[i - 1] if cut[i - 1] else line_of[i - 1]) if i else -1, []))
+            runs[-1][1].append((w, st))
+            continue
+        at = split_at(w, cut[i]) if cut[i] else None
+        if at:
+            by_line.setdefault(line_of[i], []).append((w[:at] + "-", st, bool(matched[i])))
+            by_line.setdefault(rest[i], []).append((w[at:], st, bool(matched[i])))
+        else:
+            by_line.setdefault(line_of[i], []).append((w, st, bool(matched[i])))
+    return by_line, runs
+
+
+def ours_of(vn, edits):
+    """Our words for the whole tome, section by section, as column_page shows them."""
+    import column_page as CP
+    out = []
+    for sid, sec in vn.sections.items():
+        s, tag = CP.corrected(vn, sid, 0, len(sec["text"]), edits)
+        out += [(w, st) for w, st in CP.words(s, tag) if w.strip("#")]
+    return out
