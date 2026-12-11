@@ -1,0 +1,358 @@
+diff --git a/docs/jst/corrections/build_ledger.py b/docs/jst/corrections/build_ledger.py
+index 46c65fb6df..9f1b49dd76 100644
+--- a/docs/jst/corrections/build_ledger.py
++++ b/docs/jst/corrections/build_ledger.py
+@@ -1494,7 +1494,9 @@ def window_after_edit(text, o0, o1, new, others=()):
+     """VN's text with the edit made (and the other edits in its section, `others`, so a
+     neighbouring row's word reads as corrected): the word before the edit, the new text,
+     and the word after it (VN's inline notes dropped), as tokens; the last word's own
+-    trailing punctuation is left out (the print's next line decides it)."""
++    trailing punctuation is left out (the print's next line decides it).  Also returns the
++    indices of the edit's own words: all but the word before and the word after, where
++    those are whole words of their own (a word the edit runs into is the edit's)."""
+     t, shift = text, 0
+     for p0, p1, pn in sorted([(o0, o1, new)] + [x for x in others if x != (o0, o1, new)], reverse=True):
+         t = t[:p0] + pn + t[p1:]
+@@ -1514,7 +1516,11 @@ def window_after_edit(text, o0, o1, new, others=()):
+     lo = before[-1].start() if before else a
+     hi = after.end() if after else b
+     w = tokens(vnconv(t[lo:hi]))
+-    return w[:-1] + [(w[-1][0], "")] if w else w
++    w = w[:-1] + [(w[-1][0], "")] if w else w
++    # a neighbour glued to the edit ("homo" + "que") is one word with it: the edit's
++    nb_before = bool(before) and not (before[-1].end() == a and UNIT.match(t, a))
++    nb_after = bool(after) and not (after.start() == b and b > 0 and UNIT.match(t, b - 1))
++    return w, set(range(1 if nb_before else 0, len(w) - (1 if nb_after else 0)))
+ 
+ 
+ def near(a, b):
+@@ -1522,30 +1528,46 @@ def near(a, b):
+     return a == b or (min(len(a), len(b)) >= 4 and lev(a, b) <= 2)
+ 
+ 
+-SENT = set(".:?!")
+ CLOSE = set(".,;:?!»)]")
++OPEN = set("«„“‚‘([")
+ 
+ 
+ def regap(g, pp):
+     """VN's gap g between two words, with the print's punctuation pp in place of VN's own;
+     VN's markup is kept: italics or bold closing the word before (at g's head), its inline
+     notes, and italics or bold opening the next word (at g's tail).  A gap with VN's paragraph
+-    break is not rewritten (None): the printed lines can't show where a paragraph ends."""
+-    notes_ = "".join(re.findall(r"\^\[[^\]]*\]", g))
+-    g = re.sub(r"\^\[[^\]]*\]", "", g)
+-    head = re.match(r"[*_]*", g).group()
+-    tail = re.search(r"[*_]*$", g[len(head):]).group()
++    break is not rewritten (None): the printed lines can't show where a paragraph ends.
++    VN's notes and markup keep their places: the print's closing marks go where VN's
++    first closing mark stood (with none, after any markup that opens the gap: VN writes
++    "word*." more often than "word.*"), its opening marks where VN's first opening mark
++    stood (with none, just after the space).  Nor is a gap rewritten whose place for a mark
++    is a guess: no space in VN's gap, or a dash or hyphen in the print's."""
+     if "\n" in g:
+         return None    # a paragraph break: printed lines don't show one, so the print can't settle it
+-    para = False
+-    vq = [c for c in g if c in "«»„“”‚‘’"]       # VN's own quotation marks, in VN's style
++    items = re.findall(r"\^\[[^\]]*\]|.", g, re.S)       # a note is one item
++    vq = [c for c in items if c in "«»„“”‚‘’"]       # VN's own quotation marks, in VN's style
+     if len(vq) != pp.count('"'):
+         return None
+     pp = "".join(vq.pop(0) if c == '"' else c for c in pp)
+-    close = "".join(c for c in pp if c in CLOSE or c in "”’")
+-    open_ = "".join(c for c in pp if c not in CLOSE and c not in "”’")
+-    ws = "\n\n" if para and set(close) & SENT else " "
+-    return head + notes_ + close + ws + open_ + tail
++    shut = CLOSE | set("”’")
++    if any(c not in shut and c not in OPEN for c in pp):
++        return None
++    sp = [i for i, c in enumerate(items) if c.isspace()]
++    if not sp:
++        return None
++    left, mid, right = items[:sp[0]], items[sp[0]:sp[-1] + 1], items[sp[-1] + 1:]
++    mark = lambda c: len(c) > 1 or not punct(c)       # a note, markup, or nothing VN counts as a mark
++
++    def place(side, marks, at_default):
++        kept = [c for c in side if mark(c)]
++        first = next((i for i, c in enumerate(side) if not mark(c)), None)
++        at = sum(1 for c in side[:first] if mark(c)) if first is not None else at_default(kept)
++        return "".join(kept[:at]) + marks + "".join(kept[at:])
++
++    new_left = place(left, "".join(c for c in pp if c in shut),
++                     lambda kept: next((i for i, c in enumerate(kept) if c not in "*_"), len(kept)))
++    return new_left + "".join(c for c in mid if mark(c)) + \
++        place(right, "".join(c for c in pp if c not in shut), lambda kept: 0)
+ 
+ 
+ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
+@@ -1568,6 +1590,8 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
+     for r in rows:
+         e = r.get("edit")
+         if not e:
++            r["review"] = r.get("review") or "round trip: the row has no edit to check"
++            stats["round trip: held, no edit"] += 1
+             continue
+         T = all_lines[r["tome"]]
+         seen = r.get("_seen") or {}
+@@ -1585,28 +1609,40 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
+         pt = tokens(vnconv(ptext))
+         sid, o0, o1, new = e
+         text = vn_by_tome[r["tome"]].sections[sid]["text"]
+-        w = window_after_edit(text, o0, o1, new, by_sec[(r["tome"], sid)])
++        others = list(by_sec[(r["tome"], sid)])
++        others.remove((o0, o1, new))
++        if any(x[0] < o1 and o0 < x[1] or o0 < x[0] == x[1] < o1 or x[0] < o0 == o1 < x[1] or x[:2] == (o0, o1)
++               for x in others):
++            # the window would be built from stale offsets; find_replace marks one of them anyway
++            r["review"] = r.get("review") or "round trip: overlaps another edit in its section"
++            stats["round trip: held, overlaps another edit"] += 1
++            continue
++        w, ew = window_after_edit(text, o0, o1, new, by_sec[(r["tome"], sid)])
+         def find(pt):
+             """Where the window's words stand in the print: {k: the print's punctuation after
+             window word k}, for every k but the last.  The words beside the edit may be a
+-            letter or two off; the edit's own words may not.  Where the print text ends
+-            inside the window (the word beside the edit on a line not read here), the part
+-            it has.  The match whose punctuation agrees most wins."""
++            letter or two off; the edit's own words (ew) may not, and must all be in the
++            match, with at least one word beside them, so a deletion is checked on its two
++            neighbours standing together.  The print text may start just after the word
++            before (that line not read here) or end just before the word after.  A match of
++            the whole window beats a part; then the one whose punctuation agrees most."""
+             best, n = None, len(w)
+             for off in (0, 1):                      # off 1: the print text starts after the word before
+-                for i in range(len(pt)):
++                if off and 0 in ew:
++                    continue
++                for i in range(1 if off else len(pt)):
+                     seg = pt[i:i + n - off]
+-                    if len(seg) < n - off - 1 or len(seg) < 1:
++                    if not seg or len(seg) < n - off - (0 if n - 1 in ew else 1):
+                         continue
+                     pairs = list(zip(range(off, off + len(seg)), seg))
+-                    if pairs[-1][0] < n - 2:            # the edit's own words must all be there
++                    if not ew <= {k for k, _ in pairs} or len(pairs) < min(2, n):
+                         continue
+-                    if not all(near(w[k][0], t[0]) if k in (0, n - 1) else w[k][0] == t[0] for k, t in pairs):
++                    if not all(w[k][0] == t[0] if k in ew else near(w[k][0], t[0]) for k, t in pairs):
+                         continue
+                     pp = {k: t[1] for k, t in pairs if k < n - 1 and (k, t) != pairs[-1] or k < n - 1 and i + len(seg) < len(pt)}
+-                    agree = sum(pp[k] == w[k][1] for k in pp)
+-                    if best is None or agree > best[0]:
+-                        best = (agree, pp)
++                    score = (not off and len(seg) == n, sum(pp[k] == w[k][1] for k in pp))
++                    if best is None or score > best[0]:
++                        best = (score, pp)
+             return best[1] if best else None
+         hit = find(pt)
+         if hit is not None and all(hit[k] == w[k][1] for k in hit):
+diff --git a/docs/jst/corrections/test_round_trip.py b/docs/jst/corrections/test_round_trip.py
+new file mode 100644
+index 0000000000..ed1f2f09e2
+--- /dev/null
++++ b/docs/jst/corrections/test_round_trip.py
+@@ -0,0 +1,128 @@
++"""Tests for build_ledger's round trip (round_trip, regap, find_replace) and column_page's
++align_column, one per fault found in Grok's review of 12-10 (docs/jst/audit/
++code-review-grok-2026-12-10-roundtrip.md) and in the tome 1 line check.
++
++    uv run -q --with pillow python -I docs/jst/corrections/test_round_trip.py   -> "selftest ok"
++"""
++import collections, sys
++from pathlib import Path
++
++HERE = Path(__file__).resolve().parent
++sys.path[:0] = [str(HERE), str(HERE.parent / "compare"), str(HERE.parent / "review")]
++import build_ledger as B  # noqa: E402
++
++
++class Sec:
++    def __init__(self, texts):
++        self.sections = {sid: {"text": t} for sid, t in texts.items()}
++
++
++def trip(text, edits, print_lines):
++    """round_trip on one section ("s") and one run of printed lines; returns the rows."""
++    lines = [{"id": f"t1-p0001-L-{i:02d}", "ocr": ln.split()} for i, ln in enumerate(print_lines)]
++    rows = [{"tome": "t1", "edit": None if e is None else ("s", *e), "lines": [lines[0]["id"]]} for e in edits]
++    B.round_trip(rows, {"t1": Sec({"s": text})}, {"t1": lines}, {}, collections.Counter())
++    return rows
++
++
++fails = []
++
++
++def check(name, ok):
++    if not ok:
++        fails.append(name)
++
++
++# 1. a deletion passed when the word after it occurred anywhere in the excerpt
++r, = trip("homo est animal", [(5, 9, "")], ["homo est animal sed animal"])
++check("1 deletion checked against the print", r.get("review"))
++
++# 2. a later copy of the edit's words ("sit. animal") beat the true place ("homo sit animal")
++r, = trip("homo, est. animal", [(6, 9, "sit")], ["homo sit animal xxx sit. animal"])
++check("2 full window wins", not r.get("review") and r["edit"][3] == " sit ")
++
++# 3a. the edit's own first word (no word before it) was matched a letter or two off
++r, = trip("canis latrat", [(0, 5, "felis")], ["feris latrat"])
++check("3a edit word exact at the window's start", r.get("review"))
++# 3b. with no word after the edit, a match on the word before alone, at the excerpt's end, passed
++r, = trip("homo est canis", [(9, 14, "felis")], ["homo canis est"])
++check("3b edit word must be in the match", r.get("review"))
++# the fixes must not hold a right row: the edit is in the print, word before and after too
++r, = trip("homo est canis latrat", [(9, 14, "felis")], ["homo est felis latrat"])
++check("3c right row passes", not r.get("review"))
++# the print starting just after the word before (that line unread) is still allowed
++r, = trip("homo est canis latrat", [(9, 14, "felis")], ["felis latrat bene"])
++check("3d print starts after the word before", not r.get("review"))
++
++# 4. regap keeps VN's markup where VN had it
++check("4a note after the stop stays after it", B.regap(".^[n] ", ";") == ";^[n] ")
++check("4b note before the stop stays before it", B.regap("^[n]. ", ";") == "^[n]; ")
++check("4c italics closing after the stop kept", B.regap(".* ", ";") == ";* ")
++check("4d italics closing before the stop kept", B.regap("*. ", ";") == "*; ")
++check("4e a note past the space keeps its place", B.regap(". ^[De anima 2] ", ";") == "; ^[De anima 2] ")
++check("4f a dash or hyphen is not placed by guess", B.regap(" ", "-") is None)
++check("4g no space in VN's gap: not rewritten", B.regap(".", ";") is None)
++check("4h plain comma", B.regap(" ", ",") == ", ")
++check("4i stop removed", B.regap(", ", "") == " ")
++check("4j closing quote and stop", B.regap("» ", '".') == "». ")
++check("4k paragraph break", B.regap(".\n\n", ";") is None)
++check("4l opening quote kept", B.regap(", «", '"') == " «")
++
++# 5. overlapping edits in one section are held, not applied with stale offsets
++rs = trip("aa bb cc dd ee", [(3, 8, "BB"), (6, 8, "CCCC")], ["aa BB dd ee"])
++check("5 overlapping edits held", all(r.get("review") for r in rs))
++
++# 9. a row with no edit is held, not exported unexamined
++rs = trip("homo est animal", [None, (5, 8, "sit")], ["homo sit animal"])
++check("9 row with no edit held", rs[0].get("review") and not rs[1].get("review"))
++
++
++# align_column (column_page.py)
++import column_page as CP  # noqa: E402
++
++
++class VNcol:
++    """VN for align_column: one section, one token per word."""
++    def __init__(self, text):
++        import re
++        self.sections = {"s": {"text": text}}
++        ms = list(re.finditer(r"\S+", text))
++        self.toks = [(None, "s", m.start(), m.end()) for m in ms]
++        self.vt2tok = {i: i for i in range(len(ms))}
++
++
++def col(text, print_lines, toks=None, head="", tail=""):
++    vn = VNcol(text)
++    toks = list(range(len(vn.toks))) if toks is None else toks
++    cl = [{"id": f"x-{i}", "toks": toks if i == 0 else [], "ocr": ln.split()} for i, ln in enumerate(print_lines)]
++    by_line, _ = CP.align_column(vn, cl, [], {}, head, tail)
++    return {k: [w for w, _, _ in v] for k, v in by_line.items()}
++
++
++# 7a. a word after the previous column's broken word went to line -1 and vanished
++got = col("instrumentis OMISSA nova", ["mentis nova"], head="instru-")
++check("7a no word on line -1", -1 not in got or got[-1] == ["instru-"])
++check("7a OMISSA shown", "OMISSA" in got.get(0, []))
++# 7b. an unmatched last word that is no padding word stays
++got = col("alpha beta", ["alpha"])
++check("7b real edge word kept", got.get(0) == ["alpha", "beta"])
++# the padding word at each end is still dropped
++got = col("zeta alpha beta eta", ["alpha beta"], toks=[1, 2])
++check("7c padding words dropped", got.get(0) == ["alpha", "beta"])
++
++# 8. æ is one letter in both counts of the split
++got = col("præter vadit", ["præ-", "ter vadit"])
++check("8a split counts æ alike", got.get(0) == ["præ-"] and got.get(1) == ["ter", "vadit"])
++got = col("praeter vadit", ["præ-", "ter vadit"])
++check("8b VN's ae against the print's æ", got.get(0) == ["prae-"] and got.get(1) == ["ter", "vadit"])
++
++# 10. a printed line kraken read as empty: a line-end hyphen is not joined across it
++# (t1 pdf p. 50 R 36-38: "com-" / [ponit., unread] / "An vero")
++# (print_units joins across it on purpose: repair_splits case 2 mends the join for the ledger)
++got = col("sed componit. An vero", ["sed com-", "", "An vero"])
++check("10 align_column: no join across an empty line", got.get(2) == ["An", "vero"])
++
++if fails:
++    print("FAIL:", *fails, sep="\n  ")
++    sys.exit(1)
++print("selftest ok")
+diff --git a/docs/jst/review/column_page.py b/docs/jst/review/column_page.py
+index 8b1e80e86e..d0e712567a 100644
+--- a/docs/jst/review/column_page.py
++++ b/docs/jst/review/column_page.py
+@@ -104,23 +104,28 @@ def align_column(vn, cl, edits, rt, head="", tail=""):
+     a, b = spans[first]
+     m = list(re.finditer(r"\S+", t0[:a]))
+     spans[first] = (m[-1].start() if m else a, b)
++    # how many of our words that extra stretch makes (none at a section's edge; a note makes none)
++    pad_first = len(words(t0[m[-1].start():a], [""] * (a - m[-1].start()))) if m else 0
+     t1 = vn.sections[last_]["text"]
+     a, b = spans[last_]
+     m = re.search(r"\S+", t1[b:])
+     spans[last_] = (a, b + m.end() if m else b)
++    pad_last = len(words(t1[b:b + m.end()], [""] * m.end())) if m else 0
+     ours = []
+     for sid, (a, b) in spans.items():
+         s, tag = corrected(vn, sid, a, b, edits)
+         ours += words(s, tag)
+     # the print's words, line by line; a word the print breaks at a line's end is one word
+-    # here, and remembers where it breaks ("instru-" + "mentis": cut after 6 letters)
++    # here, and remembers where it breaks ("instru-" + "mentis": cut after 6 letters).  Only
++    # the next line holds the rest: a line no reader read (kraken's "" for "ponit." on t1
++    # pdf p. 50 R 37) leaves the half as it stands, not joined to the line after
+     pw = []      # (word, line of its first part, letters in the first part or None, line of the rest)
+     if head.endswith("-"):
+         pw.append((head, -1, None, None))      # the previous column's half: shown there, not here
+     for li, ln in enumerate(cl):
+         ws = rt[ln["id"]].split() if ln["id"] in rt else list(ln["ocr"])
+         for w in ws:
+-            if pw and pw[-1][0].endswith("-") and pw[-1][2] is None and pw[-1][1] < li:
++            if pw and pw[-1][0].endswith("-") and pw[-1][2] is None and pw[-1][1] == li - 1:
+                 h, hl, _, _ = pw[-1]
+                 pw[-1] = (h[:-1] + w, hl, letters(h[:-1]), li)
+             else:
+@@ -137,27 +142,33 @@ def align_column(vn, cl, edits, rt, head="", tail=""):
+             line_of[blk.a + d], matched[blk.a + d], cut[blk.a + d], rest[blk.a + d] = x[1], True, x[2], x[3]
+     # the extra word at each end, where it matches nothing here, is the neighbour's
+     drop = set()
+-    if ours and not matched[0]:
++    if pad_first and ours and not matched[0]:
+         drop.add(0)
+-    if ours and not matched[-1]:
++    if pad_last and ours and not matched[-1]:
+         drop.add(len(ours) - 1)
++    # an unmatched word goes on the line of the word before it (after a broken word, the
++    # line of its rest), never on the neighbouring column's (-1, len(cl))
+     last = 0
+     for i in range(len(ours)):
+         if line_of[i] is None:
+             line_of[i] = last
+-        last = line_of[i]
++        last = min(max(rest[i] if cut[i] else line_of[i], 0), len(cl) - 1)
+     by_line = collections.defaultdict(list)
+     for i, (w, st) in enumerate(ours):
+         if i in drop:
+             continue
+         if cut[i]:
+             # our word broken where the print breaks it: the first part on this line, the rest on the next
+-            n, at = 0, len(w)
++            # letters counted as cut counts them (letters(): æ is a and e)
++            n, at = 0, None
+             for j, c in enumerate(w):
+-                n += c.isalpha()
+-                if n == cut[i]:
+-                    at = j + 1
++                n += letters(c)
++                if n >= cut[i]:
++                    at = j + 1 if n == cut[i] else None
+                     break
++            if at is None or at >= len(w):
++                by_line[line_of[i] if line_of[i] >= 0 else rest[i]].append((w, st, matched[i]))
++                continue
+             by_line[line_of[i]].append((w[:at] + "-", st, matched[i]))
+             by_line[rest[i]].append((w[at:], st, matched[i]))
+         else:
