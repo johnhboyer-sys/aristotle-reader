@@ -84,10 +84,12 @@ def is_note(text, i):
     (id +tN) that reads like a running head (capitals, numbers, stops)."""
     note = bool(re.match(r"^\W?[\dIl]{1,2}\)", text.strip()))
     # the printer's signature at a sheet's first page ("27. — IO. A S. THOMA, Cursus Phil., II.";
-    # kraken also reads it "TROMA", "TnoMA", "TBOMA", "THOMA. Curaus PhiI."): the sheet number's
-    # "— Io. A S." or the capitals' "A S. T..MA" and "Cu... Ph"; not a body line that names the Cursus
-    note = note or bool(re.search(r"—\s*[I1l][oO0]\.?\s*A\s*S\s*[.,]|A\s*S\.\s*T\w{1,3}MA[.,:]?\s*[CO]u\w{2,4}\s+Ph",
-                                  text))
+    # kraken also reads it "TROMA", "TnoMA", "TBOMA", "THOMA. Curaus PhiI."): at the line's start
+    # the sheet number and "— Io. A S", or the capitals "A S. T..MA, Cu... Ph..." ending the line
+    # with at most the tome's numeral; not a body line that names the Cursus or cites a page
+    note = note or bool(re.search(r"^\W*\d{1,2}\s*[.,]?\s*[—–-]+\s*[IJ1l][oO0]\.?\s*A\.?\s*S\b", text)
+                        or re.search(r"A\.?\s*S\.?\s*T\w{1,3}MA\s*[.,:]?\s*[CO]u\w{2,5}\s+Ph\w{0,4}[.,]*"
+                                     r"(\s*[IVXl1]{1,4}[.,]*)?\s*$", text))
     letters = [c for c in text if c.isalpha()]
     if "+t" in i and (not letters or sum(c.isupper() for c in letters) > 0.8 * len(letters)):
         note = True
@@ -215,12 +217,19 @@ if __name__ == "__main__":
                     "35. — Io A S. TnoMA. Curaus PhiI. III.", "19. — 10. A S. TnOMA, Cursus Phil., II.",
                     "39. — 10. A S. THOMA. Cursus Phil.. III.", "45. — I0. A S. THOMA, Curgus Phil., I.",
                     "27. — I0. A S. THOMA, Oursus Phit., 1I.", "24. — 10. A S. TRoMA, Curns Phu., III.",
-                    "14. — 10. A S. TBOMA, Cursus Phil. II."):
+                    "14. — 10. A S. TBOMA, Cursus Phil. II.",
+                    # (Grok 12-11) a stop missing or added, a letter doubled
+                    "27. — IO. A S THOMA, Cursus Phil., II.", "35. — Io A S TnoMA. Curaus PhiI. III.",
+                    "27. — IO. A. S. THOMA, Cursus Phil., II.", "6. — 10. A. S. TROMA, Cursus Phu., 1.",
+                    "A S. TROMA, Cuursus Phu."):
             assert is_note(sig, "x+u1"), sig
         # body lines that name St. Thomas or the Cursus stay body
         for body in ("ut docet S. Thomas 4. Contra Gent.", "S. Thomæ, ut in libris de Generat.",
                      "Opera: Cursus theologicus, nova ed. Parisita", "tur in Cursu Carmel. hic disp. 19. q. 8.",
-                     "Ioannes a S. Thoma, Cursus Phil. I. p. 20"):
+                     "Ioannes a S. Thoma, Cursus Phil. I. p. 20",
+                     # (Grok 12-11) a dash and "A S." in the body; the capitals in a citation
+                     "speciem, — Io. A S. Thoma non sequitur", "negatur, — 10. A S. Thoma conceditur maior",
+                     "Ioannes A S. THOMA, Cursus Phil. I. p. 20", "A S. THOMA, Cursu Philosophico dicitur"):
             assert not is_note(body, "x+u1"), body
         print("selftest ok")
     else:
