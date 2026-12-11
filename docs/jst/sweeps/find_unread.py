@@ -100,11 +100,16 @@ def unread_on_page(K, T, tome_step=30, tally=None):
         # below the last read line only lines that follow on at the column's spacing are
         # body, however many; the footnotes start after a wider gap (the rule).  No fixed
         # depth bounds the foot: a bound of two spacings cut it at +u3 (t1 pdf p. 108 R)
+        # Where no box matched a line (hm 0) type size can't be told, and the old bound of
+        # two spacings below the last line stands.  (A box blla drew over two lines, t1 pdf
+        # p. 164 R, ends the chain: letting the next line sit on its bottom edge also let
+        # whole footnote blocks in, whose boxes overlap.)
         foot_y, chained = TC[-1]["lbox"][1], []
+        floor = TC[-1]["lbox"][3] + 2 * step if not hm else float("inf")
         for b in sorted(keep, key=lambda b: b[1]):
             if b[1] <= foot_y:
                 chained.append(b)
-            elif b[1] - foot_y <= 1.45 * step:
+            elif b[1] <= floor and b[1] - foot_y <= 1.45 * step:
                 chained.append(b); foot_y = b[1]
         for b in chained:
             above = [d for d in TC if d["lbox"][1] < b[1]]
@@ -192,6 +197,10 @@ def selftest():
     # tell a missed line from the footnotes' gap, which is 2 to 2.5 spacings on most pages
     K4 = [("R", [600, 100 + 30 * i, 900, 120 + 30 * i]) for i in (10, 11, 13, 14)]
     assert [b[1] for _, b, _, _ in unread_on_page(K4, T3)] == [400, 430], unread_on_page(K4, T3)
+    # (Grok 12-11) no blla box matches a Tesseract line, so type size can't be told: the foot
+    # keeps the old bound of two spacings below the last line
+    K6 = [("R", [600, 400 + 30 * i, 900, 412 + 30 * i]) for i in range(4)]            # no box over a read line
+    assert [b[1] for _, b, _, _ in unread_on_page(K6, T3)] == [400, 430], unread_on_page(K6, T3)
     print("selftest ok")
 
 

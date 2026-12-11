@@ -185,11 +185,28 @@ ubody = [ln11(0, 30, 340 + 30 * k, vn=False, uid=f"t1-p0001-R-07+u{k + 1}") for 
 check("11b unread body lines below a body line stay body", B.footnote_lines(body + ubody) == set())
 speck = [ln11(8, 16, 340, vn=False)]                 # one small speck ("-") at the foot, then body
 ubody2 = [ln11(0, 50, 362, vn=False, uid="t1-p0001-R-08+u1")]
-check("11c a lone speck does not make the unread body line below it a footnote",
-      "t1-p0001-R-08+u1" not in B.footnote_lines(body + speck + ubody2))
+check("11c a lone speck over a tall unread line: nothing marked (it may be a short body line)",
+      B.footnote_lines(body + speck + ubody2) == set())
 small_u = [ln11(0, 10, 20 + 3 * k, uid=f"t1-p0001-R-00+u{k + 1}") for k in range(12)]   # VN words, blla heights
 check("11d unread lines do not set the page's body height",
       B.footnote_lines(body + foot + small_u) == {x["id"] for x in foot})
+
+# (Grok 12-11) small lines with VN words are no anchor for notes
+vsmall = [ln11(8, 16, 340), ln11(9, 16, 360)]
+vhang = [ln11(0, 30, 400 + 30 * k, vn=False, uid=f"t1-p0001-R-09+u{k + 1}") for k in range(3)]
+check("11e tall unread lines under small lines with VN words stay body", B.footnote_lines(body + vsmall + vhang) == set())
+# a foot all of unread lines: the tall one in the run of notes is a note too
+ufoot = [ln11(0, 16, 340 + 20 * k, vn=False, uid=f"t1-p0001-R-07+u{k + 1}") for k in range(3)]
+utall = [ln11(0, 37, 410, vn=False, uid="t1-p0001-R-07+u4")]
+check("11f a tall box in a run of unread notes", B.footnote_lines(body + ufoot + utall) == {x["id"] for x in ufoot + utall})
+# only unread lines carry VN words on the page: their heights still give the body height
+tess = [ln11(i, 26, 100 + 30 * i, vn=False) for i in range(4)]
+uvn = [ln11(0, 26, 220, uid="t1-p0001-R-03+u1")]
+notes3 = [ln11(4 + i, 16, 400 + 20 * i, vn=False) for i in range(3)]
+check("11g no Tesseract line with VN words: unread ones set the height", B.footnote_lines(tess + uvn + notes3) == {x["id"] for x in notes3})
+# a +tN line (above a column's first line) is a blla box too
+tl = [ln11(0, 10, 60 + 5 * k, uid=f"t1-p0001-R-00+t{k + 1}") for k in range(2)]
+check("11h +t lines do not set the body height", B.footnote_lines([ln11(0, 26, 100)] + tl + notes3) == {x["id"] for x in notes3})
 
 if fails:
     print("FAIL:", *fails, sep="\n  ")
