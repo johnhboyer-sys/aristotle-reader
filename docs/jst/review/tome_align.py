@@ -12,7 +12,8 @@ place() rules:
   - a line-end hyphen joins the next line's first word only (that may be the next column's
     or page's first line); a line no reader read breaks the join ("com-" / "" / "An vero").
     Where the reader missed the hyphen, the halves join if they make one of our words and
-    are not both words of ours ("re" / "gulis" for "regulis").
+    are not both words of ours ("re" / "gulis" for "regulis"); a hyphen does not join two
+    words of ours that make none ("Caietani-" / "Omnes": a stop read as a hyphen).
   - equal words: the print word's line; our word split where the print splits it.
   - a replaced run (kraken's misreading, or VN's error): each of our words takes the line of
     the print word at the same place in the run, so a misread first word stays on its line.
@@ -61,7 +62,8 @@ def place(ours, plines):
             if n == 0 and re.search(r"[^\W\d_][-¬][\doO]{1,2}$", h):
                 h = re.sub(r"(?<=[-¬])[\doO]{1,2}$", "", h)   # a margin number fused after the hyphen
             joins = n == 0 and pw and pw[-1][2] is None and pw[-1][1] == li - 1
-            if joins and h.endswith("-") and letters(h):
+            if (joins and h.endswith("-") and letters(h)
+                    and not (key(h) in vocab and key(w) in vocab and key(h) + key(w) not in vocab)):
                 pw[-1] = (h[:-1] + w, li - 1, letters(h[:-1]), li)
             elif (joins and letters(h) and key(h) + key(w) in vocab
                   and not (key(h) in vocab and key(w) in vocab)):

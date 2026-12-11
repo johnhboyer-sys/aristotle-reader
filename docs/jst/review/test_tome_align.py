@@ -103,6 +103,9 @@ check("16b no join of two words", got == {0: ["se"], 1: ["cundum", "secundum"]})
 # a margin number fused after the hyphen ("ter-2o", "gene-o") is not part of the word
 got = run("de terminum sunt", ["de ter-2o", "minum sunt"])
 check("17 margin number after the hyphen", got == {0: ["de", "ter-"], 1: ["minum", "sunt"]})
+# a period kraken read as a hyphen ("Caietani-" for "Caietani."): two words of ours, not one
+got = run("nomine Caietani. Omnes istae", ["nomine Caietani-", "Omnes istae"])
+check("18 stop read as a hyphen", got == {0: ["nomine", "Caietani."], 1: ["Omnes", "istae"]})
 
 if fails:
     print("FAIL:", *fails, sep="\n  ")
