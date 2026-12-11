@@ -63,6 +63,7 @@ def main():
             tally["lines on excluded pages (" + why[:40] + "...)"] += 1
         else:
             keep.append(ln)
+    keep = T.reading_order(keep)
     by_idx, runs = T.place(T.ours_of(vn, edits), [text(ln) for ln in keep])
     has_ours = {(ln["page"], ln["col"]) for i, ln in enumerate(keep) if by_idx.get(i)}
     no_ours = {}

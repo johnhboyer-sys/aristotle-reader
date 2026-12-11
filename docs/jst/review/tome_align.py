@@ -105,3 +105,43 @@ def ours_of(vn, edits):
         s, tag = CP.corrected(vn, sid, 0, len(sec["text"]), edits)
         out += [(w, st) for w, st in CP.words(s, tag) if w.strip("#")]
     return out
+
+
+def reading_order(lines):
+    """The page's lines in the order the print reads them.  Columns are read in turn (L, then
+    R), except where a heading runs across both: its halves stand at one height, each after a
+    gap of more than 1.8 line spacings in its column.  There the page is cut into bands, read
+    upper L, upper R, then lower L, lower R (t1 pdf p. 793: "SUMMA TEXTUS | UTRIUSQUE LIBRI").
+    A line with no box keeps its place after the line before it.  Pages keep their order."""
+    import statistics
+    pages, order = {}, []
+    for ln in lines:
+        if ln["page"] not in pages:
+            pages[ln["page"]] = []; order.append(ln["page"])
+        pages[ln["page"]].append(ln)
+    out = []
+    for p in order:
+        pl = pages[p]
+        cuts = []
+        boxed = {c: sorted((l for l in pl if l["col"] == c and l.get("_y") is not None), key=lambda l: l["_y"])
+                 for c in ("L", "R")}
+        firsts = {}
+        for c, col in boxed.items():
+            sp = [b["_y"] - a["_y"] for a, b in zip(col, col[1:])]
+            if len(sp) >= 4:
+                med = statistics.median(sp)
+                firsts[c] = ([(a["_y"], b["_y"]) for a, b in zip(col, col[1:]) if b["_y"] - a["_y"] > 1.8 * med], med)
+        if len(firsts) == 2:
+            (gl, ml), (gr, mr) = firsts["L"], firsts["R"]
+            for la, lb in gl:
+                for ra, rb in gr:
+                    if abs(lb - rb) < 0.5 * min(ml, mr) and max(la, ra) < min(lb, rb):
+                        cuts.append(min(lb, rb) - 0.5 * min(ml, mr))
+        band, last = {}, {}
+        for ln in pl:                      # the line build's order: column by column
+            y = ln.get("_y")
+            b = sum(y >= c for c in cuts) if y is not None else last.get(ln["col"], 0)
+            band[id(ln)] = last[ln["col"]] = b
+        colrank = {"F": 0, "L": 1, "R": 2}
+        out += sorted(pl, key=lambda l: (band[id(l)], colrank.get(l["col"], 3)))   # stable: line order kept
+    return out

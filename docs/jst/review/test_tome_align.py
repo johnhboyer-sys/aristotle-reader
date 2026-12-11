@@ -64,6 +64,24 @@ got = run("alpha beta one two three four five six seven gamma delta", ["alpha be
 check("8b long replaced run apart", got == {1: ["gamma", "delta"], 0: ["alpha", "beta"]} and len(run.runs) == 1
       and run.runs[0][1][0] == "one")
 
+# reading order: a heading across both columns (its halves at one height, after a gap in each)
+# splits the page into bands, read upper L, upper R, then lower L, lower R
+def ln(col, line, y):
+    return {"page": 1, "col": col, "line": line, "_y": y, "_h": 20, "id": f"{col}{line}"}
+L = [ln("L", i, 100 + 30 * i) for i in range(6)] + [ln("L", 6, 400), ln("L", 7, 440), ln("L", 8, 470)]
+R = [ln("R", i, 100 + 30 * i) for i in range(6)] + [ln("R", 6, 401), ln("R", 7, 440), ln("R", 8, 470)]
+got = [x["id"] for x in T.reading_order(L + R)]
+check("11 spanning heading bands the page", got == [f"L{i}" for i in range(6)] + [f"R{i}" for i in range(6)]
+      + ["L6", "L7", "L8", "R6", "R7", "R8"])
+# gaps at the same height, but the lines below them at different heights: two headings, no band
+R2 = [ln("R", i, 100 + 30 * i) for i in range(6)] + [ln("R", 6, 430), ln("R", 7, 470), ln("R", 8, 500)]
+got = [x["id"] for x in T.reading_order(L + R2)]
+check("12 two separate gaps: columns in turn", got == [f"L{i}" for i in range(9)] + [f"R{i}" for i in range(9)])
+# a line with no box keeps its place after the line before it
+U = L[:3] + [{"page": 1, "col": "L", "line": 2.1, "_y": None, "_h": None, "id": "L2+u"}] + L[3:]
+got = [x["id"] for x in T.reading_order(U + R)]
+check("13 unboxed line stays", got[:5] == ["L0", "L1", "L2", "L2+u", "L3"] and got.index("R0") == 7)
+
 if fails:
     print("FAIL:", *fails, sep="\n  ")
     sys.exit(1)
