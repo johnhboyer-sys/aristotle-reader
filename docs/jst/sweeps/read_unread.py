@@ -68,6 +68,22 @@ def ids(recs):
     return out
 
 
+def pending(by_page, done_ids):
+    """{(tome, page): [(id, rec)]} of the lines with no record yet, decided line by line."""
+    out = {}
+    for k in sorted(by_page):
+        left = [(i, r) for i, r in ids(by_page[k]) if i not in done_ids]
+        if left:
+            out[k] = left
+    return out
+
+
+def check_count(key, lines, preds):
+    """kraken must return one prediction per line; zip would drop the rest unseen."""
+    if lines != preds:
+        raise SystemExit(f"{key}: {lines} lines sent to kraken, {preds} predictions back")
+
+
 def main():
     from PIL import Image
     from kraken.containers import Segmentation, BBoxLine
@@ -86,21 +102,22 @@ def main():
         by_page[(r["tome"], r["page"])].append(r)
     done = set()
     if Path(a.out).exists():
-        done = {(json.loads(l)["tome"], json.loads(l)["page"]) for l in open(a.out, encoding="utf-8") if l.strip()}
+        done = {json.loads(l)["id"] for l in open(a.out, encoding="utf-8") if l.strip()}
+    todo_lines = pending(by_page, done)
     pdfs = {f"t{m.group(1)}": p for p in SCAN.glob("*.pdf") if (m := re.search(r"\]-(\d)-", p.name))}
     if len(pdfs) != 3:
         raise SystemExit(f"{SCAN}: expected three tome PDFs, found {sorted(pdfs)}")
     net = RecognitionTaskModel.load_model(a.model)
     acc, dev = to_ptl_device(a.device)
     cfg = RecognitionInferenceConfig(accelerator=acc, device=dev, batch_size=32, num_threads=2)
-    todo = [k for k in sorted(by_page) if k not in done]
-    print(f"{len(todo)} pages, {sum(len(by_page[k]) for k in todo)} lines to read", flush=True)
+    todo = sorted(todo_lines)
+    print(f"{len(todo)} pages, {sum(len(v) for v in todo_lines.values())} lines to read", flush=True)
     for n, (tome, page) in enumerate(todo):
         with tempfile.TemporaryDirectory() as td:
             subprocess.run(["pdfimages", "-f", str(page), "-l", str(page), "-png", str(pdfs[tome]), f"{td}/i"], check=True)
             png = sorted(Path(td).glob("i-*.png"), key=lambda p: p.stat().st_size)[-1]
             im = Image.open(png); im.load()
-        recs = ids(by_page[(tome, page)])
+        recs = todo_lines[(tome, page)]
         gray = im.convert("L")
         rbox = {}
         for i, r in recs:
@@ -118,7 +135,9 @@ def main():
         seg = Segmentation(type="bbox", imagename=str(png), text_direction="horizontal-lr", script_detection=False,
                            lines=[BBoxLine(id=i, bbox=b) for i, b in boxes])
         rows = []
-        for (i, r), p in zip(recs, net.predict(im, seg, cfg)):
+        preds = list(net.predict(im, seg, cfg))
+        check_count((tome, page), len(recs), len(preds))
+        for (i, r), p in zip(recs, preds):
             conf = sum(p.confidences) / len(p.confidences) if p.confidences else 0.0
             # a numbered footnote ("1) c. 14. (1029 a 23)") that slipped past find_unread, as
             # compare_vn_ocr.is_note tells one; a line above the column's first that reads like a
@@ -138,6 +157,11 @@ def main():
             f.write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rows))
         if n % 25 == 0:
             print(tome, page, len(rows), "lines", flush=True)
+    want = {i for k in by_page for i, _ in ids(by_page[k])}
+    have = {json.loads(l)["id"] for l in open(a.out, encoding="utf-8") if l.strip()}
+    print(f"lines expected {len(want)}, written {len(want & have)}", flush=True)
+    if want - have:
+        raise SystemExit(f"{len(want - have)} lines have no record, e.g. {sorted(want - have)[:5]}")
     print("done", flush=True)
 
 
@@ -166,6 +190,19 @@ if __name__ == "__main__":
         assert fit([0] * 200, [0, 100.0, 50, 130.0], 18)[1] in range(98, 113)
         # a box already as short as the line is kept
         assert fit(rows, [0, 112, 50, 128], 18) == [0, 112, 50, 128]
+        # done is judged per line id: a page with one record is not a finished page
+        bp = {("t1", 5): [{"col": "L", "box": [0, 50, 9, 60], "above": "a", "below": "b"},
+                          {"col": "L", "box": [0, 70, 9, 80], "above": "a", "below": "b"}]}
+        assert list(pending(bp, set()).values())[0] and len(pending(bp, set())[("t1", 5)]) == 2
+        assert [i for i, _ in pending(bp, {"a+u1"})[("t1", 5)]] == ["a+u2"]
+        assert pending(bp, {"a+u1", "a+u2"}) == {}
+        # fewer predictions than lines stops the run
+        check_count(("t1", 5), 2, 2)
+        try:
+            check_count(("t1", 5), 2, 1)
+            raise AssertionError("short prediction list passed")
+        except SystemExit as e:
+            assert "2 lines" in str(e) and "1 predictions" in str(e), e
         print("selftest ok")
     else:
         main()

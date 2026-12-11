@@ -150,6 +150,15 @@ def decide_one(f, r, nxt):
     return "john"
 
 
+def require_reads(flags, opus):
+    """Stop, before anything is written, if a flag has no Opus read or no flag exists."""
+    gone = [f["id"] for f in flags if f["id"] not in opus]
+    if gone:
+        raise SystemExit(f"{len(gone)} flags have no Opus read, e.g. {', '.join(gone[:5])}")
+    if not flags:
+        raise SystemExit("nothing examined: no flags")
+
+
 def decide():
     opus = {}
     for p in glob.glob(str(READ / "chunk-*.jsonl")):
@@ -157,12 +166,10 @@ def decide():
             if l.strip():
                 r = json.loads(l); opus[r["id"]] = r
     flags = [json.loads(l) for l in open(U / "flags.jsonl", encoding="utf-8")]
+    require_reads(flags, opus)
     bins = collections.defaultdict(list)
-    missing = 0
     for f in flags:
-        r = opus.get(f["id"])
-        if r is None:
-            missing += 1; continue
+        r = opus[f["id"]]
         n = opus.get(f.get("next"))
         if not r["text"].strip():
             raise SystemExit(f"{f['id']}: Opus's read is empty")
@@ -181,7 +188,7 @@ def decide():
                                  "verdict": "machine: kraken and Opus read the print otherwise"},
                                 ensure_ascii=False) + "\n")
     examined = sum(len(v) for v in bins.values())
-    print(f"examined {examined} flags of {len(flags)} (no Opus read: {missing})")
+    print(f"examined {examined} flags of {len(flags)}")
     for k, v in sorted(bins.items()):
         print(f"{len(v):5}  {k}")
     if not examined:
@@ -214,6 +221,14 @@ def selftest():
     assert decide_one({"vn": "x", "ocr": "y", "class": "neither"}, {"text": "¹) c. 14."}, None) == "note"
     assert decide_one({"vn": "", "ocr": "tio", "class": "ocr-only"}, {"text": "tio in omni creatura est"}, None) == "john"
     assert decide_one({"vn": "", "ocr": "ei", "class": "ocr-only"}, {"text": "tio in omni creatura est aliquid ei"}, None) == "vn-wrong"
+    # a flag without an Opus read, or no flags at all, stops the run before any file is written
+    for fl, op, word in (([{"id": "a"}, {"id": "b"}], {"a": {}}, "1 flags"), ([], {}, "nothing examined")):
+        try:
+            require_reads(fl, op)
+            raise AssertionError("passed")
+        except SystemExit as e:
+            assert word in str(e), e
+    require_reads([{"id": "a"}], {"a": {}})
     print("selftest ok")
 
 

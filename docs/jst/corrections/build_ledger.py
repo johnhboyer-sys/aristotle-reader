@@ -74,6 +74,7 @@ COLS = ["n", "vn_part", "vn_section", "vn_context", "vn_reads", "should_read", "
         "basis", "source_file", "status", "find", "replace"]
 
 SUPERS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
+ALL_LINES = {}   # each tome's lines, footnotes included (the round trip reads them)
 UNIT = re.compile(r"(?:[^\W_]|[̀-ͯ])+")
 NOT_PUNCT = set("*†#_" + SUPERS)
 
@@ -243,6 +244,7 @@ def load_lines():
             if r["id"] in raw_vn and [w for w, _ in r["vn"]] != raw_vn[r["id"]]:
                 MOVED[r["id"]] = ([w for w, _ in r["vn"]], raw_vn[r["id"]])
     for tome in by_tome:
+        ALL_LINES[tome] = list(by_tome[tome])
         notes = footnote_lines(by_tome[tome])
         FOOTNOTE_IDS.update(notes)
         by_tome[tome] = [ln for ln in by_tome[tome] if ln["id"] not in notes]
@@ -1254,7 +1256,8 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
                "vn_section": anchor["sid"], "print_location": loc_str(tome, [ln]),
                "sort": (tome, ln["page"], ln["col"], ln["line"], gspan[0]), "source_file": r.get("source", MACHINE.name),
                "lines": [lid], "vn_context": context(vn, gspan), "vn_reads": vn_reads, "should_read": should,
-               "kind": kind, "basis": r.get("basis", BASIS_MACHINE), "status": status or enote, "edit": edit}
+               "kind": kind, "basis": r.get("basis", BASIS_MACHINE), "status": status or enote, "edit": edit,
+               "_seen": {lid: r["opus_line"]} if r.get("opus_line") else {}}
         if misprint:
             L.misprints.append(row)
             stats["skip machine: Reiser misprint, VN has the intended word (misprint list)"] += 1
@@ -1319,7 +1322,8 @@ def notes(vn_by_tome, L, stats):
                    "sort": (tome, int(pg[1:]), col, 1000 + int(ln[1:]), 0), "source_file": f.name, "lines": [r["id"]],
                    "vn_context": f"{before} [[{got}]] {after}".strip(), "vn_reads": r["vn"], "should_read": r["print"],
                    "kind": "word" if n else "missing word", "basis": r["basis"], "status": r.get("status", ""),
-                   "edit": (sid, o0, o1, new)}
+                   "edit": (sid, o0, o1, new),
+                   "_seen": {r["id"]: re.sub(r"^\W*\d{1,2}\)\s*", "", r["opus_line"])} if r.get("opus_line") else {}}
             stats["note verdicts made rows"] += 1
             L.rows.append(row)
 
@@ -1471,6 +1475,184 @@ def hand_fixes(L, vn_by_tome, line_by_id, stats):
         r["status"] = (r["status"] + "; " if r.get("status") else "") + f"hand fix: {e['why']}" if act != "misprint" else ""
         stats[f"hand fix: {act}"] += 1
 
+
+
+# ---------------- round trip ----------------
+
+QUOTES = str.maketrans({c: '"' for c in "«»„“”‚‘’"})
+
+
+def tokens(s):
+    """(key, punctuation after) for each word unit of s; quotation marks of every style are
+    one mark (VN sets « » where the print has „ ”: its style, not an error)."""
+    us = list(UNIT.finditer(s))
+    return [(key(m.group()), punct(s[m.end():us[i + 1].start()] if i + 1 < len(us) else "").translate(QUOTES))
+            for i, m in enumerate(us)]
+
+
+def window_after_edit(text, o0, o1, new, others=()):
+    """VN's text with the edit made (and the other edits in its section, `others`, so a
+    neighbouring row's word reads as corrected): the word before the edit, the new text,
+    and the word after it (VN's inline notes dropped), as tokens; the last word's own
+    trailing punctuation is left out (the print's next line decides it)."""
+    t, shift = text, 0
+    for p0, p1, pn in sorted([(o0, o1, new)] + [x for x in others if x != (o0, o1, new)], reverse=True):
+        t = t[:p0] + pn + t[p1:]
+        if p1 <= o0 and (p0, p1, pn) != (o0, o1, new):
+            shift += len(pn) - (p1 - p0)
+    a, b = o0 + shift, o0 + shift + len(new)
+    t = t[:a] + "\x00" + t[a:b] + "\x01" + t[b:]
+    t = re.sub(r"\^\[[^\]\x00\x01]*\]", "", t).replace("[[", "").replace("]]", "")
+    # an edit inside a note (a footnote row): the note's own text, its running number dropped
+    m = re.search(r"\^\[\s*(?:\d+\.\s+)?([^\]]*\x00[^\]]*\x01[^\]]*)\]", t)
+    if m:
+        t = m.group(1)
+    a, b = t.index("\x00"), t.index("\x01")
+    t = t.replace("\x00", "").replace("\x01", ""); b -= 1
+    before = list(UNIT.finditer(t[:a]))
+    after = UNIT.search(t, b)
+    lo = before[-1].start() if before else a
+    hi = after.end() if after else b
+    w = tokens(vnconv(t[lo:hi]))
+    return w[:-1] + [(w[-1][0], "")] if w else w
+
+
+def near(a, b):
+    """Two keys for the same printed word, one of them kraken's (a letter or two off)."""
+    return a == b or (min(len(a), len(b)) >= 4 and lev(a, b) <= 2)
+
+
+SENT = set(".:?!")
+CLOSE = set(".,;:?!»)]")
+
+
+def regap(g, pp):
+    """VN's gap g between two words, with the print's punctuation pp in place of VN's own;
+    VN's markup is kept: italics or bold closing the word before (at g's head), its inline
+    notes, and italics or bold opening the next word (at g's tail).  A gap with VN's paragraph
+    break is not rewritten (None): the printed lines can't show where a paragraph ends."""
+    notes_ = "".join(re.findall(r"\^\[[^\]]*\]", g))
+    g = re.sub(r"\^\[[^\]]*\]", "", g)
+    head = re.match(r"[*_]*", g).group()
+    tail = re.search(r"[*_]*$", g[len(head):]).group()
+    if "\n" in g:
+        return None    # a paragraph break: printed lines don't show one, so the print can't settle it
+    para = False
+    vq = [c for c in g if c in "«»„“”‚‘’"]       # VN's own quotation marks, in VN's style
+    if len(vq) != pp.count('"'):
+        return None
+    pp = "".join(vq.pop(0) if c == '"' else c for c in pp)
+    close = "".join(c for c in pp if c in CLOSE or c in "”’")
+    open_ = "".join(c for c in pp if c not in CLOSE and c not in "”’")
+    ws = "\n\n" if para and set(close) & SENT else " "
+    return head + notes_ + close + ws + open_ + tail
+
+
+def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
+    """Each row's edit, made in VN, must read as the print does: the word before it, its
+    words, and the word after it, with the punctuation between them, in the printed text
+    of its lines and the line on each side (John's reading where he ruled, the reader's
+    line a machine verdict rests on, kraken's elsewhere).  The words beside the edit may be
+    a letter or two off (kraken on a line no one ruled); the edit's own words may not.
+    Where only the punctuation between the words differs, the edit is widened to the
+    words beside it and takes the print's punctuation, VN's markup kept (regap).  A row
+    that still does not read as the print is held for review (r["review"]), and so is a row
+    whose printed lines are not found: nothing passes unexamined."""
+    pos = {t: {ln["id"]: i for i, ln in enumerate(all_lines[t])} for t in all_lines}
+    by_sec = collections.defaultdict(list)
+    for r in rows:
+        if r.get("edit"):
+            sid, o0, o1, new = r["edit"]
+            by_sec[(r["tome"], sid)].append((o0, o1, new))
+    looked = 0
+    for r in rows:
+        e = r.get("edit")
+        if not e:
+            continue
+        T = all_lines[r["tome"]]
+        seen = r.get("_seen") or {}
+        idx = sorted(pos[r["tome"]][l] for l in r.get("lines", []) if l in pos[r["tome"]])
+        if idx:
+            lines = T[max(idx[0] - 2, 0): idx[-1] + 3]
+        else:
+            lines = [{"id": l, "ocr": []} for l in r.get("lines", []) if l in seen or l in ruled_text]
+        if not lines:
+            r["review"] = r.get("review") or "round trip: no printed line to check against"
+            stats["round trip: held, no printed line found"] += 1
+            continue
+        looked += 1
+        ptext, _ = print_units(lines, {**ruled_text, **seen})
+        pt = tokens(vnconv(ptext))
+        sid, o0, o1, new = e
+        text = vn_by_tome[r["tome"]].sections[sid]["text"]
+        w = window_after_edit(text, o0, o1, new, by_sec[(r["tome"], sid)])
+        def find(pt):
+            """Where the window's words stand in the print: {k: the print's punctuation after
+            window word k}, for every k but the last.  The words beside the edit may be a
+            letter or two off; the edit's own words may not.  Where the print text ends
+            inside the window (the word beside the edit on a line not read here), the part
+            it has.  The match whose punctuation agrees most wins."""
+            best, n = None, len(w)
+            for off in (0, 1):                      # off 1: the print text starts after the word before
+                for i in range(len(pt)):
+                    seg = pt[i:i + n - off]
+                    if len(seg) < n - off - 1 or len(seg) < 1:
+                        continue
+                    pairs = list(zip(range(off, off + len(seg)), seg))
+                    if pairs[-1][0] < n - 2:            # the edit's own words must all be there
+                        continue
+                    if not all(near(w[k][0], t[0]) if k in (0, n - 1) else w[k][0] == t[0] for k, t in pairs):
+                        continue
+                    pp = {k: t[1] for k, t in pairs if k < n - 1 and (k, t) != pairs[-1] or k < n - 1 and i + len(seg) < len(pt)}
+                    agree = sum(pp[k] == w[k][1] for k in pp)
+                    if best is None or agree > best[0]:
+                        best = (agree, pp)
+            return best[1] if best else None
+        hit = find(pt)
+        if hit is not None and all(hit[k] == w[k][1] for k in hit):
+            continue
+        if hit is not None and seen:
+            # a machine row: take the reader's punctuation only where kraken's line has it too
+            # (Opus reads a speck as a stop: "propositionem non . tenetur", t1 pdf p. 271 L 16)
+            k_hit = find(tokens(vnconv(print_units(lines, ruled_text)[0])))
+            if k_hit is None or any(k_hit.get(k) != hit[k] for k in hit if hit[k] != w[k][1]):
+                hit = None
+        if hit is not None:
+            # only the punctuation differs: widen the edit to the words beside it, in VN's own
+            # text, when no other row's edit lies in that stretch
+            us = list(UNIT.finditer(text))
+            prev = [m for m in us if m.end() <= o0]
+            nxt = [m for m in us if m.start() >= o1]
+            if prev and nxt:
+                lo, hi = prev[-1].end(), nxt[0].start()
+                if not any(x != (o0, o1, new) and x[0] < hi and x[1] > lo for x in by_sec[(r["tome"], sid)]):
+                    mid = text[lo:o0] + new + text[o1:hi]
+                    mu = list(UNIT.finditer(mid))
+                    gaps = [mid[:mu[0].start()] if mu else mid] + [mid[mu[k].end():mu[k + 1].start()] for k in range(len(mu) - 1)] \
+                        + ([mid[mu[-1].end():]] if mu else [])
+                    if len(gaps) == len(w) - 1:
+                        out, ng = "", ""
+                        for k, g in enumerate(gaps):
+                            vp = punct(re.sub(r"\^\[[^\]]*\]", "", g)).translate(QUOTES)
+                            ng = regap(g, hit[k]) if k in hit and hit[k] != vp else g
+                            if ng is None:
+                                break
+                            out += ng
+                            if k < len(mu):
+                                out += mu[k].group()
+                        if ng is not None:
+                            by_sec[(r["tome"], sid)].remove((o0, o1, new))
+                            r["edit"] = (sid, lo, hi, out)
+                            by_sec[(r["tome"], sid)].append((lo, hi, out))
+                            r["punct_fixed"] = True
+                            stats["round trip: punctuation beside the edit taken from the print"] += 1
+                            continue
+        r["review"] = r.get("review") or "round trip: VN with this edit does not read as the print: " + \
+            " ".join(k + p for k, p in w) + " | print: " + ptext[:300]
+        stats["round trip: held, edit does not read as the print"] += 1
+    stats["round trip: rows examined"] = looked
+    if not looked:
+        raise SystemExit("round trip: examined no rows")
 
 
 # ---------------- row gate ----------------
@@ -1716,7 +1898,20 @@ def main():
     rows = sorted(L.rows, key=lambda r: (r["sort"][0], r["sort"][1], r["sort"][2], r["sort"][3], r["sort"][4]))
     for n, r in enumerate(rows, 1):
         r["n"] = n
+    round_trip(rows, vn_by_tome, ALL_LINES, {k: v["detail"] for k, v in ruled.items()}, stats)
+    # rows the round trip holds stay out of the export until reviewed (held-review.tsv)
+    held_rt = [r for r in rows if r.get("review")]
+    rows = [r for r in rows if not r.get("review")]
+    for n, r in enumerate(rows, 1):
+        r["n"] = n
     find_replace(rows, vn_by_tome)
+    with open(OUT / "held-review.tsv", "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(["print_location", "basis", "vn_reads", "should_read", "lines", "why"])
+        for r in held_rt:
+            w.writerow([str(x).replace("\t", " ").replace("\n", "\\n") for x in
+                        (r["print_location"], r["basis"], r["vn_reads"], r["should_read"], " ".join(r.get("lines", [])), r["review"])])
+    print(f"held for review (the round trip): {len(held_rt)} -> {OUT / 'held-review.tsv'}")
     mis = sorted(L.misprints, key=lambda r: r["sort"])
     for n, r in enumerate(mis, 1):
         r["n"] = n
@@ -1733,7 +1928,13 @@ def main():
     by_line = collections.defaultdict(list)
     for r in rows:
         for lid in r.get("lines", []):
-            by_line[lid].append({"n": r["n"], "vn_reads": r["vn_reads"], "should_read": r["should_read"]})
+            by_line[lid].append({"n": r["n"], "vn_reads": r["vn_reads"], "should_read": r["should_read"],
+                                 "status": r.get("status", ""), "review": r.get("review", "")})
+    # each edit where it falls in VN's text, for pages that show VN as corrected (column_page.py)
+    (VN_DIR / "scan/work/ledger-edits.json").write_text(json.dumps(
+        [{"n": r["n"], "tome": r["tome"], "sid": r["edit"][0], "o0": r["edit"][1], "o1": r["edit"][2],
+          "new": r["edit"][3], "lines": r.get("lines", []), "review": r.get("review", ""), "status": r.get("status", "")}
+         for r in rows if r.get("edit")], ensure_ascii=False))
     (VN_DIR / "scan/work/ledger-lines.json").write_text(json.dumps(
         {"made_from": str(LINES), "rows": by_line, "footnotes": sorted(FOOTNOTE_IDS)}, ensure_ascii=False))
     with open(VN_DIR / "scan/work/stale-verdicts.jsonl", "w", encoding="utf-8") as f:
@@ -1765,7 +1966,7 @@ def main():
     print(f"misprint list rows: {len(mis)}")
     print("skipped, by reason:")
     for k, n in sorted(stats.items()):
-        if k.startswith(("skip", "flag", "machine", "ruled lines whose")) and not k.startswith("_"):
+        if k.startswith(("skip", "flag", "machine", "ruled lines whose", "round trip")) and not k.startswith("_"):
             print(f"  {n:6d}  {k}")
     for k in ("_overlap", "_machine_unfound", "_machine_unplaced", "_edge", "_vn_has"):
         if stats.get(k):
