@@ -106,6 +106,9 @@ check("17 margin number after the hyphen", got == {0: ["de", "ter-"], 1: ["minum
 # a period kraken read as a hyphen ("Caietani-" for "Caietani."): two words of ours, not one
 got = run("nomine Caietani. Omnes istae", ["nomine Caietani-", "Omnes istae"])
 check("18 stop read as a hyphen", got == {0: ["nomine", "Caietani."], 1: ["Omnes", "istae"]})
+check("19 margin number after a line's hyphen", T.unfuse(["Explicat", "defi-3o"]) == ["Explicat", "defi-"]
+      and T.unfuse(["ut", "ter-o"]) == ["ut", "ter-"] and T.unfuse(["q.", "14."]) == ["q.", "14."]
+      and T.unfuse([]) == [])
 
 if fails:
     print("FAIL:", *fails, sep="\n  ")

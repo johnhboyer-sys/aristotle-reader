@@ -61,7 +61,7 @@ def main():
             r = json.loads(l)
             raw[r["id"]] = r["text"].split()
     text = lambda ln: (rt[ln["id"]].split() if ln["id"] in rt
-                       else T.edge_numbers(ln["col"], list(ln["ocr"]), raw.get(ln["id"], [])))
+                       else T.unfuse(T.edge_numbers(ln["col"], list(ln["ocr"]), raw.get(ln["id"], []))))
     keep = []
     for ln in lines:
         why = B.EXCLUDE_PAGES.get((tome, f"p{ln['page']:04d}"))

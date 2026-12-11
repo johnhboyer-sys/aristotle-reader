@@ -59,8 +59,8 @@ def place(ours, plines):
     for li, ws in enumerate(plines):
         for n, w in enumerate(ws):
             h = pw[-1][0] if pw else ""
-            if n == 0 and re.search(r"[^\W\d_][-¬][\doO]{1,2}$", h):
-                h = re.sub(r"(?<=[-¬])[\doO]{1,2}$", "", h)   # a margin number fused after the hyphen
+            if n == 0 and pw:
+                h = unfuse([h])[0]                 # a margin number fused after the hyphen
             joins = n == 0 and pw and pw[-1][2] is None and pw[-1][1] == li - 1
             if (joins and h.endswith("-") and letters(h)
                     and not (key(h) in vocab and key(w) in vocab and key(h) + key(w) not in vocab)):
@@ -183,3 +183,12 @@ def margin_only(words):
     """A printed "line" that is only one of Reiser's margin numbers (bare, 1-2 digits; a stray
     ; or : or superscript from the reader): no text."""
     return len(words) == 1 and re.fullmatch(r"[;:]?\d{1,2}[:¹²³]?", words[0]) is not None
+
+
+def unfuse(words):
+    """A line's words with a margin number fused after its last word's hyphen dropped
+    ("defi-3o", "ter-o" for "defi-", "ter-": the line build strips such a number only when
+    the reader read it as digits)."""
+    if words and re.search(r"[^\W\d_][-¬][\doO]{1,2}$", words[-1]):
+        return words[:-1] + [re.sub(r"(?<=[-¬])[\doO]{1,2}$", "", words[-1])]
+    return list(words)
