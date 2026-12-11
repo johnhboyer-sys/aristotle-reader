@@ -34,6 +34,14 @@ Run from the worktree; each line says what it must print.
 - Error rate first: machine flags over the whole corpus, then John judges a random sample of about 30 pages against the page images. A find-and-fix sweep only if the rate calls for it.
 - Witness: Tesseract on Reiser. Vivès 1883 (archive.org, own OCR) is another edition; not used as the anchor.
 
+## Decided (John, 12-11 morning, on the plan page's step 6)
+
+- Quote spacing: web «Homo est» (no spaces); the Lyceum print edition's house style is set later. The text keeps one form (marks attached to their word) and spacing is applied when an edition is built.
+- Small capitals and italics: take them from the ink. Look for Reiser's rule for small capitals (it may be regular: e.g. the first word of an opinion paragraph, "ALII simpliciter", which kraken reads as capitals).
+- The summaries (Isagoge pp. 419-421, Categories pp. 517-518 and 564-565): follow the print's order.
+- Each printed line stores: its text with its hyphens, page, column, line number, and kind (heading, body, note). Line numbers come from position (count from the column's top), not from reading the gutter numbers; the printed gutter numbers become a check on the line list. First test (12-11): of 253 gutter numbers kraken kept on t1 body lines, 155 equal the line's place in its column; most of the rest are 1-4 higher, which marks lines missing above them (or a counting rule not yet known: headings?); pp. 33-34 (preface) count differently.
+- Not yet asked plainly: æ/œ. VN spells "praedicatur", "prooemium"; Reiser prints "prædicatur", "proœmium". The print's forms can be flattened to ae/oe mechanically, not the reverse ("aer", "poeta"). Proposal: keep the print's forms. ii and ff are kraken's problem ("alis" for "aliis"), not a question for John.
+
 ## Found
 
 - VN's Latin is a normalised text, not a diplomatic one: æ printed as ae, line-end hyphens joined, footnotes moved inline and renumbered through the volume (print's 1) → VN 467.), gutter line numbers dropped. Ground truth for kraken needs the print's lines. Either rebuild them (re-hyphenate from Tesseract's line boxes, ae→æ where Reiser prints æ), or ask Julio for JST's diplomatic page files: his README calls the diplomatic layer the source of truth that the normalised text is derived from.
