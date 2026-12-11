@@ -1,0 +1,714 @@
+diff --git a/docs/jst/corrections/build_ledger.py b/docs/jst/corrections/build_ledger.py
+index 7452eddda9..46c65fb6df 100644
+--- a/docs/jst/corrections/build_ledger.py
++++ b/docs/jst/corrections/build_ledger.py
+@@ -74,6 +74,7 @@ COLS = ["n", "vn_part", "vn_section", "vn_context", "vn_reads", "should_read", "
+         "basis", "source_file", "status", "find", "replace"]
+ 
+ SUPERS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
++ALL_LINES = {}   # each tome's lines, footnotes included (the round trip reads them)
+ UNIT = re.compile(r"(?:[^\W_]|[̀-ͯ])+")
+ NOT_PUNCT = set("*†#_" + SUPERS)
+ 
+@@ -243,6 +244,7 @@ def load_lines():
+             if r["id"] in raw_vn and [w for w, _ in r["vn"]] != raw_vn[r["id"]]:
+                 MOVED[r["id"]] = ([w for w, _ in r["vn"]], raw_vn[r["id"]])
+     for tome in by_tome:
++        ALL_LINES[tome] = list(by_tome[tome])
+         notes = footnote_lines(by_tome[tome])
+         FOOTNOTE_IDS.update(notes)
+         by_tome[tome] = [ln for ln in by_tome[tome] if ln["id"] not in notes]
+@@ -1254,7 +1256,8 @@ def machine(tome, vn, lines, ruled, words, L, stats, recs):
+                "vn_section": anchor["sid"], "print_location": loc_str(tome, [ln]),
+                "sort": (tome, ln["page"], ln["col"], ln["line"], gspan[0]), "source_file": r.get("source", MACHINE.name),
+                "lines": [lid], "vn_context": context(vn, gspan), "vn_reads": vn_reads, "should_read": should,
+-               "kind": kind, "basis": r.get("basis", BASIS_MACHINE), "status": status or enote, "edit": edit}
++               "kind": kind, "basis": r.get("basis", BASIS_MACHINE), "status": status or enote, "edit": edit,
++               "_seen": {lid: r["opus_line"]} if r.get("opus_line") else {}}
+         if misprint:
+             L.misprints.append(row)
+             stats["skip machine: Reiser misprint, VN has the intended word (misprint list)"] += 1
+@@ -1319,7 +1322,8 @@ def notes(vn_by_tome, L, stats):
+                    "sort": (tome, int(pg[1:]), col, 1000 + int(ln[1:]), 0), "source_file": f.name, "lines": [r["id"]],
+                    "vn_context": f"{before} [[{got}]] {after}".strip(), "vn_reads": r["vn"], "should_read": r["print"],
+                    "kind": "word" if n else "missing word", "basis": r["basis"], "status": r.get("status", ""),
+-                   "edit": (sid, o0, o1, new)}
++                   "edit": (sid, o0, o1, new),
++                   "_seen": {r["id"]: re.sub(r"^\W*\d{1,2}\)\s*", "", r["opus_line"])} if r.get("opus_line") else {}}
+             stats["note verdicts made rows"] += 1
+             L.rows.append(row)
+ 
+@@ -1473,6 +1477,184 @@ def hand_fixes(L, vn_by_tome, line_by_id, stats):
+ 
+ 
+ 
++# ---------------- round trip ----------------
++
++QUOTES = str.maketrans({c: '"' for c in "«»„“”‚‘’"})
++
++
++def tokens(s):
++    """(key, punctuation after) for each word unit of s; quotation marks of every style are
++    one mark (VN sets « » where the print has „ ”: its style, not an error)."""
++    us = list(UNIT.finditer(s))
++    return [(key(m.group()), punct(s[m.end():us[i + 1].start()] if i + 1 < len(us) else "").translate(QUOTES))
++            for i, m in enumerate(us)]
++
++
++def window_after_edit(text, o0, o1, new, others=()):
++    """VN's text with the edit made (and the other edits in its section, `others`, so a
++    neighbouring row's word reads as corrected): the word before the edit, the new text,
++    and the word after it (VN's inline notes dropped), as tokens; the last word's own
++    trailing punctuation is left out (the print's next line decides it)."""
++    t, shift = text, 0
++    for p0, p1, pn in sorted([(o0, o1, new)] + [x for x in others if x != (o0, o1, new)], reverse=True):
++        t = t[:p0] + pn + t[p1:]
++        if p1 <= o0 and (p0, p1, pn) != (o0, o1, new):
++            shift += len(pn) - (p1 - p0)
++    a, b = o0 + shift, o0 + shift + len(new)
++    t = t[:a] + "\x00" + t[a:b] + "\x01" + t[b:]
++    t = re.sub(r"\^\[[^\]\x00\x01]*\]", "", t).replace("[[", "").replace("]]", "")
++    # an edit inside a note (a footnote row): the note's own text, its running number dropped
++    m = re.search(r"\^\[\s*(?:\d+\.\s+)?([^\]]*\x00[^\]]*\x01[^\]]*)\]", t)
++    if m:
++        t = m.group(1)
++    a, b = t.index("\x00"), t.index("\x01")
++    t = t.replace("\x00", "").replace("\x01", ""); b -= 1
++    before = list(UNIT.finditer(t[:a]))
++    after = UNIT.search(t, b)
++    lo = before[-1].start() if before else a
++    hi = after.end() if after else b
++    w = tokens(vnconv(t[lo:hi]))
++    return w[:-1] + [(w[-1][0], "")] if w else w
++
++
++def near(a, b):
++    """Two keys for the same printed word, one of them kraken's (a letter or two off)."""
++    return a == b or (min(len(a), len(b)) >= 4 and lev(a, b) <= 2)
++
++
++SENT = set(".:?!")
++CLOSE = set(".,;:?!»)]")
++
++
++def regap(g, pp):
++    """VN's gap g between two words, with the print's punctuation pp in place of VN's own;
++    VN's markup is kept: italics or bold closing the word before (at g's head), its inline
++    notes, and italics or bold opening the next word (at g's tail).  A gap with VN's paragraph
++    break is not rewritten (None): the printed lines can't show where a paragraph ends."""
++    notes_ = "".join(re.findall(r"\^\[[^\]]*\]", g))
++    g = re.sub(r"\^\[[^\]]*\]", "", g)
++    head = re.match(r"[*_]*", g).group()
++    tail = re.search(r"[*_]*$", g[len(head):]).group()
++    if "\n" in g:
++        return None    # a paragraph break: printed lines don't show one, so the print can't settle it
++    para = False
++    vq = [c for c in g if c in "«»„“”‚‘’"]       # VN's own quotation marks, in VN's style
++    if len(vq) != pp.count('"'):
++        return None
++    pp = "".join(vq.pop(0) if c == '"' else c for c in pp)
++    close = "".join(c for c in pp if c in CLOSE or c in "”’")
++    open_ = "".join(c for c in pp if c not in CLOSE and c not in "”’")
++    ws = "\n\n" if para and set(close) & SENT else " "
++    return head + notes_ + close + ws + open_ + tail
++
++
++def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
++    """Each row's edit, made in VN, must read as the print does: the word before it, its
++    words, and the word after it, with the punctuation between them, in the printed text
++    of its lines and the line on each side (John's reading where he ruled, the reader's
++    line a machine verdict rests on, kraken's elsewhere).  The words beside the edit may be
++    a letter or two off (kraken on a line no one ruled); the edit's own words may not.
++    Where only the punctuation between the words differs, the edit is widened to the
++    words beside it and takes the print's punctuation, VN's markup kept (regap).  A row
++    that still does not read as the print is held for review (r["review"]), and so is a row
++    whose printed lines are not found: nothing passes unexamined."""
++    pos = {t: {ln["id"]: i for i, ln in enumerate(all_lines[t])} for t in all_lines}
++    by_sec = collections.defaultdict(list)
++    for r in rows:
++        if r.get("edit"):
++            sid, o0, o1, new = r["edit"]
++            by_sec[(r["tome"], sid)].append((o0, o1, new))
++    looked = 0
++    for r in rows:
++        e = r.get("edit")
++        if not e:
++            continue
++        T = all_lines[r["tome"]]
++        seen = r.get("_seen") or {}
++        idx = sorted(pos[r["tome"]][l] for l in r.get("lines", []) if l in pos[r["tome"]])
++        if idx:
++            lines = T[max(idx[0] - 2, 0): idx[-1] + 3]
++        else:
++            lines = [{"id": l, "ocr": []} for l in r.get("lines", []) if l in seen or l in ruled_text]
++        if not lines:
++            r["review"] = r.get("review") or "round trip: no printed line to check against"
++            stats["round trip: held, no printed line found"] += 1
++            continue
++        looked += 1
++        ptext, _ = print_units(lines, {**ruled_text, **seen})
++        pt = tokens(vnconv(ptext))
++        sid, o0, o1, new = e
++        text = vn_by_tome[r["tome"]].sections[sid]["text"]
++        w = window_after_edit(text, o0, o1, new, by_sec[(r["tome"], sid)])
++        def find(pt):
++            """Where the window's words stand in the print: {k: the print's punctuation after
++            window word k}, for every k but the last.  The words beside the edit may be a
++            letter or two off; the edit's own words may not.  Where the print text ends
++            inside the window (the word beside the edit on a line not read here), the part
++            it has.  The match whose punctuation agrees most wins."""
++            best, n = None, len(w)
++            for off in (0, 1):                      # off 1: the print text starts after the word before
++                for i in range(len(pt)):
++                    seg = pt[i:i + n - off]
++                    if len(seg) < n - off - 1 or len(seg) < 1:
++                        continue
++                    pairs = list(zip(range(off, off + len(seg)), seg))
++                    if pairs[-1][0] < n - 2:            # the edit's own words must all be there
++                        continue
++                    if not all(near(w[k][0], t[0]) if k in (0, n - 1) else w[k][0] == t[0] for k, t in pairs):
++                        continue
++                    pp = {k: t[1] for k, t in pairs if k < n - 1 and (k, t) != pairs[-1] or k < n - 1 and i + len(seg) < len(pt)}
++                    agree = sum(pp[k] == w[k][1] for k in pp)
++                    if best is None or agree > best[0]:
++                        best = (agree, pp)
++            return best[1] if best else None
++        hit = find(pt)
++        if hit is not None and all(hit[k] == w[k][1] for k in hit):
++            continue
++        if hit is not None and seen:
++            # a machine row: take the reader's punctuation only where kraken's line has it too
++            # (Opus reads a speck as a stop: "propositionem non . tenetur", t1 pdf p. 271 L 16)
++            k_hit = find(tokens(vnconv(print_units(lines, ruled_text)[0])))
++            if k_hit is None or any(k_hit.get(k) != hit[k] for k in hit if hit[k] != w[k][1]):
++                hit = None
++        if hit is not None:
++            # only the punctuation differs: widen the edit to the words beside it, in VN's own
++            # text, when no other row's edit lies in that stretch
++            us = list(UNIT.finditer(text))
++            prev = [m for m in us if m.end() <= o0]
++            nxt = [m for m in us if m.start() >= o1]
++            if prev and nxt:
++                lo, hi = prev[-1].end(), nxt[0].start()
++                if not any(x != (o0, o1, new) and x[0] < hi and x[1] > lo for x in by_sec[(r["tome"], sid)]):
++                    mid = text[lo:o0] + new + text[o1:hi]
++                    mu = list(UNIT.finditer(mid))
++                    gaps = [mid[:mu[0].start()] if mu else mid] + [mid[mu[k].end():mu[k + 1].start()] for k in range(len(mu) - 1)] \
++                        + ([mid[mu[-1].end():]] if mu else [])
++                    if len(gaps) == len(w) - 1:
++                        out, ng = "", ""
++                        for k, g in enumerate(gaps):
++                            vp = punct(re.sub(r"\^\[[^\]]*\]", "", g)).translate(QUOTES)
++                            ng = regap(g, hit[k]) if k in hit and hit[k] != vp else g
++                            if ng is None:
++                                break
++                            out += ng
++                            if k < len(mu):
++                                out += mu[k].group()
++                        if ng is not None:
++                            by_sec[(r["tome"], sid)].remove((o0, o1, new))
++                            r["edit"] = (sid, lo, hi, out)
++                            by_sec[(r["tome"], sid)].append((lo, hi, out))
++                            r["punct_fixed"] = True
++                            stats["round trip: punctuation beside the edit taken from the print"] += 1
++                            continue
++        r["review"] = r.get("review") or "round trip: VN with this edit does not read as the print: " + \
++            " ".join(k + p for k, p in w) + " | print: " + ptext[:300]
++        stats["round trip: held, edit does not read as the print"] += 1
++    stats["round trip: rows examined"] = looked
++    if not looked:
++        raise SystemExit("round trip: examined no rows")
++
++
+ # ---------------- row gate ----------------
+ 
+ def row_gate(rows, vn_by_tome, words):
+@@ -1487,7 +1669,7 @@ def row_gate(rows, vn_by_tome, words):
+             why.append(f"drops {len(vw) - len(pw)} VN words")
+         odd = [w for w in pw if re.search(r"[a-z][A-Z]", w) or (len(w) > 3 and not re.fullmatch(r"[IVXLCDM]+", w)
+                                                                 and not words.ok(w) and not words.ok(w, corpus=False))]
+-        if odd and "misprint" not in r["status"]:
++        if odd:   # a "may be a misprint" status is a doubt, not a pass (reperiru, t3 pdf p. 262)
+             why.append("print word in no word list: " + " ".join(odd[:3]))
+         if len(pw) >= 5 and len(pw) > 2 * len(vw):
+             text = C.fold(vn_by_tome[r["tome"]].sections[r["vn_section"]]["text"])
+@@ -1714,9 +1896,22 @@ def main():
+     stats["skip: misprint VN's own note already records (misprint list)"] = noted
+     hand_fixes(L, vn_by_tome, {ln["id"]: ln for t in by_tome.values() for ln in t}, stats)
+     rows = sorted(L.rows, key=lambda r: (r["sort"][0], r["sort"][1], r["sort"][2], r["sort"][3], r["sort"][4]))
++    for n, r in enumerate(rows, 1):
++        r["n"] = n
++    round_trip(rows, vn_by_tome, ALL_LINES, {k: v["detail"] for k, v in ruled.items()}, stats)
++    # rows the round trip holds stay out of the export until reviewed (held-review.tsv)
++    held_rt = [r for r in rows if r.get("review")]
++    rows = [r for r in rows if not r.get("review")]
+     for n, r in enumerate(rows, 1):
+         r["n"] = n
+     find_replace(rows, vn_by_tome)
++    with open(OUT / "held-review.tsv", "w", encoding="utf-8", newline="") as f:
++        w = csv.writer(f, delimiter="\t", lineterminator="\n")
++        w.writerow(["print_location", "basis", "vn_reads", "should_read", "lines", "why"])
++        for r in held_rt:
++            w.writerow([str(x).replace("\t", " ").replace("\n", "\\n") for x in
++                        (r["print_location"], r["basis"], r["vn_reads"], r["should_read"], " ".join(r.get("lines", [])), r["review"])])
++    print(f"held for review (the round trip): {len(held_rt)} -> {OUT / 'held-review.tsv'}")
+     mis = sorted(L.misprints, key=lambda r: r["sort"])
+     for n, r in enumerate(mis, 1):
+         r["n"] = n
+@@ -1733,7 +1928,13 @@ def main():
+     by_line = collections.defaultdict(list)
+     for r in rows:
+         for lid in r.get("lines", []):
+-            by_line[lid].append({"n": r["n"], "vn_reads": r["vn_reads"], "should_read": r["should_read"]})
++            by_line[lid].append({"n": r["n"], "vn_reads": r["vn_reads"], "should_read": r["should_read"],
++                                 "status": r.get("status", ""), "review": r.get("review", "")})
++    # each edit where it falls in VN's text, for pages that show VN as corrected (column_page.py)
++    (VN_DIR / "scan/work/ledger-edits.json").write_text(json.dumps(
++        [{"n": r["n"], "tome": r["tome"], "sid": r["edit"][0], "o0": r["edit"][1], "o1": r["edit"][2],
++          "new": r["edit"][3], "lines": r.get("lines", []), "review": r.get("review", ""), "status": r.get("status", "")}
++         for r in rows if r.get("edit")], ensure_ascii=False))
+     (VN_DIR / "scan/work/ledger-lines.json").write_text(json.dumps(
+         {"made_from": str(LINES), "rows": by_line, "footnotes": sorted(FOOTNOTE_IDS)}, ensure_ascii=False))
+     with open(VN_DIR / "scan/work/stale-verdicts.jsonl", "w", encoding="utf-8") as f:
+@@ -1765,7 +1966,7 @@ def main():
+     print(f"misprint list rows: {len(mis)}")
+     print("skipped, by reason:")
+     for k, n in sorted(stats.items()):
+-        if k.startswith(("skip", "flag", "machine", "ruled lines whose")) and not k.startswith("_"):
++        if k.startswith(("skip", "flag", "machine", "ruled lines whose", "round trip")) and not k.startswith("_"):
+             print(f"  {n:6d}  {k}")
+     for k in ("_overlap", "_machine_unfound", "_machine_unplaced", "_edge", "_vn_has"):
+         if stats.get(k):
+diff --git a/docs/jst/review/column_page.py b/docs/jst/review/column_page.py
+new file mode 100644
+index 0000000000..8b1e80e86e
+--- /dev/null
++++ b/docs/jst/review/column_page.py
+@@ -0,0 +1,220 @@
++"""One printed column, line by line: the line's image, and under it our text for that line
++(VN with every ledger edit made), so the corrected text can be read against the ink.
++
++    python3 docs/jst/review/column_page.py t2 543 R OUT.html
++
++Run build_ledger.py first (it writes scan/work/ledger-edits.json).  Our text is set to the
++printed lines by aligning its words with the print's reading (John's where he ruled,
++kraken's elsewhere): a word of ours that matches no printed word goes on the line of the
++word before it and is underlined in red.  Words an edit wrote are green; an edit the
++ledger holds for review is amber.
++"""
++import base64, collections, difflib, glob, html, io, json, re, sys
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[3]
++sys.path.insert(0, str(ROOT / "docs/jst/corrections"))
++sys.path.insert(0, str(ROOT / "docs/jst/compare"))
++import build_ledger as B  # noqa: E402
++from PIL import Image  # noqa: E402
++
++W = ROOT / "sources/john-of-st-thomas-vetera-novis/scan/work"
++PAGES = {"t1": "Poinsot[1631-32]-1-ArtisLogicae", "t2": "Poinsot[1632-34]-2-PhilosophiaeNaturalis",
++         "t3": "Poinsot[1634-35]-3-PhilosophiaeNaturalis"}
++
++
++def ruled_text():
++    out = {}
++    for p in sorted(glob.glob(str(ROOT / "docs/jst/rulings/vn-adj-*.json"))):
++        for lid, v in json.load(open(p)).items():
++            if v.get("verdict") == "accept" and v.get("detail"):
++                out[lid] = v["detail"]
++    return out
++
++
++def corrected(vn, sid, a, b, edits):
++    """VN's section text [a, b) with the edits in it made, widened to any edit that crosses
++    a or b.  Returns the text and, per character, the edit's state ("" none, "ok", "held")."""
++    text = vn.sections[sid]["text"]
++    es = sorted((e for e in edits if e["sid"] == sid), key=lambda e: (e["o0"], e["o1"]))
++    for e in es:
++        if e["o0"] < a < e["o1"]:
++            a = e["o0"]
++        if e["o0"] < b < e["o1"]:
++            b = e["o1"]
++    out, tag, i = [], [], a
++    for e in es:
++        if e["o1"] < a or e["o0"] > b or e["o0"] < i:
++            continue
++        out.append(text[i:e["o0"]]); tag += [""] * (e["o0"] - i)
++        out.append(e["new"]); tag += ["held" if e["review"] else "ok"] * len(e["new"])
++        i = e["o1"]
++    out.append(text[i:b]); tag += [""] * (b - i)
++    return "".join(out), tag
++
++
++def words(s, tag):
++    """Display words of VN's text: notes as †, bold and italic marks dropped."""
++    res = []
++    keep = [True] * len(s)
++    for m in re.finditer(r"\^\[[^\]]*\]", s):
++        for k in range(m.start(), m.end()):
++            keep[k] = False
++        keep[m.start()] = "†"
++    s2, tag2 = "", []
++    for c, kp, tg in zip(s, keep, tag):
++        if kp:
++            s2 += "†" if kp == "†" else c; tag2.append(tg)
++    s, tag = s2, tag2
++    for m in re.finditer(r"\S+", s):
++        t = m.group()
++        st = {tag[k] for k in range(m.start(), m.end())} - {""}
++        state = "held" if "held" in st else "ok" if st else ""
++        if t == "†":
++            if res:
++                res[-1][0] += "†"
++            continue
++        t = t.replace("*", "")
++        if t:
++            res.append([t, state])
++    return res
++
++
++def letters(w):
++    return sum(c.isalpha() for c in B.vnconv(w))
++
++
++def align_column(vn, cl, edits, rt, head="", tail=""):
++    """Our text for one column (VN with the edits made), set to its printed lines: {line
++    index: [(word, edit state, matched)]}, and the print's words [(word, line index, cut)].
++    head: the previous column's last printed word, tail: the next column's first; a word the
++    print breaks from one column to the next is joined with them, and only this column's
++    part of it is shown."""
++    toks = sorted({vn.vt2tok[k] for ln in cl for k in ln["toks"]})
++    # VN's stretch for the column, section by section, one word wider at each end (a word the
++    # print breaks across the column's edge may sit on the neighbouring column)
++    spans = collections.OrderedDict()
++    for t in toks:
++        _, sid, o0, o1 = vn.toks[t]
++        a, b = spans.get(sid, (o0, o1))
++        spans[sid] = (min(a, o0), max(b, o1))
++    sids = list(spans)
++    first, last_ = sids[0], sids[-1]
++    t0 = vn.sections[first]["text"]
++    a, b = spans[first]
++    m = list(re.finditer(r"\S+", t0[:a]))
++    spans[first] = (m[-1].start() if m else a, b)
++    t1 = vn.sections[last_]["text"]
++    a, b = spans[last_]
++    m = re.search(r"\S+", t1[b:])
++    spans[last_] = (a, b + m.end() if m else b)
++    ours = []
++    for sid, (a, b) in spans.items():
++        s, tag = corrected(vn, sid, a, b, edits)
++        ours += words(s, tag)
++    # the print's words, line by line; a word the print breaks at a line's end is one word
++    # here, and remembers where it breaks ("instru-" + "mentis": cut after 6 letters)
++    pw = []      # (word, line of its first part, letters in the first part or None, line of the rest)
++    if head.endswith("-"):
++        pw.append((head, -1, None, None))      # the previous column's half: shown there, not here
++    for li, ln in enumerate(cl):
++        ws = rt[ln["id"]].split() if ln["id"] in rt else list(ln["ocr"])
++        for w in ws:
++            if pw and pw[-1][0].endswith("-") and pw[-1][2] is None and pw[-1][1] < li:
++                h, hl, _, _ = pw[-1]
++                pw[-1] = (h[:-1] + w, hl, letters(h[:-1]), li)
++            else:
++                pw.append((w, li, None, None))
++    if tail and pw and pw[-1][0].endswith("-") and pw[-1][2] is None:
++        h, hl, _, _ = pw[-1]
++        pw[-1] = (h[:-1] + tail, hl, letters(h[:-1]), len(cl))   # the rest is the next column's
++    k = lambda w: B.key(re.sub(r"[^\w]", "", B.vnconv(w)))
++    sm = difflib.SequenceMatcher(None, [k(w) for w, _ in ours], [k(x[0]) for x in pw], autojunk=False)
++    line_of, matched, cut, rest = [None] * len(ours), [False] * len(ours), [None] * len(ours), [None] * len(ours)
++    for blk in sm.get_matching_blocks():
++        for d in range(blk.size):
++            x = pw[blk.b + d]
++            line_of[blk.a + d], matched[blk.a + d], cut[blk.a + d], rest[blk.a + d] = x[1], True, x[2], x[3]
++    # the extra word at each end, where it matches nothing here, is the neighbour's
++    drop = set()
++    if ours and not matched[0]:
++        drop.add(0)
++    if ours and not matched[-1]:
++        drop.add(len(ours) - 1)
++    last = 0
++    for i in range(len(ours)):
++        if line_of[i] is None:
++            line_of[i] = last
++        last = line_of[i]
++    by_line = collections.defaultdict(list)
++    for i, (w, st) in enumerate(ours):
++        if i in drop:
++            continue
++        if cut[i]:
++            # our word broken where the print breaks it: the first part on this line, the rest on the next
++            n, at = 0, len(w)
++            for j, c in enumerate(w):
++                n += c.isalpha()
++                if n == cut[i]:
++                    at = j + 1
++                    break
++            by_line[line_of[i]].append((w[:at] + "-", st, matched[i]))
++            by_line[rest[i]].append((w[at:], st, matched[i]))
++        else:
++            by_line[line_of[i]].append((w, st, matched[i]))
++    return by_line, pw
++
++
++def main():
++    tome, page, col, out = sys.argv[1], int(sys.argv[2]), sys.argv[3], Path(sys.argv[4])
++    by_tome = B.load_lines()
++    vn = B.VN(tome)
++    lines = B.map_lines(by_tome[tome], vn, collections.Counter())
++    cl = sorted([ln for ln in lines if ln["page"] == page and ln["col"] == col], key=lambda l: l["line"])
++    if not cl:
++        raise SystemExit(f"no lines for {tome} p. {page} {col}")
++    edits = [e for e in json.load(open(W / "ledger-edits.json")) if e["tome"] == tome]
++    by_line, pw = align_column(vn, cl, edits, ruled_text())
++    # the images
++    img = Image.open(W / f"john-q/pages/{PAGES[tome]}-p{page:04d}.png").convert("L")
++    boxes = [json.loads(l) for l in open(W / "cmp-kraken/lines.jsonl", encoding="utf-8")
++             if f'"id": "{tome}-p{page:04d}-{col}-' in l]
++    lbox = {b["id"]: b["lbox"] for b in boxes}
++    xs = [lbox[ln["id"]] for ln in cl if lbox.get(ln["id"])]
++    x0, x1 = min(b[0] for b in xs) - 8, max(b[2] for b in xs) + 8
++    rows = []
++    for li, ln in enumerate(cl):
++        b = lbox.get(ln["id"])
++        if not b:
++            continue
++        crop = img.crop((max(x0, 0), max(b[1] - 3, 0), min(x1, img.width), min(b[3] + 3, img.height)))
++        buf = io.BytesIO(); crop.save(buf, "JPEG", quality=88)
++        src = "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
++        reading = " ".join(
++            f'<span class="{" ".join(c for c in (st, "" if m else "nomatch") if c)}">{html.escape(w)}</span>'
++            for w, st, m in by_line.get(li, []))
++        rows.append(f'<div class="ln"><div class="no">{ln["line"]}</div><img src="{src}"><p>{reading or "<i>—</i>"}</p></div>')
++    out.write_text(f"""<!DOCTYPE html><html><head><meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>{tome} pdf p. {page} {col}: our text against the ink</title>
++<style>
++body{{font-family:Georgia,serif;margin:0 auto;max-width:760px;padding:12px;background:#fbfaf7;color:#222}}
++h1{{font-size:17px;font-weight:normal}} .key{{font-size:13px;color:#555}}
++.ln{{position:relative;margin:0 0 14px;padding-left:28px}}
++.no{{position:absolute;left:0;top:2px;font:12px sans-serif;color:#999}}
++img{{display:block;width:100%;height:auto}}
++p{{margin:4px 0 0;font-size:19px;line-height:1.35}}
++.ok{{background:#d7f0d4}} .held{{background:#ffe2a8}} .nomatch{{text-decoration:underline wavy #c33}}
++</style></head><body>
++<h1>{tome} pdf p. {page}, {"left" if col == "L" else "right"} column: our text against the ink</h1>
++<p class="key"><span class="ok">green</span>: written by a correction ·
++<span class="held">amber</span>: a correction held for review ·
++<span class="nomatch">red underline</span>: no matching word in the print's reading of the column</p>
++{"".join(rows)}
++</body></html>""")
++    allw = [x for v in by_line.values() for x in v]
++    print(f"wrote {out}: {len(rows)} lines, {len(allw)} words of ours, {sum(not m for _, _, m in allw)} unmatched")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/docs/jst/review/column_runs.py b/docs/jst/review/column_runs.py
+new file mode 100644
+index 0000000000..43a03054d4
+--- /dev/null
++++ b/docs/jst/review/column_runs.py
+@@ -0,0 +1,111 @@
++"""Every printed column: our text (VN with every ledger edit made) aligned with the print's
++reading of the column (John's where he ruled, kraken's elsewhere), and the runs of three or
++more words that only one side has.  A card compares one line at a time and misses VN text
++that the line builder put on no line, or on a line elsewhere (t2 pdf p. 543 R); this sees it.
++
++    python3 docs/jst/review/column_runs.py OUT.jsonl
++
++Kraken's misreads make short one-sided runs; three words in a row on one side only is the
++signal.  A column whose VN stretch is far longer or shorter than its print (VN's words for it
++placed far away) is reported as such, not compared.
++"""
++import collections, difflib, json, re, sys
++from pathlib import Path
++
++sys.path.insert(0, str(Path(__file__).parent))
++import column_page as CP  # noqa: E402
++B = CP.B
++
++
++def main():
++    out = Path(sys.argv[1])
++    by_tome = B.load_lines()
++    rt = CP.ruled_text()
++    edits_all = json.load(open(CP.W / "ledger-edits.json"))
++    k = lambda w: B.key(re.sub(r"[^\w]", "", B.vnconv(w)))
++    recs, tally = [], collections.Counter()
++    global WORDS
++    vns = {}
++    for tome in ("t1", "t2", "t3"):
++        vns[tome] = B.VN(tome)
++    WORDS = B.Words(vns)
++    for tome in ("t1", "t2", "t3"):
++        vn = B.VN(tome)
++        vns[tome] = vn
++        lines = B.map_lines(by_tome[tome], vn, collections.Counter())
++        edits = [e for e in edits_all if e["tome"] == tome]
++        cols = collections.defaultdict(list)
++        for ln in lines:
++            cols[(ln["page"], ln["col"])].append(ln)
++        for (page, col), cl in sorted(cols.items()):
++            cl.sort(key=lambda l: l["line"])
++            toks = sorted({vn.vt2tok[x] for ln in cl for x in ln["toks"]})
++            pw = []
++            for li, ln in enumerate(cl):
++                ws = rt[ln["id"]].split() if ln["id"] in rt else list(ln["ocr"])
++                pw += [(w, li) for w in ws]
++            # print halves of a split word, joined ("instru-" + "mentis")
++            pj = []
++            for w, li in pw:
++                if pj and pj[-1][0].endswith("-") and pj[-1][1] != li:
++                    pj[-1] = (pj[-1][0][:-1] + w, pj[-1][1])
++                else:
++                    pj.append((w, li))
++            if not toks or len(pj) < 20:
++                tally["columns skipped: no VN words or under 20 printed words"] += 1
++                continue
++            spans = collections.OrderedDict()
++            for t in toks:
++                _, sid, o0, o1 = vn.toks[t]
++                a, b = spans.get(sid, (o0, o1))
++                spans[sid] = (min(a, o0), max(b, o1))
++            ours = []
++            for sid, (a, b) in spans.items():
++                s, tag = CP.corrected(vn, sid, a, b, edits)
++                ours += CP.words(s, tag)
++            if not 0.6 <= len(ours) / len(pj) <= 1.6:
++                tally["columns not compared: VN's stretch for it far off the print's length"] += 1
++                recs.append({"col": f"{tome}-p{page:04d}-{col}", "kind": "length", "vn_words": len(ours), "print_words": len(pj)})
++                continue
++            tally["columns compared"] += 1
++            sm = difflib.SequenceMatcher(None, [k(w) for w, _ in ours], [k(w) for w, _ in pj], autojunk=False)
++            for op, a1, a2, b1, b2 in sm.get_opcodes():
++                if op == "equal":
++                    continue
++                nv, np_ = a2 - a1, b2 - b1
++                if nv - np_ >= 3 or (op == "delete" and nv >= 3):
++                    kind = "vn-only"
++                elif np_ - nv >= 3 or (op == "insert" and np_ >= 3):
++                    kind = "print-only"
++                elif op == "replace" and min(nv, np_) >= 4:
++                    kind = "both-differ"
++                else:
++                    continue
++                one = " ".join(w for w, _ in (ours[a1:a2] if kind == "vn-only" else pj[b1:b2]))
++                letters_ = [c for c in one if c.isalpha()]
++                pwords = [w for w, _ in pj[b1:b2] if len(re.sub(r"[^\w]", "", w)) > 2]
++                if a1 < 3 or a2 > len(ours) - 3 or b1 < 3 or b2 > len(pj) - 3:
++                    why = "column edge (the neighbouring column's text)"
++                elif letters_ and sum(c.isupper() for c in letters_) / len(letters_) > 0.6:
++                    why = "heading (VN keeps headings as section titles)"
++                elif pwords and sum(WORDS.ok(w) for w in pwords) / len(pwords) < 0.5:
++                    why = "kraken misread (most print words are not Latin)"
++                elif kind == "vn-only" and re.match(r"\W?\d{1,2}\)", one):
++                    why = "footnote in VN's body text"
++                else:
++                    why = ""
++                tally[kind + (": " + why if why else ": TO LOOK AT")] += 1
++                recs.append({"col": f"{tome}-p{page:04d}-{col}", "kind": kind, "noise": why,
++                             "line": cl[pj[min(b1, len(pj) - 1)][1]]["line"],
++                             "vn": " ".join(w for w, _ in ours[a1:a2]), "print": " ".join(w for w, _ in pj[b1:b2]),
++                             "before": " ".join(w for w, _ in ours[max(a1 - 4, 0):a1])})
++    out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs))
++    for kk, v in sorted(tally.items()):
++        print(f"{v:6d}  {kk}")
++    by_col = collections.Counter(r["col"] for r in recs if r["kind"] != "length" and not r.get("noise"))
++    print(f"columns with at least one run: {len(by_col)}; with 3 or more: {sum(1 for v in by_col.values() if v >= 3)}")
++    print(f"wrote {out}")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/docs/jst/review/line_status.py b/docs/jst/review/line_status.py
+new file mode 100644
+index 0000000000..576abc481a
+--- /dev/null
++++ b/docs/jst/review/line_status.py
+@@ -0,0 +1,84 @@
++"""Every printed line of a tome: does our text (VN with every ledger edit made, set to the
++printed lines as column_page.py sets it) read as the print?  The print's reading is John's
++where he ruled the line, kraken's elsewhere.
++
++    python3 docs/jst/review/line_status.py t1 OUT.jsonl
++
++Each line gets one status:
++  same        our words and punctuation are the print's reading
++  punct       the same words, punctuation differs
++  differ      the words differ
++Kraken misreads, so "differ" on an unruled line is a line to look at, not a VN error.
++"""
++import collections, json, re, sys
++from pathlib import Path
++
++sys.path.insert(0, str(Path(__file__).parent))
++import column_page as CP  # noqa: E402
++B = CP.B
++
++
++def k(w):
++    return B.key(re.sub(r"[^\w]", "", B.vnconv(w)))
++
++
++def pun(ws):
++    """The punctuation after each word, quotation marks of every style one mark."""
++    return [B.punct(re.sub(r"^.*?(?=[^\w]*$)", "", B.vnconv(w))).translate(B.QUOTES) for w in ws]
++
++
++def main():
++    tome, out = sys.argv[1], Path(sys.argv[2])
++    by_tome = B.load_lines()
++    vn = B.VN(tome)
++    lines = B.map_lines(by_tome[tome], vn, collections.Counter())
++    edits = [e for e in json.load(open(CP.W / "ledger-edits.json")) if e["tome"] == tome]
++    rt = CP.ruled_text()
++    cols = collections.defaultdict(list)
++    for ln in lines:
++        cols[(ln["page"], ln["col"])].append(ln)
++    recs, tally = [], collections.Counter()
++    order = sorted(cols)
++    text = lambda ln: rt[ln["id"]].split() if ln["id"] in rt else list(ln["ocr"])
++    for ci, (page, col) in enumerate(order):
++        cl = sorted(cols[(page, col)], key=lambda l: l["line"])
++        if (tome, f"p{page:04d}") in B.EXCLUDE_PAGES:
++            tally["lines on excluded pages (" + B.EXCLUDE_PAGES[(tome, f"p{page:04d}")][:40] + "...)"] += len(cl)
++            continue
++        if not any(ln["toks"] for ln in cl):
++            tally["lines on columns with no VN words (title pages, indices)"] += len(cl)
++            continue
++        prev = sorted(cols[order[ci - 1]], key=lambda l: l["line"]) if ci else []
++        nxt = sorted(cols[order[ci + 1]], key=lambda l: l["line"]) if ci + 1 < len(order) else []
++        head = next((text(l)[-1] for l in reversed(prev) if text(l)), "")
++        tail = next((text(l)[0] for l in nxt if text(l)), "")
++        by_line, _ = CP.align_column(vn, cl, edits, rt, head, tail)
++        for li, ln in enumerate(cl):
++            pr = text(ln)
++            ours = [w for w, _, _ in by_line.get(li, [])]
++            src = "john" if ln["id"] in rt else "kraken"
++            a, b = [k(w) for w in ours if k(w)], [k(w) for w in pr if k(w)]
++            pl = [c for c in " ".join(pr) if c.isalpha()]
++            if not b and not a:
++                status = "empty"
++            elif a != b and pl and sum(c.isupper() for c in pl) / len(pl) > 0.6 and not [x for x in ours if x.lower() != x.upper() and not x.isupper()]:
++                status = "heading"   # VN keeps headings as section titles, outside its text
++            elif a != b:
++                status = "differ"
++            elif pun(ours) != pun(pr):
++                status = "punct"
++            else:
++                status = "same"
++            tally[(status, src)] += 1
++            recs.append({"id": ln["id"], "status": status, "src": src, "ours": " ".join(ours), "print": " ".join(pr),
++                         "edited": any(st for _, st, _ in by_line.get(li, []))})
++    out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs))
++    n = len(recs)
++    print(f"{tome}: {n} lines on columns with VN text")
++    for key_, v in sorted(tally.items(), key=lambda x: str(x[0])):
++        print(f"{v:7d}  {key_}")
++    print(f"wrote {out}")
++
++
++if __name__ == "__main__":
++    main()
