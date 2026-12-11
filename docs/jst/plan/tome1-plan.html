@@ -62,7 +62,7 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 <div>
 <h1>Tome 1 to perfect, in eight steps</h1>
 <p class="lede"><b>Perfect means:</b> every printed line of Reiser's tome 1 either reads as our text, or you have ruled on the difference. Machines find and sort. Every reading goes to you on a card.</p>
-<p class="done">Today: <b>74,575</b> of 77,590 printed lines read the same as our text. Our text is VN with <b>2,216</b> corrections. The rest are below, step by step.</p>
+<p class="done">Today: <b>74,682</b> of 77,678 printed lines read the same as our text. Our text is VN with <b>2,216</b> corrections. The rest are below, step by step.</p>
 </div>
 <figure class="fig" style="margin:0">
 <svg viewBox="0 0 520 360" role="img" aria-label="A printed two-column page beside our text, with lines that match ticked and one line that differs marked">
@@ -80,9 +80,9 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 
 <section class="band">
 <div class="wrap">
-<h2>Where the 3,015 other lines stand</h2>
+<h2>Where the 2,996 other lines stand</h2>
 <div class="bars" id="bars"></div>
-<p class="sans" style="font-size:14px;color:var(--soft);margin-top:14px">Plus 40 stretches of our text (2,641 words) that sit on no printed line, and 2,867 lines on columns that hold none of our words. Steps 2 and 3 deal with both.</p>
+<p class="sans" style="font-size:14px;color:var(--soft);margin-top:14px">Plus 24 stretches of our text (2,201 words) that sit on no printed line, and 2,868 lines on columns that hold none of our words. Steps 2 and 3 deal with both.</p>
 </div>
 </section>
 
@@ -117,9 +117,8 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 <div>
 <div class="num">Step 2</div>
 <h2>Find every printed line</h2>
-<p>A line no machine read can't be checked. Three gaps are known. First, at a column's foot, where Tesseract stopped early, the finder for unread lines quits after two or three lines. On p. 108 it loses "sunt: Barbara, Celarent, Darii, Ferio". That one fault explains about half of the 40 stretches of our text with no printed line. Second, 930 lines have bad boxes and need reading again from column-width cuts. Third, footnotes and headings must count as text, not be skipped.</p>
-<p>The fix keeps every existing card's id. New lines get new ids after the old ones.</p>
-<ul class="who"><li><b>Me:</b> fix the finder (started 11 Dec), read again, rebuild</li><li><b>Review:</b> Grok</li></ul>
+<p>A line no machine read can't be checked. The finder for lines Tesseract missed used to stop two or three lines into a column's foot; on p. 108 it lost "sunt: Barbara, Celarent, Darii, Ferio". Fixed 11 December: it found 397 more lines across the three tomes, every old card kept its id, and the stretches of our text with no printed line fell from 40 to 24. Still to do: a box blla drew over two lines (p. 164), a line blla missed (p. 715), a numbered list taken for footnotes (p. 681), and the 930 lines with bad boxes, read again from column-width cuts. Footnotes and headings must count as text.</p>
+<ul class="who"><li><b>Me:</b> the rest of the gaps</li><li><b>Review:</b> Grok</li></ul>
 </div>
 <figure class="fig">
 <svg viewBox="0 0 420 330" role="img" aria-label="A column whose foot has lines the finder missed, drawn dashed">
@@ -130,7 +129,7 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 <line x1="60" y1="210" x2="360" y2="210" stroke="var(--blue)" stroke-dasharray="4 4"/>
 <text x="12" y="214" font-size="11" fill="var(--blue)">stop</text>
 </svg>
-<figcaption>t1 pdf p. 108, right column foot: the finder stops two spacings below Tesseract's last line.</figcaption>
+<figcaption>t1 pdf p. 108, right column foot, before the fix: the finder stopped two spacings below Tesseract's last line.</figcaption>
 </figure>
 </section>
 
@@ -138,7 +137,7 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 <div>
 <div class="num">Step 3</div>
 <h2>Bring the line check to zero</h2>
-<p>1,879 lines still differ and 289 differ only in punctuation. Most are kraken misreading good text: c for e, ii read as i, æ as e. A second reader sorts them. Where Tesseract or an Opus read agrees with our text, the line drops out as a misread. Where both readers agree with each other against our text, it goes on a card. Where they split three ways, it goes on a card too.</p>
+<p>1,860 lines still differ and 289 differ only in punctuation. Most are kraken misreading good text: c for e, ii read as i, æ as e. A second reader sorts them. Where Tesseract or an Opus read agrees with our text, the line drops out as a misread. Where both readers agree with each other against our text, it goes on a card. Where they split three ways, it goes on a card too.</p>
 <p>No machine rules a reading. Sorting only decides which lines reach you and which are kraken's own slips.</p>
 <ul class="who"><li><b>Me:</b> sort, build cards</li><li><b>You:</b> rule the cards</li></ul>
 </div>
@@ -269,8 +268,8 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 {
 const $=id=>document.getElementById(id);
 const ns='http://www.w3.org/2000/svg';
-const rows=[["Read the same",74575,"g"],["Text differs",1879,""],["Headings",756,"g"],["Punctuation only",289,""],["Empty lines",91,"g"]];
-const max=Math.log10(74575);
+const rows=[["Read the same",74682,"g"],["Text differs",1860,""],["Headings",756,"g"],["Punctuation only",289,""],["Empty lines",91,"g"]];
+const max=Math.log10(74682);
 $('bars').innerHTML=rows.map(([l,n,c])=>`<div class="bar ${c}"><span>${l}</span><i style="width:${(Math.log10(n)/max*100).toFixed(1)}%"></i><span>${n.toLocaleString('en-US')}</span></div>`).join('')+'<p class="sans" style="font-size:13px;color:var(--soft);margin:4px 0 0">Bar lengths on a log scale, so the small counts show.</p>';
 const lw=[.92,.88,.95,.8,.9,.86,.93,.7,.9,.84,.94,.88,.6];
 let s='',o='';
