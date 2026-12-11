@@ -32,7 +32,8 @@ def load(f):
     return lit, loose, sup, units
 
 
-RUNS = {"Opus 5.5": "out6-i4-claude-opus-5-5.json", "GPT-6.1 Sol": "out6-i4-codex.json", "GPT-6.2 Sol": "out6-i4-codex62.json", "Sonnet 5.5": "out6-i4-claude-sonnet-5-5.json", "Haiku 5.5": "out6-i4-claude-haiku-5-5.json"}
+RUNS = {"Opus 5.5": "out6-i4-claude-opus-5-5.json", "GPT-6.1 Sol": "out6-i4-codex.json", "GPT-6.2 Sol": "out6-i4-codex62.json", "Sonnet 5.5": "out6-i4-claude-sonnet-5-5.json", "Haiku 5.5": "out6-i4-claude-haiku-5-5.json",
+        "Opus 5.5 r2": "out6-i4-claude-opus-5-5-r2.json", "Fable 5.2": "out6-i4-claude-fable-5-2.json", "Fable 5.2 r2": "out6-i4-claude-fable-5-2-r2.json"}
 runs = {l: load(f) for l, f in RUNS.items()}
 blit, bloose, bsup, bunits = runs["Opus 5.5"]
 
