@@ -2034,8 +2034,8 @@
     if (at !== -1) return flow.map((p, i) => i === at ? { ...p, ...mark } : p);
     const dup = flow.findIndex((p, i) => i >= lead && isTick(p) && p.n === o.n && (!p.sourceColumn || p.sourceColumn === column));
     const rest = flow.filter((_, i) => i !== dup);
-    const sourceColumn = flow.find(p => p.sourceColumn)?.sourceColumn;
-    const tick: FlowPart = { text: null, n: o.n, ...mark, ...(sourceColumn ? { sourceColumn } : {}) };
+    // In a joined flow the tick names the opening column, even when that column has no English here.
+    const tick: FlowPart = { text: null, n: o.n, ...mark, ...(flow.some(p => p.sourceColumn) ? { sourceColumn: column } : {}) };
     return [...rest.slice(0, lead), tick, ...rest.slice(lead)];
   }
 

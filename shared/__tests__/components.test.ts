@@ -988,6 +988,25 @@ describe('Reader.svelte', () => {
     expect(ticks).toContain('1b:16');
   });
 
+  // Grok's check of that fix: with no English from the opening column, the added tick took the next column's name.
+  it("names the opening column on the added tick when that column has no English in the chapter", async () => {
+    window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
+    const book = openingBook('1a', [14, 15, 16, 17], 16, [[14, 0]]);
+    book.segments[0].chapterStarts![1].engOffset = book.segments[0].english!.text.length;
+    book.segments.push({
+      id: 'seg2', column: '1b', greek: [15, 16, 17].map(n => ({ n, text: 'λόγος', tokens: [{ t: 'λόγος', o: 0, k: 'logos' }] })),
+      english: { text: 'Delta four. Epsilon five.', notes: [], markers: [], bekker: [
+        { n: 15, offset: 0, real: true }, { n: 16, offset: 12, real: true },
+      ] },
+    });
+    const { container } = render(Reader, { props: { work: 'EN', bookNum: 1, bookData: book, b: true } });
+    await screen.findByText(/Alpha/);
+    const ticks = [...container.querySelectorAll('.english-col .bk-num')]
+      .map(t => `${t.getAttribute('data-bekker-column')}:${t.getAttribute('data-bekker-line')}`);
+    expect(ticks.filter(t => t === '1a:16')).toHaveLength(1);
+    expect(ticks.filter(t => t === '1b:16')).toHaveLength(1);
+  });
+
   it('shows the lettered form when the chapter opens on a multiple of five', async () => {
     window.history.replaceState(null, '', '/EN/book/1?trans=rackham');
     const book = openingBook('1b', [24, 25, 26], 25, [[24, 0], [25, 11], [26, 21]]);
