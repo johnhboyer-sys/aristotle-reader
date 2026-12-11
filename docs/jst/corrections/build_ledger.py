@@ -1494,7 +1494,9 @@ def window_after_edit(text, o0, o1, new, others=()):
     """VN's text with the edit made (and the other edits in its section, `others`, so a
     neighbouring row's word reads as corrected): the word before the edit, the new text,
     and the word after it (VN's inline notes dropped), as tokens; the last word's own
-    trailing punctuation is left out (the print's next line decides it)."""
+    trailing punctuation is left out (the print's next line decides it).  Also returns the
+    indices of the edit's own words: all but the word before and the word after, where
+    those are whole words of their own (a word the edit runs into is the edit's)."""
     t, shift = text, 0
     for p0, p1, pn in sorted([(o0, o1, new)] + [x for x in others if x != (o0, o1, new)], reverse=True):
         t = t[:p0] + pn + t[p1:]
@@ -1514,7 +1516,11 @@ def window_after_edit(text, o0, o1, new, others=()):
     lo = before[-1].start() if before else a
     hi = after.end() if after else b
     w = tokens(vnconv(t[lo:hi]))
-    return w[:-1] + [(w[-1][0], "")] if w else w
+    w = w[:-1] + [(w[-1][0], "")] if w else w
+    # a neighbour glued to the edit ("homo" + "que") is one word with it: the edit's
+    nb_before = bool(before) and not (before[-1].end() == a and UNIT.match(t, a))
+    nb_after = bool(after) and not (after.start() == b and b > 0 and UNIT.match(t, b - 1))
+    return w, set(range(1 if nb_before else 0, len(w) - (1 if nb_after else 0)))
 
 
 def near(a, b):
@@ -1522,30 +1528,46 @@ def near(a, b):
     return a == b or (min(len(a), len(b)) >= 4 and lev(a, b) <= 2)
 
 
-SENT = set(".:?!")
 CLOSE = set(".,;:?!»)]")
+OPEN = set("«„“‚‘([")
 
 
 def regap(g, pp):
     """VN's gap g between two words, with the print's punctuation pp in place of VN's own;
     VN's markup is kept: italics or bold closing the word before (at g's head), its inline
     notes, and italics or bold opening the next word (at g's tail).  A gap with VN's paragraph
-    break is not rewritten (None): the printed lines can't show where a paragraph ends."""
-    notes_ = "".join(re.findall(r"\^\[[^\]]*\]", g))
-    g = re.sub(r"\^\[[^\]]*\]", "", g)
-    head = re.match(r"[*_]*", g).group()
-    tail = re.search(r"[*_]*$", g[len(head):]).group()
+    break is not rewritten (None): the printed lines can't show where a paragraph ends.
+    VN's notes and markup keep their places: the print's closing marks go where VN's
+    first closing mark stood (with none, after any markup that opens the gap: VN writes
+    "word*." more often than "word.*"), its opening marks where VN's first opening mark
+    stood (with none, just after the space).  Nor is a gap rewritten whose place for a mark
+    is a guess: no space in VN's gap, or a dash or hyphen in the print's."""
     if "\n" in g:
         return None    # a paragraph break: printed lines don't show one, so the print can't settle it
-    para = False
-    vq = [c for c in g if c in "«»„“”‚‘’"]       # VN's own quotation marks, in VN's style
+    items = re.findall(r"\^\[[^\]]*\]|.", g, re.S)       # a note is one item
+    vq = [c for c in items if c in "«»„“”‚‘’"]       # VN's own quotation marks, in VN's style
     if len(vq) != pp.count('"'):
         return None
     pp = "".join(vq.pop(0) if c == '"' else c for c in pp)
-    close = "".join(c for c in pp if c in CLOSE or c in "”’")
-    open_ = "".join(c for c in pp if c not in CLOSE and c not in "”’")
-    ws = "\n\n" if para and set(close) & SENT else " "
-    return head + notes_ + close + ws + open_ + tail
+    shut = CLOSE | set("”’")
+    if any(c not in shut and c not in OPEN for c in pp):
+        return None
+    sp = [i for i, c in enumerate(items) if c.isspace()]
+    if not sp:
+        return None
+    left, mid, right = items[:sp[0]], items[sp[0]:sp[-1] + 1], items[sp[-1] + 1:]
+    mark = lambda c: len(c) > 1 or not punct(c)       # a note, markup, or nothing VN counts as a mark
+
+    def place(side, marks, at_default):
+        kept = [c for c in side if mark(c)]
+        first = next((i for i, c in enumerate(side) if not mark(c)), None)
+        at = sum(1 for c in side[:first] if mark(c)) if first is not None else at_default(kept)
+        return "".join(kept[:at]) + marks + "".join(kept[at:])
+
+    new_left = place(left, "".join(c for c in pp if c in shut),
+                     lambda kept: next((i for i, c in enumerate(kept) if c not in "*_"), len(kept)))
+    return new_left + "".join(c for c in mid if mark(c)) + \
+        place(right, "".join(c for c in pp if c not in shut), lambda kept: 0)
 
 
 def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
@@ -1568,6 +1590,8 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
     for r in rows:
         e = r.get("edit")
         if not e:
+            r["review"] = r.get("review") or "round trip: the row has no edit to check"
+            stats["round trip: held, no edit"] += 1
             continue
         T = all_lines[r["tome"]]
         seen = r.get("_seen") or {}
@@ -1585,28 +1609,40 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
         pt = tokens(vnconv(ptext))
         sid, o0, o1, new = e
         text = vn_by_tome[r["tome"]].sections[sid]["text"]
-        w = window_after_edit(text, o0, o1, new, by_sec[(r["tome"], sid)])
+        others = list(by_sec[(r["tome"], sid)])
+        others.remove((o0, o1, new))
+        if any(x[0] < o1 and o0 < x[1] or o0 < x[0] == x[1] < o1 or x[0] < o0 == o1 < x[1] or x[:2] == (o0, o1)
+               for x in others):
+            # the window would be built from stale offsets; find_replace marks one of them anyway
+            r["review"] = r.get("review") or "round trip: overlaps another edit in its section"
+            stats["round trip: held, overlaps another edit"] += 1
+            continue
+        w, ew = window_after_edit(text, o0, o1, new, by_sec[(r["tome"], sid)])
         def find(pt):
             """Where the window's words stand in the print: {k: the print's punctuation after
             window word k}, for every k but the last.  The words beside the edit may be a
-            letter or two off; the edit's own words may not.  Where the print text ends
-            inside the window (the word beside the edit on a line not read here), the part
-            it has.  The match whose punctuation agrees most wins."""
+            letter or two off; the edit's own words (ew) may not, and must all be in the
+            match, with at least one word beside them, so a deletion is checked on its two
+            neighbours standing together.  The print text may start just after the word
+            before (that line not read here) or end just before the word after.  A match of
+            the whole window beats a part; then the one whose punctuation agrees most."""
             best, n = None, len(w)
             for off in (0, 1):                      # off 1: the print text starts after the word before
-                for i in range(len(pt)):
+                if off and 0 in ew:
+                    continue
+                for i in range(1 if off else len(pt)):
                     seg = pt[i:i + n - off]
-                    if len(seg) < n - off - 1 or len(seg) < 1:
+                    if not seg or len(seg) < n - off - (0 if n - 1 in ew else 1):
                         continue
                     pairs = list(zip(range(off, off + len(seg)), seg))
-                    if pairs[-1][0] < n - 2:            # the edit's own words must all be there
+                    if not ew <= {k for k, _ in pairs} or len(pairs) < min(2, n):
                         continue
-                    if not all(near(w[k][0], t[0]) if k in (0, n - 1) else w[k][0] == t[0] for k, t in pairs):
+                    if not all(w[k][0] == t[0] if k in ew else near(w[k][0], t[0]) for k, t in pairs):
                         continue
                     pp = {k: t[1] for k, t in pairs if k < n - 1 and (k, t) != pairs[-1] or k < n - 1 and i + len(seg) < len(pt)}
-                    agree = sum(pp[k] == w[k][1] for k in pp)
-                    if best is None or agree > best[0]:
-                        best = (agree, pp)
+                    score = (not off and len(seg) == n, sum(pp[k] == w[k][1] for k in pp))
+                    if best is None or score > best[0]:
+                        best = (score, pp)
             return best[1] if best else None
         hit = find(pt)
         if hit is not None and all(hit[k] == w[k][1] for k in hit):

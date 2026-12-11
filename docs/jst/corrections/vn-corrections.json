@@ -3583,15 +3583,6 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
-  "section_id": 10976,
-  "find": "se habentibus, sed",
-  "replace": "se contrahentibus, sed",
-  "print_location": "t1 p. 386 (pdf p. 429), left column, line 31",
-  "basis": "machine: kraken and Opus against VN, after the ink check (not spot-checked)",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 10978,
   "find": "est natura, sed",
   "replace": "est naturae, sed",
@@ -5019,15 +5010,6 @@
   "replace": "significat determinate primam substantiam,",
   "print_location": "t1 p. 530 (pdf p. 573), left column, line 31",
   "basis": "John, ruled against the print",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
-  "section_id": 11015,
-  "find": "istas proprietates conveniat",
-  "replace": "istas proprietas conveniat",
-  "print_location": "t1 p. 530 (pdf p. 573), right column, line 17",
-  "basis": "machine: kraken and Opus against VN, after the ink check (not spot-checked)",
   "status": ""
  },
  {
@@ -8453,15 +8435,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
   "section_id": 11233,
-  "find": "D. Thomas lect. 41.^[Le",
-  "replace": "D. Thomas Poster. lect. 41.^[Le",
-  "print_location": "t1 p. 825 (pdf p. 868), left column, line 21",
-  "basis": "machine: three readers against VN, spot-checked",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
-  "section_id": 11233,
   "find": "et Metaphysica invenitur derelictio",
   "replace": "et Metaphysica et Theologia invenitur derelictio",
   "print_location": "t1 p. 825 (pdf p. 868), right column, line 7",
@@ -9177,15 +9150,6 @@
   "replace": "causas intrinsecas seu",
   "print_location": "t2 p. 41 (pdf p. 61), left column, line 12",
   "basis": "machine: three readers against VN, spot-checked",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 11275,
-  "find": "PRIMAE DIFFICULTATI. Principia rerum",
-  "replace": "PRIMAE DIFFICULTATI: Principia rerum",
-  "print_location": "t2 p. 44 (pdf p. 64), left column, line 1",
-  "basis": "John, ruled against the print",
   "status": ""
  },
  {
@@ -10631,15 +10595,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11340,
-  "find": "3.\n\n**NIHILMINUS DICENDUM",
-  "replace": "3.\n\n**NIHILOMINUS DICENDUM",
-  "print_location": "t2 p. 177 (pdf p. 197), left column, line 8",
-  "basis": "John, ruled against the print",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 11340,
   "find": "Toletus,^[2. Phys. q.",
   "replace": "Toletus,^[2. 2. Phys. q.",
   "print_location": "t2 p. 179 (pdf p. 199), left column, footnote line 4",
@@ -11284,15 +11239,6 @@
   "print_location": "t2 p. 225 (pdf p. 245), right column, line 4",
   "basis": "John, ruled against the print",
   "status": "check: includes kraken's reading of a line John did not rule (efficientis)"
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 11350,
-  "find": "1.\n\nNIHILMINUS DICENDUM",
-  "replace": "1.\n\nNIHILOMINUS DICENDUM",
-  "print_location": "t2 p. 226 (pdf p. 246), left column, line 45",
-  "basis": "machine: three readers against VN, spot-checked",
-  "status": ""
  },
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
@@ -12161,15 +12107,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11501,
-  "find": "§ *Ea dictis*,",
-  "replace": "§ *Ex dictis*,",
-  "print_location": "t2 p. 310 (pdf p. 330), left column, line 19",
-  "basis": "John, ruled against the print",
-  "status": "check: VN's note or italics inside the span; hand fix: John's ruling; the row took the gutter number and § with it"
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 11501,
   "find": "et propior perfectio",
   "replace": "et proprior perfectio",
   "print_location": "t2 p. 310 (pdf p. 330), right column, line 22",
@@ -12975,15 +12912,6 @@
   "replace": "aliud a loco,",
   "print_location": "t2 p. 352 (pdf p. 372), left column, line 36",
   "basis": "machine: three readers against VN, spot-checked",
-  "status": ""
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 11512,
-  "find": "punctum 1.] Rubius^[4.",
-  "replace": "punctum 4.] Rubius^[4.",
-  "print_location": "t2 p. 354 (pdf p. 374), left column, footnote line 6",
-  "basis": "machine: footnotes, ink check, kraken and Opus against VN (not spot-checked)",
   "status": ""
  },
  {
@@ -15851,15 +15779,6 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
   "section_id": 11858,
-  "find": "thomisticae adhaeret.\n\n**QUANTUM",
-  "replace": "thomisticae sit sive totalis, unaquaeque suo modo. In quo consequenter fundatur causam vitalem in supernaturalibus actibus, qui excedunt propriam virtutem, agere instrumentaliter.\n\n**QUANTUM",
-  "print_location": "t2 p. 514 (pdf p. 534), right column, lines 10–12",
-  "basis": "John, ruled against the print",
-  "status": "check: includes kraken's reading of a line John did not rule (sit sive totalis unaquæque suo modo In quo consequenter fundatur)"
- },
- {
-  "file": "cursus-philosophicus-thomisticus-prima-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 11858,
   "find": "agendum, elevare vero",
   "replace": "agendum, elevari vero",
   "print_location": "t2 p. 515 (pdf p. 535), left column, line 7",
@@ -17215,15 +17134,6 @@
   "print_location": "t2 p. 651 (pdf p. 676), right column, line 10",
   "basis": "machine: three readers against VN, spot-checked",
   "status": "check: punctuation also differs (radietur», / radicetur)"
- },
- {
-  "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
-  "section_id": 12618,
-  "find": "2.\n\nRespondeatur unionem",
-  "replace": "2.\n\nRespondetur unionem",
-  "print_location": "t2 p. 652 (pdf p. 677), left column, line 44",
-  "basis": "machine: three readers against VN, spot-checked",
-  "status": ""
  },
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",

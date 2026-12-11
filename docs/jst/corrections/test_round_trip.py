@@ -1,0 +1,128 @@
+"""Tests for build_ledger's round trip (round_trip, regap, find_replace) and column_page's
+align_column, one per fault found in Grok's review of 12-10 (docs/jst/audit/
+code-review-grok-2026-12-10-roundtrip.md) and in the tome 1 line check.
+
+    uv run -q --with pillow python -I docs/jst/corrections/test_round_trip.py   -> "selftest ok"
+"""
+import collections, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path[:0] = [str(HERE), str(HERE.parent / "compare"), str(HERE.parent / "review")]
+import build_ledger as B  # noqa: E402
+
+
+class Sec:
+    def __init__(self, texts):
+        self.sections = {sid: {"text": t} for sid, t in texts.items()}
+
+
+def trip(text, edits, print_lines):
+    """round_trip on one section ("s") and one run of printed lines; returns the rows."""
+    lines = [{"id": f"t1-p0001-L-{i:02d}", "ocr": ln.split()} for i, ln in enumerate(print_lines)]
+    rows = [{"tome": "t1", "edit": None if e is None else ("s", *e), "lines": [lines[0]["id"]]} for e in edits]
+    B.round_trip(rows, {"t1": Sec({"s": text})}, {"t1": lines}, {}, collections.Counter())
+    return rows
+
+
+fails = []
+
+
+def check(name, ok):
+    if not ok:
+        fails.append(name)
+
+
+# 1. a deletion passed when the word after it occurred anywhere in the excerpt
+r, = trip("homo est animal", [(5, 9, "")], ["homo est animal sed animal"])
+check("1 deletion checked against the print", r.get("review"))
+
+# 2. a later copy of the edit's words ("sit. animal") beat the true place ("homo sit animal")
+r, = trip("homo, est. animal", [(6, 9, "sit")], ["homo sit animal xxx sit. animal"])
+check("2 full window wins", not r.get("review") and r["edit"][3] == " sit ")
+
+# 3a. the edit's own first word (no word before it) was matched a letter or two off
+r, = trip("canis latrat", [(0, 5, "felis")], ["feris latrat"])
+check("3a edit word exact at the window's start", r.get("review"))
+# 3b. with no word after the edit, a match on the word before alone, at the excerpt's end, passed
+r, = trip("homo est canis", [(9, 14, "felis")], ["homo canis est"])
+check("3b edit word must be in the match", r.get("review"))
+# the fixes must not hold a right row: the edit is in the print, word before and after too
+r, = trip("homo est canis latrat", [(9, 14, "felis")], ["homo est felis latrat"])
+check("3c right row passes", not r.get("review"))
+# the print starting just after the word before (that line unread) is still allowed
+r, = trip("homo est canis latrat", [(9, 14, "felis")], ["felis latrat bene"])
+check("3d print starts after the word before", not r.get("review"))
+
+# 4. regap keeps VN's markup where VN had it
+check("4a note after the stop stays after it", B.regap(".^[n] ", ";") == ";^[n] ")
+check("4b note before the stop stays before it", B.regap("^[n]. ", ";") == "^[n]; ")
+check("4c italics closing after the stop kept", B.regap(".* ", ";") == ";* ")
+check("4d italics closing before the stop kept", B.regap("*. ", ";") == "*; ")
+check("4e a note past the space keeps its place", B.regap(". ^[De anima 2] ", ";") == "; ^[De anima 2] ")
+check("4f a dash or hyphen is not placed by guess", B.regap(" ", "-") is None)
+check("4g no space in VN's gap: not rewritten", B.regap(".", ";") is None)
+check("4h plain comma", B.regap(" ", ",") == ", ")
+check("4i stop removed", B.regap(", ", "") == " ")
+check("4j closing quote and stop", B.regap("» ", '".') == "». ")
+check("4k paragraph break", B.regap(".\n\n", ";") is None)
+check("4l opening quote kept", B.regap(", «", '"') == " «")
+
+# 5. overlapping edits in one section are held, not applied with stale offsets
+rs = trip("aa bb cc dd ee", [(3, 8, "BB"), (6, 8, "CCCC")], ["aa BB dd ee"])
+check("5 overlapping edits held", all(r.get("review") for r in rs))
+
+# 9. a row with no edit is held, not exported unexamined
+rs = trip("homo est animal", [None, (5, 8, "sit")], ["homo sit animal"])
+check("9 row with no edit held", rs[0].get("review") and not rs[1].get("review"))
+
+
+# align_column (column_page.py)
+import column_page as CP  # noqa: E402
+
+
+class VNcol:
+    """VN for align_column: one section, one token per word."""
+    def __init__(self, text):
+        import re
+        self.sections = {"s": {"text": text}}
+        ms = list(re.finditer(r"\S+", text))
+        self.toks = [(None, "s", m.start(), m.end()) for m in ms]
+        self.vt2tok = {i: i for i in range(len(ms))}
+
+
+def col(text, print_lines, toks=None, head="", tail=""):
+    vn = VNcol(text)
+    toks = list(range(len(vn.toks))) if toks is None else toks
+    cl = [{"id": f"x-{i}", "toks": toks if i == 0 else [], "ocr": ln.split()} for i, ln in enumerate(print_lines)]
+    by_line, _ = CP.align_column(vn, cl, [], {}, head, tail)
+    return {k: [w for w, _, _ in v] for k, v in by_line.items()}
+
+
+# 7a. a word after the previous column's broken word went to line -1 and vanished
+got = col("instrumentis OMISSA nova", ["mentis nova"], head="instru-")
+check("7a no word on line -1", -1 not in got or got[-1] == ["instru-"])
+check("7a OMISSA shown", "OMISSA" in got.get(0, []))
+# 7b. an unmatched last word that is no padding word stays
+got = col("alpha beta", ["alpha"])
+check("7b real edge word kept", got.get(0) == ["alpha", "beta"])
+# the padding word at each end is still dropped
+got = col("zeta alpha beta eta", ["alpha beta"], toks=[1, 2])
+check("7c padding words dropped", got.get(0) == ["alpha", "beta"])
+
+# 8. æ is one letter in both counts of the split
+got = col("præter vadit", ["præ-", "ter vadit"])
+check("8a split counts æ alike", got.get(0) == ["præ-"] and got.get(1) == ["ter", "vadit"])
+got = col("praeter vadit", ["præ-", "ter vadit"])
+check("8b VN's ae against the print's æ", got.get(0) == ["prae-"] and got.get(1) == ["ter", "vadit"])
+
+# 10. a printed line kraken read as empty: a line-end hyphen is not joined across it
+# (t1 pdf p. 50 R 36-38: "com-" / [ponit., unread] / "An vero")
+# (print_units joins across it on purpose: repair_splits case 2 mends the join for the ledger)
+got = col("sed componit. An vero", ["sed com-", "", "An vero"])
+check("10 align_column: no join across an empty line", got.get(2) == ["An", "vero"])
+
+if fails:
+    print("FAIL:", *fails, sep="\n  ")
+    sys.exit(1)
+print("selftest ok")

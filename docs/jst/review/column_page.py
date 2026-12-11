@@ -104,23 +104,28 @@ def align_column(vn, cl, edits, rt, head="", tail=""):
     a, b = spans[first]
     m = list(re.finditer(r"\S+", t0[:a]))
     spans[first] = (m[-1].start() if m else a, b)
+    # how many of our words that extra stretch makes (none at a section's edge; a note makes none)
+    pad_first = len(words(t0[m[-1].start():a], [""] * (a - m[-1].start()))) if m else 0
     t1 = vn.sections[last_]["text"]
     a, b = spans[last_]
     m = re.search(r"\S+", t1[b:])
     spans[last_] = (a, b + m.end() if m else b)
+    pad_last = len(words(t1[b:b + m.end()], [""] * m.end())) if m else 0
     ours = []
     for sid, (a, b) in spans.items():
         s, tag = corrected(vn, sid, a, b, edits)
         ours += words(s, tag)
     # the print's words, line by line; a word the print breaks at a line's end is one word
-    # here, and remembers where it breaks ("instru-" + "mentis": cut after 6 letters)
+    # here, and remembers where it breaks ("instru-" + "mentis": cut after 6 letters).  Only
+    # the next line holds the rest: a line no reader read (kraken's "" for "ponit." on t1
+    # pdf p. 50 R 37) leaves the half as it stands, not joined to the line after
     pw = []      # (word, line of its first part, letters in the first part or None, line of the rest)
     if head.endswith("-"):
         pw.append((head, -1, None, None))      # the previous column's half: shown there, not here
     for li, ln in enumerate(cl):
         ws = rt[ln["id"]].split() if ln["id"] in rt else list(ln["ocr"])
         for w in ws:
-            if pw and pw[-1][0].endswith("-") and pw[-1][2] is None and pw[-1][1] < li:
+            if pw and pw[-1][0].endswith("-") and pw[-1][2] is None and pw[-1][1] == li - 1:
                 h, hl, _, _ = pw[-1]
                 pw[-1] = (h[:-1] + w, hl, letters(h[:-1]), li)
             else:
@@ -137,27 +142,33 @@ def align_column(vn, cl, edits, rt, head="", tail=""):
             line_of[blk.a + d], matched[blk.a + d], cut[blk.a + d], rest[blk.a + d] = x[1], True, x[2], x[3]
     # the extra word at each end, where it matches nothing here, is the neighbour's
     drop = set()
-    if ours and not matched[0]:
+    if pad_first and ours and not matched[0]:
         drop.add(0)
-    if ours and not matched[-1]:
+    if pad_last and ours and not matched[-1]:
         drop.add(len(ours) - 1)
+    # an unmatched word goes on the line of the word before it (after a broken word, the
+    # line of its rest), never on the neighbouring column's (-1, len(cl))
     last = 0
     for i in range(len(ours)):
         if line_of[i] is None:
             line_of[i] = last
-        last = line_of[i]
+        last = min(max(rest[i] if cut[i] else line_of[i], 0), len(cl) - 1)
     by_line = collections.defaultdict(list)
     for i, (w, st) in enumerate(ours):
         if i in drop:
             continue
         if cut[i]:
             # our word broken where the print breaks it: the first part on this line, the rest on the next
-            n, at = 0, len(w)
+            # letters counted as cut counts them (letters(): æ is a and e)
+            n, at = 0, None
             for j, c in enumerate(w):
-                n += c.isalpha()
-                if n == cut[i]:
-                    at = j + 1
+                n += letters(c)
+                if n >= cut[i]:
+                    at = j + 1 if n == cut[i] else None
                     break
+            if at is None or at >= len(w):
+                by_line[line_of[i] if line_of[i] >= 0 else rest[i]].append((w, st, matched[i]))
+                continue
             by_line[line_of[i]].append((w[:at] + "-", st, matched[i]))
             by_line[rest[i]].append((w[at:], st, matched[i]))
         else:
