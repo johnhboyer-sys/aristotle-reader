@@ -1580,6 +1580,8 @@ def regap(g, pp):
             for i, m in zip(slots, marks):
                 side[i] = m
             return "".join(side)
+        if len(slots) > 1 and any(not c.isspace() for c in side[slots[0] + 1:slots[-1]] if mark(c)):
+            return None                           # a note or markup between VN's marks: which side is a guess
         kept = [c for c in side if mark(c)]
         first = next((i for i, c in enumerate(side) if not mark(c)), None)
         at = sum(1 for c in side[:first] if mark(c)) if first is not None else at_default(kept)
@@ -1587,8 +1589,10 @@ def regap(g, pp):
 
     new_left = place(left, "".join(c for c in pp if c in shut),
                      lambda kept: next((i for i, c in enumerate(kept) if c not in "*_"), len(kept)))
-    return new_left + "".join(c for c in mid if mark(c)) + \
-        place(right, "".join(c for c in pp if c not in shut), lambda kept: 0)
+    new_right = place(right, "".join(c for c in pp if c not in shut), lambda kept: 0)
+    if new_left is None or new_right is None:
+        return None
+    return new_left + "".join(c for c in mid if mark(c)) + new_right
 
 
 def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
@@ -1653,11 +1657,19 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
             after the word before (that line not read here) or end just before the word
             after.  Where the window stands in more than one place and the places' punctuation
             differs, the place is not known: no match."""
-            return matches(w, ew, sides, pt)
-        def matches(w, ew, sides, pt):
+            c = candidates(w, ew, sides, pt)
+            if not c or any(x[k] != y[k] for x in c for y in c for k in x.keys() & y.keys()):
+                return None
+            # a mark only some places show (a place cut off at the excerpt's edge lacks it)
+            # may confirm VN's own, never change it
+            hit = {k: v for x in c for k, v in x.items()}
+            if any(hit[k] != w[k][1] for k in hit if not all(k in x for x in c)):
+                return None
+            return hit
+        def candidates(w, ew, sides, pt):
             found, n = [], len(w)
             if not ew and not all(sides):
-                return None                         # a deletion is placed by both its neighbours
+                return []                           # a deletion is placed by both its neighbours
             for off in (0, 1):                      # off 1: the print text starts after the word before
                 if off and (0 in ew or not ew):
                     continue
@@ -1671,11 +1683,9 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
                     if not all(w[k][0] == t[0] if k in ew else near(w[k][0], t[0]) for k, t in pairs):
                         continue
                     found.append({k: t[1] for k, t in pairs if k < n - 1 and (k, t) != pairs[-1] or k < n - 1 and i + len(seg) < len(pt)})
-            if any(x[k] != y[k] for x in found for y in found for k in x.keys() & y.keys()):
-                return None
-            return max(found, key=len) if found else None
+            return found
         hit = find(pt)
-        if hit is not None and not ew and ew_old and matches(w_old, ew_old, sides_old, pt) is not None:
+        if hit is not None and not ew and ew_old and candidates(w_old, ew_old, sides_old, pt):
             r["review"] = r.get("review") or "round trip: the print also reads as VN did here: " + \
                 " ".join(k + p for k, p in w_old) + " | print: " + ptext[:300]
             stats["round trip: held, the print also reads as VN"] += 1
@@ -1700,7 +1710,8 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
                 lo, hi = prev[-1].end(), nxt[0].start()
                 if not any(x != (o0, o1, new) and x[0] < hi and x[1] > lo for x in by_sec[(r["tome"], sid)]):
                     mid = text[lo:o0] + new + text[o1:hi]
-                    mu = list(UNIT.finditer(mid))
+                    # its words found with the same mask: a note stays inside its gap
+                    mu = list(UNIT.finditer(masked[lo:o0] + new + masked[o1:hi]))
                     gaps = [mid[:mu[0].start()] if mu else mid] + [mid[mu[k].end():mu[k + 1].start()] for k in range(len(mu) - 1)] \
                         + ([mid[mu[-1].end():]] if mu else [])
                     if len(gaps) == len(w) - 1:

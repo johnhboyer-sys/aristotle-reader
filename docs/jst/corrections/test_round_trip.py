@@ -98,6 +98,22 @@ check("G5 word after a glued suffix checked", r.get("review"))
 r, = trip("homoque est", [(0, 4, "feli")], ["felique est"])
 check("G5 right glued edit passes", not r.get("review"))
 
+# Grok's third review (code-review-grok-2026-12-10-fixes2.md)
+# T1. a note between two marks, the print with another number of marks: no guess
+check("T1 note between marks, counts differ", B.regap(".^[n]» ", '"') is None)
+r, = trip("xx homo.^[*]; animal", [(3, 7, "vir")], ["xx vir, animal"])
+check("T1 stop does not cross the note", r.get("review") or ";" in r["edit"][3].split("^[*]")[1])
+# T2. two places whose maps differ only by a key one lacks: no match
+r, = trip("homo, est animal", [(6, 9, "sit")], ["homo, sit. animal xxx homo, sit"])
+check("T2 longer map does not win", r.get("review"))
+# T3. a deletion whose old reading stands twice, with different stops, is still held
+r, = trip("homo est animal", [(5, 9, "")], ["homo est animal sed homo est. animal homo animal"])
+check("T3 deletion held when the print reads as VN twice", r.get("review"))
+# T6. a note between the edit and its neighbour stays in the gap; the stop is taken
+r, = trip("xx ^[De anima 2] homo, animal", [(17, 21, "vir")], ["xx vir animal"])
+check("T6 punctuation fix keeps the note", not r.get("review") and "^[De anima 2]" in r["edit"][3]
+      and r["edit"][3].rstrip().endswith("vir"))
+
 # 9. a row with no edit is held, not exported unexamined
 rs = trip("homo est animal", [None, (5, 8, "sit")], ["homo sit animal"])
 check("9 row with no edit held", rs[0].get("review") and not rs[1].get("review"))
