@@ -2,6 +2,12 @@
 
 Track: Greek ↔ English word hover for the reader and search pages, and the word-level alignment it needs. The work lives in `docs/mockups/2026-11-18-word-hover/`. **Read `PROCESS.md` there first.** It explains the method, John's rulings, and how the review page works.
 
+## Fable corpus run (2026-12-11, in progress)
+
+- **Pilot** (SITE-PLAN.md, "Fable pilot"): Fable 5.2 ties Opus on NE I.5 by the scores; John's own verdicts on the differing units, Fable 35, Opus 17. John (2026-12-11): "let's do fable ... the whole corpus that opus hasn't done", "every translation", natural philosophy first, then the Metaphysics; later "Bump it up" (ten workers at once).
+- **Run**: `production/fable/` on branch `claude/fable-hover-pilot`. `prep.py` cut 2,627 chapters into 4,577 v6 prompts from the live book files fetched 2026-12-11 (sha256 in `src-2026-12-11.sha256`; cuts and prompts gitignored, rebuild with `prep.py <src dir>`). Workers are Fable 5.2 subagents (`WORKER.md`), 6–9 prompts each; `claim.sh <tag>` claims the next stems in `next.py`'s order and prints the worker's message; `commit.sh` commits and pushes every output that validates. Outputs `out/<stem>-pK-fable.json` are tracked. After an interruption run `python3 -I next.py --reset` (keeps only finished stems as claimed).
+- Pace: about 70 s a prompt per worker.
+
 ## State (2026-12-05)
 
 - **Production standard** (John, 2026-11-23): prompt v6 (`test-i3/prompt_v6.py`), run by Opus and by Codex (GPT-6.1-Sol, effort medium); a unit's Literal English is the words both give; Loose, Supplied, and units from Opus (`production/merge.py`). John (2026-12-03): stay with Codex, not Grok, as the second model, even though Codex's five-hour window stops it after about 25 prompts. The standard's numbers were measured on 6.1; see the 6.2 test below before Codex starts any other work.
