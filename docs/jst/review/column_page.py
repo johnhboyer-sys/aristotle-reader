@@ -102,19 +102,25 @@ def align_column(vn, cl, edits, rt, head="", tail=""):
     first, last_ = sids[0], sids[-1]
     t0 = vn.sections[first]["text"]
     a, b = spans[first]
+    core = dict(spans)
     m = list(re.finditer(r"\S+", t0[:a]))
     spans[first] = (m[-1].start() if m else a, b)
-    # how many of our words that extra stretch makes (none at a section's edge; a note makes none)
-    pad_first = len(words(t0[m[-1].start():a], [""] * (a - m[-1].start()))) if m else 0
     t1 = vn.sections[last_]["text"]
     a, b = spans[last_]
     m = re.search(r"\S+", t1[b:])
     spans[last_] = (a, b + m.end() if m else b)
-    pad_last = len(words(t1[b:b + m.end()], [""] * m.end())) if m else 0
-    ours = []
-    for sid, (a, b) in spans.items():
-        s, tag = corrected(vn, sid, a, b, edits)
-        ours += words(s, tag)
+
+    def ours_of(sp):
+        out = []
+        for sid, (a, b) in sp.items():
+            s, tag = corrected(vn, sid, a, b, edits)
+            out += words(s, tag)
+        return out
+    ours = ours_of(spans)
+    # how many of our words each extra stretch makes, counted on the whole span (a stretch
+    # that cuts through a note makes none, or takes one away)
+    pad_first = max(len(ours) - len(ours_of({**spans, first: (core[first][0], spans[first][1])})), 0)
+    pad_last = max(len(ours) - len(ours_of({**spans, last_: (spans[last_][0], core[last_][1])})), 0)
     # the print's words, line by line; a word the print breaks at a line's end is one word
     # here, and remembers where it breaks ("instru-" + "mentis": cut after 6 letters).  Only
     # the next line holds the rest: a line no reader read (kraken's "" for "ponit." on t1

@@ -70,7 +70,33 @@ check("4l opening quote kept", B.regap(", «", '"') == " «")
 
 # 5. overlapping edits in one section are held, not applied with stale offsets
 rs = trip("aa bb cc dd ee", [(3, 8, "BB"), (6, 8, "CCCC")], ["aa BB dd ee"])
-check("5 overlapping edits held", all(r.get("review") for r in rs))
+check("5 overlapping edits held", all("overlaps" in (r.get("review") or "") for r in rs))
+
+# Grok's second review (code-review-grok-2026-12-10-fixes.md)
+# G1. the widen's "word after" was inside a note: regap dropped "^[" and the note's text spilled
+r, = trip("xx homo ^[De anima 2]. animal", [(3, 7, "vir")], ["xx vir; animal"])
+check("G1 a note's opening is never cut", r.get("review") or r["edit"][3].count("^[") == r["edit"][3].count("]"))
+check("G1 regap refuses an unclosed note", B.regap(" ^[", ";") is None)
+# G2. two places in the excerpt with different punctuation: the row is held, not decided by score
+r, = trip("homo, est. animal", [(6, 9, "sit")], ["sit. animal xxx homo sit animal"])
+check("G2 ambiguous place held", r.get("review"))
+r, = trip("homo, est. animal", [(6, 9, "sit")], ["homo sit animal xxx homo sit. animal"])
+check("G2 ambiguous place held (2)", r.get("review"))
+# G3. a mark between two spaces, and a note between two marks
+check("G3 spaced dash: not a guess", B.regap(" - ", ",") is None)
+check("G3 note between stop and quote, new stop", B.regap(".^[n]» ", ';"') == ";^[n]» ")
+# G4. a deletion with one neighbour, or whose neighbours meet again later, is not taken
+r, = trip("est animal sed", [(0, 4, "")], ["est animal sed"])
+check("G4 deletion at a section's start, word still printed", r.get("review"))
+r, = trip("homo est animal", [(5, 9, "")], ["homo est animal sed homo animal"])
+check("G4 deletion passing on a chance pair", r.get("review"))
+r, = trip("ille homo est animal bonum", [(10, 14, "")], ["ille homo animal bonum"])
+check("G4 a right deletion passes", not r.get("review"))
+# G5. an edit glued to a suffix: the word after it is still checked
+r, = trip("homoque est", [(0, 4, "feli")], ["felique sed"])
+check("G5 word after a glued suffix checked", r.get("review"))
+r, = trip("homoque est", [(0, 4, "feli")], ["felique est"])
+check("G5 right glued edit passes", not r.get("review"))
 
 # 9. a row with no edit is held, not exported unexamined
 rs = trip("homo est animal", [None, (5, 8, "sit")], ["homo sit animal"])
@@ -109,6 +135,10 @@ check("7b real edge word kept", got.get(0) == ["alpha", "beta"])
 # the padding word at each end is still dropped
 got = col("zeta alpha beta eta", ["alpha beta"], toks=[1, 2])
 check("7c padding words dropped", got.get(0) == ["alpha", "beta"])
+
+# G6. padding cut through a note: the real edge word stays
+got = col("alpha ^[hello world] beta", ["ZZZZ"], toks=[2, 3])
+check("G6 padding inside a note", got.get(0) == ["beta"])
 
 # 8. æ is one letter in both counts of the split
 got = col("præter vadit", ["præ-", "ter vadit"])

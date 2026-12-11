@@ -1513,14 +1513,25 @@ def window_after_edit(text, o0, o1, new, others=()):
     t = t.replace("\x00", "").replace("\x01", ""); b -= 1
     before = list(UNIT.finditer(t[:a]))
     after = UNIT.search(t, b)
+    # a unit glued to the edit ("homo" + "que") is one word with it, the edit's; the
+    # neighbour is then the unit beyond it
+    if before and before[-1].end() == a and UNIT.match(t, a):
+        before = before[:-1] if len(before) > 1 else []
+        glued_lo = True
+    else:
+        glued_lo = False
+    if after and after.start() == b and b > 0 and UNIT.match(t, b - 1):
+        glued_hi, after = after, UNIT.search(t, after.end())
+    else:
+        glued_hi = None
     lo = before[-1].start() if before else a
-    hi = after.end() if after else b
+    if glued_lo and not before:
+        lo = list(UNIT.finditer(t[:a]))[-1].start()
+    hi = after.end() if after else (glued_hi.end() if glued_hi else b)
     w = tokens(vnconv(t[lo:hi]))
     w = w[:-1] + [(w[-1][0], "")] if w else w
-    # a neighbour glued to the edit ("homo" + "que") is one word with it: the edit's
-    nb_before = bool(before) and not (before[-1].end() == a and UNIT.match(t, a))
-    nb_after = bool(after) and not (after.start() == b and b > 0 and UNIT.match(t, b - 1))
-    return w, set(range(1 if nb_before else 0, len(w) - (1 if nb_after else 0)))
+    nb_before, nb_after = bool(before), bool(after)
+    return w, set(range(1 if nb_before else 0, len(w) - (1 if nb_after else 0))), (nb_before, nb_after)
 
 
 def near(a, b):
@@ -1545,6 +1556,8 @@ def regap(g, pp):
     if "\n" in g:
         return None    # a paragraph break: printed lines don't show one, so the print can't settle it
     items = re.findall(r"\^\[[^\]]*\]|.", g, re.S)       # a note is one item
+    if any(c in "^[]" for c in items):
+        return None    # part of a note: the gap runs into one
     vq = [c for c in items if c in "«»„“”‚‘’"]       # VN's own quotation marks, in VN's style
     if len(vq) != pp.count('"'):
         return None
@@ -1556,9 +1569,17 @@ def regap(g, pp):
     if not sp:
         return None
     left, mid, right = items[:sp[0]], items[sp[0]:sp[-1] + 1], items[sp[-1] + 1:]
-    mark = lambda c: len(c) > 1 or not punct(c)       # a note, markup, or nothing VN counts as a mark
+    mark = lambda c: len(c) > 1 or not punct(c)       # a note, markup, space, or nothing VN counts as a mark
+    if not all(mark(c) for c in mid):
+        return None    # a mark between two spaces (" - "): where the print's goes is a guess
 
     def place(side, marks, at_default):
+        slots = [i for i, c in enumerate(side) if not mark(c)]
+        if slots and len(slots) == len(marks):    # VN's marks, one for one: each takes its place
+            side = list(side)
+            for i, m in zip(slots, marks):
+                side[i] = m
+            return "".join(side)
         kept = [c for c in side if mark(c)]
         first = next((i for i, c in enumerate(side) if not mark(c)), None)
         at = sum(1 for c in side[:first] if mark(c)) if first is not None else at_default(kept)
@@ -1617,34 +1638,48 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
             r["review"] = r.get("review") or "round trip: overlaps another edit in its section"
             stats["round trip: held, overlaps another edit"] += 1
             continue
-        w, ew = window_after_edit(text, o0, o1, new, by_sec[(r["tome"], sid)])
+        w, ew, sides = window_after_edit(text, o0, o1, new, by_sec[(r["tome"], sid)])
+        # a deletion: where the print still reads as VN did (the deleted words between the same
+        # neighbours), the deletion contradicts it.  Only for deletions: an insertion's two
+        # neighbours often recur inside the inserted text ("componitur ex" + "simplicibus ... ex"),
+        # and the Latin repeats its phrases within a few lines ("ut dicitur in" ... "ut dicetur in")
+        w_old, ew_old, sides_old = window_after_edit(text, o0, o1, text[o0:o1], others)
         def find(pt):
             """Where the window's words stand in the print: {k: the print's punctuation after
             window word k}, for every k but the last.  The words beside the edit may be a
             letter or two off; the edit's own words (ew) may not, and must all be in the
             match, with at least one word beside them, so a deletion is checked on its two
-            neighbours standing together.  The print text may start just after the word
-            before (that line not read here) or end just before the word after.  A match of
-            the whole window beats a part; then the one whose punctuation agrees most."""
-            best, n = None, len(w)
+            neighbours standing together, one on each side.  The print text may start just
+            after the word before (that line not read here) or end just before the word
+            after.  Where the window stands in more than one place and the places' punctuation
+            differs, the place is not known: no match."""
+            return matches(w, ew, sides, pt)
+        def matches(w, ew, sides, pt):
+            found, n = [], len(w)
+            if not ew and not all(sides):
+                return None                         # a deletion is placed by both its neighbours
             for off in (0, 1):                      # off 1: the print text starts after the word before
-                if off and 0 in ew:
+                if off and (0 in ew or not ew):
                     continue
                 for i in range(1 if off else len(pt)):
                     seg = pt[i:i + n - off]
-                    if not seg or len(seg) < n - off - (0 if n - 1 in ew else 1):
+                    if not seg or len(seg) < n - off - (0 if n - 1 in ew or not ew else 1):
                         continue
                     pairs = list(zip(range(off, off + len(seg)), seg))
                     if not ew <= {k for k, _ in pairs} or len(pairs) < min(2, n):
                         continue
                     if not all(w[k][0] == t[0] if k in ew else near(w[k][0], t[0]) for k, t in pairs):
                         continue
-                    pp = {k: t[1] for k, t in pairs if k < n - 1 and (k, t) != pairs[-1] or k < n - 1 and i + len(seg) < len(pt)}
-                    score = (not off and len(seg) == n, sum(pp[k] == w[k][1] for k in pp))
-                    if best is None or score > best[0]:
-                        best = (score, pp)
-            return best[1] if best else None
+                    found.append({k: t[1] for k, t in pairs if k < n - 1 and (k, t) != pairs[-1] or k < n - 1 and i + len(seg) < len(pt)})
+            if any(x[k] != y[k] for x in found for y in found for k in x.keys() & y.keys()):
+                return None
+            return max(found, key=len) if found else None
         hit = find(pt)
+        if hit is not None and not ew and ew_old and matches(w_old, ew_old, sides_old, pt) is not None:
+            r["review"] = r.get("review") or "round trip: the print also reads as VN did here: " + \
+                " ".join(k + p for k, p in w_old) + " | print: " + ptext[:300]
+            stats["round trip: held, the print also reads as VN"] += 1
+            continue
         if hit is not None and all(hit[k] == w[k][1] for k in hit):
             continue
         if hit is not None and seen:
@@ -1656,7 +1691,9 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
         if hit is not None:
             # only the punctuation differs: widen the edit to the words beside it, in VN's own
             # text, when no other row's edit lies in that stretch
-            us = list(UNIT.finditer(text))
+            # words inside a note that does not hold the edit are not neighbours
+            masked = re.sub(r"\^\[[^\]]*\]", lambda m: m.group() if m.start() < o0 and o1 <= m.end() else " " * len(m.group()), text)
+            us = list(UNIT.finditer(masked))
             prev = [m for m in us if m.end() <= o0]
             nxt = [m for m in us if m.start() >= o1]
             if prev and nxt:
