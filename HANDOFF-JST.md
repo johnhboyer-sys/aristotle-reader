@@ -194,7 +194,13 @@ Five measures to cut John's card load, all committed (a340a0c67c, ed8f098262, f9
 
 ## Next
 
-In order. The aim is tome 1 perfect, line by line (goal 2), which also gives goal 1.
+In order. The aim is tome 1 perfect, line by line (goal 2), which also gives goal 1. The plan as John sees it: https://claude.ai/artifact/SZdeZGcBMCVeStkeLAiqt6 (source `docs/jst/plan/tome1-plan.html`; keep its counts current).
+
+0. **The 24 stretches of our text on no printed line** (`scan/work/line-status-t1-runs.jsonl`, 12-11 noon), sorted:
+   - Pages the build leaves out: t1 pdf p. 93 (516 words; the rotuli diagram, VN sets the figure as a list: the Lyceum edition needs the figure's layout) and p. 265 (486; a misbound leaf: the scan shows Reiser p. 233 where p. 223 belongs, VN fills it from Vivès). p. 223 is on print-check.md as a whole page for John to photograph.
+   - The Categories summaries (p. 518 R, four runs, 842 words; p. 681 L +u2, 89): John ruled 12-11 to follow the print's order. Our text needs VN's section 11000 cut and set where the print has it (pp. 517-518, 564-565). No mechanism moves text between sections yet: design it (a ledger "move" row?) before building.
+   - Headings with no line: pp. 245 R, 278 L, 284 R, 444 L, 517 R, 680 R (6-12 words each). Find why the line list lacks them (a full-width heading line cut at the gutter? read as a running head?).
+   - Column feet blla never boxed or merged away: p. 119 R +u1 (63), p. 164 R +u4 (15: "ut ex Augustino", merged into +u4 by merge()), p. 664 R 38 (48: blla's foot boxes start 1.7 spacings down, so the chain never starts), p. 715 R +u6 (16: a one-line blla miss), p. 681 R (the "3) Habere ..." list read as notes, 37 words), p. 204 L 0 (18), p. 713 L 14 (10), p. 717 L 45 (6). Rule-based fixes were tried and each let footnotes in (870e07e5ae, e7df745b6e). Proposal: a short hand list of boxes for these places, cut from the page image and read like the others (kraken, then an Opus cold read), so only a disagreement reaches a card.
 
 1. Make the line check place our text against the print across the whole tome (anchored alignment of the corrected VN text against all printed lines in reading order), not per column through `map_lines`'s token placement; then the 1,771 placement-only lines should fall away, and what remains is text. Then sort what is left: a second reader decides most (Tesseract's words in `cmp-kraken/lines-tesseract.jsonl`; Opus cold reads where they exist); kraken misread (VN right) / VN wrong / to John. Then the punctuation-only lines (2,947). Fold the empty-line rereads into the line build (compare_vn_ocr `--kraken`) at the same time.
 2. Close the open audit items (1, 3, 5, 7, 8 above) with a test each; put the 29 held rows, the `check:` rows, and the ~79 column-check candidates on review pages for John (crop from the page image, our text, the print's reading; tap VN right / print right / flag).
