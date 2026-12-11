@@ -1325,6 +1325,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
   "section_id": 9807,
+  "find": "copulae hypotheticae, scilicet",
+  "replace": "copulae hypotheticales, scilicet",
+  "print_location": "t1 p. 165 (pdf p. 207), left column, lines 20–21",
+  "basis": "John, ruled against the print",
+  "status": "check: print reading may be a misprint VN emended"
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-prima-pars-artis-logicae.la-en.json",
+  "section_id": 9807,
   "find": "vero hypotheticae est",
   "replace": "vero hypotheticalis est",
   "print_location": "t1 p. 165 (pdf p. 207), left column, line 34",
@@ -7188,6 +7197,15 @@
   "replace": "hoc secundum* non enervat",
   "print_location": "t1 p. 715 (pdf p. 758), right column, line 18",
   "basis": "machine: three readers against VN, spot-checked",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-artis-logicae.la-en.json",
+  "section_id": 11208,
+  "find": "rationem signi ad placitum",
+  "replace": "rationem signi entitative in hac divisione signi ad placitum",
+  "print_location": "t1 p. 715 (pdf p. 758), right column, line 35",
+  "basis": "John, ruled against the print",
   "status": ""
  },
  {
