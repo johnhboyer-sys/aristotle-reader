@@ -55,7 +55,13 @@ def main():
     john = CP.ruled_text()
     rt = {**reread, **john}
     recs, tally = [], collections.Counter()
-    text = lambda ln: rt[ln["id"]].split() if ln["id"] in rt else list(ln["ocr"])
+    raw = {}      # kraken's own lines, before the line build stripped gutter numbers
+    with open(CP.W / "read-ft2" / f"{tome}.jsonl", encoding="utf-8") as f:
+        for l in f:
+            r = json.loads(l)
+            raw[r["id"]] = r["text"].split()
+    text = lambda ln: (rt[ln["id"]].split() if ln["id"] in rt
+                       else T.edge_numbers(ln["col"], list(ln["ocr"]), raw.get(ln["id"], [])))
     keep = []
     for ln in lines:
         why = B.EXCLUDE_PAGES.get((tome, f"p{ln['page']:04d}"))

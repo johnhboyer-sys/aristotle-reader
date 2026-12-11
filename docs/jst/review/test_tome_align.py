@@ -82,6 +82,17 @@ U = L[:3] + [{"page": 1, "col": "L", "line": 2.1, "_y": None, "_h": None, "id": 
 got = [x["id"] for x in T.reading_order(U + R)]
 check("13 unboxed line stays", got[:5] == ["L0", "L1", "L2", "L2+u", "L3"] and got.index("R0") == 7)
 
+# a citation number at the gutter edge that the line build took for a margin number comes back;
+# a bare margin number does not
+check("14 citation number restored (L)", T.edge_numbers("L", ["q."], ["q.", "95."]) == ["q.", "95."])
+check("14b citation number restored (R)", T.edge_numbers("R", ["q.", "1."], ["23.", "q.", "1."]) == ["23.", "q.", "1."])
+check("14c margin number stays out", T.edge_numbers("L", ["hu-"], ["hu-", "10"]) == ["hu-"])
+check("14d other differences: line build kept", T.edge_numbers("L", ["a", "b"], ["a", "c", "95."]) == ["a", "b"])
+check("14e a note mark read as a number stays out", T.edge_numbers("L", ["dicetur"], ["dicetur", "1."]) == ["dicetur"])
+check("14f a citation after a citation word", T.edge_numbers("L", ["Aristoteles", "in"], ["Aristoteles", "in", "6."])
+      == ["Aristoteles", "in", "6."])
+check("14g a margin number fused to a citation stays out (R)", T.edge_numbers("R", ["Poster."], ["401.", "Poster."]) == ["Poster."])
+
 if fails:
     print("FAIL:", *fails, sep="\n  ")
     sys.exit(1)

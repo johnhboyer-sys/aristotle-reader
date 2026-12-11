@@ -145,3 +145,24 @@ def reading_order(lines):
         colrank = {"F": 0, "L": 1, "R": 2}
         out += sorted(pl, key=lambda l: (band[id(l)], colrank.get(l["col"], 3)))   # stable: line order kept
     return out
+
+
+def edge_numbers(col, words, raw):
+    """The line build's words for a printed line, with a citation number put back where its
+    gutter-number stripper (compare_vn_ocr.strip_gutter_numbers) took it: the reader's raw
+    line has one more word at the gutter edge (an L line's end, an R line's start), a number
+    with a period or comma ("q. 95.", t1 pdf p. 186 L 8).  Reiser's margin numbers are bare
+    ("10"); those stay out.  Any other difference: the line build's words stand."""
+    if col == "L" and len(raw) == len(words) + 1 and raw[:-1] == words and re.match(r"^\d{1,4}[.,]$", raw[-1]):
+        prev = raw[-2] if len(raw) > 1 else ""
+        # a citation follows a stop ("q. 95.") or a citation word ("in 6."); after a plain word
+        # it is a note mark kraken read as a number ("dicetur 1." for "dicetur.¹")
+        if prev[-1:] in ".,)" or prev.lower().strip(".,") in CITE:
+            return words + [raw[-1]]
+    if col == "R" and len(raw) == len(words) + 1 and raw[1:] == words and re.match(r"^\d{1,2}[.,]$", raw[0]):
+        return [raw[0]] + words      # three digits: a margin number fused to one ("401." for "40", "1.")
+    return words
+
+
+CITE = {"in", "ad", "et", "q", "art", "lect", "cap", "c", "n", "dist", "p", "disp", "sect", "tract", "lib", "l",
+        "num", "pag", "col", "v", "s", "d", "opusc", "quodl", "textu", "text"}
