@@ -1353,15 +1353,17 @@ describe('Reader level columns', () => {
     const computed = window.getComputedStyle.bind(window);
     vi.spyOn(window, 'getComputedStyle').mockImplementation((el, pseudo) => {
       const style = computed(el, pseudo);
-      if (el.matches('.greek-line')) {
-        Object.defineProperties(style, {
-          fontSize: { configurable: true, value: '18px' },
-          lineHeight: { configurable: true, value: '24px' },
-        });
-      }
-      if (!el.matches('.greek-col > .lc-content')) return style;
-      Object.defineProperty(style, 'transform', { configurable: true, value: `matrix(1, 0, 0, 1, 0, ${translate(el)})` });
-      return style;
+      // happy-dom's computed style refuses new properties, so the overrides sit in front of it.
+      const over: Record<string, string> = {};
+      if (el.matches('.greek-line')) Object.assign(over, { fontSize: '18px', lineHeight: '24px' });
+      if (el.matches('.greek-col > .lc-content')) over.transform = `matrix(1, 0, 0, 1, 0, ${translate(el)})`;
+      return new Proxy(style, {
+        get: (target, key) => {
+          if (typeof key === 'string' && key in over) return over[key];
+          const value = Reflect.get(target, key);
+          return typeof value === 'function' ? value.bind(target) : value;
+        },
+      });
     });
     vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
       const y = rowTop - scroll;
