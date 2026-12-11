@@ -1,11 +1,15 @@
 """Cards for printed lines VN left out (eye-skip: t1 p. 496 R 8).
 
-    python3 -I docs/jst/review/dropped_cards.py IDS.json OUT_DIR
+    python3 -I docs/jst/review/dropped_cards.py IDS.json OUT_DIR [--lines]
 
 IDS.json: a list of line ids (cmp-kraken ids). Each card's top row is kraken's
 reading of the printed line, the text to insert; row 1 is Tesseract's. The note
 shows VN's running text across the gap (‖), so the card shows both the ink and
 what VN joined. Accepting a card means: VN dropped this line, and it reads so.
+
+--lines: cards for printed lines that hold VN's words but read otherwise (an error found on
+the ink); the note gives VN's words for the line, and accepting means the print reads so.
+Their rulings go in a vn-adj-p*.json file, which the ledger reads as line rulings.
 """
 import json, sys
 from pathlib import Path
@@ -30,7 +34,7 @@ def lid(r, k):
     return f"{r['tome']}-p{r['page']:04d}-{r['col']}-{k:02d}"
 
 
-def main(ids_path, out_dir):
+def main(ids_path, out_dir, lines=False):
     from PIL import Image
     ids = json.load(open(ids_path))
     pages = {(i[:2], int(i[4:8])) for i in ids}
@@ -48,13 +52,18 @@ def main(ids_path, out_dir):
     entries = []
     for i in ids:
         r = kr[i]
-        if r["vn"]:
+        if r["vn"] and not lines:
             raise SystemExit(f"{i}: VN places words on this line; not a dropped line")
         prev, nxt = kr.get(lid(r, r["line"] - 1)), kr.get(lid(r, r["line"] + 1))
-        note = ("VN: … " + " ".join(w for w, _ in (prev or {}).get("vn", [])) + "  ‖  "
-                + " ".join(w for w, _ in (nxt or {}).get("vn", [])) + " …")
+        if lines:
+            note = "VN on this line: " + " ".join(w for w, _ in r["vn"])
+            label = "Accept: the print reads so"
+        else:
+            note = ("VN: … " + " ".join(w for w, _ in (prev or {}).get("vn", [])) + "  ‖  "
+                    + " ".join(w for w, _ in (nxt or {}).get("vn", [])) + " …")
+            label = "Accept: VN dropped this line"
         e = {**r, "base": " ".join(w for w, _ in r["ocr"]), "base_name": "kraken",
-             "alt_name": "tesseract", "accept_label": "Accept: VN dropped this line", "note": note}
+             "alt_name": "tesseract", "accept_label": label, "note": note}
         img = Image.open(LR.page_image(pdfs[r["tome"]], r["page"], cache))
         box = LR.ink_box(e, cols, img.width, img.height, 6)
         img.crop(box).save(out / "crops" / f"{i}.png")
@@ -72,4 +81,4 @@ def main(ids_path, out_dir):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:3], lines="--lines" in sys.argv[3:])
