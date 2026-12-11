@@ -1,0 +1,169 @@
+commit 460e4d1cf91ecffc55d04a3703671c89a970aa09
+Author: John Boyer <johnhboyer@gmail.com>
+Date:   Fri Dec 11 10:35:16 2026 -0600
+
+    JST: the unread-line finder follows a column foot to its end
+    
+    find_unread: no fixed bound below Tesseract's last line (it cut the foot at
+    +u3: t1 pdf p. 108 R lost "sunt: Barbara, Celarent, Darii, Ferio;" and four
+    more lines). The follow-on chain (1.45 spacings) ends the foot; a two-spacing
+    gap still ends it, since blla's boxes cannot tell a missed line from the
+    footnotes' gap. Selftest written first (failed on the old code). Old records:
+    all kept with their ids; 4 boxes grew at the bottom (small type or index
+    junk: t1-p0024-L-52+u2, t1-p0708-L-35+u3, t3-p0340-L-44+u3,
+    t3-p0480-L-33+u2), their reads kept. New: 397 boxes (t1 123, t2 183, t3 91),
+    read with ft2 and appended to read.jsonl (old records byte-identical).
+    
+    build_ledger.footnote_lines: an unread line's height is blla's box, not the
+    print's type. A tall one no longer ends the footnote run, and hangs with the
+    notes when its line is one and the run holds two or more lines (t1 pdf p. 699
+    R: +u4 had un-noted R 38-44); unread lines no longer set the page's body
+    height. Tests 11, 11b, 11c, 11d (each failed first).
+    
+    hand-fixes.tsv: the two drop rows at t2-p0237-L guarded machine rows that no
+    longer arise (the new foot line t2-p0236-R-43+u4 gives VN's words a line).
+    Their note stands: t2 p. 237 L 0, 3, 6, 7 need cards.
+    
+    Ledger unchanged: held 29, row gate 44, 2216 of 2216, stale verdicts 4.
+    Footnotes: +t1-p0117-R-46 ("-"), +t1-p0699-R-40, +t1-p0699-R-44+u4,
+    +t3-p0145-L-46+u4, +t3-p0338-R-39, +t3-p0360-L-45; -t3-p0013-R-15..18 (a
+    contents page whose one VN line moved from L 0 to L 1, so its median moved).
+    Line check t1: kraken differ 1,854 -> 1,836 (21 differ -> same, none worse);
+    89 new lines, 86 same; runs 40 (2,641 words) -> 24 (2,201).
+    
+    Implemented by an Opus subagent (finder) and the orchestrator (footnotes);
+    review to Grok.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_013qEqWcN8sJSUoMss4Epxmt
+
+diff --git a/docs/jst/corrections/build_ledger.py b/docs/jst/corrections/build_ledger.py
+index efde5ea1af..39cb4dd19c 100644
+--- a/docs/jst/corrections/build_ledger.py
++++ b/docs/jst/corrections/build_ledger.py
+@@ -267,7 +267,7 @@ def footnote_lines(lines):
+     for ln in lines:
+         if ln["_h"] and ln["_y"] is not None and not ln["_fw"]:
+             cols[(ln["page"], ln["col"])].append(ln)
+-            if ln["vn"]:
++            if ln["vn"] and "+u" not in ln["id"]:      # an unread line's height is blla's box
+                 page_h[ln["page"]].append(ln["_h"])
+     out = set()
+     for (page, _), col in cols.items():
+@@ -279,9 +279,16 @@ def footnote_lines(lines):
+         rule = next((n for n, ln in enumerate(col) if not ln["ocr"] and not ln["vn"] and ln["_h"] < 0.5 * med
+                      and n > len(col) // 2), None)
+         below = set(range(rule, len(col))) if rule is not None else set()
++        # an unread line's (+uN) height is blla's box, not the print's type: a tall one does
++        # not end the run (t1 pdf p. 699 R +u4), and it is a footnote when its line is one
+         n = len(col) - 1
+-        while n >= 0 and col[n]["_h"] < 0.68 * med:
+-            below.add(n); n -= 1
++        while n >= 0 and (col[n]["_h"] < 0.68 * med or "+u" in col[n]["id"]):
++            if col[n]["_h"] < 0.68 * med:
++                below.add(n)
++            n -= 1
++        ids = {col[n]["id"] for n in below}
++        if len(ids) >= 2:         # a run of notes, not one speck ("-") over a body line
++            below |= {n for n, ln in enumerate(col) if "+u" in ln["id"] and ln["id"].split("+")[0] in ids}
+         out |= {col[n]["id"] for n in below if not col[n]["vn"]}
+     return out
+ 
+diff --git a/docs/jst/corrections/hand-fixes.tsv b/docs/jst/corrections/hand-fixes.tsv
+index e6e24749aa..02a4268ea7 100644
+--- a/docs/jst/corrections/hand-fixes.tsv
++++ b/docs/jst/corrections/hand-fixes.tsv
+@@ -36,8 +36,6 @@ insert	t2-p0289-R-41	quia si ^nullo modo pertinebit		nullo modo attingitur,	mach
+ respan	t2-p0330-L	Ex	Ea	Ex	John's ruling; the row took the gutter number and § with it
+ should	t1-p0177-R	Ut si formem talem definitionem: „Animal rationale quadrupes”, falsus est intellectus sic definiendo, propter quod falsus est in formando hanc compositionem: „Animal rationale est quadrupes		Ut si formem talem definitionem: „Animal rationale quadrupes”, falsus est intellectus sic definiendo, propter quod falsus est in formando hanc compositionem: „Animal rationale est quadrupes”. Ita	John p21: VN's Ita belongs to line 33 (Ita D. Thomas), which no one ruled; keep it
+ should	t1-p0539-L	accommodatus ad alia, non potest conceptus ille in mente significare illa aliena ut supposita suae formae		voce accommodatus ad alia, non potest conceptus ille in mente significare illa aliena ut supposita suae formae,	John p21: VN's voce is on line 29 (kraken voceso); keep it
+-drop	t2-p0237-L	minus quam actio alterius causae particularis. Hoc tamen non tollit, quod idem effectus			VN's words here sit on unruled lines L 0, 3, 6, 7 in another order; needs cards for those lines (12-10 rebuild with the unread lines: the one row became these two)
+-drop	t2-p0237-L	possit diversis instrumentis produci, v. g. si hoc animal occidatur a Petro vel Ioanne, idem cadaver fiet, quia occidens non est causa principalis cadaveris, cum tantum faciat motum			VN's words here sit on unruled lines L 0, 3, 6, 7 in another order; needs cards for those lines (12-10 rebuild with the unread lines: the one row became these two)
+ drop	t2-p0545-L	et deservientis. Ut			John, p04 (ruled L 44; L 43, 45, 46 checked on the ink 12-10): VN's sentence is not the print's; replaced by the add below
+ drop	t2-p0545-L	tamquam causa instrumentalis ministerialiter operetur, necesse est			John, p04 (ruled L 44; L 43, 45, 46 checked on the ink 12-10): VN's sentence is not the print's; replaced by the add below
+ add	t2-p0545-L-44	ministrantis.\n\nRequiritur ergo, ut instrumentum sit instrumentum, quod	ministrantis.\n\nRequiritur ergo, ut instrumentum sit instrumentum,	ministrantis et deservientis. Ut ergo tamquam causa instrumentalis ministerialiter operetur, necesse est,	John, p04 (ruled L 44; L 43, 45, 46 checked on the ink 12-10): VN's sentence is not the print's
+diff --git a/docs/jst/corrections/test_round_trip.py b/docs/jst/corrections/test_round_trip.py
+index 4b16a2fdd1..58c60a89be 100644
+--- a/docs/jst/corrections/test_round_trip.py
++++ b/docs/jst/corrections/test_round_trip.py
+@@ -168,6 +168,29 @@ check("8b VN's ae against the print's æ", got.get(0) == ["prae-"] and got.get(1
+ got = col("sed componit. An vero", ["sed com-", "", "An vero"])
+ check("10 align_column: no join across an empty line", got.get(2) == ["An", "vero"])
+ 
++# 11. footnotes at a column's foot: an unread line's height is blla's box, not the print's
++# type, so a tall one must not end the small-type run (t1 pdf p. 699 R: footnotes R 38-44,
++# then +u1-+u3 small, +u4 a tall box); unread body lines below a body line stay body
++def ln11(i, h, y, vn=True, uid=None):
++    return {"id": uid or f"t1-p0001-R-{i:02d}", "page": 1, "col": "R", "_h": h, "_y": y, "_fw": False,
++            "vn": ["w"] if vn else [], "ocr": ["w"]}
++body = [ln11(i, 26, 100 + 30 * i) for i in range(8)]
++foot = [ln11(8 + i, 16, 360 + 22 * i, vn=False) for i in range(3)]
++hang = [ln11(0, 16, 430 + 22 * k, vn=False, uid=f"t1-p0001-R-10+u{k + 1}") for k in range(3)]
++tall = [ln11(0, 37, 500, vn=False, uid="t1-p0001-R-10+u4")]
++got = B.footnote_lines(body + foot + hang + tall)
++check("11 a tall unread box does not end the footnotes",
++      got == {x["id"] for x in foot + hang + tall})
++ubody = [ln11(0, 30, 340 + 30 * k, vn=False, uid=f"t1-p0001-R-07+u{k + 1}") for k in range(4)]
++check("11b unread body lines below a body line stay body", B.footnote_lines(body + ubody) == set())
++speck = [ln11(8, 16, 340, vn=False)]                 # one small speck ("-") at the foot, then body
++ubody2 = [ln11(0, 50, 362, vn=False, uid="t1-p0001-R-08+u1")]
++check("11c a lone speck does not make the unread body line below it a footnote",
++      "t1-p0001-R-08+u1" not in B.footnote_lines(body + speck + ubody2))
++small_u = [ln11(0, 10, 20 + 3 * k, uid=f"t1-p0001-R-00+u{k + 1}") for k in range(12)]   # VN words, blla heights
++check("11d unread lines do not set the page's body height",
++      B.footnote_lines(body + foot + small_u) == {x["id"] for x in foot})
++
+ if fails:
+     print("FAIL:", *fails, sep="\n  ")
+     sys.exit(1)
+diff --git a/docs/jst/sweeps/find_unread.py b/docs/jst/sweeps/find_unread.py
+index c5d708d039..0d2a596f1d 100644
+--- a/docs/jst/sweeps/find_unread.py
++++ b/docs/jst/sweeps/find_unread.py
+@@ -82,14 +82,14 @@ def unread_on_page(K, T, tome_step=30, tally=None):
+         steps = sorted(b - a for a, b in zip(ys, ys[1:]) if b > a)
+         # a short column's own spacing can be a gap's (unread_sides in build_ledger.py)
+         step = steps[len(steps) // 2] if len(steps) >= 4 else tome_step
+-        top, bottom = TC[0]["lbox"][1] - 1.3 * step, TC[-1]["lbox"][3] + 2 * step
++        top = TC[0]["lbox"][1] - 1.3 * step
+         matched = [b[3] - b[1] for b in KC if any(y_overlap(b, d["lbox"]) for d in TC)]
+         if not matched:
+             tally["columns where no blla box matches a Tesseract line (small-type test off)"] += 1
+         hm = sorted(matched)[len(matched) // 2] if matched else 0
+         keep = []
+         for b in KC:
+-            if not (top <= b[1] <= bottom) or not x_inside(b, x0, x1) or b[2] - b[0] < 0.12 * (x1 - x0):
++            if b[1] < top or not x_inside(b, x0, x1) or b[2] - b[0] < 0.12 * (x1 - x0):
+                 continue
+             if any(y_overlap(b, d["lbox"]) for d in TC):
+                 continue
+@@ -98,7 +98,8 @@ def unread_on_page(K, T, tome_step=30, tally=None):
+             keep.append(b)
+         keep = merge(keep)   # blla can give one printed line two or three overlapping boxes
+         # below the last read line only lines that follow on at the column's spacing are
+-        # body; the footnotes start after a wider gap (the rule)
++        # body, however many; the footnotes start after a wider gap (the rule).  No fixed
++        # depth bounds the foot: a bound of two spacings cut it at +u3 (t1 pdf p. 108 R)
+         foot_y, chained = TC[-1]["lbox"][1], []
+         for b in sorted(keep, key=lambda b: b[1]):
+             if b[1] <= foot_y:
+@@ -178,6 +179,19 @@ def selftest():
+     assert got == [(250, "x-L-04", "x-L-06"), (400, "x-L-09", None)], got
+     assert [b for _, b, _, _ in unread_on_page(K, T)][0] == [100, 250, 400, 276]
+     assert cut([[100, 10, 700, 30]], 400) == [("L", [100, 10, 400, 30]), ("R", [400, 10, 700, 30])]
++    # Tesseract stops at line 9 of a column whose foot runs six lines more (t1 pdf p. 108 R):
++    # the whole foot is body, however far below the last read line; the footnotes after the
++    # rule (a gap of 2.3 spacings, body-height boxes included) are not
++    T3 = [{"id": f"f-R-{i:02d}", "col": "R", "lbox": [600, 100 + 30 * i, 900, 120 + 30 * i]} for i in range(10)]
++    K3 = [("R", [600, 100 + 30 * i, 900, 120 + 30 * i]) for i in range(16)]
++    K3 += [("R", [600, 619 + 30 * i, 900, 639 + 30 * i]) for i in range(2)]   # footnotes, body height
++    K3 += [("R", [600, 679, 900, 691])]                                       # a footnote in small type
++    got3 = [(b[1], a, z) for _, b, a, z in unread_on_page(K3, T3)]
++    assert got3 == [(100 + 30 * i, "f-R-09", None) for i in range(10, 16)], got3
++    # a gap of two spacings inside the foot ends it, as the rule does: blla's boxes cannot
++    # tell a missed line from the footnotes' gap, which is 2 to 2.5 spacings on most pages
++    K4 = [("R", [600, 100 + 30 * i, 900, 120 + 30 * i]) for i in (10, 11, 13, 14)]
++    assert [b[1] for _, b, _, _ in unread_on_page(K4, T3)] == [400, 430], unread_on_page(K4, T3)
+     print("selftest ok")
+ 
+ 
