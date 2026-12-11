@@ -18479,6 +18479,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53407,
+  "find": "IN CAELO METEORUM",
+  "replace": "IN COELO METEORUM",
+  "print_location": "t2 p. 850 (pdf p. 875), right column, line 32",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-secunda-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53407,
   "find": "in caelo circa",
   "replace": "in coelo circa",
   "print_location": "t2 p. 850 (pdf p. 875), right column, line 47",
@@ -18527,7 +18536,7 @@
   "find": "naturaliter caelum ab",
   "replace": "naturaliter coelum ab",
   "print_location": "t2 p. 851 (pdf p. 876), left column, line 36",
-  "basis": "machine: ink check, kraken and Opus read cœl- where VN has cael- (John's rule: caelum for the print's cœlum is a VN error)",
+  "basis": "John, ruled against the print",
   "status": ""
  },
  {
@@ -18671,7 +18680,7 @@
   "find": "angulis caeli oriuntur",
   "replace": "angulis coeli oriuntur",
   "print_location": "t2 p. 864 (pdf p. 889), right column, line 13",
-  "basis": "machine: ink check, kraken and Opus read cœl- where VN has cael- (John's rule: caelum for the print's cœlum is a VN error)",
+  "basis": "John, ruled against the print",
   "status": ""
  },
  {
@@ -19019,6 +19028,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53205,
+  "find": "secundo quibusdam, probatis tradit",
+  "replace": "secundo quibusdam, quae ad animae naturam pertinent, probatis tradit",
+  "print_location": "t3 p. 6 (pdf p. 22), left column, line 26",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53205,
   "find": "in caelo. Sed",
   "replace": "in coelo. Sed",
   "print_location": "t3 p. 10 (pdf p. 26), left column, line 17",
@@ -19099,6 +19117,24 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53226,
+  "find": "concurrit fecundando potentiam.",
+  "replace": "concurrit foecundando potentiam.",
+  "print_location": "t3 p. 81 (pdf p. 97), left column, line 23",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53227,
+  "find": "formatur fetus. Quomodo",
+  "replace": "formatur foetus. Quomodo",
+  "print_location": "t3 p. 84 (pdf p. 100), right column, line 37",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53227,
   "find": "causam reddit, cur",
   "replace": "causam reddidit, cur",
@@ -19112,6 +19148,15 @@
   "find": "et non in sola",
   "replace": "et in sola",
   "print_location": "t3 p. 86 (pdf p. 102), right column, line 44",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53228,
+  "find": "est fetus ipse,",
+  "replace": "est foetus ipse,",
+  "print_location": "t3 p. 90 (pdf p. 106), left column, line 3",
   "basis": "John, ruled against the print",
   "status": ""
  },
@@ -19163,6 +19208,33 @@
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53229,
+  "find": "nutrit fetum, siquidem",
+  "replace": "nutrit foetum, siquidem",
+  "print_location": "t3 p. 98 (pdf p. 114), left column, line 11",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53229,
+  "find": "introducta, fetus non",
+  "replace": "introducta, foetus non",
+  "print_location": "t3 p. 98 (pdf p. 114), left column, line 14",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53229,
+  "find": "nutritur fetus, non",
+  "replace": "nutritur foetus, non",
+  "print_location": "t3 p. 98 (pdf p. 114), left column, line 18",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53229,
   "find": "formativam fetus et",
   "replace": "formativam foetus et",
   "print_location": "t3 p. 98 (pdf p. 114), left column, line 34",
@@ -19190,6 +19262,24 @@
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53229,
+  "find": "generandum fetum, licet",
+  "replace": "generandum foetum, licet",
+  "print_location": "t3 p. 99 (pdf p. 115), right column, line 20",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53229,
+  "find": "productionem fetus, et",
+  "replace": "productionem foetus, et",
+  "print_location": "t3 p. 99 (pdf p. 115), right column, line 36",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53229,
   "find": "formatio fetus et",
   "replace": "formatio foetus et",
   "print_location": "t3 p. 100 (pdf p. 116), left column, line 5",
@@ -19203,6 +19293,24 @@
   "replace": "formari foetus. Ergo",
   "print_location": "t3 p. 100 (pdf p. 116), left column, line 26",
   "basis": "machine: three readers against VN, spot-checked",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53229,
+  "find": "formare fetum, quae",
+  "replace": "formare foetum, quae",
+  "print_location": "t3 p. 100 (pdf p. 116), left column, line 28",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53230,
+  "find": "illamque fecundare, ut",
+  "replace": "illamque foecundare, ut",
+  "print_location": "t3 p. 105 (pdf p. 121), left column, line 23",
+  "basis": "John, ruled against the print",
   "status": ""
  },
  {
@@ -19423,6 +19531,15 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53241,
+  "find": "ratione fecunditatis, nisi",
+  "replace": "ratione foecunditatis, nisi",
+  "print_location": "t3 p. 182 (pdf p. 198), right column, line 23",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53242,
   "find": "a caelo et",
   "replace": "a coelo et",
@@ -19491,6 +19608,15 @@
   "replace": "productionem foetus.\n\nAd",
   "print_location": "t3 p. 190 (pdf p. 206), right column, line 2",
   "basis": "machine: three readers against VN, spot-checked",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53242,
+  "find": "quae fecundatur obiecto,",
+  "replace": "quae foecundatur obiecto,",
+  "print_location": "t3 p. 190 (pdf p. 206), right column, line 41",
+  "basis": "John, ruled against the print",
   "status": ""
  },
  {
@@ -19630,6 +19756,15 @@
  },
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53254,
+  "find": "virtute caelesti, quae",
+  "replace": "virtute coelesti, quae",
+  "print_location": "t3 p. 267 (pdf p. 283), left column, line 16",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53214,
   "find": "Primo reiicit antiquorum",
   "replace": "Primo reicit antiquorum",
@@ -19689,6 +19824,15 @@
   "replace": "virtus coeli, sicut",
   "print_location": "t3 p. 297 (pdf p. 313), right column, line 32",
   "basis": "machine: three readers against VN, spot-checked",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53257,
+  "find": "illa elicitio supponit",
+  "replace": "illa elicientia supponit",
+  "print_location": "t3 p. 299 (pdf p. 315), left column, line 29",
+  "basis": "John, ruled against the print",
   "status": ""
  },
  {
@@ -19838,6 +19982,15 @@
  {
   "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
   "section_id": 53264,
+  "find": "intelligere fecundum in",
+  "replace": "intelligere foecundum in",
+  "print_location": "t3 p. 356 (pdf p. 372), right column, line 6",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53264,
   "find": "prius cognoscatur tamquam",
   "replace": "prius cognoscitur tamquam",
   "print_location": "t3 p. 358 (pdf p. 374), right column, line 28",
@@ -19850,6 +20003,15 @@
   "find": "esse intelligibili, quae",
   "replace": "esse intelligibilis, quae",
   "print_location": "t3 p. 360 (pdf p. 376), left column, line 17",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53264,
+  "find": "intelligente fecundo, non",
+  "replace": "intelligente foecundo, non",
+  "print_location": "t3 p. 363 (pdf p. 379), right column, line 35",
   "basis": "John, ruled against the print",
   "status": ""
  },
@@ -19896,6 +20058,24 @@
   "replace": "sicut reservantur in",
   "print_location": "t3 p. 375 (pdf p. 391), left column, line 16",
   "basis": "machine: three readers against VN, spot-checked",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53266,
+  "find": "et inaequata congrengentur.",
+  "replace": "et inadaequata congrengentur.",
+  "print_location": "t3 p. 376 (pdf p. 392), right column, line 48",
+  "basis": "John, ruled against the print",
+  "status": ""
+ },
+ {
+  "file": "cursus-philosophicus-thomisticus-tertia-pars-philosophiae-naturalis.la-en.json",
+  "section_id": 53266,
+  "find": "inadaequata congrengentur. Quodsi",
+  "replace": "inadaequata congregentur. Quodsi",
+  "print_location": "t3 p. 376 (pdf p. 392), right column, line 48",
+  "basis": "John, ruled against the print",
   "status": ""
  },
  {
