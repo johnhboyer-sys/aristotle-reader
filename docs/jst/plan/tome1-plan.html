@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tome 1 to perfect</title>
+<meta name="claude:search" content="An illustrated plan, in eight steps, for bringing the first tome of a corrected Latin edition to a state where every printed line reads as the print. Each step has a drawing of the process: review cards, column feet, two machine readers, and the two editions built from one text. It reads like an illustrated article.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--soft:light-dark(#5d5a57,#a4a3b4);--rule:light-dark(#dcdad6,#2b2d3f);--plane:light-dark(#f2f2f4,#161829);--blue:light-dark(#1d2bd8,#8d97ff);--paper:light-dark(#fbfaf7,#1b1d2e);--done:light-dark(#9a9893,#5b5d72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Spectral,Georgia,serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px);max-width:16ch}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:14px}
+p{margin:0 0 12px;max-width:66ch}
+.sans,nav,.lab,.fig figcaption,.who{font-family:Inter,system-ui,sans-serif}
+nav{display:flex;gap:8px 18px;overflow-x:auto;font-size:14px;padding-block:12px;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--bg);z-index:2}
+nav a{flex:none;color:var(--soft);text-decoration:none;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--blue)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.lede{font-size:19px;color:var(--soft);margin-top:18px}
+.lede b{color:var(--ink);font-weight:500}
+.done{font-size:15px;margin-top:20px;padding-top:14px;border-top:1px solid var(--rule);color:var(--soft)}
+.done b{color:var(--ink);font-weight:600}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:Inter,system-ui,sans-serif}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start;border-top:1px solid var(--rule)}
+.step:nth-of-type(even) .fig{order:-1}
+.num{font:600 15px Inter,system-ui,sans-serif;color:var(--blue);margin-bottom:10px}
+.who{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--soft);margin:16px 0 0;padding:0;list-style:none}
+.who li b{color:var(--ink);font-weight:600}
+.fig{margin:0;background:var(--plane);padding:clamp(14px,2.4vw,28px)}
+.fig figcaption{font-size:14px;color:var(--soft);margin-top:12px}
+.ask{background:var(--blue);color:#fff}
+.ask h2{color:#fff}
+.ask ol{margin:0;padding-left:1.2em;max-width:70ch}
+.ask li{margin-bottom:10px}
+.ask li b{font-weight:600}
+.bars{display:grid;gap:10px;margin-top:8px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.5em;gap:10px;align-items:center;font:14px Inter,system-ui,sans-serif}
+.bar i{display:block;height:14px;background:var(--blue)}
+.bar.g i{background:var(--done)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
+@media(max-width:760px){.hero,.step{grid-template-columns:minmax(0,1fr)}.step:nth-of-type(even) .fig{order:0}}
+</style>
+</head>
+<body>
+
+<nav class="band" style="padding-block:10px" aria-label="Steps">
+<a href="#s1">1 Cards</a><a href="#s2">2 Every line</a><a href="#s3">3 Line check</a><a href="#s4">4 Held rows</a><a href="#s5">5 Machine rows</a><a href="#s6">6 Your questions</a><a href="#s7">7 Your copy</a><a href="#s8">8 Two texts</a>
+</nav>
+
+<header class="band">
+<div class="wrap hero">
+<div>
+<h1>Tome 1 to perfect, in eight steps</h1>
+<p class="lede"><b>Perfect means:</b> every printed line of Reiser's tome 1 either reads as our text, or you have ruled on the difference. Machines find and sort. Every reading goes to you on a card.</p>
+<p class="done">Today: <b>74,575</b> of 77,590 printed lines read the same as our text. Our text is VN with <b>2,216</b> corrections. The rest are below, step by step.</p>
+</div>
+<figure class="fig" style="margin:0">
+<svg viewBox="0 0 520 360" role="img" aria-label="A printed two-column page beside our text, with lines that match ticked and one line that differs marked">
+<rect x="8" y="8" width="250" height="344" fill="var(--paper)" stroke="var(--rule)"/>
+<text x="20" y="30" font-size="12" fill="var(--soft)">The print (scan)</text>
+<g id="lines"></g>
+<rect x="276" y="8" width="236" height="344" fill="var(--paper)" stroke="var(--rule)"/>
+<text x="288" y="30" font-size="12" fill="var(--soft)">Our text, line by line</text>
+<g id="ours"></g>
+</svg>
+<figcaption>Each printed line is set against our text. Grey: the same. Blue: a difference that needs a ruling.</figcaption>
+</figure>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<h2>Where the 3,015 other lines stand</h2>
+<div class="bars" id="bars"></div>
+<p class="sans" style="font-size:14px;color:var(--soft);margin-top:14px">Plus 40 stretches of our text (2,641 words) that sit on no printed line, and 2,867 lines on columns that hold none of our words. Steps 2 and 3 deal with both.</p>
+</div>
+</section>
+
+<section class="band step" id="s1">
+<div>
+<div class="num">Step 1 · now</div>
+<h2>Rule the cards already waiting</h2>
+<p>Three new pages are up: 25 (155 lines VN leaves out), 26 (4 headings over them), and 27 (12 places where the print reads another Latin word). Eight older pages are held: 6, 7, 9, 10, 16, 20, 22, and 23, with 446 cards between them. I prune each again before you see it, so you don't rule cards the line check has already settled.</p>
+<p>Each card shows the line cut from the scan, our text, and the readers' text. You tap: the print is right, VN is right, or flag. When you say "ruled N", I rebuild the corrections and check that every new row reads as the print in its place.</p>
+<ul class="who"><li><b>You:</b> tap</li><li><b>Me:</b> prune, rebuild, check</li><li><b>Cards:</b> 171 new, 446 held</li></ul>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 420 300" role="img" aria-label="A review card: a cut of the printed line, our text below, and three buttons">
+<rect x="20" y="16" width="380" height="268" rx="4" fill="var(--paper)" stroke="var(--rule)"/>
+<rect x="40" y="38" width="340" height="44" fill="var(--plane)"/>
+<text x="52" y="66" font-size="17" font-family="Spectral,serif" font-style="italic" fill="var(--ink)">tribuebant, in meliorem formam rede-</text>
+<text x="40" y="110" font-size="12" fill="var(--soft)">Our text on this line</text>
+<text x="40" y="132" font-size="15" font-family="Spectral,serif" fill="var(--ink)">tribuebant, <tspan fill="var(--blue)">[nothing]</tspan></text>
+<text x="40" y="164" font-size="12" fill="var(--soft)">Readers</text>
+<text x="40" y="186" font-size="15" font-family="Spectral,serif" fill="var(--ink)">tribuebant, in meliorem formam rede-</text>
+<g font-size="13" font-weight="600">
+<rect x="40" y="214" width="104" height="44" rx="3" fill="var(--blue)"/><text x="92" y="241" text-anchor="middle" fill="#fff">Print right</text>
+<rect x="156" y="214" width="104" height="44" rx="3" fill="none" stroke="var(--ink)"/><text x="208" y="241" text-anchor="middle" fill="var(--ink)">VN right</text>
+<rect x="272" y="214" width="108" height="44" rx="3" fill="none" stroke="var(--soft)"/><text x="326" y="241" text-anchor="middle" fill="var(--soft)">Flag</text>
+</g>
+</svg>
+<figcaption>Page 27, t1 pdf p. 687: VN leaves out "in meliorem formam redegit, et".</figcaption>
+</figure>
+</section>
+
+<section class="band step" id="s2">
+<div>
+<div class="num">Step 2</div>
+<h2>Find every printed line</h2>
+<p>A line no machine read can't be checked. Three gaps are known. First, at a column's foot, where Tesseract stopped early, the finder for unread lines quits after two or three lines. On p. 108 it loses "sunt: Barbara, Celarent, Darii, Ferio". That one fault explains about half of the 40 stretches of our text with no printed line. Second, 930 lines have bad boxes and need reading again from column-width cuts. Third, footnotes and headings must count as text, not be skipped.</p>
+<p>The fix keeps every existing card's id. New lines get new ids after the old ones.</p>
+<ul class="who"><li><b>Me:</b> fix the finder (started 11 Dec), read again, rebuild</li><li><b>Review:</b> Grok</li></ul>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 420 330" role="img" aria-label="A column whose foot has lines the finder missed, drawn dashed">
+<rect x="70" y="10" width="280" height="310" fill="var(--paper)" stroke="var(--rule)"/>
+<g id="foot"></g>
+<text x="360" y="188" font-size="12" fill="var(--soft)">read</text>
+<text x="360" y="262" font-size="12" fill="var(--blue)">lost</text>
+<line x1="60" y1="210" x2="360" y2="210" stroke="var(--blue)" stroke-dasharray="4 4"/>
+<text x="12" y="214" font-size="11" fill="var(--blue)">stop</text>
+</svg>
+<figcaption>t1 pdf p. 108, right column foot: the finder stops two spacings below Tesseract's last line.</figcaption>
+</figure>
+</section>
+
+<section class="band step" id="s3">
+<div>
+<div class="num">Step 3</div>
+<h2>Bring the line check to zero</h2>
+<p>1,879 lines still differ and 289 differ only in punctuation. Most are kraken misreading good text: c for e, ii read as i, æ as e. A second reader sorts them. Where Tesseract or an Opus read agrees with our text, the line drops out as a misread. Where both readers agree with each other against our text, it goes on a card. Where they split three ways, it goes on a card too.</p>
+<p>No machine rules a reading. Sorting only decides which lines reach you and which are kraken's own slips.</p>
+<ul class="who"><li><b>Me:</b> sort, build cards</li><li><b>You:</b> rule the cards</li></ul>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 420 300" role="img" aria-label="Three readers vote on a line; two paths lead to a dropped misread or a card">
+<g font-size="13">
+<rect x="14" y="24" width="120" height="40" rx="3" fill="var(--paper)" stroke="var(--rule)"/><text x="74" y="49" text-anchor="middle" fill="var(--ink)">kraken: tum</text>
+<rect x="14" y="80" width="120" height="40" rx="3" fill="var(--paper)" stroke="var(--rule)"/><text x="74" y="105" text-anchor="middle" fill="var(--ink)">Tesseract: cum</text>
+<rect x="14" y="136" width="120" height="40" rx="3" fill="var(--paper)" stroke="var(--rule)"/><text x="74" y="161" text-anchor="middle" fill="var(--ink)">ours: cum</text>
+<path d="M134 100 C190 100 190 70 240 70" fill="none" stroke="var(--done)" stroke-width="2"/>
+<rect x="240" y="48" width="166" height="44" rx="3" fill="var(--plane)" stroke="var(--done)"/><text x="323" y="75" text-anchor="middle" fill="var(--soft)">kraken's slip: drops</text>
+<rect x="14" y="214" width="120" height="40" rx="3" fill="var(--paper)" stroke="var(--rule)"/><text x="74" y="239" text-anchor="middle" fill="var(--ink)">both: quarum</text>
+<rect x="14" y="260" width="120" height="34" rx="3" fill="var(--paper)" stroke="var(--rule)"/><text x="74" y="282" text-anchor="middle" fill="var(--ink)">ours: quorum</text>
+<path d="M134 240 C190 240 190 220 240 220" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<rect x="240" y="198" width="166" height="44" rx="3" fill="var(--blue)"/><text x="323" y="225" text-anchor="middle" fill="#fff">a card for you</text>
+</g>
+</svg>
+<figcaption>p. 239 R 31 (cum/tum) drops out; p. 280 L 22 (quorum/quarum) is on page 27.</figcaption>
+</figure>
+</section>
+
+<section class="band step" id="s4">
+<div>
+<div class="num">Step 4</div>
+<h2>Clear the held rows and the audit</h2>
+<p>Every correction is checked twice: it must apply to VN, and the corrected words must read as the print in that place. 29 rows fail the second check and are held. With them go the rows marked "check:" and about 79 places the column check raised. All of them go on cards. Five open audit items each get a test that fails first, then the fix.</p>
+<ul class="who"><li><b>Me:</b> tests, fixes, cards</li><li><b>You:</b> the cards</li><li><b>Review:</b> Grok</li></ul>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 420 260" role="img" aria-label="A correction passes two gates; one that fails the second is held for a card">
+<g font-size="13">
+<rect x="10" y="104" width="96" height="52" rx="3" fill="var(--paper)" stroke="var(--rule)"/><text x="58" y="126" text-anchor="middle" fill="var(--ink)">a row</text><text x="58" y="144" text-anchor="middle" fill="var(--soft)" font-size="11">VN → print</text>
+<line x1="106" y1="130" x2="150" y2="130" stroke="var(--ink)"/>
+<rect x="150" y="96" width="14" height="68" fill="var(--ink)"/><text x="157" y="186" text-anchor="middle" font-size="11" fill="var(--soft)">applies</text>
+<line x1="164" y1="130" x2="232" y2="130" stroke="var(--ink)"/>
+<rect x="232" y="96" width="14" height="68" fill="var(--ink)"/><text x="239" y="186" text-anchor="middle" font-size="11" fill="var(--soft)">reads as print</text>
+<line x1="246" y1="130" x2="310" y2="72" stroke="var(--done)" stroke-width="2"/>
+<text x="318" y="76" fill="var(--soft)">into the text</text>
+<line x1="246" y1="130" x2="310" y2="196" stroke="var(--blue)" stroke-width="2"/>
+<rect x="310" y="176" width="100" height="40" rx="3" fill="var(--blue)"/><text x="360" y="201" text-anchor="middle" fill="#fff">held: 29</text>
+</g>
+</svg>
+<figcaption>The round trip: a row that passes both gates goes into the text.</figcaption>
+</figure>
+</section>
+
+<section class="band step" id="s5">
+<div>
+<div class="num">Step 5 · your decision</div>
+<h2>Decide what to do with the machine rows</h2>
+<p>1,913 machine verdicts sit in the rulings folder: places where the machine readers stand against VN with no tap from you. The first file holds 1,423 of them. You spot-checked a random 101 on 12-08, and all held ("probably", you said). On 12-10 I proposed taking the rows that pass every check (three readers, the round trip, the word list), about 1,680, and sending the rest to cards with a fresh 30-row spot check. You didn't decide. Your rule of 12-11, every reading to you, now points to cards for all of them.</p>
+<ul class="who"><li><b>You:</b> choose</li><li><b>Me:</b> build the cards or the sample</li></ul>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 420 240" role="img" aria-label="1,913 machine rows: all on cards, or a sample first">
+<g id="grid"></g>
+<text x="14" y="228" font-size="12" fill="var(--soft)">Each square: 10 machine verdicts. Blue: the 101 you checked.</text>
+</svg>
+<figcaption>Machine verdicts by file: 1,423, 319, 144, and 27 in five small files.</figcaption>
+</figure>
+</section>
+
+<section class="band ask" id="s6">
+<div class="wrap">
+<div class="num" style="color:#fff">Step 6 · your rulings</div>
+<h2>Questions only you can answer</h2>
+<ol>
+<li><b>Quote spacing.</b> The print sets « Homo est » with spaces; VN writes «Homo est». House style for both texts?</li>
+<li><b>Small capitals and italics.</b> VN writes small capitals as lower case, and no reader checks italics. Take both from the ink?</li>
+<li><b>The summaries.</b> The Isagoge summaries on pp. 419–421 are missing from VN. VN gathers the Categories summaries in one section (11000), while the print sets them on pp. 517–518 and 564–565. Follow the print's order?</li>
+<li><b>ii, ff, œ.</b> Which forms count as the print's, for the readers' ground truth?</li>
+<li><b>The Lyceum line.</b> What each printed line stores: the text with its hyphen, page, column, line number, and whether it is heading, body, or note.</li>
+</ol>
+</div>
+</section>
+
+<section class="band step" id="s7">
+<div>
+<div class="num">Step 7</div>
+<h2>Look up what the scan can't settle</h2>
+<p>Some places are too faint or broken on the Lyceum scan to rule: a footnote citation, a letter half gone. They go on one short list, sorted by printed page, with the line and what to look at. You check them in your copy, with a photograph where words won't do. The list holds 17 places today, 6 of them in tome 1.</p>
+<ul class="who"><li><b>You:</b> your copy</li><li><b>Me:</b> keep the list short</li></ul>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 420 240" role="img" aria-label="A faint letter on the scan, and the list entry it becomes">
+<rect x="14" y="20" width="180" height="90" fill="var(--paper)" stroke="var(--rule)"/>
+<text x="26" y="74" font-size="28" font-family="Spectral,serif" fill="var(--ink)">Pa XVI. 33</text>
+<text x="160" y="74" font-size="28" font-family="Spectral,serif" fill="var(--ink)" opacity=".25">2</text>
+<circle cx="168" cy="64" r="20" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<path d="M194 66 C240 66 240 150 270 150" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<rect x="210" y="130" width="196" height="92" fill="var(--paper)" stroke="var(--rule)"/>
+<g font-size="12"><text x="222" y="154" fill="var(--ink)" font-weight="600">print p. 342 · left, note 1</text><text x="222" y="176" fill="var(--soft)">VN 332 · Opus 333 · kraken 337</text><text x="222" y="198" fill="var(--soft)">the last figure</text></g>
+</svg>
+<figcaption>A real entry: tome 1, printed p. 342 (pdf 385), footnote 1, "Pa XVI. 332 a."</figcaption>
+</figure>
+</section>
+
+<section class="band step" id="s8">
+<div>
+<div class="num">Step 8</div>
+<h2>Build both texts from one</h2>
+<p>When every line is settled, one corrected text holds every word on its printed line. Two editions come from it. The site gets running text: hyphens joined, line breaks gone. Lyceum gets Reiser's page: his columns, his line breaks and hyphens, and his gutter numbers every fifth line. A last pass sets each finished line against the scan one more time, and the count of lines that differ must read zero.</p>
+<ul class="who"><li><b>Me:</b> build, check</li><li><b>You:</b> the go-ahead to apply</li></ul>
+</div>
+<figure class="fig">
+<svg viewBox="0 0 420 300" role="img" aria-label="One line-broken text feeds two editions: running text and the print's layout">
+<rect x="150" y="14" width="120" height="96" fill="var(--paper)" stroke="var(--ink)"/>
+<g id="one"></g>
+<text x="210" y="126" text-anchor="middle" font-size="12" fill="var(--soft)">one text, line by line</text>
+<path d="M190 132 C150 170 100 160 90 186" fill="none" stroke="var(--ink)"/>
+<path d="M230 132 C270 170 320 160 330 186" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<rect x="16" y="190" width="160" height="92" fill="var(--paper)" stroke="var(--rule)"/>
+<g id="run"></g>
+<text x="96" y="296" text-anchor="middle" font-size="12" fill="var(--soft)">the site: running text</text>
+<rect x="244" y="190" width="160" height="92" fill="var(--paper)" stroke="var(--blue)"/>
+<g id="lay"></g>
+<text x="324" y="296" text-anchor="middle" font-size="12" fill="var(--blue)">Lyceum: Reiser's page</text>
+</svg>
+<figcaption>Line breaks are part of the Lyceum text, so they come from the print, not from VN.</figcaption>
+</figure>
+</section>
+
+<footer class="band" style="border-top:1px solid var(--rule)">
+<div class="wrap">Plan as of 11 December 2026. Counts from the line check run that morning. Steps 2 to 4 can run while you rule steps 1, 5, and 6. Nothing reaches VN or the site until you give the word.</div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const ns='http://www.w3.org/2000/svg';
+const rows=[["Read the same",74575,"g"],["Text differs",1879,""],["Headings",756,"g"],["Punctuation only",289,""],["Empty lines",91,"g"]];
+const max=Math.log10(74575);
+$('bars').innerHTML=rows.map(([l,n,c])=>`<div class="bar ${c}"><span>${l}</span><i style="width:${(Math.log10(n)/max*100).toFixed(1)}%"></i><span>${n.toLocaleString('en-US')}</span></div>`).join('')+'<p class="sans" style="font-size:13px;color:var(--soft);margin:4px 0 0">Bar lengths on a log scale, so the small counts show.</p>';
+const lw=[.92,.88,.95,.8,.9,.86,.93,.7,.9,.84,.94,.88,.6];
+let s='',o='';
+lw.forEach((w,i)=>{const y=52+i*23;const bad=i===7;
+ s+=`<rect x="22" y="${y}" width="${(104*w).toFixed(0)}" height="7" fill="${bad?'var(--blue)':'var(--ink)'}" opacity="${bad?1:.55}"/>`;
+ s+=`<rect x="136" y="${y}" width="${(108*lw[(i+5)%13]).toFixed(0)}" height="7" fill="var(--ink)" opacity=".55"/>`;
+ o+=`<rect x="290" y="${y}" width="${(170*w).toFixed(0)}" height="7" fill="${bad?'var(--blue)':'var(--done)'}"/>`;
+ o+=bad?`<text x="${296+170*w}" y="${y+8}" font-size="12" fill="var(--blue)">≠</text>`:`<text x="${296+170*w}" y="${y+8}" font-size="11" fill="var(--done)">✓</text>`;
+});
+$('lines').innerHTML=s;$('ours').innerHTML=o;
+let f='';
+for(let i=0;i<12;i++){const y=26+i*24;const lost=i>=8;const u=i>=5&&!lost;
+ f+=`<rect x="90" y="${y}" width="${[230,240,225,238,232,236,228,240,226,234,230,170][i]}" height="8" fill="${lost?'none':u?'var(--blue)':'var(--ink)'}" ${lost?'stroke="var(--blue)" stroke-dasharray="5 4"':''} opacity="${lost||u?1:.55}"/>`}
+f+=`<text x="90" y="${26+12*24+6}" font-size="11" fill="var(--soft)">grey: Tesseract · blue: the finder (+u1 to +u3) · dashed: lost</text>`;
+$('foot').innerHTML=f;
+let g='';
+for(let k=0;k<192;k++){const c=k%24,r=Math.floor(k/24);g+=`<rect x="${14+c*16.4}" y="${14+r*24}" width="13" height="19" fill="${k<10?'var(--blue)':'var(--done)'}" opacity="${k<10?1:.5}"/>`}
+$('grid').innerHTML=g;
+const one=[0,1,2,3,4,5,6].map(i=>`<rect x="162" y="${26+i*11}" width="${[92,96,90,94,70,95,88][i]}" height="5" fill="var(--ink)" opacity=".55"/>`).join('');
+$('one').innerHTML=one;
+$('run').innerHTML=[0,1,2,3,4,5].map(i=>`<rect x="28" y="${204+i*12}" width="${i===5?80:136}" height="5" fill="var(--ink)" opacity=".55"/>`).join('');
+let L='';[0,1,2,3,4,5].forEach(i=>{L+=`<rect x="254" y="${204+i*12}" width="64" height="5" fill="var(--ink)" opacity=".55"/><rect x="330" y="${204+i*12}" width="64" height="5" fill="var(--ink)" opacity=".55"/>`});
+L+=`<text x="322" y="${204+4*12+6}" font-size="8" fill="var(--blue)" text-anchor="middle">5</text>`;
+$('lay').innerHTML=L;
+}
+</script>
+</body>
+</html>
