@@ -11,6 +11,8 @@ order, and our words, section by section, are aligned once (compare_vn_ocr.opcod
 place() rules:
   - a line-end hyphen joins the next line's first word only (that may be the next column's
     or page's first line); a line no reader read breaks the join ("com-" / "" / "An vero").
+    Where the reader missed the hyphen, the halves join if they make one of our words and
+    are not both words of ours ("re" / "gulis" for "regulis").
   - equal words: the print word's line; our word split where the print splits it.
   - a replaced run (kraken's misreading, or VN's error): each of our words takes the line of
     the print word at the same place in the run, so a misread first word stays on its line.
@@ -51,12 +53,19 @@ def split_at(w, cut):
 def place(ours, plines):
     """ours: [(word, edit state)]; plines: each printed line's words, in reading order.
     Returns ({line index: [(word, edit state, matched)]}, [(line before, [(word, edit state)])])."""
+    vocab = {key(w) for w, _ in ours}
     pw = []      # (word, line of its first part, letters in the first part or None, line of the rest)
     for li, ws in enumerate(plines):
         for n, w in enumerate(ws):
             h = pw[-1][0] if pw else ""
-            if n == 0 and pw and h.endswith("-") and letters(h) and pw[-1][2] is None and pw[-1][1] == li - 1:
+            if n == 0 and re.search(r"[^\W\d_][-¬][\doO]{1,2}$", h):
+                h = re.sub(r"(?<=[-¬])[\doO]{1,2}$", "", h)   # a margin number fused after the hyphen
+            joins = n == 0 and pw and pw[-1][2] is None and pw[-1][1] == li - 1
+            if joins and h.endswith("-") and letters(h):
                 pw[-1] = (h[:-1] + w, li - 1, letters(h[:-1]), li)
+            elif (joins and letters(h) and key(h) + key(w) in vocab
+                  and not (key(h) in vocab and key(w) in vocab)):
+                pw[-1] = (h + w, li - 1, letters(h), li)     # the reader missed the hyphen ("re" for "re-")
             else:
                 pw.append((w, li, None, None))
     ops = C.opcodes([key(w) for w, _ in ours], [key(x[0]) for x in pw])
@@ -166,3 +175,9 @@ def edge_numbers(col, words, raw):
 
 CITE = {"in", "ad", "et", "q", "art", "lect", "cap", "c", "n", "dist", "p", "disp", "sect", "tract", "lib", "l",
         "num", "pag", "col", "v", "s", "d", "opusc", "quodl", "textu", "text"}
+
+
+def margin_only(words):
+    """A printed "line" that is only one of Reiser's margin numbers (bare, 1-2 digits; a stray
+    ; or : or superscript from the reader): no text."""
+    return len(words) == 1 and re.fullmatch(r"[;:]?\d{1,2}[:¹²³]?", words[0]) is not None

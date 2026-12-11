@@ -84,7 +84,7 @@ def main():
         src = "john" if ln["id"] in john else "reread" if ln["id"] in rt else "kraken"
         a, b = [k(w) for w in ours if k(w)], [k(w) for w in pr if k(w)]
         pl = [c for c in " ".join(pr) if c.isalpha()]
-        if not b and not a:
+        if not a and (not b or T.margin_only(pr)):
             status = "empty"
         elif a != b and pl and sum(c.isupper() for c in pl) / len(pl) > 0.6 and not [x for x in ours if x.lower() != x.upper() and not x.isupper()]:
             status = "heading"   # VN keeps headings as section titles, outside its text

@@ -92,6 +92,17 @@ check("14e a note mark read as a number stays out", T.edge_numbers("L", ["dicetu
 check("14f a citation after a citation word", T.edge_numbers("L", ["Aristoteles", "in"], ["Aristoteles", "in", "6."])
       == ["Aristoteles", "in", "6."])
 check("14g a margin number fused to a citation stays out (R)", T.edge_numbers("R", ["Poster."], ["401.", "Poster."]) == ["Poster."])
+check("15 a lone margin number is not text", T.margin_only(["30"]) and T.margin_only([";29"]) and T.margin_only(["30¹"])
+      and not T.margin_only(["30."]) and not T.margin_only(["in", "30"]) and not T.margin_only([]))
+# a line-end hyphen kraken did not read: the halves still join when they make one of our words
+got = run("de regulis sunt", ["de re", "gulis sunt"])
+check("16 hyphen kraken missed", got == {0: ["de", "re-"], 1: ["gulis", "sunt"]})
+# ... but not when both halves are words of ours
+got = run("se cundum secundum", ["se", "cundum secundum"])
+check("16b no join of two words", got == {0: ["se"], 1: ["cundum", "secundum"]})
+# a margin number fused after the hyphen ("ter-2o", "gene-o") is not part of the word
+got = run("de terminum sunt", ["de ter-2o", "minum sunt"])
+check("17 margin number after the hyphen", got == {0: ["de", "ter-"], 1: ["minum", "sunt"]})
 
 if fails:
     print("FAIL:", *fails, sep="\n  ")
