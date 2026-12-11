@@ -109,6 +109,10 @@ check("18 stop read as a hyphen", got == {0: ["nomine", "Caietani."], 1: ["Omnes
 check("19 margin number after a line's hyphen", T.unfuse(["Explicat", "defi-3o"]) == ["Explicat", "defi-"]
       and T.unfuse(["ut", "ter-o"]) == ["ut", "ter-"] and T.unfuse(["q.", "14."]) == ["q.", "14."]
       and T.unfuse([]) == [])
+check("20 marks glued to their word", T.glue_marks(["dicas", "«", "homo", "est", "animal", "»,", "debet"])
+      == ["dicas", "«homo", "est", "animal»,", "debet"]
+      and T.glue_marks(["iectum", "»²,", "quod"]) == ["iectum»²,", "quod"]
+      and T.glue_marks(["«", "Ab"]) == ["«Ab"] and T.glue_marks(["a", "—"]) == ["a—"] and T.glue_marks([]) == [])
 
 if fails:
     print("FAIL:", *fails, sep="\n  ")

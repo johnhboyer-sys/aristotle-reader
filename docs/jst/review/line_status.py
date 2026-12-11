@@ -90,7 +90,7 @@ def main():
             status = "heading"   # VN keeps headings as section titles, outside its text
         elif a != b:
             status = "differ"
-        elif pun(ours) != pun(pr):
+        elif pun(T.glue_marks(ours)) != pun(T.glue_marks(pr)):
             status = "punct"
         else:
             status = "same"

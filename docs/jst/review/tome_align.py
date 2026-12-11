@@ -192,3 +192,25 @@ def unfuse(words):
     if words and re.search(r"[^\W\d_][-¬][\doO]{1,2}$", words[-1]):
         return words[:-1] + [re.sub(r"(?<=[-¬])[\doO]{1,2}$", "", words[-1])]
     return list(words)
+
+
+def glue_marks(words):
+    """A token with no letters or digits joined to its word: an opening mark («, „, () to the
+    word after, any other to the word before.  The print sets « Homo est » with spaces and
+    VN «Homo est»; which is right is house style, not the reading."""
+    out, pending = [], ""
+    for w in words:
+        if any(c.isalpha() or c in "0123456789" for c in w):     # not "²": a note mark
+            out.append(pending + w); pending = ""
+        elif all(c in "«„“‚‘([" for c in w):
+            pending += w
+        elif out:
+            out[-1] += w
+        else:
+            pending += w
+    if pending:
+        if out:
+            out[-1] += pending
+        else:
+            out.append(pending)
+    return out
