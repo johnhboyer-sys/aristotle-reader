@@ -70,7 +70,9 @@ def main():
         else:
             keep.append(ln)
     keep = T.reading_order(keep)
-    by_idx, runs = T.place(T.ours_of(vn, edits), [text(ln) for ln in keep])
+    # a page left out (or with no lines) between two lines: no hyphen joins across it
+    breaks = {i for i in range(1, len(keep)) if keep[i]["page"] - keep[i - 1]["page"] > 1}
+    by_idx, runs = T.place(T.ours_of(vn, edits), [text(ln) for ln in keep], breaks)
     has_ours = {(ln["page"], ln["col"]) for i, ln in enumerate(keep) if by_idx.get(i)}
     no_ours = {}
     for i, ln in enumerate(keep):

@@ -34,11 +34,11 @@ check("2 split word", got == {0: ["sed", "hypotheticam", "propositionem", "com-"
 
 # a line no reader read: the hyphen is not joined across it; the rest of our word stays with its head
 got = run("sed propositionem componit. An vero", ["sed propositionem com-", "", "An vero"])
-check("3 empty line", got.get(2) == ["An", "vero"] and got.get(0)[-1] == "componit.")
+check("3 empty line", got == {0: ["sed", "propositionem", "componit."], 2: ["An", "vero"]})
 
 # a misread word at a line's start stays on its own line (replace block placed by proportion)
 got = run("dicit quod Febifecaxis obit terras", ["dicit quod", "Febiferaxis obit terras"])
-check("4 misread word at a line's start", got.get(1) == ["Febifecaxis", "obit", "terras"])
+check("4 misread word at a line's start", got == {0: ["dicit", "quod"], 1: ["Febifecaxis", "obit", "terras"]})
 
 # our extra word (VN adds it) goes with the word before it
 got = run("alpha beta EXTRA gamma delta", ["alpha beta", "gamma delta"])
@@ -61,8 +61,8 @@ check("8 long run apart", got == {0: ["alpha", "beta"], 1: ["gamma", "delta"]}
       and run.runs == [(0, ["one", "two", "three", "four", "five", "six"])])
 # the same where the print has a word or two there (a replaced run much longer than the print's)
 got = run("alpha beta one two three four five six seven gamma delta", ["alpha beta xx", "gamma delta"])
-check("8b long replaced run apart", got == {1: ["gamma", "delta"], 0: ["alpha", "beta"]} and len(run.runs) == 1
-      and run.runs[0][1][0] == "one")
+check("8b long replaced run apart", got == {1: ["gamma", "delta"], 0: ["alpha", "beta"]}
+      and run.runs == [(0, ["one", "two", "three", "four", "five", "six", "seven"])])
 
 # reading order: a heading across both columns (its halves at one height, after a gap in each)
 # splits the page into bands, read upper L, upper R, then lower L, lower R
@@ -113,6 +113,26 @@ check("20 marks glued to their word", T.glue_marks(["dicas", "«", "homo", "est"
       == ["dicas", "«homo", "est", "animal»,", "debet"]
       and T.glue_marks(["iectum", "»²,", "quod"]) == ["iectum»²,", "quod"]
       and T.glue_marks(["«", "Ab"]) == ["«Ab"] and T.glue_marks(["a", "—"]) == ["a—"] and T.glue_marks([]) == [])
+
+# Grok review 12-11 (code-review-grok-2026-12-11-tomealign.md)
+got = run("præter vadit", ["pra-", "eter vadit"])        # the print's cut falls inside our æ
+check("21 cut inside a ligature", got == {0: ["præ-"], 1: ["ter", "vadit"]})
+got = run("alpha . beta gamma", ["alpha", "beta", ".", "gamma"])   # mark-only words match no other
+check("22 mark-only words", got.get(1) == ["beta"] and got.get(3) == ["gamma"] and "." in got.get(0, []))
+got = run("componit EXTRA sed", ["com-", ".", "ponit sed"])        # a line of marks alone: no join
+check("23 no join across a mark-only line", got.get(0) == ["componit"] and got.get(2)[-1] == "sed"
+      and not any(w.endswith("-") for v in got.values() for w in v))
+got = run("ex-professo sed", ["ex-", "professo sed"])
+check("24 our own hyphen at the cut", got == {0: ["ex-"], 1: ["professo", "sed"]})
+got = run("12345 sed", ["123-", "45 sed"])
+check("25 a number split at the line end", got == {0: ["123-"], 1: ["45", "sed"]})
+got, runs = T.place([(w, "") for w in "sed componit one two three four five six An vero".split()],
+                    [["sed", "com-"], ["An", "vero"]], breaks={1})   # a left-out page between
+check("26 no join across a break", {k: [w for w, _, _ in v] for k, v in got.items()} == {0: ["sed"], 1: ["An", "vero"]}
+      and [[w for w, _ in ws] for _, ws in runs] == [["componit", "one", "two", "three", "four", "five", "six"]])
+got = run("præter one two three four five six sed", ["pra-", "eter sed"])
+check("27 run after a split word: its rest's line", got == {0: ["præ-"], 1: ["ter", "sed"]}
+      and run.runs == [(1, ["one", "two", "three", "four", "five", "six"])])
 
 if fails:
     print("FAIL:", *fails, sep="\n  ")

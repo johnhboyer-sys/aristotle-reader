@@ -38,21 +38,25 @@ def key(w):
 
 
 def letters(w):
-    return sum(c.isalpha() for c in B.vnconv(w))
+    """Letters and digits (æ counts two, as vnconv spells it; a superscript note mark none)."""
+    return sum(c.isalpha() or c in "0123456789" for c in B.vnconv(w))
 
 
 def split_at(w, cut):
-    """Where our word w breaks after `cut` letters (letters() counting), or None."""
+    """Where our word w breaks after `cut` letters (letters() counting), or None when no letter
+    follows.  A cut inside a ligature (the reader's "pra-" / "eter" for "præ-" / "ter") falls
+    after it."""
     n = 0
     for j, c in enumerate(w):
         n += letters(c)
         if n >= cut:
-            return j + 1 if n == cut and j + 1 < len(w) else None
+            return j + 1 if letters(w[j + 1:]) else None
     return None
 
 
-def place(ours, plines):
-    """ours: [(word, edit state)]; plines: each printed line's words, in reading order.
+def place(ours, plines, breaks=()):
+    """ours: [(word, edit state)]; plines: each printed line's words, in reading order;
+    breaks: indexes of lines no hyphen joins onto (a page left out comes before them).
     Returns ({line index: [(word, edit state, matched)]}, [(line before, [(word, edit state)])])."""
     vocab = {key(w) for w, _ in ours}
     pw = []      # (word, line of its first part, letters in the first part or None, line of the rest)
@@ -61,7 +65,8 @@ def place(ours, plines):
             h = pw[-1][0] if pw else ""
             if n == 0 and pw:
                 h = unfuse([h])[0]                 # a margin number fused after the hyphen
-            joins = n == 0 and pw and pw[-1][2] is None and pw[-1][1] == li - 1
+            joins = (n == 0 and pw and pw[-1][2] is None and pw[-1][1] == li - 1 and li not in breaks
+                     and letters(w))                 # a line of marks alone is a speck, not the rest
             if (joins and h.endswith("-") and letters(h)
                     and not (key(h) in vocab and key(w) in vocab and key(h) + key(w) not in vocab)):
                 pw[-1] = (h[:-1] + w, li - 1, letters(h[:-1]), li)
@@ -70,7 +75,9 @@ def place(ours, plines):
                 pw[-1] = (h + w, li - 1, letters(h), li)     # the reader missed the hyphen ("re" for "re-")
             else:
                 pw.append((w, li, None, None))
-    ops = C.opcodes([key(w) for w, _ in ours], [key(x[0]) for x in pw])
+    # a word of marks alone keys as "": it would match any other such word, so it matches none
+    ops = C.opcodes([key(w) or f"\0o{i}" for i, (w, _) in enumerate(ours)],
+                    [key(x[0]) or f"\0p{j}" for j, x in enumerate(pw)])
     line_of, matched, cut, rest = ([None] * len(ours) for _ in range(4))
     apart = [False] * len(ours)
     for tag, i1, i2, j1, j2 in ops:
@@ -87,22 +94,23 @@ def place(ours, plines):
                 line_of[i1 + t], matched[i1 + t] = x[1], False
                 if i2 - i1 == j2 - j1:          # one for one: a misread split word still splits
                     cut[i1 + t], rest[i1 + t] = x[2], x[3]
+    at = [split_at(w, cut[i]) if cut[i] else None for i, (w, _) in enumerate(ours)]
     last = 0
     for i in range(len(ours)):
         if line_of[i] is None:
             line_of[i] = last
-        last = rest[i] if cut[i] else line_of[i]
+        last = rest[i] if at[i] else line_of[i]
     by_line, runs = {}, []
     for i, (w, st) in enumerate(ours):
         if apart[i]:
             if i == 0 or not apart[i - 1]:
-                runs.append(((rest[i - 1] if cut[i - 1] else line_of[i - 1]) if i else -1, []))
+                runs.append(((rest[i - 1] if at[i - 1] else line_of[i - 1]) if i else -1, []))
             runs[-1][1].append((w, st))
             continue
-        at = split_at(w, cut[i]) if cut[i] else None
-        if at:
-            by_line.setdefault(line_of[i], []).append((w[:at] + "-", st, bool(matched[i])))
-            by_line.setdefault(rest[i], []).append((w[at:], st, bool(matched[i])))
+        if at[i]:
+            k = at[i]           # our own hyphen at the cut ("ex-professo") is the print's
+            by_line.setdefault(line_of[i], []).append((w[:k].rstrip("-") + "-", st, bool(matched[i])))
+            by_line.setdefault(rest[i], []).append((w[k:].lstrip("-"), st, bool(matched[i])))
         else:
             by_line.setdefault(line_of[i], []).append((w, st, bool(matched[i])))
     return by_line, runs
