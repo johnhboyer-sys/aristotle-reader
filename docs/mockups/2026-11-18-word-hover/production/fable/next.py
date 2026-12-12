@@ -24,7 +24,10 @@ rank = {w: i for i, w in enumerate(ORDER)}
 def key(s):
     w, b, c, slot, p = re.fullmatch(r"(.+?)-(\d+)-(\d+)-(\w+?)-p(\d+)", s).groups()
     return (rank.get(w, len(ORDER)), w, slot, int(b), int(c), int(p))
-todo = sorted((s for s in stems if s not in claimed and s not in done), key=key)
+import os
+upto = os.environ.get("NEXT_UPTO")  # e.g. Meta: claim nothing past that work
+todo = sorted((s for s in stems if s not in claimed and s not in done
+               and (not upto or key(s)[0] <= rank[upto])), key=key)
 cap = int(sys.argv[1]); out = []
 for s in todo:
     if len(out) >= cap and s.rsplit("-p", 1)[0] != out[-1].rsplit("-p", 1)[0]: break
