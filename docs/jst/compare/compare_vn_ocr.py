@@ -127,6 +127,16 @@ def is_note(ln):
     return bool(re.match(r"^[\dIl]{1,2}\)", ln["words"][0][0]))
 
 
+def list_item(ln, above):
+    """A line opening "N)" whose number follows the last "M)" in the lines above: an item of a
+    list in the body, not a footnote (footnotes start each page at 1).  Over the three tomes
+    this spares t1 pdf p. 681 L ("4) Con-" / "5) Omnia") and R ("2) Habere" / "3) Habere") only."""
+    num = lambda m: int(m.replace("I", "1").replace("l", "1"))   # OCR reads 1 as I or l (is_note)
+    n = re.match(r"^([\dIl]{1,2})\)", ln["words"][0][0])
+    prev = re.findall(r"(?<![\w(])([\dIl]{1,2})\)", " ".join(w for l in above for w, _ in l["words"]))
+    return bool(n and prev and num(prev[-1]) == num(n.group(1)) - 1)
+
+
 NUMISH = re.compile(r"^(?=.*\d)[\dIil|/?s.,]{1,4}$")
 
 
@@ -312,10 +322,13 @@ def ocr_tokens(ocr_dir: Path, tome: str, kraken: dict = None, extra: dict = None
             # footnotes: a block at the foot of the column, in smaller type or numbered "1)"
             while body and ((med and body[-1]["x_size"] < 0.85 * med) or is_note(body[-1])):
                 body.pop(); page_info["note_lines"] += 1
-            # a numbered note whose continuation lines escaped the test above
+            # a numbered note whose continuation lines escaped the test above; not an item of a
+            # list the body is counting ("N)" after "N-1)" in the three lines above: t1 pdf p. 681)
             for k, ln in enumerate(body):
                 if k > len(body) * 0.6 and is_note(ln):
-                    page_info["note_lines"] += len(body) - k; body = body[:k]; break
+                    if not list_item(ln, body[max(0, k - 3):k]):
+                        page_info["note_lines"] += len(body) - k; body = body[:k]
+                    break   # after a list item, stop: Tesseract reads its later "7)" as "1)" (t1 pdf p. 681 R 28)
             off = gx if side == "R" else 0
             ids = [f"{tome}-p{p:04d}-{side}-{li:02d}" for li in range(len(body))]
             # a column with headings but no body line: they hang off the id its line 00 would have
@@ -778,6 +791,38 @@ def selftest():
         R = [big(40, 20, 200, "THOMISTICUS", 15)] + body(200, 5, 30, 480)
         _, page, lines, txt, heads = run(L, R, head=False)
         assert heads == {P + "L-00+h1": "DE FINE"} and page["head_lines"] == 2, (heads, page)
+
+    @case
+    def f9_numbered_list_in_the_body_is_no_note():
+        # low in the column a line opens "3)" after body text holding "2)": an item of the body's
+        # list, so it and the lines after it stay body (t1 pdf p. 681 L "4) Con-" / "5) Omnia",
+        # R "2) Habere quanti-" / "3) Habere"); a "1)" there is still a note
+        L = body(160, 7, 20, 480) + [ln(440, ("vitia.", 20, 100), ("2)", 120, 150), ("Habere", 170, 300)),
+                                     ln(480, ("3)", 20, 50), ("Habere", 70, 200)), ln(520, ("nulum", 20, 120)),
+                                     ln(560, ("ipsum", 20, 120))]
+        lines = run(L, body(160, 5, 30, 480))[2]
+        got = [k for k in lines if k.startswith(P + "L-")]
+        assert got == [f"{P}L-{i:02d}" for i in range(11)], got
+        L[8] = ln(480, ("1)", 20, 50), ("Habere", 70, 200))
+        lines = run(L, body(160, 5, 30, 480))[2]
+        got = [k for k in lines if k.startswith(P + "L-")]
+        assert got == [f"{P}L-{i:02d}" for i in range(8)], got
+        # after a spared item the scan stops: a later item Tesseract reads as "1)" (p. 681 R 28,
+        # "7) Habere possidendo") stays body. Known limit: a real note "1)" lower in the same
+        # column in body-sized type would stay too (Codex 12-12, finding 1; no case in the data)
+        L[8] = ln(480, ("3)", 20, 50), ("Habere", 70, 200))
+        L[10] = ln(560, ("1)", 20, 50), ("Habere", 70, 200))
+        L.append(ln(600, ("ipsum", 20, 120)))
+        lines = run(L, body(160, 5, 30, 480))[2]
+        got = [k for k in lines if k.startswith(P + "L-")]
+        assert got == [f"{P}L-{i:02d}" for i in range(12)], got
+        # OCR's "I)" for 1) counts as 1: "2)" after "I)" is a list item
+        L = body(160, 7, 20, 480) + [ln(440, ("vitia.", 20, 100), ("I)", 120, 150), ("Habere", 170, 300)),
+                                     ln(480, ("2)", 20, 50), ("Habere", 70, 200)), ln(520, ("nulum", 20, 120)),
+                                     ln(560, ("ipsum", 20, 120))]
+        lines = run(L, body(160, 5, 30, 480))[2]
+        got = [k for k in lines if k.startswith(P + "L-")]
+        assert got == [f"{P}L-{i:02d}" for i in range(11)], got
 
     if fails:
         raise SystemExit("selftest failed:\n  " + "\n  ".join(fails))
