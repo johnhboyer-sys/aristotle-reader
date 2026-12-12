@@ -70,7 +70,7 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
     <figcaption class="cap">Tome 2, p. 200 of the scan (Reiser p. 180), right column.</figcaption></figure>
 </div></header>
 
-<nav aria-label="Steps"><a href="#texts">1 Texts</a><a href="#lines">2 Lines</a><a href="#kraken">3 Reader</a><a href="#three">4 Three readers</a><a href="#cards">5 Review page</a><a href="#sweeps">6 Sweeps</a><a href="#overlay">7 Ink check</a><a href="#badbox">8 Bad boxes</a><a href="#fullwidth">9 Full-width pages</a><a href="#ledger">10 Corrections</a><a href="#next">Still to do</a></nav>
+<nav aria-label="Steps"><a href="#texts">1 Texts</a><a href="#lines">2 Lines</a><a href="#kraken">3 Reader</a><a href="#three">4 Three readers</a><a href="#cards">5 Review page</a><a href="#sweeps">6 Sweeps</a><a href="#overlay">7 Ink check</a><a href="#badbox">8 Bad boxes</a><a href="#fullwidth">9 Full-width pages</a><a href="#ledger">10 Corrections</a><a href="#linecheck">11 Line check</a><a href="#unread">12 Unread lines</a><a href="#headings">13 Headings</a><a href="#underink">14 Under the ink</a><a href="#next">Still to do</a></nav>
 
 <main class="band" style="padding-top:0"><div class="wrap">
 
@@ -177,6 +177,48 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
     <tr><td>Reiser misprints VN fixed (kept apart)</td><td class="num">28</td></tr>
   </tbody></table></div></section>
 
+<section class="step" id="linecheck"><div>
+  <div class="n">Step 11</div><h2>The line check over the whole tome</h2>
+  <p>Earlier steps compared our text with the print one box at a time, so a line that no box held was never seen. This step lines up our whole text, once, against every printed line of the tome in reading order, then gives each printed line one status.</p>
+  <ul>
+    <li><b>same:</b> our words and punctuation are the print's.</li>
+    <li><b>punct:</b> the same words, other punctuation.</li>
+    <li><b>differ:</b> the words differ. This is a line to look at, not yet an error: the reader can misread.</li>
+    <li><b>heading:</b> a heading VN keeps as a section title, outside its text.</li>
+    <li><b>empty:</b> no words on either side.</li>
+  </ul>
+  <p>Tome 1 has 77,858 printed lines: 74,811 are the same (96.1%), 1,791 differ. The same alignment lists runs of our words that sit on no printed line. There are 14. Each is a line the list lacks, a page left out, or text VN has and the print does not.</p>
+  <p>The picture shows one. After t1 p. 713, left column, line 14, our text has ten words that no printed line holds. In the print, line 15 starts a new conclusion, <i>Sit prima conclusio</i>.</p>
+</div><div class="pics">
+  <figure><a href="img/linecheck-status.png"><img src="img/linecheck-status.png" alt="Bar chart: 74,811 lines same, 290 punctuation only, 1,791 differ, 875 heading, 91 empty"></a><figcaption class="cap">Tome 1: every printed line, by status.</figcaption></figure>
+  <figure><a href="img/linecheck-run.png"><img src="img/linecheck-run.png" alt="Four printed lines with a red band of our words between the second and third"></a><figcaption class="cap">t1 p. 713 L, lines 13 to 16. The red band is our text with no printed line to sit on.</figcaption></figure>
+</div></section>
+
+<section class="step" id="unread"><div>
+  <div class="n">Step 12</div><h2>Lines no reader read</h2>
+  <p>Tesseract left some printed lines unboxed, often at the foot of a column. Our words for them sat on the line above, unchecked. kraken's line finder (blla) boxes every line it sees. <code>find_unread.py</code> keeps the boxes that no Tesseract line covers, <code>read_unread.py</code> reads them, and they join the line list.</p>
+  <p>Where blla missed a line too, the box was drawn by hand: 30 boxes in <code>hand-boxes.json</code>. Together the three tomes have 1,752 such lines.</p>
+  <p>On t1 p. 119, right column, Tesseract stopped one line above the line numbered 30. The finder found that line (green), and the hand boxes (orange) cover the other 16 lines to the foot of the column.</p>
+</div><div class="pics">
+  <figure><a href="img/unread-foot-119.png"><img src="img/unread-foot-119.png" alt="Column foot with blue boxes on the top lines, a green box on one line, and orange boxes on the 16 lines below it"></a><figcaption class="cap">t1 p. 119 R. Blue: Tesseract's boxes. Green: found by blla. Orange: drawn by hand.</figcaption></figure>
+  <figure><a href="img/unread-foot.png"><img src="img/unread-foot.png" alt="Column foot with blue boxes above, six green boxes, and three orange boxes"></a><figcaption class="cap">t1 p. 715 R: six lines found, three drawn by hand.</figcaption></figure>
+</div></section>
+
+<section class="step" id="headings"><div>
+  <div class="n">Step 13</div><h2>Headings kept under the running head</h2>
+  <p>The line that runs across the top of a page (the running head) is not part of the text, so the comparison drops it. A section heading printed below it, a chapter title for example, is part of the text, and VN has it.</p>
+  <p>The script tells them apart by height: a running head starts within one line of the page's top, a heading lower. Headings stay, as lines of their own marked <code>+hN</code>; the running head goes. Across the three tomes 417 headings are kept: 159, 154, and 104.</p>
+</div><figure><a href="img/heading-kept.png"><img src="img/heading-kept.png" alt="Top of a page: the running head boxed in grey, the chapter heading boxed in green"></a><figcaption class="cap">t1 p. 88 (Reiser p. 46). Grey: running head, dropped. Green: the heading, kept. Tesseract cut the running head in two at the gutter.</figcaption></figure></section>
+
+<section class="step" id="underink"><div>
+  <div class="n">Step 14</div><h2>Each reading under its ink</h2>
+  <p>On a card, each word of a reading now sits directly under the printed word it transcribes. The picture is set so its first word is over the first word, and each column widens until its word starts where its ink starts. A wrong word shows against the exact ink it misreads.</p>
+  <p>This needs width. On a phone the picture is narrower than the words, so the page keeps the plain layout: the readings run in a row and slide sideways.</p>
+</div><div class="pics">
+  <figure><a href="img/review-card-inkalign.png"><img src="img/review-card-inkalign.png" alt="Two review cards at laptop width; each word of the readings sits under its printed word"></a><figcaption class="cap">At 1300 px wide.</figcaption></figure>
+  <figure style="max-width:300px"><a href="img/review-card-inkalign-phone.png"><img src="img/review-card-inkalign-phone.png" alt="A review card at phone width; the readings are plain rows"></a><figcaption class="cap">At 402 px wide: no alignment, by design.</figcaption></figure>
+</div></section>
+
 <section class="step" id="next" style="grid-template-columns:minmax(0,1fr)"><div>
   <h2>Still to do</h2>
   <ul class="todo">
@@ -185,7 +227,7 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
     <li>Decide three questions on the corrections file: quotation-mark style, word division, and the machine verdicts.</li>
     <li>Apply the corrections, and send the file to VN.</li>
   </ul>
-  <p class="cap">Updated 9 December 2026. Each new step is added here with its pictures as it is built.</p>
+  <p class="cap">Updated 11 December 2026. Each new step is added here with its pictures as it is built.</p>
 </div></section>
 
 </div></main>
