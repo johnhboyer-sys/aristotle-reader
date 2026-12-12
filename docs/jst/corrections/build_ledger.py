@@ -493,7 +493,194 @@ def map_lines(lines, vn, stats):
         ln["unmapped"] = bad
         stats["pieces unmapped"] += bad
         stats["lines with an unmapped VN piece"] += bool(bad)
+    place_moves(lines, vn, stats)
     return lines
+
+
+# ---------------- moves: VN text the print has in another place ----------------
+
+MOVES_TSV = Path(__file__).with_name("moves.tsv")
+MOVES_OUT = VN_DIR / "scan/work/ledger-moves.json"
+MOVES = {}   # tome -> [resolved move], set by place_moves
+
+
+def resolve_move(vn, m):
+    """A move's VN offsets, from its phrases: the cut (src, o0, o1) runs from the paragraph
+    break before cut_from to cut_to's end; the paste point (dst, at) is paste_after's end.
+    Stops unless each phrase is once in the tome, the cut runs from a paragraph's start to a
+    paragraph's end or its section's, the paste point is a paragraph's end or its section's,
+    and the target section does not already hold cut_from (the moved text starts with it)."""
+    def find(p):
+        return [(sid, x.start()) for sid, sec in vn.sections.items() for x in re.finditer(re.escape(p), sec["text"])]
+
+    def stop(why):
+        raise SystemExit(f"move {m['id']}: {why}")
+    ph = find(m["paste_after"])
+    if len(ph) != 1:
+        stop(f"paste_after {m['paste_after']!r} is in VN {len(ph)} times")
+    dst, at = ph[0][0], ph[0][1] + len(m["paste_after"])
+    cf = find(m["cut_from"])
+    if any(sid == dst for sid, _ in cf):
+        stop(f"the target section {dst} already holds {m['cut_from']!r}")
+    if len(cf) != 1:
+        stop(f"cut_from {m['cut_from']!r} is in VN {len(cf)} times")
+    src, p0 = cf[0]
+    t, d = vn.sections[src]["text"], vn.sections[dst]["text"]
+    if p0 < 2 or t[p0 - 2:p0] != "\n\n":
+        stop("the cut does not start a paragraph")
+    ct = find(m["cut_to"])
+    if len(ct) != 1 or ct[0][0] != src or ct[0][1] < p0:
+        stop(f"cut_to {m['cut_to']!r} is not once in VN, after cut_from")
+    o0, o1 = p0 - 2, ct[0][1] + len(m["cut_to"])
+    if o1 != len(t) and t[o1:o1 + 2] != "\n\n":
+        stop("the cut does not end a paragraph")
+    if at != len(d) and d[at:at + 2] != "\n\n":
+        stop("the paste point is not a paragraph's end")
+    return {"id": m["id"], "tome": vn.tome, "src": src, "o0": o0, "o1": o1, "dst": dst, "at": at,
+            "head": t[o0:o0 + 60], "tail": t[max(o1 - 60, o0):o1], "anchor": d[max(at - 60, 0):at]}
+
+
+def check_move_edges(moves, edits):
+    """Stop on an edit (sid, o0, o1, new) that crosses a move's cut, starts at its start or
+    ends at its end, or is an insertion at either end; or that starts or crosses at the
+    paste point, or is an insertion there: corrected text would widen it into both pieces,
+    or set its words on the wrong side of a seam, and find_replace would make no paste.  An
+    edit that ends at the paste point, before it, is made, and the span follows it."""
+    for mv in moves:
+        a, b = mv["o0"], mv["o1"]
+        for e in edits:
+            sid, e0, e1 = e[:3]
+            if sid == mv["src"] and (e0 < a < e1 or e0 < b < e1 or e0 == a or e1 == b) \
+                    or sid == mv["dst"] and (e0 == mv["at"] or e0 < mv["at"] < e1):
+                raise SystemExit(f"move {mv['id']}: an edit crosses or touches its edge: {e[:3]}")
+
+
+def check_ruled_targets(lines, ruled):
+    """Stop on a ruled line among a move's target lines that holds none of the move's VN
+    words (other VN words there are the line build's, not the print's text): compare_tome
+    would make no row of John's ruling, or one against the wrong words, and say so only in a
+    count.  Returns {move id: [ruled target lines, those with none of its words]}."""
+    got, bad = collections.defaultdict(lambda: [0, 0]), []
+    for ln in lines:
+        if ln.get("move") and ln["id"] in ruled:
+            got[ln["move"]][0] += 1
+            if not ln["move_toks"]:
+                got[ln["move"]][1] += 1
+                bad.append(ln["id"])
+    if bad:
+        raise SystemExit(f"ruled lines a move's text should be on hold none of its VN words: {bad}")
+    return got
+
+
+def target_ids(spec, lines):
+    """The lines of target_lines ("t1-p0564-L-10..L-45 ..."), in the line build's order."""
+    rng = []
+    for part in spec.split():
+        x = re.fullmatch(r"(t\d)-p(\d{4})-([LRF])-(\d+)\.\.([LRF])-(\d+)", part)
+        if not x or x.group(3) != x.group(5):
+            raise SystemExit(f"moves.tsv: bad target range {part!r}")
+        rng.append((int(x.group(2)), x.group(3), int(x.group(4)), int(x.group(6))))
+    return [ln for ln in lines if any(ln["page"] == p and ln["col"] == c and a <= ln["line"] <= b for p, c, a, b in rng)]
+
+
+def place_moves(lines, vn, stats):
+    """moves.tsv: VN text the print has in another place (John, 12-11: our text follows the
+    print's order).  The span's VN tokens go onto the move's target lines (put_span).  No
+    text changes here: this
+    lets rulings on the target lines make rows (compare_tome finds VN's words only through
+    ln["toks"]).  The anchor is checked first, on the line build's own placement: after_line
+    holds the target section's last word before the paste point."""
+    MOVES[vn.tome] = []
+    if not MOVES_TSV.exists():
+        return
+    specs = list(csv.DictReader([l for l in open(MOVES_TSV, encoding="utf-8") if not l.startswith("#")], delimiter="\t"))
+    for m in specs:
+        if m["tome"] != vn.tome:
+            continue
+        mv = resolve_move(vn, m)
+        off = lambda k: vn.toks[vn.vt2tok[k]]          # (raw, sid, o0, o1) of vt token k
+        span = [k for k in range(len(vn.vt)) if vn.vt[k][3] == mv["src"] and mv["o0"] <= off(k)[2] < mv["o1"]]
+        last = max((k for k in range(len(vn.vt)) if vn.vt[k][3] == mv["dst"] and off(k)[2] < mv["at"]), default=None)
+        anchor = next((ln for ln in lines if ln["id"] == m["after_line"]), None)
+        if anchor is None or last is None or last not in anchor["toks"]:
+            raise SystemExit(f"move {m['id']}: the line build does not put section {mv['dst']}'s last word "
+                             f"before the paste point on {m['after_line']}")
+        targets = target_ids(m["target_lines"], lines)
+        taken = put_span(lines, targets, span, [vn.vt[k][0] for k in span])
+        for ln in targets:
+            ln["move"] = m["id"]
+        mv.update(words=len(span), taken=taken, targets=len(targets), held=sum(bool(ln["toks"]) for ln in targets),
+                  after_line=m["after_line"], why=m["why"])
+        MOVES[vn.tome].append(mv)
+        stats["move: span tokens taken off lines outside the target"] += len(taken)
+
+
+def put_span(lines, targets, span, words):
+    """A move's VN tokens (span, their words in words) onto its target lines, each on one
+    line only: off every line that holds one, then aligned with the print's words on the
+    target lines (C.opcodes): a VN word goes to its print partner's line, a run in a
+    replaced block by its place in the run, and a VN word with no partner to the line of
+    the word before it.  Each target line records the span's tokens on it (move_toks).  A
+    span token's edge and unboxed marks (edge_toks, nobox_toks) go with the lines outside
+    the targets; on a target line the line build's own stay if the token stays there.
+    Returns the ids of the lines outside the targets they came off."""
+    tset = {id(ln) for ln in targets}
+    sset, taken = set(span), []
+    for ln in lines:
+        if not sset & set(ln["toks"]):
+            continue
+        if id(ln) not in tset:
+            taken.append(ln["id"])
+        for f in ("toks", "edge_toks", "nobox_toks"):
+            if f in ln and (f == "toks" or id(ln) not in tset):
+                ln[f] = [k for k in ln[f] if k not in sset]
+    pw = []                                       # the print's words: (fold, target index), halves joined
+    for ti, ln in enumerate(targets):
+        for w in ln["ocr"]:
+            f = C.fold(w)
+            if not f:
+                continue
+            if pw and pw[-1][2] and ti > pw[-1][1]:
+                pw[-1] = (pw[-1][0] + f, pw[-1][1], False)
+            else:
+                pw.append((f, ti, w.endswith("-")))
+    line_of, prev = [], 0
+    for tag, i1, i2, j1, j2 in C.opcodes(words, [x[0] for x in pw]):
+        for i in range(i1, i2):
+            if tag == "equal":
+                prev = pw[j1 + i - i1][1]
+            elif tag == "replace":
+                prev = pw[j1 + ((i - i1) * (j2 - j1)) // (i2 - i1)][1]
+            line_of.append(prev)
+    for k, ti in zip(span, line_of):
+        targets[ti]["toks"].append(k)
+    for ln in targets:
+        ln["toks"].sort()
+        ln["move_toks"] = [k for k in ln["toks"] if k in sset]
+        for f in ("edge_toks", "nobox_toks"):
+            if f in ln:
+                ln[f] = [k for k in ln[f] if k not in sset or k in ln["move_toks"]]
+    return taken
+
+
+def move_rows(mv, vn, line_by_id):
+    """The move's two rows, numbered after every other: the cut, (src, o0, o1, ""), and the
+    paste, (dst, at, at, the span as corrected; find_replace sets it).  vn_reads and
+    should_read show the span's first and last six words; the find/replace pair carries it all."""
+    words = re.findall(r"\S+", re.sub(r"\^\[[^\]]*\]", "", vn.sections[mv["src"]]["text"][mv["o0"]:mv["o1"]]).replace("#", ""))
+    short = " ".join(words[:6]) + " … " + " ".join(words[-6:])
+    out = []
+    for part, sid, e0, e1, lid in (("cut", mv["src"], mv["o0"], mv["o1"], (mv["taken"] or [mv["after_line"]])[0]),
+                                   ("paste", mv["dst"], mv["at"], mv["at"], mv["after_line"])):
+        ln, sec = line_by_id[lid], vn.sections[sid]
+        out.append({"tome": mv["tome"], "vn_part": Path(sec["file"]).stem.replace(".la-en", ""), "vn_file": sec["file"],
+                    "vn_section": sid, "print_location": loc_str(mv["tome"], [ln]),
+                    "sort": (mv["tome"], ln["page"], ln["col"], ln["line"], 0), "source_file": MOVES_TSV.name, "lines": [],
+                    "vn_context": f"[[{short}]]" if part == "cut" else "… " + " ".join(sec["text"][:e0].split()[-6:]) + " [[]]",
+                    "vn_reads": short if part == "cut" else "", "should_read": "" if part == "cut" else short,
+                    "kind": "moved text", "basis": BASIS_JOHN, "status": f"move {mv['id']} ({part}): {mv['why']}",
+                    "edit": (sid, e0, e1, ""), "move": (part, mv["id"])})
+    return out
 
 
 # ---------------- comparison ----------------
@@ -1357,7 +1544,7 @@ def count_occ(s, sub):
 def find_replace(rows, vn_by_tome):
     """For each row, a find string unique in its section's current text and its
     replacement; edits in one section are applied in row order."""
-    cur, applied = {}, collections.defaultdict(list)
+    cur, applied, moved = {}, collections.defaultdict(list), {}
     for r in rows:
         r["find"], r["replace"] = "", ""
         if not r.get("edit"):
@@ -1367,6 +1554,22 @@ def find_replace(rows, vn_by_tome):
         vn = vn_by_tome[r["tome"]]
         if sid not in cur:
             cur[sid] = vn.sections[sid]["text"]
+        if r.get("move") and r["move"][0] == "cut":
+            # the span as corrected by the edits before it (edits inside it are carried with it)
+            if any(x[0] < o0 < x[1] or x[0] < o1 < x[1] for x in applied[sid]):
+                raise SystemExit(f"move {r['move'][1]}: an edit crosses the cut")
+            t = cur[sid]
+            a = o0 + sum(x[2] for x in applied[sid] if x[1] <= o0)
+            b = o1 + sum(x[2] for x in applied[sid] if x[1] <= o1)
+            if count_occ(t, t[a:b]) != 1:
+                raise SystemExit(f"move {r['move'][1]}: the cut is not once in section {sid}")
+            moved[r["move"][1]] = r["find"] = t[a:b]
+            cur[sid] = t[:a] + t[b:]
+            applied[sid].append((o0, o1, a - b))
+            continue
+        if r.get("move"):            # the paste: the cut's text, after its anchor
+            new = moved[r["move"][1]]
+            r["edit"] = (sid, o0, o1, new)
         clash = [x for x in applied[sid] if x[0] < o1 and o0 < x[1] or (o0 == o1 and x[0] <= o0 < x[1])]
         if clash:
             r["status"] = (r["status"] + "; " if r["status"] else "") + "check: overlaps an earlier edit in this section"
@@ -1411,13 +1614,23 @@ def find_replace(rows, vn_by_tome):
 
 # ---------------- hand fixes ----------------
 
-def hand_fixes(L, vn_by_tome, line_by_id, stats):
+def hand_fixes(L, vn_by_tome, line_by_id, stats, accepted, lines=None):
     """Apply hand-fixes.tsv: rows no rule gets right.  An entry that matches no row, or
-    more than one, stops the build, so a rebuild that changes the rows shows here."""
-    lines = [l for l in open(HAND, encoding="utf-8") if not l.startswith("#")]
+    more than one, stops the build, so a rebuild that changes the rows shows here.  An
+    entry with `needs` (line ids) waits for John's accept on each of those lines (accepted:
+    the ids accepted in any rulings file, as read, before the line build sets any aside):
+    until then it makes no row and is counted; an add's phrase is checked all the same."""
+    if lines is None:
+        lines = [l for l in open(HAND, encoding="utf-8") if not l.startswith("#")]
     for e in csv.DictReader(lines, delimiter="\t"):
         e = {k: (v or "").replace("\\n", "\n") for k, v in e.items()}   # "\n" in a field: VN's paragraph break
         act, at, match = e["action"], e["line"], e["match"]
+        needs = e.get("needs", "").split()
+        waiting = [n for n in needs if n not in accepted]
+        if waiting and not (act.startswith("add") or act == "insert"):
+            stats["skip: hand fix waiting for John's ruling (needs)"] += 1
+            stats.setdefault("_waiting", []).append((act, at, " ".join(waiting)))
+            continue
         if act.startswith("add") or act == "insert":
             tome = at[:2]
             vn = vn_by_tome[tome]
@@ -1446,6 +1659,12 @@ def hand_fixes(L, vn_by_tome, line_by_id, stats):
             text = vn.sections[sid]["text"]
             if not e["should_read"] and text[o1:o1 + 1] == " ":
                 o1 += 1
+            elif not e["should_read"] and text[o0 - 1:o0] == " ":
+                o0 -= 1          # no space after the words (a paragraph's end): the one before them
+            if waiting:
+                stats["skip: hand fix waiting for John's ruling (needs)"] += 1
+                stats.setdefault("_waiting", []).append((act, at, " ".join(waiting)))
+                continue
             ln = line_by_id[at]
             sec = vn.sections[sid]
             row = {"tome": tome, "vn_part": Path(sec["file"]).stem.replace(".la-en", ""), "vn_file": sec["file"],
@@ -1625,11 +1844,14 @@ def round_trip(rows, vn_by_tome, all_lines, ruled_text, stats):
     pos = {t: {ln["id"]: i for i, ln in enumerate(all_lines[t])} for t in all_lines}
     by_sec = collections.defaultdict(list)
     for r in rows:
-        if r.get("edit"):
+        if r.get("edit") and not r.get("move"):
             sid, o0, o1, new = r["edit"]
             by_sec[(r["tome"], sid)].append((o0, o1, new))
     looked = 0
     for r in rows:
+        if r.get("move"):
+            stats["round trip: move rows, checked by the move check and the line check"] += 1
+            continue
         e = r.get("edit")
         if not e:
             r["review"] = r.get("review") or "round trip: the row has no edit to check"
@@ -1763,6 +1985,10 @@ def row_gate(rows, vn_by_tome, words):
     fault shows the day it appears (row-gate.tsv).  It lists; it removes nothing."""
     out = []
     for r in rows:
+        if r.get("move"):
+            out.append((r["n"], r["print_location"], r["basis"][:30], r["vn_reads"][:80], r["should_read"][:120],
+                        f"move: {r['move'][0]} {r['move'][1]}"))
+            continue
         why = []
         vw = UNIT.findall(vnconv(r["vn_reads"]).replace("*", ""))
         pw = UNIT.findall(vnconv(r["should_read"]))
@@ -1808,7 +2034,94 @@ def section_with(vn_by_tome, phrase):
     return hits
 
 
-def self_test(rows, misprints, vn_by_tome):
+def stops(f):
+    """Does f stop the build?"""
+    try:
+        f()
+    except SystemExit:
+        return True
+    return False
+
+
+class FakeVN:
+    tome = "t0"
+
+    def __init__(self, texts):
+        self.sections = {sid: {"text": t} for sid, t in texts.items()}
+
+
+def self_test(rows, misprints, vn_by_tome, line_by_id):
+    # moves (moves.tsv): the build stops on a cut or a paste point off a paragraph's edge, on
+    # text the target already holds, on an edit across the cut or at its edges or at the paste
+    # point, and on a ruled target line holding none of the move's VN words
+    spec = {"id": "x", "tome": "t0", "cut_from": "## HEAD", "cut_to": "Cc dd.", "paste_after": "Ee ff."}
+    src = "Aa bb.\n\n## HEAD\n\nCc dd."
+    mv = resolve_move(FakeVN({1: src, 2: "Ee ff."}), spec)
+    assert (mv["src"], mv["o0"], mv["o1"], mv["dst"], mv["at"], mv["anchor"]) == (1, src.index("\n\n##"), len(src), 2, 6, "Ee ff.")
+    assert stops(lambda: resolve_move(FakeVN({1: "Aa bb. ## HEAD\n\nCc dd.", 2: "Ee ff."}), spec))     # cut mid-paragraph
+    assert stops(lambda: resolve_move(FakeVN({1: src + " Gg.", 2: "Ee ff."}), spec))                  # cut ends mid-paragraph
+    assert stops(lambda: resolve_move(FakeVN({1: src, 2: "Ee ff. Hh."}), spec))                       # paste mid-paragraph
+    assert stops(lambda: resolve_move(FakeVN({1: "Aa bb.", 2: "Ee ff." + src[6:]}), spec))           # already moved
+    o0, o1 = mv["o0"], mv["o1"]
+    assert stops(lambda: check_move_edges([mv], [(1, 3, o0 + 4, "x")]))       # an edit across the cut
+    assert stops(lambda: check_move_edges([mv], [(1, o0 + 4, o1 + 0, "x")]))  # ... ending at its end
+    assert stops(lambda: check_move_edges([mv], [(1, o1 - 1, o1 + 1, "x")]))  # an edit across the cut's end
+    assert stops(lambda: check_move_edges([mv], [(1, o0, o0 + 4, "x")]))      # starting at its start
+    assert stops(lambda: check_move_edges([mv], [(1, o0, o0, "x")]))          # an insertion at the cut's start
+    assert stops(lambda: check_move_edges([mv], [(1, o1, o1, "x")]))          # ... at its end
+    assert stops(lambda: check_move_edges([mv], [(2, 6, 6, "x")]))            # ... at the paste point
+    assert stops(lambda: check_move_edges([mv], [(2, 6, 9, "x")]))            # an edit starting at the paste point
+    assert not stops(lambda: check_move_edges([mv], [(2, 3, 6, "x")]))        # one ending at it, before it, is made:
+    fr = [{"tome": "t0", "edit": (2, 3, 6, "FF."), "status": ""},             # the edit, then the span
+          {"tome": "t0", "edit": (1, o0, o1, ""), "status": "", "move": ("cut", "x")},
+          {"tome": "t0", "edit": (2, 6, 6, ""), "status": "", "move": ("paste", "x")}]
+    tx = {1: src, 2: "Ee ff."}
+    find_replace(fr, {"t0": FakeVN(tx)})
+    for r in fr:
+        assert not r["status"] and count_occ(tx[r["edit"][0]], r["find"]) == 1, r
+        tx[r["edit"][0]] = tx[r["edit"][0]].replace(r["find"], r["replace"], 1)
+    assert tx == {1: "Aa bb.", 2: "Ee FF." + src[o0:]}, tx
+    assert stops(lambda: check_move_edges([mv], [(2, 4, 8, "x")]))            # ... across it
+    assert not stops(lambda: check_move_edges([mv], [(1, o0 + 4, o0 + 6, "x"), (2, 0, 2, "x"), (1, 0, 2, "x")]))
+    # a ruled target line holding VN words, none of them the move's, stops; one with a word of
+    # the move's does not, and is counted
+    assert stops(lambda: check_ruled_targets([{"id": "a", "move": "x", "toks": [5], "move_toks": []}], {"a": {}}))
+    assert check_ruled_targets([{"id": "a", "move": "x", "toks": [5, 7], "move_toks": [7]}, {"id": "b", "toks": []}],
+                               {"a": {}, "b": {}}) == {"x": [1, 0]}
+    # put_span: a span token the line build already set on a target line ends on one line only
+    # (span 1-3, "aa bb cc"; the line build put 1 and 2 outside the targets and 2 on the wrong
+    # target line too)
+    out_, t0_, t1_ = ({"id": "o", "toks": [1, 2], "ocr": []}, {"id": "t0", "toks": [9], "ocr": ["aa", "bb"]},
+                      {"id": "t1", "toks": [2], "ocr": ["cc"]})
+    assert put_span([out_, t0_, t1_], [t0_, t1_], [1, 2, 3], ["aa", "bb", "cc"]) == ["o"]
+    assert (out_["toks"], t0_["toks"], t1_["toks"], t0_["move_toks"], t1_["move_toks"]) == ([], [1, 2, 9], [3], [1, 2], [3])
+    # ... and edge and unboxed marks: one earned on a line outside the targets goes, and one a
+    # target line had from the line build stays if the token stays on that line
+    out_ = {"id": "o", "toks": [1], "edge_toks": [1], "nobox_toks": [1], "ocr": []}
+    t0_ = {"id": "t0", "toks": [2, 3, 9], "edge_toks": [2, 9], "nobox_toks": [3], "ocr": ["aa", "bb"]}
+    t1_ = {"id": "t1", "toks": [], "ocr": ["cc"]}
+    put_span([out_, t0_, t1_], [t0_, t1_], [1, 2, 3], ["aa", "bb", "cc"])
+    assert (out_["edge_toks"], out_["nobox_toks"], t0_["toks"], t0_["edge_toks"], t0_["nobox_toks"], t1_["toks"]) \
+        == ([], [], [1, 2, 9], [2, 9], [], [3]) and "edge_toks" not in t1_
+    # a hand fix with `needs` makes no row until John accepts its lines, and one when he has
+    hand = [l for l in open(HAND, encoding="utf-8") if not l.startswith("#")]
+    head, need = hand[0], [l for l in hand[1:] if (next(csv.DictReader([hand[0], l], delimiter="\t")).get("needs") or "").strip()]
+    assert len(need) >= 2, "no hand fix with `needs` to test"
+    ids = {i for l in need for i in next(csv.DictReader([head, l], delimiter="\t"))["needs"].split()}
+    c, Lw = collections.Counter(), Ledger()
+    hand_fixes(Lw, vn_by_tome, line_by_id, c, {}, [head] + need)
+    assert not Lw.rows and c["skip: hand fix waiting for John's ruling (needs)"] == len(need)
+    # ... it gates on the accepts as read (main's `accepted`), so an accept the line build sets
+    # aside later (apply_hang drops a column's foot from `ruled`) still makes the row
+    ruled_ = {i: {"detail": "x"} for i in ids}
+    accepted_ = frozenset(ruled_)
+    ruled_.clear()
+    c, La = collections.Counter(), Ledger()
+    hand_fixes(La, vn_by_tome, line_by_id, c, accepted_, [head] + need)
+    assert len(La.rows) == len(need) and not c["skip: hand fix waiting for John's ruling (needs)"]
+    for r in La.rows:      # a deletion takes one space with it, after the words or else before them
+        sid, e0, e1, new = r["edit"]
+        assert new == "" and vn_by_tome[r["tome"]].sections[sid]["text"][e0:e1] in (" " + r["vn_reads"], r["vn_reads"] + " ")
     # a stale verdict holds when VN's words only moved at the line's edges, away from it
     # (t3 pdf p. 150 R 0, t3 pdf p. 158 R 0), not when its own words moved (t2 pdf p. 370 L 45)
     # or the line's words changed inside (t2 pdf p. 882 L 36, "fulminis. Si" became "ful-")
@@ -1879,7 +2192,11 @@ def self_test(rows, misprints, vn_by_tome):
         for sid, s in vn.sections.items():
             texts[(s["file"], sid)] = s["text"]
     applied, failed = 0, []
+    nwords = lambda: sum(len(UNIT.findall(t)) for t in texts.values())
+    before_moves = None
     for r in rows:
+        if r.get("move") and before_moves is None:
+            before_moves = nwords()
         if not r["find"]:
             failed.append((r["n"], "no find string", r["status"]))
             continue
@@ -1891,6 +2208,24 @@ def self_test(rows, misprints, vn_by_tome):
             continue
         texts[k] = t.replace(r["find"], r["replace"], 1)
         applied += 1
+    # each move: two rows, the last ones; with every row made, the span's first and last
+    # eight words are once in the tome, in the target section, and no word is gained or lost
+    mrows = [r for r in rows if r.get("move")]
+    nm = sum(len(v) for v in MOVES.values())
+    if len(mrows) != 2 * nm or rows[len(rows) - len(mrows):] != mrows:
+        fails.append(f"move rows: {len(mrows)} for {nm} moves, or not last")
+    for r in mrows:
+        if r["move"][0] != "cut":
+            continue
+        mv = next(m for t in MOVES.values() for m in t if m["id"] == r["move"][1])
+        ws = list(re.finditer(r"\S+", r["find"]))
+        tt = {k: v for k, v in texts.items() if k[1] in vn_by_tome[mv["tome"]].sections}
+        for name, ph in (("first", r["find"][ws[0].start():ws[7].end()]), ("last", r["find"][ws[-8].start():ws[-1].end()])):
+            where = [k[1] for k, v in tt.items() for _ in range(count_occ(v, ph))]
+            if where != [mv["dst"]]:
+                fails.append(f"move {mv['id']}: its {name} eight words are in sections {where}, not once in {mv['dst']}")
+    if before_moves is not None and nwords() != before_moves:
+        fails.append(f"the moves change the word count: {before_moves} -> {nwords()}")
     return fails, conv, applied, failed
 
 
@@ -1923,6 +2258,9 @@ def main():
     for lid, (detail, src) in EXTRA.items():
         ruled.setdefault(lid, {"detail": detail, "file": src, "tier": 0})
     print(f"ids ruled (accept, after overrides): {len(ruled)} (+{len(EXTRA)} from HANDOFF-JST.md)")
+    # John's accepts as read, for hand fixes that wait on them (`needs`): the line build may
+    # set a ruled line aside below (apply_hang, excluded pages), and the accept still stands
+    accepted = frozenset(ruled)
 
     recs = [json.loads(l) for l in open(MACHINE, encoding="utf-8")]
     print(f"machine verdicts: {MACHINE.name}: {len(recs)} records")
@@ -1939,10 +2277,11 @@ def main():
     recs = [r for r in recs if r["id"] not in unsure]
     L = Ledger()
     vn_by_tome, mapped = {}, {}
-    unmapped_ruled = []
+    unmapped_ruled, ruled_targets = [], {}
     for tome in ("t1", "t2", "t3"):
         vn_by_tome[tome] = VN(tome)
         mapped[tome] = map_lines(by_tome[tome], vn_by_tome[tome], stats)
+        ruled_targets.update(check_ruled_targets(mapped[tome], ruled))
         unmapped_ruled += [ln["id"] for ln in mapped[tome] if ln["id"] in ruled and ln["unmapped"]]
     words = Words(vn_by_tome)
     reiser_pages()
@@ -1995,17 +2334,36 @@ def main():
                 L.misprints.append(r); noted += 1
                 break
     stats["skip: misprint VN's own note already records (misprint list)"] = noted
-    hand_fixes(L, vn_by_tome, {ln["id"]: ln for t in by_tome.values() for ln in t}, stats)
+    line_by_id = {ln["id"]: ln for t in by_tome.values() for ln in t}
+    hand_fixes(L, vn_by_tome, line_by_id, stats, accepted)
+    moves = [mv for t in ("t1", "t2", "t3") for mv in MOVES[t]]
+    check_move_edges(moves, [r["edit"] for r in L.rows if r.get("edit")])
     rows = sorted(L.rows, key=lambda r: (r["sort"][0], r["sort"][1], r["sort"][2], r["sort"][3], r["sort"][4]))
+    rows += [r for mv in moves for r in move_rows(mv, vn_by_tome[mv["tome"]], line_by_id)]   # numbered last
     for n, r in enumerate(rows, 1):
         r["n"] = n
     round_trip(rows, vn_by_tome, ALL_LINES, {k: v["detail"] for k, v in ruled.items()}, stats)
     # rows the round trip holds stay out of the export until reviewed (held-review.tsv)
     held_rt = [r for r in rows if r.get("review")]
     rows = [r for r in rows if not r.get("review")]
+    check_move_edges(moves, [r["edit"] for r in rows if r.get("edit") and not r.get("move")])   # the round trip widens some
     for n, r in enumerate(rows, 1):
         r["n"] = n
     find_replace(rows, vn_by_tome)
+    mis = sorted(L.misprints, key=lambda r: r["sort"])
+    for n, r in enumerate(mis, 1):
+        r["n"] = n
+        r["find"] = r["replace"] = ""
+    # the self-test before any output is written: a failing ledger (a move whose paste made
+    # no find string, say) leaves the files as they were
+    fails, conv, applied, failed = self_test(rows, mis, vn_by_tome, line_by_id)
+    if fails or failed:
+        for f in failed[:30]:
+            print(f"  edit not applied: row {f[0]}: {f[1]}: {f[2]!r}")
+        for f in fails:
+            print(f"SELF-TEST FAIL: {f}")
+        print(f"self-test: edits applied cleanly to a copy of VN: {applied} of {len(rows)}; nothing written")
+        return 1
     with open(OUT / "held-review.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["print_location", "basis", "vn_reads", "should_read", "lines", "why"])
@@ -2013,10 +2371,6 @@ def main():
             w.writerow([str(x).replace("\t", " ").replace("\n", "\\n") for x in
                         (r["print_location"], r["basis"], r["vn_reads"], r["should_read"], " ".join(r.get("lines", [])), r["review"])])
     print(f"held for review (the round trip): {len(held_rt)} -> {OUT / 'held-review.tsv'}")
-    mis = sorted(L.misprints, key=lambda r: r["sort"])
-    for n, r in enumerate(mis, 1):
-        r["n"] = n
-        r["find"] = r["replace"] = ""
 
     OUT.mkdir(parents=True, exist_ok=True)
     for path, rs in ((OUT / "vn-corrections.tsv", rows), (OUT / "vn-emended-misprints.tsv", mis)):
@@ -2035,7 +2389,11 @@ def main():
     (VN_DIR / "scan/work/ledger-edits.json").write_text(json.dumps(
         [{"n": r["n"], "tome": r["tome"], "sid": r["edit"][0], "o0": r["edit"][1], "o1": r["edit"][2],
           "new": r["edit"][3], "lines": r.get("lines", []), "review": r.get("review", ""), "status": r.get("status", "")}
-         for r in rows if r.get("edit")], ensure_ascii=False))
+         for r in rows if r.get("edit") and not r.get("move")], ensure_ascii=False))
+    # the moves, at VN's own offsets, for tome_align.ours_of to splice (kept out of ledger-edits.json,
+    # where the cut would blank its text on the column pages)
+    MOVES_OUT.write_text(json.dumps([{k: mv[k] for k in ("id", "tome", "src", "o0", "o1", "dst", "at", "head", "tail", "anchor")}
+                                     for mv in moves], ensure_ascii=False, indent=1) + "\n")
     (VN_DIR / "scan/work/ledger-lines.json").write_text(json.dumps(
         {"made_from": str(LINES), "rows": by_line, "footnotes": sorted(FOOTNOTE_IDS)}, ensure_ascii=False))
     with open(VN_DIR / "scan/work/stale-verdicts.jsonl", "w", encoding="utf-8") as f:
@@ -2060,6 +2418,13 @@ def main():
           f"({stats['pieces unmapped']} pieces)")
     print(f"ruled lines with an unmapped VN piece: {len(unmapped_ruled)} {unmapped_ruled[:10]}")
     print(f"ruled lines with no VN words near them: {stats['ruled lines with no VN words near them']} {stats.get('_unplaced', [])[:10]}")
+    print(f"moves: {len(moves)}" + "".join(
+        f"; {mv['id']} cut {mv['src']}[{mv['o0']}:{mv['o1']}] {mv['words']} words -> after {mv['dst']}[{mv['at']}]; "
+        f"anchor {mv['after_line']} confirmed by {LINES.name}; span tokens taken off {len(mv['taken'])} lines outside "
+        f"the target {mv['taken']}; target lines holding VN words: {mv['held']} of {mv['targets']}; "
+        f"ruled target lines: {ruled_targets.get(mv['id'], [0, 0])[0]}, with none of its words: "
+        f"{ruled_targets.get(mv['id'], [0, 0])[1]}" for mv in moves) + f" -> {MOVES_OUT.name}")
+    print(f"hand fixes waiting for John's ruling (needs): {len(stats.get('_waiting', []))} {stats.get('_waiting', [])}")
     print("ledger rows by basis and kind:")
     for (b, k), n in sorted(collections.Counter((r["basis"], r["kind"]) for r in rows).items()):
         print(f"  {n:5d}  {b} / {k}")
@@ -2069,20 +2434,13 @@ def main():
     for k, n in sorted(stats.items()):
         if k.startswith(("skip", "flag", "machine", "ruled lines whose", "round trip")) and not k.startswith("_"):
             print(f"  {n:6d}  {k}")
-    for k in ("_overlap", "_machine_unfound", "_machine_unplaced", "_edge", "_vn_has"):
+    for k in ("_overlap", "_machine_unfound", "_machine_unplaced", "_edge", "_vn_has", "_waiting"):
         if stats.get(k):
             print(f"{k[1:]}: {len(stats[k])}; first: {stats[k][:5]}")
 
     row_gate(rows, vn_by_tome, words)
-    fails, conv, applied, failed = self_test(rows, mis, vn_by_tome)
     print(f"self-test: rows differing only by VN's conventions: {conv}")
     print(f"self-test: edits applied cleanly to a copy of VN: {applied} of {len(rows)}")
-    for f in failed[:30]:
-        print(f"  edit not applied: row {f[0]}: {f[1]}: {f[2]!r}")
-    for f in fails:
-        print(f"SELF-TEST FAIL: {f}")
-    if fails or failed:
-        return 1
     print("self-test passed")
     return 0
 

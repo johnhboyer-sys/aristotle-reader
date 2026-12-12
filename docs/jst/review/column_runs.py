@@ -14,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import column_page as CP  # noqa: E402
+import tome_align as T  # noqa: E402
 B = CP.B
 
 
@@ -34,6 +35,7 @@ def main():
         vns[tome] = vn
         lines = B.map_lines(by_tome[tome], vn, collections.Counter())
         edits = [e for e in edits_all if e["tome"] == tome]
+        pieces = T.pieces_of(vn, edits, T.load_moves(tome))      # our order: a move's span after its paste point
         cols = collections.defaultdict(list)
         for ln in lines:
             cols[(ln["page"], ln["col"])].append(ln)
@@ -54,13 +56,8 @@ def main():
             if not toks or len(pj) < 20:
                 tally["columns skipped: no VN words or under 20 printed words"] += 1
                 continue
-            spans = collections.OrderedDict()
-            for t in toks:
-                _, sid, o0, o1 = vn.toks[t]
-                a, b = spans.get(sid, (o0, o1))
-                spans[sid] = (min(a, o0), max(b, o1))
             ours = []
-            for sid, (a, b) in spans.items():
+            for sid, a, b, _, _ in T.stretches(vn, toks, pieces):
                 s, tag = CP.corrected(vn, sid, a, b, edits)
                 ours += CP.words(s, tag)
             if not 0.6 <= len(ours) / len(pj) <= 1.6:

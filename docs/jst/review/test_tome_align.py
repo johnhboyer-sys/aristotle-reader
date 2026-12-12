@@ -1,7 +1,7 @@
 """Tests for tome_align.place: our words set on the printed lines by one alignment over the
 whole tome.
 
-    python3 -I docs/jst/review/test_tome_align.py      -> "selftest ok"
+    uv run -q --with pillow python -I docs/jst/review/test_tome_align.py   -> "selftest ok"
 """
 import sys
 from pathlib import Path
@@ -142,6 +142,141 @@ got = run("speciem, — Sed contra", ["speciem,", "— Sed contra"])
 check("29b a dash keeps its line", got == {0: ["speciem,"], 1: ["—", "Sed", "contra"]})
 check("30 a number with stop and comma restored", T.edge_numbers("L", ["solutione", "ad"], ["solutione", "ad", "3.,"])
       == ["solutione", "ad", "3.,"])
+
+# a move (build_ledger's ledger-moves.json): a span cut from section A and pasted at the end of
+# section B, with an edit inside it; our words follow the print's order, the edit made and tagged
+class FakeVN:
+    tome = "t0"
+
+    def __init__(self, texts):
+        self.sections = {sid: {"text": t} for sid, t in texts.items()}
+
+
+A = "Aa bb.\n\n## HEAD\n\nCc dd ee."
+vn = FakeVN({1: A, 2: "Ff gg.", 3: "Hh ii."})
+o0, o1 = A.index("\n\n## HEAD"), len(A)
+mv = [{"id": "m", "tome": "t0", "src": 1, "o0": o0, "o1": o1, "dst": 2, "at": len(vn.sections[2]["text"]),
+       "head": A[o0:o0 + 9], "tail": A[o1 - 6:o1], "anchor": "Ff gg."}]
+ed = [{"sid": 1, "o0": A.index("dd"), "o1": A.index("dd") + 2, "new": "DD", "review": ""}]
+got = T.ours_of(vn, ed, mv)
+check("31 move spliced", [w for w, _ in got] == ["Aa", "bb.", "Ff", "gg.", "HEAD", "Cc", "DD", "ee.", "Hh", "ii."]
+      and dict(got)["DD"] == "ok")
+check("31b no move: VN's order", [w for w, _ in T.ours_of(vn, ed, [])]
+      == ["Aa", "bb.", "HEAD", "Cc", "DD", "ee.", "Ff", "gg.", "Hh", "ii."])
+
+
+def stops(f):
+    try:
+        f()
+    except SystemExit:
+        return True
+    return False
+
+
+def ed1(sid, a, b, new="x"):
+    return [{"sid": sid, "o0": a, "o1": b, "new": new, "review": ""}]
+
+
+def order(v, edits, moves):
+    """Our words, or the stop's message."""
+    try:
+        return [w for w, _ in T.ours_of(v, edits, moves)]
+    except SystemExit as x:
+        return str(x)
+
+
+check("32 an edit across the cut stops", stops(lambda: T.ours_of(vn, ed1(1, A.index("bb"), A.index("HEAD")), mv)))
+vz = FakeVN({1: A + "\n\nZz.", 2: "Ff gg.", 3: "Hh ii."})      # the cut ends a paragraph, not its section
+check("32a an edit across the cut's end stops", stops(lambda: T.ours_of(vz, ed1(1, o1 - 1, o1 + 3), mv)))
+check("32a2 a paragraph after the cut stays", [w for w, _ in T.ours_of(vz, [], mv)]
+      == ["Aa", "bb.", "Zz.", "Ff", "gg.", "HEAD", "Cc", "dd", "ee.", "Hh", "ii."])
+check("32b an insertion at the paste point stops", stops(lambda: T.ours_of(vn, ed1(2, 6, 6, " x"), mv)))
+# an edit that ends at the paste point, wholly before it, is made, and the span follows it
+check("32b1 an edit ending at the paste point, then the span", order(vn, ed1(2, 3, 6, "GG."), mv)
+      == ["Aa", "bb.", "Ff", "GG.", "HEAD", "Cc", "dd", "ee.", "Hh", "ii."])
+# a paste point inside its section: an edit that starts at it or crosses it stops
+vp = FakeVN({1: A, 2: "Ff gg.\n\nJj kk.", 3: "Hh ii."})
+mp = [dict(mv[0], at=6)]
+check("32b2 a paste inside a section", [w for w, _ in T.ours_of(vp, ed1(2, 0, 2, "FF"), mp)]
+      == ["Aa", "bb.", "FF", "gg.", "HEAD", "Cc", "dd", "ee.", "Jj", "kk.", "Hh", "ii."])
+check("32b3 an edit starting at the paste point stops", stops(lambda: T.ours_of(vp, ed1(2, 6, 9), mp)))
+check("32b4 an edit ending at the paste point is made, then the span", order(vp, ed1(2, 3, 6, "GG."), mp)
+      == ["Aa", "bb.", "Ff", "GG.", "HEAD", "Cc", "dd", "ee.", "Jj", "kk.", "Hh", "ii."])
+check("32b5 an edit across the paste point stops", stops(lambda: T.ours_of(vp, ed1(2, 3, 9), mp)))
+moved = FakeVN({1: A, 2: "Ff gg." + A[o0:], 3: "Hh ii."})       # VN's text already holds the paste
+check("32c text already at the target stops", stops(lambda: T.ours_of(moved, [], mv)))
+gone = FakeVN({1: "Aa bb.", 2: "Ff gg." + A[o0:], 3: "Hh ii."})     # ... or the whole move
+check("32d text no longer at the source stops", stops(lambda: T.ours_of(gone, [], mv)))
+# a stale ledger-moves.json: the span no longer reads as it did at its start or its end, or the
+# cut no longer ends a paragraph
+check("32d2 the span's start changed", stops(lambda: T.ours_of(FakeVN({1: A.replace("HEAD", "HXAD"), 2: "Ff gg."}), [], mv)))
+check("32d3 text added before the cut", stops(lambda: T.ours_of(FakeVN({1: "X" + A, 2: "Ff gg."}), [], mv)))
+check("32d4 the span's end changed", stops(lambda: T.ours_of(FakeVN({1: A.replace("ee.", "EE."), 2: "Ff gg."}), [], mv)))
+check("32d5 the cut no longer ends a paragraph", stops(lambda: T.ours_of(FakeVN({1: A + " Zz.", 2: "Ff gg."}), [], mv)))
+# the target already holds the span as corrected (an edit inside it), or holds its end only
+check("32e the corrected span already at the target", stops(lambda: T.ours_of(
+    FakeVN({1: A, 2: "Ff gg." + A[o0:].replace("dd", "DD")}), [], mv)))
+check("32e2 the span's end already at the target", stops(lambda: T.ours_of(
+    FakeVN({1: A, 2: "Ff gg." + A[o0:].replace("HEAD", "HXAD")}), [], mv)))
+# ... or holds it with both its ends changed (a span longer than head and tail together)
+L2 = " ".join(f"Verbum{i:02d}" for i in range(20)) + "."
+A2 = "Aa bb.\n\n## HEAD\n\n" + L2
+p0 = A2.index("\n\n## HEAD")
+ml = [{"id": "ml", "tome": "t0", "src": 1, "o0": p0, "o1": len(A2), "dst": 2, "at": 6,
+       "head": A2[p0:p0 + 60], "tail": A2[len(A2) - 60:], "anchor": "Ff gg."}]
+both = A2[p0:].replace("Verbum01", "VERBUM01").replace("Verbum18", "VERBUM18")
+check("32e3 the span with both ends changed already at the target", len(A2) - p0 > 120 and stops(lambda: T.ours_of(
+    FakeVN({1: A2, 2: "Ff gg." + both}), [], ml)))
+check("32e4 ... and the same span not there yet moves", order(FakeVN({1: A2, 2: "Ff gg."}), [], ml)[:4]
+      == ["Aa", "bb.", "Ff", "gg."])
+# a stale paste point: the target's text before it, or the paragraph's end after it, changed
+check("32h text added after the paste point stops", stops(lambda: T.ours_of(FakeVN({1: A, 2: "Ff gg. Hh ii."}), [], mv)))
+check("32h2 text added before the paste point stops", stops(lambda: T.ours_of(FakeVN({1: A, 2: "X" + "Ff gg."}), [], mv)))
+check("32h4 a paragraph added before the paste point stops", stops(lambda: T.ours_of(FakeVN({1: A, 2: "Zz yy.\n\nFf gg."}), [], mv)))
+check("32h3 a paragraph added after the paste point is no stop", order(FakeVN({1: A, 2: "Ff gg.\n\nNn."}), [], mv)
+      == ["Aa", "bb.", "Ff", "gg.", "HEAD", "Cc", "dd", "ee.", "Nn."])
+# two moves that share a section stop; two in sections of their own both move
+m2 = {"id": "m2", "tome": "t0", "src": 1, "o0": 0, "o1": 6, "dst": 3, "at": 6, "head": "Aa", "tail": "bb.", "anchor": "Hh ii."}
+check("32f two moves from one section stop", stops(lambda: T.ours_of(vn, [], mv + [m2])))
+m2b = {"id": "m2b", "tome": "t0", "src": 3, "o0": 0, "o1": 6, "dst": 2, "at": 6, "head": "Hh", "tail": "ii.", "anchor": "Ff gg."}
+check("32f2 two moves into one section stop", stops(lambda: T.ours_of(vn, [], mv + [m2b])))
+C3 = "Hh ii.\n\nJj."
+v4 = FakeVN({1: A, 2: "Ff gg.", 3: C3, 4: "Kk."})
+m3 = {"id": "m3", "tome": "t0", "src": 3, "o0": 6, "o1": len(C3), "dst": 4, "at": 3, "head": "\n\nJj", "tail": "Jj.", "anchor": "Kk."}
+check("32g two moves, sections of their own", [w for w, _ in T.ours_of(v4, [], mv + [m3])]
+      == ["Aa", "bb.", "Ff", "gg.", "HEAD", "Cc", "dd", "ee.", "Hh", "ii.", "Kk.", "Jj."])
+
+# column_page.align_column (and column_runs, through T.stretches) read a column's VN text in
+# our order: on a column holding the target's last words and then the moved span, the span
+# comes after them, and no word from before the cut is pulled in (t1 pdf p. 564)
+import re  # noqa: E402
+import column_page as CP  # noqa: E402
+
+
+class VNtok(FakeVN):
+    def __init__(self, texts):
+        super().__init__(texts)
+        self.toks = [(None, sid, m.start(), m.end()) for sid, t in texts.items() for m in re.finditer(r"\S+", t)]
+        self.vt2tok = {i: i for i in range(len(self.toks))}
+
+
+S8 = "Aa bb.\n\nKk ll mm."
+v8 = VNtok({1: S8, 2: "Ff gg.", 3: "Hh."})
+m8 = [{"id": "m", "tome": "t0", "src": 1, "o0": 6, "o1": len(S8), "dst": 2, "at": 6, "head": "\n\nKk", "tail": "mm.", "anchor": "Ff gg."}]
+cl = [{"id": "a", "toks": [5, 6], "ocr": ["Ff", "gg."]}, {"id": "b", "toks": [2, 3, 4], "ocr": ["Kk", "ll", "mm."]}]
+by_line, _ = CP.align_column(v8, cl, [], {}, moves=m8)
+check("33 a column with moved text: our order", {k: [w for w, _, _ in v] for k, v in by_line.items()}
+      == {0: ["Ff", "gg."], 1: ["Kk", "ll", "mm."]})
+# a column that starts with the span, or ends before the paste point, is widened only within
+# its piece: the word before the cut (printed on its old page) is not pulled in, nor the target's
+# word after the paste point
+by_line, _ = CP.align_column(v8, [{"id": "b", "toks": [2, 3, 4], "ocr": ["bb.", "Kk", "ll", "mm."]}], [], {}, moves=m8)
+check("33c no word from before the cut", [w for w, _, _ in by_line[0]] == ["Kk", "ll", "mm."])
+v9 = VNtok({1: S8, 2: "Ff gg.\n\nJj.", 3: "Hh."})
+by_line, _ = CP.align_column(v9, [{"id": "a", "toks": [5, 6], "ocr": ["Ff", "gg.", "Jj."]}], [], {}, moves=m8)
+check("33d no word from after the paste point", [w for w, _, _ in by_line[0]] == ["Ff", "gg."])
+check("33b stretches in our order", T.stretches(v8, [2, 3, 4, 5, 6], T.pieces_of(v8, [], m8))
+      == [(2, 0, 6, 0, 6), (1, 8, len(S8), 6, len(S8))])
 
 if fails:
     print("FAIL:", *fails, sep="\n  ")

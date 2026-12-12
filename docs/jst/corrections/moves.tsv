@@ -1,0 +1,7 @@
+# Moves: VN text the print has in another place.  build_ledger.py cuts VN's text from the paragraph
+# break before cut_from to cut_to's end and sets it after paste_after (two rows, numbered last); the
+# span's VN words go on target_lines for the rulings there.  Each phrase must be once in the tome, the
+# cut and the paste point must fall at paragraph edges, and after_line must hold paste_after's last
+# word in the line build, or the build stops.  Design: docs/jst/audit/data/moves-design.md.
+id	tome	cut_from	cut_to	paste_after	after_line	target_lines	why
+cat-summa-5-9	t1	## SUMMA TEXTUS ARISTOTELIS DE PRAEDICAMENTIS	Quando, ut esse in tali vel tali tempore.	quae ex dictis manet probata.	t1-p0564-R-09	t1-p0564-L-10..L-45 t1-p0564-R-10..R-43 t1-p0565-L-00..L-52 t1-p0565-R-00..R-53	John 12-11 (plan page, step 6): the Summa of Categories cap. 5-9 follows q. 14, as in the print

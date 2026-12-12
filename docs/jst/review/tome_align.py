@@ -22,7 +22,7 @@ place() rules:
     lacks, an excluded page, a heading kraken did not read) goes on no line: it is returned
     apart, after the line before it, and the print words of that block go without ours.
 """
-import re, sys
+import json, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -125,14 +125,90 @@ def place(ours, plines, breaks=()):
     return by_line, runs
 
 
-def ours_of(vn, edits):
-    """Our words for the whole tome, section by section, as column_page shows them."""
+def load_moves(tome):
+    """build_ledger's moves for a tome (scan/work/ledger-moves.json)."""
     import column_page as CP
+    return [m for m in json.load(open(CP.W / "ledger-moves.json")) if m["tome"] == tome]
+
+
+def held_runs(span, d, n=8):
+    """The share of the span's runs of n words (case and punctuation set aside) that d holds."""
+    norm = lambda s: re.findall(r"\w+", s.casefold())
+    sw, dw = norm(span), norm(d)
+    runs = [tuple(sw[i:i + n]) for i in range(len(sw) - n + 1)]
+    have = {tuple(dw[i:i + n]) for i in range(len(dw) - n + 1)}
+    return sum(r in have for r in runs) / len(runs) if runs else 0
+
+
+def pieces_of(vn, edits, moves):
+    """VN's text in our order, [(sid, a, b)]: section by section, with each move's span [o0, o1)
+    taken out of section src and set after offset `at` of section dst.  Stops if two moves
+    share a section; if the span no longer reads as it did (its head and its tail) or no
+    longer ends a paragraph or its section; if dst no longer reads the anchor right before
+    `at`, or `at` is no longer a paragraph's end or its section's; if dst already holds the
+    span's head or tail, or half its runs of eight words (moved already, perhaps as
+    corrected); or if an edit crosses the cut, is an insertion at one of its edges, or
+    starts or crosses at the paste point (one that ends there, before it, is made, and the
+    span follows it)."""
+    pieces = {sid: [(sid, 0, len(sec["text"]))] for sid, sec in vn.sections.items()}
+    used = set()
+    for m in moves:
+        src, dst, o0, o1, at = m["src"], m["dst"], m["o0"], m["o1"], m["at"]
+
+        def stop(why):
+            raise SystemExit(f"move {m['id']}: {why}")
+        if src == dst or {src, dst} & used:
+            stop(f"sections {src} and {dst}: another move uses one of them (not supported)")
+        used |= {src, dst}
+        t, d = vn.sections[src]["text"], vn.sections[dst]["text"]
+        span = t[o0:o1]
+        if not span.startswith(m["head"]):
+            stop(f"section {src} at {o0} no longer reads {m['head']!r}")
+        if not span.endswith(m["tail"]):
+            stop(f"section {src} before {o1} no longer reads {m['tail']!r}")
+        if o1 != len(t) and t[o1:o1 + 2] != "\n\n":
+            stop(f"section {src} at {o1} is no longer a paragraph's end")
+        if at > len(d) or not d[:at].endswith(m["anchor"]) or at < len(d) and d[at:at + 2] != "\n\n":
+            stop(f"section {dst} at {at} no longer reads {m['anchor'][-30:]!r} before it, at a paragraph's end")
+        if m["head"].strip() in d or m["tail"].strip() in d or held_runs(span, d) >= 0.5:
+            stop(f"section {dst} already holds the moved text")
+        for e in edits:
+            if (e["sid"] == src and (e["o0"] < o0 < e["o1"] or e["o0"] < o1 < e["o1"] or e["o0"] == e["o1"] in (o0, o1))
+                    or e["sid"] == dst and (e["o0"] == at or e["o0"] < at < e["o1"])):
+                stop(f"an edit at the move's edge: {e}")
+        pieces[src] = [(src, 0, o0), (src, o1, len(t))]
+        pieces[dst] = [(dst, 0, at), (src, o0, o1), (dst, at, len(d))]
+    return [p for sid in vn.sections for p in pieces[sid]]
+
+
+def ours_of(vn, edits, moves=None):
+    """Our words for the whole tome, in our order (pieces_of), as column_page shows them.
+    moves: build_ledger's ledger-moves.json by default; [] for none."""
+    import column_page as CP
+    if moves is None:
+        moves = load_moves(vn.tome)
     out = []
-    for sid, sec in vn.sections.items():
-        s, tag = CP.corrected(vn, sid, 0, len(sec["text"]), edits)
+    for sid, a, b in pieces_of(vn, edits, moves):
+        if a == b:
+            continue
+        s, tag = CP.corrected(vn, sid, a, b, edits)
         out += [(w, st) for w, st in CP.words(s, tag) if w.strip("#")]
     return out
+
+
+def stretches(vn, toks, pieces):
+    """The pieces (pieces_of) that VN tokens (indices into vn.toks: a column's) fall in, in
+    our order, each narrowed to the tokens' stretch: [(sid, a, b, piece's start, piece's end)]."""
+    where = {}
+    for i, (sid, pa, pb) in enumerate(pieces):
+        where.setdefault(sid, []).append((pa, pb, i))
+    got = {}
+    for t in toks:
+        _, sid, o0, o1 = vn.toks[t]
+        i = next(i for pa, pb, i in where[sid] if pa <= o0 < pb)
+        a, b = got.get(i, (o0, o1))
+        got[i] = (min(a, o0), max(b, o1))
+    return [(pieces[i][0], a, b, pieces[i][1], pieces[i][2]) for i, (a, b) in sorted(got.items())]
 
 
 def reading_order(lines):

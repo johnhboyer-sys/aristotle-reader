@@ -15,7 +15,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "docs/jst/corrections"))
 sys.path.insert(0, str(ROOT / "docs/jst/compare"))
+sys.path.insert(0, str(ROOT / "docs/jst/review"))
 import build_ledger as B  # noqa: E402
+import tome_align as T  # noqa: E402
 from PIL import Image  # noqa: E402
 
 W = ROOT / "sources/john-of-st-thomas-vetera-novis/scan/work"
@@ -84,43 +86,37 @@ def letters(w):
     return sum(c.isalpha() for c in B.vnconv(w))
 
 
-def align_column(vn, cl, edits, rt, head="", tail=""):
+def align_column(vn, cl, edits, rt, head="", tail="", moves=()):
     """Our text for one column (VN with the edits made), set to its printed lines: {line
     index: [(word, edit state, matched)]}, and the print's words [(word, line index, cut)].
     head: the previous column's last printed word, tail: the next column's first; a word the
     print breaks from one column to the next is joined with them, and only this column's
-    part of it is shown."""
+    part of it is shown.  moves: build_ledger's (tome_align.load_moves); our text follows them."""
     toks = sorted({vn.vt2tok[k] for ln in cl for k in ln["toks"]})
-    # VN's stretch for the column, section by section, one word wider at each end (a word the
-    # print breaks across the column's edge may sit on the neighbouring column)
-    spans = collections.OrderedDict()
-    for t in toks:
-        _, sid, o0, o1 = vn.toks[t]
-        a, b = spans.get(sid, (o0, o1))
-        spans[sid] = (min(a, o0), max(b, o1))
-    sids = list(spans)
-    first, last_ = sids[0], sids[-1]
-    t0 = vn.sections[first]["text"]
-    a, b = spans[first]
-    core = dict(spans)
-    m = list(re.finditer(r"\S+", t0[:a]))
-    spans[first] = (m[-1].start() if m else a, b)
-    t1 = vn.sections[last_]["text"]
-    a, b = spans[last_]
-    m = re.search(r"\S+", t1[b:])
-    spans[last_] = (a, b + m.end() if m else b)
+    # VN's stretch for the column, piece by piece in our order (a move's span after its paste
+    # point), one word wider at each end within its piece (a word the print breaks across the
+    # column's edge may sit on the neighbouring column)
+    sp = T.stretches(vn, toks, T.pieces_of(vn, edits, moves))
+    core = [list(x[:3]) for x in sp]
+    spans = [list(x[:3]) for x in sp]
+    sid, a, b, pa, pb = sp[0]
+    m = list(re.finditer(r"\S+", vn.sections[sid]["text"][pa:a]))
+    spans[0][1] = pa + m[-1].start() if m else a
+    sid, a, b, pa, pb = sp[-1]
+    m = re.search(r"\S+", vn.sections[sid]["text"][b:pb])
+    spans[-1][2] = b + m.end() if m else b
 
     def ours_of(sp):
         out = []
-        for sid, (a, b) in sp.items():
+        for sid, a, b in sp:
             s, tag = corrected(vn, sid, a, b, edits)
             out += words(s, tag)
         return out
     ours = ours_of(spans)
     # how many of our words each extra stretch makes, counted on the whole span (a stretch
     # that cuts through a note makes none, or takes one away)
-    pad_first = max(len(ours) - len(ours_of({**spans, first: (core[first][0], spans[first][1])})), 0)
-    pad_last = max(len(ours) - len(ours_of({**spans, last_: (spans[last_][0], core[last_][1])})), 0)
+    pad_first = max(len(ours) - len(ours_of([[spans[0][0], core[0][1], spans[0][2]]] + spans[1:])), 0)
+    pad_last = max(len(ours) - len(ours_of(spans[:-1] + [[spans[-1][0], spans[-1][1], core[-1][2]]])), 0)
     # the print's words, line by line; a word the print breaks at a line's end is one word
     # here, and remembers where it breaks ("instru-" + "mentis": cut after 6 letters).  Only
     # the next line holds the rest: a line no reader read (kraken's "" for "ponit." on t1
@@ -191,7 +187,7 @@ def main():
     if not cl:
         raise SystemExit(f"no lines for {tome} p. {page} {col}")
     edits = [e for e in json.load(open(W / "ledger-edits.json")) if e["tome"] == tome]
-    by_line, pw = align_column(vn, cl, edits, ruled_text())
+    by_line, pw = align_column(vn, cl, edits, ruled_text(), moves=T.load_moves(tome))
     # the images
     img = Image.open(W / f"john-q/pages/{PAGES[tome]}-p{page:04d}.png").convert("L")
     boxes = [json.loads(l) for l in open(W / "cmp-kraken/lines.jsonl", encoding="utf-8")

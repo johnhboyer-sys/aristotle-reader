@@ -4,8 +4,9 @@
 # action: drop | should (new should_read) | misprint (to the misprint list) | respan (VN's
 # span and the print's words, for a word VN has in another place) | add / add-misprint
 # (match is a VN phrase, unique in the tome; vn_reads the words in it to change) | insert
-# (match is a VN phrase with ^ where the print's words go).
-action	line	match	vn_reads	should_read	why
+# (match is a VN phrase with ^ where the print's words go).  needs: line ids that must carry John's
+# accept (any rulings file) before the entry makes a row; until then the build counts it as waiting.
+action	line	match	vn_reads	should_read	why	needs
 drop	t3-p0398-R	exThomae			machine join of a half-line kraken misread; VN right
 drop	t2-p0629-L	incompailis			ink incompa-|tibilis; VN right (audit 2e)
 drop	t2-p0221-R	ficiunt ad cuiuscumque rei constitudependent			Tesseract put the column's top line at its foot (audit 2f)
@@ -42,3 +43,5 @@ add	t2-p0545-L-44	ministrantis.\n\nRequiritur ergo, ut instrumentum sit instrume
 drop	t3-p0127-R	MagBañez			John, p05: the ruled line starts "Bañez" because "Mag." ends the line above (ink "refert Mag. | Bañez", 12-10); VN right
 drop	t3-p0262-L	reperiru			p05: the ruled reading "riru" is a misread; ink "repe-|riri" (12-10); VN right
 drop	t3-p0320-L	ARTICULUS			p05: ink has the heading "ARTICULUS II." above "QUOMODO"; VN keeps it as section data (heading_number 2), so its text is right
+add	t1-p0713-L-14	Et illis suppositis loquimur de dependentia rei ab aliquo extrinseco in specificatione sua.	loquimur de dependentia rei ab aliquo extrinseco in specificatione sua.		John, review page 28 (VN errors on the ink): VN adds words the print lacks between L 14 and L 15	t1-p0713-L-14
+add	t1-p0717-L-45	cum non sit in aliqua re afficiendo ipsam, dicitur subiectum	in aliqua re afficiendo ipsam, dicitur		John, review page 28 (VN errors on the ink): VN adds words the print lacks between L 45 and L 46	t1-p0717-L-45
