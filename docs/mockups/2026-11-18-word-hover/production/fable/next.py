@@ -3,7 +3,7 @@ then the rest), whole chapters together.
 
   python3 -I next.py <max prompts>     # prints the claimed stems, one per line; records them in scratch/claimed.txt
 
-Skips stems already claimed or already with a valid out/<stem>-fable.json. After an interruption, drop the
+Skips stems already claimed or already with an out/<stem>-<model>.json (Fable or Opus). After an interruption, drop the
 unfinished stems from scratch/claimed.txt (or run `next.py --reset`, which keeps only finished ones).
 """
 import re, subprocess, sys
@@ -15,7 +15,7 @@ ORDER = ["Phys", "Cael", "GC", "Mete", "DA", "Sens", "Mem", "Somn", "Insomn", "D
          "Pol", "Rhet", "EE", "MM", "EN", "Oec", "AthPol", "Isa",
          "Spir", "Plant", "Col", "Aud", "Lin", "Mech", "Mirab", "Phgn", "MXG", "VV", "Vent", "DM", "RhetAl", "Prob"]
 claimed_f = HERE / "scratch" / "claimed.txt"; claimed_f.parent.mkdir(exist_ok=True)
-done = {f.name[:-len("-fable.json")] for f in (HERE / "out").glob("*-fable.json")} if (HERE / "out").exists() else set()
+done = {f.name.rsplit("-", 1)[0] for f in (HERE / "out").glob("*.json")}  # any model: -fable or -opus
 if sys.argv[1] == "--reset":
     claimed_f.write_text("".join(s + "\n" for s in sorted(done))); print(len(done), "kept"); sys.exit()
 claimed = set(claimed_f.read_text().split()) if claimed_f.exists() else set()
