@@ -31,10 +31,6 @@ def load(path, pages):
     return out
 
 
-def lid(r, k):
-    return f"{r['tome']}-p{r['page']:04d}-{r['col']}-{k:02d}"
-
-
 def main(ids_path, out_dir, lines=False):
     from PIL import Image
     ids = json.load(open(ids_path))
@@ -43,7 +39,8 @@ def main(ids_path, out_dir, lines=False):
     pages = {(i[:2], int(i[4:8])) for i in ids}
     kr = load(W / "cmp-kraken/lines.jsonl", pages)
     ts = load(W / "cmp/lines.jsonl", pages)
-    missing = [i for i in ids if i not in kr or i not in ts]
+    # an unread line (`+uN`, `+tN`) has no Tesseract reading: its second row stays empty
+    missing = [i for i in ids if i not in kr or (i not in ts and "+" not in i)]
     if missing:
         raise SystemExit(f"not in both line files: {missing}")
     pdfs = {f"t{p.name.split(']-')[1][0]}": p for p in SCAN.glob("*.pdf") if "]-" in p.name}
@@ -57,7 +54,6 @@ def main(ids_path, out_dir, lines=False):
         r = kr[i]
         if r["vn"] and not lines:
             raise SystemExit(f"{i}: VN places words on this line; not a dropped line")
-        prev, nxt = kr.get(lid(r, r["line"] - 1)), kr.get(lid(r, r["line"] + 1))
         if i in notes:
             note = notes[i]
             label = "Accept: the print reads so" if lines else "Accept: VN dropped this line"
@@ -65,6 +61,11 @@ def main(ids_path, out_dir, lines=False):
             note = "VN on this line: " + " ".join(w for w, _ in r["vn"])
             label = "Accept: the print reads so"
         else:
+            # neighbours by reading order: an unread line's number is fractional (39.4)
+            col = sorted((x for x in kr.values() if (x["tome"], x["page"], x["col"]) ==
+                          (r["tome"], r["page"], r["col"])), key=lambda x: x["line"])
+            k = col.index(r)
+            prev, nxt = (col[k - 1] if k else None), (col[k + 1] if k + 1 < len(col) else None)
             note = ("VN: … " + " ".join(w for w, _ in (prev or {}).get("vn", [])) + "  ‖  "
                     + " ".join(w for w, _ in (nxt or {}).get("vn", [])) + " …")
             label = "Accept: VN dropped this line"
@@ -77,7 +78,7 @@ def main(ids_path, out_dir, lines=False):
         frac = lambda b: None if not b else [max(0, (b[0] - box[0]) / w), min(1, (b[2] - box[0]) / w)]
         e.update(crop=[w, box[3] - box[1]], crop_box=list(box),
                  vn_x=[frac(b) for _, b in r["ocr"]],
-                 ocr=[[raw, frac(b)] for raw, b in ts[i]["ocr"]])
+                 ocr=[[raw, frac(b)] for raw, b in ts.get(i, {"ocr": []})["ocr"]])
         entries.append(e)
     q = {"group": "JST · lines VN dropped (top row: kraken's reading of the print)",
          "made_from": str(W / "cmp-kraken/lines.jsonl"), "seed": 0,
