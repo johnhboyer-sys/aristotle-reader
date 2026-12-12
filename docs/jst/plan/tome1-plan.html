@@ -62,7 +62,7 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 <div>
 <h1>Tome 1 to perfect, in eight steps</h1>
 <p class="lede"><b>Perfect means:</b> every printed line of Reiser's tome 1 either reads as our text, or you have ruled on the difference. Machines find and sort. Every reading goes to you on a card.</p>
-<p class="done">Today: <b>74,682</b> of 77,678 printed lines read the same as our text. Our text is VN with <b>2,216</b> corrections. The rest are below, step by step.</p>
+<p class="done">Today: <b>74,975</b> of 77,973 printed lines read the same as our text. Our text is VN with <b>2,222</b> corrections, among them the move that sets the Categories summaries (cap. 5-9) where the print has them. The rest are below, step by step.</p>
 </div>
 <figure class="fig" style="margin:0">
 <svg viewBox="0 0 520 360" role="img" aria-label="A printed two-column page beside our text, with lines that match ticked and one line that differs marked">
@@ -80,9 +80,9 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 
 <section class="band">
 <div class="wrap">
-<h2>Where the 2,996 other lines stand</h2>
+<h2>Where the 2,998 other lines stand</h2>
 <div class="bars" id="bars"></div>
-<p class="sans" style="font-size:14px;color:var(--soft);margin-top:14px">Plus 24 stretches of our text (2,201 words) that sit on no printed line, and 2,868 lines on columns that hold none of our words. Steps 2 and 3 deal with both.</p>
+<p class="sans" style="font-size:14px;color:var(--soft);margin-top:14px">Plus 10 stretches of our text (1,164 words) that sit on no printed line, and 2,772 lines on columns that hold none of our words. Steps 2 and 3 deal with both.</p>
 </div>
 </section>
 
@@ -90,9 +90,9 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 <div>
 <div class="num">Step 1 · now</div>
 <h2>Rule the cards already waiting</h2>
-<p>Three new pages are up: 25 (155 lines VN leaves out), 26 (4 headings over them), and 27 (12 places where the print reads another Latin word). Eight older pages are held: 6, 7, 9, 10, 16, 20, 22, and 23, with 446 cards between them. I prune each again before you see it, so you don't rule cards the line check has already settled.</p>
+<p>Five new pages are up: 25 (155 lines VN leaves out), 26 (4 headings over them), 27 (12 places where the print reads another Latin word), 28 (7 VN errors found on the ink), and 29 (7 lines VN leaves out in tome 2). Eight older pages are held: 6, 7, 9, 10, 16, 20, 22, and 23, with 446 cards between them. I prune each again before you see it, so you don't rule cards the line check has already settled.</p>
 <p>Each card shows the line cut from the scan, our text, and the readers' text. You tap: the print is right, VN is right, or flag. When you say "ruled N", I rebuild the corrections and check that every new row reads as the print in its place.</p>
-<ul class="who"><li><b>You:</b> tap</li><li><b>Me:</b> prune, rebuild, check</li><li><b>Cards:</b> 171 new, 446 held</li></ul>
+<ul class="who"><li><b>You:</b> tap</li><li><b>Me:</b> prune, rebuild, check</li><li><b>Cards:</b> 185 new, 446 held</li></ul>
 </div>
 <figure class="fig">
 <svg viewBox="0 0 420 300" role="img" aria-label="A review card: a cut of the printed line, our text below, and three buttons">
@@ -137,7 +137,7 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 <div>
 <div class="num">Step 3</div>
 <h2>Bring the line check to zero</h2>
-<p>1,860 lines still differ and 289 differ only in punctuation. Most are kraken misreading good text: c for e, ii read as i, æ as e. A second reader sorts them. Where Tesseract or an Opus read agrees with our text, the line drops out as a misread. Where both readers agree with each other against our text, it goes on a card. Where they split three ways, it goes on a card too.</p>
+<p>1,732 lines still differ and 290 differ only in punctuation. Most are kraken misreading good text: c for e, ii read as i, æ as e. A second reader sorts them. Where Tesseract or an Opus read agrees with our text, the line drops out as a misread. Where both readers agree with each other against our text, it goes on a card. Where they split three ways, it goes on a card too.</p>
 <p>No machine rules a reading. Sorting only decides which lines reach you and which are kraken's own slips.</p>
 <ul class="who"><li><b>Me:</b> sort, build cards</li><li><b>You:</b> rule the cards</li></ul>
 </div>
@@ -163,7 +163,7 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 <div>
 <div class="num">Step 4</div>
 <h2>Clear the held rows and the audit</h2>
-<p>Every correction is checked twice: it must apply to VN, and the corrected words must read as the print in that place. 29 rows fail the second check and are held. With them go the rows marked "check:" and about 79 places the column check raised. All of them go on cards. Five open audit items each get a test that fails first, then the fix.</p>
+<p>Every correction is checked twice: it must apply to VN, and the corrected words must read as the print in that place. 27 rows fail the second check and are held. With them go the rows marked "check:" and about 79 places the column check raised. All of them go on cards. Five open audit items each get a test that fails first, then the fix.</p>
 <ul class="who"><li><b>Me:</b> tests, fixes, cards</li><li><b>You:</b> the cards</li><li><b>Review:</b> Grok</li></ul>
 </div>
 <figure class="fig">
@@ -268,8 +268,8 @@ footer{font:14px Inter,system-ui,sans-serif;color:var(--soft)}
 {
 const $=id=>document.getElementById(id);
 const ns='http://www.w3.org/2000/svg';
-const rows=[["Read the same",74682,"g"],["Text differs",1860,""],["Headings",756,"g"],["Punctuation only",289,""],["Empty lines",91,"g"]];
-const max=Math.log10(74682);
+const rows=[["Read the same",74975,"g"],["Text differs",1732,""],["Headings",883,"g"],["Punctuation only",290,""],["Empty lines",93,"g"]];
+const max=Math.log10(74975);
 $('bars').innerHTML=rows.map(([l,n,c])=>`<div class="bar ${c}"><span>${l}</span><i style="width:${(Math.log10(n)/max*100).toFixed(1)}%"></i><span>${n.toLocaleString('en-US')}</span></div>`).join('')+'<p class="sans" style="font-size:13px;color:var(--soft);margin:4px 0 0">Bar lengths on a log scale, so the small counts show.</p>';
 const lw=[.92,.88,.95,.8,.9,.86,.93,.7,.9,.84,.94,.88,.6];
 let s='',o='';
