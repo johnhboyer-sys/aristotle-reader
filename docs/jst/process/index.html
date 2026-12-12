@@ -70,7 +70,7 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
     <figcaption class="cap">Tome 2, p. 200 of the scan (Reiser p. 180), right column.</figcaption></figure>
 </div></header>
 
-<nav aria-label="Steps"><a href="#texts">1 Texts</a><a href="#lines">2 Lines</a><a href="#kraken">3 Reader</a><a href="#three">4 Three readers</a><a href="#cards">5 Review page</a><a href="#sweeps">6 Sweeps</a><a href="#overlay">7 Ink check</a><a href="#badbox">8 Bad boxes</a><a href="#fullwidth">9 Full-width pages</a><a href="#ledger">10 Corrections</a><a href="#linecheck">11 Line check</a><a href="#unread">12 Unread lines</a><a href="#headings">13 Headings</a><a href="#underink">14 Under the ink</a><a href="#next">Still to do</a></nav>
+<nav aria-label="Steps"><a href="#texts">1 Texts</a><a href="#lines">2 Lines</a><a href="#kraken">3 Reader</a><a href="#three">4 Three readers</a><a href="#cards">5 Review page</a><a href="#sweeps">6 Sweeps</a><a href="#overlay">7 Ink check</a><a href="#badbox">8 Bad boxes</a><a href="#fullwidth">9 Full-width pages</a><a href="#ledger">10 Corrections</a><a href="#linecheck">11 Line check</a><a href="#unread">12 Unread lines</a><a href="#headings">13 Headings</a><a href="#underink">14 Under the ink</a><a href="#moves">15 Moved text</a><a href="#next">Still to do</a></nav>
 
 <main class="band" style="padding-top:0"><div class="wrap">
 
@@ -208,6 +208,7 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
   <div class="n">Step 13</div><h2>Headings kept under the running head</h2>
   <p>The line that runs across the top of a page (the running head) is not part of the text, so the comparison drops it. A section heading printed below it, a chapter title for example, is part of the text, and VN has it.</p>
   <p>The script tells them apart by height: a running head starts within one line of the page's top, a heading lower. Headings stay, as lines of their own marked <code>+hN</code>; the running head goes. Across the three tomes 417 headings are kept: 159, 154, and 104.</p>
+  <p>Title and opening pages have no running head, so they now keep their top line: 44 lines across the three tomes, 8 of them in tome 1.</p>
 </div><figure><a href="img/heading-kept.png"><img src="img/heading-kept.png" alt="Top of a page: the running head boxed in grey, the chapter heading boxed in green"></a><figcaption class="cap">t1 p. 88 (Reiser p. 46). Grey: running head, dropped. Green: the heading, kept. Tesseract cut the running head in two at the gutter.</figcaption></figure></section>
 
 <section class="step" id="underink"><div>
@@ -217,6 +218,18 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
 </div><div class="pics">
   <figure><a href="img/review-card-inkalign.png"><img src="img/review-card-inkalign.png" alt="Two review cards at laptop width; each word of the readings sits under its printed word"></a><figcaption class="cap">At 1300 px wide.</figcaption></figure>
   <figure style="max-width:300px"><a href="img/review-card-inkalign-phone.png"><img src="img/review-card-inkalign-phone.png" alt="A review card at phone width; the readings are plain rows"></a><figcaption class="cap">At 402 px wide: no alignment, by design.</figcaption></figure>
+</div></section>
+
+<section class="step" id="moves"><div>
+  <div class="n">Step 15</div><h2>Text VN keeps in the wrong place</h2>
+  <p>VN prints the Categories summaries of chapters 5–9 (&ldquo;SUMMA TEXTUS ARISTOTELIS DE PRAEDICAMENTIS&rdquo;) together with those of chapters 1–4, around Reiser's p. 518. Reiser prints the chapter 5–9 summaries later, on t1 pdf pp. 564–565, after &ldquo;quae ex dictis manet probata.&rdquo; So 845 of VN's words landed on no printed line where they stood, and the printed lines on pp. 564–565 found none of VN's words.</p>
+  <p>The fix is a move. <code>docs/jst/corrections/moves.tsv</code> names the cut, from the paragraph break before the heading to the end of VN section 11000, and the paste point, after that sentence, at the end of section 11012. The ledger (<code>build_ledger.py</code>) turns the move into a cut row and a paste row, and applies both after every other correction. It refuses to run if the cut or the paste is not on a paragraph edge, if another correction touches the cut's edges or the paste point, or if the text is already where it goes.</p>
+  <p>Now 164 of the 177 printed lines on pp. 564–565 read the same as our text, and the other 13 go to John on cards. Stretches of our text on no printed line fell from 14 to 10. Lines that differ from the print fell from 1,791 to 1,732.</p>
+  <h3>Corrections that wait for John</h3>
+  <p><code>hand-fixes.tsv</code> has a <code>needs</code> column. A row that names a line id applies only once John accepts that line's card. For example, VN inserts &ldquo;loquimur de dependentia rei ab aliquo extrinseco in specificatione sua.&rdquo; at t1 pdf p. 713 L 14, copied from a later sentence, and &ldquo;in aliqua re afficiendo ipsam, dicitur&rdquo; at p. 717 L 45. The deletion rows wait on review page 28.</p>
+</div><div class="pics">
+  <figure><a href="img/moves-order.png"><img src="img/moves-order.png" alt="Two columns of blocks: VN puts the chapter 5 to 9 summaries after chapters 1 to 4; the print puts them after the intervening text; an arrow shows the move"></a><figcaption class="cap">The order in VN and in the print. The red block moves.</figcaption></figure>
+  <figure><a href="img/moves-paste.png"><img src="img/moves-paste.png" alt="Top of t1 p. 564, right column: the line ending probata boxed in green, the first moved lines below it boxed in red"></a><figcaption class="cap">t1 pdf p. 564, right column. Green: the paste point, &ldquo;probata.&rdquo; (t1-p0564-R-09). Red: the first moved lines, R-10 onward.</figcaption></figure>
 </div></section>
 
 <section class="step" id="next" style="grid-template-columns:minmax(0,1fr)"><div>
