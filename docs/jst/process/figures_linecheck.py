@@ -128,9 +128,10 @@ def heading_figure(out, p=88, side="L"):
     from PIL import Image, ImageDraw
     import compare_vn_ocr as C
     d0 = W / "out/t1"; gx = next(r["gutter"] for r in json.load(open(d0 / "split.json")) if r["page"] == p)
-    h = next(r["h"] for r in json.load(open(d0 / "split.json")) if r["page"] == p)
+    rec = next(r for r in json.load(open(d0 / "split.json")) if r["page"] == p)
+    h = rec["h"]
     cols = {s: C.parse_hocr(d0 / f"p{p:04d}-{s}.hocr") for s in ("L", "R")}
-    heads, bodies, running, lh = C.page_heads(cols, h)
+    heads, bodies, running, lh = C.page_heads(cols, h, rec["w"])
     off = gx if side == "R" else 0
     every = [ln for s in cols for ln in cols[s]]
     kept = {id(ln) for s in heads for _, ln in heads[s]}
