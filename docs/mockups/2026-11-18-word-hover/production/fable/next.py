@@ -26,8 +26,9 @@ def key(s):
     return (rank.get(w, len(ORDER)), w, slot, int(b), int(c), int(p))
 import os
 upto = os.environ.get("NEXT_UPTO")  # e.g. Meta: claim nothing past that work
+only = set(os.environ.get("NEXT_ONLY", "").split(","))-{""}  # e.g. Rhet,EE,EN,AthPol: claim only these works
 todo = sorted((s for s in stems if s not in claimed and s not in done
-               and (not upto or key(s)[0] <= rank[upto])), key=key)
+               and (not upto or key(s)[0] <= rank[upto]) and (not only or key(s)[1] in only)), key=key)
 cap = int(sys.argv[1]); out = []
 for s in todo:
     if len(out) >= cap and s.rsplit("-p", 1)[0] != out[-1].rsplit("-p", 1)[0]: break
