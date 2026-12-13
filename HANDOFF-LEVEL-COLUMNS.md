@@ -25,6 +25,7 @@ pair), so he can judge both on the phone.
 
 ## Where the work is
 
+- **Live since 12-12:** the notice under Aa (PR #255, until 6 January 2027).
 - **Live since 12-11:** PR #252, merged at `873337be6d` and deployed the same day (DEPLOY-STATUS.md). What is live
   is the stop-and-wait design below. The even glide is a dev-only flag and is not live.
 - Worktree `/Users/johnboyer/Developer/aristotle-reader/.claude/worktrees/level-space`, branch `claude/level-space`,
@@ -184,6 +185,12 @@ nothing changes (the no-flag trace is knot for knot the same).
   under the bar in a window under about 200 px tall; `REACH` caps a span at 96 pairs; a rewrap that keeps every
   column's height is not seen. Its two real bugs are fixed (a dropped tick in a joined chapter, a cited line under
   the controls).
+
+- **One-line gaps on live (John, 12-11): measured, not changed.** Record:
+  `docs/level-columns/HANDOFF-2026-12-12-one-line-gaps.md`. Categories, WebKit 402x714: 41 of 244 pairs held, 20 of
+  them 20-31 px off, nearly all lone. The English numbers are not the cause (line start would move only 3 of the 20).
+  No setting of stop-and-wait closes them without three to four times the direction changes; the glide (6 held) is
+  the other way. John's pick between them is the test sheet's last card.
 
 ## Next steps
 

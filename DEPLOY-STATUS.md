@@ -15,6 +15,24 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-12 — DEPLOYED to Cloudflare: main at 2c5eada3bf (#255)
+
+On John's "okay you can do pr, review it, merge, deplly". App-only build in the worktree
+`.claude/worktrees/deploy-2026-12-06`, built from the PR head fc8005348c before the merge; main's `app/` and
+`shared/` trees after the merge are the same objects, so the build is main's. #255 touches no data.
+
+**What shipped:** #255, a notice under Aa, "New in Aa: Level columns", on book pages in Both view until the reader
+dismisses it or opens Aa, and for no one from 6 January 2027. Grok reviewed it (six findings, all real, all fixed
+with tests), then checked the fixes twice (`docs/level-columns/reviews/grok-2026-12-12-pr255.md`).
+
+**Gates (the script's):** link check passed; leak check, gated slots, held works, search indexes, and search shards
+all ok. Data: 0 to upload (0 new, 0 changed). App: 7,562 assets, Worker version `92d19052`. Tag `deploy/2026-12-12`
+at 2c5eada3bf, pushed by the script.
+
+**Live-verified:** `/`, `/Cat/book/1/`, `/EN/book/1/`, `/Pol/book/1/`, `/search/` 200; `/bonitz` 404.
+`/Cat/book/1/` names `_astro/Reader.S-PTvg5Q.js`, byte-identical to the build's. In WebKit at 402x714 and 714x402,
+the notice shows under Aa with its arrow on the bar's edge.
+
 ## 2026-12-11 — DEPLOYED to Cloudflare: main at 873337be6d (#252)
 
 On John's "get everything fixed then merge when green then deploy". App-only build (`PUBLIC_SHOW_PRIVATE=0
