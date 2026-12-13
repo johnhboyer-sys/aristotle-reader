@@ -648,6 +648,11 @@
     const head = document.querySelector('.b-rh');
     const onHeadMoved = (e: Event) => { if (e.target === head && showLevelNotice) placeNotice(); };
     head?.addEventListener('transitionend', onHeadMoved);
+    // The bar's own menus (Book, Reading view, Contents) open over the notice: it steps aside meanwhile.
+    const readHeadMenu = () => { headMenuOpen = !!head?.querySelector('details[open], [aria-expanded="true"]'); };
+    const headMenus = new MutationObserver(readHeadMenu);
+    if (head) headMenus.observe(head, { subtree: true, attributes: true, attributeFilter: ['open', 'aria-expanded'] });
+    readHeadMenu();
     window.addEventListener('reader-head-visibility', onVisibility);
     window.addEventListener('close-settings', onClose);
     window.addEventListener('resize', onResize);
@@ -655,6 +660,7 @@
       document.removeEventListener('click', onClick);
       window.removeEventListener('reader-head-visibility', onVisibility);
       head?.removeEventListener('transitionend', onHeadMoved);
+      headMenus.disconnect();
       window.removeEventListener('close-settings', onClose);
       window.removeEventListener('resize', onResize);
     };
@@ -878,8 +884,9 @@
   const LEVEL_NOTICE_END = Date.UTC(2027, 0, 6);
   let levelNoticeSeen = true;  // until onMount has read the storage
   let headAway = false;
+  let headMenuOpen = false;
   let noticeAt = { top: 68, right: 12, arrow: 14 };
-  $: showLevelNotice = b && !levelNoticeSeen && !settingsOpen && !headAway && view === 'both' && !!levelAnchors?.length;
+  $: showLevelNotice = b && !levelNoticeSeen && !settingsOpen && !headAway && !headMenuOpen && view === 'both' && !!levelAnchors?.length;
   $: if (showLevelNotice) placeNotice();
   function placeNotice() {
     const btn = document.querySelector('[data-aa]')?.getBoundingClientRect();

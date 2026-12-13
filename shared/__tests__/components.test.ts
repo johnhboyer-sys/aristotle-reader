@@ -1423,6 +1423,18 @@ describe('Reader level columns', () => {
     done();
   });
 
+  it('steps aside while one of the bar\'s menus is open', async () => {
+    const { head, done } = headWithAa(false);
+    head.insertAdjacentHTML('afterbegin', '<details class="b-bkm"><summary>Book 1</summary><div class="b-menu"></div></details>');
+    const { container } = await mountForNotice();
+    await vi.waitFor(() => expect(container.querySelector('.b-new')).not.toBeNull());
+    head.querySelector('details')!.open = true;
+    await vi.waitFor(() => expect(container.querySelector('.b-new')).toBeNull());
+    head.querySelector('details')!.open = false;
+    await vi.waitFor(() => expect(container.querySelector('.b-new')).not.toBeNull());
+    done();
+  });
+
   it('gives focus to Aa when the notice is dismissed', async () => {
     const { done } = headWithAa(false);
     await mountForNotice();
