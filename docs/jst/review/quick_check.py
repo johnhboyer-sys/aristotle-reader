@@ -273,6 +273,13 @@ def build(a):
                              "line": rec["line"] if rec else int(m.group(4)), "base": print_form(s["ours"], rec)})
     LR.number_notes(ents)
     text = {e["id"]: e["base"] for e in ents}
+    if a.text:   # given text, for lines whose own text is not in `ours` (heading_check.py's vn_line)
+        given = {(r := json.loads(l))["id"]: r for l in open(a.text, encoding="utf-8") if l.strip()}
+        if set(want) - set(given):
+            raise SystemExit(f"--text lacks {len(set(want) - set(given))} of the ids")
+        for r in rows:
+            text[r["id"]] = given[r["id"]]["text"]
+            r["bin"] = given[r["id"]].get("bin", r["bin"])
 
     rows.sort(key=lambda r: (lambda d: (d["tome"], d["page"], d["col"], d["line"]))(recs[r["id"]]))
     cols = LR.column_edges(list(recs.values()))
@@ -465,9 +472,11 @@ def row_html(e):
     parts += part_html(e)
     parts += "".join(f'<div class="part"><div class="loc">{w} · {esc(p["label"])}</div>{part_html(p)}</div>'
                      for w, ps in (("line after", e.get("after", [])),) for p in ps)
+    tag = esc(e["bin"]) if e.get("bin") and e["bin"] not in BINS else ""   # a given tag (headings); line-sort bins stay hidden
     return (f'<div class="row" role="button" tabindex="0" aria-pressed="false" data-id="{esc(e["id"])}" id="{esc(e["id"])}">'
             f'<div class="loc"><span>{esc(e["label"])}</span>'
             f'{"<span class=\"tag pair\">read the pair</span>" if pair else ""}'
+            f'{"<span class=\"tag\">" + tag + "</span>" if tag else ""}'
             f'<span class="err">not saved, tap again</span><span class="tag mark">WRONG</span></div>'
             f'{parts}</div>')
 
@@ -968,6 +977,7 @@ def main(argv=None):
     b.add_argument("--out-root", default=str(S / "john-q"))
     b.add_argument("--first", type=int, default=35, help="the first page's review number")
     b.add_argument("--per", type=int, default=100)
+    b.add_argument("--text", help="JSONL {id, text, bin}: the row's text and tag in place of line-status `ours` (headings, which VN keeps as titles)")
     s = sub.add_parser("serve")
     s.add_argument("--queue", required=True); s.add_argument("--rulings", required=True)
     s.add_argument("--port", type=int, default=8845)
