@@ -34,7 +34,7 @@ S = ROOT / "sources/john-of-st-thomas-vetera-novis/scan/work"
 SCAN = ROOT / "sources/john-of-st-thomas-vetera-novis/scan"
 LEDGER = ROOT / "docs/jst/corrections/build_ledger.py"
 BINS = ("noise", "break", "punct-only")
-ID = re.compile(r"^(t\d)-p(\d{4})-([LRF])-(\d\d)(\+[a-z]\d+)?$")
+ID = re.compile(r"^(t\d)-p(\d{4})-([LRF])-n?(\d\d)(\+[a-z]\d+)?$")   # -nNN: a footnote line (notes-ink)
 
 
 # ---------- the rulings file ----------
@@ -169,7 +169,7 @@ def label(lid: str) -> str:
     m = ID.match(lid)
     if not m:
         return lid
-    return f"{m.group(1)} p. {int(m.group(2))} {m.group(3)} line {int(m.group(4)) + 1}{' ' + m.group(5) if m.group(5) else ''}"
+    return f"{m.group(1)} p. {int(m.group(2))} {m.group(3)} {'note line' if '-n' in lid else 'line'} {int(m.group(4)) + 1}{' ' + m.group(5) if m.group(5) else ''}"
 
 
 def print_form(ours: str, rec: dict | None) -> str:
@@ -228,7 +228,7 @@ def build(a):
     tomes = sorted({ID.match(i).group(1) for i in want})
     status = {}
     for t in tomes:
-        status[t] = [json.loads(l) for l in open(S / f"line-status-{t}.jsonl", encoding="utf-8")]
+        status[t] = [json.loads(l) for l in open(a.status_file or S / f"line-status-{t}.jsonl", encoding="utf-8")]
     at = {r["id"]: (t, k) for t, rs in status.items() for k, r in enumerate(rs)}
     miss = [i for i in want if i not in at]
     if miss:
@@ -977,6 +977,7 @@ def main(argv=None):
     b.add_argument("--out-root", default=str(S / "john-q"))
     b.add_argument("--first", type=int, default=35, help="the first page's review number")
     b.add_argument("--per", type=int, default=100)
+    b.add_argument("--status-file", help="line-status-form JSONL in place of line-status-<tome>.jsonl (footnote lines: note_gaps.py)")
     b.add_argument("--text", help="JSONL {id, text, bin}: the row's text and tag in place of line-status `ours` (headings, which VN keeps as titles)")
     s = sub.add_parser("serve")
     s.add_argument("--queue", required=True); s.add_argument("--rulings", required=True)
