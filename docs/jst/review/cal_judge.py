@@ -72,7 +72,9 @@ def build(cal_file=f"{S}/read-cal/t1-252.jsonl", lo=252, hi=882):
         v = fold(r["ours"])
         if fold(op[i]) == v and fold(cal[i]["text"]) != v:
             ids.append(i)
-    ids.sort(key=lambda i: (page_of(i), i.split("-")[2], int(i.split("-")[3])))
+    ids.sort(key=lambda i: (page_of(i), i.split("-")[2], i.split("-")[3]))   # "05+u1", "n04": sort as text (Grok 12-13, 11)
+    if not ids:
+        sys.exit("no lines in that page range: nothing written")   # Grok 12-13, 12
     missing_box = [i for i in ids if i not in box]
     if missing_box:
         sys.exit(f"no kraken box for {len(missing_box)} ids, e.g. {missing_box[:3]}")

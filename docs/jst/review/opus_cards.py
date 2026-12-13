@@ -21,7 +21,7 @@ S = C.S
 
 def ids(out, lo=252, hi=882):
     st = [json.loads(l) for l in open(f"{S}/line-status-t1.jsonl")]
-    cal = {(r := json.loads(l))["id"]: r["text"] for l in open(f"{S}/read-cal/t1-252.jsonl")}
+    cal = {(r := json.loads(l))["id"]: r["text"] for f in ("t1.jsonl", "t1-252.jsonl") for l in open(f"{S}/read-cal/{f}")}   # pp. 6-251, 252-882
     op = {}
     for l in open(f"{S}/llm-read/t1/read.jsonl"):
         r = json.loads(l)

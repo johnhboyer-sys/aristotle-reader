@@ -278,7 +278,8 @@ def build(a):
         if set(want) - set(given):
             raise SystemExit(f"--text lacks {len(set(want) - set(given))} of the ids")
         for r in rows:
-            text[r["id"]] = given[r["id"]].get("text", text.get(r["id"], ""))   # no "text": keep our line, add only the tag
+            g = given[r["id"]].get("text")
+            text[r["id"]] = g if g is not None else text.get(r["id"], "")   # no "text" (or null): keep our line, add only the tag
             r["bin"] = given[r["id"]].get("bin", r["bin"])
 
     rows.sort(key=lambda r: (lambda d: (d["tome"], d["page"], d["col"], d["line"]))(recs[r["id"]]))

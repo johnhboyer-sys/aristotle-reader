@@ -38,12 +38,19 @@ def covered():
         except ValueError:
             continue
         if isinstance(d, dict):
-            on |= set(d)
+            on |= {k for k, v in d.items() if not machine(v)}
     for f in glob.glob("docs/jst/rulings/*.jsonl"):
         for l in open(f):
             r = json.loads(l)
-            on |= set(r.get("ids") or [r.get("id") or r.get("line")])
+            if not machine(r):
+                on |= set(r.get("ids") or [r.get("id") or r.get("line")])
     return on
+
+
+def machine(v):
+    """A machine verdict (machine-vn-wrong-*, machine-agreed-*, the notes track's notes-vn-wrong-*): no page
+    showed it to John, so it covers nothing (rule of 12-12; Grok review 12-13, finding 6)."""
+    return isinstance(v, dict) and any(str(v.get(k, "")).startswith("machine") for k in ("verdict", "basis"))
 
 
 def lst(out):
@@ -79,7 +86,7 @@ def lst(out):
                 why = "VN has no text for these pages (index, Isagoge summaries)"
             elif p == 882 or SIGN.search(kr) or SIGN.search(o):
                 why = "printer's signature line or colophon"
-            elif NOTE.search(kr) or NOTE.search(o) or (p == 708 and i.startswith("t1-p0708-R-") and 36 <= int(i[11:13]) <= 47):
+            elif NOTE.search(kr) or NOTE.search(o) or re.fullmatch(r"t1-p0708-R-(3[6-9]|4[0-7])", i):
                 why = "footnote line (notes track)"   # p. 708 R 36-47: the "Lu:" note (HANDOFF-JST 12-11)
             elif False:
                 why = "footnote line (notes track)"
@@ -118,5 +125,44 @@ def lst(out):
     print(dict(collections.Counter(r["why"] for r in left)))
 
 
+def extras(out, gaps):
+    """Rows for quick_check.py --text that the line sort above cannot reach (OUT/text.jsonl, ids.jsonl):
+    - the machine's VN corrections on lines line-status now calls "same" (its `ours` carries the ledger's
+      edits, so a corrected line reads as the print): VN's word and the readers' word in the tag;
+    - the right halves of footnotes set across both columns (GAPS/left.jsonl "footnote line"): the notes
+      track's lines stop at the gutter. Text: Opus's line, cut to kraken's word count where Opus read the
+      whole width."""
+    st = {(r := json.loads(l))["id"]: r for l in open(f"{S}/line-status-t1.jsonl")}
+    on = covered()
+    fixes = {}
+    for f in sorted(glob.glob("docs/jst/rulings/*.jsonl")):
+        for l in open(f):
+            r = json.loads(l)
+            i = r.get("id") or ""
+            if machine(r) and i.startswith("t1-") and i not in on and st.get(i, {}).get("status") == "same" and "vn" in r:
+                fixes.setdefault(i, []).append(f"\u201c{r['vn']}\u201d \u2192 \u201c{r['print']}\u201d")
+    rows = [{"id": i, "bin": "machine correction, not yet yours (VN \u2192 readers): " + "; ".join(dict.fromkeys(v))
+             + "; the row shows the corrected line"} for i, v in fixes.items()]
+    on |= set(fixes)
+    op = {}
+    for l in open(f"{S}/llm-read/t1/read.jsonl"):
+        r = json.loads(l)
+        for i in r.get("ids") or [r["id"]]:
+            op[i] = r["text"]
+    for l in open(f"{gaps}/left.jsonl"):
+        r = json.loads(l)
+        if r["why"].startswith("footnote") and r["id"] not in on:
+            o, k = (op.get(r["id"]) or "").split(), r["kraken"].split()
+            text = " ".join(o[-len(k):] if k and len(o) > len(k) + 3 else o) or r["kraken"]
+            rows.append({"id": r["id"], "text": text,
+                         "bin": f"right half of a footnote across both columns (left half: notes pages); kraken reads: {r['kraken']}"})
+    Path(out).mkdir(parents=True, exist_ok=True)
+    with open(f"{out}/text.jsonl", "w") as t, open(f"{out}/ids.jsonl", "w") as d:
+        for r in rows:
+            t.write(json.dumps(r, ensure_ascii=False) + "\n")
+            d.write(json.dumps({"id": r["id"]}) + "\n")
+    print(f"{out}: {len(rows)} rows")
+
+
 if __name__ == "__main__":
-    {"list": lambda: lst(sys.argv[2])}[sys.argv[1]]()
+    {"list": lambda: lst(sys.argv[2]), "extras": lambda: extras(sys.argv[2], sys.argv[3])}[sys.argv[1]]()
