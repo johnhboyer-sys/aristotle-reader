@@ -12,8 +12,9 @@ closes without John's eye (rule of 12-12).
 
   build            write items.jsonl, crops/, and batches/batch-NN.md
   tally            count verdicts per batch; list missing and malformed items
-  sort B1-B2       split the judged lines of batches B1..B2 into cards.jsonl and
-                   quick.jsonl under sort-B1-B2/ (every line lands in one of them)
+  sort B1-B2       split the judged lines of batches B1..B2 into cards.jsonl,
+                   quick.jsonl, and ce.jsonl under sort-B1-B2/ (every line lands
+                   in exactly one of them)
   card-lines CARDS OUT   the line build's records for the cards' pages, with VN's
                    words filled from line-status where the build has none
                    (p. 565 R 25), so line_review build takes every card
@@ -26,6 +27,12 @@ anything but spaces, accents, u/v, i/j, æ/ae, and note marks (case, ae
 against oe, and punctuation count). `maj`, the reading Fable saw, is kraken's
 line; it folds equal to VN's but may differ from it in case or note number,
 so the second test is against VN's own line.
+
+c/e (John, 2026-12-12: "for cases of c/e confusion, check it to see which is
+correct latin"): a card whose every difference from VN is a c in the ink where
+VN has e (or the reverse), where VN's word is Latin (Whitaker's Words) or
+occurs elsewhere in VN's t1 and the ink's word is neither, keeps VN's reading.
+It goes to ce.jsonl, shown on its own quick-check page, not to a card.
 """
 import collections, glob, json, os, random, re, subprocess, sys, tempfile, unicodedata
 
@@ -171,6 +178,32 @@ def why_card(it, v, ours):
     return None
 
 
+_LEX = None
+
+
+def ce_only(vn_line, ink, vn_count):
+    """[(VN word, ink word)] when every difference is c against e and Latin settles each for VN; else None."""
+    global _LEX
+    sys.path.insert(0, f"{S}/ww")
+    import wwlex
+    _LEX = _LEX or wwlex.Lex()
+    split = lambda t: [w for w in re.split(r"[\s,.;:()«»„”\"?!†¹²³⁴⁵⁶⁷⁸⁹⁰\-]+", t) if w]
+    vn, ik = split(vn_line), split(ink)
+    if len(vn) != len(ik):
+        return None
+    out = []
+    for a, b in zip(vn, ik):
+        na, nb = wwlex.norm(a), wwlex.norm(b)
+        if na == nb:
+            continue
+        if len(na) != len(nb) or not all(x == y or {x, y} == {"c", "e"} for x, y in zip(na, nb)):
+            return None
+        if not (_LEX.ok(a) or vn_count[na]) or _LEX.ok(b) or vn_count[nb]:
+            return None
+        out.append((a, b))
+    return out or None
+
+
 def sort(rng):
     b1, b2 = map(int, rng.split("-"))
     items = {(i := json.loads(l))["n"]: i for l in open(f"{OUT}/items.jsonl")}
@@ -191,19 +224,29 @@ def sort(rng):
     if set(got) != want:
         sys.exit(f"batches {rng}: {len(want - set(got))} lines without a verdict, {len(set(got) - want)} strays")
     ours = {(s := json.loads(l))["id"]: s["ours"] for l in open(f"{S}/line-status-t1.jsonl")}
+    sys.path.insert(0, f"{S}/ww")
+    import wwlex
+    vn_count = collections.Counter(wwlex.norm(w) for o in ours.values() for w in o.split())
     d = f"{OUT}/sort-{b1:02d}-{b2:02d}"
     os.makedirs(d, exist_ok=True)
     c = collections.Counter()
-    with open(f"{d}/cards.jsonl.tmp", "w") as fc, open(f"{d}/quick.jsonl.tmp", "w") as fq:
+    with open(f"{d}/cards.jsonl.tmp", "w") as fc, open(f"{d}/quick.jsonl.tmp", "w") as fq, \
+            open(f"{d}/ce.jsonl.tmp", "w") as fe:
         for n in sorted(want):
             it, v = items[n], got[n]
             w = why_card(it, v, ours[it["id"]])
             row = {"id": it["id"], "n": n, "why": w, "verdict": v["verdict"], "ink": v["ink"],
                    "reason": v["reason"], "maj": it["maj"], "cal": it["cal"]}
+            ce = ce_only(ours[it["id"]], v["ink"], vn_count) if w else None
+            if ce:
+                row["ce"] = ce
+                fe.write(json.dumps(row, ensure_ascii=False) + "\n")
+                c["c/e, VN by Latin"] += 1
+                continue
             (fc if w else fq).write(json.dumps(row, ensure_ascii=False) + "\n")
             c[w or "quick"] += 1
-    os.replace(f"{d}/cards.jsonl.tmp", f"{d}/cards.jsonl")
-    os.replace(f"{d}/quick.jsonl.tmp", f"{d}/quick.jsonl")
+    for f in ("cards", "quick", "ce"):
+        os.replace(f"{d}/{f}.jsonl.tmp", f"{d}/{f}.jsonl")
     print(d, dict(c))
 
 
