@@ -59,7 +59,7 @@ def annotate(qdir, cards):
         e["ocr"] = [[w, None] for w in r["opus"].split()]
         e["alt_name"] = "Opus"
         e["alt2"], e["alt2_name"] = r["cal"].split(), "Calamari"
-        e["note"] = "kraken reads as VN; Opus differs" + ("; Calamari agrees with VN" if r["cal_agrees"] else "; Calamari differs too")
+        e["note"] = r.get("note") or "kraken reads as VN; Opus differs" + ("; Calamari agrees with VN" if r["cal_agrees"] else "; Calamari differs too")
     json.dump(q, open(qp, "w"), ensure_ascii=False, indent=0)
     print(qdir, len(q["entries"]), "cards annotated")
 
