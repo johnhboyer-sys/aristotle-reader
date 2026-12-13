@@ -515,7 +515,7 @@ def score():
 PROD = W / "llm-read/t1"
 PROD_MODEL = "claude-opus-5-5"
 BATCH_BYTES = 180_000_000     # the API's cap is 256 MB a batch
-CAP = 35.0                    # dollars, all production batches together
+CAP = 41.0                    # dollars, all production batches together: $35 for pp. 252-882 (spent $27.72), raised by John 12-12 for pp. 6-251 (about $11)
 SYSTEM_PROD = SYSTEM.replace(
     "The image is one column. In the white strip",
     "The image is one column of a page, or strips cut across the whole width of a page (its running head, "
