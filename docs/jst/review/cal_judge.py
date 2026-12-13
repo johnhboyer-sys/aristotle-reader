@@ -10,7 +10,11 @@ Fable only sorts. Lines it gives to Calamari, or calls both/neither/unclear,
 go to John as cards; every other line goes on a quick-check page. No line
 closes without John's eye (rule of 12-12).
 
-  build            write items.jsonl, crops/, and batches/batch-NN.md
+  build [CAL LO HI]  write items.jsonl, crops/, and batches/batch-NN.md (default: Calamari
+                   read-cal/t1-252.jsonl, pdf pp. 252-882; pp. 6-251 use read-cal/t1.jsonl)
+
+JUDGE_DIR names the work folder (default judge-cal; pp. 6-251 use judge-cal-6, judged by
+Opus through the API: cal_judge_api.py).
   tally            count verdicts per batch; list missing and malformed items
   sort B1-B2       split the judged lines of batches B1..B2 into cards.jsonl,
                    quick.jsonl, and ce.jsonl under sort-B1-B2/ (every line lands
@@ -37,7 +41,7 @@ It goes to ce.jsonl, shown on its own quick-check page, not to a card.
 import collections, glob, json, os, random, re, subprocess, sys, tempfile, unicodedata
 
 S = "sources/john-of-st-thomas-vetera-novis/scan/work"
-OUT = f"{S}/judge-cal"
+OUT = os.environ.get("JUDGE_DIR") or f"{S}/judge-cal"
 BATCH = 100
 
 
@@ -51,10 +55,10 @@ def page_of(i):
     return int(i.split("-")[1][1:])
 
 
-def build():
+def build(cal_file=f"{S}/read-cal/t1-252.jsonl", lo=252, hi=882):
     from PIL import Image, ImageDraw
     st = {(r := json.loads(l))["id"]: r for l in open(f"{S}/line-status-t1.jsonl")}
-    cal = {(r := json.loads(l))["id"]: r for l in open(f"{S}/read-cal/t1-252.jsonl")}
+    cal = {(r := json.loads(l))["id"]: r for l in open(cal_file)}
     box = {(r := json.loads(l))["id"]: r["lbox"] for l in open(f"{S}/read-ft2/t1.jsonl")}
     op = {}
     for l in open(f"{S}/llm-read/t1/read.jsonl"):
@@ -63,7 +67,7 @@ def build():
             op[i] = r["text"]
     ids = []
     for i, r in st.items():
-        if page_of(i) < 252 or r["status"] != "same" or i not in cal or i not in op:
+        if not lo <= page_of(i) <= hi or r["status"] != "same" or i not in cal or i not in op:
             continue
         v = fold(r["ours"])
         if fold(op[i]) == v and fold(cal[i]["text"]) != v:
@@ -72,6 +76,8 @@ def build():
     missing_box = [i for i in ids if i not in box]
     if missing_box:
         sys.exit(f"no kraken box for {len(missing_box)} ids, e.g. {missing_box[:3]}")
+    if os.path.exists(f"{OUT}/items.jsonl"):
+        sys.exit(f"refusing: {OUT}/items.jsonl exists (judged work would lose its numbering)")
     os.makedirs(f"{OUT}/crops", exist_ok=True)
     os.makedirs(f"{OUT}/batches", exist_ok=True)
     os.makedirs(f"{OUT}/verdicts", exist_ok=True)
@@ -293,4 +299,5 @@ if __name__ == "__main__":
     elif cmd == "annotate":
         annotate(sys.argv[2], sys.argv[3])
     else:
-        {"build": build, "tally": tally}[cmd]()
+        {"build": lambda: build(sys.argv[2], int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 2 else build(),
+         "tally": tally}[cmd]()

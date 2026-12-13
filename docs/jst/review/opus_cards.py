@@ -1,6 +1,6 @@
-"""Cards for the t1 lines (pdf pp. 252-882) where kraken reads as VN but Opus does not.
+"""Cards for the t1 lines (pdf pp. 252-882, and 6-251) where kraken reads as VN but Opus does not.
 
-    python3 docs/jst/review/opus_cards.py ids OUT.jsonl
+    python3 docs/jst/review/opus_cards.py ids OUT.jsonl [LO HI]   (pdf pages; default 252 882)
     (then cal_judge.py card-lines, line_review.py build --ids, and:)
     python3 docs/jst/review/opus_cards.py annotate QDIR OUT.jsonl
 
@@ -19,7 +19,7 @@ import cal_judge as C  # noqa: E402
 S = C.S
 
 
-def ids(out):
+def ids(out, lo=252, hi=882):
     st = [json.loads(l) for l in open(f"{S}/line-status-t1.jsonl")]
     cal = {(r := json.loads(l))["id"]: r["text"] for l in open(f"{S}/read-cal/t1-252.jsonl")}
     op = {}
@@ -31,7 +31,7 @@ def ids(out):
     rows, skipped = [], 0
     for s in st:
         i = s["id"]
-        if C.page_of(i) < 252 or s["status"] != "same" or i not in op:
+        if not lo <= C.page_of(i) <= hi or s["status"] != "same" or i not in op:
             continue
         if C.fold(op[i]) == C.fold(s["ours"]):
             continue
@@ -65,4 +65,4 @@ def annotate(qdir, cards):
 
 
 if __name__ == "__main__":
-    {"ids": lambda: ids(sys.argv[2]), "annotate": lambda: annotate(sys.argv[2], sys.argv[3])}[sys.argv[1]]()
+    {"ids": lambda: ids(sys.argv[2], *map(int, sys.argv[3:5])), "annotate": lambda: annotate(sys.argv[2], sys.argv[3])}[sys.argv[1]]()
