@@ -7,15 +7,18 @@ export interface ColumnRow {
   column: string;
   chapter: string;
   chapterStart: boolean;
+  paragraph: boolean;  // a shown text starts a paragraph at this row
 }
 export type RowGroup = ColumnRow[];
 type Translation = Pick<TranslationRef, 'id' | 'slot'>;
 
 /** Group chapter rows across adjacent columns when every shown text continues.
- * Translation slots resolve work-specific ids to the emitted fields. */
+ * Translation slots resolve work-specific ids to the emitted fields.
+ * With `wholeChapters`, a paragraph start does not end a group (the row records it
+ * in `paragraph`): one row carries a chapter's Greek, which the level columns move as one. */
 export function rowGroups(segments: Segment[], shownIds: string[], translations: Translation[] = [
   { id: 'english', slot: 'english' }, { id: 'ross', slot: 'secondary' }, { id: 'third', slot: 'third' },
-]): RowGroup[] {
+], wholeChapters = false): RowGroup[] {
   const groups: RowGroup[] = [];
   let chapter = '';
   for (const [segmentIndex, seg] of segments.entries()) {
@@ -27,7 +30,6 @@ export function rowGroups(segments: Segment[], shownIds: string[], translations:
     const rows = [...(continuation ? [null] : []), ...starts];
     for (const [blockIndex, start] of rows.entries()) {
       if (start) chapter = start.chapter;
-      const row: ColumnRow = { segmentIndex, blockIndex, column: seg.column, chapter, chapterStart: !!start };
       const breaks = shownIds.some(id => {
         const slot = translations.find(t => t.id === id)?.slot;
         if (slot === 'english') return seg.english?.paraStart === true;
@@ -35,9 +37,10 @@ export function rowGroups(segments: Segment[], shownIds: string[], translations:
           slot === 'third' ? seg.third : seg.overlays?.[id];
         return pieces?.find(p => p.chapter === chapter)?.para === true;
       });
+      const row: ColumnRow = { segmentIndex, blockIndex, column: seg.column, chapter, chapterStart: !!start, paragraph: breaks };
       const prevGroup = groups.at(-1);
       const prev = prevGroup?.at(-1);
-      if (prev && !start && !breaks && prev.segmentIndex === segmentIndex - 1 &&
+      if (prev && !start && (wholeChapters || !breaks) && prev.segmentIndex === segmentIndex - 1 &&
           prev.chapter === chapter && nextColumn(prev.column) === seg.column) {
         prevGroup!.push(row);
       } else groups.push([row]);

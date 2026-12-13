@@ -1,0 +1,1772 @@
+diff --git a/shared/components/Reader.svelte b/shared/components/Reader.svelte
+index b730c8162b..946f5fa1d9 100644
+--- a/shared/components/Reader.svelte
++++ b/shared/components/Reader.svelte
+@@ -3,7 +3,8 @@
+   import { fade } from 'svelte/transition';
+   import { rowGroups } from '../lib/row-groups';
+   import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
+-  import { animateLevel, clearLevel, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, type LeveledRow } from '../lib/level-layout';
++  import { READ } from '../lib/level-columns';
++  import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
+   import { englishQueryUnits, greekFold } from '../lib/search';
+   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
+   import { measureGreekTrack as measureTrack, measuresGreekTrack } from '../lib/greek-track';
+@@ -537,7 +538,7 @@
+     clearLevel(leveledRows);
+     leveledRows = [];
+     // Kept whether or not anything levels, so a phone's bars sliding never rebuild (see onLevelResize).
+-    levelViewport = document.documentElement.clientHeight || window.innerHeight;
++    levelViewport = levelViewportHeight();
+     levelWidth = window.innerWidth;
+     // Rows whose columns stack are skipped in setupLevel.
+     if (readerBody && levelEnabled && view === 'both' && Array.isArray(levelAnchors)) {
+@@ -580,7 +581,7 @@
+ 
+   function onLevelResize() {
+     // A phone's bars sliding in or out resize the window without changing the layout.
+-    if (window.innerWidth === levelWidth && (document.documentElement.clientHeight || window.innerHeight) === levelViewport) return;
++    if (window.innerWidth === levelWidth && levelViewportHeight() === levelViewport) return;
+     clearTimeout(levelResizeTimer);
+     levelResizeTimer = setTimeout(scheduleEven, 120);
+   }
+@@ -999,13 +1000,16 @@
+   })();
+ 
+   $: joinColumns = b && view !== 'greek' && !chapterSection && !busse;
++  // Levelled columns move the Greek as one piece, so a chapter's Greek is one row, whatever its English paragraphs.
++  $: wholeChapters = !!(levelEnabled && view === 'both' && Array.isArray(levelAnchors));
+   $: displaySegments = joinColumns
+-    ? rowGroups(segments, trans === 'compare' ? [compareLeft, compareRight] : [trans], translations)
++    ? rowGroups(segments, trans === 'compare' ? [compareLeft, compareRight] : [trans], translations, wholeChapters)
+         .map(group => {
+           const sources = group.map(r => ({
+             seg: enrichedSegments[r.segmentIndex].seg,
+             block: enrichedSegments[r.segmentIndex].blocks[r.blockIndex],
+             bi: r.blockIndex,
++            paragraph: r.paragraph,
+           }));
+           const first = sources[0];
+           const joinFlow = (id: string): FlowPart[] => sources.flatMap((source, i) => {
+@@ -1019,7 +1023,9 @@
+               ...(p.n === 1 && !p.para ? { column: source.seg.column } : {}),
+               ...(j === firstTick ? { anchor: source.seg.column } : {}),
+             }));
+-            return i && marked.length ? [{ text: ' ', n: null, real: false }, ...marked] : marked;
++            // A paragraph start inside a joined row keeps its break in the English.
++            const join: FlowPart = source.paragraph ? { text: null, n: null, real: false, para: true } : { text: ' ', n: null, real: false };
++            return i && marked.length ? [join, ...marked] : marked;
+           });
+           const block: EnrichedBlock = {
+             ...first.block,
+@@ -1085,7 +1091,7 @@
+   function updateChapterContext() {
+     if (b) {
+       // Name the chapter whose head reached 40% of the reading area.
+-      const line = readingTop() + 0.4 * (window.innerHeight - readingTop());
++      const line = readingTop() + 0.4 * (levelViewportHeight() - readingTop());
+       const heads = [...document.querySelectorAll<HTMLElement>('.reader-body .chapter-head')];
+       let at = heads[0];
+       for (const h of heads) {
+@@ -1195,18 +1201,25 @@
+     requestAnimationFrame(() => {
+       if (!el.isConnected || document.activeElement !== el) return;
+       const r = el.getBoundingClientRect();
+-      const box = follower.getBoundingClientRect();
+-      const shown = r.bottom > Math.max(readingTop(), box.top) && r.top < Math.min(window.innerHeight, box.bottom);
+-      if (!shown) centreOn(el);
++      const area = { viewport: levelViewportHeight(), inset: levelInset() };
++      const row = leveledRows.find(row => row.follower === follower);
++      if (row && !focusIsVisible(row, r, area)) {
++        const s = scrollToPlace(leveledRows, el, area);
++        if (s === null) centreOn(el);
++        else window.scrollTo({ top: s, behavior: 'instant' });
++      }
+     });
+   }
+ 
+   // Centre a line on screen. One in a shorter, sliding column moves at its own rate as the page scrolls: aim at
+   // the scroll that puts it there.
+   function centreOn(el: HTMLElement) {
+-    const s = scrollToPlace(leveledRows, el, (window.innerHeight - el.getBoundingClientRect().height) / 2);
+-    if (s === null) el.scrollIntoView({ behavior: 'auto', block: 'center' });
+-    else window.scrollTo({ top: s, behavior: 'instant' });
++    const area = { viewport: levelViewportHeight(), inset: levelInset() };
++    const s = scrollToPlace(leveledRows, el, area);
++    if (s === null) {
++      const rect = el.getBoundingClientRect();
++      window.scrollTo({ top: window.scrollY + rect.top - centreTarget(rect.height, area), behavior: 'auto' });
++    } else window.scrollTo({ top: s, behavior: 'instant' });
+   }
+ 
+   function scrollToCitation(column: string, line: number, sub?: string) {
+@@ -1354,13 +1367,13 @@
+   // flowParts). A GreekLine may be a partial slice of a real line (cont = its
+   // tail half, after a mid-line chapter split): it suppresses the repeated id.
+   type RLine = GreekLine & { cont?: boolean };
+-  interface Block { sources?: { seg: Segment; block: Block; bi: number }[]; chapter: string | null; bekker: string; lines: RLine[]; flow: FlowPart[]; oflows: Record<string, FlowPart[]>; otables: Record<string, { n: number; rows: string[][]; column?: string }[]>; sidenotes: number[]; figs: number[]; anchorless?: Record<string, string[]>; }
++  interface Block { sources?: { seg: Segment; block: Block; bi: number; paragraph: boolean }[]; chapter: string | null; bekker: string; lines: RLine[]; flow: FlowPart[]; oflows: Record<string, FlowPart[]>; otables: Record<string, { n: number; rows: string[][]; column?: string }[]>; sidenotes: number[]; figs: number[]; anchorless?: Record<string, string[]>; }
+   // EnrichedBlock annotates each block with the chapter it belongs to (tracking
+   // across segments so continuation blocks know their chapter too).
+   interface EnrichedBlock extends Block { currentChapter: string; }
+   // A flowing-prose part: either a text run (n null) or a Bekker margin marker
+   // (text null) placed at an exact mid-sentence offset — no row break.
+-  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; }
++  interface FlowPart { text: string | null; n: number | null; real: boolean; para?: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string; }
+ 
+   // The char position where token `w` begins in a line's text (0 at the start,
+   // text.length at/after the end), so a cut preserves the verbatim
+@@ -1450,7 +1463,7 @@
+   // marks. (It also keeps `.para-br + .bk-seg` adjacency intact when a tick
+   // lands exactly on a paragraph start.) Ticks with an attached table — or
+   // with no following text run — keep the standalone rendering.
+-  type Tick = { n: number | null; real: boolean; column?: string; sourceColumn?: string; anchor?: string };
++  type Tick = { n: number | null; real: boolean; column?: string; sourceColumn?: string; anchor?: string; open?: string; openRef?: string };
+   type RenderPart = FlowPart & { tick?: Tick };
+   function attachTicks(parts: FlowPart[], tableNs: Set<string> = new Set()): RenderPart[] {
+     const isText = (p: FlowPart | undefined): p is FlowPart => !!p && p.text !== null && p.text !== '\n';
+@@ -1462,7 +1475,7 @@
+       if (isTick && part.n !== null && !tableNs.has(`${part.sourceColumn ?? ''}:${part.n}`)) {
+         const next = parts[i + 1];
+         if (isText(next)) {
+-          out.push({ ...next, tick: { n: part.n, real: part.real, column: part.column, sourceColumn: part.sourceColumn, anchor: part.anchor } });
++          out.push({ ...next, tick: { n: part.n, real: part.real, column: part.column, sourceColumn: part.sourceColumn, anchor: part.anchor, open: part.open, openRef: part.openRef } });
+           i += 1;
+           continue;
+         }
+@@ -1472,7 +1485,7 @@
+         // previous-line attachment this helper exists to prevent).
+         if (isBreak(next) && isText(parts[i + 2])) {
+           out.push(next);
+-          out.push({ ...parts[i + 2], tick: { n: part.n, real: part.real, column: part.column, sourceColumn: part.sourceColumn, anchor: part.anchor } });
++          out.push({ ...parts[i + 2], tick: { n: part.n, real: part.real, column: part.column, sourceColumn: part.sourceColumn, anchor: part.anchor, open: part.open, openRef: part.openRef } });
+           i += 2;
+           continue;
+         }
+@@ -1961,8 +1974,8 @@
+   function inViewport(el: HTMLElement): boolean {
+     const r = el.getBoundingClientRect();
+     const clip = el.closest('.lc-follower')?.getBoundingClientRect();
+-    const top = Math.max(readingTop(), clip?.top ?? -Infinity);
+-    const bottom = Math.min(window.innerHeight, clip?.bottom ?? Infinity);
++    const top = Math.max(clip ? levelInset() : readingTop(), clip?.top ?? -Infinity);
++    const bottom = Math.min(levelViewportHeight(), clip?.bottom ?? Infinity);
+     return r.bottom > top && r.top < bottom;
+   }
+ 
+@@ -1995,6 +2008,36 @@
+     if (word) tick().then(() => word.focus({ preventScroll: true }));
+   }
+ 
++  // A chapter's first line always shows its Bekker reference ("a16", "b25"),
++  // in the Greek and in every English column, however the line is numbered.
++  // A chapter that opens on line 1 keeps its column label. Null for chapters
++  // of non-Bekker works and section-numbered ones.
++  function chapterOpen(column: string, block: Block): { n: number; ref: string; label: string } | null {
++    if (hideLineNums || nonBekker || chapterSection || !block.chapter) return null;
++    const l = block.lines[0];
++    if (!l || (l.n === 1 && !l.sub)) return null;
++    const ref = lineRef(l.n, l.sub);
++    return { n: l.n, ref, label: `${column.slice(-1)}${ref}` };
++  }
++  // The flow with the chapter's opening tick labelled, or added when the
++  // English has none at the chapter's first word. A later tick for the same
++  // line is dropped: the chapter has one line of that number.
++  function openFlow(flow: FlowPart[], column: string, block: Block): FlowPart[] {
++    const o = chapterOpen(column, block);
++    if (!o) return flow;
++    const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
++    const firstText = flow.findIndex(p => p.text !== null && p.text !== '\n');
++    const lead = firstText === -1 ? flow.length : firstText;
++    const at = flow.findIndex((p, i) => i < lead && isTick(p) && p.n === o.n);
++    const mark = { open: o.label, openRef: o.ref, real: true };
++    if (at !== -1) return flow.map((p, i) => i === at ? { ...p, ...mark } : p);
++    const dup = flow.findIndex((p, i) => i >= lead && isTick(p) && p.n === o.n);
++    const rest = flow.filter((_, i) => i !== dup);
++    const sourceColumn = flow.find(p => p.sourceColumn)?.sourceColumn;
++    const tick: FlowPart = { text: null, n: o.n, ...mark, ...(sourceColumn ? { sourceColumn } : {}) };
++    return [...rest.slice(0, lead), tick, ...rest.slice(lead)];
++  }
++
+   // Show line number only for multiples of 5 (and line 1). Suppressed entirely
+   // for non-Bekker works whose synthetic line numbers aren't meaningful.
+   function showLineNum(n: number, sub?: string): string {
+@@ -2141,9 +2184,9 @@
+                 {#if item.table}
+                   <!-- Greek inline table (the TLG ⎪ column square, e.g. De Int 22a). -->
+                   <table class="greek-table"><tbody>
+-                    {#each item.rows as row}
++                    {#each item.rows as row, ri}
+                       <tr id={lineAnchor(seg.column, row.n, row.sub)} class:target={targetId === lineAnchor(seg.column, row.n, row.sub)}>
+-                        <td class="line-num">{showLineNum(row.n, row.sub)}</td>
++                        <td class="line-num" data-bekker-column={seg.column} data-bekker-line={lineRef(row.n, row.sub)}>{(li === 0 && ri === 0 ? chapterOpen(seg.column, block)?.label : undefined) ?? showLineNum(row.n, row.sub)}</td>
+                         {#each (row.cells ?? []) as cell}
+                           <td class="line-text" lang="grc">{@render greekToks(cellParts(cell))}</td>
+                         {/each}
+@@ -2151,7 +2194,8 @@
+                     {/each}
+                   </tbody></table>
+                 {:else}
+-                  {@const num = lineLabel(seg.column, item.line, bi === 0 && li === 0)}
++                  {@const opening = li === 0 ? chapterOpen(seg.column, block) : null}
++                  {@const num = opening?.label ?? lineLabel(seg.column, item.line, bi === 0 && li === 0)}
+                   <!-- No whitespace between the parts below: with Running Greek the
+                        lines are inline, and a space between the margin number, the
+                        chit and the text would let a line break land between them,
+@@ -2173,7 +2217,7 @@
+                        Drawn from data-chit by ::before so copying and the offset
+                        walkers never see it. -->
+                   <div class="greek-line" id={item.line.cont ? `${lineAnchor(seg.column, item.line.n, item.line.sub)}-c` : lineAnchor(seg.column, item.line.n, item.line.sub)} class:target={!item.line.cont && targetId === lineAnchor(seg.column, item.line.n, item.line.sub)} class:cont={item.line.cont} class:b-gl={b}
+-                    >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
++                    >{#if b && runningGreek && num}<span class="b-chit" data-chit={chitLabel(seg.column, item.line)} aria-hidden="true"></span>{/if}<span class="line-num" data-bekker-column={seg.column} data-bekker-line={lineRef(item.line.n, item.line.sub)} class:b-ln={b} class:col={b && !nonBekker && num.startsWith(seg.column)}>{num}</span
+                     >{#if !item.line.cont && !item.line.sub && quoteStarts.has(`${seg.column}:${item.line.n}`)}<span class="quotation-sigla" class:has-num={showLineNum(item.line.n) !== ''}
+                       >{#each quoteStarts.get(`${seg.column}:${item.line.n}`) ?? [] as q}<QuotationMarker quotation={q} />{/each}</span
+                     >{/if}<span class="line-text" class:b-lt={b} lang="grc">{@render greekToks(lineParts(item.line))}</span
+@@ -2205,16 +2249,18 @@
+        Bekker numbers. The footnote/table-bearing translation ('third' slot)
+        uses renderThird + clickable `[^N]` markers + diagram tables; the rest
+        use plain highlightEng. Works for any number of translations. -->
+-  {#snippet bekkerNum(tick: Tick, block: Block, transId: string)}
++  {#snippet bekkerNum(tick: Tick, transId: string, column: string)}
+     {@const spied = joinColumns && view === 'english' && transId === (trans === 'compare' ? compareLeft : trans)}
+     {@const columnAnchor = spied && tick.anchor ? `col-${tick.anchor}` : undefined}
+-    <span class="bk-num" class:col-num={!!tick.column} class:approx={!tick.real}
++    <span class="bk-num" use:watchBekkerTick={b} class:col-num={!!tick.column} class:approx={!tick.real}
+       class:segment={!!columnAnchor} id={columnAnchor}
+-      data-cite={spied && tick.sourceColumn && tick.n !== null ? `${tick.sourceColumn}${tick.n}` : undefined}>{tick.column && vw > 700 ? tick.column : tick.n}</span>
++      data-bekker-column={tick.sourceColumn ?? column} data-bekker-line={tick.openRef ?? tick.n}
++      data-bekker-open={tick.open ? '' : undefined}
++      data-cite={spied && tick.sourceColumn && tick.n !== null ? `${tick.sourceColumn}${tick.n}` : undefined}>{tick.open ?? (tick.column && vw > 700 ? tick.column : tick.n)}</span>
+   {/snippet}
+ 
+-  {#snippet transFlow(block: Block, transId: string)}
+-    {@const flow = transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? [])}
++  {#snippet transFlow(block: Block, transId: string, column: string)}
++    {@const flow = openFlow(transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? []), column, block)}
+     {#if flow.length}
+       <!-- B heads the chapter with the title instead (chapterTitleB). -->
+       {@const chTitle = b ? '' : importChapterTitle(transId, block.chapter)}
+@@ -2249,11 +2295,11 @@
+               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
+             {:else if part.text !== null}
+               <span class="bk-seg"
+-                >{#if part.tick}{@render bekkerNum(part.tick, block, transId)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html renderThird(part.text, transId, engMarks)}</span>
++                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html renderThird(part.text, transId, engMarks)}</span>
+             {:else if part.para}
+               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
+             {:else}
+-              {@render bekkerNum(part, block, transId)}
++              {@render bekkerNum(part, transId, column)}
+               {#each (block.otables[transId] ?? []).filter(t => t.n === part.n && (!part.sourceColumn || t.column === part.sourceColumn)) as tbl}
+                 <table class="eng-table"><tbody>
+                   {#each tbl.rows as trow}
+@@ -2271,11 +2317,11 @@
+               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
+             {:else if part.text !== null}
+               <span class="bk-seg"
+-                >{#if part.tick}{@render bekkerNum(part.tick, block, transId)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html highlightEng(part.text, engMarks)}</span>
++                >{#if part.tick}{@render bekkerNum(part.tick, transId, column)}{/if}<!-- eslint-disable-next-line svelte/no-at-html-tags -->{@html highlightEng(part.text, engMarks)}</span>
+             {:else if part.para}
+               <svelte:element this={b ? 'span' : 'br'} class="para-br" />
+             {:else}
+-              {@render bekkerNum(part, block, transId)}
++              {@render bekkerNum(part, transId, column)}
+             {/if}
+           {/each}
+         </div>
+@@ -2283,6 +2329,11 @@
+     {/if}
+   {/snippet}
+ 
++  {#if leveledRows.length}
++    <!-- Where each Bekker pair meets the English: readingPoint(0), a third down the window. -->
++    <i class="lc-caret lc-caret-l" aria-hidden="true" style="top: {levelViewport * READ}px"></i>
++    <i class="lc-caret lc-caret-r" aria-hidden="true" style="top: {levelViewport * READ}px"></i>
++  {/if}
+   <div class="reader-body view-{view} trans-{trans}" role="main"
+     bind:this={readerBody}
+     class:b-text={b}
+@@ -2452,7 +2503,7 @@
+                      this block gets nothing: there is no first line to hold
+                      level, and a gap would only stretch an empty cell. -->
+                 {#if leftFlow.length && !leftTitle && rightTitle}<div class="overlay-chapter-title overlay-chapter-title-gap" aria-hidden="true">{titleText(rightTitle)}</div>{/if}
+-                {@render transFlow(block, trans === 'compare' ? compareLeft : trans)}
++                {@render transFlow(block, trans === 'compare' ? compareLeft : trans, seg.column)}
+                 <!-- Inline diagrams ([[figN]] markers), e.g. the Tree of Porphyry.
+                      Corpus HTML like a footnote, so it takes the same sanitizer
+                      the footnote and endnote panels apply before {@html}. -->
+@@ -2473,7 +2524,7 @@
+                      so Ostwald's heading would otherwise leave Ross's line 1
+                      riding a line high. -->
+                 {#if rightFlow.length && !rightTitle && leftTitle}<div class="overlay-chapter-title overlay-chapter-title-gap" aria-hidden="true">{titleText(leftTitle)}</div>{/if}
+-                {@render transFlow(block, compareRight)}
++                {@render transFlow(block, compareRight, seg.column)}
+               </div>
+             {/if}
+ 
+diff --git a/shared/lib/level-columns.ts b/shared/lib/level-columns.ts
+index ee0e11bbd1..1df2532d72 100644
+--- a/shared/lib/level-columns.ts
++++ b/shared/lib/level-columns.ts
+@@ -26,69 +26,96 @@ export function lis(points: readonly Point[]): Point[] {
+ export function buildAnchors(points: readonly Point[], height: number, followerHeight: number): Point[] {
+   const interior = points
+     .filter(([x, y]) => x > 0 && x < height && y > 0 && y < followerHeight)
+-    .sort(([ax, ay], [bx, by]) => ax - bx || ay - by);
+-  const anchors: Point[] = [[0, 0]];
+-  for (const point of lis(interior)) {
+-    const [x, y] = anchors[anchors.length - 1];
+-    if (point[0] > x && point[1] > y) anchors.push(point);
+-  }
+-  anchors.push([height, followerHeight]);
+-  return anchors;
++    .sort(([ax, ay], [bx, by]) => ax - bx || by - ay);
++  // Descending follower positions at equal lead positions keep the LIS strict in both columns.
++  return [[0, 0], ...lis(interior), [height, followerHeight]];
+ }
+ 
+-// The follower's position in the lead column's coordinates: piecewise linear between anchors.
+-export function followerAt(y: number, anchors: readonly Point[]): number {
+-  let lo = 1;
+-  let hi = anchors.length - 1;
+-  while (lo < hi) {
+-    const mid = (lo + hi) >> 1;
+-    if (anchors[mid][0] < y) lo = mid + 1;
+-    else hi = mid;
++// The Greek moves with the English at a lock when the surrounding spans allow it.
++// Between locks it can slow to a stop or speed up to catch up.
++export const EASE = 120;  // px of scroll over which the Greek's speed changes
++// Word matches are approximate. Space them out so a dense run of word matches
++// cannot make the Greek lurch when the row has no Bekker pairs.
++export function wordLocks(anchors: readonly Point[]): Point[] {
++  const locks = [anchors[0]];
++  const fits = ([x, y]: Point, [previousX, previousY]: Point) =>
++    x - previousX >= 3 * EASE && y - previousY <= 3 * (x - previousX);
++  for (const point of anchors.slice(1, -1)) {
++    if (fits(point, locks[locks.length - 1])) locks.push(point);
+   }
+-  const [x0, y0] = anchors[lo - 1];
+-  const [x1, y1] = anchors[lo];
+-  return y0 + (y1 - y0) * (x1 > x0 ? (y - x0) / (x1 - x0) : 0);
++  const end = anchors[anchors.length - 1];
++  while (locks.length > 1 && !fits(end, locks[locks.length - 1])) locks.pop();
++  locks.push(end);
++  return locks;
++}
++
++export const FRAME_SCROLL = 800 / 60;
++const MAX_SPEED = 3;
++const CATCH_UP = 0.25;
++
++interface Span {
++  ramp: number;
++  run: number;
++  lock: number;
++  delta: number;
++}
++
++function distanceAt(u: number, { ramp, run, lock, delta }: Span) {
++  const v = u - lock;
++  if (v <= 0 || delta === 0) return 0;
++  const speed = delta / run;
++  if (v < ramp) return speed * v * v / (2 * ramp);
++  if (v < run) return speed * (v - ramp / 2);
++  return delta - speed * Math.max(0, run + ramp - v) ** 2 / (2 * ramp);
++}
++
++// A span starts and ends at page speed. Its fastest possible transition
++// ramps to the speed cap (or the triangular peak) and brakes at the same rate.
++function fitSpan(lead: number, delta: number, acceleration: number, fastest = false): Span | null {
++  const travel = Math.abs(delta);
++  if (!travel) return { ramp: 0, run: 0, lock: lead, delta };
++  const peak = Math.min(delta < 0 ? MAX_SPEED - 1 : 1, Math.sqrt(travel * acceleration));
++  const quickestRamp = peak / acceleration;
++  const quickestRun = travel / peak;
++  if (quickestRamp + quickestRun > lead + 1e-8) return null;
++  if (fastest) return { ramp: quickestRamp, run: quickestRun, lock: Math.max(0, lead - quickestRamp - quickestRun), delta };
++
++  // Keep the lock as long as possible: the move ends as the next pair meets.
++  // A catch-up runs a quarter above page speed when the span has the room,
++  // and faster when it has not. Prefer the usual 120 px ease.
++  const ramp = Math.max(quickestRamp, Math.min(EASE, lead / 2, lead - quickestRun));
++  const run = Math.max(ramp, quickestRun, delta > 0 ? 0 : Math.min(lead - ramp, travel / CATCH_UP));
++  return { ramp, run, lock: Math.max(0, lead - ramp - run), delta };
+ }
+ 
+ // The reading line sits this far down the screen.
+-export const READ = 0.36;
++export const READ = 1 / 3;
+ 
+-export interface View {
++export interface LevelOptions {
++  read?: number;
++  swing?: boolean;  // meet a lone pair by moving out and back
++  glide?: number;   // glide evenly from the first lock to the last, each pair within this many px
++}
++
++export interface View extends LevelOptions {
+   viewport: number;   // screen height, px
+   maxScroll: number;  // the page's largest scroll position, px
+   inset?: number;     // px: the controls over the top of the screen, where they stay put
+ }
+ 
+-// A smooth minimum: min(a, b) with the corner rounded over width k.
+-function softMin(a: number, b: number, k: number) {
+-  const h = Math.max(k - Math.abs(a - b), 0) / k;
+-  return Math.min(a, b) - h * h * k / 4;
+-}
+-
+-// The document position read at scroll position S: the reading line, pulled up to the top of the screen at the top
+-// of the page and down to its bottom at the end, so that every row can be read whole at either end of the page.
+-export function readingPoint(scroll: number, view: View): number {
+-  const { viewport, maxScroll } = view;
+-  // A page that scrolls less than ~1.4 screens leaves no room for the reading line between the two ends (the rounded
+-  // corners below would start it partway down the page): run straight from the page's top to its end instead.
+-  if (maxScroll <= 0) return 0;
+-  const straight = scroll * (maxScroll + viewport) / maxScroll;
+-  // Blended over 1.2-1.6 screens, not switched at one length, so a page whose height changes by a pixel near the
+-  // boundary does not move the slide.
+-  const w = Math.min(1, Math.max(0, (maxScroll / viewport - 1.2) / 0.4));
+-  if (w === 0) return straight;
+-  const k = viewport / 2;
+-  const top = softMin(scroll + viewport * READ, 2 * scroll, k);
+-  const curved = -softMin(-top, -(2 * scroll - maxScroll + viewport), k);
+-  const blend = w * w * (3 - 2 * w);
+-  return blend * curved + (1 - blend) * straight;
++export function readingPoint(scroll: number, view: Pick<View, 'viewport' | 'read'>): number {
++  return scroll + view.viewport * (view.read ?? READ);
+ }
+ 
+ export interface RowGeometry {
+-  top: number;             // the lead column's top in document px
++  top: number;             // the follower box's top in document px
+   height: number;          // the lead column's height
+   followerHeight: number;  // the follower's natural height
++  bottomRoom?: number;     // space added below both columns
++  topAllowance?: number;   // half-leading of the first Greek line
++  lineHeight?: number;     // one Greek line, px: the tolerance, and the first line's extent
+   anchors: readonly Point[];
++  pairs?: readonly Point[]; // raw Bekker pairs, before matching their orders
+ }
+ 
+ export interface Curve {
+@@ -96,236 +123,398 @@ export interface Curve {
+   hi: number;
+   s: number[];  // knots: scroll position ...
+   t: number[];  // ... and the follower's offset there
++  locks: readonly Point[];
+ }
+ 
+-// Solve a symmetric pentadiagonal system (diagonal d, first and second off-diagonals e and f) by LDLᵀ.
+-function solvePenta(d: Float64Array, e: Float64Array, f: Float64Array, b: Float64Array) {
+-  const n = d.length;
+-  const D = new Float64Array(n);
+-  const L1 = new Float64Array(n);
+-  const L2 = new Float64Array(n);
+-  const x = new Float64Array(n);
+-  for (let i = 0; i < n; i++) {
+-    let di = d[i];
+-    if (i >= 1) di -= L1[i - 1] * L1[i - 1] * D[i - 1];
+-    if (i >= 2) di -= L2[i - 2] * L2[i - 2] * D[i - 2];
+-    D[i] = di;
+-    if (i + 1 < n) L1[i] = (e[i] - (i >= 1 ? L2[i - 1] * L1[i - 1] * D[i - 1] : 0)) / di;
+-    if (i + 2 < n) L2[i] = f[i] / di;
+-  }
+-  for (let i = 0; i < n; i++) x[i] = b[i] - (i >= 1 ? L1[i - 1] * x[i - 1] : 0) - (i >= 2 ? L2[i - 2] * x[i - 2] : 0);
+-  for (let i = 0; i < n; i++) x[i] /= D[i];
+-  for (let i = n - 1; i >= 0; i--) x[i] -= (i + 1 < n ? L1[i] * x[i + 1] : 0) + (i + 2 < n ? L2[i] * x[i + 2] : 0);
+-  return x;
+-}
+-
+-export const STEP = 4;          // px of scroll between samples
+-export const SMOOTH = 700;      // px: the shortest wavelength the slide keeps where it need not bend more gently
+-// The most the slide may bend over one sample step, px: its rate relative to the page then changes by at most
+-// BEND / STEP² per px of scroll, about 3% of the page’s speed per frame at 1000 px/s and 60 Hz, as gentle as a
+-// fling’s own slowing.
+-export const BEND = 0.03;
+-export const TOLERANCE = 0.05;  // px: how far the keyframes may stray from the smooth curve
+-// Screens: how gently the reading line, in each row, turns from the row's top to the reading line and from there to
+-// the row's bottom (below).
+-export const ROW_RAMP = 0.25;
+-// px: the shortest wavelength the slide keeps where the box's edges hold it (below).
+-export const KEEP = 1000;
+-
+-// The follower's offset as a function of scroll position. Exactly level at the reading line, the offset is
+-// y − f(y), y being the lead position at the reading line and f the anchors' map. That target bends sharply at
+-// every anchor, which makes the follower lurch. The slide is instead the smoothing spline through it that minimises
+-//   Σ (t − target)² + Σ λₖ (Δ²t)ₖ²
+-// with λ stiffened, round by round, around every bend sharper than BEND. Outside the row the offset is fixed: 0
+-// until the reading point reaches the row (the follower's start stays in view) and height − followerHeight once it
+-// has passed (its end does).
+-//
+-// The follower is the shorter column, and two things must never show on screen: a gap, where it ends short of its
+-// row's part on screen, and text cut off at an edge of its box that is on screen. So, in a row, the reading line runs
+-// from the row's top, as that leaves the screen, to its bottom, as that comes on, as it does on the page; and the
+-// curve is then fitted, as smoothly as it can be, within the offsets that show neither (keepInView).
+-export function levelCurve(row: RowGeometry, view: View, smooth = SMOOTH): Curve {
+-  const { top, height, followerHeight, anchors } = row;
+-  const lo = Math.max(0, top - view.viewport);
+-  const hi = Math.max(lo + 1, top + height);
+-  const n = Math.max(3, Math.ceil((hi - lo) / STEP) + 1);
+-  const s = new Float64Array(n);
+-  const target = new Float64Array(n);
+-  const end = height - followerHeight;
+-  // The reading point rises with scroll, so the samples inside the row are one run, i0..i1.
+-  let i0 = n;
+-  let i1 = -1;
+-  for (let i = 0; i < n; i++) {
+-    s[i] = lo + (hi - lo) * i / (n - 1);
+-    let y = readingPoint(s[i], view) - top;
+-    if (end >= 0) {
+-      // As on the page (readingPoint), at twice the scroll's speed: 0 as the row's top leaves the screen, the row's
+-      // height as its bottom comes on.
+-      const u = s[i] - top + (view.inset ?? 0);
+-      const k = view.viewport * ROW_RAMP;
+-      y = -softMin(-softMin(y, 2 * u, k), -(2 * (s[i] - top) - height + 2 * view.viewport), k);
++const EDGE_EPSILON = 1e-8;
++const TOLERANCE = 0.007; // Maximum px error when drawing a quadratic ramp with straight keyframes.
++export const MAX_TOP_ALLOWANCE = 6;
++
++export function levelBoxHeight(row: Pick<RowGeometry, 'height' | 'followerHeight' | 'bottomRoom'>) {
++  return Math.max(row.height, row.followerHeight) + (row.bottomRoom ?? 0);
++}
++
++const offset = ([x, y]: Point) => x - y;
++const ordered = (a: Point, b: Point) => b[0] > a[0] && b[1] >= a[1];
++
++function spanAcceleration(lead: number) {
++  // Leave room for the second difference of the straight keyframes.
++  const limit = lead >= 2 * EASE ? 0.15 : 0.35;
++  return (limit - 4 * TOLERANCE / FRAME_SCROLL) / FRAME_SCROLL;
++}
++
++function lockGeometry(row: RowGeometry, view: View, boundBottom = true) {
++  const middle = readingPoint(0, view);
++  const origin = row.top - middle;
++  const lo = Math.max(0, row.top - view.viewport);
++  const box = levelBoxHeight(row);
++  const hi = Math.max(lo + 1, row.top + box);
++  const topLeaves = middle - (view.inset ?? 0);
++  const bottomEnters = boundBottom && row.top + box - view.viewport <= view.maxScroll
++    ? box - (view.viewport - middle) : Infinity;
++  const allowance = Math.min(MAX_TOP_ALLOWANCE, Math.max(0, row.topAllowance ?? 0));
++  const ceiling = box - row.followerHeight;
++  const clippedEdge = (point: Point) => {
++    if (point[0] <= topLeaves && offset(point) < -allowance - EDGE_EPSILON) return 'top';
++    if (point[0] >= bottomEnters && offset(point) > ceiling + EDGE_EPSILON) return 'bottom';
++    return null;
++  };
++
++  const transition = (a: Point, b: Point): Span | null => {
++    const lead = b[0] - a[0];
++    if (!ordered(a, b)) return null;
++    const acceleration = spanAcceleration(lead);
++    const delta = offset(b) - offset(a);
++    const span = fitSpan(lead, delta, acceleration);
++    if (!span || delta >= 0) return span;
++
++    const clearsTop = (motion: Span) => a[0] >= topLeaves ||
++      offset(a) + distanceAt(topLeaves - a[0], motion) >= -allowance - EDGE_EPSILON;
++    const clearsBottom = (motion: Span) => b[0] <= bottomEnters ||
++      offset(a) + distanceAt(bottomEnters - a[0], motion) <= ceiling + EDGE_EPSILON;
++    if (clearsTop(span) && clearsBottom(span)) return span;
++    // Spread over the whole span, the catch-up is furthest along when the bottom appears.
++    const spread = { ...span, run: lead - span.ramp, lock: 0 };
++    if (clearsTop(spread) && clearsBottom(spread)) return spread;
++    const latest = fitSpan(lead, delta, acceleration, true)!;
++    if (!clearsTop(latest)) return null;
++    if (clearsBottom(latest)) return latest;
++    const earliest = { ...latest, lock: 0 };
++    if (!clearsBottom(earliest)) return null;
++
++    // Delay the fastest transition just enough to clear the top. This gives
++    // it the most time to get back inside the box as the bottom comes into view.
++    let low = 0, high = latest.lock;
++    for (let i = 0; i < 48; i++) {
++      const lock = (low + high) / 2;
++      if (clearsTop({ ...latest, lock })) high = lock;
++      else low = lock;
+     }
+-    if (y <= 0) target[i] = 0;
+-    else if (y >= height) target[i] = end;
+-    else {
+-      target[i] = y - followerAt(y, anchors);
+-      i0 = Math.min(i0, i);
+-      i1 = i;
++    const delayed = { ...latest, lock: high };
++    return clearsBottom(delayed) ? delayed : null;
++  };
++
++  const entryStart = (point: Point) => {
++    const x = lo - origin;
++    const translate = x > topLeaves || offset(point) >= -allowance ? offset(point) : -allowance;
++    return { start: [x, x - translate] as Point, translate };
++  };
++
++  const entry = (point: Point) => {
++    const { start, translate } = entryStart(point);
++    if (translate === offset(point)) return { count: 1, start, span: null };
++    const span = transition(start, point);
++    return { count: Number(!!span), start, span };
++  };
++
++  const exit = (point: Point) => {
++    if (offset(point) <= ceiling || bottomEnters === Infinity) return null;
++    const available = bottomEnters - point[0];
++    if (available <= 0) return false;
++    // With more room, a short return can still finish before the bottom
++    // appears. Keep that option when the new deadline allows a long span.
++    const shortLimit = 2 * EASE - EDGE_EPSILON;
++    const durations = available >= 2 * EASE ? [available, shortLimit] : [available];
++    for (const duration of durations) {
++      const x = point[0] + duration;
++      const target: Point = [x, x - ceiling];
++      const span = transition(point, target);
++      if (span) return { target, span };
+     }
++
++    // The Greek can still be easing when the bottom comes into view.
++    // Reach the edge at speed, then brake inside the box.
++    const travel = offset(point) - ceiling;
++    for (const limit of [shortLimit, Infinity]) {
++      const acceleration = spanAcceleration(limit);
++      const speed = Math.min(MAX_SPEED - 1, Math.sqrt(2 * travel * acceleration));
++      const ramp = speed / acceleration;
++      const run = travel / speed + ramp / 2;
++      const lock = Math.min(available - run, limit - run - ramp);
++      const settle = point[0] + lock + run + ramp;
++      if (lock < 0 || origin + settle >= hi) continue;
++      const motion = { lock, ramp, run, delta: -travel - speed * ramp / 2 };
++      if (point[0] < topLeaves &&
++        offset(point) + distanceAt(topLeaves - point[0], motion) < -allowance - EDGE_EPSILON) continue;
++      return { target: [settle, settle - offset(point) - motion.delta] as Point, span: motion };
++    }
++    return false;
++  };
++
++  return { origin, lo, hi, topLeaves, bottomEnters, ceiling, allowance, clippedEdge, transition, entryStart, entry, exit };
++}
++
++interface Gate {
++  x: number;
++  lo: number; hi: number;        // where the point wants the Greek
++  floor: number; top: number;    // where it must be
++}
++
++// The even design. From the first point to the last the Greek glides on the
++// shortest path that keeps each point within tol of level as it crosses: a
++// taut string through a window at each point. The ends are exact. The path
++// never moves the Greek backward or past 3×, and a point those limits put out
++// of reach is missed by as little as they allow. Returns [lead, translate]
++// knots, or null when the visible edges cannot be kept.
++export function glide(points: readonly Point[], tol: number, {
++  topLeaves = -Infinity, allowance = 0, bottomEnters = Infinity, ceiling = Infinity,
++} = {}): Point[] | null {
++  const first = points[0][0], last = points.at(-1)![0];
++  const gates: Gate[] = points.map((point, k) => {
++    const need = offset(point), slack = k && k < points.length - 1 ? tol : 0;
++    const exact = !k || k === points.length - 1;
++    return { x: point[0], lo: need - slack, hi: need + slack, floor: exact ? need : -Infinity, top: exact ? need : Infinity };
++  });
++  // The visible edges bind from where they are crossed, so the path is checked there too.
++  if (topLeaves > first && topLeaves < last) gates.push({ x: topLeaves, lo: -Infinity, hi: Infinity, floor: -Infinity, top: Infinity });
++  if (bottomEnters > first && bottomEnters < last) gates.push({ x: bottomEnters, lo: -Infinity, hi: Infinity, floor: -Infinity, top: Infinity });
++  gates.sort((a, b) => a.x - b.x);
++  for (const gate of gates) {
++    if (gate.x <= topLeaves) gate.floor = Math.max(gate.floor, -allowance);
++    if (gate.x >= bottomEnters) gate.top = Math.min(gate.top, ceiling);
++  }
++  // Between gates dx apart the translate may rise by dx (the Greek stops) or fall by 2dx (3×).
++  const n = gates.length;
++  for (let k = n - 2; k >= 0; k--) {
++    const dx = gates[k + 1].x - gates[k].x;
++    gates[k].floor = Math.max(gates[k].floor, gates[k + 1].floor - dx);
++    gates[k].top = Math.min(gates[k].top, gates[k + 1].top + (MAX_SPEED - 1) * dx);
++  }
++  for (let k = 1; k < n; k++) {
++    const dx = gates[k].x - gates[k - 1].x;
++    gates[k].floor = Math.max(gates[k].floor, gates[k - 1].floor - (MAX_SPEED - 1) * dx);
++    gates[k].top = Math.min(gates[k].top, gates[k - 1].top + dx);
++  }
++  if (gates.some(gate => gate.floor > gate.top + EDGE_EPSILON)) return null;
++
++  // Narrow each window to what the points before it allow, missing a point only when the limits force it ...
++  const lo = gates.map(gate => gate.floor), hi = gates.map(gate => gate.top);
++  for (let k = 0; k < n; k++) {
++    const dx = k ? gates[k].x - gates[k - 1].x : 0;
++    const reachLo = k ? Math.max(lo[k], lo[k - 1] - (MAX_SPEED - 1) * dx) : lo[k];
++    const reachHi = k ? Math.min(hi[k], hi[k - 1] + dx) : hi[k];
++    const { lo: want, hi: wantHi } = gates[k];
++    lo[k] = Math.min(Math.max(want, reachLo), reachHi);
++    hi[k] = Math.max(Math.min(wantHi, reachHi), lo[k]);
++  }
++  // ... and to what the points after it allow.
++  for (let k = n - 2; k >= 0; k--) {
++    const dx = gates[k + 1].x - gates[k].x;
++    lo[k] = Math.max(lo[k], lo[k + 1] - dx);
++    hi[k] = Math.min(hi[k], hi[k + 1] + (MAX_SPEED - 1) * dx);
+   }
+-  const t = Float64Array.from(target);
+-  const base = (smooth / (2 * Math.PI * STEP)) ** 4;
+-  const lambda = new Float64Array(n).fill(base);
+-  for (let round = 0; round < 20 && i1 >= i0; round++) {
+-    // Solve for the samples inside the row; the fixed ones outside enter the right-hand side.
+-    const m = i1 - i0 + 1;
+-    const d = new Float64Array(m);
+-    const e = new Float64Array(m);
+-    const f = new Float64Array(m);
+-    const b = new Float64Array(m);
+-    for (let i = i0; i <= i1; i++) {
+-      d[i - i0] = 1;
+-      b[i - i0] = target[i];
++
++  // The taut string: from each bend, go straight while one line still fits every window ahead.
++  const t = new Array<number>(n);
++  t[0] = lo[0];
++  for (let a = 0; a < n - 1;) {
++    let up = Infinity, down = -Infinity, upAt = n - 1, downAt = n - 1, bend = n - 1;
++    t[n - 1] = lo[n - 1];
++    for (let k = a + 1; k < n; k++) {
++      const dx = gates[k].x - gates[a].x;
++      if (dx <= 0) continue;
++      const high = (hi[k] - t[a]) / dx, low = (lo[k] - t[a]) / dx;
++      if (low > up) { bend = upAt; t[bend] = hi[bend]; break; }
++      if (high < down) { bend = downAt; t[bend] = lo[bend]; break; }
++      if (high < up) { up = high; upAt = k; }
++      if (low > down) { down = low; downAt = k; }
++    }
++    for (let k = a + 1; k < bend; k++) {
++      t[k] = t[a] + (t[bend] - t[a]) * (gates[k].x - gates[a].x) / (gates[bend].x - gates[a].x || 1);
+     }
+-    const stencil = [1, -2, 1];
+-    for (let k = Math.max(1, i0 - 1); k <= Math.min(n - 2, i1 + 1); k++) {
+-      for (let a = 0; a < 3; a++) {
+-        const ia = k - 1 + a;
+-        if (ia < i0 || ia > i1) continue;
+-        for (let c = 0; c < 3; c++) {
+-          const ic = k - 1 + c;
+-          const v = lambda[k] * stencil[a] * stencil[c];
+-          if (ic < i0 || ic > i1) b[ia - i0] -= v * t[ic];
+-          else if (ic === ia) d[ia - i0] += v;
+-          else if (ic === ia + 1) e[ia - i0] += v;
+-          else if (ic === ia + 2) f[ia - i0] += v;
++    a = bend;
++  }
++  return gates.map((gate, k) => [gate.x, t[k]]);
++}
++
++// Round up to a layout unit so the browser supplies at least the required room.
++function minimumRoom(viewport: number, fits: (room: number) => boolean) {
++  if (fits(0)) return 0;
++  if (!fits(viewport)) return 0;
++  const units = 64;
++  let low = 0, high = Math.ceil(viewport * units);
++  while (high - low > 1) {
++    const mid = Math.floor((low + high) / 2);
++    if (fits(mid / units)) high = mid;
++    else low = mid;
++  }
++  return Math.min(viewport, high / units);
++}
++
++// A pair above the reading line when the page opens is level at the open;
++// one still below it at the page's end is level there.
++function placeLock(point: Point, origin: number, maxScroll: number): Point {
++  const x = Math.max(-origin, Math.min(maxScroll - origin, point[0]));
++  return x === point[0] ? point : [x, x - offset(point)];
++}
++
++// The first Greek line and the first English line are a pair, so the row
++// starts level: a real pair on both first lines, or one implied at the top.
++function firstLinePair(sorted: readonly Point[], row: RowGeometry, { clippedEdge, exit }: ReturnType<typeof lockGeometry>): Point {
++  const line = row.lineHeight ?? 0;
++  const allowance = Math.min(MAX_TOP_ALLOWANCE, Math.max(0, row.topAllowance ?? 0));
++  return sorted.find(point => point[0] < line && point[1] < line && offset(point) >= -allowance &&
++    !clippedEdge(point) && exit(point) !== false) ?? [0, 0];
++}
++
++// The Greek moves only to meet a pair exactly, and it is moving with the page
++// again as that pair crosses the reading line. Which pairs it meets is a
++// cheapest path, priced in pairs missed and moves made.
++const MOVE = 1;        // a move: few moves, each ending level
++const TRAVEL = 0.0015; // and each pixel it covers
++const TURN = 1;        // a move against the one before it
++const MISS = 2.5;      // a pair more than a line off as it crosses
++const HELD = 0.1;      // each line a pair is off, up to three: within a line is the data's own precision
++const REACH = 96;      // the pairs one span may pass over
++
++// A lone pair that disagrees with both neighbours costs less to miss than the move out and
++// the move back: its number is taken as misplaced, and the Greek does not swing for it.
++function chooseLocks(points: readonly Point[], row: RowGeometry, end: number, { clippedEdge, exit, transition }: ReturnType<typeof lockGeometry>, swing = false) {
++  const line = row.lineHeight ?? 0;  // unknown: no pair is held
++  const need = points.map(offset);
++  // The pairs still on screen when the page ends stay in view, so they count double.
++  const off = (error: number, k: number) => error <= 1 ? 0 :
++    (HELD * Math.min(3, error / line) + (error > line + 1 ? MISS : 0)) * (points[k][0] >= end ? 2 : 1);
++  // Every lock ends a move, and a path's cost depends on which way that move went: up, none yet, down.
++  const cost = points.map(() => [Infinity, Infinity, Infinity]);
++  const previous = points.map(() => [[-1, 1], [-1, 1], [-1, 1]]);
++  cost[0][1] = 0;
++  for (let j = 1; j < points.length; j++) {
++    if (clippedEdge(points[j])) continue;
++    // Furthest first: of equal paths, the one with the fewest locks.
++    for (let i = Math.max(0, j - REACH); i < j; i++) {
++      if (Math.min(...cost[i]) === Infinity) continue;
++      const span = transition(points[i], points[j]);
++      if (!span) continue;
++      const delta = need[j] - need[i];
++      let passed = delta ? MOVE + TRAVEL * Math.abs(delta) : 0;
++      for (let k = i + 1; k < j; k++)
++        passed += off(Math.abs(need[k] - need[i] - distanceAt(points[k][0] - points[i][0], span)), k);
++      for (const from of [0, 1, 2]) {
++        const to = delta ? Math.sign(delta) + 1 : from;
++        const turn = swing || from === 1 || from === to ? 0 : TURN;
++        if (cost[i][from] + passed + turn < cost[j][to]) {
++          cost[j][to] = cost[i][from] + passed + turn;
++          previous[j][to] = [i, from];
+         }
+       }
+     }
+-    const x = solvePenta(d, e, f, b);
+-    for (let i = i0; i <= i1; i++) t[i] = x[i - i0];
+-    // Stiffen a short stretch around each bend that is too sharp (the bend alone, and it only moves aside), a
+-    // little each round: stiffening too much at once makes the follower lag far behind at the start of a row.
+-    const stiffen = new Float64Array(n).fill(1);
+-    let sharp = 0;
+-    for (let k = 1; k + 1 < n; k++) {
+-      const bend = Math.abs(t[k - 1] - 2 * t[k] + t[k + 1]);
+-      if (bend <= BEND) continue;
+-      sharp++;
+-      const by = Math.min(4, bend / BEND);
+-      for (let j = Math.max(0, k - 8); j <= Math.min(n - 1, k + 8); j++) stiffen[j] = Math.max(stiffen[j], by);
+-    }
+-    if (!sharp) break;
+-    for (let k = 0; k < n; k++) lambda[k] = Math.min(base * 1e4, lambda[k] * stiffen[k]);
+   }
+-  if (end >= 0) keepInView(t, s, row, view);
+-  // Keyframes: the fewest knots whose straight pieces stay within TOLERANCE of the curve.
+-  const knots = [0];
+-  let from = 0;
+-  let low = -Infinity;
+-  let high = Infinity;
+-  for (let j = 1; j < n; j++) {
+-    const ds = s[j] - s[from];
+-    const slope = (t[j] - t[from]) / ds;
+-    if (j > from + 1 && (slope < low || slope > high)) {
+-      knots.push(j - 1);
+-      from = j - 1;
+-      low = -Infinity;
+-      high = Infinity;
+-      j--;
+-      continue;
++  let last = [0, 1], least = Infinity;
++  for (let j = 0; j < points.length; j++) {
++    const direction = cost[j].indexOf(Math.min(...cost[j]));
++    if (cost[j][direction] === Infinity || exit(points[j]) === false) continue;
++    let total = cost[j][direction];
++    for (let k = j + 1; k < points.length && total < least; k++) total += off(Math.abs(need[k] - need[j]), k);
++    if (total < least) {
++      least = total;
++      last = [j, direction];
+     }
+-    low = Math.max(low, (t[j] - TOLERANCE - t[from]) / ds);
+-    high = Math.min(high, (t[j] + TOLERANCE - t[from]) / ds);
+   }
+-  if (knots.at(-1) !== n - 1) knots.push(n - 1);
+-  return { lo, hi, s: knots.map(k => s[k]), t: knots.map(k => Math.round(t[k] * 100) / 100) };
+-}
+-
+-// The offsets, at scroll position `scroll`, that show neither a gap nor text cut off. In row coordinates, with the
+-// row on screen from vt (below the controls) to vb:
+-//   no gap:          offset ≤ vt and offset ≥ vb − followerHeight
+-//   no text cut off: offset ≥ 0 and ≤ height − followerHeight, but only while that edge of the box is on screen:
+-//                    past it the bound gives way as fast as the edge leaves (offset ≥ −vt, ≤ end + height − vb)
+-// Where the follower is shorter than the row's part on screen, no offset avoids a gap; any from vt to
+-// vb − followerHeight leaves the smallest.
+-export function inView(scroll: number, row: RowGeometry, view: View): [low: number, high: number] {
+-  const { top, height, followerHeight } = row;
+-  const end = height - followerHeight;
+-  const vt = Math.max(scroll - top + (view.inset ?? 0), 0);
+-  const vb = Math.min(scroll - top + view.viewport, height);
+-  const fill = vb - followerHeight;
+-  const low = Math.max(Math.min(fill, vt), -vt);
+-  const high = Math.min(Math.max(fill, vt), end + height - vb);
+-  return [low, Math.max(low, high)];
+-}
+-
+-// Fit the curve to the offsets in view: the spline nearest it, of wavelength KEEP, that keeps within them. Each
+-// round holds every sample that strays past a bound to it, and lets go of one the fit pulls back inside; then what a
+-// finite hold leaves past a bound (a hundredth of a pixel) is cut back.
+-function keepInView(t: Float64Array, s: Float64Array, row: RowGeometry, view: View) {
+-  const n = t.length;
+-  const low = new Float64Array(n);
+-  const high = new Float64Array(n);
+-  let strays = false;
+-  for (let i = 0; i < n; i++) {
+-    [low[i], high[i]] = inView(s[i], row, view);
+-    if (t[i] < low[i] - 0.01 || t[i] > high[i] + 0.01) strays = true;
+-  }
+-  if (!strays) return;
+-  const mu = (KEEP / (2 * Math.PI * STEP)) ** 4;
+-  const hold = mu * 1e4 + 1e6;
+-  // The bending term's matrix, μ·ΔᵀΔ: diagonal D, off-diagonals E and F.
+-  const D = new Float64Array(n);
+-  const E = new Float64Array(n);
+-  const F = new Float64Array(n);
+-  const stencil = [1, -2, 1];
+-  for (let k = 1; k + 1 < n; k++) {
+-    for (let a = 0; a < 3; a++) {
+-      for (let c = a; c < 3; c++) {
+-        const v = mu * stencil[a] * stencil[c];
+-        if (c === a) D[k - 1 + a] += v;
+-        else if (c === a + 1) E[k - 1 + a] += v;
+-        else F[k - 1 + a] += v;
+-      }
++  const locks: Point[] = [];
++  for (let [j, direction] = last; j >= 0; [j, direction] = previous[j][direction]) locks.push(points[j]);
++  return locks.reverse();
++}
++
++// Every span between the locks starts and ends at page speed, inside the row's visible edges.
++function joins(locks: readonly Point[], { clippedEdge, entry, exit, transition }: ReturnType<typeof lockGeometry>) {
++  return !!locks.length && !!entry(locks[0]).count && exit(locks.at(-1)!) !== false &&
++    locks.every((point, i) => !clippedEdge(point) && (!i || !!transition(locks[i - 1], point)));
++}
++
++function rowLocks(row: RowGeometry, view: View, boundBottom = true) {
++  const geometry = lockGeometry(row, view, boundBottom);
++  const sorted = (row.pairs ?? row.anchors.slice(1, -1)).slice().sort(([x, y], [xx, yy]) => x - xx || y - yy);
++  const first = firstLinePair(sorted, row, geometry);
++  const sources = new Map<Point, Point>();
++  const points = [first, ...sorted.filter(point => point !== first && point[0] >= first[0])].map(point => {
++    const placed = placeLock(point, geometry.origin, view.maxScroll);
++    sources.set(placed, point);
++    return placed;
++  });
++  const locks = chooseLocks(points, row, view.maxScroll - geometry.origin, geometry, view.swing);
++  // With a glide, the Greek glides through every pair from the first lock to the last; it keeps today's entry and exit.
++  const glided = view.glide === undefined || locks.length < 2 ? null
++    : glide(points.slice(points.indexOf(locks[0]), points.indexOf(locks.at(-1)!) + 1), view.glide, geometry);
++  // The curve is timed by the placed points; callers see the pairs they stand for.
++  return { locks, curve: { ...makeCurve(locks, geometry, glided), locks: locks.map(point => sources.get(point)!) } };
++}
++
++export function followerBottomRoom(row: RowGeometry, view: View): number {
++  const { locks } = rowLocks(row, view, false);
++  return minimumRoom(view.viewport, bottomRoom => joins(locks, lockGeometry({ ...row, bottomRoom }, view)));
++}
++
++export function pageEndRoom(row: RowGeometry, view: View): number {
++  const origin = row.top - readingPoint(0, view);
++  if (!row.pairs?.some(([x]) => origin + x > view.maxScroll)) return 0;
++  const originalRoom = row.bottomRoom ?? 0;
++  const target = rowLocks(row, { ...view, maxScroll: Infinity }).curve.locks;
++  return Math.ceil(minimumRoom(view.viewport, room => {
++    const expanded = { ...row, bottomRoom: originalRoom + room };
++    const expandedView = { ...view, maxScroll: view.maxScroll + room };
++    // Locks that end the page together must agree: one translation serves them all.
++    const locks: Point[] = [];
++    for (const point of target) {
++      const placed = placeLock(point, origin, expandedView.maxScroll);
++      const last = locks.at(-1);
++      if (last?.[0] !== placed[0]) locks.push(placed);
++      else if (Math.abs(offset(last) - offset(placed)) > 1) return false;
+     }
+-  }
+-  const free = Float64Array.from(t);
+-  const side = new Int8Array(n);  // +1 held at the upper bound, −1 at the lower
+-  let x = free;
+-  for (let round = 0; round < 400; round++) {
+-    const d = new Float64Array(n);
+-    const b = new Float64Array(n);
+-    for (let i = 0; i < n; i++) {
+-      const w = side[i] ? hold : 0;
+-      d[i] = 1 + D[i] + w;
+-      b[i] = free[i] + (side[i] > 0 ? w * high[i] : side[i] < 0 ? w * low[i] : 0);
++    return joins(locks, lockGeometry(expanded, expandedView));
++  }));
++}
++
++function makeCurve(locks: readonly Point[], geometry: ReturnType<typeof lockGeometry>, glided: readonly Point[] | null = null) {
++  const { origin, lo, hi, topLeaves, bottomEnters, transition, entry, exit } = geometry;
++  const first = locks[0], last = locks.at(-1);
++  const start = first && entry(first);
++  const s: number[] = [lo];
++  const t: number[] = [start ? offset(start.start) : 0];
++  const add = (x: number, translate: number) => {
++    const scroll = origin + x;
++    const distance = scroll - s[s.length - 1];
++    // Coincident ramps can produce nearly identical knots. Merging those
++    // avoids magnifying coordinate rounding when CSS interpolates the curve.
++    if (distance <= 1e-5 || scroll >= hi - 1e-5) return;
++    const previous = t[t.length - 1];
++    s.push(scroll);
++    t.push(Math.max(previous - (MAX_SPEED - 1) * distance, Math.min(previous + distance, translate)));
++  };
++
++  const addRamp = (x: number, length: number, translate: number, start: number, end: number) => {
++    const count = Math.ceil(Math.sqrt(Math.abs(end - start) * length / (8 * TOLERANCE)));
++    const breaks = [0, length];
++    for (let j = 1; j < count; j++) breaks.push(length * j / count);
++    for (const edge of [topLeaves, bottomEnters]) {
++      if (x < edge && edge < x + length) breaks.push(edge - x);
+     }
+-    x = solvePenta(d, E, F, b);
+-    let changed = false;
+-    for (let i = 0; i < n; i++) {
+-      if (side[i]) {
+-        // The fit's own pull at i, without the hold: let go where it points back inside.
+-        let g = (1 + D[i]) * x[i] - free[i];
+-        if (i >= 1) g += E[i - 1] * x[i - 1];
+-        if (i >= 2) g += F[i - 2] * x[i - 2];
+-        if (i + 1 < n) g += E[i] * x[i + 1];
+-        if (i + 2 < n) g += F[i] * x[i + 2];
+-        if ((side[i] > 0 && g > 1e-6) || (side[i] < 0 && g < -1e-6)) {
+-          side[i] = 0;
+-          changed = true;
+-        }
+-      } else if (x[i] > high[i] + 0.01) {
+-        side[i] = 1;
+-        changed = true;
+-      } else if (x[i] < low[i] - 0.01) {
+-        side[i] = -1;
+-        changed = true;
+-      }
++    breaks.sort((a, b) => a - b);
++    for (const u of breaks) add(x + u, translate + u * (1 - start - (end - start) * u / (2 * length)));
++  };
++
++  const addSpan = (a: Point, point: Point, span: Span | null) => {
++    if (span?.ramp) {
++      const { lock, ramp, run, delta } = span;
++      const speed = delta / run;
++      addRamp(a[0] + lock, ramp, offset(a), 1, 1 - speed);
++      addRamp(a[0] + lock + run, ramp, offset(a) + speed * (run - ramp / 2), 1 - speed, 1);
+     }
+-    if (!changed) break;
+-  }
+-  for (let i = 0; i < n; i++) t[i] = Math.min(Math.max(x[i], low[i]), high[i]);
++    add(point[0], offset(point));
++  };
++
++  if (first && start) addSpan(start.start, first, start.span);
++  if (glided) for (const [x, translate] of glided.slice(1)) add(x, translate);
++  else for (let i = 1; i < locks.length; i++) addSpan(locks[i - 1], locks[i], transition(locks[i - 1], locks[i]));
++  const ending = last && exit(last);
++  if (ending) addSpan(last, ending.target, ending.span);
++  s.push(hi);
++  t.push(t[t.length - 1]);
++  return { lo, hi, s, t, locks };
++}
++
++export function levelCurve(row: RowGeometry, view: View): Curve {
++  return rowLocks(row, view).curve;
+ }
+ 
+ // The follower's offset at a scroll position: the curve's straight pieces, as a linear CSS animation plays them.
+@@ -350,42 +539,34 @@ export function levelKeyframes(curve: Curve) {
+   return { lo, hi, frames: s.map((_, i) => ({ offset: offset(i), translate: t[i] })) };
+ }
+ 
+-// The follower's edges fade where its text runs on past the clip, so a line cut in half reads as text continuing,
+-// not as a fault. Each fade's opacity is the hidden length over FADE, capped at 1: the fade comes in over the first
+-// FADE px of hidden text and is gone when nothing is hidden.
++// A top fade marks text continuing above the visible part of the row.
+ export const FADE = 32;
+ 
+-export function fadeAt(translate: number, height: number, followerHeight: number) {
+-  const clamp = (x: number) => Math.round(100 * Math.min(1, Math.max(0, x / FADE))) / 100;
+-  return { top: clamp(-translate), bottom: clamp(translate + followerHeight - height) };
++export function fadeDepth(height: number) {
++  return Math.min(FADE, height / 4);
++}
++
++export function fadeAt(translate: number, height: number, allowance = 0) {
++  return Math.min(1, Math.max(0, (-translate - allowance) / fadeDepth(height)));
+ }
+ 
+-// Opacity keyframes for both fades, over the same range as levelKeyframes. Runs of equal opacity keep only their
+-// ends: most of a row shows no fade, or a full one.
+-export function fadeKeyframes(curve: Curve, height: number, followerHeight: number) {
++// Opacity is linear between the points where hidden text crosses either end of the fade.
++export function fadeKeyframes(curve: Curve, height: number, allowance = 0) {
+   const { lo, hi, s, t } = curve;
+-  // The slide is straight between knots, so the hidden length is too, and the opacity is straight between the
+-  // points where the hidden length crosses 0 or FADE: add those points, or a long straight piece would bring the
+-  // fade in across its whole length instead of over the first FADE px.
+-  const points: { scroll: number; translate: number }[] = [];
++  const frames: { offset: number; opacity: number }[] = [];
+   for (let i = 0; i < s.length; i++) {
+-    points.push({ scroll: s[i], translate: t[i] });
++    frames.push({ offset: i === 0 ? 0 : i === s.length - 1 ? 100 : 100 * (s[i] - lo) / (hi - lo),
++      opacity: fadeAt(t[i], height, allowance) });
+     if (i === s.length - 1) continue;
+-    const hidden = [(x: number) => -x, (x: number) => x + followerHeight - height];
+-    const cuts: number[] = [];
+-    for (const h of hidden) for (const level of [0, FADE]) {
+-      const a = h(t[i]) - level, b = h(t[i + 1]) - level;
+-      if (a * b < 0) cuts.push(a / (a - b));
+-    }
+-    for (const f of cuts.sort((x, y) => x - y)) points.push({ scroll: s[i] + f * (s[i + 1] - s[i]), translate: t[i] + f * (t[i + 1] - t[i]) });
++    const cuts = [-allowance, -allowance - fadeDepth(height)]
++      .map(limit => (limit - t[i]) / (t[i + 1] - t[i])).filter(f => f > 0 && f < 1).sort((a, b) => a - b);
++    for (const f of cuts) frames.push({
++      offset: 100 * (s[i] + f * (s[i + 1] - s[i]) - lo) / (hi - lo),
++      opacity: fadeAt(t[i] + f * (t[i + 1] - t[i]), height, allowance),
++    });
+   }
+-  const all = points.map(({ scroll, translate }, i) => ({
+-    offset: i === 0 ? 0 : i === points.length - 1 ? 100 : 100 * (scroll - lo) / (hi - lo), ...fadeAt(translate, height, followerHeight),
+-  }));
+-  const thin = (edge: 'top' | 'bottom') => all
+-    .filter((f, i) => i === 0 || i === all.length - 1 || f[edge] !== all[i - 1][edge] || f[edge] !== all[i + 1][edge])
+-    .map(f => ({ offset: f.offset, opacity: f[edge] }));
+-  return { top: thin('top'), bottom: thin('bottom') };
++  return frames.filter((f, i) => i === 0 || i === frames.length - 1 ||
++    f.opacity !== frames[i - 1].opacity || f.opacity !== frames[i + 1].opacity);
+ }
+ 
+ interface WordRange<T> {
+diff --git a/shared/lib/level-layout.ts b/shared/lib/level-layout.ts
+index a8e197ad4d..24eadcfb04 100644
+--- a/shared/lib/level-layout.ts
++++ b/shared/lib/level-layout.ts
+@@ -1,5 +1,5 @@
+ import type { LevelAnchor } from './data';
+-import { buildAnchors, curveAt, fadeAt, fadeKeyframes, levelCurve, levelKeyframes, resolveWords, MATCHED, type Curve, type Point } from './level-columns';
++import { buildAnchors, curveAt, fadeAt, fadeDepth, fadeKeyframes, followerBottomRoom, pageEndRoom, levelBoxHeight, levelCurve, levelKeyframes, readingPoint, resolveWords, wordLocks, MATCHED, MAX_TOP_ALLOWANCE, type Curve, type LevelOptions, type Point } from './level-columns';
+ 
+ export interface LeveledRow {
+   row: HTMLElement;
+@@ -7,13 +7,26 @@ export interface LeveledRow {
+   follower: HTMLElement;
+   height: number;
+   followerHeight: number;
++  bottomRoom?: number;
++  topAllowance?: number;
++  lineHeight?: number;
+   anchors: Point[];
+   curve: Curve;
+ }
+ 
+ let nextAnimationId = 0;
+ 
+-export function stopLevelAnimation(rows: readonly LeveledRow[]) {
++function levelOptions(): LevelOptions {
++  if (import.meta.env.DEV && typeof window !== 'undefined') {
++    const query = new URLSearchParams(window.location.search);
++    const glide = query.get('lcglide');
++    return { read: query.get('lcline') === 'middle' ? 1 / 2 : undefined, swing: query.get('lcswing') === '1' || undefined,
++      glide: glide !== null && Number(glide) >= 0 ? Number(glide) : undefined };
++  }
++  return {};
++}
++
++export function stopLevelAnimation(rows: readonly Pick<LeveledRow, 'lead' | 'follower'>[]) {
+   for (const { lead, follower } of rows) {
+     for (const column of [lead, follower]) {
+       const style = column.querySelector<HTMLElement>(':scope > .lc-content')?.style;
+@@ -27,7 +40,7 @@ export function stopLevelAnimation(rows: readonly LeveledRow[]) {
+   }
+ }
+ 
+-export function clearLevel(rows: readonly LeveledRow[]) {
++export function clearLevel(rows: readonly Pick<LeveledRow, 'row' | 'lead' | 'follower'>[]) {
+   stopLevelAnimation(rows);
+   for (const { row, follower } of rows) {
+     row.classList.remove('lc-row');
+@@ -35,7 +48,6 @@ export function clearLevel(rows: readonly LeveledRow[]) {
+     follower.style.removeProperty('--lc-height');
+     follower.style.removeProperty('--lc-y');
+     follower.style.removeProperty('--lc-fade-top');
+-    follower.style.removeProperty('--lc-fade-bottom');
+   }
+ }
+ 
+@@ -51,8 +63,102 @@ function proseNodes(column: HTMLElement): Text[] {
+   return nodes;
+ }
+ 
+-// In each row the taller column leads, so the page keeps its height; the shorter one slides.
+-// `inset`: the controls over the top of the screen, where they stay put.
++const markerObservers = new WeakMap<HTMLElement, { observer: ResizeObserver; count: number }>();
++
++function markOverprintedTicks(prose: HTMLElement) {
++  const markers = Array.from(prose.querySelectorAll<HTMLElement>('.bk-num'), el =>
++    ({ el, rect: el.getBoundingClientRect() }))
++    .filter(({ rect }) => rect.width && rect.height)
++    .sort((a, b) => a.rect.top - b.rect.top);
++  let lineTop = -Infinity;
++  let previous: HTMLElement | undefined;
++  for (const { el, rect } of markers) {
++    if (rect.top - lineTop > 0.5) {
++      lineTop = rect.top;
++      previous = undefined;
++    }
++    const line = Number(el.dataset.bekkerLine);
++    const priorLine = Number(previous?.dataset.bekkerLine);
++    // A column start takes precedence over a tick carried over from the preceding column,
++    // and a chapter's opening reference over an ordinary tick.
++    const rank = (tick: HTMLElement | undefined, n: number) => n === 1 ? 2 : tick && 'bekkerOpen' in tick.dataset ? 1 : 0;
++    const priorRank = rank(previous, priorLine);
++    const elRank = rank(el, line);
++    if (previous && (priorRank > elRank || (priorRank === elRank && (priorLine === 1 || (line !== 1 && priorLine > line))))) {
++      el.dataset.overprinted = '';
++    } else {
++      if (previous) previous.dataset.overprinted = '';
++      delete el.dataset.overprinted;
++      previous = el;
++    }
++  }
++}
++
++// The prose can wrap differently after a resize or a font change, even with levelling off.
++export function watchBekkerTick(el: HTMLElement, enabled = true) {
++  const prose = el.closest<HTMLElement>('.overlay-prose');
++  if (!enabled || !prose || typeof ResizeObserver === 'undefined') return;
++  let group = markerObservers.get(prose);
++  if (!group) {
++    group = { observer: new ResizeObserver(() => markOverprintedTicks(prose)), count: 0 };
++    markerObservers.set(prose, group);
++  }
++  group.count++;
++  const { observer } = group;
++  // Reobserve when the set of markers changes so a same-height replacement also gets measured.
++  observer.unobserve(prose);
++  observer.observe(prose);
++  return { destroy() {
++    if (--group.count === 0) {
++      observer.disconnect();
++      markerObservers.delete(prose);
++    } else {
++      observer.unobserve(prose);
++      observer.observe(prose);
++    }
++  } };
++}
++
++function visibleMarkers(column: HTMLElement, selector: string) {
++  return Array.from(column.querySelectorAll<HTMLElement>(selector)).flatMap(el => {
++    if (!el.dataset.bekkerColumn || !el.dataset.bekkerLine || !el.textContent?.trim()) return [];
++    const rect = el.getBoundingClientRect();
++    if (!rect.width || !rect.height) return [];
++    const style = getComputedStyle(el);
++    if (style.display === 'none' || style.visibility === 'hidden') return [];
++    return [{ key: el.dataset.bekkerColumn + ':' + el.dataset.bekkerLine, top: rect.top }];
++  });
++}
++
++function bekkerPairs(lead: HTMLElement, follower: HTMLElement, top: number): Point[] {
++  for (const prose of lead.querySelectorAll<HTMLElement>('.overlay-prose')) markOverprintedTicks(prose);
++  const greek = new Map(visibleMarkers(follower, '.line-num').map(({ key, top }) => [key, top]));
++  const pairs: Point[] = [];
++  for (const marker of visibleMarkers(lead, '.bk-num')) {
++    const match = greek.get(marker.key);
++    if (match !== undefined) pairs.push([marker.top - top, match - top]);
++  }
++  return pairs;
++}
++
++export function firstLineHalfLeading(follower: HTMLElement) {
++  const line = follower.querySelector('.greek-line, .line-text');
++  if (!line) return 0;
++  const style = getComputedStyle(line);
++  const leading = (parseFloat(style.lineHeight) - parseFloat(style.fontSize)) / 2;
++  return Number.isFinite(leading) ? Math.max(0, Math.min(MAX_TOP_ALLOWANCE, leading)) : 0;
++}
++
++// One unwrapped Greek line with its padding: a Bekker line's height. Unknown (0) means no tolerance.
++export function greekLineHeight(follower: HTMLElement) {
++  const line = follower.querySelector('.greek-line, .line-text');
++  if (!line) return 0;
++  const style = getComputedStyle(line);
++  const height = parseFloat(style.lineHeight) + (parseFloat(style.paddingTop) || 0) + (parseFloat(style.paddingBottom) || 0);
++  return Number.isFinite(height) ? height : 0;
++}
++
++// The English leads in both height orders. Measure the two natural heights after removing grid stretch.
+ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], viewport: number, inset = 0): LeveledRow[] {
+   const chapters = new Map<string, LevelAnchor[]>();
+   for (const anchor of anchors) {
+@@ -60,97 +166,114 @@ export function setupLevel(body: HTMLElement, anchors: readonly LevelAnchor[], v
+     if (!chapters.has(chapter)) chapters.set(chapter, []);
+     chapters.get(chapter)!.push(anchor);
+   }
+-  const rowsByChapter = new Map<string, { row: HTMLElement; greek: HTMLElement; english: HTMLElement }[]>();
++  const rowsByChapter = new Map<string, { row: HTMLElement; lead: HTMLElement; follower: HTMLElement }[]>();
+   for (const row of body.querySelectorAll<HTMLElement>('.seg-row[data-chapter]')) {
++    const lead = row.querySelector<HTMLElement>(':scope > .english-col');
++    const follower = row.querySelector<HTMLElement>(':scope > .greek-col');
++    if (!lead || !follower) continue;
++    const l = lead.getBoundingClientRect(), f = follower.getBoundingClientRect();
++    if (!l.width || !f.width || !l.height || !f.height || (f.right > l.left && l.right > f.left)) continue;
+     const chapter = row.dataset.chapter!;
+-    if (!chapters.has(chapter)) continue;
+-    const greek = row.querySelector<HTMLElement>(':scope > .greek-col');
+-    const english = row.querySelector<HTMLElement>(':scope > .english-col');
+-    if (!greek || !english) continue;
+     if (!rowsByChapter.has(chapter)) rowsByChapter.set(chapter, []);
+-    rowsByChapter.get(chapter)!.push({ row, greek, english });
+-  }
+-
+-  // Index both halves in DOM order. A continuation can live in another row.
+-  const lines = new Map<string, HTMLElement[]>();
+-  for (const line of body.querySelectorAll<HTMLElement>('.greek-col [id^="L"]')) {
+-    const id = line.id.replace(/-c$/, '');
+-    if (!lines.has(id)) lines.set(id, []);
+-    lines.get(id)!.push(...line.querySelectorAll<HTMLElement>('.tok'));
++    rowsByChapter.get(chapter)!.push({ row, lead, follower });
+   }
+ 
+-  const pairsByRow = new Map<HTMLElement, { token: HTMLElement; range: Range }[]>();
+-  const candidates = [];
++  for (const rows of rowsByChapter.values()) for (const { row } of rows) row.classList.add('lc-row');
++  const naturalScroll = window.scrollY;
++  const kept: (Omit<LeveledRow, 'curve'> & { top: number; pairs?: Point[] })[] = [];
++  const unpaired: HTMLElement[] = [];
+   for (const [chapter, rows] of rowsByChapter) {
+-    const refs = chapters.get(chapter)!;
+-    const words = resolveWords(rows.flatMap(({ english }) => proseNodes(english)),
+-      refs.map(([, , , , word, text]) => ({ word, text })));
+-    if (words.filter(word => word && word.distance <= 3).length < MATCHED * refs.length) continue;
+-    refs.forEach(([column, line, index], i) => {
+-      const token = lines.get(`L${column}-${line}`)?.[index];
+-      const word = words[i];
+-      const row = token?.closest<HTMLElement>('.seg-row');
+-      if (!token || !word || !row || row !== word.node.parentElement?.closest('.seg-row')) return;
+-      const range = document.createRange();
+-      range.setStart(word.node, word.start);
+-      range.setEnd(word.node, word.end);
+-      if (!pairsByRow.has(row)) pairsByRow.set(row, []);
+-      pairsByRow.get(row)!.push({ token, range });
++    const measured = rows.map(entry => {
++      const { lead, follower } = entry;
++      const height = lead.getBoundingClientRect().height;
++      // Use the clip's origin for both ticks. A margin or a spacer can put the
++      // first children at different heights even though the columns share a row.
++      const top = follower.getBoundingClientRect().top;
++      const content = follower.firstElementChild!.getBoundingClientRect();
++      const followerHeight = content.bottom - top;
++      const raw = bekkerPairs(lead, follower, top);
++      const pairs = raw.filter(([x, y]) => x >= 0 && x < height && y >= 0 && y < followerHeight);
++      const anchors = buildAnchors(pairs, height, followerHeight);
++      return { ...entry, height, followerHeight, top, anchors, pairs: pairs.length ? pairs : undefined };
+     });
+ 
+-    for (const { row, greek, english } of rows) {
+-      const g = greek.getBoundingClientRect();
+-      const e = english.getBoundingClientRect();
+-      // Stacked/hidden columns and DOMs without layout have no geometry to sync.
+-      if (!g.width || !e.width || !g.height || !e.height || (g.right > e.left && e.right > g.left)) continue;
+-      candidates.push({ row, greek, english });
+-    }
+-  }
+-  // Set align-self before measuring natural heights so the grid does not
+-  // stretch the shorter column to the taller one's height.
+-  for (const { row } of candidates) row.classList.add('lc-row');
+-  const measured = candidates.map(({ row, greek, english }) => {
+-    const greekLeads = greek.getBoundingClientRect().height >= english.getBoundingClientRect().height;
+-    const [lead, follower] = greekLeads ? [greek, english] : [english, greek];
+-    const height = lead.getBoundingClientRect().height;
+-    const l = lead.firstElementChild!.getBoundingClientRect();
+-    const f = follower.firstElementChild!.getBoundingClientRect();
+-    const points: Point[] = [];
+-    if (height && f.height) {
+-      for (const { token, range } of pairsByRow.get(row) ?? []) {
+-        const g = token.getBoundingClientRect();
+-        const e = range.getBoundingClientRect();
+-        if (!g.height || !e.height) continue;
+-        const [a, b] = greekLeads ? [g, e] : [e, g];
+-        points.push([a.top + a.height / 2 - l.top, b.top + b.height / 2 - f.top]);
++    const refs = chapters.get(chapter);
++    if (refs?.length && measured.some(row => !row.pairs)) {
++      const words = resolveWords(rows.flatMap(({ lead }) => proseNodes(lead)),
++        refs.map(([, , , , word, text]) => ({ word, text })));
++      if (words.filter(word => word && word.distance <= 3).length >= MATCHED * refs.length) {
++        const fallback = new Map(measured.filter(row => !row.pairs).map(row => [row.row, { row, points: [] as Point[] }]));
++        const lines = new Map<string, HTMLElement[]>();
++        // Keep continuation tokens in source order even when laid out in another row.
++        for (const { follower } of rows) for (const line of follower.querySelectorAll('[id^="L"]')) {
++          const id = line.id.replace(/-c$/, '');
++          if (!lines.has(id)) lines.set(id, []);
++          lines.get(id)!.push(...line.querySelectorAll<HTMLElement>('.tok'));
++        }
++        refs.forEach(([column, line, index], i) => {
++          const token = lines.get(`L${column}-${line}`)?.[index];
++          const word = words[i];
++          const row = token?.closest<HTMLElement>('.seg-row');
++          if (!token || !word || !row || row !== word.node.parentElement?.closest('.seg-row')) return;
++          const entry = fallback.get(row);
++          if (!entry) return;
++          const range = document.createRange();
++          range.setStart(word.node, word.start);
++          range.setEnd(word.node, word.end);
++          const g = token.getBoundingClientRect(), e = range.getBoundingClientRect();
++          if (g.height && e.height) entry.points.push([
++            e.top + e.height / 2 - entry.row.top, g.top + g.height / 2 - entry.row.top,
++          ]);
++        });
++        for (const { row, points } of fallback.values()) {
++          row.anchors = buildAnchors(points, row.height, row.followerHeight);
++        }
+       }
+     }
+-    return { row, lead, follower, height, followerHeight: f.height, points };
++    for (const { row, lead, follower, top, height, followerHeight, anchors, pairs } of measured) {
++      if (pairs || anchors.length > 2) kept.push({
++        row, lead, follower, top: top + naturalScroll, height, followerHeight, anchors, pairs,
++        topAllowance: firstLineHalfLeading(follower), lineHeight: greekLineHeight(follower),
++      });
++      else unpaired.push(row);
++    }
++  }
++  for (const row of unpaired) row.classList.remove('lc-row');
++  const options = levelOptions();
++  const paddingView = { ...options, viewport, maxScroll: Infinity, inset };
++  const laidOut = kept.map(row => {
++    // Rows above the initial viewport may have moved as earlier rows took bottom room.
++    const top = row.top < viewport ? row.follower.getBoundingClientRect().top + window.scrollY : row.top;
++    const locks = row.pairs ? row.anchors : wordLocks(row.anchors);
++    const bottomRoom = followerBottomRoom({ ...row, top, anchors: locks }, paddingView);
++    row = { ...row, bottomRoom };
++    row.follower.style.setProperty('--lc-height', `${levelBoxHeight(row)}px`);
++    row.follower.classList.add('lc-follower');
++    return { row, locks };
+   });
+-  const kept = [];
+-  for (const { row, lead, follower, height, followerHeight, points } of measured) {
+-    // A row with no verified pair has nothing to level by: leave it in the normal flow.
+-    if (!height || !followerHeight || !points.length) {
+-      row.classList.remove('lc-row');
+-      continue;
++
++  const maxScroll = () => Math.max(0, document.documentElement.scrollHeight - viewport);
++  const view = { ...options, viewport, maxScroll: maxScroll(), inset };
++  // The end lock may need more scroll to fit alongside a nearby middle
++  // lock. Add that room below the text, then measure the real scroll limit.
++  const last = laidOut.at(-1)?.row;
++  if (last) {
++    const room = pageEndRoom({ ...last, top: last.follower.getBoundingClientRect().top + window.scrollY }, view);
++    if (room) {
++      last.bottomRoom = (last.bottomRoom ?? 0) + room;
++      last.follower.style.setProperty('--lc-height', `${levelBoxHeight(last)}px`);
++      view.maxScroll = maxScroll();
+     }
+-    follower.classList.add('lc-follower');
+-    follower.style.setProperty('--lc-height', `${height}px`);
+-    kept.push({ row, lead, follower, height, followerHeight, anchors: buildAnchors(points, height, followerHeight) });
+   }
+-  // Clipping the followers changes the page's length: measure the tops and the scroll range afterwards.
+-  const scroll = window.scrollY;
+-  const view = { viewport, maxScroll: Math.max(0, document.documentElement.scrollHeight - viewport), inset };
+-  // A page that does not scroll cannot slide anything into view: leave it as it was.
+   if (view.maxScroll < 1) {
+-    clearLevel(kept as LeveledRow[]);
++    clearLevel(laidOut.map(({ row }) => row));
+     return [];
+   }
+-  return kept.map(row => ({
+-    ...row,
+-    curve: levelCurve({ top: row.lead.getBoundingClientRect().top + scroll, height: row.height,
+-      followerHeight: row.followerHeight, anchors: row.anchors }, view),
+-  }));
++  const scroll = window.scrollY;
++  return laidOut.map(({ row, locks }) => {
++    const curve = levelCurve({ ...row, top: row.follower.getBoundingClientRect().top + scroll, anchors: locks }, view);
++    return { ...row, curve };
++  });
+ }
+ 
+ export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElement | null) {
+@@ -166,12 +289,10 @@ export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElemen
+   sheet.textContent = curves.map(({ frames, lo, hi }, i) => {
+     const keyframes = frames.map(({ offset, translate }) =>
+       `${offset}%{transform:translateY(${translate}px)}`).join('');
+-    // The fades are pseudo-elements, which inline styles cannot reach: their rules go in the sheet.
+-    const fades = fadeKeyframes(rows[i].curve, rows[i].height, rows[i].followerHeight);
+-    const edge = (name: 'top' | 'bottom', pseudo: string) =>
+-      `@keyframes ${prefix}-${i}-${name}{${fades[name].map(({ offset, opacity }) => `${offset}%{opacity:${opacity}}`).join('')}}` +
+-      `[data-lc="${prefix}-${i}"]${pseudo}{animation:${prefix}-${i}-${name} linear both;${timeline(lo, hi)}}`;
+-    return `@keyframes ${prefix}-${i}{${keyframes}}${edge('top', '::before')}${edge('bottom', '::after')}`;
++    const fades = fadeKeyframes(rows[i].curve, levelBoxHeight(rows[i]), rows[i].topAllowance);
++    const fadeFrames = fades.map(({ offset, opacity }) => `${offset}%{opacity:${opacity}}`).join('');
++    return `@keyframes ${prefix}-${i}{${keyframes}}@keyframes ${prefix}-${i}-top{${fadeFrames}}` +
++      `[data-lc="${prefix}-${i}"]::before{animation:${prefix}-${i}-top linear both;${timeline(lo, hi)}}`;
+   }).join('\n');
+ 
+   rows.forEach(({ follower }, i) => {
+@@ -189,41 +310,112 @@ export function animateLevel(rows: readonly LeveledRow[], sheet: HTMLStyleElemen
+   return sheet;
+ }
+ 
+-// The scroll position that puts the top of `el`, a part of a follower, at `y` on screen; null if it is in none. A
+-// follower moves at its own rate as the page scrolls: on screen its top is its unslid place, less the scroll, plus
+-// the slide, which is straight between the curve's knots. So look on each straight piece for the place, and take
+-// the one nearest the scroll now; failing any, the end that comes nearest.
+-export function scrollToPlace(rows: readonly LeveledRow[], el: Element, y: number): number | null {
++function appliedOffset(follower: HTMLElement): number {
++  const content = follower.querySelector(':scope > .lc-content');
++  const transform = content && getComputedStyle(content).transform;
++  return transform && transform !== 'none' ? new DOMMatrixReadOnly(transform).m42 : 0;
++}
++
++function clearTop(translate: number, clipTop: number, row: LeveledRow) {
++  const height = levelBoxHeight(row);
++  return clipTop + (fadeAt(translate, height, row.topAllowance) > 0 ? fadeDepth(height) : 0);
++}
++
++export function levelViewportHeight(): number {
++  return document.documentElement.clientHeight || window.innerHeight;
++}
++
++interface ReadingArea {
++  viewport: number;
++  inset: number;
++}
++
++export function centreTarget(height: number, { viewport, inset }: ReadingArea): number {
++  const { read } = levelOptions();
++  // At the middle line, centre in the reading area below the header.
++  if (read === 1 / 2) return (viewport + inset - height) / 2;
++  return readingPoint(0, { viewport, read }) - height / 2;
++}
++
++export function focusIsVisible(row: LeveledRow, rect: DOMRect, { viewport, inset }: ReadingArea): boolean {
++  const { follower } = row;
++  const clip = follower.getBoundingClientRect();
++  const top = clearTop(appliedOffset(follower), clip.top, row);
++  return rect.top >= Math.max(inset, top) && rect.bottom <= Math.min(viewport, clip.bottom);
++}
++
++// Maximize the visible target height. Between the intersections of the target,
++// clip and reading-area edges, that height is linear in scroll.
++export function scrollToPlace(rows: readonly LeveledRow[], el: Element, area: ReadingArea): number | null {
+   const row = rows.find(({ follower }) => follower.contains(el));
+   if (!row) return null;
++  const { follower, curve } = row;
+   const scroll = window.scrollY;
+-  // The slide applied now: none while setup has yet to place the follower, else the curve's at this scroll.
+-  const content = row.follower.querySelector(':scope > .lc-content');
+-  const transform = content ? getComputedStyle(content).transform : 'none';
+-  const applied = transform && transform !== 'none' ? new DOMMatrixReadOnly(transform).m42 : 0;
+-  const unslid = el.getBoundingClientRect().top + scroll - applied;
+-  const miss = (s: number) => unslid - s + curveAt(row.curve, s) - y;
+-  const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+-  const knots = [0, ...row.curve.s.filter(s => s > 0 && s < max), max];
+-  let best = NaN;
+-  for (let k = 0; k + 1 < knots.length; k++) {
+-    const [a, b] = [knots[k], knots[k + 1]];
+-    const [ma, mb] = [miss(a), miss(b)];
+-    if (ma * mb > 0) continue;
+-    const s = ma === mb ? a : a + (b - a) * ma / (ma - mb);
+-    if (Number.isNaN(best) || Math.abs(s - scroll) < Math.abs(best - scroll)) best = s;
++  const { viewport, inset } = area;
++  const rect = el.getBoundingClientRect();
++  const y = centreTarget(rect.height, area);
++  const unslid = rect.top + scroll - appliedOffset(follower);
++  const clip = follower.getBoundingClientRect().top + scroll;
++  const bottom = clip + levelBoxHeight(row);
++  const max = Math.max(0, document.documentElement.scrollHeight - viewport);
++  const knots = [0, ...curve.s.filter(s => s > 0 && s < max), max];
++  let best = Math.min(max, scroll), visible = -1, error = Infinity;
++  const consider = (position: number) => {
++    const translate = curveAt(curve, position);
++    const target = unslid - position + translate;
++    const top = clearTop(translate, clip - position, row);
++    const shown = Math.max(0, Math.min(target + rect.height, viewport, bottom - position) - Math.max(target, inset, top));
++    const miss = Math.abs(target - y);
++    if (shown > visible + 1e-8 || (Math.abs(shown - visible) <= 1e-8 &&
++      (miss < error || (miss === error && Math.abs(position - scroll) < Math.abs(best - scroll))))) {
++      best = position;
++      visible = shown;
++      error = miss;
++    }
++  };
++  consider(best);
++  for (let k = 1; k < knots.length; k++) {
++    const a = knots[k - 1], b = knots[k];
++    const ta = curveAt(curve, a), tb = curveAt(curve, b);
++    const cuts = [a, b];
++    const f = (-(row.topAllowance ?? 0) - ta) / (tb - ta);
++    if (f > 0 && f < 1) cuts.splice(1, 0, a + f * (b - a));
++    for (let j = 1; j < cuts.length; j++) {
++      const left = cuts[j - 1], right = cuts[j];
++      consider(left);
++      consider(right);
++      const mid = (left + right) / 2;
++      const clipTop = clearTop(curveAt(curve, mid), clip, row);
++      const targetLeft = unslid - left + curveAt(curve, left);
++      const targetRight = unslid - right + curveAt(curve, right);
++      const edges: [number, number][] = [
++        [targetLeft, targetRight], [targetLeft + rect.height, targetRight + rect.height],
++        [clipTop - left, clipTop - right],
++        [bottom - left, bottom - right],
++        [inset, inset], [viewport, viewport],
++      ];
++      const cross = (start: number, end: number) => {
++        const f = start / (start - end);
++        if (f > 0 && f < 1) consider(left + f * (right - left));
++      };
++      cross(targetLeft - y, targetRight - y);
++      for (let i = 0; i < edges.length; i++) {
++        for (let j = i + 1; j < edges.length; j++) {
++          cross(edges[i][0] - edges[j][0], edges[i][1] - edges[j][1]);
++        }
++      }
++    }
+   }
+-  if (Number.isNaN(best)) best = Math.abs(miss(0)) < Math.abs(miss(max)) ? 0 : max;
+-  return Math.round(best);
++  return best;
+ }
+ 
+ export function updateLevel(rows: readonly LeveledRow[]) {
+   const scroll = window.scrollY;
+-  for (const { follower, curve, height, followerHeight } of rows) {
++  for (const row of rows) {
++    const { follower, curve } = row;
+     const translate = curveAt(curve, scroll);
+-    const fade = fadeAt(translate, height, followerHeight);
++    const fade = fadeAt(translate, levelBoxHeight(row), row.topAllowance);
+     follower.style.setProperty('--lc-y', `${translate}px`);
+-    follower.style.setProperty('--lc-fade-top', `${fade.top}`);
+-    follower.style.setProperty('--lc-fade-bottom', `${fade.bottom}`);
++    follower.style.setProperty('--lc-fade-top', `${fade}`);
+   }
+ }
+diff --git a/shared/lib/row-groups.ts b/shared/lib/row-groups.ts
+index e9a79bdd60..ee424ee35d 100644
+--- a/shared/lib/row-groups.ts
++++ b/shared/lib/row-groups.ts
+@@ -7,15 +7,18 @@ export interface ColumnRow {
+   column: string;
+   chapter: string;
+   chapterStart: boolean;
++  paragraph: boolean;  // a shown text starts a paragraph at this row
+ }
+ export type RowGroup = ColumnRow[];
+ type Translation = Pick<TranslationRef, 'id' | 'slot'>;
+ 
+ /** Group chapter rows across adjacent columns when every shown text continues.
+- * Translation slots resolve work-specific ids to the emitted fields. */
++ * Translation slots resolve work-specific ids to the emitted fields.
++ * With `wholeChapters`, a paragraph start does not end a group (the row records it
++ * in `paragraph`): one row carries a chapter's Greek, which the level columns move as one. */
+ export function rowGroups(segments: Segment[], shownIds: string[], translations: Translation[] = [
+   { id: 'english', slot: 'english' }, { id: 'ross', slot: 'secondary' }, { id: 'third', slot: 'third' },
+-]): RowGroup[] {
++], wholeChapters = false): RowGroup[] {
+   const groups: RowGroup[] = [];
+   let chapter = '';
+   for (const [segmentIndex, seg] of segments.entries()) {
+@@ -27,7 +30,6 @@ export function rowGroups(segments: Segment[], shownIds: string[], translations:
+     const rows = [...(continuation ? [null] : []), ...starts];
+     for (const [blockIndex, start] of rows.entries()) {
+       if (start) chapter = start.chapter;
+-      const row: ColumnRow = { segmentIndex, blockIndex, column: seg.column, chapter, chapterStart: !!start };
+       const breaks = shownIds.some(id => {
+         const slot = translations.find(t => t.id === id)?.slot;
+         if (slot === 'english') return seg.english?.paraStart === true;
+@@ -35,9 +37,10 @@ export function rowGroups(segments: Segment[], shownIds: string[], translations:
+           slot === 'third' ? seg.third : seg.overlays?.[id];
+         return pieces?.find(p => p.chapter === chapter)?.para === true;
+       });
++      const row: ColumnRow = { segmentIndex, blockIndex, column: seg.column, chapter, chapterStart: !!start, paragraph: breaks };
+       const prevGroup = groups.at(-1);
+       const prev = prevGroup?.at(-1);
+-      if (prev && !start && !breaks && prev.segmentIndex === segmentIndex - 1 &&
++      if (prev && !start && (wholeChapters || !breaks) && prev.segmentIndex === segmentIndex - 1 &&
+           prev.chapter === chapter && nextColumn(prev.column) === seg.column) {
+         prevGroup!.push(row);
+       } else groups.push([row]);
+diff --git a/shared/styles/b.css b/shared/styles/b.css
+index 0703c3df58..7973ebf948 100644
+--- a/shared/styles/b.css
++++ b/shared/styles/b.css
+@@ -381,6 +381,7 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
+ .dir-b .b-ec .para-br + .bk-seg::before { width: 1.3em; }
+ .dir-b .b-ec .bk-num { position: absolute; left: -48px; width: 38px; transform: none; margin-top: var(--b-number-top); text-align: right; font: 400 var(--b-number-size)/1 var(--sans); color: var(--faint); text-indent: 0; }
+ .dir-b .b-ec .bk-num.col-num { color: var(--red-ink); }
++.dir-b .b-ln, .dir-b .b-ec .bk-num[data-bekker-open] { white-space: nowrap; }
+ .dir-b .b-ec .bk-num.approx { font-style: italic; opacity: 1; }
+ .dir-b .b-row[style*="--n:1"] .b-ec .bk-num { left: -60px; width: 48px; }
+ .dir-b .b-text.busse .bk-num { display: none; }
+@@ -491,8 +492,6 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
+ 
+   .dir-b .b-text[data-view="both"] .b-ec { hyphens: auto; -webkit-hyphens: auto; }
+   .dir-b .b-ec { hyphenate-limit-chars: 7 3 3; -webkit-hyphenate-limit-lines: 1; hyphenate-limit-lines: 1; }
+-  .dir-b .b-text[data-view="both"] .b-ec .bk-num:not(.col-num) { display: none; }
+-  .dir-b .b-text[data-view="both"] .b-ec .bk-num.col-num { right: -22px; }
+   :root[data-theme="dark"] .dir-b .b-text[data-view="both"] .b-row { background-image: linear-gradient(#34332f, #34332f); }
+ 
+   .dir-b .b-rh { padding: 0 8px; gap: 4px; }
+@@ -536,7 +535,7 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
+   .dir-b .b-note { width: 340px; }
+ 
+   /* Rounds 4–7: phone parallel columns, hanging lines and margin labels. */
+-  .dir-b .b-text[data-view="both"] { --hang: 20px; --chgap: 4px; padding-left: 48px; padding-right: 26px; }
++  .dir-b .b-text[data-view="both"] { --hang: 20px; --chgap: 4px; padding-left: 48px; padding-right: 30px; }
+   .dir-b .b-text[data-view="both"] .b-row, .dir-b .b-text.chapter-section[data-view="both"] .b-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; column-gap: 14px; row-gap: 0; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 0; background: linear-gradient(#d9d7d0, #d9d7d0) no-repeat 50% 0 / 1px 100%; }
+   .dir-b .b-text[data-view="both"] .b-ec { border: 0; padding: 0; color: var(--ink); }
+   .dir-b .b-text[data-view="both"] .b-ec + .b-ec { margin-top: 4px; padding-top: 10px; border-top: 1px solid var(--line2); }
+@@ -547,6 +546,9 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
+   .dir-b .b-text[data-view="both"] .b-ec .bk-num { --b-number-size: 12px; left: auto; right: -24px; width: 20px; text-align: left; }
+   .dir-b .b-text[data-view="english"] .b-row[style*="--n:2"] { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
+ }
++@media (max-width: 700px), (max-width: 960px) and (max-height: 500px) {
++  .dir-b .b-text[data-view="both"] .b-ec .bk-num[data-overprinted] { visibility: hidden; }
++}
+ /* Rounds 5–7: a phone held sideways. The bar stays sticky and hides on scroll. */
+ @media (max-width: 960px) and (max-height: 500px) {
+   .dir-b .b-rd { --head-h: 44px; }
+@@ -558,6 +560,8 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
+   .dir-b .b-rh.b-rh-away::after { visibility: hidden; }
+   .dir-b .b-text { padding-left: 60px; padding-right: 16px; }
+   .dir-b .b-text[data-view="both"] .b-row { column-gap: 48px; }
++  .dir-b .b-text[data-view="both"] { padding-right: 52px; }
++  .dir-b .b-text[data-view="both"] .b-ec .bk-num { left: auto; right: -48px; width: 44px; text-align: left; }
+   .dir-b .b-text[data-view="english"] { padding-left: max(60px, calc((100% - 664px) / 2)); }
+   .dir-b .b-text[data-view="english"] .b-row { max-width: 664px; }
+   .dir-b .b-text[data-view="greek"] { padding-left: max(52px, calc((100% - 600px) / 2)); }
+diff --git a/shared/styles/global.css b/shared/styles/global.css
+index a897d174aa..ce83cb6e29 100644
+--- a/shared/styles/global.css
++++ b/shared/styles/global.css
+@@ -708,16 +708,15 @@ body {
+   .lc-row > .lc-follower { height: var(--lc-height); clip-path: inset(0 -6rem 0 -6rem); }
+   .lc-follower > .lc-content { transform: translateY(var(--lc-y, 0px)); }
+   .lc-row > .lc-follower { position: relative; }
+-  .lc-follower::before, .lc-follower::after {
+-    content: ""; position: absolute; z-index: 1; left: 0; right: 0; height: 2.6em; pointer-events: none;
++  .lc-follower::before {
++    content: ""; position: absolute; z-index: 1; left: 0; right: 0; height: min(32px, 25%); pointer-events: none;
+   }
+   .lc-follower::before { top: 0; opacity: var(--lc-fade-top, 0); background: linear-gradient(var(--paper, var(--page-bg)), transparent); }
+-  .lc-follower::after { bottom: 0; opacity: var(--lc-fade-bottom, 0); background: linear-gradient(transparent, var(--paper, var(--page-bg))); }
+ }
+ @media print {
+   .lc-row > .lc-follower { height: auto; clip-path: none; }
+   .lc-follower > .lc-content { transform: none; animation: none !important; }
+-  .lc-follower::before, .lc-follower::after { display: none; }
++  .lc-follower::before { display: none; }
+ }
+ 
+ /* ── Greek lines ──────────────────────────────────────────────────── */
+@@ -2472,3 +2471,17 @@ body {
+      padding hard — 4rem of empty page is most of a landscape screen. */
+   .reader-body { padding: 0.9rem 0.8rem 1.5rem; }
+ }
++
++/* Level columns: carets at the line where each Bekker pair meets the English (Reader.svelte). */
++.lc-caret {
++  position: fixed; z-index: 5; width: 0; height: 0; margin-top: -8px; pointer-events: none;
++  border-top: 8px solid transparent; border-bottom: 8px solid transparent;
++}
++.lc-caret-l { left: 0; border-left: 8px solid var(--red-ink, #c8372d); }
++.lc-caret-r { right: 0; border-right: 8px solid var(--red-ink, #c8372d); }
++@media (max-width: 700px), (max-height: 500px) {
++  .lc-caret { margin-top: -5px; border-top-width: 5px; border-bottom-width: 5px; }
++  .lc-caret-l { border-left-width: 5px; }
++  .lc-caret-r { border-right-width: 5px; }
++}
++@media print { .lc-caret { display: none; } }

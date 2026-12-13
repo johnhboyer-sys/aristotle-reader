@@ -43,6 +43,15 @@ describe('rowGroups', () => {
     expect(sizes(segments, ['ross'])).toEqual([1, 2]);
     expect(sizes(segments)).toEqual([3]);
   });
+  it('joins whole chapters across paragraph starts, and says where they start', () => {
+    const segments = book();
+    segments[1].english!.paraStart = true;
+    const groups = rowGroups(segments, ['english'], undefined, true);
+    expect(groups.map(g => g.map(r => [r.column, r.paragraph]))).toEqual([[['1094a', false], ['1094b', true], ['1095a', false]]]);
+    // A chapter start still ends a group.
+    segments[2].chapterStarts = [start('2')];
+    expect(rowGroups(segments, ['english'], undefined, true).map(g => g.length)).toEqual([2, 1]);
+  });
   it('Compare joins only when both shown translations continue', () => {
     const segments = book();
     expect(sizes(segments, ['english', 'ross'])).toEqual([3]);
