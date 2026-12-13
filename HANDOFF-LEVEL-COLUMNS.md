@@ -25,6 +25,7 @@ pair), so he can judge both on the phone.
 
 ## Where the work is
 
+- **Live since 12-12:** the notice under Aa (PR #255, until 6 January 2027).
 - **Live since 12-11:** PR #252, merged at `873337be6d` and deployed the same day (DEPLOY-STATUS.md). What is live
   is the stop-and-wait design below. The even glide is a dev-only flag and is not live.
 - Worktree `/Users/johnboyer/Developer/aristotle-reader/.claude/worktrees/level-space`, branch `claude/level-space`,
