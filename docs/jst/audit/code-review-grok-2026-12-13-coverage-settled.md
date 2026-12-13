@@ -12,3 +12,11 @@ Findings in `code-review-grok-2026-12-13-coverage.md`, checked against the data.
 10. **Real.** `opus_cards.ids` read Calamari for pp. 252-882 only, so page 87's 13 cards said "Calamari differs too" with an empty row. Fixed (both files); page 87 re-annotated before any ruling (11 differ, 2 agree).
 11. `cal_judge` sort crashed on "05+u1" / "n04": sorts as text now.
 12. `cal_judge build` on an empty range wrote an empty items file: now refuses first.
+
+## Second pass (`code-review-grok-2026-12-13-coverage-2.md`), checked against the data
+
+1. Machine-agreed lines with status "same": every reader reads as VN, so the line does not differ from the print and needs no page (rule of 12-12 covers lines that differ). No change.
+2. Machine rows with status "heading": none in the data (the 4 uncovered rows left are the misbound leaf p. 265 and p. 43 F 3, which has no box). No change.
+3. Note-half text: real (p. 549 R 42 took another note's citation; p. 708 rows started mid-word or ran long). Now `t1_gaps.half()`: Opus from the point aligned with kraken's start, else kraken's text when digits differ, the match is weak, or the length is far off (4 rows); the tag gives kraken's and Opus's whole readings. Pages 131-137 rebuilt before any ruling.
+4. Isagoge title rows: real; the tag now gives Opus's and Calamari's heading lines (-hNN ids; Opus reads "PORPHYRII¹"). Pages 127-128 rebuilt before any ruling. The two footnote ids stay out on purpose (the notes track holds the note).
+5. No-box skip: no line skipped in the run. 6: docstring corrected. Calamari files share no id.

@@ -125,6 +125,23 @@ def lst(out):
     print(dict(collections.Counter(r["why"] for r in left)))
 
 
+def half(opus, kr):
+    """Opus's text from the point that lines up with the start of kraken's reading (the right half of a
+    note line may start inside a word), or None when they do not line up: a weak match, digits that
+    differ (another note's citation: t1 p. 549 R 42), or a length far from kraken's (Grok 12-13, 3)."""
+    import difflib
+    if not opus.strip() or not kr.strip():
+        return None
+    k, o = kr.lower(), opus.lower()
+    blocks = [b for b in difflib.SequenceMatcher(None, k, o, autojunk=False).get_matching_blocks() if b.size >= 3]
+    if not blocks:
+        return None
+    text = opus[max(0, blocks[0].b - blocks[0].a):].strip()
+    ok = (difflib.SequenceMatcher(None, k, text.lower(), autojunk=False).ratio() >= 0.6
+          and re.findall(r"\d+", text) == re.findall(r"\d+", kr) and 0.8 <= len(text) / len(kr) <= 1.25)
+    return text if ok else None
+
+
 def extras(out, gaps):
     """Rows for quick_check.py --text that the line sort above cannot reach (OUT/text.jsonl, ids.jsonl):
     - the machine's VN corrections on lines line-status now calls "same" (its `ours` carries the ledger's
@@ -152,10 +169,12 @@ def extras(out, gaps):
     for l in open(f"{gaps}/left.jsonl"):
         r = json.loads(l)
         if r["why"].startswith("footnote") and r["id"] not in on:
-            o, k = (op.get(r["id"]) or "").split(), r["kraken"].split()
-            text = " ".join(o[-len(k):] if k and len(o) > len(k) + 3 else o) or r["kraken"]
-            rows.append({"id": r["id"], "text": text,
-                         "bin": f"right half of a footnote across both columns (left half: notes pages); kraken reads: {r['kraken']}"})
+            o = op.get(r["id"]) or ""
+            text = half(o, r["kraken"])
+            rows.append({"id": r["id"], "text": text or r["kraken"],
+                         "bin": "footnote line on no notes page (most are the right half of a note across both columns)"
+                                + ("" if text else "; the text is kraken's, Opus's line did not line up")
+                                + f"; kraken reads: {r['kraken']}; Opus read: {o or '(nothing)'}"})
     Path(out).mkdir(parents=True, exist_ok=True)
     with open(f"{out}/text.jsonl", "w") as t, open(f"{out}/ids.jsonl", "w") as d:
         for r in rows:

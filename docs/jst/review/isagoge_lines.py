@@ -6,7 +6,7 @@ Every printed line there with no VN words, as the readers give it: Opus's readin
 text; the tag names the lines where kraken (cmp-kraken) or Calamari (read-cal) read otherwise, under
 cal_judge.strict, and gives their readings. Writes for quick_check.py build:
 OUTDIR/ids.jsonl, text.jsonl (--text), status.jsonl (--status-file), lines.jsonl (--lines: the read-ft2
-line box; kraken's heading lines, ids +hN, take cmp-kraken's box). A ruling of "right" means the print
+line box, else cmp-kraken's: kraken's heading lines, ids +hN). A ruling of "right" means the print
 reads as the row; these are additions to VN, and no ledger step reads them yet.
 """
 import json, re, sys
@@ -64,7 +64,10 @@ def main(out):
         other = [f"{name} reads: {v or '(nothing)'}" for name, v in (("kraken", kr.get(i)), ("Calamari", cal.get(i)))
                  if C.strict(v or "") != C.strict(text)]
         if not op.get(i):
-            other.insert(0, "Opus has no line here; the text is " + ("kraken's" if kr.get(i) else "Calamari's"))
+            # a heading kraken reads as +hN: Opus and Calamari read it as -hNN lines, one per column (Grok 12-13, 4)
+            heads = lambda d: " / ".join(v for k, v in sorted(d.items()) if re.match(rf"{i[:9]}[LR]-h\d\d$", k)) or "(nothing)"
+            other = [f"Opus reads the page's heading lines as: {heads(op)}", f"Calamari: {heads(cal)}",
+                     "the text is kraken's"]
         agree += not other
         tag = "Isagoge summary (VN lacks it)" + ("; " + "; ".join(other) if other else ": all three readers agree")
         files["ids"].write(json.dumps({"id": i}) + "\n")
