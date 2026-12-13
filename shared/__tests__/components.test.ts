@@ -1230,6 +1230,7 @@ describe('Reader level columns', () => {
   afterEach(() => {
     vi.unstubAllGlobals();
     localStorage.removeItem('reader-level');
+    localStorage.removeItem('reader-level-notice');
   });
 
   async function mountLevelReader(fetches = true, b = true) {
@@ -1352,6 +1353,96 @@ describe('Reader level columns', () => {
     await fireEvent.click(screen.getByRole('checkbox', { name: 'Level columns' }));
     await vi.waitFor(() => expectNoLevelling(container));
     expect(document.head.querySelector('style[id^="reader-level-"]')).toBeNull();
+  });
+
+  // The notice under Aa, for a month after Level columns shipped.
+  async function mountForNotice() {
+    const { fetchLevel } = await import('../lib/data');
+    vi.mocked(fetchLevel).mockReset().mockImplementation(async () => null).mockResolvedValueOnce({
+      v: 1, t: { third: { src: 'haiku', a: [['1094a', '1', 0, '1', 2, 'virtue']] } },
+    });
+    const reader = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
+    await vi.waitFor(() => expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1));
+    return reader;
+  }
+
+  it('shows the notice under Aa until it is dismissed, and not again', async () => {
+    const first = await mountForNotice();
+    expect(await screen.findByRole('button', { name: 'New in Aa: Level columns' })).toBeInTheDocument();
+    await fireEvent.click(screen.getByRole('button', { name: 'Dismiss' }));
+    await vi.waitFor(() => expect(first.container.querySelector('.b-new')).toBeNull());
+    expect(localStorage.getItem('reader-level-notice')).toBe('1');
+    first.unmount();
+    const second = await mountForNotice();
+    await new Promise(r => setTimeout(r, 50));
+    expect(second.container.querySelector('.b-new')).toBeNull();
+  });
+
+  it('opens Aa from the notice, which then stays gone', async () => {
+    const { container } = await mountForNotice();
+    await fireEvent.click(await screen.findByRole('button', { name: 'New in Aa: Level columns' }));
+    expect(await screen.findByRole('checkbox', { name: 'Level columns' })).toBeInTheDocument();
+    expect(container.querySelector('.b-new')).toBeNull();
+    expect(localStorage.getItem('reader-level-notice')).toBe('1');
+  });
+
+  it('shows no notice from 6 January 2027', async () => {
+    vi.spyOn(Date, 'now').mockReturnValue(Date.UTC(2027, 0, 6));
+    const { container } = await mountForNotice();
+    await new Promise(r => setTimeout(r, 50));
+    expect(container.querySelector('.b-new')).toBeNull();
+    vi.mocked(Date.now).mockRestore();
+  });
+
+  // The shell's head, with Aa, as the page draws it before the reader mounts.
+  function headWithAa(away: boolean) {
+    const head = document.createElement('header');
+    head.className = away ? 'b-rh b-rh-away' : 'b-rh';
+    head.innerHTML = '<button type="button" data-aa>Aa</button>';
+    document.body.prepend(head);
+    let aa = new DOMRect(1100, away ? -44 : 8, 44, 44);
+    const rect = vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+      return this.matches('[data-aa]') ? aa : new DOMRect();
+    });
+    return { head, moveAa: (r: DOMRect) => { aa = r; }, done: () => { rect.mockRestore(); head.remove(); } };
+  }
+
+  it('waits for a bar the shell hid before the reader mounted, and places the notice once it has slid back', async () => {
+    const { head, moveAa, done } = headWithAa(true);
+    const { container } = await mountForNotice();
+    await new Promise(r => setTimeout(r, 50));
+    expect(container.querySelector('.b-new')).toBeNull();
+    // The bar starts back down: the button is still above the window when the reader hears of it.
+    head.classList.remove('b-rh-away');
+    window.dispatchEvent(new CustomEvent('reader-head-visibility'));
+    await vi.waitFor(() => expect(container.querySelector('.b-new')).not.toBeNull());
+    moveAa(new DOMRect(1100, 8, 44, 44));
+    head.dispatchEvent(new Event('transitionend'));
+    await vi.waitFor(() => expect(container.querySelector<HTMLElement>('.b-new')!.style.top).toBe('62px'));
+    expect(container.querySelector<HTMLElement>('.b-new')!.style.right).toBe('12px');
+    done();
+  });
+
+  it('steps aside while one of the bar\'s menus is open', async () => {
+    const { head, done } = headWithAa(false);
+    head.insertAdjacentHTML('afterbegin', '<details class="b-bkm"><summary>Book 1</summary><div class="b-menu"></div></details>');
+    const { container } = await mountForNotice();
+    await vi.waitFor(() => expect(container.querySelector('.b-new')).not.toBeNull());
+    head.querySelector('details')!.open = true;
+    await vi.waitFor(() => expect(container.querySelector('.b-new')).toBeNull());
+    head.querySelector('details')!.open = false;
+    await vi.waitFor(() => expect(container.querySelector('.b-new')).not.toBeNull());
+    done();
+  });
+
+  it('gives focus to Aa when the notice is dismissed', async () => {
+    const { done } = headWithAa(false);
+    await mountForNotice();
+    const dismiss = await screen.findByRole('button', { name: 'Dismiss' });
+    dismiss.focus();
+    await fireEvent.click(dismiss);
+    expect(document.activeElement).toBe(document.querySelector('[data-aa]'));
+    done();
   });
 
   it('shows the meeting-line carets in level mode in Both view only', async () => {

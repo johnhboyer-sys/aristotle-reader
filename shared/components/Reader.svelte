@@ -635,20 +635,32 @@
       if (v === 'greek' || v === 'both' || v === 'english') { setView(v); return; }
       if (t?.closest('[data-reader-picker]')) { togglePicker(); return; }
       // A click outside an open menu (and outside its own button) closes it.
-      if (t?.closest('.b-menu, [data-aa]')) return;
+      if (t?.closest('.b-menu, .b-new, [data-aa]')) return;
       if (pickerOpen) pickerOpen = false;
       if (settingsOpen) closeSettings();
     };
     const onClose = () => { pickerOpen = false; };
-    const onResize = () => { vw = window.innerWidth; updateChapterContext(); if (pickerOpen) placeMenu('[data-reader-picker]'); if (settingsOpen) placeMenu('[data-aa]'); };
+    const onResize = () => { vw = window.innerWidth; updateChapterContext(); if (pickerOpen) placeMenu('[data-reader-picker]'); if (settingsOpen) placeMenu('[data-aa]'); if (showLevelNotice) placeNotice(); };
     document.addEventListener('click', onClick);
-    const onVisibility = () => { updateChapterContext(); if (spyArmed) setupScrollSpy(); };
+    const onVisibility = () => { headAway = !!document.querySelector('.b-rh.b-rh-away'); updateChapterContext(); if (spyArmed) setupScrollSpy(); };
+    // The shell may hide the bar before the reader mounts, and it slides: place the notice again once it stops.
+    headAway = !!document.querySelector('.b-rh.b-rh-away');
+    const head = document.querySelector('.b-rh');
+    const onHeadMoved = (e: Event) => { if (e.target === head && showLevelNotice) placeNotice(); };
+    head?.addEventListener('transitionend', onHeadMoved);
+    // The bar's own menus (Book, Reading view, Contents) open over the notice: it steps aside meanwhile.
+    const readHeadMenu = () => { headMenuOpen = !!head?.querySelector('details[open], [aria-expanded="true"]'); };
+    const headMenus = new MutationObserver(readHeadMenu);
+    if (head) headMenus.observe(head, { subtree: true, attributes: true, attributeFilter: ['open', 'aria-expanded'] });
+    readHeadMenu();
     window.addEventListener('reader-head-visibility', onVisibility);
     window.addEventListener('close-settings', onClose);
     window.addEventListener('resize', onResize);
     unHead = () => {
       document.removeEventListener('click', onClick);
       window.removeEventListener('reader-head-visibility', onVisibility);
+      head?.removeEventListener('transitionend', onHeadMoved);
+      headMenus.disconnect();
       window.removeEventListener('close-settings', onClose);
       window.removeEventListener('resize', onResize);
     };
@@ -866,11 +878,38 @@
   $: lhGreek = (LH_GREEK_BASE * lhScale).toFixed(3);
   $: lhEng   = (LH_ENG_BASE   * lhScale).toFixed(3);
 
+  // A notice under Aa about Level columns, for a month after it shipped (John, 2026-12-06): until the reader
+  // dismisses it or opens Aa, wherever the setting applies and the bar is in view.
+  const LEVEL_NOTICE_KEY = 'reader-level-notice';
+  const LEVEL_NOTICE_END = Date.UTC(2027, 0, 6);
+  let levelNoticeSeen = true;  // until onMount has read the storage
+  let headAway = false;
+  let headMenuOpen = false;
+  let noticeAt = { top: 68, right: 12, arrow: 14 };
+  $: showLevelNotice = b && !levelNoticeSeen && !settingsOpen && !headAway && !headMenuOpen && view === 'both' && !!levelAnchors?.length;
+  $: if (showLevelNotice) placeNotice();
+  function placeNotice() {
+    const btn = document.querySelector('[data-aa]')?.getBoundingClientRect();
+    if (!btn) return;
+    const right = Math.max(12, Math.round(window.innerWidth - btn.right));
+    // The arrow points at the button's middle.
+    noticeAt = { top: Math.round(btn.bottom + 10), right, arrow: Math.round(window.innerWidth - right - (btn.left + btn.width / 2) - 7) };
+  }
+  function dismissLevelNotice() {
+    levelNoticeSeen = true;
+    try { localStorage.setItem(LEVEL_NOTICE_KEY, '1'); } catch {}
+  }
+  function closeLevelNotice() {
+    dismissLevelNotice();
+    document.querySelector<HTMLElement>('[data-aa]')?.focus();
+  }
+
   function closeSettings() {
     settingsOpen = false;
     window.dispatchEvent(new CustomEvent('settings-state', { detail: { open: false } }));
   }
   function openSettings() {
+    if (showLevelNotice) dismissLevelNotice();
     if (b) { vw = window.innerWidth; placeMenu('[data-aa]'); pickerOpen = false; }
     settingsOpen = true;
     window.dispatchEvent(new CustomEvent('settings-state', { detail: { open: true } }));
@@ -1733,6 +1772,9 @@
     const savedColw = (() => { try { return localStorage.getItem(COLW_KEY); } catch { return null; } })();
     if (savedColw) { const v = parseFloat(savedColw); if (!isNaN(v)) colScale = v; }
     const savedCite = (() => { try { return localStorage.getItem(CITE_KEY); } catch { return null; } })();
+    // Storage that cannot be read would show the notice on every visit: then it stays hidden.
+    levelNoticeSeen = Date.now() >= LEVEL_NOTICE_END
+      || (() => { try { return localStorage.getItem(LEVEL_NOTICE_KEY) === '1'; } catch { return true; } })();
     if (savedCite !== null) citeCopy = savedCite === 'true';
     try { const saved = localStorage.getItem(LEVEL_KEY); levelEnabled = saved === null ? levelDefault() : saved !== '0'; } catch { levelEnabled = levelDefault(); }
     try { motionQuery = matchMedia('(prefers-reduced-motion: reduce)'); motionQuery.addEventListener?.('change', onMotionChange); } catch {}
@@ -2563,6 +2605,12 @@
     <div class="b-menu b-pk" style="top:{menuAt.top}px;right:{menuAt.right}px" role="group" aria-label="Translation">
       <p class="b-mk">Translation</p>
       {@render transList()}
+    </div>
+  {/if}
+  {#if showLevelNotice}
+    <div class="b-new" style="top:{noticeAt.top}px;right:{noticeAt.right}px;--b-new-arrow:{noticeAt.arrow}px">
+      <button type="button" class="b-new-go" on:click={openSettings}>New in Aa: Level columns</button>
+      <button type="button" class="b-new-x" aria-label="Dismiss" on:click={closeLevelNotice}>✕</button>
     </div>
   {/if}
   {#if settingsOpen}
