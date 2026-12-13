@@ -643,12 +643,18 @@
     const onResize = () => { vw = window.innerWidth; updateChapterContext(); if (pickerOpen) placeMenu('[data-reader-picker]'); if (settingsOpen) placeMenu('[data-aa]'); if (showLevelNotice) placeNotice(); };
     document.addEventListener('click', onClick);
     const onVisibility = () => { headAway = !!document.querySelector('.b-rh.b-rh-away'); updateChapterContext(); if (spyArmed) setupScrollSpy(); };
+    // The shell may hide the bar before the reader mounts, and it slides: place the notice again once it stops.
+    headAway = !!document.querySelector('.b-rh.b-rh-away');
+    const head = document.querySelector('.b-rh');
+    const onHeadMoved = (e: Event) => { if (e.target === head && showLevelNotice) placeNotice(); };
+    head?.addEventListener('transitionend', onHeadMoved);
     window.addEventListener('reader-head-visibility', onVisibility);
     window.addEventListener('close-settings', onClose);
     window.addEventListener('resize', onResize);
     unHead = () => {
       document.removeEventListener('click', onClick);
       window.removeEventListener('reader-head-visibility', onVisibility);
+      head?.removeEventListener('transitionend', onHeadMoved);
       window.removeEventListener('close-settings', onClose);
       window.removeEventListener('resize', onResize);
     };
@@ -885,6 +891,10 @@
   function dismissLevelNotice() {
     levelNoticeSeen = true;
     try { localStorage.setItem(LEVEL_NOTICE_KEY, '1'); } catch {}
+  }
+  function closeLevelNotice() {
+    dismissLevelNotice();
+    document.querySelector<HTMLElement>('[data-aa]')?.focus();
   }
 
   function closeSettings() {
@@ -2591,9 +2601,9 @@
     </div>
   {/if}
   {#if showLevelNotice}
-    <div class="b-new" style="top:{noticeAt.top}px;right:{noticeAt.right}px;--b-new-arrow:{noticeAt.arrow}px" role="status">
+    <div class="b-new" style="top:{noticeAt.top}px;right:{noticeAt.right}px;--b-new-arrow:{noticeAt.arrow}px">
       <button type="button" class="b-new-go" on:click={openSettings}>New in Aa: Level columns</button>
-      <button type="button" class="b-new-x" aria-label="Dismiss" on:click={dismissLevelNotice}>✕</button>
+      <button type="button" class="b-new-x" aria-label="Dismiss" on:click={closeLevelNotice}>✕</button>
     </div>
   {/if}
   {#if settingsOpen}

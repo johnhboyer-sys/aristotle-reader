@@ -1,0 +1,157 @@
+diff --git a/shared/__tests__/components.test.ts b/shared/__tests__/components.test.ts
+index bfbbf43d14..a2a831518a 100644
+--- a/shared/__tests__/components.test.ts
++++ b/shared/__tests__/components.test.ts
+@@ -1230,6 +1230,7 @@ describe('Reader level columns', () => {
+   afterEach(() => {
+     vi.unstubAllGlobals();
+     localStorage.removeItem('reader-level');
++    localStorage.removeItem('reader-level-notice');
+   });
+ 
+   async function mountLevelReader(fetches = true, b = true) {
+@@ -1354,6 +1355,46 @@ describe('Reader level columns', () => {
+     expect(document.head.querySelector('style[id^="reader-level-"]')).toBeNull();
+   });
+ 
++  // The notice under Aa, for a month after Level columns shipped.
++  async function mountForNotice() {
++    const { fetchLevel } = await import('../lib/data');
++    vi.mocked(fetchLevel).mockReset().mockImplementation(async () => null).mockResolvedValueOnce({
++      v: 1, t: { third: { src: 'haiku', a: [['1094a', '1', 0, '1', 2, 'virtue']] } },
++    });
++    const reader = render(Reader, { props: { work: 'EN', bookData: fixtureBook, b: true } });
++    await vi.waitFor(() => expect(fetchLevel).toHaveBeenCalledExactlyOnceWith('EN', 1));
++    return reader;
++  }
++
++  it('shows the notice under Aa until it is dismissed, and not again', async () => {
++    const first = await mountForNotice();
++    const notice = await screen.findByRole('status');
++    expect(notice).toHaveTextContent('New in Aa: Level columns');
++    await fireEvent.click(screen.getByRole('button', { name: 'Dismiss' }));
++    await vi.waitFor(() => expect(first.container.querySelector('.b-new')).toBeNull());
++    expect(localStorage.getItem('reader-level-notice')).toBe('1');
++    first.unmount();
++    const second = await mountForNotice();
++    await new Promise(r => setTimeout(r, 50));
++    expect(second.container.querySelector('.b-new')).toBeNull();
++  });
++
++  it('opens Aa from the notice, which then stays gone', async () => {
++    const { container } = await mountForNotice();
++    await fireEvent.click(await screen.findByRole('button', { name: 'New in Aa: Level columns' }));
++    expect(await screen.findByRole('checkbox', { name: 'Level columns' })).toBeInTheDocument();
++    expect(container.querySelector('.b-new')).toBeNull();
++    expect(localStorage.getItem('reader-level-notice')).toBe('1');
++  });
++
++  it('shows no notice from 6 January 2027', async () => {
++    vi.spyOn(Date, 'now').mockReturnValue(Date.UTC(2027, 0, 6));
++    const { container } = await mountForNotice();
++    await new Promise(r => setTimeout(r, 50));
++    expect(container.querySelector('.b-new')).toBeNull();
++    vi.mocked(Date.now).mockRestore();
++  });
++
+   it('shows the meeting-line carets in level mode in Both view only', async () => {
+     vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+       if (this.matches('.greek-col, .greek-col > .lc-content')) return new DOMRect(80, 0, 400, 900);
+diff --git a/shared/components/Reader.svelte b/shared/components/Reader.svelte
+index efc04771bd..7c69352d9c 100644
+--- a/shared/components/Reader.svelte
++++ b/shared/components/Reader.svelte
+@@ -635,14 +635,14 @@
+       if (v === 'greek' || v === 'both' || v === 'english') { setView(v); return; }
+       if (t?.closest('[data-reader-picker]')) { togglePicker(); return; }
+       // A click outside an open menu (and outside its own button) closes it.
+-      if (t?.closest('.b-menu, [data-aa]')) return;
++      if (t?.closest('.b-menu, .b-new, [data-aa]')) return;
+       if (pickerOpen) pickerOpen = false;
+       if (settingsOpen) closeSettings();
+     };
+     const onClose = () => { pickerOpen = false; };
+-    const onResize = () => { vw = window.innerWidth; updateChapterContext(); if (pickerOpen) placeMenu('[data-reader-picker]'); if (settingsOpen) placeMenu('[data-aa]'); };
++    const onResize = () => { vw = window.innerWidth; updateChapterContext(); if (pickerOpen) placeMenu('[data-reader-picker]'); if (settingsOpen) placeMenu('[data-aa]'); if (showLevelNotice) placeNotice(); };
+     document.addEventListener('click', onClick);
+-    const onVisibility = () => { updateChapterContext(); if (spyArmed) setupScrollSpy(); };
++    const onVisibility = () => { headAway = !!document.querySelector('.b-rh.b-rh-away'); updateChapterContext(); if (spyArmed) setupScrollSpy(); };
+     window.addEventListener('reader-head-visibility', onVisibility);
+     window.addEventListener('close-settings', onClose);
+     window.addEventListener('resize', onResize);
+@@ -866,11 +866,33 @@
+   $: lhGreek = (LH_GREEK_BASE * lhScale).toFixed(3);
+   $: lhEng   = (LH_ENG_BASE   * lhScale).toFixed(3);
+ 
++  // A notice under Aa about Level columns, for a month after it shipped (John, 2026-12-06): until the reader
++  // dismisses it or opens Aa, wherever the setting applies and the bar is in view.
++  const LEVEL_NOTICE_KEY = 'reader-level-notice';
++  const LEVEL_NOTICE_END = Date.UTC(2027, 0, 6);
++  let levelNoticeSeen = true;  // until onMount has read the storage
++  let headAway = false;
++  let noticeAt = { top: 68, right: 12, arrow: 14 };
++  $: showLevelNotice = b && !levelNoticeSeen && !settingsOpen && !headAway && view === 'both' && !!levelAnchors?.length;
++  $: if (showLevelNotice) placeNotice();
++  function placeNotice() {
++    const btn = document.querySelector('[data-aa]')?.getBoundingClientRect();
++    if (!btn) return;
++    const right = Math.max(12, Math.round(window.innerWidth - btn.right));
++    // The arrow points at the button's middle.
++    noticeAt = { top: Math.round(btn.bottom + 10), right, arrow: Math.round(window.innerWidth - right - (btn.left + btn.width / 2) - 7) };
++  }
++  function dismissLevelNotice() {
++    levelNoticeSeen = true;
++    try { localStorage.setItem(LEVEL_NOTICE_KEY, '1'); } catch {}
++  }
++
+   function closeSettings() {
+     settingsOpen = false;
+     window.dispatchEvent(new CustomEvent('settings-state', { detail: { open: false } }));
+   }
+   function openSettings() {
++    if (showLevelNotice) dismissLevelNotice();
+     if (b) { vw = window.innerWidth; placeMenu('[data-aa]'); pickerOpen = false; }
+     settingsOpen = true;
+     window.dispatchEvent(new CustomEvent('settings-state', { detail: { open: true } }));
+@@ -1733,6 +1755,9 @@
+     const savedColw = (() => { try { return localStorage.getItem(COLW_KEY); } catch { return null; } })();
+     if (savedColw) { const v = parseFloat(savedColw); if (!isNaN(v)) colScale = v; }
+     const savedCite = (() => { try { return localStorage.getItem(CITE_KEY); } catch { return null; } })();
++    // Storage that cannot be read would show the notice on every visit: then it stays hidden.
++    levelNoticeSeen = Date.now() >= LEVEL_NOTICE_END
++      || (() => { try { return localStorage.getItem(LEVEL_NOTICE_KEY) === '1'; } catch { return true; } })();
+     if (savedCite !== null) citeCopy = savedCite === 'true';
+     try { const saved = localStorage.getItem(LEVEL_KEY); levelEnabled = saved === null ? levelDefault() : saved !== '0'; } catch { levelEnabled = levelDefault(); }
+     try { motionQuery = matchMedia('(prefers-reduced-motion: reduce)'); motionQuery.addEventListener?.('change', onMotionChange); } catch {}
+@@ -2565,6 +2590,12 @@
+       {@render transList()}
+     </div>
+   {/if}
++  {#if showLevelNotice}
++    <div class="b-new" style="top:{noticeAt.top}px;right:{noticeAt.right}px;--b-new-arrow:{noticeAt.arrow}px" role="status">
++      <button type="button" class="b-new-go" on:click={openSettings}>New in Aa: Level columns</button>
++      <button type="button" class="b-new-x" aria-label="Dismiss" on:click={dismissLevelNotice}>✕</button>
++    </div>
++  {/if}
+   {#if settingsOpen}
+     <div class="b-menu b-aa" style={vw <= 700 ? `top:${menuAt.top}px;left:12px;right:12px` : `top:${menuAt.top}px;right:${menuAt.right}px`} role="group" aria-label="Text and view settings">
+       <div class="b-seg wide" role="group" aria-label="Reading view">
+diff --git a/shared/styles/b.css b/shared/styles/b.css
+index 7973ebf948..9b85d5d2c0 100644
+--- a/shared/styles/b.css
++++ b/shared/styles/b.css
+@@ -208,6 +208,14 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
+ /* Menus under the head: the Book menu, Aa and the translations. */
+ .dir-b .b-menu { position: fixed; z-index: 40; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); box-shadow: 0 14px 40px rgba(0,0,0,.16); padding: 14px; min-width: 260px; max-height: calc(100vh - var(--head-h) - 24px); overflow-y: auto; font-family: var(--sans); }
+ .dir-b .b-bkm .b-menu { top: calc(var(--head-h) + 8px); left: var(--bkm-left, 24px); }
++/* The notice under Aa (Level columns, December 2026): a menu's paper and rule, with an arrow up to the button. */
++.dir-b .b-new { position: fixed; z-index: 39; display: flex; align-items: center; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); box-shadow: 0 14px 40px rgba(0,0,0,.16); font: 500 14.5px/1.2 var(--sans); }
++.dir-b .b-new::before { content: ""; position: absolute; top: -7px; right: var(--b-new-arrow, 14px); width: 12px; height: 12px; background: var(--paper); border-left: 1px solid var(--ink); border-top: 1px solid var(--ink); transform: rotate(45deg); }
++.dir-b .b-new button { min-height: 44px; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
++.dir-b .b-new-go { padding: 0 4px 0 14px; text-align: left; }
++.dir-b .b-new-go:hover, .dir-b .b-new-x:hover { color: var(--red-ink); }
++.dir-b .b-new-x { min-width: 44px; }
++@media print { .dir-b .b-new { display: none; } }
+ .dir-b .b-bkm:not([open]) .b-menu { display: none; }
+ .dir-b .b-bm { list-style: none; margin: 0; padding: 0; }
+ .dir-b .b-bm a { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 40px; padding: 0 8px; color: var(--ink); font-size: 15.5px; font-weight: 500; }

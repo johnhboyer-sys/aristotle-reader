@@ -1368,8 +1368,7 @@ describe('Reader level columns', () => {
 
   it('shows the notice under Aa until it is dismissed, and not again', async () => {
     const first = await mountForNotice();
-    const notice = await screen.findByRole('status');
-    expect(notice).toHaveTextContent('New in Aa: Level columns');
+    expect(await screen.findByRole('button', { name: 'New in Aa: Level columns' })).toBeInTheDocument();
     await fireEvent.click(screen.getByRole('button', { name: 'Dismiss' }));
     await vi.waitFor(() => expect(first.container.querySelector('.b-new')).toBeNull());
     expect(localStorage.getItem('reader-level-notice')).toBe('1');
@@ -1393,6 +1392,45 @@ describe('Reader level columns', () => {
     await new Promise(r => setTimeout(r, 50));
     expect(container.querySelector('.b-new')).toBeNull();
     vi.mocked(Date.now).mockRestore();
+  });
+
+  // The shell's head, with Aa, as the page draws it before the reader mounts.
+  function headWithAa(away: boolean) {
+    const head = document.createElement('header');
+    head.className = away ? 'b-rh b-rh-away' : 'b-rh';
+    head.innerHTML = '<button type="button" data-aa>Aa</button>';
+    document.body.prepend(head);
+    let aa = new DOMRect(1100, away ? -44 : 8, 44, 44);
+    const rect = vi.spyOn(HTMLElement.prototype, 'getBoundingClientRect').mockImplementation(function (this: HTMLElement) {
+      return this.matches('[data-aa]') ? aa : new DOMRect();
+    });
+    return { head, moveAa: (r: DOMRect) => { aa = r; }, done: () => { rect.mockRestore(); head.remove(); } };
+  }
+
+  it('waits for a bar the shell hid before the reader mounted, and places the notice once it has slid back', async () => {
+    const { head, moveAa, done } = headWithAa(true);
+    const { container } = await mountForNotice();
+    await new Promise(r => setTimeout(r, 50));
+    expect(container.querySelector('.b-new')).toBeNull();
+    // The bar starts back down: the button is still above the window when the reader hears of it.
+    head.classList.remove('b-rh-away');
+    window.dispatchEvent(new CustomEvent('reader-head-visibility'));
+    await vi.waitFor(() => expect(container.querySelector('.b-new')).not.toBeNull());
+    moveAa(new DOMRect(1100, 8, 44, 44));
+    head.dispatchEvent(new Event('transitionend'));
+    await vi.waitFor(() => expect(container.querySelector<HTMLElement>('.b-new')!.style.top).toBe('62px'));
+    expect(container.querySelector<HTMLElement>('.b-new')!.style.right).toBe('12px');
+    done();
+  });
+
+  it('gives focus to Aa when the notice is dismissed', async () => {
+    const { done } = headWithAa(false);
+    await mountForNotice();
+    const dismiss = await screen.findByRole('button', { name: 'Dismiss' });
+    dismiss.focus();
+    await fireEvent.click(dismiss);
+    expect(document.activeElement).toBe(document.querySelector('[data-aa]'));
+    done();
   });
 
   it('shows the meeting-line carets in level mode in Both view only', async () => {
