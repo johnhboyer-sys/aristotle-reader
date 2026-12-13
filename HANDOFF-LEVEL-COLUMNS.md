@@ -185,6 +185,12 @@ nothing changes (the no-flag trace is knot for knot the same).
   column's height is not seen. Its two real bugs are fixed (a dropped tick in a joined chapter, a cited line under
   the controls).
 
+- **One-line gaps on live (John, 12-11): measured, not changed.** Record:
+  `docs/level-columns/HANDOFF-2026-12-12-one-line-gaps.md`. Categories, WebKit 402x714: 41 of 244 pairs held, 20 of
+  them 20-31 px off, nearly all lone. The English numbers are not the cause (line start would move only 3 of the 20).
+  No setting of stop-and-wait closes them without three to four times the direction changes; the glide (6 held) is
+  the other way. John's pick between them is the test sheet's last card.
+
 ## Next steps
 
 1. John keeps refining. Read his taps on the test sheet (its last card picks the design). If he picks the glide,
