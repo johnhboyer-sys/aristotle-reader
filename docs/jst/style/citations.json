@@ -1,0 +1,3145 @@
+{
+ "abbreviations": {
+  "q.": {
+   "expansion": "quaestio",
+   "numeric": true,
+   "vn_count": {
+    "body": 853,
+    "note": 96
+   },
+   "print_count": {
+    "kraken": 943,
+    "opus": 946,
+    "cal": 935
+   },
+   "variants": {},
+   "vn_total": 949
+  },
+  "art.": {
+   "expansion": "articulus",
+   "numeric": true,
+   "vn_count": {
+    "body": 824,
+    "note": 122
+   },
+   "print_count": {
+    "kraken": 944,
+    "opus": 942,
+    "cal": 929
+   },
+   "variants": {},
+   "vn_total": 946
+  },
+  "cap.": {
+   "expansion": "caput",
+   "numeric": true,
+   "vn_count": {
+    "body": 450,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 449,
+    "opus": 449,
+    "cal": 446
+   },
+   "variants": {},
+   "vn_total": 451
+  },
+  "c.": {
+   "expansion": "caput (Reiser's notes); after 'art. N.' corpus articuli",
+   "numeric": true,
+   "vn_count": {
+    "body": 5,
+    "note": 391
+   },
+   "print_count": {
+    "kraken": 382,
+    "opus": 405,
+    "cal": 366
+   },
+   "variants": {},
+   "vn_total": 396
+  },
+  "lect.": {
+   "expansion": "lectio",
+   "numeric": true,
+   "vn_count": {
+    "body": 401,
+    "note": 37
+   },
+   "print_count": {
+    "kraken": 437,
+    "opus": 440,
+    "cal": 433
+   },
+   "variants": {},
+   "vn_total": 438
+  },
+  "dist.": {
+   "expansion": "distinctio",
+   "numeric": true,
+   "vn_count": {
+    "body": 136,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 136,
+    "opus": 135,
+    "cal": 133
+   },
+   "variants": {},
+   "vn_total": 137
+  },
+  "disp.": {
+   "expansion": "disputatio",
+   "numeric": true,
+   "vn_count": {
+    "body": 93,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 93,
+    "opus": 93,
+    "cal": 93
+   },
+   "variants": {},
+   "vn_total": 93
+  },
+  "quaest.": {
+   "expansion": "quaestio",
+   "numeric": false,
+   "vn_count": {
+    "body": 104,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 104,
+    "opus": 105,
+    "cal": 104
+   },
+   "variants": {},
+   "vn_total": 105
+  },
+  "tract.": {
+   "expansion": "tractatus",
+   "numeric": true,
+   "vn_count": {
+    "body": 50,
+    "note": 11
+   },
+   "print_count": {
+    "kraken": 60,
+    "opus": 60,
+    "cal": 59
+   },
+   "variants": {},
+   "vn_total": 61
+  },
+  "tr.": {
+   "expansion": "tractatus",
+   "numeric": true,
+   "vn_count": {
+    "body": 2,
+    "note": 18
+   },
+   "print_count": {
+    "kraken": 20,
+    "opus": 21,
+    "cal": 20
+   },
+   "variants": {},
+   "vn_total": 20
+  },
+  "sect.": {
+   "expansion": "sectio",
+   "numeric": true,
+   "vn_count": {
+    "body": 27,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 27,
+    "opus": 27,
+    "cal": 26
+   },
+   "variants": {},
+   "vn_total": 27
+  },
+  "n.": {
+   "expansion": "numerus (paragraph or page note number)",
+   "numeric": true,
+   "vn_count": {
+    "body": 13,
+    "note": 200
+   },
+   "print_count": {
+    "kraken": 210,
+    "opus": 212,
+    "cal": 207
+   },
+   "variants": {},
+   "vn_total": 213
+  },
+  "dub.": {
+   "expansion": "dubium",
+   "numeric": true,
+   "vn_count": {
+    "body": 16,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 16,
+    "opus": 16,
+    "cal": 16
+   },
+   "variants": {},
+   "vn_total": 16
+  },
+  "lib.": {
+   "expansion": "liber",
+   "numeric": true,
+   "vn_count": {
+    "body": 31,
+    "note": 27
+   },
+   "print_count": {
+    "kraken": 58,
+    "opus": 57,
+    "cal": 55
+   },
+   "variants": {},
+   "vn_total": 58
+  },
+  "libr.": {
+   "expansion": "liber / libro",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 11
+   },
+   "print_count": {
+    "kraken": 11,
+    "opus": 11,
+    "cal": 11
+   },
+   "variants": {},
+   "vn_total": 11
+  },
+  "p.": {
+   "expansion": "pars (after a number: '1. p.'); pagina (before one: 'p. 89')",
+   "numeric": false,
+   "vn_count": {
+    "body": 275,
+    "note": 58
+   },
+   "print_count": {
+    "kraken": 334,
+    "opus": 336,
+    "cal": 335
+   },
+   "variants": {},
+   "vn_total": 333
+  },
+  "opusc.": {
+   "expansion": "opusculum",
+   "numeric": true,
+   "vn_count": {
+    "body": 149,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 151,
+    "opus": 151,
+    "cal": 151
+   },
+   "variants": {
+    "opus.": [
+     "t1-p0837-R-33",
+     "t1-p0843-R-32"
+    ]
+   },
+   "vn_total": 149
+  },
+  "quaestiunc.": {
+   "expansion": "quaestiuncula",
+   "numeric": true,
+   "vn_count": {
+    "body": 25,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 26,
+    "opus": 26,
+    "cal": 26
+   },
+   "variants": {},
+   "vn_total": 26
+  },
+  "prooem.": {
+   "expansion": "prooemium",
+   "numeric": false,
+   "vn_count": {
+    "body": 9,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 9,
+    "opus": 2,
+    "cal": 0
+   },
+   "variants": {},
+   "vn_total": 9
+  },
+  "argum.": {
+   "expansion": "argumentum",
+   "numeric": false,
+   "vn_count": {
+    "body": 4,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 4,
+    "opus": 4,
+    "cal": 4
+   },
+   "variants": {},
+   "vn_total": 4
+  },
+  "solut.": {
+   "expansion": "solutio",
+   "numeric": false,
+   "vn_count": {
+    "body": 3,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 3,
+    "opus": 3,
+    "cal": 3
+   },
+   "variants": {},
+   "vn_total": 3
+  },
+  "ult.": {
+   "expansion": "ultimus",
+   "numeric": false,
+   "vn_count": {
+    "body": 31,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 33,
+    "opus": 33,
+    "cal": 32
+   },
+   "variants": {},
+   "vn_total": 32
+  },
+  "praec.": {
+   "expansion": "praecedens",
+   "numeric": false,
+   "vn_count": {
+    "body": 64,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 63,
+    "opus": 64,
+    "cal": 63
+   },
+   "variants": {},
+   "vn_total": 65
+  },
+  "seq.": {
+   "expansion": "sequens",
+   "numeric": false,
+   "vn_count": {
+    "body": 62,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 61,
+    "opus": 62,
+    "cal": 58
+   },
+   "variants": {},
+   "vn_total": 63
+  },
+  "seqq.": {
+   "expansion": "sequentes",
+   "numeric": false,
+   "vn_count": {
+    "body": 1,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 1,
+    "opus": 1,
+    "cal": 1
+   },
+   "variants": {},
+   "vn_total": 1
+  },
+  "sq.": {
+   "expansion": "sequens (Reiser)",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 15
+   },
+   "print_count": {
+    "kraken": 15,
+    "opus": 16,
+    "cal": 14
+   },
+   "variants": {},
+   "vn_total": 15
+  },
+  "cit.": {
+   "expansion": "citatus",
+   "numeric": false,
+   "vn_count": {
+    "body": 100,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 101,
+    "opus": 101,
+    "cal": 101
+   },
+   "variants": {},
+   "vn_total": 100
+  },
+  "ibid.": {
+   "expansion": "ibidem",
+   "numeric": false,
+   "vn_count": {
+    "body": 5,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 6,
+    "opus": 6,
+    "cal": 6
+   },
+   "variants": {},
+   "vn_total": 6
+  },
+  "l. c.": {
+   "expansion": "loco citato",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 88
+   },
+   "print_count": {
+    "kraken": 52,
+    "opus": 134,
+    "cal": 21
+   },
+   "variants": {},
+   "vn_total": 88
+  },
+  "cf.": {
+   "expansion": "confer",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 13
+   },
+   "print_count": {
+    "kraken": 13,
+    "opus": 13,
+    "cal": 13
+   },
+   "variants": {},
+   "vn_total": 13
+  },
+  "Cf.": {
+   "expansion": "confer",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 6
+   },
+   "print_count": {
+    "kraken": 4,
+    "opus": 7,
+    "cal": 3
+   },
+   "variants": {},
+   "vn_total": 6
+  },
+  "v. g.": {
+   "expansion": "verbi gratia",
+   "numeric": false,
+   "vn_count": {
+    "body": 208,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 207,
+    "opus": 208,
+    "cal": 194
+   },
+   "variants": {},
+   "vn_total": 209
+  },
+  "V. g.": {
+   "expansion": "verbi gratia",
+   "numeric": false,
+   "vn_count": {
+    "body": 36,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 36,
+    "opus": 36,
+    "cal": 41
+   },
+   "variants": {},
+   "vn_total": 36
+  },
+  "i. e.": {
+   "expansion": "id est",
+   "numeric": false,
+   "vn_count": {
+    "body": 6,
+    "note": 2
+   },
+   "print_count": {
+    "kraken": 6,
+    "opus": 8,
+    "cal": 6
+   },
+   "variants": {},
+   "vn_total": 8
+  },
+  "etc.": {
+   "expansion": "et cetera",
+   "numeric": false,
+   "vn_count": {
+    "body": 323,
+    "note": 6
+   },
+   "print_count": {
+    "kraken": 324,
+    "opus": 332,
+    "cal": 316
+   },
+   "variants": {},
+   "vn_total": 329
+  },
+  "D.": {
+   "expansion": "Divus (D. Thomas)",
+   "numeric": false,
+   "vn_count": {
+    "body": 821,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 823,
+    "opus": 820,
+    "cal": 810
+   },
+   "variants": {},
+   "vn_total": 822
+  },
+  "S.": {
+   "expansion": "Sanctus (S. Thomas, S. Doctor)",
+   "numeric": false,
+   "vn_count": {
+    "body": 379,
+    "note": 26
+   },
+   "print_count": {
+    "kraken": 456,
+    "opus": 461,
+    "cal": 443
+   },
+   "variants": {},
+   "vn_total": 405
+  },
+  "P.": {
+   "expansion": "Pater (P. Suarez)",
+   "numeric": false,
+   "vn_count": {
+    "body": 31,
+    "note": 10
+   },
+   "print_count": {
+    "kraken": 43,
+    "opus": 44,
+    "cal": 43
+   },
+   "variants": {},
+   "vn_total": 41
+  },
+  "Mag.": {
+   "expansion": "Magister (Mag. Soto)",
+   "numeric": false,
+   "vn_count": {
+    "body": 39,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 39,
+    "opus": 39,
+    "cal": 38
+   },
+   "variants": {},
+   "vn_total": 39
+  },
+  "Thom.": {
+   "expansion": "Thomas",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 24
+   },
+   "print_count": {
+    "kraken": 24,
+    "opus": 29,
+    "cal": 24
+   },
+   "variants": {
+    "Thomae.": [
+     "t1-p0634-R-04"
+    ]
+   },
+   "vn_total": 24
+  },
+  "Arist.": {
+   "expansion": "Aristoteles / Aristotelis",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 62
+   },
+   "print_count": {
+    "kraken": 60,
+    "opus": 64,
+    "cal": 61
+   },
+   "variants": {},
+   "vn_total": 62
+  },
+  "Metaph.": {
+   "expansion": "Metaphysica",
+   "numeric": false,
+   "vn_count": {
+    "body": 258,
+    "note": 9
+   },
+   "print_count": {
+    "kraken": 269,
+    "opus": 269,
+    "cal": 259
+   },
+   "variants": {},
+   "vn_total": 267
+  },
+  "Periherm.": {
+   "expansion": "Perihermeneias",
+   "numeric": false,
+   "vn_count": {
+    "body": 104,
+    "note": 14
+   },
+   "print_count": {
+    "kraken": 114,
+    "opus": 117,
+    "cal": 116
+   },
+   "variants": {},
+   "vn_total": 118
+  },
+  "Poster.": {
+   "expansion": "Posteriora (Analytica)",
+   "numeric": false,
+   "vn_count": {
+    "body": 86,
+    "note": 3
+   },
+   "print_count": {
+    "kraken": 89,
+    "opus": 89,
+    "cal": 88
+   },
+   "variants": {},
+   "vn_total": 89
+  },
+  "Phys.": {
+   "expansion": "Physica",
+   "numeric": false,
+   "vn_count": {
+    "body": 58,
+    "note": 3
+   },
+   "print_count": {
+    "kraken": 61,
+    "opus": 60,
+    "cal": 58
+   },
+   "variants": {},
+   "vn_total": 61
+  },
+  "Ethic.": {
+   "expansion": "Ethica",
+   "numeric": false,
+   "vn_count": {
+    "body": 19,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 19,
+    "opus": 19,
+    "cal": 19
+   },
+   "variants": {},
+   "vn_total": 19
+  },
+  "Topic.": {
+   "expansion": "Topica",
+   "numeric": false,
+   "vn_count": {
+    "body": 8,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 8,
+    "opus": 8,
+    "cal": 8
+   },
+   "variants": {},
+   "vn_total": 8
+  },
+  "Categ.": {
+   "expansion": "Categoriae",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 32
+   },
+   "print_count": {
+    "kraken": 31,
+    "opus": 32,
+    "cal": 32
+   },
+   "variants": {},
+   "vn_total": 32
+  },
+  "Rhet.": {
+   "expansion": "Rhetorica",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 1,
+    "opus": 1,
+    "cal": 1
+   },
+   "variants": {},
+   "vn_total": 1
+  },
+  "Anal. pr.": {
+   "expansion": "Analytica priora",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 3
+   },
+   "print_count": {
+    "kraken": 3,
+    "opus": 3,
+    "cal": 3
+   },
+   "variants": {},
+   "vn_total": 3
+  },
+  "Gent.": {
+   "expansion": "(Contra) Gentiles",
+   "numeric": false,
+   "vn_count": {
+    "body": 45,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 45,
+    "opus": 45,
+    "cal": 41
+   },
+   "variants": {},
+   "vn_total": 45
+  },
+  "Quodlib.": {
+   "expansion": "Quodlibetum",
+   "numeric": true,
+   "vn_count": {
+    "body": 21,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 21,
+    "opus": 21,
+    "cal": 19
+   },
+   "variants": {},
+   "vn_total": 21
+  },
+  "Sentent.": {
+   "expansion": "Sententiae",
+   "numeric": false,
+   "vn_count": {
+    "body": 16,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 15,
+    "opus": 16,
+    "cal": 15
+   },
+   "variants": {},
+   "vn_total": 16
+  },
+  "Summul.": {
+   "expansion": "Summulae",
+   "numeric": false,
+   "vn_count": {
+    "body": 24,
+    "note": 6
+   },
+   "print_count": {
+    "kraken": 30,
+    "opus": 30,
+    "cal": 30
+   },
+   "variants": {},
+   "vn_total": 30
+  },
+  "Univers.": {
+   "expansion": "(de) Universalibus",
+   "numeric": false,
+   "vn_count": {
+    "body": 16,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 16,
+    "opus": 16,
+    "cal": 16
+   },
+   "variants": {},
+   "vn_total": 16
+  },
+  "Conimbric.": {
+   "expansion": "Conimbricenses",
+   "numeric": false,
+   "vn_count": {
+    "body": 22,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 22,
+    "opus": 22,
+    "cal": 22
+   },
+   "variants": {},
+   "vn_total": 22
+  },
+  "Carmel.": {
+   "expansion": "(Cursus) Carmelitanus",
+   "numeric": false,
+   "vn_count": {
+    "body": 19,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 19,
+    "opus": 19,
+    "cal": 19
+   },
+   "variants": {},
+   "vn_total": 19
+  },
+  "Spirit. creat.": {
+   "expansion": "(de) Spiritualibus creaturis",
+   "numeric": false,
+   "vn_count": {
+    "body": 10,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 10,
+    "opus": 10,
+    "cal": 10
+   },
+   "variants": {},
+   "vn_total": 10
+  },
+  "Porphyr.": {
+   "expansion": "Porphyrius",
+   "numeric": false,
+   "vn_count": {
+    "body": 5,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 5,
+    "opus": 5,
+    "cal": 5
+   },
+   "variants": {},
+   "vn_total": 5
+  },
+  "Log.": {
+   "expansion": "Logica",
+   "numeric": false,
+   "vn_count": {
+    "body": 3,
+    "note": 63
+   },
+   "print_count": {
+    "kraken": 64,
+    "opus": 66,
+    "cal": 64
+   },
+   "variants": {},
+   "vn_total": 66
+  },
+  "Phil. nat.": {
+   "expansion": "Philosophia naturalis",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 45
+   },
+   "print_count": {
+    "kraken": 47,
+    "opus": 49,
+    "cal": 48
+   },
+   "variants": {},
+   "vn_total": 45
+  },
+  "tot.": {
+   "expansion": "totius (Summa tot. Log. Arist.)",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 59
+   },
+   "print_count": {
+    "kraken": 58,
+    "opus": 59,
+    "cal": 58
+   },
+   "variants": {},
+   "vn_total": 59
+  },
+  "Generat.": {
+   "expansion": "(de) Generatione",
+   "numeric": false,
+   "vn_count": {
+    "body": 4,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 4,
+    "opus": 4,
+    "cal": 4
+   },
+   "variants": {},
+   "vn_total": 4
+  },
+  "Enuntiat.": {
+   "expansion": "(de) Enuntiatione",
+   "numeric": false,
+   "vn_count": {
+    "body": 10,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 10,
+    "opus": 10,
+    "cal": 10
+   },
+   "variants": {},
+   "vn_total": 10
+  },
+  "tom.": {
+   "expansion": "tomus",
+   "numeric": true,
+   "vn_count": {
+    "body": 5,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 7,
+    "opus": 7,
+    "cal": 7
+   },
+   "variants": {},
+   "vn_total": 5
+  },
+  "pag.": {
+   "expansion": "pagina",
+   "numeric": true,
+   "vn_count": {
+    "body": 5,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 6,
+    "opus": 6,
+    "cal": 6
+   },
+   "variants": {},
+   "vn_total": 6
+  },
+  "sup.": {
+   "expansion": "super",
+   "numeric": false,
+   "vn_count": {
+    "body": 5,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 5,
+    "opus": 5,
+    "cal": 4
+   },
+   "variants": {},
+   "vn_total": 5
+  },
+  "ed.": {
+   "expansion": "editio",
+   "numeric": false,
+   "vn_count": {
+    "body": 1,
+    "note": 8
+   },
+   "print_count": {
+    "kraken": 12,
+    "opus": 12,
+    "cal": 12
+   },
+   "variants": {},
+   "vn_total": 9
+  },
+  "Berol.": {
+   "expansion": "Berolinensis",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 3
+   },
+   "print_count": {
+    "kraken": 3,
+    "opus": 4,
+    "cal": 3
+   },
+   "variants": {},
+   "vn_total": 3
+  },
+  "Parm.": {
+   "expansion": "Parmensis",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 2
+   },
+   "print_count": {
+    "kraken": 3,
+    "opus": 3,
+    "cal": 3
+   },
+   "variants": {},
+   "vn_total": 2
+  },
+  "Leon.": {
+   "expansion": "Leonina",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 1,
+    "opus": 1,
+    "cal": 1
+   },
+   "variants": {},
+   "vn_total": 1
+  },
+  "P. L.": {
+   "expansion": "Patrologia Latina (Migne)",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 10
+   },
+   "print_count": {
+    "kraken": 9,
+    "opus": 11,
+    "cal": 9
+   },
+   "variants": {},
+   "vn_total": 10
+  },
+  "h. l.": {
+   "expansion": "hoc loco",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 5
+   },
+   "print_count": {
+    "kraken": 1,
+    "opus": 7,
+    "cal": 1
+   },
+   "variants": {},
+   "vn_total": 5
+  },
+  "incl.": {
+   "expansion": "inclusive",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 4
+   },
+   "print_count": {
+    "kraken": 4,
+    "opus": 4,
+    "cal": 2
+   },
+   "variants": {},
+   "vn_total": 4
+  },
+  "al.": {
+   "expansion": "alias",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 1,
+    "opus": 1,
+    "cal": 1
+   },
+   "variants": {},
+   "vn_total": 1
+  },
+  "Prooem.": {
+   "expansion": "Prooemium",
+   "numeric": false,
+   "vn_count": {
+    "body": 1,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 2,
+    "opus": 0,
+    "cal": 0
+   },
+   "variants": {},
+   "vn_total": 2
+  },
+  "Hisp.": {
+   "expansion": "Hispanus",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 3
+   },
+   "print_count": {
+    "kraken": 3,
+    "opus": 3,
+    "cal": 2
+   },
+   "variants": {},
+   "vn_total": 3
+  },
+  "concl.": {
+   "expansion": "conclusio",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 1,
+    "opus": 1,
+    "cal": 1
+   },
+   "variants": {},
+   "vn_total": 1
+  },
+  "not.": {
+   "expansion": "notabile (John's own: 'cap. 9. not. 5.')",
+   "numeric": true,
+   "vn_count": {
+    "body": 2,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 2,
+    "opus": 2,
+    "cal": 2
+   },
+   "variants": {
+    "notab.": [
+     "t1-p0235-L-03"
+    ]
+   },
+   "vn_total": 2
+  },
+  "dubit.": {
+   "expansion": "dubitatio",
+   "numeric": true,
+   "vn_count": {
+    "body": 1,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 1,
+    "opus": 1,
+    "cal": 1
+   },
+   "variants": {},
+   "vn_total": 1
+  },
+  "sol.": {
+   "expansion": "solutio",
+   "numeric": true,
+   "vn_count": {
+    "body": 3,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 3,
+    "opus": 3,
+    "cal": 3
+   },
+   "variants": {},
+   "vn_total": 3
+  },
+  "Ps.": {
+   "expansion": "Psalmus",
+   "numeric": true,
+   "vn_count": {
+    "body": 1,
+    "note": 0
+   },
+   "print_count": {
+    "kraken": 1,
+    "opus": 1,
+    "cal": 1
+   },
+   "variants": {},
+   "vn_total": 1
+  },
+  "vol.": {
+   "expansion": "volumen",
+   "numeric": false,
+   "vn_count": {
+    "body": 0,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 3,
+    "opus": 3,
+    "cal": 3
+   },
+   "variants": {},
+   "vn_total": 1
+  },
+  "scil.": {
+   "expansion": "scilicet",
+   "numeric": false,
+   "vn_count": {
+    "body": 2,
+    "note": 1
+   },
+   "print_count": {
+    "kraken": 3,
+    "opus": 3,
+    "cal": 3
+   },
+   "variants": {},
+   "vn_total": 3
+  }
+ },
+ "patterns": [
+  {
+   "name": "Summa theologiae",
+   "layer": "body",
+   "anchor": "\\b[123]\\. [p2]\\. q\\.",
+   "regex": "\\b[123]\\. [p2]\\. q\\. (\\d+)\\.(?:,? (?:cit\\. )?art\\. (?:(\\d+)|ult)\\.)?",
+   "count": 361,
+   "anchors": 361,
+   "print_count": {
+    "kraken": 356,
+    "opus": 363,
+    "cal": 346
+   },
+   "examples": [
+    {
+     "id": "t1-p0065-R-14",
+     "text": "1. p. q. 13. art. 12."
+    },
+    {
+     "id": "t1-p0360-L-11",
+     "text": "1. p. q. 15. art. 1."
+    },
+    {
+     "id": "t1-p0621-L-05",
+     "text": "1. p. q. 28. art. 1."
+    },
+    {
+     "id": "t1-p0747-L-08",
+     "text": "1. p. q. 111. art. 3."
+    }
+   ],
+   "flag_variants": true
+  },
+  {
+   "name": "Sentences",
+   "layer": "body",
+   "anchor": "\\b[1-4]\\. dist\\.",
+   "regex": "\\b[1-4]\\. dist\\. (\\d+)\\.(?: (?:q|quaest)\\. (?:(\\d+)\\.|unica)(?: art\\. (?:(\\d+)|ult)\\.)?)?",
+   "count": 114,
+   "anchors": 114,
+   "print_count": {
+    "kraken": 112,
+    "opus": 112,
+    "cal": 107
+   },
+   "examples": [
+    {
+     "id": "t1-p0071-L-38",
+     "text": "3. dist. 6. q. 1. art. 3."
+    },
+    {
+     "id": "t1-p0471-L-00",
+     "text": "1. dist. 26. q. 1. art. 1."
+    },
+    {
+     "id": "t1-p0598-L-12",
+     "text": "1. dist. 24. q. 1. art. 3."
+    },
+    {
+     "id": "t1-p0734-L-41",
+     "text": "4. dist. 1. q. 1. art. 1."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "disputed question / own question",
+   "layer": "body",
+   "anchor": "\\bq\\. \\d+\\. de [A-Z]",
+   "regex": "\\bq\\. (\\d+)\\. de [A-Z][\\w.]*(?: [a-z][\\w.]*)?,? art\\. (?:(\\d+)|ult)\\.",
+   "count": 107,
+   "anchors": 122,
+   "print_count": {
+    "kraken": 106,
+    "opus": 106,
+    "cal": 99
+   },
+   "examples": [
+    {
+     "id": "t1-p0050-R-42",
+     "text": "q. 1. de Termino, art. 3."
+    },
+    {
+     "id": "t1-p0408-L-04",
+     "text": "q. 3. de Veritate art. 7."
+    },
+    {
+     "id": "t1-p0570-L-06",
+     "text": "q. 1. de Veritate art. 1."
+    },
+    {
+     "id": "t1-p0737-L-07",
+     "text": "q. 8. de Potentia art. 1."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "Contra Gentiles",
+   "layer": "body",
+   "anchor": "\\bContra Gent",
+   "regex": "\\b[1-4]\\. Contra Gent\\. cap\\. (\\d+)\\.",
+   "count": 40,
+   "anchors": 45,
+   "print_count": {
+    "kraken": 41,
+    "opus": 42,
+    "cal": 33
+   },
+   "examples": [
+    {
+     "id": "t1-p0147-L-09",
+     "text": "4. Contra Gent. cap. 11."
+    },
+    {
+     "id": "t1-p0536-L-10",
+     "text": "1. Contra Gent. cap. 34."
+    },
+    {
+     "id": "t1-p0636-R-22",
+     "text": "2. Contra Gent. cap. 12."
+    },
+    {
+     "id": "t1-p0755-R-43",
+     "text": "2. Contra Gent. cap. 49."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "opusculum",
+   "layer": "body",
+   "anchor": "\\bopusc\\.",
+   "regex": "\\bopusc\\. (?:(\\d+)\\.|cit\\.)",
+   "count": 138,
+   "anchors": 149,
+   "print_count": {
+    "kraken": 138,
+    "opus": 139,
+    "cal": 139
+   },
+   "examples": [
+    {
+     "id": "t1-p0050-L-39",
+     "text": "opusc. 48."
+    },
+    {
+     "id": "t1-p0321-L-15",
+     "text": "opusc. 70."
+    },
+    {
+     "id": "t1-p0499-L-42",
+     "text": "opusc. 48."
+    },
+    {
+     "id": "t1-p0645-L-19",
+     "text": "opusc. 2."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "commentary on Aristotle (lectio)",
+   "layer": "body",
+   "anchor": "\\blect\\.",
+   "regex": "\\blect\\. (?:(\\d+)\\.|ult\\.)",
+   "count": 400,
+   "anchors": 401,
+   "print_count": {
+    "kraken": 398,
+    "opus": 403,
+    "cal": 390
+   },
+   "examples": [
+    {
+     "id": "t1-p0047-R-38",
+     "text": "lect. 1."
+    },
+    {
+     "id": "t1-p0252-L-01",
+     "text": "lect. 1."
+    },
+    {
+     "id": "t1-p0417-L-24",
+     "text": "lect. 3."
+    },
+    {
+     "id": "t1-p0607-L-35",
+     "text": "lect. 15."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "Aristotle book + work",
+   "layer": "body",
+   "anchor": "\\b\\d+\\. (?:Periherm|Poster|Phys|Metaph|Ethic|Topic)\\b",
+   "regex": "\\b(\\d+)\\. (?:Periherm|Poster|Phys|Metaph|Ethic|Topic)\\.",
+   "count": 518,
+   "anchors": 518,
+   "print_count": {
+    "kraken": 506,
+    "opus": 517,
+    "cal": 503
+   },
+   "examples": [
+    {
+     "id": "t1-p0047-R-38",
+     "text": "1. Poster."
+    },
+    {
+     "id": "t1-p0275-R-48",
+     "text": "7. Metaph."
+    },
+    {
+     "id": "t1-p0478-R-22",
+     "text": "10. Metaph."
+    },
+    {
+     "id": "t1-p0632-L-22",
+     "text": "47. Metaph."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "own cross-reference q./art.",
+   "layer": "body",
+   "anchor": "\\bq\\. \\d",
+   "regex": "\\bq\\. (\\d+)\\.(?: art\\. (?:(\\d+)|ult)\\.)?",
+   "count": 851,
+   "anchors": 851,
+   "print_count": {
+    "kraken": 845,
+    "opus": 850,
+    "cal": 830
+   },
+   "examples": [
+    {
+     "id": "t1-p0048-R-32",
+     "text": "q. 1."
+    },
+    {
+     "id": "t1-p0353-R-35",
+     "text": "q. 14. art. 9."
+    },
+    {
+     "id": "t1-p0562-R-31",
+     "text": "q. 9."
+    },
+    {
+     "id": "t1-p0732-R-04",
+     "text": "q. 25. art. 3."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "Suarez-type disp./sect.",
+   "layer": "body",
+   "anchor": "\\bdisp\\. \\d+\\. Metaph",
+   "regex": "\\bdisp\\. (\\d+)\\. Metaph\\. sect\\. (\\d+)\\.(?: n\\. (\\d+)\\.)?",
+   "count": 15,
+   "anchors": 16,
+   "print_count": {
+    "kraken": 15,
+    "opus": 15,
+    "cal": 12
+   },
+   "examples": [
+    {
+     "id": "t1-p0371-R-36",
+     "text": "disp. 5. Metaph. sect. 2. n. 9."
+    },
+    {
+     "id": "t1-p0391-L-24",
+     "text": "disp. 6. Metaph. sect. 6. n. 8."
+    },
+    {
+     "id": "t1-p0571-L-48",
+     "text": "disp. 33. Metaph. sect. 2."
+    },
+    {
+     "id": "t1-p0632-L-22",
+     "text": "disp. 47. Metaph. sect. 12. n. 5."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "Vide supra / Ad pag.",
+   "layer": "body",
+   "anchor": "\\b(?:supra|pag\\.) (?:p\\. )?\\d",
+   "regex": "\\b(?:supra p\\.|pag\\.) (\\d+) [ab] (\\d+)\\.",
+   "count": 4,
+   "anchors": 7,
+   "print_count": {
+    "kraken": 2,
+    "opus": 4,
+    "cal": 4
+   },
+   "examples": [
+    {
+     "id": "t1-p0247-R-26",
+     "text": "supra p. 86 a 3."
+    },
+    {
+     "id": "t1-p0250-R-46",
+     "text": "supra p. 89 b 32."
+    },
+    {
+     "id": "t1-p0255-L-29",
+     "text": "pag. 106 b 32."
+    },
+    {
+     "id": "t1-p0276-L-13",
+     "text": "pag. 136 b 13."
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "Parma (Pa)",
+   "layer": "note",
+   "anchor": "\\bPa\\b",
+   "regex": "\\bPa ([IVXLC]+)\\. (\\d+)\\.?(?: ?[ab](?:,? (?:et )?[ab])?)?(?:(?:[-,]| et) ?(\\d+)\\.?(?: ?[ab])?)*(?: sq)?[.)]",
+   "count": 608,
+   "anchors": 611,
+   "print_count": {
+    "kraken": 547,
+    "opus": 594,
+    "cal": 536
+   },
+   "examples": [
+    {
+     "id": "t1-p0050-L-n04",
+     "text": "Pa XVII. 54 a)"
+    },
+    {
+     "id": "t1-p0368-L-n02",
+     "text": "Pa XVI. 329 a)"
+    },
+    {
+     "id": "t1-p0531-L-n00",
+     "text": "Pa IX. 43 b."
+    },
+    {
+     "id": "t1-p0665-L-n01",
+     "text": "Pa XX. 415 a."
+    }
+   ],
+   "flag_variants": true
+  },
+  {
+   "name": "Leonina (Le)",
+   "layer": "note",
+   "anchor": "\\bLe\\b",
+   "regex": "\\bLe ([IVXLC]+)\\. (\\d+)(?:[-–](\\d+)|, (\\d+))*(?:\\. n\\. (\\d+)(?:[-–](\\d+))?(?:\\.? (?:et|sq)\\.? ?(?:(\\d+))?)?)?[.)]",
+   "count": 173,
+   "anchors": 175,
+   "print_count": {
+    "kraken": 167,
+    "opus": 151,
+    "cal": 168
+   },
+   "examples": [
+    {
+     "id": "t1-p0047-L-n00",
+     "text": "Le I. 138. n. 4."
+    },
+    {
+     "id": "t1-p0168-L-n00",
+     "text": "Le I. 77. n. 5."
+    },
+    {
+     "id": "t1-p0272-L-n00",
+     "text": "Le I. 77. n. 5."
+    },
+    {
+     "id": "t1-p0637-L-n00",
+     "text": "Le II. 237. n. 7. et 8."
+    }
+   ],
+   "flag_variants": true
+  },
+  {
+   "name": "Lugdunensis variant (Lu)",
+   "layer": "note",
+   "anchor": "(?:(?<=¶ )|^)Lu\\b",
+   "regex": "(?:(?<=¶ )|^)Lu (?:\\+|—|:|[a-z])",
+   "count": 48,
+   "anchors": 56,
+   "print_count": {
+    "kraken": 42,
+    "opus": 45,
+    "cal": 39
+   },
+   "examples": [
+    {
+     "id": "t1-p0049-L-n00",
+     "text": "Lu +"
+    },
+    {
+     "id": "t1-p0081-R-n00",
+     "text": "Lu +"
+    },
+    {
+     "id": "t1-p0238-L-n00",
+     "text": "Lu +"
+    },
+    {
+     "id": "t1-p0699-L-n00",
+     "text": "Lu +"
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "Bekker (Aristotle)",
+   "layer": "note",
+   "anchor": "\\b\\d{1,4} [ab] \\d",
+   "regex": "\\b(\\d+) [ab] (\\d+)\\b",
+   "count": 259,
+   "anchors": 259,
+   "print_count": {
+    "kraken": 251,
+    "opus": 256,
+    "cal": 248
+   },
+   "examples": [
+    {
+     "id": "t1-p0049-L-n01",
+     "text": "1359 b 10"
+    },
+    {
+     "id": "t1-p0240-L-n00",
+     "text": "81 b 2"
+    },
+    {
+     "id": "t1-p0438-L-n03",
+     "text": "1031 a 19"
+    },
+    {
+     "id": "t1-p0610-L-n00",
+     "text": "220 b 32"
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "Aristotle work + c. + Bekker",
+   "layer": "note",
+   "anchor": "\\bc\\. \\d+\\. \\(\\d",
+   "regex": "\\bc\\. (\\d+)(?:[-–](\\d+))?\\. \\((\\d+) [ab] (\\d+)(?:[-–](\\d+))?\\)",
+   "count": 166,
+   "anchors": 176,
+   "print_count": {
+    "kraken": 151,
+    "opus": 163,
+    "cal": 146
+   },
+   "examples": [
+    {
+     "id": "t1-p0049-L-n01",
+     "text": "c. 4. (1359 b 10)"
+    },
+    {
+     "id": "t1-p0182-L-n01",
+     "text": "c. 10. (93 b 29)"
+    },
+    {
+     "id": "t1-p0361-L-n01",
+     "text": "c. 5. (2 a 14)"
+    },
+    {
+     "id": "t1-p0598-L-n02",
+     "text": "c. 8. (75 b 31)"
+    }
+   ],
+   "flag_variants": true
+  },
+  {
+   "name": "S. Thom. lect. + edition",
+   "layer": "note",
+   "anchor": "\\bS\\. Thom\\.",
+   "regex": "\\bS\\. Thom\\. (?:in h\\. l\\. |(\\d+)\\. \\w+\\. )?lect\\. (\\d+)\\. \\((?:Le|Pa|l\\. c\\.) ",
+   "count": 19,
+   "anchors": 24,
+   "print_count": {
+    "kraken": 15,
+    "opus": 17,
+    "cal": 14
+   },
+   "examples": [
+    {
+     "id": "t1-p0056-L-n02",
+     "text": "S. Thom. 1. Periherm. lect. 4. (Le "
+    },
+    {
+     "id": "t1-p0464-L-n01",
+     "text": "S. Thom. lect. 4. (Le "
+    },
+    {
+     "id": "t1-p0549-L-n05",
+     "text": "S. Thom. lect. 1. (Pa "
+    },
+    {
+     "id": "t1-p0603-L-n00",
+     "text": "S. Thom. lect. 12. (Le "
+    }
+   ],
+   "flag_variants": true
+  },
+  {
+   "name": "loco citato (l. c.)",
+   "layer": "note",
+   "anchor": "\\b[l1I]\\. c\\.",
+   "regex": "\\bl\\. c\\.(?: (\\d+)(?:\\. n\\. (\\d+)| ?[ab])?)?",
+   "count": 88,
+   "anchors": 145,
+   "print_count": {
+    "kraken": 52,
+    "opus": 134,
+    "cal": 21
+   },
+   "examples": [
+    {
+     "id": "t1-p0306-L-n01",
+     "text": "l. c. 391 b"
+    },
+    {
+     "id": "t1-p0484-L-n03",
+     "text": "l. c."
+    },
+    {
+     "id": "t1-p0587-L-n01",
+     "text": "l. c. 68 a"
+    },
+    {
+     "id": "t1-p0670-L-n03",
+     "text": "l. c. 76 b"
+    }
+   ],
+   "flag_variants": false
+  },
+  {
+   "name": "Phil. nat. (own)",
+   "layer": "note",
+   "anchor": "\\bPhil\\. nat\\.",
+   "regex": "\\bPhil\\. nat\\. (\\d+)\\. p\\.(?: q\\. (\\d+)\\.(?: art\\. (\\d+)\\.(?: et (\\d+)\\.)?)?)?",
+   "count": 41,
+   "anchors": 45,
+   "print_count": {
+    "kraken": 40,
+    "opus": 42,
+    "cal": 41
+   },
+   "examples": [
+    {
+     "id": "t1-p0098-L-n00",
+     "text": "Phil. nat. 1. p. q. 21."
+    },
+    {
+     "id": "t1-p0562-L-n00",
+     "text": "Phil. nat. 3. p."
+    },
+    {
+     "id": "t1-p0643-L-n01",
+     "text": "Phil. nat. 1. p. q. 9. art. 5."
+    },
+    {
+     "id": "t1-p0741-L-n00",
+     "text": "Phil. nat. 4. p. q. 11. art. 2."
+    }
+   ],
+   "flag_variants": true
+  },
+  {
+   "name": "Logica (own)",
+   "layer": "note",
+   "anchor": "\\bLog\\. \\d",
+   "regex": "\\bLog\\. (\\d+)\\. p\\.(?: q\\. (\\d+)\\.(?: art\\. (\\d+)\\.)?)?",
+   "count": 5,
+   "anchors": 5,
+   "print_count": {
+    "kraken": 4,
+    "opus": 5,
+    "cal": 4
+   },
+   "examples": [
+    {
+     "id": "t1-p0098-L-n01",
+     "text": "Log. 2. p. q. 10."
+    },
+    {
+     "id": "t1-p0128-L-n00",
+     "text": "Log. 2. p. q. 14. art. 1."
+    },
+    {
+     "id": "t1-p0146-L-n05",
+     "text": "Log. 2. p. q. 21."
+    },
+    {
+     "id": "t1-p0216-L-n00",
+     "text": "Log. 2. p. q. 13. art. 5."
+    }
+   ],
+   "flag_variants": true
+  },
+  {
+   "name": "Summa tot. Log. Arist.",
+   "layer": "note",
+   "anchor": "\\bSumma tot",
+   "regex": "\\bSumma tot\\. Log\\. Arist\\.(?: (?:tr|tract)\\. (\\d+)\\.)?(?: c\\. (\\d+)\\.| Prooem\\.)?(?= \\(| ¶|$)",
+   "count": 56,
+   "anchors": 59,
+   "print_count": {
+    "kraken": 52,
+    "opus": 53,
+    "cal": 52
+   },
+   "examples": [
+    {
+     "id": "t1-p0050-L-n04",
+     "text": "Summa tot. Log. Arist. Prooem."
+    },
+    {
+     "id": "t1-p0244-L-n01",
+     "text": "Summa tot. Log. Arist. tr. 7. c. 6."
+    },
+    {
+     "id": "t1-p0572-L-n00",
+     "text": "Summa tot. Log. Arist. tract. 2. c. 3."
+    },
+    {
+     "id": "t1-p0649-L-n01",
+     "text": "Summa tot. Log. Arist."
+    }
+   ],
+   "flag_variants": true
+  },
+  {
+   "name": "Migne P. L.",
+   "layer": "note",
+   "anchor": "\\bP\\. L\\.",
+   "regex": "\\bP\\. L\\. ([IVXLC]+)\\. (\\d+)",
+   "count": 10,
+   "anchors": 10,
+   "print_count": {
+    "kraken": 6,
+    "opus": 10,
+    "cal": 6
+   },
+   "examples": [
+    {
+     "id": "t1-p0164-L-n03",
+     "text": "P. L. XXXII. 898"
+    },
+    {
+     "id": "t1-p0292-L-n01",
+     "text": "P. L. XIV. 967"
+    },
+    {
+     "id": "t1-p0669-L-n03",
+     "text": "P. L. CLXXXVIII. 1260"
+    },
+    {
+     "id": "t1-p0676-L-n00",
+     "text": "P. L. CLXXXVIII. 1265"
+    }
+   ],
+   "flag_variants": false
+  }
+ ],
+ "slots": {
+  "body": {
+   "q.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 851,
+    "all": {
+     "arabic": 851,
+     "other": 2
+    }
+   },
+   "art.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 759,
+    "all": {
+     "arabic": 759,
+     "word": 26,
+     "other": 33
+    }
+   },
+   "cap.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 320,
+    "all": {
+     "arabic": 320,
+     "other": 122,
+     "word": 7
+    }
+   },
+   "c.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 3
+    }
+   },
+   "lect.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 385,
+    "all": {
+     "arabic": 385,
+     "word": 15,
+     "other": 1
+    }
+   },
+   "dist.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 136,
+    "all": {
+     "arabic": 136
+    }
+   },
+   "disp.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 86,
+    "all": {
+     "arabic": 86,
+     "other": 5,
+     "word": 1
+    }
+   },
+   "tract.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 14,
+    "all": {
+     "other": 36,
+     "arabic": 14
+    }
+   },
+   "tr.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 2,
+    "all": {
+     "arabic": 2
+    }
+   },
+   "sect.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 27,
+    "all": {
+     "arabic": 27
+    }
+   },
+   "n.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 13,
+    "all": {
+     "arabic": 13
+    }
+   },
+   "dub.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 15,
+    "all": {
+     "arabic": 15
+    }
+   },
+   "lib.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 24,
+    "all": {
+     "arabic": 24,
+     "word": 2,
+     "other": 5
+    }
+   },
+   "opusc.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 136,
+    "all": {
+     "arabic": 136,
+     "other": 10,
+     "word": 2
+    }
+   },
+   "quaestiunc.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 25,
+    "all": {
+     "arabic": 25
+    }
+   },
+   "Quodlib.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 18,
+    "all": {
+     "arabic": 18,
+     "other": 2,
+     "word": 1
+    }
+   },
+   "tom.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 4,
+    "all": {
+     "arabic": 4,
+     "other": 1
+    }
+   },
+   "Metaph.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 242,
+     "word": 3
+    }
+   },
+   "Phys.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 54
+    }
+   },
+   "Periherm.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 102
+    }
+   },
+   "Poster.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 84
+    }
+   },
+   "Ethic.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 16
+    }
+   },
+   "Topic.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 8
+    }
+   }
+  },
+  "note": {
+   "q.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 96,
+    "all": {
+     "arabic": 96
+    }
+   },
+   "art.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 119,
+    "all": {
+     "arabic": 119,
+     "other": 2
+    }
+   },
+   "cap.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 1
+    }
+   },
+   "c.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 367,
+    "all": {
+     "arabic": 367,
+     "other": 23
+    }
+   },
+   "lect.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 36,
+    "all": {
+     "arabic": 36,
+     "word": 1
+    }
+   },
+   "dist.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 1,
+    "all": {
+     "arabic": 1
+    }
+   },
+   "tract.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 11,
+    "all": {
+     "arabic": 11
+    }
+   },
+   "tr.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 18,
+    "all": {
+     "arabic": 18
+    }
+   },
+   "n.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 199,
+    "all": {
+     "arabic": 199,
+     "other": 1
+    }
+   },
+   "lib.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 20,
+    "all": {
+     "arabic": 20,
+     "other": 7
+    }
+   },
+   "quaestiunc.": {
+    "format": "arabic",
+    "share": 1.0,
+    "n": 1,
+    "all": {
+     "arabic": 1
+    }
+   },
+   "Pa": {
+    "format": "roman",
+    "share": 1.0,
+    "n": 611,
+    "all": {
+     "roman": 611
+    }
+   },
+   "Le": {
+    "format": "roman",
+    "share": 1.0,
+    "n": 175,
+    "all": {
+     "roman": 175
+    }
+   },
+   "Metaph.": {
+    "format": "roman",
+    "share": 1.0,
+    "n": 5,
+    "all": {
+     "roman": 5,
+     "other": 4
+    }
+   },
+   "Phys.": {
+    "format": "roman",
+    "share": 1.0,
+    "n": 3,
+    "all": {
+     "roman": 3
+    }
+   },
+   "Periherm.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 14
+    }
+   },
+   "Poster.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 3
+    }
+   },
+   "Categ.": {
+    "format": null,
+    "share": 0,
+    "n": 0,
+    "all": {
+     "other": 32
+    }
+   }
+  }
+ },
+ "volumes": {
+  "Le": {
+   "In Periherm.": {
+    "usual": "I",
+    "n_usual": 83,
+    "n": 83,
+    "share": 1.0,
+    "all": {
+     "I": 83
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "In Phys.": {
+    "usual": "II",
+    "n_usual": 21,
+    "n": 21,
+    "share": 1.0,
+    "all": {
+     "II": 21
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "In Poster.": {
+    "usual": "I",
+    "n_usual": 53,
+    "n": 53,
+    "share": 1.0,
+    "all": {
+     "I": 53
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "In de Caelo": {
+    "usual": "III",
+    "n_usual": 3,
+    "n": 3,
+    "share": 1.0,
+    "all": {
+     "III": 3
+    },
+    "varies": false,
+    "minority_ids": {}
+   }
+  },
+  "Pa": {
+   "De Fallaciis": {
+    "usual": "XVI",
+    "n_usual": 2,
+    "n": 2,
+    "share": 1.0,
+    "all": {
+     "XVI": 2
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De Instantibus": {
+    "usual": "XVI",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVI": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De differentia Verbi divini et": {
+    "usual": "XVI",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVI": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De differentia verbi divini et": {
+    "usual": "XVI",
+    "n_usual": 4,
+    "n": 4,
+    "share": 1.0,
+    "all": {
+     "XVI": 4
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De ente et essentia": {
+    "usual": "XVI",
+    "n_usual": 36,
+    "n": 36,
+    "share": 1.0,
+    "all": {
+     "XVI": 36
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De intellectu et intelligibili": {
+    "usual": "XVII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De inventione medii": {
+    "usual": "XVII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De malo": {
+    "usual": "VIII",
+    "n_usual": 4,
+    "n": 4,
+    "share": 1.0,
+    "all": {
+     "VIII": 4
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De natura generis": {
+    "usual": "XVII",
+    "n_usual": 16,
+    "n": 16,
+    "share": 1.0,
+    "all": {
+     "XVII": 16
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De natura loci": {
+    "usual": "XVII",
+    "n_usual": 3,
+    "n": 3,
+    "share": 1.0,
+    "all": {
+     "XVII": 3
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De natura syllogismorum": {
+    "usual": "XVII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De natura verbi intellectus": {
+    "usual": "XVI",
+    "n_usual": 3,
+    "n": 3,
+    "share": 1.0,
+    "all": {
+     "XVI": 3
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De potentia": {
+    "usual": "VIII",
+    "n_usual": 41,
+    "n": 41,
+    "share": 1.0,
+    "all": {
+     "VIII": 41
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De principio individuationis": {
+    "usual": "XVI",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVI": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De quatuor oppositis": {
+    "usual": "XVI",
+    "n_usual": 3,
+    "n": 3,
+    "share": 1.0,
+    "all": {
+     "XVI": 3
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De quatuor oppositis c. 1.": {
+    "usual": "XVI",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVI": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De spirit. creat.": {
+    "usual": "VIII",
+    "n_usual": 11,
+    "n": 11,
+    "share": 1.0,
+    "all": {
+     "VIII": 11
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De unitate intellectus contra Averroistas": {
+    "usual": "XVI",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVI": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De universalibus": {
+    "usual": "XVII",
+    "n_usual": 3,
+    "n": 3,
+    "share": 1.0,
+    "all": {
+     "XVII": 3
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De universalibus II.": {
+    "usual": "XVII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De universalibus, tractatus secundus": {
+    "usual": "XVII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "De veritate": {
+    "usual": "IX",
+    "n_usual": 57,
+    "n": 57,
+    "share": 1.0,
+    "all": {
+     "IX": 57
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "In Boeth. de Trin.": {
+    "usual": "XVII",
+    "n_usual": 16,
+    "n": 17,
+    "share": 0.941,
+    "all": {
+     "XVII": 16,
+     "XXII": 1
+    },
+    "varies": false,
+    "minority_ids": {
+     "XXII": [
+      "t1-p0837-L-n02"
+     ]
+    }
+   },
+   "In Ethic.": {
+    "usual": "XXI",
+    "n_usual": 17,
+    "n": 17,
+    "share": 1.0,
+    "all": {
+     "XXI": 17
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "In Metaph.": {
+    "usual": "XX",
+    "n_usual": 155,
+    "n": 155,
+    "share": 1.0,
+    "all": {
+     "XX": 155
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "In Poster.": {
+    "usual": "XVIII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVIII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "In de Anima": {
+    "usual": "XX",
+    "n_usual": 7,
+    "n": 7,
+    "share": 1.0,
+    "all": {
+     "XX": 7
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "Q. de anima": {
+    "usual": "VIII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "VIII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "Quodlibet": {
+    "usual": "IX",
+    "n_usual": 16,
+    "n": 16,
+    "share": 1.0,
+    "all": {
+     "IX": 16
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "Responsio ad Fr. Ioannem Vercellensem": {
+    "usual": "XVI",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVI": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "Sent. 1": {
+    "usual": "VI",
+    "n_usual": 49,
+    "n": 50,
+    "share": 0.98,
+    "all": {
+     "VI": 49,
+     "XXII": 1
+    },
+    "varies": false,
+    "minority_ids": {
+     "XXII": [
+      "t1-p0549-L-n00"
+     ]
+    }
+   },
+   "Sent. 2": {
+    "usual": "VI",
+    "n_usual": 7,
+    "n": 7,
+    "share": 1.0,
+    "all": {
+     "VI": 7
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "Sent. 3": {
+    "usual": "VII",
+    "n_usual": 16,
+    "n": 16,
+    "share": 1.0,
+    "all": {
+     "VII": 16
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "Sent. 4": {
+    "usual": "VII",
+    "n_usual": 23,
+    "n": 23,
+    "share": 1.0,
+    "all": {
+     "VII": 23
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "Sent. ad Annibaldum": {
+    "usual": "XXII",
+    "n_usual": 13,
+    "n": 15,
+    "share": 0.867,
+    "all": {
+     "XXII": 13,
+     "VI": 1,
+     "VII": 1
+    },
+    "varies": false,
+    "minority_ids": {
+     "VI": [
+      "t1-p0403-L-n00"
+     ],
+     "VII": [
+      "t1-p0471-L-n00"
+     ]
+    }
+   },
+   "Summa tot. Log. Arist.": {
+    "usual": "XVII",
+    "n_usual": 55,
+    "n": 55,
+    "share": 1.0,
+    "all": {
+     "XVII": 55
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "opusc. 2": {
+    "usual": "XVI",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVI": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "opusc. 37": {
+    "usual": "XVI",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVI": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "opusc. 42": {
+    "usual": "XVII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "opusc. 48": {
+    "usual": "XVII",
+    "n_usual": 7,
+    "n": 7,
+    "share": 1.0,
+    "all": {
+     "XVII": 7
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "opusc. 70": {
+    "usual": "XVII",
+    "n_usual": 4,
+    "n": 4,
+    "share": 1.0,
+    "all": {
+     "XVII": 4
+    },
+    "varies": false,
+    "minority_ids": {}
+   },
+   "opusc. 72": {
+    "usual": "XVII",
+    "n_usual": 1,
+    "n": 1,
+    "share": 1.0,
+    "all": {
+     "XVII": 1
+    },
+    "varies": false,
+    "minority_ids": {}
+   }
+  }
+ },
+ "sigla": {
+  "Pa": {
+   "stands_for": "ed. Parmensis operum S. Thomae 1852-1873",
+   "source_line": "t1-p0042-L-07"
+  },
+  "Le": {
+   "stands_for": "ed. Romana Leonina operum S. Thomae 1882 ssq.",
+   "source_line": "t1-p0042-L-04"
+  },
+  "Lu": {
+   "stands_for": "ed. Lugdunensis prior 1663",
+   "source_line": "t1-p0042-L-06"
+  },
+  "Col.": {
+   "stands_for": "ed. Coloniensis 1638",
+   "source_line": "t1-p0042-L-03"
+  },
+  "Migne P. L.": {
+   "stands_for": "Migne, Patrologia Latina (not in Reiser's list)",
+   "source_line": null
+  },
+  "ed. Berol.": {
+   "stands_for": "Bekker's Berlin Aristotle",
+   "source_line": null
+  }
+ },
+ "bekker_ranges": {
+  "APo": [
+   71,
+   100
+  ],
+  "APr": [
+   24,
+   70
+  ],
+  "AthPol": [
+   1,
+   69
+  ],
+  "Aud": [
+   800,
+   804
+  ],
+  "Cael": [
+   268,
+   313
+  ],
+  "Cat": [
+   1,
+   15
+  ],
+  "Col": [
+   791,
+   799
+  ],
+  "DA": [
+   402,
+   435
+  ],
+  "DM": [
+   391,
+   401
+  ],
+  "DivSomn": [
+   462,
+   464
+  ],
+  "EE": [
+   1214,
+   1249
+  ],
+  "EN": [
+   1094,
+   1181
+  ],
+  "GA": [
+   715,
+   789
+  ],
+  "GC": [
+   314,
+   338
+  ],
+  "HA": [
+   486,
+   633
+  ],
+  "IA": [
+   704,
+   714
+  ],
+  "Insomn": [
+   458,
+   462
+  ],
+  "Int": [
+   16,
+   24
+  ],
+  "Isa": [
+   1,
+   22
+  ],
+  "Juv": [
+   467,
+   480
+  ],
+  "Lin": [
+   968,
+   972
+  ],
+  "Long": [
+   464,
+   467
+  ],
+  "MA": [
+   698,
+   704
+  ],
+  "MM": [
+   1181,
+   1213
+  ],
+  "MXG": [
+   974,
+   980
+  ],
+  "Mech": [
+   847,
+   858
+  ],
+  "Mem": [
+   449,
+   453
+  ],
+  "Meta": [
+   980,
+   1093
+  ],
+  "Mete": [
+   338,
+   390
+  ],
+  "Mirab": [
+   830,
+   847
+  ],
+  "Oec": [
+   1343,
+   1353
+  ],
+  "PA": [
+   639,
+   697
+  ],
+  "Phgn": [
+   805,
+   814
+  ],
+  "Phys": [
+   184,
+   267
+  ],
+  "Plant": [
+   815,
+   830
+  ],
+  "Poet": [
+   1447,
+   1462
+  ],
+  "Pol": [
+   1252,
+   1342
+  ],
+  "Prob": [
+   859,
+   967
+  ],
+  "Rhet": [
+   1354,
+   1420
+  ],
+  "RhetAl": [
+   1420,
+   1447
+  ],
+  "SE": [
+   164,
+   184
+  ],
+  "Sens": [
+   436,
+   449
+  ],
+  "Somn": [
+   453,
+   458
+  ],
+  "Spir": [
+   481,
+   486
+  ],
+  "Top": [
+   100,
+   164
+  ],
+  "VV": [
+   1249,
+   1251
+  ],
+  "Vent": [
+   973,
+   973
+  ]
+ },
+ "rare_dotted": {
+  "lect.": 385,
+  "opusc.": 136,
+  "art.": 759,
+  "cap.": 320,
+  "lib.": 24,
+  "dist.": 136,
+  "argum.": 2,
+  "tract.": 14,
+  "quaestiunc.": 25,
+  "tom.": 4,
+  "Quodlib.": 18,
+  "not.": 2,
+  "notab.": 1,
+  "pag.": 5,
+  "disp.": 86,
+  "sect.": 27,
+  "dub.": 15,
+  "dubit.": 1,
+  "tr.": 2,
+  "cit.": 3,
+  "sol.": 1,
+  "quaest.": 3,
+  "CAP.": 14,
+  "corollar.": 1,
+  "Quodlibet.": 2,
+  "Thomae.": 1,
+  "Cor.": 1,
+  "malum.": 1,
+  "aliud.": 1,
+  "inesse.": 1,
+  "subiectum.": 1,
+  "vitia.": 1,
+  "bicubitam.": 1,
+  "vestes.": 1,
+  "digito.": 1,
+  "pedem.": 1,
+  "triticum.": 1,
+  "agrum.": 1,
+  "subiecto.": 1,
+  "absolutas.": 1,
+  "negativas.": 1,
+  "simpliciter.": 2,
+  "partem.": 1,
+  "modalium.": 1,
+  "absolutae.": 1,
+  "necesse.": 1,
+  "complectitur.": 1,
+  "Celarent.": 1,
+  "praemissa.": 2,
+  "Darapti.": 1,
+  "Felapto.": 1,
+  "Disamis.": 1,
+  "Datisi.": 1,
+  "Bocardo.": 1,
+  "concluditur.": 1,
+  "Frisesomorum.": 1,
+  "indefinitam.": 1,
+  "impossibile.": 1,
+  "Conimbric.": 7,
+  "docet.": 1,
+  "IX.": 1,
+  "ep.": 1,
+  "sup.": 1,
+  "Ps.": 1,
+  "opus.": 2
+ },
+ "numbers": {
+  "ordinals_body": {
+   "primo": 451,
+   "secundo": 419,
+   "tertio": 150,
+   "quarto": 60,
+   "quinto": 11,
+   "sexto": 1,
+   "septimo": 0,
+   "octavo": 0,
+   "nono": 0,
+   "decimo": 0,
+   "ultimo": 111
+  },
+  "vn_daggers_body": 1379,
+  "opus_superscripts_body": 1370,
+  "kraken_superscripts_body": 1234,
+  "vn_notes": 1380,
+  "print_note_lines": 1697,
+  "note_lines_with_ours": 1460,
+  "vn_note_tokens_unplaced": 193
+ }
+}
