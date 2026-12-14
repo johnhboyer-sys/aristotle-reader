@@ -347,16 +347,22 @@ def build(a):
 
 CSS = """
 body{margin:0;background:#f6f4ee;color:#1d1c1a;font:16px/1.4 -apple-system,"Helvetica Neue",sans-serif}
-header{position:sticky;top:0;background:#1d1c1a;color:#f6f4ee;padding:.55rem 1rem;z-index:5;font-size:1rem}
+header{position:sticky;top:0;background:#1d1c1a;color:#f6f4ee;padding:.55rem 1rem;z-index:5;font-size:1rem;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header b{font-weight:600}
-.do{margin:1rem;font-size:1.1rem}
+.do{margin:.5rem 1rem;font-size:1.1rem}
+.keys{display:none;margin-left:1.2em;color:#c9c2b0;font-weight:400}
+@media (pointer:fine){.keys{display:inline}}
 footer .next{color:#6b675e}
 main{max-width:1040px;margin:0 auto}
-.row{background:#fff;border:1px solid #d9d4c7;border-left:6px solid #d9d4c7;border-radius:6px;margin:.8rem 1rem;
-  padding:.6rem .9rem .7rem;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+.row{background:#fff;border:1px solid #d9d4c7;border-left:6px solid #d9d4c7;border-radius:6px;margin:.4rem 1rem;
+  padding:.3rem .9rem .35rem;scroll-margin:3.5rem 0 1rem;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
   user-select:none;-webkit-user-select:none;min-height:44px}
-.row:focus-visible{outline:3px solid #0a5d8a}
-.loc{font:12px ui-monospace,Menlo,monospace;color:#6b675e;letter-spacing:.06em;display:flex;gap:.6em;align-items:center;flex-wrap:wrap}
+.row:focus-visible{outline:3px solid #0a5d8a;outline-offset:2px}
+.loc{font:12px ui-monospace,Menlo,monospace;color:#6b675e;letter-spacing:.06em;display:flex;gap:.6em;align-items:center;flex-wrap:nowrap;white-space:nowrap}
+.loc>span{flex:none}
+.loc>.where{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.loc>.why{flex:1 1 0;min-width:0;overflow:hidden;text-overflow:ellipsis}
 .tag{font:600 12px -apple-system,"Helvetica Neue",sans-serif;letter-spacing:.04em;padding:.1em .5em;border-radius:3px}
 .pair{background:#e6f2f8;color:#0a5d8a}
 .mark{display:none;background:#b3261e;color:#fff;font-size:14px;padding:.15em .7em}
@@ -364,13 +370,16 @@ main{max-width:1040px;margin:0 auto}
 .flagged-tag{display:none;background:#b26a00;color:#fff;font-size:14px;padding:.15em .7em}
 .flag{font:600 15px -apple-system,"Helvetica Neue",sans-serif;min-height:44px;min-width:64px;padding:0 .9em;border-radius:6px;
   border:1px solid #c9c2b0;background:#fff;color:#6b675e;cursor:pointer;touch-action:manipulation}
-img.ink{display:block;width:100%;height:auto;margin:.35rem 0 .2rem}
+img.ink{display:block;width:100%;height:auto;margin:.1rem 0 0}
 .la{font-family:Charter,"Iowan Old Style",Georgia,serif;font-size:1.9rem;line-height:1.35;overflow-wrap:anywhere}
 .wl{position:relative;height:1.25em;overflow:visible;white-space:nowrap;font-family:Gelasio,Georgia,serif;font-weight:400}
 .wl span{position:absolute;top:0;transform-origin:0 50%}
 .wl span.hot{background:#ffe066;border-radius:3px}
 .hl{position:absolute;pointer-events:none;background:#ffd60a;mix-blend-mode:multiply;opacity:.55;border-radius:3px;display:none}
-.part{border-top:1px dashed #d9d4c7;margin-top:.5rem;padding-top:.3rem}
+.dw{color:#b3261e;font-weight:600}
+.wl.fitting span.dw{font-weight:400}
+.db{position:absolute;pointer-events:none;border:2px solid #b3261e;border-radius:3px;box-sizing:border-box}
+.part{border-top:1px dashed #d9d4c7;margin-top:.25rem;padding-top:.15rem}
 .part .loc{color:#8a857a}
 .noink{color:#a33}
 .row.wrong{background:#fdecea;border-color:#b3261e;border-left-color:#b3261e}
@@ -392,7 +401,7 @@ footer{margin:2rem 1rem 4rem;text-align:center}
 #done:disabled{opacity:.5}
 .next{display:block;margin-top:2rem;font-size:1.3rem}
 .next a{display:inline-block;min-height:44px;line-height:44px;padding:0 1rem}
-@media (max-width:760px){.la{font-size:1.25rem}.row{margin:.6rem .4rem;padding:.5rem .6rem}.do{margin:.8rem .5rem}}
+@media (max-width:760px){.la{font-size:1.25rem}.row{margin:.3rem .4rem;padding:.25rem .6rem}.do{margin:.4rem .5rem}}
 """
 
 JS = r"""
@@ -470,7 +479,8 @@ async function refresh(){
   try { apply(await call('state')); } catch (e) {}
   show();
 }
-document.querySelectorAll('.row').forEach(r => {
+const ROWS = [...document.querySelectorAll('.row')], flagOf = new Map();
+ROWS.forEach(r => {
   const id = r.dataset.id;
   const change = f => {
     if (stale) return;
@@ -482,11 +492,36 @@ document.querySelectorAll('.row').forEach(r => {
   r.addEventListener('click', tap);
   r.addEventListener('keydown', e => { if (e.target === r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); if (!e.repeat) tap(); } });
   const fb = r.querySelector('.flag'), own = r.querySelector('.own');   // a tap on these is not a row tap
-  if (fb) fb.addEventListener('click', e => { e.stopPropagation(); change(v => ({wrong: v.wrong, flag: !v.flag, words: v.words})); });
+  const flag = () => change(v => ({wrong: v.wrong, flag: !v.flag, words: v.words}));
+  flagOf.set(r, flag);
+  if (fb) fb.addEventListener('click', e => { e.stopPropagation(); flag(); });
   if (own) [...own.children].forEach((s, k) => s.addEventListener('click', e => { e.stopPropagation(); change(v => {
     const ws = v.words.includes(k) ? v.words.filter(j => j !== k) : [...v.words, k].sort((a, b) => a - b);
     return {wrong: v.wrong || ws.length > 0, flag: v.flag, words: ws};
   }); }));
+});
+// keys on a computer: ArrowDown/ArrowUp or j/k move the focus from row to row; Space or Enter on the
+// focused row is a tap (the row's own keydown, above); F flags it.  None while typing in a form control;
+// a button keeps its own Space and Enter.
+function go(d, from){
+  let k = ROWS.indexOf(from);
+  if (k < 0){   // from no row: the first row not under the header
+    const top = (document.querySelector('header') || {}).offsetHeight || 0;
+    k = Math.max(0, ROWS.findIndex(r => r.getBoundingClientRect && r.getBoundingClientRect().bottom > top + 8));
+  } else k = Math.max(0, Math.min(ROWS.length - 1, k + d));
+  const r = ROWS[k];
+  if (!r) return;
+  r.focus({preventScroll: true});
+  const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  r.scrollIntoView({block: 'nearest', behavior: still ? 'auto' : 'smooth'});
+}
+document.addEventListener('keydown', e => {
+  const t = e.target, k = e.key;
+  if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || !t) return;
+  if (t.matches && t.matches('input,textarea,select,[contenteditable],[contenteditable] *')) return;
+  const row = t.closest ? t.closest('.row') : null;
+  if (k === 'ArrowDown' || k === 'j' || k === 'ArrowUp' || k === 'k'){ e.preventDefault(); go(k === 'ArrowDown' || k === 'j' ? 1 : -1, row); return; }
+  if ((k === 'f' || k === 'F') && row && !(t.matches && t.matches('button'))){ e.preventDefault(); if (!e.repeat) flagOf.get(row)(); }
 });
 $('#done').addEventListener('click', async () => {
   if (stale || busy || failed || want.size) return;
@@ -511,7 +546,7 @@ function fit(){
   document.querySelectorAll('.wl').forEach(l => {
     const sp = [...l.children], W = l.clientWidth;
     if (!W || !sp.length) return;
-    l.style.fontSize = '20px';
+    l.style.fontSize = '20px'; l.classList.add('fitting');   // the size as if no word were bold (a doubt may not shrink the line)
     sp.forEach(s => { s.style.width = 'auto'; s.style.display = 'inline'; });
     const box = sp.map(s => s.dataset.w.split(',').map(Number).map(v => v * W));
     let nat = sp.map(s => s.offsetWidth);
@@ -519,13 +554,30 @@ function fit(){
     const fill = 20 * sum(box.map(([a, b]) => b - a)) / sum(nat);
     const each = 20 * Math.min(...box.map(([a, b], k) => (b - a) / nat[k]));
     const px = Math.max(11, Math.min(Math.max(each, 0.7 * fill), fill, parseFloat(l.dataset.h) * W * 1.05));
-    l.style.fontSize = px + 'px';
+    l.style.fontSize = px + 'px'; l.classList.remove('fitting');
     nat = sp.map(s => s.offsetWidth);
     const gap = 0.3 * px, x = box.map(([a, b], k) => (a + b - nat[k]) / 2);
     for (let k = 1; k < x.length; k++) x[k] = Math.max(x[k], x[k - 1] + nat[k - 1] + gap);
     x[x.length - 1] = Math.min(x[x.length - 1], W - nat[x.length - 1]);
     for (let k = x.length - 2; k >= 0; k--) x[k] = Math.min(x[k], x[k + 1] - gap - nat[k]);
     sp.forEach((s, k) => { s.style.left = Math.max(0, x[k]) + 'px'; });
+  });
+  boxes();
+}
+// a reader's doubt: a thin red box on the ink of each word drawn red, placed as light() places its highlight
+function boxes(){
+  document.querySelectorAll('.wl').forEach(l => {
+    const box = l.parentElement, img = box.querySelector('img.ink');
+    box.querySelectorAll('.db').forEach(d => d.remove());
+    if (!img) return;
+    [...l.children].forEach(s => {
+      if (!s.classList.contains('dw')) return;
+      const [a, b] = s.dataset.w.split(',').map(Number), d = document.createElement('div');
+      d.className = 'db'; box.style.position = 'relative';
+      Object.assign(d.style, {left: img.offsetLeft + a * img.offsetWidth + 'px', width: (b - a) * img.offsetWidth + 'px',
+                              top: img.offsetTop + 'px', height: img.offsetHeight + 'px'});
+      box.appendChild(d);
+    });
   });
 }
 // the pointer on a word lights that word and its ink; on the ink, the word under it
@@ -573,11 +625,14 @@ def part_html(e, cls="", own=False):
     img = (f'<img class="ink" src="crops/{esc(e["id"])}.png" alt="the printed line" loading="eager" '
            f'width="{int(w[0])}" height="{int(w[1])}">' if w else '<div class="noink">no ink for this line</div>')
     wx, toks = e.get("wx"), e["text"].split()
+    dv = set(e.get("doubt") or [])   # word_x.py: words a machine reader reads otherwise
+    dc = lambda k: ' class="dw"' if k in dv else ""
     if w and wx and len(wx) == len(toks):   # word_x.py: each word under its ink
-        words = "".join(f'<span style="left:{float(a) * 100:.2f}%;width:{(float(b) - float(a)) * 100:.2f}%">{esc(t)}</span>'
-                        for t, (a, b) in zip(toks, wx))
+        words = "".join(f'<span{dc(k)} style="left:{float(a) * 100:.2f}%;width:{(float(b) - float(a)) * 100:.2f}%">{esc(t)}</span>'
+                        for k, (t, (a, b)) in enumerate(zip(toks, wx)))
         return f'<div class="{cls}">{img}<div class="la wl{" own" if own else ""}" lang="la" data-h="{(int(w[1]) - 12) / int(w[0]):.4f}">{words}</div></div>'
-    return f'<div class="{cls}">{img}<div class="la" lang="la">{esc(e["text"]) or "∅"}</div></div>'
+    text = " ".join(f'<span class="dw">{esc(t)}</span>' if k in dv else esc(t) for k, t in enumerate(toks)) if dv else esc(e["text"])
+    return f'<div class="{cls}">{img}<div class="la" lang="la">{text or "∅"}</div></div>'
 
 
 def row_html(e):
@@ -589,9 +644,9 @@ def row_html(e):
                      for w, ps in (("line after", e.get("after", [])),) for p in ps)
     tag = esc(e["bin"]) if e.get("bin") and e["bin"] not in BINS else ""   # a given tag (headings); line-sort bins stay hidden
     return (f'<div class="row" role="button" tabindex="0" aria-pressed="false" data-id="{esc(e["id"])}" id="{esc(e["id"])}">'
-            f'<div class="loc"><span>{esc(e["label"])}</span>'
+            f'<div class="loc"><span class="where">{esc(e["label"])}</span>'
             f'{"<span class=\"tag pair\">read the pair</span>" if pair else ""}'
-            f'{"<span class=\"tag\">" + tag + "</span>" if tag else ""}'
+            f'{"<span class=\"tag why\" title=\"" + tag + "\">" + tag + "</span>" if tag else ""}'
             f'<span class="err">not saved, tap again</span><span class="end"><span class="tag flagged-tag">FLAGGED</span>'
             f'<span class="tag mark">WRONG</span><button class="flag" type="button" aria-pressed="false">flag</button></span></div>'
             f'{parts}</div>')
@@ -602,8 +657,9 @@ def page(q, st, next_url=None):
     nxt += f' · <a href="{esc(next_url)}">next page →</a></div>' if next_url else "</div>"
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{esc(q["title"])}</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400&display=swap"><style>{CSS}</style></head><body>'
-            f'<header><b>{esc(q["title"])}</b> · {len(q["entries"])} lines · <span id="nwrong">0</span> wrong</header>'
+            f'<title>{esc(q["title"])}</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@400;600&display=swap"><style>{CSS}</style></head><body>'
+            f'<header><b>{esc(q["title"])}</b> · {len(q["entries"])} lines · <span id="nwrong">0</span> wrong'
+            f'<span class="keys">↓ ↑ or j k: move · Space: wrong · F: flag</span></header>'
             f'<main><p class="do">Tap any line that does not read as the ink. Then press Checked this page.</p>'
             f'{"".join(row_html(e) for e in q["entries"])}</main>'
             f'<footer><div id="status" class="not">Not checked yet</div>'
@@ -886,9 +942,12 @@ const fs = require('fs'), vm = require('vm');
 const {js, state, ids, scenario} = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 function mk(id){ const s = new Set(), e = {dataset:{id}, textContent:'', className:'', disabled:false, ls:{}, s,
   classList:{toggle:(c, on) => (on === undefined ? !s.has(c) : on) ? s.add(c) : s.delete(c)},
-  setAttribute(){}, addEventListener(t, f){ (e.ls[t] ||= []).push(f); }, querySelector: s => (e.q || {})[s] || null}; return e; }
-const rows = ids.map(id => Object.assign(mk(id), {q: {'.flag': mk(), '.own': {children: [mk(), mk(), mk()]}}})), by = {'#nwrong': mk(), '#done': mk(), '#status': mk()}, on = {};
-global.document = {getElementById: () => ({textContent: JSON.stringify(state)}), querySelector: s => by[s],
+  setAttribute(){}, addEventListener(t, f){ (e.ls[t] ||= []).push(f); }, querySelector: s => (e.q || {})[s] || null,
+  closest: () => e.row || null, matches: sel => !!e.tag && sel.split(',').some(x => x.trim() === e.tag),
+  focus(){ document.activeElement = e; }, scrollIntoView(){}}; return e; }
+const rows = ids.map(id => { const r = mk(id), fb = Object.assign(mk(), {tag: 'button'}); r.row = r; fb.row = r;
+  return Object.assign(r, {q: {'.flag': fb, '.own': {children: [mk(), mk(), mk()]}}}); }), by = {'#nwrong': mk(), '#done': mk(), '#status': mk()}, on = {};
+global.document = {getElementById: () => ({textContent: JSON.stringify(state)}), querySelector: s => by[s], activeElement: null,
   querySelectorAll: () => rows, visibilityState: 'visible', addEventListener(t, f){ (on[t] ||= []).push(f); }};
 global.window = {addEventListener(){}};
 global.AbortController = class { constructor(){ this.signal = {}; } abort(){} };
@@ -952,6 +1011,28 @@ const tap = i => rows[i].ls.click[0]();
     const none = sent.length === n && !rows[2].s.has('wrong');
     rows[2].ls.keydown[0]({...kd, target: rows[2]}); await settle();   // the control: a key on the row itself is a tap
     out.key = none && rows[2].s.has('wrong');
+  }
+  if (scenario === 'keys'){
+    // a key as the browser sends it: to the focused element, then up through its row, then the document
+    const key = (target, k) => { let pd = false;
+      const ev = {key: k, target, repeat: false, metaKey: false, ctrlKey: false, altKey: false,
+                  get defaultPrevented(){ return pd; }, preventDefault(){ pd = true; }, stopPropagation(){}};
+      [...new Set([target, target.row].filter(Boolean))].forEach(el => (el.ls.keydown || []).forEach(f => f(ev)));
+      (on.keydown || []).forEach(f => f(ev)); };
+    const eq = (a, b) => JSON.stringify(a) === JSON.stringify(b), body = mk();
+    key(body, 'ArrowDown'); const first = document.activeElement === rows[0];
+    key(rows[0], 'ArrowDown'); const second = document.activeElement === rows[1];
+    key(rows[1], 'j'); const third = document.activeElement === rows[2];
+    key(rows[2], 'k'); key(rows[1], 'ArrowUp');
+    out.down = first && second && third && document.activeElement === rows[0];
+    key(rows[0], 'ArrowDown'); await settle();
+    key(rows[1], ' '); await settle();
+    out.space = eq(srv.wrong, [ids[1]]) && rows[1].s.has('wrong') && sent.filter(x => x.path === 'mark').length === 1;
+    key(rows[1], 'f'); await settle();
+    out.flag = eq(srv.flagged, [ids[1]]) && eq(srv.wrong, [ids[1]]) && rows[1].s.has('flagged');
+    const inp = Object.assign(mk(), {tag: 'input'}), n = sent.length, at = document.activeElement;
+    ['ArrowDown', 'j', ' ', 'Enter', 'f'].forEach(k => key(inp, k)); await settle();
+    out.input = sent.length === n && document.activeElement === at && eq(srv.flagged, [ids[1]]);
   }
   console.log(JSON.stringify(out));
 })();
@@ -1157,6 +1238,33 @@ def flag_word_cases(ok):
     case("flag/word page: a key on the flag button is not a row tap", lambda: o["key"])
 
 
+def key_cases(ok):
+    """Keys on a computer: arrows or j/k move between rows, Space or Enter marks wrong, F flags."""
+    A, B, C = (f"t1-p0023-L-0{k}" for k in range(3))
+    try:
+        o = _js("keys", [A, B, C])
+    except Exception as e:
+        print(f"     keys page: raised {type(e).__name__}: {e}")
+        o = {}
+    for name, k in (("keys: ArrowDown (and j, k, ArrowUp) move the focus from row to row", "down"),
+                    ("keys: Space on the focused row saves it WRONG", "space"),
+                    ("keys: F on the focused row saves a flag", "flag"),
+                    ("keys: a key while focus is in an input does nothing", "input")):
+        ok(name, bool(o.get(k)))
+
+
+def doubt_cases(ok):
+    """A reader's doubt (word_x.py `doubt`): the word drawn red, its ink boxed."""
+    e = {"id": "t1-p0024-L-00", "text": "una duo tres", "crop": [100, 20], "wx": [[0, .3], [.35, .6], [.65, 1]], "doubt": [1]}
+    h = part_html(e, own=True)
+    spans = re.findall(r"<span[^>]*>[^<]*</span>", h)
+    ok("doubt: the doubted word, and only it, is drawn as a doubt",
+       len(spans) == 3 and [' class="dw"' in s for s in spans] == [False, True, False])
+    ok("doubt: a row with no doubt draws nothing extra", "dw" not in part_html({**e, "doubt": []}, own=True))
+    ok("doubt: a line with no ink places still shows the doubted word",
+       re.search(r'<span class="dw">duo</span>', part_html({**e, "wx": None}, own=True)) is not None)
+
+
 def selftest():
     fails = []
     def ok(name, cond):
@@ -1213,6 +1321,8 @@ def selftest():
     review_cases(ok)
     review2_cases(ok)
     flag_word_cases(ok)
+    key_cases(ok)
+    doubt_cases(ok)
 
     ok("label", label("t1-p0147-L-32") == "t1 p. 147 L line 33" and label("t1-p0006-L-00+h0") == "t1 p. 6 L line 1 +h0")
     ok("print form: æ, guillemets",
