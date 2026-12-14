@@ -332,6 +332,8 @@ main{max-width:1040px;margin:0 auto}
 .mark{display:none;background:#b3261e;color:#fff;margin-left:auto;font-size:14px;padding:.15em .7em}
 img.ink{display:block;width:100%;height:auto;margin:.35rem 0 .2rem}
 .la{font-family:Charter,"Iowan Old Style",Georgia,serif;font-size:1.9rem;line-height:1.35;overflow-wrap:anywhere}
+.wl{position:relative;height:1.35em;overflow:visible;white-space:nowrap}
+.wl span{position:absolute;top:0;display:flex;justify-content:center;transform-origin:50% 50%}
 .part{border-top:1px dashed #d9d4c7;margin-top:.5rem;padding-top:.3rem}
 .part .loc{color:#8a857a}
 .noink{color:#a33}
@@ -447,6 +449,27 @@ document.addEventListener('visibilitychange', async () => {
 });
 window.addEventListener('pageshow', e => { if (e.persisted) refresh(); });
 document.querySelectorAll('img.ink').forEach(i => { i.addEventListener('load', show); i.addEventListener('error', show); });
+// each word centred under its ink: one type size a row, the size at which its middle word fills its ink;
+// a word still wider than its ink is narrowed to fit, never moved
+function fit(){
+  document.querySelectorAll('.wl').forEach(l => {
+    const sp = [...l.children], W = l.clientWidth;
+    if (!W || !sp.length) return;
+    sp.forEach(s => { s.style.transform = ''; s.style.width = 'auto'; });
+    l.style.fontSize = '20px';
+    const r = sp.map(s => (parseFloat(s.dataset.w) / 100 * W) / s.offsetWidth).sort((a, b) => a - b);
+    const px = Math.max(11, Math.min(40, 20 * r[r.length >> 1]));
+    l.style.fontSize = px + 'px';
+    const nat = sp.map(s => s.offsetWidth);
+    sp.forEach((s, k) => { const room = parseFloat(s.dataset.w) / 100 * W;
+      s.style.width = s.dataset.w;
+      if (nat[k] > room) s.style.transform = `scaleX(${room / nat[k]})`; });
+  });
+}
+if (document.fonts){   // a real page (the self-test's page has no layout)
+  document.querySelectorAll('.wl span').forEach(s => s.dataset.w = s.style.width);
+  window.addEventListener('resize', fit); document.fonts.ready.then(fit); fit();
+}
 // the next-page link waits while a tap is unsaved
 document.querySelectorAll('.next a').forEach(a => a.addEventListener('click', e => {
   if (busy || want.size){ e.preventDefault(); note = 'Saving your taps. Try the link again in a moment.'; show(); }
@@ -463,6 +486,11 @@ def part_html(e, cls=""):
     w = e.get("crop")
     img = (f'<img class="ink" src="crops/{esc(e["id"])}.png" alt="the printed line" loading="eager" '
            f'width="{int(w[0])}" height="{int(w[1])}">' if w else '<div class="noink">no ink for this line</div>')
+    wx, toks = e.get("wx"), e["text"].split()
+    if w and wx and len(wx) == len(toks):   # word_x.py: each word under its ink
+        words = "".join(f'<span style="left:{float(a) * 100:.2f}%;width:{(float(b) - float(a)) * 100:.2f}%">{esc(t)}</span>'
+                        for t, (a, b) in zip(toks, wx))
+        return f'<div class="{cls}">{img}<div class="la wl" lang="la">{words}</div></div>'
     return f'<div class="{cls}">{img}<div class="la" lang="la">{esc(e["text"]) or "∅"}</div></div>'
 
 
