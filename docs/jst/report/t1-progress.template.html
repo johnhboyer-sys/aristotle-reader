@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tome 1 checked against the print</title>
+<meta name="claude:search" content="A progress report on checking the Vetera Novis Latin text of John of St. Thomas's Cursus philosophicus, tome 1, line by line against Reiser's printed edition. A clickable map of every page, charts of what has been confirmed and what waits, printed examples, and a searchable list of the confirmed corrections. Set like a printed book: black type on white with one red accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#141414,#ececea);--soft:light-dark(#5b5b5b,#a9a9a6);--rule:light-dark(#dcdcdc,#34363a);--red:light-dark(#b3121b,#ff6b5e);--pale:light-dark(#f3f3f1,#1d1f21);--g0:light-dark(#ececea,#26282b);--g1:light-dark(#c9c9c6,#45484d);--g2:light-dark(#8f8f8b,#7b7f86);--g3:light-dark(#3e3e3c,#c4c6c9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif;overflow-x:clip;font-variant-numeric:lining-nums tabular-nums}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Old Standard TT",Georgia,serif;font-weight:700;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(32px,4.6vw,52px)}
+h2{font-size:clamp(26px,3vw,36px)}
+p{margin:.4em 0 1em;max-width:68ch}
+.over{font-size:15px;color:var(--soft);margin:0 0 14px}
+.red{color:var(--red)}
+.hero{display:grid;gap:clamp(20px,3vw,44px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:960px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 24px;margin-top:22px;border-top:1px solid var(--rule);padding-top:18px}
+.fig b{display:block;font:700 clamp(28px,3.2vw,40px)/1 "Old Standard TT",Georgia,serif}
+.fig span{font-size:15px;color:var(--soft)}
+.fig.k b{color:var(--red)}
+.mapbox{border:1px solid var(--rule);padding:14px;background:var(--pale)}
+.modes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,select:focus-visible,.cell:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#map{display:grid;grid-template-columns:repeat(34,minmax(0,1fr));gap:2px}
+@media(max-width:520px){#map{grid-template-columns:repeat(25,minmax(0,1fr))}}
+.cell{aspect-ratio:3/4;background:var(--g0);border:0;padding:0;min-height:0;cursor:pointer}
+.cell.none{background:transparent;outline:1px dashed var(--rule);outline-offset:-1px;cursor:default}
+.cell.sel{outline:2px solid var(--red);outline-offset:1px}
+.key{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;color:var(--soft);margin-top:10px}
+.key i{display:inline-block;width:12px;height:16px;vertical-align:-3px;margin-right:4px}
+#info{margin-top:10px;min-height:3.2em;font-size:15px}
+#info b{font-family:"Old Standard TT",Georgia,serif}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0;border-top:2px solid var(--ink);margin-top:18px}
+.step{padding:14px 16px 6px 0;border-bottom:1px solid var(--rule)}
+.step b{font:700 22px/1.1 "Old Standard TT",Georgia,serif;display:block;margin-bottom:6px}
+.step p{font-size:15.5px;margin:0 0 8px}
+.alt{background:var(--pale)}
+.bar{display:flex;height:44px;width:100%;border:1px solid var(--rule);margin:14px 0 6px}
+.bar div{height:100%}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px 22px;font-size:15.5px;margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:0}
+.rows{display:grid;gap:8px;margin-top:12px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5em;gap:12px;align-items:center;font-size:15.5px}
+.row .t{height:22px;background:var(--g0);position:relative}
+.row .t span{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.row .t span.r{background:var(--red)}
+.row em{font-style:normal;text-align:right}
+.two{display:grid;gap:clamp(20px,3vw,40px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ex{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:26px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);background:#fff}
+figcaption{font-size:15px;margin-top:8px}
+figcaption s{color:var(--soft)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 10px}
+input,select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+input{flex:1 1 220px}
+.scroll{overflow-x:auto;max-height:620px;overflow-y:auto;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th{text-align:left;font-weight:600;padding:8px 10px;border-bottom:1px solid var(--rule);position:sticky;top:0;background:var(--bg)}
+td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.vn{color:var(--soft)}
+td.pr{color:var(--red)}
+td small{display:block;color:var(--soft);font-size:14px;margin-top:3px}
+td small mark{background:none;color:var(--ink);font-weight:600}
+.left{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:12px}
+.left h3{font:700 21px/1.15 "Old Standard TT",Georgia,serif;margin:0 0 8px;padding-top:10px;border-top:2px solid var(--ink)}
+.left ul{margin:0;padding-left:1.1em}
+.left li{margin-bottom:8px;font-size:15.5px}
+.left li b{font-weight:600}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--soft)}.row{grid-template-columns:minmax(0,8em) minmax(0,1fr) 4.2em}}
+@media(prefers-reduced-motion:no-preference){.row .t span,.bar div{transition:width .4s}}
+</style>
+</head>
+<body>
+
+<section class="band"><div class="wrap hero">
+  <div>
+    <p class="over">John of St. Thomas, <i>Cursus philosophicus</i>, tome 1 (<i>Ars logica</i>) · the Vetera Novis text against Reiser's printed edition · 14 December 2026</p>
+    <h1>271 errors in VN’s tome 1 confirmed so far, with almost ten thousand lines still to rule</h1>
+    <p>We are reading the VN text of tome 1 line by line against scans of Reiser's edition. Three machine readers read every printed line, and each line where any of them disagrees with the text goes to a person who rules it against the scan. The map shows where things stand on each page. Tap a page for its numbers.</p>
+    <div class="figs" id="figs"></div>
+  </div>
+  <div class="mapbox" id="mapcard">
+    <div class="modes" role="group" aria-label="Colour the pages by">
+      <button id="m-pend" aria-pressed="true">Lines waiting</button>
+      <button id="m-john" aria-pressed="false">Confirmed errors</button>
+      <button id="m-mach" aria-pressed="false">Machine proposals</button>
+    </div>
+    <div id="map" aria-label="Tome 1, one cell for each page of the scan"></div>
+    <div class="key" id="key"></div>
+    <div id="info" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="how"><div class="wrap">
+  <h2>Three readers, one comparison, one person's ruling</h2>
+  <p>No machine reading decides the text. The machines only find the lines worth looking at and sort them onto review pages.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="lines"><div class="wrap">
+  <h2 id="lines-h"></h2>
+  <p>This compares our current text, with the corrections confirmed so far applied, to the first machine reading of each line. Most lines where they differ are misreadings by the machine, not errors in VN. That is why each one goes to a person.</p>
+  <div class="bar" id="statusbar" role="img" aria-label="Status of every printed line"></div>
+  <div class="legend" id="statuslegend"></div>
+</div></section>
+
+<section class="band alt" id="confirmed"><div class="wrap">
+  <h2>What the confirmed errors are</h2>
+  <div class="two">
+    <div>
+      <p>Most of the errors are single words: a wrong ending, a wrong word, or a word misread. The next largest groups are words that VN leaves out and whole printed lines that VN skips.</p>
+      <div class="rows" id="johnkinds"></div>
+    </div>
+    <div>
+      <p id="machp"></p>
+      <div class="rows" id="machkinds"></div>
+      <div class="rows" id="machplace" style="margin-top:18px"></div>
+    </div>
+  </div>
+  <div class="ex" id="examples">
+    <figure><img src="IMG:t1-p0226-R" alt="Print, Reiser p. 184, right column, lines 22 to 24"><figcaption>Reiser p. 184 R 23. Print: <b>in omni genere, quia dantur per negationem</b>. VN: <s>in omni genere et extra omne genus distantur per negationem</s>.</figcaption></figure>
+    <figure><img src="IMG:t1-p0091-R" alt="Print, Reiser p. 49, right column, lines 31 to 33"><figcaption>Reiser p. 49 R 32. Print: <b>quantitas manifestius cernitur</b>. VN: <s>quantitas manifestatur</s>.</figcaption></figure>
+    <figure><img src="IMG:t1-p0248-L" alt="Print, Reiser p. 206, left column, lines 33 to 35"><figcaption>Reiser p. 206 L 34. Print: <b>vocavit libros Priorum eos</b>. VN: <s>vocavit libros Prioreos</s>.</figcaption></figure>
+    <figure><img src="IMG:t1-p0194-L" alt="Print, Reiser p. 152, left column, lines 35 to 37"><figcaption>Reiser p. 152 L 36. Print: <b>probabile et inter D. Thomæ discipulos receptum</b>. VN: <s>probabile receptum inter D. Thomae discipulos</s>.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="list"><div class="wrap">
+  <h2>Every confirmed correction</h2>
+  <p>Each line here has been ruled against the scan. "Section" is the number of the VN section that holds the passage; the context is VN's own text, with the words in question in bold.</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search a word, page or section" aria-label="Search the corrections">
+    <select id="kind" aria-label="Kind of correction"><option value="">Every kind</option></select>
+    <button id="copy">Copy as a table</button>
+    <span id="count" aria-live="polite"></span>
+  </div>
+  <div class="scroll"><table class="stack"><thead><tr><th>Where in Reiser</th><th>VN reads</th><th>Print reads</th><th>Kind</th><th>Section</th></tr></thead><tbody id="tb"></tbody></table></div>
+</div></section>
+
+<section class="band alt" id="pages"><div class="wrap">
+  <h2 id="pages-h"></h2>
+  <p>Card pages show the scan of a line above each reader's text, and the ruling is made word by word. Quick-check pages hold lines where the readers agree, or where a sweep flagged something, for a fast look; a line marked wrong there gets a card. Black is waiting and red is ruled.</p>
+  <div class="rows" id="groups"></div>
+</div></section>
+
+<section class="band" id="left"><div class="wrap">
+  <h2>What is left for tome 1</h2>
+  <div class="left">
+    <div><h3>To rule</h3><ul id="l-rule"></ul></div>
+    <div><h3>Settled in principle, still to do</h3><ul>
+      <li><b>Isagoge chapter summaries</b> (scan pp. 419–421): VN lacks them; they belong in the text. Their 203 printed lines are on the review pages, then go in.</li>
+      <li><b>Headings</b> take the print's wording, never a section title of VN's own; this includes the prefaces.</li>
+      <li><b>Footnote marks</b> go where the print sets them.</li>
+      <li><b>Applying the rulings</b> to the text, and a last check that each ruling arrived.</li>
+    </ul></div>
+    <div><h3>Open questions</h3><ul>
+      <li><b>The index</b> (scan pp. 33–34): whether it belongs in the text; 21 of its lines wait on that.</li>
+      <li><b>The rotuli diagram</b> (scan p. 93): VN sets the figure out as a list; the edition needs its layout.</li>
+      <li><b>A misbound leaf</b>: the scan shows Reiser p. 233 where p. 223 belongs (scan p. 265), so p. 223 must be read from a printed copy.</li>
+      <li><b>8 lines of the two prefaces</b> (scan pp. 43 and 292) set across the full page width: no crop yet, so not yet on a page.</li>
+    </ul></div>
+    <div><h3>Not yet checked at all</h3><ul>
+      <li><b>Italics and small capitals.</b> No reader checks them, and VN writes small capitals as lower case.</li>
+      <li><b>Errors every reader shares.</b> A line where the text and all three readers agree reaches no page, so a misprint of Reiser's that VN copied, or a slip all three machines make alike, can pass. Spelling sweeps have found a few, such as <i>partioulari</i> and <i>incsse</i>.</li>
+      <li><b>Our own bookkeeping</b>: 11 rulings whose arrival in the corrections list could not be confirmed, 21 corrections the list's own check flags, and 3 paragraphs whose quotation marks do not balance.</li>
+    </ul></div>
+  </div>
+  <p style="margin-top:26px">Tomes 2 and 3 follow once tome 1 is done.</p>
+</div></section>
+
+<footer class="band alt"><div class="wrap">
+  <p>Counts as of 14 December 2026, taken from the project's working files that day. "Line" means a printed line of the scan; "scan p." is the page of the PDF scan and "Reiser p." the printed page number. The readers are two OCR models (kraken, trained on this print, and Calamari) and a reading of each line image by Claude (Anthropic). A correction counts as confirmed only once a person has ruled the line against the scan.</p>
+</div></footer>
+
+<script>
+{
+const D=/*DATA*/null;
+const f=n=>n.toLocaleString('en-US');
+const pct=(a,b)=>(100*a/b).toFixed(1)+'%';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+// key figures
+const st=D.status;
+$('figs').innerHTML=[
+ [f(D.lines),'printed lines compared on '+f(D.pdf[2])+' pages',''],
+ [pct(st.same,D.lines),'read the same as the text, letter for letter',''],
+ [f(D.john),'VN errors confirmed against the scan','k'],
+ [f(D.machine),'more proposed by the machines, waiting to be confirmed',''],
+ [f(D.pendLines),'lines on review pages, waiting to be ruled','']
+].map(([b,s,c])=>`<div class="fig ${c}"><b>${b}</b><span>${s}</span></div>`).join('');
+
+// page map
+const P=D.pages, first=D.pdf[0], last=D.pdf[1];
+const modes={pend:{i:3,label:'lines waiting',steps:[0,1,10,30]},john:{i:1,label:'confirmed errors',steps:[0,1,2,4]},mach:{i:2,label:'machine proposals',steps:[0,1,2,4]}};
+let mode='pend', sel=null;
+const cells=[];
+for(let p=first;p<=last;p++){const v=P[p];cells.push(`<button class="cell${v?'':' none'}" data-p="${p}" ${v?'':'tabindex="-1" disabled'} aria-label="Scan page ${p}"></button>`)}
+$('map').innerHTML=cells.join('');
+function shade(n,steps,red){
+ if(!n)return 'var(--g0)';
+ const k=n>=steps[3]?3:n>=steps[2]?2:1;
+ return red?['','color-mix(in srgb,var(--red) 35%,var(--g0))','color-mix(in srgb,var(--red) 70%,var(--g0))','var(--red)'][k]:['','var(--g1)','var(--g2)','var(--g3)'][k];
+}
+function paint(){
+ const m=modes[mode];
+ for(const c of document.querySelectorAll('.cell:not(.none)')){const v=P[c.dataset.p];c.style.background=shade(v[m.i],m.steps,mode!=='pend')}
+ const s=m.steps, red=mode!=='pend';
+ $('key').innerHTML=`<span><i style="background:var(--g0)"></i>none</span>`+[[s[1],s[2]-1],[s[2],s[3]-1],[s[3],null]].map(([a,b],k)=>`<span><i style="background:${shade(a,s,red)}"></i>${b===null?a+' or more':a===b?a:a+'–'+b} ${m.label}</span>`).join('')+`<span><i style="outline:1px dashed var(--rule);outline-offset:-1px"></i>no VN text</span>`;
+ for(const id of ['pend','john','mach'])$('m-'+id).setAttribute('aria-pressed',id===mode);
+}
+function show(p){
+ const v=P[p]; if(!v)return;
+ if(sel)sel.classList.remove('sel');
+ sel=document.querySelector(`.cell[data-p="${p}"]`); sel.classList.add('sel');
+ $('info').innerHTML=`<b>Scan p. ${esc(p)}${v[4]?' · Reiser p. '+esc(v[4]):''}</b> · ${f(v[0])} printed lines · ${f(v[1])} confirmed error${v[1]===1?'':'s'} · ${f(v[2])} machine proposal${v[2]===1?'':'s'} · ${f(v[3])} line${v[3]===1?'':'s'} waiting on review pages`;
+}
+$('map').addEventListener('click',e=>{const c=e.target.closest('.cell');if(c&&!c.disabled)show(+c.dataset.p)});
+for(const id of ['pend','john','mach'])$('m-'+id).addEventListener('click',()=>{mode=id;paint()});
+paint();
+const busiest=Object.keys(P).reduce((a,b)=>P[b][1]>P[a][1]?b:a);
+show(+busiest);
+$('info').insertAdjacentHTML('beforeend',' <span style="color:var(--soft)">(the page with the most confirmed errors)</span>');
+
+// steps
+const R=D.readers;
+$('steps').innerHTML=[
+ ['Read',`kraken, an OCR model trained on this print, read ${f(R.kraken)} lines; Calamari, a second OCR model, read ${f(R.calamari)}; Claude read ${f(R.opus)} line images without seeing the VN text.`],
+ ['Compare','Each printed line is set beside the VN words that belong to it, page by page and column by column, footnotes included ('+f(R.notes)+' footnote lines).'],
+ ['Sort','A line goes to a card when a reader disagrees with the text, and to a quick-check page when the readers agree but a sweep for hyphens, case, citations, or note marks flags it.'],
+ ['Rule','A person looks at the scan of each line and rules it. A machine reading is evidence, never the ruling.'],
+ ['Record','Each ruling becomes an entry in a list of corrections, with VN’s section and context, ready to apply to the text.']
+].map(([b,p])=>`<div class="step"><b>${b}</b><p>${p}</p></div>`).join('');
+
+// status bar
+const S=[['same','Read the same',`var(--g1)`],['heading','Headings, which VN keeps as section titles','var(--g2)'],['differ','A reader differs in words','var(--ink)'],['punct','A reader differs in punctuation only','var(--red)'],['empty','The reader found nothing to read','var(--soft)']];
+$('lines-h').textContent=f(D.lines)+' printed lines, and '+pct(st.same,D.lines)+' of them already read the same';
+$('statusbar').innerHTML=S.map(([k,l,c])=>`<div style="width:${100*st[k]/D.lines}%;background:${c}" title="${l}: ${f(st[k])}"></div>`).join('');
+$('statuslegend').innerHTML=S.map(([k,l,c])=>`<div><i style="background:${c}"></i>${l}: <b>${f(st[k])}</b> (${pct(st[k],D.lines)})</div>`).join('');
+
+// kinds
+function rows(el,list,total,red){
+ const max=Math.max(...list.map(x=>x[1]));
+ $(el).innerHTML=list.map(([k,n])=>`<div class="row"><span>${esc(k[0].toUpperCase()+k.slice(1))}</span><div class="t"><span class="${red?'r':''}" style="width:${100*n/max}%"></span></div><em>${f(n)}</em></div>`).join('');
+}
+rows('johnkinds',D.johnKinds,D.john,true);
+$('machp').innerHTML=`The machines propose <b>${f(D.machine)}</b> more, where the readers agree against VN (all three readers for most, two readers or a check of the ink for the rest). None counts until a person has seen it. They are on review pages now, with VN’s word and the readers’ word beside each line.`;
+rows('machkinds',D.machineKinds,D.machine,false);
+rows('machplace',D.machinePlace,D.machine,false);
+
+// table
+const kinds=[...new Set(D.rows271.map(r=>r[3]))].sort();
+$('kind').insertAdjacentHTML('beforeend',kinds.map(k=>`<option>${esc(k)}</option>`).join(''));
+function ctx(c){return esc(c).replace(/\[\[(.*?)\]\]/g,'<mark>$1</mark>')}
+let shown=[];
+function table(){
+ const q=$('q').value.trim().toLowerCase(), k=$('kind').value;
+ shown=D.rows271.filter(r=>(!k||r[3]===k)&&(!q||r.join(' ').toLowerCase().includes(q)));
+ $('tb').innerHTML=shown.map(r=>`<tr><td>${esc(r[0])}</td><td class="vn">${esc(r[1])||'(nothing)'}<small>${ctx(r[4])}</small></td><td class="pr">${esc(r[2])||'(nothing)'}</td><td>${esc(r[3])}</td><td>${esc(r[5])}</td></tr>`).join('');
+ $('count').textContent=f(shown.length)+' of '+f(D.rows271.length);
+}
+$('q').addEventListener('input',table);$('kind').addEventListener('change',table);table();
+$('copy').addEventListener('click',async()=>{
+ const tsv=['where in Reiser\tVN reads\tprint reads\tkind\tVN section\tVN context',...shown.map(r=>[r[0],r[1],r[2],r[3],r[5],r[4]].map(x=>String(x).replace(/\t|\n/g,' ')).join('\t'))].join('\n');
+ try{await navigator.clipboard.writeText(tsv);$('copy').textContent='Copied '+f(shown.length)+' rows'}catch(e){$('copy').textContent='Copy was refused'}
+ setTimeout(()=>{$('copy').textContent='Copy as a table'},2500);
+});
+
+// review pages
+$('pages-h').textContent=f(D.chainPages)+' review pages, '+f(D.rows)+' rows, '+f(D.ruled)+' ruled so far';
+const gmax=Math.max(...D.groups.map(g=>g[2]));
+$('groups').innerHTML=D.groups.map(([n,p,r,ru])=>`<div class="row"><span>${esc(n)} <small style="color:var(--soft)">(${p} page${p===1?'':'s'})</small></span><div class="t"><span style="width:${100*r/gmax}%"></span><span class="r" style="width:${100*ru/gmax}%"></span></div><em>${f(r)}</em></div>`).join('');
+$('l-rule').innerHTML=[
+ `<li><b>${f(D.pendLines)} lines</b> on the review pages (${f(D.pendRows)} rows; ${f(D.rows-D.chainLines)} line${D.rows-D.chainLines===1?' is':'s are'} on two pages).</li>`,
+ `<li>Among them, <b>${f(D.machinePlace[0][1])}</b> of the machines’ proposed corrections.</li>`,
+ `<li>A card for each line marked wrong on a quick-check page.</li>`
+].join('');
+}
+</script>
+</body>
+</html>
