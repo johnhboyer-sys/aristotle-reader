@@ -77,11 +77,15 @@ def sig(rows: list[str]) -> str:
 def load(store: Path, page: int, rows: list[str]) -> dict:
     """The saved state for this page and these rows.  `checked_at` (and the check's operation id)
     stands only if it was made on this page and this row list, the stored list itself compared;
-    marks stand for rows still on the page.  `seqs`: each row's last applied (load, seq)."""
+    marks stand for rows still on the page.  `seqs`: each row's last applied (load, seq).
+    `flagged`: rows John flagged to look at again; `words`: {row: [word indices]}, the words he
+    marked wrong, each its place in the row's text split on whitespace.  A file from before these
+    two has none of either."""
     have = json.loads(store.read_text(encoding="utf-8")) if store.exists() else {}
     same = have.get("page") == page and have.get("rows") == rows
-    w = set(have.get("wrong", []))
+    w, f, ws = set(have.get("wrong", [])), set(have.get("flagged", [])), have.get("words", {})
     return {"page": page, "rows": rows, "sig": sig(rows), "rev": have.get("rev", 0), "wrong": [i for i in rows if i in w],
+            "flagged": [i for i in rows if i in f], "words": {i: ws[i] for i in rows if i in ws},
             "checked_at": have.get("checked_at") if same else None, "check_op": have.get("check_op") if same else None,
             "seqs": have.get("seqs", {}), "history": have.get("history", [])}
 
@@ -114,38 +118,57 @@ def update(store: Path, page: int, rows: list[str], fn) -> dict:
         return st
 
 
-def mark(store, page, rows, sid, wrong: bool, sg: str, at) -> dict:
-    """The row's intended state (not a toggle).  `at`: (load, seq), the page's load time and the
-    tap's number; a write no newer than the last applied to the row (a retry, or a late one) is
-    acknowledged and not applied.  A write that leaves the row as it was moves the row's (load, seq)
-    on but adds no history, so it does not unsettle a check."""
+def mark(store, page, rows, sid, wrong: bool, sg: str, at, flag=None, words=None, nwords=None) -> dict:
+    """The row's intended state (not a toggle): wrong, flagged, its words marked wrong.  `at`: (load,
+    seq), the page's load time and the tap's number; a write no newer than the last applied to the row
+    (a retry, or a late one) is acknowledged and not applied.  A write that leaves the row as it was
+    moves the row's (load, seq) on but adds no history, so it does not unsettle a check.
+    A row with words marked is wrong: words on a row not marked wrong are refused.  Unmarking the last
+    word leaves the row wrong; clearing the row clears its words.  `flag` None: as it was (a page
+    from before flags); `words` None: as they were, or none if the row is cleared.  `nwords`: the
+    row's word count, which word indices must fall within."""
     if sg != sig(rows):
         raise Stale(f"page {page} has other rows now; reload it")
     if sid not in rows:
         raise ValueError(f"{sid}: not a row of page {page}")
+    if words is not None:
+        if nwords is None or not all(isinstance(k, int) and not isinstance(k, bool) and 0 <= k < nwords for k in words) \
+                or len(set(words)) != len(words):
+            raise ValueError(f"{sid}: words are whole numbers under {nwords}, each once")
+        if words and not wrong:
+            raise ValueError(f"{sid}: a row with words marked is wrong")
+        words = sorted(words)
     def fn(st):
         last = st["seqs"].get(sid)
         if last is not None and tuple(at) <= tuple(last):
             return False
         st["seqs"][sid] = list(at)
-        if (sid in st["wrong"]) == wrong:
+        f = (sid in st["flagged"]) if flag is None else flag
+        ws = words if words is not None else st["words"].get(sid, []) if wrong else []
+        if (sid in st["wrong"], sid in st["flagged"], st["words"].get(sid, [])) == (wrong, f, ws):
             return
         w = set(st["wrong"]) - {sid} | ({sid} if wrong else set())
-        st["wrong"] = [i for i in rows if i in w]
-        st["history"].append({"at": now(), "id": sid, "wrong": wrong})
+        fl = set(st["flagged"]) - {sid} | ({sid} if f else set())
+        st["wrong"], st["flagged"] = [i for i in rows if i in w], [i for i in rows if i in fl]
+        wd = {**st["words"], sid: ws}
+        st["words"] = {i: wd[i] for i in rows if wd.get(i)}
+        st["history"].append({"at": now(), "id": sid, "wrong": wrong, "flag": f, "words": ws})
     return update(store, page, rows, fn)
 
 
-def checked(store, page, rows, sg: str, wrong: list[str], op: str) -> dict:
-    """`wrong`: the marks the page showed when John pressed the button; they must be the saved ones.
-    `op`: the press's id, kept so a page whose reply was lost can read its check back."""
+def checked(store, page, rows, sg: str, wrong: list[str], op: str, flagged=None, words=None) -> dict:
+    """`wrong` (and `flagged`, `words`, unless a page from before them): the marks the page showed when
+    John pressed the button; they must be the saved ones.  `op`: the press's id, kept so a page whose
+    reply was lost can read its check back."""
     if sg != sig(rows):
         raise Stale(f"page {page} has other rows now; reload it")
     def fn(st):
-        if set(wrong) != set(st["wrong"]):
+        if set(wrong) != set(st["wrong"]) or flagged is not None and set(flagged) != set(st["flagged"]) \
+                or words is not None and {i: sorted(v) for i, v in words.items() if v} != st["words"]:
             raise Differs("the marks on the page are not the saved ones")
         st["checked_at"], st["check_op"] = now(), op
-        st["history"].append({"at": st["checked_at"], "checked": True, "wrong": list(st["wrong"]), "op": op})
+        st["history"].append({"at": st["checked_at"], "checked": True, "wrong": list(st["wrong"]), "flagged": list(st["flagged"]),
+                              "words": dict(st["words"]), "op": op})
     return update(store, page, rows, fn)
 
 
@@ -160,6 +183,13 @@ def verdicts(st) -> dict | None:
         return None
     w = set(st["wrong"])
     return {i: "wrong" if i in w else "right" for i in st["rows"]}
+
+
+def findings(st) -> dict | None:
+    """verdicts(st), and beside them the rows flagged to look at again and the words marked wrong
+    ({row: [word indices in its text split on whitespace]}); None while verdicts(st) is."""
+    v = verdicts(st)
+    return None if v is None else {"verdicts": v, "flagged": list(st.get("flagged", [])), "words": dict(st.get("words", {}))}
 
 
 # ---------- building ----------
@@ -329,17 +359,28 @@ main{max-width:1040px;margin:0 auto}
 .loc{font:12px ui-monospace,Menlo,monospace;color:#6b675e;letter-spacing:.06em;display:flex;gap:.6em;align-items:center;flex-wrap:wrap}
 .tag{font:600 12px -apple-system,"Helvetica Neue",sans-serif;letter-spacing:.04em;padding:.1em .5em;border-radius:3px}
 .pair{background:#e6f2f8;color:#0a5d8a}
-.mark{display:none;background:#b3261e;color:#fff;margin-left:auto;font-size:14px;padding:.15em .7em}
+.mark{display:none;background:#b3261e;color:#fff;font-size:14px;padding:.15em .7em}
+.end{margin-left:auto;display:flex;gap:.6em;align-items:center}
+.flagged-tag{display:none;background:#b26a00;color:#fff;font-size:14px;padding:.15em .7em}
+.flag{font:600 15px -apple-system,"Helvetica Neue",sans-serif;min-height:44px;min-width:64px;padding:0 .9em;border-radius:6px;
+  border:1px solid #c9c2b0;background:#fff;color:#6b675e;cursor:pointer;touch-action:manipulation}
 img.ink{display:block;width:100%;height:auto;margin:.35rem 0 .2rem}
 .la{font-family:Charter,"Iowan Old Style",Georgia,serif;font-size:1.9rem;line-height:1.35;overflow-wrap:anywhere}
 .wl{position:relative;height:1.25em;overflow:visible;white-space:nowrap;font-family:Gelasio,Georgia,serif;font-weight:400}
 .wl span{position:absolute;top:0;transform-origin:0 50%}
+.wl span.hot{background:#ffe066;border-radius:3px}
+.hl{position:absolute;pointer-events:none;background:#ffd60a;mix-blend-mode:multiply;opacity:.55;border-radius:3px;display:none}
 .part{border-top:1px dashed #d9d4c7;margin-top:.5rem;padding-top:.3rem}
 .part .loc{color:#8a857a}
 .noink{color:#a33}
 .row.wrong{background:#fdecea;border-color:#b3261e;border-left-color:#b3261e}
 .row.wrong .mark{display:inline-block}
 .row.wrong .la{color:#7a1b15}
+.row.flagged{border-left-color:#e09a1a}
+.row.flagged .flagged-tag{display:inline-block}
+.row.flagged .flag{background:#fdf1d8;border-color:#b26a00;color:#7a4a00}
+.wl.own span{cursor:pointer}
+.wl span.bad{color:#b3261e;text-decoration:underline 3px #b3261e;text-underline-offset:.15em}
 .err{display:none;color:#b3261e;font-weight:600}
 .row.unsaved .err{display:inline}
 footer{margin:2rem 1rem 4rem;text-align:center}
@@ -361,17 +402,23 @@ JS = r"""
 // (same number) or a late write changes nothing.  Replies older than the newest applied are ignored.
 // A write that fails, or whose reply cannot be read, stays in `want`, shows on its row, and is sent
 // again on a tap or when the page comes back into view.
+// A row's state is {wrong, flag, words}: words are the main line's word indices marked wrong.  A word
+// marked makes the row wrong; unmarking the last word leaves it wrong (a row tap clears it, words and all).
 const state = JSON.parse(document.getElementById('state').textContent);
 const SIG = state.sig, LOAD = Date.now();
 const $ = s => document.querySelector(s);
 const want = new Map();
 let busy = false, failed = false, stale = false, note = '', seq = 0, checkOp = null;
 function when(iso){ const d = new Date(iso); return d.toLocaleString(undefined, {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'}); }
-function shown(){ const w = new Set(state.wrong); want.forEach((v, id) => v.wrong ? w.add(id) : w.delete(id)); return w; }
+function cur(id){ return want.get(id) || {wrong: state.wrong.includes(id), flag: (state.flagged || []).includes(id), words: (state.words || {})[id] || []}; }
+function shown(){ return new Set(state.rows.filter(id => cur(id).wrong)); }
 function show(){
   const w = shown();
   document.querySelectorAll('.row').forEach(r => {
-    r.classList.toggle('wrong', w.has(r.dataset.id)); r.setAttribute('aria-pressed', w.has(r.dataset.id));
+    const v = cur(r.dataset.id), fb = r.querySelector('.flag'), own = r.querySelector('.own');
+    r.classList.toggle('wrong', v.wrong); r.setAttribute('aria-pressed', v.wrong);
+    r.classList.toggle('flagged', v.flag); if (fb) fb.setAttribute('aria-pressed', v.flag);
+    if (own) [...own.children].forEach((s, k) => s.classList.toggle('bad', v.words.includes(k)));
     r.classList.toggle('unsaved', failed && want.has(r.dataset.id));
   });
   $('#nwrong').textContent = w.size;
@@ -412,7 +459,7 @@ async function pump(){
   try {
     while (want.size && !stale){
       const [id, w] = want.entries().next().value;
-      apply(await call('mark', {id, wrong:w.wrong, sig:SIG, load:LOAD, seq:w.seq}));
+      apply(await call('mark', {id, wrong:w.wrong, flag:w.flag, words:w.words, sig:SIG, load:LOAD, seq:w.seq}));
       if (want.get(id) === w) want.delete(id);
       show();
     }
@@ -424,20 +471,27 @@ async function refresh(){
   show();
 }
 document.querySelectorAll('.row').forEach(r => {
-  const tap = () => {
+  const id = r.dataset.id;
+  const change = f => {
     if (stale) return;
-    const id = r.dataset.id;
     note = '';
-    if (!(failed && want.has(id))) want.set(id, {wrong: !shown().has(id), seq: ++seq});   // a row not saved: a tap sends it again
+    if (!(failed && want.has(id))) want.set(id, {...f(cur(id)), seq: ++seq});   // a row not saved: a tap sends it again
     show(); pump();
   };
+  const tap = () => change(v => v.wrong ? {wrong: false, flag: v.flag, words: []} : {wrong: true, flag: v.flag, words: v.words});
   r.addEventListener('click', tap);
-  r.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (!e.repeat) tap(); } });
+  r.addEventListener('keydown', e => { if (e.target === r && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); if (!e.repeat) tap(); } });
+  const fb = r.querySelector('.flag'), own = r.querySelector('.own');   // a tap on these is not a row tap
+  if (fb) fb.addEventListener('click', e => { e.stopPropagation(); change(v => ({wrong: v.wrong, flag: !v.flag, words: v.words})); });
+  if (own) [...own.children].forEach((s, k) => s.addEventListener('click', e => { e.stopPropagation(); change(v => {
+    const ws = v.words.includes(k) ? v.words.filter(j => j !== k) : [...v.words, k].sort((a, b) => a - b);
+    return {wrong: v.wrong || ws.length > 0, flag: v.flag, words: ws};
+  }); }));
 });
 $('#done').addEventListener('click', async () => {
   if (stale || busy || failed || want.size) return;
   busy = true; checkOp = LOAD + '-' + (++seq); show();
-  try { apply(await call('checked', {sig:SIG, wrong:state.wrong, op:checkOp})); note = ''; }
+  try { apply(await call('checked', {sig:SIG, wrong:state.wrong, flagged:state.flagged || [], words:state.words || {}, op:checkOp})); note = ''; }
   catch (e) { if (!stale) { note = 'Not saved. Press again.'; await refresh(); } }
   busy = false; show();
   if (want.size) pump();
@@ -474,9 +528,33 @@ function fit(){
     sp.forEach((s, k) => { s.style.left = Math.max(0, x[k]) + 'px'; });
   });
 }
+// the pointer on a word lights that word and its ink; on the ink, the word under it
+function light(l, k){
+  const box = l.parentElement, img = box.querySelector('img.ink');
+  if (!img) return;
+  let hl = box.querySelector('.hl');
+  if (!hl){ hl = document.createElement('div'); hl.className = 'hl'; box.style.position = 'relative'; box.appendChild(hl); }
+  [...l.children].forEach((s, j) => s.classList.toggle('hot', j === k));
+  if (k < 0){ hl.style.display = 'none'; return; }
+  const [a, b] = l.children[k].dataset.w.split(',').map(Number);
+  Object.assign(hl.style, {display: 'block', left: img.offsetLeft + a * img.offsetWidth + 'px', width: (b - a) * img.offsetWidth + 'px',
+                           top: img.offsetTop + 'px', height: img.offsetHeight + 'px'});
+}
+function wired(){
+  document.querySelectorAll('.wl').forEach(l => {
+    const img = l.parentElement.querySelector('img.ink');
+    [...l.children].forEach((s, k) => s.addEventListener('mouseenter', () => light(l, k)));
+    l.addEventListener('mouseleave', () => light(l, -1));
+    if (img){
+      img.addEventListener('mousemove', e => { const f = e.offsetX / img.offsetWidth;
+        light(l, [...l.children].findIndex(s => { const [a, b] = s.dataset.w.split(',').map(Number); return f >= a && f <= b; })); });
+      img.addEventListener('mouseleave', () => light(l, -1));
+    }
+  });
+}
 if (document.fonts){   // a real page (the self-test's page has no layout)
   document.querySelectorAll('.wl span').forEach(s => { const l = parseFloat(s.style.left), w = parseFloat(s.style.width); s.dataset.w = [l / 100, (l + w) / 100].join(','); });
-  window.addEventListener('resize', fit); document.fonts.ready.then(fit); fit();
+  window.addEventListener('resize', fit); document.fonts.ready.then(fit); fit(); wired();
 }
 // the next-page link waits while a tap is unsaved
 document.querySelectorAll('.next a').forEach(a => a.addEventListener('click', e => {
@@ -490,7 +568,7 @@ def esc(s):
     return LR.esc(s)
 
 
-def part_html(e, cls=""):
+def part_html(e, cls="", own=False):
     w = e.get("crop")
     img = (f'<img class="ink" src="crops/{esc(e["id"])}.png" alt="the printed line" loading="eager" '
            f'width="{int(w[0])}" height="{int(w[1])}">' if w else '<div class="noink">no ink for this line</div>')
@@ -498,7 +576,7 @@ def part_html(e, cls=""):
     if w and wx and len(wx) == len(toks):   # word_x.py: each word under its ink
         words = "".join(f'<span style="left:{float(a) * 100:.2f}%;width:{(float(b) - float(a)) * 100:.2f}%">{esc(t)}</span>'
                         for t, (a, b) in zip(toks, wx))
-        return f'<div class="{cls}">{img}<div class="la wl" lang="la" data-h="{(int(w[1]) - 12) / int(w[0]):.4f}">{words}</div></div>'
+        return f'<div class="{cls}">{img}<div class="la wl{" own" if own else ""}" lang="la" data-h="{(int(w[1]) - 12) / int(w[0]):.4f}">{words}</div></div>'
     return f'<div class="{cls}">{img}<div class="la" lang="la">{esc(e["text"]) or "∅"}</div></div>'
 
 
@@ -506,7 +584,7 @@ def row_html(e):
     pair = e.get("before") or e.get("after")
     parts = "".join(f'<div class="part"><div class="loc">{w} · {esc(p["label"])}</div>{part_html(p)}</div>'
                     for w, ps in (("line before", e.get("before", [])),) for p in ps)
-    parts += part_html(e)
+    parts += part_html(e, own=True)   # only the row's own line has words to mark
     parts += "".join(f'<div class="part"><div class="loc">{w} · {esc(p["label"])}</div>{part_html(p)}</div>'
                      for w, ps in (("line after", e.get("after", [])),) for p in ps)
     tag = esc(e["bin"]) if e.get("bin") and e["bin"] not in BINS else ""   # a given tag (headings); line-sort bins stay hidden
@@ -514,7 +592,8 @@ def row_html(e):
             f'<div class="loc"><span>{esc(e["label"])}</span>'
             f'{"<span class=\"tag pair\">read the pair</span>" if pair else ""}'
             f'{"<span class=\"tag\">" + tag + "</span>" if tag else ""}'
-            f'<span class="err">not saved, tap again</span><span class="tag mark">WRONG</span></div>'
+            f'<span class="err">not saved, tap again</span><span class="end"><span class="tag flagged-tag">FLAGGED</span>'
+            f'<span class="tag mark">WRONG</span><button class="flag" type="button" aria-pressed="false">flag</button></span></div>'
             f'{parts}</div>')
 
 
@@ -556,18 +635,26 @@ def check_queue(q: dict) -> list[str]:
 
 
 def body_of(what: str, b) -> dict:
-    """The exact JSON shape of each write, or ValueError; the shape a page from before sends, Stale."""
+    """The exact JSON shape of each write, or ValueError; the shape a page from before sends, Stale.
+    The flags and word marks (`flag`, `words`; `flagged`, `words`) come together or not at all: a
+    page from before them sends neither, and its writes leave them be (mark())."""
     keys = {"mark": {"id", "wrong", "sig", "load", "seq"}, "checked": {"wrong", "sig", "op"}}[what]
+    extra = {"mark": {"flag", "words"}, "checked": {"flagged", "words"}}[what]
     num = lambda v: isinstance(v, int) and not isinstance(v, bool) and v >= 0
     if isinstance(b, dict) and set(b) == keys - {"load", "seq", "op"}:
         raise Stale("a page from before this server; reload it")
-    if not isinstance(b, dict) or set(b) != keys or not isinstance(b["sig"], str):
-        raise ValueError(f"/{what} takes exactly {sorted(keys)}")
-    if what == "mark" and not (isinstance(b["id"], str) and isinstance(b["wrong"], bool) and num(b["load"]) and num(b["seq"])):
-        raise ValueError("/mark: id is text, wrong is true or false, load and seq whole numbers")
+    if not isinstance(b, dict) or set(b) not in (keys, keys | extra) or not isinstance(b["sig"], str):
+        raise ValueError(f"/{what} takes exactly {sorted(keys)}, or those and {sorted(extra)}")
+    if what == "mark" and not (isinstance(b["id"], str) and isinstance(b["wrong"], bool) and num(b["load"]) and num(b["seq"])
+                               and ("flag" not in b or isinstance(b["flag"], bool) and isinstance(b["words"], list))):
+        raise ValueError("/mark: id is text, wrong and flag true or false, words a list, load and seq whole numbers")
     if what == "checked" and not (isinstance(b["wrong"], list) and all(isinstance(i, str) for i in b["wrong"])
                                   and isinstance(b["op"], str) and 0 < len(b["op"]) <= 100):
         raise ValueError("/checked: wrong is a list of ids, op is text")
+    if what == "checked" and "words" in b and not (
+            isinstance(b["flagged"], list) and all(isinstance(i, str) for i in b["flagged"]) and isinstance(b["words"], dict)
+            and all(isinstance(v, list) and all(num(k) for k in v) for v in b["words"].values())):
+        raise ValueError("/checked: flagged is a list of ids, words {id: [whole numbers]}")
     return b
 
 
@@ -590,6 +677,7 @@ def serve(a):
     if missing:
         raise SystemExit(f"{len(missing)} lines have no ink: {missing[:5]}")
     pg = q["page"]
+    nwords = {e["id"]: len(e["text"].split()) for e in q["entries"]}
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *x):
@@ -631,8 +719,9 @@ def serve(a):
                     raise ValueError("no body, or too long")
                 b = body_of(what, json.loads(self.rfile.read(n).decode()))
                 if what == "mark":
-                    return self._json(200, mark(store, pg, rows, b["id"], b["wrong"], b["sig"], (b["load"], b["seq"])))
-                return self._json(200, checked(store, pg, rows, b["sig"], b["wrong"], b["op"]))
+                    return self._json(200, mark(store, pg, rows, b["id"], b["wrong"], b["sig"], (b["load"], b["seq"]),
+                                                b.get("flag"), b.get("words"), nwords.get(b["id"])))
+                return self._json(200, checked(store, pg, rows, b["sig"], b["wrong"], b["op"], b.get("flagged"), b.get("words")))
             except Stale as e:
                 return self._json(409, {"error": "stale", "detail": str(e)})
             except Differs as e:
@@ -797,8 +886,8 @@ const fs = require('fs'), vm = require('vm');
 const {js, state, ids, scenario} = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 function mk(id){ const s = new Set(), e = {dataset:{id}, textContent:'', className:'', disabled:false, ls:{}, s,
   classList:{toggle:(c, on) => (on === undefined ? !s.has(c) : on) ? s.add(c) : s.delete(c)},
-  setAttribute(){}, addEventListener(t, f){ (e.ls[t] ||= []).push(f); }}; return e; }
-const rows = ids.map(mk), by = {'#nwrong': mk(), '#done': mk(), '#status': mk()}, on = {};
+  setAttribute(){}, addEventListener(t, f){ (e.ls[t] ||= []).push(f); }, querySelector: s => (e.q || {})[s] || null}; return e; }
+const rows = ids.map(id => Object.assign(mk(id), {q: {'.flag': mk(), '.own': {children: [mk(), mk(), mk()]}}})), by = {'#nwrong': mk(), '#done': mk(), '#status': mk()}, on = {};
 global.document = {getElementById: () => ({textContent: JSON.stringify(state)}), querySelector: s => by[s],
   querySelectorAll: () => rows, visibilityState: 'visible', addEventListener(t, f){ (on[t] ||= []).push(f); }};
 global.window = {addEventListener(){}};
@@ -809,7 +898,10 @@ global.fetch = async (path, opt) => {
   const body = opt.method === 'POST' ? JSON.parse(opt.body) : undefined;
   sent.push({path, body});
   if (path === 'mark'){ const w = new Set(srv.wrong); body.wrong ? w.add(body.id) : w.delete(body.id);
-    srv.wrong = ids.filter(i => w.has(i)); srv.rev++; srv.history = srv.history.concat([{id: body.id, wrong: body.wrong}]); }
+    srv.wrong = ids.filter(i => w.has(i));
+    const f = new Set(srv.flagged || []); body.flag ? f.add(body.id) : f.delete(body.id); srv.flagged = ids.filter(i => f.has(i));
+    srv.words = Object.assign({}, srv.words); if (body.words && body.words.length) srv.words[body.id] = body.words; else delete srv.words[body.id];
+    srv.rev++; srv.history = srv.history.concat([{id: body.id, wrong: body.wrong}]); }
   if (path === 'checked'){ srv.checked_at = '2026-12-12T10:00:00-06:00'; srv.check_op = body.op; srv.rev++;
     srv.history = srv.history.concat([{checked: true, wrong: srv.wrong}]); }
   const m = body ? mode : 'ok';
@@ -836,6 +928,30 @@ const tap = i => rows[i].ls.click[0]();
   if (scenario === 'lostcheck'){
     mode = 'lost'; by['#done'].ls.click[0](); await settle();
     out.status = by['#status'].textContent; out.cls = by['#status'].className;
+  }
+  if (scenario === 'flagword'){
+    const ev = () => ({stopped: false, stopPropagation(){ this.stopped = true; }}), eq = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+    const fb = rows[0].q['.flag'], e1 = ev();
+    fb.ls.click[0](e1); await settle();
+    out.flag = e1.stopped && eq(srv.flagged, [ids[0]]) && srv.wrong.length === 0 && rows[0].s.has('flagged') && !rows[0].s.has('wrong');
+    const sp = rows[1].q['.own'].children, e2 = ev();
+    sp[1].ls.click[0](e2); await settle();
+    out.word = e2.stopped && eq(srv.words, {[ids[1]]: [1]}) && eq(srv.wrong, [ids[1]]) && rows[1].s.has('wrong')
+      && sp[1].s.has('bad') && !sp[0].s.has('bad');
+    sp[1].ls.click[0](ev()); await settle();
+    const still = eq(srv.wrong, [ids[1]]) && eq(srv.words, {}) && rows[1].s.has('wrong') && !sp[1].s.has('bad');
+    sp[2].ls.click[0](ev()); await settle();
+    tap(1); await settle();   // the row tap clears the row and its words
+    out.unword = still && srv.wrong.length === 0 && eq(srv.words, {}) && !rows[1].s.has('wrong') && !sp[2].s.has('bad');
+    sp[0].ls.click[0](ev()); await settle();
+    by['#done'].ls.click[0](); await settle();
+    const c = sent.filter(x => x.path === 'checked').pop();
+    out.check = !!c && eq(c.body.flagged, [ids[0]]) && eq(c.body.words, {[ids[1]]: [0]}) && by['#status'].className === 'yes';
+    const n = sent.length, kd = {key: 'Enter', repeat: false, preventDefault(){}};
+    rows[2].ls.keydown[0]({...kd, target: rows[2].q['.flag']}); await settle();
+    const none = sent.length === n && !rows[2].s.has('wrong');
+    rows[2].ls.keydown[0]({...kd, target: rows[2]}); await settle();   // the control: a key on the row itself is a tap
+    out.key = none && rows[2].s.has('wrong');
   }
   console.log(JSON.stringify(out));
 })();
@@ -932,6 +1048,115 @@ def review2_cases(ok):
          lambda: (lambda o: o["cls"] == "yes" and o["status"].startswith("Checked"))(_js("lostcheck", [A, B, C])))
 
 
+def flag_word_cases(ok):
+    """A row flagged to look at again, and words marked wrong (John, 12-14)."""
+    def case(name, fn):
+        try:
+            r = fn()
+        except Exception as e:
+            print(f"     {name}: raised {type(e).__name__}: {e}")
+            return ok(name, False)
+        ok(name, bool(r))
+
+    A, B, C = (f"t1-p0022-L-0{k}" for k in range(3))
+    L = 1765600000000
+    ent = lambda i, **k: {"id": i, "label": i, "text": "una duo tres", "crop": None, "bin": "noise", "before": [], "after": [], **k}
+    q = {"page": 98, "index": 1, "of": 1, "title": "t", "made_from": "test", "rows": [A, B, C],
+         "entries": [ent(A), ent(B, after=[ent(C + "x")]), ent(C)]}
+    procs, seq = [], iter(range(1, 1000))
+    with tempfile.TemporaryDirectory() as tdn:
+        td = Path(tdn)
+        try:
+            name = "quick-check-p89.json"
+            p, port = _server(td, q, name=name); procs.append(p)
+            sg = (_http(port, "/state")[1] or {}).get("sig")
+            m = lambda i, w, f, ws, **k: _http(port, "/mark", {"id": i, "wrong": w, "flag": f, "words": ws, "sig": sg,
+                                                                "load": L, "seq": next(seq), **k})
+            st = lambda: _http(port, "/state")[1]
+            r = m(A, False, True, [])
+            case("flag/word: a flag saves, and does not mark the row wrong",
+                 lambda: r[0] == 200 and st()["flagged"] == [A] and st()["wrong"] == [])
+            r = m(B, True, False, [2, 0])
+            case("flag/word: a word mark saves, its row wrong, the words in order",
+                 lambda: r[0] == 200 and st()["words"] == {B: [0, 2]} and st()["wrong"] == [B])
+            p.terminate(); p.wait()
+            p, port = _server(td, q, name=name); procs.append(p)
+            case("flag/word: flag and word marks read back by a new server",
+                 lambda: st()["flagged"] == [A] and st()["words"] == {B: [0, 2]} and st()["wrong"] == [B])
+            case("flag/word: ... and stored in the rulings file",
+                 lambda: (lambda d: d["flagged"] == [A] and d["words"] == {B: [0, 2]})(json.loads((td / name).read_text())))
+            # the row's whole intent: clearing the row clears its words; a row's words without the row wrong refused
+            case("flag/word: words on a row not marked wrong refused",
+                 lambda: m(C, False, False, [1])[0] == 400 and st()["words"] == {B: [0, 2]})
+            case("flag/word: unmarking the last word leaves the row wrong",
+                 lambda: m(B, True, False, [])[0] == 200 and st()["words"] == {} and st()["wrong"] == [B])
+            m(B, True, False, [1])
+            case("flag/word: a mark without flag and words (a page from before) clearing the row clears its words",
+                 lambda: _http(port, "/mark", {"id": B, "wrong": False, "sig": sg, "load": L, "seq": next(seq)})[0] == 200
+                 and st()["words"] == {} and st()["wrong"] == [] and st()["flagged"] == [A])
+            # bad input
+            case("flag/word: a flag on a line not a row refused",
+                 lambda: m(C + "x", False, True, [])[0] == 400 and m("t1-p0022-L-09", False, True, [])[0] == 400 and st()["flagged"] == [A])
+            for bad in ([3], [-1], [True], ["1"], [1.0], [1, 1], 1, None):
+                case(f"flag/word: word indices {bad!r} refused", lambda: m(C, True, False, bad)[0] == 400 and st()["words"] == {})
+            case("flag/word: a flag that is not true/false refused", lambda: m(C, False, 1, [])[0] == 400 and st()["flagged"] == [A])
+            # a check sees flags and words; a change after it unsettles it
+            n0 = len(st()["history"])
+            m(A, False, True, [])
+            case("flag/word: a flag write that changes nothing adds no history", lambda: len(st()["history"]) == n0)
+            m(C, True, False, [1])
+            s = st()
+            case("flag/word: a check from a page showing other flags refused",
+                 lambda: _http(port, "/checked", {"sig": sg, "wrong": s["wrong"], "flagged": [], "words": s["words"], "op": "o1"})[0] == 409)
+            case("flag/word: a check from a page showing other words refused",
+                 lambda: _http(port, "/checked", {"sig": sg, "wrong": s["wrong"], "flagged": s["flagged"], "words": {C: [2]}, "op": "o2"})[0] == 409)
+            case("flag/word: a check with words of a bad shape refused",
+                 lambda: _http(port, "/checked", {"sig": sg, "wrong": s["wrong"], "flagged": s["flagged"], "words": [1], "op": "o3"})[0] == 400)
+            done = _http(port, "/checked", {"sig": sg, "wrong": s["wrong"], "flagged": s["flagged"], "words": s["words"], "op": "o4"})
+            fd = lambda: findings(json.loads((td / name).read_text()))
+            case("flag/word: a checked page's findings carry the flags and words",
+                 lambda: done[0] == 200 and fd() == {"verdicts": {A: "right", B: "right", C: "wrong"}, "flagged": [A], "words": {C: [1]}})
+            m(A, False, False, [])
+            case("flag/word: a flag changed after the check unsettles it",
+                 lambda: verdicts(json.loads((td / name).read_text())) is None and fd() is None)
+            s = st()
+            _http(port, "/checked", {"sig": sg, "wrong": s["wrong"], "flagged": s["flagged"], "words": s["words"], "op": "o5"})
+            m(C, True, False, [0, 1])
+            case("flag/word: a word changed after the check unsettles it", lambda: fd() is None)
+        finally:
+            for p in procs:
+                p.terminate(); p.wait()
+
+        # an old rulings file, with no flags or words, loads and behaves as before
+        old = {"page": 88, "rows": [A, B, C], "sig": sig([A, B, C]), "rev": 4, "wrong": [B],
+               "checked_at": "2026-12-13T10:00:00-06:00", "check_op": "op-x", "seqs": {B: [L, 3]},
+               "history": [{"at": "2026-12-13T09:59:00-06:00", "id": B, "wrong": True},
+                           {"at": "2026-12-13T10:00:00-06:00", "checked": True, "wrong": [B], "op": "op-x"}]}
+        store = td / "quick-check-p88.json"
+        store.write_text(json.dumps(old))
+        raw = store.read_bytes()
+        st0 = load(store, 88, [A, B, C])
+        case("flag/word: an old file loads as before, with no flags or words",
+             lambda: all(st0[k] == old[k] for k in old) and st0["flagged"] == [] and st0["words"] == {}
+             and verdicts(st0) == verdicts(old) == {A: "right", B: "wrong", C: "right"} and store.read_bytes() == raw)
+        case("flag/word: an old file's findings: its verdicts, nothing flagged",
+             lambda: findings(old) == {"verdicts": verdicts(old), "flagged": [], "words": {}})
+        case("flag/word: an old-shape check still records against an old file",
+             lambda: checked(store, 88, [A, B, C], sig([A, B, C]), [B], "op-y")["checked_at"])
+
+    # the page's side
+    try:
+        o = _js("flagword", [A, B, C])
+    except Exception as e:
+        print(f"     flag/word page: raised {type(e).__name__}: {e}")
+        o = {}
+    case("flag/word page: the flag button saves a flag, does not mark the row, stops the tap", lambda: o["flag"])
+    case("flag/word page: a word tap saves the word, marks the row wrong, stops the tap", lambda: o["word"])
+    case("flag/word page: unmarking the word leaves the row wrong; a row tap then clears it", lambda: o["unword"])
+    case("flag/word page: the check sends the flags and words", lambda: o["check"])
+    case("flag/word page: a key on the flag button is not a row tap", lambda: o["key"])
+
+
 def selftest():
     fails = []
     def ok(name, cond):
@@ -987,6 +1212,7 @@ def selftest():
 
     review_cases(ok)
     review2_cases(ok)
+    flag_word_cases(ok)
 
     ok("label", label("t1-p0147-L-32") == "t1 p. 147 L line 33" and label("t1-p0006-L-00+h0") == "t1 p. 6 L line 1 +h0")
     ok("print form: æ, guillemets",
