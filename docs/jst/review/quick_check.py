@@ -332,8 +332,8 @@ main{max-width:1040px;margin:0 auto}
 .mark{display:none;background:#b3261e;color:#fff;margin-left:auto;font-size:14px;padding:.15em .7em}
 img.ink{display:block;width:100%;height:auto;margin:.35rem 0 .2rem}
 .la{font-family:Charter,"Iowan Old Style",Georgia,serif;font-size:1.9rem;line-height:1.35;overflow-wrap:anywhere}
-.wl{position:relative;height:1.35em;overflow:visible;white-space:nowrap}
-.wl span{position:absolute;top:0;display:flex;justify-content:center;transform-origin:50% 50%}
+.wl{position:relative;height:1.25em;overflow:visible;white-space:nowrap;font-family:'Old Standard TT','Century Schoolbook',Georgia,serif}
+.wl span{position:absolute;top:0;transform-origin:0 50%}
 .part{border-top:1px dashed #d9d4c7;margin-top:.5rem;padding-top:.3rem}
 .part .loc{color:#8a857a}
 .noink{color:#a33}
@@ -449,21 +449,17 @@ document.addEventListener('visibilitychange', async () => {
 });
 window.addEventListener('pageshow', e => { if (e.persisted) refresh(); });
 document.querySelectorAll('img.ink').forEach(i => { i.addEventListener('load', show); i.addEventListener('error', show); });
-// each word centred under its ink: one type size a row, the size at which its middle word fills its ink;
-// a word still wider than its ink is narrowed to fit, never moved
+// each word under its ink, letter under letter as near as the faces allow: the type as tall as the
+// printed line, each word stretched or narrowed to the exact width of its ink
 function fit(){
   document.querySelectorAll('.wl').forEach(l => {
     const sp = [...l.children], W = l.clientWidth;
     if (!W || !sp.length) return;
+    l.style.fontSize = Math.max(11, parseFloat(l.dataset.h) * W * 0.98) + 'px';
     sp.forEach(s => { s.style.transform = ''; s.style.width = 'auto'; });
-    l.style.fontSize = '20px';
-    const r = sp.map(s => (parseFloat(s.dataset.w) / 100 * W) / s.offsetWidth).sort((a, b) => a - b);
-    const px = Math.max(11, Math.min(40, 20 * r[r.length >> 1]));
-    l.style.fontSize = px + 'px';
     const nat = sp.map(s => s.offsetWidth);
     sp.forEach((s, k) => { const room = parseFloat(s.dataset.w) / 100 * W;
-      s.style.width = s.dataset.w;
-      if (nat[k] > room) s.style.transform = `scaleX(${room / nat[k]})`; });
+      if (nat[k]) s.style.transform = `scaleX(${room / nat[k]})`; });
   });
 }
 if (document.fonts){   // a real page (the self-test's page has no layout)
@@ -490,7 +486,7 @@ def part_html(e, cls=""):
     if w and wx and len(wx) == len(toks):   # word_x.py: each word under its ink
         words = "".join(f'<span style="left:{float(a) * 100:.2f}%;width:{(float(b) - float(a)) * 100:.2f}%">{esc(t)}</span>'
                         for t, (a, b) in zip(toks, wx))
-        return f'<div class="{cls}">{img}<div class="la wl" lang="la">{words}</div></div>'
+        return f'<div class="{cls}">{img}<div class="la wl" lang="la" data-h="{(int(w[1]) - 12) / int(w[0]):.4f}">{words}</div></div>'
     return f'<div class="{cls}">{img}<div class="la" lang="la">{esc(e["text"]) or "∅"}</div></div>'
 
 
@@ -515,7 +511,7 @@ def page(q, st, next_url=None):
     nxt += f' · <a href="{esc(next_url)}">next page →</a></div>' if next_url else "</div>"
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{esc(q["title"])}</title><style>{CSS}</style></head><body>'
+            f'<title>{esc(q["title"])}</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT&display=swap"><style>{CSS}</style></head><body>'
             f'<header><b>{esc(q["title"])}</b> · {len(q["entries"])} lines · <span id="nwrong">0</span> wrong</header>'
             f'<main><p class="do">Tap any line that does not read as the ink. Then press Checked this page.</p>'
             f'{"".join(row_html(e) for e in q["entries"])}</main>'
