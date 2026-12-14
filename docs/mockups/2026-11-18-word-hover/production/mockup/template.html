@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Word Hover, NE Book I</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Sofia+Sans:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap">
+<script>
+  (function () {
+    try {
+      var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    } catch (e) { document.documentElement.dataset.theme = 'light'; }
+  })();
+</script>
+<style>/*CSS*/</style>
+<style>
+/* Mock-up only: the hover marks, on top of the live reader's own stylesheet. */
+:root { --mk-fill: #f1dc98; --mk-red: #b42419; --mk-gold: #b8901e; --mk-dim: .3; }
+:root[data-theme="dark"] { --mk-fill: #5d4b18; --mk-red: #ff7b70; --mk-gold: #c9a227; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --mk-fill: #5d4b18; --mk-red: #ff7b70; --mk-gold: #c9a227; } }
+body { background: var(--bg, #ebeae4); }
+.reader-body .w { border-radius: 2px; }
+.reader-body .tok.mk-lit, .reader-body .w.mk-lit { background: var(--mk-fill); }
+.reader-body .w.mk-loose { box-shadow: inset 0 -2px 0 var(--mk-gold); }
+.reader-body .w.mk-sup { text-decoration: underline dashed var(--mk-gold) 1.5px; text-underline-offset: 4px; }
+.reader-body .mk-src { box-shadow: inset 0 -2px 0 var(--mk-red); }
+.reader-body .tok.mk-src.mk-lit, .reader-body .w.mk-src.mk-lit { box-shadow: inset 0 -2px 0 var(--mk-red); }
+/* dim by colour, so punctuation between the words fades too; the marked sentences keep the reader's ink */
+.mk-sent .reader-body.mk-on .line-text, .mk-sent .reader-body.mk-on .overlay-prose { color: var(--mk-faded); transition: color .12s; }
+.mk-sent .reader-body.mk-on .tok.mk-ctx, .mk-sent .reader-body.mk-on .w.mk-ctx { color: var(--mk-ink); }
+/* the flip bar */
+.mk-bar { position: fixed; z-index: 50; right: max(12px, env(safe-area-inset-right, 0px)); bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; padding: 8px 12px; border-radius: 10px;
+  background: var(--paper, #f1f0eb); border: 1px solid var(--line, #d9d8d2); box-shadow: 0 6px 24px rgba(0,0,0,.12);
+  font: 500 13px/1 "Sofia Sans", system-ui, sans-serif; color: var(--ink, #141413); }
+.mk-bar .g { display: flex; align-items: center; gap: 2px; }
+.mk-bar .g span { color: var(--faint, #6a6964); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; margin-right: 6px; }
+.mk-bar button { font: inherit; color: var(--mid, #5d5c57); background: none; border: 0; border-bottom: 2px solid transparent; padding: 6px 8px; min-height: 32px; cursor: pointer; }
+.mk-bar button[aria-pressed="true"] { color: var(--ink, #141413); border-bottom-color: currentColor; }
+</style>
+</head>
+<body data-work="EN" data-book="1" data-books="10">
+<div class="frame dir-b pg-reader"><div class="b-rd">
+<!--BODY-->
+</div></div>
+<div class="mk-bar" role="toolbar" aria-label="Mock-up">
+  <div class="g" role="group" aria-label="Mark"><span>Mark</span>
+    <button data-mode="sent" aria-pressed="true">Sentence</button><button data-mode="fill" aria-pressed="false">Words only</button></div>
+  <div class="g" role="group" aria-label="English"><span>English</span>
+    <button data-eng="lit" aria-pressed="false">Literal</button><button data-eng="all" aria-pressed="true">All</button></div>
+</div>
+<script>
+const D = /*DATA*/null;
+const rb = document.querySelector('.reader-body');
+// Greek: every .tok in order -> [chapter, local token number]
+const toks = [...rb.querySelectorAll('.tok')];
+const tokAt = {};                       // "c:t" -> element
+let gi = 0;
+D.chapters.forEach((c, ci) => { for (let t = 0; t < D.ntoks[ci]; t++) { const el = toks[gi++]; el.dataset.c = c; el.dataset.t = t; tokAt[c + ':' + t] = el; } });
+// English: wrap words of each chapter's rows; map live word order -> cut word number
+const WORD = /[A-Za-z’'-]+/g, wordAt = {}, live = {};
+for (const row of rb.querySelectorAll('.seg-row[data-chapter]')) {
+  const c = row.dataset.chapter, col = row.querySelector('.english-col'); if (!col || !D.wmap[c]) continue;
+  const tw = document.createTreeWalker(col, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('.fn-marker, .bk-num') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
+  for (const n of nodes) {
+    const s = n.nodeValue; let last = 0, m; const frag = document.createDocumentFragment(); WORD.lastIndex = 0;
+    while ((m = WORD.exec(s))) {
+      if (m.index > last) frag.append(s.slice(last, m.index));
+      const k = live[c] = (live[c] ?? -1) + 1, w = D.wmap[c][k];
+      const sp = document.createElement('span'); sp.className = 'w'; sp.textContent = m[0];
+      if (w >= 0) { sp.dataset.c = c; sp.dataset.w = w; wordAt[c + ':' + w] = sp; }
+      frag.append(sp); last = m.index + m[0].length;
+    }
+    if (last < s.length) frag.append(s.slice(last));
+    n.replaceWith(frag);
+  }
+}
+// unit lookups
+const unitOfTok = {}, unitsOfWord = {};
+for (const c of D.chapters) for (const u of D.align[c]) {
+  u.c = c;
+  for (const t of u.t) unitOfTok[c + ':' + t] = u;
+  for (const k of ['lit', 'loose', 'sup']) for (const w of u[k]) (unitsOfWord[c + ':' + w] ||= []).push(u);
+}
+let mode = 'sent', eng = 'all', pinned = null;
+function inks() {                      // the reader's own text colour, and a faded copy of it
+  const c = getComputedStyle(rb.querySelector('.overlay-prose') || rb).color;
+  document.documentElement.style.setProperty('--mk-ink', c);
+  document.documentElement.style.setProperty('--mk-faded', `color-mix(in srgb, ${c} 30%, transparent)`);
+}
+inks();
+const marked = new Set();
+function mark(el, cls) { if (!el) return; el.classList.add(...cls); marked.add(el); }
+function clear() { for (const el of marked) el.classList.remove('mk-lit', 'mk-loose', 'mk-sup', 'mk-src', 'mk-ctx'); marked.clear(); rb.classList.remove('mk-on'); }
+function show(u, srcEl) {
+  clear(); if (!u) return;
+  const c = u.c, gs = new Set(u.t.map(t => D.gsent[c][t])), es = new Set();
+  for (const t of u.t) mark(tokAt[c + ':' + t], ['mk-lit']);
+  const kinds = eng === 'lit' ? ['lit'] : ['lit', 'loose', 'sup'];
+  for (const k of kinds) for (const w of u[k]) { mark(wordAt[c + ':' + w], ['mk-' + k]); es.add(D.esent[c][w]); }
+  if (mode === 'sent') {
+    D.gsent[c].forEach((s, t) => { if (gs.has(s)) mark(tokAt[c + ':' + t], ['mk-ctx']); });
+    if (!es.size && srcEl && srcEl.dataset.w) es.add(D.esent[c][+srcEl.dataset.w]);
+    D.esent[c].forEach((s, w) => { if (es.has(s)) mark(wordAt[c + ':' + w], ['mk-ctx']); });
+    rb.classList.add('mk-on');
+  }
+  if (srcEl) mark(srcEl, ['mk-src', 'mk-ctx']);
+}
+function unitFor(el) {
+  if (!el) return null;
+  if (el.classList.contains('tok') && el.dataset.c) return unitOfTok[el.dataset.c + ':' + el.dataset.t];
+  if (el.classList.contains('w') && el.dataset.w) { const us = unitsOfWord[el.dataset.c + ':' + el.dataset.w] || []; return us.find(u => u.lit.includes(+el.dataset.w)) || us[0]; }
+  return null;
+}
+const target = ev => ev.target.closest && ev.target.closest('.tok, .w');
+rb.addEventListener('pointerover', ev => { if (pinned || ev.pointerType === 'touch') return; const el = target(ev); const u = unitFor(el); if (u) show(u, el); });
+rb.addEventListener('pointerleave', ev => { if (!pinned && ev.pointerType !== 'touch') clear(); });
+rb.addEventListener('click', ev => {
+  const el = target(ev); const u = unitFor(el);
+  if (!u || pinned === el) { pinned = null; clear(); return; }
+  pinned = el; show(u, el);
+});
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape') { pinned = null; clear(); } });
+document.documentElement.classList.add('mk-sent');
+document.querySelectorAll('.mk-bar [data-mode]').forEach(b => b.addEventListener('click', () => {
+  mode = b.dataset.mode; document.documentElement.classList.toggle('mk-sent', mode === 'sent');
+  document.querySelectorAll('.mk-bar [data-mode]').forEach(x => x.setAttribute('aria-pressed', x === b)); if (pinned) show(unitFor(pinned), pinned);
+}));
+document.querySelectorAll('.mk-bar [data-eng]').forEach(b => b.addEventListener('click', () => {
+  eng = b.dataset.eng; document.querySelectorAll('.mk-bar [data-eng]').forEach(x => x.setAttribute('aria-pressed', x === b)); if (pinned) show(unitFor(pinned), pinned);
+}));
+</script>
+</body>
+</html>

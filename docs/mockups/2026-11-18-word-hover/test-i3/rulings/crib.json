@@ -1,0 +1,1234 @@
+{
+  "tokens": [
+    {
+      "id": "a3.1",
+      "cand": 0,
+      "lemma": "ἄπειρος",
+      "parse": "masc/fem nom sg",
+      "gloss": "without experience of",
+      "lsj": "without trial or experience of a thing"
+    },
+    {
+      "id": "a3.2",
+      "cand": 0,
+      "lemma": "γάρ",
+      "parse": "indeclform (particle)",
+      "gloss": "for",
+      "lsj": "introducing the reason or cause of what precedes, for"
+    },
+    {
+      "id": "a3.3",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "fem gen pl",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a3.4",
+      "cand": 0,
+      "lemma": "κατά",
+      "parse": "indeclform (prep)",
+      "gloss": "concerning",
+      "lsj": "in relation to, concerning"
+    },
+    {
+      "id": "a3.5",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "masc acc sg",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a3.6",
+      "cand": 0,
+      "lemma": "βίος",
+      "parse": "masc acc sg",
+      "gloss": "life",
+      "lsj": "mode of life"
+    },
+    {
+      "id": "a3.7",
+      "cand": 0,
+      "lemma": "πρᾶξις",
+      "parse": "fem gen pl",
+      "gloss": "actions",
+      "lsj": "action, act"
+    },
+    {
+      "id": "a3.8",
+      "cand": 1,
+      "lemma": "ὁ",
+      "parse": "masc nom/voc pl",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a3.9",
+      "cand": 0,
+      "lemma": "λόγος",
+      "parse": "masc nom/voc pl",
+      "gloss": "discourses",
+      "lsj": "discourse and reflection on reality"
+    },
+    {
+      "id": "a3.10",
+      "cand": 0,
+      "lemma": "δέ",
+      "parse": "indeclform (particle)",
+      "gloss": "but",
+      "lsj": "but: adversative and copulative Particle"
+    },
+    {
+      "id": "a3.11",
+      "cand": 0,
+      "lemma": "ἐκ",
+      "parse": "proclitic indeclform (prep)",
+      "gloss": "from",
+      "lsj": "from out of, freq. also simply, from"
+    },
+    {
+      "id": "a4.0",
+      "cand": 0,
+      "lemma": "οὗτος",
+      "parse": "masc/fem/neut gen pl",
+      "gloss": "these",
+      "lsj": "demonstr. Pron., this"
+    },
+    {
+      "id": "a4.1",
+      "cand": 0,
+      "lemma": "καί",
+      "parse": "indeclform (conj)",
+      "gloss": "and",
+      "lsj": "copulative, and"
+    },
+    {
+      "id": "a4.2",
+      "cand": 0,
+      "lemma": "περί",
+      "parse": "indeclform (prep)",
+      "gloss": "about",
+      "lsj": "about, concerning"
+    },
+    {
+      "id": "a4.3",
+      "cand": 0,
+      "lemma": "οὗτος",
+      "parse": "masc/fem/neut gen pl",
+      "gloss": "these",
+      "lsj": "demonstr. Pron., this"
+    },
+    {
+      "id": "a4.4",
+      "cand": 0,
+      "lemma": "ἔτι",
+      "parse": "indeclform (adverb)",
+      "gloss": "besides",
+      "lsj": "still, besides"
+    },
+    {
+      "id": "a4.5",
+      "cand": 0,
+      "lemma": "δέ",
+      "parse": "indeclform (particle)",
+      "gloss": "but",
+      "lsj": "but: adversative and copulative Particle"
+    },
+    {
+      "id": "a4.6",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "masc/neut dat pl",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a4.7",
+      "cand": 0,
+      "lemma": "πάθος",
+      "parse": "neut dat pl",
+      "gloss": "emotions",
+      "lsj": "of the soul, emotion, passion"
+    },
+    {
+      "id": "a4.8",
+      "cand": 0,
+      "lemma": "ἀκολουθητικός",
+      "parse": "masc nom sg",
+      "gloss": "disposed to follow",
+      "lsj": "disposed to follow"
+    },
+    {
+      "id": "a4.9",
+      "cand": 0,
+      "lemma": "εἰμί",
+      "parse": "pres part act masc nom sg",
+      "gloss": "being",
+      "lsj": "to be, the Copula connecting the predicate with the Subject"
+    },
+    {
+      "id": "a5.0",
+      "cand": 0,
+      "lemma": "μάταιος",
+      "parse": "adverbial",
+      "gloss": "to no purpose",
+      "lsj": "to no purpose"
+    },
+    {
+      "id": "a5.1",
+      "cand": 1,
+      "lemma": "ἀκούω",
+      "parse": "fut ind mid 3rd sg",
+      "gloss": "[he] will listen",
+      "lsj": "listen to, give ear to"
+    },
+    {
+      "id": "a5.2",
+      "cand": 0,
+      "lemma": "καί",
+      "parse": "indeclform (conj)",
+      "gloss": "and",
+      "lsj": "copulative, and"
+    },
+    {
+      "id": "a5.3",
+      "cand": 0,
+      "lemma": "ἀνωφελής",
+      "parse": "adverbial (attic epic doric)",
+      "gloss": "unprofitably",
+      "lsj": "unprofitable, useless"
+    },
+    {
+      "id": "a5.4",
+      "cand": 0,
+      "lemma": "ἐπεί",
+      "parse": "indeclform (conj)",
+      "gloss": "since",
+      "lsj": "since, seeing that"
+    },
+    {
+      "id": "a5.5",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a5.6",
+      "cand": 0,
+      "lemma": "τέλος",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "end",
+      "lsj": "the end or purpose of action"
+    },
+    {
+      "id": "a5.7",
+      "cand": 0,
+      "lemma": "εἰμί",
+      "parse": "pres ind act 3rd sg",
+      "gloss": "is",
+      "lsj": "to be, the Copula connecting the predicate with the Subject"
+    },
+    {
+      "id": "a5.8",
+      "cand": 0,
+      "lemma": "οὐ",
+      "parse": "proclitic indeclform (adverb)",
+      "gloss": "not",
+      "lsj": "the negative of fact and statement"
+    },
+    {
+      "id": "a6.0",
+      "cand": 0,
+      "lemma": "γνῶσις",
+      "parse": "fem nom sg",
+      "gloss": "knowledge",
+      "lsj": "knowing, knowledge"
+    },
+    {
+      "id": "a6.1",
+      "cand": 0,
+      "lemma": "ἀλλά",
+      "parse": "indeclform (adverb)",
+      "gloss": "but",
+      "lsj": "in simple oppositions, but"
+    },
+    {
+      "id": "a6.2",
+      "cand": 0,
+      "lemma": "πρᾶξις",
+      "parse": "fem nom sg",
+      "gloss": "action",
+      "lsj": "moral action"
+    },
+    {
+      "id": "a6.3",
+      "cand": 1,
+      "lemma": "διαφέρω",
+      "parse": "pres ind act 3rd sg",
+      "gloss": "[it] makes a difference",
+      "lsj": "impers., διαφέρει it makes a difference"
+    },
+    {
+      "id": "a6.4",
+      "cand": 0,
+      "lemma": "δέ",
+      "parse": "indeclform (particle)",
+      "gloss": "but",
+      "lsj": "but: adversative and copulative Particle"
+    },
+    {
+      "id": "a6.5",
+      "cand": 0,
+      "lemma": "οὐδείς",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "not at all",
+      "lsj": "οὐδέν as Adv., not at all"
+    },
+    {
+      "id": "a6.6",
+      "cand": 0,
+      "lemma": "νέος",
+      "parse": "masc nom sg",
+      "gloss": "young",
+      "lsj": "young, youthful"
+    },
+    {
+      "id": "a6.7",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "fem acc sg (attic epic ionic)",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a6.8",
+      "cand": 0,
+      "lemma": "ἡλικία",
+      "parse": "fem acc sg (attic doric aeolic)",
+      "gloss": "age",
+      "lsj": "time of life, age"
+    },
+    {
+      "id": "a6.9",
+      "cand": 0,
+      "lemma": "ἤ",
+      "parse": "indeclform (conj)",
+      "gloss": "or",
+      "lsj": "DISJUNCTIVE, or"
+    },
+    {
+      "id": "a7.0",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a7.1",
+      "cand": 0,
+      "lemma": "ἦθος",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "character",
+      "lsj": "disposition, character"
+    },
+    {
+      "id": "a7.2",
+      "cand": 0,
+      "lemma": "νεαρός",
+      "parse": "masc nom sg",
+      "gloss": "youthful",
+      "lsj": "youthful"
+    },
+    {
+      "id": "a7.3",
+      "cand": 0,
+      "lemma": "οὐ",
+      "parse": "proclitic indeclform (adverb)",
+      "gloss": "not",
+      "lsj": "the negative of fact and statement"
+    },
+    {
+      "id": "a7.4",
+      "cand": 0,
+      "lemma": "γάρ",
+      "parse": "indeclform (particle)",
+      "gloss": "for",
+      "lsj": "introducing the reason or cause of what precedes, for"
+    },
+    {
+      "id": "a7.5",
+      "cand": 0,
+      "lemma": "παρά",
+      "parse": "indeclform (prep)",
+      "gloss": "because of",
+      "lsj": "the necessary and sufficient cause or motive"
+    },
+    {
+      "id": "a7.6",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "masc acc sg",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a7.7",
+      "cand": 0,
+      "lemma": "χρόνος",
+      "parse": "masc acc sg",
+      "gloss": "time",
+      "lsj": "time"
+    },
+    {
+      "id": "a7.8",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "fem nom/voc sg",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a7.9",
+      "cand": 0,
+      "lemma": "ἔλλειψις",
+      "parse": "fem nom sg",
+      "gloss": "defect",
+      "lsj": "falling short, defect"
+    },
+    {
+      "id": "a7.10",
+      "cand": 0,
+      "lemma": "ἀλλά",
+      "parse": "indeclform (adverb)",
+      "gloss": "but",
+      "lsj": "in simple oppositions, but"
+    },
+    {
+      "id": "a8.0",
+      "cand": 0,
+      "lemma": "διά",
+      "parse": "indeclform (prep)",
+      "gloss": "because of",
+      "lsj": "by reason of, on account of"
+    },
+    {
+      "id": "a8.1",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a8.2",
+      "cand": 0,
+      "lemma": "κατά",
+      "parse": "indeclform (prep)",
+      "gloss": "according to",
+      "lsj": "according to"
+    },
+    {
+      "id": "a8.3",
+      "cand": 0,
+      "lemma": "πάθος",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "emotion",
+      "lsj": "of the soul, emotion, passion"
+    },
+    {
+      "id": "a8.4",
+      "cand": 0,
+      "lemma": "ζάω",
+      "parse": "pres inf act (epic doric)",
+      "gloss": "living",
+      "lsj": "prop. of animal life, live"
+    },
+    {
+      "id": "a8.5",
+      "cand": 0,
+      "lemma": "καί",
+      "parse": "indeclform (conj)",
+      "gloss": "and",
+      "lsj": "copulative, and"
+    },
+    {
+      "id": "a8.6",
+      "cand": 0,
+      "lemma": "διώκω",
+      "parse": "pres inf act (attic epic)",
+      "gloss": "pursuing",
+      "lsj": "pursue an object, seek after"
+    },
+    {
+      "id": "a8.7",
+      "cand": 0,
+      "lemma": "ἕκαστος",
+      "parse": "neut nom/voc/acc pl",
+      "gloss": "each [thing]",
+      "lsj": "each, opp. the whole body"
+    },
+    {
+      "id": "a8.8",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "masc/neut dat pl",
+      "gloss": "[for] the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a8.9",
+      "cand": 0,
+      "lemma": "γάρ",
+      "parse": "indeclform (particle)",
+      "gloss": "for",
+      "lsj": "introducing the reason or cause of what precedes, for"
+    },
+    {
+      "id": "a8.10",
+      "cand": 0,
+      "lemma": "τοιοῦτος",
+      "parse": "masc dat pl",
+      "gloss": "such [people]",
+      "lsj": "such as this"
+    },
+    {
+      "id": "a9.0",
+      "cand": 0,
+      "lemma": "ἀνόνητος",
+      "parse": "masc/fem nom sg",
+      "gloss": "unprofitable",
+      "lsj": "unprofitable"
+    },
+    {
+      "id": "a9.1",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "fem nom/voc sg",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a9.2",
+      "cand": 0,
+      "lemma": "γνῶσις",
+      "parse": "fem nom sg",
+      "gloss": "knowledge",
+      "lsj": "knowing, knowledge"
+    },
+    {
+      "id": "a9.3",
+      "cand": 0,
+      "lemma": "γίγνομαι",
+      "parse": "pres ind mp 3rd sg (ionic)",
+      "gloss": "becomes",
+      "lsj": "come into a certain state, become"
+    },
+    {
+      "id": "a9.4",
+      "cand": 0,
+      "lemma": "καθά",
+      "parse": "indeclform (adverb)",
+      "gloss": "just as",
+      "lsj": "according as, just as"
+    },
+    {
+      "id": "a9.5",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "masc/neut dat pl",
+      "gloss": "[for] the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a9.6",
+      "cand": 0,
+      "lemma": "ἀκρατής",
+      "parse": "masc/fem/neut dat pl",
+      "gloss": "[people] without self-control",
+      "lsj": "without command over oneself or oneʼs passions, incontinent"
+    },
+    {
+      "id": "a10.0",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "masc/neut dat pl",
+      "gloss": "[for] those",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a10.1",
+      "cand": 0,
+      "lemma": "δέ",
+      "parse": "indeclform (particle)",
+      "gloss": "but",
+      "lsj": "but: adversative and copulative Particle"
+    },
+    {
+      "id": "a10.2",
+      "cand": 0,
+      "lemma": "κατά",
+      "parse": "indeclform (prep)",
+      "gloss": "according to",
+      "lsj": "according to"
+    },
+    {
+      "id": "a10.3",
+      "cand": 0,
+      "lemma": "λόγος",
+      "parse": "masc acc sg",
+      "gloss": "reason",
+      "lsj": "reason as a faculty"
+    },
+    {
+      "id": "a10.4",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "fem acc pl",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a10.5",
+      "cand": 1,
+      "lemma": "ὄρεξις",
+      "parse": "fem nom/acc pl (attic)",
+      "gloss": "desires",
+      "lsj": "longing or yearning after a thing, desire for it"
+    },
+    {
+      "id": "a10.6",
+      "cand": 0,
+      "lemma": "ποιέω",
+      "parse": "pres part mp masc/neut dat pl (attic epic doric)",
+      "gloss": "making [for themselves]",
+      "lsj": "make for oneself"
+    },
+    {
+      "id": "a10.7",
+      "cand": 0,
+      "lemma": "καί",
+      "parse": "indeclform (conj)",
+      "gloss": "and",
+      "lsj": "copulative, and"
+    },
+    {
+      "id": "a10.8",
+      "cand": 0,
+      "lemma": "πράσσω",
+      "parse": "pres part act masc/neut dat pl (attic epic doric ionic)",
+      "gloss": "acting",
+      "lsj": "manage affairs, do business, act"
+    },
+    {
+      "id": "a11.0",
+      "cand": 1,
+      "lemma": "πολυωφελής",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "very useful",
+      "lsj": "very useful"
+    },
+    {
+      "id": "a11.1",
+      "cand": 0,
+      "lemma": "ἄν",
+      "parse": "indeclform (particle)",
+      "gloss": "would",
+      "lsj": "ἔλθοι ἄν he would come (under certain conditions)"
+    },
+    {
+      "id": "a11.2",
+      "cand": 3,
+      "lemma": "εἰμί",
+      "parse": "pres opt act 3rd sg",
+      "gloss": "be",
+      "lsj": "to be, the Copula connecting the predicate with the Subject"
+    },
+    {
+      "id": "a11.3",
+      "cand": 0,
+      "lemma": "ὁ",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "the",
+      "lsj": "definite or prepositive Article"
+    },
+    {
+      "id": "a11.4",
+      "cand": 0,
+      "lemma": "περί",
+      "parse": "indeclform (prep)",
+      "gloss": "about",
+      "lsj": "about, concerning"
+    },
+    {
+      "id": "a11.5",
+      "cand": 0,
+      "lemma": "οὗτος",
+      "parse": "masc/fem/neut gen pl",
+      "gloss": "these [things]",
+      "lsj": "demonstr. Pron., this"
+    },
+    {
+      "id": "a11.6",
+      "cand": 0,
+      "lemma": "οἶδα",
+      "parse": "perf inf act",
+      "gloss": "knowing",
+      "lsj": "know, have knowledge of, be acquainted with"
+    },
+    {
+      "id": "a11.7",
+      "cand": 0,
+      "lemma": "καί",
+      "parse": "indeclform (conj)",
+      "gloss": "and",
+      "lsj": "copulative, and"
+    },
+    {
+      "id": "a11.8",
+      "cand": 0,
+      "lemma": "περί",
+      "parse": "indeclform (prep)",
+      "gloss": "about",
+      "lsj": "about, concerning"
+    },
+    {
+      "id": "a11.9",
+      "cand": 0,
+      "lemma": "μέν",
+      "parse": "indeclform (particle)",
+      "gloss": "indeed",
+      "lsj": "indeed, of a truth"
+    },
+    {
+      "id": "a12.0",
+      "cand": 0,
+      "lemma": "ἀκροατής",
+      "parse": "masc gen sg",
+      "gloss": "[the] hearer",
+      "lsj": "hearer, of persons who come to hear a public speaker"
+    },
+    {
+      "id": "a12.1",
+      "cand": 0,
+      "lemma": "καί",
+      "parse": "indeclform (conj)",
+      "gloss": "and",
+      "lsj": "copulative, and"
+    },
+    {
+      "id": "a12.2",
+      "cand": 0,
+      "lemma": "πῶς",
+      "parse": "indeclform (interrog)",
+      "gloss": "how",
+      "lsj": "interrog. Adv. of Manner, how?"
+    },
+    {
+      "id": "a12.3",
+      "cand": 1,
+      "lemma": "ἀποδεκτέος",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "[one] must accept",
+      "lsj": "one must accept, allow, admit"
+    },
+    {
+      "id": "a12.4",
+      "cand": 0,
+      "lemma": "καί",
+      "parse": "indeclform (conj)",
+      "gloss": "and",
+      "lsj": "copulative, and"
+    },
+    {
+      "id": "a12.5",
+      "cand": 0,
+      "lemma": "τίς",
+      "parse": "neut nom/voc/acc sg",
+      "gloss": "what",
+      "lsj": "neut. what? which?"
+    },
+    {
+      "id": "a12.6",
+      "cand": 1,
+      "lemma": "προτίθημι",
+      "parse": "pres ind mp 1st pl",
+      "gloss": "[we] propose to ourselves",
+      "lsj": "propose to oneself as a task or object"
+    },
+    {
+      "id": "a12.7",
+      "cand": 0,
+      "lemma": "φροιμιάζομαι",
+      "parse": "perf imperat mp 3rd sg",
+      "gloss": "let [it] have been prefaced",
+      "lsj": "say by way of preface, premise"
+    },
+    {
+      "id": "a13.0",
+      "cand": 0,
+      "lemma": "οὗτος",
+      "parse": "neut nom/voc/acc pl",
+      "gloss": "these [things]",
+      "lsj": "demonstr. Pron., this"
+    }
+  ],
+  "sentences": [
+    {
+      "n": 13,
+      "literal": "For [he is] without experience of the actions concerning life; but the discourses [are] from these and about these.",
+      "constructions": [
+        {
+          "tokens": [
+            "a3.1",
+            "a3.3",
+            "a3.7"
+          ],
+          "name": "genitive with adjective of experience",
+          "smyth": 1419,
+          "quote": "ἄπειρος unacquainted"
+        },
+        {
+          "tokens": [
+            "a3.3",
+            "a3.4",
+            "a3.5",
+            "a3.6",
+            "a3.7"
+          ],
+          "name": "attributive prepositional phrase between article and noun",
+          "smyth": 1154,
+          "quote": "A word or group of words standing between the article and its noun"
+        },
+        {
+          "tokens": [
+            "a3.1",
+            "a3.9"
+          ],
+          "name": "omitted copula: [he is] inexperienced; discourses [are]",
+          "smyth": 944,
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "tokens": [
+            "a3.11",
+            "a4.0"
+          ],
+          "name": "ἐκ with genitive of source",
+          "smyth": 1688,
+          "quote": "ἐξ, ἐκ with the (Ablatival) Genitive only"
+        },
+        {
+          "tokens": [
+            "a4.2",
+            "a4.3"
+          ],
+          "name": "περί with genitive of subject matter",
+          "smyth": 1693,
+          "quote": "about, concerning (Lat. de), the subject about which an act or thought centres"
+        },
+        {
+          "tokens": [
+            "a3.4",
+            "a3.5",
+            "a3.6"
+          ],
+          "name": "κατά governing accusative in phrase concerning life",
+          "smyth": 1690,
+          "quote": "κατά with the Accusative"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "literal": "But besides, being disposed to follow the emotions, [he] will listen to no purpose and unprofitably, since the end is not knowledge but action.",
+      "constructions": [
+        {
+          "tokens": [
+            "a4.6",
+            "a4.7",
+            "a4.8"
+          ],
+          "name": "dative complement of adjective of following",
+          "smyth": 1529,
+          "quote": "ἀκόλουθα τούτοις conformable to this"
+        },
+        {
+          "tokens": [
+            "a4.8",
+            "a4.9",
+            "a5.1"
+          ],
+          "name": "causal circumstantial participle agreeing with implied subject",
+          "smyth": 2060,
+          "quote": "It may imply various other relations, such as time, manner, means, cause"
+        },
+        {
+          "tokens": [
+            "a5.4",
+            "a5.7"
+          ],
+          "name": "causal clause with indicative",
+          "smyth": 2241,
+          "quote": "Causal clauses denoting a fact regularly take the indicative"
+        },
+        {
+          "tokens": [
+            "a5.5",
+            "a5.6",
+            "a5.7",
+            "a6.0",
+            "a6.2"
+          ],
+          "name": "nominative subject and predicate nouns",
+          "smyth": 973,
+          "quote": "A predicate substantive agrees with its subject in case"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "literal": "But [it] makes no difference [whether he is] young in the age or youthful in the character.",
+      "constructions": [
+        {
+          "tokens": [
+            "a6.6",
+            "a6.7",
+            "a6.8",
+            "a7.0",
+            "a7.1",
+            "a7.2"
+          ],
+          "name": "accusatives of respect: in age and in character",
+          "smyth": 1601,
+          "quote": "Of qualities and attributes (nature, form, size, name, birth, number, etc.)"
+        },
+        {
+          "tokens": [
+            "a6.3",
+            "a6.5"
+          ],
+          "name": "adverbial accusative of degree",
+          "smyth": 1609,
+          "quote": "οὐδέν, μηδέν not at all"
+        },
+        {
+          "tokens": [
+            "a6.6",
+            "a6.9",
+            "a7.2"
+          ],
+          "name": "elliptical alternatives: [he is] young or youthful",
+          "smyth": 944,
+          "quote": "The copulative verb εἶναι is often omitted"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "literal": "For the defect [is] not because of the time but because of the living according to emotion and pursuing each [thing].",
+      "constructions": [
+        {
+          "tokens": [
+            "a7.5",
+            "a7.6",
+            "a7.7"
+          ],
+          "name": "παρά with accusative expressing cause",
+          "smyth": 1692,
+          "quote": "Cause = διά"
+        },
+        {
+          "tokens": [
+            "a7.8",
+            "a7.9"
+          ],
+          "name": "omitted copula with prepositional predicates",
+          "smyth": 944,
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "tokens": [
+            "a8.0",
+            "a8.1",
+            "a8.4",
+            "a8.5",
+            "a8.6"
+          ],
+          "name": "accusative articular infinitive after διά; article covers both infinitives",
+          "smyth": 2034,
+          "quote": "Furthermore, after διά, ἐπί, κατά, μετά, περί."
+        },
+        {
+          "tokens": [
+            "a8.0",
+            "a8.1",
+            "a8.4",
+            "a8.6"
+          ],
+          "name": "διά with accusative expressing cause",
+          "smyth": 1685,
+          "quote": "Cause: owing to, thanks to, on account of, in consequence of"
+        },
+        {
+          "tokens": [
+            "a8.2",
+            "a8.3",
+            "a8.4",
+            "a8.6"
+          ],
+          "name": "κατά with accusative of conformity, applying to both infinitives",
+          "smyth": 1690,
+          "quote": "κατὰ τοὺς νόμους according to the laws"
+        },
+        {
+          "tokens": [
+            "a8.6",
+            "a8.7"
+          ],
+          "name": "accusative direct object of pursuing",
+          "smyth": 1554,
+          "quote": "The external object (object affected)"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "literal": "For, for such [people], the knowledge becomes unprofitable, just as [it becomes unprofitable] for the [people] without self-control.",
+      "constructions": [
+        {
+          "tokens": [
+            "a8.8",
+            "a8.10",
+            "a9.5",
+            "a9.6"
+          ],
+          "name": "datives of disadvantage",
+          "smyth": 1481,
+          "quote": "The person or thing for whose advantage or disadvantage, anything is or is done"
+        },
+        {
+          "tokens": [
+            "a8.8",
+            "a8.10",
+            "a9.5",
+            "a9.6"
+          ],
+          "name": "substantival adjectives denoting people",
+          "smyth": 1153,
+          "quote": "Adjectives: ὁ σοφός the wise man"
+        },
+        {
+          "tokens": [
+            "a9.0",
+            "a9.1",
+            "a9.2",
+            "a9.3"
+          ],
+          "name": "predicate adjective with γίγνομαι",
+          "smyth": 917,
+          "quote": "The most common copulative verbs are εἶναι be and γίγνεσθαι become."
+        },
+        {
+          "tokens": [
+            "a9.4",
+            "a9.5",
+            "a9.6"
+          ],
+          "name": "comparative clause with repeated predicate omitted",
+          "smyth": 2464,
+          "quote": "The verb of the comparative clause is commonly omitted"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "literal": "But for those making the desires [for themselves] according to reason and acting [according to reason], the knowing about these [things] would be very useful.",
+      "constructions": [
+        {
+          "tokens": [
+            "a10.0",
+            "a10.6",
+            "a10.8"
+          ],
+          "name": "substantival coordinated participles; πράττουσι is participle, not finite verb",
+          "smyth": 1153,
+          "quote": "Participles (with indefinite force): ὁ βουλόμενος whoever wills"
+        },
+        {
+          "tokens": [
+            "a10.0",
+            "a10.6",
+            "a10.8",
+            "a11.0"
+          ],
+          "name": "dative of advantage",
+          "smyth": 1481,
+          "quote": "The person or thing for whose advantage or disadvantage, anything is or is done"
+        },
+        {
+          "tokens": [
+            "a10.2",
+            "a10.3",
+            "a10.6",
+            "a10.8"
+          ],
+          "name": "κατά with accusative of conformity, qualifying both participles",
+          "smyth": 1690,
+          "quote": "κατὰ τοὺς νόμους according to the laws"
+        },
+        {
+          "tokens": [
+            "a10.4",
+            "a10.5",
+            "a10.6"
+          ],
+          "name": "accusative object with middle participle",
+          "smyth": 1554,
+          "quote": "The internal object (object effected)"
+        },
+        {
+          "tokens": [
+            "a10.6"
+          ],
+          "name": "middle expressing action for oneself",
+          "smyth": 1719,
+          "quote": "The Indirect Reflexive Middle represents the subject as acting for himself"
+        },
+        {
+          "tokens": [
+            "a11.0",
+            "a11.1",
+            "a11.2"
+          ],
+          "name": "potential optative with ἄν",
+          "smyth": 1824,
+          "quote": "The potential optative with ἄν states a future possibility, propriety, or likelihood"
+        },
+        {
+          "tokens": [
+            "a11.3",
+            "a11.6"
+          ],
+          "name": "nominative articular infinitive as subject",
+          "smyth": 2031,
+          "quote": "νέοις τὸ σῑγᾶν κρεῖττόν ἐστι τοῦ λαλεῖν"
+        },
+        {
+          "tokens": [
+            "a11.4",
+            "a11.5",
+            "a11.6"
+          ],
+          "name": "περί with genitive of subject matter",
+          "smyth": 1693,
+          "quote": "about, concerning (Lat. de), the subject about which an act or thought centres"
+        },
+        {
+          "tokens": [
+            "a11.6"
+          ],
+          "name": "perfect infinitive with present meaning",
+          "smyth": 1946,
+          "quote": "οἶδα (have found out) know"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "literal": "And about [the] hearer, indeed, and how [one] must accept and what [we] propose to ourselves, let these [things] have been said as a preface.",
+      "constructions": [
+        {
+          "tokens": [
+            "a11.8",
+            "a12.0"
+          ],
+          "name": "περί with genitive of subject matter",
+          "smyth": 1693,
+          "quote": "about, concerning (Lat. de), the subject about which an act or thought centres"
+        },
+        {
+          "tokens": [
+            "a11.9"
+          ],
+          "name": "μέν with contrasting continuation left outside this sentence",
+          "smyth": 2896,
+          "quote": "the antithetical clause is to be supplied in thought"
+        },
+        {
+          "tokens": [
+            "a12.2",
+            "a12.3",
+            "a12.5",
+            "a12.6"
+          ],
+          "name": "coordinated indirect questions: how to accept and what we propose",
+          "smyth": 2663,
+          "quote": "Indirect questions are introduced by interrogative pronouns, adjectives, and adverbs"
+        },
+        {
+          "tokens": [
+            "a12.3"
+          ],
+          "name": "impersonal verbal adjective of necessity in neuter singular",
+          "smyth": 2152,
+          "quote": "The impersonal verbal stands in the neuter nominative, usually singular (-τέον)"
+        },
+        {
+          "tokens": [
+            "a12.3"
+          ],
+          "name": "copula omitted with verbal adjective of necessity",
+          "smyth": 2149,
+          "quote": "Both constructions are used with the copula εἰμί, which may be omitted."
+        },
+        {
+          "tokens": [
+            "a12.5",
+            "a12.6"
+          ],
+          "name": "accusative interrogative object",
+          "smyth": 1554,
+          "quote": "The external object (object affected)"
+        },
+        {
+          "tokens": [
+            "a12.6"
+          ],
+          "name": "middle of proposing a task to oneself",
+          "smyth": 1719,
+          "quote": "The Indirect Reflexive Middle represents the subject as acting for himself"
+        },
+        {
+          "tokens": [
+            "a12.7"
+          ],
+          "name": "third-person imperative",
+          "smyth": 1835,
+          "quote": "The imperative is used in commands and prohibitions"
+        },
+        {
+          "tokens": [
+            "a12.7"
+          ],
+          "name": "perfect passive expressing completed preface as resulting state",
+          "smyth": 1945,
+          "quote": "The effects of a completed action are seen in the resulting present state."
+        },
+        {
+          "tokens": [
+            "a12.7",
+            "a13.0"
+          ],
+          "name": "neuter plural subject with singular verb",
+          "smyth": 958,
+          "quote": "A neuter plural subject is regarded as a collective (996)"
+        }
+      ]
+    }
+  ]
+}

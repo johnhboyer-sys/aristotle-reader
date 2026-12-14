@@ -1,0 +1,5 @@
+# Haiku corpus run for level columns (2026-12-05)
+
+`prep.py` cuts every public translation not yet aligned and writes v6 prompts; `../run_batch.py` with BATCH_MODEL=claude-haiku-5-5 BATCH_EFFORT=medium BATCH_MAXTOK=128000 BATCH_DIR=<this folder> submits and fetches; `anchors.py` builds the mock's Haiku-anchored NE Book I (`site-design/out/align-haiku.json`, open `reader.html?anchors=align-haiku.json#sync-g`). cuts/, prompts/ and out/ stay out of git (78, 147 and ~50 MB); the book files they come from are frozen in ~/Developer/word-hover-cuts/corpus/src-2026-12-05.
+
+Cuts that failed on the first pass (32 of 3,312 chapters): the Isagoge's 17, whose English carries section markers [[s1]], and 15 in DA, DM, EE, GA, HA, and Phys, where a Greek token is missing from its line's printed text. cut.py now strips the markers and skips such a token when it looks for sentence ends; a recut of every chapter left all 1,521 earlier cuts and 3,312 prompts byte-identical. The 32 went as batch `haiku-5` (81 parts).

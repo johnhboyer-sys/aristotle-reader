@@ -1,0 +1,397 @@
+{
+  "items": [
+    {
+      "id": "s1-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a21.9"
+          ],
+          "lit": [
+            66
+          ],
+          "loose": [],
+          "sup": [
+            67,
+            68,
+            69
+          ]
+        }
+      ],
+      "reason": "LSJ identifies τοῦτο as the demonstrative “this”; under the supplied-noun rule, I treat “one ultimate End” as the full added name of its referent.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. οὗτος",
+          "url": "",
+          "quote": "demonstr. Pron., this"
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "verdict": "john",
+      "rows": [
+        {
+          "tokens": [
+            "a22.5"
+          ],
+          "lit": [
+            79,
+            80
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "LSJ explicitly allows ἆρα οὖν to draw an affirmative inference, so the lack of οὐ does not by itself make Rackham’s affirmative rhetorical question Loose. I retain “Will not” as the English question form here; Claude’s account overlooks this contextual use.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἆρα",
+          "url": "",
+          "quote": "the nature of which is determined by the context"
+        },
+        {
+          "ref": "LSJ s.v. ἆρα",
+          "url": "",
+          "quote": "ἆ. οὖν; is used to draw an affirmative inference"
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a23.3"
+          ],
+          "lit": [],
+          "loose": [
+            88,
+            90
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "LSJ confirms both quoted glosses for ῥοπή and the phrase ῥ. ἔχειν. “Be of” recasts “have” as a copular frame, so it is Loose under the rule for a changed verb.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ῥοπή",
+          "url": "",
+          "quote": "weight, decisive influence"
+        },
+        {
+          "ref": "LSJ s.v. ῥοπή",
+          "url": "",
+          "quote": "ῥ. ἔχειν have influence"
+        },
+        {
+          "ref": "LSJ s.v. ἔχω",
+          "url": "",
+          "quote": "Trans., have, hold:"
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a25.1"
+          ],
+          "lit": [
+            123,
+            124,
+            127
+          ],
+          "loose": [
+            125,
+            126
+          ],
+          "sup": [
+            122
+          ]
+        }
+      ],
+      "reason": "Smyth gives -τέος forms the force of necessity, and LSJ gives πειράω the sense “attempt”. Under the stated rule, “attempt” keeps the meaning, “ought to” spells out necessity, and “make an” forms the Loose noun frame.",
+      "sources": [
+        {
+          "ref": "Smyth §2149",
+          "url": "https://grammata.pages.dev/smyth/2149",
+          "quote": "Verbal adjectives in -τέος express necessity."
+        },
+        {
+          "ref": "LSJ s.v. πειράω",
+          "url": "",
+          "quote": "Act., attempt, endeavour, try"
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a25.4"
+          ],
+          "lit": [
+            128
+          ],
+          "loose": [
+            129
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Claude quotes LSJ accurately, but a missing English gloss alone cannot settle the ruling. I judge “determine what ... is” a Loose shift from LSJ’s encompassing or including sense to finding out the answer; “to” stays Literal under the infinitive rule.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. περιλαμβάνω",
+          "url": "",
+          "quote": "comprehend, include"
+        },
+        {
+          "ref": "LSJ s.v. περιλαμβάνω",
+          "url": "",
+          "quote": "ἐν κεφαλαίοις τὴν δύναμιν ὅλου τοῦ πράγματος"
+        }
+      ]
+    },
+    {
+      "id": "s7-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b1.2"
+          ],
+          "lit": [
+            207
+          ],
+          "loose": [
+            208
+          ],
+          "sup": [
+            209,
+            210,
+            211,
+            212
+          ]
+        }
+      ],
+      "reason": "The quoted plural gloss is accurate, though LSJ also lists “each of two or more groups or parties”. Both uses distribute over the members or groups; I judge “different” Loose because it marks difference without expressing “each”.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἕκαστος",
+          "url": "",
+          "quote": "in pl., all and each severally"
+        },
+        {
+          "ref": "LSJ s.v. ἕκαστος",
+          "url": "",
+          "quote": "each of two or more groups or parties"
+        }
+      ]
+    },
+    {
+      "id": "s8-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b3.0",
+            "b3.1"
+          ],
+          "lit": [
+            242
+          ],
+          "loose": [
+            240,
+            241
+          ],
+          "sup": [
+            243,
+            244
+          ]
+        }
+      ],
+      "reason": "LSJ gives accusative ὑπό a sense of subjection, control, or dependence, so Claude’s bare “under” understates its range. Still, “subordinate to” turns the preposition into an adjective with its own frame, which the stated rules make Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ὑπό",
+          "url": "",
+          "quote": "WITH ACCUSATIVE"
+        },
+        {
+          "ref": "LSJ s.v. ὑπό",
+          "url": "",
+          "quote": "of subjection, control, dependence"
+        }
+      ]
+    },
+    {
+      "id": "s9-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b5.4"
+          ],
+          "lit": [
+            269
+          ],
+          "loose": [],
+          "sup": [
+            275
+          ]
+        }
+      ],
+      "reason": "LSJ supports δεῖ with an infinitive, and Smyth describes supplying a verb from a coordinated clause. Applying the explicit repetition ruling to the two coordinated infinitives, the second “shall” is Supplied under δεῖ.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. δεῖ",
+          "url": "",
+          "quote": "it is needful for one to do, one must"
+        },
+        {
+          "ref": "Smyth §3018",
+          "url": "https://grammata.pages.dev/smyth/3018",
+          "quote": "A verb must often be supplied from a coördinate or subordinate clause"
+        }
+      ]
+    },
+    {
+      "id": "s9-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b5.8"
+          ],
+          "lit": [
+            276,
+            277
+          ],
+          "loose": [],
+          "sup": [
+            274,
+            278
+          ]
+        }
+      ],
+      "reason": "LSJ allows ἀπέχεσθαί τινος without a second verb, so “doing” supplies the act left understood here. Claude’s “abstain from a thing” is a paraphrase, not an exact LSJ quotation: LSJ prints “hold oneself off a thing, abstain or desist from it”.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἀπέχω",
+          "url": "",
+          "quote": "ἀπέχεσθαί τινος hold oneself off a thing, abstain or desist from it"
+        }
+      ]
+    },
+    {
+      "id": "s10-1",
+      "verdict": "john",
+      "rows": [
+        {
+          "tokens": [
+            "b8.3"
+          ],
+          "lit": [
+            326
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Claude quotes the gloss for γε μήν accurately but overlooks LSJ’s separate use of γε to heighten contrast after a conditional clause. That use fits this passage and supports “nevertheless” as Literal.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. γε",
+          "url": "",
+          "quote": "γε μήν nevertheless"
+        },
+        {
+          "ref": "LSJ s.v. γε",
+          "url": "",
+          "quote": "to heighten a contrast or opposition,  after conditional clauses"
+        },
+        {
+          "ref": "Smyth §2821",
+          "url": "https://grammata.pages.dev/smyth/2821",
+          "quote": "γέ may indicate assent, concession, banter, scorn, deprecation, irony, etc."
+        }
+      ]
+    },
+    {
+      "id": "s11-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b9.4"
+          ],
+          "lit": [],
+          "loose": [
+            355,
+            356,
+            357
+          ],
+          "sup": [
+            354
+          ]
+        }
+      ],
+      "reason": "LSJ’s quoted senses concern what one must accept or be content with; “better than nothing” recasts that as an explicit comparison, so it is Loose. The note’s English glosses are accurate, though LSJ prints ἐστι in brackets; “is” remains Supplied under the omitted-verb rule.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἀγαπητός",
+          "url": "",
+          "quote": "to be acquiesced in (as the least in a choice of evils)"
+        },
+        {
+          "ref": "LSJ s.v. ἀγαπητός",
+          "url": "",
+          "quote": "ἀγαπητόν [ἐστι] one must be content"
+        }
+      ]
+    },
+    {
+      "id": "s11-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b10.6"
+          ],
+          "lit": [],
+          "loose": [
+            366
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Here καί joins nation and cities, and I judge Rackham’s “or” a Loose change from the copulative sense. Claude’s claim that καί never has an “or” sense is too broad: LSJ itself translates some uses as “little or nothing” and “two or three”, which do not justify this change.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. καί",
+          "url": "",
+          "quote": "copulative, joining words and sentences, and"
+        },
+        {
+          "ref": "LSJ s.v. καί",
+          "url": "",
+          "quote": "ὀλίγου τινὸς ἄξια κ. οὐδενός little or nothing"
+        },
+        {
+          "ref": "LSJ s.v. καί",
+          "url": "",
+          "quote": "ἐτῶν δύο κ. τριῶν two or three"
+        }
+      ]
+    }
+  ],
+  "new": []
+}

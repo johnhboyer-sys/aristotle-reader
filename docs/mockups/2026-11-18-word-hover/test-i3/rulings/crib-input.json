@@ -1,0 +1,1581 @@
+{
+ "sentences": [
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "tokens": [
+  {
+   "id": "a3.1",
+   "s": 13,
+   "form": "ἄπειρος",
+   "beta": "a)/peiros",
+   "cand": [
+    {
+     "lemma": "a)/peiros1",
+     "gloss": "without trial",
+     "parse": "masc/fem nom sg",
+     "key": "a)/peiros"
+    },
+    {
+     "lemma": "a)/peiros2",
+     "gloss": "boundless, infinite",
+     "parse": "masc/fem nom sg",
+     "key": "a)/peiros"
+    },
+    {
+     "lemma": "h)/peiros",
+     "gloss": "terra firma, land",
+     "parse": "fem nom sg",
+     "key": "a)/peiros"
+    }
+   ]
+  },
+  {
+   "id": "a3.2",
+   "s": 13,
+   "form": "γὰρ",
+   "beta": "ga/r",
+   "cand": [
+    {
+     "lemma": "ga/r",
+     "gloss": "for",
+     "parse": "indeclform (particle)",
+     "key": "ga/r"
+    }
+   ]
+  },
+  {
+   "id": "a3.3",
+   "s": 13,
+   "form": "τῶν",
+   "beta": "tw=n",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "fem gen pl",
+     "key": "tw=n"
+    },
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "masc/neut gen pl",
+     "key": "tw=n"
+    }
+   ]
+  },
+  {
+   "id": "a3.4",
+   "s": 13,
+   "form": "κατὰ",
+   "beta": "kata/",
+   "cand": [
+    {
+     "lemma": "kata/",
+     "gloss": "downwards",
+     "parse": "indeclform (prep)",
+     "key": "kata/"
+    }
+   ]
+  },
+  {
+   "id": "a3.5",
+   "s": 13,
+   "form": "τὸν",
+   "beta": "to/n",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "masc acc sg",
+     "key": "to/n"
+    }
+   ]
+  },
+  {
+   "id": "a3.6",
+   "s": 13,
+   "form": "βίον",
+   "beta": "bi/on",
+   "cand": [
+    {
+     "lemma": "bi/os",
+     "gloss": "life",
+     "parse": "masc acc sg",
+     "key": "bi/on"
+    },
+    {
+     "lemma": "bio/w",
+     "gloss": "live, pass oneʼs life",
+     "parse": "aor ind act 3rd pl (epic)",
+     "key": "bi/on"
+    }
+   ]
+  },
+  {
+   "id": "a3.7",
+   "s": 13,
+   "form": "πράξεων",
+   "beta": "pra/cewn",
+   "cand": [
+    {
+     "lemma": "pra=cis",
+     "gloss": "doing, transaction, business",
+     "parse": "fem gen pl",
+     "key": "pra/cewn"
+    }
+   ]
+  },
+  {
+   "id": "a3.8",
+   "s": 13,
+   "form": "οἱ",
+   "beta": "oi(",
+   "cand": [
+    {
+     "lemma": "e(/",
+     "gloss": " ",
+     "parse": "masc/fem dat sg (epic ionic)",
+     "key": "oi("
+    },
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "masc nom/voc pl",
+     "key": "oi("
+    }
+   ]
+  },
+  {
+   "id": "a3.9",
+   "s": 13,
+   "form": "λόγοι",
+   "beta": "lo/goi",
+   "cand": [
+    {
+     "lemma": "lo/gos",
+     "gloss": "computation, reckoning",
+     "parse": "masc nom/voc pl",
+     "key": "lo/goi"
+    }
+   ]
+  },
+  {
+   "id": "a3.10",
+   "s": 13,
+   "form": "δ'",
+   "beta": "de/",
+   "cand": [
+    {
+     "lemma": "de/",
+     "gloss": "but",
+     "parse": "indeclform (particle)",
+     "key": "de/"
+    }
+   ]
+  },
+  {
+   "id": "a3.11",
+   "s": 13,
+   "form": "ἐκ",
+   "beta": "e)k",
+   "cand": [
+    {
+     "lemma": "e)k",
+     "gloss": "from out of",
+     "parse": "proclitic indeclform (prep)",
+     "key": "e)k"
+    }
+   ]
+  },
+  {
+   "id": "a4.0",
+   "s": 13,
+   "form": "τούτων",
+   "beta": "tou/twn",
+   "cand": [
+    {
+     "lemma": "ou(=tos",
+     "gloss": "this",
+     "parse": "masc/fem/neut gen pl",
+     "key": "tou/twn"
+    }
+   ]
+  },
+  {
+   "id": "a4.1",
+   "s": 13,
+   "form": "καὶ",
+   "beta": "kai/",
+   "cand": [
+    {
+     "lemma": "kai/",
+     "gloss": "and",
+     "parse": "indeclform (conj)",
+     "key": "kai/"
+    }
+   ]
+  },
+  {
+   "id": "a4.2",
+   "s": 13,
+   "form": "περὶ",
+   "beta": "peri/",
+   "cand": [
+    {
+     "lemma": "peri/",
+     "gloss": "round about, all round",
+     "parse": "indeclform (prep)",
+     "key": "peri/"
+    }
+   ]
+  },
+  {
+   "id": "a4.3",
+   "s": 13,
+   "form": "τούτων",
+   "beta": "tou/twn",
+   "cand": [
+    {
+     "lemma": "ou(=tos",
+     "gloss": "this",
+     "parse": "masc/fem/neut gen pl",
+     "key": "tou/twn"
+    }
+   ]
+  },
+  {
+   "id": "a4.4",
+   "s": 14,
+   "form": "ἔτι",
+   "beta": "e)/ti",
+   "cand": [
+    {
+     "lemma": "e)/ti",
+     "gloss": "yet, still",
+     "parse": "indeclform (adverb)",
+     "key": "e)/ti"
+    }
+   ]
+  },
+  {
+   "id": "a4.5",
+   "s": 14,
+   "form": "δὲ",
+   "beta": "de/",
+   "cand": [
+    {
+     "lemma": "de/",
+     "gloss": "but",
+     "parse": "indeclform (particle)",
+     "key": "de/"
+    }
+   ]
+  },
+  {
+   "id": "a4.6",
+   "s": 14,
+   "form": "τοῖς",
+   "beta": "toi=s",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "masc/neut dat pl",
+     "key": "toi=s"
+    }
+   ]
+  },
+  {
+   "id": "a4.7",
+   "s": 14,
+   "form": "πάθεσιν",
+   "beta": "pa/qesin",
+   "cand": [
+    {
+     "lemma": "pa/qos",
+     "gloss": "that which happens",
+     "parse": "neut dat pl",
+     "key": "pa/qesin"
+    }
+   ]
+  },
+  {
+   "id": "a4.8",
+   "s": 14,
+   "form": "ἀκολουθητικὸς",
+   "beta": "a)kolouqhtiko/s",
+   "cand": [
+    {
+     "lemma": "a)kolouqhtiko/s",
+     "gloss": "disposed to follow",
+     "parse": "masc nom sg",
+     "key": "a)kolouqhtiko/s"
+    }
+   ]
+  },
+  {
+   "id": "a4.9",
+   "s": 14,
+   "form": "ὢν",
+   "beta": "w)/n",
+   "cand": [
+    {
+     "lemma": "ei)mi/",
+     "gloss": "exist",
+     "parse": "pres part act masc nom sg",
+     "key": "w)/n"
+    }
+   ]
+  },
+  {
+   "id": "a5.0",
+   "s": 14,
+   "form": "ματαίως",
+   "beta": "matai/ws",
+   "cand": [
+    {
+     "lemma": "ma/taios",
+     "gloss": "vain, empty, idle",
+     "parse": "adverbial",
+     "key": "matai/ws"
+    },
+    {
+     "lemma": "ma/taios",
+     "gloss": "vain, empty, idle",
+     "parse": "masc acc pl (doric)",
+     "key": "matai/ws"
+    },
+    {
+     "lemma": "ma/taios",
+     "gloss": "vain, empty, idle",
+     "parse": "masc/fem acc pl (doric)",
+     "key": "matai/ws"
+    },
+    {
+     "lemma": "mataio/w",
+     "gloss": "bring to naught",
+     "parse": "imperf ind act 2nd sg (doric aeolic)",
+     "key": "matai/ws"
+    }
+   ]
+  },
+  {
+   "id": "a5.1",
+   "s": 14,
+   "form": "ἀκούσεται",
+   "beta": "a)kou/setai",
+   "cand": [
+    {
+     "lemma": "a)kou/w",
+     "gloss": "hear",
+     "parse": "aor subj mid 3rd sg (epic)",
+     "key": "a)kou/setai"
+    },
+    {
+     "lemma": "a)kou/w",
+     "gloss": "hear",
+     "parse": "fut ind mid 3rd sg",
+     "key": "a)kou/setai"
+    }
+   ]
+  },
+  {
+   "id": "a5.2",
+   "s": 14,
+   "form": "καὶ",
+   "beta": "kai/",
+   "cand": [
+    {
+     "lemma": "kai/",
+     "gloss": "and",
+     "parse": "indeclform (conj)",
+     "key": "kai/"
+    }
+   ]
+  },
+  {
+   "id": "a5.3",
+   "s": 14,
+   "form": "ἀνωφελῶς",
+   "beta": "a)nwfelw=s",
+   "cand": [
+    {
+     "lemma": "a)nwfelh/s",
+     "gloss": "unprofitable, useless",
+     "parse": "adverbial (attic epic doric)",
+     "key": "a)nwfelw=s"
+    }
+   ]
+  },
+  {
+   "id": "a5.4",
+   "s": 14,
+   "form": "ἐπειδὴ",
+   "beta": "e)peidh/",
+   "cand": [
+    {
+     "lemma": "e)pei/",
+     "gloss": "after that, since, when",
+     "parse": "indeclform (conj)",
+     "key": "e)peidh/"
+    }
+   ]
+  },
+  {
+   "id": "a5.5",
+   "s": 14,
+   "form": "τὸ",
+   "beta": "to/",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "neut nom/voc/acc sg",
+     "key": "to/"
+    }
+   ]
+  },
+  {
+   "id": "a5.6",
+   "s": 14,
+   "form": "τέλος",
+   "beta": "te/los",
+   "cand": [
+    {
+     "lemma": "te/los",
+     "gloss": "coming to pass, performance, consummation",
+     "parse": "neut nom/voc/acc sg",
+     "key": "te/los"
+    }
+   ]
+  },
+  {
+   "id": "a5.7",
+   "s": 14,
+   "form": "ἐστὶν",
+   "beta": "e)sti/n",
+   "cand": [
+    {
+     "lemma": "ei)mi/",
+     "gloss": "exist",
+     "parse": "pres ind act 3rd sg",
+     "key": "e)sti/n"
+    }
+   ]
+  },
+  {
+   "id": "a5.8",
+   "s": 14,
+   "form": "οὐ",
+   "beta": "ou)",
+   "cand": [
+    {
+     "lemma": "ou)",
+     "gloss": "u",
+     "parse": "proclitic indeclform (adverb)",
+     "key": "ou)"
+    }
+   ]
+  },
+  {
+   "id": "a6.0",
+   "s": 14,
+   "form": "γνῶσις",
+   "beta": "gnw=sis",
+   "cand": [
+    {
+     "lemma": "gnw=sis",
+     "gloss": "seeking to know, inquiry, investigation",
+     "parse": "fem nom sg",
+     "key": "gnw=sis"
+    }
+   ]
+  },
+  {
+   "id": "a6.1",
+   "s": 14,
+   "form": "ἀλλὰ",
+   "beta": "a)lla/",
+   "cand": [
+    {
+     "lemma": "a)lla/",
+     "gloss": "but",
+     "parse": "indeclform (adverb)",
+     "key": "a)lla/"
+    }
+   ]
+  },
+  {
+   "id": "a6.2",
+   "s": 14,
+   "form": "πρᾶξις",
+   "beta": "pra=cis",
+   "cand": [
+    {
+     "lemma": "pra=cis",
+     "gloss": "doing, transaction, business",
+     "parse": "fem nom sg",
+     "key": "pra=cis"
+    }
+   ]
+  },
+  {
+   "id": "a6.3",
+   "s": 15,
+   "form": "διαφέρει",
+   "beta": "diafe/rei",
+   "cand": [
+    {
+     "lemma": "diafe/rw",
+     "gloss": "carry over",
+     "parse": "pres ind mp 2nd sg",
+     "key": "diafe/rei"
+    },
+    {
+     "lemma": "diafe/rw",
+     "gloss": "carry over",
+     "parse": "pres ind act 3rd sg",
+     "key": "diafe/rei"
+    }
+   ]
+  },
+  {
+   "id": "a6.4",
+   "s": 15,
+   "form": "δ'",
+   "beta": "de/",
+   "cand": [
+    {
+     "lemma": "de/",
+     "gloss": "but",
+     "parse": "indeclform (particle)",
+     "key": "de/"
+    }
+   ]
+  },
+  {
+   "id": "a6.5",
+   "s": 15,
+   "form": "οὐδὲν",
+   "beta": "ou)de/n",
+   "cand": [
+    {
+     "lemma": "ou)dei/s",
+     "gloss": "not one",
+     "parse": "neut nom/voc/acc sg",
+     "key": "ou)de/n"
+    }
+   ]
+  },
+  {
+   "id": "a6.6",
+   "s": 15,
+   "form": "νέος",
+   "beta": "ne/os",
+   "cand": [
+    {
+     "lemma": "ne/os",
+     "gloss": "young, youthful",
+     "parse": "masc nom sg",
+     "key": "ne/os"
+    },
+    {
+     "lemma": "ne/os",
+     "gloss": "young, youthful",
+     "parse": "masc/fem nom sg (attic)",
+     "key": "ne/os"
+    }
+   ]
+  },
+  {
+   "id": "a6.7",
+   "s": 15,
+   "form": "τὴν",
+   "beta": "th/n",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "fem acc sg (attic epic ionic)",
+     "key": "th/n"
+    }
+   ]
+  },
+  {
+   "id": "a6.8",
+   "s": 15,
+   "form": "ἡλικίαν",
+   "beta": "h(liki/an",
+   "cand": [
+    {
+     "lemma": "h(liki/a",
+     "gloss": "time of life, age",
+     "parse": "fem acc sg (attic doric aeolic)",
+     "key": "h(liki/an"
+    }
+   ]
+  },
+  {
+   "id": "a6.9",
+   "s": 15,
+   "form": "ἢ",
+   "beta": "h)/",
+   "cand": [
+    {
+     "lemma": "h)/1",
+     "gloss": "or",
+     "parse": "indeclform (conj)",
+     "key": "h)/"
+    },
+    {
+     "lemma": "h)/2",
+     "gloss": "hi",
+     "parse": "indeclform (exclam)",
+     "key": "h)/"
+    }
+   ]
+  },
+  {
+   "id": "a7.0",
+   "s": 15,
+   "form": "τὸ",
+   "beta": "to/",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "neut nom/voc/acc sg",
+     "key": "to/"
+    }
+   ]
+  },
+  {
+   "id": "a7.1",
+   "s": 15,
+   "form": "ἦθος",
+   "beta": "h)=qos",
+   "cand": [
+    {
+     "lemma": "h)=qos",
+     "gloss": "an accustomed place",
+     "parse": "neut nom/voc/acc sg",
+     "key": "h)=qos"
+    }
+   ]
+  },
+  {
+   "id": "a7.2",
+   "s": 15,
+   "form": "νεαρός",
+   "beta": "nearo/s",
+   "cand": [
+    {
+     "lemma": "nearo/s",
+     "gloss": "youthful",
+     "parse": "masc nom sg",
+     "key": "nearo/s"
+    }
+   ]
+  },
+  {
+   "id": "a7.3",
+   "s": 16,
+   "form": "οὐ",
+   "beta": "ou)",
+   "cand": [
+    {
+     "lemma": "ou)",
+     "gloss": "u",
+     "parse": "proclitic indeclform (adverb)",
+     "key": "ou)"
+    }
+   ]
+  },
+  {
+   "id": "a7.4",
+   "s": 16,
+   "form": "γὰρ",
+   "beta": "ga/r",
+   "cand": [
+    {
+     "lemma": "ga/r",
+     "gloss": "for",
+     "parse": "indeclform (particle)",
+     "key": "ga/r"
+    }
+   ]
+  },
+  {
+   "id": "a7.5",
+   "s": 16,
+   "form": "παρὰ",
+   "beta": "para/",
+   "cand": [
+    {
+     "lemma": "para/",
+     "gloss": "beside",
+     "parse": "indeclform (prep)",
+     "key": "para/"
+    },
+    {
+     "lemma": "phro/s",
+     "gloss": "disabled in a limb, maimed",
+     "parse": "neut nom/voc/acc pl (doric)",
+     "key": "para/"
+    },
+    {
+     "lemma": "phro/s",
+     "gloss": "disabled in a limb, maimed",
+     "parse": "fem nom/voc/acc dual (doric)",
+     "key": "para/"
+    },
+    {
+     "lemma": "phro/s",
+     "gloss": "disabled in a limb, maimed",
+     "parse": "fem nom/voc sg (attic doric aeolic)",
+     "key": "para/"
+    }
+   ]
+  },
+  {
+   "id": "a7.6",
+   "s": 16,
+   "form": "τὸν",
+   "beta": "to/n",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "masc acc sg",
+     "key": "to/n"
+    }
+   ]
+  },
+  {
+   "id": "a7.7",
+   "s": 16,
+   "form": "χρόνον",
+   "beta": "xro/non",
+   "cand": [
+    {
+     "lemma": "xro/nos",
+     "gloss": "time",
+     "parse": "masc acc sg",
+     "key": "xro/non"
+    }
+   ]
+  },
+  {
+   "id": "a7.8",
+   "s": 16,
+   "form": "ἡ",
+   "beta": "h(",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "fem nom/voc sg",
+     "key": "h("
+    }
+   ]
+  },
+  {
+   "id": "a7.9",
+   "s": 16,
+   "form": "ἔλλειψις",
+   "beta": "e)/lleiyis",
+   "cand": [
+    {
+     "lemma": "e)/lleiyis",
+     "gloss": "falling short, defect",
+     "parse": "fem nom sg",
+     "key": "e)/lleiyis"
+    }
+   ]
+  },
+  {
+   "id": "a7.10",
+   "s": 16,
+   "form": "ἀλλὰ",
+   "beta": "a)lla/",
+   "cand": [
+    {
+     "lemma": "a)lla/",
+     "gloss": "but",
+     "parse": "indeclform (adverb)",
+     "key": "a)lla/"
+    }
+   ]
+  },
+  {
+   "id": "a8.0",
+   "s": 16,
+   "form": "διὰ",
+   "beta": "dia/",
+   "cand": [
+    {
+     "lemma": "dia/",
+     "gloss": "in a line",
+     "parse": "indeclform (prep)",
+     "key": "dia/"
+    }
+   ]
+  },
+  {
+   "id": "a8.1",
+   "s": 16,
+   "form": "τὸ",
+   "beta": "to/",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "neut nom/voc/acc sg",
+     "key": "to/"
+    }
+   ]
+  },
+  {
+   "id": "a8.2",
+   "s": 16,
+   "form": "κατὰ",
+   "beta": "kata/",
+   "cand": [
+    {
+     "lemma": "kata/",
+     "gloss": "downwards",
+     "parse": "indeclform (prep)",
+     "key": "kata/"
+    }
+   ]
+  },
+  {
+   "id": "a8.3",
+   "s": 16,
+   "form": "πάθος",
+   "beta": "pa/qos",
+   "cand": [
+    {
+     "lemma": "pa/qos",
+     "gloss": "that which happens",
+     "parse": "neut nom/voc/acc sg",
+     "key": "pa/qos"
+    }
+   ]
+  },
+  {
+   "id": "a8.4",
+   "s": 16,
+   "form": "ζῆν",
+   "beta": "zh=n",
+   "cand": [
+    {
+     "lemma": "za/w",
+     "gloss": " ",
+     "parse": "pres inf act (epic doric)",
+     "key": "zh=n"
+    },
+    {
+     "lemma": "ze/w",
+     "gloss": "boil, seethe",
+     "parse": "pres inf act (epic doric)",
+     "key": "zh=n"
+    }
+   ]
+  },
+  {
+   "id": "a8.5",
+   "s": 16,
+   "form": "καὶ",
+   "beta": "kai/",
+   "cand": [
+    {
+     "lemma": "kai/",
+     "gloss": "and",
+     "parse": "indeclform (conj)",
+     "key": "kai/"
+    }
+   ]
+  },
+  {
+   "id": "a8.6",
+   "s": 16,
+   "form": "διώκειν",
+   "beta": "diw/kein",
+   "cand": [
+    {
+     "lemma": "diw/kw",
+     "gloss": "cause to run, set in quick motion",
+     "parse": "pres inf act (attic epic)",
+     "key": "diw/kein"
+    }
+   ]
+  },
+  {
+   "id": "a8.7",
+   "s": 16,
+   "form": "ἕκαστα",
+   "beta": "e(/kasta",
+   "cand": [
+    {
+     "lemma": "e(/kastos",
+     "gloss": "each",
+     "parse": "neut nom/voc/acc pl",
+     "key": "e(/kasta"
+    }
+   ]
+  },
+  {
+   "id": "a8.8",
+   "s": 17,
+   "form": "τοῖς",
+   "beta": "toi=s",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "masc/neut dat pl",
+     "key": "toi=s"
+    }
+   ]
+  },
+  {
+   "id": "a8.9",
+   "s": 17,
+   "form": "γὰρ",
+   "beta": "ga/r",
+   "cand": [
+    {
+     "lemma": "ga/r",
+     "gloss": "for",
+     "parse": "indeclform (particle)",
+     "key": "ga/r"
+    }
+   ]
+  },
+  {
+   "id": "a8.10",
+   "s": 17,
+   "form": "τοιούτοις",
+   "beta": "toiou/tois",
+   "cand": [
+    {
+     "lemma": "toiou=tos",
+     "gloss": "such as this",
+     "parse": "masc dat pl",
+     "key": "toiou/tois"
+    },
+    {
+     "lemma": "toiou=tos",
+     "gloss": "such as this",
+     "parse": "neut dat pl",
+     "key": "toiou/tois"
+    }
+   ]
+  },
+  {
+   "id": "a9.0",
+   "s": 17,
+   "form": "ἀνόνητος",
+   "beta": "a)no/nhtos",
+   "cand": [
+    {
+     "lemma": "a)no/nhtos",
+     "gloss": "unprofitable",
+     "parse": "masc/fem nom sg",
+     "key": "a)no/nhtos"
+    }
+   ]
+  },
+  {
+   "id": "a9.1",
+   "s": 17,
+   "form": "ἡ",
+   "beta": "h(",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "fem nom/voc sg",
+     "key": "h("
+    }
+   ]
+  },
+  {
+   "id": "a9.2",
+   "s": 17,
+   "form": "γνῶσις",
+   "beta": "gnw=sis",
+   "cand": [
+    {
+     "lemma": "gnw=sis",
+     "gloss": "seeking to know, inquiry, investigation",
+     "parse": "fem nom sg",
+     "key": "gnw=sis"
+    }
+   ]
+  },
+  {
+   "id": "a9.3",
+   "s": 17,
+   "form": "γίνεται",
+   "beta": "gi/netai",
+   "cand": [
+    {
+     "lemma": "gi/gnomai",
+     "gloss": "come into a new state of being",
+     "parse": "pres ind mp 3rd sg (ionic)",
+     "key": "gi/netai"
+    }
+   ]
+  },
+  {
+   "id": "a9.4",
+   "s": 17,
+   "form": "καθάπερ",
+   "beta": "kaqa/per",
+   "cand": [
+    {
+     "lemma": "kaqa/",
+     "gloss": "according as, just as",
+     "parse": "indeclform (adverb)",
+     "key": "kaqa/per"
+    }
+   ]
+  },
+  {
+   "id": "a9.5",
+   "s": 17,
+   "form": "τοῖς",
+   "beta": "toi=s",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "masc/neut dat pl",
+     "key": "toi=s"
+    }
+   ]
+  },
+  {
+   "id": "a9.6",
+   "s": 17,
+   "form": "ἀκρατέσιν",
+   "beta": "a)krate/sin",
+   "cand": [
+    {
+     "lemma": "a)krath/s",
+     "gloss": "powerless, impotent",
+     "parse": "masc/fem/neut dat pl",
+     "key": "a)krate/sin"
+    }
+   ]
+  },
+  {
+   "id": "a10.0",
+   "s": 18,
+   "form": "τοῖς",
+   "beta": "toi=s",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "masc/neut dat pl",
+     "key": "toi=s"
+    }
+   ]
+  },
+  {
+   "id": "a10.1",
+   "s": 18,
+   "form": "δὲ",
+   "beta": "de/",
+   "cand": [
+    {
+     "lemma": "de/",
+     "gloss": "but",
+     "parse": "indeclform (particle)",
+     "key": "de/"
+    }
+   ]
+  },
+  {
+   "id": "a10.2",
+   "s": 18,
+   "form": "κατὰ",
+   "beta": "kata/",
+   "cand": [
+    {
+     "lemma": "kata/",
+     "gloss": "downwards",
+     "parse": "indeclform (prep)",
+     "key": "kata/"
+    }
+   ]
+  },
+  {
+   "id": "a10.3",
+   "s": 18,
+   "form": "λόγον",
+   "beta": "lo/gon",
+   "cand": [
+    {
+     "lemma": "lo/gos",
+     "gloss": "computation, reckoning",
+     "parse": "masc acc sg",
+     "key": "lo/gon"
+    }
+   ]
+  },
+  {
+   "id": "a10.4",
+   "s": 18,
+   "form": "τὰς",
+   "beta": "ta/s",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "fem acc pl",
+     "key": "ta/s"
+    }
+   ]
+  },
+  {
+   "id": "a10.5",
+   "s": 18,
+   "form": "ὀρέξεις",
+   "beta": "o)re/ceis",
+   "cand": [
+    {
+     "lemma": "o)/recis",
+     "gloss": "appetency, conation",
+     "parse": "fem nom/voc pl (attic epic)",
+     "key": "o)re/ceis"
+    },
+    {
+     "lemma": "o)/recis",
+     "gloss": "appetency, conation",
+     "parse": "fem nom/acc pl (attic)",
+     "key": "o)re/ceis"
+    },
+    {
+     "lemma": "o)re/gw",
+     "gloss": "reach, stretch, stretch out",
+     "parse": "aor subj act 2nd sg (epic)",
+     "key": "o)re/ceis"
+    },
+    {
+     "lemma": "o)re/gw",
+     "gloss": "reach, stretch, stretch out",
+     "parse": "fut ind act 2nd sg",
+     "key": "o)re/ceis"
+    }
+   ]
+  },
+  {
+   "id": "a10.6",
+   "s": 18,
+   "form": "ποιουμένοις",
+   "beta": "poioume/nois",
+   "cand": [
+    {
+     "lemma": "poie/w",
+     "gloss": "make",
+     "parse": "pres part mp masc/neut dat pl (attic epic doric)",
+     "key": "poioume/nois"
+    },
+    {
+     "lemma": "poio/w",
+     "gloss": "make of a certain quality",
+     "parse": "pres part mp masc/neut dat pl",
+     "key": "poioume/nois"
+    }
+   ]
+  },
+  {
+   "id": "a10.7",
+   "s": 18,
+   "form": "καὶ",
+   "beta": "kai/",
+   "cand": [
+    {
+     "lemma": "kai/",
+     "gloss": "and",
+     "parse": "indeclform (conj)",
+     "key": "kai/"
+    }
+   ]
+  },
+  {
+   "id": "a10.8",
+   "s": 18,
+   "form": "πράττουσι",
+   "beta": "pra/ttousi",
+   "cand": [
+    {
+     "lemma": "pra/ssw",
+     "gloss": "pass through, pass over",
+     "parse": "pres part act masc/neut dat pl (attic epic doric ionic)",
+     "key": "pra/ttousi"
+    },
+    {
+     "lemma": "pra/ssw",
+     "gloss": "pass through, pass over",
+     "parse": "pres ind act 3rd pl (attic epic doric ionic)",
+     "key": "pra/ttousi"
+    }
+   ]
+  },
+  {
+   "id": "a11.0",
+   "s": 18,
+   "form": "πολυωφελὲς",
+   "beta": "poluwfele/s",
+   "cand": [
+    {
+     "lemma": "poluwfelh/s",
+     "gloss": "very useful",
+     "parse": "masc/fem voc sg",
+     "key": "poluwfele/s"
+    },
+    {
+     "lemma": "poluwfelh/s",
+     "gloss": "very useful",
+     "parse": "neut nom/voc/acc sg",
+     "key": "poluwfele/s"
+    }
+   ]
+  },
+  {
+   "id": "a11.1",
+   "s": 18,
+   "form": "ἂν",
+   "beta": "a)/n",
+   "cand": [
+    {
+     "lemma": "a)/n1",
+     "gloss": "he came",
+     "parse": "indeclform (particle)",
+     "key": "a)/n"
+    },
+    {
+     "lemma": "a)/n2",
+     "gloss": "he came",
+     "parse": "attic (indeclform conj)",
+     "key": "a)/n"
+    },
+    {
+     "lemma": "a)na/",
+     "gloss": "on board",
+     "parse": "poetic indeclform (prep)",
+     "key": "a)/n"
+    },
+    {
+     "lemma": "e)a/n",
+     "gloss": "if haply, if",
+     "parse": "contr indeclform (conj)",
+     "key": "a)/n"
+    }
+   ]
+  },
+  {
+   "id": "a11.2",
+   "s": 18,
+   "form": "εἴη",
+   "beta": "ei)/h",
+   "cand": [
+    {
+     "lemma": "e)a/w",
+     "gloss": "suffer, permit",
+     "parse": "imperf ind act 3rd sg (epic doric)",
+     "key": "ei)/h"
+    },
+    {
+     "lemma": "e)a/w",
+     "gloss": "suffer, permit",
+     "parse": "pres imperat act 2nd sg (epic doric)",
+     "key": "ei)/h"
+    },
+    {
+     "lemma": "e)a/w",
+     "gloss": "suffer, permit",
+     "parse": "imperf ind act 3rd sg (doric)",
+     "key": "ei)/h"
+    },
+    {
+     "lemma": "ei)mi/",
+     "gloss": "exist",
+     "parse": "pres opt act 3rd sg",
+     "key": "ei)/h"
+    }
+   ]
+  },
+  {
+   "id": "a11.3",
+   "s": 18,
+   "form": "τὸ",
+   "beta": "to/",
+   "cand": [
+    {
+     "lemma": "o(",
+     "gloss": "the following",
+     "parse": "neut nom/voc/acc sg",
+     "key": "to/"
+    }
+   ]
+  },
+  {
+   "id": "a11.4",
+   "s": 18,
+   "form": "περὶ",
+   "beta": "peri/",
+   "cand": [
+    {
+     "lemma": "peri/",
+     "gloss": "round about, all round",
+     "parse": "indeclform (prep)",
+     "key": "peri/"
+    }
+   ]
+  },
+  {
+   "id": "a11.5",
+   "s": 18,
+   "form": "τούτων",
+   "beta": "tou/twn",
+   "cand": [
+    {
+     "lemma": "ou(=tos",
+     "gloss": "this",
+     "parse": "masc/fem/neut gen pl",
+     "key": "tou/twn"
+    }
+   ]
+  },
+  {
+   "id": "a11.6",
+   "s": 18,
+   "form": "εἰδέναι",
+   "beta": "ei)de/nai",
+   "cand": [
+    {
+     "lemma": "oi)=da",
+     "gloss": "behold!",
+     "parse": "perf inf act",
+     "key": "ei)de/nai"
+    }
+   ]
+  },
+  {
+   "id": "a11.7",
+   "s": 19,
+   "form": "καὶ",
+   "beta": "kai/",
+   "cand": [
+    {
+     "lemma": "kai/",
+     "gloss": "and",
+     "parse": "indeclform (conj)",
+     "key": "kai/"
+    }
+   ]
+  },
+  {
+   "id": "a11.8",
+   "s": 19,
+   "form": "περὶ",
+   "beta": "peri/",
+   "cand": [
+    {
+     "lemma": "peri/",
+     "gloss": "round about, all round",
+     "parse": "indeclform (prep)",
+     "key": "peri/"
+    }
+   ]
+  },
+  {
+   "id": "a11.9",
+   "s": 19,
+   "form": "μὲν",
+   "beta": "me/n",
+   "cand": [
+    {
+     "lemma": "me/n",
+     "gloss": "indeed, of a truth",
+     "parse": "indeclform (particle)",
+     "key": "me/n"
+    }
+   ]
+  },
+  {
+   "id": "a12.0",
+   "s": 19,
+   "form": "ἀκροατοῦ",
+   "beta": "a)kroatou=",
+   "cand": [
+    {
+     "lemma": "a)kroath/s",
+     "gloss": "hearer",
+     "parse": "masc gen sg",
+     "key": "a)kroatou="
+    }
+   ]
+  },
+  {
+   "id": "a12.1",
+   "s": 19,
+   "form": "καὶ",
+   "beta": "kai/",
+   "cand": [
+    {
+     "lemma": "kai/",
+     "gloss": "and",
+     "parse": "indeclform (conj)",
+     "key": "kai/"
+    }
+   ]
+  },
+  {
+   "id": "a12.2",
+   "s": 19,
+   "form": "πῶς",
+   "beta": "pw=s",
+   "cand": [
+    {
+     "lemma": "pw=s",
+     "gloss": "how?",
+     "parse": "indeclform (interrog)",
+     "key": "pw=s"
+    },
+    {
+     "lemma": "pw=s2",
+     "gloss": "how?",
+     "parse": "indeclform (adverb)",
+     "key": "pw=s"
+    },
+    {
+     "lemma": "pws",
+     "gloss": "how?",
+     "parse": "enclitic indeclform (particle)",
+     "key": "pw=s"
+    }
+   ]
+  },
+  {
+   "id": "a12.3",
+   "s": 19,
+   "form": "ἀποδεκτέον",
+   "beta": "a)podekte/on",
+   "cand": [
+    {
+     "lemma": "a)podekte/os",
+     "gloss": " ",
+     "parse": "masc/fem acc sg",
+     "key": "a)podekte/on"
+    },
+    {
+     "lemma": "a)podekte/os",
+     "gloss": " ",
+     "parse": "neut nom/voc/acc sg",
+     "key": "a)podekte/on"
+    }
+   ]
+  },
+  {
+   "id": "a12.4",
+   "s": 19,
+   "form": "καὶ",
+   "beta": "kai/",
+   "cand": [
+    {
+     "lemma": "kai/",
+     "gloss": "and",
+     "parse": "indeclform (conj)",
+     "key": "kai/"
+    }
+   ]
+  },
+  {
+   "id": "a12.5",
+   "s": 19,
+   "form": "τί",
+   "beta": "ti/",
+   "cand": [
+    {
+     "lemma": "ti/s",
+     "gloss": "what? which?",
+     "parse": "neut nom/voc/acc sg",
+     "key": "ti/"
+    },
+    {
+     "lemma": "tis",
+     "gloss": "any one, any thing",
+     "parse": "neut nom/voc/acc sg",
+     "key": "ti/"
+    }
+   ]
+  },
+  {
+   "id": "a12.6",
+   "s": 19,
+   "form": "προτιθέμεθα",
+   "beta": "protiqe/meqa",
+   "cand": [
+    {
+     "lemma": "prosti/qhmi",
+     "gloss": "put to",
+     "parse": "aor ind mid 1st pl (epic doric)",
+     "key": "protiqe/meqa"
+    },
+    {
+     "lemma": "proti/qhmi",
+     "gloss": "set before, set out",
+     "parse": "pres ind mp 1st pl",
+     "key": "protiqe/meqa"
+    },
+    {
+     "lemma": "proti/qhmi",
+     "gloss": "set before, set out",
+     "parse": "imperf ind mp 1st pl (homeric ionic)",
+     "key": "protiqe/meqa"
+    }
+   ]
+  },
+  {
+   "id": "a12.7",
+   "s": 19,
+   "form": "πεφροιμιάσθω",
+   "beta": "pefroimia/sqw",
+   "cand": [
+    {
+     "lemma": "froimia/zomai",
+     "gloss": "make a prelude, preamble",
+     "parse": "perf imperat mp 3rd sg",
+     "key": "pefroimia/sqw"
+    }
+   ]
+  },
+  {
+   "id": "a13.0",
+   "s": 19,
+   "form": "ταῦτα",
+   "beta": "tau=ta",
+   "cand": [
+    {
+     "lemma": "ou(=tos",
+     "gloss": "this",
+     "parse": "neut nom/voc/acc pl",
+     "key": "tau=ta"
+    }
+   ]
+  }
+ ]
+}

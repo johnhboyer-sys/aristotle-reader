@@ -1,0 +1,80 @@
+{
+  "findings": [
+    {
+      "kind": "contradiction",
+      "rule": "7: \"The English word that carries the Greek meaning stays Literal when the translator changes its part of speech\".",
+      "cards": [
+        "cx7",
+        "s18-3"
+      ],
+      "problem": "The winning Codex choices mark πράττουσι → “actions” and πολυωφελές → “benefit” Loose because the English changes who acts or benefits and how the words fit together. Rule 7 would keep those meaning-bearing words Literal merely because the meaning survives a change of part of speech.",
+      "fix": "Limit rule 7 to changes that preserve the Greek relation between the action or quality and its participants; mark the content word Loose when that relation changes."
+    },
+    {
+      "kind": "contradiction",
+      "rule": "3: \"A word with no person ending (an infinitive, a participle, an adjective, a verbal adjective) has no subject of its own, so an English subject added to it is Supplied.\"",
+      "cards": [
+        "s3-1"
+      ],
+      "problem": "John took the choice that labels the whole “some people believe that” Loose for δοκεῖν, including its new subject. Rule 3 instead directs the model to split off “some people” as Supplied, though those people replace the Greek subject in a changed construction.",
+      "fix": "Distinguish a subject added to complete the same construction from a new subject introduced by a Loose recasting; keep the latter with the Loose phrase."
+    },
+    {
+      "kind": "contradiction",
+      "rule": "6: \"A dictionary sense of the Greek word that fits the passage is Literal, even when it is not the commonest one.\"",
+      "cards": [
+        "s3-2",
+        "s4-2"
+      ],
+      "problem": "John took “present/presents” as Loose for ἔχει in both cards, rejecting the Codex argument that LSJ’s “involve, admit of” supports Literal. The final sentence of rule 6 reinstates that rejected argument without stating how these two rulings take precedence.",
+      "fix": "State that John’s explicit rulings on a rendering take precedence over an appeal to a fitting dictionary sense, including these two “has” → “presents” choices."
+    },
+    {
+      "kind": "contradiction",
+      "rule": "WORK IN UNITS 1: \"Words standing between them (particles, a genitive) stay units of their own.\"",
+      "cards": [
+        "s7-1"
+      ],
+      "problem": "The winning Codex choice joins τὸν αὐτὸν τρόπον as one unit. The unqualified instruction to split intervening words instead leaves αὐτόν outside the article–noun unit.",
+      "fix": "Include adjectives that modify the noun in its article–noun unit; keep the stated exclusions for particles and genitives."
+    },
+    {
+      "kind": "contradiction",
+      "rule": "WORK IN UNITS: \"Three kinds of unit join tokens\", followed by 3: \"A pair whose meaning belongs to the pair: concessive εἰ … καί …; τε … καί …\".",
+      "cards": [
+        "s2-2"
+      ],
+      "problem": "John took the instruction to join ὥσπερ οὐδ᾽ and label the English comparison Loose. The prompt presents an exhaustive set of joins but names only the concessive and correlative pairs under the third kind, leaving this winning pair outside its stated inventory.",
+      "fix": "Make clear that the two named pairs are examples of the third kind, not its full list."
+    },
+    {
+      "kind": "missing",
+      "rule": "FOR EACH UNIT: \"An English word goes in at most one of a unit’s three lists\"; rule 8, \"Shared frames\".",
+      "cards": [
+        "s6-4",
+        "s6-8",
+        "s11-2",
+        "s15-1"
+      ],
+      "problem": "These winning choices remove competing claims on one English occurrence and assign it to the unit it serves. The prompt bars duplicate labels within one unit and allows true shared frames, but never tells the model to remove duplicate claims across units when no frame is shared.",
+      "fix": "Add that one English occurrence must have one owner unless it truly serves several units under rule 8; do not retain competing Literal, Loose, or Supplied claims."
+    },
+    {
+      "kind": "leak",
+      "rule": "4, invented example: βραχὺς ὁ βίος \"life is short\".",
+      "cards": [
+        "s13-4"
+      ],
+      "problem": "The example gives βίος → “life”, the content-word answer for βίον at I.2 a22.10 and I.3 a3.6; s13-4 expressly keeps “life” Literal. Changing the case does not hide the same noun and English answer.",
+      "fix": "Replace βίος and “life” with a noun and gloss absent from both test chapters."
+    },
+    {
+      "kind": "internal",
+      "rule": "7: \"the frame built around it is Loose\" versus ταχέως \"with speed\" → \"all Literal\".",
+      "cards": [],
+      "problem": "The rule labels the added frame Loose, but its first example labels “with” Literal when an adverb becomes a noun phrase with a preposition. It gives no test for why that frame stays Literal while “gave” in the next example is Loose.",
+      "fix": "State the narrow exception that makes “with” Literal here, or change its label to match the stated frame rule."
+    }
+  ],
+  "checked": "Read the full INSTRUCTIONS string, all 61 ruled cards (distinguishing take, codex, and keep), PROCESS.md lines 9–24 and nearby context, and both test JSON files including every Greek token and the English texts; checked invented examples by reading and consulted local Smyth §§1600–1602 and 2150–2152 plus online LSJ material for selected glosses (e.g. https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n102676/); found no clear Greek error in the examples, but did not verify every invented gloss against a separate LSJ entry; no independent earlier reading was inferred for a keep card whose retained labels the card text does not state."
+}

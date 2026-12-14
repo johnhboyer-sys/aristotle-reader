@@ -1,0 +1,52 @@
+{
+  "findings": [
+    {
+      "kind": "placement",
+      "rule": "a noun naming what a pronoun, article or adjective leaves understood under that word (rule 5), even when the noun also names something from an earlier sentence",
+      "lines": [
+        "dump line 27: I3 a3.3+a3.7 τῶν πράξεων, word 303 these",
+        "dump line 28: I3 a3.3+a3.7 τῶν πράξεων, word 304 actions"
+      ],
+      "problem": "In οἱ λόγοι δ᾽ ἐκ τούτων καὶ περὶ τούτων, “these actions” spells out the local τούτων expressions in a recast clause; this clause borrows no verb or predicate from the earlier τῶν πράξεων clause. The paragraph therefore points to the local expressions, while the gold sends both words back to τῶν πράξεων; the gold should give way under the stated local convention.",
+      "fix": "Attach 303–304 to the local τούτων expression(s) they render, sharing only if both expressions use the same English phrase under rule 8."
+    },
+    {
+      "kind": "placement",
+      "rule": "As a rule, under the word of its own clause that it completes: an added subject under the verb, adjective or participle it is the subject of (rule 3)",
+      "lines": [
+        "dump line 59: I2 a26.5 δόξειε, word 158 this",
+        "dump line 60: I2 a26.5 δόξειε, word 159 supreme",
+        "dump line 61: I2 a26.5 δόξειε, word 160 End",
+        "dump line 62: I2 a26.5 δόξειε, word 161 must",
+        "dump line 63: I2 a26.5 δόξειε, word 162 be",
+        "dump line 64: I2 a26.5 δόξειε, word 163 the",
+        "dump line 65: I2 a26.5 δόξειε, word 164 object"
+      ],
+      "problem": "The English gives δόξειε a “that this supreme End must be the object …” clause: strict placement within that clause points to τῆς κυριωτάτης, while treating “the object” as a borrowed predicate points back to τίνος, whose gold already has the earlier “the object” as Loose. The gold instead puts all seven words under the governing δόξειε, so the paragraph leaves this earlier finding unresolved; the rule should give way if that gold placement must stand.",
+      "fix": "State that this supplied completion of δόξειε belongs to δόξειε, and make that narrow exception explicit in rule 9 as well; otherwise move the seven words to their clause or repeat owners."
+    },
+    {
+      "kind": "placement",
+      "rule": "an added subject under the verb, adjective or participle it is the subject of (rule 3); an added verb, copula included, under the word it links or completes",
+      "lines": [
+        "dump line 69: I2 a27.1 μάλιστα, word 174 which",
+        "dump line 70: I2 a27.1 μάλιστα, word 175 is"
+      ],
+      "problem": "In “some science which is pre-eminently a master-craft”, the supplied subject and copula belong with the predicate ἀρχιτεκτονικῆς; μάλιστα is its adverb, not a verb, adjective or participle that can take the subject. The gold puts both under μάλιστα: 174 conflicts directly with the subject instruction, and 175 has an unexplained choice between the adverb and predicate head; the rule should give way if these gold owners must stay.",
+      "fix": "Allow the local predicate adverb to own the added subject and copula in this case, or move 174–175 to ἀρχιτεκτονικῆς."
+    },
+    {
+      "kind": "internal",
+      "rule": "the second \"is\", which joins the repeat to the helmsman, stays Supplied under ὁ κυβερνήτης",
+      "lines": [
+        "Rule 4 farmer/helmsman example: second is",
+        "Rule 9: a noun does not take the verb of its clause"
+      ],
+      "problem": "The example gives the omitted copula to the noun unit ὁ κυβερνήτης, which rule 9 expressly forbids. The repeat exception settles where “wise” goes but does not state an exception to rule 9 for this local copula.",
+      "fix": "Add a narrow exception to rule 9 for a supplied copula joining a repeated predicate to the borrowing clause’s own subject."
+    }
+  ],
+  "card_verdict": "agree",
+  "card_reason": "“To secure” restates “λαβεῖν καὶ σῴζειν”, so sharing it as Supplied across both infinitives fits rule 8; “the good” repeats the understood head of “τὸ τῆς πόλεως”, not the predicative “μεῖζόν … τελειότερον”. “τἀνθρώπινον ἀγαθόν” supplies that head’s earlier sense, but b8.6 is its nearest local expression, so the card can use it without repeating the modifier “τῆς πόλεως”.",
+  "checked": "Read all of prompt_v6.py and v6-review.json, all 119 Supplied dump entries (40 I3, 79 I2), the six proposed card rows, I2/I3 Greek lines and English, and the relevant gold rows as text; apart from the 12 excluded card entries, the 11 entries listed above are the remaining placement conflicts or unresolved owners. Checked rules 2, 3, 5, 8, 9 and 12: the new complete friendship example resolves the old finite-verb/subject objection, and I found no further conflict beyond those listed. Found no Greek error in either invented example: σοφός with περί + accusative is supported by [LSJ](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:lsj-n95661/), omitted copulas by [Smyth §§944–948](https://grammars.alpheios.net/smyth/xhtml/body.1_div1.4_div2.9.html), and ὠφελέω with personal accusatives by [Middle Liddell](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:middle-liddell.perseus-eng2-n36478/); could not retrieve the full LSJ ὠφελέω entry. Ran no prompt, model, gold-building script or heavy check."
+}

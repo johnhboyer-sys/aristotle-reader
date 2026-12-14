@@ -1,0 +1,1656 @@
+{
+  "items": [
+    {
+      "id": "s1-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a19.2",
+            "a19.3"
+          ],
+          "lit": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Join the preposition and its object; LSJ gives this sense with the reflexive.",
+      "sources": [
+        {
+          "ref": "Smyth §1636",
+          "url": "https://grammata.pages.dev/smyth/1636",
+          "quote": "Prepositions define the relations of a substantival notion to the predicate."
+        },
+        {
+          "ref": "LSJ s.v. διά",
+          "url": "",
+          "quote": "αὐτή διʼ αὑτήν for its own sake"
+        }
+      ]
+    },
+    {
+      "id": "s1-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a19.7",
+            "a19.8"
+          ],
+          "lit": [
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "loose": [
+            25
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Join the phrase; διά τοῦτο gives the reason, while “only” adds a restriction.",
+      "sources": [
+        {
+          "ref": "Smyth §1636",
+          "url": "https://grammata.pages.dev/smyth/1636",
+          "quote": "Prepositions define the relations of a substantival notion to the predicate."
+        },
+        {
+          "ref": "LSJ s.v. διά",
+          "url": "",
+          "quote": "δ. τοῦτο, δ. ταῦτα on this account"
+        }
+      ]
+    },
+    {
+      "id": "s1-3",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a20.1",
+            "a20.2"
+          ],
+          "lit": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Join the preposition and its object; the purpose sense supports “for the sake of.”",
+      "sources": [
+        {
+          "ref": "Smyth §1636",
+          "url": "https://grammata.pages.dev/smyth/1636",
+          "quote": "Prepositions define the relations of a substantival notion to the predicate."
+        },
+        {
+          "ref": "LSJ s.v. διά",
+          "url": "",
+          "quote": "αὐτή διʼ αὑτήν for its own sake"
+        }
+      ]
+    },
+    {
+      "id": "s1-4",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a20.5"
+          ],
+          "lit": [],
+          "loose": [
+            44
+          ],
+          "sup": []
+        },
+        {
+          "tokens": [
+            "a20.7"
+          ],
+          "lit": [],
+          "loose": [
+            46
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "“Which” recasts the causal link as a relative clause; “obviously” goes beyond the emphasis of γε.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. γάρ",
+          "url": "",
+          "quote": "introducing the reason or cause of what precedes, for"
+        },
+        {
+          "ref": "LSJ s.v. γε",
+          "url": "",
+          "quote": "giving emphasis to the word or words which it follows"
+        }
+      ]
+    },
+    {
+      "id": "s1-5",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a20.8",
+            "a20.9"
+          ],
+          "lit": [
+            51,
+            52
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Join the phrase; the Latin keeps the preposition and the sense “infinite.”",
+      "sources": [
+        {
+          "ref": "Smyth §1636",
+          "url": "https://grammata.pages.dev/smyth/1636",
+          "quote": "Prepositions define the relations of a substantival notion to the predicate."
+        },
+        {
+          "ref": "LSJ s.v. ἄπειρος",
+          "url": "",
+          "quote": "boundless, infinite"
+        }
+      ]
+    },
+    {
+      "id": "s1-6",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "a21.9"
+          ],
+          "lit": [
+            66,
+            67
+          ],
+          "loose": [
+            68
+          ],
+          "sup": [
+            69
+          ]
+        }
+      ],
+      "reason": "“End” names the prior referent and is Supplied; “ultimate” adds sense beyond the demonstrative and is Loose.",
+      "sources": [
+        {
+          "ref": "Smyth §1245",
+          "url": "https://grammata.pages.dev/smyth/1245",
+          "quote": "generally refers to what precedes"
+        },
+        {
+          "ref": "LSJ s.v. οὗτος",
+          "url": "",
+          "quote": "demonstr. Pron., this"
+        }
+      ]
+    },
+    {
+      "id": "s1-7",
+      "verdict": "neither",
+      "rows": [
+        {
+          "tokens": [
+            "a22.2"
+          ],
+          "lit": [
+            74,
+            75
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Both words are Literal: καί can mark the rise from “Good” to “Supreme Good.”",
+      "sources": [
+        {
+          "ref": "LSJ s.v. καί",
+          "url": "",
+          "quote": "to add by way of climax"
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a22.8",
+            "a22.9",
+            "a22.10"
+          ],
+          "lit": [
+            94,
+            98
+          ],
+          "loose": [
+            95,
+            96,
+            97
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Join the preposition and its object; “conduct of” expands the noun “life.”",
+      "sources": [
+        {
+          "ref": "Smyth §1636",
+          "url": "https://grammata.pages.dev/smyth/1636",
+          "quote": "Prepositions define the relations of a substantival notion to the predicate."
+        },
+        {
+          "ref": "LSJ s.v. βίος",
+          "url": "",
+          "quote": "life"
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a23.1"
+          ],
+          "lit": [
+            84,
+            85
+          ],
+          "loose": [],
+          "sup": [
+            86,
+            87
+          ]
+        }
+      ],
+      "reason": "“Supreme Good” names the pronoun’s referent and is Supplied under the stated rule.",
+      "sources": [
+        {
+          "ref": "Smyth §1194",
+          "url": "https://grammata.pages.dev/smyth/1194",
+          "quote": "The oblique cases of the foregoing replace οὗ , etc."
+        },
+        {
+          "ref": "Smyth §1245",
+          "url": "https://grammata.pages.dev/smyth/1245",
+          "quote": "generally refers to what precedes"
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "a24.4"
+          ],
+          "lit": [
+            106
+          ],
+          "loose": [
+            100,
+            103,
+            104,
+            105
+          ],
+          "sup": []
+        },
+        {
+          "tokens": [
+            "a24.3"
+          ],
+          "lit": [
+            99
+          ],
+          "loose": [],
+          "sup": [
+            101
+          ]
+        }
+      ],
+      "reason": "“Attain” matches τυγχάνω, but “it enable us to” recasts the finite verb; its “to” is Loose too. “Not” repeats the question from sentence 2 and is Supplied.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. τυγχάνω",
+          "url": "",
+          "quote": "attain, obtain a thing"
+        },
+        {
+          "ref": "Smyth §949",
+          "url": "https://grammata.pages.dev/smyth/949",
+          "quote": "A finite verb agrees with its subject in number and person."
+        },
+        {
+          "ref": "Smyth §1824",
+          "url": "https://grammata.pages.dev/smyth/1824",
+          "quote": "should (rarely will , shall )"
+        },
+        {
+          "ref": "Smyth §948",
+          "url": "https://grammata.pages.dev/smyth/948",
+          "quote": "A verb that may easily be supplied from the context is often omitted."
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a24.0"
+          ],
+          "lit": [
+            113,
+            114
+          ],
+          "loose": [
+            115,
+            116,
+            117
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "“A target” gives the noun’s sense; “to aim at” repeats that sense as an added clause and is Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. σκοπός",
+          "url": "",
+          "quote": "mark or object on which one fixes the eye"
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a25.0"
+          ],
+          "lit": [
+            121
+          ],
+          "loose": [],
+          "sup": [
+            119,
+            120
+          ]
+        }
+      ],
+      "reason": "“This be” fills out the clause whose copula the Greek omits.",
+      "sources": [
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "ref": "Smyth §1245",
+          "url": "https://grammata.pages.dev/smyth/1245",
+          "quote": "generally refers to what precedes"
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a25.5"
+          ],
+          "lit": [
+            137
+          ],
+          "loose": [],
+          "sup": [
+            138,
+            139
+          ]
+        }
+      ],
+      "reason": "The added noun phrase names the pronoun’s referent and is Supplied.",
+      "sources": [
+        {
+          "ref": "Smyth §1194",
+          "url": "https://grammata.pages.dev/smyth/1194",
+          "quote": "The oblique cases of the foregoing replace οὗ , etc."
+        },
+        {
+          "ref": "Smyth §1245",
+          "url": "https://grammata.pages.dev/smyth/1245",
+          "quote": "generally refers to what precedes"
+        }
+      ]
+    },
+    {
+      "id": "s4-3",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a26.0"
+          ],
+          "lit": [
+            142,
+            143
+          ],
+          "loose": [
+            151,
+            152
+          ],
+          "sup": [
+            149,
+            150
+          ]
+        }
+      ],
+      "reason": "“It is” supplies the omitted subject and copula; “the object” recasts the relation expressed by the predicate genitive.",
+      "sources": [
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "ref": "Smyth §1303",
+          "url": "https://grammata.pages.dev/smyth/1303",
+          "quote": "The genitive may be connected with the noun it limits by means of a verb."
+        }
+      ]
+    },
+    {
+      "id": "s5-1",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "a26.5"
+          ],
+          "lit": [
+            154,
+            156
+          ],
+          "loose": [
+            161,
+            163,
+            164
+          ],
+          "sup": [
+            157,
+            158,
+            159,
+            160,
+            162
+          ]
+        }
+      ],
+      "reason": "Supply the repeated subject and clause after “seem,” but keep “the object” Loose as in s4-3. “Must” adds necessity within that clause; the one ἄν already gives “would.”",
+      "sources": [
+        {
+          "ref": "Smyth §933",
+          "url": "https://grammata.pages.dev/smyth/933",
+          "quote": "So with δοκεῖ it seems"
+        },
+        {
+          "ref": "Smyth §948",
+          "url": "https://grammata.pages.dev/smyth/948",
+          "quote": "A verb that may easily be supplied from the context is often omitted."
+        },
+        {
+          "ref": "Smyth §1824",
+          "url": "https://grammata.pages.dev/smyth/1824",
+          "quote": "states a future possibility, propriety, or likelihood"
+        }
+      ]
+    },
+    {
+      "id": "s5-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a26.8",
+            "a26.9"
+          ],
+          "lit": [
+            165,
+            166,
+            167,
+            168
+          ],
+          "loose": [],
+          "sup": [
+            169,
+            170,
+            171
+          ]
+        }
+      ],
+      "reason": "The context supplies “sciences” for the adjective; the added partitive phrase spells out that class.",
+      "sources": [
+        {
+          "ref": "Smyth §1037",
+          "url": "https://grammata.pages.dev/smyth/1037",
+          "quote": "when that substantive is expressed in the context"
+        }
+      ]
+    },
+    {
+      "id": "s5-3",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a27.1"
+          ],
+          "lit": [
+            176
+          ],
+          "loose": [],
+          "sup": [
+            174,
+            175
+          ]
+        },
+        {
+          "tokens": [
+            "a27.2"
+          ],
+          "lit": [
+            177,
+            178
+          ],
+          "loose": [],
+          "sup": [
+            172,
+            173
+          ]
+        }
+      ],
+      "reason": "“Science” supplies the contextual noun, and “which is” supplies the clause around it; LSJ supports “master-craft.”",
+      "sources": [
+        {
+          "ref": "Smyth §1037",
+          "url": "https://grammata.pages.dev/smyth/1037",
+          "quote": "when that substantive is expressed in the context"
+        },
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "ref": "LSJ s.v. ἀρχιτεκτονικός",
+          "url": "",
+          "quote": "master-art or science, which prescribes to all beneath it"
+        }
+      ]
+    },
+    {
+      "id": "s6-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a27.5",
+            "a27.6"
+          ],
+          "lit": [
+            183,
+            186
+          ],
+          "loose": [],
+          "sup": [
+            184,
+            185
+          ]
+        }
+      ],
+      "reason": "“Science of” names the contextual noun with the substantive adjective and is Supplied under the stated rule.",
+      "sources": [
+        {
+          "ref": "Smyth §1037",
+          "url": "https://grammata.pages.dev/smyth/1037",
+          "quote": "when that substantive is expressed in the context"
+        },
+        {
+          "ref": "Smyth §1021",
+          "url": "https://grammata.pages.dev/smyth/1021",
+          "quote": "An attributive adjective (or participle) generally with the article, often dispenses with its substantive"
+        }
+      ]
+    },
+    {
+      "id": "s7-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "a28.7",
+            "a28.8",
+            "a28.9"
+          ],
+          "lit": [
+            200,
+            201
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Join the preposition and its object.",
+      "sources": [
+        {
+          "ref": "Smyth §1636",
+          "url": "https://grammata.pages.dev/smyth/1636",
+          "quote": "Prepositions define the relations of a substantival notion to the predicate."
+        }
+      ]
+    },
+    {
+      "id": "s7-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b1.1"
+          ],
+          "lit": [
+            203
+          ],
+          "loose": [],
+          "sup": [
+            204,
+            205,
+            206
+          ]
+        }
+      ],
+      "reason": "“Branches of knowledge” supplies the noun from the preceding “sciences.”",
+      "sources": [
+        {
+          "ref": "Smyth §1037",
+          "url": "https://grammata.pages.dev/smyth/1037",
+          "quote": "when that substantive is expressed in the context"
+        }
+      ]
+    },
+    {
+      "id": "s7-3",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b1.2"
+          ],
+          "lit": [
+            207,
+            208
+          ],
+          "loose": [],
+          "sup": [
+            209,
+            210,
+            211,
+            212
+          ]
+        }
+      ],
+      "reason": "The plural distributive can refer to groups; the added phrase names those groups from the civic context.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἕκαστος",
+          "url": "",
+          "quote": "each of two or more groups or parties"
+        },
+        {
+          "ref": "Smyth §1037",
+          "url": "https://grammata.pages.dev/smyth/1037",
+          "quote": "when that substantive is expressed in the context"
+        }
+      ]
+    },
+    {
+      "id": "s7-4",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b1.5",
+            "b1.6"
+          ],
+          "lit": [
+            217,
+            218,
+            219
+          ],
+          "loose": [],
+          "sup": [
+            220
+          ]
+        }
+      ],
+      "reason": "Join μέχρι with its object; “point” supplies the limit understood in the question about degree.",
+      "sources": [
+        {
+          "ref": "Smyth §1636",
+          "url": "https://grammata.pages.dev/smyth/1636",
+          "quote": "Prepositions define the relations of a substantival notion to the predicate."
+        },
+        {
+          "ref": "LSJ s.v. μέχρι",
+          "url": "",
+          "quote": "of Measure or Degree"
+        }
+      ]
+    },
+    {
+      "id": "s8-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b3.2"
+          ],
+          "lit": [
+            224,
+            239
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "The participle after the verb of perception supports the finite “that … are” clause under the Literal rule.",
+      "sources": [
+        {
+          "ref": "Smyth §2110",
+          "url": "https://grammata.pages.dev/smyth/2110",
+          "quote": "when they denote physical (actual) perception take the participle."
+        }
+      ]
+    },
+    {
+      "id": "s8-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b3.0",
+            "b3.1"
+          ],
+          "lit": [
+            240,
+            241,
+            242
+          ],
+          "loose": [],
+          "sup": [
+            243,
+            244
+          ]
+        }
+      ],
+      "reason": "Join the preposition and its object; “political science” names the prior referent and is Supplied.",
+      "sources": [
+        {
+          "ref": "Smyth §1636",
+          "url": "https://grammata.pages.dev/smyth/1636",
+          "quote": "Prepositions define the relations of a substantival notion to the predicate."
+        },
+        {
+          "ref": "Smyth §1245",
+          "url": "https://grammata.pages.dev/smyth/1245",
+          "quote": "generally refers to what precedes"
+        },
+        {
+          "ref": "LSJ s.v. ὑπό",
+          "url": "",
+          "quote": "to be subordinate, subject to them"
+        }
+      ]
+    },
+    {
+      "id": "s9-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b4.0"
+          ],
+          "lit": [
+            245,
+            247
+          ],
+          "loose": [
+            253,
+            254,
+            255
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "χρωμένης is middle in form with the sense “using”; “are employed by” reverses the construction and is Loose. The causal “Inasmuch as” remains Literal.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. χράομαι",
+          "url": "",
+          "quote": "Med. χράομαι"
+        },
+        {
+          "ref": "LSJ s.v. χράομαι",
+          "url": "",
+          "quote": "use, pres. once in Hom."
+        },
+        {
+          "ref": "Smyth §2070",
+          "url": "https://grammata.pages.dev/smyth/2070",
+          "quote": "the genitive absolute expresses time, cause, condition, concession, or simply any attendant circumstance."
+        }
+      ]
+    },
+    {
+      "id": "s9-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b5.2"
+          ],
+          "lit": [
+            259,
+            262,
+            263,
+            264,
+            265,
+            266
+          ],
+          "loose": [],
+          "sup": [
+            260
+          ]
+        }
+      ],
+      "reason": "“It” supplies the subject for the participle; the causal clause and “lays down laws” keep the Greek sense.",
+      "sources": [
+        {
+          "ref": "Smyth §2070",
+          "url": "https://grammata.pages.dev/smyth/2070",
+          "quote": "the genitive absolute expresses time, cause, condition, concession, or simply any attendant circumstance."
+        },
+        {
+          "ref": "LSJ s.v. νομοθετέω",
+          "url": "",
+          "quote": "frame laws"
+        }
+      ]
+    },
+    {
+      "id": "s9-3",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "b5.5"
+          ],
+          "lit": [
+            270
+          ],
+          "loose": [],
+          "sup": [
+            268
+          ]
+        },
+        {
+          "tokens": [
+            "b5.8"
+          ],
+          "lit": [
+            276,
+            277
+          ],
+          "loose": [],
+          "sup": [
+            274,
+            278
+          ]
+        }
+      ],
+      "reason": "The infinitives leave their general subject unstated, so “people” and “they” are Supplied. “Doing” also supplies the act repeated from πράττειν; ἀπέχεσθαι itself means to abstain from something.",
+      "sources": [
+        {
+          "ref": "Smyth §1980",
+          "url": "https://grammata.pages.dev/smyth/1980",
+          "quote": "An indefinite or general subject of the infinitive"
+        },
+        {
+          "ref": "LSJ s.v. ἀπέχω",
+          "url": "",
+          "quote": "abstain or desist from it"
+        },
+        {
+          "ref": "Smyth §948",
+          "url": "https://grammata.pages.dev/smyth/948",
+          "quote": "A verb that may easily be supplied from the context is often omitted."
+        }
+      ]
+    },
+    {
+      "id": "s9-4",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b5.7"
+          ],
+          "lit": [
+            272,
+            273
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "“Things” spells out the neuter reference and is Literal under the stated rule.",
+      "sources": [
+        {
+          "ref": "Smyth §1023",
+          "url": "https://grammata.pages.dev/smyth/1023",
+          "quote": "Neuter, when the substantive idea is thing in general"
+        },
+        {
+          "ref": "LSJ s.v. τίς",
+          "url": "",
+          "quote": "τίς, Elean and Lacon. τίρ (q.v.), τί"
+        }
+      ]
+    },
+    {
+      "id": "s9-5",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b6.1"
+          ],
+          "lit": [
+            281,
+            282
+          ],
+          "loose": [],
+          "sup": [
+            283
+          ]
+        }
+      ],
+      "reason": "“Science” names the demonstrative’s prior referent and is Supplied.",
+      "sources": [
+        {
+          "ref": "Smyth §1245",
+          "url": "https://grammata.pages.dev/smyth/1245",
+          "quote": "generally refers to what precedes"
+        }
+      ]
+    },
+    {
+      "id": "s9-6",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b6.5"
+          ],
+          "lit": [
+            286
+          ],
+          "loose": [],
+          "sup": [
+            287
+          ]
+        }
+      ],
+      "reason": "The earlier τέλος supplies the noun for τὰ; classify “ends” as Supplied.",
+      "sources": [
+        {
+          "ref": "Smyth §1021",
+          "url": "https://grammata.pages.dev/smyth/1021",
+          "quote": "when the substantive may be supplied from the context"
+        }
+      ]
+    },
+    {
+      "id": "s9-7",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b6.9"
+          ],
+          "lit": [],
+          "loose": [],
+          "sup": [
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305
+          ]
+        }
+      ],
+      "reason": "The phrase names what τοῦτο points back to; the stated implied-noun rule makes that expansion Supplied.",
+      "sources": [
+        {
+          "ref": "Smyth §1245",
+          "url": "https://grammata.pages.dev/smyth/1245",
+          "quote": "generally refers to what precedes"
+        }
+      ]
+    },
+    {
+      "id": "s10-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b7.8"
+          ],
+          "lit": [
+            316
+          ],
+          "loose": [],
+          "sup": [
+            314,
+            315
+          ]
+        }
+      ],
+      "reason": "The translator names the contextual subject of the finite verb, so “the Good” is Supplied.",
+      "sources": [
+        {
+          "ref": "Smyth §931",
+          "url": "https://grammata.pages.dev/smyth/931",
+          "quote": "When it is expressed or implied in the context"
+        }
+      ]
+    },
+    {
+      "id": "s10-2",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b8.2"
+          ],
+          "lit": [
+            335
+          ],
+          "loose": [],
+          "sup": [
+            334,
+            339
+          ]
+        },
+        {
+          "tokens": [
+            "b8.5"
+          ],
+          "lit": [
+            337,
+            338
+          ],
+          "loose": [],
+          "sup": [
+            339
+          ]
+        },
+        {
+          "tokens": [
+            "b8.6"
+          ],
+          "lit": [
+            327
+          ],
+          "loose": [],
+          "sup": [
+            328
+          ]
+        }
+      ],
+      "reason": "“Good” supplies the contextual noun for the comparatives and article; word 339 can serve both coordinated adjectives as a shared Supplied word.",
+      "sources": [
+        {
+          "ref": "Smyth §1021",
+          "url": "https://grammata.pages.dev/smyth/1021",
+          "quote": "when the substantive may be supplied from the context"
+        }
+      ]
+    },
+    {
+      "id": "s11-1",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b9.4"
+          ],
+          "lit": [
+            355,
+            356,
+            357
+          ],
+          "loose": [],
+          "sup": [
+            354
+          ]
+        }
+      ],
+      "reason": "Supply the omitted copula; LSJ supports a sense of being content with the least available good.",
+      "sources": [
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "ref": "LSJ s.v. ἀγαπητός",
+          "url": "",
+          "quote": "to be acquiesced in (as the least in a choice of evils)"
+        }
+      ]
+    },
+    {
+      "id": "s11-2",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "b9.8"
+          ],
+          "lit": [
+            351,
+            352
+          ],
+          "loose": [
+            350
+          ],
+          "sup": [
+            346,
+            347,
+            348,
+            349
+          ]
+        },
+        {
+          "tokens": [
+            "b10.5"
+          ],
+          "lit": [
+            364,
+            365
+          ],
+          "loose": [
+            363
+          ],
+          "sup": [
+            359,
+            360,
+            361,
+            362
+          ]
+        },
+        {
+          "tokens": [
+            "b10.7"
+          ],
+          "lit": [],
+          "loose": [
+            367,
+            368
+          ],
+          "sup": [
+            359,
+            360,
+            361,
+            362
+          ]
+        }
+      ],
+      "reason": "“Person” is Literal and the repeated act and good are Supplied, but “of” recasts the datives of advantage as possession. “A state” also recasts plural πόλεσιν as singular.",
+      "sources": [
+        {
+          "ref": "Smyth §1022",
+          "url": "https://grammata.pages.dev/smyth/1022",
+          "quote": "Masculine or feminine, when the substantive is a person"
+        },
+        {
+          "ref": "Smyth §948",
+          "url": "https://grammata.pages.dev/smyth/948",
+          "quote": "A verb that may easily be supplied from the context is often omitted."
+        },
+        {
+          "ref": "Smyth §1481",
+          "url": "https://grammata.pages.dev/smyth/1481",
+          "quote": "The dative often has to be translated as if the possessive genitive were used;"
+        },
+        {
+          "ref": "LSJ s.v. πόλις",
+          "url": "",
+          "quote": "pl., nom. πόλιες"
+        }
+      ]
+    },
+    {
+      "id": "s11-3",
+      "verdict": "proposal",
+      "rows": [
+        {
+          "tokens": [
+            "b10.1"
+          ],
+          "lit": [
+            371
+          ],
+          "loose": [],
+          "sup": [
+            369,
+            370,
+            375
+          ]
+        },
+        {
+          "tokens": [
+            "b10.4"
+          ],
+          "lit": [
+            373,
+            374
+          ],
+          "loose": [],
+          "sup": [
+            375
+          ]
+        }
+      ],
+      "reason": "“Is” fills the omitted copula; “achievement” names the act carried over from the preceding infinitives and is shared by the comparatives.",
+      "sources": [
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "ref": "Smyth §948",
+          "url": "https://grammata.pages.dev/smyth/948",
+          "quote": "A verb that may easily be supplied from the context is often omitted."
+        },
+        {
+          "ref": "Smyth §1021",
+          "url": "https://grammata.pages.dev/smyth/1021",
+          "quote": "when the substantive may be supplied from the context"
+        }
+      ]
+    }
+  ],
+  "new": [
+    {
+      "tokens": [
+        "a18.7"
+      ],
+      "lit": [],
+      "loose": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "sup": [],
+      "reason": "“Ends” recasts singular τέλος as plural within the added “among the ends” construction.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. τέλος",
+          "url": "",
+          "quote": "τέλος , εος , τό"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a19.4"
+      ],
+      "lit": [
+        14,
+        15
+      ],
+      "loose": [],
+      "sup": [
+        21,
+        22
+      ],
+      "reason": "The second “we will” repeats the verb omitted in the Greek clause and is Supplied.",
+      "sources": [
+        {
+          "ref": "Smyth §948",
+          "url": "https://grammata.pages.dev/smyth/948",
+          "quote": "A verb that may easily be supplied from the context is often omitted."
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a20.4"
+      ],
+      "lit": [],
+      "loose": [
+        45,
+        47,
+        48,
+        49,
+        50
+      ],
+      "sup": [],
+      "reason": "“Would result in a process” recasts “goes forward” as a result and a noun phrase, so the whole wording is Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. πρόειμι",
+          "url": "",
+          "quote": "go forward, advance"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a21.5",
+        "a21.6"
+      ],
+      "lit": [
+        56
+      ],
+      "loose": [
+        55
+      ],
+      "sup": [],
+      "reason": "The article agrees with ὄρεξιν; neither word states “all,” which adds scope and is Loose.",
+      "sources": [
+        {
+          "ref": "Smyth §1020",
+          "url": "https://grammata.pages.dev/smyth/1020",
+          "quote": "This holds true also of the article, adjective pronouns, and participles:"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a21.7"
+      ],
+      "lit": [
+        64
+      ],
+      "loose": [],
+      "sup": [
+        62,
+        63
+      ],
+      "reason": "δῆλον is an adjective; “it is” supplies its subject and omitted copula.",
+      "sources": [
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "ref": "Smyth §2809",
+          "url": "https://grammata.pages.dev/smyth/2809",
+          "quote": "δῆλον δέ ( ἐστιν ) it is clear"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a23.3"
+      ],
+      "lit": [],
+      "loose": [
+        88,
+        90
+      ],
+      "sup": [],
+      "reason": "“Be of” recasts the “have” construction and is Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ῥοπή",
+          "url": "",
+          "quote": "ῥ. ἔχειν have influence"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a23.4"
+      ],
+      "lit": [
+        93
+      ],
+      "loose": [
+        92
+      ],
+      "sup": [],
+      "reason": "“Importance” gives the sense of weight or influence; “practical” adds the scope drawn from the life phrase.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ῥοπή",
+          "url": "",
+          "quote": "weight, decisive influence"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a24.5",
+        "a24.6"
+      ],
+      "lit": [
+        107,
+        108
+      ],
+      "loose": [],
+      "sup": [
+        109
+      ],
+      "reason": "“Object” supplies the contextual noun for the substantive participle; the possessive can follow the article’s use.",
+      "sources": [
+        {
+          "ref": "Smyth §2050",
+          "url": "https://grammata.pages.dev/smyth/2050",
+          "quote": "the participle thus becoming a substantive"
+        },
+        {
+          "ref": "Smyth §1021",
+          "url": "https://grammata.pages.dev/smyth/1021",
+          "quote": "An attributive adjective (or participle) generally with the article, often dispenses with its substantive"
+        },
+        {
+          "ref": "Smyth §1121",
+          "url": "https://grammata.pages.dev/smyth/1121",
+          "quote": "The article often takes the place of an unemphatic possessive pronoun"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a25.1"
+      ],
+      "lit": [
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "loose": [],
+      "sup": [
+        122
+      ],
+      "reason": "The impersonal verbal adjective expresses duty but supplies no personal subject; “we” is Supplied.",
+      "sources": [
+        {
+          "ref": "Smyth §2149",
+          "url": "https://grammata.pages.dev/smyth/2149",
+          "quote": "Verbal adjectives in -τέος express necessity."
+        },
+        {
+          "ref": "Smyth §2152",
+          "url": "https://grammata.pages.dev/smyth/2152",
+          "quote": "The agent, if expressed, must always stand in the dative."
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a28.4"
+      ],
+      "lit": [
+        197,
+        213
+      ],
+      "loose": [],
+      "sup": [],
+      "reason": "The “are to” frames spell out the necessity expressed by χρεών; classify the two auxiliaries as Literal.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. χρεών",
+          "url": "",
+          "quote": "it is necessary"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "b7.2",
+        "b7.3"
+      ],
+      "lit": [
+        293,
+        294,
+        295,
+        296
+      ],
+      "loose": [],
+      "sup": [],
+      "reason": "Join article, attributive adjective, and noun: τἀνθρώπινον contains τό and ἀνθρώπινον.",
+      "sources": [
+        {
+          "ref": "Smyth §1020",
+          "url": "https://grammata.pages.dev/smyth/1020",
+          "quote": "An adjective agrees with its substantive in gender, number, and case."
+        },
+        {
+          "ref": "LSJ s.v. ἀνθρώπινος",
+          "url": "",
+          "quote": "of, from, or belonging to man, human"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "b11.2"
+      ],
+      "lit": [],
+      "loose": [
+        376
+      ],
+      "sup": [],
+      "reason": "“This” recasts the plural demonstrative as singular within the translator’s new clause.",
+      "sources": [
+        {
+          "ref": "Smyth §333",
+          "url": "https://grammata.pages.dev/smyth/333",
+          "quote": "PLURAL Nom. οἵδε αἵδε τάδε οὗτοι αὗται ταῦτα ἐκεῖνοι ἐκεῖναι ἐκεῖνα"
+        },
+        {
+          "ref": "Smyth §333",
+          "url": "https://grammata.pages.dev/smyth/333",
+          "quote": "Gen. τῶνδε τῶνδε τῶνδε τούτων τούτων τούτων"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "b11.3"
+      ],
+      "lit": [],
+      "loose": [
+        378,
+        379,
+        380
+      ],
+      "sup": [],
+      "reason": "The Greek finite verb “aims at” becomes “being its aim”; the verb, possessive, and noun belong to that Loose recasting.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἐφίημι",
+          "url": "",
+          "quote": "c. gen., aim at"
+        },
+        {
+          "ref": "Smyth §949",
+          "url": "https://grammata.pages.dev/smyth/949",
+          "quote": "A finite verb agrees with its subject in number and person."
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "b11.4"
+      ],
+      "lit": [
+        390
+      ],
+      "loose": [],
+      "sup": [
+        387,
+        388,
+        389
+      ],
+      "reason": "“The study of” supplies the contextual discipline with the adjective πολιτική under the stated implied-noun rule.",
+      "sources": [
+        {
+          "ref": "Smyth §1037",
+          "url": "https://grammata.pages.dev/smyth/1037",
+          "quote": "when that substantive is expressed in the context"
+        }
+      ]
+    }
+  ]
+}

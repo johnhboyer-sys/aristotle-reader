@@ -1,0 +1,1332 @@
+{
+  "items": [
+    {
+      "id": "s1-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "LSJ cites this passage under the passive use; “achieves” recasts that use. “It” spells out the finite verb’s person and is Literal under John’s rule.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. διασαφέω, passive",
+          "url": "",
+          "quote": "Pass., Arist. EN 1094b12"
+        },
+        {
+          "ref": "LSJ s.v. διασαφέω, definition",
+          "url": "",
+          "quote": "make quite clear, show plainly"
+        },
+        {
+          "ref": "Smyth §191",
+          "url": "https://grammata.pages.dev/smyth/191",
+          "quote": "In verbs they represent the force of the personal pronouns in English"
+        }
+      ]
+    },
+    {
+      "id": "s1-2",
+      "verdict": "john",
+      "rows": [],
+      "reason": "The potential optative does not by itself make “will” Loose: Smyth expressly allows “will” and gives λέγοιμ᾽ ἄν as an example. Retain Literal for this modal rendering, without treating it as a Greek future tense.",
+      "sources": [
+        {
+          "ref": "Smyth §1824",
+          "url": "https://grammata.pages.dev/smyth/1824",
+          "quote": "may, might, can (especially with a negative), must, would, should (rarely will, shall)"
+        },
+        {
+          "ref": "Smyth §1824",
+          "url": "https://grammata.pages.dev/smyth/1824",
+          "quote": "λέγοιμ᾽ ἂν τάδε I will tell this"
+        }
+      ]
+    },
+    {
+      "id": "s1-3",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“Within the limits of” recasts the relation “in accordance with.” I accept the preposition and its object as one review unit, following their grammatical link.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. κατά, accusative: conformity",
+          "url": "",
+          "quote": "of fitness or conformity, in accordance with"
+        },
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        },
+        {
+          "ref": "LSJ s.v. ὕλη, subject matter in this passage",
+          "url": "",
+          "quote": "ἡ ὑποκειμένη ὕ. the subject-matter, Arist. EN 1094b12"
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "LSJ’s “discussion” supports “the treatment”; “of subjects” expands it. The merged row also removes the duplicate claim on words 22–24.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. λόγος, discussion",
+          "url": "",
+          "quote": "discussion, debate, deliberation"
+        },
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "The English comparison recasts “even as” with a negative; the combined row gives that negative a place.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ὥσπερ, manner",
+          "url": "",
+          "quote": "like as, even as"
+        },
+        {
+          "ref": "LSJ s.v. οὐδέ, conjunction",
+          "url": "",
+          "quote": "and not, nor"
+        }
+      ]
+    },
+    {
+      "id": "s2-3",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Accept the merged unit; the preposition and its noun phrase form one grammatical group, with no label change.",
+      "sources": [
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Read δοκεῖν with the things already named as its subject: “seem to exist.” “Some people believe that” changes the subject and recasts that construction, so the whole phrase is Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. δοκέω, object as subject",
+          "url": "",
+          "quote": "of an Object, seem"
+        },
+        {
+          "ref": "Smyth §1972",
+          "url": "https://grammata.pages.dev/smyth/1972",
+          "quote": "when it has already been made known in the sentence, it is not repeated"
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "verdict": "john",
+      "rows": [],
+      "reason": "“Present variety” can mean “have” or “involve variety,” without changing the construction or sense. LSJ’s “involve, admit of” prevents a ruling based only on a different English verb.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἔχω, involve",
+          "url": "",
+          "quote": "involve, admit of"
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "The dative names those to whom the harms fall, rather than cases in which they occur. “Many” remains Literal; “in cases” recasts the personal construction.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. συμβαίνω, personal dative",
+          "url": "",
+          "quote": "fall to oneʼs lot, c. dat. pers."
+        },
+        {
+          "ref": "LSJ s.v. πολύς, number",
+          "url": "",
+          "quote": "of Number, many"
+        },
+        {
+          "ref": "Smyth §1022",
+          "url": "https://grammata.pages.dev/smyth/1022",
+          "quote": "Masculine or feminine, when the substantive is a person"
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "verdict": "john",
+      "rows": [],
+      "reason": "As in sentence 3, “presents irregularity” can mean “has” or “involves irregularity.” LSJ supports that sense; a different English verb alone does not make it Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἔχω, involve",
+          "url": "",
+          "quote": "involve, admit of"
+        }
+      ]
+    },
+    {
+      "id": "s5-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“Men” renders the persons denoted by the indefinite pronoun; it need not count as an added noun. LSJ also records τις as implying “men.”",
+      "sources": [
+        {
+          "ref": "LSJ s.v. τις, indefinite pronoun",
+          "url": "",
+          "quote": "some one, some thing"
+        },
+        {
+          "ref": "LSJ s.v. τις, special usages",
+          "url": "",
+          "quote": "sts. with meiosis, implying all or men"
+        }
+      ]
+    },
+    {
+      "id": "s5-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Accept the preposition and its object as one unit; “by wealth” expresses the causal relation.",
+      "sources": [
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        },
+        {
+          "ref": "LSJ s.v. διά, accusative: cause",
+          "url": "",
+          "quote": "to express the Cause, Occasion, or Purpose"
+        }
+      ]
+    },
+    {
+      "id": "s5-3",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Accept the same unit rule for “by courage,” with the labels unchanged.",
+      "sources": [
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        },
+        {
+          "ref": "LSJ s.v. διά, accusative: cause",
+          "url": "",
+          "quote": "to express the Cause, Occasion, or Purpose"
+        }
+      ]
+    },
+    {
+      "id": "s6-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "LSJ gives the impersonal expression as “one must be content.” “Must be satisfied” is Literal; the English subject “we” is Supplied under John’s rule.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἀγαπητός, impersonal expression",
+          "url": "",
+          "quote": "ἀγαπητόν [ἐστι] one must be content"
+        },
+        {
+          "ref": "Smyth §358",
+          "url": "https://grammata.pages.dev/smyth/358",
+          "quote": "Adjectival (inflected like adjectives)"
+        }
+      ]
+    },
+    {
+      "id": "s6-2",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "b19.7",
+            "b19.8"
+          ],
+          "lit": [
+            106,
+            107
+          ],
+          "loose": [],
+          "sup": [
+            108
+          ]
+        },
+        {
+          "tokens": [
+            "b20.3"
+          ],
+          "lit": [
+            103,
+            104,
+            105
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Move “of” to περί and join its object, but retain “in” as Literal with the participle: it spells out its adverbial force. “Subjects” supplies the noun left to context.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. περί, genitive with speech",
+          "url": "",
+          "quote": "about, concerning"
+        },
+        {
+          "ref": "Smyth §2054",
+          "url": "https://grammata.pages.dev/smyth/2054",
+          "quote": "qualifies the principal verb of the sentence like an adverbial clause"
+        },
+        {
+          "ref": "Smyth §1021",
+          "url": "https://grammata.pages.dev/smyth/1021",
+          "quote": "the substantive may be supplied from the context"
+        },
+        {
+          "ref": "LSJ s.v. λέγω, speech",
+          "url": "",
+          "quote": "say, speak"
+        }
+      ]
+    },
+    {
+      "id": "s6-3",
+      "verdict": "neither",
+      "rows": [
+        {
+          "tokens": [
+            "b20.1",
+            "b20.2"
+          ],
+          "lit": [
+            113,
+            116,
+            117,
+            118
+          ],
+          "loose": [
+            109,
+            110,
+            111,
+            112,
+            114,
+            115
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Add the missing words, but label “a basis” Loose: it turns the “from” relation into a noun, as “the basis” does in s6-6. It does more than supply a generic noun for “such things.”",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἐκ, radical sense",
+          "url": "",
+          "quote": "radical sense, from out of, freq. also simply, from"
+        },
+        {
+          "ref": "LSJ s.v. τοιοῦτος, definition",
+          "url": "",
+          "quote": "such as this"
+        },
+        {
+          "ref": "Smyth §1023",
+          "url": "https://grammata.pages.dev/smyth/1023",
+          "quote": "Neuter, when the substantive idea is thing in general"
+        }
+      ]
+    },
+    {
+      "id": "s6-4",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "LSJ gives both “outline, sketch, general idea” and the dative phrase “in outline, in general,” citing this passage. Keep the English sketch phrase only under τύπῳ.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. τύπος, outline sense and adverbial dative",
+          "url": "",
+          "quote": "outline, sketch, general idea"
+        },
+        {
+          "ref": "LSJ s.v. τύπος, adverbial dative",
+          "url": "",
+          "quote": "in outline, in general"
+        }
+      ]
+    },
+    {
+      "id": "s6-5",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Assign the English “and” to the καί between the two phrases; John leaves that word unlinked.",
+      "sources": [
+        {
+          "ref": "Smyth §2163",
+          "url": "https://grammata.pages.dev/smyth/2163",
+          "quote": "καί and"
+        }
+      ]
+    },
+    {
+      "id": "s6-6",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“The subject” and “the basis” recast the relations “about” and “from”; their shared “consist of” frame is Loose on both. The article can supply “matters that,” so word 145 belongs there only.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. περί, genitive with speech",
+          "url": "",
+          "quote": "about, concerning"
+        },
+        {
+          "ref": "LSJ s.v. ἐκ, radical sense",
+          "url": "",
+          "quote": "radical sense, from out of, freq. also simply, from"
+        },
+        {
+          "ref": "Smyth §1153",
+          "url": "https://grammata.pages.dev/smyth/1153",
+          "quote": "The article has the power to make substantival any word or words"
+        },
+        {
+          "ref": "LSJ s.v. πολύς, adverbial phrase",
+          "url": "",
+          "quote": "ὡς ἐπὶ τὸ π. for the most part"
+        }
+      ]
+    },
+    {
+      "id": "s6-7",
+      "verdict": "neither",
+      "rows": [
+        {
+          "tokens": [
+            "b22.0"
+          ],
+          "lit": [
+            133,
+            140,
+            141
+          ],
+          "loose": [
+            139
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "Link the missing “when,” but treat it as Literal: Smyth allows a participle to express time. Keep “of” Loose as part of the noun recast; “a” belongs with “discussion” as ordinary English noun grammar.",
+      "sources": [
+        {
+          "ref": "Smyth §2060",
+          "url": "https://grammata.pages.dev/smyth/2060",
+          "quote": "It may imply various other relations, such as time, manner, means, cause"
+        },
+        {
+          "ref": "Smyth §1118",
+          "url": "https://grammata.pages.dev/smyth/1118",
+          "quote": "There is no indefinite article in Greek"
+        },
+        {
+          "ref": "LSJ s.v. λέγω, speech",
+          "url": "",
+          "quote": "say, speak"
+        }
+      ]
+    },
+    {
+      "id": "s6-8",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Remove the duplicate word 160 and keep the supplied copula with the supplied predicate frame. The pronominal adjective retains only the words for “such” or “of the same order.”",
+      "sources": [
+        {
+          "ref": "LSJ s.v. τοιοῦτος, definition",
+          "url": "",
+          "quote": "such as this"
+        },
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        }
+      ]
+    },
+    {
+      "id": "s7-1",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "b22.4",
+            "b22.5",
+            "b22.7"
+          ],
+          "lit": [
+            174,
+            175,
+            176,
+            177
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Join the article, adjective, and noun, but “spirit” can express the manner or temper of reception. LSJ gives both “way, manner” and “character, temper,” so a different English noun alone does not require Loose.",
+      "sources": [
+        {
+          "ref": "Smyth §1154",
+          "url": "https://grammata.pages.dev/smyth/1154",
+          "quote": "A word or group of words standing between the article and its noun"
+        },
+        {
+          "ref": "Smyth §1608",
+          "url": "https://grammata.pages.dev/smyth/1608",
+          "quote": "τόνδε (τοῦτον) τὸν τρόπον in this way"
+        },
+        {
+          "ref": "LSJ s.v. τρόπος, manner",
+          "url": "",
+          "quote": "way, manner, fashion, guise"
+        },
+        {
+          "ref": "LSJ s.v. τρόπος, character",
+          "url": "",
+          "quote": "character, temper"
+        }
+      ]
+    },
+    {
+      "id": "s7-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“Various” replaces the distributive force of “each”; mark it Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἕκαστος, definition",
+          "url": "",
+          "quote": "each, opp. the whole body"
+        }
+      ]
+    },
+    {
+      "id": "s8-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "The preposition belongs to the measure phrase, not to the verb; LSJ gives parallel ἐπί phrases with a neuter pronoun. “Searches for” belongs to ἐπιζητεῖν itself.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἐπί, accusative: extent",
+          "url": "",
+          "quote": "freq. with a neut. Adj. or Pron."
+        },
+        {
+          "ref": "LSJ s.v. ἐπιζητέω, definition",
+          "url": "",
+          "quote": "seek after, wish for, miss"
+        }
+      ]
+    },
+    {
+      "id": "s8-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Accept the preposition and its full object as one unit; “of study” supplies the contextual field.",
+      "sources": [
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        },
+        {
+          "ref": "Smyth §1021",
+          "url": "https://grammata.pages.dev/smyth/1021",
+          "quote": "the substantive may be supplied from the context"
+        }
+      ]
+    },
+    {
+      "id": "s8-3",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "The plain relative “which” recasts an extent relation. LSJ’s example translates ἐφ᾽ ὅσον as “as far as.”",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ὅσος, prepositional extent expression",
+          "url": "",
+          "quote": "ἐφʼ ὅσον ἐστὶν δυνατός as far as he can"
+        }
+      ]
+    },
+    {
+      "id": "s8-4",
+      "verdict": "neither",
+      "rows": [
+        {
+          "tokens": [
+            "b25.4",
+            "b25.5"
+          ],
+          "lit": [
+            199,
+            200,
+            201,
+            202,
+            203
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "LSJ gives “matter in hand, question” as a sense of πρᾶγμα. “At hand” can therefore form part of its Literal rendering, rather than count as added sense or a supplied noun.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. πρᾶγμα, subject under discussion",
+          "url": "",
+          "quote": "matter in hand, question"
+        }
+      ]
+    },
+    {
+      "id": "s9-1",
+      "verdict": "john",
+      "rows": [],
+      "reason": "In this contrast with arguments of probability, “strict demonstrations” can render the technical force of ἀποδείξεις. LSJ defines the Aristotelian use as deductive proof by syllogism; “strict” makes that force explicit.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἀπόδειξις, Aristotelian logic",
+          "url": "",
+          "quote": "in the Logic of Arist., demonstration, i.e. deductive proof by syllogism"
+        }
+      ]
+    },
+    {
+      "id": "s10-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“Judge” gives the verb’s sense; “can” adds a claim about ability, so mark that word Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. κρίνω, judgment",
+          "url": "",
+          "quote": "judge crooked judgements"
+        },
+        {
+          "ref": "Smyth §355",
+          "url": "https://grammata.pages.dev/smyth/355",
+          "quote": "The Greek verb shows distinctions of voice, mood, verbal noun, tense, number, and person."
+        }
+      ]
+    },
+    {
+      "id": "s10-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "The adjective stands for each person; “man” makes its substantive use explicit. Under John’s rule that belongs to Literal.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἕκαστος, definition",
+          "url": "",
+          "quote": "each, opp. the whole body"
+        },
+        {
+          "ref": "Smyth §1022",
+          "url": "https://grammata.pages.dev/smyth/1022",
+          "quote": "Masculine or feminine, when the substantive is a person"
+        }
+      ]
+    },
+    {
+      "id": "s11-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Accept the preposition and its object as one unit across the line break. The labels can stand.",
+      "sources": [
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        }
+      ]
+    },
+    {
+      "id": "s11-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Remove the duplicate phrase from this row; keep the repeated “a good judge” Supplied under the earlier noun phrase. The participle with its article already supplies the English person who has been trained.",
+      "sources": [
+        {
+          "ref": "Smyth §1124",
+          "url": "https://grammata.pages.dev/smyth/1124",
+          "quote": "A participle with the article may denote an entire class"
+        },
+        {
+          "ref": "Smyth §946",
+          "url": "https://grammata.pages.dev/smyth/946",
+          "quote": "the form of a verb signifying to do, speak, come, go, etc., may be omitted"
+        }
+      ]
+    },
+    {
+      "id": "s13-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“He” supplies the subject of an adjective; it does not spell out a person ending. “No experience” renders the adjective’s sense, while “has” recasts it.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἄπειρος, experience",
+          "url": "",
+          "quote": "without trial or experience of a thing"
+        },
+        {
+          "ref": "Smyth §357",
+          "url": "https://grammata.pages.dev/smyth/357",
+          "quote": "the person is defined by the ending"
+        }
+      ]
+    },
+    {
+      "id": "s13-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“These” belongs to the demonstrative, with only “actions” repeated from the earlier noun. “Form the basis” recasts the “from” relation and is Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. οὗτος, demonstrative",
+          "url": "",
+          "quote": "demonstr. Pron., this"
+        },
+        {
+          "ref": "LSJ s.v. ἐκ, radical sense",
+          "url": "",
+          "quote": "radical sense, from out of, freq. also simply, from"
+        },
+        {
+          "ref": "Smyth §1021",
+          "url": "https://grammata.pages.dev/smyth/1021",
+          "quote": "the substantive may be supplied from the context"
+        }
+      ]
+    },
+    {
+      "id": "s13-3",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“Subject matter” recasts “about”; “form” serves that phrase and the “basis” phrase as a shared Loose frame. Keep “of” Loose with the recast English relation to “the discussion.”",
+      "sources": [
+        {
+          "ref": "LSJ s.v. περί, genitive with speech",
+          "url": "",
+          "quote": "about, concerning"
+        },
+        {
+          "ref": "LSJ s.v. λόγος, discussion",
+          "url": "",
+          "quote": "discussion, debate, deliberation"
+        }
+      ]
+    },
+    {
+      "id": "s13-4",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "LSJ supports a relation to life, not a verb meaning “demands.” Only “life” is Literal; the surrounding relative clause is Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. κατά, accusative: relation",
+          "url": "",
+          "quote": "in relation to, concerning"
+        },
+        {
+          "ref": "LSJ s.v. βίος, mode of life",
+          "url": "",
+          "quote": "manner of living"
+        }
+      ]
+    },
+    {
+      "id": "s14-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“He” supplies a subject for the participle. “Since” can remain Literal because it spells out the participle’s causal force.",
+      "sources": [
+        {
+          "ref": "Smyth §358",
+          "url": "https://grammata.pages.dev/smyth/358",
+          "quote": "Adjectival (inflected like adjectives)"
+        },
+        {
+          "ref": "Smyth §2060",
+          "url": "https://grammata.pages.dev/smyth/2060",
+          "quote": "It may imply various other relations, such as time, manner, means, cause"
+        }
+      ]
+    },
+    {
+      "id": "s14-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“Of this kind of study” supplies the context needed to identify the definite “end.” It adds an understood referent, so use Supplied under John’s rule.",
+      "sources": [
+        {
+          "ref": "Smyth §1118",
+          "url": "https://grammata.pages.dev/smyth/1118",
+          "quote": "The article ὁ, ἣ, τό marks objects as definite and known"
+        }
+      ]
+    },
+    {
+      "id": "s15-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“He is” completes the adjective phrase and belongs in Supplied, once only. Smyth documents the omitted copula; no finite person ending here supplies “he.”",
+      "sources": [
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "ref": "Smyth §357",
+          "url": "https://grammata.pages.dev/smyth/357",
+          "quote": "the person is defined by the ending"
+        }
+      ]
+    },
+    {
+      "id": "s15-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Both instances of “in” spell out the accusative of respect and are Literal under John’s rule.",
+      "sources": [
+        {
+          "ref": "Smyth §1600",
+          "url": "https://grammata.pages.dev/smyth/1600",
+          "quote": "an accusative may be added to denote a thing in respect to which"
+        },
+        {
+          "ref": "Smyth §1601",
+          "url": "https://grammata.pages.dev/smyth/1601",
+          "quote": "Of qualities and attributes (nature, form, size, name, birth, number, etc.)"
+        }
+      ]
+    },
+    {
+      "id": "s16-1",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "a7.5",
+            "a7.6",
+            "a7.7"
+          ],
+          "lit": [
+            361
+          ],
+          "loose": [
+            358,
+            359,
+            360
+          ],
+          "sup": [
+            356
+          ]
+        },
+        {
+          "tokens": [
+            "a8.0"
+          ],
+          "lit": [
+            363,
+            366
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Remove the duplicate “a matter,” but retain the second “of” as another rendering of the causal preposition with its coordinated objects. Mark “is” Supplied, since it fills an omitted copula.",
+      "sources": [
+        {
+          "ref": "Smyth §944",
+          "url": "https://grammata.pages.dev/smyth/944",
+          "quote": "The copulative verb εἶναι is often omitted"
+        },
+        {
+          "ref": "LSJ s.v. διά, accusative: cause",
+          "url": "",
+          "quote": "to express the Cause, Occasion, or Purpose"
+        },
+        {
+          "ref": "Smyth §2163",
+          "url": "https://grammata.pages.dev/smyth/2163",
+          "quote": "καί and"
+        },
+        {
+          "ref": "LSJ s.v. χρόνος, definition",
+          "url": "",
+          "quote": "χρόνος, ὁ, time"
+        }
+      ]
+    },
+    {
+      "id": "s16-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“Under the influence of” expands the conformity relation into an account of emotional control. Retain “emotions” as Literal and mark that expanded phrase, with its added “his,” Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. κατά, accusative: conformity",
+          "url": "",
+          "quote": "of fitness or conformity, in accordance with"
+        },
+        {
+          "ref": "LSJ s.v. πάθος, mental state",
+          "url": "",
+          "quote": "of the soul, emotion, passion"
+        }
+      ]
+    },
+    {
+      "id": "s16-3",
+      "verdict": "john",
+      "rows": [],
+      "reason": "LSJ expressly gives plural ἕκαστος as “all and each severally.” “All” can remain Literal; the more specific “his interests” remains Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἕκαστος, plural",
+          "url": "",
+          "quote": "in pl., all and each severally"
+        }
+      ]
+    },
+    {
+      "id": "s17-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "The masculine substantive adjective denotes people of this kind. “Of person” makes that substantive sense explicit and is Literal under John’s rule.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. τοιοῦτος, definition",
+          "url": "",
+          "quote": "such as this"
+        },
+        {
+          "ref": "Smyth §1022",
+          "url": "https://grammata.pages.dev/smyth/1022",
+          "quote": "Masculine or feminine, when the substantive is a person"
+        }
+      ]
+    },
+    {
+      "id": "s17-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "With a predicate adjective, γίγνομαι means “become”; “brings” recasts the construction. Keep the repeated second “brings” Supplied.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. γίγνομαι, predicate construction",
+          "url": "",
+          "quote": "come into a certain state, become"
+        },
+        {
+          "ref": "LSJ s.v. ἀνόνητος, definition",
+          "url": "",
+          "quote": "unprofitable"
+        },
+        {
+          "ref": "Smyth §2181",
+          "url": "https://grammata.pages.dev/smyth/2181",
+          "quote": "A verb common to two clauses is generally placed in one clause"
+        }
+      ]
+    },
+    {
+      "id": "s17-3",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "“None” repeats the benefit denied by ἀνόνητος in the comparative clause. Mark the repeated content Supplied.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἀνόνητος, definition",
+          "url": "",
+          "quote": "unprofitable"
+        },
+        {
+          "ref": "Smyth §2181",
+          "url": "https://grammata.pages.dev/smyth/2181",
+          "quote": "A verb common to two clauses is generally placed in one clause"
+        }
+      ]
+    },
+    {
+      "id": "s18-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "LSJ gives the middle as “make for oneself.” “Regulate” interprets that action in light of κατὰ λόγον, so retain the person phrase as Literal and mark the verb Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ποιέω, middle",
+          "url": "",
+          "quote": "Med., make for oneself"
+        }
+      ]
+    },
+    {
+      "id": "s18-2",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "a10.2",
+            "a10.3"
+          ],
+          "lit": [
+            403,
+            404,
+            405,
+            406
+          ],
+          "loose": [],
+          "sup": []
+        }
+      ],
+      "reason": "Join the preposition and its object, but “a” is ordinary English grammar for this indefinite noun phrase. Greek has no indefinite article; its absence does not make an English article a paraphrase.",
+      "sources": [
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        },
+        {
+          "ref": "Smyth §1118",
+          "url": "https://grammata.pages.dev/smyth/1118",
+          "quote": "There is no indefinite article in Greek"
+        },
+        {
+          "ref": "LSJ s.v. λόγος, reasoned principle",
+          "url": "",
+          "quote": "rule, principle, law, as embodying the result of λογισμός"
+        }
+      ]
+    },
+    {
+      "id": "s18-3",
+      "verdict": "split",
+      "rows": [
+        {
+          "tokens": [
+            "a11.0",
+            "a11.1",
+            "a11.2"
+          ],
+          "lit": [
+            407,
+            408
+          ],
+          "loose": [
+            409
+          ],
+          "sup": []
+        }
+      ],
+      "reason": "“Greatly” renders the degree in “very useful,” but “benefit” makes the people the subject in a recast construction and is Loose. Keep “will” Literal on the same basis as s1-2: Smyth allows it for the potential optative.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. πολυωφελής, definition",
+          "url": "",
+          "quote": "very useful"
+        },
+        {
+          "ref": "Smyth §2025",
+          "url": "https://grammata.pages.dev/smyth/2025",
+          "quote": "In its older use the articular infinitive is a subject or object"
+        },
+        {
+          "ref": "Smyth §1824",
+          "url": "https://grammata.pages.dev/smyth/1824",
+          "quote": "may, might, can (especially with a negative), must, would, should (rarely will, shall)"
+        }
+      ]
+    },
+    {
+      "id": "s19-1",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Remove the duplicate phrase from μέν: its preface words already belong to πεφροιμιάσθω and its opening words to ταῦτα. Smyth treats μέν as marking a contrast, not as the phrase naming the preface.",
+      "sources": [
+        {
+          "ref": "Smyth §2903",
+          "url": "https://grammata.pages.dev/smyth/2903",
+          "quote": "Antithetical (concessive) μέν distinguishes the word or clause in which it stands"
+        },
+        {
+          "ref": "LSJ s.v. προοιμιάζομαι, preface",
+          "url": "",
+          "quote": "make a prelude, preamble, or preface"
+        }
+      ]
+    },
+    {
+      "id": "s19-2",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "There is only one English “and,” so give it to the last καί and remove the earlier duplicate. No shared English frame calls for two links here.",
+      "sources": [
+        {
+          "ref": "Smyth §2163",
+          "url": "https://grammata.pages.dev/smyth/2163",
+          "quote": "καί and"
+        }
+      ]
+    },
+    {
+      "id": "s19-3",
+      "verdict": "proposal",
+      "rows": [],
+      "reason": "Accept the preposition and its object as one unit; περί can mean “about” with speech. The labels can stand.",
+      "sources": [
+        {
+          "ref": "Smyth §1663",
+          "url": "https://grammata.pages.dev/smyth/1663",
+          "quote": "The preposition usually precedes its noun."
+        },
+        {
+          "ref": "LSJ s.v. περί, genitive with speech",
+          "url": "",
+          "quote": "about, concerning"
+        }
+      ]
+    }
+  ],
+  "new": [
+    {
+      "tokens": [
+        "b13.1"
+      ],
+      "lit": [],
+      "loose": [
+        18
+      ],
+      "sup": [],
+      "reason": "“Cannot” changes a negative requirement into a denial of possibility; the verbal adjective expresses necessity.",
+      "sources": [
+        {
+          "ref": "Smyth §2149",
+          "url": "https://grammata.pages.dev/smyth/2149",
+          "quote": "Verbal adjectives in -τέος express necessity."
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "b13.7"
+      ],
+      "lit": [],
+      "loose": [
+        19,
+        20
+      ],
+      "sup": [
+        32,
+        33,
+        34
+      ],
+      "reason": "“Be expected” recasts “seek after”; retain the repeated English predicate as Supplied.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἐπιζητέω, definition",
+          "url": "",
+          "quote": "seek after, wish for, miss"
+        },
+        {
+          "ref": "Smyth §2149",
+          "url": "https://grammata.pages.dev/smyth/2149",
+          "quote": "Verbal adjectives in -τέος express necessity."
+        },
+        {
+          "ref": "LSJ s.v. ὥσπερ, ellipsis",
+          "url": "",
+          "quote": "the Verb is more often left to be supplied"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "b14.8",
+        "b14.9"
+      ],
+      "lit": [
+        45
+      ],
+      "loose": [
+        39,
+        40
+      ],
+      "sup": [],
+      "reason": "Keep the shared “Problems of” frame as Loose, as John permits; remove the second Literal claim on “what is,” already assigned to τὰ καλὰ. The neuter adjective itself can stand for things in general.",
+      "sources": [
+        {
+          "ref": "Smyth §1023",
+          "url": "https://grammata.pages.dev/smyth/1023",
+          "quote": "Neuter, when the substantive idea is thing in general"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a2.5"
+      ],
+      "lit": [],
+      "loose": [
+        282,
+        283,
+        284
+      ],
+      "sup": [],
+      "reason": "“Equipped to be” recasts οἰκεῖος, “fitting, suitable,” as a claim about preparation. Mark the whole phrase Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. οἰκεῖος, suitability",
+          "url": "",
+          "quote": "proper to a thing, fitting, suitable"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a4.8"
+      ],
+      "lit": [],
+      "loose": [
+        317
+      ],
+      "sup": [],
+      "reason": "“Follows” drops the disposition expressed by the adjective. LSJ cites this very passage for “disposed to follow,” so mark the stronger finite assertion Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἀκολουθητικός, disposition",
+          "url": "",
+          "quote": "disposed to follow"
+        },
+        {
+          "ref": "LSJ s.v. ἀκολουθητικός, this passage",
+          "url": "",
+          "quote": "τοῖς πάθεσι, Arist. Rh. 1389a5, EN 1095a4"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a5.1"
+      ],
+      "lit": [
+        321,
+        322
+      ],
+      "loose": [
+        320,
+        323
+      ],
+      "sup": [],
+      "reason": "The future auxiliary can remain Literal, but “be” belongs to the recast “his study will be” construction. It does not render the verb meaning “hear” or “listen to.”",
+      "sources": [
+        {
+          "ref": "LSJ s.v. ἀκούω, hearing",
+          "url": "",
+          "quote": "hear, Hom., etc."
+        },
+        {
+          "ref": "LSJ s.v. ἀκούω, listening",
+          "url": "",
+          "quote": "listen to, give ear to"
+        },
+        {
+          "ref": "Smyth §359",
+          "url": "https://grammata.pages.dev/smyth/359",
+          "quote": "There are seven tenses in the indicative: present, imperfect, future, aorist, perfect, pluperfect"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a10.8"
+      ],
+      "lit": [],
+      "loose": [
+        402
+      ],
+      "sup": [],
+      "reason": "The participle says that these people act; “actions” turns that act into an object of “regulate.” This changes the construction, so mark it Loose.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. πράσσω, absolute use",
+          "url": "",
+          "quote": "then abs., act"
+        },
+        {
+          "ref": "Smyth §358",
+          "url": "https://grammata.pages.dev/smyth/358",
+          "quote": "Participles: active, middle, and passive."
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "a12.7"
+      ],
+      "lit": [
+        418,
+        419,
+        420,
+        421,
+        422
+      ],
+      "loose": [],
+      "sup": [],
+      "reason": "LSJ gives “say by way of preface” for this verb. The whole English phrase, including “by way of,” can therefore count as Literal.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. προοιμιάζομαι, accusative construction",
+          "url": "",
+          "quote": "say by way of preface, premise"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "b11.7"
+      ],
+      "lit": [],
+      "loose": [
+        1
+      ],
+      "sup": [
+        0
+      ],
+      "reason": "“Discussion” makes the act of speaking into the subject of the English adequacy clause. That recasts λέγω, “say, speak,” so mark the noun Loose and retain the added “Our” as Supplied.",
+      "sources": [
+        {
+          "ref": "LSJ s.v. λέγω, speech",
+          "url": "",
+          "quote": "say, speak"
+        }
+      ]
+    }
+  ]
+}
