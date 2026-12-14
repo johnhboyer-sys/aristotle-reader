@@ -449,17 +449,19 @@ document.addEventListener('visibilitychange', async () => {
 });
 window.addEventListener('pageshow', e => { if (e.persisted) refresh(); });
 document.querySelectorAll('img.ink').forEach(i => { i.addEventListener('load', show); i.addEventListener('error', show); });
-// each word under its ink, letter under letter as near as the faces allow: the type as tall as the
-// printed line, each word stretched or narrowed to the exact width of its ink
+// each word centred under its ink, all in one size: the size at which the row's words, laid end to end,
+// fill the row's ink (John 12-14: stretching each word to its own ink made the sizes uneven)
 function fit(){
   document.querySelectorAll('.wl').forEach(l => {
     const sp = [...l.children], W = l.clientWidth;
     if (!W || !sp.length) return;
-    l.style.fontSize = Math.max(11, parseFloat(l.dataset.h) * W * 0.98) + 'px';
-    sp.forEach(s => { s.style.transform = ''; s.style.width = 'auto'; });
-    const nat = sp.map(s => s.offsetWidth);
-    sp.forEach((s, k) => { const room = parseFloat(s.dataset.w) / 100 * W;
-      if (nat[k]) s.style.transform = `scaleX(${room / nat[k]})`; });
+    l.style.fontSize = '20px';
+    sp.forEach(s => { s.style.width = 'auto'; s.style.transform = ''; });
+    const room = sp.map(s => parseFloat(s.dataset.w) / 100 * W), nat = sp.map(s => s.offsetWidth);
+    const sum = a => a.reduce((x, y) => x + y, 0);
+    const px = Math.max(11, Math.min(20 * sum(room) / sum(nat), parseFloat(l.dataset.h) * W * 1.1));
+    l.style.fontSize = px + 'px';
+    sp.forEach((s, k) => { s.style.width = s.dataset.w; s.style.display = 'flex'; s.style.justifyContent = 'center'; });
   });
 }
 if (document.fonts){   // a real page (the self-test's page has no layout)
