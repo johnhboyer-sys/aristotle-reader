@@ -449,23 +449,33 @@ document.addEventListener('visibilitychange', async () => {
 });
 window.addEventListener('pageshow', e => { if (e.persisted) refresh(); });
 document.querySelectorAll('img.ink').forEach(i => { i.addEventListener('load', show); i.addEventListener('error', show); });
-// each word centred under its ink, all in one size: the size at which the row's words, laid end to end,
-// fill the row's ink (John 12-14: stretching each word to its own ink made the sizes uneven)
+// each word centred under its ink, all in one size (John 12-14: stretching each word to its own ink
+// made the sizes uneven).  The size is the one at which every word fits its own ink (one bad box may not
+// shrink the row below 70% of the size that fills the row's ink); then words that still touch are pushed
+// apart, a space between, left to right and back from the right edge.
 function fit(){
   document.querySelectorAll('.wl').forEach(l => {
     const sp = [...l.children], W = l.clientWidth;
     if (!W || !sp.length) return;
     l.style.fontSize = '20px';
-    sp.forEach(s => { s.style.width = 'auto'; s.style.transform = ''; });
-    const room = sp.map(s => parseFloat(s.dataset.w) / 100 * W), nat = sp.map(s => s.offsetWidth);
+    sp.forEach(s => { s.style.width = 'auto'; s.style.display = 'inline'; });
+    const box = sp.map(s => s.dataset.w.split(',').map(Number).map(v => v * W));
+    let nat = sp.map(s => s.offsetWidth);
     const sum = a => a.reduce((x, y) => x + y, 0);
-    const px = Math.max(11, Math.min(20 * sum(room) / sum(nat), parseFloat(l.dataset.h) * W * 1.1));
+    const fill = 20 * sum(box.map(([a, b]) => b - a)) / sum(nat);
+    const each = 20 * Math.min(...box.map(([a, b], k) => (b - a) / nat[k]));
+    const px = Math.max(11, Math.min(Math.max(each, 0.7 * fill), fill, parseFloat(l.dataset.h) * W * 1.05));
     l.style.fontSize = px + 'px';
-    sp.forEach((s, k) => { s.style.width = s.dataset.w; s.style.display = 'flex'; s.style.justifyContent = 'center'; });
+    nat = sp.map(s => s.offsetWidth);
+    const gap = 0.3 * px, x = box.map(([a, b], k) => (a + b - nat[k]) / 2);
+    for (let k = 1; k < x.length; k++) x[k] = Math.max(x[k], x[k - 1] + nat[k - 1] + gap);
+    x[x.length - 1] = Math.min(x[x.length - 1], W - nat[x.length - 1]);
+    for (let k = x.length - 2; k >= 0; k--) x[k] = Math.min(x[k], x[k + 1] - gap - nat[k]);
+    sp.forEach((s, k) => { s.style.left = Math.max(0, x[k]) + 'px'; });
   });
 }
 if (document.fonts){   // a real page (the self-test's page has no layout)
-  document.querySelectorAll('.wl span').forEach(s => s.dataset.w = s.style.width);
+  document.querySelectorAll('.wl span').forEach(s => { const l = parseFloat(s.style.left), w = parseFloat(s.style.width); s.dataset.w = [l / 100, (l + w) / 100].join(','); });
   window.addEventListener('resize', fit); document.fonts.ready.then(fit); fit();
 }
 // the next-page link waits while a tap is unsaved
