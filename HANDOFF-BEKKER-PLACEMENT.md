@@ -63,10 +63,8 @@ citation", John, 12-07). This is a data fix across the corpus. The sister track 
   No rule tried fixes them.
 - **The other works now have Opus (some Fable) word links** (John, 12-15: a cloud session did "fable and opus for all
   the works"). Branch `origin/claude/fable-hover-pilot`, `docs/mockups/2026-11-18-word-hover/production/fable/out/`
-  (`<stem>-opus.json`, `<stem>-pK-fable.json`). As of the local copy of that branch (last commit 12-13, not fetched
-  since): 3,674 of 4,577 prompts done. That covers natural philosophy, the Parva, the biology, the Metaphysics, the
-  Politics, the Rhetoric, EE, MM, Oec, AthPol, Isa, and the spurious works; only the Problemata (903) is not done.
-  Two slots per work (`english`, `ross`). **The `english` slot of the Politics and the NE is Rackham, which is gated:
+  (`<stem>-opus.json`, `<stem>-pK-fable.json`). John, 12-15: the run went through the whole corpus. The local copy of that branch stops at 12-13 (3,674 of 4,577,
+Problemata not yet done), so fetch the branch first and count the outputs. Two slots per work (`english`, `ross`). **The `english` slot of the Politics and the NE is Rackham, which is gated:
   it never goes on a ruling page or into site data.** Cuts and prompts are gitignored; rebuild them with that folder's
   `prep.py`. Its handoff, `HANDOFF-WORDHOVER.md` on that branch, has the details.
   - So the rules can now reach these works. That needs:
