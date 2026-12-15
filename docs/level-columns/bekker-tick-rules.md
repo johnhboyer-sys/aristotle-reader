@@ -21,7 +21,7 @@ Greek sentence (the *sentence fraction*). Code: `audit/rules3/rules3.py` `frac_r
 **R4. Opening words moved later.** When the line's first linked English word comes after most of the line's other
 English (method flag `first-after-bulk`), use the sentence fraction.
 
-**R5. A short sentence ending pulled back (proposed, not yet ruled).** When a line opens with at most four words
+**R5. A short sentence ending pulled back.** When a line opens with at most four words
 that close the previous sentence, and at least 8 words of the previous line's English still follow the R1 tick:
 with one or two such words, the tick moves to the English of the next clause (the first Greek word after the
 sentence end); with three or four, to the sentence fraction. Code: `rules-pilot/test5d.py` `place(c, "trail", 8, 4)`.
@@ -54,6 +54,6 @@ ticks. Most remaining misses are in the Ethics (Peters, Ross, Ostwald).
 - R1–R4 rulings (all adopted 2026-12-15): `audit/rules3/page/rulings-2026-12-15.json`; page builder `page/build.py`.
 - Pilot rulings (64 ticks): `rules-pilot/db-snapshot.json`, `rulings-2026-12-15{a,b,c,d}.json` (d: Cat-14b10
   re-tapped "Such," → "Yet"); cards `index.full.html`; key `key.json`; builder `build.py`.
-- R6 adopted by tap 2026-12-15 (rules page 2, `rules-pilot/page2.py`). R5 awaits its tap there.
+- R5 (revised) and R6 adopted by tap 2026-12-15: `rules-pilot/rules2-rulings-2026-12-15.json`; page `rules2.html`, builder `page2.py`.
 - Tests: `audit/rules3/rules3.py` (round 3), `rules-pilot/test5.py`, `test5b.py`, `test5c.py`, `test5d.py`.
 - Discussion of each card John explained: `HANDOFF-BEKKER-PLACEMENT.md` at the worktree root.

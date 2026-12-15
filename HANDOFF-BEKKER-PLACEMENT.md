@@ -260,3 +260,4 @@ Rules page 2: https://claude.ai/artifact/Aafq7KGdxtZHFLeZC4F5Pc (slug 4d95b8cb-9
 R6 adopted by tap 12-15 19:24 (rules2). Cat-14b10 re-ruled 12-15 ("Such," → "Yet"; John: "i did mess up"; rulings-2026-12-15d.json).
 John's pattern on sentence endings pulled back into the previous line's English: 1–2 words → next clause (Int-21b10, Top-114b35, 1099b20, Cat-14b10); 3–4 words → proportional (APr-49b30, Cat-14a35).
 R5 revised (test5d.py): closing chunk ≤4 content words AND ≥8 words of the previous line's English after the plain tick → next clause's English (chunk ≤2) or fraction (3–4). 132 ticks with R6: 103/110/15 → 106/114/11; moves 4 ticks, breaks none. Thresholds fitted to these ticks. On the rules page as R5 (old R5 never ruled).
+R5 (revised) adopted by tap 12-15 19:43 (rules2); John: "seems like a good rule". All six rules adopted.
