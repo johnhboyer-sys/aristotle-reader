@@ -1,0 +1,568 @@
+{
+ "collection": "round3",
+ "artifact": "91b9ded0-dbec-4506-afd1-47c4f8a9989d",
+ "read": "2026-12-08",
+ "rulings": [
+  {
+   "choice": "neither",
+   "word": 18,
+   "text": "for",
+   "at": "2026-12-08T16:05:22.563Z",
+   "id": "Meta-1003a15",
+   "tr": "Meta/Ross",
+   "ln": "15",
+   "key": {
+    "type": "check",
+    "genre": "metaphysics",
+    "translation": "Meta/Ross",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:22:31.687Z",
+   "id": "SE-169a30",
+   "tr": "SE/Owen",
+   "ln": "30",
+   "key": {
+    "type": "spill",
+    "genre": "logic",
+    "translation": "SE/Owen",
+    "method": "B",
+    "other": "unrefined line-start",
+    "flags": [],
+    "refined_word": "it",
+    "other_word": "from"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:23:04.941Z",
+   "id": "Pol-1270b35",
+   "tr": "Pol/Jowett",
+   "ln": "35",
+   "key": {
+    "type": "check",
+    "genre": "politics",
+    "translation": "Pol/Jowett",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "neither",
+   "word": 47,
+   "text": "should",
+   "at": "2026-12-08T16:23:44.508Z",
+   "id": "APr-57a25",
+   "tr": "APr/Jenkinson",
+   "ln": "25",
+   "key": {
+    "type": "reorder",
+    "genre": "logic",
+    "translation": "APr/Jenkinson",
+    "method": "B",
+    "other": "current tick",
+    "flags": [
+     "first-before-prev-end"
+    ],
+    "refined_word": "that",
+    "other_word": "it"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:23:54.484Z",
+   "id": "GA-741b15",
+   "tr": "GA/Platt",
+   "ln": "15",
+   "key": {
+    "type": "check",
+    "genre": "natural philosophy",
+    "translation": "GA/Platt",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:24:58.328Z",
+   "id": "EN-1094b20",
+   "tr": "NE/Peters",
+   "ln": "20",
+   "key": {
+    "type": "plain",
+    "genre": "ethics",
+    "translation": "NE/Peters",
+    "method": "A",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "and",
+    "other_word": "immutable"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:25:03.696Z",
+   "id": "Cael-302a25",
+   "tr": "Cael/Stocks",
+   "ln": "25",
+   "key": {
+    "type": "check",
+    "genre": "natural philosophy",
+    "translation": "Cael/Stocks",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:25:12.084Z",
+   "id": "Top-127a25",
+   "tr": "Top/Owen",
+   "ln": "25",
+   "key": {
+    "type": "sparse",
+    "genre": "logic",
+    "translation": "Top/Owen",
+    "method": "A",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "of",
+    "other_word": "so"
+   }
+  },
+  {
+   "choice": "neither",
+   "word": 46,
+   "text": "it",
+   "at": "2026-12-08T16:25:26.979Z",
+   "id": "Cael-313a10",
+   "tr": "Cael/Stocks",
+   "ln": "10",
+   "key": {
+    "type": "check",
+    "genre": "natural philosophy",
+    "translation": "Cael/Stocks",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:25:35.287Z",
+   "id": "APr-25a1",
+   "tr": "APr/Jenkinson",
+   "ln": "1",
+   "key": {
+    "type": "colstart",
+    "genre": "logic",
+    "translation": "APr/Jenkinson",
+    "method": "B",
+    "other": "current tick",
+    "flags": [
+     "first-after-bulk"
+    ],
+    "refined_word": "then",
+    "other_word": "Every"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:25:58.689Z",
+   "id": "GA-769b15",
+   "tr": "GA/Platt",
+   "ln": "15",
+   "key": {
+    "type": "check",
+    "genre": "natural philosophy",
+    "translation": "GA/Platt",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:26:05.640Z",
+   "id": "Top-143a20",
+   "tr": "Top/Owen",
+   "ln": "20",
+   "key": {
+    "type": "spill",
+    "genre": "logic",
+    "translation": "Top/Owen",
+    "method": "A",
+    "other": "unrefined line-start",
+    "flags": [],
+    "refined_word": "for",
+    "other_word": "placing"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:26:27.757Z",
+   "id": "Meta-994a15",
+   "tr": "Meta/Ross",
+   "ln": "15",
+   "key": {
+    "type": "check",
+    "genre": "metaphysics",
+    "translation": "Meta/Ross",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "neither",
+   "word": 35,
+   "text": "at",
+   "at": "2026-12-08T16:50:12.035Z",
+   "id": "Poet-1457a10",
+   "tr": "Poet/Butcher",
+   "ln": "10",
+   "key": {
+    "type": "sparse",
+    "genre": "poetics",
+    "translation": "Poet/Butcher",
+    "method": "A",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "A",
+    "other_word": "no"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:50:37.475Z",
+   "id": "Pol-1278a30",
+   "tr": "Pol/Jowett",
+   "ln": "30",
+   "key": {
+    "type": "check",
+    "genre": "politics",
+    "translation": "Pol/Jowett",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "neither",
+   "word": 40,
+   "text": "the",
+   "at": "2026-12-08T16:29:38.401Z",
+   "id": "Cat-2a30",
+   "tr": "Cat/Edghill",
+   "ln": "30",
+   "key": {
+    "type": "reorder",
+    "genre": "logic",
+    "translation": "Cat/Edghill",
+    "method": "A",
+    "other": "current tick",
+    "flags": [
+     "first-after-bulk"
+    ],
+    "refined_word": "being",
+    "other_word": "there"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:30:19.590Z",
+   "id": "Meta-1044b30",
+   "tr": "Meta/Ross",
+   "ln": "30",
+   "key": {
+    "type": "check",
+    "genre": "metaphysics",
+    "translation": "Meta/Ross",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "neither",
+   "word": 83,
+   "text": "We",
+   "at": "2026-12-08T16:51:55.566Z",
+   "id": "EN-1179a1",
+   "tr": "NE/Peters",
+   "ln": "1",
+   "key": {
+    "type": "colstart",
+    "genre": "ethics",
+    "translation": "NE/Peters",
+    "method": "B",
+    "other": "current tick",
+    "flags": [
+     "first-far-before-bulk"
+    ],
+    "refined_word": "must",
+    "other_word": "But"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:31:53.757Z",
+   "id": "SE-179b30",
+   "tr": "SE/Owen",
+   "ln": "30",
+   "key": {
+    "type": "plain",
+    "genre": "logic",
+    "translation": "SE/Owen",
+    "method": "B",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "to",
+    "other_word": "certain"
+   }
+  },
+  {
+   "choice": "neither",
+   "word": 48,
+   "text": "also",
+   "at": "2026-12-08T16:32:26.181Z",
+   "id": "Phys-200b5",
+   "tr": "Phys/Hardie",
+   "ln": "5",
+   "key": {
+    "type": "check",
+    "genre": "natural philosophy",
+    "translation": "Phys/Hardie",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:32:56.418Z",
+   "id": "Cat-13b15",
+   "tr": "Cat/Edghill",
+   "ln": "15",
+   "key": {
+    "type": "spill",
+    "genre": "logic",
+    "translation": "Cat/Edghill",
+    "method": "A",
+    "other": "unrefined line-start",
+    "flags": [],
+    "refined_word": "but",
+    "other_word": "is"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:34:28.583Z",
+   "id": "Int-17b30",
+   "tr": "Int/Edghill",
+   "ln": "30",
+   "key": {
+    "type": "plain",
+    "genre": "logic",
+    "translation": "Int/Edghill",
+    "method": "B",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "it",
+    "other_word": "When"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:34:46.102Z",
+   "id": "Cat-10a10",
+   "tr": "Cat/Edghill",
+   "ln": "10",
+   "key": {
+    "type": "sparse",
+    "genre": "logic",
+    "translation": "Cat/Edghill",
+    "method": "B",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "not",
+    "other_word": "Such"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:34:54.185Z",
+   "id": "DA-434b20",
+   "tr": "DA/Smith",
+   "ln": "20",
+   "key": {
+    "type": "check",
+    "genre": "natural philosophy",
+    "translation": "DA/Smith",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:35:48.350Z",
+   "id": "SE-165b25",
+   "tr": "SE/Owen",
+   "ln": "25",
+   "key": {
+    "type": "reorder",
+    "genre": "logic",
+    "translation": "SE/Owen",
+    "method": "A",
+    "other": "current tick",
+    "flags": [
+     "first-after-bulk"
+    ],
+    "refined_word": "according",
+    "other_word": "appearance"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:36:25.152Z",
+   "id": "EN-1122a25",
+   "tr": "NE/Peters",
+   "ln": "25",
+   "key": {
+    "type": "spill",
+    "genre": "ethics",
+    "translation": "NE/Peters",
+    "method": "A",
+    "other": "unrefined line-start",
+    "flags": [],
+    "refined_word": "for",
+    "other_word": "as"
+   }
+  },
+  {
+   "choice": "neither",
+   "word": 47,
+   "text": "as",
+   "at": "2026-12-08T16:56:49.488Z",
+   "id": "EN-1136a25",
+   "tr": "NE/Peters",
+   "ln": "25",
+   "key": {
+    "type": "reorder",
+    "genre": "ethics",
+    "translation": "NE/Peters",
+    "method": "B",
+    "other": "current tick",
+    "flags": [
+     "first-after-bulk",
+     "first-before-prev-end"
+    ],
+    "refined_word": "for",
+    "other_word": "injustice"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:37:21.212Z",
+   "id": "Mete-378b15",
+   "tr": "Mete/Webster",
+   "ln": "15",
+   "key": {
+    "type": "check",
+    "genre": "natural philosophy",
+    "translation": "Mete/Webster",
+    "current": "A"
+   }
+  },
+  {
+   "choice": "neither",
+   "word": 44,
+   "text": "we",
+   "at": "2026-12-08T16:37:37.364Z",
+   "id": "Top-105b35",
+   "tr": "Top/Owen",
+   "ln": "35",
+   "key": {
+    "type": "plain",
+    "genre": "logic",
+    "translation": "Top/Owen",
+    "method": "B",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "must",
+    "other_word": "there"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T16:38:07.537Z",
+   "id": "Poet-1450a1",
+   "tr": "Poet/Butcher",
+   "ln": "1",
+   "key": {
+    "type": "colstart",
+    "genre": "poetics",
+    "translation": "Poet/Butcher",
+    "method": "A",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "we",
+    "other_word": "Again"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:38:13.291Z",
+   "id": "EN-1146b5",
+   "tr": "NE/Peters",
+   "ln": "5",
+   "key": {
+    "type": "sparse",
+    "genre": "ethics",
+    "translation": "NE/Peters",
+    "method": "B",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "without",
+    "other_word": "objections"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T16:59:50.024Z",
+   "id": "Top-124b1",
+   "tr": "Top/Owen",
+   "ln": "1",
+   "key": {
+    "type": "colstart",
+    "genre": "logic",
+    "translation": "Top/Owen",
+    "method": "B",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "and",
+    "other_word": "Secondly"
+   }
+  },
+  {
+   "choice": "B",
+   "at": "2026-12-08T17:00:32.049Z",
+   "id": "EN-1175a35",
+   "tr": "NE/Peters",
+   "ln": "35",
+   "key": {
+    "type": "plain",
+    "genre": "ethics",
+    "translation": "NE/Peters",
+    "method": "B",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "make",
+    "other_word": "from"
+   }
+  },
+  {
+   "choice": "A",
+   "at": "2026-12-08T17:00:39.478Z",
+   "id": "SE-173b25",
+   "tr": "SE/Owen",
+   "ln": "25",
+   "key": {
+    "type": "sparse",
+    "genre": "logic",
+    "translation": "SE/Owen",
+    "method": "A",
+    "other": "current tick",
+    "flags": [],
+    "refined_word": "elenchi",
+    "other_word": "a"
+   }
+  }
+ ]
+}

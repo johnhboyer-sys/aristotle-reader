@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bekker ticks — the rules</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Gentium+Book+Plus:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141311);--ink:light-dark(#1b1a17,#ebe6dc);--mut:light-dark(#6b665c,#9b958a);--line:light-dark(#d8d2c6,#34312c);--red:light-dark(#c2402a,#e8604a);--card:light-dark(#fffdf8,#1c1b18);--pick:light-dark(#1b1a17,#ebe6dc);--a:light-dark(#2f6f8f,#5fa8cc);--abg:light-dark(#dcebf3,#1d3442);--b:light-dark(#8a5a1c,#d19a4a);--bbg:light-dark(#f3e6d0,#40301a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Gentium Book Plus",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px);max-width:820px;margin:0 auto}
+h1{font:600 clamp(30px,6vw,44px)/1.05 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;margin:0}
+.count{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px);font:500 18px Oswald,sans-serif;color:var(--red)}
+.count span{max-width:820px;margin:0 auto;display:block}
+.case{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 22px}
+.key{font:600 24px/1 Oswald,sans-serif;color:var(--red);margin:0 0 8px}
+.rule{font-size:20px;line-height:1.4;margin:0 0 8px}
+.ev{color:var(--mut);margin:0 0 12px}
+.ex{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.exh{font:500 16px Oswald,sans-serif;margin-bottom:6px}.tr{font:12px sans-serif;color:var(--mut);margin-left:6px}
+.gl{display:flex;gap:8px;align-items:baseline;margin:2px 0}.gl .ln{flex:none;width:3.6em;text-align:right;font:11px sans-serif;color:var(--mut)}
+.gl.ctx{font-size:15px;color:var(--mut)}.gl.gr{font-size:19px}.gl.gr .ln{color:var(--ink);font-weight:600}
+.en{line-height:2.1;margin:10px 0 4px}
+.w.you{background:var(--red);color:var(--bg);padding:1px 3px;border-radius:3px}
+.mk{font:600 12px/1 Oswald,sans-serif;padding:3px 5px 2px;border-radius:4px;margin:0 2px;vertical-align:super;border:1px solid;display:inline-block;text-transform:uppercase}
+.mk.you{color:var(--red)}.mk.rule{color:var(--a);background:var(--abg)}
+.mk.live,.mk.skip,.mk.plain{color:var(--b);background:var(--bbg)}
+.note{font-size:15px;color:var(--mut);margin:0}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.opt{all:unset;cursor:pointer;box-sizing:border-box;min-height:52px;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:10px;font:500 20px Oswald,sans-serif;background:var(--bg)}
+.opt:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.opt[aria-pressed=true]{border-color:var(--pick);box-shadow:0 0 0 2px var(--pick)}
+.saved{font-size:15px;color:var(--mut);min-height:1.4em;margin-top:8px}
+.foot{font-size:15px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="count"><span id="count">0 / 4</span></div>
+<section class="band">
+  <h1>Bekker ticks — the rules</h1>
+  <div id="cs" style="margin-top:20px"><div class="case" data-q="R1"><div class="key">R1</div><p class="rule">Put the tick where the Greek line starts in the English: on the first English word for the line&#x27;s first Greek words.</p>
+<p class="ev">Within 2 words of your tap on 44 of 68 cards. The live ticks: 17 of 68.</p><div class="ex"><div class="exh">Int-17b30 <span class="tr">Int/Edghill</span></div><p class="gl ctx"><span class="ln">29</span><span>ἔστι Σωκράτης λευκός· ὅσαι δ&#x27; ἐπὶ τῶν καθόλου μὴ καθόλου,</span></p><p class="gl gr"><span class="ln">30</span><span>οὐκ ἀεὶ ἡ μὲν ἀληθὴς ἡ δὲ ψευδής· —ἅμα γὰρ ἀληθές</span></p><p class="en">… one must be true and the other false. This is the case also when the reference is to individuals, as in the propositions &#x27;Socrates is white&#x27;, &#x27;Socrates is not white&#x27;. <span class="mk live">live</span> <span class="w">When,</span> on the other hand, the reference is to universals, but the propositions are not universal, <span class="mk rule">rule</span><span class="mk you">you</span> <span class="w you">it</span> is not always the case that one is true and the other false, for it is possible …</p><p class="note">οὐκ ἀεὶ opens the line: “it is not always”.</p></div>
+<div class="opts"><button class="opt" type="button" data-k="adopt" aria-pressed="false">Adopt</button><button class="opt" type="button" data-k="reject" aria-pressed="false">Reject</button></div>
+<div class="saved" aria-live="polite"></div></div><div class="case" data-q="R2"><div class="key">R2</div><p class="rule">When a line opens by finishing the previous sentence or clause, the tick stays on those opening words. Don&#x27;t skip ahead to the new sentence.</p>
+<p class="ev">You kept them on 13 of 14 such cards, even at one word in nine. Skipping matched you once.</p><div class="ex"><div class="exh">Int-17a40 <span class="tr">Int/Edghill</span></div><p class="gl ctx"><span class="ln">39</span><span>καθ&#x27; ἕκαστον, —λέγω δὲ καθόλου μὲν ὃ ἐπὶ πλειόνων πέφυκε</span></p><p class="gl gr"><span class="ln">40</span><span>κατηγορεῖσθαι, καθ&#x27; ἕκαστον δὲ ὃ μή, οἷον ἄνθρωπος μὲν</span></p><p class="en">… this, which we make to meet the casuistries of sophists. Some things are universal, others individual. By the term &#x27;universal&#x27; I mean that which is of such a nature as <span class="mk rule">rule</span><span class="mk you">you</span> <span class="w you">to</span> be predicated of many subjects, <span class="mk skip">skip</span> <span class="w">by</span> &#x27;individual&#x27; that which is not thus predicated. Thus &#x27;man&#x27; is a universal, &#x27;Callias&#x27; an individual. Our propositions …</p><p class="note">κατηγορεῖσθαι, finishes the sentence from line 39: you kept the tick on “to be predicated”.</p></div><div class="ex"><div class="exh">Poet-1449b30 <span class="tr">Poet/Butcher</span></div><p class="gl ctx"><span class="ln">29</span><span>ἔχοντα ῥυθμὸν καὶ ἁρμονίαν [καὶ μέλος], τὸ δὲ χωρὶς τοῖς</span></p><p class="gl gr"><span class="ln">30</span><span>εἴδεσι τὸ διὰ μέτρων ἔνια μόνον περαίνεσθαι καὶ πάλιν ἕτερα</span></p><p class="en">… not of narrative; through pity and fear effecting the proper purgation of these emotions. By &#x27;language embellished,&#x27; I mean language into which rhythm, &#x27;harmony&#x27; and song enter. By &#x27;the several <span class="mk rule">rule</span> <span class="w">kinds</span> in separate parts,&#x27; I mean, <span class="mk skip">skip</span><span class="mk you">you</span> <span class="w you">that</span> some parts are rendered through the medium of verse alone, others again with the aid of song. …</p><p class="note">The one card where you skipped: εἴδεσι (“kinds”) closes the previous clause.</p></div>
+<div class="opts"><button class="opt" type="button" data-k="adopt" aria-pressed="false">Adopt</button><button class="opt" type="button" data-k="reject" aria-pressed="false">Reject</button></div>
+<div class="saved" aria-live="polite"></div></div><div class="case" data-q="R3"><div class="key">R3</div><p class="rule">A column&#x27;s first line: put the tick as far into the English sentence as the line break falls in the Greek sentence.</p>
+<p class="ev">Within 2 words of your tap on 11 of 14 column starts; the plain line start, 8 of 14. It missed by 17 and 21 words on two cards (Cat-8b1, Int-18b1) where the plain line start was right.</p><div class="ex"><div class="exh">APr-25a1 <span class="tr">APr/Jenkinson</span></div><p class="gl ctx"><span class="ln">24b30</span><span>καθ&#x27; οὗ θάτερον οὐ λεχθήσεται· καὶ τὸ κατὰ μηδενὸς ὡσαύτως.</span></p><p class="gl gr"><span class="ln">1</span><span>Ἐπεὶ δὲ πᾶσα πρότασίς ἐστιν ἢ τοῦ ὑπάρχειν ἢ τοῦ ἐξ</span></p><p class="en">… another, whenever no instance of the subject can be found of which the other term cannot be asserted: &#x27;to be predicated of none&#x27; must be understood in the same way. <span class="mk rule">rule</span><span class="mk you">you</span> <span class="w you">Every</span> premiss states that something either is or must be or may be the attribute of something else; of premisses of these three kinds some are affirmative, others negative, in respect of each of the three modes of attribution; again some affirmative and negative premisses are universal, others particular, others indefinite. It is necessary <span class="mk plain">plain</span> <span class="w">then</span> that in universal attribution the terms of the negative premiss should be convertible, e.g. if no pleasure …</p><p class="note">The line opens a sentence (Ἐπεὶ δὲ), so the fraction is 0: “Every”. The plain line start lands 54 words later.</p></div>
+<div class="opts"><button class="opt" type="button" data-k="adopt" aria-pressed="false">Adopt</button><button class="opt" type="button" data-k="reject" aria-pressed="false">Reject</button></div>
+<div class="saved" aria-live="polite"></div></div><div class="case" data-q="R4"><div class="key">R4</div><p class="rule">A line whose first English word comes after most of the line&#x27;s other English (the translator moved its opening words later): use the same fraction.</p>
+<p class="ev">On the 7 such lines: plain line start within 2 words once, fraction 4 times (5 within 3). Overall, R1 + R3 + R4 match you on 50 of 68 (53 within 3).</p><div class="ex"><div class="exh">Cat-2a30 <span class="tr">Cat/Edghill</span></div><p class="gl ctx"><span class="ln">29</span><span>τοῦ ὑποκειμένου· ἐπ&#x27; ἐνίων δὲ τοὔνομα μὲν οὐδὲν κωλύει</span></p><p class="gl gr"><span class="ln">30</span><span>κατηγορεῖσθαι τοῦ ὑποκειμένου, τὸν δὲ λόγον ἀδύνατον·</span></p><p class="en">… things which are present in a subject, it is generally the case that neither their name nor their definition is predicable of that in which they are present. Though, however, <span class="mk you">you</span> <span class="w you">the</span> <span class="mk rule">rule</span> <span class="w">definition</span> is never predicable, there is nothing in certain cases to prevent the name <span class="mk plain">plain</span> <span class="w">being</span> used. For instance, &#x27;white&#x27; being present in a body is predicated of that in which it is …</p><p class="note">κατηγορεῖσθαι τοῦ ὑποκειμένου comes late in Edghill (“the name being used”); the line sits 43% into the Greek sentence.</p></div>
+<div class="opts"><button class="opt" type="button" data-k="adopt" aria-pressed="false">Adopt</button><button class="opt" type="button" data-k="reject" aria-pressed="false">Reject</button></div>
+<div class="saved" aria-live="polite"></div></div></div>
+  <p class="foot" id="dbnote"></p>
+</section>
+<script>
+const cs = document.getElementById('cs');
+const N = cs.querySelectorAll('.case').length;
+const cnt = () => { document.getElementById('count').textContent = cs.querySelectorAll('.opt[aria-pressed=true]').length + ' / ' + N; };
+const show = (q, k, msg) => { const box = cs.querySelector(`[data-q="${q}"]`); box.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === k))); box.querySelector('.saved').textContent = msg; cnt(); };
+let db = null;
+const note = document.getElementById('dbnote');
+cs.addEventListener('click', async e => {
+  const b = e.target.closest('.opt'); if (!b) return;
+  const q = b.closest('.case').dataset.q, k = b.dataset.k;
+  if (!db) return show(q, k, 'Not saved: open this page on claude.ai, signed in.');
+  try { await db.doc('rules/' + q).set({ choice: k, at: new Date().toISOString() }); show(q, k, 'Saved.'); }
+  catch { show(q, k, 'Could not save. Tap again.'); }
+});
+(async () => {
+  const t = setTimeout(() => { if (!db) note.textContent = 'Choices are not saving here: open this page on claude.ai, signed in.'; }, 10000);
+  try { db = await window.claude?.use('db'); } catch { db = null; }
+  clearTimeout(t);
+  if (!db) { note.textContent = 'Choices are not saving here: open this page on claude.ai, signed in.'; return; }
+  for (const box of cs.querySelectorAll('.case')) {
+    try { const d = await db.doc('rules/' + box.dataset.q).get(); const v = d && (d.data ? d.data() : d); if (v && v.choice) show(box.dataset.q, String(v.choice), 'Saved.'); } catch {}
+  }
+})();
+cnt();
+</script>
+</body>
+</html>

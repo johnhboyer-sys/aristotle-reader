@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bekker ticks — rules 5 and 6</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Gentium+Book+Plus:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141311);--ink:light-dark(#1b1a17,#ebe6dc);--mut:light-dark(#6b665c,#9b958a);--line:light-dark(#d8d2c6,#34312c);--red:light-dark(#c2402a,#e8604a);--card:light-dark(#fffdf8,#1c1b18);--pick:light-dark(#1b1a17,#ebe6dc);--a:light-dark(#2f6f8f,#5fa8cc);--abg:light-dark(#dcebf3,#1d3442);--b:light-dark(#8a5a1c,#d19a4a);--bbg:light-dark(#f3e6d0,#40301a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Gentium Book Plus",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px);max-width:820px;margin:0 auto}
+h1{font:600 clamp(30px,6vw,44px)/1.05 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;margin:0}
+.count{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px);font:500 18px Oswald,sans-serif;color:var(--red)}
+.count span{max-width:820px;margin:0 auto;display:block}
+.case{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 22px}
+.key{font:600 24px/1 Oswald,sans-serif;color:var(--red);margin:0 0 8px}
+.rule{font-size:20px;line-height:1.4;margin:0 0 8px}
+.ev{color:var(--mut);margin:0 0 12px}
+.ex{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.exh{font:500 16px Oswald,sans-serif;margin-bottom:6px}.tr{font:12px sans-serif;color:var(--mut);margin-left:6px}
+.gl{display:flex;gap:8px;align-items:baseline;margin:2px 0}.gl .ln{flex:none;width:3.6em;text-align:right;font:11px sans-serif;color:var(--mut)}
+.gl.ctx{font-size:15px;color:var(--mut)}.gl.gr{font-size:19px}.gl.gr .ln{color:var(--ink);font-weight:600}
+.en{line-height:2.1;margin:10px 0 4px}
+.w.you{background:var(--red);color:var(--bg);padding:1px 3px;border-radius:3px}
+.mk{font:600 12px/1 Oswald,sans-serif;padding:3px 5px 2px;border-radius:4px;margin:0 2px;vertical-align:super;border:1px solid;display:inline-block;text-transform:uppercase}
+.mk.you{color:var(--red)}.mk.rule{color:var(--a);background:var(--abg)}
+.mk.now,.mk.live,.mk.skip,.mk.plain{color:var(--b);background:var(--bbg)}
+.note{font-size:15px;color:var(--mut);margin:0}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.opt{all:unset;cursor:pointer;box-sizing:border-box;min-height:52px;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:10px;font:500 20px Oswald,sans-serif;background:var(--bg)}
+.opt:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.opt[aria-pressed=true]{border-color:var(--pick);box-shadow:0 0 0 2px var(--pick)}
+.saved{font-size:15px;color:var(--mut);min-height:1.4em;margin-top:8px}
+.foot{font-size:15px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="count"><span id="count">0 / 2</span></div>
+<section class="band">
+  <h1>Bekker ticks — rules 5 and 6</h1>
+  <div id="cs" style="margin-top:20px"><div class="case" data-q="R6"><div class="key">R6</div><p class="rule">If the English clause that holds the tick opens with words from the same Greek line, and most of the clause before the tick is that line&#x27;s, move the tick back to the clause start.</p>
+<p class="ev">Round 3 and the pilot together, 132 ticks: within 2 words of your tap on 103 with R6, 100 without. It moves no tick you had right.</p><div class="ex"><div class="exh">SE-181b5 <span class="tr">SE/Owen · ch. 1.30</span></div><p class="gl ctx"><span class="ln">4</span><span>μὲν οὖν τὰ πλείω τῷ ἑνὶ ἢ τὸ ἓν τοῖς πολλοῖς ὑπάρχῃ, τῷ</span></p><p class="gl gr"><span class="ln">5</span><span>ἁπλῶς δόντι καὶ ἁμαρτόντι ταύτην τὴν ἁμαρτίαν οὐδὲν ὑπεναντίωμα</span></p><p class="en">… not being simple, it happens that those who answer simply, suffer nothing; in like manner also, in these cases. When then many are present with one, or one with many, <span class="mk you">you</span><span class="mk rule">rule</span><span class="w you">nothing</span> repugnant happens to him <span class="mk now">now</span><span class="w">who</span> simply concedes, and who errs according to this error; but when it is in one, but not …</p><p class="note">οὐδὲν ὑπεναντίωμα, the end of line 5, opens Owen's clause: the tick moves back to “nothing”.</p></div>
+<div class="opts"><button class="opt" type="button" data-k="adopt" aria-pressed="false">Adopt</button><button class="opt" type="button" data-k="reject" aria-pressed="false">Reject</button></div>
+<div class="saved" aria-live="polite"></div></div><div class="case" data-q="R5"><div class="key">R5</div><p class="rule">If a line opens with up to four words that close the previous sentence, and at least 8 words of the previous line&#x27;s English still follow the tick, move the tick: past the sentence to the next clause when those words are one or two, to the sentence fraction when three or four.</p>
+<p class="ev">With R6 in place, 132 ticks: within 2 words 103 → 106; off by more than 5, 15 → 11. It moves only 4 ticks (APr-49b30, Cat-14a35, Cat-14b10, Ostwald 1099b20) and breaks none. The 8-word and four-word limits were fitted to these same ticks.</p><div class="ex"><div class="exh">ENostwald-1099b20 <span class="tr">NE/Ostwald · ch. 1.9</span></div><p class="gl ctx"><span class="ln">19</span><span>πᾶσι τοῖς μὴ πεπηρωμένοις πρὸς ἀρετὴν διά τινος μαθήσεως</span></p><p class="gl gr"><span class="ln">20</span><span>καὶ ἐπιμελείας. εἰ δ&#x27; ἐστὶν οὕτω βέλτιον ἢ τὸ διὰ τύχην εὐδαιμονεῖν,</span></p><p class="en">… and virtue is the best thing of all, and it is something divine and blessed. Moreover, if happiness depends on excellence, it will be shared by many people; for study <span class="mk now">now</span><span class="w">and</span> effort will make it accessible to anyone whose capacity for virtue is unimpaired. <span class="mk you">you</span><span class="mk rule">rule</span><span class="w you">And</span> if it is better that happiness is acquired in this way rather than by chance, it is …</p><p class="note">Two words (καὶ ἐπιμελείας.) close the sentence, and Ostwald pulls them back into line 19's English: the tick moves to the next clause.</p></div><div class="ex"><div class="exh">Cat-14a35 <span class="tr">Cat/Edghill · ch. 1.12</span></div><p class="gl ctx"><span class="ln">34</span><span>λοιπόν, πρότερον δὲ δοκεῖ τὸ τοιοῦτον εἶναι ἀφ&#x27; οὗ μὴ ἀντιστρέφει</span></p><p class="gl gr"><span class="ln">35</span><span>ἡ τοῦ εἶναι ἀκολούθησις. τρίτον δὲ κατά τινα τάξιν</span></p><p class="en">… directly that &#x27;one&#x27; must exist, but if &#x27;one&#x27; exists, it does not follow necessarily that &#x27;two&#x27; exists: thus the sequence subsisting cannot be reversed. It is agreed, then, that when <span class="mk now">now</span><span class="w">the</span> sequence of two things cannot be reversed, then that one on which <span class="mk rule">rule</span><span class="w">the</span> other depends <span class="mk you">you</span><span class="w you">is</span> called &#x27;prior&#x27; to that other. In the third place, the term &#x27;prior&#x27; is used with reference to …</p><p class="note">Four words (ἡ τοῦ εἶναι ἀκολούθησις.) close the sentence: the fraction, three words before your “is”.</p></div>
+<div class="opts"><button class="opt" type="button" data-k="adopt" aria-pressed="false">Adopt</button><button class="opt" type="button" data-k="reject" aria-pressed="false">Reject</button></div>
+<div class="saved" aria-live="polite"></div></div></div>
+  <p class="foot" id="dbnote"></p>
+</section>
+<script>
+const cs = document.getElementById('cs');
+const N = cs.querySelectorAll('.case').length;
+const cnt = () => { document.getElementById('count').textContent = cs.querySelectorAll('.opt[aria-pressed=true]').length + ' / ' + N; };
+const show = (q, k, msg) => { const box = cs.querySelector(`[data-q="${q}"]`); box.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === k))); box.querySelector('.saved').textContent = msg; cnt(); };
+let db = null;
+const note = document.getElementById('dbnote');
+cs.addEventListener('click', async e => {
+  const b = e.target.closest('.opt'); if (!b) return;
+  const q = b.closest('.case').dataset.q, k = b.dataset.k;
+  if (!db) return show(q, k, 'Not saved: open this page on claude.ai, signed in.');
+  try { await db.doc('rules2/' + q).set({ choice: k, at: new Date().toISOString() }); show(q, k, 'Saved.'); }
+  catch { show(q, k, 'Could not save. Tap again.'); }
+});
+(async () => {
+  const t = setTimeout(() => { if (!db) note.textContent = 'Choices are not saving here: open this page on claude.ai, signed in.'; }, 10000);
+  try { db = await window.claude?.use('db'); } catch { db = null; }
+  clearTimeout(t);
+  if (!db) { note.textContent = 'Choices are not saving here: open this page on claude.ai, signed in.'; return; }
+  for (const box of cs.querySelectorAll('.case')) {
+    try { const d = await db.doc('rules2/' + box.dataset.q).get(); const v = d && (d.data ? d.data() : d); if (v && v.choice) show(box.dataset.q, String(v.choice), 'Saved.'); } catch {}
+  }
+})();
+cnt();
+</script>
+</body>
+</html>

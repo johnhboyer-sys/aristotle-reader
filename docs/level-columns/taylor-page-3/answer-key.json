@@ -1,0 +1,826 @@
+{
+ "APo-75a30": {
+  "type": "reorder",
+  "genre": "logic",
+  "translation": "APo/Mure",
+  "method": "A",
+  "other": "current tick",
+  "flags": [
+   "first-after-bulk"
+  ],
+  "refined_word": "essential",
+  "other_word": "both"
+ },
+ "APo-77a5": {
+  "type": "plain",
+  "genre": "logic",
+  "translation": "APo/Mure",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "the",
+  "other_word": "So"
+ },
+ "APo-77b15": {
+  "type": "sparse",
+  "genre": "logic",
+  "translation": "APo/Mure",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "sciences",
+  "other_word": "This"
+ },
+ "APo-81b5": {
+  "type": "spill",
+  "genre": "logic",
+  "translation": "APo/Mure",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "But",
+  "other_word": "exist"
+ },
+ "APr-25a1": {
+  "type": "colstart",
+  "genre": "logic",
+  "translation": "APr/Jenkinson",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-after-bulk"
+  ],
+  "refined_word": "then",
+  "other_word": "Every"
+ },
+ "APr-41a10": {
+  "type": "plain",
+  "genre": "logic",
+  "translation": "APr/Jenkinson",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "if",
+  "other_word": "but"
+ },
+ "APr-41a25": {
+  "type": "spill",
+  "genre": "logic",
+  "translation": "APr/Jenkinson",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "when",
+  "other_word": "prove"
+ },
+ "APr-57a25": {
+  "type": "reorder",
+  "genre": "logic",
+  "translation": "APr/Jenkinson",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-before-prev-end"
+  ],
+  "refined_word": "that",
+  "other_word": "it"
+ },
+ "APr-65a40": {
+  "type": "sparse",
+  "genre": "logic",
+  "translation": "APr/Jenkinson",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "to",
+  "other_word": "in"
+ },
+ "Cael-302a25": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "Cael/Stocks",
+  "current": "A"
+ },
+ "Cael-313a10": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "Cael/Stocks",
+  "current": "A"
+ },
+ "Cat-10a10": {
+  "type": "sparse",
+  "genre": "logic",
+  "translation": "Cat/Edghill",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "not",
+  "other_word": "Such"
+ },
+ "Cat-13b15": {
+  "type": "spill",
+  "genre": "logic",
+  "translation": "Cat/Edghill",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "but",
+  "other_word": "is"
+ },
+ "Cat-2a30": {
+  "type": "reorder",
+  "genre": "logic",
+  "translation": "Cat/Edghill",
+  "method": "A",
+  "other": "current tick",
+  "flags": [
+   "first-after-bulk"
+  ],
+  "refined_word": "being",
+  "other_word": "there"
+ },
+ "Cat-6b35": {
+  "type": "plain",
+  "genre": "logic",
+  "translation": "Cat/Edghill",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "apprehended",
+  "other_word": "by"
+ },
+ "Cat-8b1": {
+  "type": "colstart",
+  "genre": "logic",
+  "translation": "Cat/Edghill",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "relation",
+  "other_word": "Indeed"
+ },
+ "DA-415a25": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "DA/Smith",
+  "current": "A"
+ },
+ "DA-434b20": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "DA/Smith",
+  "current": "A"
+ },
+ "EN-1094b20": {
+  "type": "plain",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "and",
+  "other_word": "immutable"
+ },
+ "EN-1097b15": {
+  "type": "spill",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "and",
+  "other_word": "makes"
+ },
+ "EN-1102b1": {
+  "type": "colstart",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "A",
+  "other": "current tick",
+  "flags": [
+   "first-before-prev-end"
+  ],
+  "refined_word": "we",
+  "other_word": "The"
+ },
+ "EN-1104b20": {
+  "type": "reorder",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "A",
+  "other": "current tick",
+  "flags": [
+   "first-after-bulk"
+  ],
+  "refined_word": "for",
+  "other_word": "through"
+ },
+ "EN-1122a25": {
+  "type": "spill",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "for",
+  "other_word": "as"
+ },
+ "EN-1136a25": {
+  "type": "reorder",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-after-bulk",
+   "first-before-prev-end"
+  ],
+  "refined_word": "for",
+  "other_word": "injustice"
+ },
+ "EN-1142a5": {
+  "type": "sparse",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "lived",
+  "other_word": "excel"
+ },
+ "EN-1146b5": {
+  "type": "sparse",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "without",
+  "other_word": "objections"
+ },
+ "EN-1175a35": {
+  "type": "plain",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "make",
+  "other_word": "from"
+ },
+ "EN-1179a1": {
+  "type": "colstart",
+  "genre": "ethics",
+  "translation": "NE/Peters",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-far-before-bulk"
+  ],
+  "refined_word": "must",
+  "other_word": "But"
+ },
+ "ENostwald-1094a5": {
+  "type": "spill",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "In",
+  "other_word": "some"
+ },
+ "ENostwald-1094b10": {
+  "type": "spill",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "yet",
+  "other_word": "alone"
+ },
+ "ENostwald-1097a1": {
+  "type": "colstart",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "an",
+  "other_word": "for"
+ },
+ "ENostwald-1097b10": {
+  "type": "plain",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "children",
+  "other_word": "but"
+ },
+ "ENostwald-1098a10": {
+  "type": "reorder",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-far-before-bulk"
+  ],
+  "refined_word": "of",
+  "other_word": "standards"
+ },
+ "ENostwald-1099b1": {
+  "type": "colstart",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "with",
+  "other_word": "as"
+ },
+ "ENostwald-1100a30": {
+  "type": "reorder",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-after-bulk"
+  ],
+  "refined_word": "a",
+  "other_word": "not"
+ },
+ "ENostwald-1102a30": {
+  "type": "plain",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "or",
+  "other_word": "or"
+ },
+ "ENostwald-1103a10": {
+  "type": "sparse",
+  "genre": "ethics",
+  "translation": "NE/Ostwald",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "are",
+  "other_word": "and"
+ },
+ "ENross-1098b20": {
+  "type": "plain",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "it",
+  "other_word": "and"
+ },
+ "ENross-1100b35": {
+  "type": "plain",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "for",
+  "other_word": "do"
+ },
+ "ENross-1110a15": {
+  "type": "reorder",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-before-prev-end"
+  ],
+  "refined_word": "must",
+  "other_word": "Now"
+ },
+ "ENross-1118a1": {
+  "type": "colstart",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "are",
+  "other_word": "nor"
+ },
+ "ENross-1140b30": {
+  "type": "sparse",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "cannot",
+  "other_word": "but"
+ },
+ "ENross-1147a15": {
+  "type": "spill",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "B",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "for",
+  "other_word": "men"
+ },
+ "ENross-1152b30": {
+  "type": "reorder",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-far-before-bulk"
+  ],
+  "refined_word": "but",
+  "other_word": "but"
+ },
+ "ENross-1161a1": {
+  "type": "colstart",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "not",
+  "other_word": "Sometimes"
+ },
+ "ENross-1163b25": {
+  "type": "spill",
+  "genre": "ethics",
+  "translation": "NE/Ross",
+  "method": "B",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "But",
+  "other_word": "to"
+ },
+ "GA-741b15": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "GA/Platt",
+  "current": "A"
+ },
+ "GA-769b15": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "GA/Platt",
+  "current": "A"
+ },
+ "Int-17a40": {
+  "type": "spill",
+  "genre": "logic",
+  "translation": "Int/Edghill",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "by",
+  "other_word": "to"
+ },
+ "Int-17b30": {
+  "type": "plain",
+  "genre": "logic",
+  "translation": "Int/Edghill",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "it",
+  "other_word": "When"
+ },
+ "Int-18b1": {
+  "type": "colstart",
+  "genre": "logic",
+  "translation": "Int/Edghill",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "must",
+  "other_word": "Thus"
+ },
+ "Int-20b25": {
+  "type": "reorder",
+  "genre": "logic",
+  "translation": "Int/Edghill",
+  "method": "A",
+  "other": "current tick",
+  "flags": [
+   "first-far-before-bulk"
+  ],
+  "refined_word": "to",
+  "other_word": "For"
+ },
+ "Meta-1003a15": {
+  "type": "check",
+  "genre": "metaphysics",
+  "translation": "Meta/Ross",
+  "current": "A"
+ },
+ "Meta-1044b30": {
+  "type": "check",
+  "genre": "metaphysics",
+  "translation": "Meta/Ross",
+  "current": "A"
+ },
+ "Meta-994a15": {
+  "type": "check",
+  "genre": "metaphysics",
+  "translation": "Meta/Ross",
+  "current": "A"
+ },
+ "Mete-366b5": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "Mete/Webster",
+  "current": "A"
+ },
+ "Mete-378b15": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "Mete/Webster",
+  "current": "A"
+ },
+ "PA-643b30": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "PA/Ogle",
+  "current": "A"
+ },
+ "PA-677a15": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "PA/Ogle",
+  "current": "A"
+ },
+ "Phys-200b5": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "Phys/Hardie",
+  "current": "A"
+ },
+ "Phys-259a15": {
+  "type": "check",
+  "genre": "natural philosophy",
+  "translation": "Phys/Hardie",
+  "current": "A"
+ },
+ "Poet-1449b1": {
+  "type": "colstart",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "at",
+  "other_word": "It"
+ },
+ "Poet-1449b30": {
+  "type": "spill",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "that",
+  "other_word": "kinds"
+ },
+ "Poet-1450a1": {
+  "type": "colstart",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "we",
+  "other_word": "Again"
+ },
+ "Poet-1450b10": {
+  "type": "reorder",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "B",
+  "other": "current tick",
+  "flags": [
+   "first-far-before-bulk"
+  ],
+  "refined_word": "or",
+  "other_word": "of"
+ },
+ "Poet-1452b15": {
+  "type": "spill",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "B",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "the",
+  "other_word": "have"
+ },
+ "Poet-1457a10": {
+  "type": "sparse",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "A",
+  "other_word": "no"
+ },
+ "Poet-1458a30": {
+  "type": "reorder",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "A",
+  "other": "current tick",
+  "flags": [
+   "first-far-before-bulk",
+   "first-before-prev-end"
+  ],
+  "refined_word": "who",
+  "other_word": "strange"
+ },
+ "Poet-1458a5": {
+  "type": "plain",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "kri",
+  "other_word": "are"
+ },
+ "Poet-1461a25": {
+  "type": "plain",
+  "genre": "poetics",
+  "translation": "Poet/Butcher",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "had",
+  "other_word": "ambiguous"
+ },
+ "Pol-1270b35": {
+  "type": "check",
+  "genre": "politics",
+  "translation": "Pol/Jowett",
+  "current": "A"
+ },
+ "Pol-1278a30": {
+  "type": "check",
+  "genre": "politics",
+  "translation": "Pol/Jowett",
+  "current": "A"
+ },
+ "Pol-1308b35": {
+  "type": "check",
+  "genre": "politics",
+  "translation": "Pol/Jowett",
+  "current": "A"
+ },
+ "SE-165b25": {
+  "type": "reorder",
+  "genre": "logic",
+  "translation": "SE/Owen",
+  "method": "A",
+  "other": "current tick",
+  "flags": [
+   "first-after-bulk"
+  ],
+  "refined_word": "according",
+  "other_word": "appearance"
+ },
+ "SE-169a30": {
+  "type": "spill",
+  "genre": "logic",
+  "translation": "SE/Owen",
+  "method": "B",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "it",
+  "other_word": "from"
+ },
+ "SE-173b25": {
+  "type": "sparse",
+  "genre": "logic",
+  "translation": "SE/Owen",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "elenchi",
+  "other_word": "a"
+ },
+ "SE-174b1": {
+  "type": "colstart",
+  "genre": "logic",
+  "translation": "SE/Owen",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "ought",
+  "other_word": "In"
+ },
+ "SE-179b30": {
+  "type": "plain",
+  "genre": "logic",
+  "translation": "SE/Owen",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "to",
+  "other_word": "certain"
+ },
+ "Top-105b35": {
+  "type": "plain",
+  "genre": "logic",
+  "translation": "Top/Owen",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "must",
+  "other_word": "there"
+ },
+ "Top-107b5": {
+  "type": "sparse",
+  "genre": "logic",
+  "translation": "Top/Owen",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "is",
+  "other_word": "white"
+ },
+ "Top-118a15": {
+  "type": "sparse",
+  "genre": "logic",
+  "translation": "Top/Owen",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "abundance",
+  "other_word": "things"
+ },
+ "Top-124b1": {
+  "type": "colstart",
+  "genre": "logic",
+  "translation": "Top/Owen",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "and",
+  "other_word": "Secondly"
+ },
+ "Top-127a25": {
+  "type": "sparse",
+  "genre": "logic",
+  "translation": "Top/Owen",
+  "method": "A",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "of",
+  "other_word": "so"
+ },
+ "Top-139b1": {
+  "type": "colstart",
+  "genre": "logic",
+  "translation": "Top/Owen",
+  "method": "B",
+  "other": "current tick",
+  "flags": [],
+  "refined_word": "for",
+  "other_word": "Whether"
+ },
+ "Top-143a20": {
+  "type": "spill",
+  "genre": "logic",
+  "translation": "Top/Owen",
+  "method": "A",
+  "other": "unrefined line-start",
+  "flags": [],
+  "refined_word": "for",
+  "other_word": "placing"
+ },
+ "Top-161b10": {
+  "type": "reorder",
+  "genre": "logic",
+  "translation": "Top/Owen",
+  "method": "A",
+  "other": "current tick",
+  "flags": [
+   "first-after-bulk"
+  ],
+  "refined_word": "would",
+  "other_word": "argument"
+ }
+}

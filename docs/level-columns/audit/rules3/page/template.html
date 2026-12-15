@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bekker ticks — the rules</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Gentium+Book+Plus:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141311);--ink:light-dark(#1b1a17,#ebe6dc);--mut:light-dark(#6b665c,#9b958a);--line:light-dark(#d8d2c6,#34312c);--red:light-dark(#c2402a,#e8604a);--card:light-dark(#fffdf8,#1c1b18);--pick:light-dark(#1b1a17,#ebe6dc);--a:light-dark(#2f6f8f,#5fa8cc);--abg:light-dark(#dcebf3,#1d3442);--b:light-dark(#8a5a1c,#d19a4a);--bbg:light-dark(#f3e6d0,#40301a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Gentium Book Plus",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px);max-width:820px;margin:0 auto}
+h1{font:600 clamp(30px,6vw,44px)/1.05 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;margin:0}
+.count{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px);font:500 18px Oswald,sans-serif;color:var(--red)}
+.count span{max-width:820px;margin:0 auto;display:block}
+.case{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 22px}
+.key{font:600 24px/1 Oswald,sans-serif;color:var(--red);margin:0 0 8px}
+.rule{font-size:20px;line-height:1.4;margin:0 0 8px}
+.ev{color:var(--mut);margin:0 0 12px}
+.ex{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.exh{font:500 16px Oswald,sans-serif;margin-bottom:6px}.tr{font:12px sans-serif;color:var(--mut);margin-left:6px}
+.gl{display:flex;gap:8px;align-items:baseline;margin:2px 0}.gl .ln{flex:none;width:3.6em;text-align:right;font:11px sans-serif;color:var(--mut)}
+.gl.ctx{font-size:15px;color:var(--mut)}.gl.gr{font-size:19px}.gl.gr .ln{color:var(--ink);font-weight:600}
+.en{line-height:2.1;margin:10px 0 4px}
+.w.you{background:var(--red);color:var(--bg);padding:1px 3px;border-radius:3px}
+.mk{font:600 12px/1 Oswald,sans-serif;padding:3px 5px 2px;border-radius:4px;margin:0 2px;vertical-align:super;border:1px solid;display:inline-block;text-transform:uppercase}
+.mk.you{color:var(--red)}.mk.rule{color:var(--a);background:var(--abg)}
+.mk.live,.mk.skip,.mk.plain{color:var(--b);background:var(--bbg)}
+.note{font-size:15px;color:var(--mut);margin:0}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.opt{all:unset;cursor:pointer;box-sizing:border-box;min-height:52px;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:10px;font:500 20px Oswald,sans-serif;background:var(--bg)}
+.opt:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.opt[aria-pressed=true]{border-color:var(--pick);box-shadow:0 0 0 2px var(--pick)}
+.saved{font-size:15px;color:var(--mut);min-height:1.4em;margin-top:8px}
+.foot{font-size:15px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="count"><span id="count">0 / __N__</span></div>
+<section class="band">
+  <h1>Bekker ticks — the rules</h1>
+  <div id="cs" style="margin-top:20px"><!--CARDS--></div>
+  <p class="foot" id="dbnote"></p>
+</section>
+<script>
+const cs = document.getElementById('cs');
+const N = cs.querySelectorAll('.case').length;
+const cnt = () => { document.getElementById('count').textContent = cs.querySelectorAll('.opt[aria-pressed=true]').length + ' / ' + N; };
+const show = (q, k, msg) => { const box = cs.querySelector(`[data-q="${q}"]`); box.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === k))); box.querySelector('.saved').textContent = msg; cnt(); };
+let db = null;
+const note = document.getElementById('dbnote');
+cs.addEventListener('click', async e => {
+  const b = e.target.closest('.opt'); if (!b) return;
+  const q = b.closest('.case').dataset.q, k = b.dataset.k;
+  if (!db) return show(q, k, 'Not saved: open this page on claude.ai, signed in.');
+  try { await db.doc('rules/' + q).set({ choice: k, at: new Date().toISOString() }); show(q, k, 'Saved.'); }
+  catch { show(q, k, 'Could not save. Tap again.'); }
+});
+(async () => {
+  const t = setTimeout(() => { if (!db) note.textContent = 'Choices are not saving here: open this page on claude.ai, signed in.'; }, 10000);
+  try { db = await window.claude?.use('db'); } catch { db = null; }
+  clearTimeout(t);
+  if (!db) { note.textContent = 'Choices are not saving here: open this page on claude.ai, signed in.'; return; }
+  for (const box of cs.querySelectorAll('.case')) {
+    try { const d = await db.doc('rules/' + box.dataset.q).get(); const v = d && (d.data ? d.data() : d); if (v && v.choice) show(box.dataset.q, String(v.choice), 'Saved.'); } catch {}
+  }
+})();
+cnt();
+</script>
+</body>
+</html>
