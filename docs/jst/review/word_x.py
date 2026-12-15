@@ -165,7 +165,9 @@ def main(paths):
             img = Image.open(LR.page_image(pdfs[rec["tome"]], rec["page"], cache))
             box = LR.ink_box({**rec, "base": p["text"]}, cols, img.width, img.height, 6)
             if [box[2] - box[0], box[3] - box[1]] != c:
-                raise SystemExit(f"{p['id']}: crop {c} is not ink_box's {box}; not placed")
+                print(f"{p['id']}: crop {c} is not ink_box's {box}; not placed", file=sys.stderr)
+                p.pop("wx", None); p.pop("doubt", None)
+                continue
             xs = word_x(p["text"], rec)
             if xs is None:
                 p.pop("wx", None)
