@@ -55,7 +55,7 @@ citation", John, 12-07). This is a data fix across the corpus. The sister track 
    for Cat, EE, Int, Meta, and Pol). The full rebuild and the link gate go to CI. Never run heavy builds in parallel on
    the Mac.
 5. **PR, then one Codex review at the PR** (Claude writes, Codex reviews). Deploy only on John's yes. Run the leak
-   check: never quote Ackrill, Tredennick, Irwin, or Rackham prose, including on ruling pages.
+   check: never quote Ackrill, Tredennick, Irwin, or gated Rackham prose, including on ruling pages.
 
 ## Open
 
@@ -64,8 +64,7 @@ citation", John, 12-07). This is a data fix across the corpus. The sister track 
 - **The other works now have Opus (some Fable) word links** (John, 12-15: a cloud session did "fable and opus for all
   the works"). Branch `origin/claude/fable-hover-pilot`, `docs/mockups/2026-11-18-word-hover/production/fable/out/`
   (`<stem>-opus.json`, `<stem>-pK-fable.json`). John, 12-15: the run went through the whole corpus. The local copy of that branch stops at 12-13 (3,674 of 4,577,
-Problemata not yet done), so fetch the branch first and count the outputs. Two slots per work (`english`, `ross`). **The `english` slot of the Politics and the NE is Rackham, which is gated:
-  it never goes on a ruling page or into site data.** Cuts and prompts are gitignored; rebuild them with that folder's
+Problemata not yet done), so fetch the branch first and count the outputs. Two slots per work (`english`, `ross`). **Rackham:** the repo reckons his Loeb volumes US-copyright for 95 years from publication (`manifests/Pol.yaml`, `EE.yaml`, `docs/ath-pol-plan.md`; the URAA question there is unsettled). NE (1926) is served on the live site; the Politics (1932) is gated until 2028, and EE and AthPol (1935) until 2031. Keep the gated ones off ruling pages and out of site data. HANDOFF-WORDHOVER calls the NE Rackham slot gated too, which disagrees with the live site: ask John before using it. Cuts and prompts are gitignored; rebuild them with that folder's
   `prep.py`. Its handoff, `HANDOFF-WORDHOVER.md` on that branch, has the details.
   - So the rules can now reach these works. That needs:
     1. A case loader for those outputs, like `collect2.py` for Ostwald.
