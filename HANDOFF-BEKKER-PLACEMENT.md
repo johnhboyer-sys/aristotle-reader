@@ -61,14 +61,22 @@ citation", John, 12-07). This is a data fix across the corpus. The sister track 
 
 - **Ethics:** 16 of the 28 remaining misses are in Peters, Ross, and Ostwald, where the translators rearrange freely.
   No rule tried fixes them.
-- **Haiku-only works** (natural philosophy, Metaphysics, Politics): these rules need Opus-grade links.
-  - Pilots: `docs/level-columns/haiku-pilot/`.
-  - On 18 round-3 check cards the live ticks were right 11 times. On 30 Physics lines where the live tick and Haiku
-    disagree: tick right 8, Haiku's window right 15, neither 7. Hand-checking Physics alone would take about 12 hours
-    of John's time.
-  - The fix is better links. John is running a cloud pilot of Fable against Opus for word hover (brief:
-    `.claude/worktrees/word-hover-i3/docs/mockups/2026-11-18-word-hover/FABLE-PILOT-BRIEF.md`). Word-hover for
-    natural philosophy follows from that.
+- **The other works now have Opus (some Fable) word links** (John, 12-15: a cloud session did "fable and opus for all
+  the works"). Branch `origin/claude/fable-hover-pilot`, `docs/mockups/2026-11-18-word-hover/production/fable/out/`
+  (`<stem>-opus.json`, `<stem>-pK-fable.json`). As of the local copy of that branch (last commit 12-13, not fetched
+  since): 3,674 of 4,577 prompts done. That covers natural philosophy, the Parva, the biology, the Metaphysics, the
+  Politics, the Rhetoric, EE, MM, Oec, AthPol, Isa, and the spurious works; only the Problemata (903) is not done.
+  Two slots per work (`english`, `ross`). **The `english` slot of the Politics and the NE is Rackham, which is gated:
+  it never goes on a ruling page or into site data.** Cuts and prompts are gitignored; rebuild them with that folder's
+  `prep.py`. Its handoff, `HANDOFF-WORDHOVER.md` on that branch, has the details.
+  - So the rules can now reach these works. That needs:
+    1. A case loader for those outputs, like `collect2.py` for Ostwald.
+    2. A pilot in fresh chapters (natural philosophy, Metaphysics, Politics/Jowett, Rhetoric) before applying, since
+       the rules were set on logic, ethics, and poetics.
+  - These are single-model links (Opus, or Fable for Phys, Cael, GC, Mete, and part of DA). The rules were tested on
+    Opus-alone links (Top, SE, NE Peters and Ross, Poetics) and on Opus∩Codex links (Organon, Ostwald).
+  - Haiku pilots, kept for the record (`docs/level-columns/haiku-pilot/`): on 18 round-3 check cards the live ticks
+    were right 11 times; on 30 Physics disagreements, tick 8, window 15, neither 7.
 - **R5's limits** (8 words, four words) were fitted to the same 132 ticks. The spot-checks in step 2 will show
   whether they hold.
 - **Tried and dropped:**
