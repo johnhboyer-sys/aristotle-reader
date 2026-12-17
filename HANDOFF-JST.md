@@ -22,6 +22,7 @@ Run from the worktree; each line says what it must print.
   `prev=; tail -r docs/jst/report/chain-1214.txt | while read port tool q r; do nohup python3 -I docs/jst/$tool serve --queue $q --rulings $r --port $port ${prev:+--next-port $prev} >/dev/null 2>&1 & prev=$port; done`
   (run it in zsh/bash from the worktree; the last page has no next). Then `ipconfig getifaddr en0` for the host; links are http://HOST:PORT. Check with curl that each port answers 200. John's place: quote pages :8950 (p140) to :8952, then the chain from :8806 (or :8845 for the improved quick-check pages).
 - The VN report (https://claude.ai/artifact/17aYnTcQEJ4xFka49tfByg) counted the chain as of 12-14, before the four quote pages were appended to chain-1214.txt; rerunning `t1_report.py` now counts them too.
+- Type comparison (12-17): `docs/type-fit-jst.md` sets the overlay's type (74 pages) against one learned from five corrected pages: errors caught by kind, false flags, pages, settings, and paths.
 
 ## Done
 
