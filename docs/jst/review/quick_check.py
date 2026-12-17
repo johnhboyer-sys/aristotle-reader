@@ -714,7 +714,9 @@ def body_of(what: str, b) -> dict:
     return b
 
 
-def serve(a):
+def serve(a, draw=None, post=None):
+    """`draw` (page() unless given) makes the page; `post`: {route: fn(body) -> (code, answer)} adds writes to it
+    (overlay/page.py)."""
     qpath, store = Path(a.queue), Path(a.rulings)
     try:
         check_name(store)
@@ -760,11 +762,11 @@ def serve(a):
             if a.next_port:
                 host = (self.headers.get("Host") or "localhost").rsplit(":", 1)[0]
                 nxt = f"http://{host}:{a.next_port}/"
-            self._send(200, page(q, load(store, pg, rows), nxt).encode(), "text/html; charset=utf-8")
+            self._send(200, (draw or page)(q, load(store, pg, rows), nxt).encode(), "text/html; charset=utf-8")
 
         def do_POST(self):
             # only the page's own JSON writes: a type a form cannot send, so another origin needs a preflight (refused)
-            if self.path not in ("/mark", "/checked"):
+            if self.path not in ("/mark", "/checked", *(post or {})):
                 return self._json(404, {"error": "no such route"})
             what = self.path[1:]
             if (self.headers.get("Content-Type") or "").split(";")[0].strip().lower() != "application/json":
@@ -773,6 +775,8 @@ def serve(a):
                 n = int(self.headers.get("Content-Length") or 0)
                 if not 0 < n <= 65536:
                     raise ValueError("no body, or too long")
+                if self.path in (post or {}):
+                    return self._json(*post[self.path](json.loads(self.rfile.read(n).decode())))
                 b = body_of(what, json.loads(self.rfile.read(n).decode()))
                 if what == "mark":
                     return self._json(200, mark(store, pg, rows, b["id"], b["wrong"], b["sig"], (b["load"], b["seq"]),

@@ -79,7 +79,7 @@ The current type was learned at 11:24, before bold was added to the program. The
 
 ## Paths
 
-None of these is on git yet, except this report. They are in the `jst-vn` worktree on John's Mac.
+The code is on git, on the branch `claude/jst-vetera-novis`. The fonts and results are not: they are in the `jst-vn` worktree on John's Mac.
 
 - Code: `docs/jst/overlay/type_fit.py` (the method), `columns.py`, `learn.py`, `pick.py`, `measure.py`
 - This comparison: `docs/jst/overlay/compare.py` (`pick`, `learn`, `test`)
