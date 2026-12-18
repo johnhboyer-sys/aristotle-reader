@@ -88,7 +88,8 @@ def in_words(diff: list[dict]) -> list[str]:
             full = [next(c for c in d["text"] if c.isalpha()) for d in r if d["first"]]
             what += f" ({', '.join(full)} full size)" if full else " (all small)"
         have = {"both": "italic and bold", "": "", None: ""}.get(b, b)
-        out.append(f"{a} in the scan: {what}" + (f" · our text has {have}" if have else "") if a else f"our text has {have}, the scan does not: {what}")
+        lead = "stressed in the print (letters set apart)" if a == "letters apart" else f"{a} in the print"
+        out.append(f"{lead}: {what} · our text has {have or 'no mark'}" if a else f"our text has {have}, the print does not: {what}")
     return out
 
 
@@ -422,8 +423,10 @@ def selftest() -> None:
     W = "Secunda, PRIMUM HIS est ratio 4.".split()
     d = differing(W, ["italic", "small capitals", "small capitals", "", "bold", ""], ["italic", "", "bold", "italic", "bold", ""], {1: True, 2: False})
     assert [x["text"] for x in d] == ["PRIMUM", "HIS", "est"]
-    assert in_words(d) == ["small capitals in the scan: PRIMUM (P full size)", "small capitals in the scan: HIS (all small) · our text has bold",
-                           "our text has italic, the scan does not: est"], in_words(d)
+    assert in_words(d) == ["small capitals in the print: PRIMUM (P full size) · our text has no mark",
+                           "small capitals in the print: HIS (all small) · our text has bold", "our text has italic, the print does not: est"], in_words(d)
+    assert in_words([{"word": 0, "text": "ipsis", "scan": "letters apart", "ours": ""}, {"word": 1, "text": "principiis", "scan": "letters apart", "ours": ""}]) \
+        == ["stressed in the print (letters set apart): ipsis principiis · our text has no mark"]
     assert ours_for("a x c", "a b c", ["", "bold", "italic"]) == ["", None, "italic"] and ours_for("a", "a", None) is None
     # the page sets spaces inside « » and prints æ and capitals; our text does not
     assert ours_for("« Hæc PRIMA » est", "«haec Prima» est", ["italic", "bold", ""]) == ["", "italic", "bold", "", ""]
