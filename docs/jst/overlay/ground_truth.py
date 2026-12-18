@@ -21,7 +21,7 @@ The boxes are Tesseract's line boxes.  One that runs past its column's edge (it 
 number or a speck) is cut back at the gap before the edge.
 """
 from __future__ import annotations
-import collections, glob, json, re, sys, unicodedata
+import collections, datetime, glob, json, re, sys, unicodedata
 from pathlib import Path
 import numpy as np
 
@@ -35,7 +35,7 @@ S = C.S
 RULINGS = ROOT / "docs/jst/rulings"
 nfc = lambda s: unicodedata.normalize("NFC", s)
 letters = lambda s: "".join(nfc(s).split())
-key = lambda w: "".join(c for c in w.lower().replace("æ", "ae").replace("œ", "oe") if c.isalnum())
+key = lambda w: "".join(c for c in w.lower().replace("æ", "ae").replace("œ", "oe") if c.isalpha())    # a note's number is not the word
 
 
 def capitals(text: str) -> bool:
@@ -56,6 +56,9 @@ def johns() -> dict:
         d = json.load(open(p, encoding="utf-8"))
         q = S / "john-q" / f"p{d['page']}-quick-check" / "queue.json"
         if not d.get("checked_at") or not q.exists():
+            continue
+        if q.stat().st_mtime > datetime.datetime.fromisoformat(d["checked_at"]).timestamp():     # he may not have seen this text
+            print(f"{Path(p).name}: its queue changed after John checked the page; its rows are not counted as ruled", file=sys.stderr)
             continue
         shown = {e["id"]: e["text"] for e in json.load(open(q, encoding="utf-8"))["entries"]}
         for i in d["rows"]:
@@ -78,11 +81,11 @@ def cut(ink: np.ndarray, box: list, lo: float, hi: float) -> list:
                 best, at = max(best, (n - at, (max(0, a) + at, max(0, a) + n))), None
         return best[1]
     any_ink = ink[y0:y1].any(0)
-    if x0 < lo - 5 and (g := gap(round(lo) - 12, round(lo) + 4)):
+    if x0 < lo - 5 and (g := gap(round(lo) - 12, round(lo) + 4)) and g[1] < x1:
         x0 = g[1]
         while x0 < x1 - 1 and not any_ink[x0]:        # an indented line: on to its first letter
             x0 += 1
-    if x1 > hi + 5 and (g := gap(round(hi) - 3, round(hi) + 13)):
+    if x1 > hi + 5 and (g := gap(round(hi) - 3, round(hi) + 13)) and g[0] > x0:
         x1 = g[0]
         while x1 > x0 + 1 and not any_ink[x1 - 1]:
             x1 -= 1
@@ -91,11 +94,13 @@ def cut(ink: np.ndarray, box: list, lo: float, hi: float) -> list:
 
 def spans(text: str, ours: str, styles) -> list:
     """[start, end) in `text` of each word our text has in italic; the words are matched by their letters."""
-    if not styles or not any("italic" in s or s == "both" for s in styles):
+    if styles is None:
         return []
     a, words = [key(w) for w in ours.split()], list(re.finditer(r"\S+", text))
     if len(a) != len(styles):
         raise ValueError(f"{len(styles)} styles for {len(a)} words: {ours}")
+    if not any("italic" in s or s == "both" for s in styles):
+        return []
     import difflib
     out = []
     for m in difflib.SequenceMatcher(None, a, [key(w[0]) for w in words], autojunk=False).get_matching_blocks():
@@ -126,6 +131,7 @@ def rows(pages: list[int]) -> tuple[list[dict], list[str]]:
         ents = [{"id": i, "tome": "t1", "page": page, "col": r["col"], "line": r["line"],
                  "base": QC.print_form(status[i]["ours"], r)} for i, r in by.items()]
         LR.number_notes(ents)
+        left += [f"{r['id']}: column {r['col']}, not L or R" for r in recs[page] if r["col"] not in "LR"]
         for side in "LR":
             col = sorted((r for r in recs[page] if r["col"] == side), key=lambda r: r["line"])
             lo = C._line([(r["lbox"][0], r["lbox"][3]) for r in col])
@@ -146,7 +152,8 @@ def rows(pages: list[int]) -> tuple[list[dict], list[str]]:
                        "text": text, "box": cut(ink, r["lbox"], lo[0] * y + lo[1], hi[0] * y + hi[1]), "id": i}
                 if it := spans(text, s["ours"], styles.get(i)):
                     row["italic"] = it
-                kraken = s["print"] if s["src"] != "john" else " ".join(w for w, _ in r["ocr"])
+                # kraken's own reading: `print` is his where John ruled, and another reader's where the line was read again
+                kraken = s["print"] if s["src"] == "kraken" else " ".join(w for w, _ in r["ocr"]) if s["src"] == "john" else ""
                 if i in john:
                     if letters(john[i][1]) != letters(text):
                         raise SystemExit(f"{i}: John ruled {john[i][1]!r}; our text is {text!r}")
@@ -157,6 +164,13 @@ def rows(pages: list[int]) -> tuple[list[dict], list[str]]:
                     row |= {"status": "neither", "kraken": nfc(kraken), "opus": nfc(opus.get(i, ""))}
                 out.append(row)
     return out, left
+
+
+def pages_of(args: list[str]) -> list[int]:
+    pages = [int(p) for p in args]
+    if len(set(pages)) != len(pages):
+        raise SystemExit(f"a page is given twice: {args}")
+    return pages
 
 
 def selftest() -> None:
@@ -177,6 +191,24 @@ def selftest() -> None:
         pass
     else:
         raise AssertionError("a style list of the wrong length passed")
+    assert cut(np.pad(np.ones((10, 4), bool), ((0, 0), (2, 54))), [2, 0, 8, 10], 14, 50)[0] < 8, "a box left of the column came back inside out"
+    assert spans("12)Hæc Hæc-", "Haec haec", ["italic", ""]) == [[0, 6]], spans("12)Hæc Hæc-", "Haec haec", ["italic", ""])
+    assert spans("Thomas⁵. est", "Thomas. est", ["italic", ""]) == [[0, 8]]
+    for bad in ([], ["italic"]):
+        try:
+            spans("a b", "a b", bad)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError(f"a style list of the wrong length passed: {bad}")
+    assert spans("a b", "a b", None) == []
+    try:
+        pages_of(["82", "82"])
+    except SystemExit:
+        pass
+    else:
+        raise AssertionError("a page given twice passed")
+    assert pages_of(["82", "103"]) == [82, 103]
     print("selftest ok")
 
 
@@ -186,7 +218,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     draw = a[a.index("--draw") + 1] if "--draw" in a else None
     a = a[:a.index("--draw")] if draw else a
-    pages = [int(p) for p in a[1:]]
+    pages = pages_of(a[1:])
     got, left = rows(pages)
     with open(a[0], "w", encoding="utf-8") as f:
         for r in got:

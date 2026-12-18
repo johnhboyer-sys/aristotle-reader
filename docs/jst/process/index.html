@@ -70,7 +70,7 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
     <figcaption class="cap">Tome 2, p. 200 of the scan (Reiser p. 180), right column.</figcaption></figure>
 </div></header>
 
-<nav aria-label="Steps"><a href="#texts">1 Texts</a><a href="#lines">2 Lines</a><a href="#kraken">3 Reader</a><a href="#three">4 Three readers</a><a href="#cards">5 Review page</a><a href="#sweeps">6 Sweeps</a><a href="#overlay">7 Ink check</a><a href="#badbox">8 Bad boxes</a><a href="#fullwidth">9 Full-width pages</a><a href="#ledger">10 Corrections</a><a href="#linecheck">11 Line check</a><a href="#unread">12 Unread lines</a><a href="#headings">13 Headings</a><a href="#underink">14 Under the ink</a><a href="#moves">15 Moved text</a><a href="#next">Still to do</a></nav>
+<nav aria-label="Steps"><a href="#texts">1 Texts</a><a href="#lines">2 Lines</a><a href="#kraken">3 Reader</a><a href="#three">4 Three readers</a><a href="#cards">5 Review page</a><a href="#sweeps">6 Sweeps</a><a href="#overlay">7 Ink check</a><a href="#badbox">8 Bad boxes</a><a href="#fullwidth">9 Full-width pages</a><a href="#ledger">10 Corrections</a><a href="#linecheck">11 Line check</a><a href="#unread">12 Unread lines</a><a href="#headings">13 Headings</a><a href="#underink">14 Under the ink</a><a href="#moves">15 Moved text</a><a href="#type">16 Reiser's type</a><a href="#ligatures">17 Joined letters</a><a href="#next">Still to do</a></nav>
 
 <main class="band" style="padding-top:0"><div class="wrap">
 
@@ -232,6 +232,31 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
   <figure><a href="img/moves-paste.png"><img src="img/moves-paste.png" alt="Top of t1 p. 564, right column: the line ending probata boxed in green, the first moved lines below it boxed in red"></a><figcaption class="cap">t1 pdf p. 564, right column. Green: the paste point, &ldquo;probata.&rdquo; (t1-p0564-R-09). Red: the first moved lines, R-10 onward.</figcaption></figure>
 </div></section>
 
+<section class="step" id="type"><div>
+  <div class="n">Step 16</div><h2>Our text set in Reiser's own type, over the scan</h2>
+  <p>Every reader so far reads the ink and hands back letters. This step goes the other way. It takes our text, sets it in pictures of Reiser's own type, and lays the result on the printed line. Where the two differ, the difference shows as color.</p>
+  <p>The type comes from the scan. On 74 pages the program takes each line where kraken, Opus, and our text agree to the letter, finds each letter in the ink, and averages every <i>a</i> into one picture of <i>a</i>. It keeps 180 such pictures: roman, italic, small capitals, and bold. It uses no model and no paid read.</p>
+  <p>On a card the scan is blue and our text is red. Where they lie on each other the line is black. A letter of ours that the ink lacks stands out red, and ink our text lacks stands out blue.</p>
+  <h3>Style</h3>
+  <p>If the letters fit but the print sets the word in a style our text does not record, the word is green and the card names the style. Reiser stresses a phrase by setting its letters apart, as German printers do. Green hides nothing: John rules each one, and a style mark enters our text only after he has checked the page.</p>
+  <h3>How it was tested</h3>
+  <p>On 30 pages the type never learned from, the program planted one error on a line at a time and set the line again. It caught 2,237 of 2,245 wrong letters, every stop put for a comma (1,504), every wrong digit (48), and every dropped letter (2,248). On lines with nothing planted it raised 1.9 false flags a column.</p>
+</div><div class="pics">
+  <figure><a href="img/overlay-type.png"><img src="img/overlay-type.png" alt="A grid of single printed letters, each with its name and a count under it"></a><figcaption class="cap">Part of the type. Under each letter: how many printed letters made its picture.</figcaption></figure>
+  <figure><a href="img/overlay-line.png"><img src="img/overlay-line.png" alt="One printed line three times: the scan, our text in Reiser's type, and the two laid together with the first two words in green"></a><figcaption class="cap">t1 p. 798 L, line 45. Top: the scan. Middle: our text in the type. Bottom: both. The first two words are set apart in the print.</figcaption></figure>
+  <figure style="max-width:300px"><a href="img/overlay-card-phone.png"><img src="img/overlay-card-phone.png" alt="A review card at phone width: a word in green over the scan, the same word in the type, our text, and a line naming the style"></a><figcaption class="cap">A card on a phone. The line under the pictures names the style.</figcaption></figure>
+</div></section>
+
+<section class="step" id="ligatures"><div>
+  <div class="n">Step 17</div><h2>Joined letters a rule decides</h2>
+  <p>VN writes <i>ae</i> and <i>oe</i> as two letters. Reiser prints most of them joined, as &aelig; and &oelig;, but not all: <i>coexistens</i> and <i>aer</i> are two letters each. Two short rules decide which way our page prints a word.</p>
+  <p>A rule is not a reading. So every word in tome 1 that the rules print with &oelig; (71), or keep apart as <i>o e</i> (60) or <i>a e</i> (25), goes before John as a crop of the word with its neighbors. Words Opus read otherwise come first.</p>
+  <p>Building the page turned one up at once: the rule keeps <i>Aethiops</i> as two letters, and all six crops show a joined &AElig;. John rules it, as he rules every row.</p>
+</div><div class="pics">
+  <figure style="max-width:300px"><a href="img/ligature-ae-phone.png"><img src="img/ligature-ae-phone.png" alt="Two rows on a phone: the print's joined capital in Æthiops boxed in red, our page's Aethiops under it"></a><figcaption class="cap">The ink shows a joined &AElig;; our page prints two letters.</figcaption></figure>
+  <figure style="max-width:300px"><a href="img/ligature-oe-phone.png"><img src="img/ligature-oe-phone.png" alt="Two rows on a phone: the printed word proœm boxed in red, our page's reading under it"></a><figcaption class="cap"><i>pro&oelig;m.</i>: o, then the joined &oelig;.</figcaption></figure>
+</div></section>
+
 <section class="step" id="next" style="grid-template-columns:minmax(0,1fr)"><div>
   <h2>Still to do</h2>
   <ul class="todo">
@@ -240,7 +265,7 @@ del{color:var(--red)}ins{color:var(--green);text-decoration:none;font-weight:600
     <li>Decide three questions on the corrections file: quotation-mark style, word division, and the machine verdicts.</li>
     <li>Apply the corrections, and send the file to VN.</li>
   </ul>
-  <p class="cap">Updated 11 December 2026. Each new step is added here with its pictures as it is built.</p>
+  <p class="cap">Updated 18 December 2026. Each new step is added here with its pictures as it is built.</p>
 </div></section>
 
 </div></main>

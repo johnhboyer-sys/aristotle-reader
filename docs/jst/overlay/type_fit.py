@@ -186,11 +186,16 @@ def _try(l: dict, ty: Type, T: np.ndarray, w: int, style: str) -> bool:
     l['k'][i] = [n if n >= 0 else k for n, k in zip(new, l['k'][i])]
     settle(l, T, 3)
     if before - misfit(l, T) > .03 * float((ink ** 2).sum()):
-        for j in i:
-            l['ch'][j] += style if l['ch'][j].isalpha() else ''
+        for j, n in zip(i, new):         # only the letters the type has in this style: `fit` looks each name up again
+            l['ch'][j] += style if n >= 0 else ''
         return True
     l['xi'], l['dy'], l['k'] = was
     return False
+
+
+def letters_in(ch) -> int:
+    """How many letters these sorts print: a joined ffi is three."""
+    return sum(len(c.rstrip(STYLES)) for c in ch if c[0].isalpha())
 
 
 def restyled(l: dict, ty: Type, T: np.ndarray) -> None:
@@ -232,10 +237,10 @@ def restyled(l: dict, ty: Type, T: np.ndarray) -> None:
                 at = slice(max(0, int(l['xi'][i[0]]) - 18), int(l['xi'][i[-1]]) + 19)
                 if min(l['k'][i]) >= 0 and own[EDGE + 8:EDGE + UP + 3, at].sum() >= 1.06 * T[l['k'][i], 8:UP + 3].sum():
                     run.append(w); continue
-            if sum(c.isalpha() for c, v in zip(l['ch'], word) if v in run) >= 8:
+            if letters_in(c for c, v in zip(l['ch'], word) if v in run) >= 8:
                 got |= {v for v in run if _try(l, ty, T, v, BOLD)}
             run = []
-        keep = {w for r in _runs(sorted(got)) if sum(c[0].isalpha() for c, v in zip(l['ch'], word) if v in r) >= 8 for w in r}
+        keep = {w for r in _runs(sorted(got)) if letters_in(c for c, v in zip(l['ch'], word) if v in r) >= 8 for w in r}
         for w in got - keep:
             for j in np.flatnonzero(word == w):
                 l['ch'][j] = l['ch'][j].rstrip(BOLD)

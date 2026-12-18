@@ -108,6 +108,20 @@ def laid_over(own, type_, other, green=None):
     return im
 
 
+def bands(px: list, which: list[int], w: int) -> list[tuple]:
+    """The columns to colour for the words `which`: 14 pixels past each word's first and last letter, and
+    no further than half way to the word beside it.  `px`: each word's first and last letter, in pixels."""
+    out = []
+    for n in which:
+        lo, hi = max(0, px[n][0] - 14), min(w, px[n][1] + 14)
+        if n:
+            lo = max(lo, (px[n - 1][1] + px[n][0]) // 2 + 1)
+        if n + 1 < len(px):
+            hi = min(hi, (px[n][1] + px[n + 1][0]) // 2)
+        out.append((int(lo), int(hi)))
+    return out
+
+
 def pictures(l: dict, here, out: Path, ours: list | None) -> dict:
     """The three pictures of a line, their size, and where each word of our text stands on them."""
     import numpy as np
@@ -128,14 +142,15 @@ def pictures(l: dict, here, out: Path, ours: list | None) -> dict:
     for _ in range(3):
         near = near | np.roll(near, 1, 0) | np.roll(near, -1, 0) | np.roll(near, 1, 1) | np.roll(near, -1, 1)
     own[tf.UP + 20:][~near[tf.UP + 20:]] = 0
-    w, wx, k = a.shape[1], [], 0
+    w, wx, px, k = a.shape[1], [], [], 0
     for word in l["text"].split():
         n = len(tf.split(word, {0} if len(wx) in l.get("loose", ()) else ())[0]); xs = l["xi"][k:k + n] - cut.start; k += n
         wx.append([round(max(0, int(xs.min()) - 14) / w, 4), round(min(w, int(xs.max()) + 14) / w, 4)])
+        px.append((int(xs.min()), int(xs.max())))
     diff = differing(l["text"].split(), scan_styles(l, here), ours, l["sc"])
     green = np.zeros(w)
-    for d in diff:
-        green[int(wx[d["word"]][0] * w):int(wx[d["word"]][1] * w) + 1] = 1
+    for lo, hi in bands(px, [d["word"] for d in diff], w):
+        green[lo:hi + 1] = 1
     for tag, im in (("", laid_over(own, b, a - own, green)), ("-ink", 1 - a), ("-type", 1 - b)):
         Image.fromarray(np.uint8(255 * np.clip(im, 0, 1))).save(out / f"{l['id']}{tag}.png")
     return {"crop": [int(w), int(a.shape[0])], "wx": wx, "styles": diff}
@@ -430,6 +445,22 @@ def selftest() -> None:
     assert ours_for("a x c", "a b c", ["", "bold", "italic"]) == ["", None, "italic"] and ours_for("a", "a", None) is None
     # the page sets spaces inside « » and prints æ and capitals; our text does not
     assert ours_for("« Hæc PRIMA » est", "«haec Prima» est", ["italic", "bold", ""]) == ["", "italic", "bold", "", ""]
+    # a style trial that passes names in the new style only the letters the type has in it (Codex 12-18, 1):
+    # a later fit looks each sort up again, and a name the type lacks is a letter not drawn
+    import numpy as np, type_fit as tf
+    class Ty: idx = {"a": 0, "z": 1, "a" + tf.ITAL: 2}
+    l = {"gap": np.array([False, False]), "ch": ["a", "z"], "k": np.array([0, 1]), "xi": np.array([40, 60]), "dy": np.zeros(2, int), "P": np.ones((40, 100))}
+    real, left = (tf.settle, tf.misfit, tf._own), iter([100., 0.])
+    tf.settle, tf.misfit, tf._own = (lambda *a: None), (lambda *a: next(left)), (lambda l: l["P"])
+    try:
+        assert tf._try(l, Ty, None, 0, tf.ITAL)
+    finally:
+        tf.settle, tf.misfit, tf._own = real
+    assert l["ch"] == ["a" + tf.ITAL, "z"] and list(l["k"]) == [2, 1], (l["ch"], l["k"])
+    assert tf.letters_in(["o", "ffi", "c", "i", "u", "m" + tf.BOLD, ","]) == 8       # a joined ffi is three letters (Codex, 12)
+    # a word's green stops half way to its neighbours (Codex, 6)
+    assert bands([[100, 160], [185, 220]], [0, 1], 300) == [(86, 172), (173, 234)], bands([[100, 160], [185, 220]], [0, 1], 300)
+    assert bands([[100, 160], [300, 330]], [0], 400) == [(86, 174)] and bands([[20, 30]], [0], 40) == [(6, 40)] and bands([], [], 10) == []
     print("selftest ok")
 
 
