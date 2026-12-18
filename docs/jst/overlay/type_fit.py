@@ -175,36 +175,96 @@ def weights(l: dict, ty: Type) -> np.ndarray:
     return out
 
 
-def embolden(l: dict, ty: Type, T: np.ndarray) -> None:
-    """Try each heavy word in bold, and keep it if that explains the ink better."""
-    if not any(s[-1] == BOLD for s in ty.sorts):
-        return
-    word, l['bd'] = np.cumsum(l['gap']), frozenset()
-    styled, own = set(l.get('it', ())) | set(l.get('sc', {})), _own(l)
-    for w in range(int(word[-1]) + 1 if len(word) else 0):
-        i = np.flatnonzero(word == w)
-        new = [ty.idx.get(l['ch'][j] + BOLD, -1) for j in i]
-        if w in styled or max(new) < 0 or min(l['k'][i]) < 0:
+def _try(l: dict, ty: Type, T: np.ndarray, w: int, style: str) -> bool:
+    """Set word w in another style, and leave it so if that explains the ink better."""
+    i = np.flatnonzero(np.cumsum(l['gap']) == w)
+    new = [ty.idx.get(l['ch'][j] + style, -1) for j in i]
+    if max(new) < 0 or min(l['k'][i]) < 0:
+        return False
+    ink = _own(l)[:, max(0, int(l['xi'][i[0]]) - 18):int(l['xi'][i[-1]]) + 19]
+    was, before = (l['xi'].copy(), l['dy'].copy(), l['k'].copy()), misfit(l, T)
+    l['k'][i] = [n if n >= 0 else k for n, k in zip(new, l['k'][i])]
+    settle(l, T, 3)
+    if before - misfit(l, T) > .03 * float((ink ** 2).sum()):
+        for j in i:
+            l['ch'][j] += style if l['ch'][j].isalpha() else ''
+        return True
+    l['xi'], l['dy'], l['k'] = was
+    return False
+
+
+def restyled(l: dict, ty: Type, T: np.ndarray) -> None:
+    """The words the first look at the ink missed, tried against the type.  Italic: a word beside an
+    italic one, or one whose ink its letters leave an eighth of unexplained.  Bold: a run of heavy words of
+    eight letters and more; one short word is heavy by chance (p78: et, in, non, de)."""
+    word = np.cumsum(l['gap'])
+    n = int(word[-1]) + 1 if len(word) else 0
+    it, styles = set(l.get('it', ())), {s[-1] for s in ty.sorts}
+    plain = lambda w: w not in it and w not in l.get('sc', {})
+    for w in [w for w, full in l.get('sc', {}).items() if not full]:      # a full capital first after all?
+        j = int(np.flatnonzero((word == w) & np.array([c[0].isalpha() for c in l['ch']]))[0])
+        big = ty.idx.get(l['ch'][j].rstrip(SMALL), -1)
+        if big < 0 or l['k'][j] < 0:
             continue
-        a, b = int(l['xi'][i[0]]) - 18, int(l['xi'][i[-1]]) + 19
-        ink = own[:, max(0, a):b]
-        if ink[EDGE + 8:EDGE + UP + 3].sum() < 1.06 * T[l['k'][i], 8:UP + 3].sum():
-            continue
+        ink = _own(l)[:, max(0, int(l['xi'][j]) - 20):int(l['xi'][j]) + 21]
         was, before = (l['xi'].copy(), l['dy'].copy(), l['k'].copy()), misfit(l, T)
-        l['k'][i] = [n if n >= 0 else k for n, k in zip(new, l['k'][i])]
-        settle(l, T, 3)
-        if before - misfit(l, T) > .03 * float((ink ** 2).sum()):
-            l['bd'] |= {w}
+        l['k'][j] = big
+        settle(l, T, 6)
+        if before - misfit(l, T) > .1 * float((ink ** 2).sum()):
+            l['ch'][j], l['sc'] = l['ch'][j].rstrip(SMALL), {**l['sc'], w: True}
         else:
             l['xi'], l['dy'], l['k'] = was
-    if l['bd']:
-        l['ch'] = [c + BOLD if w in l['bd'] and c.isalpha() else c for c, w in zip(l['ch'], word)]
+    if ITAL in styles:
+        own = _own(l); left = (own - render(l, T)) ** 2; own = own ** 2
+        def poor(w):
+            i = np.flatnonzero(word == w)
+            at = slice(max(0, int(l['xi'][i[0]]) - 14), int(l['xi'][i[-1]]) + 15)
+            return left[:, at].sum() > .12 * own[:, at].sum()
+        for w in [w for w in range(n) if plain(w) and (w - 1 in it or w + 1 in it or poor(w))]:
+            if _try(l, ty, T, w, ITAL):
+                it.add(w)
+        l['it'] = frozenset(it)
+    if BOLD in styles:
+        own, got, run = _own(l), set(), []
+        for w in range(n + 1):
+            if w < n and plain(w):
+                i = np.flatnonzero(word == w)
+                at = slice(max(0, int(l['xi'][i[0]]) - 18), int(l['xi'][i[-1]]) + 19)
+                if min(l['k'][i]) >= 0 and own[EDGE + 8:EDGE + UP + 3, at].sum() >= 1.06 * T[l['k'][i], 8:UP + 3].sum():
+                    run.append(w); continue
+            if sum(c.isalpha() for c, v in zip(l['ch'], word) if v in run) >= 8:
+                got |= {v for v in run if _try(l, ty, T, v, BOLD)}
+            run = []
+        keep = {w for r in _runs(sorted(got)) if sum(c[0].isalpha() for c, v in zip(l['ch'], word) if v in r) >= 8 for w in r}
+        for w in got - keep:
+            for j in np.flatnonzero(word == w):
+                l['ch'][j] = l['ch'][j].rstrip(BOLD)
+                l['k'][j] = ty.idx.get(l['ch'][j], -1)
+        l['bd'] = frozenset(keep)
+
+
+def _runs(ns: list[int]) -> list[list[int]]:
+    out = []
+    for v in ns:
+        if out and out[-1][-1] == v - 1:
+            out[-1].append(v)
+        else:
+            out.append([v])
+    return out
 
 
 def spaced(l: dict, ty: Type) -> list[int]:
-    """The words set with their letters apart, Reiser's other way to stress a word."""
-    tr, word = tracking(l, ty), np.cumsum(l['gap'])
-    return sorted({int(w) for w, t in zip(word, tr) if t >= 3.5})
+    """The words set with their letters apart, Reiser's other way to stress a word.  In seven columns the
+    words set close stood 2.2 pixels wide at most, those set apart 2.8 and more (2026-12-17)."""
+    word, k = np.cumsum(l['gap']), l['k']
+    far, two = set(), set()
+    for w in range(int(word[-1]) + 1 if len(word) else 0):
+        i = np.flatnonzero(word == w)
+        over = [l['xi'][b] - l['xi'][a] - ty.r[k[a]] - ty.q[k[b]] for a, b in zip(i, i[1:])
+                if min(k[a], k[b]) >= 0 and l['ch'][a][0].isalpha() and l['ch'][b][0].isalpha()]
+        if over and np.median(over) >= 2.5:
+            (far if len(over) > 1 else two).add(w)
+    return sorted(far | {w for w in two if w - 1 in far or w + 1 in far})
 
 
 def small_caps(l: dict) -> dict:
@@ -782,7 +842,7 @@ def set_column(column: list[dict], ty: Type) -> Type:
             for l in column:
                 loosen(l, ty, here.T)
                 if not l.get('held'):
-                    embolden(l, ty, here.T)
+                    restyled(l, ty, here.T)
         if turn == 1 and len(column) >= 10:      # too few lines say little of the inking
             here.T = inked(column, ty)
     return here

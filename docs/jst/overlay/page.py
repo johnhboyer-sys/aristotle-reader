@@ -16,7 +16,7 @@ goes to quick-check-p79-fixes.json, and counts only while the line is marked wro
 The page never marks where the program doubts our text (John, 2026-12-16).  Space held shows the other
 view, so W (or Enter) marks a line wrong here."""
 from __future__ import annotations
-import argparse, collections, difflib, fcntl, functools, json, os, shutil, sys, tempfile, unicodedata
+import argparse, collections, difflib, fcntl, functools, json, os, shutil, subprocess, sys, tempfile, unicodedata
 from pathlib import Path
 
 import columns as C
@@ -43,7 +43,11 @@ def ours_for(text: str, known: str, styles) -> list | None:
     """Our text's style for each word of the page's text; None where our text does not have the word."""
     if styles is None:
         return None
-    a, b, out = known.split(), text.split(), [None] * len(text.split())
+    key = lambda w: "".join(c for c in w.lower().replace("æ", "ae").replace("œ", "oe") if c.isalnum())
+    a, b = [key(w) for w in known.split()], [key(w) for w in text.split()]
+    if len(a) != len(styles):
+        raise ValueError(f"{len(styles)} styles for {len(a)} words: {known}")
+    out = [None if w else "" for w in b]
     for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
         for k in range(m.size):
             out[m.b + k] = styles[m.a + k]
@@ -122,7 +126,7 @@ def pictures(l: dict, here, out: Path, ours: list | None) -> dict:
     near = b > .1                     # below, the heads of the next line, but not where a letter of ours reaches down
     for _ in range(3):
         near = near | np.roll(near, 1, 0) | np.roll(near, -1, 0) | np.roll(near, 1, 1) | np.roll(near, -1, 1)
-    own[tf.UP + 26:][~near[tf.UP + 26:]] = 0
+    own[tf.UP + 20:][~near[tf.UP + 20:]] = 0
     w, wx, k = a.shape[1], [], 0
     for word in l["text"].split():
         n = len(tf.split(word, {0} if len(wx) in l.get("loose", ()) else ())[0]); xs = l["xi"][k:k + n] - cut.start; k += n
@@ -142,13 +146,18 @@ def make(n: int) -> None:
     out = C.OUT / f"p{n}"
     (out / "crops").mkdir(parents=True, exist_ok=True)
     given = {e["id"]: e["text"] for e in q["entries"]}
+    need = {int(i[4:8]) for i in given}
+    if need - {int(i[4:8]) for i in C.places()}:      # to a file of its own: learn.py learns from the shared one
+        C.PLACES = out / "places.jsonl"
+        subprocess.run([sys.executable, str(Path(__file__).with_name("read_places.py")), str(C.PLACES), *map(str, sorted(need))], check=True)
+        C.places.cache_clear()
     cols, done, off, doubts = sorted({(int(i[4:8]), i[9]) for i in given}), {}, [], {}
     for page, side in cols:
         col, lost = C.column(page, side, given)
         here = tf.set_column(col, ty)
         for l in col:
             if l["id"] in given:
-                known = C.texts(page).get(l["id"], "")
+                known = C.status().get(l["id"], {}).get("ours", "")
                 done[l["id"]] = pictures(l, here, out / "crops", ours_for(given[l["id"]], known, our_styles().get(l["id"])))
                 doubts[l["id"]] = [{k: f[k] for k in ("kind", "has", "fits")} | {"by": round(f["by"], 1), "at": f["i"]}
                                    for f in tf.flags(l, tf.score(l, here), count=here.count)]
@@ -416,6 +425,8 @@ def selftest() -> None:
     assert in_words(d) == ["small capitals in the scan: PRIMUM (P full size)", "small capitals in the scan: HIS (all small) · our text has bold",
                            "our text has italic, the scan does not: est"], in_words(d)
     assert ours_for("a x c", "a b c", ["", "bold", "italic"]) == ["", None, "italic"] and ours_for("a", "a", None) is None
+    # the page sets spaces inside « » and prints æ and capitals; our text does not
+    assert ours_for("« Hæc PRIMA » est", "«haec Prima» est", ["italic", "bold", ""]) == ["", "italic", "bold", "", ""]
     print("selftest ok")
 
 

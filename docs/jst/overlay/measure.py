@@ -20,7 +20,9 @@ def plant(text, kind, rng):
     """(text with one error, number of the sort it stands at, what was done) or None."""
     ch = [i for i, c in enumerate(text) if not c.isspace()]
     if kind == "drop":        # of a word of two letters or more, so that the words keep their numbers
-        i = rng.choice([i for i in ch if text[i].isalpha() and (text[i - 1:i].isalpha() or text[i + 1:i + 2].isalpha())]); return text[:i] + text[i + 1:], i, f"{text[i]}->"
+        ok = [i for i in ch if text[i].isalpha() and (text[max(0, i - 1):i].isalpha() or text[i + 1:i + 2].isalpha())]
+        if not ok: return None
+        i = rng.choice(ok); return text[:i] + text[i + 1:], i, f"{text[i]}->"
     if kind == "add":
         i = rng.choice([i for i in ch if text[i].isalpha()]); c = rng.choice("aeiounst"); return text[:i] + c + text[i:], i, f"->{c}"
     if kind in ("one for two", "two for one"):         # the strokes agree, only a dot differs
