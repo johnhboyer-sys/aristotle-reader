@@ -39,6 +39,9 @@ english:
     dir: ross
     books: 10
     marker: number
+    # Ticks placed by rules R1-R6 from the Opus word links (docs/level-columns/bekker-tick-rules.md, apply/gen.py),
+    # laid over the gloss map's offsets for the lines they name (stage1_ross._apply_anchor_phrases).
+    anchors: "ross/anchors.yaml"
   # Third translation: Martin Ostwald (Bobbs-Merrill, 1962; public domain by
   # non-renewal — verified). Unlike Ross, the Ostwald Markdown carries the Bekker
   # apparatus inline (a bare page label per column, a bare line number every 5th
@@ -63,6 +66,11 @@ english:
       dir: "en-peters"
       books: 10
       chapter_marker: number
+      # Real ticks placed by rules R1-R6 from the Opus word links (docs/level-columns/bekker-tick-rules.md,
+      # apply/gen.py); the {column}1 entries cut the columns; unanchored lines keep their interpolated tick.
+      anchors: "en-peters/anchors.yaml"
+      anchor_cuts: true
+      keep_unanchored: true
 
 # Columns where a new book starts mid-column. The English TEI emits a
 # duplicate page milestone at these restarts — except Books II (1103a14)

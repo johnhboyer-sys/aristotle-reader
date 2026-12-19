@@ -46,6 +46,11 @@ english:
     dir: "poet-butcher"
     books: 1
     chapter_marker: part_roman
+    # Real ticks placed by rules R1-R6 from the Opus word links (docs/level-columns/bekker-tick-rules.md,
+    # apply/gen.py); the {column}1 entries cut the columns; unanchored lines keep their interpolated tick.
+    anchors: "poet-butcher/anchors.yaml"
+    anchor_cuts: true
+    keep_unanchored: true
 
 # The TLG edition's line numbering skips these single line numbers (the Greek
 # text is continuous across them — verified); declared so the validator passes.

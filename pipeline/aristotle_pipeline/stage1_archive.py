@@ -14,13 +14,14 @@ from __future__ import annotations
 
 import json
 import re
+import statistics
 from pathlib import Path
 
 import yaml
 
 from . import stage1_perseus
 from .config import BUILD_DIR, SOURCES_DIR, Manifest
-from .stage1_english import add_bekker_gutter, build_alignment
+from .stage1_english import _snap_word, add_bekker_gutter, build_alignment
 from .stage1_common import write_json
 from .stage1_ross import build_chunks, parse_translation
 
@@ -64,10 +65,14 @@ def _resolve_anchors(rel: str, chunks: list[dict]) -> dict[str, list]:
         n = int(line) if line.isdigit() else None
         phrase = e["at"].strip()
         hit = None
-        for i in by_col.get(column, []):
-            off = _find_phrase(chunks[i]["text"], phrase)
-            if off >= 0:
-                hit = (chunks[i]["id"], off)
+        # the whole phrase in any chunk of the column first; a prefix match (in _find_phrase) only after
+        for find in (_find_whole, _find_phrase):
+            for i in by_col.get(column, []):
+                off = find(chunks[i]["text"], phrase)
+                if off >= 0:
+                    hit = (chunks[i]["id"], off)
+                    break
+            if hit:
                 break
         if not hit and n is not None:
             for i in by_col.get(column, []):
@@ -128,6 +133,12 @@ def _pin_across_cut(chunks: list[dict], i: int, phrase: str, n: int) -> int | No
 _BEKKER = re.compile(r"^(\d{1,4}[ab])(\d{1,3})$")
 
 
+def _find_whole(text: str, phrase: str) -> int:
+    """Offset of the whole `phrase` in `text` (whitespace-tolerant, as _find_phrase's first try), or -1."""
+    m = re.search(r"\s+".join(re.escape(w) for w in phrase.split()), text)
+    return m.start() if m else -1
+
+
 def _find_phrase(text: str, phrase: str) -> int:
     """Offset of `phrase` in `text`, falling back to progressively shorter
     word-prefixes when the full phrase isn't found verbatim — e.g. when the
@@ -157,7 +168,7 @@ def _find_phrase(text: str, phrase: str) -> int:
 
 
 def _inject_real_ticks(chunks: dict[str, list[dict]], anchors_rel: str,
-                       label: str) -> None:
+                       label: str, keep_unanchored: bool = False) -> None:
     """Replace each overlay piece's interpolated gutter with REAL Bekker ticks
     located by hand-keyed anchors. `anchors` is a YAML list of
     {bekker: "2a4", at: "verbatim phrase"}; the phrase is found in the piece of
@@ -166,6 +177,7 @@ def _inject_real_ticks(chunks: dict[str, list[dict]], anchors_rel: str,
     _resolve_anchors. Pieces with no anchor render as a single un-numbered row."""
     path = SOURCES_DIR / anchors_rel
     entries = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else []
+    interp = {id(p): p["bekker"] for ps in chunks.values() for p in ps}
     for pieces in chunks.values():           # drop the proportional interpolation
         for p in pieces:
             p["bekker"] = []
@@ -184,12 +196,14 @@ def _inject_real_ticks(chunks: dict[str, list[dict]], anchors_rel: str,
         # picks up both pieces of a mid-column book start (DA's 424b).
         own = [p for sid, ps in chunks.items() if sid.endswith(f":{column}") for p in ps]
         hit = None
-        for p in own:
-            off = _find_phrase(p["text"], phrase)
-            if off >= 0:
-                hit = (p, off)
+        # the whole phrase in any piece of the column first; a prefix match (in _find_phrase) only after
+        for find in (_find_whole, _find_phrase):
+            hit = next(((p, o) for p in own for o in [find(p["text"], phrase)] if o >= 0), None)
+            if hit:
                 break
-        if not hit:
+        if hit:
+            p, off = hit
+        else:
             # The phrase spilled past the proportional column cut. Do NOT drop the
             # tick into another column's piece: pieces carry no column of their
             # own, so the reader would label it with the host column and cite the
@@ -205,6 +219,21 @@ def _inject_real_ticks(chunks: dict[str, list[dict]], anchors_rel: str,
         p["bekker"] = [t for t in p["bekker"] if t["n"] != line]
         p["bekker"].append({"n": line, "offset": off, "real": True})
         p["bekker"].sort(key=lambda t: t["offset"])
+    if keep_unanchored:
+        # `keep_unanchored: true`: a line no anchor names keeps its interpolated tick (as a primary's gutter does),
+        # where it still falls between its column's real ticks in line order
+        for sid, pieces in chunks.items():
+            real = [t for p in pieces for t in p["bekker"]]
+            named = {t["n"] for t in real}
+            for k, p in enumerate(pieces):
+                for t in interp[id(p)]:
+                    if t["n"] in named:
+                        continue
+                    pos = (k, t["offset"])
+                    at = [((j, r["offset"]), r["n"]) for j, q in enumerate(pieces) for r in q["bekker"] if r.get("real")]
+                    if all((n < t["n"]) == (o < pos) for o, n in at):
+                        p["bekker"].append(dict(t, real=False))
+                p["bekker"].sort(key=lambda t: t["offset"])
     if missing:
         print(f"  {label} anchors: {len(missing)}/{len(entries or [])} unresolved: {missing[:10]}")
     else:
@@ -242,9 +271,15 @@ def build_overlay(spine: dict, chapters: list[dict], cfg: dict,
     this work/version; falls back to the hand-keyed anchors.yaml."""
     from .stage1_ross import _load_align_map
     align_map = _load_align_map(work_id, cfg["id"]) if work_id else {}
-    chunks = build_chunks(spine, chapters, _load_prose(cfg), align_map or None)
+    prose = _load_prose(cfg)
+    amap = align_map or None
+    # `anchor_cuts: true`: the anchors file's line-1 entries cut the columns, as for a primary
+    if not align_map and cfg.get("anchors") and cfg.get("anchor_cuts"):
+        amap, _ = _column_starts(cfg["anchors"], prose)
+    chunks = build_chunks(spine, chapters, prose, amap)
     if cfg.get("anchors") and not align_map:
-        _inject_real_ticks(chunks, cfg["anchors"], cfg.get("id", "overlay"))
+        _inject_real_ticks(chunks, cfg["anchors"], cfg.get("id", "overlay"),
+                           keep_unanchored=bool(cfg.get("keep_unanchored")))
     _attach_tables(chunks, cfg)
     return chunks
 
@@ -285,6 +320,68 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str]) -> tuple[dict, l
     if bad:
         raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
     return amap, breaks
+
+
+def _extrapolated_starts(rel: str, prose: dict[tuple[int, int], str], spine: dict,
+                         amap: dict | None) -> dict:
+    """Align-map entries ({"book:chapter": {"anchors": [...]}}, build_chunks' own
+    shape) that cut each column at the word where its line 1 falls, read from
+    the column's own real ticks.
+
+    Without them build_chunks cuts at a proportional estimate snapped to a
+    sentence end, and add_bekker_gutter pins line 1 there: up to several lines
+    from the words the column opens with. Here the anchors file's phrases for
+    the column (those found exactly once in the prose) give real (line, offset)
+    points; line 1 is the first point minus its lines times the column's median
+    chars per line, snapped to a word start.
+
+    Left to the old proportional cut: a column with no line 1 in the spine, one
+    with fewer than two usable ticks (an interpolated work has no anchors at all
+    and never gets here), a column already cut by an explicit `{column}1` entry
+    (`anchor_cuts`), and an estimate that would put another column's tick on the
+    wrong side of the cut. Returns `amap` with the new entries added."""
+    path = SOURCES_DIR / rel
+    out = {k: {"anchors": list(v["anchors"])} for k, v in (amap or {}).items()}
+    if not path.exists():
+        return out
+    entries = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+    firsts = {(s["book"], s["column"]): s["lines"][0]["n"] == 1
+              for s in spine["segments"] if s.get("lines")}
+    # (book, chapter) -> [(column, line, offset)] for each phrase found once
+    located: dict[tuple[int, int], list[tuple[str, int, int]]] = {}
+    for e in entries:
+        m = _BEKKER.match(str(e["bekker"]).strip())
+        if not m or not e.get("at"):
+            continue
+        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
+        hits = [(key, h.start()) for key, text in prose.items()
+                for h in re.finditer(pattern, text)]
+        if len(hits) == 1:
+            located.setdefault(hits[0][0], []).append(
+                (m.group(1), int(m.group(2)), hits[0][1]))
+    for (book, chap), pts in located.items():
+        text = prose[(book, chap)]
+        key = f"{book}:{chap}"
+        for column in {c for c, _, _ in pts if firsts.get((book, c))}:
+            if any(a["citation"] == f"{column}1" for a in out.get(key, {}).get("anchors", [])):
+                continue
+            mine = sorted((n, off) for c, n, off in pts if c == column and n > 1)
+            mine = [p for i, p in enumerate(mine) if i == 0 or p[1] > mine[i - 1][1]]
+            rates = [(b[1] - a[1]) / (b[0] - a[0]) for a, b in zip(mine, mine[1:]) if b[0] > a[0]]
+            if not rates:
+                continue
+            n_a, off_a = mine[0]
+            cut = _snap_word(text, round(off_a - (n_a - 1) * statistics.median(rates)))
+            if not 0 < cut < off_a:
+                continue
+            # another column's tick between the cut and this column's first tick
+            # would end up in the wrong chunk
+            if any(c != column and cut <= off < off_a for c, _, off in pts):
+                continue
+            out.setdefault(key, {"anchors": []})["anchors"].append(
+                {"citation": f"{column}1", "offset": cut, "confidence": "certain",
+                 "cut": False})
+    return out
 
 
 def _load_paragraphs(cfg: dict, prose: dict[tuple[int, int], str]) -> dict[tuple[int, int], list[dict]]:
@@ -328,6 +425,11 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
     # `anchor_cuts: true` (Lin): column breaks come from the anchors file's
     # line-1 entries rather than from the proportional estimate.
     amap, breaks = _column_starts(cfg["anchors"], prose) if cfg.get("anchor_cuts") else (None, [])
+    # Whatever line-1 entries it left, a column with real ticks of its own is cut
+    # where they put its line 1 (needs two; an interpolated column keeps the
+    # proportional cut).
+    if cfg.get("anchors"):
+        amap = _extrapolated_starts(cfg["anchors"], prose, spine, amap)
     pieces = build_chunks(spine, chapters, prose, amap)
     paragraphs = _load_paragraphs(cfg, prose)
     placed = 0

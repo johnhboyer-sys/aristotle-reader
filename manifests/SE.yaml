@@ -49,6 +49,11 @@ english:
     dir: "se-owen"
     books: 1
     chapter_marker: part
+    # Real ticks placed by rules R1-R6 from the Opus word links (docs/level-columns/bekker-tick-rules.md,
+    # apply/gen.py); the {column}1 entries cut the columns; unanchored lines keep their interpolated tick.
+    anchors: "se-owen/anchors.yaml"
+    anchor_cuts: true
+    keep_unanchored: true
 
 books:
   - { n: 1, start: "164a20", end: "184b8" }

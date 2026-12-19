@@ -53,6 +53,7 @@ english:
     # (docs/gloss-aligner-recipe.md): {bekker, at: verbatim Jenkinson phrase},
     # resolved per column → dense gutter, replacing the interpolated estimate.
     anchors: "apr-jenkinson/anchors.yaml"
+    anchor_cuts: true                     # its {column}1 entries place the column breaks (rules R1-R6)
   # Second translation: O. F. Owen (Bohn, 1853), public domain. Curated
   # Wikisource Organon (analytical sidenotes stripped), 2 books of "Part N"
   # chapters = Bekker 46/27. Tier 0 overlay (no anchors).

@@ -1,110 +1,120 @@
-# Handoff: where English Bekker numbers sit, 2026-12-15
+# Handoff: where English Bekker numbers sit, 2026-12-18
 
 **Goal:** every English Bekker tick on the site sits where a reader citing that line would want it ("They matter for
-citation", John, 12-07). This is a data fix across the corpus. The sister track (the scrolling line lock) is in
-`HANDOFF-LEVEL-COLUMNS.md` in this folder.
+citation", John, 12-07). The sister track (the scrolling line lock) is in `HANDOFF-LEVEL-COLUMNS.md`.
 
 ## Where it stands
 
-- **The rules are settled.** John adopted all six by tap on 12-15. They are stated in
-  `docs/level-columns/bekker-tick-rules.md`, with the evidence and where every ruling is stored. Read that file first.
-  In short:
-  - R1: the tick goes at the line start.
-  - R2: no spillover skip.
-  - R3: on a column's first line, use the sentence fraction.
-  - R4: when the opening words are moved later, use the fraction.
-  - R5: a short sentence ending pulled back into the previous line's English moves the tick to the next clause (1–2
-    words) or to the fraction (3–4 words).
-  - R6: when the clause opens with this line's words, the tick goes to the clause start.
-- **Score:** on 132 of John's taps (round 3's 68 Opus-linked cards, plus a pilot of 64 ticks in ten fresh chapters),
-  R1–R6 land within 2 words on 106. The site's current ticks manage 37. On the fresh pilot alone, R1–R4 managed 51 of
-  64.
-- **Committed** on `claude/level-space` (not pushed): `701aecde7a` (rules, rulings, tests, code), `138fd721f9` (R5
-  adopted). The previous version of this handoff, in `138fd721f9`, holds the card-by-card discussion of every line
-  John explained. Read it there when a rule's reason is in doubt.
-- **Nothing is applied yet.** No source, manifest, or pipeline file has changed.
+- **The rules are settled** (John's taps, 12-15): R1–R6 in `docs/level-columns/bekker-tick-rules.md`. Read that first.
+  On 132 of John's taps they land within 2 words on 106; the site's current ticks manage 37. The handoff in
+  `138fd721f9` holds the card-by-card discussion.
+- **Applied, built, and verified for all ten translations; nothing committed.** The branch
+  `claude/level-space` was pushed on 12-18 as a backup (`60012d2a57`). Everything below sits uncommitted in the
+  worktree `.claude/worktrees/level-space`. Commit, PR, and deploy each wait for John's yes.
+
+| Translation | Ticks live → new | Real (anchored) live → new | Lines lost |
+|---|---|---|---|
+| Cat Edghill | 236 → 236 | 236 → 235 | 0 |
+| Int Edghill | 135 → 136 | 60 → 130 | 0 (3 columns out of order on live → 0) |
+| APr Jenkinson | 864 → 868 | 859 → 830 | 0 (2 out of order → 0) |
+| APo Mure | 523 → 524 | 520 → 520 | 99b9, an odd line the old file anchored; 99b10 still shows |
+| Top Owen | 1020 → 1020 | 0 → 993 | 0 |
+| SE Owen | 326 → 326 | 0 → 306 | 0 |
+| Poet Butcher | 236 → 236 | 0 → 224 | 0 |
+| NE Peters | 1327 → 1327 | 0 → 1226 | 0 |
+| NE Ross | 1327 → 1327 | 1322 → 1322 (1,307 now from the rules) | 0 (1 stacked on live → 0) |
+| NE Ostwald | 1327 → 1327 | 1297 → 1297 (113 Book I lines from the rules) | 0 |
+
+  No stacked ticks anywhere. Column 1139a is out of line order in Ross and Ostwald, on live as well; not looked into. Top and SE Pickard (the other slot) also lost nothing; Top Pickard's 4 out-of-order
+  columns on live are now 0. The SE warning "anchors: 1 unresolved: ['164b20']" is in `sr-pickard` and older than
+  this work.
+
+- **Spot-check page, waiting for John's taps:** `2NEMUEC6J1Qargo6JP3YNC` (slug `0b0ffca2-ddf1-426d-8aff-b6a2984e5eb9`,
+  db `spotcheck`). 80 cards, 8 per translation (Ross and Ostwald added 12-18 with the first 64 ids unchanged), all ticks the rules move or add, none John has tapped before.
+  Answer key: `docs/level-columns/apply/spotcheck/key.json`. Read taps with `db_list` on collection `spotcheck`.
+
+## What changed (uncommitted)
+
+- **Tools, `docs/level-columns/apply/`** (run from `pipeline/` with `uv run python -I -W ignore ...`):
+  - `rules.py`: the adopted rules as a plain module (lifted from `rules-pilot/test5*.py`, which run reports on import).
+    It reads the committed anchors through `git show HEAD:` so the ticks John's taps were scored against stay fixed.
+    Self-test `python3 -I rules.py`: 106 of 132, and the overlay cases match the harness 990/302/1218/224 with 0
+    differing. It fails if it scores none.
+  - `gen.py [srcdir...]`: writes `out/<dir>.anchors.yaml` and `out/<dir>.json` (each row's status). It locates each
+    tick in the prose, keeps the longest run that rises in line order, and picks the shortest phrase the pipeline's own
+    pattern finds once. Within a column it ends the phrase before the next column's anchored line 1. Where that cut
+    is only estimated, the phrase's first four words must not occur in the 6,000 characters before it, since the
+    pipeline's prefix fallback could land there. Rows that fail stay on interpolation (primaries) or
+    `keep_unanchored` (overlays).
+  - `verify.py <Work> <srcdir> [slot]`: every entry is a real tick on its phrase in its column, and every column's
+    ticks rise in line order. Exit 1 on any miss. All eight are clean.
+  - `spotcheck.py`: builds the spot-check page from the taylor-page-3 template, then `lookup_spotcheck.py` embeds the
+    tap-to-define data (rules-pilot/lookup.py on this page). Without that step most words show no entry.
+  - A phrase starts where the word does: before an opening bracket or quote, and at "e.g." rather than "g.".
+  - Ostwald: `gen.py` merges the rule phrases for Book I into `bekker_corrections.json`, copied exactly from the text
+    (line breaks included), because `apply_corrections` matches with `str.find`.
+- **Pipeline, `stage1_ross.py`:** `_apply_anchor_phrases` lays `english.secondary.anchors` over the gloss map as
+  `certain` anchors and raises on a phrase not found exactly once (test `test_ross_anchor_phrases.py`).
+- **Pipeline, `stage1_archive.py`:**
+  - Cherry-picked `d444e96b2e` (`_extrapolated_starts`, column cuts from a column's own ticks) with its test.
+    **It reaches every work whose manifest has `anchors:` (48 manifests), not just these eight; its corpus-wide
+    effect is not measured yet.** The full rebuild in CI must be compared with live before merging.
+    `32271c7835` (bulk Cat anchors) was dropped, as planned.
+  - `build_overlay` honours `anchor_cuts` for overlays. New `keep_unanchored` flag: an overlay keeps its interpolated
+    tick for a line no anchor names, where it stays in line order (test `test_overlay_anchor_cuts.py`).
+  - The whole phrase is sought in every piece of a column before any prefix (new `_find_whole`). The old order let a
+    four-word prefix in an earlier piece win: NE Peters 1145b35 landed between lines 10 and 15
+    (test `test_anchor_full_phrase_first.py`).
+  - All 19 test files that touch `stage1_archive` pass (3,348 tests).
+- **Manifests:** `anchor_cuts: true` on the primaries of APo, APr, Cat, Cat-public, Int, and Int-public. Top, SE, and
+  Poet (secondary) and EN (overlay `peters`) gain `anchors:`, `anchor_cuts: true`, and `keep_unanchored: true`.
+- **EN manifest:** `english.secondary.anchors: "ross/anchors.yaml"`.
+- **Sources:** `sources/ross/anchors.yaml` (new) and `sources/ostwald/bekker_corrections.json` (113 Book I entries
+  replaced or added). New `anchors.yaml` for cat-edghill, int-edghill, apr-jenkinson, apo-mure (rewritten), and top-owen,
+  se-owen, en-peters, poet-butcher (new). Each equals `gen.py`'s current output. verify.py passes on all ten (Ostwald 1094a5 shows as a miss only because a
+  footnote mark sits inside its phrase in the built text).
+
+Three departures from a plain reading of the rules, for John to know:
+1. **Chapter-start snap:** a column's line 1 that falls within 3 words of a Greek chapter's start, with no sentence end
+   between, moves to the chapter start, or the column cannot be cut there (APo 93a1, one each in Cat and Top).
+2. **`cut: true`** is written for a column whose spine opens below line 1 (SE 164b20), so the cut still happens.
+3. **`keep_unanchored`** keeps interpolated ticks on overlay lines with no usable phrase (Top 27, SE 19, Poet 12,
+   Peters 109 lines outside the word-link cuts).
 
 ## Next steps
 
-1. **Apply R1–R6** to every tick in the ten Opus-linked translations:
-   - Cat and Int Edghill
-   - APr Jenkinson and APo Mure
-   - Top and SE Owen
-   - NE Peters, Ross, and Ostwald
-   - Poetics Butcher
-
-   The placement code is the test code:
-   - `rules-pilot/test5d.py` `place(c, "trail", 8, 4)` is the full rule set. It runs on the cases from
-     `audit/linestart2/collect.py` + `collect2.py`, with the context captured by `audit/rules3/rules3.py`.
-   - Turn it into one generator that writes each translation's ticks. Don't copy the test harness.
-
-   **Where each translation's ticks live is not yet checked:**
-   - Cat, Int, APr, and APo have `sources/<x>/anchors.yaml` (a phrase per Bekker line).
-   - Top-owen, SE-owen, en-peters, and poet-butcher have only `book-NN.html`.
-   - Ross and Ostwald are in `sources/ross` and `sources/ostwald`.
-   - Earlier proposals, now superseded by the rules: `audit/linestart/proposed-anchors-*.yaml` and
-     `audit/links-other/anchors-*.yaml`.
-   - Keep John's own Taylor hand placements wherever the rules lose to them.
-   - Lines with no word links keep their current tick.
-2. **Spot-check before building:** per translation, a ruling page with a sample of the ticks that move (Right / Wrong +
-   tap, as in `rules-pilot/`). Don't show all of them: there are thousands.
-3. **Branch `claude/column-cuts`** (worktree `.claude/worktrees/column-cuts`, local, not pushed):
-   - Keep `d444e96b2e` (`_extrapolated_starts`: each column is cut where its own ticks put line 1).
-   - `32271c7835` (bulk Cat anchors) is superseded. Redo the Cat anchors by the rules.
-4. **Build per work:** `cd pipeline && uv run python -m aristotle_pipeline all --work Cat --public` (public variant
-   for Cat, EE, Int, Meta, and Pol). The full rebuild and the link gate go to CI. Never run heavy builds in parallel on
-   the Mac.
-5. **PR, then one Codex review at the PR** (Claude writes, Codex reviews). Deploy only on John's yes. Run the leak
-   check: never quote Ackrill, Tredennick, Irwin, or gated Rackham prose, including on ruling pages.
+1. **John's taps on the spot-check page.** A wrong rate well above the pilot's (about 1 in 5) means stop and look.
+2. **On John's yes:** commit, open the PR, let CI run the full rebuild and link gate, compare every work with live
+   (the `_extrapolated_starts` reach), then one Codex review at the PR. Deploy only on his yes; run the leak check.
+3. **Later, separate pass:** the other works now have Opus or Fable word links (`origin/claude/fable-hover-pilot`).
+   They need a case loader and a pilot in fresh chapters (natural philosophy, Metaphysics, Politics/Jowett, Rhetoric)
+   before the rules reach them. Keep gated Rackham (Pol to 2028, EE and AthPol to 2031) off ruling pages; NE Rackham
+   is fine.
 
 ## Open
 
-- **Ethics:** 16 of the 28 remaining misses are in Peters, Ross, and Ostwald, where the translators rearrange freely.
-  No rule tried fixes them.
-- **The other works now have Opus (some Fable) word links** (John, 12-15: a cloud session did "fable and opus for all
-  the works"). Branch `origin/claude/fable-hover-pilot`, `docs/mockups/2026-11-18-word-hover/production/fable/out/`
-  (`<stem>-opus.json`, `<stem>-pK-fable.json`). John, 12-15: the run went through the whole corpus. Fetched 12-15: the branch ends at `fbb1079936` "Opus finished the Problemata; corpus complete" (12-14). Two slots per work (`english`, `ross`). **Rackham:** the repo reckons his Loeb volumes US-copyright for 95 years from publication (`manifests/Pol.yaml`, `EE.yaml`, `docs/ath-pol-plan.md`; the URAA question there is unsettled). NE (1926) is served on the live site; the Politics (1932) is gated until 2028, and EE and AthPol (1935) until 2031. Keep the gated ones off ruling pages and out of site data. The NE Rackham is fine to use: John, 12-15, "if live serves it, i ruled it okay". Cuts and prompts are gitignored; rebuild them with that folder's
-  `prep.py`. Its handoff, `HANDOFF-WORDHOVER.md` on that branch, has the details.
-  - So the rules can now reach these works. That needs:
-    1. A case loader for those outputs, like `collect2.py` for Ostwald.
-    2. A pilot in fresh chapters (natural philosophy, Metaphysics, Politics/Jowett, Rhetoric) before applying, since
-       the rules were set on logic, ethics, and poetics.
-  - These are single-model links (Opus, or Fable for Phys, Cael, GC, Mete, and part of DA). The rules were tested on
-    Opus-alone links (Top, SE, NE Peters and Ross, Poetics) and on Opus∩Codex links (Organon, Ostwald).
-  - Haiku pilots, kept for the record (`docs/level-columns/haiku-pilot/`): on 18 round-3 check cards the live ticks
-    were right 11 times; on 30 Physics disagreements, tick 8, window 15, neither 7.
-- **R5's limits** (8 words, four words) were fitted to the same 132 ticks. The spot-checks in step 2 will show
-  whether they hold.
-- **Tried and dropped:**
-  - Narrowing R3 to flagged lines: neutral overall.
-  - A postpositive (γάρ) fix to R1: no change within 2 words.
-  - The unbroken-run rule: hurts as many ticks as it helps.
-  - The spillover-skip refinement: lost 13 of 14.
-- **Columns:** one Cat column is still flagged after the column-cut fix. Int column starts are not measured.
+- **Ethics:** 16 of the 28 misses on John's taps are in Peters, Ross, and Ostwald. No rule tried fixes them.
+- **R5's limits** were fitted to the same 132 ticks; the spot-check tests them.
+- **Dropped for want of a safe phrase:** Int 5, APr 30, APo 3 rows keep their interpolated tick. Making the
+  pipeline's prefix fallback accept only a match that runs to a piece's end would recover them, but it changes how
+  every work's anchors resolve; not done.
+- **Tried and dropped earlier:** narrowing R3 to flagged lines; a postpositive fix to R1; the unbroken-run rule; the
+  spillover-skip refinement.
 
 ## Data and tools
 
-- **Word links:** the word-hover worktree `.claude/worktrees/word-hover-i3`
-  (`production/organon/merged/<col>-<trans>.json` and the topse, ethics, and poetics `out/` folders); cuts in
-  `~/Developer/word-hover-cuts/`. The scripts do not run from this repo alone.
-- **Note on `ls.py`:** it calls `os.chdir` into `audit/` on import, so use absolute paths after importing it.
-- **Tick inventory:** `audit/inventory-and-column-starts.md` has 62 work × translation rows, with how each
-  translation's ticks were placed.
-- **Pipeline points:** `stage1_ross.py:build_chunks` and `_snap`; `stage1_archive.py` (`anchor_cuts`,
-  `_column_starts`, `_extrapolated_starts`); `stage1_english.py:add_bekker_gutter`.
-- **Ruling pages** (all private to John; each page's db keeps every tap, including taps on cards taken off the page):
-  - Round 3: `JzhkzJXSwSL8WUpZumETPr` (db `round3`).
-  - Rules 1–4: `WKJaZdRLk6gNMHPtrB2ax1` (db `rules`).
-  - Pilot: `Q1vCbodfwM2SVGFDKSAZqE` (db `rulespilot`; it now shows only Cat-14b10).
-  - Rules 5–6: `Aafq7KGdxtZHFLeZC4F5Pc` (db `rules2`).
-  - Haiku pilots: `AZpk1kNAXp19JWRKKVrXfA` and `3q4eLxAJ84nz8TVcFKGeGd`.
-- **Uncommitted in `docs/level-columns/`:** generated audit output (`audit/out`, `links-other/out`) and older drafts
-  (`briefs/`, `carets-shots/`, `eval-page/`, `marker-page/`, `taylor-page-2/`, and taylor-page-3's `index.v1–v3`).
+- Word links: worktree `.claude/worktrees/word-hover-i3`; cuts in `~/Developer/word-hover-cuts/`.
+- `audit/linestart/ls.py` chdirs on import: use absolute paths after importing it.
+- Builds: `cd pipeline && uv run python -m aristotle_pipeline all --work X` (`--public` for Cat and Int). One at a
+  time on the Mac. A pre-change copy of APo's dist was in the session scratchpad only.
+- Ruling pages (private, each db keeps every tap): round 3 `JzhkzJXSwSL8WUpZumETPr` (`round3`), rules 1–4
+  `WKJaZdRLk6gNMHPtrB2ax1` (`rules`), pilot `Q1vCbodfwM2SVGFDKSAZqE` (`rulespilot`), rules 5–6
+  `Aafq7KGdxtZHFLeZC4F5Pc` (`rules2`), spot-check `2NEMUEC6J1Qargo6JP3YNC` (`spotcheck`), Haiku pilots
+  `AZpk1kNAXp19JWRKKVrXfA` and `3q4eLxAJ84nz8TVcFKGeGd`.
 
 ## Rules that bind this track
 
 - No commit, push, or deploy without John's explicit yes.
-- Rulings come from his taps in an artifact, with no typing and no window switching. Chat is discussion. When he
-  explains a card in chat, log it, and let the tap rule.
+- Rulings come from his taps in an artifact; chat is discussion.
 - Greek claims need a source (site analyses, LSJ), not memory.
 - Pass `model:` on every agent and put the model in its label. Opus runs at effort high.

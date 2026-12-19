@@ -44,10 +44,11 @@ english:
     dir: "apo-mure"
     books: 2
     chapter_marker: part
-    # Real per-line Bekker ticks for Mure, from the gloss/verifier aligner
-    # (docs/gloss-aligner-recipe.md): {bekker, at: verbatim Mure phrase},
-    # resolved per column → dense gutter, replacing the interpolated estimate.
+    # Real per-line Bekker ticks for Mure, placed by rules R1-R6 from the Opus
+    # word links (docs/level-columns/bekker-tick-rules.md, apply/gen.py):
+    # {bekker, at: verbatim Mure phrase}, resolved per column → dense gutter.
     anchors: "apo-mure/anchors.yaml"
+    anchor_cuts: true                     # its {column}1 entries place the column breaks
   # Second translation: E. S. Bouchier (Blackwell, 1901), public domain. From the
   # curated Wikisource transcription (per-chapter pages; editorial chapter
   # "arguments" stripped, only the translation body kept), 2 books of "Part N"

@@ -52,6 +52,7 @@ english:
     books: 1
     chapter_marker: part
     anchors: "int-edghill/anchors.yaml"
+    anchor_cuts: true                     # its {column}1 entries place the column breaks (rules R1-R6)
   secondary:
     id: taylor
     name: "Thomas Taylor (1812)"

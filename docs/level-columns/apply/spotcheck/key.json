@@ -1,0 +1,642 @@
+{
+ "Cat-Edghill-3b5": {
+  "label": "Cat/Edghill",
+  "bekker": "3b5",
+  "rule": "R1",
+  "pos": 2146,
+  "live": 2151,
+  "status": "moved"
+ },
+ "Cat-Edghill-5a20": {
+  "label": "Cat/Edghill",
+  "bekker": "5a20",
+  "rule": "R1",
+  "pos": 3738,
+  "live": 3748,
+  "status": "moved"
+ },
+ "Cat-Edghill-6a15": {
+  "label": "Cat/Edghill",
+  "bekker": "6a15",
+  "rule": "R4",
+  "pos": 4731,
+  "live": 4744,
+  "status": "moved"
+ },
+ "Cat-Edghill-7a25": {
+  "label": "Cat/Edghill",
+  "bekker": "7a25",
+  "rule": "R6",
+  "pos": 5897,
+  "live": 5905,
+  "status": "moved"
+ },
+ "Cat-Edghill-8a35": {
+  "label": "Cat/Edghill",
+  "bekker": "8a35",
+  "rule": "R4",
+  "pos": 7115,
+  "live": 7124,
+  "status": "moved"
+ },
+ "Cat-Edghill-9b20": {
+  "label": "Cat/Edghill",
+  "bekker": "9b20",
+  "rule": "R6",
+  "pos": 8352,
+  "live": 8355,
+  "status": "moved"
+ },
+ "Cat-Edghill-12b25": {
+  "label": "Cat/Edghill",
+  "bekker": "12b25",
+  "rule": "R1",
+  "pos": 11267,
+  "live": 11271,
+  "status": "moved"
+ },
+ "Cat-Edghill-14a25": {
+  "label": "Cat/Edghill",
+  "bekker": "14a25",
+  "rule": "R1",
+  "pos": 12859,
+  "live": 12863,
+  "status": "moved"
+ },
+ "Int-Edghill-17b25": {
+  "label": "Int/Edghill",
+  "bekker": "17b25",
+  "rule": "R1",
+  "pos": 1772,
+  "live": null,
+  "status": "new"
+ },
+ "Int-Edghill-18b15": {
+  "label": "Int/Edghill",
+  "bekker": "18b15",
+  "rule": "R1",
+  "pos": 2966,
+  "live": null,
+  "status": "new"
+ },
+ "Int-Edghill-19a10": {
+  "label": "Int/Edghill",
+  "bekker": "19a10",
+  "rule": "R1",
+  "pos": 3493,
+  "live": null,
+  "status": "new"
+ },
+ "Int-Edghill-20a35": {
+  "label": "Int/Edghill",
+  "bekker": "20a35",
+  "rule": "R1",
+  "pos": 5029,
+  "live": 5019,
+  "status": "moved"
+ },
+ "Int-Edghill-20b15": {
+  "label": "Int/Edghill",
+  "bekker": "20b15",
+  "rule": "R5",
+  "pos": 5305,
+  "live": null,
+  "status": "new"
+ },
+ "Int-Edghill-20b30": {
+  "label": "Int/Edghill",
+  "bekker": "20b30",
+  "rule": "R1",
+  "pos": 5543,
+  "live": null,
+  "status": "new"
+ },
+ "Int-Edghill-22a15": {
+  "label": "Int/Edghill",
+  "bekker": "22a15",
+  "rule": "R6",
+  "pos": 7178,
+  "live": null,
+  "status": "new"
+ },
+ "Int-Edghill-24a1": {
+  "label": "Int/Edghill",
+  "bekker": "24a1",
+  "rule": "R3",
+  "pos": 9621,
+  "live": 9600,
+  "status": "moved"
+ },
+ "APr-Jenkinson-24b20": {
+  "label": "APr/Jenkinson",
+  "bekker": "24b20",
+  "rule": "R1",
+  "pos": 420,
+  "live": 417,
+  "status": "moved"
+ },
+ "APr-Jenkinson-27b1": {
+  "label": "APr/Jenkinson",
+  "bekker": "27b1",
+  "rule": "R3",
+  "pos": 3098,
+  "live": null,
+  "status": "new"
+ },
+ "APr-Jenkinson-36b40": {
+  "label": "APr/Jenkinson",
+  "bekker": "36b40",
+  "rule": "R1",
+  "pos": 12504,
+  "live": 12500,
+  "status": "moved"
+ },
+ "APr-Jenkinson-42b1": {
+  "label": "APr/Jenkinson",
+  "bekker": "42b1",
+  "rule": "R3",
+  "pos": 17818,
+  "live": null,
+  "status": "new"
+ },
+ "APr-Jenkinson-55b10": {
+  "label": "APr/Jenkinson",
+  "bekker": "55b10",
+  "rule": "R1",
+  "pos": 2765,
+  "live": 2825,
+  "status": "moved"
+ },
+ "APr-Jenkinson-60a1": {
+  "label": "APr/Jenkinson",
+  "bekker": "60a1",
+  "rule": "R3",
+  "pos": 7396,
+  "live": null,
+  "status": "new"
+ },
+ "APr-Jenkinson-60b25": {
+  "label": "APr/Jenkinson",
+  "bekker": "60b25",
+  "rule": "R1",
+  "pos": 8308,
+  "live": 8311,
+  "status": "moved"
+ },
+ "APr-Jenkinson-69a1": {
+  "label": "APr/Jenkinson",
+  "bekker": "69a1",
+  "rule": "R3",
+  "pos": 17260,
+  "live": null,
+  "status": "new"
+ },
+ "APo-Mure-75b1": {
+  "label": "APo/Mure",
+  "bekker": "75b1",
+  "rule": "R3",
+  "pos": 5405,
+  "live": null,
+  "status": "new"
+ },
+ "APo-Mure-78a10": {
+  "label": "APo/Mure",
+  "bekker": "78a10",
+  "rule": "R1",
+  "pos": 8443,
+  "live": 8437,
+  "status": "moved"
+ },
+ "APo-Mure-78b30": {
+  "label": "APo/Mure",
+  "bekker": "78b30",
+  "rule": "R1",
+  "pos": 9209,
+  "live": 9214,
+  "status": "moved"
+ },
+ "APo-Mure-84b30": {
+  "label": "APo/Mure",
+  "bekker": "84b30",
+  "rule": "R1",
+  "pos": 15635,
+  "live": 15629,
+  "status": "moved"
+ },
+ "APo-Mure-90a25": {
+  "label": "APo/Mure",
+  "bekker": "90a25",
+  "rule": "R5",
+  "pos": 812,
+  "live": 800,
+  "status": "moved"
+ },
+ "APo-Mure-96a1": {
+  "label": "APo/Mure",
+  "bekker": "96a1",
+  "rule": "R3",
+  "pos": 7299,
+  "live": null,
+  "status": "new"
+ },
+ "APo-Mure-97a20": {
+  "label": "APo/Mure",
+  "bekker": "97a20",
+  "rule": "R1",
+  "pos": 8664,
+  "live": 8660,
+  "status": "moved"
+ },
+ "APo-Mure-98a25": {
+  "label": "APo/Mure",
+  "bekker": "98a25",
+  "rule": "R1",
+  "pos": 9824,
+  "live": 9829,
+  "status": "moved"
+ },
+ "Top-Owen-104a25": {
+  "label": "Top/Owen",
+  "bekker": "104a25",
+  "rule": "R1",
+  "pos": 293,
+  "live": 297,
+  "status": "moved"
+ },
+ "Top-Owen-135b35": {
+  "label": "Top/Owen",
+  "bekker": "135b35",
+  "rule": "R1",
+  "pos": 352,
+  "live": 376,
+  "status": "moved"
+ },
+ "Top-Owen-147a15": {
+  "label": "Top/Owen",
+  "bekker": "147a15",
+  "rule": "R1",
+  "pos": 47,
+  "live": 43,
+  "status": "moved"
+ },
+ "Top-Owen-153a25": {
+  "label": "Top/Owen",
+  "bekker": "153a25",
+  "rule": "R1",
+  "pos": 241,
+  "live": 249,
+  "status": "moved"
+ },
+ "Top-Owen-155b35": {
+  "label": "Top/Owen",
+  "bekker": "155b35",
+  "rule": "R1",
+  "pos": 387,
+  "live": 411,
+  "status": "moved"
+ },
+ "Top-Owen-159a15": {
+  "label": "Top/Owen",
+  "bekker": "159a15",
+  "rule": "R1",
+  "pos": 6,
+  "live": 0,
+  "status": "moved"
+ },
+ "Top-Owen-162a5": {
+  "label": "Top/Owen",
+  "bekker": "162a5",
+  "rule": "R1",
+  "pos": 826,
+  "live": 864,
+  "status": "moved"
+ },
+ "Top-Owen-163b20": {
+  "label": "Top/Owen",
+  "bekker": "163b20",
+  "rule": "R1",
+  "pos": 333,
+  "live": 337,
+  "status": "moved"
+ },
+ "SE-Owen-165b20": {
+  "label": "SE/Owen",
+  "bekker": "165b20",
+  "rule": "R1",
+  "pos": 87,
+  "live": 101,
+  "status": "moved"
+ },
+ "SE-Owen-167b30": {
+  "label": "SE/Owen",
+  "bekker": "167b30",
+  "rule": "R1",
+  "pos": 1149,
+  "live": 1158,
+  "status": "moved"
+ },
+ "SE-Owen-168b30": {
+  "label": "SE/Owen",
+  "bekker": "168b30",
+  "rule": "R1",
+  "pos": 654,
+  "live": 677,
+  "status": "moved"
+ },
+ "SE-Owen-169a5": {
+  "label": "SE/Owen",
+  "bekker": "169a5",
+  "rule": "R1",
+  "pos": 867,
+  "live": 858,
+  "status": "moved"
+ },
+ "SE-Owen-171a20": {
+  "label": "SE/Owen",
+  "bekker": "171a20",
+  "rule": "R1",
+  "pos": 634,
+  "live": 651,
+  "status": "moved"
+ },
+ "SE-Owen-174b10": {
+  "label": "SE/Owen",
+  "bekker": "174b10",
+  "rule": "R1",
+  "pos": 425,
+  "live": 434,
+  "status": "moved"
+ },
+ "SE-Owen-178b20": {
+  "label": "SE/Owen",
+  "bekker": "178b20",
+  "rule": "R1",
+  "pos": 849,
+  "live": 865,
+  "status": "moved"
+ },
+ "SE-Owen-180a1": {
+  "label": "SE/Owen",
+  "bekker": "180a1",
+  "rule": "R3",
+  "pos": 735,
+  "live": 712,
+  "status": "moved"
+ },
+ "NE-Peters-1096b30": {
+  "label": "NE/Peters",
+  "bekker": "1096b30",
+  "rule": "R1",
+  "pos": 915,
+  "live": 923,
+  "status": "moved"
+ },
+ "NE-Peters-1098a10": {
+  "label": "NE/Peters",
+  "bekker": "1098a10",
+  "rule": "R1",
+  "pos": 969,
+  "live": 983,
+  "status": "moved"
+ },
+ "NE-Peters-1102b15": {
+  "label": "NE/Peters",
+  "bekker": "1102b15",
+  "rule": "R1",
+  "pos": 632,
+  "live": 641,
+  "status": "moved"
+ },
+ "NE-Peters-1116b20": {
+  "label": "NE/Peters",
+  "bekker": "1116b20",
+  "rule": "R1",
+  "pos": 507,
+  "live": 565,
+  "status": "moved"
+ },
+ "NE-Peters-1123a1": {
+  "label": "NE/Peters",
+  "bekker": "1123a1",
+  "rule": "R3",
+  "pos": 809,
+  "live": 770,
+  "status": "moved"
+ },
+ "NE-Peters-1156b25": {
+  "label": "NE/Peters",
+  "bekker": "1156b25",
+  "rule": "R1",
+  "pos": 845,
+  "live": 886,
+  "status": "moved"
+ },
+ "NE-Peters-1162b20": {
+  "label": "NE/Peters",
+  "bekker": "1162b20",
+  "rule": "R1",
+  "pos": 340,
+  "live": 378,
+  "status": "moved"
+ },
+ "NE-Peters-1175b5": {
+  "label": "NE/Peters",
+  "bekker": "1175b5",
+  "rule": "R1",
+  "pos": 297,
+  "live": 308,
+  "status": "moved"
+ },
+ "Poet-Butcher-1447b20": {
+  "label": "Poet/Butcher",
+  "bekker": "1447b20",
+  "rule": "R1",
+  "pos": 415,
+  "live": 429,
+  "status": "moved"
+ },
+ "Poet-Butcher-1448b5": {
+  "label": "Poet/Butcher",
+  "bekker": "1448b5",
+  "rule": "R1",
+  "pos": 8,
+  "live": 13,
+  "status": "moved"
+ },
+ "Poet-Butcher-1450b1": {
+  "label": "Poet/Butcher",
+  "bekker": "1450b1",
+  "rule": "R3",
+  "pos": 671,
+  "live": 693,
+  "status": "moved"
+ },
+ "Poet-Butcher-1452b1": {
+  "label": "Poet/Butcher",
+  "bekker": "1452b1",
+  "rule": "R3",
+  "pos": 204,
+  "live": 194,
+  "status": "moved"
+ },
+ "Poet-Butcher-1452b30": {
+  "label": "Poet/Butcher",
+  "bekker": "1452b30",
+  "rule": "R1",
+  "pos": 0,
+  "live": 26,
+  "status": "moved"
+ },
+ "Poet-Butcher-1457a25": {
+  "label": "Poet/Butcher",
+  "bekker": "1457a25",
+  "rule": "R1",
+  "pos": 478,
+  "live": 503,
+  "status": "moved"
+ },
+ "Poet-Butcher-1458a25": {
+  "label": "Poet/Butcher",
+  "bekker": "1458a25",
+  "rule": "R1",
+  "pos": 89,
+  "live": 96,
+  "status": "moved"
+ },
+ "Poet-Butcher-1459b20": {
+  "label": "Poet/Butcher",
+  "bekker": "1459b20",
+  "rule": "R5",
+  "pos": 155,
+  "live": 183,
+  "status": "moved"
+ },
+ "NE-Ross-1135b1": {
+  "label": "NE/Ross",
+  "bekker": "1135b1",
+  "rule": "R3",
+  "pos": 287,
+  "live": 284,
+  "status": "moved"
+ },
+ "NE-Ross-1155a35": {
+  "label": "NE/Ross",
+  "bekker": "1155a35",
+  "rule": "R1",
+  "pos": 395,
+  "live": 401,
+  "status": "moved"
+ },
+ "NE-Ross-1157b15": {
+  "label": "NE/Ross",
+  "bekker": "1157b15",
+  "rule": "R1",
+  "pos": 119,
+  "live": 116,
+  "status": "moved"
+ },
+ "NE-Ross-1159a15": {
+  "label": "NE/Ross",
+  "bekker": "1159a15",
+  "rule": "R1",
+  "pos": 23,
+  "live": 26,
+  "status": "moved"
+ },
+ "NE-Ross-1162b15": {
+  "label": "NE/Ross",
+  "bekker": "1162b15",
+  "rule": "R1",
+  "pos": 261,
+  "live": 274,
+  "status": "moved"
+ },
+ "NE-Ross-1162b30": {
+  "label": "NE/Ross",
+  "bekker": "1162b30",
+  "rule": "R1",
+  "pos": 479,
+  "live": 476,
+  "status": "moved"
+ },
+ "NE-Ross-1172a35": {
+  "label": "NE/Ross",
+  "bekker": "1172a35",
+  "rule": "R1",
+  "pos": 217,
+  "live": 224,
+  "status": "moved"
+ },
+ "NE-Ross-1172b5": {
+  "label": "NE/Ross",
+  "bekker": "1172b5",
+  "rule": "R1",
+  "pos": 294,
+  "live": 303,
+  "status": "moved"
+ },
+ "NE-Ostwald-1096a15": {
+  "label": "NE/Ostwald",
+  "bekker": "1096a15",
+  "rule": "R1",
+  "pos": 40,
+  "live": 53,
+  "status": "moved"
+ },
+ "NE-Ostwald-1096a20": {
+  "label": "NE/Ostwald",
+  "bekker": "1096a20",
+  "rule": "R1",
+  "pos": 131,
+  "live": 125,
+  "status": "moved"
+ },
+ "NE-Ostwald-1097b25": {
+  "label": "NE/Ostwald",
+  "bekker": "1097b25",
+  "rule": "R1",
+  "pos": 708,
+  "live": 717,
+  "status": "moved"
+ },
+ "NE-Ostwald-1098a5": {
+  "label": "NE/Ostwald",
+  "bekker": "1098a5",
+  "rule": "R1",
+  "pos": 932,
+  "live": 940,
+  "status": "moved"
+ },
+ "NE-Ostwald-1098a15": {
+  "label": "NE/Ostwald",
+  "bekker": "1098a15",
+  "rule": "R1",
+  "pos": 1176,
+  "live": 1195,
+  "status": "moved"
+ },
+ "NE-Ostwald-1098b15": {
+  "label": "NE/Ostwald",
+  "bekker": "1098b15",
+  "rule": "R1",
+  "pos": 98,
+  "live": 111,
+  "status": "moved"
+ },
+ "NE-Ostwald-1099a20": {
+  "label": "NE/Ostwald",
+  "bekker": "1099a20",
+  "rule": "R1",
+  "pos": 673,
+  "live": 663,
+  "status": "moved"
+ },
+ "NE-Ostwald-1099a25": {
+  "label": "NE/Ostwald",
+  "bekker": "1099a25",
+  "rule": "R1",
+  "pos": 741,
+  "live": 747,
+  "status": "moved"
+ }
+}

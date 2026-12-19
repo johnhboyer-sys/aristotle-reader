@@ -19,6 +19,8 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
+import yaml
+
 from .config import BUILD_DIR, SOURCES_DIR
 from .stage1_common import join_paragraph_parts, write_json
 
@@ -478,6 +480,35 @@ def _load_align_map(work_id: str, version_id: str) -> dict:
     return {}
 
 
+def _apply_anchor_phrases(align_map: dict, anchors_rel: str,
+                          prose: dict[tuple[int, int], str]) -> dict:
+    """A copy of `align_map` with each line in sources/<anchors_rel> moved to its
+    phrase, as a `certain` anchor (added where the map has none). The phrases are
+    the rule placements (docs/level-columns/bekker-tick-rules.md); the map's
+    other lines stay as the gloss aligner left them. A phrase that is not found
+    exactly once in the prose raises: a stale file must not pass as applied."""
+    out = {k: {**v, "anchors": [dict(a) for a in v.get("anchors", [])]}
+           for k, v in align_map.items()}
+    entries = yaml.safe_load((SOURCES_DIR / anchors_rel).read_text(encoding="utf-8")) or []
+    bad = []
+    for e in entries:
+        cit, phrase = str(e["bekker"]).strip(), str(e["at"])
+        pattern = r"\s+".join(re.escape(w) for w in phrase.split())
+        hits = [(k, m.start()) for k, text in prose.items() for m in re.finditer(pattern, text)]
+        if len(hits) != 1:
+            bad.append(f"{cit} ({len(hits)} matches)")
+            continue
+        (book, chap), off = hits[0]
+        rec = out.setdefault(f"{book}:{chap}", {"anchors": []})
+        rec["anchors"] = [a for a in rec["anchors"] if a["citation"] != cit]
+        rec["anchors"].append({"citation": cit, "offset": off, "confidence": "certain",
+                               **({"cut": True} if e.get("cut") is True else {})})
+        rec["anchors"].sort(key=lambda a: a["offset"])
+    if bad:
+        raise ValueError(f"{anchors_rel}: phrases not found exactly once: {', '.join(bad)}")
+    return out
+
+
 def _real_ticks(piece: str, lns: list[int], column: str,
                 anchors: dict[str, dict], piece_start: int) -> list[dict]:
     """Bekker ticks for a translation piece, upgrading the column-start (line 1)
@@ -606,6 +637,9 @@ def run(manifest, spine: dict, english: dict) -> Path:
 
     version_id, prose = default_target(manifest.work_id)
     align_map = _load_align_map(manifest.work_id, version_id)
+    cfg = (manifest.data.get("english") or {}).get("secondary") or {}
+    if cfg.get("anchors"):
+        align_map = _apply_anchor_phrases(align_map, cfg["anchors"], prose)
     chunks = build_chunks(spine, english.get("chapters", []), prose, align_map)
     out_dir = BUILD_DIR / "stage1"
     out_dir.mkdir(parents=True, exist_ok=True)

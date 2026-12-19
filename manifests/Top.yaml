@@ -50,6 +50,11 @@ english:
     dir: "top-owen"
     books: 8
     chapter_marker: part
+    # Real ticks placed by rules R1-R6 from the Opus word links (docs/level-columns/bekker-tick-rules.md,
+    # apply/gen.py); the {column}1 entries cut the columns; unanchored lines keep their interpolated tick.
+    anchors: "top-owen/anchors.yaml"
+    anchor_cuts: true
+    keep_unanchored: true
 
 # Line numbers the OCT skips at the mid-column book boundaries (the Greek is
 # continuous across them — verified against the export), declared so the
