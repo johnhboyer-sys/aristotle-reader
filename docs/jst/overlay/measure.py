@@ -50,9 +50,40 @@ def fresh(F, base):
 
 
 def reset(l, text, here):
-    """The line set afresh with another text, the column's inking kept."""
+    """The line set afresh with another text, the column's inking kept.  The style trials run again on
+    this text, from the styles the first look at the ink gave (`first`, kept by set_column): a planted
+    error must pass through them as a real one would (Codex, 2026-12-18)."""
+    if "first" in l:
+        l["it"], l["sc"], l["bd"] = l["first"][0], dict(l["first"][1]), l["first"][2]
     tf.set_text(l, text); tf.place(l, here.idx, here.off)
     tf.fit(l, here.T, here.r, here.q, here.idx, (("guess", 2), ("chain", 2)))
+    if "first" in l:
+        tf.restyled(l, here, here.T)
+        tf.fit(l, here.T, here.r, here.q, here.idx)
+
+
+def styles(l):
+    return l.get("it"), l.get("sc"), l.get("bd")
+
+
+def selftest():
+    """reset must start the trials from the first look's styles, not from what a trial on the true text left."""
+    real, seen = (tf.set_text, tf.place, tf.fit, tf.restyled), []
+    tf.set_text = tf.place = tf.fit = lambda *a, **k: None
+    tf.restyled = lambda l, ty, T: seen.append(styles(l))
+    try:
+        l = {"it": frozenset({0}), "sc": {1: True}, "bd": frozenset({2}), "first": (frozenset(), {1: False}, frozenset())}
+        class Here: idx = off = T = r = q = None
+        reset(l, "a b c", Here)
+        assert seen == [(frozenset(), {1: False}, frozenset())], seen
+        l["sc"][1] = True
+        assert l["first"][1] == {1: False}, "a trial's change reached the kept styles"
+        seen.clear(); held = {"it": frozenset({0})}
+        reset(held, "a", Here)
+        assert seen == [] and held == {"it": frozenset({0})}, "a line with no kept styles went through the trials"
+    finally:
+        tf.set_text, tf.place, tf.fit, tf.restyled = real
+    print("selftest ok")
 
 
 def vn_back(text, vn, right):
@@ -81,6 +112,7 @@ def main():
     hit, tried, miss = collections.Counter(), collections.Counter(), collections.defaultdict(list)
     alarms, lines, cols, gross, unused, kindc = 0, 0, 0, collections.Counter(), [], collections.Counter()
     vn_hit, vn_miss, worn = [], [], collections.Counter()
+    turned = collections.Counter()      # plants that left the line's styles other than the true text's: tried, caught
     seen, skipped, lost = set(json.loads((C.OUT / "learned.json").read_text())), 0, []
     pages = pick.test_pages(n)
     if not seen or seen & set(pages):
@@ -98,7 +130,7 @@ def main():
                 if l["use"]:
                     worn.update(f"{f['has']}→{f['fits']}" for f in tf.flags(l, tf.score(l, here), count=here.count) if f["kind"] == "worn")
                     F = flags(l, here); lines += 1; alarms += len(F); kindc.update(f["kind"] for f in F)
-                    reset(l, text, here); own = flags(l, here)
+                    reset(l, text, here); own = flags(l, here); true = styles(l)
                     if show:
                         for f in F:
                             i = f["i"]; s = l["ch"]
@@ -108,8 +140,12 @@ def main():
                         if not g: continue
                         reset(l, g[0], here)
                         j = changed(text, g[0], l.get("loose", ())); x = [l["xi"][k] for k in j]; tried[kind] += 1
-                        if any(min(abs(f["x"] - v) for v in x) <= NEAR for f in fresh(flags(l, here), own)): hit[kind] += 1
+                        ok = any(min(abs(f["x"] - v) for v in x) <= NEAR for f in fresh(flags(l, here), own))
+                        if ok: hit[kind] += 1
                         else: miss[kind].append(g[2])
+                        if styles(l) != true:
+                            turned["tried"] += 1; turned["caught"] += ok
+                            if not ok: print(f"  style turned, not caught: {l['id']} {kind} {g[2]}", flush=True)
                     reset(l, was, here)
                 if l["id"] in fix:
                     t = vn_back(text, *fix[l["id"]])
@@ -127,9 +163,10 @@ def main():
     print(f"all lines, agreed or not: {sum(gross.values()) / max(1, cols):.1f} flags a column")
     for k in kinds:
         print(f"planted {k:11} caught {hit[k]} of {tried[k]}   missed: {collections.Counter(miss[k]).most_common(8)}")
+    print(f"plants that changed what the style trials found: {turned['tried']}, caught {turned['caught']}")
     print(f"VN's wrong words set back: caught {len(vn_hit)} of {len(vn_hit) + len(vn_miss)}; missed {vn_miss}")
     print(f"not usable (word split over the line end, or not found once): {len(unused)}")
 
 
 if __name__ == "__main__":
-    main()
+    selftest() if sys.argv[1:] == ["--selftest"] else main()

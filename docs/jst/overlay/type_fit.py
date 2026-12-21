@@ -847,6 +847,7 @@ def set_column(column: list[dict], ty: Type) -> Type:
             for l in column:
                 loosen(l, ty, here.T)
                 if not l.get('held'):
+                    l['first'] = l.get('it', frozenset()), dict(l.get('sc', {})), l.get('bd', frozenset())   # for measure.py
                     restyled(l, ty, here.T)
         if turn == 1 and len(column) >= 10:      # too few lines say little of the inking
             here.T = inked(column, ty)
