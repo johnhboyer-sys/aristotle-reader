@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "docs/jst/compare"))
 sys.path.insert(0, str(ROOT / "docs/jst/review"))
 import build_ledger as B  # noqa: E402
 import tome_align as T  # noqa: E402
+from line_review import page_image  # noqa: E402
 from PIL import Image  # noqa: E402
 
 W = ROOT / "sources/john-of-st-thomas-vetera-novis/scan/work"
@@ -189,7 +190,8 @@ def main():
     edits = [e for e in json.load(open(W / "ledger-edits.json")) if e["tome"] == tome]
     by_line, pw = align_column(vn, cl, edits, ruled_text(), moves=T.load_moves(tome))
     # the images
-    img = Image.open(W / f"john-q/pages/{PAGES[tome]}-p{page:04d}.png").convert("L")
+    pdf = next(p for p in W.parent.glob("*.pdf") if p.name.startswith(PAGES[tome]))
+    img = Image.open(page_image(pdf, page, W / "john-q/pages")).convert("L")
     boxes = [json.loads(l) for l in open(W / "cmp-kraken/lines.jsonl", encoding="utf-8")
              if f'"id": "{tome}-p{page:04d}-{col}-' in l]
     lbox = {b["id"]: b["lbox"] for b in boxes}

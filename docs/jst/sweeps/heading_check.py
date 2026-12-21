@@ -54,6 +54,7 @@ VN_FILES = [ROOT / f"sources/john-of-st-thomas-vetera-novis/cursus-philosophicus
             for p in ("prima", "secunda")]
 sys.path.insert(0, str(ROOT / "docs/jst/review"))
 from cal_judge import fold, strict  # noqa: E402
+from line_review import page_image  # noqa: E402
 
 CAL_MIN = 0.8
 LABELS = ("caput", "quaestio", "articulus", "liber", "praeludium", "appendix", "disputatio")
@@ -685,12 +686,13 @@ def crops(want):
     blocks = [json.loads(l) for l in open(OUT / "blocks.jsonl", encoding="utf-8")]
     chosen = [b for b in blocks if b["block"] in want and b["class"] != "match"][:15]
     (OUT / "crops").mkdir(parents=True, exist_ok=True)
+    pdf = next(S.parent.glob("*-1-ArtisLogicae.pdf"))
     for b in chosen:
         bx = [box[i] for i in b["ids"] if i in box]
         if not bx:
             continue
         p = b["page"]
-        img = Image.open(S / "john-q/pages" / f"Poinsot[1631-32]-1-ArtisLogicae-p{p:04d}.png")
+        img = Image.open(page_image(pdf, p, S / "john-q/pages"))
         x0, y0 = min(x[0] for x in bx) - 20, min(x[1] for x in bx) - 15
         x1, y1 = max(x[2] for x in bx) + 20, max(x[3] for x in bx) + 15
         f = OUT / "crops" / f"b{b['block']:04d}-p{p:04d}-{b['class']}.png"
