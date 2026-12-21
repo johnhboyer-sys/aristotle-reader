@@ -1,0 +1,514 @@
+{
+ "Cat-Edghill-12b25": {
+  "at": "2026-12-18T23:34:09.772Z",
+  "choice": "A",
+  "updatedAt": "2026-12-18T23:34:09.988689Z"
+ },
+ "Cat-Edghill-14a25": {
+  "at": "2026-12-18T23:39:13.219Z",
+  "choice": "neither",
+  "text": "with",
+  "word": 44,
+  "updatedAt": "2026-12-18T23:39:13.360133Z"
+ },
+ "Cat-Edghill-3b5": {
+  "at": "2026-12-18T23:26:56.768Z",
+  "choice": "neither",
+  "text": "of",
+  "word": 42,
+  "updatedAt": "2026-12-18T23:26:56.906587Z",
+  "final": {
+   "accept_offsets": [
+    5,
+    2
+   ],
+   "source": "critique page 2026-12-21: both fine"
+  }
+ },
+ "Cat-Edghill-5a20": {
+  "at": "2026-12-18T23:27:04.136Z",
+  "choice": "A",
+  "updatedAt": "2026-12-18T23:27:04.239245Z"
+ },
+ "Cat-Edghill-6a15": {
+  "at": "2026-12-18T23:28:34.569Z",
+  "choice": "A",
+  "updatedAt": "2026-12-18T23:28:34.733736Z"
+ },
+ "Cat-Edghill-7a25": {
+  "at": "2026-12-18T23:29:26.671Z",
+  "choice": "A",
+  "updatedAt": "2026-12-18T23:29:26.843494Z"
+ },
+ "Cat-Edghill-9b20": {
+  "at": "2026-12-18T23:34:01.589Z",
+  "choice": "A",
+  "updatedAt": "2026-12-18T23:34:01.761559Z",
+  "final": {
+   "accept_offsets": [
+    3
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "Int-Edghill-17b25": {
+  "at": "2026-12-18T23:39:17.201Z",
+  "choice": "A",
+  "updatedAt": "2026-12-18T23:39:17.305361Z"
+ },
+ "Int-Edghill-18b15": {
+  "at": "2026-12-18T23:39:32.234Z",
+  "choice": "neither",
+  "text": "then,",
+  "word": 39,
+  "updatedAt": "2026-12-18T23:39:32.325723Z"
+ },
+ "Int-Edghill-19a10": {
+  "at": "2026-12-18T23:40:11.385Z",
+  "choice": "A",
+  "updatedAt": "2026-12-18T23:40:11.510167Z"
+ },
+ "Int-Edghill-20a35": {
+  "at": "2026-12-18T23:42:04.037Z",
+  "choice": "A",
+  "updatedAt": "2026-12-18T23:42:04.171584Z"
+ },
+ "APo-Mure-75b1": {
+  "at": "2026-12-19T16:23:29.207Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T16:23:29.301122Z",
+  "final": {
+   "accept_offsets": [
+    -1
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "APo-Mure-78a10": {
+  "at": "2026-12-19T16:24:10.169Z",
+  "choice": "neither",
+  "text": "I",
+  "word": 34,
+  "updatedAt": "2026-12-19T16:24:10.275417Z"
+ },
+ "APo-Mure-78b30": {
+  "at": "2026-12-19T16:24:41.803Z",
+  "choice": "neither",
+  "text": "as",
+  "word": 45,
+  "updatedAt": "2026-12-19T16:24:41.903879Z"
+ },
+ "APo-Mure-84b30": {
+  "at": "2026-12-19T16:25:02.767Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T16:25:02.880751Z"
+ },
+ "APo-Mure-90a25": {
+  "at": "2026-12-19T16:25:09.378Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T16:25:09.465684Z"
+ },
+ "APo-Mure-96a1": {
+  "at": "2026-12-19T16:25:27.472Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T16:25:27.589306Z",
+  "final": {
+   "accept_offsets": [
+    -1
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "APo-Mure-97a20": {
+  "at": "2026-12-19T16:26:28.465Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T16:26:28.573324Z"
+ },
+ "APr-Jenkinson-24b20": {
+  "at": "2026-12-19T15:16:26.733Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T15:16:26.831776Z"
+ },
+ "APr-Jenkinson-27b1": {
+  "at": "2026-12-20T17:47:29.707Z",
+  "choice": "neither",
+  "text": "belong",
+  "word": 48,
+  "updatedAt": "2026-12-20T17:47:29.838Z"
+ },
+ "APr-Jenkinson-36b40": {
+  "at": "2026-12-20T17:48:02.319Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T17:48:02.454018Z"
+ },
+ "APr-Jenkinson-42b1": {
+  "at": "2026-12-20T17:48:30.831Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T17:48:31.02904Z"
+ },
+ "APr-Jenkinson-60b25": {
+  "at": "2026-12-19T16:22:55.024Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T16:22:55.118451Z"
+ },
+ "APr-Jenkinson-69a1": {
+  "at": "2026-12-19T16:23:15.272Z",
+  "choice": "neither",
+  "text": "C",
+  "word": 39,
+  "updatedAt": "2026-12-19T16:23:15.380878Z"
+ },
+ "Cat-Edghill-8a35": {
+  "at": "2026-12-20T17:45:21.789Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T17:45:21.924281Z",
+  "final": {
+   "accept_offsets": [
+    -9
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "Int-Edghill-20b15": {
+  "at": "2026-12-20T17:46:39.463Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T17:46:39.604448Z"
+ },
+ "Int-Edghill-20b30": {
+  "at": "2026-12-19T15:14:54.088Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T15:14:54.196468Z"
+ },
+ "Int-Edghill-22a15": {
+  "at": "2026-12-19T15:15:04.133Z",
+  "choice": "A",
+  "updatedAt": "2026-12-19T15:15:04.222988Z"
+ },
+ "Int-Edghill-24a1": {
+  "at": "2026-12-19T15:16:01.865Z",
+  "choice": "neither",
+  "text": "that",
+  "word": 32,
+  "updatedAt": "2026-12-19T15:16:01.971176Z"
+ },
+ "APr-Jenkinson-55b10": {
+  "choice": "neither",
+  "text": "For (1) if A belongs to no B",
+  "pos": 2824,
+  "words_after_tick": 59,
+  "source": "chat 2026-12-20: John put it at 'For if A', past the card's end",
+  "revisit": "John 12-20: look again later with the full context shown (Jenkinson moves the list of cases ahead of line 10's sentence)"
+ },
+ "Top-Owen-153a25": {
+  "choice": "neither",
+  "accept": [
+   {
+    "text": "in other places",
+    "words_after_tick": 3
+   },
+   {
+    "text": "these same places",
+    "words_after_tick": 6
+   }
+  ],
+  "source": "chat 2026-12-20: John, 'a fraction case', either spot",
+  "note": "Owen moved ἀκριβέστερον (line 25's first word) into line 24's phrase: R4 the other way round"
+ },
+ "APo-Mure-98a25": {
+  "at": "2026-12-20T18:24:16.451Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:24:16.574641Z"
+ },
+ "APr-Jenkinson-60a1": {
+  "at": "2026-12-20T18:23:59.904Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:24:00.030922Z",
+  "final": {
+   "accept_offsets": [
+    1
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "NE-Peters-1096b30": {
+  "at": "2026-12-20T18:57:02.298Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:57:02.418869Z"
+ },
+ "NE-Peters-1098a10": {
+  "at": "2026-12-20T18:57:14.658Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:57:14.763729Z"
+ },
+ "NE-Peters-1102b15": {
+  "at": "2026-12-20T18:57:24.206Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:57:24.389725Z"
+ },
+ "NE-Peters-1116b20": {
+  "at": "2026-12-20T18:58:36.236Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:58:36.362499Z"
+ },
+ "NE-Peters-1123a1": {
+  "at": "2026-12-20T18:59:51.568Z",
+  "choice": "neither",
+  "text": "when",
+  "word": 47,
+  "updatedAt": "2026-12-20T18:59:51.686137Z"
+ },
+ "NE-Peters-1156b25": {
+  "at": "2026-12-20T19:15:45.232Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T19:15:45.340304Z"
+ },
+ "SE-Owen-165b20": {
+  "at": "2026-12-20T18:54:24.981Z",
+  "choice": "neither",
+  "text": "and",
+  "word": 45,
+  "updatedAt": "2026-12-20T18:54:25.092066Z"
+ },
+ "SE-Owen-167b30": {
+  "at": "2026-12-20T18:54:51.072Z",
+  "choice": "neither",
+  "text": "and",
+  "word": 43,
+  "updatedAt": "2026-12-20T18:54:51.192119Z"
+ },
+ "SE-Owen-168b30": {
+  "at": "2026-12-20T18:55:02.294Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:55:02.411006Z"
+ },
+ "SE-Owen-169a5": {
+  "at": "2026-12-20T18:55:22.193Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:55:22.342734Z"
+ },
+ "SE-Owen-171a20": {
+  "at": "2026-12-20T18:55:29.669Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:55:29.767131Z"
+ },
+ "SE-Owen-174b10": {
+  "at": "2026-12-20T18:55:50.603Z",
+  "choice": "neither",
+  "text": "syllogistically",
+  "word": 42,
+  "updatedAt": "2026-12-20T18:55:50.71798Z"
+ },
+ "SE-Owen-178b20": {
+  "at": "2026-12-20T18:56:16.057Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:56:16.167167Z"
+ },
+ "SE-Owen-180a1": {
+  "at": "2026-12-20T18:56:28.521Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:56:28.620997Z"
+ },
+ "Top-Owen-104a25": {
+  "at": "2026-12-20T18:25:31.641Z",
+  "choice": "neither",
+  "text": "is",
+  "word": 42,
+  "updatedAt": "2026-12-20T18:25:31.755923Z",
+  "final": {
+   "accept_offsets": [
+    4
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "Top-Owen-135b35": {
+  "at": "2026-12-20T18:25:56.669Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:25:56.775353Z"
+ },
+ "Top-Owen-147a15": {
+  "at": "2026-12-20T18:26:06.385Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:26:06.497673Z"
+ },
+ "Top-Owen-155b35": {
+  "at": "2026-12-20T18:49:38.500Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:49:38.61573Z"
+ },
+ "Top-Owen-159a15": {
+  "at": "2026-12-20T18:51:28.111Z",
+  "choice": "neither",
+  "text": "Almost",
+  "word": 0,
+  "updatedAt": "2026-12-20T18:51:28.207055Z"
+ },
+ "Top-Owen-162a5": {
+  "at": "2026-12-20T18:52:44.381Z",
+  "choice": "neither",
+  "text": "when",
+  "word": 45,
+  "updatedAt": "2026-12-20T18:52:44.494566Z"
+ },
+ "Top-Owen-163b20": {
+  "at": "2026-12-20T18:54:10.640Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T18:54:10.752355Z"
+ },
+ "NE-Peters-1162b20": {
+  "at": "2026-12-20T23:02:02.148Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:02:02.251493Z"
+ },
+ "NE-Peters-1175b5": {
+  "at": "2026-12-20T23:02:23.229Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:02:23.319617Z"
+ },
+ "NE-Ross-1135b1": {
+  "at": "2026-12-20T23:07:32.574Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:07:32.668065Z",
+  "final": {
+   "accept_offsets": [
+    -1
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "NE-Ross-1155a35": {
+  "at": "2026-12-20T23:08:26.386Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:08:26.487878Z",
+  "final": {
+   "accept_offsets": [
+    3
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "NE-Ross-1157b15": {
+  "at": "2026-12-20T23:09:08.722Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:09:08.811736Z"
+ },
+ "NE-Ross-1159a15": {
+  "at": "2026-12-20T23:09:22.337Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:09:22.422493Z"
+ },
+ "NE-Ross-1162b15": {
+  "at": "2026-12-20T23:09:55.872Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:09:55.961793Z"
+ },
+ "Poet-Butcher-1447b20": {
+  "at": "2026-12-20T23:02:29.126Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:02:29.219017Z"
+ },
+ "Poet-Butcher-1448b5": {
+  "at": "2026-12-20T23:02:46.240Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:02:46.333178Z"
+ },
+ "Poet-Butcher-1450b1": {
+  "at": "2026-12-20T23:02:54.771Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:02:54.8597Z"
+ },
+ "Poet-Butcher-1452b1": {
+  "at": "2026-12-20T23:03:50.724Z",
+  "choice": "neither",
+  "text": "or",
+  "word": 39,
+  "updatedAt": "2026-12-20T23:03:50.806351Z"
+ },
+ "Poet-Butcher-1457a25": {
+  "at": "2026-12-20T23:06:36.276Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:06:36.384427Z"
+ },
+ "Poet-Butcher-1458a25": {
+  "at": "2026-12-20T23:06:50.616Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:06:50.712193Z"
+ },
+ "Poet-Butcher-1459b20": {
+  "at": "2026-12-20T23:06:57.079Z",
+  "choice": "A",
+  "updatedAt": "2026-12-20T23:06:57.185026Z"
+ },
+ "NE-Ostwald-1096a15": {
+  "at": "2026-12-21T01:26:55.615Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T01:26:55.749502Z"
+ },
+ "NE-Ostwald-1096a20": {
+  "at": "2026-12-21T01:27:07.784Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T01:27:07.897748Z"
+ },
+ "NE-Ostwald-1097b25": {
+  "at": "2026-12-21T01:27:14.476Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T01:27:14.580195Z"
+ },
+ "NE-Ostwald-1098a15": {
+  "at": "2026-12-21T01:27:44.829Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T01:27:44.933191Z"
+ },
+ "NE-Ostwald-1098a5": {
+  "at": "2026-12-21T01:27:25.792Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T01:27:25.912016Z"
+ },
+ "NE-Ostwald-1098b15": {
+  "at": "2026-12-21T01:27:56.117Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T01:27:56.250944Z"
+ },
+ "NE-Ostwald-1099a20": {
+  "at": "2026-12-21T01:28:10.536Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T01:28:10.643998Z"
+ },
+ "NE-Ostwald-1099a25": {
+  "at": "2026-12-21T01:28:33.077Z",
+  "choice": "neither",
+  "text": "and",
+  "word": 51,
+  "updatedAt": "2026-12-21T01:28:33.20675Z"
+ },
+ "NE-Ross-1172a35": {
+  "at": "2026-12-21T01:24:14.278Z",
+  "choice": "neither",
+  "text": "and",
+  "word": 46,
+  "updatedAt": "2026-12-21T01:24:14.40226Z"
+ },
+ "NE-Ross-1172b5": {
+  "at": "2026-12-21T01:26:24.678Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T01:26:24.852347Z",
+  "final": {
+   "accept_offsets": [
+    9
+   ],
+   "source": "critique page 2026-12-21: accepted the suggestion"
+  }
+ },
+ "NE-Ross-1162b30": {
+  "at": "2026-12-21T12:00:20.174Z",
+  "choice": "A",
+  "updatedAt": "2026-12-21T12:00:20.27756Z"
+ },
+ "Poet-Butcher-1452b30": {
+  "at": "2026-12-21T01:42:46.059Z",
+  "choice": "neither",
+  "text": "A",
+  "word": 41,
+  "updatedAt": "2026-12-21T01:42:46.176032Z"
+ }
+}

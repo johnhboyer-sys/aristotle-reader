@@ -30,7 +30,12 @@ sentence end); with three or four, to the sentence fraction. Code: `rules-pilot/
 most of the linked words before the tick are that line's, the tick moves back to the clause start (at most 15
 words). Code: `rules-pilot/test5.py` `r6`.
 
-Order: R5 if it fires; else R3 (column's first line) or R4 (flag) with the fraction; else R1/R2, then R6.
+**R7. After the earlier line's English.** When the words after an R1 or R6 tick are mostly English of earlier
+lines, up to the sentence end or a later line's English, the tick goes just after the last of them, so long as at
+least three of the line's own words follow in that sentence. Adopted 2026-12-21 (`apply/r7/taps.json`: 25 after,
+6 first word, 1 both). Code: `apply/rules.py` `r7`.
+
+Order: R5 if it fires; else R3 (column's first line) or R4 (flag) with the fraction; else R1/R2, then R6, then R7.
 
 ## Evidence
 
@@ -42,6 +47,7 @@ Agreement within 2 words of John's tap:
 | R1–R4 | 50 | 51 | 101 |
 | R1–R4 + R6 | 51 | 53 | 104 (103 after the Cat-14b10 re-tap) |
 | R1–R6 | | | 106; off by more than 5 words: 11 |
+| R1–R7, with John's R7 rulings | | | 113 (100 under R1–R6 on the same answers); 80 spot-check taps: 67 (58) |
 
 Round 3 cards were chosen where methods disagreed, so they are harder than a random line. The pilot is ten whole
 chapters, one per translation, with no round-3 card. R5's limits (8 words, four words) were fitted to these 132
@@ -56,4 +62,7 @@ ticks. Most remaining misses are in the Ethics (Peters, Ross, Ostwald).
   re-tapped "Such," → "Yet"); cards `index.full.html`; key `key.json`; builder `build.py`.
 - R5 (revised) and R6 adopted by tap 2026-12-15: `rules-pilot/rules2-rulings-2026-12-15.json`; page `rules2.html`, builder `page2.py`.
 - Tests: `audit/rules3/rules3.py` (round 3), `rules-pilot/test5.py`, `test5b.py`, `test5c.py`, `test5d.py`.
+- R7: `apply/r7/` (page, key, taps), `apply/r7why/` (notes), `apply/test7.py` (scores). Spot-check of R1–R6:
+  `apply/spotcheck/` (80 taps); critique `apply/critique/`; R7 spot-check `apply/r7check/`.
+- Process, with screenshots: `bekker-placement-process.md`.
 - Discussion of each card John explained: `HANDOFF-BEKKER-PLACEMENT.md` at the worktree root.

@@ -63,6 +63,8 @@ for label, src in SRC.items():
                       before=ctx(i - 2, i), after=ctx(i + 1, i + 3), one=True,
                       seg=[{"t": c["win"].txt(st, pos)}, {"m": "A"}, {"t": c["win"].txt(pos, en)}]))
         KEY[cid] = dict(label=label, bekker=r["bekker"], rule=r["rule"], pos=pos, live=r["cur"], status=r["status"])
+RULED = json.load(open(HERE + "spotcheck/taps.json")) if os.path.exists(HERE + "spotcheck/taps.json") else {}
+D = [d for d in D if d["id"] not in RULED]   # ruled cards come off the page; key.json keeps them for scoring
 print(len(D), "cards;", dict(collections.Counter(k["label"] for k in KEY.values())))
 print(dict(collections.Counter(k["rule"] for k in KEY.values())))
 

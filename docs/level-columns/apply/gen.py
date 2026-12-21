@@ -5,7 +5,8 @@ APo Mure), in the sources/<dir>/anchors.yaml format.
 
 Writes out/<srcdir>.anchors.yaml and out/<srcdir>.json (one row per line, for the spot-check page). Nothing in sources/
 changes. Per line, in order:
-  - the rules' word (rules.place), when the line has word links;
+  - John's tap, on a line he ruled (taps.place);
+  - else the rules' word (rules.place), when the line has word links;
   - else the line's current anchor, kept as it is;
   - a tick that would not rise with the line number within its book is left out (the gutter interpolates it).
 Each phrase is the prose's own words from the tick's word on, lengthened until it occurs exactly once in the whole
@@ -22,6 +23,7 @@ import yaml
 from aristotle_pipeline.stage1_archive import _load_prose
 sys.path.insert(0, str(HERE))
 import rules
+import taps    # John's taps are final on the lines he ruled
 
 BACK = 6000
 WORDCH = "A-Za-z’'\\-"
@@ -126,7 +128,7 @@ def run(work, trans, src, label, genre):
     texts = {f"{b}:{c}": t for (b, c), t in prose_of(src).items()}
     rows = []
     for c in cases:
-        pos, rule = (c["cur"], "kept") if c.get("unplaced") else rules.place(c)
+        pos, rule = (c["cur"], "kept") if c.get("unplaced") else taps.place(c)
         rows.append(dict(bekker=c["bekker"], book=c["book"], col=c["col"], first=c["first"], rule=rule, pos=pos,
                          cur=c["cur"], W=c["win"].W))
     stats = collections.Counter()
@@ -146,7 +148,7 @@ def run_overlay(key, label, genre):
     texts = {f"{b}:{c}": x for (b, c), x in prose_of(src, t["work"]).items()}
     rows = []
     for c in rules.other_cases(key, label, genre):
-        pos, rule = (c["cur"], "kept") if c.get("unplaced") else rules.place(c)
+        pos, rule = (c["cur"], "kept") if c.get("unplaced") else taps.place(c)
         rows.append(dict(bekker=c["bekker"], book=c["book"], col=c["col"], first=c["first"], rule=rule, pos=pos,
                          cur=c["cur"], W=c["win"].W))
     seen = {r["bekker"] for r in rows}; stats = collections.Counter()
@@ -181,12 +183,12 @@ def run_ne(key, label):
     rows = []
     for c in collect2.cases():
         if c["label"] != label: continue
-        pos, rule = rules.place(c)
+        pos, rule = taps.place(c)
         rows.append(dict(bekker=c["bekker"], book=c["book"], col=c["col"], first=c["first"], rule=rule, pos=pos,
                          cur=c["cur"], W=c["win"].W))
     stats = write(src, label, rows, texts, collections.Counter(), spine_order("EN"))
     if src == "ostwald":
-        corr = json.loads(subprocess.run(["git", "-C", str(REPO), "show", "HEAD:sources/ostwald/bekker_corrections.json"],
+        corr = json.loads(subprocess.run(["git", "-C", str(REPO), "show", f"{rules.BASE}:sources/ostwald/bekker_corrections.json"],
                                          capture_output=True, text=True, check=True).stdout)
         n = 0
         for r in json.load(open(HERE / "out" / "ostwald.json")):
@@ -253,7 +255,7 @@ def write(src, label, rows, texts, stats, spine):
         stats[r["status"]] += 1
         kept.append(r)
     out = kept
-    lines = ["# Bekker ticks placed by rules R1-R6 (docs/level-columns/bekker-tick-rules.md), written by",
+    lines = ["# Bekker ticks placed by rules R1-R7 (docs/level-columns/bekker-tick-rules.md), written by",
              "# docs/level-columns/apply/gen.py from the Opus word links. A line marked 'kept' has no links; its tick",
              "# stays at the word of its earlier (anchored or interpolated) tick."]
     for r in out:

@@ -16,10 +16,13 @@ import subprocess, tempfile, collect, yaml_lite
 from pathlib import Path
 
 
+BASE = "438944159a^"   # parent of "Bekker ticks: apply rules R1-R6"
+
+
 def committed_anchors(srcdir):
-    """{bekker: at} from sources/<srcdir>/anchors.yaml as committed at HEAD: the live ticks, the ones John's taps
-    were scored against, even once sources/ holds this track's output. Parsed by yaml_lite, as ls.load_anch does."""
-    raw = subprocess.run(["git", "-C", REPO, "show", f"HEAD:sources/{srcdir}/anchors.yaml"],
+    """{bekker: at} from sources/<srcdir>/anchors.yaml as committed just before this track applied the rules
+    (BASE): the live ticks, the ones John's taps were scored against. Parsed by yaml_lite, as ls.load_anch does."""
+    raw = subprocess.run(["git", "-C", REPO, "show", f"{BASE}:sources/{srcdir}/anchors.yaml"],
                          capture_output=True, text=True, check=True).stdout
     with tempfile.TemporaryDirectory() as d:
         p = Path(d) / "anchors.yaml"; p.write_text(raw, encoding="utf-8")
@@ -84,9 +87,9 @@ def frac(c):
     return _FR[k]
 
 
-def place(c, N=8, maxch=4):
-    """(word index, rule) for case c: R5 if it fires; else R3 (column's first line) or R4 (flag) with the sentence
-    fraction; else R1/R2, then R6."""
+def place_r6(c, N=8, maxch=4):
+    """(word index, rule) for case c by R1-R6: R5 if it fires; else R3 (column's first line) or R4 (flag) with the
+    sentence fraction; else R1/R2, then R6. The spot-check key and John's earlier taps were made against these."""
     ch = closing_chunk(c)
     size = sum(1 for g, w in ch if norm(w) not in POST) if ch else None
     if ch and size <= maxch:
@@ -98,6 +101,42 @@ def place(c, N=8, maxch=4):
         return frac(c), ("R3" if c["first"] else "R4")
     q = r6(c, c["old"])
     return q, ("R6" if q != c["old"] else "R1")
+
+
+L7 = 25          # R7 looks at most this many words past the tick
+MIN_AFTER = 3    # R7 moves only if at least this many of the line's own words follow, in the same sentence
+
+def r7(c, p):
+    """R7 (John, 12-21, r7 page): when the words after an R1/R6 tick are mostly English of earlier lines, up to the
+    sentence end or a later line's English, the tick goes just after the last of them, if at least MIN_AFTER of the
+    line's own words follow in that sentence."""
+    F, tokw, wline, toks, prev = ctx(c); o = {l: i for i, l in enumerate(toks)}; me = o.get(c["bekker"])
+    if me is None: return p
+    lines = lambda q: {o[l] for l in wline.get(q, ()) if l in o}
+    seen = []                                                        # (word, the line's own?) for linked words
+    for q in range(p, min(len(F.W), p + L7)):
+        if q > p and F.S[q]: break                                   # sentence end
+        idx = lines(q)
+        if any(i > me for i in idx): break                           # a later line's English
+        if idx: seen.append((q, me in idx))
+    earlier = [q for q, m in seen if not m]
+    if not earlier: return p
+    last = earlier[-1]
+    if len(earlier) <= sum(1 for q, m in seen if m and q < last): return p
+    after = 0
+    for q in range(last + 1, len(F.W)):
+        if q > last + 1 and F.S[q]: break
+        if me in lines(q): after += 1
+    return last + 1 if after >= MIN_AFTER else p
+
+
+def place(c):
+    """(word index, rule) by R1-R7: R7 may move an R1 or R6 tick."""
+    q, rule = place_r6(c)
+    if rule in ("R1", "R6"):
+        q2 = r7(c, q)
+        if q2 != q: return q2, "R7"
+    return q, rule
 
 
 # ---- cases for every tick
@@ -211,9 +250,9 @@ def johns_words():
 
 if __name__ == "__main__":
     J = johns_words()
-    d = [abs(place(rules3.cases[cid])[0] - j) for cid, j in J.items()]
+    d = [abs(place_r6(rules3.cases[cid])[0] - j) for cid, j in J.items()]
     hit = sum(x <= 2 for x in d)
-    print(f"self-test: {hit} of {len(d)} within 2 words (want 106 of 132); off by more than 5: {sum(x > 5 for x in d)}")
+    print(f"self-test, R1-R6: {hit} of {len(d)} within 2 words (want 106 of 132); off by more than 5: {sum(x > 5 for x in d)}")
     ok = len(d) == 132 and hit == 106
     # the widened main cases must place John's lines exactly as the harness's cases do
     by = all_cases(); mine = {c["id"]: c for cs in by.values() for c in cs}
