@@ -130,7 +130,7 @@ def run(work, trans, src, label, genre):
     for c in cases:
         pos, rule = (c["cur"], "kept") if c.get("unplaced") else taps.place(c)
         rows.append(dict(bekker=c["bekker"], book=c["book"], col=c["col"], first=c["first"], rule=rule, pos=pos,
-                         cur=c["cur"], W=c["win"].W))
+                         cur=c["cur"], W=c["win"].W, alt=rules.place(c) if rule == "John" else None))
     stats = collections.Counter()
     # an anchor today that the word frame cannot find: left out, and counted
     seen = {r["bekker"] for r in rows}
@@ -150,7 +150,7 @@ def run_overlay(key, label, genre):
     for c in rules.other_cases(key, label, genre):
         pos, rule = (c["cur"], "kept") if c.get("unplaced") else taps.place(c)
         rows.append(dict(bekker=c["bekker"], book=c["book"], col=c["col"], first=c["first"], rule=rule, pos=pos,
-                         cur=c["cur"], W=c["win"].W))
+                         cur=c["cur"], W=c["win"].W, alt=rules.place(c) if rule == "John" else None))
     seen = {r["bekker"] for r in rows}; stats = collections.Counter()
     for p in sorted((co.DIST / t["work"]).glob("book-*.json")):
         for seg in json.load(open(p))["segments"]:
@@ -185,7 +185,7 @@ def run_ne(key, label):
         if c["label"] != label: continue
         pos, rule = taps.place(c)
         rows.append(dict(bekker=c["bekker"], book=c["book"], col=c["col"], first=c["first"], rule=rule, pos=pos,
-                         cur=c["cur"], W=c["win"].W))
+                         cur=c["cur"], W=c["win"].W, alt=rules.place(c) if rule == "John" else None))
     stats = write(src, label, rows, texts, collections.Counter(), spine_order("EN"))
     if src == "ostwald":
         corr = json.loads(subprocess.run(["git", "-C", str(REPO), "show", f"{rules.BASE}:sources/ostwald/bekker_corrections.json"],
@@ -203,6 +203,17 @@ def run_ne(key, label):
 
 
 def write(src, label, rows, texts, stats, spine):
+    """_write, and where John's tap cannot be written (no unique phrase, or out of order), the rules' spot instead."""
+    trial = [dict(r) for r in rows]
+    _write(src, label, trial, texts, collections.Counter(stats), spine, quiet=True)
+    back = {r["bekker"] for r in trial if r["rule"] == "John" and not r.get("at")}
+    for r in rows:
+        if r["bekker"] in back: r["pos"], r["rule"] = r["alt"]; r["tap_unwritable"] = True
+    if back: stats["John's tap unwritable: the rules' spot instead"] = len(back)
+    return _write(src, label, rows, texts, stats, spine)
+
+
+def _write(src, label, rows, texts, stats, spine, quiet=False):
     """Locate each row in the prose, keep the longest run whose ticks rise in the Greek's line order, and write the
     anchors file and the rows."""
     keys = list(texts); order, colfirst, chap = spine
@@ -266,7 +277,7 @@ def write(src, label, rows, texts, stats, spine):
     (HERE / "out").mkdir(exist_ok=True)
     (HERE / "out" / f"{src}.anchors.yaml").write_text("\n".join(lines) + "\n", encoding="utf-8")
     json.dump([{k: v for k, v in r.items() if k != "W"} for r in rows], open(HERE / "out" / f"{src}.json", "w"), indent=0)
-    print(f"{label:14} lines {len(rows)}: " + ", ".join(f"{k} {v}" for k, v in sorted(stats.items())))
+    if not quiet: print(f"{label:14} lines {len(rows)}: " + ", ".join(f"{k} {v}" for k, v in sorted(stats.items())))
     return stats
 
 
