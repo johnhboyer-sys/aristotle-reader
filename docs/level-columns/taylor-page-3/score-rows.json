@@ -1,0 +1,880 @@
+[
+ {
+  "id": "APo-75a30",
+  "type": "reorder",
+  "genre": "logic",
+  "tr": "APo/Mure",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": [
+   "first-after-bulk"
+  ]
+ },
+ {
+  "id": "APo-77a5",
+  "type": "plain",
+  "genre": "logic",
+  "tr": "APo/Mure",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "APo-77b15",
+  "type": "sparse",
+  "genre": "logic",
+  "tr": "APo/Mure",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "APo-81b5",
+  "type": "spill",
+  "genre": "logic",
+  "tr": "APo/Mure",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "APr-25a1",
+  "type": "colstart",
+  "genre": "logic",
+  "tr": "APr/Jenkinson",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": [
+   "first-after-bulk"
+  ]
+ },
+ {
+  "id": "APr-41a10",
+  "type": "plain",
+  "genre": "logic",
+  "tr": "APr/Jenkinson",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "APr-41a25",
+  "type": "spill",
+  "genre": "logic",
+  "tr": "APr/Jenkinson",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "APr-57a25",
+  "type": "reorder",
+  "genre": "logic",
+  "tr": "APr/Jenkinson",
+  "res": "neither",
+  "d_method": 2,
+  "d_other": -6,
+  "flags": [
+   "first-before-prev-end"
+  ]
+ },
+ {
+  "id": "APr-65a40",
+  "type": "sparse",
+  "genre": "logic",
+  "tr": "APr/Jenkinson",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Cael-302a25",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "Cael/Stocks",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "Cael-313a10",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "Cael/Stocks",
+  "res": "wrong",
+  "d_method": 1,
+  "d_other": null
+ },
+ {
+  "id": "Cat-10a10",
+  "type": "sparse",
+  "genre": "logic",
+  "tr": "Cat/Edghill",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Cat-13b15",
+  "type": "spill",
+  "genre": "logic",
+  "tr": "Cat/Edghill",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Cat-2a30",
+  "type": "reorder",
+  "genre": "logic",
+  "tr": "Cat/Edghill",
+  "res": "neither",
+  "d_method": -15,
+  "d_other": -5,
+  "flags": [
+   "first-after-bulk"
+  ]
+ },
+ {
+  "id": "Cat-6b35",
+  "type": "plain",
+  "genre": "logic",
+  "tr": "Cat/Edghill",
+  "res": "neither",
+  "d_method": -5,
+  "d_other": -8,
+  "flags": []
+ },
+ {
+  "id": "Cat-8b1",
+  "type": "colstart",
+  "genre": "logic",
+  "tr": "Cat/Edghill",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "DA-415a25",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "DA/Smith",
+  "res": "wrong",
+  "d_method": 2,
+  "d_other": null
+ },
+ {
+  "id": "DA-434b20",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "DA/Smith",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "EN-1094b20",
+  "type": "plain",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "EN-1097b15",
+  "type": "spill",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "EN-1102b1",
+  "type": "colstart",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "neither",
+  "d_method": 15,
+  "d_other": -31,
+  "flags": [
+   "first-before-prev-end"
+  ]
+ },
+ {
+  "id": "EN-1104b20",
+  "type": "reorder",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "neither",
+  "d_method": -11,
+  "d_other": -31,
+  "flags": [
+   "first-after-bulk"
+  ]
+ },
+ {
+  "id": "EN-1122a25",
+  "type": "spill",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "EN-1136a25",
+  "type": "reorder",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "neither",
+  "d_method": 2,
+  "d_other": -5,
+  "flags": [
+   "first-after-bulk",
+   "first-before-prev-end"
+  ]
+ },
+ {
+  "id": "EN-1142a5",
+  "type": "sparse",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "neither",
+  "d_method": 6,
+  "d_other": -9,
+  "flags": []
+ },
+ {
+  "id": "EN-1146b5",
+  "type": "sparse",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "EN-1175a35",
+  "type": "plain",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "EN-1179a1",
+  "type": "colstart",
+  "genre": "ethics",
+  "tr": "NE/Peters",
+  "res": "neither",
+  "d_method": -1,
+  "d_other": 39,
+  "flags": [
+   "first-far-before-bulk"
+  ]
+ },
+ {
+  "id": "ENostwald-1094a5",
+  "type": "spill",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENostwald-1094b10",
+  "type": "spill",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENostwald-1097a1",
+  "type": "colstart",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENostwald-1097b10",
+  "type": "plain",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENostwald-1098a10",
+  "type": "reorder",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "neither",
+  "d_method": 3,
+  "d_other": -4,
+  "flags": [
+   "first-far-before-bulk"
+  ]
+ },
+ {
+  "id": "ENostwald-1099b1",
+  "type": "colstart",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENostwald-1100a30",
+  "type": "reorder",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "neither",
+  "d_method": -15,
+  "d_other": -12,
+  "flags": [
+   "first-after-bulk"
+  ]
+ },
+ {
+  "id": "ENostwald-1102a30",
+  "type": "plain",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENostwald-1103a10",
+  "type": "sparse",
+  "genre": "ethics",
+  "tr": "NE/Ostwald",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENross-1098b20",
+  "type": "plain",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENross-1100b35",
+  "type": "plain",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENross-1110a15",
+  "type": "reorder",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": [
+   "first-before-prev-end"
+  ]
+ },
+ {
+  "id": "ENross-1118a1",
+  "type": "colstart",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENross-1140b30",
+  "type": "sparse",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENross-1147a15",
+  "type": "spill",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENross-1152b30",
+  "type": "reorder",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": [
+   "first-far-before-bulk"
+  ]
+ },
+ {
+  "id": "ENross-1161a1",
+  "type": "colstart",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "ENross-1163b25",
+  "type": "spill",
+  "genre": "ethics",
+  "tr": "NE/Ross",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "GA-741b15",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "GA/Platt",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "GA-769b15",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "GA/Platt",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "Int-17a40",
+  "type": "spill",
+  "genre": "logic",
+  "tr": "Int/Edghill",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Int-17b30",
+  "type": "plain",
+  "genre": "logic",
+  "tr": "Int/Edghill",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Int-18b1",
+  "type": "colstart",
+  "genre": "logic",
+  "tr": "Int/Edghill",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Int-20b25",
+  "type": "reorder",
+  "genre": "logic",
+  "tr": "Int/Edghill",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": [
+   "first-far-before-bulk"
+  ]
+ },
+ {
+  "id": "Meta-1003a15",
+  "type": "check",
+  "genre": "metaphysics",
+  "tr": "Meta/Ross",
+  "res": "wrong",
+  "d_method": -27,
+  "d_other": null
+ },
+ {
+  "id": "Meta-1044b30",
+  "type": "check",
+  "genre": "metaphysics",
+  "tr": "Meta/Ross",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "Meta-994a15",
+  "type": "check",
+  "genre": "metaphysics",
+  "tr": "Meta/Ross",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "Mete-366b5",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "Mete/Webster",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "Mete-378b15",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "Mete/Webster",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "PA-643b30",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "PA/Ogle",
+  "res": "wrong",
+  "d_method": -3,
+  "d_other": null
+ },
+ {
+  "id": "PA-677a15",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "PA/Ogle",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "Phys-200b5",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "Phys/Hardie",
+  "res": "wrong",
+  "d_method": 3,
+  "d_other": null
+ },
+ {
+  "id": "Phys-259a15",
+  "type": "check",
+  "genre": "natural philosophy",
+  "tr": "Phys/Hardie",
+  "res": "wrong",
+  "d_method": 7,
+  "d_other": null
+ },
+ {
+  "id": "Poet-1449b1",
+  "type": "colstart",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Poet-1449b30",
+  "type": "spill",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Poet-1450a1",
+  "type": "colstart",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Poet-1450b10",
+  "type": "reorder",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": [
+   "first-far-before-bulk"
+  ]
+ },
+ {
+  "id": "Poet-1452b15",
+  "type": "spill",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Poet-1457a10",
+  "type": "sparse",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "neither",
+  "d_method": -10,
+  "d_other": -22,
+  "flags": []
+ },
+ {
+  "id": "Poet-1458a30",
+  "type": "reorder",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "neither",
+  "d_method": 4,
+  "d_other": -21,
+  "flags": [
+   "first-far-before-bulk",
+   "first-before-prev-end"
+  ]
+ },
+ {
+  "id": "Poet-1458a5",
+  "type": "plain",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Poet-1461a25",
+  "type": "plain",
+  "genre": "poetics",
+  "tr": "Poet/Butcher",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Pol-1270b35",
+  "type": "check",
+  "genre": "politics",
+  "tr": "Pol/Jowett",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "Pol-1278a30",
+  "type": "check",
+  "genre": "politics",
+  "tr": "Pol/Jowett",
+  "res": "right",
+  "d_method": null,
+  "d_other": null
+ },
+ {
+  "id": "Pol-1308b35",
+  "type": "check",
+  "genre": "politics",
+  "tr": "Pol/Jowett",
+  "res": "wrong",
+  "d_method": -3,
+  "d_other": null
+ },
+ {
+  "id": "SE-165b25",
+  "type": "reorder",
+  "genre": "logic",
+  "tr": "SE/Owen",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": [
+   "first-after-bulk"
+  ]
+ },
+ {
+  "id": "SE-169a30",
+  "type": "spill",
+  "genre": "logic",
+  "tr": "SE/Owen",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "SE-173b25",
+  "type": "sparse",
+  "genre": "logic",
+  "tr": "SE/Owen",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "SE-174b1",
+  "type": "colstart",
+  "genre": "logic",
+  "tr": "SE/Owen",
+  "res": "neither",
+  "d_method": 5,
+  "d_other": 13,
+  "flags": []
+ },
+ {
+  "id": "SE-179b30",
+  "type": "plain",
+  "genre": "logic",
+  "tr": "SE/Owen",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Top-105b35",
+  "type": "plain",
+  "genre": "logic",
+  "tr": "Top/Owen",
+  "res": "neither",
+  "d_method": -1,
+  "d_other": -17,
+  "flags": []
+ },
+ {
+  "id": "Top-107b5",
+  "type": "sparse",
+  "genre": "logic",
+  "tr": "Top/Owen",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Top-118a15",
+  "type": "sparse",
+  "genre": "logic",
+  "tr": "Top/Owen",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Top-124b1",
+  "type": "colstart",
+  "genre": "logic",
+  "tr": "Top/Owen",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Top-127a25",
+  "type": "sparse",
+  "genre": "logic",
+  "tr": "Top/Owen",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Top-139b1",
+  "type": "colstart",
+  "genre": "logic",
+  "tr": "Top/Owen",
+  "res": "method",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Top-143a20",
+  "type": "spill",
+  "genre": "logic",
+  "tr": "Top/Owen",
+  "res": "other",
+  "d_method": null,
+  "d_other": null,
+  "flags": []
+ },
+ {
+  "id": "Top-161b10",
+  "type": "reorder",
+  "genre": "logic",
+  "tr": "Top/Owen",
+  "res": "neither",
+  "d_method": -4,
+  "d_other": 28,
+  "flags": [
+   "first-after-bulk"
+  ]
+ }
+]
