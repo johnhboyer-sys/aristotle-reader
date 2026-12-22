@@ -32,4 +32,4 @@ Codex writes `codex-review.md` here. If Chromium will not start inside Codex's s
 
 ## Running the tests
 
-`node accept2.js r11 '^D-|^DATA-'` runs the book view's checks: 82 results, all passing on 2026-12-22. It takes about ten minutes in one process. D-L5 reads the repository's texts, so set `A2_REPO` when running from a copy elsewhere. The comparison view's checks (B-…) fail on r11, since B has not been brought up to D. `node accept.js r11` is the older set, not run on 2026-12-22. Retired checks print their reason.
+`node accept2.js r11 '^D-|^DATA-'` runs the book view's checks: 82 results, all passing on 2026-12-22. It takes about ten minutes in one process. D-L5 reads the repository's texts, so set `A2_REPO` when running from a copy elsewhere. The comparison view's checks (B-…) fail on r11, since B has not been brought up to D. `node accept.js r11` is the older set: on 2026-12-22 all of it passed for D, and eight checks failed for B, the same eight as before. Retired checks print their reason.

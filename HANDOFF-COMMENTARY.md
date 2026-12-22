@@ -26,7 +26,7 @@ John wants to read a commentary on Aristotle as a book: one commentator, with Ar
 
 The mock-up is in `docs/mockups/2026-11-30-commentary-compare/`: `r11/D/index.html` is the page, `r11/D/NOTES.md` its design log with the reason for each choice, `data/CHANGES.md` the log of every edit to the texts, `README.md` the rest.
 
-**Checks.** `node accept2.js r11 '^D-|^DATA-'` in that folder. On 2026-12-22: 82 results, all passing. One process takes about ten minutes; the ids can be split over four copies of the folder, for about three (set `A2_REPO` to the repository when running from a copy). B's checks fail, by design. `accept.js`, the older set, was not run.
+**Checks.** `node accept2.js r11 '^D-|^DATA-'` in that folder. On 2026-12-22: 82 results, all passing. One process takes about ten minutes; the ids can be split over four copies of the folder, for about three (set `A2_REPO` to the repository when running from a copy). Run `node accept.js r11` as well, the older set (about ten minutes): it caught the phone's bar buttons at 42px, which the newer set had missed. On D it passes; its failures are all B's, the same eight as before 12-22, and B's checks in `accept2.js` fail too, by design.
 
 ## Waiting on John
 
