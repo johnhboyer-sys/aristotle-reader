@@ -364,6 +364,7 @@ def build(b, l, pl=None):
         # a paragraph with no lines of its own in the middle of a section stays in it
         if u['ps'] and waiting: u['ps'] += waiting; [unit_of.__setitem__(m, k) for m in waiting]; waiting = []
         for m in waiting: unit_of[m] = k
+        if len(units) > 1: u['ps'] += waiting     # before the first note it only points to it, as in the hand-made lectures
         waiting = []; u['ps'].append(n); unit_of[n] = k
     if units:
         for m in waiting: units[-1]['ps'].append(m); unit_of[m] = len(units)
