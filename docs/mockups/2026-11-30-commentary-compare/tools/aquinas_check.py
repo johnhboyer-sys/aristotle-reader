@@ -5,7 +5,7 @@ source file, and the division.
   AQ_SITE=<folder> python3 -I aquinas_check.py              every lecture held; fails if anything is wrong or nothing was examined
   AQ_SITE=<folder> python3 -I aquinas_check.py --selftest   breaks a copy of the data once for each check and wants that check to fail"""
 import copy, glob, json, os, re, sys, unicodedata
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(f'{HERE}/../../../..'); DATA = os.path.abspath(f'{HERE}/../data')
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(f'{HERE}/../../../..'); DATA = os.environ.get('AQ_DATA') or os.path.abspath(f'{HERE}/../data')
 SITE = os.environ.get('AQ_SITE') or sys.exit('set AQ_SITE to the folder of the site’s data')
 load = lambda p: json.load(open(p, encoding='utf-8'))
 js = lambda p: json.loads(open(p, encoding='utf-8').read().split(' = ', 1)[1].rstrip().rstrip(';'))
@@ -157,15 +157,19 @@ def tops(H, k):
     r = lec(H[k], k)['div']['id']; out = set(); p = DIV[r]['parent']
     while p: out.add(p); p = DIV[p]['parent']
     return out
+def preamble(d, k):
+    """the paragraphs before the first note: they set out the lecture, so they point to its first note but stand outside it, as in the hand-made lectures"""
+    ns = min((u['paras'][0] for u in d['notes'] if u['by'] == 'aquinas' and u['paras']), default=0); return {p['n'] for p in lec(d, k)['paras'] if p['n'] < ns}
 def check_cover(H, bad):
     n = 0
     for k, d in H.items():
+        pre = preamble(d, k)   # a preamble may take the whole lecture's lines, so it does not count: it would hide any gap
         a = FIRST[first(d, k)['from']]; ls = [FIRST[x['loc']] for x in d['aristotle']['lines'] if FIRST[x['loc']] >= a]; got = set()
         for p in lec(d, k)['paras']:
             if p['from'] and p['to']:
                 n += 1
                 if FIRST[p['from']] > FIRST[p['to']]: bad(f"n. {p['n']}: its lines run backwards")
-                if k == (1, 1) and p['n'] == 2: continue
+                if p['n'] in pre: continue
                 got |= set(range(FIRST[p['from']], FIRST[p['to']] + 1))
         miss = [LINES[i][0] for i in ls if i not in got]
         if miss: bad(f"Book {k[0]}, lect. {k[1]}: no paragraph is placed on {', '.join(miss)}")
@@ -180,7 +184,8 @@ def check_notes(H, bad):
             if k != (1, 1) and (u['orig'] != '\n\n'.join(P[m]['la'] for m in u['paras']) or u['en'] != '\n\n'.join(P[m]['en'] for m in u['paras'])): bad(f"{u['id']}: its text is not its paragraphs'")
             if any(P[m]['unit'] != u['id'] for m in u['paras']): bad(f"{u['id']}: a paragraph points to another note")
         if len(got) != len(set(got)): bad(f'Book {k[0]}, lect. {k[1]}: a paragraph is in two notes')
-        lost = [m for m in P if m not in got and P[m]['unit'] and k not in HAND]
+        one = next((u['id'] for u in d['notes'] if u['by'] == 'aquinas'), None); pre = preamble(d, k)
+        lost = [m for m in P if m not in got and not (m in pre and (P[m]['unit'] == one or k in HAND))]
         if lost: bad(f'Book {k[0]}, lect. {k[1]}: n. {lost} in no note')
     return n
 _G = {}
@@ -216,7 +221,7 @@ def check_marks(H, bad):
             for q in u.get('quotes', []):
                 n += 1; p = P[q['n']]
                 if (q.get('after') or q['orig']) not in p['la'] or ('en' in q and q['en'] not in p['en']): bad(f"n. {q['n']}: the words of {q['ref']} are not in the paragraph")
-                if q['n'] not in u['paras']: bad(f"n. {q['n']}: {q['ref']} is on another note")
+                if p['unit'] != u['id']: bad(f"n. {q['n']}: {q['ref']} is on another note")
                 if q['ref'].startswith('De an.'):
                     for t in q['aristotle']:
                         if not any(nfc(t['gr']) in g for g in T.get(t['loc'], [])): bad(f"n. {q['n']}: «{t['gr']}» is not in {t['loc']}")
@@ -249,6 +254,10 @@ def selftest(H):
         for x in h.values():
             for o in x.get('others', {}).values() if x is not h.get((1, 1)) else []: o['lines'][0]['gr'] += ' καὶ'; return
         L(h)['paras'][0].setdefault('marks', []).append({'k': 'zz', 'la': 'xyz'})
+    def bare_line(h):
+        i = FIRST[ls(h)[len(ls(h)) // 2]['loc']]
+        for p in L(h)['paras']:
+            if p['from'] and p['n'] not in preamble(h[k], k) and FIRST[p['from']] <= i <= FIRST[p['to']]: p.update({'from': None, 'to': None})
     n0, n1, n2, n3, n4, n5, n6, n7 = [c[0] for c in CHECKS]
     T = [(n0, 'a paragraph twice', dup), (n0, 'a paragraph dropped', lambda h: L(h)['paras'].pop(1)), (n0, 'a word of Latin changed', lambda h: L(h)['paras'][1].update(la=L(h)['paras'][1]['la'].replace(' et ', ' ac ', 1) + '')),
          (n0, 'a word of English dropped', lambda h: L(h)['paras'][1].update(en=L(h)['paras'][1]['en'].replace(' the ', ' ', 1))),
@@ -256,7 +265,7 @@ def selftest(H):
          (n2, 'a word of Smith lost', lambda h: ls(h)[5].update(en=ls(h)[5]['en'].split(' ', 1)[1])), (n2, 'two lines of Smith exchanged', lambda h: (lambda a, c: (a.update(en=c['en']), c.update(en=ls(H)[5]['en'])))(ls(h)[5], ls(h)[6])),
          (n3, 'two starts exchanged', swap), (n3, 'a start in words not on its line', lambda h: leaf(h)[0].update(start='οὐκ ἔστιν ἐνταῦθα')),
          (n4, 'a part dropped', lambda h: next(n for n, _ in reversed(live(h[k], k)) if n.get('kids'))['kids'].pop()), (n4, 'a heading changed', lambda h: leaf(h)[0].update(en='Something else')),
-         (n5, 'a stretch without a paragraph', lambda h: [p.update({'from': None, 'to': None}) for p in L(h)['paras'][-4:]] ), (n6, 'a note short of a paragraph', lambda h: next(u for u in h[k]['notes'] if len(u['paras']) > 1).update(orig='x')),
+         (n5, 'a line without a paragraph', bare_line), (n6, 'a paragraph in no note', lambda h: next(u for u in h[k]['notes'] if len(u['paras']) > 1)['paras'].pop()), (n6, 'a note short of a paragraph', lambda h: next(u for u in h[k]['notes'] if len(u['paras']) > 1).update(orig='x')),
          (n7, 'a mark on the wrong line', lambda h: next(iter(h[k]['lectures']['aquinas']['targets'].values()))[0].update(loc='435b1')), (n7, 'a passage of another work altered', ref)]
     miss = 0
     for name, what, f in T:
