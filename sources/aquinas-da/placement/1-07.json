@@ -1,0 +1,887 @@
+{
+ "book": 1,
+ "lecture": 7,
+ "smith": [
+  [
+   "406b16",
+   "that the movements which the soul imparts",
+   "κινεῖν φασι τὴν ψυχὴν τὸ σῶμα",
+   "high",
+   ""
+  ],
+  [
+   "406b17",
+   "An example of this is Democritus",
+   "οἷον Δημόκριτος",
+   "high",
+   ""
+  ],
+  [
+   "406b18",
+   "who accounts for the movements that Daedalus",
+   "φησὶ γὰρ τὸν Δαίδαλον",
+   "high",
+   ""
+  ],
+  [
+   "406b19",
+   "to his wooden Aphrodite",
+   "τὴν ξυλίνην Ἀφροδίτην",
+   "high",
+   ""
+  ],
+  [
+   "406b20",
+   "similarly Democritus says",
+   "καὶ Δημόκριτος λέγει",
+   "high",
+   ""
+  ],
+  [
+   "406b21",
+   "owing to their own ceaseless movements",
+   "διὰ τὸ πεφυκέναι μηδέποτε μένειν",
+   "high",
+   ""
+  ],
+  [
+   "406b22",
+   "draw the whole body after them",
+   "τὸ σῶμα πᾶν",
+   "high",
+   ""
+  ],
+  [
+   "406b23",
+   "whether it is these very same atoms",
+   "τοῦτο αὐτό",
+   "medium",
+   "the clause opens on 406b22 (εἰ καὶ ἠρέμησιν), but Smith puts the atoms, τοῦτο αὐτό, before rest"
+  ],
+  [
+   "406b24",
+   "And, in general, we may object",
+   "ὅλως δ’ οὐχ οὕτω φαίνεται",
+   "high",
+   ""
+  ],
+  [
+   "406b25",
+   "it is through intention",
+   "ἀλλὰ διὰ προαιρέσεώς τινος",
+   "high",
+   ""
+  ],
+  [
+   "406b26",
+   "It is in the same fashion",
+   "τὸν αὐτὸν δὲ τρόπον",
+   "high",
+   ""
+  ],
+  [
+   "406b27",
+   "the soul, it is there said, is in movement",
+   "τῷ γὰρ κινεῖσθαι αὐτὴν",
+   "medium",
+   "‘moves its body’ (κινεῖν τὸ σῶμα) is this line’s too, but is the end of the clause before"
+  ],
+  [
+   "406b28",
+   "and so owing to their mutual implication",
+   "τὸ συμπεπλέχθαι πρὸς αὐτό",
+   "medium",
+   "Smith puts the reason before καὶ τὸ σῶμα κινεῖν of 406b27"
+  ],
+  [
+   "406b29",
+   "and dividing it in accordance",
+   "καὶ μεμερισμένην",
+   "high",
+   ""
+  ],
+  [
+   "406b30",
+   "in order that it may possess",
+   "αἴσθησίν τε σύμφυτον ἁρμονίας ἔχῃ",
+   "high",
+   ""
+  ],
+  [
+   "406b31",
+   "the Demiurge bent the straight line",
+   "τὴν εὐθυωρίαν εἰς κύκλον κατέκαμψεν",
+   "high",
+   ""
+  ],
+  [
+   "406b32",
+   "this single circle he divided",
+   "διελὼν ἐκ τοῦ ἑνὸς",
+   "high",
+   ""
+  ],
+  [
+   "407a1",
+   "one of these he subdivided",
+   "πάλιν τὸν ἕνα διεῖλεν",
+   "high",
+   ""
+  ],
+  [
+   "407a2",
+   "with the local movements of the heavens",
+   "οὐρανοῦ φορὰς",
+   "medium",
+   "Smith puts the soul’s movements first; they stand on this line too"
+  ]
+ ],
+ "smith_end": "to say that the soul is a spatial magnitude",
+ "starts": [
+  {
+   "line": "406b15",
+   "gr": "ἔνιοι δὲ καὶ",
+   "ids": [
+    "I.2.2.1.1.1.2",
+    "I.2.2.1.1.1.2.1",
+    "I.2.2.1.1.1.2.1.1"
+   ],
+   "smith_line": "406b15",
+   "smith_at": "Some go so far as to hold",
+   "moerbeke": "Quidam autem et movere animam dicunt",
+   "conf": "high",
+   "why": "the ‘quidam autem et movere’ of n. 69; n. 88 is on Democritus"
+  },
+  {
+   "line": "406b22",
+   "gr": "ἡμεῖς δ’ ἐρωτήσομεν",
+   "ids": [
+    "I.2.2.1.1.1.2.1.2",
+    "I.2.2.1.1.1.2.1.2.1"
+   ],
+   "smith_line": "406b22",
+   "smith_at": "We must urge the question",
+   "moerbeke": "Nos autem interrogabimus",
+   "pointer": [
+    89,
+    "nos autem"
+   ],
+   "conf": "high",
+   "why": "n. 89 is on the soul as cause of rest"
+  },
+  {
+   "line": "406b24",
+   "gr": "ὅλως δ’ οὐχ οὕτω",
+   "ids": [
+    "I.2.2.1.1.1.2.1.2.2"
+   ],
+   "smith_line": "406b24",
+   "smith_at": "And, in general, we may object",
+   "moerbeke": "Omnino autem non sic videtur",
+   "pointer": [
+    90,
+    "omnino autem"
+   ],
+   "conf": "high",
+   "why": "n. 90 is on will and understanding"
+  },
+  {
+   "line": "406b26",
+   "gr": "τὸν αὐτὸν δὲ τρόπον καὶ ὁ Τίμαιος",
+   "ids": [
+    "I.2.2.1.1.1.2.2",
+    "I.2.2.1.1.1.2.2.1",
+    "I.2.2.1.1.1.2.2.1.1"
+   ],
+   "smith_line": "406b26",
+   "smith_at": "It is in the same fashion",
+   "moerbeke": "Eodem autem modo et Thymeus",
+   "pointer": [
+    91,
+    "eodem autem"
+   ],
+   "conf": "high",
+   "why": "n. 91 is on Timaeus’ likeness to Democritus"
+  },
+  {
+   "line": "406b28",
+   "gr": "συνεστηκυῖαν γὰρ ἐκ τῶν στοιχείων",
+   "ids": [
+    "I.2.2.1.1.1.2.2.1.2",
+    "I.2.2.1.1.1.2.2.1.2.1"
+   ],
+   "smith_line": "406b28",
+   "smith_at": "After compounding the soul",
+   "moerbeke": "Constitutam enim ex elementis",
+   "pointer": [
+    92,
+    "constitutam autem"
+   ],
+   "conf": "high",
+   "why": "n. 92–98 are on the elements and the harmonic numbers"
+  },
+  {
+   "line": "406b31",
+   "gr": "τὴν εὐθυωρίαν εἰς κύκλον κατέκαμψεν",
+   "ids": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "smith_line": "406b31",
+   "smith_at": "the Demiurge bent the straight line",
+   "moerbeke": "Aspectum rectum in circulum reflexit",
+   "pointer": [
+    99,
+    "aspectum rectum"
+   ],
+   "conf": "high",
+   "why": "n. 99 and after are on the line, the circles, and the heavens"
+  }
+ ],
+ "paras": [
+  {
+   "n": 87,
+   "nodes": [
+    "I.2.2.1.1.1.2"
+   ],
+   "from": "406b15",
+   "to": "407a2",
+   "conf": "high",
+   "why": "divides the text; the part runs on past this lecture",
+   "sets_out": true
+  },
+  {
+   "n": 88,
+   "nodes": [
+    "I.2.2.1.1.1.2.1.1"
+   ],
+   "from": "406b15",
+   "to": "406b22",
+   "conf": "high",
+   "why": "Democritus, Philippus, and the round atoms"
+  },
+  {
+   "n": 89,
+   "nodes": [
+    "I.2.2.1.1.1.2.1.2.1"
+   ],
+   "from": "406b22",
+   "to": "406b24",
+   "conf": "high",
+   "why": "the soul causes rest too"
+  },
+  {
+   "n": 90,
+   "nodes": [
+    "I.2.2.1.1.1.2.1.2.2"
+   ],
+   "from": "406b24",
+   "to": "406b25",
+   "conf": "high",
+   "why": "the soul moves by will and understanding"
+  },
+  {
+   "n": 91,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.1"
+   ],
+   "from": "406b26",
+   "to": "406b28",
+   "conf": "high",
+   "why": "divides Plato’s opinion, then expounds the likeness to Democritus"
+  },
+  {
+   "n": 92,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.1"
+   ],
+   "from": "406b28",
+   "to": "406b28",
+   "conf": "high",
+   "why": "divides the text, then begins on ‘ex elementis’: one and two, odd and even"
+  },
+  {
+   "n": 93,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.1"
+   ],
+   "from": "406b28",
+   "to": "406b28",
+   "conf": "medium",
+   "why": "a sign, from the Physics, for the same and the other as elements; no words of its own"
+  },
+  {
+   "n": 94,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.1"
+   ],
+   "from": "406b28",
+   "to": "406b28",
+   "conf": "high",
+   "why": "‘constitutam ex elementis’"
+  },
+  {
+   "n": 95,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.1"
+   ],
+   "from": "406b29",
+   "to": "406b29",
+   "conf": "medium",
+   "why": "what harmonic proportions are; leads up to ‘secundum harmonicos numeros’"
+  },
+  {
+   "n": 96,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.1"
+   ],
+   "from": "406b29",
+   "to": "406b29",
+   "conf": "high",
+   "why": "‘dispartitam secundum harmonicos numeros’"
+  },
+  {
+   "n": 97,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.1"
+   ],
+   "from": "406b29",
+   "to": "406b30",
+   "conf": "high",
+   "why": "‘sensum connaturalem harmoniae’; the ‘that’ stands on 406b29"
+  },
+  {
+   "n": 98,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.1"
+   ],
+   "from": "406b30",
+   "to": "406b31",
+   "conf": "high",
+   "why": "‘ut omne feratur secundum consonantes motus’"
+  },
+  {
+   "n": 99,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "from": "406b31",
+   "to": "406b32",
+   "conf": "medium",
+   "why": "the numbers set in a straight line, then in two lines; the two circles are on 406b32"
+  },
+  {
+   "n": 100,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "from": "406b31",
+   "to": "406b32",
+   "conf": "medium",
+   "why": "the two lines cross like a Chi; ‘dupliciter coordinatos’ comes in n. 106"
+  },
+  {
+   "n": 101,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "from": "406b31",
+   "to": "406b31",
+   "conf": "medium",
+   "why": "the numbers come round as in a circle"
+  },
+  {
+   "n": 102,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "from": "406b31",
+   "to": "406b32",
+   "conf": "medium",
+   "why": "the straight look and the circle in the soul, and the two circles of like and unlike"
+  },
+  {
+   "n": 103,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "from": "406b31",
+   "to": "407a2",
+   "conf": "medium",
+   "why": "the two circular movements of the heavens; no words quoted, so the part’s lines"
+  },
+  {
+   "n": 104,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "from": "406b31",
+   "to": "407a2",
+   "conf": "medium",
+   "why": "the first movement and the greater circle; no words quoted, so the part’s lines"
+  },
+  {
+   "n": 105,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "from": "406b31",
+   "to": "407a1",
+   "conf": "high",
+   "why": "the seven circles, then ‘Sic ergo legenda est litera’; he goes back to ‘ut omne’, 406b30, for the construing"
+  },
+  {
+   "n": 106,
+   "nodes": [
+    "I.2.2.1.1.1.2.2.1.2.2"
+   ],
+   "from": "406b32",
+   "to": "407a2",
+   "conf": "high",
+   "why": "‘dupliciter coordinatos’ to ‘animae motus’"
+  }
+ ],
+ "marks": [
+  {
+   "n": 87,
+   "la": "eodem autem modo",
+   "en": "In the same way",
+   "greek": [
+    [
+     "406b26",
+     "τὸν αὐτὸν δὲ τρόπον"
+    ]
+   ]
+  },
+  {
+   "n": 87,
+   "la": "alia autem quaedam opinio",
+   "en": "There is another opinion",
+   "greek": [
+    [
+     "407b27",
+     "Καὶ ἄλλη δέ τις δόξα"
+    ]
+   ]
+  },
+  {
+   "n": 87,
+   "la": "nos autem interrogabimus",
+   "greek": [
+    [
+     "406b22",
+     "ἡμεῖς δ’ ἐρωτήσομεν"
+    ]
+   ]
+  },
+  {
+   "n": 88,
+   "la": "animam movere corpus in quo est, sicut ipsa movetur",
+   "en": "each soul moved its own body in a manner corresponding to the movement in itself",
+   "greek": [
+    [
+     "406b16",
+     "κινεῖν φασι τὴν ψυχὴν τὸ σῶμα ἐν ᾧ ἐστιν, ὡς αὐτὴ κινεῖται"
+    ]
+   ]
+  },
+  {
+   "n": 88,
+   "la": "argentum fusile",
+   "en": "quicksilver",
+   "greek": [
+    [
+     "406b19",
+     "ἄργυρον χυτόν"
+    ]
+   ]
+  },
+  {
+   "n": 88,
+   "la": "indivisibiles sphaerae",
+   "en": "indivisible spheres",
+   "greek": [
+    [
+     "406b20",
+     "τὰς ἀδιαιρέτους"
+    ],
+    [
+     "406b21",
+     "σφαίρας"
+    ]
+   ]
+  },
+  {
+   "n": 88,
+   "la": "numquam quiescunt",
+   "en": "incessant movement",
+   "greek": [
+    [
+     "406b21",
+     "μηδέποτε μένειν"
+    ]
+   ]
+  },
+  {
+   "n": 88,
+   "la": "contrahunt et movent totum corpus",
+   "en": "made the whole body cohere and move",
+   "greek": [
+    [
+     "406b21",
+     "συνεφέλκειν"
+    ],
+    [
+     "406b22",
+     "καὶ κινεῖν τὸ σῶμα πᾶν"
+    ]
+   ]
+  },
+  {
+   "n": 89,
+   "la": "nos autem",
+   "en": "Now, what we",
+   "greek": [
+    [
+     "406b22",
+     "ἡμεῖς δ’"
+    ]
+   ]
+  },
+  {
+   "n": 89,
+   "la": "difficile aut impossibile est dicere",
+   "en": "he could hardly maintain",
+   "greek": [
+    [
+     "406b23",
+     "χαλεπὸν ἢ καὶ"
+    ],
+    [
+     "406b24",
+     "ἀδύνατον εἰπεῖν"
+    ]
+   ]
+  },
+  {
+   "n": 90,
+   "la": "omnino autem",
+   "en": "The soul seems",
+   "greek": [
+    [
+     "406b24",
+     "ὅλως δ’ οὐχ οὕτω φαίνεται κινεῖν ἡ ψυχὴ"
+    ]
+   ]
+  },
+  {
+   "n": 90,
+   "la": "per voluntatem et intellectum",
+   "en": "from mind and will",
+   "greek": [
+    [
+     "406b25",
+     "διὰ προαιρέσεώς τινος καὶ νοήσεως"
+    ]
+   ]
+  },
+  {
+   "n": 91,
+   "la": "eodem autem",
+   "en": "In the same way",
+   "greek": [
+    [
+     "406b26",
+     "τὸν αὐτὸν δὲ τρόπον"
+    ]
+   ]
+  },
+  {
+   "n": 91,
+   "la": "primum quidem igitur",
+   "en": "Now in the first place",
+   "greek": [
+    [
+     "407a2",
+     "πρῶτον μὲν οὖν"
+    ]
+   ]
+  },
+  {
+   "n": 91,
+   "la": "constitutam autem ex elementis",
+   "greek": [
+    [
+     "406b28",
+     "συνεστηκυῖαν γὰρ ἐκ τῶν στοιχείων"
+    ]
+   ]
+  },
+  {
+   "n": 91,
+   "la": "Timaeus",
+   "en": "Timaeus",
+   "greek": [
+    [
+     "406b26",
+     "ὁ Τίμαιος"
+    ]
+   ]
+  },
+  {
+   "n": 92,
+   "la": "constitutam autem",
+   "en": "Being compounded",
+   "greek": [
+    [
+     "406b28",
+     "συνεστηκυῖαν γὰρ"
+    ]
+   ]
+  },
+  {
+   "n": 92,
+   "la": "aspectum rectum in circulum reflexit",
+   "en": "God bent",
+   "greek": [
+    [
+     "406b31",
+     "τὴν εὐθυωρίαν εἰς κύκλον κατέκαμψεν"
+    ]
+   ]
+  },
+  {
+   "n": 94,
+   "la": "constitutam ex elementis",
+   "en": "constituted by these elements",
+   "greek": [
+    [
+     "406b28",
+     "συνεστηκυῖαν γὰρ ἐκ τῶν στοιχείων"
+    ]
+   ]
+  },
+  {
+   "n": 96,
+   "la": "dispartitam",
+   "en": "divided",
+   "greek": [
+    [
+     "406b29",
+     "μεμερισμένην"
+    ]
+   ]
+  },
+  {
+   "n": 96,
+   "la": "secundum harmonicos numeros",
+   "en": "according to harmonic numbers",
+   "greek": [
+    [
+     "406b29",
+     "κατὰ τοὺς ἁρμονικοὺς ἀριθμούς"
+    ]
+   ]
+  },
+  {
+   "n": 97,
+   "la": "anima habet sensum, id est cognitionem connaturalem harmoniae",
+   "en": "a connatural sense (i.e. knowledge) of harmony",
+   "greek": [
+    [
+     "406b30",
+     "αἴσθησίν τε σύμφυτον ἁρμονίας ἔχῃ"
+    ]
+   ]
+  },
+  {
+   "n": 98,
+   "la": "et ut omne, id est universum feratur secundum consonantes motus",
+   "en": "that the whole (i.e. Universe) be borne along with well-attuned motions",
+   "greek": [
+    [
+     "406b30",
+     "καὶ τὸ πᾶν φέρηται"
+    ],
+    [
+     "406b31",
+     "συμφώνους φοράς"
+    ]
+   ]
+  },
+  {
+   "n": 99,
+   "la": "aspectum rectum",
+   "en": "God bent",
+   "greek": [
+    [
+     "406b31",
+     "τὴν εὐθυωρίαν"
+    ]
+   ]
+  },
+  {
+   "n": 102,
+   "la": "aspectum rectum",
+   "en": "a direct knowing",
+   "greek": [
+    [
+     "406b31",
+     "τὴν εὐθυωρίαν"
+    ]
+   ]
+  },
+  {
+   "n": 105,
+   "la": "dividitur in septem circulos",
+   "en": "It divides into seven circles",
+   "greek": [
+    [
+     "407a1",
+     "διεῖλεν εἰς ἑπτὰ κύκλους"
+    ]
+   ]
+  },
+  {
+   "n": 105,
+   "la": "ut omne, id est universum, feratur secundum consonantes motus",
+   "en": "borne along with well-attuned motions",
+   "greek": [
+    [
+     "406b30",
+     "τὸ πᾶν φέρηται"
+    ],
+    [
+     "406b31",
+     "συμφώνους φοράς"
+    ]
+   ]
+  },
+  {
+   "n": 105,
+   "la": "aspectum rectum. Deus reflexit in circulum",
+   "en": "bent the straight line into a circle",
+   "greek": [
+    [
+     "406b31",
+     "τὴν εὐθυωρίαν εἰς κύκλον κατέκαμψεν"
+    ]
+   ]
+  },
+  {
+   "n": 105,
+   "la": "dividens ex uno",
+   "en": "dividing this one circle",
+   "greek": [
+    [
+     "406b32",
+     "διελὼν ἐκ τοῦ ἑνὸς"
+    ]
+   ]
+  },
+  {
+   "n": 105,
+   "la": "in duos circulos",
+   "en": "into two",
+   "greek": [
+    [
+     "406b32",
+     "δύο κύκλους"
+    ]
+   ]
+  },
+  {
+   "n": 106,
+   "la": "dupliciter coordinatos",
+   "en": "adjusted at two points",
+   "greek": [
+    [
+     "406b32",
+     "δισσαχῇ συνημμένους"
+    ]
+   ]
+  },
+  {
+   "n": 106,
+   "la": "Iterum unum",
+   "en": "again one",
+   "greek": [
+    [
+     "407a1",
+     "πάλιν τὸν ἕνα"
+    ]
+   ]
+  },
+  {
+   "n": 106,
+   "la": "divisit in septem circulos",
+   "en": "he divided into seven circles",
+   "greek": [
+    [
+     "407a1",
+     "διεῖλεν εἰς ἑπτὰ κύκλους"
+    ]
+   ]
+  },
+  {
+   "n": 106,
+   "la": "tamquam caeli motus essent animae motus",
+   "en": "as though the heavenly motions were the soul’s motions",
+   "greek": [
+    [
+     "407a1",
+     "ὡς οὔσας τὰς τοῦ"
+    ],
+    [
+     "407a2",
+     "οὐρανοῦ φορὰς τὰς τῆς ψυχῆς κινήσεις"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 92,
+   "la": "in Timaeo",
+   "en": "in the Timaeus",
+   "work": null,
+   "why": "Plato, Timaeus 35a–36d, on the world soul; not held"
+  },
+  {
+   "n": 93,
+   "la": "in tertio physicorum",
+   "en": "in the Physics, Book III",
+   "work": "Phys",
+   "cited": "203a13",
+   "lines": [
+    "203a10",
+    "203a15"
+   ],
+   "en_from": "Further, the Pythagoreans identify the infinite with the even.",
+   "en_to": "in the other it is always the same.",
+   "conf": "high",
+   "why": "σημεῖον δ’ εἶναι τούτου: the gnomons round the one, where the figure stays the same or is always other"
+  },
+  {
+   "n": 95,
+   "la": "in musica",
+   "en": "De Musica, I, 10",
+   "work": null,
+   "why": "Boethius, De institutione musica I.10, as Foster and Humphries give it; not held"
+  },
+  {
+   "n": 105,
+   "la": "in Timaeo",
+   "en": "in the Timaeus",
+   "work": null,
+   "why": "Plato, Timaeus 36d, six divisions and seven circles; not held"
+  }
+ ],
+ "doubts": [
+  "N. 95: ‘sesquialtera proportio causat consonantiam, quae dicitur Diatessaron’ has lost words. Three to two is the fifth, as the same paragraph says later; the fourth is ‘sesquitertia’. Foster and Humphries supply the missing piece in brackets.",
+  "N. 105: the full stop in ‘aspectum rectum. Deus reflexit in circulum’ is misplaced; ‘aspectum rectum’ is the object of ‘reflexit’.",
+  "N. 91 and 92 quote ‘constitutam autem’ where our Moerbeke has ‘Constitutam enim’ (γὰρ).",
+  "N. 93: Foster and Humphries print a stray ‘2’ after ‘the same type of number’.",
+  "N. 105 goes back to ‘ut omne’ (406b30), which belongs to the part before; its lines are given from 406b31, where its own part begins.",
+  "N. 88 and Moerbeke differ over the statue: Venus in Aquinas, Minerva in our Moerbeke, Ἀφροδίτην in the Greek."
+ ]
+}
