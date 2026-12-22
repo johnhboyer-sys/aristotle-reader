@@ -1,0 +1,547 @@
+{
+ "book": 3,
+ "lecture": 9,
+ "smith": [
+  [
+   "429b23",
+   "The problem might be suggested",
+   "δ’ ἄν τις, εἰ ὁ νοῦς ἁπλοῦν ἐστὶ",
+   "high",
+   "opens with ἀπορήσειε at the end of b22"
+  ],
+  [
+   "429b24",
+   "and has nothing in common",
+   "μηθὲν ἔχει κοινόν",
+   "high",
+   "opens with καὶ μηθενὶ at the end of b23"
+  ],
+  [
+   "429b25",
+   "For interaction between two",
+   "ᾗ γάρ τι κοινὸν ἀμφοῖν ὑπάρχει",
+   "medium",
+   "“if thinking is a passive affection” (εἰ τὸ νοεῖν πάσχειν τί ἐστιν, b24–25) stands early, in b23"
+  ],
+  [
+   "429b26",
+   "is held to require",
+   "μὲν ποιεῖν δοκεῖ τὸ δὲ πάσχειν",
+   "medium",
+   "Smith recasts the sentence: “community of nature” (κοινὸν, b25) follows, “interaction” (b26) comes before"
+  ],
+  [
+   "429b27",
+   "For if mind is thinkable",
+   "εἰ μὴ κατ’ ἄλλο αὐτὸς",
+   "medium",
+   "“mind will belong to everything” (τοῖς ἄλλοις νοῦς ὑπάρξει) comes after the words of b28"
+  ],
+  [
+   "429b28",
+   "and what is thinkable is in kind",
+   "ἓν δέ τι τὸ νοητὸν εἴδει",
+   "medium",
+   "holds “mind will belong to everything” (b27) too"
+  ],
+  [
+   "429b29",
+   "which makes them all thinkable",
+   "ποιεῖ νοητὸν αὐτὸν ὥσπερ τἆλλα",
+   "high",
+   "opens with ὃ at the end of b28"
+  ],
+  [
+   "429b30",
+   "involving a common element",
+   "κοινόν τι",
+   "medium",
+   "“already disposed of” renders διῄρηται πρότερον here; the clause opens in b29"
+  ],
+  [
+   "429b31",
+   "though actually it is nothing",
+   "ἀλλ’ ἐντελεχείᾳ οὐδέν",
+   "high",
+   ""
+  ],
+  [
+   "430a1",
+   "just as characters may be",
+   "ὥσπερ ἐν γραμματείῳ",
+   "high",
+   ""
+  ],
+  [
+   "430a2",
+   "this is exactly what happens",
+   "ὅπερ συμβαίνει ἐπὶ τοῦ νοῦ",
+   "high",
+   ""
+  ],
+  [
+   "430a3",
+   "in exactly the same way",
+   "ὥσπερ τὰ νοητά",
+   "high",
+   ""
+  ],
+  [
+   "430a4",
+   "what thinks and what is thought",
+   "τὸ νοοῦν καὶ τὸ νοούμενον",
+   "high",
+   ""
+  ],
+  [
+   "430a5",
+   "and its object are identical",
+   "τὸ οὕτως ἐπιστητὸν τὸ αὐτό ἐστιν",
+   "medium",
+   "the pair “speculative knowledge and its object” is parted, since the line opens with its second half"
+  ],
+  [
+   "430a6",
+   "(b) In the case of those",
+   "ἐν δὲ τοῖς ἔχουσιν ὕλην",
+   "high",
+   ""
+  ],
+  [
+   "430a7",
+   "It follows that while they",
+   "ὥστ’ ἐκείνοις μὲν οὐχ ὑπάρξει νοῦς",
+   "medium",
+   "“of the objects of thought” (ἔστι τῶν νοητῶν) stands inside the clause of a6"
+  ],
+  [
+   "430a8",
+   "(for mind is a potentiality",
+   "γὰρ ὕλης δύναμις ὁ νοῦς",
+   "high",
+   "opens with ἄνευ at the end of a7"
+  ],
+  [
+   "430a9",
+   "mind may yet be thinkable",
+   "ὑπάρξει",
+   "medium",
+   "the clause opens in a8 (ἐκείνῳ δὲ τὸ νοητὸν); it is put here so that the lecture’s last line has its English"
+  ]
+ ],
+ "smith_end": "Since in every class of things",
+ "starts": [
+  {
+   "line": "429b22",
+   "gr": "ἀπορήσειε",
+   "ids": [
+    "III.3.1.1.1.1.3",
+    "III.3.1.1.1.1.3.1",
+    "III.3.1.1.1.1.3.1.a1"
+   ],
+   "smith_line": "429b23",
+   "smith_at": "The problem might be suggested",
+   "moerbeke": "Dubitabit autem utique aliquis",
+   "conf": "high",
+   "why": "the lecture’s first words, quoted in n. 671 (“dubitabit autem aliquis”); the first doubt is the same sentence"
+  },
+  {
+   "line": "429b26",
+   "gr": "ἔτι δ’ εἰ νοητὸς",
+   "ids": [
+    "III.3.1.1.1.1.3.1.a2"
+   ],
+   "smith_line": "429b26",
+   "smith_at": "Again it might be asked",
+   "moerbeke": "Amplius autem si intelligibilis et ipse",
+   "pointer": [
+    721,
+    "amplius autem"
+   ],
+   "conf": "high",
+   "why": "“amplius autem” = Amplius autem si intelligibilis = ἔτι δ’ εἰ νοητὸς"
+  },
+  {
+   "line": "429b29",
+   "gr": "ἢ τὸ μὲν πάσχειν",
+   "ids": [
+    "III.3.1.1.1.1.3.2",
+    "III.3.1.1.1.1.3.2.1"
+   ],
+   "smith_line": "429b29",
+   "smith_at": "(1) Have not we already",
+   "moerbeke": "Aut pati quidem secundum commune",
+   "pointer": [
+    722,
+    "aut pati"
+   ],
+   "conf": "high",
+   "why": "“aut pati” = Aut pati quidem = ἢ τὸ μὲν πάσχειν"
+  },
+  {
+   "line": "430a2",
+   "gr": "καὶ αὐτὸς δὲ νοητός",
+   "ids": [
+    "III.3.1.1.1.1.3.2.2",
+    "III.3.1.1.1.1.3.2.2.1"
+   ],
+   "smith_line": "430a2",
+   "smith_at": "(2) Mind is itself",
+   "moerbeke": "Et ipse autem intelligibilis est",
+   "pointer": [
+    724,
+    "et ipse"
+   ],
+   "conf": "high",
+   "why": "“et ipse” = Et ipse autem intelligibilis = καὶ αὐτὸς δὲ νοητός"
+  },
+  {
+   "line": "430a5",
+   "gr": "τοῦ δὲ μὴ ἀεὶ νοεῖν",
+   "ids": [
+    "III.3.1.1.1.1.3.2.2.2"
+   ],
+   "smith_line": "430a5",
+   "smith_at": "(Why mind is not always",
+   "moerbeke": "Non autem semper intelligendi causa",
+   "pointer": [
+    727,
+    "non autem"
+   ],
+   "conf": "high",
+   "why": "“non autem” (n. 724 “non autem semper”) = Non autem semper intelligendi = τοῦ δὲ μὴ ἀεὶ νοεῖν"
+  }
+ ],
+ "paras": [
+  {
+   "n": 720,
+   "nodes": [
+    "III.3.1.1.1.1.3.1.a1"
+   ],
+   "from": "429b22",
+   "to": "429b26",
+   "conf": "high",
+   "why": "divides, then expounds the first doubt"
+  },
+  {
+   "n": 721,
+   "nodes": [
+    "III.3.1.1.1.1.3.1.a2"
+   ],
+   "from": "429b26",
+   "to": "429b29",
+   "conf": "high",
+   "why": "the second doubt: is the intellect itself intelligible?"
+  },
+  {
+   "n": 722,
+   "nodes": [
+    "III.3.1.1.1.1.3.2.1"
+   ],
+   "from": "429b29",
+   "to": "430a2",
+   "conf": "high",
+   "why": "in potency only, as a tablet with nothing written"
+  },
+  {
+   "n": 723,
+   "nodes": [
+    "III.3.1.1.1.1.3.2.1"
+   ],
+   "from": "429b29",
+   "to": "430a2",
+   "conf": "high",
+   "why": "against the old naturalists and Plato, from this solution"
+  },
+  {
+   "n": 724,
+   "nodes": [
+    "III.3.1.1.1.1.3.2.2.1"
+   ],
+   "from": "430a2",
+   "to": "430a5",
+   "conf": "high",
+   "why": "divides, then expounds: intelligible as other things are"
+  },
+  {
+   "n": 725,
+   "nodes": [
+    "III.3.1.1.1.1.3.2.2.1"
+   ],
+   "from": "430a2",
+   "to": "430a5",
+   "conf": "high",
+   "why": "why it is not understood through its own essence"
+  },
+  {
+   "n": 726,
+   "nodes": [
+    "III.3.1.1.1.1.3.2.2.1"
+   ],
+   "from": "430a2",
+   "to": "430a5",
+   "conf": "high",
+   "why": "the contrast with God and the separate substances"
+  },
+  {
+   "n": 727,
+   "nodes": [
+    "III.3.1.1.1.1.3.2.2.2"
+   ],
+   "from": "430a5",
+   "to": "430a9",
+   "conf": "high",
+   "why": "why it does not always understand; things that have matter"
+  }
+ ],
+ "marks": [
+  {
+   "n": 720,
+   "la": "aut pati",
+   "en": "Or what about the receptivity",
+   "greek": [
+    [
+     "429b29",
+     "ἢ τὸ μὲν πάσχειν"
+    ]
+   ]
+  },
+  {
+   "n": 721,
+   "la": "amplius autem",
+   "en": "Again, if it is",
+   "greek": [
+    [
+     "429b26",
+     "ἔτι δ’ εἰ"
+    ]
+   ]
+  },
+  {
+   "n": 722,
+   "la": "aut pati",
+   "en": "Or what about the receptivity",
+   "greek": [
+    [
+     "429b29",
+     "ἢ τὸ μὲν πάσχειν"
+    ]
+   ]
+  },
+  {
+   "n": 722,
+   "la": "secundum aliquid commune",
+   "en": "in a general sense",
+   "greek": [
+    [
+     "429b29",
+     "κατὰ"
+    ],
+    [
+     "429b30",
+     "κοινόν τι"
+    ]
+   ]
+  },
+  {
+   "n": 722,
+   "la": "in tabula, in qua nihil est actu scriptum",
+   "en": "a sheet of paper on which no word is yet written",
+   "greek": [
+    [
+     "430a1",
+     "ἐν γραμματείῳ ᾧ μηθὲν ἐνυπάρχει ἐντελεχείᾳ γεγραμμένον"
+    ]
+   ]
+  },
+  {
+   "n": 724,
+   "la": "et ipse",
+   "en": "And it is itself",
+   "greek": [
+    [
+     "430a2",
+     "καὶ αὐτὸς"
+    ]
+   ]
+  },
+  {
+   "n": 724,
+   "la": "non autem semper",
+   "en": "The reason why there is not",
+   "greek": [
+    [
+     "430a5",
+     "τοῦ δὲ μὴ ἀεὶ"
+    ]
+   ]
+  },
+  {
+   "n": 724,
+   "la": "in his quae sunt sine materia",
+   "en": "in things separated from the material",
+   "greek": [
+    [
+     "430a3",
+     "ἐπὶ μὲν γὰρ τῶν ἄνευ ὕλης"
+    ]
+   ]
+  },
+  {
+   "n": 724,
+   "la": "idem est intellectus et quod intelligitur",
+   "en": "the understanding and the understood are one being",
+   "greek": [
+    [
+     "430a3",
+     "τὸ αὐτό ἐστι"
+    ],
+    [
+     "430a4",
+     "τὸ νοοῦν καὶ τὸ νοούμενον"
+    ]
+   ]
+  },
+  {
+   "n": 724,
+   "la": "scientia speculativa, et sic scibile",
+   "en": "Speculative knowledge and what is knowable",
+   "greek": [
+    [
+     "430a4",
+     "ἡ γὰρ ἐπιστήμη ἡ θεωρητικὴ καὶ"
+    ],
+    [
+     "430a5",
+     "τὸ οὕτως ἐπιστητὸν"
+    ]
+   ]
+  },
+  {
+   "n": 727,
+   "la": "non autem",
+   "en": "The reason why",
+   "greek": [
+    [
+     "430a5",
+     "τοῦ δὲ μὴ ἀεὶ"
+    ]
+   ]
+  },
+  {
+   "n": 727,
+   "la": "causa non semper intelligendi",
+   "en": "not always understanding",
+   "greek": [
+    [
+     "430a5",
+     "τοῦ δὲ μὴ ἀεὶ νοεῖν τὸ"
+    ],
+    [
+     "430a6",
+     "αἴτιον"
+    ]
+   ]
+  },
+  {
+   "n": 727,
+   "la": "intellectus talium",
+   "en": "mind that understands such things",
+   "greek": [
+    [
+     "430a8",
+     "ὁ νοῦς τῶν τοιούτων"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 720,
+   "la": "in primo de generatione",
+   "en": "in Book I of the De Generatione",
+   "work": "GC",
+   "cited": "328a20",
+   "lines": [
+    "328a18",
+    "328a22"
+   ],
+   "en_from": "Moreover, some things-viz.",
+   "en_to": "act without themselves suffering action.",
+   "conf": "high",
+   "why": "On Generation and Corruption I 10: things with the same matter act on one another and are acted on"
+  },
+  {
+   "n": 721,
+   "la": "intellectus factus in actu, etiam seipsum intelligit",
+   "en": "once the mind is in act it can understand itself",
+   "work": "DA",
+   "aristotle": [
+    [
+     "429b9",
+     "καὶ αὐτὸς δι’ αὑτοῦ τότε δύναται νοεῖν"
+    ]
+   ],
+   "conf": "high",
+   "why": "“supra dixit”: the last words before the treatment of its object"
+  },
+  {
+   "n": 724,
+   "la": "sensibile in actu et sensus in actu sunt unum",
+   "en": "the actually sensed object and the actually sensing subject are one being",
+   "work": "DA",
+   "aristotle": [
+    [
+     "425b26",
+     "ἡ δὲ τοῦ αἰσθητοῦ ἐνέργεια καὶ τῆς αἰσθήσεως ἡ αὐτὴ μέν ἐστι"
+    ],
+    [
+     "425b27",
+     "καὶ μία"
+    ]
+   ],
+   "conf": "high",
+   "why": "“supra dixit”: the act of the sensible and of the sense is one"
+  },
+  {
+   "n": 724,
+   "la": "sicut res sunt separabiles a materia, sic sunt et quae sunt circa intellectum",
+   "en": "things become objects of the understanding just in the degree that they can be separated from matter",
+   "work": "DA",
+   "aristotle": [
+    [
+     "429b21",
+     "ὅλως ἄρα ὡς χωριστὰ τὰ"
+    ],
+    [
+     "429b22",
+     "πράγματα τῆς ὕλης, οὕτω καὶ τὰ περὶ τὸν νοῦν"
+    ]
+   ],
+   "conf": "high",
+   "why": "“supra dixit”: the last words of the lecture before, quoted"
+  },
+  {
+   "n": 725,
+   "la": "in nono metaphysicae",
+   "en": "in Book IX of the Metaphysics",
+   "work": "Meta",
+   "cited": "1051a30",
+   "lines": [
+    "1051a29",
+    "1051a33"
+   ],
+   "en_from": "Obviously, therefore, the potentially existing constructions",
+   "en_to": "later in generation than the corresponding potency).",
+   "conf": "high",
+   "why": "Metaphysics IX 9: constructions are found by being brought to act, since thinking is an act"
+  }
+ ],
+ "doubts": [
+  "n. 722, Latin: the first sentence (“dicens, quod sicut prius distinctum est de passione … et est aliquod pati, quod dicitur secundum receptionem tantum”) has no main clause; words may be missing.",
+  "n. 722, English: a stray quotation mark at “in ‘common and mutually exclusive”.",
+  "n. 724, Latin: the full stop in “in his quae sunt sine materia. Id est si accipiamus” should be a comma.",
+  "At 429b28 Smith makes the mind hold something “which makes them all thinkable”; the Greek, Moerbeke, and Aquinas say what makes the mind itself (αὐτὸν) thinkable, like the rest.",
+  "430a9 has one word (ὑπάρξει), which by the rule would stay with 430a8; “mind may yet be thinkable” is given to it, since the last line of a lecture must have English."
+ ]
+}
