@@ -1,0 +1,696 @@
+{
+ "book": 3,
+ "lecture": 13,
+ "smith": [
+  [
+   "431b20",
+   "Let us now summarize our results",
+   "συγκεφαλαιώσαντες",
+   "high",
+   ""
+  ],
+  [
+   "431b21",
+   "and repeat that the soul is in a way",
+   "εἴπωμεν πάλιν ὅτι ἡ ψυχὴ",
+   "high",
+   ""
+  ],
+  [
+   "431b22",
+   "for existing things are either",
+   "τὰ ὄντα ἢ νοητά",
+   "high",
+   ""
+  ],
+  [
+   "431b23",
+   "what is knowable, and sensation",
+   "τὰ ἐπιστητά",
+   "high",
+   ""
+  ],
+  [
+   "431b24",
+   "we must inquire",
+   "δεῖ ζητεῖν",
+   "high",
+   ""
+  ],
+  [
+   "431b25",
+   "potential knowledge and sensation",
+   "ἡ μὲν δυνάμει",
+   "high",
+   ""
+  ],
+  [
+   "431b26",
+   "to actualities",
+   "εἰς τὰ ἐντελεχείᾳ",
+   "high",
+   ""
+  ],
+  [
+   "431b27",
+   "are potentially these objects",
+   "δυνάμει ταὐτά ἐστι",
+   "high",
+   ""
+  ],
+  [
+   "431b28",
+   "the other what is sensible",
+   "δὲ <τὸ> αἰσθητόν",
+   "high",
+   ""
+  ],
+  [
+   "431b29",
+   "The former alternative",
+   "μὲν δὴ οὔ",
+   "high",
+   ""
+  ],
+  [
+   "432a1",
+   "It follows that the soul",
+   "ὥστε ἡ ψυχὴ",
+   "high",
+   ""
+  ],
+  [
+   "432a2",
+   "is a tool of tools",
+   "ὄργανόν ἐστιν ὀργάνων",
+   "high",
+   ""
+  ],
+  [
+   "432a3",
+   "Since according to common agreement",
+   "ἐπεὶ δὲ οὐδὲ πρᾶγμα οὐθὲν ἔστι",
+   "high",
+   ""
+  ],
+  [
+   "432a4",
+   "outside and separate in existence",
+   "παρὰ",
+   "medium",
+   "according to common agreement renders ὡς δοκεῖ on this line, but Smith puts it first"
+  ],
+  [
+   "432a5",
+   "the objects of thought are in",
+   "τὰ νοητά ἐστι",
+   "high",
+   ""
+  ],
+  [
+   "432a6",
+   "and all the states and affections",
+   "καὶ ὅσα τῶν αἰσθητῶν ἕξεις καὶ πάθη",
+   "high",
+   ""
+  ],
+  [
+   "432a7",
+   "Hence (1) no one can learn",
+   "καὶ διὰ τοῦτο",
+   "high",
+   ""
+  ],
+  [
+   "432a8",
+   "and (when the mind is actively aware",
+   "ὅταν τε θεωρῇ",
+   "high",
+   ""
+  ],
+  [
+   "432a9",
+   "for images are like sensuous contents",
+   "τὰ γὰρ φαντάσματα ὥσπερ αἰσθήματά ἐστι",
+   "high",
+   ""
+  ],
+  [
+   "432a10",
+   "except in that they contain no matter",
+   "πλὴν ἄνευ ὕλης",
+   "high",
+   ""
+  ],
+  [
+   "432a11",
+   "for what is true or false",
+   "συμπλοκὴ γὰρ νοημάτων",
+   "high",
+   ""
+  ],
+  [
+   "432a12",
+   "In what will the primary concepts",
+   "τὰ δὲ πρῶτα νοήματα τί διοίσει",
+   "high",
+   ""
+  ],
+  [
+   "432a13",
+   "Must we not say that neither these",
+   "ἢ οὐδὲ ταῦτα φαντάσματα",
+   "high",
+   ""
+  ],
+  [
+   "432a14",
+   "though they necessarily involve them",
+   "φαντασμάτων",
+   "medium",
+   "the clause opens on 432a13 with ἀλλ’ οὐκ ἄνευ; its one word on this line is given the clause, or the line would have no English"
+  ]
+ ],
+ "smith_end": "The soul of animals is characterized",
+ "starts": [
+  {
+   "line": "431b20",
+   "gr": "Νῦν δέ, περὶ ψυχῆς",
+   "ids": [
+    "III.3.2",
+    "III.3.2.1",
+    "III.3.2.1.1"
+   ],
+   "smith_line": "431b20",
+   "smith_at": "Let us now summarize",
+   "moerbeke": "Nunc autem de anima dicta recapitulantes",
+   "conf": "high",
+   "why": "Dicit ergo primo, quod nunc recapitulantes quae dicta sunt de anima (n. 787); no pointer is quoted in this lecture"
+  },
+  {
+   "line": "431b28",
+   "gr": "ἀνάγκη δ’ ἢ αὐτὰ",
+   "ids": [
+    "III.3.2.1.2"
+   ],
+   "smith_line": "431b28",
+   "smith_at": "They must be either",
+   "moerbeke": "Necesse est autem aut ipsa",
+   "pointer": [
+    789,
+    "necesse est"
+   ],
+   "conf": "high",
+   "why": "his words, Moerbeke and the Greek agree"
+  },
+  {
+   "line": "432a3",
+   "gr": "ἐπεὶ δὲ οὐδὲ πρᾶγμα",
+   "ids": [
+    "III.3.2.2",
+    "III.3.2.2.1"
+   ],
+   "smith_line": "432a3",
+   "smith_at": "Since according to common agreement",
+   "moerbeke": "Quoniam autem neque res",
+   "pointer": [
+    791,
+    "quoniam autem"
+   ],
+   "conf": "high",
+   "why": "his words, Moerbeke and the Greek agree"
+  },
+  {
+   "line": "432a10",
+   "gr": "ἔστι δ’ ἡ φαντασία",
+   "ids": [
+    "III.3.2.2.2",
+    "III.3.2.2.2.1"
+   ],
+   "smith_line": "432a10",
+   "smith_at": "Imagination is different",
+   "moerbeke": "Est autem phantasia alterum",
+   "pointer": [
+    793,
+    "est autem"
+   ],
+   "conf": "high",
+   "why": "his words, Moerbeke and the Greek agree"
+  },
+  {
+   "line": "432a12",
+   "gr": "τὰ δὲ πρῶτα νοήματα",
+   "ids": [
+    "III.3.2.2.2.2"
+   ],
+   "smith_line": "432a12",
+   "smith_at": "In what will the primary concepts",
+   "moerbeke": "Primi autem intellectus",
+   "pointer": [
+    794,
+    "primi autem"
+   ],
+   "conf": "high",
+   "why": "his words, Moerbeke and the Greek agree"
+  }
+ ],
+ "paras": [
+  {
+   "n": 787,
+   "nodes": [
+    "III.3.2.1.1"
+   ],
+   "from": "431b20",
+   "to": "431b23",
+   "conf": "high",
+   "why": "names the parts, then expounds how the soul is in a way all things"
+  },
+  {
+   "n": 788,
+   "nodes": [
+    "III.3.2.1.1"
+   ],
+   "from": "431b23",
+   "to": "431b28",
+   "conf": "high",
+   "why": "how this is so: knowledge and sense, potential and actual"
+  },
+  {
+   "n": 789,
+   "nodes": [
+    "III.3.2.1.2"
+   ],
+   "from": "431b28",
+   "to": "431b29",
+   "conf": "high",
+   "why": "not the things themselves, but their forms"
+  },
+  {
+   "n": 790,
+   "nodes": [
+    "III.3.2.1.2"
+   ],
+   "from": "432a1",
+   "to": "432a3",
+   "conf": "high",
+   "why": "the soul like the hand; the form of forms"
+  },
+  {
+   "n": 791,
+   "nodes": [
+    "III.3.2.2.1"
+   ],
+   "from": "432a3",
+   "to": "432a9",
+   "conf": "high",
+   "why": "names the parts, then expounds the need of sense and of an image"
+  },
+  {
+   "n": 792,
+   "nodes": [
+    "III.3.2.2.1"
+   ],
+   "from": "432a9",
+   "to": "432a10",
+   "conf": "high",
+   "why": "how images differ from sensibles, being without matter; then against Avicenna"
+  },
+  {
+   "n": 793,
+   "nodes": [
+    "III.3.2.2.2.1"
+   ],
+   "from": "432a10",
+   "to": "432a12",
+   "conf": "high",
+   "why": "imagination other than affirmation and denial"
+  },
+  {
+   "n": 794,
+   "nodes": [
+    "III.3.2.2.2.2"
+   ],
+   "from": "432a12",
+   "to": "432a14",
+   "conf": "high",
+   "why": "how the first concepts differ from images"
+  }
+ ],
+ "marks": [
+  {
+   "n": 787,
+   "la": "quoniam autem neque res",
+   "greek": [
+    [
+     "432a3",
+     "ἐπεὶ δὲ οὐδὲ πρᾶγμα"
+    ]
+   ]
+  },
+  {
+   "n": 787,
+   "la": "necesse est autem",
+   "greek": [
+    [
+     "431b28",
+     "ἀνάγκη δ’"
+    ]
+   ]
+  },
+  {
+   "n": 787,
+   "la": "recapitulantes",
+   "en": "recapitulating",
+   "greek": [
+    [
+     "431b20",
+     "συγκεφαλαιώσαντες"
+    ]
+   ]
+  },
+  {
+   "n": 787,
+   "la": "omnia quodammodo est anima",
+   "en": "the soul is in a way all things",
+   "greek": [
+    [
+     "431b21",
+     "ἡ ψυχὴ τὰ ὄντα πώς ἐστι πάντα"
+    ]
+   ]
+  },
+  {
+   "n": 788,
+   "la": "qualiter hoc sit oportet inquirere",
+   "en": "we must ask how this is so",
+   "greek": [
+    [
+     "431b23",
+     "πῶς δὲ τοῦτο"
+    ],
+    [
+     "431b24",
+     "δεῖ ζητεῖν"
+    ]
+   ]
+  },
+  {
+   "n": 788,
+   "la": "Sensus enim et scientia dividuntur in res",
+   "en": "sense and intellectual knowledge are divided ‘into realities’",
+   "greek": [
+    [
+     "431b24",
+     "τέμνεται οὖν ἡ ἐπιστήμη καὶ ἡ αἴσθησις εἰς τὰ"
+    ],
+    [
+     "431b25",
+     "πράγματα"
+    ]
+   ]
+  },
+  {
+   "n": 788,
+   "la": "id quod scire potest",
+   "en": "intellectual potency",
+   "greek": [
+    [
+     "431b26",
+     "τὸ αἰσθητικὸν καὶ τὸ"
+    ],
+    [
+     "431b27",
+     "ἐπιστημονικὸν"
+    ]
+   ]
+  },
+  {
+   "n": 789,
+   "la": "necesse est",
+   "en": "Now they must be",
+   "greek": [
+    [
+     "431b28",
+     "ἀνάγκη δ’ ἢ αὐτὰ"
+    ]
+   ]
+  },
+  {
+   "n": 789,
+   "la": "lapis non est in anima",
+   "en": "not stone itself",
+   "greek": [
+    [
+     "431b29",
+     "οὐ γὰρ ὁ λίθος ἐν τῇ ψυχῇ"
+    ]
+   ]
+  },
+  {
+   "n": 789,
+   "la": "sed species lapidis",
+   "en": "but its formal likeness",
+   "greek": [
+    [
+     "431b29",
+     "ἀλλὰ τὸ εἶδος"
+    ]
+   ]
+  },
+  {
+   "n": 790,
+   "la": "anima assimilatur manui",
+   "en": "the soul resembles the hand",
+   "greek": [
+    [
+     "432a1",
+     "ἡ ψυχὴ ὥσπερ ἡ χείρ ἐστιν"
+    ]
+   ]
+  },
+  {
+   "n": 790,
+   "la": "organum organorum",
+   "en": "the most perfect of organs",
+   "greek": [
+    [
+     "432a2",
+     "ὄργανόν ἐστιν ὀργάνων"
+    ]
+   ]
+  },
+  {
+   "n": 791,
+   "la": "quoniam autem",
+   "en": "But since there are",
+   "greek": [
+    [
+     "432a3",
+     "ἐπεὶ δὲ"
+    ]
+   ]
+  },
+  {
+   "n": 791,
+   "la": "est autem phantasia",
+   "en": "Imagination is other",
+   "greek": [
+    [
+     "432a10",
+     "ἔστι δ’ ἡ φαντασία"
+    ]
+   ]
+  },
+  {
+   "n": 791,
+   "la": "praeter magnitudines",
+   "greek": [
+    [
+     "432a4",
+     "παρὰ τὰ μεγέθη"
+    ]
+   ]
+  },
+  {
+   "n": 791,
+   "la": "in speciebus sensibilibus",
+   "en": "in the objects of sense",
+   "greek": [
+    [
+     "432a4",
+     "ἐν"
+    ],
+    [
+     "432a5",
+     "τοῖς εἴδεσι τοῖς αἰσθητοῖς"
+    ]
+   ]
+  },
+  {
+   "n": 791,
+   "la": "quae dicuntur per abstractionem",
+   "en": "mathematical abstractions",
+   "greek": [
+    [
+     "432a5",
+     "τά τε ἐν ἀφαιρέσει"
+    ],
+    [
+     "432a6",
+     "λεγόμενα"
+    ]
+   ]
+  },
+  {
+   "n": 791,
+   "la": "habitus et passiones sensibilium",
+   "en": "the properties and modifications of things of sense",
+   "greek": [
+    [
+     "432a6",
+     "ὅσα τῶν αἰσθητῶν ἕξεις καὶ πάθη"
+    ]
+   ]
+  },
+  {
+   "n": 791,
+   "la": "addiscere",
+   "en": "learn",
+   "greek": [
+    [
+     "432a7",
+     "μάθοι"
+    ]
+   ]
+  },
+  {
+   "n": 792,
+   "la": "sunt praeter materiam",
+   "en": "immateriality",
+   "greek": [
+    [
+     "432a10",
+     "πλὴν ἄνευ ὕλης"
+    ]
+   ]
+  },
+  {
+   "n": 793,
+   "la": "est autem",
+   "en": "Imagination is other",
+   "greek": [
+    [
+     "432a10",
+     "ἔστι δ’ ἡ φαντασία"
+    ]
+   ]
+  },
+  {
+   "n": 793,
+   "la": "alterum ab affirmatione vel negatione",
+   "en": "neither intellectual affirmation nor intellectual denial",
+   "greek": [
+    [
+     "432a10",
+     "ἕτερον φάσεως καὶ"
+    ],
+    [
+     "432a11",
+     "ἀποφάσεως"
+    ]
+   ]
+  },
+  {
+   "n": 793,
+   "la": "in complexione intelligibilium",
+   "greek": [
+    [
+     "432a11",
+     "συμπλοκὴ γὰρ νοημάτων"
+    ]
+   ]
+  },
+  {
+   "n": 794,
+   "la": "primi autem",
+   "en": "What difference etc.",
+   "greek": [
+    [
+     "432a12",
+     "τὰ δὲ πρῶτα νοήματα"
+    ]
+   ]
+  },
+  {
+   "n": 794,
+   "la": "non sunt sine phantasmatibus",
+   "en": "always attended by phantasms",
+   "greek": [
+    [
+     "432a13",
+     "οὐκ ἄνευ"
+    ],
+    [
+     "432a14",
+     "φαντασμάτων"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 789,
+   "la": "terra terram cognoscimus, et aqua aquam",
+   "en": "we, being earth, know earth, and being water we know water",
+   "work": "DA",
+   "aristotle": [
+    [
+     "404b13",
+     "γαίῃ μὲν γὰρ γαῖαν ὀπώπαμεν, ὕδατι δ’ ὕδωρ"
+    ]
+   ],
+   "conf": "high",
+   "why": "the verse of Empedocles, quoted from book I"
+  },
+  {
+   "n": 792,
+   "la": "sensus est susceptivus specierum sine materia",
+   "en": "the senses receive the forms of things immaterially",
+   "work": "DA",
+   "aristotle": [
+    [
+     "424a18",
+     "αἴσθησίς ἐστι τὸ δεκτικὸν τῶν αἰσθητῶν εἰδῶν ἄνευ τῆς"
+    ],
+    [
+     "424a19",
+     "ὕλης"
+    ]
+   ],
+   "conf": "high",
+   "why": "the words of book II on every sense"
+  },
+  {
+   "n": 792,
+   "la": "Phantasia autem est motus factus a sensu secundum actum",
+   "en": "phantasms are nothing but movements started by actual sensation",
+   "work": "DA",
+   "aristotle": [
+    [
+     "429a1",
+     "ἡ φαντασία ἂν εἴη κίνησις"
+    ],
+    [
+     "429a2",
+     "ὑπὸ τῆς αἰσθήσεως τῆς κατ’ ἐνέργειαν γιγνομένη"
+    ]
+   ],
+   "conf": "high",
+   "why": "the definition of imagination, word for word"
+  }
+ ],
+ "doubts": [
+  "n. 789: the English has the form’ of the object with a stray quotation mark; n. 791 lacks the full stop after depends on the senses.",
+  "n. 788 reads scientia et sensus divided into act and potency; the lines 431b26–27 (τῆς δὲ ψυχῆς … δυνάμει ταὐτά ἐστι) he takes to say that the powers are only potentially their objects."
+ ]
+}
