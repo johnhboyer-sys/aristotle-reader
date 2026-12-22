@@ -1,0 +1,698 @@
+{
+ "book": 3,
+ "lecture": 8,
+ "smith": [
+  [
+   "429b6",
+   "Once the mind has become",
+   "δ’ οὕτως ἕκαστα γένηται",
+   "high",
+   "opens with ὅταν at the end of b5"
+  ],
+  [
+   "429b7",
+   "(this happens when he is",
+   "(τοῦτο δὲ συμβαίνει ὅταν",
+   "high",
+   ""
+  ],
+  [
+   "429b8",
+   "its condition is still one",
+   "ἔστι μὲν καὶ τότε δυνάμει πως",
+   "high",
+   ""
+  ],
+  [
+   "429b9",
+   "which preceded the acquisition",
+   "μαθεῖν ἢ εὑρεῖν",
+   "medium",
+   "“preceded” renders πρὶν at the end of b8; the phrase is kept whole"
+  ],
+  [
+   "429b10",
+   "Since we can distinguish",
+   "ἐπεὶ δ’ ἄλλο ἐστὶ τὸ μέγεθος",
+   "high",
+   ""
+  ],
+  [
+   "429b11",
+   "and between water and",
+   "ὕδωρ καὶ ὕδατι εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "429b12",
+   "(though not in all;",
+   "οὐκ ἐπὶ πάντων",
+   "high",
+   ""
+  ],
+  [
+   "429b13",
+   "are discriminated either by",
+   "ἢ ἄλλῳ ἢ ἄλλως ἔχοντι κρίνει",
+   "high",
+   ""
+  ],
+  [
+   "429b14",
+   "necessarily involves matter",
+   "οὐκ ἄνευ τῆς ὕλης",
+   "high",
+   ""
+  ],
+  [
+   "429b15",
+   "Now it is by means of",
+   "μὲν οὖν αἰσθητικῷ",
+   "high",
+   "opens with τῷ at the end of b14"
+  ],
+  [
+   "429b16",
+   "i.e. the factors which combined",
+   "λόγος τις ἡ σάρξ",
+   "high",
+   "opens with καὶ ὧν at the end of b15"
+  ],
+  [
+   "429b17",
+   "to the same line when it",
+   "πρὸς αὑτὴν ὅταν ἐκταθῇ",
+   "medium",
+   "“the essential character of flesh is apprehended” (τὸ σαρκὶ εἶναι κρίνει) comes first, with b16"
+  ],
+  [
+   "429b18",
+   "Again in the case of abstract",
+   "πάλιν δ’ ἐπὶ τῶν ἐν ἀφαιρέσει",
+   "high",
+   ""
+  ],
+  [
+   "429b19",
+   "for it necessarily implies",
+   "μετὰ συνεχοῦς γάρ",
+   "high",
+   ""
+  ],
+  [
+   "429b20",
+   "between straightness and what",
+   "τὸ εὐθεῖ εἶναι καὶ τὸ εὐθύ",
+   "medium",
+   "“is different” takes in ἄλλο from this line"
+  ],
+  [
+   "429b21",
+   "It must be apprehended, therefore",
+   "ἄρα ἢ ἑτέρως ἔχοντι κρίνει",
+   "high",
+   "opens with ἑτέρῳ at the end of b20"
+  ],
+  [
+   "429b22",
+   "from their matter, so it is",
+   "τῆς ὕλης, οὕτω καὶ τὰ περὶ τὸν νοῦν",
+   "medium",
+   "“the realities it knows” takes in πράγματα from this line"
+  ]
+ ],
+ "smith_end": "The problem might be suggested",
+ "starts": [
+  {
+   "line": "429b5",
+   "gr": "ὅταν",
+   "ids": [
+    "III.3.1.1.1.1.1.2"
+   ],
+   "smith_line": "429b6",
+   "smith_at": "Once the mind has become",
+   "moerbeke": "Cum autem sic singula fiat",
+   "pointer": [
+    700,
+    "cum autem sic fiat singula"
+   ],
+   "conf": "high",
+   "why": "“cum autem sic fiat singula” (n. 671 too) = Cum autem sic singula fiat = ὅταν δ’ οὕτως ἕκαστα γένηται"
+  },
+  {
+   "line": "429b10",
+   "gr": "ἐπεὶ δ’ ἄλλο ἐστὶ",
+   "ids": [
+    "III.3.1.1.1.1.2"
+   ],
+   "smith_line": "429b10",
+   "smith_at": "Since we can distinguish",
+   "moerbeke": "Quoniam autem aliud est magnitudo",
+   "pointer": [
+    705,
+    "quoniam autem"
+   ],
+   "conf": "high",
+   "why": "“quoniam autem” (n. 700 “quoniam autem aliud est magnitudo”) = ἐπεὶ δ’ ἄλλο ἐστὶ τὸ μέγεθος"
+  }
+ ],
+ "paras": [
+  {
+   "n": 700,
+   "nodes": [
+    "III.3.1.1.1.1.1.2"
+   ],
+   "from": "429b5",
+   "to": "429b7",
+   "conf": "high",
+   "why": "divides, then expounds how the intellect comes to act"
+  },
+  {
+   "n": 701,
+   "nodes": [
+    "III.3.1.1.1.1.1.2"
+   ],
+   "from": "429b8",
+   "to": "429b9",
+   "conf": "high",
+   "why": "still in potency in a way, but not as before learning"
+  },
+  {
+   "n": 702,
+   "nodes": [
+    "III.3.1.1.1.1.1.2"
+   ],
+   "from": "429b8",
+   "to": "429b9",
+   "conf": "high",
+   "why": "against Avicenna, from what is said here"
+  },
+  {
+   "n": 703,
+   "nodes": [
+    "III.3.1.1.1.1.1.2"
+   ],
+   "from": "429b8",
+   "to": "429b9",
+   "conf": "high",
+   "why": "the same, from the potency that remains in one who knows"
+  },
+  {
+   "n": 704,
+   "nodes": [
+    "III.3.1.1.1.1.1.2"
+   ],
+   "from": "429b9",
+   "to": "429b9",
+   "conf": "high",
+   "why": "it can then understand itself"
+  },
+  {
+   "n": 705,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b10",
+   "to": "429b22",
+   "conf": "high",
+   "why": "leads up to this part: whether a thing and what it is are the same"
+  },
+  {
+   "n": 706,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b10",
+   "to": "429b22",
+   "conf": "high",
+   "why": "leads up to this part: they differ where form is in matter"
+  },
+  {
+   "n": 707,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b10",
+   "to": "429b22",
+   "conf": "high",
+   "why": "leads up to this part: matter that is sensed and matter that is understood"
+  },
+  {
+   "n": 708,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b10",
+   "to": "429b22",
+   "conf": "high",
+   "why": "leads up to this part: natural and mathematical things alike have form in matter"
+  },
+  {
+   "n": 709,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b10",
+   "to": "429b12",
+   "conf": "high",
+   "why": "magnitude and water, and many other things"
+  },
+  {
+   "n": 710,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b12",
+   "to": "429b13",
+   "conf": "high",
+   "why": "not in all; “flesh” as a stand-in for things without matter"
+  },
+  {
+   "n": 711,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b12",
+   "to": "429b16",
+   "conf": "high",
+   "why": "known by another power or by the same otherwise disposed; flesh known by sense"
+  },
+  {
+   "n": 712,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b16",
+   "to": "429b17",
+   "conf": "high",
+   "why": "what flesh is, known by another power"
+  },
+  {
+   "n": 713,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b16",
+   "to": "429b17",
+   "conf": "high",
+   "why": "the bent line and the straight"
+  },
+  {
+   "n": 714,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b18",
+   "to": "429b20",
+   "conf": "high",
+   "why": "the same in mathematical things"
+  },
+  {
+   "n": 715,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b20",
+   "to": "429b21",
+   "conf": "high",
+   "why": "twoness, taken as what the straight is"
+  },
+  {
+   "n": 716,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b21",
+   "to": "429b22",
+   "conf": "high",
+   "why": "as things are separable from matter, so are they to the intellect"
+  },
+  {
+   "n": 717,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b21",
+   "to": "429b22",
+   "conf": "medium",
+   "why": "drawn from the whole part (b10–22): the intellect’s object is what a thing is; set at its end, since a paragraph may not go back"
+  },
+  {
+   "n": 718,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b21",
+   "to": "429b22",
+   "conf": "medium",
+   "why": "drawn from the whole part: the species is not the object"
+  },
+  {
+   "n": 719,
+   "nodes": [
+    "III.3.1.1.1.1.2"
+   ],
+   "from": "429b21",
+   "to": "429b22",
+   "conf": "medium",
+   "why": "drawn from the whole part: against one intellect for all men"
+  }
+ ],
+ "marks": [
+  {
+   "n": 700,
+   "la": "quoniam autem aliud est magnitudo",
+   "en": "Now as dimension",
+   "greek": [
+    [
+     "429b10",
+     "ἐπεὶ δ’ ἄλλο ἐστὶ τὸ μέγεθος"
+    ]
+   ]
+  },
+  {
+   "n": 700,
+   "la": "cum autem sic fiat singula",
+   "en": "But when it becomes particular objects",
+   "greek": [
+    [
+     "429b5",
+     "ὅταν"
+    ],
+    [
+     "429b6",
+     "δ’ οὕτως ἕκαστα γένηται"
+    ]
+   ]
+  },
+  {
+   "n": 700,
+   "la": "sciens",
+   "en": "a man of science",
+   "greek": [
+    [
+     "429b6",
+     "ὁ ἐπιστήμων"
+    ]
+   ]
+  },
+  {
+   "n": 700,
+   "la": "dicitur intellectus qui est secundum actum",
+   "en": "it can already be called an intellect in act",
+   "greek": [
+    [
+     "429b6",
+     "λέγεται ὁ κατ’ ἐνέργειαν"
+    ]
+   ]
+  },
+  {
+   "n": 705,
+   "la": "quoniam autem",
+   "en": "Now, as dimension is one",
+   "greek": [
+    [
+     "429b10",
+     "ἐπεὶ δ’ ἄλλο"
+    ]
+   ]
+  },
+  {
+   "n": 709,
+   "la": "aliud est magnitudo et magnitudinis esse",
+   "en": "dimension, and the being of dimension",
+   "greek": [
+    [
+     "429b10",
+     "ἄλλο ἐστὶ τὸ μέγεθος καὶ τὸ μεγέθει εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": 709,
+   "la": "aliud est aqua et aquae esse",
+   "en": "water",
+   "greek": [
+    [
+     "429b11",
+     "ὕδωρ καὶ ὕδατι εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": 709,
+   "la": "in multis aliis",
+   "en": "many other things",
+   "greek": [
+    [
+     "429b11",
+     "ἐφ’ ἑτέρων πολλῶν"
+    ]
+   ]
+  },
+  {
+   "n": 710,
+   "la": "in omnibus",
+   "en": "all things",
+   "greek": [
+    [
+     "429b12",
+     "οὐκ ἐπὶ πάντων"
+    ]
+   ]
+  },
+  {
+   "n": 710,
+   "la": "in quibusdam idem est carni esse et carnem",
+   "en": "in certain",
+   "greek": [
+    [
+     "429b12",
+     "ἐπ’ ἐνίων γὰρ ταὐτόν ἐστι), τὸ σαρκὶ εἶναι"
+    ],
+    [
+     "429b13",
+     "καὶ σάρκα"
+    ]
+   ]
+  },
+  {
+   "n": 711,
+   "la": "caro non est sine materia",
+   "en": "flesh can only exist in matter",
+   "greek": [
+    [
+     "429b13",
+     "ἡ γὰρ σὰρξ"
+    ],
+    [
+     "429b14",
+     "οὐκ ἄνευ τῆς ὕλης"
+    ]
+   ]
+  },
+  {
+   "n": 711,
+   "la": "iudicat potentia sensitiva calidum et frigidum",
+   "en": "it is by the sense-faculty that the soul discerns the hot and the cold",
+   "greek": [
+    [
+     "429b14",
+     "τῷ"
+    ],
+    [
+     "429b15",
+     "μὲν οὖν αἰσθητικῷ τὸ θερμὸν καὶ τὸ ψυχρὸν κρίνει"
+    ]
+   ]
+  },
+  {
+   "n": 711,
+   "la": "ratio, id est proportio quaedam caro est",
+   "en": "of which flesh is a certain ‘ratio",
+   "greek": [
+    [
+     "429b15",
+     "καὶ ὧν"
+    ],
+    [
+     "429b16",
+     "λόγος τις ἡ σάρξ"
+    ]
+   ]
+  },
+  {
+   "n": 712,
+   "la": "esse carni",
+   "en": "being of flesh",
+   "greek": [
+    [
+     "429b17",
+     "τὸ σαρκὶ εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": 713,
+   "la": "alio, id est alia potentia",
+   "en": "another",
+   "greek": [
+    [
+     "429b16",
+     "ἄλλῳ"
+    ]
+   ]
+  },
+  {
+   "n": 713,
+   "la": "discernit esse carni",
+   "en": "being of flesh",
+   "greek": [
+    [
+     "429b17",
+     "τὸ σαρκὶ εἶναι κρίνει"
+    ]
+   ]
+  },
+  {
+   "n": 713,
+   "la": "separata",
+   "en": "separate",
+   "greek": [
+    [
+     "429b16",
+     "χωριστῷ"
+    ]
+   ]
+  },
+  {
+   "n": 713,
+   "la": "circumflexa se habet ad seipsam",
+   "en": "bend back’, so to say, ‘upon itself",
+   "greek": [
+    [
+     "429b16",
+     "ὡς ἡ κεκλασμένη"
+    ],
+    [
+     "429b17",
+     "ἔχει πρὸς αὑτὴν"
+    ]
+   ]
+  },
+  {
+   "n": 713,
+   "la": "cum extensa sit",
+   "en": "stretched out straight",
+   "greek": [
+    [
+     "429b17",
+     "ὅταν ἐκταθῇ"
+    ]
+   ]
+  },
+  {
+   "n": 714,
+   "la": "iterum autem",
+   "en": "Again",
+   "greek": [
+    [
+     "429b18",
+     "πάλιν δ’"
+    ]
+   ]
+  },
+  {
+   "n": 714,
+   "la": "in his quae sunt per abstractionem",
+   "en": "in the abstract sphere",
+   "greek": [
+    [
+     "429b18",
+     "ἐπὶ τῶν ἐν ἀφαιρέσει ὄντων"
+    ]
+   ],
+   "nth_en": 2
+  },
+  {
+   "n": 714,
+   "la": "rectum se habet, sicut simum",
+   "en": "the straight line is like the snub-nosed",
+   "greek": [
+    [
+     "429b18",
+     "τὸ εὐθὺ ὡς τὸ"
+    ],
+    [
+     "429b19",
+     "σιμόν"
+    ]
+   ]
+  },
+  {
+   "n": 714,
+   "la": "est cum continuo",
+   "en": "essentially involves a continuum",
+   "greek": [
+    [
+     "429b19",
+     "μετὰ συνεχοῦς"
+    ]
+   ]
+  },
+  {
+   "n": 715,
+   "la": "dualitas",
+   "en": "duality",
+   "greek": [
+    [
+     "429b20",
+     "ἔστω γὰρ δυάς"
+    ]
+   ]
+  },
+  {
+   "n": 716,
+   "la": "sicut res sunt separabiles a materia, ita se habent ad intellectum",
+   "en": "the relation of things to the intellect corresponds to their separability from matter",
+   "greek": [
+    [
+     "429b21",
+     "ὡς χωριστὰ τὰ"
+    ],
+    [
+     "429b22",
+     "πράγματα τῆς ὕλης, οὕτω καὶ τὰ περὶ τὸν νοῦν"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 705,
+   "la": "in septimo metaphysicae",
+   "en": "in Book VII of the Metaphysics",
+   "work": "Meta",
+   "cited": "1031a15",
+   "lines": [
+    "1031a15",
+    "1031a21"
+   ],
+   "en_from": "We must inquire whether each thing and its essence",
+   "en_to": "different from the essence of white man.",
+   "conf": "high",
+   "why": "Metaphysics VII 6 opens with this question and the example of the white man"
+  }
+ ],
+ "doubts": [
+  "n. 711, Latin: “sicut etiam simul habet subiectum sensibile determinatum, scilicet nasum” should be “simum” (429b14, τὸ σιμόν); the English follows the slip (“The being, too, which has flesh … e.g. a nose”).",
+  "n. 704, Latin: “non potest intelligere alia, sed etiam tunc potest intelligere seipsum” wants “non solum”, as the English has it.",
+  "n. 703, English: “is stiff in potency” should be “still”.",
+  "n. 714, English: “fine” stands twice for “line” (“fine essentially involves a continuum”, “the straight fine”).",
+  "n. 710, English: the quotation marks in ‘in certain ‘ things flesh’ and ‘its being’ are identical.’ have gone astray.",
+  "At 429b12–13 Moerbeke and Aquinas take τὸ σαρκὶ εἶναι καὶ σάρκα with ταὐτόν ἐστι (“in quibusdam idem est carni esse et carnem”); the site’s Greek and Smith begin a new clause at τὸ σαρκὶ εἶναι.",
+  "At 429b16–17 Moerbeke and Aquinas (n. 713) apply the bent and straightened line to the intellect itself, knowing flesh by bending back and what flesh is when straight."
+ ]
+}
