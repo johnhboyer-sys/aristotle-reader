@@ -61,7 +61,12 @@ def texts():
         flat = [0]     # how long the text is up to each character, once its runs of space are single spaces (tidy changes nothing else in length)
         for i, c in enumerate(raw): flat.append(flat[-1] + (0 if c.isspace() and i and raw[i - 1].isspace() else 1))
         marks[b] = [(l, flat[o]) for l, o in mk]
-    # a label the site uses twice with a letter on one of them only (417a30, 417a30a) keeps the bare label for the other
+    # a label the site uses twice with a letter on one of them only (417a30, 417a30a) keeps the bare label for the other;
+    # one it uses twice with no letter (430b20, before and after 430b20a and b) gets the next letter here, for the placement files only
+    seen = {}
+    for x in lines:
+        if x['key'] in seen: x['key'] = x['loc'] + chr(max([ord(y['sub']) for y in lines if y['loc'] == x['loc'] and y['sub']] + [96]) + 1)
+        need(x['key'] not in seen, f"two lines share the key {x['key']}"); seen[x['key']] = 1
     return lines, smith, marks
 LINES, SMITH, MARKS = texts() if SITE else ([], {}, {})
 IDX = {l['key']: i for i, l in enumerate(LINES)}
@@ -75,7 +80,7 @@ words = lambda s: re.findall(r'[^\s]+', s)
 def at_words(line, start):
     """(line index, character) where the words `start` stand in a line; they must be there once and begin a word."""
     i = IDX.get(line); need(i is not None, f'no line {line}')
-    g = LINES[i]['gr']; hits = [m.start() for m in re.finditer(r'(?<![^\s<\[(†])' + re.escape(same(start)), same(g))]
+    g = LINES[i]['gr']; hits = [m.start() for m in re.finditer(r'(?<![^\s<\[(†—–“«])' + re.escape(same(start)), same(g))]
     need(len(hits) >= 1, f'«{start}» is not in {line}: {g}'); need(len(hits) == 1, f'«{start}» is in {line} {len(hits)} times: {g}')
     return i, (0 if not re.search(r'\w', g[:hits[0]]) else hits[0])
 
@@ -230,7 +235,10 @@ def smith_start(b, l, s, off):
     return i
 
 MOER = load(f'{ROOT}/sources/moerbeke/DA.json')
-def moer(b, l): return [r for r in MOER if r['book'] == f'Liber {b}' and r['lecture'] == f'Lectio {l}']
+# the file follows the older division, which begins Book III at 429a10: Book III, lect. 1–6 are its Liber 2, 25–30, and 7–18 its Liber 3, 1–12
+def moer(b, l):
+    if b == 3: b, l = (2, l + 24) if l <= 6 else (3, l - 6)
+    return [r for r in MOER if r['book'] == f'Liber {b}' and r['lecture'] == f'Lectio {l}']
 def moer_find(b, l, s): return any(s in r['la'] for r in moer(b, l))
 
 # ---------- the passages of other works ----------
@@ -428,7 +436,7 @@ cap = lambda s: s[:1].upper() + s[1:]
 def short(line, gr):
     """The words D cuts a shared line at: the first two or three of the section, and more if the same words stand earlier in the line."""
     w = gr.split(' '); k = 2; g = LINES[IDX[line]]['gr']; at = at_words(line, gr)[1]; bare = lambda t: re.findall(r'\w+', same(t))
-    while k < len(w) and (len(' '.join(w[:k])) < 9 or any(bare(g[m.start():])[:len(bare(' '.join(w[:k])))] == bare(' '.join(w[:k])) for m in re.finditer(r'\S+', g[:at]))): k += 1
+    while k < len(w) and (len(' '.join(w[:k])) < 9 or any(bare(g[m.start():])[:len(bare(' '.join(w[:k])))] == bare(' '.join(w[:k])) for m in re.finditer(r"\w+", g[:at]))): k += 1
     return ' '.join(w[:k]).rstrip(',.·;·')
 
 def var(b, l): return f'DATA{b}{l}'
