@@ -98,8 +98,8 @@ def check_greek(H, bad):
             got += greek(ls[i0]['gr'][c:]) + ''.join(greek(x['gr']) for x in ls[i0 + 1:end])
             if end < len(ls): got += greek(ls[end]['gr'][:cut(ls[end]['gr'], tail['start'])])
             n += len(ls)
-            where = [FIRST[x['loc']] for x in ls]
-            if where != sorted(where) or len({(x['loc'], x.get('sub')) for x in ls}) != len(ls): bad(f'Book {k[0]}, lect. {k[1]}: lines out of order or twice')
+            own = [(x['loc'], x.get('sub'), greek(x['gr'])) for x in ls]; p = FIRST[ls[0]['loc']]   # the lines are one unbroken run of the site's (430b20 stands twice there, so numbers alone will not do)
+            if not any(own == [(x[0], x[1], greek(x[2])) for x in LINES[q:q + len(own)]] for q in range(p, p + 6)): bad(f'Book {k[0]}, lect. {k[1]}: lines out of order, twice, or missing')
         b, l = run[-1]; nx = LECT.index((b, l)) + 1; lastbook = nx == len(LECT) or LECT[nx][0] != b
         want = greek(LINES[a[0]][2][a[1]:]) + ''.join(greek(x[2]) for x in LINES[a[0] + 1:] if x[3] == b)
         ok = got == want if lastbook else want.startswith(got)
