@@ -2,6 +2,8 @@
 
 *Decision doc, drafted 2026-09-07. Schema and anchoring only; UI remains direction, not design (plan §The UI is not settled).*
 
+**Superseded in part, 2026-12-22.** The types (§2.2), the files per work (§2.1), the copyright state of Foster–Humphries and the URLs (§8, item 8) are replaced by `docs/commentary-build-plan.md`. The anchoring rules (§5) and the gates (§6) stand, as that plan amends them.
+
 Parent: `docs/commentary-layer-plan.md` (the plan). Survey: `docs/commentary-ux-survey.md`. Nothing visual is decided here. Where this doc names a route, a URL parameter, or a display state, it is fixing the information architecture the plan already committed (plan §Governing architecture rule 3: the URL carries `(work, location, primary, supplement-config)`), not how any of it looks.
 
 Every decision below cites the plan section it restates. Where the schema had to refine a plan decision to be machine-checkable, the refinement is called out in §7 rather than made silently.

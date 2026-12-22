@@ -1,10 +1,10 @@
 # Commentary mockups: the book view and the comparison view
 
-Working mockups for the commentary layer (track: `HANDOFF-COMMENTARY.md` at the repo root): the single-commentary book view (D) and the comparison view (B), on De anima 402a1–403a2 with Themistius, Philoponus, Simplicius and Aquinas. Not part of the site build.
+Working mockups for the commentary layer (track: `HANDOFF-COMMENTARY.md` at the repo root): the single-commentary book view (D) and the comparison view (B), on De anima 402a1–403a2 with Themistius, Philoponus, Simplicius, Sophonias and Aquinas, and Aquinas's Book II, lect. 16 in the book view. Not part of the site build; the plan for building it is `docs/commentary-build-plan.md`.
 
 - Rounds 0–10 were scored by two Claude critics, out of 90. Round 9: D 90 and 86, B 84 and 90. Round 10: D 87 and 88, B 88 and 87.
-- `r11/` is the current version: Aquinas read lecture by lecture, then changes made from the owner's artifact comments (2026-11-30 and 12-01). It was not scored. What changed and which checks it now fails are in `r11/D/NOTES.md`.
-- Published for review (private): book view and comparison, https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3 (comment threads: https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8). `python3 bundle.py r11` builds the publishable copy in `publish/`.
+- `r11/` is the current version: Aquinas read lecture by lecture, then changes made from the owner's artifact comments (2026-11-30 and 12-01). It was not scored. On 2026-12-22 the book view was matched to the redesigned site. What changed is in `r11/D/NOTES.md`. `r11/rulings/` holds the pictures of the choices still open.
+- Published for review (private): the book view of 2026-12-22, https://claude.ai/artifact/8J6rg43dJ357NyPf8Vptha; the open rulings, https://claude.ai/artifact/7c8ch1Hrht3xqw1h8ktZdm. The one John commented on, kept as it was: book view and comparison, https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3 (comment threads: https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8). `python3 bundle.py r11` builds the publishable copy in `publish/`.
 
 ## Contents
 
@@ -32,4 +32,4 @@ Codex writes `codex-review.md` here. If Chromium will not start inside Codex's s
 
 ## Running the tests
 
-`node accept.js r11` and `node accept2.js r11` (the second takes about 10 to 20 minutes and runs the first). On r11, 4 of 128 checks fail and 27 are retired, each printed with its reason (see `r11/D/NOTES.md`, 2026-12-02).
+`node accept2.js r11 '^D-|^DATA-'` runs the book view's checks: 82 results, all passing on 2026-12-22. It takes about ten minutes in one process. D-L5 reads the repository's texts, so set `A2_REPO` when running from a copy elsewhere. The comparison view's checks (B-…) fail on r11, since B has not been brought up to D. `node accept.js r11` is the older set, not run on 2026-12-22. Retired checks print their reason.

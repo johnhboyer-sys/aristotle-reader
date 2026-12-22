@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Commentary book view: open rulings</title>
+<meta name="claude:search" content="Six open design choices for a commentary reading page on Aristotle's De anima, each shown as pictures of the options side by side with a recommendation. Read down the page and answer by number and letter. A decision sheet or design review page, plain and light, with screenshots.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Oswald:wght@600&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f1f0eb,#161614);--ink:light-dark(#141412,#ecebe5);--soft:light-dark(#5d5c57,#a9a79f);--line:light-dark(#d2d0c8,#3a3935);--red:light-dark(#b1261c,#ef7a6c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Literata,Georgia,serif;overflow-x:clip}
+main,header{max-width:1240px;margin:auto;padding:0 max(16px,4vw)}
+header{padding-top:36px}
+h1{font:600 clamp(34px,7vw,52px)/1.05 Oswald,sans-serif;text-transform:uppercase;margin:0 0 14px}
+p{max-width:66ch;margin:0 0 12px}
+section{border-top:1px solid var(--ink);margin-top:40px;padding-top:16px}
+h2{font:700 24px/1.2 "Sofia Sans",sans-serif;margin:0 0 8px}
+h2 b{color:var(--red);margin-right:.35em}
+.rec{font-weight:600}
+.g{display:grid;gap:18px;margin:18px 0 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.g.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+figcaption{font:600 16px/1.35 "Sofia Sans",sans-serif;margin:0 0 7px}
+.phone img{max-width:320px}.pic{overflow-x:auto}
+blockquote{margin:0;border:1px solid var(--line);padding:14px 16px}
+a{color:inherit}
+li{margin:0 0 6px;max-width:66ch}
+@media(max-width:760px){.g:not(.four,.phone) img{width:640px;max-width:none}.g{grid-template-columns:minmax(0,1fr)}.g.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Six rulings</h1>
+<p>For the commentary book view. Answer with numbers and letters, for example “1C 2B 3B 4B 5 delete 6A”. My choice is given in each. On a phone, swipe a wide picture sideways.</p>
+</header>
+<main>
+
+<section><h2><b>1</b>Levels in the contents</h2>
+<p>The division of the open lecture, here Book II, lect. 16, nine levels deep. One of these stays and the A–D buttons go.</p>
+<p class="rec">I recommend C.</p>
+<p>It shows the way down to the part you are reading, with that part’s neighbours, and the lectures after it stay in sight. A is fuller, but in a deep lecture it stops indenting at the fourth level and runs off the screen. The cost of C: to jump to a distant part, you go up a level first. The whole division will have its own page. If you want the whole lecture always in view, take A.</p>
+<div class="g four" data-g="levels-A|A · numbered, all parts;levels-B|B · lines for depth;levels-C|C · the way to where you are;levels-D|D · lectures only"></div></section>
+
+<section><h2><b>2</b>Path marks on the laptop</h2>
+<p>On the phone each heading now carries its path (“1. a. i. (1)”) in place of an indent. On the laptop it doesn’t, so in a deep lecture the lower headings all look alike.</p>
+<p class="rec">I recommend B, the same marks as on the phone.</p>
+<p>It also sets the lowest headings upright instead of italic, and would settle how to show depth in the whole division: marks, not indents.</p>
+<div class="g" data-g="path-now|A · as now;path-new|B · with paths;pathw-now|A · as now, “Whole passage first”;pathw-new|B · with paths, “Whole passage first”"></div>
+<div class="g phone" data-g="path-phone|The phone, as it is now. Does it read well on yours?"></div></section>
+
+<section><h2><b>3</b>Red</h2>
+<p>In the reader you kept red for chapter numerals and the column label (12 November). Here the headings and lemmata are red as well.</p>
+<p class="rec">I recommend B: headings and lemmata in black.</p>
+<p>Red stays on the line numbers and on the current place in the contents. A third way, C: the lemma red, because it is Aristotle’s, and Aquinas’s headings black.</p>
+<div class="g" data-g="red-now|A · as now;red-ink|B · black;redp-now|A · as now, Philoponus;redp-ink|B · black, Philoponus"></div></section>
+
+<section><h2><b>4</b>The lecture’s heading</h2>
+<p class="rec">I recommend B, the face the site uses for “BOOK I”.</p>
+<div class="g" data-g="head-now|A · as now;head-osw|B · as on the site"></div></section>
+
+<section><h2><b>5</b>The unused draft English of Aquinas</h2>
+<p>Lect. 1 still holds an English draft of ours that the page no longer shows, since you chose Foster–Humphries alone.</p>
+<p class="rec">I recommend deleting it.</p>
+<p>Nobody sees it, it covers one lecture of 56, and it stays in the history if you ever want it. Its opening of n. 3:</p>
+<div class="g"><figure><figcaption>The draft, unused</figcaption><blockquote>About the first, one should know that every science is good, and not only good but honourable; yet one science surpasses another in this.</blockquote></figure>
+<figure><figcaption>Foster–Humphries, shown</figcaption><blockquote>As regards, then, the said dignity we should note that, while all knowledge is good and even honourable, one science can surpass another in this respect.</blockquote></figure></div></section>
+
+<section><h2><b>6</b>The way in from the reader</h2>
+<p class="rec">I recommend A, the word “Commentary” beside the chapter’s lines.</p>
+<p>One quiet link a chapter. It says what it is, and it is easy to tap. The dots mark each line where a note begins, but they say nothing until you know them, and on a phone they crowd the text. They could come later, with commentary beside the Greek.</p>
+<div class="g" data-g="way-link|A · a word;way-mark|B · dots"></div>
+<div class="g phone" data-g="waym-link|A · on a phone;waym-mark|B · on a phone"></div></section>
+
+<section><h2>Two questions without a picture</h2>
+<ul>
+<li><b>What comes out first?</b> I suggest Aquinas alone, once all 56 lectures are placed. The four Greek commentators cover only 402a1–403a2 so far.</li>
+<li><b>Where do readers report a mistake in an AI translation?</b> I suggest the site’s support page. This can wait until the Greek commentators come out.</li>
+</ul>
+<h2 style="margin-top:22px">When you have the books</h2>
+<ul>
+<li>Foster–Humphries, n. 5: is “about things” in the print?</li>
+<li>Foster–Humphries, lect. 1: slips in the web copy at n. 4, 7 and 11–15.</li>
+<li>Simplicius, CAG XI, p. 14: πρὸς πρὸς ὀρεκτόν, printed twice?</li>
+</ul></section>
+<p style="padding:40px 0 60px;color:var(--soft)">Pictures taken 22 December 2026 from the mock-up. Those in 6 are the live site with the link and the dots drawn on.</p>
+</main>
+<script>
+for(const g of document.querySelectorAll('[data-g]'))g.innerHTML=g.dataset.g.split(';').map(x=>{const[f,c]=x.split('|');return`<figure><figcaption>${c}</figcaption><div class="pic" tabindex="0"><img src="${f}.jpg" alt="${c}"></div></figure>`}).join('');
+</script>
+</body></html>
