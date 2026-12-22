@@ -1,0 +1,309 @@
+{
+ "_about": "Themistius on De anima 403a3–403b19, the rest of his paraphrase of I.1, in the form of note them-1 in commentary.json (part 1 reads the note’s own orig and en). Greek: Heinze, CAG V.3 (1899), from sources/greek-commentaries/2001.040.jsonl. Made by tools/themistius_403a3.py. `own`: a part that is mostly his own and answers to no words of Aristotle’s; it is given the lines it is about.",
+ "draft": "DRAFT, CHECKED BY NOBODY. AI translation from the Greek, 2026-12-22, made without a published translation. John’s rule: a model of another family must read every draft against the Greek before it is shown. That has not been done.",
+ "checked": false,
+ "note": {
+  "id": "them-2",
+  "by": "themistius",
+  "from": "403a3",
+  "to": "403b19",
+  "lemma": null,
+  "cite": "In De an. 5,31–8,37",
+  "status": "full",
+  "orig": "Οὐδενὸς οὖν ἧττον τῶν εἰρημένων ἀναγκαῖόν ἐστι πρὸς τὴν εὕρεσιν τῆς οὐσίας αὐτῆς τὸ διελέσθαι καὶ τὰ ἔργα καὶ τὰ πάθη σύμπαντα τῆς ψυχῆς, ὅπως ἂν γνοίημεν, πότερον ἅπαντα κοινά ἐστιν αὐτῇ πρὸς τὸ σῶμα, καὶ τοῦ ζώου σύμπαντά ἐστι τοῦ συγκειμένου ἔκ τε ψυχῆς καὶ τοῦ σώματος, ἢ τινὰ μὲν κοινὰ τινὰ δὲ αὐτῆς μόνης τῆς ψυχῆς.",
+  "en": "No less necessary than anything mentioned, for finding the soul’s substance, is to distinguish all its works and all its affections, so that we may know whether all of them are common to it and the body, and all belong to the animal, which is put together from soul and body, or whether some are common and others belong to the soul alone by itself.",
+  "parts": [
+   {
+    "from": "403a3",
+    "to": "403a5",
+    "cite": "In De an. 5,31–35"
+   },
+   {
+    "from": "403a5",
+    "to": "403a8",
+    "cite": "In De an. 5,35–6,1",
+    "orig": "τοῦτο γὰρ προλαβεῖν μὲν ἀναγκαῖον, οὐ ῥᾴδιον δέ· λέγεται μὲν γὰρ ὑπὸ πολλῶν τῆς ψυχῆς εἶναι τὸ ὀργίζεσθαι καὶ τὸ θαρρεῖν καὶ τὸ ἐπιθυμεῖν καὶ τὸ αἰσθάνεσθαι ὅλως, φαίνεται δὲ τὰ πλεῖστα πάθη τοῦ ζώου κοινὰ τῆς ψυχῆς καὶ τοῦ σώματος, μάλιστα δ’ ἔοικεν ἴδιον τῆς ψυχῆς τὸ νοεῖν.",
+    "en": "For it is necessary to grasp this beforehand, but it is not easy. Many say that being angry, being confident, desiring, and perceiving in general belong to the soul, but most of the affections of the animal appear to be common to the soul and the body; thinking most of all seems proper to the soul."
+   },
+   {
+    "from": "403a8",
+    "to": "403a10",
+    "cite": "In De an. 6,1–4",
+    "orig": "εἰ δ’ ἔστι καὶ τοῦτο φαντασία τις ἢ μὴ ἄνευ φαντασίας, οὐκ ἐνδέχοιτ’ ἂν οὐδὲ τοῦτο ἄνευ σώματος εἶναι· ἐξ αἰσθήσεως γὰρ καὶ δι’ αἰσθήσεως ἡ φαντασία.",
+    "en": "But if this too is a kind of imagination, or does not come about without imagination, it would not be possible for this either to be without a body; for imagination comes from perception and through perception."
+   },
+   {
+    "from": "403a10",
+    "to": "403a12",
+    "cite": "In De an. 6,4–10",
+    "orig": "ὅθεν εὐθὺς ἐν ἀρχῇ διοριστέον, ὡς εἰ μὲν ἔστι τι τῶν τῆς ψυχῆς ἔργων καὶ παθημάτων ἴδιον τῆς ψυχῆς, ἐνδέχοιτ’ ἂν αὐτὴν καὶ χωρίζεσθαι τοῦ σώματος· εἰ μέντοι γε μηδέν ἐστιν ἴδιον αὐτῆς, μηδὲ μόνης τῆς ψυχῆς, ἀλλὰ πάσας τὰς ἐνεργείας μετὰ σώματος ἀποδίδωσιν, ἢ τούτου γε τοῦ ὁρωμένου, ἢ ἑτέρου τινὸς ἀφανεστέρου, πάντως δὲ σώματος, οὐκ ἂν οἵα τε εἴη σώζεσθαι καὶ χωρὶς σώματος, εἴπερ μηδὲν ἡ φύσις παρήγαγεν ἀργὸν παντελῶς, ἀλλὰ παντὶ τῷ ὄντι καὶ ἔργον τι προσνενέμηται.",
+    "en": "So we must settle right at the start that if any of the soul’s works and affections is proper to the soul, it would be possible for the soul even to be separated from the body. But if nothing is proper to it, or belongs to the soul alone, and it performs all its activities with a body, whether this visible one or some other that is less apparent, but in any case with a body, then it could not be preserved apart from a body either, since nature has brought forth nothing wholly idle, but to everything that is, some work too has been assigned."
+   },
+   {
+    "from": "403a10",
+    "to": "403a12",
+    "cite": "In De an. 6,11–27",
+    "orig": "Ὁ δὲ ἐνιστάμενος πρὸς τοῦτον τὸν λόγον, ὡς μὴ τὴν ἀγωγὴν ἔχοντα ὑγιῆ, λίαν τῆς δυνάμεως αὐτοῦ παρακήκοε. δέον γάρ φησι τὸ τοῦ λήγοντος ἀντικείμενον προσλαβόντα ἀνελεῖν τὸ ἡγούμενον, ὁ δὲ προσλαβὼν τὸ ἀντικείμενον τοῦ ἡγουμένου πειρᾶται ἀναιρεῖν τὸ ἑπόμενον. ὁ δὲ τῶν οὕτω προχείρων ἐν διαλεκτικῇ ἄγνοιαν ἐγκαλῶν Ἀριστοτέλει αὐτὸς ἔοικεν ἀγνοεῖν, ὅτι τὸ ‘ἐνδέχοιτ’ ἂν αὐτὴν καὶ χωρίζεσθαι’ οὐκ ἦν ἀναγκαίας ἀκολουθίας, ἐφ’ οἵας ἡ ἀναίρεσις τοῦ ἑπομένου συναναιρεῖ τὸ ἡγούμενον, ἀλλ’ ἐνδεχομένης, ἐφ’ ἧς ἔμπαλίν ἐστι τὸ συμβαῖνον· ἡ γὰρ ἀναίρεσις τοῦ ἡγουμένου συναναιρεῖ τὸ ἑπόμενον· εἰ μὲν γὰρ πλευσεῖται Δίων, ἐνδέχεται αὐτὸν καὶ εὐπλοῆσαι, εἰ δ’ οὐ πλευσεῖται Δίων, οὐδ’ εὐπλοῆσαι αὐτὸν ἐνδέχεται· ἀλλ’ οὐχί, εἰ μὴ εὐπλοῆσαι αὐτὸν ἐνδέχεται, οὐκ ἐνδέχεται αὐτὸν οὐδὲ πλεῦσαι. ὁμοίως δὲ καὶ ἐπὶ τοῦ βαδίσαι καὶ ἐπὶ τοῦ πρᾶξαι καὶ ἐφ’ ἁπάντων, ἐφ’ ὧν ἡ ἀκολούθησις ἐνδεχομένη ἦν, οὐκ ἀναγκαία. οὕτως δὲ καί, εἰ μὲν ζῶόν ἐστι τὸ πόρρωθεν προσιόν, ἐνδέχεται αὐτὸ ἵππον εἶναι, εἰ δὲ μὴ ζῶον, οὐδ’ ἵππον· ἀλλ’ οὐχὶ εἰ μὴ ἵππον, οὐδὲ ζῶον. ἁπλῶς γὰρ τὸ ἐνδεχομένως ἀκολουθοῦν ὡς μέρος γίνεται τοῦ ἡγουμένου, εἴ γε ποτὲ μὲν αὐτῷ ὑπάρχει, ποτὲ δὲ οὔ, ἐπὶ τούτων δὲ ἡ τοῦ ὅλου ἀναίρεσις συναναιρεῖ καὶ τὸ μέρος.",
+    "en": "The man who objects to this argument, on the ground that its reasoning is not sound, has badly misheard its force. One ought, he says, to add the opposite of the consequent and so do away with the antecedent, whereas Aristotle adds the opposite of the antecedent and tries to do away with the consequent. But this man, who charges Aristotle with ignorance of things so ready to hand in dialectic, seems himself not to know that “it would be possible for it even to be separated” did not state a necessary consequence, where doing away with the consequent does away with the antecedent as well, but a possible one, where the result is the other way round: doing away with the antecedent does away with the consequent as well. For if Dion is going to sail, it is possible that he will also have a good voyage; and if Dion is not going to sail, it is not possible that he will have a good voyage either. But it does not hold that, if it is not possible for him to have a good voyage, it is not possible for him to sail either. It is the same with walking, with acting, and with everything where the consequence was possible and not necessary. So too, if what is coming towards us from far off is an animal, it is possible that it is a horse, and if it is not an animal, it is not a horse either; but it does not hold that, if it is not a horse, it is not an animal either. For, put simply, what follows as a possibility becomes like a part of the antecedent, since it sometimes belongs to it and sometimes does not; and in these cases doing away with the whole does away with the part as well.",
+    "own": true,
+    "quotes": [
+     {
+      "ref": "De an. 403a11",
+      "orig": "‘ἐνδέχοιτ’ ἂν αὐτὴν καὶ χωρίζεσθαι’",
+      "en": "“it would be possible for it even to be separated”",
+      "aristotle": [
+       {
+        "loc": "403a11",
+        "gr": "ἐνδέχοιτ’ ἂν αὐτὴν χωρίζεσθαι"
+       }
+      ],
+      "variants": [
+       {
+        "his": "αὐτὴν καὶ χωρίζεσθαι",
+        "text": "αὐτὴν χωρίζεσθαι"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "from": "403a10",
+    "to": "403a12",
+    "cite": "In De an. 6,28–33",
+    "orig": "οὐκ ἀδιάβλητον οὖν καὶ τοῦτο τὸ συνημμένον ‘εἰ μὲν ἔστι τι ἴδιον ἔργον τῆς ψυχῆς, ἐνδέχοιτο ἂν αὐτὴν χωρίζεσθαι’· οὐ γὰρ ἐξ ἀνάγκης. τί γὰρ εἰ καὶ ἴδιον μὲν ἔργον ἔχει, μὴ χωρίζεται δέ, ὥσπερ ὀφθαλμὸς καὶ χείρ; ἀναγκαία δὲ καὶ ἡ τοῦ ἡγουμένου ἀναίρεσις συναναιροῦσα τὸ ἑπόμενον· ‘εἰ δὲ μηδέν, οὐκ ἂν εἴη χωριστή’· ταύτην γὰρ τὴν ἀκολουθίαν ἐναργὲς ἀξίωμα βεβαιοῖ, τὸ μηδὲν ὑπὸ τῆς φύσεως ἀργὸν γεγενῆσθαι.",
+    "en": "This conditional too, then, is not beyond attack: “if there is some work proper to the soul, it would be possible for it to be separated”; for it does not hold of necessity. What if the soul has a work of its own and yet is not separated, like an eye or a hand? But where the antecedent is done away with and does away with the consequent as well, the consequence is necessary: “but if there is none, it would not be separable”; for this consequence is confirmed by an evident axiom, that nothing has been made idle by nature.",
+    "own": true,
+    "quotes": [
+     {
+      "ref": "De an. 403a10",
+      "orig": "‘εἰ μὲν ἔστι τι ἴδιον ἔργον τῆς ψυχῆς, ἐνδέχοιτο ἂν αὐτὴν χωρίζεσθαι’",
+      "en": "“if there is some work proper to the soul, it would be possible for it to be separated”",
+      "aristotle": [
+       {
+        "loc": "403a10",
+        "gr": "εἰ μὲν οὖν ἔστι τι τῶν τῆς ψυχῆς ἔργων ἢ"
+       },
+       {
+        "loc": "403a11",
+        "gr": "παθημάτων ἴδιον, ἐνδέχοιτ’ ἂν αὐτὴν χωρίζεσθαι"
+       }
+      ],
+      "variants": [
+       {
+        "his": "ἔστι τι ἴδιον ἔργον τῆς ψυχῆς",
+        "text": "οὖν ἔστι τι τῶν τῆς ψυχῆς ἔργων ἢ παθημάτων ἴδιον"
+       }
+      ]
+     },
+     {
+      "ref": "De an. 403a11",
+      "orig": "‘εἰ δὲ μηδέν, οὐκ ἂν εἴη χωριστή’",
+      "en": "“but if there is none, it would not be separable”",
+      "aristotle": [
+       {
+        "loc": "403a11",
+        "gr": "εἰ δὲ μηθέν"
+       },
+       {
+        "loc": "403a12",
+        "gr": "οὐκ ἂν εἴη χωριστή"
+       }
+      ],
+      "variants": [
+       {
+        "his": "μηδέν",
+        "text": "μηθέν ἐστιν ἴδιον αὐτῆς"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "from": "403a12",
+    "to": "403a16",
+    "cite": "In De an. 6,34–39",
+    "orig": "Πῶς οὖν λέγομεν τὴν ψυχὴν φιλεῖν καὶ μισεῖν καὶ ὀργίζεσθαι; πῶς δὲ λέγομεν τὴν εὐθεῖαν ἅπτεσθαι τῆς σφαίρας κατὰ στιγμήν; οὐ γὰρ ὅτι ἡ εὐθεῖα καθ’ ἑαυτήν (οὐδὲν γάρ ἐστιν), ἀλλ’ ὅτι ὁ κανὼν ὁ εὐθύς, οὐδὲ ὅτι τῆς σφαίρας καθ’ ἑαυτήν, ἀλλ’ ὅτι τῆς χαλκῆς· ἀχώριστον γὰρ καὶ τὸ εὐθὺ καὶ τὸ σχῆμα τοῦ ξυλίνου κανόνος καὶ τῆς χαλκῆς σφαίρας, καὶ ἡ κατὰ στιγμὴν ἁφή, μᾶλλον δὲ ὅλως ἁφὴ τοῦ συνόλου πρὸς τὸ σύνολον.",
+    "en": "How, then, do we say that the soul loves and hates and is angry? And how do we say that the straight line touches the sphere at a point? Not because the straight line does so by itself (for by itself it is nothing), but because the straight ruler does; and not because it touches the sphere by itself, but because it touches the bronze one. For the straightness and the shape are both inseparable from the wooden ruler and the bronze sphere, and the contact at a point, or rather contact at all, is of the compound with the compound."
+   },
+   {
+    "from": "403a16",
+    "to": "403a19",
+    "cite": "In De an. 7,1–8",
+    "orig": "οὕτω δὲ καὶ τὰ τῆς ψυχῆς πάθη πάντα ἔοικεν εἶναι κοινὰ μετὰ τοῦ σώματος, τὸ θυμοῦσθαι καὶ τὸ πραΰνεσθαι καὶ τὸ φοβεῖσθαι καὶ τὸ θαρρεῖν καὶ τὸ χαίρειν, ὁμοίως δὲ καὶ τὸ φιλεῖν καὶ μισεῖν· οὐδὲν γὰρ τούτων οἵα τε ποιεῖν ἡ ψυχὴ μὴ τὸ σῶμα ἐφελκομένη, εἰς ὃ καὶ τὰς ἐνεργείας ἑαυτῆς ἐμφανῶς ἀποστηρίζεται· ἐρυθραίνονται γὰρ καὶ ὠχριῶσι καὶ τρέμουσι, καὶ οὐδὲ τοῖς ποιηταῖς ταῦτα ἄδηλα· ‘ὄσσε δέ οἱ πυρὶ λαμπετόωντι ἐΐκτην’, καὶ ‘ὦχρος τέ μιν εἷλε παρειάς’, καὶ ‘ἄραβος δὲ διὰ στόμα γένετ’ ὀδόντων’.",
+    "en": "In the same way all the affections of the soul too seem to be shared with the body: being in a rage, growing gentle, being afraid, being confident, and rejoicing, and likewise loving and hating. For the soul can do none of these without drawing the body along with it, and in the body it visibly lodges its own activities: people blush, turn pale, and tremble, and this is not hidden from the poets either: “his eyes were like blazing fire”, and “paleness seized his cheeks”, and “a chattering of teeth came through his mouth”.",
+    "quotes": [
+     {
+      "ref": "Homer, Il. 1.104",
+      "orig": "‘ὄσσε δέ οἱ πυρὶ λαμπετόωντι ἐΐκτην’",
+      "en": "“his eyes were like blazing fire”"
+     },
+     {
+      "ref": "Homer, Il. 3.35",
+      "orig": "‘ὦχρος τέ μιν εἷλε παρειάς’",
+      "en": "“paleness seized his cheeks”"
+     },
+     {
+      "ref": "Homer, Il. 10.375",
+      "orig": "‘ἄραβος δὲ διὰ στόμα γένετ’ ὀδόντων’",
+      "en": "“a chattering of teeth came through his mouth”",
+      "variants": [
+       {
+        "his": "γένετ’",
+        "text": "γίγνετ’"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "from": "403a19",
+    "to": "403a24",
+    "cite": "In De an. 7,8–15",
+    "orig": "μηνύει δὲ μάλιστα ἐναργῶς τὸ ταῦτα εἶναι τὰ πάθη κοινὰ τῆς ψυχῆς καὶ τοῦ σώματος τὸ ποτὲ μὲν ἰσχυρᾶς προσπεσούσης τοῖς ζώοις αἰτίας καὶ ἱκανῆς εἰς ὀργὴν ἐκκαλέσασθαι ἢ φόβον ἐμποιῆσαι, μηδὲν παροξύνεσθαι ἢ φοβεῖσθαι, ἐνίοτε δὲ σμικρῶν γινομένων καὶ ἀμυδρῶν τῶν αἰτιῶν κινεῖσθαι λίαν, ὅταν ἐνδεὲς ᾖ τροφῆς τὸ ζῶον ἢ ὑπὸ χυμῶν τινῶν ἐνοχλῆται· ὃ μάλιστα ἐπὶ τῶν μελαγχολικῶν ἔκδηλον γίγνεται, οἳ μηδενὸς πολλάκις φοβεροῦ συμπίπτοντος ἐν τοῖς πάθεσι γίγνονται τῶν φοβουμένων διὰ τὴν κρᾶσιν τοῦ σώματος καὶ δεδίασι τὰ ἀδεῆ.",
+    "en": "The clearest sign that these affections are common to the soul and the body is this: sometimes, when a strong cause, enough to call forth anger or produce fear, falls upon animals, they are not provoked or afraid at all, while at times, when the causes are small and faint, they are moved greatly, whenever the animal is in want of food or is troubled by certain humours. This becomes most evident in the melancholic, who often, when nothing fearful happens, come to be in the affections of those who are afraid, because of the blend of their body, and fear what is not to be feared."
+   },
+   {
+    "from": "403a21",
+    "to": "403a24",
+    "cite": "In De an. 7,15–23",
+    "orig": "καὶ ἔοικεν ἅπαντα τὰ τοιαῦτα πάθη ταῖς κράσεσιν ἕπεσθαι τοῦ σώματος καὶ ἐπιτείνεσθαι καὶ ἀνίεσθαι τοίας ἢ τοίας αὐτῆς ὑπαρχούσης· καὶ οὐχ ὡς ὄργανον τούτοις τοῖς πάθεσιν ὑπηρετεῖται τὸ σῶμα, ὥσπερ τῇ αἰσθητικῇ δυνάμει τὰ αἰσθητήρια, ἀλλὰ πλείων ἡ συγγένεια τῷ σώματι πρὸς τὰ πάθη ἢ τοῖς ὀργάνοις τῆς αἰσθήσεως πρὸς τὴν αἴσθησιν. ταῦτα μὲν γὰρ παρὰ φύσιν διατεθέντα ἐμποδὼν γίνεται μόνον ταῖς τῆς αἰσθήσεως ἐνεργείαις· τοῦ σώματος δὲ ἡ φαύλη κρᾶσις οὐκ ἐμποδίζει τοῖς πάθεσιν, ἀλλ’ ἐγείρει μᾶλλον αὐτὰ καὶ ἐπιτείνει, ἅτε τῆς τούτου φύσεως προσεχέστερον ἐξημμένα.",
+    "en": "And all such affections seem to follow the blends of the body, and to be heightened and relaxed as the blend is of this sort or that. The body does not serve these affections as an instrument, as the sense organs serve the power of perception; the body is more closely akin to the affections than the organs of perception are to perception. For these, when they are put into an unnatural condition, only get in the way of the activities of perception; but a bad blend of the body does not hinder the affections, but rouses and heightens them instead, since they are more closely attached to its nature.",
+    "own": true
+   },
+   {
+    "from": "403a24",
+    "to": "403a27",
+    "cite": "In De an. 7,23–27",
+    "orig": "εἰ δὲ ταῦτα τοῦτον ἔχει τὸν τρόπον, δῆλον ὅτι τὰ πάθη ταῦτα καὶ ὅσα ἄλλα τοιαῦτα τῆς ψυχῆς, λόγοι ἔνυλοί εἰσι, τουτέστιν ἐν ὕλῃ τὸ εἶναι ἔχοντες· ὥστε καὶ οἱ ὁριζόμενοι τούτων ἕκαστον τῆς ὑποκειμένης ὕλης οὐκ ἀποστήσονται, ὡς ὁ τὴν ὀργὴν ἀποδιδοὺς ζέσιν τοῦ περὶ καρδίαν αἵματος δι’ ὄρεξιν ἀντιλυπήσεως.",
+    "en": "If this is how things stand, it is clear that these affections of the soul, and all others of the kind, are accounts in matter, that is, accounts that have their being in matter. So those who define each of them will not leave out the underlying matter, like the man who gives anger as a boiling of the blood around the heart through a desire to give pain in return."
+   },
+   {
+    "from": "403a27",
+    "to": "403a28",
+    "cite": "In De an. 7,27–29",
+    "orig": "καὶ διὰ ταῦτα οὖν φυσικοῦ τὸ θεωρῆσαι περὶ τῆς τοιαύτης ψυχῆς, ὅση πρὸς τὰ ἔργα αὐτῆς ἢ τὰ πάθη τὴν ὕλην συνεφέλκεται.",
+    "en": "And for these reasons, then, it belongs to the student of nature to study this sort of soul, as much of it as draws matter along with it into its works or its affections."
+   },
+   {
+    "from": "403a29",
+    "to": "403b3",
+    "cite": "In De an. 7,29–33",
+    "orig": "διαφερόντως δ’ ἂν ὁ φυσικός τε καὶ ὁ διαλεκτικὸς ἕκαστον αὐτῶν ἀφορίσαιντο· ὁ μὲν γὰρ ὄρεξιν ἀντιλυπήσεως, ὁ δὲ ζέσιν τοῦ περὶ καρδίαν αἵματος, ὁ διαλεκτικὸς μὲν τὸ εἶδος, ὁ φυσικὸς δὲ τὴν ὕλην· ὁ μὲν γὰρ λόγος τῆς ὀργῆς ὄρεξις ἀντιλυπήσεως, ἀνάγκη δὲ ἐγγίνεσθαι τοῦτο τὸ εἶδος ἐν ὕλῃ τοιᾷδε·",
+    "en": "The student of nature and the dialectician would define each of them differently: the one as a desire to give pain in return, the other as a boiling of the blood around the heart, the dialectician giving the form, the student of nature the matter. For the account of anger is a desire to give pain in return, but this form must come to be in matter of a certain kind."
+   },
+   {
+    "from": "403b3",
+    "to": "403b6",
+    "cite": "In De an. 7,33–37",
+    "orig": "ὥσπερ οἰκίας ὁ μὲν τὸ εἶδος καὶ τοῦ εἴδους τὸν λόγον ἀποδίδωσιν, ὅτι σκέπασμα κωλυτικὸν φθορᾶς τῆς ὑπ’ ἀνέμων καὶ ὄμβρων καὶ καυμάτων, ἄλλος δὲ τὴν ὕλην, ὅτι λίθοι καὶ πλίνθοι καὶ ξύλα, ἕτερος δὲ ἄμφω συλλαβών, ὅτι σκέπασμα τοιονδὶ ἐξ ὕλης τοιᾶσδε.",
+    "en": "So with a house: one man gives the form and the account of the form, that it is a covering that prevents destruction by winds, rain, and heat; another gives the matter, that it is stones, bricks, and timbers; and another takes both together, that it is a covering of such a kind made from matter of such a kind."
+   },
+   {
+    "from": "403b7",
+    "to": "403b9",
+    "cite": "In De an. 7,37–8,2",
+    "orig": "τίς οὖν ὁ φυσικὸς τούτων; πότερον ὁ περὶ τὸν λόγον μόνον, τὴν ὕλην δὲ ἀγνοῶν, ἢ ὁ τῆς ὕλης μόνον πεφροντικώς, τοῦ λόγου δὲ ἐκλανθανόμενος; ἢ μᾶλλον ὁ ἐξ ἀμφοῖν.",
+    "en": "Which of these, then, is the student of nature? Is it the one concerned with the account alone, who does not know the matter, or the one who has thought about the matter alone and forgets the account? Or is it rather the one who draws on both?"
+   },
+   {
+    "from": "403b9",
+    "to": "403b12",
+    "cite": "In De an. 8,2–11",
+    "orig": "ἐκείνων δὴ τίς ἑκάτερος; ὁ μὲν δὴ τὸ εἶδος ὁριζόμενος καθ’ αὑτό, ὃ μὴ πέφυκεν εἶναι καθ’ αὑτό, διαλεκτικός, ὅθεν αὐτῷ κενολογεῖν συμβαίνει πολλάκις· ὁ δὲ περὶ τὴν ὕλην μᾶλλον πραγματευόμενος καὶ τὰ ἀχώριστα πάθη τῆς ὕλης οὐδεὶς ἄλλος ἐστίν, ἀλλ’ ὁ φυσικός· ὁ γὰρ φυσικὸς περὶ πάντα, ὅσα τῆς ὕλης ἔργα καὶ πάθη. παραλήψεται μὲν οὖν καὶ τὸ εἶδος, ἀποστήσει δὲ αὐτὸ οὐδέποτε τῆς ὕλης, οὐδ’ εἴπερ ὁ λόγος δύναιτο συγχωρήσει. δεῖται γὰρ ἀεὶ τῆς ὕλης καὶ οὐχ ὥσπερ ὁ μαθηματικὸς ἐφήσει τῷ λόγῳ τὴν εὐθεῖαν ἄνευ τῆς ὕλης ὁριζομένῳ· οὐ γὰρ προσδεῖται τῆς ὑποκειμένης ὕλης αὕτη.",
+    "en": "And who is each of those two? The one who defines by itself the form that is not of a nature to be by itself is a dialectician, and so he often finds himself talking emptily. The one who is occupied rather with the matter, and with the affections that are inseparable from matter, is none other than the student of nature; for the student of nature is concerned with everything that is a work or an affection of matter. He will take in the form too, then, but he will never remove it from the matter, nor will he allow this even if the account should be able to do it. For he always needs the matter, and will not, as the mathematician does, give leave to the account that defines the straight line without its matter; for the straight line has no need of the underlying matter as well."
+   },
+   {
+    "from": "403b11",
+    "to": "403b14",
+    "cite": "In De an. 8,11–17",
+    "orig": "καθόλου γὰρ ἄνωθεν ὑπομνηστέον, ὅτι τοῦ φυσικοῦ σώματος τὰ μέν ἐστι φυσικὰ πάθη καὶ ἔργα, τὰ δὲ ἔξωθεν αὐτῷ προσγίγνεται· φυσικὰ μὲν θερμότητες ψυχρότητες, ξηρότητες ὑγρότητες, τροφή, αὔξησις καὶ φθίσις· ἔξωθεν δὲ προσγίγνεται ὁπόσα αὐτῷ αἱ τέχναι προστιθέασιν ἢ κοσμοῦσαι τὴν ὕλην ἢ διορθούμεναι τὸ ἐνδεὲς αὐτῆς καὶ ἐλλεῖπον, χαλκευτικὴ μὲν καὶ τεκτονικὴ κοσμοῦσαι τὴν ὕλην, ἰατρικὴ δὲ καὶ γεωργία βοηθοῦσαι αὐτῆς ταῖς ἐλλείψεσιν.",
+    "en": "For we must recall, in general and from further back, that some of what belongs to a natural body is natural affections and works, while some is added to it from outside. Natural are warmth and cold, dryness and moisture, nourishment, growth, and decay. Added from outside is all that the arts contribute to it, either by putting the matter in order or by correcting what is wanting and deficient in it: the arts of the smith and the carpenter put the matter in order, while medicine and farming help its deficiencies."
+   },
+   {
+    "from": "403b14",
+    "to": "403b15",
+    "cite": "In De an. 8,17–23",
+    "orig": "ἔστι μέντοι γε καὶ ἕτερον εἶδος ἀχώριστον μὲν τοῦ φυσικοῦ σώματος, οὐχ ᾗ δὲ φυσικὸν σῶμα ὑπάρχον αὐτῷ, εἴτε πάθος εἴτε συμβεβηκὸς ἐθέλοι τις αὐτὸ ὀνομάζειν, οἷον τὸ εὐθὺ τὸ κεκλασμένον τὸ τρίγωνον τὸ κοῖλον τὸ κυρτὸν καὶ ὅσα ἄλλα ἡ μαθηματικὴ θεωρεῖ, ἀφαιροῦσα μὲν τὰ φυσικὰ σύμπαντα πάθη, μόνα δὲ αὐτοῦ τὰ πέρατα καὶ τὰ διαστήματα ἐξετάζουσα καὶ μηδαμοῦ προσλαμβάνουσα ἐν τοῖς λόγοις τὴν ὕλην ἢ τὰς φυσικὰς ποιότητας.",
+    "en": "There is, however, another form too, inseparable from the natural body but not belonging to it as a natural body, whether one wants to call it an affection or an accident: for example the straight, the bent, the triangle, the concave, the convex, and everything else that mathematics studies. Mathematics takes away all the natural affections, examines only the body’s limits and extensions, and nowhere takes the matter or the natural qualities into its accounts."
+   },
+   {
+    "from": "403b9",
+    "to": "403b16",
+    "cite": "In De an. 8,24–31",
+    "orig": "Πάλιν οὖν ἄνωθεν ἀναληπτέον, ὅτι πολλαὶ θεωρίαι περὶ τοῦ εἴδους, τὸ δὲ εἶδος ἤτοι φυσικὸν ἢ μαθηματικὸν ἢ τεχνικόν. τὸ μὲν οὖν φυσικὸν καὶ ὁ φυσικὸς καὶ ὁ διαλεκτικὸς θεωρεῖ, ἀλλ’ ὁ μὲν ἄνευ τῆς ὕλης, ὁ δὲ ἀεὶ μετὰ τῆς ὕλης, τὰ λοιπὰ δὲ οἱ ἐπιστήμονες καὶ οἱ τεχνῖται, οἱ μὲν θεωροῦντες αὐτὰ μόνον, οἱ δὲ καὶ ἐργαζόμενοι ἐν τῇ ὕλη, διὸ καὶ οἱ μὲν ἄνευ τῆς ὕλης, οἱ δὲ μεθ’ ὕλης. τούτων δὲ ἁπάντων ἐστὶν ἀνωτέρω ὁ περὶ τὰ ὄντως εἴδη πραγματευόμενος τὰ παντάπασι κεχωρισμένα τῆς ὕλης καὶ τῷ λόγῳ καὶ τῇ ὑποστάσει, ὥσπερ ὁ πρῶτος φιλόσοφος.",
+    "en": "We must take it up again from the start, then: there are many ways of studying form, and form is either natural, mathematical, or a form of art. The natural is studied both by the student of nature and by the dialectician, but by the dialectician without the matter, and by the student of nature always with the matter. The rest are studied by the men of science and the craftsmen, the first only studying them, the others also producing them in matter; hence the first study them without the matter, the others with matter. Higher than all of these is the one concerned with the forms that truly are, those altogether separate from matter both in account and in real existence, as the first philosopher is."
+   },
+   {
+    "from": "403b16",
+    "to": "403b16",
+    "cite": "In De an. 8,31–33",
+    "orig": "ταῦτα μὲν οὖν ἔξωθεν διῃρήσθω οὐ λίαν ὄντα τῆς προκειμένης πραγματείας ἀλλότρια· ἐπανιτέον δὲ ὅθεν ὁ λόγος.",
+    "en": "Let these distinctions be made, then, from outside, though they are not very foreign to the present treatise; but we must go back to where the argument was."
+   },
+   {
+    "from": "403b17",
+    "to": "403b19",
+    "cite": "In De an. 8,33–37",
+    "orig": "ἐλέγομεν δὲ ὅτι τὰ πάθη τῆς ψυχῆς ἀχώριστα τῆς φυσικῆς ὕλης τῶν ζώων ἐστί, καὶ οὐχ ὥσπερ γραμμὴν καὶ ἐπίπεδον τῷ λόγῳ δυνατὸν ἀποστῆσαι τῆς ὑποκειμένης ὕλης, οὕτω καὶ θυμὸν καὶ φόβον, ἀλλὰ δεῖ τοὺς ὅρους τούτους συμπλέκεσθαι τοῖς παθήμασι τοῦ σώματος.",
+    "en": "We were saying that the affections of the soul are inseparable from the natural matter of animals, and that one cannot remove rage and fear from the underlying matter in the account, as one can a line and a plane; these definitions must be interwoven with the affections of the body."
+   }
+  ]
+ },
+ "others": {
+  "Homer, Il. 1.104": {
+   "work": "Iliad",
+   "ed": "Monro and Allen (Oxford 1908–1920), from Perseus",
+   "cited": [
+    "1.104"
+   ],
+   "lines": [
+    {
+     "loc": "1.104",
+     "gr": "πίμπλαντ’, ὄσσε δέ οἱ πυρὶ λαμπετόωντι ἐΐκτην·"
+    }
+   ]
+  },
+  "Homer, Il. 3.35": {
+   "work": "Iliad",
+   "ed": "Monro and Allen (Oxford 1908–1920), from Perseus",
+   "cited": [
+    "3.35"
+   ],
+   "lines": [
+    {
+     "loc": "3.35",
+     "gr": "ἂψ δ’ ἀνεχώρησεν, ὦχρός τέ μιν εἷλε παρειάς,"
+    }
+   ]
+  },
+  "Homer, Il. 10.375": {
+   "work": "Iliad",
+   "ed": "Monro and Allen (Oxford 1908–1920), from Perseus",
+   "cited": [
+    "10.375"
+   ],
+   "lines": [
+    {
+     "loc": "10.375",
+     "gr": "βαμβαίνων· ἄραβος δὲ διὰ στόμα γίγνετ’ ὀδόντων·"
+    }
+   ]
+  }
+ },
+ "doubts": [
+  "6,11 ἀγωγήν: “its reasoning”, that is, the form of the inference; the word is a term of logic here.",
+  "6,16–20 ἦν … ἀκολουθίας: turned as “did not state a necessary consequence”. “Consequence” is the relation (ἀκολουθία), “consequent” the second member (τὸ ἑπόμενον, τοῦ λήγοντος).",
+  "6,22 πρᾶξαι: “acting”; it could also be “faring”, well or ill, which would suit “having a good voyage”.",
+  "6,28 οὐκ ἀδιάβλητον: “not beyond attack”. He seems to grant that the first conditional fails as a necessary one, while the second holds; the turn of thought wants a reader’s eye.",
+  "7,4–5 εἰς ὃ … ἀποστηρίζεται: “in the body it visibly lodges its own activities”. The verb is used by doctors of a disease that settles in a part.",
+  "7,15, 7,16, 7,21 κρᾶσις: “blend” throughout; “temperament” is the usual term in histories of medicine.",
+  "7,22–23 ἅτε τῆς τούτου φύσεως προσεχέστερον ἐξημμένα: “more closely attached to its nature”; “its” is the body’s.",
+  "7,29–31: “the one … the other” are the dialectician and then the student of nature, against the order in which he names them, as in Aristotle; he says so himself in the next words.",
+  "8,8 οὐδ’ εἴπερ ὁ λόγος δύναιτο συγχωρήσει: “nor will he allow this even if the account should be able to do it”; it could also be “nor, even if the account could, will he give way”.",
+  "8,8 δεῖται: “he always needs”, the student of nature; the form could be the subject.",
+  "8,11 ἄνωθεν and 8,24 ἄνωθεν: “from further back” and “from the start”.",
+  "8,26 ὁ μὲν … ὁ δὲ: named in the draft (the dialectician without the matter, the student of nature with it), since the sense settles it and “the one … the other” would mislead.",
+  "8,28 ἐν τῇ ὕλη: so in our file, without the iota that the dative wants (ὕλῃ); left as it stands. To be looked up in Heinze.",
+  "8,31 ὑποστάσει: “real existence”, to match “without real existence” in the part on 402b7–8."
+ ]
+}
