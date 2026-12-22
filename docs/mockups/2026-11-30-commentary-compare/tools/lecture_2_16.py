@@ -123,7 +123,8 @@ notes = [{'id': uid, 'by': 'aquinas', 'from': f, 'to': t, 'lemma': lem, 'lemmaNo
 base = json.load(open(f'{here}/../data/commentary.json'))
 ROM = {'1': 'I', '2': 'II', '3': 'III'}
 rail = json.load(open(f'{here}/../../2026-12-05-lectio-rail/rail.json'))
-lect2 = [{'l': x['l'], 'start': x['from'], 'end': x['to'], 'la': '', 'en': x['subj'], 'held': x['l'] == 16} for x in rail['lectures'] if x['b'] == 2]
+# the rail ends a lecture on the line before the next begins; this one ends partway through b33, where lect. 17 begins (tail)
+lect2 = [{'l': x['l'], 'start': x['from'], 'end': LOCS[-1] if x['l'] == 16 else x['to'], 'la': '', 'en': x['subj'], 'held': x['l'] == 16} for x in rail['lectures'] if x['b'] == 2]
 out = {
  '_about': 'Book II, lectio 16 for the D mock-up. Aristotle: Ross (Greek), J. A. Smith 1931 (English, placed by line by hand). Aquinas: Marietti, ed. Pirotta (1959), Latin from the Corpus Thomisticum; English Foster–Humphries (1951). Division: the Berquist redraw.',
  'aristotle': {'work': 'De anima', 'book': 'II', 'chapter': '8', 'chapterTitle': '', 'lines': lines, 'sentences': [],

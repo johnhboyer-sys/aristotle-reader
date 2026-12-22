@@ -148,3 +148,23 @@ Owner, on Philoponus at 402b9–16 ("a bit much"), after seven pictures (https:/
 - Contents: the "Lect. N" label at 17px (was 13px), desktop and phone sheet (thread a621a949: "needs to be bigger").
 - Phone (≤900px): each division heading carries its whole path, `pathMark` (`.pm`, the rail's marks joined: "3. a. i."), in place of the indent; `.wsub` and `.wsec-h` lose their padding. The Bekker range goes under the heading (`.bk` as a block; in `.wsec-h` it is ordered last at full width). From John's chat: "having the level heading like I. A. i. 2. before description so we don't have to indent", then "put bekker under description". Desktop unchanged.
 - The AI translation note (`AI_NOTE`) shortened and the model named (thread 62a71207: "Wordy and awkward. Mention model").
+
+## 2026-12-22, checked, read through, and brought into line with the redesigned site
+
+The checks first ran on the page as John left it on 12-05: all 71 D and data checks passed, so nothing added that day had broken an old check. They did not cover what was added; the ten new ones do.
+
+**Faults fixed.**
+- In a lecture the top bar, the page's title and Compare kept naming the lines the page opened at, however far the reader had scrolled. They now follow the paragraph in view (`headPlace`).
+- "Go to line" in Aquinas knew only the lecture open. A line of the other lecture held now opens that lecture at the paragraph; a line of one not held is named with its lecture ("429a10 is in Book III, lect. 7, which is not in this mockup"). In lect. 16 the field suggested 402a10, a line it could not find; it now suggests one of its own.
+- Phone sheets: the contents showed through a gap above and beside the sheet's fixed head.
+- Lens open at 1024: the line number 402a1 was cut at the window's edge.
+- Column heads: "AI translation (Draft)" sat lower than the edition beside it.
+- A tag under the pointer fell to 4.44:1.
+- "Whole passage first": the passage's fixed head was a pale box on the passage's ground.
+- Lect. 16's heading gave the wrong last line (data/CHANGES.md).
+
+**Brought into line with the site** (`shared/styles/b.css` on `main`; no ruling touched): its colours by day; its night mode, with the same button and the same saved choice (`ne-theme`; day unless chosen); Gentium Book Plus for the reading text, Greek, Latin and English, at the site's sizes (headings, contents and controls keep Literata and Sofia Sans); a thin line under the bar, the name at normal weight, the switches as plain words with a line under the chosen one, Compare without a box; menus with the site's shadow and its mark for the current item; "Go to line" as an underlined field; side panels 400px; focus rings in the text's colour; hyphens on phones only, by the site's limits.
+
+**Left as they are, and why.** See `docs/commentary-build-plan.md`, "Where D and the site still differ".
+
+**Checks.** Stale, and corrected: D-Q1 wanted Literata for quoted Greek (the reading face has changed); D-F20 measured the passage switch to the head's outer edge (the head now runs the width of the page; it is measured to the text's edge, and more strictly). New: D-L1 (the 56 lectures), D-L2 (the open lecture's division, Levels A to D), D-L3 (the contents, bar and title follow the reader), D-L4 (path marks on phones, none on a laptop), D-L5 (lect. 16 against `sources/` and `corpus/greek/`), D-L6 (between lectures), D-N1 (night mode), D-N2 (contrast, day and night), D-N3 (the site's colours and faces), DATA-latin. Each was first seen to fail on a copy broken for it. D-L5 reads the repository's texts: run from a copy elsewhere, set `A2_REPO`.

@@ -316,7 +316,7 @@ check('D-Q1', 'D: a reference to another work is a tag in both columns and opens
       const g0 = w.o.lines[0].gr.normalize('NFC'), e0 = w.o.en.slice(0, 30);
       if (!r.t.normalize('NFC').includes(g0)) bad.push(`${dev} ${w.q.ref}: its first line "${g0.slice(0, 30)}" not shown`);
       if (!r.t.includes(e0)) bad.push(`${dev} ${w.q.ref}: its English "${e0}" not shown`);
-      if (!/^"?Literata/.test(r.f)) bad.push(`${dev} ${w.q.ref}: Greek set in ${r.f}`);
+      if (!/^"?(Gentium Book Plus|Literata)/.test(r.f)) bad.push(`${dev} ${w.q.ref}: Greek set in ${r.f}`);   // 2026-12-22: the site's reading face is Gentium Book Plus
     }
     await p.done();
   }
@@ -690,12 +690,12 @@ check('D-F20', 'D 1440: in Whole passage first, the passage head ("Aristotle · 
     const label = (head.querySelector('h2') || {}).textContent || '', cite = (head.querySelector(':scope > .cite') || {}).textContent || '';
     const gaps = secs.map(x => { const t = x.querySelector('.wsec-h .wsec-t, .wsec-h .bk'), a = x.querySelector('.wsec-h .tx'); if (!t || !a) return null;
       const tt = [...x.querySelectorAll('.wsec-h > :not(.tx)')].map(e => e.getBoundingClientRect()).filter(b => b.width).reduce((m, b) => Math.max(m, b.right), 0); return Math.round(a.getBoundingClientRect().left - tt); }).filter(v => v != null);
-    return { pinned: Math.abs(h.top - bar.bottom) < 3, top: Math.round(h.top), bar: Math.round(bar.bottom), right: s ? Math.round(h.right - s.right) : null, label: label.trim(), cite: cite.trim(), gaps };
+    return { pinned: Math.abs(h.top - bar.bottom) < 3, top: Math.round(h.top), bar: Math.round(bar.bottom), right: s ? Math.round(h.right - parseFloat(getComputedStyle(head).paddingRight) - s.right) : null, label: label.trim(), cite: cite.trim(), gaps };
   }); await p.done();
   if (r.err) return { ok: false, n: 0, detail: r.err };
   const bad = [];
   if (!r.pinned) bad.push(`head at ${r.top}px after scrolling, bar ends at ${r.bar}px`);
-  if (r.right == null || r.right > 40) bad.push(`switch ${r.right}px from the head's right end`);
+  if (r.right == null || r.right < 0 || r.right > 12) bad.push(`switch ${r.right}px from the text column's right edge`);   // 2026-12-22: measured to the column, since the head's ground now runs the width of the page
   if (!/^Aristotle$/i.test(r.label)) bad.push(`label reads "${r.label}"`);
   if (!/^De an\. \d{3}[ab]\d+–(\d{3})?[ab]?\d+$/.test(r.cite)) bad.push(`range reads "${r.cite}"`);
   const far = r.gaps.filter(g => g > 40); if (!r.gaps.length) bad.push('no section n. links found'); else if (far.length) bad.push(`n. link ${Math.max(...far)}px from its heading`);
@@ -2184,6 +2184,236 @@ for (const dev of ['1440', 'iPhone 13']) check('B-F-order', `B [${dev}]: the cha
   await p.done();
   const ok = r.n > 0 && r.srcBefore && r.scrBefore && !r.moved.length;
   return { ok, n: r.n, detail: r.n ? `source: chart ${r.srcBefore ? 'before' : 'after'} notes; screen: chart ${r.scrBefore ? 'above' : 'below'} notes${r.moved.length ? '; moved by ' + r.moved.join(', ') : ''}` : 'no chart or no notes found' };
+});
+
+/* =====================================================================
+   D, 2026-12-22: the lectures and the open one's division, the path marks on phones, Book II lect. 16 (all added 2026-12-05
+   and until now unchecked), and the site's look, day and night. Expected values are written here or read from the repository's
+   own texts (sources/aquinas-da, corpus/greek), never from the page's data. A copy of this folder outside the repository needs
+   A2_REPO=<repository> for the checks that read those texts.
+   ===================================================================== */
+const REPO = process.env.A2_REPO || path.resolve(HILL, '../../..');
+const winData = (f, k) => { const w = {}; new Function('window', fs.readFileSync(path.join(HILL, 'data', f), 'utf8'))(w); return w[k]; };
+const L1H = 'by=aquinas&note=aq-1', L16H = 'by=aquinas&note=aq2-16-1';
+// Book II, lect. 16: every part in order, with its path (Berquist's marks), the paragraph it opens at, and the lecture that treats a later part
+const PARTS16 = [
+  ['1.', 'Sound in general', 440], ['1. a.', 'Sound in itself', 440], ['1. a. i.', 'Generation of sound and the change in hearing', 440],
+  ['1. a. i. (1)', 'Generation of sound', 440], ['1. a. i. (1) (a)', 'The first generation of sound', 440],
+  ['1. a. i. (1) (a) (i)', 'Sound in act and in potency', 440], ['1. a. i. (1) (a) (ii)', 'The making of sound in act', 442],
+  ['1. a. i. (1) (a) (ii) 1)', 'Things concurring in sound in act: striker, struck, and medium', 442],
+  ['1. a. i. (1) (a) (ii) 2)', 'Qualities required in what concurs in sound', 443],
+  ['1. a. i. (1) (a) (ii) 2) a)', 'Qualities required in striker and struck', 443],
+  ['1. a. i. (1) (a) (ii) 2) b)', 'Qualities required in the medium', 445],
+  ['1. a. i. (1) (b)', 'The second generation of sound: echo', 447], ['1. a. i. (1) (b) (i)', 'Generation of echo', 447],
+  ['1. a. i. (1) (b) (ii)', 'Diversity in the generation of echo', 450]];
+const lastMark = p => p.split(' ').pop();
+const readRail = (p, root) => p.evaluate(root => {
+  const r = document.querySelector(root), T = e => (e ? e.textContent : '').replace(/\s+/g, ' ').trim();
+  const lects = [...r.querySelectorAll('.rl')].map(x => ({ n: T(x.querySelector('.rl-n')), ch: T(x.querySelector('.rl-c')), s: T(x.querySelector('.rl-s')), px: parseFloat(getComputedStyle(x.querySelector('.rl-n')).fontSize),
+    cur: x.getAttribute('aria-current') === 'true', link: x.tagName === 'A', book: T(x.closest('ol').previousElementSibling), shown: A2.shown(x) }));
+  const parts = [...r.querySelectorAll('.dvo .dvl')].map(x => ({ m: T(x.querySelector('.m')), bars: x.querySelector('.g') ? +getComputedStyle(x.querySelector('.g')).getPropertyValue('--r') : null, t: T(x.querySelector('.t')).replace(/ lect\. \d+$/, ''), later: !!x.querySelector('.lo'),
+    go: (/&n=(\d+)/.exec(x.getAttribute('href') || '') || [])[1] || null, cur: x.getAttribute('aria-current') === 'true', x: Math.round(x.querySelector('.t').getBoundingClientRect().left), in: x.closest('li').parentElement.previousElementSibling ? 1 : 0 }));
+  return { lects, parts };
+}, root);
+
+for (const dev of ['1440', 'iPhone 13']) check('D-L1', `D [${dev}]: Aquinas's contents list all 56 lectures under their books, each with Aristotle's chapters and "Lect. N" at 17px; the open one alone is marked (lect. 1 and II.16)`, async () => {
+  const bad = []; let n = 0;
+  // Pirotta's lectures by book, and a chapter for some that a reader would look up
+  const count = { 'Book I': 14, 'Book II': 24, 'Book III': 18 }, known = { 'Book I 1': 'De an. I.1', 'Book I 2': 'De an. I.1–2', 'Book II 1': 'De an. II.1', 'Book II 16': 'De an. II.8', 'Book III 1': 'De an. III.1', 'Book III 18': 'De an. III.13' };
+  for (const [hash, open1] of [[L1H, 'Book I 1'], [L16H, 'Book II 16']]) {
+    const p = await open(dev, 'D', hash);
+    if (dev !== '1440') await act(p, '#tocBtn', 400);
+    const r = await readRail(p, dev === '1440' ? '#toc' : '#sheet'); await p.done();
+    n += r.lects.length;
+    if (r.lects.length !== 56) bad.push(`${open1}: ${r.lects.length} lectures`);
+    for (const b in count) { const xs = r.lects.filter(x => x.book === b); if (xs.length !== count[b] || xs.some((x, i) => x.n !== `Lect. ${i + 1}`)) bad.push(`${open1}: ${b} lists ${xs.length}, or out of order`); }
+    r.lects.forEach(x => { const id = `${x.book} ${x.n.slice(6)}`, rom = x.book.slice(5);
+      if (!x.shown) bad.push(`${id} not shown`);
+      if (!new RegExp(`^De an\\. ${rom}\\.\\d+(–\\d+)?$`).test(x.ch)) bad.push(`${id}: chapters read "${x.ch}"`);
+      if (known[id] && known[id] !== x.ch) bad.push(`${id}: "${x.ch}", should be "${known[id]}"`);
+      if (!x.s) bad.push(`${id}: no subject`);
+      if (x.px !== 17) bad.push(`${id}: ${x.px}px`); });
+    const cur = r.lects.filter(x => x.cur).map(x => `${x.book} ${x.n.slice(6)}`);
+    if (cur.join() !== open1) bad.push(`marked as open: ${cur.join() || 'none'}, should be ${open1}`);
+  }
+  return { ok: !bad.length, n, detail: short(bad, 5) };
+});
+
+check('D-L2', 'D: under the open lecture, every part of its division in order with its mark, each opening at its paragraph; Levels A to D show what they say (II.16; 1440 and iPhone 13)', async () => {
+  const bad = []; let n = 0;
+  const first = xs => xs.filter(x => !x.later);
+  for (const dev of ['1440', 'iPhone 13']) {
+    const p = await open(dev, 'D', L16H), root = dev === '1440' ? '#toc' : '#sheet';
+    if (dev !== '1440') await act(p, '#tocBtn', 400);
+    for (const lv of ['A', 'B', 'C', 'D']) {
+      if (!(await act(p, `${root} [data-rail="${lv}"]`, 350))) { bad.push(`${dev}: no setting ${lv}`); continue; }
+      const r = await readRail(p, root), ps = first(r.parts); n += ps.length + 1;
+      if (lv === 'D') { if (r.parts.length) bad.push(`${dev} D: still lists ${r.parts.length} parts`); continue; }
+      if (lv === 'C') {
+        // the path to the part being read (n. 440, "Sound in act and in potency") and its neighbour
+        const want = PARTS16.slice(0, 7).map(x => x[1]), got = ps.map(x => x.t); if (got.join('|') !== want.join('|')) bad.push(`${dev} C: ${got.join(' | ')}`);
+        if (r.parts.filter(x => x.cur).map(x => x.t).join() !== PARTS16[5][1]) bad.push(`${dev} C: the part being read is not the one marked`);
+        continue;
+      }
+      if (ps.map(x => x.t).join('|') !== PARTS16.map(x => x[1]).join('|')) bad.push(`${dev} ${lv}: parts are ${ps.map(x => x.t).join(' | ').slice(0, 120)}`);
+      ps.forEach((x, i) => { const w = PARTS16[i]; if (!w) return;
+        if (+x.go !== w[2]) bad.push(`${dev} ${lv} "${w[1].slice(0, 20)}" opens n. ${x.go}, should be n. ${w[2]}`);
+        if (lv === 'A' && x.m !== lastMark(w[0])) bad.push(`${dev} A "${w[1].slice(0, 20)}" marked "${x.m}", should be "${lastMark(w[0])}"`);
+        if (lv === 'B' && (x.m || x.bars !== w[0].split(' ').length - 1)) bad.push(`${dev} B "${w[1].slice(0, 20)}": ${x.bars} bars`); });
+      if (lv === 'A') { const xs = new Set(ps.map(x => x.x)); if (xs.size > 5) bad.push(`${dev} A: ${xs.size} indents`); if (ps[3] && ps[9] && Math.abs(ps[3].x - ps[9].x) > 14) bad.push(`${dev} A: the indent goes on past three steps`); }
+    }
+    await p.done();
+  }
+  return { ok: !bad.length, n, detail: short(bad, 5) };
+});
+
+check('D-L3', 'D 1440: the contents mark the part being read as the page scrolls, and the top bar, the title and Compare name its lines; a part chosen there opens at its paragraph (lect. 1 and II.16)', async () => {
+  const bad = []; let n = 0;
+  // paragraph: the part marked, the lines named in the top bar
+  const WANT = { [L16H]: [[442, 'Things concurring in sound in act: striker, struck, and medium', '419b9–13'], [445, 'Qualities required in the medium', '419b18–25'], [450, 'Diversity in the generation of echo', '419b27–33']],
+    [L1H]: [[7, 'Its usefulness', '402a4–7'], [8, 'Making the hearer teachable', '402a7–10'], [9, 'The way of defining it', '402a10–19']] };
+  for (const hash in WANT) {
+    const p = await open('1440', 'D', hash + '&am=section');
+    for (const [para, part, lines] of WANT[hash]) {
+      await p.evaluate(k => { const r = document.getElementById('n-' + k); scrollTo(0, r.getBoundingClientRect().top + scrollY - 120); }, para); await p.waitForTimeout(350);
+      const r = await p.evaluate(() => ({ cur: [...document.querySelectorAll('#toc .dvl[aria-current="true"] .t')].map(A2.text), bar: A2.text(document.querySelector('#work .rh-bk')), title: document.title, cmp: document.getElementById('cmpBtn').getAttribute('href') }));
+      n++;
+      if (r.cur.join() !== part) bad.push(`at n. ${para} the contents mark "${r.cur.join()}", should be "${part}"`);
+      if (!r.bar.startsWith(lines.split('–')[0])) bad.push(`at n. ${para} the top bar says ${r.bar}, should be ${lines}`);
+      if (!r.title.includes(r.bar)) bad.push(`at n. ${para} the title is "${r.title}"`);
+    }
+    await p.evaluate(() => scrollTo(0, 0)); await p.waitForTimeout(300);
+    for (const [para, part] of WANT[hash]) {
+      const l = p.locator('#toc a.dvl').filter({ has: p.locator('.t', { hasText: part }) }).first(); n++;
+      await l.click({ timeout: 4000 }).catch(() => bad.push(`"${part}" cannot be clicked`)); await p.waitForTimeout(600);
+      const y = await p.evaluate(k => { const r = document.getElementById('n-' + k).getBoundingClientRect(); return [Math.round(r.top), innerHeight]; }, para);
+      if (y[0] < 60 || y[0] > y[1] * 0.6) bad.push(`"${part}" opened with n. ${para} at ${y[0]}px`);
+    }
+    await p.done();
+  }
+  return { ok: !bad.length, n, detail: short(bad, 5) };
+});
+
+check('D-L4', 'D phone: every division heading carries its whole path, with no indent and its lines under it; the deepest path of II.16 fits one line; no paths on a laptop (iPhone 13, 390px; both lectures, both views)', async () => {
+  const bad = []; let n = 0;
+  const W1 = { 'Its dignity': '1. a.', 'Its usefulness': '1. b.', 'In knowing the soul’s substance': '3. a.', 'The way of defining it': '3. a. i.', 'What enters the definition': '3. a. ii.', 'About its substance': '3. a. ii. (1)', 'About its parts': '3. a. ii. (2)', 'The help its accidents give': '3. a. ii. (3)' };
+  const W16 = Object.fromEntries(PARTS16.filter(x => x[0] !== '1.').map(x => [x[1], x[0]]));
+  const read = p => p.evaluate(() => [...document.querySelectorAll('.wsub, .wsec-h, .dvh')].filter(A2.shown).map(h => {
+    const pm = h.querySelector('.pm'), bk = h.querySelector('.bk'), t = h.querySelector('.wsec-t, .dvh-l') || h, c = t.cloneNode(true); c.querySelectorAll('.pm,.bk,.wpart-h').forEach(x => x.remove());
+    const b = bk && bk.getBoundingClientRect(), range = document.createRange(); let tb = -Infinity, tl = Infinity;
+    const w = document.createTreeWalker(t, NodeFilter.SHOW_TEXT); let nd; while ((nd = w.nextNode())) { if (nd.parentElement.closest('.bk') || !nd.data.trim()) continue; range.selectNodeContents(nd); for (const r of range.getClientRects()) { tb = Math.max(tb, r.bottom); tl = Math.min(tl, r.left); } }
+    return { t: A2.text(c) || c.textContent.replace(/\s+/g, ' ').trim(), pm: pm && A2.shown(pm) ? A2.text(pm) : '', lines: pm && A2.shown(pm) ? pm.getClientRects().length : 0, under: b ? (b.top + b.bottom) / 2 > tb - 6 && b.left <= 22 : null, left: Math.round(tl) };
+  }).filter(x => x.t));
+  for (const [hash, W, name] of [[L1H, W1, 'lect. 1'], [L16H, W16, 'II.16']]) for (const am of ['whole', 'section']) {
+    const p = await open('iPhone 13', 'D', `${hash}&am=${am}`); const hs = await read(p); await p.done();
+    for (const t in W) {
+      const hit = hs.filter(x => x.t.replace(/'/g, '’') === t); if (!hit.length) { bad.push(`${name} ${am}: no heading "${t}"`); continue; }
+      hit.forEach(h => { n++;
+        if (h.pm !== W[t]) bad.push(`${name} ${am} "${t.slice(0, 22)}": path "${h.pm}", should be "${W[t]}"`);
+        if (h.lines > 1) bad.push(`${name} ${am} "${t.slice(0, 22)}": path on ${h.lines} lines`);
+        if (h.under === false) bad.push(`${name} ${am} "${t.slice(0, 22)}": its lines are not under it`);
+        if (h.left > 22) bad.push(`${name} ${am} "${t.slice(0, 22)}": indented to ${h.left}px`); });
+    }
+    const d = await open('1440', 'D', `${hash}&am=${am}`); const k = await d.evaluate(() => A2.q('.pm').length); await d.done(); n++;
+    if (k) bad.push(`${name} ${am} 1440: ${k} paths shown`);
+  }
+  return { ok: !bad.length, n, detail: short(bad, 5) };
+});
+
+check('D-L5', 'D: Book II, lect. 16 whole: n. 439–450 in the Latin and English of sources/, the Greek of 419b4–33 word for word from corpus/greek, Smith once, and one range everywhere (1440)', async () => {
+  const src = path.join(REPO, 'sources/aquinas-da/aquinas-de-anima.json'), gk = path.join(REPO, 'corpus/greek/DA.tsv');
+  if (!fs.existsSync(src) || !fs.existsSync(gk)) return { ok: false, n: 0, detail: `no repository texts at ${REPO} (set A2_REPO)` };
+  const bad = [];
+  const W = s => (s.replace(/<[^>]+>/g, '').normalize('NFC').match(/[\p{L}\p{M}]+/gu) || []);
+  const want = JSON.parse(fs.readFileSync(src, 'utf8')).filter(p => p.n >= 439 && p.n <= 450);
+  const rows = fs.readFileSync(gk, 'utf8').split('\n').map(l => l.split('\t')).filter(r => r[0] === '419b' && +r[1] >= 4 && +r[1] <= 33).map(r => r[2]);
+  let gr = ''; rows.forEach(t => { gr += /-$/.test(t) ? t.slice(0, -1) : t + ' '; }); gr = gr.slice(0, gr.indexOf('τὸ δὲ κενὸν'));   // lect. 17 begins there
+  const p = await open('1440', 'D', L16H + '&am=whole&ar=both');
+  const r = await p.evaluate(() => {
+    const plain = (e, drop) => { const c = e.cloneNode(true); c.querySelectorAll(drop).forEach(x => x.remove()); return c.textContent; };
+    return { paras: [...document.querySelectorAll('#note .row[data-n]')].map(x => ({ n: +x.dataset.n, la: plain(x.querySelector('.g'), '.bkm,.ref,.vh'), en: plain(x.querySelector('.e'), '.bkm,.ref,.vh') })),
+      gr: [...document.querySelectorAll('#wholeP .gl')].map(x => plain(x, '.ln')).join(' '), nums: [...new Set([...document.querySelectorAll('#wholeP .gl .ln')].map(A2.text))], en: [...document.querySelectorAll('#wholeP .ens')].map(x => plain(x, '.tr-names')).join(' '),
+      cite: A2.text(document.querySelector('#note .nh .cite')), head: A2.text(document.querySelector('#wholeP > .pk-h .cite')), h1: A2.text(document.querySelector('#note h1')), cmp: A2.shown(document.getElementById('cmpBtn')), also: A2.q('.also').length };
+  });
+  await p.done();
+  if (r.paras.map(x => x.n).join() !== want.map(x => x.n).join()) bad.push(`paragraphs ${r.paras.map(x => x.n).join()}`);
+  want.forEach(w => { const g = r.paras.find(x => x.n === w.n) || { la: '', en: '' }; for (const k of ['la', 'en']) { const a = W(g[k]), b = W(w[k]), i = b.findIndex((x, j) => a[j] !== x); if (i >= 0 || a.length !== b.length) bad.push(`n. ${w.n} ${k}: "${a.slice(Math.max(0, i), i + 4).join(' ')}" for "${b.slice(Math.max(0, i), i + 4).join(' ')}"`); } });
+  const a = W(r.gr), b = W(gr), i = b.findIndex((x, j) => a[j] !== x); if (i >= 0 || a.length !== b.length) bad.push(`Greek: ${a.length} words for ${b.length}; first at "${b.slice(Math.max(0, i), i + 3).join(' ')}"`);
+  if (!r.nums.includes('419b4') || !r.nums.some(x => /^b33$/.test(x))) bad.push(`line numbers ${r.nums.slice(0, 3)}…${r.nums.slice(-1)}`);
+  if (!/^\s*Now let us, to begin with/.test(r.en) || !/by which we recognize light\.\s*$/.test(r.en)) bad.push(`Smith runs "${r.en.trim().slice(0, 20)}" to "${r.en.trim().slice(-30)}"`);
+  const sw = W(r.en).join(' '); ['An echo occurs', 'Actual sound requires', 'Further we must remark', 'As we have said'].forEach(x => { if (sw.split(x).length !== 2) bad.push(`Smith's "${x}" ${sw.split(x).length - 1} times`); });
+  if (!r.cite.includes('419b4–33') || !r.head.includes('419b4–33')) bad.push(`ranges: "${r.cite.slice(0, 60)}", "${r.head}"`);
+  if (r.h1 !== 'Lectio 16') bad.push(`heading "${r.h1}"`);
+  if (r.cmp) bad.push('Compare is offered, with no other commentator held here');
+  if (r.also) bad.push('"Other commentary" is shown, with none held');
+  return { ok: !bad.length && a.length > 150, n: r.paras.length + a.length, detail: short(bad, 5) };
+});
+
+check('D-L6', 'D: from one lecture to the other and back, by the contents and by "Go to line"; a line of a lecture not held is named with its lecture; "Next" and "Previous" name the lectures either side (1440, iPhone 13)', async () => {
+  const bad = []; let n = 0;
+  for (const dev of ['1440', 'iPhone 13']) {
+    const p = await open(dev, 'D', L16H), root = dev === '1440' ? '#toc' : '#sheet', menu = async () => { if (dev !== '1440') await act(p, '#tocBtn', 400); };
+    const at = () => p.evaluate(() => ({ lec: document.documentElement.dataset.lec, h1: A2.text(document.querySelector('#note h1')), work: document.getElementById('work').textContent, cmp: A2.shown(document.getElementById('cmpBtn')) }));
+    const is = async (lec, h1, what) => { n++; const r = await at(); if (r.lec !== lec || r.h1 !== h1 || !r.work.startsWith(`on De anima ${lec === '1.1' ? 'I ' : 'II '}`) || r.cmp !== (lec === '1.1')) bad.push(`${dev} ${what}: ${JSON.stringify(r)}`); };
+    const line = async v => { await menu(); await p.locator(`${root} .bkgo input`).fill(v); await p.locator(`${root} .bkgo input`).press('Enter'); await p.waitForTimeout(1300); };
+    const nav = await p.evaluate(() => A2.text(document.querySelector('.lnav'))); n++; if (!/Lect\. 15.*De an\. II\.7.*Lect\. 17.*De an\. II\.8/.test(nav)) bad.push(`${dev}: either side "${nav}"`);
+    await menu(); await p.locator(`${root} a.rl`).filter({ hasText: 'Preface' }).first().click(); await p.waitForTimeout(1300); await is('1.1', 'Lectio 1', 'contents to lect. 1');
+    await line('419b20'); await is('2.16', 'Lectio 16', 'line 419b20');
+    const s = await p.evaluate(() => { const r = document.getElementById('n-445').getBoundingClientRect(); return [Math.round(r.top), innerHeight]; }); n++; if (s[0] < 40 || s[0] > s[1] * 0.7) bad.push(`${dev}: 419b20 opened with n. 445 at ${s[0]}px`);
+    await line('402b10'); await is('1.1', 'Lectio 1', 'line 402b10');
+    await line('429a10'); n++; const m = await p.evaluate(r => A2.text(document.querySelector(r + ' .bkgo-m')), root); if (!/429a10 is in Book III, lect\. 7/.test(m)) bad.push(`${dev}: 429a10 answered "${m}"`);
+    if (p._errs.length) bad.push(`${dev}: ${p._errs[0]}`);
+    await p.done();
+  }
+  return { ok: !bad.length, n, detail: short(bad, 4) };
+});
+
+const nightInit = () => { try { if (!sessionStorage.getItem('t-set')) { localStorage.setItem('ne-theme', 'dark'); sessionStorage.setItem('t-set', '1'); } } catch (e) {} };
+check('D-N1', 'D: the night mode is the site\'s: light whatever the computer prefers, dark when the reader chose it there (ne-theme), one button to change it, kept on reload (1440, iPhone 13)', async () => {
+  const bad = []; let n = 0; const th = p => p.evaluate(() => [document.documentElement.dataset.theme, getComputedStyle(document.body).backgroundColor, document.getElementById('themeBtn').getAttribute('aria-pressed'), localStorage.getItem('ne-theme')]);
+  const want = async (p, t, saved, what) => { n++; const r = await th(p); if (r[0] !== t || r[1] !== (t === 'dark' ? 'rgb(23, 23, 22)' : 'rgb(241, 240, 235)') || r[2] !== String(t === 'dark') || r[3] !== saved) bad.push(`${what}: ${r.join(' ')}`); };
+  for (const dev of ['1440', 'iPhone 13']) {
+    const p = await open(dev, 'D', L1H); await p.emulateMedia({ colorScheme: 'dark' }); await p.reload(); await p.waitForTimeout(300); await want(p, 'light', null, `${dev} on arrival`);
+    await act(p, '#themeBtn', 200); await want(p, 'dark', 'dark', `${dev} after the button`);
+    await p.reload(); await p.waitForTimeout(300); await want(p, 'dark', 'dark', `${dev} reloaded`);
+    await act(p, '#themeBtn', 200); await want(p, 'light', 'light', `${dev} back to day`); await p.done();
+  }
+  return { ok: !bad.length, n, detail: short(bad, 4) };
+});
+
+check('D-N2', 'D, day and night: all text reaches 4.5:1 (3:1 when large), in the page, the contents, every sheet, the lens and the quoted line; both lectures (1440, iPhone 13)', async () => {
+  const bad = new Set(); let n = 0;
+  const scan = p => p.evaluate(() => { const bad = []; let n = 0; for (const { e } of A2.texts()) { if (e.closest('.vh,.skip')) continue; n++; const cs = getComputedStyle(e), fs = parseFloat(cs.fontSize), big = fs >= 24 || (fs >= 18.66 && +cs.fontWeight >= 700), k = A2.ratio(A2.col(cs.color), A2.bg(e)); if (k < (big ? 3 : 4.5)) bad.push(`"${A2.text(e).slice(0, 16)}" ${cs.color} ${k.toFixed(2)}:1`); } return { n, bad }; });
+  const P1 = 'by=philoponus&note=phil-1&ar=both', STATES = [[P1, null], [P1, '#whoBtn'], [P1, LENSW], [P1, '[data-quote]'], [P1, '[data-test="ai-note"]'], [L1H + '&am=whole', null], [L16H + '&am=section', '#tocBtn'], [L1H + '&am=whole', '#aaBtn'], [L16H + '&am=whole', null]];
+  await Promise.all([['1440', nightInit], ['1440', null], ['iPhone 13', nightInit], ['iPhone 13', null]].map(async ([dev, init]) => {
+    for (const [h, sel] of STATES) {
+      if (dev === '1440' && (sel === '#tocBtn' || sel === '#aaBtn')) continue;
+      const p = await open(dev, 'D', h, { init });
+      if (sel && !(await act(p, sel, 350))) { bad.add(`${dev}: ${sel} not opened`); await p.done(); continue; }
+      const r = await scan(p); n += r.n; r.bad.forEach(b => bad.add(`${dev} ${init ? 'night' : 'day'} ${b}`)); await p.done();
+    }
+  }));
+  return { ok: n > 0 && !bad.size, n, detail: `${n} text nodes; ` + short([...bad], 5) };
+});
+
+check('D-N3', 'D: colours, faces and bar are those of the site\'s reader page (shared/styles/b.css on main, read 2026-12-22)', async () => {
+  // the site's --paper, --ink, --red-ink, --line, --bg; night: the same names under data-theme=dark
+  const SITE = { light: { '--paper': '#f1f0eb', '--ink': '#141413', '--red': '#b42419', '--rule': '#d9d8d2', '--band': '#ebeae4' }, dark: { '--paper': '#171716', '--ink': '#e0dfd9', '--red': '#ff7b70', '--rule': '#34332f', '--band': '#121211' } };
+  const bad = []; let n = 0;
+  for (const t of ['light', 'dark']) {
+    const p = await open('1440', 'D', 'by=philoponus&note=phil-1', { init: t === 'dark' ? nightInit : null });
+    const r = await p.evaluate(ks => { const cs = getComputedStyle(document.documentElement), f = s => { const e = document.querySelector(s); return e ? getComputedStyle(e).fontFamily.split(',')[0].replace(/"/g, '') : null; }; return { v: Object.fromEntries(ks.map(k => [k, cs.getPropertyValue(k).trim()])), g: f('#note .g'), e: f('#note .e'), w: f('#whoName'), bar: document.getElementById('hdr').getBoundingClientRect().height, pr: getComputedStyle(document.querySelector('#langSeg [aria-pressed="true"]')).boxShadow, ctl: document.fonts.check('19px "Gentium Book Plus"', 'ὑ') }; }, Object.keys(SITE[t]));
+    for (const k in SITE[t]) { n++; if (r.v[k] !== SITE[t][k]) bad.push(`${t} ${k} ${r.v[k]}, site ${SITE[t][k]}`); }
+    n += 4; if (r.g !== 'Gentium Book Plus' || r.e !== 'Gentium Book Plus' || !r.ctl) bad.push(`text in ${r.g} / ${r.e}`); if (r.w !== 'Sofia Sans') bad.push(`bar in ${r.w}`); if (Math.round(r.bar) !== 60) bad.push(`bar ${r.bar}px`); if (r.pr === 'none') bad.push('the chosen language has no line under it');
+    await p.done();
+  }
+  return { ok: !bad.length, n, detail: short(bad, 5) };
+});
+
+check('DATA-latin', 'data: Aquinas\'s Latin follows the owner\'s spelling of 2026-12-05 in both lectures: "id est", never "idest"', async () => {
+  let n = 0; const bad = [];
+  for (const [f, k] of [['commentary.js', 'DATA'], ['commentary-2-16.js', 'DATA216']]) { const D = winData(f, k); const L = D.lectures.aquinas, ps = Object.values(L.lectio)[0].paras; ps.forEach(p => { n++; if (/\bidest\b/i.test(p.la)) bad.push(`n. ${p.n}`); }); D.notes.filter(x => x.by === 'aquinas').forEach(x => { n++; if (/\bidest\b/i.test(x.orig || '')) bad.push(x.id); }); }
+  return { ok: !bad.length, n, detail: short(bad, 6) };
 });
 
 /* =====================================================================
