@@ -1,9 +1,11 @@
-"""python3 -I check.py <Work> <out.json> [--books 1,2] [--context ID,ID] : prints OK, or every problem (exit 1).
+"""python3 -I check.py <Work> <out.json> [--books 1,2] [--context ID,ID] [--listed-parts yes] : prints OK, or every problem (exit 1).
 
 Checks a drafted division against the Latin in in/<Work>.json (run prep.py first):
 fields present; ids unique; each parent earlier in the list (or a --context id); `la` and `ibi` found word for word
 in paragraph `said`; `said` not after `first`; `lectio` is the lectio of `first`; a part not before its parent nor
-before its elder sibling; a broad node's parent broad (or context); a listed argument (`arg`) not broad and a leaf;
+before its elder sibling; a broad node's parent broad (or context); a listed argument (`arg`) not broad and a leaf
+(with --listed-parts it may have parts: only where the owner has ruled so); a part announced but never reached
+(`reached` says who takes it up) has no `first`, no parts under it, and stands after its siblings;
 every lectio of the books named lies under the broad outline (at or after its first broad node, which starts the
 first lectio). Refuses an empty list.
 """
@@ -25,6 +27,7 @@ def main(argv):
     opts = dict(zip(argv[2::2], argv[3::2]))
     books = set(opts.get('--books', '').split(',')) - {''}
     context = set(opts.get('--context', '').split(',')) - {''}
+    listed_parts = opts.get('--listed-parts') == 'yes'
     paras = json.load(open(HERE / f'in/{work}.json', encoding='utf-8'))
     idx = {p['k']: i for i, p in enumerate(paras)}
     out = json.load(open(out_path, encoding='utf-8'))
@@ -33,7 +36,8 @@ def main(argv):
     bad, seen, last_child, kids = [], {}, {}, set()
     for i, n in enumerate(out):
         t = n.get('id', f'#{i}')
-        for f in ('id', 'en', 'la', 'said', 'first', 'lectio'):
+        stub = bool(n.get('reached'))
+        for f in ('id', 'en', 'la', 'said') + (() if stub else ('first', 'lectio')):
             if n.get(f) in (None, ''):
                 bad.append(f'{t}: no {f}')
         if 'broad' not in n:
@@ -46,6 +50,20 @@ def main(argv):
         elif par is not None and par not in seen and par not in context:
             bad.append(f'{t}: parent {par} missing or later in the list')
         seen[t] = n
+        if par in seen and seen[par].get('reached'):
+            bad.append(f'{t}: child of {par}, a part never reached')
+        if stub:
+            if n.get('first') or n.get('lectio') or n.get('arg'):
+                bad.append(f'{t}: a part never reached cannot have a first paragraph or be listed')
+            if n['said'] not in idx:
+                bad.append(f'{t}: said {n["said"]!r} is not a paragraph key')
+            else:
+                la = flat(paras[idx[n['said']]]['la'])
+                bad += [f'{t}: {f} not found in {n["said"]}: {n[f][:60]!r}' for f in ('la', 'ibi') if n.get(f) and flat(n[f]) not in la]
+            if n.get('broad') and par in seen and not seen[par].get('broad'):
+                bad.append(f'{t}: broad, but its parent {par} is not')
+            last_child[par] = n
+            continue
         if n.get('said') not in idx or n.get('first') not in idx:
             bad.append(f'{t}: said {n.get("said")!r} or first {n.get("first")!r} is not a paragraph key')
             continue
@@ -64,9 +82,11 @@ def main(argv):
                 bad.append(f'{t}: first {n["first"]} before its parent {par} ({pp["first"]})')
             if n.get('broad') and not pp.get('broad'):
                 bad.append(f'{t}: broad, but its parent {par} is not')
-            if pp.get('arg'):
+            if pp.get('arg') and not listed_parts:
                 bad.append(f'{t}: child of the listed argument {par}')
             prev = last_child.get(par)
+            if prev and prev.get('reached'):
+                bad.append(f'{t}: after {prev["id"]}, a part never reached')
             if prev and prev.get('first') in idx and idx[n['first']] < idx[prev['first']]:
                 bad.append(f'{t}: first {n["first"]} before its elder sibling {prev["id"]} ({prev["first"]})')
             last_child[par] = n

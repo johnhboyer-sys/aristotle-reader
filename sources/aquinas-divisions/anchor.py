@@ -44,7 +44,7 @@ def main(argv):
         refs.append(last)
     for f in files:
         out = json.load(open(f, encoding='utf-8'))
-        order = sorted(range(len(out)), key=lambda i: (idx[out[i]['first']], i))
+        order = sorted((i for i in range(len(out)) if not out[i].get('reached')), key=lambda i: (idx[out[i]['first']], i))
         cursor, found = 0, {}
         for i in order:
             cue = norm_words(out[i].get('ibi') or '')[:4]
@@ -70,7 +70,7 @@ def main(argv):
             kids.setdefault(n['parent'], []).append(n['id'])
 
         def first_child_ref(t):
-            for c in kids.get(t, []):
+            for c in kids.get(t, []):   # a part never reached is never found, and has no children
                 if c in found:
                     return refs[found[c]]
                 r = first_child_ref(c)
@@ -81,7 +81,9 @@ def main(argv):
         how = {'cue': 0, 'child': 0, 'parent': 0, 'none': 0}
         for n in out:     # pre-order, so a parent is placed before its children
             t = n['id']
-            if t in found and refs[found[t]]:
+            if n.get('reached'):     # no text of Aquinas stands under it
+                n['from'], n['from_how'] = None, 'none'
+            elif t in found and refs[found[t]]:
                 n['from'], n['from_how'] = refs[found[t]], 'cue'
             elif (r := first_child_ref(t)):
                 n['from'], n['from_how'] = r, 'child'
