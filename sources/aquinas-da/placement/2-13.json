@@ -1,0 +1,669 @@
+{
+ "book": 2,
+ "lecture": 13,
+ "smith": [
+  [
+   "418a7",
+   "In dealing with each of the senses",
+   "Λεκτέον δὲ καθ’ ἑκάστην αἴσθησιν",
+   "high",
+   ""
+  ],
+  [
+   "418a8",
+   "The term ‘object of sense’ covers",
+   "λέγεται δὲ τὸ αἰσθητὸν τριχῶς",
+   "high",
+   "πρῶτον is a tail of 418a7"
+  ],
+  [
+   "418a9",
+   "in our language, directly perceptible",
+   "αὑτά φαμεν αἰσθάνεσθαι",
+   "medium",
+   "καθ’ αὑτά, “directly”, is parted by the line’s end; φαμεν is “in our language”"
+  ],
+  [
+   "418a10",
+   "Of the first two kinds one (a)",
+   "δὲ δυοῖν τὸ μὲν ἴδιόν",
+   "high",
+   "τῶν, one word at the end of 418a9, goes with its clause"
+  ],
+  [
+   "418a11",
+   "I call by the name",
+   "λέγω δ’ ἴδιον μὲν",
+   "high",
+   "πασῶν is a tail of 418a10"
+  ],
+  [
+   "418a12",
+   "and in respect of which no error",
+   "καὶ περὶ ὃ μὴ ἐνδέχεται ἀπατηθῆναι",
+   "high",
+   "αἰσθάνεσθαι is a tail of 418a11"
+  ],
+  [
+   "418a13",
+   "in this sense colour is",
+   "ὄψις χρώματος",
+   "high",
+   "οἷον, one word at the end of 418a12, goes with its clause"
+  ],
+  [
+   "418a14",
+   "Touch, indeed, discriminates",
+   "δ’ ἁφὴ πλείους [μὲν] ἔχει διαφοράς",
+   "high",
+   "ἡ, one word at the end of 418a13, goes with its clause"
+  ],
+  [
+   "418a15",
+   "and never errs in reporting",
+   "καὶ οὐκ ἀπατᾶται",
+   "high",
+   "περὶ τούτων is a tail of 418a14"
+  ],
+  [
+   "418a16",
+   "(though it may err",
+   "ἀλλὰ τί τὸ κεχρωσμένον ἢ ποῦ",
+   "high",
+   ""
+  ],
+  [
+   "418a17",
+   "Such objects are what we propose",
+   "μὲν οὖν τοιαῦτα λέγεται ἴδια ἑκάστης",
+   "high",
+   "τὰ, one word at the end of 418a16, goes with its clause"
+  ],
+  [
+   "418a18",
+   "number, figure, magnitude;",
+   "ἀριθμός, σχῆμα, μέγεθος",
+   "high",
+   ""
+  ],
+  [
+   "418a19",
+   "but are common to all.",
+   "ἀλλὰ κοινὰ πάσαις",
+   "high",
+   "ἐστὶν ἴδια is a tail of 418a18"
+  ],
+  [
+   "418a20",
+   "which are perceptible both by touch",
+   "ἐστιν αἰσθητὴ καὶ ὄψει",
+   "medium",
+   "“by touch” is ἁφῇ (418a19), which Smith joins with “by sight” (418a20)"
+  ],
+  [
+   "418a21",
+   "where e.g. the white object",
+   "οἷον εἰ τὸ λευκὸν",
+   "high",
+   ""
+  ],
+  [
+   "418a22",
+   "here because ‘being the son of Diares’",
+   "ὅτι τῷ λευκῷ συμβέβηκε",
+   "medium",
+   "Smith puts the reason (ὅτι …, 418a22–23) before κατὰ συμβεβηκὸς γὰρ τούτου αἰσθάνεται (418a21–22)"
+  ],
+  [
+   "418a23",
+   "Because this is only incidentally an object",
+   "διὸ καὶ οὐδὲν πάσχει ᾗ τοιοῦτον",
+   "medium",
+   "τοῦτο, οὗ αἰσθάνεται belongs to the clause before, which Smith has turned round"
+  ],
+  [
+   "418a24",
+   "Of the two former kinds",
+   "τῶν δὲ καθ’ αὑτὰ αἰσθητῶν",
+   "high",
+   "αἰσθητοῦ is a tail of 418a23"
+  ],
+  [
+   "418a25",
+   "and it is to them that",
+   "καὶ πρὸς ἃ",
+   "high",
+   "αἰσθητά is a tail of 418a24"
+  ]
+ ],
+ "smith_end": "The object of sight is the visible",
+ "starts": [
+  {
+   "line": "418a7",
+   "gr": "Λεκτέον δὲ καθ’ ἑκάστην",
+   "ids": [
+    "II.2.2.2.1.2.1.2",
+    "II.2.2.2.1.2.1.2.1",
+    "II.2.2.2.1.2.1.2.1.1",
+    "II.2.2.2.1.2.1.2.1.1.1"
+   ],
+   "smith_line": "418a7",
+   "smith_at": "In dealing with each of the senses",
+   "moerbeke": "Dicendum autem secundum unumquemque sensum",
+   "conf": "high",
+   "why": "“dicendum est autem secundum unum” (n. 350) is Λεκτέον δὲ καθ’ ἑκάστην; n. 383 expounds these lines, and quotes no first words here"
+  },
+  {
+   "line": "418a11",
+   "gr": "λέγω δ’ ἴδιον",
+   "ids": [
+    "II.2.2.2.1.2.1.2.1.1.2",
+    "II.2.2.2.1.2.1.2.1.1.2.1"
+   ],
+   "smith_line": "418a11",
+   "smith_at": "I call by the name",
+   "moerbeke": "Dico autem proprium quidem",
+   "pointer": [
+    384,
+    "dico autem"
+   ],
+   "conf": "high",
+   "why": "the words agree, and n. 384 expounds the proper sensible"
+  },
+  {
+   "line": "418a17",
+   "gr": "κοινὰ δὲ κίνησις",
+   "ids": [
+    "II.2.2.2.1.2.1.2.1.1.2.2"
+   ],
+   "smith_line": "418a17",
+   "smith_at": "‘Common sensibles’ are movement",
+   "moerbeke": "Communia autem motus",
+   "pointer": [
+    386,
+    "communia autem"
+   ],
+   "conf": "high",
+   "why": "the words agree, and n. 386 lists the five"
+  },
+  {
+   "line": "418a20",
+   "gr": "κατὰ συμβεβηκὸς δὲ λέγεται",
+   "ids": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "smith_line": "418a20",
+   "smith_at": "We speak of an incidental object",
+   "moerbeke": "Secundum accidens autem dicitur sensibile",
+   "pointer": [
+    387,
+    "secundum accidens"
+   ],
+   "conf": "high",
+   "why": "the words agree, and n. 387 expounds the son of Diares"
+  }
+ ],
+ "paras": [
+  {
+   "n": 383,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.1"
+   ],
+   "from": "418a7",
+   "to": "418a11",
+   "conf": "high",
+   "why": "divides the text, then expounds the first part from “Dicit ergo primo”"
+  },
+  {
+   "n": 384,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.1"
+   ],
+   "from": "418a11",
+   "to": "418a15",
+   "conf": "high",
+   "why": "what is proper to each sense, and that it is not deceived about it"
+  },
+  {
+   "n": 385,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.1"
+   ],
+   "from": "418a16",
+   "to": "418a17",
+   "conf": "high",
+   "why": "where the senses are deceived; ends with “Such then are the special objects”"
+  },
+  {
+   "n": 386,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.2"
+   ],
+   "from": "418a17",
+   "to": "418a20",
+   "conf": "high",
+   "why": "the common sensibles"
+  },
+  {
+   "n": 387,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "the sensible by accident, and that the proper sensibles are sensible in the strict sense"
+  },
+  {
+   "n": 388,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "raises a difficulty on the difference between common sensibles and sensibles by accident; stands inside the exposition of the third member"
+  },
+  {
+   "n": 389,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "an answer others give, on the difference between common sensibles and sensibles by accident; stands inside the exposition of the third member"
+  },
+  {
+   "n": 390,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "against the first reason of n. 389"
+  },
+  {
+   "n": 391,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "against the first reason of n. 389, again"
+  },
+  {
+   "n": 392,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "against the second reason of n. 389"
+  },
+  {
+   "n": 393,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "his own answer, from “the sense is not acted upon by it as such” (418a23–24)"
+  },
+  {
+   "n": 394,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "carries on the answer of n. 393"
+  },
+  {
+   "n": 395,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "what is needed for a thing to be sensible by accident"
+  },
+  {
+   "n": 396,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "carries on n. 395"
+  },
+  {
+   "n": 397,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "carries on n. 396: the cogitative and the estimative power"
+  },
+  {
+   "n": 398,
+   "nodes": [
+    "II.2.2.2.1.2.1.2.1.1.2.3"
+   ],
+   "from": "418a20",
+   "to": "418a25",
+   "conf": "high",
+   "why": "carries on n. 397"
+  }
+ ],
+ "marks": [
+  {
+   "n": 383,
+   "la": "quod autem universaliter de omni sensu",
+   "en": "It must be taken as a general rule",
+   "greek": [
+    [
+     "424a17",
+     "Καθόλου δὲ περὶ πάσης αἰσθήσεως"
+    ]
+   ]
+  },
+  {
+   "n": 383,
+   "la": "cuius quidem est visus",
+   "en": "That of which there is sight",
+   "greek": [
+    [
+     "418a26",
+     "Οὗ μὲν οὖν ἐστιν ἡ ὄψις"
+    ]
+   ]
+  },
+  {
+   "n": 383,
+   "la": "dico autem proprium quidem",
+   "en": "Now I call that the proper object",
+   "greek": [
+    [
+     "418a11",
+     "λέγω δ’ ἴδιον μὲν"
+    ]
+   ]
+  },
+  {
+   "n": 383,
+   "la": "primo dicere de sensibilibus secundum unumquemque sensum",
+   "en": "we must discuss the objects of each sense",
+   "greek": [
+    [
+     "418a7",
+     "Λεκτέον δὲ καθ’ ἑκάστην αἴσθησιν περὶ τῶν αἰσθητῶν"
+    ],
+    [
+     "418a8",
+     "πρῶτον"
+    ]
+   ]
+  },
+  {
+   "n": 383,
+   "la": "tribus modis dicuntur",
+   "en": "is used in three ways",
+   "greek": [
+    [
+     "418a8",
+     "λέγεται δὲ τὸ αἰσθητὸν τριχῶς"
+    ]
+   ]
+  },
+  {
+   "n": 384,
+   "la": "dico autem",
+   "en": "Now I call that",
+   "greek": [
+    [
+     "418a11",
+     "λέγω δ’"
+    ]
+   ]
+  },
+  {
+   "n": 384,
+   "la": "non potest alio sensu sentiri",
+   "en": "by no other",
+   "greek": [
+    [
+     "418a11",
+     "μὴ ἐνδέχεται ἑτέρᾳ αἰσθήσει"
+    ],
+    [
+     "418a12",
+     "αἰσθάνεσθαι"
+    ]
+   ]
+  },
+  {
+   "n": 384,
+   "la": "circa quod non potest errare sensus",
+   "en": "in respect of which the perceiving sense cannot err",
+   "greek": [
+    [
+     "418a12",
+     "περὶ ὃ μὴ ἐνδέχεται ἀπατηθῆναι"
+    ]
+   ]
+  },
+  {
+   "n": 384,
+   "la": "visus proprie est cognoscitivus coloris, et auditus soni, et gustus humoris, id est saporis",
+   "en": "it is proper to sight to know colour, to hearing to know sound, to taste to know flavour or savour",
+   "greek": [
+    [
+     "418a13",
+     "ὄψις χρώματος καὶ ἀκοὴ ψόφου καὶ γεῦσις χυμοῦ"
+    ]
+   ]
+  },
+  {
+   "n": 384,
+   "la": "tactus habet plures differentias",
+   "en": "Touch, however, has several objects",
+   "greek": [
+    [
+     "418a13",
+     "ἡ"
+    ],
+    [
+     "418a14",
+     "δ’ ἁφὴ πλείους [μὲν] ἔχει διαφοράς"
+    ]
+   ]
+  },
+  {
+   "n": 384,
+   "la": "Unusquisque autem horum sensuum iudicat de propriis sensibilibus, et non decipitur in eis",
+   "en": "Each sense judges the objects proper to itself and is not mistaken about these",
+   "greek": [
+    [
+     "418a14",
+     "ἑκάστη γε κρίνει"
+    ],
+    [
+     "418a15",
+     "περὶ τούτων, καὶ οὐκ ἀπατᾶται"
+    ]
+   ]
+  },
+  {
+   "n": 385,
+   "la": "quid est coloratum, aut ubi sit",
+   "en": "what a coloured thing was or where it was",
+   "greek": [
+    [
+     "418a16",
+     "τί τὸ κεχρωσμένον ἢ ποῦ"
+    ]
+   ]
+  },
+  {
+   "n": 385,
+   "la": "quid est quod sonat",
+   "en": "what was causing a sound",
+   "greek": [
+    [
+     "418a16",
+     "τί τὸ ψοφοῦν"
+    ]
+   ]
+  },
+  {
+   "n": 385,
+   "la": "propria sensibilia uniuscuiusque sensus",
+   "en": "the special objects of each sense",
+   "greek": [
+    [
+     "418a17",
+     "ἴδια ἑκάστης"
+    ]
+   ]
+  },
+  {
+   "n": 386,
+   "la": "communia autem",
+   "en": "Now the sense-objects",
+   "greek": [
+    [
+     "418a17",
+     "κοινὰ δὲ"
+    ]
+   ]
+  },
+  {
+   "n": 386,
+   "la": "motus, quies, numerus, figura et magnitudo",
+   "en": "movement, rest, number, shape and size",
+   "greek": [
+    [
+     "418a17",
+     "κίνησις, ἠρεμία"
+    ],
+    [
+     "418a18",
+     "ἀριθμός, σχῆμα, μέγεθος"
+    ]
+   ]
+  },
+  {
+   "n": 386,
+   "la": "nullius sensus unius sunt propria, sed sunt communia omnibus",
+   "en": "not proper to any one sense but are common to all",
+   "greek": [
+    [
+     "418a18",
+     "οὐδεμιᾶς"
+    ],
+    [
+     "418a19",
+     "ἐστὶν ἴδια, ἀλλὰ κοινὰ πάσαις"
+    ]
+   ],
+   "nth_en": 1
+  },
+  {
+   "n": 387,
+   "la": "secundum accidens",
+   "en": "To be a sense-object incidentally",
+   "greek": [
+    [
+     "418a20",
+     "κατὰ συμβεβηκὸς"
+    ]
+   ],
+   "nth": 1
+  },
+  {
+   "n": 387,
+   "la": "ut si dicimus quod Diarus vel Socrates est sensibile per accidens",
+   "en": "call Diarus or Socrates incidentally a sense-object",
+   "greek": [
+    [
+     "418a21",
+     "οἷον εἰ τὸ λευκὸν εἴη Διάρους υἱός"
+    ]
+   ]
+  },
+  {
+   "n": 387,
+   "la": "nihil patitur sensus ab hoc, in quantum huiusmodi",
+   "en": "He does not, as such, act upon the sense at all",
+   "greek": [
+    [
+     "418a23",
+     "οὐδὲν πάσχει ᾗ τοιοῦτον ὑπὸ τοῦ"
+    ],
+    [
+     "418a24",
+     "αἰσθητοῦ"
+    ]
+   ]
+  },
+  {
+   "n": 387,
+   "la": "propria sensibilia sunt proprie per se sensibilia",
+   "en": "only the special sense-objects are directly perceived",
+   "greek": [
+    [
+     "418a24",
+     "τὰ ἴδια κυρίως ἐστὶν"
+    ],
+    [
+     "418a25",
+     "αἰσθητά"
+    ]
+   ]
+  },
+  {
+   "n": 387,
+   "la": "substantia uniuscuiusque sensus",
+   "en": "the very essence and definition of each sense",
+   "greek": [
+    [
+     "418a25",
+     "ἡ οὐσία πέφυκεν ἑκάστης αἰσθήσεως"
+    ]
+   ]
+  },
+  {
+   "n": 393,
+   "la": "a sensibili per accidens nihil patitur sensus, secundum quod huiusmodi",
+   "en": "the senses are not affected at all by the incidental object as such",
+   "greek": [
+    [
+     "418a23",
+     "οὐδὲν πάσχει ᾗ τοιοῦτον ὑπὸ τοῦ"
+    ],
+    [
+     "418a24",
+     "αἰσθητοῦ"
+    ]
+   ]
+  }
+ ],
+ "refs": [],
+ "doubts": [
+  "Moerbeke has a sentence after 418a20 that the site’s Greek lacks: “Per se quidem igitur sunt sensibilia haec.” n. 386 ends on it (“Sic igitur manifestum est, quae sint sensibilia per se”).",
+  "n. 384: Moerbeke puts a full stop before “Sed unusquisque iudicat de his”, and the block carries no Bekker number; it renders ἀλλ’ ἑκάστη γε κρίνει, 418a14.",
+  "n. 390, Latin: “Sed circa immutationes ipsas sensuum propriorum a suis obiectis, quas sensus proprii habere non possunt” has no main verb; a word such as “est” or “habet” seems to be lost.",
+  "n. 385, English: “several senses., Thus” has a stray comma; n. 387: “proper to itself The nature” wants a full stop; n. 383: “objects that-are common”; n. 395: “both common and-special”; n. 397: “offipring”.",
+  "nn. 388–398 are a digression on common sensibles and sensibles by accident; they are given to the third member, inside whose exposition they stand, though nn. 388–394 bear on the second (418a17–20) as well."
+ ]
+}
