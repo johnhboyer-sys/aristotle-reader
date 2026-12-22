@@ -41,7 +41,7 @@ def tidy(s):
     s = re.sub(r'\s+', ' ', s)
     s = re.sub(r"(^|[\s(\[—-])'(?=\S)", '\\1‘', s).replace("'", '’')
     def dash(m):
-        a = re.search(r'\w+$', s[:m.start()]); b = re.match(r'\w+', s[m.end():])
+        a = re.search(r'\w+$', s[max(0, m.start() - 30):m.start()]); b = re.match(r'\w+', s[m.end():m.end() + 30])
         return '-' if a and b and f'{a.group()}-{b.group()}' in HYPHEN else '—'
     return re.sub('-', dash, s)
 
@@ -58,7 +58,9 @@ def texts():
             raw = f'{raw} {t}' if raw else t
             mk += [(f"{s['column']}{m['n']}", base + m['offset']) for m in s['english']['bekker']]
         smith[b] = tidy(raw)
-        marks[b] = [(l, len(tidy(raw[:o] + 'x')) - 1) for l, o in mk]
+        flat = [0]     # how long the text is up to each character, once its runs of space are single spaces (tidy changes nothing else in length)
+        for i, c in enumerate(raw): flat.append(flat[-1] + (0 if c.isspace() and i and raw[i - 1].isspace() else 1))
+        marks[b] = [(l, flat[o]) for l, o in mk]
     # a label the site uses twice with a letter on one of them only (417a30, 417a30a) keeps the bare label for the other
     return lines, smith, marks
 LINES, SMITH, MARKS = texts() if SITE else ([], {}, {})
@@ -121,6 +123,8 @@ def smith_offsets(b, l, pl):
     for r in rows:
         need(len(r) == 5, f'smith {r[0]}: five fields wanted'); key, anchor, ev, conf, why = r
         need(conf in ('high', 'medium', 'low'), f'smith {key}: confidence {conf!r}'); need(ev, f'smith {key}: no evidence'); need(conf == 'high' or why, f'smith {key}: {conf} with no reason')
+        g = re.findall(r'\w+', same(LINES[IDX[key]]['gr'])); lost = [w for w in re.findall(r'\w+', same(ev)) if re.search('[Ͱ-Ͽἀ-῿]', w) and w not in g]
+        need(not lost, f"smith {key}: {', '.join(lost)} not on the line")
         if anchor == '=': out[key] = None; need(why, f'smith {key}: no English of its own, and no reason'); continue   # no English of its own
         lo = prev + 1 if prev >= 0 else max(0, approx(b, key) - 900)
         i = T.find(anchor, lo); need(i >= 0 and i < lo + 3000, f'smith {key}: «{anchor}» not found after the line before')
@@ -197,6 +201,8 @@ def validate(b, l, pl, quiet=False):
     for m in pl.get('marks', []):
         if m['la'] not in AQ[m['n']]['la']: errs.append(f"marks n. {m['n']}: «{m['la']}» is not in the Latin")
         if m.get('en') and m['en'] not in AQ[m['n']]['en']: errs.append(f"marks n. {m['n']}: «{m['en']}» is not in the English")
+        if m.get('en') and AQ[m['n']]['en'].count(m['en']) < m.get('nth_en', 1): errs.append(f"marks n. {m['n']}: nth_en")
+        if AQ[m['n']]['la'].count(m['la']) < m.get('nth', 1): errs.append(f"marks n. {m['n']}: nth")
         for x in m['greek']:
             t(at_words_any, x[0], x[1])
     for q in pl.get('refs', []):
@@ -362,7 +368,7 @@ def build(b, l, pl=None):
     targets, marks, nk = {}, {}, 0
     for m in pl.get('marks', []):
         nk += 1; k = f'q{nk}'; targets[k] = [{'loc': LINES[IDX[a]]['loc'], 'gr': g} for a, g in m['greek']]
-        marks.setdefault(m['n'], []).append({'k': k, 'la': m['la'], **({'en': m['en']} if m.get('en') else {}), **({'nth': m['nth']} if m.get('nth') else {})})
+        marks.setdefault(m['n'], []).append({'k': k, 'la': m['la'], **({'en': m['en']} if m.get('en') else {}), **{f: m[f] for f in ('nth', 'nth_en') if m.get(f)}})
     quotes, others = {}, {}
     for q in pl.get('refs', []):
         if not q.get('work'): continue
@@ -457,7 +463,7 @@ def any_work(w):
     if w == 'DA': return [(x['key'], x['gr']) for x in LINES], ' '.join(SMITH[b] for b in (1, 2, 3))
     return work(w)
 def passage(w, f, z):
-    gl, en = any_work(w); ks = [k for k, _ in gl]; need(f in ks and z in ks, 'no such line'); i, j = ks.index(f), ks.index(z)
+    gl, en = any_work(w); ks = [k for k, _ in gl]; [need(x in ks, f'no line {x} in {w}; near it: ' + ', '.join(k for k in ks if k.startswith(x[:-1]))[:200]) for x in (f, z)]; i, j = ks.index(f), ks.index(z)
     for k, g in gl[i:j + 1]: print(k, g)
     a, c = (int(len(en) * x / len(gl)) for x in (i, j + 1)); print('\nEnglish, somewhere near (widen the lines if you do not see it):\n…' + en[max(0, a - 1800):c + 1800] + '…')
 def find(w, q):
@@ -483,6 +489,8 @@ if __name__ == '__main__':
     b, l = int(sys.argv[2]), int(sys.argv[3])
     if cmd == 'worksheet': worksheet(b, l)
     elif cmd == 'validate':
-        e = validate(b, l, placement(b, l, sys.argv[4] if len(sys.argv) > 4 else None)); print('\n'.join(e) if e else 'OK'); sys.exit(bool(e))
+        e = validate(b, l, placement(b, l, sys.argv[4] if len(sys.argv) > 4 else None)); 
+        p = placement(b, l, sys.argv[4] if len(sys.argv) > 4 else None) or {}
+        print('\n'.join(e) if e else f"OK: {len(p['smith'])} lines, {len(p['starts'])} starts, {len(p['paras'])} paragraphs, {len(p.get('marks', []))} marks, {len(p.get('refs', []))} references"); sys.exit(bool(e))
     elif cmd == 'build': write(b, l, sys.argv[4] if len(sys.argv) > 4 else DATA)
     else: sys.exit(__doc__)
