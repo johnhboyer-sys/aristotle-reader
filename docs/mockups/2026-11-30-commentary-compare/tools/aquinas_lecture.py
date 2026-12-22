@@ -35,7 +35,7 @@ self-moving self-movement self-maintenance non-sanguineous sense-perception star
 counter-movement re-enter broad-bosomed self-nutritive self-same self-generation ill-endowed well-endowed water-animals
 land-animals over-brilliant over-loud over-bright non-liquid pre-existent air-envelope signet-ring the-acting and-being
 acted-upon wrongness-rightness sense-illusion non-existence co-presence two-ness writing-tablet quasi-unity not-white half-lines
-quasi-affirmation so-called last-mentioned'''.split())
+quasi-affirmation so-called last-mentioned not-working not-good soul-substance form-and and-matter'''.split())
 def tidy(s):
     """Smith as the reader prints him: one space between words, curly quotation marks, a dash where the site has -."""
     s = re.sub(r'\s+', ' ', s)
