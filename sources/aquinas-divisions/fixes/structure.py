@@ -7,6 +7,9 @@ The drafts in ../out/ are never edited. What changes them is kept in three files
 
 Only what applied.json names is applied, questions first, then findings, each in the order listed. An entry must say
 who ruled, when, and where; `by` must be the owner. A finding the owner words differently carries "ops" of its own.
+An answer may change nothing ("2A": left out, as drafted); it is still recorded. A finding may carry "when": the
+steps it takes instead if a question is answered so ({"5A": [...]}, or {"1B+4B": [...]} for both together). An empty
+list there means the finding falls away with that answer.
 
 A change is a list of steps:
   {"op": "set",  "id", "was": {field: value}, "to": {field: value}}      null in "to" removes the field
@@ -25,7 +28,6 @@ HERE = Path(__file__).resolve().parent
 OWNER = 'John'
 SETTABLE = {'en', 'la', 'ibi', 'said', 'first', 'broad', 'arg', 'unsure'}
 NODE = {'id', 'parent', 'en', 'la', 'said', 'first', 'ibi', 'broad', 'arg', 'reached'}
-ANSWERS = {'1A', '1B', '1C', '2A', '2B', '2C', '3A', '3B', '4A', '4B', '5A', '5B'}
 
 
 class Refused(Exception):
@@ -41,7 +43,7 @@ def load(folder=HERE):
     applied = json.load(open(folder / 'applied.json', encoding='utf-8'))
     findings = {f['finding']: f for f in json.load(open(folder / 'findings.json', encoding='utf-8'))}
     questions = json.load(open(folder / 'questions.json', encoding='utf-8'))
-    out, seen, asked = [], set(), {}
+    out, chosen, seen, asked = [], [], set(), {}
     for e in applied:
         ref = e.get('take')
         if ref not in findings and ref not in questions:
@@ -56,19 +58,26 @@ def load(folder=HERE):
                 raise Refused(f'{ref}: question {ref[0]} is already answered {asked[ref[0]]}')
             asked[ref[0]] = ref
             for work, ops in questions[ref]['ops'].items():
-                out.append((0, ref, work, ops))
+                out.append((ref, work, ops))
         else:
             f = findings[ref]
-            ops = e.get('ops', f['ops'])
+            chosen.append((ref, f, e))
+    answers = set(asked.values())
+    for ref, f, e in chosen:   # after the loop: an answer may stand anywhere in the file
+        ops = e.get('ops', f['ops'])
+        fits = sorted((k for k in f.get('when', {}) if set(k.split('+')) <= answers), key=lambda k: -k.count('+'))
+        if fits and 'ops' not in e:
+            ops = f['when'][fits[0]]
             if not ops:
-                raise Refused(f'{ref}: nothing to apply (it waits on question {f.get("question")})')
-            out.append((1, ref, f['work'], ops))
-    out.sort(key=lambda x: x[0])
-    return [x[1:] for x in out], seen
+                raise Refused(f'{ref}: falls away, because {fits[0]} was answered')
+        if not ops:
+            raise Refused(f'{ref}: nothing to apply (it waits on question {f.get("question")})')
+        out.append((ref, f['work'], ops))
+    return out, seen
 
 
 def apply(nodes, steps, paras):
-    """Apply [(ref, ops)] to one work's joined nodes, in place; returns the ids touched. Raises Refused."""
+    """Apply [(ref, ops)] to one work's joined nodes, the root among them, in place; returns the ids touched."""
     idx = {p['k']: i for i, p in enumerate(paras)}
     by_id = {n['id']: n for n in nodes}
     touched = []
@@ -101,9 +110,9 @@ def apply(nodes, steps, paras):
                 n = dict(s['node'])
                 if set(n) - NODE:
                     raise Refused(f'{ref}: unknown field {sorted(set(n) - NODE)}')
-                if n['id'] in by_id or n['id'] == 'W':
+                if n['id'] in by_id:
                     raise Refused(f'{ref}: id {n["id"]} is already used')
-                if n['parent'] not in by_id and n['parent'] != 'W':
+                if n['parent'] not in by_id:
                     raise Refused(f'{ref}: parent {n["parent"]} of the new part is not in the tree')
                 quoted(ref, n)
                 at = len(nodes)
@@ -138,7 +147,7 @@ def apply(nodes, steps, paras):
             elif op == 'move':
                 if n['parent'] != s['was']:
                     raise Refused(f'{ref}: {n["id"]} hangs under {n["parent"]}, not {s["was"]}')
-                if s['to'] not in by_id and s['to'] != 'W':
+                if s['to'] not in by_id:
                     raise Refused(f'{ref}: {n["id"]}: new parent {s["to"]} is not in the tree')
                 if n['id'] in above(s['to']):
                     raise Refused(f'{ref}: {n["id"]} cannot hang under itself')

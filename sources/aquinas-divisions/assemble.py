@@ -50,13 +50,14 @@ def one(work, rulings, taken, dest):
     for fw, fid, en in FIXES:
         if fw == work:
             by_id[fid]['en_draft'], by_id[fid]['en'] = by_id[fid]['en'], en
+    first = paras[0]
+    root = {'id': 'W', 'parent': None, 'en': head or 'ROOT HEADING WANTED', 'la': first['la'].split('.')[0],
+            'said': first['k'], 'first': first['k'], 'ibi': None, 'lectio': first['lectio'], 'broad': True}
+    nodes.insert(0, root)
     try:
         touched = structure.apply(nodes, [(ref, ops) for ref, w, ops in rulings if w == work], paras)
     except structure.Refused as e:
         return 1, f'{work}: REFUSED {e}'
-    first = paras[0]
-    root = {'id': 'W', 'parent': None, 'en': head or 'ROOT HEADING WANTED', 'la': first['la'].split('.')[0],
-            'said': first['k'], 'first': first['k'], 'ibi': None, 'lectio': first['lectio'], 'broad': True}
     kids = {}
     for i, n in enumerate(nodes):
         kids.setdefault(n['parent'], []).append((len(paras) if n.get('reached') else idx[n['first']], i, n))
@@ -68,7 +69,7 @@ def one(work, rulings, taken, dest):
         for _, _, c in sorted(kids.get(n['id'], [])):
             walk(c, depth + 1)
     walk(root, 0)
-    lost = len(nodes) + 1 - len(out)
+    lost = len(nodes) - len(out)
     dst = Path(dest) / f'{work}.json'
     with tempfile.TemporaryDirectory() as tmp:
         new = Path(tmp) / f'{work}.json'
