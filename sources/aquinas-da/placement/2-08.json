@@ -1,0 +1,589 @@
+{
+ "book": 2,
+ "lecture": 8,
+ "smith": [
+  [
+   "415b28",
+   "Empedocles is wrong in adding",
+   "Ἐμπεδοκλῆς δ’ οὐ καλῶς εἴρηκε τοῦτο προστιθείς",
+   "high",
+   ""
+  ],
+  [
+   "415b29",
+   "that growth in plants is to be explained",
+   "αὔξησιν συμβαίνειν τοῖς φυτοῖς",
+   "high",
+   "τὴν, one word at the end of 415b28, goes with this line"
+  ],
+  [
+   "416a1",
+   "by the natural tendency of earth",
+   "τὸ τὴν γῆν οὕτω φέρεσθαι κατὰ φύσιν",
+   "high",
+   ""
+  ],
+  [
+   "416a2",
+   "For he misinterprets up and down",
+   "οὔτε γὰρ τὸ ἄνω καὶ κάτω καλῶς λαμβάνει",
+   "high",
+   "πῦρ ὡσαύτως, two words, stays with the row before"
+  ],
+  [
+   "416a3",
+   "up and down are not for all things",
+   "οὐ γὰρ ταὐτὸ πᾶσι τὸ ἄνω καὶ κάτω",
+   "high",
+   ""
+  ],
+  [
+   "416a4",
+   "if we are to distinguish and identify",
+   "ἀλλ’ ὡς ἡ κεφαλὴ τῶν ζῴων",
+   "low",
+   "Smith turns 416a4 and 416a5 round: this row’s English is the Greek of 416a5"
+  ],
+  [
+   "416a5",
+   "the roots of plants are analogous",
+   "εἰ χρὴ τὰ ὄργανα λέγειν",
+   "low",
+   "Smith turns 416a4 and 416a5 round: this row’s English is the Greek of 416a4"
+  ],
+  [
+   "416a6",
+   "Further, we must ask what is the force",
+   "πρὸς δὲ τούτοις τί τὸ συνέχον",
+   "high",
+   ""
+  ],
+  [
+   "416a7",
+   "if there is no counteracting force",
+   "εἰ μή τι ἔσται τὸ κωλύον",
+   "high",
+   "καὶ τὴν γῆν belongs to «the earth and the fire», one phrase in the row before"
+  ],
+  [
+   "416a8",
+   "if there is, this must be the soul",
+   "εἰ δ’ ἔσται, τοῦτ’ ἔστιν ἡ ψυχή",
+   "high",
+   ""
+  ],
+  [
+   "416a9",
+   "By some the element of fire is held",
+   "δοκεῖ δέ τισιν ἡ τοῦ πυρὸς φύσις",
+   "high",
+   "καὶ τρέφεσθαι, two words, stays with the row before"
+  ],
+  [
+   "416a10",
+   "to be the cause of nutrition and growth",
+   "αἰτία τῆς τροφῆς καὶ τῆς αὐξήσεως εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "416a11",
+   "for it alone of the primary bodies",
+   "αὐτὸ φαίνεται μόνον τῶν σωμάτων",
+   "high",
+   "καὶ γὰρ, two words at the end of 416a10, goes with this line"
+  ],
+  [
+   "416a12",
+   "Hence the suggestion that in both plants",
+   "διὸ καὶ ἐν τοῖς φυτοῖς",
+   "high",
+   "καὶ αὐξόμενον, two words, stays with the row before"
+  ],
+  [
+   "416a13",
+   "it is it which is the operative force",
+   "τοῦτο εἶναι τὸ ἐργαζόμενον",
+   "high",
+   "ζῴοις, one word, stays with the row before"
+  ],
+  [
+   "416a14",
+   "A concurrent cause in a sense it certainly is",
+   "συναίτιον μέν πώς ἐστιν",
+   "high",
+   "τὸ δὲ, two words at the end of 416a13, goes with this line"
+  ],
+  [
+   "416a15",
+   "that is rather the soul",
+   "μᾶλλον ἡ ψυχή",
+   "high",
+   "ἀλλὰ, one word at the end of 416a14, goes with this line"
+  ],
+  [
+   "416a16",
+   "so long as there is a supply of fuel",
+   "ἕως ἂν ᾖ τὸ καυστόν",
+   "high",
+   ""
+  ],
+  [
+   "416a17",
+   "there is a limit or ratio which determines",
+   "ἔστι πέρας καὶ λόγος",
+   "high",
+   "the clause opens on 416a16 (τῶν δὲ φύσει συνισταμένων πάντων)"
+  ],
+  [
+   "416a18",
+   "and limit and ratio are marks of soul",
+   "ψυχῆς, ἀλλ’ οὐ πυρός",
+   "high",
+   "ταῦτα, one word at the end of 416a17, goes with this line"
+  ]
+ ],
+ "smith_end": "Nutrition and reproduction are due",
+ "starts": [
+  {
+   "line": "415b28",
+   "gr": "Ἐμπεδοκλῆς δ’ οὐ καλῶς εἴρηκε",
+   "ids": [
+    "II.2.2.2.1.1.1.2.2.2",
+    "II.2.2.2.1.1.1.2.2.2.1",
+    "II.2.2.2.1.1.1.2.2.2.1.1"
+   ],
+   "smith_line": "415b28",
+   "smith_at": "Empedocles is wrong in adding",
+   "moerbeke": "Empedocles autem non bene dixit",
+   "conf": "high",
+   "why": "the ibi of n. 318, «Empedocles autem non bene dixit»; n. 324 states the error"
+  },
+  {
+   "line": "416a2",
+   "gr": "οὔτε γὰρ τὸ ἄνω καὶ",
+   "ids": [
+    "II.2.2.2.1.1.1.2.2.2.1.2",
+    "II.2.2.2.1.1.1.2.2.2.1.2.1"
+   ],
+   "smith_line": "416a2",
+   "smith_at": "For he misinterprets up and down",
+   "moerbeke": "Neque enim sursum et deorsum",
+   "pointer": [
+    325,
+    "neque enim"
+   ],
+   "conf": "high",
+   "why": "his words, Moerbeke, and the Greek agree"
+  },
+  {
+   "line": "416a6",
+   "gr": "πρὸς δὲ τούτοις τί τὸ",
+   "ids": [
+    "II.2.2.2.1.1.1.2.2.2.1.2.2"
+   ],
+   "smith_line": "416a6",
+   "smith_at": "Further, we must ask what",
+   "moerbeke": "Ad haec autem quid est continens",
+   "pointer": [
+    328,
+    "adhuc autem"
+   ],
+   "conf": "high",
+   "why": "he has «adhuc autem» where this Moerbeke has «Ad haec autem»; what follows is on what holds the elements together, so no other place fits"
+  },
+  {
+   "line": "416a9",
+   "gr": "δοκεῖ δέ τισιν ἡ τοῦ",
+   "ids": [
+    "II.2.2.2.1.1.1.2.2.2.2",
+    "II.2.2.2.1.1.1.2.2.2.2.1"
+   ],
+   "smith_line": "416a9",
+   "smith_at": "By some the element of fire",
+   "moerbeke": "Videtur autem quibusdam ignis natura",
+   "pointer": [
+    329,
+    "videtur autem"
+   ],
+   "conf": "high",
+   "why": "n. 324 has the longer ibi, «videtur autem quibusdam»; all agree"
+  },
+  {
+   "line": "416a13",
+   "gr": "τὸ δὲ",
+   "ids": [
+    "II.2.2.2.1.1.1.2.2.2.2.2"
+   ],
+   "smith_line": "416a14",
+   "smith_at": "A concurrent cause in a sense",
+   "moerbeke": "Hoc autem concausa quidem",
+   "pointer": [
+    331,
+    "hoc autem"
+   ],
+   "conf": "high",
+   "why": "n. 329 has the longer ibi, «hoc autem concausa»; the part opens with the last two words of the line, and its English falls in the row of 416a14"
+  }
+ ],
+ "paras": [
+  {
+   "n": 324,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.1.1"
+   ],
+   "from": "415b28",
+   "to": "416a2",
+   "conf": "high",
+   "why": "divides the text, then states the error: growth down by earth, up by fire"
+  },
+  {
+   "n": 325,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.1.2.1"
+   ],
+   "from": "416a2",
+   "to": "416a3",
+   "conf": "high",
+   "why": "«non bene accipit sursum et deorsum»; how up and down are fixed in the universe and in living things"
+  },
+  {
+   "n": 326,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.1.2.1"
+   ],
+   "from": "416a3",
+   "to": "416a5",
+   "conf": "high",
+   "why": "up and down not the same for all; roots like the head; instruments the same by their works"
+  },
+  {
+   "n": 327,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.1.2.1"
+   ],
+   "from": "416a3",
+   "to": "416a5",
+   "conf": "medium",
+   "why": "closes the first objection against Empedocles; it goes back to οὔτε καλῶς λαμβάνει (416a2) and has no new lines"
+  },
+  {
+   "n": 328,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.1.2.2"
+   ],
+   "from": "416a6",
+   "to": "416a9",
+   "conf": "high",
+   "why": "what holds the elements together is the soul, and so the cause of growth"
+  },
+  {
+   "n": 329,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.2.1"
+   ],
+   "from": "416a9",
+   "to": "416a10",
+   "conf": "high",
+   "why": "divides, then gives the opinion that fire alone is the cause"
+  },
+  {
+   "n": 330,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.2.1"
+   ],
+   "from": "416a10",
+   "to": "416a13",
+   "conf": "high",
+   "why": "the reason for the opinion: fire alone seems to be fed and to grow"
+  },
+  {
+   "n": 331,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.2.2"
+   ],
+   "from": "416a13",
+   "to": "416a15",
+   "conf": "high",
+   "why": "fire a joint cause, not the cause simply; rather the soul"
+  },
+  {
+   "n": 332,
+   "nodes": [
+    "II.2.2.2.1.1.1.2.2.2.2.2"
+   ],
+   "from": "416a15",
+   "to": "416a18",
+   "conf": "high",
+   "why": "the growth of fire has no limit; limit and ratio are from the soul, and from form more than matter"
+  }
+ ],
+ "marks": [
+  {
+   "n": 324,
+   "la": "videtur autem quibusdam",
+   "en": "Now it seems to some that the nature of fire",
+   "greek": [
+    [
+     "416a9",
+     "δοκεῖ δέ τισιν ἡ τοῦ πυρὸς φύσις"
+    ]
+   ]
+  },
+  {
+   "n": 324,
+   "la": "neque enim sursum et deorsum",
+   "en": "Nor did he understand",
+   "greek": [
+    [
+     "416a2",
+     "οὔτε γὰρ τὸ ἄνω καὶ κάτω"
+    ]
+   ]
+  },
+  {
+   "n": 324,
+   "la": "radices in deorsum mittunt",
+   "en": "thrust their roots down",
+   "greek": [
+    [
+     "415b29",
+     "κάτω μὲν συρριζουμένοις"
+    ]
+   ]
+  },
+  {
+   "n": 325,
+   "la": "neque enim",
+   "en": "Nor did he",
+   "greek": [
+    [
+     "416a2",
+     "οὔτε γὰρ"
+    ]
+   ]
+  },
+  {
+   "n": 325,
+   "la": "non bene accipit sursum et deorsum",
+   "en": "misunderstood ‘up and down’",
+   "greek": [
+    [
+     "416a2",
+     "οὔτε γὰρ τὸ ἄνω καὶ κάτω καλῶς λαμβάνει"
+    ]
+   ]
+  },
+  {
+   "n": 326,
+   "la": "Instrumenta autem dicuntur eadem et altera",
+   "en": "instruments are similar or dissimilar",
+   "greek": [
+    [
+     "416a5",
+     "τὰ ὄργανα λέγειν ἕτερα καὶ ταὐτὰ"
+    ]
+   ]
+  },
+  {
+   "n": 326,
+   "la": "ex operibus",
+   "en": "if their functions are so",
+   "greek": [
+    [
+     "416a5",
+     "τοῖς ἔργοις"
+    ]
+   ]
+  },
+  {
+   "n": 326,
+   "la": "radices plantarum sunt similes capitibus animalium",
+   "en": "the likeness between a plant’s roots and the head of an animal",
+   "greek": [
+    [
+     "416a4",
+     "ὡς ἡ κεφαλὴ τῶν ζῴων, οὕτως αἱ ῥίζαι τῶν φυτῶν"
+    ]
+   ]
+  },
+  {
+   "n": 326,
+   "la": "sursum et deorsum non est idem omnibus",
+   "en": "up and down are not for all things",
+   "greek": [
+    [
+     "416a3",
+     "οὐ γὰρ ταὐτὸ πᾶσι τὸ ἄνω καὶ κάτω"
+    ]
+   ]
+  },
+  {
+   "n": 326,
+   "la": "et omni, id est universo",
+   "en": "what they are for the Cosmos",
+   "greek": [
+    [
+     "416a3",
+     "καὶ τῷ παντί"
+    ]
+   ]
+  },
+  {
+   "n": 328,
+   "la": "adhuc autem",
+   "en": "Besides, what holds",
+   "greek": [
+    [
+     "416a6",
+     "πρὸς δὲ τούτοις"
+    ]
+   ]
+  },
+  {
+   "n": 328,
+   "la": "aliquid continens",
+   "en": "some containing force",
+   "greek": [
+    [
+     "416a6",
+     "τὸ συνέχον"
+    ]
+   ]
+  },
+  {
+   "n": 329,
+   "la": "videtur autem",
+   "en": "Now it seems to some",
+   "greek": [
+    [
+     "416a9",
+     "δοκεῖ δέ"
+    ]
+   ]
+  },
+  {
+   "n": 329,
+   "la": "hoc autem concausa",
+   "en": "It is indeed",
+   "greek": [
+    [
+     "416a13",
+     "τὸ δὲ"
+    ],
+    [
+     "416a14",
+     "συναίτιον"
+    ]
+   ]
+  },
+  {
+   "n": 330,
+   "la": "videtur solus ignis nutriri et augeri",
+   "en": "fire alone seems to ‘feed’ itself and to ‘grow’",
+   "greek": [
+    [
+     "416a11",
+     "αὐτὸ φαίνεται μόνον τῶν σωμάτων [ἢ τῶν στοιχείων] τρεφόμενον"
+    ],
+    [
+     "416a12",
+     "καὶ αὐξόμενον"
+    ]
+   ]
+  },
+  {
+   "n": 331,
+   "la": "hoc autem",
+   "greek": [
+    [
+     "416a13",
+     "τὸ δὲ"
+    ]
+   ]
+  },
+  {
+   "n": 331,
+   "la": "quodammodo concausa",
+   "en": "a sort of concurrent or instrumental cause",
+   "greek": [
+    [
+     "416a14",
+     "συναίτιον μέν πώς ἐστιν"
+    ]
+   ]
+  },
+  {
+   "n": 331,
+   "la": "non tamen est principaliter causa",
+   "en": "it cannot be the principal cause",
+   "greek": [
+    [
+     "416a14",
+     "οὐ μὴν ἁπλῶς γε αἴτιον"
+    ]
+   ]
+  },
+  {
+   "n": 332,
+   "la": "in omnibus quae sunt secundum naturam, est certus terminus, et determinata ratio magnitudinis et augmenti",
+   "en": "in Nature each thing obviously has certain limits to its size and its increase",
+   "greek": [
+    [
+     "416a16",
+     "τῶν δὲ φύσει συνισταμένων πάντων"
+    ],
+    [
+     "416a17",
+     "ἔστι πέρας καὶ λόγος μεγέθους τε καὶ αὐξήσεως"
+    ]
+   ]
+  },
+  {
+   "n": 332,
+   "la": "in infinitum extenditur",
+   "en": "it would spread to infinity",
+   "greek": [
+    [
+     "416a15",
+     "εἰς ἄπειρον"
+    ]
+   ]
+  },
+  {
+   "n": 332,
+   "la": "materia combustibilis",
+   "en": "fuel",
+   "greek": [
+    [
+     "416a16",
+     "τὸ καυστόν"
+    ]
+   ]
+  },
+  {
+   "n": 332,
+   "la": "sed magis anima",
+   "en": "but rather the soul",
+   "greek": [
+    [
+     "416a14",
+     "ἀλλὰ"
+    ],
+    [
+     "416a15",
+     "μᾶλλον ἡ ψυχή"
+    ]
+   ]
+  }
+ ],
+ "refs": [],
+ "doubts": [
+  "n. 328 has «adhuc autem» (so does the division); this Moerbeke has «Ad haec autem», which is closer to πρὸς δὲ τούτοις. The place is not in doubt.",
+  "416a4 and 416a5 stand the other way round in Smith, so each of those two rows shows the English of the other line; they are best read together.",
+  "n. 328, English: «each element in a mixture is present not equally but virtually» looks like a slip for «not actually» (Latin «non sint actu in mixto»).",
+  "n. 332, English: «Men are nor all equal in size» looks like a slip for «not».",
+  "n. 331, English: Foster and Humphries drop the pointer «hoc autem» («Then he attacks the above opinion»).",
+  "No work is named in this lecture. The feet of animals in n. 324 recall Physics II.8 (198b), but nothing is cited."
+ ]
+}
