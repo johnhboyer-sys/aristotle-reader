@@ -52,9 +52,10 @@ def cut(line, start):
     return None
 def linetext(d, loc): return next((x['gr'] for x in d['aristotle']['lines'] if x['loc'] == loc), None)
 def smith_at(d, sm):
-    o = 0
+    o = 0; r = 0
     for x in d['aristotle']['lines']:
-        if x['loc'] == sm['loc']:
+        r += x['loc'] == sm['loc']
+        if x['loc'] == sm['loc'] and r == sm.get('row', 1):   # five numbers stand on more than one line of the site; `row` says which
             i = x['en'].find(sm['at']); return o + i if i >= 0 else None
         o += len(x['en'])
 def first(d, k): return min((n for n, _ in live(d, k)), key=lambda n: (FIRST[n['from']], cut(linetext(d, n['from']) or '', n['start']) or 0))
@@ -126,10 +127,10 @@ def check_order(H, bad):
         for x, up in live(d, k):
             n += 1; who = f"Book {k[0]}, lect. {k[1]}, {x['id']}"
             if x['from'] not in ls: bad(f"{who}: begins at {x['from']}, outside the lecture"); continue
-            c = [cut(y['gr'], x['start']) for y in d['aristotle']['lines'] if y['loc'] == x['from']]; c = next((v for v in c if v is not None), None); s = smith_at(d, x['smith'])
+            r = x.get('row', 1); c = [cut(y['gr'], x['start']) for y in d['aristotle']['lines'] if y['loc'] == x['from']]; c = c[r - 1] if r <= len(c) else None; s = smith_at(d, x['smith'])
             if c is None: bad(f"{who}: «{x['start']}» is not in {x['from']}"); continue
             if s is None: bad(f"{who}: Smith’s «{x['smith']['at']}» is not in {x['smith']['loc']}"); continue
-            p = (FIRST[x['from']], c, s); at[id(x)] = p
+            p = (FIRST[x['from']] + r - 1, c, s); at[id(x)] = p
             if prev and (p[:2] < prev[:2] or s < prev[2]): bad(f"{who}: begins before the part before it")
             prev = p
             if FIRST[x['to']] < FIRST[x['from']]: bad(f"{who}: ends before it begins")

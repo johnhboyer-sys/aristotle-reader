@@ -324,7 +324,7 @@ def build(b, l, pl=None):
         if here:
             s = ST[o['id']]; sub = [node(k) if inside(k) else grey(k) for k in ks]
             go = own.get(o['id']) or next((k['go'] for k in sub if k.get('go')), None) and [next(k['go'] for k in sub if k.get('go'))[0]] or [max(o['first'], paras_of(b, l)[0])]
-            x.update({'go': go, 'start': short(s['line'], s['gr']), 'smith': {'loc': LINES[IDX[s['smith_line']]]['loc'], 'at': s['smith_at']}})
+            x.update({'go': go, 'start': short(s['line'], s['gr']), **row(s['line']), 'smith': {'loc': LINES[IDX[s['smith_line']]]['loc'], 'at': s['smith_at'], **row(s['smith_line'])}})
             if o['ibi']: x['ibi'] = o['ibi']
         else:           # a part that began in an earlier lecture and runs on into this one
             sub = [node(k) if inside(k) else grey(k) for k in ks]; x.update({'go': [], 'begun': o['lectio']})
@@ -417,7 +417,7 @@ def build(b, l, pl=None):
     tail = None
     if z and nx[0] == b and npl:
         s = npl['starts'][0]
-        if z[1] or IDX[s['smith_line']] <= hi: tail = {'from': loc(s['line']), 'start': short(s['line'], s['gr']), 'smith': {'loc': loc(s['smith_line']), 'at': s['smith_at']}}
+        if z[1] or IDX[s['smith_line']] <= hi: tail = {'from': loc(s['line']), 'start': short(s['line'], s['gr']), **row(s['line']), 'smith': {'loc': loc(s['smith_line']), 'at': s['smith_at'], **row(s['smith_line'])}}
     base = load(f'{DATA}/commentary.json'); chs = load(f'{SITE}/DA-chapters.json')
     ch = [c for c in chs[str(b)] if IDX[c['column'] + c['line']] <= hi]; cs = [c['chapter'] for c in ch if not any(IDX[d['column'] + d['line']] <= a[0] and IDX[d['column'] + d['line']] > IDX[c['column'] + c['line']] for d in ch)]
     rail = load(f'{HERE}/../../2026-12-05-lectio-rail/rail.json')
@@ -434,6 +434,9 @@ def build(b, l, pl=None):
      'others': others}
     return out
 cap = lambda s: s[:1].upper() + s[1:]
+def row(key):
+    """{} for most lines; {'row': 2} for the second of the lines the site gives one number (416b25, 417a30, 428b20, 430b20, 434a30)"""
+    i = IDX[key]; n = sum(LINES[j]['loc'] == LINES[i]['loc'] for j in range(max(0, i - 6), i + 1)); return {'row': n} if n > 1 else {}
 def short(line, gr):
     """The words D cuts a shared line at: the first two or three of the section, and more if the same words stand earlier in the line."""
     w = gr.split(' '); k = 2; g = LINES[IDX[line]]['gr']; at = at_words(line, gr)[1]; bare = lambda t: re.findall(r'\w+', same(t))
