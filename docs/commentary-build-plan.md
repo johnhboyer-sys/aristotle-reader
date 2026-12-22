@@ -6,7 +6,7 @@ What gets built is D, the book view: one commentator read as a book, on De anima
 
 John's order of work: each commentary readable as a book, then comparison, then commentary beside the Greek in the main reader. This plan covers the first, and leaves places for the other two.
 
-**Marks.** `[texts]` depends on the session preparing the texts (branch `claude/nice-cerf-75dwsl`). `[views]` depends on the session drawing the chapter view, the whole division and the comparison (no branch seen on 2026-12-22). `[John]` waits on a ruling.
+**Marks.** `[texts]` depends on the session preparing the texts (branch `claude/nice-cerf-75dwsl`). `[views]` depends on the session drawing the chapter view, the whole division and the comparison (branch `claude/blissful-curie-p286lm`, `docs/mockups/2026-12-22-commentary-views/`). `[John]` waits on a ruling.
 
 ## 1. What the first version holds
 
@@ -27,7 +27,7 @@ The model in the decisions doc was drafted on 2026-08-07, before any page existe
 | Bodies are HTML strings | D marks quotations, references and lens words inside the text by finding the words | Bodies are plain text plus `marks`. No HTML in the data, so gate 6 becomes "contains no `<`" and can run in Python |
 | A division node has a label, a start, a range, children | Also: where Aquinas states it (`said`), where he takes it up (`go`), how he does it (`how`), the first Greek words and the first English words of the part, and parts that belong to a later lecture | New `Part` |
 | A part's start is a line, with `midLine` for a shared one | D cuts the line at the word: `start: "δοκεῖ δὲ καὶ"` | `midLine` goes; a part begins at a line and a word. The gate checks that the word is there, once |
-| The division is authored in fragments, one a lecture, and stitched | It exists whole: `division/berquist/out-1..3.json`, 657 nodes, John's headings | No stitching. Cut per lecture at build |
+| The division is authored in fragments, one a lecture, and stitched | It exists whole: `division/berquist/out-1..3.json`, 660 records, John's headings | No stitching. Cut per lecture at build |
 | A paraphrase paragraph is one `continuous` note | Themistius (21 parts) and Sophonias (19) have parts of ours, each with its own range, citation, English and quotations, some out of Bekker order | `Note.parts` |
 | Notes have no quotations or reports | A quotation of De anima, a reference to another work with its passage, a report of a lost reader with its source ("via Plutarch"), and variant readings | `quotes`, `reports` |
 | Nothing for other works' passages | D opens the passage beside the text: 24 passages: 17 of Aristotle, 6 of Plato, 1 of Porphyry | `passages`, one file per commentary |
@@ -113,7 +113,7 @@ The texts session's `aquinas_lecture.py` writes D's own shape (`commentary-B-L.j
 
 - `/DA/commentary/aquinas/2-16/`: a lecture. `/DA/commentary/philoponus/1-1/`: a chapter. One static page each, its text in the HTML, as the reader's books are. 56 pages for Aquinas and 1 for each Greek commentator now; the Worker holds 7,845 files of 20,000.
 - `/DA/commentary/`: the list of commentators and what each covers. `/DA/commentary/aquinas/`: the contents. Their layout is `[views]`; until then `/DA/commentary/aquinas/` sends the reader to lecture I.1.
-- `/DA/commentary/aquinas/division/`: the whole division. `[views]`
+- `/DA/commentary/aquinas/division/`: the whole division, one address a part. `/DA/commentary/chapter/3-5/`: what each commentator says on a chapter. `[views]`
 - In a page: `#n-443` for a paragraph, `#402a4` for a line, the form the reader already uses. The page keeps the hash in step with scrolling by `replaceState`, as `Reader.svelte` does.
 - Settings are not in the address: languages, layout and Levels are saved as the reader saves its own.
 
@@ -183,7 +183,7 @@ Each begins with a test that fails. "D checks" are the 82 results of `accept2.js
 |---|---|---|---|
 | 0 | A model of another family reviews this plan. Its findings are answered here | — | review |
 | 1 | The release list and the deploy gate | The four tests of section 4, on a made-up build with a commentary in it: today's gates let it through | — |
-| 2 | Types, converter and gates, on lect. I.1 and II.16 | A copy of each file with one thing broken (a start word changed, a paragraph dropped, Smith cut twice, a part missing) must be refused, one test a rule. Then: converted and drawn back, both equal D's data | ruling 5 `[John]`, for the draft English only |
+| 2 | Types, converter and gates, on lect. I.1 and II.16 | A copy of each file with one thing broken (a start word changed, a paragraph dropped, Smith cut twice, a part missing) must be refused, one test a rule. Then: converted and drawn back, both equal D's data | rulings 5 and 7 `[John]`, for lect. I.1 only |
 | 3 | Emit: `commentaries.json`, `index.json`, unit files | A `--public` run writes no commentary; a private run writes exactly the units held. A run that finds no source fails, never writes an empty list | 2 |
 | 4 | The route, text only: every paragraph and Aristotle's lines in the static HTML | With scripts off, lect. II.16 shows all twelve paragraphs in both languages and lines 419b4–33. With the flag off the route does not exist and the sitemap does not name it | 1, 3 |
 | 5 | The lecture page as D has it: bar, strip, both layouts, language switches, the contents with the open lecture's division, phone sheets | The D checks for Aquinas, at 1440, 1024, 390 and 375, all failing on the plain page | 4; rulings 1–4 `[John]` |
@@ -192,13 +192,13 @@ Each begins with a test that fails. "D checks" are the 82 results of `accept2.js
 | 8 | All the lectures | `aquinas_check.py` on every unit; 874 paragraphs, each once; 56 units. D-L2 and D-L4 on the ten deepest lectures, since lect. II.16 is not the worst | `[texts]` |
 | 9 | The Greek commentators: notes, parts, quotations, passages, reports, the lens | The remaining D checks | 5 |
 | 10 | The way in from the reader and the work page | With the flag off, the reader's pages are what they are today, but for the names of script files. With it on, a chapter's link opens the lecture that treats its first line, for all 30 chapters | 6, 8; ruling 6 `[John]` |
-| 11 | Chapter view, whole division, comparison | Set by that session | `[views]` |
+| 11 | Chapter view, whole division, comparison | That session's `tools/check.cjs`, run on the built pages. For the chapters: lectures I.2, I.11, II.6, III.11 and III.16 each treat parts of two, so the page must give each chapter only its own paragraphs (from `Para.from`) | `[views]`, 8 |
 | 12 | Rehearsal: a full public build, all gates, link check at 0 broken, held files 404 | Section 4, on the real build | 1–10 |
 | 13 | Release | John reads it, then says so | `[John]` |
 
 Steps 1 to 7 need neither of the other two sessions. Merging to `main` is safe from step 1 on, because the gate stands before there is anything to hold back.
 
-**Continuous integration has no corpus**, so it cannot build the site. Steps 1 and 2 run there on small fixtures. Steps 4 to 10 run where `build/dist` is, and their results go into the pull request by hand. A fixture build of the one route in CI is worth an hour at step 4.
+**Continuous integration has no corpus**, so it cannot build the site. Steps 1 and 2 run there on small fixtures. Steps 4 to 10 run where `build/dist` is, and their results go into the pull request by hand. A fixture build of the one route in CI is worth adding at step 4.
 
 **How John sees it before release.** The workers.dev preview is off by his choice. `npm run dev` shows everything on the laptop. For the phone: two or three built lectures, published as a private artifact, as D is now.
 
@@ -223,7 +223,9 @@ Brought into line on 2026-12-22: colours, night mode and its button, reading fac
 
 Pictures and recommendations: the rulings page (link in `HANDOFF-COMMENTARY.md`).
 
-Before step 5: (1) Levels, one of A to D; (2) path marks on the laptop; (3) red; (4) the lecture's heading. Before step 2: (5) the unused draft English of Aquinas, deleted or kept. Before step 10: (6) the way in.
+**Three of these overlap with the views session's page**, which asks about depth (it favours every level indented, I favour path marks), about how much of the neighbouring lectures the contents show, and about the way in (it favours the link too). One answer from John settles each for both.
+
+Before step 5: (1) Levels, one of A to D; (2) path marks on the laptop; (3) red; (4) the lecture's heading. Before step 2: (5) the unused draft English of Aquinas, deleted or kept; (7) lect. I.1's headings. Before step 10: (6) the way in.
 
 Before release: which commentators, and when; where a reader reports a mistake in an AI translation (the decisions doc assumed GitHub issues; the site's support page would do); and the texts themselves, which he has not read through.
 
@@ -236,4 +238,6 @@ Settled since the decisions doc, so not to be asked again: the source of the Gre
 - **The other 54 lectures are not like these two.** D has been looked at with a middling lecture and a deep one. The longest and the ones that cross a chapter or a book have not been seen. Step 8 looks at the extremes before John does.
 - **A mark that finds nothing is silent.** Hence rule 1.
 - **Two sources for one text.** The Latin sits in `sources/`, D's data and soon `pipeline/data/`. D's copy had fallen behind: "idest", corrected in `sources/` and not in D. After step 3 the mock-up's data is frozen and only `sources/` is edited.
+- **Lect. I.1 in D has older headings.** Its division was made by hand before the redraw, with ids of its own; `division/berquist/` words every one of them differently. Lect. II.16 agrees with `berquist/` throughout, and so does the views session's copy (660 records, compared 2026-12-22). The build takes every lecture from `berquist/`, unless John rules otherwise (ruling 7).
+- **Smith's English of 1931.** The site already serves it, and D uses it. The views session avoided it, since its US copyright may run to the end of 2026. It is free from 1 January 2027, before anything here can come out.
 - **The placements are a judgement.** Each has a confidence. The build shows them all alike; the texts session's doubtful ones should reach John as a list.

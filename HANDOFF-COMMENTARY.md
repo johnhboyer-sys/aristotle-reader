@@ -6,21 +6,21 @@ John wants to read a commentary on Aristotle as a book: one commentator, with Ar
 
 ## Where it stands
 
-- **The book view, D, is finished as a mock-up**, but for six rulings. Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
+- **The book view, D, is finished as a mock-up**, but for seven rulings. Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
 - **The build plan is `docs/commentary-build-plan.md`.** Before anyone builds, a model of another family has to review it (step 0). That has not been done.
 - Branch `claude/determined-darwin-ldae53`, taken from `claude/charming-pasteur-j0kmh9` (150f1409). Not merged with `main`. No pull request.
 
 | To look at | |
 |---|---|
 | D, as of today | https://claude.ai/artifact/8J6rg43dJ357NyPf8Vptha |
-| The six rulings, with pictures | https://claude.ai/artifact/7c8ch1Hrht3xqw1h8ktZdm (source `r11/rulings/`) |
+| The seven rulings, with pictures | https://claude.ai/artifact/7c8ch1Hrht3xqw1h8ktZdm (source `r11/rulings/`) |
 | D as John last commented on it (version 48) | https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3; threads at https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8. Do not publish over it unless he says so |
 
-**Other sessions.** Two were at work on 2026-12-22. One prepares the texts, on `claude/nice-cerf-75dwsl`: a script for any lecture of Aquinas (`tools/aquinas_lecture.py`), its checks, and a placement file for each lecture in `sources/aquinas-da/placement/`. The other draws the views around D: by chapter, the whole division, comparison. No branch of it was seen. They own `sources/`, new data files, `r11/B` and the new views folder. The plan marks what depends on each.
+**Other sessions.** Two were at work on 2026-12-22. One prepares the texts, on `claude/nice-cerf-75dwsl`: a script for any lecture of Aquinas (`tools/aquinas_lecture.py`), its checks, and a placement file for each lecture in `sources/aquinas-da/placement/`. The other draws the views around D (by chapter, the whole division, comparison, depth, neighbouring lectures), on `claude/blissful-curie-p286lm`, in `docs/mockups/2026-12-22-commentary-views/`. They own `sources/`, new data files, `r11/B` and the new views folder. The plan marks what depends on each.
 
 ## Start the build
 
-1. Read `docs/commentary-build-plan.md`. Ask John whether the outside review is done, and for his answers to the six rulings.
+1. Read `docs/commentary-build-plan.md`. Ask John whether the outside review is done, and for his answers to the seven rulings.
 2. Branch from `main`, and bring in this branch, then the two others as they finish.
 3. Begin at step 1, the gate that keeps the feature off the public site. Steps 1 to 7 need neither of the other sessions.
 
@@ -30,7 +30,7 @@ The mock-up is in `docs/mockups/2026-11-30-commentary-compare/`: `r11/D/index.ht
 
 ## Waiting on John
 
-Pictures and recommendations are on the rulings page.
+Pictures and recommendations are on the rulings page. Rulings 1, 2 and 6 overlap with the views session's page: on depth it favours every level indented, where I favour path marks; on the way in we agree. One answer settles each for both.
 
 1. **Levels** in the contents: one of A to D. I recommend C, the way down to where you are.
 2. **Path marks on the laptop**, as on the phone. I recommend yes. This also answers the open question of depth in the whole division (every level indented; the indent stopping at the sixth; the outline stopping at the sixth): marks in place of indents. How the marks read on his phone is still to be heard.
@@ -38,6 +38,7 @@ Pictures and recommendations are on the rulings page.
 4. **The lecture's heading** in the site's Oswald. I recommend yes.
 5. **The unused draft English of Aquinas** in D's data. I recommend deleting it.
 6. **The way in from the reader**: the word "Commentary" by a chapter's lines, or dots by the lines. I recommend the word.
+7. **Lect. 1's headings.** D has those of 1 December ("Making the hearer well disposed"); the division of Book I he read later has others ("Dignity and usefulness of the science of the soul"). I recommend one division everywhere, the later.
 
 Also: which commentators come out first (I suggest Aquinas alone), and where readers report a mistake in an AI translation.
 
@@ -89,7 +90,7 @@ His threads still open on the older artifact, for him to close: bc1f633d (settle
 
 - **Held in D for 402a1–403a2**: Themistius (CAG V.3 1,11–5,30, 21 parts), Philoponus (CAG XV 21,8–44,17, 27 notes), Simplicius (CAG XI 6,18–15,23, 22 notes), Sophonias (CAG XXIII.1 3,11–7,14, 19 parts). All whole. The Greek is from the TLG by way of the Diogenes export (`tools/tlg_notes.py`; the raw TLG stays out of the repository), the English by Opus agents, read against the Greek by Grok. These are every commentary on De anima the TLG holds.
 - **Aquinas**: lectures I.1 (n. 1–15) and II.16 (n. 439–450). Lect. 16 has no Greek commentators, Wallace or Moerbeke, so Compare is hidden there.
-- **Aquinas whole**: `sources/aquinas-da/`, 874 paragraphs, Latin and Foster–Humphries joined in `aquinas-de-anima.json`. The division of the whole work is `division/berquist/` (657 nodes: 567 parts, 89 numbered items). Book I John has read ("much better now"); II and III are drafts. After the depth ruling: a read of every heading against its Latin by a model of another family. Pages: division https://claude.ai/artifact/8M9p8EUfBsUcfR5i6SEePe, Finder and sidebar pictures in `docs/mockups/2026-12-04-division-views/`, the lecture rail in `docs/mockups/2026-12-05-lectio-rail/`.
+- **Aquinas whole**: `sources/aquinas-da/`, 874 paragraphs, Latin and Foster–Humphries joined in `aquinas-de-anima.json`. The division of the whole work is `division/berquist/` (660 records, about 90 of them numbered items). Book I John has read ("much better now"); II and III are drafts. After the depth ruling: a read of every heading against its Latin by a model of another family. Pages: division https://claude.ai/artifact/8M9p8EUfBsUcfR5i6SEePe, Finder and sidebar pictures in `docs/mockups/2026-12-04-division-views/`, the lecture rail in `docs/mockups/2026-12-05-lectio-rail/`.
 - **For other works**: `sources/greek-commentaries/` (76 commentaries, 5.1M words of Greek), `sources/aquinas-latin/` (Aquinas's eleven other Aristotle commentaries, with their continuators), `sources/moerbeke/`, `sources/aquinas-meta-rowan/`. READMEs in each. Corrections found by comparison are in each `corrections.json`: 57 to the Latin, 209 to Rowan. Held for John in Rowan: a repeated passage (III §§420–421), missing paragraphs (§274's division, §§749–750), and 19 places that follow a later revision than the 1961 print his rights ruling covers. Books VI–XII are unchecked against the print. Report: `docs/aquinas-commentary/aquinas-cc-diff-2026-12-05.md`.
 - **The provisional divisions of the eleven other commentaries** are their own track: `HANDOFF-DIVISIONS.md`.
 - Raw copies and all other in-copyright English are in `~/Developer/aquinas-private/` on John's laptop. The TLG that downloads is in `~/Documents/CLAUDE CODE ARISTOTLE PROJECT/TLG Files/TLG` (`brctl download` first).
