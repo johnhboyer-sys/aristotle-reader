@@ -1,0 +1,933 @@
+{
+ "book": 3,
+ "lecture": 10,
+ "smith": [
+  [
+   "430a10",
+   "Since in every class of things",
+   "Ἐπεὶ δ’ [ὥσπερ] ἐν ἁπάσῃ τῇ φύσει",
+   "high",
+   ""
+  ],
+  [
+   "430a11",
+   "which is potentially all",
+   "πάντα δυνάμει ἐκεῖνα",
+   "high",
+   ""
+  ],
+  [
+   "430a12",
+   "(2) a cause which is productive",
+   "τὸ αἴτιον καὶ ποιητικόν",
+   "high",
+   "opens with ἕτερον δὲ at the end of a11"
+  ],
+  [
+   "430a13",
+   "to its material), these",
+   "πρὸς τὴν ὕλην πέπονθεν",
+   "high",
+   ""
+  ],
+  [
+   "430a14",
+   "And in fact mind as we",
+   "καὶ ἔστιν ὁ μὲν τοιοῦτος νοῦς",
+   "medium",
+   "“these distinct elements” (ταύτας τὰς διαφοράς) comes first in its sentence, in a13"
+  ],
+  [
+   "430a15",
+   "while there is another",
+   "ὁ δὲ τῷ πάντα ποιεῖν",
+   "high",
+   ""
+  ],
+  [
+   "430a16",
+   "for in a sense light makes",
+   "τρόπον γάρ τινα καὶ τὸ φῶς ποιεῖ",
+   "high",
+   ""
+  ],
+  [
+   "430a17",
+   "Mind in this sense of it",
+   "καὶ οὗτος ὁ νοῦς",
+   "high",
+   ""
+  ],
+  [
+   "430a18",
+   "impassible, unmixed, since",
+   "ἀπαθὴς καὶ ἀμιγής",
+   "high",
+   ""
+  ],
+  [
+   "430a19",
+   "the active is superior",
+   "τὸ ποιοῦν τοῦ πάσχοντος",
+   "medium",
+   "“superior” renders τιμιώτερον at the end of a18, where the clause opens"
+  ],
+  [
+   "430a20",
+   "Actual knowledge is identical",
+   "αὐτό ἐστιν ἡ κατ’ ἐνέργειαν ἐπιστήμη",
+   "high",
+   "opens with τὸ δ’ at the end of a19"
+  ],
+  [
+   "430a21",
+   "in the individual, potential",
+   "κατὰ δύναμιν χρόνῳ προτέρα ἐν τῷ ἑνί",
+   "high",
+   ""
+  ],
+  [
+   "430a22",
+   "Mind is not at one time",
+   "ἀλλ’ οὐχ ὁτὲ μὲν νοεῖ",
+   "high",
+   ""
+  ],
+  [
+   "430a23",
+   "as just what it is",
+   "τοῦθ’ ὅπερ ἐστί",
+   "medium",
+   "“and nothing more” renders μόνον at the end of a22"
+  ],
+  [
+   "430a24",
+   "(we do not, however, remember",
+   "μνημονεύομεν δέ",
+   "high",
+   "opens with οὐ at the end of a23"
+  ],
+  [
+   "430a25",
+   "and without it nothing thinks",
+   "καὶ ἄνευ τούτου οὐθὲν νοεῖ",
+   "high",
+   ""
+  ]
+ ],
+ "smith_end": "The thinking then of the simple",
+ "starts": [
+  {
+   "line": "430a10",
+   "gr": "Ἐπεὶ δ’ [ὥσπερ] ἐν ἁπάσῃ",
+   "ids": [
+    "III.3.1.1.1.2",
+    "III.3.1.1.1.2.1"
+   ],
+   "smith_line": "430a10",
+   "smith_at": "Since in every class",
+   "moerbeke": "Quoniam autem sicut in omni natura",
+   "conf": "high",
+   "why": "the lecture’s first words, quoted in n. 671 (“quoniam autem sicut in omni”); n. 728 expounds them"
+  },
+  {
+   "line": "430a17",
+   "gr": "καὶ οὗτος ὁ νοῦς",
+   "ids": [
+    "III.3.1.1.1.2.2"
+   ],
+   "smith_line": "430a17",
+   "smith_at": "Mind in this sense of it",
+   "moerbeke": "Et hic intellectus separabilis",
+   "pointer": [
+    732,
+    "et hic"
+   ],
+   "conf": "high",
+   "why": "“et hic” (n. 728 “et hic intellectus”) = καὶ οὗτος ὁ νοῦς"
+  },
+  {
+   "line": "430a19",
+   "gr": "[τὸ δ’",
+   "ids": [
+    "III.3.1.1.1.3",
+    "III.3.1.1.1.3.1"
+   ],
+   "smith_line": "430a20",
+   "smith_at": "Actual knowledge is identical",
+   "moerbeke": "Idem autem est secundum actum scientia rei",
+   "pointer": [
+    740,
+    "idem autem"
+   ],
+   "conf": "high",
+   "why": "“idem autem” (n. 671 “idem autem est secundum actum”) = τὸ δ’ αὐτό ἐστιν"
+  },
+  {
+   "line": "430a22",
+   "gr": "χωρισθεὶς δ’ ἐστὶ",
+   "ids": [
+    "III.3.1.1.1.3.2",
+    "III.3.1.1.1.3.2.1"
+   ],
+   "smith_line": "430a22",
+   "smith_at": "When mind is set free",
+   "moerbeke": "Separatus autem est solus",
+   "pointer": [
+    742,
+    "separatus autem"
+   ],
+   "conf": "high",
+   "why": "“separatus autem” = Separatus autem est solus = χωρισθεὶς δ’ ἐστὶ μόνον"
+  },
+  {
+   "line": "430a23",
+   "gr": "(οὐ",
+   "ids": [
+    "III.3.1.1.1.3.2.2"
+   ],
+   "smith_line": "430a24",
+   "smith_at": "(we do not, however, remember",
+   "moerbeke": "Non reminiscimur autem",
+   "pointer": [
+    744,
+    "reminiscitur"
+   ],
+   "conf": "high",
+   "why": "n. 742 “non reminiscitur” = Non reminiscimur autem = οὐ μνημονεύομεν δέ; n. 744 has dropped the “non”"
+  }
+ ],
+ "paras": [
+  {
+   "n": 728,
+   "nodes": [
+    "III.3.1.1.1.2.1"
+   ],
+   "from": "430a10",
+   "to": "430a15",
+   "conf": "high",
+   "why": "divides, then expounds: in every nature a matter and a maker, so in the soul"
+  },
+  {
+   "n": 729,
+   "nodes": [
+    "III.3.1.1.1.2.1"
+   ],
+   "from": "430a15",
+   "to": "430a15",
+   "conf": "high",
+   "why": "on the word ἕξις"
+  },
+  {
+   "n": 730,
+   "nodes": [
+    "III.3.1.1.1.2.1"
+   ],
+   "from": "430a15",
+   "to": "430a17",
+   "conf": "high",
+   "why": "as light makes colours"
+  },
+  {
+   "n": 731,
+   "nodes": [
+    "III.3.1.1.1.2.1"
+   ],
+   "from": "430a15",
+   "to": "430a17",
+   "conf": "medium",
+   "why": "why Aristotle needed an agent intellect; it belongs to the whole part (a10–17)"
+  },
+  {
+   "n": 732,
+   "nodes": [
+    "III.3.1.1.1.2.2"
+   ],
+   "from": "430a17",
+   "to": "430a18",
+   "conf": "high",
+   "why": "the four conditions"
+  },
+  {
+   "n": 733,
+   "nodes": [
+    "III.3.1.1.1.2.2"
+   ],
+   "from": "430a18",
+   "to": "430a19",
+   "conf": "high",
+   "why": "the one argument for the four"
+  },
+  {
+   "n": 734,
+   "nodes": [
+    "III.3.1.1.1.2.2"
+   ],
+   "from": "430a18",
+   "to": "430a19",
+   "conf": "medium",
+   "why": "digression set off by the four conditions (a17–19), on whether the agent intellect is a separate substance; set at a18–19, since a paragraph may not go back"
+  },
+  {
+   "n": 735,
+   "nodes": [
+    "III.3.1.1.1.2.2"
+   ],
+   "from": "430a18",
+   "to": "430a19",
+   "conf": "medium",
+   "why": "digression set off by the four conditions (a17–19), on whether the agent intellect is a separate substance; set at a18–19, since a paragraph may not go back"
+  },
+  {
+   "n": 736,
+   "nodes": [
+    "III.3.1.1.1.2.2"
+   ],
+   "from": "430a18",
+   "to": "430a19",
+   "conf": "medium",
+   "why": "digression set off by the four conditions (a17–19), on whether the agent intellect is a separate substance; set at a18–19, since a paragraph may not go back"
+  },
+  {
+   "n": 737,
+   "nodes": [
+    "III.3.1.1.1.2.2"
+   ],
+   "from": "430a18",
+   "to": "430a19",
+   "conf": "medium",
+   "why": "digression set off by the four conditions (a17–19), on whether the agent intellect is a separate substance; set at a18–19, since a paragraph may not go back"
+  },
+  {
+   "n": 738,
+   "nodes": [
+    "III.3.1.1.1.2.2"
+   ],
+   "from": "430a18",
+   "to": "430a19",
+   "conf": "medium",
+   "why": "digression set off by the four conditions (a17–19), on whether the agent intellect is a separate substance; set at a18–19, since a paragraph may not go back"
+  },
+  {
+   "n": 739,
+   "nodes": [
+    "III.3.1.1.1.2.2"
+   ],
+   "from": "430a18",
+   "to": "430a19",
+   "conf": "medium",
+   "why": "digression set off by the four conditions (a17–19), on whether the agent intellect is a separate substance; set at a18–19, since a paragraph may not go back"
+  },
+  {
+   "n": 740,
+   "nodes": [
+    "III.3.1.1.1.3.1"
+   ],
+   "from": "430a19",
+   "to": "430a21",
+   "conf": "high",
+   "why": "divides, then expounds the first two conditions of intellect in act"
+  },
+  {
+   "n": 741,
+   "nodes": [
+    "III.3.1.1.1.3.1"
+   ],
+   "from": "430a22",
+   "to": "430a22",
+   "conf": "high",
+   "why": "the third: not now understanding, now not"
+  },
+  {
+   "n": 742,
+   "nodes": [
+    "III.3.1.1.1.3.2.1"
+   ],
+   "from": "430a22",
+   "to": "430a23",
+   "conf": "high",
+   "why": "divides, then expounds: separate, it is only what it truly is"
+  },
+  {
+   "n": 743,
+   "nodes": [
+    "III.3.1.1.1.3.2.1"
+   ],
+   "from": "430a23",
+   "to": "430a23",
+   "conf": "high",
+   "why": "deathless and perpetual"
+  },
+  {
+   "n": 744,
+   "nodes": [
+    "III.3.1.1.1.3.2.2"
+   ],
+   "from": "430a23",
+   "to": "430a24",
+   "conf": "high",
+   "why": "the objection from knowledge remaining after death"
+  },
+  {
+   "n": 745,
+   "nodes": [
+    "III.3.1.1.1.3.2.2"
+   ],
+   "from": "430a23",
+   "to": "430a25",
+   "conf": "high",
+   "why": "no remembering; the passive intellect perishes, and without it nothing is understood"
+  }
+ ],
+ "marks": [
+  {
+   "n": 728,
+   "la": "et hic intellectus",
+   "en": "And this is intellect",
+   "greek": [
+    [
+     "430a17",
+     "καὶ οὗτος ὁ νοῦς"
+    ]
+   ]
+  },
+  {
+   "n": 728,
+   "la": "has differentias",
+   "en": "these two distinct principles",
+   "greek": [
+    [
+     "430a14",
+     "ταύτας τὰς διαφοράς"
+    ]
+   ]
+  },
+  {
+   "n": 728,
+   "la": "habitus quidam",
+   "en": "a sort of state",
+   "greek": [
+    [
+     "430a15",
+     "ἕξις τις"
+    ]
+   ]
+  },
+  {
+   "n": 729,
+   "la": "habitus, sic accipitur",
+   "en": "state",
+   "greek": [
+    [
+     "430a15",
+     "ἕξις"
+    ]
+   ]
+  },
+  {
+   "n": 730,
+   "la": "habitus, ut lumen",
+   "en": "a state, and compares it to light",
+   "greek": [
+    [
+     "430a15",
+     "ἕξις τις, οἷον τὸ φῶς"
+    ]
+   ]
+  },
+  {
+   "n": 730,
+   "la": "quodammodo",
+   "en": "in a way",
+   "greek": [
+    [
+     "430a16",
+     "τρόπον γάρ τινα"
+    ]
+   ]
+  },
+  {
+   "n": 730,
+   "la": "colores existentes in potentia, esse actu colores",
+   "en": "colours from potency to act",
+   "greek": [
+    [
+     "430a16",
+     "τὰ δυνάμει ὄντα χρώματα"
+    ],
+    [
+     "430a17",
+     "ἐνεργείᾳ χρώματα"
+    ]
+   ]
+  },
+  {
+   "n": 732,
+   "la": "et hic",
+   "en": "And this etc.",
+   "greek": [
+    [
+     "430a17",
+     "καὶ οὗτος"
+    ]
+   ]
+  },
+  {
+   "n": 732,
+   "la": "separabilis",
+   "en": "separation from matter",
+   "greek": [
+    [
+     "430a17",
+     "χωριστὸς"
+    ]
+   ]
+  },
+  {
+   "n": 732,
+   "la": "impassibilis",
+   "en": "impassibility",
+   "greek": [
+    [
+     "430a18",
+     "ἀπαθὴς"
+    ]
+   ]
+  },
+  {
+   "n": 732,
+   "la": "immixtus",
+   "en": "purity",
+   "greek": [
+    [
+     "430a18",
+     "ἀμιγής"
+    ]
+   ]
+  },
+  {
+   "n": 732,
+   "la": "in actu secundum suam substantiam",
+   "en": "essentially in act",
+   "greek": [
+    [
+     "430a18",
+     "τῇ οὐσίᾳ ὢν ἐνέργεια"
+    ]
+   ]
+  },
+  {
+   "n": 733,
+   "la": "Agens est honorabilius patiente, et principium activum, materia",
+   "en": "What acts is nobler than what is acted on, an active principle is nobler than its material",
+   "greek": [
+    [
+     "430a18",
+     "ἀεὶ γὰρ τιμιώτερον"
+    ],
+    [
+     "430a19",
+     "τὸ ποιοῦν τοῦ πάσχοντος καὶ ἡ ἀρχὴ τῆς ὕλης"
+    ]
+   ]
+  },
+  {
+   "n": 740,
+   "la": "idem autem",
+   "en": "Knowledge in act",
+   "greek": [
+    [
+     "430a19",
+     "τὸ δ’"
+    ],
+    [
+     "430a20",
+     "αὐτό ἐστιν"
+    ]
+   ]
+  },
+  {
+   "n": 740,
+   "la": "separatus autem",
+   "en": "Only separated",
+   "greek": [
+    [
+     "430a22",
+     "χωρισθεὶς δ’"
+    ]
+   ]
+  },
+  {
+   "n": 740,
+   "la": "scientia in actu, est idem rei scitae",
+   "en": "its actual knowledge is identical with the thing known",
+   "greek": [
+    [
+     "430a19",
+     "τὸ δ’"
+    ],
+    [
+     "430a20",
+     "αὐτό ἐστιν ἡ κατ’ ἐνέργειαν ἐπιστήμη τῷ πράγματι"
+    ]
+   ]
+  },
+  {
+   "n": 740,
+   "la": "scientia in potentia in uno et eodem, tempore est prior",
+   "en": "in one and the same thing potential knowledge is prior in time",
+   "greek": [
+    [
+     "430a20",
+     "ἡ δὲ"
+    ],
+    [
+     "430a21",
+     "κατὰ δύναμιν χρόνῳ προτέρα ἐν τῷ ἑνί"
+    ]
+   ]
+  },
+  {
+   "n": 741,
+   "la": "quandoque intelligit, et quandoque non intelligit",
+   "en": "sometimes in act and sometimes in potency",
+   "greek": [
+    [
+     "430a22",
+     "ὁτὲ μὲν νοεῖ ὁτὲ δ’ οὐ νοεῖ"
+    ]
+   ]
+  },
+  {
+   "n": 742,
+   "la": "separatus autem",
+   "en": "Only separated",
+   "greek": [
+    [
+     "430a22",
+     "χωρισθεὶς δ’"
+    ]
+   ]
+  },
+  {
+   "n": 742,
+   "la": "non reminiscitur",
+   "greek": [
+    [
+     "430a23",
+     "οὐ"
+    ],
+    [
+     "430a24",
+     "μνημονεύομεν δέ"
+    ]
+   ]
+  },
+  {
+   "n": 742,
+   "la": "solus intellectus separatus est hoc, quod vere est",
+   "en": "only the mind separated from matter is that which really is mind",
+   "greek": [
+    [
+     "430a22",
+     "χωρισθεὶς δ’ ἐστὶ μόνον"
+    ],
+    [
+     "430a23",
+     "τοῦθ’ ὅπερ ἐστί"
+    ]
+   ]
+  },
+  {
+   "n": 743,
+   "la": "incorruptibilis et perpetua",
+   "en": "immortal and perpetual",
+   "greek": [
+    [
+     "430a23",
+     "ἀθάνατον καὶ ἀΐδιον"
+    ]
+   ]
+  },
+  {
+   "n": 744,
+   "la": "reminiscitur",
+   "en": "It does not remember",
+   "greek": [
+    [
+     "430a23",
+     "οὐ"
+    ],
+    [
+     "430a24",
+     "μνημονεύομεν δέ"
+    ]
+   ]
+  },
+  {
+   "n": 745,
+   "la": "non reminiscitur",
+   "en": "is not recalled",
+   "greek": [
+    [
+     "430a23",
+     "οὐ"
+    ],
+    [
+     "430a24",
+     "μνημονεύομεν δέ"
+    ]
+   ]
+  },
+  {
+   "n": 745,
+   "la": "hoc quidem impassibile est",
+   "en": "it is impassible",
+   "greek": [
+    [
+     "430a24",
+     "τοῦτο μὲν ἀπαθές"
+    ]
+   ]
+  },
+  {
+   "n": 745,
+   "la": "Passivus vero intellectus corruptibilis est",
+   "en": "passive intellect",
+   "greek": [
+    [
+     "430a24",
+     "ὁ δὲ παθητικὸς"
+    ],
+    [
+     "430a25",
+     "νοῦς φθαρτός"
+    ]
+   ]
+  },
+  {
+   "n": 745,
+   "la": "Sine hac autem parte animae corporalis, intellectus nihil intelligit",
+   "en": "without the co-operation of this embodied part of the soul there is no understanding anything",
+   "greek": [
+    [
+     "430a25",
+     "ἄνευ τούτου οὐθὲν νοεῖ"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": 736,
+   "la": "has differentias duas, scilicet intellectum agentem et intellectum possibilem, esse in anima",
+   "en": "these two distinct powers, the agent and the potential intellects, are in the soul",
+   "work": "DA",
+   "aristotle": [
+    [
+     "430a13",
+     "ἀνάγκη καὶ ἐν τῇ ψυχῇ ὑπάρχειν"
+    ],
+    [
+     "430a14",
+     "ταύτας τὰς διαφοράς"
+    ]
+   ],
+   "conf": "high",
+   "why": "“expresse dixit”: the words of 430a13–14"
+  },
+  {
+   "n": 738,
+   "la": "intellectus possibilis comparatur ad intelligibilia, sicut tabula",
+   "en": "that of a sheet of paper",
+   "work": "DA",
+   "aristotle": [
+    [
+     "430a1",
+     "ὥσπερ ἐν γραμματείῳ ᾧ μηθὲν ἐνυπάρχει ἐντελεχείᾳ γεγραμμένον"
+    ]
+   ],
+   "conf": "high",
+   "why": "“supra dixit”: the tablet with nothing written, in the lecture before"
+  },
+  {
+   "n": 739,
+   "la": "est sicut habitus, vel lumen",
+   "en": "compares it to a state and to light",
+   "work": "DA",
+   "aristotle": [
+    [
+     "430a15",
+     "ὡς ἕξις τις, οἷον τὸ φῶς"
+    ]
+   ],
+   "conf": "high",
+   "why": "“philosophus dicit”: from the part before"
+  },
+  {
+   "n": 740,
+   "la": "in nono metaphysicae",
+   "en": "In Book IX of the Metaphysics",
+   "work": "Meta",
+   "cited": "1049b18",
+   "lines": [
+    "1049b17",
+    "1049b27"
+   ],
+   "en_from": "(2) In time it is prior in this sense",
+   "en_to": "the mover already exists actually.",
+   "conf": "high",
+   "why": "Metaphysics IX 8: in time potency is first in one and the same thing, but act first when all are taken together"
+  },
+  {
+   "n": 740,
+   "la": "in primo posteriorum",
+   "en": "in Book I of the Posterior Analytics",
+   "work": "APo",
+   "cited": "71a1",
+   "lines": [
+    "71a1",
+    "71a2"
+   ],
+   "en_from": "All instruction given or received",
+   "en_to": "from pre-existent knowledge.",
+   "conf": "high",
+   "why": "the first words of the work"
+  },
+  {
+   "n": 742,
+   "la": "de utroque supra dixit quod est separatus",
+   "en": "both have been described as separated from matter",
+   "work": "DA",
+   "aristotle": [
+    [
+     "429b5",
+     "ὁ δὲ χωριστός"
+    ],
+    [
+     "430a17",
+     "οὗτος ὁ νοῦς χωριστὸς"
+    ]
+   ],
+   "conf": "high",
+   "why": "the possible intellect at 429b5, the agent at 430a17"
+  },
+  {
+   "n": 743,
+   "la": "in principio huius libri dixit",
+   "en": "at the beginning of this book",
+   "work": "DA",
+   "aristotle": [
+    [
+     "403a10",
+     "εἰ μὲν οὖν ἔστι τι τῶν τῆς ψυχῆς ἔργων ἢ"
+    ],
+    [
+     "403a11",
+     "παθημάτων ἴδιον, ἐνδέχοιτ’ ἂν αὐτὴν χωρίζεσθαι"
+    ]
+   ],
+   "conf": "high",
+   "why": "Book I, chapter 1: if the soul has an act of its own, it can be separated"
+  },
+  {
+   "n": 743,
+   "la": "supra posuit in secundo, quod hoc genus animae separatur ab aliis, sicut perpetuum a corruptibili",
+   "en": "in Book II, namely that this ‘kind’ of soul was separable from others as the perpetual from the mortal",
+   "work": "DA",
+   "aristotle": [
+    [
+     "413b26",
+     "ψυχῆς γένος ἕτερον εἶναι, καὶ τοῦτο μόνον ἐνδέχεσθαι χωρίζεσθαι"
+    ],
+    [
+     "413b27",
+     "καθάπερ τὸ ἀΐδιον τοῦ φθαρτοῦ"
+    ]
+   ],
+   "conf": "high",
+   "why": "Book II, chapter 2, quoted"
+  },
+  {
+   "n": 743,
+   "la": "in duodecimo metaphysicorum",
+   "en": "in Book XII of the Metaphysics",
+   "work": "Meta",
+   "cited": "1070a24",
+   "lines": [
+    "1070a21",
+    "1070a26"
+   ],
+   "en_from": "The moving causes exist as things preceding the effects",
+   "en_to": "that all soul should survive.)",
+   "conf": "high",
+   "why": "Metaphysics XII 3: the form is together with the thing, but the intellect may remain after"
+  },
+  {
+   "n": 744,
+   "la": "supra dixit in primo",
+   "en": "already in Book I",
+   "work": "DA",
+   "aristotle": [
+    [
+     "408b24",
+     "καὶ τὸ νοεῖν δὴ καὶ τὸ θεωρεῖν μαραίνεται"
+    ],
+    [
+     "408b25",
+     "ἄλλου τινὸς ἔσω φθειρομένου"
+    ],
+    [
+     "408b27",
+     "διὸ καὶ τούτου φθειρομένου"
+    ],
+    [
+     "408b28",
+     "οὔτε μνημονεύει οὔτε φιλεῖ"
+    ]
+   ],
+   "conf": "high",
+   "why": "Book I, chapter 4: understanding fails when something within is destroyed; the soul neither remembers nor loves"
+  },
+  {
+   "n": 745,
+   "la": "in primo Ethicorum",
+   "en": "Book I of the Ethics",
+   "work": "EN",
+   "cited": "1102b30",
+   "lines": [
+    "1102b28",
+    "1102b33"
+   ],
+   "en_from": "Therefore the irrational element also appears to be twofold.",
+   "en_to": "accounting for a mathematical property.",
+   "conf": "high",
+   "why": "Ethics I 13: the part that desires shares in reason by obeying it"
+  },
+  {
+   "n": 745,
+   "la": "Non enim intelligit aliquid sine phantasmate",
+   "en": "the intellect always requires phantasms",
+   "work": "DA",
+   "aristotle": [
+    [
+     "431a16",
+     "διὸ οὐδέποτε"
+    ],
+    [
+     "431a17",
+     "νοεῖ ἄνευ φαντάσματος ἡ ψυχή"
+    ]
+   ],
+   "conf": "high",
+   "why": "“ut infra dicetur”: 431a16–17"
+  }
+ ],
+ "doubts": [
+  "n. 744, Latin: “Deinde cum dicit reminiscitur” has lost its “non” (n. 742 “non reminiscitur”); Moerbeke has “Non reminiscimur”.",
+  "n. 740, English: “and then, it ‘Only separated’” should be “at”.",
+  "n. 728, English: “(2,)” for “(2)”; n. 739, English: “i.e..”.",
+  "The site’s Greek brackets 430a19–22 (τὸ δ’ αὐτό … οὐ νοεῖ), so the part on intellect in act (III.3.1.1.1.3.1) rests wholly on lines the editor doubts.",
+  "At 430a22 Moerbeke and Aquinas (n. 742) read “Separatus autem est solus hoc quod vere est”: only the separated intellect is what truly is; the Greek and Smith say that, once separated, it is just what it is."
+ ]
+}
