@@ -1,0 +1,31 @@
+# Commentary views, 2026-12-22
+
+Mock-ups of the views around the book view (D). No site code. Open `index.html` from a local server or the private artifact; the buttons change the view, the option, phone or desktop, and light or dark. Every link inside works.
+
+| Button | What it shows |
+|---|---|
+| Chapters | the index of chapters; one chapter (III.5); two ways in from the reader: a link by the chapter number, or red line numbers in the margin |
+| Division | the whole division (drill-down on a phone, a list on a desktop); one part; that part's lecture |
+| Compare | one commentator at a time in D's layout; or everyone under Aristotle's text, passage by passage |
+| Depth | Book II lecture 16: every level indented, indent stopping at the sixth, path marks |
+| Neighbours | Book II lecture 16: titles only, one lecture each way, all five senses |
+
+Opens on the picks: the chapter link, one at a time, every level, all five senses. John has not ruled on any of them.
+
+## What is real and what is missing
+
+- Aristotle's Greek is the site's. The English is Wallace (1882), not Smith (1931), whose US copyright is not certainly free before 2027.
+- Aquinas is whole: 56 lectures, 874 paragraphs, Latin and Foster–Humphries. The division is the 659 parts from `2026-12-05-lectio-rail`.
+- The four Greek commentators are held for 402a1–403a2 only, which is part of I.1. Everywhere else the page says "Not here yet".
+- Five lectures treat parts of two chapters: I.2, I.11, II.6, III.11, III.16. The chapter page shows which paragraphs treat which.
+- Aristotle is set out part by part only in I.1, II.16 and III.10. In the other lectures the passage stands whole.
+- Wallace's English is cut at the lecture edges by estimate; ten cuts were put right by hand (`tools/wallace-edges.json`). `build.py --edges` prints them all.
+- D's quotation marks and tags are not redrawn here.
+
+## Files
+
+`index.html` is the page of buttons. `app.html`, `app.css` and `app.js` are the mock-up. `data/` is made by `tools/build.py` (its first lines say what it needs).
+
+## Checks
+
+`node tools/check.cjs` runs them all, at 390 and 1440 px, light and dark: text or controls on top of each other, sideways scrolling, 44 px tap areas, contrast, every link followed, options switching in place, every part of the division to its lecture and back, and every note word for word in D's data. `node tools/check.cjs --prove` breaks a copy once per check and wants each to fail.
