@@ -418,6 +418,19 @@ def build(b, l, pl=None):
     if z and nx[0] == b and npl:
         s = npl['starts'][0]
         if z[1] or IDX[s['smith_line']] <= hi: tail = {'from': loc(s['line']), 'start': short(s['line'], s['gr']), **row(s['line']), 'smith': {'loc': loc(s['smith_line']), 'at': s['smith_at'], **row(s['smith_line'])}}
+    # the page looks for a start's English inside its line: cut the words there where they run on into the next line
+    def clip(x):
+        sm = x.get('smith')
+        if sm:
+            L = [y for y in lines if y['loc'] == sm['loc']]
+            if len(L) >= sm.get('row', 1):
+                en = L[sm.get('row', 1) - 1]['en']
+                if sm['at'] not in en:
+                    w = sm['at'].split(' '); sm['at'] = next((' '.join(w[:n]) for n in range(len(w), 0, -1) if en.rstrip().endswith(' '.join(w[:n]))), '')
+                    need(sm['at'] and en.count(sm['at']) == 1, f"{x.get('id', 'tail')}: its English cannot be found in {sm['loc']}: {en}")
+        for k in x.get('kids', []): clip(k)
+    clip(div)
+    if tail: clip(tail)
     base = load(f'{DATA}/commentary.json'); chs = load(f'{SITE}/DA-chapters.json')
     ch = [c for c in chs[str(b)] if IDX[c['column'] + c['line']] <= hi]; cs = [c['chapter'] for c in ch if not any(IDX[d['column'] + d['line']] <= a[0] and IDX[d['column'] + d['line']] > IDX[c['column'] + c['line']] for d in ch)]
     rail = load(f'{HERE}/../../2026-12-05-lectio-rail/rail.json')
