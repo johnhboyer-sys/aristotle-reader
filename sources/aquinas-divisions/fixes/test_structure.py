@@ -15,6 +15,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE.parent), str(HERE)]
 import assemble  # noqa: E402
+import take  # noqa: E402
 
 BASE = json.load(open(HERE.parent / 'Mem.json', encoding='utf-8'))
 NODE = {n['id']: n for n in BASE}
@@ -136,7 +137,24 @@ def case(job):
     code, said, trees = run(findings, applied, questions, only=assemble.WORKS)
     if code or len(trees) != len(assemble.WORKS):
         return f'{i} with {len(take)} findings: ' + '\n'.join(x for x in said.splitlines() if 'check: OK' not in x)[-600:]
+    left = [n['en'] for n in trees['Int'] if 'nunciation' in n['en']]
+    if left and '5C' not in answers:
+        return f'{i}: the old word is left in {left}'
     return None
+
+
+def taps():
+    """what the page saved -> entries: a rejection stands before a bulk tap, a finding that falls away is left, a stranger stops it"""
+    findings = [{'finding': f'T#{i}', 'verdict': 'question' if i == 4 else 'right', 'when': {'1B': []} if i == 3 else {}} for i in range(1, 5)]
+    saved = {'rulings': {'q1': {'choice': 'B'}}, 'bulk': {'Mem': {'ids': ['T_1', 'T_2', 'T_3', 'T_4']}}, 'findings': {'T_2': {'choice': 'reject'}}}
+    new, left = take.take(saved, '2026-01-01', findings, {'1B': {}}, [])
+    if [e['take'] for e in new] != ['1B', 'T#1'] or list(left.values()) != [['T#2'], ['T#3'], ['T#4']]:
+        return [f'taps: {new} {left}']
+    try:
+        take.take({'findings': {'T_9': {'choice': 'accept'}}}, '2026-01-01', findings, {}, [])
+    except SystemExit:
+        return []
+    return ['taps: a finding nobody knows was taken']
 
 
 def main():
@@ -152,7 +170,7 @@ def main():
     real = [tuple(v[i % len(v)] for v in by.values()) for i in range(max(map(len, by.values())))]
     jobs = [('step', i) for i in range(len(CASES))] + [('entry', i) for i in range(len(ENTRIES))] + [('real', r) for r in real]
     with ProcessPoolExecutor(3) as pool:
-        bad = [b for b in pool.map(case, jobs) if b]
+        bad = [b for b in pool.map(case, jobs) if b] + taps()
     if any((HERE.parent / f'{w}.json').read_bytes() != b for w, b in before.items()):
         bad.append('a tree in the folder itself was changed')
     print('\n'.join(bad) or 'OK')

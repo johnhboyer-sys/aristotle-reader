@@ -11,5 +11,13 @@ The De anima's division is in `../aquinas-da/division/berquist/` and has been ru
 - `assemble.py` → `<Work>.json`, one tree per work: the files joined, root heading, the fixes, Bekker references, then `check.py` on the whole. `page.py` + `page-template.html` → `page/` (not tracked), the review page https://claude.ai/artifact/5KLBDqELVpNqF6ex3VAZy9.
 
 - `review/`: Fable's review of every part, 432 findings for the owner to rule on (README there).
+- `fixes/`: how the owner's rulings reach the outlines. The drafts in `out/` are never changed; `assemble.py` applies the rulings after joining, and writes nothing if any is refused.
+  - `applied.json`: the rulings taken, each with who ruled, when, and where. Empty means the drafts as they are. Only the owner's rulings go in.
+  - `findings.json`: the 432 findings, each read against its Latin, with a verdict (`right`, `doubtful`, `wrong`, or settled by a `question`), the reason, and the exact steps.
+  - `questions.json`: the exact steps of each answer to the five general questions. `questions-shown.json`: the same questions as the owner sees them.
+  - `structure.py`: the steps (set, add, move, drop) and what it refuses. `test_structure.py` tests it, and tries every answer with every finding.
+  - `review_page.py` + `review-template.html` → `page/review/` (not tracked), the rulings page https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL.
+  - `take.py`: turns what that page saved into entries of `applied.json`.
+- `rulings.html`: the first questions page, kept for its outlines. It no longer saves; the rulings page took its place.
 
 Not yet read by the owner.

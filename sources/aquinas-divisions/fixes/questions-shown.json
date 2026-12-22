@@ -1,0 +1,874 @@
+[
+ {
+  "id": "q1",
+  "title": "A counted argument that Aquinas divides further",
+  "ask": "Aquinas counts the arguments, then divides one of them into parts. Is the series listed, and does the listed member keep its parts?",
+  "where": "Metaphysics IX, lect. 8. The drafts do it both ways, in nine of the eleven works.",
+  "latin": [
+   [
+    "9.8.1",
+    "ideo duabus rationibus in parte prima utitur ad propositum ostendendum. Quarum prima sumitur ex parte formae. Secunda ex parte finis, quae ponitur ibi, et quia omne ad principium vadit."
+   ],
+   [
+    "9.8.2",
+    "Primo proponit rationem … Secundo manifestat quoddam in ratione suppositum … Tertio determinat quoddam quod posset facere dubium circa praedicta."
+   ]
+  ],
+  "opts": [
+   {
+    "k": "A",
+    "label": "Listed; the member keeps its parts",
+    "say": "\"First argument\", \"Second argument\", as rule 2 heads them, and Aquinas's three parts of the second argument stay beneath it.",
+    "rows": [
+     [
+      0,
+      "Proof from things now in potency, now in act",
+      "IX.8",
+      "",
+      ""
+     ],
+     [
+      1,
+      "First argument",
+      "1050a7",
+      "arg",
+      "new"
+     ],
+     [
+      1,
+      "Second argument",
+      "1050a7",
+      "arg",
+      "new"
+     ],
+     [
+      2,
+      "The argument stated: what comes to be goes to its end as to a principle",
+      "1050a7",
+      "",
+      ""
+     ],
+     [
+      2,
+      "Act as the end of potency",
+      "1050a10",
+      "",
+      ""
+     ],
+     [
+      3,
+      "In natural active potencies",
+      "1050a10",
+      "",
+      ""
+     ],
+     [
+      3,
+      "In rational potencies",
+      "1050a11",
+      "",
+      ""
+     ],
+     [
+      3,
+      "In passive potencies",
+      "1050a15",
+      "",
+      ""
+     ],
+     [
+      3,
+      "By leading to an absurdity: the wise and the foolish not differing",
+      "1050a19",
+      "",
+      ""
+     ],
+     [
+      2,
+      "A doubt removed: act in the agent and act in the thing made",
+      "1050a23",
+      "",
+      ""
+     ],
+     [
+      1,
+      "Conclusion: substance and form as act, prior to potency in substance and in time",
+      "1050b2",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "B",
+    "label": "Ordinary parts, headed by place and matter",
+    "say": "The two arguments are parts like any other; the heading keeps the count and adds what Aquinas says each is taken from.",
+    "rows": [
+     [
+      0,
+      "Proof from things now in potency, now in act",
+      "IX.8",
+      "",
+      ""
+     ],
+     [
+      1,
+      "First argument: from the form",
+      "1050a7",
+      "",
+      ""
+     ],
+     [
+      1,
+      "Second argument: from the end",
+      "1050a7",
+      "",
+      ""
+     ],
+     [
+      2,
+      "The argument stated: what comes to be goes to its end as to a principle",
+      "1050a7",
+      "",
+      ""
+     ],
+     [
+      2,
+      "Act as the end of potency",
+      "1050a10",
+      "",
+      ""
+     ],
+     [
+      3,
+      "In natural active potencies",
+      "1050a10",
+      "",
+      ""
+     ],
+     [
+      3,
+      "In rational potencies",
+      "1050a11",
+      "",
+      ""
+     ],
+     [
+      3,
+      "In passive potencies",
+      "1050a15",
+      "",
+      ""
+     ],
+     [
+      3,
+      "By leading to an absurdity: the wise and the foolish not differing",
+      "1050a19",
+      "",
+      ""
+     ],
+     [
+      2,
+      "A doubt removed: act in the agent and act in the thing made",
+      "1050a23",
+      "",
+      ""
+     ],
+     [
+      1,
+      "Conclusion: substance and form as act, prior to potency in substance and in time",
+      "1050b2",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "C",
+    "label": "Listed; the member's parts dropped",
+    "say": "The De anima's shape: listed members have nothing under them, so Aquinas's division of the second argument is not shown.",
+    "rows": [
+     [
+      0,
+      "Proof from things now in potency, now in act",
+      "IX.8",
+      "",
+      ""
+     ],
+     [
+      1,
+      "First argument",
+      "1050a7",
+      "arg",
+      "new"
+     ],
+     [
+      1,
+      "Second argument",
+      "1050a7",
+      "arg",
+      "new"
+     ],
+     [
+      2,
+      "The argument stated …",
+      "",
+      "",
+      "gone"
+     ],
+     [
+      2,
+      "Act as the end of potency (and its four parts)",
+      "",
+      "",
+      "gone"
+     ],
+     [
+      2,
+      "A doubt removed …",
+      "",
+      "",
+      "gone"
+     ],
+     [
+      1,
+      "Conclusion: substance and form as act, prior to potency in substance and in time",
+      "1050b2",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "rec": [
+   "A",
+   "It keeps your rule that a counted series is listed, and loses nothing Aquinas says."
+  ]
+ },
+ {
+  "id": "q2",
+  "title": "Parts Aquinas announces where another hand finished the work",
+  "ask": "Aquinas states his plan, then stops before the later parts. The continuators take up exactly those parts, often in his words. How should the outline show them?",
+  "where": "De generatione: Aquinas stops at I.17, and an anonymous author wrote I.18–II.12. The same holds for Peri hermeneias (Cajetan, II.3–14), De caelo (Peter of Auvergne, from Book III, chapter 4), Meteora (anonymous, II.11–IV.16), and Politics (Peter of Auvergne, III.7–VIII.3). In the Metaphysics he announces something from Book XIII that nobody continued, so that one part would say “not reached by Aquinas” under B as well.",
+  "latin": [
+   [
+    "Aquinas, GC 1.1.2",
+    "secundo determinat de generatione et corruptione elementorum, et hoc in secundo libro, qui incipit ibi: de mixtione quidem igitur … in secunda determinat de quibusdam quae ad hoc requiruntur, ibi: quoniam autem primum oportet de materia"
+   ],
+   [
+    "Anonymous, I.18",
+    "incipit determinare de quibusdam quae ad haec requiruntur"
+   ],
+   [
+    "Anonymous, II.1",
+    "nunc in secundo libro determinat de generatione et corruptione in speciali, scilicet de generatione et corruptione elementorum"
+   ],
+   [
+    "Aquinas, Int 2.2.1",
+    "secundo de illis in quibus subiicitur nomen finitum universaliter sumptum; ibi: similiter autem se habent"
+   ],
+   [
+    "Cajetan, II.3",
+    "hic intendit distinguere enunciationes, in quibus subiicitur nomen finitum universaliter sumptum"
+   ],
+   [
+    "Aquinas, Pol 3.1.1",
+    "In secunda determinat de singulis earum, in quarto libro … in secunda docet qualiter optima politia sit instituenda, in principio septimi libri"
+   ],
+   [
+    "Peter of Auvergne, IV.1 and VII.1",
+    "prosequitur de aliis politiis … intendit nunc declarare quomodo et ex quibus instituenda est simpliciter optima"
+   ]
+  ],
+  "opts": [
+   {
+    "k": "A",
+    "label": "Left out (as drafted)",
+    "say": "The outline ends where Aquinas's text ends; his plan shows only as single-child levels.",
+    "rows": [
+     [
+      0,
+      "Generation and corruption, in common and in the elements",
+      "I.1–17",
+      "b",
+      ""
+     ],
+     [
+      1,
+      "Generation and corruption in common, and the motions that follow",
+      "I.1–17",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "Generation and the motions that follow, in themselves",
+      "I.1–17",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Whether generation differs from alteration: the ancients' opinions",
+      "I.1–2",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Generation and the motions that follow, determined",
+      "I.3–17",
+      "b",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "B",
+    "label": "Shown, pointing to the continuation",
+    "say": "The parts Aquinas announces go in, in his words and with his cue, and lead to the continuator's lectures. They are not divided further (the continuators' own divisions are not drafted).",
+    "rows": [
+     [
+      0,
+      "Generation and corruption, in common and in the elements",
+      "I.1–II.12",
+      "b",
+      ""
+     ],
+     [
+      1,
+      "Generation and corruption in common, and the motions that follow",
+      "I.1–25",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "Generation and the motions that follow, in themselves",
+      "I.1–17",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Whether generation differs from alteration: the ancients' opinions",
+      "I.1–2",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Generation and the motions that follow, determined",
+      "I.3–17",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "What generation and corruption in common require",
+      "I.18–25",
+      "b",
+      "new",
+      "continued by an anonymous author"
+     ],
+     [
+      1,
+      "Generation and corruption of the elements",
+      "II.1–12",
+      "b",
+      "new",
+      "continued by an anonymous author"
+     ]
+    ]
+   },
+   {
+    "k": "C",
+    "label": "Shown, marked only as not reached",
+    "say": "The parts Aquinas announces go in, but lead nowhere: the outline stays within Aquinas's own text.",
+    "rows": [
+     [
+      0,
+      "Generation and corruption, in common and in the elements",
+      "I.1–17",
+      "b",
+      ""
+     ],
+     [
+      1,
+      "Generation and corruption in common, and the motions that follow",
+      "I.1–17",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "Generation and the motions that follow, in themselves",
+      "I.1–17",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Whether generation differs from alteration: the ancients' opinions",
+      "I.1–2",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Generation and the motions that follow, determined",
+      "I.3–17",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "What generation and corruption in common require",
+      "",
+      "b",
+      "new",
+      "announced; not reached by Aquinas"
+     ],
+     [
+      1,
+      "Generation and corruption of the elements",
+      "",
+      "b",
+      "new",
+      "announced; not reached by Aquinas"
+     ]
+    ]
+   }
+  ],
+  "rec": [
+   "B",
+   "He announces these parts, and the continuators take them up."
+  ]
+ },
+ {
+  "id": "q3",
+  "title": "A closing summary Aquinas does not announce",
+  "ask": "At the end of a stretch Aquinas notes that Aristotle sums up (\"Ultimo autem epilogando concludit\"), but his division never counted it. Is it a part?",
+  "where": "De sensu I, lect. 2. There are 135 closings like this that the drafts leave out, and 8 that they made parts.",
+  "latin": [
+   [
+    "1.2.15",
+    "Ultimo autem epilogando concludit quod dictum est de virtute, quam habet unusquisque sensus."
+   ]
+  ],
+  "opts": [
+   {
+    "k": "A",
+    "label": "Not a part (as drafted)",
+    "say": "Rule 1 as written: no announcement, no part. The summary is read inside the last part. The 8 already made parts come out. Closings he counts in a division stay, and so does Metaphysics I, lect. 9 (1.9.12), which he divides himself.",
+    "rows": [
+     [
+      0,
+      "Comparison of sight and hearing as to these causes",
+      "I.2",
+      "",
+      ""
+     ],
+     [
+      1,
+      "The comparison stated",
+      "437a3",
+      "",
+      ""
+     ],
+     [
+      1,
+      "Proof of the comparison",
+      "437a5",
+      "",
+      ""
+     ],
+     [
+      2,
+      "Sight as better per se",
+      "437a5",
+      "",
+      ""
+     ],
+     [
+      2,
+      "Hearing as better per accidens",
+      "437a11",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "B",
+    "label": "A part, as the last of its stretch",
+    "say": "Aquinas's \"ultimo\" is taken as a division word: the summary becomes the last part of what it sums up.",
+    "rows": [
+     [
+      0,
+      "Comparison of sight and hearing as to these causes",
+      "I.2",
+      "",
+      ""
+     ],
+     [
+      1,
+      "The comparison stated",
+      "437a3",
+      "",
+      ""
+     ],
+     [
+      1,
+      "Proof of the comparison",
+      "437a5",
+      "",
+      ""
+     ],
+     [
+      2,
+      "Sight as better per se",
+      "437a5",
+      "",
+      ""
+     ],
+     [
+      2,
+      "Hearing as better per accidens",
+      "437a11",
+      "",
+      ""
+     ],
+     [
+      1,
+      "Summary: the power of each sense",
+      "",
+      "",
+      "new"
+     ]
+    ]
+   }
+  ],
+  "rec": [
+   "A",
+   "His division never counted it. The case for B is that he does say here what Aristotle does."
+  ]
+ },
+ {
+  "id": "q4",
+  "title": "Metaphysics XI–XII: which of Aquinas's plans",
+  "ask": "Aquinas gives three plans for the end of the work, and they do not agree. Which does the outline follow?",
+  "where": "Book VII's opening puts the second part, the first principles of being, at Book XII. Book XI's opening sets a summary (XI.1–XII.4) against the separate substances themselves (XII.5–12). Book XII's own division pairs sensible with immobile substance.",
+  "latin": [
+   [
+    "7.1.1",
+    "In prima ergo parte determinatur de ente. In secunda de primis principiis entis, in duodecimo libro, ibi, de substantia quidem"
+   ],
+   [
+    "11.1.1",
+    "primo sub quodam compendio recolligit ea quae dicta sunt tam in hoc libro, quam in libro physicorum, utilia ad cognitionem substantiarum separatarum. Secundo de ipsis substantiis separatis inquirit, circa medietatem sequentis libri, ibi, sed quoniam tres sunt substantiae."
+   ],
+   [
+    "12.2.5",
+    "Et primo de substantia sensibili. Secundo de substantiis immobilibus, ibi, sed quoniam tres sunt."
+   ]
+  ],
+  "opts": [
+   {
+    "k": "A",
+    "label": "Book XII's plan (as drafted)",
+    "say": "Book XI is a summary; Book XII is one part, divided as Book XII divides itself. The separate substances sit five levels down.",
+    "rows": [
+     [
+      0,
+      "The first principles of being: the separate substances",
+      "XI.1–XII.12",
+      "b",
+      ""
+     ],
+     [
+      1,
+      "Summary of what precedes the consideration of substance",
+      "XI.1–13",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "Summary of the doubts of Book III",
+      "XI.1–2",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "Summary of what belongs to this science, from Book IV",
+      "XI.3–7",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "Summary of imperfect being: being per accidens, motion, and the infinite",
+      "XI.8–13",
+      "b",
+      ""
+     ],
+     [
+      1,
+      "Summary and completion of the consideration of substance",
+      "XII.1–12",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "Substance as the chief consideration of this science",
+      "XII.1",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "Determination of substance",
+      "XII.2–12",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Division of substance: sensible corruptible, sensible eternal, and immobile",
+      "XII.2",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "The parts of the division determined",
+      "XII.2–12",
+      "b",
+      ""
+     ],
+     [
+      4,
+      "Sensible substance",
+      "XII.2–4",
+      "b",
+      ""
+     ],
+     [
+      4,
+      "Immobile substances",
+      "XII.5–12",
+      "b",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "B",
+    "label": "Book XI's plan",
+    "say": "Two parts, as 11.1.1 states: the summary runs to XII.4, and the inquiry into the separate substances stands at the second level. Book XII's own division is split between them.",
+    "rows": [
+     [
+      0,
+      "The separate substances",
+      "XI.1–XII.12",
+      "b",
+      ""
+     ],
+     [
+      1,
+      "Summary of what serves the knowledge of the separate substances",
+      "XI.1–XII.4",
+      "b",
+      "new"
+     ],
+     [
+      2,
+      "What precedes the consideration of substance",
+      "XI.1–13",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "The doubts of Book III",
+      "XI.1–2",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "What belongs to this science, from Book IV",
+      "XI.3–7",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Imperfect being: being per accidens, motion, and the infinite",
+      "XI.8–13",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "What belongs to the consideration of substance",
+      "XII.1–4",
+      "b",
+      "new"
+     ],
+     [
+      3,
+      "Substance as the chief consideration of this science",
+      "XII.1",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Division of substance: sensible corruptible, sensible eternal, and immobile",
+      "XII.2",
+      "b",
+      ""
+     ],
+     [
+      3,
+      "Sensible substance",
+      "XII.2–4",
+      "b",
+      ""
+     ],
+     [
+      1,
+      "Inquiry into the separate substances themselves",
+      "XII.5–12",
+      "b",
+      "new"
+     ],
+     [
+      2,
+      "Proof that there is an eternal, immobile substance separate from matter",
+      "XII.5–6",
+      "b",
+      ""
+     ],
+     [
+      2,
+      "The condition of this substance",
+      "XII.7–12",
+      "b",
+      ""
+     ]
+    ]
+   }
+  ],
+  "rec": [
+   "B",
+   "It is his one plan that covers both books. It does split Book XII’s own division. The reviewer leaned to A."
+  ]
+ },
+ {
+  "id": "q5",
+  "title": "“The enunciation” in the Peri hermeneias",
+  "ask": "Which English word stands for enunciatio in the headings?",
+  "where": "The heading of the whole work is now “The enunciation”.",
+  "latin": [
+   [
+    "pr.3",
+    "ac si dicetur de enunciativa oratione: in qua verum vel falsum invenitur"
+   ]
+  ],
+  "rec": [
+   "A",
+   "It is the plainest word, and the usual one."
+  ],
+  "opts": [
+   {
+    "k": "A",
+    "label": "Statement",
+    "say": "Headings that already begin “Statement of …” are reworded, so that the word is not used in two senses.",
+    "rows": [
+     [
+      0,
+      "The statement",
+      "",
+      "b",
+      "new"
+     ],
+     [
+      1,
+      "Division of the statement",
+      "",
+      "",
+      "new"
+     ],
+     [
+      1,
+      "The division of the statement set down",
+      "",
+      "",
+      "new"
+     ]
+    ]
+   },
+   {
+    "k": "B",
+    "label": "Enunciative speech",
+    "say": "Aquinas’s own fuller phrase, enunciativa oratio.",
+    "rows": [
+     [
+      0,
+      "Enunciative speech",
+      "",
+      "b",
+      "new"
+     ],
+     [
+      1,
+      "Division of enunciative speech",
+      "",
+      "",
+      "new"
+     ],
+     [
+      1,
+      "Statement of the division of enunciative speech",
+      "",
+      "",
+      "new"
+     ]
+    ]
+   },
+   {
+    "k": "C",
+    "label": "Enunciation (as drafted)",
+    "say": "Nothing changes.",
+    "rows": [
+     [
+      0,
+      "The enunciation",
+      "",
+      "b",
+      ""
+     ],
+     [
+      1,
+      "Division of the enunciation",
+      "",
+      "",
+      ""
+     ],
+     [
+      1,
+      "Statement of the division of the enunciation",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ }
+]

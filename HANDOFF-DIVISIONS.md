@@ -1,67 +1,72 @@
 # Handoff: Aquinas's divisions of his other eleven commentaries
 
-Written 2026-12-06. Branch `claude/charming-pasteur-j0kmh9` (worktree `.claude/worktrees/commentary`); never main. The wider commentary track is `HANDOFF-COMMENTARY.md`. This file covers only the provisional divisions of Int, APo, Phys, Cael, GC, Mete, Sens, Mem, Meta, EN, and Pol. The De anima division is done and lives in `sources/aquinas-da/division/berquist/`.
+Written 2026-12-22. Branch `claude/gifted-hawking-miqo0s`, taken from `claude/charming-pasteur-j0kmh9`; never main, and main is not merged into it. The wider commentary track is `HANDOFF-COMMENTARY.md`. This file covers only the provisional divisions of Int, APo, Phys, Cael, GC, Mete, Sens, Mem, Meta, EN, and Pol. The De anima division is done and lives in `sources/aquinas-da/division/berquist/`. Everything here is in `sources/aquinas-divisions/`, whose README says what each file is.
 
 ## Where it stands
 
-- **Drafts:** all eleven are drafted in `sources/aquinas-divisions/`, which has its own README. There are 9,977 nodes, and `check.py` passes on every work. The drafts page is https://claude.ai/artifact/5KLBDqELVpNqF6ex3VAZy9 (slug `22f3c2a1-15a0-4995-b282-ee7191323ae0`, version `1796540234-67ef`), built by `page.py`.
-- **Grok's reading:** Grok read a sample of 275 parts. 86% passed, and 34 heading changes were applied through `grok/fixes.json`.
-- **Fable's review:** at John's request, Fable read every part. It found 432 findings across 20 sections, in `review/` (README there). Every file passes `review/check.py`. None of it is applied.
-- **Questions for John:** four general questions are on https://claude.ai/artifact/P4zeBpP1d5GjSqMZe2wPV8 (slug `b2b7cdf0-5558-478a-983d-bce9bd028d17`). Its source is `sources/aquinas-divisions/rulings.html`. John said on 12-06: "I'll do tomorrow."
-  1. Listed members that Aquinas divides further.
-  2. Parts Aquinas announces where a continuator finished the work.
-  3. Closing summaries Aquinas doesn't announce.
-  4. Which plan to follow for Metaphysics XI–XII.
-- **Open comment thread (unanswered):** thread `a89239dc` on the drafts page, John's "Enunciation??" on the Int root heading. I offered three choices: "statement" (recommended), "enunciative speech", or keeping "enunciation". 52 of the 192 Int headings use the word.
+- **Nothing is applied.** The eleven outlines are still the drafts: 9,977 parts, `check.py` passes on all eleven, `fixes/applied.json` is empty.
+- **All 432 findings are read against the Latin and sorted** (`fixes/findings.json`, with a reason and the exact steps for each):
+  - 57 are settled by a general question: 40 by question 1, 6 by question 2, 10 by question 3, and 1 by question 4.
+  - 354 are plainly right. In 25 findings I changed the reviewer's fix; these are marked `amended`.
+  - 19 are doubtful. I would accept 16 and reject 3 (`Meta-3#1`, `EN-2#18`, `EN-4#14`).
+  - 2 are wrong (`SensMem-Sens#13`, `Meta-3#13`).
+- **The mechanism for changes of structure is written and tested** (`fixes/structure.py`, `fixes/test_structure.py`).
+- **The exact steps of every answer are written** (`fixes/questions.json`). Every combination of answers was tried with all the findings at once, and every finding alone under each answer. All pass the checks.
+- **The rulings page is up:** https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL (slug `f4892703-0a4d-45cc-b699-94f26d6ece1f`). It has the five questions and 375 cards. The older questions page (slug `b2b7cdf0-5558-478a-983d-bce9bd028d17`) held no answers; it now points to the new one and saves nothing.
+
+## What waits on John
+
+He can answer in the chat ("1A 2B 3A 4B, statement") or on the page. Rulings come only from him.
+
+| Question | Answer | Parts touched |
+|---|---|---|
+| 1. A counted argument Aquinas divides further | A: listed, with its parts beneath (recommended) | 244 |
+| | B: ordinary parts, headed by place and matter | 184 |
+| | C: listed, its parts dropped | 617, of which 431 dropped |
+| 2. Parts announced where another hand finished | A: left out | 0 |
+| | B: shown, pointing to the continuator (recommended) | 23, of which 22 added |
+| | C: shown, marked "not reached by Aquinas" | 23, of which 22 added |
+| 3. A closing summary he does not announce | A: not a part (recommended) | 8 dropped |
+| | B: a part, last of its stretch | 136, of which 135 added |
+| 4. The plan of Metaphysics XI–XII | A: Book XII's plan | 1 |
+| | B: Book XI's plan (recommended; the reviewer leaned to A) | 7 |
+| 5. "Enunciation" in the Peri hermeneias | A: statement (recommended) | 59 |
+| | B: enunciative speech | 51 |
+| | C: enunciation, as drafted | 0 |
+
+Then the 375 cards. The page offers the 354 plainly right ones work by work, singly or all together with one confirmed tap.
 
 ## Next, in order
 
-1. **Read the rulings.** The page writes `rulings/q1` … `rulings/q4` (`{choice, at}`) to its db. Read them with `db_get` on slug `b2b7cdf0…`. Saving is untested: if a doc is missing, ask John whether he tapped, then fix the page. Rulings come only from the page or from his explicit word (memory: rulings-in-artifact-only). Read the open thread for the enunciation answer.
-2. **Apply the four rulings.**
-   - **Q1:** if listed members may have parts, change `check.py`, which now refuses children under an `arg` node. That refusal is why the drafters made counted series into parts, and 34 findings turn on it. Then make the series consistent in every work.
-   - **Q2:** the parts to add, with their Latin cues, are proposed in findings `IntGC-Int#0` and `#1`, `IntGC-GC#0`, `Mete#8`, and `Pol#19` and `#20` (`review/findings.json`, by `n`). The continuators' Latin is in `sources/aquinas-latin/continuations/`. The continuators take up Aquinas's announced parts in his words; the evidence is on the questions page.
-   - **Q3:** about 200 sentences of this kind; about 40 are already parts.
-   - **Q4:** the alternative plan is spelled out in finding `Meta-4#0`.
-3. **Build a page for the 432 findings.** Group the findings the general rulings settle and take them off the page. Then give one card per finding, showing the quoted Latin, the current heading, and the proposed fix, with Accept and Reject. No typing. Ruled cards collapse. Use the format in memory `adjudication-ui-rules`.
-4. **Apply what John accepts.**
-   - `assemble.py` applies only heading changes (`grok/fixes.json`, keeping `en_draft`). Structural changes (new, moved, or re-listed parts) need a mechanism of their own: a checked fixes file that `assemble.py` applies after joining, so the drafts in `out/` stay as the agents wrote them.
-   - Then run `python3 -I assemble.py` (it runs `check.py` and `anchor.py`) and `page.py`, and republish the drafts page.
-   - Before calling the fixes done, give them a cross-family check (Grok or Codex). Fable and the drafters are both Claude models.
+1. **Read the rulings.** `db_list` on slug `f4892703…`, collections `rulings`, `findings`, and `bulk`. Put them in one JSON file as `fixes/take.py` describes, and run it with the date, first without `--write`. For an answer given in the chat, write the entry in `fixes/applied.json` by hand, and say where he gave it.
+2. **Apply:** `python3 -I assemble.py`. It refuses, and writes nothing, if a ruling no longer fits.
+3. **Check and show:** `python3 -I fixes/test_structure.py`, then `python3 -I page.py`, and republish the drafts page (slug `22f3c2a1-15a0-4995-b282-ee7191323ae0`). Its line "Not yet read" will then need changing. John's comment "Enunciation??" there (thread `a89239dc`) is still open; answer it once question 5 is ruled.
+4. **A model of another family must check the applied changes** (Grok or Codex) before they are called done. The drafter, the reviewer, and the sorter of the findings are all Claude models.
+
+## Choices made in the steps, which John has not ruled on
+
+- **Question 1 leaves out three named divisions**, because Aquinas names their members and does not count arguments: the particles of time (Physics IV, lect. 17), the kinds of courage (Ethics III, lect. 16), and the particles of friendship (Ethics VIII, lect. 2). The comets in Meteora I, cap. 11 are left to finding `Mete#5`.
+- **Under every answer to question 1** the probable opinions in Ethics VII are numbered on to the fourth, fifth, and sixth.
+- **Question 2 adds parts no finding mentioned:** four in De caelo, which Peter of Auvergne continued from Book III, chapter 4, and one in the Metaphysics (12.5.1, on Book XIII). Nobody continued that one, so it reads "not reached by Aquinas" under B as well as C.
+- **Question 3, answer A, keeps** the closings he counts in a division, and Metaphysics 1.9.12, which he does not count but divides himself.
+- **Some findings change with an answer** (`when` in `findings.json`). `Phys-1#10` and `Mete#9` fall away under 1A or 1C, and 23 more fall away or shrink under 1C.
+
+## What was tested, and what was not
+
+- The mechanism: 8 good cases applied, 30 bad ones refused, each for the reason expected, with no file written.
+- The rulings page: in the real viewer's code, a tap on an answer and on a card was saved and was there after a reload. The page's own database took a write and gave it back; those test entries are deleted. A tap in the Claude app itself, by John, has not been seen. If he says he tapped and nothing is there, ask what the page showed.
 
 ## Facts worth knowing
 
-- **Missing cues:** `prep.py`'s `.txt` digest cut some cues off. The drafter missed those cues and set `ibi` to null. Only 17 parts have a null `ibi` where the paragraph opens "Deinde cum dicit". Most null cues are first members, which need none.
-- **The De sensu review is lighter:** that reviewer read the dividing paragraphs whole and found the rest by script. The later reviewers were told not to.
-- **The continuators' own parts are not divided:** Cajetan, Peter of Auvergne, and the anonymous authors. Their Latin is in `sources/aquinas-latin/continuations/`.
-- **Bekker references are approximate:** each is the start of the Moerbeke passage that holds the cue. Many APo cues aren't found, because Aquinas quotes a different Latin version.
-- **The Q2 evidence:**
-  - De generatione: the anonymous author opens I.18 with "incipit determinare de quibusdam quae ad haec requiruntur". That answers Aquinas's 1.1.2.
-  - Peri Hermeneias: Cajetan opens II.3 with Aquinas's next announced part, from 2.2.1.
-  - Politics: Peter of Auvergne opens IV.1 and VII.1 as Aquinas's 3.1.1 said.
-
-## Also done in the same session (recorded in HANDOFF-COMMENTARY.md, not this track)
-
-- **Rowan's Metaphysics against the print:** Isidore's Rowan, Books I–V, checked against the 1961 print's OCR. 60 slips were fixed, so `sources/aquinas-meta-rowan/corrections.json` now holds 209 corrections.
-- **Held for John:**
-  - Book III §§420–421 repeat §§410–411.
-  - §274's division and §§749–750 are missing.
-  - 19 places show Isidore's text was revised from the 1961 print. That bears on the rights ruling, which covers only 1961.
-- **The 14 other Metaphysics Latin fixes:** Rowan supports 12, 2 are undecidable, and none is contradicted.
-- **Possible CT slip, unchecked against a print:** De sensu I lect. 2 reads "inferiorem", probably for "interiorem".
-- **Details:** `docs/aquinas-commentary/aquinas-cc-diff-2026-12-05.md`, last section.
-
-## Commands
-
-From `sources/aquinas-divisions/`:
-- `python3 -I prep.py`: rebuilds `in/` (not tracked).
-- `python3 -I assemble.py`: joins the drafts, applies the fixes and Bekker references, and runs the checks.
-- `python3 -I page.py`: rebuilds the page into `page/`, which is not tracked.
-- `python3 -I review/prep.py`, `review/check.py <chunk> <file>`, and `review/summary.py`: the review's tools.
+- **Missing cues:** `prep.py`'s `.txt` digest cut some cues off, so the drafter set `ibi` to null. Most null cues are first members, which need none.
+- **The De sensu review is lighter:** that reviewer read the dividing paragraphs whole and found the rest by script.
+- **The continuators' own parts are not divided.** Their Latin is in `sources/aquinas-latin/continuations/`.
+- **Bekker references are approximate:** each is the start of the Moerbeke passage that holds the cue. Many APo cues are not found, because Aquinas quotes a different Latin version.
 
 ## Standing rules for this track
 
-- Pass `model:` explicitly on every spawn, and run Opus at effort high. At most five agents run at once, and each agent's label names its model.
+- Pass `model:` explicitly on every spawn, at effort high. At most five agents run at once, and each agent's label names its model.
 - Cross-family verification is required.
 - Use the Oxford comma.
-- Follow John's divisio rules in `sources/aquinas-divisions/BRIEF.md`.
+- Follow John's rules in `BRIEF.md`. Findings are applied only as he accepts them.
 - In-copyright English stays in `~/Developer/aquinas-private/`.

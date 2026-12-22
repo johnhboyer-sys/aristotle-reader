@@ -9,7 +9,8 @@ Only what applied.json names is applied, questions first, then findings, each in
 who ruled, when, and where; `by` must be the owner. A finding the owner words differently carries "ops" of its own.
 An answer may change nothing ("2A": left out, as drafted); it is still recorded. A finding may carry "when": the
 steps it takes instead if a question is answered so ({"5A": [...]}, or {"1B+4B": [...]} for both together). An empty
-list there means the finding falls away with that answer.
+list there means the finding falls away with that answer. An answer may carry "when" too, by work: the parts 2B adds to
+the Peri hermeneias are headed with the word question 5 chooses.
 
 A change is a list of steps:
   {"op": "set",  "id", "was": {field: value}, "to": {field: value}}      null in "to" removes the field
@@ -57,12 +58,15 @@ def load(folder=HERE):
             if ref[0] in asked:
                 raise Refused(f'{ref}: question {ref[0]} is already answered {asked[ref[0]]}')
             asked[ref[0]] = ref
-            for work, ops in questions[ref]['ops'].items():
-                out.append((ref, work, ops))
         else:
             f = findings[ref]
             chosen.append((ref, f, e))
     answers = set(asked.values())
+    for ref in asked.values():
+        q = questions[ref]
+        worded = next((q['when'][a] for a in sorted(answers) if a in q.get('when', {})), {})
+        for work, ops in q['ops'].items():
+            out.append((ref, work, worded.get(work, ops)))
     for ref, f, e in chosen:   # after the loop: an answer may stand anywhere in the file
         ops = e.get('ops', f['ops'])
         fits = sorted((k for k in f.get('when', {}) if set(k.split('+')) <= answers), key=lambda k: -k.count('+'))

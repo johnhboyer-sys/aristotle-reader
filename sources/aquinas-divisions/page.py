@@ -3,6 +3,8 @@
 Each node: [depth, heading, range, bekker, broad, listed, latin, cue, paragraph, unsure]. The range runs from the
 lectio where the part's exposition begins to the lectio of the last paragraph before the next part that is not
 inside it ("Book I, lect. 3–5"; Meteora counts chapters; De sensu and De memoria one tractate each).
+A part Aquinas announces and never reaches (`reached`) has no range: the row says who took it up instead.
+main(src, dest) reads and writes other folders, for a trial.
 """
 import json
 from pathlib import Path
@@ -31,28 +33,31 @@ def span(work, a, b):
     return f'{x} – {y}'
 
 
-def main():
-    (HERE / 'page').mkdir(exist_ok=True)
+def main(src=HERE, dest=HERE / 'page'):
+    dest.mkdir(exist_ok=True)
     counts = {}
     for w, _ in WORKS:
-        nodes = json.load(open(HERE / f'{w}.json', encoding='utf-8'))
+        nodes = json.load(open(src / f'{w}.json', encoding='utf-8'))
         paras = json.load(open(HERE / f'in/{w}.json', encoding='utf-8'))
         idx = {p['k']: i for i, p in enumerate(paras)}
         rows = []
         for i, n in enumerate(nodes):
+            if n.get('reached'):
+                rows.append([n['depth'], n['en'], n['reached'], '', int(n['broad']), 0, n['la'], n.get('ibi') or '', n['said'], ''])
+                continue
             end = len(paras) - 1
             for m in nodes[i + 1:]:
-                if m['depth'] <= n['depth']:
+                if m['depth'] <= n['depth'] and not m.get('reached'):
                     end = max(idx[n['first']], idx[m['first']] - 1)
                     break
             rng = span(w, n['lectio'] if n['lectio'] != 'pr' else 'pr', paras[end]['lectio'])
             rows.append([n['depth'], n['en'], rng, n.get('from') or '', int(n['broad']), int(bool(n.get('arg'))),
                          n['la'], n.get('ibi') or '', n['said'], n.get('unsure') or ''])
-        (HERE / f'page/{w}.json').write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        (dest / f'{w}.json').write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         counts[w] = [len(rows), sum(r[4] for r in rows), sum(1 for r in rows if r[9])]
     html = (HERE / 'page-template.html').read_text(encoding='utf-8')
     html = html.replace('/*WORKS*/', json.dumps([[w, t, *counts[w]] for w, t in WORKS], ensure_ascii=False))
-    (HERE / 'page/index.html').write_text(html, encoding='utf-8')
+    (dest / 'index.html').write_text(html, encoding='utf-8')
     print(counts)
 
 

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aquinas's divisions: four questions</title>
+<meta name="claude:search" content="Four questions on the draft outlines of Aquinas's commentaries on Aristotle, each choice drawn as an outline beside the Latin. Kept for reference: the questions are answered on the rulings page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
@@ -51,6 +52,7 @@ button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 <body>
 <main>
 <h1>Aquinas's divisions: four questions</h1>
+<p class="q">These questions are now answered on <a href="https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL" target="_blank" rel="noopener">the rulings page</a>, with a fifth. This page stays only to show the outlines, and saves nothing.</p>
 <div id="qs"></div>
 </main>
 <script>
@@ -185,7 +187,7 @@ function render(){
    <blockquote>${q.latin.map(([k,t])=>`<p><span class="k">${esc(k)}</span><span class="la" lang="la">${esc(t)}</span></p>`).join('')}</blockquote>
    <div class="seg" role="group" aria-label="Options">${q.opts.map(x=>`<button data-q="${q.id}" data-k="${x.k}" aria-pressed="${x.k===cur}">${x.k}. ${esc(x.label)}${ch&&ch.choice===x.k?'<span class="ch">✓</span>':''}</button>`).join('')}</div>
    <p class="say">${fmt(o.say)}</p>${rows(o.rows)}
-   <button class="pick" data-q="${q.id}" data-k="${o.k}" ${db?'':'disabled'}>Choose ${o.k}</button>${db?'':'<p class="err">'+(dbTried?'Choices cannot be saved from this view.':'')+'</p>'}</div></section>`}).join('');
+</div></section>`}).join('');
 }
 document.getElementById('qs').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const q=b.dataset.q;
   if(b.classList.contains('chg')){delete state[q];shown[q]=undefined;render();document.getElementById(q).scrollIntoView({block:'start'});return}

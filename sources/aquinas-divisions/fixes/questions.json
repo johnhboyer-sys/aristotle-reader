@@ -10839,6 +10839,212 @@
      }
     }
    ]
+  },
+  "when": {
+   "5A": {
+    "Int": [
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.1.q2.1",
+       "parent": "2.2.2.2.1.1.2.1.1",
+       "en": "Statements with a finite subject taken universally",
+       "la": "secundo de illis in quibus subiicitur nomen finitum universaliter sumptum",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "similiter autem se habent",
+       "broad": false,
+       "reached": "taken up by Cajetan, Book II, lect. 3"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.1.q2.2",
+       "parent": "2.2.2.2.1.1.2.1.1",
+       "en": "Statements with an infinite subject",
+       "la": "tertio, de illis in quibus subiicitur nomen infinitum",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "aliae autem habent ad id quod est non homo",
+       "broad": false,
+       "reached": "taken up by Cajetan, Book II, lect. 3"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.q2.1",
+       "parent": "2.2.2.2.1.1.2.1",
+       "en": "Statements with other verbs",
+       "la": "secundo de enunciationibus in quibus alia verba ponuntur",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "in his vero in quibus",
+       "broad": false,
+       "reached": "taken up by Cajetan, Book II, lect. 3"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.q2.1",
+       "parent": "2.2.2.2.1.1.2",
+       "en": "Doubts about statements with a finite or infinite predicate",
+       "la": "secundo, manifestat quaedam quae circa eas dubia esse possent",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "quoniam vero contraria est",
+       "broad": false,
+       "reached": "taken up by Cajetan, Book II, lect. 4"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.q2.1",
+       "parent": "2.2.2.2.1",
+       "en": "Addition that takes away the unity of the statement",
+       "la": "secundo, ostendit quid accidat circa enunciationem ex additione tollente unitatem",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "at vero unum de pluribus",
+       "broad": true,
+       "reached": "taken up by Cajetan, Book II, lect. 5"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.q2.1",
+       "parent": "2.2.2.2",
+       "en": "Additions determining the truth or falsity of the composition",
+       "la": "secundo, quid accidat enunciationi ex hoc quod aliquid additur ad determinandum veritatem vel falsitatem compositionis",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "his vero determinatis",
+       "broad": true,
+       "reached": "taken up by Cajetan, Book II, lect. 8"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.q2.2",
+       "parent": "2.2.2.2",
+       "en": "Doubt about the opposition of statements when something is added, and its solution",
+       "la": "tertio, solvit quamdam dubitationem circa oppositiones enunciationum",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "utrum autem contraria est affirmatio",
+       "broad": true,
+       "reached": "taken up by Cajetan, Book II, lect. 13"
+      }
+     }
+    ]
+   },
+   "5B": {
+    "Int": [
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.1.q2.1",
+       "parent": "2.2.2.2.1.1.2.1.1",
+       "en": "Enunciative speeches with a finite subject taken universally",
+       "la": "secundo de illis in quibus subiicitur nomen finitum universaliter sumptum",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "similiter autem se habent",
+       "broad": false,
+       "reached": "taken up by Cajetan, Book II, lect. 3"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.1.q2.2",
+       "parent": "2.2.2.2.1.1.2.1.1",
+       "en": "Enunciative speeches with an infinite subject",
+       "la": "tertio, de illis in quibus subiicitur nomen infinitum",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "aliae autem habent ad id quod est non homo",
+       "broad": false,
+       "reached": "taken up by Cajetan, Book II, lect. 3"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.q2.1",
+       "parent": "2.2.2.2.1.1.2.1",
+       "en": "Enunciative speeches with other verbs",
+       "la": "secundo de enunciationibus in quibus alia verba ponuntur",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "in his vero in quibus",
+       "broad": false,
+       "reached": "taken up by Cajetan, Book II, lect. 3"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.q2.1",
+       "parent": "2.2.2.2.1.1.2",
+       "en": "Doubts about enunciative speeches with a finite or infinite predicate",
+       "la": "secundo, manifestat quaedam quae circa eas dubia esse possent",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "quoniam vero contraria est",
+       "broad": false,
+       "reached": "taken up by Cajetan, Book II, lect. 4"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.q2.1",
+       "parent": "2.2.2.2.1",
+       "en": "Addition that takes away the unity of enunciative speech",
+       "la": "secundo, ostendit quid accidat circa enunciationem ex additione tollente unitatem",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "at vero unum de pluribus",
+       "broad": true,
+       "reached": "taken up by Cajetan, Book II, lect. 5"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.q2.1",
+       "parent": "2.2.2.2",
+       "en": "Additions determining the truth or falsity of the composition",
+       "la": "secundo, quid accidat enunciationi ex hoc quod aliquid additur ad determinandum veritatem vel falsitatem compositionis",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "his vero determinatis",
+       "broad": true,
+       "reached": "taken up by Cajetan, Book II, lect. 8"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.q2.2",
+       "parent": "2.2.2.2",
+       "en": "Doubt about the opposition of enunciative speeches when something is added, and its solution",
+       "la": "tertio, solvit quamdam dubitationem circa oppositiones enunciationum",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "utrum autem contraria est affirmatio",
+       "broad": true,
+       "reached": "taken up by Cajetan, Book II, lect. 13"
+      }
+     }
+    ]
+   }
   }
  },
  "2C": {
@@ -11175,6 +11381,212 @@
      }
     }
    ]
+  },
+  "when": {
+   "5A": {
+    "Int": [
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.1.q2.1",
+       "parent": "2.2.2.2.1.1.2.1.1",
+       "en": "Statements with a finite subject taken universally",
+       "la": "secundo de illis in quibus subiicitur nomen finitum universaliter sumptum",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "similiter autem se habent",
+       "broad": false,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.1.q2.2",
+       "parent": "2.2.2.2.1.1.2.1.1",
+       "en": "Statements with an infinite subject",
+       "la": "tertio, de illis in quibus subiicitur nomen infinitum",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "aliae autem habent ad id quod est non homo",
+       "broad": false,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.q2.1",
+       "parent": "2.2.2.2.1.1.2.1",
+       "en": "Statements with other verbs",
+       "la": "secundo de enunciationibus in quibus alia verba ponuntur",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "in his vero in quibus",
+       "broad": false,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.q2.1",
+       "parent": "2.2.2.2.1.1.2",
+       "en": "Doubts about statements with a finite or infinite predicate",
+       "la": "secundo, manifestat quaedam quae circa eas dubia esse possent",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "quoniam vero contraria est",
+       "broad": false,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.q2.1",
+       "parent": "2.2.2.2.1",
+       "en": "Addition that takes away the unity of the statement",
+       "la": "secundo, ostendit quid accidat circa enunciationem ex additione tollente unitatem",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "at vero unum de pluribus",
+       "broad": true,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.q2.1",
+       "parent": "2.2.2.2",
+       "en": "Additions determining the truth or falsity of the composition",
+       "la": "secundo, quid accidat enunciationi ex hoc quod aliquid additur ad determinandum veritatem vel falsitatem compositionis",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "his vero determinatis",
+       "broad": true,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.q2.2",
+       "parent": "2.2.2.2",
+       "en": "Doubt about the opposition of statements when something is added, and its solution",
+       "la": "tertio, solvit quamdam dubitationem circa oppositiones enunciationum",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "utrum autem contraria est affirmatio",
+       "broad": true,
+       "reached": "not reached by Aquinas"
+      }
+     }
+    ]
+   },
+   "5B": {
+    "Int": [
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.1.q2.1",
+       "parent": "2.2.2.2.1.1.2.1.1",
+       "en": "Enunciative speeches with a finite subject taken universally",
+       "la": "secundo de illis in quibus subiicitur nomen finitum universaliter sumptum",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "similiter autem se habent",
+       "broad": false,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.1.q2.2",
+       "parent": "2.2.2.2.1.1.2.1.1",
+       "en": "Enunciative speeches with an infinite subject",
+       "la": "tertio, de illis in quibus subiicitur nomen infinitum",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "aliae autem habent ad id quod est non homo",
+       "broad": false,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.1.q2.1",
+       "parent": "2.2.2.2.1.1.2.1",
+       "en": "Enunciative speeches with other verbs",
+       "la": "secundo de enunciationibus in quibus alia verba ponuntur",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "in his vero in quibus",
+       "broad": false,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.1.2.q2.1",
+       "parent": "2.2.2.2.1.1.2",
+       "en": "Doubts about enunciative speeches with a finite or infinite predicate",
+       "la": "secundo, manifestat quaedam quae circa eas dubia esse possent",
+       "said": "2.2.1",
+       "first": null,
+       "ibi": "quoniam vero contraria est",
+       "broad": false,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.1.q2.1",
+       "parent": "2.2.2.2.1",
+       "en": "Addition that takes away the unity of enunciative speech",
+       "la": "secundo, ostendit quid accidat circa enunciationem ex additione tollente unitatem",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "at vero unum de pluribus",
+       "broad": true,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.q2.1",
+       "parent": "2.2.2.2",
+       "en": "Additions determining the truth or falsity of the composition",
+       "la": "secundo, quid accidat enunciationi ex hoc quod aliquid additur ad determinandum veritatem vel falsitatem compositionis",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "his vero determinatis",
+       "broad": true,
+       "reached": "not reached by Aquinas"
+      }
+     },
+     {
+      "op": "add",
+      "node": {
+       "id": "2.2.2.2.q2.2",
+       "parent": "2.2.2.2",
+       "en": "Doubt about the opposition of enunciative speeches when something is added, and its solution",
+       "la": "tertio, solvit quamdam dubitationem circa oppositiones enunciationum",
+       "said": "2.1.1",
+       "first": null,
+       "ibi": "utrum autem contraria est affirmatio",
+       "broad": true,
+       "reached": "not reached by Aquinas"
+      }
+     }
+    ]
+   }
   }
  },
  "3A": {
