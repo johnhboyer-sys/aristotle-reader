@@ -34,7 +34,7 @@ HYPHEN = set('''sense-organ starting-point self-nutrition sense-organs well-bein
 self-moving self-movement self-maintenance non-sanguineous sense-perception starting-points pre-eminently Animal-itself
 counter-movement re-enter broad-bosomed self-nutritive self-same self-generation ill-endowed well-endowed water-animals
 land-animals over-brilliant over-loud over-bright non-liquid pre-existent air-envelope signet-ring the-acting and-being
-acted-upon wrongness-rightness sense-illusion non-existence co-presence two-ness writing-tablet quasi-unity not-white half-lines
+acted-upon sense-illusion non-existence co-presence two-ness writing-tablet quasi-unity not-white half-lines
 quasi-affirmation so-called last-mentioned not-working not-good soul-substance form-and and-matter'''.split())
 def tidy(s):
     """Smith as the reader prints him: one space between words, curly quotation marks, a dash where the site has -."""
@@ -121,6 +121,11 @@ def own_lines(b, l):
     if (b, l) == LECT[0]: lo = 0
     return [LINES[i] for i in range(lo, hi)]
 
+OPEN = '(‘[“'
+def back(T, i):
+    """a line of the English begins with the bracket or quotation mark that opens its first words"""
+    while i and T[i - 1] in OPEN: i -= 1
+    return i
 def smith_offsets(b, l, pl):
     """key -> offset in Smith's text of the book, for the lines the lecture places."""
     out, prev = {}, -1; mk = MARKS[b]; T = SMITH[b]; own = own_lines(b, l); rows = pl['smith']
@@ -135,7 +140,7 @@ def smith_offsets(b, l, pl):
         i = T.find(anchor, lo); need(i >= 0 and i < lo + 3000, f'smith {key}: «{anchor}» not found after the line before')
         j = T.find(anchor, i + 1); need(not (0 <= j < i + 400), f'smith {key}: «{anchor}» comes twice close together; give more words')
         need(i == 0 or not (T[i - 1].isalnum() and T[i].isalnum()), f'smith {key}: «{anchor}» begins inside a word')
-        out[key] = prev = i
+        out[key] = prev = back(T, i)
     nxt = None
     for k in reversed([r[0] for r in rows]):   # a line with no English of its own starts where the next one does
         if out[k] is None: need(nxt is not None, f'smith {k}: the last line needs words'); out[k] = nxt
@@ -409,7 +414,7 @@ def build(b, l, pl=None):
     def piece(i):
         k = LINES[i]['key']; s = full[k]; j = i + 1
         if j < len(LINES) and LINES[j]['b'] == b and LINES[j]['key'] in full: e = full[LINES[j]['key']]
-        elif j < len(LINES) and LINES[j]['b'] == b: need(pl.get('smith_end'), f'{b}-{l}: smith_end wanted, where the next lecture’s first line begins in Smith'); e = SMITH[b].index(pl['smith_end'], s)
+        elif j < len(LINES) and LINES[j]['b'] == b: need(pl.get('smith_end'), f'{b}-{l}: smith_end wanted, where the next lecture’s first line begins in Smith'); e = back(SMITH[b], SMITH[b].index(pl['smith_end'], s))
         else: e = len(SMITH[b])
         return SMITH[b][s:e]
     lines = [{'loc': LINES[i]['loc'], **({'sub': LINES[i]['sub']} if LINES[i]['sub'] else {}), 'gr': LINES[i]['gr'], 'en': piece(i)} for i in range(lo, hi + 1)]
@@ -428,6 +433,8 @@ def build(b, l, pl=None):
                 if sm['at'] not in en:
                     w = sm['at'].split(' '); sm['at'] = next((' '.join(w[:n]) for n in range(len(w), 0, -1) if en.rstrip().endswith(' '.join(w[:n]))), '')
                     need(sm['at'] and en.count(sm['at']) == 1, f"{x.get('id', 'tail')}: its English cannot be found in {sm['loc']}: {en}")
+                j = en.index(sm['at'])
+                if j and en[j - 1] in OPEN: sm['at'] = en[j - 1] + sm['at']   # a bracket or quotation mark goes with the words it opens
         for k in x.get('kids', []): clip(k)
     clip(div)
     if tail: clip(tail)
