@@ -3,49 +3,79 @@
 <head>
 <meta charset="utf-8">
 <title>6. Red or black</title>
-<meta name="claude:search" content="One design question about colour in a commentary reader: headings and Greek lemmata red, black, or only the lemmata red. Three pictures, A, B and C, each with a button that saves the choice. A plain decision page or poll.">
+<meta name="claude:search" content="One design question about colour in a commentary reader: headings and Greek lemmata red, black, or only the lemmata red. Whole screens for A, B and C, on a desktop and a phone, light and dark, which enlarge at a tap; buttons save the choice. A plain decision page or poll.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Sofia+Sans:wght@500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#161614);--ink:light-dark(#141412,#ecebe5);--soft:light-dark(#5d5c57,#a9a79f);--line:light-dark(#c9c7bf,#46443e);--red:light-dark(#b1261c,#ef7a6c)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161614);--ink:light-dark(#141412,#ecebe5);--line:light-dark(#b9b7af,#55534c);--red:light-dark(#b1261c,#ef7a6c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Literata,Georgia,serif;overflow-x:clip}
-main{max-width:1180px;margin:auto;padding:24px 18px 56px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Literata,Georgia,serif}
+main{max-width:1500px;margin:auto;padding:24px 18px 30px}
 h1{font:700 32px/1.1 "Sofia Sans",system-ui,sans-serif;margin:0 0 10px}
 p{margin:0 0 12px;max-width:62ch}
-.rec{font-weight:600;margin-bottom:0}
-#o{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:start;margin:22px 0 26px}
-.h{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:10px}
-h2{font:700 19px/1.25 "Sofia Sans",system-ui,sans-serif;margin:0}
-button{font:600 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:48px;min-width:116px;padding:0 16px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);cursor:pointer}
+.rec{font-weight:600;margin:28px 0 0}
+h2{font:700 21px/1.25 "Sofia Sans",system-ui,sans-serif;margin:30px 0 10px}
+.g{display:grid;align-items:end;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.g.p{gap:10px;max-width:1290px}
+figure{margin:0}
+figcaption{font:600 16px/1.25 "Sofia Sans",system-ui,sans-serif;margin:0 0 6px}
+button{font:600 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:48px;padding:0 14px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 button:disabled{cursor:default;opacity:1}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
-img{display:block;width:100%;max-width:390px;height:auto;border:1px solid var(--line)}
-blockquote{margin:0 0 12px;padding:12px 0;border-block:1px solid var(--line);max-width:62ch}
-.o p{margin:0}
-#s{font:600 17px/1.35 "Sofia Sans",system-ui,sans-serif;margin:14px 0 0;min-height:24px}
+.z{display:block;width:100%;min-height:0;padding:0;border:1px solid var(--line);background:none;cursor:zoom-in}
+.z img{display:block;width:100%;height:auto}
+.t{display:flex;margin-top:14px}.t button+button{border-left:0}
+.c{position:sticky;bottom:0;background:var(--bg);border-top:1.5px solid var(--ink);padding:10px 18px max(10px,env(safe-area-inset-bottom,0px))}
+.c>div{max-width:560px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.c button{padding:0 4px}
+#s{font:600 16px/1.3 "Sofia Sans",system-ui,sans-serif;margin:8px auto 0;max-width:560px}#s:empty{display:none}
 #s.bad{color:var(--red)}
-@media(max-width:760px){#o{grid-template-columns:minmax(0,1fr)}}
+dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}
+.b{display:flex;gap:8px;align-items:center;padding:8px 12px;border-bottom:1.5px solid var(--ink)}
+.b button{min-width:48px}.b #x{margin-left:auto}
+#w{font:600 16px/1.25 "Sofia Sans",system-ui,sans-serif;margin:0 0 0 4px}
+#v{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+#v div{display:grid;margin:auto}#v img{grid-area:1/1;display:block;width:100%;height:auto;visibility:hidden}#v img.on{visibility:visible}
+@media(max-width:760px){.g.d{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <main>
 <h1>6. Red or black</h1>
 <p>Should Aquinas’s headings and the Greek lemmata be red or black?</p>
-<div id="o">
-<section class="o"><div class="h"><h2>A. Both red</h2><button type="button" id="cA" data-k="A" data-l="Both red" aria-pressed="false">Choose A</button></div><img src="a.jpg" alt="A: Both red"></section>
-<section class="o"><div class="h"><h2>B. Both black</h2><button type="button" id="cB" data-k="B" data-l="Both black" aria-pressed="false">Choose B</button></div><img src="b.jpg" alt="B: Both black"></section>
-<section class="o"><div class="h"><h2>C. Only the lemmata red</h2><button type="button" id="cC" data-k="C" data-l="Only the lemmata red" aria-pressed="false">Choose C</button></div><img src="c.jpg" alt="C: Only the lemmata red"></section>
-</div>
-<p class="rec">I recommend B: in the reader you kept red for the chapter numerals and the column label.</p>
-<p id="s" role="status"></p>
+<p>Tap a picture to enlarge it. There, the letters change it in place.</p>
+<div class="t" role="group" aria-label="Pictures of the page"><button type="button" id="tl" data-t="l" aria-pressed="true">Light page</button><button type="button" id="td" data-t="k" aria-pressed="false">Dark page</button></div>
+<div id="o"><h2>Desktop: Aquinas</h2><div class="g d"><figure><figcaption>A. Both red</figcaption><button type="button" class="z" data-w="aq" data-v="d" data-l="A" aria-label="Enlarge A, Desktop: Aquinas"><img src="aqa-dl.webp" width="1440" height="900" alt="Desktop: Aquinas, A: Both red"></button></figure><figure><figcaption>B. Both black</figcaption><button type="button" class="z" data-w="aq" data-v="d" data-l="B" aria-label="Enlarge B, Desktop: Aquinas"><img src="aqb-dl.webp" width="1440" height="900" alt="Desktop: Aquinas, B: Both black"></button></figure><figure><figcaption>C. Only the lemmata red</figcaption><button type="button" class="z" data-w="aq" data-v="d" data-l="C" aria-label="Enlarge C, Desktop: Aquinas"><img src="aqc-dl.webp" width="1440" height="900" alt="Desktop: Aquinas, C: Only the lemmata red"></button></figure></div><h2>Desktop: Philoponus</h2><div class="g d"><figure><figcaption>A. Both red</figcaption><button type="button" class="z" data-w="ph" data-v="d" data-l="A" aria-label="Enlarge A, Desktop: Philoponus"><img src="pha-dl.webp" width="1440" height="900" alt="Desktop: Philoponus, A: Both red"></button></figure><figure><figcaption>B. Both black</figcaption><button type="button" class="z" data-w="ph" data-v="d" data-l="B" aria-label="Enlarge B, Desktop: Philoponus"><img src="phb-dl.webp" width="1440" height="900" alt="Desktop: Philoponus, B: Both black"></button></figure><figure><figcaption>C. Only the lemmata red</figcaption><button type="button" class="z" data-w="ph" data-v="d" data-l="C" aria-label="Enlarge C, Desktop: Philoponus"><img src="phc-dl.webp" width="1440" height="900" alt="Desktop: Philoponus, C: Only the lemmata red"></button></figure></div><h2>Phone: Aquinas</h2><div class="g p"><figure><figcaption>A. Both red</figcaption><button type="button" class="z" data-w="aq" data-v="p" data-l="A" aria-label="Enlarge A, Phone: Aquinas"><img src="aqa-pl.webp" width="390" height="844" alt="Phone: Aquinas, A: Both red"></button></figure><figure><figcaption>B. Both black</figcaption><button type="button" class="z" data-w="aq" data-v="p" data-l="B" aria-label="Enlarge B, Phone: Aquinas"><img src="aqb-pl.webp" width="390" height="844" alt="Phone: Aquinas, B: Both black"></button></figure><figure><figcaption>C. Only the lemmata red</figcaption><button type="button" class="z" data-w="aq" data-v="p" data-l="C" aria-label="Enlarge C, Phone: Aquinas"><img src="aqc-pl.webp" width="390" height="844" alt="Phone: Aquinas, C: Only the lemmata red"></button></figure></div><h2>Phone: Philoponus</h2><div class="g p"><figure><figcaption>A. Both red</figcaption><button type="button" class="z" data-w="ph" data-v="p" data-l="A" aria-label="Enlarge A, Phone: Philoponus"><img src="pha-pl.webp" width="390" height="844" alt="Phone: Philoponus, A: Both red"></button></figure><figure><figcaption>B. Both black</figcaption><button type="button" class="z" data-w="ph" data-v="p" data-l="B" aria-label="Enlarge B, Phone: Philoponus"><img src="phb-pl.webp" width="390" height="844" alt="Phone: Philoponus, B: Both black"></button></figure><figure><figcaption>C. Only the lemmata red</figcaption><button type="button" class="z" data-w="ph" data-v="p" data-l="C" aria-label="Enlarge C, Phone: Philoponus"><img src="phc-pl.webp" width="390" height="844" alt="Phone: Philoponus, C: Only the lemmata red"></button></figure></div></div>
+<p class="rec">I recommend B: red would then mark only line numbers and your place in the contents.</p>
 </main>
+<div class="c"><div><button type="button" id="cA" data-k="A" aria-pressed="false">Choose A</button><button type="button" id="cB" data-k="B" aria-pressed="false">Choose B</button><button type="button" id="cC" data-k="C" aria-pressed="false">Choose C</button></div><p id="s" role="status"></p></div>
+<dialog id="big" aria-label="Enlarged picture"><div class="b"><span id="ls" role="group" aria-label="Option"></span><p id="w"></p><button type="button" id="x">Close</button></div><div id="v" tabindex="0"><div></div></div></dialog>
 <script>
 {
+// pictures: <who><letter>-<d desktop | p phone><l light | k dark>.webp
+const NAMES = {"A": "Both red", "B": "Both black", "C": "Only the lemmata red"}, KS = Object.keys(NAMES), $ = i => document.getElementById(i), zs = [...document.querySelectorAll('.z')];
+let tone = 'l', cur = null;
+const src = (z, k) => `${z.dataset.w}${k.toLowerCase()}-${z.dataset.v}${tone}.webp`;
+const paint = () => { for (const z of zs) z.firstElementChild.src = src(z, z.dataset.l); for (const b of [$('tl'), $('td')]) b.setAttribute('aria-pressed', b.dataset.t === tone); };
+for (const b of [$('tl'), $('td')]) b.addEventListener('click', () => { tone = b.dataset.t; paint(); });
+$('ls').innerHTML = KS.map(k => `<button type="button" data-z="${k}">${k}</button>`).join(' ');
+const at = k => { cur = k; $('w').textContent = NAMES[k]; for (const i of $('v').querySelectorAll('img')) i.classList.toggle('on', i.dataset.k === k); for (const b of $('ls').children) b.setAttribute('aria-pressed', b.dataset.z === k); };
+for (const z of zs) z.addEventListener('click', () => {
+  const box = $('v').firstElementChild, desk = z.dataset.v === 'd';
+  box.innerHTML = KS.map(k => `<img data-k="${k}" src="${src(z, k)}" alt="${k}: ${NAMES[k]}">`).join('');
+  at(z.dataset.l); $('big').showModal(); document.documentElement.style.overflow = 'hidden';
+  const W = $('v').clientWidth, H = $('v').clientHeight, w = desk ? Math.max(W, H * 1.6, 1150) : Math.min(W, 460);
+  box.style.width = w + 'px'; $('v').scrollTop = 0; $('v').scrollLeft = desk && w > W ? w * .205 : 0;
+});
+$('ls').addEventListener('click', e => { const b = e.target.closest('button'); if (b) at(b.dataset.z); });
+$('x').addEventListener('click', () => $('big').close());
+$('big').addEventListener('close', () => { document.documentElement.style.overflow = ''; });
+
 // The answer is one document, answer/choice: {question, choice, label, savedAt}.
-const Q = "6", s = document.getElementById('s'), bs = [...document.querySelectorAll('button')];
+const Q = "6", s = $('s'), bs = [...document.querySelectorAll('.c button')];
 let saved = null, busy = false;
 const say = (t, bad) => { s.textContent = t; s.classList.toggle('bad', !!bad); };
 function draw(now){
@@ -55,16 +85,15 @@ function draw(now){
     b.setAttribute('aria-pressed', on); b.disabled = !!now;
   }
 }
+const done = () => say('Your answer is saved: ' + saved + ', ' + NAMES[saved].toLowerCase() + '.');
 const late = new Promise(r => setTimeout(r, 20000, 'late'));
 const dbp = (async () => { try { return window.claude ? await claude.use('db') : null; } catch (e) { return null; } })();
-const cannot = 'This view can’t save. Please answer in chat.';
 dbp.then(db => {
-  if (!db) return say(cannot, true);
+  if (!db) return say('This view can’t save. Please answer in chat.', true);
   db.doc('answer/choice').onSnapshot(n => {
     if (busy || n.metadata.hasPendingWrites) return;
     const d = n.exists ? n.data() : null;
-    saved = d && bs.some(b => b.dataset.k === d.choice) ? d.choice : null;
-    draw(); if (saved) say('Your answer is saved: ' + saved + '. Tap another to change it.');
+    saved = d && NAMES[d.choice] ? d.choice : null; draw(); if (saved) done();
   }, () => { if (!busy) say('This page lost its connection. Reload it, or answer in chat.', true); });
 });
 for (const b of bs) b.addEventListener('click', async () => {
@@ -73,10 +102,9 @@ for (const b of bs) b.addEventListener('click', async () => {
   try {
     const db = await Promise.race([dbp, late]);
     if (!db || db === 'late') throw 0;
-    const w = db.doc('answer/choice').set({ question: Q, choice: k, label: b.dataset.l, savedAt: new Date().toISOString() });
-    const r = await Promise.race([w.then(() => 'ok'), new Promise(r => setTimeout(r, 20000, 'slow'))]);
-    if (r !== 'ok') throw 0;
-    saved = k; say('Your answer is saved: ' + k + '. Tap another to change it.');
+    const w = db.doc('answer/choice').set({ question: Q, choice: k, label: NAMES[k], savedAt: new Date().toISOString() });
+    if (await Promise.race([w.then(() => 'ok'), new Promise(r => setTimeout(r, 20000, 'slow'))]) !== 'ok') throw 0;
+    saved = k; done();
   } catch (e) { say('Not saved. Try again, or answer in chat.', true); }
   busy = false; draw(); b.focus({ preventScroll: true });
 });
