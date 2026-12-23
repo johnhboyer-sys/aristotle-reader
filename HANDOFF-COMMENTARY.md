@@ -37,7 +37,7 @@ Pictures and recommendations are on the rulings page. Rulings 1, 2 and 6 overlap
 3. **Red**: headings and lemmata red, as now, or black. I recommend black, by his rule of 12 November for the reader.
 4. **The lecture's heading** in the site's Oswald. I recommend yes.
 5. **The unused draft English of Aquinas** in D's data. I recommend deleting it.
-6. **The way in from the reader**: the word "Commentary" by a chapter's lines, or dots by the lines. I recommend the word.
+6. **The way in from the reader**: the word "Commentary" by a chapter's lines, or dots by the lines. I recommend the word. On 2026-12-23 John leaned to it, with one change: a tap opens a drawer to pick the commentator, not one commentary directly. Not yet a ruling; the views session is redrawing it for him to confirm (plan §3).
 7. **Lect. 1's headings.** D has those of 1 December ("Making the hearer well disposed"); the division of Book I he read later has others ("Dignity and usefulness of the science of the soul"). I recommend one division everywhere, the later.
 
 Also: which commentators come out first (I suggest Aquinas alone), and where readers report a mistake in an AI translation.
