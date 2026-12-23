@@ -56,6 +56,10 @@ D itself still shows the state before these rulings; the build follows the plan,
 
 Later: where readers report a mistake in an AI translation.
 
+**To revisit after the build**
+
+- **Seventeen passages of the De anima with no part of their own** (page 12, 2026-12-23, by voice, for now): they stay inside the part before them, with no new headings. "Let's go with A for now ... just put a note in the repo to revisit this later." To be asked again once the Aquinas pages are built and John has read through them. The list, and what to settle then: `sources/aquinas-da/division/berquist/REVISIT-seventeen-passages.md`, branch `claude/nice-cerf-75dwsl`, commit ec55cd7db9.
+
 With the books in hand: Foster–Humphries n. 5, "about things"; the web copy's slips in lect. 1, n. 4, 7, 11–15; Simplicius CAG XI p. 14, πρὸς πρὸς ὀρεκτόν; Rowan against the 1961 print (other track).
 
 His threads still open on the older artifact, for him to close: bc1f633d (settled by quotation option G), 9322ac92 (by the pinned head), e96cecae (done), 00a926ef and 7e2efd77 (about B).
