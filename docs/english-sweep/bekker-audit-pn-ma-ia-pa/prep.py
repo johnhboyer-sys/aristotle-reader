@@ -75,6 +75,7 @@ for wk, b in WORKS:
                 END = E; _FR.clear()
                 q0 = _orig(F, tokw, wline, toks, ln, prv); CTX[(id(W), ln)] = (F, tokw, wline, toks, prv); q1 = _p2(F, tokw, wline, toks, ln, prv)
                 if q0 and q1:
+                    row['before_r7'] = place_r6(dict(bekker=ln, work=wk, label=wk, win=win, old=q0['pos'], new=q1['pos'], cur=None, flag=q1.get('flag') or [], first=int(m[1]) == 1 or ln in tops)) if not suf else row['before_r7']
                     row['rules' + suf], row['by' + suf] = place(dict(bekker=ln, work=wk, label=wk, win=win, old=q0['pos'], new=q1['pos'], cur=None, flag=q1.get('flag') or [], first=int(m[1]) == 1 or ln in tops)); row['links'] = q0['pos']
             # how many words (postpositives left out) of the line close the sentence before it: R5's one-or-two and three-or-four
             END = END_ALL; ch5 = closing_chunk(dict(bekker=ln, work=wk, win=win)); row['closing'] = sum(1 for g, w in ch5 if norm(w) not in POST) if ch5 else 0

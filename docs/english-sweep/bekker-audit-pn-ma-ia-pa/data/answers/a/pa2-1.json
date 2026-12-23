@@ -1,0 +1,1176 @@
+[
+ {
+  "n": "646a8",
+  "i": 0,
+  "w": "THE nature and the number",
+  "rule": "R1",
+  "why": "opens the sentence and chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646a10",
+  "i": 36,
+  "w": "what are the causes",
+  "rule": "R1",
+  "why": "δι' ἃς αἰτίας = what are the causes; \"We have now to inquire\" is the next line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646a15",
+  "i": 107,
+  "w": "nor indeed out of",
+  "rule": "R7",
+  "why": "after λέγειν (\"to say\") the words finish the earlier ἐκ τῶν δυνάμεων; own καὶ τούτων οὐκ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646a20",
+  "i": 166,
+  "w": "such properties of matter",
+  "rule": "R1",
+  "why": "τὰ τοιαῦτα πάθη τῶν σωμάτων; five words, so R5 does not apply",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646a25",
+  "i": 223,
+  "w": "the order of actual",
+  "rule": "R1",
+  "why": "ἐπὶ τῆς γενέσεως = the order of actual development; \"Now\" is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646a30",
+  "i": 317,
+  "w": "it is included in",
+  "rule": "R7",
+  "why": "\"induction required to show this\" is mostly the line before's; own ἀλλὰ καὶ κατὰ τὸν λόγον follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646a35",
+  "i": 395,
+  "w": "underlying material In order",
+  "rule": "R1",
+  "why": "ὑποκειμένης ὕλης = underlying material; ἐκ τῆς is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646b1",
+  "i": 409,
+  "w": "necessarily be anterior to",
+  "rule": "R3",
+  "why": "397 + round(7/21 x 36); ἀναγκαῖον = necessarily",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646b5",
+  "i": 472,
+  "w": "and the same is",
+  "rule": "R6",
+  "why": "δέ = and, opening the clause that holds τοῦτο συμβέβηκε",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646b10",
+  "i": 536,
+  "w": "generation or development often",
+  "rule": "R1",
+  "why": "τελειοῦσθαι τὰς γενέσεις; γενέσεις = generation or development is the earliest",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646b15",
+  "i": 605,
+  "w": "But inasmuch as there",
+  "rule": "R6",
+  "why": "δέ = But and ὑπαρχουσῶν = inasmuch as there is open the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646b20",
+  "i": 666,
+  "w": "Such properties then are",
+  "rule": "R6",
+  "why": "the clause opens with this line's τὰς δυνάμεις τὰς τοιαύτας before κατὰ μέρος διείληφε",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646b25",
+  "i": 724,
+  "w": "simple prehension For this",
+  "rule": "R1",
+  "why": "λαβεῖν = simple prehension",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646b30",
+  "i": 799,
+  "w": "these mutual relations could",
+  "rule": "R1",
+  "why": "οὕτω πρὸς ἄλληλα ἔχοντα = these mutual relations",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "646b35",
+  "i": 879,
+  "w": "For these causes then",
+  "rule": "R7",
+  "why": "the line's sentence is fused with the one before (homogeneous out of heterogeneous); its own words begin again at Διὰ μὲν οὖν",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "647a1",
+  "i": 881,
+  "w": "causes then some parts",
+  "rule": "R3",
+  "why": "879 + round(3/22 x 18)",
+  "free": false,
+  "objection": {
+   "i": 880,
+   "w": "these causes then some",
+   "why": "the line opens ταύτας τὰς αἰτίας; R3's word splits the phrase"
+  }
+ },
+ {
+  "n": "647a5",
+  "i": 916,
+  "w": "before said heterogeneous and",
+  "rule": "R1",
+  "why": "εἶπον πρότερον = before said; ὥσπερ is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647a10",
+  "i": 1014,
+  "w": "Thus it is that",
+  "rule": "R1",
+  "why": "διὰ τοῦτο = Thus it is that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647a15",
+  "i": 1074,
+  "w": "as might reasonably be",
+  "rule": "R1",
+  "why": "εὐλόγως = as might reasonably be expected",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647a20",
+  "i": 1145,
+  "w": "the sense-organs the most",
+  "rule": "R4",
+  "why": "flesh and its analogue come after the rest; 1133 + round(5/14 x 33)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647a25",
+  "i": 1209,
+  "w": "faculty the motor faculty",
+  "rule": "R2",
+  "why": "δυνάμεως = faculty, finishing the sensory faculty",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647a30",
+  "i": 1284,
+  "w": "heterogeneous parts For this",
+  "rule": "R2",
+  "why": "ἀνομοιομερῶν = heterogeneous parts",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647a35",
+  "i": 1365,
+  "w": "which are indeed formed",
+  "rule": "R6",
+  "why": "ἕκαστον has no English of its own; the clause is ἐκ τῆς αὐτῆς ὕλης συνεστᾶσιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647b1",
+  "i": 1377,
+  "w": "all these viscera have",
+  "rule": "R3",
+  "why": "1376 + round(1/16 x 18)",
+  "free": false,
+  "objection": {
+   "i": 1376,
+   "w": "For all these viscera",
+   "why": "γάρ opens the line, so the sentence start is the cleaner place"
+  }
+ },
+ {
+  "n": "647b5",
+  "i": 1428,
+  "w": "the very starting-point of",
+  "rule": "R1",
+  "why": "φλεβῶν ἀρχή = the very starting-point of the vessels",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647b10",
+  "i": 0,
+  "w": "Of the homogeneous parts",
+  "rule": "R1",
+  "why": "opens the sentence and chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647b15",
+  "i": 63,
+  "w": "some animals only having",
+  "rule": "R7",
+  "why": "\"the parts enumerated are not to be found in all animals\" is just over half the line before's; ἀλλ' ἔνια follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647b20",
+  "i": 151,
+  "w": "in no sense has",
+  "rule": "R1",
+  "why": "οὐδαμῶς = in no sense",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647b25",
+  "i": 225,
+  "w": "either essential elements in",
+  "rule": "R1",
+  "why": "μὲν εἰς τὴν οὐσίαν = either essential elements",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647b30",
+  "i": 309,
+  "w": "which are intended in",
+  "rule": "R6",
+  "why": "βελτίονος ἕνεκέν εἰσιν = which are intended to render them more serviceable",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "647b35",
+  "i": 396,
+  "w": "and dealing with classes",
+  "rule": "R7",
+  "why": "after ταύταις ταῖς διαφοραῖς the words are the line before's (upper and lower halves); Καὶ ὅλως follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648a1",
+  "i": 399,
+  "w": "classes one section of",
+  "rule": "R3",
+  "why": "396 + round(2/18 x 24)",
+  "free": false,
+  "objection": {
+   "i": 400,
+   "w": "one section of animals",
+   "why": "τὰ μὲν ἔναιμα begins here; \"classes\" ends the phrase for Καὶ ὅλως"
+  }
+ },
+ {
+  "n": "648a5",
+  "i": 459,
+  "w": "distinction exists also in",
+  "rule": "R1",
+  "why": "διαφοράν = distinction; Τὴν αὐτήν is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648a10",
+  "i": 524,
+  "w": "For such are suited",
+  "rule": "R6",
+  "why": "γάρ = For, and τὰ τοιαῦτα ἔχει opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648a15",
+  "i": 579,
+  "w": "such variations as occur",
+  "rule": "R1",
+  "why": "ἔχειν τὴν διαφοράν = such variations as occur",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648a20",
+  "i": 684,
+  "w": "must of necessity have",
+  "rule": "R1",
+  "why": "ἀναγκαῖον ἔχειν = must of necessity have",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648a25",
+  "i": 742,
+  "w": "animals or what parts",
+  "rule": "R1",
+  "why": "τῶν ζῴων ἢ τῶν μορίων; only ψυχρά (\"cold\") comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648a30",
+  "i": 806,
+  "w": "and that it is",
+  "rule": "R7",
+  "why": "\"some others declare that women are hotter than men\" is mostly the line before's; ὡς διὰ τὴν θερμότητα follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648a35",
+  "i": 863,
+  "w": "which of all things",
+  "rule": "R1",
+  "why": "the line's sentence is made a relative clause before the end of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648b1",
+  "i": 901,
+  "w": "several senses so that",
+  "rule": "R3",
+  "why": "886 + round(9/10 x 17)",
+  "free": false,
+  "objection": {
+   "i": 903,
+   "w": "so that different statements",
+   "why": "R3's word is the line before's πολλαχῶς; ἕκαστος γάρ begins here"
+  }
+ },
+ {
+  "n": "648b5",
+  "i": 965,
+  "w": "and that they are",
+  "rule": "R7",
+  "why": "after φανερόν (\"manifest\") come the line before's life and death; ἔτι δ' ὕπνου follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648b10",
+  "i": 1021,
+  "w": "hot and cold solid",
+  "rule": "R1",
+  "why": "θερμὸν καὶ ψυχρόν = hot and cold; nothing of the line follows the earlier words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648b15",
+  "i": 1122,
+  "w": "when touched and especially",
+  "rule": "R2",
+  "why": "ἐν τῷ θιγγάνειν = when touched",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648b20",
+  "i": 1205,
+  "w": "of two bodies that",
+  "rule": "R1",
+  "why": "δυοῖν = of two bodies",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648b25",
+  "i": 1284,
+  "w": "Now it is impossible",
+  "rule": "R4",
+  "why": "τούτους τοὺς τρόπους comes last; fraction 0/9 gives the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648b30",
+  "i": 1346,
+  "w": "For in fact fire",
+  "rule": "R1",
+  "why": "οὐ γάρ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "648b35",
+  "i": 1410,
+  "w": "than water but when",
+  "rule": "R2",
+  "why": "ὕδατος = than water",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649a1",
+  "i": 1447,
+  "w": "belongs to the bodies",
+  "rule": "R3",
+  "why": "1424 + round(12/24 x 45), 22.5 taken up",
+  "free": false,
+  "objection": {
+   "i": 1443,
+   "w": "while in others it",
+   "why": "τὰ δ' οἰκείαν begins here; R3's word is inside its clause"
+  }
+ },
+ {
+  "n": "649a5",
+  "i": 1518,
+  "w": "musicians are hotter than",
+  "rule": "R1",
+  "why": "μουσικὸν εἶναι θερμότερον = musicians are hotter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649a10",
+  "i": 1570,
+  "w": "with boiling water-while the",
+  "rule": "R2",
+  "why": "ὕδατος τοῦ ζέοντος = with boiling water",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649a15",
+  "i": 1649,
+  "w": "the actual substratum may",
+  "rule": "R1",
+  "why": "ποτε τυγχάνει ὂν τὸ ὑποκείμενον = the actual substratum",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649a20",
+  "i": 1726,
+  "w": "There is no knowing",
+  "rule": "R5",
+  "why": "one word, ἐστιν, closes the sentence and the line before's English stands between; Τάχα δέ = There is no knowing",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649a25",
+  "i": 1795,
+  "w": "cinders for example and",
+  "rule": "R7",
+  "why": "after σχεδόν (\"nearly\") come the line before's \"all possess some heat\"; οἷον κονία follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649a30",
+  "i": 1852,
+  "w": "Now such things as",
+  "rule": "R1",
+  "why": "Ὅσα μὲν οὖν = Now such things as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649a35",
+  "i": 1949,
+  "w": "seeing that the terms",
+  "rule": "R6",
+  "why": "ἐπειδή = seeing that opens the clause that holds τί θερμόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649b1",
+  "i": 1965,
+  "w": "one substance can be",
+  "rule": "R3",
+  "why": "1946 + round(10/55 x 104)",
+  "free": false,
+  "objection": {
+   "i": 1962,
+   "w": "and that no one",
+   "why": "οὐ τὸν αὐτὸν τρόπον begins here; R3's word splits \"no one substance\""
+  }
+ },
+ {
+  "n": "649b5",
+  "i": 2037,
+  "w": "while that other is",
+  "rule": "R1",
+  "why": "τοδὶ δέ = while that other",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649b9",
+  "i": 0,
+  "w": "In natural sequence we",
+  "rule": "R1",
+  "why": "opens the sentence and chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649b10",
+  "i": 12,
+  "w": "These terms are used",
+  "rule": "R5",
+  "why": "two words close the sentence, absorbed in \"In natural sequence\"; Λέγεται δὲ ταῦτα follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649b15",
+  "i": 75,
+  "w": "and accidentally fluid but",
+  "rule": "R1",
+  "why": "καὶ κατὰ συμβεβηκός = and accidentally",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649b20",
+  "i": 160,
+  "w": "strictly and absolutely applicable",
+  "rule": "R1",
+  "why": "τὸ κυρίως καὶ ἁπλῶς = strictly and absolutely",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649b25",
+  "i": 250,
+  "w": "in a certain sense",
+  "rule": "R1",
+  "why": "ὡς θερμόν ἐστιν = in a certain sense is hot",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649b30",
+  "i": 356,
+  "w": "while others are hot",
+  "rule": "R7",
+  "why": "after \"become perceptibly cold\" come the line before's coagulate and separated; τὰ δὲ θερμά follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "649b35",
+  "i": 425,
+  "w": "In what sense then",
+  "rule": "R7",
+  "why": "after \"We must attribute... possession\" the words are mostly the line before's; Πῶς μὲν οὖν follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650a1",
+  "i": 430,
+  "w": "blood is hot and",
+  "rule": "R3",
+  "why": "425 + round(3/18 x 27), 4.5 taken up",
+  "free": false,
+  "objection": {
+   "i": 429,
+   "w": "the blood is hot",
+   "why": "R3's word splits \"the blood\""
+  }
+ },
+ {
+  "n": "650a5",
+  "i": 486,
+  "w": "it follows that all",
+  "rule": "R7",
+  "why": "\"that these are concocted and changed\" is the line before's and just over half; τὰ ζῷα πάντα follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650a10",
+  "i": 561,
+  "w": "in such animals at",
+  "rule": "R7",
+  "why": "after \"the parts inside the mouth\" comes the line before's πρώτη λειτουργία; ὅσων follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650a15",
+  "i": 631,
+  "w": "is a channel for",
+  "rule": "R4",
+  "why": "τὸ στόμα comes after channel and unconcocted food; 627 + round(3/55 x 80)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650a20",
+  "i": 707,
+  "w": "For plants get their",
+  "rule": "R5",
+  "why": "one word, φύσεως, closes the sentence; Τὰ μὲν γὰρ φυτά = For plants",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650a25",
+  "i": 783,
+  "w": "They must therefore have",
+  "rule": "R7",
+  "why": "after \"a stomachal sac\" comes the line before's οἷον γῆν ἐν αὑτοῖς; the roots comparison follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650a30",
+  "i": 859,
+  "w": "throughout the whole extent",
+  "rule": "R1",
+  "why": "διὰ τοῦ μεσεντερίου παράπαν = throughout the whole extent of the mesentery",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650a35",
+  "i": 938,
+  "w": "in such animals as",
+  "rule": "R1",
+  "why": "ζῴοις τοῖς ἐναίμοις = in such animals as have it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650b1",
+  "i": 981,
+  "w": "why it becomes healthy",
+  "rule": "R3",
+  "why": "960 + round(11/20 x 39)",
+  "free": false,
+  "objection": {
+   "i": 979,
+   "w": "and also why it",
+   "why": "καὶ χρηστῆς μὲν οὔσης ὑγιεινόν begins at \"and also why\""
+  }
+ },
+ {
+  "n": "650b5",
+  "i": 1044,
+  "w": "one of the excretions",
+  "rule": "R2",
+  "why": "περιττωμάτων οὐδέν = one of the excretions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650b10",
+  "i": 1107,
+  "w": "will find a more",
+  "rule": "R7",
+  "why": "ὅλως = whole, then the line before's περὶ τροφῆς; the line's own οἰκειότερον follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650b14",
+  "i": 0,
+  "w": "What are called fibres",
+  "rule": "R1",
+  "why": "opens the sentence and chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650b15",
+  "i": 16,
+  "w": "There are none for",
+  "rule": "R1",
+  "why": "(οὐκ) ἔχει, οἷον = There are none, for instance",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650b20",
+  "i": 103,
+  "w": "This is due not",
+  "rule": "R6",
+  "why": "the clause is οὐ διὰ τὴν ψυχρότητα = This is due not to the coldness",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650b25",
+  "i": 161,
+  "w": "than some among the",
+  "rule": "R1",
+  "why": "ἐνίων ἐναίμων = than some; τὴν ψυχήν is absorbed in \"intelligent\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650b30",
+  "i": 240,
+  "w": "This also explains why",
+  "rule": "R7",
+  "why": "ἐστιν = is, then the line before's \"congealed by cold\"; Διὸ καί follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "650b35",
+  "i": 305,
+  "w": "of passion For anger",
+  "rule": "R2",
+  "why": "τὸν θυμόν = of passion",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651a1",
+  "i": 334,
+  "w": "are turned into so",
+  "rule": "R3",
+  "why": "327 + round(4/19 x 31); ὥστε γίνονται begins here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651a5",
+  "i": 394,
+  "w": "these fibres that is",
+  "rule": "R1",
+  "why": "τούτων τῶν ἰνῶν = these fibres; \"If\" is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651a10",
+  "i": 480,
+  "w": "the residue is dried",
+  "rule": "R6",
+  "why": "the clause is this line's πήγνυται ξηραινόμενον; \"and\" is the line before's καί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651a15",
+  "i": 559,
+  "w": "the ultimate nutriment It",
+  "rule": "R2",
+  "why": "ἡ ἐσχάτη τροφή = the ultimate nutriment",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651a20",
+  "i": 0,
+  "w": "The differences between lard",
+  "rule": "R1",
+  "why": "opens the sentence and chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651a25",
+  "i": 65,
+  "w": "is due to a",
+  "rule": "R1",
+  "why": "κοινὸν ἐστιν = is due to a combination",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651a30",
+  "i": 127,
+  "w": "and is chiefly composed",
+  "rule": "R2",
+  "why": "τὸ δὲ πολὺ γῆς = and is chiefly composed of earth",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651a35",
+  "i": 239,
+  "w": "and this not being",
+  "rule": "R1",
+  "why": "ἥ = and this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651b1",
+  "i": 276,
+  "w": "are no hindrance to",
+  "rule": "R3",
+  "why": "256 + round(16/31 x 38)",
+  "free": false,
+  "objection": {
+   "i": 274,
+   "w": "while they are no",
+   "why": "the clause for ἐμποδίζει begins here; R3's word falls inside it"
+  }
+ },
+ {
+  "n": "651b5",
+  "i": 325,
+  "w": "of the substance analogous",
+  "rule": "R1",
+  "why": "ἀνάλογον = of the substance analogous",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651b10",
+  "i": 396,
+  "w": "and when there is",
+  "rule": "R7",
+  "why": "after \"so much of their blood\" come the line before's fat and ὀλίγαιμα; τὰ δ' ὀλίγαιμα follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651b15",
+  "i": 470,
+  "w": "is used up in",
+  "rule": "R1",
+  "why": "τοῦτ' ἀναλίσκεται = is used up; \"that part\" goes with ὅ of the lines before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651b20",
+  "i": 27,
+  "w": "The marrow also is",
+  "rule": "R1",
+  "why": "the line opens the Greek chapter; the English before it ends the last chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651b25",
+  "i": 104,
+  "w": "and ripens into maturity",
+  "rule": "R1",
+  "why": "καὶ πεττομένων = and ripens into maturity",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651b30",
+  "i": 196,
+  "w": "then the marrow also",
+  "rule": "R7",
+  "why": "\"the blood is converted... into suet, not lard\" is mostly the line before's; τούτοις δέ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "651b35",
+  "i": 284,
+  "w": "But were the spinal",
+  "rule": "R6",
+  "why": "δέ = But opens the clause of ὤν = were",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a1",
+  "i": 346,
+  "w": "lion For in this",
+  "rule": "R3",
+  "why": "318 + round(19/20 x 29); λέοντος = lion",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a5",
+  "i": 403,
+  "w": "marrow for the substance",
+  "rule": "R7",
+  "why": "only \"also\" stands before the line before's ἀναγκαῖον ἐνίοις ὑπάρχειν; μυελόν = marrow follows it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a10",
+  "i": 454,
+  "w": "is suet or lard",
+  "rule": "R2",
+  "why": "στέαρ καὶ πιμελή ἐστιν = is suet or lard",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a15",
+  "i": 554,
+  "w": "and secondly the only",
+  "rule": "R1",
+  "why": "καὶ κοίλη ἄκανθα μόνον = and secondly the only hollow fish-spine",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a20",
+  "i": 649,
+  "w": "Such then are the",
+  "rule": "R1",
+  "why": "(Διὰ) τί μὲν οὖν = Such then are the reasons",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a24",
+  "i": 0,
+  "w": "From the marrow we",
+  "rule": "R1",
+  "why": "opens the sentence and chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a25",
+  "i": 12,
+  "w": "For there are many",
+  "rule": "R6",
+  "why": "γάρ = For opens the clause of δοκεῖ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a30",
+  "i": 95,
+  "w": "Indeed this is the",
+  "rule": "R7",
+  "why": "πῖον = fat, then the line before's λιπαρότης; Διὸ καί follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652a35",
+  "i": 179,
+  "w": "to the touch and",
+  "rule": "R1",
+  "why": "κατὰ τὴν θίξιν = to the touch",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652b1",
+  "i": 215,
+  "w": "proper substance This brain",
+  "rule": "R3",
+  "why": "161 + round(29/30 x 56)",
+  "free": false,
+  "objection": {
+   "i": 217,
+   "w": "This brain is not",
+   "why": "R3's word is in the line before's parenthesis; Ἔστι δ' οὔτε begins here"
+  }
+ },
+ {
+  "n": "652b5",
+  "i": 276,
+  "w": "when it is touched",
+  "rule": "R1",
+  "why": "θιγγανόμενος = when it is touched, the earliest of the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652b10",
+  "i": 355,
+  "w": "The reason for this",
+  "rule": "R1",
+  "why": "αἴτιον = The reason",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652b15",
+  "i": 440,
+  "w": "is wrought by the",
+  "rule": "R2",
+  "why": "περαίνεται = is wrought",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652b20",
+  "i": 506,
+  "w": "as a counterpoise to",
+  "rule": "R1",
+  "why": "πρός = as a counterpoise to",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652b25",
+  "i": 562,
+  "w": "as the Poulp by",
+  "rule": "R2",
+  "why": "οἷον ὁ πολύπους = as the Poulp",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652b30",
+  "i": 632,
+  "w": "in the membrane which",
+  "rule": "R7",
+  "why": "φλέβες = branches, then the lines before down to τελευτῶσιν = end; εἰς τὴν μήνιγγα follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "652b35",
+  "i": 692,
+  "w": "whenever the parts about",
+  "rule": "R1",
+  "why": "ὅσοις ἂν ᾖ = whenever",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a1",
+  "i": 715,
+  "w": "its refuse portion is",
+  "rule": "R3",
+  "why": "706 + round(7/22 x 27); τὸ περίττωμα = its refuse portion",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a5",
+  "i": 760,
+  "w": "the earth and is",
+  "rule": "R7",
+  "why": "ἀτμίδος = vapour, then the line before's \"steams up from\"; γῆς = the earth follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a10",
+  "i": 823,
+  "w": "to say to them",
+  "rule": "R2",
+  "why": "εἰπεῖν περὶ αὐτῶν = to say to them",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a15",
+  "i": 885,
+  "w": "and causes the heat",
+  "rule": "R1",
+  "why": "καὶ ποιεῖ τὸ θερμόν = and causes the heat",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a20",
+  "i": 952,
+  "w": "on Sensation and on",
+  "rule": "R1",
+  "why": "περὶ αἰσθήσεως = on Sensation",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a25",
+  "i": 1011,
+  "w": "For these also are",
+  "rule": "R7",
+  "why": "καρπῶν = fruits, then the line before's \"are boiled\"; the line's own clause stands in the next sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a30",
+  "i": 1075,
+  "w": "hotter and richer in",
+  "rule": "R2",
+  "why": "θερμότατον καὶ ἐναιμότατον = hotter and richer in blood",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653a35",
+  "i": 1159,
+  "w": "bone which some call",
+  "rule": "R1",
+  "why": "ὀστοῦν = bone; \"the cranial\" is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653b1",
+  "i": 1208,
+  "w": "and the male more",
+  "rule": "R3",
+  "why": "1196 + round(8/28 x 41); καὶ τὸ ἄρρεν = and the male",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653b5",
+  "i": 1275,
+  "w": "will cause disease madness",
+  "rule": "R1",
+  "why": "παρανοίας ποιεῖν: ποιεῖν = will cause is the earliest",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653b10",
+  "i": 1330,
+  "w": "have now nearly all",
+  "rule": "R1",
+  "why": "εἴρηται = have been considered",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "653b15",
+  "i": 1411,
+  "w": "Then will be the",
+  "rule": "R7",
+  "why": "λόγους = discussed, then the line before's θεωρίαν τῆς τροφῆς; τίσι τε τῶν ζῴων follows",
+  "free": false,
+  "objection": null
+ }
+]
