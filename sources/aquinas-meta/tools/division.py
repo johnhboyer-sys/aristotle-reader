@@ -1,6 +1,7 @@
 """Ties the placement to the draft division, and to nothing else: the one file here that a ruling on the division changes.
 
-  python3 -I division.py        (AQM_SITE and AQM_DIV set) writes placement/division-starts.json and prints what does not fit
+  python3 -I division.py          (AQM_SITE and AQM_DIV set) writes placement/division-starts.json and prints what does not fit
+  python3 -I division.py --notes  also writes placement/DIVISION.md from tools/division_notes.md
 
 For every part of the draft (Meta.json, branch claude/gifted-hawking-miqo0s, read and not changed): the Greek line and words where it
 begins, the paragraph and words of Aquinas that open it, and how sure that is. When a part is renamed, moved, or dropped, or its number
@@ -36,3 +37,10 @@ if __name__ == '__main__':
     print('a part begins before its parent:', *early, sep='\n  '); print('a part begins before the part before it:', *order, sep='\n  ')
     far = [m for m in moved if m[1] in P.IDX and abs(P.IDX[m[1]] - P.IDX[m[2]]) > 1]
     print(f'the draft’s rough place is another line: {len(moved)}, more than one line off: {len(far)}; by how it was found:', {h: sum(m[3] == h for m in far) for h in sorted({m[3] for m in far})})
+    if '--notes' in sys.argv:
+        cue = [m for m in far if m[3] == 'cue']; n = sum(not s['ids'] for b, l in P.LECT for s in P.placement(b, l)['starts'])
+        s = open(os.path.dirname(os.path.abspath(__file__)) + '/division_notes.md', encoding='utf-8').read()
+        put = {'COUNTS': f"The draft has {len(DIV)} parts. {len(at)} are placed, each once; the other {len(missing)} are the whole and the prooemium, which have no text of Aristotle. No part begins before its parent, and {len(order)} begins before the part ahead of it: VII.2, where the Latin has 1029b1–2 before 1029b3–12 and this Greek text has them after.",
+               'OPEN': str(n), 'CUE': str(sum(d['from_how'] == 'cue' for d in DIV)), 'CUEFAR': str(len(cue)), 'TABLE': '\n'.join(f"| `{m[0]}` ({m[4]}) | {m[5]} | {m[1]} | {m[2]} | n. {at[m[0]]['pointer'][0]} «{at[m[0]]['pointer'][1]}» |" for m in cue)}
+        for k, v in put.items(): s = s.replace('{' + k + '}', v)
+        open(P.PLACE + '/DIVISION.md', 'w', encoding='utf-8').write(s)
