@@ -23,13 +23,19 @@ h2{font:700 20px/1.2 "Sofia Sans",system-ui,sans-serif;margin:0}
 h2 b{color:var(--red);margin-right:4px}
 .opt>p{color:var(--mid)}
 .opt .dk{display:none}
+.on{font-weight:700;margin:14px 0 6px}
+.on span{display:block;font-weight:500;color:var(--mid)}
 figure{margin:12px 0 0}
 figcaption{font-weight:600;margin:22px 0 8px}
-img{display:block;width:100%;max-width:var(--w);aspect-ratio:var(--p);border:1px solid var(--edge);background:var(--bg)}
+img{display:block;width:100%;max-width:var(--w);aspect-ratio:var(--r);border:1px solid var(--edge);background:var(--bg)}
 .rec{margin-top:24px;font-size:18px;font-weight:600;max-width:44em}
 .bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--on);padding:8px 16px 10px;z-index:2}
 .row{display:flex;gap:8px;max-width:1208px;margin:0 auto}
 button{font:700 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:50px;border:1px solid #6d6b64;border-radius:0;background:none;color:var(--off);cursor:pointer;padding:0 8px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.big{display:block;width:100%;min-height:0;padding:0;border:0;cursor:zoom-in}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--bg);overflow:auto;overscroll-behavior:contain}
+dialog img{width:var(--w);max-width:none;border:0}
+#shut{position:fixed;right:12px;bottom:16px;padding:0 20px;background:#1d1c1a;color:#f1f0eb}
 .row [data-t]{width:54px;flex:none;position:relative}
 [data-t][aria-pressed=true]{background:var(--on);color:#141413;border-color:var(--on)}
 [data-t].kept::after{content:"";position:absolute;left:50%;bottom:6px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#ff5a4d}
@@ -42,8 +48,9 @@ button{font:700 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:50px;border:
 @media (min-width:900px){
   main{padding-top:30px}
   h1{font-size:38px}
-  img{max-width:none;aspect-ratio:var(--d)}
-  .opt .ph{display:none}.opt .dk{display:inline}
+  .vd img{max-width:none}
+  .vp,.on{display:none}.opt .dk{display:block}
+  .big{cursor:default}
 }
 </style>
 </head>
@@ -57,6 +64,7 @@ button{font:700 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:50px;border:
 <p class="rec">{{REC}}</p>
 </main>
 <div class="bar"><div class="row"><div role="group" aria-label="Show" style="display:flex;gap:8px;flex:none">{{TABS}}</div><button id="go">Choose A</button></div><p id="say" role="status"></p></div>
+<dialog id="zoom" aria-label="Laptop picture"><img id="zi" alt=""><button id="shut">Close</button></dialog>
 <script>
 {
 const NAMES = {{NAMES}}, root = document.documentElement, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -65,7 +73,7 @@ let view = 'A', kept = null, busy = false, fault = '';
 const wide = matchMedia('(min-width:900px)'), night = matchMedia('(prefers-color-scheme:dark)');
 function pics(){
   const m = root.dataset.theme || (night.matches ? 'dark' : 'light'); if (root.dataset.mode !== m) root.dataset.mode = m;
-  $$('img').forEach(i => { const s = `${i.dataset.f}-${wide.matches ? 'd' : 'p'}-${m}.webp`; if (i.getAttribute('src') !== s) i.src = s; });
+  $$('img[data-f]').forEach(i => { if (wide.matches && i.dataset.v === 'p') return; const s = `${i.dataset.f}-${i.dataset.v}-${m}.webp`; if (i.getAttribute('src') !== s) i.src = s; });
 }
 function draw(){
   $$('.opt').forEach(o => o.hidden = o.dataset.k !== view);
@@ -88,11 +96,15 @@ async function save(){
   busy = false; draw();
 }
 document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
-  if (b.dataset.t) { view = b.dataset.t; fault = ''; draw(); } else save(); });
-wide.addEventListener('change', pics); night.addEventListener('change', pics);
+  if (b.dataset.t) { view = b.dataset.t; fault = ''; draw(); } else if (b.id === 'go') save();
+  else if (b.id === 'shut') $('#zoom').close(); else if (!wide.matches) enlarge(b.firstElementChild); });
+/* the laptop picture at the size it has on a laptop, to move about in */
+function enlarge(i){ const z = $('#zi'), d = $('#zoom'); z.src = i.src; z.alt = i.alt; z.style.cssText = i.style.cssText; d.showModal(); d.scrollTo(0, 0); }
+const keys = () => $$('.big').forEach(b => b.tabIndex = wide.matches ? -1 : 0);
+wide.addEventListener('change', () => { const d = $('#zoom'); if (wide.matches && d.open) d.close(); keys(); pics(); }); night.addEventListener('change', pics);
 new MutationObserver(pics).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
 const hot = window.claude && claude.hot; if (hot) { hot.snapshot && hot.snapshot(() => ({ view })); hot.ready && hot.ready(d => { if (d && NAMES[d.view]) { view = d.view; draw(); } }); }
-pics(); draw();
+keys(); pics(); draw();
 }
 </script>
 </body>

@@ -74,8 +74,9 @@ for f in sys.stdin.read().split():
   const tpl = fs.readFileSync(path.join(__dirname, 'page.html'), 'utf8');
   for (const q of Q) { const dir = path.join(OUT, 'q' + q.n), at = (i, k, d) => size[path.join(dir, `${L[i].toLowerCase()}${k + 1}-${d}-light`)];
     const figs = q.o.map(([name, what, fs1], i) => `<section class="opt" data-k="${L[i]}"${i ? ' hidden' : ''} aria-labelledby="h${L[i]}">
-<h2 id="h${L[i]}"><b>${L[i]}</b> ${esc(name)}</h2><p>${Array.isArray(what) ? `<span class="ph">${esc(what[0])}</span><span class="dk">${esc(what[1])}</span>` : esc(what)}</p>
-${fs1.map(([cap], k) => { const p = at(i, k, 'p'), d = at(i, k, 'd'); return `<figure>${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}<img data-f="${L[i].toLowerCase()}${k + 1}" alt="${esc(name + ': ' + (cap || [].concat(what)[0])).replace(/"/g, '&quot;')}" style="--p:${p.join('/')};--d:${d.join('/')};--w:${p[0]}px"></figure>`; }).join('\n')}
+<h2 id="h${L[i]}"><b>${L[i]}</b> ${esc(name)}</h2><p${Array.isArray(what) ? ' class="dk"' : ''}>${esc([].concat(what).at(-1))}</p>
+${fs1.map(([cap], k) => { const p = at(i, k, 'p'), d = at(i, k, 'd'); return `<figure>${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}${['p', 'd'].map(v => { const lap = v === 'd', z = lap ? d : p, own = Array.isArray(what) && !k ? `<span>${esc(what[+lap])}</span>` : '', alt = esc(`${name}: ${cap || [].concat(what).at(lap ? -1 : 0)}`).replace(/"/g, '&quot;'), im = `<img data-f="${L[i].toLowerCase()}${k + 1}" data-v="${v}" alt="${alt}${lap ? ', laptop' : ', phone'}" style="--r:${z.join('/')};--w:${z[0]}px">`;
+      return `<div class="v${v}"><p class="on">${lap ? 'Laptop' : 'Phone'}${own}</p>${lap ? `<button class="big" aria-label="Enlarge: ${alt}">${im}</button>` : im}</div>`; }).join('')}</figure>`; }).join('\n')}
 </section>`).join('\n');
     const T = `${q.n}. ${q.t}`;
     fs.writeFileSync(path.join(dir, 'index.html'), tpl.replaceAll('{{T}}', esc(T)).replaceAll('{{Q}}', esc(q.q)).replace('{{REC}}', esc(q.rec)).replace('{{FIGS}}', figs)

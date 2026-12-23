@@ -15,6 +15,8 @@ Opens on the picks: the chapter link, one at a time, headings by face, all five 
 ## Rulings
 
 - Depth (John, 2026-12-23): "indent works best for rail, not so well for the main reader. There, use formatting to help distinguish levels." The indent that stopped at the sixth level and the rail with path marks are gone. Phones keep their path marks. On which formatting he chose B, Typeface, on page 2 (bold, then italic, then sans), and said: "I went with B but let's have it be elegant. The opening looked like a pileup." How an opening is set is question 2b.
+- Way in from the reader (John, 2026-12-23): A, the "Commentary" link that opens a list of commentators, on phone and laptop. "For 1, the new a looks good." On the laptop: "Yeah but it might need to change once we add more commentators." So the list must be able to grow, and he expects to look at it again; the row of names along the top of the commentary page has the same limit. Open: what the link does where a chapter has only Aquinas.
+- Contents list (John, 2026-12-23, on the book view's question 3): "For 3, a". The open lecture shows all its parts. The pictures for question 4 already do.
 - The other choices are being put to him one at a time.
 
 ## What is real and what is missing
@@ -47,7 +49,9 @@ John, 2026-12-23: "For each, I need a single artifact." Each open question has i
 | 4 | Neighbouring lectures in the rail | https://claude.ai/artifact/QdzA8D5EK5nFU3Txkic8cT |
 | 5 | Comparing commentators | https://claude.ai/artifact/MbuG8U8Y2eVwDiXPr59cAY |
 
-`questions/build.cjs OUT` takes the pictures from `app.html` (serve `docs/mockups` on port 8811 first) and writes the pages; `questions/check.cjs OUT` checks them. A saved choice is the document `answers/choice` in the page's own database. On 1, John, 2026-12-23: "I incline toward A but it should not dump you directly on themistius. It should bring up the drawer so user can pick commentator." A leaning, not yet a ruling. A tap on "Commentary" now opens the panel that the red numbers open, with one row for each commentator who has something on the chapter; the commentary opens after a pick. Drawn for the page only: in `app.html` the link still goes to the chapter page.
+`questions/build.cjs OUT` takes the pictures from `app.html` (serve `docs/mockups` on port 8811 first) and writes the pages; `questions/check.cjs OUT` checks them. A saved choice is the document `answers/choice` in the page's own database. On a phone, pages 2b, 4 and 5 show the laptop picture under the phone one, and a tap enlarges it.
+
+On 1, John first said: "I incline toward A but it should not dump you directly on themistius. It should bring up the drawer so user can pick commentator." A tap on "Commentary" now opens the panel that the red numbers open, with one row for each commentator who has something on the chapter; the commentary opens after a pick. Drawn for the page only: in `app.html` the link still goes to the chapter page.
 
 Question 2b is drawn by `questions/opening.cjs` over `app.html`, for its pictures only; `questions/opening-check.cjs` checks that every heading keeps its words, marks, range and typeface (`--prove` breaks a copy first). The most headings that open on one line in a lecture is seven, twice: 412a6 (Book II, lecture 1) and 429a10 (Book III, lecture 7). Next come 419b4 with six, and 405b31 and 424b22 with five. The part that names the whole lecture is not counted, since it stands under the lecture's number. For the picture of 429a10 the Greek and Wallace were cut where the first two parts begin; that cut is not in `data/`.
 
