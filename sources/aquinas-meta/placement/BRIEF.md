@@ -34,6 +34,8 @@ One row for every Greek line in the worksheet's section 1 (but see the note ther
 
 - Judge phrase by phrase from the Greek. The site's own marks in [[ ]] are loose, often several lines out; never lean on them.
 - Break where a phrase or clause of the English begins, never in the middle of one ("on both | accounts"). When a clause opens with its first one or two words at the end of a line, it goes with the next line. When it opens with three words or more on a line, start it on that line, and break it again at the best phrase for the next line. A tail of one or two words at the start of a line stays with the line before.
+- The count in that rule is of Greek words, even where one Greek word becomes a long English phrase.
+- Ross's own number or letter, "(1)", "(a)", and an opening bracket or quotation mark go with the words that follow them, so a piece, and a `ross_at`, begins with the number. A joining word ("and", "but", "that", "for") goes with the clause it opens.
 - Where Ross turns the order round, his order stays: put each break at the best place and say so (medium or low, with the reason).
 - A line whose Greek has no English of its own gets `"="` for its words and a reason. Use it rarely.
 - The words must be enough to be found once: if validate says they come twice, give more. No [[ ]] marks in them; copy hyphens and quotation marks as the worksheet prints them.
