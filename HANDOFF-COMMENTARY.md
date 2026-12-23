@@ -36,10 +36,7 @@ Since 2026-12-23 each question has a page of its own (John: "For each, I need a 
 
 - **Depth in the contents** (2026-12-23): every level indented. "indent works best for rail, not so well for the main reader. There, use formatting to help distinguish levels."
 - **2. Levels in the text, on the laptop** (2026-12-23): by typeface, B on the views session's page: bold, then italic, then sans, three levels to each, all flush left, with only the heading's own mark before it and not the whole path. "I went with B but let's have it be elegant. The opening looked like a pileup." The sizes are in that session's `app.css`, `[data-depth=face]`. **How stacked headings are set** (six stand before 419b4) waits for its page 2b. The phone keeps the whole path before each heading.
-
-**Leaning, to be confirmed**
-
-- **6. The way in from the reader**: the word "Commentary" by a chapter's lines, and a tap opens a drawer to pick the commentator, not one commentary directly (plan §3). The views session has the page.
+- **6. The way in from the reader** (2026-12-23): the word "Commentary" by the chapter number, opening a drawer to pick a commentator (a small box under the link on a laptop), not one commentary directly. "Yeah but it might need to change once we add more commentators": the list must be able to grow, and he looks at it again then (plan §3).
 
 **Open**
 
@@ -48,6 +45,7 @@ Since 2026-12-23 each question has a page of its own (John: "For each, I need a 
 - **4 (page 7). The lecture's heading** in the site's Oswald. I recommend yes. https://claude.ai/artifact/8cTtPf97ZyLeSQto3fcdXX
 - **5 (page 8). The unused draft English of Aquinas** in D's data. I recommend deleting it. https://claude.ai/artifact/G5u55Nyw78T3dkCnanX3Cd
 - **7 (page 9). Lect. 1's headings.** D has those of 1 December ("Making the hearer well disposed"); the division of Book I he read later has others ("Dignity and usefulness of the science of the soul"). I recommend one division everywhere, the later. https://claude.ai/artifact/K5ZXYdovQRBFAD69WLbYRW
+- **The link where a chapter has only Aquinas**: straight to him, or the drawer with one name (plan §3). No page; asked in the coordinating chat.
 - **(page 10). What comes out first**: Aquinas alone, or with the Greek commentators. I recommend Aquinas alone. https://claude.ai/artifact/7Fe6YxxJSLsUzgVqJpNJk9
 
 Later: where readers report a mistake in an AI translation.

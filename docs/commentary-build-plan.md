@@ -117,9 +117,11 @@ The texts session's `aquinas_lecture.py` writes D's own shape (`commentary-B-L.j
 - In a page: `#n-443` for a paragraph, `#402a4` for a line, the form the reader already uses. The page keeps the hash in step with scrolling by `replaceState`, as `Reader.svelte` does.
 - Settings are not in the address: languages, layout and Levels are saved as the reader saves its own.
 
-**In.** `[John]` picks one of two pictures (rulings page, no. 6): the word "Commentary" beside a chapter's lines in the reader, or a dot by each line that has commentary. I recommend the word. It is one link a chapter, it says what it is, and it works on a phone. The work's page gets a "Commentary" section in the place where the Categories lists the Isagoge.
+**In (ruled, John, 2026-12-23).** The word "Commentary" by the chapter number, one link a chapter. It opens a drawer to pick a commentator and does not go straight to one: from the bottom on a phone, a small box under the link on a laptop. It lists the commentators who have something on that chapter, and each name opens what he says on the chapter's first line. Drawn on the views session's page 1: https://claude.ai/artifact/F81PjNbr9bgWN7guCAQMH3. The work's page gets a "Commentary" section in the place where the Categories lists the Isagoge.
 
-**Pending (John, 2026-12-23, leaning, not yet a ruling):** "For 1, I incline toward A but it should not dump you directly on themistius. It should bring up the drawer so user can pick commentator." So the word "Commentary" opens a drawer listing the commentators on that chapter, and each entry opens that commentator's lecture or note on the chapter's first line. The views session is redrawing it for him to confirm. Still to ask: while only one commentator is out, does the drawer open all the same?
+**It has to be able to grow.** John: "Yeah but it might need to change once we add more commentators." The names come from the release list, never from the markup, and the box scrolls inside itself when it is taller than the screen. The same holds for the commentators' menu in the bar. Show him both again when a commentator beyond the first five is added.
+
+**Open:** a chapter with only Aquinas. Either the link goes straight to him (the coordinating session's advice) or the drawer opens with one name, so that the link always does the same thing (mine). If Aquinas comes out alone, that is every chapter.
 
 **Back.** D's Aristotle strip already gives the lines; its reference becomes a link to `/DA/book/2/#419b4`. The browser's Back works because every unit is a page.
 
@@ -193,7 +195,7 @@ Each begins with a test that fails. "D checks" are the 82 results of `accept2.js
 | 7 | Night mode and the reader's saved text settings | D-N1 to D-N3; text size set in the reader is the size here | 5 |
 | 8 | All the lectures | `aquinas_check.py` on every unit; 874 paragraphs, each once; 56 units. D-L2 and D-L4 on the ten deepest lectures, since lect. II.16 is not the worst | `[texts]` |
 | 9 | The Greek commentators: notes, parts, quotations, passages, reports, the lens | The remaining D checks | 5 |
-| 10 | The way in from the reader and the work page | With the flag off, the reader's pages are what they are today, but for the names of script files. With it on, for all 30 chapters, the link opens the drawer and each commentator in it leads to what he says on the chapter's first line (pending, see §3) | 6, 8; ruling 6 `[John]` |
+| 10 | The way in from the reader and the work page | With the flag off, the reader's pages are what they are today, but for the names of script files. With it on, for all 30 chapters, the link opens the drawer and each commentator in it leads to what he says on the chapter's first line; with twelve names in a test list, every one can be reached at 390 and 1440 px | 6, 8; the case of one commentator (§3) `[John]` |
 | 11 | Chapter view, whole division, comparison | That session's `tools/check.cjs`, run on the built pages. For the chapters: lectures I.2, I.11, II.6, III.11 and III.16 each treat parts of two, so the page must give each chapter only its own paragraphs (from `Para.from`) | `[views]`, 8 |
 | 12 | Rehearsal: a full public build, all gates, link check at 0 broken, held files 404 | Section 4, on the real build | 1–10 |
 | 13 | Release | John reads it, then says so | `[John]` |
@@ -229,7 +231,7 @@ Each question's page, and what is ruled so far: `HANDOFF-COMMENTARY.md`, "Waitin
 
 **Waiting for the views session's page 2b:** how several headings in a row are set, as the six before 419b4. John: "let's have it be elegant. The opening looked like a pileup." Step 5 does not start its headings before he has chosen.
 
-Before step 5: (1) all the parts of the open lecture in the contents, or only the way down; (3) red; (4) the lecture's heading; and page 2b. Before step 2: (5) the unused draft English of Aquinas, deleted or kept; (7) lect. I.1's headings. Before step 10: (6) the way in, leaning (§3).
+Before step 5: (1) all the parts of the open lecture in the contents, or only the way down; (3) red; (4) the lecture's heading; and page 2b. Before step 2: (5) the unused draft English of Aquinas, deleted or kept; (7) lect. I.1's headings. Before step 10: what the link does where a chapter has only one commentator (§3); (6) itself is ruled.
 
 Before release: which commentators, and when; where a reader reports a mistake in an AI translation (the decisions doc assumed GitHub issues; the site's support page would do); and the texts themselves, which he has not read through.
 
