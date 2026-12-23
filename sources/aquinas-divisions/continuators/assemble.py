@@ -31,6 +31,9 @@ US = {r'\b([Nn])eighbour': r'\1eighbor', r'\b([Hh])onour': r'\1onor', r'\b([Dd])
       r'\b([Ff])avour': r'\1avor', r'\b([Ll])abour': r'\1abor', r'\b([Cc])entre': r'\1enter', r'\b([Jj])udgement': r'\1udgment', r'\b([Oo])ffence': r'\1ffense', r'\b([Rr])igour\b': r'\1igor', r"’": "'"}
 
 
+FORMS = {r'^The matter to be treated: ': 'Intention: ', r'^The matter and its order: ': 'Intention and order: '}   # as ../fixes/headings/ready.json words Aquinas's
+
+
 def load(p, default=None):
     return json.load(open(p, encoding='utf-8')) if Path(p).exists() else default
 
@@ -93,7 +96,7 @@ def one(work, joins, heads):
     for n in nodes:
         if not re.search(r'\w', n.get('unsure') or ''):
             n.pop('unsure', None)
-        for p, q in US.items():
+        for p, q in (US | FORMS).items():
             n['en'] = re.sub(p, q, n['en'])
     kids = {}
     for i, n in enumerate(nodes):

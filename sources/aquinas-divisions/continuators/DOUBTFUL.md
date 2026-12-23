@@ -1,0 +1,285 @@
+# The doubtful places
+
+Made by `doubtful.py`. "Drafter" is the reader who drafted the part, "second reader" the one who checked it against the Latin; both are Claude models. The few that matter most are in `HANDOFF-CONTINUATORS.md`. An item stays here even where the doubt was acted on.
+
+## Peri hermeneias (Cajetan): 20 of 188 parts
+
+- **2.5.3, 20b3** · What a multiple enunciation is in general (`C:5.1.1.1`)
+  - Drafter: He offers this fourfold division as a subtler reading ("Possumus ... subtilius textum introducere, ut quatuor hic faciat") of words he has already expounded in 2.5.1-2; could be an exposition instead.
+- **2.5.3, 20b12** · What is meant by "one": unity of signification, not of name (`C:5.1.1.2`)
+  - Drafter: He offers this fourfold division as a subtler reading ("Possumus ... subtilius textum introducere, ut quatuor hic faciat") of words he has already expounded in 2.5.1-2; could be an exposition instead.
+- **2.5.3, 20b12** · Ways in which one name is given to many that do not make one (`C:5.1.1.3`)
+  - Drafter: He offers this fourfold division as a subtler reading ("Possumus ... subtilius textum introducere, ut quatuor hic faciat") of words he has already expounded in 2.5.1-2; could be an exposition instead.
+- **2.5.4, 20b12** · Conclusion: one affirmed of such many as one affirmation in voice only (`C:5.1.1.4`)
+  - Drafter: He offers this fourfold division as a subtler reading ("Possumus ... subtilius textum introducere, ut quatuor hic faciat") of words he has already expounded in 2.5.1-2; could be an exposition instead.
+- **2.6.1, 20b31** · First doubt (`C:5.2.a1`)
+  - Drafter: A counted pair of doubts, so listed, though each fills a lecture; could be broad parts headed by their matter.
+- **2.7.6, 21a21** · Division not always true without opposition: "Homer is a poet" does not give "Homer is" (`C:5.2.a2.2.1.2.1`)
+  - Drafter: "Et primo" has no "secundo"; the proof in 2.7.7 is taken as the second member.
+- **2.7.7, 21a26** · Proof from "is" as said of Homer by accident (`C:5.2.a2.2.1.2.2`)
+  - Drafter: Taken as the second member after "Et primo, hoc proponit" (2.7.6), though he does not number it.
+- **2.7.8, 21a29** · First condition (`C:5.2.a2.2.2.a1`)
+  - Drafter: He counts two conditions and later calls the other "secundae conditionis" (2.7.9), but does not number this one.
+- **2.8.9, 21a38** · Induction from enunciations with "is" as second adjacent (`C:6.1.2.1.1.1`)
+  - Drafter: The members are joined by "inchoans ... Deinde ... Deinde ...", with no number.
+- **2.8.10, 21a38** · Induction from enunciations with "is" as third adjacent (`C:6.1.2.1.1.2`)
+  - Drafter: The members are joined by "inchoans ... Deinde ... Deinde ...", with no number.
+- **2.8.11, 21a38** · Induction from enunciations with adjectival verbs (`C:6.1.2.1.1.3`)
+  - Drafter: The members are joined by "inchoans ... Deinde ... Deinde ...", with no number.
+- **2.8.12, 21a38** · Conclusion: "possible not to be" as the negation of "possible to be" (`C:6.1.2.1.1.4`)
+  - Drafter: The members are joined by "inchoans ... Deinde ... Deinde ...", with no number.
+- **2.10.3, 22a14** · First order (`C:6.2.1.1.a1`)
+  - Drafter: A counted series inside a reported opinion ("Formaverunt enim quatuor ordines modalium"); could be left unlisted.
+- **2.12.2, 23a6** · Division of the possible, by which equivocal power is made known (`C:6.2.2.1.2.1.2.2.1.1`)
+  - Drafter: He does not announce this step; it is a part only to carry the two ways.
+- **2.12.2, 23a6** · First way (`C:6.2.2.1.2.1.2.2.1.a1`)
+  - Drafter: "non uno modo dicitur, sed duobus": the count is in the lemma; the ways are of the possible, by which the power is made known.
+  - Second reader: The two ways are of the possible ("possibile enim non uno modo dicitur, sed duobus"), not of equivocal power, under which they are listed: only this first way is of equivocal power, the second is of physical. The list wants a parent of its own, "Division of the possible, by which equivocal power is made known", which the notes have as a pointer (2.12.2).
+- **2.12.2, 23a6** · Second way (`C:6.2.2.1.2.1.2.2.1.a2`)
+  - Second reader: Hangs under "Nature of equivocal power", but it is the way of physical power, so called univocally ("sub secundo autem potentias univoce, activas scilicet et passivas"). Read under this parent it says the opposite of the text. See the first way.
+- **2.12.9, 23a21** · First grade (`C:6.2.2.2.2.2.a1`)
+  - Drafter: He counts three grades ("Universi triplex est gradus"), but opens them with "Quaedam ... Alia ... Alia"; the numbers come in 2.12.10.
+- **2.14.5, 23b15** · The negation as false in virtue of itself, the affirmation of the contrary by accident (`C:7.3.3.a1.3.1`)
+  - Drafter: The members are joined by "inchoat ... Deinde ... Deinde", with no number.
+- **2.14.6, 23b15** · The minor premise: the negation as more false than the affirmation of the contrary (`C:7.3.3.a1.3.2`)
+  - Drafter: The members are joined by "inchoat ... Deinde ... Deinde", with no number.
+- **2.14.6, 23b15** · The major premise: a contrary opinion as always the more false (`C:7.3.3.a1.3.3`)
+  - Drafter: The members are joined by "inchoat ... Deinde ... Deinde", with no number.
+
+## De caelo (Peter of Auvergne): 6 of 241 parts
+
+- **3.ch6.7, 305a16** · Each member of the division: all excluded but generation from each other (`P:1.2.2.2.1.2`)
+  - Drafter: only a "primo" names the division before it (3.ch6.6); this second member comes without a "secundo"
+- **4.ch2.1, 307b28** · The heavy and the light (`P:2`)
+  - Drafter: no member of any division Peter announces in Book III: he opens Book IV by looking back over both books
+- **4.ch2.20, 309b18** · First absurdity (`P:2.2.2.1.2.2.2.2.2.2.a1`)
+  - Drafter: numbered only at its close; it opens at "quare oportet, ut videtur"
+- **4.ch6.29, 313b6** · Continuous bodies as more or less divisible (`P:2.2.2.2.2.2.2.2.2.2.2.2.2.1.1.1`)
+  - Second reader: He counts the two ("praemittit duo: primo, quod ... Secundo, quod"), and names no other division. By rule 4 they would be listed, as the two suppositions of 4.ch2.5 are, not made parts; but "duo" has no noun, so the word for them would be ours. Proposes: "First premise".
+- **4.ch6.29, 313b7** · Bodies as more or less able to divide (`P:2.2.2.2.2.2.2.2.2.2.2.2.2.1.1.2`)
+  - Second reader: He counts the two ("praemittit duo: primo, quod ... Secundo, quod"), and names no other division. By rule 4 they would be listed, as the two suppositions of 4.ch2.5 are, not made parts; but "duo" has no noun, so the word for them would be ours. Proposes: "Second premise".
+- **4.ch6.31, 313b21** · Recapitulation of the book on the heavy and the light (`P:2.2.2.2.2.2.2.2.2.2.2.2.2.2`)
+  - Drafter: it closes the whole of Book IV (4.ch6.31), but Peter announces it as the second member of this division
+
+## Politics (Peter of Auvergne): 59 of 1794 parts
+
+- **3.7.1, 1280a7** · What is just in oligarchy and in democracy (`P1:1`)
+  - Drafter: top part: Peter names no whole of which it is a member; it takes up the second part Aquinas announced at 3.5.1
+- **3.7.4, 1280a21** · Second cause (`P1:1.2.1.2.a2`)
+  - Drafter: 3.7.3 "dupliciter assignat [causam]", but 3.7.4 "secunda ratione": the word could be "argument"
+- **3.7.6, 1280a30** · The just of all the disputants as not just _simpliciter_ (`P1:1.2.2.2`)
+  - Drafter: the part opens at 3.7.6 with another lemma, "neque compugnationis"
+- **3.8.1, 1281a4** · Who ought to rule in the city, and by excess in what good (`P1:2`)
+  - Drafter: top part: takes up, under another question, the third part Aquinas announced at 3.5.1
+- **3.8.12, 1281b10** · Difference between the virtuous man and each of the many (`P1:2.1.2.2.2.1.1.2`)
+  - Drafter: lemma as printed at 3.8.11, where it is also that of the whole passage; 3.8.12 opens with "sed hoc differunt"
+- **3.13.1, 1284b22** · The polities considered each in itself (`P1:3.1`)
+  - Drafter: "determinat de unaquaque"; its sibling, corruption and preservation, begins in Book V, outside this run
+- **3.13.2, 1285a1** · The Laconian kingship: perpetual command of the army under law (`P1:3.1.1.2.1.1.1.a1.1`)
+  - Drafter: announced as "in prima ponit primum modum", which stands on the listed member
+- **3.15.1, 1286b34** · Whether one best man or many should rule the city (`P1:3.1.1.2.2.1.2`)
+  - Drafter: the lemma printed at 3.14.1 belongs to 3.16.7; "de rege", printed there for the last part, seems to belong here
+  - Second reader: The place is right (3.15.1 announces this inquiry in the same words), but not the lemma: "quoniam autem tres" opens 3.16.7. The two lemmas of 3.14.1 have changed places; this part should have "de rege". Text places must not be taken from the printed lemma
+- **3.16.7, 1288a32** · The virtue of the best king as the same as the best man's (`P1:3.1.1.2.2.2`)
+  - Drafter: 3.16.7 opens with "quoniam autem", the lemma printed at 3.14.1 for the preceding inquiry (3.15)
+  - Second reader: The place is right, but not the lemma: 3.16.7 opens with "quoniam autem", printed at 3.14.1 for the inquiry of 3.15; "de rege" belongs there
+- **4.1.1, 1288b10** · One art as considering both the best disposition and the one suited to each (`P2:1.1.1.1.1`)
+  - Drafter: He says "minorem", but the premise he goes on to prove from the arts he calls "propositionem suam maiorem".
+- **4.1.14, 1289b17** · Order of what follows: the institution, corruption, and preservation of polities (`P2:1.1.3.2`)
+  - Drafter: No "secundo" is named; 4.1.13 opens with nearly the same words, but goes on with what belongs to the fourth book.
+- **4.4.15, 1292a34** · The kinds of oligarchy (`P2:1.2.1.1.2.2.2.1.1.2`)
+  - Drafter: The lemma belongs to 4.4.14; this part opens at 4.4.15 with "oligarchiae autem".
+- **4.5.1, 1292b5** · An incidental point: life by one polity under the laws of another (`P2:1.2.1.1.2.2.2.1.2`)
+  - Drafter: No division announced it: 4.4.4 gives two members, the kinds and their reasons. The lemma of the second, "non oportet autem", seems to open here.
+  - Second reader: No member announced it: 4.4.4 gives only the kinds and the reasons for them. He does say here that an incidental point is put in, and divides it, so it may stand; else it would go under the reasons (1.2.1.1.2.2.2.1.3), whose lemma "non oportet autem" seems to open it. I would keep it as drafted
+- **4.5.3, 1292b22** · The reasons for the kinds of democracy and oligarchy (`P2:1.2.1.1.2.2.2.1.3`)
+  - Drafter: By the lemma it would open at 4.5.1; he resumes it at 4.5.3, "quod autem assignat rationem modorum popularis et paucorum".
+  - Second reader: By the announced lemma, "non oportet autem", it would begin at 4.5.1, with the incidental point inside it; by his words on arrival it begins at 4.5.3 ("quod autem"). I would keep 4.5.3 and not use the lemma for the text place
+- **4.10.1, 1295a17** · The polity best for most cities and most men (`P2:1.2.1.3`)
+  - Drafter: No member of the division at 4.2.1 answers to this lecture; it is hung by the order of consideration given at 4.1.13.
+  - Second reader: No division announces it as a member: 4.2.1 divides its first part into two only. It hangs by the order given at 4.1.13. And the lemma of 4.2.1 for the second main part, "quae autem sit", seems to be the opening of this lecture, so by the lemma it would stand under 1.2.2; by the matter ("partibus principalibus") it cannot. I would keep it here
+- **4.11.1, 1296b3** · Which polity, and of what kind, suits which citizens (`P2:1.2.1.4`)
+  - Drafter: Hung, like the part before it, by the order of consideration at 4.1.13.
+  - Second reader: As with 1.2.1.3: no division announces it, and it hangs only by the order given at 4.1.13
+- **4.11.20, 1297b28** · Summary of what has been said from the beginning of the fourth book (`P2:1.2.1.4.2.2.3.2.2`)
+  - Drafter: He places it under the mixture of polity, though it sums up the whole book so far.
+- **4.12.1, 1297b28** · The principal parts of a polity: deliberative, ruling, and judicial (`P2:1.2.2`)
+  - Drafter: The lemma seems to be that of 4.10.1, but the matter begins here: "determinat de quibusdam partibus reipublicae, scilicet de consiliativo et dominativo et iudicativo".
+  - Second reader: By the lemma announced at 4.2.1, "quae autem sit", it would begin at 4.10.1; by the matter ("quibusdam partibus principalibus", said again at 4.12.1) it begins here. I would keep 4.12.1 and not use the lemma for the text place
+- **4.12.12, 1298b8** · The mixed mode of aristocracy (`P2:1.2.2.2.1.2.2.1.3.2`)
+  - Drafter: Here it is a mixture of oligarchy and aristocracy; at 4.12.12 it is a mixture "ex praecedenti, et civili".
+- **4.13.5, 1299a34** · Great cities: one office for one work (`P2:1.2.2.2.2.2.1.1.2.2.1.1`)
+  - Drafter: The announcement and the matter differ: he goes on to say that in great cities one man should not hold several offices.
+- **4.13.12, 1299b38** · The democracy that has no council (`P2:1.2.2.2.2.2.1.1.2.2.2.2.2.1.2`)
+  - Drafter: Heading from 4.13.12, "in quadam potentia populari non est consilium"; the announcement reads the other way.
+- **4.15.2, 1300b19** · Judgment of homicide charged but denied (`P2:1.2.2.2.3.2.1.1.a6.3`)
+  - Drafter: He calls it the fourth; no third is given.
+- **5.1.5, 1301a39** · First cause (`P3:2.1.1.1.1.1.1.2.1.2.a1`)
+  - Drafter: "propter duas causas": the two causes may be Peter's own explanation
+  - Second reader: Should not be listed: the two causes are Peter's own explanation of why the virtuous do not move sedition; he does not say that Aristotle gives them, and Aristotle's text (1301a39-b1) only says that they do so least. If they go, 5.1.5 makes a note of kind exposition.
+- **5.1.5, 1301a39** · Second cause (`P3:2.1.1.1.1.1.1.2.1.2.a2`)
+  - Second reader: Should not be listed, for the same reason as the first cause: Peter's own explanation, not a series of Aristotle's.
+- **5.1.12, 1301b29** · First way (`P3:2.1.1.1.1.2.2.1.a1`)
+  - Drafter: "aequale dupliciter dicitur": two senses, listed as a counted series
+- **5.2.15, 1303a25** · Unlikeness (`P3:2.1.1.1.2.1.1.2.3.1.2.2.4`)
+  - Drafter: "dissensionem" here, but "dissimilitudinem" where the part opens (5.2.15); the heading follows the latter
+- **5.4.2, 1304b20** · First way (`P3:2.1.1.1.2.2.1.2.1.1.1.a1`)
+  - Drafter: "Hoc autem potest fieri dupliciter": two ways, listed as a counted series
+- **5.5.2, 1305a38** · Change through the rulers' oppression of the multitude (`P3:2.1.1.1.2.2.2.1.1.2.1`)
+  - Drafter: the two modes are counted ("duo sunt modi"), but are kept as parts, named by their matter, because the second holds seven modes
+  - Second reader: He counts these ("duo sunt modi", "primo primum. Secundo secundum"), so by the rule they would be listed as First mode and Second mode, with the seven modes beneath the second. In 5.6.6 two counted modes with parts beneath them are listed. The headings are right if they stay parts.
+- **5.5.3, 1305b1** · Change through the quarrels of the rich among themselves (`P3:2.1.1.1.2.2.2.1.1.2.2`)
+  - Second reader: The same choice as for the first of the two counted modes: listed, or a part named by its matter.
+- **5.6.7, 1307a7** · The greater security of polity than of oligarchy and aristocracy (`P3:2.1.1.1.2.2.3.1.1.2.a1.1.2.1`)
+  - Drafter: not announced ahead; made a part so that the two counted reasons have a place
+  - Second reader: Not announced: it is an only child, made to hold the two counted reasons. The rule is that no part is added that he does not announce; but if the reasons hang directly from the part above, they will read as reasons for the bad mixture, which they are not.
+- **5.7.2, 1307b27** · The precepts that preserve polities (`P3:2.1.1.2.2`)
+  - Drafter: "documentum" and "elementum", which he interchanges, are both put as "precept"
+- **5.7.13, 1308b20** · An office to watch over those who live insolently (`P3:2.1.1.2.2.2.2.2.2.1`)
+  - Drafter: only the second member is announced ("adiungit elementum"); the first is quoted from its opening words, which begin with Peter's distinction of "vita"
+- **5.7.16, 1308b33** · First grievance (`P3:2.1.1.2.2.2.2.2.3.1.1.1.2.1.1.a1`)
+  - Drafter: "tristabuntur propter duo": two grounds of the people's grief, counted within the argument; perhaps too slight to list
+- **5.10.5, 1312b17** · First cause (`P3:2.1.2.1.2.2.1.2.1.2.1.1.a1`)
+  - Drafter: "duae causae ... scilicet odium et contemptus": counted, but without "primo ... secundo"
+- **5.11.4, 1313a34** · Preservation of tyranny by intensifying it (`P3:2.1.2.1.2.2.2.2.2.1`)
+  - Drafter: "Salvatur autem duobus modis": two modes are counted, but kept as parts named by their matter, since each is a lecture
+- **5.11.14, 1313b29** · Intensifying tyranny in comparison with other polities and persons (`P3:2.1.2.1.2.2.2.2.2.1.2`)
+  - Drafter: announced as "in comparatione ad regnum", divided at 5.11.14 into four comparisons; the heading follows the latter
+- **5.11.19, 1314a14** · Reduction of all the modes of intensifying tyranny to three aims (`P3:2.1.2.1.2.2.2.2.2.1.3`)
+  - Drafter: answers to no announced member (5.11.4 announces two); made a part because he divides it, "primo ... secundo"
+  - Second reader: Answers to no announced member: 5.11.4 divides into two, and this follows the second. Under the brief it is a pointer for the notes, under the part on comparison with other polities, whether or not he goes on to divide it; its two children and three listed aims would go with it. It covers all the modes of intensifying, so it hangs in the right place if it is kept.
+- **5.12.17, 1315a14** · Conduct as to injuries (`P3:2.1.2.1.2.2.2.2.2.2.2.1.1.5`)
+  - Drafter: answers to no announced member (5.12.2 announces four, this would be a fifth); made a part because he divides it, "primo ... secundo"
+  - Second reader: Answers to no announced member: 5.12.2 announces four and names them. Under the brief it is a pointer for the notes, under the part on removal from power, whether or not he goes on to divide it; its two children and the two listed injuries would go with it.
+- **5.13.1, 1315b34** · Plato's opinion on the corruption of the best polity (`P3:2.2.1`)
+  - Drafter: Peter's own long account of Plato's principles (5.13.1-3) stands first; the text itself is taken up only at 5.13.4
+- **6.6.2, 1320b22** · From what and how each species of oligarchy is instituted (`P4:1.1.2.1.2.2`)
+  - Drafter: "Primo ... dans intentionem", then "Deinde cum dicit ... prosequitur" with no secundo: taken as a pair.
+- **6.7.2, 1321b6** · Need for treating the offices (`P4:1.1.2.2.1.2`)
+  - Drafter: Announced in 6.7.1 only as "intentionem et rationem eius"; the lemma comes where it opens.
+- **7.1.5, 1323a34** · Whether happiness consists chiefly in exterior goods or in virtue (`P4:1.2.1.1.2.1.1.3`)
+  - Drafter: Not announced: 7.1.3 promises two members only, and this comes third as a bare "Deinde cum dicit". Made a part because he divides it, and its members need a place.
+  - Second reader: The part answers to no announced member: 7.1.3 gives two (the supposition, and its proof for goods of the soul), and this comes as a bare "Deinde cum dicit sed haec inquirit, hoc supposito". Under the rule that is a pointer inside the proof; but he divides it at once, and the lecture's main argument stands under it. The owner should decide. The heading is right.
+- **7.2.6, 1324a25** · Arguments on the two doubts, and their solution (`P4:1.2.1.1.2.2.2.2.2`)
+  - Drafter: "Primo praemittit quamdam suppositionem", then "Deinde cum dicit ... prosequitur" with no secundo: taken as a pair.
+- **7.3.4, 1326a5** · The multitude of men, their number and nature (`P4:1.2.1.2.1.3.1`)
+  - Drafter: "Primo ... Et secundo" is said of the things supposed, not of the text; made parts because he numbers them and follows this order.
+  - Second reader: "Pertinet primo ... Et secundo" numbers the things a polity supposes, in one sentence, and does not divide the text. If it counts at all it is a numbered series, to be listed (as the three aims at 7.11.13 are), not an ordinary part.
+- **7.3.4, 1326a5** · The region, its size and quality (`P4:1.2.1.2.1.3.2`)
+  - Second reader: As its sibling: the second of the things supposed, not a step of the text; list both or drop both.
+- **7.4.8, 1327a21** · Proof of the benefit of safety (`P4:1.2.1.2.2.1.1.2.1.2.2.1.2.2.2.2`)
+  - Drafter: He says "manifestat eas", then proves only the first benefit; the heading follows what comes.
+- **7.6.1, 1328a17** · The proximate matter: parts of the city, places, and buildings (`P4:1.2.1.2.2.2`)
+  - Drafter: The lemma is corrupt in the print: "Secundo cum dicit, cum vero inquirit de illis".
+- **7.6.5, 1328b5** · The operations: food, arts, arms, money, worship, and judgment (`P4:1.2.1.2.2.2.1.1.2.3.1.1`)
+  - Drafter: Six operations, but only the third, fifth, and sixth carry a number, and there is no total here ("sex" first at 7.7.1): not listed.
+- **7.8.7, 1330a25** · First point (`P5:1.2.2.a1`)
+  - Drafter: "circa hos oportet duo observare": a counted pair, listed under the neutral word "point".
+- **7.9.14, 1331a19** · The buildings ordered to the chief works of the city (`P5:2.2.1.1.2`)
+  - Drafter: the lemma announced at 7.9.5, "at vero neque", is that of 7.9.12; the part opens at 7.9.14, "quoniam autem".
+- **7.10.18, 1332b12** · What the citizens should be as to education (`P5:3.2.2.2.2`)
+  - Drafter: lemma "cum vero" at 7.10.17, "quoniam autem" where the part opens at 7.10.18.
+- **7.11.13, 1333b35** · First aim (`P5:3.2.2.2.2.2.2.1.2.3.1.3.a1`)
+  - Drafter: three members numbered in passing, with no count; listed because each has its ordinal.
+- **7.12.14, 1335a28** · Conclusion: about eighteen years for women, thirty-six for men (`P5:3.2.2.2.2.2.2.3.2.2.1.2.1.1.1.2.2`)
+  - Drafter: 7.12.14 prints "triginta sex", but 7.12.15 and 7.12.23 give thirty-seven for the man.
+- **7.12.26, 1336a3** · Sound children, in the ages up to the seventh year (`P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2`)
+  - Drafter: the lemma announced is "satis autem pueris"; the part opens at 7.12.26 with "natis autem", doubtless the right reading.
+- **7.12.30, 1336a23** · Moderate movements and games (`P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2.2.1.1`)
+  - Drafter: the text has "moribus"; the exposition treats only of movement and games, so "motibus" seems meant.
+- **7.12.37, 1336b27** · A sign from Theodorus the actor that what is first known is loved more (`P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2.2.2.2.3`)
+  - Drafter: announced as a refutation of a contrary opinion; at 7.12.37 it is only a sign, from Theodorus the actor, confirming what was said.
+- **8.1.4, 1337a23** · Common care of the education of children (`P5:3.2.2.2.2.2.2.3.2.2.2.2.2`)
+  - Drafter: the first member is marked by "probat prius" (8.1.3), the second only by "Deinde cum dicit"; taken as a pair.
+- **8.1.14, 1337b33** · Rest in play as not the end of life (`P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.1.1.1.1.1.2`)
+  - Drafter: announced as "leisure in rest has the character of an end"; what 8.1.14 proves is that play has not. Headed by the exposition.
+- **8.1.21, 1338a37** · The purpose of drawing: judgment of the beauty of bodies (`P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.1.3`)
+  - Drafter: the lemmas have slipped: 8.1.13 gives "ac etiam" to drawing and "similiter vero" to gymnastics, but 8.1.20 opens letters with "ac etiam" and 8.1.21 drawing with "similiter vero".
+
+## De generatione (unnamed): 10 of 295 parts
+
+- **1.19.5, 323b29** · Proof by induction that agent and patient agree in genus, differ in species (`A:1.2.2.1.1.3.1.1`)
+  - Drafter: two proofs of one conclusion ("dupliciter probat"); kept as parts because the first is named by its means
+  - Second reader: He counts the proofs ("dupliciter probat. Primo ... Secundo"), so by rule 4 they could be listed as "First proof", "Second proof"; kept as parts because the first is named by its means. The same choice is open at Mete A:5.1.a3.1-2.
+- **1.22.2, 325b36** · Proof that indivisible bodies act and are acted on (`A:1.2.2.2.1.2.1.1.a1.1.2`)
+  - Drafter: three arguments are promised, two are given
+- **1.23.5, 327a14** · Insufficiency of the opinion on pores and indivisible bodies (`A:1.2.2.2.2.2.3`)
+  - Drafter: not among the two members announced at 1.23.2; a part because it is itself divided in two
+  - Second reader: Not one of the two members announced at 1.23.2: by the rule on unannounced "Deinde cum dicit" it would be a pointer. In its favor, he himself divides it in two with a lemma. Heading and place are right if it stays.
+- **1.24.4, 327b10** · Difference of mixture from generation (`A:1.2.3.2.1.2.1.1`)
+  - Drafter: begun at 1.24.4, where he gives the lemma; the end of 1.24.3 says only that the difference must be sought
+- **1.24.5, 327b10** · Difference of mixture from alteration (`A:1.2.3.2.1.2.1.2.2`)
+  - Drafter: the member after "primo ad augmentum" has no "secundo"
+- **2.1.5, 329a5** · First principle (`A:2.2.1.1.1.2.a1`)
+  - Drafter: listed because he numbers them; the count is of principles of the elements, not of parts of the text
+- **2.2.6, 329b15** · Hot, cold, moist, and dry as active or passive (`A:2.2.1.1.2.2.2.2.2`)
+  - Drafter: the member after "primo dicitur" (2.2.5) has no "secundo"
+- **2.7.7, 333b22** · Refutation of Empedocles's opinion on the moving principles, friendship and strife (`A:2.2.2.1.1.2.2.3`)
+  - Drafter: not announced; a part only because it holds a counted series
+  - Second reader: Not announced: 2.7.1 gives two members, the opinion and its refutation. It would be a pointer but for the three counted arguments. Its matter (the movers) also falls outside the parent’s heading, that the elements are never transmuted.
+- **2.7.10, 333b22** · Refutation of Empedocles's opinion that the soul is composed of the elements (`A:2.2.2.1.1.2.2.4`)
+  - Drafter: not announced; a part only because it holds a counted series
+  - Second reader: As its sibling before it: not announced at 2.7.1, kept only for its two counted arguments, and its matter (the soul) falls outside the parent’s heading.
+- **2.8.1, 334a15** · The true opinion on the elements: one common matter, and transmutation (`A:2.2.2.1.2.1.1.1`)
+  - Drafter: he then says "dividitur in quatuor partes", and the first of the four opens where the second opinion does; so the first opinion stands before the four
+
+## Meteora (unnamed): 27 of 252 parts
+
+- **2.16.2, 369a10** · First supposition (`A:2.2.1.a1`)
+  - Drafter: His word is "tria"; "supposition" is taken from 2.16.3 ("iuxta primum suppositum").
+- **2.17.1, 369b1** · Refutation of others' opinions on lightning and thunder (`A:2.2.3`)
+  - Drafter: A third member: 2.16.2 announced only two; the pair "secundum opinionem propriam ... opiniones aliorum" is made at 2.17.1.
+- **2.17.1, 369b1** · Refutation of Anaxagoras's opinion: ether drawn down into the cloud (`A:2.2.3.a1.1`)
+  - Drafter: The refutation is not split by "primo ... secundo"; each half announces two arguments, and the part carries them.
+- **2.17.1, 369b1** · Refutation of Empedocles's opinion: fire of the sun's rays caught in the cloud (`A:2.2.3.a1.2`)
+  - Drafter: As for Anaxagoras.
+- **3.1.1, 369b25** · Lesser passions from the dry exhalation: the ecnephias, whirlwind, burning, and thunderbolt (`A:2.2.4`)
+  - Drafter: Hung here because 2.16.1 and 2.16.3 announce it; Aquinas made the opening of Book III a new and higher part (2.1.1).
+- **3.2.3, 371a17** · Why resisting bodies suffer more from the finer thunderbolt (`A:2.2.4.2.4.2.1`)
+  - Drafter: Added only to carry the two numbered reasons and two examples.
+- **3.3.3, 371b18** · Accidents of the rainbow, the rods, and the mock suns (`A:3.2.1.1.2`)
+  - Drafter: Announced as the rainbow's accidents (3.3.2); widened on arrival to "alias apparentias" (3.3.3).
+- **3.3.8, 372a16** · Why the rainbow rarely appears at night (`A:3.2.1.2.1`)
+  - Drafter: Added only to carry the three numbered causes; the paragraph opens as a bare pointer, and he says it is out of place.
+  - Second reader: He says himself that the passage is out of place and belongs with the accidents of the rainbow (3.3.3-5), so by his division it would hang under A:3.2.1.1.2.1. It stands here only by the order of the text. Not announced; it carries the three numbered causes.
+- **3.7.3, 376b28** · First accident (`A:3.2.2.2.2.2.3.a1`)
+  - Drafter: The first has no number; "Secundum accidens" supposes it.
+- **3.9.1, 377b27** · Things generated deep in the earth by alteration: minerals and metals (`A:4`)
+  - Second reader: "Fossils" for "fossibilia" will be read in the modern sense; he means whatever is dug up, unmeltable stones, sulphur, and the like. The word recurs in A:4.1, A:4.2, and A:4.2.1, so it is one choice for all four. Proposes: "Things generated deep in the earth by alteration: minerals dug up (fossibilia) and metals".
+- **4.2.1, 378b26** · Proof that putrefaction is the corruption opposed to simple generation (`A:5.2.1.1.1.1`)
+  - Drafter: Added only to carry the two numbered arguments.
+- **4.2.2, 379a11** · Proof that putrefaction is from the heat of the surrounding body (`A:5.2.1.1.2.1`)
+  - Drafter: Added only to carry the five signs; two other proofs in the paragraph have no number.
+- **4.5.1, 380b13** · Boiling (hepsesis), digestion by moist heat (`A:5.2.1.2.2.2.1`)
+  - Drafter: A bare lecture opening: "aliis speciebus" (4.4.1) announces the species together, not one by one.
+- **4.6.1, 380b13** · Roasting (optesis), digestion by dry heat (`A:5.2.1.2.2.2.2`)
+  - Drafter: A bare lecture opening, as at 4.5.1.
+- **4.6.1, 380b13** · Proof that boiling and roasting are by nature as well as by art (`A:5.2.1.2.2.2.2.1`)
+  - Drafter: Added only to carry the two numbered arguments.
+- **4.7.1, 381b23** · Proof that water is primarily moist and earth primarily dry (`A:5.2.2.1.1.1`)
+  - Drafter: Added only to carry the two numbered arguments.
+- **4.7.2, 382a8** · The hard and the soft, first of the passive species (`A:5.2.2.1.2.1`)
+  - Drafter: No "secundo" answers this "primo"; the next lecture opens "Determinat de coagulatione".
+- **4.8.1, 382a8** · Coagulation, liquefaction, and other passions of tangible bodies (`A:5.2.2.1.2.2`)
+  - Drafter: Taken as what follows the "primo" of 4.7.2; he does not say so.
+- **4.8.1, 382a8** · How the cold is active (`A:5.2.2.1.2.2.1.1.1.1`)
+  - Drafter: Added only to carry the two numbered ways.
+- **4.9.2, 382b29** · Signs that coagulation separates the moist and liquefaction the earthy dry (`A:5.2.2.1.2.2.2.1`)
+  - Drafter: Added only to carry the three signs; it lies inside the bare pointer "quaecumque quidem".
+- **4.10.1, 382b29** · The less principal species of the passive qualities (`A:5.2.2.1.2.3`)
+  - Second reader: Place. At 4.8.1 the second member is "de ipsa coagulatione et liquefactione et aliis speciebus"; 4.10.1 opens "nunc determinat de aliis speciebus minus principalibus". So 4.10-13 may be the end of A:5.2.2.1.2.2.2 ("... and the other species"), not a third member beside A:5.2.2.1.2.2. Against this, 4.8.1 may mean only thickening and softening (4.9.4-5). Nothing at 4.7.2 or 4.8.1 announces a third member.
+- **4.10.2, 384b34** · The less principal species one by one, beginning again from the coagulable (`A:5.2.2.1.2.3.2`)
+  - Drafter: Taken to run to 4.13, as the second of "duo facit"; his words at 4.10.2 speak only of coagulable and liquefiable.
+- **4.11.1, 384b34** · What can be softened, more in particular (`A:5.2.2.1.2.3.2.1`)
+  - Drafter: A bare lecture opening; nothing announced it by number.
+  - Second reader: Begins at a bare lecture opening, on a level with the pointers that follow it in the lecture. With those only in the notes, this heading seems to cover the whole lecture, which it does not. Either widen it as proposed (then the six conditions need a part "What can be softened" to stand under), or make the pointers of 4.11 parts beside it. Proposes: "What can be softened, soaked, bent or straightened, and broken or shattered".
+- **4.12.1, 384b34** · What can take an impression and what cannot (`A:5.2.2.1.2.3.2.2`)
+  - Drafter: A bare lecture opening; nothing announced it by number.
+  - Second reader: Begins at a bare lecture opening, on a level with the pointers that follow it in the lecture. With those only in the notes, this heading seems to cover the whole lecture, which it does not. Either widen it as proposed, or make the pointers of 4.12 parts beside it. Proposes: "What can take an impression, be molded, squeezed, drawn out, hammered, split, or compressed".
+- **4.13.1, 384b34** · What can be burnt and what cannot (`A:5.2.2.1.2.3.2.3`)
+  - Drafter: A bare lecture opening; nothing announced it by number.
+  - Second reader: Begins at a bare lecture opening, on a level with the pointers that follow it in the lecture. With those only in the notes, this heading seems to cover the whole lecture, which it does not. Either widen it as proposed, or make the pointers of 4.13 parts beside it. Proposes: "What can be burnt, give off exhalation or vapor, and be set aflame".
+- **4.14.1, 388a10** · The passive and active qualities by comparison to bodies (`A:5.2.2.2`)
+  - Drafter: At 4.7.1 "de eis" is the passive qualities alone; 4.14.1 takes in the active ones too.
+- **4.16.1, 389b23** · Things needed beforehand: whence homogeneous bodies are known (`A:5.2.3.1`)
+  - Drafter: No "secundo" follows; what comes after the two is "Concludit igitur".
