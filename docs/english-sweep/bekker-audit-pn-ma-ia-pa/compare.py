@@ -3,7 +3,7 @@ Writes OUT/first-GROUP.json, prints how often they agree and who needs a third r
 import collections, glob, json, re, sys
 # pn-1 to pn-4 were read with a sentence count that missed a stop after a closing bracket or quotation mark; these had the wrong count
 RECOUNT = '436a20 436b1 438b30 439a1 439a30 439b1 441b30 442a1 443a25 445a20 445a25 445b10 448a30 448b1 450b25 451a30 452a20 452b15'.split()
-O, D, G = sys.argv[1:4]; T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}; OPEN = {c['greek'][0][0] for c in json.load(open(f'{O}/chapters.json')).values()} - {'469a27'}      # a chapter's first line stands on its first word (settle.py)
+O, D, G = sys.argv[1:4]; T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}; OPEN = {c['greek'][0][0] for c in json.load(open(f'{O}/chapters.json')).values()} | {'469a25', '673b1'}      # no third reader here: a chapter's first line stands on its first word (settle.py), and the numbers at a chapter's edge are read in chapters.py
 for grp in G.split(','):
     out = []; ps = sorted(glob.glob(f'{D}/packets/{grp}-*.json'), key=lambda p: int(re.search(r'-(\d+)\.json', p)[1]))
     for p in ps:
