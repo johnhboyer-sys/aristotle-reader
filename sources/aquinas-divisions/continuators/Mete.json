@@ -503,6 +503,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "The refutation is not split by \"primo ... secundo\"; each half announces two arguments, and the part carries them.",
+  "unannounced": true,
   "depth": 5,
   "from": "369b1",
   "from_how": "near"
@@ -551,6 +552,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "As for Anaxagoras.",
+  "unannounced": true,
   "depth": 5,
   "from": "369b1",
   "from_how": "near"
@@ -889,6 +891,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "Added only to carry the two numbered reasons and two examples.",
+  "unannounced": true,
   "depth": 7,
   "from": "371a17",
   "from_how": "cue"
@@ -990,7 +993,7 @@
  {
   "id": "A:3.1",
   "parent": "A:3",
-  "en": "The matter to be treated: what the halo, rainbow, rods, and mock suns are",
+  "en": "The matter to be treated: the halo, rainbow, rods, and mock suns, and their one cause",
   "la": "Primo ponit intentionem suam",
   "said": "3.3.1",
   "first": "3.3.1",
@@ -998,6 +1001,7 @@
   "lectio": "3.3",
   "broad": true,
   "by": "Anonymous",
+  "en_draft": "The matter to be treated: what the halo, rainbow, rods, and mock suns are",
   "depth": 2,
   "from": "371a17",
   "from_how": "near"
@@ -1180,6 +1184,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "Added only to carry the three numbered causes; the paragraph opens as a bare pointer, and he says it is out of place.",
+  "unannounced": true,
   "depth": 5,
   "from": "372a16",
   "from_how": "cue"
@@ -1388,7 +1393,7 @@
  {
   "id": "A:3.2.2.2.1.1.1.2",
   "parent": "A:3.2.2.2.1.1.1",
-  "en": "The vapor from which the halo is refracted: a thin cloud thickened by cold",
+  "en": "The vapor from which sight is refracted in the halo: a thin cloud thickened by cold",
   "la": "Secundo ibi: fit quidem igitur et cetera",
   "said": "3.4.2",
   "first": "3.4.2",
@@ -1396,6 +1401,7 @@
   "lectio": "3.4",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "The vapor from which the halo is refracted: a thin cloud thickened by cold",
   "depth": 8,
   "from": "372b12",
   "from_how": "cue"
@@ -1771,7 +1777,7 @@
  {
   "id": "A:3.2.2.2.2.2.1.1.2.3.a1.1.a1",
   "parent": "A:3.2.2.2.2.2.1.1.2.3.a1.1",
-  "en": "First argument",
+  "en": "First reason",
   "la": "Prima est, quia visus debiliter alteratur a lumine lucernae debili existente",
   "said": "3.5.6",
   "first": "3.5.6",
@@ -1780,6 +1786,7 @@
   "broad": false,
   "by": "Anonymous",
   "arg": true,
+  "en_draft": "First argument",
   "depth": 13,
   "from": "373b32",
   "from_how": "cue"
@@ -1787,7 +1794,7 @@
  {
   "id": "A:3.2.2.2.2.2.1.1.2.3.a1.1.a2",
   "parent": "A:3.2.2.2.2.2.1.1.2.3.a1.1",
-  "en": "Second argument",
+  "en": "Second reason",
   "la": "Secunda autem est, quia speculum in quo lumen videtur",
   "said": "3.5.6",
   "first": "3.5.6",
@@ -1796,6 +1803,7 @@
   "broad": false,
   "by": "Anonymous",
   "arg": true,
+  "en_draft": "Second argument",
   "depth": 13,
   "from": "373b32",
   "from_how": "near"
@@ -1945,7 +1953,7 @@
  {
   "id": "A:3.2.2.2.2.2.1.1.3.2",
   "parent": "A:3.2.2.2.2.2.1.1.3",
-  "en": "Red, green, and violet from refraction growing weaker with distance",
+  "en": "Red, green, and blue from refraction growing weaker with distance",
   "la": "secundo ex talibus suppositionibus concludit propositum",
   "said": "3.6.1",
   "first": "3.6.2",
@@ -1953,6 +1961,7 @@
   "lectio": "3.6",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Red, green, and violet from refraction growing weaker with distance",
   "depth": 10,
   "from": "374b7",
   "from_how": "cue"
@@ -2427,7 +2436,7 @@
  {
   "id": "A:4",
   "parent": "W",
-  "en": "Things generated deep in the earth by alteration: fossils and metals",
+  "en": "Things generated deep in the earth by alteration: minerals and metals",
   "la": "hic determinare intendit breviter de his, quae generantur in profundo ipsius terrae principaliter per alterationem",
   "said": "3.9.1",
   "first": "3.9.1",
@@ -2435,6 +2444,7 @@
   "lectio": "3.9",
   "broad": true,
   "by": "Anonymous",
+  "en_draft": "Things generated deep in the earth by alteration: fossils and metals",
   "depth": 1,
   "from": "377b27",
   "from_how": "near"
@@ -2442,7 +2452,7 @@
  {
   "id": "A:4.1",
   "parent": "A:4",
-  "en": "Distinction of fossils and metals by the twofold exhalation in the earth",
+  "en": "Distinction of minerals and metals by the twofold exhalation in the earth",
   "la": "Primo praemittit distinctionem eorum quae fiunt in ipsa terra",
   "said": "3.9.1",
   "first": "3.9.1",
@@ -2450,6 +2460,7 @@
   "lectio": "3.9",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Distinction of fossils and metals by the twofold exhalation in the earth",
   "depth": 2,
   "from": "377b27",
   "from_how": "near"
@@ -2457,7 +2468,7 @@
  {
   "id": "A:4.2",
   "parent": "A:4",
-  "en": "Causes of fossils and metals",
+  "en": "Causes of minerals and metals",
   "la": "Secundo ibi: sicca quidem et cetera, assignat causam praedictorum",
   "said": "3.9.2",
   "first": "3.9.2",
@@ -2465,6 +2476,7 @@
   "lectio": "3.9",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Causes of fossils and metals",
   "depth": 2,
   "from": "378a15",
   "from_how": "cue"
@@ -2472,7 +2484,7 @@
  {
   "id": "A:4.2.1",
   "parent": "A:4.2",
-  "en": "Cause of fossils: the dry exhalation kindled by heat",
+  "en": "Cause of minerals (_fossibilia_): the dry exhalation kindled by heat",
   "la": "Et primo assignat causam fossibilium",
   "said": "3.9.2",
   "first": "3.9.2",
@@ -2480,6 +2492,7 @@
   "lectio": "3.9",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Cause of fossils: the dry exhalation kindled by heat",
   "depth": 3,
   "from": "378a15",
   "from_how": "near"
@@ -2550,7 +2563,7 @@
  {
   "id": "A:5.1",
   "parent": "A:5",
-  "en": "Three things already determined on the primary qualities and the elements",
+  "en": "Three points from earlier books: four primary qualities, four elements, two qualities active and two passive",
   "la": "Primo resumit tria superius determinata in II de generatione et III caeli",
   "said": "4.1.3",
   "first": "4.1.3",
@@ -2558,6 +2571,7 @@
   "lectio": "4.1",
   "broad": true,
   "by": "Anonymous",
+  "en_draft": "Three things already determined on the primary qualities and the elements",
   "depth": 2,
   "from": "378a15",
   "from_how": "near"
@@ -2712,6 +2726,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "Added only to carry the two numbered arguments.",
+  "unannounced": true,
   "depth": 6,
   "from": "378b26",
   "from_how": "cue"
@@ -2775,6 +2790,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "Added only to carry the five signs; two other proofs in the paragraph have no number.",
+  "unannounced": true,
   "depth": 6,
   "from": "379a11",
   "from_how": "cue"
@@ -3036,6 +3052,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "A bare lecture opening: \"aliis speciebus\" (4.4.1) announces the species together, not one by one.",
+  "unannounced": true,
   "depth": 7,
   "from": "380b13",
   "from_how": "near"
@@ -3052,6 +3069,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "A bare lecture opening, as at 4.5.1.",
+  "unannounced": true,
   "depth": 7,
   "from": "380b13",
   "from_how": "near"
@@ -3068,6 +3086,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "Added only to carry the two numbered arguments.",
+  "unannounced": true,
   "depth": 8,
   "from": "380b13",
   "from_how": "near"
@@ -3152,7 +3171,7 @@
  {
   "id": "A:5.2.2.1.1.1",
   "parent": "A:5.2.2.1.1",
-  "en": "Proof that water is first moist and earth first dry",
+  "en": "Proof that water is primarily moist and earth primarily dry",
   "la": "Quod autem aqua sit primo humida et terra sit primo sicca, ipse probat per duas rationes",
   "said": "4.7.1",
   "first": "4.7.1",
@@ -3161,6 +3180,8 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "Added only to carry the two numbered arguments.",
+  "en_draft": "Proof that water is first moist and earth first dry",
+  "unannounced": true,
   "depth": 6,
   "from": "381b23",
   "from_how": "near"
@@ -3301,6 +3322,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "Added only to carry the two numbered ways.",
+  "unannounced": true,
   "depth": 10,
   "from": "382a8",
   "from_how": "near"
@@ -3426,6 +3448,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "Added only to carry the three signs; it lies inside the bare pointer \"quaecumque quidem\".",
+  "unannounced": true,
   "depth": 8,
   "from": "382b29",
   "from_how": "cue"
@@ -3536,6 +3559,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "A bare lecture opening; nothing announced it by number.",
+  "unannounced": true,
   "depth": 8,
   "from": "384b34",
   "from_how": "near"
@@ -3648,6 +3672,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "A bare lecture opening; nothing announced it by number.",
+  "unannounced": true,
   "depth": 8,
   "from": "384b34",
   "from_how": "near"
@@ -3664,6 +3689,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "A bare lecture opening; nothing announced it by number.",
+  "unannounced": true,
   "depth": 8,
   "from": "384b34",
   "from_how": "near"

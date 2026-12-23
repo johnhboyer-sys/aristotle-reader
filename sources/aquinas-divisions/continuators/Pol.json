@@ -228,6 +228,7 @@
   "lectio": "3.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Exchange and common defence as not the end of the city",
   "depth": 7,
   "from": "1280a34",
   "from_how": "cue"
@@ -259,6 +260,7 @@
   "lectio": "3.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The city as not instituted for common defence, exchange, or contracts",
   "depth": 9,
   "from": "1280a34",
   "from_how": "cue"
@@ -367,6 +369,7 @@
   "lectio": "3.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Neighbourhood, intermarriage, exchange, and defence as not making one city",
   "depth": 9,
   "from": "1280b12",
   "from_how": "cue"
@@ -513,7 +516,7 @@
  {
   "id": "P1:2.1.2.1",
   "parent": "P1:2.1.2",
-  "en": "Objections to the rule of each claimant",
+  "en": "Objections to rule by the multitude, the few, or one virtuous man",
   "la": "In prima facit quod dictum est",
   "said": "3.8.2",
   "first": "3.8.2",
@@ -521,6 +524,7 @@
   "lectio": "3.8",
   "broad": true,
   "by": "Peter of Auvergne",
+  "en_draft": "Objections to the rule of each claimant",
   "depth": 4,
   "from": "1281a13",
   "from_how": "cue"
@@ -674,6 +678,7 @@
   "lectio": "3.8",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Objection to one virtuous man: the others left without honour",
   "depth": 6,
   "from": "1281a32",
   "from_how": "cue"
@@ -1471,7 +1476,7 @@
  {
   "id": "P1:2.2.2.2.1.1",
   "parent": "P1:2.2.2.2.1",
-  "en": "Wealth, noble birth, liberty, and virtue as necessary to the city",
+  "en": "Wealth, noble birth, freedom, and virtue as necessary to the city",
   "la": "Primo proponit quod de bonis illis, quae ordinantur ad civitatem, rationabiliter aliquis dubitabit",
   "said": "3.11.1",
   "first": "3.11.1",
@@ -1479,6 +1484,7 @@
   "lectio": "3.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Wealth, noble birth, liberty, and virtue as necessary to the city",
   "depth": 6,
   "from": "1283a14",
   "from_how": "near"
@@ -1501,7 +1507,7 @@
  {
   "id": "P1:2.2.2.2.2",
   "parent": "P1:2.2.2.2",
-  "en": "Whether rule is distributed by excess in any of these goods",
+  "en": "Whether rule is distributed by excess in any of the goods that make up the city",
   "la": "In secunda inquirit, utrum secundum excessum illorum debeat fieri",
   "said": "3.11.1",
   "first": "3.11.3",
@@ -1509,6 +1515,7 @@
   "lectio": "3.11",
   "broad": true,
   "by": "Peter of Auvergne",
+  "en_draft": "Whether rule is distributed by excess in any of these goods",
   "depth": 5,
   "from": "1283a26",
   "from_how": "cue"
@@ -1546,7 +1553,7 @@
  {
   "id": "P1:2.2.2.2.2.1.1.1",
   "parent": "P1:2.2.2.2.2.1.1",
-  "en": "The claims to rule by wealth, liberty, virtue, and multitude",
+  "en": "The claims to rule by wealth, freedom, virtue, and multitude",
   "la": "In prima facit quod dictum est",
   "said": "3.11.3",
   "first": "3.11.3",
@@ -1554,6 +1561,7 @@
   "lectio": "3.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The claims to rule by wealth, liberty, virtue, and multitude",
   "depth": 8,
   "from": "1283a26",
   "from_how": "cue"
@@ -1576,7 +1584,7 @@
  {
   "id": "P1:2.2.2.2.2.1.1.1.2",
   "parent": "P1:2.2.2.2.2.1.1.1",
-  "en": "The claim to rule by liberty and noble birth",
+  "en": "The claim to rule by freedom and noble birth",
   "la": "Secundo, quod secundum dignitatem libertatis",
   "said": "3.11.3",
   "first": "3.11.4",
@@ -1584,6 +1592,7 @@
   "lectio": "3.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The claim to rule by liberty and noble birth",
   "depth": 9,
   "from": "1283a33",
   "from_how": "cue"
@@ -1728,7 +1737,7 @@
  {
   "id": "P1:2.2.2.2.2.2",
   "parent": "P1:2.2.2.2.2",
-  "en": "Solution to the doubt by which good rule is distributed",
+  "en": "Solution to the doubt about the good by which rule is distributed",
   "la": "Secundo solvit dubitationem",
   "said": "3.11.3",
   "first": "3.11.11",
@@ -1736,6 +1745,7 @@
   "lectio": "3.11",
   "broad": true,
   "by": "Peter of Auvergne",
+  "en_draft": "Solution to the doubt by which good rule is distributed",
   "depth": 6,
   "from": "1283b27",
   "from_how": "cue"
@@ -1863,7 +1873,7 @@
  {
   "id": "P1:2.2.2.2.2.2.2.2.1.2",
   "parent": "P1:2.2.2.2.2.2.2.2.1",
-  "en": "Grounds for holding the man of surpassing virtue no part of the city",
+  "en": "Exclusion of the man of surpassing virtue: arguments, objection, and correction",
   "la": "Secundo arguit ad eam",
   "said": "3.12.3",
   "first": "3.12.4",
@@ -1871,6 +1881,7 @@
   "lectio": "3.12",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Grounds for holding the man of surpassing virtue no part of the city",
   "depth": 10,
   "from": "1284a9",
   "from_how": "cue"
@@ -2735,7 +2746,7 @@
  {
   "id": "P1:3.1.1.2.2.1.1.1.2.2.2.2.1.1",
   "parent": "P1:3.1.1.2.2.1.1.1.2.2.2.2.1",
-  "en": "The doubt on particular cases: one judge or many",
+  "en": "The ruler as lord only where law fails: the doubt between one and many",
   "la": "Primo ponit dubitationem",
   "said": "3.14.5",
   "first": "3.14.5",
@@ -2743,6 +2754,7 @@
   "lectio": "3.14",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The doubt on particular cases: one judge or many",
   "depth": 14,
   "from": "1286a21",
   "from_how": "cue"
@@ -4437,7 +4449,7 @@
  {
   "id": "P2:1.2.1.1.1.1.2.2.2.1",
   "parent": "P2:1.2.1.1.1.1.2.2.2",
-  "en": "Freedom and wealth as distinguishing them per se, number per accidens",
+  "en": "Freedom and wealth as distinguishing democracy and oligarchy per se, number per accidens",
   "la": "In prima proponit quod per se determinantur libertate et divitiis, et per accidens multitudine et paucitate",
   "said": "4.2.11",
   "first": "4.2.11",
@@ -4445,6 +4457,7 @@
   "lectio": "4.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Freedom and wealth as distinguishing them per se, number per accidens",
   "depth": 12,
   "from": "1290a40",
   "from_how": "cue"
@@ -4467,7 +4480,7 @@
  {
   "id": "P2:1.2.1.1.1.1.2.2.2.2.1",
   "parent": "P2:1.2.1.1.1.1.2.2.2.2",
-  "en": "Proof that number does not distinguish them per se",
+  "en": "Proof that number does not distinguish democracy and oligarchy per se",
   "la": "Et primo probat quod multitudine et paucitate per se non distinguuntur nec determinantur",
   "said": "4.2.12",
   "first": "4.2.12",
@@ -4475,6 +4488,7 @@
   "lectio": "4.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof that number does not distinguish them per se",
   "depth": 13,
   "from": "1290b4",
   "from_how": "cue"
@@ -4786,7 +4800,7 @@
  {
   "id": "P2:1.2.1.1.1.2.1.2.2.2.2.2",
   "parent": "P2:1.2.1.1.1.2.1.2.2.2.2",
-  "en": "The judging part",
+  "en": "The judicial part",
   "la": "In secunda, quod iudicativum",
   "said": "4.3.5",
   "first": "4.3.8",
@@ -4794,6 +4808,7 @@
   "lectio": "4.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The judging part",
   "depth": 14,
   "from": "1291a22",
   "from_how": "cue"
@@ -4801,7 +4816,7 @@
  {
   "id": "P2:1.2.1.1.1.2.1.2.2.2.2.3",
   "parent": "P2:1.2.1.1.1.2.1.2.2.2.2",
-  "en": "The deliberating part",
+  "en": "The deliberative part",
   "la": "Et in tertia, quod consiliativum",
   "said": "4.3.5",
   "first": "4.3.9",
@@ -4809,6 +4824,7 @@
   "lectio": "4.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The deliberating part",
   "depth": 14,
   "from": "1291a27",
   "from_how": "cue"
@@ -4938,7 +4954,7 @@
  {
   "id": "P2:1.2.1.1.2.2",
   "parent": "P2:1.2.1.1.2",
-  "en": "The several kinds of these polities, in general and one by one",
+  "en": "The several kinds of democracy, oligarchy, and aristocracy, in general and one by one",
   "la": "Secundo prosequitur",
   "said": "4.4.1",
   "first": "4.4.2",
@@ -4946,6 +4962,7 @@
   "lectio": "4.4",
   "broad": true,
   "by": "Peter of Auvergne",
+  "en_draft": "The several kinds of these polities, in general and one by one",
   "depth": 8,
   "from": "1291b17",
   "from_how": "cue"
@@ -4998,7 +5015,7 @@
  {
   "id": "P2:1.2.1.1.2.2.2",
   "parent": "P2:1.2.1.1.2.2",
-  "en": "The kinds of these polities one by one",
+  "en": "The kinds of democracy, oligarchy, and aristocracy one by one",
   "la": "Secundo in speciali et divisim",
   "said": "4.4.2",
   "first": "4.4.4",
@@ -5006,6 +5023,7 @@
   "lectio": "4.4",
   "broad": true,
   "by": "Peter of Auvergne",
+  "en_draft": "The kinds of these polities one by one",
   "depth": 9,
   "from": "1291b30",
   "from_how": "cue"
@@ -5228,7 +5246,7 @@
  {
   "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2.2",
   "parent": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2",
-  "en": "How the demagogues bring this democracy about",
+  "en": "How the demagogues bring about democracy that rules by decree",
   "la": "In secunda assignat causam popularis reipublicae praedictae ex dictis",
   "said": "4.4.9",
   "first": "4.4.11",
@@ -5236,6 +5254,7 @@
   "lectio": "4.4",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "How the demagogues bring this democracy about",
   "depth": 16,
   "from": "1292a23",
   "from_how": "cue"
@@ -5288,7 +5307,7 @@
  {
   "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.2.1",
   "parent": "P2:1.2.1.1.2.2.2.1.1.1.a5.2",
-  "en": "Proof that it is not properly a polity",
+  "en": "Proof that rule by decree is not properly a polity",
   "la": "Et primo declarat, quod non est proprie politia",
   "said": "4.4.13",
   "first": "4.4.13",
@@ -5296,6 +5315,7 @@
   "lectio": "4.4",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof that it is not properly a polity",
   "depth": 15,
   "from": "1292a30",
   "from_how": "cue"
@@ -5303,7 +5323,7 @@
  {
   "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.2.2",
   "parent": "P2:1.2.1.1.2.2.2.1.1.1.a5.2",
-  "en": "Proof that it is not properly a democracy",
+  "en": "Proof that rule by decree is not properly a democracy",
   "la": "Secundo, quod proprie non est popularis",
   "said": "4.4.13",
   "first": "4.4.14",
@@ -5311,6 +5331,7 @@
   "lectio": "4.4",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof that it is not properly a democracy",
   "depth": 15,
   "from": "1292a34",
   "from_how": "cue"
@@ -5407,6 +5428,7 @@
   "broad": true,
   "by": "Peter of Auvergne",
   "unsure": "No division announced it: 4.4.4 gives two members, the kinds and their reasons. The lemma of the second, \"non oportet autem\", seems to open here.",
+  "unannounced": true,
   "depth": 11,
   "from": "1292b5",
   "from_how": "near"
@@ -5429,7 +5451,7 @@
  {
   "id": "P2:1.2.1.1.2.2.2.1.2.2",
   "parent": "P2:1.2.1.1.2.2.2.1.2",
-  "en": "Cause of this mixture: the gradual change from polity to polity",
+  "en": "Cause of living by one polity under another's laws: gradual change of polity",
   "la": "In secunda, ostendit propter quam causam illud contingit",
   "said": "4.5.1",
   "first": "4.5.2",
@@ -5437,6 +5459,7 @@
   "lectio": "4.5",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Cause of this mixture: the gradual change from polity to polity",
   "depth": 12,
   "from": "1292b17",
   "from_how": "cue"
@@ -6166,7 +6189,7 @@
  {
   "id": "P2:1.2.1.2.2.1.2.2.2.3",
   "parent": "P2:1.2.1.2.2.1.2.2.2",
-  "en": "What must be observed in a well-mixed polity",
+  "en": "What must be observed in a well-mixed polity: both extremes, neither, and self-preservation",
   "la": "Tertio declarat quid oportet observari in politia bene mixta",
   "said": "4.8.5",
   "first": "4.8.7",
@@ -6174,6 +6197,7 @@
   "lectio": "4.8",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "What must be observed in a well-mixed polity",
   "depth": 12,
   "from": "1294b34",
   "from_how": "cue"
@@ -7156,7 +7180,7 @@
  {
   "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.1",
   "parent": "P2:1.2.1.4.2.2.3.2.1.1.1.1",
-  "en": "The five matters of these laws: assembly, magistracies, judgment, arms, and exercise",
+  "en": "The five matters of oligarchy's excluding laws: assembly, magistracies, judgment, arms, and exercise",
   "la": "et primo tangit ea de quibus feruntur leges",
   "said": "4.11.8",
   "first": "4.11.8",
@@ -7164,6 +7188,7 @@
   "lectio": "4.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The five matters of these laws: assembly, magistracies, judgment, arms, and exercise",
   "depth": 15,
   "from": "1297a14",
   "from_how": "cue"
@@ -7171,7 +7196,7 @@
  {
   "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.2",
   "parent": "P2:1.2.1.4.2.2.3.2.1.1.1.1",
-  "en": "The laws themselves on these matters",
+  "en": "Oligarchy's excluding laws on each of the five matters",
   "la": "Secundo tangit leges ipsas",
   "said": "4.11.8",
   "first": "4.11.9",
@@ -7179,6 +7204,7 @@
   "lectio": "4.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The laws themselves on these matters",
   "depth": 15,
   "from": "1297a14",
   "from_how": "cue"
@@ -8195,7 +8221,7 @@
  {
   "id": "P2:1.2.2.2.2.2.1.1.2.2.1.2.2",
   "parent": "P2:1.2.2.2.2.2.1.1.2.2.1.2",
-  "en": "Reply to the objection that one care hinders another",
+  "en": "Reply to objections: small cities' offices as the same in kind, and not impeding one another",
   "la": "In secunda respondet obiectioni quae posset fieri",
   "said": "4.13.6",
   "first": "4.13.7",
@@ -8203,6 +8229,7 @@
   "lectio": "4.13",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Reply to the objection that one care hinders another",
   "depth": 15,
   "from": "1299b4",
   "from_how": "cue"
@@ -8838,7 +8865,7 @@
  {
   "id": "P2:1.2.2.2.3.2.1.1",
   "parent": "P2:1.2.2.2.3.2.1",
-  "en": "The eight kinds of judgment",
+  "en": "Eight kinds of judgment, from the correction of lawbreakers to small exchanges",
   "la": "In prima facit quod dictum est",
   "said": "4.15.2",
   "first": "4.15.2",
@@ -8846,6 +8873,7 @@
   "lectio": "4.15",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The eight kinds of judgment",
   "depth": 10,
   "from": "1300b19",
   "from_how": "cue"
@@ -9005,6 +9033,36 @@
   "by": "Peter of Auvergne",
   "arg": true,
   "depth": 11,
+  "from": "1300b19",
+  "from_how": "near"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a7.1",
+  "parent": "P2:1.2.2.2.3.2.1.1.a7",
+  "en": "Judgment of disputes of strangers with one another",
+  "la": "Quaedam quae est iudicativa controversiae quae est inter peregrinos adinvicem",
+  "said": "4.15.2",
+  "first": "4.15.2",
+  "ibi": null,
+  "lectio": "4.15",
+  "broad": false,
+  "by": "Peter of Auvergne",
+  "depth": 12,
+  "from": "1300b19",
+  "from_how": "near"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a7.2",
+  "parent": "P2:1.2.2.2.3.2.1.1.a7",
+  "en": "Judgment of disputes between strangers and citizens",
+  "la": "Alia est iudicativa de disceptatione quae est inter peregrinos extraneos et cives",
+  "said": "4.15.2",
+  "first": "4.15.2",
+  "ibi": null,
+  "lectio": "4.15",
+  "broad": false,
+  "by": "Peter of Auvergne",
+  "depth": 12,
   "from": "1300b19",
   "from_how": "near"
  },
@@ -9532,7 +9590,7 @@
  {
   "id": "P3:2.1.1.1.1.2.2.2.1",
   "parent": "P3:2.1.1.1.1.2.2.2",
-  "en": "Democracy's claim from liberty, oligarchy's from riches",
+  "en": "Democracy's claim from freedom, oligarchy's from riches",
   "la": "Et primo facit hoc",
   "said": "5.1.13",
   "first": "5.1.13",
@@ -9540,6 +9598,7 @@
   "lectio": "5.1",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Democracy's claim from liberty, oligarchy's from riches",
   "depth": 11,
   "from": "1301b35",
   "from_how": "cue"
@@ -9662,7 +9721,6 @@
   "lectio": "5.2",
   "broad": true,
   "by": "Peter of Auvergne",
-  "unsure": "-",
   "note": "5.2.1 opens with no lemma of its own; \"sunt autem\" is also the lemma of 5.1.6",
   "depth": 7,
   "from": "1302a16",
@@ -10429,7 +10487,6 @@
   "lectio": "5.3",
   "broad": false,
   "by": "Peter of Auvergne",
-  "unsure": "-",
   "note": "The part opens (5.3.9) at \"transmutatur autem\", not at the lemma announced",
   "depth": 9,
   "from": "1304a13",
@@ -10438,7 +10495,7 @@
  {
   "id": "P3:2.1.1.1.2.1.2.1",
   "parent": "P3:2.1.1.1.2.1.2",
-  "en": "Change through the fame or growth of some part of the city",
+  "en": "Change into oligarchy or democracy from the fame or growth of one part",
   "la": "Et primo proponit",
   "said": "5.3.9",
   "first": "5.3.9",
@@ -10446,6 +10503,7 @@
   "lectio": "5.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Change through the fame or growth of some part of the city",
   "depth": 10,
   "from": "1304a13",
   "from_how": "near"
@@ -10820,7 +10878,6 @@
   "lectio": "5.4",
   "broad": false,
   "by": "Peter of Auvergne",
-  "unsure": "-",
   "note": "The part opens (5.4.8) at \"fere autem\"; \"et in Rhodo\" is the lemma of the second example",
   "depth": 13,
   "from": "1305a2",
@@ -10937,7 +10994,7 @@
  {
   "id": "P3:2.1.1.1.2.2.1.2.2.1",
   "parent": "P3:2.1.1.1.2.2.1.2.2",
-  "en": "The mode of the change into the newest democracy",
+  "en": "The mode of the change from the first democracy into the new",
   "la": "Et primo tangit modum",
   "said": "5.4.13",
   "first": "5.4.13",
@@ -10945,6 +11002,7 @@
   "lectio": "5.4",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The mode of the change into the newest democracy",
   "depth": 12,
   "from": "1305a28",
   "from_how": "cue"
@@ -11275,7 +11333,7 @@
  {
   "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a5.2",
   "parent": "P3:2.1.1.1.2.2.2.1.1.2.2.a5",
-  "en": "When oligarchy is most changed",
+  "en": "When oligarchy is most changed: in war and in peace",
   "la": "In secunda declarat quando fit transmutatio paucorum potentiae secundum hunc modum et alios magis",
   "said": "5.5.10",
   "first": "5.5.11",
@@ -11283,6 +11341,7 @@
   "lectio": "5.5",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "When oligarchy is most changed",
   "depth": 15,
   "from": "1306a19",
   "from_how": "cue"
@@ -11390,7 +11449,6 @@
   "lectio": "5.6",
   "broad": true,
   "by": "Peter of Auvergne",
-  "unsure": "-",
   "note": "5.4.1 announces aristocracy alone; 5.6.1 joins to it \"reipublicae distinctae contra alias\"",
   "depth": 9,
   "from": "1306b22",
@@ -11609,6 +11667,7 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "unsure": "not announced ahead; made a part so that the two counted reasons have a place",
+  "unannounced": true,
   "depth": 16,
   "from": "1307a7",
   "from_how": "cue"
@@ -11845,7 +11904,7 @@
  {
   "id": "P3:2.1.1.2.2.1",
   "parent": "P3:2.1.1.2.2",
-  "en": "The source of the precepts: preservation from the contraries of corruption",
+  "en": "The source of the precepts: the contraries of the causes of corruption",
   "la": "In prima ostendit unde possunt accipi elementa per quae salvantur respublicae",
   "said": "5.7.2",
   "first": "5.7.2",
@@ -11853,6 +11912,7 @@
   "lectio": "5.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The source of the precepts: preservation from the contraries of corruption",
   "depth": 8,
   "from": "1307b27",
   "from_how": "cue"
@@ -11950,7 +12010,7 @@
  {
   "id": "P3:2.1.1.2.2.2.1.3.2",
   "parent": "P3:2.1.1.2.2.2.1.3",
-  "en": "The precept concluded: popular institutions where many are alike",
+  "en": "Popular institutions to be introduced where many are alike",
   "la": "Secundo ex illo concludit elementum suum",
   "said": "5.7.5",
   "first": "5.7.6",
@@ -11958,6 +12018,7 @@
   "lectio": "5.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The precept concluded: popular institutions where many are alike",
   "depth": 11,
   "from": "1308a13",
   "from_how": "cue"
@@ -12253,7 +12314,7 @@
  {
   "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1",
   "parent": "P3:2.1.1.2.2.2.2.2.3.1.1",
-  "en": "General precept for all polities: no office to be a source of gain",
+  "en": "General precept for all polities, on gain from office",
   "la": "In prima ponit elementum generale quantum ad omnes respublicas",
   "said": "5.7.15",
   "first": "5.7.15",
@@ -12261,6 +12322,7 @@
   "lectio": "5.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "General precept for all polities: no office to be a source of gain",
   "depth": 14,
   "from": "1308b31",
   "from_how": "cue"
@@ -12268,7 +12330,7 @@
  {
   "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.1",
   "parent": "P3:2.1.1.2.2.2.2.2.3.1.1.1",
-  "en": "Offices to be neither sold nor gainful to the ruler",
+  "en": "No office to be a source of gain",
   "la": "In prima ponit documentum",
   "said": "5.7.15",
   "first": "5.7.15",
@@ -12276,6 +12338,7 @@
   "lectio": "5.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Offices to be neither sold nor gainful to the ruler",
   "depth": 15,
   "from": "1308b31",
   "from_how": "cue"
@@ -12685,7 +12748,7 @@
  {
   "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a2.1",
   "parent": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a2",
-  "en": "Why virtue is needed besides power and love of the polity",
+  "en": "Whether virtue is needed besides power and love of the polity",
   "la": "Et primo movet eam",
   "said": "5.7.26",
   "first": "5.7.26",
@@ -12693,6 +12756,7 @@
   "lectio": "5.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Why virtue is needed besides power and love of the polity",
   "depth": 16,
   "from": "1309b8",
   "from_how": "cue"
@@ -12745,7 +12809,7 @@
  {
   "id": "P3:2.1.1.2.2.2.2.2.4.1",
   "parent": "P3:2.1.1.2.2.2.2.2.4",
-  "en": "The part that wills the polity to be stronger than the rest",
+  "en": "Making those who want the polity preserved stronger than those who do not",
   "la": "Et primo ponit elementum",
   "said": "5.7.29",
   "first": "5.7.29",
@@ -12753,6 +12817,7 @@
   "lectio": "5.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The part that wills the polity to be stronger than the rest",
   "depth": 12,
   "from": "1309b16",
   "from_how": "cue"
@@ -12910,7 +12975,7 @@
  {
   "id": "P3:2.1.1.2.2.2.2.2.5.2.2",
   "parent": "P3:2.1.1.2.2.2.2.2.5.2",
-  "en": "Refutation of the error: life according to the polity as liberty, not slavery",
+  "en": "Refutation of the error: life according to the polity as freedom, not slavery",
   "la": "In secunda removet",
   "said": "5.7.35",
   "first": "5.7.36",
@@ -12918,6 +12983,7 @@
   "lectio": "5.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Refutation of the error: life according to the polity as liberty, not slavery",
   "depth": 13,
   "from": "1310a34",
   "from_how": "cue"
@@ -14701,7 +14767,7 @@
  {
   "id": "P3:2.1.2.1.2.2.2.2.2.1.2.3",
   "parent": "P3:2.1.2.1.2.2.2.2.2.1.2",
-  "en": "Comparison with the free and venerable: no delight in them",
+  "en": "Comparison with the free and venerable: the tyrant as delighting in neither",
   "la": "In tertia ponit alium modum in comparatione ad liberum et venerabilem",
   "said": "5.11.14",
   "first": "5.11.17",
@@ -14709,6 +14775,7 @@
   "lectio": "5.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Comparison with the free and venerable: no delight in them",
   "depth": 14,
   "from": "1314a5",
   "from_how": "cue"
@@ -14731,7 +14798,7 @@
  {
   "id": "P3:2.1.2.1.2.2.2.2.2.1.3",
   "parent": "P3:2.1.2.1.2.2.2.2.2.1",
-  "en": "Reduction of all these modes to three aims of the tyrant",
+  "en": "Reduction of all the modes of intensifying tyranny to three aims",
   "la": "reducit istos modos omnes ad tres",
   "said": "5.11.19",
   "first": "5.11.19",
@@ -14740,6 +14807,8 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "unsure": "answers to no announced member (5.11.4 announces two); made a part because he divides it, \"primo ... secundo\"",
+  "en_draft": "Reduction of all these modes to three aims of the tyrant",
+  "unannounced": true,
   "depth": 13,
   "from": "1314a14",
   "from_how": "cue"
@@ -14810,7 +14879,7 @@
  {
   "id": "P3:2.1.2.1.2.2.2.2.2.1.3.2",
   "parent": "P3:2.1.2.1.2.2.2.2.2.1.3",
-  "en": "All tyrannical practices reduced to the three aims",
+  "en": "Recapitulation of the three aims of the tyrant",
   "la": "Secundo recolligit illos",
   "said": "5.11.19",
   "first": "5.11.20",
@@ -14818,6 +14887,7 @@
   "lectio": "5.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "All tyrannical practices reduced to the three aims",
   "depth": 14,
   "from": "1314a25",
   "from_how": "cue"
@@ -15266,7 +15336,7 @@
  {
   "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.4",
   "parent": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1",
-  "en": "Conduct as to removal from power: by degrees",
+  "en": "Conduct as to removing others from power: by degrees",
   "la": "Quarto qualiter quo ad demissionem a principatu",
   "said": "5.12.2",
   "first": "5.12.16",
@@ -15274,6 +15344,7 @@
   "lectio": "5.12",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Conduct as to removal from power: by degrees",
   "depth": 16,
   "from": "1315a12",
   "from_how": "cue"
@@ -15290,6 +15361,7 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "unsure": "answers to no announced member (5.12.2 announces four, this would be a fifth); made a part because he divides it, \"primo ... secundo\"",
+  "unannounced": true,
   "depth": 16,
   "from": "1315a14",
   "from_how": "cue"
@@ -15794,7 +15866,6 @@
   "lectio": "5.13",
   "broad": false,
   "by": "Peter of Auvergne",
-  "unsure": "-",
   "note": "The part opens (5.13.12) at \"multisque existentibus\"; \"in multisque\" is the lemma of the second argument",
   "depth": 8,
   "from": "1316b14",
@@ -16181,7 +16252,7 @@
  {
   "id": "P4:1.1.2.1.1.1.1",
   "parent": "P4:1.1.2.1.1.1",
-  "en": "What democracy supposes: liberty, and the conditions that follow",
+  "en": "What democracy supposes: freedom, and the conditions that follow",
   "la": "Circa primum, primo facit quod dictum est",
   "said": "6.2.1",
   "first": "6.2.1",
@@ -16189,6 +16260,7 @@
   "lectio": "6.2",
   "broad": true,
   "by": "Peter of Auvergne",
+  "en_draft": "What democracy supposes: liberty, and the conditions that follow",
   "depth": 7,
   "from": "1317a40",
   "from_how": "near"
@@ -16211,7 +16283,7 @@
  {
   "id": "P4:1.1.2.1.1.1.1.1.1",
   "parent": "P4:1.1.2.1.1.1.1.1",
-  "en": "Liberty as the first and principal supposition of democracy",
+  "en": "Freedom as the first and principal supposition of democracy",
   "la": "primo praemittit unam suppositionem primam et principalem",
   "said": "6.2.1",
   "first": "6.2.1",
@@ -16219,6 +16291,7 @@
   "lectio": "6.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Liberty as the first and principal supposition of democracy",
   "depth": 9,
   "from": "1317a40",
   "from_how": "near"
@@ -16226,7 +16299,7 @@
  {
   "id": "P4:1.1.2.1.1.1.1.1.2",
   "parent": "P4:1.1.2.1.1.1.1.1",
-  "en": "The two effects of liberty in democracy",
+  "en": "The two effects of freedom in democracy",
   "la": "Secundo cum dicit, libertatis autem et cetera, subdividit eam in duas",
   "said": "6.2.1",
   "first": "6.2.2",
@@ -16234,6 +16307,7 @@
   "lectio": "6.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The two effects of liberty in democracy",
   "depth": 9,
   "from": "1317b2",
   "from_how": "cue"
@@ -16273,7 +16347,7 @@
  {
   "id": "P4:1.1.2.1.1.1.1.1.2.a2.1",
   "parent": "P4:1.1.2.1.1.1.1.1.2.a2",
-  "en": "Living as one wills, the work of liberty",
+  "en": "Living as one wills, the work of freedom",
   "la": "Et primo ponit ipsum",
   "said": "6.2.3",
   "first": "6.2.3",
@@ -16281,6 +16355,7 @@
   "lectio": "6.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Living as one wills, the work of liberty",
   "depth": 11,
   "from": "1317b2",
   "from_how": "cue"
@@ -16609,7 +16684,7 @@
  {
   "id": "P4:1.1.2.1.1.1.2.1",
   "parent": "P4:1.1.2.1.1.1.2",
-  "en": "The doubt: whether equality goes by numbers, by groups, or by the majority",
+  "en": "The doubt: whether equality means equal classes, delegates chosen from each, or rule by the majority",
   "la": "Primo enim movet eam",
   "said": "6.3.1",
   "first": "6.3.1",
@@ -16617,6 +16692,7 @@
   "lectio": "6.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The doubt: whether equality goes by numbers, by groups, or by the majority",
   "depth": 8,
   "from": "1318a3",
   "from_how": "near"
@@ -16639,7 +16715,7 @@
  {
   "id": "P4:1.1.2.1.1.1.2.2.1",
   "parent": "P4:1.1.2.1.1.1.2.2",
-  "en": "The two opinions: the just as what the majority judges, or the richer",
+  "en": "The just as what the majority judges, for democrats, or the richer, for oligarchs",
   "la": "tangit quorumdam opinionem primo",
   "said": "6.3.2",
   "first": "6.3.2",
@@ -16647,6 +16723,7 @@
   "lectio": "6.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The two opinions: the just as what the majority judges, or the richer",
   "depth": 9,
   "from": "1318a18",
   "from_how": "cue"
@@ -17218,7 +17295,7 @@
  {
   "id": "P4:1.1.2.1.1.2.1.2.2",
   "parent": "P4:1.1.2.1.1.2.1.2",
-  "en": "Lesson: no assemblies without those who live in the country",
+  "en": "Precept: no assemblies without those who live in the country",
   "la": "Secundo concludit documentum cum dicit, quare oportet",
   "said": "6.4.16",
   "first": "6.4.17",
@@ -17226,6 +17303,7 @@
   "lectio": "6.4",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Lesson: no assemblies without those who live in the country",
   "depth": 9,
   "from": "1319a36",
   "from_how": "cue"
@@ -17355,7 +17433,7 @@
  {
   "id": "P4:1.1.2.1.1.2.2.2.2.1.a1",
   "parent": "P4:1.1.2.1.1.2.2.2.2.1",
-  "en": "First lesson",
+  "en": "First precept",
   "la": "Circa primum ponit primo documentum illud",
   "said": "6.5.3",
   "first": "6.5.3",
@@ -17364,6 +17442,7 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "arg": true,
+  "en_draft": "First lesson",
   "depth": 11,
   "from": "1319b6",
   "from_how": "cue"
@@ -17386,7 +17465,7 @@
  {
   "id": "P4:1.1.2.1.1.2.2.2.2.1.a1.2",
   "parent": "P4:1.1.2.1.1.2.2.2.2.1.a1",
-  "en": "Limit of the addition: until the people outweigh the rich and middle",
+  "en": "Foreigners to be added only until the people outweigh the rich, nobles, and middle citizens",
   "la": "docet ipsum moderari",
   "said": "6.5.3",
   "first": "6.5.4",
@@ -17394,6 +17473,7 @@
   "lectio": "6.5",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Limit of the addition: until the people outweigh the rich and middle",
   "depth": 12,
   "from": "1319b11",
   "from_how": "cue"
@@ -17433,7 +17513,7 @@
  {
   "id": "P4:1.1.2.1.1.2.2.2.2.1.a2",
   "parent": "P4:1.1.2.1.1.2.2.2.2.1",
-  "en": "Second lesson",
+  "en": "Second precept",
   "la": "ponit secundum documentum",
   "said": "6.5.5",
   "first": "6.5.5",
@@ -17442,6 +17522,7 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "arg": true,
+  "en_draft": "Second lesson",
   "depth": 11,
   "from": "1319b19",
   "from_how": "cue"
@@ -17481,7 +17562,7 @@
  {
   "id": "P4:1.1.2.1.1.2.2.2.2.1.a3",
   "parent": "P4:1.1.2.1.1.2.2.2.2.1",
-  "en": "Third lesson",
+  "en": "Third precept",
   "la": "ponit tertium",
   "said": "6.5.6",
   "first": "6.5.6",
@@ -17490,6 +17571,7 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "arg": true,
+  "en_draft": "Third lesson",
   "depth": 11,
   "from": "1319b19",
   "from_how": "cue"
@@ -17497,7 +17579,7 @@
  {
   "id": "P4:1.1.2.1.1.2.2.2.2.1.a4",
   "parent": "P4:1.1.2.1.1.2.2.2.2.1",
-  "en": "Fourth lesson",
+  "en": "Fourth precept",
   "la": "ponit quartum",
   "said": "6.5.7",
   "first": "6.5.7",
@@ -17506,6 +17588,7 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "arg": true,
+  "en_draft": "Fourth lesson",
   "depth": 11,
   "from": "1319b30",
   "from_how": "cue"
@@ -17543,7 +17626,7 @@
  {
   "id": "P4:1.1.2.1.1.2.2.2.2.2.2",
   "parent": "P4:1.1.2.1.1.2.2.2.2.2",
-  "en": "Lessons for relaxing the last democracy",
+  "en": "Precepts for relaxing the last democracy",
   "la": "Secundo cum dicit, qui autem demagogi ponit documenta",
   "said": "6.5.8",
   "first": "6.5.9",
@@ -17551,6 +17634,7 @@
   "lectio": "6.5",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Lessons for relaxing the last democracy",
   "depth": 11,
   "from": "1320a4",
   "from_how": "cue"
@@ -17573,7 +17657,7 @@
  {
   "id": "P4:1.1.2.1.1.2.2.2.2.2.2.2",
   "parent": "P4:1.1.2.1.1.2.2.2.2.2.2",
-  "en": "Public punishments as few",
+  "en": "Public punishments to be avoided or kept few, as sources of dissension",
   "la": "ponit documentum aliud sumptum ex his quae sunt attendenda circa publicas vindictas",
   "said": "6.5.9",
   "first": "6.5.10",
@@ -17581,6 +17665,7 @@
   "lectio": "6.5",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Public punishments as few",
   "depth": 12,
   "from": "1320a11",
   "from_how": "cue"
@@ -17588,7 +17673,7 @@
  {
   "id": "P4:1.1.2.1.1.2.2.2.2.2.2.3",
   "parent": "P4:1.1.2.1.1.2.2.2.2.2.2",
-  "en": "Lessons on assemblies and courts",
+  "en": "Precepts on assemblies and courts",
   "la": "ponit alia, quae accipiuntur ex his, quae circa congregationes et iudicia sunt servanda",
   "said": "6.5.9",
   "first": "6.5.11",
@@ -17596,6 +17681,7 @@
   "lectio": "6.5",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Lessons on assemblies and courts",
   "depth": 12,
   "from": "1320a17",
   "from_how": "cue"
@@ -17969,7 +18055,7 @@
  {
   "id": "P4:1.1.2.1.2.2.2.2.1.2",
   "parent": "P4:1.1.2.1.2.2.2.2.1",
-  "en": "Proof by likeness to sick bodies and ill-built ships",
+  "en": "Proof from sick bodies and ill-built ships that the worst polity needs most care",
   "la": "Secundo cum dicit, sicut enim corpora et cetera probat",
   "said": "6.6.4",
   "first": "6.6.5",
@@ -17977,6 +18063,7 @@
   "lectio": "6.6",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof by likeness to sick bodies and ill-built ships",
   "depth": 10,
   "from": "1320b33",
   "from_how": "cue"
@@ -18278,7 +18365,7 @@
  {
   "id": "P4:1.1.2.1.2.2.2.2.2.2.2.2",
   "parent": "P4:1.1.2.1.2.2.2.2.2.2.2",
-  "en": "Neglect of these elements in present oligarchies",
+  "en": "Neglect of the elements preserving oligarchy by present oligarchs, who seek money rather than honor",
   "la": "tangit dicta non observari nunc in paucorum statibus",
   "said": "6.6.10",
   "first": "6.6.13",
@@ -18286,6 +18373,7 @@
   "lectio": "6.6",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Neglect of these elements in present oligarchies",
   "depth": 12,
   "from": "1321a40",
   "from_how": "cue"
@@ -18686,7 +18774,7 @@
  {
   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1.2",
   "parent": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1",
-  "en": "Proof of the hardness and necessity of the office",
+  "en": "Proof that the office over the condemned is hard and necessary",
   "la": "Secundo cum dicit, gravis quidem igitur et cetera probat",
   "said": "6.7.9",
   "first": "6.7.10",
@@ -18694,6 +18782,7 @@
   "lectio": "6.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof of the hardness and necessity of the office",
   "depth": 16,
   "from": "1322a2",
   "from_how": "cue"
@@ -18701,7 +18790,7 @@
  {
   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1.2.1",
   "parent": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1.2",
-  "en": "Proof of its hardness: the enmities it incurs",
+  "en": "Proof that the office over the condemned is hard: the enmities it incurs",
   "la": "Et primo gravitatis ipsius",
   "said": "6.7.10",
   "first": "6.7.10",
@@ -18709,6 +18798,7 @@
   "lectio": "6.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof of its hardness: the enmities it incurs",
   "depth": 17,
   "from": "1322a2",
   "from_how": "cue"
@@ -18716,7 +18806,7 @@
  {
   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1.2.2",
   "parent": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1.2",
-  "en": "Proof of its necessity: judgments useless without execution",
+  "en": "Proof that the office over the condemned is necessary: judgments are useless without execution",
   "la": "assignat rationem necessitatis",
   "said": "6.7.10",
   "first": "6.7.11",
@@ -18724,6 +18814,7 @@
   "lectio": "6.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof of its necessity: judgments useless without execution",
   "depth": 17,
   "from": "1322a5",
   "from_how": "cue"
@@ -18761,7 +18852,7 @@
  {
   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.2.1.1",
   "parent": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.2.1",
-  "en": "Lessons on dividing accusation, sentence, and execution",
+  "en": "Precepts on dividing accusation, sentence, and execution",
   "la": "Circa primum primo tangit documenta",
   "said": "6.7.12",
   "first": "6.7.12",
@@ -18769,6 +18860,7 @@
   "lectio": "6.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Lessons on dividing accusation, sentence, and execution",
   "depth": 17,
   "from": "1322a8",
   "from_how": "cue"
@@ -18776,7 +18868,7 @@
  {
   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.2.1.2",
   "parent": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.2.1",
-  "en": "Reason for the division: less enmity to each",
+  "en": "Reason for dividing the office over the condemned: less enmity to each holder",
   "la": "Secundo cum dicit, quanto enim et cetera assignat rationem",
   "said": "6.7.12",
   "first": "6.7.13",
@@ -18784,6 +18876,7 @@
   "lectio": "6.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Reason for the division: less enmity to each",
   "depth": 17,
   "from": "1322a15",
   "from_how": "cue"
@@ -18806,7 +18899,7 @@
  {
   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.2",
   "parent": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1",
-  "en": "An accident of this office: the good avoid it, the bad are unsafe",
+  "en": "An accident of the office over the condemned: the difficulty of filling it",
   "la": "tangit quoddam accidens circa ipsum",
   "said": "6.7.9",
   "first": "6.7.15",
@@ -18814,6 +18907,7 @@
   "lectio": "6.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "An accident of this office: the good avoid it, the bad are unsafe",
   "depth": 14,
   "from": "1322a22",
   "from_how": "cue"
@@ -18821,7 +18915,7 @@
  {
   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.2.1",
   "parent": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.2",
-  "en": "The good as avoiding the office, the bad as unsafe in it",
+  "en": "The good as avoiding the office over the condemned, the bad as unsafe in it",
   "la": "Et primo facit hoc",
   "said": "6.7.15",
   "first": "6.7.15",
@@ -18829,6 +18923,7 @@
   "lectio": "6.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The good as avoiding the office, the bad as unsafe in it",
   "depth": 15,
   "from": "1322a22",
   "from_how": "cue"
@@ -18836,7 +18931,7 @@
  {
   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.2.2",
   "parent": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.2",
-  "en": "Remedies: several holders, and by turns",
+  "en": "Remedies for the difficulty of filling the office over the condemned: several holders, by turns",
   "la": "Secundo cum dicit, propter quod et cetera tangit remedia",
   "said": "6.7.15",
   "first": "6.7.16",
@@ -18844,6 +18939,7 @@
   "lectio": "6.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Remedies: several holders, and by turns",
   "depth": 15,
   "from": "1322a26",
   "from_how": "cue"
@@ -19224,6 +19320,7 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "unsure": "Not announced: 7.1.3 promises two members only, and this comes third as a bare \"Deinde cum dicit\". Made a part because he divides it, and its members need a place.",
+  "unannounced": true,
   "depth": 8,
   "from": "1323a34",
   "from_how": "cue"
@@ -20359,7 +20456,7 @@
  {
   "id": "P4:1.2.1.2.2.1.1.1.1",
   "parent": "P4:1.2.1.2.2.1.1.1",
-  "en": "Others' opinion on the size of the city, and its refutation",
+  "en": "Many ancients' opinion on the size of the city, and its refutation",
   "la": "primo ponit opinionem quorumdam de magnitudine civitatis, et reprobat eam",
   "said": "7.3.5",
   "first": "7.3.5",
@@ -20367,6 +20464,7 @@
   "lectio": "7.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Others' opinion on the size of the city, and its refutation",
   "depth": 9,
   "from": "1326a8",
   "from_how": "cue"
@@ -20374,7 +20472,7 @@
  {
   "id": "P4:1.2.1.2.2.1.1.1.1.1",
   "parent": "P4:1.2.1.2.2.1.1.1.1",
-  "en": "Others' opinion: the city as great by the number of its people",
+  "en": "Many ancients' opinion: the city as great by the mere multitude of citizens",
   "la": "Circa primum ponit opinionem aliorum",
   "said": "7.3.5",
   "first": "7.3.5",
@@ -20382,6 +20480,7 @@
   "lectio": "7.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Others' opinion: the city as great by the number of its people",
   "depth": 10,
   "from": "1326a8",
   "from_how": "cue"
@@ -20482,7 +20581,7 @@
  {
   "id": "P4:1.2.1.2.2.1.1.1.2.1.1",
   "parent": "P4:1.2.1.2.2.1.1.1.2.1",
-  "en": "Determinate size as following from the three arguments",
+  "en": "Determinate size as following from operation, principal parts, and government by laws",
   "la": "primo concludit hoc ex praecedentibus",
   "said": "7.3.9",
   "first": "7.3.9",
@@ -20490,6 +20589,7 @@
   "lectio": "7.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Determinate size as following from the three arguments",
   "depth": 11,
   "from": "1326a33",
   "from_how": "cue"
@@ -20527,7 +20627,7 @@
  {
   "id": "P4:1.2.1.2.2.1.1.1.2.1.2.2",
   "parent": "P4:1.2.1.2.2.1.1.1.2.1.2",
-  "en": "The city as neither too few nor too many, by the likeness",
+  "en": "A city of too few or too many citizens as not properly a city",
   "la": "applicat eam ad propositum",
   "said": "7.3.10",
   "first": "7.3.11",
@@ -20535,6 +20635,7 @@
   "lectio": "7.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The city as neither too few nor too many, by the likeness",
   "depth": 12,
   "from": "1326b2",
   "from_how": "cue"
@@ -21237,7 +21338,7 @@
  {
   "id": "P4:1.2.1.2.2.1.2.2.2.2",
   "parent": "P4:1.2.1.2.2.1.2.2.2",
-  "en": "Confirmation from others' saying on guardians",
+  "en": "Confirmation from the saying that guardians love those they know and are harsh to strangers",
   "la": "manifestat hoc ex dicto quorumdam",
   "said": "7.5.8",
   "first": "7.5.9",
@@ -21245,6 +21346,7 @@
   "lectio": "7.5",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Confirmation from others' saying on guardians",
   "depth": 10,
   "from": "1327b38",
   "from_how": "cue"
@@ -21481,7 +21583,7 @@
  {
   "id": "P4:1.2.1.2.2.2.1.1.2.3.1.2",
   "parent": "P4:1.2.1.2.2.2.1.1.2.3.1",
-  "en": "Proof that these operations are necessary: the self-sufficiency of the city",
+  "en": "Proof from the city's self-sufficiency that food, arts, arms, and the rest are necessary",
   "la": "probat eas esse necessarias",
   "said": "7.6.5",
   "first": "7.6.6",
@@ -21489,6 +21591,7 @@
   "lectio": "7.6",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof that these operations are necessary: the self-sufficiency of the city",
   "depth": 12,
   "from": "1328b15",
   "from_how": "cue"
@@ -21827,7 +21930,7 @@
  {
   "id": "P5:1.1.1.2.1.1.1",
   "parent": "P5:1.1.1.2.1.1",
-  "en": "The ancient origins of the two institutions",
+  "en": "The ancient origins of the warriors' distinction and of the common meals",
   "la": "Circa primum primo facit quod dictum est",
   "said": "7.7.9",
   "first": "7.7.9",
@@ -21835,6 +21938,7 @@
   "lectio": "7.7",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The ancient origins of the two institutions",
   "depth": 14,
   "from": "1329a40",
   "from_how": "cue"
@@ -22883,7 +22987,7 @@
  {
   "id": "P5:2.2.2",
   "parent": "P5:2.2",
-  "en": "Reason for not dwelling longer on such matters",
+  "en": "Reason for not dwelling longer on buildings: easy to plan, hard to carry out",
   "la": "Secundo cum dicit, sed immorari et cetera excusat se ab ulteriori consideratione talium",
   "said": "7.9.5",
   "first": "7.9.21",
@@ -22891,6 +22995,7 @@
   "lectio": "7.9",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Reason for not dwelling longer on such matters",
   "depth": 9,
   "from": "1331b18",
   "from_how": "cue"
@@ -23124,7 +23229,7 @@
  {
   "id": "P5:3.2.1.1.2.2.2.1",
   "parent": "P5:3.2.1.1.2.2.2",
-  "en": "How the virtuous man uses both kinds of goods",
+  "en": "The virtuous man's good use of poverty and sickness, riches and health",
   "la": "Et circa hoc, primo ipse declarat qualiter ipse studiosus utitur bonis praedictis utrisque",
   "said": "7.10.6",
   "first": "7.10.6",
@@ -23132,6 +23237,7 @@
   "lectio": "7.10",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "How the virtuous man uses both kinds of goods",
   "depth": 10,
   "from": "1332a19",
   "from_how": "cue"
@@ -23214,7 +23320,7 @@
  {
   "id": "P5:3.2.2.1.1",
   "parent": "P5:3.2.2.1",
-  "en": "The three sources of virtue enumerated",
+  "en": "Natural disposition, custom in acting, and directing reason as making men virtuous",
   "la": "Circa primum, primo proponit per quot et quae efficiuntur studiosi",
   "said": "7.10.13",
   "first": "7.10.13",
@@ -23222,6 +23328,7 @@
   "lectio": "7.10",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The three sources of virtue enumerated",
   "depth": 7,
   "from": "1332a38",
   "from_how": "cue"
@@ -23229,7 +23336,7 @@
  {
   "id": "P5:3.2.2.1.2",
   "parent": "P5:3.2.2.1",
-  "en": "How each of the three contributes to virtue",
+  "en": "How nature, custom, and reason each contribute to virtue",
   "la": "Secundo cum dicit, etenim nasci oportet et cetera declarat",
   "said": "7.10.13",
   "first": "7.10.14",
@@ -23237,6 +23344,7 @@
   "lectio": "7.10",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "How each of the three contributes to virtue",
   "depth": 7,
   "from": "1332a40",
   "from_how": "cue"
@@ -23500,7 +23608,7 @@
  {
   "id": "P5:3.2.2.2.2.1.2.2.2",
   "parent": "P5:3.2.2.2.2.1.2.2",
-  "en": "The kinds of rule in which the conclusion holds",
+  "en": "Rule by turns and common education as fitting political rule, not rule over slaves",
   "la": "Secundo cum dicit, est autem principatus et cetera distinguit principatum, ut appareat in quo praedicta veritatem habeant, et in quo non",
   "said": "7.10.23",
   "first": "7.10.24",
@@ -23508,6 +23616,7 @@
   "lectio": "7.10",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The kinds of rule in which the conclusion holds",
   "depth": 11,
   "from": "1333a3",
   "from_how": "cue"
@@ -23819,7 +23928,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.1.2.3.1.2.1",
   "parent": "P5:3.2.2.2.2.2.2.1.2.3.1.2",
-  "en": "Refutation of the opinion by the facts themselves",
+  "en": "Refutation from the facts: the Spartans neither rule others nor live well",
   "la": "et primo ex ipsis operationibus manifestat ipsam redargutam",
   "said": "7.11.9",
   "first": "7.11.9",
@@ -23827,6 +23936,7 @@
   "lectio": "7.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Refutation of the opinion by the facts themselves",
   "depth": 15,
   "from": "1333b14",
   "from_how": "cue"
@@ -23866,7 +23976,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.1.2.3.1.2.2",
   "parent": "P5:3.2.2.2.2.2.2.1.2.3.1.2",
-  "en": "Refutation of the opinion by arguments about rule",
+  "en": "Refutation from the kind of rule praised: civil rule over the free is better",
   "la": "Secundo cum dicit, non recte autem et cetera per rationes",
   "said": "7.11.9",
   "first": "7.11.11",
@@ -23874,6 +23984,7 @@
   "lectio": "7.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Refutation of the opinion by arguments about rule",
   "depth": 15,
   "from": "1333b26",
   "from_how": "cue"
@@ -24052,7 +24163,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.2.1.2.1",
   "parent": "P5:3.2.2.2.2.2.2.2.1.2",
-  "en": "Proof from the order of occupation to leisure",
+  "en": "Proof that virtues of occupation too are needed: occupation is for leisure",
   "la": "Et primo facit hoc",
   "said": "7.11.16",
   "first": "7.11.16",
@@ -24060,6 +24171,7 @@
   "lectio": "7.11",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Proof from the order of occupation to leisure",
   "depth": 13,
   "from": "1334a14",
   "from_how": "cue"
@@ -24370,7 +24482,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.1.1.1.2",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.1.2.1.1.1",
-  "en": "What the determinate age is",
+  "en": "The determinate age of marriage for men and for women",
   "la": "Secundo cum dicit, quoniam enim determinatus est et cetera declarat quae sunt tempus et aetas determinata in quibus oportet fieri",
   "said": "7.12.6",
   "first": "7.12.9",
@@ -24378,6 +24490,7 @@
   "lectio": "7.12",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "What the determinate age is",
   "depth": 18,
   "from": "1335a7",
   "from_how": "cue"
@@ -24660,7 +24773,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.1.2.2",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.1.2",
-  "en": "A better rule: limits on the time of generation",
+  "en": "A rule to avoid too many children, by limiting the time of generation",
   "la": "Secundo cum dicit, quoniam autem principium quoddam, ponit documentum ad hoc secundum intentionem suam magis",
   "said": "7.12.22",
   "first": "7.12.23",
@@ -24668,6 +24781,7 @@
   "lectio": "7.12",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "A better rule: limits on the time of generation",
   "depth": 18,
   "from": "1335b26",
   "from_how": "cue"
@@ -24690,7 +24804,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.1.2.2.2",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.1.2.2",
-  "en": "No union for the sake of generation after that time",
+  "en": "Union after the time limited for generation: for health, not for offspring",
   "la": "Secundo cum dicit, ac de cetero ex hoc concludit commixtionem ultra tempus illud non debere fieri propter generationem",
   "said": "7.12.23",
   "first": "7.12.24",
@@ -24698,6 +24812,7 @@
   "lectio": "7.12",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "No union for the sake of generation after that time",
   "depth": 19,
   "from": "1335b37",
   "from_how": "cue"
@@ -24826,7 +24941,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2.1.2.2",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2.1.2",
-  "en": "The order in which they should be accustomed: by degrees",
+  "en": "Accustoming infants to cold by degrees, as the body grows stronger",
   "la": "Secundo cum dicit, circa primam quidem et cetera quod secundum ordinem determinatum",
   "said": "7.12.27",
   "first": "7.12.29",
@@ -24834,6 +24949,7 @@
   "lectio": "7.12",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The order in which they should be accustomed: by degrees",
   "depth": 19,
   "from": "1336a21",
   "from_how": "cue"
@@ -25022,7 +25138,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2.2.2.2.3",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2.2.2.2",
-  "en": "Refutation of the contrary opinion: what is known first is loved more",
+  "en": "A sign from Theodorus the actor that what is first known is loved more",
   "la": "Tertio cum dicit, forte autem non male et cetera reprobat circa hoc opinionem contrariam",
   "said": "7.12.33",
   "first": "7.12.37",
@@ -25031,6 +25147,7 @@
   "broad": false,
   "by": "Peter of Auvergne",
   "unsure": "announced as a refutation of a contrary opinion; at 7.12.37 it is only a sign, from Theodorus the actor, confirming what was said.",
+  "en_draft": "Refutation of the contrary opinion: what is known first is loved more",
   "depth": 20,
   "from": "1336b27",
   "from_how": "cue"
@@ -25329,7 +25446,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.1.2",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.1",
-  "en": "How far, and for whose sake, the liberal disciplines should be learned",
+  "en": "How far, and for what end, the liberal disciplines should be learned",
   "la": "Secundo cum dicit, sunt etiam quaedam, declarat usque ad quid et cuius gratia",
   "said": "8.1.8",
   "first": "8.1.11",
@@ -25337,6 +25454,7 @@
   "lectio": "8.1",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "How far, and for whose sake, the liberal disciplines should be learned",
   "depth": 17,
   "from": "1337b15",
   "from_how": "cue"
@@ -25359,7 +25477,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.1",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2",
-  "en": "The four disciplines enumerated",
+  "en": "Four disciplines customarily taught the young, useful and good in themselves",
   "la": "Et primo praenumerat eas",
   "said": "8.1.12",
   "first": "8.1.12",
@@ -25367,6 +25485,7 @@
   "lectio": "8.1",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The four disciplines enumerated",
   "depth": 17,
   "from": "1337b23",
   "from_how": "cue"
@@ -26027,7 +26146,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.1.1.1",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.1.1",
-  "en": "Play and pastime each argued against",
+  "en": "Play and pastime as not reasons for teaching children music",
   "la": "Circa primum, primo facit quod dictum est",
   "said": "8.2.3",
   "first": "8.2.3",
@@ -26035,6 +26154,7 @@
   "lectio": "8.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Play and pastime each argued against",
   "depth": 22,
   "from": "1339a26",
   "from_how": "cue"
@@ -26102,7 +26222,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.1.1.2.2",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.1.1.2",
-  "en": "Objection to the opinion: grown men may delight in others' playing",
+  "en": "Objection to learning music for later delight: grown men may enjoy others' playing",
   "la": "et arguit in contrarium",
   "said": "8.2.3",
   "first": "8.2.5",
@@ -26110,6 +26230,7 @@
   "lectio": "8.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "Objection to the opinion: grown men may delight in others' playing",
   "depth": 23,
   "from": "1339a31",
   "from_how": "near"
@@ -26209,7 +26330,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.1",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2",
-  "en": "The questions about music resumed in brief",
+  "en": "The questions: whether music is a discipline for virtue, for play, or for pastime",
   "la": "Et primo resumit dubitationes",
   "said": "8.2.9",
   "first": "8.2.9",
@@ -26217,6 +26338,7 @@
   "lectio": "8.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The questions about music resumed in brief",
   "depth": 21,
   "from": "1339b11",
   "from_how": "cue"
@@ -26359,7 +26481,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.1.2.2",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.1.2",
-  "en": "The way to decide it: whether men are changed by music",
+  "en": "The way to judge whether music contributes to morals: whether men become disposed by it",
   "la": "Secundo cum dicit, sed videre si qua et cetera dat modum et ordinem considerandi",
   "said": "8.2.13",
   "first": "8.2.14",
@@ -26367,6 +26489,7 @@
   "lectio": "8.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The way to decide it: whether men are changed by music",
   "depth": 24,
   "from": "1340a5",
   "from_how": "cue"
@@ -26753,7 +26876,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2.2",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2",
-  "en": "What befits each age, and the answer to the reproach",
+  "en": "What befits each age in music, and the answer to its reproach",
   "la": "Secundo cum dicit, primo quidem et cetera prosequitur",
   "said": "8.2.31",
   "first": "8.2.32",
@@ -26761,6 +26884,7 @@
   "lectio": "8.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "What befits each age, and the answer to the reproach",
   "depth": 24,
   "from": "1340b35",
   "from_how": "cue"
@@ -26798,7 +26922,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2.2.2.1",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2.2.2",
-  "en": "The grounds of the solution: measure, melodies, rhythms, and instruments",
+  "en": "Grounds for removing the reproach of music: measure, melodies, rhythms, and instruments",
   "la": "Et primo tangit ex quibus contingit eam removeri",
   "said": "8.2.33",
   "first": "8.2.33",
@@ -26806,6 +26930,7 @@
   "lectio": "8.2",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The grounds of the solution: measure, melodies, rhythms, and instruments",
   "depth": 26,
   "from": "1340b40",
   "from_how": "cue"
@@ -27023,7 +27148,7 @@
  {
   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1.1",
   "parent": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1",
-  "en": "The questions: whether to use all, and whether for education",
+  "en": "The questions: whether to use all harmonies and rhythms, and whether for education",
   "la": "Adhuc in prima parte primo proponit intentum suum principale",
   "said": "8.3.1",
   "first": "8.3.1",
@@ -27031,6 +27156,7 @@
   "lectio": "8.3",
   "broad": false,
   "by": "Peter of Auvergne",
+  "en_draft": "The questions: whether to use all, and whether for education",
   "depth": 30,
   "from": "1341b19",
   "from_how": "near"

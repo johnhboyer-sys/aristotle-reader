@@ -1,0 +1,1483 @@
+[
+ {
+  "id": "P2:1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.1.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.1.1.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.2.2.1",
+  "verdict": "change",
+  "new": "Freedom and wealth as distinguishing democracy and oligarchy per se, number per accidens",
+  "key_la": "per se determinantur libertate et divitiis, et per accidens multitudine et paucitate",
+  "k": "4.2.11",
+  "why": "A pronoun without its noun (\"them\")"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.2.2.2.1",
+  "verdict": "change",
+  "new": "Proof that number does not distinguish democracy and oligarchy per se",
+  "key_la": "multitudine et paucitate per se non distinguuntur nec determinantur",
+  "k": "4.2.12",
+  "why": "A pronoun without its noun (\"them\")"
+ },
+ {
+  "id": "P2:1.2.1.1.1.1.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.1.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.2",
+  "verdict": "change",
+  "new": "The judicial part",
+  "key_la": "iudicativum sit pars civitatis",
+  "k": "4.3.8",
+  "why": "One word for iudicativum: \"the judicial part\" at 4.12 and 4.15"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.3",
+  "verdict": "change",
+  "new": "The deliberative part",
+  "key_la": "consiliativum sit pars civitatis",
+  "k": "4.3.9",
+  "why": "One word for consiliativum: \"the deliberative part\" at 4.12"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.2.5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.1.2.2.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.2.1",
+  "verdict": "change",
+  "new": "Proof that rule by decree is not properly a polity",
+  "key_la": "Et primo declarat, quod non est proprie politia",
+  "k": "4.4.13",
+  "why": "A pronoun without its noun (\"it\")"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.2.2",
+  "verdict": "change",
+  "new": "Proof that rule by decree is not properly a democracy",
+  "key_la": "talis popularis non est proprie popularis",
+  "k": "4.4.14",
+  "why": "A pronoun without its noun (\"it\")"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.1.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.2",
+  "verdict": "doubtful",
+  "why": "No member announced it: 4.4.4 gives only the kinds and the reasons for them. He does say here that an incidental point is put in, and divides it, so it may stand; else it would go under the reasons (1.2.1.1.2.2.2.1.3), whose lemma \"non oportet autem\" seems to open it. I would keep it as drafted"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.2.2",
+  "verdict": "change",
+  "new": "Cause of living by one polity under another's laws: gradual change of polity",
+  "key_la": "cum transmutatur de una republica in aliam, aliquid retinet de prima",
+  "k": "4.5.2",
+  "why": "\"This mixture\" points to nothing in the list, and \"mixture\" is the word for the composition of polity in 4.7-4.8"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3",
+  "verdict": "doubtful",
+  "why": "By the announced lemma, \"non oportet autem\", it would begin at 4.5.1, with the incidental point inside it; by his words on arrival it begins at 4.5.3 (\"quod autem\"). I would keep 4.5.3 and not use the lemma for the text place"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.1.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.1.3.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.1.2.2.2.2.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.1.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.1.1.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.1.2.2.2.3",
+  "verdict": "change",
+  "new": "What must be observed in a well-mixed polity: both extremes, neither, and self-preservation",
+  "key_la": "oportet quod utrumque extremorum esse videatur et neutrum",
+  "k": "4.8.7",
+  "why": "The heading does not say what must be observed"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2.2.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2.2.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3",
+  "verdict": "doubtful",
+  "why": "No division announces it as a member: 4.2.1 divides its first part into two only. It hangs by the order given at 4.1.13. And the lemma of 4.2.1 for the second main part, \"quae autem sit\", seems to be the opening of this lecture, so by the lemma it would stand under 1.2.2; by the matter (\"partibus principalibus\") it cannot. I would keep it here"
+ },
+ {
+  "id": "P2:1.2.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1.1.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1.1.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a3.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.1.3.2.2.a3.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.3.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4",
+  "verdict": "doubtful",
+  "why": "As with 1.2.1.3: no division announces it, and it hangs only by the order given at 4.1.13"
+ },
+ {
+  "id": "P2:1.2.1.4.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.2.4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.1.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.1.4.2.2.3.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2",
+  "verdict": "doubtful",
+  "why": "By the lemma announced at 4.2.1, \"quae autem sit\", it would begin at 4.10.1; by the matter (\"quibusdam partibus principalibus\", said again at 4.12.1) it begins here. I would keep 4.12.1 and not use the lemma for the text place"
+ },
+ {
+  "id": "P2:1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.1.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.1.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.1.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.1.2.2.2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.1.2.2",
+  "verdict": "change",
+  "new": "Reply to objections: small cities' offices as the same in kind, and not impeding one another",
+  "key_la": "Ista duo removet",
+  "k": "4.13.7",
+  "why": "He removes two objections; the heading gives only the second"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.1.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.1.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.2.4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.1.2.2.2.5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1",
+  "verdict": "change",
+  "new": "Eight kinds of judgment, from the correction of lawbreakers to small exchanges",
+  "key_la": "species iudiciorum in universali octo sunt. Una est correctiva secundum quam transgredientes legem puniuntur",
+  "k": "4.15.2",
+  "why": "The heading repeats its parent"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a6",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a6.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a6.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a6.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a7",
+  "verdict": "ok"
+ },
+ {
+  "verdict": "missing",
+  "k": "4.15.2",
+  "la": "Quaedam quae est iudicativa controversiae quae est inter peregrinos adinvicem",
+  "en": "Judgment of disputes of strangers with one another",
+  "parent": "P2:1.2.2.2.3.2.1.1.a7",
+  "why": "He counts two (\"ista est duplex\") and gives both, as he does the kinds of judgment on homicide, which have their parts"
+ },
+ {
+  "verdict": "missing",
+  "k": "4.15.2",
+  "la": "Alia est iudicativa de disceptatione quae est inter peregrinos extraneos et cives",
+  "en": "Judgment of disputes between strangers and citizens",
+  "parent": "P2:1.2.2.2.3.2.1.1.a7",
+  "why": "He counts two (\"ista est duplex\") and gives both, as he does the kinds of judgment on homicide, which have their parts"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.1.a8",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P2:1.2.2.2.3.2.2.2",
+  "verdict": "ok"
+ }
+]

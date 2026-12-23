@@ -20,7 +20,7 @@
  {
   "id": "A:1.1",
   "parent": "A:1",
-  "en": "The matter to be treated: what must be settled before matter and the elements",
+  "en": "The matter to be treated before the elements, and the need to treat it",
   "la": "primo dat intentionem suam",
   "said": "1.18.1",
   "first": "1.18.1",
@@ -28,6 +28,7 @@
   "lectio": "1.18",
   "broad": true,
   "by": "Anonymous",
+  "en_draft": "The matter to be treated: what must be settled before matter and the elements",
   "depth": 2,
   "from": "322b1",
   "from_how": "near"
@@ -356,7 +357,7 @@
  {
   "id": "A:1.2.2.1.1.3",
   "parent": "A:1.2.2.1.1",
-  "en": "The true opinion: agent and patient as alike in genus, unlike in species",
+  "en": "The true opinion on whether agent and patient are like or unlike",
   "la": "tertio ponit opinionem suam",
   "said": "1.19.1",
   "first": "1.19.5",
@@ -364,6 +365,7 @@
   "lectio": "1.19",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "The true opinion: agent and patient as alike in genus, unlike in species",
   "depth": 6,
   "from": "323b29",
   "from_how": "cue"
@@ -402,7 +404,7 @@
  {
   "id": "A:1.2.2.1.1.3.1.2",
   "parent": "A:1.2.2.1.1.3.1",
-  "en": "Proof of the same from contraries being in one genus",
+  "en": "Proof from contraries being in one genus that agent and patient agree in genus",
   "la": "ostendit idem similiter sic",
   "said": "1.19.6",
   "first": "1.19.6",
@@ -410,6 +412,7 @@
   "lectio": "1.19",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Proof of the same from contraries being in one genus",
   "depth": 8,
   "from": "323b29",
   "from_how": "cue"
@@ -552,7 +555,7 @@
  {
   "id": "A:1.2.2.2.1.1",
   "parent": "A:1.2.2.2.1",
-  "en": "Others' opinions on the modes of acting and being acted on",
+  "en": "Others' opinions and their comparison with one another",
   "la": "primo ponit opiniones aliorum; secundo reprobat eas",
   "said": "1.21.1",
   "first": "1.21.1",
@@ -560,6 +563,7 @@
   "lectio": "1.21",
   "broad": true,
   "by": "Anonymous",
+  "en_draft": "Others’ opinions on the modes of acting and being acted on",
   "depth": 6,
   "from": "324b26",
   "from_how": "near"
@@ -627,7 +631,7 @@
  {
   "id": "A:1.2.2.2.1.1.1.2.2",
   "parent": "A:1.2.2.2.1.1.1.2",
-  "en": "Leucippus's and Democritus's opinion: one principle, true to nature and sense",
+  "en": "Leucippus's and Democritus's opinion: a principle according to nature, agreeing with what sense shows",
   "la": "ponit opinionem Leucippi et Democriti",
   "said": "1.21.3",
   "first": "1.21.3",
@@ -635,6 +639,7 @@
   "lectio": "1.21",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Leucippus’s and Democritus’s opinion: one principle, true to nature and sense",
   "depth": 9,
   "from": "324b26",
   "from_how": "cue"
@@ -870,7 +875,7 @@
  {
   "id": "A:1.2.2.2.1.2.1",
   "parent": "A:1.2.2.2.1.2",
-  "en": "Refutation of the opinion that indivisible bodies are principles",
+  "en": "Refutation of the opinion positing indivisible bodies",
   "la": "primo reprobat opiniones eorum quantum ad positionem atomorum, quae dicebant esse principia",
   "said": "1.22.1",
   "first": "1.22.1",
@@ -878,6 +883,7 @@
   "lectio": "1.22",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Refutation of the opinion that indivisible bodies are principles",
   "depth": 7,
   "from": "325b36",
   "from_how": "near"
@@ -1224,7 +1230,7 @@
  {
   "id": "A:1.2.2.2.2.2.1",
   "parent": "A:1.2.2.2.2.2",
-  "en": "Two conditions required for action and passion",
+  "en": "The conditions: a patient passible in every part, and divided from the agent",
   "la": "primo ponit duas conditiones quae requiruntur ad actionem et passionem",
   "said": "1.23.2",
   "first": "1.23.2",
@@ -1232,6 +1238,7 @@
   "lectio": "1.23",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Two conditions required for action and passion",
   "depth": 7,
   "from": "326b31",
   "from_how": "cue"
@@ -1295,6 +1302,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "not among the two members announced at 1.23.2; a part because it is itself divided in two",
+  "unannounced": true,
   "depth": 7,
   "from": "327a14",
   "from_how": "cue"
@@ -1347,7 +1355,7 @@
  {
   "id": "A:1.2.3.1",
   "parent": "A:1.2.3",
-  "en": "The matter to be treated: what mixture is, what is mixable, and whether mixture exists",
+  "en": "The matter to be treated: what mixture is, what is mixable, how and whether it occurs",
   "la": "primo manifestat intentionem suam",
   "said": "1.24.1",
   "first": "1.24.1",
@@ -1355,6 +1363,7 @@
   "lectio": "1.24",
   "broad": true,
   "by": "Anonymous",
+  "en_draft": "The matter to be treated: what mixture is, what is mixable, and whether mixture exists",
   "depth": 4,
   "from": "327a30",
   "from_how": "near"
@@ -1786,7 +1795,7 @@
  {
   "id": "A:1.2.3.2.2.2.2.3",
   "parent": "A:1.2.3.2.2.2.2",
-  "en": "Return to what can in no way be mixed",
+  "en": "What can in no way be mixed: things of which only one is passive",
   "la": "tertio redit iterum super primum, ut melius manifestet quae nullo modo sunt miscibilia",
   "said": "1.25.7",
   "first": "1.25.11",
@@ -1794,6 +1803,7 @@
   "lectio": "1.25",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Return to what can in no way be mixed",
   "depth": 8,
   "from": "328b6",
   "from_how": "cue"
@@ -2214,7 +2224,7 @@
  {
   "id": "A:2.2.1.1.2.2.2.3.1",
   "parent": "A:2.2.1.1.2.2.2.3",
-  "en": "All other tangible qualities as reduced to these four",
+  "en": "All other tangible qualities as reduced to hot, cold, moist, and dry",
   "la": "et hoc primo facit",
   "said": "2.2.8",
   "first": "2.2.8",
@@ -2222,6 +2232,7 @@
   "lectio": "2.2",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "All other tangible qualities as reduced to these four",
   "depth": 9,
   "from": "329b15",
   "from_how": "cue"
@@ -3024,6 +3035,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "not announced; a part only because it holds a counted series",
+  "unannounced": true,
   "depth": 8,
   "from": "333b22",
   "from_how": "cue"
@@ -3088,6 +3100,7 @@
   "broad": false,
   "by": "Anonymous",
   "unsure": "not announced; a part only because it holds a counted series",
+  "unannounced": true,
   "depth": 8,
   "from": "333b22",
   "from_how": "cue"
@@ -3233,7 +3246,7 @@
  {
   "id": "A:2.2.2.1.2.1.1.5",
   "parent": "A:2.2.2.1.2.1.1",
-  "en": "Objection to the true opinion: elements neither surviving nor corrupted make a compound",
+  "en": "Objection to the true opinion: no compound, whether both elements perish or one remains",
   "la": "opponit contra primam opinionem",
   "said": "2.8.4",
   "first": "2.8.4",
@@ -3241,6 +3254,7 @@
   "lectio": "2.8",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Objection to the true opinion: elements neither surviving nor corrupted make a compound",
   "depth": 8,
   "from": "334a25",
   "from_how": "cue"
@@ -4174,7 +4188,7 @@
  {
   "id": "A:2.2.2.2.2.3.2.1.2.2",
   "parent": "A:2.2.2.2.2.3.2.1.2",
-  "en": "Solution: convertible only where each is the whole matter of the other",
+  "en": "Solution: mutual necessity only where each is the whole matter of the other",
   "la": "secundo solvit eam",
   "said": "2.11.4",
   "first": "2.11.5",
@@ -4182,6 +4196,7 @@
   "lectio": "2.11",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "Solution: convertible only where each is the whole matter of the other",
   "depth": 10,
   "from": "337b14",
   "from_how": "cue"
@@ -4354,7 +4369,7 @@
  {
   "id": "A:2.2.2.2.2.3.2.2.1.1.2",
   "parent": "A:2.2.2.2.2.3.2.2.1.1",
-  "en": "The whole argument gathered in order: finite, straight, or circular",
+  "en": "Argument: generation neither finite nor infinite in a straight line, therefore circular",
   "la": "secundo recolligit rationem et ordinat eam",
   "said": "2.12.1",
   "first": "2.12.6",
@@ -4362,6 +4377,7 @@
   "lectio": "2.12",
   "broad": false,
   "by": "Anonymous",
+  "en_draft": "The whole argument gathered in order: finite, straight, or circular",
   "depth": 11,
   "from": "338a4",
   "from_how": "cue"

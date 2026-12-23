@@ -1,0 +1,816 @@
+{
+ "Int": [
+  {
+   "id": "C:1.1",
+   "old": "Likeness of these universal enunciations to the indefinite ones",
+   "new": "Likeness of finite universal enunciations to indefinite ones",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "C:1.2",
+   "old": "Unlikeness of these universal enunciations to the indefinite: the truth of diagonal enunciations",
+   "new": "Unlikeness of finite universal enunciations to indefinite ones: the truth of diagonal enunciations",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "C:1.3",
+   "old": "Number of the oppositions among these enunciations: two",
+   "new": "Number of the oppositions among finite universal enunciations: two",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "C:2.2",
+   "old": "No more oppositions of enunciations than these",
+   "new": "No more oppositions of enunciations than those already distinguished",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "C:5.2.a2.2.1.2.1",
+   "old": "Correction of what was said: without opposition, division not always true",
+   "new": "Division not always true without opposition: \"Homer is a poet\" does not give \"Homer is\"",
+   "why": "\"What was said\" cannot be understood in a list, and the rest only repeats the parent; the instance is what this stretch adds."
+  },
+  {
+   "id": "C:6.2.1.2.2.1.2",
+   "old": "Reply to a tacit defence: \"necessary not to be\" and \"not necessary to be\" not contradictories",
+   "new": "Reply to a tacit defense: \"necessary not to be\" and \"not necessary to be\" not contradictories",
+   "why": "American spelling: \"defense\"."
+  },
+  {
+   "id": "C:6.2.2.1.2.1.2.2.2.1",
+   "old": "Difference: the one in mobile things only, the other in immobile things too",
+   "new": "Difference: physical power in mobile things only, equivocal power in immobile things too",
+   "why": "\"The one ... the other\", read after the parent (\"equivocal power with physical power\"), gives mobile things only to the equivocal: the reverse of the text."
+  },
+  {
+   "id": "C:7.2",
+   "old": "Dependence of this question on another, about opinions",
+   "new": "Dependence of the question of contrary enunciations on another, about opinions",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  }
+ ],
+ "Cael": [
+  {
+   "id": "P:1.2.2.1.2",
+   "old": "Each member of the division, and what follows for the elements",
+   "new": "Each member of the division excluded: the elements as generable, not eternal",
+   "why": "\"What follows for the elements\" does not say what follows. The parallel part, 1.2.2.2.1.2, does."
+  },
+  {
+   "id": "P:2.2.2.1.2.2.1.1",
+   "old": "Their opinion on heaviness: from indivisible solids",
+   "new": "Heaviness in Democritus's and Leucippus's opinion: from indivisible solids",
+   "why": "\"Their\" has no noun in the heading."
+  },
+  {
+   "id": "P:2.2.2.1.2.2.1.2",
+   "old": "Their opinion on lightness: from void enclosed in bodies",
+   "new": "Lightness in Democritus's and Leucippus's opinion: from void enclosed in bodies",
+   "why": "\"Their\" has no noun in the heading."
+  },
+  {
+   "id": "P:2.2.2.1.2.3",
+   "old": "The opinion of those who determine heavy and light by size and matter",
+   "new": "The opinion from size and matter on the heavy and the light, and its refutation",
+   "why": "The part is mostly refutation, which the heading leaves out; its two siblings both have \"and its refutation\"."
+  },
+  {
+   "id": "P:2.2.2.2.2.2.2.2.2.1.3.1.2.1",
+   "old": "Heaviness in its own region, lightness only where it rises above another",
+   "new": "Air and water as heavy in their own regions, light only in bodies beneath them",
+   "why": "\"Its\" and \"it\" have no noun in the heading."
+  },
+  {
+   "id": "P:2.2.2.2.2.2.2.2.2.1.3.1.2.2",
+   "old": "Manifestation of this heaviness by a sign, with a corollary",
+   "new": "Sign of the heaviness of air and water, with a corollary about fire",
+   "why": "\"Manifestation of this heaviness\" reports the act and points outside the heading."
+  }
+ ],
+ "GC": [
+  {
+   "id": "A:1.1",
+   "old": "The matter to be treated: what must be settled before matter and the elements",
+   "new": "The matter to be treated before the elements, and the need to treat it",
+   "why": "The heading says only what its first child says again (\"What comes before the treatment of matter and the elements\"); the part holds the intention and its necessity."
+  },
+  {
+   "id": "A:1.2.2.1.1.3",
+   "old": "The true opinion: agent and patient as alike in genus, unlike in species",
+   "new": "The true opinion on whether agent and patient are like or unlike",
+   "why": "Its first child repeats it word for word; the part also holds the return to the ancients. The new heading is parallel to its sibling \"Others’ opinions on whether agent and patient are like or unlike\"."
+  },
+  {
+   "id": "A:1.2.2.1.1.3.1.2",
+   "old": "Proof of the same from contraries being in one genus",
+   "new": "Proof from contraries being in one genus that agent and patient agree in genus",
+   "why": "\"Proof of the same\" does not stand alone. If the pair is listed, this is \"Second proof\"."
+  },
+  {
+   "id": "A:1.2.2.2.1.1",
+   "old": "Others’ opinions on the modes of acting and being acted on",
+   "new": "Others’ opinions and their comparison with one another",
+   "why": "Repeats its parent (\"The modes of acting and being acted on, in others’ opinion\"); the new heading names the two terms its children take up."
+  },
+  {
+   "id": "A:1.2.2.2.1.1.1.2.2",
+   "old": "Leucippus’s and Democritus’s opinion: one principle, true to nature and sense",
+   "new": "Leucippus’s and Democritus’s opinion: a principle according to nature, agreeing with what sense shows",
+   "why": "\"One principle\" is not in the Latin and is the opinion of Parmenides and Melissus (1.21.4, \"tantum unum principium\"). What is one here is their account (\"uno et simili sermone\"); they posit many bodies (1.21.6)."
+  },
+  {
+   "id": "A:1.2.2.2.1.2.1",
+   "old": "Refutation of the opinion that indivisible bodies are principles",
+   "new": "Refutation of the opinion positing indivisible bodies",
+   "why": "As it stands it says the same as its first child (\"Proof that indivisible bodies are not principles\") and leaves out the second, that they are not moved in the void."
+  },
+  {
+   "id": "A:1.2.2.2.2.2.1",
+   "old": "Two conditions required for action and passion",
+   "new": "The conditions: a patient passible in every part, and divided from the agent",
+   "why": "Repeats its parent, \"Conditions of action and passion\", without naming either condition; the first is in 1.23.2 (\"oportet quod sit omnino passibile, id est in omni parte\")."
+  },
+  {
+   "id": "A:1.2.3.1",
+   "old": "The matter to be treated: what mixture is, what is mixable, and whether mixture exists",
+   "new": "The matter to be treated: what mixture is, what is mixable, how and whether it occurs",
+   "why": "Leaves out \"how it comes about\", one of the only two questions he goes on to pursue (1.24.2)."
+  },
+  {
+   "id": "A:1.2.3.2.2.2.2.3",
+   "old": "Return to what can in no way be mixed",
+   "new": "What can in no way be mixed: things of which only one is passive",
+   "why": "\"Return to\" reports the order of treatment instead of naming the matter."
+  },
+  {
+   "id": "A:2.2.1.1.2.2.2.3.1",
+   "old": "All other tangible qualities as reduced to these four",
+   "new": "All other tangible qualities as reduced to hot, cold, moist, and dry",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "A:2.2.2.1.2.1.1.5",
+   "old": "Objection to the true opinion: elements neither surviving nor corrupted make a compound",
+   "new": "Objection to the true opinion: no compound, whether both elements perish or one remains",
+   "why": "\"Elements neither surviving nor corrupted make a compound\" can be read as saying that such elements do make one. The Latin gives two cases: neither is kept, or one is and the other corrupted."
+  },
+  {
+   "id": "A:2.2.2.2.2.3.2.1.2.2",
+   "old": "Solution: convertible only where each is the whole matter of the other",
+   "new": "Solution: mutual necessity only where each is the whole matter of the other",
+   "why": "\"Convertible\" has no subject and cannot be understood in the list."
+  },
+  {
+   "id": "A:2.2.2.2.2.3.2.2.1.1.2",
+   "old": "The whole argument gathered in order: finite, straight, or circular",
+   "new": "Argument: generation neither finite nor infinite in a straight line, therefore circular",
+   "why": "\"The whole argument gathered in order\" reports what is done; name the argument."
+  }
+ ],
+ "Mete": [
+  {
+   "id": "A:3.1",
+   "old": "The matter to be treated: what the halo, rainbow, rods, and mock suns are",
+   "new": "The matter to be treated: the halo, rainbow, rods, and mock suns, and their one cause",
+   "why": "He announces two things, what each is and by what cause; the heading had only the first."
+  },
+  {
+   "id": "A:3.2.2.2.1.1.1.2",
+   "old": "The vapor from which the halo is refracted: a thin cloud thickened by cold",
+   "new": "The vapor from which sight is refracted in the halo: a thin cloud thickened by cold",
+   "why": "It is sight that is refracted, not the halo."
+  },
+  {
+   "id": "A:3.2.2.2.2.2.1.1.2.3.a1.1.a1",
+   "old": "First argument",
+   "new": "First reason",
+   "why": "Reasons why a thing is so, not arguments; the same words at 3.2.3 (\"propter duas rationes\") are headed \"First reason\"."
+  },
+  {
+   "id": "A:3.2.2.2.2.2.1.1.2.3.a1.1.a2",
+   "old": "Second argument",
+   "new": "Second reason",
+   "why": "As the first."
+  },
+  {
+   "id": "A:3.2.2.2.2.2.1.1.3.2",
+   "old": "Red, green, and violet from refraction growing weaker with distance",
+   "new": "Red, green, and blue from refraction growing weaker with distance",
+   "why": "He glosses halurgus himself: \"halurgum, id est caeruleum\" (3.6.4)."
+  },
+  {
+   "id": "A:4",
+   "old": "Things generated deep in the earth by alteration: fossils and metals",
+   "new": "Things generated deep in the earth by alteration: minerals and metals",
+   "why": "\"Fossils\" would be read in the modern sense; \"fossibilia\" are whatever is dug up, stones and colored earths."
+  },
+  {
+   "id": "A:4.1",
+   "old": "Distinction of fossils and metals by the twofold exhalation in the earth",
+   "new": "Distinction of minerals and metals by the twofold exhalation in the earth",
+   "why": "As A:4."
+  },
+  {
+   "id": "A:4.2",
+   "old": "Causes of fossils and metals",
+   "new": "Causes of minerals and metals",
+   "why": "As A:4."
+  },
+  {
+   "id": "A:4.2.1",
+   "old": "Cause of fossils: the dry exhalation kindled by heat",
+   "new": "Cause of minerals (_fossibilia_): the dry exhalation kindled by heat",
+   "why": "As A:4."
+  },
+  {
+   "id": "A:5.1",
+   "old": "Three things already determined on the primary qualities and the elements",
+   "new": "Three points from earlier books: four primary qualities, four elements, two qualities active and two passive",
+   "why": "\"Three things already determined\" does not say what they are."
+  },
+  {
+   "id": "A:5.2.2.1.1.1",
+   "old": "Proof that water is first moist and earth first dry",
+   "new": "Proof that water is primarily moist and earth primarily dry",
+   "why": "\"First moist\" reads as first in time; \"primo\" is defined here as that by reason of which other things are such."
+  }
+ ],
+ "Pol": [
+  {
+   "id": "P1:1.2.2.2.1.1.2",
+   "old": "Exchange and common defence as not the end of the city",
+   "new": "Exchange and common defense as not the end of the city",
+   "why": "American spelling: defense"
+  },
+  {
+   "id": "P1:1.2.2.2.1.1.2.a1.1",
+   "old": "The city as not instituted for common defence, exchange, or contracts",
+   "new": "The city as not instituted for common defense, exchange, or contracts",
+   "why": "American spelling: defense"
+  },
+  {
+   "id": "P1:1.2.2.2.1.1.2.a2.1",
+   "old": "Neighbourhood, intermarriage, exchange, and defence as not making one city",
+   "new": "Neighborhood, intermarriage, exchange, and defense as not making one city",
+   "why": "American spelling: neighborhood, defense"
+  },
+  {
+   "id": "P1:2.1.2.1",
+   "old": "Objections to the rule of each claimant",
+   "new": "Objections to rule by the multitude, the few, or one virtuous man",
+   "why": "\"Each claimant\" says too much: he argues \"at least against several\", and 3.8.10 says that the one worst man is not argued against"
+  },
+  {
+   "id": "P1:2.1.2.1.2.1",
+   "old": "Objection to one virtuous man: the others left without honour",
+   "new": "Objection to one virtuous man: the others left without honor",
+   "why": "American spelling: honor"
+  },
+  {
+   "id": "P1:2.2.2.2.1.1",
+   "old": "Wealth, noble birth, liberty, and virtue as necessary to the city",
+   "new": "Wealth, noble birth, freedom, and virtue as necessary to the city",
+   "why": "One word for libertas: \"freedom\" in Aquinas's outline and in Book IV"
+  },
+  {
+   "id": "P1:2.2.2.2.2",
+   "old": "Whether rule is distributed by excess in any of these goods",
+   "new": "Whether rule is distributed by excess in any of the goods that make up the city",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "P1:2.2.2.2.2.1.1.1",
+   "old": "The claims to rule by wealth, liberty, virtue, and multitude",
+   "new": "The claims to rule by wealth, freedom, virtue, and multitude",
+   "why": "One word for libertas: \"freedom\""
+  },
+  {
+   "id": "P1:2.2.2.2.2.1.1.1.2",
+   "old": "The claim to rule by liberty and noble birth",
+   "new": "The claim to rule by freedom and noble birth",
+   "why": "One word for libertas: \"freedom\""
+  },
+  {
+   "id": "P1:2.2.2.2.2.2",
+   "old": "Solution to the doubt by which good rule is distributed",
+   "new": "Solution to the doubt about the good by which rule is distributed",
+   "why": "\"The doubt by which good rule is distributed\" is read as if the doubt distributed good rule"
+  },
+  {
+   "id": "P1:2.2.2.2.2.2.2.2.1.2",
+   "old": "Grounds for holding the man of surpassing virtue no part of the city",
+   "new": "Exclusion of the man of surpassing virtue: arguments, objection, and correction",
+   "why": "The heading says the same as its first child; its three members are the arguments, a reply to an objection, and a correction"
+  },
+  {
+   "id": "P1:3.1.1.2.2.1.1.1.2.2.2.2.1.1",
+   "old": "The doubt on particular cases: one judge or many",
+   "new": "The ruler as lord only where law fails: the doubt between one and many",
+   "why": "The heading repeats its parent and leaves out what the stretch says first, the limit of the ruler's lordship"
+  },
+  {
+   "id": "P2:1.2.1.1.1.1.2.2.2.1",
+   "old": "Freedom and wealth as distinguishing them per se, number per accidens",
+   "new": "Freedom and wealth as distinguishing democracy and oligarchy per se, number per accidens",
+   "why": "A pronoun without its noun (\"them\")"
+  },
+  {
+   "id": "P2:1.2.1.1.1.1.2.2.2.2.1",
+   "old": "Proof that number does not distinguish them per se",
+   "new": "Proof that number does not distinguish democracy and oligarchy per se",
+   "why": "A pronoun without its noun (\"them\")"
+  },
+  {
+   "id": "P2:1.2.1.1.1.2.1.2.2.2.2.2",
+   "old": "The judging part",
+   "new": "The judicial part",
+   "why": "One word for iudicativum: \"the judicial part\" at 4.12 and 4.15"
+  },
+  {
+   "id": "P2:1.2.1.1.1.2.1.2.2.2.2.3",
+   "old": "The deliberating part",
+   "new": "The deliberative part",
+   "why": "One word for consiliativum: \"the deliberative part\" at 4.12"
+  },
+  {
+   "id": "P2:1.2.1.1.2.2",
+   "old": "The several kinds of these polities, in general and one by one",
+   "new": "The several kinds of democracy, oligarchy, and aristocracy, in general and one by one",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "P2:1.2.1.1.2.2.2",
+   "old": "The kinds of these polities one by one",
+   "new": "The kinds of democracy, oligarchy, and aristocracy one by one",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.1.2.2",
+   "old": "How the demagogues bring this democracy about",
+   "new": "How the demagogues bring about democracy that rules by decree",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.2.1",
+   "old": "Proof that it is not properly a polity",
+   "new": "Proof that rule by decree is not properly a polity",
+   "why": "A pronoun without its noun (\"it\")"
+  },
+  {
+   "id": "P2:1.2.1.1.2.2.2.1.1.1.a5.2.2",
+   "old": "Proof that it is not properly a democracy",
+   "new": "Proof that rule by decree is not properly a democracy",
+   "why": "A pronoun without its noun (\"it\")"
+  },
+  {
+   "id": "P2:1.2.1.1.2.2.2.1.2.2",
+   "old": "Cause of this mixture: the gradual change from polity to polity",
+   "new": "Cause of living by one polity under another's laws: gradual change of polity",
+   "why": "\"This mixture\" points to nothing in the list, and \"mixture\" is the word for the composition of polity in 4.7-4.8"
+  },
+  {
+   "id": "P2:1.2.1.2.2.1.2.2.2.3",
+   "old": "What must be observed in a well-mixed polity",
+   "new": "What must be observed in a well-mixed polity: both extremes, neither, and self-preservation",
+   "why": "The heading does not say what must be observed"
+  },
+  {
+   "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.1",
+   "old": "The five matters of these laws: assembly, magistracies, judgment, arms, and exercise",
+   "new": "The five matters of oligarchy's excluding laws: assembly, magistracies, judgment, arms, and exercise",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "P2:1.2.1.4.2.2.3.2.1.1.1.1.2",
+   "old": "The laws themselves on these matters",
+   "new": "Oligarchy's excluding laws on each of the five matters",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "P2:1.2.2.2.2.2.1.1.2.2.1.2.2",
+   "old": "Reply to the objection that one care hinders another",
+   "new": "Reply to objections: small cities' offices as the same in kind, and not impeding one another",
+   "why": "He removes two objections; the heading gives only the second"
+  },
+  {
+   "id": "P2:1.2.2.2.3.2.1.1",
+   "old": "The eight kinds of judgment",
+   "new": "Eight kinds of judgment, from the correction of lawbreakers to small exchanges",
+   "why": "The heading repeats its parent"
+  },
+  {
+   "id": "P3:2.1.1.1.1.2.2.2.1",
+   "old": "Democracy's claim from liberty, oligarchy's from riches",
+   "new": "Democracy's claim from freedom, oligarchy's from riches",
+   "why": "One word for libertas, as in Aquinas's outline."
+  },
+  {
+   "id": "P3:2.1.1.1.2.1.2.1",
+   "old": "Change through the fame or growth of some part of the city",
+   "new": "Change into oligarchy or democracy from the fame or growth of one part",
+   "why": "The parent is the term of the change, the polity changed into; the heading gave only the cause and left the term out."
+  },
+  {
+   "id": "P3:2.1.1.1.2.2.1.2.2.1",
+   "old": "The mode of the change into the newest democracy",
+   "new": "The mode of the change from the first democracy into the new",
+   "why": "\"Newest\" is not in the Latin, which has \"novum\" set against \"primo\"."
+  },
+  {
+   "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a5.2",
+   "old": "When oligarchy is most changed",
+   "new": "When oligarchy is most changed: in war and in peace",
+   "why": "As it stood it named no matter and could not be told from \"When oligarchy is most corrupted\" under the fourth mode."
+  },
+  {
+   "id": "P3:2.1.1.2.2.1",
+   "old": "The source of the precepts: preservation from the contraries of corruption",
+   "new": "The source of the precepts: the contraries of the causes of corruption",
+   "why": "\"Preservation from the contraries of corruption\" can be read as being kept safe from those contraries; the point is that the precepts are taken from the contraries of what corrupts."
+  },
+  {
+   "id": "P3:2.1.1.2.2.2.1.3.2",
+   "old": "The precept concluded: popular institutions where many are alike",
+   "new": "Popular institutions to be introduced where many are alike",
+   "why": "\"The precept concluded:\" reports what was done to the matter, the form the owner rejects; the matter stands without it."
+  },
+  {
+   "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1",
+   "old": "General precept for all polities: no office to be a source of gain",
+   "new": "General precept for all polities, on gain from office",
+   "why": "The heading gave the whole content of its first child, the precept itself; the parent now names the subject and the child the precept."
+  },
+  {
+   "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.1",
+   "old": "Offices to be neither sold nor gainful to the ruler",
+   "new": "No office to be a source of gain",
+   "why": "\"Neither sold nor gainful\" joins into one precept two alternative expositions that Peter offers (\"potest exponi dupliciter\"); the text says only that office is not to be gainful."
+  },
+  {
+   "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a2.1",
+   "old": "Why virtue is needed besides power and love of the polity",
+   "new": "Whether virtue is needed besides power and love of the polity",
+   "why": "\"Why virtue is needed\" states the solution; this part is the doubt, which argues that it does not seem needed."
+  },
+  {
+   "id": "P3:2.1.1.2.2.2.2.2.4.1",
+   "old": "The part that wills the polity to be stronger than the rest",
+   "new": "Making those who want the polity preserved stronger than those who do not",
+   "why": "As it stood it reads as if the part willed that the polity be stronger than the rest."
+  },
+  {
+   "id": "P3:2.1.1.2.2.2.2.2.5.2.2",
+   "old": "Refutation of the error: life according to the polity as liberty, not slavery",
+   "new": "Refutation of the error: life according to the polity as freedom, not slavery",
+   "why": "One word for libertas, as in Aquinas's outline."
+  },
+  {
+   "id": "P3:2.1.2.1.2.2.2.2.2.1.2.3",
+   "old": "Comparison with the free and venerable: no delight in them",
+   "new": "Comparison with the free and venerable: the tyrant as delighting in neither",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "P3:2.1.2.1.2.2.2.2.2.1.3",
+   "old": "Reduction of all these modes to three aims of the tyrant",
+   "new": "Reduction of all the modes of intensifying tyranny to three aims",
+   "why": "\"These\", \"this\", or \"them\" pointed to a noun that stands only in another heading."
+  },
+  {
+   "id": "P3:2.1.2.1.2.2.2.2.2.1.3.2",
+   "old": "All tyrannical practices reduced to the three aims",
+   "new": "Recapitulation of the three aims of the tyrant",
+   "why": "The heading said the same as its parent, the reduction of all the modes to three aims; this part gathers up the three."
+  },
+  {
+   "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.4",
+   "old": "Conduct as to removal from power: by degrees",
+   "new": "Conduct as to removing others from power: by degrees",
+   "why": "\"Removal from power\" could be read as the tyrant's own removal."
+  },
+  {
+   "id": "P4:1.1.2.1.1.1.1",
+   "old": "What democracy supposes: liberty, and the conditions that follow",
+   "new": "What democracy supposes: freedom, and the conditions that follow",
+   "why": "One word for libertas, as in Aquinas's outline."
+  },
+  {
+   "id": "P4:1.1.2.1.1.1.1.1.1",
+   "old": "Liberty as the first and principal supposition of democracy",
+   "new": "Freedom as the first and principal supposition of democracy",
+   "why": "One word for libertas, as in Aquinas's outline."
+  },
+  {
+   "id": "P4:1.1.2.1.1.1.1.1.2",
+   "old": "The two effects of liberty in democracy",
+   "new": "The two effects of freedom in democracy",
+   "why": "One word for libertas, as in Aquinas's outline."
+  },
+  {
+   "id": "P4:1.1.2.1.1.1.1.1.2.a2.1",
+   "old": "Living as one wills, the work of liberty",
+   "new": "Living as one wills, the work of freedom",
+   "why": "One word for libertas, as in Aquinas's outline."
+  },
+  {
+   "id": "P4:1.1.2.1.1.1.2.1",
+   "old": "The doubt: whether equality goes by numbers, by groups, or by the majority",
+   "new": "The doubt: whether equality means equal classes, delegates chosen from each, or rule by the majority",
+   "why": "The first way is not \"by numbers\": it gives a thousand poor as much as five hundred rich, class against class. \"By groups\" does not say that the second is a few chosen from each class."
+  },
+  {
+   "id": "P4:1.1.2.1.1.1.2.2.1",
+   "old": "The two opinions: the just as what the majority judges, or the richer",
+   "new": "The just as what the majority judges, for democrats, or the richer, for oligarchs",
+   "why": "Each view should be given to its holder; \"the two opinions\" leaves that to the parent."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.1.2.2",
+   "old": "Lesson: no assemblies without those who live in the country",
+   "new": "Precept: no assemblies without those who live in the country",
+   "why": "One word for documentum: \"precept\", as in Book V."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.2.2.2.1.a1",
+   "old": "First lesson",
+   "new": "First precept",
+   "why": "One word for documentum: \"precept\", as in Book V."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.2.2.2.1.a1.2",
+   "old": "Limit of the addition: until the people outweigh the rich and middle",
+   "new": "Foreigners to be added only until the people outweigh the rich, nobles, and middle citizens",
+   "why": "\"The addition\" has its noun only in the sibling, and \"middle\" should be \"middle citizens\"."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.2.2.2.1.a2",
+   "old": "Second lesson",
+   "new": "Second precept",
+   "why": "One word for documentum: \"precept\", as in Book V."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.2.2.2.1.a3",
+   "old": "Third lesson",
+   "new": "Third precept",
+   "why": "One word for documentum: \"precept\", as in Book V."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.2.2.2.1.a4",
+   "old": "Fourth lesson",
+   "new": "Fourth precept",
+   "why": "One word for documentum: \"precept\", as in Book V."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.2.2.2.2.2",
+   "old": "Lessons for relaxing the last democracy",
+   "new": "Precepts for relaxing the last democracy",
+   "why": "One word for documentum: \"precept\", as in Book V."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.2.2.2.2.2.2",
+   "old": "Public punishments as few",
+   "new": "Public punishments to be avoided or kept few, as sources of dissension",
+   "why": "\"Public punishments as few\" reads as a statement of fact; the lesson is that they be avoided or kept few, and why."
+  },
+  {
+   "id": "P4:1.1.2.1.1.2.2.2.2.2.2.3",
+   "old": "Lessons on assemblies and courts",
+   "new": "Precepts on assemblies and courts",
+   "why": "One word for documentum: \"precept\", as in Book V."
+  },
+  {
+   "id": "P4:1.1.2.1.2.2.2.2.1.2",
+   "old": "Proof by likeness to sick bodies and ill-built ships",
+   "new": "Proof from sick bodies and ill-built ships that the worst polity needs most care",
+   "why": "It does not say what is proved."
+  },
+  {
+   "id": "P4:1.1.2.1.2.2.2.2.2.2.2.2",
+   "old": "Neglect of these elements in present oligarchies",
+   "new": "Neglect of the elements preserving oligarchy by present oligarchs, who seek money rather than honor",
+   "why": "\"These elements\" points to the sibling; the reason for the neglect is the matter of the stretch."
+  },
+  {
+   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1.2",
+   "old": "Proof of the hardness and necessity of the office",
+   "new": "Proof that the office over the condemned is hard and necessary",
+   "why": "\"The office\" is named only in the parent; there are a dozen offices in this lecture."
+  },
+  {
+   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1.2.1",
+   "old": "Proof of its hardness: the enmities it incurs",
+   "new": "Proof that the office over the condemned is hard: the enmities it incurs",
+   "why": "\"Its\" has no noun in the heading, nor, clearly, in the parent."
+  },
+  {
+   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.1.2.2",
+   "old": "Proof of its necessity: judgments useless without execution",
+   "new": "Proof that the office over the condemned is necessary: judgments are useless without execution",
+   "why": "\"Its\" has no noun in the heading."
+  },
+  {
+   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.2.1.1",
+   "old": "Lessons on dividing accusation, sentence, and execution",
+   "new": "Precepts on dividing accusation, sentence, and execution",
+   "why": "One word for documentum: \"precept\", as in Book V."
+  },
+  {
+   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.1.2.1.2",
+   "old": "Reason for the division: less enmity to each",
+   "new": "Reason for dividing the office over the condemned: less enmity to each holder",
+   "why": "\"The division\" and \"each\" have their nouns only in the parent."
+  },
+  {
+   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.2",
+   "old": "An accident of this office: the good avoid it, the bad are unsafe",
+   "new": "An accident of the office over the condemned: the difficulty of filling it",
+   "why": "\"This office\" is a pointer, and the rest is word for word the first child; the parent should cover the remedies too."
+  },
+  {
+   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.2.1",
+   "old": "The good as avoiding the office, the bad as unsafe in it",
+   "new": "The good as avoiding the office over the condemned, the bad as unsafe in it",
+   "why": "\"The office\" is not named."
+  },
+  {
+   "id": "P4:1.1.2.2.2.1.1.1.1.1.1.2.1.2.2",
+   "old": "Remedies: several holders, and by turns",
+   "new": "Remedies for the difficulty of filling the office over the condemned: several holders, by turns",
+   "why": "It does not say what the remedies are for."
+  },
+  {
+   "id": "P4:1.2.1.2.2.1.1.1.1",
+   "old": "Others' opinion on the size of the city, and its refutation",
+   "new": "Many ancients' opinion on the size of the city, and its refutation",
+   "why": "\"Others\" has no term to be other than; the holders are named, many of the ancients."
+  },
+  {
+   "id": "P4:1.2.1.2.2.1.1.1.1.1",
+   "old": "Others' opinion: the city as great by the number of its people",
+   "new": "Many ancients' opinion: the city as great by the mere multitude of citizens",
+   "why": "As the parent; and \"simpliciter ... sine aliqua determinatione\" is the point of the error."
+  },
+  {
+   "id": "P4:1.2.1.2.2.1.1.1.2.1.1",
+   "old": "Determinate size as following from the three arguments",
+   "new": "Determinate size as following from operation, principal parts, and government by laws",
+   "why": "\"The three arguments\" stand under another parent; he names here what each contributes."
+  },
+  {
+   "id": "P4:1.2.1.2.2.1.1.1.2.1.2.2",
+   "old": "The city as neither too few nor too many, by the likeness",
+   "new": "A city of too few or too many citizens as not properly a city",
+   "why": "\"By the likeness\" points to the sibling, and a city cannot be \"too few\"."
+  },
+  {
+   "id": "P4:1.2.1.2.2.1.2.2.2.2",
+   "old": "Confirmation from others' saying on guardians",
+   "new": "Confirmation from the saying that guardians love those they know and are harsh to strangers",
+   "why": "\"Others' saying\" does not give the saying, of which the children take up the two halves."
+  },
+  {
+   "id": "P4:1.2.1.2.2.2.1.1.2.3.1.2",
+   "old": "Proof that these operations are necessary: the self-sufficiency of the city",
+   "new": "Proof from the city's self-sufficiency that food, arts, arms, and the rest are necessary",
+   "why": "\"These operations\" are named only in the sibling."
+  },
+  {
+   "id": "P5:1.1.1.2.1.1.1",
+   "old": "The ancient origins of the two institutions",
+   "new": "The ancient origins of the warriors' distinction and of the common meals",
+   "why": "\"The two institutions\" are named only in the parent."
+  },
+  {
+   "id": "P5:2.2.2",
+   "old": "Reason for not dwelling longer on such matters",
+   "new": "Reason for not dwelling longer on buildings: easy to plan, hard to carry out",
+   "why": "\"Such matters\" is a pointer, and the reason itself is left out."
+  },
+  {
+   "id": "P5:3.2.1.1.2.2.2.1",
+   "old": "How the virtuous man uses both kinds of goods",
+   "new": "The virtuous man's good use of poverty and sickness, riches and health",
+   "why": "\"Both kinds of goods\" are told apart only in another branch."
+  },
+  {
+   "id": "P5:3.2.2.1.1",
+   "old": "The three sources of virtue enumerated",
+   "new": "Natural disposition, custom in acting, and directing reason as making men virtuous",
+   "why": "\"Enumerated\" reports what was done and does not name the three."
+  },
+  {
+   "id": "P5:3.2.2.1.2",
+   "old": "How each of the three contributes to virtue",
+   "new": "How nature, custom, and reason each contribute to virtue",
+   "why": "\"The three\" has its nouns only in the parent."
+  },
+  {
+   "id": "P5:3.2.2.2.2.1.2.2.2",
+   "old": "The kinds of rule in which the conclusion holds",
+   "new": "Rule by turns and common education as fitting political rule, not rule over slaves",
+   "why": "\"The conclusion\" is in the sibling, and the heading does not say in which rule it holds."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.1.2.3.1.2.1",
+   "old": "Refutation of the opinion by the facts themselves",
+   "new": "Refutation from the facts: the Spartans neither rule others nor live well",
+   "why": "\"The opinion\" is a pointer, and \"the facts themselves\" does not give the facts."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.1.2.3.1.2.2",
+   "old": "Refutation of the opinion by arguments about rule",
+   "new": "Refutation from the kind of rule praised: civil rule over the free is better",
+   "why": "\"The opinion\" is a pointer, and \"arguments about rule\" is vague."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.2.1.2.1",
+   "old": "Proof from the order of occupation to leisure",
+   "new": "Proof that virtues of occupation too are needed: occupation is for leisure",
+   "why": "It does not say what is proved."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.1.1.1.2",
+   "old": "What the determinate age is",
+   "new": "The determinate age of marriage for men and for women",
+   "why": "\"The determinate age\" of what is said only in the sibling."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.1.2.2",
+   "old": "A better rule: limits on the time of generation",
+   "new": "A rule to avoid too many children, by limiting the time of generation",
+   "why": "\"Better\" is not in the Latin, which says only that this rule is more after his own mind; and what the rule is for is missing."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.1.2.2.2",
+   "old": "No union for the sake of generation after that time",
+   "new": "Union after the time limited for generation: for health, not for offspring",
+   "why": "\"That time\" is a pointer, and what he allows is left out."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2.1.2.2",
+   "old": "The order in which they should be accustomed: by degrees",
+   "new": "Accustoming infants to cold by degrees, as the body grows stronger",
+   "why": "\"They\" has no noun; what is graded is the exposure to cold."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.1.2.3.2.2.2.2.3",
+   "old": "Refutation of the contrary opinion: what is known first is loved more",
+   "new": "A sign from Theodorus the actor that what is first known is loved more",
+   "why": "The stretch refutes no opinion and names none, though 7.12.33 announces \"reprobat opinionem contrariam\"; he himself opens it \"inquirit quoddam signum\". The part stands, and the note on the mismatch should stay."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.1.2",
+   "old": "How far, and for whose sake, the liberal disciplines should be learned",
+   "new": "How far, and for what end, the liberal disciplines should be learned",
+   "why": "\"Cuius gratia\" is explained as \"ad quem finem\": one's own virtue, a friend's, or gain. \"For whose sake\" narrows it to persons."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.1",
+   "old": "The four disciplines enumerated",
+   "new": "Four disciplines customarily taught the young, useful and good in themselves",
+   "why": "\"Enumerated\" reports what was done; the names are already in the parent, so what is said of them should be the heading."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.1.1.1",
+   "old": "Play and pastime each argued against",
+   "new": "Play and pastime as not reasons for teaching children music",
+   "why": "\"Each argued against\" reports what was done."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.1.1.2.2",
+   "old": "Objection to the opinion: grown men may delight in others' playing",
+   "new": "Objection to learning music for later delight: grown men may enjoy others' playing",
+   "why": "\"The opinion\" is in the sibling."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.1",
+   "old": "The questions about music resumed in brief",
+   "new": "The questions: whether music is a discipline for virtue, for play, or for pastime",
+   "why": "\"Resumed in brief\" reports what was done; the questions should be named."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.1.2.2",
+   "old": "The way to decide it: whether men are changed by music",
+   "new": "The way to judge whether music contributes to morals: whether men become disposed by it",
+   "why": "\"Decide it\" has no noun."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2.2",
+   "old": "What befits each age, and the answer to the reproach",
+   "new": "What befits each age in music, and the answer to its reproach",
+   "why": "\"The reproach\" is not said to be of music."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2.2.2.1",
+   "old": "The grounds of the solution: measure, melodies, rhythms, and instruments",
+   "new": "Grounds for removing the reproach of music: measure, melodies, rhythms, and instruments",
+   "why": "\"The solution\" has its noun only in the parent."
+  },
+  {
+   "id": "P5:3.2.2.2.2.2.2.3.2.2.2.3.2.2.2.2.2.2.2.2.2.2.2.2.2.2.1.1",
+   "old": "The questions: whether to use all, and whether for education",
+   "new": "The questions: whether to use all harmonies and rhythms, and whether for education",
+   "why": "\"All\" has no noun."
+  }
+ ]
+}

@@ -20,7 +20,7 @@
  {
   "id": "C:1.1",
   "parent": "C:1",
-  "en": "Likeness of these universal enunciations to the indefinite ones",
+  "en": "Likeness of finite universal enunciations to indefinite ones",
   "la": "primo, ponit similitudinem istarum enunciationum ad infinitas supra positas",
   "said": "2.3.1",
   "first": "2.3.1",
@@ -29,6 +29,7 @@
   "broad": false,
   "by": "Cajetan",
   "note": "The printed text has \"infinitas\"; the exposition (2.3.2-3) compares them with the indefinite enunciations, \"indefinitis supra positis\".",
+  "en_draft": "Likeness of these universal enunciations to the indefinite ones",
   "depth": 2,
   "from": "19b32",
   "from_how": "near"
@@ -36,7 +37,7 @@
  {
   "id": "C:1.2",
   "parent": "C:1",
-  "en": "Unlikeness of these universal enunciations to the indefinite: the truth of diagonal enunciations",
+  "en": "Unlikeness of finite universal enunciations to indefinite ones: the truth of diagonal enunciations",
   "la": "secundo, ostendit dissimilitudinem earumdem",
   "said": "2.3.1",
   "first": "2.3.4",
@@ -44,6 +45,7 @@
   "lectio": "2.3",
   "broad": false,
   "by": "Cajetan",
+  "en_draft": "Unlikeness of these universal enunciations to the indefinite: the truth of diagonal enunciations",
   "depth": 2,
   "from": "19b35",
   "from_how": "cue"
@@ -51,7 +53,7 @@
  {
   "id": "C:1.3",
   "parent": "C:1",
-  "en": "Number of the oppositions among these enunciations: two",
+  "en": "Number of the oppositions among finite universal enunciations: two",
   "la": "tertio, concludit numerum oppositionum inter dictas enunciationes",
   "said": "2.3.1",
   "first": "2.3.8",
@@ -59,6 +61,7 @@
   "lectio": "2.3",
   "broad": false,
   "by": "Cajetan",
+  "en_draft": "Number of the oppositions among these enunciations: two",
   "depth": 2,
   "from": "19b35",
   "from_how": "cue"
@@ -129,7 +132,7 @@
  {
   "id": "C:2.2",
   "parent": "C:2",
-  "en": "No more oppositions of enunciations than these",
+  "en": "No more oppositions of enunciations than those already distinguished",
   "la": "secundo, ostendit quod non dantur plures supradictis",
   "said": "2.3.9",
   "first": "2.3.10",
@@ -137,6 +140,7 @@
   "lectio": "2.3",
   "broad": false,
   "by": "Cajetan",
+  "en_draft": "No more oppositions of enunciations than these",
   "depth": 2,
   "from": "19b36",
   "from_how": "near"
@@ -1108,7 +1112,7 @@
  {
   "id": "C:5.2.a2.2.1.2.1",
   "parent": "C:5.2.a2.2.1.2",
-  "en": "Correction of what was said: without opposition, division not always true",
+  "en": "Division not always true without opposition: \"Homer is a poet\" does not give \"Homer is\"",
   "la": "Et primo, hoc proponit quasi emendans quod immediate dixerat",
   "said": "2.7.6",
   "first": "2.7.6",
@@ -1117,6 +1121,7 @@
   "broad": false,
   "by": "Cajetan",
   "unsure": "\"Et primo\" has no \"secundo\"; the proof in 2.7.7 is taken as the second member.",
+  "en_draft": "Correction of what was said: without opposition, division not always true",
   "depth": 7,
   "from": "21a21",
   "from_how": "near"
@@ -1799,6 +1804,7 @@
   "lectio": "2.10",
   "broad": false,
   "by": "Cajetan",
+  "en_draft": "Reply to a tacit defence: \"necessary not to be\" and \"not necessary to be\" not contradictories",
   "depth": 7,
   "from": "22a39",
   "from_how": "cue"
@@ -2226,8 +2232,25 @@
   "from_how": "near"
  },
  {
-  "id": "C:6.2.2.1.2.1.2.2.1.a1",
+  "id": "C:6.2.2.1.2.1.2.2.1.1",
   "parent": "C:6.2.2.1.2.1.2.2.1",
+  "en": "Division of the possible, by which equivocal power is made known",
+  "la": "subdit divisionem usitatam possibilis",
+  "said": "2.12.2",
+  "first": "2.12.2",
+  "ibi": null,
+  "lectio": "2.12",
+  "broad": false,
+  "by": "Cajetan",
+  "unsure": "He does not announce this step; it is a part only to carry the two ways.",
+  "unannounced": true,
+  "depth": 10,
+  "from": "23a6",
+  "from_how": "near"
+ },
+ {
+  "id": "C:6.2.2.1.2.1.2.2.1.a1",
+  "parent": "C:6.2.2.1.2.1.2.2.1.1",
   "en": "First way",
   "la": "Et uno quidem modo dicitur possibile eo quod verum est ut in actu",
   "said": "2.12.2",
@@ -2239,13 +2262,13 @@
   "by": "Cajetan",
   "unsure": "\"non uno modo dicitur, sed duobus\": the count is in the lemma; the ways are of the possible, by which the power is made known.",
   "note": "Possible because it is actually so.",
-  "depth": 10,
+  "depth": 11,
   "from": "23a6",
   "from_how": "near"
  },
  {
   "id": "C:6.2.2.1.2.1.2.2.1.a2",
-  "parent": "C:6.2.2.1.2.1.2.2.1",
+  "parent": "C:6.2.2.1.2.1.2.2.1.1",
   "en": "Second way",
   "la": "Secundo modo autem possibile dicitur aliquid non ea ratione quia est actualiter, sed quia forsitan aget",
   "said": "2.12.2",
@@ -2256,7 +2279,7 @@
   "arg": true,
   "by": "Cajetan",
   "note": "Possible because it can act.",
-  "depth": 10,
+  "depth": 11,
   "from": "23a6",
   "from_how": "near"
  },
@@ -2278,7 +2301,7 @@
  {
   "id": "C:6.2.2.1.2.1.2.2.2.1",
   "parent": "C:6.2.2.1.2.1.2.2.2",
-  "en": "Difference: the one in mobile things only, the other in immobile things too",
+  "en": "Difference: physical power in mobile things only, equivocal power in immobile things too",
   "la": "assignat differentiam inter utranque potentiam",
   "said": "2.12.3",
   "first": "2.12.3",
@@ -2286,6 +2309,7 @@
   "lectio": "2.12",
   "broad": false,
   "by": "Cajetan",
+  "en_draft": "Difference: the one in mobile things only, the other in immobile things too",
   "depth": 10,
   "from": "23a11",
   "from_how": "cue"
@@ -2513,7 +2537,7 @@
  {
   "id": "C:7.2",
   "parent": "C:7",
-  "en": "Dependence of this question on another, about opinions",
+  "en": "Dependence of the question of contrary enunciations on another, about opinions",
   "la": "secundo, declarat quod haec quaestio dependet ab una alia quaestione praetractanda",
   "said": "2.13.1",
   "first": "2.13.5",
@@ -2521,6 +2545,7 @@
   "lectio": "2.13",
   "broad": true,
   "by": "Cajetan",
+  "en_draft": "Dependence of this question on another, about opinions",
   "depth": 2,
   "from": "23a21",
   "from_how": "near"

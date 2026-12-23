@@ -6,6 +6,8 @@ American spelling), marks the parts that take up a part of Aquinas's (joins.json
 runs check.py over the whole, and adds Bekker references (anchor.py). Writes nothing for a work that fails.
 
 joins.json, for each work:
+  notes:    [{k, old, en, under}]              a pointer's proposed heading, or its place, corrected (or `drop`)
+  unannounced: [id]                            parts the author does not announce, kept to carry what he counts or divides beneath them
   within:   [{part, under, why, la, k}]        part of a later run, and the part it hangs under
   add:      [{node, before}]                   a part announced in one run whose members lie in others
   takes_up: [{part, aquinas, la, k, note}]     `la` is found in paragraph `k`; aquinas must be one he announced and left unreached
@@ -75,7 +77,22 @@ def one(work, joins, heads):
             bad.append(f"{work}: headings.json {h['id']}: the draft has {n and n['en']!r}, not {h['old']!r}")
         else:
             n['en'], n['en_draft'] = h['new'], h['old']
+    for x in j.get('notes', []):   # a note's heading or place corrected
+        hit = [n for n in notes if n['k'] == x['k'] and n.get('en') == x['old']]
+        if len(hit) != 1:
+            bad.append(f"{work}: notes {x['k']}: {len(hit)} notes headed {x['old']!r}")
+        for n in hit:
+            n.update({f: x[f] for f in ('en', 'under') if f in x})
+            if x.get('drop'):
+                notes.remove(n)
+    for i in j.get('unannounced', []):
+        if i not in ids:
+            bad.append(f'{work}: unannounced {i}: no such part')
+        else:
+            ids[i]['unannounced'] = True
     for n in nodes:
+        if not re.search(r'\w', n.get('unsure') or ''):
+            n.pop('unsure', None)
         for p, q in US.items():
             n['en'] = re.sub(p, q, n['en'])
     kids = {}

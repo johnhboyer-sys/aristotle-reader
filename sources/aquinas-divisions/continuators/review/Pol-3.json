@@ -1,0 +1,1823 @@
+[
+ {
+  "id": "P3:1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1.2.1.2.a1",
+  "verdict": "doubtful",
+  "why": "Should not be listed: the two causes are Peter's own explanation of why the virtuous do not move sedition; he does not say that Aristotle gives them, and Aristotle's text (1301a39-b1) only says that they do so least. If they go, 5.1.5 makes a note of kind exposition.",
+  "key_la": "sed non faciunt propter duas causas",
+  "k": "5.1.5"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1.2.1.2.a2",
+  "verdict": "doubtful",
+  "why": "Should not be listed, for the same reason as the first cause: Peter's own explanation, not a series of Aristotle's.",
+  "key_la": "Secunda ratio est, quia ad hoc quod aliquis debeat movere seditionem",
+  "k": "5.1.5"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.1.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2.2.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.1.2.2.2.2.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.2.4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.2.5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.2.5.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.1.2.5.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.2.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.2.a6",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.1.2.a7",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.1.2.2.4.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a2.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.1.2.3.2.a2.2.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2.1",
+  "verdict": "change",
+  "new": "Change into oligarchy or democracy from the fame or growth of one part",
+  "key_la": "respublicae transmutantur in paucorum statum et popularem ex eo quod aliquod collegium vel aliqua pars civitatis famam vel augmentum",
+  "k": "5.3.9",
+  "why": "The parent is the term of the change, the polity changed into; the heading gave only the cause and left the term out."
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2.2.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.2.2.a6",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.2.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.1.2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.2.1",
+  "verdict": "change",
+  "new": "The mode of the change from the first democracy into the new",
+  "key_la": "ex populari statu primo in quo principantur antiqui liberi, transmutatio fit in popularem statum novum",
+  "k": "5.4.13",
+  "why": "\"Newest\" is not in the Latin, which has \"novum\" set against \"primo\"."
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.1",
+  "verdict": "doubtful",
+  "why": "He counts these (\"duo sunt modi\", \"primo primum. Secundo secundum\"), so by the rule they would be listed as First mode and Second mode, with the seven modes beneath the second. In 5.6.6 two counted modes with parts beneath them are listed. The headings are right if they stay parts.",
+  "key_la": "et primo primum. Secundo secundum",
+  "k": "5.5.2"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2",
+  "verdict": "doubtful",
+  "why": "The same choice as for the first of the two counted modes: listed, or a part named by its matter.",
+  "key_la": "prosequitur alium modum qui est propter solutionem divitum inter se",
+  "k": "5.5.3"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a3.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a3.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a4.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a4.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a4.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a5.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a5.2",
+  "verdict": "change",
+  "new": "When oligarchy is most changed: in war and in peace",
+  "key_la": "transmutatur paucorum status tempore belli et tempore pacis",
+  "k": "5.5.11",
+  "why": "As it stood it named no matter and could not be told from \"When oligarchy is most corrupted\" under the fourth mode."
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a5.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a5.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a6",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.1.2.2.a7",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.1.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.1.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.1.2.1",
+  "verdict": "doubtful",
+  "why": "Not announced: it is an only child, made to hold the two counted reasons. The rule is that no part is added that he does not announce; but if the reasons hang directly from the part above, they will read as reasons for the bad mixture, which they are not.",
+  "key_la": "respublica communi nomine nominata securior est quam status paucorum, et quam status optimatum. Et assignat duplicem rationem",
+  "k": "5.6.7"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.1.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.1.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.1.2.a2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.1.2.2.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.1",
+  "verdict": "change",
+  "new": "The source of the precepts: the contraries of the causes of corruption",
+  "key_la": "Si ergo habemus quae sunt principia transmutationis et corruptionis rerumpublicarum habemus quae sunt principia salvationis, quoniam contraria",
+  "k": "5.7.2",
+  "why": "\"Preservation from the contraries of corruption\" can be read as being kept safe from those contraries; the point is that the precepts are taken from the contraries of what corrupts."
+ },
+ {
+  "id": "P3:2.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.1.3.2",
+  "verdict": "change",
+  "new": "Popular institutions to be introduced where many are alike",
+  "key_la": "si plures sint similes et aequales in republica, plura sunt introducenda, quae in statu populari statuta sunt et ordinata",
+  "k": "5.7.6",
+  "why": "\"The precept concluded:\" reports what was done to the matter, the form the owner rejects; the matter stands without it."
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.1.3.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.1.3.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.1.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1",
+  "verdict": "change",
+  "new": "General precept for all polities, on gain from office",
+  "key_la": "In prima ponit elementum generale quantum ad omnes respublicas",
+  "k": "5.7.15",
+  "why": "The heading gave the whole content of its first child, the precept itself; the parent now names the subject and the child the precept."
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.1",
+  "verdict": "change",
+  "new": "No office to be a source of gain",
+  "key_la": "documentum maximum in omni republica ad salvandum ipsam est ordinare et videre, ne principatus sit lucrativus",
+  "k": "5.7.15",
+  "why": "\"Neither sold nor gainful\" joins into one precept two alternative expositions that Peter offers (\"potest exponi dupliciter\"); the text says only that office is not to be gainful."
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a2.1",
+  "verdict": "change",
+  "new": "Whether virtue is needed besides power and love of the polity",
+  "key_la": "siquis diligat rempublicam et potentiam habeat, ad quid necessaria est virtus? Non enim videtur quod sit necessaria",
+  "k": "5.7.26",
+  "why": "\"Why virtue is needed\" states the solution; this part is the doubt, which argues that it does not seem needed."
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.1.2.2.a2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.4.1",
+  "verdict": "change",
+  "new": "Making those who want the polity preserved stronger than those who do not",
+  "key_la": "ut pars illa quae diligit et vult salvationem reipublicae sit valentior et potentior quam alia quae non vult nec diligit",
+  "k": "5.7.29",
+  "why": "As it stood it reads as if the part willed that the polity be stronger than the rest."
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.4.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.4.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.4.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.4.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.4.2.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.4.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.5.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.5.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.5.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.1.2.2.2.2.2.5.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.1.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.1.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.1.2.2.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.1.2.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.1.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.1.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.1.2.2.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.2.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.2.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.2.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.2.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.2.a5",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.3.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.3.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.3.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.1.3.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.2.4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.3",
+  "verdict": "doubtful",
+  "why": "Answers to no announced member: 5.11.4 divides into two, and this follows the second. Under the brief it is a pointer for the notes, under the part on comparison with other polities, whether or not he goes on to divide it; its two children and three listed aims would go with it. It covers all the modes of intensifying, so it hangs in the right place if it is kept.",
+  "key_la": "reducit istos modos omnes ad tres",
+  "k": "5.11.19"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.3.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.3.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.3.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.1.3.2",
+  "verdict": "change",
+  "new": "Recapitulation of the three aims of the tyrant",
+  "key_la": "recolligit modos istos. Et dicit quod isti sunt tres modi ad quos reducuntur omnia quae placent, et volunt tyranni",
+  "k": "5.11.20",
+  "why": "The heading said the same as its parent, the reduction of all the modes to three aims; this part gathers up the three."
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1.1.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1.1.1.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1.1.1.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.3.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.3.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.3.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.3.a4",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.4",
+  "verdict": "change",
+  "new": "Conduct as to removing others from power: by degrees",
+  "key_la": "si oporteat aliquem dimittere a potentatu, gradatim debet deponi",
+  "k": "5.12.16",
+  "why": "\"Removal from power\" could be read as the tyrant's own removal."
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.5",
+  "verdict": "doubtful",
+  "why": "Answers to no announced member: 5.12.2 announces four and names them. Under the brief it is a pointer for the notes, under the part on removal from power, whether or not he goes on to divide it; its two children and the two listed injuries would go with it.",
+  "key_la": "ostendit quid maxime observandum quantum ad iniurias",
+  "k": "5.12.17"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.5.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.5.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.5.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.1.5.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.1.2.2.2.2.2.2.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.2.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.2.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.2.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.1.2.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.1.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.1.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.2.1.a1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.2.1.a2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.2.1.a3",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.2.2",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.2.2.1",
+  "verdict": "ok"
+ },
+ {
+  "id": "P3:2.2.3.2.2.2.2",
+  "verdict": "ok"
+ }
+]
