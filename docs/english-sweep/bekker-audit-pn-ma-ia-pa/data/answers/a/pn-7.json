@@ -1,0 +1,981 @@
+[
+ {
+  "n": "467b10",
+  "i": 4,
+  "w": "of youth and old age",
+  "rule": "R1",
+  "why": "Περὶ νεότητος = of youth; 'We must now treat' is λεκτέον νῦν of the next line",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "We must now treat",
+   "why": "nothing stands before it, so the chapter's first line should start at the chapter's first word"
+  }
+ },
+ {
+  "n": "467b15",
+  "i": 61,
+  "w": "yet manifestly it must",
+  "rule": "R1",
+  "why": "ὅμως = yet",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "467b20",
+  "i": 128,
+  "w": "being an animal and",
+  "rule": "R1",
+  "why": "τοῦ ζῷον εἶναι = being an animal; viz. is λέγω of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "467b25",
+  "i": 183,
+  "w": "animal from what is",
+  "rule": "R1",
+  "why": "ζῷον πρὸς τὸ μὴ ζῷον = animal from what is not animal",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "467b30",
+  "i": 233,
+  "w": "and this must be",
+  "rule": "R6",
+  "why": "ἂν εἴη μέσον = must be situated midway; 'and' is this line's δέ and opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468a1",
+  "i": 292,
+  "w": "must be situated midway",
+  "rule": "R3",
+  "why": "214 + round(71/77 x 85)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468a5",
+  "i": 334,
+  "w": "of animals in this",
+  "rule": "R2",
+  "why": "τοῖς ζῴοις = of animals, closing the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468a10",
+  "i": 404,
+  "w": "for there is a",
+  "rule": "R6",
+  "why": "εἰσιν = there is; 'for' is this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468a13",
+  "i": 0,
+  "w": "All perfectly formed animals",
+  "rule": "R4",
+  "why": "Τριῶν μερῶν = three parts comes after πάντα τὰ τέλεια and διαιρεῖται; fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468a15",
+  "i": 23,
+  "w": "excrement is discharged",
+  "rule": "R1",
+  "why": "τὸ περίττωμα προΐεται = excrement is discharged",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468a20",
+  "i": 89,
+  "w": "and feet and whatever",
+  "rule": "R1",
+  "why": "καὶ πόδες = and feet",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468a25",
+  "i": 140,
+  "w": "retain life in that",
+  "rule": "R1",
+  "why": "ζῇ = retain life",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468a30",
+  "i": 209,
+  "w": "plants when cut into",
+  "rule": "R1",
+  "why": "τὰ φυτὰ διαιρούμενα = plants when cut",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468b1",
+  "i": 252,
+  "w": "taking of slips",
+  "rule": "R3",
+  "why": "229 + round(16/18 x 26)",
+  "free": false,
+  "objection": {
+   "i": 255,
+   "w": "In this respect however",
+   "why": "252 is inside ἀποφυτεύεται of the line before; this line's own English in order begins with ἀλλ' ὁμοίως ... κατά γε τοῦτο"
+  }
+ },
+ {
+  "n": "468b5",
+  "i": 294,
+  "w": "the divided segments of",
+  "rule": "R1",
+  "why": "τὰ διαιρούμενα αὐτῶν is the earliest of the opening words; they have sensation follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468b10",
+  "i": 347,
+  "w": "Divisible animals are like",
+  "rule": "R1",
+  "why": "τοιαῦτα τῶν ζῴων = Divisible animals",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468b15",
+  "i": 402,
+  "w": "tortoises for example do",
+  "rule": "R7",
+  "why": "κίνησιν = to move, but what follows it is χωριζομένων τῶν σπλάγχνων of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468b16",
+  "i": 0,
+  "w": "The same phenomenon is",
+  "rule": "R6",
+  "why": "ἐπὶ τῶν φυτῶν δῆλον = is evident in plants; clause opens with this line's words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468b20",
+  "i": 36,
+  "w": "All seeds are bivalvular",
+  "rule": "R1",
+  "why": "ὄντων πάντων = All seeds are",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468b25",
+  "i": 108,
+  "w": "of the branch but",
+  "rule": "R7",
+  "why": "ὁ ὄζος = the bud, then ἔστι ἀρχή τις of the line before; τοῦ κλάδου follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "468b30",
+  "i": 199,
+  "w": "Hence in bloodless animals",
+  "rule": "R5",
+  "why": "two words close the sentence, over 8 words of the line before stand between; ὥστε = Hence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469a1",
+  "i": 233,
+  "w": "issue and that in",
+  "rule": "R3",
+  "why": "212 + round(16/17 x 22)",
+  "free": false,
+  "objection": {
+   "i": 234,
+   "w": "and that in sanguineous",
+   "why": "'issue' is the last word of the line before's English; καὶ ὅτι = and that"
+  }
+ },
+ {
+  "n": "469a5",
+  "i": 287,
+  "w": "exercising an additional and",
+  "rule": "R2",
+  "why": "τέλος ἐπιτίθησιν = exercising an additional and completing function",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469a10",
+  "i": 359,
+  "w": "occupied with subordinate offices",
+  "rule": "R5",
+  "why": "three words close the sentence, 8 words of the line before follow; 332 + round(18/21 x 31)",
+  "free": false,
+  "objection": {
+   "i": 363,
+   "w": "Certainly however all sanguineous",
+   "why": "359 is inside ἀλλ' οὐκ ἐν τοῖς τούτου ἕνεκα of the line before; ἀλλὰ μὴν = Certainly, however"
+  }
+ },
+ {
+  "n": "469a15",
+  "i": 423,
+  "w": "the other organs may",
+  "rule": "R1",
+  "why": "τοῖς ἄλλοις αἰσθητηρίοις = the other organs",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469a20",
+  "i": 491,
+  "w": "Elsewhere in other works",
+  "rule": "R7",
+  "why": "λέγομεν = called, then only words of the line before to the sentence end",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469a25",
+  "i": 545,
+  "w": "animals",
+  "rule": "R1",
+  "why": "the line's English is not in this chapter's English: it stands in chapter 4, words 41 on ('the central one of the three divisions of the body'); last word given as the nearest place",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "469a27",
+  "i": 51,
+  "w": "But it follows by",
+  "rule": "R6",
+  "why": "κατὰ τὸν λόγον = by deduction; 'But' is δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469a30",
+  "i": 78,
+  "w": "Now if both principles",
+  "rule": "R6",
+  "why": "τῆς ἀρχῆς οὔσης ἑκατέρας = if both principles are; back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469b1",
+  "i": 140,
+  "w": "dominating power Further that",
+  "rule": "R3",
+  "why": "116 + round(14/15 x 26)",
+  "free": false,
+  "objection": {
+   "i": 142,
+   "w": "Further that which employs",
+   "why": "140 renders ἄρχοντος of the line before; ἔτι = Further"
+  }
+ },
+ {
+  "n": "469b5",
+  "i": 189,
+  "w": "this soul must in",
+  "rule": "R6",
+  "why": "ἀναγκαῖον = must; clause opens with ταύτην, this soul",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469b10",
+  "i": 250,
+  "w": "the source of this",
+  "rule": "R1",
+  "why": "ταύτης τὴν ἀρχὴν = the source of this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469b15",
+  "i": 322,
+  "w": "the source of heat",
+  "rule": "R1",
+  "why": "τὴν ἀρχὴν = the source",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469b20",
+  "i": 381,
+  "w": "its destruction",
+  "rule": "R1",
+  "why": "τούτου φθοράν = its destruction",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469b21",
+  "i": 0,
+  "w": "However it is to",
+  "rule": "R1",
+  "why": "Ἀλλὰ μὴν = However",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469b25",
+  "i": 77,
+  "w": "of nutriment and the",
+  "rule": "R1",
+  "why": "τῆς τροφῆς = of nutriment; deficiency is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "469b30",
+  "i": 135,
+  "w": "accumulating in great quantity",
+  "rule": "R1",
+  "why": "πολὺ συναθροιζόμενον = accumulating in great quantity, earliest of the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470a1",
+  "i": 184,
+  "w": "as is the case",
+  "rule": "R3",
+  "why": "155 + round(22/28 x 37)",
+  "free": false,
+  "objection": {
+   "i": 183,
+   "w": "just as is the",
+   "why": "184 splits 'just as' = καθάπερ"
+  }
+ },
+ {
+  "n": "470a5",
+  "i": 233,
+  "w": "Clearly therefore if the",
+  "rule": "R7",
+  "why": "τάχος = speedily, then λανθάνει of the line before to the sentence end; δῆλον = Clearly",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470a10",
+  "i": 289,
+  "w": "they are quickly extinguished",
+  "rule": "R1",
+  "why": "ἀποσβέννυνται ταχέως = they are quickly extinguished",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470a15",
+  "i": 351,
+  "w": "of heat which it",
+  "rule": "R2",
+  "why": "αὐτῷ θερμότητος = of heat which it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470a19",
+  "i": 0,
+  "w": "Everything living has soul",
+  "rule": "R1",
+  "why": "πᾶν ζῶν = Everything living",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470a20",
+  "i": 6,
+  "w": "as we have said",
+  "rule": "R1",
+  "why": "ὥσπερ εἴπομεν is the earliest of the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470a25",
+  "i": 69,
+  "w": "and thirst The air",
+  "rule": "R2",
+  "why": "καὶ δίψας = and thirst",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470a30",
+  "i": 127,
+  "w": "the moisture drawn from",
+  "rule": "R1",
+  "why": "τὸ σπώμενον ὑγρὸν = the moisture drawn",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b1",
+  "i": 174,
+  "w": "for the purpose of",
+  "rule": "R3",
+  "why": "158 + round(11/18 x 26); ὅπως = for the purpose",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b5",
+  "i": 216,
+  "w": "We must proceed-and it",
+  "rule": "R1",
+  "why": "λεκτέον = we must give an account, earliest of the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b6",
+  "i": 0,
+  "w": "A few of the",
+  "rule": "R4",
+  "why": "Περὶ ἀναπνοῆς comes last; fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b10",
+  "i": 44,
+  "w": "they assert that all",
+  "rule": "R1",
+  "why": "φασιν = they assert",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b15",
+  "i": 105,
+  "w": "need for respiration These",
+  "rule": "R2",
+  "why": "δέονται τῆς ἀναπνοῆς = need for respiration",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b20",
+  "i": 152,
+  "w": "containing little blood has",
+  "rule": "R1",
+  "why": "ὀλίγαιμον ἔχουσιν = containing little blood, earliest of the opening words; even split under R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b25",
+  "i": 230,
+  "w": "have greater need of",
+  "rule": "R1",
+  "why": "μᾶλλον δεῖται = have greater need",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b28",
+  "i": 0,
+  "w": "Democritus of Abdera and",
+  "rule": "R1",
+  "why": "Δημόκριτος = Democritus",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "470b30",
+  "i": 18,
+  "w": "animals nevertheless seem to",
+  "rule": "R2",
+  "why": "ζῴων = animals",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471a1",
+  "i": 64,
+  "w": "can be no vacuum",
+  "rule": "R3",
+  "why": "27 + round(27/38 x 52)",
+  "free": false,
+  "objection": {
+   "i": 55,
+   "w": "gills air is formed",
+   "why": "64 is in the next line's English (οὐ γὰρ εἶναι κενόν); βραγχίων = gills"
+  }
+ },
+ {
+  "n": "471a5",
+  "i": 110,
+  "w": "for he believes there",
+  "rule": "R7",
+  "why": "ἀέρα = the air, then the line before's words; ὡς ἐνόντος = for he believes there is",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471a10",
+  "i": 186,
+  "w": "Indeed explanation is for",
+  "rule": "R1",
+  "why": "οὐδ' ἐνδέχεται αὐτοῖς εἰπεῖν = Indeed, explanation is for them impossible",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471a15",
+  "i": 264,
+  "w": "the mouth or the",
+  "rule": "R1",
+  "why": "τὸ στόμα = the mouth",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471a20",
+  "i": 0,
+  "w": "Further the assertion that",
+  "rule": "R1",
+  "why": "Ἔτι = Further",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471a25",
+  "i": 73,
+  "w": "would be seen to",
+  "rule": "R4",
+  "why": "ἔξω τοῦ ὑγροῦ ὄντα comes after ἐπιδήλως ἂν ἐποίει; 69 + round(3/11 x 15)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471a30",
+  "i": 149,
+  "w": "both when they are",
+  "rule": "R1",
+  "why": "καὶ ἐν τῷ ὑγρῷ = both when in the water",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471b1",
+  "i": 180,
+  "w": "are formed of the",
+  "rule": "R3",
+  "why": "167 + round(8/29 x 46)",
+  "free": false,
+  "objection": {
+   "i": 179,
+   "w": "bubbles are formed of",
+   "why": "180 cuts πομφόλυγες from its verb"
+  }
+ },
+ {
+  "n": "471b5",
+  "i": 234,
+  "w": "drawn from an external",
+  "rule": "R2",
+  "why": "θύραθεν = drawn from an external source",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471b10",
+  "i": 289,
+  "w": "they should also in",
+  "rule": "R6",
+  "why": "ἕλκοιεν ὁμοίως = they should, in the same way, draw; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471b15",
+  "i": 369,
+  "w": "and the reason given",
+  "rule": "R6",
+  "why": "ἣν αἰτίαν = the reason; 'and' stands for γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471b20",
+  "i": 432,
+  "w": "insects must do so",
+  "rule": "R1",
+  "why": "δῆλον ὅτι τὰ ἔντομα = insects must",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471b25",
+  "i": 496,
+  "w": "with the internal organs",
+  "rule": "R2",
+  "why": "τῶν ἐντός = with the internal",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "471b30",
+  "i": 0,
+  "w": "Democritus however does teach",
+  "rule": "R1",
+  "why": "Δημόκριτος = Democritus",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472a1",
+  "i": 28,
+  "w": "the body Nevertheless he",
+  "rule": "R3",
+  "why": "0 + round(16/17 x 30)",
+  "free": false,
+  "objection": {
+   "i": 30,
+   "w": "Nevertheless he by no",
+   "why": "28 is inside the line before's phrase; οὐ μέντοι = Nevertheless"
+  }
+ },
+ {
+  "n": "472a5",
+  "i": 78,
+  "w": "among the spherical particles",
+  "rule": "R2",
+  "why": "σφαιροειδῶν = among the spherical particles",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472a10",
+  "i": 142,
+  "w": "thus preventing the expulsion",
+  "rule": "R4",
+  "why": "ἐνοῦσαν ἐν τοῖς ζῴοις comes after διιέναι ψυχήν; 122 + round(13/33 x 51)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472a15",
+  "i": 210,
+  "w": "of those forms owing",
+  "rule": "R1",
+  "why": "τοιούτων σχημάτων = of those forms",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472a20",
+  "i": 277,
+  "w": "whether the cause is",
+  "rule": "R7",
+  "why": "οὐ = not, then ὁτὲ and ἐχρῆν of the line before; πότερον = whether",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472a25",
+  "i": 341,
+  "w": "that what surrounds should",
+  "rule": "R1",
+  "why": "τὸ τὸ περιέχον = that what surrounds",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472a30",
+  "i": 400,
+  "w": "neither is it a",
+  "rule": "R1",
+  "why": "οὐδ' = neither",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472a35",
+  "i": 456,
+  "w": "of the breathing results",
+  "rule": "R2",
+  "why": "συμβαίνει τὸ πνεῦμα = of the breathing results",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472b1",
+  "i": 471,
+  "w": "enter and annul the",
+  "rule": "R3",
+  "why": "460 + round(6/9 x 17)",
+  "free": false,
+  "objection": {
+   "i": 473,
+   "w": "annul the expulsive movement",
+   "why": "'enter' is εἰσιόν of the line before; κωλύειν = annul"
+  }
+ },
+ {
+  "n": "472b5",
+  "i": 527,
+  "w": "just when the theory",
+  "rule": "R7",
+  "why": "ἀναπνέοντες = they must do so, then ἀναψύξεως χάριν of the line before; ὅτε = just when",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472b6",
+  "i": 0,
+  "w": "The theory found in",
+  "rule": "R1",
+  "why": "Ἡ ἐν τῷ Τιμαίῳ = The theory found in the Timaeus",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472b10",
+  "i": 52,
+  "w": "we should be told",
+  "rule": "R1",
+  "why": "λεκτέον = we should be told",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472b15",
+  "i": 121,
+  "w": "whence the internal warmth",
+  "rule": "R7",
+  "why": "φησί = It is said, then the two lines before down to 'the very place'; ὅθεν = whence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472b20",
+  "i": 197,
+  "w": "and let out But",
+  "rule": "R2",
+  "why": "καὶ ἐκπνέοντας = and let out",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472b25",
+  "i": 279,
+  "w": "final cause of the",
+  "rule": "R4",
+  "why": "the λέγω parenthesis comes after οὐθὲν εἰρήκασιν οἱ τοῦτον; 265 + round(9/30 x 45)",
+  "free": false,
+  "objection": {
+   "i": 289,
+   "w": "to wit the admission",
+   "why": "279 is in τίνος ἕνεκα of the line before; λέγω = to wit, and the whole parenthesis follows in the Greek order"
+  }
+ },
+ {
+  "n": "472b30",
+  "i": 337,
+  "w": "that the passage of",
+  "rule": "R1",
+  "why": "τὸ τὴν ἔξοδον = that the passage",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "472b35",
+  "i": 402,
+  "w": "and what is breathed",
+  "rule": "R6",
+  "why": "τὸ εἰσπνεόμενον = what is breathed in; 'and' is δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473a1",
+  "i": 416,
+  "w": "breathing for because what",
+  "rule": "R3",
+  "why": "409 + round(5/6 x 8); ἀναπνέουσιν = breathing",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473a3",
+  "i": 0,
+  "w": "It is certain however",
+  "rule": "R1",
+  "why": "Ἀλλὰ μὴν = It is certain, however",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473a5",
+  "i": 33,
+  "w": "respiration as it were",
+  "rule": "R1",
+  "why": "ἀναπνέοντος = respiration",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473a10",
+  "i": 91,
+  "w": "vital heat Further how",
+  "rule": "R2",
+  "why": "ζωτικήν = vital",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473a15",
+  "i": 0,
+  "w": "Empedocles also gives an",
+  "rule": "R1",
+  "why": "Λέγει Ἐμπεδοκλῆς = Empedocles gives an account",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473a20",
+  "i": 47,
+  "w": "Even the breath which",
+  "rule": "R1",
+  "why": "καὶ ἡ διὰ τῶν μυκτήρων = Even the breath through the nostrils; even split under R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473a25",
+  "i": 107,
+  "w": "in certain animals in",
+  "rule": "R7",
+  "why": "ἀναπνοῇ = respiration, then the line before's words; ἐν ἐνίοις τῶν ζῴων follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473b1",
+  "i": 156,
+  "w": "elsewhere Empedocles however explains",
+  "rule": "R3",
+  "why": "147 + round(6/7 x 10)",
+  "free": false,
+  "objection": {
+   "i": 157,
+   "w": "Empedocles however explains the",
+   "why": "'elsewhere' is ἐν ἑτέροις of the line before; the new sentence γίγνεσθαι δέ φησι starts next"
+  }
+ },
+ {
+  "n": "473b5",
+  "i": 216,
+  "w": "Hence since it is",
+  "rule": "R7",
+  "why": "μείζους = large, then τῶν τοῦ ἀέρος of the line before; διὸ = Hence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473b10",
+  "i": 276,
+  "w": "their flesh has tubes",
+  "rule": "R1",
+  "why": "σαρκῶν σύριγγες = their flesh has tubes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473b15",
+  "i": 324,
+  "w": "Enters the blustering wind",
+  "rule": "R1",
+  "why": "αἰθὴρ καταΐσσεται = Enters the wind",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473b20",
+  "i": 370,
+  "w": "Not then the flood",
+  "rule": "R1",
+  "why": "οὐδεὶς = Not",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "473b25",
+  "i": 416,
+  "w": "the opening by the",
+  "rule": "R1",
+  "why": "πορθμοῦ = the opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "474a1",
+  "i": 446,
+  "w": "the maid withdraws her",
+  "rule": "R3",
+  "why": "406 + round(29/44 x 60)",
+  "free": false,
+  "objection": {
+   "i": 445,
+   "w": "Until the maid withdraws",
+   "why": "446 falls just after εἰσόκε = Until, the line's first word"
+  }
+ },
+ {
+  "n": "474a5",
+  "i": 483,
+  "w": "Admits a stream of",
+  "rule": "R1",
+  "why": "ῥεῦμα κατέρχεται = Admits a stream",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "474a10",
+  "i": 543,
+  "w": "this kind of respiration",
+  "rule": "R1",
+  "why": "ταύτης = this kind; 'of' is περὶ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "474a15",
+  "i": 607,
+  "w": "and sinks down like",
+  "rule": "R1",
+  "why": "καὶ καταπλήττοντες = and sinks down",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "474a20",
+  "i": 676,
+  "w": "the channel beside the",
+  "rule": "R1",
+  "why": "αὐλῶνα = the channel",
+  "free": false,
+  "objection": null
+ }
+]
