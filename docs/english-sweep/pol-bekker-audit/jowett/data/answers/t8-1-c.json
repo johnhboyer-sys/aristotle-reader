@@ -1,0 +1,22 @@
+[
+{"n":"1337b25","i":17,"w":"to which is sometimes added","rule":"R1","why":"τέταρτον ἔνιοι = sometimes added (4), stepping back over 'to which is'; clause start","settled":true,"better":null},
+{"n":"1338a10","i":341,"w":"which we must study merely","rule":"R1","why":"δεῖ = we must, stepping back over which","settled":true,"better":{"i":334,"w":"there are branches of learning","why":"μανθάνειν ἄττα of this line; nearly all from here on is this line's, right after a9's 'It is clear then that'"}},
+{"n":"1338a40","i":711,"w":"are acquired through them With","rule":"R1","why":"γίγνεσθαι δι' αὐτῶν = are acquired through them; ὁμοίως still follows, so R4 is not needed (it gives 713)","settled":true,"better":{"i":707,"w":"other sorts of knowledge are","why":"μαθήσεις ἑτέρας is this line's and its English begins here, right after πολλάς of a39"}},
+{"n":"1338b35","i":278,"w":"for they make them useful","rule":"R6","why":"χρησίμους ποιήσαντες = make them useful; clause start","settled":true,"better":null},
+{"n":"1339b35","i":740,"w":"For the end is not","rule":"R7","why":"ἔχειν ὁμοίωμά τι = has a likeness, then 'to the end of action' is b34; τό τε γὰρ τέλος follows","settled":true,"better":null},
+{"n":"1340a5","i":858,"w":"to all ages and characters","rule":"R4","why":"καὶ ἤθεσιν = and characters, after προσφιλής = adapted; 819 + round(44/65 x 57) = 858","settled":true,"better":null},
+{"n":"1340a10","i":911,"w":"for beyond question they inspire","rule":"R7","why":"μελῶν = the songs, then 'of Olympus exercise' is a9; ταῦτα γὰρ ὁμολογουμένως follows","settled":true,"better":null},
+{"n":"1340b10","i":1339,"w":"others a nobler movement Enough","rule":"R7","why":"ἔχουσι = have, then 'a more vulgar' is b9; οἱ δὲ ἐλευθεριωτέρας follows","settled":true,"better":null},
+{"n":"1340b25","i":54,"w":"to be good judges of","rule":"R2","why":"κριτὰς γενέσθαι σπουδαίους = to be good judges; five words close the sentence, so no R5","settled":true,"better":null},
+{"n":"1341a1","i":283,"w":"should pursue the art what","rule":"R3","why":"245 + round(25/47 x 71) = 283","settled":true,"better":{"i":276,"w":"who are being trained to","why":"παιδευομένοις πολιτικήν = who are being trained to political virtue; 'should pursue the art' is κοινωνητέον of the line before"}},
+{"n":"1341a5","i":333,"w":"of teaching and learning music","rule":"R2","why":"τῆς μουσικῆς after τρόπους τινάς = of teaching and learning music, expanded","settled":true,"better":null},
+{"n":"1341a25","i":574,"w":"the impediment which the flute","rule":"R1","why":"τὸ κωλύειν = the impediment, earliest of the first words; παιδείαν comes late as educational","settled":true,"better":null},
+{"n":"1341a30","i":631,"w":"with their success both before","rule":"R4","why":"καὶ μετὰ τὰ Μηδικά comes after the English of φρονηματισθέντες ἐκ τῶν ἔργων; 610 + round(15/30 x 42) = 631; the clause start, 628, would read a little better","settled":true,"better":null},
+{"n":"1341b5","i":797,"w":"the Goddess disliked the instrument","rule":"R4","why":"τὴν ἀσχημοσύνην τοῦ προσώπου comes after δυσχεράνασαν = disliked; 788 + round(8/17 x 20) = 797","settled":true,"better":null},
+{"n":"1341b15","i":0,"w":"We have also to consider","rule":"R1","why":"the line's English is outside this chapter; first word as a stand-in","settled":false,"better":null},
+{"n":"1341b30","i":110,"w":"we would refer the more","rule":"R1","why":"ἀκριβολογίαν ἀποδώσομεν = we would refer the more exact; 'to these' is παρ' ἐκείνων of the next line","settled":true,"better":null},
+{"n":"1341b35","i":158,"w":"each having as they say","rule":"R1","why":"ἁρμονιῶν ... πρὸς ἕκαστα = each having a mode; each is the earliest and opens the clause","settled":true,"better":null},
+{"n":"1342a5","i":295,"w":"exist very strongly in some","rule":"R1","why":"περὶ ἐνίας συμβαίνει = exist in some; clause start","settled":true,"better":{"i":285,"w":"For feelings such as pity","why":"γάρ and πάθος of this line open the sentence; the words between are a7, a later line"}},
+{"n":"1342a10","i":339,"w":"restored as though they had","rule":"R7","why":"from 'the melodies' most words to the dash are ἐξοργιάζουσι of a9; καθισταμένους = restored follows","settled":true,"better":null},
+{"n":"1342b15","i":724,"w":"and the mean followed and","rule":"R1","why":"καὶ χρῆναι διώκειν = and the mean (should be) followed; φαμέν is moved up to 'we say'","settled":true,"better":null}
+]
