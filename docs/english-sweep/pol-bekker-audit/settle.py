@@ -28,7 +28,7 @@ for f in sorted(glob.glob(f'{A}/answers/[rq][0-9]*-[abc].json')): Z.setdefault(f
 AG = {n for n in AG if n in F and all(n in Z.get(r, {}) for r in 'ab')} if '--partial' in sys.argv else {n for n in AG if n in F}
 assert all(n in Z.get(r, {}) for n in AG for r in 'ab'), 'a number to be read again has not been read twice'
 apart = [n for n in AG if n not in Z.get('c', {}) and (abs(Z['a'][n]['i'] - Z['b'][n]['i']) > 2 or not Z['a'][n]['settled'] or not Z['b'][n]['settled'])]; assert not apart, f'read again and still apart: {apart}'
-GAP = {'ross': ('1311b10', '1311b15', '1311b20')}.get(SLOT, ())      # Ellis leaves out 1311b6-23 (dots in his text): these have no English to stand on, and get no phrase
+GAP = {'ross': ('1311b10', '1311b15', '1311b20', '1335b25')}.get(SLOT, ())      # Ellis leaves out 1311b6-23 and 1335b21-26 (dots in his text): these have no English to stand on, and get no phrase
 rows = []
 for t in T:
     n = t['bekker']; x = F[n]; y = third.get(n); a, b = x['a'], x['b']; col = n.endswith(('a1', 'b1')); obj = [z['objection'] for z in (a, b) if z.get('objection')]; bet = None; W = C[t['chapter']]['words']
@@ -49,7 +49,7 @@ for t in T:
     if n in X['a']:
         a, b = X['a'][n], X['b'][n]; assert abs(a['i'] - b['i']) <= 2, (n, 'the two readers of the chapter breaks differ'); g = a['i']; ch = [k for k in C if k[0] == ch[0] and C[k]['base'] <= g][-1]
         i, rule, how, why, bet, obj = g - C[ch]['base'], a['rule'], 'two, across a chapter break', a['why'], a.get('objection') and b.get('objection'), []; W = C[ch]['words']; bet = bet and dict(bet, i=bet['i'] - C[ch]['base'])
-    if n in GAP: how, why, bet = 'no English', 'Ellis leaves out the English of 1311b6-23', None
+    if n in GAP: how, why, bet = 'no English', 'Ellis leaves out the English of ' + ('1335b21-26' if n[:4] == '1335' else '1311b6-23'), None
     if n in LATER: i, rule, why = LATER[n]['i'], LATER[n]['rule'], LATER[n]['why']; how = LATER[n].get('how', 'end check'); bet = None
     rows.append(dict(n=n, chapter=ch, greek_chapter=t['chapter'], g=C[ch]['base'] + i, i=i, words=' '.join(W[i:i + 6]), rule=rule, how=how, why=why, better=bet, readers=[a['i'], b['i']], free=[a['free'], b['free']], objections=[[o['i'], o['why']] for o in obj],
         r3=y['i'] if y and y['rule'] == 'R3' else a['i'] if a['rule'] == 'R3' else None, today=None if t['now'] is None else t['now'] + C[t['chapter']]['base'] - C[ch]['base'], today_real=t['real'], script=t['rules'], script_rule=t['by'], script_full_stop=t['rules_plain'], script_full_stop_rule=t['by_plain'], sent=x['third'], greek=t['greek']))
