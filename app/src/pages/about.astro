@@ -1,0 +1,103 @@
+---
+// What the site is, in plain sentences a reader, a search engine, or an AI
+// assistant can quote. Sources and licences stay on /attribution/.
+import ThemeInit from '../components/ThemeInit.astro';
+import Pwa from '../components/Pwa.astro';
+import BFonts from '../components/BFonts.astro';
+import BNav from '../components/BNav.astro';
+import BFoot from '../components/BFoot.astro';
+import '@shared/styles/global.css';
+import '@shared/styles/b.css';
+import { CATEGORIES, visibleTranslations } from '@shared/lib/works';
+import { builtWorkCards, buildDivisions } from '../lib/corpus';
+import { jsonLdSafe } from '../lib/jsonld';
+import { siteLd } from '../lib/site-ld';
+import { shareCard } from '../lib/og';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// Counted from the registry, so the page cannot fall behind the site.
+const works = builtWorkCards(buildDivisions(CATEGORIES)).map((c) => c.work);
+const compared = works.filter((w) => visibleTranslations(w).length > 1).length;
+
+const pageTitle = 'About the Aristotle Reader — Aristotle in Greek & English, Free';
+const metaDescription =
+  `The Aristotle Reader is a free website for reading Aristotle in Greek and English: ${works.length} works,` +
+  ' side by side, with click-to-parse Greek, the LSJ dictionary, Bekker numbers, and full-text search.';
+const canonical = Astro.site ? new URL(`${base}/about/`, Astro.site).href : undefined;
+const ogImage = Astro.site ? new URL(`${base}/${shareCard()}`, Astro.site).href : undefined;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: pageTitle,
+  description: metaDescription,
+  ...(canonical ? { url: canonical } : {}),
+  ...(Astro.site ? { mainEntity: siteLd(new URL(`${base}/`, Astro.site).href, metaDescription) } : {}),
+};
+---
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <ThemeInit />
+  <Pwa />
+  <title>{pageTitle}</title>
+  <meta name="description" content={metaDescription} />
+  {canonical && <link rel="canonical" href={canonical} />}
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={metaDescription} />
+  <meta property="og:site_name" content="The Aristotle Reader" />
+  {canonical && <meta property="og:url" content={canonical} />}
+  {ogImage && <meta property="og:image" content={ogImage} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={metaDescription} />
+  {ogImage && <meta name="twitter:image" content={ogImage} />}
+  <script type="application/ld+json" set:html={jsonLdSafe(jsonLd)} />
+  <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+  <BFonts />
+</head>
+<body>
+  <!-- pg-support carries the shared info-page styles in b.css. -->
+  <div class="frame dir-b pg-about pg-support"><div class="b-page">
+  <BNav active="" />
+
+  <main class="b-info">
+    <h1 class="b-pc-h">About the Aristotle Reader</h1>
+    <p>
+      The Aristotle Reader is a free website for reading Aristotle in Greek and
+      English, side by side. It has {works.length} works, from the <em>Categories</em> to
+      the <em>Poetics</em>, including those now thought spurious. There are no
+      ads and no accounts.
+    </p>
+
+    <h2 class="b-h2">What you can do</h2>
+    <ul>
+      <li>Click a Greek word for its form, its meaning, and its entry in Liddell, Scott, and Jones.</li>
+      <li><a href={`${base}/search`}>Search</a> the Greek, the English, or both. By default, a search for a Greek word finds all its forms.</li>
+      <li>Find and cite passages by Bekker number.</li>
+      <li>Compare translations. {compared} works have more than one.</li>
+      <li>Look up a word in the <a href={`${base}/lemma/`}>lexicon</a> and see where Aristotle uses it.</li>
+    </ul>
+
+    <h2 class="b-h2">The texts</h2>
+    <p>
+      The Greek follows printed scholarly editions. The English translations come
+      from published editions. Every edition and licence is listed under
+      <a href={`${base}/attribution`}>Texts &amp; licences</a>.
+    </p>
+
+    <h2 class="b-h2">Who made it</h2>
+    <p>
+      <a href="https://johnhboyer.com/">John H. Boyer</a>, who teaches philosophy
+      at Loyola University New Orleans, built the site in 2026.
+      The code is on <a href="https://github.com/johnhboyer-sys/aristotle-reader">GitHub</a>.
+      He also makes <a href="https://plato.johnhboyer.com/">The Plato Reader</a>,
+      <a href="https://homer.johnhboyer.com/">The Homer Reader</a>, and
+      <a href="https://greekdrama.johnhboyer.com/">The Greek Drama Reader</a>.
+    </p>
+  </main>
+  <BFoot />
+  </div></div>
+</body>
+</html>
