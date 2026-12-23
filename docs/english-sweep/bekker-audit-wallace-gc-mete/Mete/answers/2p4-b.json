@@ -1,0 +1,352 @@
+[
+ {
+  "n": "363a21",
+  "i": 0,
+  "w": "Let us now explain",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363a25",
+  "i": 35,
+  "w": "in the 'particular questions'",
+  "rule": "R1",
+  "why": "the line opens on 'particular', stepping back over 'in the'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363a30",
+  "i": 82,
+  "w": "in the same way",
+  "rule": "R2",
+  "why": "the line finishes the sentence with 'in the same way'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363b1",
+  "i": 153,
+  "w": "B, the point opposite",
+  "rule": "R3",
+  "why": "10/19 of words 140-164",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363b5",
+  "i": 206,
+  "w": "its setting at the",
+  "rule": "R1",
+  "why": "'setting' renders the first word; E belongs to the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363b10",
+  "i": 268,
+  "w": "be contrary to one",
+  "rule": "R7",
+  "why": "'those' opens the line, but 'winds must necessarily' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363b15",
+  "i": 341,
+  "w": "while Notus blowing from",
+  "rule": "R7",
+  "why": "'the north' opens the line, but 'is the true north wind, called Aparctias' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363b20",
+  "i": 407,
+  "w": "is diametrically opposite to",
+  "rule": "R1",
+  "why": "'diametrically opposite' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363b25",
+  "i": 470,
+  "w": "Sciron. This blows from",
+  "rule": "R2",
+  "why": "the line opens on Sciron",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "363b30",
+  "i": 531,
+  "w": "and the wind called",
+  "rule": "R4",
+  "why": "'from K' comes last; fraction 0/7 gives the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364a1",
+  "i": 583,
+  "w": "to the point I",
+  "rule": "R3",
+  "why": "4/15 of words 577-598",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364a5",
+  "i": 629,
+  "w": "winds and these their",
+  "rule": "R7",
+  "why": "'These are' is the line's, but 'the most important and definite' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364a10",
+  "i": 681,
+  "w": "and its course",
+  "rule": "R2",
+  "why": "the line finishes the clause with 'and its course'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364a15",
+  "i": 740,
+  "w": "Caecias is half north",
+  "rule": "R7",
+  "why": "'Meses' opens the line, but 'are north winds too' is the earlier lines'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364a20",
+  "i": 799,
+  "w": "The west winds are",
+  "rule": "R1",
+  "why": "'west winds' renders the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364a25",
+  "i": 864,
+  "w": "because the sun shines",
+  "rule": "R1",
+  "why": "'because' renders the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364a30",
+  "i": 922,
+  "w": "to one another may",
+  "rule": "R7",
+  "why": "'are' opens the line, but 'not diametrically opposite' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364b1",
+  "i": 977,
+  "w": "of the summer solstice",
+  "rule": "R3",
+  "why": "12/37 of words 962-1006",
+  "free": false,
+  "objection": {
+   "i": 970,
+   "w": "Caecias and in general",
+   "why": "the fraction falls in the next line's English; the line's own English begins at Caecias"
+  }
+ },
+ {
+  "n": "364b5",
+  "i": 1022,
+  "w": "Their source is so",
+  "rule": "R5",
+  "why": "'and Argestes' closes the sentence, pulled ahead of the earlier lines' predicate",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364b10",
+  "i": 1081,
+  "w": "they happen to be",
+  "rule": "R2",
+  "why": "'happen to be very' is the line's; 'unless' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364b15",
+  "i": 1138,
+  "w": "by their neighbours in",
+  "rule": "R1",
+  "why": "'by their neighbours' renders the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364b20",
+  "i": 1193,
+  "w": "Argestes and Eurus are",
+  "rule": "R1",
+  "why": "'Argestes' is the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364b25",
+  "i": 1235,
+  "w": "Lips with lighter ones",
+  "rule": "R1",
+  "why": "'Lips' is the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "364b30",
+  "i": 1291,
+  "w": "for the reason we",
+  "rule": "R7",
+  "why": "'Argestes' opens the line, but 'bring fair weather' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365a1",
+  "i": 1339,
+  "w": "the same reason; namely",
+  "rule": "R3",
+  "why": "6/8 of words 1329-1341",
+  "free": false,
+  "objection": {
+   "i": 1334,
+   "w": "bring hail with them",
+   "why": "the fraction falls inside 'for the same reason', the line before's; the line opens on 'bring hail'"
+  }
+ },
+ {
+  "n": "365a5",
+  "i": 1384,
+  "w": "and these are the",
+  "rule": "R6",
+  "why": "'these' opens the line; back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365a10",
+  "i": 1435,
+  "w": "For dwellers in the",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365a14",
+  "i": 0,
+  "w": "We must go on",
+  "rule": "R6",
+  "why": "the line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365a15",
+  "i": 8,
+  "w": "for their cause is",
+  "rule": "R6",
+  "why": "'their cause' opens the line; back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365a20",
+  "i": 55,
+  "w": "which naturally moves upwards",
+  "rule": "R1",
+  "why": "'naturally' renders the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365a25",
+  "i": 108,
+  "w": "live, 'below' the other",
+  "rule": "R2",
+  "why": "'live' renders the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365a30",
+  "i": 158,
+  "w": "as far as our",
+  "rule": "R1",
+  "why": "'as far as our knowledge of the earth' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365a35",
+  "i": 227,
+  "w": "for not every country",
+  "rule": "R6",
+  "why": "'every country' opens the line; back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365b1",
+  "i": 238,
+  "w": "Democritus says that the",
+  "rule": "R3",
+  "why": "0/17, the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365b5",
+  "i": 293,
+  "w": "draws the water from",
+  "rule": "R1",
+  "why": "'draws' renders the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365b10",
+  "i": 354,
+  "w": "of heavy rain, since",
+  "rule": "R2",
+  "why": "'heavy rain' renders the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365b15",
+  "i": 409,
+  "w": "which are not excessively",
+  "rule": "R2",
+  "why": "'are excessively subject' renders the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "365b20",
+  "i": 460,
+  "w": "the theory must be",
+  "rule": "R2",
+  "why": "'the theory' renders the line's only words",
+  "free": false,
+  "objection": null
+ }
+]

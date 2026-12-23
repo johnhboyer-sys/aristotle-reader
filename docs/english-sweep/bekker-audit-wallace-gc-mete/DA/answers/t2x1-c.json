@@ -1,0 +1,253 @@
+[
+ {
+  "n": "412b15",
+  "i": 725,
+  "w": "The object in question",
+  "rule": "R6",
+  "why": "νῦν δ' ἔστι πέλεκυς is 'is as matter of fact only an axe'; its clause opens with the supplied subject",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "413a5",
+  "i": 1071,
+  "w": "It is not then difficult",
+  "rule": "R6",
+  "why": "τινὰ is 'certain', but its clause opens with this line's οὐκ ἄδηλον, 'It is not difficult to see'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "413b1",
+  "i": 348,
+  "w": "It is then through",
+  "rule": "R3",
+  "why": "the fraction gives 346, inside 'faculty of growth'; after 'psychic' the words to 'growth' are the line before's, and the line's own sentence begins here",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "414a20",
+  "i": 1234,
+  "w": "is not independent of",
+  "rule": "R1",
+  "why": "εἶναι, among the line's first three words, is 'is'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "414b25",
+  "i": 449,
+  "w": "But such common definitions",
+  "rule": "R7",
+  "why": "ψυχαῖς is only 'soul'; the words round it to 'which we have named' are the line before's",
+  "settled": true,
+  "better": {
+   "i": 456,
+   "w": "And hence it is absurd",
+   "why": "the bracketed sentence is the translator's addition; the line's next words, διὸ γελοῖον, begin here"
+  }
+ },
+ {
+  "n": "414b30",
+  "i": 525,
+  "w": "both in the case of",
+  "rule": "R1",
+  "why": "ἐπί τε, among the first three words, is 'both in the case of' and comes first",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "415b15",
+  "i": 484,
+  "w": "It is equally clear",
+  "rule": "R7",
+  "why": "after 'full realization' the words to 'essential nature' are the line before's λόγος",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "416a20",
+  "i": 1004,
+  "w": "it is necessary in",
+  "rule": "R1",
+  "why": "ἀναγκαῖον, the earliest of the opening words in the English",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "416a25",
+  "i": 1107,
+  "w": "take the form of",
+  "rule": "R7",
+  "why": "the line opens on 'e. g. health from sickness', but 'but the change does not always' is the line before's; ποσά is 'take the form of a quantitative increase'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "416b5",
+  "i": 1363,
+  "w": "in the one case digested",
+  "rule": "R1",
+  "why": "the μέν limb of the pair opens here; 'but be' is the line before's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "417a15",
+  "i": 322,
+  "w": "place agree to regard",
+  "rule": "R4",
+  "why": "τοῦ αὐτοῦ ὄντος, 'as identical', comes after the rest of the line; 316 + round(4/16 x 22)",
+  "settled": true,
+  "better": {
+   "i": 329,
+   "w": "the words passive impression",
+   "why": "the fraction cuts 'in the first place', the line before's; this line's English begins here"
+  }
+ },
+ {
+  "n": "417a25",
+  "i": 504,
+  "w": "in the sense in which",
+  "rule": "R1",
+  "why": "ὡς is 'in the sense in which'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "417b1",
+  "i": 673,
+  "w": "though not employing say",
+  "rule": "R3",
+  "why": "the fraction gives 672, inside 'while possessing', the line before's ἔχειν; one word on stands this line's μὴ ἐνεργεῖν",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "417b10",
+  "i": 828,
+  "w": "The process therefore which",
+  "rule": "R6",
+  "why": "ἄγειν is 'process which transforms', and the clause opens on it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "418b1",
+  "i": 94,
+  "w": "that which is actually",
+  "rule": "R3",
+  "why": "the fraction gives 90, inside 'disposed to set in movement', the line before's κινητικόν; this line's τοῦ κατ' ἐνέργειαν begins here",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "418b20",
+  "i": 400,
+  "w": "be its presence Empedocles",
+  "rule": "R7",
+  "why": "the line reaches back to 'light', but 'must necessarily' is the line before's δῆλον ὅτι",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "418b25",
+  "i": 464,
+  "w": "space such a process",
+  "rule": "R1",
+  "why": "διαστήματι is 'space'; 'Within the limits of a narrow' is the line before's ἐν μικρῷ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "419a35",
+  "i": 1099,
+  "w": "is present as a",
+  "rule": "R2",
+  "why": "ὑπάρχει; only 'of these' would be left after the earlier line's 'both', so R7 fails",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "419b4",
+  "i": 0,
+  "w": "Sound may be regarded",
+  "rule": "R6",
+  "why": "the chapter opens here; the line's first sentence is Englished at the end of chapter 7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "419b5",
+  "i": 4,
+  "w": "from two aspects either",
+  "rule": "R7",
+  "why": "ψόφος is 'Sound', but 'may be regarded' is the line before's ἔστι; διττὸς begins here",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "419b15",
+  "i": 162,
+  "w": "when struck but bronze",
+  "rule": "R7",
+  "why": "the line opens on 'wool', but 'produces no sound' is the line before's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "421a30",
+  "i": 326,
+  "w": "There are also smells",
+  "rule": "R6",
+  "why": "the clause of 'pungent' opens with this line's ἐστιν ὀσμή",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "421b5",
+  "i": 418,
+  "w": "and the inaudible vision",
+  "rule": "R1",
+  "why": "καὶ ἀνηκούστου",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "422a10",
+  "i": 14,
+  "w": "as little as the object",
+  "rule": "R2",
+  "why": "οὐδὲ τῇ ἁφῇ; the seven earlier words after it only equal its own seven, so neither R5 nor R7 moves it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "423b10",
+  "i": 952,
+  "w": "of whose intervention we",
+  "rule": "R1",
+  "why": "ὅτι διείργει; the three earlier words after it only equal its own three, so R7 does not move it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "423b20",
+  "i": 1127,
+  "w": "on direct contact with",
+  "rule": "R1",
+  "why": "ἐκείνων ἕκαστον has no English of its own; the first words that have are αὐτοῦ τοῦ αἰσθητηρίου ἁπτομένου",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "424a10",
+  "i": 1447,
+  "w": "neither hot nor cold",
+  "rule": "R7",
+  "why": "the line opens on 'touch', but 'it should be' is the earlier lines' δεῖ εἶναι",
+  "settled": true,
+  "better": null
+ }
+]

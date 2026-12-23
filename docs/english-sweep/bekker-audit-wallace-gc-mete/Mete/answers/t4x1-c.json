@@ -1,0 +1,300 @@
+[
+ {
+  "n": "378b25",
+  "i": 174,
+  "w": "So it is clear that",
+  "rule": "R5",
+  "why": "two words close the last sentence and over 8 words of the line before still follow, so the number goes to the next sentence, whose 'So' is this line's οὖν",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "378b30",
+  "i": 221,
+  "w": "and so is the corresponding",
+  "rule": "R1",
+  "why": "καὶ ἡ ἀντικειμένη φθορά: 'and so is' is its καί",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "379a10",
+  "i": 398,
+  "w": "were their matter and the",
+  "rule": "R1",
+  "why": "ἐγένετο is in 'were their matter'; 'the moist and the dry' is τούτων of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "379a25",
+  "i": 583,
+  "w": "there is nothing left to",
+  "rule": "R1",
+  "why": "σπῶν ... οὐκ ἔστιν is 'there is nothing left to draw in'; 'and then' is the καί of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "380a20",
+  "i": 125,
+  "w": "natural heat and cold perfect",
+  "rule": "R1",
+  "why": "ὑπὸ τῆς φυσικῆς θερμότητος; the next sentence has too few of this line's words for R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "380a25",
+  "i": 202,
+  "w": "general from being rare becomes",
+  "rule": "R5",
+  "why": "four closing words, with πεπαινόμενα πάντα standing early as 'everything that ripens': 17/21 of words 179-207",
+  "settled": true,
+  "better": {
+   "i": 206,
+   "w": "becomes dense In this process",
+   "why": "the fraction falls inside 'in general from being rare', the line before's; παχύτερα γίγνεται is 'becomes dense'"
+  }
+ },
+ {
+  "n": "380b30",
+  "i": 746,
+  "w": "though the kind of thing",
+  "rule": "R6",
+  "why": "τὴν ἰδέαν οὐ τὴν αὐτήν is 'the kind of thing intended is the same', moved back to its clause start",
+  "settled": true,
+  "better": {
+   "i": 735,
+   "w": "but this is a stretch",
+   "why": "μεταφορᾷ δέ is rendered first, so this line's English begins here and runs on without a break"
+  }
+ },
+ {
+  "n": "381b1",
+  "i": 1273,
+  "w": "the first to get dry",
+  "rule": "R3",
+  "why": "the fraction, 1277, splits 'to get dry'; θᾶττον is 'the first'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "382a1",
+  "i": 138,
+  "w": "said in his poem on",
+  "rule": "R3",
+  "why": "the fraction, 141, splits 'in his poem'; ἐποίησεν is 'said'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "382a22",
+  "i": 0,
+  "w": "A body determined by its",
+  "rule": "R6",
+  "why": "the line opens the chapter and its τὸ ὡρισμένον opens the clause that holds 'must be'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "382b5",
+  "i": 223,
+  "w": "to be cold must be",
+  "rule": "R4",
+  "why": "τῶν παθητικῶν μᾶλλον comes after 'being found in water and earth': 4/7 of words 209-233",
+  "settled": true,
+  "better": {
+   "i": 212,
+   "w": "being found in water and",
+   "why": "the fraction falls inside the next line's parenthesis; ἐν τούτοις γάρ ἐστιν is this line's first English"
+  }
+ },
+ {
+  "n": "382b25",
+  "i": 467,
+  "w": "By external heat I mean",
+  "rule": "R7",
+  "why": "only 'moisture' is ὑγρόν; 'the' and 'in vapour' are the line before's, and the new sentence is this line's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "383b1",
+  "i": 493,
+  "w": "when this has been done",
+  "rule": "R3",
+  "why": "the fraction, 490, falls on 'is purged away', the line before's; ὅταν δὲ πολλάκις starts here",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "384b10",
+  "i": 804,
+  "w": "the cold so compacts these",
+  "rule": "R1",
+  "why": "ὑπὸ τοῦ ψυχροῦ is 'the cold'; 'so' is ὥστε, and only 'compacts together' is clearly the line before's, so R7 does not move it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "384b30",
+  "i": 69,
+  "w": "in mixed bodies So water",
+  "rule": "R7",
+  "why": "'all' is πάντων, but 'four are found' is μετέχει αὐτῶν of the line before; τὰ κοινά follows as 'in mixed bodies'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "385b1",
+  "i": 498,
+  "w": "do not admit of melting",
+  "rule": "R3",
+  "why": "the fraction, 501, splits the phrase that renders ἄτηκτα; this is its start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "386a1",
+  "i": 400,
+  "w": "a concave shape So bending",
+  "rule": "R3",
+  "why": "the fraction, 397, falls on 'a convex or', the line before's ἀνακαμπτόμενον; κατακαμπτόμενον is 'a concave shape'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "386a10",
+  "i": 525,
+  "w": "Wood for instance can be",
+  "rule": "R1",
+  "why": "the line opens on ξύλον",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "386a20",
+  "i": 668,
+  "w": "a blow in general to",
+  "rule": "R1",
+  "why": "πληγῇ is 'a blow'; 'or' is the line before's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "386b1",
+  "i": 842,
+  "w": "in contact with the thing",
+  "rule": "R3",
+  "why": "the fraction, 844, splits 'in contact with the thing moved'; ἀπὸ τῆς ἅψεως starts here",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "388a5",
+  "i": 2180,
+  "w": "while the fumes of oil",
+  "rule": "R6",
+  "why": "ἐλαίου is 'of oil', and 'while', its δέ, opens the clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "388a10",
+  "i": 4,
+  "w": "by these affections and differences",
+  "rule": "R1",
+  "why": "τούτοις τοῖς παθήμασιν; the words before it are the next lines'",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "Homogeneous bodies differ to",
+   "why": "the chapter's first line should stand on the chapter's first word"
+  }
+ },
+ {
+  "n": "388b20",
+  "i": 578,
+  "w": "like myrrh frankincense gum Amber",
+  "rule": "R7",
+  "why": "ἐστίν is only 'are'; 'formed by refrigeration' after it is ψύξει of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "388b25",
+  "i": 648,
+  "w": "or softened for instance amber",
+  "rule": "R1",
+  "why": "καὶ ἀμάλακτα is 'or softened'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "389a1",
+  "i": 754,
+  "w": "like wax are common to",
+  "rule": "R3",
+  "why": "the fraction, 755, splits 'like wax'; 'some of them' before it is ἔνια of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "389a10",
+  "i": 889,
+  "w": "Of water too are some",
+  "rule": "R6",
+  "why": "ἔνιοι is 'some'; the clause opens with this line's ὕδατος",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "389a24",
+  "i": 13,
+  "w": "what solid or liquid bodies",
+  "rule": "R1",
+  "why": "ποῖα is 'what'; the words before it are the next line's",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "We must investigate in the",
+   "why": "the chapter's first line should stand on its first word; the English puts the next line's clause first"
+  }
+ },
+ {
+  "n": "389a25",
+  "i": 0,
+  "w": "We must investigate in the",
+  "rule": "R6",
+  "why": "ἐκ τῶν εἰρημένων δεῖ μεταδιώκειν fills the opening of the clause",
+  "settled": true,
+  "better": {
+   "i": 23,
+   "w": "Bodies consisting of water are",
+   "why": "the English reverses the two lines, so word 0 stands before 389a24; this line's next sentence starts here"
+  }
+ },
+ {
+  "n": "389b10",
+  "i": 236,
+  "w": "but when they perish and",
+  "rule": "R7",
+  "why": "from 'semen' to 'natural state' eleven words are the line before's and nine this line's; φθειρόμενα follows",
+  "settled": true,
+  "better": {
+   "i": 216,
+   "w": "semen marrow fig-juice and all",
+   "why": "γονὴ καὶ μυελὸς καὶ ὀπὸς καὶ πάντα τὰ τοιαῦτα is most of the line and stands here; R7 would leave it all to the line before"
+  }
+ },
+ {
+  "n": "390b10",
+  "i": 583,
+  "w": "would go as far as",
+  "rule": "R4",
+  "why": "ἐκ τούτων συνεστῶτα comes after most of the line: 2/51 of words 580-666",
+  "settled": true,
+  "better": null
+ }
+]
