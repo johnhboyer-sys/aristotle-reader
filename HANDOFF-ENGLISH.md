@@ -143,8 +143,7 @@ no translation is removed from the site; every error is fixed; Ostwald waits.
 ## 8. Smith's De anima, set as printed (2026-12-23)
 
 John answered 115 cards on a review page (each showed the scan beside the site's
-text) and all are applied. On branch `claude/blissful-curie-p286lm`; not merged,
-not deployed. Files: `docs/english-sweep/da-smith/`.
+text) and all are applied. Not deployed. Files: `docs/english-sweep/da-smith/`.
 
 **John's rulings**
 
@@ -176,7 +175,7 @@ not deployed. Files: `docs/english-sweep/da-smith/`.
   compared with the print: 23 are on the printed line, and 13 are estimates kept
   one line off it. `columns.json` marks each (`lines_from_print`).
 
-**When this meets main**
+**When this met main** (release branch built from main 6c251a5c19; the first two steps are done there)
 
 - `test_english_corrections.py` counts the entries: 3,158 here, **3,160** with
   main's two. That line will conflict.
