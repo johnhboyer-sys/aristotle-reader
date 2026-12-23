@@ -10,6 +10,7 @@ python3 -I prep.py --old DIST --new DIST --repo MAIN_CHECKOUT --rules LEVEL_COLU
 import argparse, bisect, collections, difflib, glob, json, os, re, subprocess, sys, unicodedata
 ap = argparse.ArgumentParser()
 for x in ('old', 'new', 'repo', 'rules', 'print', 'out'): ap.add_argument('--' + x, required=True)
+ap.add_argument('--stops', action='store_true', help='count the raised stop and the Greek question mark as sentence ends: the rule code means to, but looks for other characters (U+00B7, U+003B) than the corpus has (U+0387, U+037E), so as it runs only a full stop ends a sentence')
 a = ap.parse_args(); LC = a.rules; os.makedirs(a.out, exist_ok=True)
 PROD = f'{a.repo}/docs/mockups/2026-11-18-word-hover/production'
 def part(src, s, e=None):
@@ -22,6 +23,7 @@ exec(part(l2, 'CONJ=', '_orig=')); exec(part(l2, 'def phrase_bounds', 'def insta
 WRE = re.compile(r"[A-Za-z’'-]+"); FN = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]\]")
 exec(part(co, 'def rebuild', 'def load_units'))
 CTX = {}; DIST = a.new + '/'; WORK = lambda c: 'DA'
+r3 = r3 if not a.stops else r3.replace(next(l for l in r3.splitlines() if l.startswith('END')), 'END = re.compile(r"\\s*[.\u00b7\u0387;\u037e:]")')
 exec(part(r3, '_lt = {}', 'def run_rule')); exec(part(r3, 'def frac_rule', 'def main')); exec(part(ru, 'def ctx(c)', '# ---- cases for every tick'))
 PUNCT = re.compile(r"[.;:,?!—–\n(\"“‘]"); STRONG = re.compile(r"[.;:?!—–\n]")
 class O: pass
@@ -87,6 +89,9 @@ for b in (1, 2, 3):
                 q0 = _orig(F, tokw, wline, toks, ln, prv); CTX[(id(W), ln)] = (F, tokw, wline, toks, prv); q1 = _p2(F, tokw, wline, toks, ln, prv)
                 if q0 and q1:
                     row['rules'], row['by'] = place(dict(bekker=ln, label='DA/Smith', win=win, old=q0['pos'], new=q1['pos'], cur=row['now'], flag=q1.get('flag') or [], first=n == 1)); row['links'] = q0['pos']
+            # each Greek word of the line with its English, and every linked word's lines nearby, for order.py
+            row['line_links'] = [[g, w, tokw.get(g, [])] for g, w in toks.get(ln, [])]
+            row['prev_links'] = [[g, w, tokw.get(g, [])] for g, w in toks.get(lines[lines.index(ln) - 1], [])] if ln in toks and lines.index(ln) else []
             row['greek'] = r['lines'].get(ln); row['text'] = {k: phrase(row[k]) for k in ('now', 'live', 'rules', 'links')}
             rows.append(row)
         # sentence ends in the Greek, and how far each line's break falls in its sentence, for R3-R5
@@ -97,7 +102,7 @@ for b in (1, 2, 3):
             e = i
             while e < len(order) - 1 and order[e] not in ends: e += 1
             sent[l] = [i - s, e - s + 1]
-        chapters[f'{b}.{ch}'] = dict(words=W, raw=raw, wstart=r['wstart'], wend=r['wend'], greek=[[l, r['lines'][l], first[l], sent[l]] for l in lines])
+        chapters[f'{b}.{ch}'] = dict(links={w: sorted(v, key=lines.index) for w, v in sorted(wline.items()) if all(l in toks for l in v)}, words=W, raw=raw, wstart=r['wstart'], wend=r['wend'], greek=[[l, r['lines'][l], first[l], sent[l]] for l in lines])
         words_before += k0
     assert words_before == len(siteW), (b, words_before, len(siteW))
 os.remove(f'{a.out}/_cut.json')
