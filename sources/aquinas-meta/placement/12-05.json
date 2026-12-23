@@ -1,0 +1,779 @@
+{
+ "book": 12,
+ "lecture": 5,
+ "ross": [
+  [
+   "1071b3",
+   "Since there were three",
+   "Ἐπεὶ δ’ ἦσαν τρεῖς οὐσίαι",
+   "high",
+   ""
+  ],
+  [
+   "1071b4",
+   "and one unmovable",
+   "δ’ ἡ ἀκίνητος",
+   "high",
+   "μία, alone at the end of 1071b3, goes with its clause"
+  ],
+  [
+   "1071b5",
+   "an eternal unmovable substance",
+   "τινα οὐσίαν ἀκίνητον",
+   "high",
+   "ἀΐδιόν, alone at the end of 1071b4, goes with its phrase"
+  ],
+  [
+   "1071b6",
+   "and if they are all destructible",
+   "καὶ εἰ πᾶσαι φθαρταί",
+   "high",
+   ""
+  ],
+  [
+   "1071b7",
+   "But it is impossible that movement",
+   "κίνησιν ἢ γενέσθαι ἢ φθαρῆναι",
+   "high",
+   "ἀλλ’ ἀδύνατον, two words at the end of 1071b6, goes with its clause"
+  ],
+  [
+   "1071b8",
+   "For there could not be a before",
+   "οὐ γὰρ οἷόν τε τὸ πρότερον",
+   "high",
+   ""
+  ],
+  [
+   "1071b9",
+   "Movement also is continuous, then",
+   "καὶ ἡ κίνησις ἄρα οὕτω συνεχὴς",
+   "high",
+   ""
+  ],
+  [
+   "1071b10",
+   "for time is either the same thing",
+   "ἢ γὰρ τὸ αὐτὸ",
+   "high",
+   ""
+  ],
+  [
+   "1071b11",
+   "except movement in place",
+   "ἀλλ’ ἢ ἡ κατὰ τόπον",
+   "medium",
+   "κίνησις δ’ οὐκ begins on 1071b10, so the clause starts there; ἔστι συνεχής is given earlier in the English"
+  ],
+  [
+   "1071b12",
+   "But if there is something which",
+   "Ἀλλὰ μὴν εἰ ἔστι κινητικὸν",
+   "high",
+   ""
+  ],
+  [
+   "1071b13",
+   "there will not necessarily be movement",
+   "οὐκ ἔσται κίνησις",
+   "high",
+   "τι, the tail of the clause before, stays with 1071b12"
+  ],
+  [
+   "1071b14",
+   "Nothing, then, is gained",
+   "οὐθὲν ἄρα ὄφελος",
+   "high",
+   "ἐνεργεῖν, a tail of one word, stays with 1071b13"
+  ],
+  [
+   "1071b15",
+   "as the believers in the Forms do",
+   "ὥσπερ οἱ τὰ εἴδη",
+   "high",
+   ""
+  ],
+  [
+   "1071b16",
+   "nay, even this is not enough",
+   "οὐ τοίνυν οὐδ’ αὕτη ἱκανή",
+   "high",
+   "μεταβάλλειν, a tail of one word, stays with 1071b15"
+  ],
+  [
+   "1071b17",
+   "besides the Forms enough",
+   "παρὰ τὰ εἴδη",
+   "medium",
+   "a phrase of three words; Ross’s “enough” repeats ἱκανή from 1071b16"
+  ],
+  [
+   "1071b18",
+   "Further even if it acts",
+   "οὐδ’ εἰ ἐνεργήσει",
+   "high",
+   "ἔτι, alone at the end of 1071b17, goes with its clause"
+  ],
+  [
+   "1071b19",
+   "since that which is potentially",
+   "ἐνδέχεται γὰρ τὸ δυνάμει ὂν",
+   "high",
+   "κίνησις ἀΐδιος, a tail of two words, stays with 1071b18"
+  ],
+  [
+   "1071b20",
+   "There must, then, be such a principle",
+   "ἄρα εἶναι ἀρχὴν τοιαύτην",
+   "high",
+   "δεῖ, alone at the end of 1071b19, goes with its clause"
+  ],
+  [
+   "1071b21",
+   "Further, then, these substances",
+   "ταύτας δεῖ τὰς οὐσίας",
+   "high",
+   "ἔτι τοίνυν, two words at the end of 1071b20, goes with its clause"
+  ],
+  [
+   "1071b22",
+   "if anything is eternal",
+   "εἴπερ γε καὶ ἄλλο τι ἀΐδιον",
+   "high",
+   ""
+  ]
+ ],
+ "ross_end": "for it is thought that everything",
+ "starts": [
+  {
+   "line": "1071b3",
+   "gr": "Ἐπεὶ δ’ ἦσαν τρεῖς οὐσίαι",
+   "ids": [
+    "M4:2.2.2.2.2",
+    "M4:2.2.2.2.2.1",
+    "M4:2.2.2.2.2.1.1",
+    "M4:2.2.2.2.2.1.1.1"
+   ],
+   "ross_line": "1071b3",
+   "ross_at": "Since there were three",
+   "moerbeke": "Quoniam autem tres erant substantiae",
+   "pointer": [
+    "2428",
+    "sed quoniam tres sunt"
+   ],
+   "conf": "high",
+   "why": "The text on immobile substances opens here; the ibi of n. 2428 renders these words. The three parts under it have no ibi and begin with it. The remark that this substance must be spoken of, and shown to exist, comes before the argument, so by the owner’s rule it goes under these headings"
+  },
+  {
+   "line": "1071b5",
+   "gr": "αἵ τε γὰρ οὐσίαι πρῶται",
+   "ids": [
+    "M4:2.2.2.2.2.1.1.1.1"
+   ],
+   "ross_line": "1071b5",
+   "ross_at": "For substances are the first",
+   "moerbeke": "Nam substantiae, primae entium",
+   "conf": "medium",
+   "why": "Owner’s rule: 1071b3–5 say what is to be proved, and the argument begins here (n. 2488 ends «Quod sic probat», and n. 2489 opens with these words). No ibi. Without the rule it would begin at 1071b3, where Aquinas’s «Dicit ergo primo» takes it up"
+  },
+  {
+   "line": "1071b12",
+   "gr": "Ἀλλὰ μὴν εἰ ἔστι κινητικὸν",
+   "ids": [
+    "M4:2.2.2.2.2.1.1.1.2",
+    "M4:2.2.2.2.2.1.1.1.2.1"
+   ],
+   "ross_line": "1071b12",
+   "ross_at": "But if there is something which",
+   "moerbeke": "At vero si fuerit motivum",
+   "pointer": [
+    "2492",
+    "at vero si"
+   ],
+   "conf": "high",
+   "why": "«Deinde cum dicit at vero si» (n. 2492), «sed si fuerit motivum» in n. 2488; the first member begins at the same words, with no remark before it"
+  },
+  {
+   "line": "1071b17",
+   "gr": "ἔτι",
+   "ids": [
+    "M4:2.2.2.2.2.1.1.1.2.2"
+   ],
+   "ross_line": "1071b18",
+   "ross_at": "Further even if it acts",
+   "moerbeke": "Adhuc neque si aget",
+   "pointer": [
+    "2494",
+    "adhuc neque"
+   ],
+   "conf": "high",
+   "why": "«Secundo ibi, adhuc neque»; what follows is on acting while being potential in substance"
+  },
+  {
+   "line": "1071b20",
+   "gr": "ἔτι τοίνυν",
+   "ids": [
+    "M4:2.2.2.2.2.1.1.1.2.3"
+   ],
+   "ross_line": "1071b21",
+   "ross_at": "Further, then, these substances",
+   "moerbeke": "Amplius igitur tales oportet",
+   "pointer": [
+    "2495",
+    "amplius igitur"
+   ],
+   "conf": "high",
+   "why": "«Tertio ibi, amplius igitur»; what follows is on being without matter"
+  }
+ ],
+ "paras": [
+  {
+   "n": "2488",
+   "from": "1071b3",
+   "to": "1071b5",
+   "conf": "high",
+   "why": "Divides the text, then expounds the three substances and what is to be proved, down to «immobilem»"
+  },
+  {
+   "n": "2489",
+   "from": "1071b5",
+   "to": "1071b6",
+   "conf": "high",
+   "why": "Substances are first, and if all are perishable everything is; «hoc est impossibile» leads to the next paragraph"
+  },
+  {
+   "n": "2490",
+   "from": "1071b6",
+   "to": "1071b8",
+   "conf": "high",
+   "why": "Motion cannot begin or cease, nor time; no before and after without time"
+  },
+  {
+   "n": "2491",
+   "from": "1071b9",
+   "to": "1071b11",
+   "conf": "high",
+   "why": "Motion continuous as time is; only motion in place, and of that the circular"
+  },
+  {
+   "n": "2492",
+   "from": "1071b12",
+   "to": "1071b14",
+   "conf": "high",
+   "why": "What can move but does not act gives no motion; ends with ἐνεργεῖν"
+  },
+  {
+   "n": "2493",
+   "from": "1071b14",
+   "to": "1071b17",
+   "conf": "high",
+   "why": "The Forms and other separate substances do not suffice"
+  },
+  {
+   "n": "2494",
+   "from": "1071b17",
+   "to": "1071b20",
+   "conf": "high",
+   "why": "Acting is not enough if the substance is potency; a principle whose substance is act"
+  },
+  {
+   "n": "2495",
+   "from": "1071b20",
+   "to": "1071b22",
+   "conf": "high",
+   "why": "Without matter, eternal, therefore in act"
+  },
+  {
+   "n": "2496",
+   "from": "1071b20",
+   "to": "1071b22",
+   "conf": "medium",
+   "why": "«Hoc autem ultimo concludit» is about the last conclusion, ἐνέργεια ἄρα; the rest is his remark on the whole argument from eternal motion and time"
+  },
+  {
+   "n": "2497",
+   "from": "1071b6",
+   "to": "1071b10",
+   "back": true,
+   "conf": "medium",
+   "why": "His own note on the arguments of Physics VIII for eternal motion, which this passage assumes; it goes back to where that is said"
+  },
+  {
+   "n": "2498",
+   "from": "1071b7",
+   "to": "1071b8",
+   "back": true,
+   "conf": "high",
+   "why": "His own note on the argument given here for the eternity of time, no before and after without time; goes back to it"
+  },
+  {
+   "n": "2499",
+   "from": "1071b19",
+   "to": "1071b22",
+   "back": true,
+   "conf": "medium",
+   "why": "His own note: a first substance, eternal, without potency, and immaterial, follows all the same. These lines conclude that; the need for an eternal substance is first argued at 1071b5–7"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "2488",
+   "la": "movet autem",
+   "en": "Now the first mover",
+   "greek": [
+    [
+     "1072a26",
+     "κινεῖ δὲ ὧδε"
+    ]
+   ]
+  },
+  {
+   "n": "2488",
+   "la": "quamvis dubitatio",
+   "en": "There is a difficulty, however",
+   "greek": [
+    [
+     "1071b22",
+     "καίτοι ἀπορία"
+    ]
+   ]
+  },
+  {
+   "n": "2488",
+   "la": "quare non fuit infinito tempore",
+   "en": "Hence, Chaos or Night",
+   "greek": [
+    [
+     "1072a7",
+     "ὥστ’ οὐκ ἦν ἄπειρον"
+    ],
+    [
+     "1072a8",
+     "χρόνον"
+    ]
+   ]
+  },
+  {
+   "n": "2488",
+   "la": "sed si fuerit motivum",
+   "en": "But even if there is",
+   "greek": [
+    [
+     "1071b12",
+     "Ἀλλὰ μὴν εἰ ἔστι κινητικὸν"
+    ]
+   ]
+  },
+  {
+   "n": "2488",
+   "la": "tres sunt substantiae",
+   "en": "there are three classes of substances",
+   "greek": [
+    [
+     "1071b3",
+     "ἦσαν τρεῖς οὐσίαι"
+    ]
+   ]
+  },
+  {
+   "n": "2488",
+   "la": "de hac dicendum est nunc",
+   "en": "of this kind of substance it is now necessary to speak",
+   "greek": [
+    [
+     "1071b4",
+     "περὶ ταύτης λεκτέον"
+    ]
+   ]
+  },
+  {
+   "n": "2488",
+   "la": "necesse est esse aliquam substantiam, sempiternam, immobilem",
+   "en": "an eternal immovable substance must exist",
+   "greek": [
+    [
+     "1071b4",
+     "ἀνάγκη εἶναι ἀΐδιόν"
+    ],
+    [
+     "1071b5",
+     "τινα οὐσίαν ἀκίνητον"
+    ]
+   ]
+  },
+  {
+   "n": "2489",
+   "la": "Substantiae sunt primae inter entia",
+   "en": "Substances are the primary kind of beings",
+   "greek": [
+    [
+     "1071b5",
+     "αἵ τε γὰρ οὐσίαι πρῶται τῶν ὄντων"
+    ]
+   ]
+  },
+  {
+   "n": "2489",
+   "la": "omnes sunt corruptibiles",
+   "en": "all are perishable",
+   "greek": [
+    [
+     "1071b6",
+     "πᾶσαι φθαρταί"
+    ]
+   ]
+  },
+  {
+   "n": "2489",
+   "la": "omnia sint corruptibilia",
+   "en": "all things are perishable",
+   "greek": [
+    [
+     "1071b6",
+     "πάντα φθαρτά"
+    ]
+   ]
+  },
+  {
+   "n": "2490",
+   "la": "impossibile est motum fieri aut corrumpi",
+   "en": "motion cannot have come to be or “perish,”",
+   "greek": [
+    [
+     "1071b6",
+     "ἀδύνατον"
+    ],
+    [
+     "1071b7",
+     "κίνησιν ἢ γενέσθαι ἢ φθαρῆναι"
+    ]
+   ]
+  },
+  {
+   "n": "2490",
+   "la": "non est possibile esse prius et posterius nisi sit tempus",
+   "en": "there could be no before or after if time did not exist",
+   "greek": [
+    [
+     "1071b8",
+     "οὐ γὰρ οἷόν τε τὸ πρότερον καὶ ὕστερον εἶναι μὴ ὄντος χρόνου"
+    ]
+   ]
+  },
+  {
+   "n": "2491",
+   "la": "aut sunt idem",
+   "en": "are either the same thing",
+   "greek": [
+    [
+     "1071b10",
+     "ἢ γὰρ τὸ αὐτὸ"
+    ]
+   ]
+  },
+  {
+   "n": "2491",
+   "la": "aut tempus est aliqua passio motus",
+   "en": "or time is a property of motion",
+   "greek": [
+    [
+     "1071b10",
+     "ἢ κινήσεώς τι πάθος"
+    ]
+   ]
+  },
+  {
+   "n": "2491",
+   "la": "de motu locali",
+   "en": "of local motion",
+   "greek": [
+    [
+     "1071b11",
+     "ἡ κατὰ τόπον"
+    ]
+   ]
+  },
+  {
+   "n": "2491",
+   "la": "de motu circulari",
+   "en": "of circular motion",
+   "greek": [
+    [
+     "1071b11",
+     "ἡ κύκλῳ"
+    ]
+   ]
+  },
+  {
+   "n": "2492",
+   "la": "at vero si",
+   "en": "But even if",
+   "greek": [
+    [
+     "1071b12",
+     "Ἀλλὰ μὴν εἰ"
+    ]
+   ]
+  },
+  {
+   "n": "2492",
+   "la": "si esset motiva aut effectiva",
+   "en": "if it were “capable of imparting or producing motion,”",
+   "greek": [
+    [
+     "1071b12",
+     "εἰ ἔστι κινητικὸν ἢ ποιητικόν"
+    ]
+   ]
+  },
+  {
+   "n": "2492",
+   "la": "contingit enim id quod habet potentiam agendi non agere",
+   "en": "since that which has the power of acting may possibly not act",
+   "greek": [
+    [
+     "1071b13",
+     "ἐνδέχεται γὰρ τὸ δύναμιν ἔχον μὴ"
+    ],
+    [
+     "1071b14",
+     "ἐνεργεῖν"
+    ]
+   ]
+  },
+  {
+   "n": "2493",
+   "la": "nihil prodest",
+   "en": "nothing is to be gained",
+   "greek": [
+    [
+     "1071b14",
+     "οὐθὲν ἄρα ὄφελος"
+    ]
+   ]
+  },
+  {
+   "n": "2493",
+   "la": "nisi in eis sit aliquod principium habens potentiam ad transmutandum",
+   "en": "unless there is some principle among them which can ~ause change",
+   "greek": [
+    [
+     "1071b15",
+     "εἰ μή τις δυναμένη ἐνέσται ἀρχὴ"
+    ],
+    [
+     "1071b16",
+     "μεταβάλλειν"
+    ]
+   ]
+  },
+  {
+   "n": "2493",
+   "la": "nec alia substantia separata praeter species",
+   "en": "nor any other separate substances besides the Forms",
+   "greek": [
+    [
+     "1071b16",
+     "οὐδ’ ἄλλη οὐσία"
+    ],
+    [
+     "1071b17",
+     "παρὰ τὰ εἴδη"
+    ]
+   ]
+  },
+  {
+   "n": "2494",
+   "la": "adhuc neque",
+   "en": "And even if",
+   "greek": [
+    [
+     "1071b17",
+     "ἔτι"
+    ],
+    [
+     "1071b18",
+     "οὐδ’ εἰ ἐνεργήσει"
+    ]
+   ]
+  },
+  {
+   "n": "2494",
+   "la": "quod est in potentia contingit non esse",
+   "en": "whatever is in potentiality may possibly not be",
+   "greek": [
+    [
+     "1071b19",
+     "ἐνδέχεται γὰρ τὸ δυνάμει ὂν μὴ εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "2494",
+   "la": "oportet esse aliquod primum principium motus tale cuius substantia non sit in potentia, sed sit actus tantum",
+   "en": "there must be a first principle of motion of the sort whose essence is not in potentiality but is only an actuality",
+   "greek": [
+    [
+     "1071b19",
+     "δεῖ"
+    ],
+    [
+     "1071b20",
+     "ἄρα εἶναι ἀρχὴν τοιαύτην ἧς ἡ οὐσία ἐνέργεια"
+    ]
+   ]
+  },
+  {
+   "n": "2495",
+   "la": "amplius igitur",
+   "en": "Further, such substances",
+   "greek": [
+    [
+     "1071b20",
+     "ἔτι τοίνυν"
+    ]
+   ]
+  },
+  {
+   "n": "2495",
+   "la": "oportet esse sine materia",
+   "en": "must be free from matter",
+   "greek": [
+    [
+     "1071b21",
+     "δεῖ τὰς οὐσίας εἶναι ἄνευ ὕλης"
+    ]
+   ]
+  },
+  {
+   "n": "2495",
+   "la": "Oportet igitur eas esse sempiternas, si aliquid aliud est sempiternum",
+   "en": "Therefore they must be eternal if something else is eternal",
+   "greek": [
+    [
+     "1071b21",
+     "ἀϊδίους γὰρ δεῖ"
+    ],
+    [
+     "1071b22",
+     "εἴπερ γε καὶ ἄλλο τι ἀΐδιον"
+    ]
+   ]
+  },
+  {
+   "n": "2495",
+   "la": "sint in actu",
+   "en": "they are actualities",
+   "greek": [
+    [
+     "1071b22",
+     "ἐνέργεια ἄρα"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "2488",
+   "la": "de sensibili quidem igitur substantia",
+   "en": "Concerning the substance of sensible things",
+   "work": "Meta",
+   "cited": "1076a8",
+   "lines": [
+    "1076a8",
+    "1076a10"
+   ],
+   "en_from": "WE have stated what is the substance of sensible things",
+   "en_to": "which has actual existence.",
+   "conf": "high",
+   "why": "The opening words of Book XIII, to which he points («sequenti libro»); given as a reference because a mark cannot reach a line of that book"
+  },
+  {
+   "n": "2490",
+   "la": "in octavo physicorum",
+   "en": "in Book VIII of the Physics",
+   "work": "Phys",
+   "cited": "251a17",
+   "lines": [
+    "251a9",
+    "251a28"
+   ],
+   "en_from": "Motion, we say, is the fulfilment",
+   "en_to": "there will be a previous change.",
+   "conf": "high",
+   "why": "Named. Physics VIII 1 argues that motion never began; these lines are the first argument, 251b10–28 adds the one from time, and 252b5 states the conclusion"
+  },
+  {
+   "n": "2491",
+   "la": "in quarto physicorum",
+   "en": "in Book IV of the Physics",
+   "work": "Phys",
+   "cited": "219b2",
+   "lines": [
+    "219a33",
+    "219b3"
+   ],
+   "en_from": "On the other hand, when we do perceive a 'before'",
+   "en_to": "admits of enumeration.",
+   "conf": "high",
+   "why": "Named; the definition of time as the number of motion"
+  },
+  {
+   "n": "2491",
+   "la": "in octavo physicorum",
+   "en": "in Book VIII of the Physics",
+   "work": "Phys",
+   "cited": "265a8",
+   "lines": [
+    "265a7",
+    "265a12"
+   ],
+   "en_from": "On the other hand, our argument has enabled",
+   "en_to": "except rotatory locomotion.",
+   "conf": "high",
+   "why": "Named; Physics VIII 8 concludes that no motion but the circular is continuous, for every kind of motion. The proof for the circle itself is at 264b9–28"
+  },
+  {
+   "n": "2497",
+   "la": "in octavo physicorum",
+   "en": "in Book VIII of the Physics",
+   "work": "Phys",
+   "cited": "251a17",
+   "lines": [
+    "251a9",
+    "251a28"
+   ],
+   "en_from": "Motion, we say, is the fulfilment",
+   "en_to": "there will be a previous change.",
+   "conf": "high",
+   "why": "Named; the arguments for the eternity of motion in Physics VIII 1, of which these lines are the first"
+  },
+  {
+   "n": "2499",
+   "la": "in secundo",
+   "en": "in Book II",
+   "work": "Meta",
+   "cited": "994a1",
+   "lines": [
+    "994a1",
+    "994a19"
+   ],
+   "en_from": "But evidently there is a first principle, and the causes",
+   "en_to": "there is no cause at all.",
+   "conf": "high",
+   "why": "A named book of this work; the causes do not run to infinity. 994a11–19 is the argument for moving causes"
+  }
+ ],
+ "doubts": [
+  "1071b5: the draft’s M4:2.2.2.2.2.1.1.1.1 (the need for an eternal substance) is begun at αἵ τε γὰρ, after the remark at 1071b3–5, by the owner’s rule. Aquinas’s own «Dicit ergo primo» (n. 2488) takes up the remark as part of it, so 1071b3 is also possible.",
+  "n. 2428, n. 2488: the words Aquinas points with are not those of the printed Latin Aristotle: «sed quoniam tres sunt» for «Quoniam autem tres erant», and «sed si fuerit motivum» for «At vero si fuerit motivum» (n. 2492 has «at vero si»). The places are not in doubt.",
+  "n. 2488: the second part of the division, the opinions of others, is said to begin in the next book, «sequenti libro, ibi, de sensibili quidem igitur substantia». That is Book XIII, 1076a8, which this commentary does not reach.",
+  "n. 2490: Rowan’s “that there will be time after the non-being of time” does not say what the Latin says, «quod posterius erit non esse temporis quam tempus»: that the non-being of time will be later than time.",
+  "n. 2495: Aquinas draws eternity as a conclusion («Oportet igitur eas esse sempiternas»), where the Greek (ἀϊδίους γὰρ δεῖ) and the Latin Aristotle («Sempiternas enim esse oportet») give it as the reason for being without matter.",
+  "1071b17: «aetemus» in the printed Latin Aristotle («non erit motus aetemus») looks like a slip for «aeternus».",
+  "n. 2490, 2492, 2493, 2494, 2496: slips of print in Rowan’s English: “iifter”, “sub~ stance”, “can ~ause change”, “be shows” for “he shows”, “which be will next raise” for “he will”; and in n. 2488 “previously,established”.",
+  "n. 2497: Rowan has “dialectical arguments” for «probabiles rationes», “probable arguments”.",
+  "n. 2498: Rowan’s “even though before and after signify time” drops «videantur»: they seem to signify time."
+ ]
+}
