@@ -1,7 +1,7 @@
 """Packets for the deciding reader: python3 -I third.py OUT AUDIT BOOK [per packet]   (after compare.py)
 Every candidate word is a lettered option in the order of the text; the key to who or what gave it stays in OUT/third-key.json."""
 import json, os, sys
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from packets import english
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from packets import english, greek
 O, A, B = sys.argv[1:4]; PER = int(sys.argv[4]) if len(sys.argv) > 4 else 32; AZ = 'ABCDEFGHIJ'
 C = json.load(open(f'{O}/chapters.json')); T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}; kf = f'{O}/third-key.json'
 key = json.load(open(kf)) if os.path.exists(kf) else {}; blocks = []
@@ -12,7 +12,6 @@ def links(c, a, z):
         if v and run and run[-1][2] == v: run[-1][1] = i
         elif v: run.append([i, i, v])
     return ', '.join(f"{p}{'-' + str(q) if q > p else ''}: {v}" for p, q, v in run)
-def greek(c, j, up=3, down=3): L = c['greek']; return [('* ' if q == j else '  ') + f'{L[q][0]}  {L[q][1]}' for q in range(max(0, j - up), min(len(L), j + down + 1))]
 if __name__ == '__main__':
     for x in json.load(open(f'{O}/first.json')):
         if not x['third'] or x['packet'].split('-')[0] != B: continue

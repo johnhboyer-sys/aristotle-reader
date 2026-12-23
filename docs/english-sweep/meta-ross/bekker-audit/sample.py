@@ -1,7 +1,7 @@
 """The end check: python3 -I sample.py OUT AUDIT [--score]. 100 settled numbers at random, in two halves for two fresh readers; the excerpt is cut off-centre
 and carries no options, so the place cannot be guessed."""
 import json, os, random, sys
-H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); from packets import english; from third import greek
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); from packets import english, greek
 O, A = sys.argv[1:3]; R = json.load(open(f'{H}/result.json')); C = json.load(open(f'{O}/chapters.json')); g = random.Random(20261224); sf = f'{O}/sample.json'
 if '--score' in sys.argv:
     P = {r['n']: r for r in R}; Y = {}; bad = []; pick = [dict(P[n], i=i) for n, i in json.load(open(sf))]

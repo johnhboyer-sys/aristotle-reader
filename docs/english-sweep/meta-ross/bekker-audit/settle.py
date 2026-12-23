@@ -10,6 +10,9 @@ O, A = sys.argv[1:3]; PART = '--partial' in sys.argv; T = json.load(open(f'{O}/t
 F = {x['n']: x for x in json.load(open(f'{O}/first.json'))}; third = {}
 for f in sorted(glob.glob(f'{A}/answers/t*-c.json')): third.update({x['n']: x for x in json.load(open(f))})
 LATER = json.load(open(f'{HERE}/later.json')) if os.path.exists(f'{HERE}/later.json') else {}
+# the numbers where R7 turns on a word or two, read again by two fresh readers with the count spelled out (R7-COUNT.md); a third where they differ
+again = json.load(open(f'{O}/again.json')) if os.path.exists(f'{O}/again.json') else []; G = {}
+for f in sorted(glob.glob(f'{A}/answers/r*-[abc].json')): G.setdefault(f[-6], {}).update({x['n']: x for x in json.load(open(f))})
 need = {n for n, x in F.items() if x['third']}; bad = []
 if need - set(third): (print if PART else bad.append)(f'no third reader yet: {len(need - set(third))}')
 if not PART and len(F) != len(T): bad.append(f'only {len(F)} of {len(T)} read')
@@ -37,6 +40,16 @@ for t in T:
     else:
         q = x['b'] if x['b']['i'] == t['rules'] else x['a']; i, rule, how, why, z = q['i'], q['rule'], 'two', q['why'], None
     if card: alt = dict(z, by=sum(near(z['i'], o['i']) for o in ob if o) + 1) if z else None
+    if n in again and not card:
+        g = [G.get(k, {}).get(n) for k in 'abc']
+        if g[2]: q, how = g[2], 'again, third'
+        elif g[0] and g[1] and near(g[0]['i'], g[1]['i']) and g[0]['settled'] and g[1]['settled']: q, how = next((v for v in g[:2] if v['i'] == i), next((v for v in g[:2] if v['i'] == t['rules']), g[0])), 'again'
+        else: q = None; bad.append(f'{n}: read again, and the two differ or could not settle it')
+        if q:
+            i, rule, why = q['i'], q['rule'], q['why']; z = q.get('better')
+            if not q['settled']: how = card = 'unsettled'
+            elif z and abs(z['i'] - i) > 3 and g[2]: card = 'better word'
+            alt = dict(z, by=1) if card and z else None
     if n in LATER: i, rule, how, why = LATER[n]; card = None
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=why, card=card, other=alt if card else None, r3_word=r3, readers=[x['a']['i'], x['b']['i']], script=t['rules'], script_rule=t['by'],
         script_dot=t['rules_dot'], script_dot_rule=t['by_dot'], live=t['now'], live_real=t['real'], on_site=t['on_site'], column=x['column'], sent=x['third'], greek=t['greek'], words=' '.join(C[t['chapter']]['words'][i:i + 6])))

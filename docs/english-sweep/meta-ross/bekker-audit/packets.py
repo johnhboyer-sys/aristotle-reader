@@ -12,6 +12,7 @@ def english(c, lo=0, hi=None, opt={}):
     for i in range(lo, hi):
         s = c['wstart'][i]; e += c['raw'][p:s] + (f'[{opt[i]}] ' if i in opt else '') + (f'‹{i}›' if i % 5 == 0 else ''); p = s
     return e + c['raw'][p:c['wend'][hi - 1]] + (c['raw'][c['wend'][hi - 1]:] if hi == len(c['words']) else '')
+def greek(c, j, up=3, down=3): L = c['greek']; return [('* ' if q == j else '  ') + f'{L[q][0]}  {L[q][1]}' for q in range(max(0, j - up), min(len(L), j + down + 1))]
 if __name__ == '__main__':
     tot = 0
     for b in range(1, 15):
