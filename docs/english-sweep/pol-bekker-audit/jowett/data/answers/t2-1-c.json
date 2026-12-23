@@ -1,0 +1,328 @@
+[
+ {
+  "n": "1260b35",
+  "i": 93,
+  "w": "all the constitutions with",
+  "rule": "R1",
+  "why": "ταύτας τὰς ὑπαρχούσας = all the constitutions; 'because' is διὰ τὸ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1262a5",
+  "i": 405,
+  "w": "of the citizens and",
+  "rule": "R1",
+  "why": "πόλις = of the citizens; 'the number' before it is ὅσων of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1262b30",
+  "i": 526,
+  "w": "unlawful loves homicides will",
+  "rule": "R4",
+  "why": "ἐπὶ τούτων ἀναγκαῖον συμβαίνειν comes after the list; 518 + round(7/15 × 17)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1263a25",
+  "i": 323,
+  "w": "of both systems Property",
+  "rule": "R1",
+  "why": "λέγω δὲ ... κοινὰς εἶναι τὰς κτήσεις is not translated; only ἐξ ἀμφοτέρων is heard, merged with the line before",
+  "settled": false,
+  "better": null
+ },
+ {
+  "n": "1263a35",
+  "i": 452,
+  "w": "The Lacedaemonians for example",
+  "rule": "R7",
+  "why": "κοινοῖς = shares; 'the use with them' is χρῆται and φίλοις of the line before; the next sentence is this line's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1263a40",
+  "i": 513,
+  "w": "create in men this",
+  "rule": "R5",
+  "why": "four closing words pulled back to 'the special business', ten earlier words after; 504 + round(6/10 × 15)",
+  "settled": true,
+  "better": {
+   "i": 519,
+   "w": "Again how immeasurably greater",
+   "why": "513 opens the line before's ὅπως γίνωνται τοιοῦτοι; this line's own words resume at ἔτι δὲ = Again"
+  }
+ },
+ {
+  "n": "1263b20",
+  "i": 752,
+  "w": "convictions for perjury flatteries",
+  "rule": "R4",
+  "why": "κοινὴν εἶναι τὴν οὐσίαν comes last, at 'possession of private property'; 715 + round(31/49 × 59)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1264a1",
+  "i": 1020,
+  "w": "made property common Let",
+  "rule": "R3",
+  "why": "965 + round(41/43 × 58)",
+  "settled": true,
+  "better": {
+   "i": 1017,
+   "w": "the legislator has made",
+   "why": "the line opens νομοθέτης = the legislator; R3's word falls inside 'has made'"
+  }
+ },
+ {
+  "n": "1265a35",
+  "i": 570,
+  "w": "For liberality and temperance",
+  "rule": "R6",
+  "why": "εἰσὶν = are; the clause before it is αὗται of the same line",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1265a40",
+  "i": 631,
+  "w": "the population is to",
+  "rule": "R1",
+  "why": "τὴν τεκνοποιίαν = the population; only 'is to remain' is the line before, too little for R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1265b5",
+  "i": 717,
+  "w": "whether few or many",
+  "rule": "R1",
+  "why": "ἐάν τ' = whether, the earliest of the first three words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1266a5",
+  "i": 1158,
+  "w": "the constitution is better",
+  "rule": "R1",
+  "why": "πολιτεία is the earliest of the first three words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1266a35",
+  "i": 29,
+  "w": "else has introduced such",
+  "rule": "R1",
+  "why": "ἄλλος κεκαινοτόμηκεν = else has introduced, before γυναῖκας",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1266b10",
+  "i": 212,
+  "w": "the amount of property",
+  "rule": "R1",
+  "why": "πλῆθος = the amount; only 'of property' after it is the line before, too little for R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1266b15",
+  "i": 269,
+  "w": "That the equalization of",
+  "rule": "R6",
+  "why": "τινὰ δύναμιν = an influence; the clause before it is mostly ἡ τῆς οὐσίας ὁμαλότης of the same line",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1266b35",
+  "i": 534,
+  "w": "in having one and",
+  "rule": "R1",
+  "why": "εἶναι καὶ τὴν αὐτὴν = having one and the same; the English before it is corrupt",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1267a5",
+  "i": 652,
+  "w": "But want is not",
+  "rule": "R7",
+  "why": "πεινῆν = hungry, then 'or cold' is the line before; on to the next sentence, which holds this line's words",
+  "settled": true,
+  "better": {
+   "i": 661,
+   "w": "men also wish to",
+   "why": "'want is not the sole incentive to crime' renders lines 2-3; ἀλλὰ καὶ ὅπως χαίρωσι = men also wish to enjoy themselves"
+  }
+ },
+ {
+  "n": "1268b5",
+  "i": 805,
+  "w": "is the law to",
+  "rule": "R1",
+  "why": "ἔχει νόμος = is the law",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1268b25",
+  "i": 1074,
+  "w": "informers and perhaps even",
+  "rule": "R1",
+  "why": "συκοφαντίας = informers; 'it may encourage' is ἔχει of the line before, so R6 fails",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1268b40",
+  "i": 1246,
+  "w": "are exceedingly simple and",
+  "rule": "R2",
+  "why": "εἶναι = are; only 'and barbarous' would follow, too few for R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1269b35",
+  "i": 508,
+  "w": "Even in regard to",
+  "rule": "R6",
+  "why": "τῆς θρασύτητος = courage; back to the start of its phrase and sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1270a20",
+  "i": 787,
+  "w": "holds up to shame",
+  "rule": "R4",
+  "why": "πωλεῖν τὴν ὑπάρχουσαν comes after 'rightly holds up to shame'; 782 + round(4/20 × 26)",
+  "settled": true,
+  "better": {
+   "i": 783,
+   "w": "although the legislator rightly",
+   "why": "the whole clause is this line's (ἐποίησεν οὐ καλόν, ὀρθῶς ποιήσας); the fraction cuts it in the middle"
+  }
+ },
+ {
+  "n": "1270a35",
+  "i": 952,
+  "w": "kings they were in",
+  "rule": "R1",
+  "why": "βασιλέων = kings; 'ancient' is προτέρων of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1270b15",
+  "i": 1209,
+  "w": "even the kings have",
+  "rule": "R1",
+  "why": "ἠναγκάζοντο καὶ οἱ βασιλεῖς = even the kings have been compelled",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1271a10",
+  "i": 1638,
+  "w": "is childish and it",
+  "rule": "R1",
+  "why": "ἐστὶ παιδαριώδης = is childish; if 'the mode' is κρίσιν, R7 leads here too",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1271a20",
+  "i": 1731,
+  "w": "or are not an",
+  "rule": "R1",
+  "why": "ἢ μὴ βέλτιον = or are not an advantage",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1272a20",
+  "i": 454,
+  "w": "to the service of",
+  "rule": "R1",
+  "why": "λειτουργίας = service, with its preposition and article",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1272a40",
+  "i": 699,
+  "w": "It is no proof",
+  "rule": "R1",
+  "why": "οὐδὲν σημεῖον = It is no proof, before τὸν δῆμον",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1272b5",
+  "i": 794,
+  "w": "and they are allowed",
+  "rule": "R6",
+  "why": "τοῖς κόσμοις = they, δὲ = and at the clause start; only 'are allowed' is the line before, too little for R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1272b30",
+  "i": 55,
+  "w": "of the Carthaginian institutions",
+  "rule": "R2",
+  "why": "(παρ') αὐτοῖς = of the Carthaginian; too few words between for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1273a35",
+  "i": 624,
+  "w": "Even if you must",
+  "rule": "R5",
+  "why": "ἰδιωτεύοντες = when out of office, pulled back before 19 words of earlier lines; εἰ δὲ δεῖ = Even if",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1274a5",
+  "i": 212,
+  "w": "thought to have destroyed",
+  "rule": "R5",
+  "why": "πάντων, κληρωτὸν ὄν pulled back, nine words of the line before after it; 195 + round(7/10 × 24)",
+  "settled": true,
+  "better": {
+   "i": 219,
+   "w": "When the law courts",
+   "why": "the fraction falls inside λῦσαι θάτερα of the line before; ἐπεὶ γὰρ τοῦτ' ἴσχυσεν, most of this line, starts here"
+  }
+ },
+ {
+  "n": "1274a30",
+  "i": 510,
+  "w": "as Charondas was of",
+  "rule": "R2",
+  "why": "δὲ Χαρώνδαν = as Charondas was",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1274a35",
+  "i": 558,
+  "w": "of the incestuous passion",
+  "rule": "R1",
+  "why": "ἔρωτα = passion, with its opening words",
+  "settled": true,
+  "better": null
+ }
+]

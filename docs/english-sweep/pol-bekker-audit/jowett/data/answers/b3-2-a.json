@@ -1,0 +1,591 @@
+[
+ {
+  "n": "1279b15",
+  "i": 51,
+  "w": "omit anything but to",
+  "rule": "R1",
+  "why": "τι καταλείπειν = omit anything; 'or' is μηδέ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1279b20",
+  "i": 106,
+  "w": "And here arises the",
+  "rule": "R6",
+  "why": "πρώτη ἀπορία = first of our difficulties; the sentence opens 'And here arises' with this line's δέ ... ἐστιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1279b25",
+  "i": 152,
+  "w": "oligarchy is said to",
+  "rule": "R1",
+  "why": "ὀλιγαρχίαν εἶναί φασιν = oligarchy is said to be; 'In like manner' is ὁμοίως of b22",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1279b30",
+  "i": 240,
+  "w": "that in which the",
+  "rule": "R1",
+  "why": "ἐν ᾗ οἱ ἄποροι = that in which ... the poor; democracy is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1279b35",
+  "i": 302,
+  "w": "The argument seems to",
+  "rule": "R1",
+  "why": "λόγος = The argument",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1279b40",
+  "i": 372,
+  "w": "between democracy and oligarchy",
+  "rule": "R1",
+  "why": "δημοκρατία καὶ ἡ ὀλιγαρχία = between democracy and oligarchy",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280a1",
+  "i": 376,
+  "w": "is poverty and wealth",
+  "rule": "R3",
+  "why": "302 + round(59/93 x 117) = 302 + 74",
+  "free": false,
+  "objection": {
+   "i": 380,
+   "w": "Wherever men rule by",
+   "why": "the words after 'is' are πενία καὶ πλοῦτος of the line before; this line's own matter, ὅπου ἂν ἄρχωσι διὰ πλοῦτον, starts at Wherever"
+  }
+ },
+ {
+  "n": "1280a5",
+  "i": 419,
+  "w": "for few are well-to-do",
+  "rule": "R6",
+  "why": "ὀλίγοι = few; clause opens with this line's γάρ = for",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280a10",
+  "i": 29,
+  "w": "their conceptions are imperfect",
+  "rule": "R1",
+  "why": "μέχρι τινὸς προέρχονται = their conceptions are imperfect; 'but' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280a15",
+  "i": 91,
+  "w": "that they are passing",
+  "rule": "R1",
+  "why": "ὅτι περὶ αὑτῶν = that they are passing judgment on themselves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280a20",
+  "i": 161,
+  "w": "for the reason which",
+  "rule": "R1",
+  "why": "διὰ τὸ λεχθὲν = for the reason which; chiefly is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280a25",
+  "i": 247,
+  "w": "But they leave out",
+  "rule": "R7",
+  "why": "ἴσοι = equal, but 'in all' after it is ὅλως of a24; own words resume with the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280a30",
+  "i": 308,
+  "w": "whether of the principal",
+  "rule": "R4",
+  "why": "δόντι = he who paid comes after οὔτε ... οὔτε; 254 + round(40/51 x 69) = 254 + 54",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280a35",
+  "i": 384,
+  "w": "security from injustice nor",
+  "rule": "R1",
+  "why": "ὑπὸ μηδενὸς ἀδικῶνται = security from injustice",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280a40",
+  "i": 437,
+  "w": "and written articles of",
+  "rule": "R1",
+  "why": "καὶ γραφαί = and written articles",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b1",
+  "i": 451,
+  "w": "parties who will enforce",
+  "rule": "R3",
+  "why": "442 + round(5/41 x 70) = 442 + 9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b5",
+  "i": 509,
+  "w": "to one another Whereas",
+  "rule": "R2",
+  "why": "ἀλλήλους = to one another; too few words follow for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b10",
+  "i": 576,
+  "w": "and law is only",
+  "rule": "R7",
+  "why": "συμμαχιῶν = from alliances, then 'of which the members live apart' is τῶν ἄπωθεν of b9; own words resume at and law",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b15",
+  "i": 628,
+  "w": "still they would not",
+  "rule": "R7",
+  "why": "Κορινθίων = Corinth, but Megara, brought together, so that, touched are b13-14; own ὅμως follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b20",
+  "i": 688,
+  "w": "in their exchanges neither",
+  "rule": "R1",
+  "why": "τὰς μεταδόσεις = in their exchanges; 'neither would this be a state' is supplied, not clearly an earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b25",
+  "i": 755,
+  "w": "for even supposing that",
+  "rule": "R1",
+  "why": "κοινωνίας has no English of its own; εἰ γὰρ καί = for even supposing",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b30",
+  "i": 830,
+  "w": "a state is not",
+  "rule": "R1",
+  "why": "ἡ πόλις = a state; 'that' is ὅτι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b35",
+  "i": 894,
+  "w": "Such a community can",
+  "rule": "R1",
+  "why": "οὐκ ἔσται τοῦτο = Such a community can only be; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1280b40",
+  "i": 948,
+  "w": "and these are the",
+  "rule": "R6",
+  "why": "ταῦτα = these; clause opens with this line's δέ = and",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a1",
+  "i": 964,
+  "w": "villages in a perfect",
+  "rule": "R3",
+  "why": "955 + round(6/11 x 16) = 955 + 9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a5",
+  "i": 1004,
+  "w": "to such a society",
+  "rule": "R1",
+  "why": "τοιαύτην κοινωνίαν = to such a society",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a10",
+  "i": 1070,
+  "w": "speak of a part",
+  "rule": "R4",
+  "why": "λέγουσι = speak, after 'From what has been said ... seen'; 1051 + round(13/18 x 26) = 1051 + 19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a15",
+  "i": 50,
+  "w": "they are more in",
+  "rule": "R1",
+  "why": "πλείους εἶναι = they are more in number; because is διὰ τό of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a20",
+  "i": 131,
+  "w": "of those who possess",
+  "rule": "R1",
+  "why": "ἔχον αὐτήν = of those who possess her",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a25",
+  "i": 198,
+  "w": "And what if they",
+  "rule": "R7",
+  "why": "καὶ τοὺς πλουσίους = and the wealthy, then 'should be the rulers' is ἄρχειν of a24; own words resume with the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a30",
+  "i": 250,
+  "w": "everybody else being excluded",
+  "rule": "R4",
+  "why": "ἀτίμους εἶναι = will be dishonored, after 'being excluded from power'; 246 + round(4/12 x 13) = 246 + 4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a35",
+  "i": 320,
+  "w": "is bad in any",
+  "rule": "R4",
+  "why": "τὸ κύριον = to have the supreme power, after φαῦλον, ὅλως, ἄνθρωπον; 314 + round(4/22 x 34) = 314 + 6",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281a40",
+  "i": 10,
+  "w": "The principle that the",
+  "rule": "R6",
+  "why": "ὅτι δεῖ κύριον εἶναι = The principle that ... ought to be supreme; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b1",
+  "i": 53,
+  "w": "ordinary person when they",
+  "rule": "R3",
+  "why": "43 + round(6/30 x 50) = 43 + 10",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b5",
+  "i": 106,
+  "w": "and when they meet",
+  "rule": "R1",
+  "why": "καὶ γίνεσθαι συνελθόντων = and when they meet together, they become",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b10",
+  "i": 158,
+  "w": "among them they understand",
+  "rule": "R2",
+  "why": "πάντες = among them they; the rest of the clause is no more than half the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b15",
+  "i": 232,
+  "w": "Whether this principle can",
+  "rule": "R7",
+  "why": "ἕτερον μόριον = some other feature, but 'would be fairer than in the picture' after it is b14; own εἰ μὲν οὖν follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b20",
+  "i": 276,
+  "w": "some men differ from",
+  "rule": "R2",
+  "why": "ἔνιοι = some men",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b25",
+  "i": 329,
+  "w": "rich and have no",
+  "rule": "R1",
+  "why": "πλούσιοι = rich; 'not' is μήτε of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b30",
+  "i": 389,
+  "w": "will necessarily be full",
+  "rule": "R1",
+  "why": "ἀναγκαῖον εἶναι = will necessarily be, the earliest of the first three words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b35",
+  "i": 443,
+  "w": "When they meet together",
+  "rule": "R1",
+  "why": "ἔχουσι συνελθόντες = When they meet together their perceptions are",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1281b40",
+  "i": 517,
+  "w": "it might be objected",
+  "rule": "R1",
+  "why": "δόξειεν ἄν = it might be objected",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a1",
+  "i": 556,
+  "w": "all professions and arts",
+  "rule": "R3",
+  "why": "553 + round(4/10 x 7) = 553 + 3",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a5",
+  "i": 615,
+  "w": "in all arts there",
+  "rule": "R6",
+  "why": "τινες τοιοῦτοι = such a class; clause opens with περὶ πάσας τὰς τέχνας = in all arts",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a10",
+  "i": 675,
+  "w": "those who know how",
+  "rule": "R1",
+  "why": "τῶν κυβερνητικῶν = those who know how to steer; 'and' is καί of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a15",
+  "i": 745,
+  "w": "by our old answer",
+  "rule": "R1",
+  "why": "διὰ τὸν πάλαι λόγον = by our old answer",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a20",
+  "i": 815,
+  "w": "the knowledge of the",
+  "rule": "R6",
+  "why": "οἰκίαν ... γνῶναι = the knowledge of the house; for example is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a25",
+  "i": 887,
+  "w": "That inferior persons should",
+  "rule": "R4",
+  "why": "δοκεῖ ἄτοπον = would appear strange, after τὸ μειζόνων εἶναι κυρίους τοὺς φαύλους; fraction 0/22 gives the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a30",
+  "i": 955,
+  "w": "a small property qualification",
+  "rule": "R4",
+  "why": "βουλεύουσι = deliberate, after ἀπὸ μικρῶν τιμημάτων; 947 + round(6/27 x 37) = 947 + 8",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a35",
+  "i": 1019,
+  "w": "but in the court",
+  "rule": "R7",
+  "why": "ἄρχων ἐστίν = the power ... reside, but not, dicast, senator, ecclesiast are a34; own ἀλλά = but follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282a40",
+  "i": 1074,
+  "w": "collectively is greater than",
+  "rule": "R1",
+  "why": "πλεῖον τὸ πάντων τούτων = collectively is greater; their property is τὸ τίμημα of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b1",
+  "i": 1092,
+  "w": "of this The discussion",
+  "rule": "R3",
+  "why": "1090 + round(4/7 x 4) = 1090 + 2",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b5",
+  "i": 1129,
+  "w": "to speak with precision",
+  "rule": "R1",
+  "why": "λέγειν ἀκριβῶς = to speak with precision",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b10",
+  "i": 1176,
+  "w": "This however is clear",
+  "rule": "R1",
+  "why": "πλὴν τοῦτό γε φανερόν = This, however, is clear",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b15",
+  "i": 5,
+  "w": "the end is a",
+  "rule": "R1",
+  "why": "ἀγαθὸν τὸ τέλος = the end is a good",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b20",
+  "i": 65,
+  "w": "which have been laid",
+  "rule": "R1",
+  "why": "διώρισται = which have been laid down",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b25",
+  "i": 141,
+  "w": "although there is no",
+  "rule": "R1",
+  "why": "εἰ πάντα τὰ λοιπά = although there is no other difference",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b30",
+  "i": 199,
+  "w": "The error here lies",
+  "rule": "R1",
+  "why": "τοῦτο ἐπιπόλαιον τὸ ψεῦδος = The error here lies upon the surface",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b35",
+  "i": 271,
+  "w": "what I am saying",
+  "rule": "R1",
+  "why": "μήπω δῆλον τὸ λεγόμενον = what I am saying is still obscure; If is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1282b40",
+  "i": 316,
+  "w": "may excel flute-playing in",
+  "rule": "R1",
+  "why": "ὑπερέχουσι = may excel, the earliest of the first three words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1283a1",
+  "i": 340,
+  "w": "to him unless the",
+  "rule": "R3",
+  "why": "286 + round(51/53 x 56) = 286 + 54",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1283a5",
+  "i": 382,
+  "w": "height in general may",
+  "rule": "R1",
+  "why": "ὅλως τὸ μέγεθος = height in general",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1283a10",
+  "i": 441,
+  "w": "it is evident that",
+  "rule": "R1",
+  "why": "δῆλον ὡς = it is evident that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1283a15",
+  "i": 503,
+  "w": "Whereas the rival claims",
+  "rule": "R6",
+  "why": "ἀναγκαῖον = can only; before it in the clause stands this line's ἀμφισβήτησιν = the rival claims",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1283a20",
+  "i": 574,
+  "w": "justice and valor are",
+  "rule": "R1",
+  "why": "δικαιοσύνης = justice",
+  "free": false,
+  "objection": null
+ }
+]

@@ -21,6 +21,7 @@ prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'english': d
 FN = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]\]"); pos = {}
 for k in C:
     m = [x for x in WRE.finditer(FN.sub(lambda z: '\0' * len(z.group()), prose[k]))]; assert [low(x.group()) for x in m] == [low(w) for w in C[k]['words']], f'{k}: the source is not the text that was read'; pos[k] = [x.start() for x in m]
+X = {r: {x['n']: x for x in json.load(open(f'{A}/answers/x1-{r}.json'))} if os.path.exists(f'{A}/answers/x1-{r}.json') else {} for r in 'ab'}      # cross.py: numbers whose English stands in the chapter beside
 rows = []
 for t in T:
     n = t['bekker']; x = F[n]; y = third.get(n); a, b = x['a'], x['b']; col = n.endswith(('a1', 'b1')); obj = [z['objection'] for z in (a, b) if z.get('objection')]; bet = None; W = C[t['chapter']]['words']
@@ -32,19 +33,23 @@ for t in T:
             if any(abs(o['i'] - bet['i']) <= 2 for o in obj): i, rule, how, why, bet = bet['i'], 'R3, read', 'third with a reader against R3', bet['why'], None
             else: how = 'open R3'
     else: z = b if b['i'] == t['rules'] else a; i, rule, how, why = z['i'], z['rule'], 'two', z['why']
+    ch = t['chapter']
+    if n in X['a']:
+        a, b = X['a'][n], X['b'][n]; assert abs(a['i'] - b['i']) <= 2 and not a.get('objection') and not b.get('objection'), (n, 'the two readers of the chapter breaks differ'); g = a['i']; ch = [k for k in C if k[0] == ch[0] and C[k]['base'] <= g][-1]
+        i, rule, how, why, bet, obj = g - C[ch]['base'], a['rule'], 'two, across a chapter break', a['why'], None, []; W = C[ch]['words']
     if n in LATER: i, rule, why = LATER[n]['i'], LATER[n]['rule'], LATER[n]['why']; how = LATER[n].get('how', 'end check'); bet = None
-    rows.append(dict(n=n, chapter=t['chapter'], i=i, words=' '.join(W[i:i + 6]), rule=rule, how=how, why=why, better=bet, readers=[a['i'], b['i']], free=[a['free'], b['free']], objections=[[o['i'], o['why']] for o in obj],
-        r3=y['i'] if y and y['rule'] == 'R3' else a['i'] if a['rule'] == 'R3' else None, today=t['now'], today_real=t['real'], script=t['rules'], script_rule=t['by'], script_full_stop=t['rules_plain'], script_full_stop_rule=t['by_plain'], sent=x['third'], greek=t['greek']))
+    rows.append(dict(n=n, chapter=ch, greek_chapter=t['chapter'], g=C[ch]['base'] + i, i=i, words=' '.join(W[i:i + 6]), rule=rule, how=how, why=why, better=bet, readers=[a['i'], b['i']], free=[a['free'], b['free']], objections=[[o['i'], o['why']] for o in obj],
+        r3=y['i'] if y and y['rule'] == 'R3' else a['i'] if a['rule'] == 'R3' else None, today=None if t['now'] is None else t['now'] + C[t['chapter']]['base'] - C[ch]['base'], today_real=t['real'], script=t['rules'], script_rule=t['by'], script_full_stop=t['rules_plain'], script_full_stop_rule=t['by_plain'], sent=x['third'], greek=t['greek']))
 # ---- the set as a whole
 bad = []; ns = [r['n'] for r in rows]; spine = [g[0] for k in C for g in C[k]['greek'] if not g[2]]; IX = {l: q for q, l in enumerate(spine)}
 want = [l for l in spine if re.fullmatch(r'\d+[ab](1|\d*[05])', l)]; miss = [w for w in want if w not in ns]; assert want
 if miss: bad.append(f'Greek lines with no number: {miss}')
 if len(set(ns)) != len(ns): bad.append('a number twice')
 if [IX[n] for n in ns] != sorted(IX[n] for n in ns): bad.append('not in Bekker order')
-back = [(p['n'], p['i'], p['how'], r['n'], r['i'], r['how']) for p, r in zip(rows, rows[1:]) if p['chapter'] == r['chapter'] and r['i'] <= p['i']]
+back = [(p['n'], p['i'], p['how'], r['n'], r['i'], r['how']) for p, r in zip(rows, rows[1:]) if p['chapter'][0] == r['chapter'][0] and r['g'] <= p['g']]
 if back: bad.append(f'runs backwards or shares a word: {back}')
 for r in rows:
-    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']]: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
+    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']] and 'chapter break' not in r['how']: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = []
 for r in rows:
     k = r['chapter']; s = prose[k]; o = pos[k][r['i']]

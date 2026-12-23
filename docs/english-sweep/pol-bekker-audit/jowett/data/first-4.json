@@ -1,0 +1,6268 @@
+[
+{
+"n": "1288b10",
+"a": {
+"n": "1288b10",
+"i": 0,
+"w": "In all arts and",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1288b10",
+"i": 0,
+"w": "In all arts and",
+"rule": "R1",
+"why": "Ἐν ἁπάσαις ταῖς τέχναις opens the sentence",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R1",
+"now": 0
+},
+{
+"n": "1288b15",
+"a": {
+"n": "1288b15",
+"i": 87,
+"w": "and also what common",
+"rule": "R7",
+"why": "'must suit' is followed by the best nature and means of life, from the line before; then καὶ τίς τοῖς πλείστοις",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1288b15",
+"i": 87,
+"w": "and also what common",
+"rule": "R7",
+"why": "ἀναγκαῖον ἁρμόττειν = must suit, but b14's words follow it to 'of life'; then καὶ τίς τοῖς πλείστοις",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 87,
+"by": "R7",
+"now": 67
+},
+{
+"n": "1288b20",
+"a": {
+"n": "1288b20",
+"i": 149,
+"w": "in medicine and shipbuilding",
+"rule": "R1",
+"why": "καὶ περὶ ἰατρικὴν = in medicine",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1288b20",
+"i": 149,
+"w": "in medicine and shipbuilding",
+"rule": "R1",
+"why": "περὶ ἰατρικήν = in medicine",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 149,
+"by": "R1",
+"now": 149
+},
+{
+"n": "1288b25",
+"a": {
+"n": "1288b25",
+"i": 217,
+"w": "For the best is",
+"rule": "R6",
+"why": "γὰρ τῆς ἀρίστης = For the best; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1288b25",
+"i": 217,
+"w": "For the best is",
+"rule": "R6",
+"why": "γὰρ τῆς ἀρίστης = For the best; clause opens with this line",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 217,
+"by": "R1",
+"now": 217
+},
+{
+"n": "1288b30",
+"a": {
+"n": "1288b30",
+"i": 280,
+"w": "how it may be",
+"rule": "R1",
+"why": "τίνα τρόπον = how",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1288b30",
+"i": 280,
+"w": "how it may be",
+"rule": "R1",
+"why": "τίνα τρόπον ἂν σῴζοιτο = how it may be preserved",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 280,
+"by": "R1",
+"now": 280
+},
+{
+"n": "1288b35",
+"a": {
+"n": "1288b35",
+"i": 339,
+"w": "for political writers although",
+"rule": "R7",
+"why": "'ought to know' is followed by the form best suited to states, all earlier; then ὥσθ' οἱ πλεῖστοι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1288b35",
+"i": 339,
+"w": "for political writers although",
+"rule": "R7",
+"why": "δεῖ γνωρίζειν = ought to know, then b34's words to 'in general'; ὥσθ' οἱ πλεῖστοι follows",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 339,
+"by": "R7",
+"now": 322
+},
+{
+"n": "1288b40",
+"a": {
+"n": "1288b40",
+"i": 377,
+"w": "would have none but",
+"rule": "R1",
+"why": "ζητοῦσι μόνον = would have none but; R7 stops at the semicolon, after which only 'natural advantages' is this line's",
+"free": false,
+"objection": {
+"i": 391,
+"w": "Others again speak of",
+"why": "the words between are mostly the earlier line's (most perfect, many, required); the bulk of the line, οἱ δὲ μᾶλλον κοινήν, starts here"
+}
+},
+"b": {
+"n": "1288b40",
+"i": 377,
+"w": "would have none but",
+"rule": "R1",
+"why": "ζητοῦσι μόνον = would have none but, earliest of the first three words; χορηγίας = natural advantages comes later",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection",
+"script elsewhere"
+],
+"rules": 387,
+"by": "R1",
+"now": 384
+},
+{
+"n": "1289a1",
+"a": {
+"n": "1289a1",
+"i": 413,
+"w": "one in particular for",
+"rule": "R3",
+"why": "373 + round(24/28 x 47)",
+"free": false,
+"objection": {
+"i": 410,
+"w": "they extol some one",
+"why": "ἤ τινα ἄλλην ἐπαινοῦσι begins here; the fraction falls inside 'some one'"
+}
+},
+"b": {
+"n": "1289a1",
+"i": 413,
+"w": "one in particular for",
+"rule": "R3",
+"why": "24/28 of There are ... Lacedaemonian (373-419)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 413,
+"by": "R3",
+"now": 410
+},
+{
+"n": "1289a5",
+"a": {
+"n": "1289a5",
+"i": 476,
+"w": "as to learn And",
+"rule": "R2",
+"why": "ἢ μανθάνειν = as to learn",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289a5",
+"i": 476,
+"w": "as to learn And",
+"rule": "R2",
+"why": "ἢ μανθάνειν = as to learn; no earlier words left before the next sentence",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 476,
+"by": "R1",
+"now": 473
+},
+{
+"n": "1289a10",
+"a": {
+"n": "1289a10",
+"i": 540,
+"w": "this is a mistake",
+"rule": "R2",
+"why": "τοῦτ' ἀληθές = this is a mistake",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289a10",
+"i": 540,
+"w": "this is a mistake",
+"rule": "R2",
+"why": "τοῦτ' ἀληθές = this is (not true)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 540,
+"by": "R1",
+"now": 539
+},
+{
+"n": "1289a15",
+"a": {
+"n": "1289a15",
+"i": 609,
+"w": "to the laws A",
+"rule": "R2",
+"why": "πρὸς τοὺς νόμους = to the laws",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289a15",
+"i": 609,
+"w": "to the laws A",
+"rule": "R2",
+"why": "πρὸς τοὺς νόμους = to the laws",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 609,
+"by": "R1",
+"now": 609
+},
+{
+"n": "1289a20",
+"a": {
+"n": "1289a20",
+"i": 668,
+"w": "offenders So that we",
+"rule": "R2",
+"why": "παραβαίνοντας = offenders",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289a20",
+"i": 668,
+"w": "offenders So that we",
+"rule": "R2",
+"why": "παραβαίνοντας = offenders; proceed against = φυλάττειν of a19",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 668,
+"by": "R1",
+"now": 668
+},
+{
+"n": "1289a25",
+"a": {
+"n": "1289a25",
+"i": 710,
+"w": "there is certainly more",
+"rule": "R2",
+"why": "ἔστιν = there is; nothing of the line follows later in the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289a25",
+"i": 710,
+"w": "there is certainly more",
+"rule": "R1",
+"why": "ἔστιν = there is; μόνον has no word of its own and nothing of the line follows",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 710,
+"by": "R1",
+"now": 714
+},
+{
+"n": "1289a30",
+"a": {
+"n": "1289a30",
+"i": 27,
+"w": "Of kingly rule and",
+"rule": "R1",
+"why": "δὲ πολιτείας is not translated; καὶ περὶ μὲν ἀριστοκρατίας καὶ βασιλείας starts here",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289a30",
+"i": 27,
+"w": "Of kingly rule and",
+"rule": "R1",
+"why": "πολιτείας is not translated; περὶ ἀριστοκρατίας καὶ βασιλείας = Of kingly rule and of aristocracy",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 32,
+"by": "R4",
+"now": 27
+},
+{
+"n": "1289a35",
+"a": {
+"n": "1289a35",
+"i": 84,
+"w": "the latter should be",
+"rule": "R1",
+"why": "δεῖ βασιλείαν νομίζειν = the latter should be established",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289a35",
+"i": 84,
+"w": "the latter should be",
+"rule": "R1",
+"why": "δεῖ βασιλείαν νομίζειν = the latter should be established",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 84,
+"by": "R1",
+"now": 84
+},
+{
+"n": "1289a40",
+"a": {
+"n": "1289a40",
+"i": 134,
+"w": "That which is the",
+"rule": "R1",
+"why": "τὴν μὲν τῆς πρώτης ... παρέκβασιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289a40",
+"i": 134,
+"w": "That which is the",
+"rule": "R1",
+"why": "τὴν μὲν ... παρέκβασιν = That which is the perversion",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 134,
+"by": "R1",
+"now": 134
+},
+{
+"n": "1289b1",
+"a": {
+"n": "1289b1",
+"i": 160,
+"w": "must exist by virtue",
+"rule": "R3",
+"why": "134 + round(20/29 x 38)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289b1",
+"i": 160,
+"w": "must exist by virtue",
+"rule": "R3",
+"why": "20/29 of That which ... the king (134-171)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 160,
+"by": "R3",
+"now": 160
+},
+{
+"n": "1289b5",
+"a": {
+"n": "1289b5",
+"i": 210,
+"w": "A writer who preceded",
+"rule": "R7",
+"why": "'democracy' is followed by 'most tolerable of the three', earlier; then ἤδη μὲν οὖν τις",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289b5",
+"i": 210,
+"w": "A writer who preceded",
+"rule": "R7",
+"why": "δημοκρατίαν = democracy, then only μετριωτάτην of b4; seven such words, so R5 does not apply",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 210,
+"by": "R7",
+"now": 202
+},
+{
+"n": "1289b10",
+"a": {
+"n": "1289b10",
+"i": 272,
+"w": "and that one oligarchy",
+"rule": "R1",
+"why": "καὶ βελτίω μὲν ὀλιγαρχίαν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289b10",
+"i": 272,
+"w": "and that one oligarchy",
+"rule": "R1",
+"why": "καὶ βελτίω ὀλιγαρχίαν ἄλλην = and that one oligarchy",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 272,
+"by": "R1",
+"now": 272
+},
+{
+"n": "1289b15",
+"a": {
+"n": "1289b15",
+"i": 324,
+"w": "what is eligible in",
+"rule": "R1",
+"why": "τίς αἱρετωτάτη = what is eligible; 'and' is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289b15",
+"i": 324,
+"w": "what is eligible in",
+"rule": "R1",
+"why": "τίς αἱρετωτάτη = what is eligible; 'and' is b14's καί",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 324,
+"by": "R1",
+"now": 323
+},
+{
+"n": "1289b20",
+"a": {
+"n": "1289b20",
+"i": 381,
+"w": "In the next place",
+"rule": "R1",
+"why": "μετὰ δὲ ταῦτα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289b20",
+"i": 381,
+"w": "In the next place",
+"rule": "R1",
+"why": "μετὰ δὲ ταῦτα = In the next place",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 381,
+"by": "R1",
+"now": 381
+},
+{
+"n": "1289b25",
+"a": {
+"n": "1289b25",
+"i": 440,
+"w": "generally and of each",
+"rule": "R7",
+"why": "'both' is followed by 'of constitutions' = τῶν πολιτειῶν, the line before",
+"free": false,
+"objection": {
+"i": 437,
+"w": "both of constitutions generally",
+"why": "καὶ κοινῇ καὶ χωρὶς = both ... generally and ... separately; the line opens at 'both'"
+}
+},
+"b": {
+"n": "1289b25",
+"i": 440,
+"w": "generally and of each",
+"rule": "R7",
+"why": "καὶ = both, then τῶν πολιτειῶν of b24; κοινῇ = generally",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 440,
+"by": "R7",
+"now": 437
+},
+{
+"n": "1289b30",
+"a": {
+"n": "1289b30",
+"i": 31,
+"w": "in the multitude of",
+"rule": "R1",
+"why": "τοῦ πλήθους = the multitude",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289b30",
+"i": 31,
+"w": "in the multitude of",
+"rule": "R1",
+"why": "τοῦ πλήθους = in the multitude",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 31,
+"by": "R1",
+"now": 33
+},
+{
+"n": "1289b35",
+"a": {
+"n": "1289b35",
+"i": 81,
+"w": "property- for example in",
+"rule": "R2",
+"why": "τῆς οὐσίας = property",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289b35",
+"i": 81,
+"w": "property- for example in",
+"rule": "R1",
+"why": "τῆς οὐσίας = property; 'and' is b34's καί",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 81,
+"by": "R1",
+"now": 80
+},
+{
+"n": "1289b40",
+"a": {
+"n": "1289b40",
+"i": 142,
+"w": "the river Maeander and",
+"rule": "R1",
+"why": "Μαιάνδρῳ; 'on' is ἐπὶ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1289b40",
+"i": 142,
+"w": "the river Maeander and",
+"rule": "R1",
+"why": "Μαιάνδρῳ = the river Maeander; 'on' is b39's ἐπί",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 142,
+"by": "R1",
+"now": 143
+},
+{
+"n": "1290a1",
+"a": {
+"n": "1290a1",
+"i": 163,
+"w": "there are some other",
+"rule": "R3",
+"why": "151 + round(13/30 x 27)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a1",
+"i": 163,
+"w": "there are some other",
+"rule": "R3",
+"why": "13/30 of Besides ... aristocracy (151-177)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 163,
+"by": "R3",
+"now": 185
+},
+{
+"n": "1290a5",
+"a": {
+"n": "1290a5",
+"i": 191,
+"w": "the lesser and sometimes",
+"rule": "R2",
+"why": "ἐλάττω = the lesser; the later earlier words are fewer than the line's own",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a5",
+"i": 191,
+"w": "the lesser and sometimes",
+"rule": "R2",
+"why": "ἐλάττω = the lesser; only six earlier words follow, so neither R5 nor R7",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 191,
+"by": "R1",
+"now": 191
+},
+{
+"n": "1290a10",
+"a": {
+"n": "1290a10",
+"i": 256,
+"w": "for example the rich",
+"rule": "R1",
+"why": "κοινήν has no English of its own; λέγω δ' οἷον = for example",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a10",
+"i": 256,
+"w": "for example the rich",
+"rule": "R1",
+"why": "λέγω δ' οἷον = for example; κοινήν comes later as 'which includes both'",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 259,
+"by": "R4",
+"now": 256
+},
+{
+"n": "1290a15",
+"a": {
+"n": "1290a15",
+"i": 326,
+"w": "and that the rest",
+"rule": "R6",
+"why": "δ' ἄλλα = and that the rest; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a15",
+"i": 326,
+"w": "and that the rest",
+"rule": "R6",
+"why": "δ' ἄλλα = and that the rest; clause opens with this line",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 326,
+"by": "R1",
+"now": 328
+},
+{
+"n": "1290a20",
+"a": {
+"n": "1290a20",
+"i": 400,
+"w": "of musical modes there",
+"rule": "R1",
+"why": "περὶ τὰς ἁρμονίας = of musical modes",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a20",
+"i": 400,
+"w": "of musical modes there",
+"rule": "R1",
+"why": "περὶ τὰς ἁρμονίας = of musical modes; Similarly is a19's ὁμοίως",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 400,
+"by": "R1",
+"now": 400
+},
+{
+"n": "1290a25",
+"a": {
+"n": "1290a25",
+"i": 457,
+"w": "the one or two",
+"rule": "R1",
+"why": "ἢ μιᾶς = the one or",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a25",
+"i": 457,
+"w": "the one or two",
+"rule": "R1",
+"why": "ἢ μιᾶς = the one or",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 457,
+"by": "R1",
+"now": 457
+},
+{
+"n": "1290a30",
+"a": {
+"n": "1290a30",
+"i": 0,
+"w": "It must not be",
+"rule": "R1",
+"why": "Οὐ δεῖ δὲ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a30",
+"i": 0,
+"w": "It must not be",
+"rule": "R1",
+"why": "Οὐ δεῖ τιθέναι = It must not be assumed",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R1",
+"now": 9
+},
+{
+"n": "1290a35",
+"a": {
+"n": "1290a35",
+"i": 66,
+"w": "and do not allow",
+"rule": "R1",
+"why": "καὶ μὴ μεταδιδοῖεν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a35",
+"i": 66,
+"w": "and do not allow",
+"rule": "R1",
+"why": "καὶ μὴ μεταδιδοῖεν = and do not allow",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 66,
+"by": "R1",
+"now": 67
+},
+{
+"n": "1290a40",
+"a": {
+"n": "1290a40",
+"i": 125,
+"w": "the rich majority have",
+"rule": "R1",
+"why": "πλουσίοις = the rich",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290a40",
+"i": 125,
+"w": "the rich majority have",
+"rule": "R2",
+"why": "πλουσίοις = the rich; five words close the sentence, so no R5",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 126,
+"by": "R1",
+"now": 125
+},
+{
+"n": "1290b1",
+"a": {
+"n": "1290b1",
+"i": 141,
+"w": "democracy is the form",
+"rule": "R3",
+"why": "135 + round(4/26 x 41)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b1",
+"i": 141,
+"w": "democracy is the form",
+"rule": "R3",
+"why": "4/26 of Therefore ... few (135-175)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 141,
+"by": "R3",
+"now": 141
+},
+{
+"n": "1290b5",
+"a": {
+"n": "1290b5",
+"i": 189,
+"w": "is said to be",
+"rule": "R1",
+"why": "φασί, the third word, comes first in the English; 'as' is ὥσπερ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b5",
+"i": 189,
+"w": "is said to be",
+"rule": "R1",
+"why": "φασί = is said, before ἐν Αἰθιοπίᾳ; 'as' is b4's ὥσπερ",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 189,
+"by": "R1",
+"now": 189
+},
+{
+"n": "1290b10",
+"a": {
+"n": "1290b10",
+"i": 259,
+"w": "the freemen being few",
+"rule": "R1",
+"why": "ἐλεύθεροι ὀλίγοι ὄντες",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b10",
+"i": 259,
+"w": "the freemen being few",
+"rule": "R1",
+"why": "ἐλεύθεροι ὀλίγοι ὄντες = the freemen, being few",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 260,
+"by": "R1",
+"now": 257
+},
+{
+"n": "1290b15",
+"a": {
+"n": "1290b15",
+"i": 323,
+"w": "they exceed in number",
+"rule": "R1",
+"why": "κατὰ πλῆθος ὑπερέχειν; 'because' is διὰ τὸ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b15",
+"i": 323,
+"w": "they exceed in number",
+"rule": "R1",
+"why": "κατὰ πλῆθος ὑπερέχειν = they exceed in number; because = διὰ τό of b14",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 324,
+"by": "R1",
+"now": 324
+},
+{
+"n": "1290b20",
+"a": {
+"n": "1290b20",
+"i": 378,
+"w": "they being at the",
+"rule": "R1",
+"why": "ὀλίγοι ὄντες = they being ... few in number",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b20",
+"i": 378,
+"w": "they being at the",
+"rule": "R2",
+"why": "ὀλίγοι ὄντες = they being ... few",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 378,
+"by": "R6",
+"now": 378
+},
+{
+"n": "1290b25",
+"a": {
+"n": "1290b25",
+"i": 448,
+"w": "If we were going",
+"rule": "R1",
+"why": "ὥσπερ οὖν εἰ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b25",
+"i": 448,
+"w": "If we were going",
+"rule": "R1",
+"why": "ὥσπερ οὖν εἰ = If we were going",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 448,
+"by": "R1",
+"now": 448
+},
+{
+"n": "1290b30",
+"a": {
+"n": "1290b30",
+"i": 519,
+"w": "I mean different kinds",
+"rule": "R7",
+"why": "'differences' is followed by 'in them' = τούτων, the line before; then λέγω δ' οἷον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b30",
+"i": 516,
+"w": "differences in them- I",
+"rule": "R1",
+"why": "διαφοραί = differences; there may be = εἶεν of b29",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 3,
+"third": [
+"differ"
+],
+"rules": 519,
+"by": "R7",
+"now": 516
+},
+{
+"n": "1290b35",
+"a": {
+"n": "1290b35",
+"i": 562,
+"w": "all the combinations are",
+"rule": "R1",
+"why": "πάντες οἱ ... συνδυασμοί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b35",
+"i": 562,
+"w": "all the combinations are",
+"rule": "R1",
+"why": "πάντες οἱ ... συνδυασμοί = all the combinations; And when is b34",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 562,
+"by": "R1",
+"now": 532
+},
+{
+"n": "1290b40",
+"a": {
+"n": "1290b40",
+"i": 614,
+"w": "is the food-producing class",
+"rule": "R1",
+"why": "ἐστι τὸ περὶ τὴν τροφὴν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1290b40",
+"i": 614,
+"w": "is the food-producing class",
+"rule": "R1",
+"why": "ἐστι τὸ περὶ τὴν τροφήν = is the food-producing class; One is b39's ἕν",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 614,
+"by": "R1",
+"now": 583
+},
+{
+"n": "1291a1",
+"a": {
+"n": "1291a1",
+"i": 623,
+"w": "second the class of",
+"rule": "R3",
+"why": "612 + round(12/29 x 26)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291a1",
+"i": 623,
+"w": "second the class of",
+"rule": "R3",
+"why": "12/29 of One element ... exist (612-637)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 623,
+"by": "R3",
+"now": 622
+},
+{
+"n": "1291a5",
+"a": {
+"n": "1291a5",
+"i": 667,
+"w": "those who are engaged",
+"rule": "R1",
+"why": "τὸ περὶ τὰς πράσεις",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291a5",
+"i": 667,
+"w": "those who are engaged",
+"rule": "R1",
+"why": "τὸ περὶ τὰς πράσεις = those who are engaged in",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 667,
+"by": "R1",
+"now": 667
+},
+{
+"n": "1291a10",
+"a": {
+"n": "1291a10",
+"i": 738,
+"w": "The state is independent",
+"rule": "R1",
+"why": "αὐτάρκης γὰρ ἡ πόλις",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291a10",
+"i": 738,
+"w": "The state is independent",
+"rule": "R1",
+"why": "αὐτάρκης ἡ πόλις = The state is independent",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 738,
+"by": "R1",
+"now": 738
+},
+{
+"n": "1291a15",
+"a": {
+"n": "1291a15",
+"i": 805,
+"w": "a smith and again",
+"rule": "R7",
+"why": "'they' = τούτων is followed by 'are not enough, he adds', earlier; then χαλκέα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291a15",
+"i": 805,
+"w": "a smith and again",
+"rule": "R7",
+"why": "τούτων = they, then a14's 'are not enough, he adds'; χαλκέα = a smith",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 805,
+"by": "R7",
+"now": 805
+},
+{
+"n": "1291a20",
+"a": {
+"n": "1291a20",
+"i": 867,
+"w": "he does not admit",
+"rule": "R1",
+"why": "οὐ πρότερον ἀποδίδωσι; 'But' is δὲ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291a20",
+"i": 867,
+"w": "he does not admit",
+"rule": "R1",
+"why": "οὐ ... ἀποδίδωσι = he does not admit; But is a19's δέ",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 867,
+"by": "R1",
+"now": 867
+},
+{
+"n": "1291a25",
+"a": {
+"n": "1291a25",
+"i": 947,
+"w": "than the body so",
+"rule": "R7",
+"why": "'more truly' is followed by 'part of an animal', earlier; then ἢ σῶμα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291a25",
+"i": 947,
+"w": "than the body so",
+"rule": "R7",
+"why": "μᾶλλον = more truly, then a24's 'part of an animal'; ἢ σῶμα = than the body",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 947,
+"by": "R7",
+"now": 947
+},
+{
+"n": "1291a30",
+"a": {
+"n": "1291a30",
+"i": 1027,
+"w": "and husbandmen- is immaterial",
+"rule": "R4",
+"why": "'to the argument' comes after the rest of the line; 1001 + round(11/14 x 33)",
+"free": false,
+"objection": {
+"i": 1015,
+"w": "for it may often",
+"why": "the next Greek sentence is set inside this one; καὶ γὰρ ὁπλιτεύειν, the bulk of the line, starts here, and 1027 splits 'warriors and husbandmen'"
+}
+},
+"b": {
+"n": "1291a30",
+"i": 1027,
+"w": "and husbandmen- is immaterial",
+"rule": "R4",
+"why": "πρὸς τὸν λόγον = to the argument stands after the line's other English; 11/14 of Whether ... argument (1001-1033)",
+"free": false,
+"objection": {
+"i": 1015,
+"w": "for it may often",
+"why": "the fraction falls inside 'warriors and husbandmen'; καὶ γὰρ ὁπλιτεύειν, most of the line, begins at 'for it may often happen'"
+}
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 1027,
+"by": "R4",
+"now": 1031
+},
+{
+"n": "1291a35",
+"a": {
+"n": "1291a35",
+"i": 1088,
+"w": "and of officers for",
+"rule": "R1",
+"why": "καὶ τὸ περὶ τὰς ἀρχὰς",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291a35",
+"i": 1088,
+"w": "and of officers for",
+"rule": "R1",
+"why": "καὶ τὸ περὶ τὰς ἀρχάς = and of officers",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1088,
+"by": "R1",
+"now": 1087
+},
+{
+"n": "1291a40",
+"a": {
+"n": "1291a40",
+"i": 1129,
+"w": "between disputants we were",
+"rule": "R2",
+"why": "τοῖς ἀμφισβητοῦσιν = between disputants; the sentence stops there",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291a40",
+"i": 1129,
+"w": "between disputants we were",
+"rule": "R2",
+"why": "τοῖς ἀμφισβητοῦσιν = between disputants; five words close the sentence, and R7 stops at the semicolon",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1129,
+"by": "R1",
+"now": 1129
+},
+{
+"n": "1291b1",
+"a": {
+"n": "1291b1",
+"i": 1154,
+"w": "there must also be",
+"rule": "R3",
+"why": "1137 + round(12/20 x 28)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b1",
+"i": 1154,
+"w": "there must also be",
+"rule": "R3",
+"why": "12/20 of If presence ... statesmen (1137-1164)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1154,
+"by": "R3",
+"now": 1153
+},
+{
+"n": "1291b5",
+"a": {
+"n": "1291b5",
+"i": 1192,
+"w": "a judge And all",
+"rule": "R2",
+"why": "κρίνοντας = a judge",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b5",
+"i": 1192,
+"w": "a judge And all",
+"rule": "R2",
+"why": "κρίνοντας = a judge",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1192,
+"by": "R1",
+"now": 1192
+},
+{
+"n": "1291b10",
+"a": {
+"n": "1291b10",
+"i": 1257,
+"w": "many they appear to",
+"rule": "R1",
+"why": "πολλοὺς = many",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b10",
+"i": 1257,
+"w": "many they appear to",
+"rule": "R1",
+"why": "πολλούς = many; the poor are = τοὺς δέ of b9",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1257,
+"by": "R1",
+"now": 1257
+},
+{
+"n": "1291b15",
+"a": {
+"n": "1291b15",
+"i": 1304,
+"w": "causes the variety is",
+"rule": "R5",
+"why": "three closing words, 'I have already explained' pulled to the front; 1290 + round(9/12 x 19)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b15",
+"i": 1304,
+"w": "causes the variety is",
+"rule": "R5",
+"why": "three words close the sentence and ten earlier words follow 'I have already explained'; 9/12 of 1290-1308",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1307,
+"by": "R1",
+"now": 1304
+},
+{
+"n": "1291b20",
+"a": {
+"n": "1291b20",
+"i": 1358,
+"w": "who are employed in",
+"rule": "R6",
+"why": "διατρῖβον opens the clause, ὠνὴν καὶ πρᾶσιν follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b20",
+"i": 1358,
+"w": "who are employed in",
+"rule": "R6",
+"why": "ὠνὴν καὶ πρᾶσιν διατρῖβον = employed in buying and selling; back to the clause start",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1358,
+"by": "R6",
+"now": 1358
+},
+{
+"n": "1291b25",
+"a": {
+"n": "1291b25",
+"i": 1414,
+"w": "at Tenedos To the",
+"rule": "R2",
+"why": "ἐν Τενέδῳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b25",
+"i": 1414,
+"w": "at Tenedos To the",
+"rule": "R2",
+"why": "ἐν Τενέδῳ = at Tenedos",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1414,
+"by": "R1",
+"now": 1414
+},
+{
+"n": "1291b30",
+"a": {
+"n": "1291b30",
+"i": 1470,
+"w": "differences Of forms of",
+"rule": "R2",
+"why": "διαφοράν = differences",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b30",
+"i": 1470,
+"w": "differences Of forms of",
+"rule": "R2",
+"why": "διαφοράν = differences",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1470,
+"by": "R1",
+"now": 1470
+},
+{
+"n": "1291b35",
+"a": {
+"n": "1291b35",
+"i": 1523,
+"w": "as is thought by",
+"rule": "R1",
+"why": "καθάπερ ὑπολαμβάνουσί τινες; after the earlier words nothing of the line is left",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b35",
+"i": 1523,
+"w": "as is thought by",
+"rule": "R1",
+"why": "καθάπερ ὑπολαμβάνουσι = as is thought; b34's words follow, but after them only οὕτως is left, so no R7",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1528,
+"by": "R4",
+"now": 1523
+},
+{
+"n": "1291b40",
+"a": {
+"n": "1291b40",
+"i": 1596,
+"w": "but a low one",
+"rule": "R7",
+"why": "εἶναι = 'are' is followed by the property qualification, earlier; then βραχέων δὲ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1291b40",
+"i": 1596,
+"w": "but a low one",
+"rule": "R7",
+"why": "εἶναι = are elected, then b39's ἀπὸ τιμημάτων; βραχέων δέ = but a low one",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1592,
+"by": "R5",
+"now": 1596
+},
+{
+"n": "1292a1",
+"a": {
+"n": "1292a1",
+"i": 1623,
+"w": "Another kind is that",
+"rule": "R3",
+"why": "the line opens its sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a1",
+"i": 1623,
+"w": "Another kind is that",
+"rule": "R3",
+"why": "0/14, the sentence opens with the line",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1623,
+"by": "R3",
+"now": 1623
+},
+{
+"n": "1292a5",
+"a": {
+"n": "1292a5",
+"i": 1676,
+"w": "the same is that",
+"rule": "R1",
+"why": "εἶναι ταὐτά = the same; 'in other respects' is τἆλλα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a5",
+"i": 1676,
+"w": "the same is that",
+"rule": "R1",
+"why": "εἶναι ταὐτά = the same; in other respects = τἆλλα of a4",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1676,
+"by": "R1",
+"now": 1676
+},
+{
+"n": "1292a10",
+"a": {
+"n": "1292a10",
+"i": 1731,
+"w": "but where the laws",
+"rule": "R6",
+"why": "ὅπου δ' = but where; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a10",
+"i": 1731,
+"w": "but where the laws",
+"rule": "R1",
+"why": "ὅπου δ' οἱ νόμοι = but where the laws",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1731,
+"by": "R1",
+"now": 1731
+},
+{
+"n": "1292a15",
+"a": {
+"n": "1292a15",
+"i": 1794,
+"w": "is uncertain At all",
+"rule": "R2",
+"why": "ἄδηλον = is uncertain",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a15",
+"i": 1794,
+"w": "is uncertain At all",
+"rule": "R2",
+"why": "ἄδηλον = is uncertain",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1794,
+"by": "R1",
+"now": 1794
+},
+{
+"n": "1292a20",
+"a": {
+"n": "1292a20",
+"i": 1872,
+"w": "correspond to the edicts",
+"rule": "R1",
+"why": "ὥσπερ = correspond to",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a20",
+"i": 1872,
+"w": "correspond to the edicts",
+"rule": "R1",
+"why": "ὥσπερ ἐκεῖ τὰ ἐπιτάγματα = correspond to the edicts",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1872,
+"by": "R1",
+"now": 1872
+},
+{
+"n": "1292a25",
+"a": {
+"n": "1292a25",
+"i": 1924,
+"w": "by referring all things",
+"rule": "R7",
+"why": "οὗτοι = 'The demagogues' is followed by the decrees overriding the laws, earlier; then πάντα ἀνάγοντες",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a25",
+"i": 1924,
+"w": "by referring all things",
+"rule": "R7",
+"why": "οὗτοι = The demagogues, then a24's words to 'the laws'; πάντα ἀνάγοντες = by referring all things",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1924,
+"by": "R7",
+"now": 1924
+},
+{
+"n": "1292a30",
+"a": {
+"n": "1292a30",
+"i": 1993,
+"w": "the authority of every",
+"rule": "R2",
+"why": "πᾶσαι αἱ ἀρχαί = the authority of every office",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a30",
+"i": 1993,
+"w": "the authority of every",
+"rule": "R2",
+"why": "πᾶσαι αἱ ἀρχαί = the authority of every office",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1993,
+"by": "R1",
+"now": 1996
+},
+{
+"n": "1292a35",
+"a": {
+"n": "1292a35",
+"i": 2056,
+"w": "a real form of",
+"rule": "R1",
+"why": "μία τῶν πολιτειῶν = a real form of government",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a35",
+"i": 2056,
+"w": "a real form of",
+"rule": "R1",
+"why": "μία τῶν πολιτειῶν = a real form of government",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 2056,
+"by": "R1",
+"now": 2055
+},
+{
+"n": "1292a40",
+"a": {
+"n": "1292a40",
+"i": 12,
+"w": "for office is such",
+"rule": "R1",
+"why": "τὰς ἀρχὰς = for office",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292a40",
+"i": 12,
+"w": "for office is such",
+"rule": "R1",
+"why": "τὰς ἀρχὰς τηλικούτων = for office is such",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 12,
+"by": "R1",
+"now": 12
+},
+{
+"n": "1292b1",
+"a": {
+"n": "1292b1",
+"i": 43,
+"w": "when there is a",
+"rule": "R3",
+"why": "0 + round(27/59 x 94)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b1",
+"i": 43,
+"w": "when there is a",
+"rule": "R3",
+"why": "27/59 of Of oligarchies ... to an oligarchy (0-93)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 43,
+"by": "R3",
+"now": 42
+},
+{
+"n": "1292b5",
+"a": {
+"n": "1292b5",
+"i": 99,
+"w": "when the son succeeds",
+"rule": "R1",
+"why": "ὅταν παῖς",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b5",
+"i": 99,
+"w": "when the son succeeds",
+"rule": "R1",
+"why": "ὅταν παῖς = when the son",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 99,
+"by": "R1",
+"now": 98
+},
+{
+"n": "1292b10",
+"a": {
+"n": "1292b10",
+"i": 142,
+"w": "this sort of oligarchy",
+"rule": "R1",
+"why": "τὴν τοιαύτην ὀλιγαρχίαν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b10",
+"i": 142,
+"w": "this sort of oligarchy",
+"rule": "R1",
+"why": "τὴν τοιαύτην ὀλιγαρχίαν = this sort of oligarchy",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 142,
+"by": "R1",
+"now": 142
+},
+{
+"n": "1292b15",
+"a": {
+"n": "1292b15",
+"i": 198,
+"w": "and conversely in other",
+"rule": "R6",
+"why": "δὲ πάλιν = and conversely; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b15",
+"i": 198,
+"w": "and conversely in other",
+"rule": "R6",
+"why": "δὲ πάλιν παρ' ἄλλοις = and conversely in other states",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 198,
+"by": "R1",
+"now": 200
+},
+{
+"n": "1292b20",
+"a": {
+"n": "1292b20",
+"i": 246,
+"w": "The laws which existed",
+"rule": "R1",
+"why": "ὥσθ' οἱ μὲν νόμοι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b20",
+"i": 246,
+"w": "The laws which existed",
+"rule": "R1",
+"why": "οἱ μὲν νόμοι = The laws",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 246,
+"by": "R1",
+"now": 246
+},
+{
+"n": "1292b25",
+"a": {
+"n": "1292b25",
+"i": 39,
+"w": "or some only and",
+"rule": "R2",
+"why": "ἢ τὰ μὲν τὰ δὲ μή = or some only and not others",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b25",
+"i": 39,
+"w": "or some only and",
+"rule": "R1",
+"why": "ἢ τὰ μὲν τὰ δὲ μή = or some only and not others",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 39,
+"by": "R1",
+"now": 39
+},
+{
+"n": "1292b30",
+"a": {
+"n": "1292b30",
+"i": 106,
+"w": "they have acquired the",
+"rule": "R1",
+"why": "κτήσωνται = they have acquired; ὅταν 'when' is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b30",
+"i": 106,
+"w": "they have acquired the",
+"rule": "R1",
+"why": "κτήσωνται = they have acquired; 'when' is ὅταν of the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 106,
+"by": "R1",
+"now": 106
+},
+{
+"n": "1292b35",
+"a": {
+"n": "1292b35",
+"i": 180,
+"w": "the distinction which naturally",
+"rule": "R2",
+"why": "ἐχομένην διαίρεσιν = the distinction which comes next",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b35",
+"i": 180,
+"w": "the distinction which naturally",
+"rule": "R2",
+"why": "ἐχομένην διαίρεσιν = the distinction which comes next",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 183,
+"by": "R1",
+"now": 182
+},
+{
+"n": "1292b40",
+"a": {
+"n": "1292b40",
+"i": 255,
+"w": "share for the reason",
+"rule": "R1",
+"why": "μετέχειν = share; μὴ μέντοι is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1292b40",
+"i": 255,
+"w": "share, for the reason",
+"rule": "R1",
+"why": "μετέχειν = share; 'but do not' is the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 255,
+"by": "R7",
+"now": 251
+},
+{
+"n": "1293a1",
+"a": {
+"n": "1293a1",
+"i": 279,
+"w": "is that which comes",
+"rule": "R3",
+"why": "4/12 of words 274-288",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293a1",
+"i": 279,
+"w": "is that which comes",
+"rule": "R3",
+"why": "274 + 4/12 of 15 words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 279,
+"by": "R3",
+"now": 279
+},
+{
+"n": "1293a5",
+"a": {
+"n": "1293a5",
+"i": 329,
+"w": "receive pay and therefore",
+"rule": "R4",
+"why": "πολιτεύονται = share in the administration, after the rest of the line; 28/38 of 289-342",
+"free": false,
+"objection": {
+"i": 325,
+"w": "including the poor who",
+"why": "the fraction falls inside the next line's λαμβάνοντας μισθόν; the line's own English begins at καὶ τοὺς ἀπόρους"
+}
+},
+"b": {
+"n": "1293a5",
+"i": 329,
+"w": "receive pay, and therefore",
+"rule": "R4",
+"why": "πολιτεύονται = share in the administration, at the end; 289 + 28/38 of 54 words",
+"free": false,
+"objection": {
+"i": 325,
+"w": "including the poor who",
+"why": "'receive pay' is the next line; this line's English begins at καὶ τοὺς ἀπόρους = including the poor"
+}
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 329,
+"by": "R4",
+"now": 326
+},
+{
+"n": "1293a10",
+"a": {
+"n": "1293a10",
+"i": 387,
+"w": "the state is governed",
+"rule": "R1",
+"why": "πλῆθος κύριον τῆς πολιτείας: earliest is the state is governed; 'and so' = διό",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293a10",
+"i": 387,
+"w": "the state is governed",
+"rule": "R1",
+"why": "κύριον τῆς πολιτείας = the state is governed, earliest of the line's first words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 390,
+"by": "R1",
+"now": 394
+},
+{
+"n": "1293a15",
+"a": {
+"n": "1293a15",
+"i": 446,
+"w": "to any one who",
+"rule": "R1",
+"why": "τῷ κτωμένῳ = to any one who obtains the required amount; earlier words after it are not the majority",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293a15",
+"i": 446,
+"w": "to any one who",
+"rule": "R1",
+"why": "τῷ κτωμένῳ = to any one who obtains the required amount; earlier words after it are not the greater part",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 446,
+"by": "R1",
+"now": 446
+},
+{
+"n": "1293a20",
+"a": {
+"n": "1293a20",
+"i": 521,
+"w": "they must admit the",
+"rule": "R1",
+"why": "ἀνάγκη ἀξιοῦν = they must admit",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293a20",
+"i": 521,
+"w": "they must admit the",
+"rule": "R1",
+"why": "ἀνάγκη ἀξιοῦν = they must admit",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 521,
+"by": "R6",
+"now": 521
+},
+{
+"n": "1293a25",
+"a": {
+"n": "1293a25",
+"i": 594,
+"w": "not being as yet",
+"rule": "R1",
+"why": "διὰ τὸ μήπω ἰσχυροὶ εἶναι = not being as yet strong",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293a25",
+"i": 594,
+"w": "not being as yet",
+"rule": "R1",
+"why": "διὰ τὸ μήπω = not being as yet",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 594,
+"by": "R1",
+"now": 593
+},
+{
+"n": "1293a30",
+"a": {
+"n": "1293a30",
+"i": 661,
+"w": "When again the rulers",
+"rule": "R7",
+"why": "υἱεῖς = the son, but 'shall succeed the father' is the line before; new sentence is the line's own",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293a30",
+"i": 661,
+"w": "When, again, the rulers",
+"rule": "R7",
+"why": "υἱεῖς = the son, then 'shall succeed the father' is the line before; ὅταν δὲ begins after it",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 661,
+"by": "R7",
+"now": 655
+},
+{
+"n": "1293a35",
+"a": {
+"n": "1293a35",
+"i": 0,
+"w": "There are still two",
+"rule": "R1",
+"why": "ἔτι δ' εἰσὶ δύο",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293a35",
+"i": 0,
+"w": "There are still two",
+"rule": "R1",
+"why": "Ἔτι δ' εἰσὶ δύο = There are still two",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R1",
+"now": 5
+},
+{
+"n": "1293a40",
+"a": {
+"n": "1293a40",
+"i": 49,
+"w": "the generic name of",
+"rule": "R1",
+"why": "τὸ κοινὸν ὄνομα = the generic name",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293a40",
+"i": 49,
+"w": "the generic name of",
+"rule": "R1",
+"why": "τὸ κοινὸν ὄνομα = the generic name",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 49,
+"by": "R1",
+"now": 49
+},
+{
+"n": "1293b1",
+"a": {
+"n": "1293b1",
+"i": 83,
+"w": "about the state they",
+"rule": "R3",
+"why": "31/36 of words 41-89",
+"free": false,
+"objection": {
+"i": 78,
+"w": "like Plato in their",
+"why": "the line opens ὥσπερ Πλάτων, and the fraction falls inside ἐν ταῖς πολιτείαις"
+}
+},
+"b": {
+"n": "1293b1",
+"i": 83,
+"w": "about the state, they",
+"rule": "R3",
+"why": "41 + 31/36 of 49 words",
+"free": false,
+"objection": {
+"i": 78,
+"w": "like Plato, in their",
+"why": "ὥσπερ Πλάτων, the line's first words, = like Plato; the fraction falls inside 'books about the state'"
+}
+},
+"both": 78,
+"gap": 0,
+"third": [],
+"rules": 83,
+"by": "R3",
+"now": 90
+},
+{
+"n": "1293b5",
+"a": {
+"n": "1293b5",
+"i": 143,
+"w": "In the perfect state",
+"rule": "R5",
+"why": "two closing words pulled back to 'called aristocracy'; next clause ἐν μόνῃ = In the perfect state",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293b5",
+"i": 143,
+"w": "In the perfect state",
+"rule": "R5",
+"why": "two closing words, = called aristocracy, with over 20 earlier words after them; next clause ἐν μόνῃ",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 143,
+"by": "R5",
+"now": 143
+},
+{
+"n": "1293b10",
+"a": {
+"n": "1293b10",
+"i": 197,
+"w": "and in them magistrates",
+"rule": "R6",
+"why": "ὅπου γάρ = and in them; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293b10",
+"i": 198,
+"w": "in them magistrates are",
+"rule": "R1",
+"why": "ὅπου = in them",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 1,
+"third": [],
+"rules": 197,
+"by": "R1",
+"now": 197
+},
+{
+"n": "1293b15",
+"a": {
+"n": "1293b15",
+"i": 265,
+"w": "wealth virtue and numbers",
+"rule": "R1",
+"why": "πλοῦτον; 'to' = εἴς τε of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293b15",
+"i": 265,
+"w": "wealth, virtue, and numbers",
+"rule": "R1",
+"why": "πλοῦτον καὶ ἀρετὴν = wealth, virtue",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 265,
+"by": "R1",
+"now": 264
+},
+{
+"n": "1293b20",
+"a": {
+"n": "1293b20",
+"i": 321,
+"w": "and there is a",
+"rule": "R1",
+"why": "καὶ τρίτον = and there is a third form",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293b20",
+"i": 321,
+"w": "and there is a",
+"rule": "R1",
+"why": "καὶ τρίτον = and there is a third form",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 321,
+"by": "R1",
+"now": 321
+},
+{
+"n": "1293b25",
+"a": {
+"n": "1293b25",
+"i": 39,
+"w": "The truth is that",
+"rule": "R1",
+"why": "τὸ μὲν ἀληθές = The truth is",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293b25",
+"i": 39,
+"w": "The truth is, that",
+"rule": "R1",
+"why": "τὸ μὲν ἀληθὲς = The truth is",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 39,
+"by": "R1",
+"now": 39
+},
+{
+"n": "1293b30",
+"a": {
+"n": "1293b30",
+"i": 104,
+"w": "the very reverse of",
+"rule": "R5",
+"why": "four closing words, nine words of the line before still follow; 18/22 of 77-109",
+"free": false,
+"objection": {
+"i": 110,
+"w": "Having explained why I",
+"why": "the fraction falls inside the line before (πασῶν ἥκιστα πολιτείαν); the line's own new sentence begins here"
+}
+},
+"b": {
+"n": "1293b30",
+"i": 104,
+"w": "the very reverse of",
+"rule": "R5",
+"why": "four closing words, = inquiring into constitutions, with 9 earlier words after them; 77 + 18/22 of 33 words",
+"free": false,
+"objection": {
+"i": 110,
+"w": "Having explained why I",
+"why": "'the very reverse of a constitution' is the line before; δι' ἣν αἰτίαν τέτακται, most of this line, = Having explained why"
+}
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 104,
+"by": "R5",
+"now": 93
+},
+{
+"n": "1293b35",
+"a": {
+"n": "1293b35",
+"i": 156,
+"w": "but the term is",
+"rule": "R6",
+"why": "δὲ καλεῖν = but the term is applied; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293b35",
+"i": 156,
+"w": "but the term is",
+"rule": "R6",
+"why": "δὲ καλεῖν = but the term is applied; clause opens with this line's words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 159,
+"by": "R1",
+"now": 161
+},
+{
+"n": "1293b40",
+"a": {
+"n": "1293b40",
+"i": 210,
+"w": "they are called noblemen",
+"rule": "R2",
+"why": "τούτους προσαγορεύουσιν = they are called; only three earlier words follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1293b40",
+"i": 210,
+"w": "they are called noblemen",
+"rule": "R2",
+"why": "τούτους προσαγορεύουσιν = they are called; only three earlier words follow",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 210,
+"by": "R1",
+"now": 210
+},
+{
+"n": "1294a1",
+"a": {
+"n": "1294a1",
+"i": 245,
+"w": "appears to be an",
+"rule": "R3",
+"why": "1/20 of words 243-283",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a1",
+"i": 245,
+"w": "appears to be an",
+"rule": "R3",
+"why": "243 + 1/20 of 41 words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 245,
+"by": "R3",
+"now": 244
+},
+{
+"n": "1294a5",
+"a": {
+"n": "1294a5",
+"i": 310,
+"w": "is the actual obedience",
+"rule": "R1",
+"why": "ὑποληπτέον εἶναι τὸ πείθεσθαι = is the actual obedience; 'one' = μίαν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a5",
+"i": 310,
+"w": "is the actual obedience",
+"rule": "R1",
+"why": "εἶναι τὸ πείθεσθαι = is the actual obedience; 'one' is μίαν of the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 310,
+"by": "R1",
+"now": 310
+},
+{
+"n": "1294a10",
+"a": {
+"n": "1294a10",
+"i": 363,
+"w": "The distribution of offices",
+"rule": "R1",
+"why": "τιμὰς νενεμῆσθαι = The distribution of offices; earlier words after it are not the majority",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a10",
+"i": 363,
+"w": "The distribution of offices",
+"rule": "R1",
+"why": "τιμὰς νενεμῆσθαι = The distribution of offices",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 363,
+"by": "R6",
+"now": 363
+},
+{
+"n": "1294a15",
+"a": {
+"n": "1294a15",
+"i": 424,
+"w": "Now in most states",
+"rule": "R6",
+"why": "ἐν μὲν οὖν ταῖς πλείσταις; Now = οὖν, sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a15",
+"i": 424,
+"w": "Now in most states",
+"rule": "R6",
+"why": "ἐν μὲν οὖν ταῖς πλείσταις = Now in most; sentence start",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 424,
+"by": "R1",
+"now": 424
+},
+{
+"n": "1294a20",
+"a": {
+"n": "1294a20",
+"i": 476,
+"w": "in the government freedom",
+"rule": "R1",
+"why": "τῆς πολιτείας = in the government",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a20",
+"i": 476,
+"w": "in the government, freedom",
+"rule": "R1",
+"why": "τῆς πολιτείας = in the government; 'equal share' is ἰσότητος",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 476,
+"by": "R1",
+"now": 476
+},
+{
+"n": "1294a25",
+"a": {
+"n": "1294a25",
+"i": 566,
+"w": "Thus far I have",
+"rule": "R7",
+"why": "ἀληθινὴν καὶ πρώτην = the true and ideal, then 'has a right to this name' is earlier; new sentence is the line's own",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a25",
+"i": 566,
+"w": "Thus far I have",
+"rule": "R7",
+"why": "ἀληθινὴν καὶ πρώτην = the true and ideal, then six words of the earlier lines; ὅτι μὲν οὖν begins after them",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 566,
+"by": "R7",
+"now": 556
+},
+{
+"n": "1294a30",
+"a": {
+"n": "1294a30",
+"i": 5,
+"w": "how by the side",
+"rule": "R1",
+"why": "τίνα τρόπον = how; 'Next we have to consider' = λέγωμεν ἐφεξῆς, two lines on",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a30",
+"i": 5,
+"w": "how by the side",
+"rule": "R1",
+"why": "Τίνα τρόπον = how; 'Next we have to consider' is λέγωμεν ἐφεξῆς, two lines on",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 5,
+"by": "R1",
+"now": 5
+},
+{
+"n": "1294a35",
+"a": {
+"n": "1294a35",
+"i": 50,
+"w": "taking a portion from",
+"rule": "R1",
+"why": "σύμβολον λαμβάνοντας = taking a portion, before 'like the parts of an indenture'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a35",
+"i": 50,
+"w": "taking a portion from",
+"rule": "R1",
+"why": "λαμβάνοντας = taking a portion, earliest of the first three words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 59,
+"by": "R1",
+"now": 59
+},
+{
+"n": "1294a40",
+"a": {
+"n": "1294a40",
+"i": 124,
+"w": "they give pay to",
+"rule": "R1",
+"why": "τοῖς μὲν ἀπόροις μισθόν = they give pay to the poor",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294a40",
+"i": 124,
+"w": "they give pay to",
+"rule": "R1",
+"why": "τοῖς ἀπόροις μισθόν = they give pay to the poor",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 126,
+"by": "R1",
+"now": 124
+},
+{
+"n": "1294b1",
+"a": {
+"n": "1294b1",
+"i": 155,
+"w": "of a constitutional government",
+"rule": "R3",
+"why": "9/14 of words 136-165",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b1",
+"i": 155,
+"w": "of a constitutional government",
+"rule": "R3",
+"why": "136 + 9/14 of 30 words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 155,
+"by": "R3",
+"now": 154
+},
+{
+"n": "1294b5",
+"a": {
+"n": "1294b5",
+"i": 207,
+"w": "here neither of these",
+"rule": "R6",
+"why": "δέ γε οὐδέτερον = here neither; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b5",
+"i": 207,
+"w": "here neither of these",
+"rule": "R6",
+"why": "δέ γε οὐδέτερον = here neither; clause start",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 207,
+"by": "R6",
+"now": 207
+},
+{
+"n": "1294b10",
+"a": {
+"n": "1294b10",
+"i": 264,
+"w": "property qualification oligarchical when",
+"rule": "R2",
+"why": "τιμήματος = property qualification",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b10",
+"i": 264,
+"w": "property qualification, oligarchical when",
+"rule": "R2",
+"why": "τιμήματος = property qualification; 'no' is the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 265,
+"by": "R1",
+"now": 264
+},
+{
+"n": "1294b15",
+"a": {
+"n": "1294b15",
+"i": 313,
+"w": "when the same state",
+"rule": "R1",
+"why": "ὅρος has no English; ὅταν = when",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b15",
+"i": 313,
+"w": "when the same state",
+"rule": "R1",
+"why": "ὅρος has no word of its own; ὅταν = when",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 313,
+"by": "R7",
+"now": 313
+},
+{
+"n": "1294b20",
+"a": {
+"n": "1294b20",
+"i": 360,
+"w": "described as a democracy",
+"rule": "R1",
+"why": "λέγειν ὡς = described as; 'often' = πολλοί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b20",
+"i": 358,
+"w": "is often described as",
+"rule": "R6",
+"why": "ἐγχειροῦσι λέγειν = is described; clause start",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 2,
+"third": [],
+"rules": 358,
+"by": "R1",
+"now": 358
+},
+{
+"n": "1294b25",
+"a": {
+"n": "1294b25",
+"i": 425,
+"w": "period of life and",
+"rule": "R2",
+"why": "ἡλικίας = period of life",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b25",
+"i": 425,
+"w": "period of life, and",
+"rule": "R1",
+"why": "ἡλικίας = period of life; 'the following' is the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 426,
+"by": "R1",
+"now": 425
+},
+{
+"n": "1294b30",
+"a": {
+"n": "1294b30",
+"i": 490,
+"w": "and in the other",
+"rule": "R7",
+"why": "αἱρεῖσθαι τὸν δῆμον = the people elect, then 'one of the two greatest offices of state' is the line before; τῆς δὲ μετέχειν follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b30",
+"i": 490,
+"w": "and in the other",
+"rule": "R7",
+"why": "αἱρεῖσθαι τὸν δῆμον = the people elect, then nine words of the line before; τῆς δὲ μετέχειν begins after them",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 490,
+"by": "R7",
+"now": 478
+},
+{
+"n": "1294b35",
+"a": {
+"n": "1294b35",
+"i": 560,
+"w": "a well attempered polity",
+"rule": "R1",
+"why": "τῇ πολιτείᾳ τῇ μεμειγμένῃ καλῶς; 'In' = ἐν of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b35",
+"i": 559,
+"w": "In a well attempered",
+"rule": "R1",
+"why": "τῇ πολιτείᾳ τῇ μεμειγμένῃ καλῶς = a well attempered polity, with its preposition",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 1,
+"third": [],
+"rules": 559,
+"by": "R1",
+"now": 559
+},
+{
+"n": "1294b40",
+"a": {
+"n": "1294b40",
+"i": 625,
+"w": "Enough of the manner",
+"rule": "R5",
+"why": "one closing word, ὅλως, pulled back into 'all classes'; next sentence begins here",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1294b40",
+"i": 625,
+"w": "Enough of the manner",
+"rule": "R5",
+"why": "one closing word, ὅλως, = general/all, with 8 or more earlier words after it; next clause τίνα τρόπον",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 627,
+"by": "R5",
+"now": 625
+},
+{
+"n": "1295a1",
+"a": {
+"n": "1295a1",
+"i": 0,
+"w": "Of the nature of",
+"rule": "R3",
+"why": "0/28; περὶ δὲ τυραννίδος",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295a1",
+"i": 0,
+"w": "Of the nature of",
+"rule": "R3",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R3",
+"now": 0
+},
+{
+"n": "1295a5",
+"a": {
+"n": "1295a5",
+"i": 58,
+"w": "according to the most",
+"rule": "R1",
+"why": "ἐν οἷς has no English; τῆς μάλιστα λεγομένης = according to the most usual meaning",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295a5",
+"i": 58,
+"w": "according to the most",
+"rule": "R1",
+"why": "ἐν οἷς has no English; περὶ τῆς μάλιστα λεγομένης = according to the most usual meaning",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 57,
+"by": "R4",
+"now": 58
+},
+{
+"n": "1295a10",
+"a": {
+"n": "1295a10",
+"i": 113,
+"w": "pass into royalty Among",
+"rule": "R4",
+"why": "πρὸς τὴν βασιλείαν = into royalty, after 'both according to law'; 19/86 of 92-187",
+"free": false,
+"objection": {
+"i": 104,
+"w": "which are both according",
+"why": "κατὰ νόμον εἶναι ἀμφοτέρας is most of the line and stands here; the fraction skips it"
+}
+},
+"b": {
+"n": "1295a10",
+"i": 113,
+"w": "pass into royalty. Among",
+"rule": "R4",
+"why": "πρὸς τὴν βασιλείαν = into royalty, after 'which are both according to law'; 92 + 19/86 of 96 words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 113,
+"by": "R4",
+"now": 104
+},
+{
+"n": "1295a15",
+"a": {
+"n": "1295a15",
+"i": 148,
+"w": "differences And they are",
+"rule": "R2",
+"why": "διαφοράς = differences",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295a15",
+"i": 148,
+"w": "differences. And they are",
+"rule": "R2",
+"why": "διαφοράς = differences; 'certain' is τινας of the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 148,
+"by": "R1",
+"now": 148
+},
+{
+"n": "1295a20",
+"a": {
+"n": "1295a20",
+"i": 220,
+"w": "which is responsible to",
+"rule": "R1",
+"why": "ἥτις ἀνυπεύθυνος = which is responsible to no one",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295a20",
+"i": 220,
+"w": "which is responsible to",
+"rule": "R1",
+"why": "ἥτις ἀνυπεύθυνος = which is responsible to no one",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 220,
+"by": "R1",
+"now": 220
+},
+{
+"n": "1295a25",
+"a": {
+"n": "1295a25",
+"i": 5,
+"w": "what is the best",
+"rule": "R1",
+"why": "τίς δ' ἀρίστη πολιτεία; 'We have now to inquire' has no Greek",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295a25",
+"i": 0,
+"w": "We have now to",
+"rule": "R6",
+"why": "Τίς δ' ἀρίστη = what is the best; the opening words only bring in the question and render no other line",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 5,
+"third": [
+"differ"
+],
+"rules": 0,
+"by": "R6",
+"now": 1
+},
+{
+"n": "1295a30",
+"a": {
+"n": "1295a30",
+"i": 60,
+"w": "the majority are able",
+"rule": "R1",
+"why": "πλείστοις κοινωνῆσαι δυνατόν = the majority are able to share",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295a30",
+"i": 60,
+"w": "the majority are able",
+"rule": "R1",
+"why": "πλείστοις κοινωνῆσαι δυνατὸν = the majority are able to share",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 61,
+"by": "R1",
+"now": 60
+},
+{
+"n": "1295a35",
+"a": {
+"n": "1295a35",
+"i": 129,
+"w": "all these forms rests",
+"rule": "R1",
+"why": "ἁπάντων τούτων = all these forms",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295a35",
+"i": 129,
+"w": "all these forms rests",
+"rule": "R1",
+"why": "ἁπάντων τούτων = all these forms; 'respecting' is περὶ of the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 129,
+"by": "R1",
+"now": 129
+},
+{
+"n": "1295a40",
+"a": {
+"n": "1295a40",
+"i": 190,
+"w": "of virtue and vice",
+"rule": "R1",
+"why": "πόλεως ἀρετῆς καὶ κακίας: earliest is of virtue and vice",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295a40",
+"i": 190,
+"w": "of virtue and vice",
+"rule": "R1",
+"why": "ἀρετῆς = of virtue, earliest of the first words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 190,
+"by": "R1",
+"now": 137
+},
+{
+"n": "1295b1",
+"a": {
+"n": "1295b1",
+"i": 206,
+"w": "a figure the life",
+"rule": "R3",
+"why": "3/7 of words 201-212",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295b1",
+"i": 206,
+"w": "a figure the life",
+"rule": "R3",
+"why": "201 + 3/7 of 12 words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 206,
+"by": "R3",
+"now": 204
+},
+{
+"n": "1295b5",
+"a": {
+"n": "1295b5",
+"i": 252,
+"w": "to possess the gifts",
+"rule": "R1",
+"why": "εὐτυχημάτων ἡ κτῆσις = to possess the gifts of fortune",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295b5",
+"i": 252,
+"w": "to possess the gifts",
+"rule": "R1",
+"why": "εὐτυχημάτων ἡ κτῆσις = to possess the gifts of fortune",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 252,
+"by": "R1",
+"now": 254
+},
+{
+"n": "1295b10",
+"a": {
+"n": "1295b10",
+"i": 320,
+"w": "the others into rogues",
+"rule": "R1",
+"why": "μᾶλλον has no English; οἱ δὲ κακοῦργοι = the others into rogues",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295b10",
+"i": 320,
+"w": "the others into rogues",
+"rule": "R1",
+"why": "μᾶλλον has no English; οἱ δὲ κακοῦργοι = the others into rogues",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 320,
+"by": "R1",
+"now": 320
+},
+{
+"n": "1295b15",
+"a": {
+"n": "1295b15",
+"i": 383,
+"w": "and the like are",
+"rule": "R1",
+"why": "καὶ τῶν ἄλλων τῶν τοιούτων = and the like",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295b15",
+"i": 383,
+"w": "and the like, are",
+"rule": "R1",
+"why": "καὶ τῶν ἄλλων τῶν τοιούτων = and the like",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 383,
+"by": "R1",
+"now": 383
+},
+{
+"n": "1295b20",
+"a": {
+"n": "1295b20",
+"i": 452,
+"w": "rule despotically the other",
+"rule": "R4",
+"why": "δουλικὴν ἀρχήν = like slaves, last, as the English reverses the two halves; 8/20 of 442-466",
+"free": false,
+"objection": {
+"i": 444,
+"w": "the one class cannot",
+"why": "οἱ δ' ἄρχεσθαι οὐδεμίαν ἀρχήν, most of the line, stands here; the fraction falls in the next line's δεσποτικὴν ἀρχήν"
+}
+},
+"b": {
+"n": "1295b20",
+"i": 452,
+"w": "rule despotically; the other",
+"rule": "R4",
+"why": "δουλικὴν ἀρχήν = like slaves, at the end, the halves being exchanged; 442 + 8/20 of 25 words",
+"free": false,
+"objection": {
+"i": 444,
+"w": "the one class cannot",
+"why": "οἱ δ' ἄρχεσθαι μὲν οὐδεμίαν, most of this line, = the one class cannot obey; the fraction falls inside 'can only rule despotically'"
+}
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 452,
+"by": "R4",
+"now": 450
+},
+{
+"n": "1295b25",
+"a": {
+"n": "1295b25",
+"i": 516,
+"w": "rather not even share",
+"rule": "R5",
+"why": "three closing words, eight words of the line before still follow 'when men are at enmity'; 4/7 of 506-522",
+"free": false,
+"objection": {
+"i": 506,
+"w": "when men are at",
+"why": "τοῖς ἐχθροῖς = when men are at enmity with one another; the fraction falls inside οὐδὲ βούλονται of the line before"
+}
+},
+"b": {
+"n": "1295b25",
+"i": 506,
+"w": "when men are at",
+"rule": "R2",
+"why": "τοῖς ἐχθροῖς = when men are at enmity; R5 just misses, since 'share the same' is κοινωνεῖν",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 10,
+"third": [
+"differ",
+"objection"
+],
+"rules": 516,
+"by": "R5",
+"now": 519
+},
+{
+"n": "1295b30",
+"a": {
+"n": "1295b30",
+"i": 588,
+"w": "for they do not",
+"rule": "R6",
+"why": "γὰρ αὐτοί = for they; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295b30",
+"i": 588,
+"w": "for they do not",
+"rule": "R6",
+"why": "γὰρ αὐτοὶ = for they; clause start",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 588,
+"by": "R1",
+"now": 589
+},
+{
+"n": "1295b35",
+"a": {
+"n": "1295b35",
+"i": 658,
+"w": "that the best political",
+"rule": "R1",
+"why": "ὅτι = that; 'it is manifest' = δῆλον of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295b35",
+"i": 658,
+"w": "that the best political",
+"rule": "R1",
+"why": "ὅτι = that; 'it is manifest' is δῆλον of the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 658,
+"by": "R1",
+"now": 654
+},
+{
+"n": "1295b40",
+"a": {
+"n": "1295b40",
+"i": 728,
+"w": "of a state in",
+"rule": "R7",
+"why": "μεγίστη = Great, then 'then is the good fortune' is the line before; τοὺς πολιτευομένους follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1295b40",
+"i": 728,
+"w": "of a state in",
+"rule": "R7",
+"why": "μεγίστη = Great, then διόπερ εὐτυχία of the line before; τοὺς πολιτευομένους = of a state in which the citizens",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 728,
+"by": "R7",
+"now": 722
+},
+{
+"n": "1296a1",
+"a": {
+"n": "1296a1",
+"i": 736,
+"w": "a moderate and sufficient",
+"rule": "R3",
+"why": "10/33 of words 722-768",
+"free": false,
+"objection": {
+"i": 741,
+"w": "for where some possess",
+"why": "ὡς ὅπου οἱ μὲν πολλά opens the line; the fraction falls in the line before"
+}
+},
+"b": {
+"n": "1296a1",
+"i": 736,
+"w": "a moderate and sufficient",
+"rule": "R3",
+"why": "722 + 10/33 of 47 words",
+"free": false,
+"objection": {
+"i": 741,
+"w": "for where some possess",
+"why": "ὡς ὅπου οἱ μὲν = for where some; 'moderate and sufficient property' is the line before"
+}
+},
+"both": 741,
+"gap": 0,
+"third": [],
+"rules": 736,
+"by": "R3",
+"now": 741
+},
+{
+"n": "1296a5",
+"a": {
+"n": "1296a5",
+"i": 781,
+"w": "but it is not",
+"rule": "R6",
+"why": "τῶν μέσων = the middle constitutions; the clause before it is mostly πολὺ ἧττον = it is not so likely",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296a5",
+"i": 781,
+"w": "but it is not",
+"rule": "R6",
+"why": "τῶν μέσων = the middle constitutions; the clause before it is mostly πολὺ ἧττον, not so likely",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 790,
+"by": "R1",
+"now": 791
+},
+{
+"n": "1296a10",
+"a": {
+"n": "1296a10",
+"i": 860,
+"w": "because in them the",
+"rule": "R7",
+"why": "διὰ τὴν αὐτὴν αἰτίαν = For a similar reason, then ten words of the line before; ὅτι πολὺ τὸ μέσον follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296a10",
+"i": 860,
+"w": "because in them the",
+"rule": "R7",
+"why": "διὰ τὴν αὐτὴν αἰτίαν = For a similar reason, then ten words of the line before; ὅτι πολὺ τὸ μέσον begins after them",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 860,
+"by": "R7",
+"now": 846
+},
+{
+"n": "1296a15",
+"a": {
+"n": "1296a15",
+"i": 915,
+"w": "and has a greater",
+"rule": "R7",
+"why": "εἰσι = is, then 'more numerous' is the line before; καὶ μᾶλλον μετέχουσι follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296a15",
+"i": 915,
+"w": "and has a greater",
+"rule": "R7",
+"why": "εἰσι = is, then 'more numerous' is πλείους of the line before; καὶ μᾶλλον μετέχουσι follows",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 915,
+"by": "R7",
+"now": 915
+},
+{
+"n": "1296a20",
+"a": {
+"n": "1296a20",
+"i": 970,
+"w": "as his own verses",
+"rule": "R1",
+"why": "δηλοῖ δ' ἐκ τῆς ποιήσεως",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296a20",
+"i": 970,
+"w": "as his own verses",
+"rule": "R1",
+"why": "δηλοῖ δ' ἐκ τῆς ποιήσεως = as his own verses testify",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 970,
+"by": "R1",
+"now": 970
+},
+{
+"n": "1296a25",
+"a": {
+"n": "1296a25",
+"i": 1019,
+"w": "whether the rich or",
+"rule": "R1",
+"why": "εἴθ' οἱ τὰς οὐσίας ἔχοντες = whether the rich",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296a25",
+"i": 1019,
+"w": "whether the rich or",
+"rule": "R1",
+"why": "εἴθ' οἱ τὰς οὐσίας ἔχοντες = whether the rich",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1019,
+"by": "R1",
+"now": 1019
+},
+{
+"n": "1296a30",
+"a": {
+"n": "1296a30",
+"i": 1066,
+"w": "a just or popular",
+"rule": "R1",
+"why": "κοινὴν πολιτείαν οὐδ' ἴσην; 'establishing' = καθιστᾶσι of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296a30",
+"i": 1066,
+"w": "a just or popular",
+"rule": "R1",
+"why": "κοινὴν πολιτείαν οὐδ' ἴσην = a just or popular government",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1066,
+"by": "R1",
+"now": 1066
+},
+{
+"n": "1296a35",
+"a": {
+"n": "1296a35",
+"i": 1120,
+"w": "and the other oligarchies",
+"rule": "R7",
+"why": "καθίστασαν = established, then 'in states, the one, democracies' is the line before; οἱ δ' ὀλιγαρχίας follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296a35",
+"i": 1120,
+"w": "and the other, oligarchies",
+"rule": "R7",
+"why": "καθίστασαν = established, then five words of the line before; οἱ δ' ὀλιγαρχίας begins after them",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1120,
+"by": "R7",
+"now": 1114
+},
+{
+"n": "1296a40",
+"a": {
+"n": "1296a40",
+"i": 1167,
+"w": "to give this middle",
+"rule": "R1",
+"why": "ἀποδοῦναι τὴν τάξιν = to give this constitution",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296a40",
+"i": 1167,
+"w": "to give this middle",
+"rule": "R1",
+"why": "ἀποδοῦναι τὴν τάξιν = to give this constitution",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1167,
+"by": "R1",
+"now": 1168
+},
+{
+"n": "1296b1",
+"a": {
+"n": "1296b1",
+"i": 1187,
+"w": "even to care about",
+"rule": "R3",
+"why": "22/34 of words 1155-1204",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296b1",
+"i": 1187,
+"w": "even to care about",
+"rule": "R3",
+"why": "1155 + 22/34 of 50 words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1187,
+"by": "R3",
+"now": 1176
+},
+{
+"n": "1296b5",
+"a": {
+"n": "1296b5",
+"i": 1239,
+"w": "it is not difficult",
+"rule": "R7",
+"why": "εἶναι = there are, then 'many kinds of democracy and many of oligarchy' is the line before",
+"free": false,
+"objection": {
+"i": 1245,
+"w": "which has the first",
+"why": "'it is not difficult to see' is two lines on (1296b7); ποίαν πρώτην begins here"
+}
+},
+"b": {
+"n": "1296b5",
+"i": 1239,
+"w": "it is not difficult",
+"rule": "R7",
+"why": "εἶναι = there are, then eight words of the line before; the number goes after them",
+"free": false,
+"objection": {
+"i": 1245,
+"w": "which has the first",
+"why": "'it is not difficult to see' is οὐ χαλεπὸν ἰδεῖν, two lines on; ποίαν πρώτην = which has the first"
+}
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 1239,
+"by": "R7",
+"now": 1245
+},
+{
+"n": "1296b10",
+"a": {
+"n": "1296b10",
+"i": 1305,
+"w": "'relatively to given conditions",
+"rule": "R1",
+"why": "τὸ πρὸς ὑπόθεσιν = 'relatively to given conditions'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296b10",
+"i": 1305,
+"w": "'relatively to given conditions",
+"rule": "R1",
+"why": "τὸ πρὸς ὑπόθεσιν = 'relatively to given conditions'; 'I say' is the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1305,
+"by": "R1",
+"now": 1305
+},
+{
+"n": "1296b15",
+"a": {
+"n": "1296b15",
+"i": 25,
+"w": "as a general principle",
+"rule": "R2",
+"why": "πασῶν καθόλου ταὐτόν = as a general principle common to all",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296b15",
+"i": 25,
+"w": "as a general principle",
+"rule": "R2",
+"why": "καθόλου = as a general principle, earliest of the first words",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 25,
+"by": "R1",
+"now": 25
+},
+{
+"n": "1296b20",
+"a": {
+"n": "1296b20",
+"i": 82,
+"w": "exist in one of",
+"rule": "R1",
+"why": "ὑπάρχειν ἑτέρῳ μέρει = exist in one of the classes",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296b20",
+"i": 82,
+"w": "exist in one of",
+"rule": "R1",
+"why": "ὑπάρχειν ἑτέρῳ = exist in one; 'may' is ἐνδέχεται",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 82,
+"by": "R1",
+"now": 82
+},
+{
+"n": "1296b25",
+"a": {
+"n": "1296b25",
+"i": 143,
+"w": "the number of the",
+"rule": "R1",
+"why": "ὑπερέχει τὸ τῶν ἀπόρων πλῆθος = the number of the poor is more; 'Where' = ὅπου of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296b25",
+"i": 143,
+"w": "the number of the",
+"rule": "R1",
+"why": "τὸ τῶν ἀπόρων πλῆθος = the number of the poor; 'Where' is the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 143,
+"by": "R1",
+"now": 143
+},
+{
+"n": "1296b30",
+"a": {
+"n": "1296b30",
+"i": 200,
+"w": "the last and so",
+"rule": "R1",
+"why": "τὴν τελευταίαν = the last",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296b30",
+"i": 200,
+"w": "the last; and so",
+"rule": "R1",
+"why": "τὴν τελευταίαν = the last",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 200,
+"by": "R1",
+"now": 200
+},
+{
+"n": "1296b35",
+"a": {
+"n": "1296b35",
+"i": 242,
+"w": "The legislator should always",
+"rule": "R1",
+"why": "ἀεὶ τὸν νομοθέτην = The legislator ... always",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1296b35",
+"i": 242,
+"w": "The legislator should always",
+"rule": "R1",
+"why": "ἀεὶ τὸν νομοθέτην = The legislator always",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 242,
+"by": "R1",
+"now": 242
+},
+{
+"n": "1296b40",
+"a": {
+"n": "1296b40",
+"i": 301,
+"w": "of the others and",
+"rule": "R5",
+"why": "three closing words pulled back to 'the government ever be stable', eleven earlier words follow; 17/20 of 285-303",
+"free": false,
+"objection": {
+"i": 304,
+"w": "and in that case",
+"why": "the fraction falls inside συναμφοτέρων τῶν ἄκρων of the line before; the line's own next sentence begins here"
+}
+},
+"b": {
+"n": "1296b40",
+"i": 301,
+"w": "of the others, and",
+"rule": "R5",
+"why": "three closing words, = the government be stable, with 11 earlier words after them; 285 + 17/20 of 19 words",
+"free": false,
+"objection": {
+"i": 304,
+"w": "and in that case",
+"why": "'both of the others' is the line before; οὐθὲν γὰρ φοβερὸν begins at 'and in that case there will be no fear'"
+}
+},
+"both": null,
+"gap": 0,
+"third": [
+"objection",
+"script elsewhere"
+],
+"rules": 304,
+"by": "R7",
+"now": 288
+},
+{
+"n": "1297a1",
+"a": {
+"n": "1297a1",
+"i": 311,
+"w": "no fear that the",
+"rule": "R3",
+"why": "4/12 of words 304-323",
+"free": false,
+"objection": {
+"i": 314,
+"w": "the rich will unite",
+"why": "οὐθὲν φοβερὸν μή is the line before; συμφωνήσωσιν οἱ πλούσιοι begins here"
+}
+},
+"b": {
+"n": "1297a1",
+"i": 311,
+"w": "no fear that the",
+"rule": "R3",
+"why": "304 + 4/12 of 20 words",
+"free": false,
+"objection": {
+"i": 314,
+"w": "the rich will unite",
+"why": "'no fear that' is οὐθὲν φοβερὸν μή of the line before; συμφωνήσωσιν οἱ πλούσιοι = the rich will unite"
+}
+},
+"both": 314,
+"gap": 0,
+"third": [],
+"rules": 310,
+"by": "R3",
+"now": 324
+},
+{
+"n": "1297a5",
+"a": {
+"n": "1297a5",
+"i": 372,
+"w": "one another The arbiter",
+"rule": "R2",
+"why": "τὴν πρὸς ἀλλήλους = one another",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297a5",
+"i": 372,
+"w": "one another. The arbiter",
+"rule": "R2",
+"why": "τὴν πρὸς ἀλλήλους = one another",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 372,
+"by": "R1",
+"now": 372
+},
+{
+"n": "1297a10",
+"a": {
+"n": "1297a10",
+"i": 432,
+"w": "attempting to overreach the",
+"rule": "R2",
+"why": "παρακρούεσθαι τὸν δῆμον = attempting to overreach the people",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297a10",
+"i": 433,
+"w": "to overreach the people",
+"rule": "R1",
+"why": "παρακρούεσθαι τὸν δῆμον = to overreach the people",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 1,
+"third": [],
+"rules": 433,
+"by": "R1",
+"now": 434
+},
+{
+"n": "1297a15",
+"a": {
+"n": "1297a15",
+"i": 6,
+"w": "the people are five",
+"rule": "R1",
+"why": "πρὸς τὸν δῆμον = the people",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297a15",
+"i": 6,
+"w": "the people are",
+"rule": "R1",
+"why": "πρὸς τὸν δῆμον = the people; deceive is σοφίζονται, the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 6,
+"by": "R1",
+"now": 6
+},
+{
+"n": "1297a20",
+"a": {
+"n": "1297a20",
+"i": 58,
+"w": "those who are qualified",
+"rule": "R1",
+"why": "τοῖς μὲν ἔχουσι τίμημα = those who are qualified by property",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297a20",
+"i": 58,
+"w": "those who are",
+"rule": "R1",
+"why": "τοῖς μὲν ἔχουσι τίμημα = those who are qualified by property",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 58,
+"by": "R1",
+"now": 58
+},
+{
+"n": "1297a25",
+"a": {
+"n": "1297a25",
+"i": 130,
+"w": "to attend the assembly",
+"rule": "R1",
+"why": "ἐκκλησιάζειν = to attend the assembly",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297a25",
+"i": 130,
+"w": "to attend the",
+"rule": "R1",
+"why": "ἐκκλησιάζειν = to attend the assembly",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 130,
+"by": "R1",
+"now": 130
+},
+{
+"n": "1297a30",
+"a": {
+"n": "1297a30",
+"i": 191,
+"w": "and gymnastic exercises they",
+"rule": "R2",
+"why": "καὶ τοῦ γυμνάζεσθαι = and gymnastic exercises",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297a30",
+"i": 191,
+"w": "and gymnastic exercises",
+"rule": "R1",
+"why": "καὶ τοῦ γυμνάζεσθαι = and gymnastic exercises; stays on the sentence ending (R2)",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 191,
+"by": "R1",
+"now": 192
+},
+{
+"n": "1297a35",
+"a": {
+"n": "1297a35",
+"i": 261,
+"w": "the devices of oligarchical",
+"rule": "R2",
+"why": "ὀλιγαρχικὰ σοφίσματα = the devices of oligarchical legislators; These is ταῦτα, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297a35",
+"i": 261,
+"w": "the devices of",
+"rule": "R1",
+"why": "σοφίσματα = the devices; These is ταῦτα, the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 261,
+"by": "R1",
+"now": 260
+},
+{
+"n": "1297a40",
+"a": {
+"n": "1297a40",
+"i": 312,
+"w": "and provide that the",
+"rule": "R1",
+"why": "καὶ τοῖς μὲν μισθὸν πορίζειν = and provide that the poor should be paid",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297a40",
+"i": 312,
+"w": "and provide that",
+"rule": "R1",
+"why": "καὶ τοῖς μὲν μισθὸν πορίζειν = and provide that the poor should be paid",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 312,
+"by": "R1",
+"now": 312
+},
+{
+"n": "1297b1",
+"a": {
+"n": "1297b1",
+"i": 348,
+"w": "hands of one party",
+"rule": "R3",
+"why": "10/13 of words 331-352",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b1",
+"i": 348,
+"w": "hands of one",
+"rule": "R3",
+"why": "column start, 10/13 of words 331-352; τῶν ἑτέρων = of one party",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 348,
+"by": "R3",
+"now": 353
+},
+{
+"n": "1297b5",
+"a": {
+"n": "1297b5",
+"i": 389,
+"w": "the number of those",
+"rule": "R1",
+"why": "τοὺς μετέχοντας ... πλείους = the number of those who have the rights",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b5",
+"i": 389,
+"w": "the number of",
+"rule": "R1",
+"why": "τοὺς μετέχοντας ... πλείους = the number of those who have the rights",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 391,
+"by": "R1",
+"now": 389
+},
+{
+"n": "1297b10",
+"a": {
+"n": "1297b10",
+"i": 452,
+"w": "And in time of",
+"rule": "R7",
+"why": "τοῦ πολιτεύματος is in 'a ruling class', followed mostly by the earlier line's 'is not always humane'; then καὶ ... ὅταν πόλεμος ᾖ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b10",
+"i": 452,
+"w": "And in time",
+"rule": "R7",
+"why": "τοῦ πολιτεύματος is in 'a ruling class', the rest of that clause is the line before; own words follow from And",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 452,
+"by": "R7",
+"now": 445
+},
+{
+"n": "1297b15",
+"a": {
+"n": "1297b15",
+"i": 505,
+"w": "consisted of the latter",
+"rule": "R1",
+"why": "ἦν ἐκ τούτων = consisted of the latter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b15",
+"i": 505,
+"w": "consisted of the",
+"rule": "R1",
+"why": "ἦν ἐκ τούτων = consisted of the latter",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 505,
+"by": "R1",
+"now": 502
+},
+{
+"n": "1297b20",
+"a": {
+"n": "1297b20",
+"i": 567,
+"w": "and in ancient times",
+"rule": "R7",
+"why": "τὸ ὁπλιτικόν = infantry, then ἄχρηστον (are useless) is earlier; own words follow (military knowledge)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b20",
+"i": 567,
+"w": "and in ancient",
+"rule": "R7",
+"why": "τὸ ὁπλιτικόν = infantry, but 'are useless' is ἄχρηστον, the line before; αἱ δὲ ... ἐμπειρίαι follows",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 567,
+"by": "R7",
+"now": 564
+},
+{
+"n": "1297b25",
+"a": {
+"n": "1297b25",
+"i": 623,
+"w": "democracies Ancient constitutions as",
+"rule": "R2",
+"why": "δημοκρατίας = democracies",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b25",
+"i": 623,
+"w": "democracies Ancient constitutions",
+"rule": "R2",
+"why": "δημοκρατίας = democracies; too few words before the next sentence for R5",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 623,
+"by": "R1",
+"now": 623
+},
+{
+"n": "1297b30",
+"a": {
+"n": "1297b30",
+"i": 674,
+"w": "more than is generally",
+"rule": "R1",
+"why": "παρὰ τὰς λεγομένας ἕτεραι = more than is generally supposed",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b30",
+"i": 674,
+"w": "more than is",
+"rule": "R1",
+"why": "παρὰ τὰς λεγομένας ἕτεραι = more than is generally supposed",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 675,
+"by": "R1",
+"now": 672
+},
+{
+"n": "1297b35",
+"a": {
+"n": "1297b35",
+"i": 21,
+"w": "We will consider the",
+"rule": "R6",
+"why": "κοινῇ καὶ χωρὶς ... λέγωμεν = We will consider ... in general; the sentence before it is the next Greek line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b35",
+"i": 0,
+"w": "Having thus gained",
+"rule": "R4",
+"why": "κοινῇ (in general) comes after λέγωμεν (we will speak, we will consider); fraction 0/17 = opening of the chapter",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 21,
+"third": [
+"differ",
+"script elsewhere"
+],
+"rules": 8,
+"by": "R6",
+"now": 7
+},
+{
+"n": "1297b40",
+"a": {
+"n": "1297b40",
+"i": 64,
+"w": "as they differ from",
+"rule": "R4",
+"why": "πολιτείας διαφέρειν comes last (constitutions differ); 10/18 of words 55-71",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1297b40",
+"i": 64,
+"w": "as they differ",
+"rule": "R4",
+"why": "πολιτείας (constitutions) comes after ἐν τῷ διαφέρειν ἕκαστον (as they differ); 10/18 of words 55-71",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 64,
+"by": "R4",
+"now": 63
+},
+{
+"n": "1298a1",
+"a": {
+"n": "1298a1",
+"i": 83,
+"w": "concerned with the magistrates-",
+"rule": "R3",
+"why": "10/41 of words 72-116",
+"free": false,
+"objection": {
+"i": 78,
+"w": "about public affairs secondly",
+"why": "περὶ τῶν κοινῶν, the line's first words, = about public affairs"
+}
+},
+"b": {
+"n": "1298a1",
+"i": 83,
+"w": "concerned with the",
+"rule": "R3",
+"why": "column start, 10/41 of words 72-116",
+"free": false,
+"objection": {
+"i": 78,
+"w": "about public affairs",
+"why": "περὶ τῶν κοινῶν = about public affairs; the rule's word is inside the next phrase"
+}
+},
+"both": 78,
+"gap": 0,
+"third": [],
+"rules": 83,
+"by": "R3",
+"now": 78
+},
+{
+"n": "1298a5",
+"a": {
+"n": "1298a5",
+"i": 130,
+"w": "and unmaking alliances it",
+"rule": "R1",
+"why": "καὶ διαλύσεως = and unmaking",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298a5",
+"i": 130,
+"w": "and unmaking alliances",
+"rule": "R1",
+"why": "καὶ διαλύσεως = and unmaking",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 130,
+"by": "R1",
+"now": 130
+},
+{
+"n": "1298a10",
+"a": {
+"n": "1298a10",
+"i": 189,
+"w": "That all things should",
+"rule": "R6",
+"why": "πάντας καὶ περὶ ἁπάντων = That all things should be decided by all",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298a10",
+"i": 189,
+"w": "That all things",
+"rule": "R1",
+"why": "πάντας καὶ περὶ ἁπάντων = That all things should be decided by all",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 195,
+"by": "R7",
+"now": 189
+},
+{
+"n": "1298a15",
+"a": {
+"n": "1298a15",
+"i": 256,
+"w": "but come into office",
+"rule": "R6",
+"why": "εἰς δὲ τὰς ἀρχὰς βαδίζουσι = but come into office",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298a15",
+"i": 256,
+"w": "but come into",
+"rule": "R6",
+"why": "εἰς δὲ τὰς ἀρχὰς βαδίζουσι = but come into office; but is this line's δέ",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 256,
+"by": "R6",
+"now": 256
+},
+{
+"n": "1298a20",
+"a": {
+"n": "1298a20",
+"i": 319,
+"w": "the citizens form one",
+"rule": "R1",
+"why": "πάντας ἀθρόους = the citizens form one assembly",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298a20",
+"i": 319,
+"w": "the citizens form",
+"rule": "R1",
+"why": "πάντας ἀθρόους = the citizens form one assembly",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 319,
+"by": "R1",
+"now": 319
+},
+{
+"n": "1298a25",
+"a": {
+"n": "1298a25",
+"i": 366,
+"w": "the citizens meet about",
+"rule": "R6",
+"why": "τὰς ἀρχὰς = election to offices; clause opens with ἀπαντᾶν τοὺς πολίτας, same line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298a25",
+"i": 366,
+"w": "the citizens meet",
+"rule": "R6",
+"why": "τὰς ἀρχὰς = election to offices; clause opens with ἀπαντᾶν τοὺς πολίτας = the citizens meet",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 366,
+"by": "R6",
+"now": 366
+},
+{
+"n": "1298a30",
+"a": {
+"n": "1298a30",
+"i": 427,
+"w": "and the magistrates decide",
+"rule": "R6",
+"why": "τὰς δ' ἀρχὰς = and the magistrates",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298a30",
+"i": 427,
+"w": "and the magistrates",
+"rule": "R6",
+"why": "τὰς δ' ἀρχὰς = and the magistrates; and is this line's δέ",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 427,
+"by": "R1",
+"now": 427
+},
+{
+"n": "1298a35",
+"a": {
+"n": "1298a35",
+"i": 485,
+"w": "This again is a",
+"rule": "R1",
+"why": "ἔχει δὲ καὶ τοῦτο = This again is a mode",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298a35",
+"i": 485,
+"w": "This again is",
+"rule": "R1",
+"why": "ἔχει δὲ καὶ τοῦτο = This again is a mode which has",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 491,
+"by": "R1",
+"now": 485
+},
+{
+"n": "1298a40",
+"a": {
+"n": "1298a40",
+"i": 539,
+"w": "just because of this",
+"rule": "R2",
+"why": "διὰ τὸ μετριάζειν = just because of this moderation",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298a40",
+"i": 539,
+"w": "just because of",
+"rule": "R1",
+"why": "διὰ τὸ μετριάζειν = just because of this moderation; earlier words after it are not a majority",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 539,
+"by": "R1",
+"now": 539
+},
+{
+"n": "1298b1",
+"a": {
+"n": "1298b1",
+"i": 561,
+"w": "the deliberations of the",
+"rule": "R3",
+"why": "6/17 of words 549-582",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b1",
+"i": 561,
+"w": "the deliberations of",
+"rule": "R3",
+"why": "column start, 6/17 of words 549-582; μετέχωσιν = share, two words before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 561,
+"by": "R3",
+"now": 984
+},
+{
+"n": "1298b5",
+"a": {
+"n": "1298b5",
+"i": 607,
+"w": "the government is of",
+"rule": "R2",
+"why": "εἶναι τὴν τάξιν ταύτην = the government is",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b5",
+"i": 607,
+"w": "the government is",
+"rule": "R1",
+"why": "εἶναι τὴν τάξιν ταύτην = the government is; earlier words after it are only half",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 607,
+"by": "R1",
+"now": 607
+},
+{
+"n": "1298b10",
+"a": {
+"n": "1298b10",
+"i": 684,
+"w": "partly by lot- these",
+"rule": "R1",
+"why": "καὶ κληρωτοί = partly by lot",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b10",
+"i": 684,
+"w": "partly by lot- these practices",
+"rule": "R1",
+"why": "καὶ κληρωτοί = partly by lot",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 685,
+"by": "R1",
+"now": 684
+},
+{
+"n": "1298b15",
+"a": {
+"n": "1298b15",
+"i": 760,
+"w": "of that extreme form",
+"rule": "R1",
+"why": "τοιαύτην ἐν ᾗ = of that extreme form in which",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b15",
+"i": 760,
+"w": "of that extreme",
+"rule": "R1",
+"why": "τοιαύτην = of that extreme form",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 761,
+"by": "R1",
+"now": 760
+},
+{
+"n": "1298b20",
+"a": {
+"n": "1298b20",
+"i": 835,
+"w": "for they will advise",
+"rule": "R1",
+"why": "βουλεύσονται γὰρ βέλτιον = for they will advise better",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b20",
+"i": 835,
+"w": "for they will",
+"rule": "R1",
+"why": "βουλεύσονται γὰρ βέλτιον = for they will advise better",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 835,
+"by": "R1",
+"now": 835
+},
+{
+"n": "1298b25",
+"a": {
+"n": "1298b25",
+"i": 896,
+"w": "pay should not be",
+"rule": "R1",
+"why": "διδόναι μισθόν = pay should be given",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b25",
+"i": 896,
+"w": "pay should not",
+"rule": "R1",
+"why": "διδόναι μισθόν = pay should not be given",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 896,
+"by": "R1",
+"now": 896
+},
+{
+"n": "1298b30",
+"a": {
+"n": "1298b30",
+"i": 971,
+"w": "on which these have",
+"rule": "R1",
+"why": "περὶ ὧν = on which",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b30",
+"i": 971,
+"w": "on which these",
+"rule": "R1",
+"why": "περὶ ὧν = on which; matters is τούτων, the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 971,
+"by": "R1",
+"now": 971
+},
+{
+"n": "1298b35",
+"a": {
+"n": "1298b35",
+"i": 1043,
+"w": "of what is done",
+"rule": "R2",
+"why": "τοῦ ... γιγνομένου = of what is done",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b35",
+"i": 1043,
+"w": "of what is",
+"rule": "R1",
+"why": "τοῦ ... γιγνομένου = of what is done",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1043,
+"by": "R1",
+"now": 1043
+},
+{
+"n": "1298b40",
+"a": {
+"n": "1298b40",
+"i": 1092,
+"w": "not the affirmative power",
+"rule": "R1",
+"why": "οὐ κύριοι = not the ... power",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1298b40",
+"i": 1092,
+"w": "not the affirmative",
+"rule": "R1",
+"why": "οὐ κύριοι = not the affirmative power",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1089,
+"by": "R1",
+"now": 1066
+},
+{
+"n": "1299a1",
+"a": {
+"n": "1299a1",
+"i": 1103,
+"w": "multitude These then are",
+"rule": "R3",
+"why": "15/16 of words 1087-1103",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299a1",
+"i": 1103,
+"w": "multitude These then",
+"rule": "R3",
+"why": "column start, 15/16 of words 1087-1103; αἰεί is not translated and the next sentence begins one word on",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1103,
+"by": "R3",
+"now": 1104
+},
+{
+"n": "1299a5",
+"a": {
+"n": "1299a5",
+"i": 22,
+"w": "What shall their number",
+"rule": "R1",
+"why": "πόσαι τε ἀρχαί = What shall their number be",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299a5",
+"i": 22,
+"w": "What shall their",
+"rule": "R1",
+"why": "πόσαι ἀρχαί = What shall their number be",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 22,
+"by": "R1",
+"now": 22
+},
+{
+"n": "1299a10",
+"a": {
+"n": "1299a10",
+"i": 92,
+"w": "once only Also about",
+"rule": "R1",
+"why": "ἅπαξ μόνον = once only; μὴ τὸν αὐτὸν δίς has no English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299a10",
+"i": 92,
+"w": "once only Also",
+"rule": "R1",
+"why": "ἅπαξ μόνον = once only; or is ἢ, the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 92,
+"by": "R1",
+"now": 81
+},
+{
+"n": "1299a15",
+"a": {
+"n": "1299a15",
+"i": 150,
+"w": "term 'offices' That is",
+"rule": "R4",
+"why": "διορίσαι ῥᾴδιον comes after ποίας δεῖ καλεῖν ἀρχάς; 4/10 of words 142-160",
+"free": false,
+"objection": {
+"i": 142,
+"w": "But what are to",
+"why": "the line's own ποίας δεῖ καλεῖν ἀρχάς fills this whole sentence; 150 is inside its phrase"
+}
+},
+"b": {
+"n": "1299a15",
+"i": 143,
+"w": "what are to",
+"rule": "R1",
+"why": "ποίας, in the line's first three words, = what are to be included; διορίσαι ῥᾴδιον comes later",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 7,
+"third": [
+"differ",
+"objection"
+],
+"rules": 150,
+"by": "R4",
+"now": 156
+},
+{
+"n": "1299a20",
+"a": {
+"n": "1299a20",
+"i": 213,
+"w": "Some duties of superintendence",
+"rule": "R1",
+"why": "εἰσὶ δὲ αἱ μὲν = Some duties",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299a20",
+"i": 213,
+"w": "Some duties of",
+"rule": "R1",
+"why": "αἱ μὲν ... τῶν ἐπιμελειῶν = Some duties of superintendence",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 213,
+"by": "R1",
+"now": 213
+},
+{
+"n": "1299a25",
+"a": {
+"n": "1299a25",
+"i": 297,
+"w": "Speaking generally those are",
+"rule": "R1",
+"why": "ὡς ἁπλῶς εἰπεῖν = Speaking generally",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299a25",
+"i": 297,
+"w": "Speaking generally those",
+"rule": "R1",
+"why": "ὡς ἁπλῶς εἰπεῖν = Speaking generally",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 297,
+"by": "R1",
+"now": 297
+},
+{
+"n": "1299a30",
+"a": {
+"n": "1299a30",
+"i": 351,
+"w": "the meaning of the",
+"rule": "R2",
+"why": "τοῦ ὀνόματος = the meaning of the word",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299a30",
+"i": 351,
+"w": "the meaning of",
+"rule": "R1",
+"why": "τοῦ ὀνόματος = the meaning of the word",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 352,
+"by": "R1",
+"now": 351
+},
+{
+"n": "1299a35",
+"a": {
+"n": "1299a35",
+"i": 403,
+"w": "in great states it",
+"rule": "R1",
+"why": "ταῖς μεγάλαις = in great states",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299a35",
+"i": 403,
+"w": "in great states",
+"rule": "R1",
+"why": "ταῖς μεγάλαις = great states, with its preposition",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 403,
+"by": "R1",
+"now": 404
+},
+{
+"n": "1299b1",
+"a": {
+"n": "1299b1",
+"i": 469,
+"w": "of the worker But",
+"rule": "R3",
+"why": "47/49 of words 402-471",
+"free": false,
+"objection": {
+"i": 464,
+"w": "and not the divided",
+"why": "ἢ πολυπραγματούσης, the line's first words, = and not the divided attention"
+}
+},
+"b": {
+"n": "1299b1",
+"i": 469,
+"w": "of the worker",
+"rule": "R3",
+"why": "column start, 47/49 of words 402-471",
+"free": false,
+"objection": {
+"i": 464,
+"w": "and not the",
+"why": "ἢ πολυπραγματούσης = and not the divided attention; the rule's word is past it"
+}
+},
+"both": 464,
+"gap": 0,
+"third": [],
+"rules": 466,
+"by": "R3",
+"now": 472
+},
+{
+"n": "1299b5",
+"a": {
+"n": "1299b5",
+"i": 515,
+"w": "the same offices and",
+"rule": "R1",
+"why": "αὐτῶν ἀρχῶν καὶ νόμων = the same offices and laws",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299b5",
+"i": 515,
+"w": "the same offices",
+"rule": "R1",
+"why": "αὐτῶν ἀρχῶν καὶ νόμων = the same offices and laws",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 516,
+"by": "R1",
+"now": 515
+},
+{
+"n": "1299b10",
+"a": {
+"n": "1299b10",
+"i": 574,
+"w": "the spits which also",
+"rule": "R2",
+"why": "ὀβελισκολύχνια = the spits which also hold a lamp",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299b10",
+"i": 574,
+"w": "the spits which",
+"rule": "R2",
+"why": "ὀβελισκολύχνια = the spits which also serve to hold a lamp",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 572,
+"by": "R1",
+"now": 574
+},
+{
+"n": "1299b15",
+"a": {
+"n": "1299b15",
+"i": 630,
+"w": "several local tribunals are",
+"rule": "R1",
+"why": "ἀρχεῖα πολλὰ = several local tribunals",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299b15",
+"i": 630,
+"w": "several local tribunals",
+"rule": "R1",
+"why": "ἀρχεῖα πολλὰ = several tribunals",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 635,
+"by": "R7",
+"now": 630
+},
+{
+"n": "1299b20",
+"a": {
+"n": "1299b20",
+"i": 709,
+"w": "another after the women",
+"rule": "R2",
+"why": "ἄλλον καὶ γυναικῶν = another after the women",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299b20",
+"i": 709,
+"w": "another after the",
+"rule": "R1",
+"why": "ἄλλον καὶ γυναικῶν = another after the women",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 709,
+"by": "R1",
+"now": 709
+},
+{
+"n": "1299b25",
+"a": {
+"n": "1299b25",
+"i": 759,
+"w": "in aristocracies for example",
+"rule": "R1",
+"why": "ταῖς ἀριστοκρατίαις = in aristocracies",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299b25",
+"i": 759,
+"w": "in aristocracies for",
+"rule": "R1",
+"why": "ταῖς ἀριστοκρατίαις = aristocracies, with its preposition",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 759,
+"by": "R1",
+"now": 759
+},
+{
+"n": "1299b30",
+"a": {
+"n": "1299b30",
+"i": 823,
+"w": "in other states a",
+"rule": "R2",
+"why": "ἔνθα δ' εἶναι μικρὰς = in other states a narrower sphere",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299b30",
+"i": 823,
+"w": "in other states",
+"rule": "R1",
+"why": "ἔνθα δ' εἶναι μικρὰς = in other states a narrower sphere",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 823,
+"by": "R7",
+"now": 823
+},
+{
+"n": "1299b35",
+"a": {
+"n": "1299b35",
+"i": 894,
+"w": "or rather the probuli",
+"rule": "R6",
+"why": "δὲ προβούλους ὀλίγους = or rather the probuli must be few",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1299b35",
+"i": 894,
+"w": "or rather the",
+"rule": "R6",
+"why": "προβούλους = the probuli; clause opens with or rather, this line's δέ",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 894,
+"by": "R6",
+"now": 896
+},
+{
+"n": "1300a1",
+"a": {
+"n": "1300a1",
+"i": 952,
+"w": "the people themselves are",
+"rule": "R3",
+"why": "12/20 of words 936-961",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300a1",
+"i": 952,
+"w": "the people themselves",
+"rule": "R3",
+"why": "column start, 12/20 of words 936-961; αἷς αὐτὸς ὁ δῆμος = in which the people themselves",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 952,
+"by": "R3",
+"now": 950
+},
+{
+"n": "1300a5",
+"a": {
+"n": "1300a5",
+"i": 1000,
+"w": "or any similar office",
+"rule": "R1",
+"why": "καὶ εἴ τις ἄλλος = or any similar office",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300a5",
+"i": 1000,
+"w": "or any similar",
+"rule": "R1",
+"why": "καὶ εἴ τις ἄλλος ἄρχων = or any similar office",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1000,
+"by": "R1",
+"now": 1000
+},
+{
+"n": "1300a10",
+"a": {
+"n": "1300a10",
+"i": 1052,
+"w": "I will now inquire",
+"rule": "R2",
+"why": "πειρατέον διελθεῖν = I will now inquire",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300a10",
+"i": 1052,
+"w": "I will now",
+"rule": "R1",
+"why": "πειρατέον ... διελθεῖν = I will now inquire",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1052,
+"by": "R1",
+"now": 1052
+},
+{
+"n": "1300a15",
+"a": {
+"n": "1300a15",
+"i": 1092,
+"w": "A All the citizens",
+"rule": "R7",
+"why": "εἰσιν = admits of, then τρεῖς (three varieties) is earlier; then πάντες οἱ πολῖται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300a15",
+"i": 1092,
+"w": "A All the",
+"rule": "R7",
+"why": "εἰσιν = admits, then 'of three varieties' is the line before; ἢ γὰρ πάντες follows the colon",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1088,
+"by": "R1",
+"now": 1092
+},
+{
+"n": "1300a20",
+"a": {
+"n": "1300a20",
+"i": 1168,
+"w": "I mean that C",
+"rule": "R1",
+"why": "λέγω δὲ = I mean",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300a20",
+"i": 1168,
+"w": "I mean that",
+"rule": "R1",
+"why": "λέγω δὲ = I mean",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1168,
+"by": "R1",
+"now": 1168
+},
+{
+"n": "1300a25",
+"a": {
+"n": "1300a25",
+"i": 1253,
+"w": "as for example by",
+"rule": "R1",
+"why": "οἷον κατὰ φυλὰς = as, for example, by tribes",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300a25",
+"i": 1253,
+"w": "as for example",
+"rule": "R1",
+"why": "οἷον κατὰ φυλὰς = as, for example, by tribes",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1253,
+"by": "R1",
+"now": 1250
+},
+{
+"n": "1300a30",
+"a": {
+"n": "1300a30",
+"i": 1353,
+"w": "B c from all",
+"rule": "R1",
+"why": "τὰ μὲν ἐκ πάντων = (B 1 c) from all",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300a30",
+"i": 1353,
+"w": "B c from",
+"rule": "R6",
+"why": "τὰ μὲν ἐκ πάντων = from all, to some offices; i.e. is λέγω, the line before, and the label opens this mode",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1355,
+"by": "R1",
+"now": 1286
+},
+{
+"n": "1300a35",
+"a": {
+"n": "1300a35",
+"i": 1429,
+"w": "but should appoint from",
+"rule": "R6",
+"why": "ἐξ ἁπάντων δ' = but should appoint from all",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300a35",
+"i": 1429,
+"w": "but should appoint",
+"rule": "R6",
+"why": "ἐξ ἁπάντων δ' = but should appoint from all; but is this line's δέ",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1432,
+"by": "R7",
+"now": 1432
+},
+{
+"n": "1300a40",
+"a": {
+"n": "1300a40",
+"i": 1493,
+"w": "is also characteristic of",
+"rule": "R2",
+"why": "ὀλιγαρχικόν stands where the English has 'characteristic of a polity'; the translator read another text, and only 'more oligarchical' (1500) matches in sense",
+"free": true,
+"objection": null
+},
+"b": {
+"n": "1300a40",
+"i": 1493,
+"w": "is also characteristic",
+"rule": "R1",
+"why": "ὀλιγαρχικόν has no English: the translator has 'characteristic of a polity' in its place; ὀλιγαρχικώτερον is at word 1499-1501",
+"free": true,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [
+"free"
+],
+"rules": 1493,
+"by": "R1",
+"now": 1506
+},
+{
+"n": "1300b1",
+"a": {
+"n": "1300b1",
+"i": 1528,
+"w": "is characteristic of a",
+"rule": "R3",
+"why": "12/42 of words 1506-1583; ἢ τὰς μὲν αἱρέσει τὰς δὲ κλήρῳ, the line's opening, has no English",
+"free": true,
+"objection": {
+"i": 1538,
+"w": "That B some should",
+"why": "1528 is the line before (πολιτικὸν ἀριστοκρατικῶς); this line's first words in English are τὸ δὲ τινὰς = That some should appoint"
+}
+},
+"b": {
+"n": "1300b1",
+"i": 1528,
+"w": "is characteristic of",
+"rule": "R3",
+"why": "column start, 12/42 of words 1506-1583",
+"free": false,
+"objection": {
+"i": 1538,
+"w": "That B some",
+"why": "ἢ τὰς μὲν αἱρέσει τὰς δὲ κλήρῳ is not translated; the line's first English is τὸ δὲ τινὰς = That some; the rule's word is πολιτικὸν ἀριστοκρατικῶς, the line before"
+}
+},
+"both": 1538,
+"gap": 0,
+"third": [],
+"rules": 1528,
+"by": "R3",
+"now": 1573
+},
+{
+"n": "1300b5",
+"a": {
+"n": "1300b5",
+"i": 1603,
+"w": "is aristocratic These are",
+"rule": "R2",
+"why": "ἀριστοκρατικόν = is aristocratic",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300b5",
+"i": 1603,
+"w": "is aristocratic These",
+"rule": "R2",
+"why": "ἀριστοκρατικόν = is aristocratic",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1603,
+"by": "R6",
+"now": 1603
+},
+{
+"n": "1300b10",
+"a": {
+"n": "1300b10",
+"i": 1654,
+"w": "over the revenue or",
+"rule": "R1",
+"why": "τῶν προσόδων = over the revenue",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300b10",
+"i": 1654,
+"w": "over the revenue",
+"rule": "R1",
+"why": "τῶν προσόδων = over the revenue",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 1655,
+"by": "R1",
+"now": 1654
+},
+{
+"n": "1300b15",
+"a": {
+"n": "1300b15",
+"i": 21,
+"w": "There are three points",
+"rule": "R6",
+"why": "διαφορὰ τῶν δικαστηρίων = the varieties of law-courts; clause opens with ἐν τρισὶν ὅροις, same line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300b15",
+"i": 21,
+"w": "There are three",
+"rule": "R6",
+"why": "διαφορὰ τῶν δικαστηρίων = the varieties of law-courts; clause opens with ἐν τρισὶν ὅροις = three points",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 23,
+"by": "R4",
+"now": 21
+},
+{
+"n": "1300b20",
+"a": {
+"n": "1300b20",
+"i": 104,
+"w": "a second takes cognizance",
+"rule": "R1",
+"why": "ἄλλο δὲ εἴ τίς = a second takes cognizance",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300b20",
+"i": 104,
+"w": "a second takes",
+"rule": "R1",
+"why": "ἄλλο δὲ = a second",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 104,
+"by": "R1",
+"now": 104
+},
+{
+"n": "1300b25",
+"a": {
+"n": "1300b25",
+"i": 228,
+"w": "by the same or",
+"rule": "R1",
+"why": "ἐν τοῖς αὐτοῖς δικασταῖς = by the same; the translator moved this sentence to after the Phreatto passage",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300b25",
+"i": 156,
+"w": "a premeditated b",
+"rule": "R4",
+"why": "ἐν τοῖς αὐτοῖς δικασταῖς is moved to words 226-233; 55/98 of words 91-205 falls on περὶ τῶν ἐκ προνοίας = premeditated",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 72,
+"third": [
+"differ"
+],
+"rules": 228,
+"by": "R1",
+"now": 219
+},
+{
+"n": "1300b30",
+"a": {
+"n": "1300b30",
+"i": 211,
+"w": "rarely happen at all",
+"rule": "R1",
+"why": "ἐν τῷ παντὶ χρόνῳ ὀλίγα = rarely happen at all",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300b30",
+"i": 211,
+"w": "rarely happen at",
+"rule": "R1",
+"why": "ἐν τῷ παντὶ χρόνῳ ὀλίγα = rarely happen at all",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 213,
+"by": "R1",
+"now": 206
+},
+{
+"n": "1300b35",
+"a": {
+"n": "1300b35",
+"i": 296,
+"w": "but they do not",
+"rule": "R6",
+"why": "ἐμπίπτει δὲ = but they do not require",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300b35",
+"i": 296,
+"w": "but they do",
+"rule": "R6",
+"why": "ἐμπίπτει = require; clause opens with but they, this line's δέ and subject",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 296,
+"by": "R1",
+"now": 296
+},
+{
+"n": "1300b40",
+"a": {
+"n": "1300b40",
+"i": 358,
+"w": "or by lot or",
+"rule": "R1",
+"why": "ἢ κλήρῳ = or by lot",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1300b40",
+"i": 358,
+"w": "or by lot",
+"rule": "R1",
+"why": "ἢ κλήρῳ = or by lot",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 358,
+"by": "R1",
+"now": 358
+},
+{
+"n": "1301a1",
+"a": {
+"n": "1301a1",
+"i": 391,
+"w": "by lot These then",
+"rule": "R3",
+"why": "32/33 of words 337-392",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1301a1",
+"i": 391,
+"w": "by lot These",
+"rule": "R3",
+"why": "column start, 32/33 of words 337-392; the next sentence begins two words on",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 391,
+"by": "R3",
+"now": 393
+},
+{
+"n": "1301a5",
+"a": {
+"n": "1301a5",
+"i": 469,
+"w": "even when judging the",
+"rule": "R1",
+"why": "περὶ τῶν αὐτῶν = even when judging the same causes",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1301a5",
+"i": 469,
+"w": "even when judging",
+"rule": "R1",
+"why": "περὶ τῶν αὐτῶν = even when judging the same causes",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 469,
+"by": "R1",
+"now": 469
+},
+{
+"n": "1301a10",
+"a": {
+"n": "1301a10",
+"i": 554,
+"w": "by vote or by",
+"rule": "R2",
+"why": "κλήρῳ ἢ αἱρέσει = by vote or by lot",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1301a10",
+"i": 554,
+"w": "by vote or",
+"rule": "R1",
+"why": "κλήρῳ ἢ αἱρέσει = by vote or by lot; either is ἢ, the line before",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 554,
+"by": "R1",
+"now": 553
+},
+{
+"n": "1301a15",
+"a": {
+"n": "1301a15",
+"i": 625,
+"w": "from certain classes only",
+"rule": "R2",
+"why": "ἐκ τινῶν = from certain classes only",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1301a15",
+"i": 625,
+"w": "from certain classes",
+"rule": "R1",
+"why": "ἐκ τινῶν = from certain classes only",
+"free": false,
+"objection": null
+},
+"both": null,
+"gap": 0,
+"third": [],
+"rules": 625,
+"by": "R1",
+"now": 625
+}
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "n": "1319b30",
+  "i": 0,
+  "w": "The mere establishment of",
+  "rule": "R1",
+  "why": "παίδων, καὶ τὸ ζῆν ὅπως τις βούλεται (children, living as one likes) has no English in this chapter; it must stand at the end of chapter 4's English, so the first word is given",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1319b35",
+  "i": 26,
+  "w": "for any state however",
+  "rule": "R7",
+  "why": "'only … business' is ἔργον οὐδὲ μόνον, but the words to 'such a state' are mostly 1319b33-34; own words follow (for = γάρ, one = μίαν, preservation = σῴζηται)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1319b40",
+  "i": 79,
+  "w": "and should make laws",
+  "rule": "R6",
+  "why": "τιθεμένους δὲ νόμους = and should make laws; clause opens with δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320a1",
+  "i": 90,
+  "w": "all the preservatives of",
+  "rule": "R3",
+  "why": "48 + round(32/60 × 78)",
+  "free": false,
+  "objection": {
+   "i": 87,
+   "w": "which will contain all",
+   "why": "οἳ περιλήψονται = which will contain; the line's English begins here"
+  }
+ },
+ {
+  "n": "1320a5",
+  "i": 132,
+  "w": "often get property confiscated",
+  "rule": "R4",
+  "why": "χαριζόμενοι τοῖς δήμοις = in order to please the people, after the line's other English; 126 + round(4/12 × 19)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320a10",
+  "i": 188,
+  "w": "for they will be",
+  "rule": "R6",
+  "why": "ζημιώσονται γὰρ = for they will be punished",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320a15",
+  "i": 253,
+  "w": "although the citizens ought",
+  "rule": "R6",
+  "why": "πάντας = all; clause opens with although = δέ, and to be = εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320a20",
+  "i": 317,
+  "w": "for the money must",
+  "rule": "R6",
+  "why": "ἀπὸ εἰσφορᾶς = by a property tax; clause opens with for = γάρ, must be obtained = ἀναγκαῖον γίνεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320a25",
+  "i": 382,
+  "w": "the expense even although",
+  "rule": "R7",
+  "why": "τοὺς πλουσίους = the rich, but 'do not fear' is 1320a24, three words of the five; then τὰς δαπάνας",
+  "free": false,
+  "objection": {
+   "i": 377,
+   "w": "the rich do not",
+   "why": "the line opens with τοὺς πλουσίους = the rich; only a bare count of small words moves the number past it"
+  }
+ },
+ {
+  "n": "1320a30",
+  "i": 438,
+  "w": "after their manner to",
+  "rule": "R7",
+  "why": "οἱ δημαγωγοί = the demagogues, but 'should not be allowed' is μὴ ποιεῖν of 1320a29; own words follow",
+  "free": false,
+  "objection": {
+   "i": 432,
+   "w": "the demagogues should not",
+   "why": "the demagogues is the line's opening and the word a reader would look for"
+  }
+ },
+ {
+  "n": "1320a35",
+  "i": 491,
+  "w": "measures therefore should be",
+  "rule": "R1",
+  "why": "τεχναστέον = measures should be taken",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320b1",
+  "i": 556,
+  "w": "be extended to all",
+  "rule": "R3",
+  "why": "502 + round(37/69 × 100)",
+  "free": false,
+  "objection": {
+   "i": 550,
+   "w": "husbandry And if this",
+   "why": "γεωργίας = husbandry, the line's first word, and the rest follows straight on"
+  }
+ },
+ {
+  "n": "1320b5",
+  "i": 611,
+  "w": "retain the affections of",
+  "rule": "R7",
+  "why": "πολιτευόμενοι = By administering the state, but 'in this spirit the Carthaginians' is 1320b4, five words of nine; then κέκτηνται; a close call with 602",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320b10",
+  "i": 675,
+  "w": "for by sharing the",
+  "rule": "R6",
+  "why": "ἐκεῖνοι γὰρ κοινὰ ποιοῦντες = for, by sharing; the sentence opens here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320b15",
+  "i": 739,
+  "w": "the same offices so",
+  "rule": "R1",
+  "why": "τῆς αὐτῆς ἀρχῆς = the same offices",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320b20",
+  "i": 30,
+  "w": "with the corresponding form",
+  "rule": "R1",
+  "why": "πρὸς τὴν ἐναντίαν δημοκρατίαν = with the corresponding form of democracy",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320b25",
+  "i": 75,
+  "w": "the higher for the",
+  "rule": "R1",
+  "why": "μείζω = the higher",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320b30",
+  "i": 132,
+  "w": "narrowed a little gives",
+  "rule": "R1",
+  "why": "ἐπιτείνοντας μικρόν = narrowed a little, before ὀλιγαρχίαν = form of oligarchy",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1320b35",
+  "i": 175,
+  "w": "well provided with sailors",
+  "rule": "R1",
+  "why": "καλῶς ἔχοντα τοῖς πλωτῆρσιν = well provided with sailors",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a1",
+  "i": 210,
+  "w": "care The populousness of",
+  "rule": "R3",
+  "why": "φυλακῆς = care; 169 + round(55/56 × 42)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a5",
+  "i": 0,
+  "w": "As there are four",
+  "rule": "R1",
+  "why": "ἐπεὶ δὲ τέτταρα = As there are four",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a10",
+  "i": 51,
+  "w": "For the security of",
+  "rule": "R6",
+  "why": "ἡ γὰρ σωτηρία = For the security",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a15",
+  "i": 112,
+  "w": "where they are numerous",
+  "rule": "R1",
+  "why": "ὅπου τοιοῦτον πολὺ πλῆθος = where they are numerous",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a20",
+  "i": 170,
+  "w": "of the rich in",
+  "rule": "R2",
+  "why": "τῶν εὐπόρων = of the rich; only three earlier words follow, so neither R5 nor R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a25",
+  "i": 245,
+  "w": "the agile movements of",
+  "rule": "R1",
+  "why": "τὰς κούφας ἐργασίας = the agile movements",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a30",
+  "i": 319,
+  "w": "at Massalia to men",
+  "rule": "R1",
+  "why": "ἐν Μασσαλίᾳ = at Massalia; as = καθάπερ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a35",
+  "i": 388,
+  "w": "for their dignity It",
+  "rule": "R2",
+  "why": "ἀρχῆς = for their dignity",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321a40",
+  "i": 440,
+  "w": "will have memorials of",
+  "rule": "R2",
+  "why": "εἶναι μνημεῖα = will have memorials",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321b1",
+  "i": 473,
+  "w": "well described as petty",
+  "rule": "R3",
+  "why": "468 + round(4/8 × 10)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321b5",
+  "i": 7,
+  "w": "of offices their number",
+  "rule": "R1",
+  "why": "τὰ περὶ τὰς ἀρχάς = of offices",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321b10",
+  "i": 71,
+  "w": "a larger number and",
+  "rule": "R7",
+  "why": "ὥσπερ … εἰρημένον = as we have already remarked, brought forward; the words after it are 1321b8-9, then πλείους = a larger number",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321b15",
+  "i": 114,
+  "w": "in every state there",
+  "rule": "R1",
+  "why": "πάσαις ταῖς πόλεσι = in every state; For = γάρ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321b20",
+  "i": 170,
+  "w": "the maintaining and repairing",
+  "rule": "R7",
+  "why": "εὐκοσμία = embellishment, then 'of public and private buildings' is 1321b19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321b25",
+  "i": 210,
+  "w": "shared among different persons",
+  "rule": "R4",
+  "why": "ἑτέρους ἐφ' ἕτερα = shared among different persons, after the line's other English; 191 + round(15/31 × 39)",
+  "free": false,
+  "objection": {
+   "i": 205,
+   "w": "in more populous towns",
+   "why": "the line's English begins at 'in more populous towns' and runs on unbroken"
+  }
+ },
+ {
+  "n": "1321b30",
+  "i": 263,
+  "w": "Wardens of the country",
+  "rule": "R2",
+  "why": "ἀγρονόμους = Wardens of the country",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321b35",
+  "i": 310,
+  "w": "and decisions of the",
+  "rule": "R1",
+  "why": "καὶ τὰς κρίσεις = and decisions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1321b40",
+  "i": 350,
+  "w": "the like Next to",
+  "rule": "R2",
+  "why": "ὀνόματα σύνεγγυς = the like",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322a1",
+  "i": 387,
+  "w": "those who are posted",
+  "rule": "R3",
+  "why": "352 + round(22/31 × 50)",
+  "free": false,
+  "objection": {
+   "i": 392,
+   "w": "according to the registers",
+   "why": "κατὰ τὰς ἐγγραφάς = according to the registers; the rule's word is in the English of the line before"
+  }
+ },
+ {
+  "n": "1322a5",
+  "i": 440,
+  "w": "Still the office is",
+  "rule": "R6",
+  "why": "ἀναγκαία δ' ἐστίν = Still the office is necessary",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322a10",
+  "i": 494,
+  "w": "In like manner an",
+  "rule": "R1",
+  "why": "ὡσαύτως πειρᾶσθαι = In like manner an effort",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322a15",
+  "i": 602,
+  "w": "when less odium attaches",
+  "rule": "R1",
+  "why": "ὅσῳ ἐλάττων ἀπέχθεια = when less odium; the words before it are 1322a16",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322a20",
+  "i": 657,
+  "w": "as for example 'the",
+  "rule": "R7",
+  "why": "πραττομένην = while one magistracy executes, but 'another has the custody of the prisoners' is 1322a19; then οἷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322a25",
+  "i": 714,
+  "w": "for they themselves require",
+  "rule": "R6",
+  "why": "γὰρ δέονται φυλακῆς = for they require a guard",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322a30",
+  "i": 773,
+  "w": "the indispensable officers and",
+  "rule": "R1",
+  "why": "ἀρχὰς ὡς ἀναγκαιοτάτας = the indispensable officers; These = ταύτας of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322a35",
+  "i": 815,
+  "w": "Not only in time",
+  "rule": "R1",
+  "why": "καὶ ἐν εἰρήνῃ καὶ ἐν πολέμῳ = Not only in time of war but of peace",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322b1",
+  "i": 868,
+  "w": "or commanders Again if",
+  "rule": "R3",
+  "why": "863 + round(5/7 × 7); R5 fails, only five earlier words between",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322b5",
+  "i": 922,
+  "w": "and of horse having",
+  "rule": "R1",
+  "why": "καὶ φυλαρχίαι = and of horse",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322b10",
+  "i": 970,
+  "w": "has no other functions",
+  "rule": "R1",
+  "why": "μηθὲν διαχειρίζουσαν ἕτερον = has no other functions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322b15",
+  "i": 1023,
+  "w": "For there must be",
+  "rule": "R7",
+  "why": "δῆμος = democracy, then 'over the assembly' is 1322b14; the new sentence δεῖ γὰρ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322b20",
+  "i": 1079,
+  "w": "to the preservation and",
+  "rule": "R1",
+  "why": "τοῦ σῴζεσθαι = to the preservation; περὶ τὰ ἱερά is absorbed in 'temples'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322b25",
+  "i": 1125,
+  "w": "guardians of shrines treasurers",
+  "rule": "R1",
+  "why": "ναοφύλακας = guardians of shrines",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322b30",
+  "i": 1181,
+  "w": "These then are the",
+  "rule": "R6",
+  "why": "οὖν ἀναγκαῖαι = These, then, are the necessary; These = τούτων, then = οὖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1322b35",
+  "i": 1230,
+  "w": "with execution of sentences",
+  "rule": "R1",
+  "why": "καὶ πράξεις = with execution of sentences",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1323a1",
+  "i": 1284,
+  "w": "the offices of guardians",
+  "rule": "R3",
+  "why": "1259 + round(15/33 × 54)",
+  "free": false,
+  "objection": {
+   "i": 1298,
+   "w": "directors of gymnastics also",
+   "why": "γυμνασιαρχία = directors of gymnastics; the rule's word stands before three offices of 1322b39"
+  }
+ },
+ {
+  "n": "1323a5",
+  "i": 1329,
+  "w": "the poor not having",
+  "rule": "R1",
+  "why": "τοῖς ἀπόροις = the poor",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1323a10",
+  "i": 1387,
+  "w": "Enough of the different",
+  "rule": "R1",
+  "why": "εἴρηται = Enough, earliest of the first words with English; ἀρχῶν = offices closes the sentence",
+  "free": false,
+  "objection": null
+ }
+]

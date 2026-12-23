@@ -1,0 +1,363 @@
+[
+ {
+  "n": "1340b20",
+  "i": 13,
+  "w": "whether children should be",
+  "rule": "R1",
+  "why": "Πότερον δεῖ μανθάνειν = whether children should be taught; the words before are b21",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1340b25",
+  "i": 54,
+  "w": "to be good judges",
+  "rule": "R1",
+  "why": "κριτὰς γενέσθαι = to be good judges; \"perform\" goes with the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1340b30",
+  "i": 111,
+  "w": "suited to the infant",
+  "rule": "R1",
+  "why": "νηπίοις ἁρμόττουσα = suited to the infant mind",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1340b35",
+  "i": 179,
+  "w": "the study of music",
+  "rule": "R2",
+  "why": "εἶναι τὴν ἐπιμέλειαν = the study of music is; too few words before the next sentence for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1340b40",
+  "i": 245,
+  "w": "As to the vulgarizing",
+  "rule": "R1",
+  "why": "περὶ δὲ τῆς ἐπιτιμήσεως = As to the vulgarizing effect",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341a1",
+  "i": 283,
+  "w": "should pursue the art",
+  "rule": "R3",
+  "why": "245 + round(25/47 x 71); sentence runs 245-315",
+  "free": false,
+  "objection": {
+   "i": 287,
+   "w": "what melodies and what",
+   "why": "\"should pursue the art\" is κοινωνητέον of the line before; this line's καὶ ποίων μελῶν begins at \"what melodies\""
+  }
+ },
+ {
+  "n": "1341a5",
+  "i": 333,
+  "w": "of teaching and learning",
+  "rule": "R2",
+  "why": "τῆς μουσικῆς = of teaching and learning music, expanded by the translator",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341a10",
+  "i": 393,
+  "w": "if students of music",
+  "rule": "R1",
+  "why": "περὶ τὴν μάθησιν, εἰ = if students of music; \"right measure will be attained\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341a15",
+  "i": 458,
+  "w": "and not merely in",
+  "rule": "R1",
+  "why": "καὶ μὴ μόνον = and not merely",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341a20",
+  "i": 514,
+  "w": "only such as will",
+  "rule": "R1",
+  "why": "ὅσα = only such as; \"but\" is ἀλλ' of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341a25",
+  "i": 574,
+  "w": "the impediment which the",
+  "rule": "R1",
+  "why": "τὸ κωλύειν = the impediment, earliest of the first words with English; παιδείαν comes late as \"educational\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341a30",
+  "i": 631,
+  "w": "with their success both",
+  "rule": "R4",
+  "why": "καὶ μετὰ τὰ Μηδικά comes after the English of φρονηματισθέντες ἐκ τῶν ἔργων; 610 + round(15/30 x 42)",
+  "free": false,
+  "objection": {
+   "i": 628,
+   "w": "being also elated with",
+   "why": "the clause \"being also elated with their success\" is this line's φρονηματισθέντες ἐκ τῶν ἔργων; start it whole"
+  }
+ },
+ {
+  "n": "1341a35",
+  "i": 682,
+  "w": "most freemen could play",
+  "rule": "R1",
+  "why": "πολλοὶ τῶν ἐλευθέρων = most freemen",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341a40",
+  "i": 731,
+  "w": "such as the Lydian",
+  "rule": "R1",
+  "why": "οἷον πηκτίδες = such as the Lydian harp",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341b1",
+  "i": 756,
+  "w": "to the hearer and",
+  "rule": "R3",
+  "why": "726 + round(25/32 x 39); sentence runs from \"and several other\" 726 to 764",
+  "free": false,
+  "objection": {
+   "i": 759,
+   "w": "and require extraordinary skill",
+   "why": "\"to the hearer\" is τοῖς ἀκούουσι of the line before; \"and require extraordinary skill\" is this line's δεόμενα χειρουργικῆς ἐπιστήμης"
+  }
+ },
+ {
+  "n": "1341b5",
+  "i": 797,
+  "w": "the Goddess disliked the",
+  "rule": "R4",
+  "why": "\"made the face ugly\" comes after \"disliked the instrument\"; 788 + round(8/17 x 20)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341b10",
+  "i": 855,
+  "w": "and by professional we",
+  "rule": "R6",
+  "why": "τεχνικὴν δὲ τίθεμεν = and by professional we mean; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341b15",
+  "i": 0,
+  "w": "We have also to",
+  "rule": "R1",
+  "why": "NOT IN THIS CHAPTER'S ENGLISH: γὰρ ὁ σκοπὸς = \"for the end at which they aim\", chapter 6 English word 926; first word of chapter 7 given only as a stand-in",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1341b20",
+  "i": 8,
+  "w": "and their use in",
+  "rule": "R1",
+  "why": "καὶ πρὸς παιδείαν = and their use in education",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341b25",
+  "i": 61,
+  "w": "what influence these have",
+  "rule": "R1",
+  "why": "τίνα δύναμιν ἔχει = what influence these have",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341b30",
+  "i": 113,
+  "w": "the more exact student",
+  "rule": "R1",
+  "why": "καθ' ἕκαστον ἀκριβολογίαν = the more exact",
+  "free": false,
+  "objection": {
+   "i": 108,
+   "w": "to these we would",
+   "why": "\"we would refer\" is this line's ἀποδώσομεν and \"to these\" the next line's; nothing earlier stands in the clause, so its start is better"
+  }
+ },
+ {
+  "n": "1341b35",
+  "i": 158,
+  "w": "each having as they",
+  "rule": "R1",
+  "why": "ἁρμονιῶν ... πρὸς ἕκαστα = each having a mode; \"each\" is the earliest",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1341b40",
+  "i": 211,
+  "w": "of poetry we will",
+  "rule": "R1",
+  "why": "ποιητικῆς = of poetry",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342a1",
+  "i": 245,
+  "w": "employed by us but",
+  "rule": "R3",
+  "why": "137 + round(87/119 x 148); sentence runs 137-284",
+  "free": false,
+  "objection": {
+   "i": 235,
+   "w": "It is clear therefore",
+   "why": "φανερὸν ὅτι = It is clear, therefore, that: the line starts exactly here"
+  }
+ },
+ {
+  "n": "1342a5",
+  "i": 295,
+  "w": "exist very strongly in",
+  "rule": "R1",
+  "why": "περὶ ἐνίας συμβαίνει = exist in some souls; clause start",
+  "free": false,
+  "objection": {
+   "i": 285,
+   "w": "For feelings such as",
+   "why": "γάρ ... πάθος = For feelings, this line's own, opens the sentence; the words between are a7, not an earlier line"
+  }
+ },
+ {
+  "n": "1342a10",
+  "i": 339,
+  "w": "restored as though they",
+  "rule": "R7",
+  "why": "R1 is \"the melodies\" 330, but \"that excite ... to mystic frenzy\" is ἐξοργιάζουσι of the line before; then καθισταμένους = restored",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342a15",
+  "i": 389,
+  "w": "delighted The purgative melodies",
+  "rule": "R2",
+  "why": "μεθ' ἡδονῆς = delighted; no earlier words after it, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342a20",
+  "i": 437,
+  "w": "a vulgar crowd composed",
+  "rule": "R1",
+  "why": "φορτικός = a vulgar crowd; \"the other\" is ὁ δέ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342a25",
+  "i": 493,
+  "w": "A man receives pleasure",
+  "rule": "R6",
+  "why": "ποιεῖ τὴν ἡδονὴν ἑκάστοις = A man receives pleasure; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342a30",
+  "i": 547,
+  "w": "the Dorian as we",
+  "rule": "R1",
+  "why": "ἡ δωριστί = the Dorian; \"such as\" is τοιαύτη of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342b1",
+  "i": 591,
+  "w": "because he rejects the",
+  "rule": "R3",
+  "why": "570 + round(18/22 x 26); sentence runs 570-595",
+  "free": false,
+  "objection": {
+   "i": 594,
+   "w": "the flute for the",
+   "why": "\"because he rejects\" is ἀποδοκιμάσας of the line before; τὸν αὐλόν = the flute"
+  }
+ },
+ {
+  "n": "1342b5",
+  "i": 627,
+  "w": "are most suitably expressed",
+  "rule": "R1",
+  "why": "μάλιστα ... ἐστίν = are most suitably expressed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342b10",
+  "i": 674,
+  "w": "to compose his Mysians",
+  "rule": "R1",
+  "why": "ποιῆσαι = to compose, earliest of the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342b15",
+  "i": 724,
+  "w": "and the mean followed",
+  "rule": "R1",
+  "why": "καὶ χρῆναι διώκειν = and the mean (should be) followed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342b20",
+  "i": 772,
+  "w": "But even these are",
+  "rule": "R1",
+  "why": "ἔστι δὲ καὶ ταῦτα = But even these are",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342b25",
+  "i": 823,
+  "w": "in education under the",
+  "rule": "R1",
+  "why": "εἰς τὴν παιδείαν = in education",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1342b30",
+  "i": 887,
+  "w": "any mode such as",
+  "rule": "R1",
+  "why": "εἴ τίς ἐστι τοιαύτη τῶν ἁρμονιῶν = any mode; \"and, further\" is ἔτι of the line before",
+  "free": false,
+  "objection": null
+ }
+]
