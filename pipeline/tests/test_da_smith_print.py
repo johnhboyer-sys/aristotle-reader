@@ -1,6 +1,6 @@
 """J. A. Smith's De anima as Oxford vol. III (1931) prints it, by John's answers
 of 2026-12-23 (docs/english-sweep/da-smith): the two readings he kept, the verse,
-the four paragraphs, the italics, and the column starts."""
+the four paragraphs, the italics, and the Bekker numbers."""
 
 from __future__ import annotations
 
@@ -80,15 +80,27 @@ def test_an_italic_across_a_column_break_is_refused(monkeypatch):
         stage1_italics.attach(_english("One two three.", "Four five six. New one."), {"dir": "x"}, prose)
 
 
-# where the print's margin puts them (docs/english-sweep/da-smith/columns.json)
+# John's rules place them, not the print's margin (docs/english-sweep/da-smith/bekker-audit)
 @pytest.mark.parametrize("ref, words", [
-    ("403b1", "or warm substance"), ("407b1", "and enforced is incompatible"), ("416a35", "food is acted upon by"),
-    ("416b1", "as timber is worked"), ("418b30", "when it is potentially"), ("419b25", "An echo occurs, when,"),
-    ("428b30", "If then imagination presents"), ("432b1", "which is, in its being"), ("435a1", "media, for there are")])
-def test_bekker_numbers_stand_at_the_prints_words(ref, words):
+    ("405b15", "like, they say, is known"), ("411a20", "If the air sucked in"), ("412a3", "Let the foregoing suffice"),
+    ("419a35", "I say 'in water' because"), ("429b25", "For interaction between two"), ("430a15", "while there is another"),
+    ("404b25", "are by him expressly identified")])
+def test_bekker_numbers_stand_where_the_line_begins(ref, words):
     at = {str(e["bekker"]): e["at"] for e in yaml.safe_load((SRC / "anchors.yaml").read_text(encoding="utf-8"))}
     assert at[ref].startswith(words)
     assert CFG["anchor_cuts"] is True
+
+
+def test_every_bekker_number_is_found_once_and_in_order():
+    refs, last = [], (0, 0, -1)
+    for e in yaml.safe_load((SRC / "anchors.yaml").read_text(encoding="utf-8")):
+        rx = re.compile(r"\s+".join(re.escape(w) for w in e["at"].split()))
+        hits = [(*k, m.start()) for k, t in PROSE.items() for m in rx.finditer(t)]
+        assert len(hits) == 1, e["bekker"]
+        assert hits[0] > last, f"{e['bekker']} stands before the number ahead of it"
+        last = hits[0]
+        refs.append(str(e["bekker"]))
+    assert len(refs) == len(set(refs)) == 489
 
 
 def test_level_columns_count_smiths_words_as_they_now_stand():

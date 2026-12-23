@@ -3,8 +3,7 @@
 1. Word by word: every difference between the two English texts belongs to one
    accepted card, every accepted card with words shows up once, nothing else differs.
 2. Paragraph breaks: only the four paragraphs and the verse lines are new, none is lost.
-3. Bekker numbers: only the 33 moved ones and 416b1, which has to follow 416a35, stand at another word; each stands where
-   the review page said.
+3. Bekker numbers: all 489 stand at the word the audit names (bekker-audit/result.json, and John's own picks).
 4. 419a15 "object of the organ" and 411b14 "role" are as they were.
 5. 240 italics, each on the words the list names.
 
@@ -16,10 +15,10 @@ import yaml
 HERE = Path(__file__).parent
 CARDS = {c['id']: c for c in json.load(open(HERE / 'cards.json', encoding='utf-8'))}
 ANSWERS = json.load(open(HERE / 'answers.json', encoding='utf-8'))['answers']
-GOAL = {c['bekker']: c['at'] for c in json.load(open(HERE / 'columns.json', encoding='utf-8'))['starts'] if c['moved']}
-GOAL |= {'416a35': 'food is acted upon by', '418b30': 'when it is potentially, not', '419a35': 'found both in air and water', '428b30': 'If then imagination presents no'}
-MOVED = {c['bekker'] for c in json.load(open(HERE / 'columns.json', encoding='utf-8'))['starts'] if c['moved']}
-MOVED |= {'416a35', '418b30', '419a35', '428b30'}
+AUDIT = {r['n']: r['i'] for r in json.load(open(HERE / 'bekker-audit/result.json', encoding='utf-8'))}
+if (HERE / 'bekker-audit/johns-answers.json').exists():
+    AUDIT |= {k: v['i'] for k, v in json.load(open(HERE / 'bekker-audit/johns-answers.json', encoding='utf-8')).items()}
+WORD = re.compile(r"[A-Za-z’'-]+")
 bad = []
 
 
@@ -27,7 +26,7 @@ def load(d):
     """book -> text, breaks {letters before}, ticks {bekker: letters before}, italics"""
     out = {}
     for b in (1, 2, 3):
-        t, brk, tick, ital, flags = '', [], {}, [], {}
+        t, brk, tick, ital, flags, chap = '', [], {}, [], {}, []
         for s in json.load(open(Path(d) / f'book-0{b}.json', encoding='utf-8'))['segments']:
             e = s['english']
             if not e:
@@ -38,13 +37,14 @@ def load(d):
             if e.get('paraStart'):
                 brk.append(at)
             brk += [at + m['offset'] for m in e['markers'] if m['kind'] in ('paragraph', 'section')]
+            chap += [at + m['offset'] for m in e['markers'] if m['kind'] == 'section']
             brk += [at + m.start() + 1 for m in re.finditer('\n', e['text'])]
             for k in e['bekker']:
                 tick[f"{s['column']}{k['n']}"] = at + k['offset']
                 flags[f"{s['column']}{k['n']}"] = k['real']
             ital += [(at + a, at + z) for a, z in e.get('italics', [])]
             t += e['text']
-        out[b] = t, brk, tick, ital, flags
+        out[b] = t, brk, tick, ital, flags, chap
     return out
 
 
@@ -89,28 +89,24 @@ for b in O:
     odd = {k for k in gone if not any(x in k for x in ('Assightis',))}
     if odd or came - want or want - came:
         bad.append(f'book {b} breaks: gone {odd}, new {came - want}, missing {want - came}')
-    # 3. numbers, counted in letters so that dashes and stops do not shift them
-    hyph = lambda s, p: letters(re.sub(r'[^\x00-\x7f]+', '', re.sub(r'\b(sen|sein|psuche|katapsuxis|Phantasia|Phaos)\b', '', s[:p])))
-    pa, pz = {k: hyph(a, p) for k, p in O[b][2].items()}, {k: hyph(z, p) for k, p in N[b][2].items()}
-    for k in sorted(set(pa) | set(pz)):
-        x, y = pa.get(k), pz.get(k)
-        if k in MOVED:
-            if x == y:
-                bad.append(f'{k} did not move')
-            plain = lambda s: re.sub(r'\W', '', s)[:18]
-            if y is None or not plain(z[N[b][2][k]:][:60]).startswith(plain(GOAL[k])[:17]):
-                bad.append(f'{k} stands at {z[N[b][2][k]:][:40]!r}, not {GOAL[k][:30]!r}')
-            seen[k] = 1
-        elif x != y:
-            say = lambda s, d: flat(s[d[k]:d[k] + 40]) if k in d else 'none'
-            bad.append(f'{k} ({O[b][4].get(k)}/{N[b][4].get(k)}): {say(a, O[b][2])!r} -> {say(z, N[b][2])!r}')
+    # 3. every number at the word the audit names (John's own pick first), counted in words from the chapter's start
+    for k, p in N[b][2].items():
+        r = AUDIT.get(k)
+        if r is None:
+            bad.append(f'{k} is not in the audit')
+            continue
+        seen[k] = 1
+        chap = max(q for q in N[b][5] if q <= p)
+        i = len(WORD.findall(z[chap:p]))
+        if i != r or not N[b][4][k]:
+            bad.append(f'{k} stands at word {i}, {z[p:p + 40]!r}, not at word {r}')
 for i, a in ANSWERS.items():
     k = CARDS[i]['kind']
     parts = CARDS[i]['site'].count(' … ') + 1 if i[0] == 'g' else 1
     if a == 'accept' and k not in ('italics', 'para', 'verse', 'bekker') and seen.get(i) != parts:
         bad.append(f'{i} applied {seen.get(i, 0)} times')
-if MOVED - set(seen):
-    bad.append(f'numbers not found: {MOVED - set(seen)}')
+if set(AUDIT) - set(seen):
+    bad.append(f'numbers not found: {set(AUDIT) - set(seen)}')
 for b, w in ((2, 'extending continuously from the object of the organ,'), (1, 'What is the separate role of each')):
     if flat(O[b][0]).count(w) != 1 or flat(N[b][0]).count(w) != 1:
         bad.append(f'{w!r} is not as it was')
@@ -118,7 +114,7 @@ got = [z[a:e] for b in N for z in [N[b][0]] for a, e in N[b][3]]
 want = [re.search(r'\*(.+?)\*', e['at']).group(1) for e in yaml.safe_load(open('sources/da-smith/italics.yaml', encoding='utf-8'))]
 if [flat(g) for g in got] != want:
     bad.append(f'italics: {len(got)} built, {len(want)} listed')
-print(f'{n_diff} places differ; {sum(1 for i in seen if i in CARDS)} cards with words; {len(MOVED)} numbers moved; {len(got)} italics; {len(bad)} problems')
+print(f'{n_diff} places differ; {sum(1 for i in seen if i in CARDS)} cards with words; {len(AUDIT)} numbers placed; {len(got)} italics; {len(bad)} problems')
 for x in bad:
     print('  BAD', x)
 sys.exit(bool(bad))
