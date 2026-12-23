@@ -23,7 +23,7 @@ Opens on the picks: the chapter link, one at a time, headings by face, all five 
 - The lecture heading (John, 2026-12-23, on the book view's question 7: B saved on that page, and "For 7, make it like BOOK I"): large black capitals, set as the site sets "BOOK I" (Oswald 700, 48px, 40px on a phone). The word is English: "Lecture 1" (John, 2026-12-23). `questions/build.cjs` draws it so from now on; `app.html` and the pages made before this show "Lecture 16" in Literata.
 - The "Commentary" link while Aquinas is alone (John, 2026-12-23): "straight to aquinas until more are added". After that it opens the list ruled in question 1.
 - The headings of lecture I.1 (the book view's question 9, 2026-12-23, saved answer B as the coordinating session reports it): the later division. The mock-up already uses it, from `2026-12-05-lectio-rail`.
-- Aristotle's English, Smith or Wallace: open. John, 2026-12-23: "English? I need to see each. Which is newer?" Page "Smith or Wallace?" below.
+- Aristotle's English beside Aquinas is Smith (1931). John, 2026-12-23: "Oh for artistitle's English? Smith". He decided without the page "Smith or Wallace?" below, so it needs no answer. New drawings use Smith; `app.html` and the finished pages still show Wallace. `questions/english.cjs` has Smith cut to the parts of lecture I.1; any other lecture has to be cut when it is drawn.
 - The other choices are being put to him one at a time.
 
 ## What is real and what is missing
