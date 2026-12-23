@@ -61,6 +61,11 @@ for old, new, at in (((1, 15), (2, 1), '1377b16'), ((2, 26), (3, 1), '1403b6')):
         d = D[new]; raw = d['raw']; pre = add + ' ' + head + ' '; k = len(WRE.findall(pre)); assert WRE.findall(pre + raw) == WRE.findall(pre) + WRE.findall(raw)
         d['raw'] = pre + raw; d['ticks'] = [(n, o + len(pre), z) for n, o, z in d['ticks']]; d['units'] = [dict(u, **{x: [w + k for w in u[x]] for x in ('lit', 'loose', 'sup')}) for u in d['units']]; d['added'] = len(WRE.findall(add))
         print('added', new, d['added'], 'words from the source,', k - d['added'], 'from the site;', add[:60], '...', add[-50:], '|', head[:40], '|', raw[:40])
+if SL == 'english':      # Freese divides two chapters elsewhere than the Greek: his I.8 opens with 1365b19-20, his II.4 closes with 1382a20. The Greek goes with its English
+    g = D[1, 7]['greek']; i = next(i for i, (t, w) in enumerate(g) if lineof(t) == '1365b19' and w == 'ἐκ'); D[1, 8]['greek'], D[1, 7]['greek'] = g[i:] + D[1, 8]['greek'], g[:i]
+    g = D[2, 5]['greek']; i = sum(lineof(t) == '1382a20' for t, _ in g); D[2, 4]['greek'], D[2, 5]['greek'] = D[2, 4]['greek'] + g[:i], g[i:]
+    for k in ((1, 7), (1, 8), (2, 4), (2, 5)):
+        mine = {t for t, _ in D[k]['greek']}; D[k]['units'] = [u for u in D[k]['units'] if set(u['g']) <= mine]
 rows, chapters = [], {}; seen_live = {}
 # a live number on the last character of its piece of text has no word after it there, and cut.py leaves it out: it stands before the next piece
 ends = collections.defaultdict(int)

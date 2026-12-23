@@ -7,17 +7,18 @@ for x in [x for x in json.load(open(f'{O}/first-{B}.json')) if x['third']]:
     n = x['n']; t = T[n]; c = C[t['chapter']]; W = c['words']; L = [g[0] for g in c['greek']]; j = L.index(n); opt = {}
     def add(i, who, why=None):
         if i is not None and 0 <= i < len(W): o = opt.setdefault(i, dict(who=[], why=[])); o['who'].append(who); o['why'] += [why] if why else []
-    for r in 'ab':
+    for r in 'ab' if x['third'] != ['read in the wrong chapter'] else '':
         add(x[r]['i'], 'reader ' + r, f"{x[r]['rule']}: {x[r]['why']}" + (' (English too free)' if x[r]['free'] else ''))
         if x[r].get('objection'): add(x[r]['objection']['i'], 'objection ' + r, 'against the rule: ' + str(x[r]['objection'].get('why')))
     add(t['rules'], 'script'); add(t['rules_full'], 'script, full stops only'); add(t['links'], 'links')
-    ks = sorted(opt); key[n] = {LET[k]: dict(i=i, **opt[i]) for k, i in enumerate(ks)}; lo, hi = max(0, ks[0] - 50), min(len(W), ks[-1] + 50); e, p = '', c['wstart'][lo]
+    # a line read in the wrong chapter has no options: show the head of its chapter
+    ks = sorted(opt); span = ks or [0, 40]; key[n] = {LET[k]: dict(i=i, **opt[i]) for k, i in enumerate(ks)}; lo, hi = max(0, span[0] - 50), min(len(W), span[-1] + 50); e, p = '', c['wstart'][lo]
     for i in range(lo, hi):
         s = c['wstart'][i]; e += c['raw'][p:s]; p = s
         if i in opt: e += f'[{LET[ks.index(i)]}] '
         if i % 5 == 0: e += f'‹{i}›'
     e += c['raw'][p:c['wend'][hi - 1]]; run = []; s1 = c['greek'][j][3]
-    for i in range(max(0, ks[0] - 12), min(len(W), ks[-1] + 26)):
+    for i in range(max(0, span[0] - 12), min(len(W), span[-1] + 26)):
         v = '+'.join(c['links'].get(str(i), []))
         if v and run and run[-1][2] == v: run[-1][1] = i
         elif v: run.append([i, i, v])

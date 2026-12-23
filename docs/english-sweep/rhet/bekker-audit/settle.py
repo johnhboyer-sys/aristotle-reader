@@ -22,7 +22,7 @@ def closing(g):
     m = re.search(r"[.\u00b7\u0387;\u037e]", g); return sum(norm(w) not in POST and bool(norm(w)) for w in g[:m.start()].split()) if m and re.search(r'[\u0370-\u03ff\u1f00-\u1fff]', g[m.end():]) else None
 rows = []
 for t in T:
-    n = t['bekker']; x = F[n]; a, b, y = x['a'], x['b'], third.get(n); first = n[-2:] in ('a1', 'b1'); W = C[t['chapter']]['words']; better = None; obj = [r['objection']['i'] for r in (a, b) if r.get('objection')]
+    n = t['bekker']; x = F[n]; a, b, y = x['a'], x['b'], third.get(n); first = n[-2:] in ('a1', 'b1'); W = C[t['chapter']]['words']; better = None; other = x['third'] == ['read in the wrong chapter']; obj = [] if other else [r['objection']['i'] for r in (a, b) if r.get('objection')]
     if 'agreed_better' in x:
         i = obj[1] if obj[1] == t['links'] else obj[0]; how, rule, why, rword = 'R3 both', 'R3', a['objection']['why'], a['i']
     elif y:
@@ -33,7 +33,7 @@ for t in T:
             else: how = 'open'
     else: r = b if b['i'] == t['rules'] else a; i, rule, why, rword, how = r['i'], r['rule'], r['why'], r['i'], 'two'
     if n in FIX: i, why = FIX[n]['i'], FIX[n]['why']; rule = FIX[n].get('rule', rule); how, better = FIX[n].get('how', 'fix'), FIX[n].get('better')
-    rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=why, rules_word=rword, better=better, free=bool(y['free'] if y else False), readers=[a['i'], b['i']] + ([y['i']] if y else []), objections=obj, script=t['rules'], script_rule=t['by'],
+    rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=why, rules_word=rword, better=better, free=bool(y['free'] if y else False), readers=([] if other else [a['i'], b['i']]) + ([y['i']] if y else []), objections=obj, script=t['rules'], script_rule=t['by'],
         script_full_stops=t['rules_full'], live=t['live'], live_chapter=t['live_chapter'], live_real=t['live_real'], closing=closing(t['greek']), added=i < C[t['chapter']]['added'], greek=t['greek'], words=' '.join(W[i:i + 6]), sent=x['third']))
 bad = []; ns = [r['n'] for r in rows]; want = [g[0] for k in C if k[0] in BK for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0])]
 if ns != want: bad.append(f'numbers: missing {set(want) - set(ns)}, extra {set(ns) - set(want)}, or out of order')

@@ -6,10 +6,12 @@ for g in range(1, N + 1):
     a, b = (json.load(open(f'{D}/answers/{B}{g}-{x}.json')) for x in 'ab'); assert [x['n'] for x in a] == [x['n'] for x in b] == json.load(open(f'{D}/packets/{B}{g}.json')), g
     out += [dict(n=x['n'], a=x, b=y) for x, y in zip(a, b)]
 # Roberts I went to the readers before stops after a bracket or quotation mark were counted: where the count changed and the rule uses it, a third reads with the new count
+OTHER = {'1365b20'} if O.rstrip('/').endswith('english') else set()      # Freese I.7 went out with this line, whose English is in his I.8; the deciding reader places it afresh
 import os; RECOUNT = json.load(open(os.path.dirname(os.path.abspath(__file__)) + '/recount.json')) if B == '1' and O.rstrip('/').endswith('ross') else []
 assert [x['n'] for x in out] == list(T), 'not every number once, in order'
 for x in out:
     t, a, b = T[x['n']], x['a'], x['b']; d = abs(a['i'] - b['i']); why = []; oa, ob = a.get('objection'), b.get('objection'); first = bool(re.search(r'[ab]1$', x['n']))
+    if x['n'] in OTHER: x.update(gap=0, third=['read in the wrong chapter'], rules=t['rules'], by=t['by']); continue
     both = first and oa and ob and abs(oa['i'] - ob['i']) <= 2          # setting 3: both object to R3's word and agree on a better one
     if both: x['agreed_better'] = [oa['i'], ob['i']]
     else:
