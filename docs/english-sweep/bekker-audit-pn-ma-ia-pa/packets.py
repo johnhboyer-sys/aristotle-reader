@@ -3,18 +3,21 @@ python3 -I packets.py OUT READ      writes READ/packets/<g>.md and <g>.json (the
 import json, os, sys
 O, D = sys.argv[1:3]; C = json.load(open(f'{O}/chapters.json')); T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}
 for x in ('packets', 'a', 'b', 'c'): os.makedirs(f'{D}/{x}', exist_ok=True)
-SETS = [('pn', 11, lambda k: k.split('.')[0] in 'Sens Mem Somn Insomn DivSomn Long Juv'.split()), ('ma', 2, lambda k: k.startswith('MA.')), ('ia', 3, lambda k: k.startswith('IA.')), ('pa1', 2, lambda k: k.startswith('PA.1.')),
-        ('pa2', 4, lambda k: k.startswith('PA.2.')), ('pa3', 4, lambda k: k.startswith('PA.3.')), ('pa4', 6, lambda k: k.startswith('PA.4.'))]
+# pn-1 to pn-4 went out first; the later packets are larger, so that fewer readers are needed
+W1 = 'Sens Mem Somn Insomn DivSomn Long Juv'.split(); inn = lambda *ks: lambda k: k in ks
+SETS = [('pn', 1, 1, inn('Sens.1.1', 'Sens.1.2', 'Sens.1.3')), ('pn', 2, 1, inn('Sens.1.4', 'Sens.1.5')), ('pn', 3, 1, inn('Sens.1.6', 'Sens.1.7')), ('pn', 4, 1, lambda k: k.startswith('Mem.')),
+        ('pn', 5, 4, lambda k: k.split('.')[0] in W1[2:]), ('mi', 1, 2, lambda k: k[:3] in ('MA.', 'IA.')), ('pa1', 1, 1, lambda k: k.startswith('PA.1.')),
+        ('pa2', 1, 2, lambda k: k.startswith('PA.2.')), ('pa3', 1, 2, lambda k: k.startswith('PA.3.')), ('pa4', 1, 3, lambda k: k.startswith('PA.4.'))]
 of = {}
 for t in T.values(): of.setdefault(t['chapter'], []).append(t['bekker'])
 tot = 0
-for name, N, fit in SETS:
+for name, start, N, fit in SETS:
     ks = [k for k in C if fit(k)]; total = sum(len(of.get(k, ())) for k in ks); groups, run = [[]], 0
     for k in ks:
         size = len(of.get(k, ()))
         if groups[-1] and run + size / 2 > total * len(groups) / N and len(groups) < N: groups.append([])
         groups[-1].append(k); run += size
-    for g, gs in enumerate(groups, 1):
+    for g, gs in enumerate(groups, start):
         out, mine = [], []
         for k in gs:
             c = C[k]; w, b, ch = k.split('.'); out.append(f'# {w}, book {b}, chapter {ch}\n\n## Greek\n')
