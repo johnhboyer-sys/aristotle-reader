@@ -1,6 +1,6 @@
 """Packs that show a whole section: python3 -I packs.py draft|read|outside [share ...]. draft -> pack-<share>.txt, every short heading (../short/headings.json);
 read (after out-<share>.json) -> read-<share>.txt, the parts with a mode or a fix, with nothing said of what the heading was or why;
-outside (after merge.py) -> outside/items-<share>.txt, every heading as it now stands, for a model of another family.
+outside (after merge.py) -> outside/items-<share>.txt, every part with its mode and both wordings, or its one heading, for a model of another family.
 
 A section is a parent with all the parts under it, and its Latin runs to the end of the last of them, since the end decides what a heading may say.
 """
@@ -17,7 +17,7 @@ SHARES = {'meta-1': [('Meta', 'M1'), ('Meta', 'M2')], 'meta-2': [('Meta', 'M3'),
 HEADS = json.load(open(H.parent / 'short/headings.json', encoding='utf-8'))
 share = lambda s: [h for w, p in SHARES[s] for h in HEADS if h['work'] == w and h['id'].startswith(p)]
 judged = lambda e: e['mode'] != 'none' or bool(e.get('fix'))   # what the second reader sees
-STEP = re.compile(r'(Direct |Indirect |First |Second |Two |An? )?(Proof|Refutation|Repl|Argument|Objection|Solution|Conclusion|Answer|Confirmation|Sign|Example|Doubt)', re.I)
+STEP = re.compile(r'(Direct |Indirect |First |Second |Two |An? )?(Proof|Refutation|Repl|Argument|Objection|Solution|Conclusion|Answer|Confirmation|Signs?\b|Example|Doubt)', re.I)
 
 
 def reading(name):
@@ -63,7 +63,8 @@ def main(kind, names):
             c |= {k: e.get('ask') or e.get('fix') or c[k] for k, e in first.items()}
             items = [h for h in items if judged(first[h['work'], h['id']])]
         if kind == 'outside':
-            c = {(h['work'], h['id']): h['new'] for h in json.load(open(H / 'headings.json', encoding='utf-8'))}
+            first = {(h['work'], h['id']): h for h in json.load(open(H / 'headings.json', encoding='utf-8'))}
+            c = {k: h.get('ask') or h.get('fix') or h['last'] for k, h in first.items()}
         want, works, fams = {(h['work'], h['id']) for h in items}, {}, {}
         for h in items:
             w = works.setdefault(h['work'], Work(h['work']))
@@ -82,10 +83,14 @@ def main(kind, names):
                 if n['parent'] == pid:
                     me = (wn, n['id']) in want
                     seen += me
-                    L.append(f'{">>" if me else "  "} [{n.get("first", "")}] {say(n) if kind != "read" or not me else ""}' + (f'      id {n["id"]}' if me else ''))
-                    if me and kind == 'read':
+                    L.append(f'{">>" if me else "  "} [{n.get("first", "")}] {say(n) if kind == "draft" or not me else ""}' + (f'      id {n["id"]}' if me else ''))
+                    if me and kind != 'draft':
                         e = first[wn, n['id']]
-                        L += [f'      {x}: {e[x]}' for x in ('ask', 'tell', 'fix') if e.get(x)] + [f'      mode given: {e["mode"]}']
+                        if kind == 'outside' and e['mode'] == 'none':
+                            L.append(f'      heading: {say(n)}')
+                        else:
+                            L += [f'      {x}: {e[x]}' for x in ('ask', 'tell', 'fix') if e.get(x)]
+                        L.append(f'      mode given: {e["mode"]}')
                     L += [f'        - [{m.get("first", "")}] {say(m)}' for m in w.ns if m['parent'] == n['id']]
             t, last = w.latin(par)
             if len(t) <= 4500:
