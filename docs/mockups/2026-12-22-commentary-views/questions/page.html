@@ -7,7 +7,7 @@
 <meta name="claude:search" content="One design question for a Greek and English reader of Aristotle's De anima with its commentaries: {{Q}} The pictures switch in place, and a button saves the choice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Sofia+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus&family=Literata:opsz,wght@7..72,400;7..72,600&family=Sofia+Sans:wght@500;600;700&display=swap">
 <style>
 :root{color-scheme:light;--bg:#dfddd5;--ink:#141413;--mid:#55544f;--edge:#b9b7ae;--red:#b42419;--bar:#1d1c1a;--on:#f1f0eb;--off:#c9c7bf}
 :root[data-mode=dark]{color-scheme:dark;--bg:#0b0b0a;--ink:#e6e5df;--mid:#aeaca5;--edge:#45433e;--red:#ff7b70;--bar:#2a2926}
@@ -16,7 +16,20 @@ body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.45 "Sofia Sa
 main{max-width:1240px;margin:0 auto;padding:22px 16px 120px}
 h1{font:600 30px/1.1 Literata,Georgia,serif;margin:0 0 8px;text-wrap:balance}
 p{margin:0}
-.ask{font-size:18px;max-width:44em}
+.ask{font-size:18px;max-width:44em;text-wrap:pretty}
+.ask+.ask{margin-top:8px}
+.same{margin-top:40px}
+.same>h2{font-size:24px}
+.same article{border-top:1px solid var(--edge);margin-top:16px;padding:16px 0 12px}
+.same h3{font:600 22px/1.25 Literata,Georgia,serif;margin:0 0 10px}
+.same h3 span{font:600 16px/1 "Sofia Sans",system-ui,sans-serif;color:var(--red);white-space:nowrap;margin-left:6px}
+.same h4{font:700 17px/1.2 "Sofia Sans",system-ui,sans-serif;margin:0 0 5px}
+.tri{display:grid;gap:18px}
+.gr{font:400 19px/1.5 "Gentium Book Plus",Literata,Georgia,serif}
+.gr p{position:relative;padding-left:68px;text-indent:-14px}
+.gr b{position:absolute;left:0;top:3px;width:46px;text-align:right;text-indent:0;font:500 14px/1.6 "Sofia Sans",system-ui,sans-serif;color:var(--mid)}
+.en p{font:400 18px/1.55 Literata,Georgia,serif}
+.en p+p{text-indent:1.2em}
 .opts{margin:20px 0 0}
 [hidden]{display:none!important}
 h2{font:700 20px/1.2 "Sofia Sans",system-ui,sans-serif;margin:0}
@@ -51,18 +64,20 @@ dialog img{width:var(--w);max-width:none;border:0}
   .vd img{max-width:none}
   .vp,.on{display:none}.opt .dk{display:block}
   .big{cursor:default}
+  .tri{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+  .gr{padding-top:22px}
 }
 </style>
 </head>
 <body>
 <main>
 <h1>{{T}}</h1>
-<p class="ask">{{Q}}</p>
+<p class="ask">{{Q}}</p>{{FACTS}}
 <div class="opts" id="opts">
 {{FIGS}}
 </div>
 <p class="rec">{{REC}}</p>
-</main>
+{{MORE}}</main>
 <div class="bar"><div class="row"><div role="group" aria-label="Show" style="display:flex;gap:8px;flex:none">{{TABS}}</div><button id="go">Choose A</button></div><p id="say" role="status"></p></div>
 <dialog id="zoom" aria-label="Laptop picture"><img id="zi" alt=""><button id="shut">Close</button></dialog>
 <script>

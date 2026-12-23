@@ -1,6 +1,6 @@
 /* node questions/check.cjs OUT [SHOTS]   the finished pages: pictures load and switch in place, nothing runs sideways, a tap says saved only when it is */
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), http = require('http');
-const [OUT, SH] = process.argv.slice(2), qs = fs.readdirSync(OUT).filter(x => /^q\d\w?$/.test(x)); let bad = 0, n = 0;
+const [OUT, SH] = process.argv.slice(2), qs = fs.readdirSync(OUT).filter(x => /^q(\d\w?|en)$/.test(x)); let bad = 0, n = 0;
 if (!qs.length) { console.log('FAIL nothing to check'); process.exit(1); }
 const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
 const fake = mode => { let v = JSON.parse(sessionStorage.v || 'null'), ls = []; const snap = () => ({ exists: !!v, data: () => v, metadata: { fromCache: false, hasPendingWrites: false } });
@@ -29,5 +29,14 @@ const fake = mode => { let v = JSON.parse(sessionStorage.v || 'null'), ls = []; 
     if (mode === 'ok') { ok(g === 'Saved: B', id + ' ' + g); ok(await p.evaluate(() => PATH) === 'answers/choice', id + ' path'); const z = await p.$$eval('[data-t]', a => a.map(b => b.dataset.t).filter(x => x !== 'B').at(-1)); await p.click(`[data-t=${z}]`); ok(await t('#go') === 'Change to ' + z && (await t('#say')).startsWith('Saved: B'), id + ' change'); await p.click('#go'); await p.waitForTimeout(200); await p.reload(); await p.waitForTimeout(400); ok((await t(await p.evaluate(v => document.querySelector('[aria-pressed=true]').dataset.t === v, z) ? '#go' : '#say')).startsWith('Saved: ' + z), id + ' after a reload'); if (SH) await p.screenshot({ path: `${SH}/${q}-saved.png` }); }
     else { ok(g === 'Choose B' && s.startsWith('Not saved'), `${id} says "${g}" "${s}"`); if (SH && mode === 'fail') await p.screenshot({ path: `${SH}/${q}-fail.png` }); } await c.close(); };
   await Promise.all(qs.flatMap(q => [one(q, 390, 'light'), one(q, 390, 'dark'), one(q, 360, 'light'), one(q, 1440, 'light'), one(q, 1440, 'dark')])); await Promise.all(qs.flatMap(q => ['ok', 'none', 'fail', 'lost'].map(m => save(q, m))));
+  /* no two options may look the same in their first picture, on phone or laptop: at least 1 dot in 2,000 must plainly differ */
+  const twins = require('child_process').execFileSync('python3', ['-I', '-c', `import sys, glob, os, itertools
+from PIL import Image, ImageChops
+for q in sys.argv[2:]:
+    for v in ('p-light', 'p-dark', 'd-light', 'd-dark'):
+        fs = sorted(glob.glob(os.path.join(sys.argv[1], q, '?1-' + v + '.webp'))); im = [Image.open(f).convert('L') for f in fs]
+        same = len(fs) < 2 or any(a.size == b.size and sum(ImageChops.difference(a, b).histogram()[60:]) * 2000 < a.width * a.height for a, b in itertools.combinations(im, 2))
+        print(q, v, 'same' if same else 'differ')`, OUT, ...qs], { encoding: 'utf8' }).trim().split('\n');
+  ok(twins.length === qs.length * 4, 'pictures compared'); twins.forEach(x => ok(x.endsWith('differ'), x + ': two options look the same'));
   await b.close(); srv.close(); console.log(`${qs.length} pages, ${n} checks, ${bad} failed`); process.exit(bad ? 1 : 0);
 })();

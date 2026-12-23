@@ -1,8 +1,8 @@
-/* One page per question. node questions/build.cjs OUT [1 2 2b 4 4b 5]
+/* One page per question. node questions/build.cjs OUT [1 2 2b 4 4b 5 en]   (en needs DA_DATA, see english.cjs)
    Takes the pictures from ../app.html, served at BASE, and writes OUT/q1 … OUT/q5, each a page and its pictures. */
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process'), { chromium } = require('playwright');
 const [OUT, ...only] = process.argv.slice(2), BASE = process.env.BASE || 'http://localhost:8811/2026-12-22-commentary-views/app.html';
-const opening = require('./opening.cjs'), { rail: tabs } = require('./rail.cjs');
+const opening = require('./opening.cjs'), { rail: tabs } = require('./rail.cjs'), english = require('./english.cjs');
 const P = [390, 844], D = [1440, 900];
 /* small changes to the mock-up that only a picture needs */
 const noBarLink = `document.querySelector('#allc')?.remove()`;
@@ -25,6 +25,8 @@ const whole = `{const s=document.querySelector('.side'),t=s.querySelector('.top'
 const heads = d => ({ hash: 'lecture/2.16', q: 'near=names&depth=' + d, js: '', p: { vp: [1024, 1500], js: narrow, part: '.ar' }, d: { vp: [1440, 1250], clip: [304, 190, 1136, 1060] } });
 const start = (lec, v) => ({ hash: 'lecture/' + lec, q: 'depth=face&near=group', js: (lec === '3.7' ? opening.parts37 + ';' : '') + opening.face(v), d: { clip: [304, 60, 1136, 780] } });
 const tab = (lec, t) => ({ hash: 'lecture/' + lec, q: 'depth=face&near=' + (t === 'lec' ? 'names' : 'group'), js: opening.face('aligned') + ';' + tabs(t), d: { vp: [1440, 1160] } });
+/* on a phone the rail stays shut, so the English can be seen */
+const beside = who => { const s = tab('1.1', 'lec'), js = rest => () => (who === 'smith' ? english.smith() + ';' : '') + rest; return { ...s, d: {}, p: { js: js(opening.face('aligned')) }, js: js(s.js) }; };
 const Q = [
   { n: 1, t: 'Way in from the reader', q: 'How should a reader get from Aristotle’s text to the commentary?',
     rec: 'I recommend A. It is one link a chapter. A comment begins on 35 of the first 54 lines, so red numbers crowd the margin.',
@@ -54,6 +56,10 @@ const Q = [
     o: [['One at a time', 'A tap on a name changes the commentator', [['', shot('one/philoponus/402a4')], ['After a tap on Simplicius', shot('one/simplicius/402a4')]]],
         ['All under the text', 'Each one’s opening words under the passage', [['', shot('under/402a4')], ['After a tap on Philoponus', shot('under/402a4', '', open)]]],
         ['Both', 'One at a time, with “All” after the names', [['', shot('one/philoponus/402a4', '', all)], ['After a tap on All', shot('under/402a4')]]]] },
+  { n: 'en', title: 'Smith or Wallace?', t: '', q: 'Which English of Aristotle should stand beside Aquinas?',
+    facts: ['Smith (Oxford, 1931) is newer than Wallace (Cambridge, 1882). The site has both now and opens with Smith.', 'Wallace is out of copyright. Smith is too in Britain, and in the US from January 1, 2027 at the latest.'],
+    rec: 'I recommend A. Smith keeps closer to the Greek, and his words for it (actuality, substance, impassible) are the ones in the English of Aquinas.',
+    o: [['Smith', 'Oxford, 1931', [['', beside('smith')]]], ['Wallace', 'Cambridge, 1882', [['', beside('wallace')]]]], more: english.html },
 ].filter(q => !only.length || only.includes(String(q.n)));
 const L = 'ABC', esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 (async () => {
@@ -69,7 +75,7 @@ const L = 'ABC', esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     await p.addStyleTag({ url: 'https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap' });
     await p.addStyleTag({ content: '.nt h2{color:var(--ink)}.lh h1,main .lh h1{font:700 48px/.9 Oswald,sans-serif;letter-spacing:.005em;text-transform:uppercase;margin:8px 0 10px}@media(max-width:900px){.lh h1,main .lh h1{font-size:40px}}' });
     if (!(await p.evaluate(() => document.fonts.load('700 48px Oswald'))).length) bad.push(j.f + ' has no Oswald');
-    const js = own.js || j.s.js; if (js) { await p.evaluate(js); await p.waitForTimeout(500); }
+    let js = own.js || j.s.js; if (typeof js === 'function') js = js(); if (js) { await p.evaluate(js); await p.waitForTimeout(500); }
     if (await p.evaluate(() => document.body.dataset.ok) !== j.s.hash) bad.push(j.f + ' is not the page asked for');
     let clip = own.clip && { x: own.clip[0], y: own.clip[1], width: own.clip[2], height: own.clip[3] };
     if (own.part) { await p.evaluate(() => scrollTo(0, 0)); const r = await p.locator(own.part).first().boundingBox(); clip = { x: r.x, y: r.y, width: 390, height: 1240 }; }
@@ -87,8 +93,8 @@ for f in sys.stdin.read().split():
 ${fs1.map(([cap], k) => { const p = at(i, k, 'p'), d = at(i, k, 'd'); return `<figure>${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}${['p', 'd'].map(v => { const lap = v === 'd', z = lap ? d : p, own = Array.isArray(what) && !k ? `<span>${esc(what[+lap])}</span>` : '', alt = esc(`${name}: ${cap || [].concat(what).at(lap ? -1 : 0)}`).replace(/"/g, '&quot;'), im = `<img data-f="${L[i].toLowerCase()}${k + 1}" data-v="${v}" alt="${alt}${lap ? ', laptop' : ', phone'}" style="--r:${z.join('/')};--w:${z[0]}px">`;
       return `<div class="v${v}"><p class="on">${lap ? 'Laptop' : 'Phone'}${own}</p>${lap ? `<button class="big" aria-label="Enlarge: ${alt}">${im}</button>` : im}</div>`; }).join('')}</figure>`; }).join('\n')}
 </section>`).join('\n');
-    const T = `${q.n}. ${q.t}`;
-    fs.writeFileSync(path.join(dir, 'index.html'), tpl.replaceAll('{{T}}', esc(T)).replaceAll('{{Q}}', esc(q.q)).replace('{{REC}}', esc(q.rec)).replace('{{FIGS}}', figs)
+    const T = q.title || `${q.n}. ${q.t}`;
+    fs.writeFileSync(path.join(dir, 'index.html'), tpl.replaceAll('{{T}}', esc(T)).replaceAll('{{Q}}', esc(q.q)).replace('{{REC}}', esc(q.rec)).replace('{{FACTS}}', (q.facts || []).map(x => `<p class="ask">${esc(x)}</p>`).join('')).replace('{{MORE}}', () => q.more ? q.more() : '').replace('{{FIGS}}', figs)
       .replace('{{TABS}}', q.o.map(([name], i) => `<button data-t="${L[i]}" aria-pressed="${!i}" aria-label="${L[i]}, ${esc(name)}">${L[i]}</button>`).join('')).replace('{{NAMES}}', JSON.stringify(Object.fromEntries(q.o.map((o, i) => [L[i], o[0]]))))); }
   bad.forEach(x => console.log('FAIL', x)); console.log(jobs.length, 'pictures,', bad.length, 'faults'); process.exit(bad.length ? 1 : 0);
 })();

@@ -18,14 +18,17 @@ Opens on the picks: the chapter link, one at a time, headings by face, all five 
 - The opening of a lecture (John, 2026-12-23): "2b. A all the way". One list, on laptop and phone: the outer headings in one small size, the last one large. On a laptop the marks stand in the margin and the ranges over the English; on a phone the path and range stand on a line above each heading. The drawing is `aligned` in `questions/opening.cjs`; `app.html` still has the old opening.
 - Way in from the reader (John, 2026-12-23): A, the "Commentary" link that opens a list of commentators, on phone and laptop. "For 1, the new a looks good." On the laptop: "Yeah but it might need to change once we add more commentators." So the list must be able to grow, and he expects to look at it again; the row of names along the top of the commentary page has the same limit. Open: what the link does where a chapter has only Aquinas.
 - Contents list (John, 2026-12-23, on the book view's question 3): "For 3, a". The open lecture shows all its parts. The pictures for question 4 already do.
-- The rail (John, 2026-12-23, on question 4): "we want to emphasize the divisions relative to Aristotle's book and chapter divisions (this is the Aristotle reader, not aquinas reader). So add that to c and then we have two options (tabs at top: by lectures; by divisio) or something like that", then "Tabs at top of rail". So C, the whole group, stands, set out by chapter, with two tabs at the top of the rail. Drawn on page 4b, which asks which tab opens first.
+- The rail (John, 2026-12-23, on question 4): "we want to emphasize the divisions relative to Aristotle's book and chapter divisions (this is the Aristotle reader, not aquinas reader). So add that to c and then we have two options (tabs at top: by lectures; by divisio) or something like that", then "Tabs at top of rail". So C, the whole group, stands, set out by chapter, with two tabs at the top of the rail. Drawn on page 4b, where he saved A (2026-12-23): the rail opens on "By lectures".
 - Color (John, 2026-12-23, on the book view's question 6): "For 6: both black". Aquinas's headings and the Greek lemmata are both black. Red stays for line numbers and the reader's place in the contents. Page 5 has the black lemma since 2026-12-23; `app.html` was drawn before this and still shows it in red.
-- The lecture heading (John, 2026-12-23, on the book view's question 7: B saved on that page, and "For 7, make it like BOOK I"): large black capitals, set as the site sets "BOOK I" (Oswald 700, 48px, 40px on a phone). "Lecture" or "Lectio" is not ruled. `questions/build.cjs` draws it so from now on; `app.html` and the pages made before this show "Lecture 16" in Literata.
+- The lecture heading (John, 2026-12-23, on the book view's question 7: B saved on that page, and "For 7, make it like BOOK I"): large black capitals, set as the site sets "BOOK I" (Oswald 700, 48px, 40px on a phone). The word is English: "Lecture 1" (John, 2026-12-23). `questions/build.cjs` draws it so from now on; `app.html` and the pages made before this show "Lecture 16" in Literata.
+- The "Commentary" link while Aquinas is alone (John, 2026-12-23): "straight to aquinas until more are added". After that it opens the list ruled in question 1.
+- The headings of lecture I.1 (the book view's question 9, 2026-12-23, saved answer B as the coordinating session reports it): the later division. The mock-up already uses it, from `2026-12-05-lectio-rail`.
+- Aristotle's English, Smith or Wallace: open. John, 2026-12-23: "English? I need to see each. Which is newer?" Page "Smith or Wallace?" below.
 - The other choices are being put to him one at a time.
 
 ## What is real and what is missing
 
-- Aristotle's Greek is the site's. The English is Wallace (1882), not Smith (1931), whose US copyright is not certainly free before 2027.
+- Aristotle's Greek is the site's. The English in `app.html` is Wallace (1882). This was this session's choice, made because the brief allowed no English in copyright but Foster and Humphries, and Smith (1931) may be in US copyright until the end of 2026. The brief does not name Smith, and the site already serves his translation.
 - Aquinas is whole: 56 lectures, 874 paragraphs, Latin and Foster–Humphries. The division is the 659 parts from `2026-12-05-lectio-rail`.
 - The four Greek commentators are held for 402a1–403a2 only, which is part of I.1. Everywhere else the page says "Not here yet".
 - Five lectures treat parts of two chapters: I.2, I.11, II.6, III.11, III.16. The chapter page shows which paragraphs treat which.
@@ -52,6 +55,7 @@ John, 2026-12-23: "For each, I need a single artifact." Each open question has i
 | 2b | The opening of a lecture | https://claude.ai/artifact/TQZFopRPRCZXpt68BtiaLv |
 | 4 | Neighbouring lectures in the rail | https://claude.ai/artifact/QdzA8D5EK5nFU3Txkic8cT |
 | 4b | The rail by book and chapter | https://claude.ai/artifact/Si1DXnMGNZdfbqfCAkkoT5 |
+|  | Smith or Wallace? | https://claude.ai/artifact/TD7cvddk3CazJjppoAtHza |
 | 5 | Comparing commentators | https://claude.ai/artifact/MbuG8U8Y2eVwDiXPr59cAY |
 
 `questions/build.cjs OUT` takes the pictures from `app.html` (serve `docs/mockups` on port 8811 first) and writes the pages; `questions/check.cjs OUT` checks them. A saved choice is the document `answers/choice` in the page's own database. On a phone, pages 2b, 4, 4b and 5 show the laptop picture under the phone one, and a tap enlarges it.
@@ -61,5 +65,7 @@ On 1, John first said: "I incline toward A but it should not dump you directly o
 Question 2b is drawn by `questions/opening.cjs` over `app.html`, for its pictures only; `questions/opening-check.cjs` checks that every heading keeps its words, marks, range and typeface (`--prove` breaks a copy first). The most headings that open on one line in a lecture is seven, twice: 412a6 (Book II, lecture 1) and 429a10 (Book III, lecture 7). Next come 419b4 with six, and 405b31 and 424b22 with five. The part that names the whole lecture is not counted, since it stands under the lecture's number. For the picture of 429a10 the Greek and Wallace were cut where the first two parts begin; that cut is not in `data/`.
 
 Question 4b is drawn by `questions/rail.cjs` over `app.html`, for its pictures only. "By lectures" lists every chapter of the book with the lectures on it; a lecture on two chapters stands under both, with the lines it treats in each. "By division" is C with each chapter named where it begins. De anima has no chapter titles on the site, so a chapter shows its number and lines. `questions/rail-check.cjs` checks both tabs for all 56 lectures, on phone and laptop (`--prove` breaks a copy first). Of the 29 chapters, 28 begin where a part begins; I.2 does not, since one part runs from 403a29 to 403b23, and that part is marked "to I.2".
+
+"Smith or Wallace?" is drawn by `questions/english.cjs`, which reads both translations from the site's own data (`DA_DATA=folder node questions/build.cjs OUT en`), so no text of Smith's is stored here beyond the words that mark where a passage begins and ends. `questions/english-check.py` compares the passages with that data word for word, and with the archive.org text of the 1931 and 1882 printings.
 
 "Both" in 1 and 5 is drawn for the picture only; `app.html` does not have it.
