@@ -160,7 +160,8 @@ not deployed. Files: `docs/english-sweep/da-smith/`.
   compared with the print: 23 are on the printed line, and 13 are estimates kept
   one line off it. `columns.json` marks each (`lines_from_print`).
 - **With Level columns off, Greek and English line up again in fewer places**: 45
-  rows before, 38 now, most of it in Book I (I.3 is now one long row). The reader
+  rows on live, 38 with the print's numbers, 30 with ours (2026-12-23); the longest row is
+  6 columns, 5 on live, most of it in Book I (I.3 is now one long row). The reader
   starts a row where an English column begins a paragraph; the old guesses often
   fell on a paragraph, the printed numbers often do not. With Level columns on
   (the default) the two sides are as level as before, or closer.
@@ -174,12 +175,15 @@ rules' on two, his own on 408a20. `apply_audit.py`, from the repo root, writes
 superseded; do not run it again. Open with him: whether a raised dot and a question mark
 end a Greek sentence. It would move six more numbers here by over two words (REPORT.md).
 
-**Tested on a copy of main, not released (2026-12-23).** With the rules' word on all ten:
-`build:public` passed (7,563 pages, 414,629 links, 0 broken), only De anima's data changed
-and its words did not, the five data gates pass, and all 489 numbers stand on their words.
-Pipeline 4,419, app 258, scripts 337 with the browser proofs, shared 2,206; 3 shared tests
-in `s1-round3-real` fail anywhere but John's laptop, for want of a file in `/private/tmp`.
-svelte-check has 0 errors on a clean install. The release still needs John's word.
+**Tested on a copy of main, not released (2026-12-23), with John's ten answers in.**
+`build:public` passed (7,563 pages, 414,629 links, 0 broken). Only De anima's data and the
+search and phrase files made from it changed; its words did not. All 489 numbers stand on
+their words, and the five data gates pass. Pipeline 4,419, app 258, scripts 337 with the
+browser proofs, shared 2,206. The 3 tests in `s1-round3-real` need `/private/tmp`, and pass
+with that path changed. svelte-check: 0 errors. `level.py` changes nothing on a second run,
+and `english-corrections.json` has main's 3,160 entries. The three quoted phrases on
+`claude/nice-cerf-75dwsl` still need the new words: 49 of 56 lectures check as they are,
+56 of 56 with the phrases changed. The release needs John's word.
 
 **John, on the call, 2026-12-23: place the numbers ourselves, "for everything" (transcript).** An edition's
 numbers mark a printed line, and where that line begins is partly an accident of the
