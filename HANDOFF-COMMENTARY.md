@@ -6,21 +6,21 @@ John wants to read a commentary on Aristotle as a book: one commentator, with Ar
 
 ## Where it stands
 
-- **The book view, D, is finished as a mock-up**, but for seven rulings. Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
+- **The book view, D, is finished as a mock-up**, but for the rulings under "Waiting on John". Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
 - **The build plan is `docs/commentary-build-plan.md`.** Before anyone builds, a model of another family has to review it (step 0). That has not been done.
 - Branch `claude/determined-darwin-ldae53`, taken from `claude/charming-pasteur-j0kmh9` (150f1409). Not merged with `main`. No pull request.
 
 | To look at | |
 |---|---|
 | D, as of today | https://claude.ai/artifact/8J6rg43dJ357NyPf8Vptha |
-| The seven rulings, with pictures | https://claude.ai/artifact/7c8ch1Hrht3xqw1h8ktZdm (source `r11/rulings/`) |
+| All seven rulings on one page (older; each now has its own, below) | https://claude.ai/artifact/7c8ch1Hrht3xqw1h8ktZdm (source `r11/rulings/`) |
 | D as John last commented on it (version 48) | https://claude.ai/artifact/83BZEsmwNjTWv5uDPYdMg3; threads at https://claude.ai/code/artifact/38fdf6a3-89ca-427d-9c2f-b9a143cde4f8. Do not publish over it unless he says so |
 
 **Other sessions.** Two were at work on 2026-12-22. One prepares the texts, on `claude/nice-cerf-75dwsl`: a script for any lecture of Aquinas (`tools/aquinas_lecture.py`), its checks, and a placement file for each lecture in `sources/aquinas-da/placement/`. The other draws the views around D (by chapter, the whole division, comparison, depth, neighbouring lectures), on `claude/blissful-curie-p286lm`, in `docs/mockups/2026-12-22-commentary-views/`. They own `sources/`, new data files, `r11/B` and the new views folder. The plan marks what depends on each.
 
 ## Start the build
 
-1. Read `docs/commentary-build-plan.md`. Ask John whether the outside review is done, and for his answers to the seven rulings.
+1. Read `docs/commentary-build-plan.md`. Ask John whether the outside review is done, and for his answers to those still open below.
 2. Branch from `main`, and bring in this branch, then the two others as they finish.
 3. Begin at step 1, the gate that keeps the feature off the public site. Steps 1 to 7 need neither of the other sessions.
 
@@ -30,17 +30,27 @@ The mock-up is in `docs/mockups/2026-11-30-commentary-compare/`: `r11/D/index.ht
 
 ## Waiting on John
 
-Pictures and recommendations are on the rulings page. Rulings 1, 2 and 6 overlap with the views session's page: on depth it favours every level indented, where I favour path marks; on the way in we agree. One answer settles each for both.
+Since 2026-12-23 each question has a page of its own (John: "For each, I need a single artifact"). A tap on mine is stored in that page's database at `answer/choice`. The numbers here are the rulings page's; the number of the single page is in brackets.
 
-1. **Levels** in the contents: one of A to D. I recommend C, the way down to where you are.
-2. **Path marks on the laptop**, as on the phone. I recommend yes. This also answers the open question of depth in the whole division (every level indented; the indent stopping at the sixth; the outline stopping at the sixth): marks in place of indents. How the marks read on his phone is still to be heard.
-3. **Red**: headings and lemmata red, as now, or black. I recommend black, by his rule of 12 November for the reader.
-4. **The lecture's heading** in the site's Oswald. I recommend yes.
-5. **The unused draft English of Aquinas** in D's data. I recommend deleting it.
-6. **The way in from the reader**: the word "Commentary" by a chapter's lines, or dots by the lines. I recommend the word. On 2026-12-23 John leaned to it, with one change: a tap opens a drawer to pick the commentator, not one commentary directly. Not yet a ruling; the views session is redrawing it for him to confirm (plan §3).
-7. **Lect. 1's headings.** D has those of 1 December ("Making the hearer well disposed"); the division of Book I he read later has others ("Dignity and usefulness of the science of the soul"). I recommend one division everywhere, the later.
+**Ruled**
 
-Also: which commentators come out first (I suggest Aquinas alone), and where readers report a mistake in an AI translation.
+- **Depth in the contents** (2026-12-23): every level indented. "indent works best for rail, not so well for the main reader. There, use formatting to help distinguish levels."
+- **2. Levels in the text, on the laptop** (2026-12-23): by typeface, B on the views session's page: bold, then italic, then sans, three levels to each, all flush left, with only the heading's own mark before it and not the whole path. "I went with B but let's have it be elegant. The opening looked like a pileup." The sizes are in that session's `app.css`, `[data-depth=face]`. **How stacked headings are set** (six stand before 419b4) waits for its page 2b. The phone keeps the whole path before each heading.
+
+**Leaning, to be confirmed**
+
+- **6. The way in from the reader**: the word "Commentary" by a chapter's lines, and a tap opens a drawer to pick the commentator, not one commentary directly (plan §3). The views session has the page.
+
+**Open**
+
+- **1 (page 3). The contents**: all the parts of the open lecture, or only the way down to the part being read. I recommend all the parts. https://claude.ai/artifact/Nf9iTEsUUtuQyHytgSFDae
+- **3 (page 6). Red**: headings and lemmata red, both black, or only the lemmata red. I recommend black, by his rule of 12 November for the reader. https://claude.ai/artifact/Bj4btFxEwyCVdSVR7H9XUd
+- **4 (page 7). The lecture's heading** in the site's Oswald. I recommend yes. https://claude.ai/artifact/8cTtPf97ZyLeSQto3fcdXX
+- **5 (page 8). The unused draft English of Aquinas** in D's data. I recommend deleting it. https://claude.ai/artifact/G5u55Nyw78T3dkCnanX3Cd
+- **7 (page 9). Lect. 1's headings.** D has those of 1 December ("Making the hearer well disposed"); the division of Book I he read later has others ("Dignity and usefulness of the science of the soul"). I recommend one division everywhere, the later. https://claude.ai/artifact/K5ZXYdovQRBFAD69WLbYRW
+- **(page 10). What comes out first**: Aquinas alone, or with the Greek commentators. I recommend Aquinas alone. https://claude.ai/artifact/7Fe6YxxJSLsUzgVqJpNJk9
+
+Later: where readers report a mistake in an AI translation.
 
 With the books in hand: Foster–Humphries n. 5, "about things"; the web copy's slips in lect. 1, n. 4, 7, 11–15; Simplicius CAG XI p. 14, πρὸς πρὸς ὀρεκτόν; Rowan against the 1961 print (other track).
 
