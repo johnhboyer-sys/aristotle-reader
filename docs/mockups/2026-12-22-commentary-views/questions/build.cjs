@@ -65,7 +65,10 @@ const L = 'ABC', esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const c = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: j.dev === 'p' ? 3 : 2, isMobile: ph, hasTouch: ph }), p = await c.newPage();
     p.on('pageerror', e => bad.push(j.f + ' ' + e.message));
     await p.goto(BASE + '?theme=' + j.th + (j.s.q ? '&' + j.s.q : '') + '#' + j.s.hash); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(900);
-    await p.addStyleTag({ content: '.nt h2{color:var(--ink)}' });   // John, 2026-12-23: Greek lemmata are black
+    // John's rulings of 2026-12-23: Greek lemmata are black (6); a lecture's heading is set like "BOOK I" on the site, .b-bk-t in its b.css (7)
+    await p.addStyleTag({ url: 'https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap' });
+    await p.addStyleTag({ content: '.nt h2{color:var(--ink)}.lh h1,main .lh h1{font:700 48px/.9 Oswald,sans-serif;letter-spacing:.005em;text-transform:uppercase;margin:8px 0 10px}@media(max-width:900px){.lh h1,main .lh h1{font-size:40px}}' });
+    if (!(await p.evaluate(() => document.fonts.load('700 48px Oswald'))).length) bad.push(j.f + ' has no Oswald');
     const js = own.js || j.s.js; if (js) { await p.evaluate(js); await p.waitForTimeout(500); }
     if (await p.evaluate(() => document.body.dataset.ok) !== j.s.hash) bad.push(j.f + ' is not the page asked for');
     let clip = own.clip && { x: own.clip[0], y: own.clip[1], width: own.clip[2], height: own.clip[3] };
