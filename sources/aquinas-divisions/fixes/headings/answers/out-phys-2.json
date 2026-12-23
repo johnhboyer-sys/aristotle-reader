@@ -1,0 +1,866 @@
+[
+ {
+  "work": "Phys",
+  "id": "P2:1.1.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.1.1.1.3.1.3.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "quae sunt termini motus, non moventur, cum in eis non sit motus, ut dictum est"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.1.1.1.3.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.2.1.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.2.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.1.2.2.1.2.1.3.1",
+  "kind": "question",
+  "do": "change",
+  "la": "solummodo per accidens contingit mutari mutationem",
+  "new": "No motion of motion per se",
+  "why": "The part says outright that there is no motion of a motion, and the last part beside it allows one only per accidens."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.1.1.3.2.3",
+  "kind": "topic",
+  "do": "change",
+  "la": "non sequeretur quod secunda sanatio esset idem numero motus cum prima",
+  "new": "A repeated motion as not one in number",
+  "why": "The part settles the truth against what first appears, so the heading should give that answer as plainly as the first part gives the appearance."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.1.2.1.2.1",
+  "kind": "question",
+  "do": "keep",
+  "la": "primo movet quaestionem; secundo determinat veritatem"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.1.2.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.1.2.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.1.2.2.2.1",
+  "kind": "topic",
+  "do": "change",
+  "la": "illud quod opponitur eis, sicut quies motui, potest vocari immutatio, id est non mutatio",
+  "new": "Non-change as opposed to generation and corruption",
+  "why": "The part states what is opposed to them, and the answer is as short as the topic."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.1.2.2.2.2",
+  "kind": "question",
+  "do": "keep",
+  "la": "tunc dubitatio remanet, cui non mutationi sit contraria illa non mutatio vel quies, quae est in esse"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.2.1.1.1",
+  "kind": "question",
+  "do": "keep",
+  "la": "Movet ergo primo dubitationem, quare in genere motus localis inveniuntur quidam motus et quaedam quietes secundum naturam, et quaedam extra naturam"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.2.1.1.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.2.1.3.1",
+  "kind": "question",
+  "do": "keep",
+  "la": "movet tertiam quaestionem de hoc quod supra dictum est, quod quies quae est in aliquo termino, contrariatur motui quo receditur ab illo termino"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:1.2.2.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.1",
+  "kind": "question",
+  "do": "change",
+  "la": "magnitudo et tempus et motus componantur ex indivisibilibus et dividantur in indivisibilia, vel nihil horum",
+  "new": "Magnitude, time, and motion: all of indivisibles, or none",
+  "why": "No question is raised: the part says that what is granted of one must be granted of all."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.1.3",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.1.1",
+  "kind": "question",
+  "do": "change",
+  "la": "similiter dividitur tempus sicut et magnitudo",
+  "new": "Time divided in the same way as magnitude",
+  "why": "No question is raised: the part states the likeness, and the last proof ends on it."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.1.2.2.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.1.2.2.1.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.1.2.2.1.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.1.2.2.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.1.2.2.2.2",
+  "kind": "answer",
+  "do": "keep",
+  "la": "necesse est quod tempus sit continuum, si magnitudo est continua"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.2.3",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.2.3.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "nullum mobile potest transire infinitum spatium in tempore finito, neque finitum spatium in tempore infinito"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.1.1.2.2.2.2.3.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.1.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.1.1.1.3.1.1",
+  "kind": "question",
+  "do": "change",
+  "la": "necesse est esse idem nunc, quod est ultimum utriusque temporis, scilicet praeteriti et futuri",
+  "new": "Past and future as meeting in one now",
+  "why": "The part concludes that the now is the same, and asks nothing."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.1.1.1.3.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.1.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.1.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.1.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.2.1.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.2.1.1.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.2.2.2.1.2.1.1",
+  "kind": "question",
+  "do": "change",
+  "la": "omne quod mutatum est, prius mutabatur: et ita ante omne mutatum esse praecedit mutari",
+  "new": "Prior changing in whatever has been changed",
+  "why": "The part states that whatever has been changed was changing before, and the proof ends on the same words."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.2.2.2.2",
+  "kind": "answer",
+  "do": "keep",
+  "la": "Et ita manifestum fit quod nullo modo comprehenditur aliquid primum"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.2.2.2.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.1.2.2.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.2.1.1.1",
+  "kind": "question",
+  "do": "change",
+  "la": "impossibile sit in tempore infinito pertransire magnitudinem finitam",
+  "new": "No infinite time for one crossing of finite magnitude",
+  "why": "The part states what is to be proved, that it is impossible, and limits it to a single crossing."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.1.2.1.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.2.2.2.1",
+  "kind": "question",
+  "do": "change",
+  "la": "omne quod movetur, quamdiu movetur, nunquam est in uno et eodem per duo nunc, sed per unum solum",
+  "new": "Nothing moved per se in one state through time",
+  "why": "The part states that this is impossible for what is moved per se and not only by a part, and the proof ends there."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.1.2.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.2.1.2.1.4.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.2.1.2.1.4.3",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:2.2.2.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.2.2.3",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.1.2.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.1.2.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.1.2.2.1.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.2.1",
+  "kind": "topic",
+  "do": "change",
+  "la": "illis solum competit alterari, quae per se patiuntur ab huiusmodi qualitatibus",
+  "new": "Alteration per se only in things affected by sensible qualities",
+  "why": "The part says which things these are, and the later proofs leave the habits of the soul an alteration only per accidens."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.2.2.2.2.2.1.2.1",
+  "kind": "question",
+  "do": "change",
+  "la": "sequitur quod acceptio et remotio virtutis et malitiae sit consequenter ad aliquam alterationem",
+  "new": "No virtue or vice gained or lost without an alteration",
+  "why": "The part states that some alteration is needed, and both proofs end on it."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.1.3.2.2.2.2.2.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.2.1.2.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.2.1.3.1.1.3.2",
+  "kind": "question",
+  "do": "keep",
+  "la": "remanet quaestio quare quaedam quae habent unam naturam, sunt comparabilia, quaedam vero non sunt comparabilia"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.2.1.3.1.2.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "si est una natura suscepta, necesse est quod sit unum primum susceptivum"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.2.2.1.2.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.2.2.1.2.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.2.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:3.2.2.2.3",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.1.1.1.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "secundum hanc intentionem exponendum est praesens capitulum, quod intendit hic inquirere de motu in communi"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.1.2.1.1.1.3.2",
+  "kind": "topic",
+  "do": "change",
+  "la": "nunquam advenit nova habitudo, nisi per mutationem utriusque vel alterius",
+  "new": "No new relation without a prior change",
+  "why": "The part proves that a new relation needs a change, so the plain statement is the matter and is shorter than the question."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.1.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.2.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.1.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.1.2.3",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.1.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.1.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.1.2.2.3.1.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.1.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.1.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "Et ita non est verum, quod utraque pars moventis seipsum moveatur ab altera"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1.1",
+  "kind": "question",
+  "do": "change",
+  "la": "non contingit aliquid movere seipsum, hoc modo quod utraque pars eius moveatur a residua",
+  "new": "No self-mover with each part moved by the other",
+  "why": "The part says outright that this cannot be, and asks nothing."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.2.1",
+  "kind": "question",
+  "do": "change",
+  "la": "non potest dici neque quod una pars eius seipsam moveat, neque quod plures",
+  "new": "Neither one part nor several parts as self-moving",
+  "why": "The part denies both, and the proofs end with the moving part as wholly immobile."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.1.2.2.2.2.2.1",
+  "kind": "question",
+  "do": "keep",
+  "la": "est ergo dubitatio, si auferatur aliqua pars per divisionem ab a aut a b, utrum reliqua pars moveat aut moveatur"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.2.1.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "supra ostensum est quod motus semper est et nunquam deficit"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.2.1.2",
+  "kind": "question",
+  "do": "change",
+  "la": "nihil pertinet an unumquodque principiorum quae movent et sunt immobilia, sit perpetuum",
+  "new": "Everlastingness of all immobile movers as beside the point",
+  "why": "The part does not take up the question but sets it aside as not needed for the argument."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.1.2.1.3",
+  "kind": "answer",
+  "do": "keep",
+  "la": "necesse est tamen esse aliquid immobile, ita quod nullo modo ab extrinseco moveatur, nec simpliciter nec per accidens"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.1.3.2.1.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2",
+  "kind": "answer",
+  "do": "change",
+  "la": "ergo motus circularis est primus motuum",
+  "new": "Local motion as first, and circular motion first of all",
+  "why": "The section does not stop at local motion: it goes on to ask which local motion is first, and ends with circular motion."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.1.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "Oportet enim quod idem sit primus et continuus, ut supra ostensum est; et ideo sub eadem consideratione utrumque eorum cadit"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.1.2.1.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.1.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.1.1",
+  "kind": "topic",
+  "do": "change",
+  "la": "ita nullus motus rectus continuus potest esse in infinitum",
+  "new": "No straight motion continuous without end",
+  "why": "The part proves that no straight motion is endlessly continuous, and the plain statement is as short as the question."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.1.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.1.2.1.1",
+  "kind": "question",
+  "do": "keep",
+  "la": "potest etiam dici ad solvendum quandam dubitationem. Est enim una talis dubitatio"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.1.2.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.1.2.2.2.1",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.1.2.3.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.1.2.3.2.1",
+  "kind": "question",
+  "do": "change",
+  "la": "Videtur ergo sequi quod in c sit album et non album",
+  "new": "Objection that a thing is white and not white together",
+  "why": "The Latin calls this an objection and argues for it, and the next part rejects it, so it should be marked as one."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.1.2.3.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.2.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "Relinquitur ergo quod motus reflexus nullo modo potest esse continuus"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.1.2.1.2.2.2.2",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.2.2.1.2.2.1.1",
+  "kind": "question",
+  "do": "change",
+  "la": "nec in aliquo quanto infinito potest esse potentia finita secundum totum",
+  "new": "No finite power in an infinite magnitude taken whole",
+  "why": "The part states the conclusion to be proved, and limits it to the whole, since a finite part has finite power."
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.2.2.1.2.2.1.3",
+  "kind": "topic",
+  "do": "keep"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.2.2.1.3.1.1.1",
+  "kind": "question",
+  "do": "keep",
+  "la": "Est ergo dubitatio quomodo proiecta continue moventur, etiam postquam non tanguntur a movente"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.2.2.1.3.2.1",
+  "kind": "answer",
+  "do": "keep",
+  "la": "Necesse est igitur movens esse unum, quod vel moveat motum, vel moveat immobile existens"
+ },
+ {
+  "work": "Phys",
+  "id": "P2:4.2.2.2.2.1.3.2.2.1",
+  "kind": "question",
+  "do": "keep",
+  "la": "inquirit utrum aliquod movens motum possit causare aliquem motum continuum"
+ }
+]

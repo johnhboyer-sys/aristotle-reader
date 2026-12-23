@@ -1,0 +1,657 @@
+[
+ {
+  "work": "Meta",
+  "id": "M3:0",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.1.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit intentum quod ens dicitur multipliciter",
+  "ask": "Which sense of “being” comes first",
+  "tell": "The “being” that signifies substance comes first",
+  "la": "palam est quod inter omnia entia, primum est quod quid est, id est ens quod significat substantiam"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.1.1.1.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.1.1.1.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Hic ponit secundam solutionem propositae quaestionis",
+  "ask": "How definition and essence belong to substance and to accidents",
+  "tell": "Definition and essence belong first to substance, secondarily to accidents",
+  "la": "quod quod quid erat esse primo et simpliciter inest substantiae, et consequenter aliis",
+  "why": "“Said in many ways” leaves out what the solution settles: what belongs to substance _simpliciter_ belongs to accidents only secondarily."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.3",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.3.2.1",
+  "mode": "problem",
+  "mode_la": "Primo movet dubitationem. Secundo ponit solutionem",
+  "ask": "Whether “snub nose” means the same as “concave nose”"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.2.1",
+  "mode": "problem",
+  "mode_la": "Primo movet quaestionem. Secundo solvit eam",
+  "ask": "Whether each thing is the same as its essence",
+  "why": "The part raises this question; that it must come before the inquiry into substance is said in passing."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo ponit quaestionis solutionem",
+  "ask": "Which things are the same as their essence",
+  "tell": "Things said per se are the same as their essence",
+  "la": "palam est quod unum et idem est in his, quae dicuntur primo et per se, et non per accidens, unumquodque et id quod est unicuique esse, idem esse."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.1.2",
+  "mode": "answer",
+  "mode_la": "Secundo inducit conclusionem principaliter intentam",
+  "ask": "What every generation requires",
+  "tell": "Every generation requires something that exists beforehand",
+  "la": "impossibile est aliquid esse factum, nisi aliquid praeexistat, sicut dicitur communiter"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.1.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo includit conclusionem intentam",
+  "ask": "What must pre-exist in every generation",
+  "tell": "Matter and form pre-exist in every generation",
+  "la": "Nec solum pars quae est materia praeexistit; sed, sicut ex dictis patet, etiam praeexistit pars quae est in ratione, scilicet forma."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.1.2.2.2",
+  "mode": "answer",
+  "mode_la": "Secundo removet quamdam dubitationem, ibi, ex quo vero ut materia fit",
+  "ask": "How a thing is named from its matter",
+  "no_tell": "The answer differs where the privation has a name and where it has none, too much for ten words"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3.1.1",
+  "mode": "problem",
+  "mode_la": "Et ideo est dubitatio, quare quaedam fiunt quandoque quidem ab arte, quandoque quidem a casu, ut sanitas",
+  "ask": "Why health sometimes arises by chance and houses never",
+  "why": "The Latin says that health arises sometimes by art and sometimes by chance, not always by chance."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "In prima explanat solutionem superius positam",
+  "ask": "Which parts are prior, and which enter the definition",
+  "no_tell": "Two questions with two answers, too long for ten words"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.3.1.1",
+  "mode": "problem",
+  "mode_la": "Primo movet dubitationem. Secundo solvit, ibi, quaecumque quidem igitur",
+  "ask": "Which parts belong to the species, which to individuals"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.3.1.3",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.2.3.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo ponit conclusionem; dicens, quod palam est ex praedictis",
+  "ask": "From what a definition is constituted",
+  "tell": "A rightly divided definition is constituted from the last difference",
+  "la": "tamen tota definitio dependet et constituitur ex ultima, quando fit divisio secundum rectum",
+  "why": "The part opens with differences alone and ends with the last difference alone, provided that the division is made rightly."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.2.3.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "ut videatur quid est dictum, et quid restat dicendum",
+  "ask": "What remains to be said of substance",
+  "tell": "The universal and the composite substance remain to be treated",
+  "la": "de hoc, scilicet universali, tractabimus in hoc eodem septimo. De substantiis autem compositis et sensibilibus tractabitur in octavo"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.1.2.2",
+  "mode": "problem",
+  "mode_la": "Deinde cum dicit habet autem movet dubitationem circa praedicta",
+  "ask": "Whether any substance can be defined",
+  "why": "The question alone, and as the Latin puts it: it seems to follow that no substance has a definition."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo praemittit propositum",
+  "ask": "Whether one and being are the substance of things",
+  "tell": "One and being are not the substance of things",
+  "la": "Et tamen nec ens nec unum sunt substantia ipsa rei.",
+  "why": "How they are said is the ground; the point put forward, and held to at the end, is that neither is the substance of a thing."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.2.2",
+  "mode": "answer",
+  "mode_la": "ostendit quod substantia, quae est quod quid erat esse, sit principium et causa",
+  "ask": "Whether essence is a principle, and of what kind",
+  "tell": "Essence is a formal principle, not an element",
+  "la": "Quae etiam natura non est elementum sed principium formale."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.2.2.1.2.1",
+  "mode": "problem",
+  "mode_la": "Primo movet dubitationem. Secundo solvit, ibi, sed oportet corrigentes quaerere",
+  "ask": "Whether “What is man?” asks one thing of another",
+  "why": "This is the doubt itself: every question asks one thing of another, and this one seems not to."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.2.2.2.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.1.2",
+  "mode": "answer",
+  "mode_la": "resumit quaedam eorum quae dicta sunt",
+  "ask": "What was said of substance in Book VII",
+  "no_tell": "A summary of several points, with no single answer"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.1.1.2.2",
+  "mode": "answer",
+  "mode_la": "Primo investigat differentias in rebus sensibilibus, quae formale principium demonstrant",
+  "ask": "From what the form of sensible things is known",
+  "tell": "Form is known from the differences of sensible things",
+  "la": "Ratio vero, quae sumitur ex differentiis, pertinet ad formam.",
+  "why": "The heading gives the answer, so the question it answers is written out."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.1.2.1.1.1.1",
+  "mode": "problem",
+  "mode_la": "Primo movet quaestionem; dicens quod necessarium est scire quod apud aliquos dubium est",
+  "ask": "Whether “house”, “line”, “animal” signify form alone or the composite",
+  "why": "The heading named the words but not the question asked about them."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.1.2.1.1.4.3",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.2.1",
+  "mode": "problem",
+  "mode_la": "Primo enim movet dubitationem. Secundo solvit",
+  "ask": "What makes a definition one, and the thing defined one",
+  "why": "The Latin asks what makes each of the two one, not what makes the two one with each other."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.1.2.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.1.2.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo destruit hanc positionem",
+  "ask": "Whether all things are possible",
+  "tell": "Some things are impossible, not merely false",
+  "la": "Non autem quantum ad omnia; quia quaedam sunt falsa et impossibilia.",
+  "why": "The heading gives the answer, so the question it answers is written out."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.2.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.1.2.3",
+  "mode": "answer",
+  "mode_la": "Sed ipse hoc removet, dicens, quod quarumdam activarum potentiarum ultimus finis est solus usus potentiae",
+  "ask": "Whether every potency ends in a work",
+  "tell": "Some potencies end in use alone, others in a work",
+  "la": "quarumdam activarum potentiarum ultimus finis est solus usus potentiae, et non aliquid operatum per actionem potentiae"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.2.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit propositum, et hoc tali ratione",
+  "ask": "Whether act is prior to potency in substance and perfection",
+  "tell": "Act is prior to potency in substance and perfection",
+  "la": "Ergo actus est potentia prior substantia et perfectione.",
+  "why": "The heading packed in the reason, and without its limit: the eternal lacks potency only “inquantum huiusmodi”."
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.2.1.2.2",
+  "mode": "answer",
+  "mode_la": "infert conclusionem ex positione praemissa intentam",
+  "ask": "Which things are not in potency _simpliciter_",
+  "tell": "No eternal or necessary thing is in potency _simpliciter_",
+  "la": "sequitur quod nullum incorruptibilium simpliciter, sit ens in potentia, ut accipiamus incorruptibile simpliciter et ens in potentia simpliciter secundum substantiam"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.2.1.2.2.3.1",
+  "mode": "answer",
+  "mode_la": "Primo ex praedictis concludit propositum",
+  "ask": "To what the eternally moved is in potency",
+  "tell": "The eternally moved is in potency to place alone",
+  "la": "quia licet non sit in potentia ad moveri simpliciter, est tamen in potentia ad hoc vel ad illud ubi",
+  "why": "The heading gives the answer, so the question it answers is written out."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ponit definitionem contrarietatis",
+  "ask": "What kind of difference contrariety is",
+  "tell": "Contrariety is the greatest difference",
+  "la": "sequitur quod contrarietas non sit aliud quam maxima differentia",
+  "why": "The part gives the definition; it does not ask why it holds."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo enim proponit quod principium contrarietatis est privatio et habitus",
+  "ask": "What the first contrariety is",
+  "tell": "The first contrariety is privation and habit",
+  "la": "prima contrarietas est privatio et habitus, quia scilicet in omni contrarietate privatio et habitus includitur",
+  "why": "The heading gives the answer, so the question it answers is written out."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.2.1",
+  "mode": "problem",
+  "mode_la": "Primo movet dubitationes. Secundo prosequitur eas",
+  "ask": "Whether one thing has only one contrary"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.2.2.1.2",
+  "mode": "answer",
+  "mode_la": "determinat veritatem quaestionis",
+  "ask": "How the equal is opposed to great and small",
+  "tell": "The equal is opposed to great and small as privation",
+  "la": "Et ita manifestum est quod aequale opponitur ambobus, scilicet magno et parvo, ut negatio privativa."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.2.2.3.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit; dicens, quod si media in eodem genere sint cum extremis",
+  "ask": "Of which contraries intermediates are composed",
+  "tell": "Intermediates are composed of the contraries on either side",
+  "la": "necesse est media componi ex his contrariis inter quae sunt"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.2.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.2.1.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit propositum. Secundo manifestat quoddam quod poterat esse dubium",
+  "ask": "To what one all things are reduced",
+  "tell": "All things are reduced to being or the one",
+  "la": "et dicit quod nihil differt utrum fiat reductio ad ens vel unum",
+  "why": "Worded as the question that the part answers."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.2.1.1.1.2.2",
+  "mode": "problem",
+  "mode_la": "Remanet dubitatio quomodo contraria dicuntur secundum privationem inter quae est medium",
+  "ask": "How contraries that have a middle involve privation",
+  "why": "The heading named a doubt without saying what is doubted."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.2.1.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.1.1.2",
+  "mode": "answer",
+  "mode_la": "Primo ostendit quod ad nullam scientiam pertinet considerare de ente per accidens",
+  "ask": "Whether any science considers being per accidens",
+  "tell": "No science considers being per accidens, this one included",
+  "la": "Et ideo de tali ente non considerat ista scientia.",
+  "why": "The part shows first that no science considers it, and only at the end that this one does not."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.1.1.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.1.1.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.1.1.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.1.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.1.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.1.1.3.3",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.1.2.5",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.3.1.2.3",
+  "mode": "answer",
+  "mode_la": "Tertio concludit quae mutatio dicatur motus",
+  "ask": "Which of the three changes is motion",
+  "tell": "Only change from subject to subject is motion",
+  "la": "Relinquitur ergo quod sola mutatio, scilicet de subiecto in subiectum, sit motus."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.3.1.3.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Secundo probat propositum, ibi, secundum substantiam autem",
+  "ask": "Which genera admit motion",
+  "tell": "Only quality, quantity, and place admit motion",
+  "la": "erunt igitur tria genera entis in quibus potest esse motus: quae sunt qualitas, quantitas et ubi",
+  "why": "Worded as the question that the part answers."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.3.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit; dicens quod in hac scientia est theoria, id est consideratio principalis de substantia",
+  "ask": "What the first science chiefly considers",
+  "tell": "The first science chiefly considers substance",
+  "la": "necesse est quod in hac scientia inquirantur principaliter principia et causae substantiarum",
+  "why": "The part puts the point forward, with its limit “chiefly”; the reason comes in only to support it."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.1.1.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo enim manifestat materiam esse in sensibilibus, et quale ens sit",
+  "ask": "What the subject of every change is",
+  "tell": "Matter is the subject of every change",
+  "la": "cum in qualibet transmutatione sit quoddam tertium praeter contrarium, quod dicitur materia",
+  "why": "The heading gives the answer, so the question it answers is written out."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.1.1.2.2.3.1",
+  "mode": "answer",
+  "mode_la": "Primo manifestat propositum, assignans differentiam inter causas formales et causas moventes",
+  "ask": "How formal causes differ from moving causes",
+  "tell": "Moving causes exist before the thing, formal causes with it",
+  "la": "Sed causa formalis, quae est causa quasi ratio rei, simul incipit esse cum re cuius est forma."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit veritatem",
+  "ask": "How principles are both the same and diverse",
+  "tell": "Principles are the same only universally and by proportion",
+  "la": "quodammodo sunt alia aliorum et principia et causae, et quodammodo sunt eadem omnium, secundum universalitatem, et secundum proportionem"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.1.2.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.1.3",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit secundum quem modum movens immobile moveat",
+  "ask": "How the immobile mover moves, and what perfections follow",
+  "no_tell": "Two matters, and the perfections that follow are several"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo resumit quod ostensum est de primo principio",
+  "ask": "How many movers the first eternal motion has",
+  "tell": "The first eternal motion has one immobile mover",
+  "la": "necesse est, quod primum movens sit omnino immobile, et sempiternus motus sit a sempiterno motore, et unum motum ab uno motore",
+  "why": "“The one eternal motion” is wrong: the next part says that the motions of the planets are eternal too."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.2.3.2",
+  "mode": "answer",
+  "mode_la": "concludit ex numero motuum caelestium, numerum substantiarum immaterialium",
+  "ask": "How many movers the heavenly motions have",
+  "tell": "There are probably as many movers as heavenly motions",
+  "la": "Dicit autem rationabile, ut insinuet hoc probabiliter concludi, non autem ex necessitate.",
+  "why": "The heading named how the number is found, not the question that the part answers.",
+  "open": "The number is drawn from the heavenly motions as probable only, and Aquinas adds (12.10.23) that there may be higher separate substances that move no heaven."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.2.3.2.3",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.3.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.3.1.2.1",
+  "mode": "problem",
+  "mode_la": "Primo movet dubitationes",
+  "ask": "How and what the first intellect understands",
+  "why": "The question alone, without calling it a question."
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.3.2.2.2",
+  "mode": "none"
+ }
+]

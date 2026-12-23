@@ -1,0 +1,972 @@
+[
+ {
+  "work": "Cael",
+  "id": "2.1.1.1.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "primo proponit definitionem, dicens quod corpus est continuum quod est divisibile omniquaque",
+  "ask": "What body is",
+  "tell": "Body is a continuum divisible every way",
+  "la": "corpus est continuum quod est divisibile omniquaque, id est ad omnem partem, vel secundum omnem dimensionem"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.1.1.1.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo ponit eam: et dicit quod praeter has magnitudines seu dimensiones non est alia",
+  "ask": "Whether there are more than three dimensions",
+  "tell": "There is no dimension beyond the three",
+  "la": "praeter has magnitudines seu dimensiones non est alia magnitudo seu dimensio"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.1.1.3",
+  "mode": "answer",
+  "mode_la": "ostendit quid ex praemissis manifestum sit vel non: et ponit tria",
+  "ask": "What is now evident about magnitude, and what not",
+  "no_tell": "three separate points, too many for ten words",
+  "why": "One of the three points is said not to be evident from what was said here."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.2.2.1.1.1.1.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit, scilicet quod omnis motus localis",
+  "ask": "Which kinds of local motion there are",
+  "tell": "Every local motion is circular, straight, or mixed",
+  "la": "omnis motus localis (qui vocatur latio) aut est circularis, aut rectus, aut mixtus ex his",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.2.2.1.1.1.1.2.2.3.1",
+  "mode": "answer",
+  "mode_la": "concludit numerum simplicium motuum. Et primo inducit conclusionem intentam",
+  "ask": "Which simple motions there are",
+  "tell": "Simple motions are from, to, or around the middle",
+  "la": "necesse est simplicem lationem, id est motum localem, quendam esse a medio",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.2.2.1.2.1.1",
+  "mode": "answer",
+  "mode_la": "primo proponit quod intendit; secundo ostendit propositum, ibi: oportet autem supponere",
+  "ask": "Whether a body moved circularly is heavy or light",
+  "tell": "A body moved circularly is neither heavy nor light",
+  "la": "totum corpus illud quod circulariter movetur, non habet gravitatem neque levitatem"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.2.2.1.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.2.2.1.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.2.2.1.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit quod sicut dictum est de quinto corpore",
+  "ask": "Which motions the fifth body does not undergo",
+  "tell": "The fifth body undergoes no generation, corruption, growth, or alteration",
+  "la": "non subiectum generationi et corruptioni, neque augmento neque alterationi"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.1.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Circa hoc ergo primo proponit quod intendit",
+  "ask": "Whether circular motion has a contrary",
+  "tell": "No motion is contrary to circular motion",
+  "la": "per multas rationes potest aliquis accipere fidem quod motui circulari non sit aliquis motus localis contrarius"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.1.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "et dicit quod manifestum est ex his quae dicentur, quod necesse est omne corpus quod circulariter fertur, esse finitum",
+  "ask": "Whether a body moved circularly can be infinite",
+  "tell": "No body moved circularly can be infinite",
+  "la": "corpus quod circulariter movetur, non est interminatum, id est carens termino quasi infiguratum: et per consequens non est infinitum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.1.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit: dicens quod sicut corpus quod circulariter fertur non potest esse infinitum",
+  "ask": "Whether a body moved straight can be infinite",
+  "tell": "No body moved straight can be infinite",
+  "la": "ita corpus quod fertur motu recto, vel a medio vel ad medium, non potest esse infinitum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.1.2.1.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit, dicens: si non est gravitas infinita",
+  "ask": "Whether an infinite body is infinitely heavy or light",
+  "tell": "An infinite body would be infinitely heavy or light",
+  "la": "infiniti corporis non potest esse finita gravitas. Relinquitur ergo quod sit infinita"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.1.2.1.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit quod adhuc oportet manifestare ex his quae subsequuntur",
+  "ask": "Whether heaviness can be infinite",
+  "tell": "Heaviness cannot be infinite",
+  "la": "Sic igitur patet quod impossibile est esse gravitatem infinitam: et eadem ratio est de levitate"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit quasi epilogando quid prius sit dictum",
+  "ask": "What has been proved about infinity, and what remains",
+  "no_tell": "a summary of what is done and two things to come"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.1.2.2.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.1.2.2.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.1.2.2.2.1.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "primo proponit quod intendit, et dicit manifestum esse ex his quae dicentur",
+  "ask": "Whether the infinite can act or be acted upon",
+  "tell": "The infinite can neither act nor be acted upon",
+  "la": "Sic igitur manifestum est quod infinitum non habet neque virtutem activam neque passivam"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.1",
+  "mode": "problem",
+  "mode_la": "adhuc restat videndum an sit possibile esse plures caelos, sive plures mundos",
+  "ask": "Whether there can be many worlds",
+  "open": "The part first says that there cannot be many worlds and then that it remains to be seen whether there can; taken as a problem here, though the part beside it answers no."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2",
+  "mode": "answer",
+  "mode_la": "probat propositum: et primo ostendit quod sit tantum unus mundus",
+  "ask": "Whether the world is one and must be one",
+  "tell": "The world is one and cannot be many",
+  "la": "neque sunt in praesenti plures caeli, neque fuerunt in praeterito, neque unquam poterunt fieri in futuro: sed istud caelum est unum et solum et perfectum",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1.1.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1.1.3.1",
+  "mode": "answer",
+  "mode_la": "Oportet igitur dicere quod istorum corporum quae sunt partes mundi, sit aliquis motus secundum naturam",
+  "ask": "Why like bodies move to a single place",
+  "tell": "Bodies of one nature move to one place",
+  "la": "Necesse est ergo quod motus singulorum quae sunt unius speciei, sit ad unum numero locum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "primo ostendit propositum per rationem naturalem; secundo per signum",
+  "ask": "Whether natural bodies move toward determinate places",
+  "tell": "Natural bodies move toward determinate places",
+  "la": "argumentum eius quod corpus naturale non feratur in infinitum sed ad aliquod certum",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit manifestum esse tam ex aliis rationibus quam ex praemissis",
+  "ask": "Whether earth and other bodies have determinate natural places",
+  "tell": "Each body has a determinate natural place",
+  "la": "est aliquis locus determinatus, quo naturaliter terra fertur. Et similiter dicendum est de aqua et de quolibet aliorum corporum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit; secundo probat propositum, ibi: tardius enim",
+  "ask": "Whether natural bodies, once formed, need an outside mover",
+  "tell": "Natural bodies, once formed, need no outside mover",
+  "la": "posuerunt quod postquam speciem sunt adepta huiusmodi corpora, indigent ab aliquo extrinseco moveri per se: quod hic philosophus removet",
+  "why": "The Latin denies an outside mover only after the body has its form, since the generator does move it."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.1.2.2.2",
+  "mode": "answer",
+  "mode_la": "manifestat praedictam propositionem tam secundum opinionem Platonicam, quam secundum opinionem propriam",
+  "ask": "Why a form in matter seems to allow many individuals",
+  "no_tell": "a premise of the objection, limited by the solution",
+  "why": "The premise belongs to an objection, and the solution limits it to things not made of all their matter."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "solvit obiectionem praedictam. Et primo ponit solutionem",
+  "ask": "Why many worlds do not follow",
+  "tell": "Many worlds do not follow if one holds all matter",
+  "la": "non sequitur ex necessitate propter hoc quod sint multi mundi, vel quod possint esse plures, si verum sit quod iste mundus sit ex tota sua materia"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.2.2",
+  "mode": "answer",
+  "mode_la": "manifestat quod dixerat per exemplum. Et primo ponit exempla",
+  "ask": "Why a form with all its matter is single",
+  "tell": "A form in all its matter has only one individual",
+  "la": "si non sint aliae carnes et ossa praeter ea ex quibus componitur unus homo, non poterit fieri alius homo praeter illum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.2.2.2",
+  "mode": "answer",
+  "mode_la": "adaptat ad propositum. Et dicit verum esse caelum esse de numero singularium",
+  "ask": "Whether the heaven has all its matter",
+  "tell": "The heaven has all its matter",
+  "la": "tota materia caeli comprehensa est sub hoc caelo",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2",
+  "mode": "answer",
+  "mode_la": "primo ostendit quot modis dicatur caelum; secundo ostendit principale propositum",
+  "ask": "What heaven means, and whether anything natural lies outside",
+  "tell": "Heaven has three senses, and nothing natural lies outside",
+  "la": "secundo ostendit quod non est extra ipsum aliquid eorum quae consequuntur ad corpora naturalia",
+  "why": "The section ends by placing immaterial beings outside the heaven, so only what is natural is denied there."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "primo proponit quod intendit; secundo probat propositum, ibi: si enim est",
+  "ask": "Whether any body is or can be outside the heaven",
+  "tell": "No body is or can be outside the heaven",
+  "la": "extra caelum neque est aliqua moles cuiuscumque corporis, neque contingit ibi tale aliquid fieri",
+  "why": "The Latin denies that a body can be there as well as that one is there."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2.2.1.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "primo proponit quod intendit; secundo probat propositum, ibi: in omni enim loco",
+  "ask": "Whether place, void, or time is outside the heaven",
+  "tell": "Neither place, void, nor time is outside the heaven",
+  "la": "extra totum mundum nec est locus, neque vacuum, neque tempus"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "ostendit qualia sunt ea quae sunt extra mundum",
+  "ask": "What beings beyond place and time are like",
+  "tell": "Beings beyond place and time have the best, unchanging life",
+  "la": "illa entia quae sunt extra caelum, sunt inalterabilia et penitus impassibilia, habentia optimam vitam"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2.2.2.2.2",
+  "mode": "answer",
+  "mode_la": "secundo ostendit idem ex his quae communiter dicuntur",
+  "ask": "What philosophers commonly taught of divine beings",
+  "tell": "Philosophers commonly taught that the divine is unchangeable",
+  "la": "multoties philosophi rationibus manifestabant quod necesse est omne divinum esse intransmutabile"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "primo removet ab eis conditionem eorum quae sunt hic",
+  "ask": "Whether beings outside the heaven have place, time, or change",
+  "tell": "Beings outside the heaven have no place, time, or change",
+  "la": "manifeste neque tempore neque loco continentur, cum sint separatae ab omni magnitudine et motu",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2.2.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.2.2.2.3.2.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit; secundo inducit rationes, ibi: neque enim aliud",
+  "ask": "Whether the divine is unchangeable, first, and highest",
+  "tell": "The divine is unchangeable, first, and highest",
+  "la": "necesse est omne divinum esse intransmutabile, quasi non subiectum motui, et primum, quasi non subiectum tempori, et summum, quasi non contentum loco",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.1.2",
+  "mode": "answer",
+  "mode_la": "Et primo ponit in quo omnes conveniunt",
+  "ask": "How the opinions agree and differ",
+  "tell": "The opinions agree on generation and differ on corruption",
+  "la": "omnes qui fuerunt ante eum, dixerunt quod mundus sit genitus"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.1.3.1.2.2",
+  "mode": "answer",
+  "mode_la": "improbat quod dictum est",
+  "ask": "Why the geometers' diagrams do not excuse the Platonists",
+  "tell": "The geometers' diagrams do not excuse the Platonists",
+  "la": "non eodem modo se habet quod ipsi dicunt circa generationem mundi, et quod geometrae dicunt circa descriptiones figurarum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.1.3.3.2",
+  "mode": "problem",
+  "mode_la": "ex posterioribus erit manifestum utrum hoc sit possibile vel impossibile",
+  "ask": "What remains to be settled about Democritus's opinion",
+  "open": "Aquinas gives two readings of \"this\": Democritus's opinion alone, or the whole view that the world is generated, and he leans to the second."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2",
+  "mode": "none",
+  "la": "hic prosequitur praedictam quaestionem secundum suam opinionem",
+  "fix": "Inquiry into the question of the world's generation",
+  "why": "The Latin says \"according to his own opinion\", not \"the truth\", and the section ends with what the faith holds about the world's beginning."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "assignat rationem suae intentionis",
+  "ask": "Why the senses must be distinguished",
+  "tell": "An undistinguished word leaves the hearer confused",
+  "la": "intellectus audientis confuse se habet, si aliquis utatur nomine quod multipliciter potest distingui, tanquam distingui non posset"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "assignat rationem suae intentionis, quia scilicet possibile et impossibile includuntur in ratione praedictorum",
+  "ask": "Why the question involves possible and impossible",
+  "tell": "The definitions of the terms include possible and impossible",
+  "la": "possibile et impossibile includuntur in ratione praedictorum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.1.2.2",
+  "mode": "answer",
+  "mode_la": "ostendit quomodo aliquid dicatur possibile et impossibile",
+  "ask": "How possible and impossible are said of powers",
+  "tell": "The possible is measured by a power's utmost",
+  "la": "possibile determinatur secundum excellentiam",
+  "why": "The section answers how a power makes a thing possible, and its end holds to the greatest that the power can do."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.1.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.2",
+  "mode": "problem",
+  "mode_la": "hic incipit argumentari ad quaestionem propositam, utrum scilicet aliquid possit esse genitum et incorruptibile, vel ingenitum et corruptibile",
+  "ask": "Whether the generated can be incorruptible, or the ungenerated corruptible",
+  "why": "This is the question as the Latin puts it."
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.2.1.2.1.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.2.1.2.1.1.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.2.1.2.1.1.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.2.1.2.1.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit quod ex his quae dicentur, manifestum erit quod necesse est praedicta se invicem consequi",
+  "ask": "Whether generated and corruptible follow each other",
+  "tell": "The generated and the corruptible necessarily follow each other",
+  "la": "Sic ergo patet quod genitum et corruptibile se invicem consequuntur"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.2.1.2.1.2.2.1.3",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.2.1.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.1.2.3.2.2.1.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "ex praemissis possumus accipere credulitatem quod totum caelum neque sit factum, neque contingat ipsum corrumpi",
+  "ask": "Whether the whole world is everlasting",
+  "tell": "The whole world may be believed everlasting",
+  "la": "non tanquam ostendentes ex necessitate quod mundus non incoeperit, sed tanquam ostendentes quod non incoepit illo modo quo ab aliis incoepisse ponebatur",
+  "why": "The part speaks of belief and ends by denying that the arguments prove of necessity that the world had no beginning.",
+  "open": "The part opens with a world neither made nor corruptible and ends by saying the arguments do not prove that it had no beginning; John should say how strong the answer may be."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2",
+  "mode": "answer",
+  "mode_la": "concludit propositum, scilicet sempiternitatem corporis caelestis",
+  "ask": "Whether the heavenly body is everlasting",
+  "tell": "The heavenly body is everlasting",
+  "la": "manifestat idem per rationem supra positam, qua ostendebatur quod caelum sit ingenerabile et incorruptibile",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "primo infert conclusionem intentam; secundo ponit rationem ipsius",
+  "ask": "Whether the heavenly body is immortal and divine",
+  "tell": "The heavenly body is immortal and divine",
+  "la": "credamus aliquid esse immortale et divinum, non solum de numero substantiarum immobilium, quae sunt penitus a materia separatae, sed etiam quantum ad corpora quae habent motum",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2.2",
+  "mode": "answer",
+  "mode_la": "manifestat in speciali quod dixerat: et primo quantum ad sempiternitatem caeli; secundo quantum ad qualitatem motus eius",
+  "ask": "Whether the heaven is everlasting and moved without labor",
+  "tell": "The heaven is everlasting and moved without labor",
+  "la": "unde relinquitur quod motus caeli non sit laboriosus",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2.1.1",
+  "mode": "answer",
+  "mode_la": "primo infert conclusionem intentam; secundo ponit rationem ipsius",
+  "ask": "Why the ancients' belief deserves trust",
+  "tell": "The ancients' belief agrees with the everlastingness of the world",
+  "la": "ex praemissis inclinamur ad credendum sempiternitatem mundi, consequens est quod homo se exhibeat de facili persuasibilem a dictis antiquorum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "Quod autem caelum sit sempiternum, manifestat dupliciter",
+  "ask": "Whether the heaven is everlasting",
+  "tell": "The heaven is everlasting",
+  "la": "manifestat idem per rationem supra positam, qua ostendebatur quod caelum sit ingenerabile et incorruptibile",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2.3.2",
+  "mode": "answer",
+  "mode_la": "secundo concludit veritatem intentam",
+  "ask": "Why the heaven is best thought moved without labor",
+  "tell": "Motion without labor best fits a heaven moved by God",
+  "la": "non enim videtur esse consonum quod caelum moveatur a Deo, et quod motus eius sit cum labore"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2.3.1.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.1.2.3.1.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.2.1.1.1",
+  "mode": "problem",
+  "mode_la": "considerandum videtur utrum hoc modo se habeat sicut illi dicunt, vel magis aliter",
+  "ask": "Whether the heaven has right and left as Pythagoreans say",
+  "why": "The Latin asks whether the matter stands as the Pythagoreans say or otherwise."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.2.1.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.2.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit: et dicit quod longitudo caeli est distantia",
+  "ask": "What the length of the heaven is",
+  "tell": "The heaven's length is the distance between the poles",
+  "la": "longitudo caeli est distantia quae est inter polos ipsius"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.2.1.2.3.1.1",
+  "mode": "answer",
+  "mode_la": "ostendit quis polorum sit sursum et quis deorsum",
+  "ask": "Which pole is up and which down",
+  "tell": "The Antarctic pole is up, the Arctic down",
+  "la": "est pars caeli quae est deorsum, scilicet polus Arcticus: ille autem qui semper nobis est immanifestus, qui dicitur Antarcticus"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.2.2.3.1.a3.q1.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit, dicens quod adhuc, si necesse est terram esse, necesse est et ignem esse",
+  "ask": "Whether fire must exist if earth does",
+  "tell": "Fire must exist if earth does",
+  "la": "Relinquitur ergo quod si est terra, necesse est etiam ignem esse"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.3.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit quod necesse est caelum habere sphaericam figuram",
+  "ask": "Whether the heaven must have a spherical figure",
+  "tell": "The heaven must have a spherical figure",
+  "la": "necesse est caelum habere sphaericam figuram"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.3.1.1.2.1.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.3.1.1.2.1.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.3.1.1.2.1.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit quod universaliter est dicendum de figuris quae sit prima earum",
+  "ask": "Which plane and which solid figure is first",
+  "tell": "The circle is first in planes, the sphere in solids",
+  "la": "sicut enim se habet circulus in superficiebus, ita se habet sphaera in solidis, id est in corporibus"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.1.3.1.1.2.1.1.2",
+  "mode": "answer",
+  "mode_la": "probata minori, syllogizat ad propositum",
+  "ask": "Whether the outermost body is spherical",
+  "tell": "The outermost body is spherical",
+  "la": "consequens est quod tale corpus, quod circulariter fertur, etiam ipsum in seipso sit sphaericum",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.2.1.1.2",
+  "mode": "problem",
+  "mode_la": "movet dubitationem",
+  "ask": "Why the heaven moves one way and not the other",
+  "why": "This is the doubt itself, which the heading only names."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit; secundo probat propositum, ibi: si enim irregulariter movebitur",
+  "ask": "Whether the heaven's motion is always regular",
+  "tell": "The heaven's motion is always regular",
+  "la": "Unde relinquitur quod in motu caeli nulla sit irregularitas"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.1.2.2.1.2",
+  "mode": "answer",
+  "mode_la": "exponit quod dixerat. Et dicit quod hic intendit dicere de primo caelo",
+  "ask": "Which heavenly motion is meant",
+  "tell": "The daily motion of the first heaven is meant",
+  "la": "hic intendit dicere de primo caelo, id est de suprema sphaera, et de prima latione, id est de motu diurno"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.1.1",
+  "mode": "problem",
+  "mode_la": "ut dicamus de his quae vocantur astra, ex quibus constant, id est ex qua natura sint, et quam figuram habeant",
+  "ask": "What the nature, figure, and motions of the stars are",
+  "why": "These are the three questions that the Latin sets."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "dicit quod impossibile est dicere quod utrumque quiescat",
+  "ask": "Why star and circle cannot both rest",
+  "tell": "Star and circle cannot both rest while earth rests",
+  "la": "impossibile est dicere quod utrumque quiescat, scilicet stella et orbis, si supponatur quod etiam terra quiescat"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.2.1.1.2",
+  "mode": "answer",
+  "mode_la": "destruit alterum membrum, scilicet quod tam stella quam orbis moveatur",
+  "ask": "Why star and circle cannot both move",
+  "tell": "Star and circle do not both move with equal speed",
+  "la": "Et ita patet non esse verum quod simul circulus et stella moveantur, et aequali velocitate"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.2.1.1.3.1",
+  "mode": "answer",
+  "mode_la": "Et primo ostendit quod non est possibile quod stella moveatur et circulus quiescat",
+  "ask": "Why the star cannot move alone",
+  "tell": "The star cannot move while the circle rests",
+  "la": "non est possibile quod stella moveatur et circulus quiescat"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.2.1.1.3.2",
+  "mode": "answer",
+  "mode_la": "verificat ultimum membrum divisionis",
+  "ask": "Why the circle alone moves",
+  "tell": "Circles move, and stars rest fixed in the circles",
+  "la": "relinquitur quod circuli, id est sphaerae, moveantur, sed astra secundum se quidem quiescant"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "primo ponit quod intendit; secundo inducit rationem aliter sentientium",
+  "ask": "Whether the stars make a harmony",
+  "tell": "The stars make no harmony",
+  "la": "Et etiam non ita se habet veritas, secundum quod ex praemissis demonstrationibus apparet"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit; secundo manifestat propositum, ibi: quaecumque quidem",
+  "ask": "Why the heavens are not heard",
+  "tell": "The heavens make no sound to be heard",
+  "la": "rationabile est quod non audimus sonum caelestium corporum"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.2.2.2.2",
+  "mode": "answer",
+  "mode_la": "manifestat propositum: et primo ratione sumpta ex causa effectiva soni; secundo ex causa finali",
+  "ask": "Whether the stars make any sound",
+  "tell": "The stars make no sound",
+  "la": "Ideo enim natura non dedit stellis motum per se, et per consequens nec sonos",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.4.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.1.4.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.2.1.2",
+  "mode": "problem",
+  "mode_la": "movet dubitationes duas",
+  "ask": "Questions about the number of motions and stars"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.2.1.2.1.1",
+  "mode": "problem",
+  "mode_la": "propter quam causam non semper astra quae plus distant a motu primae sphaerae moventur pluribus motibus, sed intermedia moventur plurimis",
+  "ask": "Why the middle planets have the most motions"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.2.2.1.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.2.2.1.2.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.1.2.2.2.1.2.2",
+  "mode": "answer",
+  "mode_la": "adaptat praedicta principia ad propositum",
+  "ask": "How near each order of beings comes to the good",
+  "no_tell": "four orders, each with its own way to the good"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.1",
+  "mode": "problem",
+  "mode_la": "De qua tria dicit se determinaturum: primo de situ eius, ubi scilicet sit posita",
+  "ask": "What place, rest or motion, and figure the earth has",
+  "why": "These are the three questions, which the heading only counts."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.1.2.1.2",
+  "mode": "none",
+  "la": "Sed haec ratio eorum nulla est: quia nunquam invenitur luna eclipsari, nisi per interpositionem huius terrae inter lunam et solem",
+  "fix": "The Pythagoreans' argument for many earths, from lunar eclipses",
+  "why": "The part ends by saying that this reasoning is worth nothing, so it is an argument and not a proof."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.1.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.2.3",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.2.3.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.2.3.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.2.3.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.2.3.4.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.1.2.3.5.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.2.1.1.1.1",
+  "mode": "problem",
+  "mode_la": "primo dicendum est utrum terra habeat motum vel quiescat",
+  "ask": "Whether the earth moves or rests"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.2.1.1.1.3.3.2.1",
+  "mode": "problem",
+  "mode_la": "movet circa hoc quandam dubitationem",
+  "ask": "Whether heavy bodies move to the world's middle or earth's",
+  "why": "This is the doubt itself; the heading gives only its occasion."
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.2.1.1.1.3.3.3",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.2.2.2.2.2.1.1.3.a2.q1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.1.1.2.1.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Dicit ergo primo impossibile esse, si utrumque eorum ex quibus aliquid componitur, nullam habeat gravitatem",
+  "ask": "Why weightless points cannot compose heavy bodies",
+  "tell": "Weightless points cannot compose a heavy body",
+  "la": "ex punctis non potest componi aliquid habens gravitatem"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.1.1.2.1.2.2.2.1.2",
+  "mode": "answer",
+  "mode_la": "probat quae supposuerat in ratione praemissa",
+  "ask": "Whether points have heaviness or give any",
+  "tell": "Points have no heaviness and give none",
+  "la": "Ergo relinquitur impossibile esse quod ex non gravibus fiat aliquod grave",
+  "why": "The heading gives the answer without its question."
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.1.2.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit quod, quia supra dictum est",
+  "ask": "Whether every natural body has a natural motion",
+  "tell": "Every natural body has a natural motion",
+  "la": "Ergo omnibus corporibus naturalibus inest aliquis motus naturalis"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.1.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo ergo proponit quod intendit",
+  "ask": "Whether bodies moved straight are heavy or light",
+  "tell": "Every body moved straight is heavy or light",
+  "la": "omne corpus quod determinatum est, scilicet quod movetur motu recto, habet gravitatem vel levitatem"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.2.1.1",
+  "mode": "answer",
+  "mode_la": "primo proponit id quod supra probatum est",
+  "ask": "Whether all bodies or none are generated",
+  "tell": "Some bodies are generated, but not all",
+  "la": "neque generatio est omnium, sicut ponebant illi qui dicebant corpora componi ex superficiebus; neque etiam generatio est nullius"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Cael",
+  "id": "2.3.2.1.2.2.2.2.1.1",
+  "mode": "none"
+ }
+]

@@ -1,0 +1,900 @@
+[
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.1.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "bestialitati congruenter dicitur opponi quaedam virtus, quae communem hominum modum excedit",
+  "ask": "What virtue is opposed to bestiality",
+  "tell": "A virtue above the common human mode opposes bestiality",
+  "la": "bestialitati congruenter dicitur opponi quaedam virtus, quae communem hominum modum excedit et potest vocari heroica vel divina",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.1.1.2.2.2",
+  "mode": "answer",
+  "mode_la": "concludit hanc virtutem esse bestialitati oppositam",
+  "ask": "Whether heroic virtue is in some men, contrary to bestiality",
+  "tell": "Heroic virtue is in some men and contrary to bestiality",
+  "la": "Ex quo patet esse in hominibus aliquibus quamdam virtutem divinam, et concludit hanc virtutem esse bestialitati oppositam.",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.2.1.1",
+  "mode": "problem",
+  "mode_la": "Primo proponit dubitationem. Et dicit quod aliquis potest de hoc dubitare",
+  "ask": "How one who judges rightly can be incontinent"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.2.1.2.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.2.1.2.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.1.1.1",
+  "mode": "problem",
+  "mode_la": "considerandum est, utrum aliquis dicatur incontinens solum ex hoc quod est circa aliquam materiam",
+  "ask": "Whether continence has a determinate matter, mode, or both",
+  "why": "The Latin raises this question here, and the next part answers it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.1.1.2",
+  "mode": "answer",
+  "mode_la": "determinat quod dixerat",
+  "ask": "Whether both matter and mode mark continence and incontinence",
+  "tell": "A determinate matter and mode mark continence and incontinence",
+  "la": "dicitur aliquis incontinens in sic habere, id est ex hoc quod aliqualiter se habet circa determinatam materiam",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.1.3.1.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.1.3.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo determinat veritatem quaestionis",
+  "ask": "Why the incontinent acts against knowledge",
+  "tell": "Desire binds the incontinent's reason about the particular",
+  "la": "Et quia in particulari concupiscentia ligat rationem, non assumitur sub universali rationis"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.1",
+  "mode": "problem",
+  "mode_la": "Quorum primum est, utrum aliquis sit simpliciter incontinens vel omnes dicantur incontinentes particulariter",
+  "ask": "Whether anyone is incontinent _simpliciter_, and about what"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.1.2",
+  "mode": "answer",
+  "mode_la": "assignans causam quare circa non necessaria non sit simpliciter incontinentia",
+  "ask": "Why incontinence about unnecessary pleasures is not _simpliciter_",
+  "tell": "Unnecessary pleasures are good in kind, bad only in excess",
+  "la": "unumquodque eorum in se consideratum, est naturaliter eligibile, sed solae superabundantiae eorum sunt pravae et fugiendae"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "habere singula horum, id est pati concupiscentias praedictorum delectabilium excedit terminos malitiae humanae",
+  "ask": "Whether unnatural desires fall within human vice and incontinence",
+  "tell": "Unnatural desires are beyond human vice and human incontinence",
+  "la": "incontinentia innaturalis dicitur cum additione, puta bestialis vel aegritudinalis, sed simpliciter incontinentia dicitur sola illa quae est secundum temperantiam humanam",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Et dicit considerandum esse quod incontinentia irae est minus turpis",
+  "ask": "Whether incontinence of anger is less shameful than of desire",
+  "tell": "Incontinence of anger is less shameful than incontinence of desire",
+  "la": "incontinentia quae est circa concupiscentias est turpior ea quae est circa iram",
+  "why": "The question now names what anger is compared with, as the Latin does."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit differentiam continentis et incontinentis ad perseverativum et mollem et temperatum et intemperatum",
+  "ask": "How continence differs from perseverance and from temperance",
+  "no_tell": "Two differences, each on its own ground: one of matter, one of choice"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.2.1.1.2.2.2",
+  "mode": "answer",
+  "mode_la": "manifestat convenientiam quamdam quam supra tetigit inter mollem et incontinentem",
+  "ask": "When yielding to passion is softness or incontinence",
+  "tell": "Yielding where many resist is softness or incontinence",
+  "la": "tunc dicitur aliquis incontinens et mollis si quis vincitur a talibus tristitiis et delectationibus contra quas multi possunt"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.2.1.2.2",
+  "mode": "answer",
+  "mode_la": "exponit membra divisionis",
+  "ask": "How weakness and precipitancy differ",
+  "tell": "Weakness departs from counsel taken, precipitancy takes no counsel",
+  "la": "consiliantur quidem, sed non permanent in his quae consiliati sunt, propter passionem a qua vincuntur. Et talis incontinentia dicitur debilitas. Quidam vero ducuntur a passione propter hoc quod non consiliantur"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.3.1.1.1.1",
+  "mode": "problem",
+  "mode_la": "Primo movet quaestionem: quae quidem est, utrum continens dicatur qui immanet qualicumque rationi",
+  "ask": "Whether the continent abides by right reason alone"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.3.1.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "ostendit, quod continentia propter similitudinem quandoque dicitur temperantia",
+  "ask": "Why continence is sometimes called temperance",
+  "tell": "Continence is sometimes called temperance by likeness",
+  "la": "quia multa nominantur metaphorice sive secundum similitudinem, inde est quod etiam continentia consequitur quandoque nomen temperantiae similitudinarie"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.3.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit quod non contingit, quod idem homo sit simul prudens et incontinens",
+  "ask": "Whether prudence and incontinence can go together",
+  "tell": "Prudence and incontinence never go together",
+  "la": "non potest esse quod aliquis sit simul prudens et incontinens"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.3.2.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "Circa primum duo facit. Primo ponit comparationem.",
+  "ask": "Where the incontinent and the prudent agree and differ",
+  "tell": "The incontinent agrees with the prudent in reason, not choice",
+  "la": "secundum electionem incontinens differt a prudenti, quia prudentis electio non corrumpitur, incontinentis autem corrumpitur"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.3.2.2.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Et dicit quod incontinens secundum aliquid propinquus est prudenti",
+  "ask": "In what the incontinent is near the prudent",
+  "tell": "The incontinent is near the prudent in reason, not choice",
+  "la": "incontinens secundum aliquid propinquus est prudenti, scilicet secundum rationem, quia uterque habet rationem rectam. Sed differunt secundum electionem",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.3.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.1.2.3.2.3.2.2.1.2.2",
+  "mode": "answer",
+  "mode_la": "manifestat quod dixerat: qualiter scilicet incontinens sit similis civitati non utenti rectis legibus",
+  "ask": "Why not every departure from reason is incontinence",
+  "tell": "The incontinent abides by reason less than many can",
+  "la": "Incontinens autem minus immanet quam multi possint; quia vincitur a concupiscentiis, quas multi vincunt"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit: et dicit quod considerare de delectatione et tristitia pertinet ad eum",
+  "ask": "Whether the political philosopher considers pleasure and sorrow",
+  "tell": "The study of pleasure and sorrow belongs to political philosophy",
+  "la": "considerare de delectatione et tristitia pertinet ad eum, qui circa scientiam politicam philosophatur"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.1.1.3.1",
+  "mode": "answer",
+  "mode_la": "primo proponit quod intendit, dicens quod ex sequentibus erit manifestum",
+  "ask": "What the arguments against pleasure fail to prove",
+  "tell": "The arguments against pleasure as good or best fail",
+  "la": "propter praedictas rationes non sequitur neque quod delectatio non sit bona, neque quod non sit optima"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.1.1.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.1.2.1.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.1.2.1.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.1.2.1.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.2.2.1",
+  "mode": "problem",
+  "mode_la": "movet dubitationem contra praedicta. Et primo proponit dubitationem",
+  "ask": "Why sorrows are bad if bodily pleasures are not good",
+  "why": "The Latin raises this doubt; that the contrary of evil is good is only its premise."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.2.2.3.1",
+  "mode": "answer",
+  "mode_la": "non solum oportet dicere solutionem obiectionis, sed assignare causam falsitatis quae erat in obiectione",
+  "ask": "Why the cause of the objection's error must be found",
+  "tell": "Finding the cause of error strengthens belief in truth",
+  "la": "Hoc enim multum confert ad hoc quod fides adhibeatur veritati."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.2.2.3.2",
+  "mode": "answer",
+  "mode_la": "Primo assignat rationem quare delectationes corporales videantur magis appetibiles",
+  "ask": "Which pleasures seem and which are more desirable",
+  "tell": "Bodily pleasures seem more desirable, but the intellectual truly are",
+  "la": "assignat rationem, quare delectationes intellectuales secundum rei veritatem sint meliores"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.1.2.2.2.2.3.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.1.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.1.1.1.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.1.1.1.2.2.2.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.1.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Et dicit, quod amatio videtur importare passionem",
+  "ask": "Whether friendship is a passion or a habit",
+  "tell": "Friendship is a habit, not a passion",
+  "la": "Quod autem fit ex electione, non fit ex passione sed magis ab habitu. Ergo amicitia est habitus."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.1.1.3.2.3.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit. Et dicit, quod inter amicos praedictos",
+  "ask": "Whether friendship of the pleasant surpasses friendship of the useful",
+  "tell": "Friendship of the pleasant surpasses friendship of the useful",
+  "la": "patet quod amicitia delectabilis potior est quam amicitia utilis",
+  "why": "The question now names the friendship compared, as the Latin does."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.1.1.3.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "est quaedam alia species amicitiae, quae est secundum superabundantiam",
+  "ask": "How friendships by superiority differ from equal friendships",
+  "tell": "In friendships by superiority, one person exceeds the other",
+  "la": "est quaedam alia species amicitiae, quae est secundum superabundantiam, inquantum scilicet una persona excedit aliam"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.1.1.2",
+  "mode": "answer",
+  "mode_la": "ostendit differentiam harum amicitiarum ad invicem. Et primo proponit quod intendit",
+  "ask": "How friendships by superiority differ from one another",
+  "tell": "Friendships by superiority differ in species by the relations involved",
+  "la": "huiusmodi amicitiae differunt specie abinvicem. Et assignat duas differentias. Unam quidem secundum diversas relationes superabundantiae."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.1.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.1.1.3.1.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.1.1.3.1.3.3.1",
+  "mode": "problem",
+  "mode_la": "Et primo movet eam. Et dicit, quod ex praedictis dubitatur utrum amici velint suis amicis maxima bona",
+  "ask": "Whether friends wish their friends the greatest goods",
+  "why": "The Latin raises this doubt; the end of the friendship is only the reason for doubting."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.1.1.3.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.1.1.3.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2.1.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Et dicit quod secundum unamquamque urbanitatem",
+  "ask": "Why every polity has its own friendship",
+  "tell": "Every polity has some justice, and so some friendship",
+  "la": "eo quod in unaquaque politia invenitur aliquid iustum. Amicitia autem et iustitia quodammodo circa idem sunt"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2.1.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "ostendit in qua corruptarum politiarum sit minimum de amicitia",
+  "ask": "Which corrupt polity has the least friendship",
+  "tell": "Tyranny, the worst polity, has the least friendship",
+  "la": "consequens est, quod minimum sit de amicitia in pessima politiarum corruptarum, scilicet in tyrannide"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2.1.2.2.2.2.3",
+  "mode": "answer",
+  "mode_la": "ostendit qualiter sit intelligendum quod dictum est",
+  "ask": "Whether a master can have friendship with a slave",
+  "tell": "A master can befriend a slave as man, not slave",
+  "la": "non est amicitia domini ad servum inquantum est servus, est tamen amicitia ad ipsum inquantum est homo",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2.2.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.1.2.2.2.2.2.1.1.1.3.3",
+  "mode": "answer",
+  "mode_la": "manifestat id quod dixerat in secunda ratione, quod scilicet filii magis sint proximi parentibus quam e converso",
+  "ask": "Why children are nearer to parents than parents to children",
+  "tell": "Children are like second selves, separated from the parents",
+  "la": "Filii enim qui ex parentibus generantur sunt quasi ipsi parentes, alteri ab eis existentes in hoc solum quod ab eis separantur"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "ostendit in quibus amicitiis fiant querelae. Et primo proponit quod intendit",
+  "ask": "Whether complaints arise only in friendships of the useful",
+  "tell": "Complaints arise chiefly in the friendship of the useful",
+  "la": "illa amicitia quae est propter utile, maxime patitur accusationes et querelas"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo assignat rationem",
+  "ask": "What exchange causes complaints in friendship of the useful",
+  "tell": "Complaints arise when legal utility is exchanged for moral",
+  "la": "cum unus exhibet utilitatem secundum exigentiam legis, alter vero requirit eam secundum convenientiam bonorum morum",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.1.1.1.2",
+  "mode": "answer",
+  "mode_la": "Secundo exponit quod dixerat",
+  "ask": "What legal utility and moral utility are",
+  "tell": "Legal utility has an express agreement, moral utility has none",
+  "la": "moralis utilitas non consistit in dictis, id est in conventionibus quae fiunt ex condicto"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.1.2.1",
+  "mode": "problem",
+  "mode_la": "movet dubitationem circa praedicta. Et primo proponit dubitationem",
+  "ask": "Whether the receiver's utility or the giver's deed measures return"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.2.3",
+  "mode": "answer",
+  "mode_la": "determinat veritatem",
+  "ask": "What is due to superior and to inferior",
+  "tell": "More honor is due the superior, more gain the inferior",
+  "la": "ei qui superexcellit debet plus dari de honore, ei autem qui indiget debet plus dari de lucro"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.2.3.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit veritatem",
+  "ask": "How honor and gain are divided between unequal friends",
+  "tell": "The superior should get more honor, the needy more gain",
+  "la": "ei qui superexcellit debet plus dari de honore, ei autem qui indiget debet plus dari de lucro"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.2.3.2",
+  "mode": "answer",
+  "mode_la": "manifestat quod dictum est. Et primo per rationem",
+  "ask": "Why the superior gets honor and the needy get gain",
+  "tell": "Honor repays virtue and benefits, gain relieves need",
+  "la": "honor est propria retributio pro operibus virtutis et pro beneficiis praestitis, in quibus excedunt maiores. Sed per lucrum praestatur auxilium contra indigentiam",
+  "why": "The question now stands alone, without \"so\"."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.2.3.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.2.3.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.2.2.3.2.3.3.1",
+  "mode": "answer",
+  "mode_la": "Et primo concludit ex dictis, quod non licet filio abnegare patrem",
+  "ask": "Whether son or father may disown the other",
+  "tell": "A father may sometimes disown a son, never the reverse",
+  "la": "non licet filio abnegare patrem, sed patri licet quandoque abnegare filium"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.1.1.3.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "ostendit qualiter fiat recompensatio in aliis amicitiis. Et circa hoc tria facit. Primo proponit quod intendit",
+  "ask": "Who should fix the return",
+  "tell": "The receiver should fix the return, if both cannot agree",
+  "la": "oportet quod fiat retributio quae videatur ambobus digna, scilicet et danti et accipienti. Et si hoc non contingat, debet aestimare dignam compensationem ille qui prius habuit beneficium."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.1.1.3.2.1",
+  "mode": "problem",
+  "mode_la": "Et primo movet dubitationes. Secundo solvit eas",
+  "ask": "Three doubts about whom to prefer"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.1.2.1.1.3.1.1",
+  "mode": "problem",
+  "mode_la": "Primo iterat quaestionem.",
+  "ask": "Whether a friend turned wicked should still be loved"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.1.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Secundo assignat rationem cuiusdam quod dixerat",
+  "ask": "To whom friendship's works toward oneself belong",
+  "tell": "Friendship's works toward oneself belong to the virtuous",
+  "la": "praedicta conveniunt virtuoso respectu suiipsius"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.1.2.1.3",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.1.3.1.1",
+  "mode": "answer",
+  "mode_la": "primo ostendit quod haec non possunt convenire malis",
+  "ask": "Whether the wicked share friendship's works toward themselves",
+  "tell": "The wicked are not friends to themselves",
+  "la": "pravi non disponuntur amicabiliter ad seipsos, propter hoc quod non habent in seipsis aliquid amicitia dignum",
+  "open": "The opening says that hardly any of the wicked share these works, leaving out those who think themselves virtuous, and the end denies them to the wicked with no exception."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.1.3.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.2.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit quod benevolentia non est amicitia, quae significatur per modum habitus",
+  "ask": "Whether benevolence is the same as friendship",
+  "tell": "Benevolence is like friendship, but not the same",
+  "la": "benevolentia videtur esse aliquid simile amicitiae, inquantum scilicet oportet omnes amicos esse benevolos. Non tamen est idem quod amicitia."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.2.1.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ponit quod intendit. Et dicit, quod benevolentia per diuturnitatem et consuetudinem non perducitur",
+  "ask": "Whether lasting benevolence becomes useful or pleasant friendship",
+  "tell": "Lasting benevolence does not become useful or pleasant friendship",
+  "la": "benevolentia per diuturnitatem et consuetudinem non perducitur ad veram speciem amicitiae, quae est propter utile aut delectabile"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2.1.2",
+  "mode": "answer",
+  "mode_la": "ponit primam rationem. Et dicit quod idem accidit de benefactoribus ad beneficiatos",
+  "ask": "What the one benefited is to the benefactor",
+  "tell": "The one benefited is like the benefactor's own work",
+  "la": "ille qui bene patitur ab aliquo est quasi opus eius. Et ideo magis diligunt benefactores opus suum, scilicet beneficiatos, quam e converso.",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit rationem dicens quod unusquisque (enim) diligit proprium bonum",
+  "ask": "Where the benefactor's own good lies",
+  "tell": "The benefactor's good lies in the noble act of giving",
+  "la": "Bonum autem benefactoris consistit in suo actu, quo scilicet beneficia tribuit. Est enim actus virtutis.",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.1.2.3",
+  "mode": "answer",
+  "mode_la": "concludit dubitabilitatem quaestionis",
+  "ask": "Why the doubt about love of self is reasonable",
+  "tell": "Both sides on love of self have something credible",
+  "la": "convenienter dubitatur quas rationes praedictorum sit debitum sequi, cum ambae habeant aliquid credibile"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.1.3.2.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit illum esse amatorem sui qui sibi tribuit abundantiam bonorum rationis",
+  "ask": "Whether one who excels in virtue loves himself most",
+  "tell": "One who strives to excel in virtue loves himself most",
+  "la": "ille qui vult superexcellere in operibus virtutis maxime amat seipsum",
+  "why": "The section asks how much such a man loves himself, and its proofs answer that he does so most."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.1.3.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Secundo manifestat propositum, ibi, paucum enim tempus",
+  "ask": "What the virtuous man gives up for friends",
+  "tell": "The virtuous man gives up goods, even life, for friends",
+  "la": "etiam si oporteat eum mori, non deseret amicum. Pecunias vero et honores et omnia exteriora bona circa quae homines pugnant quasi proiiciet et contemnet propter amicum"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.1.3.2.2.2.2.2",
+  "mode": "answer",
+  "mode_la": "manifestat quod dixerat. Et primo quantum ad mortem quam virtuosus sustinet pro amico",
+  "ask": "What the virtuous man gains by sacrifice for a friend",
+  "tell": "In sacrifice for friends the virtuous man gains more good",
+  "la": "virtuosus plus sibi tribuit de bono quantum ad omnia laudabilia, et sic maxime amat seipsum",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.1.3.2.2.2.2.3",
+  "mode": "answer",
+  "mode_la": "Tertio epilogando concludit veritatem quaestionis",
+  "ask": "In what way one should love oneself",
+  "tell": "One should love oneself as the virtuous man does",
+  "la": "oportet esse amatorem sui sic, sicut dictum est de virtuoso; non autem sicut multi homines, qui scilicet non sunt virtuosi, amant seipsos"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.2.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.2.2.2.2.2",
+  "mode": "problem",
+  "mode_la": "concludit ex praemissis quamdam dubitationem: utrum scilicet homo magis indigeat amicis in bonis fortunis",
+  "ask": "Whether friends are needed more in good fortune or bad"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.2.3.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Et dicit quod si quis velit considerare per rationem magis naturalem",
+  "ask": "Whether a virtuous friend is naturally choiceworthy",
+  "tell": "A virtuous friend is naturally choiceworthy to the virtuous",
+  "la": "consequens est quod etiam amicus sit eligibilis virtuoso et felici"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.1.2.3.2.2.1.2.1.1.1.3",
+  "mode": "answer",
+  "mode_la": "removet dubium",
+  "ask": "Why a vicious or sorrowful life is excluded",
+  "tell": "A vicious or sorrowful life lacks due perfection",
+  "la": "Talis enim vita non est naturaliter bona, quia est indeterminata, id est debita perfectione carens"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.2.1.2.3.1.1",
+  "mode": "problem",
+  "mode_la": "Primo resumit quaestionem.",
+  "ask": "Whether the number of virtuous friends has a measure"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.2.2.3.1",
+  "mode": "answer",
+  "mode_la": "Et primo proponit quod intendit. Et dicit, quod ipsa praesentia amicorum est delectabilis",
+  "ask": "Whether friends' presence is choiceworthy in both fortunes",
+  "tell": "Friends' presence is choiceworthy in good fortune and in bad",
+  "la": "praesentia amicorum in omnibus, videtur esse eligibilis",
+  "why": "The opening calls their presence pleasant, but in misfortune it is mixed with sorrow, and the end calls it choiceworthy."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.2.2.2.2.2.3.2.2.3.2",
+  "mode": "answer",
+  "mode_la": "manifestat veritatem praemissae, sive quaestionis sive conclusionis, triplici ratione",
+  "ask": "Why living together is most choiceworthy to friends",
+  "no_tell": "Three separate reasons, none put first"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.2.1.1.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.2.1.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.2.1.2.2.1.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.2.2.1.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.2.2.1.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.2.2.2.1.1.2",
+  "mode": "answer",
+  "mode_la": "manifestat quaedam quae dixerat",
+  "ask": "Which operations please, and how pleasure perfects them",
+  "no_tell": "Three separate points on three things said before"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.2.2.2.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.1.2.2.2.2.1.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "operationes impediuntur per delectationes ab aliis operationibus factas",
+  "ask": "How alien pleasures hinder operations",
+  "tell": "A more pleasant operation shuts out the other",
+  "la": "delectabilior operatio excludit aliam, intantum, quod si sit magna differentia in excessu delectationis, homo totaliter omittit operari secundum operationem minus sibi delectabilem"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.2.2.3.2.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit, quod felicitas consistit in operatione speculativa",
+  "ask": "In what operation perfect happiness consists",
+  "tell": "Perfect happiness lies in contemplation, given length of life",
+  "la": "in contemplatione intellectus consistit perfecta felicitas hominis dummodo adsit diuturnitas vitae",
+  "why": "The heading names the answer; the question is put to match it, and to the perfect happiness that the end names."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.1.2.2.3.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "secundario est felix ille qui vivit secundum aliam virtutem, scilicet secundum prudentiam",
+  "ask": "What rank the happiness of the moral virtues has",
+  "tell": "The happiness of the moral virtues is secondary",
+  "la": "inducit quamdam aliam secundariam felicitatem, quae consistit in operatione moralium virtutum",
+  "why": "The heading names the answer; the question is put to match it."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.2.2.1",
+  "mode": "answer",
+  "mode_la": "hic ostendit quod necessarium sit hominem esse legis positivum",
+  "ask": "Who should become a legislator where cities neglect moral training",
+  "tell": "One who would make others better should become a legislator",
+  "la": "velit per suam curam aliquos facere meliores, sive multos sive paucos, debet tentare ut perveniat ad scientiam universalem eorum, per quae quis fit bonus, id est ut fiat legispositivus",
+  "why": "The section argues that someone must become a legislator, and its end says who."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.2.3.1",
+  "mode": "problem",
+  "mode_la": "hic inquirit qualiter aliquis legis positivus fieri possit",
+  "ask": "Whether legislators are made by custom or teaching"
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.2.3.2.1.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit de defectu civiliter conversantium",
+  "ask": "Whether politicians act from experience or from understanding",
+  "tell": "Politicians act from experience more than from understanding",
+  "la": "opera civilia, quae exercent, magis videntur facere ex quadam potentia, id est ex quodam habitu per consuetudinem acquisito, et ex quadam experientia, quam ex mente",
+  "why": "The Latin speaks of a defect in the men engaged in politics, not of political action as such."
+ },
+ {
+  "work": "EN",
+  "id": "E3:2.3.2.3.2.1.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Et dicit, quod sophistae, qui promittunt se docere politicam",
+  "ask": "Whether the sophists know what politics is",
+  "tell": "The sophists do not know what politics is",
+  "la": "Videntur enim totaliter ignorare, et qualis scientia sit politica, et circa qualia consistat.",
+  "why": "The heading names the answer; the question is put to match it."
+ }
+]
