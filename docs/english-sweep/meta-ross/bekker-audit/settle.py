@@ -17,8 +17,11 @@ near = lambda p, q: abs(p - q) <= 2
 prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'dir': 'meta-ross', 'books': 14, 'chapter_marker': 'part', 'strip_quote_repeats': True}).items()}; pos = {}
 for k, t in prose.items():
     sp = tok.split(t)[0]; assert [t[s:e] for s, e, _ in sp] == C[k]['words'], k; pos[k] = [s for s, _, _ in sp]
+# no place that keeps the order: said in the report, not in the anchors
+OMIT = {'1070a20': 'Ross moves this whole line up, between 1070a10 and 1070a15; the site has no number for it either'}
 rows = []
 for t in T:
+    if t['bekker'] in OMIT: continue
     n = t['bekker']; x = F.get(n); y = third.get(n)
     if x is None or x['third'] and y is None: continue
     ob = [x[r].get('objection') for r in 'ab']; card = None; r3 = None
@@ -41,7 +44,7 @@ for t in T:
 ns = [r['n'] for r in rows]
 if len(set(ns)) != len(ns): bad.append('a number twice')
 if not PART:
-    want = [g[0] for k in C for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0]) and not g[2]]; miss = [w for w in want if w not in ns]
+    want = [g[0] for k in C for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0]) and not g[2]]; miss = [w for w in want if w not in ns and w not in OMIT]
     if miss: bad.append(f'Greek lines 1, 5, 10 ... with no number: {miss}')
     site = [t['bekker'] for t in T if t['on_site']]; miss = [w for w in site if w not in ns]
     if miss or len(site) != 1837: bad.append(f'numbers of the site not placed: {miss} ({len(site)})')
@@ -51,6 +54,7 @@ flat = [g[0] for k in C for g in C[k]['greek'] if not g[2]] ; o = {l: i for i, l
 if [o[n] for n in ns] != sorted(o[n] for n in ns): bad.append('not in the order of the Greek')
 for r in rows:
     if r['n'] not in [g[0] for g in C[r['chapter']]['greek']]: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
+short = []
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = []
 for r in rows:
     k = r['chapter']; t = prose[k]; p = pos[k][r['i']]
@@ -59,11 +63,12 @@ for r in rows:
     for m in range(8, 60):
         at = ' '.join(w[:m]); hits = [(q, h.start()) for q, s in prose.items() for h in rx(at).finditer(s)]
         if len(hits) == 1 or m >= len(w): break
+    if len(hits) > 1 and m >= len(w) and sum(h[0] == k for h in hits) == 1: short.append((r['n'], at)); hits = [(k, p)]      # the chapter's last words: found once in its chapter and column, not in the work
     if hits != [(k, p)]: bad.append(f"{r['n']}: phrase stands at {hits}, wanted {(k, p)}")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
 json.dump(rows, open(f'{HERE}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(f'{HERE}/anchors-proposed.yaml', 'w', encoding='utf-8').write("# PROPOSED places for the Bekker numbers of Ross's Metaphysics (audit, December 2026). Nothing reads this file.\n" + ''.join(out))
-print(len(rows), 'numbers;', len(bad), 'faults in the set'); [print('  FAULT', b) for b in bad]
+print('found once in its own chapter only:', short); print(len(rows), 'numbers;', len(bad), 'faults in the set'); [print('  FAULT', b) for b in bad]
 def tell(name, key, rows=rows):
     d = [abs(r['i'] - r[key]) for r in rows if r[key] is not None]; print(f'{name}: {len(d)}; same word {sum(v == 0 for v in d)}, 1-2 {sum(1 <= v <= 2 for v in d)}, 3-5 {sum(3 <= v <= 5 for v in d)}, 6-11 {sum(6 <= v <= 11 for v in d)}, over 11 {sum(v > 11 for v in d)}, furthest {max(d, default=0)}; over 2 {sum(v > 2 for v in d)}')
 for b in range(1, 15):

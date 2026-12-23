@@ -1,0 +1,101 @@
+[
+ {
+  "n": "1087b20",
+  "i": 417,
+  "w": "they affect only the abstract",
+  "rule": "R6",
+  "why": "πρὸς ... μόνον = affect only (418); the clause after the semicolon opens with 'they', part of the same rendering.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1087b25",
+  "i": 490,
+  "w": "But as it is they",
+  "rule": "R5",
+  "why": "μᾶλλόν ἐστιν, two words, closes the sentence, and Ross's long expansion of ἀμφότερα (line before) still follows; next clause νῦν δὲ = But as it is.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1088a35",
+  "i": 1131,
+  "w": "less or equal if that",
+  "rule": "R1",
+  "why": "ἔλαττον ἢ ἴσον = less or equal; 'now greater and now' is the line before's and fills half the clause before it, so no R6.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1088b30",
+  "i": 256,
+  "w": "object to 'the unequal' reasonably",
+  "rule": "R1",
+  "why": "δυσχεραίνουσιν = object to. Only 'the unequal' is the line before's, 2 words of 4, not most, so R7 does not move it; it would need 'to' counted as earlier.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1088b35",
+  "i": 309,
+  "w": "or mathematical that they construct",
+  "rule": "R1",
+  "why": "ἐάν τε τὸν μαθηματικόν = or mathematical, ahead of ποιῶσιν = they construct; 'out of those elements' is 4 words of 9, so no R7.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1089a25",
+  "i": 694,
+  "w": "the enunciation is extraneous to",
+  "rule": "R1",
+  "why": "ἡ πρότασις = the enunciation comes first of the opening words; 'for' is γὰρ of the line before, so R6 does not reach it.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1091a5",
+  "i": 826,
+  "w": "cannot be generated except from",
+  "rule": "R4",
+  "why": "ἑνὸς καὶ δυάδος = one and an indefinite dyad comes after 'according to him, cannot', most of the line's other English; 785 + round(30/37 x 51).",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1091a35",
+  "i": 175,
+  "w": "answer the question in the",
+  "rule": "R2",
+  "why": "φασιν (with οὔ) = answer the question; 'in the negative' is the line before's οὔ, only half the words, so no R7.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1091b5",
+  "i": 273,
+  "w": "they say that not those",
+  "rule": "R1",
+  "why": "φασὶν = they say, earliest of the first three words; ἄρχειν = rule comes late.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1091b15",
+  "i": 400,
+  "w": "they thought its substance lay",
+  "rule": "R2",
+  "why": "ᾤοντο = they thought; 'lay ... in' = εἶναι, so the line before has only 'its substance' and 'its unity', 4 words of 9, and R7 does not apply. Counting 'in' as earlier would give 409.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1091b25",
+  "i": 537,
+  "w": "For on this view all",
+  "rule": "R6",
+  "why": "αἱ μονάδες = the units (542); the sentence opens with 'For' = this line's γὰρ, and only 'all' before the place is the line before's.",
+  "settled": true,
+  "better": null
+ }
+]

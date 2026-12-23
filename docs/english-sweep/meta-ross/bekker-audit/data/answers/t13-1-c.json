@@ -1,0 +1,122 @@
+[
+ {
+  "n": "1076a30",
+  "i": 304,
+  "w": "viz when we examine whether",
+  "rule": "R7",
+  "why": "τὸν πλείω λόγον = the greater part of our account (290), then 'must finish by throwing light on that inquiry' is the line before's, 8 words of 14; the ὅταν clause follows.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1076b25",
+  "i": 362,
+  "w": "therefore there will be belonging",
+  "rule": "R6",
+  "why": "τούτων ... ἔσονται = there will be, belonging to these (363); the clause after 'Again,' opens with 'therefore' = τοίνυν, the line's own, so back to it.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1077a35",
+  "i": 1050,
+  "w": "we have no experience of",
+  "rule": "R1",
+  "why": "φαίνεται = we have experience, earliest of the first three words. The words on to 'planes' are more than half this line's own, so no R7.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1077b15",
+  "i": 1292,
+  "w": "it was not possible for",
+  "rule": "R1",
+  "why": "ἐνεδέχετο = it was possible, so its English begins at 'it'; only 'not' inside it is the line before's.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1080b5",
+  "i": 358,
+  "w": "only ways in which the",
+  "rule": "R4",
+  "why": "καθ' οὓς = in which comes after 'These are of necessity the only', most of the line's other English; 353 + round(4/50 x 61).",
+  "settled": true,
+  "better": {
+   "i": 353,
+   "w": "These are of necessity the",
+   "why": "The sentence opens with this line's own οὗτοί εἰσιν ἐξ ἀνάγκης; 'only' is mid-phrase."
+  }
+ },
+ {
+  "n": "1080b35",
+  "i": 716,
+  "w": "and that all the ways",
+  "rule": "R4",
+  "why": "'the ways have been mentioned' comes after 'It is clear from this statement', the larger part of the line's other English; 701 + round(11/17 x 23).",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1081b15",
+  "i": 630,
+  "w": "by adding another to the",
+  "rule": "R1",
+  "why": "δυάδα is the figure 2, not a word; the line's English runs straight on with 'by adding'. 'e.g.' is οἷον of the line before.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1082a30",
+  "i": 1194,
+  "w": "and as the generated them",
+  "rule": "R7",
+  "why": "πρότεραί εἰσι = are prior (1188), then 'to those in the' is the line before's, 4 words of 6; καὶ ἐγέννησαν, ὥσπερ follows.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1082b30",
+  "i": 1663,
+  "w": "for if we do neither",
+  "rule": "R7",
+  "why": "λέγειν = say (1647), then the two earlier lines' English to 'the given number'; the dashes only set off '1, 2' and do not end the sentence. οὔτε γὰρ ἡ γένεσις follows.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1085a10",
+  "i": 73,
+  "w": "construct these out of the",
+  "rule": "R1",
+  "why": "ποιοῦσιν = construct is earliest of the first three. R7 fails: after the line before's 'great and' only 'small' is left before the semicolon.",
+  "settled": true,
+  "better": {
+   "i": 83,
+   "w": "small' e g lines from",
+   "why": "'these out of the species of the great and' is the line before's; the line opens on μικροῦ and runs on unbroken from 'small'."
+  }
+ },
+ {
+  "n": "1086b10",
+  "i": 1480,
+  "w": "gave separate existence to these",
+  "rule": "R1",
+  "why": "ἐξέθεσαν = gave separate existence, earliest of the first three with English; only 'these' after it is the line before's.",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1086b14",
+  "i": 4,
+  "w": "a point which presents a",
+  "rule": "R1",
+  "why": "Ὃ = a point which; 'Let us now mention' is λέγωμεν νῦν, two lines on.",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "Let us now mention a",
+   "why": "First line of the chapter: its number should stand at the chapter's head, not after four words that have none."
+  }
+ }
+]
