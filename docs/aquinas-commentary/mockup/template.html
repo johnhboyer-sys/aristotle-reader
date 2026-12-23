@@ -134,16 +134,12 @@ select{font:inherit;font-size:14px;color:var(--text);background:var(--col-bg);bo
 .aqp.flash{animation:flash 1.4s ease}
 @keyframes flash{0%{background:var(--hot-bg)}100%{background:transparent}}
 .aqt{font-family:var(--font-english);font-size:var(--fs-english);line-height:var(--lh-english);min-width:0}
-.aqt .la,.aqt .en{max-width:36em}
-.aqt.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:2.2em}
-.aqt.stack .en{margin-top:.5em;padding-left:.9em;border-left:1px solid var(--border);color:var(--text-mid)}
+.aqt .la{max-width:36em}
 .aqt p{margin:0}
 .la q{quotes:"\00ab" "\00bb"}
 .en q{quotes:"\201c" "\201d"}
 q[data-t],q[data-x]{color:var(--accent);cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;border-radius:2px}
 q.hot{background:var(--hot-bg)}
-.colhead{display:grid;grid-template-columns:3.2em minmax(0,1fr);padding:10px 28px 0 0;font:600 11px var(--font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--text-light)}
-.colhead .two{display:grid;grid-template-columns:1fr 1fr;column-gap:2.2em}
 .endnav{margin:18px 28px 40px 3.2em;padding-top:14px;border-top:1px solid var(--border);font-size:13px;color:var(--text-mid)}
 .endnav i{font-family:var(--font-english);font-size:1.02rem}
 
@@ -277,22 +273,22 @@ q.hot{background:var(--hot-bg)}
     <ol>
       <li><b>The short text follows the long one, never the reverse.</b> When you read Aquinas, the Aristotle pane holds the lectio's passage and lights the lines the current paragraph is about; it moves a line or two per paragraph. When you read Aristotle, the Aquinas panel does not chase the text (it would jump four screens per screen). It marks which paragraphs cover the lines in view and offers to go there.</li>
       <li><b>Mark his structure, not his presence.</b> Aquinas comments on every line, so a dot on every annotated line would mark the whole text. The margin shows where his lectiones start and where his division of the text turns. Any line number opens what he says about that line.</li>
-      <li><b>Each pane keeps its own language switch, and a pane folds its second language before the panes fold.</b> Aristotle: Greek, Moerbeke's Latin, English, or Greek with English. Aquinas: Latin, both, or English.</li>
+      <li><b>Each pane keeps its own language switch, and a pane folds its second language before the panes fold.</b> Aristotle: Greek, Moerbeke's Latin, English, or Greek with English. Aquinas: Latin only here, so he has no switch.</li>
     </ol>
   </div>
   <div>
-    <h2>Four languages: what fits</h2>
+    <h2>What fits</h2>
     <div class="tbl"><table>
       <thead><tr><th>Width</th><th>Reading Aquinas</th><th>Reading Aristotle</th></tr></thead>
       <tbody>
-        <tr><td>1880 px and up</td><td>All four side by side: Greek | English | Latin | English</td><td>Greek | English | Aquinas Latin | Aquinas English</td></tr>
-        <tr><td>1200–1880</td><td>Three columns. With all four asked for, the English of Aristotle appears only under the lit Greek lines; if that is still too wide, Aquinas's English goes under each Latin paragraph</td><td>Greek | English | Aquinas in one language (both stack in the panel)</td></tr>
+        <tr><td>1880 px and up</td><td>Greek | English | Aquinas’s Latin</td><td>Greek | English | Aquinas’s Latin</td></tr>
+        <tr><td>1200–1880</td><td>Three columns from 1480 px. Below that the English of Aristotle appears only under the lit Greek lines</td><td>Greek | English | Aquinas’s Latin</td></tr>
         <tr><td>Under 1000 (phones)</td><td>One column. Each paragraph opens with the lines it covers; tap a lemma to see the Greek</td><td>Tap a line number; Aquinas opens in a drawer beside the text (landscape, since a phone on its side has width but no height) or a sheet from the bottom (upright), with a link to read the lectio</td></tr>
       </tbody>
     </table></div>
   </div>
   <div>
-    <h2>A fifth text</h2>
+    <h2>One more text</h2>
     <p>Aquinas did not read Greek. He comments on William of Moerbeke's Latin, and his lemmata quote it word for word. The Parma edition prints that Latin at the head of every lectio, along with a later Latin version (its "Recens"). Offering Moerbeke in the Aristotle pane lets a Latin reader match each quoted lemma exactly; the Greek still matches, but through a translation.</p>
   </div>
   <div>
@@ -300,7 +296,7 @@ q.hot{background:var(--hot-bg)}
     <ul>
       <li>Greek and J. A. Smith's English: the site's own build of De Anima. Smith's English is split by line from the real Bekker ticks (every fifth line) and spread between them by length, so line-level English is approximate.</li>
       <li>Aquinas's Latin and Moerbeke's Latin: the Parma edition, vol. 20 (1866), public domain, from archive.org's OCR, corrected by hand for this mockup and not yet checked against the scan.</li>
-      <li>The English of Aquinas: a working draft written for this mockup. It is not a candidate for the site.</li>
+      <li>Aquinas is in Latin only.</li>
       <li>Which lines each paragraph expounds, and where each lemma falls in the Greek: mapped by hand for lectio 1.</li>
       <li>Lectio start lines on the contents page: read by hand from Parma's Moerbeke incipits, unchecked; lectiones 7 and 8 were not read. Word counts per lectio are counts of the Latin.</li>
     </ul>
@@ -316,8 +312,8 @@ q.hot{background:var(--hot-bg)}
     <h2>Decisions for you</h2>
     <ol>
       <li><b>Follow or wait.</b> Reading Aristotle with the Aquinas panel open: should the panel stay put and mark where the text is (the default here), or follow the text when it comes to rest (the Follow switch)?</li>
-      <li><b>Which pane gets its second language first</b> at laptop width: Aristotle (Greek with English) or Aquinas (Latin with English)?</li>
-      <li><b>Moerbeke's Latin</b> as an Aristotle option in the Aquinas reader. It is a fifth text to OCR and correct, from the same scans.</li>
+      <li><b>Which pane gets its second language first</b> at laptop width: Aristotle (Greek with English) or Aquinas (Latin with English)? This page now shows Aquinas in Latin only.</li>
+      <li><b>Moerbeke's Latin</b> as an Aristotle option in the Aquinas reader. It is one more text to OCR and correct, from the same scans.</li>
       <li><b>English for Aquinas.</b> No public-domain English of this commentary is known (Foster and Humphries, 1951, is unresolved). Latin only, an AI translation like the Themistius plan, or wait? This decides whether "Both" exists on the public site.</li>
       <li><b>The citation unit.</b> Marietti paragraph numbers (I, l. 1, n. 6) as Aquinas's addresses in URLs and citations.</li>
     </ol>
@@ -393,10 +389,10 @@ function parasFor(k){
 }
 
 // ── state ──
-const S = { view: 'lectio', preset: 'fit', ari: 'grc', aq: 'la', bview: 'both', comm: true, follow: false,
+const S = { view: 'lectio', preset: 'fit', ari: 'grc', bview: 'both', comm: true, follow: false,
             cur: null, sel: null, openPas: {}, sumLang: 'en', treeOpen: {}, goPara: null, goLine: null };
 try { const v = JSON.parse(localStorage.getItem('aq-study') || '{}'); Object.assign(S, v); } catch (e) {}
-const save = () => { try { localStorage.setItem('aq-study', JSON.stringify({ preset: S.preset, ari: S.ari, aq: S.aq, bview: S.bview, follow: S.follow, sumLang: S.sumLang })); } catch (e) {} };
+const save = () => { try { localStorage.setItem('aq-study', JSON.stringify({ preset: S.preset, ari: S.ari, bview: S.bview, follow: S.follow, sumLang: S.sumLang })); } catch (e) {} };
 const VIEWS = ['lectio', 'reader', 'contents'];
 const fromHash = () => { const h = location.hash.slice(1); if (VIEWS.includes(h)) S.view = h; };
 fromHash();
@@ -465,28 +461,20 @@ function moerHTML(){
 }
 function columnsIn(r){ const cols = []; for (const k of keysIn(r)) { const c = colOf(k); if (!cols.includes(c)) cols.push(c); } return cols; }
 
-function aqBody(p, mode){
-  if (mode === 'la') return `<div class="aqt"><p class="la" lang="la">${p.la}</p></div>`;
-  if (mode === 'en') return `<div class="aqt"><p class="en">${p.en}</p></div>`;
-  if (mode === 'side') return `<div class="aqt side"><p class="la" lang="la">${p.la}</p><p class="en">${p.en}</p></div>`;
-  return `<div class="aqt stack"><p class="la" lang="la">${p.la}</p><p class="en">${p.en}</p></div>`;
-}
-const aqMode = (pref, room2) => pref === 'both' ? (room2 ? 'side' : 'stack') : pref;
+const aqBody = p => `<div class="aqt"><p class="la" lang="la">${p.la}</p></div>`;
 
 // ── View A: Aquinas as the book ──
 function viewLectio(){
   const phone = W < 1000;
   stage.classList.toggle('phone', phone);
   const sumL = LECTIONES[0];
-  const head = (pad) => `<div class="aqhead"><h2>Liber I, lectio 1</h2><div class="sum">${S.aq !== 'en' ? `<span lang="la">${sumL.la}</span>` : ''}${S.aq !== 'la' ? `<span>${sumL.en}</span>` : ''}</div></div>`;
+  const head = (pad) => `<div class="aqhead"><h2>Liber I, lectio 1</h2><div class="sum"><span lang="la">${sumL.la}</span></div></div>`;
   if (phone) return viewLectioPhone(head);
 
   // width budget
-  const ARI1 = S.ari === 'grc' ? 540 : 470, ARI2 = 1000, AQ1 = 480, AQ2 = 900;
-  let ari = S.ari, aq = S.aq === 'both' ? 'side' : S.aq, folds = [];
-  let need = (ari === 'grc+en' ? ARI2 : ARI1) + (aq === 'side' ? AQ2 : AQ1);
-  if (need > W && ari === 'grc+en') { ari = 'grc+enlit'; folds.push('Aristotle’s English under the lit lines'); need = ARI1 + (aq === 'side' ? AQ2 : AQ1); }
-  if (need > W && aq === 'side') { aq = 'stack'; folds.push('Aquinas’s English under each Latin paragraph'); }
+  const ARI2 = 1000, AQ1 = 480;
+  let ari = S.ari, folds = [];
+  if (ari === 'grc+en' && ARI2 + AQ1 > W) { ari = 'grc+enlit'; folds.push('Aristotle’s English under the lit lines'); }
   const ariW = ari === 'grc+en' ? ARI2 : ari === 'grc' || ari === 'grc+enlit' ? 540 : 470;
 
   stage.innerHTML = siteHead('Aquinas, On the Soul') +
@@ -494,15 +482,13 @@ function viewLectio(){
       <span class="nav"><button data-act="prevL" aria-label="Previous lectio">‹</button><span class="where">Liber I, lectio 1<small>402a1–403a2</small></span><button data-act="nextL" aria-label="Next lectio">›</button></span>
       <span class="sp"></span>
       <span class="lab">Aristotle</span>${seg('ari', [['grc', 'Greek'], ['la', 'Latin'], ['en', 'English'], ['grc+en', 'Greek + English']], S.ari)}
-      <span class="lab">Aquinas</span>${seg('aq', [['la', 'Latin'], ['both', 'Both'], ['en', 'English']], S.aq)}
     </div>
     <div class="body">
       <div class="ari scroll" style="width:${ariW}px;--mk:1.2em">${ariPane(ari)}</div>
       <div class="aq scroll" id="aqpane">
         ${head()}
         <div class="crumb" id="crumb"></div>
-        ${aq === 'side' ? `<div class="colhead"><span></span><span class="two"><span>Latin · Parma, 1866</span><span>English · draft</span></span></div>` : ''}
-        ${AQ.map(p => `<div class="aqp" id="p${p.n}" data-n="${p.n}"><span class="pn" title="Marietti n. ${p.n}">${p.n}</span>${aqBody(p, aq)}</div>`).join('')}
+        ${AQ.map(p => `<div class="aqp" id="p${p.n}" data-n="${p.n}"><span class="pn" title="Marietti n. ${p.n}">${p.n}</span>${aqBody(p)}</div>`).join('')}
         <div class="endnav">End of lectio 1. Next: lectio 2, from 403a3 <i lang="la">«Dubitationem autem habent et passiones animae»</i> <button class="linkbtn" data-act="nextL">Lectio 2 ›</button></div>
       </div>
     </div>`;
@@ -543,14 +529,13 @@ function viewLectioPhone(head){
       html += `<div class="pas"><button data-act="pas" data-id="${id}" aria-expanded="${open}"><span class="r">${fmtR(p.r)}</span><span class="inc ${ari === 'grc' ? 'gk' : ''}">${open ? '' : esc(inc)}</span><span class="chev">${open ? '▾' : '▸'}</span></button>${open ? `<div class="full">${full}</div>` : ''}</div>`;
       prevR = p.r;
     }
-    html += `<div class="aqp" id="p${p.n}" data-n="${p.n}"><span class="pn">${p.n}</span>${aqBody(p, S.aq === 'both' ? 'stack' : S.aq)}</div>`;
+    html += `<div class="aqp" id="p${p.n}" data-n="${p.n}"><span class="pn">${p.n}</span>${aqBody(p)}</div>`;
   }
   stage.innerHTML = siteHead('Aquinas, On the Soul') +
     `<div class="toolbar">
        <span class="nav"><button data-act="prevL" aria-label="Previous lectio">‹</button><span class="where">I, lectio 1</span><button data-act="nextL" aria-label="Next lectio">›</button></span>
        <span class="sp"></span>
        <label class="lab">Aristotle <select data-sel="ari">${ariOpts.map(([v, l]) => `<option value="${v}" ${v === ari ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
-       <label class="lab">Aquinas <select data-sel="aq">${[['la', 'Latin'], ['both', 'Both'], ['en', 'English']].map(([v, l]) => `<option value="${v}" ${v === S.aq ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
      </div>
      <div class="body"><div class="aq scroll" id="aqpane" style="--mk:0px">${head()}${html}<div class="endnav" style="margin-left:16px">End of lectio 1. <button class="linkbtn" data-act="nextL">Lectio 2 ›</button></div></div></div>`;
   bindLectio(true);
@@ -582,8 +567,8 @@ function setCur(n){
   setLit(P[n].r);
   const crumb = $('#crumb', stage); if (!crumb) return;
   let parts;
-  if (n === 1) parts = [{ t: S.aq === 'la' ? 'Ante prooemium' : 'Before the preface', go: 1 }, { t: S.aq === 'la' ? 'cur de anima primo' : 'why the soul comes first', go: 1 }];
-  else { const nd = nodeFor(n); parts = (nd ? nd.path : [DIV]).map(x => ({ t: S.aq === 'la' ? x.la.replace(/, ibi.*$/, '') : x.en, go: (x.go || [2])[0] })); }
+  if (n === 1) parts = [{ t: 'Ante prooemium', go: 1 }, { t: 'cur de anima primo', go: 1 }];
+  else { const nd = nodeFor(n); parts = (nd ? nd.path : [DIV]).map(x => ({ t: x.la.replace(/, ibi.*$/, ''), go: (x.go || [2])[0] })); }
   crumb.innerHTML = parts.map((x, i) => (i ? '<span class="sep">›</span>' : '') + `<button data-go="${x.go}">${esc(x.t)}</button>`).join('') + `<span class="rng">${P[n].r ? fmtR(P[n].r) : 'the whole treatise'}</span>`;
 }
 function scrollToPara(n, pane, flash){
@@ -647,12 +632,8 @@ function viewReader(){
   const phone = W < 1000;
   stage.classList.toggle('phone', phone);
   const panelOK = S.comm && W >= 1200;
-  // panel takes about a third; four columns (Latin and English side by side) only from 1880 px
-  let pw = 0, pmode = S.aq;
-  if (panelOK) {
-    if (S.aq === 'both' && W >= 1880) { pw = Math.round(W * 0.5); pmode = 'side'; }
-    else { pw = Math.max(420, Math.min(560, Math.round(W * 0.34))); pmode = S.aq === 'both' ? 'stack' : S.aq; }
-  }
+  // panel takes about a third
+  const pw = panelOK ? Math.max(420, Math.min(560, Math.round(W * 0.34))) : 0;
   const cols = ['402a', '402b', '403a'];
   const rows = cols.map(c => {
     const ks = KEYS.filter(k => colOf(k) === c);
@@ -672,10 +653,10 @@ function viewReader(){
      <div class="body">
        <div class="txt scroll ${S.comm ? 'clickable' : ''}" id="txt" style="flex:1;--mk:${S.comm ? '2.6em' : '0.6em'}">${rows}<div style="height:50vh"></div></div>
        ${panelOK ? `<div class="panel scroll" id="panel" style="width:${pw}px">
-          <div class="pane-head"><b>Aquinas</b><span>Liber I, lectio 1 · 402a1–403a2</span><span class="sp"></span>${seg('aq', [['la', 'Latin'], ['both', 'Both'], ['en', 'English']], S.aq)}</div>
+          <div class="pane-head"><b>Aquinas</b><span>Liber I, lectio 1 · 402a1–403a2</span><span class="sp"></span></div>
           <div class="pill" id="pill" hidden><span>The text has reached lectio 2 (403a3).</span><button class="linkbtn" data-act="nextL">Open lectio 2</button></div>
           <div style="display:flex;gap:12px;align-items:center;padding:8px 22px 0 3.2em;font-size:12.5px;color:var(--text-mid)"><label style="display:flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" id="follow" ${S.follow ? 'checked' : ''}> Follow the text when it comes to rest</label><span class="sp" style="flex:1"></span><button class="linkbtn" data-act="toLectio">Read as a book ›</button></div>
-          ${AQ.map(p => `<div class="aqp" id="q${p.n}" data-n="${p.n}"><span class="pn">${p.n}</span>${aqBody(p, pmode)}</div>`).join('')}
+          ${AQ.map(p => `<div class="aqp" id="q${p.n}" data-n="${p.n}"><span class="pn">${p.n}</span>${aqBody(p)}</div>`).join('')}
           <div style="height:40vh"></div>
           <button class="jump" id="jump" hidden>↓ To the text on screen</button>
         </div>` : ''}
@@ -746,12 +727,12 @@ function sheet(k){
   else {
     const ps = parasFor(k).filter(p => p.n > 2).slice(0, 2);
     const list = ps.length ? ps : [P[2]];
-    body = list.map(p => `<div class="aqp" data-n="${p.n}"><span class="pn">${p.n}</span>${aqBody(p, S.aq === 'both' ? 'stack' : S.aq)}</div>`).join('') +
+    body = list.map(p => `<div class="aqp" data-n="${p.n}"><span class="pn">${p.n}</span>${aqBody(p)}</div>`).join('') +
       `<div style="padding:4px 16px 8px 2.6em"><button class="linkbtn" data-act="toLectio" data-n="${list[0].n}">Read lectio 1 from n. ${list[0].n} ›</button></div>`;
   }
   // a landscape phone has width to spare and no height: a side drawer keeps the tapped line in view
   if (W > H) { d.classList.add('side'); d.style.top = $('.body', stage).offsetTop + 'px'; }
-  d.innerHTML = `<div class="sh-head"><b>Aquinas on ${k}</b><span>Liber I, lectio 1</span>${seg('aq', [['la', 'Latin'], ['both', 'Both'], ['en', 'English']], S.aq)}<button class="x" aria-label="Close">×</button></div><div class="sh-body">${body}</div>`;
+  d.innerHTML = `<div class="sh-head"><b>Aquinas on ${k}</b><span>Liber I, lectio 1</span><button class="x" aria-label="Close">×</button></div><div class="sh-body">${body}</div>`;
   stage.appendChild(d);
   d.querySelector('.x').onclick = () => { d.remove(); $$('.sel', stage).forEach(e => e.classList.remove('sel')); };
   d.dataset.k = k;
@@ -814,7 +795,7 @@ stage.addEventListener('click', e => {
   const b = e.target.closest('[data-seg]');
   if (b) {
     const n = b.dataset.seg, v = b.dataset.val;
-    if (n === 'ari') S.ari = v; else if (n === 'aq') S.aq = v; else if (n === 'bview') S.bview = v; else if (n === 'comm') S.comm = v === 'aquinas'; else if (n === 'sum') S.sumLang = v;
+    if (n === 'ari') S.ari = v; else if (n === 'bview') S.bview = v; else if (n === 'comm') S.comm = v === 'aquinas'; else if (n === 'sum') S.sumLang = v;
     save();
     const sh = $('.sheet', stage)?.dataset.k;
     const keep = S.view === 'lectio' ? { goPara: S.cur } : {};

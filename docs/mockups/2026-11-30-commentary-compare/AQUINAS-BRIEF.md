@@ -24,7 +24,7 @@ Same page, same code, same header, Aristotle strip, language control, contents s
 
 ## Data (D builder owns `data/commentary.json`; log every change in `data/CHANGES.md`)
 
-Source: `/home/user/aristotle-reader/docs/aquinas-commentary/mockup/aquinas-data.js` (AQ paragraphs n. 1–15 with `r` ranges, Latin from Corpus Thomisticum word for word, English a working draft; MOER; TGT; DIV; LECTIONES; BOOKS) and `aristotle.json` (Greek lines and Smith's English to 403a12). Copy text exactly; add no words.
+Source: `/home/user/aristotle-reader/docs/aquinas-commentary/mockup/aquinas-data.js` (AQ paragraphs n. 1–15 with `r` ranges, Latin from Corpus Thomisticum word for word, English a working draft, deleted 2026-12-23; MOER; TGT; DIV; LECTIONES; BOOKS) and `aristotle.json` (Greek lines and Smith's English to 403a12). Copy text exactly; add no words.
 
 - Extend `aristotle.lines` to 403a2 (Greek and English per line). Leave `aristotle.sentences` as it is (the comparison view's passages).
 - Add an Aquinas lecture structure: lectiones (all 14, with held: true only for 1), lectio 1's paragraphs (n, range or null, la, en, lemma quotations with their Bekker lines), the divisio tree, and Moerbeke's sentences with spans.

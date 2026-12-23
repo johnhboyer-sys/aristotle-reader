@@ -161,7 +161,6 @@ sup.vs{font:700 .62em/1 var(--font-ui);color:var(--var);margin-left:1px;cursor:p
 .narrowdoc .crumbbar .rng,.shortdoc .crumbbar .rng{flex:none;white-space:nowrap}
 .sents.one .sr{border-top:0;padding-top:2px;padding-bottom:6px}
 .narrowdoc .aqp{grid-template-columns:1.9em minmax(0,1fr)}
-.narrowdoc .aqt.side{column-gap:12px}
 .cells.narrow .cell.aq{padding-left:8px;padding-right:10px}
 .cells.narrow .cell.aq{padding:10px 16px 18px}
 .unit{display:flex;gap:8px;align-items:baseline;font:600 12.5px var(--font-ui);color:var(--accent);margin-bottom:6px;font-variant-numeric:tabular-nums}
@@ -218,8 +217,6 @@ sup.vs{font:700 .62em/1 var(--font-ui);color:var(--var);margin-left:1px;cursor:p
 .aqp.cur .pn{color:var(--accent);font-weight:700}
 .aqt{font-family:var(--font-english);font-size:var(--fs-english);line-height:1.68;min-width:0}
 .aqt p{margin:0;max-width:38em}
-.aqt.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:2em}
-.aqt.stack .la + .en{margin-top:.5em;padding-left:.9em;border-left:1px solid var(--border);color:var(--text-mid)}
 .la q{quotes:"\00ab" "\00bb"}
 .en q{quotes:"\201c" "\201d"}
 q[data-t],q[data-x]{color:var(--accent);cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;border-radius:2px}
@@ -274,12 +271,12 @@ q[data-t],q[data-x]{color:var(--accent);cursor:pointer;text-decoration:underline
     <ul>
       <li><b>His division is the rows.</b> Each heading is a part he names, then Aristotle's book and chapter, then Aquinas's lectiones, as in Berquist's division of the <i>Posterior Analytics</i>: <i>Aristotle's preface, I.1–2 (lect. 1–2)</i>. The leaves are numbered units of Aristotle's text, cut where he cuts it (the Dumb Ox numbering). In Outline the division stands alone; in Text, lectio starts run through it as thin rules.</li>
       <li><b>Aquinas's own parts are not rows.</b> The opening of lectio 1 (n. 1–2), where his preface runs straight into the division of the text, comments on no part of Aristotle's text. It follows the lectio rule under a bar marked Aquinas, and the rows after it are Aristotle's division alone. A paragraph that sets out how a part divides sits on that part's heading, beside the list of its parts: n. 10 on <i>What enters the definition</i>.</li>
-      <li><b>The five texts are columns.</b> Greek, Smith's English, Moerbeke's Latin, Aquinas's Latin, an English of Aquinas. There is no English of Moerbeke: whoever reads his Latin reads Latin. Switch on any of them; each row lines them all up on the same unit.</li>
+      <li><b>The four texts are columns.</b> Greek, Smith's English, Moerbeke's Latin, Aquinas's Latin. There is no English of Moerbeke: whoever reads his Latin reads Latin. Switch on any of them; each row lines them all up on the same unit.</li>
       <li><b>Aristotle's three texts line up by sentence.</b> They are Aristotle's Greek with Smith's English, and the Latin Aquinas read; Moerbeke's Greek is marks on Ross's. So the column is cut into sentences, one of Moerbeke's to a row with the Greek and Smith that answer it (17 rows in lectio 1; Smith is cut at a colon or semicolon where he runs two of Moerbeke's together). Adding a text adds lines, not columns. Smith sits under the Greek behind a rule, at full size. The study bar's <i>Aristotle column</i> switch compares four ways to show them: <i>Blocks</i> (as before), <i>Sentences</i> (every text under every sentence, Greek and Latin side by side from about 1800px), <i>Sentence opens</i> (one text runs on; the sentence Aquinas is on, or the one tapped, opens the rest), and <i>Tabs</i> (one at a time; a switch keeps the place).</li>
       <li><b>The short text holds still.</b> Inside a row, Aristotle's cell stays pinned while Aquinas scrolls past it, and it lights and scrolls to the words the paragraph you are reading is about. At the end of the row it lets go.</li>
       <li><b>Divisions come from folding, not from a second view.</b> Show the whole of De Anima, a book, or lectio 1, as headings only (the division) or with the text. Any heading folds.</li>
       <li><b>Read Aquinas and Read Aristotle are the same grid.</b> Read Aristotle folds Aquinas to a one-line gloss on each unit, so Aristotle's text runs on; open a gloss where you want him.</li>
-      <li><b>Moerbeke's Greek is an apparatus, not a seventh column.</b> No one has identified the Greek manuscript Moerbeke translated, so his Greek can only be inferred from his Latin. The switch marks each place where his Latin implies a Greek other than Ross's, in both texts, with the same letter; a short apparatus under each unit gives Ross ] the implied reading, the Latin that implies it, a grade, and the Aquinas paragraph that leans on it. Ross / Moerbeke swaps the implied readings into the Greek, so you can read his text as reconstructed.</li>
+      <li><b>Moerbeke's Greek is an apparatus, not a column.</b> No one has identified the Greek manuscript Moerbeke translated, so his Greek can only be inferred from his Latin. The switch marks each place where his Latin implies a Greek other than Ross's, in both texts, with the same letter; a short apparatus under each unit gives Ross ] the implied reading, the Latin that implies it, a grade, and the Aquinas paragraph that leans on it. Ross / Moerbeke swaps the implied readings into the Greek, so you can read his text as reconstructed.</li>
     </ul>
   </div>
   <div>
@@ -307,7 +304,7 @@ q[data-t],q[data-x]{color:var(--accent);cursor:pointer;text-decoration:underline
       <li><b>Unit grain.</b> One unit per leaf of his division (seven in lectio 1, as here), or one per "cum dicit «…»", which is finer and closer to Dumb Ox?</li>
       <li><b>Read Aristotle.</b> Keep his headings between units, or show only unit numbers and rules so the text reads more nearly straight through?</li>
       <li><b>Front page.</b> Is De Anima + Outline the commentary's works page, or does it still want a separate front page?</li>
-      <li><b>Defaults.</b> Which columns open by default at each width? Now: Greek, with Aquinas's Latin and English.</li>
+      <li><b>Defaults.</b> Which columns open by default at each width? Now: Greek, with Aquinas's Latin.</li>
     </ol>
   </div>
   <div>
@@ -315,7 +312,7 @@ q[data-t],q[data-x]{color:var(--accent);cursor:pointer;text-decoration:underline
     <ul>
       <li>Greek and Smith's English are the site's build; Smith is split by line between the real Bekker ticks, so a unit's English edge can be a line off.</li>
       <li>Aquinas's Latin is Corpus Thomisticum's (the Turin 1959 text). Moerbeke's is Parma vol. 20, hand-corrected from archive.org's OCR, unchecked against the scan.</li>
-      <li>The English of Aquinas is a draft written for this mockup.</li>
+      <li>Aquinas is in Latin only. The English of his headings was written for this mockup.</li>
       <li>The division of lectio 1 and the unit edges were mapped by hand. Book I below "The treatise" is read from each lectio's opening sentence in Parma and from the division he gives in I.6; Books II and III have only the two levels his Book II, lectio 1 states. Lectio starts are checked against the Greek and the Foster–Humphries ranges on isidore.co.</li>
       <li>Moerbeke's Greek is my reading of his Latin against Ross, word by word, for lectio 1 only: eight places, one strong, one likely, six slight. A second model (GPT-6.1-Sol) checked it: it dropped two of my first entries (περί at 402a3; <i>endelechia</i>, a spelling Latin inherited) and added two (<i>aliqua</i>, <i>et si</i>). It is not checked against Ross's or Gauthier's apparatus, and the Latin is Parma's printing, not Gauthier's critical text. Some readings may come from James of Venice, whose version Moerbeke revised.</li>
       <li>Round 1, for comparison: <a href="https://claude.ai/artifact/Qp8KzxHwk3caURSD9RN9Bx">panel and drawer</a>.</li>
@@ -496,11 +493,13 @@ for (const r of RULES) {
 }
 for (const o of AQ_OWN) { const row = Object.keys(RULE_AT).find(x => RULE_AT[x].key === o.at); for (const n of o.n) PARA_NODE[n] = row; }
 const SCOPES = { work: ['De Anima', ['402a1', '435b25']], b1: ['Book I', ['402a1', '411b30']], b2: ['Book II', ['412a3', '424b18']], b3: ['Book III', ['424b22', '435b25']], l1: ['Lectio 1', LECT1] };
-const LABEL = { grc: 'Greek', en: 'English · Smith', moer: 'Latin · Moerbeke', moen: 'English of Moerbeke · draft', aqla: 'Aquinas · Latin', aqen: 'Aquinas · English, draft' };
+const LABEL = { grc: 'Greek', en: 'English · Smith', moer: 'Latin · Moerbeke', moen: 'English of Moerbeke · draft', aqla: 'Aquinas · Latin' };
 
 // ── state ──
-const S = { preset: 'fit', acol: 'sent', tab: null, scope: 'l1', show: 'text', mode: 'aq', cols: { grc: true, en: false, moer: false, moen: false, aqla: true, aqen: true }, open: {}, rowOpen: {}, tall: false };
-try { const v = JSON.parse(localStorage.getItem('aq-r2') || '{}'); Object.assign(S, v); S.cols = Object.assign({ grc: true, en: false, moer: false, moen: false, aqla: true, aqen: true }, v.cols || {}); } catch (e) {}
+const S = { preset: 'fit', acol: 'sent', tab: null, scope: 'l1', show: 'text', mode: 'aq', cols: { grc: true, en: false, moer: false, moen: false, aqla: true }, open: {}, rowOpen: {}, tall: false };
+try { const v = JSON.parse(localStorage.getItem('aq-r2') || '{}'); Object.assign(S, v); S.cols = Object.assign({ grc: true, en: false, moer: false, moen: false, aqla: true }, v.cols || {}); } catch (e) {}
+if (S.cols.aqen) S.cols.aqla = true;   // saved before the English of Aquinas was deleted (2026-12-23): show his Latin
+delete S.cols.aqen;
 S.cols.moen = false;   // no English of Moerbeke for now: a reader of his Latin reads Latin
 const save = () => { try { localStorage.setItem('aq-r2', JSON.stringify({ preset: S.preset, acol: S.acol, tab: S.tab, scope: S.scope, show: S.show, mode: S.mode, cols: S.cols, mgk: S.mgk, mgkRead: S.mgkRead })); } catch (e) {} };
 
@@ -531,17 +530,17 @@ const seg = (name, opts, val) => `<span class="seg" role="group" aria-label="${n
 // ── layout: which texts sit in which column ──
 function layout(){
   const narrow = W < 840;
-  const A = ['grc', 'en'].filter(c => S.cols[c]), B = ['moer', 'moen'].filter(c => S.cols[c]), C = ['aqla', 'aqen'].filter(c => S.cols[c]);
+  const A = ['grc', 'en'].filter(c => S.cols[c]), B = ['moer', 'moen'].filter(c => S.cols[c]), C = ['aqla'].filter(c => S.cols[c]);
   const merged = S.acol !== 'blocks';
   if (narrow) {
     const a = merged ? [...A, ...B] : ['grc', 'en', 'moer'].filter(c => S.cols[c]).slice(0, 1);
     const groups = [];
     if (a.length) groups.push({ k: 'ari', items: a, side: false, narrow: true });
-    if (C.length) groups.push({ k: 'aq', items: C, side: C.length > 1 });
+    if (C.length) groups.push({ k: 'aq', items: C, side: false });
     return { narrow, groups };
   }
-  // reading Aquinas: Aristotle's texts share a third of the width and Aquinas has the rest, his Latin and
-  // English always in parallel columns. Reading Aristotle: each pair of Aristotle's texts gets a column.
+  // reading Aquinas: Aristotle's texts share a third of the width and Aquinas has the rest.
+  // Reading Aristotle: each pair of Aristotle's texts gets a column.
   const aqFirst = S.mode === 'aq' && C.length > 0;
   let groups = [];
   if (aqFirst) {
@@ -561,7 +560,7 @@ function layout(){
   groups.forEach(g => {
     g.px = W * g.fr / tot;
     const per = aqFirst && g.k === 'ari' ? 260 : 330;   // Aristotle's units are short: side by side from 260px a text
-    g.side = g.items.length > 1 && ((aqFirst && g.k === 'aq') || g.px >= g.items.length * per);
+    g.side = g.items.length > 1 && g.px >= g.items.length * per;
     // sentence rows: Greek with Smith beside Latin with its English, from 260px a column
     if (merged && g.k === 'ari') g.side = S.acol === 'sent' && A.length > 0 && B.length > 0 && g.px >= 2 * 260 + 40;
   });
@@ -572,11 +571,8 @@ function layout(){
 const inScope = id => overlap(ALL[id].r, SCOPES[S.scope][1]);
 const isOpen = id => id === 'work' || (S.open[id] ?? true);   // the work itself never folds
 const visible = id => inScope(id) && pathOf(id).slice(0, -1).every(isOpen);
-const latinOnly = () => S.cols.aqla && !S.cols.aqen;
 function lab(n, ref = ''){
-  const txt = latinOnly() ? n.la : n.en;
-  const r = ref ? `<span class="cref">${/[?!.]$/.test(txt) ? ' ' : ', '}${ref}</span>` : '';
-  if (latinOnly()) return `<span class="l1"><span lang="la">${esc(n.la)}</span>${r}</span>`;
+  const r = ref ? `<span class="cref">${/[?!.]$/.test(n.en) ? ' ' : ', '}${ref}</span>` : '';
   return `<span class="l1">${esc(n.en)}${r}</span>` + (S.cols.aqla ? `<span class="l2" lang="la">${esc(n.la)}</span>` : '');
 }
 // Aristotle's book.chapter, then Aquinas's lectiones: "I.1–2 (lect. 1–2)"
@@ -660,14 +656,13 @@ function kidsList(id){
 }
 function aqGroup(g, id){
   const ps = NODE_PARAS[id].map(n => P[n]);
-  const en = g.items.includes('aqen'), la = g.items.includes('aqla');
   if (S.mode === 'ari' && !S.rowOpen[id]) {
     const words = ps.reduce((a, p) => a + strip(p.la).split(/\s+/).length, 0);
-    const first = strip(la ? ps[0].la : ps[0].en).slice(0, 110);
-    return `<button class="gloss" data-open="${id}"><span class="gn">Aquinas, n. ${ps[0].n}${ps.length > 1 ? '–' + ps[ps.length - 1].n : ''}</span><span class="gw">${words.toLocaleString('en')} words</span><span class="gf" ${la ? 'lang="la"' : ''}>${esc(first)}…</span><span>▸</span></button>`;
+    const first = strip(ps[0].la).slice(0, 110);
+    return `<button class="gloss" data-open="${id}"><span class="gn">Aquinas, n. ${ps[0].n}${ps.length > 1 ? '–' + ps[ps.length - 1].n : ''}</span><span class="gw">${words.toLocaleString('en')} words</span><span class="gf" lang="la">${esc(first)}…</span><span>▸</span></button>`;
   }
   const fold = S.mode === 'ari' ? `<button class="linkbtn foldbtn" data-close="${id}">Fold Aquinas ▴</button>` : '';
-  return fold + ps.map(p => `<div class="aqp" data-n="${p.n}"><span class="pn" title="Marietti n. ${p.n}">${p.n}</span><div class="aqt ${g.side ? 'side' : 'stack'}">${la ? `<p class="la" lang="la">${p.la}</p>` : ''}${en ? `<p class="en">${p.en}</p>` : ''}</div></div>`).join('');
+  return fold + ps.map(p => `<div class="aqp" data-n="${p.n}"><span class="pn" title="Marietti n. ${p.n}">${p.n}</span><div class="aqt stack"><p class="la" lang="la">${p.la}</p></div></div>`).join('');
 }
 function bodyHTML(id, L){
   if (S.show !== 'text' || !isOpen(id)) return '';
@@ -710,7 +705,7 @@ function controls(L){
   const scopeOpts = Object.entries(SCOPES).map(([k, v]) => [k, v[0]]);
   if (L.narrow) {
     const a = ['grc', 'en', 'moer'].find(c => S.cols[c]) || 'none';
-    const q = S.cols.aqla && S.cols.aqen ? 'both' : S.cols.aqla ? 'la' : S.cols.aqen ? 'en' : 'none';
+    const q = S.cols.aqla ? 'la' : 'none';
     return `<div class="toolbar narrowst">
       <select data-sel="scope" aria-label="Show">${scopeOpts.map(([k, l]) => `<option value="${k}" ${k === S.scope ? 'selected' : ''}>${l}</option>`).join('')}</select>
       ${seg('show', [['outline', 'Outline'], ['text', 'Text']], S.show)}
@@ -718,14 +713,14 @@ function controls(L){
     </div>${S.ctl ? `<div class="toolbar narrowst">
       ${seg('mode', [['aq', 'Read Aquinas'], ['ari', 'Read Aristotle']], S.mode)}
       ${S.acol !== 'blocks' ? `<span class="lab">Aristotle</span>${['grc', 'en', 'moer'].map(c => `<button class="chip" data-col="${c}" aria-pressed="${!!S.cols[c]}">${SHORT[c]}</button>`).join('')}` : `<label class="lab">Aristotle <select data-sel="ari">${[['grc', 'Greek'], ['en', 'English (Smith)'], ['moer', "Moerbeke's Latin"], ['none', 'None']].map(([v, l]) => `<option value="${v}" ${v === a ? 'selected' : ''}>${l}</option>`).join('')}</select></label>`}
-      <label class="lab">Aquinas <select data-sel="aq">${[['la', 'Latin'], ['both', 'Latin + English'], ['en', 'English'], ['none', 'None']].map(([v, l]) => `<option value="${v}" ${v === q ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <label class="lab">Aquinas <select data-sel="aq">${[['la', 'Latin'], ['none', 'None']].map(([v, l]) => `<option value="${v}" ${v === q ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
       ${mgkChip()}
       <label class="go"><input id="goto" placeholder="Go to 402b10" enterkeyhint="go" aria-label="Go to a line, paragraph or unit"></label>
     </div>` : ''}`;
   }
-  const chip = c => `<button class="chip" data-col="${c}" aria-pressed="${!!S.cols[c]}">${{ grc: 'Greek', en: 'English (Smith)', moer: "Moerbeke's Latin", moen: 'English of Moerbeke', aqla: 'Latin', aqen: 'English' }[c]}</button>`;
+  const chip = c => `<button class="chip" data-col="${c}" aria-pressed="${!!S.cols[c]}">${{ grc: 'Greek', en: 'English (Smith)', moer: "Moerbeke's Latin", moen: 'English of Moerbeke', aqla: 'Latin' }[c]}</button>`;
   const go = `<label class="go lab">Go to <input id="goto" placeholder="402b10, n. 12, [5]" aria-label="Go to a line, paragraph or unit"></label>`;
-  const chips = `<span class="lab">Aristotle</span>${['grc', 'en', 'moer'].map(chip).join('')}<span class="lab" style="margin-left:10px">Aquinas</span>${['aqla', 'aqen'].map(chip).join('')}${mgkChip()}`;
+  const chips = `<span class="lab">Aristotle</span>${['grc', 'en', 'moer'].map(chip).join('')}<span class="lab" style="margin-left:10px">Aquinas</span>${chip('aqla')}${mgkChip()}`;
   // a short screen (phone on its side) gets one row; the texts and Go to sit behind a button
   const short = H < 560;
   return `<div class="toolbar">
@@ -780,7 +775,7 @@ function spy(){
   let row = null;
   for (const el of $$('section.nd', doc)) { if (el.offsetTop <= y0) row = el; else break; }
   const id = row ? row.dataset.id : ($('section.nd', doc)?.dataset.id || 'work');
-  const path = pathOf(id).filter(x => x !== 'work'), short =n => latinOnly() ? n.la.replace(/, ibi.*$/, '') : n.en;
+  const path = pathOf(id).filter(x => x !== 'work'), short = n => n.en;
   const shown = (doc.classList.contains('narrowdoc') || doc.classList.contains('shortdoc')) ? path.slice(-1) : path;
   $('#crumb', stage).innerHTML = shown.map((x, i) => (i ? '<span class="sep">›</span>' : '') + (x === '…' ? `<button data-jump="${path[path.length - 3]}">…</button>` : `<button data-jump="${x}">${esc(short(ALL[x]))}</button>`)).join('') +
     `<span class="rng">${LEAF_SEG[id] ? '[' + LEAF_SEG[id].n + '] ' : ''}${fmtR(id === 'work' ? SCOPES[S.scope][1] : ALL[id].r)}</span>`;
@@ -994,7 +989,7 @@ stage.addEventListener('change', e => {
   const v = s.value;
   if (s.dataset.sel === 'scope') { S.scope = v; save(); rebuild(false); return; }
   if (s.dataset.sel === 'ari') { for (const c of ['grc', 'en', 'moer']) S.cols[c] = c === v; }
-  if (s.dataset.sel === 'aq') { S.cols.aqla = v === 'la' || v === 'both'; S.cols.aqen = v === 'en' || v === 'both'; }
+  if (s.dataset.sel === 'aq') S.cols.aqla = v === 'la';
   if (!Object.values(S.cols).some(Boolean)) S.cols.aqla = true;
   save(); rebuild(true);
 });
