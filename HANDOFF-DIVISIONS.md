@@ -46,7 +46,9 @@ He can answer in the chat ("1A 2B 3A 4B, statement", or by the numbers 14 to 18)
 | | B: enunciative speech | 51 |
 | | C: enunciation, as drafted | 0 |
 
-Then the 375 cards. The cards page offers the 354 plainly right ones work by work, singly or all together with one confirmed tap.
+Questions 1 and 2 are answered and applied (A, and B with his own marking rule). Questions 3, 4, and 5 are open. The new headings wait on another choice, in the newest section below.
+
+Then the 342 cards. The cards page offers the 354 plainly right ones work by work, singly or all together with one confirmed tap.
 
 ## Next, in order
 
@@ -63,43 +65,43 @@ Then the 375 cards. The cards page offers the 354 plainly right ones work by wor
 - **Question 3, answer A, keeps** the closings he counts in a division, and Metaphysics 1.9.12, which he does not count but divides himself.
 - **Some findings change with an answer** (`when` in `findings.json`). `Phys-1#10` and `Mete#9` fall away under 1A or 1C, and 23 more fall away or shrink under 1C.
 
-## 2026-12-23, last: the short headings are ready for John
+## 2026-12-23, last: every heading as a question and as an answer, waiting on John's choice
 
 This section is newer than all the others.
 
-- **John chose the manner.** Shown three sets for Physics V.1, he typed "C seems best" in the coordinating session. His three headings and what the ruling covers are in the README of `sources/aquinas-divisions/`. He has approved no other wording.
-- **All 1,128 headings of the rejected kind are redone in that manner. None is applied.** The median is 7 words and the longest is 10. The longer drafts he passed over (B) are kept in `fixes/headings/headings.json`, and as `b` in `fixes/headings/short/headings.json`.
-- **How they were made.** One reader drafted from the Latin and the part's place. A second judged each against the Latin without the reasons: 1,085 stood and 43 were faulted. All 43 faults were taken: 39 with the second reader's wording and 4 with another (`short/mine.json`). Then the joined list was read through once more. All these readers are models of one family.
-- John's three are word for word. "How change is divided" comes close to its parent, "Division of change into generation, corruption, and motion".
-- **The headings page** shows the short ones now: https://claude.ai/artifact/J4VJB8AUAvsgKHAU62miJN (slug `8a2806d1-2738-41df-aca6-6a21d9db7e03`). Each entry shows the heading now, the new one, the part above it, and the Latin. John turns down single headings and accepts the rest of a work together. It saves `no/<work>_<part>` as `{no, at}` and `ok/<work>` as `{keys, at}`, with `:` in a part's id written `_`. Both were empty when the short headings went on.
-- **The outside check is ready to run on John's computer**, by a model of another family. In `fixes/headings/short/outside/`: `./run.sh grok` or `./run.sh codex`, all ten shares or any named after it. It writes `verdicts-<tool>-<share>.txt`; a second run does only the shares that are not whole. The script was tried with a stand-in program, not with Grok or Codex themselves. Read each fault against the Latin, put what is right into `short/mine.json`, and run `short/merge.py`, `ready.py`, and `page.py` again. If this is done after John has gone through the page, show him the changed ones again.
-- **To apply them:** put what the page saved into the file `fixes/take.py` reads (`no` and `ok`), run it, then `assemble.py`, `fixes/test_structure.py`, and `page.py`. Each work is one entry in `fixes/applied.json`, such as `headings-Phys`, with `but` for the ones he turned down.
-- **Order matters for question 5.** Answer it before the headings, or with them: the entries take the word he chooses (`fixes/headings/ready.py`). If the headings are applied first and question 5 is answered later, the present steps of 5A and 5B still apply, since questions always go first.
+**What John has and has not decided.** Shown Ethics IV, lect. 17, with headings worded as questions (A) and as answers (B), he said: "I'm still not fully decided whether to go A or B, but I want that kind of clarity and precision." All four of his messages are quoted in `fixes/headings/answers/BRIEF.md`.
+
+- Settled: the clarity of "Shame is a passion, not a habit"; and an answer must match what the section finally concludes.
+- Open: (1) where a section states or argues a position, does its heading ask or answer? (2) If it answers, does it read "Shame is proper to youth" or "Shame as proper to youth"? The coordinating session is asking him. Do not choose for him.
+
+**What is ready.** `fixes/headings/answers/headings.json` holds all 1,128, each with its mode and the Latin that shows it. None is applied.
+
+| Mode | Headings | What it holds |
+|---|---|---|
+| Answer: a position is stated or argued | 458 | 434 have a question and an answer; 24 have the question alone, because the answer does not go into ten words |
+| Problem: a difficulty is raised | 115 | the question alone |
+| None: the heading names a proof, an example, or a matter | 555 | the short heading; two are corrected |
+
+- Under A, 245 headings differ from the short ones made earlier that day. Under B, 496 do.
+- One reader judged each part to the end of its section. A second judged every part that has a mode against the Latin: 534 stood, 41 were faulted. 40 of its corrections were taken. The other repeated the heading above it, so the first wording stands (`answers/mine.json`). All these readers are models of one family.
+- 17 parts are open in the text itself, for John to look at: `answers/open.txt`.
+- The parts with no mode were not read a second time at this stage. They were read twice when they were shortened.
+
+**The headings page is on hold:** https://claude.ai/artifact/J4VJB8AUAvsgKHAU62miJN (slug `8a2806d1-2738-41df-aca6-6a21d9db7e03`). It shows both wordings and asks John to wait. It saves `no/<work>_<part>` as `{no, at}` and `ok/<work>` as `{keys, at}`, with `:` in a part's id written `_`. Both were empty when both wordings went on.
+
+**When John chooses:**
+
+1. In `fixes/headings/answers/`: `python3 -I merge.py A` or `merge.py B`. If he wants "as" and not "is", the 434 answers must first be reworded and read again; no script does that.
+2. In `fixes/headings/`: `python3 -I ready.py`; set `CHOSEN` in `page.py` to his letter, which takes the notice off and shows one wording; run `page.py`; and put the page up again. Check first that `no` and `ok` are still empty.
+3. **The outside check**, by a model of another family, on John's computer, in `fixes/headings/answers/outside/`: `./run.sh grok` or `./run.sh codex`, all eleven shares or any named after it. It judges the mode and both wordings, so it can be run before he chooses. It writes `verdicts-<tool>-<share>.txt`, and a second run does only the shares that are not whole. It was tried with a stand-in program, not with Grok or Codex. Read each fault against the Latin, put what is right into `answers/mine.json`, and repeat steps 1 and 2.
+4. **To apply what he accepts:** put what the page saved into the file `fixes/take.py` reads (`no` and `ok`), run it, then `assemble.py`, `fixes/test_structure.py`, and `page.py`. Each work is one entry in `fixes/applied.json`, such as `headings-Phys`, with `but` for the ones he turned down.
+
+**Order matters for question 5.** Answer it before the headings, or with them: the entries take the word he chooses (`fixes/headings/ready.py`). If the headings go first, the steps of 5A and 5B still apply, since questions always go first.
+
+**The stage before this:** the 1,128 were first shortened in the manner John chose ("C seems best"), in `fixes/headings/short/`. The median was 7 words. The longer drafts he passed over are in `fixes/headings/headings.json`. The 22 the drafters were unsure of are in `short/unsure.txt`.
+
 - **Other headings with the same fault, or near it, were left alone:** `fixes/headings/short/others.txt`, found by pattern with `others.py`. 32 are the bare name of a step ("Proof of the thesis", "The argument"), 279 open with an act or have an act word ("Determination of …", "The intention: …"), and 6 were named by a drafter for another reason. Many of the 279 are sound. Whether to redo any is John's to say.
 - **The cards page now holds 342 cards.** 31 findings asked only for a heading that the headings page also changes, and 17 more had such a step. Those steps were taken out of the findings, and the reviewer's wording is kept under `headings` in `fixes/findings.json`. If John turns down a new heading, look there for the other wording. The remaining findings whose proposed headings had the rejected fault are reworded.
-- **22 headings the drafters were unsure of,** though the second reader passed them:
-  - Int 1.14.1 (`2.2.2.1.3.2.2.2`) "Why not all things are of necessity": The part also concludes how truth stands in singular future contingents, which the heading does not name.
-  - APo 1.17.4 (`2.1.1.1.1.2.3.1.1.3.2.2.1`) "Why no science proves its proper principles": Close to its parent, which already states the conclusion; only the "why" is added.
-  - APo 2.19.3 (`2.2.1.2.2.2.2.2.1.3`) "How the middle must correspond to the effect": The part opens with causes and effects taken accidentally, which the heading leaves out.
-  - Phys 2.7.6 (`P1:2.2.2.1.2.2.2.1.2.1`) "Democritus’s opinion that chance caused the heavens": The Latin says only that this seems to be Democritus’s opinion.
-  - Cael 1.3.1 (`2.1.1.2.1`) "Treatment of the parts before that of infinity": The Latin puts the parts first and the question of infinity later, but gives little reason, so the heading names only the order.
-  - Cael 1.23.6 (`2.1.2.3.1.3.3.2`) "What remains to be settled about Democritus's opinion": The Latin leaves open whether "hoc" is Democritus's opinion or the generated world as such.
-  - Cael 1.24.1 (`2.1.2.3.2`) "The truth about the world's generation": The Latin says "according to his own opinion"; the brief bars the name Aristotle, so the heading says "the truth", as elsewhere in this outline.
-  - GC 1.3.1 (`2.1.1.2`) "What generation and the other motions are": The part also takes in Democritus's opinion, so the heading may be a little too narrow.
-  - Mete 1.12.4 (`2.2.1.1.3.1.3.2.1.2.1`) "Anaxagoras's opinion of stars in the earth's shadow": The Latin gives the opinion to the followers of Anaxagoras and Democritus; the heading follows its sibling, "Refutation of Anaxagoras's opinion".
-  - Mete 1.17.8 (`2.2.1.1.3.2.2.2.2.3.3`) "Summary on the changes of land and sea": Aquinas says only that the recapitulation is plain in the text, so its matter is taken from the parts before it.
-  - Mete 2.1.8 (`2.2.1.2.1.1.2.2.1.2.3`) "Summary on the flowing of the sea": Aquinas says only that the recapitulation is plain in the text; it may also cover the denial that the sea has springs.
-  - Meta 3.15.5 (`M1:2.2.2.1.2.2.3.2.3.1`) "Whether principles exist as universals or as singulars do": The Latin of the part says nothing beyond the parent's question, so the heading is close to its parent's.
-  - EN 1.15.3 (`E1:2.1.2.2.1.2.2`) "The doubt about Solon's saying": The first part below it has nearly this heading, "The question from Solon's saying", and does not change.
-  - EN 3.11.5 (`E1:2.2.2.1.1.1.2.2.2.1.1`) "Which part of the opinion is false": The opinion has a second half, that no one is happy or good against his will, which the parent heading does not mention and this part grants.
-  - EN 4.15.5 (`E2:2.2.2.1.1.2.1.2.1.2.1.2.2.1`) "The truthful man, the boaster, and the ironist": The next part, "Determination of the truthful man and of the opposed vices", treats the same three persons in detail, and that heading does not change.
-  - EN 5.7.1 (`E2:2.2.2.1.1.2.2.1.1.2.2.1.2.1.1.2.3.1`) "The mean in the same and in diverse things": "The same" and "diverse" things are Aquinas's words for exchange within one kind and between different arts; the heading may need the headings below it to be clear.
-  - EN 7.13.9 (`E3:2.2.2.2.1.2.2.1.2.1.2.1.1.2`) "Corollaries about happiness, taken as signs": The three corollaries serve as signs, but the second is itself argued for, so "signs" fits it loosely.
-  - EN 9.4.17 (`E3:2.2.2.2.2.2.3.1.2.1.3.1.1`) "Whether the wicked share friendship's works toward themselves": The Latin answers "almost none", with an exception for those who think themselves virtuous, which the heading leaves out.
-  - EN 10.10.7 (`E3:2.3.1.2.2.3.2.1.1.1.1`) "Happiness in the operation of wisdom": The part speaks of the operation of the intellect "chiefly" according to wisdom, which includes understanding and science.
-  - EN 10.15.1 (`E3:2.3.2.2.1`) "Becoming a legislator where cities neglect moral training": The part says that this belongs first to the public person and only secondarily to the private one, which the heading does not show.
-  - Pol 1.6.5 (`2.1.2.1.2.1.2.2.2.1`) "The doubt whether money-making is a part": The part only puts the question its parent already names, so the two headings are close.
-  - Pol 3.3.1 (`2.2.2.1.1.1.2.2.1.1.1`) "The citizen's virtue to be outlined first": The part also puts the question whether the two virtues are the same, but two headings above it already say that.
 
 ## 2026-12-23, later: question 14 answered, and the headings John rejects
 

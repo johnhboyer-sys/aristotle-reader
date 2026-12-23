@@ -52,6 +52,8 @@ def main(choice):
             r |= m | {'turn': 'decided'}
         for x in {'problem': ('tell', 'no_tell', 'fix'), 'answer': ('fix',), 'none': ('ask', 'tell', 'no_tell', 'mode_la')}[r['mode']]:
             r.pop(x, None)
+        if r.get('tell'):
+            r.pop('no_tell', None)
         op = [m['open']] if m and 'open' in m else [x['open'] for x in (e, c) if x.get('open')]
         r.pop('open', None)
         if any(op):

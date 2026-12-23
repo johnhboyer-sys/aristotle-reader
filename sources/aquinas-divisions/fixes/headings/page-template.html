@@ -47,9 +47,9 @@ article button{margin-top:6px}
 <body>
 <main>
 <h1>New headings for Aquinas's divisions</h1>
-<p class="hold"><b>Please don’t go through these yet.</b> Some are being reworded, and this waits on your choice between a question and an answer. This notice will go when they are ready.</p>
+<p class="hold"><b>Please don’t go through these yet.</b> They wait on your choice between a question and an answer. Where a heading can be put both ways, both are here for you to compare. This notice will go when you have chosen.</p>
 <p>Tap “Not this one” on any heading you would not have. When you have looked through a work, accept the rest at its end.</p>
-<p class="key">Struck out is the heading now, and under it the new one, in the manner you chose (C). None is in the outlines yet.</p>
+<p class="key">Struck out is the heading now, and under it the new one. None is in the outlines yet.</p>
 <select id="pick" aria-label="Work"></select>
 <p id="say" role="status"></p>
 <div id="list"><p class="key">Loading…</p></div>
@@ -61,7 +61,7 @@ let W=[],cur=0,db=null,ready=false,busy=new Set(),shown=40;
 const S={no:{},ok:{}},P=40;
 const key=r=>W[cur][0]+'_'+r[0],no=r=>!!S.no[key(r)]?.no,can=()=>db&&ready;
 const say=t=>{$('say').textContent=t};
-function row(r){const k=key(r),n=no(r);return `<article data-k="${esc(k)}" class="${n?'no':''}"><p class="key">${esc(r[1])}${r[2]?', under “'+fmt(r[2])+'”':''}</p><p class="gone">${fmt(r[3])}</p><p class="new">${fmt(r[4])}</p><p class="la" lang="la">${esc(r[5])}</p><button data-no="${esc(k)}" aria-pressed="${n}" ${can()&&!busy.has(k)?'':'disabled'}>${n?'Turned down. Tap to undo':'Not this one'}</button></article>`}
+function row(r){const k=key(r),n=no(r);return `<article data-k="${esc(k)}" class="${n?'no':''}"><p class="key">${esc(r[1])}${r[2]?', under “'+fmt(r[2])+'”':''}</p><p class="gone">${fmt(r[3])}</p>${r[7]?`<p class="new"><span class="k">Question</span> ${fmt(r[6])}</p><p class="new"><span class="k">Answer</span> ${fmt(r[7])}</p>`:`<p class="new">${fmt(r[4])}</p>`}<p class="la" lang="la">${esc(r[5])}</p><button data-no="${esc(k)}" aria-pressed="${n}" ${can()&&!busy.has(k)?'':'disabled'}>${n?'Turned down. Tap to undo':'Not this one'}</button></article>`}
 function end(){const [w,t,rs]=W[cur],ok=new Set(S.ok[w]?.keys||[]),off=can()&&!busy.has(w)?'':'disabled';
   if(shown<rs.length)return `<div class="end"><button id="more">Show the next ${Math.min(P,rs.length-shown)} of ${rs.length-shown} left</button></div>`;
   const left=rs.filter(r=>!no(r)&&!ok.has(key(r))).length,took=rs.filter(r=>!no(r)&&ok.has(key(r))).length;
@@ -77,7 +77,7 @@ $('list').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
   if(b.dataset.no){const k=b.dataset.no;put('no/'+k,k,{no:!S.no[k]?.no,at:new Date().toISOString()});return}
   if(b.dataset.all){const w=W[cur][0];put('ok/'+w,w,{keys:b.dataset.all==='undo'?[]:W[cur][2].filter(r=>!no(r)).map(key),at:new Date().toISOString()})}});
 $('pick').onchange=e=>{cur=+e.target.value;shown=P;draw();scrollTo(0,0);history.replaceState(null,'','#'+W[cur][0])};
-addEventListener('claude:export',e=>{e.detail.setRows('#list',W.flatMap(([w,t,rs])=>{const ok=new Set(S.ok[w]?.keys||[]);return rs.map(r=>({Work:t,Place:r[1],Now:r[3],New:r[4],Latin:r[5],Ruling:S.no[w+'_'+r[0]]?.no?'no':ok.has(w+'_'+r[0])?'yes':''}))}))});
+addEventListener('claude:export',e=>{e.detail.setRows('#list',W.flatMap(([w,t,rs])=>{const ok=new Set(S.ok[w]?.keys||[]);return rs.map(r=>({Work:t,Place:r[1],Now:r[3],New:r[7]?r[6]:r[4],Answer:r[7]||"",Latin:r[5],Ruling:S.no[w+'_'+r[0]]?.no?'no':ok.has(w+'_'+r[0])?'yes':''}))}))});
 (async()=>{
   try{W=await(await fetch('headings.json')).json()}catch(e){$('list').innerHTML='<p>The headings could not be loaded. Open the page again.</p>';return}
   const h=W.findIndex(w=>w[0]===location.hash.slice(1));if(h>0)cur=h;draw();say('Looking for what you saved…');
