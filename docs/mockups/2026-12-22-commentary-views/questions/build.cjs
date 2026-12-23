@@ -1,7 +1,8 @@
-/* One page per question. node questions/build.cjs OUT [1 2 4 5]
+/* One page per question. node questions/build.cjs OUT [1 2 2b 4 5]
    Takes the pictures from ../app.html, served at BASE, and writes OUT/q1 … OUT/q5, each a page and its pictures. */
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process'), { chromium } = require('playwright');
 const [OUT, ...only] = process.argv.slice(2), BASE = process.env.BASE || 'http://localhost:8811/2026-12-22-commentary-views/app.html';
+const opening = require('./opening.cjs');
 const P = [390, 844], D = [1440, 900];
 /* small changes to the mock-up that only a picture needs */
 const noBarLink = `document.querySelector('#allc')?.remove()`;
@@ -22,6 +23,7 @@ const reader = (q, js) => shot('reader/1.1', q, js), rail = near => ({ near, has
 /* the rail's list begins with a whole row */
 const whole = `{const s=document.querySelector('.side'),t=s.querySelector('.top').getBoundingClientRect().bottom,x=[...s.querySelectorAll('#cur')][0],rows=[...x.parentElement.children].filter(e=>e.getBoundingClientRect().height>20&&e.getBoundingClientRect().top>=t-1);if(rows[0]&&rows[0]!==x)s.scrollTop+=rows[0].getBoundingClientRect().top-t-2}`;
 const heads = d => ({ hash: 'lecture/2.16', q: 'near=names&depth=' + d, js: '', p: { vp: [1024, 1500], js: narrow, part: '.ar' }, d: { vp: [1440, 1250], clip: [304, 190, 1136, 1060] } });
+const start = (lec, v) => ({ hash: 'lecture/' + lec, q: 'depth=face&near=group', js: (lec === '3.7' ? opening.parts37 + ';' : '') + opening.face(v), d: { clip: [304, 60, 1136, 780] } });
 const Q = [
   { n: 1, t: 'Way in from the reader', q: 'How should a reader get from Aristotle’s text to the commentary?',
     rec: 'I recommend A. It is one link a chapter. A comment begins on 35 of the first 54 lines, so red numbers crowd the margin.',
@@ -33,6 +35,10 @@ const Q = [
     o: [['Size', 'One typeface, smaller at each level', [['', heads('size')]]],
         ['Typeface', 'Bold, then italic, then sans', [['', heads('face')]]],
         ['Typeface and path', 'The same, with the full path first', [['', heads('full')]]]] },
+  { n: '2b', t: 'The opening of a lecture', q: 'When several headings begin on the same line, how should they be set?',
+    rec: 'I recommend A. It reads straight down as one list, and every range stands in one place.',
+    o: [['One list', ['The path and range above each heading', 'One under another, the ranges in a column'], [['', start('2.16', 'aligned')], ['The longest: seven headings at 429a10', start('3.7', 'aligned')]]],
+        ['By typeface', ['The path and range beside each heading', 'Bold on the left, italic on the right'], [['', start('2.16', 'faces')], ['The longest: seven headings at 429a10', start('3.7', 'faces')]]]] },
   { n: 4, t: 'Neighbouring lectures in the rail', q: 'How much of the lectures before and after should the rail show?',
     rec: 'I recommend C. It shows where hearing stands among the five senses.',
     o: [['Titles', 'The titles of the other lectures', [['', rail('names')]]],
@@ -68,8 +74,8 @@ for f in sys.stdin.read().split():
   const tpl = fs.readFileSync(path.join(__dirname, 'page.html'), 'utf8');
   for (const q of Q) { const dir = path.join(OUT, 'q' + q.n), at = (i, k, d) => size[path.join(dir, `${L[i].toLowerCase()}${k + 1}-${d}-light`)];
     const figs = q.o.map(([name, what, fs1], i) => `<section class="opt" data-k="${L[i]}"${i ? ' hidden' : ''} aria-labelledby="h${L[i]}">
-<h2 id="h${L[i]}"><b>${L[i]}</b> ${esc(name)}</h2><p>${esc(what)}</p>
-${fs1.map(([cap], k) => { const p = at(i, k, 'p'), d = at(i, k, 'd'); return `<figure>${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}<img data-f="${L[i].toLowerCase()}${k + 1}" alt="${esc(name + ': ' + (cap || what)).replace(/"/g, '&quot;')}" style="--p:${p.join('/')};--d:${d.join('/')};--w:${p[0]}px"></figure>`; }).join('\n')}
+<h2 id="h${L[i]}"><b>${L[i]}</b> ${esc(name)}</h2><p>${Array.isArray(what) ? `<span class="ph">${esc(what[0])}</span><span class="dk">${esc(what[1])}</span>` : esc(what)}</p>
+${fs1.map(([cap], k) => { const p = at(i, k, 'p'), d = at(i, k, 'd'); return `<figure>${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}<img data-f="${L[i].toLowerCase()}${k + 1}" alt="${esc(name + ': ' + (cap || [].concat(what)[0])).replace(/"/g, '&quot;')}" style="--p:${p.join('/')};--d:${d.join('/')};--w:${p[0]}px"></figure>`; }).join('\n')}
 </section>`).join('\n');
     const T = `${q.n}. ${q.t}`;
     fs.writeFileSync(path.join(dir, 'index.html'), tpl.replaceAll('{{T}}', esc(T)).replaceAll('{{Q}}', esc(q.q)).replace('{{REC}}', esc(q.rec)).replace('{{FIGS}}', figs)

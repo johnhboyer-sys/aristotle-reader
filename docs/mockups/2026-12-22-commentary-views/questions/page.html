@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{T}}</title>
-<meta name="claude:search" content="One design question for a Greek and English reader of Aristotle's De anima with its commentaries: {{Q}} Three pictures, A, B and C, switch in place, and a button saves the choice.">
+<meta name="claude:search" content="One design question for a Greek and English reader of Aristotle's De anima with its commentaries: {{Q}} The pictures switch in place, and a button saves the choice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Sofia+Sans:wght@500;600;700&display=swap">
@@ -22,6 +22,7 @@ p{margin:0}
 h2{font:700 20px/1.2 "Sofia Sans",system-ui,sans-serif;margin:0}
 h2 b{color:var(--red);margin-right:4px}
 .opt>p{color:var(--mid)}
+.opt .dk{display:none}
 figure{margin:12px 0 0}
 figcaption{font-weight:600;margin:22px 0 8px}
 img{display:block;width:100%;max-width:var(--w);aspect-ratio:var(--p);border:1px solid var(--edge);background:var(--bg)}
@@ -42,6 +43,7 @@ button{font:700 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:50px;border:
   main{padding-top:30px}
   h1{font-size:38px}
   img{max-width:none;aspect-ratio:var(--d)}
+  .opt .ph{display:none}.opt .dk{display:inline}
 }
 </style>
 </head>
