@@ -15,7 +15,7 @@ F = {x['n']: x for b in BK for x in json.load(open(f'{A}/first-{b}.json'))}; thi
 for b in BK:
     for f in sorted(glob.glob(f'{A}/answers/t{b}-*-c.json')): third.update({x['n']: x for x in json.load(open(f))})
 assert set(third) == {n for n, x in F.items() if x['third']}, ('needs a third reader and has none, or has one too many', set(third) ^ {n for n, x in F.items() if x['third']})
-P = f'{OUT}/after-check.json'; LATER = json.load(open(P)) if os.path.exists(P) else {}        # changed after the end check, with the reason
+P = f'{OUT}/after-check.json'; LATER = json.load(open(P)) if os.path.exists(P) else {}        # changed by hand, with the reason: to keep the order, or after the end check
 WRE = re.compile(r"[A-Za-z’'-]+"); low = lambda w: w.lower().replace('’', "'")
 prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'english': dict(dir='pol-jowett', books=8, chapter_marker='part_roman'), 'ross': dict(dir='pol-ellis', books=8, chapter_marker='number')}[SLOT]).items()}
 FN = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]\]"); pos = {}
@@ -29,14 +29,15 @@ for t in T:
     elif y:
         i, rule, how, why, bet = y['i'], y['rule'], 'third' if y['settled'] else 'unsettled', y['why'], y.get('better')
         if bet and abs(bet['i'] - i) <= 2: bet = None
+        if bet and bet['i'] == 0 and C[t['chapter']]['greek'][0][0] == n: i, how, why, bet = 0, 'third, chapter opening', bet['why'], None      # the chapter opens with this line in both languages: as 412a3 in the De anima
         if bet and col and rule == 'R3':
             if any(abs(o['i'] - bet['i']) <= 2 for o in obj): i, rule, how, why, bet = bet['i'], 'R3, read', 'third with a reader against R3', bet['why'], None
             else: how = 'open R3'
     else: z = b if b['i'] == t['rules'] else a; i, rule, how, why = z['i'], z['rule'], 'two', z['why']
     ch = t['chapter']
     if n in X['a']:
-        a, b = X['a'][n], X['b'][n]; assert abs(a['i'] - b['i']) <= 2 and not a.get('objection') and not b.get('objection'), (n, 'the two readers of the chapter breaks differ'); g = a['i']; ch = [k for k in C if k[0] == ch[0] and C[k]['base'] <= g][-1]
-        i, rule, how, why, bet, obj = g - C[ch]['base'], a['rule'], 'two, across a chapter break', a['why'], None, []; W = C[ch]['words']
+        a, b = X['a'][n], X['b'][n]; assert abs(a['i'] - b['i']) <= 2, (n, 'the two readers of the chapter breaks differ'); g = a['i']; ch = [k for k in C if k[0] == ch[0] and C[k]['base'] <= g][-1]
+        i, rule, how, why, bet, obj = g - C[ch]['base'], a['rule'], 'two, across a chapter break', a['why'], a.get('objection') and b.get('objection'), []; W = C[ch]['words']; bet = bet and dict(bet, i=bet['i'] - C[ch]['base'])
     if n in LATER: i, rule, why = LATER[n]['i'], LATER[n]['rule'], LATER[n]['why']; how = LATER[n].get('how', 'end check'); bet = None
     rows.append(dict(n=n, chapter=ch, greek_chapter=t['chapter'], g=C[ch]['base'] + i, i=i, words=' '.join(W[i:i + 6]), rule=rule, how=how, why=why, better=bet, readers=[a['i'], b['i']], free=[a['free'], b['free']], objections=[[o['i'], o['why']] for o in obj],
         r3=y['i'] if y and y['rule'] == 'R3' else a['i'] if a['rule'] == 'R3' else None, today=None if t['now'] is None else t['now'] + C[t['chapter']]['base'] - C[ch]['base'], today_real=t['real'], script=t['rules'], script_rule=t['by'], script_full_stop=t['rules_plain'], script_full_stop_rule=t['by_plain'], sent=x['third'], greek=t['greek']))
@@ -58,6 +59,8 @@ for r in rows:
     for m in range(min(8, len(w)), 60):
         at = ' '.join(w[:m]); hits = [(q, h.start()) for q, z in prose.items() for h in rx(at).finditer(z)]
         if len(hits) == 1 or m >= len(w): break
+    while len(hits) > 1 and r['how'] == 'unsettled' and r['i'] > 0 and pos[k][r['i']] > len(s) - 60:      # the last words of a chapter, too few to be a phrase found once: start it earlier
+        r['i'] -= 1; r['g'] -= 1; o = pos[k][r['i']]; at = ' '.join(s[o:].split()); hits = [(q, h.start()) for q, z in prose.items() for h in rx(at).finditer(z)]; r['words'] = ' '.join(C[k]['words'][r['i']:]); r['moved_for_phrase'] = True
     if hits != [(k, o)]: bad.append(f"{r['n']}: phrase {at!r} stands at {hits}, wanted {(k, o)}")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
 json.dump(rows, open(f'{OUT}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
