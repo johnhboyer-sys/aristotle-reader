@@ -65,6 +65,7 @@ for the six where they differed or could not settle it. The script then stood on
 sentence. John's cards were made that way. Counting the others would change 45 numbers here, 16 by over two words. The readers counted to
 full stops, as the code does, so their answers say nothing on which is better. It is not on John's page: he is being asked about it apart, against cards he
 has already ruled on. Until he rules, the script stays as it is.
+It has since been tested on his 212 cards for the other translations: `raised-dot/README.md`.
 
 ## Checks
 
