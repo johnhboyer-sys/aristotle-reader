@@ -1,0 +1,569 @@
+[
+ {
+  "work": "APo",
+  "id": "1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.1.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.1.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.2.2.3.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.1.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.1.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.2.2.3",
+  "verdict": "fault",
+  "why": "The Latin says demonstration does not pass to another genus except in the way already named, to subordinate sciences; the heading drops that limit and reads as if it passed freely.",
+  "la": "demonstratio non procedit in aliud genus, nisi sicut dictum est quod demonstratio geometriae procedit ad scientias inferiores",
+  "better": "The limit on demonstration passing to another genus"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.2.2.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.2.2.1.2.2.2.1.1",
+  "verdict": "fault",
+  "why": "That terms do not assert is the minor premise, not what is argued; the argument concludes that definitions are not suppositions, so \"Argument that\" misstates it.",
+  "la": "termini autem, id est definitiones, non dicunt aliquid esse vel non esse; termini ergo non sunt suppositiones neque petitiones, per se sumpti",
+  "better": "Argument from definitions asserting neither being nor non-being"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.3.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.3.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.3.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.2.2.1.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.1.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.2.1.2.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.1.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.3.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.3.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.1.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.1.2.2.1",
+  "verdict": "fault",
+  "why": "\"Each\" has no noun here or in the parent (\"Second argument\"), and the argument concludes that cause and effect follow together; their mutual demonstration is its ground.",
+  "la": "manifestum est quod causa et causatum simul se consequuntur, si hoc verum est, quod per invicem demonstrentur",
+  "better": "Argument from cause and effect demonstrating each other"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.2.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.2.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.2.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.1.1.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.1",
+  "verdict": "fault",
+  "why": "Too wide: the Latin sets aside things generated from one another, already settled in the part before, and asks only about things not so generated.",
+  "la": "Quaestio autem quae postmodum determinanda est, non haec erit: sed in his quae non ex invicem transmutantur, quare unum dicitur generari simpliciter",
+  "better": "The question about things not generated from one another"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.1.2.1.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.2.1.2.2.1.3.1",
+  "verdict": "fine"
+ }
+]
