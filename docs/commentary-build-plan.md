@@ -190,7 +190,7 @@ Each begins with a test that fails. "D checks" are the 82 results of `accept2.js
 | 2 | Types, converter and gates, on lect. I.1 and II.16 | A copy of each file with one thing broken (a start word changed, a paragraph dropped, Smith cut twice, a part missing) must be refused, one test a rule. Then: converted and drawn back, both equal D's data | ruling 7 `[John]`, for lect. I.1 only; 5 is ruled (§8) |
 | 3 | Emit: `commentaries.json`, `index.json`, unit files | A `--public` run writes no commentary; a private run writes exactly the units held. A run that finds no source fails, never writes an empty list | 2 |
 | 4 | The route, text only: every paragraph and Aristotle's lines in the static HTML | With scripts off, lect. II.16 shows all twelve paragraphs in both languages and lines 419b4–33. With the flag off the route does not exist and the sitemap does not name it | 1, 3 |
-| 5 | The lecture page as D has it: bar, strip, both layouts, language switches, the contents with the open lecture's division, phone sheets | The D checks for Aquinas, at 1440, 1024, 390 and 375, all failing on the plain page | 4; rulings 3, 4 and page 2b `[John]`; 1 and 2 are ruled (§8) |
+| 5 | The lecture page as D has it: bar, strip, both layouts, language switches, the contents with the open lecture's division, phone sheets | The D checks for Aquinas, at 1440, 1024, 390 and 375, all failing on the plain page | 4; rulings 3 and 4 `[John]`; 1, 2 and 2b are ruled (§8) |
 | 6 | Moving about: next and previous, Go to line, the hash, the way back to the reader | D-L6 and D-L3 on real pages; a line in a lecture not held says so; Back returns to the place left | 5 |
 | 7 | Night mode and the reader's saved text settings | D-N1 to D-N3; text size set in the reader is the size here | 5 |
 | 8 | All the lectures | `aquinas_check.py` on every unit; 874 paragraphs, each once; 56 units. D-L2 and D-L4 on the ten deepest lectures, since lect. II.16 is not the worst | `[texts]` |
@@ -229,9 +229,9 @@ Each question's page, and what is ruled so far: `HANDOFF-COMMENTARY.md`, "Waitin
 
 **Ruled, 2026-12-23.** The contents show all the parts of the open lecture (ruling 1, "For 3, a") and indent every level; D's Levels buttons A to D go. In the text, on a wide screen, levels are told by typeface: levels 1–3 bold, 4–6 italic, 7–9 sans, flush left, each with its own mark only, not the whole path. The phone keeps the whole path. D shows neither yet; step 5 builds them. Its tests: in lect. II.16 no two levels look alike and none is indented in the text; in the contents all 18 parts are listed and each level stands further in than the one above it.
 
-**Waiting for the views session's page 2b:** how several headings in a row are set, as the six before 419b4. John: "let's have it be elegant. The opening looked like a pileup." Step 5 does not start its headings before he has chosen.
+**Several headings that open on one line (page 2b, ruled, John, 2026-12-23): "2b. A all the way".** One list, on laptop and phone. The outer headings are all in one small size and the last, which owns the text, is large; bold, italic and sans still tell the levels apart. On a laptop the marks stand in the margin, the headings over the Greek and the ranges over the English. On a phone the path and the range stand on a line above each heading. The drawing is `aligned`, with the sizes in `base`, in `docs/mockups/2026-12-22-commentary-views/questions/opening.cjs` (branch `claude/blissful-curie-p286lm`, 133d87d4): 16.5px and 22px on a laptop, 16px and 20px on a phone. These replace the sizes by level on page 2. Page: https://claude.ai/artifact/TQZFopRPRCZXpt68BtiaLv. Test at step 5, on 419b4 (six headings), and at step 8 on 412a6 and 429a10 (seven, the most there are): every heading is there with its own mark, range and face, only the last is large, and no two overlap.
 
-Before step 5: (3) red; (4) the lecture's heading; and page 2b. Before step 2: (7) lect. I.1's headings. Before step 10: what the link does where a chapter has only one commentator (§3); (6) itself is ruled.
+Before step 5: (3) red; (4) the lecture's heading. Before step 2: (7) lect. I.1's headings. Before step 10: what the link does where a chapter has only one commentator (§3); (6) itself is ruled.
 
 Before a Greek commentator is released: where a reader reports a mistake in an AI translation (the decisions doc assumed GitHub issues; the site's support page would do).
 
@@ -240,7 +240,7 @@ Before a Greek commentator is released: where a reader reports a mistake in an A
 ### Before Aquinas can go out
 
 1. Step 0: a model of another family reviews this plan.
-2. John's answers: red (3), the lecture's heading (4), lect. I.1's headings (7), stacked headings (page 2b), and the link where Aquinas is the only commentator (§3). With Aquinas alone, that last is every chapter.
+2. John's answers: red (3), the lecture's heading (4), lect. I.1's headings (7), and the link where Aquinas is the only commentator (§3). With Aquinas alone, that last is every chapter.
 3. Steps 1 to 8, 10 and 12. Steps 9 and 11 can follow the release.
 4. The 56 placements `[texts]`: the doubtful places in that session's `sources/aquinas-da/placement/DOUBTS.md` read, and the headings of Books II and III, still drafts, read against the Latin by a model of another family and then by John.
 5. The slips in the web copy of Foster–Humphries put right against the book.
