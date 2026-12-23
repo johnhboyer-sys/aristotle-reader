@@ -1,0 +1,546 @@
+{
+ "book": 3,
+ "lecture": 1,
+ "ross": [
+  [
+   "995a24",
+   "WE must, with",
+   "Ἀνάγκη πρὸς τὴν ἐπιζητουμένην ἐπιστήμην",
+   "high",
+   ""
+  ],
+  [
+   "995a25",
+   "first recount the",
+   "πρῶτον περὶ ὧν ἀπορῆσαι δεῖ",
+   "medium",
+   "“recount” is ἐπελθεῖν, a24, but “first” cannot be parted from it"
+  ],
+  [
+   "995a26",
+   "both the other opinions",
+   "τε περὶ αὐτῶν ἄλλως",
+   "high",
+   ""
+  ],
+  [
+   "995a27",
+   "besides these that",
+   "τούτων τυγχάνει παρεωραμένον",
+   "medium",
+   "“besides” is χωρὶς, a26; kept with its noun"
+  ],
+  [
+   "995a28",
+   "it is advantageous",
+   "προὔργου τὸ διαπορῆσαι",
+   "high",
+   ""
+  ],
+  [
+   "995a29",
+   "implies the solution",
+   "λύσις τῶν πρότερον ἀπορουμένων",
+   "medium",
+   "“free play of thought” is εὐπορία on this line, but cannot be parted from “subsequent”, ὕστερον, a28"
+  ],
+  [
+   "995a30",
+   "a knot of which",
+   "ἀγνοοῦντας τὸν δεσμόν",
+   "medium",
+   "“possible” is ἔστιν on this line, but goes with λύειν δ’ οὐκ, a29"
+  ],
+  [
+   "995a31",
+   "points to a 'knot'",
+   "δηλοῖ τοῦτο περὶ τοῦ πράγματος",
+   "high",
+   ""
+  ],
+  [
+   "995a32",
+   "it is in like case",
+   "πέπονθε τοῖς δεδεμένοις",
+   "high",
+   "the clause opens with two words at the end of a31"
+  ],
+  [
+   "995a33",
+   "to go forward",
+   "προελθεῖν εἰς τὸ πρόσθεν",
+   "high",
+   ""
+  ],
+  [
+   "995a34",
+   "both for the purposes",
+   "τούτων τε χάριν",
+   "high",
+   "the tail πάσας πρότερον stays with a33"
+  ],
+  [
+   "995a35",
+   "people who inquire",
+   "ζητοῦντας ἄνευ τοῦ διαπορῆσαι",
+   "high",
+   ""
+  ],
+  [
+   "995a36",
+   "those who do not know",
+   "δεῖ βαδίζειν ἀγνοοῦσι",
+   "high",
+   "the phrase opens with two words, τοῖς ποῖ, at the end of a35"
+  ],
+  [
+   "995b1",
+   "even whether he has",
+   "εὕρηκεν ἢ μὴ",
+   "low",
+   "Ross puts “know” (γιγνώσκειν, b1) before the clause οὐδ’ εἴ ποτε τὸ ζητούμενον (a36); the clause is kept whole with its verb"
+  ],
+  [
+   "995b2",
+   "while to him who",
+   "τῷ δὲ προηπορηκότι δῆλον",
+   "high",
+   "the tail δῆλον stays with b1"
+  ],
+  [
+   "995b3",
+   "as if they were",
+   "ὥσπερ ἀντιδίκων",
+   "low",
+   "Ross turns the sentence round: “he who has heard all the contending arguments” (b3-4) comes before “must be in a better position” (b2-3)"
+  ],
+  [
+   "995b4",
+   "The first problem",
+   "ἔστι δ’ ἀπορία πρώτη",
+   "medium",
+   "the English of λόγων ἀκηκοότα πάντων stands earlier in Ross's sentence, in the piece for b2"
+  ]
+ ],
+ "ross_end": "concerns the subject",
+ "starts": [
+  {
+   "line": "995a24",
+   "gr": "Ἀνάγκη πρὸς τὴν ἐπιζητουμένην",
+   "ids": [
+    "M1:2.2.2",
+    "M1:2.2.2.1",
+    "M1:2.2.2.1.1",
+    "M1:2.2.2.1.1.1"
+   ],
+   "ross_line": "995a24",
+   "ross_at": "WE must, with",
+   "moerbeke": "Necesse est ad quaesitam scientiam",
+   "pointer": [
+    "274",
+    "necesse est nobis acquisitam scientiam"
+   ],
+   "conf": "high",
+   "why": "the ibi of n. 274 names the first words of Book III; the three parts under it have no ibi and are first members, and n. 338 expounds these words as the statement of the intention"
+  },
+  {
+   "line": "995a27",
+   "gr": "ἔστι δὲ τοῖς εὐπορῆσαι βουλομένοις",
+   "ids": [
+    "M1:2.2.2.1.1.2",
+    "M1:2.2.2.1.1.2.a1"
+   ],
+   "ross_line": "995a27",
+   "ross_at": "For those who wish",
+   "moerbeke": "Inest autem investigare volentibus",
+   "pointer": [
+    "339",
+    "inest autem"
+   ],
+   "conf": "high",
+   "why": "the ibi of n. 338 and the opening of n. 339 agree; the first reason begins at once, with no prefatory remark before it"
+  },
+  {
+   "line": "995a34",
+   "gr": "καὶ διὰ τὸ τοὺς",
+   "ids": [
+    "M1:2.2.2.1.1.2.a2"
+   ],
+   "ross_line": "995a34",
+   "ross_at": "and because",
+   "moerbeke": "Et quia quaerentes sine dubitatione",
+   "pointer": [
+    "340",
+    "et quia quaerentes"
+   ],
+   "conf": "high",
+   "why": "Et quia is καὶ διὰ τὸ; the words before, τούτων τε χάριν, are “et horum causas” in the Latin Aristotle and belong to n. 339"
+  },
+  {
+   "line": "995a36",
+   "gr": "καὶ πρὸς τούτοις",
+   "ids": [
+    "M1:2.2.2.1.1.2.a3"
+   ],
+   "ross_line": "995a36",
+   "ross_at": "besides, a man",
+   "moerbeke": "Et adhuc neque quando quaesitum",
+   "pointer": [
+    "341",
+    "et adhuc"
+   ],
+   "conf": "high",
+   "why": "Et adhuc is καὶ πρὸς τούτοις, and n. 341 expounds not knowing when one has found"
+  },
+  {
+   "line": "995b2",
+   "gr": "ἔτι δὲ βέλτιον ἀνάγκη",
+   "ids": [
+    "M1:2.2.2.1.1.2.a4"
+   ],
+   "ross_line": "995b2",
+   "ross_at": "Further, he who",
+   "moerbeke": "Amplius autem melius necesse est",
+   "conf": "high",
+   "why": "no usable pointer in n. 342 (see doubts), but it expounds hearing all the arguments as of adversaries, which is this sentence"
+  }
+ ],
+ "paras": [
+  {
+   "n": "338",
+   "from": "995a24",
+   "to": "995a27",
+   "conf": "high",
+   "why": "divides the text, then expounds the statement of the intention"
+  },
+  {
+   "n": "339",
+   "from": "995a27",
+   "to": "995a34",
+   "conf": "high",
+   "why": "first reason, down to “omnes difficultates et earum causas” (πάσας πρότερον, τούτων τε χάριν)"
+  },
+  {
+   "n": "340",
+   "from": "995a34",
+   "to": "995a36",
+   "conf": "high",
+   "why": "second reason"
+  },
+  {
+   "n": "341",
+   "from": "995a36",
+   "to": "995b2",
+   "conf": "high",
+   "why": "third reason, down to the end being clear to one who has first doubted"
+  },
+  {
+   "n": "342",
+   "from": "995b2",
+   "to": "995b4",
+   "conf": "high",
+   "why": "fourth reason"
+  },
+  {
+   "n": "343",
+   "from": "995b2",
+   "to": "995b4",
+   "conf": "medium",
+   "why": "a note of his own on why Aristotle puts all the doubts first; it looks back to all four reasons (from 995a27) and leads up to the list that opens in 995b4; kept at the last lines so as not to go back"
+  },
+  {
+   "n": "344",
+   "from": "995b2",
+   "to": "995b4",
+   "conf": "medium",
+   "why": "the same note continued: a second explanation"
+  },
+  {
+   "n": "345",
+   "from": "995b2",
+   "to": "995b4",
+   "conf": "medium",
+   "why": "the same note continued: the explanation of Averroes"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "338",
+   "la": "est scientia quaedam quae speculatur",
+   "en": "There is a certain science",
+   "greek": [
+    [
+     "1003a21",
+     "Ἔστιν ἐπιστήμη τις ἣ θεωρεῖ"
+    ]
+   ]
+  },
+  {
+   "n": "338",
+   "la": "est autem dubitatio prima",
+   "en": "The first problem",
+   "greek": [
+    [
+     "995b4",
+     "ἔστι δ’ ἀπορία πρώτη"
+    ]
+   ]
+  },
+  {
+   "n": "338",
+   "la": "inest autem investigare volentibus",
+   "en": "Now for those",
+   "greek": [
+    [
+     "995a27",
+     "ἔστι δὲ τοῖς εὐπορῆσαι βουλομένοις"
+    ]
+   ]
+  },
+  {
+   "n": "338",
+   "la": "primum aggrediamur ea de quibus oportet, dubitare",
+   "en": "attack, first of all, those subjects about which it is necessary to raise questions",
+   "greek": [
+    [
+     "995a24",
+     "ἐπελθεῖν"
+    ],
+    [
+     "995a25",
+     "πρῶτον περὶ ὧν ἀπορῆσαι δεῖ πρῶτον"
+    ]
+   ]
+  },
+  {
+   "n": "338",
+   "la": "aliter susceperunt",
+   "en": "entertained a different opinion",
+   "greek": [
+    [
+     "995a26",
+     "ἄλλως ὑπειλήφασί"
+    ]
+   ]
+  },
+  {
+   "n": "339",
+   "la": "inest autem",
+   "en": "Now for those",
+   "greek": [
+    [
+     "995a27",
+     "ἔστι δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "339",
+   "la": "prae opere",
+   "en": "worth the while",
+   "greek": [
+    [
+     "995a28",
+     "προὔργου"
+    ]
+   ]
+  },
+  {
+   "n": "339",
+   "la": "bene dubitare",
+   "en": "to ponder these difficulties well",
+   "greek": [
+    [
+     "995a28",
+     "τὸ διαπορῆσαι καλῶς"
+    ]
+   ]
+  },
+  {
+   "n": "339",
+   "la": "solutio prius dubitatorum",
+   "en": "the solution of earlier difficulties",
+   "greek": [
+    [
+     "995a29",
+     "λύσις τῶν πρότερον ἀπορουμένων"
+    ]
+   ]
+  },
+  {
+   "n": "339",
+   "la": "patitur aliquid simile his qui sunt stricte ligati",
+   "en": "it experiences something similar to those who are tightly bound",
+   "greek": [
+    [
+     "995a31",
+     "παραπλήσιον"
+    ],
+    [
+     "995a32",
+     "πέπονθε τοῖς δεδεμένοις"
+    ]
+   ]
+  },
+  {
+   "n": "339",
+   "la": "speculetur omnes difficultates et earum causas",
+   "en": "survey all the difficulties and the reasons for them",
+   "greek": [
+    [
+     "995a33",
+     "τὰς δυσχερείας τεθεωρηκέναι"
+    ],
+    [
+     "995a34",
+     "πάσας πρότερον, τούτων τε χάριν"
+    ]
+   ]
+  },
+  {
+   "n": "340",
+   "la": "et quia quaerentes",
+   "en": "[This is also necessary]",
+   "greek": [
+    [
+     "995a34",
+     "καὶ διὰ τὸ τοὺς"
+    ],
+    [
+     "995a35",
+     "ζητοῦντας"
+    ]
+   ]
+  },
+  {
+   "n": "340",
+   "la": "assimilantur illis qui nesciunt quo vadant",
+   "en": "are like those who do not know where they are going",
+   "greek": [
+    [
+     "995a35",
+     "ὁμοίους εἶναι τοῖς ποῖ"
+    ],
+    [
+     "995a36",
+     "δεῖ βαδίζειν ἀγνοοῦσι"
+    ]
+   ]
+  },
+  {
+   "n": "341",
+   "la": "et adhuc",
+   "en": "Again, one would",
+   "greek": [
+    [
+     "995a36",
+     "καὶ πρὸς τούτοις"
+    ]
+   ]
+  },
+  {
+   "n": "341",
+   "la": "manifestus ei qui primo dubitationem cognovit",
+   "en": "evident to one who knew the problem beforehand",
+   "greek": [
+    [
+     "995b2",
+     "τῷ δὲ προηπορηκότι δῆλον"
+    ]
+   ]
+  },
+  {
+   "n": "342",
+   "la": "melius se habere in iudicando si audierit omnes rationes quasi adversariorum dubitantium",
+   "en": "in a better position to do so if he will hear all the arguments, as it were, of the disputants",
+   "greek": [
+    [
+     "995b2",
+     "βέλτιον"
+    ],
+    [
+     "995b3",
+     "ἔχειν πρὸς τὸ κρῖναι τὸν ὥσπερ ἀντιδίκων καὶ τῶν ἀμφισβητούντων"
+    ],
+    [
+     "995b4",
+     "λόγων ἀκηκοότα πάντων"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "338",
+   "la": "in secundo libro",
+   "en": "in Book II",
+   "work": "Meta",
+   "cited": "995a12",
+   "lines": [
+    "995a12",
+    "995a17"
+   ],
+   "en_from": "Hence one must be already",
+   "en_to": "has matter.",
+   "conf": "medium",
+   "why": "the way of considering truth is the subject of II, lecture 5 (n. 331, 994b32-995a20); these lines give the way that is fitting; the whole chapter could also be meant"
+  },
+  {
+   "n": "338",
+   "la": "in quarto libro",
+   "en": "in Book IV",
+   "work": "Meta",
+   "cited": "1003a21",
+   "lines": [
+    "1003a21",
+    "1003a32"
+   ],
+   "en_from": "THERE is a science which",
+   "en_to": "grasp the first causes.",
+   "conf": "high",
+   "why": "he quotes the opening words of Book IV"
+  },
+  {
+   "n": "344",
+   "la": "infra in septimo",
+   "en": "below in Book VII",
+   "work": "Meta",
+   "cited": "1029a34",
+   "lines": [
+    "1029a33",
+    "1029b12"
+   ],
+   "en_from": "Some of the sensible",
+   "en_to": "one does know.",
+   "conf": "medium",
+   "why": "VII says to look first among sensible substances and pass from them to what is more knowable by nature (Aquinas, n. 1297-1305, “ad substantias intelligibiles”); 1037a13 is also possible; Rowan's 1566 is about the universal and does not fit"
+  },
+  {
+   "n": "345",
+   "la": "infra in quarto",
+   "en": "below in Book IV",
+   "work": "Meta",
+   "cited": "1004b22",
+   "lines": [
+    "1004b17",
+    "1004b26"
+   ],
+   "en_from": "An indication of this may be mentioned",
+   "en_to": "philosophy but is not.",
+   "conf": "medium",
+   "why": "dialectic and philosophy turn on the same class of things, and Aquinas there (n. 572-577) compares logic with philosophy; Rowan's 588 is on the axioms (1005a19) and fits less well"
+  }
+ ],
+ "doubts": [
+  "n. 342: «Et quia quartam rationem ponit» has no proper pointer: the paragraph should open with something like «Deinde cum dicit amplius autem», as the Latin Aristotle has it at 995b2, and «Et quia» looks like a slip. No pointer is given for the fourth reason; Rowan prints “Furthermore (180)”.",
+  "n. 274: the ibi reads «necesse est nobis acquisitam scientiam», where the Latin Aristotle has «Necesse est ad quaesitam scientiam nos»; acquisitam looks like a slip for ad quaesitam.",
+  "n. 338: «est autem dubitatio prima quod» points to 995b4, where the next lecture begins; it is given as a mark, not as a start.",
+  "n. 339: «et earum causas» follows the Latin Aristotle's «et horum causas» for τούτων τε χάριν (995a34), which in Greek means “both for the sake of these things” and begins the pair that «et quia» (καὶ διὰ τὸ) completes. So Aquinas counts these words with the first reason, while Ross's “both for the purposes we have stated” joins them to the second.",
+  "n. 342: Rowan has “from the viewpoint of a judge” and “a judge must pass judgment” where the Latin has «ex parte auditoris» and «Auditorem», the hearer; and “one who has to pass judgment on a philosophy” for «eum, qui debet audire philosophiam», one who is to hear philosophy.",
+  "n. 344: Rowan's (1566) for «infra in septimo» is about the universal as substance, not about beginning from sensible things; 1029a33-b12 (n. 1297-1305) fits.",
+  "n. 345: Rowan's (588) for «infra in quarto» is on the axioms; the kinship with logic is treated at 1004b17-26 (n. 572-577).",
+  "n. 345: «Tertiam assignat Averroes» is a third reason, counted after those of n. 343 and 344; Rowan has only “another reason”.",
+  "n. 343-345: these are notes on the plan of the whole book and expound no line; they are put at 995b2-4, the end of the lecture, but could as well stand beside all four reasons."
+ ]
+}

@@ -1,0 +1,999 @@
+{
+ "book": 2,
+ "lecture": 4,
+ "ross": [
+  [
+   "994b10",
+   "but for whose sake everything else is",
+   "ἀλλὰ τἆλλα ἐκείνου",
+   "high",
+   ""
+  ],
+  [
+   "994b11",
+   "the process will not be infinite",
+   "οὐκ ἔσται ἄπειρον",
+   "high",
+   ""
+  ],
+  [
+   "994b12",
+   "but those who maintain the infinite series",
+   "ἀλλ’ οἱ τὸ ἄπειρον ποιοῦντες",
+   "high",
+   ""
+  ],
+  [
+   "994b13",
+   "eliminate the Good without knowing it",
+   "τὴν τοῦ ἀγαθοῦ φύσιν",
+   "medium",
+   "the verbs close 994b12, but their object is here and Ross puts «without knowing it» last"
+  ],
+  [
+   "994b14",
+   "if he were not going to come",
+   "μὴ μέλλων ἐπὶ πέρας ἥξειν",
+   "high",
+   ""
+  ],
+  [
+   "994b15",
+   "the reasonable man, at least",
+   "ἕνεκα γάρ τινος ἀεὶ πράττει ὅ γε νοῦν ἔχων",
+   "high",
+   ""
+  ],
+  [
+   "994b16",
+   "and this is a limit",
+   "τοῦτο δέ ἐστι πέρας",
+   "high",
+   ""
+  ],
+  [
+   "994b17",
+   "But the essence, also",
+   "οὐδὲ τὸ τί ἦν εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "994b18",
+   "which is fuller in expression",
+   "πλεονάζοντα τῷ λόγῳ",
+   "high",
+   ""
+  ],
+  [
+   "994b19",
+   "and not the later one",
+   "ὁ δ’ ὕστερος οὐκ ἔστιν",
+   "high",
+   ""
+  ],
+  [
+   "994b20",
+   "the next has not it either",
+   "τὸ ἐχόμενον",
+   "medium",
+   "three-word clause: οὐδὲ closes 994b19, the other two words are here"
+  ],
+  [
+   "994b21",
+   "for it is not possible to have this",
+   "οὐ γὰρ οἷόν τε εἰδέναι",
+   "high",
+   ""
+  ],
+  [
+   "994b22",
+   "And knowledge becomes impossible",
+   "γιγνώσκειν οὐκ ἔστιν",
+   "high",
+   ""
+  ],
+  [
+   "994b23",
+   "For this is not like the case",
+   "οὐ γὰρ ὅμοιον ἐπὶ τῆς γραμμῆς",
+   "high",
+   ""
+  ],
+  [
+   "994b24",
+   "but which we cannot think",
+   "νοῆσαι δ’ οὐκ ἔστι",
+   "high",
+   ""
+  ],
+  [
+   "994b25",
+   "(for which reason",
+   "οὐκ ἀριθμήσει τὰς τομὰς",
+   "high",
+   ""
+  ],
+  [
+   "994b26",
+   "but the whole line also",
+   "τὴν ὅλην",
+   "high",
+   ""
+  ],
+  [
+   "994b27",
+   "and if it could, at least",
+   "εἰ δὲ μή",
+   "high",
+   ""
+  ],
+  [
+   "994b28",
+   "But if the kinds of causes",
+   "εἰ ἄπειρά γ’ ἦσαν πλήθει τὰ εἴδη τῶν αἰτίων",
+   "high",
+   ""
+  ],
+  [
+   "994b29",
+   "then also knowledge would have been",
+   "ἂν ἦν οὐδ’ οὕτω τὸ γιγνώσκειν",
+   "high",
+   ""
+  ],
+  [
+   "994b30",
+   "only when we have ascertained",
+   "ὅταν τὰ αἴτια γνωρίσωμεν",
+   "high",
+   ""
+  ],
+  [
+   "994b31",
+   "cannot be gone through",
+   "οὐκ ἔστιν ἐν πεπερασμένῳ διεξελθεῖν",
+   "high",
+   ""
+  ]
+ ],
+ "ross_end": "The effect which lectures",
+ "starts": [
+  {
+   "line": "994b9",
+   "gr": "ἔτι δὲ τὸ οὗ ἕνεκα",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.3",
+    "M1:2.2.1.2.2.2.1.3.a1"
+   ],
+   "ross_line": "994b9",
+   "ross_at": "Further, the final cause",
+   "moerbeke": "Amplius autem quod est cuius causa",
+   "pointer": [
+    "301",
+    "amplius autem quod est cuius causa"
+   ],
+   "conf": "high",
+   "why": "the «ibi» of n. 301; no prefatory remark, so the first argument begins at the same words"
+  },
+  {
+   "line": "994b12",
+   "gr": "ἀλλ’ οἱ τὸ ἄπειρον",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.3.a2"
+   ],
+   "ross_line": "994b12",
+   "ross_at": "but those who maintain",
+   "moerbeke": "Sed qui infinitum faciunt",
+   "pointer": [
+    "317",
+    "sed qui"
+   ],
+   "conf": "high",
+   "why": "n. 317 expounds the loss of the good"
+  },
+  {
+   "line": "994b13",
+   "gr": "καίτοι οὐθεὶς",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.3.a3"
+   ],
+   "ross_line": "994b13",
+   "ross_at": "(yet no one would try",
+   "moerbeke": "Et nullus conabitur",
+   "pointer": [
+    "318",
+    "et nullus"
+   ],
+   "conf": "high",
+   "why": "n. 318 expounds that no one would try to act"
+  },
+  {
+   "line": "994b14",
+   "gr": "οὐδ’ ἂν εἴη νοῦς",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.3.a4"
+   ],
+   "ross_line": "994b14",
+   "ross_at": "nor would there be reason",
+   "moerbeke": "Neque utique erit intellectus",
+   "pointer": [
+    "319",
+    "neque utique"
+   ],
+   "conf": "high",
+   "why": "n. 319 expounds the loss of the practical intellect"
+  },
+  {
+   "line": "994b16",
+   "gr": "ἀλλὰ μὴν",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.4",
+    "M1:2.2.1.2.2.2.1.4.1"
+   ],
+   "ross_line": "994b17",
+   "ross_at": "But the essence, also",
+   "moerbeke": "Sed nec quod quid erat esse",
+   "pointer": [
+    "320",
+    "sed nec"
+   ],
+   "conf": "high",
+   "why": "the statement of what is to be proved is itself the first member (n. 320), so both begin here"
+  },
+  {
+   "line": "994b18",
+   "gr": "ἀεί τε γὰρ ἔστιν",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.4.2",
+    "M1:2.2.1.2.2.2.1.4.2.a1"
+   ],
+   "ross_line": "994b18",
+   "ross_at": "For the original definition",
+   "moerbeke": "Semper enim quae ante est",
+   "pointer": [
+    "322",
+    "semper enim"
+   ],
+   "conf": "high",
+   "why": "n. 320 gives «ibi: semper enim» for the proof, and n. 322 begins the first argument at the same words"
+  },
+  {
+   "line": "994b20",
+   "gr": "ἔτι τὸ ἐπίστασθαι",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.4.2.a2"
+   ],
+   "ross_line": "994b20",
+   "ross_at": "Further, those who speak thus",
+   "moerbeke": "Amplius scire destruunt",
+   "pointer": [
+    "323",
+    "amplius scire"
+   ],
+   "conf": "high",
+   "why": "n. 323 expounds the loss of science"
+  },
+  {
+   "line": "994b21",
+   "gr": "καὶ τὸ",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.4.2.a3"
+   ],
+   "ross_line": "994b22",
+   "ross_at": "And knowledge becomes impossible",
+   "moerbeke": "Et cognoscere non est",
+   "pointer": [
+    "326",
+    "et cognoscere"
+   ],
+   "conf": "high",
+   "why": "n. 326 expounds the loss of all knowing"
+  },
+  {
+   "line": "994b23",
+   "gr": "οὐ γὰρ ὅμοιον",
+   "ids": [],
+   "ross_line": "994b23",
+   "ross_at": "For this is not like the case",
+   "moerbeke": "Non enim simile in linea",
+   "pointer": [
+    "327",
+    "non enim"
+   ],
+   "conf": "high",
+   "why": "the objection shut out within the third argument (announced in n. 326); the draft has no part for it"
+  },
+  {
+   "line": "994b25",
+   "gr": "ἀλλὰ καὶ",
+   "ids": [
+    "M1:2.2.1.2.2.2.1.4.2.a4"
+   ],
+   "ross_line": "994b26",
+   "ross_at": "but the whole line also",
+   "moerbeke": "Sed materiam in eo quod movetur",
+   "pointer": [
+    "328",
+    "sed materiam"
+   ],
+   "conf": "high",
+   "why": "the Latin renders a text with ὕλην (matter) where ours has ὅλην; the place is certain"
+  },
+  {
+   "line": "994b27",
+   "gr": "ἀλλὰ",
+   "ids": [
+    "M1:2.2.1.2.2.2.2"
+   ],
+   "ross_line": "994b28",
+   "ross_at": "But if the kinds of causes",
+   "moerbeke": "Sed si infinitae essent",
+   "pointer": [
+    "330",
+    "sed si infinitae"
+   ],
+   "conf": "high",
+   "why": "n. 330 expounds the kinds of causes as not infinite"
+  }
+ ],
+ "paras": [
+  {
+   "n": "316",
+   "from": "994b9",
+   "to": "994b12",
+   "conf": "high",
+   "why": "first argument, to «non erit cuius causa»"
+  },
+  {
+   "n": "317",
+   "from": "994b12",
+   "to": "994b13",
+   "conf": "high",
+   "why": "second argument"
+  },
+  {
+   "n": "318",
+   "from": "994b13",
+   "to": "994b14",
+   "conf": "high",
+   "why": "third argument"
+  },
+  {
+   "n": "319",
+   "from": "994b14",
+   "to": "994b16",
+   "conf": "high",
+   "why": "fourth argument, to the end being a limit"
+  },
+  {
+   "n": "320",
+   "from": "994b16",
+   "to": "994b18",
+   "conf": "high",
+   "why": "sets out the division, then expounds the statement about definitions"
+  },
+  {
+   "n": "321",
+   "from": "994b16",
+   "to": "994b18",
+   "conf": "high",
+   "why": "a caution on the statement just expounded: grades of forms, not many forms in one thing"
+  },
+  {
+   "n": "322",
+   "from": "994b18",
+   "to": "994b20",
+   "conf": "high",
+   "why": "first argument"
+  },
+  {
+   "n": "323",
+   "from": "994b20",
+   "to": "994b21",
+   "conf": "high",
+   "why": "second argument; first sense of «individuum»"
+  },
+  {
+   "n": "324",
+   "from": "994b20",
+   "to": "994b21",
+   "conf": "high",
+   "why": "second argument; second sense of «individuum»"
+  },
+  {
+   "n": "325",
+   "from": "994b20",
+   "to": "994b21",
+   "conf": "high",
+   "why": "second argument; third sense of «individuum»"
+  },
+  {
+   "n": "326",
+   "from": "994b21",
+   "to": "994b23",
+   "conf": "high",
+   "why": "third argument"
+  },
+  {
+   "n": "327",
+   "from": "994b23",
+   "to": "994b25",
+   "conf": "high",
+   "why": "the objection from the line"
+  },
+  {
+   "n": "328",
+   "from": "994b25",
+   "to": "994b27",
+   "conf": "high",
+   "why": "fourth argument, read with «materiam»"
+  },
+  {
+   "n": "329",
+   "from": "994b26",
+   "to": "994b27",
+   "conf": "medium",
+   "why": "a note on «infinito nihil est»; could also be given all the lines of n. 328"
+  },
+  {
+   "n": "330",
+   "from": "994b27",
+   "to": "994b31",
+   "conf": "high",
+   "why": "the kinds of causes not infinite"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "316",
+   "la": "cuius causa",
+   "en": "that for the sake of which",
+   "greek": [
+    [
+     "994b9",
+     "τὸ οὗ ἕνεκα"
+    ]
+   ]
+  },
+  {
+   "n": "316",
+   "la": "Id, quod est cuius causa",
+   "en": "That for the sake of which something comes to be",
+   "greek": [
+    [
+     "994b9",
+     "τὸ οὗ ἕνεκα"
+    ]
+   ]
+  },
+  {
+   "n": "316",
+   "la": "non est propter alia, sed alia sunt propter ipsum",
+   "en": "does not exist for the sake of other things, but others exist for its sake",
+   "greek": [
+    [
+     "994b9",
+     "ὃ μὴ ἄλλου"
+    ],
+    [
+     "994b10",
+     "ἕνεκα ἀλλὰ τἆλλα ἐκείνου"
+    ]
+   ]
+  },
+  {
+   "n": "316",
+   "la": "cuius causa",
+   "en": "that for the sake of which",
+   "greek": [
+    [
+     "994b12",
+     "οὗ ἕνεκα"
+    ]
+   ],
+   "nth": 3,
+   "nth_en": 2
+  },
+  {
+   "n": "317",
+   "la": "sed qui",
+   "en": "Now those who posit infinity",
+   "greek": [
+    [
+     "994b12",
+     "ἀλλ’ οἱ τὸ ἄπειρον ποιοῦντες"
+    ]
+   ]
+  },
+  {
+   "n": "317",
+   "la": "auferunt totaliter naturam boni",
+   "en": "do away completely with the nature of the good",
+   "greek": [
+    [
+     "994b12",
+     "ἐξαιροῦντες"
+    ],
+    [
+     "994b13",
+     "τὴν τοῦ ἀγαθοῦ φύσιν"
+    ]
+   ]
+  },
+  {
+   "n": "317",
+   "la": "licet ipsi hoc non percipiant",
+   "en": "although they do not realize this",
+   "greek": [
+    [
+     "994b12",
+     "λανθάνουσιν"
+    ]
+   ]
+  },
+  {
+   "n": "318",
+   "la": "et nullus",
+   "en": "But no one will attempt",
+   "greek": [
+    [
+     "994b13",
+     "καίτοι οὐθεὶς ἂν ἐγχειρήσειεν"
+    ]
+   ]
+  },
+  {
+   "n": "318",
+   "la": "nullus conatur ad aliquid faciendum",
+   "en": "no one will attempt to do anything",
+   "greek": [
+    [
+     "994b13",
+     "οὐθεὶς ἂν ἐγχειρήσειεν οὐδὲν"
+    ],
+    [
+     "994b14",
+     "πράττειν"
+    ]
+   ]
+  },
+  {
+   "n": "319",
+   "la": "neque utique",
+   "en": "Nor will there be",
+   "greek": [
+    [
+     "994b14",
+     "οὐδ’ ἂν εἴη"
+    ]
+   ]
+  },
+  {
+   "n": "319",
+   "la": "omne agens per intellectum agit causa alicuius finis",
+   "en": "every intelligent agent acts for the sake of some end",
+   "greek": [
+    [
+     "994b15",
+     "ἕνεκα γάρ τινος ἀεὶ πράττει ὅ γε νοῦν ἔχων"
+    ]
+   ]
+  },
+  {
+   "n": "319",
+   "la": "non sit intellectus",
+   "en": "there is no intellect",
+   "greek": [
+    [
+     "994b14",
+     "οὐδ’ ἂν εἴη νοῦς"
+    ]
+   ]
+  },
+  {
+   "n": "320",
+   "la": "sed nec",
+   "en": "Nor can the quiddity",
+   "greek": [
+    [
+     "994b16",
+     "ἀλλὰ μὴν"
+    ],
+    [
+     "994b17",
+     "οὐδὲ τὸ τί ἦν εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "320",
+   "la": "semper enim",
+   "en": "For a prior definition",
+   "greek": [
+    [
+     "994b18",
+     "ἀεί τε γὰρ ἔστιν ὁ ἔμπροσθεν"
+    ]
+   ]
+  },
+  {
+   "n": "320",
+   "la": "non convenit hoc quod est quod quid erat esse, in infinitum reduci ad aliam definitionem",
+   "en": "it is impossible for a thing’s quiddity to be reduced to another definition",
+   "greek": [
+    [
+     "994b17",
+     "οὐδὲ τὸ τί ἦν εἶναι ἐνδέχεται ἀνάγεσθαι εἰς ἄλλον ὁρισμὸν"
+    ]
+   ]
+  },
+  {
+   "n": "320",
+   "la": "semper multiplicetur ratio",
+   "en": "the defining notes are always increased in number",
+   "greek": [
+    [
+     "994b18",
+     "πλεονάζοντα τῷ λόγῳ"
+    ]
+   ]
+  },
+  {
+   "n": "322",
+   "la": "semper enim",
+   "en": "For a prior definition",
+   "greek": [
+    [
+     "994b18",
+     "ἀεί τε γὰρ ἔστιν ὁ ἔμπροσθεν"
+    ]
+   ]
+  },
+  {
+   "n": "322",
+   "la": "semper illa quae est prius est magis",
+   "en": "a prior definition is always “more of a definition.”",
+   "greek": [
+    [
+     "994b18",
+     "ἀεί τε γὰρ ἔστιν ὁ ἔμπροσθεν μᾶλλον"
+    ]
+   ]
+  },
+  {
+   "n": "322",
+   "la": "si primum non est",
+   "en": "if the first note [of a series] does not fit the thing defined",
+   "greek": [
+    [
+     "994b19",
+     "οὗ δὲ τὸ πρῶτον μὴ ἔστιν"
+    ]
+   ]
+  },
+  {
+   "n": "322",
+   "la": "nec habitum",
+   "en": "neither does a later one",
+   "greek": [
+    [
+     "994b19",
+     "οὐδὲ"
+    ],
+    [
+     "994b20",
+     "τὸ ἐχόμενον"
+    ]
+   ]
+  },
+  {
+   "n": "323",
+   "la": "amplius scire",
+   "en": "Again, those who speak",
+   "greek": [
+    [
+     "994b20",
+     "ἔτι τὸ ἐπίστασθαι ἀναιροῦσιν οἱ οὕτως λέγοντες"
+    ]
+   ]
+  },
+  {
+   "n": "323",
+   "la": "Impossibile est aliquid sciri prius quam perveniatur ad individua",
+   "en": "It is impossible to have scientific knowledge of anything until we come to what is undivided",
+   "greek": [
+    [
+     "994b21",
+     "οὐ γὰρ οἷόν τε εἰδέναι πρὶν εἰς τὰ ἄτομα ἐλθεῖν"
+    ]
+   ]
+  },
+  {
+   "n": "323",
+   "la": "individuum",
+   "en": "undivided",
+   "greek": [
+    [
+     "994b21",
+     "τὰ ἄτομα"
+    ]
+   ],
+   "nth_en": 2
+  },
+  {
+   "n": "324",
+   "la": "individuum",
+   "en": "undivided",
+   "greek": [
+    [
+     "994b21",
+     "τὰ ἄτομα"
+    ]
+   ],
+   "nth": 2,
+   "nth_en": 2
+  },
+  {
+   "n": "325",
+   "la": "individuum",
+   "en": "undivided",
+   "greek": [
+    [
+     "994b21",
+     "τὰ ἄτομα"
+    ]
+   ]
+  },
+  {
+   "n": "326",
+   "la": "et cognoscere",
+   "en": "Nor will knowledge",
+   "greek": [
+    [
+     "994b21",
+     "καὶ τὸ"
+    ],
+    [
+     "994b22",
+     "γιγνώσκειν οὐκ ἔστιν"
+    ]
+   ]
+  },
+  {
+   "n": "326",
+   "la": "non enim simile",
+   "en": "This case is not like",
+   "greek": [
+    [
+     "994b23",
+     "οὐ γὰρ ὅμοιον"
+    ]
+   ]
+  },
+  {
+   "n": "327",
+   "la": "non enim",
+   "en": "This case is not like",
+   "greek": [
+    [
+     "994b23",
+     "οὐ γὰρ ὅμοιον"
+    ]
+   ]
+  },
+  {
+   "n": "327",
+   "la": "non est simile de linea, cuius divisiones non stant",
+   "en": "this case is not the same as that of a line, whose divisions do not stop",
+   "greek": [
+    [
+     "994b23",
+     "οὐ γὰρ ὅμοιον ἐπὶ τῆς γραμμῆς, ἣ κατὰ τὰς διαιρέσεις"
+    ],
+    [
+     "994b24",
+     "μὲν οὐχ ἵσταται"
+    ]
+   ]
+  },
+  {
+   "n": "327",
+   "la": "Impossibile enim est quod aliquid intelligatur nisi in aliquo stetur",
+   "en": "it is impossible to understand anything unless some limit is set to it",
+   "greek": [
+    [
+     "994b24",
+     "νοῆσαι δ’ οὐκ ἔστι μὴ στήσαντα"
+    ]
+   ]
+  },
+  {
+   "n": "327",
+   "la": "nullus potest numerare divisiones lineae",
+   "en": "no one can count the divisions of a line",
+   "greek": [
+    [
+     "994b25",
+     "οὐκ ἀριθμήσει τὰς τομὰς"
+    ]
+   ]
+  },
+  {
+   "n": "328",
+   "la": "sed materiam",
+   "en": "But it is necessary",
+   "greek": [
+    [
+     "994b25",
+     "ἀλλὰ καὶ"
+    ],
+    [
+     "994b26",
+     "τὴν ὅλην"
+    ]
+   ]
+  },
+  {
+   "n": "328",
+   "la": "In omni eo quod movetur necesse est intelligere materiam",
+   "en": "Matter must be understood to exist in everything that is moved",
+   "greek": [
+    [
+     "994b26",
+     "τὴν ὅλην οὐ κινουμένῳ νοεῖν ἀνάγκη"
+    ]
+   ]
+  },
+  {
+   "n": "328",
+   "la": "infinito, quod est materia, convenit ipsum nihil",
+   "en": "nothingness belongs to the infinite in the sense of matter",
+   "greek": [
+    [
+     "994b26",
+     "ἀπείρῳ οὐδενὶ ἔστιν"
+    ],
+    [
+     "994b27",
+     "εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "328",
+   "la": "infinito, id est materiae, non sit esse infinitum",
+   "en": "it does not belong “to the infinite,” i.e., to matter, to be infinite in being",
+   "greek": [
+    [
+     "994b27",
+     "οὐκ ἄπειρόν γ’ ἐστὶ τὸ ἀπείρῳ εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "329",
+   "la": "nihil",
+   "en": "nothingness",
+   "greek": [
+    [
+     "994b26",
+     "οὐδενὶ"
+    ]
+   ]
+  },
+  {
+   "n": "330",
+   "la": "sed si infinitae",
+   "en": "Again, if the classes",
+   "greek": [
+    [
+     "994b27",
+     "ἀλλὰ"
+    ],
+    [
+     "994b28",
+     "μὴν καὶ εἰ ἄπειρά"
+    ]
+   ]
+  },
+  {
+   "n": "330",
+   "la": "Tunc putamus nos scire unumquodque quando cognoscimus omnes causas eius",
+   "en": "We think that we have scientific knowledge of each thing when we know all its causes",
+   "greek": [
+    [
+     "994b29",
+     "τότε γὰρ εἰδέναι οἰόμεθα"
+    ],
+    [
+     "994b30",
+     "ὅταν τὰ αἴτια γνωρίσωμεν"
+    ]
+   ]
+  },
+  {
+   "n": "330",
+   "la": "infinitae causae secundum adiunctionem",
+   "en": "an infinite number of causes in the sense that one class of cause may be added to another",
+   "greek": [
+    [
+     "994b30",
+     "τὸ δ’ ἄπειρον κατὰ τὴν πρόσθεσιν"
+    ]
+   ]
+  },
+  {
+   "n": "330",
+   "la": "non erit pertransire",
+   "en": "it would be impossible to traverse",
+   "greek": [
+    [
+     "994b31",
+     "οὐκ ἔστιν ἐν πεπερασμένῳ διεξελθεῖν"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "317",
+   "la": "in primo Ethicorum",
+   "en": "in Book I of the Ethics",
+   "work": "EN",
+   "cited": "1094a3",
+   "lines": [
+    "1094a1",
+    "1094a3"
+   ],
+   "en_from": "Every art and",
+   "en_to": "all things aim.",
+   "conf": "high",
+   "why": "the good as what all things aim at, quoted"
+  },
+  {
+   "n": "324",
+   "la": "in primo physicorum",
+   "en": "in Book I of the Physics",
+   "work": "Phys",
+   "cited": "184b11",
+   "lines": [
+    "184a26",
+    "184b12"
+   ],
+   "en_from": "Much the same thing",
+   "en_to": "particular senses.",
+   "conf": "high",
+   "why": "the definition divides the thing named into its parts"
+  },
+  {
+   "n": "329",
+   "la": "in tertio physicorum",
+   "en": "in Book III of the Physics",
+   "work": "Phys",
+   "cited": "208a1",
+   "lines": [
+    "207b34",
+    "208a2"
+   ],
+   "en_from": "In the four-fold scheme",
+   "en_to": "continuous and sensible.",
+   "conf": "high",
+   "why": "the infinite is a cause as matter, and its being is privation"
+  }
+ ],
+ "doubts": [
+  "n. 320: Aquinas gives an «ibi» for the proof («Secundo probat propositum, ibi: semper enim et cetera») and n. 322 opens with the same words; the draft says «no ibi» and puts M1:2.2.1.2.2.2.1.4.2 and its first argument roughly at 994b20. They begin at 994b18, ἀεί τε γὰρ.",
+  "n. 326: he divides the third argument in two («Primo ponit rationem. Secundo excludit obiectionem quamdam, ibi, non enim simile»), but the draft has no parts under M1:2.2.1.2.2.2.1.4.2.a3; the second member begins at 994b23, οὐ γὰρ ὅμοιον, and is given here as a row without ids.",
+  "994b25-26, n. 328: the Latin has «Sed materiam in eo quod movetur intelligere est necesse», from a text with ὕλην and without the negative; our Greek has τὴν ὅλην οὐ κινουμένῳ, which Ross renders «the whole line … by something in us that does not move». The marks at these lines join words that do not mean the same.",
+  "994b26-27, n. 328: he takes «infinito nihil est» as nothingness belonging to the infinite; Ross renders καὶ ἀπείρῳ οὐδενὶ ἔστιν εἶναι «nothing infinite can exist». The Latin Aristotle prints the next words as a question («quod est esse infinito?»), while the Greek has a statement, and Aquinas explains a statement.",
+  "994b14: the Latin Aristotle has «in talibus» where the Greek has ἐν τοῖς οὖσιν (Ross «in the world»); n. 319 explains it as «inter causas operativas».",
+  "n. 317, Rowan: «argurgent» is a slip for «argument».",
+  "n. 325, Rowan: «possi ‘ hie» is a slip for «possible».",
+  "n. 328, Rowan: «without any of kind of form» is a slip for «without any kind of form».",
+  "n. 320, Rowan: «a procession of forms is consequent upon a procession of definitions»; the Latin says only that the process in forms is to be taken according to the process in definitions («Oportet ergo accipere processum in formis secundum processum in definitionibus»).",
+  "n. 322, Rowan: «if the first note [of a series] does not fit the thing defined»; the Latin is «si primum non est», if the first does not exist.",
+  "n. 328, Rowan: «the principle by which the infinite is a being is itself not infinite»; the Latin is «illud per quod est esse, non sit infinitum», that by which there is being, with no word for the infinite as its subject."
+ ]
+}

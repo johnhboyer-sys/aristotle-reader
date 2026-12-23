@@ -1,0 +1,701 @@
+{
+ "book": 2,
+ "lecture": 2,
+ "ross": [
+  [
+   "993b20",
+   "philosophy should be called",
+   "τὴν φιλοσοφίαν",
+   "high",
+   "'should be called' renders τὸ καλεῖσθαι at the end of 993b19, but the phrase begins with this line's subject"
+  ],
+  [
+   "993b21",
+   "For the end of",
+   "μὲν γὰρ τέλος",
+   "high",
+   "the clause opens with one word, θεωρητικῆς, at the end of 993b20"
+  ],
+  [
+   "993b22",
+   "they consider how things",
+   "τὸ πῶς ἔχει σκοπῶσιν",
+   "medium",
+   "'for even if' (καὶ γὰρ ἂν, three words) stays on 993b21; the break inside the clause is a choice"
+  ],
+  [
+   "993b23",
+   "Now we do not",
+   "οὐκ ἴσμεν δὲ",
+   "medium",
+   "θεωροῦσιν οἱ πρακτικοί is put earlier by Ross ('practical men do not study') and stays in the row before"
+  ],
+  [
+   "993b24",
+   "and a thing has",
+   "ἕκαστον δὲ",
+   "high",
+   "αἰτίας is a one-word tail"
+  ],
+  [
+   "993b25",
+   "the similar quality belongs",
+   "τοῖς ἄλλοις ὑπάρχει τὸ συνώνυμον",
+   "high",
+   "the clause opens on 993b24 with καθ’ ὃ καὶ, 'if in virtue of it'"
+  ],
+  [
+   "993b26",
+   "for it is the cause",
+   "καὶ γὰρ τοῖς ἄλλοις τὸ αἴτιον",
+   "high",
+   ""
+  ],
+  [
+   "993b27",
+   "so that that which causes",
+   "καὶ ἀληθέστατον τὸ τοῖς ὑστέροις αἴτιον",
+   "high",
+   "ὥστε, one word at the end of 993b26, goes with its clause"
+  ],
+  [
+   "993b28",
+   "Hence the principles of",
+   "διὸ τὰς τῶν ἀεὶ ὄντων ἀρχὰς",
+   "high",
+   ""
+  ],
+  [
+   "993b29",
+   "(for they are not",
+   "οὐ γάρ ποτε ἀληθεῖς",
+   "high",
+   ""
+  ],
+  [
+   "993b30",
+   "but they themselves are",
+   "ἀλλ’ ἐκεῖναι",
+   "high",
+   "εἶναι is a one-word tail"
+  ],
+  [
+   "993b31",
+   "so is it in",
+   "οὕτω καὶ",
+   "high",
+   "εἶναι is a one-word tail"
+  ],
+  [
+   "994a1",
+   "But evidently there is",
+   "Ἀλλὰ μὴν ὅτι γ’ ἔστιν",
+   "high",
+   "'evidently' renders δῆλον at the end of 994a2, put first by Ross"
+  ],
+  [
+   "994a2",
+   "neither an infinite series",
+   "οὔτ’ εἰς εὐθυωρίαν",
+   "medium",
+   "the clause opens on 994a1 with καὶ οὐκ ἄπειρα τὰ; its subject αἴτια τῶν ὄντων, on this line, comes first in Ross and stays in the row before"
+  ],
+  [
+   "994a3",
+   "For neither can one",
+   "οὔτε γὰρ",
+   "high",
+   ""
+  ],
+  [
+   "994a4",
+   "(e.g. flesh from earth",
+   "οἷον σάρκα μὲν ἐκ γῆς",
+   "high",
+   ""
+  ],
+  [
+   "994a5",
+   "and so on without stopping",
+   "καὶ τοῦτο μὴ ἵστασθαι",
+   "high",
+   ""
+  ],
+  [
+   "994a6",
+   "(man for instance being",
+   "τὸν μὲν ἄνθρωπον",
+   "high",
+   "οἷον, one word at the end of 994a5, goes with its clause"
+  ],
+  [
+   "994a7",
+   "the sun by Strife",
+   "τὸν δὲ ἥλιον ὑπὸ τοῦ νείκους",
+   "high",
+   "ἡλίου is a one-word tail of the clause begun on 994a6"
+  ],
+  [
+   "994a8",
+   "Similarly the final causes",
+   "ὁμοίως δὲ οὐδὲ τὸ οὗ ἕνεκα",
+   "high",
+   "πέρας is a one-word tail"
+  ],
+  [
+   "994a9",
+   "walking being for",
+   "βάδισιν μὲν ὑγιείας ἕνεκα",
+   "high",
+   ""
+  ],
+  [
+   "994a10",
+   "and so one thing",
+   "καὶ οὕτως ἀεὶ ἄλλο",
+   "high",
+   "ἄλλου is a one-word tail of the clause begun on 994a9"
+  ],
+  [
+   "994a11",
+   "And the case of",
+   "τοῦ τί ἦν εἶναι δ’ ὡσαύτως",
+   "high",
+   "καὶ ἐπὶ, two words at the end of 994a10, goes with its clause"
+  ]
+ ],
+ "ross_end": "which have a last term",
+ "starts": [
+  {
+   "line": "993b19",
+   "gr": "ὀρθῶς δ’ ἔχει καὶ",
+   "ids": [
+    "M1:2.2.1.2",
+    "M1:2.2.1.2.1",
+    "M1:2.2.1.2.1.1"
+   ],
+   "ross_line": "993b19",
+   "ross_at": "It is right also that",
+   "moerbeke": "Vocari vero philosophiam, veritatis scientiam",
+   "pointer": [
+    "274",
+    "vocari vero philosophiam veritatis"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 274 fixes the outer part. The two first members have no ibi and begin with it: n. 290 takes the words 'philosophy is rightly called the science of truth' as the conclusion of the first argument, so there is no separate prefatory remark."
+  },
+  {
+   "line": "993b23",
+   "gr": "οὐκ ἴσμεν δὲ",
+   "ids": [
+    "M1:2.2.1.2.1.2"
+   ],
+   "ross_line": "993b23",
+   "ross_at": "Now we do not know",
+   "moerbeke": "Nescimus autem verum sine causa",
+   "pointer": [
+    "289",
+    "nescimus autem verum sine causa"
+   ],
+   "conf": "high",
+   "why": "The ibi, the Latin Aristotle and the Greek agree; n. 291 argues from these words."
+  },
+  {
+   "line": "994a1",
+   "gr": "Ἀλλὰ μὴν ὅτι γ’ ἔστιν",
+   "ids": [
+    "M1:2.2.1.2.2",
+    "M1:2.2.1.2.2.1"
+   ],
+   "ross_line": "994a1",
+   "ross_at": "But evidently there is",
+   "moerbeke": "At vero quod sit principium",
+   "pointer": [
+    "299",
+    "at vero"
+   ],
+   "conf": "high",
+   "why": "'cum dicit at vero' in n. 299, with the ibi of n. 289; the statement of what is intended is the first member and begins at the same words."
+  }
+ ],
+ "paras": [
+  {
+   "n": "289",
+   "from": "993b19",
+   "to": "994a11",
+   "sets_out": true,
+   "conf": "high",
+   "why": "Divides the part that begins at 993b19, as far as this lecture goes."
+  },
+  {
+   "n": "290",
+   "from": "993b19",
+   "to": "993b23",
+   "conf": "high",
+   "why": "Speculative and practical knowledge differ by their ends; ends with the conclusion, 993b19-20."
+  },
+  {
+   "n": "291",
+   "from": "993b23",
+   "to": "993b24",
+   "conf": "high",
+   "why": "Truth is not known without its cause."
+  },
+  {
+   "n": "292",
+   "from": "993b24",
+   "to": "993b26",
+   "conf": "high",
+   "why": "The universal proposition and the example of fire."
+  },
+  {
+   "n": "293",
+   "from": "993b24",
+   "to": "993b26",
+   "conf": "high",
+   "why": "A note on 'univocal' (993b25) and on why fire, not the sun, is called hottest."
+  },
+  {
+   "n": "294",
+   "from": "993b26",
+   "to": "993b27",
+   "conf": "high",
+   "why": "What causes later things to be true is most true."
+  },
+  {
+   "n": "295",
+   "from": "993b28",
+   "to": "993b30",
+   "conf": "high",
+   "why": "The principles of what always is, with the two reasons."
+  },
+  {
+   "n": "296",
+   "from": "993b28",
+   "to": "993b30",
+   "conf": "medium",
+   "why": "His own argument for what n. 295 found in these lines, that even the heavenly bodies have a cause of their being; it could be tied to 993b29-30 alone."
+  },
+  {
+   "n": "297",
+   "from": "993b28",
+   "to": "993b30",
+   "conf": "medium",
+   "why": "Draws the conclusion of the whole argument (993b23-30) for first philosophy; Aristotle does not state it here, so it stays with the lines it follows from."
+  },
+  {
+   "n": "298",
+   "from": "993b30",
+   "to": "993b31",
+   "conf": "high",
+   "why": "The corollary: as each thing is in being, so in truth."
+  },
+  {
+   "n": "299",
+   "from": "994a1",
+   "to": "994a2",
+   "conf": "high",
+   "why": "Divides what follows, then expounds the statement that the causes are not infinite in either way."
+  },
+  {
+   "n": "300",
+   "from": "994a3",
+   "to": "994a11",
+   "conf": "high",
+   "why": "The four kinds of cause in turn."
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "289",
+   "la": "at vero quod sit principium",
+   "en": "Further it is evident",
+   "greek": [
+    [
+     "994a1",
+     "Ἀλλὰ μὴν ὅτι γ’ ἔστιν ἀρχή τις"
+    ]
+   ]
+  },
+  {
+   "n": "289",
+   "la": "nescimus autem verum sine causa",
+   "en": "But we know a truth",
+   "greek": [
+    [
+     "993b23",
+     "οὐκ ἴσμεν δὲ τὸ ἀληθὲς ἄνευ τῆς"
+    ],
+    [
+     "993b24",
+     "αἰτίας"
+    ]
+   ]
+  },
+  {
+   "n": "290",
+   "la": "finis speculativae est veritas",
+   "en": "the end of speculative knowledge is truth",
+   "greek": [
+    [
+     "993b20",
+     "θεωρητικῆς"
+    ],
+    [
+     "993b21",
+     "μὲν γὰρ τέλος ἀλήθεια"
+    ]
+   ]
+  },
+  {
+   "n": "290",
+   "la": "finis practicae est opus",
+   "en": "the end of practical knowledge is action",
+   "greek": [
+    [
+     "993b21",
+     "πρακτικῆς δ’ ἔργον"
+    ]
+   ]
+  },
+  {
+   "n": "290",
+   "la": "practici",
+   "en": "practical men",
+   "greek": [
+    [
+     "993b23",
+     "οἱ πρακτικοί"
+    ]
+   ]
+  },
+  {
+   "n": "290",
+   "la": "recte debeat dici scientia veritatis",
+   "en": "most fittingly called the science of truth",
+   "greek": [
+    [
+     "993b19",
+     "ὀρθῶς δ’ ἔχει καὶ τὸ καλεῖσθαι"
+    ],
+    [
+     "993b20",
+     "ἐπιστήμην τῆς ἀληθείας"
+    ]
+   ]
+  },
+  {
+   "n": "291",
+   "la": "Scientia de vero non habetur nisi per causam",
+   "en": "We have knowledge of truth only when we know a cause",
+   "greek": [
+    [
+     "993b23",
+     "οὐκ ἴσμεν δὲ τὸ ἀληθὲς ἄνευ τῆς"
+    ],
+    [
+     "993b24",
+     "αἰτίας"
+    ]
+   ]
+  },
+  {
+   "n": "292",
+   "la": "Unumquodque inter alia maxime dicitur",
+   "en": "has that attribute in the fullest sense",
+   "greek": [
+    [
+     "993b24",
+     "ἕκαστον δὲ μάλιστα αὐτὸ τῶν ἄλλων"
+    ]
+   ]
+  },
+  {
+   "n": "292",
+   "la": "ignis est causa caloris in elementatis",
+   "en": "fire is the cause of heat in compounds",
+   "greek": [
+    [
+     "993b26",
+     "τοῖς ἄλλοις τὸ αἴτιον τοῦτο τῆς θερμότητος"
+    ]
+   ]
+  },
+  {
+   "n": "292",
+   "la": "ignis sit calidissimus",
+   "en": "fire is hottest",
+   "greek": [
+    [
+     "993b25",
+     "τὸ πῦρ θερμότατον"
+    ]
+   ]
+  },
+  {
+   "n": "293",
+   "la": "univocatione",
+   "en": "univocal",
+   "greek": [
+    [
+     "993b25",
+     "τὸ συνώνυμον"
+    ]
+   ]
+  },
+  {
+   "n": "294",
+   "la": "quod est posterioribus causa ut sint vera, sit verissimum",
+   "en": "whatever causes subsequent things to be true is itself most true",
+   "greek": [
+    [
+     "993b27",
+     "ἀληθέστατον τὸ τοῖς ὑστέροις αἴτιον τοῦ ἀληθέσιν εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "295",
+   "la": "principia eorum, quae sunt semper",
+   "en": "the principles of things which always exist",
+   "greek": [
+    [
+     "993b28",
+     "τὰς τῶν ἀεὶ ὄντων ἀρχὰς"
+    ]
+   ]
+  },
+  {
+   "n": "295",
+   "la": "necesse est esse verissima",
+   "en": "must be most true",
+   "greek": [
+    [
+     "993b28",
+     "ἀναγκαῖον ἀεὶ εἶναι ἀληθεστάτας"
+    ]
+   ]
+  },
+  {
+   "n": "295",
+   "la": "non sunt quandoque vera et quandoque non",
+   "en": "sometimes true and sometimes not true",
+   "greek": [
+    [
+     "993b29",
+     "οὐ γάρ ποτε ἀληθεῖς"
+    ]
+   ]
+  },
+  {
+   "n": "295",
+   "la": "nihil est eis causa, sed ipsa sunt causa essendi aliis",
+   "en": "these principles have no cause but are the cause of the being of other things",
+   "greek": [
+    [
+     "993b29",
+     "οὐδ’ ἐκείναις αἴτιόν τί ἐστι τοῦ"
+    ],
+    [
+     "993b30",
+     "εἶναι, ἀλλ’ ἐκεῖναι τοῖς ἄλλοις"
+    ]
+   ]
+  },
+  {
+   "n": "298",
+   "la": "unumquodque sicut se habet ad hoc quod sit, ita etiam se habet ad hoc quod habeat veritatem",
+   "en": "each thing is true insofar as it is a being",
+   "greek": [
+    [
+     "993b30",
+     "ἕκαστον ὡς ἔχει τοῦ"
+    ],
+    [
+     "993b31",
+     "εἶναι, οὕτω καὶ τῆς ἀληθείας"
+    ]
+   ]
+  },
+  {
+   "n": "299",
+   "la": "at vero",
+   "greek": [
+    [
+     "994a1",
+     "Ἀλλὰ μὴν"
+    ]
+   ]
+  },
+  {
+   "n": "299",
+   "la": "mediorum enim extra quae est aliquid",
+   "greek": [
+    [
+     "994a11",
+     "τῶν γὰρ μέσων, ὧν ἐστί"
+    ],
+    [
+     "994a12",
+     "τι ἔσχατον"
+    ]
+   ]
+  },
+  {
+   "n": "299",
+   "la": "causae existentium non sunt infinitae",
+   "en": "the causes of existing things are not infinite in number",
+   "greek": [
+    [
+     "994a1",
+     "οὐκ ἄπειρα τὰ"
+    ],
+    [
+     "994a2",
+     "αἴτια τῶν ὄντων"
+    ]
+   ]
+  },
+  {
+   "n": "299",
+   "la": "in directum",
+   "en": "in a series",
+   "greek": [
+    [
+     "994a2",
+     "εἰς εὐθυωρίαν"
+    ]
+   ]
+  },
+  {
+   "n": "299",
+   "la": "infinitae secundum speciem",
+   "en": "infinite in species",
+   "greek": [
+    [
+     "994a2",
+     "κατ’ εἶδος"
+    ]
+   ]
+  },
+  {
+   "n": "300",
+   "la": "caro fiat ex terra, terra vero ex aere, aer ex igne",
+   "en": "flesh comes from earth, earth from air, and air from fire",
+   "greek": [
+    [
+     "994a4",
+     "σάρκα μὲν ἐκ γῆς, γῆν δ’ ἐξ ἀέρος, ἀέρα δ’ ἐκ πυρός"
+    ]
+   ]
+  },
+  {
+   "n": "300",
+   "la": "unde principium motus",
+   "en": "the source of motion",
+   "greek": [
+    [
+     "994a5",
+     "ὅθεν ἡ ἀρχὴ τῆς κινήσεως"
+    ]
+   ]
+  },
+  {
+   "n": "300",
+   "la": "cuius causa",
+   "en": "the reason for which",
+   "greek": [
+    [
+     "994a8",
+     "τὸ οὗ ἕνεκα"
+    ]
+   ]
+  },
+  {
+   "n": "300",
+   "la": "quod quid erat esse",
+   "en": "quiddity",
+   "greek": [
+    [
+     "994a11",
+     "τοῦ τί ἦν εἶναι"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "289",
+   "la": "in prooemio libri",
+   "en": "in the prologue of this book",
+   "work": "Meta",
+   "cited": "982b11",
+   "lines": [
+    "982b7",
+    "982b21"
+   ],
+   "en_from": "Judged by all",
+   "en_to": "utilitarian end.",
+   "conf": "medium",
+   "why": "The prologue is Book 1, chapters 1-2. Both points stand together here: wisdom studies the first principles and causes (982b9) and is not productive but sought for knowing (982b11-21); 981b27-982a3 also says the first."
+  },
+  {
+   "n": "291",
+   "la": "in primo posteriorum",
+   "en": "in Book I of the Posterior Analytics",
+   "work": "APo",
+   "cited": "71b20",
+   "lines": [
+    "71b19",
+    "71b26"
+   ],
+   "en_from": "Assuming then that",
+   "en_to": "commensurate with its side.",
+   "conf": "high",
+   "why": "Demonstrative knowledge must be from true premisses, 71b20-21 and 25-26."
+  },
+  {
+   "n": "298",
+   "la": "in sexto huius",
+   "en": "in Book VI (1230) of this work",
+   "work": "Meta",
+   "cited": "1027b25",
+   "lines": [
+    "1027b18",
+    "1027b29"
+   ],
+   "en_from": "But since that which is in the sense of being true, or",
+   "en_to": "in this sense.",
+   "conf": "high",
+   "why": "'Falsity and truth are not in things but in thought', 1027b25-27; Ross's sentence runs over all these lines."
+  },
+  {
+   "n": "300",
+   "la": "in primo posteriorum",
+   "en": "in Book I of the Posterior Analytics",
+   "work": "APo",
+   "cited": "82b37",
+   "lines": [
+    "82b37",
+    "83a1"
+   ],
+   "en_from": "In the case of predicates",
+   "en_to": "finite in number.",
+   "conf": "medium",
+   "why": "Predicates in the 'what it is' are finite; 83b1-8 repeats it with animal said of man, but as already shown."
+  }
+ ],
+ "doubts": [
+  "n. 289: The draft's rough place for the two first members (M1:2.2.1.2.1 and M1:2.2.1.2.1.1) is 993b23, but that is where the second sub-part begins ('nescimus autem verum sine causa'); n. 290 expounds 993b19-23, so both are placed at 993b19.",
+  "n. 289: Rowan's text says knowledge of truth belongs 'pre-eminently' in 'First (290)', and then gives 290 again for the second point ('Second (290)'); the second point is expounded from n. 291.",
+  "n. 289: Rowan's 'But we know a truth' leaves out 'not' and 'without its cause'; the Latin is 'nescimus autem verum sine causa'.",
+  "n. 290: Aquinas has 'non enim considerant causam veritatis secundum se'; the Latin Aristotle printed here has only 'non tamen secundum se', and the Greek line 993b22 has οὐ τὸ ἀΐδιον ('not the eternal'). His words do not render our Greek, so they are not marked.",
+  "n. 292: Rowan recasts the universal proposition; the English marked for 'unumquodque inter alia maxime dicitur' matches it only loosely.",
+  "n. 294: Rowan's 'the same name. and intelligible structure' has a stray full stop.",
+  "n. 298: Rowan's 'each thing is true insofar as it is a being' is freer than the Latin 'sicut se habet ad hoc quod sit, ita etiam se habet ad hoc quod habeat veritatem'.",
+  "n. 299: Rowan has 'from what has been said', but the Latin is 'ex his, quae dicentur', 'from what will be said'.",
+  "n. 299: Rowan sends the reader to 300 for the proof ('Second (300'); n. 300 still explains the statement, and the proof ('mediorum enim …') begins at 994a11, in the next lecture. His bracket there is not closed, and 'the class of, efficient causes' has a stray comma.",
+  "n. 299: Rowan drops both pointers, 'at vero' and 'mediorum enim extra quae est aliquid', so their marks have no English."
+ ]
+}

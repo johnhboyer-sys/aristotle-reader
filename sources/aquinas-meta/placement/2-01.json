@@ -1,0 +1,877 @@
+{
+ "book": 2,
+ "lecture": 1,
+ "ross": [
+  [
+   "993a30",
+   "THE investigation of the truth",
+   "Ἡ περὶ τῆς ἀληθείας θεωρία",
+   "high",
+   ""
+  ],
+  [
+   "993a31",
+   "An indication of this is found",
+   "σημεῖον δὲ",
+   "medium",
+   "ῥᾳδία («easy») stands on this line, but it is a one-word tail and its clause opens with τῇ δὲ on the line before"
+  ],
+  [
+   "993b1",
+   "while, on the other hand,",
+   "μήτε πάντας ἀποτυγχάνειν",
+   "high",
+   ""
+  ],
+  [
+   "993b2",
+   "about the nature of things",
+   "περὶ τῆς φύσεως",
+   "high",
+   ""
+  ],
+  [
+   "993b3",
+   "by the union of all",
+   "ἐκ πάντων δὲ συναθροιζομένων",
+   "high",
+   ""
+  ],
+  [
+   "993b4",
+   "Therefore, since the truth seems",
+   "ὥστ’ εἴπερ ἔοικεν",
+   "high",
+   ""
+  ],
+  [
+   "993b5",
+   "which no one can fail to hit",
+   "τίς ἂν θύρας ἁμάρτοι;",
+   "medium",
+   "Ross works the door (θύρας) into the clause before"
+  ],
+  [
+   "993b6",
+   "but the fact that we can have",
+   "τὸ δ’ ὅλον τι ἔχειν",
+   "high",
+   ""
+  ],
+  [
+   "993b7",
+   "Perhaps, too, as difficulties",
+   "ἴσως δὲ καὶ τῆς χαλεπότητος οὔσης",
+   "high",
+   ""
+  ],
+  [
+   "993b8",
+   "the cause of the present difficulty",
+   "τὸ αἴτιον",
+   "high",
+   ""
+  ],
+  [
+   "993b9",
+   "For as the eyes of bats are",
+   "ὥσπερ γὰρ τὰ τῶν νυκτερίδων ὄμματα",
+   "high",
+   ""
+  ],
+  [
+   "993b10",
+   "to the blaze of day",
+   "φέγγος ἔχει τὸ μεθ’ ἡμέραν",
+   "high",
+   ""
+  ],
+  [
+   "993b11",
+   "to the things which are by nature",
+   "πρὸς τὰ τῇ φύσει φανερώτατα",
+   "medium",
+   "«reason» (ὁ νοῦς) is on this line, but Ross puts it at the head of the clause that opens on the line before"
+  ],
+  [
+   "993b12",
+   "not only to those with whose views",
+   "τούτοις ὧν ἄν τις κοινώσαιτο ταῖς δόξαις",
+   "medium",
+   "Ross turns the order: οὐ μόνον δὲ opens the sentence on the line before, so his «It is just …» (χάριν ἔχειν δίκαιον, this line) is left there"
+  ],
+  [
+   "993b13",
+   "but also to those who have expressed",
+   "ἀλλὰ καὶ τοῖς ἐπιπολαιότερον ἀποφηναμένοις",
+   "high",
+   ""
+  ],
+  [
+   "993b14",
+   "for these also contributed",
+   "γὰρ οὗτοι συνεβάλοντό τι",
+   "high",
+   ""
+  ],
+  [
+   "993b15",
+   "It is true that if there had been",
+   "εἰ μὲν γὰρ Τιμόθεος μὴ ἐγένετο",
+   "high",
+   ""
+  ],
+  [
+   "993b16",
+   "but if there had been no Phrynis",
+   "εἰ δὲ μὴ Φρῦνις",
+   "high",
+   ""
+  ],
+  [
+   "993b17",
+   "The same holds good",
+   "αὐτὸν δὲ τρόπον",
+   "high",
+   ""
+  ],
+  [
+   "993b18",
+   "for from some thinkers",
+   "παρὰ μὲν γὰρ ἐνίων",
+   "high",
+   ""
+  ],
+  [
+   "993b19",
+   "for the appearance of the former",
+   "γενέσθαι τούτους",
+   "medium",
+   "οἱ δὲ opens on the line before; «responsible» (αἴτιοι, this line) comes earlier in Ross’s order"
+  ]
+ ],
+ "ross_end": "that philosophy should be called",
+ "starts": [
+  {
+   "line": "993a30",
+   "gr": "Ἡ περὶ τῆς ἀληθείας θεωρία",
+   "ids": [
+    "M1:2.2",
+    "M1:2.2.1",
+    "M1:2.2.1.1",
+    "M1:2.2.1.1.1",
+    "M1:2.2.1.1.1.1"
+   ],
+   "ross_line": "993a30",
+   "ross_at": "THE investigation of the truth",
+   "moerbeke": "De veritate quidem theoria",
+   "pointer": [
+    "69",
+    "de veritate quidem theoria"
+   ],
+   "conf": "high",
+   "why": "The book opens here. The parts under it have no ibi and are first members; the statement he expounds in n. 274 (theoria … quodammodo facilis, quodammodo difficilis) is this first sentence."
+  },
+  {
+   "line": "993a31",
+   "gr": "σημεῖον δὲ",
+   "ids": [
+    "M1:2.2.1.1.1.2",
+    "M1:2.2.1.1.1.2.1",
+    "M1:2.2.1.1.1.2.1.a1"
+   ],
+   "ross_line": "993a31",
+   "ross_at": "An indication of this",
+   "moerbeke": "Signum autem",
+   "pointer": [
+    "275",
+    "signum autem"
+   ],
+   "conf": "high",
+   "why": "His ibi. The signs of the ease, and the first of them (nullus homo … perfectam cognitionem adipisci), begin at the same words."
+  },
+  {
+   "line": "993b2",
+   "gr": "καὶ καθ’ ἕνα μὲν",
+   "ids": [
+    "M1:2.2.1.1.1.2.1.a2"
+   ],
+   "ross_line": "993b2",
+   "ross_at": "and while individually",
+   "moerbeke": "Et secundum unumquemque quidem",
+   "pointer": [
+    "276",
+    "et secundum"
+   ],
+   "conf": "high",
+   "why": "His ibi; n. 276 expounds the little each gives and the much gathered from all."
+  },
+  {
+   "line": "993b4",
+   "gr": "ὥστ’ εἴπερ ἔοικεν",
+   "ids": [
+    "M1:2.2.1.1.1.2.1.a3"
+   ],
+   "ross_line": "993b4",
+   "ross_at": "Therefore, since the truth seems",
+   "moerbeke": "Quare si videtur habere",
+   "pointer": [
+    "277",
+    "quare si"
+   ],
+   "conf": "high",
+   "why": "His ibi; the proverb of the door follows."
+  },
+  {
+   "line": "993b6",
+   "gr": "τὸ δ’ ὅλον τι ἔχειν",
+   "ids": [
+    "M1:2.2.1.1.1.2.2"
+   ],
+   "ross_line": "993b6",
+   "ross_at": "but the fact that we can have",
+   "moerbeke": "Habere autem totum et partem",
+   "pointer": [
+    "278",
+    "habere autem"
+   ],
+   "conf": "high",
+   "why": "His words, and n. 278 expounds having whole and part."
+  },
+  {
+   "line": "993b7",
+   "gr": "ἴσως δὲ καὶ τῆς χαλεπότητος",
+   "ids": [
+    "M1:2.2.1.1.2"
+   ],
+   "ross_line": "993b7",
+   "ross_at": "Perhaps, too, as difficulties",
+   "moerbeke": "Forsan autem et difficultate",
+   "pointer": [
+    "279",
+    "forsan autem"
+   ],
+   "conf": "high",
+   "why": "His words, and n. 279 turns to the cause of the difficulty."
+  },
+  {
+   "line": "993b11",
+   "gr": "οὐ μόνον δὲ",
+   "ids": [
+    "M1:2.2.1.1.3"
+   ],
+   "ross_line": "993b11",
+   "ross_at": "It is just that we should be grateful",
+   "moerbeke": "Non solum autem his habere gratiam",
+   "pointer": [
+    "287",
+    "non solum"
+   ],
+   "conf": "high",
+   "why": "His words; Ross puts «not only» after «It is just that we should be grateful», so the sentence’s first English words are given."
+  }
+ ],
+ "paras": [
+  {
+   "n": "273",
+   "from": "993a30",
+   "to": "993a31",
+   "conf": "medium",
+   "why": "A preamble: first philosophy considers truth universally, so it asks how man stands to knowing it; it leads up to the opening sentence."
+  },
+  {
+   "n": "274",
+   "from": "993a30",
+   "to": "993a31",
+   "conf": "high",
+   "why": "Divides the book, then expounds the first sentence: easy in one way, hard in another."
+  },
+  {
+   "n": "275",
+   "from": "993a31",
+   "to": "993b2",
+   "conf": "high",
+   "why": "Divides the signs, then expounds the first: none attains it fully, none misses it wholly, each says something of nature."
+  },
+  {
+   "n": "276",
+   "from": "993b2",
+   "to": "993b3",
+   "conf": "high",
+   "why": "Second sign: little from each, something great from all together."
+  },
+  {
+   "n": "277",
+   "from": "993b4",
+   "to": "993b5",
+   "conf": "high",
+   "why": "The proverb of the door, and «in this respect it is easy»."
+  },
+  {
+   "n": "278",
+   "from": "993b6",
+   "to": "993b7",
+   "conf": "high",
+   "why": "The difficulty shown by our not having whole and part."
+  },
+  {
+   "n": "279",
+   "from": "993b7",
+   "to": "993b8",
+   "conf": "high",
+   "why": "The two ways a difficulty can arise, from the things or from us."
+  },
+  {
+   "n": "280",
+   "from": "993b7",
+   "to": "993b8",
+   "conf": "medium",
+   "why": "His own support for one of the two ways: some things are hard to know from their own side."
+  },
+  {
+   "n": "281",
+   "from": "993b7",
+   "to": "993b9",
+   "conf": "high",
+   "why": "Aristotle’s answer: perhaps twofold, but the cause is in us, not in the things."
+  },
+  {
+   "n": "282",
+   "from": "993b9",
+   "to": "993b11",
+   "conf": "high",
+   "why": "The proof, with the likeness of the night bird’s eyes."
+  },
+  {
+   "n": "283",
+   "from": "993b9",
+   "to": "993b11",
+   "conf": "high",
+   "why": "An objection to the likeness."
+  },
+  {
+   "n": "284",
+   "from": "993b9",
+   "to": "993b11",
+   "conf": "high",
+   "why": "Answers the objection to the likeness."
+  },
+  {
+   "n": "285",
+   "from": "993b9",
+   "to": "993b11",
+   "conf": "high",
+   "why": "Applies the answer to the human intellect and separate substances."
+  },
+  {
+   "n": "286",
+   "from": "993b9",
+   "to": "993b11",
+   "conf": "high",
+   "why": "Against Averroes on the same likeness."
+  },
+  {
+   "n": "287",
+   "from": "993b11",
+   "to": "993b14",
+   "conf": "high",
+   "why": "Men help one another directly (those who found truth) and indirectly (those who erred but gave exercise); general, before the words are taken up in n. 288."
+  },
+  {
+   "n": "288",
+   "from": "993b11",
+   "to": "993b19",
+   "conf": "high",
+   "why": "Expounds the gratitude, the musicians, and the philosophers, to the end of the lecture."
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "274",
+   "la": "necesse est nobis acquisitam scientiam",
+   "en": "With a view to",
+   "greek": [
+    [
+     "995a24",
+     "Ἀνάγκη πρὸς τὴν ἐπιζητουμένην ἐπιστήμην"
+    ]
+   ]
+  },
+  {
+   "n": "274",
+   "la": "vocari vero philosophiam veritatis",
+   "en": "It is only right to call",
+   "greek": [
+    [
+     "993b19",
+     "ὀρθῶς δ’ ἔχει καὶ τὸ καλεῖσθαι"
+    ],
+    [
+     "993b20",
+     "τὴν φιλοσοφίαν ἐπιστήμην τῆς ἀληθείας"
+    ]
+   ]
+  },
+  {
+   "n": "274",
+   "la": "contingunt autem auditiones",
+   "en": "The way in which people are affected",
+   "greek": [
+    [
+     "994b32",
+     "Αἱ δ’ ἀκροάσεις κατὰ τὰ ἔθη συμβαίνουσιν"
+    ]
+   ]
+  },
+  {
+   "n": "274",
+   "la": "forsan autem et difficultate",
+   "en": "However, since the difficulty is twofold",
+   "greek": [
+    [
+     "993b7",
+     "ἴσως δὲ καὶ τῆς χαλεπότητος"
+    ]
+   ]
+  },
+  {
+   "n": "274",
+   "la": "non solum autem his dicere",
+   "en": "Now it is only right",
+   "greek": [
+    [
+     "993b11",
+     "οὐ μόνον δὲ"
+    ],
+    [
+     "993b12",
+     "χάριν ἔχειν δίκαιον τούτοις"
+    ]
+   ]
+  },
+  {
+   "n": "274",
+   "la": "theoria",
+   "en": "theoretical knowledge",
+   "greek": [
+    [
+     "993a30",
+     "θεωρία"
+    ]
+   ]
+  },
+  {
+   "n": "274",
+   "la": "quodammodo est facilis, et quodammodo difficilis",
+   "en": "in one sense easy and in another, difficult",
+   "greek": [
+    [
+     "993a30",
+     "τῇ μὲν χαλεπὴ τῇ δὲ"
+    ],
+    [
+     "993a31",
+     "ῥᾳδία"
+    ]
+   ]
+  },
+  {
+   "n": "275",
+   "la": "signum autem",
+   "en": "An indication of this",
+   "greek": [
+    [
+     "993a31",
+     "σημεῖον δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "275",
+   "la": "habere autem totum et partem",
+   "en": "But the fact",
+   "greek": [
+    [
+     "993b6",
+     "τὸ δ’ ὅλον τι ἔχειν καὶ μέρος"
+    ]
+   ]
+  },
+  {
+   "n": "276",
+   "la": "et secundum",
+   "en": "And while each one individually",
+   "greek": [
+    [
+     "993b2",
+     "καὶ καθ’ ἕνα μὲν"
+    ]
+   ]
+  },
+  {
+   "n": "276",
+   "la": "immittere",
+   "en": "contribute",
+   "greek": [
+    [
+     "993b2",
+     "ἐπιβάλλειν"
+    ]
+   ]
+  },
+  {
+   "n": "276",
+   "la": "ex omnibus coarticulatis",
+   "en": "the combined efforts” of all",
+   "greek": [
+    [
+     "993b3",
+     "ἐκ πάντων δὲ συναθροιζομένων"
+    ]
+   ]
+  },
+  {
+   "n": "277",
+   "la": "quare si",
+   "en": "Therefore, if the situation",
+   "greek": [
+    [
+     "993b4",
+     "ὥστ’ εἴπερ"
+    ]
+   ]
+  },
+  {
+   "n": "277",
+   "la": "proverbialiter dicitur",
+   "en": "we speak of in the proverb",
+   "greek": [
+    [
+     "993b4",
+     "παροιμιαζόμενοι"
+    ]
+   ]
+  },
+  {
+   "n": "277",
+   "la": "in foribus, id est in ianuis domorum, quis delinquet?",
+   "en": "Who will miss a door?",
+   "greek": [
+    [
+     "993b5",
+     "τίς ἂν θύρας ἁμάρτοι;"
+    ]
+   ]
+  },
+  {
+   "n": "277",
+   "la": "cognitio veritatis est facilis",
+   "en": "it is easy to know the truth",
+   "greek": [
+    [
+     "993b5",
+     "ταύτῃ μὲν ἂν εἴη ῥᾳδία"
+    ]
+   ]
+  },
+  {
+   "n": "278",
+   "la": "habere autem",
+   "en": "But the fact that we cannot",
+   "greek": [
+    [
+     "993b6",
+     "τὸ δ’ ὅλον τι ἔχειν"
+    ]
+   ]
+  },
+  {
+   "n": "278",
+   "la": "non possumus habere circa veritatem totum et partem",
+   "en": "our inability to grasp the whole truth and a part of it",
+   "greek": [
+    [
+     "993b6",
+     "τὸ δ’ ὅλον τι ἔχειν καὶ μέρος μὴ δύνασθαι"
+    ]
+   ]
+  },
+  {
+   "n": "279",
+   "la": "forsan autem",
+   "en": "However, since the difficulty is twofold",
+   "greek": [
+    [
+     "993b7",
+     "ἴσως δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "281",
+   "la": "non tamen principalis causa difficultatis est ex parte rerum, sed ex parte nostra",
+   "en": "the principal source of the difficulty is not things but our intellect",
+   "greek": [
+    [
+     "993b8",
+     "οὐκ ἐν τοῖς πράγμασιν ἀλλ’ ἐν ἡμῖν τὸ αἴτιον"
+    ],
+    [
+     "993b9",
+     "αὐτῆς"
+    ]
+   ]
+  },
+  {
+   "n": "282",
+   "la": "intellectus animae nostrae",
+   "en": "our soul’s intellectual power",
+   "greek": [
+    [
+     "993b10",
+     "τῆς ἡμετέρας ψυχῆς"
+    ],
+    [
+     "993b11",
+     "ὁ νοῦς"
+    ]
+   ]
+  },
+  {
+   "n": "282",
+   "la": "quae inter omnia sunt maxime manifesta secundum suam naturam",
+   "en": "which are by nature the most knowable of all",
+   "greek": [
+    [
+     "993b11",
+     "τὰ τῇ φύσει φανερώτατα πάντων"
+    ]
+   ]
+  },
+  {
+   "n": "282",
+   "la": "oculi nycticoracum ad lucem diei",
+   "en": "the eyes of owls are to the light of day",
+   "greek": [
+    [
+     "993b9",
+     "τὰ τῶν νυκτερίδων ὄμματα πρὸς τὸ"
+    ],
+    [
+     "993b10",
+     "φέγγος ἔχει τὸ μεθ’ ἡμέραν"
+    ]
+   ]
+  },
+  {
+   "n": "287",
+   "la": "non solum",
+   "en": "Now it is only right",
+   "greek": [
+    [
+     "993b11",
+     "οὐ μόνον δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "288",
+   "la": "iustum est gratiam habere, non solum his",
+   "en": "It is only right that we should be grateful,” not merely to those",
+   "greek": [
+    [
+     "993b11",
+     "οὐ μόνον δὲ"
+    ],
+    [
+     "993b12",
+     "χάριν ἔχειν δίκαιον τούτοις"
+    ]
+   ]
+  },
+  {
+   "n": "288",
+   "la": "quorum opinionibus aliquis communicat",
+   "en": "with whose views we agree",
+   "greek": [
+    [
+     "993b12",
+     "ὧν ἄν τις κοινώσαιτο ταῖς δόξαις"
+    ]
+   ]
+  },
+  {
+   "n": "288",
+   "la": "illis, qui superficialiter locuti sunt",
+   "en": "those who, in the search for truth, have made only superficial statements",
+   "greek": [
+    [
+     "993b13",
+     "τοῖς ἐπιπολαιότερον ἀποφηναμένοις"
+    ]
+   ]
+  },
+  {
+   "n": "288",
+   "la": "aliquid conferunt nobis",
+   "en": "have given us something",
+   "greek": [
+    [
+     "993b14",
+     "συνεβάλοντό τι"
+    ]
+   ]
+  },
+  {
+   "n": "288",
+   "la": "Si enim non fuisset Timotheus",
+   "en": "if there “had been no Timotheus",
+   "greek": [
+    [
+     "993b15",
+     "εἰ μὲν γὰρ Τιμόθεος μὴ ἐγένετο"
+    ]
+   ]
+  },
+  {
+   "n": "288",
+   "la": "Phrynis",
+   "en": "Phrynis",
+   "greek": [
+    [
+     "993b16",
+     "Φρῦνις"
+    ]
+   ]
+  },
+  {
+   "n": "288",
+   "la": "A quibusdam enim praedecessorum nostrorum accepimus aliquas opiniones",
+   "en": "we accept from certain of our predecessors",
+   "greek": [
+    [
+     "993b18",
+     "παρὰ μὲν γὰρ ἐνίων παρειλήφαμέν τινας δόξας"
+    ]
+   ]
+  },
+  {
+   "n": "288",
+   "la": "fuerunt eis causa",
+   "en": "were the source",
+   "greek": [
+    [
+     "993b18",
+     "οἱ δὲ τοῦ"
+    ],
+    [
+     "993b19",
+     "γενέσθαι τούτους αἴτιοι γεγόνασιν"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "274",
+   "la": "in tertio libro",
+   "en": "in Book III",
+   "work": "Meta",
+   "cited": "995a24",
+   "lines": [
+    "995a24",
+    "995a27"
+   ],
+   "en_from": "WE must,",
+   "en_to": "overlooked.",
+   "conf": "high",
+   "why": "He names the book and quotes its first words."
+  },
+  {
+   "n": "278",
+   "la": "in primo physicorum",
+   "en": "in Book I of the Physics",
+   "work": "Phys",
+   "cited": "184a21",
+   "lines": [
+    "184a21",
+    "184a23"
+   ],
+   "en_from": "Now what is to us",
+   "en_to": "by analysis.",
+   "conf": "high",
+   "why": "The confused things are first plain to us (τὰ συγκεχυμένα)."
+  },
+  {
+   "n": "280",
+   "la": "in nono huius",
+   "en": "in Book IX",
+   "work": "Meta",
+   "cited": "1051a29",
+   "lines": [
+    "1051a29",
+    "1051a33"
+   ],
+   "en_from": "Obviously, therefore, the potentially",
+   "en_to": "corresponding potency).",
+   "conf": "high",
+   "why": "What is potential is known by being brought to act."
+  },
+  {
+   "n": "280",
+   "la": "in libro de duabus naturis",
+   "en": "in his book The Two Natures",
+   "work": null,
+   "why": "Boethius, On the Two Natures (Contra Eutychen); not held"
+  },
+  {
+   "n": "281",
+   "la": "in quarto huius",
+   "en": "in Book IV",
+   "work": "Meta",
+   "cited": "1010a7",
+   "lines": [
+    "1010a7",
+    "1010a15"
+   ],
+   "en_from": "And again, because they saw",
+   "en_to": "even once.",
+   "conf": "high",
+   "why": "Those who saw all nature in movement and held that nothing true can be said of it; Cratylus and the Heracliteans."
+  },
+  {
+   "n": "283",
+   "la": "in tertio de anima",
+   "en": "in Book III of The Soul",
+   "work": "DA",
+   "cited": "429b3",
+   "lines": [
+    "429a29",
+    "429b5"
+   ],
+   "en_from": "Observation of the sense-organs",
+   "en_to": "separable from it.",
+   "conf": "high",
+   "why": "Sense is dulled by a strong object, but the mind after a highly intelligible object thinks lesser ones better."
+  },
+  {
+   "n": "286",
+   "la": "in commento",
+   "en": "in his Commentary",
+   "work": null,
+   "why": "Averroes, commentary on Metaphysics II, on this passage; not held"
+  }
+ ],
+ "doubts": [
+  "n. 274: the draft names M1:2.2.1.1.1 «Ease in knowing the truth», as Aquinas does («facilitatem existentem in cognitione veritatis»), but its own parts include the difficulty as well (n. 275 «Secundo quantum ad difficultatem»); the heading is narrower than what stands under it.",
+  "n. 274: the pointer «non solum autem his dicere» does not agree with the Latin Aristotle printed with the lecture, which has «Non solum autem his habere gratiam»; «dicere» looks like a slip.",
+  "993b12: the Latin Aristotle prints «opiniombus», a slip for «opinionibus».",
+  "n. 274: Rowan’s English has the misprints «In th first» and «belogn», and the cross-reference «2876», which should be 287.",
+  "n. 282: Rowan’s «it would follow it we would know» is a slip for «it would follow that we would know».",
+  "n. 282: the Latin has «nycticoracum» and Rowan owls, where the Greek has bats (νυκτερίδων) and Ross bats; n. 286 itself has «vespertilioni» in the report of Averroes.",
+  "n. 287: Rowan has each predecessor «introduces his followers» to a fuller knowledge; in the Latin it is what all have found, gathered into one («simul in unum collectum»), that introduces those who come later.",
+  "n. 288: Rowan’s «they have shown us instances of actual attempts to discover the truth» says something different from the Latin «Praestiterunt enim nobis quoddam exercitium circa inquisitionem veritatis», they gave us a certain exercise in seeking the truth.",
+  "993b11: the passage opens with οὐ μόνον δὲ at the end of this line, but Ross’s first words «It is just that we should be grateful» render χάριν ἔχειν δίκαιον on 993b12; they are left on 993b11 so that the passage opens together in both."
+ ]
+}

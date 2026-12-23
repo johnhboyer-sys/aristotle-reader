@@ -1,0 +1,64 @@
+{"book": 3, "lecture": 14,
+"ross": [
+["1002b12", "In general one might raise", "Ὅλως δ’ ἀπορήσειεν ἄν τις", "high", ""],
+["1002b13", "besides perceptible things and the intermediates", "παρά τε τὰ αἰσθητὰ καὶ τὰ μεταξύ", "medium", "Ross puts δεῖ ζητεῖν (b12) and ἄλλ’ ἄττα after this phrase"],
+["1002b14", "i.e. the Forms which we posit", "τίθεμεν εἴδη", "high", "οἷον ἃ, two words at the end of b13, goes with this line"],
+["1002b15", "while they differ from the things in this world", "τῶν δεῦρο ἄλλῳ μέν τινι διαφέρει", "high", ""],
+["1002b16", "differ not at all in that", "οὐθὲν διαφέρει", "medium", "Ross puts οὐθὲν διαφέρει before τῷ δὲ πόλλ’ ἄττα (b15)"],
+["1002b17", "cannot be limited in number", "ἀριθμῷ ἀφωρισμέναι", "medium", "clause begun on b16 and broken again; ἀρχαὶ falls in the piece before"],
+["1002b18", "are not limited in number, but", "ἀριθμῷ μὲν πάντων οὐκ εἰσὶν αἱ ἀρχαὶ ὡρισμέναι", "medium", "clause begun on b17 and broken again; Ross puts the elements and the language earlier"],
+["1002b19", "but in kind, unless one takes", "εἴδει δέ, ἐὰν μὴ λαμβάνῃ τις", "high", ""],
+["1002b20", "or of this individual articulate", "ἢ τησδὶ τῆς φωνῆς", "high", ""],
+["1002b21", "so is it also in the case", "ὁμοίως δὲ καὶ ἐπὶ τῶν μεταξύ", "high", "ὡρισμέναι is a tail of one word and stays with b20"],
+["1002b22", "for there also the members", "κἀκεῖ τὰ ὁμοειδῆ", "high", "ἄπειρα γὰρ, two words at the end of b21, goes with this line"],
+["1002b23", "others such as some maintain", "ἕτερ’ ἄττα οἷα λέγουσι τὰ εἴδη τινές", "high", "τὰ μαθηματικὰ ends the phrase begun on b22"],
+["1002b24", "there will be no substance", "οὐκ ἔσται μία ἀριθμῷ ἀλλ’ εἴδει οὐσία", "high", ""],
+["1002b25", "of things be determinate in number", "ὄντων ἀριθμῷ ἔσονται ποσαί τινες", "medium", "clause begun on b24 (οὐδ’ αἱ ἀρχαὶ τῶν) and broken again; the break parts the principles from their genitive"],
+["1002b26", "the Forms also must", "καὶ τὰ εἴδη ἀναγκαῖον", "high", "ἀναγκαῖον at the head of the line stays with b25"],
+["1002b27", "Even if those who support", "καὶ γὰρ εἰ μὴ καλῶς διαρθροῦσιν οἱ λέγοντες", "high", ""],
+["1002b28", "still this is what they mean", "γε τοῦθ’ ὃ βούλονται", "high", "ἀλλ’ ἔστι, two words at the end of b27, goes with this line"],
+["1002b29", "just because each of the Forms", "ὅτι τῶν εἰδῶν οὐσία τις ἕκαστόν ἐστι", "high", ""],
+["1002b30", "But if we are to suppose", "ἀλλὰ μὴν εἴ γε θήσομεν", "high", ""],
+["1002b31", "and that the principles are one", "ἓν ἀριθμῷ τὰς ἀρχὰς", "high", ""],
+["1002b32", "(13) Closely connected with this", "σύνεγγυς δὲ τούτων ἐστὶ", "high", "ἀναγκαῖον ἀδύνατα, a tail of two words, stays with b31"]
+],
+"ross_end": "whether the elements exist potentially or",
+"starts": [
+{"line": "1002b12", "gr": "Ὅλως δ’ ἀπορήσειεν ἄν τις", "ids": ["M1:2.2.2.1.2.2.3.2.1.2.3", "M1:2.2.2.1.2.2.3.2.1.2.3.1"], "ross_line": "1002b12", "ross_at": "In general one might raise", "moerbeke": "Omnino vero dubitabit aliquis", "pointer": ["488", "omnino vero dubitabit aliquis"], "conf": "high", "why": "The ibi of n. 488 for the whole part; its first member, the raising of the question (n. 515), begins at the same words, with no prefatory remark before it."},
+{"line": "1002b14", "gr": "εἰ γὰρ διὰ τοῦτο", "ids": ["M1:2.2.2.1.2.2.3.2.1.2.3.2"], "ross_line": "1002b14", "ross_at": "If it is for this reason", "moerbeke": "Nam si ideo quia mathematica", "pointer": ["516", "nam si ideo"], "conf": "high", "why": "His words, the Latin Aristotle and the Greek agree; n. 516 goes on to expound the argument from many of one kind."},
+{"line": "1002b30", "gr": "ἀλλὰ μὴν εἴ γε θήσομεν", "ids": ["M1:2.2.2.1.2.2.3.2.1.2.3.3"], "ross_line": "1002b30", "ross_at": "But if we are to suppose", "moerbeke": "At vero si ponimus species esse", "pointer": ["518", "at vero"], "conf": "high", "why": "The ibi of n. 515 (at vero si ponimus) and the cum dicit of n. 518 meet only here."}
+],
+"paras": [
+{"n": "515", "from": "1002b12", "to": "1002b14", "conf": "high", "why": "Divides the lecture, then expounds the question: why a third kind besides sensibles and mathematicals."},
+{"n": "516", "from": "1002b14", "to": "1002b26", "conf": "high", "why": "The whole argument for the Forms, through the letters and the mathematicals, to its conclusion that there must be Forms."},
+{"n": "517", "from": "1002b27", "to": "1002b29", "conf": "high", "why": "What the Platonists mean though they do not articulate it well; he takes the lines in the reverse order."},
+{"n": "518", "from": "1002b30", "to": "1002b32", "conf": "high", "why": "The argument on the other side, then his own note on where the question is settled and what the truth is."}
+],
+"uncovered": [],
+"marks": [
+{"n": "515", "la": "nam si ideo", "en": "For if it is because", "greek": [["1002b14", "εἰ γὰρ διὰ τοῦτο"]]},
+{"n": "515", "la": "at vero si ponimus", "en": "But if we hold", "greek": [["1002b30", "ἀλλὰ μὴν εἴ γε θήσομεν"]]},
+{"n": "516", "la": "nam si ideo", "en": "For if it is because", "greek": [["1002b14", "εἰ γὰρ διὰ τοῦτο"]]},
+{"n": "516", "la": "a praesentibus", "en": "from the things at hand", "greek": [["1002b15", "τῶν δεῦρο"]]},
+{"n": "516", "la": "in mediis", "en": "of the intermediate entities", "greek": [["1002b21", "ἐπὶ τῶν μεταξύ"]]},
+{"n": "516", "la": "huius determinatae syllabae", "en": "of a particular syllable", "greek": [["1002b19", "τησδὶ τῆς συλλαβῆς"]]},
+{"n": "517", "la": "hoc est quod Platonici volunt", "en": "This is what the Platonists wanted", "greek": [["1002b27", "ἔστι"], ["1002b28", "γε τοῦθ’ ὃ βούλονται"]]},
+{"n": "517", "la": "cui non conveniat aliquid secundum accidens", "en": "to which nothing accidental belongs", "greek": [["1002b29", "οὐθὲν κατὰ συμβεβηκός"]]},
+{"n": "517", "la": "dearticulant", "en": "express themselves", "greek": [["1002b27", "διαρθροῦσιν"]]},
+{"n": "518", "la": "at vero", "en": "But if wehold that", "greek": [["1002b30", "ἀλλὰ μὴν εἴ γε θήσομεν"]]}
+],
+"refs": [
+{"n": "518", "la": "duodecimo", "en": "in Book XII", "work": "Meta", "cited": "1070a27", "lines": ["1070a21", "1070a30"], "en_from": "The moving causes exist as things preceding", "en_to": "cause of health.", "conf": "medium", "why": "Here Book XII argues that forms are not apart from the composite and that there is no need for Ideas; Aquinas expounds these lines at n. 2450, the number Rowan gives, but here he names only the book."},
+{"n": "518", "la": "quartodecimo huius libri", "en": "Book XIV of this work", "work": "Meta", "cited": "1093b27", "lines": ["1093b21", "1093b29"], "en_from": "Again, it is not the ideal numbers", "en_to": "not the first principles.", "conf": "low", "why": "The close of Book XIV denies both the need for Ideas and the separation of mathematicals; he gives only the book, and 1090a2-b13 is also possible."}
+],
+"doubts": [
+"1002b12: the first member (n. 515, movet dubitationem) has no ibi and begins at the same words as the whole part.",
+"1002b13: the Latin Aristotle prints «praeter sensibilia, quae sunt intermedia» where the Greek has «παρά τε τὰ αἰσθητὰ καὶ τὰ μεταξύ»; Aquinas in n. 515 has the sensibles and the intermediates as two kinds, as the Greek does, so «quae» looks like a slip for «et quae».",
+"1002b24: the Latin Aristotle prints «non erit una numero et specie substantia» where the Greek has «ἀλλ’ εἴδει» (but in kind).",
+"n. 516: Rowan has «the substance of a Form would be numerically one» where the Latin has «substantia speciei non esset una secundum numerum»; the negative is lost and the sense reversed.",
+"n. 516: Rowan has «a particular syllable, whether written or spoken» where the Latin has «huius determinatae syllabae vel dictionis aut orationis» (syllable, word, or phrase).",
+"n. 516: Rowan's «one sensible. species» has a stray full stop.",
+"n. 517: «Et hoc est quod Platonici volunt dicere» takes up Aristotle's words at 1002b28 but is not given as a pointer, and the draft has no part there; it is marked, and no start is made for it.",
+"n. 518: Rowan's heading «But if wehold that» is a slip for «we hold».",
+"n. 518: «duodecimo et quartodecimo huius libri» names only the books; the lines given for Book XIV are a judgement."
+]}

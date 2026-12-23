@@ -1,0 +1,688 @@
+{
+ "book": 3,
+ "lecture": 10,
+ "ross": [
+  [
+   "999b21",
+   "e.g. of all men",
+   "οἷον τῶν ἀνθρώπων",
+   "high",
+   ""
+  ],
+  [
+   "999b22",
+   "But are the substances many",
+   "ἀλλὰ πολλὰ καὶ διάφορα",
+   "high",
+   ""
+  ],
+  [
+   "999b23",
+   "At the same time, how does",
+   "ἅμα δὲ καὶ πῶς γίγνεται",
+   "high",
+   ""
+  ],
+  [
+   "999b24",
+   "and how is the concrete thing",
+   "καὶ ἔστι τὸ σύνολον",
+   "high",
+   ""
+  ],
+  [
+   "999b25",
+   "If they are one in kind only",
+   "εἰ μὲν γὰρ εἴδει εἰσὶν ἕν",
+   "medium",
+   "Ross turns the opening round: ‘about the first principles’ (b24) closes a sentence whose verb is on b25; the sentence is kept whole on b24, where it opens"
+  ],
+  [
+   "999b26",
+   "nothing will be numerically one",
+   "ἔσται ἀριθμῷ ἕν",
+   "high",
+   ""
+  ],
+  [
+   "999b27",
+   "if there is not to be something",
+   "εἰ μή τι ἔσται ἓν",
+   "high",
+   ""
+  ],
+  [
+   "999b28",
+   "But if there is a common element",
+   "εἰ ἀριθμῷ ἓν",
+   "high",
+   ""
+  ],
+  [
+   "999b29",
+   "as in the case of perceptible things",
+   "ἐπὶ τῶν αἰσθητῶν",
+   "medium",
+   "‘as’ is the last word of b28; the phrase is kept whole"
+  ],
+  [
+   "999b30",
+   "is the same in kind whenever",
+   "τῷ εἴδει τῆς αὐτῆς οὔσης",
+   "medium",
+   "the clause opens on b29 and is broken again at its predicate"
+  ],
+  [
+   "999b31",
+   "for these also, like the syllable",
+   "γὰρ αὗται ὑπάρχουσιν",
+   "medium",
+   "‘only in kind’ before it is Ross’s addition and could go with either line"
+  ],
+  [
+   "999b32",
+   "but the principles of things",
+   "αἱ τῶν ὄντων ἀρχαὶ",
+   "high",
+   ""
+  ],
+  [
+   "999b33",
+   "besides the elements (for there",
+   "στοιχεῖα οὐθὲν ἕτερον",
+   "medium",
+   "παρὰ τὰ closes b32, and ‘nothing else’, which Ross puts first, is on b33"
+  ],
+  [
+   "999b34",
+   "for this is just what we mean",
+   "οὕτω γὰρ λέγομεν",
+   "medium",
+   "‘there is no difference of meaning’ (λέγειν διαφέρει οὐθέν) is on this line, but Ross puts it before ‘numerically one’ and ‘individual’ (b33)"
+  ],
+  [
+   "1000a1",
+   "the numerically one, and by the universal",
+   "τὸ ἀριθμῷ ἕν, καθόλου δὲ",
+   "high",
+   ""
+  ],
+  [
+   "1000a2",
+   "the elements of articulate sound",
+   "τῆς φωνῆς",
+   "medium",
+   "the clause opens on a1 with four words, the last the article of στοιχεῖα; broken at the subject"
+  ],
+  [
+   "1000a3",
+   "all the language in the world",
+   "τὰ πάντα γράμματα",
+   "low",
+   "‘would be’ (ἀναγκαῖον ἦν ἂν τοσαῦτα) is on a2, but Ross is free and puts the subject, which is on a3, first"
+  ],
+  [
+   "1000a4",
+   "since there could not be two",
+   "ὄντων γε δύο",
+   "high",
+   ""
+  ]
+ ],
+ "ross_end": "(10) One difficulty",
+ "starts": [
+  {
+   "line": "999b20",
+   "gr": "πρὸς δὲ τούτοις πότερον",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2",
+    "M1:2.2.2.1.2.2.3.2.1",
+    "M1:2.2.2.1.2.2.3.2.1.1",
+    "M1:2.2.2.1.2.2.3.2.1.1.1",
+    "M1:2.2.2.1.2.2.3.2.1.1.1.1"
+   ],
+   "ross_line": "999b20",
+   "ross_at": "Besides this, will the substance",
+   "moerbeke": "Adhuc autem utrum substantia una est omnium",
+   "pointer": [
+    "423",
+    "adhuc autem utrum substantia"
+   ],
+   "conf": "high",
+   "why": "the ibi of n. 423; the parts with no ibi of their own are first members and open with the question itself, which n. 456 states last"
+  },
+  {
+   "line": "999b21",
+   "gr": "ἀλλ’ ἄτοπον",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.1.1.1.2",
+    "M1:2.2.2.1.2.2.3.2.1.1.1.2.a1"
+   ],
+   "ross_line": "999b21",
+   "ross_at": "This is paradoxical",
+   "moerbeke": "Sed impossibile est",
+   "pointer": [
+    "457",
+    "sed impossibile"
+   ],
+   "conf": "high",
+   "why": "the ibi, the Latin, and the argument of n. 457 agree; the first argument opens with the objection, no separate preface"
+  },
+  {
+   "line": "999b23",
+   "gr": "ἅμα δὲ καὶ πῶς",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.1.1.1.2.a2"
+   ],
+   "ross_line": "999b23",
+   "ross_at": "At the same time, how does",
+   "moerbeke": "Simul autem et quomodo",
+   "pointer": [
+    "458",
+    "simul autem"
+   ],
+   "conf": "high",
+   "why": "the pointer and the argument about matter agree"
+  },
+  {
+   "line": "999b24",
+   "gr": "ἔτι δὲ περὶ τῶν ἀρχῶν",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.1.1.2",
+    "M1:2.2.2.1.2.2.3.2.1.1.2.1"
+   ],
+   "ross_line": "999b24",
+   "ross_at": "(9) Again, one might ask",
+   "moerbeke": "Amplius autem et de principiis",
+   "pointer": [
+    "460",
+    "amplius autem"
+   ],
+   "conf": "high",
+   "why": "the pointer; Aristotle’s prefatory remark that the same doubt touches the principles goes under the heading of the three arguments, for n. 460 says that Aristotle ‘ponit tres rationes et praemittit dubitationem’"
+  },
+  {
+   "line": "999b25",
+   "gr": "εἰ μὲν γὰρ εἴδει",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.1.1.2.1.a1"
+   ],
+   "ross_line": "999b25",
+   "ross_at": "If they are one in kind only",
+   "moerbeke": "Nam si specie sunt unum",
+   "conf": "high",
+   "why": "the first argument proper, after the prefatory remark: if the principles are one only in species, nothing will be one in number (n. 461)"
+  },
+  {
+   "line": "999b26",
+   "gr": "οὐδ’ αὐτὸ τὸ ἓν",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.1.1.2.1.a2"
+   ],
+   "ross_line": "999b26",
+   "ross_at": "not even unity-itself",
+   "moerbeke": "Nec unum iterum unum ipsum et ens",
+   "conf": "high",
+   "why": "n. 462 argues about ‘ipsum unum vel ipsum ens’, which are the words here"
+  },
+  {
+   "line": "999b26",
+   "gr": "καὶ τὸ ἐπίστασθαι",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.1.1.2.1.a3"
+   ],
+   "ross_line": "999b26",
+   "ross_at": "and how will knowing exist",
+   "moerbeke": "Et scire quomodo erit",
+   "conf": "high",
+   "why": "n. 463 argues from knowledge, which needs one thing in many"
+  },
+  {
+   "line": "999b27",
+   "gr": "ἀλλὰ μὴν",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.1.1.2.2"
+   ],
+   "ross_line": "999b28",
+   "ross_at": "But if there is a common element",
+   "moerbeke": "At vero si numero unum",
+   "pointer": [
+    "464",
+    "at vero si"
+   ],
+   "conf": "high",
+   "why": "the pointer and the argument to the contrary agree; Ross’s ‘But if’ falls in the row of b28"
+  }
+ ],
+ "paras": [
+  {
+   "n": "456",
+   "from": "999b20",
+   "to": "999b21",
+   "conf": "high",
+   "why": "divides the text, then states the first question in its last sentence, with ‘puta hominum’"
+  },
+  {
+   "n": "457",
+   "from": "999b21",
+   "to": "999b23",
+   "conf": "high",
+   "why": "the first argument, down to ‘quod est irrationabile’ (ἄλογον)"
+  },
+  {
+   "n": "458",
+   "from": "999b23",
+   "to": "999b24",
+   "conf": "high",
+   "why": "the second argument, about matter and the composite"
+  },
+  {
+   "n": "459",
+   "from": "999b23",
+   "to": "999b24",
+   "conf": "medium",
+   "why": "a note of his own on why no contrary argument follows and where the question is settled; it bears on the whole question, 999b20–24, and is put beside the end of it"
+  },
+  {
+   "n": "460",
+   "from": "999b24",
+   "to": "999b25",
+   "conf": "high",
+   "why": "the question about the principles in general, before the arguments"
+  },
+  {
+   "n": "461",
+   "from": "999b25",
+   "to": "999b26",
+   "conf": "high",
+   "why": "the first argument: nothing will be one in number"
+  },
+  {
+   "n": "462",
+   "from": "999b26",
+   "to": "999b26",
+   "conf": "high",
+   "why": "the second argument: unity itself and being itself"
+  },
+  {
+   "n": "463",
+   "from": "999b26",
+   "to": "999b27",
+   "conf": "high",
+   "why": "the third argument: knowledge"
+  },
+  {
+   "n": "464",
+   "from": "999b27",
+   "to": "1000a4",
+   "conf": "high",
+   "why": "the argument to the contrary, to the end of the lecture"
+  },
+  {
+   "n": "465",
+   "from": "999b27",
+   "to": "1000a4",
+   "conf": "medium",
+   "why": "a note of his own that solves the question; it answers the three arguments of 999b25–27 as well, but follows the argument to the contrary and is put with it"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "456",
+   "la": "his autem affine est quaerere",
+   "en": "And connected with these problems",
+   "greek": [
+    [
+     "1002b32",
+     "σύνεγγυς δὲ τούτων ἐστὶ τὸ"
+    ],
+    [
+     "1002b33",
+     "διαπορῆσαι"
+    ]
+   ]
+  },
+  {
+   "n": "456",
+   "la": "et utrum universalia sint",
+   "en": "And there is also the problem",
+   "greek": [
+    [
+     "1003a6",
+     "καὶ"
+    ],
+    [
+     "1003a7",
+     "πότερον καθόλου εἰσὶν"
+    ]
+   ]
+  },
+  {
+   "n": "456",
+   "la": "omnium autem",
+   "en": "But the most difficult",
+   "greek": [
+    [
+     "1001a4",
+     "Πάντων δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "456",
+   "la": "amplius autem",
+   "en": "And again one might",
+   "greek": [
+    [
+     "999b24",
+     "ἔτι δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "456",
+   "la": "non minor autem",
+   "en": "Again there is the problem",
+   "greek": [
+    [
+     "1000a5",
+     "Οὐθενὸς δ’ ἐλάττων"
+    ]
+   ]
+  },
+  {
+   "n": "456",
+   "la": "sed impossibile est",
+   "en": "But this is absurd",
+   "greek": [
+    [
+     "999b21",
+     "ἀλλ’ ἄτοπον"
+    ]
+   ]
+  },
+  {
+   "n": "456",
+   "la": "utrum sit una substantia",
+   "en": "have a single substance",
+   "greek": [
+    [
+     "999b20",
+     "πότερον ἡ οὐσία μία πάντων ἔσται"
+    ]
+   ]
+  },
+  {
+   "n": "456",
+   "la": "puta hominum",
+   "en": "for example, all men",
+   "greek": [
+    [
+     "999b21",
+     "οἷον τῶν ἀνθρώπων"
+    ]
+   ]
+  },
+  {
+   "n": "457",
+   "la": "sed impossibile",
+   "en": "But this is absurd",
+   "greek": [
+    [
+     "999b21",
+     "ἀλλ’ ἄτοπον"
+    ]
+   ]
+  },
+  {
+   "n": "457",
+   "la": "multa et differentia",
+   "en": "many and different",
+   "greek": [
+    [
+     "999b22",
+     "πολλὰ καὶ διάφορα"
+    ]
+   ]
+  },
+  {
+   "n": "457",
+   "la": "quod est irrationabile",
+   "en": "this is unreasonable",
+   "greek": [
+    [
+     "999b22",
+     "καὶ τοῦτο"
+    ],
+    [
+     "999b23",
+     "ἄλογον"
+    ]
+   ]
+  },
+  {
+   "n": "458",
+   "la": "simul autem",
+   "en": "And at the same time",
+   "greek": [
+    [
+     "999b23",
+     "ἅμα δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "458",
+   "la": "singulum horum singularium sit materia",
+   "en": "each of these singular things is a matter",
+   "greek": [
+    [
+     "999b23",
+     "ἡ ὕλη τούτων ἕκαστον"
+    ]
+   ]
+  },
+  {
+   "n": "458",
+   "la": "simul totum habens haec duo",
+   "en": "a concrete whole having two parts",
+   "greek": [
+    [
+     "999b24",
+     "τὸ σύνολον ἄμφω ταῦτα"
+    ]
+   ]
+  },
+  {
+   "n": "460",
+   "la": "amplius autem",
+   "en": "And again one might",
+   "greek": [
+    [
+     "999b24",
+     "ἔτι δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "460",
+   "la": "at vero",
+   "en": "But, on the other hand",
+   "greek": [
+    [
+     "999b27",
+     "ἀλλὰ μὴν"
+    ]
+   ]
+  },
+  {
+   "n": "461",
+   "la": "nihil erit in principiatis unum numero",
+   "en": "will not be one numerically",
+   "greek": [
+    [
+     "999b25",
+     "οὐθὲν"
+    ],
+    [
+     "999b26",
+     "ἔσται ἀριθμῷ ἕν"
+    ]
+   ]
+  },
+  {
+   "n": "462",
+   "la": "ipsum unum vel ipsum ens",
+   "en": "unity itself or being itself",
+   "greek": [
+    [
+     "999b26",
+     "αὐτὸ τὸ ἓν καὶ τὸ ὄν"
+    ]
+   ],
+   "nth": 2,
+   "nth_en": 2
+  },
+  {
+   "n": "463",
+   "la": "unum invenitur in multis",
+   "en": "there is found to be a one-in-many",
+   "greek": [
+    [
+     "999b27",
+     "τι ἔσται ἓν ἐπὶ πάντων"
+    ]
+   ]
+  },
+  {
+   "n": "464",
+   "la": "at vero si",
+   "en": "But, on the other hand",
+   "greek": [
+    [
+     "999b27",
+     "ἀλλὰ μὴν"
+    ],
+    [
+     "999b28",
+     "εἰ"
+    ]
+   ]
+  },
+  {
+   "n": "464",
+   "la": "Si principia sunt unum numero",
+   "en": "If principles are numerically one",
+   "greek": [
+    [
+     "999b28",
+     "εἰ ἀριθμῷ ἓν"
+    ]
+   ]
+  },
+  {
+   "n": "464",
+   "la": "omnium entium principia sunt unum numero",
+   "en": "the principles of all beings are the same numerically",
+   "greek": [
+    [
+     "999b32",
+     "αἱ τῶν ὄντων ἀρχαὶ ἀριθμῷ ἕν εἰσιν"
+    ]
+   ]
+  },
+  {
+   "n": "464",
+   "la": "nihil sit in rebus praeter elementa",
+   "en": "nothing exists in the world except the elements",
+   "greek": [
+    [
+     "999b32",
+     "οὐκ ἔσται παρὰ τὰ"
+    ],
+    [
+     "999b33",
+     "στοιχεῖα οὐθὲν ἕτερον"
+    ]
+   ]
+  },
+  {
+   "n": "464",
+   "la": "appellamus singulare quod est unum numero",
+   "en": "what is numerically one we call singular",
+   "greek": [
+    [
+     "999b34",
+     "λέγομεν τὸ καθ’ ἕκαστον"
+    ],
+    [
+     "1000a1",
+     "τὸ ἀριθμῷ ἕν"
+    ]
+   ]
+  },
+  {
+   "n": "464",
+   "la": "universale quod est in multis",
+   "en": "universal what is in many",
+   "greek": [
+    [
+     "1000a1",
+     "καθόλου δὲ τὸ ἐπὶ τούτων"
+    ]
+   ]
+  },
+  {
+   "n": "464",
+   "la": "duo aut plura",
+   "en": "two of them or more than two",
+   "greek": [
+    [
+     "1000a4",
+     "δύο τῶν αὐτῶν μηδὲ πλειόνων"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "459",
+   "la": "in septimo huius",
+   "en": "in Book VII",
+   "work": "Meta",
+   "cited": "1031b19",
+   "lines": [
+    "1031b18",
+    "1031b28"
+   ],
+   "en_from": "Each thing itself, then",
+   "en_to": "the attribute white.)",
+   "conf": "high",
+   "why": "VII 6: a thing and its essence are the same, and not so for what is said by accident; Rowan’s own number points to the start of that chapter (n. 1356)"
+  },
+  {
+   "n": "465",
+   "la": "in duodecimo",
+   "en": "in Book XII",
+   "work": "Meta",
+   "cited": "1070b17",
+   "lines": [
+    "1070b16",
+    "1070b21"
+   ],
+   "en_from": "These things then have the same elements",
+   "en_to": "light, darkness, and air.",
+   "conf": "high",
+   "why": "XII 4: the principles of all things are the same only by analogy: form, privation, and matter; Rowan’s own number (2464) points to this passage"
+  }
+ ],
+ "doubts": [
+  "n. 457: Aquinas’s Latin runs ‘Non enim unum omnia quorum substantia una, sed multa et differentia’ together, so he has one argument (things of one substance would be many, which is absurd); the Greek and Ross have two horns (one substance makes them one; or else the substances are many and different, which is also unreasonable).",
+  "n. 459: Rowan’s first sentence says that the arguments given above about universals ‘are applicable in the inquiry which follows it against the arguments just given’; the Latin says that the arguments brought in the next question against the foregoing ones are also those set out above on the separateness of universals.",
+  "n. 462: Rowan has ‘neither unity itself or being itself’, for ‘nor’.",
+  "n. 463: Rowan has ‘no science of beings’ where the Latin has ‘de rebus’, which he renders ‘of things’ at the head of the paragraph.",
+  "n. 464: Rowan’s ‘Thus a could not be found in these two different syllables ba or da’ names the letter; the Latin ‘non posset seorsum inveniri in syllaba ista ba, vel da’ has no subject, and a letter ‘a’ has probably dropped out.",
+  "n. 464: Rowan’s text has the misprint ‘fd1low’ for ‘follow’; n. 456 has ‘46o’ for ‘460’."
+ ]
+}

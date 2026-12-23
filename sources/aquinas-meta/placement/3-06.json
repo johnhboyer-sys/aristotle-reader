@@ -1,0 +1,617 @@
+{
+ "book": 3,
+ "lecture": 6,
+ "ross": [
+  [
+   "997a16",
+   "fall under one science",
+   "μία πασῶν ἐστὶν",
+   "high",
+   ""
+  ],
+  [
+   "997a17",
+   "to what sort of substance",
+   "ποίας οὐσίας",
+   "high",
+   "μία, one word, stays with the line before"
+  ],
+  [
+   "997a18",
+   "it is not reasonable",
+   "οὐκ εὔλογον",
+   "medium",
+   "Ross puts 'one science should deal with all' (μίαν πασῶν) after the verb; only 'On the other hand' is left for τὸ δὲ μίαν"
+  ],
+  [
+   "997a19",
+   "For every demonstrative science",
+   "εἴπερ πᾶσα ἀποδεικτικὴ",
+   "medium",
+   "εἴη τῶν συμβεβηκότων cannot be parted from the English of the line before"
+  ],
+  [
+   "997a20",
+   "investigates with regard to some subject",
+   "τι ὑποκείμενον θεωρεῖ",
+   "high",
+   "περί, one word, goes with this line"
+  ],
+  [
+   "997a21",
+   "starting from the common beliefs",
+   "κοινῶν δοξῶν",
+   "high",
+   "ἐκ τῶν, two words, goes with this line"
+  ],
+  [
+   "997a22",
+   "starting from one set of beliefs",
+   "ἐκ τῶν αὐτῶν δοξῶν",
+   "medium",
+   "Ross puts 'to investigate' (θεωρῆσαι) first and 'one science' (τῆς αὐτῆς) last"
+  ],
+  [
+   "997a23",
+   "For the subject belongs to one science",
+   "τε γὰρ ὃ μιᾶς",
+   "high",
+   "περί, one word, goes with this line"
+  ],
+  [
+   "997a24",
+   "so that the attributes do so too",
+   "ὥστε καὶ τὰ συμβεβηκότα",
+   "high",
+   ""
+  ],
+  [
+   "997a25",
+   "or by one compounded",
+   "ἐκ τούτων μία",
+   "high",
+   "εἴτ’, one word, goes with this line"
+  ],
+  [
+   "997a26",
+   "or also with their attributes",
+   "ἢ καὶ περὶ τὰ συμβεβηκότα ταύταις",
+   "medium",
+   "Ross puts ἡ θεωρία ἐστὶν earlier, in the line before"
+  ],
+  [
+   "997a27",
+   "I mean for instance",
+   "δ’ οἷον",
+   "high",
+   "λέγω, one word, goes with this line"
+  ],
+  [
+   "997a28",
+   "is it the business of the same science",
+   "πότερον τῆς αὐτῆς",
+   "high",
+   ""
+  ],
+  [
+   "997a29",
+   "and to know the attributes of each",
+   "τὰ συμβεβηκότα περὶ ἕκαστον γένος",
+   "high",
+   "καὶ, one word, goes with this line"
+  ],
+  [
+   "997a30",
+   "or of a different science",
+   "ἢ ἄλλης",
+   "medium",
+   "δεικνύουσιν, one word, stays with the line before; ἢ ἄλλης is short but a phrase of its own"
+  ],
+  [
+   "997a31",
+   "the science of substance also",
+   "καὶ ἡ τῆς οὐσίας",
+   "high",
+   "ἀποδεικτική, one word, goes with this line"
+  ],
+  [
+   "997a32",
+   "that there is no demonstration",
+   "ἀπόδειξις εἶναι",
+   "medium",
+   "the clause opens on the line before; Ross puts τοῦ τί ἐστιν last"
+  ],
+  [
+   "997a33",
+   "the attributes of substance?",
+   "τὴν οὐσίαν τὰ συμβεβηκότα",
+   "medium",
+   "περὶ goes with this line; the break falls between verb and object"
+  ]
+ ],
+ "ross_end": "(4) Further, must we say",
+ "starts": [
+  {
+   "line": "997a15",
+   "gr": "ὅλως τε τῶν οὐσιῶν",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.3",
+    "M1:2.2.2.1.2.2.1.3.1",
+    "M1:2.2.2.1.2.2.1.3.1.1"
+   ],
+   "ross_line": "997a15",
+   "ross_at": "(3) In general",
+   "moerbeke": "Totaliterque substantiarum utrum una",
+   "pointer": [
+    "369",
+    "totaliter quae substantiarum utrum una est"
+   ],
+   "conf": "high",
+   "why": "the ibi of n. 369; no prefatory remark, so the first question and its raising begin at the same words"
+  },
+  {
+   "line": "997a16",
+   "gr": "εἰ μὲν οὖν μὴ",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.3.1.2"
+   ],
+   "ross_line": "997a16",
+   "ross_at": "If the latter",
+   "moerbeke": "Siquidem ergo non una",
+   "pointer": [
+    "394",
+    "siquidem ergo"
+   ],
+   "conf": "high",
+   "why": "n. 394 expounds the difficulty of naming the substance if there is not one science"
+  },
+  {
+   "line": "997a17",
+   "gr": "τὸ δὲ μίαν",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.3.1.3"
+   ],
+   "ross_line": "997a17",
+   "ross_at": "On the other hand",
+   "moerbeke": "Unam vero omnium non est rationabile",
+   "pointer": [
+    "395",
+    "unam vero"
+   ],
+   "conf": "high",
+   "why": "n. 395 goes on with 'non est rationabile'"
+  },
+  {
+   "line": "997a25",
+   "gr": "ἔτι δὲ πότερον περὶ τὰς οὐσίας",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.3.2",
+    "M1:2.2.2.1.2.2.1.3.2.1"
+   ],
+   "ross_line": "997a25",
+   "ross_at": "(5) Further",
+   "moerbeke": "Amplius autem utrum circa substantiam solum",
+   "pointer": [
+    "399",
+    "amplius autem"
+   ],
+   "conf": "medium",
+   "why": "n. 399 comes to it here and expounds these lines; but the ibi of n. 393 adds 'sensibiles substantiae', the words of 997a34, in the next lecture"
+  },
+  {
+   "line": "997a30",
+   "gr": "εἰ μὲν γὰρ τῆς αὐτῆς",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.3.2.2"
+   ],
+   "ross_line": "997a30",
+   "ross_at": "If of the same",
+   "moerbeke": "Nam si eiusdem demonstrativa",
+   "pointer": [
+    "400",
+    "nam si"
+   ],
+   "conf": "high",
+   "why": "n. 400 expounds the consequence that substance would be demonstrated"
+  },
+  {
+   "line": "997a32",
+   "gr": "εἰ δ’ ἑτέρας",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.3.2.3"
+   ],
+   "ross_line": "997a32",
+   "ross_at": "And if of another",
+   "moerbeke": "Si vero diversae",
+   "pointer": [
+    "401",
+    "si vero"
+   ],
+   "conf": "high",
+   "why": "n. 401: 'si diversae scientiae considerant'"
+  }
+ ],
+ "paras": [
+  {
+   "n": "393",
+   "from": "997a15",
+   "to": "997a16",
+   "conf": "high",
+   "why": "divides the text, then states the first question"
+  },
+  {
+   "n": "394",
+   "from": "997a16",
+   "to": "997a17",
+   "conf": "high",
+   "why": "the argument for one science"
+  },
+  {
+   "n": "395",
+   "from": "997a17",
+   "to": "997a22",
+   "conf": "high",
+   "why": "from 'unam vero' to 'ex eisdem opinionibus' (his 'ex eisdem principiis')"
+  },
+  {
+   "n": "396",
+   "from": "997a22",
+   "to": "997a23",
+   "conf": "high",
+   "why": "explains 'circa ipsum quia, unius; et ex quibus, unius, sive eiusdem, sive alterius', with his own examples"
+  },
+  {
+   "n": "397",
+   "from": "997a24",
+   "to": "997a25",
+   "conf": "medium",
+   "why": "the conclusion about the accidents; he also resumes the same genus and principles of 997a21-22 and draws the conclusion of the whole argument"
+  },
+  {
+   "n": "398",
+   "from": "997a15",
+   "to": "997a25",
+   "conf": "medium",
+   "why": "a note of his own, which answers from Book IV the whole question just argued; 997a24-25 alone was possible",
+   "back": true
+  },
+  {
+   "n": "399",
+   "from": "997a25",
+   "to": "997a30",
+   "conf": "high",
+   "why": "the second question and its example"
+  },
+  {
+   "n": "400",
+   "from": "997a30",
+   "to": "997a32",
+   "conf": "high",
+   "why": "the argument against one science for both"
+  },
+  {
+   "n": "401",
+   "from": "997a32",
+   "to": "997a33",
+   "conf": "high",
+   "why": "the argument on the other side; the last clause, on the difficulty, he covers only with 'non erit assignare'"
+  },
+  {
+   "n": "402",
+   "from": "997a25",
+   "to": "997a33",
+   "conf": "medium",
+   "why": "a note of his own, which answers from Books IV and IX the whole second question; 997a32-33 alone was possible",
+   "back": true
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "393",
+   "la": "amplius autem utrum",
+   "en": "Furthermore, there is",
+   "greek": [
+    [
+     "997a25",
+     "ἔτι δὲ πότερον"
+    ]
+   ]
+  },
+  {
+   "n": "393",
+   "la": "utrum omnium substantiarum sit una scientia, aut plures scientiae",
+   "en": "whether there is one science that considers all substances, or whether there are many sciences",
+   "greek": [
+    [
+     "997a15",
+     "τῶν οὐσιῶν πότερον"
+    ],
+    [
+     "997a16",
+     "μία πασῶν ἐστὶν ἢ πλείους ἐπιστῆμαι"
+    ]
+   ]
+  },
+  {
+   "n": "394",
+   "la": "siquidem ergo",
+   "en": "If there is not",
+   "greek": [
+    [
+     "997a16",
+     "εἰ μὲν οὖν μὴ"
+    ]
+   ]
+  },
+  {
+   "n": "394",
+   "la": "cuius substantiae sit considerativa haec scientia",
+   "en": "the substance which this science considers",
+   "greek": [
+    [
+     "997a17",
+     "ποίας οὐσίας θετέον τὴν ἐπιστήμην ταύτην"
+    ]
+   ]
+  },
+  {
+   "n": "395",
+   "la": "unam vero",
+   "en": "but it is unreasonable",
+   "greek": [
+    [
+     "997a17",
+     "τὸ δὲ μίαν"
+    ],
+    [
+     "997a18",
+     "πασῶν οὐκ εὔλογον"
+    ]
+   ]
+  },
+  {
+   "n": "395",
+   "la": "esset una scientia demonstrativa de omnibus per se accidentibus",
+   "en": "there would be one demonstrative science of all essential accidents",
+   "greek": [
+    [
+     "997a18",
+     "ἂν ἀποδεικτικὴ μία περὶ πάντων"
+    ],
+    [
+     "997a19",
+     "εἴη τῶν συμβεβηκότων"
+    ]
+   ]
+  },
+  {
+   "n": "395",
+   "la": "speculatur per se accidentia circa aliquod subiectum",
+   "en": "speculates about the essential accidents of some particular subject",
+   "greek": [
+    [
+     "997a19",
+     "περί"
+    ],
+    [
+     "997a20",
+     "τι ὑποκείμενον θεωρεῖ τὰ καθ’ αὑτὰ συμβεβηκότα"
+    ]
+   ]
+  },
+  {
+   "n": "395",
+   "la": "ex aliquibus conceptionibus communibus",
+   "en": "from certain common conceptions",
+   "greek": [
+    [
+     "997a20",
+     "ἐκ τῶν"
+    ],
+    [
+     "997a21",
+     "κοινῶν δοξῶν"
+    ]
+   ]
+  },
+  {
+   "n": "395",
+   "la": "ex eisdem principiis",
+   "en": "from the same principles",
+   "greek": [
+    [
+     "997a22",
+     "ἐκ τῶν αὐτῶν δοξῶν"
+    ]
+   ]
+  },
+  {
+   "n": "396",
+   "la": "quandoque quidem ad eamdem, quandoque vero ad aliam",
+   "en": "sometimes to the same science and sometimes to a different one",
+   "greek": [
+    [
+     "997a23",
+     "εἴτε τῆς αὐτῆς εἴτε ἄλλης"
+    ]
+   ]
+  },
+  {
+   "n": "399",
+   "la": "amplius autem",
+   "en": "Further, there is the problem",
+   "greek": [
+    [
+     "997a25",
+     "ἔτι δὲ πότερον"
+    ]
+   ]
+  },
+  {
+   "n": "399",
+   "la": "solum circa substantiam, aut etiam circa ea quae accidunt substantiis",
+   "en": "with substance alone or also with the attributes that are accidents of substances",
+   "greek": [
+    [
+     "997a25",
+     "περὶ τὰς οὐσίας μόνον"
+    ],
+    [
+     "997a26",
+     "ἢ καὶ περὶ τὰ συμβεβηκότα ταύταις"
+    ]
+   ]
+  },
+  {
+   "n": "399",
+   "la": "lineae, superficies et solida sint quaedam substantiae",
+   "en": "lines, surfaces and solids are substances of some sort",
+   "greek": [
+    [
+     "997a27",
+     "τὸ στερεὸν οὐσία τίς ἐστι καὶ γραμμαὶ καὶ ἐπίπεδα"
+    ]
+   ]
+  },
+  {
+   "n": "399",
+   "la": "quae demonstrantur in scientiis mathematicis",
+   "en": "which are demonstrated in the mathematical sciences",
+   "greek": [
+    [
+     "997a29",
+     "περὶ ὧν αἱ μαθηματικαὶ"
+    ],
+    [
+     "997a30",
+     "δεικνύουσιν"
+    ]
+   ]
+  },
+  {
+   "n": "400",
+   "la": "nam si",
+   "en": "For if it is the concern",
+   "greek": [
+    [
+     "997a30",
+     "εἰ μὲν γὰρ τῆς αὐτῆς"
+    ]
+   ]
+  },
+  {
+   "n": "400",
+   "la": "quod quid est, non demonstretur",
+   "en": "the quiddity’ is indemonstrable",
+   "greek": [
+    [
+     "997a31",
+     "οὐ δοκεῖ δὲ τοῦ τί"
+    ],
+    [
+     "997a32",
+     "ἐστιν ἀπόδειξις εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "401",
+   "la": "si vero",
+   "en": "But if it is the concern",
+   "greek": [
+    [
+     "997a32",
+     "εἰ δ’ ἑτέρας"
+    ]
+   ]
+  },
+  {
+   "n": "401",
+   "la": "quae scientia speculetur accidentia circa substantiam",
+   "en": "which science it is that speculates about the accidents of substance",
+   "greek": [
+    [
+     "997a32",
+     "τίς ἔσται ἡ θεωροῦσα περὶ"
+    ],
+    [
+     "997a33",
+     "τὴν οὐσίαν τὰ συμβεβηκότα"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "398",
+   "la": "in quarto huius",
+   "en": "in Book IV (546) of this work",
+   "work": "Meta",
+   "cited": "1003b16",
+   "lines": [
+    "1003b16",
+    "1003b19"
+   ],
+   "en_from": "But everywhere science",
+   "en_to": "the principles and the causes.",
+   "conf": "high",
+   "why": "the philosopher, who considers being as being, considers substances first; Rowan's 546 comments on these lines"
+  },
+  {
+   "n": "398",
+   "la": "infra in sexto",
+   "en": "below in Book VI (1170)",
+   "work": "Meta",
+   "cited": "1026a27",
+   "lines": [
+    "1026a27",
+    "1026a31"
+   ],
+   "en_from": "We answer that if",
+   "en_to": "because it is first.",
+   "conf": "high",
+   "why": "natural science would be first if there were no substance besides natural ones"
+  },
+  {
+   "n": "402",
+   "la": "in quarto huius",
+   "en": "in Book IV (570) of this work",
+   "work": "Meta",
+   "cited": "1005a13",
+   "lines": [
+    "1005a13",
+    "1005a18"
+   ],
+   "en_from": "Obviously then it is",
+   "en_to": "the others of this sort.",
+   "conf": "medium",
+   "why": "the conclusion says just this, of being, substances and attributes; Rowan's 570 opens the argument at 1004a34, and 1004b5-8 was also possible"
+  },
+  {
+   "n": "402",
+   "la": "in fine noni huius",
+   "en": "at the end of Book IX (1895) of this work",
+   "work": "Meta",
+   "cited": "1051b25",
+   "lines": [
+    "1051b17",
+    "1051b33"
+   ],
+   "en_from": "But with regard to incomposites",
+   "en_to": "such a nature or not.",
+   "conf": "medium",
+   "why": "the end of Book IX sets grasping what a thing is apart from affirming one thing of another; it does not speak of demonstrating accidents in so many words"
+  }
+ ],
+ "doubts": [
+  "n. 393: «Secunda incipit ibi, amplius autem utrum sensibiles substantiae» quotes the words of 997a34 («Amplius autem utrum sensibiles substantiae solae»), which open the next lecture, and Rowan sends the reader there (403). But n. 399 comes to the second question at 997a25 («Amplius autem utrum circa substantiam solum»), and n. 403 begins a new part at 997a34. «sensibiles substantiae» looks like a slip; the draft's second part is placed at 997a25.",
+  "n. 393, Rowan: the opening is garbled («Having debated the questions the third question, which pertains to which pertain to the scope …»), and the «duas quaestiones» of the Latin's first sentence, the two questions already debated, is lost.",
+  "n. 396: «demonstrare principia … pertinet ad unam scientiam, quandoque quidem ad eamdem, quandoque vero ad aliam»: «unam» does not fit what follows, and may be a slip.",
+  "n. 396 and 997a22-23: the Latin Aristotle has «circa ipsum quia, unius» where the Greek has «περί τε γὰρ ὃ μιᾶς», the subject about which; Aquinas's «demonstrare quia ita est» follows the Latin, so he expounds something other than the Greek says.",
+  "n. 397, Rowan: «as if one science considered the subject and another its accidents» says something different from the Latin, «quasi una scientia consideret subiectum, et eadem accidentia», the same science the accidents.",
+  "n. 398, Rowan: «the particular accidents of substances» leaves out «quarumdam», of certain substances.",
+  "n. 400, Rowan: «Hence it will belong to the same science» reverses the Latin, «Sic ergo non erit eiusdem scientiae»; a «not» has dropped out. A stray quotation mark also stands after «quiddity».",
+  "n. 402: «ut plenius habetur in fine noni huius»: no passage at the end of Book IX says that accidents are demonstrated and substance defined; 1051b17-33 is the nearest I found."
+ ]
+}

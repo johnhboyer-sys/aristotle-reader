@@ -1,0 +1,610 @@
+{
+ "book": 2,
+ "lecture": 5,
+ "ross": [
+  [
+   "994b32",
+   "The effect which lectures",
+   "Αἱ δ’ ἀκροάσεις",
+   "high",
+   ""
+  ],
+  [
+   "995a1",
+   "for we demand the language",
+   "εἰώθαμεν οὕτως ἀξιοῦμεν λέγεσθαι",
+   "high",
+   "the clause opens with only ὡς γὰρ on the line before"
+  ],
+  [
+   "995a2",
+   "seems not in keeping",
+   "ὅμοια φαίνεται",
+   "high",
+   "καὶ τὰ παρὰ ταῦτα opens on 995a1; broken again at the verb"
+  ],
+  [
+   "995a3",
+   "For it is the customary",
+   "τὸ γὰρ σύνηθες γνώριμον",
+   "high",
+   "ξενικώτερα is a one-word tail and stays with 995a2"
+  ],
+  [
+   "995a4",
+   "is shown by the laws",
+   "οἱ νόμοι δηλοῦσιν",
+   "medium",
+   "ἔχει τὸ σύνηθες is already in Ross’s “The force of habit”; broken at the main verb"
+  ],
+  [
+   "995a5",
+   "prevail over our knowledge",
+   "μεῖζον ἰσχύει τοῦ γινώσκειν",
+   "high",
+   "παιδαριώδη is a one-word tail and stays with 995a4"
+  ],
+  [
+   "995a6",
+   "Thus some people do not listen",
+   "οἱ μὲν οὖν",
+   "high",
+   "ἔθος is a one-word tail"
+  ],
+  [
+   "995a7",
+   "others unless he gives instances",
+   "οἱ δ’ ἂν μὴ παραδειγματικῶς",
+   "high",
+   "τῶν λεγόντων is a two-word tail"
+  ],
+  [
+   "995a8",
+   "while others expect him",
+   "δὲ μάρτυρα ἀξιοῦσιν",
+   "high",
+   "only οἱ stands on the line before"
+  ],
+  [
+   "995a9",
+   "while others are annoyed",
+   "τοὺς δὲ λυπεῖ",
+   "high",
+   "ἀκριβῶς is a one-word tail and stays with 995a8"
+  ],
+  [
+   "995a10",
+   "or because they regard it",
+   "ἢ διὰ τὴν μικρολογίαν",
+   "high",
+   "συνείρειν is a one-word tail and stays with 995a9"
+  ],
+  [
+   "995a11",
+   "so that as in trade",
+   "ὥστε, καθάπερ ἐπὶ τῶν συμβολαίων",
+   "high",
+   "τοιοῦτον is a one-word tail"
+  ],
+  [
+   "995a12",
+   "some people think it mean",
+   "ἀνελεύθερον εἶναί τισι δοκεῖ",
+   "high",
+   "λόγων is a one-word tail and stays with 995a11"
+  ],
+  [
+   "995a13",
+   "how to take each sort",
+   "πῶς ἕκαστα ἀποδεκτέον",
+   "medium",
+   "“to know” expands πεπαιδεῦσθαι on 995a12; the break could fall before it"
+  ],
+  [
+   "995a14",
+   "and the way of attaining knowledge",
+   "καὶ τρόπον ἐπιστήμης",
+   "high",
+   ""
+  ],
+  [
+   "995a15",
+   "The minute accuracy of mathematics",
+   "δ’ ἀκριβολογίαν τὴν μαθηματικὴν",
+   "high",
+   "only τὴν stands on the line before"
+  ],
+  [
+   "995a16",
+   "but only in the case",
+   "ἀλλ’ ἐν τοῖς μὴ ἔχουσιν ὕλην",
+   "high",
+   ""
+  ],
+  [
+   "995a17",
+   "for presumably the whole",
+   "ἅπασα γὰρ ἴσως",
+   "high",
+   "τρόπος is a one-word tail and stays with 995a16"
+  ],
+  [
+   "995a18",
+   "Hence we must inquire first",
+   "πρῶτον τί ἐστιν ἡ φύσις",
+   "high",
+   "only διὸ σκεπτέον stands on the line before"
+  ],
+  [
+   "995a19",
+   "(and whether it belongs",
+   "[καὶ εἰ μιᾶς ἐπιστήμης",
+   "high",
+   "δῆλον ἔσται is a two-word tail"
+  ],
+  [
+   "995a20",
+   "to investigate the causes",
+   "θεωρῆσαί",
+   "medium",
+   "Ross puts the infinitive before both its objects; τὰ αἴτια stands on 995a19"
+  ]
+ ],
+ "starts": [
+  {
+   "line": "994b32",
+   "gr": "Αἱ δ’ ἀκροάσεις",
+   "ids": [
+    "M1:2.2.1.3",
+    "M1:2.2.1.3.1",
+    "M1:2.2.1.3.1.1",
+    "M1:2.2.1.3.1.1.1"
+   ],
+   "ross_line": "994b32",
+   "ross_at": "The effect which lectures",
+   "moerbeke": "Contingunt autem auditiones",
+   "pointer": [
+    "274",
+    "contingunt autem auditiones"
+   ],
+   "conf": "high",
+   "why": "the “ibi” of n. 274; the first members have no “ibi” of their own, and “Dicit ergo primo, quod auditiones contingunt” (n. 331) expounds these words; no separate prefatory remark"
+  },
+  {
+   "line": "995a3",
+   "gr": "ἡλίκην δὲ ἰσχὺν",
+   "ids": [
+    "M1:2.2.1.3.1.1.2"
+   ],
+   "ross_line": "995a3",
+   "ross_at": "The force of habit",
+   "moerbeke": "Quantam vero vim habeat",
+   "pointer": [
+    "333",
+    "quantam vero"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin and the Greek agree; the laws as sign follow"
+  },
+  {
+   "line": "995a6",
+   "gr": "οἱ μὲν οὖν",
+   "ids": [
+    "M1:2.2.1.3.1.2"
+   ],
+   "ross_line": "995a6",
+   "ross_at": "Thus some people",
+   "moerbeke": "Alii vero, si non mathematice",
+   "pointer": [
+    "334",
+    "alii vero"
+   ],
+   "conf": "high",
+   "why": "“ibi, alii vero si non mathematicae” (n. 331) fixes the first of the two “Alii vero”; those who want mathematics follow"
+  },
+  {
+   "line": "995a12",
+   "gr": "διὸ δεῖ πεπαιδεῦσθαι",
+   "ids": [
+    "M1:2.2.1.3.2",
+    "M1:2.2.1.3.2.1"
+   ],
+   "ross_line": "995a12",
+   "ross_at": "Hence one must be already trained",
+   "moerbeke": "Propter quod oportet erudiri",
+   "pointer": [
+    "335",
+    "propter quod"
+   ],
+   "conf": "high",
+   "why": "“ibi, propter quod oportet erudiri” (n. 331); the first member has no “ibi” and begins with its parent, there being no prefatory remark"
+  },
+  {
+   "line": "995a14",
+   "gr": "τὴν",
+   "ids": [
+    "M1:2.2.1.3.2.2"
+   ],
+   "ross_line": "995a15",
+   "ross_at": "The minute accuracy",
+   "moerbeke": "Acribologia vero mathematica",
+   "pointer": [
+    "336",
+    "acribologia vero"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin and the Greek agree; the article ends 995a14 and the noun opens 995a15"
+  }
+ ],
+ "paras": [
+  {
+   "n": "331",
+   "from": "994b32",
+   "to": "995a3",
+   "conf": "high",
+   "why": "divides the text, then expounds from “Dicit ergo primo” to “consuetum notius”"
+  },
+  {
+   "n": "332",
+   "from": "995a3",
+   "to": "995a3",
+   "conf": "high",
+   "why": "his own explanation (“Cuius ratio est”) of why the customary is better known, τὸ γὰρ σύνηθες γνώριμον"
+  },
+  {
+   "n": "333",
+   "from": "995a3",
+   "to": "995a6",
+   "conf": "high",
+   "why": "the laws as a sign of the force of custom, to διὰ τὸ ἔθος"
+  },
+  {
+   "n": "334",
+   "from": "995a6",
+   "to": "995a12",
+   "conf": "high",
+   "why": "the different demands of hearers, to ἀνελεύθερον εἶναί τισι δοκεῖ"
+  },
+  {
+   "n": "335",
+   "from": "995a12",
+   "to": "995a14",
+   "conf": "high",
+   "why": "divides 995a12–20 in two, then expounds the training needed and not seeking a science and its method together"
+  },
+  {
+   "n": "336",
+   "from": "995a14",
+   "to": "995a17",
+   "conf": "high",
+   "why": "mathematical exactness only where there is no matter; ends on “forsan” (ἴσως, 995a17)"
+  },
+  {
+   "n": "337",
+   "from": "995a17",
+   "to": "995a20",
+   "conf": "high",
+   "why": "first ask what nature is; then whether one science considers all causes"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "331",
+   "la": "propter quod oportet erudiri",
+   "en": "For this reason one must",
+   "greek": [
+    [
+     "995a12",
+     "διὸ δεῖ πεπαιδεῦσθαι"
+    ]
+   ]
+  },
+  {
+   "n": "331",
+   "la": "alii vero si non mathematicae",
+   "greek": [
+    [
+     "995a6",
+     "οἱ μὲν οὖν ἐὰν μὴ μαθηματικῶς"
+    ]
+   ]
+  },
+  {
+   "n": "331",
+   "la": "quantam vero vim habeat",
+   "en": "The great force",
+   "greek": [
+    [
+     "995a3",
+     "ἡλίκην δὲ ἰσχὺν"
+    ],
+    [
+     "995a4",
+     "ἔχει"
+    ]
+   ]
+  },
+  {
+   "n": "331",
+   "la": "minus nota et magis extranea",
+   "en": "less intelligible to us and further removed from reason",
+   "greek": [
+    [
+     "995a2",
+     "ἀγνωστότερα καὶ"
+    ],
+    [
+     "995a3",
+     "ξενικώτερα"
+    ]
+   ]
+  },
+  {
+   "n": "333",
+   "la": "quantam vero",
+   "en": "The great force",
+   "greek": [
+    [
+     "995a3",
+     "ἡλίκην δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "333",
+   "la": "fabulariter et pueriliter dicta",
+   "en": "the legendary and childish elements",
+   "greek": [
+    [
+     "995a4",
+     "τὰ μυθώδη καὶ"
+    ],
+    [
+     "995a5",
+     "παιδαριώδη"
+    ]
+   ]
+  },
+  {
+   "n": "334",
+   "la": "alii vero",
+   "en": "Now some men",
+   "greek": [
+    [
+     "995a6",
+     "οἱ μὲν οὖν"
+    ]
+   ]
+  },
+  {
+   "n": "334",
+   "la": "testimonio poetae",
+   "en": "a poet",
+   "greek": [
+    [
+     "995a8",
+     "μάρτυρα ἀξιοῦσιν ἐπάγεσθαι ποιητήν"
+    ]
+   ]
+  },
+  {
+   "n": "334",
+   "la": "omnia volunt sibi dici per certitudinem",
+   "en": "want everything said to them with certitude",
+   "greek": [
+    [
+     "995a8",
+     "οἱ μὲν πάντα"
+    ],
+    [
+     "995a9",
+     "ἀκριβῶς"
+    ]
+   ]
+  },
+  {
+   "n": "334",
+   "la": "propter impotentiam complectendi",
+   "en": "they lack the ability to comprehend anything",
+   "greek": [
+    [
+     "995a9",
+     "διὰ τὸ μὴ δύνασθαι"
+    ],
+    [
+     "995a10",
+     "συνείρειν"
+    ]
+   ]
+  },
+  {
+   "n": "334",
+   "la": "propter micrologiam",
+   "en": "because of quibbling",
+   "greek": [
+    [
+     "995a10",
+     "διὰ τὴν μικρολογίαν"
+    ]
+   ]
+  },
+  {
+   "n": "334",
+   "la": "in symbolis conviviorum",
+   "en": "in estimating the fee for a banquet",
+   "greek": [
+    [
+     "995a11",
+     "ἐπὶ τῶν συμβολαίων"
+    ]
+   ]
+  },
+  {
+   "n": "335",
+   "la": "propter quod",
+   "en": "For this reason one must be trained",
+   "greek": [
+    [
+     "995a12",
+     "διὸ"
+    ]
+   ]
+  },
+  {
+   "n": "335",
+   "la": "acribologia vero",
+   "en": "But the exactness of mathematics",
+   "greek": [
+    [
+     "995a14",
+     "τὴν"
+    ],
+    [
+     "995a15",
+     "δ’ ἀκριβολογίαν"
+    ]
+   ]
+  },
+  {
+   "n": "335",
+   "la": "absurdum est, quod homo simul quaerat scientiam et modum",
+   "en": "it is absurd for a man to try to acquire a science and at the same time to acquire the method",
+   "greek": [
+    [
+     "995a13",
+     "ἄτοπον ἅμα ζητεῖν ἐπιστήμην"
+    ],
+    [
+     "995a14",
+     "καὶ τρόπον ἐπιστήμης"
+    ]
+   ]
+  },
+  {
+   "n": "336",
+   "la": "acribologia vero",
+   "en": "But the exactness of mathematics",
+   "greek": [
+    [
+     "995a14",
+     "τὴν"
+    ],
+    [
+     "995a15",
+     "δ’ ἀκριβολογίαν"
+    ]
+   ]
+  },
+  {
+   "n": "336",
+   "la": "acribologia",
+   "en": "exactness",
+   "greek": [
+    [
+     "995a15",
+     "ἀκριβολογίαν"
+    ]
+   ],
+   "nth": 2,
+   "nth_en": 2
+  },
+  {
+   "n": "336",
+   "la": "quae non habent materiam",
+   "en": "which have no matter",
+   "greek": [
+    [
+     "995a16",
+     "τοῖς μὴ ἔχουσιν ὕλην"
+    ]
+   ]
+  },
+  {
+   "n": "336",
+   "la": "forsan",
+   "en": "perhaps",
+   "greek": [
+    [
+     "995a17",
+     "ἴσως"
+    ]
+   ]
+  },
+  {
+   "n": "337",
+   "la": "quid sit natura",
+   "en": "what nature is",
+   "greek": [
+    [
+     "995a18",
+     "τί ἐστιν ἡ φύσις"
+    ]
+   ]
+  },
+  {
+   "n": "337",
+   "la": "de quibus sit scientia naturalis",
+   "en": "the things which natural philosophy studies",
+   "greek": [
+    [
+     "995a18",
+     "περὶ τίνων ἡ φυσικὴ"
+    ]
+   ]
+  },
+  {
+   "n": "337",
+   "la": "si unius scientiae",
+   "en": "whether it belongs to one science",
+   "greek": [
+    [
+     "995a19",
+     "εἰ μιᾶς ἐπιστήμης"
+    ]
+   ]
+  },
+  {
+   "n": "337",
+   "la": "omnes causas et principia considerare",
+   "en": "to consider all causes and principles",
+   "greek": [
+    [
+     "995a19",
+     "τὰ αἴτια καὶ"
+    ],
+    [
+     "995a20",
+     "τὰς ἀρχὰς θεωρῆσαί"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "337",
+   "la": "in secundo physicorum",
+   "en": "in Book II of the Physics",
+   "work": "Phys",
+   "cited": "198a22",
+   "lines": [
+    "198a22",
+    "198a24"
+   ],
+   "en_from": "Now, the causes being four",
+   "en_to": "'that for the sake of which'.",
+   "conf": "medium",
+   "why": "the physicist knows all four causes and so gives the “why” in the way proper to his science, which answers “quis modus demonstrandi conveniat naturali”; but he means the course of the whole book, which first asks what nature is (192b8 ff.) and then what the physicist studies (193b22 ff.)"
+  }
+ ],
+ "doubts": [
+  "n. 331: “ibi, alii vero si non mathematicae” has “mathematicae” where the Latin Aristotle has “mathematice” (μαθηματικῶς, 995a6); it looks like a slip.",
+  "n. 331: Rowan leaves out the second member of the first division, “Secundo concludit diversos modos, quibus homines utuntur in consideratione, propter diversas consuetudines, ibi, alii vero …”, so his English announces no part at 995a6.",
+  "n. 334: Rowan’s “and this is acceptable to those who have been educated in mathematics” does not say what the Latin says: “hoc quidem convenit propter consuetudinem his” means that this happens to them because of custom.",
+  "n. 334: Aquinas gives two reasons for annoyance at accuracy (“dupliciter”: “Uno modo … Alio modo”) and “Imaginantur autem quidam” explains the second; Rowan numbers it “(c)” as though it were a third.",
+  "n. 334: Aquinas takes “in symbolis” of shared dinners (“in symbolis conviviorum”), but the Greek is συμβολαίων (995a11), contracts or business dealings, Ross’s “trade”.",
+  "n. 335: Rowan’s “trained in the method which the particular sciences must use to investigate their subject” is not the Latin, “per quem modum in singulis scientiis sint recipienda ea quae dicuntur”, which is about how what is said in each science is to be received (ἀποδεκτέον, 995a13).",
+  "995a3: the Latin Aristotle prints “cosuetudinem” for “consuetudinem” in the section “Quantam vero vim habeat”.",
+  "995a9: the Latin Aristotle prints “flebilis est certitude”; “certitude” looks like a slip for “certitudo”."
+ ]
+}

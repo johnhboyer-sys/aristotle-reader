@@ -1,0 +1,591 @@
+{
+ "book": 3,
+ "lecture": 5,
+ "ross": [
+  [
+   "996b26",
+   "But (2), taking the starting-points",
+   "ἀλλὰ μὴν καὶ περὶ τῶν ἀποδεικτικῶν ἀρχῶν",
+   "high",
+   ""
+  ],
+  [
+   "996b27",
+   "it is a disputable question",
+   "ἀμφισβητήσιμόν ἐστιν",
+   "high",
+   ""
+  ],
+  [
+   "996b28",
+   "(by the starting-points of demonstration",
+   "δὲ ἀποδεικτικὰς",
+   "high",
+   ""
+  ],
+  [
+   "996b29",
+   "e.g. that everything must be",
+   "οἷον ὅτι πᾶν ἀναγκαῖον",
+   "high",
+   ""
+  ],
+  [
+   "996b30",
+   "and that a thing cannot",
+   "ἀδύνατον ἅμα εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "996b31",
+   "the question is whether the same",
+   "πότερον μία τούτων ἐπιστήμη",
+   "high",
+   ""
+  ],
+  [
+   "996b32",
+   "or a different science, and if",
+   "ἑτέρα, κἂν εἰ μὴ μία",
+   "high",
+   ""
+  ],
+  [
+   "996b33",
+   "It is not reasonable that these",
+   "μιᾶς μὲν οὖν οὐκ εὔλογον εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "996b34",
+   "to geometry or to any other",
+   "γεωμετρίας ἢ ὁποιασοῦν",
+   "medium",
+   "the question opens on 996b33; Ross puts ἴδιον, on this line, before geometry"
+  ],
+  [
+   "996b35",
+   "If then it belongs to every",
+   "εἴπερ οὖν ὁμοίως μὲν ὁποιασοῦν ἐστίν",
+   "high",
+   ""
+  ],
+  [
+   "997a1",
+   "it is not peculiar to the",
+   "οὐδὲ τῆς γνωριζούσης",
+   "medium",
+   "reordered: ἴδιον is on 997a2, and “any more than to any other science” comes after"
+  ],
+  [
+   "997a2",
+   "to know about these topics",
+   "τὸ γιγνώσκειν περὶ αὐτῶν",
+   "high",
+   ""
+  ],
+  [
+   "997a3",
+   "in what way can there be",
+   "τρόπον ἔσται αὐτῶν ἐπιστήμη",
+   "high",
+   ""
+  ],
+  [
+   "997a4",
+   "For we are aware even now",
+   "καὶ νῦν γνωρίζομεν",
+   "medium",
+   "reordered: “what each of them” is on 997a3 but follows the verb; the clause is kept whole"
+  ],
+  [
+   "997a5",
+   "but if there is a demonstrative",
+   "εἰ δὲ ἀποδεικτικὴ",
+   "medium",
+   "“even other sciences” is on this line, but Ross puts it before “use them as familiar” (997a4); the bracket is kept whole"
+  ],
+  [
+   "997a6",
+   "there will have to be an",
+   "δεήσει τι γένος εἶναι ὑποκείμενον",
+   "high",
+   ""
+  ],
+  [
+   "997a7",
+   "and others must be axioms",
+   "τὰ δ’ ἀξιώματ’",
+   "medium",
+   "πάθη, a tail of one word, stays with its clause, which opens on 997a6"
+  ],
+  [
+   "997a8",
+   "that there should be demonstration",
+   "ἀπόδειξιν εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "997a9",
+   "and prove certain attributes",
+   "τινῶν τὴν ἀπόδειξιν",
+   "high",
+   ""
+  ],
+  [
+   "997a10",
+   "for all demonstrative sciences use",
+   "πᾶσαι γὰρ αἱ ἀποδεικτικαὶ χρῶνται",
+   "medium",
+   "τι τῶν δεικνυμένων is worked into the middle of the clause before, which cannot be cut"
+  ],
+  [
+   "997a11",
+   "But if the science of substance",
+   "ἀλλὰ μὴν εἰ ἑτέρα ἡ τῆς οὐσίας",
+   "high",
+   ""
+  ],
+  [
+   "997a12",
+   "which of them is by nature",
+   "ποτέρα κυριωτέρα καὶ προτέρα πέφυκεν",
+   "high",
+   ""
+  ],
+  [
+   "997a13",
+   "The axioms are most universal",
+   "τὰ ἀξιώματά ἐστιν",
+   "high",
+   ""
+  ],
+  [
+   "997a14",
+   "And if it is not the",
+   "εἴ τ’ ἐστὶ μὴ τοῦ φιλοσόφου",
+   "high",
+   ""
+  ],
+  [
+   "997a15",
+   "to inquire what is true",
+   "θεωρῆσαι τὸ ἀληθὲς",
+   "high",
+   ""
+  ]
+ ],
+ "ross_end": "fall under one science or under more",
+ "starts": [
+  {
+   "line": "996b26",
+   "gr": "ἀλλὰ μὴν καὶ περὶ τῶν ἀποδεικτικῶν",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.2",
+    "M1:2.2.2.1.2.2.1.2.1"
+   ],
+   "ross_line": "996b26",
+   "ross_at": "But (2), taking the starting-points",
+   "moerbeke": "At vero et de principiis demonstrationis",
+   "pointer": [
+    "369",
+    "at vero de principiis demonstrationis"
+   ],
+   "conf": "high",
+   "why": "the ibi of n. 369; the raising of the question has no ibi and is the first member, expounded in n. 387 from these same words"
+  },
+  {
+   "line": "996b33",
+   "gr": "μιᾶς μὲν οὖν",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.2.2"
+   ],
+   "ross_line": "996b33",
+   "ross_at": "It is not reasonable",
+   "moerbeke": "Unius igitur esse non est rationabile",
+   "pointer": [
+    "388",
+    "unius igitur"
+   ],
+   "conf": "high",
+   "why": "his words in n. 387 and n. 388; the statement of the point, before the arguments, goes under this heading"
+  },
+  {
+   "line": "996b33",
+   "gr": "τί γὰρ μᾶλλον",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.2.2.a1"
+   ],
+   "ross_line": "996b33",
+   "ross_at": "for why should it be",
+   "moerbeke": "Quid enim magis Geometriae",
+   "conf": "medium",
+   "why": "no ibi; the prefatory statement (“it is not reasonable …”) goes under the parent, and the argument begins after it, as the owner ruled; otherwise it would begin with the parent, at μιᾶς μὲν οὖν"
+  },
+  {
+   "line": "997a2",
+   "gr": "ἅμα δὲ καὶ τίνα",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.2.2.a2"
+   ],
+   "ross_line": "997a2",
+   "ross_at": "And, at the same time",
+   "moerbeke": "Simul autem quomodo erit",
+   "pointer": [
+    "389",
+    "simul autem"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin Aristotle, and the Greek agree"
+  },
+  {
+   "line": "997a11",
+   "gr": "ἀλλὰ μὴν εἰ ἑτέρα",
+   "ids": [
+    "M1:2.2.2.1.2.2.1.2.3"
+   ],
+   "ross_line": "997a11",
+   "ross_at": "But if the science of substance",
+   "moerbeke": "At vero si alia quae substantiae",
+   "pointer": [
+    "391",
+    "at vero"
+   ],
+   "conf": "high",
+   "why": "his words in n. 387 and n. 391, the Latin Aristotle, and the Greek agree"
+  }
+ ],
+ "paras": [
+  {
+   "n": "387",
+   "from": "996b26",
+   "to": "996b33",
+   "conf": "high",
+   "why": "divides the text, then expounds the question down to “quam nunc quaerimus” (νῦν, 996b33)"
+  },
+  {
+   "n": "388",
+   "from": "996b33",
+   "to": "997a2",
+   "conf": "high",
+   "why": "the first argument, to περὶ αὐτῶν"
+  },
+  {
+   "n": "389",
+   "from": "997a2",
+   "to": "997a5",
+   "conf": "high",
+   "why": "the second argument, first way of knowing: what each is, and that the arts use them as known"
+  },
+  {
+   "n": "390",
+   "from": "997a5",
+   "to": "997a11",
+   "conf": "high",
+   "why": "the second way, by demonstration, to “omnes scientiae demonstrativae utuntur huiusmodi dignitatibus”"
+  },
+  {
+   "n": "391",
+   "from": "997a11",
+   "to": "997a15",
+   "conf": "high",
+   "why": "the argument for the other side"
+  },
+  {
+   "n": "392",
+   "from": "997a11",
+   "to": "997a15",
+   "conf": "medium",
+   "why": "his own note: the solution from Book IV; it answers the question left at 997a14 and also solves the two arguments of 996b33-997a11; kept with the lines just before it"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "387",
+   "la": "unius igitur esse",
+   "en": "Now it would be",
+   "greek": [
+    [
+     "996b33",
+     "μιᾶς μὲν οὖν οὐκ εὔλογον εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "387",
+   "la": "at vero si alia",
+   "greek": [
+    [
+     "997a11",
+     "ἀλλὰ μὴν εἰ ἑτέρα"
+    ]
+   ]
+  },
+  {
+   "n": "387",
+   "la": "de principiis demonstrationis",
+   "en": "the first principles of demonstration",
+   "greek": [
+    [
+     "996b26",
+     "περὶ τῶν ἀποδεικτικῶν ἀρχῶν"
+    ]
+   ],
+   "nth_en": 2
+  },
+  {
+   "n": "387",
+   "la": "communes conceptiones",
+   "en": "common conceptions",
+   "greek": [
+    [
+     "996b28",
+     "τὰς κοινὰς δόξας"
+    ]
+   ]
+  },
+  {
+   "n": "387",
+   "la": "necesse est de unoquoque aut affirmare aut negare",
+   "en": "everything must either be affirmed or denied",
+   "greek": [
+    [
+     "996b29",
+     "πᾶν ἀναγκαῖον ἢ φάναι ἢ ἀποφάναι"
+    ]
+   ]
+  },
+  {
+   "n": "387",
+   "la": "impossibile est idem simul esse et non esse",
+   "en": "it is impossible for the same thing both to be and not to be at the same time",
+   "greek": [
+    [
+     "996b30",
+     "ἀδύνατον ἅμα εἶναι καὶ μὴ εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "387",
+   "la": "quam nunc quaerimus",
+   "en": "which we now seek",
+   "greek": [
+    [
+     "996b32",
+     "τὴν ζητουμένην"
+    ],
+    [
+     "996b33",
+     "νῦν"
+    ]
+   ]
+  },
+  {
+   "n": "388",
+   "la": "unius igitur",
+   "greek": [
+    [
+     "996b33",
+     "μιᾶς μὲν οὖν"
+    ]
+   ]
+  },
+  {
+   "n": "389",
+   "la": "simul autem",
+   "en": "But at the same time",
+   "greek": [
+    [
+     "997a2",
+     "ἅμα δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "389",
+   "la": "nunc novimus",
+   "en": "we already know",
+   "greek": [
+    [
+     "997a4",
+     "νῦν γνωρίζομεν"
+    ]
+   ]
+  },
+  {
+   "n": "390",
+   "la": "impossibile est de omnibus esse demonstrationem",
+   "en": "there cannot be demonstration of all things",
+   "greek": [
+    [
+     "997a7",
+     "περὶ πάντων γὰρ ἀδύνατον"
+    ],
+    [
+     "997a8",
+     "ἀπόδειξιν εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "390",
+   "la": "ex aliquibus",
+   "en": "from certain things",
+   "greek": [
+    [
+     "997a8",
+     "ἔκ τινων"
+    ]
+   ]
+  },
+  {
+   "n": "390",
+   "la": "circa aliquod",
+   "en": "about something",
+   "greek": [
+    [
+     "997a8",
+     "περί τι"
+    ]
+   ]
+  },
+  {
+   "n": "390",
+   "la": "aliquorum",
+   "en": "of certain things",
+   "greek": [
+    [
+     "997a9",
+     "τινῶν"
+    ]
+   ]
+  },
+  {
+   "n": "390",
+   "la": "omnes scientiae demonstrativae utuntur huiusmodi dignitatibus",
+   "en": "all demonstrative sciences use axioms of this kind",
+   "greek": [
+    [
+     "997a10",
+     "πᾶσαι γὰρ αἱ ἀποδεικτικαὶ χρῶνται"
+    ],
+    [
+     "997a11",
+     "τοῖς ἀξιώμασιν"
+    ]
+   ]
+  },
+  {
+   "n": "391",
+   "la": "at vero",
+   "en": "But on the other hand",
+   "greek": [
+    [
+     "997a11",
+     "ἀλλὰ μὴν"
+    ]
+   ]
+  },
+  {
+   "n": "391",
+   "la": "principalior et prior",
+   "en": "more important and prior",
+   "greek": [
+    [
+     "997a12",
+     "κυριωτέρα καὶ προτέρα"
+    ]
+   ]
+  },
+  {
+   "n": "391",
+   "la": "dignitates sunt maxime universales, et principia omnium",
+   "en": "the axioms are most universal and are the principles of everything",
+   "greek": [
+    [
+     "997a12",
+     "καθόλου"
+    ],
+    [
+     "997a13",
+     "γὰρ μάλιστα καὶ πάντων ἀρχαὶ τὰ ἀξιώματά ἐστιν"
+    ]
+   ]
+  },
+  {
+   "n": "391",
+   "la": "considerare veritatem et falsitatem",
+   "en": "to consider the truth and falsity",
+   "greek": [
+    [
+     "997a15",
+     "θεωρῆσαι τὸ ἀληθὲς καὶ ψεῦδος"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "390",
+   "la": "in primo posteriorum",
+   "en": "in Book I of the Posterior Analytics",
+   "work": "APo",
+   "cited": "71a11",
+   "lines": [
+    "71a11",
+    "71a17"
+   ],
+   "en_from": "The pre-existent knowledge",
+   "en_to": "not equally obvious to us.",
+   "conf": "high",
+   "why": "that a thing is and what it is must be known beforehand, both of them for the subject (the unit); 76b3-6 says the same of subjects more briefly"
+  },
+  {
+   "n": "392",
+   "la": "in quarto huius",
+   "en": "in Book IV (590) of this work",
+   "work": "Meta",
+   "cited": "1005a21",
+   "lines": [
+    "1005a19",
+    "1005a29"
+   ],
+   "en_from": "We must state whether",
+   "en_to": "inquiry into these as well.",
+   "conf": "high",
+   "why": "the question answered: the axioms belong to the philosopher, because they hold of being as being, and all men use them"
+  },
+  {
+   "n": "392",
+   "la": "in quarto dicetur",
+   "en": "in Book IV (608)",
+   "work": "Meta",
+   "cited": "1006a11",
+   "lines": [
+    "1006a11",
+    "1006a18"
+   ],
+   "en_from": "We can, however, demonstrate",
+   "en_to": "negative proof, not demonstration.",
+   "conf": "high",
+   "why": "the first principle shown only by refutation (ἐλεγκτικῶς) against one who denies it"
+  }
+ ],
+ "doubts": [
+  "996b33: the first argument (…2.2.a1) has no ibi; I began it at τί γὰρ μᾶλλον, after the statement “μιᾶς μὲν οὖν οὐκ εὔλογον εἶναι”, by the owner’s rule on prefatory remarks; the other choice is to begin it with its parent.",
+  "n. 392: this is Aquinas’s solution of the whole question and of both arguments (996b33-997a11), not an exposition of any line; it is put with 997a11-997a15, whose last question it answers.",
+  "n. 369: the ibi reads “at vero de principiis demonstrationis”, the Latin Aristotle “At vero et de principiis demonstrationis”; the place is not in doubt.",
+  "n. 387: Rowan’s heading of the next paragraph, “388. Now it would be (199).”, is printed at the end of this one; its words are marked here as the English of “unius igitur esse”, and n. 388 has no heading.",
+  "n. 388: Rowan has “to consider all first principles, i.e. the first principles of demonstration and substance”; the Latin, “considerare principia omnia, supple demonstrationis, et substantiam”, says to consider all the principles (of demonstration) and substance.",
+  "n. 389: “sit ens ex nunc novimus” looks like a slip for “et nunc novimus”, as the Latin Aristotle has (καὶ νῦν γνωρίζομεν).",
+  "n. 389: Rowan’s “pinciples” is a misprint for “principles”.",
+  "n. 390: Rowan’s “subjectgenus” (twice) is a misprint for “subject-genus”.",
+  "n. 391: Rowan’s “sucn” is a misprint for “such”.",
+  "997a6: the Latin Aristotle has “aliquod igitur esse subiectum” where the Greek has τι γένος εἶναι ὑποκείμενον; “igitur” looks like a slip for “genus”, which Aquinas has in n. 390 (“genus subiectum”)."
+ ]
+}
