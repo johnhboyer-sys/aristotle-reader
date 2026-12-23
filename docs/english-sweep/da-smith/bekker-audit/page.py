@@ -1,4 +1,5 @@
-"""John's page: python3 -I page.py OUT HERE OUTFILE. Only the numbers where the rule's word and the readers' word differ, and the one question about the rules."""
+"""SUPERSEDED: the live page now uses the other Bekker review pages' template (clickable Greek). Do not republish from here.
+John's page, first version: python3 -I page.py OUT HERE OUTFILE. Only the numbers where the rule's word and the readers' word differ, and the one question about the rules."""
 import json, sys
 O, H, F = sys.argv[1:4]; R = {r['n']: r for r in json.load(open(f'{H}/result.json'))}; C = json.load(open(f'{O}/chapters.json'))
 ASK = '427b1 435a1 432b1 421a1 422a1 407b1 408a20 417b10 433b20 418b30'.split(); assert set(ASK) == {n for n, r in R.items() if r['better'] and r['better']['i'] != r['i']}

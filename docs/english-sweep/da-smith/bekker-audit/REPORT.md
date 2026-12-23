@@ -60,7 +60,8 @@ for the six where they differed or could not settle it. The script then stood on
 
 `END` in `rules3.py` looks for `·` (U+00B7) and ASCII `;`. The corpus writes U+0387 and U+037E, so only a full stop ends a Greek
 sentence. John's cards were made that way. Counting the others would change 45 numbers here, 16 by over two words. The readers counted to
-full stops, as the code does, so their answers say nothing on which is better. Last card on John's page.
+full stops, as the code does, so their answers say nothing on which is better. It is not on John's page: he is being asked about it apart, against cards he
+has already ruled on. Until he rules, the script stays as it is.
 
 ## Checks
 
@@ -76,4 +77,5 @@ full stops, as the code does, so their answers say nothing on which is better. L
 ## Files
 
 `prep.py` (places and links), `packets.py`, `compare.py`, `third.py`, `again.py`, `sample.py` (the readers' packets), `order.py` (the print), `r7.py`, `settle.py`
-(result and checks), `page.py` with `page.html` (John's page), `result.json` (every number: place, rule, reason, readers, distances), `data/` (all answers).
+(result and checks), `page.py` with `page.html` (first version of John's page; the live one was
+remade in the format of the other Bekker review pages, so do not republish from here), `result.json` (every number: place, rule, reason, readers, distances), `data/` (all answers).
