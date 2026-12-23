@@ -5,4 +5,4 @@ H = os.path.dirname(os.path.abspath(__file__)); D = sys.argv[1]; os.makedirs(D +
 f = {}
 for r in json.load(open(H + '/../base.json', encoding='utf-8')): f.setdefault((r['b'], r['ch']), []).append(f"{r['id']}\t{r['gr']}\t{r['en']}")
 for (b, c), v in f.items(): open(f'{D}/text/{b}-{c:02d}.txt', 'w', encoding='utf-8').write('\n'.join(v) + '\n')
-shutil.copy(H + '/../BRIEF.md', D); shutil.copy(H + '/check.py', D); shutil.copy(H + '/../base.json', D)
+[shutil.copy(H + "/../" + x, D) for x in ("BRIEF.md", "CONCEPTS.txt")]; shutil.copy(H + '/check.py', D); shutil.copy(H + '/../base.json', D)

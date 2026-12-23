@@ -12,10 +12,12 @@ Look only in the folder you were given. Do not open the repository, other branch
 
 A reading that sounds right and isn't. Say what the words say. If the words are open, write that they are open. If you find yourself filling a gap in an argument, put it in `follows`, not in `claim`. Read a hard passage twice before writing.
 
-Three things that go wrong most:
+What goes wrong most:
 1. Giving Aristotle a view he only reports, supposes ("if..."), or argues against. Fill in `voice` with care.
 2. Calling a question answered because the topic comes back. An answer has to decide the question asked.
 3. Filling in a well-known doctrine at a place where the text does not state it.
+4. Taking a decision from Smith's English that the Greek does not make (430a5 "must be examined" becomes "we must later consider"; 429b9 "through itself" becomes "think itself").
+5. Widening "all" or narrowing it. If he says "all the affections" and every example is an emotion, say both.
 
 ## The size of a passage
 
@@ -37,6 +39,7 @@ Every line of the chapter must be covered, in order. If a passage ends and the n
  "rests_on": [{"line":"402a1","gr":"..."}],      the words the claim rests on, at least one
  "reasons": [{"why":"...","line":"402a2","gr":"..."}],   the reasons the text gives; [] if none
  "follows": "",                          what you infer but he does not say; mostly empty
+ "points": [{"to":"ahead","where":"","line":"402a4","gr":"..."}],   only where he himself points to another place
  "concepts": [{"c":"knowledge","term":"εἴδησις","group":1,"line":"402a1","gr":"..."}],
  "views": [{"who":"Democritus","said":"...","line":"...","gr":"...","taken":"rejected"}],
  "sure": "high",                         high | medium | low: how sure you are of claim, voice and does together
@@ -49,7 +52,15 @@ Every line of the chapter must be covered, in order. If a passage ends and the n
 
 `voice`: `own` (he asserts it) · `asks` (he leaves it as a question or puzzle) · `reported` (someone else's view) · `supposed` (under an "if", or for argument) · `tentative` (he marks it himself with ἴσως, δοκεῖ, ἔοικε, and the like, and does not settle it).
 
-`concepts`, one to five. `c` is a short plain English name; use the same name for the same thing every time. `term` is the Greek word (dictionary form). `group`:
+One passage has one voice: that of its main claim. If part of it has another voice, say so inside the claim ("he supposes...", "they say..."). A conclusion drawn from a premise he goes on to build on is `own`, even if the premise opens with "if". A conditional whose condition he leaves unsettled is `supposed`. δοκεῖ or ἔοικε followed by a reason he gives as his own is `own`, with `doubt` if it matters.
+
+Where he takes up someone's view and corrects it, `does` is `reports a view`, and `taken` says how far he goes along. A type of inquirer he sets up (the dialectician, the natural scientist) goes in `views` too.
+
+Where one passage runs through several questions, `question` names the main one, or the one that holds them together; each gets its own entry in the questions file.
+
+`points`: only where he himself refers to another place or work, or promises something ("as was said before", "this must be discussed later"). `to`: `back` · `ahead` · `other work`. `where`: the lines, if you can find them in the text you have; else empty.
+
+`concepts`, one to five. Use the names in `CONCEPTS.txt` where one fits, and add your own where none does. `c` is a short plain English name; use the same name for the same thing every time. `term` is the Greek word (dictionary form). `group`:
 1. the passage is directly about it;
 2. it is discussed, but in service of something else;
 3. the passage is about a nearby problem;
@@ -58,9 +69,9 @@ Not every word that occurs: only what a person studying that concept would want 
 
 `views`: only where someone's view is reported, named or not ("some people", "the many"). `taken`: `accepted` · `accepted in part` · `rejected` · `not judged here`.
 
-## Questions: `out/questions-B.json`, a list for the whole book you were given
+## Questions: `out/questions-NAME.json` (NAME as told), a list for all the chapters you were given
 
-One entry for each question, puzzle or task Aristotle raises in the book. He raises one when he asks outright (πότερον, τί, διὰ τί, εἰ, πῶς), when he says there is a puzzle (ἀπορία, ἀπορεῖν) or that something must be examined or settled (σκεπτέον, ζητεῖν, λεκτέον, διορίσαι) or when he works through an opposing case as a problem. A question he throws at an opponent as an objection is listed with `how: "against an opponent"`. A question only you would ask, that he does not raise, is not listed. Two questions joined in one sentence are two entries if they could be answered separately.
+One entry for each question, puzzle or task Aristotle raises in the chapters you were given. He raises one when he asks outright (πότερον, τί, διὰ τί, εἰ, πῶς), when he says there is a puzzle (ἀπορία, ἀπορεῖν) or that something must be examined or settled (σκεπτέον, ζητεῖν, λεκτέον, διορίσαι) or when he works through an opposing case as a problem. A question he throws at an opponent as an objection is listed with `how: "against an opponent"`. An alternative or an "if" that he leaves unsettled, and on which something he is asking about hangs, is listed with `how: "left standing"` ("if thinking is a kind of imagination, or not without imagination..."). Do not list an "if" that is only a step in an argument. A question only you would ask, that he does not raise, is not listed. Two questions joined in one sentence are two entries if they could be answered separately.
 
 ```
 {
@@ -75,9 +86,9 @@ One entry for each question, puzzle or task Aristotle raises in the book. He rai
 }
 ```
 
-`how`: `asks` · `puzzle` · `sets as a task` · `against an opponent`. `part`: `whole` · `part` · `leans` (he inclines to it without settling).
-`status`, as far as this book goes: `answered` · `answered in part` · `open here` · `put off` (he says it belongs elsewhere or later).
-An answer must decide the question that was asked. Name what it leaves undecided in `why`.
+`how`: `asks` · `puzzle` · `sets as a task` · `against an opponent` · `left standing`. `part`: `whole` · `part` · `leans` (he inclines to it without settling).
+`status`, as far as your chapters go: `answered` · `answered in part` · `open here` · `put off` (only where the Greek itself says it belongs later or elsewhere; "this must be examined" alone is `open here`, whatever Smith adds).
+An answer must decide the question that was asked. Name what it leaves undecided in `why`. An answer he puts as a question of his own ("or rather the one who...?") is an answer; mark it `leans` unless he goes on to build on it. If an answer comes piece by piece, give each piece as a `part`, and call the question answered only if the pieces together decide it. A chapter that sets out to treat something ("next we must speak of sound") raises a question only if it says what about it is to be found out; then list that. A question raised in your chapters may be answered outside them, or yours may answer one raised before: do not guess about chapters you were not given, but add `"also_answers"` as a last entry in the file if you see your chapters settling something that sounds like an earlier question: `{"also_answers":[{"q":"...","from":"...","to":"...","line":"...","gr":"...","says":"..."}]}`.
 
 ## Quotations
 

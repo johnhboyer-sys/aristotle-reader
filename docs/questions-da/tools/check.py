@@ -10,7 +10,7 @@ def base():
 BASE = base(); IX = {r['id']: i for i, r in enumerate(BASE)}
 DOES = {'raises a question','reports a view','objects','argues','defines','draws a distinction','answers','sums up','digresses','states','sets the plan'}
 VOICE = {'own','asks','reported','supposed','tentative'}; TAKEN = {'accepted','accepted in part','rejected','not judged here'}
-HOW = {'asks','puzzle','sets as a task','against an opponent'}; PART = {'whole','part','leans'}
+HOW = {'asks','puzzle','sets as a task','against an opponent','left standing'}; TO = {'back','ahead','other work'}; PART = {'whole','part','leans'}
 STATUS = {'answered','answered in part','open here','put off'}; SURE = {'high','medium','low'}
 def words(s):
     """Greek words with accents kept; punctuation, brackets and editors' signs dropped."""
@@ -42,7 +42,7 @@ class C:
         s.quotes += 1; m = quote_at(line, gr or '')
         if m: return s.bad(at, m)
         n = len(words(gr))
-        if not short <= n <= 14: s.bad(at, f'«{gr}» has {n} words; 2 to 12 wanted')
+        if not short <= n <= 12: s.bad(at, f'«{gr}» has {n} words; 2 to 12 wanted')
         if lo and not (IX[lo] <= IX[line] <= IX[hi]): s.bad(at, f'quotation at {line} lies outside {lo} to {hi}')
     def span(s, at, o):
         a, z = o.get('from'), o.get('to')
@@ -60,16 +60,16 @@ def passages(d, b, ch, c):
         prev = z
         m = quote_at(a, p.get('starts') or '')
         if m: c.bad(at, 'starts: ' + m)
-        elif n and IX[a] == IX[d[n-1]['from']] and False: pass
         c.one(at, 'does', p.get('does'), DOES); [c.one(at, 'also', x, DOES) for x in p.get('also', [])]
         c.one(at, 'voice', p.get('voice'), VOICE); c.one(at, 'sure', p.get('sure'), SURE); c.text(at, p, 'question', 'claim')
         if p.get('sure') != 'high' and not p.get('doubt'): c.bad(at, 'not sure, and no doubt given')
         if not p.get('rests_on'): c.bad(at, 'claim rests on no words')
         for r in p.get('rests_on', []): c.q(at + ' rests_on', r.get('line'), r.get('gr'), a, z)
         for r in p.get('reasons', []): c.text(at, r, 'why'); c.q(at + ' reasons', r.get('line'), r.get('gr'), a, z)
-        if not 1 <= len(p.get('concepts', [])) <= 6: c.bad(at, 'one to five concepts wanted')
+        if not 1 <= len(p.get('concepts', [])) <= 5: c.bad(at, 'one to five concepts wanted')
         for r in p.get('concepts', []):
             c.text(at, r, 'c', 'term'); c.one(at, 'group', r.get('group'), {1, 2, 3, 4}); c.q(at + ' concept', r.get('line'), r.get('gr'), a, z, 1)
+        for r in p.get('points', []): c.one(at, 'points', r.get('to'), TO); c.q(at + ' points', r.get('line'), r.get('gr'), a, z, 1)
         for r in p.get('views', []):
             c.text(at, r, 'who', 'said'); c.one(at, 'taken', r.get('taken'), TAKEN); c.q(at + ' views', r.get('line'), r.get('gr'), a, z)
         if p.get('does') == 'reports a view' and not p.get('views'): c.bad(at, 'reports a view, and no view given')
@@ -77,7 +77,13 @@ def passages(d, b, ch, c):
 def questions(d, c):
     if not d: c.bad('questions', 'nothing in the file')
     for n, q in enumerate(d):
-        at = f"question #{n+1}"; c.text(at, q, 'q', 'why'); c.one(at, 'status', q.get('status'), STATUS); c.one(at, 'sure', q.get('sure'), SURE)
+        at = f"question #{n+1}"
+        if 'also_answers' in q:
+            for r in q['also_answers']:
+                c.text(at, r, 'q', 'says'); sp = c.span(at, r)
+                if sp: c.q(f'{at} also_answers', r.get('line'), r.get('gr'), *sp)
+            continue
+        c.text(at, q, 'q', 'why'); c.one(at, 'status', q.get('status'), STATUS); c.one(at, 'sure', q.get('sure'), SURE)
         if not q.get('raised'): c.bad(at, 'raised nowhere')
         if q.get('status') in ('answered', 'answered in part') and not q.get('answers'): c.bad(at, 'answered, and no answer given')
         for f in ('raised', 'views', 'answers'):

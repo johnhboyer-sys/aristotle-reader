@@ -1,0 +1,218 @@
+[
+ {
+  "q": "Is the part of the soul that thinks separable, or separable only in account and not in magnitude?",
+  "raised": [
+   {
+    "from": "429a11",
+    "to": "429a12",
+    "line": "429a11",
+    "gr": "εἴτε χωριστοῦ ὄντος εἴτε μὴ χωριστοῦ κατὰ μέγεθος",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429b4",
+    "to": "429b5",
+    "line": "429b4",
+    "gr": "τὸ μὲν γὰρ αἰσθητικὸν οὐκ ἄνευ σώματος, ὁ δὲ χωριστός",
+    "says": "Mind is separate, while the power of perceiving is not without body.",
+    "part": "leans"
+   }
+  ],
+  "status": "open here",
+  "why": "He sets the choice aside at the start; later he calls mind separate, in contrast with what is not without body, but does not say whether this is separateness in magnitude or only in account.",
+  "sure": "low",
+  "other": "'Whether... or...' may only say that the inquiry goes ahead either way, so that no question is raised. Or 429b5 may be taken as deciding that mind is separable."
+ },
+ {
+  "q": "What distinguishes the thinking part of the soul?",
+  "raised": [
+   {
+    "from": "429a10",
+    "to": "429a12",
+    "line": "429a12",
+    "gr": "σκεπτέον τίν’ ἔχει διαφοράν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429a21",
+    "to": "429a22",
+    "line": "429a21",
+    "gr": "μηδ’ αὐτοῦ εἶναι φύσιν μηδεμίαν ἀλλ’ ἢ ταύτην, ὅτι δυνατός",
+    "says": "Its only nature is to be capable.",
+    "part": "part"
+   },
+   {
+    "from": "429a24",
+    "to": "429a27",
+    "line": "429a24",
+    "gr": "οὐδὲ μεμῖχθαι εὔλογον αὐτὸν τῷ σώματι",
+    "says": "It is not mixed with the body and has no organ.",
+    "part": "part"
+   },
+   {
+    "from": "429a29",
+    "to": "429b5",
+    "line": "429a29",
+    "gr": "οὐχ ὁμοία ἡ ἀπάθεια τοῦ αἰσθητικοῦ καὶ τοῦ νοητικοῦ",
+    "says": "It is not unaffected in the same way as the power of perceiving, and it is separate while that is not without body.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "It is marked off as unmixed, with no nature but being capable, with no organ, and unaffected in another way than sense; he does not say that this completes the difference, and he compares it only with perceiving.",
+  "sure": "medium",
+  "other": "The marks given may be taken together as his full answer."
+ },
+ {
+  "q": "How does thinking come about?",
+  "raised": [
+   {
+    "from": "429a13",
+    "to": "429a13",
+    "line": "429a13",
+    "gr": "πῶς ποτὲ γίνεται τὸ νοεῖν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429a13",
+    "to": "429a18",
+    "line": "429a15",
+    "gr": "δεκτικὸν δὲ τοῦ εἴδους καὶ δυνάμει τοιοῦτον ἀλλὰ μὴ τοῦτο",
+    "says": "If thinking is like perceiving, the thinking part receives the form and is potentially such as its object.",
+    "part": "part"
+   },
+   {
+    "from": "429b30",
+    "to": "430a2",
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς, ἀλλ’ ἐντελεχείᾳ οὐδέν",
+    "says": "Mind is potentially its objects and actually none of them until it thinks, like a blank tablet.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "Mind receives form, being potentially what its objects are and actually none of them before it thinks; what brings it from the one state to the other is not said in this chapter.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "If mind is simple and unaffected and shares nothing with anything, how will it think, given that thinking is being acted on?",
+  "raised": [
+   {
+    "from": "429b22",
+    "to": "429b26",
+    "line": "429b24",
+    "gr": "πῶς νοήσει, εἰ τὸ νοεῖν πάσχειν τί ἐστιν",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind is simple and unaffected and has nothing in common with anything.",
+    "from": "429b23",
+    "to": "429b24",
+    "line": "429b23",
+    "gr": "ἁπλοῦν ἐστὶ καὶ ἀπαθὲς καὶ μηθενὶ μηθὲν ἔχει κοινόν",
+    "reply": "He does not reject it by name, but says mind is in a way potentially its objects.",
+    "reply_line": "429b30",
+    "reply_gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς"
+   }
+  ],
+  "answers": [
+   {
+    "from": "429b29",
+    "to": "430a2",
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς, ἀλλ’ ἐντελεχείᾳ οὐδέν",
+    "says": "Mind is in a way potentially its objects, and actually nothing before it thinks.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "Mind can think because it is already potentially its objects; how this counts as having something in common with them is left for the reader to work out.",
+  "sure": "medium",
+  "other": "The reply only points back to an earlier distinction, so it may be thought to answer in part."
+ },
+ {
+  "q": "Is mind itself an object of thought?",
+  "raised": [
+   {
+    "from": "429b26",
+    "to": "429b26",
+    "line": "429b26",
+    "gr": "ἔτι δ’ εἰ νοητὸς καὶ αὐτός",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "430a2",
+    "to": "430a5",
+    "line": "430a2",
+    "gr": "αὐτὸς δὲ νοητός ἐστιν ὥσπερ τὰ νοητά",
+    "says": "Mind is thinkable just as its objects are, for without matter what thinks and what is thought are the same.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "He says it is, in the same way as the objects of thought are; that mind is itself without matter is not said outright, though the reason needs it.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If mind is thinkable, will other things have mind, or will mind have something mixed in it that makes it thinkable?",
+  "raised": [
+   {
+    "from": "429b27",
+    "to": "429b29",
+    "line": "429b27",
+    "gr": "ἢ γὰρ τοῖς ἄλλοις νοῦς ὑπάρξει",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "430a6",
+    "to": "430a9",
+    "line": "430a7",
+    "gr": "ἐκείνοις μὲν οὐχ ὑπάρξει νοῦς",
+    "says": "Things with matter will not have mind, because the objects of thought are in them only potentially.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He denies that things with matter will have mind; he does not reply in so many words to the choice that mind has something mixed in, nor say whether things without matter have mind.",
+  "sure": "medium",
+  "other": "This may be only the reasoning behind the question before it and not a separate question."
+ },
+ {
+  "q": "Why does mind not always think?",
+  "raised": [
+   {
+    "from": "430a5",
+    "to": "430a6",
+    "line": "430a5",
+    "gr": "τοῦ δὲ μὴ ἀεὶ νοεῖν τὸ αἴτιον ἐπισκεπτέον",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says the cause must be examined and gives none in this chapter; the Greek does not say when or where it will be.",
+  "sure": "medium",
+  "other": "Since it stands in a parenthesis and is dropped, it can be read as put off to a later place, as Smith's 'later' has it."
+ }
+]

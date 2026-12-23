@@ -1,0 +1,213 @@
+[
+ {
+  "q": "What marks off the part of the soul by which it knows and thinks?",
+  "raised": [
+   {
+    "from": "429a10",
+    "to": "429a12",
+    "line": "429a12",
+    "gr": "σκεπτέον τίν’ ἔχει διαφοράν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind is unmixed, so that it may rule.",
+    "from": "429a18",
+    "to": "429a20",
+    "line": "429a19",
+    "gr": "ὥσπερ φησὶν Ἀναξαγόρας, ἵνα κρατῇ",
+    "reply": "He agrees, and explains ruling as knowing.",
+    "reply_line": "429a19",
+    "reply_gr": "τοῦτο δ’ ἐστὶν ἵνα γνωρίζῃ"
+   },
+   {
+    "who": "those who say the soul is a place of forms",
+    "said": "The soul is a place of forms.",
+    "from": "429a27",
+    "to": "429a29",
+    "line": "429a27",
+    "gr": "τὴν ψυχὴν εἶναι τόπον εἰδῶν",
+    "reply": "Well said, but only of the thinking soul, and only potentially.",
+    "reply_line": "429a28",
+    "reply_gr": "πλὴν ὅτι οὔτε ὅλη ἀλλ’ ἡ νοητική"
+   }
+  ],
+  "answers": [
+   {
+    "from": "429a18",
+    "to": "429a24",
+    "line": "429a21",
+    "gr": "μηδ’ αὐτοῦ εἶναι φύσιν μηδεμίαν ἀλλ’ ἢ ταύτην, ὅτι δυνατός",
+    "says": "It is unmixed and has no nature but that of being able.",
+    "part": "part"
+   },
+   {
+    "from": "429a24",
+    "to": "429a27",
+    "line": "429a24",
+    "gr": "οὐδὲ μεμῖχθαι εὔλογον αὐτὸν τῷ σώματι",
+    "says": "It is not mixed with the body and has no organ.",
+    "part": "part"
+   },
+   {
+    "from": "429a29",
+    "to": "429b5",
+    "line": "429b4",
+    "gr": "τὸ μὲν γὰρ αἰσθητικὸν οὐκ ἄνευ σώματος, ὁ δὲ χωριστός",
+    "says": "It differs from the perceiving part in how it is unaffected, being separate while that is not without body.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "It is unmixed, has no nature but its being able, has no organ, and is unaffected in another way than the perceiving part; whether it is apart in magnitude from the other parts is not settled.",
+  "sure": "medium",
+  "other": "He never says that the question is now answered; the answer is put together from several points."
+ },
+ {
+  "q": "How does thinking come about?",
+  "raised": [
+   {
+    "from": "429a12",
+    "to": "429a13",
+    "line": "429a13",
+    "gr": "καὶ πῶς ποτὲ γίνεται τὸ νοεῖν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429a13",
+    "to": "429a18",
+    "line": "429a15",
+    "gr": "ἀπαθὲς ἄρα δεῖ εἶναι, δεκτικὸν δὲ τοῦ εἴδους",
+    "says": "If thinking is like perceiving, it is by receiving the form while being unaffected.",
+    "part": "part"
+   },
+   {
+    "from": "429b5",
+    "to": "429b9",
+    "line": "429b8",
+    "gr": "ἔστι μὲν καὶ τότε δυνάμει πως",
+    "says": "After learning, mind is potential in another way than before and can think through itself.",
+    "part": "part"
+   },
+   {
+    "from": "429b29",
+    "to": "430a2",
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς",
+    "says": "Mind is potentially its objects and actually nothing before it thinks, like a tablet not yet written on.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "Mind receives the form and is potentially its objects before it thinks; the chapter does not say what brings it from potentially to actually thinking.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Is the thinking part separable, or separable only in account and not in magnitude?",
+  "raised": [
+   {
+    "from": "429a11",
+    "to": "429a12",
+    "line": "429a11",
+    "gr": "εἴτε χωριστοῦ ὄντος εἴτε μὴ χωριστοῦ κατὰ μέγεθος",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is left standing as an alternative; the later statement that mind is separate is set against being 'not without body', and does not say whether it is apart in magnitude.",
+  "sure": "low",
+  "other": "He only mentions the alternative in passing, so it may not count as raised; or 429b5, 'mind is separate', may be meant to settle it."
+ },
+ {
+  "q": "How will mind think, if it is simple, unaffected and has nothing in common with anything, and thinking is being affected?",
+  "raised": [
+   {
+    "from": "429b22",
+    "to": "429b26",
+    "line": "429b24",
+    "gr": "πῶς νοήσει, εἰ τὸ νοεῖν πάσχειν τί ἐστιν",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind is simple and unaffected and has nothing in common with anything.",
+    "from": "429b23",
+    "to": "429b24",
+    "line": "429b23",
+    "gr": "μηθενὶ μηθὲν ἔχει κοινόν, ὥσπερ φησὶν Ἀναξαγόρας",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [
+   {
+    "from": "429b29",
+    "to": "430a2",
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς, ἀλλ’ ἐντελεχείᾳ οὐδέν",
+    "says": "Mind is in a way potentially its objects but actually nothing before it thinks, like a tablet with nothing written on it.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "Mind is potentially the objects of thought and actually none of them before it thinks; just how this removes the need for something in common is not spelled out.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Is mind itself an object of thought?",
+  "raised": [
+   {
+    "from": "429b26",
+    "to": "429b29",
+    "line": "429b26",
+    "gr": "ἔτι δ’ εἰ νοητὸς καὶ αὐτός",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "430a2",
+    "to": "430a9",
+    "line": "430a2",
+    "gr": "καὶ αὐτὸς δὲ νοητός ἐστιν ὥσπερ τὰ νοητά",
+    "says": "Mind is thinkable as its objects are, since in things without matter thinker and thought are the same.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "Yes, as its objects are, and things with matter do not therefore have mind; he does not expressly reply to the other horn, that mind would have something mixed in.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Why is thinking not always going on?",
+  "raised": [
+   {
+    "from": "430a5",
+    "to": "430a6",
+    "line": "430a5",
+    "gr": "τοῦ δὲ μὴ ἀεὶ νοεῖν τὸ αἴτιον ἐπισκεπτέον",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "why": "He says in an aside that the cause must be examined and does not examine it here.",
+  "sure": "medium",
+  "other": "The Greek says only that it must be examined, not that this will be done later, which is Smith's addition; 'open here' would also fit."
+ }
+]
