@@ -1,0 +1,5050 @@
+[
+{
+"n": "486a5",
+"a": {
+"n": "486a5",
+"i": 0,
+"w": "Of the parts of",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486a5",
+"i": 0,
+"w": "Of the parts of animals",
+"rule": "R1",
+"why": "Τῶν ἐν τοῖς ζῴοις μορίων opens the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "486a10",
+"a": {
+"n": "486a10",
+"i": 68,
+"w": "parts that while entire",
+"rule": "R1",
+"why": "τῶν μερῶν = parts; \"those ... that\" is ὅσα, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486a10",
+"i": 67,
+"w": "those parts that while",
+"rule": "R1",
+"why": "τῶν μερῶν = those parts",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 68,
+"by": "R1",
+"rules_dot": 68,
+"links": 68,
+"now": 65
+},
+{
+"n": "486a15",
+"a": {
+"n": "486a15",
+"i": 141,
+"w": "Of animals some resemble",
+"rule": "R1",
+"why": "τῶν ζῴων ἔνια = of animals, some",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486a15",
+"i": 141,
+"w": "Of animals some resemble",
+"rule": "R1",
+"why": "τῶν ζῴων ἔνια = Of animals, some",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 141,
+"by": "R1",
+"rules_dot": 141,
+"links": 141,
+"now": 141
+},
+{
+"n": "486a20",
+"a": {
+"n": "486a20",
+"i": 209,
+"w": "for as the whole",
+"rule": "R1",
+"why": "ἑαυτοῖς has no English of its own; ὁμοίως γὰρ ὥσπερ = for as",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486a20",
+"i": 209,
+"w": "for as the whole",
+"rule": "R1",
+"why": "ἑαυτοῖς has no English of its own; ὁμοίως γὰρ ὥσπερ = for as",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 209,
+"by": "R7",
+"rules_dot": 209,
+"links": 204,
+"now": 203
+},
+{
+"n": "486a25",
+"a": {
+"n": "486a25",
+"i": 286,
+"w": "of fishes and of",
+"rule": "R2",
+"why": "ἰχθύων καὶ ὀρνίθων closes the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486a25",
+"i": 286,
+"w": "of fishes and of birds",
+"rule": "R2",
+"why": "ἰχθύων καὶ ὀρνίθων closes the previous sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 286,
+"by": "R1",
+"rules_dot": 286,
+"links": 286,
+"now": 286
+},
+{
+"n": "486b5",
+"a": {
+"n": "486b5",
+"i": 305,
+"w": "through contrast of the",
+"rule": "R7",
+"why": "ἐν αὑτοῖς = within the limits of genera (291), then mostly the line before down to \"differences\"; παρὰ τὰς ἐναντιώσεις = through contrast",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486b5",
+"i": 305,
+"w": "through contrast of the property",
+"rule": "R7",
+"why": "ἐν αὑτοῖς = Within the limits of genera, then mostly 486a25's English; the line resumes at παρὰ = through",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 305,
+"by": "R7",
+"rules_dot": 305,
+"links": 291,
+"now": 305
+},
+{
+"n": "486b10",
+"a": {
+"n": "486b10",
+"i": 375,
+"w": "some have a long",
+"rule": "R1",
+"why": "τὰ μὲν μακρὸν ἔχει = some have a long",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486b10",
+"i": 375,
+"w": "some have a long bill",
+"rule": "R1",
+"why": "τὰ μὲν μακρὸν ἔχει τὸ ῥύγχος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 375,
+"by": "R1",
+"rules_dot": 375,
+"links": 375,
+"now": 375
+},
+{
+"n": "486b15",
+"a": {
+"n": "486b15",
+"i": 430,
+"w": "go to make up",
+"rule": "R1",
+"why": "συνέστηκεν = go to make up, before ὄγκος = bulk",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486b15",
+"i": 430,
+"w": "go to make up",
+"rule": "R1",
+"why": "πᾶς ὄγκος συνέστηκεν = go to make up the bulk",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 430,
+"by": "R1",
+"rules_dot": 430,
+"links": 430,
+"now": 434
+},
+{
+"n": "486b20",
+"a": {
+"n": "486b20",
+"i": 522,
+"w": "nail to hoof hand",
+"rule": "R1",
+"why": "ὄνυξ πρὸς ὁπλήν = nail to hoof",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486b20",
+"i": 522,
+"w": "nail to hoof",
+"rule": "R1",
+"why": "ὄνυξ πρὸς ὁπλὴν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 522,
+"by": "R1",
+"rules_dot": 522,
+"links": 522,
+"now": 522
+},
+{
+"n": "486b25",
+"a": {
+"n": "486b25",
+"i": 583,
+"w": "that differ in position",
+"rule": "R1",
+"why": "κείμενα οὐχ ὡσαύτως = differ in position, with its opening \"that\"",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "486b25",
+"i": 583,
+"w": "that differ in position",
+"rule": "R1",
+"why": "κείμενα οὐχ ὡσαύτως = differ in position, with the step back over that",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 584,
+"by": "R1",
+"rules_dot": 584,
+"links": 584,
+"now": 583
+},
+{
+"n": "487a1",
+"a": {
+"n": "487a1",
+"i": 596,
+"w": "close to the thighs",
+"rule": "R3",
+"why": "577 + round(20/24 x 23); πρὸς τοῖς μηροῖς = close to the thighs",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487a1",
+"i": 596,
+"w": "close to the thighs",
+"rule": "R3",
+"why": "577 + round(20/24 x 23) = 596; πρὸς τοῖς μηροῖς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 596,
+"by": "R3",
+"rules_dot": 596,
+"links": 596,
+"now": 600
+},
+{
+"n": "487a5",
+"a": {
+"n": "487a5",
+"i": 659,
+"w": "the like and also",
+"rule": "R2",
+"why": "τὰ τούτοις ἀνάλογον = the like",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487a5",
+"i": 659,
+"w": "the like and also",
+"rule": "R1",
+"why": "τὰ τούτοις ἀνάλογον = the like; the καὶ is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 659,
+"by": "R1",
+"rules_dot": 659,
+"links": 659,
+"now": 659
+},
+{
+"n": "487a10",
+"a": {
+"n": "487a10",
+"i": 725,
+"w": "to these",
+"rule": "R2",
+"why": "τούτοις = to these, the whole line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487a10",
+"i": 725,
+"w": "to these Animals differ",
+"rule": "R2",
+"why": "τούτοις = to these, the whole line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 725,
+"by": "R1",
+"rules_dot": 725,
+"links": 725,
+"now": 724
+},
+{
+"n": "487a15",
+"a": {
+"n": "487a15",
+"i": 783,
+"w": "in actions performed For",
+"rule": "R2",
+"why": "καὶ τὰς πράξεις = in actions",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487a15",
+"i": 783,
+"w": "in actions performed",
+"rule": "R1",
+"why": "καὶ τὰς πράξεις = in actions",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 784,
+"by": "R1",
+"rules_dot": 784,
+"links": 784,
+"now": 783
+},
+{
+"n": "487a20",
+"a": {
+"n": "487a20",
+"i": 852,
+"w": "spend their days in",
+"rule": "R1",
+"why": "τὴν διατριβὴν = spend their days; \"and\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487a20",
+"i": 852,
+"w": "spend their days in",
+"rule": "R1",
+"why": "τὴν διατριβὴν = spend their days; the καὶ is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 852,
+"by": "R1",
+"rules_dot": 852,
+"links": 852,
+"now": 851
+},
+{
+"n": "487a25",
+"a": {
+"n": "487a25",
+"i": 922,
+"w": "but for all that",
+"rule": "R1",
+"why": "οὐ μέντοι = but ... not",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487a25",
+"i": 922,
+"w": "but for all that",
+"rule": "R1",
+"why": "οὐ μέντοι = but for all that ... not",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 922,
+"by": "R6",
+"rules_dot": 922,
+"links": 925,
+"now": 922
+},
+{
+"n": "487a30",
+"a": {
+"n": "487a30",
+"i": 995,
+"w": "man and all such",
+"rule": "R1",
+"why": "ἄνθρωπος καὶ πάντα = man and all",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487a30",
+"i": 995,
+"w": "man and all such",
+"rule": "R1",
+"why": "ἄνθρωπος καὶ πάντα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 995,
+"by": "R1",
+"rules_dot": 995,
+"links": 995,
+"now": 995
+},
+{
+"n": "487b1",
+"a": {
+"n": "487b1",
+"i": 1063,
+"w": "has been said derive",
+"rule": "R3",
+"why": "1057 + round(4/24 x 34)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487b1",
+"i": 1063,
+"w": "has been said derive",
+"rule": "R3",
+"why": "1057 + round(4/24 x 34) = 1063; many, two words back, is the line's true start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1063,
+"by": "R3",
+"rules_dot": 1063,
+"links": 1061,
+"now": 1091
+},
+{
+"n": "487b5",
+"a": {
+"n": "487b5",
+"i": 1114,
+"w": "with river worms for",
+"rule": "R1",
+"why": "ἐπὶ τῶν ἐν τοῖς ποταμοῖς = with river worms; \"as\" is οἷον, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487b5",
+"i": 1114,
+"w": "with river worms",
+"rule": "R1",
+"why": "ἐπὶ τῶν ἐν τοῖς ποταμοῖς ἀσκαρίδων = with river worms; οἷον is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1114,
+"by": "R1",
+"rules_dot": 1114,
+"links": 1114,
+"now": 1110
+},
+{
+"n": "487b10",
+"a": {
+"n": "487b10",
+"i": 1185,
+"w": "sensibility as a proof",
+"rule": "R2",
+"why": "αἴσθησιν = sensibility; \"a certain\" is τινά, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487b10",
+"i": 1185,
+"w": "sensibility as a proof",
+"rule": "R2",
+"why": "αἴσθησιν = sensibility closes the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1185,
+"by": "R1",
+"rules_dot": 1185,
+"links": 1185,
+"now": 1185
+},
+{
+"n": "487b15",
+"a": {
+"n": "487b15",
+"i": 1270,
+"w": "the so-called holothuria Some",
+"rule": "R2",
+"why": "τὰ καλούμενα ὁλοθούρια = the so-called holothuria",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487b15",
+"i": 1270,
+"w": "the so-called holothuria",
+"rule": "R1",
+"why": "τὰ καλούμενα ὁλοθούρια",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1270,
+"by": "R1",
+"rules_dot": 1270,
+"links": 1270,
+"now": 1270
+},
+{
+"n": "487b20",
+"a": {
+"n": "487b20",
+"i": 1336,
+"w": "one from another others",
+"rule": "R2",
+"why": "ἀλλήλων = one from another",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487b20",
+"i": 1336,
+"w": "one from another others",
+"rule": "R2",
+"why": "ἀλλήλων = one from another",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1336,
+"by": "R1",
+"rules_dot": 1336,
+"links": 1336,
+"now": 1336
+},
+{
+"n": "487b25",
+"a": {
+"n": "487b25",
+"i": 1402,
+"w": "and are therefore called",
+"rule": "R1",
+"why": "οἳ διὰ τοῦτο καλοῦνται = and are therefore called",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487b25",
+"i": 1402,
+"w": "and are therefore called",
+"rule": "R1",
+"why": "οἳ διὰ τοῦτο καλοῦνται = and are therefore called",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1402,
+"by": "R1",
+"rules_dot": 1402,
+"links": 1402,
+"now": 1402
+},
+{
+"n": "487b30",
+"a": {
+"n": "487b30",
+"i": 1471,
+"w": "only after rainy weather",
+"rule": "R1",
+"why": "ὅταν ὕσῃ = only after rainy weather",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "487b30",
+"i": 1471,
+"w": "only after rainy weather",
+"rule": "R1",
+"why": "ὅταν ὕσῃ = only after rainy weather",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1471,
+"by": "R1",
+"rules_dot": 1471,
+"links": 1471,
+"now": 1471
+},
+{
+"n": "488a1",
+"a": {
+"n": "488a1",
+"i": 1544,
+"w": "be fitted for a",
+"rule": "R3",
+"why": "1529 + round(8/18 x 34)",
+"free": false,
+"objection": {
+"i": 1534,
+"w": "solitary whether they be",
+"why": "μοναδικά = solitary opens the line; the fraction falls inside the English of πλωτά"
+}
+},
+"b": {
+"n": "488a1",
+"i": 1544,
+"w": "be fitted for a",
+"rule": "R3",
+"why": "1529 + round(8/18 x 34) = 1544",
+"free": false,
+"objection": {
+"i": 1532,
+"w": "some are solitary whether",
+"why": "the line opens with μοναδικά; the fraction falls inside the phrase for πλωτά, late in the line"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 1534,
+"rules": 1542,
+"by": "R3",
+"rules_dot": 1542,
+"links": 1534,
+"now": 1563
+},
+{
+"n": "488a5",
+"a": {
+"n": "488a5",
+"i": 1601,
+"w": "no bird furnished with",
+"rule": "R1",
+"why": "γαμψώνυχον οὐδὲν = no bird furnished with crooked talons",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488a5",
+"i": 1601,
+"w": "no bird furnished with",
+"rule": "R1",
+"why": "γαμψώνυχον οὐδὲν = no bird furnished with crooked talons",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1597,
+"by": "R1",
+"rules_dot": 1597,
+"links": 1597,
+"now": 1601
+},
+{
+"n": "488a10",
+"a": {
+"n": "488a10",
+"i": 1680,
+"w": "the wasp the ant",
+"rule": "R2",
+"why": "σφήξ, μύρμηξ = the wasp, the ant",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488a10",
+"i": 1680,
+"w": "the wasp the ant",
+"rule": "R1",
+"why": "σφήξ, μύρμηξ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1680,
+"by": "R1",
+"rules_dot": 1680,
+"links": 1680,
+"now": 1680
+},
+{
+"n": "488a15",
+"a": {
+"n": "488a15",
+"i": 1756,
+"w": "some graminivorous some omnivorous",
+"rule": "R1",
+"why": "τὰ δὲ καρποφάγα = some graminivorous",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488a15",
+"i": 1756,
+"w": "some graminivorous some omnivorous",
+"rule": "R1",
+"why": "τὰ δὲ καρποφάγα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1756,
+"by": "R1",
+"rules_dot": 1756,
+"links": 1756,
+"now": 1756
+},
+{
+"n": "488a20",
+"a": {
+"n": "488a20",
+"i": 1804,
+"w": "others treasure it up",
+"rule": "R1",
+"why": "τὰ δὲ θησαυριστικά = others treasure it up",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488a20",
+"i": 1804,
+"w": "others treasure it up",
+"rule": "R1",
+"why": "τὰ δὲ θησαυριστικὰ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1802,
+"by": "R1",
+"rules_dot": 1802,
+"links": 1802,
+"now": 1804
+},
+{
+"n": "488a25",
+"a": {
+"n": "488a25",
+"i": 1879,
+"w": "make to themselves holes",
+"rule": "R1",
+"why": "τρηματώδη = make holes; \"Some\" is τὰ, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488a25",
+"i": 1879,
+"w": "make to themselves holes",
+"rule": "R1",
+"why": "τρηματώδη = make to themselves holes; Some is the τὰ at the end of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1879,
+"by": "R1",
+"rules_dot": 1879,
+"links": 1879,
+"now": 1879
+},
+{
+"n": "488a30",
+"a": {
+"n": "488a30",
+"i": 1951,
+"w": "For whenever a race",
+"rule": "R1",
+"why": "πάντα γὰρ ὅσα = for, whenever",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488a30",
+"i": 1951,
+"w": "For whenever a race",
+"rule": "R1",
+"why": "πάντα γὰρ ὅσα = For, whenever",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1952,
+"by": "R6",
+"rules_dot": 1952,
+"links": 1959,
+"now": 1951
+},
+{
+"n": "488b1",
+"a": {
+"n": "488b1",
+"i": 2034,
+"w": "animals without exception exercise",
+"rule": "R3",
+"why": "2032 + round(1/11 x 21)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488b1",
+"i": 2034,
+"w": "animals without exception",
+"rule": "R3",
+"why": "2032 + round(1/11 x 21) = 2034; κοινὸν = without exception",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2034,
+"by": "R3",
+"rules_dot": 2035,
+"links": 2035,
+"now": 2053
+},
+{
+"n": "488b5",
+"a": {
+"n": "488b5",
+"i": 2093,
+"w": "others are inclined to",
+"rule": "R1",
+"why": "τὰ δ' ἁγνευτικά = others are inclined to chastity",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488b5",
+"i": 2093,
+"w": "others are inclined to",
+"rule": "R1",
+"why": "τὰ δ' ἁγνευτικά",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2093,
+"by": "R1",
+"rules_dot": 2093,
+"links": 2093,
+"now": 2093
+},
+{
+"n": "488b10",
+"a": {
+"n": "488b10",
+"i": 2168,
+"w": "such as merely have",
+"rule": "R1",
+"why": "ὅσα = such as; \"the latter kind\" is φυλακτικά, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488b10",
+"i": 2168,
+"w": "such as merely have",
+"rule": "R1",
+"why": "ὅσα = such as",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2168,
+"by": "R7",
+"rules_dot": 2168,
+"links": 2162,
+"now": 2167
+},
+{
+"n": "488b15",
+"a": {
+"n": "488b15",
+"i": 2215,
+"w": "some are intelligent and",
+"rule": "R1",
+"why": "τὰ δὲ φρόνιμα = some are intelligent",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488b15",
+"i": 2215,
+"w": "some are intelligent and",
+"rule": "R1",
+"why": "τὰ δὲ φρόνιμα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2215,
+"by": "R1",
+"rules_dot": 2215,
+"links": 2215,
+"now": 2215
+},
+{
+"n": "488b20",
+"a": {
+"n": "488b20",
+"i": 2281,
+"w": "racial characteristics Further some",
+"rule": "R2",
+"why": "φύσεως = racial characteristics; \"its\" is αὑτοῦ, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488b20",
+"i": 2281,
+"w": "racial characteristics Further some",
+"rule": "R2",
+"why": "φύσεως = racial characteristics; its is αὑτοῦ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2282,
+"by": "R1",
+"rules_dot": 2282,
+"links": 2282,
+"now": 2282
+},
+{
+"n": "488b25",
+"a": {
+"n": "488b25",
+"i": 2337,
+"w": "Many animals have memory",
+"rule": "R7",
+"why": "τῶν ζῴων = of all animals (2328), then the line before to the sentence end; the line's next sentence starts here",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488b25",
+"i": 2337,
+"w": "Many animals have memory",
+"rule": "R7",
+"why": "of all animals is followed by six words of 488b24, to the sentence end",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2337,
+"by": "R7",
+"rules_dot": 2337,
+"links": 2328,
+"now": 2328
+},
+{
+"n": "488b29",
+"a": {
+"n": "488b29",
+"i": 0,
+"w": "Common to all animals",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488b29",
+"i": 0,
+"w": "Common to all animals",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 1,
+"now": 0
+},
+{
+"n": "488b30",
+"a": {
+"n": "488b30",
+"i": 10,
+"w": "food and the organs",
+"rule": "R1",
+"why": "τροφὴν καὶ εἰς ὃ = food and the organs whereinto",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "488b30",
+"i": 10,
+"w": "food and the organs",
+"rule": "R1",
+"why": "τροφὴν καὶ εἰς ὃ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R1",
+"rules_dot": 10,
+"links": 10,
+"now": 10
+},
+{
+"n": "489a1",
+"a": {
+"n": "489a1",
+"i": 85,
+"w": "statement does not apply",
+"rule": "R3",
+"why": "83 + round(1/5 x 8), taking \"for this statement ... all\" as the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489a1",
+"i": 85,
+"w": "statement does not apply",
+"rule": "R3",
+"why": "83 + round(1/5 x 8) = 85",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 85,
+"by": "R3",
+"rules_dot": 86,
+"links": 83,
+"now": 91
+},
+{
+"n": "489a5",
+"a": {
+"n": "489a5",
+"i": 158,
+"w": "but such as have",
+"rule": "R1",
+"why": "ὅσα δὲ ταύτης = but such as have",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489a5",
+"i": 158,
+"w": "but such as have",
+"rule": "R1",
+"why": "ὅσα δὲ ταύτης = but such as have",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 158,
+"by": "R1",
+"rules_dot": 158,
+"links": 158,
+"now": 158
+},
+{
+"n": "489a10",
+"a": {
+"n": "489a10",
+"i": 18,
+"w": "and of animals capable",
+"rule": "R1",
+"why": "καὶ τούτων ἐν οἷς = and of animals",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489a10",
+"i": 18,
+"w": "and of animals capable",
+"rule": "R1",
+"why": "καὶ τούτων ἐν οἷς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 18,
+"by": "R1",
+"rules_dot": 18,
+"links": 18,
+"now": 18
+},
+{
+"n": "489a15",
+"a": {
+"n": "489a15",
+"i": 72,
+"w": "The above-mentioned organs then",
+"rule": "R6",
+"why": "ὅσα ... μόρια = the organs; line and sentence open together",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489a15",
+"i": 77,
+"w": "the most indispensable parts",
+"rule": "R1",
+"why": "ἀναγκαιότατα μόρια = the most indispensable parts",
+"free": false,
+"objection": {
+"i": 72,
+"w": "The above-mentioned organs then",
+"why": "the line opens the Greek sentence and the English paragraph; only ταῦτ' ἐστίν, from the sentence's end, has been moved in front"
+}
+},
+"gap": 5,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 77,
+"by": "R1",
+"rules_dot": 77,
+"links": 77,
+"now": 72
+},
+{
+"n": "489a20",
+"a": {
+"n": "489a20",
+"i": 0,
+"w": "Every animal is supplied",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489a20",
+"i": 0,
+"w": "Every animal is supplied",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "489a25",
+"a": {
+"n": "489a25",
+"i": 84,
+"w": "and generally with animals",
+"rule": "R7",
+"why": "τινί = something (80), then \"of the kind\" is the line before; καὶ ὅλως = and generally",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489a25",
+"i": 84,
+"w": "and generally with animals",
+"rule": "R7",
+"why": "τινί = something, then of the kind is 489a24's τοιούτῳ; the line resumes at καὶ ὅλως",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 82,
+"by": "R1",
+"rules_dot": 82,
+"links": 82,
+"now": 83
+},
+{
+"n": "489a30",
+"a": {
+"n": "489a30",
+"i": 171,
+"w": "Again some animals are",
+"rule": "R1",
+"why": "πρὸς δὲ τούτοις = again",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489a30",
+"i": 171,
+"w": "Again some animals are",
+"rule": "R1",
+"why": "Πρὸς δὲ τούτοις = Again",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 171,
+"by": "R1",
+"rules_dot": 171,
+"links": 171,
+"now": 171
+},
+{
+"n": "489a35",
+"a": {
+"n": "489a35",
+"i": 7,
+"w": "others vermiparous or 'grub-bearing'",
+"rule": "R1",
+"why": "τὰ δὲ σκωληκοτόκα = others vermiparous",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489a35",
+"i": 7,
+"w": "others vermiparous or",
+"rule": "R1",
+"why": "τὰ δὲ σκωληκοτόκα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 7,
+"by": "R1",
+"rules_dot": 7,
+"links": 7,
+"now": null
+},
+{
+"n": "489b1",
+"a": {
+"n": "489b1",
+"i": 19,
+"w": "the seal and all",
+"rule": "R3",
+"why": "0 + round(16/35 x 41); καὶ φώκη = the seal",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489b1",
+"i": 19,
+"w": "the seal and all",
+"rule": "R3",
+"why": "0 + round(16/35 x 41) = 19; καὶ φώκη",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 19,
+"by": "R3",
+"rules_dot": 19,
+"links": 19,
+"now": 11
+},
+{
+"n": "489b5",
+"a": {
+"n": "489b5",
+"i": 69,
+"w": "whale with the air-passage",
+"rule": "R1",
+"why": "φάλαινα = whale; the article stands in the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489b5",
+"i": 69,
+"w": "whale with the air-passage",
+"rule": "R1",
+"why": "φάλαινα = whale; its article ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 73,
+"by": "R7",
+"rules_dot": 73,
+"links": 69,
+"now": 76
+},
+{
+"n": "489b10",
+"a": {
+"n": "489b10",
+"i": 163,
+"w": "growth of the embryo",
+"rule": "R2",
+"why": "αὐξανομένου τοῦ κυήματος = growth of the embryo",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489b10",
+"i": 163,
+"w": "growth of the embryo",
+"rule": "R2",
+"why": "αὐξανομένου τοῦ κυήματος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 163,
+"by": "R1",
+"rules_dot": 163,
+"links": 163,
+"now": 162
+},
+{
+"n": "489b15",
+"a": {
+"n": "489b15",
+"i": 239,
+"w": "birds' eggs others are",
+"rule": "R1",
+"why": "τῶν ὀρνίθων = birds' eggs; \"such as\" is οἷον τὰ, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489b15",
+"i": 239,
+"w": "birds' eggs others are",
+"rule": "R1",
+"why": "τῶν ὀρνίθων = birds'; οἷον is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 239,
+"by": "R1",
+"rules_dot": 239,
+"links": 239,
+"now": 224
+},
+{
+"n": "489b20",
+"a": {
+"n": "489b20",
+"i": 299,
+"w": "Of such as have",
+"rule": "R1",
+"why": "καὶ τῶν ἐχόντων = of such as have feet",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489b20",
+"i": 299,
+"w": "Of such as have",
+"rule": "R1",
+"why": "καὶ τῶν ἐχόντων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 299,
+"by": "R1",
+"rules_dot": 299,
+"links": 299,
+"now": 299
+},
+{
+"n": "489b25",
+"a": {
+"n": "489b25",
+"i": 372,
+"w": "fins two above on",
+"rule": "R1",
+"why": "πτερύγια, δύο = fins, two",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489b25",
+"i": 372,
+"w": "fins two above on",
+"rule": "R1",
+"why": "πτερύγια, δύο μὲν ἄνω",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 372,
+"by": "R1",
+"rules_dot": 372,
+"links": 372,
+"now": 366
+},
+{
+"n": "489b30",
+"a": {
+"n": "489b30",
+"i": 438,
+"w": "Of the shark-kind some",
+"rule": "R7",
+"why": "νέουσιν = swim (430), then the line before to the sentence end; Τῶν δὲ σελαχῶν = of the shark-kind",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489b30",
+"i": 438,
+"w": "Of the shark-kind some",
+"rule": "R7",
+"why": "νέουσιν = swim, then seven words of 489b29 to the sentence end",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 438,
+"by": "R7",
+"rules_dot": 438,
+"links": 430,
+"now": 438
+},
+{
+"n": "489b35",
+"a": {
+"n": "489b35",
+"i": 524,
+"w": "fins as well and",
+"rule": "R1",
+"why": "πτερυγίοις = fins; \"their\" is τοῖς, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "489b35",
+"i": 524,
+"w": "fins as well and",
+"rule": "R1",
+"why": "πτερυγίοις = fins; καὶ τοῖς ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 530,
+"by": "R7",
+"rules_dot": 530,
+"links": 524,
+"now": 522
+},
+{
+"n": "490a1",
+"a": {
+"n": "490a1",
+"i": 549,
+"w": "the calamary and by",
+"rule": "R3",
+"why": "497 + round(23/24 x 54); πολύπους itself is not translated here",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490a1",
+"i": 549,
+"w": "the calamary and by",
+"rule": "R3",
+"why": "497 + round(23/24 x 54) = 549; the first πολύπους is not translated",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 549,
+"by": "R3",
+"rules_dot": 548,
+"links": 555,
+"now": 567
+},
+{
+"n": "490a5",
+"a": {
+"n": "490a5",
+"i": 617,
+"w": "to compare little with",
+"rule": "R7",
+"why": "οὐραῖον = tail (611), then the line before to \"sheat-fish\"; ὡς μικρὸν εἰκάσαι = to compare little",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490a5",
+"i": 617,
+"w": "to compare little with",
+"rule": "R7",
+"why": "οὐραῖον = tail, then resembles that of the sheat-fish is 490a4's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 617,
+"by": "R7",
+"rules_dot": 617,
+"links": 611,
+"now": 609
+},
+{
+"n": "490a10",
+"a": {
+"n": "490a10",
+"i": 684,
+"w": "The creatures that have",
+"rule": "R1",
+"why": "τὰ μὲν πτερωτά = the creatures that have feathered wings",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490a10",
+"i": 684,
+"w": "The creatures that have",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 684,
+"by": "R6",
+"rules_dot": 684,
+"links": 686,
+"now": 684
+},
+{
+"n": "490a15",
+"a": {
+"n": "490a15",
+"i": 771,
+"w": "like the cockchafer and",
+"rule": "R7",
+"why": "πτερά = wings (765), then \"in a sheath or shard\" is the line before; οἷον αἱ μηλολόνθαι = like the cockchafer",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490a15",
+"i": 771,
+"w": "like the cockchafer and",
+"rule": "R7",
+"why": "πτερά = wings, then in a sheath or shard is 490a14's ἐν ἐλύτρῳ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 771,
+"by": "R7",
+"rules_dot": 771,
+"links": 765,
+"now": 761
+},
+{
+"n": "490a20",
+"a": {
+"n": "490a20",
+"i": 825,
+"w": "have the sting in",
+"rule": "R1",
+"why": "ἔχει τὰ κέντρα = have the sting, before \"in front\"",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490a20",
+"i": 825,
+"w": "have the sting in",
+"rule": "R1",
+"why": "ἔμπροσθεν ἔχει τὰ κέντρα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 825,
+"by": "R1",
+"rules_dot": 825,
+"links": 825,
+"now": 823
+},
+{
+"n": "490a25",
+"a": {
+"n": "490a25",
+"i": 898,
+"w": "sea are larger than",
+"rule": "R1",
+"why": "θαλάττῃ = sea; the article stands in the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490a25",
+"i": 898,
+"w": "sea are larger than",
+"rule": "R1",
+"why": "θαλάττῃ = sea; ἐν τῇ ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 897,
+"by": "R1",
+"rules_dot": 897,
+"links": 897,
+"now": 893
+},
+{
+"n": "490a30",
+"a": {
+"n": "490a30",
+"i": 957,
+"w": "four fins Creatures that",
+"rule": "R2",
+"why": "τέτταρσι πτερυγίοις = four fins",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490a30",
+"i": 957,
+"w": "four fins Creatures that",
+"rule": "R2",
+"why": "τέτταρσι πτερυγίοις",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 957,
+"by": "R1",
+"rules_dot": 957,
+"links": 957,
+"now": 959
+},
+{
+"n": "490b1",
+"a": {
+"n": "490b1",
+"i": 1030,
+"w": "feet and four wings",
+"rule": "R3",
+"why": "1004 + round(21/24 x 30); ποσὶ καὶ πτεροῖς = feet and wings",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490b1",
+"i": 1030,
+"w": "feet and four wings",
+"rule": "R3",
+"why": "1004 + round(21/24 x 30) = 1030; ποσὶ καὶ πτεροῖς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1030,
+"by": "R3",
+"rules_dot": 1034,
+"links": 1030,
+"now": 1004
+},
+{
+"n": "490b5",
+"a": {
+"n": "490b5",
+"i": 1083,
+"w": "And animals in general",
+"rule": "R1",
+"why": "ἄλλα ζῷα = animals in general, with the opening \"and\"",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490b5",
+"i": 1083,
+"w": "And animals in general",
+"rule": "R1",
+"why": "οὖν ἄλλα ζῷα = And animals in general",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1083,
+"by": "R6",
+"rules_dot": 1083,
+"links": 1085,
+"now": 1083
+},
+{
+"n": "490b7",
+"a": {
+"n": "490b7",
+"i": 0,
+"w": "Very extensive genera of",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490b7",
+"i": 0,
+"w": "Very extensive genera of",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "490b10",
+"a": {
+"n": "490b10",
+"i": 29,
+"w": "There is another genus",
+"rule": "R1",
+"why": "ἐστὶ = there is; only half the words to \"genus\" are the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490b10",
+"i": 29,
+"w": "There is another genus",
+"rule": "R1",
+"why": "ἐστὶ = There is",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 29,
+"by": "R1",
+"rules_dot": 29,
+"links": 29,
+"now": 33
+},
+{
+"n": "490b15",
+"a": {
+"n": "490b15",
+"i": 96,
+"w": "have feet have a",
+"rule": "R1",
+"why": "ἔχει = have",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490b15",
+"i": 96,
+"w": "have feet have a",
+"rule": "R2",
+"why": "ἔχει = have",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 96,
+"by": "R1",
+"rules_dot": 96,
+"links": 96,
+"now": 96
+},
+{
+"n": "490b20",
+"a": {
+"n": "490b20",
+"i": 170,
+"w": "wings are blooded without",
+"rule": "R1",
+"why": "πτερωτά = wings; \"unprovided with\" is μή, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490b20",
+"i": 170,
+"w": "wings are blooded without",
+"rule": "R1",
+"why": "πτερωτὰ = wings; μὴ is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 169,
+"by": "R1",
+"rules_dot": 169,
+"links": 169,
+"now": 170
+},
+{
+"n": "490b25",
+"a": {
+"n": "490b25",
+"i": 261,
+"w": "are oviparous the adder",
+"rule": "R7",
+"why": "ὄφεις = serpents (258), then \"in general\" is ἄλλοι, line before; ᾠοτοκοῦσιν = are oviparous",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490b25",
+"i": 261,
+"w": "are oviparous the adder",
+"rule": "R7",
+"why": "ὄφεις = Serpents, then in general is 490b24's οἱ ἄλλοι; ᾠοτοκοῦσιν = are oviparous",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 258,
+"by": "R6",
+"rules_dot": 258,
+"links": 260,
+"now": 261
+},
+{
+"n": "490b30",
+"a": {
+"n": "490b30",
+"i": 314,
+"w": "perform the office of",
+"rule": "R1",
+"why": "χρείαν παρέχουσιν = perform the office",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "490b30",
+"i": 314,
+"w": "perform the office of",
+"rule": "R1",
+"why": "χρείαν παρέχουσιν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 314,
+"by": "R1",
+"rules_dot": 314,
+"links": 314,
+"now": 314
+},
+{
+"n": "491a1",
+"a": {
+"n": "491a1",
+"i": 381,
+"w": "all creatures that have",
+"rule": "R3",
+"why": "348 + round(24/55 x 75); τοῖς λοφούροις = all creatures that have bushy manes",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491a1",
+"i": 381,
+"w": "all creatures that have",
+"rule": "R3",
+"why": "348 + round(24/55 x 75) = 381; ἐπὶ τοῖς λοφούροις",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 381,
+"by": "R3",
+"rules_dot": 388,
+"links": 379,
+"now": 348
+},
+{
+"n": "491a5",
+"a": {
+"n": "491a5",
+"i": 447,
+"w": "we must take animals",
+"rule": "R6",
+"why": "λαμβάνοντας ἀνάγκη = must take; clause opens with this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491a5",
+"i": 447,
+"w": "we must take animals",
+"rule": "R1",
+"why": "χωρὶς λαμβάνοντας ἀνάγκη = we must take species by species",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 447,
+"by": "R6",
+"rules_dot": 447,
+"links": 448,
+"now": 447
+},
+{
+"n": "491a10",
+"a": {
+"n": "491a10",
+"i": 501,
+"w": "of distinctive character and",
+"rule": "R1",
+"why": "διαφορὰς = distinctive character",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491a10",
+"i": 501,
+"w": "of distinctive character and",
+"rule": "R1",
+"why": "διαφορὰς = distinctive character",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 507,
+"by": "R4",
+"rules_dot": 507,
+"links": 503,
+"now": 502
+},
+{
+"n": "491a15",
+"a": {
+"n": "491a15",
+"i": 572,
+"w": "constituent parts of animals",
+"rule": "R1",
+"why": "μέρη ... ἐξ ὧν συνέστηκεν = constituent parts; the article is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491a15",
+"i": 572,
+"w": "constituent parts of animals",
+"rule": "R1",
+"why": "μέρη ... ἐξ ὧν συνέστηκεν = constituent parts",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 573,
+"by": "R1",
+"rules_dot": 573,
+"links": 573,
+"now": 573
+},
+{
+"n": "491a20",
+"a": {
+"n": "491a20",
+"i": 658,
+"w": "we must take into",
+"rule": "R1",
+"why": "ληπτέον = we must take into consideration, before μέρη and ἀνθρώπου",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491a20",
+"i": 658,
+"w": "we must take into",
+"rule": "R1",
+"why": "ἀνθρώπου μέρη ληπτέον; ληπτέον = we must take",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 658,
+"by": "R6",
+"rules_dot": 658,
+"links": 660,
+"now": 666
+},
+{
+"n": "491a25",
+"a": {
+"n": "491a25",
+"i": 731,
+"w": "combining rational notions with",
+"rule": "R1",
+"why": "λόγον ἔχειν μετὰ = combining rational notions with; \"of\" is τοῦ, line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491a25",
+"i": 731,
+"w": "combining rational notions with",
+"rule": "R1",
+"why": "λόγον ἔχειν μετὰ; of is the τοῦ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 731,
+"by": "R1",
+"rules_dot": 731,
+"links": 731,
+"now": 732
+},
+{
+"n": "491a27",
+"a": {
+"n": "491a27",
+"i": 0,
+"w": "The chief parts into",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491a27",
+"i": 0,
+"w": "The chief parts into",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "491a30",
+"a": {
+"n": "491a30",
+"i": 27,
+"w": "which is called the",
+"rule": "R2",
+"why": "ὃ καλεῖται θώραξ = which is called the thorax; only half the words to \"legs\" are earlier lines'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491a30",
+"i": 27,
+"w": "which is called the",
+"rule": "R2",
+"why": "ὃ καλεῖται θώραξ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 27,
+"by": "R1",
+"rules_dot": 27,
+"links": 27,
+"now": 27
+},
+{
+"n": "491b1",
+"a": {
+"n": "491b1",
+"i": 108,
+"w": "is hollow The skull",
+"rule": "R3",
+"why": "100 + round(10/12 x 10)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491b1",
+"i": 108,
+"w": "is hollow The skull",
+"rule": "R3",
+"why": "100 + round(10/12 x 10) = 108",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 108,
+"by": "R3",
+"rules_dot": 108,
+"links": 107,
+"now": 110
+},
+{
+"n": "491b5",
+"a": {
+"n": "491b5",
+"i": 163,
+"w": "devoid of suture altogether",
+"rule": "R2",
+"why": "οὐδεμίαν ἔχουσα ῥαφήν = devoid of suture",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491b5",
+"i": 163,
+"w": "devoid of suture altogether",
+"rule": "R2",
+"why": "οὐδεμίαν ἔχουσα ῥαφήν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 163,
+"by": "R1",
+"rules_dot": 163,
+"links": 163,
+"now": 163
+},
+{
+"n": "491b9",
+"a": {
+"n": "491b9",
+"i": 0,
+"w": "The part that lies",
+"rule": "R1",
+"why": "line opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491b9",
+"i": 0,
+"w": "The part that lies",
+"rule": "R1",
+"why": "sentence opens",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "491b10",
+"a": {
+"n": "491b10",
+"i": 16,
+"w": "man only for the",
+"rule": "R2",
+"why": "ἀνθρώπου = man; τῶν ἄλλων ζῴων has no English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491b10",
+"i": 15,
+"w": "of man only for",
+"rule": "R1",
+"why": "τῶν ἄλλων ζῴων has no English; ἀνθρώπου = of man",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 14,
+"by": "R1",
+"rules_dot": 14,
+"links": 14,
+"now": 16
+},
+{
+"n": "491b15",
+"a": {
+"n": "491b15",
+"i": 6,
+"w": "Straight eyebrows are a",
+"rule": "R1",
+"why": "αἱ μὲν εὐθεῖαι = straight eyebrows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491b15",
+"i": 6,
+"w": "Straight eyebrows are a",
+"rule": "R1",
+"why": "αἱ μὲν εὐθεῖαι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 6,
+"by": "R1",
+"rules_dot": 6,
+"links": 6,
+"now": 6
+},
+{
+"n": "491b20",
+"a": {
+"n": "491b20",
+"i": 70,
+"w": "on the edges of",
+"rule": "R1",
+"why": "αἱ ἔσχαται = on the edges",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491b20",
+"i": 70,
+"w": "on the edges of",
+"rule": "R1",
+"why": "αἱ ἔσχαται = on the edges",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 67,
+"by": "R6",
+"rules_dot": 67,
+"links": 69,
+"now": 71
+},
+{
+"n": "491b25",
+"a": {
+"n": "491b25",
+"i": 153,
+"w": "if the side toward",
+"rule": "R1",
+"why": "ἂν δ' = if",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491b25",
+"i": 153,
+"w": "if the side toward",
+"rule": "R1",
+"why": "ἂν δ' = if",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 152,
+"by": "R4",
+"rules_dot": 151,
+"links": 161,
+"now": 153
+},
+{
+"n": "491b30",
+"a": {
+"n": "491b30",
+"i": 234,
+"w": "see and has no",
+"rule": "R1",
+"why": "ὁρᾷ = see; the negative οὔθ' stands in the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "491b30",
+"i": 232,
+"w": "it cannot see and",
+"rule": "R1",
+"why": "ὁρᾷ = it ... see",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 232,
+"by": "R1",
+"rules_dot": 232,
+"links": 232,
+"now": 232
+},
+{
+"n": "492a1",
+"a": {
+"n": "492a1",
+"i": 1,
+"w": "the eye the white",
+"rule": "R3",
+"why": "1/16 of 23 words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492a1",
+"i": 1,
+"w": "the eye the white",
+"rule": "R3",
+"why": "1/16 of words 0-22",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1,
+"by": "R3",
+"rules_dot": 1,
+"links": 3,
+"now": 23
+},
+{
+"n": "492a5",
+"a": {
+"n": "492a5",
+"i": 55,
+"w": "Man is the only",
+"rule": "R6",
+"why": "Μόνον = the only; the clause opens with Man, ἄνθρωπος of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492a5",
+"i": 55,
+"w": "Man is the only",
+"rule": "R6",
+"why": "Μόνον = the only; clause opens with ἄνθρωπος, same line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 55,
+"by": "R6",
+"rules_dot": 55,
+"links": 57,
+"now": 55
+},
+{
+"n": "492a10",
+"a": {
+"n": "492a10",
+"i": 125,
+"w": "but the last kind",
+"rule": "R7",
+"why": "ζῴου = animals, then \"the most acute\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492a10",
+"i": 125,
+"w": "but the last kind",
+"rule": "R7",
+"why": "ζῴου = animals; 'the most acute' is the earlier line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 125,
+"by": "R7",
+"rules_dot": 125,
+"links": 121,
+"now": 121
+},
+{
+"n": "492a13",
+"a": {
+"n": "492a13",
+"i": 0,
+"w": "Furthermore, there is a",
+"rule": "R1",
+"why": "Ἔτι = Furthermore",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492a13",
+"i": 0,
+"w": "Furthermore, there is a",
+"rule": "R1",
+"why": "Ἔτι = Furthermore",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "492a15",
+"a": {
+"n": "492a15",
+"i": 34,
+"w": "through their ears. Of",
+"rule": "R2",
+"why": "κατὰ τὰ ὦτα = through their ears",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492a15",
+"i": 34,
+"w": "through their ears",
+"rule": "R2",
+"why": "κατὰ τὰ ὦτα = through their ears",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 34,
+"by": "R1",
+"rules_dot": 34,
+"links": 34,
+"now": 34
+},
+{
+"n": "492a20",
+"a": {
+"n": "492a20",
+"i": 106,
+"w": "but does so with",
+"rule": "R6",
+"why": "δὲ = but; τὸν οὐρανόν = the palate, clause opens with but",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492a20",
+"i": 110,
+"w": "the palate, and a",
+"rule": "R1",
+"why": "τὸν οὐρανόν = the palate; 'with' is εἰς of the line before",
+"free": false,
+"objection": null
+},
+"gap": 4,
+"third": [
+"differ"
+],
+"stand": null,
+"rules": 110,
+"by": "R1",
+"rules_dot": 110,
+"links": 110,
+"now": 106
+},
+{
+"n": "492a25",
+"a": {
+"n": "492a25",
+"i": 172,
+"w": "passages for ears visible",
+"rule": "R1",
+"why": "πόρον = passages; its article is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492a25",
+"i": 172,
+"w": "passages for ears visible",
+"rule": "R1",
+"why": "πόρον = passages; its article ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 172,
+"by": "R1",
+"rules_dot": 172,
+"links": 172,
+"now": 171
+},
+{
+"n": "492a30",
+"a": {
+"n": "492a30",
+"i": 256,
+"w": "and all other animals",
+"rule": "R1",
+"why": "Τὰ δ' ἄλλα = and all other animals",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492a30",
+"i": 256,
+"w": "and all other animals",
+"rule": "R1",
+"why": "Τὰ δ' ἄλλα = and all other animals",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 256,
+"by": "R1",
+"rules_dot": 256,
+"links": 256,
+"now": 256
+},
+{
+"n": "492b1",
+"a": {
+"n": "492b1",
+"i": 338,
+"w": "and tight, and some",
+"rule": "R3",
+"why": "9/14 of 26 words",
+"free": false,
+"objection": {
+"i": 333,
+"w": "far, some lie in",
+"why": "σφόδρα = far opens the line; the fraction falls inside \"close and tight\""
+}
+},
+"b": {
+"n": "492b1",
+"i": 338,
+"w": "and tight, and some",
+"rule": "R3",
+"why": "9/14 of words 321-346",
+"free": false,
+"objection": {
+"i": 334,
+"w": "some lie in close",
+"why": "ἢ οὐδέν begins here; the fraction falls inside its phrase"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 333,
+"rules": 338,
+"by": "R3",
+"rules_dot": 340,
+"links": 333,
+"now": 321
+},
+{
+"n": "492b5",
+"a": {
+"n": "492b5",
+"i": 394,
+"w": "Again, there is a",
+"rule": "R1",
+"why": "Ἔτι = Again",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492b5",
+"i": 394,
+"w": "Again, there is a",
+"rule": "R1",
+"why": "Ἔτι = Again",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 394,
+"by": "R1",
+"rules_dot": 394,
+"links": 394,
+"now": 394
+},
+{
+"n": "492b10",
+"a": {
+"n": "492b10",
+"i": 475,
+"w": "to inhale or exhale",
+"rule": "R7",
+"why": "μυκτῆρσιν = nostrils, then \"alone and separately it is impossible\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492b10",
+"i": 475,
+"w": "to inhale or exhale",
+"rule": "R7",
+"why": "μυκτῆρσιν = nostrils; 'alone and separately it is impossible' is the earlier line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 475,
+"by": "R7",
+"rules_dot": 475,
+"links": 467,
+"now": 468
+},
+{
+"n": "492b15",
+"a": {
+"n": "492b15",
+"i": 546,
+"w": "is not, like the",
+"rule": "R1",
+"why": "οὐχ ὥσπερ τὸ οὖς = is not, like the ear; καὶ is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492b15",
+"i": 546,
+"w": "is not, like the",
+"rule": "R1",
+"why": "οὐχ ὥσπερ = is not, like; 'and' is καί of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 547,
+"by": "R1",
+"rules_dot": 547,
+"links": 547,
+"now": 547
+},
+{
+"n": "492b20",
+"a": {
+"n": "492b20",
+"i": 621,
+"w": "whether liquid or dry",
+"rule": "R7",
+"why": "τὴν τροφήν = its food, then \"into its mouth\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492b20",
+"i": 621,
+"w": "whether liquid or dry",
+"rule": "R7",
+"why": "τὴν τροφήν = its food; 'into its mouth' is the earlier line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 621,
+"by": "R7",
+"rules_dot": 621,
+"links": 616,
+"now": 617
+},
+{
+"n": "492b25",
+"a": {
+"n": "492b25",
+"i": 676,
+"w": "the nose come two",
+"rule": "R1",
+"why": "τὴν ῥῖνα = the nose; Μετὰ is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492b25",
+"i": 676,
+"w": "the nose come two",
+"rule": "R1",
+"why": "τὴν ῥῖνα = the nose; Μετά ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 674,
+"by": "R6",
+"rules_dot": 674,
+"links": 675,
+"now": 675
+},
+{
+"n": "492b30",
+"a": {
+"n": "492b30",
+"i": 773,
+"w": "cold, in any part",
+"rule": "R1",
+"why": "ψυχροῦ = cold; καὶ is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "492b30",
+"i": 773,
+"w": "cold, in any part",
+"rule": "R1",
+"why": "ψυχροῦ = cold",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 773,
+"by": "R1",
+"rules_dot": 773,
+"links": 773,
+"now": 773
+},
+{
+"n": "493a1",
+"a": {
+"n": "493a1",
+"i": 863,
+"w": "'tonsils'; that part that",
+"rule": "R3",
+"why": "6/11 of 23 words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493a1",
+"i": 863,
+"w": "'tonsils'; that part that",
+"rule": "R3",
+"why": "6/11 of words 850-872; also παρίσθμιον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 863,
+"by": "R3",
+"rules_dot": 864,
+"links": 862,
+"now": 873
+},
+{
+"n": "493a5",
+"a": {
+"n": "493a5",
+"i": 0,
+"w": "The neck is the",
+"rule": "R1",
+"why": "Αὐχὴν = The neck",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493a5",
+"i": 0,
+"w": "The neck is the",
+"rule": "R1",
+"why": "Αὐχήν = The neck",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "493a10",
+"a": {
+"n": "493a10",
+"i": 71,
+"w": "then are the parts",
+"rule": "R1",
+"why": "μὲν οὖν τὰ μόρια = then are the parts; Ταῦτα is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493a10",
+"i": 73,
+"w": "the parts to be",
+"rule": "R1",
+"why": "τὰ μόρια = the parts; Ταῦτα ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 73,
+"by": "R1",
+"rules_dot": 73,
+"links": 73,
+"now": 70
+},
+{
+"n": "493a15",
+"a": {
+"n": "493a15",
+"i": 153,
+"w": "but with the male",
+"rule": "R5",
+"why": "γάλα alone closes the sentence, ten words of the line before follow Milk",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493a15",
+"i": 153,
+"w": "but with the male",
+"rule": "R5",
+"why": "γάλα alone closes the sentence, ten words of the line before follow it; ἀλλά = but",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 153,
+"by": "R5",
+"rules_dot": 153,
+"links": 142,
+"now": 142
+},
+{
+"n": "493a17",
+"a": {
+"n": "493a17",
+"i": 0,
+"w": "Next after the thorax",
+"rule": "R1",
+"why": "Μετὰ τὸν θώρακα = Next after the thorax",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493a17",
+"i": 0,
+"w": "Next after the thorax",
+"rule": "R1",
+"why": "Μετὰ δὲ τὸν θώρακα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "493a20",
+"a": {
+"n": "493a20",
+"i": 36,
+"w": "is the region of",
+"rule": "R7",
+"why": "ἔσχατον = extremity, then \"of which\" is the earlier line's τούτου",
+"free": false,
+"objection": {
+"i": 33,
+"w": "extremity of which is",
+"why": "ἔσχατον opens the line and only the two words \"of which\" belong to the line before"
+}
+},
+"b": {
+"n": "493a20",
+"i": 36,
+"w": "is the region of",
+"rule": "R7",
+"why": "ἔσχατον = extremity; 'of which' is τούτου of the earlier line",
+"free": false,
+"objection": {
+"i": 33,
+"w": "extremity of which is",
+"why": "ἔσχατον, the line's first word, stands here; only two short earlier words follow"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 32,
+"by": "R6",
+"rules_dot": 32,
+"links": 33,
+"now": 32
+},
+{
+"n": "493a25",
+"a": {
+"n": "493a25",
+"i": 110,
+"w": "The 'womb' is a",
+"rule": "R1",
+"why": "ἴδιον μέρος ὑστέρα = The womb is a part peculiar",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493a25",
+"i": 110,
+"w": "The 'womb' is a",
+"rule": "R1",
+"why": "ἴδιον μέρος ὑστέρα; ὑστέρα = The womb comes first",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 110,
+"by": "R1",
+"rules_dot": 110,
+"links": 110,
+"now": 110
+},
+{
+"n": "493a30",
+"a": {
+"n": "493a30",
+"i": 209,
+"w": "The remaining part of",
+"rule": "R1",
+"why": "Τὸ δὲ λοιπὸν μέρος = The remaining part",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493a30",
+"i": 209,
+"w": "The remaining part of",
+"rule": "R1",
+"why": "Τὸ δὲ λοιπὸν μέρος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 209,
+"by": "R1",
+"rules_dot": 209,
+"links": 209,
+"now": 209
+},
+{
+"n": "493b1",
+"a": {
+"n": "493b1",
+"i": 277,
+"w": "by and by we",
+"rule": "R3",
+"why": "1/14 of 15 words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493b1",
+"i": 277,
+"w": "by and by we",
+"rule": "R3",
+"why": "1/14 of words 276-290",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 277,
+"by": "R3",
+"rules_dot": 275,
+"links": 276,
+"now": 276
+},
+{
+"n": "493b5",
+"a": {
+"n": "493b5",
+"i": 41,
+"w": "womb; which organ serves",
+"rule": "R1",
+"why": "ὑστερῶν = womb; its article is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493b5",
+"i": 41,
+"w": "womb; which organ serves",
+"rule": "R2",
+"why": "ὑστερῶν = womb; its article ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 41,
+"by": "R1",
+"rules_dot": 41,
+"links": 41,
+"now": 41
+},
+{
+"n": "493b10",
+"a": {
+"n": "493b10",
+"i": 104,
+"w": "the part outside the",
+"rule": "R1",
+"why": "τὸ ἔξω = the part outside; γλουτοῦ comes just after",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493b10",
+"i": 104,
+"w": "the part outside the",
+"rule": "R1",
+"why": "τὸ ἔξω = the part outside, the earliest of the first words",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 104,
+"by": "R1",
+"rules_dot": 104,
+"links": 104,
+"now": 110
+},
+{
+"n": "493b15",
+"a": {
+"n": "493b15",
+"i": 41,
+"w": "for as to the",
+"rule": "R1",
+"why": "περὶ γὰρ = for as to",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493b15",
+"i": 41,
+"w": "for as to the",
+"rule": "R1",
+"why": "περὶ γάρ = for as to",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 41,
+"by": "R1",
+"rules_dot": 41,
+"links": 41,
+"now": 41
+},
+{
+"n": "493b20",
+"a": {
+"n": "493b20",
+"i": 92,
+"w": "throughout, except that the",
+"rule": "R2",
+"why": "πάντα = throughout",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493b20",
+"i": 92,
+"w": "throughout, except that the",
+"rule": "R1",
+"why": "πάντα = throughout",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 92,
+"by": "R1",
+"rules_dot": 92,
+"links": 92,
+"now": 92
+},
+{
+"n": "493b25",
+"a": {
+"n": "493b25",
+"i": 174,
+"w": "and where the feet",
+"rule": "R1",
+"why": "καὶ οἷς οἱ πόδες = and where the feet",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493b25",
+"i": 174,
+"w": "and where the feet",
+"rule": "R1",
+"why": "καὶ οἷς οἱ πόδες",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 174,
+"by": "R1",
+"rules_dot": 174,
+"links": 174,
+"now": 174
+},
+{
+"n": "493b30",
+"a": {
+"n": "493b30",
+"i": 242,
+"w": "the other fingers are",
+"rule": "R1",
+"why": "οἱ δ' ἄλλοι = the other fingers",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "493b30",
+"i": 242,
+"w": "the other fingers are",
+"rule": "R1",
+"why": "οἱ δ' ἄλλοι = the other fingers",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 242,
+"by": "R1",
+"rules_dot": 242,
+"links": 242,
+"now": 242
+},
+{
+"n": "494a1",
+"a": {
+"n": "494a1",
+"i": 297,
+"w": "by one or two",
+"rule": "R3",
+"why": "15/26 of 43 words",
+"free": false,
+"objection": {
+"i": 300,
+"w": "two extending right across",
+"why": "δυσὶ = two opens the line; \"by one or\" is ἑνὶ ἢ of the line before"
+}
+},
+"b": {
+"n": "494a1",
+"i": 297,
+"w": "by one or two",
+"rule": "R3",
+"why": "15/26 of words 272-314",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 297,
+"by": "R3",
+"rules_dot": 297,
+"links": 300,
+"now": 315
+},
+{
+"n": "494a5",
+"a": {
+"n": "494a5",
+"i": 350,
+"w": "double-knobbed part is termed",
+"rule": "R1",
+"why": "ἀμφικέφαλον = double-knobbed; its article is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494a5",
+"i": 350,
+"w": "double-knobbed part is termed",
+"rule": "R1",
+"why": "ἀμφικέφαλον = double-knobbed; its article is in the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 350,
+"by": "R1",
+"rules_dot": 350,
+"links": 350,
+"now": 350
+},
+{
+"n": "494a10",
+"a": {
+"n": "494a10",
+"i": 423,
+"w": "the 'ankle', duplicate in",
+"rule": "R2",
+"why": "σφυρόν = the ankle",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494a10",
+"i": 423,
+"w": "the 'ankle', duplicate in",
+"rule": "R1",
+"why": "σφυρόν = the ankle",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 423,
+"by": "R1",
+"rules_dot": 423,
+"links": 423,
+"now": 424
+},
+{
+"n": "494a15",
+"a": {
+"n": "494a15",
+"i": 494,
+"w": "the 'nail' and another",
+"rule": "R2",
+"why": "ὄνυξ = the nail",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494a15",
+"i": 494,
+"w": "the 'nail' and another",
+"rule": "R1",
+"why": "ὄνυξ = the nail",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 494,
+"by": "R1",
+"rules_dot": 494,
+"links": 494,
+"now": 494
+},
+{
+"n": "494a20",
+"a": {
+"n": "494a20",
+"i": 569,
+"w": "The relative position of",
+"rule": "R1",
+"why": "Ἡ δὲ θέσις = The relative position",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494a20",
+"i": 569,
+"w": "The relative position of",
+"rule": "R1",
+"why": "Ἡ δὲ θέσις",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 569,
+"by": "R1",
+"rules_dot": 569,
+"links": 569,
+"now": 569
+},
+{
+"n": "494a25",
+"a": {
+"n": "494a25",
+"i": 656,
+"w": "due attention may be",
+"rule": "R7",
+"why": "ὅπως = in order that, then \"by the enumeration of these obvious facts\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494a25",
+"i": 656,
+"w": "due attention may be",
+"rule": "R7",
+"why": "ὅπως = in order that; 'by the enumeration of these obvious facts' is the earlier line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 656,
+"by": "R7",
+"rules_dot": 656,
+"links": 646,
+"now": 656
+},
+{
+"n": "494a30",
+"a": {
+"n": "494a30",
+"i": 722,
+"w": "the terms, 'in front'",
+"rule": "R1",
+"why": "καὶ τὰ πρόσθια = the terms 'in front'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494a30",
+"i": 722,
+"w": "the terms, 'in front'",
+"rule": "R1",
+"why": "τὰ πρόσθια = the terms 'in front'",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 722,
+"by": "R1",
+"rules_dot": 722,
+"links": 722,
+"now": 724
+},
+{
+"n": "494b1",
+"a": {
+"n": "494b1",
+"i": 793,
+"w": "respect to the material",
+"rule": "R3",
+"why": "11/15 of 19 words",
+"free": false,
+"objection": {
+"i": 798,
+"w": "Next after the head",
+"why": "Μετὰ δὲ τὴν κεφαλήν; the words at the fraction, \"in respect to the material universe\", are the line before's"
+}
+},
+"b": {
+"n": "494b1",
+"i": 793,
+"w": "respect to the material",
+"rule": "R3",
+"why": "11/15 of words 779-797",
+"free": false,
+"objection": {
+"i": 798,
+"w": "Next after the head",
+"why": "the fraction falls in the earlier line's πρὸς τὸ τοῦ ὅλου; Μετὰ δὲ τὴν κεφαλήν of this line starts here"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 798,
+"rules": 793,
+"by": "R5",
+"rules_dot": 793,
+"links": 786,
+"now": 763
+},
+{
+"n": "494b5",
+"a": {
+"n": "494b5",
+"i": 843,
+"w": "The legs bend frontwards",
+"rule": "R1",
+"why": "τὸ πρόσθεν δὲ καὶ τὰ σκέλη = The legs bend frontwards",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494b5",
+"i": 843,
+"w": "The legs bend frontwards",
+"rule": "R1",
+"why": "τὰ σκέλη = The legs, first of the opening words",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 843,
+"by": "R1",
+"rules_dot": 843,
+"links": 843,
+"now": 843
+},
+{
+"n": "494b10",
+"a": {
+"n": "494b10",
+"i": 902,
+"w": "convexities formed by bent",
+"rule": "R1",
+"why": "κυρτὰ = convexities; its article is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494b10",
+"i": 902,
+"w": "convexities formed by bent",
+"rule": "R1",
+"why": "κυρτά = convexities; its article ends the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 902,
+"by": "R1",
+"rules_dot": 902,
+"links": 902,
+"now": 901
+},
+{
+"n": "494b15",
+"a": {
+"n": "494b15",
+"i": 963,
+"w": "with the eyes. The",
+"rule": "R2",
+"why": "τοῖς ὄμμασιν = with the eyes",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494b15",
+"i": 963,
+"w": "with the eyes. The",
+"rule": "R2",
+"why": "τοῖς ὄμμασιν = with the eyes",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 963,
+"by": "R1",
+"rules_dot": 963,
+"links": 963,
+"now": 963
+},
+{
+"n": "494b19",
+"a": {
+"n": "494b19",
+"i": 0,
+"w": "The parts, then, that",
+"rule": "R1",
+"why": "Τὰ μὲν οὖν μόρια = The parts, then",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494b19",
+"i": 0,
+"w": "The parts, then, that",
+"rule": "R1",
+"why": "Τὰ μὲν οὖν μόρια",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "494b20",
+"a": {
+"n": "494b20",
+"i": 7,
+"w": "are arranged in the",
+"rule": "R1",
+"why": "τέτακται = are arranged",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494b20",
+"i": 7,
+"w": "are arranged in the",
+"rule": "R1",
+"why": "τέτακται = are arranged",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 7,
+"by": "R1",
+"rules_dot": 7,
+"links": 7,
+"now": 7
+},
+{
+"n": "494b25",
+"a": {
+"n": "494b25",
+"i": 92,
+"w": "the brain lies in",
+"rule": "R6",
+"why": "κεῖται = lies; the clause opens with the brain, ὁ ἐγκέφαλος of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494b25",
+"i": 92,
+"w": "the brain lies in",
+"rule": "R6",
+"why": "κεῖται = lies; clause opens with ὁ ἐγκέφαλος, same line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 92,
+"by": "R6",
+"rules_dot": 92,
+"links": 94,
+"now": 92
+},
+{
+"n": "494b30",
+"a": {
+"n": "494b30",
+"i": 153,
+"w": "bone of the skull",
+"rule": "R7",
+"why": "ἰσχυρότερος = stronger, then \"one nearer the\" is the earlier line's; ὀστοῦν = bone",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "494b30",
+"i": 153,
+"w": "bone of the skull",
+"rule": "R7",
+"why": "ἰσχυρότερος = stronger; 'one nearer the' is the earlier line's; ὀστοῦν = bone",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 149,
+"by": "R1",
+"rules_dot": 149,
+"links": 149,
+"now": 148
+},
+{
+"n": "495a1",
+"a": {
+"n": "495a1",
+"i": 216,
+"w": "different animals. For some",
+"rule": "R3",
+"why": "12/13 of 20 words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495a1",
+"i": 216,
+"w": "different animals. For some",
+"rule": "R3",
+"why": "12/13 of words 198-217",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 216,
+"by": "R3",
+"rules_dot": 216,
+"links": 213,
+"now": 198
+},
+{
+"n": "495a5",
+"a": {
+"n": "495a5",
+"i": 258,
+"w": "The brain in all",
+"rule": "R1",
+"why": "ὁ ἐγκέφαλος ἅπασι = The brain in all animals",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495a5",
+"i": 258,
+"w": "The brain in all",
+"rule": "R1",
+"why": "ὁ ἐγκέφαλος ἅπασι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 258,
+"by": "R1",
+"rules_dot": 258,
+"links": 258,
+"now": 258
+},
+{
+"n": "495a10",
+"a": {
+"n": "495a10",
+"i": 314,
+"w": "and weakest bone of",
+"rule": "R1",
+"why": "ὀστοῦν καὶ ἀσθενέστατον = and weakest bone",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495a10",
+"i": 314,
+"w": "and weakest bone of",
+"rule": "R1",
+"why": "ὀστοῦν καὶ ἀσθενέστατον = and weakest bone",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 314,
+"by": "R1",
+"rules_dot": 314,
+"links": 314,
+"now": 314
+},
+{
+"n": "495a15",
+"a": {
+"n": "495a15",
+"i": 370,
+"w": "and do not meet",
+"rule": "R7",
+"why": "εἰσι = run, then \"side by side\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495a15",
+"i": 370,
+"w": "and do not meet",
+"rule": "R1",
+"why": "καὶ οὐ συμπίπτουσιν; εἰσι has no word of its own",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 370,
+"by": "R7",
+"rules_dot": 370,
+"links": 366,
+"now": 366
+},
+{
+"n": "495a20",
+"a": {
+"n": "495a20",
+"i": 424,
+"w": "from its length and",
+"rule": "R1",
+"why": "ἀπὸ τοῦ μήκους = from its length",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495a20",
+"i": 424,
+"w": "from its length and",
+"rule": "R1",
+"why": "ἀπὸ τοῦ μήκους",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 424,
+"by": "R1",
+"rules_dot": 424,
+"links": 424,
+"now": 424
+},
+{
+"n": "495a25",
+"a": {
+"n": "495a25",
+"i": 483,
+"w": "its upper part, near",
+"rule": "R1",
+"why": "τὰ ἄνω = its upper part; ἐπὶ is the line before's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495a25",
+"i": 483,
+"w": "its upper part, near",
+"rule": "R1",
+"why": "τὰ ἄνω = its upper part; ἐπί is in the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 482,
+"by": "R6",
+"rules_dot": 482,
+"links": 483,
+"now": 482
+},
+{
+"n": "495a30",
+"a": {
+"n": "495a30",
+"i": 547,
+"w": "the end of the",
+"rule": "R7",
+"why": "τεῖνον = communicating, then \"with the mouth\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495a30",
+"i": 547,
+"w": "the end of the",
+"rule": "R7",
+"why": "τεῖνον = communicating; 'with the mouth' is the earlier line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 547,
+"by": "R7",
+"rules_dot": 547,
+"links": 543,
+"now": 543
+},
+{
+"n": "495b1",
+"a": {
+"n": "495b1",
+"i": 616,
+"w": "is least discernible in",
+"rule": "R3",
+"why": "11/14 of 23 words",
+"free": false,
+"objection": {
+"i": 619,
+"w": "in man. And in",
+"why": "ἐν ἀνθρώπῳ = in man; \"least\" is ἥκιστα of the line before"
+}
+},
+"b": {
+"n": "495b1",
+"i": 616,
+"w": "is least discernible in",
+"rule": "R3",
+"why": "11/14 of words 598-620",
+"free": false,
+"objection": {
+"i": 619,
+"w": "in man. And in",
+"why": "ἐν ἀνθρώπῳ opens the line; 'least discernible' is the line before"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 619,
+"rules": 616,
+"by": "R3",
+"rules_dot": 616,
+"links": 613,
+"now": 621
+},
+{
+"n": "495b5",
+"a": {
+"n": "495b5",
+"i": 679,
+"w": "to be furnished with",
+"rule": "R1",
+"why": "δύο ἔχειν = to be furnished with a pair",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495b5",
+"i": 679,
+"w": "to be furnished with",
+"rule": "R2",
+"why": "δύο ἔχειν πλεύμονας = to be furnished with a pair of lungs",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 679,
+"by": "R1",
+"rules_dot": 679,
+"links": 679,
+"now": 679
+},
+{
+"n": "495b10",
+"a": {
+"n": "495b10",
+"i": 749,
+"w": "which meet at an",
+"rule": "R1",
+"why": "εἰς ὀξὺ συνηκούσας = which meet at an acute angle",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495b10",
+"i": 749,
+"w": "which meet at an",
+"rule": "R2",
+"why": "εἰς ὀξὺ συνηκούσας = which meet at an acute angle",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 749,
+"by": "R1",
+"rules_dot": 749,
+"links": 749,
+"now": 749
+},
+{
+"n": "495b15",
+"a": {
+"n": "495b15",
+"i": 810,
+"w": "though imperceptible in some",
+"rule": "R1",
+"why": "μὲν οὐ κατάδηλον = though imperceptible",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495b15",
+"i": 810,
+"w": "though imperceptible in some",
+"rule": "R6",
+"why": "μὲν οὐ κατάδηλον = though imperceptible",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 815,
+"by": "R7",
+"rules_dot": 815,
+"links": 811,
+"now": 811
+},
+{
+"n": "495b20",
+"a": {
+"n": "495b20",
+"i": 867,
+"w": "at the top with",
+"rule": "R1",
+"why": "ἄνωθεν = at the top",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495b20",
+"i": 867,
+"w": "at the top with",
+"rule": "R1",
+"why": "ἄνωθεν = at the top",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 867,
+"by": "R1",
+"rules_dot": 867,
+"links": 867,
+"now": 867
+},
+{
+"n": "495b25",
+"a": {
+"n": "495b25",
+"i": 923,
+"w": "for it is not",
+"rule": "R6",
+"why": "πολλῷ = much; the clause opens with for, γὰρ of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495b25",
+"i": 923,
+"w": "for it is not",
+"rule": "R6",
+"why": "πολλῷ = much; clause opens with γάρ = for",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 923,
+"by": "R6",
+"rules_dot": 923,
+"links": 927,
+"now": 927
+},
+{
+"n": "495b30",
+"a": {
+"n": "495b30",
+"i": 992,
+"w": "and consists of a",
+"rule": "R1",
+"why": "ἔστι δὲ τὴν φύσιν = and consists of",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "495b30",
+"i": 992,
+"w": "and consists of a",
+"rule": "R1",
+"why": "ἔστι δὲ τὴν φύσιν = and consists of",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 992,
+"by": "R1",
+"rules_dot": 992,
+"links": 992,
+"now": 992
+},
+{
+"n": "496a1",
+"a": {
+"n": "496a1",
+"i": 1054,
+"w": "together, extending towards the",
+"rule": "R3",
+"why": "16/26 of 34 words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496a1",
+"i": 1054,
+"w": "together, extending towards the",
+"rule": "R3",
+"why": "16/26 of words 1033-1066",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1054,
+"by": "R3",
+"rules_dot": 1054,
+"links": 1055,
+"now": 1033
+},
+{
+"n": "496a4",
+"a": {
+"n": "496a4",
+"i": 0,
+"w": "The heart has three",
+"rule": "R1",
+"why": "Ἡ δὲ καρδία = The heart",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496a4",
+"i": 0,
+"w": "The heart has three",
+"rule": "R1",
+"why": "Ἡ δὲ καρδία",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "496a5",
+"a": {
+"n": "496a5",
+"i": 9,
+"w": "the lung at the",
+"rule": "R1",
+"why": "τοῦ πλεύμονος = the lung",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496a5",
+"i": 9,
+"w": "the lung at the",
+"rule": "R1",
+"why": "τοῦ πλεύμονος; 'above' is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 9,
+"by": "R1",
+"rules_dot": 9,
+"links": 9,
+"now": 9
+},
+{
+"n": "496a10",
+"a": {
+"n": "496a10",
+"i": 77,
+"w": "that have none, the",
+"rule": "R2",
+"why": "ἔχουσι = that have",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496a10",
+"i": 78,
+"w": "have none, the apex",
+"rule": "R1",
+"why": "ἔχουσι τοῦτο τὸ μόριον = have none",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 72,
+"by": "R1",
+"rules_dot": 72,
+"links": 72,
+"now": 80
+},
+{
+"n": "496a15",
+"a": {
+"n": "496a15",
+"i": 147,
+"w": "that have a chest",
+"rule": "R1",
+"why": "ὅσα ἔχει στῆθος = that have a chest",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496a15",
+"i": 145,
+"w": "in animals that have",
+"rule": "R1",
+"why": "ὅσα ἔχει στῆθος",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 147,
+"by": "R1",
+"rules_dot": 147,
+"links": 147,
+"now": 145
+},
+{
+"n": "496a20",
+"a": {
+"n": "496a20",
+"i": 218,
+"w": "three cavities, as has",
+"rule": "R1",
+"why": "τρεῖς = three",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496a20",
+"i": 218,
+"w": "three cavities, as has",
+"rule": "R1",
+"why": "τρεῖς = three",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 218,
+"by": "R1",
+"rules_dot": 218,
+"links": 218,
+"now": 218
+},
+{
+"n": "496a25",
+"a": {
+"n": "496a25",
+"i": 271,
+"w": "And below, at the",
+"rule": "R1",
+"why": "Κάτωθεν δ' = And below",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496a25",
+"i": 271,
+"w": "And below, at the",
+"rule": "R1",
+"why": "Κάτωθεν δ' = And below",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 271,
+"by": "R1",
+"rules_dot": 271,
+"links": 271,
+"now": 271
+},
+{
+"n": "496a30",
+"a": {
+"n": "496a30",
+"i": 329,
+"w": "with the passages from",
+"rule": "R1",
+"why": "τοῖς ἀπὸ τῆς ἀρτηρίας = with the passages from the windpipe",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496a30",
+"i": 329,
+"w": "with the passages from",
+"rule": "R2",
+"why": "τοῖς ἀπὸ τῆς ἀρτηρίας = with the passages from the windpipe",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 330,
+"by": "R1",
+"rules_dot": 330,
+"links": 330,
+"now": 329
+},
+{
+"n": "496a35",
+"a": {
+"n": "496a35",
+"i": 400,
+"w": "them together in a",
+"rule": "R4",
+"why": "κατ' αὐτὰς = to them alone, after most of the line's English; 9/16 of 28 words",
+"free": false,
+"objection": {
+"i": 393,
+"w": "we shall, by and",
+"why": "everything from \"we shall\" on is this line's (ἐροῦμεν ὕστερον)"
+}
+},
+"b": {
+"n": "496a35",
+"i": 398,
+"w": "treat of them together",
+"rule": "R6",
+"why": "κοινῇ περὶ ἀμφοτέρων = of them together; clause opens with ἐροῦμεν",
+"free": false,
+"objection": {
+"i": 393,
+"w": "we shall, by and",
+"why": "the line's own English (ἐροῦμεν ὕστερον) begins here"
+}
+},
+"gap": 2,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 400,
+"by": "R4",
+"rules_dot": 400,
+"links": 401,
+"now": 393
+},
+{
+"n": "496b1",
+"a": {
+"n": "496b1",
+"i": 413,
+"w": "all animals that are",
+"rule": "R3",
+"why": "1/23 of 29 words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496b1",
+"i": 413,
+"w": "all animals that are",
+"rule": "R3",
+"why": "1/23 of words 412-440",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 413,
+"by": "R3",
+"rules_dot": 413,
+"links": 429,
+"now": 463
+},
+{
+"n": "496b5",
+"a": {
+"n": "496b5",
+"i": 466,
+"w": "it to be empty",
+"rule": "R1",
+"why": "εἶναι κενὸν = it to be empty",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496b5",
+"i": 466,
+"w": "it to be empty",
+"rule": "R1",
+"why": "εἶναι κενόν = it to be empty",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 467,
+"by": "R1",
+"rules_dot": 467,
+"links": 467,
+"now": 466
+},
+{
+"n": "496b10",
+"a": {
+"n": "496b10",
+"i": 541,
+"w": "but the thinnest blood",
+"rule": "R1",
+"why": "λεπτότατον δ' = but the thinnest",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496b10",
+"i": 541,
+"w": "but the thinnest blood",
+"rule": "R1",
+"why": "λεπτότατον δ' = but the thinnest",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 541,
+"by": "R1",
+"rules_dot": 541,
+"links": 541,
+"now": 541
+},
+{
+"n": "496b15",
+"a": {
+"n": "496b15",
+"i": 595,
+"w": "thicker in proportion to",
+"rule": "R7",
+"why": "φρένες = diaphragm, then \"in the case of man is\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496b15",
+"i": 595,
+"w": "thicker in proportion to",
+"rule": "R7",
+"why": "φρένες = diaphragm; 'in the case of man is' is the earlier line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 595,
+"by": "R7",
+"rules_dot": 595,
+"links": 588,
+"now": 587
+},
+{
+"n": "496b20",
+"a": {
+"n": "496b20",
+"i": 662,
+"w": "with the stomach by",
+"rule": "R1",
+"why": "τῇ κοιλίᾳ = with the stomach",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496b20",
+"i": 662,
+"w": "with the stomach by",
+"rule": "R1",
+"why": "τῇ κοιλίᾳ = with the stomach",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 662,
+"by": "R1",
+"rules_dot": 662,
+"links": 662,
+"now": 662
+},
+{
+"n": "496b25",
+"a": {
+"n": "496b25",
+"i": 739,
+"w": "in the practice of",
+"rule": "R1",
+"why": "ἐν τοῖς ἱερείοις = in the practice of augury",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496b25",
+"i": 739,
+"w": "in the practice of",
+"rule": "R1",
+"why": "ἐν τοῖς ἱερείοις = in the practice of augury",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 739,
+"by": "R1",
+"rules_dot": 739,
+"links": 739,
+"now": 739
+},
+{
+"n": "496b30",
+"a": {
+"n": "496b30",
+"i": 817,
+"w": "vein, but it has",
+"rule": "R7",
+"why": "τὸ ἧπαρ = the liver, then \"is attached to the great\" is the earlier line's; φλεβὶ = vein",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496b30",
+"i": 817,
+"w": "vein, but it has",
+"rule": "R7",
+"why": "τὸ ἧπαρ = the liver; 'is attached to the great' is the earlier line's; φλεβί = vein",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 810,
+"by": "R1",
+"rules_dot": 810,
+"links": 810,
+"now": 817
+},
+{
+"n": "496b35",
+"a": {
+"n": "496b35",
+"i": 885,
+"w": "backbone, and resemble in",
+"rule": "R7",
+"why": "κεῖνται = are placed, then \"close to the\" is the earlier line's; ῥάχει = backbone",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "496b35",
+"i": 885,
+"w": "backbone, and resemble in",
+"rule": "R7",
+"why": "κεῖνται = are placed; 'close to the' is the earlier line's; ῥάχει = backbone",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 880,
+"by": "R1",
+"rules_dot": 880,
+"links": 880,
+"now": 885
+},
+{
+"n": "497a1",
+"a": {
+"n": "497a1",
+"i": 897,
+"w": "animals that are provided",
+"rule": "R3",
+"why": "1/12 of 19 words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497a1",
+"i": 897,
+"w": "animals that are provided",
+"rule": "R3",
+"why": "1/12 of words 895-913",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 896,
+"by": "R3",
+"rules_dot": 896,
+"links": 904,
+"now": 914
+},
+{
+"n": "497a5",
+"a": {
+"n": "497a5",
+"i": 952,
+"w": "vein and from the",
+"rule": "R1",
+"why": "φλεβὸς = vein",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497a5",
+"i": 952,
+"w": "vein and from the",
+"rule": "R1",
+"why": "φλεβός = vein",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 952,
+"by": "R1",
+"rules_dot": 952,
+"links": 952,
+"now": 952
+},
+{
+"n": "497a10",
+"a": {
+"n": "497a10",
+"i": 1042,
+"w": "they extend no farther",
+"rule": "R1",
+"why": "οὐ περαίνουσι = they extend no farther",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497a10",
+"i": 1042,
+"w": "they extend no farther",
+"rule": "R1",
+"why": "οὐ περαίνουσι = they extend no farther",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1042,
+"by": "R1",
+"rules_dot": 1042,
+"links": 1042,
+"now": 1042
+},
+{
+"n": "497a15",
+"a": {
+"n": "497a15",
+"i": 1113,
+"w": "stretching right along the",
+"rule": "R1",
+"why": "τείνουσα παρ' = stretching right along",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497a15",
+"i": 1113,
+"w": "stretching right along the",
+"rule": "R1",
+"why": "τείνουσα = stretching",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1113,
+"by": "R1",
+"rules_dot": 1113,
+"links": 1113,
+"now": 1113
+},
+{
+"n": "497a20",
+"a": {
+"n": "497a20",
+"i": 1168,
+"w": "along the stalk that",
+"rule": "R7",
+"why": "πόροις = ducts, then \"stretching from the kidneys\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497a20",
+"i": 1168,
+"w": "along the stalk that",
+"rule": "R7",
+"why": "πόροις = ducts; 'stretching from the kidneys' is the earlier line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1168,
+"by": "R7",
+"rules_dot": 1168,
+"links": 1163,
+"now": 1168
+},
+{
+"n": "497a25",
+"a": {
+"n": "497a25",
+"i": 1213,
+"w": "the private part is",
+"rule": "R1",
+"why": "συνήρτηται τὸ αἰδοῖον = the private part is attached",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497a25",
+"i": 1213,
+"w": "the private part is",
+"rule": "R1",
+"why": "συνήρτηται τὸ αἰδοῖον = the private part is attached",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1213,
+"by": "R1",
+"rules_dot": 1213,
+"links": 1213,
+"now": 1213
+},
+{
+"n": "497a30",
+"a": {
+"n": "497a30",
+"i": 1276,
+"w": "All these organs are",
+"rule": "R6",
+"why": "Τὸν αὐτὸν τρόπον = similar; the clause opens with All, πάντα of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497a30",
+"i": 1276,
+"w": "All these organs are",
+"rule": "R6",
+"why": "Τὸν αὐτὸν τρόπον = similar; clause opens with πάντα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1276,
+"by": "R6",
+"rules_dot": 1276,
+"links": 1280,
+"now": 1276
+},
+{
+"n": "497a35",
+"a": {
+"n": "497a35",
+"i": 1354,
+"w": "For the wombs of",
+"rule": "R1",
+"why": "οὔτε γὰρ = For ... not",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497a35",
+"i": 1354,
+"w": "For the wombs of",
+"rule": "R1",
+"why": "οὔτε γάρ = For",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1354,
+"by": "R6",
+"rules_dot": 1354,
+"links": 1357,
+"now": 1354
+},
+{
+"n": "497b1",
+"a": {
+"n": "497b1",
+"i": 1370,
+"w": "These are the organs",
+"rule": "R3",
+"why": "0/20, the sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "497b1",
+"i": 1370,
+"w": "These are the organs",
+"rule": "R3",
+"why": "0/20, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1370,
+"by": "R3",
+"rules_dot": 1370,
+"links": 1372,
+"now": 1370
+}
+]

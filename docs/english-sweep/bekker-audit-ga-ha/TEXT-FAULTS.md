@@ -56,6 +56,20 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 505a33-b1 | "with regard to the organs connected with the other senses, hearing and smell, they are devoid alike" | οὔτ' ἀκοῆς οὔτ' ὀσφρήσεως | says a second time what stands just before |
 | HA 506a18 | "much the same as with the viviparous" | τὸν αὐτὸν τρόπον ἔχει | the comparison is with the birds just named |
 | HA 506b15 | "others have the organ" |  | a sentence opens with a small letter |
+| HA 509a21 | "(the localus,)" |  | the comma inside the bracket |
+| HA 510a33, 510a35 | the letters MM and XX | ΩΩ and ΨΨ | check against the print and its diagram |
+| HA 513a30 | "the second larger is scarcely discernible in animals of medium size" | τὰ δὲ μέσα ... καὶ τὴν ἑτέραν | "scarcely" looks wrong |
+| HA 514b18 | "into a A shape" | λάμβδα | probably Λ |
+| HA 499b31-500a1 | "Some animals are, at one and the same time, furnished with a mane and" | Διχαλὰ | "cloven-footed" is not translated |
+| HA 517a9 | "furnished with-all in the several animals that are furnished therewithal" |  | looks garbled |
+| HA 517a25 | "no other animal is known to shed its horns" | τῶν ἐχόντων κέρας | "that has horns" is not rendered |
+| HA 517b18 | "the relative heat or warmth of the locality" | θερμοτέρους καὶ ψυχροτέρους | probably "heat or cold" |
+| HA 521a24 | "superabundance of it in the interior" | ἐπιπολῆς μὲν ἔλαττον ἐν τοῖς θήλεσιν | the first half is not translated |
+| HA 521b33 | "that of the human species next after it" | δεύτερον δ' ἵππου | "horse" in the Greek |
+| HA 523a25 | "incapable Of producing" |  | a stray capital |
+| HA 525a26 | "bolbidia" | βολιταίναις | "bolitaina" at 525a19 |
+| HA 527a5 | "at the orifice Of the stomach" |  | a stray capital |
+| HA 527b7 | "been stated' that" |  | a stray quotation mark |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).
