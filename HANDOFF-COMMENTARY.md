@@ -6,7 +6,7 @@ John wants to read a commentary on Aristotle as a book: one commentator, with Ar
 
 ## Where it stands
 
-- **The book view, D, is finished as a mock-up**, but for the rulings under "Waiting on John". Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
+- **The book view, D, is finished as a mock-up**, and every design question on it is ruled ("Waiting on John"). Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
 - **The build plan is `docs/commentary-build-plan.md`.** Before anyone builds, a model of another family has to review it (step 0). That has not been done.
 - Branch `claude/determined-darwin-ldae53`, taken from `claude/charming-pasteur-j0kmh9` (150f1409). Not merged with `main`. No pull request.
 
@@ -20,7 +20,7 @@ John wants to read a commentary on Aristotle as a book: one commentator, with Ar
 
 ## Start the build
 
-1. Read `docs/commentary-build-plan.md`. Ask John whether the outside review is done, and for his answers to those still open below.
+1. Read `docs/commentary-build-plan.md`. Ask John whether the outside review is done, and about the date of release (below).
 2. Branch from `main`, and bring in this branch, then the two others as they finish.
 3. Begin at step 1, the gate that keeps the feature off the public site. Steps 1 to 7 need neither of the other sessions.
 
@@ -41,15 +41,18 @@ Since 2026-12-23 each question has a page of its own (John: "For each, I need a 
 - **6. The way in from the reader** (2026-12-23): the word "Commentary" by the chapter number, opening a drawer to pick a commentator (a small box under the link on a laptop), not one commentary directly. "Yeah but it might need to change once we add more commentators": the list must be able to grow, and he looks at it again then (plan §3).
 - **5. The draft English of Aquinas, lect. 1** (2026-12-23, "8: delete"): it goes, and the build never takes it. Done: "For 8, switch in approved trans", so the comparison view, `r11/B`, and rounds 9 and 10 show Foster–Humphries, and the draft is out of the data (last commit with it: 85b4447114). The older mock-up in `docs/aquinas-commentary/mockup/` still has its own copy; John has not been asked about that one.
 - **What comes out first** (page 10, 2026-12-23): "Quietly roll out as we get them up. So aquinas will go first". Aquinas alone, then each Greek commentator when ready, with no notice on the site. What must be done before that is listed in plan §8.
+- **3 (page 6). Red** (2026-12-23, "For 6: both black"): headings and lemmata black; red only for line numbers and the place in the contents.
+- **4 (page 7). The lecture's heading** (2026-12-23, "For 7, make it like BOOK I"; "Lecture 1"): "LECTURE 1", large black capitals.
+- **7 (page 9). Lect. 1's headings** (2026-12-23, tapped B): the later division, `division/berquist/`.
+- **4b. The contents** (2026-12-23, tapped A): two tabs at the top, By lectures and By division, both by Aristotle's book and chapter; it opens on By lectures. As drawn: https://claude.ai/artifact/Si1DXnMGNZdfbqfCAkkoT5
+- **The link while Aquinas is alone** (2026-12-23, "straight to aquinas until more are added"): straight to him; the drawer once there are two (plan §3).
+- **Aristotle's English in the strip** (2026-12-23, "Smith"): Smith (1931).
+
+D itself still shows the state before these rulings; the build follows the plan, §8.
 
 **Open**
 
-- **3 (page 6). Red**: headings and lemmata red, both black, or only the lemmata red. I recommend black, by his rule of 12 November for the reader. https://claude.ai/artifact/Bj4btFxEwyCVdSVR7H9XUd
-- **4 (page 7). The lecture's heading** in the site's Oswald. I recommend yes. https://claude.ai/artifact/8cTtPf97ZyLeSQto3fcdXX
-- **7 (page 9). Lect. 1's headings.** D has those of 1 December ("Making the hearer well disposed"); the division of Book I he read later has others ("Dignity and usefulness of the science of the soul"). I recommend one division everywhere, the later. https://claude.ai/artifact/K5ZXYdovQRBFAD69WLbYRW
-- **Aristotle's English in the strip**: Smith (1931), as in D, or Wallace (1882). I advise Smith, released on or after 1 January 2027 (plan §8).
-- **4b. The contents, by Aristotle's books and chapters** (2026-12-23): "Tabs at top of rail", By lectures and By division, both by book and chapter, since "this is the Aristotle reader, not aquinas reader". He has yet to approve the drawing and to say which tab opens first. https://claude.ai/artifact/Si1DXnMGNZdfbqfCAkkoT5 (plan §8)
-- **The link where a chapter has only Aquinas**: straight to him, or the drawer with one name (plan §3). No page; asked in the coordinating chat.
+- **The date of release**, to confirm with John before anything goes live. Smith's US copyright may run to the end of 2026; I advise 1 January 2027 or later. John was told and did not comment.
 
 Later: where readers report a mistake in an AI translation.
 
@@ -69,7 +72,7 @@ His threads still open on the older artifact, for him to close: bc1f633d (settle
 - "Whole passage first": the passage's head stays pinned under the bar with its switch at the right, and reads "Aristotle · De an. 402a1–403a2".
 
 **Contents**
-- Aquinas's contents list all 56 lectures with Aristotle's chapters, "Lect. N" at 17px; the open lecture's division sits under it. (Being changed: see 4b above.)
+- Aquinas's contents list all 56 lectures with Aristotle's chapters, "Lect. N" at 17px; the open lecture's division sits under it. (Changed by 4b above.)
 - On the phone (900px and under) each heading carries its whole path in small grey type, with no indent, and the Bekker range on its own line below. The marks: 1. a. i. (1) (a) (i) 1) a) i).
 - Three things kept apart: finding a lecture; the division inside the lecture being read; the full division of the work. The division done "nicely and accurately" is what makes this reader stand out.
 - Every commentary must be navigable by Aristotle's book and chapter: "what does Themistius or Aquinas say on De anima III.5", without Bekker numbers. (The views session.)
