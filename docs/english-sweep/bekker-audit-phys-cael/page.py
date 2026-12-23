@@ -20,7 +20,7 @@ for d in D:
             if t in LX: continue
             LX[t] = []
             if len(t) == 1 and t.isupper(): continue
-            b = beta(t); ents = None; cs = []
+            b = beta(t.replace('\u037e', '')); ents = None; cs = []       # the page's word pattern takes a Greek question mark along; the look-up must not
             if b:
                 b2 = b.replace('\\', '/'); ac = [m.start() for m in re.finditer(r'[/=]', b2)]; cs = [b, b2] + ([b2[:ac[-1]] + b2[ac[-1] + 1:]] if len(ac) > 1 else []) + ([b2[:-1]] if b2.endswith('/') else [])
             for w in (d['work'], 'Phys', 'Cael'):
