@@ -1,0 +1,587 @@
+[
+ {
+  "from": "424a17",
+  "to": "424a24",
+  "starts": "Καθόλου δὲ περὶ",
+  "does": "defines",
+  "also": [],
+  "question": "What is a sense?",
+  "claim": "In general about every sense one must take it that a sense is what can receive perceptible forms without the matter, as wax receives the mark of the ring without the iron and the gold, and takes the golden or bronze mark but not as gold or bronze. Likewise the sense of each thing is acted on by what has color or flavor or sound, not as each of those is said to be but as being of such a kind, and according to the account.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "424a17",
+    "gr": "ἡ μὲν αἴσθησίς ἐστι τὸ δεκτικὸν τῶν αἰσθητῶν εἰδῶν ἄνευ τῆς ὕλης"
+   },
+   {
+    "line": "424a23",
+    "gr": "ἀλλ’ ᾗ τοιονδί, καὶ κατὰ τὸν λόγον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is as wax takes the mark of a ring without the iron or gold.",
+    "line": "424a19",
+    "gr": "οἷον ὁ κηρὸς τοῦ δακτυλίου ἄνευ τοῦ σιδήρου"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "424a17",
+    "gr": "περὶ πάσης αἰσθήσεως"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 1,
+    "line": "424a18",
+    "gr": "τῶν αἰσθητῶν εἰδῶν"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "424a18",
+    "gr": "ἄνευ τῆς ὕλης"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 2,
+    "line": "424a23",
+    "gr": "ψόφον πάσχει"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 2,
+    "line": "424a24",
+    "gr": "κατὰ τὸν λόγον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The definition is plain. \"According to the logos\" at the end is not explained.",
+  "other": "\"Logos\" here can be account, form or ratio. Smith decides for ratio. \"Without the matter\" can go with the forms received or with the receiving."
+ },
+ {
+  "from": "424a24",
+  "to": "424a28",
+  "starts": "αἰσθητήριον δὲ πρῶτον",
+  "does": "draws a distinction",
+  "also": [
+   "defines"
+  ],
+  "question": "How are a sense and its organ related?",
+  "claim": "The first organ is that in which such a power is. They are the same, but their being is different. What perceives would be a certain magnitude, but being able to perceive is not a magnitude, nor is the sense. It is a certain logos and power of that thing.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "424a25",
+    "gr": "ἔστι μὲν οὖν ταὐτόν, τὸ δ’ εἶναι ἕτερον"
+   },
+   {
+    "line": "424a27",
+    "gr": "λόγος τις καὶ δύναμις ἐκείνου"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What perceives is a magnitude, but the sense is not.",
+    "line": "424a26",
+    "gr": "μέγεθος μὲν γὰρ ἄν τι εἴη τὸ αἰσθανόμενον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "424a24",
+    "gr": "αἰσθητήριον δὲ πρῶτον"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "424a27",
+    "gr": "οὐδ’ ἡ αἴσθησις μέγεθός"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 2,
+    "line": "424a25",
+    "gr": "ἡ τοιαύτη δύναμις"
+   },
+   {
+    "c": "magnitude",
+    "term": "μέγεθος",
+    "group": 2,
+    "line": "424a26",
+    "gr": "μέγεθος μὲν γὰρ"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 2,
+    "line": "424a27",
+    "gr": "λόγος τις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Logos\" can again be account or ratio. The two things that are \"the same\" are not named: the organ and the power is the nearest reading."
+ },
+ {
+  "from": "424a28",
+  "to": "424a32",
+  "starts": "φανερὸν δ’ ἐκ",
+  "does": "argues",
+  "also": [],
+  "question": "Why do excesses in the objects destroy the sense organs?",
+  "claim": "From this it is clear why excesses of perceptible things destroy the organs. If the movement is too strong for the organ, the logos is undone, and this was the sense, just as the harmony and the pitch are undone when strings are struck hard.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "424a29",
+    "gr": "τῶν αἰσθητῶν αἱ ὑπερβολαὶ φθείρουσι τὰ αἰσθητήρια"
+   },
+   {
+    "line": "424a31",
+    "gr": "λύεται ὁ λόγος—τοῦτο δ’ ἦν ἡ αἴσθησις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Too strong a movement undoes the logos, which is the sense.",
+    "line": "424a30",
+    "gr": "ἐὰν γὰρ ᾖ ἰσχυροτέρα τοῦ αἰσθητηρίου ἡ κίνησις"
+   },
+   {
+    "why": "It is as when strings are struck too hard.",
+    "line": "424a32",
+    "gr": "κρουομένων σφόδρα τῶν χορδῶν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "424a26-424a28",
+    "line": "424a31",
+    "gr": "τοῦτο δ’ ἦν ἡ αἴσθησις"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "excess in the object",
+    "term": "ὑπερβολή",
+    "group": 1,
+    "line": "424a29",
+    "gr": "αἱ ὑπερβολαὶ φθείρουσι"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "424a29",
+    "gr": "φθείρουσι τὰ αἰσθητήρια"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 2,
+    "line": "424a31",
+    "gr": "λύεται ὁ λόγος"
+   },
+   {
+    "c": "harmony",
+    "term": "συμφωνία",
+    "group": 3,
+    "line": "424a31",
+    "gr": "ἡ συμφωνία"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 4,
+    "line": "424a30",
+    "gr": "ἡ κίνησις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The likeness to strings favors \"ratio\" for logos in this place, but he does not say so."
+ },
+ {
+  "from": "424a32",
+  "to": "424b3",
+  "starts": "καὶ διὰ τί",
+  "does": "argues",
+  "also": [],
+  "question": "Why do plants not perceive?",
+  "claim": "It is clear too why plants do not perceive, though they have a part of soul and are acted on in some way by tangible things, for they are cooled and warmed. The cause is that they have no mean, nor a principle such as to receive the forms of perceptible things, but are acted on together with the matter.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "424b1",
+    "gr": "τὸ μὴ ἔχειν μεσότητα"
+   },
+   {
+    "line": "424b1",
+    "gr": "μηδὲ τοιαύτην ἀρχὴν οἵαν τὰ εἴδη δέχεσθαι τῶν αἰσθητῶν"
+   },
+   {
+    "line": "424b3",
+    "gr": "πάσχειν μετὰ τῆς ὕλης"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They have no mean and no principle able to receive the forms.",
+    "line": "424b1",
+    "gr": "αἴτιον γὰρ τὸ μὴ ἔχειν μεσότητα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 1,
+    "line": "424a33",
+    "gr": "τὰ φυτὰ οὐκ αἰσθάνεται"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "424a33",
+    "gr": "οὐκ αἰσθάνεται"
+   },
+   {
+    "c": "mean (sense as a)",
+    "term": "μεσότης",
+    "group": 2,
+    "line": "424b1",
+    "gr": "μὴ ἔχειν μεσότητα"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "424b3",
+    "gr": "μετὰ τῆς ὕλης"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 2,
+    "line": "424b2",
+    "gr": "τὰ εἴδη δέχεσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Together with the matter\" can mean that the matter of the thing acting comes in with it, or that the plant's own matter is acted on."
+ },
+ {
+  "from": "424b3",
+  "to": "424b5",
+  "starts": "ἀπορήσειε δ’ ἄν",
+  "does": "raises a question",
+  "also": [],
+  "question": "Can what is unable to perceive be acted on by perceptible things such as smell or color?",
+  "claim": "One might raise the puzzle whether what cannot smell could be acted on in any way by smell, or what cannot see by color, and likewise with the others.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "424b3",
+    "gr": "εἰ πάθοι ἄν τι ὑπ’ ὀσμῆς τὸ ἀδύνατον ὀσφρανθῆναι"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "424b3",
+    "gr": "εἰ πάθοι"
+   },
+   {
+    "c": "object of perception",
+    "term": "ὀσμή, χρῶμα",
+    "group": 1,
+    "line": "424b4",
+    "gr": "ὑπὸ χρώματος"
+   },
+   {
+    "c": "odor",
+    "term": "ὀσμή",
+    "group": 2,
+    "line": "424b4",
+    "gr": "ὑπ’ ὀσμῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "424b5",
+  "to": "424b9",
+  "starts": "εἰ δὲ τὸ",
+  "does": "argues",
+  "also": [],
+  "question": "Can what is unable to smell be acted on by smell?",
+  "claim": "He supposes: if the smellable is smell, then if smell does anything it produces smelling. So nothing that cannot smell can be acted on by smell, and the same holds of the others. Nor can those that are able, except so far as each is able to perceive.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "424b6",
+    "gr": "τὴν ὄσφρησιν ἡ ὀσμὴ ποιεῖ"
+   },
+   {
+    "line": "424b7",
+    "gr": "τῶν ἀδυνάτων ὀσφρανθῆναι οὐθὲν οἷόν τε πάσχειν ὑπ’ ὀσμῆς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "If smell does anything, it produces smelling.",
+    "line": "424b6",
+    "gr": "εἴ τι ποιεῖ, τὴν ὄσφρησιν ἡ ὀσμὴ ποιεῖ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "424b7",
+    "gr": "οἷόν τε πάσχειν"
+   },
+   {
+    "c": "odor",
+    "term": "ὀσμή",
+    "group": 2,
+    "line": "424b6",
+    "gr": "ἡ ὀσμὴ ποιεῖ"
+   },
+   {
+    "c": "smell",
+    "term": "ὄσφρησις",
+    "group": 2,
+    "line": "424b6",
+    "gr": "τὴν ὄσφρησιν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The conclusion is stated flatly and he goes on to support it (424b9), but at 424b12-16 he raises a case against it and seems to let some things be acted on by smell. So I do not count it as his settled view.",
+  "other": "It could be read as his own answer, which the lines after only qualify."
+ },
+ {
+  "from": "424b9",
+  "to": "424b12",
+  "starts": "ἅμα δὲ δῆλον",
+  "does": "argues",
+  "also": [],
+  "question": "Do light, sound and smell act on bodies?",
+  "claim": "It is also clear in this way: neither light and darkness nor sound nor smell does anything to bodies. It is the things they are in that do, as it is the air that comes with thunder that splits the wood.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "424b10",
+    "gr": "οὔτε ψόφος οὔτε ὀσμὴ οὐδὲν ποιεῖ τὰ σώματα"
+   },
+   {
+    "line": "424b11",
+    "gr": "ἀλλ’ ἐν οἷς ἐστίν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is the air with the thunder that splits the wood.",
+    "line": "424b11",
+    "gr": "οἷον ἀὴρ ὁ μετὰ βροντῆς διίστησι τὸ ξύλον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "acting and being acted on",
+    "term": "ποιεῖν",
+    "group": 1,
+    "line": "424b10",
+    "gr": "οὐδὲν ποιεῖ τὰ σώματα"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "424b11",
+    "gr": "τὰ σώματα"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 2,
+    "line": "424b10",
+    "gr": "οὔτε ψόφος"
+   },
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 2,
+    "line": "424b10",
+    "gr": "οὔτε γὰρ φῶς"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He states this flatly, yet a few lines on he asks whether some bodies are not acted on by smell and sound after all (424b14-16).",
+  "other": ""
+ },
+ {
+  "from": "424b12",
+  "to": "424b16",
+  "starts": "ἀλλὰ τὰ ἁπτὰ",
+  "does": "objects",
+  "also": [
+   "answers"
+  ],
+  "question": "Do smell and sound act on bodies as tangible things and flavors do?",
+  "claim": "But tangible things and flavors do act. If not, by what would soulless things be acted on and altered? So will those others act too? Or is it that not every body can be acted on by smell and sound, and those that are acted on are without bounds and do not stay, like air, which smells as if something had been done to it?",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "424b12",
+    "gr": "ἀλλὰ τὰ ἁπτὰ καὶ οἱ χυμοὶ ποιοῦσιν"
+   },
+   {
+    "line": "424b14",
+    "gr": "ἢ οὐ πᾶν σῶμα παθητικὸν ὑπ’ ὀσμῆς καὶ ψόφου"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Otherwise there would be nothing for soulless things to be altered by.",
+    "line": "424b13",
+    "gr": "ὑπὸ τίνος ἂν πάσχοι τὰ ἄψυχα καὶ ἀλλοιοῖτο"
+   },
+   {
+    "why": "Air smells as if something had been done to it.",
+    "line": "424b16",
+    "gr": "ὄζει γὰρ ὥσπερ παθών τι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν, ποιεῖν",
+    "group": 1,
+    "line": "424b14",
+    "gr": "παθητικὸν ὑπ’ ὀσμῆς"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοιοῦσθαι",
+    "group": 2,
+    "line": "424b13",
+    "gr": "ἀλλοιοῖτο"
+   },
+   {
+    "c": "odor",
+    "term": "ὀσμή",
+    "group": 2,
+    "line": "424b14",
+    "gr": "ὑπ’ ὀσμῆς"
+   },
+   {
+    "c": "touch",
+    "term": "ἁπτόν",
+    "group": 3,
+    "line": "424b12",
+    "gr": "τὰ ἁπτὰ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The first sentence is asserted, but the point the passage comes to, that only some bodies are acted on by smell and sound, is put as a question with \"or\". I read it as the answer he leans to.",
+  "other": "Smith makes it \"all bodies are capable of being affected\", but the Greek says \"not every body\"."
+ },
+ {
+  "from": "424b16",
+  "to": "424b18",
+  "starts": "τί οὖν ἐστι",
+  "does": "raises a question",
+  "also": [
+   "answers"
+  ],
+  "question": "What is smelling besides being acted on in some way?",
+  "claim": "What then is smelling besides being acted on in some way? Or is it that smelling is perceiving, while the air, when acted on, quickly becomes perceptible?",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "424b16",
+    "gr": "τί οὖν ἐστι τὸ ὀσμᾶσθαι παρὰ τὸ πάσχειν τι"
+   },
+   {
+    "line": "424b17",
+    "gr": "τὸ μὲν ὀσμᾶσθαι αἰσθάνεσθαι"
+   }
+  ],
+  "reasons": [],
+  "follows": "If this is his answer, perceiving is more than being acted on. He does not say what the more is.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "smell",
+    "term": "ὀσμᾶσθαι",
+    "group": 1,
+    "line": "424b16",
+    "gr": "τὸ ὀσμᾶσθαι παρὰ"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "424b17",
+    "gr": "ὀσμᾶσθαι αἰσθάνεσθαι"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "424b17",
+    "gr": "παρὰ τὸ πάσχειν τι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The answer is put as a question (\"or...?\"), and he stops there.",
+  "other": ""
+ }
+]

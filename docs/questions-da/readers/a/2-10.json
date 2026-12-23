@@ -1,0 +1,458 @@
+[
+ {
+  "from": "422a8",
+  "to": "422a16",
+  "starts": "Τὸ δὲ γευστόν",
+  "does": "argues",
+  "also": [],
+  "question": "Is taste through something between?",
+  "claim": "What is tasted is something touched, and this is the cause of its not being perceived through a foreign body lying between, since touch is not either. The body that holds the flavor is in the wet as its matter, and that is something touched. If we lived in water we would perceive something sweet thrown in, not through what lies between but by its being mixed with the wet, as in a drink. Color is not seen so, by mixing or by outflows. So as something between there is nothing here.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422a8",
+    "gr": "Τὸ δὲ γευστόν ἐστιν ἁπτόν τι"
+   },
+   {
+    "line": "422a15",
+    "gr": "ὡς μὲν οὖν τὸ μεταξὺ οὐθὲν ἔστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Touch too is not through a foreign body between.",
+    "line": "422a10",
+    "gr": "οὐδὲ γὰρ τῇ ἁφῇ"
+   },
+   {
+    "why": "The flavored body is in the wet as matter, and this is something touched.",
+    "line": "422a11",
+    "gr": "ἐν ὑγρῷ ὡς ὕλῃ· τοῦτο δ’ ἁπτόν τι"
+   },
+   {
+    "why": "In water we would taste by mixture, not through something between.",
+    "line": "422a13",
+    "gr": "τῷ μιχθῆναι τῷ ὑγρῷ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "taste",
+    "term": "γεῦσις, γευστόν",
+    "group": 1,
+    "line": "422a8",
+    "gr": "Τὸ δὲ γευστόν"
+   },
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "422a9",
+    "gr": "διὰ τοῦ μεταξὺ ἀλλοτρίου"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή, ἁπτόν",
+    "group": 2,
+    "line": "422a8",
+    "gr": "ἐστιν ἁπτόν τι"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 4,
+    "line": "422a11",
+    "gr": "ἐν ὑγρῷ ὡς ὕλῃ"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 3,
+    "line": "422a14",
+    "gr": "τὸ δὲ χρῶμα οὐχ οὕτως ὁρᾶται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Foreign\" limits what is denied: a body between that is not one's own. Whether something of one's own could lie between is not said here. That color is not seen \"by outflows\" is said flatly, with no one named."
+ },
+ {
+  "from": "422a16",
+  "to": "422a19",
+  "starts": "ὡς δὲ χρῶμα",
+  "does": "argues",
+  "also": [],
+  "question": "What is the object of taste, and what does it need?",
+  "claim": "As the visible is color, so what is tasted is flavor. Nothing produces perception of flavor without wetness. What produces it has wetness, actually or potentially, like the salty, which itself melts easily and melts the tongue along with it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422a17",
+    "gr": "τὸ γευστὸν ὁ χυμός"
+   },
+   {
+    "line": "422a17",
+    "gr": "οὐθὲν δὲ ποιεῖ χυμοῦ αἴσθησιν ἄνευ ὑγρότητος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The salty, for one, melts easily and acts on the tongue by melting.",
+    "line": "422a19",
+    "gr": "εὔτηκτόν τε γὰρ αὐτὸ καὶ συντηκτικὸν γλώττης"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 1,
+    "line": "422a17",
+    "gr": "τὸ γευστὸν ὁ χυμός"
+   },
+   {
+    "c": "taste",
+    "term": "γευστόν",
+    "group": 1,
+    "line": "422a17",
+    "gr": "τὸ γευστὸν"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "422a18",
+    "gr": "ἐνεργείᾳ ἢ δυνάμει ὑγρότητα"
+   },
+   {
+    "c": "proper object",
+    "term": "γευστόν",
+    "group": 3,
+    "line": "422a16",
+    "gr": "χρῶμα τὸ ὁρατόν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "422a20",
+  "to": "422a31",
+  "starts": "ὥσπερ δὲ καὶ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Is taste also of what cannot be tasted?",
+  "claim": "Sight is of the visible and the invisible, since it judges darkness too, and also of the too bright, which is invisible in another way. Hearing is likewise of sound and silence, and of the very loud. \"Invisible\" is said of what is wholly so and of what by its nature should have the thing but has it not, or poorly, like the footless and the stoneless. So taste too is of the tasteable and the tasteless, this being what has little or poor flavor or one that destroys taste.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422a29",
+    "gr": "οὕτω δὴ καὶ ἡ γεῦσις τοῦ γευστοῦ τε καὶ ἀγεύστου"
+   },
+   {
+    "line": "422a30",
+    "gr": "τὸ μικρὸν ἢ φαῦλον ἔχον χυμὸν ἢ φθαρτικὸν τῆς γεύσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Sight judges darkness, which is invisible.",
+    "line": "422a21",
+    "gr": "σκότος ἀόρατον, κρίνει δὲ καὶ τοῦτο ἡ ὄψις"
+   },
+   {
+    "why": "A loud and violent sound is in a way inaudible, as a small one is.",
+    "line": "422a26",
+    "gr": "τρόπον τινὰ καὶ ὁ μέγας τε καὶ ὁ βίαιος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 1,
+    "line": "422a29",
+    "gr": "ἡ γεῦσις τοῦ γευστοῦ"
+   },
+   {
+    "c": "object of perception",
+    "term": "ὁρατόν, ἀόρατον",
+    "group": 1,
+    "line": "422a20",
+    "gr": "τοῦ τε ὁρατοῦ καὶ τοῦ ἀοράτου"
+   },
+   {
+    "c": "excess in the object",
+    "term": "λίαν, μέγας",
+    "group": 2,
+    "line": "422a22",
+    "gr": "λίαν λαμπροῦ"
+   },
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 2,
+    "line": "422a21",
+    "gr": "κρίνει δὲ καὶ τοῦτο"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 2,
+    "line": "422a20",
+    "gr": "ὥσπερ δὲ καὶ ἡ ὄψις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "422a31",
+  "to": "422a34",
+  "starts": "δοκεῖ δ’ εἶναι",
+  "does": "states",
+  "also": [],
+  "question": "What do the tasteable and the tasteless come down to?",
+  "claim": "The drinkable and the undrinkable seem to be the starting point. There is a kind of taste of both, but of the one it is poor and destructive, of the other according to nature. The drinkable is common to touch and taste.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422a31",
+    "gr": "δοκεῖ δ’ εἶναι ἀρχὴ τὸ ποτὸν καὶ ἄποτον"
+   },
+   {
+    "line": "422a33",
+    "gr": "κοινὸν ἁφῆς καὶ γεύσεως τὸ ποτόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "There is a kind of taste of both, poor and destructive of the one, natural of the other.",
+    "line": "422a32",
+    "gr": "γεῦσις γάρ τις ἀμφοτέρου"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 1,
+    "line": "422a32",
+    "gr": "γεῦσις γάρ τις"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 2,
+    "line": "422a31",
+    "gr": "εἶναι ἀρχὴ"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "422a33",
+    "gr": "κοινὸν ἁφῆς"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The first claim is put with \"seems\", though he gives a reason for it as his own. That the drinkable is common to touch and taste is flatly said.",
+  "other": "He does not say of what the drinkable and undrinkable are the starting point. The lines before suggest the tasteable and the tasteless."
+ },
+ {
+  "from": "422a34",
+  "to": "422b10",
+  "starts": "ἐπεὶ δ’ ὑγρὸν",
+  "does": "argues",
+  "also": [],
+  "question": "What must the organ of taste be like?",
+  "claim": "Since what is tasted is wet, its organ must be neither actually wet nor unable to become wet, for taste is acted on by what is tasted as such. So the organ of taste, which can be wetted while being preserved but is not wet, must be wetted. A sign is that the tongue does not perceive when dried out or when too wet, as when someone tastes another flavor after a strong one, and as everything appears bitter to the sick because they perceive with a tongue full of such wetness.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422b1",
+    "gr": "μήτε ὑγρὸν εἶναι ἐντελεχείᾳ μήτε ἀδύνατον ὑγραίνεσθαι"
+   },
+   {
+    "line": "422b4",
+    "gr": "τὸ δυνάμενον μὲν ὑγραίνεσθαι σωζόμενον, μὴ ὑγρὸν δέ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Taste is acted on by what is tasted, as tasted.",
+    "line": "422b2",
+    "gr": "πάσχει γάρ τι ἡ γεῦσις ὑπὸ τοῦ γευστοῦ"
+   },
+   {
+    "why": "The tongue does not perceive when dried out or when too wet.",
+    "line": "422b5",
+    "gr": "μήτε κατάξηρον οὖσαν τὴν γλῶτταν αἰσθάνεσθαι μήτε λίαν ὑγράν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "422b1",
+    "gr": "τὸ αἰσθητήριον αὐτοῦ"
+   },
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 1,
+    "line": "422b2",
+    "gr": "ἡ γεῦσις"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 4,
+    "line": "422b2",
+    "gr": "πάσχει γάρ τι"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύνασθαι",
+    "group": 4,
+    "line": "422b4",
+    "gr": "τὸ δυνάμενον μὲν ὑγραίνεσθαι"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 4,
+    "line": "422b1",
+    "gr": "ἐντελεχείᾳ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "422b10",
+  "to": "422b14",
+  "starts": "τὰ δ’ εἴδη",
+  "does": "states",
+  "also": [],
+  "question": "What kinds of flavor are there?",
+  "claim": "The kinds of flavor, as with colors, are first the simple contraries, the sweet and the bitter. Next to the one is the oily, next to the other the salty. Between these are the pungent, the harsh, the astringent and the acid. These are thought to be about all the differences of flavors.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422b11",
+    "gr": "ἁπλᾶ μὲν τἀναντία, τὸ γλυκὺ καὶ τὸ πικρόν"
+   },
+   {
+    "line": "422b14",
+    "gr": "σχεδὸν γὰρ αὗται δοκοῦσιν εἶναι διαφοραὶ χυμῶν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 1,
+    "line": "422b10",
+    "gr": "εἴδη τῶν χυμῶν"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 2,
+    "line": "422b11",
+    "gr": "ἁπλᾶ μὲν τἀναντία"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 3,
+    "line": "422b10",
+    "gr": "ἐπὶ τῶν χρωμάτων"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "422b15",
+  "to": "422b16",
+  "starts": "ὥστε τὸ γευστικόν",
+  "does": "sums up",
+  "also": [],
+  "question": "What are the power of taste and its object?",
+  "claim": "So what can taste is what is potentially such, and what is tasted is what makes it so in actuality.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422b15",
+    "gr": "τὸ γευστικόν ἐστι τὸ δυνάμει τοιοῦτον"
+   },
+   {
+    "line": "422b15",
+    "gr": "γευστὸν δὲ τὸ ποιητικὸν ἐντελεχείᾳ αὐτοῦ"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "taste",
+    "term": "γευστικόν",
+    "group": 1,
+    "line": "422b15",
+    "gr": "ὥστε τὸ γευστικόν"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "422b15",
+    "gr": "δυνάμει τοιοῦτον"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 4,
+    "line": "422b16",
+    "gr": "ἐντελεχείᾳ"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "ποιητικόν",
+    "group": 4,
+    "line": "422b15",
+    "gr": "τὸ ποιητικὸν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Such\" is not spelled out: wet, or flavored in the ways just listed."
+ }
+]

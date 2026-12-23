@@ -1,0 +1,1550 @@
+[
+ {
+  "from": "415a14",
+  "to": "415a22",
+  "starts": "Ἀναγκαῖον δὲ τὸν",
+  "does": "argues",
+  "also": [
+   "sets the plan"
+  ],
+  "question": "In what order should the powers of the soul be studied?",
+  "claim": "Whoever is to inquire into these must grasp what each of them is and then go on to what follows and the rest. But to say what the thinking, perceptive or nutritive power is, one must first say what thinking and perceiving are, since activities and actions come before powers in account; and if their objects come before these in turn, one should first settle about them, that is, food, the perceptible and the thinkable.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415a18",
+    "gr": "πρότερον ἔτι λεκτέον τί τὸ νοεῖν"
+   },
+   {
+    "line": "415a18",
+    "gr": "πρότεραι γάρ εἰσι τῶν δυνάμεων αἱ ἐνέργειαι"
+   },
+   {
+    "line": "415a21",
+    "gr": "περὶ ἐκείνων πρῶτον ἂν δέοι διορίσαι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Activities and actions are prior to powers in account.",
+    "line": "415a18",
+    "gr": "πρότεραι γάρ εἰσι τῶν δυνάμεων αἱ ἐνέργειαι"
+   },
+   {
+    "why": "For the same reason their objects come before them.",
+    "line": "415a21",
+    "gr": "διὰ τὴν αὐτὴν αἰτίαν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "order of inquiry",
+    "term": "πρότερος",
+    "group": 1,
+    "line": "415a20",
+    "gr": "τούτων δ’ ἔτι πρότερα τὰ ἀντικείμενα"
+   },
+   {
+    "c": "power of the soul",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "415a19",
+    "gr": "τῶν δυνάμεων αἱ ἐνέργειαι"
+   },
+   {
+    "c": "activity",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "415a19",
+    "gr": "αἱ ἐνέργειαι καὶ αἱ πράξεις"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 2,
+    "line": "415a22",
+    "gr": "περὶ τροφῆς καὶ αἰσθητοῦ καὶ νοητοῦ"
+   },
+   {
+    "c": "what a thing is",
+    "term": "τί ἐστιν",
+    "group": 2,
+    "line": "415a15",
+    "gr": "λαβεῖν ἕκαστον αὐτῶν τί ἐστιν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "415a22",
+  "to": "415a26",
+  "starts": "ὥστε πρῶτον περὶ",
+  "does": "sets the plan",
+  "also": [],
+  "question": "Which power of soul is to be treated first, and why?",
+  "claim": "So food and generation must be spoken of first, for the nutritive soul belongs to the others too and is the first and most common power of soul, by which living belongs to all. Its works are to generate and to use food.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415a23",
+    "gr": "πρῶτον περὶ τροφῆς καὶ γεννήσεως λεκτέον"
+   },
+   {
+    "line": "415a25",
+    "gr": "ἧς ἐστὶν ἔργα γεννῆσαι καὶ τροφῇ χρῆσθαι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The nutritive soul is the first and most common power, by which all have life.",
+    "line": "415a24",
+    "gr": "πρώτη καὶ κοινοτάτη δύναμίς ἐστι ψυχῆς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "nutrition",
+    "term": "θρεπτική",
+    "group": 1,
+    "line": "415a23",
+    "gr": "ἡ γὰρ θρεπτικὴ ψυχὴ"
+   },
+   {
+    "c": "reproduction",
+    "term": "γέννησις",
+    "group": 1,
+    "line": "415a26",
+    "gr": "ἔργα γεννῆσαι"
+   },
+   {
+    "c": "function",
+    "term": "ἔργον",
+    "group": 2,
+    "line": "415a26",
+    "gr": "ἔργα γεννῆσαι καὶ τροφῇ χρῆσθαι"
+   },
+   {
+    "c": "life",
+    "term": "ζῆν",
+    "group": 1,
+    "line": "415a25",
+    "gr": "καθ’ ἣν ὑπάρχει τὸ ζῆν ἅπασιν"
+   },
+   {
+    "c": "order of inquiry",
+    "term": "πρῶτον",
+    "group": 2,
+    "line": "415a23",
+    "gr": "πρῶτον περὶ τροφῆς καὶ γεννήσεως λεκτέον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "415a26",
+  "to": "415b7",
+  "starts": "φυσικώτατον γὰρ τῶν",
+  "does": "argues",
+  "also": [],
+  "question": "Why do living things generate others like themselves?",
+  "claim": "The most natural work for living things that are complete, are not maimed and do not come to be spontaneously, is to make another like itself, so as to share in the everlasting and divine as far as they can; all things reach for that and do for its sake whatever they do by nature. Since nothing perishable can last as the same and one in number, each shares as it can, more or less, and lasts not as itself but as something like itself, one not in number but in form.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415a26",
+    "gr": "φυσικώτατον γὰρ τῶν ἔργων τοῖς ζῶσιν"
+   },
+   {
+    "line": "415a29",
+    "gr": "ἵνα τοῦ ἀεὶ καὶ τοῦ θείου μετέχωσιν ᾗ δύνανται"
+   },
+   {
+    "line": "415b7",
+    "gr": "ἀριθμῷ μὲν οὐχ ἕν, εἴδει δ’ ἕν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "All reach for the everlasting and divine and act by nature for its sake.",
+    "line": "415b1",
+    "gr": "πάντα γὰρ ἐκείνου ὀρέγεται, καὶ ἐκείνου ἕνεκα πράττει"
+   },
+   {
+    "why": "Nothing perishable can last as the same and one in number.",
+    "line": "415b4",
+    "gr": "διὰ τὸ μηδὲν ἐνδέχεσθαι τῶν φθαρτῶν ταὐτὸ καὶ ἓν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "reproduction",
+    "term": "γεννῆσαι",
+    "group": 1,
+    "line": "415a28",
+    "gr": "τὸ ποιῆσαι ἕτερον οἷον αὐτό"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "οὗ ἕνεκα",
+    "group": 1,
+    "line": "415b2",
+    "gr": "τὸ δ’ οὗ ἕνεκα διττόν"
+   },
+   {
+    "c": "eternal and perishable",
+    "term": "ἀεί",
+    "group": 1,
+    "line": "415b3",
+    "gr": "κοινωνεῖν ἀδυνατεῖ τοῦ ἀεὶ καὶ τοῦ θείου"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 2,
+    "line": "415b7",
+    "gr": "ἀριθμῷ μὲν οὐχ ἕν"
+   },
+   {
+    "c": "desire",
+    "term": "ὀρέγεσθαι",
+    "group": 3,
+    "line": "415b1",
+    "gr": "πάντα γὰρ ἐκείνου ὀρέγεται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "He says 'that for the sake of which' is double, that of which and that for which, but not which of the two the everlasting is here."
+ },
+ {
+  "from": "415b8",
+  "to": "415b12",
+  "starts": "ἔστι δὲ ἡ",
+  "does": "states",
+  "also": [],
+  "question": "In what ways is the soul a cause of the living body?",
+  "claim": "The soul is cause and source of the living body. These are said in many ways, and the soul is cause in three of the ways marked out: as that from which movement comes, as that for the sake of which, and as the substance of ensouled bodies.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415b8",
+    "gr": "ἡ ψυχὴ τοῦ ζῶντος σώματος αἰτία καὶ ἀρχή"
+   },
+   {
+    "line": "415b9",
+    "gr": "κατὰ τοὺς διωρισμένους τρόπους τρεῖς αἰτία"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "415b9",
+    "gr": "κατὰ τοὺς διωρισμένους τρόπους"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 1,
+    "line": "415b10",
+    "gr": "τρόπους τρεῖς αἰτία"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "415b8",
+    "gr": "αἰτία καὶ ἀρχή"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "415b8",
+    "gr": "τοῦ ζῶντος σώματος αἰτία"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "οὗ ἕνεκα",
+    "group": 1,
+    "line": "415b10",
+    "gr": "καὶ οὗ ἕνεκα"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 1,
+    "line": "415b11",
+    "gr": "ὡς ἡ οὐσία τῶν ἐμψύχων σωμάτων"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'The ways marked out' points to a listing of the senses of cause. He does not say where it is."
+ },
+ {
+  "from": "415b12",
+  "to": "415b15",
+  "starts": "ὅτι μὲν οὖν",
+  "does": "argues",
+  "also": [],
+  "question": "Is the soul the cause of the living body as its substance?",
+  "claim": "That it is cause as substance is clear: substance is the cause of being for all things, being for living things is living, and the soul is cause and source of living. Further, the actuality of what is potentially is its account.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415b12",
+    "gr": "ὅτι μὲν οὖν ὡς οὐσία, δῆλον"
+   },
+   {
+    "line": "415b13",
+    "gr": "τὸ δὲ ζῆν τοῖς ζῶσι τὸ εἶναί ἐστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Substance is the cause of being for everything.",
+    "line": "415b12",
+    "gr": "τὸ γὰρ αἴτιον τοῦ εἶναι πᾶσιν ἡ οὐσία"
+   },
+   {
+    "why": "For living things being is living, and soul is the cause of that.",
+    "line": "415b13",
+    "gr": "αἰτία δὲ καὶ ἀρχὴ τούτου ἡ ψυχή"
+   },
+   {
+    "why": "Actuality is the account of what is potentially.",
+    "line": "415b14",
+    "gr": "τοῦ δυνάμει ὄντος λόγος ἡ ἐντελέχεια"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 1,
+    "line": "415b12",
+    "gr": "τὸ γὰρ αἴτιον τοῦ εἶναι πᾶσιν ἡ οὐσία"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 1,
+    "line": "415b12",
+    "gr": "ὡς οὐσία, δῆλον"
+   },
+   {
+    "c": "life",
+    "term": "ζῆν",
+    "group": 1,
+    "line": "415b13",
+    "gr": "τὸ δὲ ζῆν τοῖς ζῶσι τὸ εἶναί"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 4,
+    "line": "415b14",
+    "gr": "τοῦ δυνάμει ὄντος λόγος ἡ ἐντελέχεια"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "415b15",
+  "to": "415b21",
+  "starts": "φανερὸν δ’ ὡς",
+  "does": "argues",
+  "also": [],
+  "question": "Is the soul the cause of the living body as what it is for?",
+  "claim": "The soul is plainly cause as that for the sake of which. Nature acts for the sake of something as mind does, and this is its end; in animals such is the soul, by nature, for all natural bodies are tools of the soul, those of plants like those of animals, and so are for its sake. That for the sake of which is double, that of which and that for which.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415b15",
+    "gr": "φανερὸν δ’ ὡς καὶ οὗ ἕνεκεν ἡ ψυχὴ αἰτία"
+   },
+   {
+    "line": "415b18",
+    "gr": "πάντα γὰρ τὰ φυσικὰ σώματα τῆς ψυχῆς ὄργανα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Nature, like mind, acts for the sake of something.",
+    "line": "415b16",
+    "gr": "ὥσπερ γὰρ ὁ νοῦς ἕνεκά του ποιεῖ"
+   },
+   {
+    "why": "Natural bodies are tools of the soul.",
+    "line": "415b18",
+    "gr": "πάντα γὰρ τὰ φυσικὰ σώματα τῆς ψυχῆς ὄργανα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "end (what a thing is for)",
+    "term": "τέλος",
+    "group": 1,
+    "line": "415b17",
+    "gr": "καὶ τοῦτ’ ἔστιν αὐτῆς τέλος"
+   },
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 1,
+    "line": "415b15",
+    "gr": "οὗ ἕνεκεν ἡ ψυχὴ αἰτία"
+   },
+   {
+    "c": "organ",
+    "term": "ὄργανον",
+    "group": 1,
+    "line": "415b18",
+    "gr": "τὰ φυσικὰ σώματα τῆς ψυχῆς ὄργανα"
+   },
+   {
+    "c": "nature",
+    "term": "φύσις",
+    "group": 4,
+    "line": "415b16",
+    "gr": "τὸν αὐτὸν τρόπον καὶ ἡ φύσις"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 3,
+    "line": "415b16",
+    "gr": "ὥσπερ γὰρ ὁ νοῦς ἕνεκά του ποιεῖ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "'All natural bodies' is said without limit, but the cases named are only those of animals and plants. It is open whether the bodies of living things alone are meant.",
+  "other": "'Bodies' could mean the parts of the living body and not the whole bodies."
+ },
+ {
+  "from": "415b21",
+  "to": "415b27",
+  "starts": "ἀλλὰ μὴν καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Is the soul the cause of the living body as the source of its movements?",
+  "claim": "The soul is also that from which movement in place first comes, though not all living things have this power. Alteration and growth come by soul too: perceiving seems to be a sort of alteration, and nothing perceives that has no share in soul; and nothing wastes or grows naturally without being fed, or is fed that has no share in life.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415b21",
+    "gr": "ὅθεν πρῶτον ἡ κατὰ τόπον κίνησις, ψυχή"
+   },
+   {
+    "line": "415b23",
+    "gr": "ἔστι δὲ καὶ ἀλλοίωσις καὶ αὔξησις κατὰ ψυχήν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Perceiving seems to be a sort of alteration, and only what shares in soul perceives.",
+    "line": "415b24",
+    "gr": "ἡ μὲν γὰρ αἴσθησις ἀλλοίωσίς τις εἶναι δοκεῖ"
+   },
+   {
+    "why": "Only what is fed grows or wastes naturally, and only what shares in life is fed.",
+    "line": "415b27",
+    "gr": "τρέφεται δ’ οὐθὲν ὃ μὴ κοινωνεῖ ζωῆς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "415b22",
+    "gr": "κατὰ τόπον κίνησις, ψυχή"
+   },
+   {
+    "c": "cause",
+    "term": "ὅθεν",
+    "group": 1,
+    "line": "415b21",
+    "gr": "καὶ ὅθεν πρῶτον"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 2,
+    "line": "415b24",
+    "gr": "ἡ μὲν γὰρ αἴσθησις ἀλλοίωσίς τις"
+   },
+   {
+    "c": "growth",
+    "term": "αὔξησις",
+    "group": 1,
+    "line": "415b23",
+    "gr": "αὔξησις κατὰ ψυχήν"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "415b24",
+    "gr": "αἴσθησις ἀλλοίωσίς τις εἶναι δοκεῖ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "That perceiving is a sort of alteration is only said to seem so here. It is taken up at 417b2-16."
+ },
+ {
+  "from": "415b28",
+  "to": "416a5",
+  "starts": "Ἐμπεδοκλῆς δ’ οὐ",
+  "does": "objects",
+  "also": [
+   "reports a view"
+  ],
+  "question": "Do plants grow down and up because earth and fire naturally move that way?",
+  "claim": "Empedocles was wrong to add that plants grow downward, rooting, because earth by nature moves that way, and upward because fire does. He takes up and down wrongly: they are not the same for all things as for the whole, but as the head is in animals so are the roots in plants, if organs are to be called different or the same by their works.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415b28",
+    "gr": "Ἐμπεδοκλῆς δ’ οὐ καλῶς εἴρηκε τοῦτο προστιθείς"
+   },
+   {
+    "line": "416a2",
+    "gr": "οὔτε γὰρ τὸ ἄνω καὶ κάτω καλῶς λαμβάνει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Up and down are not the same for each thing as for the whole; roots answer to the head.",
+    "line": "416a4",
+    "gr": "ὡς ἡ κεφαλὴ τῶν ζῴων, οὕτως αἱ ῥίζαι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "growth",
+    "term": "αὔξησις",
+    "group": 1,
+    "line": "415b29",
+    "gr": "αὔξησιν συμβαίνειν τοῖς φυτοῖς"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 1,
+    "line": "416a4",
+    "gr": "αἱ ῥίζαι τῶν φυτῶν"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 2,
+    "line": "416a1",
+    "gr": "τὸ τὴν γῆν οὕτω φέρεσθαι κατὰ φύσιν"
+   },
+   {
+    "c": "function",
+    "term": "ἔργον",
+    "group": 4,
+    "line": "416a5",
+    "gr": "ἕτερα καὶ ταὐτὰ τοῖς ἔργοις"
+   },
+   {
+    "c": "place",
+    "term": "τόπος",
+    "group": 2,
+    "line": "416a3",
+    "gr": "οὐ γὰρ ταὐτὸ πᾶσι τὸ ἄνω καὶ κάτω"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "plants grow downward as they root because earth naturally moves so, and upward because fire does",
+    "line": "415b29",
+    "gr": "αὔξησιν συμβαίνειν τοῖς φυτοῖς κάτω μὲν συρριζουμένοις",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "416a6",
+  "to": "416a9",
+  "starts": "πρὸς δὲ τούτοις",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "What holds together the fire and earth in a plant, if they move in opposite directions?",
+  "claim": "Besides, what holds the fire and the earth together as they move in opposite directions? They will be torn apart unless something prevents it; and if there is such a thing, that is the soul, and it is the cause of growing and being fed.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416a6",
+    "gr": "τί τὸ συνέχον εἰς τἀναντία φερόμενα τὸ πῦρ"
+   },
+   {
+    "line": "416a8",
+    "gr": "εἰ δ’ ἔσται, τοῦτ’ ἔστιν ἡ ψυχή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Without something to prevent it they will be torn apart.",
+    "line": "416a7",
+    "gr": "διασπασθήσεται γάρ, εἰ μή τι ἔσται τὸ κωλύον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "συνέχον",
+    "group": 1,
+    "line": "416a6",
+    "gr": "τί τὸ συνέχον"
+   },
+   {
+    "c": "growth",
+    "term": "αὐξάνεσθαι",
+    "group": 1,
+    "line": "416a8",
+    "gr": "τὸ αἴτιον τοῦ αὐξάνεσθαι καὶ τρέφεσθαι"
+   },
+   {
+    "c": "cause",
+    "term": "αἴτιον",
+    "group": 1,
+    "line": "416a8",
+    "gr": "τοῦτ’ ἔστιν ἡ ψυχή, καὶ τὸ αἴτιον"
+   },
+   {
+    "c": "unity",
+    "term": "συνέχειν",
+    "group": 3,
+    "line": "416a7",
+    "gr": "διασπασθήσεται γάρ, εἰ μή τι ἔσται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "416a9",
+  "to": "416a18",
+  "starts": "δοκεῖ δέ τισιν",
+  "does": "reports a view",
+  "also": [
+   "objects"
+  ],
+  "question": "Is fire the cause of feeding and growth?",
+  "claim": "Some think that fire is simply the cause of feeding and growth, since it alone of the bodies is seen to be fed and to grow. He answers that it is in a way a joint cause but not simply the cause; that is rather the soul. The growth of fire goes on without limit while there is fuel, but all things put together by nature have a limit and a proportion of size and growth, and these belong to soul, not fire, and to account more than to matter.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416a14",
+    "gr": "συναίτιον μέν πώς ἐστιν, οὐ μὴν ἁπλῶς γε αἴτιον"
+   },
+   {
+    "line": "416a15",
+    "gr": "μᾶλλον ἡ ψυχή"
+   },
+   {
+    "line": "416a17",
+    "gr": "ἔστι πέρας καὶ λόγος μεγέθους τε καὶ αὐξήσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Fire grows without limit as long as there is something to burn.",
+    "line": "416a15",
+    "gr": "ἡ μὲν γὰρ τοῦ πυρὸς αὔξησις εἰς ἄπειρον"
+   },
+   {
+    "why": "Things formed by nature have a limit and proportion, and these are of the soul.",
+    "line": "416a17",
+    "gr": "ταῦτα δὲ ψυχῆς, ἀλλ’ οὐ πυρός"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "growth",
+    "term": "αὔξησις",
+    "group": 1,
+    "line": "416a10",
+    "gr": "αἰτία τῆς τροφῆς καὶ τῆς αὐξήσεως"
+   },
+   {
+    "c": "cause",
+    "term": "αἴτιον",
+    "group": 1,
+    "line": "416a14",
+    "gr": "συναίτιον μέν πώς ἐστιν"
+   },
+   {
+    "c": "fire",
+    "term": "πῦρ",
+    "group": 1,
+    "line": "416a9",
+    "gr": "ἡ τοῦ πυρὸς φύσις"
+   },
+   {
+    "c": "limit",
+    "term": "πέρας",
+    "group": 2,
+    "line": "416a17",
+    "gr": "ἔστι πέρας καὶ λόγος μεγέθους"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 2,
+    "line": "416a18",
+    "gr": "λόγου μᾶλλον ἢ ὕλης"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "fire is simply the cause of feeding and growth, as it alone among bodies feeds and grows",
+    "line": "416a9",
+    "gr": "δοκεῖ δέ τισιν ἡ τοῦ πυρὸς φύσις",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "416a19",
+  "to": "416a21",
+  "starts": "ἐπεὶ δ’ ἡ",
+  "does": "sets the plan",
+  "also": [],
+  "question": "Where should the account of the nutritive and generative power begin?",
+  "claim": "Since the same power of soul is nutritive and generative, food must be settled first, for by this work the power is marked off from the others.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416a20",
+    "gr": "περὶ τροφῆς ἀναγκαῖον διωρίσθαι πρῶτον"
+   },
+   {
+    "line": "416a19",
+    "gr": "ἡ αὐτὴ δύναμις τῆς ψυχῆς θρεπτικὴ καὶ γεννητική"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "By this work it is marked off from the other powers.",
+    "line": "416a20",
+    "gr": "ἀφορίζεται γὰρ πρὸς τὰς ἄλλας δυνάμεις τῷ ἔργῳ τούτῳ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416a20",
+    "gr": "περὶ τροφῆς ἀναγκαῖον διωρίσθαι"
+   },
+   {
+    "c": "reproduction",
+    "term": "γεννητική",
+    "group": 1,
+    "line": "416a19",
+    "gr": "θρεπτικὴ καὶ γεννητική"
+   },
+   {
+    "c": "nutrition",
+    "term": "θρεπτική",
+    "group": 1,
+    "line": "416a19",
+    "gr": "δύναμις τῆς ψυχῆς θρεπτικὴ"
+   },
+   {
+    "c": "function",
+    "term": "ἔργον",
+    "group": 4,
+    "line": "416a21",
+    "gr": "τῷ ἔργῳ τούτῳ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "416a21",
+  "to": "416a29",
+  "starts": "δοκεῖ δ’ εἶναι",
+  "does": "reports a view",
+  "also": [
+   "draws a distinction"
+  ],
+  "question": "Is food the contrary of what is fed?",
+  "claim": "It seems that food is contrary to contrary: not any to any, but those contraries that both come to be from each other and get growth from each other, for many come from each other without being quantities, as healthy from sick. Even these are not food to each other in the same way, since water feeds fire but fire does not feed water; it seems to be so most of all in the simple bodies, that one is food and the other fed.",
+  "voice": "tentative",
+  "rests_on": [
+   {
+    "line": "416a21",
+    "gr": "δοκεῖ δ’ εἶναι ἡ τροφὴ τὸ ἐναντίον τῷ ἐναντίῳ"
+   },
+   {
+    "line": "416a26",
+    "gr": "τὸ μὲν ὕδωρ τῷ πυρὶ τροφή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Many things come to be from each other that are not quantities.",
+    "line": "416a24",
+    "gr": "γίνεται γὰρ πολλὰ ἐξ ἀλλήλων, ἀλλ’ οὐ πάντα ποσά"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416a22",
+    "gr": "τροφὴ τὸ ἐναντίον τῷ ἐναντίῳ"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 1,
+    "line": "416a22",
+    "gr": "τὸ ἐναντίον τῷ ἐναντίῳ, οὐ πᾶν δὲ παντί"
+   },
+   {
+    "c": "growth",
+    "term": "αὔξησις",
+    "group": 2,
+    "line": "416a23",
+    "gr": "ἀλλὰ καὶ αὔξησιν"
+   },
+   {
+    "c": "element",
+    "term": "ἁπλοῦν σῶμα",
+    "group": 2,
+    "line": "416a28",
+    "gr": "τοῖς ἁπλοῖς σώμασι"
+   }
+  ],
+  "views": [
+   {
+    "who": "not named; what seems so",
+    "said": "food is the contrary of what it feeds, in contraries that come from each other and grow from each other",
+    "line": "416a21",
+    "gr": "δοκεῖ δ’ εἶναι ἡ τροφὴ τὸ ἐναντίον",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "'It seems' may report a common opinion or his own first try; at 416a31 he gives it to 'others' with 'as we said'. The limits put on it are likely his own.",
+  "other": ""
+ },
+ {
+  "from": "416a29",
+  "to": "416b3",
+  "starts": "ἀπορίαν δ’ ἔχει",
+  "does": "raises a question",
+  "also": [
+   "reports a view"
+  ],
+  "question": "Is like fed by like, or contrary by contrary?",
+  "claim": "There is a puzzle. Some say that like is fed by like, as it also grows by like; others hold the reverse, contrary by contrary, since like is not affected by like, while food changes and is digested, and all change is to the opposite or what is between. Further, food is affected by what is fed and not the other way round, as the carpenter is not affected by the material, but only changes from idleness to activity.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "416a29",
+    "gr": "ἀπορίαν δ’ ἔχει"
+   },
+   {
+    "line": "416a30",
+    "gr": "τὸ ὅμοιον τῷ ὁμοίῳ τρέφεσθαι"
+   },
+   {
+    "line": "416a31",
+    "gr": "τὸ ἐναντίον τῷ ἐναντίῳ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "For the second side: like is unaffected by like.",
+    "line": "416a32",
+    "gr": "ὡς ἀπαθοῦς ὄντος τοῦ ὁμοίου ὑπὸ τοῦ ὁμοίου"
+   },
+   {
+    "why": "For the second side: all change is to the opposite or what is between.",
+    "line": "416a33",
+    "gr": "ἡ δὲ μεταβολὴ πᾶσιν εἰς τὸ ἀντικείμενον"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "416a21-416a29",
+    "line": "416a31",
+    "gr": "ὥσπερ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416a33",
+    "gr": "τὴν δὲ τροφὴν δεῖν μεταβάλλειν καὶ πέττεσθαι"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιον",
+    "group": 1,
+    "line": "416a30",
+    "gr": "τὸ ὅμοιον τῷ ὁμοίῳ τρέφεσθαι"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 1,
+    "line": "416a31",
+    "gr": "τὸ ἐναντίον τῷ ἐναντίῳ"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 2,
+    "line": "416a34",
+    "gr": "ἔτι πάσχει τι ἡ τροφὴ"
+   },
+   {
+    "c": "activity",
+    "term": "ἐνέργεια",
+    "group": 3,
+    "line": "416b2",
+    "gr": "μεταβάλλει μόνον εἰς ἐνέργειαν ἐξ ἀργίας"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "like is fed by like, and grows by like",
+    "line": "416a29",
+    "gr": "φασὶ γὰρ οἱ μὲν τὸ ὅμοιον",
+    "taken": "accepted in part"
+   },
+   {
+    "who": "others",
+    "said": "contrary is fed by contrary, since like is not affected by like and food must change",
+    "line": "416a31",
+    "gr": "τοῖς δ’ ὥσπερ εἴπομεν τοὔμπαλιν δοκεῖ",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "It is not marked whether 'further, food is affected by what is fed' (416a34) still belongs to the second party or is his own addition.",
+  "other": ""
+ },
+ {
+  "from": "416b3",
+  "to": "416b9",
+  "starts": "πότερον δ’ ἐστὶν",
+  "does": "answers",
+  "also": [
+   "draws a distinction"
+  ],
+  "question": "Is like fed by like, or contrary by contrary?",
+  "claim": "It makes a difference whether food is what is added last or what is there first. If both are food, one undigested and the other digested, food can be spoken of both ways: as undigested, contrary is fed by contrary, as digested, like by like. So both parties are in a way right and not right.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b6",
+    "gr": "ᾗ μὲν γὰρ ἄπεπτος, τὸ ἐναντίον τῷ ἐναντίῳ τρέφεται"
+   },
+   {
+    "line": "416b8",
+    "gr": "λέγουσί τινα τρόπον ἀμφότεροι καὶ ὀρθῶς καὶ οὐκ ὀρθῶς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Undigested food is contrary, digested food like.",
+    "line": "416b7",
+    "gr": "ᾗ δὲ πεπεμμένη, τὸ ὅμοιον τῷ ὁμοίῳ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416b3",
+    "gr": "ἡ τροφὴ τὸ τελευταῖον προσγινόμενον"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιον",
+    "group": 1,
+    "line": "416b7",
+    "gr": "τὸ ὅμοιον τῷ ὁμοίῳ"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 1,
+    "line": "416b6",
+    "gr": "τὸ ἐναντίον τῷ ἐναντίῳ"
+   },
+   {
+    "c": "digestion",
+    "term": "πέψις",
+    "group": 1,
+    "line": "416b5",
+    "gr": "ἄπεπτος ἡ δὲ πεπεμμένη"
+   }
+  ],
+  "views": [
+   {
+    "who": "both parties to the puzzle",
+    "said": "like is fed by like; contrary is fed by contrary",
+    "line": "416b8",
+    "gr": "λέγουσί τινα τρόπον ἀμφότεροι",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "That both are to be called food stands under an 'if', but he draws the verdict on both parties from it."
+ },
+ {
+  "from": "416b9",
+  "to": "416b11",
+  "starts": "ἐπεὶ δ’ οὐθὲν",
+  "does": "argues",
+  "also": [],
+  "question": "What is it that is fed?",
+  "claim": "Since nothing is fed that has no share in life, what is fed would be the ensouled body, as ensouled. So food too is relative to what is ensouled, and not incidentally.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b9",
+    "gr": "τὸ ἔμψυχον ἂν εἴη σῶμα τὸ τρεφόμενον"
+   },
+   {
+    "line": "416b11",
+    "gr": "ἡ τροφὴ πρὸς ἔμψυχόν ἐστι, καὶ οὐ κατὰ συμβεβηκός"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Nothing without a share in life is fed.",
+    "line": "416b9",
+    "gr": "οὐθὲν τρέφεται μὴ μετέχον ζωῆς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416b11",
+    "gr": "ἡ τροφὴ πρὸς ἔμψυχόν ἐστι"
+   },
+   {
+    "c": "living thing",
+    "term": "ἔμψυχον",
+    "group": 1,
+    "line": "416b10",
+    "gr": "ᾗ ἔμψυχον"
+   },
+   {
+    "c": "nutrition",
+    "term": "τρέφεσθαι",
+    "group": 1,
+    "line": "416b10",
+    "gr": "τὸ τρεφόμενον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "At 416a27 he had said that water is food for fire. He does not say how that fits with this."
+ },
+ {
+  "from": "416b11",
+  "to": "416b17",
+  "starts": "ἔστι δ’ ἕτερον",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Is being food the same as making grow, and what does food have to do with generation?",
+  "claim": "To be food and to be what makes grow are different. It makes grow as the ensouled thing is a quantity; it is food as that is a this and a substance, for it keeps the substance in being as long as it is fed. It also makes for generation, not of what is fed but of something like it, since that substance already is and nothing generates itself but keeps itself.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b11",
+    "gr": "ἔστι δ’ ἕτερον τροφῇ καὶ αὐξητικῷ εἶναι"
+   },
+   {
+    "line": "416b14",
+    "gr": "σώζει γὰρ τὴν οὐσίαν"
+   },
+   {
+    "line": "416b15",
+    "gr": "γενέσεως ποιητικόν, οὐ τοῦ τρεφομένου, ἀλλ’ οἷον τὸ τρεφόμενον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Food keeps the substance in being, and it lasts as long as it is fed.",
+    "line": "416b14",
+    "gr": "σώζει γὰρ τὴν οὐσίαν, καὶ μέχρι τούτου ἔστιν"
+   },
+   {
+    "why": "Nothing generates itself, but keeps itself.",
+    "line": "416b16",
+    "gr": "γεννᾷ δ’ οὐθὲν αὐτὸ ἑαυτό, ἀλλὰ σώζει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416b12",
+    "gr": "ἕτερον τροφῇ καὶ αὐξητικῷ εἶναι"
+   },
+   {
+    "c": "growth",
+    "term": "αὐξητικόν",
+    "group": 1,
+    "line": "416b13",
+    "gr": "τὸ ἔμψυχον, αὐξητικόν"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 2,
+    "line": "416b13",
+    "gr": "ᾗ δὲ τόδε τι καὶ οὐσία"
+   },
+   {
+    "c": "reproduction",
+    "term": "γένεσις",
+    "group": 1,
+    "line": "416b15",
+    "gr": "καὶ γενέσεως ποιητικόν"
+   },
+   {
+    "c": "preservation",
+    "term": "σώζειν",
+    "group": 1,
+    "line": "416b14",
+    "gr": "σώζει γὰρ τὴν οὐσίαν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "416b17",
+  "to": "416b20",
+  "starts": "ὥσθ’ ἡ μὲν",
+  "does": "defines",
+  "also": [],
+  "question": "What is the nutritive power of soul?",
+  "claim": "So this source in the soul is a power such as to keep in being what has it, as such a thing, and food makes it ready to act. That is why what is deprived of food cannot be.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b18",
+    "gr": "ἀρχὴ δύναμίς ἐστιν οἵα σώζειν τὸ ἔχον αὐτὴν"
+   },
+   {
+    "line": "416b19",
+    "gr": "ἡ δὲ τροφὴ παρασκευάζει ἐνεργεῖν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It follows from food's keeping the substance in being.",
+    "line": "416b17",
+    "gr": "ὥσθ’ ἡ μὲν τοιαύτη τῆς ψυχῆς ἀρχὴ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "nutrition",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "416b18",
+    "gr": "ψυχῆς ἀρχὴ δύναμίς ἐστιν οἵα σώζειν"
+   },
+   {
+    "c": "power of the soul",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "416b18",
+    "gr": "δύναμίς ἐστιν οἵα σώζειν"
+   },
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416b19",
+    "gr": "ἡ δὲ τροφὴ παρασκευάζει ἐνεργεῖν"
+   },
+   {
+    "c": "preservation",
+    "term": "σώζειν",
+    "group": 1,
+    "line": "416b18",
+    "gr": "οἵα σώζειν τὸ ἔχον αὐτὴν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "416b20",
+  "to": "416b23",
+  "starts": "[ἐπεὶ δ’ ἔστι",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "What are the factors in feeding?",
+  "claim": "There are three things: what is fed, that by which it is fed, and what feeds. What feeds is the first soul, what is fed is the body that has it, and that by which it is fed is the food.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b21",
+    "gr": "τὸ μὲν τρέφον ἐστὶν ἡ πρώτη ψυχή"
+   },
+   {
+    "line": "416b22",
+    "gr": "τὸ δὲ τρεφόμενον τὸ ἔχον ταύτην σῶμα"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "nutrition",
+    "term": "τρέφον",
+    "group": 1,
+    "line": "416b21",
+    "gr": "τὸ μὲν τρέφον ἐστὶν ἡ πρώτη ψυχή"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "416b22",
+    "gr": "τὸ ἔχον ταύτην σῶμα"
+   },
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416b23",
+    "gr": "δὲ τρέφεται, ἡ τροφή"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The edition brackets these words here and prints them again after 416b25, where it holds they belong."
+ },
+ {
+  "from": "416b23",
+  "to": "416b25",
+  "starts": "ἐπεὶ δὲ ἀπὸ",
+  "does": "argues",
+  "also": [],
+  "question": "What should the first soul be called?",
+  "claim": "Since it is right to name all things from their end, and the end here is to generate something like itself, the first soul would be the one that generates something like itself.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b24",
+    "gr": "τέλος δὲ τὸ γεννῆσαι οἷον αὐτό"
+   },
+   {
+    "line": "416b25",
+    "gr": "εἴη ἂν ἡ πρώτη ψυχὴ γεννητικὴ οἷον αὐτό"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Everything is rightly named from its end.",
+    "line": "416b23",
+    "gr": "ἀπὸ τοῦ τέλους ἅπαντα προσαγορεύειν δίκαιον"
+   },
+   {
+    "why": "The end is to generate something like itself.",
+    "line": "416b24",
+    "gr": "τέλος δὲ τὸ γεννῆσαι οἷον αὐτό"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "reproduction",
+    "term": "γεννητική",
+    "group": 1,
+    "line": "416b25",
+    "gr": "ἡ πρώτη ψυχὴ γεννητικὴ"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "τέλος",
+    "group": 1,
+    "line": "416b24",
+    "gr": "τέλος δὲ τὸ γεννῆσαι"
+   },
+   {
+    "c": "nutrition",
+    "term": "πρώτη ψυχή",
+    "group": 1,
+    "line": "416b25",
+    "gr": "ἡ πρώτη ψυχὴ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "416b25",
+  "to": "416b25c",
+  "starts": "<ἐπεὶ δ’ ἔστι",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "What are the factors in feeding?",
+  "claim": "The same words as at 416b20-23, printed a second time where the editor would have them: what feeds is the first soul, what is fed the body that has it, that by which it is fed the food.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b25b",
+    "gr": "τρέφον ἐστὶν ἡ πρώτη ψυχή"
+   },
+   {
+    "line": "416b25c",
+    "gr": "ᾧ δὲ τρέφεται, ἡ τροφή"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "nutrition",
+    "term": "τρέφον",
+    "group": 1,
+    "line": "416b25a",
+    "gr": "καὶ ᾧ τρέφεται καὶ τὸ τρέφον"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "416b25b",
+    "gr": "τὸ ἔχον ταύτην σῶμα"
+   },
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416b25c",
+    "gr": "ἡ τροφή"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Not a second statement by Aristotle but the editor's moving of one."
+ },
+ {
+  "from": "416b25c",
+  "to": "416b29",
+  "starts": "ἔστι δὲ ᾧ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "In what ways is something 'that by which' one feeds?",
+  "claim": "That by which one feeds is double, like that by which one steers, the hand and the rudder: the one moves and is moved, the other is only moved. All food must be able to be digested, and what brings about digestion is the hot, so everything ensouled has heat.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b25c",
+    "gr": "ἔστι δὲ ᾧ τρέφει διττόν"
+   },
+   {
+    "line": "416b27",
+    "gr": "τὸ μὲν κινοῦν καὶ κινούμενον, τὸ δὲ κινούμενον μόνον"
+   },
+   {
+    "line": "416b29",
+    "gr": "διὸ πᾶν ἔμψυχον ἔχει θερμότητα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The hot brings about digestion, and all food must be digestible.",
+    "line": "416b28",
+    "gr": "ἐργάζεται δὲ τὴν πέψιν τὸ θερμόν"
+   }
+  ],
+  "follows": "That the heat answers to the hand, moved by the soul and moving the food, and the food to the rudder, only moved. He sets the two side by side and does not match them up.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416b28",
+    "gr": "πᾶσαν δ’ ἀναγκαῖον τροφὴν δύνασθαι πέττεσθαι"
+   },
+   {
+    "c": "heat",
+    "term": "θερμόν",
+    "group": 1,
+    "line": "416b29",
+    "gr": "τὴν πέψιν τὸ θερμόν"
+   },
+   {
+    "c": "digestion",
+    "term": "πέψις",
+    "group": 1,
+    "line": "416b28",
+    "gr": "ἐργάζεται δὲ τὴν πέψιν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινεῖν",
+    "group": 2,
+    "line": "416b27",
+    "gr": "κινοῦν καὶ κινούμενον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "416b30",
+  "to": "416b31",
+  "starts": "τύπῳ μὲν οὖν",
+  "does": "sums up",
+  "also": [],
+  "question": "What is food?",
+  "claim": "What food is has been said in outline. It must be made clear later, in the discussions proper to it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b30",
+    "gr": "τύπῳ μὲν οὖν ἡ τροφὴ τί ἐστιν εἴρηται"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "416a19-416b29",
+    "line": "416b30",
+    "gr": "ἡ τροφὴ τί ἐστιν εἴρηται"
+   },
+   {
+    "to": "other work",
+    "where": "",
+    "line": "416b31",
+    "gr": "ἐν τοῖς οἰκείοις λόγοις"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "416b30",
+    "gr": "ἡ τροφὴ τί ἐστιν"
+   },
+   {
+    "c": "method",
+    "term": "τύπος",
+    "group": 2,
+    "line": "416b30",
+    "gr": "τύπῳ μὲν οὖν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'In the proper discussions' may mean a separate work or a later place in this one."
+ }
+]

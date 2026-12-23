@@ -1,0 +1,674 @@
+[
+ {
+  "from": "414a29",
+  "to": "414b1",
+  "starts": "Τῶν δὲ δυνάμεων",
+  "does": "states",
+  "also": [],
+  "question": "Which powers does the soul have, and which living things have which?",
+  "claim": "Of the powers of soul named, some living things have all, some have certain ones, some only one. The powers are the nutritive, the perceptive, the desiring, the one that moves in place, and the thinking; plants have only the nutritive, others have this and the perceptive.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414a31",
+    "gr": "δυνάμεις δ’ εἴπομεν θρεπτικόν, αἰσθητικόν, ὀρεκτικόν"
+   },
+   {
+    "line": "414a33",
+    "gr": "τοῖς μὲν φυτοῖς τὸ θρεπτικὸν μόνον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "413b32-414a1",
+    "line": "414a30",
+    "gr": "καθάπερ εἴπομεν"
+   },
+   {
+    "to": "back",
+    "where": "413b11-413b13",
+    "line": "414a31",
+    "gr": "δυνάμεις δ’ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "power of the soul",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "414a29",
+    "gr": "Τῶν δὲ δυνάμεων τῆς ψυχῆς"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "414a33",
+    "gr": "τοῖς μὲν φυτοῖς τὸ θρεπτικὸν μόνον"
+   },
+   {
+    "c": "nutrition",
+    "term": "θρεπτικόν",
+    "group": 1,
+    "line": "414a31",
+    "gr": "θρεπτικόν, αἰσθητικόν"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 1,
+    "line": "414b1",
+    "gr": "τοῦτό τε καὶ τὸ αἰσθητικόν"
+   },
+   {
+    "c": "desire",
+    "term": "ὀρεκτικόν",
+    "group": 1,
+    "line": "414a32",
+    "gr": "ὀρεκτικόν, κινητικὸν κατὰ τόπον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "He says 'we named' these powers, but the desiring power is not in the list at 413b12-13; it was only drawn in at 413b22-24."
+ },
+ {
+  "from": "414b1",
+  "to": "414b6",
+  "starts": "εἰ δὲ τὸ",
+  "does": "argues",
+  "also": [],
+  "question": "Does whatever perceives also desire?",
+  "claim": "If a thing has the perceptive power it has the desiring power too. For desire is appetite, temper and wish; all animals have at least touch; and what has perception has pleasure and pain and the pleasant and painful, and so appetite, which is desire for the pleasant.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b1",
+    "gr": "εἰ δὲ τὸ αἰσθητικόν, καὶ τὸ ὀρεκτικόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Desire is appetite, temper and wish.",
+    "line": "414b2",
+    "gr": "ὄρεξις μὲν γὰρ ἐπιθυμία καὶ θυμὸς καὶ βούλησις"
+   },
+   {
+    "why": "What has perception has pleasure and pain and the pleasant and painful.",
+    "line": "414b4",
+    "gr": "τούτῳ ἡδονή τε καὶ λύπη"
+   },
+   {
+    "why": "What has these has appetite, a desire for the pleasant.",
+    "line": "414b5",
+    "gr": "τοῦ γὰρ ἡδέος ὄρεξις αὕτη"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "414b2",
+    "gr": "ὄρεξις μὲν γὰρ ἐπιθυμία καὶ θυμὸς καὶ βούλησις"
+   },
+   {
+    "c": "appetite",
+    "term": "ἐπιθυμία",
+    "group": 1,
+    "line": "414b5",
+    "gr": "οἷς δὲ ταῦτα, καὶ ἐπιθυμία"
+   },
+   {
+    "c": "pleasure and pain",
+    "term": "ἡδονή",
+    "group": 2,
+    "line": "414b4",
+    "gr": "τούτῳ ἡδονή τε καὶ λύπη"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "414b3",
+    "gr": "μίαν γε τῶν αἰσθήσεων, τὴν ἁφήν"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "414b4",
+    "gr": "ᾧ δ’ αἴσθησις ὑπάρχει"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "414b6",
+  "to": "414b16",
+  "starts": "ἔτι δὲ τῆς",
+  "does": "argues",
+  "also": [],
+  "question": "Does whatever has touch also desire?",
+  "claim": "Further, animals have a sense for food, for touch is that sense: all living things are fed by the dry and wet, hot and cold, which touch perceives, and the other perceptible things only incidentally. Hunger and thirst are appetites, for the dry and hot and for the wet and cold, and flavor is a kind of seasoning of these. This must be made clear later; for now, living things that have touch have desire too.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b7",
+    "gr": "ἡ γὰρ ἁφὴ τῆς τροφῆς αἴσθησις"
+   },
+   {
+    "line": "414b15",
+    "gr": "τῶν ζώντων τοῖς ἔχουσιν ἁφὴν καὶ ὄρεξις ὑπάρχει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "All living things are fed by dry, wet, hot and cold, and touch is the sense of these.",
+    "line": "414b7",
+    "gr": "ξηροῖς γὰρ καὶ ὑγροῖς καὶ θερμοῖς καὶ ψυχροῖς τρέφεται"
+   },
+   {
+    "why": "Sound, color and smell add nothing to food.",
+    "line": "414b10",
+    "gr": "οὐθὲν γὰρ εἰς τροφὴν συμβάλλεται ψόφος οὐδὲ χρῶμα"
+   },
+   {
+    "why": "Hunger and thirst are appetites.",
+    "line": "414b11",
+    "gr": "πεῖνα δὲ καὶ δίψα ἐπιθυμία"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "422a8-422b16; 434b18-434b24",
+    "line": "414b14",
+    "gr": "διασαφητέον δὲ περὶ αὐτῶν ὕστερον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "414b7",
+    "gr": "ἡ γὰρ ἁφὴ τῆς τροφῆς αἴσθησις"
+   },
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "414b6",
+    "gr": "τῆς τροφῆς αἴσθησιν ἔχουσιν"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "414b15",
+    "gr": "καὶ ὄρεξις ὑπάρχει"
+   },
+   {
+    "c": "appetite",
+    "term": "ἐπιθυμία",
+    "group": 1,
+    "line": "414b11",
+    "gr": "πεῖνα δὲ καὶ δίψα ἐπιθυμία"
+   },
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 2,
+    "line": "414b13",
+    "gr": "ὁ δὲ χυμὸς οἷον ἥδυσμά τι τούτων"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "414b9 is cut so short that what is incidental to what is open, and so is what 'these' covers in 'must be made clear later'.",
+  "other": "'The other perceptible things incidentally' (414b9) may mean that touch perceives them incidentally, or that living things are fed by them incidentally."
+ },
+ {
+  "from": "414b16",
+  "to": "414b16",
+  "starts": "περὶ δὲ φαντασίας",
+  "does": "raises a question",
+  "also": [],
+  "question": "Do living things that have touch and desire also have imagination?",
+  "claim": "About imagination it is unclear; it is to be examined later.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "414b16",
+    "gr": "περὶ δὲ φαντασίας ἄδηλον, ὕστερον δ’ ἐπισκεπτέον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "428a8-428a11; 433b31-434a5",
+    "line": "414b16",
+    "gr": "ὕστερον δ’ ἐπισκεπτέον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "414b16",
+    "gr": "περὶ δὲ φαντασίας ἄδηλον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He says only that it is unclear 'about imagination'. That the point is which living things have it comes from the sentences around it.",
+  "other": "At 413b22 he inferred imagination from perception without marking any doubt."
+ },
+ {
+  "from": "414b16",
+  "to": "414b19",
+  "starts": "ἐνίοις δὲ πρὸς",
+  "does": "states",
+  "also": [],
+  "question": "Which living things have the powers of moving in place and of thinking?",
+  "claim": "Some have besides these the power that moves in place, and others also the thinking power and mind, such as human beings and anything else there is of that sort or more honorable.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b17",
+    "gr": "πρὸς τούτοις ὑπάρχει καὶ τὸ κατὰ τόπον κινητικόν"
+   },
+   {
+    "line": "414b18",
+    "gr": "ἑτέροις δὲ καὶ τὸ διανοητικόν τε καὶ νοῦς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "κινητικόν",
+    "group": 1,
+    "line": "414b17",
+    "gr": "τὸ κατὰ τόπον κινητικόν"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "414b18",
+    "gr": "τὸ διανοητικόν τε καὶ νοῦς"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 2,
+    "line": "414b18",
+    "gr": "οἷον ἀνθρώποις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'If there is anything else of that sort or more honorable' leaves open whether there is."
+ },
+ {
+  "from": "414b20",
+  "to": "414b28",
+  "starts": "δῆλον οὖν ὅτι",
+  "does": "argues",
+  "also": [],
+  "question": "Can there be one common account of soul?",
+  "claim": "There would be one account of soul in the same way as of figure, for there is no figure besides the triangle and those that follow, and no soul besides those named. A common account could be made for figures that fits all and is proper to none, and likewise for souls; so it is absurd to seek the common account, here and elsewhere, that will be proper to nothing there is and not fit the proper and undivided form, while leaving aside one that does.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b20",
+    "gr": "τὸν αὐτὸν τρόπον εἷς ἂν εἴη λόγος ψυχῆς τε καὶ σχήματος"
+   },
+   {
+    "line": "414b25",
+    "gr": "διὸ γελοῖον ζητεῖν τὸν κοινὸν λόγον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "There is no figure besides the triangle and what follows it, nor soul besides those named.",
+    "line": "414b21",
+    "gr": "οὔτε γὰρ ἐκεῖ σχῆμα παρὰ τὸ τρίγωνον ἔστι"
+   },
+   {
+    "why": "A common account fits all and is proper to none.",
+    "line": "414b24",
+    "gr": "ἴδιος δ’ οὐδενὸς ἔσται σχήματος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "λόγος",
+    "group": 1,
+    "line": "414b20",
+    "gr": "εἷς ἂν εἴη λόγος ψυχῆς"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "414b22",
+    "gr": "οὔτ’ ἐνταῦθα ψυχὴ παρὰ τὰς εἰρημένας"
+   },
+   {
+    "c": "mathematical object",
+    "term": "σχῆμα",
+    "group": 2,
+    "line": "414b21",
+    "gr": "οὔτε γὰρ ἐκεῖ σχῆμα παρὰ τὸ τρίγωνον ἔστι"
+   },
+   {
+    "c": "universal",
+    "term": "κοινός",
+    "group": 1,
+    "line": "414b23",
+    "gr": "λόγος κοινός, ὃς ἐφαρμόσει μὲν πᾶσιν"
+   },
+   {
+    "c": "method",
+    "term": "ζητεῖν",
+    "group": 2,
+    "line": "414b25",
+    "gr": "γελοῖον ζητεῖν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "What is absurd turns on the end of the sentence, 'leaving aside such a one' (ἀφέντας τὸν τοιοῦτον). I take it that what is absurd is to seek only the common account and drop the proper one, not that no common account can be given.",
+  "other": "It can also be read as calling any search for a common account of soul absurd. 412b4-6 gave one, on an 'if'."
+ },
+ {
+  "from": "414b28",
+  "to": "414b32",
+  "starts": "(παραπλησίως δ’ ἔχει",
+  "does": "states",
+  "also": [],
+  "question": "How do the kinds of soul stand to each other?",
+  "claim": "The case of the soul is much like that of figures: in both, what comes earlier is always potentially present in what comes next, as the triangle in the square and the nutritive in the perceptive.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b29",
+    "gr": "ἀεὶ γὰρ ἐν τῷ ἐφεξῆς ὑπάρχει δυνάμει τὸ πρότερον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The square holds the triangle, the perceptive the nutritive.",
+    "line": "414b31",
+    "gr": "ἐν τετραγώνῳ μὲν τρίγωνον, ἐν αἰσθητικῷ δὲ τὸ θρεπτικόν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "kinds of soul",
+    "term": "ἔμψυχος",
+    "group": 1,
+    "line": "414b30",
+    "gr": "ἐπὶ τῶν ἐμψύχων"
+   },
+   {
+    "c": "order of the powers",
+    "term": "ἐφεξῆς",
+    "group": 1,
+    "line": "414b29",
+    "gr": "ἐν τῷ ἐφεξῆς"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 2,
+    "line": "414b29",
+    "gr": "ὑπάρχει δυνάμει τὸ πρότερον"
+   },
+   {
+    "c": "mathematical object",
+    "term": "σχῆμα",
+    "group": 2,
+    "line": "414b31",
+    "gr": "ἐν τετραγώνῳ μὲν τρίγωνον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "414b32",
+  "to": "414b33",
+  "starts": "ὥστε καθ’ ἕκαστον",
+  "does": "sets the plan",
+  "also": [],
+  "question": "What is the soul of each kind of living thing?",
+  "claim": "So one must seek for each what its soul is, for example what the soul of a plant is and what that of a human being or a beast.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b32",
+    "gr": "καθ’ ἕκαστον ζητητέον, τίς ἑκάστου ψυχή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It follows from what was said about figures and the one account.",
+    "line": "414b32",
+    "gr": "ὥστε καθ’ ἕκαστον ζητητέον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "kinds of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "414b32",
+    "gr": "τίς ἑκάστου ψυχή"
+   },
+   {
+    "c": "order of inquiry",
+    "term": "ζητητέος",
+    "group": 1,
+    "line": "414b32",
+    "gr": "καθ’ ἕκαστον ζητητέον"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "414b32",
+    "gr": "τίς φυτοῦ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "414b33",
+  "to": "415a11",
+  "starts": "διὰ τίνα δ’",
+  "does": "raises a question",
+  "also": [
+   "states"
+  ],
+  "question": "Why do the powers of soul stand in a sequence?",
+  "claim": "It must be examined why they are in a sequence like this. The facts: there is no perceptive power without the nutritive, but plants have the nutritive apart; no other sense without touch, but touch without the others; of things that perceive some move in place and some do not; and last and fewest have reasoning and thought. Perishable things with reasoning have all the rest, but not all that have each of the rest have reasoning; some lack even imagination, others live by it alone.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "414b33",
+    "gr": "διὰ τίνα δ’ αἰτίαν τῷ ἐφεξῆς οὕτως ἔχουσι, σκεπτέον"
+   },
+   {
+    "line": "415a1",
+    "gr": "ἄνευ μὲν γὰρ τοῦ θρεπτικοῦ τὸ αἰσθητικὸν οὐκ ἔστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Many animals have neither sight nor hearing nor smell.",
+    "line": "415a5",
+    "gr": "πολλὰ γὰρ τῶν ζῴων οὔτ’ ὄψιν οὔτ’ ἀκοὴν ἔχουσιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "order of the powers",
+    "term": "ἐφεξῆς",
+    "group": 1,
+    "line": "414b33",
+    "gr": "τῷ ἐφεξῆς οὕτως ἔχουσι"
+   },
+   {
+    "c": "separability",
+    "term": "χωρίζεσθαι",
+    "group": 1,
+    "line": "415a2",
+    "gr": "τοῦ δ’ αἰσθητικοῦ χωρίζεται τὸ θρεπτικὸν"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "415a4",
+    "gr": "ἁφὴ δ’ ἄνευ τῶν ἄλλων ὑπάρχει"
+   },
+   {
+    "c": "reasoning",
+    "term": "λογισμός",
+    "group": 1,
+    "line": "415a8",
+    "gr": "ἐλάχιστα λογισμὸν καὶ διάνοιαν"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 2,
+    "line": "415a11",
+    "gr": "οὐδὲ φαντασία, τὰ δὲ ταύτῃ μόνῃ ζῶσιν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The passage opens with a question he leaves and goes on to assert the facts behind it. The facts are his own view, not asked; the form allows one voice.",
+  "other": "'Live by this alone' (415a11) can hardly mean without perception, given what he has just said. It seems to mean alone as against reasoning, but he does not say so."
+ },
+ {
+  "from": "415a11",
+  "to": "415a12",
+  "starts": "περὶ δὲ τοῦ",
+  "does": "sets the plan",
+  "also": [],
+  "question": "Where does the contemplative mind belong among these powers?",
+  "claim": "About the contemplative mind there is a different account.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415a11",
+    "gr": "περὶ δὲ τοῦ θεωρητικοῦ νοῦ ἕτερος λόγος"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "429a10-430a25",
+    "line": "415a12",
+    "gr": "ἕτερος λόγος"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "415a11",
+    "gr": "τοῦ θεωρητικοῦ νοῦ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "'A different account' may put the matter off to another discussion, or say that what holds of the other powers does not hold of this one. It may be both.",
+  "other": "It is a different matter: the contemplative mind does not fall under the sequence just set out."
+ },
+ {
+  "from": "415a12",
+  "to": "415a13",
+  "starts": "ὅτι μὲν οὖν",
+  "does": "sums up",
+  "also": [],
+  "question": "What is the most fitting account of the soul?",
+  "claim": "So it is clear that the account of each of these is also the most fitting account of soul.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415a12",
+    "gr": "ὁ περὶ τούτων ἑκάστου λόγος, οὗτος οἰκειότατος καὶ περὶ ψυχῆς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "414b20-414b33",
+    "line": "415a12",
+    "gr": "ὅτι μὲν οὖν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "λόγος",
+    "group": 1,
+    "line": "415a13",
+    "gr": "λόγος, οὗτος οἰκειότατος καὶ περὶ ψυχῆς"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ἕκαστος",
+    "group": 1,
+    "line": "415a12",
+    "gr": "ὁ περὶ τούτων ἑκάστου λόγος"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

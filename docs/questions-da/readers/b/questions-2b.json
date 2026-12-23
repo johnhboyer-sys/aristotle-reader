@@ -1,0 +1,904 @@
+[
+ {
+  "q": "For each sense, what are its objects of perception?",
+  "raised": [
+   {
+    "from": "418a7",
+    "to": "418a8",
+    "line": "418a7",
+    "gr": "Λεκτέον δὲ καθ’ ἑκάστην αἴσθησιν περὶ τῶν αἰσθητῶν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "418a8",
+    "to": "418a25",
+    "line": "418a10",
+    "gr": "τὸ μὲν ἴδιόν ἐστιν ἑκάστης αἰσθήσεως, τὸ δὲ κοινὸν πασῶν",
+    "says": "Some are proper to one sense, some common to all, some perceived only incidentally.",
+    "part": "part"
+   },
+   {
+    "from": "418a26",
+    "to": "418a28",
+    "line": "418a26",
+    "gr": "τοῦτ’ ἐστὶν ὁρατόν, ὁρατὸν δ’ ἐστὶ χρῶμά",
+    "says": "Sight is of the visible: color, and something that has no name.",
+    "part": "part"
+   },
+   {
+    "from": "419b4",
+    "to": "420b5",
+    "line": "420a21",
+    "gr": "ἔστι γὰρ ὁ ψόφος κίνησις τοῦ δυναμένου κινεῖσθαι",
+    "says": "Sound, the object of hearing, is a movement of what can be moved as things that bounce off smooth surfaces are.",
+    "part": "part"
+   },
+   {
+    "from": "422a6",
+    "to": "422a7",
+    "line": "422a6",
+    "gr": "ἔστι δ’ ἡ ὀσμὴ τοῦ ξηροῦ",
+    "says": "Smell is of the dry; what sort of thing it is he says is not clear.",
+    "part": "part"
+   },
+   {
+    "from": "422a16",
+    "to": "422a17",
+    "line": "422a16",
+    "gr": "ὡς δὲ χρῶμα τὸ ὁρατόν, οὕτω τὸ γευστὸν ὁ χυμός",
+    "says": "What can be tasted is flavor.",
+    "part": "part"
+   },
+   {
+    "from": "423b27",
+    "to": "423b29",
+    "line": "423b27",
+    "gr": "ἁπταὶ μὲν οὖν εἰσὶν αἱ διαφοραὶ τοῦ σώματος ᾗ σῶμα",
+    "says": "What can be touched are the differences of body as body.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "Each sense is given its objects, but smell is left unclear and the one thing underlying the objects of touch is not found.",
+  "sure": "medium",
+  "other": "He announces a subject and an order more than a question."
+ },
+ {
+  "q": "What is the kind of visible thing that can be described but has no name?",
+  "raised": [
+   {
+    "from": "418a26",
+    "to": "418a28",
+    "line": "418a28",
+    "gr": "δῆλον δὲ ἔσται ὃ λέγομεν προελθοῦσι",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "419a1",
+    "to": "419a7",
+    "line": "419a3",
+    "gr": "οἷον τὰ πυρώδη φαινόμενα καὶ λάμποντα",
+    "says": "The things that look fiery and shine, seen in the dark and not in light, such as fungus and parts of fish.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "What he meant is made clear by a description and examples; why such things are seen is not said.",
+  "sure": "medium",
+  "other": "He promises that it will be clear, and does not put it as a question. That 419a1-7 keeps the promise is shown by the word 'nameless' coming back at 419a4."
+ },
+ {
+  "q": "What is light?",
+  "raised": [
+   {
+    "from": "418b3",
+    "to": "418b4",
+    "line": "418b3",
+    "gr": "διὸ περὶ φωτὸς πρῶτον λεκτέον τί ἐστιν",
+    "how": "sets as a task"
+   },
+   {
+    "from": "418b13",
+    "to": "418b14",
+    "line": "418b14",
+    "gr": "καὶ τί τὸ φῶς, εἴρηται",
+    "how": "asks"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles, and anyone else who said the same",
+    "said": "Light travels and at some time comes to be between the earth and what surrounds it, without our noticing.",
+    "from": "418b20",
+    "to": "418b26",
+    "line": "418b21",
+    "gr": "ὡς φερομένου τοῦ φωτὸς καὶ γιγνομένου ποτὲ μεταξὺ",
+    "reply": "Not right: it goes against argument and appearances; that it should escape us from east to west is too much to ask.",
+    "reply_line": "418b25",
+    "reply_gr": "ἀπ’ ἀνατολῆς δ’ ἐπὶ δυσμὰς τὸ λανθάνειν μέγα λίαν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "418b9",
+    "to": "418b13",
+    "line": "418b9",
+    "gr": "φῶς δέ ἐστιν ἡ τούτου ἐνέργεια, τοῦ διαφανοῦς ᾗ διαφανές",
+    "says": "The activity of the transparent as transparent.",
+    "part": "whole"
+   },
+   {
+    "from": "418b13",
+    "to": "418b20",
+    "line": "418b16",
+    "gr": "πυρὸς ἢ τοιούτου τινὸς παρουσία ἐν τῷ διαφανεῖ",
+    "says": "Not fire, nor body, nor outflow of a body, but the presence of fire or something like it in the transparent.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "He says himself that it has been told what light is; how 'activity' and 'presence of fire' fit together is not explained.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "What is the transparent?",
+  "raised": [
+   {
+    "from": "418b13",
+    "to": "418b14",
+    "line": "418b13",
+    "gr": "τί μὲν οὖν τὸ διαφανὲς καὶ τί τὸ φῶς, εἴρηται",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "418b4",
+    "to": "418b9",
+    "line": "418b4",
+    "gr": "διαφανὲς δὲ λέγω ὃ ἔστι μὲν ὁρατόν",
+    "says": "What is visible, but not in itself without qualification, only through the color of something else.",
+    "part": "whole"
+   },
+   {
+    "from": "418b7",
+    "to": "418b9",
+    "line": "418b8",
+    "gr": "ἔστι τις φύσις ἐνυπάρχουσα ἡ αὐτὴ",
+    "says": "It belongs to air and water by a nature they share with the body above.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "He says it has been told; what the shared nature is he does not say further.",
+  "sure": "high",
+  "other": "It is named as a question only when he says it has been answered."
+ },
+ {
+  "q": "Why are the things that shine in the dark seen there?",
+  "raised": [
+   {
+    "from": "419a6",
+    "to": "419a7",
+    "line": "419a6",
+    "gr": "δι’ ἣν μὲν οὖν αἰτίαν ταῦτα ὁρᾶται, ἄλλος λόγος",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "why": "He says the cause belongs to another account and gives none here.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Why must color be seen in light?",
+  "raised": [
+   {
+    "from": "419a22",
+    "to": "419a23",
+    "line": "419a22",
+    "gr": "δι’ ἣν μὲν οὖν αἰτίαν τὸ χρῶμα ἀναγκαῖον ἐν φωτὶ ὁρᾶσθαι",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "418a31",
+    "to": "418b3",
+    "line": "418a31",
+    "gr": "πᾶν δὲ χρῶμα κινητικόν ἐστι τοῦ κατ’ ἐνέργειαν διαφανοῦς",
+    "says": "Color by its nature moves what is actually transparent.",
+    "part": "part"
+   },
+   {
+    "from": "419a7",
+    "to": "419a11",
+    "line": "419a11",
+    "gr": "ἡ δ’ ἐντελέχεια τοῦ διαφανοῦς φῶς ἐστιν",
+    "says": "The actuality of the transparent is light, so without light color has nothing it can move.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "The two pieces together give the cause, and he says it has been told.",
+  "sure": "high",
+  "other": "The words 'has nothing it can move' draw the step he leaves to the reader."
+ },
+ {
+  "q": "Why does it not appear that touch and taste work through something between, as the other senses do?",
+  "raised": [
+   {
+    "from": "419a30",
+    "to": "419a31",
+    "line": "419a31",
+    "gr": "οὐ φαίνεται δέ· δι’ ἣν δ’ αἰτίαν, ὕστερον ἔσται δῆλον",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "423b4",
+    "to": "423b12",
+    "line": "423b6",
+    "gr": "ἀλλὰ τὰ μὲν πόρρωθεν, τὰ δ’ ἐγγύθεν, διὸ λανθάνει",
+    "says": "It escapes us because the touchable is perceived from near and the others from far.",
+    "part": "whole"
+   },
+   {
+    "from": "423a6",
+    "to": "423a17",
+    "line": "423a15",
+    "gr": "τὸ σῶμα εἶναι τὸ μεταξὺ τοῦ ἁπτικοῦ προσπεφυκός",
+    "says": "What is between for touch is our own body, grown on.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "Put off at 419a31 and settled for touch in chapter 11, where taste is named too; chapter 10 says of taste that there is nothing as what is between, which is not squared with this.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Why can man and the land animals that breathe not smell without breathing in?",
+  "raised": [
+   {
+    "from": "419b1",
+    "to": "419b3",
+    "line": "419b2",
+    "gr": "ἡ δ’ αἰτία καὶ περὶ τούτων ὕστερον λεχθήσεται",
+    "how": "asks"
+   },
+   {
+    "from": "421b13",
+    "to": "421b19",
+    "line": "421b14",
+    "gr": "ὁ δ’ ἄνθρωπος ἀναπνέων μέν",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "421b26",
+    "to": "422a6",
+    "line": "422a2",
+    "gr": "ἔχειν ἐπικάλυμμα, ὃ ἀναπνεόντων ἀποκαλύπτεται",
+    "says": "In those that take in air the organ of smell has a cover, drawn off when they breathe in.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "Put off at 419b3 and explained in chapter 9; the explanation opens with 'it seems', but he goes on to build on it (422a3-6).",
+  "sure": "medium",
+  "other": "Because of 'it seems' it could be marked as only leaning."
+ },
+ {
+  "q": "Which sounds, the thing struck or the thing that strikes?",
+  "raised": [
+   {
+    "from": "420a19",
+    "to": "420a20",
+    "line": "420a19",
+    "gr": "πότερον δὲ ψοφεῖ τὸ τυπτόμενον ἢ τὸ τύπτον",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "420a20",
+    "to": "420a26",
+    "line": "420a20",
+    "gr": "ἢ καὶ ἄμφω, τρόπον δ’ ἕτερον",
+    "says": "Both, in different ways, since sound is a movement of what can be moved as things that bounce off smooth surfaces are.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "That both sound is settled, though put as a question; in what different ways is not said.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Why is breath necessary for the inner heat?",
+  "raised": [
+   {
+    "from": "420b20",
+    "to": "420b22",
+    "line": "420b21",
+    "gr": "τὸ δ’ αἴτιον ἐν ἑτέροις εἰρήσεται",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "why": "He says the cause will be told elsewhere; the remarks on lung and heart at 420b24-27 say that they need breath, not why.",
+  "sure": "high",
+  "other": "'The cause' is the cause of its being necessary for the heat, as I take it."
+ },
+ {
+  "q": "Why are fish without voice?",
+  "raised": [
+   {
+    "from": "421a3",
+    "to": "421a4",
+    "line": "421a3",
+    "gr": "φανερὸν δὲ καὶ διότι οἱ ἰχθύες ἄφωνοι",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "421a4",
+    "to": "421a5",
+    "line": "421a4",
+    "gr": "οὐ γὰρ ἔχουσι φάρυγγα",
+    "says": "They have no throat, because they do not take in air or breathe.",
+    "part": "whole"
+   },
+   {
+    "from": "420b9",
+    "to": "420b13",
+    "line": "420b11",
+    "gr": "εἴπερ ἀέρος κίνησίς τίς ἐστιν ὁ ψόφος",
+    "says": "That fish have no voice is reasonable, sound being a movement of air.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "The cause of their having no voice is given; why they do not breathe is left to another account.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Why do fish not take in air or breathe?",
+  "raised": [
+   {
+    "from": "421a5",
+    "to": "421a6",
+    "line": "421a6",
+    "gr": "δι’ ἣν μὲν οὖν αἰτίαν, ἕτερός ἐστι λόγος",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "why": "He says the cause belongs to another account.",
+  "sure": "medium",
+  "other": "'For what cause' has no object in the Greek; it could also ask why they lack the throat, but that he has just explained."
+ },
+ {
+  "q": "What sort of thing is smell?",
+  "raised": [
+   {
+    "from": "421a7",
+    "to": "421a9",
+    "line": "421a8",
+    "gr": "οὐ γὰρ δῆλον ποῖόν τί ἐστιν ἡ ὀσμή",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "421a16",
+    "to": "421b3",
+    "line": "421a26",
+    "gr": "ὥσπερ χυμὸς ὁ μὲν γλυκὺς ὁ δὲ πικρός, οὕτω καὶ ὀσμαί",
+    "says": "Its kinds answer to the kinds of flavor, from which they are named by likeness.",
+    "part": "part"
+   },
+   {
+    "from": "422a6",
+    "to": "422a6",
+    "line": "422a6",
+    "gr": "ἔστι δ’ ἡ ὀσμὴ τοῦ ξηροῦ",
+    "says": "It is of the dry, as flavor is of the wet.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He gives its kinds and says it is of the dry, but does not say what it is as he did for color and sound.",
+  "sure": "medium",
+  "other": "He states that it is not clear and says why; he may not mean to raise a question to be answered."
+ },
+ {
+  "q": "Do all animals smell in the same way, if man smells only when breathing in?",
+  "raised": [
+   {
+    "from": "421b13",
+    "to": "421b19",
+    "line": "421b13",
+    "gr": "ἄπορον φαίνεται εἰ πάντα μὲν ὁμοίως ὀσμᾶται",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "421b21",
+    "to": "421b26",
+    "line": "421b25",
+    "gr": "ὀσφραίνεσθαι μὲν οὖν ἀναγκαῖον, ἀλλ’ οὐκ ἀναπνέοντα",
+    "says": "The bloodless too must smell, but without breathing in.",
+    "part": "part"
+   },
+   {
+    "from": "421b26",
+    "to": "422a6",
+    "line": "421b26",
+    "gr": "ἔοικε δὲ τοῖς ἀνθρώποις διαφέρειν τὸ αἰσθητήριον τοῦτο",
+    "says": "The organ differs, as eyes with lids differ from hard eyes: covered in those that breathe, uncovered in others.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "It is the same sense in all, with an organ that is covered in some and not in others; the second piece is given with 'it seems'.",
+  "sure": "medium",
+  "other": "The 'if' may grant that all smell alike and make the puzzle only about man."
+ },
+ {
+  "q": "Do bloodless animals, which do not breathe, have another sense besides those spoken of?",
+  "raised": [
+   {
+    "from": "421b19",
+    "to": "421b21",
+    "line": "421b20",
+    "gr": "ἑτέραν ἄν τιν’ αἴσθησιν ἔχοι παρὰ τὰς λεγομένας",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "421b21",
+    "to": "421b26",
+    "line": "421b21",
+    "gr": "ἀλλ’ ἀδύνατον, εἴπερ τῆς ὀσμῆς αἰσθάνεται",
+    "says": "Impossible: what they perceive is smell, and perceiving that is smelling.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that it is smell and no other sense by which they perceive smells.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is touch one sense or several?",
+  "raised": [
+   {
+    "from": "422b17",
+    "to": "422b19",
+    "line": "422b17",
+    "gr": "εἰ γὰρ ἡ ἁφὴ μὴ μία ἐστὶν αἴσθησις ἀλλὰ πλείους",
+    "how": "left standing"
+   },
+   {
+    "from": "422b19",
+    "to": "422b27",
+    "line": "422b19",
+    "gr": "ἔχει δ’ ἀπορίαν πότερον πλείους εἰσὶν ἢ μία",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed ('is thought')",
+    "said": "Every sense is of a single contrariety.",
+    "from": "422b23",
+    "to": "422b25",
+    "line": "422b23",
+    "gr": "πᾶσα γὰρ αἴσθησις μιᾶς ἐναντιώσεως εἶναι δοκεῖ",
+    "reply": "In the other senses too there are several contrarieties.",
+    "reply_line": "422b28",
+    "reply_gr": "καὶ ἐπὶ τῶν ἄλλων αἰσθήσεων εἰσὶν ἐναντιώσεις πλείους"
+   }
+  ],
+  "answers": [
+   {
+    "from": "422b27",
+    "to": "422b33",
+    "line": "422b28",
+    "gr": "ἐπὶ τῶν ἄλλων αἰσθήσεων εἰσὶν ἐναντιώσεις πλείους",
+    "says": "Many contrarieties do not prove several senses, for the other senses have several too; yet the one thing underlying touch is not plain.",
+    "part": "part"
+   },
+   {
+    "from": "423a11",
+    "to": "423a17",
+    "line": "423a16",
+    "gr": "δι’ οὗ γίνονται αἱ αἰσθήσεις πλείους οὖσαι",
+    "says": "He speaks of the perceptions that come through the flesh as several.",
+    "part": "leans"
+   },
+   {
+    "from": "423a17",
+    "to": "423a21",
+    "line": "423a17",
+    "gr": "δηλοῖ δ’ ὅτι πλείους ἡ ἐπὶ τῆς γλώττης ἁφή",
+    "says": "Touch at the tongue shows that they are several, but the case shows only that taste and touch are two.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "why": "The argument from many contrarieties is loosened and taste is separated from touch, but whether touch itself is one or several is never decided outright.",
+  "sure": "medium",
+  "other": "If 'several' at 423a16-17 is said of touch itself, he answers that it is several."
+ },
+ {
+  "q": "What is the organ of touch: the flesh, or something else inside, with the flesh as what is between?",
+  "raised": [
+   {
+    "from": "422b20",
+    "to": "422b23",
+    "line": "422b20",
+    "gr": "τί τὸ αἰσθητήριον τὸ τοῦ ἁπτικοῦ",
+    "how": "puzzle"
+   },
+   {
+    "from": "422b34",
+    "to": "423a2",
+    "line": "422b34",
+    "gr": "πότερον δ’ ἐστὶ τὸ αἰσθητήριον ἐντός, ἢ οὔ",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "422b34",
+    "to": "423a6",
+    "line": "423a1",
+    "gr": "οὐδὲν δοκεῖ σημεῖον εἶναι τὸ γίνεσθαι τὴν αἴσθησιν",
+    "says": "That we perceive at once on contact is no sign that the flesh is the organ.",
+    "part": "part"
+   },
+   {
+    "from": "423b17",
+    "to": "423b26",
+    "line": "423b26",
+    "gr": "ὥστε τὸ μεταξὺ τοῦ ἁπτικοῦ ἡ σάρξ",
+    "says": "The organ is inside and the flesh is what is between.",
+    "part": "whole"
+   },
+   {
+    "from": "423b30",
+    "to": "424a2",
+    "line": "423b31",
+    "gr": "τὸ δυνάμει τοιοῦτόν ἐστι μόριον",
+    "says": "The organ is the part that is potentially such as the touchable things are.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that the flesh is not the organ and that the organ is inside; which part inside is not said.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "What is the one underlying thing for touch, as sound is for hearing?",
+  "raised": [
+   {
+    "from": "422b32",
+    "to": "422b33",
+    "line": "422b32",
+    "gr": "τί τὸ ἓν τὸ ὑποκείμενον, ὥσπερ ἀκοῇ ψόφος, οὕτω τῇ ἁφῇ",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says it is not plain; 423b27 says what the touchable are (differences of body as body) but does not offer this as the one thing sought.",
+  "sure": "medium",
+  "other": "Someone might take 'body as body' at 423b27 for the answer; the text does not connect the two."
+ },
+ {
+  "q": "Can one thing touch another in water or in air?",
+  "raised": [
+   {
+    "from": "423a22",
+    "to": "423b1",
+    "line": "423a28",
+    "gr": "ἀδύνατον ἅψασθαι ἄλλο ἄλλου ἐν ὕδατι",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "423b10",
+    "to": "423b12",
+    "line": "423b11",
+    "gr": "δοκοῦμεν γὰρ νῦν αὐτῶν ἅπτεσθαι καὶ οὐδὲν εἶναι διὰ μέσου",
+    "says": "In water and air we only think we touch the things and that nothing is between.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He speaks as though there is always something between that we do not notice, but does not come back to say outright that nothing touches anything.",
+  "sure": "medium",
+  "other": "The puzzle may serve only to lead up to the question at 423b1."
+ },
+ {
+  "q": "Is the perception of all things alike, or different for different things, with taste and touch by contact and the others from a distance?",
+  "raised": [
+   {
+    "from": "423b1",
+    "to": "423b3",
+    "line": "423b1",
+    "gr": "πότερον οὖν πάντων ὁμοίως ἐστὶν ἡ αἴσθησις, ἢ ἄλλων ἄλλως",
+    "how": "asks"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed ('it is now thought')",
+    "said": "Taste and touch are by contact, the others from a distance.",
+    "from": "423b2",
+    "to": "423b3",
+    "line": "423b2",
+    "gr": "καθάπερ νῦν δοκεῖ ἡ μὲν γεῦσις καὶ ἡ ἁφὴ",
+    "reply": "It is not so: the hard and soft too are perceived through other things.",
+    "reply_line": "423b4",
+    "reply_gr": "τὸ δ’ οὐκ ἔστιν, ἀλλὰ καὶ τὸ σκληρὸν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "423b4",
+    "to": "423b12",
+    "line": "423b7",
+    "gr": "αἰσθανόμεθά γε πάντων διὰ τοῦ μέσου",
+    "says": "We perceive all things through what is between; the difference is only of near and far.",
+    "part": "whole"
+   },
+   {
+    "from": "423b12",
+    "to": "423b17",
+    "line": "423b14",
+    "gr": "οὐχ ὑπὸ τοῦ μεταξὺ ἀλλ’ ἅμα τῷ μεταξύ",
+    "says": "Yet the touchable is perceived together with what is between, not by its action.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that all perception is through something between, with one difference left standing for touch.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Why do excesses in perceptible things destroy the sense organs?",
+  "raised": [
+   {
+    "from": "424a28",
+    "to": "424a29",
+    "line": "424a28",
+    "gr": "διὰ τί ποτε τῶν αἰσθητῶν αἱ ὑπερβολαὶ φθείρουσι τὰ αἰσθητήρια",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424a30",
+    "to": "424a32",
+    "line": "424a30",
+    "gr": "ἐὰν γὰρ ᾖ ἰσχυροτέρα τοῦ αἰσθητηρίου ἡ κίνησις, λύεται ὁ λόγος",
+    "says": "A movement too strong for the organ undoes the ratio, which was the sense.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "The cause is given; what the ratio is a ratio of is not said.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Why do plants not perceive, though they have a part of soul and are affected by touchable things?",
+  "raised": [
+   {
+    "from": "424a32",
+    "to": "424b1",
+    "line": "424a32",
+    "gr": "καὶ διὰ τί ποτε τὰ φυτὰ οὐκ αἰσθάνεται",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b1",
+    "to": "424b3",
+    "line": "424b1",
+    "gr": "αἴτιον γὰρ τὸ μὴ ἔχειν μεσότητα",
+    "says": "They have no mean, nor a principle that can receive the forms, but are affected with the matter.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "The cause is given outright.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Can what is unable to smell be affected by smell, or what cannot see by color, and so with the other senses?",
+  "raised": [
+   {
+    "from": "424b3",
+    "to": "424b5",
+    "line": "424b3",
+    "gr": "ἀπορήσειε δ’ ἄν τις εἰ πάθοι ἄν τι ὑπ’ ὀσμῆς",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b5",
+    "to": "424b9",
+    "line": "424b7",
+    "gr": "τῶν ἀδυνάτων ὀσφρανθῆναι οὐθὲν οἷόν τε πάσχειν ὑπ’ ὀσμῆς",
+    "says": "No: if smell makes anything it makes smelling, so nothing unable to smell is affected by it.",
+    "part": "leans"
+   },
+   {
+    "from": "424b9",
+    "to": "424b12",
+    "line": "424b10",
+    "gr": "οὔτε γὰρ φῶς καὶ σκότος οὔτε ψόφος οὔτε ὀσμὴ οὐδὲν ποιεῖ",
+    "says": "No: these do nothing to bodies; what they are in does.",
+    "part": "leans"
+   },
+   {
+    "from": "424b14",
+    "to": "424b16",
+    "line": "424b14",
+    "gr": "ἢ οὐ πᾶν σῶμα παθητικὸν ὑπ’ ὀσμῆς καὶ ψόφου",
+    "says": "Or some bodies are, those that are unbounded, such as air.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He argues no, then grants touchable things and flavors an effect, and ends by asking whether some bodies such as air are affected by smell and sound; color is not taken up again.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "If touchable things and flavors did not act, by what would soulless things be affected and altered?",
+  "raised": [
+   {
+    "from": "424b12",
+    "to": "424b13",
+    "line": "424b13",
+    "gr": "ὑπὸ τίνος ἂν πάσχοι τὰ ἄψυχα καὶ ἀλλοιοῖτο",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b12",
+    "to": "424b13",
+    "line": "424b12",
+    "gr": "ἀλλὰ τὰ ἁπτὰ καὶ οἱ χυμοὶ ποιοῦσιν",
+    "says": "By nothing else, it is implied; touchable things and flavors do act on them.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "The question is a reason for the claim it follows: the touchable and flavors act on soulless things.",
+  "sure": "medium",
+  "other": "It is asked for effect and expects the answer 'by nothing'."
+ },
+ {
+  "q": "Will the objects of the other senses (smell, sound) also act on bodies?",
+  "raised": [
+   {
+    "from": "424b14",
+    "to": "424b14",
+    "line": "424b14",
+    "gr": "ἆρ’ οὖν κἀκεῖνα ποιήσει",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b14",
+    "to": "424b16",
+    "line": "424b14",
+    "gr": "ἢ οὐ πᾶν σῶμα παθητικὸν ὑπ’ ὀσμῆς καὶ ψόφου, καὶ τὰ πάσχοντα",
+    "says": "Not every body can be affected by them, and those that are affected are unbounded and do not stay, such as air.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "why": "The answer is put as a question; it limits which bodies are affected and does not say how this agrees with 424b9-12.",
+  "sure": "medium",
+  "other": "'Those' could be read of the touchable and flavors just named, but the answer speaks of smell and sound."
+ },
+ {
+  "q": "What is smelling, besides being affected in some way?",
+  "raised": [
+   {
+    "from": "424b16",
+    "to": "424b17",
+    "line": "424b16",
+    "gr": "τί οὖν ἐστι τὸ ὀσμᾶσθαι παρὰ τὸ πάσχειν τι",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b17",
+    "to": "424b18",
+    "line": "424b17",
+    "gr": "ἢ τὸ μὲν ὀσμᾶσθαι αἰσθάνεσθαι",
+    "says": "Smelling is perceiving, while air when affected becomes perceptible.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He names it perceiving, in the form of a question, and the chapter ends there without saying what perceiving adds to being affected.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "also_answers": [
+   {
+    "q": "Should the objects be inquired into before the parts that perceive them? (raised at 402b14-16)",
+    "from": "418a7",
+    "to": "418a8",
+    "line": "418a7",
+    "gr": "περὶ τῶν αἰσθητῶν πρῶτον",
+    "says": "For each sense the objects of perception must be spoken of first."
+   },
+   {
+    "q": "What is perceiving? (set as a task at 415a18)",
+    "from": "424a17",
+    "to": "424a28",
+    "line": "424a18",
+    "gr": "τὸ δεκτικὸν τῶν αἰσθητῶν εἰδῶν ἄνευ τῆς ὕλης",
+    "says": "A sense is what can receive the perceptible forms without the matter."
+   }
+  ]
+ }
+]

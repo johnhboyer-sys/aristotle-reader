@@ -1,0 +1,1094 @@
+[
+ {
+  "q": "Is there any sense besides the five?",
+  "raised": [
+   {
+    "from": "424b22",
+    "to": "424b24",
+    "line": "424b22",
+    "gr": "οὐκ ἔστιν αἴσθησις ἑτέρα παρὰ τὰς πέντε",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "425a9",
+    "to": "425a13",
+    "line": "425a9",
+    "gr": "πᾶσαι ἄρα αἱ αἰσθήσεις ἔχονται ὑπὸ τῶν μὴ ἀτελῶν",
+    "says": "No: animals that are not incomplete or maimed have all the senses, unless there is some other body or a quality of none of the bodies here.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that there is none, on the condition that there is no other body and no quality foreign to the bodies here; that condition is not argued for.",
+  "sure": "medium",
+  "other": "He does not ask it outright; he opens the chapter by setting out to prove the negative."
+ },
+ {
+  "q": "Is there some other body, or some quality that belongs to none of the bodies here?",
+  "raised": [
+   {
+    "from": "425a11",
+    "to": "425a13",
+    "line": "425a11",
+    "gr": "εἰ μή τι ἕτερον ἔστι σῶμα",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The conclusion that no sense is missing hangs on it, and it is left as an 'if'.",
+  "sure": "medium",
+  "other": "It may be meant only as a formal reservation that he thinks no one will press."
+ },
+ {
+  "q": "Can there be an organ or a sense of its own for the objects common to the senses?",
+  "raised": [
+   {
+    "from": "425a14",
+    "to": "425a16",
+    "line": "425a14",
+    "gr": "οὐδὲ τῶν κοινῶν οἷόν τ’ εἶναι αἰσθητήριόν τι ἴδιον",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "425a20",
+    "to": "425a21",
+    "line": "425a20",
+    "gr": "ὥστε δῆλον ὅτι ἀδύνατον ὁτουοῦν ἰδίαν αἴσθησιν εἶναι τούτων",
+    "says": "It is impossible for any of them to have a special sense.",
+    "part": "whole"
+   },
+   {
+    "from": "425a27",
+    "to": "425a28",
+    "line": "425a27",
+    "gr": "τῶν δὲ κοινῶν ἤδη ἔχομεν αἴσθησιν κοινήν, οὐ κατὰ συμβεβηκός",
+    "says": "We have a common, not incidental, perception of them, so there is no special one.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "That there is no special sense is settled; how the common perception works, and how it fits with 'incidentally' at 425a15, is not.",
+  "sure": "medium",
+  "other": "He states the negative and argues for it; he does not put it as a question."
+ },
+ {
+  "q": "Why do we have several senses and not only one?",
+  "raised": [
+   {
+    "from": "425b4",
+    "to": "425b5",
+    "line": "425b4",
+    "gr": "τίνος ἕνεκα πλείους ἔχομεν αἰσθήσεις",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "425b5",
+    "to": "425b11",
+    "line": "425b5",
+    "gr": "ἢ ὅπως ἧττον λανθάνῃ τὰ ἀκολουθοῦντα καὶ κοινά",
+    "says": "Perhaps so that the common objects that go along with the special ones may escape us less.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He offers one purpose, worded as a question, and backs it with reasons; he does not say it is the only one or the final answer.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Do we perceive that we see by sight itself, or by another sense?",
+  "raised": [
+   {
+    "from": "425b12",
+    "to": "425b13",
+    "line": "425b12",
+    "gr": "ἀνάγκη ἢ τῇ ὄψει αἰσθάνεσθαι ὅτι ὁρᾷ, ἢ ἑτέρᾳ",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "425b15",
+    "to": "425b17",
+    "line": "425b17",
+    "gr": "ὥστ’ ἐπὶ τῆς πρώτης τοῦτο ποιητέον",
+    "says": "Another sense brings an endless series or a sense that is of itself, so this should be granted of the first sense.",
+    "part": "whole"
+   },
+   {
+    "from": "425b20",
+    "to": "425b25",
+    "line": "425b20",
+    "gr": "οὐχ ἓν τὸ τῇ ὄψει αἰσθάνεσθαι",
+    "says": "The difficulty against sight is met: perceiving by sight is not one single thing.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "It is decided for the first sense, sight, though in the words 'this is to be done with the first'; in what way sight perceives its own seeing is not told.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "If we perceive by sight that we see, will what sees have to have color?",
+  "raised": [
+   {
+    "from": "425b17",
+    "to": "425b19",
+    "line": "425b17",
+    "gr": "ἔχει δ’ ἀπορίαν",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "425b20",
+    "to": "425b22",
+    "line": "425b20",
+    "gr": "οὐχ ἓν τὸ τῇ ὄψει αἰσθάνεσθαι",
+    "says": "Perceiving by sight is not one single thing: we judge darkness and light by sight even when we are not seeing.",
+    "part": "part"
+   },
+   {
+    "from": "425b22",
+    "to": "425b24",
+    "line": "425b22",
+    "gr": "τὸ ὁρῶν ἔστιν ὡς κεχρωμάτισται",
+    "says": "What sees is in a way colored, since the organ receives the object without its matter.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "The two replies together take away the difficulty; which one carries the weight, and in what way what sees is colored, is left loose.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Is there white or black without sight, or flavor without taste?",
+  "raised": [
+   {
+    "from": "426a20",
+    "to": "426a22",
+    "line": "426a20",
+    "gr": "οὐθὲν οἰόμενοι οὔτε λευκὸν οὔτε μέλαν εἶναι ἄνευ ὄψεως",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "the earlier students of nature",
+    "said": "There is no white or black without sight, and no flavor without taste.",
+    "from": "426a20",
+    "to": "426a22",
+    "line": "426a20",
+    "gr": "οὐθὲν οἰόμενοι οὔτε λευκὸν οὔτε μέλαν εἶναι ἄνευ ὄψεως",
+    "reply": "They were right in one way and not in another, and spoke without qualification of what is not said without qualification.",
+    "reply_line": "426a22",
+    "reply_gr": "τῇ μὲν γὰρ ἔλεγον ὀρθῶς, τῇ δ’ οὐκ ὀρθῶς"
+   }
+  ],
+  "answers": [
+   {
+    "from": "426a22",
+    "to": "426a25",
+    "line": "426a24",
+    "gr": "ἐπὶ τούτων μὲν συμβαίνει τὸ λεχθέν",
+    "says": "Not as active; as potential, there is.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is decided by the two ways in which sense and object are said.",
+  "sure": "medium",
+  "other": "He brings it in as a view he corrects, not as a question of his own."
+ },
+ {
+  "q": "By what do we perceive that objects of different senses, such as white and sweet, differ?",
+  "raised": [
+   {
+    "from": "426b12",
+    "to": "426b14",
+    "line": "426b14",
+    "gr": "τινὶ καὶ αἰσθανόμεθα ὅτι διαφέρει",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "426b14",
+    "to": "426b15",
+    "line": "426b14",
+    "gr": "ἀνάγκη δὴ αἰσθήσει",
+    "says": "By sense, since they are objects of perception.",
+    "part": "part"
+   },
+   {
+    "from": "426b17",
+    "to": "426b22",
+    "line": "426b18",
+    "gr": "δεῖ ἑνί τινι ἄμφω δῆλα εἶναι",
+    "says": "By some one thing to which both are plain, not by separate things.",
+    "part": "part"
+   },
+   {
+    "from": "426b28",
+    "to": "426b29",
+    "line": "426b28",
+    "gr": "ὥστε ἀχώριστον καὶ ἐν ἀχωρίστῳ χρόνῳ",
+    "says": "By something undivided, in an undivided time.",
+    "part": "part"
+   },
+   {
+    "from": "427a9",
+    "to": "427a14",
+    "line": "427a11",
+    "gr": "ᾗ μὲν οὖν ἀδιαίρετον, ἓν τὸ κρῖνόν ἐστι",
+    "says": "By something that is one as undivided and uses the same point twice as divisible.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "That it is by sense and by one undivided thing is settled; what this thing is, or where, is not said.",
+  "sure": "high",
+  "other": "τινί may be 'by something' and not a question, but the reply 'it must be by sense' takes it up as one."
+ },
+ {
+  "q": "Can separate things judge that sweet is different from white?",
+  "raised": [
+   {
+    "from": "426b17",
+    "to": "426b18",
+    "line": "426b17",
+    "gr": "οὔτε δὴ κεχωρισμένοις ἐνδέχεται κρίνειν ὅτι ἕτερον τὸ γλυκὺ",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "426b17",
+    "to": "426b23",
+    "line": "426b18",
+    "gr": "δεῖ ἑνί τινι ἄμφω δῆλα εἶναι",
+    "says": "No, both must be plain to some one thing.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is ruled out by the case of my perceiving the one and your perceiving the other.",
+  "sure": "medium",
+  "other": "He denies it at once and argues the case; it is hardly raised as an open question."
+ },
+ {
+  "q": "Can the judging that two things differ be done at separate times?",
+  "raised": [
+   {
+    "from": "426b23",
+    "to": "426b24",
+    "line": "426b23",
+    "gr": "ὅτι δ’ οὐδ’ ἐν κεχωρισμένῳ χρόνῳ",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "426b24",
+    "to": "426b29",
+    "line": "426b28",
+    "gr": "ὥστε ἀχώριστον καὶ ἐν ἀχωρίστῳ χρόνῳ",
+    "says": "No, it is done together, in an undivided time.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that the time is undivided.",
+  "sure": "medium",
+  "other": "He denies it at once and argues the case; it is hardly raised as an open question."
+ },
+ {
+  "q": "How can the same undivided thing be moved with contrary movements at the same time?",
+  "raised": [
+   {
+    "from": "426b29",
+    "to": "427a1",
+    "line": "426b29",
+    "gr": "ἀλλὰ μὴν ἀδύνατον ἅμα τὰς ἐναντίας κινήσεις κινεῖσθαι τὸ αὐτὸ",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427a2",
+    "to": "427a5",
+    "line": "427a4",
+    "gr": "τῷ εἶναι μὲν γὰρ διαιρετόν, τόπῳ δὲ καὶ ἀριθμῷ ἀδιαίρετον",
+    "says": "It may be divisible in being and undivided in place and number.",
+    "part": "leans"
+   },
+   {
+    "from": "427a9",
+    "to": "427a14",
+    "line": "427a12",
+    "gr": "δὶς τῷ αὐτῷ χρῆται σημείῳ ἅμα",
+    "says": "Like a point, it is one and undivided, and as divisible it uses the same point twice at once.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "The likeness to the point shows how one thing can judge two at once; how it is moved by contraries at once is not taken up again.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Is what judges undivided in number but separate in being?",
+  "raised": [
+   {
+    "from": "427a2",
+    "to": "427a3",
+    "line": "427a2",
+    "gr": "ἅμα μὲν ἀριθμῷ ἀδιαίρετον καὶ ἀχώριστον τὸ κρῖνον",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427a3",
+    "to": "427a5",
+    "line": "427a4",
+    "gr": "τῷ εἶναι μὲν γὰρ διαιρετόν, τόπῳ δὲ καὶ ἀριθμῷ ἀδιαίρετον",
+    "says": "Yes: divisible in being, undivided in place and number.",
+    "part": "leans"
+   },
+   {
+    "from": "427a9",
+    "to": "427a14",
+    "line": "427a11",
+    "gr": "ᾗ μὲν οὖν ἀδιαίρετον, ἓν τὸ κρῖνόν ἐστι",
+    "says": "It is one as undivided and two as divisible, like a point.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "That it is both undivided and divisible is kept; whether 'divided in being' survives the objection at 427a5-9 is not said.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Or is it impossible for the same undivided thing to be contraries at once?",
+  "raised": [
+   {
+    "from": "427a5",
+    "to": "427a9",
+    "line": "427a5",
+    "gr": "ἢ οὐχ οἷόν τε",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427a6",
+    "to": "427a8",
+    "line": "427a6",
+    "gr": "δυνάμει μὲν γὰρ τὸ αὐτὸ καὶ ἀδιαίρετον τἀναντία",
+    "says": "It can be both potentially, but not in being: in being made active it is divided.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "For potentially and in being it is decided; whether it touches the thing that judges depends on the 'if' at 427a9.",
+  "sure": "medium",
+  "other": "The question may be only 'is the solution just proposed impossible?', which is met by the likeness to the point at 427a9-14."
+ },
+ {
+  "q": "Are perception and thinking of such a sort that they are affected by the forms of their objects?",
+  "raised": [
+   {
+    "from": "427a8",
+    "to": "427a9",
+    "line": "427a9",
+    "gr": "εἰ τοιοῦτον ἡ αἴσθησις καὶ ἡ νόησις",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The objection that one thing cannot take contrary forms at once hangs on it, and he does not decide it in this place.",
+  "sure": "medium",
+  "other": "'If' may mean 'since' here, as he has said that the organ receives the object without its matter (425b23-24) and later that mind can receive the form (429a15)."
+ },
+ {
+  "q": "Is thinking the same as perceiving?",
+  "raised": [
+   {
+    "from": "427a19",
+    "to": "427a22",
+    "line": "427a19",
+    "gr": "δοκεῖ δὲ καὶ τὸ νοεῖν καὶ τὸ φρονεῖν ὥσπερ αἰσθάνεσθαί τι εἶναι",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "the ancients, with Empedocles and Homer named",
+    "said": "Understanding and perceiving are the same, both bodily, and like is known by like.",
+    "from": "427a21",
+    "to": "427a29",
+    "line": "427a21",
+    "gr": "τὸ φρονεῖν καὶ τὸ αἰσθάνεσθαι ταὐτὸν εἶναί φασιν",
+    "reply": "They ought to have spoken about error as well; and the two are plainly not the same.",
+    "reply_line": "427b6",
+    "reply_gr": "οὐ ταὐτόν ἐστι τὸ αἰσθάνεσθαι καὶ τὸ φρονεῖν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "427b6",
+    "to": "427b8",
+    "line": "427b6",
+    "gr": "οὐ ταὐτόν ἐστι τὸ αἰσθάνεσθαι καὶ τὸ φρονεῖν",
+    "says": "Understanding is not perceiving: all animals perceive, few understand.",
+    "part": "part"
+   },
+   {
+    "from": "427b8",
+    "to": "427b14",
+    "line": "427b11",
+    "gr": "οὐδὲ τοῦτό ἐστι ταὐτὸ τῷ αἰσθάνεσθαι",
+    "says": "Nor is thinking, in which there is right and wrong, the same as perceiving.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that they are not the same; how far thinking is like perceiving is taken up as an 'if' at 429a13.",
+  "sure": "high",
+  "other": "It is brought in as an opinion held by others, not asked outright."
+ },
+ {
+  "q": "How do those who make understanding the same as perceiving account for error?",
+  "raised": [
+   {
+    "from": "427a29",
+    "to": "427b5",
+    "line": "427a29",
+    "gr": "ἔδει ἅμα καὶ περὶ τοῦ ἠπατῆσθαι αὐτοὺς λέγειν",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "All appearances are true.",
+    "from": "427b3",
+    "to": "427b3",
+    "line": "427b3",
+    "gr": "ὥσπερ ἔνιοι λέγουσι, πάντα τὰ φαινόμενα εἶναι ἀληθῆ",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "those who hold that like is known by like (a way out he gives them)",
+    "said": "Error is contact with the unlike.",
+    "from": "427b4",
+    "to": "427b5",
+    "line": "427b4",
+    "gr": "ἢ τὴν τοῦ ἀνομοίου θίξιν ἀπάτην εἶναι",
+    "reply": "Error about contraries, like knowledge of them, is held to be the same.",
+    "reply_line": "427b5",
+    "reply_gr": "δοκεῖ δὲ καὶ ἡ ἀπάτη καὶ ἡ ἐπιστήμη τῶν ἐναντίων"
+   }
+  ],
+  "answers": [],
+  "status": "open here",
+  "why": "He shows them two ways out, all appearances true or error as contact with the unlike, and speaks against the second only.",
+  "sure": "medium",
+  "other": "On error in perception itself he has something of his own to say at 428b18-25."
+ },
+ {
+  "q": "Is imagination the same as supposition?",
+  "raised": [
+   {
+    "from": "427b16",
+    "to": "427b17",
+    "line": "427b16",
+    "gr": "ὅτι δ’ οὐκ ἔστιν ἡ αὐτὴ [νόησις] καὶ ὑπόληψις",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427b16",
+    "to": "427b24",
+    "line": "427b17",
+    "gr": "τοῦτο μὲν γὰρ τὸ πάθος ἐφ’ ἡμῖν ἐστιν",
+    "says": "No: imagining is up to us and believing is not, and belief affects us at once while imagination does not.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that they are different.",
+  "sure": "medium",
+  "other": "He states the negative and argues for it; he does not ask."
+ },
+ {
+  "q": "How do knowledge, belief and understanding differ from one another?",
+  "raised": [
+   {
+    "from": "427b24",
+    "to": "427b26",
+    "line": "427b26",
+    "gr": "περὶ ὧν τῆς διαφορᾶς ἕτερος ἔστω λόγος",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "why": "He names the kinds of supposition and leaves their difference to another discussion.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "What is imagination?",
+  "raised": [
+   {
+    "from": "427b27",
+    "to": "427b29",
+    "line": "427b29",
+    "gr": "περὶ φαντασίας διορίσαντας οὕτω περὶ θατέρου λεκτέον",
+    "how": "sets as a task"
+   },
+   {
+    "from": "429a8",
+    "to": "429a9",
+    "line": "429a8",
+    "gr": "περὶ μὲν οὖν φαντασίας, τί ἐστι",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "428b9",
+    "to": "428b9",
+    "line": "428b9",
+    "gr": "οὔτ’ ἄρα ἕν τι τούτων ἐστὶν οὔτ’ ἐκ τούτων ἡ φαντασία",
+    "says": "It is not perception, belief, knowledge or mind, nor made out of them.",
+    "part": "part"
+   },
+   {
+    "from": "428b30",
+    "to": "429a2",
+    "line": "429a1",
+    "gr": "ἡ φαντασία ἂν εἴη κίνησις ὑπὸ τῆς αἰσθήσεως τῆς κατ’ ἐνέργειαν",
+    "says": "It is a movement that comes about from perception in activity.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "The definition is given, under an 'if nothing else has these features', and the chapter closes by treating the question as dealt with.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is imagination one of the powers or states by which we judge and are right or wrong?",
+  "raised": [
+   {
+    "from": "428a1",
+    "to": "428a5",
+    "line": "428a3",
+    "gr": "<ἆρα> μία τις ἔστι τούτων δύναμις ἢ ἕξις καθ’ ἃς κρίνομεν",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "428a5",
+    "to": "428a16",
+    "line": "428a5",
+    "gr": "ὅτι μὲν οὖν οὐκ ἔστιν αἴσθησις, δῆλον",
+    "says": "It is not perception.",
+    "part": "part"
+   },
+   {
+    "from": "428a16",
+    "to": "428a18",
+    "line": "428a17",
+    "gr": "οὐδὲ τῶν ἀεὶ ἀληθευουσῶν οὐδεμία ἔσται",
+    "says": "It is not knowledge or mind.",
+    "part": "part"
+   },
+   {
+    "from": "428a18",
+    "to": "428a24",
+    "line": "428a21",
+    "gr": "τῶν δὲ θηρίων οὐθενὶ ὑπάρχει πίστις, φαντασία δὲ πολλοῖς",
+    "says": "It is not belief, which brings conviction with it.",
+    "part": "part"
+   },
+   {
+    "from": "428b9",
+    "to": "428b9",
+    "line": "428b9",
+    "gr": "οὔτ’ ἄρα ἕν τι τούτων ἐστὶν οὔτ’ ἐκ τούτων ἡ φαντασία",
+    "says": "It is none of these, nor made out of them.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is none of the four he names; whether we nevertheless judge by it is not said.",
+  "sure": "medium",
+  "other": "The question word is supplied by the editor; without it the sentence states that imagination is one of these."
+ },
+ {
+  "q": "Is imagination belief?",
+  "raised": [
+   {
+    "from": "428a18",
+    "to": "428a19",
+    "line": "428a18",
+    "gr": "λείπεται ἄρα ἰδεῖν εἰ δόξα",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "428a19",
+    "to": "428a24",
+    "line": "428a21",
+    "gr": "τῶν δὲ θηρίων οὐθενὶ ὑπάρχει πίστις, φαντασία δὲ πολλοῖς",
+    "says": "No: belief brings conviction, and beasts have imagination without conviction.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is decided that it is not; the conclusion in words comes only at 428b9.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is imagination some joining of belief and perception?",
+  "raised": [
+   {
+    "from": "428a24",
+    "to": "428a26",
+    "line": "428a25",
+    "gr": "οὐδὲ δόξα μετ’ αἰσθήσεως, οὐδὲ δι’ αἰσθήσεως, οὐδὲ συμπλοκὴ δόξης",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "428b2",
+    "to": "428b9",
+    "line": "428b9",
+    "gr": "οὔτ’ ἐκ τούτων ἡ φαντασία",
+    "says": "No: the sun appears a foot across while one truly believes it is larger than the inhabited world.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is decided that it is not made out of them.",
+  "sure": "medium",
+  "other": "He denies it from the start and does not say who holds it."
+ },
+ {
+  "q": "Why is there imagination?",
+  "raised": [
+   {
+    "from": "429a8",
+    "to": "429a9",
+    "line": "429a8",
+    "gr": "τί ἐστι καὶ διὰ τί ἐστιν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "428b10",
+    "to": "428b17",
+    "line": "428b13",
+    "gr": "ἔστι δὲ γίνεσθαι κίνησιν ὑπὸ τῆς ἐνεργείας τῆς αἰσθήσεως",
+    "says": "A movement can come about from the activity of perception.",
+    "part": "part"
+   },
+   {
+    "from": "429a4",
+    "to": "429a8",
+    "line": "429a5",
+    "gr": "πολλὰ κατ’ αὐτὰς πράττει τὰ ζῷα",
+    "says": "Animals do many things by imaginings, when they have no mind or it is covered over.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "He says himself that enough has been said of why it is, but not which of his remarks gave the reason.",
+  "sure": "medium",
+  "other": "'Why it is' may ask for its source or for its use."
+ },
+ {
+  "q": "Is the part of the soul by which it knows and understands separable, or separable only in account?",
+  "raised": [
+   {
+    "from": "429a11",
+    "to": "429a12",
+    "line": "429a11",
+    "gr": "εἴτε χωριστοῦ ὄντος εἴτε μὴ χωριστοῦ κατὰ μέγεθος",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429b4",
+    "to": "429b5",
+    "line": "429b5",
+    "gr": "ὁ δὲ χωριστός",
+    "says": "Mind is separate, in contrast with the power of perceiving, which is not without body.",
+    "part": "part"
+   },
+   {
+    "from": "430a17",
+    "to": "430a18",
+    "line": "430a17",
+    "gr": "οὗτος ὁ νοῦς χωριστὸς καὶ ἀπαθὴς καὶ ἀμιγής",
+    "says": "The mind that makes all things is separate.",
+    "part": "part"
+   },
+   {
+    "from": "430a22",
+    "to": "430a23",
+    "line": "430a22",
+    "gr": "χωρισθεὶς δ’ ἐστὶ μόνον τοῦθ’ ὅπερ ἐστί",
+    "says": "It is spoken of as separated, and as then being only what it is.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "Mind, and above all the mind that makes, is called separate, but whether in magnitude or only in account is never said in these chapters.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "What difference marks off the part of the soul by which it knows and understands?",
+  "raised": [
+   {
+    "from": "429a10",
+    "to": "429a13",
+    "line": "429a12",
+    "gr": "σκεπτέον τίν’ ἔχει διαφοράν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429a15",
+    "to": "429a18",
+    "line": "429a15",
+    "gr": "ἀπαθὲς ἄρα δεῖ εἶναι, δεκτικὸν δὲ τοῦ εἴδους",
+    "says": "It is unaffected, and able to receive the form.",
+    "part": "part"
+   },
+   {
+    "from": "429a18",
+    "to": "429a27",
+    "line": "429a21",
+    "gr": "μηδ’ αὐτοῦ εἶναι φύσιν μηδεμίαν ἀλλ’ ἢ ταύτην, ὅτι δυνατός",
+    "says": "It is unmixed, with no nature but being capable, and has no organ.",
+    "part": "part"
+   },
+   {
+    "from": "429a29",
+    "to": "429b5",
+    "line": "429a29",
+    "gr": "οὐχ ὁμοία ἡ ἀπάθεια τοῦ αἰσθητικοῦ καὶ τοῦ νοητικοῦ",
+    "says": "It is not unaffected in the way the power of perceiving is, but thinks the better after a strong object.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "The pieces together say how it differs from the power of perceiving; how it stands to other parts of the soul is not said.",
+  "sure": "medium",
+  "other": "'What difference it has' may also ask how it differs within itself, which 430a10-17 would then answer."
+ },
+ {
+  "q": "How does thinking ever come about?",
+  "raised": [
+   {
+    "from": "429a12",
+    "to": "429a13",
+    "line": "429a13",
+    "gr": "πῶς ποτὲ γίνεται τὸ νοεῖν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429a13",
+    "to": "429a18",
+    "line": "429a17",
+    "gr": "οὕτω τὸν νοῦν πρὸς τὰ νοητά",
+    "says": "As the power of perceiving stands to its objects, so mind stands to objects of thought, if thinking is like perceiving.",
+    "part": "part"
+   },
+   {
+    "from": "429b29",
+    "to": "430a2",
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς",
+    "says": "Mind is potentially its objects and none of them in activity before it thinks.",
+    "part": "part"
+   },
+   {
+    "from": "430a14",
+    "to": "430a17",
+    "line": "430a15",
+    "gr": "ὁ δὲ τῷ πάντα ποιεῖν, ὡς ἕξις τις, οἷον τὸ φῶς",
+    "says": "One mind becomes all things and another makes all things, like light.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He gives the conditions for thinking and a likeness to light; how the mind that makes brings about an act of thinking is not told.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Is thinking being acted on by the object of thought, or something else of that sort?",
+  "raised": [
+   {
+    "from": "429a13",
+    "to": "429a15",
+    "line": "429a14",
+    "gr": "ἢ πάσχειν τι ἂν εἴη ὑπὸ τοῦ νοητοῦ",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "Both sides stay open; at 429b24-25 being acted on comes back only as an 'if' within the puzzle.",
+  "sure": "medium",
+  "other": "'Or something else of that sort' may only loosen the first phrase and not set up a real alternative."
+ },
+ {
+  "q": "Do we judge a thing and its being by something different, or by the same thing in a different condition?",
+  "raised": [
+   {
+    "from": "429b12",
+    "to": "429b13",
+    "line": "429b12",
+    "gr": "τὸ σαρκὶ εἶναι καὶ σάρκα ἢ ἄλλῳ ἢ ἄλλως ἔχοντι κρίνει",
+    "how": "left standing"
+   },
+   {
+    "from": "429b16",
+    "to": "429b17",
+    "line": "429b16",
+    "gr": "ἄλλῳ δέ, ἤτοι χωριστῷ ἢ ὡς ἡ κεκλασμένη",
+    "how": "left standing"
+   },
+   {
+    "from": "429b20",
+    "to": "429b21",
+    "line": "429b20",
+    "gr": "ἑτέρῳ ἄρα ἢ ἑτέρως ἔχοντι κρίνει",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "That it is not in the same way is settled; the alternative is repeated at the end just as it was at the start.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the being of straight different from the straight?",
+  "raised": [
+   {
+    "from": "429b19",
+    "to": "429b20",
+    "line": "429b19",
+    "gr": "εἰ ἔστιν ἕτερον τὸ εὐθεῖ εἶναι καὶ τὸ εὐθύ",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He goes on as if they were different ('let it be twoness'), but keeps the 'if'.",
+  "sure": "medium",
+  "other": "'If' may be close to 'since', given 429b10-12, though he says there that the difference does not hold in all cases."
+ },
+ {
+  "q": "How will mind think, if it is simple, unaffected and has nothing in common with anything, and thinking is being acted on in some way?",
+  "raised": [
+   {
+    "from": "429b22",
+    "to": "429b26",
+    "line": "429b24",
+    "gr": "πῶς νοήσει, εἰ τὸ νοεῖν πάσχειν τί ἐστιν",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind is simple and unaffected and has nothing in common with anything.",
+    "from": "429b23",
+    "to": "429b24",
+    "line": "429b23",
+    "gr": "μηθενὶ μηθὲν ἔχει κοινόν, ὥσπερ φησὶν Ἀναξαγόρας",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [
+   {
+    "from": "429b29",
+    "to": "430a2",
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς, ἀλλ’ ἐντελεχείᾳ οὐδέν",
+    "says": "Mind is in a way potentially the objects of thought and none of them in activity before it thinks, like a tablet with nothing written on it.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "The reply is given as already worked out; that being potentially the objects supplies something in common is left for the reader to see.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Is mind itself an object of thought?",
+  "raised": [
+   {
+    "from": "429b26",
+    "to": "429b29",
+    "line": "429b26",
+    "gr": "ἔτι δ’ εἰ νοητὸς καὶ αὐτός",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "430a2",
+    "to": "430a5",
+    "line": "430a2",
+    "gr": "αὐτὸς δὲ νοητός ἐστιν ὥσπερ τὰ νοητά",
+    "says": "Yes, as its objects are: in things without matter what thinks and what is thought are the same.",
+    "part": "whole"
+   },
+   {
+    "from": "430a6",
+    "to": "430a9",
+    "line": "430a7",
+    "gr": "ὥστ’ ἐκείνοις μὲν οὐχ ὑπάρξει νοῦς",
+    "says": "And things with matter will not for that reason have mind in them, since they are objects of thought only potentially.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "That it is one, and that other things do not thereby have mind, is settled; he does not come back in words to the other horn, that it would have something mixed in it.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Why does mind not always think?",
+  "raised": [
+   {
+    "from": "430a5",
+    "to": "430a6",
+    "line": "430a5",
+    "gr": "τοῦ δὲ μὴ ἀεὶ νοεῖν τὸ αἴτιον ἐπισκεπτέον",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says the cause must be examined and does not say where; 430a22 denies on-and-off thinking of something, but gives no cause and names no subject.",
+  "sure": "high",
+  "other": "The subject is not given; it may be mind, or whatever thinks."
+ },
+ {
+  "also_answers": [
+   {
+    "q": "How will mind, unaffected and with nothing in common with anything, come to know (405b21-22, against Anaxagoras)?",
+    "from": "429b29",
+    "to": "430a2",
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς",
+    "says": "It is potentially its objects and none of them in activity before it thinks."
+   },
+   {
+    "q": "Is there any affection proper to the soul itself (403a3-5)?",
+    "from": "429a24",
+    "to": "429b5",
+    "line": "429a24",
+    "gr": "διὸ οὐδὲ μεμῖχθαι εὔλογον αὐτὸν τῷ σώματι",
+    "says": "Mind is not mixed with the body and has no organ. This bears on the question and leans to yes; he does not draw the conclusion here."
+   },
+   {
+    "q": "Is thinking a kind of imagination, or not without imagination (403a8-10)?",
+    "from": "427b14",
+    "to": "427b16",
+    "line": "427b14",
+    "gr": "φαντασία γὰρ ἕτερον καὶ αἰσθήσεως καὶ διανοίας",
+    "says": "Imagination is different from thought, but there is no supposition without it. Whether this holds of all thinking is not said here."
+   },
+   {
+    "q": "Is the thinking power separable in account only, or in place too (413b13-16)?",
+    "from": "430a17",
+    "to": "430a23",
+    "line": "430a17",
+    "gr": "οὗτος ὁ νοῦς χωριστὸς καὶ ἀπαθὴς καὶ ἀμιγής",
+    "says": "The mind that makes all things is separate. In account or in place is not said."
+   },
+   {
+    "q": "Which animals have imagination (414b16)?",
+    "from": "428a9",
+    "to": "428a24",
+    "line": "428a21",
+    "gr": "τῶν δὲ θηρίων οὐθενὶ ὑπάρχει πίστις, φαντασία δὲ πολλοῖς",
+    "says": "Many beasts have it, and it is held that not all do. Whether all that have touch have it is not settled."
+   },
+   {
+    "q": "Is flesh the organ of touch, or is the first organ something else within (422b20-23)?",
+    "from": "426b15",
+    "to": "426b17",
+    "line": "426b15",
+    "gr": "ἡ σὰρξ οὐκ ἔστι τὸ ἔσχατον αἰσθητήριον",
+    "says": "Flesh is not the last sense organ, since then what judges would have to judge by touching the thing."
+   }
+  ]
+ }
+]

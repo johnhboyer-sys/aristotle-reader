@@ -1,0 +1,293 @@
+[
+ {
+  "from": "433b31",
+  "to": "434a5",
+  "starts": "Σκεπτέον δὲ καὶ περὶ",
+  "does": "raises a question",
+  "also": [
+   "answers"
+  ],
+  "question": "What moves the incomplete animals, which have only touch, and can they have imagination and appetite?",
+  "claim": "He asks what moves the incomplete animals, which have only the sense of touch, and whether they can have imagination and appetite. Pain and pleasure are seen to be in them, and so appetite must be too. How imagination could be in them he answers with a further question: or is it that, as they move in an indefinite way, these too are in them, but indefinitely?",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "433b31",
+    "gr": "περὶ τῶν ἀτελῶν τί τὸ κινοῦν ἐστιν"
+   },
+   {
+    "line": "434a3",
+    "gr": "εἰ δὲ ταῦτα, καὶ ἐπιθυμίαν ἀνάγκη"
+   },
+   {
+    "line": "434a5",
+    "gr": "καὶ ταῦτ’ ἔνεστι μέν, ἀορίστως δ’ ἔνεστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Pain and pleasure are seen to be in them, and where these are, appetite must be.",
+    "line": "434a2",
+    "gr": "φαίνεται γὰρ λύπη καὶ ἡδονὴ ἐνοῦσα"
+   },
+   {
+    "why": "They move in an indefinite way.",
+    "line": "434a4",
+    "gr": "ὥσπερ καὶ κινεῖται ἀορίστως"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433b31",
+    "gr": "τί τὸ κινοῦν ἐστιν"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "434a4",
+    "gr": "φαντασία δὲ πῶς ἂν ἐνείη"
+   },
+   {
+    "c": "appetite",
+    "term": "ἐπιθυμία",
+    "group": 1,
+    "line": "434a3",
+    "gr": "καὶ ἐπιθυμίαν ἀνάγκη"
+   },
+   {
+    "c": "pleasure and pain",
+    "term": "ἡδονή, λύπη",
+    "group": 2,
+    "line": "434a3",
+    "gr": "λύπη καὶ ἡδονὴ ἐνοῦσα"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "434a1",
+    "gr": "οἷς ἁφῇ μόνον ὑπάρχει αἴσθησις"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The part on appetite is asserted, the part on imagination is put as a question with \"or\", so no one voice fits the whole.",
+  "other": "The voice could be \"own\" if the last question is heard as his answer."
+ },
+ {
+  "from": "434a5",
+  "to": "434a12",
+  "starts": "ἡ μὲν οὖν αἰσθητικὴ",
+  "does": "draws a distinction",
+  "also": [
+   "argues"
+  ],
+  "question": "Which animals have which kind of imagination, and how is deliberating imagination tied to calculating?",
+  "claim": "Perceptual imagination is found in the other animals too, but deliberating imagination in those that can calculate, for whether to do this or that is already work for calculation, and one must measure by one thing. So such a one can make one thing out of several images. This is the reason for seeming not to have opinion: the opinion that comes from reasoning is lacking, and that one moves. Hence desire does not have the deliberating part.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434a5",
+    "gr": "ἡ μὲν οὖν αἰσθητικὴ φαντασία, ὥσπερ εἴρηται, καὶ ἐν τοῖς ἄλλοις ζῴοις"
+   },
+   {
+    "line": "434a7",
+    "gr": "ἡ δὲ βουλευτικὴ ἐν τοῖς λογιστικοῖς"
+   },
+   {
+    "line": "434a11",
+    "gr": "διὸ τὸ βουλευτικὸν οὐκ ἔχει ἡ ὄρεξις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Whether to do this or that is work for calculation.",
+    "line": "434a7",
+    "gr": "πότερον γὰρ πράξει τόδε ἢ τόδε, λογισμοῦ ἤδη ἐστὶν ἔργον"
+   },
+   {
+    "why": "One pursues what is greater, so one must measure by one thing.",
+    "line": "434a8",
+    "gr": "ἀνάγκη ἑνὶ μετρεῖν· τὸ μεῖζον γὰρ διώκει"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "433b29-433b30",
+    "line": "434a6",
+    "gr": "ὥσπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "434a5",
+    "gr": "ἡ μὲν οὖν αἰσθητικὴ φαντασία"
+   },
+   {
+    "c": "choice and deliberation",
+    "term": "βουλευτικός",
+    "group": 1,
+    "line": "434a7",
+    "gr": "ἡ δὲ βουλευτικὴ ἐν τοῖς λογιστικοῖς"
+   },
+   {
+    "c": "belief",
+    "term": "δόξα",
+    "group": 2,
+    "line": "434a10",
+    "gr": "τοῦ δόξαν μὴ δοκεῖν ἔχειν"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 2,
+    "line": "434a12",
+    "gr": "οὐκ ἔχει ἡ ὄρεξις"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "In 434a10-11 it is not said what seems not to have opinion (the other animals, or imagination), nor what \"this one moves\" refers to. Smith decides it and writes \"opinion involves imagination\", which the Greek printed here does not say.",
+  "other": "\"This is the reason\" may explain why the other animals are thought to have no opinion."
+ },
+ {
+  "from": "434a12",
+  "to": "434a16",
+  "starts": "νικᾷ δ’ ἐνίοτε καὶ",
+  "does": "states",
+  "also": [],
+  "question": "What happens when one desire overcomes another, or deliberation?",
+  "claim": "Sometimes one overcomes and moves the other, now this that, now that this, like a sphere, desire moving desire, when there is lack of self-control. By nature the higher always has more authority and causes movement. So there are three courses in which one is moved. The knowing part is not moved but stays still.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434a14",
+    "gr": "ἡ ὄρεξις τὴν ὄρεξιν, ὅταν ἀκρασία γένηται"
+   },
+   {
+    "line": "434a14",
+    "gr": "φύσει δὲ ἀεὶ ἡ ἄνω ἀρχικωτέρα καὶ κινεῖ"
+   },
+   {
+    "line": "434a16",
+    "gr": "τὸ δ’ ἐπιστημονικὸν οὐ κινεῖται, ἀλλὰ μένει"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "434a14",
+    "gr": "ἡ ὄρεξις τὴν ὄρεξιν"
+   },
+   {
+    "c": "lack of self-control",
+    "term": "ἀκρασία",
+    "group": 1,
+    "line": "434a14",
+    "gr": "ὅταν ἀκρασία γένηται"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστημονικόν",
+    "group": 2,
+    "line": "434a16",
+    "gr": "τὸ δ’ ἐπιστημονικὸν οὐ κινεῖται"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "434a15",
+    "gr": "τρεῖς φορὰς ἤδη κινεῖσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "low",
+  "doubt": "\"This\" and \"that\" have no nouns: they may be appetite and wish, or desire and the deliberating part. \"Like a sphere\" is mended by the editor, and the three courses are not listed.",
+  "other": "The three courses may be this moving that, that moving this, and the natural case where the higher rules; or the third may be desire moving desire."
+ },
+ {
+  "from": "434a16",
+  "to": "434a21",
+  "starts": "ἐπεὶ δ’ ἡ μὲν",
+  "does": "argues",
+  "also": [
+   "draws a distinction"
+  ],
+  "question": "Which judgment moves one to act, the universal one or the one about the particular?",
+  "claim": "One judgment is universal, that such a person should do such a thing, and the other is of the particular, that this is such a thing and I am such a person. Either it is this latter opinion that moves, not the universal one, or both do, but the one while more at rest and the other not.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434a19",
+    "gr": "ἢ δὴ αὕτη κινεῖ ἡ δόξα, οὐχ ἡ καθόλου, ἢ ἄμφω"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The universal says what such a person should do, the other that this is such a thing and I am such a person.",
+    "line": "434a17",
+    "gr": "ἡ μὲν γὰρ λέγει ὅτι δεῖ τὸν τοιοῦτον τὸ τοιόνδε πράττειν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "434a19",
+    "gr": "ἢ δὴ αὕτη κινεῖ ἡ δόξα"
+   },
+   {
+    "c": "universal",
+    "term": "καθόλου",
+    "group": 1,
+    "line": "434a17",
+    "gr": "καθόλου ὑπόληψις καὶ λόγος"
+   },
+   {
+    "c": "practical thought",
+    "term": "ὑπόληψις",
+    "group": 1,
+    "line": "434a18",
+    "gr": "ὅτι δεῖ τὸν τοιοῦτον τὸ τοιόνδε πράττειν"
+   },
+   {
+    "c": "belief",
+    "term": "δόξα",
+    "group": 2,
+    "line": "434a20",
+    "gr": "οὐχ ἡ καθόλου"
+   },
+   {
+    "c": "rest",
+    "term": "ἠρεμεῖν",
+    "group": 2,
+    "line": "434a20",
+    "gr": "ἀλλ’ ἡ μὲν ἠρεμοῦσα μᾶλλον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He leaves two alternatives, \"either this ... or both\". That the particular one moves holds in both; whether the universal moves too is not decided.",
+  "other": "\"Or both\" may be a correction he prefers, as Smith takes it with \"or rather\"."
+ }
+]

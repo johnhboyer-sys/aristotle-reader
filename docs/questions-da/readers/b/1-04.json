@@ -1,0 +1,1654 @@
+[
+ {
+  "from": "407b27",
+  "to": "407b32",
+  "starts": "Καὶ ἄλλη δέ",
+  "does": "reports a view",
+  "also": [],
+  "question": "Is the soul a harmony?",
+  "claim": "He reports another opinion handed down about the soul, one that many find persuasive: the soul is a kind of harmony. Its holders say that a harmony is a blend and composition of contraries, and that the body is put together out of contraries.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "407b30",
+    "gr": "ἁρμονίαν γάρ τινα αὐτὴν λέγουσι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "harmony is a blend and composition of contraries (their reason)",
+    "line": "407b30",
+    "gr": "καὶ γὰρ τὴν ἁρμονίαν κρᾶσιν καὶ σύνθεσιν ἐναντίων εἶναι"
+   },
+   {
+    "why": "the body is put together out of contraries (their reason)",
+    "line": "407b31",
+    "gr": "καὶ τὸ σῶμα συγκεῖσθαι ἐξ ἐναντίων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 1,
+    "line": "407b30",
+    "gr": "ἁρμονίαν γάρ τινα"
+   },
+   {
+    "c": "definition of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "407b30",
+    "gr": "ἁρμονίαν γάρ τινα αὐτὴν λέγουσι"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 2,
+    "line": "407b31",
+    "gr": "σύνθεσιν ἐναντίων"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "δόξα",
+    "group": 2,
+    "line": "407b27",
+    "gr": "ἄλλη δέ τις δόξα παραδέδοται"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed holders of a theory that many find persuasive",
+    "said": "The soul is a kind of harmony, since harmony is a blend and composition of contraries and the body is composed of contraries.",
+    "line": "407b30",
+    "gr": "ἁρμονίαν γάρ τινα αὐτὴν λέγουσι",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "407b32",
+  "to": "408a1",
+  "starts": "καίτοι γε ἡ",
+  "does": "objects",
+  "also": [],
+  "question": "Can the soul be a harmony?",
+  "claim": "A harmony is a ratio or a composition of the things mixed, and the soul can be neither. Further, causing motion does not belong to a harmony, while practically everyone assigns this above all to the soul.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407b33",
+    "gr": "τὴν δὲ ψυχὴν οὐδέτερον οἷόν τ’ εἶναι τούτων"
+   },
+   {
+    "line": "407b34",
+    "gr": "τὸ κινεῖν οὐκ ἔστιν ἁρμονίας"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "harmony is a ratio or composition of the things mixed",
+    "line": "407b32",
+    "gr": "ἡ μὲν ἁρμονία λόγος τίς ἐστι τῶν μιχθέντων ἢ σύνθεσις"
+   },
+   {
+    "why": "everyone, one may say, assigns causing motion to the soul above all",
+    "line": "407b34",
+    "gr": "ψυχῇ δὲ πάντες ἀπονέμουσι τοῦτο μάλισθ’ ὡς εἰπεῖν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 1,
+    "line": "407b32",
+    "gr": "ἡ μὲν ἁρμονία λόγος τίς ἐστι"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 2,
+    "line": "407b32",
+    "gr": "λόγος τίς ἐστι τῶν μιχθέντων"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινεῖν",
+    "group": 2,
+    "line": "407b34",
+    "gr": "τὸ κινεῖν οὐκ ἔστιν ἁρμονίας"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "That the soul causes motion is put as what nearly everyone assigns to it, not asserted here in his own name."
+ },
+ {
+  "from": "408a1",
+  "to": "408a5",
+  "starts": "ἁρμόζει δὲ μᾶλλον",
+  "does": "objects",
+  "also": [],
+  "question": "Does harmony suit the soul, or rather health and the good states of the body?",
+  "claim": "It fits better to speak of harmony in the case of health, and in general of the good states of the body, than of the soul. This is plainest if one tries to assign the affections and doings of the soul to some harmony, for it is hard to make them fit.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408a1",
+    "gr": "ἁρμόζει δὲ μᾶλλον καθ’ ὑγιείας λέγειν ἁρμονίαν"
+   },
+   {
+    "line": "408a3",
+    "gr": "ἢ κατὰ ψυχῆς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "it is hard to fit the soul's affections and doings to a harmony",
+    "line": "408a5",
+    "gr": "χαλεπὸν γὰρ ἐφαρμόζειν"
+   }
+  ],
+  "follows": "An account of the soul is tested by whether its affections and doings can be explained from it.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 1,
+    "line": "408a2",
+    "gr": "λέγειν ἁρμονίαν"
+   },
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 2,
+    "line": "408a4",
+    "gr": "τὰ πάθη καὶ τὰ ἔργα τῆς ψυχῆς"
+   },
+   {
+    "c": "function",
+    "term": "ἔργον",
+    "group": 2,
+    "line": "408a4",
+    "gr": "τὰ ἔργα τῆς ψυχῆς"
+   },
+   {
+    "c": "health",
+    "term": "ὑγίεια",
+    "group": 3,
+    "line": "408a2",
+    "gr": "καθ’ ὑγιείας"
+   },
+   {
+    "c": "definition of soul",
+    "term": "ἀποδιδόναι",
+    "group": 4,
+    "line": "408a3",
+    "gr": "ἀποδιδόναι πειραθείη τὰ πάθη καὶ τὰ ἔργα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "408a5",
+  "to": "408a10",
+  "starts": "ἔτι δ’ εἰ",
+  "does": "draws a distinction",
+  "also": [
+   "objects"
+  ],
+  "question": "In which of its senses, if any, could harmony be said of the soul?",
+  "claim": "We speak of harmony with two things in view. In the chief sense it is the composition of magnitudes, in things that have motion and position, when they fit together so as to let in nothing of the same kind; from this comes the other sense, the ratio of things mixed. In neither sense is it reasonable to call the soul a harmony.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408a5",
+    "gr": "εἰ λέγομεν τὴν ἁρμονίαν εἰς δύο ἀποβλέποντες"
+   },
+   {
+    "line": "408a9",
+    "gr": "οὐδετέρως μὲν οὖν εὔλογον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 1,
+    "line": "408a5",
+    "gr": "τὴν ἁρμονίαν εἰς δύο ἀποβλέποντες"
+   },
+   {
+    "c": "composition",
+    "term": "σύνθεσις",
+    "group": 1,
+    "line": "408a7",
+    "gr": "τὴν σύνθεσιν αὐτῶν"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 1,
+    "line": "408a9",
+    "gr": "τὸν τῶν μεμιγμένων λόγον"
+   },
+   {
+    "c": "magnitude",
+    "term": "μέγεθος",
+    "group": 2,
+    "line": "408a6",
+    "gr": "τῶν μεγεθῶν ἐν τοῖς ἔχουσι κίνησιν καὶ θέσιν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "408a10",
+  "to": "408a13",
+  "starts": "ἡ δὲ σύνθεσις",
+  "does": "objects",
+  "also": [],
+  "question": "Is the soul the composition of the parts of the body?",
+  "claim": "That the soul is the composition of the parts of the body is very easy to test, and he counts it as failing. The compositions of the parts are many and of many sorts; of what, then, or how, is one to suppose that mind, or the perceiving or desiring part, is a composition?",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408a10",
+    "gr": "ἡ δὲ σύνθεσις τῶν τοῦ σώματος μερῶν λίαν εὐεξέταστος"
+   },
+   {
+    "line": "408a12",
+    "gr": "τίνος οὖν ἢ πῶς ὑπολαβεῖν τὸν νοῦν χρὴ σύνθεσιν εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the compositions of the parts are many and of many sorts",
+    "line": "408a11",
+    "gr": "πολλαί τε γὰρ αἱ συνθέσεις τῶν μερῶν καὶ πολλαχῶς"
+   }
+  ],
+  "follows": "No bodily composition can be named for mind or for the perceiving or desiring part, so the soul is not such a composition.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 1,
+    "line": "408a10",
+    "gr": "ἡ δὲ σύνθεσις τῶν τοῦ σώματος μερῶν"
+   },
+   {
+    "c": "composition",
+    "term": "σύνθεσις",
+    "group": 1,
+    "line": "408a10",
+    "gr": "ἡ δὲ σύνθεσις"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 2,
+    "line": "408a12",
+    "gr": "τὸν νοῦν"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "αἰσθητικόν",
+    "group": 2,
+    "line": "408a13",
+    "gr": "τὸ αἰσθητικὸν ἢ ὀρεκτικόν"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "408a10",
+    "gr": "τῶν τοῦ σώματος μερῶν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "εὐεξέταστος says only easy to examine; that the view fails is shown by the unanswered question."
+ },
+ {
+  "from": "408a13",
+  "to": "408a18",
+  "starts": "ὁμοίως δὲ ἄτοπον",
+  "does": "objects",
+  "also": [],
+  "question": "Is the soul the ratio of the mixture?",
+  "claim": "It is just as absurd that the soul is the ratio of the mixture. The mixture of the elements has not the same ratio in flesh as in bone, so it will follow that there are many souls, all through the body, if every part is made of mixed elements and the ratio of the mixture is harmony and soul.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408a13",
+    "gr": "ὁμοίως δὲ ἄτοπον καὶ τὸ τὸν λόγον τῆς μίξεως εἶναι τὴν ψυχήν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the ratio of the mixture differs for flesh and for bone",
+    "line": "408a14",
+    "gr": "οὐ γὰρ τὸν αὐτὸν ἔχει λόγον ἡ μίξις τῶν στοιχείων"
+   },
+   {
+    "why": "many souls throughout the body would follow",
+    "line": "408a16",
+    "gr": "συμβήσεται οὖν πολλάς τε ψυχὰς ἔχειν καὶ κατὰ πᾶν τὸ σῶμα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 1,
+    "line": "408a18",
+    "gr": "τῆς μίξεως λόγος ἁρμονία καὶ ψυχή"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 1,
+    "line": "408a13",
+    "gr": "τὸν λόγον τῆς μίξεως"
+   },
+   {
+    "c": "mixture",
+    "term": "μίξις",
+    "group": 1,
+    "line": "408a15",
+    "gr": "ἡ μίξις τῶν στοιχείων"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 2,
+    "line": "408a15",
+    "gr": "ἡ μίξις τῶν στοιχείων"
+   },
+   {
+    "c": "unity",
+    "term": "πολύς",
+    "group": 3,
+    "line": "408a16",
+    "gr": "πολλάς τε ψυχὰς ἔχειν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "408a18",
+  "to": "408a24",
+  "starts": "ἀπαιτήσειε δ’ ἄν",
+  "does": "raises a question",
+  "also": [
+   "objects"
+  ],
+  "question": "On Empedocles' view, is the soul the ratio of the mixture or something else, and what does Love cause?",
+  "claim": "One might demand an answer from Empedocles, who says each of the parts is by a certain ratio. Is the soul this ratio, or rather something different that comes to be in the parts? Is Love the cause of any chance mixture or of the one according to the ratio, and is Love the ratio or something different beside it? These are the puzzles here.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "408a20",
+    "gr": "πότερον οὖν ὁ λόγος ἐστὶν ἡ ψυχή"
+   },
+   {
+    "line": "408a24",
+    "gr": "ταῦτα μὲν οὖν ἔχει τοιαύτας ἀπορίας"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Empedocles says each of them is by a certain ratio",
+    "line": "408a19",
+    "gr": "ἕκαστον γὰρ αὐτῶν λόγῳ τινί φησιν εἶναι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 1,
+    "line": "408a20",
+    "gr": "ὁ λόγος ἐστὶν ἡ ψυχή"
+   },
+   {
+    "c": "mixture",
+    "term": "μίξις",
+    "group": 1,
+    "line": "408a22",
+    "gr": "τῆς τυχούσης αἰτία μίξεως"
+   },
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 2,
+    "line": "408a22",
+    "gr": "τῆς τυχούσης αἰτία μίξεως"
+   },
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 2,
+    "line": "408a20",
+    "gr": "πότερον οὖν ὁ λόγος ἐστὶν ἡ ψυχή"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Ἐμπεδοκλῆς",
+    "group": 2,
+    "line": "408a19",
+    "gr": "παρ’ Ἐμπεδοκλέους"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "Each of the parts (of the body) is by a certain ratio.",
+    "line": "408a19",
+    "gr": "ἕκαστον γὰρ αὐτῶν λόγῳ τινί φησιν εἶναι",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Rather' (μᾶλλον) in the second branch of the first question may show which way he leans."
+ },
+ {
+  "from": "408a24",
+  "to": "408a28",
+  "starts": "εἰ δ’ ἐστὶν",
+  "does": "raises a question",
+  "also": [],
+  "question": "If the soul is something other than the mixture, why does it go when the flesh goes, and what perishes when the soul leaves?",
+  "claim": "He turns the puzzle round. If the soul is different from the mixture, why is there a destruction together with the being of flesh and of the other parts of the animal? And if not each part has a soul, supposing the soul is not the ratio of the mixture, what is it that perishes when the soul leaves?",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "408a24",
+    "gr": "εἰ δ’ ἐστὶν ἕτερον ἡ ψυχὴ τῆς μίξεως"
+   },
+   {
+    "line": "408a28",
+    "gr": "τί ἐστιν ὃ φθείρεται τῆς ψυχῆς ἀπολιπούσης"
+   }
+  ],
+  "reasons": [],
+  "follows": "These difficulties tell in favour of the harmony view, though he goes on to reject it.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "408a24",
+    "gr": "ἕτερον ἡ ψυχὴ τῆς μίξεως"
+   },
+   {
+    "c": "mixture",
+    "term": "μίξις",
+    "group": 1,
+    "line": "408a25",
+    "gr": "τῆς μίξεως"
+   },
+   {
+    "c": "death",
+    "term": "φθείρεσθαι",
+    "group": 2,
+    "line": "408a28",
+    "gr": "ὃ φθείρεται τῆς ψυχῆς ἀπολιπούσης"
+   },
+   {
+    "c": "what a thing is",
+    "term": "τὸ σαρκὶ εἶναι",
+    "group": 3,
+    "line": "408a25",
+    "gr": "τῷ σαρκὶ εἶναι"
+   },
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 2,
+    "line": "408a27",
+    "gr": "εἰ μὴ ἔστιν ἡ ψυχὴ ὁ λόγος τῆς μίξεως"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The subject of ἀναιρεῖται is not certain. Smith makes it the soul; the Greek as printed has τῷ σαρκὶ εἶναι and then τὸ τοῖς ἄλλοις μορίοις, in different cases.",
+  "other": "Why, together with the being of flesh, is the being of the other parts of the animal destroyed too?"
+ },
+ {
+  "from": "408a29",
+  "to": "408a34",
+  "starts": "ὅτι μὲν οὖν",
+  "does": "sums up",
+  "also": [
+   "draws a distinction"
+  ],
+  "question": "Is the soul a harmony, and in what way can it be moved?",
+  "claim": "From what has been said it is clear that the soul can neither be a harmony nor go round in a circle. It can be moved incidentally and move itself, in that what it is in is moved, and moved by the soul; in no other way can it be moved in place.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408a29",
+    "gr": "οὔθ’ ἁρμονίαν οἷόν τ’ εἶναι τὴν ψυχὴν"
+   },
+   {
+    "line": "408a30",
+    "gr": "κατὰ συμβεβηκὸς δὲ κινεῖσθαι"
+   },
+   {
+    "line": "408a33",
+    "gr": "ἄλλως δ’ οὐχ οἷόν τε κινεῖσθαι κατὰ τόπον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "407b32-408a28; 407a2-407b11",
+    "line": "408a30",
+    "gr": "δῆλον ἐκ τῶν εἰρημένων"
+   },
+   {
+    "to": "back",
+    "where": "406a30-406b8",
+    "line": "408a31",
+    "gr": "καθάπερ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κινεῖσθαι",
+    "group": 1,
+    "line": "408a31",
+    "gr": "κινεῖσθαι"
+   },
+   {
+    "c": "self-motion",
+    "term": "κινεῖν ἑαυτήν",
+    "group": 1,
+    "line": "408a31",
+    "gr": "κινεῖν ἑαυτήν"
+   },
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 1,
+    "line": "408a29",
+    "gr": "οὔθ’ ἁρμονίαν οἷόν τ’ εἶναι"
+   },
+   {
+    "c": "attribute",
+    "term": "κατὰ συμβεβηκός",
+    "group": 4,
+    "line": "408a30",
+    "gr": "κατὰ συμβεβηκὸς"
+   },
+   {
+    "c": "place",
+    "term": "τόπος",
+    "group": 2,
+    "line": "408a33",
+    "gr": "κινεῖσθαι κατὰ τόπον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "408a34",
+  "to": "408b4",
+  "starts": "εὐλογώτερον δ’ ἀπορήσειεν",
+  "does": "raises a question",
+  "also": [],
+  "question": "Is the soul moved, given that we say it grieves, rejoices, perceives and thinks?",
+  "claim": "One might more reasonably puzzle whether the soul is moved by looking at this: we say that the soul grieves and rejoices, is bold and afraid, and also is angry and perceives and thinks, and all these are thought to be motions. From this one might suppose that the soul is moved.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "408a34",
+    "gr": "εὐλογώτερον δ’ ἀπορήσειεν ἄν τις περὶ αὐτῆς ὡς κινουμένης"
+   },
+   {
+    "line": "408b4",
+    "gr": "ὅθεν οἰηθείη τις ἂν αὐτὴν κινεῖσθαι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "we say the soul grieves, rejoices and so on",
+    "line": "408b1",
+    "gr": "φαμὲν γὰρ τὴν ψυχὴν λυπεῖσθαι χαίρειν"
+   },
+   {
+    "why": "all these are thought to be motions",
+    "line": "408b3",
+    "gr": "ταῦτα δὲ πάντα κινήσεις εἶναι δοκοῦσιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "408b4",
+    "gr": "κινήσεις εἶναι δοκοῦσιν"
+   },
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 1,
+    "line": "408b1",
+    "gr": "τὴν ψυχὴν λυπεῖσθαι χαίρειν"
+   },
+   {
+    "c": "emotion",
+    "term": "ὀργίζεσθαι",
+    "group": 2,
+    "line": "408b2",
+    "gr": "λυπεῖσθαι χαίρειν, θαρρεῖν φοβεῖσθαι"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 2,
+    "line": "408b3",
+    "gr": "αἰσθάνεσθαι"
+   },
+   {
+    "c": "thinking",
+    "term": "διανοεῖσθαι",
+    "group": 2,
+    "line": "408b3",
+    "gr": "διανοεῖσθαι"
+   }
+  ],
+  "views": [
+   {
+    "who": "what we say; what is generally thought",
+    "said": "The soul grieves, rejoices, is bold, fears, is angry, perceives and thinks, and all these are motions.",
+    "line": "408b3",
+    "gr": "ταῦτα δὲ πάντα κινήσεις εἶναι δοκοῦσιν",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "408b5",
+  "to": "408b13",
+  "starts": "τὸ δ’ οὐκ",
+  "does": "answers",
+  "also": [],
+  "question": "Does it follow from grief, anger or thinking being motions that the soul is moved?",
+  "claim": "It does not follow. Even granting fully that grieving or rejoicing or thinking are motions, that each is a being moved, and that the moving is by the soul (as being angry or afraid is the heart's being moved in such a way, and thinking perhaps some such thing or something else), to say that the soul is angry is like saying that the soul weaves or builds.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408b5",
+    "gr": "τὸ δ’ οὐκ ἔστιν ἀναγκαῖον"
+   },
+   {
+    "line": "408b11",
+    "gr": "τὸ δὴ λέγειν ὀργίζεσθαι τὴν ψυχὴν ὅμοιον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the motion can be caused by the soul and take place in something else, such as the heart",
+    "line": "408b7",
+    "gr": "τὸ δὲ κινεῖσθαί ἐστιν ὑπὸ τῆς ψυχῆς"
+   },
+   {
+    "why": "saying the soul is angry is like saying it weaves or builds",
+    "line": "408b12",
+    "gr": "κἂν εἴ τις λέγοι τὴν ψυχὴν ὑφαίνειν ἢ οἰκοδομεῖν"
+   }
+  ],
+  "follows": "It is not the soul that is moved when we are angry, but the part of the body the soul moves.",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "408b11",
+    "gr": "ἕτερός ἐστι λόγος"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "408b6",
+    "gr": "κινήσεις εἰσί"
+   },
+   {
+    "c": "emotion",
+    "term": "ὀργίζεσθαι",
+    "group": 1,
+    "line": "408b8",
+    "gr": "ὀργίζεσθαι ἢ φοβεῖσθαι τὸ τὴν καρδίαν ὡδὶ κινεῖσθαι"
+   },
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 1,
+    "line": "408b12",
+    "gr": "ὀργίζεσθαι τὴν ψυχὴν"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 2,
+    "line": "408b10",
+    "gr": "τὰ δὲ κατ’ ἀλλοίωσιν"
+   },
+   {
+    "c": "soul and body",
+    "term": "καρδία",
+    "group": 2,
+    "line": "408b8",
+    "gr": "τὴν καρδίαν ὡδὶ κινεῖσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "That these are motions, caused by the soul, is granted for argument (εἰ καὶ ὅτι μάλιστα); how far he accepts it himself is not said here.",
+  "other": "ἕτερός ἐστι λόγος may mean another discussion, without naming a work or promising one."
+ },
+ {
+  "from": "408b13",
+  "to": "408b18",
+  "starts": "βέλτιον γὰρ ἴσως",
+  "does": "answers",
+  "also": [],
+  "question": "What is it that pities, learns or thinks: the soul, or the human being?",
+  "claim": "It is perhaps better not to say that the soul pities or learns or thinks, but that the human being does so by the soul. This does not mean that the motion is in the soul, but that it sometimes reaches as far as the soul and sometimes starts from it: perception from these things here, recollection from the soul to the motions or rests in the sense organs.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408b13",
+    "gr": "βέλτιον γὰρ ἴσως μὴ λέγειν τὴν ψυχὴν ἐλεεῖν"
+   },
+   {
+    "line": "408b14",
+    "gr": "ἀλλὰ τὸν ἄνθρωπον τῇ ψυχῇ"
+   },
+   {
+    "line": "408b15",
+    "gr": "μὴ ὡς ἐν ἐκείνῃ τῆς κινήσεως οὔσης"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the motion is not in the soul but reaches it or starts from it",
+    "line": "408b16",
+    "gr": "ὁτὲ μὲν μέχρι ἐκείνης, ὁτὲ δ’ ἀπ’ ἐκείνης"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 1,
+    "line": "408b14",
+    "gr": "ψυχὴν ἐλεεῖν ἢ μανθάνειν ἢ διανοεῖσθαι"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 1,
+    "line": "408b14",
+    "gr": "τὸν ἄνθρωπον τῇ ψυχῇ"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "408b15",
+    "gr": "τῆς κινήσεως"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "408b17",
+    "gr": "αἴσθησις ἀπὸ τωνδί"
+   },
+   {
+    "c": "memory",
+    "term": "ἀνάμνησις",
+    "group": 2,
+    "line": "408b17",
+    "gr": "ἡ δ’ ἀνάμνησις ἀπ’ ἐκείνης"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "ἴσως marks the wording as only perhaps better, though he then explains it as his own and uses it against the soul's being moved.",
+  "other": "The voice could be taken as tentative."
+ },
+ {
+  "from": "408b18",
+  "to": "408b25",
+  "starts": "ὁ δὲ νοῦς",
+  "does": "argues",
+  "also": [],
+  "question": "Does mind perish, and is it affected by old age?",
+  "claim": "Mind seems to come to be in something (he does not say in what), being a kind of substance, and not to perish. It would perish most of all through the dimming in old age; but what happens is as with the sense organs, for if an old man got an eye of the right sort he would see as the young man does. So old age is due to something happening not to the soul but to what it is in; thinking and contemplating waste away when something else within perishes, but the thing itself is unaffected.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408b18",
+    "gr": "ὁ δὲ νοῦς ἔοικεν ἐγγίνεσθαι οὐσία τις οὖσα, καὶ οὐ φθείρεσθαι"
+   },
+   {
+    "line": "408b25",
+    "gr": "αὐτὸ δὲ ἀπαθές ἐστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "if it perished at all it would be by the dimming of old age",
+    "line": "408b19",
+    "gr": "μάλιστα γὰρ ἐφθείρετ’ ἂν ὑπὸ τῆς ἐν τῷ γήρᾳ ἀμαυρώσεως"
+   },
+   {
+    "why": "an old man given the right eye would see as the young man does",
+    "line": "408b21",
+    "gr": "εἰ γὰρ λάβοι ὁ πρεσβύτης ὄμμα τοιονδί"
+   },
+   {
+    "why": "old age is something happening to what the soul is in, as in drunkenness and sickness",
+    "line": "408b22",
+    "gr": "ὥστε τὸ γῆρας οὐ τῷ τὴν ψυχήν τι πεπονθέναι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "408b18",
+    "gr": "ὁ δὲ νοῦς"
+   },
+   {
+    "c": "being unaffected",
+    "term": "ἀπαθής",
+    "group": 1,
+    "line": "408b25",
+    "gr": "αὐτὸ δὲ ἀπαθές ἐστιν"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 2,
+    "line": "408b19",
+    "gr": "οὐσία τις οὖσα"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "408b24",
+    "gr": "τὸ νοεῖν δὴ καὶ τὸ θεωρεῖν"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "408b21",
+    "gr": "τῶν αἰσθητηρίων"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The opening is put with ἔοικεν, though he argues for it. In what mind comes to be is not said, and αὐτὸ is neuter: Smith has 'mind itself', but the grammar points as well to the thinking.",
+  "other": "It is the thinking or contemplating itself that is unaffected, while its exercise wastes away through something else."
+ },
+ {
+  "from": "408b25",
+  "to": "408b29",
+  "starts": "τὸ δὲ διανοεῖσθαι",
+  "does": "draws a distinction",
+  "also": [
+   "argues"
+  ],
+  "question": "To what do thinking things through, loving and hating belong: to mind, or to what has it?",
+  "claim": "Thinking things through and loving or hating are not affections of that (mind), but of this thing that has it, in so far as it has it. So when this perishes it neither remembers nor loves, for these belonged not to that but to the common thing, which has perished. Mind is perhaps something more divine and unaffected.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408b26",
+    "gr": "οὐκ ἔστιν ἐκείνου πάθη, ἀλλὰ τουδὶ τοῦ ἔχοντος ἐκεῖνο"
+   },
+   {
+    "line": "408b28",
+    "gr": "οὐ γὰρ ἐκείνου ἦν, ἀλλὰ τοῦ κοινοῦ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "remembering and loving stop when what has mind perishes, since they were of the common thing",
+    "line": "408b27",
+    "gr": "διὸ καὶ τούτου φθειρομένου οὔτε μνημονεύει οὔτε φιλεῖ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "408b29",
+    "gr": "ὁ δὲ νοῦς ἴσως θειότερόν τι"
+   },
+   {
+    "c": "being unaffected",
+    "term": "ἀπαθής",
+    "group": 1,
+    "line": "408b29",
+    "gr": "ἀπαθές ἐστιν"
+   },
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 1,
+    "line": "408b26",
+    "gr": "ἐκείνου πάθη"
+   },
+   {
+    "c": "memory",
+    "term": "μνημονεύειν",
+    "group": 2,
+    "line": "408b28",
+    "gr": "οὔτε μνημονεύει οὔτε φιλεῖ"
+   },
+   {
+    "c": "proper to the soul",
+    "term": "κοινός",
+    "group": 3,
+    "line": "408b28",
+    "gr": "ἀλλὰ τοῦ κοινοῦ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The pronouns (that, this, it) are not spelled out, and the last sentence is marked with ἴσως while the rest is asserted.",
+  "other": "The common thing is what soul and body make up; or, more narrowly, what mind and its possessor make up."
+ },
+ {
+  "from": "408b30",
+  "to": "408b31",
+  "starts": "ὅτι μὲν οὖν",
+  "does": "sums up",
+  "also": [],
+  "question": "Can the soul be moved, or move itself?",
+  "claim": "It is evident from this that the soul cannot be moved; and if it is not moved at all, clearly it is not moved by itself either.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408b30",
+    "gr": "ὅτι μὲν οὖν οὐχ οἷόν τε κινεῖσθαι τὴν ψυχήν, φανερὸν"
+   },
+   {
+    "line": "408b31",
+    "gr": "δῆλον ὡς οὐδ’ ὑφ’ ἑαυτῆς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "if it is not moved at all, it is not moved by itself",
+    "line": "408b31",
+    "gr": "εἰ δ’ ὅλως μὴ κινεῖται"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "405b31-408b29",
+    "line": "408b30",
+    "gr": "φανερὸν ἐκ τούτων"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κινεῖσθαι",
+    "group": 1,
+    "line": "408b30",
+    "gr": "κινεῖσθαι τὴν ψυχήν"
+   },
+   {
+    "c": "self-motion",
+    "term": "κινεῖσθαι ὑφ’ ἑαυτῆς",
+    "group": 1,
+    "line": "408b31",
+    "gr": "οὐδ’ ὑφ’ ἑαυτῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "He allowed at 408a30-34 that it is moved incidentally; that exception is not repeated here."
+ },
+ {
+  "from": "408b32",
+  "to": "409a3",
+  "starts": "πολὺ δὲ τῶν",
+  "does": "objects",
+  "also": [],
+  "question": "Is the soul a number that moves itself?",
+  "claim": "By far the most unreasonable of the things said is that the soul is a number moving itself. Its holders face the impossibilities that come from the soul's being moved, and special ones from calling it a number: how is one to think of a unit being moved, by what, and how, when it is without parts or difference? For in so far as it can cause motion and be moved, it must have a difference in it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "408b32",
+    "gr": "πολὺ δὲ τῶν εἰρημένων ἀλογώτατον τὸ λέγειν ἀριθμὸν εἶναι"
+   },
+   {
+    "line": "409a1",
+    "gr": "πῶς γὰρ χρὴ νοῆσαι μονάδα κινουμένην"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the impossibilities that follow from being moved",
+    "line": "408b34",
+    "gr": "τὰ ἐκ τοῦ κινεῖσθαι συμβαίνοντα"
+   },
+   {
+    "why": "what causes motion and is moved must have a difference, and a unit has none",
+    "line": "409a3",
+    "gr": "ᾗ γάρ ἐστι κινητικὴ καὶ κινητή, διαφέρειν δεῖ"
+   }
+  ],
+  "follows": "A unit, having no difference in it, cannot both cause motion and be moved.",
+  "points": [
+   {
+    "to": "back",
+    "where": "404b27-404b30",
+    "line": "408b32",
+    "gr": "πολὺ δὲ τῶν εἰρημένων ἀλογώτατον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "408b32",
+    "gr": "ἀριθμὸν εἶναι τὴν ψυχὴν"
+   },
+   {
+    "c": "self-motion",
+    "term": "κινεῖν ἑαυτόν",
+    "group": 1,
+    "line": "408b33",
+    "gr": "κινοῦνθ’ ἑαυτόν"
+   },
+   {
+    "c": "unit",
+    "term": "μονάς",
+    "group": 1,
+    "line": "409a1",
+    "gr": "μονάδα κινουμένην"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀμερής",
+    "group": 2,
+    "line": "409a2",
+    "gr": "ἀμερῆ καὶ ἀδιάφορον οὖσαν"
+   },
+   {
+    "c": "definition of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "408b32",
+    "gr": "ἀριθμὸν εἶναι τὴν ψυχὴν"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who call the soul a self-moving number (not named)",
+    "said": "The soul is a number that moves itself.",
+    "line": "408b32",
+    "gr": "ἀριθμὸν εἶναι τὴν ψυχὴν κινοῦνθ’ ἑαυτόν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "409a3",
+  "to": "409a7",
+  "starts": "ἔτι δ’ ἐπεί",
+  "does": "objects",
+  "also": [],
+  "question": "What would the motions of the soul's units be?",
+  "claim": "Further, since they say that a line when moved makes a surface and a point makes a line, the motions of the units will be lines. For a point is a unit that has position, and the number of the soul is already somewhere and has position.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409a5",
+    "gr": "καὶ αἱ τῶν μονάδων κινήσεις γραμμαὶ ἔσονται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "they say a moved line makes a surface and a point a line",
+    "line": "409a4",
+    "gr": "φασι κινηθεῖσαν γραμμὴν ἐπίπεδον ποιεῖν"
+   },
+   {
+    "why": "a point is a unit having position",
+    "line": "409a6",
+    "gr": "ἡ γὰρ στιγμὴ μονάς ἐστι θέσιν ἔχουσα"
+   },
+   {
+    "why": "the soul's number is somewhere and has position",
+    "line": "409a6",
+    "gr": "ὁ δ’ ἀριθμὸς τῆς ψυχῆς ἤδη πού ἐστι"
+   }
+  ],
+  "follows": "The soul's motions would be lines and not thinking, perceiving and the like, which is absurd; he does not say this.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409a6",
+    "gr": "ὁ δ’ ἀριθμὸς τῆς ψυχῆς"
+   },
+   {
+    "c": "unit",
+    "term": "μονάς",
+    "group": 1,
+    "line": "409a5",
+    "gr": "αἱ τῶν μονάδων κινήσεις"
+   },
+   {
+    "c": "point",
+    "term": "στιγμή",
+    "group": 2,
+    "line": "409a6",
+    "gr": "ἡ γὰρ στιγμὴ μονάς ἐστι"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "409a5",
+    "gr": "κινήσεις"
+   },
+   {
+    "c": "mathematical object",
+    "term": "γραμμή",
+    "group": 2,
+    "line": "409a4",
+    "gr": "κινηθεῖσαν γραμμὴν ἐπίπεδον ποιεῖν"
+   }
+  ],
+  "views": [
+   {
+    "who": "they (not named)",
+    "said": "A line when moved makes a surface, and a point a line.",
+    "line": "409a4",
+    "gr": "φασι κινηθεῖσαν γραμμὴν ἐπίπεδον ποιεῖν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "409a7",
+  "to": "409a10",
+  "starts": "ἔτι δ’ ἀριθμοῦ",
+  "does": "objects",
+  "also": [],
+  "question": "If the soul is a number, how can divided plants and animals keep the same soul?",
+  "claim": "Further, if one takes a number or a unit from a number, a different number is left; but plants and many animals live when divided and are thought to have the same soul in form.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409a8",
+    "gr": "λείπεται ἄλλος ἀριθμός"
+   },
+   {
+    "line": "409a9",
+    "gr": "τὰ δὲ φυτὰ καὶ τῶν ζῴων πολλὰ διαιρούμενα ζῇ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "divided plants and animals are thought to have the same soul in form",
+    "line": "409a9",
+    "gr": "δοκεῖ τὴν αὐτὴν ψυχὴν ἔχειν τῷ εἴδει"
+   }
+  ],
+  "follows": "So the soul is not a number, since dividing a number changes it and dividing these living things does not change their soul in form.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409a8",
+    "gr": "λείπεται ἄλλος ἀριθμός"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "διαιρεῖσθαι",
+    "group": 3,
+    "line": "409a9",
+    "gr": "διαιρούμενα ζῇ"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "409a9",
+    "gr": "τὰ δὲ φυτὰ"
+   },
+   {
+    "c": "unity",
+    "term": "αὐτὸς τῷ εἴδει",
+    "group": 2,
+    "line": "409a10",
+    "gr": "τὴν αὐτὴν ψυχὴν ἔχειν τῷ εἴδει"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "409a10",
+  "to": "409a18",
+  "starts": "δόξειε δ’ ἂν",
+  "does": "objects",
+  "also": [
+   "argues"
+  ],
+  "question": "Does it matter whether the soul is made of units or of small bodies, and what in it causes the motion?",
+  "claim": "It would seem to make no difference whether one speaks of units or of tiny bodies. If Democritus' little spheres became points and only their quantity stayed, there would still be in it something moving and something moved, as in the continuous, because it is a quantity and not because of its size. So there must be something to move the units; and if in the animal the soul is what moves, so it is in the number, and the soul will be only the mover, not mover and moved.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409a10",
+    "gr": "δόξειε δ’ ἂν οὐθὲν διαφέρειν μονάδας λέγειν ἢ σωμάτια μικρά"
+   },
+   {
+    "line": "409a15",
+    "gr": "διὸ ἀναγκαῖον εἶναί τι τὸ κινῆσον τὰς μονάδας"
+   },
+   {
+    "line": "409a17",
+    "gr": "ὥστε οὐ τὸ κινοῦν καὶ κινούμενον ἡ ψυχή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "mover and moved are found in it because it is a quantity, whatever its size",
+    "line": "409a14",
+    "gr": "οὐ γὰρ διὰ τὸ μεγέθει διαφέρειν ἢ μικρότητι συμβαίνει τὸ λεχθέν"
+   },
+   {
+    "why": "in the animal what moves is the soul, and so too in the number",
+    "line": "409a16",
+    "gr": "εἰ δ’ ἐν τῷ ζῴῳ τὸ κινοῦν ἡ ψυχή"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409a17",
+    "gr": "ἐν τῷ ἀριθμῷ"
+   },
+   {
+    "c": "unit",
+    "term": "μονάς",
+    "group": 1,
+    "line": "409a11",
+    "gr": "μονάδας λέγειν ἢ σωμάτια μικρά"
+   },
+   {
+    "c": "self-motion",
+    "term": "κινοῦν καὶ κινούμενον",
+    "group": 1,
+    "line": "409a17",
+    "gr": "οὐ τὸ κινοῦν καὶ κινούμενον ἡ ψυχή"
+   },
+   {
+    "c": "the continuous",
+    "term": "συνεχές",
+    "group": 4,
+    "line": "409a14",
+    "gr": "ὥσπερ ἐν τῷ συνεχεῖ"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Δημόκριτος",
+    "group": 2,
+    "line": "409a12",
+    "gr": "Δημοκρίτου σφαιρίων"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "(The soul is) little spheres.",
+    "line": "409a11",
+    "gr": "ἐκ τῶν Δημοκρίτου σφαιρίων",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The passage is compressed. What 'in it' at 409a13 refers to is unclear (τι is bracketed), and that the soul is what moves is taken from the case of the animal under an 'if'.",
+  "other": "In each point, or in the quantity that the points together make up, there will be a mover and a moved."
+ },
+ {
+  "from": "409a18",
+  "to": "409a21",
+  "starts": "ἐνδέχεται δὲ δὴ",
+  "does": "objects",
+  "also": [],
+  "question": "How can what moves the units be itself a unit?",
+  "claim": "But how can this (the mover) be a unit? It must have some difference from the others, and what difference could a point that is a unit have except position?",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409a18",
+    "gr": "ἐνδέχεται δὲ δὴ πῶς μονάδα ταύτην εἶναι"
+   },
+   {
+    "line": "409a20",
+    "gr": "στιγμῆς δὲ μοναδικῆς τίς ἂν εἴη διαφορὰ πλὴν θέσις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "it must have some difference from the other units",
+    "line": "409a19",
+    "gr": "δεῖ γὰρ ὑπάρχειν τινὰ αὐτῇ διαφορὰν πρὸς τὰς ἄλλας"
+   }
+  ],
+  "follows": "A unit differing only in position could not be the mover of the rest, so the soul as mover is not a unit.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "unit",
+    "term": "μονάς",
+    "group": 1,
+    "line": "409a19",
+    "gr": "μονάδα ταύτην εἶναι"
+   },
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409a19",
+    "gr": "μονάδα ταύτην εἶναι"
+   },
+   {
+    "c": "point",
+    "term": "στιγμή",
+    "group": 2,
+    "line": "409a20",
+    "gr": "στιγμῆς δὲ μοναδικῆς"
+   },
+   {
+    "c": "place",
+    "term": "θέσις",
+    "group": 3,
+    "line": "409a21",
+    "gr": "πλὴν θέσις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "409a21",
+  "to": "409a25",
+  "starts": "εἰ μὲν οὖν",
+  "does": "objects",
+  "also": [],
+  "question": "Are the soul's units different from the points in the body?",
+  "claim": "If the units in the body and the points are different, the units will be in the same place as the points, since each will take up the room of a point. And if two can be in the same place, what prevents infinitely many? For things whose place is indivisible are themselves indivisible.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409a22",
+    "gr": "ἐν τῷ αὐτῷ ἔσονται αἱ μονάδες"
+   },
+   {
+    "line": "409a23",
+    "gr": "τί κωλύει ἐν τῷ αὐτῷ εἶναι, εἰ δύο, καὶ ἄπειρα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "each unit will take up the room of a point",
+    "line": "409a23",
+    "gr": "καθέξει γὰρ ἑκάστη χώραν στιγμῆς"
+   },
+   {
+    "why": "things whose place is indivisible are themselves so",
+    "line": "409a24",
+    "gr": "ὧν γὰρ ὁ τόπος ἀδιαίρετος, καὶ αὐτά"
+   }
+  ],
+  "follows": "That many things should be in the same place is taken as absurd.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "unit",
+    "term": "μονάς",
+    "group": 1,
+    "line": "409a22",
+    "gr": "μονάδες καὶ αἱ στιγμαί"
+   },
+   {
+    "c": "point",
+    "term": "στιγμή",
+    "group": 1,
+    "line": "409a22",
+    "gr": "αἱ στιγμαί"
+   },
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409a22",
+    "gr": "ἐν τῷ αὐτῷ ἔσονται αἱ μονάδες"
+   },
+   {
+    "c": "place",
+    "term": "τόπος",
+    "group": 2,
+    "line": "409a24",
+    "gr": "ὁ τόπος ἀδιαίρετος"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετος",
+    "group": 2,
+    "line": "409a24",
+    "gr": "ὁ τόπος ἀδιαίρετος"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "409a25",
+  "to": "409a28",
+  "starts": "εἰ δ’ αἱ",
+  "does": "objects",
+  "also": [],
+  "question": "If the soul is the points in the body or their number, why do not all bodies have a soul?",
+  "claim": "If the points in the body are the number that is the soul, or if the number of the points in the body is the soul, why do not all bodies have a soul? For there are thought to be points in all of them, and infinitely many.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409a27",
+    "gr": "διὰ τί οὐ πάντα ψυχὴν ἔχουσι τὰ σώματα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "there are thought to be points in all bodies, infinitely many",
+    "line": "409a27",
+    "gr": "στιγμαὶ γὰρ ἐν ἅπασι δοκοῦσιν εἶναι καὶ ἄπειροι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409a25",
+    "gr": "ὁ ἀριθμὸς ὁ τῆς ψυχῆς"
+   },
+   {
+    "c": "point",
+    "term": "στιγμή",
+    "group": 1,
+    "line": "409a25",
+    "gr": "αἱ ἐν τῷ σώματι στιγμαὶ"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "409a27",
+    "gr": "πάντα ψυχὴν ἔχουσι τὰ σώματα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "409a28",
+  "to": "409a30",
+  "starts": "ἔτι δὲ πῶς",
+  "does": "objects",
+  "also": [],
+  "question": "How could the points be separated from the body?",
+  "claim": "Further, how can the points be separated and set loose from the bodies, seeing that lines are not divided into points?",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409a28",
+    "gr": "πῶς οἷόν τε χωρίζεσθαι τὰς στιγμὰς καὶ ἀπολύεσθαι τῶν σωμάτων"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "lines are not divided into points",
+    "line": "409a29",
+    "gr": "εἴ γε μὴ διαιροῦνται αἱ γραμμαὶ εἰς στιγμάς"
+   }
+  ],
+  "follows": "If the soul were the body's points it could never leave the body.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "separability",
+    "term": "χωρίζεσθαι",
+    "group": 1,
+    "line": "409a29",
+    "gr": "χωρίζεσθαι τὰς στιγμὰς"
+   },
+   {
+    "c": "point",
+    "term": "στιγμή",
+    "group": 1,
+    "line": "409a29",
+    "gr": "τὰς στιγμὰς"
+   },
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 2,
+    "line": "409a29",
+    "gr": "χωρίζεσθαι τὰς στιγμὰς"
+   },
+   {
+    "c": "the continuous",
+    "term": "γραμμή",
+    "group": 4,
+    "line": "409a30",
+    "gr": "μὴ διαιροῦνται αἱ γραμμαὶ εἰς στιγμάς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

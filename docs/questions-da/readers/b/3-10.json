@@ -1,0 +1,641 @@
+[
+ {
+  "from": "433a9",
+  "to": "433a13",
+  "starts": "Φαίνεται δέ γε δύο",
+  "does": "answers",
+  "also": [],
+  "question": "What moves the animal from place to place?",
+  "claim": "These two are seen to be movers, desire or mind, if one were to set down imagination as a kind of thinking; for many follow their imaginings against knowledge, and the other animals have no thinking or calculation but have imagination. So both, mind and desire, can cause movement in place.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433a9",
+    "gr": "Φαίνεται δέ γε δύο ταῦτα κινοῦντα, ἢ ὄρεξις ἢ νοῦς"
+   },
+   {
+    "line": "433a13",
+    "gr": "ἄμφω ἄρα ταῦτα κινητικὰ κατὰ τόπον, νοῦς καὶ ὄρεξις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Many follow their imaginings against knowledge.",
+    "line": "433a10",
+    "gr": "πολλοὶ γὰρ παρὰ τὴν ἐπιστήμην ἀκολουθοῦσι ταῖς φαντασίαις"
+   },
+   {
+    "why": "The other animals have imagination, not thinking or calculation.",
+    "line": "433a11",
+    "gr": "ἐν τοῖς ἄλλοις ζῴοις οὐ νόησις οὐδὲ λογισμὸς ἔστιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433a9",
+    "gr": "δύο ταῦτα κινοῦντα"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "433a9",
+    "gr": "ἢ ὄρεξις ἢ νοῦς"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "433a13",
+    "gr": "νοῦς καὶ ὄρεξις"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 2,
+    "line": "433a10",
+    "gr": "τὴν φαντασίαν τιθείη ὡς νόησίν τινα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "That imagination is a kind of thinking is only granted (\"if one were to set it down\"), not asserted.",
+  "other": "The verb \"are seen\" could be \"appear\", which would make the first sentence tentative; the last sentence drops it."
+ },
+ {
+  "from": "433a14",
+  "to": "433a20",
+  "starts": "νοῦς δὲ ὁ ἕνεκά",
+  "does": "argues",
+  "also": [
+   "draws a distinction"
+  ],
+  "question": "Which mind moves the animal, and how do mind and desire work together?",
+  "claim": "The mind that moves is the one that calculates for the sake of something, the practical mind, which differs from the contemplating mind in its end. Every desire too is for something; what is desired is the starting point of practical mind, and the last step is the starting point of the action. So it is reasonable that these two are seen to move, desire and practical thought: the thing desired moves, and thought moves because the thing desired is its starting point. Imagination too, when it moves, does not move without desire.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433a14",
+    "gr": "νοῦς δὲ ὁ ἕνεκά του λογιζόμενος καὶ ὁ πρακτικός"
+   },
+   {
+    "line": "433a18",
+    "gr": "τὸ ὀρεκτὸν γὰρ κινεῖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What desire is for is the starting point of practical mind.",
+    "line": "433a15",
+    "gr": "οὗ γὰρ ἡ ὄρεξις, αὕτη ἀρχὴ τοῦ πρακτικοῦ νοῦ"
+   },
+   {
+    "why": "Thought moves because its starting point is the thing desired.",
+    "line": "433a19",
+    "gr": "ὅτι ἀρχὴ αὐτῆς ἐστι τὸ ὀρεκτόν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "practical thought",
+    "term": "πρακτικὸς νοῦς",
+    "group": 1,
+    "line": "433a18",
+    "gr": "διάνοια πρακτική"
+   },
+   {
+    "c": "object of desire",
+    "term": "ὀρεκτόν",
+    "group": 1,
+    "line": "433a18",
+    "gr": "τὸ ὀρεκτὸν γὰρ κινεῖ"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "ἕνεκά του",
+    "group": 2,
+    "line": "433a15",
+    "gr": "τῷ τέλει"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "433a15",
+    "gr": "ἡ ὄρεξις <δ’> ἕνεκά του πᾶσα"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 2,
+    "line": "433a20",
+    "gr": "ἡ φαντασία δὲ ὅταν κινῇ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"The last\" (τὸ ἔσχατον) is not completed; Smith supplies \"in the process of thinking\"."
+ },
+ {
+  "from": "433a21",
+  "to": "433a26",
+  "starts": "ἓν δή τι τὸ",
+  "does": "argues",
+  "also": [],
+  "question": "Is there one mover or two?",
+  "claim": "The mover is some one thing, the desiring power. If the two, mind and desire, moved, they would move by some common form. But mind is not seen to move without desire, since wish is a desire, and moving by calculation is moving by wish too; desire moves even against calculation, since appetite is a kind of desire.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433a21",
+    "gr": "ἓν δή τι τὸ κινοῦν, τὸ ὀρεκτικόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Two movers would move by some common form.",
+    "line": "433a21",
+    "gr": "εἰ γὰρ δύο, νοῦς καὶ ὄρεξις, ἐκίνουν"
+   },
+   {
+    "why": "Mind is not seen to move without desire.",
+    "line": "433a22",
+    "gr": "ὁ μὲν νοῦς οὐ φαίνεται κινῶν ἄνευ ὀρέξεως"
+   },
+   {
+    "why": "Desire moves even against calculation.",
+    "line": "433a25",
+    "gr": "ἡ δ’ ὄρεξις κινεῖ καὶ παρὰ τὸν λογισμόν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433a21",
+    "gr": "ἓν δή τι τὸ κινοῦν"
+   },
+   {
+    "c": "desire",
+    "term": "ὀρεκτικόν",
+    "group": 1,
+    "line": "433a21",
+    "gr": "τὸ ὀρεκτικόν"
+   },
+   {
+    "c": "wish",
+    "term": "βούλησις",
+    "group": 2,
+    "line": "433a23",
+    "gr": "ἡ γὰρ βούλησις ὄρεξις"
+   },
+   {
+    "c": "appetite",
+    "term": "ἐπιθυμία",
+    "group": 2,
+    "line": "433a25",
+    "gr": "ἡ γὰρ ἐπιθυμία ὄρεξίς τίς ἐστιν"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "433a22",
+    "gr": "ὁ μὲν νοῦς οὐ φαίνεται κινῶν ἄνευ ὀρέξεως"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "A few lines before it is the thing desired that moves; here it is the desiring power. 433b10-18 sorts the two out.",
+  "other": ""
+ },
+ {
+  "from": "433a26",
+  "to": "433a30",
+  "starts": "νοῦς μὲν οὖν πᾶς",
+  "does": "argues",
+  "also": [],
+  "question": "What kind of thing, as an object of desire, moves the animal?",
+  "claim": "All mind is right, but desire and imagination may be right or not right. So what always moves is the thing desired, but this is either the good or the apparent good; and not every good, but the good that can be done, which is what can also be otherwise.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433a27",
+    "gr": "διὸ ἀεὶ κινεῖ μὲν τὸ ὀρεκτόν"
+   },
+   {
+    "line": "433a28",
+    "gr": "ἀλλὰ τοῦτ’ ἐστὶν ἢ τὸ ἀγαθὸν ἢ τὸ φαινόμενον ἀγαθόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Desire and imagination can be right or not right.",
+    "line": "433a26",
+    "gr": "ὄρεξις δὲ καὶ φαντασία καὶ ὀρθὴ καὶ οὐκ ὀρθή"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "object of desire",
+    "term": "ὀρεκτόν",
+    "group": 1,
+    "line": "433a28",
+    "gr": "τὸ ὀρεκτόν"
+   },
+   {
+    "c": "good",
+    "term": "ἀγαθόν",
+    "group": 1,
+    "line": "433a29",
+    "gr": "τὸ πρακτὸν ἀγαθόν"
+   },
+   {
+    "c": "error",
+    "term": "ὀρθός",
+    "group": 2,
+    "line": "433a27",
+    "gr": "καὶ ὀρθὴ καὶ οὐκ ὀρθή"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 2,
+    "line": "433a26",
+    "gr": "νοῦς μὲν οὖν πᾶς ὀρθός ἐστιν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "\"All mind is right\" is said without limit or reason.",
+  "other": ""
+ },
+ {
+  "from": "433a31",
+  "to": "433b4",
+  "starts": "ὅτι μὲν οὖν ἡ",
+  "does": "objects",
+  "also": [
+   "sums up"
+  ],
+  "question": "Should the soul be divided into parts according to its powers?",
+  "claim": "He concludes that such a power of the soul as this, the one called desire, causes movement. For those who divide the soul into parts, if they divide and separate by powers, the parts turn out very many: nutritive, perceiving, thinking, deliberating, and also desiring; these differ from each other more than the appetitive and spirited do.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433a31",
+    "gr": "ἡ τοιαύτη δύναμις κινεῖ τῆς ψυχῆς, ἡ καλουμένη ὄρεξις"
+   },
+   {
+    "line": "433b1",
+    "gr": "ἐὰν κατὰ τὰς δυνάμεις διαιρῶσι καὶ χωρίζωσι, πάμπολλα γίνεται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "These powers differ from each other more than the appetitive and the spirited.",
+    "line": "433b3",
+    "gr": "ταῦτα γὰρ πλέον διαφέρει ἀλλήλων ἢ ἐπιθυμητικὸν καὶ θυμικόν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μέρος",
+    "group": 1,
+    "line": "433b1",
+    "gr": "τοῖς δὲ διαιροῦσι τὰ μέρη τῆς ψυχῆς"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "433a31",
+    "gr": "ἡ καλουμένη ὄρεξις"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433a31",
+    "gr": "ἡ τοιαύτη δύναμις κινεῖ τῆς ψυχῆς"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who divide the parts of the soul",
+    "said": "The soul has parts, among them an appetitive and a spirited one.",
+    "line": "433b1",
+    "gr": "τοῖς δὲ διαιροῦσι τὰ μέρη τῆς ψυχῆς",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "He shows what follows from dividing by powers, but does not say whether one should divide so. \"Rejected\" is a little strong: he says their list is too short if powers are the measure.",
+  "other": ""
+ },
+ {
+  "from": "433b5",
+  "to": "433b13",
+  "starts": "ἐπεὶ δ’ ὀρέξεις γίνονται",
+  "does": "argues",
+  "also": [],
+  "question": "Is the mover one or many, given that desires can be opposed to each other?",
+  "claim": "Desires come to be opposed when reason and the appetites are opposed, which happens in those that perceive time: mind says to hold back because of what is to come, appetite urges because of the present. So the mover would be one in form, the desiring power as such, and first of all the thing desired, which moves without being moved, by being thought or imagined; but in number the movers are several.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433b10",
+    "gr": "εἴδει μὲν ἓν ἂν εἴη τὸ κινοῦν, τὸ ὀρεκτικόν"
+   },
+   {
+    "line": "433b12",
+    "gr": "ἀριθμῷ δὲ πλείω τὰ κινοῦντα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Desires come to be opposed to one another.",
+    "line": "433b5",
+    "gr": "ἐπεὶ δ’ ὀρέξεις γίνονται ἐναντίαι ἀλλήλαις"
+   },
+   {
+    "why": "What is pleasant now seems pleasant and good without qualification, because what is to come is not seen.",
+    "line": "433b8",
+    "gr": "φαίνεται γὰρ τὸ ἤδη ἡδὺ καὶ ἁπλῶς ἡδὺ"
+   },
+   {
+    "why": "The thing desired moves unmoved, by being thought or imagined.",
+    "line": "433b11",
+    "gr": "τοῦτο γὰρ κινεῖ οὐ κινούμενον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433b10",
+    "gr": "ἓν ἂν εἴη τὸ κινοῦν"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "433b5",
+    "gr": "ὀρέξεις γίνονται ἐναντίαι ἀλλήλαις"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 2,
+    "line": "433b7",
+    "gr": "ἐν τοῖς χρόνου αἴσθησιν ἔχουσιν"
+   },
+   {
+    "c": "object of desire",
+    "term": "ὀρεκτόν",
+    "group": 1,
+    "line": "433b11",
+    "gr": "πρῶτον δὲ πάντων τὸ ὀρεκτόν"
+   },
+   {
+    "c": "appetite",
+    "term": "ἐπιθυμία",
+    "group": 2,
+    "line": "433b8",
+    "gr": "ἡ δ’ ἐπιθυμία διὰ τὸ ἤδη"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The several movers in number may be the opposed desires, or the desiring power together with the thing desired."
+ },
+ {
+  "from": "433b13",
+  "to": "433b19",
+  "starts": "ἐπεὶ δ’ ἔστι τρία",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "What are the parts played in an animal's movement: what moves unmoved, what moves and is moved, and what is moved?",
+  "claim": "There are three things: the mover, that by which it moves, and the moved. The mover is of two kinds, one unmoved, one moving and moved. The unmoved is the good that can be done; what moves and is moved is the desiring power; what is moved is the animal.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433b15",
+    "gr": "ἔστι δὴ τὸ μὲν ἀκίνητον τὸ πρακτὸν ἀγαθόν"
+   },
+   {
+    "line": "433b16",
+    "gr": "τὸ δὲ κινοῦν καὶ κινούμενον τὸ ὀρεκτικόν"
+   },
+   {
+    "line": "433b18",
+    "gr": "τὸ δὲ κινούμενον τὸ ζῷον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What is moved is moved in so far as it desires, and actual desire is a kind of movement.",
+    "line": "433b17",
+    "gr": "κινεῖται γὰρ τὸ κινούμενον ᾗ ὀρέγεται"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433b14",
+    "gr": "τὸ δὲ κινοῦν διττόν"
+   },
+   {
+    "c": "good",
+    "term": "ἀγαθόν",
+    "group": 1,
+    "line": "433b16",
+    "gr": "τὸ πρακτὸν ἀγαθόν"
+   },
+   {
+    "c": "desire",
+    "term": "ὀρεκτικόν",
+    "group": 1,
+    "line": "433b17",
+    "gr": "ἡ ὄρεξις κίνησίς τίς ἐστιν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "433b18",
+    "gr": "κίνησίς τίς ἐστιν, ἡ ἐνεργείᾳ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "The third thing, that by which it moves, is named here and treated only in the next lines.",
+  "other": ""
+ },
+ {
+  "from": "433b19",
+  "to": "433b27",
+  "starts": "ᾧ δὲ κινεῖ ὀργάνῳ",
+  "does": "argues",
+  "also": [
+   "sets the plan"
+  ],
+  "question": "By what tool does desire move the animal, and where is it?",
+  "claim": "The tool by which desire moves is already something bodily, so it must be studied among the workings common to body and soul. In summary, what moves as a tool is where beginning and end are the same, as in a hinge: there the convex and the hollow are one the end, the other the beginning, so that one rests and the other moves, different in account but not separable in size. Everything is moved by pushing and pulling, so something must stay still, as in a circle, and the movement must start from there.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433b19",
+    "gr": "ἤδη τοῦτο σωματικόν ἐστιν"
+   },
+   {
+    "line": "433b21",
+    "gr": "τὸ κινοῦν ὀργανικῶς ὅπου ἀρχὴ καὶ τελευτὴ τὸ αὐτό"
+   },
+   {
+    "line": "433b26",
+    "gr": "διὸ δεῖ, ὥσπερ ἐν κύκλῳ, μένειν τι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Everything is moved by pushing and pulling.",
+    "line": "433b25",
+    "gr": "πάντα γὰρ ὤσει καὶ ἕλξει κινεῖται"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "433b20",
+    "gr": "ἐν τοῖς κοινοῖς σώματος καὶ ψυχῆς ἔργοις θεωρητέον περὶ αὐτοῦ"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "tool of movement",
+    "term": "ὄργανον",
+    "group": 1,
+    "line": "433b19",
+    "gr": "ᾧ δὲ κινεῖ ὀργάνῳ ἡ ὄρεξις"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα καὶ ψυχή",
+    "group": 2,
+    "line": "433b20",
+    "gr": "ἐν τοῖς κοινοῖς σώματος καὶ ψυχῆς ἔργοις"
+   },
+   {
+    "c": "rest",
+    "term": "ἠρεμεῖν, μένειν",
+    "group": 1,
+    "line": "433b24",
+    "gr": "τὸ μὲν ἠρεμεῖ τὸ δὲ κινεῖται"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433b21",
+    "gr": "τὸ κινοῦν ὀργανικῶς"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The bodily tool itself is not named: only its shape is given, by the likeness of the hinge. The words sending the study elsewhere name a class of workings, not a book.",
+  "other": "The gap between the two halves of the hinge can be matched differently: which of convex and hollow rests is not said outright."
+ },
+ {
+  "from": "433b27",
+  "to": "433b30",
+  "starts": "ὅλως μὲν οὖν, ὥσπερ",
+  "does": "sums up",
+  "also": [
+   "draws a distinction"
+  ],
+  "question": "What makes an animal able to move itself?",
+  "claim": "In general, as has been said, an animal can move itself in so far as it can desire, and it cannot desire without imagination. All imagination is either calculating or perceptual, and the other animals too have a share in the latter.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433b27",
+    "gr": "ᾗ ὀρεκτικὸν τὸ ζῷον, ταύτῃ αὑτοῦ κινητικόν"
+   },
+   {
+    "line": "433b28",
+    "gr": "ὀρεκτικὸν δὲ οὐκ ἄνευ φαντασίας"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "433a21-433b18",
+    "line": "433b27",
+    "gr": "ὥσπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "self-motion",
+    "term": "αὑτοῦ κινητικόν",
+    "group": 1,
+    "line": "433b28",
+    "gr": "ταύτῃ αὑτοῦ κινητικόν"
+   },
+   {
+    "c": "desire",
+    "term": "ὀρεκτικόν",
+    "group": 1,
+    "line": "433b27",
+    "gr": "ᾗ ὀρεκτικὸν τὸ ζῷον"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "433b29",
+    "gr": "φαντασία δὲ πᾶσα ἢ λογιστικὴ ἢ αἰσθητική"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "433b30",
+    "gr": "καὶ τὰ ἄλλα ζῷα μετέχει"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "Whether \"the other animals\" are all of them is not said; Smith adds \"all\".",
+  "other": ""
+ }
+]

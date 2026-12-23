@@ -1,0 +1,1966 @@
+[
+ {
+  "from": "409a31",
+  "to": "409b7",
+  "starts": "Συμβαίνει δέ, καθάπερ",
+  "does": "objects",
+  "also": [],
+  "question": "What follows if the soul is a body, or a number, present in the whole perceiving body?",
+  "claim": "The number view turns out, as he said, on one side to say the same as those who make soul a body of fine parts, and on the other to have an absurdity of its own, in the way Democritus says movement comes from the soul. If the soul is in the whole perceiving body, then, if it is a body, two bodies must be in the same place; and for those who call it a number, there must be many points in one point, or every body must have a soul, unless the number that comes to be in it is a different one from the points already there.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409a31",
+    "gr": "τῇ μὲν ταὐτὸ λέγειν τοῖς σῶμά τι λεπτομερὲς"
+   },
+   {
+    "line": "409b3",
+    "gr": "ἀναγκαῖον ἐν τῷ αὐτῷ δύο εἶναι σώματα"
+   },
+   {
+    "line": "409b4",
+    "gr": "ἐν τῇ μιᾷ στιγμῇ πολλὰς στιγμάς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "if the soul is in the whole body and is a body, two bodies are in one place",
+    "line": "409b3",
+    "gr": "ἐν τῷ αὐτῷ δύο εἶναι σώματα"
+   },
+   {
+    "why": "if it is a number, many points are in one point",
+    "line": "409b4",
+    "gr": "ἐν τῇ μιᾷ στιγμῇ πολλὰς στιγμάς"
+   },
+   {
+    "why": "or else every body has a soul",
+    "line": "409b5",
+    "gr": "πᾶν σῶμα ψυχὴν ἔχειν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "409a10-409a28",
+    "line": "409a31",
+    "gr": "καθάπερ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409b4",
+    "gr": "τοῖς δ’ ἀριθμὸν λέγουσιν"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "409b3",
+    "gr": "εἰ σῶμά τι ἡ ψυχή"
+   },
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "409b2",
+    "gr": "ἐν παντὶ τῷ αἰσθανομένῳ σώματι"
+   },
+   {
+    "c": "point",
+    "term": "στιγμή",
+    "group": 2,
+    "line": "409b4",
+    "gr": "ἐν τῇ μιᾷ στιγμῇ"
+   },
+   {
+    "c": "place",
+    "term": "τόπος",
+    "group": 3,
+    "line": "409b3",
+    "gr": "ἐν τῷ αὐτῷ δύο εἶναι σώματα"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who make soul a body of fine parts",
+    "said": "the soul is a body made of fine parts",
+    "line": "409a32",
+    "gr": "τοῖς σῶμά τι λεπτομερὲς αὐτὴν τιθεῖσι",
+    "taken": "rejected"
+   },
+   {
+    "who": "Democritus",
+    "said": "movement comes from the soul (in a way described at 406b20)",
+    "line": "409a32",
+    "gr": "ὥσπερ Δημόκριτος κινεῖσθαί φησιν ὑπὸ τῆς ψυχῆς",
+    "taken": "rejected"
+   },
+   {
+    "who": "those who call the soul a number",
+    "said": "the soul is a number",
+    "line": "409b4",
+    "gr": "τοῖς δ’ ἀριθμὸν λέγουσιν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The first sentence is compressed: whether the absurdity 'of its own' belongs to the number view or to Democritus' account is not plain.",
+  "other": "Smith gives the absurdity to Democritus' way of describing movement. The words can also mean that the number view has its own absurdity in moving the body as Democritus does."
+ },
+ {
+  "from": "409b7",
+  "to": "409b11",
+  "starts": "τῷ σώματι στιγμῶν",
+  "does": "objects",
+  "also": [],
+  "question": "How would a number move the animal?",
+  "claim": "It also follows that the animal is moved by the number, just as we said Democritus moves it. What difference does it make to say small spheres or large units, or in general units in motion? Either way they must move the animal by being moved themselves.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409b7",
+    "gr": "συμβαίνει τε κινεῖσθαι τὸ ζῷον ὑπὸ τοῦ ἀριθμοῦ"
+   },
+   {
+    "line": "409b10",
+    "gr": "ἀναγκαῖον κινεῖν τὸ ζῷον τῷ κινεῖσθαι ταύτας"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "spheres or units, they move the animal by being moved",
+    "line": "409b10",
+    "gr": "ἀμφοτέρως γὰρ ἀναγκαῖον κινεῖν τὸ ζῷον"
+   }
+  ],
+  "follows": "The objections to Democritus at 406b22 to 406b25 then hold here too. He does not repeat them.",
+  "points": [
+   {
+    "to": "back",
+    "where": "406b15-406b25",
+    "line": "409b8",
+    "gr": "καθάπερ καὶ Δημόκριτον αὐτὸ ἔφαμεν κινεῖν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κινεῖν",
+    "group": 1,
+    "line": "409b11",
+    "gr": "κινεῖν τὸ ζῷον τῷ κινεῖσθαι ταύτας"
+   },
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409b8",
+    "gr": "τοῦ ἀριθμοῦ"
+   },
+   {
+    "c": "unit",
+    "term": "μονάς",
+    "group": 1,
+    "line": "409b9",
+    "gr": "μονάδας μεγάλας"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "κινεῖν τὸ ζῷον",
+    "group": 1,
+    "line": "409b11",
+    "gr": "κινεῖν τὸ ζῷον"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "small spheres in motion move the animal",
+    "line": "409b8",
+    "gr": "καθάπερ καὶ Δημόκριτον αὐτὸ ἔφαμεν κινεῖν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "409b11",
+  "to": "409b18",
+  "starts": "κινεῖν τὸ ζῷον",
+  "does": "objects",
+  "also": [],
+  "question": "Could movement and number together be the definition of soul, or even something that belongs to it?",
+  "claim": "Those who tie movement and number together meet these results and many like them. Such a thing cannot be a definition of soul, nor even an accident of it. This is clear if one tries to explain from this account the affections and works of the soul, such as reasonings, perceptions, pleasures and pains: as we said before, it is not easy even to guess at them from these.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409b13",
+    "gr": "οὐ γὰρ μόνον ὁρισμὸν ψυχῆς ἀδύνατον τοιοῦτον εἶναι"
+   },
+   {
+    "line": "409b14",
+    "gr": "ἀλλὰ καὶ συμβεβηκός"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the soul's affections and works cannot even be guessed at from this account",
+    "line": "409b18",
+    "gr": "οὐδὲ μαντεύσασθαι ῥᾴδιον ἐξ αὐτῶν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "402b25-403a2",
+    "line": "409b17",
+    "gr": "ὥσπερ γὰρ εἴπομεν πρότερον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "ὁρισμὸς ψυχῆς",
+    "group": 1,
+    "line": "409b13",
+    "gr": "ὁρισμὸν ψυχῆς"
+   },
+   {
+    "c": "attribute",
+    "term": "συμβεβηκός",
+    "group": 2,
+    "line": "409b14",
+    "gr": "ἀλλὰ καὶ συμβεβηκός"
+   },
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 2,
+    "line": "409b15",
+    "gr": "τὰ πάθη καὶ τὰ ἔργα τῆς ψυχῆς"
+   },
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "409b12",
+    "gr": "κίνησιν καὶ ἀριθμὸν"
+   },
+   {
+    "c": "definition",
+    "term": "λόγος, ὁρισμός",
+    "group": 4,
+    "line": "409b15",
+    "gr": "ἐκ τοῦ λόγου τούτου"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who tie movement and number together",
+    "said": "the soul is a number that moves itself",
+    "line": "409b11",
+    "gr": "τοῖς δὴ συμπλέξασιν εἰς τὸ αὐτὸ κίνησιν καὶ ἀριθμὸν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "'As we said before' may go back to 402b25 to 403a2, on definitions from which one cannot even guess the attributes, or to 408a3 to 408a5, on explaining the soul's affections by a harmony."
+ },
+ {
+  "from": "409b19",
+  "to": "409b24",
+  "starts": "τριῶν δὲ τρόπων",
+  "does": "sets the plan",
+  "also": [
+   "sums up",
+   "reports a view"
+  ],
+  "question": "Which of the handed-down definitions of soul is still to be examined?",
+  "claim": "Three ways of defining the soul have been handed down. Some declared it what is most able to move because it moves itself; others the body with the finest parts, or the least bodily. The puzzles and conflicts in these have been pretty well gone through. It remains to examine how it is said to be made from the elements.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409b23",
+    "gr": "λείπεται δ’ ἐπισκέψασθαι πῶς λέγεται τὸ ἐκ τῶν στοιχείων"
+   },
+   {
+    "line": "409b19",
+    "gr": "τριῶν δὲ τρόπων παραδεδομένων καθ’ οὓς ὁρίζονται τὴν ψυχήν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "405b31-409b18",
+    "line": "409b22",
+    "gr": "διεληλύθαμεν σχεδόν"
+   },
+   {
+    "to": "ahead",
+    "where": "409b24-411a26",
+    "line": "409b23",
+    "gr": "λείπεται δ’ ἐπισκέψασθαι"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "ὁρίζεσθαι τὴν ψυχήν",
+    "group": 1,
+    "line": "409b19",
+    "gr": "καθ’ οὓς ὁρίζονται τὴν ψυχήν"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "409b23",
+    "gr": "τὸ ἐκ τῶν στοιχείων αὐτὴν εἶναι"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "τρόποι παραδεδομένοι",
+    "group": 1,
+    "line": "409b19",
+    "gr": "τριῶν δὲ τρόπων παραδεδομένων"
+   },
+   {
+    "c": "order of inquiry",
+    "term": "ἐπισκέψασθαι",
+    "group": 2,
+    "line": "409b23",
+    "gr": "λείπεται δ’ ἐπισκέψασθαι"
+   },
+   {
+    "c": "self-motion",
+    "term": "κινεῖν ἑαυτό",
+    "group": 3,
+    "line": "409b20",
+    "gr": "τῷ κινεῖν ἑαυτό"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "the soul is what is most able to move, because it moves itself",
+    "line": "409b20",
+    "gr": "τὸ κινητικώτατον ἀπεφήναντο τῷ κινεῖν ἑαυτό",
+    "taken": "rejected"
+   },
+   {
+    "who": "others",
+    "said": "the soul is the body with the finest parts, or the least bodily",
+    "line": "409b21",
+    "gr": "σῶμα τὸ λεπτομερέστατον ἢ τὸ ἀσωματώτατον τῶν ἄλλων",
+    "taken": "rejected"
+   },
+   {
+    "who": "a third group",
+    "said": "the soul is made from the elements",
+    "line": "409b23",
+    "gr": "τὸ ἐκ τῶν στοιχείων αὐτὴν εἶναι",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "409b24",
+  "to": "409b28",
+  "starts": "στοιχείων αὐτὴν εἶναι",
+  "does": "reports a view",
+  "also": [
+   "objects"
+  ],
+  "question": "Why do some say the soul is made from the elements?",
+  "claim": "They say it so that the soul may perceive the things that are and know each of them. But the account necessarily has many impossible results. They assume that it knows like by like, as if they were setting down the soul as the things themselves.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "409b24",
+    "gr": "ἵν’ αἰσθάνηταί τε τῶν ὄντων καὶ ἕκαστον γνωρίζῃ"
+   },
+   {
+    "line": "409b26",
+    "gr": "τίθενται γὰρ γνωρίζειν τῷ ὁμοίῳ τὸ ὅμοιον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "their reason: so that the soul may perceive and know each thing",
+    "line": "409b24",
+    "gr": "ἵν’ αἰσθάνηταί τε τῶν ὄντων"
+   },
+   {
+    "why": "their assumption: like is known by like",
+    "line": "409b26",
+    "gr": "γνωρίζειν τῷ ὁμοίῳ τὸ ὅμοιον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 1,
+    "line": "409b26",
+    "gr": "τῷ ὁμοίῳ τὸ ὅμοιον"
+   },
+   {
+    "c": "knowledge",
+    "term": "γνωρίζειν",
+    "group": 1,
+    "line": "409b25",
+    "gr": "ἕκαστον γνωρίζῃ"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "409b24",
+    "gr": "αἰσθάνηταί τε τῶν ὄντων"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who make the soul from the elements",
+    "said": "the soul is made from the elements so as to perceive and know all things, since like is known by like",
+    "line": "409b26",
+    "gr": "τίθενται γὰρ γνωρίζειν τῷ ὁμοίῳ τὸ ὅμοιον",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Setting down the soul as the things' (409b27) can mean that they in effect make the soul the things, or that they in effect put the things into it."
+ },
+ {
+  "from": "409b28",
+  "to": "410a6",
+  "starts": "τιθέντες. οὐκ ἔστι",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "By what will a soul made of elements know what is composed of them?",
+  "claim": "The elements are not the only things: there are many others, perhaps rather infinitely many, that come from them. Grant that the soul knows and perceives what each is made from; by what will it know or perceive the whole, such as what god, a human being, flesh or bone is? Each of these is not the elements in just any condition but in a certain ratio and composition, as Empedocles too says of bone in the verses quoted.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "409b31",
+    "gr": "τὸ σύνολον τίνι γνωριεῖ ἢ αἰσθήσεται"
+   },
+   {
+    "line": "410a2",
+    "gr": "ἀλλὰ λόγῳ τινὶ καὶ συνθέσει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "there are many things besides the elements, made from them",
+    "line": "409b28",
+    "gr": "οὐκ ἔστι δὲ μόνα ταῦτα, πολλὰ δὲ καὶ ἕτερα"
+   },
+   {
+    "why": "a compound is its elements in a certain ratio and composition, not in any condition",
+    "line": "410a1",
+    "gr": "οὐ γὰρ ὁπωσοῦν ἔχοντα τὰ στοιχεῖα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "410a1",
+    "gr": "ἔχοντα τὰ στοιχεῖα"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 1,
+    "line": "409b30",
+    "gr": "γινώσκειν τὴν ψυχὴν"
+   },
+   {
+    "c": "composition",
+    "term": "σύνθεσις",
+    "group": 1,
+    "line": "410a2",
+    "gr": "λόγῳ τινὶ καὶ συνθέσει"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 3,
+    "line": "409b31",
+    "gr": "τίνι γνωριεῖ"
+   },
+   {
+    "c": "ratio",
+    "term": "λόγος",
+    "group": 1,
+    "line": "410a2",
+    "gr": "λόγῳ τινὶ"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "bone is made of the elements in a fixed ratio",
+    "line": "410a3",
+    "gr": "φησὶ καὶ Ἐμπεδοκλῆς τὸ ὀστοῦν",
+    "taken": "accepted"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "He counts god among the examples of compounds here ('likewise any other of the compounds'); whether that is his own view or taken from the opponents is not said."
+ },
+ {
+  "from": "410a7",
+  "to": "410a13",
+  "starts": "οὐδὲν οὖν ὄφελος",
+  "does": "objects",
+  "also": [],
+  "question": "Would elements in the soul be enough to know compounds?",
+  "claim": "So it is no use for the elements to be in the soul unless the ratios and the composition are in it too. Each element will know its like, but none will know bone or human being unless these too are in it. That this is impossible need not be said: who would wonder whether a stone or a human being is in the soul? The same goes for the good and the not good, and the rest.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410a7",
+    "gr": "οὐδὲν οὖν ὄφελος ἐνεῖναι τὰ στοιχεῖα ἐν τῇ ψυχῇ"
+   },
+   {
+    "line": "410a10",
+    "gr": "τοῦτο δ’ ὅτι ἀδύνατον, οὐθὲν δεῖ λέγειν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "each element will know only its like, not bone or human being",
+    "line": "410a8",
+    "gr": "γνωριεῖ γὰρ ἕκαστον τὸ ὅμοιον"
+   },
+   {
+    "why": "no one would think a stone or a human being is in the soul",
+    "line": "410a11",
+    "gr": "εἰ ἔνεστιν ἐν τῇ ψυχῇ λίθος ἢ ἄνθρωπος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "410a7",
+    "gr": "ἐνεῖναι τὰ στοιχεῖα ἐν τῇ ψυχῇ"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 1,
+    "line": "410a8",
+    "gr": "γνωριεῖ γὰρ ἕκαστον τὸ ὅμοιον"
+   },
+   {
+    "c": "knowledge",
+    "term": "γνωρίζειν",
+    "group": 1,
+    "line": "410a8",
+    "gr": "γνωριεῖ"
+   },
+   {
+    "c": "ratio",
+    "term": "λόγος",
+    "group": 1,
+    "line": "410a8",
+    "gr": "οἱ λόγοι ἐνέσονται"
+   },
+   {
+    "c": "good",
+    "term": "ἀγαθόν",
+    "group": 3,
+    "line": "410a12",
+    "gr": "τὸ ἀγαθὸν καὶ τὸ μὴ ἀγαθόν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "410a13",
+  "to": "410a22",
+  "starts": "καὶ περὶ τῶν",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Is the soul made from the elements of every category of being?",
+  "claim": "'What is' is said in many ways: a this, a quantity, a quality, or another of the categories. Will the soul be made from all of these or not? There do not seem to be elements common to all. If only from those of substances, how does it know the others? If they say each kind has its own elements and the soul is made from them, it will be a quantity, a quality and a substance; but from the elements of quantity there cannot come a substance that is not a quantity.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410a15",
+    "gr": "πότερον ἐξ ἁπάντων ἔσται ἡ ψυχὴ ἢ οὔ"
+   },
+   {
+    "line": "410a20",
+    "gr": "ἀδύνατον ἐκ τῶν τοῦ ποσοῦ στοιχείων οὐσίαν εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "there seem to be no elements common to all categories",
+    "line": "410a16",
+    "gr": "οὐ δοκεῖ κοινὰ πάντων εἶναι στοιχεῖα"
+   },
+   {
+    "why": "from the elements of substances only, it could not know the others",
+    "line": "410a17",
+    "gr": "πῶς οὖν γινώσκει καὶ τῶν ἄλλων ἕκαστον"
+   },
+   {
+    "why": "from the elements of each kind, it would be quantity, quality and substance at once",
+    "line": "410a20",
+    "gr": "ἔσται ἄρα ποσὸν καὶ ποιὸν καὶ οὐσία"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "402a24-402a25",
+    "line": "410a15",
+    "gr": "τῶν διαιρεθεισῶν κατηγοριῶν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "category",
+    "term": "κατηγορία",
+    "group": 1,
+    "line": "410a15",
+    "gr": "τῶν διαιρεθεισῶν κατηγοριῶν"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "410a16",
+    "gr": "οὐ δοκεῖ κοινὰ πάντων εἶναι στοιχεῖα"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 2,
+    "line": "410a21",
+    "gr": "οὐσίαν εἶναι καὶ μὴ ποσόν"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 2,
+    "line": "410a18",
+    "gr": "γινώσκει καὶ τῶν ἄλλων ἕκαστον"
+   },
+   {
+    "c": "being",
+    "term": "τὸ ὄν",
+    "group": 4,
+    "line": "410a13",
+    "gr": "πολλαχῶς λεγομένου τοῦ ὄντος"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who say the soul is made from all things",
+    "said": "the soul is made from all the elements",
+    "line": "410a21",
+    "gr": "τοῖς δὴ λέγουσιν ἐκ πάντων",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "'The categories that have been distinguished' may refer to a list drawn elsewhere, not to 402a24."
+ },
+ {
+  "from": "410a23",
+  "to": "410a26",
+  "starts": "ἄτοπον δὲ καὶ",
+  "does": "objects",
+  "also": [],
+  "question": "Can like perceive like, if like is not affected by like?",
+  "claim": "It is also absurd to say that like is unaffected by like, but that like perceives like and knows like by like, when they set down perceiving as being affected in some way and moved, and thinking and knowing likewise.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410a23",
+    "gr": "ἄτοπον δὲ καὶ τὸ φάναι μὲν ἀπαθὲς εἶναι τὸ ὅμοιον"
+   },
+   {
+    "line": "410a24",
+    "gr": "αἰσθάνεσθαι δὲ τὸ ὅμοιον τοῦ ὁμοίου"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "they themselves set down perceiving, thinking and knowing as being affected and moved",
+    "line": "410a25",
+    "gr": "τὸ δ’ αἰσθάνεσθαι πάσχειν τι καὶ κινεῖσθαι τιθέασιν"
+   }
+  ],
+  "follows": "What he rejects is holding these together. Which of them should be given up he does not say here.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 1,
+    "line": "410a24",
+    "gr": "τὸ ὅμοιον τοῦ ὁμοίου"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "410a25",
+    "gr": "πάσχειν τι καὶ κινεῖσθαι"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "410a25",
+    "gr": "τὸ δ’ αἰσθάνεσθαι πάσχειν τι"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 2,
+    "line": "410a26",
+    "gr": "τὸ νοεῖν τε καὶ γινώσκειν"
+   },
+   {
+    "c": "being unaffected",
+    "term": "ἀπαθές",
+    "group": 2,
+    "line": "410a23",
+    "gr": "ἀπαθὲς εἶναι τὸ ὅμοιον"
+   }
+  ],
+  "views": [
+   {
+    "who": "the supporters of like by like",
+    "said": "like is unaffected by like, yet like perceives and knows like; and perceiving is being affected and moved",
+    "line": "410a25",
+    "gr": "τὸ δ’ αἰσθάνεσθαι πάσχειν τι καὶ κινεῖσθαι τιθέασιν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "410a27",
+  "to": "410b2",
+  "starts": "πολλὰς δ’ ἀπορίας",
+  "does": "objects",
+  "also": [],
+  "question": "Are things known by bodily elements that are like them?",
+  "claim": "Saying with Empedocles that each thing is known by the bodily elements, and by the like, has many puzzles and difficulties. What is now said bears this out: whatever in animals' bodies is simply earth, such as bones, sinews and hair, seems to perceive nothing, and so not its like either, though it ought to.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410a30",
+    "gr": "ὅσα γάρ ἐστιν ἐν τοῖς τῶν ζῴων σώμασιν ἁπλῶς γῆς"
+   },
+   {
+    "line": "410b1",
+    "gr": "οὐθενὸς αἰσθάνεσθαι δοκεῖ, ὥστ’ οὐδὲ τῶν ὁμοίων"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the parts that are simply earth seem to perceive nothing, not even their like",
+    "line": "410b1",
+    "gr": "οὐθενὸς αἰσθάνεσθαι δοκεῖ, ὥστ’ οὐδὲ τῶν ὁμοίων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 1,
+    "line": "410a29",
+    "gr": "τῷ ὁμοίῳ"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "410b1",
+    "gr": "οὐθενὸς αἰσθάνεσθαι δοκεῖ"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "410a28",
+    "gr": "τοῖς σωματικοῖς στοιχείοις"
+   },
+   {
+    "c": "earth",
+    "term": "γῆ",
+    "group": 2,
+    "line": "410a30",
+    "gr": "ἁπλῶς γῆς"
+   },
+   {
+    "c": "bone and hair",
+    "term": "ὀστοῦν, θρίξ",
+    "group": 2,
+    "line": "410b1",
+    "gr": "ὀστᾶ νεῦρα τρίχες"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "each thing is known by the bodily elements, and by the like",
+    "line": "410a28",
+    "gr": "ὡς τοῖς σωματικοῖς στοιχείοις ἕκαστα γνωρίζεται",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "'What is now said' (410a29) may point forward to the bones and hair, as I take it, or back to the point just made about like and like. The sentence is also hard to construe.",
+  "other": "'What is now said' may be the argument of 410a23 to 410a26, with bones and hair as a further reason."
+ },
+ {
+  "from": "410b2",
+  "to": "410b7",
+  "starts": "ὁμοίων· καίτοι προσῆκεν",
+  "does": "objects",
+  "also": [],
+  "question": "How much would each element know, if like knows like?",
+  "claim": "Each of the principles will have more ignorance than understanding: it will know one thing and be ignorant of many, namely all the others. For Empedocles it even follows that god is the least wise, since god alone will not know one of the elements, strife, while mortal things will know all, each being made from all.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410b2",
+    "gr": "ἑκάστῃ τῶν ἀρχῶν ἄγνοια πλείων ἢ σύνεσις ὑπάρξει"
+   },
+   {
+    "line": "410b5",
+    "gr": "ἀφρονέστατον εἶναι τὸν θεόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "each principle knows one thing and is ignorant of all the others",
+    "line": "410b3",
+    "gr": "γνώσεται μὲν γὰρ ἓν ἑκάστη"
+   },
+   {
+    "why": "god alone will not know strife; mortal things know all",
+    "line": "410b5",
+    "gr": "μόνος γὰρ τῶν στοιχείων ἓν οὐ γνωριεῖ, τὸ νεῖκος"
+   }
+  ],
+  "follows": "That god has no strife in him is not stated; it is the unspoken reason why he will not know it.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 3,
+    "line": "410b3",
+    "gr": "γνώσεται μὲν γὰρ ἓν ἑκάστη"
+   },
+   {
+    "c": "knowledge",
+    "term": "σύνεσις, γνωρίζειν",
+    "group": 1,
+    "line": "410b2",
+    "gr": "ἄγνοια πλείων ἢ σύνεσις"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 2,
+    "line": "410b2",
+    "gr": "ἑκάστῃ τῶν ἀρχῶν"
+   },
+   {
+    "c": "god",
+    "term": "θεός",
+    "group": 2,
+    "line": "410b5",
+    "gr": "τὸν θεόν"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "410b5",
+    "gr": "τῶν στοιχείων ἓν οὐ γνωριεῖ"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "mortal things are made from all the elements, god from all but strife (as implied here)",
+    "line": "410b6",
+    "gr": "τὸ νεῖκος, τὰ δὲ θνητὰ πάντα",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "410b7",
+  "to": "410b10",
+  "starts": "πάντων γὰρ ἕκαστον",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Why does not everything have a soul, if soul comes from the elements?",
+  "claim": "In general, for what cause do not all the things that are have a soul, since everything is either an element or made from one, several or all of them? For then each must know some one thing, or some things, or all.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410b7",
+    "gr": "διὰ τίν’ αἰτίαν οὐχ ἅπαντα ψυχὴν ἔχει τὰ ὄντα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "everything is an element or made from elements",
+    "line": "410b8",
+    "gr": "πᾶν ἤτοι στοιχεῖον ἢ ἐκ στοιχείου"
+   },
+   {
+    "why": "so everything must know something",
+    "line": "410b9",
+    "gr": "ἀναγκαῖον γάρ ἐστιν ἕν τι γινώσκειν"
+   }
+  ],
+  "follows": "Not everything has a soul, so being made of elements is not what makes a thing have one.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "410b8",
+    "gr": "ψυχὴν ἔχει τὰ ὄντα"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "410b8",
+    "gr": "ἤτοι στοιχεῖον ἢ ἐκ στοιχείου"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 2,
+    "line": "410b9",
+    "gr": "ἀναγκαῖον γάρ ἐστιν ἕν τι γινώσκειν"
+   },
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 3,
+    "line": "410b7",
+    "gr": "διὰ τίν’ αἰτίαν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "410b10",
+  "to": "410b15",
+  "starts": "ἢ τινὰ ἢ",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "What makes the elements in the soul one?",
+  "claim": "One might also be puzzled what it is that makes the elements one. They are like matter, and what holds them together, whatever it is, is most sovereign. But it is impossible that anything should be stronger than soul and rule it, and still more impossible in the case of mind: it is reasonable that mind is by nature the oldest and sovereign, whereas they say that the elements are first among the things that are.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410b11",
+    "gr": "κυριώτατον δ’ ἐκεῖνο τὸ συνέχον"
+   },
+   {
+    "line": "410b12",
+    "gr": "τῆς δὲ ψυχῆς εἶναί τι κρεῖττον καὶ ἄρχον ἀδύνατον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the elements are like matter; what holds them together is most sovereign",
+    "line": "410b11",
+    "gr": "ὕλῃ γὰρ ἔοικε τά γε στοιχεῖα"
+   },
+   {
+    "why": "nothing can be stronger than soul and rule it",
+    "line": "410b13",
+    "gr": "κρεῖττον καὶ ἄρχον ἀδύνατον"
+   },
+   {
+    "why": "it is reasonable that mind is by nature oldest and sovereign",
+    "line": "410b14",
+    "gr": "εὔλογον γὰρ τοῦτον εἶναι προγενέστατον καὶ κύριον κατὰ φύσιν"
+   }
+  ],
+  "follows": "So the view would put something above the soul, or the soul itself must be what unifies and not be made of the elements.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "unity",
+    "term": "ἑνοποιοῦν, συνέχον",
+    "group": 1,
+    "line": "410b11",
+    "gr": "τὸ ἑνοποιοῦν αὐτά"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "410b11",
+    "gr": "ὕλῃ γὰρ ἔοικε τά γε στοιχεῖα"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "410b11",
+    "gr": "ὕλῃ γὰρ ἔοικε"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 2,
+    "line": "410b14",
+    "gr": "τοῦ νοῦ"
+   },
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "410b12",
+    "gr": "τῆς δὲ ψυχῆς εἶναί τι κρεῖττον"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who make the soul from the elements ('they say')",
+    "said": "the elements are first among the things that are",
+    "line": "410b15",
+    "gr": "τὰ δὲ στοιχεῖά φασι πρῶτα τῶν ὄντων εἶναι",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "He does not draw the conclusion, and it is not certain whether he rejects the elements' being first altogether or only sets it against the rank of mind.",
+  "other": ""
+ },
+ {
+  "from": "410b16",
+  "to": "410b27",
+  "starts": "πάντες δὲ καὶ",
+  "does": "objects",
+  "also": [],
+  "question": "Do the earlier accounts cover every soul?",
+  "claim": "All of them, both those who make the soul from the elements because it knows and perceives, and those who make it what is most able to move, do not speak of every soul. Not everything that perceives can cause movement, since some animals seem to stay in one place, though this seems the only movement the soul gives the animal. And those who make mind and the perceiving part from the elements do no better: plants seem to live without perception, and many animals to lack thought. Even granting this, and making mind and the perceiving part each a part of the soul, they would not speak generally about every soul or about any soul as a whole.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410b18",
+    "gr": "οὐ περὶ πάσης λέγουσι ψυχῆς"
+   },
+   {
+    "line": "410b26",
+    "gr": "οὐδ’ ἂν οὕτω λέγοιεν καθόλου περὶ πάσης ψυχῆς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "not everything that perceives can cause movement; some animals stay put",
+    "line": "410b19",
+    "gr": "φαίνεται γὰρ εἶναί τινα μόνιμα τῶν ζῴων"
+   },
+   {
+    "why": "plants live without perception",
+    "line": "410b22",
+    "gr": "φαίνεται γὰρ τά τε φυτὰ ζῆν οὐ μετέχοντα"
+   },
+   {
+    "why": "many animals do not have thought",
+    "line": "410b24",
+    "gr": "πολλὰ διάνοιαν οὐκ ἔχειν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "404b7-404b10",
+    "line": "410b16",
+    "gr": "πάντες δὲ καὶ οἱ διὰ τὸ γνωρίζειν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "kinds of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "410b18",
+    "gr": "οὐ περὶ πάσης λέγουσι ψυχῆς"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "410b23",
+    "gr": "τά τε φυτὰ ζῆν"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "410b23",
+    "gr": "οὐ μετέχοντα φορᾶς οὐδ’ αἰσθήσεως"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "μέρος τῆς ψυχῆς",
+    "group": 2,
+    "line": "410b25",
+    "gr": "μέρος τι τῆς ψυχῆς"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "κινητικός",
+    "group": 2,
+    "line": "410b20",
+    "gr": "ταύτην μόνην τῶν κινήσεων κινεῖν ἡ ψυχὴ τὸ ζῷον"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who make the soul from the elements",
+    "said": "the soul is from the elements because it knows and perceives the things that are",
+    "line": "410b16",
+    "gr": "οἱ διὰ τὸ γνωρίζειν καὶ αἰσθάνεσθαι τὰ ὄντα",
+    "taken": "rejected"
+   },
+   {
+    "who": "those who define it by movement",
+    "said": "the soul is what is most able to move",
+    "line": "410b17",
+    "gr": "οἱ τὸ κινητικώτατον",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "'Though it seems that this is the only movement the soul gives the animal' (410b20) reports what seems so, perhaps on the opponents' terms; it should not be taken as his firm view.",
+  "other": "What is granted at 410b24 ('these things too') is not spelled out."
+ },
+ {
+  "from": "410b27",
+  "to": "411a2",
+  "starts": "πάσης ψυχῆς οὐδὲ",
+  "does": "objects",
+  "also": [
+   "reports a view"
+  ],
+  "question": "Can soul come in with the breath, as the Orphic verses say?",
+  "claim": "The account in the so-called Orphic verses has the same fault. It says that the soul comes in from the whole when things breathe in, carried by the winds. But this cannot happen to plants, nor to some animals, since not all breathe. Those who held this did not notice it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "410b27",
+    "gr": "τοῦτο δὲ πέπονθε καὶ ὁ ἐν τοῖς Ὀρφικοῖς καλουμένοις"
+   },
+   {
+    "line": "410b30",
+    "gr": "οὐχ οἷόν τε δὲ τοῖς φυτοῖς τοῦτο συμβαίνειν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "plants and some animals do not breathe",
+    "line": "411a1",
+    "gr": "εἴπερ μὴ πάντα ἀναπνέουσιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "breath",
+    "term": "ἀναπνεῖν",
+    "group": 1,
+    "line": "410b29",
+    "gr": "ἀναπνεόντων"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ψυχή",
+    "group": 2,
+    "line": "410b30",
+    "gr": "τοῖς φυτοῖς τοῦτο συμβαίνειν"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "410b30",
+    "gr": "τοῖς φυτοῖς"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Ὀρφικὰ ἔπη",
+    "group": 1,
+    "line": "410b28",
+    "gr": "ἐν τοῖς Ὀρφικοῖς καλουμένοις ἔπεσι"
+   }
+  ],
+  "views": [
+   {
+    "who": "the so-called Orphic verses",
+    "said": "the soul comes in from the whole as things breathe, carried by the winds",
+    "line": "410b28",
+    "gr": "φησὶ γὰρ τὴν ψυχὴν ἐκ τοῦ ὅλου εἰσιέναι ἀναπνεόντων",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "411a2",
+  "to": "411a7",
+  "starts": "τοὺς οὕτως ὑπειληφότας",
+  "does": "argues",
+  "also": [
+   "objects"
+  ],
+  "question": "If the soul had to be made from elements, would it need them all?",
+  "claim": "If one must make the soul from the elements, there is no need to make it from all. One side of a contrariety is enough to judge both itself and its opposite: by the straight we know both the straight and the bent, since the rule judges both, but the bent judges neither itself nor the straight.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "411a3",
+    "gr": "οὐθὲν δεῖ ἐξ ἁπάντων"
+   },
+   {
+    "line": "411a3",
+    "gr": "ἱκανὸν γὰρ θάτερον μέρος τῆς ἐναντιώσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "one side of a contrariety is enough to judge itself and its opposite",
+    "line": "411a3",
+    "gr": "ἱκανὸν γὰρ θάτερον μέρος τῆς ἐναντιώσεως"
+   },
+   {
+    "why": "we know both the straight and the bent by the straight",
+    "line": "411a5",
+    "gr": "τῷ εὐθεῖ καὶ αὐτὸ καὶ τὸ καμπύλον γινώσκομεν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "contrary",
+    "term": "ἐναντίωσις",
+    "group": 1,
+    "line": "411a4",
+    "gr": "μέρος τῆς ἐναντιώσεως"
+   },
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 1,
+    "line": "411a4",
+    "gr": "ἑαυτό τε κρίνειν καὶ τὸ ἀντικείμενον"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "411a2",
+    "gr": "τὴν ψυχὴν ἐκ τῶν στοιχείων ποιεῖν"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 2,
+    "line": "411a5",
+    "gr": "αὐτὸ καὶ τὸ καμπύλον γινώσκομεν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The conclusion stands under an 'if' he does not accept, but the reason, that one contrary judges both, is given as his own.",
+  "other": "'One side is enough' might mean either side, but the example lets only the straight do it."
+ },
+ {
+  "from": "411a7",
+  "to": "411a16",
+  "starts": "οὔτε τοῦ εὐθέος",
+  "does": "objects",
+  "also": [
+   "reports a view",
+   "raises a question"
+  ],
+  "question": "Is soul mixed in the whole universe?",
+  "claim": "Some say that soul is mixed in the whole, which is perhaps why Thales thought everything full of gods. This has puzzles. Why does the soul when in air or fire not make an animal, but does so in the mixed bodies, although it is thought to be better in the former? One might also ask why the soul in air is better and more deathless than the one in animals. Either way the result is absurd: to call fire or air an animal is among the more unreasonable things, and not to call them animals when soul is in them is absurd.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "411a9",
+    "gr": "τοῦτο δ’ ἔχει τινὰς ἀπορίας"
+   },
+   {
+    "line": "411a13",
+    "gr": "συμβαίνει δ’ ἀμφοτέρως ἄτοπον καὶ παράλογον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "calling fire or air an animal is very unreasonable",
+    "line": "411a14",
+    "gr": "τὸ λέγειν ζῷον τὸ πῦρ ἢ τὸν ἀέρα"
+   },
+   {
+    "why": "not calling them animals when soul is in them is absurd",
+    "line": "411a15",
+    "gr": "τὸ μὴ λέγειν ζῷα ψυχῆς ἐνούσης ἄτοπον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "411a7",
+    "gr": "ἐν τῷ ὅλῳ δή τινες αὐτὴν μεμῖχθαί"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 1,
+    "line": "411a10",
+    "gr": "οὐ ποιεῖ ζῷον"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 3,
+    "line": "411a10",
+    "gr": "ἀέρι ἢ τῷ πυρὶ"
+   },
+   {
+    "c": "god",
+    "term": "θεός",
+    "group": 2,
+    "line": "411a8",
+    "gr": "πάντα πλήρη θεῶν εἶναι"
+   },
+   {
+    "c": "mixture",
+    "term": "μίξις",
+    "group": 2,
+    "line": "411a10",
+    "gr": "ἐν δὲ τοῖς μικτοῖς"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "soul is mixed in the whole",
+    "line": "411a7",
+    "gr": "ἐν τῷ ὅλῳ δή τινες αὐτὴν μεμῖχθαί φασιν",
+    "taken": "rejected"
+   },
+   {
+    "who": "Thales",
+    "said": "everything is full of gods",
+    "line": "411a8",
+    "gr": "Θαλῆς ᾠήθη πάντα πλήρη θεῶν εἶναι",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "That Thales' saying comes from this view is only a guess of Aristotle's ('perhaps'). That the soul in air is better is what is thought by those who hold the view, not what he asserts."
+ },
+ {
+  "from": "411a16",
+  "to": "411a23",
+  "starts": "μὴ λέγειν ζῷα",
+  "does": "objects",
+  "also": [
+   "reports a view"
+  ],
+  "question": "Is the soul of the same kind as its parts, as air is?",
+  "claim": "They seem to have supposed that soul is in these because the whole is of the same kind as its parts. So they must say that the soul too is the same in kind as its parts, if animals come to have soul by taking in something of what surrounds them. But if the air when divided is of one kind, while the soul has unlike parts, some of it will be there and some will not. So the soul must either have like parts or not be present in just any part of the whole.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "411a18",
+    "gr": "ἀναγκαῖον αὐτοῖς λέγειν καὶ τὴν ψυχὴν ὁμοειδῆ τοῖς μορίοις εἶναι"
+   },
+   {
+    "line": "411a22",
+    "gr": "ἀναγκαῖον οὖν αὐτὴν ἢ ὁμοιομερῆ εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "on their view animals get soul by taking in some of what surrounds them",
+    "line": "411a19",
+    "gr": "εἰ τῷ ἀπολαμβάνεσθαί τι τοῦ περιέχοντος"
+   },
+   {
+    "why": "if air is of one kind and soul is not, part of soul will be there and part not",
+    "line": "411a21",
+    "gr": "τὸ μέν τι αὐτῆς ὑπάρξει δῆλον ὅτι, τὸ δ’ οὐχ ὑπάρξει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "411a21",
+    "gr": "ἡ δὲ ψυχὴ ἀνομοιομερής"
+   },
+   {
+    "c": "sameness of kind in whole and part",
+    "term": "ὁμοειδής, ὁμοιομερής",
+    "group": 1,
+    "line": "411a17",
+    "gr": "τὸ ὅλον τοῖς μορίοις ὁμοειδές"
+   },
+   {
+    "c": "air",
+    "term": "ἀήρ",
+    "group": 2,
+    "line": "411a20",
+    "gr": "ὁ μὲν ἀὴρ διασπώμενος ὁμοειδής"
+   },
+   {
+    "c": "breath",
+    "term": "ἀπολαμβάνεσθαι τοῦ περιέχοντος",
+    "group": 3,
+    "line": "411a19",
+    "gr": "τῷ ἀπολαμβάνεσθαί τι τοῦ περιέχοντος"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who put soul in the whole",
+    "said": "soul is in air and fire because the whole is of the same kind as its parts",
+    "line": "411a17",
+    "gr": "ὅτι τὸ ὅλον τοῖς μορίοις ὁμοειδές",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "Which whole and which parts are meant at 411a17 to 411a19, those of the elements or those of the soul, is not clear, and he does not say which horn of the last choice is true.",
+  "other": "The last words can mean 'not present in every part of the whole' or 'not present in any part at all'. The argument supports the first."
+ },
+ {
+  "from": "411a24",
+  "to": "411a26",
+  "starts": "φανερὸν οὖν ἐκ",
+  "does": "sums up",
+  "also": [],
+  "question": "Does the soul know because it is made of the elements, and is it moved?",
+  "claim": "It is evident from what was said that knowing does not belong to the soul because it is made of the elements, and that it is not well or truly said that it is moved.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "411a24",
+    "gr": "οὔτε τὸ γινώσκειν ὑπάρχει τῇ ψυχῇ"
+   },
+   {
+    "line": "411a25",
+    "gr": "οὔτε τὸ κινεῖσθαι αὐτὴν καλῶς οὐδ’ ἀληθῶς λέγεται"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "405b31-411a23",
+    "line": "411a24",
+    "gr": "ἐκ τῶν εἰρημένων"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 1,
+    "line": "411a24",
+    "gr": "τὸ γινώσκειν ὑπάρχει τῇ ψυχῇ"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "411a25",
+    "gr": "διὰ τὸ ἐκ τῶν στοιχείων εἶναι"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινεῖσθαι",
+    "group": 1,
+    "line": "411a26",
+    "gr": "κινεῖσθαι αὐτὴν"
+   },
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "411a25",
+    "gr": "τῇ ψυχῇ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "411a26",
+  "to": "411b5",
+  "starts": "κινεῖσθαι αὐτὴν καλῶς",
+  "does": "raises a question",
+  "also": [],
+  "question": "Does each activity belong to the whole soul, or different ones to different parts?",
+  "claim": "Knowing, perceiving and believing belong to the soul, and so do appetite, wishing and desires generally; movement in place comes about in animals by the soul, and so do growth, prime and decay. Does each of these belong to the whole soul, so that with all of it we think, perceive, move and do or undergo each of the others, or different ones to different parts? And is living in one of these, in several, in all, or has it some other cause?",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "411a30",
+    "gr": "πότερον ὅλῃ τῇ ψυχῇ τούτων ἕκαστον ὑπάρχει"
+   },
+   {
+    "line": "411b3",
+    "gr": "ἢ μορίοις ἑτέροις ἕτερα"
+   },
+   {
+    "line": "411b3",
+    "gr": "τὸ ζῆν δὴ πότερον ἔν τινι τούτων ἐστὶν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "411b3",
+    "gr": "μορίοις ἑτέροις ἕτερα"
+   },
+   {
+    "c": "life",
+    "term": "ζῆν",
+    "group": 1,
+    "line": "411b3",
+    "gr": "τὸ ζῆν"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 2,
+    "line": "411a28",
+    "gr": "ὅλως αἱ ὀρέξεις"
+   },
+   {
+    "c": "growth",
+    "term": "αὔξη",
+    "group": 2,
+    "line": "411a30",
+    "gr": "αὔξη τε καὶ ἀκμὴ καὶ φθίσις"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "ἡ κατὰ τόπον κίνησις",
+    "group": 2,
+    "line": "411a29",
+    "gr": "ἡ κατὰ τόπον κίνησις τοῖς ζῴοις ὑπὸ τῆς ψυχῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'One of these' at 411b4 can be the activities just listed or the parts of the soul. Smith decides for the parts. In 'we are moved' (κινούμεθα, 411b2) the form can also mean 'we move'."
+ },
+ {
+  "from": "411b5",
+  "to": "411b14",
+  "starts": "αἴτιον; λέγουσι δή",
+  "does": "objects",
+  "also": [
+   "reports a view",
+   "raises a question"
+  ],
+  "question": "If the soul is divided, what holds it together?",
+  "claim": "Some say that the soul has parts, and that we think with one and have appetite with another. What then holds the soul together, if it is by nature divided? Not the body; rather the soul seems to hold the body together, since when it has gone out the body scatters and rots. If something else makes it one, that would most of all be soul. Then one must ask again whether that is one or has many parts. If one, why is the soul not one straight away? If divided, the argument will ask what holds that together, and so on without end.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "411b6",
+    "gr": "τί οὖν δή ποτε συνέχει τὴν ψυχήν"
+   },
+   {
+    "line": "411b10",
+    "gr": "ἐκεῖνο μάλιστ’ ἂν εἴη ψυχή"
+   },
+   {
+    "line": "411b11",
+    "gr": "διὰ τί οὐκ εὐθέως καὶ ἡ ψυχὴ ἕν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "not the body: the soul seems rather to hold the body together",
+    "line": "411b7",
+    "gr": "δοκεῖ γὰρ τοὐναντίον μᾶλλον ἡ ψυχὴ τὸ σῶμα συνέχειν"
+   },
+   {
+    "why": "anything else that made it one would itself be soul",
+    "line": "411b9",
+    "gr": "εἰ οὖν ἕτερόν τι μίαν αὐτὴν ποιεῖ"
+   },
+   {
+    "why": "if that has parts, the question goes on without end",
+    "line": "411b13",
+    "gr": "οὕτω δὴ πρόεισιν ἐπὶ τὸ ἄπειρον"
+   }
+  ],
+  "follows": "It is better to say at once that the soul is one, or that it needs nothing else to hold it together.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μεριστός",
+    "group": 1,
+    "line": "411b5",
+    "gr": "λέγουσι δή τινες μεριστὴν αὐτήν"
+   },
+   {
+    "c": "unity",
+    "term": "συνέχειν, ἕν",
+    "group": 1,
+    "line": "411b9",
+    "gr": "εἰ οὖν ἕτερόν τι μίαν αὐτὴν ποιεῖ"
+   },
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "411b8",
+    "gr": "ἡ ψυχὴ τὸ σῶμα συνέχειν"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 3,
+    "line": "411b6",
+    "gr": "νοεῖν ἄλλῳ δὲ ἐπιθυμεῖν"
+   },
+   {
+    "c": "death",
+    "term": "ἐξελθούσης",
+    "group": 3,
+    "line": "411b8",
+    "gr": "ἐξελθούσης γοῦν διαπνεῖται καὶ σήπεται"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "the soul has parts: we think with one and have appetite with another",
+    "line": "411b5",
+    "gr": "λέγουσι δή τινες μεριστὴν αὐτήν, καὶ ἄλλῳ μὲν νοεῖν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "He draws no conclusion. The argument presses against a soul that is divided by nature, but he does not say outright that the view is false.",
+  "other": ""
+ },
+ {
+  "from": "411b14",
+  "to": "411b18",
+  "starts": "ἄπειρον. ἀπορήσειε δ’",
+  "does": "raises a question",
+  "also": [
+   "objects"
+  ],
+  "question": "What power does each part of the soul have in the body?",
+  "claim": "One might also be puzzled about the soul's parts: what power does each have in the body? If the whole soul holds the whole body together, it is fitting that each part should hold together some part of the body. But this seems impossible: it is hard even to make up what sort of part mind will hold together, or how.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "411b15",
+    "gr": "τίν’ ἔχει δύναμιν ἕκαστον ἐν τῷ σώματι"
+   },
+   {
+    "line": "411b17",
+    "gr": "τοῦτο δ’ ἔοικεν ἀδυνάτῳ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "if the whole holds the whole body, each part should hold a part",
+    "line": "411b16",
+    "gr": "προσήκει καὶ τῶν μορίων ἕκαστον συνέχειν τι τοῦ σώματος"
+   },
+   {
+    "why": "one cannot even make up what part mind would hold together",
+    "line": "411b18",
+    "gr": "ποῖον γὰρ μόριον ἢ πῶς ὁ νοῦς συνέξει"
+   }
+  ],
+  "follows": "This counts against taking the soul to be made of separate parts, each with its own piece of body.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "411b14",
+    "gr": "περὶ τῶν μορίων αὐτῆς"
+   },
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "411b15",
+    "gr": "ἡ ὅλη ψυχὴ πᾶν τὸ σῶμα συνέχει"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 2,
+    "line": "411b18",
+    "gr": "ποῖον γὰρ μόριον ἢ πῶς ὁ νοῦς συνέξει"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 3,
+    "line": "411b15",
+    "gr": "τίν’ ἔχει δύναμιν ἕκαστον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "411b19",
+  "to": "411b27",
+  "starts": "φαίνεται δὲ καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Are the parts of the soul separate from one another?",
+  "claim": "Plants, and among animals some insects, are seen to live when divided, as having the same soul in kind if not in number, since each piece has perception and moves in place for some time. That they do not last is not strange, as they lack organs to preserve their nature. None the less, in each of the pieces all the parts of the soul are present, and they are of the same kind as one another and as the whole: as one another, since they are not separable; as the whole soul, since it is not divisible.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "411b24",
+    "gr": "ἐν ἑκατέρῳ τῶν μορίων ἅπαντ’ ἐνυπάρχει τὰ μόρια τῆς ψυχῆς"
+   },
+   {
+    "line": "411b26",
+    "gr": "ἀλλήλοις μὲν ὡς οὐ χωριστὰ ὄντα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "divided plants and some insects live on",
+    "line": "411b19",
+    "gr": "φαίνεται δὲ καὶ τὰ φυτὰ διαιρούμενα ζῆν"
+   },
+   {
+    "why": "each piece perceives and moves for some time",
+    "line": "411b21",
+    "gr": "ἑκάτερον γὰρ τῶν μορίων αἴσθησιν ἔχει"
+   },
+   {
+    "why": "they fail to last only for want of organs",
+    "line": "411b23",
+    "gr": "ὄργανα γὰρ οὐκ ἔχουσιν ὥστε σώζειν τὴν φύσιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "411b25",
+    "gr": "τὰ μόρια τῆς ψυχῆς"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 1,
+    "line": "411b26",
+    "gr": "ὡς οὐ χωριστὰ ὄντα"
+   },
+   {
+    "c": "unity",
+    "term": "οὐ διαιρετός",
+    "group": 1,
+    "line": "411b27",
+    "gr": "ὡς οὐ διαιρετῇ οὔσῃ"
+   },
+   {
+    "c": "division of a living thing",
+    "term": "διαιρεῖσθαι",
+    "group": 1,
+    "line": "411b19",
+    "gr": "τὰ φυτὰ διαιρούμενα ζῆν"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "411b21",
+    "gr": "ἑκάτερον γὰρ τῶν μορίων αἴσθησιν ἔχει"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The last clauses are very short. What is of one kind with what, and what sort of 'not divisible' is meant when the animal has just been divided, is left open.",
+  "other": "Smith has 'although the whole soul is divisible'; the Greek printed here says 'as not being divisible'. What is 'of the same kind' may be the soul parts in a piece, or the sets of parts in the two pieces. Only animals can be meant by 'each piece has perception', since 410b23 says that plants do not."
+ },
+ {
+  "from": "411b27",
+  "to": "411b30",
+  "starts": "τῇ δ’ ὅλῃ",
+  "does": "argues",
+  "also": [],
+  "question": "Is the principle in plants a soul?",
+  "claim": "The principle in plants too seems to be a kind of soul. It is the only one that both animals and plants share. It is separate from the perceiving principle, but nothing has perception without it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "411b27",
+    "gr": "ἔοικε δὲ καὶ ἡ ἐν τοῖς φυτοῖς ἀρχὴ ψυχή τις"
+   },
+   {
+    "line": "411b29",
+    "gr": "αὕτη μὲν χωρίζεται τῆς αἰσθητικῆς ἀρχῆς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "it is the only one shared by animals and plants",
+    "line": "411b28",
+    "gr": "μόνης γὰρ ταύτης κοινωνεῖ καὶ ζῷα καὶ φυτά"
+   }
+  ],
+  "follows": "He does not name it here as the nutritive soul or say what it does.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 1,
+    "line": "411b28",
+    "gr": "τοῖς φυτοῖς ἀρχὴ"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ψυχή τις",
+    "group": 1,
+    "line": "411b28",
+    "gr": "ψυχή τις εἶναι"
+   },
+   {
+    "c": "separability",
+    "term": "χωρίζεσθαι",
+    "group": 1,
+    "line": "411b29",
+    "gr": "αὕτη μὲν χωρίζεται"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "411b30",
+    "gr": "αἴσθησιν δ’ οὐθὲν ἄνευ ταύτης ἔχει"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 2,
+    "line": "411b28",
+    "gr": "ἀρχὴ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The claim is introduced with 'seems' (ἔοικε), though he supports it with a reason of his own.",
+  "other": ""
+ }
+]

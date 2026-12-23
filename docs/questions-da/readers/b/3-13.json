@@ -1,0 +1,374 @@
+[
+ {
+  "from": "435a11",
+  "to": "435a20",
+  "starts": "Ὅτι δ’ οὐχ οἷόν",
+  "does": "argues",
+  "also": [],
+  "question": "Can the body of an animal be simple, for example of fire or air?",
+  "claim": "The body of an animal cannot be simple, such as fiery or airy. Without touch it can have no other sense; the elements other than earth could become sense organs, but all these cause perception by perceiving through something else, while touch is by touching the things themselves. So no body of an animal would be of such elements.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "435a11",
+    "gr": "οὐχ οἷόν τε ἁπλοῦν εἶναι τὸ τοῦ ζῴου σῶμα"
+   },
+   {
+    "line": "435a19",
+    "gr": "ὥστε τῶν μὲν τοιούτων στοιχείων οὐθὲν ἂν εἴη σῶμα τοῦ ζῴου"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Without touch it can have no other sense.",
+    "line": "435a12",
+    "gr": "ἄνευ μὲν γὰρ ἁφῆς οὐδεμίαν ἐνδέχεται ἄλλην αἴσθησιν ἔχειν"
+   },
+   {
+    "why": "Every body with soul is able to touch.",
+    "line": "435a13",
+    "gr": "τὸ γὰρ σῶμα ἁπτικὸν τὸ ἔμψυχον πᾶν"
+   },
+   {
+    "why": "The other elements give perception only through something else, while touch touches the things themselves.",
+    "line": "435a15",
+    "gr": "πάντα δὲ τῷ δι’ ἑτέρου αἰσθάνεσθαι ποιεῖ τὴν αἴσθησιν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "434b11-434b14",
+    "line": "435a14",
+    "gr": "ὥσπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "435a11",
+    "gr": "τὸ τοῦ ζῴου σῶμα"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "435a17",
+    "gr": "ἡ δ’ ἁφὴ τῷ αὐτῶν ἅπτεσθαί ἐστιν"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "435a20",
+    "gr": "τοιούτων στοιχείων"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "435a15",
+    "gr": "ἔξω γῆς αἰσθητήρια μὲν ἂν γένοιτο"
+   },
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 2,
+    "line": "435a16",
+    "gr": "διὰ τῶν μεταξύ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "That touch alone perceives through itself is put with \"is thought to\" or \"seems\" (δοκεῖ, 435a19). \"Every body with soul is able to touch\" is wider than what he gave before, which was about animals, and wider than what he says of plants below.",
+  "other": ""
+ },
+ {
+  "from": "435a20",
+  "to": "435b3",
+  "starts": "οὐδὲ δὴ γήϊνον",
+  "does": "argues",
+  "also": [],
+  "question": "Can the body of an animal, or the organ of touch, be of earth?",
+  "claim": "It cannot be of earth either. Touch is like a mean of all things that can be touched, and its organ receives not only the differences of earth but also hot and cold and all the others. We do not perceive with bones and hair because they are of earth, and plants have no perception for the same reason. This organ is neither of earth nor of any other of the elements.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "435a20",
+    "gr": "οὐδὲ δὴ γήϊνον"
+   },
+   {
+    "line": "435b2",
+    "gr": "τοῦτο δὲ τὸ αἰσθητήριον οὐκ ἔστιν οὔτε γῆς οὔτε ἄλλου"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Touch is like a mean of all that can be touched, and its organ receives hot, cold and the rest as well as the differences of earth.",
+    "line": "435a21",
+    "gr": "πάντων γὰρ ἡ ἁφὴ τῶν ἁπτῶν ἐστὶν ὥσπερ μεσότης"
+   },
+   {
+    "why": "Bones, hair and such parts do not perceive, because they are of earth.",
+    "line": "435a24",
+    "gr": "τοῖς ὀστοῖς καὶ ταῖς θριξὶ καὶ τοῖς τοιούτοις μορίοις οὐκ αἰσθανόμεθα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "435a21",
+    "gr": "ἡ ἁφὴ τῶν ἁπτῶν"
+   },
+   {
+    "c": "mean (sense as a)",
+    "term": "μεσότης",
+    "group": 1,
+    "line": "435a21",
+    "gr": "ἐστὶν ὥσπερ μεσότης"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "435a22",
+    "gr": "δεκτικὸν τὸ αἰσθητήριον"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "435b3",
+    "gr": "ἄλλου τῶν στοιχείων οὐδενός"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "435b1",
+    "gr": "τὰ φυτὰ διὰ τοῦτο οὐδεμίαν ἔχει αἴσθησιν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Of earth\" is said flatly of bones, hair and plants; Smith writes \"solely of earth\" of the animal's body, which the Greek leaves out."
+ },
+ {
+  "from": "435b4",
+  "to": "435b7",
+  "starts": "φανερὸν τοίνυν ὅτι ἀνάγκη",
+  "does": "argues",
+  "also": [],
+  "question": "What happens to an animal that loses touch?",
+  "claim": "Animals must die when deprived of this one sense, for nothing that is not an animal can have it, and an animal need have no other.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "435b4",
+    "gr": "ἀνάγκη μόνης ταύτης στερισκόμενα τῆς αἰσθήσεως τὰ ζῷα ἀποθνήσκειν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What is not an animal cannot have touch.",
+    "line": "435b5",
+    "gr": "οὔτε γὰρ ταύτην ἔχειν οἷόν τε μὴ ζῷον ὄν"
+   },
+   {
+    "why": "An animal need have no other sense but this.",
+    "line": "435b6",
+    "gr": "οὔτε ζῷον ὂν ἄλλην ἔχειν ἀνάγκη πλὴν ταύτην"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "435b4",
+    "gr": "μόνης ταύτης στερισκόμενα τῆς αἰσθήσεως"
+   },
+   {
+    "c": "death",
+    "term": "ἀποθνήσκειν",
+    "group": 1,
+    "line": "435b5",
+    "gr": "τὰ ζῷα ἀποθνήσκειν"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "435b6",
+    "gr": "μὴ ζῷον ὄν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "He counted taste too as necessary at 434b22-23, as a kind of touch; here touch alone is named.",
+  "other": ""
+ },
+ {
+  "from": "435b7",
+  "to": "435b19",
+  "starts": "καὶ διὰ τοῦτο τὰ",
+  "does": "argues",
+  "also": [],
+  "question": "Why does excess in what is touched destroy the animal, while excess in the other objects destroys only the organ?",
+  "claim": "The other objects of perception, such as color, sound and smell, do not by their excess destroy the animal but only the organs, unless incidentally, as when a push or blow comes with the sound or other things are set moving that destroy by touch. Flavor destroys in so far as it also happens to be a thing of touch. Excess in things touched, such as hot, cold and hard, kills the animal.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "435b7",
+    "gr": "τὰ μὲν ἄλλα αἰσθητὰ ταῖς ὑπερβολαῖς οὐ διαφθείρει τὸ ζῷον"
+   },
+   {
+    "line": "435b17",
+    "gr": "διὸ ἡ τῶν ἁπτῶν ὑπερβολὴ οὐ μόνον τὸ αἰσθητήριον φθείρει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Excess in any object of perception destroys its organ, so what is touched destroys touch, and by touch the animal is marked off.",
+    "line": "435b15",
+    "gr": "παντὸς μὲν γὰρ ὑπερβολὴ αἰσθητοῦ ἀναιρεῖ τὸ αἰσθητήριον"
+   },
+   {
+    "why": "Without touch there can be no animal.",
+    "line": "435b17",
+    "gr": "ἄνευ γὰρ ἁφῆς δέδεικται ὅτι ἀδύνατον εἶναι ζῷον"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "434b10-434b24",
+    "line": "435b17",
+    "gr": "ἄνευ γὰρ ἁφῆς δέδεικται ὅτι ἀδύνατον εἶναι ζῷον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "excess in the object",
+    "term": "ὑπερβολή",
+    "group": 1,
+    "line": "435b13",
+    "gr": "ἡ δὲ τῶν ἁπτῶν ὑπερβολή"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "435b16",
+    "gr": "ὥστε καὶ τὸ ἁπτὸν τὴν ἁφήν"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "435b15",
+    "gr": "ἀναιρεῖ τὸ αἰσθητήριον"
+   },
+   {
+    "c": "death",
+    "term": "ἀναιρεῖν",
+    "group": 2,
+    "line": "435b14",
+    "gr": "ἀναιρεῖ τὸ ζῷον"
+   },
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 2,
+    "line": "435b12",
+    "gr": "ὁ χυμὸς δὲ ᾗ ἅμα συμβαίνει ἁπτικὸν εἶναι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "435b19",
+  "to": "435b25",
+  "starts": "τὰς δ’ ἄλλας αἰσθήσεις",
+  "does": "argues",
+  "also": [],
+  "question": "What does an animal have the senses other than touch for?",
+  "claim": "The animal has the other senses, as was said, not for being but for being well: sight to see, since it lives in air and water, or generally in what is transparent; taste because of the pleasant and painful, so that it may perceive this in food and have appetite and move; hearing so that something may be signified to it, and, in words the edition brackets, a tongue so that it may signify something to another.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "435b20",
+    "gr": "οὐ τοῦ εἶναι ἕνεκα ἀλλὰ τοῦ εὖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It lives in air and water, in what is transparent.",
+    "line": "435b21",
+    "gr": "ἐπεὶ ἐν ἀέρι καὶ ὕδατι"
+   },
+   {
+    "why": "Through taste it perceives the pleasant and painful in food, and so has appetite and moves.",
+    "line": "435b23",
+    "gr": "ἵνα αἰσθάνηται τὸ ἐν τροφῇ καὶ ἐπιθυμῇ"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "434b24-434b25",
+    "line": "435b20",
+    "gr": "ὥσπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "end (what a thing is for)",
+    "term": "ἕνεκα",
+    "group": 1,
+    "line": "435b20",
+    "gr": "οὐ τοῦ εἶναι ἕνεκα ἀλλὰ τοῦ εὖ"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 2,
+    "line": "435b21",
+    "gr": "οἷον ὄψιν"
+   },
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 2,
+    "line": "435b22",
+    "gr": "γεῦσιν δὲ διὰ τὸ ἡδὺ καὶ λυπηρόν"
+   },
+   {
+    "c": "hearing",
+    "term": "ἀκοή",
+    "group": 2,
+    "line": "435b24",
+    "gr": "ἀκοὴν δὲ ὅπως σημαίνηταί τι αὐτῷ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "Taste is listed here among the senses for being well, while at 434b22-23 it was counted with touch as necessary.",
+  "other": ""
+ }
+]

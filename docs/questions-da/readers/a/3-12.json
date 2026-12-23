@@ -1,0 +1,584 @@
+[
+ {
+  "from": "434a22",
+  "to": "434a26",
+  "starts": "Τὴν μὲν οὖν",
+  "does": "argues",
+  "also": [],
+  "question": "Which living things must have the nutritive soul?",
+  "claim": "Everything that lives and has soul must have the nutritive soul, from its coming to be until its passing away.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434a22",
+    "gr": "Τὴν μὲν οὖν θρεπτικὴν ψυχὴν ἀνάγκη πᾶν ἔχειν"
+   },
+   {
+    "line": "434a25",
+    "gr": "ἀνάγκη ἄρα ἐνεῖναι τὴν θρεπτικὴν δύναμιν ἐν πᾶσι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What has come to be must have growth, a prime and a decline.",
+    "line": "434a24",
+    "gr": "ἀνάγκη γὰρ τὸ γενόμενον αὔξησιν ἔχειν καὶ ἀκμὴν"
+   },
+   {
+    "why": "These are impossible without food.",
+    "line": "434a25",
+    "gr": "ταῦτα δ’ ἄνευ τροφῆς ἀδύνατον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "nutrition",
+    "term": "θρεπτικὴ ψυχή",
+    "group": 1,
+    "line": "434a22",
+    "gr": "θρεπτικὴν ψυχὴν ἀνάγκη πᾶν ἔχειν"
+   },
+   {
+    "c": "growth",
+    "term": "αὔξησις, φθίσις",
+    "group": 2,
+    "line": "434a24",
+    "gr": "αὔξησιν ἔχειν καὶ ἀκμὴν καὶ φθίσιν"
+   },
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 2,
+    "line": "434a25",
+    "gr": "ἄνευ τροφῆς ἀδύνατον"
+   },
+   {
+    "c": "life",
+    "term": "ζῆν",
+    "group": 1,
+    "line": "434a22",
+    "gr": "ὅτι περ ἂν ζῇ καὶ ψυχὴν ἔχῃ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The claim opens with everything that lives; the reason and the conclusion speak of what has come to be, and grows and declines."
+ },
+ {
+  "from": "434a27",
+  "to": "434a30",
+  "starts": "αἴσθησιν δ’ οὐκ",
+  "does": "argues",
+  "also": [],
+  "question": "Must all living things have perception?",
+  "claim": "Perception need not be in all living things. Those whose body is simple cannot have it, nor those that cannot take in the forms without the matter.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434a27",
+    "gr": "αἴσθησιν δ’ οὐκ ἀναγκαῖον ἐν ἅπασι τοῖς ζῶσιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What has a simple body cannot have it.",
+    "line": "434a27",
+    "gr": "οὔτε γὰρ ὅσων τὸ σῶμα ἁπλοῦν ἐνδέχεται αὐτὴν ἔχειν"
+   },
+   {
+    "why": "Nor can what does not take in the forms without the matter.",
+    "line": "434a29",
+    "gr": "οὔτε ὅσα μὴ δεκτικὰ τῶν εἰδῶν ἄνευ τῆς ὕλης"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "434a27",
+    "gr": "αἴσθησιν δ’ οὐκ ἀναγκαῖον"
+   },
+   {
+    "c": "living thing",
+    "term": "ζῶν",
+    "group": 1,
+    "line": "434a27",
+    "gr": "ἐν ἅπασι τοῖς ζῶσιν"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 2,
+    "line": "434a29",
+    "gr": "δεκτικὰ τῶν εἰδῶν ἄνευ τῆς ὕλης"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα ἁπλοῦν",
+    "group": 2,
+    "line": "434a28",
+    "gr": "τὸ σῶμα ἁπλοῦν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"It\" (αὐτήν) is perception by the grammar. Smith says touch. The bracketed words, that no animal can be without it, are printed again at 434a30a. He names no example here, not even plants."
+ },
+ {
+  "from": "434a30",
+  "to": "434b8",
+  "starts": "τὸ δὲ ζῷον",
+  "does": "argues",
+  "also": [],
+  "question": "Must an animal have perception, and why?",
+  "claim": "An animal must have perception if nature does nothing in vain. A body that can walk about but has no perception would perish and not reach its end, which is nature's work. A body that is not stationary and has come to be cannot have soul and a judging mind without perception, nor can one that has not come to be. So no body that is not stationary has soul without perception.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434a30",
+    "gr": "τὸ δὲ ζῷον ἀναγκαῖον αἴσθησιν ἔχειν"
+   },
+   {
+    "line": "434b7",
+    "gr": "οὐθὲν ἄρα ἔχει ψυχὴν σῶμα μὴ μόνιμον <ὂν> ἄνευ αἰσθήσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Everything by nature is for the sake of something, or goes along with what is.",
+    "line": "434a31",
+    "gr": "ἕνεκά του γὰρ πάντα ὑπάρχει τὰ φύσει"
+   },
+   {
+    "why": "Without perception it would perish; for how would it be fed?",
+    "line": "434a33",
+    "gr": "φθείροιτο ἂν καὶ εἰς τέλος οὐκ ἂν ἔλθοι"
+   },
+   {
+    "why": "Stationary things have their food where they grow.",
+    "line": "434b2",
+    "gr": "τοῖς μὲν γὰρ μονίμοις ὑπάρχει τοῦτο ὅθεν πεφύκασιν"
+   },
+   {
+    "why": "Lacking perception would be better for neither the soul nor the body: the one will not think more, the other will not be better for it.",
+    "line": "434b6",
+    "gr": "ἡ μὲν γὰρ οὐ μᾶλλον νοήσει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "434a30",
+    "gr": "τὸ δὲ ζῷον ἀναγκαῖον αἴσθησιν ἔχειν"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "ἕνεκά του, τέλος",
+    "group": 4,
+    "line": "434a31",
+    "gr": "εἰ μηθὲν μάτην ποιεῖ ἡ φύσις"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 1,
+    "line": "434a30",
+    "gr": "τὸ δὲ ζῷον"
+   },
+   {
+    "c": "food",
+    "term": "τρέφεσθαι",
+    "group": 2,
+    "line": "434b1",
+    "gr": "πῶς γὰρ θρέψεται"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς κριτικός",
+    "group": 2,
+    "line": "434b3",
+    "gr": "ψυχὴν καὶ νοῦν κριτικόν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The opening claim is about every animal, but the proof is about bodies that move about, and stationary animals (432b20) are not covered by it. The side remark on a body that has not come to be is put briefly, and its reading is disputed.",
+  "other": "\"Why will it not have it?\" (434b5): the printed Greek asks why such a body should lack perception. What such ungenerated bodies might be he does not say."
+ },
+ {
+  "from": "434b9",
+  "to": "434b18",
+  "starts": "ἀλλὰ μὴν εἴγε",
+  "does": "argues",
+  "also": [],
+  "question": "Can the body of an animal be simple, and which sense must it have?",
+  "claim": "If a body has perception it must be simple or mixed, and it cannot be simple, since then it would not have touch, and it must have touch. An animal is a body with soul, and every body can be touched, so the animal's body must be able to perceive by touch if the animal is to survive.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434b10",
+    "gr": "οὐχ οἷόν τε δὲ ἁπλοῦν· ἁφὴν γὰρ οὐχ ἕξει"
+   },
+   {
+    "line": "434b13",
+    "gr": "ἀνάγκη [καὶ] τὸ τοῦ ζῴου σῶμα ἁπτικὸν εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "An animal is a body with soul, and every body can be touched.",
+    "line": "434b11",
+    "gr": "ἐπεὶ γὰρ τὸ ζῷον σῶμα ἔμψυχόν ἐστι"
+   },
+   {
+    "why": "The other senses perceive through other things, but what touches, if it does not perceive, will be unable to avoid some things and take others.",
+    "line": "434b16",
+    "gr": "ἁπτόμενον δέ, εἰ μὴ ἕξει αἴσθησιν, οὐ δυνήσεται"
+   }
+  ],
+  "follows": "Why a simple body could not have touch is not argued here; it is taken up at 435a11.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή, ἁπτικόν",
+    "group": 1,
+    "line": "434b13",
+    "gr": "τὸ τοῦ ζῴου σῶμα ἁπτικὸν"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 1,
+    "line": "434b11",
+    "gr": "τὸ ζῷον σῶμα ἔμψυχόν ἐστι"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "434b9",
+    "gr": "τὸ σῶμα εἶναι ἢ ἁπλοῦν ἢ μικτόν"
+   },
+   {
+    "c": "survival",
+    "term": "σώζεσθαι",
+    "group": 1,
+    "line": "434b14",
+    "gr": "εἰ μέλλει σώζεσθαι τὸ ζῷον"
+   },
+   {
+    "c": "medium",
+    "term": "δι’ ἑτέρων",
+    "group": 2,
+    "line": "434b15",
+    "gr": "δι’ ἑτέρων αἰσθάνονται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "434b18",
+  "to": "434b22",
+  "starts": "διὸ καὶ ἡ",
+  "does": "argues",
+  "also": [],
+  "question": "Is taste a kind of touch?",
+  "claim": "Taste must be a kind of touch, because it is the perception of what can be touched and feeds. Sound, color and odor do not feed and make neither growth nor decline.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434b18",
+    "gr": "ἡ γεῦσίς ἐστιν ὥσπερ ἁφή τις"
+   },
+   {
+    "line": "434b21",
+    "gr": "τὴν γεῦσιν ἀνάγκη ἁφὴν εἶναί τινα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Taste is of food, and food is the body that can be touched.",
+    "line": "434b19",
+    "gr": "ἡ δὲ τροφὴ τὸ σῶμα ἁπτόν"
+   },
+   {
+    "why": "Sound, color and odor do not feed.",
+    "line": "434b19",
+    "gr": "ψόφος δὲ καὶ χρῶμα καὶ ὀσμὴ οὐ τρέφει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 1,
+    "line": "434b21",
+    "gr": "τὴν γεῦσιν ἀνάγκη ἁφὴν εἶναί"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "434b18",
+    "gr": "ὥσπερ ἁφή τις"
+   },
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 2,
+    "line": "434b18",
+    "gr": "τροφῆς γάρ ἐστιν"
+   },
+   {
+    "c": "nutrition",
+    "term": "θρεπτικόν",
+    "group": 2,
+    "line": "434b22",
+    "gr": "τοῦ ἁπτοῦ καὶ θρεπτικοῦ αἴσθησιν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "434b22",
+  "to": "434b29",
+  "starts": "αὗται μὲν οὖν",
+  "does": "argues",
+  "also": [],
+  "question": "What are touch and taste for, and what are the other senses for?",
+  "claim": "Touch and taste are necessary to the animal, and without touch there can be no animal. The others are for living well and belong not to just any kind of animal but to some; those that walk about must have them, since to survive they must perceive not only by touching but also from afar. That is possible if they perceive through what is between, which is affected and moved by the object while the animal is affected by what is between.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "434b22",
+    "gr": "αὗται μὲν οὖν ἀναγκαῖαι τῷ ζῴῳ"
+   },
+   {
+    "line": "434b24",
+    "gr": "αἱ δὲ ἄλλαι τοῦ τε εὖ ἕνεκα"
+   },
+   {
+    "line": "434b26",
+    "gr": "οὐ μόνον δεῖ ἁπτόμενον αἰσθάνεσθαι ἀλλὰ καὶ ἄποθεν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What walks about must perceive from afar if it is to survive.",
+    "line": "434b26",
+    "gr": "εἰ γὰρ μέλλει σώζεσθαι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "434b23",
+    "gr": "οὐχ οἷόν τε ἄνευ ἁφῆς εἶναι ζῷον"
+   },
+   {
+    "c": "living well",
+    "term": "τὸ εὖ",
+    "group": 1,
+    "line": "434b24",
+    "gr": "τοῦ τε εὖ ἕνεκα"
+   },
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "434b28",
+    "gr": "διὰ τοῦ μεταξὺ αἰσθητικὸν εἴη"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "ἕνεκα",
+    "group": 1,
+    "line": "434b24",
+    "gr": "αἱ δὲ ἄλλαι τοῦ τε εὖ ἕνεκα"
+   },
+   {
+    "c": "survival",
+    "term": "σώζεσθαι",
+    "group": 2,
+    "line": "434b26",
+    "gr": "εἰ γὰρ μέλλει σώζεσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He says the other senses are for living well, and in the same sentence that walking animals must have them to survive. How the two fit he does not say.",
+  "other": "Smith adds \"for that very reason\" before \"belong not to any and every kind\"; the Greek gives no such link."
+ },
+ {
+  "from": "434b29",
+  "to": "435a5",
+  "starts": "ὥσπερ γὰρ τὸ",
+  "does": "argues",
+  "also": [],
+  "question": "How does a change pass through what is between?",
+  "claim": "As with movement in place, where the first mover pushes without being pushed, the last is only pushed, and the middle, or the many middles, both, so it is with alteration, except that the thing altered stays in the same place. If one dips into wax, it is moved as far as one dipped; stone not at all, water far, and air is moved furthest and acts and is acted on, if it stays and is one.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "435a1",
+    "gr": "οὕτω καὶ ἐπ’ ἀλλοιώσεως, πλὴν ὅτι μένοντος"
+   },
+   {
+    "line": "435a4",
+    "gr": "ὁ δ’ ἀὴρ ἐπὶ πλεῖστον κινεῖται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "In movement in place, the first pushes, the last is pushed, and the middle does both.",
+    "line": "434b32",
+    "gr": "τὸ μὲν πρῶτον κινοῦν ὠθεῖ οὐκ ὠθούμενον"
+   },
+   {
+    "why": "Example: dipping into wax, stone, water.",
+    "line": "435a2",
+    "gr": "οἷον εἰ εἰς κηρὸν βάψειέ τις"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "medium",
+    "term": "μέσον, ἀήρ",
+    "group": 1,
+    "line": "434b31",
+    "gr": "διὰ μέσου ἡ κίνησις"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 1,
+    "line": "435a1",
+    "gr": "οὕτω καὶ ἐπ’ ἀλλοιώσεως"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "434b30",
+    "gr": "τὸ κινοῦν κατὰ τόπον"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "ποιεῖν, πάσχειν",
+    "group": 2,
+    "line": "435a5",
+    "gr": "ποιεῖ καὶ πάσχει"
+   },
+   {
+    "c": "unity",
+    "term": "εἷς",
+    "group": 2,
+    "line": "435a5",
+    "gr": "ἐὰν μένῃ καὶ εἷς ᾖ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Staying in the same place\" (435a1-2) has no noun with it; Smith takes it of the thing altered, which suits the sense."
+ },
+ {
+  "from": "435a5",
+  "to": "435a10",
+  "starts": "διὸ καὶ περὶ",
+  "does": "reports a view",
+  "also": [
+   "argues"
+  ],
+  "question": "What happens in reflection: does sight go out and get turned back?",
+  "claim": "About reflection it is better to say, not that sight goes out and is turned back, but that the air is affected by the shape and color as far as it is one. On a smooth surface it is one, and so it in turn moves the sight, as if the mark in the wax were passed on to the far limit.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "435a6",
+    "gr": "βέλτιον ἢ τὴν ὄψιν ἐξιοῦσαν ἀνακλᾶσθαι τὸν ἀέρα πάσχειν"
+   },
+   {
+    "line": "435a8",
+    "gr": "διὸ πάλιν οὗτος τὴν ὄψιν κινεῖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "On what is smooth the air is one.",
+    "line": "435a8",
+    "gr": "ἐπὶ δὲ τοῦ λείου ἐστὶν εἷς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "reflection",
+    "term": "ἀνάκλασις",
+    "group": 1,
+    "line": "435a5",
+    "gr": "διὸ καὶ περὶ ἀνακλάσεως"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 1,
+    "line": "435a8",
+    "gr": "οὗτος τὴν ὄψιν κινεῖ"
+   },
+   {
+    "c": "medium",
+    "term": "ἀήρ",
+    "group": 1,
+    "line": "435a6",
+    "gr": "τὸν ἀέρα πάσχειν"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 2,
+    "line": "435a7",
+    "gr": "ὑπὸ τοῦ σχήματος καὶ χρώματος"
+   }
+  ],
+  "views": [
+   {
+    "who": "not named",
+    "said": "In reflection, sight goes out and is turned back.",
+    "line": "435a6",
+    "gr": "τὴν ὄψιν ἐξιοῦσαν ἀνακλᾶσθαι",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "He says only that his account is \"better\" than the other. He does not say that anyone holds the other view."
+ }
+]

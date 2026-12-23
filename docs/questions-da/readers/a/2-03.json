@@ -1,0 +1,566 @@
+[
+ {
+  "from": "414a29",
+  "to": "414b1",
+  "starts": "Τῶν δὲ δυνάμεων",
+  "does": "states",
+  "also": [],
+  "question": "Which living things have which powers of soul?",
+  "claim": "Of the powers of soul mentioned, some living things have all, some certain of them, some only one. The powers are what feeds, what perceives, what desires, what moves in place, and what thinks. Plants have only what feeds; others have this and what perceives.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414a31",
+    "gr": "δυνάμεις δ’ εἴπομεν θρεπτικόν, αἰσθητικόν, ὀρεκτικόν, κινητικὸν κατὰ τόπον, διανοητικόν"
+   },
+   {
+    "line": "414a33",
+    "gr": "τοῖς μὲν φυτοῖς τὸ θρεπτικὸν μόνον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "413b32-414a1",
+    "line": "414a30",
+    "gr": "καθάπερ εἴπομεν"
+   },
+   {
+    "to": "back",
+    "where": "413b11-413b13",
+    "line": "414a31",
+    "gr": "δυνάμεις δ’ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "414a29",
+    "gr": "Τῶν δὲ δυνάμεων τῆς ψυχῆς"
+   },
+   {
+    "c": "order of the powers of soul",
+    "term": "ὑπάρχειν",
+    "group": 1,
+    "line": "414a29",
+    "gr": "τοῖς μὲν ὑπάρχουσι πᾶσαι"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "414a33",
+    "gr": "τοῖς μὲν φυτοῖς τὸ θρεπτικὸν μόνον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "What desires is not in the list at 413b12-13, though he says 'we mentioned' it; desire was named at 413b23."
+ },
+ {
+  "from": "414b1",
+  "to": "414b6",
+  "starts": "εἰ δὲ τὸ",
+  "does": "argues",
+  "also": [],
+  "question": "Does whatever perceives also desire?",
+  "claim": "If a thing has what perceives, it also has what desires. Desire is appetite, temper and wish; all animals have at least one sense, touch; and what has perception has pleasure and pain, and the pleasant and painful, and so appetite too, which is desire for the pleasant.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b1",
+    "gr": "εἰ δὲ τὸ αἰσθητικόν, καὶ τὸ ὀρεκτικόν"
+   },
+   {
+    "line": "414b5",
+    "gr": "οἷς δὲ ταῦτα, καὶ ἐπιθυμία"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "appetite is one kind of desire",
+    "line": "414b2",
+    "gr": "ὄρεξις μὲν γὰρ ἐπιθυμία καὶ θυμὸς καὶ βούλησις"
+   },
+   {
+    "why": "whatever perceives has pleasure and pain",
+    "line": "414b4",
+    "gr": "ᾧ δ’ αἴσθησις ὑπάρχει, τούτῳ ἡδονή τε καὶ λύπη"
+   },
+   {
+    "why": "appetite is desire for the pleasant",
+    "line": "414b5",
+    "gr": "τοῦ γὰρ ἡδέος ὄρεξις αὕτη"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "414b2",
+    "gr": "ὄρεξις μὲν γὰρ ἐπιθυμία καὶ θυμὸς καὶ βούλησις"
+   },
+   {
+    "c": "appetite",
+    "term": "ἐπιθυμία",
+    "group": 1,
+    "line": "414b5",
+    "gr": "καὶ ἐπιθυμία· τοῦ γὰρ ἡδέος ὄρεξις αὕτη"
+   },
+   {
+    "c": "pleasure and pain",
+    "term": "ἡδονή, λύπη",
+    "group": 2,
+    "line": "414b4",
+    "gr": "τούτῳ ἡδονή τε καὶ λύπη"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "414b4",
+    "gr": "ᾧ δ’ αἴσθησις ὑπάρχει"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "414b3",
+    "gr": "μίαν γε τῶν αἰσθήσεων, τὴν ἁφήν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "414b6",
+  "to": "414b16",
+  "starts": "ἔτι δὲ τῆς",
+  "does": "argues",
+  "also": [],
+  "question": "Does whatever has touch also desire?",
+  "claim": "Further, animals have perception of food, for touch is that: all living things are fed by things dry, moist, hot and cold, which touch perceives, and the other objects of sense only incidentally. Sound, color and smell add nothing to food, and flavor is one of the things touched. Hunger is appetite for dry and hot, thirst for moist and cold, and flavor is a sort of seasoning. For now let it be said that living things with touch also have desire. Whether they have imagination is unclear and to be examined later.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b7",
+    "gr": "ἡ γὰρ ἁφὴ τῆς τροφῆς αἴσθησις"
+   },
+   {
+    "line": "414b11",
+    "gr": "πεῖνα δὲ καὶ δίψα ἐπιθυμία"
+   },
+   {
+    "line": "414b15",
+    "gr": "τῶν ζώντων τοῖς ἔχουσιν ἁφὴν καὶ ὄρεξις ὑπάρχει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "living things are fed by the dry, moist, hot and cold, and touch is the sense of these",
+    "line": "414b7",
+    "gr": "ξηροῖς γὰρ καὶ ὑγροῖς καὶ θερμοῖς καὶ ψυχροῖς τρέφεται"
+   },
+   {
+    "why": "sound, color and smell add nothing to food",
+    "line": "414b10",
+    "gr": "οὐθὲν γὰρ εἰς τροφὴν συμβάλλεται ψόφος οὐδὲ χρῶμα"
+   },
+   {
+    "why": "hunger and thirst are appetite",
+    "line": "414b11",
+    "gr": "πεῖνα δὲ καὶ δίψα ἐπιθυμία"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "422a8-422b16",
+    "line": "414b14",
+    "gr": "διασαφητέον δὲ περὶ αὐτῶν ὕστερον"
+   },
+   {
+    "to": "ahead",
+    "where": "433b31-434a5",
+    "line": "414b16",
+    "gr": "ὕστερον δ’ ἐπισκεπτέον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "414b7",
+    "gr": "ἡ γὰρ ἁφὴ τῆς τροφῆς αἴσθησις"
+   },
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 1,
+    "line": "414b7",
+    "gr": "τῆς τροφῆς αἴσθησις"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "414b15",
+    "gr": "ὄρεξις ὑπάρχει"
+   },
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 2,
+    "line": "414b11",
+    "gr": "ὁ δὲ χυμὸς ἕν τι τῶν ἁπτῶν ἐστιν"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 3,
+    "line": "414b16",
+    "gr": "περὶ δὲ φαντασίας ἄδηλον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'The other objects of sense incidentally' may mean that touch perceives them incidentally, as Smith has it, or that living things are fed by them only incidentally; the reason that follows, that they add nothing to food, suits the second."
+ },
+ {
+  "from": "414b16",
+  "to": "414b19",
+  "starts": "ἐνίοις δὲ πρὸς",
+  "does": "states",
+  "also": [],
+  "question": "Which living things have the power to move in place, and which have thought?",
+  "claim": "Some have, besides these, the power to move in place; others also have what thinks and mind, such as human beings and anything else there may be that is like them or more honorable.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b17",
+    "gr": "πρὸς τούτοις ὑπάρχει καὶ τὸ κατὰ τόπον κινητικόν"
+   },
+   {
+    "line": "414b18",
+    "gr": "ἑτέροις δὲ καὶ τὸ διανοητικόν τε καὶ νοῦς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "414b18",
+    "gr": "τὸ διανοητικόν τε καὶ νοῦς"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 2,
+    "line": "414b18",
+    "gr": "οἷον ἀνθρώποις"
+   },
+   {
+    "c": "order of the powers of soul",
+    "term": "ὑπάρχειν",
+    "group": 1,
+    "line": "414b17",
+    "gr": "πρὸς τούτοις ὑπάρχει"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "κινητικόν",
+    "group": 3,
+    "line": "414b17",
+    "gr": "τὸ κατὰ τόπον κινητικόν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "He leaves open whether there is anything else like a human being or more honorable."
+ },
+ {
+  "from": "414b20",
+  "to": "414b28",
+  "starts": "δῆλον οὖν ὅτι",
+  "does": "argues",
+  "also": [],
+  "question": "Is there one common account of soul?",
+  "claim": "There would be one account of soul in the same way as of figure, since there is no figure apart from the triangle and those that follow, and no soul apart from those mentioned. A common account could be given that fits all figures but is proper to none, and likewise with these souls. So it is ridiculous, here and in other such cases, to look for the common account, which will be proper to nothing there is and will not answer to the proper and undivided kind, while leaving aside the account that does.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b20",
+    "gr": "τὸν αὐτὸν τρόπον εἷς ἂν εἴη λόγος ψυχῆς τε καὶ σχήματος"
+   },
+   {
+    "line": "414b25",
+    "gr": "διὸ γελοῖον ζητεῖν τὸν κοινὸν λόγον"
+   },
+   {
+    "line": "414b27",
+    "gr": "ἀφέντας τὸν τοιοῦτον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "there is no figure besides triangle and the rest, and no soul besides those mentioned",
+    "line": "414b21",
+    "gr": "οὔτε γὰρ ἐκεῖ σχῆμα παρὰ τὸ τρίγωνον ἔστι"
+   },
+   {
+    "why": "the common account is proper to nothing there is",
+    "line": "414b26",
+    "gr": "ὃς οὐδενὸς ἔσται τῶν ὄντων ἴδιος λόγος"
+   }
+  ],
+  "follows": "The common account of 2.1 would then be allowed, but not enough.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "λόγος",
+    "group": 1,
+    "line": "414b20",
+    "gr": "εἷς ἂν εἴη λόγος ψυχῆς"
+   },
+   {
+    "c": "account",
+    "term": "κοινὸς λόγος",
+    "group": 1,
+    "line": "414b25",
+    "gr": "τὸν κοινὸν λόγον"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "414b22",
+    "gr": "ψυχὴ παρὰ τὰς εἰρημένας"
+   },
+   {
+    "c": "universal",
+    "term": "κοινός",
+    "group": 2,
+    "line": "414b23",
+    "gr": "λόγος κοινός, ὃς ἐφαρμόσει μὲν πᾶσιν"
+   },
+   {
+    "c": "mathematical object",
+    "term": "σχῆμα",
+    "group": 2,
+    "line": "414b21",
+    "gr": "οὔτε γὰρ ἐκεῖ σχῆμα παρὰ τὸ τρίγωνον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "How much he rules out turns on 'leaving aside such an account' (414b27): only stopping at the common account, or looking for it at all.",
+  "other": "Smith reads the end as a second mistake: leaving out the common account and looking only for one for each lowest kind. The Greek 'leaving aside such an account' can point to either account."
+ },
+ {
+  "from": "414b28",
+  "to": "414b33",
+  "starts": "παραπλησίως δ’ ἔχει",
+  "does": "argues",
+  "also": [
+   "sets the plan"
+  ],
+  "question": "How do the kinds of soul stand to one another, and what must then be looked for?",
+  "claim": "What holds of soul is much like what holds of figures: in what comes next in order the earlier is always present potentially, both in figures and in things with soul, as the triangle in the four-sided figure and what feeds in what perceives. So one must ask case by case what the soul of each is, such as that of a plant, a human being or a beast.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414b29",
+    "gr": "ἀεὶ γὰρ ἐν τῷ ἐφεξῆς ὑπάρχει δυνάμει τὸ πρότερον"
+   },
+   {
+    "line": "414b32",
+    "gr": "ὥστε καθ’ ἕκαστον ζητητέον, τίς ἑκάστου ψυχή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the earlier is always present potentially in what comes next",
+    "line": "414b29",
+    "gr": "ἀεὶ γὰρ ἐν τῷ ἐφεξῆς ὑπάρχει δυνάμει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "order of the powers of soul",
+    "term": "ἐφεξῆς",
+    "group": 1,
+    "line": "414b29",
+    "gr": "ἐν τῷ ἐφεξῆς ὑπάρχει δυνάμει τὸ πρότερον"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "414b32",
+    "gr": "τίς ἑκάστου ψυχή"
+   },
+   {
+    "c": "potentiality",
+    "term": "δυνάμει",
+    "group": 2,
+    "line": "414b29",
+    "gr": "ὑπάρχει δυνάμει τὸ πρότερον"
+   },
+   {
+    "c": "method",
+    "term": "ζητητέον",
+    "group": 2,
+    "line": "414b32",
+    "gr": "καθ’ ἕκαστον ζητητέον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The editor puts the comparison in brackets, so the 'so' (ὥστε) may follow from the passage before rather than from the ordering."
+ },
+ {
+  "from": "414b33",
+  "to": "415a12",
+  "starts": "διὰ τίνα δ’",
+  "does": "raises a question",
+  "also": [
+   "states"
+  ],
+  "question": "Why do the powers of soul stand in this order, one after another?",
+  "claim": "Why they stand in order like this must be examined. The facts: what perceives does not exist without what feeds, but what feeds is apart from it in plants; no other sense exists without touch, but touch exists without the others; some perceiving things can move in place and some cannot; last and fewest have reasoning and thought. Perishable things that reason have all the rest, but those that have each of the rest do not all reason; some have not even imagination, and some live by this alone. The mind that contemplates is another account.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "414b33",
+    "gr": "διὰ τίνα δ’ αἰτίαν τῷ ἐφεξῆς οὕτως ἔχουσι, σκεπτέον"
+   },
+   {
+    "line": "415a1",
+    "gr": "ἄνευ μὲν γὰρ τοῦ θρεπτικοῦ τὸ αἰσθητικὸν οὐκ ἔστιν"
+   },
+   {
+    "line": "415a8",
+    "gr": "οἷς μὲν γὰρ ὑπάρχει λογισμὸς τῶν φθαρτῶν, τούτοις καὶ τὰ λοιπὰ"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "",
+    "line": "415a1",
+    "gr": "σκεπτέον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "order of the powers of soul",
+    "term": "ἐφεξῆς",
+    "group": 1,
+    "line": "414b33",
+    "gr": "τῷ ἐφεξῆς οὕτως ἔχουσι"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "415a4",
+    "gr": "ἁφὴ δ’ ἄνευ τῶν ἄλλων ὑπάρχει"
+   },
+   {
+    "c": "reasoning",
+    "term": "λογισμός",
+    "group": 2,
+    "line": "415a8",
+    "gr": "ἐλάχιστα λογισμὸν καὶ διάνοιαν"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 2,
+    "line": "415a10",
+    "gr": "τοῖς μὲν οὐδὲ φαντασία"
+   },
+   {
+    "c": "mind",
+    "term": "θεωρητικὸς νοῦς",
+    "group": 3,
+    "line": "415a11",
+    "gr": "περὶ δὲ τοῦ θεωρητικοῦ νοῦ ἕτερος λόγος"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The passage does two things: only the cause of the order is left as a question, while the facts, which fill most of the lines, are stated in his own voice.",
+  "other": "'Must be examined' names no time or place. 'Another account' may mean a different discussion or that this mind is a different matter."
+ },
+ {
+  "from": "415a12",
+  "to": "415a13",
+  "starts": "ὅτι μὲν οὖν",
+  "does": "sums up",
+  "also": [],
+  "question": "What account is most proper to soul?",
+  "claim": "So it is clear that the account of each of these is also the most fitting account of soul.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "415a12",
+    "gr": "ὁ περὶ τούτων ἑκάστου λόγος, οὗτος οἰκειότατος καὶ περὶ ψυχῆς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "λόγος",
+    "group": 1,
+    "line": "415a13",
+    "gr": "λόγος, οὗτος οἰκειότατος καὶ περὶ ψυχῆς"
+   },
+   {
+    "c": "account",
+    "term": "οἰκειότατος λόγος",
+    "group": 1,
+    "line": "415a13",
+    "gr": "οὗτος οἰκειότατος"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ἕκαστον",
+    "group": 2,
+    "line": "415a12",
+    "gr": "ὁ περὶ τούτων ἑκάστου"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

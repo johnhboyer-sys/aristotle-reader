@@ -11,7 +11,7 @@ BASE = base(); IX = {r['id']: i for i, r in enumerate(BASE)}
 DOES = {'raises a question','reports a view','objects','argues','defines','draws a distinction','answers','sums up','digresses','states','sets the plan'}
 VOICE = {'own','asks','reported','supposed','tentative'}; TAKEN = {'accepted','accepted in part','rejected','not judged here'}
 HOW = {'asks','puzzle','sets as a task','against an opponent','left standing'}; TO = {'back','ahead','other work'}; PART = {'whole','part','leans'}
-STATUS = {'answered','answered in part','open here','put off'}; SURE = {'high','medium','low'}
+STATUS = {'answered','answered in part','open here','left open','put off'}; SURE = {'high','medium','low'}
 def words(s):
     """Greek words with accents kept; punctuation, brackets and editors' signs dropped."""
     s = unicodedata.normalize('NFC', s).replace("'", '’').replace('ʼ', '’').replace('᾽', '’')

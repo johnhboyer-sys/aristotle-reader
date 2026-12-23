@@ -1,0 +1,276 @@
+[
+ {
+  "from": "430a10",
+  "to": "430a17",
+  "starts": "Ἐπεὶ δ’",
+  "does": "argues",
+  "also": [
+   "draws a distinction"
+  ],
+  "question": "Is there in the soul a difference between what becomes and what makes?",
+  "claim": "In all nature there is for each kind something that is matter, which is potentially all those things, and something else that is the cause and makes, by making them all, as art stands to its matter. So these differences must be in the soul too. There is one mind that is such by becoming all things, and another by making all things, as a kind of state, like light, which in a way makes potential colors into active colors.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430a13",
+    "gr": "ἀνάγκη καὶ ἐν τῇ ψυχῇ ὑπάρχειν ταύτας τὰς διαφοράς"
+   },
+   {
+    "line": "430a14",
+    "gr": "ὁ μὲν τοιοῦτος νοῦς τῷ πάντα γίνεσθαι, ὁ δὲ τῷ πάντα ποιεῖν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "In all nature there is matter for each kind, and what makes.",
+    "line": "430a10",
+    "gr": "ἐν ἁπάσῃ τῇ φύσει ἐστὶ"
+   },
+   {
+    "why": "Light in a way makes potential colors active.",
+    "line": "430a16",
+    "gr": "τὸ φῶς ποιεῖ τὰ δυνάμει ὄντα χρώματα ἐνεργείᾳ χρώματα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "making mind",
+    "term": "νοῦς τῷ πάντα ποιεῖν",
+    "group": 1,
+    "line": "430a15",
+    "gr": "ὁ δὲ τῷ πάντα ποιεῖν"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "430a14",
+    "gr": "ὁ μὲν τοιοῦτος νοῦς"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "430a10",
+    "gr": "τὸ μὲν ὕλη ἑκάστῳ γένει"
+   },
+   {
+    "c": "cause",
+    "term": "αἴτιον καὶ ποιητικόν",
+    "group": 2,
+    "line": "430a12",
+    "gr": "τὸ αἴτιον καὶ ποιητικόν"
+   },
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 2,
+    "line": "430a15",
+    "gr": "οἷον τὸ φῶς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"In the soul\" may mean within each soul, or in the case of soul. Whether these are two minds or two sides of one mind the words do not say."
+ },
+ {
+  "from": "430a17",
+  "to": "430a19",
+  "starts": "καὶ οὗτος ὁ νοῦς",
+  "does": "argues",
+  "also": [],
+  "question": "What is the mind that makes like?",
+  "claim": "This mind is separable, unaffected and unmixed, being in its substance activity; for what makes is always more worthy than what is acted on, and the principle than the matter.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430a17",
+    "gr": "οὗτος ὁ νοῦς χωριστὸς καὶ ἀπαθὴς καὶ ἀμιγής"
+   },
+   {
+    "line": "430a18",
+    "gr": "τῇ οὐσίᾳ ὢν ἐνέργεια"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What makes is always more worthy than what is acted on, and the principle than the matter.",
+    "line": "430a18",
+    "gr": "ἀεὶ γὰρ τιμιώτερον τὸ ποιοῦν τοῦ πάσχοντος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "making mind",
+    "term": "οὗτος ὁ νοῦς",
+    "group": 1,
+    "line": "430a17",
+    "gr": "καὶ οὗτος ὁ νοῦς"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 1,
+    "line": "430a17",
+    "gr": "χωριστὸς καὶ ἀπαθὴς"
+   },
+   {
+    "c": "being unaffected",
+    "term": "ἀπαθής",
+    "group": 1,
+    "line": "430a18",
+    "gr": "ἀπαθὴς καὶ ἀμιγής"
+   },
+   {
+    "c": "being unmixed",
+    "term": "ἀμιγής",
+    "group": 1,
+    "line": "430a18",
+    "gr": "ἀπαθὴς καὶ ἀμιγής"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "430a18",
+    "gr": "τῇ οὐσίᾳ ὢν ἐνέργεια"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The Greek (καὶ οὗτος) can mean \"and this mind\" or \"this mind too\", which would say that the other is also separable, unaffected and unmixed."
+ },
+ {
+  "from": "430a19",
+  "to": "430a22",
+  "starts": "τὸ δ’ αὐτό ἐστιν",
+  "does": "states",
+  "also": [],
+  "question": "How do active and potential knowledge stand to the thing known and to each other?",
+  "claim": "In words the edition brackets: active knowledge is the same as the thing. Potential knowledge is prior in time in the one, but on the whole not even in time; but it is not that it thinks at one time and does not think at another.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430a20",
+    "gr": "αὐτό ἐστιν ἡ κατ’ ἐνέργειαν ἐπιστήμη τῷ πράγματι"
+   },
+   {
+    "line": "430a22",
+    "gr": "οὐχ ὁτὲ μὲν νοεῖ ὁτὲ δ’ οὐ νοεῖ"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 1,
+    "line": "430a20",
+    "gr": "ἡ κατ’ ἐνέργειαν ἐπιστήμη"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "430a21",
+    "gr": "κατὰ δύναμιν χρόνῳ προτέρα"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "430a20",
+    "gr": "ἡ κατ’ ἐνέργειαν ἐπιστήμη"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 2,
+    "line": "430a21",
+    "gr": "ὅλως δὲ οὐδὲ χρόνῳ"
+   }
+  ],
+  "views": [],
+  "sure": "low",
+  "doubt": "The edition brackets all of it, and the first part stands again at 431a1-3. The subject of \"it thinks\" is not given: it may be the mind that makes, mind as a whole, or active knowledge.",
+  "other": "\"In the one\" (ἐν τῷ ἑνί) has no noun: it may mean in the single person, as Smith takes it, or in the single case. If the bracketed words are kept, the last clause may say that the making mind always thinks."
+ },
+ {
+  "from": "430a22",
+  "to": "430a25",
+  "starts": "χωρισθεὶς δ’ ἐστὶ",
+  "does": "states",
+  "also": [],
+  "question": "What of mind is deathless and everlasting?",
+  "claim": "Once separated it is only just what it is, and this alone is deathless and everlasting. But we do not remember, because this is unaffected, while the mind that can be affected is perishable; and without this nothing thinks, or it thinks nothing; the words leave that open.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430a22",
+    "gr": "χωρισθεὶς δ’ ἐστὶ μόνον τοῦθ’ ὅπερ ἐστί"
+   },
+   {
+    "line": "430a23",
+    "gr": "τοῦτο μόνον ἀθάνατον καὶ ἀΐδιον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "We do not remember, because this is unaffected and the mind that can be affected perishes.",
+    "line": "430a24",
+    "gr": "ὅτι τοῦτο μὲν ἀπαθές, ὁ δὲ παθητικὸς νοῦς φθαρτός"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "making mind",
+    "term": "χωρισθείς",
+    "group": 1,
+    "line": "430a22",
+    "gr": "χωρισθεὶς δ’ ἐστὶ μόνον τοῦθ’ ὅπερ ἐστί"
+   },
+   {
+    "c": "separability",
+    "term": "χωρίζεσθαι",
+    "group": 1,
+    "line": "430a22",
+    "gr": "χωρισθεὶς"
+   },
+   {
+    "c": "deathless and everlasting",
+    "term": "ἀθάνατον καὶ ἀΐδιον",
+    "group": 1,
+    "line": "430a23",
+    "gr": "ἀθάνατον καὶ ἀΐδιον"
+   },
+   {
+    "c": "memory",
+    "term": "μνημονεύειν",
+    "group": 2,
+    "line": "430a23",
+    "gr": "οὐ μνημονεύομεν δέ"
+   },
+   {
+    "c": "being unaffected",
+    "term": "ἀπαθής",
+    "group": 2,
+    "line": "430a24",
+    "gr": "τοῦτο μὲν ἀπαθές"
+   }
+  ],
+  "views": [],
+  "sure": "low",
+  "doubt": "That something of mind is deathless is asserted plainly. But the subject of \"separated\" is not named, what we do not remember is not said, and the last clause can be taken in several ways.",
+  "other": "\"Without this it thinks nothing\" may mean: nothing thinks without the making mind; the perishable mind thinks nothing without the making mind; or the making mind thinks nothing without the perishable one."
+ }
+]

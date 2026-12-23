@@ -1,0 +1,1151 @@
+[
+ {
+  "from": "425b12",
+  "to": "425b17",
+  "starts": "Ἐπεὶ δ’ αἰσθανόμεθα",
+  "does": "argues",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Do we perceive that we see by sight itself, or by another sense?",
+  "claim": "Since we perceive that we see and hear, it must be either by sight or by another sense that one perceives that one sees. Another sense would have to be of sight and of its color as well, so either two senses would be of the same thing or a sense would be of itself. So we should grant this of the first sense.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "425b12",
+    "gr": "ἀνάγκη ἢ τῇ ὄψει αἰσθάνεσθαι ὅτι ὁρᾷ, ἢ ἑτέρᾳ"
+   },
+   {
+    "line": "425b17",
+    "gr": "ὥστ’ ἐπὶ τῆς πρώτης τοῦτο ποιητέον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The same sense would be of sight and of the color that sight is of, so there would be two of the same thing, or it would be of itself.",
+    "line": "425b14",
+    "gr": "ὥστε ἢ δύο τοῦ αὐτοῦ ἔσονται ἢ αὐτὴ αὑτῆς"
+   },
+   {
+    "why": "If the perception of sight were another sense, either this goes on without end or some sense will be of itself.",
+    "line": "425b16",
+    "gr": "ἢ εἰς ἄπειρον εἶσιν ἢ αὐτή τις ἔσται αὑτῆς"
+   }
+  ],
+  "follows": "That it is by sight itself that we perceive that we see: he says only that 'this' is to be done with the first sense.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "awareness of perceiving",
+    "term": "αἰσθάνεσθαι ὅτι ὁρῶμεν",
+    "group": 1,
+    "line": "425b12",
+    "gr": "αἰσθανόμεθα ὅτι ὁρῶμεν καὶ ἀκούομεν"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 2,
+    "line": "425b13",
+    "gr": "τῇ ὄψει αἰσθάνεσθαι"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "425b16",
+    "gr": "ὄψεως αἴσθησις"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "'This is to be done with the first' does not say outright that sight perceives itself seeing, though the argument leads there.",
+  "other": ""
+ },
+ {
+  "from": "425b17",
+  "to": "425b19",
+  "starts": "ἔχει δ’ ἀπορίαν",
+  "does": "raises a question",
+  "also": [],
+  "question": "If we perceive by sight that we see, must what sees have color?",
+  "claim": "There is a puzzle: if to perceive by sight is to see, and what is seen is color or what has color, then if someone is to see what sees, what first sees will have color too.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "425b17",
+    "gr": "ἔχει δ’ ἀπορίαν"
+   },
+   {
+    "line": "425b19",
+    "gr": "καὶ χρῶμα ἕξει τὸ ὁρῶν πρῶτον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Perceiving by sight is seeing, and what is seen is color or what has it.",
+    "line": "425b18",
+    "gr": "ὁρᾶται δὲ χρῶμα ἢ τὸ ἔχον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "awareness of perceiving",
+    "term": "ὁρᾶν τὸ ὁρῶν",
+    "group": 1,
+    "line": "425b19",
+    "gr": "εἰ ὄψεταί τις τὸ ὁρῶν"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 2,
+    "line": "425b18",
+    "gr": "ὁρᾶται δὲ χρῶμα"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 1,
+    "line": "425b18",
+    "gr": "τῇ ὄψει αἰσθάνεσθαί ἐστιν ὁρᾶν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "425b20",
+  "to": "425b25",
+  "starts": "φανερὸν τοίνυν ὅτι",
+  "does": "answers",
+  "also": [],
+  "question": "If we perceive by sight that we see, must what sees have color?",
+  "claim": "To perceive by sight is not one single thing. And besides, what sees is in a way colored, since each sense organ receives the object of perception without its matter; that is why perceptions and imaginings are in the organs even when the objects have gone.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "425b20",
+    "gr": "οὐχ ἓν τὸ τῇ ὄψει αἰσθάνεσθαι"
+   },
+   {
+    "line": "425b22",
+    "gr": "τὸ ὁρῶν ἔστιν ὡς κεχρωμάτισται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Even when we are not seeing, it is by sight that we tell darkness and light, though not in the same way.",
+    "line": "425b21",
+    "gr": "ὅταν μὴ ὁρῶμεν, τῇ ὄψει κρίνομεν καὶ τὸ σκότος"
+   },
+   {
+    "why": "Each sense organ can receive the object of perception without the matter.",
+    "line": "425b23",
+    "gr": "τὸ γὰρ αἰσθητήριον δεκτικὸν τοῦ αἰσθητοῦ ἄνευ τῆς ὕλης"
+   }
+  ],
+  "follows": "That to perceive by sight that one sees need not be seeing a color.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "awareness of perceiving",
+    "term": "τῇ ὄψει αἰσθάνεσθαι",
+    "group": 1,
+    "line": "425b20",
+    "gr": "τὸ τῇ ὄψει αἰσθάνεσθαι"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "425b23",
+    "gr": "τὸ γὰρ αἰσθητήριον δεκτικὸν τοῦ αἰσθητοῦ"
+   },
+   {
+    "c": "form",
+    "term": "ἄνευ τῆς ὕλης",
+    "group": 4,
+    "line": "425b23",
+    "gr": "ἄνευ τῆς ὕλης"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 3,
+    "line": "425b25",
+    "gr": "αἰσθήσεις καὶ φαντασίαι"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 2,
+    "line": "425b23",
+    "gr": "κεχρωμάτισται"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He gives two replies and does not say which of them carries the solution, or in what way what sees is colored.",
+  "other": ""
+ },
+ {
+  "from": "425b26",
+  "to": "426a1",
+  "starts": "ἡ δὲ τοῦ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Is the activity of the object of perception the same as the activity of the sense?",
+  "claim": "The activity of the object of perception and that of the sense are one and the same, but what it is to be each is not the same. When what can hear is active and what can sound is sounding, active hearing and active sound come about together; one might call the one hearkening and the other sounding.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "425b26",
+    "gr": "ἐνέργεια καὶ τῆς αἰσθήσεως ἡ αὐτὴ μέν ἐστι καὶ μία"
+   },
+   {
+    "line": "425b27",
+    "gr": "τὸ δ’ εἶναι οὐ τὸ αὐτὸ αὐταῖς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "One can have hearing and not hear, and what has a sound does not always sound; when both are active, the two come about together.",
+    "line": "425b31",
+    "gr": "ἡ κατ’ ἐνέργειαν ἀκοὴ ἅμα γίνεται καὶ ὁ κατ’ ἐνέργειαν ψόφος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "425b26",
+    "gr": "ἡ δὲ τοῦ αἰσθητοῦ ἐνέργεια"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 1,
+    "line": "425b26",
+    "gr": "τοῦ αἰσθητοῦ"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "425b26",
+    "gr": "τῆς αἰσθήσεως"
+   },
+   {
+    "c": "potentiality",
+    "term": "δυνάμενον",
+    "group": 2,
+    "line": "425b30",
+    "gr": "τὸ δυνάμενον ἀκούειν"
+   },
+   {
+    "c": "hearing",
+    "term": "ἀκοή",
+    "group": 2,
+    "line": "425b28",
+    "gr": "ἡ ἀκοὴ ἡ κατ’ ἐνέργειαν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "426a2",
+  "to": "426a11",
+  "starts": "εἰ δή ἐστιν",
+  "does": "argues",
+  "also": [],
+  "question": "Where is the activity of the object of perception and of the sense?",
+  "claim": "The activity of the object of perception and that of what perceives are both in what perceives. So active sound and active hearing must be in what is potentially hearing, and the same account holds for the other senses and their objects.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426a3",
+    "gr": "ἀνάγκη καὶ τὸν ψόφον καὶ τὴν ἀκοὴν τὴν κατ’ ἐνέργειαν"
+   },
+   {
+    "line": "426a10",
+    "gr": "οὕτω καὶ ἡ τοῦ αἰσθητοῦ ἐνέργεια καὶ ἡ τοῦ αἰσθητικοῦ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The activity of what acts and moves comes about in what is acted on, which is also why what moves need not itself be moved.",
+    "line": "426a4",
+    "gr": "ἡ γὰρ τοῦ ποιητικοῦ καὶ κινητικοῦ ἐνέργεια ἐν τῷ πάσχοντι ἐγγίνεται"
+   },
+   {
+    "why": "'Hearing' and 'sound' are each said in two ways: the activity of what can sound is sound or sounding, that of what can hear is hearing or hearkening.",
+    "line": "426a7",
+    "gr": "διττὸν γὰρ ἡ ἀκοή, καὶ διττὸν ὁ ψόφος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "426a10",
+    "gr": "ἡ τοῦ αἰσθητοῦ ἐνέργεια"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "ποίησις καὶ πάθος",
+    "group": 4,
+    "line": "426a2",
+    "gr": "καὶ ἡ ποίησις καὶ τὸ πάθος"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 1,
+    "line": "426a10",
+    "gr": "τοῦ αἰσθητοῦ ἐνέργεια"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 4,
+    "line": "426a2",
+    "gr": "ἡ κίνησις"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 2,
+    "line": "426a3",
+    "gr": "τὸν ψόφον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The opening premise (that movement is in what is moved) is put with an 'if', but he states it outright at 426a4."
+ },
+ {
+  "from": "426a11",
+  "to": "426a15",
+  "starts": "ἀλλ’ ἐπ’ ἐνίων",
+  "does": "states",
+  "also": [],
+  "question": "Does the activity of the object have a name of its own, as the activity of the sense does?",
+  "claim": "In some cases both activities have names, as sounding and hearkening; in others one has none. The activity of sight is called seeing and that of taste tasting, but the activity of color and that of flavor have no name.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426a11",
+    "gr": "ἀλλ’ ἐπ’ ἐνίων μὲν ὠνόμασται"
+   },
+   {
+    "line": "426a12",
+    "gr": "ἐπ’ ἐνίων δ’ ἀνώνυμον θάτερον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 2,
+    "line": "426a13",
+    "gr": "ἡ τῆς ὄψεως ἐνέργεια"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 3,
+    "line": "426a14",
+    "gr": "ἡ δὲ τοῦ χρώματος ἀνώνυμος"
+   },
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 3,
+    "line": "426a15",
+    "gr": "ἡ δὲ τοῦ χυμοῦ ἀνώνυμος"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "426a15",
+  "to": "426a19",
+  "starts": "ἐπεὶ δὲ μία",
+  "does": "argues",
+  "also": [],
+  "question": "Do the sense and its object last and perish together?",
+  "claim": "Hearing and sound, flavor and taste, and the rest, taken as active, must perish and be preserved together. Taken as potential, they need not.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426a17",
+    "gr": "ἀνάγκη ἅμα φθείρεσθαι καὶ σώζεσθαι τὴν οὕτω λεγομένην ἀκοὴν καὶ ψόφον"
+   },
+   {
+    "line": "426a19",
+    "gr": "τὰ δὲ κατὰ δύναμιν λεγόμενα οὐκ ἀνάγκη"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The activity of the object and of what perceives is one, though what it is to be each is different.",
+    "line": "426a15",
+    "gr": "μία μέν ἐστιν ἐνέργεια ἡ τοῦ αἰσθητοῦ καὶ τοῦ αἰσθητικοῦ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "426a16",
+    "gr": "ἐνέργεια"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "426a19",
+    "gr": "τὰ δὲ κατὰ δύναμιν λεγόμενα"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 1,
+    "line": "426a16",
+    "gr": "τοῦ αἰσθητοῦ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "426a20",
+  "to": "426a26",
+  "starts": "ἀλλ’ οἱ πρότερον",
+  "does": "objects",
+  "also": [
+   "reports a view",
+   "draws a distinction"
+  ],
+  "question": "Is there white or black without sight, or flavor without taste?",
+  "claim": "The earlier students of nature were wrong to think there is no white or black without sight and no flavor without taste. They were right in one way and not in another: what they said holds of sense and object in activity, not of sense and object in potentiality.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426a22",
+    "gr": "τῇ μὲν γὰρ ἔλεγον ὀρθῶς, τῇ δ’ οὐκ ὀρθῶς"
+   },
+   {
+    "line": "426a24",
+    "gr": "ἐπὶ τούτων μὲν συμβαίνει τὸ λεχθέν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Sense and object of perception are said in two ways, some as potential and some as active.",
+    "line": "426a23",
+    "gr": "διχῶς γὰρ λεγομένης τῆς αἰσθήσεως καὶ τοῦ αἰσθητοῦ"
+   },
+   {
+    "why": "They spoke without qualification about things that are not said without qualification.",
+    "line": "426a26",
+    "gr": "ἐκεῖνοι ἁπλῶς ἔλεγον περὶ τῶν λεγομένων οὐχ ἁπλῶς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 1,
+    "line": "426a23",
+    "gr": "τοῦ αἰσθητοῦ"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 2,
+    "line": "426a24",
+    "gr": "κατὰ δύναμιν"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 2,
+    "line": "426a24",
+    "gr": "κατ’ ἐνέργειαν"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "φυσιολόγοι",
+    "group": 2,
+    "line": "426a20",
+    "gr": "οἱ πρότερον φυσιολόγοι"
+   },
+   {
+    "c": "color",
+    "term": "λευκόν, μέλαν",
+    "group": 2,
+    "line": "426a21",
+    "gr": "οὔτε λευκὸν οὔτε μέλαν"
+   }
+  ],
+  "views": [
+   {
+    "who": "the earlier students of nature",
+    "said": "There is no white or black without sight, and no flavor without taste.",
+    "line": "426a20",
+    "gr": "οὐθὲν οἰόμενοι οὔτε λευκὸν οὔτε μέλαν εἶναι ἄνευ ὄψεως",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "426a27",
+  "to": "426b7",
+  "starts": "εἰ δ’ ἡ",
+  "does": "argues",
+  "also": [],
+  "question": "Is the sense a ratio?",
+  "claim": "Hearing must be a kind of ratio, and in general the sense is the ratio. This is why excess of high or low, of brightness or dark, of strong smells, destroys the sense, and why things are pleasant when, pure and unmixed, they are brought into the ratio, though on the whole what is mixed is more so.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426a29",
+    "gr": "ἀνάγκη καὶ τὴν ἀκοὴν λόγον τινὰ εἶναι"
+   },
+   {
+    "line": "426b7",
+    "gr": "ἡ δ’ αἴσθησις ὁ λόγος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Voice is a kind of concord, voice and hearing are in a way one, and concord is a ratio.",
+    "line": "426a27",
+    "gr": "εἰ δ’ ἡ φωνὴ συμφωνία τίς ἐστιν"
+   },
+   {
+    "why": "Each thing in excess destroys the sense, as though the sense were a ratio.",
+    "line": "426b3",
+    "gr": "ὡς λόγου τινὸς ὄντος τῆς αἰσθήσεως"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mean (sense as a)",
+    "term": "λόγος",
+    "group": 1,
+    "line": "426b7",
+    "gr": "ἡ δ’ αἴσθησις ὁ λόγος"
+   },
+   {
+    "c": "excess in the object",
+    "term": "ὑπερβάλλον",
+    "group": 1,
+    "line": "426a30",
+    "gr": "φθείρει ἕκαστον ὑπερβάλλον"
+   },
+   {
+    "c": "harmony",
+    "term": "συμφωνία",
+    "group": 2,
+    "line": "426a28",
+    "gr": "λόγος δ’ ἡ συμφωνία"
+   },
+   {
+    "c": "pleasure and pain",
+    "term": "ἡδύ",
+    "group": 2,
+    "line": "426b3",
+    "gr": "διὸ καὶ ἡδέα μέν"
+   },
+   {
+    "c": "hearing",
+    "term": "ἀκοή",
+    "group": 2,
+    "line": "426a29",
+    "gr": "τὴν ἀκοὴν λόγον τινὰ εἶναι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The premises stand under an 'if' (if voice is a concord), and the step from hearing to every sense is made by pointing to the harm done by excess. How the pure and unmixed is brought into the ratio, and how that squares with the mixed being more pleasant, is not explained.",
+  "other": "λόγος, here taken as ratio, can also mean proportion or account. 'Mean' is only the nearest name on the list; the word here is not the one for a mean."
+ },
+ {
+  "from": "426b8",
+  "to": "426b12",
+  "starts": "ἑκάστη μὲν οὖν",
+  "does": "states",
+  "also": [],
+  "question": "What does each sense judge?",
+  "claim": "Each sense is of the object that falls under it, is present in the organ as organ, and judges the differences within that object: sight white and black, taste sweet and bitter, and so with the others.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426b8",
+    "gr": "ἑκάστη μὲν οὖν αἴσθησις τοῦ ὑποκειμένου αἰσθητοῦ ἐστίν"
+   },
+   {
+    "line": "426b10",
+    "gr": "κρίνει τὰς τοῦ ὑποκειμένου αἰσθητοῦ διαφοράς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 1,
+    "line": "426b10",
+    "gr": "κρίνει τὰς τοῦ ὑποκειμένου"
+   },
+   {
+    "c": "proper object",
+    "term": "ὑποκείμενον αἰσθητόν",
+    "group": 1,
+    "line": "426b8",
+    "gr": "τοῦ ὑποκειμένου αἰσθητοῦ"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "426b9",
+    "gr": "ἐν τῷ αἰσθητηρίῳ ᾗ αἰσθητήριον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "426b12",
+  "to": "426b17",
+  "starts": "ἐπεὶ δὲ καὶ",
+  "does": "answers",
+  "also": [
+   "argues"
+  ],
+  "question": "By what do we perceive that objects of different senses differ?",
+  "claim": "We also judge white against sweet and each object of perception against each. By something, then, we perceive that they differ, and it must be by sense. From this it is also clear that flesh is not the last sense organ.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426b14",
+    "gr": "τινὶ καὶ αἰσθανόμεθα ὅτι διαφέρει"
+   },
+   {
+    "line": "426b14",
+    "gr": "ἀνάγκη δὴ αἰσθήσει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They are objects of perception.",
+    "line": "426b15",
+    "gr": "αἰσθητὰ γάρ ἐστιν"
+   },
+   {
+    "why": "If flesh were the last organ, what judges would have to judge by touching the thing itself.",
+    "line": "426b16",
+    "gr": "ἀνάγκη γὰρ ἂν ἦν ἁπτόμενον αὐτὸ κρίνειν τὸ κρῖνον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 1,
+    "line": "426b14",
+    "gr": "κρίνομεν, τινὶ καὶ αἰσθανόμεθα"
+   },
+   {
+    "c": "common sense",
+    "term": "αἴσθησις",
+    "group": 3,
+    "line": "426b14",
+    "gr": "ἀνάγκη δὴ αἰσθήσει"
+   },
+   {
+    "c": "sense organ",
+    "term": "ἔσχατον αἰσθητήριον",
+    "group": 2,
+    "line": "426b16",
+    "gr": "τὸ ἔσχατον αἰσθητήριον"
+   },
+   {
+    "c": "touch",
+    "term": "ἁπτόμενον",
+    "group": 3,
+    "line": "426b16",
+    "gr": "ἁπτόμενον αὐτὸ κρίνειν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "τινί can be read as a question, 'by what do we perceive that they differ?', or as a statement, 'we perceive it by something'."
+ },
+ {
+  "from": "426b17",
+  "to": "426b23",
+  "starts": "οὔτε δὴ κεχωρισμένοις",
+  "does": "argues",
+  "also": [],
+  "question": "Can separate things judge that sweet differs from white, or must it be one thing?",
+  "claim": "It is not possible to judge by separate things that sweet is different from white; both must be plain to some one thing. The same thing says they are different, and as it says, so it also thinks and perceives.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426b17",
+    "gr": "οὔτε δὴ κεχωρισμένοις ἐνδέχεται κρίνειν ὅτι ἕτερον τὸ γλυκὺ"
+   },
+   {
+    "line": "426b18",
+    "gr": "δεῖ ἑνί τινι ἄμφω δῆλα εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Otherwise it would be plain that two things differ even if I perceived the one and you the other.",
+    "line": "426b19",
+    "gr": "κἂν εἰ τοῦ μὲν ἐγὼ τοῦ δὲ σὺ αἴσθοιο"
+   },
+   {
+    "why": "One thing must say that they are different, since sweet is different from white.",
+    "line": "426b20",
+    "gr": "δεῖ δὲ τὸ ἓν λέγειν ὅτι ἕτερον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 1,
+    "line": "426b17",
+    "gr": "ἐνδέχεται κρίνειν"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 1,
+    "line": "426b18",
+    "gr": "ἑνί τινι ἄμφω δῆλα"
+   },
+   {
+    "c": "common sense",
+    "term": "ἕν τι",
+    "group": 3,
+    "line": "426b18",
+    "gr": "δεῖ ἑνί τινι"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 3,
+    "line": "426b22",
+    "gr": "οὕτω καὶ νοεῖ καὶ αἰσθάνεται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "426b23",
+  "to": "426b29",
+  "starts": "ὅτι δ’ οὐδ’",
+  "does": "argues",
+  "also": [],
+  "question": "Can the judging be done at separate times?",
+  "claim": "Nor can it be done in a separate time. What says that the one is different says at the same time that the other is, and says both now and that they are different now. So it is together: an undivided thing in an undivided time.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "426b23",
+    "gr": "ὅτι δ’ οὐδ’ ἐν κεχωρισμένῳ χρόνῳ"
+   },
+   {
+    "line": "426b28",
+    "gr": "ὥστε ἀχώριστον καὶ ἐν ἀχωρίστῳ χρόνῳ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "As the same thing says that good and bad are different, so when it says the one is different it says the other is too, and the 'when' is not incidental.",
+    "line": "426b25",
+    "gr": "οὕτω καὶ ὅτε θάτερον λέγει ὅτι ἕτερον καὶ θάτερον"
+   },
+   {
+    "why": "It speaks both now and to the effect that they differ now.",
+    "line": "426b28",
+    "gr": "οὕτω λέγει, καὶ νῦν καὶ ὅτι νῦν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "discrimination",
+    "term": "λέγειν ὅτι ἕτερον",
+    "group": 1,
+    "line": "426b25",
+    "gr": "λέγει ὅτι ἕτερον"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 1,
+    "line": "426b24",
+    "gr": "ἐν κεχωρισμένῳ χρόνῳ"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀχώριστον",
+    "group": 1,
+    "line": "426b29",
+    "gr": "ἀχώριστον καὶ ἐν ἀχωρίστῳ χρόνῳ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "426b29",
+  "to": "427a1",
+  "starts": "ἀλλὰ μὴν ἀδύνατον",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "How can one undivided thing be moved with contrary movements at the same time?",
+  "claim": "But it is impossible for the same thing, as undivided and in an undivided time, to be moved with contrary movements at once. The sweet moves perception or thought in one way, the bitter in the contrary way, and the white in a different way.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "426b29",
+    "gr": "ἀλλὰ μὴν ἀδύνατον ἅμα τὰς ἐναντίας κινήσεις κινεῖσθαι τὸ αὐτὸ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Sweet moves the sense in this way, bitter in the contrary way, white otherwise.",
+    "line": "427a1",
+    "gr": "τὸ δὲ πικρὸν ἐναντίως, καὶ τὸ λευκὸν ἑτέρως"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 1,
+    "line": "426b30",
+    "gr": "τὰς ἐναντίας κινήσεις"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "426b30",
+    "gr": "ᾗ ἀδιαίρετον"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "426b30",
+    "gr": "τὰς ἐναντίας κινήσεις κινεῖσθαι"
+   },
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 3,
+    "line": "426b31",
+    "gr": "κινεῖ τὴν αἴσθησιν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The words assert an impossibility; it is the place in the argument, against what was just concluded, that makes it a puzzle to be solved.",
+  "other": ""
+ },
+ {
+  "from": "427a2",
+  "to": "427a5",
+  "starts": "ἆρ’ οὖν ἅμα",
+  "does": "answers",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Is what judges undivided in number but divided in being?",
+  "claim": "He asks whether what judges is at once undivided in number and separate in being. In one way it is as divisible that it perceives divided things, in another way as undivided: divisible in being, undivided in place and number.",
+  "voice": "tentative",
+  "rests_on": [
+   {
+    "line": "427a2",
+    "gr": "ἅμα μὲν ἀριθμῷ ἀδιαίρετον καὶ ἀχώριστον τὸ κρῖνον"
+   },
+   {
+    "line": "427a4",
+    "gr": "τῷ εἶναι μὲν γὰρ διαιρετόν, τόπῳ δὲ καὶ ἀριθμῷ ἀδιαίρετον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "discrimination",
+    "term": "κρῖνον",
+    "group": 1,
+    "line": "427a2",
+    "gr": "ἀχώριστον τὸ κρῖνον"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "427a2",
+    "gr": "ἀριθμῷ ἀδιαίρετον"
+   },
+   {
+    "c": "unity",
+    "term": "ἀριθμῷ ἀδιαίρετον",
+    "group": 2,
+    "line": "427a5",
+    "gr": "τόπῳ δὲ καὶ ἀριθμῷ ἀδιαίρετον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The proposal is put as a question and is challenged in the next sentence; the later solution keeps something of it without saying how much.",
+  "other": ""
+ },
+ {
+  "from": "427a5",
+  "to": "427a9",
+  "starts": "ἢ οὐχ οἷόν",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Is it possible for one undivided thing to be contraries at once?",
+  "claim": "Or is this not possible? Potentially the same undivided thing can be contraries, but not in being: by being made active it is divided. It cannot be white and black at once, and so cannot be affected by their forms at once either, if perception and thinking are of that sort.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "427a5",
+    "gr": "ἢ οὐχ οἷόν τε"
+   },
+   {
+    "line": "427a7",
+    "gr": "τῷ δ’ εἶναι οὔ, ἀλλὰ τῷ ἐνεργεῖσθαι διαιρετόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "A thing cannot be white and black together, so it cannot be affected by their forms together.",
+    "line": "427a8",
+    "gr": "οὐχ οἷόν τε ἅμα λευκὸν καὶ μέλαν εἶναι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 1,
+    "line": "427a6",
+    "gr": "ἀδιαίρετον τἀναντία"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 2,
+    "line": "427a6",
+    "gr": "δυνάμει μὲν γὰρ τὸ αὐτὸ"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνεργεῖσθαι",
+    "group": 2,
+    "line": "427a7",
+    "gr": "τῷ ἐνεργεῖσθαι διαιρετόν"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 2,
+    "line": "427a8",
+    "gr": "οὐδὲ τὰ εἴδη πάσχειν αὐτῶν"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "427a6",
+    "gr": "τὸ αὐτὸ καὶ ἀδιαίρετον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The objection opens as a question, but the reasons for it are stated flatly. Its last step depends on an 'if' that is left standing.",
+  "other": ""
+ },
+ {
+  "from": "427a9",
+  "to": "427a14",
+  "starts": "ἀλλ’ ὥσπερ ἣν",
+  "does": "answers",
+  "also": [],
+  "question": "How can what judges be one and yet judge two things at once?",
+  "claim": "It is like what some call a point: as it is one and two, so it is also divisible. As undivided, what judges is one and judges together; as divisible, it uses the same point twice at once. Using the limit as two, it judges two separate things, in a way separately; using it as one, it judges one thing and together.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "427a11",
+    "gr": "ᾗ μὲν οὖν ἀδιαίρετον, ἓν τὸ κρῖνόν ἐστι καὶ ἅμα"
+   },
+   {
+    "line": "427a12",
+    "gr": "δὶς τῷ αὐτῷ χρῆται σημείῳ ἅμα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The point is one and is two, and in this way is divisible.",
+    "line": "427a10",
+    "gr": "ἣν καλοῦσί τινες στιγμήν, ᾗ μία καὶ δύο"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "discrimination",
+    "term": "κρῖνον",
+    "group": 1,
+    "line": "427a11",
+    "gr": "ἓν τὸ κρῖνόν ἐστι"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "427a11",
+    "gr": "ᾗ μὲν οὖν ἀδιαίρετον"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 1,
+    "line": "427a11",
+    "gr": "ἓν τὸ κρῖνόν ἐστι"
+   },
+   {
+    "c": "common sense",
+    "term": "κρῖνον",
+    "group": 3,
+    "line": "427a11",
+    "gr": "τὸ κρῖνόν ἐστι"
+   },
+   {
+    "c": "mathematical object",
+    "term": "στιγμή",
+    "group": 2,
+    "line": "427a10",
+    "gr": "ἣν καλοῦσί τινες στιγμήν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The words for 'and undivided' at 427a10-11 are supplied by the editor, and the text gives a likeness and does not say how it meets the point about being affected by contrary forms.",
+  "other": "'It judges two separate things, in a way separately' can also be taken as 'by what is in a way separate'."
+ },
+ {
+  "from": "427a14",
+  "to": "427a16",
+  "starts": "περὶ μὲν οὖν",
+  "does": "sums up",
+  "also": [],
+  "question": "What has been settled about the principle by which an animal can perceive?",
+  "claim": "Let this be enough on the principle by which we say that an animal is able to perceive.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "427a15",
+    "gr": "τῆς ἀρχῆς ᾗ φαμὲν τὸ ζῷον αἰσθητικὸν εἶναι"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 1,
+    "line": "427a15",
+    "gr": "τὸ ζῷον αἰσθητικὸν εἶναι"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 2,
+    "line": "427a15",
+    "gr": "τῆς ἀρχῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

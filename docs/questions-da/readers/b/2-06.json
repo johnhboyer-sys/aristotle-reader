@@ -1,0 +1,330 @@
+[
+ {
+  "from": "418a7",
+  "to": "418a8",
+  "starts": "Λεκτέον δὲ καθ’",
+  "does": "sets the plan",
+  "also": [],
+  "question": "In treating each sense, what is to be spoken of first?",
+  "claim": "For each sense, the objects of perception must be spoken of first.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a7",
+    "gr": "καθ’ ἑκάστην αἴσθησιν περὶ τῶν αἰσθητῶν πρῶτον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 1,
+    "line": "418a7",
+    "gr": "αἰσθητῶν"
+   },
+   {
+    "c": "order of inquiry",
+    "term": "πρῶτον",
+    "group": 1,
+    "line": "418a8",
+    "gr": "πρῶτον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "418a8",
+  "to": "418a11",
+  "starts": "λέγεται δὲ τὸ αἰσθητὸν",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "In how many ways is something called an object of perception?",
+  "claim": "'Object of perception' is said in three ways. Two kinds we say are perceived in themselves, one incidentally; and of the two, one is proper to each sense, the other common to all.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a8",
+    "gr": "λέγεται δὲ τὸ αἰσθητὸν τριχῶς"
+   },
+   {
+    "line": "418a10",
+    "gr": "τὸ μὲν ἴδιόν ἐστιν ἑκάστης αἰσθήσεως, τὸ δὲ κοινὸν πασῶν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 1,
+    "line": "418a8",
+    "gr": "αἰσθητὸν"
+   },
+   {
+    "c": "proper object",
+    "term": "ἴδιον",
+    "group": 1,
+    "line": "418a10",
+    "gr": "ἴδιόν"
+   },
+   {
+    "c": "common object",
+    "term": "κοινόν",
+    "group": 1,
+    "line": "418a10",
+    "gr": "κοινὸν"
+   },
+   {
+    "c": "incidental object",
+    "term": "κατὰ συμβεβηκός",
+    "group": 1,
+    "line": "418a9",
+    "gr": "κατὰ συμβεβηκός"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "418a11",
+  "to": "418a17",
+  "starts": "λέγω δ’ ἴδιον",
+  "does": "defines",
+  "also": [],
+  "question": "What is the proper object of a sense?",
+  "claim": "A proper object is one that cannot be perceived by another sense and about which it is not possible to be deceived, as color is for sight, sound for hearing, flavor for taste; touch has several differences. Each sense judges about its own and is not deceived that there is color or sound, but can be about what or where the colored or sounding thing is.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a11",
+    "gr": "ὃ μὴ ἐνδέχεται ἑτέρᾳ αἰσθήσει αἰσθάνεσθαι"
+   },
+   {
+    "line": "418a12",
+    "gr": "περὶ ὃ μὴ ἐνδέχεται ἀπατηθῆναι"
+   },
+   {
+    "line": "418a15",
+    "gr": "οὐκ ἀπατᾶται ὅτι χρῶμα οὐδ’ ὅτι ψόφος"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "proper object",
+    "term": "ἴδιον",
+    "group": 1,
+    "line": "418a11",
+    "gr": "ἴδιον"
+   },
+   {
+    "c": "error",
+    "term": "ἀπατηθῆναι",
+    "group": 2,
+    "line": "418a12",
+    "gr": "ἀπατηθῆναι"
+   },
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 2,
+    "line": "418a14",
+    "gr": "κρίνει"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "418a14",
+    "gr": "ἁφὴ πλείους"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "At 418a16 the sentence runs as if it is the sense itself that can err about what or where the thing is; he does not say so in so many words."
+ },
+ {
+  "from": "418a17",
+  "to": "418a20",
+  "starts": "κοινὰ δὲ κίνησις",
+  "does": "defines",
+  "also": [],
+  "question": "What are the common objects of perception?",
+  "claim": "The common objects are movement, rest, number, shape and magnitude. They are proper to no one sense but common to all; the one instance he gives is a kind of movement perceived by both touch and sight.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a17",
+    "gr": "κοινὰ δὲ κίνησις, ἠρεμία, ἀριθμός, σχῆμα, μέγεθος"
+   },
+   {
+    "line": "418a18",
+    "gr": "οὐδεμιᾶς ἐστὶν ἴδια, ἀλλὰ κοινὰ πάσαις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Some movement is perceptible to touch and to sight alike.",
+    "line": "418a19",
+    "gr": "καὶ γὰρ ἁφῇ κίνησίς τίς ἐστιν αἰσθητὴ καὶ ὄψει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "common object",
+    "term": "κοινόν",
+    "group": 1,
+    "line": "418a17",
+    "gr": "κοινὰ"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "418a17",
+    "gr": "κίνησις"
+   },
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 2,
+    "line": "418a18",
+    "gr": "ἀριθμός"
+   },
+   {
+    "c": "magnitude",
+    "term": "μέγεθος",
+    "group": 2,
+    "line": "418a18",
+    "gr": "μέγεθος"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "He says 'common to all' the senses, but the example shows only two of them sharing one of the five."
+ },
+ {
+  "from": "418a20",
+  "to": "418a24",
+  "starts": "κατὰ συμβεβηκὸς δὲ",
+  "does": "defines",
+  "also": [],
+  "question": "What is an incidental object of perception?",
+  "claim": "Something is called perceptible incidentally as when the white thing is the son of Diares: one perceives him incidentally, because he happens to go with the white, which is perceived. So the perceiver is not affected by the object as being such.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a21",
+    "gr": "κατὰ συμβεβηκὸς γὰρ τούτου αἰσθάνεται"
+   },
+   {
+    "line": "418a23",
+    "gr": "οὐδὲν πάσχει ᾗ τοιοῦτον ὑπὸ τοῦ αἰσθητοῦ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Being this is incidental to the white that is perceived.",
+    "line": "418a22",
+    "gr": "ὅτι τῷ λευκῷ συμβέβηκε τοῦτο, οὗ αἰσθάνεται"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "incidental object",
+    "term": "κατὰ συμβεβηκός",
+    "group": 1,
+    "line": "418a20",
+    "gr": "κατὰ συμβεβηκὸς"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 2,
+    "line": "418a23",
+    "gr": "πάσχει"
+   },
+   {
+    "c": "attribute",
+    "term": "συμβεβηκέναι",
+    "group": 4,
+    "line": "418a22",
+    "gr": "συμβέβηκε"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "418a24",
+  "to": "418a25",
+  "starts": "τῶν δὲ καθ’ αὑτὰ",
+  "does": "argues",
+  "also": [],
+  "question": "Which objects are perceptible in the strict sense?",
+  "claim": "Of the things perceptible in themselves, the proper ones are perceptible in the strict sense, and it is to them that the being of each sense is by nature related.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a24",
+    "gr": "τὰ ἴδια κυρίως ἐστὶν αἰσθητά"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The being of each sense is by nature directed to them.",
+    "line": "418a25",
+    "gr": "πρὸς ἃ ἡ οὐσία πέφυκεν ἑκάστης αἰσθήσεως"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "proper object",
+    "term": "ἴδιον",
+    "group": 1,
+    "line": "418a24",
+    "gr": "τὰ ἴδια"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "418a25",
+    "gr": "αἰσθήσεως"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 4,
+    "line": "418a25",
+    "gr": "οὐσία"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The second clause is joined only by 'and'; it may be a further statement and not the reason for the first.",
+  "other": ""
+ }
+]

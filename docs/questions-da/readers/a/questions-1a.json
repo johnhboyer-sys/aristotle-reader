@@ -1,0 +1,1272 @@
+[
+ {
+  "q": "What is the nature and being of the soul?",
+  "raised": [
+   {
+    "from": "402a7",
+    "to": "402a8",
+    "line": "402a7",
+    "gr": "ἐπιζητοῦμεν δὲ θεωρῆσαι καὶ γνῶναι τήν τε φύσιν",
+    "how": "sets as a task"
+   },
+   {
+    "from": "402a23",
+    "to": "402a24",
+    "line": "402a23",
+    "gr": "ἀναγκαῖον διελεῖν ἐν τίνι τῶν γενῶν καὶ τί ἐστι",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "The soul is a kind of fire and hot, made of spherical atoms.",
+    "from": "403b31",
+    "to": "404a9",
+    "line": "404a1",
+    "gr": "πῦρ τι καὶ θερμόν φησιν αὐτὴν εἶναι",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "the Pythagoreans",
+    "said": "The soul is the motes in the air, or what moves them.",
+    "from": "404a16",
+    "to": "404a20",
+    "line": "404a18",
+    "gr": "ψυχὴν εἶναι τὰ ἐν τῷ ἀέρι ξύσματα",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "those who say it moves itself",
+    "said": "The soul is what moves itself.",
+    "from": "404a20",
+    "to": "404a25",
+    "line": "404a21",
+    "gr": "λέγουσι τὴν ψυχὴν τὸ αὑτὸ κινοῦν",
+    "reply": "It is perhaps not only false that this is its being, but impossible that movement should belong to it.",
+    "reply_line": "405b32",
+    "reply_gr": "ψεῦδός ἐστι τὸ τὴν οὐσίαν αὐτῆς τοιαύτην εἶναι"
+   },
+   {
+    "who": "Anaxagoras",
+    "said": "The soul is what causes movement; he uses soul and mind as one nature.",
+    "from": "404a25",
+    "to": "405a19",
+    "line": "404a25",
+    "gr": "Ἀναξαγόρας ψυχὴν εἶναι λέγει τὴν κινοῦσαν",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "Empedocles",
+    "said": "The soul is made of all the elements, and each of them is soul.",
+    "from": "404b11",
+    "to": "404b15",
+    "line": "404b11",
+    "gr": "Ἐμπεδοκλῆς μὲν ἐκ τῶν στοιχείων πάντων",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "Plato in the Timaeus",
+    "said": "The soul is made out of the elements.",
+    "from": "404b16",
+    "to": "404b18",
+    "line": "404b16",
+    "gr": "Πλάτων ἐν τῷ Τιμαίῳ τὴν ψυχὴν ἐκ τῶν στοιχείων",
+    "reply": "It is not well to say that the soul is a magnitude.",
+    "reply_line": "407a2",
+    "reply_gr": "οὐ καλῶς τὸ λέγειν τὴν ψυχὴν μέγεθος εἶναι"
+   },
+   {
+    "who": "some people",
+    "said": "The soul is a number that moves itself.",
+    "from": "404b27",
+    "to": "404b30",
+    "line": "404b29",
+    "gr": "ἀποφηνάμενοι τὴν ψυχὴν ἀριθμὸν κινοῦνθ’ ἑαυτόν",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "Thales",
+    "said": "The soul is something that causes movement.",
+    "from": "405a19",
+    "to": "405a21",
+    "line": "405a19",
+    "gr": "κινητικόν τι τὴν ψυχὴν ὑπολαβεῖν",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "Diogenes and some others",
+    "said": "The soul is air.",
+    "from": "405a21",
+    "to": "405a25",
+    "line": "405a22",
+    "gr": "ἀέρα τοῦτον οἰηθεὶς πάντων λεπτομερέστατον εἶναι",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "Heraclitus",
+    "said": "The principle, the exhalation, is soul.",
+    "from": "405a25",
+    "to": "405a29",
+    "line": "405a25",
+    "gr": "τὴν ἀρχὴν εἶναί φησι ψυχήν",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "Alcmaeon",
+    "said": "The soul is deathless, being always moved.",
+    "from": "405a29",
+    "to": "405b1",
+    "line": "405a30",
+    "gr": "φησὶ γὰρ αὐτὴν ἀθάνατον εἶναι",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "Hippo",
+    "said": "The soul is water.",
+    "from": "405b1",
+    "to": "405b5",
+    "line": "405b2",
+    "gr": "καὶ ὕδωρ τινὲς ἀπεφήναντο καθάπερ Ἵππων",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "Critias",
+    "said": "The soul is blood.",
+    "from": "405b5",
+    "to": "405b7",
+    "line": "405b5",
+    "gr": "ἕτεροι δ’ αἷμα καθάπερ Κριτίας",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "those with contraries among their principles",
+    "said": "The soul is made of the contraries, or is one of them.",
+    "from": "405b23",
+    "to": "405b29",
+    "line": "405b24",
+    "gr": "τὴν ψυχὴν ἐκ τῶν ἐναντίων συνιστᾶσιν",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [],
+  "status": "open here",
+  "why": "The aim is set, and earlier views are reported and some attacked, but he does not say what the soul is in these chapters.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "What attributes belong to the soul?",
+  "raised": [
+   {
+    "from": "402a7",
+    "to": "402a10",
+    "line": "402a8",
+    "gr": "εἶθ’ ὅσα συμβέβηκε περὶ αὐτήν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The task is set; he only reports that some are thought proper to the soul and others shared with animals through it.",
+  "sure": "medium",
+  "other": "The puzzle at 403a3 about its affections is one piece of this question, listed separately."
+ },
+ {
+  "q": "Is there one method for finding out what a thing is, whatever the thing?",
+  "raised": [
+   {
+    "from": "402a11",
+    "to": "402a18",
+    "line": "402a13",
+    "gr": "τάχ’ ἄν τῳ δόξειε μία τις εἶναι μέθοδος",
+    "how": "left standing"
+   },
+   {
+    "from": "402a16",
+    "to": "402a18",
+    "line": "402a16",
+    "gr": "εἰ δὲ μὴ ἔστι μία τις καὶ κοινὴ μέθοδος",
+    "how": "left standing"
+   }
+  ],
+  "views": [
+   {
+    "who": "someone (it might be thought)",
+    "said": "There is one method, as demonstration is one for attributes proper to a thing.",
+    "from": "402a13",
+    "to": "402a16",
+    "line": "402a13",
+    "gr": "τάχ’ ἄν τῳ δόξειε μία τις εἶναι μέθοδος",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [],
+  "status": "open here",
+  "why": "He says what follows if there is one and if there is not, and does not say which holds.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If there is no common method, what is the way to find what a given thing is: demonstration, division, or some other?",
+  "raised": [
+   {
+    "from": "402a16",
+    "to": "402a20",
+    "line": "402a18",
+    "gr": "δεήσει γὰρ λαβεῖν περὶ ἕκαστον τίς ὁ τρόπος",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The three possibilities are named and none is chosen.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "From what starting points should one inquire?",
+  "raised": [
+   {
+    "from": "402a19",
+    "to": "402a22",
+    "line": "402a21",
+    "gr": "ἐκ τίνων δεῖ ζητεῖν",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says only that different subjects have different starting points, not what those for the soul are.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "In what genus is the soul: a this and a substance, a quality, a quantity, or another category?",
+  "raised": [
+   {
+    "from": "402a23",
+    "to": "402a25",
+    "line": "402a24",
+    "gr": "πότερον τόδε τι καὶ οὐσία ἢ ποιὸν ἢ ποσόν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The alternatives are listed and none is chosen; that the soul is not a magnitude (407a2) does not say what it is.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the soul among the things that are in potentiality, or is it rather an actuality?",
+  "raised": [
+   {
+    "from": "402a25",
+    "to": "402b1",
+    "line": "402a25",
+    "gr": "πότερον τῶν ἐν δυνάμει ὄντων ἢ μᾶλλον ἐντελέχειά τις",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says the difference is not small but does not decide; 'or rather' may show a leaning.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the soul divisible into parts, or without parts?",
+  "raised": [
+   {
+    "from": "402b1",
+    "to": "402b1",
+    "line": "402b1",
+    "gr": "σκεπτέον δὲ καὶ εἰ μεριστὴ ἢ ἀμερής",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is said to need examining. What is said of mind at 407a9 leaves two alternatives and is not about the whole soul.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is all soul of the same kind, or not?",
+  "raised": [
+   {
+    "from": "402b1",
+    "to": "402b2",
+    "line": "402b1",
+    "gr": "πότερον ὁμοειδὴς ἅπασα ψυχὴ ἢ οὔ",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is only raised, with the remark that inquirers now look at the human soul alone.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If souls are not all of the same kind, do they differ in species or in genus?",
+  "raised": [
+   {
+    "from": "402b2",
+    "to": "402b3",
+    "line": "402b2",
+    "gr": "πότερον εἴδει διαφέρουσα ἢ γένει",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is raised under a condition that is itself unsettled.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is there one account of soul, or a different one for each kind of soul?",
+  "raised": [
+   {
+    "from": "402b5",
+    "to": "402b8",
+    "line": "402b5",
+    "gr": "πότερον εἷς ὁ λόγος αὐτῆς ἐστι",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He warns that the question must not be missed and does not decide it.",
+  "sure": "high",
+  "other": "If the remark that the universal animal is nothing or later is his own view, it leans toward different accounts."
+ },
+ {
+  "q": "Are there many souls, or rather parts of a soul?",
+  "raised": [
+   {
+    "from": "402b9",
+    "to": "402b9",
+    "line": "402b9",
+    "gr": "εἰ μὴ πολλαὶ ψυχαὶ ἀλλὰ μόρια",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It stands as an 'if' on which the order of study depends.",
+  "sure": "medium",
+  "other": "It may be only a step toward the question which to study first."
+ },
+ {
+  "q": "Should one first look into the whole soul or its parts?",
+  "raised": [
+   {
+    "from": "402b9",
+    "to": "402b10",
+    "line": "402b9",
+    "gr": "πότερον δεῖ ζητεῖν πρότερον τὴν ὅλην ψυχὴν ἢ",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is asked and left.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Which of the soul's parts are by nature different from each other?",
+  "raised": [
+   {
+    "from": "402b10",
+    "to": "402b11",
+    "line": "402b10",
+    "gr": "χαλεπὸν δὲ καὶ τούτων διορίσαι ποῖα πέφυκεν ἕτερα ἀλλήλων",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says only that it is hard to settle.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Should one look first into the parts of the soul or into their work, for example the mind or thinking?",
+  "raised": [
+   {
+    "from": "402b11",
+    "to": "402b14",
+    "line": "402b11",
+    "gr": "πότερον τὰ μόρια χρὴ ζητεῖν πρότερον ἢ τὰ ἔργα",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is said to be hard to settle, and is left.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If their work comes first, should its objects be looked into earlier still?",
+  "raised": [
+   {
+    "from": "402b14",
+    "to": "402b16",
+    "line": "402b15",
+    "gr": "εἰ τὰ ἀντικείμενα πρότερον τούτων ζητητέον",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is put as a puzzle someone might raise, and is left.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Are all the affections of the soul shared also with what has it, or is some one proper to the soul itself?",
+  "raised": [
+   {
+    "from": "403a3",
+    "to": "403a5",
+    "line": "403a3",
+    "gr": "πότερόν ἐστι πάντα κοινὰ καὶ τοῦ ἔχοντος",
+    "how": "puzzle"
+   },
+   {
+    "from": "403a10",
+    "to": "403a12",
+    "line": "403a10",
+    "gr": "εἰ μὲν οὖν ἔστι τι τῶν τῆς ψυχῆς ἔργων",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "403a5",
+    "to": "403a7",
+    "line": "403a6",
+    "gr": "τῶν μὲν πλείστων οὐθὲν ἄνευ τοῦ σώματος πάσχειν",
+    "says": "In most cases, such as anger, boldness, desire and perceiving in general, the soul appears to do and undergo nothing without the body.",
+    "part": "part"
+   },
+   {
+    "from": "403a8",
+    "to": "403a8",
+    "line": "403a8",
+    "gr": "μάλιστα δ’ ἔοικεν ἰδίῳ τὸ νοεῖν",
+    "says": "Thinking most looks like something proper to the soul.",
+    "part": "leans"
+   },
+   {
+    "from": "403a16",
+    "to": "403a24",
+    "line": "403a16",
+    "gr": "τὰ τῆς ψυχῆς πάθη πάντα εἶναι μετὰ σώματος",
+    "says": "All the affections seem to be with body; the examples are emotions.",
+    "part": "part"
+   },
+   {
+    "from": "403b17",
+    "to": "403b19",
+    "line": "403b17",
+    "gr": "τὰ πάθη τῆς ψυχῆς οὕτως ἀχώριστα τῆς φυσικῆς ὕλης",
+    "says": "The affections, at least as temper and fear are, are inseparable from the natural matter of animals.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "The affections he lists, all emotions, are with body and inseparable from it; whether thinking is an exception is left hanging on whether it needs imagination.",
+  "sure": "medium",
+  "other": "If 'all' at 403a16 is taken at its word, the question is answered: every affection is shared with the body."
+ },
+ {
+  "q": "Is thinking a kind of imagination, or not without imagination?",
+  "raised": [
+   {
+    "from": "403a8",
+    "to": "403a10",
+    "line": "403a8",
+    "gr": "εἰ δ’ ἐστὶ καὶ τοῦτο φαντασία τις",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says what follows if it is (thinking could not be without body) and does not say whether it is.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Can the soul be separated?",
+  "raised": [
+   {
+    "from": "403a10",
+    "to": "403a16",
+    "line": "403a11",
+    "gr": "ἐνδέχοιτ’ ἂν αὐτὴν χωρίζεσθαι",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is made to depend on whether anything is proper to the soul, which he has not settled for thinking.",
+  "sure": "medium",
+  "other": "He does not ask it outright; it stands as the consequence of two 'ifs'."
+ },
+ {
+  "q": "Is it for the natural scientist to study all soul, or only the sort whose affections are in matter?",
+  "raised": [
+   {
+    "from": "403a27",
+    "to": "403a28",
+    "line": "403a28",
+    "gr": "φυσικοῦ τὸ θεωρῆσαι περὶ ψυχῆς ἢ πάσης",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "403a27",
+    "to": "403a28",
+    "line": "403a27",
+    "gr": "διὰ ταῦτα ἤδη φυσικοῦ τὸ θεωρῆσαι περὶ ψυχῆς",
+    "says": "It belongs to the natural scientist to study soul, all of it or this sort.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "That the natural scientist studies at least this sort of soul is settled; whether all soul is left open.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Which is the natural scientist: the one who states the matter, the one who states the account, or the one who uses both?",
+  "raised": [
+   {
+    "from": "403b7",
+    "to": "403b9",
+    "line": "403b7",
+    "gr": "τίς οὖν ὁ φυσικὸς τούτων",
+    "how": "asks"
+   }
+  ],
+  "views": [
+   {
+    "who": "the natural scientist, as first drawn",
+    "said": "He gives the matter, such as the boiling of the blood.",
+    "from": "403a31",
+    "to": "403b1",
+    "line": "403b1",
+    "gr": "ὁ μὲν τὴν ὕλην ἀποδίδωσιν",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "the dialectician",
+    "said": "He gives the form and the account.",
+    "from": "403a30",
+    "to": "403b2",
+    "line": "403b1",
+    "gr": "ὁ δὲ τὸ εἶδος καὶ τὸν λόγον",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [
+   {
+    "from": "403b8",
+    "to": "403b9",
+    "line": "403b8",
+    "gr": "ἢ μᾶλλον ὁ ἐξ ἀμφοῖν",
+    "says": "Rather the one who works from both.",
+    "part": "leans"
+   },
+   {
+    "from": "403b11",
+    "to": "403b12",
+    "line": "403b11",
+    "gr": "ὁ φυσικὸς περὶ ἅπανθ’ ὅσα τοῦ τοιουδὶ σώματος",
+    "says": "He deals with all the works and affections of a body and matter of this sort.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "He is the one who uses both, and he deals with all the works and affections of such a body and such matter.",
+  "sure": "medium",
+  "other": "The answer is itself put as a question ('or rather...?'), so one could call it only a leaning."
+ },
+ {
+  "q": "Who then is each of the other two, the one who gives only the matter and the one who gives only the account?",
+  "raised": [
+   {
+    "from": "403b9",
+    "to": "403b16",
+    "line": "403b9",
+    "gr": "ἐκείνων δὲ δὴ τίς ἑκάτερος",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "403b9",
+    "to": "403b12",
+    "line": "403b9",
+    "gr": "ἢ οὐκ ἔστιν εἷς ὁ περὶ τὰ πάθη τῆς ὕλης",
+    "says": "Or there is no one person who deals with the inseparable affections of matter, other than the natural scientist.",
+    "part": "leans"
+   },
+   {
+    "from": "403b12",
+    "to": "403b16",
+    "line": "403b12",
+    "gr": "ὅσα δὲ μὴ τοιαῦτα ἄλλος",
+    "says": "What is not of this sort falls to others: a craftsman, the mathematician, the first philosopher.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He says who deals with what the natural scientist does not (craftsman, mathematician, first philosopher), but does not match these to the two he asked about.",
+  "sure": "medium",
+  "other": "The Greek of 403b9-11 can be taken in more than one way, and the whole reply is in question form."
+ },
+ {
+  "q": "What did earlier thinkers say about the soul, and what of it is well said and what not?",
+  "raised": [
+   {
+    "from": "403b20",
+    "to": "403b24",
+    "line": "403b21",
+    "gr": "τὰς τῶν προτέρων δόξας συμπαραλαμβάνειν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "405b11",
+    "to": "405b12",
+    "line": "405b11",
+    "gr": "ὁρίζονται δὴ πάντες τὴν ψυχὴν τρισὶν ὡς εἰπεῖν",
+    "says": "All, roughly, define the soul by movement, perception and being bodiless.",
+    "part": "part"
+   },
+   {
+    "from": "405b29",
+    "to": "405b30",
+    "line": "405b29",
+    "gr": "τὰ μὲν οὖν παραδεδομένα περὶ ψυχῆς",
+    "says": "These are the views handed down and the causes for them.",
+    "part": "part"
+   },
+   {
+    "from": "405b31",
+    "to": "406a2",
+    "line": "405b32",
+    "gr": "ψεῦδός ἐστι τὸ τὴν οὐσίαν αὐτῆς τοιαύτην εἶναι",
+    "says": "The view that the soul's being is to move itself is false.",
+    "part": "part"
+   },
+   {
+    "from": "407b13",
+    "to": "407b16",
+    "line": "407b13",
+    "gr": "ἐκεῖνο δὲ ἄτοπον συμβαίνει καὶ τούτῳ τῷ λόγῳ",
+    "says": "Most accounts put the soul in a body without saying why or in what sort of body.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "The views and their causes are set out in full; the sorting of good from bad is begun with those on movement and is not complete here.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "What is most of all thought to belong to the soul by nature?",
+  "raised": [
+   {
+    "from": "403b24",
+    "to": "403b25",
+    "line": "403b25",
+    "gr": "τὰ μάλιστα δοκοῦνθ’ ὑπάρχειν αὐτῇ κατὰ φύσιν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "403b25",
+    "to": "403b28",
+    "line": "403b26",
+    "gr": "δυσὶ μάλιστα διαφέρειν δοκεῖ κινήσει τε καὶ τῷ αἰσθάνεσθαι",
+    "says": "What has soul is thought to differ above all in movement and perceiving.",
+    "part": "whole"
+   },
+   {
+    "from": "405b11",
+    "to": "405b12",
+    "line": "405b11",
+    "gr": "τρισὶν ὡς εἰπεῖν κινήσει αἰσθήσει τῷ ἀσωμάτῳ",
+    "says": "The earlier thinkers mark it by three things: movement, perception, being bodiless.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "What is thought is settled: movement and perceiving, with being bodiless added in the summary; whether these really belong to it is not.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "If mind is unaffected and has nothing in common with anything, how and through what cause will it know?",
+  "raised": [
+   {
+    "from": "405b19",
+    "to": "405b23",
+    "line": "405b21",
+    "gr": "τοιοῦτος δ’ ὢν πῶς γνωριεῖ καὶ διὰ τίν’ αἰτίαν",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind alone is unaffected and has nothing in common with anything else.",
+    "from": "405b19",
+    "to": "405b21",
+    "line": "405b20",
+    "gr": "μόνος ἀπαθῆ φησιν εἶναι τὸν νοῦν",
+    "reply": "How it will know he has not said, nor is it clear from what he has said.",
+    "reply_line": "405b22",
+    "reply_gr": "οὔτ’ ἐκεῖνος εἴρηκεν οὔτ’ ἐκ τῶν εἰρημένων συμφανές"
+   }
+  ],
+  "answers": [],
+  "status": "open here",
+  "why": "He says that Anaxagoras gave no answer and none is clear from his words; Aristotle gives none himself here.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the soul moved in itself, and does it share in movement?",
+  "raised": [
+   {
+    "from": "405b31",
+    "to": "405b31",
+    "line": "405b31",
+    "gr": "Ἐπισκεπτέον δὲ πρῶτον μὲν περὶ κινήσεως",
+    "how": "sets as a task"
+   },
+   {
+    "from": "406a10",
+    "to": "406a12",
+    "line": "406a11",
+    "gr": "ἐπισκοποῦμεν περὶ τῆς ψυχῆς εἰ καθ’ αὑτὴν κινεῖται",
+    "how": "asks"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "What is not itself moved cannot move another, so the soul is something moved.",
+    "from": "403b28",
+    "to": "403b31",
+    "line": "403b30",
+    "gr": "τῶν κινουμένων τι τὴν ψυχὴν ὑπέλαβον εἶναι",
+    "reply": "What causes movement need not itself be moved.",
+    "reply_line": "406a3",
+    "reply_gr": "οὐκ ἀναγκαῖον τὸ κινοῦν καὶ αὐτὸ κινεῖσθαι"
+   },
+   {
+    "who": "Democritus",
+    "said": "The indivisible spheres are always moving and drag the body with them.",
+    "from": "406b15",
+    "to": "406b22",
+    "line": "406b20",
+    "gr": "κινουμένας γάρ φησι τὰς ἀδιαιρέτους σφαίρας",
+    "reply": "The soul does not appear to move the animal in this way, but through some choice and thinking.",
+    "reply_line": "406b24",
+    "reply_gr": "ὅλως δ’ οὐχ οὕτω φαίνεται κινεῖν ἡ ψυχὴ"
+   },
+   {
+    "who": "Timaeus (in Plato's dialogue)",
+    "said": "The soul is moved itself and so moves the body it is woven into.",
+    "from": "406b26",
+    "to": "407a2",
+    "line": "406b27",
+    "gr": "τῷ γὰρ κινεῖσθαι αὐτὴν καὶ τὸ σῶμα κινεῖν",
+    "reply": "It is not well to say that the soul is a magnitude.",
+    "reply_line": "407a2",
+    "reply_gr": "οὐ καλῶς τὸ λέγειν τὴν ψυχὴν μέγεθος εἶναι"
+   }
+  ],
+  "answers": [
+   {
+    "from": "405b31",
+    "to": "406a2",
+    "line": "406a2",
+    "gr": "ἕν τι τῶν ἀδυνάτων τὸ ὑπάρχειν αὐτῇ κίνησιν",
+    "says": "Perhaps it is impossible that movement should belong to the soul.",
+    "part": "leans"
+   },
+   {
+    "from": "406a22",
+    "to": "406a27",
+    "line": "406a26",
+    "gr": "ποῖαι δὲ βίαιοι τῆς ψυχῆς κινήσεις ἔσονται",
+    "says": "If it were moved by nature it could be moved by force, and no one can say what that would be.",
+    "part": "part"
+   },
+   {
+    "from": "406a30",
+    "to": "406b5",
+    "line": "406b3",
+    "gr": "καὶ ἐξελθοῦσαν εἰσιέναι πάλιν ἐνδέχοιτ’ ἄν",
+    "says": "If it moved as the body does, it could leave and return, and the dead could rise.",
+    "part": "part"
+   },
+   {
+    "from": "406b5",
+    "to": "406b8",
+    "line": "406b5",
+    "gr": "τὴν δὲ κατὰ συμβεβηκὸς κίνησιν κἂν ὑφ’ ἑτέρου κινοῖτο",
+    "says": "It could be moved incidentally by something else.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He says that movement is perhaps impossible for it and argues against its being moved by nature; being moved incidentally is allowed, and no closing verdict is given in this chapter.",
+  "sure": "medium",
+  "other": "One could call it answered: the opening says 'impossible' and every argument that follows supports that."
+ },
+ {
+  "q": "Is the soul's being to move itself, or to be able to cause movement?",
+  "raised": [
+   {
+    "from": "405b31",
+    "to": "406a2",
+    "line": "405b32",
+    "gr": "τὸ τὴν οὐσίαν αὐτῆς τοιαύτην εἶναι οἵαν φασὶν",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who say the soul moves itself",
+    "said": "The soul is what moves itself.",
+    "from": "404a20",
+    "to": "404a25",
+    "line": "404a21",
+    "gr": "λέγουσι τὴν ψυχὴν τὸ αὑτὸ κινοῦν",
+    "reply": "It is false that this is the being of the soul.",
+    "reply_line": "405b32",
+    "reply_gr": "ψεῦδός ἐστι τὸ τὴν οὐσίαν αὐτῆς τοιαύτην εἶναι"
+   }
+  ],
+  "answers": [
+   {
+    "from": "405b31",
+    "to": "406a2",
+    "line": "405b32",
+    "gr": "ψεῦδός ἐστι τὸ τὴν οὐσίαν αὐτῆς τοιαύτην εἶναι",
+    "says": "It is false that this is its being.",
+    "part": "whole"
+   },
+   {
+    "from": "406b11",
+    "to": "406b15",
+    "line": "406b13",
+    "gr": "καὶ ἡ ψυχὴ ἐξίσταιτ’ ἂν ἐκ τῆς οὐσίας",
+    "says": "If it moved itself by its being, it would be displaced from its being.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "He calls it false that this is its being, and argues that self-movement would put the soul out of its own being.",
+  "sure": "medium",
+  "other": "He states the denial rather than asking; it is listed because he works through the view as a problem."
+ },
+ {
+  "q": "What would forced movements and forced rests of the soul be?",
+  "raised": [
+   {
+    "from": "406a26",
+    "to": "406a27",
+    "line": "406a26",
+    "gr": "ποῖαι δὲ βίαιοι τῆς ψυχῆς κινήσεις ἔσονται καὶ ἠρεμίαι",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says it is not easy to give an answer even by invention; the question is meant to stay unanswered.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Does the same thing that moves the body, the ever-moving spheres, also produce rest?",
+  "raised": [
+   {
+    "from": "406b22",
+    "to": "406b23",
+    "line": "406b22",
+    "gr": "ἡμεῖς δ’ ἐρωτήσομεν εἰ καὶ ἠρέμησιν ποιεῖ τοῦτο αὐτό",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "The spheres by nature never stay still and move the whole body.",
+    "from": "406b20",
+    "to": "406b22",
+    "line": "406b21",
+    "gr": "διὰ τὸ πεφυκέναι μηδέποτε μένειν",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [],
+  "status": "open here",
+  "why": "It is put to Democritus; the next words only suggest that it could not.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "How would that same thing produce rest?",
+  "raised": [
+   {
+    "from": "406b23",
+    "to": "406b24",
+    "line": "406b23",
+    "gr": "πῶς δὲ ποιήσει χαλεπὸν ἢ καὶ ἀδύνατον εἰπεῖν",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says it is hard or even impossible to say how.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the soul, or mind, a magnitude?",
+  "raised": [
+   {
+    "from": "407a2",
+    "to": "407a10",
+    "line": "407a3",
+    "gr": "τὸ λέγειν τὴν ψυχὴν μέγεθος εἶναι",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "Timaeus (in Plato's dialogue)",
+    "said": "The soul is a line bent into circles.",
+    "from": "406b28",
+    "to": "407a2",
+    "line": "406b31",
+    "gr": "τὴν εὐθυωρίαν εἰς κύκλον κατέκαμψεν",
+    "reply": "It is not well to say that the soul is a magnitude.",
+    "reply_line": "407a2",
+    "reply_gr": "οὐ καλῶς τὸ λέγειν τὴν ψυχὴν μέγεθος εἶναι"
+   }
+  ],
+  "answers": [
+   {
+    "from": "407a2",
+    "to": "407a3",
+    "line": "407a2",
+    "gr": "οὐ καλῶς τὸ λέγειν τὴν ψυχὴν μέγεθος εἶναι",
+    "says": "It is not well to say that the soul is a magnitude.",
+    "part": "whole"
+   },
+   {
+    "from": "407a9",
+    "to": "407a10",
+    "line": "407a9",
+    "gr": "ἀλλ’ ἤτοι ἀμερὴς ἢ οὐχ ὡς μέγεθός τι συνεχής",
+    "says": "Mind is either without parts or not continuous as a magnitude is.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "why": "It is not well said that the soul is a magnitude; for mind, whether it is without parts or continuous in some other way is left open.",
+  "sure": "medium",
+  "other": "He does not ask it; he works through the opposing case. The denial is of the soul, the argument is about mind."
+ },
+ {
+  "q": "If mind is a magnitude, how will it think: with any of its parts, and are these magnitudes or points?",
+  "raised": [
+   {
+    "from": "407a10",
+    "to": "407a15",
+    "line": "407a10",
+    "gr": "πῶς γὰρ δὴ καὶ νοήσει μέγεθος ὤν",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "Both ways are shown to fail and no other is offered, so for the opponent it stays without an answer.",
+  "sure": "high",
+  "other": "Since both ways fail, one could say the answer is that it cannot think as a magnitude at all; he does not say so in words."
+ },
+ {
+  "q": "If touching with any one part is enough, why must mind move in a circle or have magnitude at all?",
+  "raised": [
+   {
+    "from": "407a15",
+    "to": "407a17",
+    "line": "407a16",
+    "gr": "τί δεῖ κύκλῳ κινεῖσθαι ἢ καὶ ὅλως μέγεθος ἔχειν",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is an objection left without a reply.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If mind must touch with the whole circle in order to think, what is the touching by the parts?",
+  "raised": [
+   {
+    "from": "407a17",
+    "to": "407a18",
+    "line": "407a18",
+    "gr": "τίς ἐστιν ἡ τοῖς μορίοις θίξις",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is an objection left without a reply.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "How will mind think what has parts with what has none, or what has none with what has parts?",
+  "raised": [
+   {
+    "from": "407a18",
+    "to": "407a19",
+    "line": "407a18",
+    "gr": "πῶς νοήσει τὸ μεριστὸν ἀμερεῖ ἢ τὸ ἀμερὲς μεριστῷ",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is an objection left without a reply.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If the circling is everlasting, what will mind always be thinking?",
+  "raised": [
+   {
+    "from": "407a22",
+    "to": "407a31",
+    "line": "407a22",
+    "gr": "ἀεὶ δὲ δὴ τί νοήσει",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He argues that practical and theoretical thinking are both limited, which leaves the opponent nothing to name, but he names no answer.",
+  "sure": "high",
+  "other": "The argument may be taken as the answer 'nothing', which he does not say outright."
+ },
+ {
+  "q": "What is the cause of the heaven's being carried in a circle?",
+  "raised": [
+   {
+    "from": "407b5",
+    "to": "407b12",
+    "line": "407b5",
+    "gr": "ἄδηλος δὲ καὶ τοῦ κύκλῳ φέρεσθαι τὸν οὐρανὸν ἡ αἰτία",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [
+   {
+    "who": "Timaeus (in Plato's dialogue)",
+    "said": "The movements of the heaven are the movements of the soul.",
+    "from": "407a1",
+    "to": "407a2",
+    "line": "407a1",
+    "gr": "ὡς οὔσας τὰς τοῦ οὐρανοῦ φορὰς τὰς τῆς ψυχῆς",
+    "reply": "The cause is left unclear, and it is not even said that this is better.",
+    "reply_line": "407b9",
+    "reply_gr": "ἀλλὰ μὴν οὐδ’ ὅτι βέλτιον λέγεται"
+   }
+  ],
+  "answers": [],
+  "status": "put off",
+  "why": "He says that neither the soul's being nor the body is the cause, that it is not even said to be better so, and that the inquiry belongs more to other discussions.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "For what cause is the soul joined to a body?",
+  "raised": [
+   {
+    "from": "407b13",
+    "to": "407b17",
+    "line": "407b16",
+    "gr": "προσδιορίσαντες διὰ τίν’ αἰτίαν καὶ πῶς ἔχοντος τοῦ σώματος",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says that it would seem necessary to give the cause, and gives only the point that acting on each other needs something shared.",
+  "sure": "medium",
+  "other": "The remark that one acts and the other is acted on through what they share could be taken as the start of an answer."
+ },
+ {
+  "q": "How must the body be if it is to have a soul in it?",
+  "raised": [
+   {
+    "from": "407b15",
+    "to": "407b17",
+    "line": "407b16",
+    "gr": "πῶς ἔχοντος τοῦ σώματος",
+    "how": "against an opponent"
+   },
+   {
+    "from": "407b20",
+    "to": "407b23",
+    "line": "407b20",
+    "gr": "περὶ δὲ τοῦ δεξομένου σώματος οὐθὲν ἔτι προσδιορίζουσιν",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "407b23",
+    "to": "407b26",
+    "line": "407b25",
+    "gr": "δεῖ γὰρ τὴν μὲν τέχνην χρῆσθαι τοῖς ὀργάνοις",
+    "says": "Each seems to have its own form, and as an art must use its tools, the soul must use its body.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He complains that others do not say; he says himself only that each seems to have its own form and that the soul must use its body, not what that body must be like.",
+  "sure": "medium",
+  "other": "One could call it open, since he gives no description of the body."
+ },
+ {
+  "q": "Can any soul go into any body?",
+  "raised": [
+   {
+    "from": "407b20",
+    "to": "407b23",
+    "line": "407b21",
+    "gr": "ὥσπερ ἐνδεχόμενον κατὰ τοὺς Πυθαγορικοὺς μύθους",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [
+   {
+    "who": "the Pythagorean stories",
+    "said": "Any soul can be clothed in any body.",
+    "from": "407b21",
+    "to": "407b23",
+    "line": "407b22",
+    "gr": "τὴν τυχοῦσαν ψυχὴν εἰς τὸ τυχὸν ἐνδύεσθαι σῶμα",
+    "reply": "Each seems to have its own form and shape.",
+    "reply_line": "407b23",
+    "reply_gr": "δοκεῖ γὰρ ἕκαστον ἴδιον ἔχειν εἶδος καὶ μορφήν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "407b17",
+    "to": "407b19",
+    "line": "407b19",
+    "gr": "τούτων δ’ οὐθὲν ὑπάρχει πρὸς ἄλληλα τοῖς τυχοῦσιν",
+    "says": "Acting and being acted on, moving and being moved, do not hold between things taken at random.",
+    "part": "part"
+   },
+   {
+    "from": "407b23",
+    "to": "407b26",
+    "line": "407b25",
+    "gr": "δεῖ γὰρ τὴν μὲν τέχνην χρῆσθαι τοῖς ὀργάνοις",
+    "says": "Each seems to have its own form, and as an art must use its tools, the soul must use its body.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "He treats it as absurd that any soul should go into any body; which soul goes with which body is not said.",
+  "sure": "high",
+  "other": ""
+ }
+]

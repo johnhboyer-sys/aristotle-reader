@@ -1,0 +1,909 @@
+[
+ {
+  "from": "429a10",
+  "to": "429a13",
+  "starts": "Περὶ δὲ τοῦ",
+  "does": "sets the plan",
+  "also": [],
+  "question": "What marks off the part of the soul by which it knows and understands, and how does thinking come about?",
+  "claim": "About the part of the soul by which the soul knows and understands, whether it is separable or is separable not in magnitude but in account, we must examine what difference it has and how thinking ever comes about.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a12",
+    "gr": "σκεπτέον τίν’ ἔχει διαφοράν, καὶ πῶς ποτὲ γίνεται τὸ νοεῖν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "ᾧ γινώσκει",
+    "group": 1,
+    "line": "429a10",
+    "gr": "ᾧ γινώσκει τε ἡ ψυχὴ καὶ φρονεῖ"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "429a10",
+    "gr": "τοῦ μορίου τοῦ τῆς ψυχῆς"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 2,
+    "line": "429a11",
+    "gr": "εἴτε χωριστοῦ ὄντος εἴτε μὴ χωριστοῦ"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "429a13",
+    "gr": "γίνεται τὸ νοεῖν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Whether the part is separable is left as an alternative in passing; it can be taken as set aside for now, or as one more thing the inquiry must meet."
+ },
+ {
+  "from": "429a13",
+  "to": "429a18",
+  "starts": "εἰ δή ἐστι",
+  "does": "argues",
+  "also": [],
+  "question": "If thinking is like perceiving, what must mind be like?",
+  "claim": "If thinking is like perceiving, it is either some way of being acted on by the object of thought or something else of that sort. So the thinking part must be unaffected, but able to receive the form, and potentially such as the object without being it; mind must stand to objects of thought as the power of perceiving stands to objects of perception.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a15",
+    "gr": "ἀπαθὲς ἄρα δεῖ εἶναι, δεκτικὸν δὲ τοῦ εἴδους"
+   },
+   {
+    "line": "429a17",
+    "gr": "οὕτω τὸν νοῦν πρὸς τὰ νοητά"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Thinking is like perceiving, and so is some way of being acted on by its object, or something else of that sort.",
+    "line": "429a14",
+    "gr": "ἢ πάσχειν τι ἂν εἴη ὑπὸ τοῦ νοητοῦ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "429a17",
+    "gr": "τὸν νοῦν πρὸς τὰ νοητά"
+   },
+   {
+    "c": "being unaffected",
+    "term": "ἀπαθής",
+    "group": 1,
+    "line": "429a15",
+    "gr": "ἀπαθὲς ἄρα δεῖ εἶναι"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 2,
+    "line": "429a15",
+    "gr": "δεκτικὸν δὲ τοῦ εἴδους"
+   },
+   {
+    "c": "object of thought",
+    "term": "νοητόν",
+    "group": 1,
+    "line": "429a14",
+    "gr": "ὑπὸ τοῦ νοητοῦ"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 2,
+    "line": "429a14",
+    "gr": "πάσχειν τι ἂν εἴη"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The likeness to perceiving is put with 'if' and not argued for here, though he builds on it. He does not explain how a kind of being acted on leads to being unaffected.",
+  "other": ""
+ },
+ {
+  "from": "429a18",
+  "to": "429a24",
+  "starts": "ἀνάγκη ἄρα, ἐπεὶ",
+  "does": "argues",
+  "also": [
+   "defines"
+  ],
+  "question": "Is mind mixed with anything, and has it a nature of its own?",
+  "claim": "Since it thinks all things, mind must be unmixed, as Anaxagoras says, so as to master, that is, to know. It has no nature but this, that it is capable. So what is called the mind of the soul, that by which the soul thinks and supposes, is none of the things that are in activity before it thinks.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a18",
+    "gr": "ἀνάγκη ἄρα, ἐπεὶ πάντα νοεῖ, ἀμιγῆ εἶναι"
+   },
+   {
+    "line": "429a24",
+    "gr": "οὐθέν ἐστιν ἐνεργείᾳ τῶν ὄντων πρὶν νοεῖν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It thinks all things.",
+    "line": "429a18",
+    "gr": "ἐπεὶ πάντα νοεῖ"
+   },
+   {
+    "why": "What is foreign, appearing alongside, hinders and blocks.",
+    "line": "429a20",
+    "gr": "παρεμφαινόμενον γὰρ κωλύει τὸ ἀλλότριον καὶ ἀντιφράττει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "429a22",
+    "gr": "ὁ ἄρα καλούμενος τῆς ψυχῆς νοῦς"
+   },
+   {
+    "c": "being unmixed",
+    "term": "ἀμιγής",
+    "group": 1,
+    "line": "429a18",
+    "gr": "ἀμιγῆ εἶναι"
+   },
+   {
+    "c": "potentiality",
+    "term": "δυνατός",
+    "group": 1,
+    "line": "429a22",
+    "gr": "ταύτην, ὅτι δυνατός"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 2,
+    "line": "429a24",
+    "gr": "οὐθέν ἐστιν ἐνεργείᾳ"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind is unmixed, so that it may master.",
+    "line": "429a19",
+    "gr": "ὥσπερ φησὶν Ἀναξαγόρας, ἵνα κρατῇ",
+    "taken": "accepted"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "The words at 429a20 can also be construed with mind as the subject: appearing alongside, it hinders and blocks what is foreign."
+ },
+ {
+  "from": "429a24",
+  "to": "429a27",
+  "starts": "διὸ οὐδὲ μεμῖχθαι",
+  "does": "argues",
+  "also": [],
+  "question": "Is mind mixed with the body?",
+  "claim": "For this reason it is not reasonable for mind to be mixed with the body: it would come to be of some quality, cold or hot, or would have some organ, as the power of perceiving has. As it is, it has none.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a24",
+    "gr": "διὸ οὐδὲ μεμῖχθαι εὔλογον αὐτὸν τῷ σώματι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "If mixed, it would come to have some quality.",
+    "line": "429a25",
+    "gr": "ποιός τις γὰρ ἂν γίγνοιτο, ἢ ψυχρὸς ἢ θερμός"
+   },
+   {
+    "why": "It would have an organ, but there is none.",
+    "line": "429a26",
+    "gr": "κἂν ὄργανόν τι εἴη, ὥσπερ τῷ αἰσθητικῷ· νῦν δ’ οὐθὲν ἔστιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "429a25",
+    "gr": "αὐτὸν τῷ σώματι"
+   },
+   {
+    "c": "being unmixed",
+    "term": "μεμῖχθαι",
+    "group": 1,
+    "line": "429a24",
+    "gr": "οὐδὲ μεμῖχθαι"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "429a25",
+    "gr": "τῷ σώματι"
+   },
+   {
+    "c": "sense organ",
+    "term": "ὄργανον",
+    "group": 2,
+    "line": "429a26",
+    "gr": "ὄργανόν τι εἴη"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "429a27",
+  "to": "429a29",
+  "starts": "καὶ εὖ δὴ",
+  "does": "reports a view",
+  "also": [],
+  "question": "Is the soul a place of forms?",
+  "claim": "Those who say the soul is a place of forms speak well, except that this is not the whole soul but the thinking soul, and it is the forms not in actuality but potentially.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a27",
+    "gr": "εὖ δὴ οἱ λέγοντες τὴν ψυχὴν εἶναι τόπον εἰδῶν"
+   },
+   {
+    "line": "429a28",
+    "gr": "οὔτε ὅλη ἀλλ’ ἡ νοητική, οὔτε ἐντελεχείᾳ ἀλλὰ δυνάμει τὰ εἴδη"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοητική",
+    "group": 1,
+    "line": "429a28",
+    "gr": "ἡ νοητική"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 1,
+    "line": "429a29",
+    "gr": "δυνάμει τὰ εἴδη"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 2,
+    "line": "429a29",
+    "gr": "ἀλλὰ δυνάμει"
+   },
+   {
+    "c": "place",
+    "term": "τόπος",
+    "group": 3,
+    "line": "429a27",
+    "gr": "τόπον εἰδῶν"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who say the soul is a place of forms (not named)",
+    "said": "The soul is a place of forms.",
+    "line": "429a27",
+    "gr": "οἱ λέγοντες τὴν ψυχὴν εἶναι τόπον εἰδῶν",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "429a29",
+  "to": "429b5",
+  "starts": "ὅτι δ’ οὐχ",
+  "does": "argues",
+  "also": [],
+  "question": "Are the power of perceiving and the power of thinking unaffected in the same way?",
+  "claim": "The being unaffected of the power of perceiving is not like that of the power of thinking. After a very strong object the sense cannot perceive, but when mind has thought something very thinkable it thinks lesser things not less but more.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a29",
+    "gr": "οὐχ ὁμοία ἡ ἀπάθεια τοῦ αἰσθητικοῦ καὶ τοῦ νοητικοῦ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The sense cannot perceive after what is too strong, as sound after loud sounds.",
+    "line": "429a31",
+    "gr": "ἡ μὲν γὰρ αἴσθησις οὐ δύναται αἰσθάνεσθαι"
+   },
+   {
+    "why": "Mind, after thinking something very thinkable, thinks lesser things even better.",
+    "line": "429b3",
+    "gr": "ἀλλ’ ὁ νοῦς ὅταν τι νοήσῃ σφόδρα νοητόν"
+   },
+   {
+    "why": "The power of perceiving is not without body, but mind is separate.",
+    "line": "429b4",
+    "gr": "τὸ μὲν γὰρ αἰσθητικὸν οὐκ ἄνευ σώματος, ὁ δὲ χωριστός"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "being unaffected",
+    "term": "ἀπάθεια",
+    "group": 1,
+    "line": "429a29",
+    "gr": "ἡ ἀπάθεια"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "429b3",
+    "gr": "ὁ νοῦς"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 2,
+    "line": "429b5",
+    "gr": "ὁ δὲ χωριστός"
+   },
+   {
+    "c": "excess in the object",
+    "term": "σφόδρα αἰσθητόν",
+    "group": 2,
+    "line": "429b1",
+    "gr": "ἐκ τοῦ σφόδρα αἰσθητοῦ"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "429a31",
+    "gr": "ἡ μὲν γὰρ αἴσθησις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "χωριστός at 429b5 may say that mind is separate or only that it can be separated; from the sentence it is separate from body, but in what way is not said."
+ },
+ {
+  "from": "429b5",
+  "to": "429b9",
+  "starts": "ὅταν δ’ οὕτως",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "In what way is mind still potential once it has come to know?",
+  "claim": "When mind has become each thing in the way the actual knower is said to, which happens when he can be active through himself, it is still potential in a way, but not in the same way as before learning or finding out. And it can then think through itself.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429b8",
+    "gr": "ἔστι μὲν καὶ τότε δυνάμει πως, οὐ μὴν ὁμοίως καὶ πρὶν μαθεῖν"
+   },
+   {
+    "line": "429b9",
+    "gr": "αὐτὸς δι’ αὑτοῦ τότε δύναται νοεῖν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "429b9",
+    "gr": "αὐτὸς δι’ αὑτοῦ"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "429b8",
+    "gr": "καὶ τότε δυνάμει πως"
+   },
+   {
+    "c": "first and second actuality",
+    "term": "κατ’ ἐνέργειαν",
+    "group": 1,
+    "line": "429b6",
+    "gr": "ὁ ἐπιστήμων λέγεται ὁ κατ’ ἐνέργειαν"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμων",
+    "group": 2,
+    "line": "429b6",
+    "gr": "ὡς ὁ ἐπιστήμων λέγεται"
+   },
+   {
+    "c": "learning",
+    "term": "μανθάνειν",
+    "group": 2,
+    "line": "429b8",
+    "gr": "πρὶν μαθεῖν ἢ εὑρεῖν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Smith has 'able to think itself'; the Greek printed here says 'through itself'."
+ },
+ {
+  "from": "429b10",
+  "to": "429b17",
+  "starts": "ἐπεὶ δ’ ἄλλο",
+  "does": "argues",
+  "also": [],
+  "question": "By what do we judge flesh, and by what the being of flesh?",
+  "claim": "Size and the being of size are different, and water and the being of water, and so with many other things, though not all. So one judges the being of flesh and flesh either by something different or by the same thing in a different condition: by the power of perceiving one judges hot and cold, of which flesh is a kind of ratio, and the being of flesh by another, either separate or related as a bent line to itself when straightened.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429b12",
+    "gr": "τὸ σαρκὶ εἶναι καὶ σάρκα ἢ ἄλλῳ ἢ ἄλλως ἔχοντι κρίνει"
+   },
+   {
+    "line": "429b16",
+    "gr": "ἄλλῳ δέ, ἤτοι χωριστῷ ἢ ὡς ἡ κεκλασμένη"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "A thing and its being are different in many cases.",
+    "line": "429b10",
+    "gr": "ἐπεὶ δ’ ἄλλο ἐστὶ τὸ μέγεθος καὶ τὸ μεγέθει εἶναι"
+   },
+   {
+    "why": "Flesh is not without matter, but is a this in a this, like the snub.",
+    "line": "429b13",
+    "gr": "ἡ γὰρ σὰρξ οὐκ ἄνευ τῆς ὕλης"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "what a thing is",
+    "term": "τὸ σαρκὶ εἶναι",
+    "group": 1,
+    "line": "429b12",
+    "gr": "τὸ σαρκὶ εἶναι"
+   },
+   {
+    "c": "mind",
+    "term": "ἄλλῳ κρίνει",
+    "group": 1,
+    "line": "429b16",
+    "gr": "ἄλλῳ δέ, ἤτοι χωριστῷ"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "429b14",
+    "gr": "οὐκ ἄνευ τῆς ὕλης"
+   },
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 1,
+    "line": "429b15",
+    "gr": "τὸ ψυχρὸν κρίνει"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 2,
+    "line": "429b16",
+    "gr": "ἤτοι χωριστῷ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He leaves standing whether it is a different thing or the same in a different condition, and does not explain how the bent and straightened line fits. The subject of 'judges' is not given.",
+  "other": ""
+ },
+ {
+  "from": "429b18",
+  "to": "429b22",
+  "starts": "πάλιν δ’ ἐπὶ",
+  "does": "argues",
+  "also": [
+   "sums up"
+  ],
+  "question": "By what do we judge the straight and the being of straight in things that are in abstraction?",
+  "claim": "Again, among things in abstraction the straight is like the snub, since it goes with the continuous; but what it is to be straight, if that and the straight are different, is something else (let it be twoness). So one judges it by something different, or in a different condition. In general, then, as things are separate from matter, so it is with what concerns mind.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429b20",
+    "gr": "ἑτέρῳ ἄρα ἢ ἑτέρως ἔχοντι κρίνει"
+   },
+   {
+    "line": "429b21",
+    "gr": "ὡς χωριστὰ τὰ πράγματα τῆς ὕλης, οὕτω καὶ τὰ περὶ τὸν νοῦν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The straight goes with the continuous, as the snub does with its matter.",
+    "line": "429b19",
+    "gr": "μετὰ συνεχοῦς γάρ"
+   },
+   {
+    "why": "What it is to be straight is something else, if the being of straight and the straight are different.",
+    "line": "429b19",
+    "gr": "τὸ δὲ τί ἦν εἶναι, εἰ ἔστιν ἕτερον τὸ εὐθεῖ εἶναι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mathematical object",
+    "term": "τὰ ἐν ἀφαιρέσει ὄντα",
+    "group": 1,
+    "line": "429b18",
+    "gr": "ἐπὶ τῶν ἐν ἀφαιρέσει ὄντων"
+   },
+   {
+    "c": "what a thing is",
+    "term": "τὸ τί ἦν εἶναι",
+    "group": 1,
+    "line": "429b19",
+    "gr": "τὸ δὲ τί ἦν εἶναι"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "429b22",
+    "gr": "τὰ περὶ τὸν νοῦν"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 2,
+    "line": "429b21",
+    "gr": "ὡς χωριστὰ τὰ πράγματα τῆς ὕλης"
+   },
+   {
+    "c": "the continuous",
+    "term": "συνεχές",
+    "group": 2,
+    "line": "429b19",
+    "gr": "μετὰ συνεχοῦς γάρ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The difference between the straight and its being stands under an 'if'. 'What concerns mind' in the general conclusion is not made more definite.",
+  "other": "'What concerns mind' may be the objects of mind, or the powers or conditions by which mind judges, which is how Smith takes it."
+ },
+ {
+  "from": "429b22",
+  "to": "429b26",
+  "starts": "ἀπορήσειε δ’ ἄν",
+  "does": "raises a question",
+  "also": [],
+  "question": "How will mind think, if it is simple, unaffected and has nothing in common with anything?",
+  "claim": "One might be puzzled: if mind is simple and unaffected and has nothing in common with anything, as Anaxagoras says, how will it think, if thinking is being acted on in some way?",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "429b24",
+    "gr": "πῶς νοήσει, εἰ τὸ νοεῖν πάσχειν τί ἐστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "One thing is held to act and another to be acted on in so far as something common belongs to both.",
+    "line": "429b25",
+    "gr": "ᾗ γάρ τι κοινὸν ἀμφοῖν ὑπάρχει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "429b23",
+    "gr": "εἰ ὁ νοῦς ἁπλοῦν ἐστὶ"
+   },
+   {
+    "c": "being unaffected",
+    "term": "ἀπαθής",
+    "group": 1,
+    "line": "429b23",
+    "gr": "καὶ ἀπαθὲς"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "429b25",
+    "gr": "νοεῖν πάσχειν τί ἐστιν"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "429b24",
+    "gr": "πῶς νοήσει"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind is simple and unaffected and has nothing in common with anything.",
+    "line": "429b23",
+    "gr": "μηθενὶ μηθὲν ἔχει κοινόν, ὥσπερ φησὶν Ἀναξαγόρας",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "'As Anaxagoras says' may cover only 'has nothing in common', or 'simple' and 'unaffected' as well."
+ },
+ {
+  "from": "429b26",
+  "to": "429b29",
+  "starts": "ἔτι δ’ εἰ",
+  "does": "raises a question",
+  "also": [],
+  "question": "Is mind itself an object of thought?",
+  "claim": "A further puzzle is whether mind itself is also an object of thought. Then either mind will belong to the other things, if mind is an object of thought not in virtue of something else and the object of thought is one in kind, or it will have something mixed in it that makes it an object of thought like the others.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "429b26",
+    "gr": "ἔτι δ’ εἰ νοητὸς καὶ αὐτός"
+   },
+   {
+    "line": "429b27",
+    "gr": "ἢ γὰρ τοῖς ἄλλοις νοῦς ὑπάρξει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "If it is an object of thought by itself, and that is one in kind, mind will belong to the other things.",
+    "line": "429b27",
+    "gr": "εἰ μὴ κατ’ ἄλλο αὐτὸς νοητός, ἓν δέ τι τὸ νοητὸν"
+   },
+   {
+    "why": "Otherwise it will have something mixed in that makes it an object of thought.",
+    "line": "429b28",
+    "gr": "ἢ μεμιγμένον τι ἕξει, ὃ ποιεῖ νοητὸν αὐτὸν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind thinking itself",
+    "term": "νοητὸς καὶ αὐτός",
+    "group": 1,
+    "line": "429b26",
+    "gr": "εἰ νοητὸς καὶ αὐτός"
+   },
+   {
+    "c": "object of thought",
+    "term": "νοητόν",
+    "group": 1,
+    "line": "429b28",
+    "gr": "τὸ νοητὸν εἴδει"
+   },
+   {
+    "c": "being unmixed",
+    "term": "μεμιγμένον",
+    "group": 2,
+    "line": "429b28",
+    "gr": "μεμιγμένον τι ἕξει"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "It can be read as 'whether it is an object of thought', or as 'how, if it is one, this is possible'."
+ },
+ {
+  "from": "429b29",
+  "to": "430a2",
+  "starts": "ἢ τὸ μὲν",
+  "does": "answers",
+  "also": [],
+  "question": "How will mind think, if it is unaffected and has nothing in common with anything?",
+  "claim": "Or has being acted on in virtue of something common been sorted out already: mind is in a way potentially the objects of thought, but in actuality none of them before it thinks. It is so potentially in the way of a writing tablet on which nothing is written in actuality; this is what happens with mind.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς, ἀλλ’ ἐντελεχείᾳ οὐδέν"
+   },
+   {
+    "line": "430a1",
+    "gr": "ὥσπερ ἐν γραμματείῳ ᾧ μηθὲν ἐνυπάρχει ἐντελεχείᾳ γεγραμμένον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "429a15-24",
+    "line": "429b30",
+    "gr": "διῄρηται πρότερον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "429b31",
+    "gr": "ὁ νοῦς"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "429b30",
+    "gr": "ὅτι δυνάμει πώς ἐστι"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 2,
+    "line": "429b31",
+    "gr": "ἀλλ’ ἐντελεχείᾳ οὐδέν"
+   },
+   {
+    "c": "object of thought",
+    "term": "νοητόν",
+    "group": 1,
+    "line": "429b30",
+    "gr": "τὰ νοητὰ"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 2,
+    "line": "429b29",
+    "gr": "τὸ μὲν πάσχειν κατὰ κοινόν τι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The answer opens as a question ('or ...?'), and he does not spell out how being potentially the objects supplies the common element.",
+  "other": "'Has been sorted out already' may point to the general account of being acted on, or to what was said of mind at 429a15-24; the words that follow are closest to the latter."
+ },
+ {
+  "from": "430a2",
+  "to": "430a9",
+  "starts": "καὶ αὐτὸς δὲ",
+  "does": "answers",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Is mind itself an object of thought?",
+  "claim": "Mind is itself an object of thought as its objects are. Where things are without matter, what thinks and what is thought are the same. In things that have matter, each of the objects of thought is there potentially; so mind will not belong to them, but the object of thought will belong to mind. In passing he says that the cause of its not always thinking must be examined.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430a2",
+    "gr": "αὐτὸς δὲ νοητός ἐστιν ὥσπερ τὰ νοητά"
+   },
+   {
+    "line": "430a7",
+    "gr": "ὥστ’ ἐκείνοις μὲν οὐχ ὑπάρξει νοῦς"
+   },
+   {
+    "line": "430a8",
+    "gr": "ἐκείνῳ δὲ τὸ νοητὸν ὑπάρξει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "In things without matter what thinks and what is thought are the same, since contemplative knowledge and what is known in this way are the same.",
+    "line": "430a4",
+    "gr": "ἡ γὰρ ἐπιστήμη ἡ θεωρητικὴ καὶ τὸ οὕτως ἐπιστητὸν"
+   },
+   {
+    "why": "In things that have matter each object of thought is there potentially.",
+    "line": "430a6",
+    "gr": "ἐν δὲ τοῖς ἔχουσιν ὕλην δυνάμει ἕκαστον ἔστι τῶν νοητῶν"
+   },
+   {
+    "why": "Mind is a power of such things without their matter.",
+    "line": "430a7",
+    "gr": "ἄνευ γὰρ ὕλης δύναμις ὁ νοῦς τῶν τοιούτων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind thinking itself",
+    "term": "αὐτὸς νοητός",
+    "group": 1,
+    "line": "430a2",
+    "gr": "αὐτὸς δὲ νοητός ἐστιν"
+   },
+   {
+    "c": "object of thought",
+    "term": "νοητόν",
+    "group": 1,
+    "line": "430a3",
+    "gr": "ὥσπερ τὰ νοητά"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "430a3",
+    "gr": "ἐπὶ μὲν γὰρ τῶν ἄνευ ὕλης"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 2,
+    "line": "430a4",
+    "gr": "ἡ γὰρ ἐπιστήμη ἡ θεωρητικὴ"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 2,
+    "line": "430a6",
+    "gr": "δυνάμει ἕκαστον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He does not say outright which horn of the puzzle he rejects, or why. The aside at 430a5-6 raises a question of its own and leaves it.",
+  "other": "'It' at 430a8 (ἐκείνῳ) is taken as mind."
+ }
+]

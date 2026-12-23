@@ -1,0 +1,968 @@
+[
+ {
+  "from": "416b32",
+  "to": "416b34",
+  "starts": "Διωρισμένων δὲ τούτων",
+  "does": "states",
+  "also": [
+   "sets the plan"
+  ],
+  "question": "What is perception, speaking of all of it in common?",
+  "claim": "With these things settled, let us speak in common about all perception. Perception comes about in being moved and affected, as has been said, for it seems to be a sort of alteration.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "416b33",
+    "gr": "αἴσθησις ἐν τῷ κινεῖσθαί τε καὶ πάσχειν συμβαίνει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It seems to be a sort of alteration.",
+    "line": "416b34",
+    "gr": "δοκεῖ γὰρ ἀλλοίωσίς τις εἶναι"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "415b23-415b25",
+    "line": "416b34",
+    "gr": "καθάπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "416b32",
+    "gr": "κοινῇ περὶ πάσης αἰσθήσεως"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "416b33",
+    "gr": "ἐν τῷ κινεῖσθαί τε καὶ πάσχειν"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 1,
+    "line": "416b34",
+    "gr": "δοκεῖ γὰρ ἀλλοίωσίς τις εἶναι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The reason is only what 'seems' so, and 417b2-16 will limit both 'affected' and 'alteration'. I take the first statement as his own.",
+  "other": ""
+ },
+ {
+  "from": "416b35",
+  "to": "417a2",
+  "starts": "φασὶ δέ τινες",
+  "does": "reports a view",
+  "also": [],
+  "question": "Is like affected by like?",
+  "claim": "Some say that like is affected by like. How this is possible or impossible, he says, has been stated in the general discussion of acting and being acted on.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "416b35",
+    "gr": "τὸ ὅμοιον ὑπὸ τοῦ ὁμοίου πάσχειν"
+   },
+   {
+    "line": "417a1",
+    "gr": "τοῦτο δὲ πῶς δυνατὸν ἢ ἀδύνατον, εἰρήκαμεν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "417a1",
+    "gr": "ἐν τοῖς καθόλου λόγοις περὶ τοῦ ποιεῖν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιον",
+    "group": 1,
+    "line": "416b35",
+    "gr": "τὸ ὅμοιον ὑπὸ τοῦ ὁμοίου"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "417a2",
+    "gr": "περὶ τοῦ ποιεῖν καὶ πάσχειν"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "like is affected by like",
+    "line": "416b35",
+    "gr": "φασὶ δέ τινες καὶ τὸ ὅμοιον",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Possible or impossible' already hints that the view holds in one way and not in another, which 417a18-20 says outright."
+ },
+ {
+  "from": "417a2",
+  "to": "417a6",
+  "starts": "ἔχει δ’ ἀπορίαν",
+  "does": "raises a question",
+  "also": [],
+  "question": "Why is there no perception of the senses themselves, and why do they not yield perception without outside things?",
+  "claim": "There is a puzzle why no perception arises of the senses themselves, and why they do not produce perception without outside things, although fire, earth and the other elements are in them, and it is of these, in themselves or in what belongs to them incidentally, that there is perception.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "417a2",
+    "gr": "ἔχει δ’ ἀπορίαν διὰ τί"
+   },
+   {
+    "line": "417a3",
+    "gr": "τῶν αἰσθήσεων αὐτῶν οὐ γίνεται αἴσθησις"
+   },
+   {
+    "line": "417a4",
+    "gr": "ἄνευ τῶν ἔξω οὐ ποιοῦσιν αἴσθησιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The elements, which are what is perceived, are present in the senses.",
+    "line": "417a4",
+    "gr": "ἐνόντος πυρὸς καὶ γῆς καὶ τῶν ἄλλων στοιχείων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "417a4",
+    "gr": "οὐ ποιοῦσιν αἴσθησιν"
+   },
+   {
+    "c": "awareness of perceiving",
+    "term": "αἴσθησις",
+    "group": 3,
+    "line": "417a3",
+    "gr": "τῶν αἰσθήσεων αὐτῶν οὐ γίνεται αἴσθησις"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 2,
+    "line": "417a5",
+    "gr": "τῶν ἄλλων στοιχείων"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἴσθησις",
+    "group": 3,
+    "line": "417a4",
+    "gr": "ἐνόντος πυρὸς καὶ γῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'The senses' here may mean the sense organs, since they are said to have fire and earth in them."
+ },
+ {
+  "from": "417a6",
+  "to": "417a9",
+  "starts": "δῆλον οὖν ὅτι",
+  "does": "answers",
+  "also": [],
+  "question": "Why is there no perception of the senses themselves or without outside things?",
+  "claim": "So it is clear that the perceptive power is not in actuality but only in potentiality, and that is why it does not perceive, just as what can burn does not burn by itself without what can set it burning; otherwise it would have burned itself and needed no fire that actually is.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417a6",
+    "gr": "τὸ αἰσθητικὸν οὐκ ἔστιν ἐνεργείᾳ, ἀλλὰ δυνάμει μόνον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What can burn does not burn itself without what can set it burning, or it would need no actual fire.",
+    "line": "417a8",
+    "gr": "καυστὸν οὐ καίεται αὐτὸ καθ’ αὑτὸ ἄνευ τοῦ καυστικοῦ"
+   }
+  ],
+  "follows": "That perceiving needs something outside, already actual, to set it going.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 1,
+    "line": "417a6",
+    "gr": "ὅτι τὸ αἰσθητικὸν οὐκ ἔστιν ἐνεργείᾳ"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "417a7",
+    "gr": "ἀλλὰ δυνάμει μόνον"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "καυστικόν",
+    "group": 2,
+    "line": "417a8",
+    "gr": "ἄνευ τοῦ καυστικοῦ"
+   },
+   {
+    "c": "fire",
+    "term": "πῦρ",
+    "group": 2,
+    "line": "417a9",
+    "gr": "τοῦ ἐντελεχείᾳ πυρὸς ὄντος"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'It does not perceive' has no object in the Greek: it can mean that it does not perceive itself, or that it does not perceive unless something acts on it."
+ },
+ {
+  "from": "417a9",
+  "to": "417a14",
+  "starts": "ἐπειδὴ δὲ τὸ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "In what ways do we speak of perceiving and of perception?",
+  "claim": "We say 'perceive' in two ways: of what potentially hears and sees, even if it happens to be asleep, and of what is already active. So perception too would be said in two ways, as potential and as active, and likewise the perceptible, what is so potentially and what is so in activity.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417a10",
+    "gr": "τὸ αἰσθάνεσθαι λέγομεν διχῶς"
+   },
+   {
+    "line": "417a12",
+    "gr": "διχῶς ἂν λέγοιτο καὶ ἡ αἴσθησις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "We say that what has the power to hear and see hears and sees, even asleep.",
+    "line": "417a11",
+    "gr": "ἀκούειν καὶ ὁρᾶν λέγομεν, κἂν τύχῃ καθεῦδον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "417a12",
+    "gr": "διχῶς ἂν λέγοιτο καὶ ἡ αἴσθησις"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "417a13",
+    "gr": "ὡς δυνάμει"
+   },
+   {
+    "c": "activity",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "417a13",
+    "gr": "ἡ δὲ ὡς ἐνεργείᾳ"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 2,
+    "line": "417a13",
+    "gr": "ὁμοίως δὲ καὶ τὸ αἰσθητόν"
+   },
+   {
+    "c": "sleep and waking",
+    "term": "ὕπνος",
+    "group": 2,
+    "line": "417a11",
+    "gr": "κἂν τύχῃ καθεῦδον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The Greek printed says the perceptible (αἰσθητόν) is likewise double. Smith's English speaks instead of being a sentient."
+ },
+ {
+  "from": "417a14",
+  "to": "417a17",
+  "starts": "πρῶτον μὲν οὖν",
+  "does": "sets the plan",
+  "also": [],
+  "question": "Are being affected, being moved and being active the same?",
+  "claim": "First let us speak as if being affected, being moved and being active were the same, for movement is a sort of activity, though an incomplete one, as has been said elsewhere.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "417a14",
+    "gr": "ὡς τοῦ αὐτοῦ ὄντος τοῦ πάσχειν καὶ τοῦ κινεῖσθαι"
+   },
+   {
+    "line": "417a16",
+    "gr": "ἔστιν ἡ κίνησις ἐνέργειά τις, ἀτελὴς μέντοι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Movement is a sort of activity, though incomplete.",
+    "line": "417a16",
+    "gr": "καὶ γὰρ ἔστιν ἡ κίνησις ἐνέργειά τις"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "417a17",
+    "gr": "καθάπερ ἐν ἑτέροις εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "417a16",
+    "gr": "ἡ κίνησις ἐνέργειά τις, ἀτελὴς μέντοι"
+   },
+   {
+    "c": "activity",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "417a15",
+    "gr": "καὶ τοῦ ἐνεργεῖν"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "417a15",
+    "gr": "τοῦ πάσχειν καὶ τοῦ κινεῖσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Only the sameness is supposed. That movement is an incomplete activity he asserts himself."
+ },
+ {
+  "from": "417a17",
+  "to": "417a20",
+  "starts": "πάντα δὲ πάσχει",
+  "does": "argues",
+  "also": [
+   "answers"
+  ],
+  "question": "Is a thing affected by its like or by its unlike?",
+  "claim": "Everything is affected and moved by what can act and is in activity. So in a way a thing is affected by its like and in a way by its unlike: what is being affected is unlike, but once affected it is like.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417a17",
+    "gr": "πάντα δὲ πάσχει καὶ κινεῖται ὑπὸ τοῦ ποιητικοῦ"
+   },
+   {
+    "line": "417a20",
+    "gr": "πάσχει μὲν γὰρ τὸ ἀνόμοιον, πεπονθὸς δ’ ὅμοιόν ἐστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What acts is something in activity.",
+    "line": "417a18",
+    "gr": "ὑπὸ τοῦ ποιητικοῦ καὶ ἐνεργείᾳ ὄντος"
+   },
+   {
+    "why": "What is being affected is unlike, and when it has been affected it is like.",
+    "line": "417a20",
+    "gr": "πάσχει μὲν γὰρ τὸ ἀνόμοιον"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "416b35-417a2; 416a29-416b9",
+    "line": "417a19",
+    "gr": "καθάπερ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιον",
+    "group": 1,
+    "line": "417a20",
+    "gr": "πεπονθὸς δ’ ὅμοιόν ἐστιν"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "417a17",
+    "gr": "πάντα δὲ πάσχει καὶ κινεῖται"
+   },
+   {
+    "c": "activity",
+    "term": "ἐνέργεια",
+    "group": 4,
+    "line": "417a18",
+    "gr": "καὶ ἐνεργείᾳ ὄντος"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'As we said' may point to the remark at 416b35-417a2 or to what was said of food at 416b3-9."
+ },
+ {
+  "from": "417a21",
+  "to": "417b2",
+  "starts": "διαιρετέον δὲ καὶ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "In how many ways is something potential or actual?",
+  "claim": "Potentiality and actuality must also be divided, for so far we spoke of them without qualification. A man is a knower because man is among the things that have knowledge, or because he already has grammar; both are potentially so but not in the same way, the one because his kind and matter are such, the other because he can contemplate when he wishes if nothing outside prevents. The one who is now contemplating is in actuality and in the chief sense knows this A. The first two become active knowers differently, one by being altered through learning, often from a contrary state, the other by going from having and not using to using.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417a21",
+    "gr": "διαιρετέον δὲ καὶ περὶ δυνάμεως καὶ ἐντελεχείας"
+   },
+   {
+    "line": "417a26",
+    "gr": "ἑκάτερος δὲ τούτων οὐ τὸν αὐτὸν τρόπον δυνατός ἐστιν"
+   },
+   {
+    "line": "417a29",
+    "gr": "ἐντελεχείᾳ ὢν καὶ κυρίως ἐπιστάμενος τόδε τὸ Α"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "So far we spoke of them without qualification.",
+    "line": "417a21",
+    "gr": "νῦν γὰρ ἁπλῶς ἐλέγομεν περὶ αὐτῶν"
+   },
+   {
+    "why": "One is able because his kind and matter are such, the other because he can contemplate when he wishes.",
+    "line": "417a27",
+    "gr": "ὁ μὲν ὅτι τὸ γένος τοιοῦτον καὶ ἡ ὕλη"
+   }
+  ],
+  "follows": "That the middle one, who has the knowledge without using it, is what 412a10-11 called actuality in the way knowledge is. He does not refer to it here.",
+  "points": [
+   {
+    "to": "back",
+    "where": "417a6-417a20",
+    "line": "417a22",
+    "gr": "ἁπλῶς ἐλέγομεν περὶ αὐτῶν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "417a21",
+    "gr": "περὶ δυνάμεως καὶ ἐντελεχείας"
+   },
+   {
+    "c": "first and second actuality",
+    "term": "ἐντελέχεια",
+    "group": 1,
+    "line": "417a29",
+    "gr": "ἐντελεχείᾳ ὢν καὶ κυρίως ἐπιστάμενος"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 2,
+    "line": "417a24",
+    "gr": "τῶν ἐπιστημόνων καὶ ἐχόντων ἐπιστήμην"
+   },
+   {
+    "c": "learning",
+    "term": "μάθησις",
+    "group": 2,
+    "line": "417a31",
+    "gr": "διὰ μαθήσεως ἀλλοιωθεὶς"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 2,
+    "line": "417a31",
+    "gr": "ἀλλοιωθεὶς καὶ πολλάκις ἐξ ἐναντίας"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Line 417a30a is a supplement by the editor. Without it: both the first are knowers potentially, but the one by being altered through learning, the other in another way."
+ },
+ {
+  "from": "417b2",
+  "to": "417b9",
+  "starts": "οὐκ ἔστι δ’",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Is being affected one single thing, and is coming to use knowledge an alteration?",
+  "claim": "Being affected is not one simple thing either: one sort is a destruction by the contrary, the other rather a preservation of what is potentially by what is actually and is like it, as potentiality is to actuality. What has knowledge comes to contemplate, and this is either not an alteration, since it is an advance into itself and into actuality, or another kind of alteration. So it is not well to say that one who thinks is altered when thinking, any more than a builder when building.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417b2",
+    "gr": "οὐκ ἔστι δ’ ἁπλοῦν οὐδὲ τὸ πάσχειν"
+   },
+   {
+    "line": "417b3",
+    "gr": "φθορά τις ὑπὸ τοῦ ἐναντίου, τὸ δὲ σωτηρία μᾶλλον"
+   },
+   {
+    "line": "417b6",
+    "gr": "ὅπερ ἢ οὐκ ἔστιν ἀλλοιοῦσθαι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Going from having knowledge to contemplating is an advance into itself and into actuality.",
+    "line": "417b6",
+    "gr": "εἰς αὑτὸ γὰρ ἡ ἐπίδοσις καὶ εἰς ἐντελέχειαν"
+   },
+   {
+    "why": "A builder is not altered when building.",
+    "line": "417b9",
+    "gr": "ὥσπερ οὐδὲ τὸν οἰκοδόμον ὅταν οἰκοδομῇ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "417b2",
+    "gr": "οὐκ ἔστι δ’ ἁπλοῦν οὐδὲ τὸ πάσχειν"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 1,
+    "line": "417b7",
+    "gr": "ἢ ἕτερον γένος ἀλλοιώσεως"
+   },
+   {
+    "c": "preservation",
+    "term": "σωτηρία",
+    "group": 1,
+    "line": "417b3",
+    "gr": "σωτηρία μᾶλλον ὑπὸ τοῦ ἐντελεχείᾳ ὄντος"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 2,
+    "line": "417b5",
+    "gr": "θεωροῦν γὰρ γίνεται τὸ ἔχον τὴν ἐπιστήμην"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 2,
+    "line": "417b7",
+    "gr": "ἐπίδοσις καὶ εἰς ἐντελέχειαν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Either not an alteration or another kind of alteration' is left as an alternative. The next sentence, that it is not well to call it being altered, leans to the first."
+ },
+ {
+  "from": "417b9",
+  "to": "417b16",
+  "starts": "τὸ μὲν οὖν",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Are being taught and coming to use knowledge ways of being altered?",
+  "claim": "What leads to actuality from potentiality in thinking and understanding should rightly have another name than teaching. What learns, from being potentially so, and takes knowledge from one who actually has it and can teach, either should not be said to be affected at all, or there are two ways of alteration, one a change to conditions of lack, the other a change to settled states and to a thing's nature.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417b11",
+    "gr": "οὐ διδασκαλίαν ἀλλ’ ἑτέραν ἐπωνυμίαν ἔχειν δίκαιον"
+   },
+   {
+    "line": "417b14",
+    "gr": "ἢ δύο τρόπους εἶναι ἀλλοιώσεως"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "417b2-417b7",
+    "line": "417b14",
+    "gr": "ὥσπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 1,
+    "line": "417b14",
+    "gr": "δύο τρόπους εἶναι ἀλλοιώσεως"
+   },
+   {
+    "c": "learning",
+    "term": "μανθάνειν",
+    "group": 1,
+    "line": "417b12",
+    "gr": "μανθάνον καὶ λαμβάνον ἐπιστήμην"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "417b14",
+    "gr": "πάσχειν φατέον"
+   },
+   {
+    "c": "settled state",
+    "term": "ἕξις",
+    "group": 2,
+    "line": "417b16",
+    "gr": "τὴν ἐπὶ τὰς ἕξεις καὶ τὴν φύσιν"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 2,
+    "line": "417b10",
+    "gr": "τὸ νοοῦν καὶ φρονοῦν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "At 417a31 the learner was said to be altered, often from a contrary state. Here he offers either to drop 'affected' or to mark a second kind, and does not choose. 'As has been said' is bracketed by the editor.",
+  "other": "The two last changes can be read as two kinds of alteration of which learning is the second. He leaves standing whether to say that or to refuse 'being affected' for learning."
+ },
+ {
+  "from": "417b16",
+  "to": "417b19",
+  "starts": "τοῦ δ’ αἰσθητικοῦ",
+  "does": "states",
+  "also": [],
+  "question": "At which stage of potentiality is what can perceive?",
+  "claim": "In what can perceive, the first change is brought about by the parent, and once born it already has perceiving in the way one has knowledge. Active perceiving is spoken of like contemplating.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417b17",
+    "gr": "πρώτη μεταβολὴ γίνεται ὑπὸ τοῦ γεννῶντος"
+   },
+   {
+    "line": "417b18",
+    "gr": "ἔχει ἤδη, ὥσπερ ἐπιστήμην, καὶ τὸ αἰσθάνεσθαι"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 1,
+    "line": "417b16",
+    "gr": "τοῦ δ’ αἰσθητικοῦ ἡ μὲν πρώτη μεταβολὴ"
+   },
+   {
+    "c": "first and second actuality",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "417b18",
+    "gr": "τὸ κατ’ ἐνέργειαν δὲ ὁμοίως λέγεται τῷ θεωρεῖν"
+   },
+   {
+    "c": "reproduction",
+    "term": "γεννᾶν",
+    "group": 2,
+    "line": "417b17",
+    "gr": "ὑπὸ τοῦ γεννῶντος"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 2,
+    "line": "417b18",
+    "gr": "ὥσπερ ἐπιστήμην"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "417b19",
+  "to": "417b28",
+  "starts": "διαφέρει δέ, ὅτι",
+  "does": "argues",
+  "also": [],
+  "question": "How does active perceiving differ from contemplating, so that one is up to us and the other not?",
+  "claim": "They differ in that what brings about the activity of perceiving is outside, the visible, the audible and the other perceptibles. The cause is that active perception is of particulars, while knowledge is of universals, which are in a way in the soul itself. So thinking is up to one when one wishes, but perceiving is not, since the perceptible must be there; and it is the same with the kinds of knowledge that are of perceptible things. There may be another occasion to make this clear.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417b20",
+    "gr": "τοῦ μὲν τὰ ποιητικὰ τῆς ἐνεργείας ἔξωθεν"
+   },
+   {
+    "line": "417b22",
+    "gr": "τῶν καθ’ ἕκαστον ἡ κατ’ ἐνέργειαν αἴσθησις"
+   },
+   {
+    "line": "417b23",
+    "gr": "ταῦτα δ’ ἐν αὐτῇ πώς ἐστι τῇ ψυχῇ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Perception is of particulars, knowledge of universals.",
+    "line": "417b22",
+    "gr": "τῶν καθ’ ἕκαστον ἡ κατ’ ἐνέργειαν αἴσθησις"
+   },
+   {
+    "why": "The perceptible must be present.",
+    "line": "417b25",
+    "gr": "ἀναγκαῖον γὰρ ὑπάρχειν τὸ αἰσθητόν"
+   },
+   {
+    "why": "Perceptible things are particular and outside.",
+    "line": "417b27",
+    "gr": "ὅτι τὰ αἰσθητὰ τῶν καθ’ ἕκαστα καὶ τῶν ἔξωθεν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "",
+    "line": "417b28",
+    "gr": "καιρὸς γένοιτ’ ἂν καὶ εἰςαῦθις"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "417b22",
+    "gr": "ἡ κατ’ ἐνέργειαν αἴσθησις"
+   },
+   {
+    "c": "universal",
+    "term": "καθόλου",
+    "group": 1,
+    "line": "417b23",
+    "gr": "τῶν καθόλου· ταῦτα δ’ ἐν αὐτῇ πώς ἐστι"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 1,
+    "line": "417b22",
+    "gr": "ἡ δ’ ἐπιστήμη τῶν καθόλου"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "417b23",
+    "gr": "νοῆσαι μὲν ἐπ’ αὐτῷ, ὁπόταν βούληται"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 1,
+    "line": "417b25",
+    "gr": "ἀναγκαῖον γὰρ ὑπάρχειν τὸ αἰσθητόν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'In a way in the soul itself' is not explained: the 'in a way' (πως) is left open."
+ },
+ {
+  "from": "417b29",
+  "to": "418a3",
+  "starts": "νῦν δὲ διωρίσθω",
+  "does": "sums up",
+  "also": [],
+  "question": "In which sense is what can perceive potential, and by what words should its change be called?",
+  "claim": "For now let this much be settled: 'potential' is not one simple thing, but is said as we might say a boy can be a general, and as we say it of one of full age, and what can perceive is so in this way. Since the difference between them has no name, though it has been settled that and how they differ, one must use 'be affected' and 'be altered' as if they were the proper words.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "417b29",
+    "gr": "οὐχ ἁπλοῦ ὄντος τοῦ δυνάμει λεγομένου"
+   },
+   {
+    "line": "418a2",
+    "gr": "χρῆσθαι ἀναγκαῖον τῷ πάσχειν καὶ ἀλλοιοῦσθαι ὡς κυρίοις ὀνόμασιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The difference has no name.",
+    "line": "418a1",
+    "gr": "ἐπεὶ δ’ ἀνώνυμος αὐτῶν ἡ διαφορά"
+   }
+  ],
+  "follows": "That what can perceive is potential in the second way, like the man of full age. This fits 417b17-18, but here the text says only 'is so in this way'.",
+  "points": [
+   {
+    "to": "back",
+    "where": "417a21-417b16",
+    "line": "418a1",
+    "gr": "διώρισται δὲ περὶ αὐτῶν ὅτι ἕτερα"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "417b29",
+    "gr": "οὐχ ἁπλοῦ ὄντος τοῦ δυνάμει λεγομένου"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 1,
+    "line": "417b31",
+    "gr": "οὕτως ἔχει τὸ αἰσθητικόν"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 1,
+    "line": "418a3",
+    "gr": "πάσχειν καὶ ἀλλοιοῦσθαι"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "418a2",
+    "gr": "χρῆσθαι ἀναγκαῖον τῷ πάσχειν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "'So' (οὕτως) could take up the second case alone or the whole twofold division.",
+  "other": ""
+ },
+ {
+  "from": "418a3",
+  "to": "418a6",
+  "starts": "τὸ δ’ αἰσθητικὸν",
+  "does": "sums up",
+  "also": [],
+  "question": "How does what can perceive stand to what is perceived?",
+  "claim": "What can perceive is potentially such as the perceptible already is in actuality, as has been said. It is affected while it is not like, and when it has been affected it has been made like and is such as that is.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a3",
+    "gr": "τὸ δ’ αἰσθητικὸν δυνάμει ἐστὶν οἷον τὸ αἰσθητὸν"
+   },
+   {
+    "line": "418a5",
+    "gr": "πεπονθὸς δ’ ὡμοίωται καὶ ἔστιν οἷον ἐκεῖνο"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "417a6-417a20",
+    "line": "418a4",
+    "gr": "καθάπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 1,
+    "line": "418a3",
+    "gr": "τὸ δ’ αἰσθητικὸν δυνάμει ἐστὶν"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 1,
+    "line": "418a4",
+    "gr": "οἷον τὸ αἰσθητὸν ἤδη ἐντελεχείᾳ"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιον",
+    "group": 1,
+    "line": "418a5",
+    "gr": "πάσχει μὲν οὖν οὐχ ὅμοιον ὄν"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "418a4",
+    "gr": "δυνάμει ἐστὶν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

@@ -1,0 +1,1456 @@
+[
+ {
+  "from": "405b31",
+  "to": "406a4",
+  "starts": "Ἐπισκεπτέον δὲ πρῶτον",
+  "does": "sets the plan",
+  "also": [
+   "states"
+  ],
+  "question": "Can movement belong to the soul at all?",
+  "claim": "Movement is to be examined first. Perhaps it is not only false that the soul's substance is what those say who call it what moves itself or can cause movement, but impossible that movement should belong to it. That what causes movement need not itself be moved has been said before.",
+  "voice": "tentative",
+  "rests_on": [
+   {
+    "line": "405b31",
+    "gr": "Ἐπισκεπτέον δὲ πρῶτον μὲν περὶ κινήσεως"
+   },
+   {
+    "line": "406a2",
+    "gr": "ἕν τι τῶν ἀδυνάτων τὸ ὑπάρχειν αὐτῇ κίνησιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What causes movement need not be moved itself, as was said before.",
+    "line": "406a3",
+    "gr": "οὐκ ἀναγκαῖον τὸ κινοῦν καὶ αὐτὸ κινεῖσθαι"
+   }
+  ],
+  "follows": "The remark on the mover takes away the ground on which some said the soul must be moved (403b29); he does not say so here.",
+  "points": [
+   {
+    "to": "back",
+    "where": "",
+    "line": "406a3",
+    "gr": "πρότερον εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "405b31",
+    "gr": "περὶ κινήσεως"
+   },
+   {
+    "c": "self-motion",
+    "term": "κινεῖν ἑαυτό",
+    "group": 1,
+    "line": "406a1",
+    "gr": "τὸ κινοῦν ἑαυτὸ"
+   },
+   {
+    "c": "order of inquiry",
+    "term": "ἐπισκεπτέον",
+    "group": 2,
+    "line": "405b31",
+    "gr": "Ἐπισκεπτέον δὲ πρῶτον"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 2,
+    "line": "405b32",
+    "gr": "τὴν οὐσίαν αὐτῆς"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who say the soul is what moves itself or can cause movement",
+    "said": "That is what the soul's substance is.",
+    "line": "406a1",
+    "gr": "ψυχὴν εἶναι τὸ κινοῦν ἑαυτὸ",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "ἴσως ('perhaps') covers both the falsehood and the impossibility. The remark on the mover is stated flatly, and the place it refers to is not in the text before this.",
+  "other": ""
+ },
+ {
+  "from": "406a4",
+  "to": "406a12",
+  "starts": "διχῶς δὲ κινουμένου",
+  "does": "draws a distinction",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Is the soul moved in itself?",
+  "claim": "Everything moved is moved either by way of something else or in itself. Things are moved by way of something else when they are in a thing that is moved, like sailors in a ship: the ship is moved in itself, they are not. Given these two senses, what is now examined is whether the soul is moved in itself and shares in movement.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "406a4",
+    "gr": "διχῶς δὲ κινουμένου παντός"
+   },
+   {
+    "line": "406a11",
+    "gr": "νῦν ἐπισκοποῦμεν περὶ τῆς ψυχῆς εἰ καθ’ αὑτὴν κινεῖται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Sailors are not moved as the ship is, since the feet's own movement, walking, is not then theirs.",
+    "line": "406a8",
+    "gr": "δῆλον δ’ ἐπὶ τῶν μορίων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κινεῖσθαι",
+    "group": 1,
+    "line": "406a10",
+    "gr": "διχῶς δὴ λεγομένου τοῦ κινεῖσθαι"
+   },
+   {
+    "c": "moved in itself or by way of another",
+    "term": "καθ’ αὑτό",
+    "group": 1,
+    "line": "406a5",
+    "gr": "ἢ καθ’ αὑτό"
+   },
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "406a11",
+    "gr": "περὶ τῆς ψυχῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The distinction is asserted; whether the soul is moved in itself is still only asked."
+ },
+ {
+  "from": "406a12",
+  "to": "406a22",
+  "starts": "τεσσάρων δὲ κινήσεων",
+  "does": "objects",
+  "also": [],
+  "question": "If the soul is moved by nature, must it have a place?",
+  "claim": "There are four movements, change of place, alteration, wasting and growth, so the soul would have one, several or all. If it is moved not incidentally, movement belongs to it by nature, and so does place, since all these are in place. And if its substance is to move itself, being moved is not incidental to it as it is to the white or the three-cubit thing; so it will have a place.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "406a14",
+    "gr": "εἰ δὲ κινεῖται μὴ κατὰ συμβεβηκός"
+   },
+   {
+    "line": "406a21",
+    "gr": "τῆς δὲ ψυχῆς ἔσται, εἴπερ φύσει κινήσεως μετέχει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "All the movements named are in place.",
+    "line": "406a16",
+    "gr": "πᾶσαι γὰρ αἱ λεχθεῖσαι κινήσεις ἐν τόπῳ"
+   },
+   {
+    "why": "The white and the three-cubit are moved only because the body they belong to is moved, and so have no place.",
+    "line": "406a20",
+    "gr": "ᾧ γὰρ ὑπάρχουσιν, ἐκεῖνο κινεῖται, τὸ σῶμα"
+   }
+  ],
+  "follows": "That it is absurd for the soul to have a place is left for the reader to see.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "406a12",
+    "gr": "τεσσάρων δὲ κινήσεων οὐσῶν"
+   },
+   {
+    "c": "place",
+    "term": "τόπος",
+    "group": 1,
+    "line": "406a21",
+    "gr": "οὐκ ἔστι τόπος αὐτῶν"
+   },
+   {
+    "c": "self-motion",
+    "term": "κινεῖν ἑαυτήν",
+    "group": 1,
+    "line": "406a17",
+    "gr": "τὸ κινεῖν ἑαυτήν"
+   },
+   {
+    "c": "attribute",
+    "term": "συμβεβηκός",
+    "group": 2,
+    "line": "406a19",
+    "gr": "κατὰ συμβεβηκός"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 3,
+    "line": "406a13",
+    "gr": "φορᾶς ἀλλοιώσεως φθίσεως αὐξήσεως"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who say the soul's substance is to move itself",
+    "said": "The substance of the soul is to move itself.",
+    "line": "406a17",
+    "gr": "ἡ οὐσία τῆς ψυχῆς τὸ κινεῖν ἑαυτήν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "He draws the consequence but does not call it impossible here; that it is meant as an objection comes from the opening of the chapter. 'Rejected' also rests on that opening.",
+  "other": ""
+ },
+ {
+  "from": "406a22",
+  "to": "406a27",
+  "starts": "ἔτι δ’ εἰ",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "If the soul is moved by nature, can it also be moved and be at rest by force?",
+  "claim": "If it is moved by nature, it could be moved by force too, and the other way about, and the same holds of rest. But what forced movements and rests of the soul would be is not easy to say even for those willing to make something up.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "406a22",
+    "gr": "εἰ φύσει κινεῖται, κἂν βίᾳ κινηθείη"
+   },
+   {
+    "line": "406a27",
+    "gr": "οὐδὲ πλάττειν βουλομένοις ῥᾴδιον ἀποδοῦναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "A thing rests by nature where it is moved by nature, and by force where it is moved by force.",
+    "line": "406a24",
+    "gr": "εἰς ὃ γὰρ κινεῖται φύσει, καὶ ἠρεμεῖ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "406a26",
+    "gr": "βίαιοι τῆς ψυχῆς κινήσεις"
+   },
+   {
+    "c": "rest",
+    "term": "ἠρεμία",
+    "group": 1,
+    "line": "406a24",
+    "gr": "περὶ ἠρεμίας"
+   },
+   {
+    "c": "force",
+    "term": "βία",
+    "group": 1,
+    "line": "406a22",
+    "gr": "κἂν βίᾳ κινηθείη"
+   },
+   {
+    "c": "nature",
+    "term": "φύσις",
+    "group": 4,
+    "line": "406a22",
+    "gr": "εἰ φύσει κινεῖται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The last remark, that such movements are hard to describe, is his own assertion."
+ },
+ {
+  "from": "406a27",
+  "to": "406a30",
+  "starts": "ἔτι δ’ εἰ",
+  "does": "objects",
+  "also": [],
+  "question": "If the soul moves up or down, will it be one of the simple bodies?",
+  "claim": "If the soul is to move upward it will be fire, if downward, earth, since these movements belong to these bodies. The same argument holds of those in between.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "406a28",
+    "gr": "εἰ μὲν ἄνω κινήσεται, πῦρ ἔσται, εἰ δὲ κάτω, γῆ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Upward and downward are the movements of these bodies.",
+    "line": "406a28",
+    "gr": "τούτων γὰρ τῶν σωμάτων αἱ κινήσεις αὗται"
+   }
+  ],
+  "follows": "That the soul is none of these bodies is not said here.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κινεῖσθαι",
+    "group": 1,
+    "line": "406a28",
+    "gr": "εἰ μὲν ἄνω κινήσεται"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 2,
+    "line": "406a28",
+    "gr": "πῦρ ἔσται, εἰ δὲ κάτω, γῆ"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "406a29",
+    "gr": "τῶν σωμάτων αἱ κινήσεις αὗται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "406a30",
+  "to": "406b5",
+  "starts": "ἔτι δ’ ἐπεὶ",
+  "does": "objects",
+  "also": [],
+  "question": "If the soul moves the body with its own movements, could it leave the body and return?",
+  "claim": "Since the soul appears to move the body, it is reasonable that it moves it with the movements it has itself, and then the soul has the movement the body has. The body moves by change of place, so the soul too would change place with the body, as a whole or in its parts. If that is possible, it could go out and come in again, and it would follow that dead animals rise again.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "406b2",
+    "gr": "ὥστε καὶ ἡ ψυχὴ μεταβάλλοι ἂν κατὰ τὸ σῶμα"
+   },
+   {
+    "line": "406b3",
+    "gr": "καὶ ἐξελθοῦσαν εἰσιέναι πάλιν ἐνδέχοιτ’ ἄν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is reasonable that the soul moves the body with the movements it has itself.",
+    "line": "406a31",
+    "gr": "ταύτας εὔλογον κινεῖν τὰς κινήσεις"
+   },
+   {
+    "why": "The body is moved by change of place.",
+    "line": "406b1",
+    "gr": "τὸ δὲ σῶμα κινεῖται φορᾷ"
+   }
+  ],
+  "follows": "That the dead do not rise, so that the starting point fails, is left unsaid.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "406a30",
+    "gr": "φαίνεται κινοῦσα τὸ σῶμα"
+   },
+   {
+    "c": "change and motion",
+    "term": "φορά",
+    "group": 1,
+    "line": "406b1",
+    "gr": "κινεῖται φορᾷ"
+   },
+   {
+    "c": "death",
+    "term": "τεθνεώς",
+    "group": 3,
+    "line": "406b5",
+    "gr": "ἀνίστασθαι τὰ τεθνεῶτα τῶν ζῴων"
+   },
+   {
+    "c": "place",
+    "term": "μεθίστασθαι",
+    "group": 2,
+    "line": "406b3",
+    "gr": "κατὰ μόρια μεθισταμένη"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The step that the soul moves the body with its own movements is called reasonable, so it might be taken as his own; later in the chapter he says the soul moves the animal in another way.",
+  "other": ""
+ },
+ {
+  "from": "406b5",
+  "to": "406b11",
+  "starts": "τὴν δὲ κατὰ",
+  "does": "argues",
+  "also": [],
+  "question": "Can the soul be moved by something else?",
+  "claim": "The soul could be moved incidentally by something else, since the animal could be pushed by force. But what has being moved by itself in its substance need not be moved by another, except incidentally, just as what is good in itself is not good for something else. One would say that the soul is moved most of all by perceptible things, if it is moved.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "406b7",
+    "gr": "οὐ δεῖ δὲ ᾧ τὸ ὑφ’ ἑαυτοῦ κινεῖσθαι"
+   },
+   {
+    "line": "406b10",
+    "gr": "μάλιστα φαίη τις ἂν ὑπὸ τῶν αἰσθητῶν κινεῖσθαι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The animal could be pushed by force.",
+    "line": "406b6",
+    "gr": "ὠσθείη γὰρ ἂν βίᾳ τὸ ζῷον"
+   },
+   {
+    "why": "What is good in itself is not good because of or for another.",
+    "line": "406b9",
+    "gr": "τὸ καθ’ αὑτὸ ἀγαθὸν ἢ δι’ αὑτό"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κινεῖσθαι",
+    "group": 1,
+    "line": "406b6",
+    "gr": "κἂν ὑφ’ ἑτέρου κινοῖτο"
+   },
+   {
+    "c": "self-motion",
+    "term": "ὑφ’ ἑαυτοῦ κινεῖσθαι",
+    "group": 1,
+    "line": "406b7",
+    "gr": "τὸ ὑφ’ ἑαυτοῦ κινεῖσθαι"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 2,
+    "line": "406b10",
+    "gr": "ὑπὸ τῶν αἰσθητῶν κινεῖσθαι"
+   },
+   {
+    "c": "good",
+    "term": "ἀγαθόν",
+    "group": 3,
+    "line": "406b9",
+    "gr": "τὸ καθ’ αὑτὸ ἀγαθὸν"
+   },
+   {
+    "c": "force",
+    "term": "βία",
+    "group": 3,
+    "line": "406b6",
+    "gr": "βίᾳ"
+   }
+  ],
+  "views": [
+   {
+    "who": "someone (one might say)",
+    "said": "If the soul is moved, it is moved most of all by perceptible things.",
+    "line": "406b10",
+    "gr": "μάλιστα φαίη τις ἂν ὑπὸ τῶν αἰσθητῶν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "οὐ δεῖ can mean 'need not' or 'must not'. How the remark about perceptible things joins the argument is not said.",
+  "other": "It may be an objection: a self-mover would not be moved by another, yet if the soul is moved at all, it is by perceptible things."
+ },
+ {
+  "from": "406b11",
+  "to": "406b15",
+  "starts": "ἀλλὰ μὴν καὶ",
+  "does": "objects",
+  "also": [],
+  "question": "If the soul moves itself, does it depart from its own substance?",
+  "claim": "If the soul moves itself, it would itself be moved. So if every movement is a stepping out of the moved thing in the respect in which it is moved, the soul would step out of its substance, unless it moves itself only incidentally and not by a movement that belongs to its substance in itself.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "406b13",
+    "gr": "καὶ ἡ ψυχὴ ἐξίσταιτ’ ἂν ἐκ τῆς οὐσίας"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Every movement is a stepping out of the moved thing as it is moved.",
+    "line": "406b12",
+    "gr": "εἰ πᾶσα κίνησις ἔκστασίς ἐστι τοῦ κινουμένου"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "self-motion",
+    "term": "κινεῖν αὑτήν",
+    "group": 1,
+    "line": "406b11",
+    "gr": "εἰ κινεῖ γε αὐτὴ αὑτήν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "406b12",
+    "gr": "πᾶσα κίνησις ἔκστασίς ἐστι"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 1,
+    "line": "406b14",
+    "gr": "ἐκ τῆς οὐσίας"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The last clause (406b15) can be joined in two ways: as a contrast inside the 'unless', or as a statement of what the opponents hold.",
+  "other": ""
+ },
+ {
+  "from": "406b15",
+  "to": "406b22",
+  "starts": "ἔνιοι δὲ καὶ",
+  "does": "reports a view",
+  "also": [],
+  "question": "How does the soul move the body, according to Democritus?",
+  "claim": "Some say the soul moves the body it is in as it is moved itself. Democritus is one, speaking much like the comic poet Philippus, who says Daedalus made the wooden Aphrodite move by pouring in quicksilver. Democritus says the indivisible spheres, being moved because by nature they never stay still, drag along and move the whole body.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "406b15",
+    "gr": "ἔνιοι δὲ καὶ κινεῖν φασι τὴν ψυχὴν τὸ σῶμα"
+   },
+   {
+    "line": "406b20",
+    "gr": "κινουμένας γάρ φησι τὰς ἀδιαιρέτους σφαίρας"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The spheres by nature never stay still, and drag the body with them.",
+    "line": "406b21",
+    "gr": "διὰ τὸ πεφυκέναι μηδέποτε μένειν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "406b16",
+    "gr": "κινεῖν φασι τὴν ψυχὴν τὸ σῶμα"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινεῖν",
+    "group": 1,
+    "line": "406b22",
+    "gr": "κινεῖν τὸ σῶμα πᾶν"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Δημόκριτος",
+    "group": 2,
+    "line": "406b17",
+    "gr": "οἷον Δημόκριτος"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "The soul's indivisible spheres are always moving and drag and move the whole body.",
+    "line": "406b20",
+    "gr": "κινουμένας γάρ φησι τὰς ἀδιαιρέτους σφαίρας",
+    "taken": "rejected"
+   },
+   {
+    "who": "Philippus the comic poet",
+    "said": "Daedalus made the wooden Aphrodite move by pouring in quicksilver.",
+    "line": "406b18",
+    "gr": "φησὶ γὰρ τὸν Δαίδαλον κινουμένην ποιῆσαι",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "406b22",
+  "to": "406b25",
+  "starts": "ἡμεῖς δ’ ἐρωτήσομεν",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Do the same moving spheres also make the body rest, and how does the soul move the animal?",
+  "claim": "We shall ask whether this same thing also produces rest; how it will do so is hard or even impossible to say. In general the soul does not appear to move the animal in this way, but through some choice and thought.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "406b22",
+    "gr": "ἡμεῖς δ’ ἐρωτήσομεν εἰ καὶ ἠρέμησιν ποιεῖ τοῦτο αὐτό"
+   },
+   {
+    "line": "406b24",
+    "gr": "οὐχ οὕτω φαίνεται κινεῖν ἡ ψυχὴ τὸ ζῷον"
+   },
+   {
+    "line": "406b25",
+    "gr": "ἀλλὰ διὰ προαιρέσεώς τινος καὶ νοήσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "How such spheres would produce rest is hard or impossible to say.",
+    "line": "406b23",
+    "gr": "πῶς δὲ ποιήσει, χαλεπὸν ἢ καὶ ἀδύνατον εἰπεῖν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "κινεῖν",
+    "group": 1,
+    "line": "406b24",
+    "gr": "κινεῖν ἡ ψυχὴ τὸ ζῷον"
+   },
+   {
+    "c": "choice and deliberation",
+    "term": "προαίρεσις",
+    "group": 1,
+    "line": "406b25",
+    "gr": "διὰ προαιρέσεώς τινος"
+   },
+   {
+    "c": "thinking",
+    "term": "νόησις",
+    "group": 1,
+    "line": "406b25",
+    "gr": "νοήσεως"
+   },
+   {
+    "c": "rest",
+    "term": "ἠρέμησις",
+    "group": 1,
+    "line": "406b22",
+    "gr": "καὶ ἠρέμησιν ποιεῖ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "406b26",
+  "to": "407a2",
+  "starts": "τὸν αὐτὸν δὲ",
+  "does": "reports a view",
+  "also": [],
+  "question": "How does the soul move the body, according to the Timaeus?",
+  "claim": "In the same way the Timaeus explains in natural terms that the soul moves the body: by being moved itself it moves the body, since it is woven together with it. The soul, put together from the elements and divided by the harmonic numbers so as to have an inborn sense of harmony, was bent from a straight line into a circle, divided into two circles joined at two points, and one of these into seven, as if the movements of the heaven were those of the soul.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "406b27",
+    "gr": "τῷ γὰρ κινεῖσθαι αὐτὴν καὶ τὸ σῶμα κινεῖν"
+   },
+   {
+    "line": "407a1",
+    "gr": "ὡς οὔσας τὰς τοῦ οὐρανοῦ φορὰς τὰς τῆς ψυχῆς κινήσεις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The soul is woven together with the body.",
+    "line": "406b27",
+    "gr": "διὰ τὸ συμπεπλέχθαι πρὸς αὐτό"
+   },
+   {
+    "why": "It was divided by harmonic numbers so as to have an inborn sense of harmony and so that the whole should move in tune.",
+    "line": "406b29",
+    "gr": "ὅπως αἴσθησίν τε σύμφυτον ἁρμονίας ἔχῃ"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "406b26",
+    "gr": "ὁ Τίμαιος φυσιολογεῖ"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "406b27",
+    "gr": "κινεῖν τὸ σῶμα"
+   },
+   {
+    "c": "circular movement",
+    "term": "κύκλος",
+    "group": 1,
+    "line": "406b31",
+    "gr": "εἰς κύκλον κατέκαμψεν"
+   },
+   {
+    "c": "harmony",
+    "term": "ἁρμονία",
+    "group": 2,
+    "line": "406b30",
+    "gr": "αἴσθησίν τε σύμφυτον ἁρμονίας"
+   },
+   {
+    "c": "heaven",
+    "term": "οὐρανός",
+    "group": 2,
+    "line": "407a2",
+    "gr": "οὐρανοῦ φορὰς"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 3,
+    "line": "406b28",
+    "gr": "ἐκ τῶν στοιχείων"
+   }
+  ],
+  "views": [
+   {
+    "who": "Timaeus (in Plato's dialogue)",
+    "said": "The soul moves the body by being moved itself, and its movements are the circlings of the heaven.",
+    "line": "406b26",
+    "gr": "ὁ Τίμαιος φυσιολογεῖ τὴν ψυχὴν κινεῖν τὸ σῶμα",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "407a2",
+  "to": "407a10",
+  "starts": "πρῶτον μὲν οὖν",
+  "does": "objects",
+  "also": [],
+  "question": "Is the soul, or mind, a magnitude?",
+  "claim": "First, it is not right to say that the soul is a magnitude. The soul of the whole is clearly meant to be like what is called mind, not the perceiving or desiring soul, whose movement is not circular. But mind is one and continuous as thinking is, and thinking is its thoughts, which are one by succession, like number, not like magnitude. So mind is either without parts or continuous in some way other than a magnitude.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407a2",
+    "gr": "οὐ καλῶς τὸ λέγειν τὴν ψυχὴν μέγεθος εἶναι"
+   },
+   {
+    "line": "407a9",
+    "gr": "διόπερ οὐδ’ ὁ νοῦς οὕτω συνεχής"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The soul of the whole is meant to be like what is called mind.",
+    "line": "407a3",
+    "gr": "τὴν γὰρ τοῦ παντὸς δῆλον ὅτι τοιαύτην εἶναι βούλεται"
+   },
+   {
+    "why": "Thoughts are one by succession, like number, not like magnitude.",
+    "line": "407a8",
+    "gr": "ταῦτα δὲ τῷ ἐφεξῆς ἕν, ὡς ὁ ἀριθμός"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "magnitude",
+    "term": "μέγεθος",
+    "group": 1,
+    "line": "407a3",
+    "gr": "τὴν ψυχὴν μέγεθος εἶναι"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "407a6",
+    "gr": "ὁ δὲ νοῦς εἷς καὶ συνεχὴς"
+   },
+   {
+    "c": "the continuous",
+    "term": "συνεχής",
+    "group": 1,
+    "line": "407a7",
+    "gr": "συνεχὴς ὥσπερ καὶ ἡ νόησις"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 1,
+    "line": "407a8",
+    "gr": "τῷ ἐφεξῆς ἕν"
+   },
+   {
+    "c": "thinking",
+    "term": "νόησις",
+    "group": 1,
+    "line": "407a7",
+    "gr": "ἡ δὲ νόησις τὰ νοήματα"
+   }
+  ],
+  "views": [
+   {
+    "who": "the Timaeus",
+    "said": "The soul is a magnitude, and the soul of the whole is like what is called mind.",
+    "line": "407a4",
+    "gr": "τοιαύτην εἶναι βούλεται οἷόν ποτ’ ἐστὶν ὁ καλούμενος νοῦς",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The reasons concern mind and the soul of the whole, though the opening speaks of the soul simply; he does not say how far the point reaches.",
+  "other": "The opening may be about the soul of the whole only."
+ },
+ {
+  "from": "407a10",
+  "to": "407a19",
+  "starts": "πῶς γὰρ δὴ",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "How could mind think, if it is a magnitude?",
+  "claim": "How will it think, being a magnitude? With any of its parts? If a part is a point, points are unlimited and it will never get through them; if a magnitude, it will think the same thing many or unlimited times, yet it is clearly possible to think a thing just once. If touching with any part is enough, why must it move in a circle or have magnitude at all? If it must touch with the whole circle, what is the touch of the parts? And how will it think the divisible with what has no parts, or the partless with the divisible?",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407a10",
+    "gr": "πῶς γὰρ δὴ καὶ νοήσει, μέγεθος ὤν"
+   },
+   {
+    "line": "407a16",
+    "gr": "τί δεῖ κύκλῳ κινεῖσθαι, ἢ καὶ ὅλως μέγεθος ἔχειν"
+   },
+   {
+    "line": "407a18",
+    "gr": "πῶς νοήσει τὸ μεριστὸν ἀμερεῖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Points are unlimited, so mind will never get through them.",
+    "line": "407a13",
+    "gr": "αὗται δ’ ἄπειροι, δῆλον ὡς οὐδέποτε διέξεισιν"
+   },
+   {
+    "why": "With parts that are magnitudes it will think the same thing many or unlimited times.",
+    "line": "407a14",
+    "gr": "πολλάκις ἢ ἀπειράκις νοήσει τὸ αὐτό"
+   },
+   {
+    "why": "It is clearly possible to think a thing once only.",
+    "line": "407a15",
+    "gr": "φαίνεται δὲ καὶ ἅπαξ ἐνδεχόμενον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "magnitude",
+    "term": "μέγεθος",
+    "group": 1,
+    "line": "407a10",
+    "gr": "μέγεθος ὤν"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "407a10",
+    "gr": "πῶς γὰρ δὴ καὶ νοήσει"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀμερής",
+    "group": 1,
+    "line": "407a19",
+    "gr": "τὸ ἀμερὲς μεριστῷ"
+   },
+   {
+    "c": "touch",
+    "term": "θιγεῖν",
+    "group": 3,
+    "line": "407a16",
+    "gr": "θιγεῖν ὁτῳοῦν τῶν μορίων"
+   },
+   {
+    "c": "circular movement",
+    "term": "κύκλος",
+    "group": 2,
+    "line": "407a16",
+    "gr": "κύκλῳ κινεῖσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "It is a string of questions thrown at the opponent, so the voice could be 'asks'; I mark it own because he presses them as an objection.",
+  "other": "The touching is part of the view under attack; he does not say that mind thinks by touching."
+ },
+ {
+  "from": "407a19",
+  "to": "407a22",
+  "starts": "ἀναγκαῖον δὲ τὸν",
+  "does": "argues",
+  "also": [],
+  "question": "Is the circle in the Timaeus meant to be mind?",
+  "claim": "This circle must be mind. The movement of mind is thinking and that of a circle is revolution, so if thinking is revolution, mind would be the circle whose revolution of this kind is thinking.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "407a19",
+    "gr": "ἀναγκαῖον δὲ τὸν νοῦν εἶναι τὸν κύκλον τοῦτον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Mind's movement is thinking, a circle's is revolution.",
+    "line": "407a20",
+    "gr": "νοῦ μὲν γὰρ κίνησις νόησις κύκλου δὲ περιφορά"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "407a21",
+    "gr": "νοῦς ἂν εἴη ὁ κύκλος"
+   },
+   {
+    "c": "circular movement",
+    "term": "περιφορά",
+    "group": 1,
+    "line": "407a21",
+    "gr": "εἰ οὖν ἡ νόησις περιφορά"
+   },
+   {
+    "c": "thinking",
+    "term": "νόησις",
+    "group": 1,
+    "line": "407a20",
+    "gr": "νοῦ μὲν γὰρ κίνησις νόησις"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "It draws out what the view under attack commits its holder to; the words themselves do not mark it as their view and not his.",
+  "other": "'The movement of mind is thinking' could be taken as his own premise, though he soon says thinking is more like rest."
+ },
+ {
+  "from": "407a22",
+  "to": "407a31",
+  "starts": "ἀεὶ δὲ δὴ",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "If thinking is an everlasting revolution, what will mind always be thinking?",
+  "claim": "What will it always be thinking, as it must if the revolution is everlasting? Practical thoughts have limits, since all are for the sake of something else, and theoretical ones are bounded as their accounts are. Every account is a definition or a demonstration. Demonstrations start from a principle and have a sort of end, and even if they have no limit they go straight on and do not turn back to the start, as a revolution does. Definitions are all limited.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407a22",
+    "gr": "ἀεὶ δὲ δὴ τί νοήσει"
+   },
+   {
+    "line": "407a23",
+    "gr": "τῶν μὲν γὰρ πρακτικῶν νοήσεων ἔστι πέρατα"
+   },
+   {
+    "line": "407a30",
+    "gr": "οἱ δ’ ὁρισμοὶ πάντες πεπερασμένοι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Practical thoughts are all for the sake of something else.",
+    "line": "407a24",
+    "gr": "πᾶσαι γὰρ ἑτέρου χάριν"
+   },
+   {
+    "why": "Theoretical thoughts are bounded as accounts are.",
+    "line": "407a24",
+    "gr": "αἱ δὲ θεωρητικαὶ τοῖς λόγοις ὁμοίως ὁρίζονται"
+   },
+   {
+    "why": "Demonstrations do not bend back to their beginning; a revolution does.",
+    "line": "407a28",
+    "gr": "οὐκ ἀνακάμπτουσί γε πάλιν ἐπ’ ἀρχήν"
+   }
+  ],
+  "follows": "So no thinking is an everlasting revolution; he leaves the conclusion to be drawn.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "thinking",
+    "term": "νόησις",
+    "group": 1,
+    "line": "407a24",
+    "gr": "νοήσεων ἔστι πέρατα"
+   },
+   {
+    "c": "circular movement",
+    "term": "περιφορά",
+    "group": 1,
+    "line": "407a30",
+    "gr": "περιφορὰ πάλιν ἐπ’ ἀρχὴν ἀνακάμπτει"
+   },
+   {
+    "c": "practical thought",
+    "term": "πρακτικός",
+    "group": 2,
+    "line": "407a23",
+    "gr": "τῶν μὲν γὰρ πρακτικῶν"
+   },
+   {
+    "c": "demonstration",
+    "term": "ἀπόδειξις",
+    "group": 2,
+    "line": "407a26",
+    "gr": "αἱ μὲν οὖν ἀποδείξεις"
+   },
+   {
+    "c": "definition",
+    "term": "ὁρισμός",
+    "group": 2,
+    "line": "407a30",
+    "gr": "οἱ δ’ ὁρισμοὶ πάντες"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "407a31",
+  "to": "407a34",
+  "starts": "ἔτι εἰ ἡ",
+  "does": "objects",
+  "also": [],
+  "question": "Is thinking like a movement at all?",
+  "claim": "If the same revolution happens many times, mind will have to think the same thing many times. Further, thinking is more like a kind of rest or halting than a movement, and so is reasoning by syllogism.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407a31",
+    "gr": "εἰ ἡ αὐτὴ περιφορὰ πολλάκις, δεήσει πολλάκις νοεῖν τὸ αὐτό"
+   },
+   {
+    "line": "407a32",
+    "gr": "ἡ νόησις ἔοικεν ἠρεμήσει τινὶ καὶ ἐπιστάσει"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "thinking",
+    "term": "νόησις",
+    "group": 1,
+    "line": "407a32",
+    "gr": "ἡ νόησις ἔοικεν ἠρεμήσει"
+   },
+   {
+    "c": "rest",
+    "term": "ἠρέμησις",
+    "group": 1,
+    "line": "407a32",
+    "gr": "ἠρεμήσει τινὶ"
+   },
+   {
+    "c": "circular movement",
+    "term": "περιφορά",
+    "group": 1,
+    "line": "407a31",
+    "gr": "ἡ αὐτὴ περιφορὰ πολλάκις"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "Two short separate objections are taken together. The second is put as a likeness (ἔοικεν), not as saying that thinking is rest.",
+  "other": ""
+ },
+ {
+  "from": "407a34",
+  "to": "407b5",
+  "starts": "ἀλλὰ μὴν οὐδὲ",
+  "does": "objects",
+  "also": [],
+  "question": "Would such a movement and such a union with the body be good for the soul or mind?",
+  "claim": "What is not easy but forced is not blessed either; and if the movement is of the soul in its substance, it would be moved against its nature. It is also toilsome to be mixed with the body and unable to get free, and moreover to be avoided, if it is better for mind not to be with a body, as is commonly said and many agree.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407a34",
+    "gr": "οὐδὲ μακάριόν γε τὸ μὴ ῥᾴδιον ἀλλὰ βίαιον"
+   },
+   {
+    "line": "407b2",
+    "gr": "ἐπίπονον δὲ καὶ τὸ μεμῖχθαι τῷ σώματι μὴ δυνάμενον ἀπολυθῆναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is to be avoided if it is better for mind not to be with a body.",
+    "line": "407b3",
+    "gr": "εἴπερ βέλτιον τῷ νῷ μὴ μετὰ σώματος εἶναι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "force",
+    "term": "βίαιος",
+    "group": 1,
+    "line": "407b1",
+    "gr": "βίαιον"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "407b2",
+    "gr": "τὸ μεμῖχθαι τῷ σώματι"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 2,
+    "line": "407b4",
+    "gr": "βέλτιον τῷ νῷ"
+   },
+   {
+    "c": "separability",
+    "term": "ἀπολύεσθαι",
+    "group": 3,
+    "line": "407b3",
+    "gr": "μὴ δυνάμενον ἀπολυθῆναι"
+   },
+   {
+    "c": "blessedness",
+    "term": "μακάριος",
+    "group": 2,
+    "line": "407a34",
+    "gr": "οὐδὲ μακάριόν γε"
+   }
+  ],
+  "views": [
+   {
+    "who": "many people",
+    "said": "It is better for mind not to be with a body.",
+    "line": "407b4",
+    "gr": "βέλτιον τῷ νῷ μὴ μετὰ σώματος εἶναι",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "low",
+  "doubt": "The printed Greek of 407b1 (ᾗ οὐσία) reads 'if the movement is of it as substance', where Smith's English has 'is not of its essence'. The step to 'against nature' is hard to follow as printed. The view that mind is better without body rests on an 'if' and on what people say.",
+  "other": "With a negative at 407b1, as in the English: if the movement is not its substance, it would be moved against its nature."
+ },
+ {
+  "from": "407b5",
+  "to": "407b13",
+  "starts": "ἄδηλος δὲ καὶ",
+  "does": "objects",
+  "also": [],
+  "question": "Why does the heaven move in a circle, and why is that better?",
+  "claim": "The cause of the heaven's moving in a circle is also unclear. The soul's substance is not the cause, since it moves so incidentally, nor is the body, but the soul rather is the cause for the body. Nor is it said that it is better; yet the god should have made the soul move in a circle because moving is better for it than staying still, and moving so than otherwise. As this inquiry belongs more to other discussions, let us leave it for now.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407b5",
+    "gr": "ἄδηλος δὲ καὶ τοῦ κύκλῳ φέρεσθαι τὸν οὐρανὸν ἡ αἰτία"
+   },
+   {
+    "line": "407b9",
+    "gr": "ἀλλὰ μὴν οὐδ’ ὅτι βέλτιον λέγεται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The soul's substance is not the cause; it moves so incidentally.",
+    "line": "407b7",
+    "gr": "ἀλλὰ κατὰ συμβεβηκὸς οὕτω κινεῖται"
+   },
+   {
+    "why": "Nor is the body the cause, but rather the soul for the body.",
+    "line": "407b8",
+    "gr": "οὔτε τὸ σῶμα αἴτιον, ἀλλ’ ἡ ψυχὴ μᾶλλον ἐκείνῳ"
+   },
+   {
+    "why": "The god should have made it move so because that is better.",
+    "line": "407b9",
+    "gr": "καίτοι γ’ ἐχρῆν διὰ τοῦτο τὸν θεὸν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "407b12",
+    "gr": "ἑτέρων λόγων οἰκειοτέρα"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 1,
+    "line": "407b6",
+    "gr": "ἡ αἰτία"
+   },
+   {
+    "c": "heaven",
+    "term": "οὐρανός",
+    "group": 1,
+    "line": "407b6",
+    "gr": "κύκλῳ φέρεσθαι τὸν οὐρανὸν"
+   },
+   {
+    "c": "circular movement",
+    "term": "κύκλος",
+    "group": 1,
+    "line": "407b7",
+    "gr": "τοῦ κύκλῳ φέρεσθαι"
+   },
+   {
+    "c": "god",
+    "term": "θεός",
+    "group": 2,
+    "line": "407b10",
+    "gr": "τὸν θεὸν"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "βέλτιον",
+    "group": 3,
+    "line": "407b10",
+    "gr": "ὅτι βέλτιον αὐτῇ τὸ κινεῖσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "That the soul moves in a circle only incidentally is said as a step against the view; whether he holds it himself or draws it from the view is not marked.",
+  "other": "'This inquiry' that is put off may be only the question what is better, or the whole matter of the heaven's movement."
+ },
+ {
+  "from": "407b13",
+  "to": "407b20",
+  "starts": "ἐκεῖνο δὲ ἄτοπον",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Why is the soul in the body, and in what condition must the body be?",
+  "claim": "This account and most accounts of the soul share an absurdity: they join the soul to a body and put it in one without saying further through what cause or how the body is disposed. Yet this would seem necessary, since it is through their community that one acts and the other is acted on, one is moved and the other moves, and nothing of this holds between just any things.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407b15",
+    "gr": "συνάπτουσι γὰρ καὶ τιθέασιν εἰς σῶμα τὴν ψυχήν"
+   },
+   {
+    "line": "407b16",
+    "gr": "διὰ τίν’ αἰτίαν καὶ πῶς ἔχοντος τοῦ σώματος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Through their community one acts and the other is acted on, one moves and the other is moved.",
+    "line": "407b17",
+    "gr": "διὰ γὰρ τὴν κοινωνίαν τὸ μὲν ποιεῖ τὸ δὲ πάσχει"
+   },
+   {
+    "why": "None of these holds between any two things at random.",
+    "line": "407b19",
+    "gr": "τούτων δ’ οὐθὲν ὑπάρχει πρὸς ἄλληλα τοῖς τυχοῦσιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "407b15",
+    "gr": "εἰς σῶμα τὴν ψυχήν"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "ποιεῖν",
+    "group": 2,
+    "line": "407b18",
+    "gr": "τὸ μὲν ποιεῖ τὸ δὲ πάσχει"
+   },
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 2,
+    "line": "407b16",
+    "gr": "διὰ τίν’ αἰτίαν"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "οἱ πλεῖστοι",
+    "group": 2,
+    "line": "407b14",
+    "gr": "τοῖς πλείστοις τῶν περὶ ψυχῆς"
+   }
+  ],
+  "views": [
+   {
+    "who": "the Timaeus and most accounts of the soul",
+    "said": "The soul is joined to a body and put in it, with no word on why or on the body's condition.",
+    "line": "407b15",
+    "gr": "συνάπτουσι γὰρ καὶ τιθέασιν εἰς σῶμα τὴν ψυχήν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "What is rejected is the silence about cause and condition; he does not here reject that soul and body are joined."
+ },
+ {
+  "from": "407b20",
+  "to": "407b26",
+  "starts": "οἱ δὲ μόνον",
+  "does": "objects",
+  "also": [],
+  "question": "Can any soul enter any body?",
+  "claim": "They try only to say what sort of thing the soul is and settle nothing about the body that will receive it, as if any soul could enter any body, as in the Pythagorean stories. But each seems to have its own form and shape. What they say is like saying that carpentry enters into flutes: an art must use its tools, and the soul its body.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "407b21",
+    "gr": "ὥσπερ ἐνδεχόμενον κατὰ τοὺς Πυθαγορικοὺς μύθους"
+   },
+   {
+    "line": "407b25",
+    "gr": "δεῖ γὰρ τὴν μὲν τέχνην χρῆσθαι τοῖς ὀργάνοις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Each seems to have its own form and shape.",
+    "line": "407b23",
+    "gr": "δοκεῖ γὰρ ἕκαστον ἴδιον ἔχειν εἶδος καὶ μορφήν"
+   },
+   {
+    "why": "An art must use its tools, and the soul its body.",
+    "line": "407b26",
+    "gr": "τὴν δὲ ψυχὴν τῷ σώματι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "407b20",
+    "gr": "περὶ δὲ τοῦ δεξομένου σώματος"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 2,
+    "line": "407b23",
+    "gr": "ἴδιον ἔχειν εἶδος καὶ μορφήν"
+   },
+   {
+    "c": "tool",
+    "term": "ὄργανον",
+    "group": 2,
+    "line": "407b26",
+    "gr": "χρῆσθαι τοῖς ὀργάνοις"
+   },
+   {
+    "c": "art",
+    "term": "τέχνη",
+    "group": 2,
+    "line": "407b26",
+    "gr": "τέχνην χρῆσθαι"
+   }
+  ],
+  "views": [
+   {
+    "who": "the Pythagorean stories",
+    "said": "Any soul can enter any body.",
+    "line": "407b22",
+    "gr": "τὴν τυχοῦσαν ψυχὴν εἰς τὸ τυχὸν ἐνδύεσθαι σῶμα",
+    "taken": "rejected"
+   },
+   {
+    "who": "those who speak of the soul",
+    "said": "They say only what sort of thing the soul is, and nothing about the body that receives it.",
+    "line": "407b20",
+    "gr": "οἱ δὲ μόνον ἐπιχειροῦσι λέγειν ποῖόν τι ἡ ψυχή",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "'Each' (ἕκαστον) may mean each body, as in the English, or each thing. δοκεῖ marks the premise as what seems so, but he argues from it as his own.",
+  "other": ""
+ }
+]

@@ -1,0 +1,484 @@
+[
+ {
+  "from": "430a26",
+  "to": "430b6",
+  "starts": "Ἡ μὲν οὖν",
+  "does": "argues",
+  "also": [],
+  "question": "Where in thinking is there truth and falsity, and where can there be no falsity?",
+  "claim": "Thinking of things undivided is found where there is no falsity. Where there is both falsity and truth, there is already a putting together of thoughts as if they were one, and what makes each of them one is mind.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430a26",
+    "gr": "τῶν ἀδιαιρέτων νόησις ἐν τούτοις περὶ ἃ οὐκ"
+   },
+   {
+    "line": "430a27",
+    "gr": "σύνθεσίς τις ἤδη νοημάτων ὥσπερ ἓν ὄντων"
+   },
+   {
+    "line": "430b5",
+    "gr": "τὸ δὲ ἓν ποιοῦν ἕκαστον, τοῦτο ὁ νοῦς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Falsity always lies in a putting together: even to say that the white is not white is to put \"not white\" together with it.",
+    "line": "430b1",
+    "gr": "τὸ γὰρ ψεῦδος ἐν συνθέσει ἀεί"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθές, ψεῦδος",
+    "group": 1,
+    "line": "430a27",
+    "gr": "καὶ τὸ ψεῦδος καὶ τὸ ἀληθές"
+   },
+   {
+    "c": "combination and division",
+    "term": "σύνθεσις, διαίρεσις",
+    "group": 1,
+    "line": "430a27",
+    "gr": "σύνθεσίς τις ἤδη νοημάτων"
+   },
+   {
+    "c": "thinking",
+    "term": "νόησις",
+    "group": 1,
+    "line": "430a26",
+    "gr": "τῶν ἀδιαιρέτων νόησις"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "430a26",
+    "gr": "ἀδιαιρέτων"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 2,
+    "line": "430b1",
+    "gr": "τὸν χρόνον προσεννοῶν"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "Heads of many creatures sprang up without necks and were afterwards put together by Love. Used only as a likeness for separate thoughts being put together.",
+    "line": "430a28",
+    "gr": "καθάπερ Ἐμπεδοκλῆς ἔφη",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "He adds that all these cases may also be called division (430b3), so \"putting together\" need not be the only name for them. If the thing is past or future, the time is thought in as well, so there is truth and falsity about what was or will be too."
+ },
+ {
+  "from": "430b6",
+  "to": "430b15",
+  "starts": "τὸ δ’ ἀδιαίρετον",
+  "does": "argues",
+  "also": [
+   "draws a distinction"
+  ],
+  "question": "How can mind think a length as undivided, and in what kind of time?",
+  "claim": "Undivided is said in two ways, potentially and actually. So nothing stops mind from thinking a length as undivided, since it is actually undivided, and in an undivided time. If it thinks the halves apart, it divides the time along with them; if it thinks the length as made of both, it does so in the time that goes with both.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430b7",
+    "gr": "οὐθὲν κωλύει νοεῖν τὸ <διαιρετὸν ᾗ> ἀδιαίρετον"
+   },
+   {
+    "line": "430b8",
+    "gr": "καὶ ἐν χρόνῳ ἀδιαιρέτῳ"
+   },
+   {
+    "line": "430b12",
+    "gr": "διαιρεῖ καὶ τὸν χρόνον ἅμα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The length is undivided in actuality.",
+    "line": "430b8",
+    "gr": "ἀδιαίρετον γὰρ ἐνεργείᾳ"
+   },
+   {
+    "why": "Time is divided and undivided in the same way as the length.",
+    "line": "430b9",
+    "gr": "ὁμοίως γὰρ ὁ χρόνος διαιρετὸς καὶ ἀδιαίρετος"
+   },
+   {
+    "why": "Until it is divided, a half is there only potentially, so one cannot say what was thought in each half of the time.",
+    "line": "430b11",
+    "gr": "οὐ γὰρ ἔστιν, ἂν μὴ διαιρεθῇ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "430b6",
+    "gr": "τὸ δ’ ἀδιαίρετον ἐπεὶ διχῶς"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 1,
+    "line": "430b8",
+    "gr": "ἐν χρόνῳ ἀδιαιρέτῳ"
+   },
+   {
+    "c": "magnitude",
+    "term": "μῆκος",
+    "group": 1,
+    "line": "430b8",
+    "gr": "νοῇ τὸ μῆκος"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "430b6",
+    "gr": "ἢ δυνάμει ἢ ἐνεργείᾳ"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "430b7",
+    "gr": "οὐθὲν κωλύει νοεῖν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The words \"divisible as\" in 430b7 and \"for example\" are the editor's additions. Without them the sentence says only that nothing stops mind from thinking the undivided when it thinks the length.",
+  "other": "The bracketed sentence at 430b14-15, on what is undivided in form, is moved by the editor to 430b20a-20b and is recorded there."
+ },
+ {
+  "from": "430b16",
+  "to": "430b20",
+  "starts": "κατὰ συμβεβηκὸς δέ",
+  "does": "argues",
+  "also": [],
+  "question": "What makes a length, and the time in which it is thought, one?",
+  "claim": "What is thought here and the time in which it is thought are divisible only incidentally, and not as those are, but as undivided. For in these too there is something undivided, though perhaps not separable, which makes the time and the length one, and it is found alike in everything continuous.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430b16",
+    "gr": "κατὰ συμβεβηκὸς δέ, καὶ οὐχ ᾗ ἐκεῖνα, διαιρετὰ"
+   },
+   {
+    "line": "430b18",
+    "gr": "ὃ ποιεῖ ἕνα τὸν χρόνον καὶ τὸ μῆκος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Even in these there is something undivided.",
+    "line": "430b17",
+    "gr": "ἔνεστι γὰρ κἀν τούτοις τι ἀδιαίρετον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 1,
+    "line": "430b18",
+    "gr": "ὃ ποιεῖ ἕνα τὸν χρόνον"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "430b18",
+    "gr": "τι ἀδιαίρετον, ἀλλ’ ἴσως οὐ χωριστόν"
+   },
+   {
+    "c": "the continuous",
+    "term": "συνεχές",
+    "group": 1,
+    "line": "430b19",
+    "gr": "ἐν ἅπαντί ἐστι τῷ συνεχεῖ"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 2,
+    "line": "430b20",
+    "gr": "καὶ χρόνῳ καὶ μήκει"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστόν",
+    "group": 2,
+    "line": "430b18",
+    "gr": "ἀλλ’ ἴσως οὐ χωριστόν"
+   }
+  ],
+  "views": [],
+  "sure": "low",
+  "doubt": "The grammar of \"but as undivided\" is hard: it may say in what respect mind thinks them, or in what respect they are divisible incidentally. What \"those\" (ἐκεῖνα) points to is not said, and one of its two uses is the editor's addition. That the undivided thing is not separable is marked with \"perhaps\". What the undivided thing in a continuum is, he does not say.",
+  "other": "\"Those\" may be the halves thought apart, or the things undivided in form if that sentence stood before this one, as it does in the bracketed place."
+ },
+ {
+  "from": "430b20a",
+  "to": "430b20b",
+  "starts": "<τὸ δὲ μὴ κατὰ",
+  "does": "states",
+  "also": [],
+  "question": "How is what is undivided in form, not in quantity, thought?",
+  "claim": "What is undivided not in quantity but in form, mind thinks in an undivided time and with something undivided of the soul.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430b20b",
+    "gr": "νοεῖ ἐν ἀδιαιρέτῳ χρόνῳ καὶ ἀδιαιρέτῳ <τῳ> τῆς ψυχῆς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "430b20a",
+    "gr": "μὴ κατὰ τὸ ποσὸν ἀδιαίρετον ἀλλὰ τῷ εἴδει"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 1,
+    "line": "430b20a",
+    "gr": "ἀλλὰ τῷ εἴδει"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 2,
+    "line": "430b20b",
+    "gr": "ἐν ἀδιαιρέτῳ χρόνῳ"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "430b20b",
+    "gr": "νοεῖ ἐν ἀδιαιρέτῳ χρόνῳ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The place of the sentence is disputed: the edition prints it here and, in brackets, at 430b14-15. The noun that goes with \"undivided\" in the soul is not given.",
+  "other": "\"With something undivided of the soul\" could be a part or an act; the Greek names neither."
+ },
+ {
+  "from": "430b20c",
+  "to": "430b24",
+  "starts": "ἡ δὲ στιγμὴ",
+  "does": "argues",
+  "also": [],
+  "question": "How are points, divisions, and things like evil and black known?",
+  "claim": "The point, every division, and what is undivided in this way are made plain as a lack is. The same goes for the rest, for example how one knows evil or black: one knows them, in a way, by their contrary. What knows must be potentially, and there is something it must have in it, but the text here is unsound.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430b21",
+    "gr": "δηλοῦται ὥσπερ ἡ στέρησις"
+   },
+   {
+    "line": "430b23",
+    "gr": "τῷ ἐναντίῳ γάρ πως γνωρίζει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Such things are known, in a way, by the contrary.",
+    "line": "430b23",
+    "gr": "τῷ ἐναντίῳ γάρ πως γνωρίζει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 1,
+    "line": "430b23",
+    "gr": "τῷ ἐναντίῳ γάρ πως γνωρίζει"
+   },
+   {
+    "c": "lack",
+    "term": "στέρησις",
+    "group": 1,
+    "line": "430b21",
+    "gr": "ὥσπερ ἡ στέρησις"
+   },
+   {
+    "c": "indivisible",
+    "term": "ἀδιαίρετον",
+    "group": 1,
+    "line": "430b21",
+    "gr": "τὸ οὕτως ἀδιαίρετον"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 2,
+    "line": "430b23",
+    "gr": "δεῖ δὲ δυνάμει εἶναι τὸ γνωρίζον"
+   },
+   {
+    "c": "evil",
+    "term": "κακόν",
+    "group": 2,
+    "line": "430b22",
+    "gr": "πῶς τὸ κακὸν γνωρίζει"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "430b24 is marked as corrupt, so what is said to be \"in it\" cannot be made out. What the knower is potentially is not said either.",
+  "other": "By \"in a way\" (πως) he does not say how far knowing by the contrary goes."
+ },
+ {
+  "from": "430b24",
+  "to": "430b26",
+  "starts": "εἰ δέ τινι",
+  "does": "states",
+  "also": [],
+  "question": "What if there is something that has no contrary?",
+  "claim": "If something has no contrary, then it knows itself, and is actuality and separable. He does not say here whether there is such a thing or what it is.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "430b24",
+    "gr": "εἰ δέ τινι μηδὲν ἔστιν ἐναντίον"
+   },
+   {
+    "line": "430b25",
+    "gr": "αὐτὸ ἑαυτὸ γινώσκει καὶ ἐνέργειά ἐστι"
+   }
+  ],
+  "reasons": [],
+  "follows": "If knowing by a contrary needs potentiality in the knower, something with no contrary would know without potentiality.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind thinking itself",
+    "term": "αὐτὸ ἑαυτὸ γινώσκειν",
+    "group": 1,
+    "line": "430b25",
+    "gr": "αὐτὸ ἑαυτὸ γινώσκει"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "430b25",
+    "gr": "καὶ ἐνέργειά ἐστι καὶ χωριστόν"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστόν",
+    "group": 1,
+    "line": "430b26",
+    "gr": "καὶ χωριστόν"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 2,
+    "line": "430b24",
+    "gr": "μηδὲν ἔστιν ἐναντίον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The text is troubled: \"of the causes\" is bracketed. The subject of \"knows itself\" is left unnamed; it is not called mind.",
+  "other": ""
+ },
+ {
+  "from": "430b26",
+  "to": "430b30",
+  "starts": "ἔστι δ’ ἡ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Is all thinking either true or false, as every assertion is?",
+  "claim": "Every assertion says something of something, as denial also does, and is true or false. Not all mind is so: mind that is of what a thing is, in respect of its essence, is true and does not say something of something. As seeing its proper object is true, while whether the white thing is a man or not is not always true, so it is with things without matter.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "430b27",
+    "gr": "ἀληθὴς ἢ ψευδὴς πᾶσα· ὁ δὲ νοῦς οὐ πᾶς"
+   },
+   {
+    "line": "430b28",
+    "gr": "ὁ τοῦ τί ἐστι κατὰ τὸ τί ἦν εἶναι ἀληθής"
+   }
+  ],
+  "reasons": [],
+  "follows": "That such mind is always true because it does not say something of something; the Greek only joins the two with \"and\".",
+  "points": [],
+  "concepts": [
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθής, ψευδής",
+    "group": 1,
+    "line": "430b27",
+    "gr": "καὶ ἀληθὴς ἢ ψευδὴς πᾶσα"
+   },
+   {
+    "c": "what a thing is",
+    "term": "τὸ τί ἦν εἶναι",
+    "group": 1,
+    "line": "430b28",
+    "gr": "τοῦ τί ἐστι κατὰ τὸ τί ἦν εἶναι"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "430b27",
+    "gr": "ὁ δὲ νοῦς οὐ πᾶς"
+   },
+   {
+    "c": "proper object",
+    "term": "ἴδιον",
+    "group": 2,
+    "line": "430b29",
+    "gr": "τὸ ὁρᾶν †τοῦ ἰδίου ἀληθές"
+   },
+   {
+    "c": "assertion and denial",
+    "term": "φάσις, ἀπόφασις",
+    "group": 1,
+    "line": "430b26",
+    "gr": "ἡ μὲν φάσις τι κατά τινος"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "430b29-30 is marked as corrupt, and how the likeness with sight carries over to things without matter is not spelled out.",
+  "other": "The Greek printed here says \"as denial also does\"; Smith has \"affirmation\"."
+ }
+]

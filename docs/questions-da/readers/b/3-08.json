@@ -1,0 +1,342 @@
+[
+ {
+  "from": "431b20",
+  "to": "431b24",
+  "starts": "Νῦν δέ, περὶ ψυχῆς",
+  "does": "sums up",
+  "also": [
+   "raises a question"
+  ],
+  "question": "In what way is the soul all the things there are?",
+  "claim": "Summing up what has been said of the soul, he says again that the soul is in a way all the things there are; how this is so must be asked.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431b21",
+    "gr": "ἡ ψυχὴ τὰ ὄντα πώς ἐστι πάντα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Things are either objects of perception or objects of thought.",
+    "line": "431b22",
+    "gr": "αἰσθητὰ τὰ ὄντα ἢ νοητά"
+   },
+   {
+    "why": "Knowledge is in a way the things known, and perception the things perceived.",
+    "line": "431b22",
+    "gr": "ἔστι δ’ ἡ ἐπιστήμη μὲν τὰ ἐπιστητά πως"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "",
+    "line": "431b20",
+    "gr": "περὶ ψυχῆς τὰ λεχθέντα συγκεφαλαιώσαντες"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "431b21",
+    "gr": "ἡ ψυχὴ τὰ ὄντα πώς ἐστι πάντα"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 1,
+    "line": "431b22",
+    "gr": "ἔστι δ’ ἡ ἐπιστήμη μὲν τὰ ἐπιστητά πως"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "431b23",
+    "gr": "ἡ δ’ αἴσθησις τὰ αἰσθητά"
+   },
+   {
+    "c": "object of thought",
+    "term": "νοητόν",
+    "group": 2,
+    "line": "431b22",
+    "gr": "αἰσθητὰ τὰ ὄντα ἢ νοητά"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 2,
+    "line": "431b22",
+    "gr": "αἰσθητὰ τὰ ὄντα ἢ νοητά"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "431b24",
+  "to": "432a3",
+  "starts": "τέμνεται οὖν ἡ ἐπιστήμη",
+  "does": "answers",
+  "also": [
+   "argues"
+  ],
+  "question": "In what way are knowledge and perception their objects?",
+  "claim": "Knowledge and perception divide to match things, potential to potential and actual to actual. The perceiving and knowing powers of the soul are potentially their objects, and must be either the things themselves or their forms; not the things, since the stone is not in the soul, but its form. So the soul is like the hand: as the hand is a tool of tools, mind is a form of forms and perception a form of things perceived.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431b26",
+    "gr": "τὸ αἰσθητικὸν καὶ τὸ ἐπιστημονικὸν δυνάμει ταὐτά ἐστι"
+   },
+   {
+    "line": "431b28",
+    "gr": "ἀνάγκη δ’ ἢ αὐτὰ ἢ τὰ εἴδη εἶναι"
+   },
+   {
+    "line": "432a2",
+    "gr": "ὁ νοῦς εἶδος εἰδῶν καὶ ἡ αἴσθησις εἶδος αἰσθητῶν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The stone itself is not in the soul, but its form.",
+    "line": "431b29",
+    "gr": "οὐ γὰρ ὁ λίθος ἐν τῇ ψυχῇ, ἀλλὰ τὸ εἶδος"
+   },
+   {
+    "why": "The hand is a tool of tools.",
+    "line": "432a1",
+    "gr": "καὶ γὰρ ἡ χεὶρ ὄργανόν ἐστιν ὀργάνων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 1,
+    "line": "431b28",
+    "gr": "ἢ αὐτὰ ἢ τὰ εἴδη εἶναι"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 2,
+    "line": "431b25",
+    "gr": "ἡ μὲν δυνάμει εἰς τὰ δυνάμει"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "432a2",
+    "gr": "ὁ νοῦς εἶδος εἰδῶν"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "432a2",
+    "gr": "ἡ αἴσθησις εἶδος αἰσθητῶν"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 1,
+    "line": "431b24",
+    "gr": "τέμνεται οὖν ἡ ἐπιστήμη"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"A form of forms\" may mean a form that uses or takes forms, as the hand uses tools; he does not spell it out."
+ },
+ {
+  "from": "432a3",
+  "to": "432a10",
+  "starts": "ἐπεὶ δὲ οὐδὲ πρᾶγμα",
+  "does": "argues",
+  "also": [],
+  "question": "Where are the objects of thought, and can one learn or think without perceiving?",
+  "claim": "Since, as it seems, no thing exists separate apart from the perceptible magnitudes, the objects of thought are in the perceptible forms, both those spoken of in abstraction and the states and affections of perceptible things. So without perceiving anything one could not learn or understand anything, and when one contemplates one must contemplate some image along with it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "432a4",
+    "gr": "ἐν τοῖς εἴδεσι τοῖς αἰσθητοῖς τὰ νοητά ἐστι"
+   },
+   {
+    "line": "432a7",
+    "gr": "οὔτε μὴ αἰσθανόμενος μηθὲν οὐθὲν ἂν μάθοι οὐδὲ ξυνείη"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Nothing, it seems, exists separate apart from the perceptible magnitudes.",
+    "line": "432a3",
+    "gr": "οὐδὲ πρᾶγμα οὐθὲν ἔστι παρὰ τὰ μεγέθη, ὡς δοκεῖ"
+   },
+   {
+    "why": "Images are like things perceived, only without matter.",
+    "line": "432a9",
+    "gr": "τὰ γὰρ φαντάσματα ὥσπερ αἰσθήματά ἐστι, πλὴν ἄνευ ὕλης"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "object of thought",
+    "term": "νοητόν",
+    "group": 1,
+    "line": "432a5",
+    "gr": "τὰ νοητά ἐστι"
+   },
+   {
+    "c": "imagination",
+    "term": "φάντασμα",
+    "group": 1,
+    "line": "432a8",
+    "gr": "ἀνάγκη ἅμα φάντασμά τι θεωρεῖν"
+   },
+   {
+    "c": "learning",
+    "term": "μανθάνειν",
+    "group": 1,
+    "line": "432a7",
+    "gr": "οὐθὲν ἂν μάθοι"
+   },
+   {
+    "c": "abstraction",
+    "term": "ἀφαίρεσις",
+    "group": 2,
+    "line": "432a5",
+    "gr": "τά τε ἐν ἀφαιρέσει λεγόμενα"
+   },
+   {
+    "c": "separability",
+    "term": "κεχωρισμένος",
+    "group": 4,
+    "line": "432a4",
+    "gr": "τὰ αἰσθητὰ κεχωρισμένον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The premise carries \"as it seems\" (ὡς δοκεῖ), and he builds on it without settling it. Smith's \"common agreement\" is more than the words say.",
+  "other": "\"As it seems\" may mark a view commonly held and not his own full claim, which would make the conclusion depend on it."
+ },
+ {
+  "from": "432a10",
+  "to": "432a12",
+  "starts": "ἔστι δ’ ἡ φαντασία",
+  "does": "argues",
+  "also": [],
+  "question": "Is imagination the same as asserting and denying?",
+  "claim": "Imagination is different from assertion and denial, because the true or false is a weaving together of thoughts.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "432a10",
+    "gr": "ἔστι δ’ ἡ φαντασία ἕτερον φάσεως καὶ ἀποφάσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The true or false is a weaving together of thoughts.",
+    "line": "432a11",
+    "gr": "συμπλοκὴ γὰρ νοημάτων ἐστὶ τὸ ἀληθὲς ἢ ψεῦδος"
+   }
+  ],
+  "follows": "Assertion and denial are true or false and so are such weavings, while imagination by itself is not one.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "432a10",
+    "gr": "ἡ φαντασία ἕτερον φάσεως"
+   },
+   {
+    "c": "assertion",
+    "term": "φάσις",
+    "group": 1,
+    "line": "432a10",
+    "gr": "ἕτερον φάσεως καὶ ἀποφάσεως"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθές, ψεῦδος",
+    "group": 2,
+    "line": "432a11",
+    "gr": "ἐστὶ τὸ ἀληθὲς ἢ ψεῦδος"
+   },
+   {
+    "c": "combination and division",
+    "term": "συμπλοκή",
+    "group": 2,
+    "line": "432a11",
+    "gr": "συμπλοκὴ γὰρ νοημάτων"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "432a12",
+  "to": "432a14",
+  "starts": "τὰ δὲ πρῶτα νοήματα",
+  "does": "raises a question",
+  "also": [
+   "answers"
+  ],
+  "question": "What will make the first thoughts different from images?",
+  "claim": "He asks in what the first thoughts will differ from being images, and suggests, still as a question, that not even these are images, though they are not without images.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "432a12",
+    "gr": "τί διοίσει τοῦ μὴ φαντάσματα εἶναι"
+   },
+   {
+    "line": "432a13",
+    "gr": "ἢ οὐδὲ ταῦτα φαντάσματα, ἀλλ’ οὐκ ἄνευ φαντασμάτων"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "thinking",
+    "term": "νόημα",
+    "group": 1,
+    "line": "432a12",
+    "gr": "τὰ δὲ πρῶτα νοήματα"
+   },
+   {
+    "c": "imagination",
+    "term": "φάντασμα",
+    "group": 1,
+    "line": "432a13",
+    "gr": "οὐδὲ ταῦτα φαντάσματα"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "What the \"first thoughts\" are is not said. The reply is put as a question with \"or\".",
+  "other": "The reply can be taken as his answer in the form of a question."
+ }
+]

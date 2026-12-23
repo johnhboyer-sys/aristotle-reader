@@ -1,0 +1,1005 @@
+[
+ {
+  "from": "418a26",
+  "to": "418a28",
+  "starts": "Οὗ μὲν οὖν",
+  "does": "states",
+  "also": [],
+  "question": "What is the object of sight?",
+  "claim": "What sight is of is the visible, and the visible is color and also something that can be described in words but happens to have no name. What he means will be clear as we go on.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a26",
+    "gr": "Οὗ μὲν οὖν ἐστιν ἡ ὄψις, τοῦτ’ ἐστὶν ὁρατόν"
+   },
+   {
+    "line": "418a27",
+    "gr": "χρῶμά τε καὶ ὃ λόγῳ μὲν ἔστιν εἰπεῖν, ἀνώνυμον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "419a1-419a7",
+    "line": "418a28",
+    "gr": "δῆλον δὲ ἔσται ὃ λέγομεν προελθοῦσι"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 1,
+    "line": "418a26",
+    "gr": "ὄψις"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 1,
+    "line": "418a27",
+    "gr": "χρῶμά"
+   },
+   {
+    "c": "visible",
+    "term": "ὁρατόν",
+    "group": 1,
+    "line": "418a26",
+    "gr": "ὁρατόν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "418a29",
+  "to": "418b3",
+  "starts": "τὸ γὰρ ὁρατόν",
+  "does": "defines",
+  "also": [
+   "argues"
+  ],
+  "question": "What is color, and why is it not visible without light?",
+  "claim": "Color is what lies on the thing visible in itself, 'in itself' not in its account but because it holds the cause of its being visible. Every color can move what is actually transparent, and this is its nature; that is why it is not visible without light, and each thing's color is seen in light.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418a31",
+    "gr": "πᾶν δὲ χρῶμα κινητικόν ἐστι τοῦ κατ’ ἐνέργειαν διαφανοῦς"
+   },
+   {
+    "line": "418b1",
+    "gr": "τοῦτ’ ἐστὶν αὐτοῦ ἡ φύσις"
+   },
+   {
+    "line": "418b2",
+    "gr": "οὐχ ὁρατὸν ἄνευ φωτός"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Its nature is to move the actually transparent.",
+    "line": "418a31",
+    "gr": "κινητικόν ἐστι τοῦ κατ’ ἐνέργειαν διαφανοῦς"
+   }
+  ],
+  "follows": "That light is what makes the transparent actual, which the 'that is why' needs, is stated only at 418b9 and 419a11.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 1,
+    "line": "418a29",
+    "gr": "χρῶμα"
+   },
+   {
+    "c": "visible",
+    "term": "ὁρατόν",
+    "group": 1,
+    "line": "418a30",
+    "gr": "ὁρατοῦ"
+   },
+   {
+    "c": "transparent",
+    "term": "διαφανές",
+    "group": 2,
+    "line": "418b1",
+    "gr": "διαφανοῦς"
+   },
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 2,
+    "line": "418b2",
+    "gr": "φωτός"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 4,
+    "line": "418b1",
+    "gr": "κατ’ ἐνέργειαν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The opening words 'the visible is color' stand beside 418a26-28, where the visible is color and something else besides.",
+  "other": "'In itself... because it holds in itself the cause' may be said of the surface under the color, as Smith takes it, or of the colored thing as a whole."
+ },
+ {
+  "from": "418b3",
+  "to": "418b9",
+  "starts": "διὸ περὶ φωτὸς",
+  "does": "defines",
+  "also": [
+   "sets the plan"
+  ],
+  "question": "What is the transparent?",
+  "claim": "Light must first be explained. There is something transparent: what is visible, yet not visible in itself without qualification, but through the color of something else. Air, water and many solids are such, not as air or as water, but because the same nature is in them both and in the eternal body above.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418b4",
+    "gr": "διαφανὲς δὲ λέγω ὃ ἔστι μὲν ὁρατόν"
+   },
+   {
+    "line": "418b5",
+    "gr": "ἀλλὰ δι’ ἀλλότριον χρῶμα"
+   },
+   {
+    "line": "418b8",
+    "gr": "ἔστι τις φύσις ἐνυπάρχουσα ἡ αὐτὴ ἐν τούτοις ἀμφοτέροις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They are transparent by a nature they share, not by being air or water.",
+    "line": "418b7",
+    "gr": "οὐ γὰρ ᾗ ὕδωρ οὐδ’ ᾗ ἀὴρ διαφανές"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "transparent",
+    "term": "διαφανές",
+    "group": 1,
+    "line": "418b4",
+    "gr": "διαφανές"
+   },
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 2,
+    "line": "418b3",
+    "gr": "φωτὸς"
+   },
+   {
+    "c": "visible",
+    "term": "ὁρατόν",
+    "group": 2,
+    "line": "418b5",
+    "gr": "ὁρατόν"
+   },
+   {
+    "c": "medium",
+    "term": "ἀὴρ καὶ ὕδωρ",
+    "group": 3,
+    "line": "418b6",
+    "gr": "ἀὴρ καὶ ὕδωρ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "418b9",
+  "to": "418b13",
+  "starts": "φῶς δέ ἐστιν",
+  "does": "defines",
+  "also": [],
+  "question": "What is light?",
+  "claim": "Light is the activity of the transparent as transparent; of potentiality he says only that where this is there is also darkness. Light is as it were the color of the transparent, when it is made actually transparent by fire or something like the body above, for that too has one and the same thing in it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418b9",
+    "gr": "φῶς δέ ἐστιν ἡ τούτου ἐνέργεια, τοῦ διαφανοῦς ᾗ διαφανές"
+   },
+   {
+    "line": "418b11",
+    "gr": "τὸ δὲ φῶς οἷον χρῶμά ἐστι τοῦ διαφανοῦς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Something one and the same belongs to the upper body as well.",
+    "line": "418b13",
+    "gr": "καὶ γὰρ τούτῳ τι ὑπάρχει ἓν καὶ ταὐτόν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 1,
+    "line": "418b9",
+    "gr": "φῶς"
+   },
+   {
+    "c": "transparent",
+    "term": "διαφανές",
+    "group": 1,
+    "line": "418b10",
+    "gr": "διαφανοῦς"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια, ἐντελέχεια",
+    "group": 4,
+    "line": "418b9",
+    "gr": "ἐνέργεια"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "418b10",
+    "gr": "δυνάμει"
+   },
+   {
+    "c": "darkness",
+    "term": "σκότος",
+    "group": 2,
+    "line": "418b11",
+    "gr": "σκότος"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The clause about potentiality and darkness is very short: 'potentially, that in which this is, darkness too'.",
+  "other": "'Potentially' at 418b10 may go with 'where this is' (where the transparent is only potential, there is darkness) or with darkness (where light is, there is potentially darkness too). 'This' at 418b13 may be fire or the upper body."
+ },
+ {
+  "from": "418b13",
+  "to": "418b20",
+  "starts": "τί μὲν οὖν",
+  "does": "argues",
+  "also": [
+   "sums up"
+  ],
+  "question": "Is light fire, or any body, or something that flows from a body?",
+  "claim": "What the transparent and light are has been said: light is not fire, nor any body at all, nor an outflow from a body, but the presence of fire or something like it in the transparent.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418b14",
+    "gr": "οὔτε πῦρ οὔθ’ ὅλως σῶμα οὐδ’ ἀπορροὴ σώματος οὐδενός"
+   },
+   {
+    "line": "418b16",
+    "gr": "πυρὸς ἢ τοιούτου τινὸς παρουσία ἐν τῷ διαφανεῖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "An outflow would itself be a body.",
+    "line": "418b15",
+    "gr": "εἴη γὰρ ἂν σῶμά τι καὶ οὕτως"
+   },
+   {
+    "why": "Two bodies cannot be in the same place at once.",
+    "line": "418b17",
+    "gr": "οὔτε γὰρ δύο σώματα ἅμα δυνατὸν ἐν τῷ αὐτῷ εἶναι"
+   },
+   {
+    "why": "Light is thought the contrary of darkness, and darkness is the loss of such a state from the transparent, so light is its presence.",
+    "line": "418b18",
+    "gr": "ἔστι δὲ τὸ σκότος στέρησις τῆς τοιαύτης ἕξεως ἐκ διαφανοῦς"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "418b4-418b13",
+    "line": "418b14",
+    "gr": "εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 1,
+    "line": "418b14",
+    "gr": "φῶς"
+   },
+   {
+    "c": "darkness",
+    "term": "σκότος",
+    "group": 2,
+    "line": "418b18",
+    "gr": "σκότος"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "418b15",
+    "gr": "σῶμα"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 4,
+    "line": "418b18",
+    "gr": "ἐναντίον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "418b20",
+  "to": "418b26",
+  "starts": "καὶ οὐκ ὀρθῶς",
+  "does": "objects",
+  "also": [],
+  "question": "Does light travel?",
+  "claim": "Empedocles, and anyone else who said so, was wrong that light travels and comes at some time to be between the earth and what surrounds it without our noticing. This goes against the evidence of argument and against what appears.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418b20",
+    "gr": "καὶ οὐκ ὀρθῶς Ἐμπεδοκλῆς"
+   },
+   {
+    "line": "418b23",
+    "gr": "παρὰ τὴν τοῦ λόγου ἐνάργειαν καὶ παρὰ τὰ φαινόμενα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It might escape us over a small distance, but from east to west that is too much to ask.",
+    "line": "418b25",
+    "gr": "ἀπ’ ἀνατολῆς δ’ ἐπὶ δυσμὰς τὸ λανθάνειν μέγα λίαν τὸ αἴτημα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 1,
+    "line": "418b22",
+    "gr": "φωτὸς"
+   },
+   {
+    "c": "change and motion",
+    "term": "φέρεσθαι",
+    "group": 2,
+    "line": "418b21",
+    "gr": "φερομένου"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Ἐμπεδοκλῆς",
+    "group": 2,
+    "line": "418b20",
+    "gr": "Ἐμπεδοκλῆς"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles, and anyone else who said the same",
+    "said": "Light travels and at some time comes to be between the earth and what surrounds it, but we do not notice.",
+    "line": "418b21",
+    "gr": "ὡς φερομένου τοῦ φωτὸς καὶ γιγνομένου ποτὲ μεταξὺ",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "418b26",
+  "to": "419a1",
+  "starts": "ἔστι δὲ χρώματος",
+  "does": "argues",
+  "also": [],
+  "question": "What can receive color, and how is the transparent related to the dark?",
+  "claim": "What receives color is the colorless, as what receives sound is the soundless. The colorless is the transparent and the invisible or barely seen, as the dark is thought to be. The transparent is such when it is potentially, not actually, transparent, for the same nature is at one time darkness and at another light.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "418b26",
+    "gr": "ἔστι δὲ χρώματος μὲν δεκτικὸν τὸ ἄχρουν"
+   },
+   {
+    "line": "418b30",
+    "gr": "οὐχ ὅταν ᾖ ἐντελεχείᾳ διαφανές, ἀλλ’ ὅταν δυνάμει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The same nature is now darkness and now light.",
+    "line": "418b31",
+    "gr": "ἡ γὰρ αὐτὴ φύσις ὁτὲ μὲν σκότος ὁτὲ δὲ φῶς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "transparent",
+    "term": "διαφανές",
+    "group": 1,
+    "line": "418b28",
+    "gr": "διαφανὲς"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 2,
+    "line": "418b26",
+    "gr": "χρώματος"
+   },
+   {
+    "c": "darkness",
+    "term": "σκότος",
+    "group": 1,
+    "line": "418b31",
+    "gr": "σκότος"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "418b30",
+    "gr": "δυνάμει"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "'Such' at 418b29 can point back to the dark or to the colorless.",
+  "other": "Read of the colorless, the sentence would say that the transparent is colorless only when potential; that sits well with light being 'as it were a color' of it at 418b11."
+ },
+ {
+  "from": "419a1",
+  "to": "419a7",
+  "starts": "οὐ πάντα δὲ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Is everything visible seen in light?",
+  "claim": "Not all visible things are seen in light, only each thing's own color. Some are not seen in light but make themselves perceived in the dark, the things that look fiery and shine (they have no one name), such as a fungus, flesh, and the heads, scales and eyes of fish; in none of them is the thing's own color seen. Why they are seen is another account.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419a1",
+    "gr": "οὐ πάντα δὲ ὁρατὰ ἐν φωτί ἐστιν"
+   },
+   {
+    "line": "419a2",
+    "gr": "ἔνια γὰρ ἐν μὲν τῷ φωτὶ οὐχ ὁρᾶται"
+   },
+   {
+    "line": "419a6",
+    "gr": "οὐδενὸς ὁρᾶται τούτων τὸ οἰκεῖον χρῶμα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Some things are perceived in the dark and not in light.",
+    "line": "419a3",
+    "gr": "ἐν δὲ τῷ σκότει ποιεῖ αἴσθησιν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "419a7",
+    "gr": "ἄλλος λόγος"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "visible",
+    "term": "ὁρατόν",
+    "group": 1,
+    "line": "419a1",
+    "gr": "ὁρατὰ"
+   },
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 2,
+    "line": "419a1",
+    "gr": "φωτί"
+   },
+   {
+    "c": "darkness",
+    "term": "σκότος",
+    "group": 2,
+    "line": "419a3",
+    "gr": "σκότει"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 1,
+    "line": "419a2",
+    "gr": "χρῶμα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Another account' does not say whether it will be given, or where."
+ },
+ {
+  "from": "419a7",
+  "to": "419a11",
+  "starts": "νῦν δ’ ἐπὶ τοσοῦτον",
+  "does": "sums up",
+  "also": [
+   "argues"
+  ],
+  "question": "What is seen in light, and why not without it?",
+  "claim": "This much is clear: what is seen in light is color, and so it is not seen without light. For to be color is to be able to move the actually transparent, and the actuality of the transparent is light.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419a8",
+    "gr": "τὸ μὲν ἐν φωτὶ ὁρώμενον χρῶμα"
+   },
+   {
+    "line": "419a9",
+    "gr": "διὸ καὶ οὐχ ὁρᾶται ἄνευ φωτός"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "To be color is to be able to move the actually transparent.",
+    "line": "419a10",
+    "gr": "τὸ κινητικῷ εἶναι τοῦ κατ’ ἐνέργειαν διαφανοῦς"
+   },
+   {
+    "why": "Light is the actuality of the transparent.",
+    "line": "419a11",
+    "gr": "ἡ δ’ ἐντελέχεια τοῦ διαφανοῦς φῶς ἐστιν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "418a31-418b2",
+    "line": "419a9",
+    "gr": "τοῦτο γὰρ ἦν αὐτῷ"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 1,
+    "line": "419a8",
+    "gr": "χρῶμα"
+   },
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 1,
+    "line": "419a11",
+    "gr": "φῶς"
+   },
+   {
+    "c": "transparent",
+    "term": "διαφανές",
+    "group": 2,
+    "line": "419a10",
+    "gr": "διαφανοῦς"
+   },
+   {
+    "c": "what a thing is",
+    "term": "τὸ χρώματι εἶναι",
+    "group": 4,
+    "line": "419a9",
+    "gr": "τὸ χρώματι εἶναι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "419a11",
+  "to": "419a15",
+  "starts": "σημεῖον δὲ τούτου",
+  "does": "argues",
+  "also": [],
+  "question": "How does color reach the sense organ?",
+  "claim": "A clear sign of this: put the colored thing on the eye itself and it will not be seen. Color moves the transparent, such as the air, and the sense organ is moved by this, which is continuous.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419a13",
+    "gr": "τὸ μὲν χρῶμα κινεῖ τὸ διαφανές"
+   },
+   {
+    "line": "419a14",
+    "gr": "ὑπὸ τούτου δὲ συνεχοῦς ὄντος κινεῖται τὸ αἰσθητήριον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What has color is not seen when put on the eye.",
+    "line": "419a12",
+    "gr": "ἐὰν γάρ τις θῇ τὸ ἔχον χρῶμα ἐπ’ αὐτὴν τὴν ὄψιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "medium",
+    "term": "διαφανές",
+    "group": 1,
+    "line": "419a13",
+    "gr": "διαφανές"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 1,
+    "line": "419a13",
+    "gr": "ὄψιν"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "419a15",
+    "gr": "αἰσθητήριον"
+   },
+   {
+    "c": "the continuous",
+    "term": "συνεχές",
+    "group": 4,
+    "line": "419a14",
+    "gr": "συνεχοῦς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Of this' could be the last clause (light is the actuality of the transparent) or the wider point that color works by moving the transparent; what follows fits the wider point."
+ },
+ {
+  "from": "419a15",
+  "to": "419a21",
+  "starts": "οὐ γὰρ καλῶς",
+  "does": "objects",
+  "also": [
+   "argues"
+  ],
+  "question": "Would one see better if what lies between were empty?",
+  "claim": "Democritus is wrong to think that if what is between became empty one would see accurately even an ant in the sky. This is impossible: something between is needed, and if it were empty nothing at all would be seen.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419a15",
+    "gr": "οὐ γὰρ καλῶς τοῦτο λέγει Δημόκριτος"
+   },
+   {
+    "line": "419a20",
+    "gr": "ὥστ’ ἀναγκαῖόν τι εἶναι μεταξύ"
+   },
+   {
+    "line": "419a21",
+    "gr": "οὐχ ὅτι ἀκριβῶς, ἀλλ’ ὅλως οὐθὲν ὀφθήσεται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Seeing comes about when what can perceive is affected.",
+    "line": "419a17",
+    "gr": "πάσχοντος γάρ τι τοῦ αἰσθητικοῦ γίνεται τὸ ὁρᾶν"
+   },
+   {
+    "why": "It cannot be affected by the seen color itself, so it is by what is between.",
+    "line": "419a18",
+    "gr": "ὑπ’ αὐτοῦ μὲν οὖν τοῦ ὁρωμένου χρώματος ἀδύνατον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "419a20",
+    "gr": "μεταξύ"
+   },
+   {
+    "c": "sight",
+    "term": "ὁρᾶν",
+    "group": 1,
+    "line": "419a18",
+    "gr": "ὁρᾶν"
+   },
+   {
+    "c": "void",
+    "term": "κενόν",
+    "group": 2,
+    "line": "419a16",
+    "gr": "κενὸν"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 4,
+    "line": "419a17",
+    "gr": "πάσχοντος"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Δημόκριτος",
+    "group": 2,
+    "line": "419a15",
+    "gr": "Δημόκριτος"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "If what is between became empty, even an ant in the sky would be seen accurately.",
+    "line": "419a16",
+    "gr": "εἰ γένοιτο κενὸν τὸ μεταξύ, ὁρᾶσθαι ἂν ἀκριβῶς",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "419a22",
+  "to": "419a25",
+  "starts": "δι’ ἣν μὲν",
+  "does": "sums up",
+  "also": [
+   "argues"
+  ],
+  "question": "Why must color be seen in light, while fire is seen in the dark as well?",
+  "claim": "Why color must be seen in light has been said. Fire is seen in both, in darkness and in light, and this of necessity, because the transparent becomes transparent by it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419a22",
+    "gr": "τὸ χρῶμα ἀναγκαῖον ἐν φωτὶ ὁρᾶσθαι, εἴρηται"
+   },
+   {
+    "line": "419a23",
+    "gr": "πῦρ δὲ ἐν ἀμφοῖν ὁρᾶται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Fire is what makes the transparent transparent.",
+    "line": "419a24",
+    "gr": "τὸ γὰρ διαφανὲς ὑπὸ τούτου γίνεται διαφανές"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "418a31-418b3; 419a7-419a11",
+    "line": "419a23",
+    "gr": "εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 1,
+    "line": "419a22",
+    "gr": "φωτὶ"
+   },
+   {
+    "c": "fire",
+    "term": "πῦρ",
+    "group": 1,
+    "line": "419a23",
+    "gr": "πῦρ"
+   },
+   {
+    "c": "transparent",
+    "term": "διαφανές",
+    "group": 2,
+    "line": "419a24",
+    "gr": "διαφανὲς"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 1,
+    "line": "419a22",
+    "gr": "χρῶμα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "419a25",
+  "to": "419a31",
+  "starts": "ὁ δ’ αὐτὸς λόγος",
+  "does": "argues",
+  "also": [],
+  "question": "Do the other senses also need something between?",
+  "claim": "The same account holds of sound and smell: neither makes perception by touching the organ, but the smell or sound moves what is between and this moves the organ. With touch and taste it is alike, but does not appear so; why will be clear later.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419a26",
+    "gr": "οὐθὲν γὰρ αὐτῶν ἁπτόμενον τοῦ αἰσθητηρίου ποιεῖ τὴν αἴσθησιν"
+   },
+   {
+    "line": "419a30",
+    "gr": "περὶ δὲ ἁφῆς καὶ γεύσεως ἔχει μὲν ὁμοίως, οὐ φαίνεται δέ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "A sounding or smelling thing put on the organ itself makes no perception.",
+    "line": "419a28",
+    "gr": "ὅταν δ’ ἐπ’ αὐτό τις ἐπιθῇ τὸ αἰσθητήριον"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "423b1-423b26",
+    "line": "419a31",
+    "gr": "ὕστερον ἔσται δῆλον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "419a27",
+    "gr": "μεταξὺ"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 2,
+    "line": "419a25",
+    "gr": "ψόφου"
+   },
+   {
+    "c": "smell",
+    "term": "ὀσμή",
+    "group": 2,
+    "line": "419a25",
+    "gr": "ὀσμῆς"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "419a30",
+    "gr": "ἁφῆς"
+   },
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 2,
+    "line": "419a30",
+    "gr": "γεύσεως"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "419a32",
+  "to": "419b3",
+  "starts": "τὸ δὲ μεταξὺ ψόφων",
+  "does": "states",
+  "also": [],
+  "question": "What lies between in the case of sound and of smell?",
+  "claim": "What is between is air for sounds and has no name for smell: air and water have some common affection which is to what has smell as the transparent is to color, since water animals too appear to perceive smell. But man and the land animals that breathe cannot smell without breathing in; the cause will be told later.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419a32",
+    "gr": "τὸ δὲ μεταξὺ ψόφων μὲν ἀήρ, ὀσμῆς δ’ ἀνώνυμον"
+   },
+   {
+    "line": "419a32",
+    "gr": "κοινὸν γάρ τι πάθος ἐπ’ ἀέρος καὶ ὕδατος ἔστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Animals living in water also appear to perceive smell.",
+    "line": "419a35",
+    "gr": "φαίνεται γὰρ καὶ τὰ ἔνυδρα τῶν ζῴων ἔχειν αἴσθησιν ὀσμῆς"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "421b13-422a6",
+    "line": "419b2",
+    "gr": "ἡ δ’ αἰτία καὶ περὶ τούτων ὕστερον λεχθήσεται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "419a32",
+    "gr": "μεταξὺ"
+   },
+   {
+    "c": "smell",
+    "term": "ὀσμή",
+    "group": 1,
+    "line": "419a32",
+    "gr": "ὀσμῆς"
+   },
+   {
+    "c": "breathing",
+    "term": "ἀναπνεῖν",
+    "group": 2,
+    "line": "419b2",
+    "gr": "ἀναπνεῖ"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 2,
+    "line": "419a32",
+    "gr": "ψόφων"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

@@ -1,0 +1,389 @@
+[
+ {
+  "from": "424b22",
+  "to": "425a13",
+  "starts": "Ὅτι δ’ οὐκ",
+  "does": "argues",
+  "also": [],
+  "question": "Is there any sense besides the five?",
+  "claim": "There is no other sense besides sight, hearing, smell, taste and touch: the animals that are not incomplete or maimed have all the senses. The conclusion holds unless there is some other body, or some quality belonging to none of the bodies here.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "424b22",
+    "gr": "οὐκ ἔστιν αἴσθησις ἑτέρα παρὰ τὰς πέντε"
+   },
+   {
+    "line": "425a9",
+    "gr": "πᾶσαι ἄρα αἱ αἰσθήσεις ἔχονται ὑπὸ τῶν μὴ ἀτελῶν"
+   },
+   {
+    "line": "425a11",
+    "gr": "εἰ μή τι ἕτερον ἔστι σῶμα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "We already perceive everything that touch is of, since all the affections of the tangible as tangible are perceived by touch.",
+    "line": "424b25",
+    "gr": "πάντα γὰρ τὰ τοῦ ἁπτοῦ ᾗ ἁπτὸν πάθη"
+   },
+   {
+    "why": "If a sense is missing, an organ must be missing too.",
+    "line": "424b27",
+    "gr": "καὶ αἰσθητήριόν τι ἡμῖν ἐκλείπειν"
+   },
+   {
+    "why": "What we perceive through something between, without touching the thing itself, we perceive by the simple bodies, such as air and water.",
+    "line": "424b29",
+    "gr": "ὅσα δὲ διὰ τῶν μεταξὺ καὶ μὴ αὐτῶν ἁπτόμενοι, τοῖς ἁπλοῖς"
+   },
+   {
+    "why": "Whoever has an organ of a given simple body perceives every kind of object that comes through that body, and where two bodies carry the same object, having one of them is enough.",
+    "line": "424b32",
+    "gr": "ἀνάγκη τὸν ἔχοντα τὸ τοιοῦτον αἰσθητήριον ἀμφοῖν αἰσθητικὸν εἶναι"
+   },
+   {
+    "why": "Of the simple bodies, organs are made only of air and water; fire belongs to none or is common to all, and earth belongs to none or is mixed chiefly and in a special way in touch.",
+    "line": "425a3",
+    "gr": "τῶν δὲ ἁπλῶν ἐκ δύο τούτων αἰσθητήρια μόνον ἐστίν"
+   },
+   {
+    "why": "Some animals do have organs of water and air.",
+    "line": "425a8",
+    "gr": "ταῦτα δὲ καὶ νῦν ἔχουσιν ἔνια ζῷα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "424b22",
+    "gr": "οὐκ ἔστιν αἴσθησις ἑτέρα"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "424b27",
+    "gr": "αἰσθητήριόν τι ἡμῖν ἐκλείπειν"
+   },
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 2,
+    "line": "424b29",
+    "gr": "διὰ τῶν μεταξὺ"
+   },
+   {
+    "c": "element",
+    "term": "ἁπλοῦν",
+    "group": 2,
+    "line": "425a3",
+    "gr": "τῶν δὲ ἁπλῶν ἐκ δύο τούτων"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "424b28",
+    "gr": "τῇ ἁφῇ αἰσθητά ἐστιν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The voice: he says one might be convinced of this from what follows, and the final conclusion stands under a condition (no other body, no other quality) that he does not argue for here. It is one long sentence, so it is kept as one passage.",
+  "other": ""
+ },
+ {
+  "from": "425a14",
+  "to": "425a21",
+  "starts": "ἀλλὰ μὴν οὐδὲ",
+  "does": "argues",
+  "also": [],
+  "question": "Can there be an organ or a sense of its own for the objects common to the senses?",
+  "claim": "There cannot be an organ of their own for the common objects (movement, rest, shape, size, number), nor a special sense for any one of them. Here he says we perceive them by each sense incidentally.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "425a14",
+    "gr": "οὐδὲ τῶν κοινῶν οἷόν τ’ εἶναι αἰσθητήριόν τι ἴδιον"
+   },
+   {
+    "line": "425a20",
+    "gr": "ὥστε δῆλον ὅτι ἀδύνατον ὁτουοῦν ἰδίαν αἴσθησιν εἶναι τούτων"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "We perceive all of them by movement: size by movement, and so shape too, since shape is a kind of size; what is at rest by its not moving.",
+    "line": "425a17",
+    "gr": "αἰσθανόμεθα, οἷον μέγεθος κινήσει"
+   },
+   {
+    "why": "Number is perceived by the denial of the continuous and by the special objects, since each sense perceives one thing.",
+    "line": "425a19",
+    "gr": "ὁ δ’ ἀριθμὸς τῇ ἀποφάσει τοῦ συνεχοῦς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "common object",
+    "term": "κοινόν",
+    "group": 1,
+    "line": "425a14",
+    "gr": "τῶν κοινῶν"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "425a14",
+    "gr": "αἰσθητήριόν τι ἴδιον"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "425a17",
+    "gr": "μέγεθος κινήσει"
+   },
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 2,
+    "line": "425a19",
+    "gr": "ὁ δ’ ἀριθμὸς τῇ ἀποφάσει τοῦ συνεχοῦς"
+   },
+   {
+    "c": "incidental object",
+    "term": "κατὰ συμβεβηκός",
+    "group": 2,
+    "line": "425a15",
+    "gr": "αἰσθανόμεθα κατὰ συμβεβηκός"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The words that each sense perceives the common objects incidentally (425a15) seem to clash with 425a28, where we have a common perception of them that is not incidental. The word 'by movement' at 425a17 is bracketed by the editor, and he does not say how being perceived by movement rules out a special sense.",
+  "other": "The clause at 425a15 can be taken as part of what is being denied: things which, if they had an organ of their own, each sense would perceive only incidentally."
+ },
+ {
+  "from": "425a21",
+  "to": "425a30",
+  "starts": "οὕτω γὰρ ἔσται",
+  "does": "argues",
+  "also": [],
+  "question": "How would we perceive the common objects if there were a special sense for them, and how do we in fact perceive them?",
+  "claim": "If a common object such as movement had a special sense, we should perceive it only as we now perceive the sweet by sight, or as we perceive Cleon's son: incidentally. But we do have a common perception of the common objects, not an incidental one, so there is no special sense for them.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "425a27",
+    "gr": "τῶν δὲ κοινῶν ἤδη ἔχομεν αἴσθησιν κοινήν, οὐ κατὰ συμβεβηκός"
+   },
+   {
+    "line": "425a28",
+    "gr": "οὐκ ἄρ’ ἐστὶν ἰδία"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "We perceive the sweet by sight because we have a sense for both and know them together when they fall together.",
+    "line": "425a23",
+    "gr": "ὅτι ἀμφοῖν ἔχοντες τυγχάνομεν αἴσθησιν"
+   },
+   {
+    "why": "Otherwise we should perceive only incidentally, as we perceive Cleon's son not because he is Cleon's son but because he is white, and the white happens to be Cleon's son.",
+    "line": "425a24",
+    "gr": "οὐδαμῶς ἂν ἀλλ’ ἢ κατὰ συμβεβηκὸς ᾐσθανόμεθα"
+   },
+   {
+    "why": "With a special sense we should perceive the common objects in no other way than the one described.",
+    "line": "425a28",
+    "gr": "οὐδαμῶς γὰρ ἂν ᾐσθανόμεθα ἀλλ’ ἢ οὕτως ὥσπερ εἴρηται"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "425a21-27",
+    "line": "425a29",
+    "gr": "ὥσπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "common object",
+    "term": "κοινόν",
+    "group": 1,
+    "line": "425a27",
+    "gr": "τῶν δὲ κοινῶν"
+   },
+   {
+    "c": "common sense",
+    "term": "αἴσθησις κοινή",
+    "group": 1,
+    "line": "425a27",
+    "gr": "αἴσθησιν κοινήν"
+   },
+   {
+    "c": "incidental object",
+    "term": "κατὰ συμβεβηκός",
+    "group": 1,
+    "line": "425a24",
+    "gr": "κατὰ συμβεβηκὸς ᾐσθανόμεθα"
+   },
+   {
+    "c": "proper object",
+    "term": "ἴδιον",
+    "group": 2,
+    "line": "425a28",
+    "gr": "οὐκ ἄρ’ ἐστὶν ἰδία"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "What 'if not' at 425a24 denies is not spelled out: it may be having a sense for both qualities, or the case of the sweet as a whole. The words about seeing Cleon's son at 425a29-30 are bracketed by the editor.",
+  "other": "'Common perception' at 425a27 can mean only that several senses share in perceiving these things, not that there is a further power called the common sense."
+ },
+ {
+  "from": "425a30",
+  "to": "425b3",
+  "starts": "τὰ δ’ ἀλλήλων",
+  "does": "argues",
+  "also": [],
+  "question": "How do the senses perceive one another's special objects?",
+  "claim": "The senses perceive each other's special objects incidentally, not as the separate senses they are but as one, when perception of the same thing comes about together, as of bile that it is bitter and yellow. This is also where one is deceived, and thinks a thing is bile if it is yellow.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "425a30",
+    "gr": "τὰ δ’ ἀλλήλων ἴδια κατὰ συμβεβηκὸς αἰσθάνονται αἱ αἰσθήσεις"
+   },
+   {
+    "line": "425a31",
+    "gr": "οὐχ ᾗ αὐταί, ἀλλ’ ᾗ μία"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It does not belong to another sense to say that both are one.",
+    "line": "425b2",
+    "gr": "οὐ γὰρ δὴ ἑτέρας γε τὸ εἰπεῖν ὅτι ἄμφω ἕν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "incidental object",
+    "term": "κατὰ συμβεβηκός",
+    "group": 1,
+    "line": "425a30",
+    "gr": "κατὰ συμβεβηκὸς αἰσθάνονται"
+   },
+   {
+    "c": "proper object",
+    "term": "ἴδιον",
+    "group": 1,
+    "line": "425a30",
+    "gr": "τὰ δ’ ἀλλήλων ἴδια"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 2,
+    "line": "425a31",
+    "gr": "ἀλλ’ ᾗ μία"
+   },
+   {
+    "c": "error",
+    "term": "ἀπάτη",
+    "group": 2,
+    "line": "425b3",
+    "gr": "διὸ καὶ ἀπατᾶται"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "'It does not belong to another' at 425b2 does not say other than what.",
+  "other": "'Another' at 425b2 may mean either of the two senses by itself, or a further sense over and above them."
+ },
+ {
+  "from": "425b4",
+  "to": "425b11",
+  "starts": "ζητήσειε δ’ ἄν",
+  "does": "answers",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Why do we have several senses and not only one?",
+  "claim": "He asks why we have several senses, and offers, as a question, that it is so that the common objects that go along with the special ones (movement, size, number) may escape us less. Because the common objects are present in the object of another sense too, it is clear that each of them is something different.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "425b5",
+    "gr": "ἢ ὅπως ἧττον λανθάνῃ τὰ ἀκολουθοῦντα καὶ κοινά"
+   },
+   {
+    "line": "425b10",
+    "gr": "δῆλον ποιεῖ ὅτι ἄλλο τι ἕκαστον αὐτῶν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "If there were only sight, and that of white, the common objects would escape us more, and everything would seem the same, because color and size go along with each other.",
+    "line": "425b7",
+    "gr": "ἐλάνθανεν ἂν μᾶλλον κἂν ἐδόκει ταὐτὸν εἶναι πάντα"
+   },
+   {
+    "why": "As it is, the common objects are present in another object of perception as well.",
+    "line": "425b9",
+    "gr": "ἐπεὶ καὶ ἐν ἑτέρῳ αἰσθητῷ τὰ κοινὰ ὑπάρχει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "425b4",
+    "gr": "τίνος ἕνεκα πλείους ἔχομεν αἰσθήσεις"
+   },
+   {
+    "c": "common object",
+    "term": "κοινόν",
+    "group": 1,
+    "line": "425b5",
+    "gr": "τὰ ἀκολουθοῦντα καὶ κοινά"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "ἕνεκα",
+    "group": 2,
+    "line": "425b4",
+    "gr": "τίνος ἕνεκα"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 2,
+    "line": "425b7",
+    "gr": "ἦν ἡ ὄψις μόνη"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The answer itself is worded as a question ('or is it so that...?'), though the reasons for it are given in his own voice.",
+  "other": ""
+ }
+]

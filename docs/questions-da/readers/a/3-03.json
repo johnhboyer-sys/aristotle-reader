@@ -1,0 +1,1236 @@
+[
+ {
+  "from": "427a17",
+  "to": "427a29",
+  "starts": "Ἐπεὶ δὲ δύο διαφοραῖς",
+  "does": "reports a view",
+  "also": [],
+  "question": "Is thinking the same as perceiving?",
+  "claim": "People define the soul by two marks above all: movement in place, and thinking, understanding and perceiving. Thinking and understanding seem to be a kind of perceiving, since in both the soul tells something apart and knows something that is. The ancients say that understanding and perceiving are the same, as Empedocles and Homer do; they all take thinking to be bodily, as perceiving is, and hold that like perceives and understands like.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "427a21",
+    "gr": "οἵ γε ἀρχαῖοι τὸ φρονεῖν καὶ τὸ αἰσθάνεσθαι ταὐτὸν εἶναί φασιν"
+   },
+   {
+    "line": "427a26",
+    "gr": "τὸ νοεῖν σωματικὸν ὥσπερ τὸ αἰσθάνεσθαι ὑπολαμβάνουσιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "In both, the soul tells something apart and knows something that is.",
+    "line": "427a20",
+    "gr": "ἐν ἀμφοτέροις γὰρ τούτοις κρίνει τι ἡ ψυχὴ"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "404b8-18, 405b13-16",
+    "line": "427a28",
+    "gr": "ὥσπερ καὶ ἐν τοῖς κατ’ ἀρχὰς λόγοις διωρίσαμεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "427a19",
+    "gr": "τὸ νοεῖν καὶ τὸ φρονεῖν"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "427a22",
+    "gr": "τὸ αἰσθάνεσθαι ταὐτὸν εἶναί φασιν"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιον",
+    "group": 2,
+    "line": "427a28",
+    "gr": "φρονεῖν τῷ ὁμοίῳ τὸ ὅμοιον"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "οἱ ἀρχαῖοι",
+    "group": 1,
+    "line": "427a21",
+    "gr": "οἵ γε ἀρχαῖοι"
+   },
+   {
+    "c": "definition of soul",
+    "term": "ὁρίζεσθαι τὴν ψυχήν",
+    "group": 2,
+    "line": "427a17",
+    "gr": "δύο διαφοραῖς ὁρίζονται μάλιστα τὴν ψυχήν"
+   }
+  ],
+  "views": [
+   {
+    "who": "the ancients",
+    "said": "Understanding and perceiving are the same; thinking is bodily, and like perceives and understands like.",
+    "line": "427a21",
+    "gr": "οἵ γε ἀρχαῖοι τὸ φρονεῖν καὶ τὸ αἰσθάνεσθαι ταὐτὸν εἶναί φασιν",
+    "taken": "rejected"
+   },
+   {
+    "who": "Empedocles",
+    "said": "Human wit grows with what is present; and in other verses, from this it comes to people that their understanding too is always different.",
+    "line": "427a23",
+    "gr": "πρὸς παρεὸν γὰρ μῆτις ἀέξεται ἀνθρώποισιν",
+    "taken": "rejected"
+   },
+   {
+    "who": "Homer",
+    "said": "\"Such is the mind\", taken by Aristotle to mean the same thing.",
+    "line": "427a26",
+    "gr": "τοῖος γὰρ νόος ἐστίν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The opening remark that thinking seems to be a kind of perceiving gives a reason but no name; it may be the common view he leads in with. The rejection comes only at 427b6-14.",
+  "other": ""
+ },
+ {
+  "from": "427a29",
+  "to": "427b6",
+  "starts": "καίτοι ἔδει ἅμα",
+  "does": "objects",
+  "also": [],
+  "question": "Can those who say like knows like account for error?",
+  "claim": "They ought to have spoken about being in error too, which is more at home in animals and in which the soul spends more time. On their view either all appearances are true, as some say, or error is contact with the unlike, that being the contrary of knowing like by like. But error and knowledge of contraries seem to be the same.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "427a29",
+    "gr": "καίτοι ἔδει ἅμα καὶ περὶ τοῦ ἠπατῆσθαι αὐτοὺς λέγειν"
+   },
+   {
+    "line": "427b2",
+    "gr": "ἀνάγκη ἤτοι, ὥσπερ ἔνιοι λέγουσι, πάντα τὰ φαινόμενα εἶναι ἀληθῆ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Error is more at home in animals, and the soul spends more time in it.",
+    "line": "427b1",
+    "gr": "οἰκειότερον γὰρ τοῖς ζῴοις"
+   },
+   {
+    "why": "Error and knowledge of contraries seem to be the same, so error cannot be contact with the unlike.",
+    "line": "427b5",
+    "gr": "δοκεῖ δὲ καὶ ἡ ἀπάτη καὶ ἡ ἐπιστήμη τῶν ἐναντίων ἡ αὐτὴ"
+   }
+  ],
+  "follows": "The second way out fails, because whoever errs about one contrary errs about the other, as whoever knows one knows the other.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "error",
+    "term": "ἀπάτη",
+    "group": 1,
+    "line": "427b1",
+    "gr": "τοῦ ἠπατῆσθαι"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιον",
+    "group": 2,
+    "line": "427b4",
+    "gr": "τὴν τοῦ ἀνομοίου θίξιν ἀπάτην εἶναι"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθές",
+    "group": 2,
+    "line": "427b3",
+    "gr": "πάντα τὰ φαινόμενα εἶναι ἀληθῆ"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 4,
+    "line": "427b6",
+    "gr": "ἡ ἐπιστήμη τῶν ἐναντίων ἡ αὐτὴ"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "All appearances are true.",
+    "line": "427b3",
+    "gr": "ὥσπερ ἔνιοι λέγουσι, πάντα τὰ φαινόμενα εἶναι ἀληθῆ",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The point of the last sentence, about error and knowledge of contraries, is given without being applied; that it is meant to defeat the second way out is an inference.",
+  "other": ""
+ },
+ {
+  "from": "427b6",
+  "to": "427b14",
+  "starts": "ὅτι μὲν οὖν οὐ",
+  "does": "argues",
+  "also": [],
+  "question": "Is thinking the same as perceiving?",
+  "claim": "Perceiving and understanding are plainly not the same, since all animals share in the one and few in the other. Nor is thinking, which can be right (understanding, knowledge, true belief) or not right (their contraries), the same as perceiving: perception of the proper objects is always true and belongs to all animals, while one can think falsely, and thinking belongs to nothing that has no reason.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "427b6",
+    "gr": "οὐ ταὐτόν ἐστι τὸ αἰσθάνεσθαι καὶ τὸ φρονεῖν"
+   },
+   {
+    "line": "427b11",
+    "gr": "οὐδὲ τοῦτό ἐστι ταὐτὸ τῷ αἰσθάνεσθαι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "All animals share in perceiving, few in understanding.",
+    "line": "427b7",
+    "gr": "τοῦ μὲν γὰρ πᾶσι μέτεστι, τοῦ δὲ ὀλίγοις τῶν ζῴων"
+   },
+   {
+    "why": "Perception of the proper objects is always true and belongs to all animals.",
+    "line": "427b12",
+    "gr": "αἴσθησις τῶν ἰδίων ἀεὶ ἀληθής"
+   },
+   {
+    "why": "One can think falsely, and only what has reason thinks.",
+    "line": "427b13",
+    "gr": "διανοεῖσθαι δ’ ἐνδέχεται καὶ ψευδῶς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "427b8",
+    "gr": "οὐδὲ τὸ νοεῖν"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "427b7",
+    "gr": "τὸ αἰσθάνεσθαι καὶ τὸ φρονεῖν"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθής",
+    "group": 2,
+    "line": "427b12",
+    "gr": "ἀεὶ ἀληθής"
+   },
+   {
+    "c": "proper object",
+    "term": "τὰ ἴδια",
+    "group": 2,
+    "line": "427b12",
+    "gr": "αἴσθησις τῶν ἰδίων"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "427b8",
+    "gr": "τοῦ δὲ ὀλίγοις τῶν ζῴων"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "427b14",
+  "to": "427b24",
+  "starts": "φαντασία γὰρ ἕτερον καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Is imagination the same as perceiving, thinking or supposition?",
+  "claim": "Imagination is different from perception and from thought; it does not come about without perception, and without it there is no supposition (taking something to be so). It is plainly not the same as supposition: it is up to us when we wish, while believing is not, since we must be either wrong or right; and when we believe something is terrible we are affected at once, but in imagination we are like people looking at terrible things in a picture.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "427b14",
+    "gr": "φαντασία γὰρ ἕτερον καὶ αἰσθήσεως καὶ διανοίας"
+   },
+   {
+    "line": "427b17",
+    "gr": "τοῦτο μὲν γὰρ τὸ πάθος ἐφ’ ἡμῖν ἐστιν, ὅταν βουλώμεθα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Imagination is up to us when we wish; believing is not, since one must be wrong or right.",
+    "line": "427b20",
+    "gr": "δοξάζειν δ’ οὐκ ἐφ’ ἡμῖν"
+   },
+   {
+    "why": "When we believe something terrible or heartening we are affected at once.",
+    "line": "427b21",
+    "gr": "ὅταν μὲν δοξάσωμεν δεινόν τι ἢ φοβερόν, εὐθὺς συμπάσχομεν"
+   },
+   {
+    "why": "In imagination we are as if looking at terrible or heartening things in a picture.",
+    "line": "427b23",
+    "gr": "ὥσπερ ἂν εἰ θεώμενοι ἐν γραφῇ τὰ δεινὰ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "427b14",
+    "gr": "φαντασία γὰρ ἕτερον"
+   },
+   {
+    "c": "supposition",
+    "term": "ὑπόληψις",
+    "group": 1,
+    "line": "427b16",
+    "gr": "ἄνευ ταύτης οὐκ ἔστιν ὑπόληψις"
+   },
+   {
+    "c": "belief",
+    "term": "δόξα",
+    "group": 2,
+    "line": "427b20",
+    "gr": "δοξάζειν δ’ οὐκ ἐφ’ ἡμῖν"
+   },
+   {
+    "c": "emotion",
+    "term": "συμπάσχειν",
+    "group": 2,
+    "line": "427b22",
+    "gr": "εὐθὺς συμπάσχομεν"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "427b15",
+    "gr": "οὐ γίγνεται ἄνευ αἰσθήσεως"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The edition brackets νόησις at 427b17, so the subject of \"is not the same as supposition\" must be supplied; the reasons about calling up images make imagination the natural one.",
+  "other": "With νόησις kept, the sentence would say that this is not the same thinking as supposition, which makes imagination itself a kind of thinking."
+ },
+ {
+  "from": "427b24",
+  "to": "427b29",
+  "starts": "εἰσὶ δὲ καὶ αὐτῆς",
+  "does": "sets the plan",
+  "also": [],
+  "question": "In what order should thinking and its kinds be treated?",
+  "claim": "Supposition itself has kinds, knowledge, belief, understanding and their contraries; how these differ is left for another account. Thinking is different from perceiving, and seems to be partly imagination and partly supposition, so he will first mark off imagination and then speak of the other.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "427b29",
+    "gr": "περὶ φαντασίας διορίσαντας οὕτω περὶ θατέρου λεκτέον"
+   },
+   {
+    "line": "427b26",
+    "gr": "περὶ ὧν τῆς διαφορᾶς ἕτερος ἔστω λόγος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Thinking is different from perceiving and seems to be partly imagination, partly supposition.",
+    "line": "427b28",
+    "gr": "τὸ μὲν φαντασία δοκεῖ εἶναι τὸ δὲ ὑπόληψις"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "427b26",
+    "gr": "ἕτερος ἔστω λόγος"
+   },
+   {
+    "to": "ahead",
+    "where": "",
+    "line": "427b29",
+    "gr": "οὕτω περὶ θατέρου λεκτέον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "order of inquiry",
+    "term": "διορίσαντας λεκτέον",
+    "group": 1,
+    "line": "427b29",
+    "gr": "διορίσαντας οὕτω περὶ θατέρου λεκτέον"
+   },
+   {
+    "c": "supposition",
+    "term": "ὑπόληψις",
+    "group": 1,
+    "line": "427b25",
+    "gr": "τῆς ὑπολήψεως διαφοραί"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 2,
+    "line": "427b28",
+    "gr": "τὸ μὲν φαντασία δοκεῖ εἶναι"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "427b27",
+    "gr": "περὶ δὲ τοῦ νοεῖν"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 3,
+    "line": "427b25",
+    "gr": "ἐπιστήμη καὶ δόξα καὶ φρόνησις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "That thinking is partly imagination is only what seems so (δοκεῖ); he does not assert it here. \"Another account\" names no work."
+ },
+ {
+  "from": "428a1",
+  "to": "428a5",
+  "starts": "εἰ δή ἐστιν ἡ",
+  "does": "raises a question",
+  "also": [],
+  "question": "Is imagination one of the powers by which we judge and are right or wrong?",
+  "claim": "If imagination is that by which we say an image comes about for us, leaving aside any figurative use of the word, is it some one of the powers or states by which we judge and are right or wrong? Such are perception, belief, knowledge and mind.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "428a3",
+    "gr": "μία τις ἔστι τούτων δύναμις ἢ ἕξις καθ’ ἃς κρίνομεν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "428a1",
+    "gr": "καθ’ ἣν λέγομεν φάντασμά τι ἡμῖν γίγνεσθαι"
+   },
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 2,
+    "line": "428a3",
+    "gr": "καθ’ ἃς κρίνομεν"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθεύειν",
+    "group": 2,
+    "line": "428a4",
+    "gr": "ἀληθεύομεν ἢ ψευδόμεθα"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The word that makes this a question (ἆρα) is added by the editor. Without it the sentence says that imagination is one of these powers or states.",
+  "other": "As transmitted: if imagination is that by which an image comes about for us, it is some one of the powers or states by which we judge."
+ },
+ {
+  "from": "428a5",
+  "to": "428a16",
+  "starts": "ὅτι μὲν οὖν οὐκ",
+  "does": "argues",
+  "also": [],
+  "question": "Is imagination perception?",
+  "claim": "Imagination is not perception. Something appears when there is neither the power nor the activity of perceiving, as in dreams; perception is always present and imagination not; if they were the same in activity, all beasts could have imagination, and it seems they do not; perceptions are always true and most imaginings false; we say \"it appears to us a man\" when we do not perceive clearly; and sights appear with the eyes shut.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "428a5",
+    "gr": "ὅτι μὲν οὖν οὐκ ἔστιν αἴσθησις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Something appears when neither the power nor the activity is there, as in sleep.",
+    "line": "428a7",
+    "gr": "φαίνεται δέ τι καὶ μηδετέρου ὑπάρχοντος τούτων"
+   },
+   {
+    "why": "Perception is always present, imagination is not.",
+    "line": "428a8",
+    "gr": "αἴσθησις μὲν ἀεὶ πάρεστι"
+   },
+   {
+    "why": "All beasts could then have imagination, and it seems they do not.",
+    "line": "428a9",
+    "gr": "πᾶσιν ἂν ἐνδέχοιτο τοῖς θηρίοις φαντασίαν ὑπάρχειν"
+   },
+   {
+    "why": "Perceptions are always true, most imaginings turn out false.",
+    "line": "428a12",
+    "gr": "αἱ δὲ φαντασίαι γίνονται αἱ πλείους ψευδεῖς"
+   },
+   {
+    "why": "We say something appears a man when we do not perceive clearly.",
+    "line": "428a14",
+    "gr": "μᾶλλον ὅταν μὴ ἐναργῶς αἰσθανώμεθα"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "428a7-8",
+    "line": "428a15",
+    "gr": "ὅπερ δὴ ἐλέγομεν πρότερον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "428a9",
+    "gr": "φαντασία δ’ οὔ"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "428a6",
+    "gr": "αἴσθησις μὲν γὰρ ἤτοι δύναμις ἢ ἐνέργεια"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθής",
+    "group": 2,
+    "line": "428a11",
+    "gr": "αἱ μὲν ἀληθεῖς ἀεί"
+   },
+   {
+    "c": "animal",
+    "term": "θηρίον",
+    "group": 2,
+    "line": "428a9",
+    "gr": "πᾶσιν ἂν ἐνδέχοιτο τοῖς θηρίοις φαντασίαν ὑπάρχειν"
+   },
+   {
+    "c": "dream",
+    "term": "ὕπνος",
+    "group": 2,
+    "line": "428a8",
+    "gr": "τὰ ἐν τοῖς ὕπνοις"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The conclusion is firm, but several reasons are too short to be plain: in what sense perception is \"always present\" while a sleeper has neither its power nor its activity, and which animals lack imagination.",
+  "other": "As printed, 428a10-11 reads \"as to an ant or a bee, but not to a grub\": ants and bees have imagination and the grub does not. Smith denies it to all three. \"Always true\" is said here of perceptions without the limit to proper objects given at 427b12 and 428b18."
+ },
+ {
+  "from": "428a16",
+  "to": "428a18",
+  "starts": "ἀλλὰ μὴν οὐδὲ τῶν",
+  "does": "argues",
+  "also": [],
+  "question": "Is imagination knowledge or mind?",
+  "claim": "Nor will imagination be any of those that are always right, such as knowledge or mind, since there is also false imagination.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "428a17",
+    "gr": "οὐδὲ τῶν ἀεὶ ἀληθευουσῶν οὐδεμία ἔσται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "There is also false imagination.",
+    "line": "428a18",
+    "gr": "ἔστι γὰρ φαντασία καὶ ψευδής"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "428a18",
+    "gr": "ἔστι γὰρ φαντασία καὶ ψευδής"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 2,
+    "line": "428a17",
+    "gr": "οἷον ἐπιστήμη ἢ νοῦς"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 2,
+    "line": "428a17",
+    "gr": "οἷον ἐπιστήμη ἢ νοῦς"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ψευδής",
+    "group": 2,
+    "line": "428a18",
+    "gr": "φαντασία καὶ ψευδής"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "428a18",
+  "to": "428a24",
+  "starts": "λείπεται ἄρα ἰδεῖν",
+  "does": "argues",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Is imagination belief?",
+  "claim": "It remains to see whether it is belief, since belief too can be true or false. But conviction goes with belief, since one cannot believe without being convinced; and no beast has conviction, though many have imagination. In bracketed words: conviction goes with being persuaded, and persuasion with reason, which some beasts with imagination do not have.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "428a20",
+    "gr": "δόξῃ μὲν ἕπεται πίστις"
+   },
+   {
+    "line": "428a21",
+    "gr": "τῶν δὲ θηρίων οὐθενὶ ὑπάρχει πίστις, φαντασία δὲ πολλοῖς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "One cannot believe what one is not convinced of.",
+    "line": "428a20",
+    "gr": "οὐκ ἐνδέχεται γὰρ δοξάζοντα οἷς δοκεῖ μὴ πιστεύειν"
+   },
+   {
+    "why": "No beast has conviction, many have imagination.",
+    "line": "428a21",
+    "gr": "τῶν δὲ θηρίων οὐθενὶ ὑπάρχει πίστις"
+   }
+  ],
+  "follows": "So imagination is not belief. He states this only in what comes next.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "428a22",
+    "gr": "φαντασία δὲ πολλοῖς"
+   },
+   {
+    "c": "belief",
+    "term": "δόξα",
+    "group": 1,
+    "line": "428a19",
+    "gr": "γίνεται γὰρ δόξα καὶ ἀληθὴς καὶ ψευδής"
+   },
+   {
+    "c": "conviction",
+    "term": "πίστις",
+    "group": 2,
+    "line": "428a20",
+    "gr": "δόξῃ μὲν ἕπεται πίστις"
+   },
+   {
+    "c": "animal",
+    "term": "θηρίον",
+    "group": 2,
+    "line": "428a21",
+    "gr": "τῶν δὲ θηρίων οὐθενὶ ὑπάρχει πίστις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "428a24",
+  "to": "428b2",
+  "starts": "φανερὸν τοίνυν ὅτι",
+  "does": "argues",
+  "also": [],
+  "question": "Is imagination belief combined with perception?",
+  "claim": "Nor would imagination be belief with perception, belief through perception, or a weaving together of the two, both for the reasons given and because the belief will be of nothing else than what the perception is of: the weaving of belief about the white with perception of the white, not of belief about the good with perception of the white. So appearing would be believing just what one perceives, and not incidentally.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "428a25",
+    "gr": "οὐδὲ δόξα μετ’ αἰσθήσεως, οὐδὲ δι’ αἰσθήσεως"
+   },
+   {
+    "line": "428b1",
+    "gr": "τὸ οὖν φαίνεσθαι ἔσται τὸ δοξάζειν ὅπερ αἰσθάνεται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The reasons already given against perception and belief.",
+    "line": "428a26",
+    "gr": "διά τε ταῦτα"
+   },
+   {
+    "why": "The belief would have to be of the very thing the perception is of.",
+    "line": "428a27",
+    "gr": "οὐκ ἄλλου τινὸς ἔσται ἡ δόξα, ἀλλ’ ἐκείνου"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "428a26",
+    "gr": "φαντασία ἂν εἴη"
+   },
+   {
+    "c": "belief",
+    "term": "δόξα",
+    "group": 1,
+    "line": "428a27",
+    "gr": "οὐκ ἄλλου τινὸς ἔσται ἡ δόξα"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "428a25",
+    "gr": "οὐδὲ συμπλοκὴ δόξης καὶ αἰσθήσεως"
+   },
+   {
+    "c": "combination and division",
+    "term": "συμπλοκή",
+    "group": 3,
+    "line": "428a25",
+    "gr": "οὐδὲ συμπλοκὴ δόξης καὶ αἰσθήσεως"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He says the shared object is a reason against the view, but why it counts against it only comes out in the example of the sun that follows.",
+  "other": ""
+ },
+ {
+  "from": "428b2",
+  "to": "428b9",
+  "starts": "φαίνεται δέ γε καὶ",
+  "does": "argues",
+  "also": [
+   "sums up"
+  ],
+  "question": "Is imagination belief combined with perception?",
+  "claim": "But things also appear falsely about which one has a true supposition: the sun appears a foot across and is believed to be larger than the inhabited world. On the view opposed, either the man has thrown away his true belief though the thing has not changed and he has neither forgotten nor been persuaded otherwise, or he still has it and the same belief is true and false. So imagination is neither one of these nor made of them.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "428b2",
+    "gr": "φαίνεται δέ γε καὶ ψευδῆ, περὶ ὧν ἅμα ὑπόληψιν ἀληθῆ ἔχει"
+   },
+   {
+    "line": "428b9",
+    "gr": "οὔτ’ ἄρα ἕν τι τούτων ἐστὶν οὔτ’ ἐκ τούτων ἡ φαντασία"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The sun appears a foot across but is believed larger than the inhabited world.",
+    "line": "428b3",
+    "gr": "φαίνεται μὲν ὁ ἥλιος ποδιαῖος"
+   },
+   {
+    "why": "He would have lost a true belief with no change, forgetting or persuasion.",
+    "line": "428b5",
+    "gr": "ἀποβεβληκέναι τὴν ἑαυτοῦ ἀληθῆ δόξαν"
+   },
+   {
+    "why": "Or the same belief would be true and false.",
+    "line": "428b7",
+    "gr": "ἀνάγκη τὴν αὐτὴν ἀληθῆ εἶναι καὶ ψευδῆ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "428b9",
+    "gr": "οὔτ’ ἐκ τούτων ἡ φαντασία"
+   },
+   {
+    "c": "belief",
+    "term": "δόξα",
+    "group": 1,
+    "line": "428b5",
+    "gr": "τὴν ἑαυτοῦ ἀληθῆ δόξαν"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθής καὶ ψευδής",
+    "group": 2,
+    "line": "428b7",
+    "gr": "ἀνάγκη τὴν αὐτὴν ἀληθῆ εἶναι καὶ ψευδῆ"
+   },
+   {
+    "c": "error",
+    "term": "ψευδής",
+    "group": 3,
+    "line": "428b2",
+    "gr": "φαίνεται δέ γε καὶ ψευδῆ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The edition marks the sentence at 428b8, about a belief becoming false when the thing changes unnoticed, as corrupt; nothing here is made to rest on it."
+ },
+ {
+  "from": "428b10",
+  "to": "428b17",
+  "starts": "ἀλλ’ ἐπειδὴ ἔστι",
+  "does": "argues",
+  "also": [],
+  "question": "What is imagination?",
+  "claim": "One thing moved can move another; imagination seems to be a movement that does not come about without perception, but in those who perceive and of what perception is of; and a movement can come about from the activity of perception, and must be like the perception. So this movement could not exist without perception or in what does not perceive; what has it can do and undergo many things by it; and it can be true and false.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "428b11",
+    "gr": "ἡ δὲ φαντασία κίνησίς τις δοκεῖ εἶναι"
+   },
+   {
+    "line": "428b13",
+    "gr": "ἔστι δὲ γίνεσθαι κίνησιν ὑπὸ τῆς ἐνεργείας τῆς αἰσθήσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "When one thing is moved, another can be moved by it.",
+    "line": "428b10",
+    "gr": "κινηθέντος τουδὶ κινεῖσθαι ἕτερον ὑπὸ τούτου"
+   },
+   {
+    "why": "The activity of perception can give rise to a movement.",
+    "line": "428b13",
+    "gr": "ἔστι δὲ γίνεσθαι κίνησιν ὑπὸ τῆς ἐνεργείας τῆς αἰσθήσεως"
+   },
+   {
+    "why": "That movement must be like the perception.",
+    "line": "428b14",
+    "gr": "ταύτην ὁμοίαν ἀνάγκη εἶναι τῇ αἰσθήσει"
+   }
+  ],
+  "follows": "The movement that comes from perception is imagination. He draws this only at 428b30-429a2.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "428b11",
+    "gr": "ἡ δὲ φαντασία κίνησίς τις"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "428b15",
+    "gr": "αὕτη ἡ κίνησις"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "428b13",
+    "gr": "τῆς ἐνεργείας τῆς αἰσθήσεως"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 2,
+    "line": "428b14",
+    "gr": "ταύτην ὁμοίαν ἀνάγκη εἶναι τῇ αἰσθήσει"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "That imagination is a movement is first put as what seems so (δοκεῖ), and the conclusion is in the potential (εἴη ἄν). He builds the definition at 428b30-429a2 on it, so it is taken as his own.",
+  "other": ""
+ },
+ {
+  "from": "428b17",
+  "to": "428b25",
+  "starts": "τοῦτο δὲ συμβαίνει",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "When is perception true and when can it be false?",
+  "claim": "Imagination can be true and false for this reason. Perception of the proper objects is true, or has the least possible falsehood. Second is perceiving that these are incidental to the things perceived, and here one can already be wrong: not that it is white, but whether the white thing is this or something else. Third is perception of the common objects that go with the incidental ones, such as movement and size, about which one can most of all be mistaken.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "428b18",
+    "gr": "ἡ αἴσθησις τῶν μὲν ἰδίων ἀληθής ἐστιν ἢ ὅτι ὀλίγιστον"
+   },
+   {
+    "line": "428b20a",
+    "gr": "καὶ ἐνταῦθα ἤδη ἐνδέχεται διαψεύδεσθαι"
+   },
+   {
+    "line": "428b24",
+    "gr": "περὶ ἃ μάλιστα ἤδη ἔστιν ἀπατηθῆναι κατὰ τὴν αἴσθησιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "One is not wrong that there is white, but one is about whether the white thing is this or something else.",
+    "line": "428b21",
+    "gr": "ὅτι μὲν γὰρ λευκόν, οὐ ψεύδεται"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "error",
+    "term": "ἀπατᾶσθαι",
+    "group": 1,
+    "line": "428b25",
+    "gr": "μάλιστα ἤδη ἔστιν ἀπατηθῆναι"
+   },
+   {
+    "c": "proper object",
+    "term": "τὰ ἴδια",
+    "group": 1,
+    "line": "428b18",
+    "gr": "τῶν μὲν ἰδίων"
+   },
+   {
+    "c": "incidental object",
+    "term": "κατὰ συμβεβηκὸς αἰσθητόν",
+    "group": 1,
+    "line": "428b19",
+    "gr": "δεύτερον δὲ τοῦ συμβεβηκέναι ταῦτα"
+   },
+   {
+    "c": "common object",
+    "term": "τὰ κοινά",
+    "group": 1,
+    "line": "428b22",
+    "gr": "τρίτον δὲ τῶν κοινῶν"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθής",
+    "group": 1,
+    "line": "428b18",
+    "gr": "ἀληθής ἐστιν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The edition moves the words \"which are incidental to the objects of perception\" from 428b24 to 428b20, and just what the second kind is of depends on that.",
+  "other": ""
+ },
+ {
+  "from": "428b25",
+  "to": "428b30",
+  "starts": "ἡ δὲ κίνησις ἡ",
+  "does": "argues",
+  "also": [],
+  "question": "When is imagination true and when can it be false?",
+  "claim": "The movement that comes from the activity of perception will differ as it comes from one or another of these three perceptions. The first is true while the perception is present; the others may be false whether it is present or absent, and most of all when the object is far off.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "428b27",
+    "gr": "ἡ μὲν πρώτη παρούσης τῆς αἰσθήσεως ἀληθής"
+   },
+   {
+    "line": "428b28",
+    "gr": "αἱ δ’ ἕτεραι καὶ παρούσης καὶ ἀπούσης εἶεν ἂν ψευδεῖς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "428b25",
+    "gr": "ἡ δὲ κίνησις ἡ ὑπὸ τῆς ἐνεργείας τῆς αἰσθήσεως"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθής",
+    "group": 1,
+    "line": "428b28",
+    "gr": "τῆς αἰσθήσεως ἀληθής"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "428b25",
+    "gr": "ἡ δὲ κίνησις"
+   },
+   {
+    "c": "error",
+    "term": "ψευδής",
+    "group": 2,
+    "line": "428b29",
+    "gr": "εἶεν ἂν ψευδεῖς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "At 428b26-27 Smith says the movement will differ from the activity of sense. The Greek may equally say that the movements from the three perceptions differ from one another. He does not say what holds of the first kind when the perception is gone."
+ },
+ {
+  "from": "428b30",
+  "to": "429a2",
+  "starts": "εἰ οὖν μηθὲν ἄλλο",
+  "does": "defines",
+  "also": [],
+  "question": "What is imagination?",
+  "claim": "If, then, nothing but imagination has the features stated, and this is what was described, imagination would be a movement that comes about from perception in activity.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a1",
+    "gr": "ἡ φαντασία ἂν εἴη κίνησις ὑπὸ τῆς αἰσθήσεως τῆς κατ’ ἐνέργειαν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Nothing else has the features stated.",
+    "line": "428b30",
+    "gr": "εἰ οὖν μηθὲν ἄλλο ἔχει τὰ εἰρημένα ἢ φαντασία"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "428b10-30",
+    "line": "428b30",
+    "gr": "τὰ εἰρημένα"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "429a1",
+    "gr": "ἡ φαντασία ἂν εἴη κίνησις"
+   },
+   {
+    "c": "definition",
+    "term": "τί ἐστι",
+    "group": 2,
+    "line": "429a1",
+    "gr": "τοῦτο δ’ ἐστὶ τὸ λεχθέν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "429a1",
+    "gr": "κίνησις ὑπὸ τῆς αἰσθήσεως"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 2,
+    "line": "429a2",
+    "gr": "τῆς αἰσθήσεως τῆς κατ’ ἐνέργειαν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "It is put under \"if\" and in the potential, but he closes the topic at 429a8-9 as having said what imagination is.",
+  "other": "The first words can also be taken as \"if imagination has nothing other than what was said\" (so Smith)."
+ },
+ {
+  "from": "429a2",
+  "to": "429a4",
+  "starts": "ἐπεὶ δ’ ἡ ὄψις",
+  "does": "argues",
+  "also": [],
+  "question": "Where does imagination get its name?",
+  "claim": "Since sight is perception most of all, imagination (phantasia) has taken its name from light (phaos), because without light one cannot see.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a3",
+    "gr": "τὸ ὄνομα ἀπὸ τοῦ φάους εἴληφεν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Sight is perception most of all.",
+    "line": "429a2",
+    "gr": "ἡ ὄψις μάλιστα αἴσθησίς ἐστι"
+   },
+   {
+    "why": "Without light one cannot see.",
+    "line": "429a4",
+    "gr": "ἄνευ φωτὸς οὐκ ἔστιν ἰδεῖν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "429a3",
+    "gr": "τὸ ὄνομα ἀπὸ τοῦ φάους"
+   },
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 2,
+    "line": "429a4",
+    "gr": "ἄνευ φωτὸς οὐκ ἔστιν ἰδεῖν"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 2,
+    "line": "429a2",
+    "gr": "ἡ ὄψις μάλιστα αἴσθησίς ἐστι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "429a4",
+  "to": "429a9",
+  "starts": "καὶ διὰ τὸ ἐμμένειν",
+  "does": "argues",
+  "also": [
+   "sums up"
+  ],
+  "question": "What does imagination do in the life of animals?",
+  "claim": "Because imaginings remain and are like perceptions, animals do many things by them: some, the beasts, because they have no mind; others, human beings, because their mind is sometimes covered over by feeling, sickness or sleep. So much for what imagination is and why it is.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "429a5",
+    "gr": "πολλὰ κατ’ αὐτὰς πράττει τὰ ζῷα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Imaginings remain and are like perceptions.",
+    "line": "429a4",
+    "gr": "διὰ τὸ ἐμμένειν καὶ ὁμοίας εἶναι ταῖς αἰσθήσεσι"
+   },
+   {
+    "why": "Beasts have no mind.",
+    "line": "429a6",
+    "gr": "διὰ τὸ μὴ ἔχειν νοῦν"
+   },
+   {
+    "why": "In human beings the mind is sometimes covered over.",
+    "line": "429a7",
+    "gr": "διὰ τὸ ἐπικαλύπτεσθαι τὸν νοῦν ἐνίοτε πάθει ἢ νόσῳ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 1,
+    "line": "429a8",
+    "gr": "περὶ μὲν οὖν φαντασίας"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "πράττειν",
+    "group": 3,
+    "line": "429a5",
+    "gr": "πολλὰ κατ’ αὐτὰς πράττει τὰ ζῷα"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 2,
+    "line": "429a7",
+    "gr": "ἐπικαλύπτεσθαι τὸν νοῦν"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "429a6",
+    "gr": "τὰ ζῷα"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 3,
+    "line": "429a8",
+    "gr": "οἷον οἱ ἄνθρωποι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "He does not say here where the imaginings remain; Smith adds \"in the organs of sense\" (compare 425b24-25)."
+ }
+]

@@ -1,0 +1,1015 @@
+[
+ {
+  "from": "422b17",
+  "to": "422b19",
+  "starts": "Περὶ δὲ τοῦ",
+  "does": "argues",
+  "also": [],
+  "question": "If touch is more than one sense, are there several kinds of tangible object?",
+  "claim": "The same account holds of the tangible and of touch: if touch is not one sense but several, then the objects perceived by touch must be several too.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "422b18",
+    "gr": "ἀναγκαῖον καὶ τὰ ἁπτὰ αἰσθητὰ πλείω εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What holds of touch holds of the tangible.",
+    "line": "422b17",
+    "gr": "Περὶ δὲ τοῦ ἁπτοῦ καὶ περὶ ἁφῆς ὁ αὐτὸς λόγος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "422b17",
+    "gr": "περὶ ἁφῆς"
+   },
+   {
+    "c": "object of perception",
+    "term": "ἁπτόν",
+    "group": 1,
+    "line": "422b17",
+    "gr": "Περὶ δὲ τοῦ ἁπτοῦ"
+   },
+   {
+    "c": "unity",
+    "term": "μία",
+    "group": 2,
+    "line": "422b18",
+    "gr": "μὴ μία ἐστὶν αἴσθησις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"The same account\" may also look back: what was said of the other senses holds here."
+ },
+ {
+  "from": "422b19",
+  "to": "422b27",
+  "starts": "ἔχει δ’ ἀπορίαν",
+  "does": "raises a question",
+  "also": [],
+  "question": "Is touch one sense or several, and what is its organ?",
+  "claim": "There is a puzzle whether touch is several senses or one, and what its organ is: the flesh and what answers to it in other animals, or not, the flesh being what lies between and the first organ something else inside. For every sense is thought to be of one contrariety, as sight of white and black, but in the tangible there are many: hot and cold, dry and wet, hard and soft, and others like them.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "422b19",
+    "gr": "ἔχει δ’ ἀπορίαν πότερον πλείους εἰσὶν ἢ μία"
+   },
+   {
+    "line": "422b20",
+    "gr": "τί τὸ αἰσθητήριον τὸ τοῦ ἁπτικοῦ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Every sense is thought to be of one contrariety.",
+    "line": "422b23",
+    "gr": "πᾶσα γὰρ αἴσθησις μιᾶς ἐναντιώσεως εἶναι δοκεῖ"
+   },
+   {
+    "why": "In the tangible there are many contrarieties.",
+    "line": "422b25",
+    "gr": "ἐν δὲ τῷ ἁπτῷ πολλαὶ ἔνεισιν ἐναντιώσεις"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "422b20",
+    "gr": "τὸ αἰσθητήριον τὸ τοῦ ἁπτικοῦ"
+   },
+   {
+    "c": "unity",
+    "term": "μία",
+    "group": 2,
+    "line": "422b19",
+    "gr": "πλείους εἰσὶν ἢ μία"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "422b22",
+    "gr": "τὸ δὲ πρῶτον αἰσθητήριον"
+   },
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 2,
+    "line": "422b22",
+    "gr": "μέν ἐστι τὸ μεταξύ"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίωσις",
+    "group": 2,
+    "line": "422b23",
+    "gr": "μιᾶς ἐναντιώσεως"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed (\"is thought\")",
+    "said": "Every sense is of one contrariety.",
+    "line": "422b23",
+    "gr": "μιᾶς ἐναντιώσεως εἶναι δοκεῖ",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "The reason given bears on the first question, one or several, and not plainly on the second, the organ."
+ },
+ {
+  "from": "422b27",
+  "to": "422b33",
+  "starts": "ἔχει δέ τινα",
+  "does": "answers",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Does having many contrarieties show that touch is many senses?",
+  "claim": "There is some solution to this puzzle at least: in the other senses too there are more contrarieties than one, as in voice there is not only high and low but loud and soft, smooth and rough, and more, and in color there are other such differences. But what the one thing is that underlies for touch, as sound does for hearing, is not plain.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422b28",
+    "gr": "ἐπὶ τῶν ἄλλων αἰσθήσεων εἰσὶν ἐναντιώσεις πλείους"
+   },
+   {
+    "line": "422b32",
+    "gr": "τί τὸ ἓν τὸ ὑποκείμενον"
+   },
+   {
+    "line": "422b33",
+    "gr": "οὐκ ἔστιν ἔνδηλον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "In voice there are several pairs of contraries.",
+    "line": "422b29",
+    "gr": "οἷον ἐν φωνῇ οὐ μόνον ὀξύτης καὶ βαρύτης"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "422b33",
+    "gr": "οὕτω τῇ ἁφῇ"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίωσις",
+    "group": 1,
+    "line": "422b29",
+    "gr": "εἰσὶν ἐναντιώσεις πλείους"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 1,
+    "line": "422b32",
+    "gr": "τί τὸ ἓν"
+   },
+   {
+    "c": "voice",
+    "term": "φωνή",
+    "group": 3,
+    "line": "422b29",
+    "gr": "ἐν φωνῇ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "422b34",
+  "to": "423a6",
+  "starts": "πότερον δ’ ἐστὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Does perceiving at once on contact show that the flesh is the organ of touch?",
+  "claim": "Whether the organ is inside, or is not but is directly the flesh, is not shown by the fact that perception comes at the moment things are touched. As things are, if one made a sort of membrane and stretched it round the flesh, it would report the perception just as immediately when touched, and yet clearly the organ is not in it. If it grew on, the perception would come through still faster.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423a1",
+    "gr": "οὐδὲν δοκεῖ σημεῖον εἶναι τὸ γίνεσθαι τὴν αἴσθησιν ἅμα θιγγανομένων"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "A membrane stretched over the flesh would report the perception at once too.",
+    "line": "423a3",
+    "gr": "ὁμοίως τὴν αἴσθησιν εὐθέως ἁψάμενος ἐνσημανεῖ"
+   },
+   {
+    "why": "Yet the organ is clearly not in the membrane.",
+    "line": "423a4",
+    "gr": "δῆλον ὡς οὐκ ἔστιν ἐν τούτῳ τὸ αἰσθητήριον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "423a2",
+    "gr": "ἅμα θιγγανομένων"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "422b34",
+    "gr": "ἐστὶ τὸ αἰσθητήριον ἐντός"
+   },
+   {
+    "c": "medium",
+    "term": "ὑμήν",
+    "group": 2,
+    "line": "423a3",
+    "gr": "οἷον ὑμένα ποιήσας"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "423a6",
+  "to": "423a12",
+  "starts": "διὸ τὸ τοιοῦτον",
+  "does": "argues",
+  "also": [],
+  "question": "Why is it not plain in touch whether there are several senses?",
+  "claim": "So this part of the body seems to be as if the air had grown round us in a circle. Then we would think we perceive sound, color and smell by some one thing, and that sight, hearing and smell are one sense. As it is, because what the movements come through is separate, the organs named are plainly different. In touch this is for now unclear.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423a7",
+    "gr": "ὥσπερ ἂν εἰ κύκλῳ ἡμῖν περιεπεφύκει ὁ ἀήρ"
+   },
+   {
+    "line": "423a11",
+    "gr": "ἐπὶ δὲ τῆς ἁφῆς τοῦτο νῦν ἄδηλον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "If air were grown on to us we would think three senses were one.",
+    "line": "423a8",
+    "gr": "ἐδοκοῦμεν γὰρ ἂν ἑνί τινι αἰσθάνεσθαι"
+   },
+   {
+    "why": "What the movements come through is in fact separate from us.",
+    "line": "423a10",
+    "gr": "διὰ τὸ διωρίσθαι δι’ οὗ γίνονται αἱ κινήσεις"
+   }
+  ],
+  "follows": "Touch could be several senses that look like one because the flesh is grown on to us.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "423a11",
+    "gr": "ἐπὶ δὲ τῆς ἁφῆς"
+   },
+   {
+    "c": "medium",
+    "term": "δι’ οὗ",
+    "group": 1,
+    "line": "423a10",
+    "gr": "δι’ οὗ γίνονται αἱ κινήσεις"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "423a11",
+    "gr": "τὰ εἰρημένα αἰσθητήρια"
+   },
+   {
+    "c": "unity",
+    "term": "μία",
+    "group": 2,
+    "line": "423a9",
+    "gr": "μία τις αἴσθησις"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He says \"seems\", and what \"this\" is that is unclear in touch is not spelled out: whether the organs are different, or whether what lies between is distinct from them.",
+  "other": ""
+ },
+ {
+  "from": "423a12",
+  "to": "423a17",
+  "starts": "ἐξ ἀέρος μὲν",
+  "does": "argues",
+  "also": [],
+  "question": "What must the thing between be in touch?",
+  "claim": "A body with soul cannot be made of air or water, since it must be something solid. It remains that it is a mixture of earth and these, as flesh and what answers to it tend to be. So the body must be what lies between for the power of touch, grown on to it, through which the perceptions come, which are several.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423a15",
+    "gr": "ἀναγκαῖον τὸ σῶμα εἶναι τὸ μεταξὺ τοῦ ἁπτικοῦ προσπεφυκός"
+   },
+   {
+    "line": "423a16",
+    "gr": "δι’ οὗ γίνονται αἱ αἰσθήσεις πλείους οὖσαι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "An ensouled body cannot be of air or water alone, since it must be solid.",
+    "line": "423a13",
+    "gr": "δεῖ γάρ τι στερεὸν εἶναι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "423a15",
+    "gr": "τὸ μεταξὺ τοῦ ἁπτικοῦ"
+   },
+   {
+    "c": "touch",
+    "term": "ἁπτικόν",
+    "group": 1,
+    "line": "423a15",
+    "gr": "τοῦ ἁπτικοῦ προσπεφυκός"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "423a13",
+    "gr": "τὸ ἔμψυχον σῶμα"
+   },
+   {
+    "c": "element",
+    "term": "ἀήρ, ὕδωρ, γῆ",
+    "group": 2,
+    "line": "423a12",
+    "gr": "ἐξ ἀέρος μὲν γὰρ ἢ ὕδατος"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He says the perceptions through the body \"are several\" in passing. The word can mean several senses or several perceptions, and that decides how much is claimed.",
+  "other": ""
+ },
+ {
+  "from": "423a17",
+  "to": "423a21",
+  "starts": "δηλοῖ δ’ ὅτι",
+  "does": "argues",
+  "also": [],
+  "question": "What shows that the perceptions that come through the flesh are several?",
+  "claim": "Touch on the tongue shows that they are several, for with the same part it perceives all tangible things and flavor. If the rest of the flesh perceived flavor too, taste and touch would be thought one and the same sense. As it is they are two, because they do not convert.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423a17",
+    "gr": "δηλοῖ δ’ ὅτι πλείους ἡ ἐπὶ τῆς γλώττης ἁφή"
+   },
+   {
+    "line": "423a20",
+    "gr": "νῦν δὲ δύο διὰ τὸ μὴ ἀντιστρέφειν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The tongue perceives all tangibles and flavor with the same part.",
+    "line": "423a17",
+    "gr": "ἁπάντων γὰρ τῶν ἁπτῶν αἰσθάνεται κατὰ τὸ αὐτὸ μόριον"
+   },
+   {
+    "why": "Taste and touch do not convert.",
+    "line": "423a21",
+    "gr": "διὰ τὸ μὴ ἀντιστρέφειν"
+   }
+  ],
+  "follows": "\"Do not convert\": where there is taste there is touch, but not everywhere there is touch is there taste.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "423a17",
+    "gr": "ἡ ἐπὶ τῆς γλώττης ἁφή"
+   },
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 1,
+    "line": "423a20",
+    "gr": "αἴσθησις ἡ γεῦσις"
+   },
+   {
+    "c": "unity",
+    "term": "μία",
+    "group": 1,
+    "line": "423a20",
+    "gr": "αὐτὴ καὶ μία εἶναι αἴσθησις"
+   },
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 2,
+    "line": "423a18",
+    "gr": "μόριον καὶ χυμοῦ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The example shows taste and touch to be two in one part. It does not show that touch itself, with its hot and cold, dry and wet, is several.",
+  "other": ""
+ },
+ {
+  "from": "423a22",
+  "to": "423b3",
+  "starts": "ἀπορήσειε δ’ ἄν",
+  "does": "raises a question",
+  "also": [],
+  "question": "Is perception of everything alike, or do some senses work by contact and others from a distance?",
+  "claim": "One might raise a puzzle. If every body has depth, and two bodies with a body between them cannot touch each other, and things touching in water must have water between them, then, if this is true, one thing cannot touch another in water, and likewise in air, though there it escapes us more. So is perception of all things alike, or different for different ones, as it is now thought that taste and touch are by contact and the others from a distance?",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "423a22",
+    "gr": "ἀπορήσειε δ’ ἄν τις"
+   },
+   {
+    "line": "423b1",
+    "gr": "πότερον οὖν πάντων ὁμοίως ἐστὶν ἡ αἴσθησις, ἢ ἄλλων ἄλλως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Things touching in water have water between them.",
+    "line": "423a27",
+    "gr": "ἀναγκαῖον ὕδωρ ἔχειν μεταξύ"
+   },
+   {
+    "why": "Air stands to what is in it as water to what is in water.",
+    "line": "423a29",
+    "gr": "ὁμοίως γὰρ ἔχει ὁ ἀὴρ πρὸς τὰ ἐν αὐτῷ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "423b2",
+    "gr": "ἐστὶν ἡ αἴσθησις"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή, ἅπτεσθαι",
+    "group": 1,
+    "line": "423b3",
+    "gr": "ἡ ἁφὴ τῷ ἅπτεσθαι"
+   },
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "423a27",
+    "gr": "ὕδωρ ἔχειν μεταξύ"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "423a22",
+    "gr": "πᾶν σῶμα βάθος ἔχει"
+   },
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 2,
+    "line": "423b3",
+    "gr": "μὲν γεῦσις"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed (\"it is now thought\")",
+    "said": "Taste and touch perceive by contact, the other senses from a distance.",
+    "line": "423b2",
+    "gr": "καθάπερ νῦν δοκεῖ ἡ μὲν γεῦσις καὶ ἡ ἁφὴ",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "423b4",
+  "to": "423b12",
+  "starts": "τὸ δ’ οὐκ",
+  "does": "answers",
+  "also": [],
+  "question": "Do touch and taste perceive without anything between?",
+  "claim": "This is not so. We perceive the hard and the soft too through other things, as we do what sounds, what is seen and what is smelled, but some from far and some from close by, and so it escapes us. For we perceive all things through a middle, only in these cases it escapes us. As said before, if we perceived all tangibles through a membrane without noticing that it kept us apart, we would be as we now are in water and air, where we think we touch the things and that nothing is between.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423b7",
+    "gr": "αἰσθανόμεθά γε πάντων διὰ τοῦ μέσου"
+   },
+   {
+    "line": "423b4",
+    "gr": "τὸ σκληρὸν καὶ τὸ μαλακὸν δι’ ἑτέρων αἰσθανόμεθα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The thing between escapes us because the objects are close by.",
+    "line": "423b6",
+    "gr": "τὰ δ’ ἐγγύθεν, διὸ λανθάνει"
+   },
+   {
+    "why": "With an unnoticed membrane we would be as we now are in water and air.",
+    "line": "423b10",
+    "gr": "ὁμοίως ἂν ἔχοιμεν ὥσπερ καὶ νῦν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "423a2-423a6",
+    "line": "423b8",
+    "gr": "καθάπερ εἴπομεν καὶ πρότερον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "medium",
+    "term": "μέσον, μεταξύ",
+    "group": 1,
+    "line": "423b7",
+    "gr": "πάντων διὰ τοῦ μέσου"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή, ἁπτόν",
+    "group": 1,
+    "line": "423b9",
+    "gr": "αἰσθανοίμεθα τῶν ἁπτῶν"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "423b7",
+    "gr": "αἰσθανόμεθά γε πάντων"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Close by\" and \"far\" can go with where the objects are or with where the perceiving is done from."
+ },
+ {
+  "from": "423b12",
+  "to": "423b17",
+  "starts": "ἀλλὰ διαφέρει τὸ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "How does touch differ from sight and hearing in the way it uses what lies between?",
+  "claim": "But the tangible differs from what is seen and what sounds. Those we perceive by what lies between doing something to us, but tangible things not by what lies between but together with it, like a man struck through his shield: the shield did not strike him after being struck, but both were struck together.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423b14",
+    "gr": "τῶν δὲ ἁπτῶν οὐχ ὑπὸ τοῦ μεταξὺ ἀλλ’ ἅμα τῷ μεταξύ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is as with a man struck through his shield, where both are struck at once.",
+    "line": "423b16",
+    "gr": "ἅμ’ ἄμφω συνέβη πληγῆναι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "423b14",
+    "gr": "οὐχ ὑπὸ τοῦ μεταξὺ"
+   },
+   {
+    "c": "touch",
+    "term": "ἁπτόν",
+    "group": 1,
+    "line": "423b12",
+    "gr": "διαφέρει τὸ ἁπτὸν τῶν ὁρατῶν"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "ποιεῖν",
+    "group": 2,
+    "line": "423b14",
+    "gr": "ποιεῖν τι ἡμᾶς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "423b17",
+  "to": "423b26",
+  "starts": "ὅλως δ’ ἔοικεν",
+  "does": "answers",
+  "also": [
+   "argues"
+  ],
+  "question": "Is the flesh the organ of touch, or what lies between?",
+  "claim": "In general flesh and tongue seem to stand to the organ as air and water do to sight, hearing and smell. If the organ itself were touched there would be no perception in either case, as when a white body is put on the surface of the eye. So it is clear that what perceives the tangible is inside, for then it would be as with the others: things put on the organ are not perceived, but things put on the flesh are. So the flesh is what lies between for touch.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423b23",
+    "gr": "ἐντὸς τὸ τοῦ ἁπτοῦ αἰσθητικόν"
+   },
+   {
+    "line": "423b26",
+    "gr": "ὥστε τὸ μεταξὺ τοῦ ἁπτικοῦ ἡ σάρξ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What is put on the organ of the other senses is not perceived, but what is put on the flesh is.",
+    "line": "423b25",
+    "gr": "ἐπὶ δὲ τὴν σάρκα ἐπιτιθεμένων αἰσθάνεται"
+   },
+   {
+    "why": "Flesh and tongue seem to stand to the organ as air and water do in the other senses.",
+    "line": "423b17",
+    "gr": "ὅλως δ’ ἔοικεν ἡ σὰρξ καὶ ἡ γλῶττα"
+   }
+  ],
+  "follows": "The argument needs touch to work as the other senses do. He takes this as given (\"for then it would be as with the others\").",
+  "points": [],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή, ἁπτικόν",
+    "group": 1,
+    "line": "423b26",
+    "gr": "τοῦ ἁπτικοῦ ἡ σάρξ"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "423b20",
+    "gr": "αὐτοῦ δὲ τοῦ αἰσθητηρίου"
+   },
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "423b26",
+    "gr": "τὸ μεταξὺ τοῦ ἁπτικοῦ"
+   },
+   {
+    "c": "taste",
+    "term": "γλῶττα",
+    "group": 2,
+    "line": "423b17",
+    "gr": "ἡ γλῶττα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "423b27",
+  "to": "423b29",
+  "starts": "ἁπταὶ μὲν οὖν",
+  "does": "defines",
+  "also": [],
+  "question": "What are the objects of touch?",
+  "claim": "Tangible are the differences of body as body, that is, those that mark out the elements: hot, cold, dry, wet. He has spoken of them before in the work on the elements.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423b27",
+    "gr": "ἁπταὶ μὲν οὖν εἰσὶν αἱ διαφοραὶ τοῦ σώματος ᾗ σῶμα"
+   },
+   {
+    "line": "423b28",
+    "gr": "αἳ τὰ στοιχεῖα διορίζουσι, θερμὸν ψυχρόν, ξηρὸν ὑγρόν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "423b29",
+    "gr": "εἰρήκαμεν πρότερον ἐν τοῖς περὶ τῶν στοιχείων"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁπτόν",
+    "group": 1,
+    "line": "423b27",
+    "gr": "ἁπταὶ μὲν οὖν"
+   },
+   {
+    "c": "object of perception",
+    "term": "ἁπτόν",
+    "group": 1,
+    "line": "423b27",
+    "gr": "ἁπταὶ μὲν οὖν εἰσὶν"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "423b27",
+    "gr": "τοῦ σώματος ᾗ σῶμα"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 2,
+    "line": "423b28",
+    "gr": "τὰ στοιχεῖα διορίζουσι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The hard and the soft, listed with these at 422b27, are not named here. Whether they are left out or fall under these is not said."
+ },
+ {
+  "from": "423b30",
+  "to": "424a2",
+  "starts": "τὸ δὲ αἰσθητήριον",
+  "does": "argues",
+  "also": [],
+  "question": "What is the organ of touch like before it perceives?",
+  "claim": "The organ for these, the one that can touch and in which first the sense called touch resides, is the part that is potentially such. For to perceive is to be acted on in some way, so that what acts makes that part such as it is itself in activity, the part being so potentially.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "423b31",
+    "gr": "τὸ δυνάμει τοιοῦτόν ἐστι μόριον"
+   },
+   {
+    "line": "424a1",
+    "gr": "τὸ γὰρ αἰσθάνεσθαι πάσχειν τι ἐστίν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "To perceive is to be acted on in some way.",
+    "line": "424a1",
+    "gr": "τὸ γὰρ αἰσθάνεσθαι πάσχειν τι ἐστίν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "423b30",
+    "gr": "τὸ δὲ αἰσθητήριον αὐτῶν"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "423b31",
+    "gr": "ἁφὴ ὑπάρχει αἴσθησις"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν, ποιεῖν",
+    "group": 4,
+    "line": "424a1",
+    "gr": "πάσχειν τι ἐστίν"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "423b31",
+    "gr": "τὸ δυνάμει τοιοῦτόν"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 2,
+    "line": "424a1",
+    "gr": "τὸ γὰρ αἰσθάνεσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "424a2",
+  "to": "424a10",
+  "starts": "διὸ τοῦ ὁμοίως",
+  "does": "argues",
+  "also": [],
+  "question": "Why do we perceive the excesses in objects, and how does a sense judge?",
+  "claim": "So we do not perceive what is hot and cold, or hard and soft, to a like degree, but the excesses, the sense being as it were a kind of mean of the contrariety in the objects. Because of this it judges them, for the middle can judge, since it comes to be, toward each of the two, the other extreme. And as what is to perceive white and black must be actually neither but potentially both, and so with the others, in touch it must be neither hot nor cold.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "424a4",
+    "gr": "τῆς αἰσθήσεως οἷον μεσότητός τινος οὔσης τῆς ἐν τοῖς αἰσθητοῖς ἐναντιώσεως"
+   },
+   {
+    "line": "424a6",
+    "gr": "τὸ γὰρ μέσον κριτικόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "We do not perceive what is hot or cold to a like degree, but the excesses.",
+    "line": "424a3",
+    "gr": "οὐκ αἰσθανόμεθα, ἀλλὰ τῶν ὑπερβολῶν"
+   },
+   {
+    "why": "The middle becomes, toward each extreme, the other one.",
+    "line": "424a6",
+    "gr": "γίνεται γὰρ πρὸς ἑκάτερον αὐτῶν θάτερον τῶν ἄκρων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mean (sense as a)",
+    "term": "μεσότης",
+    "group": 1,
+    "line": "424a4",
+    "gr": "μεσότητός τινος"
+   },
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 1,
+    "line": "424a5",
+    "gr": "κρίνει τὰ αἰσθητά"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίωσις",
+    "group": 2,
+    "line": "424a5",
+    "gr": "ἐν τοῖς αἰσθητοῖς ἐναντιώσεως"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "424a9",
+    "gr": "ἐπὶ τῆς ἁφῆς"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "424a9",
+    "gr": "δυνάμει δ’ ἄμφω"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "\"To a like degree\" is left without a term of comparison, and \"excesses\" depends on how it is taken.",
+  "other": "\"Hot to a like degree\" has no \"as what?\" in the Greek. The words before suggest as hot or cold as the organ. They could also mean equally hot and cold, as Smith has it. \"Must be neither hot nor cold\" would then be \"actually\", taken from the clause on white and black."
+ },
+ {
+  "from": "424a10",
+  "to": "424a16",
+  "starts": "ἔτι δ’ ὥσπερ",
+  "does": "draws a distinction",
+  "also": [
+   "sums up"
+  ],
+  "question": "Is touch also of the intangible?",
+  "claim": "As sight was in a way of the visible and the invisible, and the other senses likewise of opposites, so touch is of the tangible and the intangible. Intangible is both what has a very small difference among tangible things, as air has, and the excesses of tangible things, such as those that destroy. Each of the senses has now been spoken of in outline.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "424a12",
+    "gr": "ἡ ἁφὴ τοῦ ἁπτοῦ καὶ ἀνάπτου"
+   },
+   {
+    "line": "424a14",
+    "gr": "τῶν ἁπτῶν αἱ ὑπερβολαί, ὥσπερ τὰ φθαρτικά"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It was so with sight and the other senses.",
+    "line": "424a10",
+    "gr": "ὥσπερ ὁρατοῦ καὶ ἀοράτου ἦν πως ἡ ὄψις"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "422a20-422a31",
+    "line": "424a11",
+    "gr": "ἀοράτου ἦν πως ἡ ὄψις"
+   },
+   {
+    "to": "back",
+    "where": "418a26-424a15",
+    "line": "424a15",
+    "gr": "καθ’ ἑκάστην μὲν οὖν τῶν αἰσθήσεων εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "424a12",
+    "gr": "ἡ ἁφὴ τοῦ ἁπτοῦ"
+   },
+   {
+    "c": "object of perception",
+    "term": "ἁπτόν, ἄναπτον",
+    "group": 1,
+    "line": "424a12",
+    "gr": "τοῦ ἁπτοῦ καὶ ἀνάπτου"
+   },
+   {
+    "c": "excess in the object",
+    "term": "ὑπερβολή",
+    "group": 2,
+    "line": "424a14",
+    "gr": "αἱ ὑπερβολαί"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

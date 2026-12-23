@@ -1,0 +1,727 @@
+[
+ {
+  "from": "421a7",
+  "to": "421a12",
+  "starts": "Περὶ δὲ ὀσμῆς",
+  "does": "argues",
+  "also": [],
+  "question": "Why is it harder to say what smell is than sound or color?",
+  "claim": "Smell and what is smelled are less easy to mark out than the things already discussed, since it is not clear what sort of thing smell is, as it is with sound or color. The cause is that our sense for it is not exact but worse than that of many animals. Man smells poorly and perceives nothing smellable without the painful or the pleasant, which shows the organ is not exact.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421a8",
+    "gr": "οὐ γὰρ δῆλον ποῖόν τί ἐστιν ἡ ὀσμή"
+   },
+   {
+    "line": "421a9",
+    "gr": "τὴν αἴσθησιν ταύτην οὐκ ἔχομεν ἀκριβῆ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Our sense of smell is not exact and is worse than that of many animals.",
+    "line": "421a10",
+    "gr": "χείρω πολλῶν ζῴων"
+   },
+   {
+    "why": "Man perceives nothing smellable apart from the painful or the pleasant.",
+    "line": "421a12",
+    "gr": "ἄνευ τοῦ λυπηροῦ ἢ τοῦ ἡδέος"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "418a26-421a6",
+    "line": "421a7",
+    "gr": "τῶν εἰρημένων"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "odor",
+    "term": "ὀσμή",
+    "group": 1,
+    "line": "421a8",
+    "gr": "ἐστιν ἡ ὀσμή"
+   },
+   {
+    "c": "smell",
+    "term": "ὀσφραίνεσθαι, ὀσμᾶσθαι",
+    "group": 1,
+    "line": "421a11",
+    "gr": "ἄνθρωπος ὀσμᾶται"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "421a12",
+    "gr": "ἀκριβοῦς τοῦ αἰσθητηρίου"
+   },
+   {
+    "c": "pleasure and pain",
+    "term": "ἡδύ, λυπηρόν",
+    "group": 2,
+    "line": "421a12",
+    "gr": "τοῦ λυπηροῦ ἢ τοῦ ἡδέος"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 2,
+    "line": "421a11",
+    "gr": "ἄνθρωπος"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "421a13",
+  "to": "421a16",
+  "starts": "εὔλογον δ’ οὕτω",
+  "does": "argues",
+  "also": [],
+  "question": "How do human beings tell smells apart?",
+  "claim": "It is reasonable that animals with hard eyes perceive colors in this way too, and that the differences of colors are not clear to them except by what is frightening and what is not. The human race is like this about smells.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421a15",
+    "gr": "οὕτω δὲ καὶ περὶ τὰς ὀσμὰς τὸ τῶν ἀνθρώπων γένος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Hard-eyed animals reasonably have no clear differences of color except by fear and its absence.",
+    "line": "421a15",
+    "gr": "πλὴν τῷ φοβερῷ καὶ ἀφόβῳ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "odor",
+    "term": "ὀσμή",
+    "group": 1,
+    "line": "421a16",
+    "gr": "περὶ τὰς ὀσμὰς"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 2,
+    "line": "421a15",
+    "gr": "διαφορὰς τῶν χρωμάτων"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 2,
+    "line": "421a16",
+    "gr": "τὸ τῶν ἀνθρώπων γένος"
+   },
+   {
+    "c": "discrimination",
+    "term": "διάδηλος",
+    "group": 2,
+    "line": "421a14",
+    "gr": "μὴ διαδήλους αὐτοῖς εἶναι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "What is said of hard-eyed animals is only called reasonable. What is said of human beings is asserted.",
+  "other": ""
+ },
+ {
+  "from": "421a16",
+  "to": "421a22",
+  "starts": "ἔοικε μὲν γὰρ",
+  "does": "argues",
+  "also": [],
+  "question": "How is smell related to taste and touch?",
+  "claim": "Smell seems to be analogous to taste, and the kinds of flavor to be like those of smell. But our taste is more exact because it is a kind of touch, and touch is the sense man has most exactly. In the others he falls short of many animals, but in touch he is far more exact than the rest.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421a16",
+    "gr": "ἔοικε μὲν γὰρ ἀνάλογον ἔχειν πρὸς τὴν γεῦσιν"
+   },
+   {
+    "line": "421a18",
+    "gr": "ἀκριβεστέραν ἔχομεν τὴν γεῦσιν διὰ τὸ εἶναι αὐτὴν ἁφήν τινα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Taste is a kind of touch.",
+    "line": "421a19",
+    "gr": "διὰ τὸ εἶναι αὐτὴν ἁφήν τινα"
+   },
+   {
+    "why": "In touch man is far more exact than the other animals.",
+    "line": "421a21",
+    "gr": "κατὰ δὲ τὴν ἁφὴν πολλῷ τῶν ἄλλων διαφερόντως ἀκριβοῖ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "smell",
+    "term": "ὄσφρησις",
+    "group": 1,
+    "line": "421a17",
+    "gr": "ἀνάλογον ἔχειν πρὸς τὴν γεῦσιν"
+   },
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 1,
+    "line": "421a18",
+    "gr": "ἔχομεν τὴν γεῦσιν"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "421a21",
+    "gr": "κατὰ δὲ τὴν ἁφὴν"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 2,
+    "line": "421a20",
+    "gr": "τὸν ἄνθρωπον ἀκριβεστάτην"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "421a22",
+  "to": "421a26",
+  "starts": "διὸ καὶ φρονιμώτατόν",
+  "does": "argues",
+  "also": [],
+  "question": "Why is man the most intelligent of animals?",
+  "claim": "Because his touch is the most exact, man is the most intelligent of animals. A sign is that within the human race too people are well or poorly gifted by this organ and by no other: those with hard flesh are poorly gifted in thought, those with soft flesh well gifted.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421a22",
+    "gr": "διὸ καὶ φρονιμώτατόν ἐστι τῶν ζῴων"
+   },
+   {
+    "line": "421a23",
+    "gr": "παρὰ τὸ αἰσθητήριον τοῦτο εἶναι εὐφυεῖς καὶ ἀφυεῖς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Among human beings gifts of mind go with soft flesh, and lack of them with hard flesh.",
+    "line": "421a25",
+    "gr": "οἱ μὲν γὰρ σκληρόσαρκοι ἀφυεῖς τὴν διάνοιαν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 1,
+    "line": "421a23",
+    "gr": "ἐν τῷ γένει τῶν ἀνθρώπων"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "421a24",
+    "gr": "τὸ αἰσθητήριον τοῦτο"
+   },
+   {
+    "c": "thinking",
+    "term": "διάνοια",
+    "group": 2,
+    "line": "421a25",
+    "gr": "τὴν διάνοιαν"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "421a24",
+    "gr": "αἰσθητήριον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "421a26",
+  "to": "421b3",
+  "starts": "ἔστι δ’, ὥσπερ",
+  "does": "argues",
+  "also": [],
+  "question": "What kinds of smell are there, and where do their names come from?",
+  "claim": "As one flavor is sweet and another bitter, so too with smells, though in some things smell and flavor correspond and in others it is the opposite. Smells are also pungent, harsh, acid and oily. Because smells are not very clear to tell apart, as flavors are, they have taken their names from these by likeness of the things: sweet from saffron and honey, pungent from thyme and the like.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421a26",
+    "gr": "ὥσπερ χυμὸς ὁ μὲν γλυκὺς ὁ δὲ πικρός, οὕτω καὶ ὀσμαί"
+   },
+   {
+    "line": "421a32",
+    "gr": "εἴληφε τὰ ὀνόματα καθ’ ὁμοιότητα τῶν πραγμάτων"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Smells are not very clear to tell apart, as flavors are.",
+    "line": "421a31",
+    "gr": "διὰ τὸ μὴ σφόδρα διαδήλους εἶναι τὰς ὀσμὰς"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "421a7-421a16",
+    "line": "421a31",
+    "gr": "ὥσπερ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "odor",
+    "term": "ὀσμή",
+    "group": 1,
+    "line": "421a27",
+    "gr": "οὕτω καὶ ὀσμαί"
+   },
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 2,
+    "line": "421a26",
+    "gr": "ὥσπερ χυμὸς"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὁμοιότης",
+    "group": 4,
+    "line": "421b1",
+    "gr": "καθ’ ὁμοιότητα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"By likeness of the things\" may mean the likeness of smells to flavors, or of the things that have the smells."
+ },
+ {
+  "from": "421b3",
+  "to": "421b8",
+  "starts": "ἔστι δ’ ὥςπερ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Is smell also of what cannot be smelled?",
+  "claim": "As hearing is of the audible and the inaudible, and sight of the visible and the invisible, so smell is of the smellable and the unsmellable. \"Unsmellable\" is said of what cannot have a smell at all and of what has a small and poor one. \"Tasteless\" is said in the same way.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421b5",
+    "gr": "ἡ ὄσφρησις τοῦ ὀσφραντοῦ καὶ ἀνοσφράντου"
+   },
+   {
+    "line": "421b7",
+    "gr": "τὸ δὲ μικρὰν ἔχον καὶ φαύλην"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is so with hearing and each of the senses.",
+    "line": "421b4",
+    "gr": "ἡ ἀκοὴ καὶ ἑκάστη τῶν αἰσθήσεων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "smell",
+    "term": "ὄσφρησις",
+    "group": 1,
+    "line": "421b5",
+    "gr": "ἡ ὄσφρησις"
+   },
+   {
+    "c": "object of perception",
+    "term": "ὀσφραντόν",
+    "group": 1,
+    "line": "421b6",
+    "gr": "τοῦ ὀσφραντοῦ καὶ ἀνοσφράντου"
+   },
+   {
+    "c": "contrary",
+    "term": "ἀνόσφραντον",
+    "group": 3,
+    "line": "421b6",
+    "gr": "ἀνόσφραντον"
+   },
+   {
+    "c": "taste",
+    "term": "ἄγευστον",
+    "group": 3,
+    "line": "421b8",
+    "gr": "τὸ ἄγευστον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "421b9",
+  "to": "421b13",
+  "starts": "ἔστι δὲ καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Does smell work through something between?",
+  "claim": "Smell too is through what lies between, such as air or water. For water animals, with blood and without, are thought to perceive smell, as those in the air do, since some of these come to their food from far off, drawn by the smell.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421b9",
+    "gr": "ἔστι δὲ καὶ ἡ ὄσφρησις διὰ τοῦ μεταξύ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Water animals too are thought to perceive smell.",
+    "line": "421b10",
+    "gr": "τὰ ἔνυδρα δοκοῦσιν ὀσμῆς αἰσθάνεσθαι"
+   },
+   {
+    "why": "Some come to their food from far off by its smell.",
+    "line": "421b12",
+    "gr": "ἔνια πόρρωθεν ἀπαντᾷ πρὸς τὴν τροφὴν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "smell",
+    "term": "ὄσφρησις",
+    "group": 1,
+    "line": "421b9",
+    "gr": "ἡ ὄσφρησις"
+   },
+   {
+    "c": "medium",
+    "term": "μεταξύ",
+    "group": 1,
+    "line": "421b9",
+    "gr": "διὰ τοῦ μεταξύ"
+   },
+   {
+    "c": "food",
+    "term": "τροφή",
+    "group": 3,
+    "line": "421b12",
+    "gr": "πρὸς τὴν τροφὴν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Some of these\" can be water animals or the animals in the air. Taken either way it serves the point that smell works at a distance."
+ },
+ {
+  "from": "421b13",
+  "to": "421b21",
+  "starts": "διὸ καὶ ἄπορον",
+  "does": "raises a question",
+  "also": [],
+  "question": "Do all animals smell in the same way, or have the bloodless ones some other sense?",
+  "claim": "So it seems puzzling whether all smell in the same way, when man smells only while breathing in and not while breathing out or holding his breath, near or far, even if the thing is put inside the nostril. Not to perceive what is put on the organ itself is common to all, but not to perceive without breathing in is special to man. So the bloodless animals, since they do not breathe, would have some other sense besides those named.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "421b13",
+    "gr": "ἄπορον φαίνεται εἰ πάντα μὲν ὁμοίως ὀσμᾶται"
+   },
+   {
+    "line": "421b20",
+    "gr": "ἑτέραν ἄν τιν’ αἴσθησιν ἔχοι παρὰ τὰς λεγομένας"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Man does not smell without breathing in.",
+    "line": "421b18",
+    "gr": "τὸ ἄνευ τοῦ ἀναπνεῖν μὴ αἰσθάνεσθαι ἴδιον ἐπὶ τῶν ἀνθρώπων"
+   },
+   {
+    "why": "Bloodless animals do not breathe.",
+    "line": "421b20",
+    "gr": "ἐπειδὴ οὐκ ἀναπνέουσιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "smell",
+    "term": "ὀσμᾶσθαι",
+    "group": 1,
+    "line": "421b13",
+    "gr": "ὁμοίως ὀσμᾶται"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "421b20",
+    "gr": "ἑτέραν ἄν τιν’ αἴσθησιν"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 2,
+    "line": "421b14",
+    "gr": "ὁ δ’ ἄνθρωπος ἀναπνέων"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "421b20",
+    "gr": "τὰ ἄναιμα"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 2,
+    "line": "421b17",
+    "gr": "τιθέμενον τῷ αἰσθητηρίῳ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The \"if\" clause can be a question (whether all smell alike) or a statement of the puzzling fact (that all smell alike and yet man only while breathing in)."
+ },
+ {
+  "from": "421b21",
+  "to": "421b26",
+  "starts": "ἀλλ’ ἀδύνατον, εἴπερ",
+  "does": "answers",
+  "also": [],
+  "question": "Have the bloodless animals some other sense than smell?",
+  "claim": "That is impossible if they perceive smell, since perception of what is smellable, both foul and fragrant, is smelling. They are also seen to be destroyed by the same strong smells as man, such as pitch and sulphur. So they must smell, but without breathing in.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421b22",
+    "gr": "ἡ γὰρ τοῦ ὀσφραντοῦ αἴσθησις καὶ δυσώδους καὶ εὐώδους ὄσφρησίς ἐστιν"
+   },
+   {
+    "line": "421b25",
+    "gr": "ὀσφραίνεσθαι μὲν οὖν ἀναγκαῖον, ἀλλ’ οὐκ ἀναπνέοντα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Perceiving the smellable is smelling.",
+    "line": "421b23",
+    "gr": "ὄσφρησίς ἐστιν"
+   },
+   {
+    "why": "The same strong smells destroy them as destroy man.",
+    "line": "421b23",
+    "gr": "φθειρόμενα φαίνεται ὑπὸ τῶν ἰσχυρῶν ὀσμῶν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "smell",
+    "term": "ὄσφρησις",
+    "group": 1,
+    "line": "421b23",
+    "gr": "ὄσφρησίς ἐστιν"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "421b22",
+    "gr": "τοῦ ὀσφραντοῦ αἴσθησις"
+   },
+   {
+    "c": "excess in the object",
+    "term": "ἰσχυρός",
+    "group": 3,
+    "line": "421b24",
+    "gr": "τῶν ἰσχυρῶν ὀσμῶν"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "421b23",
+    "gr": "φθειρόμενα φαίνεται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "421b26",
+  "to": "422a6",
+  "starts": "ἔοικε δὲ τοῖς",
+  "does": "answers",
+  "also": [
+   "argues"
+  ],
+  "question": "Why do some animals smell only while breathing in?",
+  "claim": "It seems that in human beings this organ differs from that of the other animals as their eyes differ from those of hard-eyed animals. Human eyes have lids as a guard and must raise them to see, while hard eyes see at once. So too in some the organ of smell is uncovered, and in those that take in air it has a covering, which is drawn back when they breathe in as the veins and passages widen. This is why breathing animals do not smell in the wet.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421b26",
+    "gr": "ἔοικε δὲ τοῖς ἀνθρώποις διαφέρειν τὸ αἰσθητήριον τοῦτο"
+   },
+   {
+    "line": "422a1",
+    "gr": "τοῖς δὲ τὸν ἀέρα δεχομένοις ἔχειν ἐπικάλυμμα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is as with eyes that have lids and eyes that have none.",
+    "line": "421b28",
+    "gr": "ἔχει φράγμα καὶ ὥσπερ ἔλυτρον τὰ βλέφαρα"
+   },
+   {
+    "why": "The covering is drawn back in breathing in, as the small veins and passages widen.",
+    "line": "422a2",
+    "gr": "ὃ ἀναπνεόντων ἀποκαλύπτεται"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "smell",
+    "term": "ὄσφρησις",
+    "group": 1,
+    "line": "422a4",
+    "gr": "οὐκ ὀσμᾶται ἐν τῷ ὑγρῷ"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "421b32",
+    "gr": "τὸ ὀσφραντικὸν αἰσθητήριον"
+   },
+   {
+    "c": "sight",
+    "term": "ὄμμα",
+    "group": 2,
+    "line": "421b28",
+    "gr": "τὰ ὄμματα"
+   },
+   {
+    "c": "human being",
+    "term": "ἄνθρωπος",
+    "group": 2,
+    "line": "421b26",
+    "gr": "τοῖς ἀνθρώποις διαφέρειν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "It hangs on \"it seems\". I count it his own because he gives a likeness for it and then uses it to explain why breathing animals do not smell in the wet.",
+  "other": "The line \"special to human beings\" (421b19) here widens to all that take in air."
+ },
+ {
+  "from": "422a6",
+  "to": "422a7",
+  "starts": "ἔστι δ’ ἡ",
+  "does": "states",
+  "also": [],
+  "question": "What is smell of, and what is its organ like?",
+  "claim": "Smell is of the dry, as flavor is of the wet. The organ of smell is potentially such.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "422a6",
+    "gr": "ἔστι δ’ ἡ ὀσμὴ τοῦ ξηροῦ"
+   },
+   {
+    "line": "422a7",
+    "gr": "τὸ δὲ ὀσφραντικὸν αἰσθητήριον δυνάμει τοιοῦτον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "odor",
+    "term": "ὀσμή",
+    "group": 1,
+    "line": "422a6",
+    "gr": "ἡ ὀσμὴ τοῦ ξηροῦ"
+   },
+   {
+    "c": "sense organ",
+    "term": "αἰσθητήριον",
+    "group": 1,
+    "line": "422a7",
+    "gr": "ὀσφραντικὸν αἰσθητήριον"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "422a7",
+    "gr": "δυνάμει τοιοῦτον"
+   },
+   {
+    "c": "flavor",
+    "term": "χυμός",
+    "group": 2,
+    "line": "422a6",
+    "gr": "ὁ χυμὸς τοῦ ὑγροῦ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Such\" is not spelled out: it can mean dry, or having smell."
+ }
+]

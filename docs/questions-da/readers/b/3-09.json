@@ -1,0 +1,656 @@
+[
+ {
+  "from": "432a15",
+  "to": "432a22",
+  "starts": "Ἐπεὶ δὲ ἡ ψυχὴ",
+  "does": "raises a question",
+  "also": [
+   "sets the plan"
+  ],
+  "question": "What in the soul moves the animal from place to place: one part of it, or the whole soul?",
+  "claim": "The soul of animals has been marked off by two powers, judging, which is the work of thought and perception, and moving in place. Perception and mind having been dealt with, it must be examined what in the soul causes movement: one part, separate in size or in account, or the whole soul; and if a part, a special one besides those usually named and those already spoken of, or one of these.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "432a18",
+    "gr": "περὶ δὲ τοῦ κινοῦντος, τί ποτέ ἐστι τῆς ψυχῆς, σκεπτέον"
+   },
+   {
+    "line": "432a19",
+    "gr": "πότερον ἕν τι μόριον αὐτῆς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "",
+    "line": "432a17",
+    "gr": "περὶ μὲν αἰσθήσεως καὶ νοῦ διωρίσθω τοσαῦτα"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "432a18",
+    "gr": "περὶ δὲ τοῦ κινοῦντος"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "432a19",
+    "gr": "ἕν τι μόριον αὐτῆς χωριστὸν ὂν"
+   },
+   {
+    "c": "discrimination",
+    "term": "κριτικόν",
+    "group": 2,
+    "line": "432a16",
+    "gr": "τῷ τε κριτικῷ"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 2,
+    "line": "432a20",
+    "gr": "χωριστὸν ὂν ἢ μεγέθει ἢ λόγῳ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "432a22",
+  "to": "432b4",
+  "starts": "ἔχει δὲ ἀπορίαν εὐθὺς",
+  "does": "objects",
+  "also": [
+   "raises a question"
+  ],
+  "question": "In what way should one speak of parts of the soul, and how many are there?",
+  "claim": "There is at once a puzzle how to speak of parts and how many there are. In a way they seem unlimited, and not only those that some name: calculating, spirited and appetitive, or having reason and without reason. By the very differences on which these are divided, other parts appear that stand further apart: the nutritive, the perceiving, the imagining, and the desiring, which would seem different from all in account and in power.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "432a24",
+    "gr": "τρόπον γάρ τινα ἄπειρα φαίνεται"
+   },
+   {
+    "line": "432a27",
+    "gr": "καὶ ἄλλα φαίνεται μόρια μείζω διάστασιν ἔχοντα τούτων"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The nutritive belongs to plants and all animals.",
+    "line": "432a29",
+    "gr": "ὃ καὶ τοῖς φυτοῖς ὑπάρχει"
+   },
+   {
+    "why": "The perceiving part cannot easily be set down as without reason or as having it.",
+    "line": "432a30",
+    "gr": "ὃ οὔτε ὡς ἄλογον οὔτε ὡς λόγον ἔχον θείη ἄν τις"
+   },
+   {
+    "why": "The imagining part differs from all in what it is to be it, and it is a great puzzle which of them it is the same as or different from, if one sets down separate parts.",
+    "line": "432b1",
+    "gr": "τίνι δὲ τούτων ταὐτὸν ἢ ἕτερον ἔχει πολλὴν ἀπορίαν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "",
+    "line": "432a28",
+    "gr": "περὶ ὧν καὶ νῦν εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "432a23",
+    "gr": "πῶς τε δεῖ μόρια λέγειν τῆς ψυχῆς"
+   },
+   {
+    "c": "imagination",
+    "term": "φανταστικόν",
+    "group": 2,
+    "line": "432a31",
+    "gr": "ἔτι δὲ τὸ φανταστικόν"
+   },
+   {
+    "c": "desire",
+    "term": "ὀρεκτικόν",
+    "group": 2,
+    "line": "432b3",
+    "gr": "τὸ ὀρεκτικόν"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 2,
+    "line": "432a30",
+    "gr": "καὶ τὸ αἰσθητικόν"
+   },
+   {
+    "c": "nutrition",
+    "term": "θρεπτικόν",
+    "group": 2,
+    "line": "432a29",
+    "gr": "τό τε θρεπτικόν"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "The soul has a calculating, a spirited and an appetitive part.",
+    "line": "432a25",
+    "gr": "λογιστικὸν καὶ θυμικὸν καὶ ἐπιθυμητικόν",
+    "taken": "rejected"
+   },
+   {
+    "who": "others",
+    "said": "The soul has a part with reason and a part without.",
+    "line": "432a26",
+    "gr": "οἱ δὲ τὸ λόγον ἔχον καὶ τὸ ἄλογον",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The passage opens as a puzzle and turns into criticism of the divisions. The key verbs are \"seems\" and \"would seem\", and he gives no count of his own. The two views are found insufficient, not flatly denied.",
+  "other": "The voice could be \"asks\", since neither how to speak of parts nor how many is settled."
+ },
+ {
+  "from": "432b4",
+  "to": "432b7",
+  "starts": "καὶ ἄτοπον δὴ τὸ",
+  "does": "objects",
+  "also": [],
+  "question": "Can the desiring power be split up among the parts of the soul that some name?",
+  "claim": "It is absurd to tear this power apart. Wish comes to be in the calculating part, appetite and temper in the part without reason; and if the soul is three, there will be desire in each.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "432b4",
+    "gr": "καὶ ἄτοπον δὴ τὸ τοῦτο διασπᾶν"
+   },
+   {
+    "line": "432b6",
+    "gr": "εἰ δὲ τρία ἡ ψυχή, ἐν ἑκάστῳ ἔσται ὄρεξις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "On such divisions wish falls in the calculating part, and appetite and temper in the part without reason.",
+    "line": "432b5",
+    "gr": "ἔν τε τῷ λογιστικῷ γὰρ ἡ βούλησις γίνεται"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "432b7",
+    "gr": "ἐν ἑκάστῳ ἔσται ὄρεξις"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "432b6",
+    "gr": "εἰ δὲ τρία ἡ ψυχή"
+   },
+   {
+    "c": "wish",
+    "term": "βούλησις",
+    "group": 2,
+    "line": "432b5",
+    "gr": "ἡ βούλησις γίνεται"
+   },
+   {
+    "c": "appetite",
+    "term": "ἐπιθυμία",
+    "group": 2,
+    "line": "432b6",
+    "gr": "ἡ ἐπιθυμία καὶ ὁ θυμός"
+   },
+   {
+    "c": "temper",
+    "term": "θυμός",
+    "group": 2,
+    "line": "432b6",
+    "gr": "ὁ θυμός"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "That wish is in the calculating part may be his own view, or only what follows for those who divide the soul so."
+ },
+ {
+  "from": "432b7",
+  "to": "432b14",
+  "starts": "καὶ δὴ καὶ περὶ",
+  "does": "sets the plan",
+  "also": [
+   "raises a question"
+  ],
+  "question": "What moves the animal from place to place?",
+  "claim": "He returns to the present question, what moves the animal in place. Movement of growth and decay, which all have, would seem to be caused by what all have, the reproductive and nutritive power. Breathing in and out and sleep and waking must be looked into later, for they too hold much difficulty. What must be examined is what moves the animal in walking.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "432b8",
+    "gr": "τί τὸ κινοῦν κατὰ τόπον τὸ ζῷόν ἐστιν"
+   },
+   {
+    "line": "432b13",
+    "gr": "τί τὸ κινοῦν τὸ ζῷον τὴν πορευτικὴν κίνησιν, σκεπτέον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "",
+    "line": "432b12",
+    "gr": "ὕστερον ἐπισκεπτέον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "432b8",
+    "gr": "τί τὸ κινοῦν κατὰ τόπον"
+   },
+   {
+    "c": "growth",
+    "term": "αὔξησις",
+    "group": 2,
+    "line": "432b9",
+    "gr": "κατ’ αὔξησιν καὶ φθίσιν κίνησιν"
+   },
+   {
+    "c": "nutrition",
+    "term": "θρεπτικόν",
+    "group": 2,
+    "line": "432b10",
+    "gr": "τὸ γεννητικὸν καὶ θρεπτικόν"
+   },
+   {
+    "c": "breathing",
+    "term": "ἀναπνοή",
+    "group": 3,
+    "line": "432b11",
+    "gr": "περὶ δὲ ἀναπνοῆς καὶ ἐκπνοῆς"
+   },
+   {
+    "c": "sleep and waking",
+    "term": "ὕπνος, ἐγρήγορσις",
+    "group": 3,
+    "line": "432b11",
+    "gr": "καὶ ὕπνου καὶ ἐγρηγόρσεως"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "What he says of growth is put with \"would seem\"; he does not say where the later study of breathing and sleep will be.",
+  "other": ""
+ },
+ {
+  "from": "432b14",
+  "to": "432b19",
+  "starts": "ὅτι μὲν οὖν οὐχ",
+  "does": "argues",
+  "also": [],
+  "question": "Is the nutritive power what moves the animal from place to place?",
+  "claim": "It is not the nutritive power.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "432b14",
+    "gr": "ὅτι μὲν οὖν οὐχ ἡ θρεπτικὴ δύναμις, δῆλον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "This movement is always for the sake of something and goes with imagination and desire; nothing moves unless it desires or avoids, except by force.",
+    "line": "432b15",
+    "gr": "ἀεί τε γὰρ ἕνεκά του ἡ κίνησις αὕτη"
+   },
+   {
+    "why": "Otherwise plants too would be able to move and would have some part serving as a tool for it.",
+    "line": "432b17",
+    "gr": "κἂν τὰ φυτὰ κινητικὰ ἦν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "432b15",
+    "gr": "ἀεί τε γὰρ ἕνεκά του ἡ κίνησις αὕτη"
+   },
+   {
+    "c": "nutrition",
+    "term": "θρεπτικός",
+    "group": 1,
+    "line": "432b15",
+    "gr": "ἡ θρεπτικὴ δύναμις"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 2,
+    "line": "432b16",
+    "gr": "μετὰ φαντασίας καὶ ὀρέξεώς"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "ἕνεκά του",
+    "group": 4,
+    "line": "432b15",
+    "gr": "ἀεί τε γὰρ ἕνεκά του"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "432b17",
+    "gr": "κἂν τὰ φυτὰ κινητικὰ ἦν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Smith writes \"either by imagination or by appetite\"; the Greek printed here joins the two with \"and\"."
+ },
+ {
+  "from": "432b19",
+  "to": "432b26",
+  "starts": "ὁμοίως δὲ οὐδὲ τὸ",
+  "does": "argues",
+  "also": [],
+  "question": "Is the perceiving power what moves the animal from place to place?",
+  "claim": "It is not the perceiving power either, for many animals have perception but stay fixed and unmoving all their lives. If nature makes nothing in vain and leaves out nothing necessary, except in maimed and incomplete things, and these animals are complete, they would have had the parts that serve as tools for walking.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "432b19",
+    "gr": "ὁμοίως δὲ οὐδὲ τὸ αἰσθητικόν"
+   },
+   {
+    "line": "432b19",
+    "gr": "πολλὰ γὰρ ἔστι τῶν ζῴων ἃ αἴσθησιν μὲν ἔχει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Many animals perceive but never move about.",
+    "line": "432b20",
+    "gr": "μόνιμα δ’ ἐστὶ καὶ ἀκίνητα διὰ τέλους"
+   },
+   {
+    "why": "Nature does nothing in vain and leaves out nothing necessary, and these animals are complete, as is shown by their reproducing and having a prime and a decline.",
+    "line": "432b21",
+    "gr": "ἡ φύσις μήτε ποιεῖ μάτην μηθὲν μήτε ἀπολείπει τι"
+   }
+  ],
+  "follows": "They would have had such parts if perceiving were enough to move them; he leaves this \"if\" unspoken.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "432b20",
+    "gr": "μόνιμα δ’ ἐστὶ καὶ ἀκίνητα"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 1,
+    "line": "432b19",
+    "gr": "οὐδὲ τὸ αἰσθητικόν"
+   },
+   {
+    "c": "nature",
+    "term": "φύσις",
+    "group": 4,
+    "line": "432b21",
+    "gr": "ἡ φύσις μήτε ποιεῖ μάτην μηθὲν"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "432b23",
+    "gr": "τὰ δὲ τοιαῦτα τῶν ζῴων τέλεια"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "432b26",
+  "to": "433a1",
+  "starts": "ἀλλὰ μὴν οὐδὲ τὸ",
+  "does": "argues",
+  "also": [],
+  "question": "Is the calculating part, or what is called mind, what moves the animal?",
+  "claim": "The calculating part and what is called mind is not the mover either. The mind that contemplates thinks nothing to be done and says nothing of what to avoid or pursue, while this movement always belongs to something avoiding or pursuing. Even when it does contemplate such a thing it does not at once order avoiding or pursuing: it often thinks of something fearful or pleasant without ordering fear, though the heart is moved, or, if the thing is pleasant, some other part.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "432b26",
+    "gr": "ἀλλὰ μὴν οὐδὲ τὸ λογιστικὸν καὶ ὁ καλούμενος νοῦς ἐστιν ὁ κινῶν"
+   },
+   {
+    "line": "432b27",
+    "gr": "ὁ μὲν γὰρ θεωρητικὸς οὐθὲν θεωρεῖ πρακτόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Contemplating mind says nothing about what is to be avoided or pursued.",
+    "line": "432b27",
+    "gr": "οὐδὲ λέγει περὶ φευκτοῦ καὶ διωκτοῦ οὐθέν"
+   },
+   {
+    "why": "Even thinking of something fearful or pleasant, it does not order fear.",
+    "line": "432b30",
+    "gr": "οἷον πολλάκις διανοεῖται φοβερόν τι ἢ ἡδύ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "moving principle of animals",
+    "term": "ὁ κινῶν",
+    "group": 1,
+    "line": "432b27",
+    "gr": "ἐστιν ὁ κινῶν"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "432b26",
+    "gr": "ὁ καλούμενος νοῦς"
+   },
+   {
+    "c": "pursuit and avoidance",
+    "term": "φεύγειν, διώκειν",
+    "group": 2,
+    "line": "432b30",
+    "gr": "ἤδη κελεύει φεύγειν ἢ διώκειν"
+   },
+   {
+    "c": "emotion",
+    "term": "φοβεῖσθαι",
+    "group": 3,
+    "line": "432b31",
+    "gr": "οὐ κελεύει δὲ φοβεῖσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "The denial is made of the calculating part and mind, but the reasons given here are about mind that contemplates.",
+  "other": ""
+ },
+ {
+  "from": "433a1",
+  "to": "433a6",
+  "starts": "ἔτι καὶ ἐπιτάττοντος τοῦ",
+  "does": "argues",
+  "also": [],
+  "question": "When mind does give an order, is that enough to move the animal?",
+  "claim": "Even when mind orders and thought says to avoid or pursue something, one is not moved but acts by appetite, as the person without self-control does. In general, someone who has the art of medicine does not heal, which suggests that something else, not the knowledge, has authority over acting in line with the knowledge.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433a1",
+    "gr": "ἔτι καὶ ἐπιτάττοντος τοῦ νοῦ"
+   },
+   {
+    "line": "433a5",
+    "gr": "ἑτέρου τινὸς κυρίου ὄντος τοῦ ποιεῖν κατὰ τὴν ἐπιστήμην"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The person without self-control acts by appetite against the order.",
+    "line": "433a3",
+    "gr": "κατὰ τὴν ἐπιθυμίαν πράττει, οἷον ὁ ἀκρατής"
+   },
+   {
+    "why": "One who has the art of medicine does not, by having it, heal.",
+    "line": "433a4",
+    "gr": "ὁ ἔχων τὴν ἰατρικὴν οὐκ ἰᾶται"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "433a1",
+    "gr": "καὶ ἐπιτάττοντος τοῦ νοῦ"
+   },
+   {
+    "c": "appetite",
+    "term": "ἐπιθυμία",
+    "group": 1,
+    "line": "433a3",
+    "gr": "κατὰ τὴν ἐπιθυμίαν πράττει"
+   },
+   {
+    "c": "lack of self-control",
+    "term": "ἀκρατής",
+    "group": 1,
+    "line": "433a3",
+    "gr": "οἷον ὁ ἀκρατής"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 2,
+    "line": "433a5",
+    "gr": "ποιεῖν κατὰ τὴν ἐπιστήμην"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433a2",
+    "gr": "οὐ κινεῖται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The Greek has no \"sometimes\" or \"not necessarily\"; Smith adds them. The example shows it is meant of some cases."
+ },
+ {
+  "from": "433a6",
+  "to": "433a8",
+  "starts": "ἀλλὰ μὴν οὐδ’ ἡ",
+  "does": "argues",
+  "also": [],
+  "question": "Does desire have authority over this movement?",
+  "claim": "Desire does not have authority over this movement either: people with self-control, though they desire and have appetite, do not do the things they desire, but follow mind.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "433a6",
+    "gr": "οὐδ’ ἡ ὄρεξις ταύτης κυρία τῆς κινήσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "People with self-control follow mind against their desire.",
+    "line": "433a7",
+    "gr": "οἱ γὰρ ἐγκρατεῖς ὀρεγόμενοι καὶ ἐπιθυμοῦντες οὐ πράττουσιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "433a6",
+    "gr": "οὐδ’ ἡ ὄρεξις ταύτης κυρία"
+   },
+   {
+    "c": "self-control",
+    "term": "ἐγκρατής",
+    "group": 1,
+    "line": "433a7",
+    "gr": "οἱ γὰρ ἐγκρατεῖς"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 2,
+    "line": "433a8",
+    "gr": "ἀκολουθοῦσι τῷ νῷ"
+   },
+   {
+    "c": "moving principle of animals",
+    "term": "τὸ κινοῦν",
+    "group": 1,
+    "line": "433a6",
+    "gr": "ταύτης κυρία τῆς κινήσεως"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "Stated here without limit; the next chapter goes on to say that the mover is the desiring power.",
+  "other": "It may be only a step in the search, a difficulty to be met, and not his last word."
+ }
+]

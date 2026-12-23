@@ -1,0 +1,1911 @@
+[
+ {
+  "from": "403b20",
+  "to": "403b24",
+  "starts": "Ἐπισκοποῦντας δὲ περὶ",
+  "does": "sets the plan",
+  "also": [],
+  "question": "How should the inquiry use what earlier thinkers said about the soul?",
+  "claim": "In inquiring into the soul we must, while raising the puzzles we have to resolve as we go on, take along the opinions of all earlier thinkers who declared something about it, so as to take what was well said and guard against what was not.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "403b20",
+    "gr": "ἀναγκαῖον, ἅμα διαποροῦντας"
+   },
+   {
+    "line": "403b21",
+    "gr": "τὰς τῶν προτέρων δόξας συμπαραλαμβάνειν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "So that we take over what is well said and beware of what is not.",
+    "line": "403b23",
+    "gr": "ὅπως τὰ μὲν καλῶς εἰρημένα λάβωμεν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "",
+    "line": "403b21",
+    "gr": "περὶ ὧν εὐπορεῖν δεῖ προελθόντας"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "method",
+    "term": "διαπορεῖν",
+    "group": 1,
+    "line": "403b20",
+    "gr": "ἅμα διαποροῦντας"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "οἱ πρότεροι",
+    "group": 1,
+    "line": "403b21",
+    "gr": "τὰς τῶν προτέρων δόξας"
+   },
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 2,
+    "line": "403b20",
+    "gr": "περὶ ψυχῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "403b24",
+  "to": "403b28",
+  "starts": "ἀρχὴ δὲ τῆς",
+  "does": "states",
+  "also": [
+   "sets the plan"
+  ],
+  "question": "What is most thought to belong to the soul by its nature?",
+  "claim": "The inquiry begins by setting out what is most thought to belong to the soul by nature. What has soul is thought to differ from what has not in two things most of all, movement and perceiving, and these are roughly the two things handed down by earlier thinkers.",
+  "voice": "tentative",
+  "rests_on": [
+   {
+    "line": "403b24",
+    "gr": "ἀρχὴ δὲ τῆς ζητήσεως προθέσθαι"
+   },
+   {
+    "line": "403b26",
+    "gr": "δυσὶ μάλιστα διαφέρειν δοκεῖ, κινήσει τε καὶ τῷ αἰσθάνεσθαι"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "order of inquiry",
+    "term": "ἀρχὴ τῆς ζητήσεως",
+    "group": 1,
+    "line": "403b24",
+    "gr": "ἀρχὴ δὲ τῆς ζητήσεως"
+   },
+   {
+    "c": "living thing",
+    "term": "ἔμψυχον",
+    "group": 1,
+    "line": "403b25",
+    "gr": "τὸ ἔμψυχον δὴ τοῦ ἀψύχου"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "403b26",
+    "gr": "κινήσει"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "403b27",
+    "gr": "τῷ αἰσθάνεσθαι"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "οἱ προγενέστεροι",
+    "group": 2,
+    "line": "403b27",
+    "gr": "παρὰ τῶν προγενεστέρων"
+   }
+  ],
+  "views": [
+   {
+    "who": "the earlier thinkers",
+    "said": "Roughly these two things, movement and perceiving, about the soul.",
+    "line": "403b27",
+    "gr": "παρειλήφαμεν δὲ καὶ παρὰ τῶν προγενεστέρων",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The starting point is his own plan, but the two marks are given only as what is thought (δοκεῖ).",
+  "other": ""
+ },
+ {
+  "from": "403b28",
+  "to": "403b31",
+  "starts": "φασὶ γὰρ ἔνιοι",
+  "does": "reports a view",
+  "also": [],
+  "question": "Is the soul what causes movement, and is it itself moved?",
+  "claim": "Some say that soul is most of all and first of all what causes movement. Thinking that what is not itself moved cannot move another, they supposed the soul to be one of the things that are moved.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "403b29",
+    "gr": "ψυχὴν εἶναι τὸ κινοῦν"
+   },
+   {
+    "line": "403b30",
+    "gr": "τῶν κινουμένων τι τὴν ψυχὴν ὑπέλαβον εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They thought that what is not itself moved cannot move another.",
+    "line": "403b30",
+    "gr": "τὸ μὴ κινούμενον αὐτὸ μὴ ἐνδέχεσθαι κινεῖν ἕτερον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "403b29",
+    "gr": "ψυχὴν εἶναι τὸ κινοῦν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινεῖν",
+    "group": 1,
+    "line": "403b30",
+    "gr": "κινεῖν ἕτερον"
+   }
+  ],
+  "views": [
+   {
+    "who": "some earlier thinkers",
+    "said": "The soul is above all what causes movement, and so is itself something moved.",
+    "line": "403b29",
+    "gr": "μάλιστα καὶ πρώτως ψυχὴν εἶναι τὸ κινοῦν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "403b31",
+  "to": "404a9",
+  "starts": "ὅθεν Δημόκριτος μὲν",
+  "does": "reports a view",
+  "also": [],
+  "question": "What did Democritus and Leucippus take the soul to be?",
+  "claim": "From this Democritus says the soul is a kind of fire and hot. The shapes or atoms are unlimited, the mixture of all their seeds he calls the elements of all nature, and the round ones he calls fire and soul. Leucippus is similar. Such shapes can best slip through everything and move the rest, being moved themselves, since they supposed the soul to be what gives animals movement.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404a1",
+    "gr": "πῦρ τι καὶ θερμόν φησιν αὐτὴν εἶναι"
+   },
+   {
+    "line": "404a2",
+    "gr": "τὰ σφαιροειδῆ πῦρ καὶ ψυχὴν λέγει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Such shapes can best pass through everything and move the rest while moved themselves.",
+    "line": "404a6",
+    "gr": "διὰ τὸ μάλιστα διὰ παντὸς δύνασθαι διαδύνειν"
+   },
+   {
+    "why": "They supposed that the soul is what gives animals movement.",
+    "line": "404a8",
+    "gr": "ὑπολαμβάνοντες τὴν ψυχὴν εἶναι τὸ παρέχον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "404a1",
+    "gr": "πῦρ τι καὶ θερμόν φησιν αὐτὴν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "404a9",
+    "gr": "παρέχον τοῖς ζῴοις τὴν κίνησιν"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 2,
+    "line": "404a5",
+    "gr": "στοιχεῖα λέγει τῆς ὅλης φύσεως"
+   },
+   {
+    "c": "heat",
+    "term": "θερμόν",
+    "group": 2,
+    "line": "404a1",
+    "gr": "πῦρ τι καὶ θερμόν"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Δημόκριτος",
+    "group": 1,
+    "line": "403b31",
+    "gr": "Δημόκριτος"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "The soul is a kind of fire: the round atoms are fire and soul.",
+    "line": "404a2",
+    "gr": "τὰ σφαιροειδῆ πῦρ καὶ ψυχὴν λέγει",
+    "taken": "not judged here"
+   },
+   {
+    "who": "Leucippus",
+    "said": "Much the same as Democritus.",
+    "line": "404a5",
+    "gr": "ὁμοίως δὲ καὶ Λεύκιππος",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "404a9",
+  "to": "404a16",
+  "starts": "διὸ καὶ τοῦ",
+  "does": "reports a view",
+  "also": [],
+  "question": "Why did Democritus and Leucippus make breathing the mark of life?",
+  "claim": "For this reason they also make breathing the limit of living. What surrounds bodies presses them together and squeezes out the shapes that give animals movement; help comes from outside when others like them enter in breathing, and these hold back the ones inside. Animals live as long as they can do this.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404a9",
+    "gr": "τοῦ ζῆν ὅρον εἶναι τὴν ἀναπνοήν"
+   },
+   {
+    "line": "404a15",
+    "gr": "ζῆν δὲ ἕως ἂν δύνωνται τοῦτο ποιεῖν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The surroundings squeeze out the shapes that give movement.",
+    "line": "404a10",
+    "gr": "συνάγοντος γὰρ τοῦ περιέχοντος τὰ σώματα"
+   },
+   {
+    "why": "Others like them, coming in with the breath, stop those within from being driven out.",
+    "line": "404a14",
+    "gr": "κωλύειν γὰρ αὐτὰ καὶ τὰ ἐνυπάρχοντα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "life",
+    "term": "ζῆν",
+    "group": 1,
+    "line": "404a9",
+    "gr": "τοῦ ζῆν ὅρον"
+   },
+   {
+    "c": "respiration",
+    "term": "ἀναπνοή",
+    "group": 1,
+    "line": "404a10",
+    "gr": "τὴν ἀναπνοήν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "404a12",
+    "gr": "τὴν κίνησιν"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus and Leucippus",
+    "said": "Breathing is the limit of life, because it brings in atoms that keep the soul atoms from being pressed out.",
+    "line": "404a9",
+    "gr": "τοῦ ζῆν ὅρον εἶναι τὴν ἀναπνοήν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The subject is an unnamed 'they' in the plural; I take it as Democritus and Leucippus.",
+  "other": ""
+ },
+ {
+  "from": "404a16",
+  "to": "404a20",
+  "starts": "ἔοικε δὲ καὶ",
+  "does": "reports a view",
+  "also": [],
+  "question": "What did the Pythagoreans take the soul to be?",
+  "claim": "What the Pythagoreans say seems to have the same thought behind it: some of them said the soul is the motes in the air, others that it is what moves the motes. The motes are spoken of because they are seen moving continuously even when there is no wind at all.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404a18",
+    "gr": "ψυχὴν εἶναι τὰ ἐν τῷ ἀέρι ξύσματα"
+   },
+   {
+    "line": "404a18",
+    "gr": "οἱ δὲ τὸ ταῦτα κινοῦν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The motes appear always moving, even in complete calm.",
+    "line": "404a19",
+    "gr": "συνεχῶς φαίνεται κινούμενα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "404a18",
+    "gr": "ψυχὴν εἶναι τὰ ἐν τῷ ἀέρι"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινεῖσθαι",
+    "group": 1,
+    "line": "404a20",
+    "gr": "φαίνεται κινούμενα"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Πυθαγόρειοι",
+    "group": 1,
+    "line": "404a17",
+    "gr": "Πυθαγορείων"
+   }
+  ],
+  "views": [
+   {
+    "who": "some Pythagoreans",
+    "said": "The soul is the motes in the air.",
+    "line": "404a18",
+    "gr": "ψυχὴν εἶναι τὰ ἐν τῷ ἀέρι ξύσματα",
+    "taken": "not judged here"
+   },
+   {
+    "who": "other Pythagoreans",
+    "said": "The soul is what moves the motes.",
+    "line": "404a18",
+    "gr": "οἱ δὲ τὸ ταῦτα κινοῦν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "That their thought is the same as Democritus's is Aristotle's own guess (ἔοικε), not their statement."
+ },
+ {
+  "from": "404a20",
+  "to": "404a25",
+  "starts": "ἐπὶ ταὐτὸ δὲ",
+  "does": "reports a view",
+  "also": [],
+  "question": "Is the soul what moves itself?",
+  "claim": "Those who say the soul is what moves itself come to the same point. All these seem to have supposed that movement is what is most the soul's own, and that everything else is moved through the soul while the soul is moved by itself, because they saw nothing causing movement that was not itself moved.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404a21",
+    "gr": "ὅσοι λέγουσι τὴν ψυχὴν τὸ αὑτὸ κινοῦν"
+   },
+   {
+    "line": "404a22",
+    "gr": "τὴν κίνησιν οἰκειότατον εἶναι τῇ ψυχῇ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They saw nothing that causes movement without being moved itself.",
+    "line": "404a24",
+    "gr": "διὰ τὸ μηθὲν ὁρᾶν κινοῦν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "self-motion",
+    "term": "τὸ αὑτὸ κινοῦν",
+    "group": 1,
+    "line": "404a21",
+    "gr": "τὴν ψυχὴν τὸ αὑτὸ κινοῦν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "404a22",
+    "gr": "τὴν κίνησιν οἰκειότατον"
+   },
+   {
+    "c": "proper to the soul",
+    "term": "οἰκεῖος",
+    "group": 3,
+    "line": "404a22",
+    "gr": "οἰκειότατον εἶναι τῇ ψυχῇ"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who say the soul is what moves itself",
+    "said": "The soul moves itself, and all else is moved through it.",
+    "line": "404a21",
+    "gr": "ὅσοι λέγουσι τὴν ψυχὴν τὸ αὑτὸ κινοῦν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "404a25",
+  "to": "404b6",
+  "starts": "ὁμοίως δὲ καὶ",
+  "does": "reports a view",
+  "also": [
+   "objects"
+  ],
+  "question": "Are soul and mind the same, according to Anaxagoras and Democritus?",
+  "claim": "Anaxagoras too calls the soul what causes movement, as does anyone else who said that mind moved the whole; but not quite as Democritus does, who simply makes soul and mind the same. Anaxagoras is less clear: often he calls mind the cause of what is fine and right, elsewhere he says it is the same as soul, since it is in all animals. Yet mind in the sense of understanding does not appear to belong alike to all animals, nor even to all human beings.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404a25",
+    "gr": "Ἀναξαγόρας ψυχὴν εἶναι λέγει τὴν κινοῦσαν"
+   },
+   {
+    "line": "404a28",
+    "gr": "ἁπλῶς ταὐτὸν ψυχὴν καὶ νοῦν"
+   },
+   {
+    "line": "404b1",
+    "gr": "Ἀναξαγόρας δ’ ἧττον διασαφεῖ περὶ αὐτῶν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Democritus identifies them because for him what appears is what is true.",
+    "line": "404a28",
+    "gr": "τὸ γὰρ ἀληθὲς εἶναι τὸ φαινόμενον"
+   },
+   {
+    "why": "Anaxagoras identifies them in places because mind is present in all animals.",
+    "line": "404b3",
+    "gr": "ἐν ἅπασι γὰρ ὑπάρχειν αὐτὸν τοῖς ζῴοις"
+   },
+   {
+    "why": "Against this, mind in the sense of understanding does not appear in all.",
+    "line": "404b5",
+    "gr": "οὐ φαίνεται δ’ ὅ γε κατὰ φρόνησιν λεγόμενος νοῦς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "404a28",
+    "gr": "ταὐτὸν ψυχὴν καὶ νοῦν"
+   },
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "404b3",
+    "gr": "τὸν νοῦν εἶναι ταὐτὸν τῇ ψυχῇ"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινεῖν",
+    "group": 2,
+    "line": "404a26",
+    "gr": "τὴν κινοῦσαν"
+   },
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθές",
+    "group": 2,
+    "line": "404a28",
+    "gr": "τὸ γὰρ ἀληθὲς εἶναι τὸ φαινόμενον"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 3,
+    "line": "404b6",
+    "gr": "ὁμοίως ὑπάρχειν τοῖς ζῴοις"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "The soul is what causes movement; mind is the cause of what is fine and right, and elsewhere is the same as soul and present in all animals.",
+    "line": "404b3",
+    "gr": "τὸν νοῦν εἶναι ταὐτὸν τῇ ψυχῇ",
+    "taken": "accepted in part"
+   },
+   {
+    "who": "Democritus",
+    "said": "Soul and mind are simply the same, for what appears is what is true.",
+    "line": "404a28",
+    "gr": "ἁπλῶς ταὐτὸν ψυχὴν καὶ νοῦν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "How far he goes along with Anaxagoras is hard to say: he objects only that mind in the sense of understanding is not in all animals.",
+  "other": "The last sentence is Aristotle's own voice, the rest is report."
+ },
+ {
+  "from": "404b7",
+  "to": "404b15",
+  "starts": "ὅσοι μὲν οὖν",
+  "does": "reports a view",
+  "also": [
+   "sums up"
+  ],
+  "question": "What did those who looked to knowing, and Empedocles among them, take the soul to be?",
+  "claim": "Those who looked to the fact that what has soul is moved took the soul to be what is most able to cause movement. Those who looked to its knowing and perceiving things call the soul the principles, making them several or one. So Empedocles makes it out of all the elements and each of them a soul: 'by earth we see earth, by water water...'",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404b8",
+    "gr": "τὸ κινητικώτατον ὑπέλαβον τὴν ψυχήν"
+   },
+   {
+    "line": "404b9",
+    "gr": "οὗτοι δὲ λέγουσι τὴν ψυχὴν τὰς ἀρχάς"
+   },
+   {
+    "line": "404b12",
+    "gr": "εἶναι δὲ καὶ ἕκαστον ψυχὴν τούτων"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Empedocles's verses say each element is seen by its like.",
+    "line": "404b13",
+    "gr": "γαίῃ μὲν γὰρ γαῖαν ὀπώπαμεν, ὕδατι δ’ ὕδωρ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 1,
+    "line": "404b9",
+    "gr": "τὸ γινώσκειν"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "404b10",
+    "gr": "τὴν ψυχὴν τὰς ἀρχάς"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "404b11",
+    "gr": "ἐκ τῶν στοιχείων πάντων"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 3,
+    "line": "404b13",
+    "gr": "γαίῃ μὲν γὰρ γαῖαν ὀπώπαμεν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινητικός",
+    "group": 2,
+    "line": "404b8",
+    "gr": "τὸ κινητικώτατον"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who looked to movement",
+    "said": "The soul is what is most able to cause movement.",
+    "line": "404b8",
+    "gr": "τὸ κινητικώτατον ὑπέλαβον τὴν ψυχήν",
+    "taken": "not judged here"
+   },
+   {
+    "who": "those who looked to knowing and perceiving",
+    "said": "The soul is the principles, or the one principle.",
+    "line": "404b9",
+    "gr": "λέγουσι τὴν ψυχὴν τὰς ἀρχάς",
+    "taken": "not judged here"
+   },
+   {
+    "who": "Empedocles",
+    "said": "The soul is made of all the elements, and each of them is soul.",
+    "line": "404b11",
+    "gr": "Ἐμπεδοκλῆς μὲν ἐκ τῶν στοιχείων πάντων",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "404b16",
+  "to": "404b18",
+  "starts": "τὸν αὐτὸν δὲ",
+  "does": "reports a view",
+  "also": [],
+  "question": "What does Plato make the soul out of in the Timaeus?",
+  "claim": "In the same way Plato in the Timaeus makes the soul out of the elements, since like is known by like and things are made of the principles.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404b16",
+    "gr": "Πλάτων ἐν τῷ Τιμαίῳ τὴν ψυχὴν ἐκ τῶν στοιχείων ποιεῖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Like is known by like.",
+    "line": "404b17",
+    "gr": "γινώσκεσθαι γὰρ τῷ ὁμοίῳ τὸ ὅμοιον"
+   },
+   {
+    "why": "Things are made out of the principles.",
+    "line": "404b18",
+    "gr": "τὰ δὲ πράγματα ἐκ τῶν ἀρχῶν εἶναι"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "404b16",
+    "gr": "ἐν τῷ Τιμαίῳ"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "404b17",
+    "gr": "ἐκ τῶν στοιχείων ποιεῖ"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 1,
+    "line": "404b17",
+    "gr": "τῷ ὁμοίῳ τὸ ὅμοιον"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 1,
+    "line": "404b17",
+    "gr": "γινώσκεσθαι γὰρ"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 2,
+    "line": "404b18",
+    "gr": "ἐκ τῶν ἀρχῶν"
+   }
+  ],
+  "views": [
+   {
+    "who": "Plato, in the Timaeus",
+    "said": "The soul is made out of the elements, because like is known by like.",
+    "line": "404b16",
+    "gr": "Πλάτων ἐν τῷ Τιμαίῳ τὴν ψυχὴν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "404b18",
+  "to": "404b27",
+  "starts": "ὁμοίως δὲ καὶ",
+  "does": "reports a view",
+  "also": [],
+  "question": "How do numbers make up the living thing and the powers of knowing, in what is said 'on philosophy'?",
+  "claim": "In what is said 'on philosophy' it was likewise laid down that the living thing itself is made from the idea of the one and the first length, breadth and depth, and the rest in like fashion. Put another way, mind is the one, knowledge two, opinion the number of the plane, perception that of the solid. For the numbers were said to be the forms themselves and the principles and are made of the elements, and things are judged by mind, knowledge, opinion or perception.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404b19",
+    "gr": "αὐτὸ μὲν τὸ ζῷον ἐξ αὐτῆς τῆς τοῦ ἑνὸς ἰδέας"
+   },
+   {
+    "line": "404b22",
+    "gr": "νοῦν μὲν τὸ ἕν, ἐπιστήμην δὲ τὰ δύο"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Numbers were said to be the forms themselves and the principles, and they are made of the elements.",
+    "line": "404b24",
+    "gr": "οἱ μὲν γὰρ ἀριθμοὶ τὰ εἴδη αὐτὰ"
+   },
+   {
+    "why": "Things are judged by mind, knowledge, opinion and perception, and these numbers are the forms of things.",
+    "line": "404b27",
+    "gr": "εἴδη δ’ οἱ ἀριθμοὶ οὗτοι τῶν πραγμάτων"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "404b19",
+    "gr": "ἐν τοῖς περὶ φιλοσοφίας λεγομένοις"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "404b24",
+    "gr": "οἱ μὲν γὰρ ἀριθμοὶ"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "404b22",
+    "gr": "νοῦν μὲν τὸ ἕν"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 1,
+    "line": "404b22",
+    "gr": "ἐπιστήμην δὲ τὰ δύο"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 2,
+    "line": "404b24",
+    "gr": "τὰ εἴδη αὐτὰ"
+   },
+   {
+    "c": "discrimination",
+    "term": "κρίνειν",
+    "group": 2,
+    "line": "404b25",
+    "gr": "κρίνεται δὲ τὰ πράγματα"
+   }
+  ],
+  "views": [
+   {
+    "who": "whoever speaks in what is said 'on philosophy' (Plato, it seems)",
+    "said": "The living thing itself and the powers of knowing are made of the one and the first numbers.",
+    "line": "404b22",
+    "gr": "νοῦν μὲν τὸ ἕν, ἐπιστήμην δὲ τὰ δύο",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The Greek uses passives ('it was laid down', 'were said') and names no speaker, and does not say whether lectures, talks or a book is meant.",
+  "other": "The speaker may be someone other than Plato, whose name stands only in the sentence before."
+ },
+ {
+  "from": "404b27",
+  "to": "404b30",
+  "starts": "ἐπεὶ δὲ καὶ",
+  "does": "reports a view",
+  "also": [],
+  "question": "Can the soul be both what causes movement and what knows?",
+  "claim": "Since the soul was thought to be both able to cause movement and able to know, some wove the two together and declared the soul a number that moves itself.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404b29",
+    "gr": "συνέπλεξαν ἐξ ἀμφοῖν"
+   },
+   {
+    "line": "404b29",
+    "gr": "τὴν ψυχὴν ἀριθμὸν κινοῦνθ’ ἑαυτόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The soul was thought to be both a cause of movement and a knower.",
+    "line": "404b28",
+    "gr": "κινητικὸν ἐδόκει ἡ ψυχὴ εἶναι καὶ γνωριστικὸν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "number",
+    "term": "ἀριθμός",
+    "group": 1,
+    "line": "404b29",
+    "gr": "ἀριθμὸν κινοῦνθ’ ἑαυτόν"
+   },
+   {
+    "c": "self-motion",
+    "term": "κινεῖν ἑαυτόν",
+    "group": 1,
+    "line": "404b30",
+    "gr": "κινοῦνθ’ ἑαυτόν"
+   },
+   {
+    "c": "knowledge",
+    "term": "γνωριστικός",
+    "group": 2,
+    "line": "404b28",
+    "gr": "γνωριστικὸν"
+   },
+   {
+    "c": "definition of soul",
+    "term": "ἀποφαίνεσθαι",
+    "group": 2,
+    "line": "404b29",
+    "gr": "ἀποφηνάμενοι τὴν ψυχὴν ἀριθμὸν"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "The soul is a number that moves itself.",
+    "line": "404b29",
+    "gr": "ἀποφηνάμενοι τὴν ψυχὴν ἀριθμὸν κινοῦνθ’ ἑαυτόν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "404b30",
+  "to": "405a7",
+  "starts": "διαφέρονται δὲ περὶ",
+  "does": "reports a view",
+  "also": [],
+  "question": "How do thinkers differ about the principles, and how does that shape their account of the soul?",
+  "claim": "They differ about what the principles are and how many: bodily, bodiless, or a mixture; one or several. Their accounts of the soul follow. They have supposed, not unreasonably, that what is by nature able to cause movement is among the first things. So some thought it fire, which has the finest parts, is the most bodiless of the elements, and is moved and moves the rest in the primary way.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "404b30",
+    "gr": "διαφέρονται δὲ περὶ τῶν ἀρχῶν, τίνες καὶ πόσαι"
+   },
+   {
+    "line": "405a3",
+    "gr": "ἑπομένως δὲ τούτοις καὶ τὴν ψυχὴν ἀποδιδόασιν"
+   },
+   {
+    "line": "405a5",
+    "gr": "ὅθεν ἔδοξέ τισι πῦρ εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They held that what causes movement by nature is among the first things.",
+    "line": "405a4",
+    "gr": "τὸ γὰρ κινητικὸν τὴν φύσιν τῶν πρώτων ὑπειλήφασιν"
+   },
+   {
+    "why": "Fire is the finest and most bodiless element, and is moved and moves the rest primarily.",
+    "line": "405a6",
+    "gr": "καὶ γὰρ τοῦτο λεπτομερέστατόν τε"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "404b30",
+    "gr": "περὶ τῶν ἀρχῶν"
+   },
+   {
+    "c": "incorporeal",
+    "term": "ἀσώματος",
+    "group": 1,
+    "line": "404b31",
+    "gr": "σωματικὰς ποιοῦντες τοῖς ἀσωμάτους"
+   },
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 2,
+    "line": "405a6",
+    "gr": "μάλιστα τῶν στοιχείων ἀσώματον"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινητικός",
+    "group": 2,
+    "line": "405a4",
+    "gr": "τὸ γὰρ κινητικὸν"
+   }
+  ],
+  "views": [
+   {
+    "who": "the earlier thinkers",
+    "said": "What by nature causes movement is among the first things.",
+    "line": "405a4",
+    "gr": "τὸ γὰρ κινητικὸν τὴν φύσιν τῶν πρώτων",
+    "taken": "accepted in part"
+   },
+   {
+    "who": "some",
+    "said": "The soul is fire.",
+    "line": "405a5",
+    "gr": "ἔδοξέ τισι πῦρ εἶναι",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "'Not unreasonably' is Aristotle's own comment; it calls the supposition reasonable but does not say it is true.",
+  "other": ""
+ },
+ {
+  "from": "405a8",
+  "to": "405a13",
+  "starts": "Δημόκριτος δὲ καὶ",
+  "does": "reports a view",
+  "also": [],
+  "question": "Why, for Democritus, does the soul move and know?",
+  "claim": "Democritus spoke more neatly in declaring why each of these is so. Soul and mind are the same, and this is one of the first and indivisible bodies, able to cause movement because of its small parts and its shape. The round shape is the easiest to move, and mind and fire are of that kind.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405a9",
+    "gr": "ψυχὴν μὲν γὰρ εἶναι ταὐτὸ καὶ νοῦν"
+   },
+   {
+    "line": "405a10",
+    "gr": "κινητικὸν δὲ διὰ μικρομέρειαν καὶ τὸ σχῆμα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The round is the most easily moved of shapes, and mind and fire are such.",
+    "line": "405a11",
+    "gr": "τῶν δὲ σχημάτων εὐκινητότατον τὸ σφαιροειδὲς λέγει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "405a9",
+    "gr": "ψυχὴν μὲν γὰρ εἶναι ταὐτὸ"
+   },
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "405a9",
+    "gr": "ταὐτὸ καὶ νοῦν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινητικός",
+    "group": 1,
+    "line": "405a10",
+    "gr": "κινητικὸν δὲ διὰ μικρομέρειαν"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 2,
+    "line": "405a10",
+    "gr": "τῶν πρώτων καὶ ἀδιαιρέτων σωμάτων"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "Soul and mind are the same, one of the first indivisible bodies, and it causes movement by its small parts and round shape.",
+    "line": "405a10",
+    "gr": "κινητικὸν δὲ διὰ μικρομέρειαν καὶ τὸ σχῆμα",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "It is not clear what 'each of these' (τούτων ἑκάτερον) covers: being moved and moving, just said of fire, or moving and knowing, or moving and being bodiless.",
+  "other": ""
+ },
+ {
+  "from": "405a13",
+  "to": "405a19",
+  "starts": "Ἀναξαγόρας δ’ ἔοικε",
+  "does": "reports a view",
+  "also": [],
+  "question": "How does Anaxagoras relate soul and mind, and what does he assign to mind?",
+  "claim": "Anaxagoras seems to call soul and mind different, as was said before, but treats both as one nature, except that he makes mind most of all the principle of everything: he says it alone of things is simple, unmixed and pure. He gives both knowing and causing movement to the same principle, saying that mind moved the whole.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405a14",
+    "gr": "χρῆται δ’ ἀμφοῖν ὡς μιᾷ φύσει"
+   },
+   {
+    "line": "405a17",
+    "gr": "ἀποδίδωσι δ’ ἄμφω τῇ αὐτῇ ἀρχῇ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "He says mind alone of things is simple, unmixed and pure.",
+    "line": "405a16",
+    "gr": "μόνον γοῦν φησὶν αὐτὸν τῶν ὄντων ἁπλοῦν εἶναι"
+   },
+   {
+    "why": "He says that mind moved the whole.",
+    "line": "405a18",
+    "gr": "λέγων νοῦν κινῆσαι τὸ πᾶν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "404a25-404b6",
+    "line": "405a14",
+    "gr": "ὥσπερ εἴπομεν καὶ πρότερον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "405a15",
+    "gr": "ἀρχήν γε τὸν νοῦν τίθεται"
+   },
+   {
+    "c": "being unmixed",
+    "term": "ἀμιγής",
+    "group": 1,
+    "line": "405a17",
+    "gr": "ἀμιγῆ τε καὶ καθαρόν"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "405a18",
+    "gr": "ἀρχῇ"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 2,
+    "line": "405a18",
+    "gr": "τό τε γινώσκειν καὶ τὸ κινεῖν"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind is the principle of all things, simple, unmixed and pure, and it both knows and moved the whole.",
+    "line": "405a15",
+    "gr": "πλὴν ἀρχήν γε τὸν νοῦν τίθεται μάλιστα πάντων",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "405a19",
+  "to": "405a21",
+  "starts": "ἔοικε δὲ καὶ",
+  "does": "reports a view",
+  "also": [],
+  "question": "What did Thales take the soul to be?",
+  "claim": "Thales too, from what is recorded of him, seems to have supposed the soul to be something that causes movement, if he did say that the stone has a soul because it moves iron.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405a19",
+    "gr": "Θαλῆς ἐξ ὧν ἀπομνημονεύουσι κινητικόν τι τὴν ψυχὴν ὑπολαβεῖν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "He said the magnet has soul because it moves iron.",
+    "line": "405a20",
+    "gr": "εἴπερ τὴν λίθον ἔφη ψυχὴν ἔχειν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "change and motion",
+    "term": "κινητικός",
+    "group": 1,
+    "line": "405a19",
+    "gr": "κινητικόν τι τὴν ψυχὴν"
+   },
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "405a20",
+    "gr": "τὴν ψυχὴν ὑπολαβεῖν"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "Θαλῆς",
+    "group": 1,
+    "line": "405a19",
+    "gr": "Θαλῆς"
+   }
+  ],
+  "views": [
+   {
+    "who": "Thales",
+    "said": "The soul is something that causes movement; the magnet has a soul.",
+    "line": "405a20",
+    "gr": "τὴν λίθον ἔφη ψυχὴν ἔχειν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "Aristotle gives this as an inference from report (ἔοικε, εἴπερ), not as Thales's known statement."
+ },
+ {
+  "from": "405a21",
+  "to": "405a25",
+  "starts": "Διογένης δ’ ὥσπερ",
+  "does": "reports a view",
+  "also": [],
+  "question": "Why did Diogenes take the soul to be air?",
+  "claim": "Diogenes, like some others, took the soul to be air, thinking air the finest of all things and a principle. That is why the soul knows and causes movement: it knows as being first, with the rest coming from it, and it causes movement as being finest.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405a22",
+    "gr": "ἀέρα, τοῦτον οἰηθεὶς πάντων λεπτομερέστατον εἶναι καὶ ἀρχήν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "As what is first, and the source of the rest, it knows.",
+    "line": "405a23",
+    "gr": "ᾗ μὲν πρῶτόν ἐστι, καὶ ἐκ τούτου τὰ λοιπά, γινώσκειν"
+   },
+   {
+    "why": "As what is finest, it causes movement.",
+    "line": "405a24",
+    "gr": "ᾗ δὲ λεπτότατον, κινητικὸν εἶναι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "405a22",
+    "gr": "ἀρχήν"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 1,
+    "line": "405a23",
+    "gr": "γινώσκειν τε καὶ κινεῖν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινητικός",
+    "group": 1,
+    "line": "405a25",
+    "gr": "κινητικὸν εἶναι"
+   },
+   {
+    "c": "air",
+    "term": "ἀήρ",
+    "group": 1,
+    "line": "405a22",
+    "gr": "ἀέρα"
+   }
+  ],
+  "views": [
+   {
+    "who": "Diogenes and some others",
+    "said": "The soul is air, the finest of all things and a principle.",
+    "line": "405a22",
+    "gr": "πάντων λεπτομερέστατον εἶναι καὶ ἀρχήν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "405a25",
+  "to": "405a29",
+  "starts": "καὶ Ἡράκλειτος δὲ",
+  "does": "reports a view",
+  "also": [],
+  "question": "What did Heraclitus take the soul to be?",
+  "claim": "Heraclitus also says the principle is soul, if it is the exhalation from which he puts the rest together. It is the most bodiless thing and always flowing. What is moved is known by what is moved, and he, like the many, thought that things are in movement.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405a25",
+    "gr": "Ἡράκλειτος δὲ τὴν ἀρχὴν εἶναί φησι ψυχήν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What is moved is known by what is moved.",
+    "line": "405a27",
+    "gr": "τὸ δὲ κινούμενον κινουμένῳ γινώσκεσθαι"
+   },
+   {
+    "why": "Things are in movement.",
+    "line": "405a28",
+    "gr": "ἐν κινήσει δ’ εἶναι τὰ ὄντα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "405a25",
+    "gr": "τὴν ἀρχὴν εἶναί φησι ψυχήν"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "405a28",
+    "gr": "ἐν κινήσει δ’ εἶναι τὰ ὄντα"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 1,
+    "line": "405a28",
+    "gr": "γινώσκεσθαι"
+   },
+   {
+    "c": "incorporeal",
+    "term": "ἀσώματος",
+    "group": 2,
+    "line": "405a27",
+    "gr": "ἀσωματώτατόν τε καὶ ῥέον ἀεί"
+   }
+  ],
+  "views": [
+   {
+    "who": "Heraclitus",
+    "said": "The principle, the exhalation from which the rest is made, is soul.",
+    "line": "405a26",
+    "gr": "εἴπερ τὴν ἀναθυμίασιν, ἐξ ἧς τἆλλα συνίστησιν",
+    "taken": "not judged here"
+   },
+   {
+    "who": "the many",
+    "said": "Things are in movement.",
+    "line": "405a28",
+    "gr": "κἀκεῖνος ᾤετο καὶ οἱ πολλοί",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "405a29",
+  "to": "405b1",
+  "starts": "παραπλησίως δὲ τούτοις",
+  "does": "reports a view",
+  "also": [],
+  "question": "Why did Alcmaeon call the soul deathless?",
+  "claim": "Alcmaeon seems to have thought much as these did. He says the soul is deathless because it is like the deathless things, and that this belongs to it because it is always moving, since all divine things too, the moon, sun, stars and whole heaven, always move continuously.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405a30",
+    "gr": "φησὶ γὰρ αὐτὴν ἀθάνατον εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is like the deathless things.",
+    "line": "405a31",
+    "gr": "διὰ τὸ ἐοικέναι τοῖς ἀθανάτοις"
+   },
+   {
+    "why": "It is always moving, as all divine things are.",
+    "line": "405a31",
+    "gr": "τοῦτο δ’ ὑπάρχειν αὐτῇ ὡς ἀεὶ κινουμένῃ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "immortality",
+    "term": "ἀθάνατος",
+    "group": 1,
+    "line": "405a30",
+    "gr": "αὐτὴν ἀθάνατον εἶναι"
+   },
+   {
+    "c": "change and motion",
+    "term": "κινεῖσθαι",
+    "group": 1,
+    "line": "405a32",
+    "gr": "ἀεὶ κινουμένῃ"
+   },
+   {
+    "c": "god",
+    "term": "θεῖος",
+    "group": 2,
+    "line": "405a32",
+    "gr": "κινεῖσθαι γὰρ καὶ τὰ θεῖα πάντα"
+   }
+  ],
+  "views": [
+   {
+    "who": "Alcmaeon",
+    "said": "The soul is deathless because it is always moving, like the divine things.",
+    "line": "405a30",
+    "gr": "φησὶ γὰρ αὐτὴν ἀθάνατον εἶναι",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "405b1",
+  "to": "405b5",
+  "starts": "τῶν δὲ φορτικωτέρων",
+  "does": "reports a view",
+  "also": [],
+  "question": "Why did Hippo take the soul to be water?",
+  "claim": "Of the cruder thinkers some declared the soul to be water, as Hippo did. They seem to have been persuaded by the seed, which is moist in all. Hippo argues against those who call the soul blood, on the ground that the seed is not blood and that it is the first soul.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405b2",
+    "gr": "καὶ ὕδωρ τινὲς ἀπεφήναντο, καθάπερ Ἵππων"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The seed of all is moist.",
+    "line": "405b3",
+    "gr": "πεισθῆναι δ’ ἐοίκασιν ἐκ τῆς γονῆς"
+   },
+   {
+    "why": "The seed, which he holds to be the first soul, is not blood.",
+    "line": "405b4",
+    "gr": "ὅτι ἡ γονὴ οὐχ αἷμα"
+   }
+  ],
+  "follows": "Calling them cruder shows a low opinion of the view, but no objection is given.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "405b5",
+    "gr": "ταύτην δ’ εἶναι τὴν πρώτην ψυχήν"
+   },
+   {
+    "c": "element",
+    "term": "ὕδωρ",
+    "group": 1,
+    "line": "405b2",
+    "gr": "ὕδωρ"
+   },
+   {
+    "c": "reproduction",
+    "term": "γονή",
+    "group": 3,
+    "line": "405b3",
+    "gr": "ἐκ τῆς γονῆς"
+   }
+  ],
+  "views": [
+   {
+    "who": "Hippo and some of the cruder thinkers",
+    "said": "The soul is water; the seed is the first soul and is moist.",
+    "line": "405b2",
+    "gr": "καὶ ὕδωρ τινὲς ἀπεφήναντο, καθάπερ Ἵππων",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "405b5",
+  "to": "405b7",
+  "starts": "ἕτεροι δ’ αἷμα",
+  "does": "reports a view",
+  "also": [],
+  "question": "Why did Critias take the soul to be blood?",
+  "claim": "Others, like Critias, said the soul is blood, supposing that perceiving is what is most the soul's own and that it belongs to it because of the nature of blood.",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405b5",
+    "gr": "ἕτεροι δ’ αἷμα, καθάπερ Κριτίας"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They held perceiving to be most the soul's own, and due to the nature of blood.",
+    "line": "405b6",
+    "gr": "τὸ αἰσθάνεσθαι ψυχῆς οἰκειότατον ὑπολαμβάνοντες"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "405b6",
+    "gr": "τὸ αἰσθάνεσθαι ψυχῆς οἰκειότατον"
+   },
+   {
+    "c": "blood",
+    "term": "αἷμα",
+    "group": 1,
+    "line": "405b5",
+    "gr": "αἷμα"
+   },
+   {
+    "c": "proper to the soul",
+    "term": "οἰκεῖος",
+    "group": 3,
+    "line": "405b6",
+    "gr": "ψυχῆς οἰκειότατον"
+   }
+  ],
+  "views": [
+   {
+    "who": "Critias and others",
+    "said": "The soul is blood, because perceiving is most its own and comes from the nature of blood.",
+    "line": "405b5",
+    "gr": "ἕτεροι δ’ αἷμα, καθάπερ Κριτίας",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "405b8",
+  "to": "405b10",
+  "starts": "πάντα γὰρ τὰ",
+  "does": "sums up",
+  "also": [],
+  "question": "Which elements have been taken to be the soul?",
+  "claim": "All the elements have found someone to judge for them except earth. No one has declared for earth, unless someone has said that the soul is made of all the elements or is all of them.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "405b8",
+    "gr": "πάντα γὰρ τὰ στοιχεῖα κριτὴν εἴληφε, πλὴν τῆς γῆς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "element",
+    "term": "στοιχεῖον",
+    "group": 1,
+    "line": "405b8",
+    "gr": "πάντα γὰρ τὰ στοιχεῖα"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "κριτής",
+    "group": 2,
+    "line": "405b8",
+    "gr": "κριτὴν εἴληφε"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "The soul is made of all the elements, or is all of them.",
+    "line": "405b9",
+    "gr": "ἐκ πάντων εἶναι τῶν στοιχείων ἢ πάντα",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "The γάρ may tie this to the views on water and blood just given."
+ },
+ {
+  "from": "405b11",
+  "to": "405b19",
+  "starts": "ὁρίζονται δὴ πάντες",
+  "does": "sums up",
+  "also": [],
+  "question": "By what do earlier thinkers define the soul, and how does that depend on their principles?",
+  "claim": "All, so to speak, define the soul by three things, movement, perception and being bodiless, and each is traced back to the principles. So those who define it by knowing make it an element or out of the elements, and speak much alike, except one. They say like is known by like, and since the soul knows all things they build it from all the principles. Those with one cause and element make the soul one, those with several principles make it several.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "405b11",
+    "gr": "ὁρίζονται δὴ πάντες τὴν ψυχὴν τρισὶν ὡς εἰπεῖν"
+   },
+   {
+    "line": "405b12",
+    "gr": "τούτων δ’ ἕκαστον ἀνάγεται πρὸς τὰς ἀρχάς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They say that like is known by like.",
+    "line": "405b15",
+    "gr": "φασὶ γὰρ γινώσκεσθαι τὸ ὅμοιον τῷ ὁμοίῳ"
+   },
+   {
+    "why": "Since the soul knows all things, they build it from all the principles.",
+    "line": "405b16",
+    "gr": "συνιστᾶσιν αὐτὴν ἐκ πασῶν τῶν ἀρχῶν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "405b19-405b23",
+    "line": "405b14",
+    "gr": "πλὴν ἑνός"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "ὁρίζεσθαι",
+    "group": 1,
+    "line": "405b11",
+    "gr": "ὁρίζονται δὴ πάντες τὴν ψυχὴν"
+   },
+   {
+    "c": "incorporeal",
+    "term": "ἀσώματος",
+    "group": 1,
+    "line": "405b12",
+    "gr": "τῷ ἀσωμάτῳ"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "405b12",
+    "gr": "πρὸς τὰς ἀρχάς"
+   },
+   {
+    "c": "like and unlike",
+    "term": "ὅμοιος",
+    "group": 1,
+    "line": "405b15",
+    "gr": "τὸ ὅμοιον τῷ ὁμοίῳ"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 1,
+    "line": "405b13",
+    "gr": "οἱ τῷ γινώσκειν ὁριζόμενοι"
+   }
+  ],
+  "views": [
+   {
+    "who": "all earlier thinkers, so to speak",
+    "said": "The soul is marked by movement, perception and being bodiless.",
+    "line": "405b11",
+    "gr": "τρισὶν ὡς εἰπεῖν, κινήσει, αἰσθήσει",
+    "taken": "not judged here"
+   },
+   {
+    "who": "all but one of those who define it by knowing",
+    "said": "Like is known by like, so the soul is one or all of the principles.",
+    "line": "405b15",
+    "gr": "φασὶ γὰρ γινώσκεσθαι τὸ ὅμοιον τῷ ὁμοίῳ",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "Voice: the summary is Aristotle's own, the views in it are reported."
+ },
+ {
+  "from": "405b19",
+  "to": "405b23",
+  "starts": "Ἀναξαγόρας δὲ μόνος",
+  "does": "objects",
+  "also": [
+   "reports a view",
+   "raises a question"
+  ],
+  "question": "How will mind know, if it is unaffected and has nothing in common with anything else?",
+  "claim": "Anaxagoras alone says that mind is unaffected and has nothing in common with any of the other things. But being such, how it will know and through what cause, he has not said, nor is it clear from what he has said.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "405b20",
+    "gr": "μόνος ἀπαθῆ φησιν εἶναι τὸν νοῦν"
+   },
+   {
+    "line": "405b21",
+    "gr": "τοιοῦτος δ’ ὢν πῶς γνωριεῖ"
+   },
+   {
+    "line": "405b22",
+    "gr": "οὔτ’ ἐκεῖνος εἴρηκεν οὔτ’ ἐκ τῶν εἰρημένων συμφανές ἐστιν"
+   }
+  ],
+  "reasons": [],
+  "follows": "It is an objection to a gap in his account; the text does not say that mind is not unaffected.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "405b20",
+    "gr": "εἶναι τὸν νοῦν"
+   },
+   {
+    "c": "being unaffected",
+    "term": "ἀπαθής",
+    "group": 1,
+    "line": "405b20",
+    "gr": "ἀπαθῆ φησιν εἶναι"
+   },
+   {
+    "c": "knowledge",
+    "term": "γινώσκειν",
+    "group": 1,
+    "line": "405b21",
+    "gr": "πῶς γνωριεῖ"
+   }
+  ],
+  "views": [
+   {
+    "who": "Anaxagoras",
+    "said": "Mind is unaffected and has nothing in common with anything else.",
+    "line": "405b20",
+    "gr": "ἀπαθῆ φησιν εἶναι τὸν νοῦν, καὶ κοινὸν οὐθὲν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "405b23",
+  "to": "405b29",
+  "starts": "ὅσοι δ’ ἐναντιώσεις",
+  "does": "reports a view",
+  "also": [],
+  "question": "How do those whose principles are contraries describe the soul?",
+  "claim": "Those who put contraries among their principles build the soul too out of contraries; those who take one of the two, such as hot or cold, make the soul likewise one of these. So they also follow the words: those who say hot because living (zen) is named from it, those who say cold because soul (psyche) is named from breathing and cooling (katapsyxis).",
+  "voice": "reported",
+  "rests_on": [
+   {
+    "line": "405b23",
+    "gr": "καὶ τὴν ψυχὴν ἐκ τῶν ἐναντίων συνιστᾶσιν"
+   },
+   {
+    "line": "405b25",
+    "gr": "καὶ τὴν ψυχὴν ὁμοίως ἕν τι τούτων τιθέασιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They lean on names: living is named from the hot, soul from breathing and cooling.",
+    "line": "405b26",
+    "gr": "διὸ καὶ τοῖς ὀνόμασιν ἀκολουθοῦσιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "contrary",
+    "term": "ἐναντίος",
+    "group": 1,
+    "line": "405b24",
+    "gr": "ἐκ τῶν ἐναντίων"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "405b23",
+    "gr": "ἐν ταῖς ἀρχαῖς"
+   },
+   {
+    "c": "heat",
+    "term": "θερμός",
+    "group": 1,
+    "line": "405b27",
+    "gr": "τὸ θερμὸν λέγοντες"
+   },
+   {
+    "c": "respiration",
+    "term": "ἀναπνοή",
+    "group": 2,
+    "line": "405b28",
+    "gr": "διὰ τὴν ἀναπνοὴν"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who put contraries among the principles",
+    "said": "The soul is made of the contraries.",
+    "line": "405b23",
+    "gr": "καὶ τὴν ψυχὴν ἐκ τῶν ἐναντίων συνιστᾶσιν",
+    "taken": "not judged here"
+   },
+   {
+    "who": "those who say it is the hot",
+    "said": "The soul is the hot, since living is named from it.",
+    "line": "405b27",
+    "gr": "οἱ μὲν τὸ θερμὸν λέγοντες",
+    "taken": "not judged here"
+   },
+   {
+    "who": "those who say it is the cold",
+    "said": "The soul is the cold, since it is named from breathing and cooling.",
+    "line": "405b28",
+    "gr": "διὰ τὴν ἀναπνοὴν καὶ τὴν κατάψυξιν καλεῖσθαι ψυχήν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The Greek does not spell out the word play on 'hot' (boiling and living); the text of 405b28 is partly restored.",
+  "other": ""
+ },
+ {
+  "from": "405b29",
+  "to": "405b30",
+  "starts": "τὰ μὲν οὖν",
+  "does": "sums up",
+  "also": [],
+  "question": "What has been handed down about the soul, and on what grounds?",
+  "claim": "These are the views handed down about the soul, and the reasons why people speak so.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "405b29",
+    "gr": "τὰ μὲν οὖν παραδεδομένα περὶ ψυχῆς"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "403b28-405b29",
+    "line": "405b30",
+    "gr": "ταῦτ’ ἐστίν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "earlier thinkers",
+    "term": "τὰ παραδεδομένα",
+    "group": 1,
+    "line": "405b29",
+    "gr": "τὰ μὲν οὖν παραδεδομένα"
+   },
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 2,
+    "line": "405b30",
+    "gr": "ψυχῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

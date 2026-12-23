@@ -1,0 +1,1042 @@
+[
+ {
+  "q": "Is the soul a kind of harmony?",
+  "raised": [
+   {
+    "from": "407b30",
+    "to": "407b34",
+    "line": "407b30",
+    "gr": "ἁρμονίαν γάρ τινα αὐτὴν λέγουσι",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed supporters of the harmony view",
+    "said": "the soul is a harmony, a blend and composition of contraries",
+    "from": "407b30",
+    "to": "407b32",
+    "line": "407b30",
+    "gr": "ἁρμονίαν γάρ τινα αὐτὴν λέγουσι",
+    "reply": "a harmony is a ratio or a composition, and the soul can be neither",
+    "reply_line": "407b33",
+    "reply_gr": "τὴν δὲ ψυχὴν οὐδέτερον οἷόν τ’"
+   }
+  ],
+  "answers": [
+   {
+    "from": "407b32",
+    "to": "407b34",
+    "line": "407b33",
+    "gr": "τὴν δὲ ψυχὴν οὐδέτερον οἷόν τ’ εἶναι τούτων",
+    "says": "the soul can be neither a ratio of things mixed nor a composition",
+    "part": "whole"
+   },
+   {
+    "from": "408a29",
+    "to": "408a30",
+    "line": "408a29",
+    "gr": "οὔθ’ ἁρμονίαν οἷόν τ’ εἶναι τὴν ψυχὴν",
+    "says": "it is clear that the soul cannot be a harmony",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that the soul is not a harmony, in either sense he gives the word; what the soul is instead is not said.",
+  "sure": "medium",
+  "other": "He does not put this as a question; he reports the view and works through it as a problem."
+ },
+ {
+  "q": "Of what, and in what way, would mind, or the perceiving or desiring part, be a composition?",
+  "raised": [
+   {
+    "from": "408a12",
+    "to": "408a13",
+    "line": "408a12",
+    "gr": "τίνος οὖν ἢ πῶς ὑπολαβεῖν τὸν νοῦν χρὴ σύνθεσιν",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "No answer is offered; the question is meant to show that the view has none.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the soul the ratio of the mixture, or something different that comes to be in the parts?",
+  "raised": [
+   {
+    "from": "408a18",
+    "to": "408a21",
+    "line": "408a20",
+    "gr": "πότερον οὖν ὁ λόγος ἐστὶν ἡ ψυχή",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "each of these exists by a certain ratio",
+    "from": "408a19",
+    "to": "408a20",
+    "line": "408a19",
+    "gr": "ἕκαστον γὰρ αὐτῶν λόγῳ τινί φησιν εἶναι",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [
+   {
+    "from": "408a13",
+    "to": "408a18",
+    "line": "408a13",
+    "gr": "ἄτοπον καὶ τὸ τὸν λόγον τῆς μίξεως εἶναι τὴν ψυχήν",
+    "says": "it is absurd that the soul should be the ratio of the mixture, since there would be many souls throughout the body",
+    "part": "part"
+   },
+   {
+    "from": "408a29",
+    "to": "408a30",
+    "line": "408a29",
+    "gr": "οὔθ’ ἁρμονίαν οἷόν τ’ εἶναι τὴν ψυχὴν",
+    "says": "the soul cannot be a harmony, and ratio is one of the two senses of harmony",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "That the soul is the ratio is called absurd and harmony is ruled out in the end, but how something different from the mixture is related to it, and why the two go together, is left as a puzzle at 408a24.",
+  "sure": "medium",
+  "other": "'Or rather' (ἢ μᾶλλον, 408a20) may already lean to the second choice."
+ },
+ {
+  "q": "Is love the cause of any chance mixture, or of the mixture according to the ratio?",
+  "raised": [
+   {
+    "from": "408a21",
+    "to": "408a22",
+    "line": "408a22",
+    "gr": "φιλία τῆς τυχούσης αἰτία μίξεως ἢ τῆς κατὰ τὸν λόγον",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is put to Empedocles and left.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is love itself the ratio, or something different besides the ratio?",
+  "raised": [
+   {
+    "from": "408a22",
+    "to": "408a23",
+    "line": "408a23",
+    "gr": "αὕτη πότερον ὁ λόγος ἐστὶν ἢ παρὰ τὸν λόγον",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is put to Empedocles and left.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If the soul is different from the mixture, why is there destruction of it, or of the other parts, together with the being of flesh?",
+  "raised": [
+   {
+    "from": "408a24",
+    "to": "408a26",
+    "line": "408a25",
+    "gr": "τί δή ποτε ἅμα τῷ σαρκὶ εἶναι ἀναιρεῖται",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The puzzle stands against those who deny that the soul is the mixture, and nothing is said to meet it.",
+  "sure": "medium",
+  "other": "What is destroyed together with the being of flesh is either the soul (Smith) or the being of the other parts (as the printed 'τὸ' at 408a26 suggests)."
+ },
+ {
+  "q": "If the parts do not each have a soul, what is it that perishes when the soul leaves?",
+  "raised": [
+   {
+    "from": "408a26",
+    "to": "408a28",
+    "line": "408a28",
+    "gr": "τί ἐστιν ὃ φθείρεται τῆς ψυχῆς ἀπολιπούσης",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "No answer is given; 411b8 says that the body scatters and rots when the soul has gone out, but does not take up this question.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the soul moved, since we say it is pained, pleased, bold, afraid, angry, perceives and thinks?",
+  "raised": [
+   {
+    "from": "408a34",
+    "to": "408b5",
+    "line": "408a34",
+    "gr": "εὐλογώτερον δ’ ἀπορήσειεν ἄν τις περὶ αὐτῆς ὡς κινουμένης",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "what someone might suppose",
+    "said": "the soul is moved, because all these seem to be movements",
+    "from": "408b1",
+    "to": "408b4",
+    "line": "408b4",
+    "gr": "ὅθεν οἰηθείη τις ἂν αὐτὴν κινεῖσθαι",
+    "reply": "it does not follow; it is like saying that the soul weaves or builds",
+    "reply_line": "408b5",
+    "reply_gr": "τὸ δ’ οὐκ ἔστιν ἀναγκαῖον"
+   }
+  ],
+  "answers": [
+   {
+    "from": "408b5",
+    "to": "408b13",
+    "line": "408b5",
+    "gr": "τὸ δ’ οὐκ ἔστιν ἀναγκαῖον",
+    "says": "it does not follow that the soul is moved; that the soul is angry is like saying that it weaves",
+    "part": "part"
+   },
+   {
+    "from": "408b13",
+    "to": "408b18",
+    "line": "408b15",
+    "gr": "τοῦτο δὲ μὴ ὡς ἐν ἐκείνῃ τῆς κινήσεως οὔσης",
+    "says": "it is the human being who does these by the soul; the movement is not in the soul but reaches it or starts from it",
+    "part": "part"
+   },
+   {
+    "from": "408b30",
+    "to": "408b31",
+    "line": "408b30",
+    "gr": "οὐχ οἷόν τε κινεῖσθαι τὴν ψυχήν",
+    "says": "it is evident that the soul cannot be moved",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that the soul is not moved in these, even if they are movements; whether they really are movements, and what is moved in thinking, is only granted or left loose.",
+  "sure": "high",
+  "other": "At 408a30 to 408a34 he allows that it can be moved incidentally."
+ },
+ {
+  "q": "Of the changes in being angry, thinking and the like, which are changes of place and which alterations, and how do they happen?",
+  "raised": [
+   {
+    "from": "408b9",
+    "to": "408b11",
+    "line": "408b11",
+    "gr": "ποῖα δὲ καὶ πῶς, ἕτερός ἐστι λόγος",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "408b9",
+    "to": "408b11",
+    "line": "408b10",
+    "gr": "τὰ μὲν κατὰ φοράν τινων κινουμένων, τὰ δὲ κατ’ ἀλλοίωσιν",
+    "says": "some come about by the movement in place of certain things, some by alteration",
+    "part": "part"
+   }
+  ],
+  "status": "put off",
+  "why": "He says only that some are by change of place and some by alteration; which, and how, belongs to another discussion.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the soul a number that moves itself?",
+  "raised": [
+   {
+    "from": "408b32",
+    "to": "409a1",
+    "line": "408b32",
+    "gr": "ἀλογώτατον τὸ λέγειν ἀριθμὸν εἶναι τὴν ψυχὴν κινοῦνθ’ ἑαυτόν",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who call the soul a self-moving number (unnamed)",
+    "said": "the soul is a number that moves itself",
+    "from": "408b32",
+    "to": "408b33",
+    "line": "408b32",
+    "gr": "τὸ λέγειν ἀριθμὸν εἶναι τὴν ψυχὴν κινοῦνθ’ ἑαυτόν",
+    "reply": "it is by far the most unreasonable view, with the impossibilities of a moved soul and others from calling it a number",
+    "reply_line": "408b33",
+    "reply_gr": "ὑπάρχει γὰρ αὐτοῖς ἀδύνατα"
+   }
+  ],
+  "answers": [
+   {
+    "from": "409b11",
+    "to": "409b18",
+    "line": "409b13",
+    "gr": "οὐ γὰρ μόνον ὁρισμὸν ψυχῆς ἀδύνατον τοιοῦτον εἶναι",
+    "says": "such a thing cannot be a definition of soul, nor even an accident of it",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is settled that movement and number together are not the definition of soul, nor even something that belongs to it.",
+  "sure": "medium",
+  "other": "He does not put this as a question; he works through the view as a problem."
+ },
+ {
+  "q": "How is one to think of a unit being moved, when it has no parts and no difference in it?",
+  "raised": [
+   {
+    "from": "409a1",
+    "to": "409a3",
+    "line": "409a1",
+    "gr": "πῶς γὰρ χρὴ νοῆσαι μονάδα κινουμένην",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "409a3",
+    "to": "409a3",
+    "line": "409a3",
+    "gr": "ᾗ γάρ ἐστι κινητικὴ καὶ κινητή, διαφέρειν δεῖ",
+    "says": "there would have to be a difference in it, so it cannot be so thought of",
+    "part": "leans"
+   }
+  ],
+  "status": "open here",
+  "why": "No way is offered; he adds only that what both moves and is moved must have a difference in it, which a unit has not.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "By what would a unit be moved?",
+  "raised": [
+   {
+    "from": "409a2",
+    "to": "409a2",
+    "line": "409a2",
+    "gr": "καὶ ὑπὸ τίνος",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "409a15",
+    "to": "409a18",
+    "line": "409a15",
+    "gr": "ἀναγκαῖον εἶναί τι τὸ κινῆσον τὰς μονάδας",
+    "says": "there must be something to move the units; in the number as in the animal it would be the soul",
+    "part": "leans"
+   }
+  ],
+  "status": "open here",
+  "why": "He later says there must be something that moves the units, and that it would be the soul, but then asks how that could be a unit.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Does it make any difference whether one speaks of small spheres or of units in motion?",
+  "raised": [
+   {
+    "from": "409b9",
+    "to": "409b11",
+    "line": "409b9",
+    "gr": "τί γὰρ διαφέρει σφαίρας λέγειν μικρὰς ἢ μονάδας μεγάλας",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "409a10",
+    "to": "409a16",
+    "line": "409a10",
+    "gr": "δόξειε δ’ ἂν οὐθὲν διαφέρειν μονάδας λέγειν",
+    "says": "it would seem to make no difference whether one says units or small bodies",
+    "part": "part"
+   },
+   {
+    "from": "409b10",
+    "to": "409b11",
+    "line": "409b10",
+    "gr": "ἀμφοτέρως γὰρ ἀναγκαῖον κινεῖν τὸ ζῷον τῷ κινεῖσθαι",
+    "says": "either way they must move the animal by being moved themselves",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It makes no difference to how the animal would be moved.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "How can what does the moving in the number be a unit?",
+  "raised": [
+   {
+    "from": "409a18",
+    "to": "409a19",
+    "line": "409a18",
+    "gr": "ἐνδέχεται δὲ δὴ πῶς μονάδα ταύτην εἶναι",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "409a19",
+    "to": "409a21",
+    "line": "409a19",
+    "gr": "δεῖ γὰρ ὑπάρχειν τινὰ αὐτῇ διαφορὰν πρὸς τὰς ἄλλας",
+    "says": "it would need a difference from the others, which it does not seem to have",
+    "part": "leans"
+   }
+  ],
+  "status": "open here",
+  "why": "It would need some difference from the other units, and none but position can be named; he does not say in so many words that it is impossible.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "What difference could one unit-like point have from another except position?",
+  "raised": [
+   {
+    "from": "409a20",
+    "to": "409a21",
+    "line": "409a20",
+    "gr": "στιγμῆς δὲ μοναδικῆς τίς ἂν εἴη διαφορὰ πλὴν θέσις",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The question expects the answer 'none', but he does not state it.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If two units can be in the same place, what prevents infinitely many from being there?",
+  "raised": [
+   {
+    "from": "409a23",
+    "to": "409a25",
+    "line": "409a23",
+    "gr": "τί κωλύει ἐν τῷ αὐτῷ εἶναι, εἰ δύο, καὶ ἄπειρα",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "409a24",
+    "to": "409a25",
+    "line": "409a24",
+    "gr": "ὧν γὰρ ὁ τόπος ἀδιαίρετος, καὶ αὐτά",
+    "says": "things whose place is indivisible are themselves indivisible, so there seems nothing to prevent it",
+    "part": "leans"
+   }
+  ],
+  "status": "open here",
+  "why": "It expects the answer 'nothing', with the reason that things whose place is indivisible are so themselves; no answer is stated.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If the soul is the points in the body or their number, why do not all bodies have a soul?",
+  "raised": [
+   {
+    "from": "409a25",
+    "to": "409a28",
+    "line": "409a27",
+    "gr": "διὰ τί οὐ πάντα ψυχὴν ἔχουσι τὰ σώματα",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The view has no answer, he implies; at 409b5 he adds that every body must have a soul unless the soul's number is a different one from the points already there.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "How can the points be separated and set free from bodies, if lines are not divided into points?",
+  "raised": [
+   {
+    "from": "409a28",
+    "to": "409a30",
+    "line": "409a28",
+    "gr": "πῶς οἷόν τε χωρίζεσθαι τὰς στιγμὰς καὶ ἀπολύεσθαι τῶν σωμάτων",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It implies that they cannot, but leaves this as a question.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "In what sense is the soul said to be made from the elements, and is it so?",
+  "raised": [
+   {
+    "from": "409b23",
+    "to": "409b24",
+    "line": "409b23",
+    "gr": "λείπεται δ’ ἐπισκέψασθαι πῶς λέγεται τὸ ἐκ τῶν στοιχείων",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who make the soul from the elements",
+    "said": "it is made from them so as to perceive and know all things, like being known by like",
+    "from": "409b24",
+    "to": "409b28",
+    "line": "409b26",
+    "gr": "τίθενται γὰρ γνωρίζειν τῷ ὁμοίῳ τὸ ὅμοιον",
+    "reply": "the account necessarily has many impossible results",
+    "reply_line": "409b25",
+    "reply_gr": "ἀναγκαῖον δὲ συμβαίνειν πολλὰ καὶ ἀδύνατα τῷ λόγῳ"
+   },
+   {
+    "who": "Empedocles",
+    "said": "each thing is known by the bodily elements, and by the like",
+    "from": "410a27",
+    "to": "410a29",
+    "line": "410a28",
+    "gr": "ὡς τοῖς σωματικοῖς στοιχείοις ἕκαστα γνωρίζεται",
+    "reply": "the parts of animals that are simply earth perceive nothing, not even their like",
+    "reply_line": "410b1",
+    "reply_gr": "οὐθενὸς αἰσθάνεσθαι δοκεῖ, ὥστ’ οὐδὲ τῶν ὁμοίων"
+   }
+  ],
+  "answers": [
+   {
+    "from": "409b24",
+    "to": "409b28",
+    "line": "409b25",
+    "gr": "ἀναγκαῖον δὲ συμβαίνειν πολλὰ καὶ ἀδύνατα τῷ λόγῳ",
+    "says": "it is said so as to explain knowing, and has many impossible results",
+    "part": "part"
+   },
+   {
+    "from": "411a24",
+    "to": "411a26",
+    "line": "411a24",
+    "gr": "οὔτε τὸ γινώσκειν ὑπάρχει τῇ ψυχῇ διὰ",
+    "says": "knowing does not belong to the soul because it is made of the elements",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "It is settled that the soul does not know because it is made from the elements, which was the reason for the view; that it is not made from them at all is argued by the impossible results but not stated in the summing up.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "By what will the soul, if it knows the elements, know or perceive the whole made from them?",
+  "raised": [
+   {
+    "from": "409b29",
+    "to": "410a1",
+    "line": "409b31",
+    "gr": "τὸ σύνολον τίνι γνωριεῖ ἢ αἰσθήσεται",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "410a7",
+    "to": "410a10",
+    "line": "410a7",
+    "gr": "οὐδὲν οὖν ὄφελος ἐνεῖναι τὰ στοιχεῖα ἐν τῇ ψυχῇ",
+    "says": "not by the elements, unless the ratios and the composition were in it too, which is impossible",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "It is settled that elements in the soul are not enough, and that the ratios or the things themselves cannot be in it; by what the soul does know compounds is not said.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is there a stone or a human being in the soul?",
+  "raised": [
+   {
+    "from": "410a10",
+    "to": "410a11",
+    "line": "410a11",
+    "gr": "εἰ ἔνεστιν ἐν τῇ ψυχῇ λίθος ἢ ἄνθρωπος",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "410a10",
+    "to": "410a11",
+    "line": "410a10",
+    "gr": "τοῦτο δ’ ὅτι ἀδύνατον, οὐθὲν δεῖ λέγειν",
+    "says": "that it is impossible need not be said",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "why": "It is called impossible, and too plain to need saying.",
+  "sure": "high",
+  "other": "He says that no one would raise this as a puzzle."
+ },
+ {
+  "q": "Will the soul be made from the elements of all the categories, only from those of substances, or from the separate elements of each kind?",
+  "raised": [
+   {
+    "from": "410a13",
+    "to": "410a16",
+    "line": "410a15",
+    "gr": "πότερον ἐξ ἁπάντων ἔσται ἡ ψυχὴ ἢ οὔ",
+    "how": "against an opponent"
+   },
+   {
+    "from": "410a17",
+    "to": "410a17",
+    "line": "410a17",
+    "gr": "ἆρ’ οὖν ὅσα τῶν οὐσιῶν, ἐκ τούτων μόνον",
+    "how": "against an opponent"
+   },
+   {
+    "from": "410a18",
+    "to": "410a19",
+    "line": "410a18",
+    "gr": "ἢ φήσουσιν ἑκάστου γένους εἶναι στοιχεῖα καὶ ἀρχὰς ἰδίας",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "410a16",
+    "to": "410a17",
+    "line": "410a16",
+    "gr": "οὐ δοκεῖ κοινὰ πάντων εἶναι στοιχεῖα",
+    "says": "not from common elements of all, for there seem to be none",
+    "part": "part"
+   },
+   {
+    "from": "410a20",
+    "to": "410a21",
+    "line": "410a20",
+    "gr": "ἀδύνατον ἐκ τῶν τοῦ ποσοῦ στοιχείων οὐσίαν εἶναι",
+    "says": "not from the elements of each kind, for a substance that is not a quantity cannot come from the elements of quantity",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "Each choice is shown to fail, the third by a stated impossibility and the first by what 'seems' so; the second is left with a question.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If the soul is made only from the elements of substances, how does it know each of the other kinds?",
+  "raised": [
+   {
+    "from": "410a17",
+    "to": "410a18",
+    "line": "410a17",
+    "gr": "πῶς οὖν γινώσκει καὶ τῶν ἄλλων ἕκαστον",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The question is left as an objection.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Why do not all things have a soul, since everything is an element or made from elements?",
+  "raised": [
+   {
+    "from": "410b7",
+    "to": "410b10",
+    "line": "410b7",
+    "gr": "διὰ τίν’ αἰτίαν οὐχ ἅπαντα ψυχὴν ἔχει τὰ ὄντα",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "The view is left without an answer, and he gives no cause of his own here.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "What is it that makes the elements in the soul one?",
+  "raised": [
+   {
+    "from": "410b10",
+    "to": "410b12",
+    "line": "410b10",
+    "gr": "ἀπορήσειε δ’ ἄν τις καὶ τί ποτ’ ἐστὶ τὸ ἑνοποιοῦν",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "410b11",
+    "to": "410b15",
+    "line": "410b12",
+    "gr": "τῆς δὲ ψυχῆς εἶναί τι κρεῖττον καὶ ἄρχον ἀδύνατον",
+    "says": "it cannot be anything stronger than the soul that rules it, still less anything stronger than mind",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "He says that it would be most sovereign, and that nothing can be stronger than the soul and rule it; what it is he leaves open ('whatever it is').",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "Why does soul in air or fire not make an animal, when it does in mixed bodies?",
+  "raised": [
+   {
+    "from": "411a9",
+    "to": "411a11",
+    "line": "411a9",
+    "gr": "διὰ τίνα γὰρ αἰτίαν ἐν μὲν τῷ ἀέρι",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "soul is mixed in the whole",
+    "from": "411a7",
+    "to": "411a8",
+    "line": "411a7",
+    "gr": "ἐν τῷ ὅλῳ δή τινες αὐτὴν μεμῖχθαί φασιν",
+    "reply": "either way the result is absurd",
+    "reply_line": "411a13",
+    "reply_gr": "συμβαίνει δ’ ἀμφοτέρως ἄτοπον καὶ παράλογον"
+   },
+   {
+    "who": "Thales",
+    "said": "everything is full of gods",
+    "from": "411a8",
+    "to": "411a8",
+    "line": "411a8",
+    "gr": "Θαλῆς ᾠήθη πάντα πλήρη θεῶν εἶναι",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [],
+  "status": "open here",
+  "why": "He shows that it is absurd either to call air or fire an animal or to refuse to if soul is in them, and gives no cause.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Why is the soul in air better and more deathless than the soul in animals?",
+  "raised": [
+   {
+    "from": "411a11",
+    "to": "411a13",
+    "line": "411a12",
+    "gr": "διὰ τίν’ αἰτίαν ἡ ἐν τῷ ἀέρι ψυχὴ τῆς",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It is raised in passing and not taken up; that the soul in air is better is what is thought on this view, not his own claim.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is the soul made of like parts, or is it missing from some part of the whole?",
+  "raised": [
+   {
+    "from": "411a20",
+    "to": "411a23",
+    "line": "411a22",
+    "gr": "ἀναγκαῖον οὖν αὐτὴν ἢ ὁμοιομερῆ εἶναι ἢ μὴ ἐνυπάρχειν",
+    "how": "left standing"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who put soul in the whole",
+    "said": "soul is in air and fire because the whole is of the same kind as its parts",
+    "from": "411a16",
+    "to": "411a20",
+    "line": "411a17",
+    "gr": "ὅτι τὸ ὅλον τοῖς μορίοις ὁμοειδές",
+    "reply": "if the soul has unlike parts, some of it will be in the air taken in and some will not",
+    "reply_line": "411a21",
+    "reply_gr": "τὸ μέν τι αὐτῆς ὑπάρξει δῆλον ὅτι"
+   }
+  ],
+  "answers": [],
+  "status": "open here",
+  "why": "He says that one of the two must be so and does not choose.",
+  "sure": "medium",
+  "other": "The choice is drawn against those who put soul in the whole, so it may be only an objection to them."
+ },
+ {
+  "q": "Does each activity, such as knowing, desiring, moving and growing, belong to the whole soul, or different ones to different parts?",
+  "raised": [
+   {
+    "from": "411a26",
+    "to": "411b3",
+    "line": "411a30",
+    "gr": "πότερον ὅλῃ τῇ ψυχῇ τούτων ἕκαστον ὑπάρχει",
+    "how": "asks"
+   }
+  ],
+  "views": [
+   {
+    "who": "some",
+    "said": "the soul has parts: we think with one and have appetite with another",
+    "from": "411b5",
+    "to": "411b6",
+    "line": "411b5",
+    "gr": "λέγουσι δή τινες μεριστὴν αὐτήν, καὶ ἄλλῳ μὲν νοεῖν",
+    "reply": "what then holds the soul together, if it is by nature divided?",
+    "reply_line": "411b6",
+    "reply_gr": "τί οὖν δή ποτε συνέχει τὴν ψυχήν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "411b24",
+    "to": "411b27",
+    "line": "411b24",
+    "gr": "ἐν ἑκατέρῳ τῶν μορίων ἅπαντ’ ἐνυπάρχει τὰ μόρια τῆς ψυχῆς",
+    "says": "all the parts of the soul are present together in each piece of a divided animal, and they are not separable",
+    "part": "leans"
+   }
+  ],
+  "status": "open here",
+  "why": "He argues against a soul whose parts are separate, but does not say whether we think, perceive and the rest with the whole soul or with different parts.",
+  "sure": "medium",
+  "other": "One could call it answered in part, since 411b24 to 411b27 keeps the word 'parts' while denying that they are separate."
+ },
+ {
+  "q": "Is living in one of these, in several, in all, or has it some other cause?",
+  "raised": [
+   {
+    "from": "411b3",
+    "to": "411b5",
+    "line": "411b3",
+    "gr": "τὸ ζῆν δὴ πότερον ἔν τινι τούτων ἐστὶν",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "411b27",
+    "to": "411b30",
+    "line": "411b28",
+    "gr": "μόνης γὰρ ταύτης κοινωνεῖ καὶ ζῷα καὶ φυτά",
+    "says": "the principle in plants is a kind of soul and the only one that animals and plants share",
+    "part": "leans"
+   }
+  ],
+  "status": "open here",
+  "why": "The principle in plants is said to be a kind of soul, shared by all animals and plants, but he does not say that living is in it.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "What holds the soul together, if it is by nature divided?",
+  "raised": [
+   {
+    "from": "411b6",
+    "to": "411b7",
+    "line": "411b6",
+    "gr": "τί οὖν δή ποτε συνέχει τὴν ψυχήν, εἰ μεριστὴ πέφυκεν",
+    "how": "puzzle"
+   },
+   {
+    "from": "411b12",
+    "to": "411b14",
+    "line": "411b13",
+    "gr": "τί τὸ συνέχον ἐκεῖνο",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "411b7",
+    "to": "411b9",
+    "line": "411b7",
+    "gr": "οὐ γὰρ δὴ τό γε σῶμα",
+    "says": "not the body; the soul seems rather to hold the body together",
+    "part": "part"
+   },
+   {
+    "from": "411b9",
+    "to": "411b10",
+    "line": "411b10",
+    "gr": "ἐκεῖνο μάλιστ’ ἂν εἴη ψυχή",
+    "says": "if something else makes it one, that would most of all be soul",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "It is not the body, and anything else that did it would itself be soul, with no end to the asking; he does not go on to say what does hold it together or that it is not divided.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "Is what makes the soul one itself one, or does it have many parts?",
+  "raised": [
+   {
+    "from": "411b10",
+    "to": "411b11",
+    "line": "411b11",
+    "gr": "πότερον ἓν ἢ πολυμερές",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "Both choices are turned against the divided soul, and neither is chosen.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "If what holds the soul together is one, why is the soul not one straight away?",
+  "raised": [
+   {
+    "from": "411b11",
+    "to": "411b12",
+    "line": "411b11",
+    "gr": "διὰ τί οὐκ εὐθέως καὶ ἡ ψυχὴ ἕν",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "It hints that one may as well say that the soul is one, but he does not say it here.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "q": "What power does each part of the soul have in the body?",
+  "raised": [
+   {
+    "from": "411b14",
+    "to": "411b15",
+    "line": "411b15",
+    "gr": "τίν’ ἔχει δύναμιν ἕκαστον ἐν τῷ σώματι",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "411b15",
+    "to": "411b18",
+    "line": "411b17",
+    "gr": "τοῦτο δ’ ἔοικεν ἀδυνάτῳ",
+    "says": "that each part should hold together some part of the body seems impossible",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "why": "One answer, that each part holds together a part of the body, seems impossible; what power each does have is not said.",
+  "sure": "medium",
+  "other": ""
+ },
+ {
+  "q": "What part of the body will mind hold together, and how?",
+  "raised": [
+   {
+    "from": "411b17",
+    "to": "411b18",
+    "line": "411b18",
+    "gr": "ποῖον γὰρ μόριον ἢ πῶς ὁ νοῦς συνέξει",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "open here",
+  "why": "He says that it is hard even to make up an answer.",
+  "sure": "high",
+  "other": ""
+ },
+ {
+  "also_answers": [
+   {
+    "q": "Does the soul have parts, or not?",
+    "from": "411b24",
+    "to": "411b27",
+    "line": "411b26",
+    "gr": "ἀλλήλοις μὲν ὡς οὐ χωριστὰ ὄντα",
+    "says": "in part: he still speaks of parts of the soul, but they are all present together, not separable from one another, and the whole soul is not divisible"
+   },
+   {
+    "q": "Are the affections of the soul all shared with what has it, or is some one proper to the soul itself?",
+    "from": "408b25",
+    "to": "408b29",
+    "line": "408b26",
+    "gr": "οὐκ ἔστιν ἐκείνου πάθη, ἀλλὰ τουδὶ τοῦ ἔχοντος ἐκεῖνο",
+    "says": "in part: thinking things through, loving, hating and remembering belong to what has mind, not to mind; whether anything is proper to the soul is not settled"
+   },
+   {
+    "q": "Is the soul moved in its own right, and does it share in movement?",
+    "from": "408a30",
+    "to": "408b31",
+    "line": "408b30",
+    "gr": "οὐχ οἷόν τε κινεῖσθαι τὴν ψυχήν",
+    "says": "no: it can be moved only incidentally, by being in something that is moved"
+   },
+   {
+    "q": "Is soul all of one kind, or not?",
+    "from": "411b27",
+    "to": "411b30",
+    "line": "411b29",
+    "gr": "αὕτη μὲν χωρίζεται τῆς αἰσθητικῆς ἀρχῆς",
+    "says": "he only leans to more than one kind: the principle in plants is 'a kind of soul' and is found apart from the perceiving one"
+   }
+  ]
+ }
+]

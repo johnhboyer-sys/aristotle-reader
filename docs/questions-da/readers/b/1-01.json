@@ -1,0 +1,1188 @@
+[
+ {
+  "from": "402a1",
+  "to": "402a4",
+  "starts": "Τῶν καλῶν καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Where does the study of the soul rank among kinds of knowledge?",
+  "claim": "Knowledge is a fine and honoured thing, and one kind more so than another for its exactness or because its objects are better and more wonderful. On both counts we may reasonably put the study of the soul among the first.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "402a3",
+    "gr": "τὴν περὶ τῆς ψυχῆς"
+   },
+   {
+    "line": "402a4",
+    "gr": "ἱστορίαν εὐλόγως ἂν ἐν πρώτοις τιθείημεν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "One knowledge is more honourable than another for its exactness or for its better and more wonderful objects, and this one is so on both counts.",
+    "line": "402a2",
+    "gr": "ἢ κατ’ ἀκρίβειαν ἢ τῷ βελτιόνων τε"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "402a3",
+    "gr": "τὴν περὶ τῆς ψυχῆς"
+   },
+   {
+    "c": "knowledge",
+    "term": "εἴδησις",
+    "group": 2,
+    "line": "402a1",
+    "gr": "τὴν εἴδησιν ὑπολαμβάνοντες"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "402a4",
+  "to": "402a7",
+  "starts": "δοκεῖ δὲ καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "What does knowing the soul contribute to?",
+  "claim": "Knowledge of the soul is thought to contribute greatly to truth as a whole, and most of all to truth about nature, because the soul is a sort of principle of animals.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "402a5",
+    "gr": "πρὸς ἀλήθειαν ἅπασαν ἡ γνῶσις αὐτῆς μεγάλα συμβάλλεσθαι"
+   },
+   {
+    "line": "402a6",
+    "gr": "μάλιστα δὲ πρὸς τὴν φύσιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The soul is as it were a principle of animals.",
+    "line": "402a6",
+    "gr": "ἔστι γὰρ οἷον ἀρχὴ τῶν ζῴων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "402a5",
+    "gr": "ἡ γνῶσις αὐτῆς"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 2,
+    "line": "402a6",
+    "gr": "οἷον ἀρχὴ"
+   },
+   {
+    "c": "natural science",
+    "term": "φύσις",
+    "group": 2,
+    "line": "402a6",
+    "gr": "πρὸς τὴν φύσιν"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 3,
+    "line": "402a7",
+    "gr": "τῶν ζῴων"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "It opens with δοκεῖ, so it could be marked tentative; I take it as his own because the reason is given as his own. He says οἷον, 'a sort of' principle.",
+  "other": ""
+ },
+ {
+  "from": "402a7",
+  "to": "402a10",
+  "starts": "ἐπιζητοῦμεν δὲ θεωρῆσαι",
+  "does": "sets the plan",
+  "also": [],
+  "question": "What is to be found out about the soul?",
+  "claim": "We seek to know the soul's nature and substance, and then what goes with it as its attributes. Some of these are thought to be affections proper to the soul, others to belong to animals too because of it.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "402a7",
+    "gr": "ἐπιζητοῦμεν δὲ θεωρῆσαι καὶ γνῶναι τήν τε φύσιν"
+   },
+   {
+    "line": "402a8",
+    "gr": "εἶθ’ ὅσα συμβέβηκε περὶ αὐτήν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "order of inquiry",
+    "term": "ἐπιζητεῖν",
+    "group": 1,
+    "line": "402a7",
+    "gr": "ἐπιζητοῦμεν δὲ θεωρῆσαι"
+   },
+   {
+    "c": "what a thing is",
+    "term": "οὐσία",
+    "group": 1,
+    "line": "402a8",
+    "gr": "καὶ τὴν οὐσίαν"
+   },
+   {
+    "c": "attribute",
+    "term": "συμβεβηκός",
+    "group": 1,
+    "line": "402a8",
+    "gr": "ὅσα συμβέβηκε περὶ αὐτήν"
+   },
+   {
+    "c": "proper to the soul",
+    "term": "ἴδιος",
+    "group": 2,
+    "line": "402a9",
+    "gr": "ἴδια πάθη τῆς ψυχῆς"
+   },
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 2,
+    "line": "402a9",
+    "gr": "πάθη τῆς ψυχῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The aim is asserted; the division of attributes into proper and shared is only what is thought (δοκεῖ)."
+ },
+ {
+  "from": "402a10",
+  "to": "402a22",
+  "starts": "πάντῃ δὲ πάντως",
+  "does": "raises a question",
+  "also": [
+   "states"
+  ],
+  "question": "By what method, and from what starting points, should one find out what the soul is?",
+  "claim": "It is among the hardest things to reach any firm belief about the soul. One might think there is a single method for finding what anything is; if so, that must be looked for, and if not, the way must be found for each subject. Even when the way is clear, it is still a puzzle from what to begin, since different things have different principles.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "402a10",
+    "gr": "πάντῃ δὲ πάντως ἐστὶ τῶν χαλεπωτάτων λαβεῖν τινα πίστιν"
+   },
+   {
+    "line": "402a16",
+    "gr": "εἰ δὲ μὴ ἔστι μία"
+   },
+   {
+    "line": "402a20",
+    "gr": "ἔτι πολλὰς ἀπορίας ἔχει καὶ πλάνας"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The question what a thing is is shared with many other subjects, so one might suppose a single method for all.",
+    "line": "402a13",
+    "gr": "τάχ’ ἄν τῳ δόξειε μία τις εἶναι μέθοδος"
+   },
+   {
+    "why": "Without a common method one must find the way for each subject.",
+    "line": "402a18",
+    "gr": "δεήσει γὰρ λαβεῖν περὶ ἕκαστον τίς ὁ τρόπος"
+   },
+   {
+    "why": "Different things have different principles, as numbers and planes do.",
+    "line": "402a21",
+    "gr": "ἄλλαι γὰρ ἄλλων ἀρχαί"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "method",
+    "term": "μέθοδος",
+    "group": 1,
+    "line": "402a14",
+    "gr": "μέθοδος κατὰ πάντων"
+   },
+   {
+    "c": "what a thing is",
+    "term": "τί ἐστι",
+    "group": 1,
+    "line": "402a13",
+    "gr": "τὸ τί ἐστι"
+   },
+   {
+    "c": "starting points",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "402a21",
+    "gr": "ἐκ τίνων δεῖ ζητεῖν"
+   },
+   {
+    "c": "demonstration",
+    "term": "ἀπόδειξις",
+    "group": 2,
+    "line": "402a15",
+    "gr": "τῶν κατὰ συμβεβηκὸς ἰδίων ἀπόδειξις"
+   }
+  ],
+  "views": [
+   {
+    "who": "someone (one might think)",
+    "said": "There is one method for everything whose substance we want to know, as demonstration is for proper attributes.",
+    "line": "402a13",
+    "gr": "τάχ’ ἄν τῳ δόξειε μία τις εἶναι",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "The opening remark that the subject is very hard is asserted, not asked."
+ },
+ {
+  "from": "402a23",
+  "to": "402b1",
+  "starts": "πρῶτον δ’ ἴσως",
+  "does": "raises a question",
+  "also": [],
+  "question": "In which category is the soul, and is it something potential or an actuality?",
+  "claim": "First, perhaps, one must settle in which kind of thing the soul falls and what it is: a this and a substance, or a quality, a quantity or some other category; and whether it is among things in potentiality or is rather an actuality. That makes no small difference.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "402a23",
+    "gr": "ἀναγκαῖον διελεῖν ἐν τίνι τῶν γενῶν καὶ τί ἐστι"
+   },
+   {
+    "line": "402a25",
+    "gr": "πότερον τῶν ἐν δυνάμει ὄντων ἢ μᾶλλον ἐντελέχειά τις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The difference is not a small one.",
+    "line": "402a26",
+    "gr": "διαφέρει γὰρ οὔ τι μικρόν"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "402a25",
+    "gr": "τῶν διαιρεθεισῶν κατηγοριῶν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "category",
+    "term": "κατηγορία",
+    "group": 1,
+    "line": "402a25",
+    "gr": "τῶν διαιρεθεισῶν κατηγοριῶν"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 1,
+    "line": "402a24",
+    "gr": "τόδε τι καὶ οὐσία"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "402a25",
+    "gr": "τῶν ἐν δυνάμει ὄντων"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 1,
+    "line": "402a26",
+    "gr": "μᾶλλον ἐντελέχειά τις"
+   },
+   {
+    "c": "what a thing is",
+    "term": "τί ἐστι",
+    "group": 1,
+    "line": "402a23",
+    "gr": "ἐν τίνι τῶν γενῶν καὶ τί ἐστι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The words only say 'the categories that have been divided'; that this refers to another work is my reading, since no such division stands earlier in this text.",
+  "other": "ἢ μᾶλλον may already lean towards actuality, or may only mark the second alternative."
+ },
+ {
+  "from": "402b1",
+  "to": "402b4",
+  "starts": "σκεπτέον δὲ καὶ",
+  "does": "raises a question",
+  "also": [],
+  "question": "Is the soul divisible, and is all soul of one kind?",
+  "claim": "One must examine whether the soul has parts or none, whether all soul is of one kind, and if not, whether souls differ in species or in genus. Those who now speak about soul seem to look only at the human soul.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "402b1",
+    "gr": "σκεπτέον δὲ καὶ εἰ μεριστὴ ἢ ἀμερής"
+   },
+   {
+    "line": "402b1",
+    "gr": "πότερον ὁμοειδὴς ἅπασα ψυχὴ ἢ οὔ"
+   },
+   {
+    "line": "402b2",
+    "gr": "πότερον εἴδει διαφέρουσα ἢ γένει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The question needs raising because inquirers now seem to consider only the human soul.",
+    "line": "402b3",
+    "gr": "νῦν μὲν γὰρ οἱ λέγοντες καὶ ζητοῦντες"
+   }
+  ],
+  "follows": "That they are at fault in looking only at the human soul is implied, not said.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μεριστός",
+    "group": 1,
+    "line": "402b1",
+    "gr": "εἰ μεριστὴ ἢ ἀμερής"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ὁμοειδής",
+    "group": 1,
+    "line": "402b2",
+    "gr": "ὁμοειδὴς ἅπασα ψυχὴ"
+   },
+   {
+    "c": "human being",
+    "term": "ἀνθρώπινος",
+    "group": 2,
+    "line": "402b4",
+    "gr": "περὶ τῆς ἀνθρωπίνης μόνης"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "οἱ λέγοντες",
+    "group": 3,
+    "line": "402b3",
+    "gr": "οἱ λέγοντες καὶ ζητοῦντες"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who now speak and inquire about soul",
+    "said": "They seem to examine only the human soul.",
+    "line": "402b4",
+    "gr": "περὶ τῆς ἀνθρωπίνης μόνης ἐοίκασιν ἐπισκοπεῖν",
+    "taken": "not judged here"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "402b5",
+  "to": "402b8",
+  "starts": "εὐλαβητέον δ’ ὅπως",
+  "does": "raises a question",
+  "also": [],
+  "question": "Is there one account of soul, or a different one for each kind?",
+  "claim": "Care is needed not to miss the question whether there is one account of soul, as of animal, or a different one for each, as for horse, dog, man and god, where the universal animal is either nothing or later. The same would hold of any other common predicate.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "402b5",
+    "gr": "πότερον εἷς ὁ λόγος αὐτῆς ἐστι"
+   },
+   {
+    "line": "402b6",
+    "gr": "ἢ καθ’ ἕκαστον ἕτερος"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "λόγος",
+    "group": 1,
+    "line": "402b5",
+    "gr": "εἷς ὁ λόγος αὐτῆς ἐστι"
+   },
+   {
+    "c": "universal",
+    "term": "καθόλου",
+    "group": 2,
+    "line": "402b7",
+    "gr": "τὸ δὲ ζῷον τὸ καθόλου"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ἕκαστον",
+    "group": 1,
+    "line": "402b6",
+    "gr": "καθ’ ἕκαστον ἕτερος"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "402b6",
+    "gr": "καθάπερ ζῴου"
+   },
+   {
+    "c": "god",
+    "term": "θεός",
+    "group": 3,
+    "line": "402b7",
+    "gr": "θεοῦ"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "It is not clear whether 'the universal animal is either nothing or later' is his own assertion or only what follows on the second alternative.",
+  "other": "The remark about the universal animal may be a flat statement of his own, not part of the second alternative."
+ },
+ {
+  "from": "402b9",
+  "to": "402b16",
+  "starts": "ἔτι δέ, εἰ",
+  "does": "raises a question",
+  "also": [],
+  "question": "In what order should the soul, its parts, their functions and their objects be examined?",
+  "claim": "If there are not many souls but parts, should one inquire first into the whole soul or the parts? It is hard too to settle which parts differ from one another by nature, and whether to begin with the parts or their functions. If with the functions, one might be puzzled whether their objects should come before them.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "402b9",
+    "gr": "πότερον δεῖ ζητεῖν πρότερον τὴν ὅλην ψυχὴν ἢ τὰ μόρια"
+   },
+   {
+    "line": "402b11",
+    "gr": "πότερον τὰ μόρια χρὴ ζητεῖν πρότερον ἢ τὰ ἔργα"
+   },
+   {
+    "line": "402b15",
+    "gr": "εἰ τὰ ἀντικείμενα πρότερον τούτων ζητητέον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "order of inquiry",
+    "term": "πρότερον",
+    "group": 1,
+    "line": "402b10",
+    "gr": "ζητεῖν πρότερον τὴν ὅλην ψυχὴν"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "402b9",
+    "gr": "μὴ πολλαὶ ψυχαὶ ἀλλὰ μόρια"
+   },
+   {
+    "c": "function",
+    "term": "ἔργον",
+    "group": 1,
+    "line": "402b12",
+    "gr": "τὰ ἔργα αὐτῶν"
+   },
+   {
+    "c": "object of perception",
+    "term": "αἰσθητόν",
+    "group": 2,
+    "line": "402b16",
+    "gr": "τὸ αἰσθητὸν τοῦ αἰσθητικοῦ"
+   },
+   {
+    "c": "object of thought",
+    "term": "νοητόν",
+    "group": 2,
+    "line": "402b16",
+    "gr": "τὸ νοητὸν τοῦ νοῦ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "In the examples the objects are set against the faculty of perceiving and the mind, though the question is put about the functions."
+ },
+ {
+  "from": "402b16",
+  "to": "403a2",
+  "starts": "ἔοικε δ’ οὐ",
+  "does": "argues",
+  "also": [],
+  "question": "How do knowing what a thing is and knowing its attributes help one another?",
+  "claim": "Knowing what a thing is seems useful for seeing the causes of its attributes, but the attributes also contribute a great part to knowing what it is. Definitions that do not let us know the attributes, or even guess at them easily, are all said dialectically and emptily.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "402b21",
+    "gr": "ἀλλὰ καὶ ἀνάπαλιν τὰ συμβεβηκότα συμβάλλεται"
+   },
+   {
+    "line": "402b22",
+    "gr": "μέγα μέρος πρὸς τὸ εἰδέναι τὸ τί ἐστιν"
+   },
+   {
+    "line": "403a2",
+    "gr": "δῆλον ὅτι διαλεκτικῶς εἴρηνται καὶ κενῶς ἅπαντες"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "When we can give an account, as things appear, of all or most of the attributes, we shall speak best about the substance too.",
+    "line": "402b22",
+    "gr": "ἐπειδὰν γὰρ ἔχωμεν ἀποδιδόναι κατὰ τὴν φαντασίαν"
+   },
+   {
+    "why": "What a thing is is the principle of every demonstration.",
+    "line": "402b25",
+    "gr": "πάσης γὰρ ἀποδείξεως ἀρχὴ τὸ τί ἐστιν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "what a thing is",
+    "term": "τί ἐστι",
+    "group": 1,
+    "line": "402b17",
+    "gr": "τὸ τί ἐστι γνῶναι"
+   },
+   {
+    "c": "attribute",
+    "term": "συμβεβηκός",
+    "group": 1,
+    "line": "402b21",
+    "gr": "τὰ συμβεβηκότα συμβάλλεται"
+   },
+   {
+    "c": "definition",
+    "term": "ὁρισμός",
+    "group": 1,
+    "line": "402b26",
+    "gr": "καθ’ ὅσους τῶν ὁρισμῶν"
+   },
+   {
+    "c": "demonstration",
+    "term": "ἀπόδειξις",
+    "group": 4,
+    "line": "402b25",
+    "gr": "πάσης γὰρ ἀποδείξεως ἀρχὴ"
+   },
+   {
+    "c": "dialectic",
+    "term": "διαλεκτικῶς",
+    "group": 3,
+    "line": "403a2",
+    "gr": "διαλεκτικῶς εἴρηνται"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "It opens with ἔοικε, but reasons are given as his own and a firm conclusion is drawn. κατὰ τὴν φαντασίαν is open: as they appear, or as we imagine them.",
+  "other": ""
+ },
+ {
+  "from": "403a3",
+  "to": "403a10",
+  "starts": "ἀπορίαν δ’ ἔχει",
+  "does": "raises a question",
+  "also": [],
+  "question": "Are all the affections of the soul shared with what has it, or is any proper to the soul itself?",
+  "claim": "There is a puzzle whether all the affections of the soul are shared with what has it, or one is proper to the soul itself. In most cases it appears not to be affected or to act without the body, as in anger, confidence, desire and perceiving in general. Thinking looks most like something proper; but if thinking too is a kind of imagination, or not without imagination, it could not be without body either.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "403a3",
+    "gr": "πότερόν ἐστι πάντα κοινὰ καὶ τοῦ ἔχοντος"
+   },
+   {
+    "line": "403a5",
+    "gr": "φαίνεται δὲ τῶν μὲν πλείστων οὐθὲν ἄνευ τοῦ σώματος"
+   },
+   {
+    "line": "403a8",
+    "gr": "μάλιστα δ’ ἔοικεν ἰδίῳ τὸ νοεῖν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The point must be grasped, though it is not easy.",
+    "line": "403a5",
+    "gr": "τοῦτο γὰρ λαβεῖν μὲν ἀναγκαῖον"
+   },
+   {
+    "why": "If thinking is imagination or not without it, it too needs body.",
+    "line": "403a8",
+    "gr": "εἰ δ’ ἐστὶ καὶ τοῦτο φαντασία τις"
+   }
+  ],
+  "follows": "Whether thinking does need imagination is not decided here.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 1,
+    "line": "403a3",
+    "gr": "τὰ πάθη τῆς ψυχῆς"
+   },
+   {
+    "c": "proper to the soul",
+    "term": "ἴδιος",
+    "group": 1,
+    "line": "403a4",
+    "gr": "τῆς ψυχῆς ἴδιον αὐτῆς"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "403a6",
+    "gr": "ἄνευ τοῦ σώματος πάσχειν"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "403a8",
+    "gr": "μάλιστα δ’ ἔοικεν ἰδίῳ τὸ νοεῖν"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 2,
+    "line": "403a9",
+    "gr": "μὴ ἄνευ φαντασίας"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "403a10",
+  "to": "403a16",
+  "starts": "εἰ μὲν οὖν",
+  "does": "argues",
+  "also": [],
+  "question": "Can the soul be separate from the body?",
+  "claim": "If one of the soul's functions or affections is proper to it, it could be separated. If none is, it would not be separable, but would be like the straight, which touches a sphere at a point but will not do so when separated, since it is always with some body.",
+  "voice": "supposed",
+  "rests_on": [
+   {
+    "line": "403a10",
+    "gr": "εἰ μὲν οὖν ἔστι τι τῶν τῆς ψυχῆς ἔργων"
+   },
+   {
+    "line": "403a11",
+    "gr": "ἐνδέχοιτ’ ἂν αὐτὴν χωρίζεσθαι"
+   },
+   {
+    "line": "403a12",
+    "gr": "οὐκ ἂν εἴη χωριστή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The straight is inseparable because it is always with some body.",
+    "line": "403a15",
+    "gr": "ἀχώριστον γάρ, εἴπερ ἀεὶ μετὰ σώματός τινος ἐστιν"
+   }
+  ],
+  "follows": "Neither condition is said to hold here.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 1,
+    "line": "403a11",
+    "gr": "ἐνδέχοιτ’ ἂν αὐτὴν χωρίζεσθαι"
+   },
+   {
+    "c": "proper to the soul",
+    "term": "ἴδιος",
+    "group": 1,
+    "line": "403a12",
+    "gr": "ἴδιον αὐτῆς"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "403a15",
+    "gr": "ἀεὶ μετὰ σώματός τινος"
+   },
+   {
+    "c": "mathematical object",
+    "term": "εὐθύ",
+    "group": 2,
+    "line": "403a13",
+    "gr": "εὐθεῖ, ᾗ εὐθύ, πολλὰ συμβαίνει"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "403a16",
+  "to": "403a24",
+  "starts": "ἔοικε δὲ καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Are the affections of the soul all with body?",
+  "claim": "All the affections of the soul seem to be with body. He says 'all', and the ones he names are all emotions: temper, gentleness, fear, pity, confidence, joy, loving and hating.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "403a16",
+    "gr": "ἔοικε δὲ καὶ τὰ τῆς ψυχῆς πάθη πάντα εἶναι μετὰ σώματος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The body is affected in some way along with them.",
+    "line": "403a18",
+    "gr": "ἅμα γὰρ τούτοις πάσχει τι τὸ σῶμα"
+   },
+   {
+    "why": "Sometimes strong and plain happenings cause no anger or fear, while slight ones move us when the body is already worked up.",
+    "line": "403a21",
+    "gr": "ἐνίοτε δ’ ὑπὸ μικρῶν καὶ ἀμαυρῶν κινεῖσθαι, ὅταν ὀργᾷ"
+   },
+   {
+    "why": "People come to feel what a frightened person feels when nothing frightening happens.",
+    "line": "403a23",
+    "gr": "μηθενὸς γὰρ φοβεροῦ συμβαίνοντος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 1,
+    "line": "403a16",
+    "gr": "τὰ τῆς ψυχῆς πάθη πάντα"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "403a16",
+    "gr": "μετὰ σώματος"
+   },
+   {
+    "c": "emotion",
+    "term": "θυμός",
+    "group": 1,
+    "line": "403a17",
+    "gr": "θυμός, πραότης, φόβος, ἔλεος, θάρσος"
+   },
+   {
+    "c": "temper",
+    "term": "θυμός",
+    "group": 2,
+    "line": "403a17",
+    "gr": "θυμός"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "'All' may mean every affection or only those of the kind listed; the text does not say, and thinking was left unsettled just before. ἔοικε softens it, though he gives reasons and builds on it.",
+  "other": "It may be a claim about the emotions only."
+ },
+ {
+  "from": "403a24",
+  "to": "403a28",
+  "starts": "εἰ δ’ οὕτως",
+  "does": "argues",
+  "also": [],
+  "question": "How should the affections of the soul be defined, and whose study is the soul?",
+  "claim": "If that is so, the affections are accounts in matter, and their definitions should be of that sort: being angry is a movement of such a body, or part or power of it, by this and for the sake of that. So to study the soul, either all of it or soul of this sort, belongs to the natural scientist.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "403a25",
+    "gr": "δῆλον ὅτι τὰ πάθη λόγοι ἔνυλοί εἰσιν"
+   },
+   {
+    "line": "403a27",
+    "gr": "διὰ ταῦτα ἤδη φυσικοῦ τὸ θεωρῆσαι περὶ ψυχῆς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The affections have just been argued to be with body.",
+    "line": "403a24",
+    "gr": "εἰ δ’ οὕτως ἔχει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 1,
+    "line": "403a25",
+    "gr": "τὰ πάθη λόγοι ἔνυλοί εἰσιν"
+   },
+   {
+    "c": "definition",
+    "term": "ὅρος",
+    "group": 1,
+    "line": "403a25",
+    "gr": "οἱ ὅροι τοιοῦτοι"
+   },
+   {
+    "c": "natural science",
+    "term": "φυσικός",
+    "group": 1,
+    "line": "403a28",
+    "gr": "φυσικοῦ τὸ θεωρῆσαι περὶ ψυχῆς"
+   },
+   {
+    "c": "matter",
+    "term": "ἔνυλος",
+    "group": 2,
+    "line": "403a25",
+    "gr": "λόγοι ἔνυλοί εἰσιν"
+   },
+   {
+    "c": "emotion",
+    "term": "ὀργίζεσθαι",
+    "group": 2,
+    "line": "403a26",
+    "gr": "τὸ ὀργίζεσθαι κίνησίς τις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Either all of it or soul of this sort' leaves open whether some soul falls outside natural science."
+ },
+ {
+  "from": "403a29",
+  "to": "403b6",
+  "starts": "διαφερόντως δ’ ἂν",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "How do the natural scientist and the dialectician differ in defining an affection such as anger?",
+  "claim": "They would define each affection differently: the dialectician calls anger a desire to return pain or the like, the natural scientist a boiling of the blood and hot stuff around the heart. One gives the matter, the other the form and account, which must be in matter of such a kind if it is to be. So with a house: one gives its account as a shelter, one says stones, bricks and timber, and another the form in these for the sake of those ends.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "403a29",
+    "gr": "διαφερόντως δ’ ἂν ὁρίσαιντο ὁ φυσικὸς"
+   },
+   {
+    "line": "403b1",
+    "gr": "τούτων δὲ ὁ μὲν τὴν ὕλην ἀποδίδωσιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The account is of the thing, but it must be in matter of a certain kind if it is to be.",
+    "line": "403b3",
+    "gr": "ἀνάγκη δ’ εἶναι τοῦτον ἐν ὕλῃ τοιᾳδί"
+   }
+  ],
+  "follows": "That each gives only half is implied; the next lines take it up.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition",
+    "term": "ὁρίζεσθαι",
+    "group": 1,
+    "line": "403a29",
+    "gr": "ὁρίσαιντο ὁ φυσικὸς"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 1,
+    "line": "403b1",
+    "gr": "τὴν ὕλην ἀποδίδωσιν"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 1,
+    "line": "403b1",
+    "gr": "ὁ δὲ τὸ εἶδος καὶ τὸν λόγον"
+   },
+   {
+    "c": "dialectic",
+    "term": "διαλεκτικός",
+    "group": 1,
+    "line": "403a29",
+    "gr": "ὁ διαλεκτικὸς"
+   },
+   {
+    "c": "emotion",
+    "term": "ὀργή",
+    "group": 2,
+    "line": "403a30",
+    "gr": "ὀργὴ τί ἐστιν"
+   }
+  ],
+  "views": [
+   {
+    "who": "the dialectician",
+    "said": "Anger is a desire to return pain for pain, or something like that.",
+    "line": "403a30",
+    "gr": "ὄρεξιν ἀντιλυπήσεως ἤ τι τοιοῦτον",
+    "taken": "accepted in part"
+   },
+   {
+    "who": "the natural scientist (as first set up)",
+    "said": "Anger is a boiling of the blood and hot stuff around the heart.",
+    "line": "403a31",
+    "gr": "ζέσιν τοῦ περὶ καρδίαν αἵματος",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The line on the third definition is short and its wording partly restored (οὗ), so its exact sense is less sure than the main contrast.",
+  "other": ""
+ },
+ {
+  "from": "403b7",
+  "to": "403b9",
+  "starts": "τίς οὖν ὁ",
+  "does": "answers",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Which of these definers is the natural scientist?",
+  "claim": "Is the natural scientist the one concerned with the matter and ignorant of the account, or the one concerned with the account only? Or is it rather the one who defines from both?",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "403b8",
+    "gr": "ἢ μᾶλλον ὁ ἐξ ἀμφοῖν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "natural science",
+    "term": "φυσικός",
+    "group": 1,
+    "line": "403b7",
+    "gr": "τίς οὖν ὁ φυσικὸς τούτων"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "403b7",
+    "gr": "ὁ περὶ τὴν ὕλην"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 2,
+    "line": "403b8",
+    "gr": "ὁ περὶ τὸν λόγον μόνον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The answer is itself put as a question, so the voice could be 'asks'; I take it as his own because he goes on from it.",
+  "other": ""
+ },
+ {
+  "from": "403b9",
+  "to": "403b16",
+  "starts": "ἐκείνων δὲ δὴ",
+  "does": "answers",
+  "also": [
+   "raises a question",
+   "draws a distinction"
+  ],
+  "question": "Who are the others, and how is the study of attributes divided among inquirers?",
+  "claim": "Who then is each of the other two? Perhaps no single person deals with the inseparable affections of matter as such. The natural scientist deals with all the actions and affections of such a body and such matter; what is not of this sort is another's: some a craftsman's, such as a carpenter or doctor; the inseparable, taken not as affections of such a body but by abstraction, the mathematician's; the separate as separate, the first philosopher's.",
+  "voice": "tentative",
+  "rests_on": [
+   {
+    "line": "403b11",
+    "gr": "ὁ φυσικὸς περὶ ἅπανθ’ ὅσα τοῦ τοιουδὶ σώματος"
+   },
+   {
+    "line": "403b12",
+    "gr": "ὅσα δὲ μὴ τοιαῦτα, ἄλλος"
+   },
+   {
+    "line": "403b15",
+    "gr": "ἐξ ἀφαιρέσεως, ὁ μαθηματικός"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "natural science",
+    "term": "φυσικός",
+    "group": 1,
+    "line": "403b11",
+    "gr": "ὁ φυσικὸς περὶ ἅπανθ’"
+   },
+   {
+    "c": "abstraction",
+    "term": "ἀφαίρεσις",
+    "group": 1,
+    "line": "403b15",
+    "gr": "ἐξ ἀφαιρέσεως"
+   },
+   {
+    "c": "mathematical object",
+    "term": "μαθηματικός",
+    "group": 2,
+    "line": "403b15",
+    "gr": "ὁ μαθηματικός"
+   },
+   {
+    "c": "first philosophy",
+    "term": "πρῶτος φιλόσοφος",
+    "group": 1,
+    "line": "403b16",
+    "gr": "ὁ πρῶτος φιλόσοφος"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστός",
+    "group": 2,
+    "line": "403b10",
+    "gr": "τὰ μὴ χωριστὰ μηδ’ ᾗ χωριστά"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The whole division stands inside a question ('or is there no one...?'), and it is not clear where the question stops and assertion begins.",
+  "other": "The division from 'but the natural scientist' on may be read as plain assertion, so his own."
+ },
+ {
+  "from": "403b16",
+  "to": "403b19",
+  "starts": "ἀλλ’ ἐπανιτέον ὅθεν",
+  "does": "sums up",
+  "also": [],
+  "question": "In what way are the affections of the soul inseparable from matter?",
+  "claim": "Returning to the point: we were saying that the affections of the soul are inseparable from the natural matter of animals, at least so far as they are such as temper and fear, and not in the way a line and a plane are.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "403b17",
+    "gr": "τὰ πάθη τῆς ψυχῆς οὕτως ἀχώριστα τῆς φυσικῆς ὕλης"
+   },
+   {
+    "line": "403b19",
+    "gr": "καὶ οὐχ ὥσπερ γραμμὴ καὶ ἐπίπεδον"
+   }
+  ],
+  "reasons": [],
+  "follows": "A line and a plane can be separated in thought, by abstraction, and the affections cannot.",
+  "points": [
+   {
+    "to": "back",
+    "where": "403a16-403a25",
+    "line": "403b17",
+    "gr": "ἐλέγομεν δὴ ὅτι"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "affection of the soul",
+    "term": "πάθος",
+    "group": 1,
+    "line": "403b17",
+    "gr": "τὰ πάθη τῆς ψυχῆς"
+   },
+   {
+    "c": "separability",
+    "term": "ἀχώριστος",
+    "group": 1,
+    "line": "403b17",
+    "gr": "ἀχώριστα τῆς φυσικῆς ὕλης"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 1,
+    "line": "403b17",
+    "gr": "τῆς φυσικῆς ὕλης τῶν ζῴων"
+   },
+   {
+    "c": "mathematical object",
+    "term": "γραμμή",
+    "group": 2,
+    "line": "403b19",
+    "gr": "γραμμὴ καὶ ἐπίπεδον"
+   },
+   {
+    "c": "emotion",
+    "term": "θυμός",
+    "group": 2,
+    "line": "403b18",
+    "gr": "θυμὸς καὶ φόβος"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "ᾗ γε may limit the claim to affections like temper and fear, or give the respect in which all of them are inseparable.",
+  "other": ""
+ }
+]

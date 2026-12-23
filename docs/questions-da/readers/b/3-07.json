@@ -1,0 +1,641 @@
+[
+ {
+  "from": "431a1",
+  "to": "431a4",
+  "starts": "Τὸ δ’ αὐτό ἐστιν",
+  "does": "argues",
+  "also": [
+   "states"
+  ],
+  "question": "How is knowledge related to the thing known, and which comes first, potential or actual knowledge?",
+  "claim": "Knowledge in actuality is the same as its thing. Potential knowledge is earlier in time in the one individual, but taken as a whole it is not earlier even in time.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431a1",
+    "gr": "Τὸ δ’ αὐτό ἐστιν ἡ κατ’ ἐνέργειαν ἐπιστήμη τῷ πράγματι"
+   },
+   {
+    "line": "431a2",
+    "gr": "ἡ δὲ κατὰ δύναμιν χρόνῳ προτέρα ἐν τῷ ἑνί"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "All that comes to be comes from something that is in actuality.",
+    "line": "431a3",
+    "gr": "ἔστι γὰρ ἐξ ἐντελεχείᾳ ὄντος πάντα τὰ γιγνόμενα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 1,
+    "line": "431a1",
+    "gr": "ἡ κατ’ ἐνέργειαν ἐπιστήμη"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 1,
+    "line": "431a1",
+    "gr": "κατ’ ἐνέργειαν"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "431a2",
+    "gr": "ἡ δὲ κατὰ δύναμιν"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 2,
+    "line": "431a2",
+    "gr": "χρόνῳ προτέρα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The reason is given only for the order in time; the sameness of knowledge and thing is stated without one. \"In the one\" (ἐν τῷ ἑνί) may mean the single person; the text adds no noun."
+ },
+ {
+  "from": "431a4",
+  "to": "431a7",
+  "starts": "φαίνεται δὲ τὸ μὲν",
+  "does": "argues",
+  "also": [],
+  "question": "Is being brought to perceive a change of the ordinary kind?",
+  "claim": "The object of perception plainly makes the perceiving power be in actuality, from being potentially. That power is not acted on or altered, so this is another kind of change.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431a5",
+    "gr": "οὐ γὰρ πάσχει οὐδ’ ἀλλοιοῦται"
+   },
+   {
+    "line": "431a6",
+    "gr": "διὸ ἄλλο εἶδος τοῦτο κινήσεως"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Change is the actuality of what is incomplete; actuality without qualification, that of what has been completed, is different.",
+    "line": "431a6",
+    "gr": "ἡ γὰρ κίνησις τοῦ ἀτελοῦς ἐνέργεια"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "perception",
+    "term": "αἰσθητικόν",
+    "group": 1,
+    "line": "431a4",
+    "gr": "ἐκ δυνάμει ὄντος τοῦ αἰσθητικοῦ"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 1,
+    "line": "431a6",
+    "gr": "ἡ γὰρ κίνησις τοῦ ἀτελοῦς ἐνέργεια"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "πάσχειν",
+    "group": 1,
+    "line": "431a5",
+    "gr": "οὐ γὰρ πάσχει"
+   },
+   {
+    "c": "alteration",
+    "term": "ἀλλοίωσις",
+    "group": 1,
+    "line": "431a5",
+    "gr": "οὐδ’ ἀλλοιοῦται"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 2,
+    "line": "431a7",
+    "gr": "ἡ δ’ ἁπλῶς ἐνέργεια ἑτέρα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"Another kind of change\" may mean a special kind of change, or something other than change."
+ },
+ {
+  "from": "431a8",
+  "to": "431a14",
+  "starts": "τὸ μὲν οὖν αἰσθάνεσθαι",
+  "does": "states",
+  "also": [],
+  "question": "How does perceiving lead to pursuit and avoidance?",
+  "claim": "Perceiving is like merely saying and thinking. When the object is pleasant or painful the soul, as if affirming or denying, pursues or avoids. To feel pleasure or pain is to be active with the perceiving mean toward the good or bad as such. The avoidance and the desire, in actuality, are the same, and the powers of desiring and avoiding differ from each other and from the perceiving power only in what it is to be each.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431a9",
+    "gr": "οἷον καταφᾶσα ἢ ἀποφᾶσα διώκει ἢ φεύγει"
+   },
+   {
+    "line": "431a10",
+    "gr": "τὸ ἥδεσθαι καὶ λυπεῖσθαι τὸ ἐνεργεῖν τῇ αἰσθητικῇ μεσότητι"
+   },
+   {
+    "line": "431a14",
+    "gr": "ἀλλὰ τὸ εἶναι ἄλλο"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "pleasure and pain",
+    "term": "ἡδύ, λυπηρόν",
+    "group": 1,
+    "line": "431a10",
+    "gr": "τὸ ἥδεσθαι καὶ λυπεῖσθαι"
+   },
+   {
+    "c": "pursuit and avoidance",
+    "term": "διώκειν, φεύγειν",
+    "group": 1,
+    "line": "431a9",
+    "gr": "διώκει ἢ φεύγει"
+   },
+   {
+    "c": "desire",
+    "term": "ὄρεξις",
+    "group": 1,
+    "line": "431a12",
+    "gr": "ἡ φυγὴ δὲ καὶ ἡ ὄρεξις ταὐτό"
+   },
+   {
+    "c": "mean (sense as a)",
+    "term": "μεσότης",
+    "group": 2,
+    "line": "431a11",
+    "gr": "τῇ αἰσθητικῇ μεσότητι"
+   },
+   {
+    "c": "perception",
+    "term": "αἰσθάνεσθαι",
+    "group": 1,
+    "line": "431a8",
+    "gr": "τὸ μὲν οὖν αἰσθάνεσθαι"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "\"The same\" (431a12) is not completed: the same as each other, or the same as feeling pleasure and pain. The next lines speak of both each other and the perceiving power.",
+  "other": ""
+ },
+ {
+  "from": "431a14",
+  "to": "431a17",
+  "starts": "τῇ δὲ διανοητικῇ ψυχῇ",
+  "does": "argues",
+  "also": [],
+  "question": "What part do images play in thinking and in thinking's pursuit and avoidance?",
+  "claim": "For the thinking soul images are there like things perceived, and when it says or denies that something is good or bad it avoids or pursues. That is why the soul never thinks without an image.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431a15",
+    "gr": "τὰ φαντάσματα οἷον αἰσθήματα ὑπάρχει"
+   },
+   {
+    "line": "431a16",
+    "gr": "διὸ οὐδέποτε νοεῖ ἄνευ φαντάσματος ἡ ψυχή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Images serve the thinking soul as things perceived do.",
+    "line": "431a15",
+    "gr": "τὰ φαντάσματα οἷον αἰσθήματα ὑπάρχει"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "imagination",
+    "term": "φάντασμα",
+    "group": 1,
+    "line": "431a15",
+    "gr": "τὰ φαντάσματα οἷον αἰσθήματα"
+   },
+   {
+    "c": "thinking",
+    "term": "νοεῖν",
+    "group": 1,
+    "line": "431a16",
+    "gr": "οὐδέποτε νοεῖ ἄνευ φαντάσματος"
+   },
+   {
+    "c": "pursuit and avoidance",
+    "term": "φεύγειν, διώκειν",
+    "group": 2,
+    "line": "431a16",
+    "gr": "φεύγει ἢ διώκει"
+   },
+   {
+    "c": "good",
+    "term": "ἀγαθόν",
+    "group": 2,
+    "line": "431a15",
+    "gr": "ὅταν δὲ ἀγαθὸν ἢ κακὸν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "\"Never\" is said without limit, though the lines around it speak of thinking about good and bad.",
+  "other": ""
+ },
+ {
+  "from": "431a17",
+  "to": "431a20",
+  "starts": "ὥσπερ δὲ ὁ ἀὴρ",
+  "does": "states",
+  "also": [],
+  "question": "How do the several senses come together in one last thing?",
+  "claim": "As the air made the pupil such, and the pupil something else, and hearing likewise, so what comes last is one thing and one mean, though what it is to be it is several.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431a19",
+    "gr": "τὸ δὲ ἔσχατον ἕν, καὶ μία <ἡ> μεσότης"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "common sense",
+    "term": "τὸ ἔσχατον",
+    "group": 1,
+    "line": "431a19",
+    "gr": "τὸ δὲ ἔσχατον ἕν"
+   },
+   {
+    "c": "mean (sense as a)",
+    "term": "μεσότης",
+    "group": 1,
+    "line": "431a19",
+    "gr": "μία <ἡ> μεσότης"
+   },
+   {
+    "c": "medium",
+    "term": "ἀήρ",
+    "group": 2,
+    "line": "431a17",
+    "gr": "ὁ ἀὴρ τὴν κόρην"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 1,
+    "line": "431a19",
+    "gr": "τὸ δὲ ἔσχατον ἕν"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The sentence breaks off: the edition marks a gap after \"several\" (431a20), so what the likeness was meant to show is lost. \"The last\" is not named as a sense.",
+  "other": "The likeness may have been meant for how images act on the thinking soul, spoken of just before."
+ },
+ {
+  "from": "431a20",
+  "to": "431b1",
+  "starts": "τίνι δ’ ἐπικρίνει τί",
+  "does": "answers",
+  "also": [
+   "raises a question"
+  ],
+  "question": "By what does the soul judge how sweet differs from hot?",
+  "claim": "By something that is one in the way a boundary is. These too, being one by analogy and in number, are related each to each as those things are to one another. It makes no difference whether one asks how it judges things not of one kind or contraries such as white and black: if the pair belong to one thing, they are one and the same, though what it is to be each is not the same, and the same account holds for sweet and white.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431a21",
+    "gr": "ἔστι γὰρ ἕν τι, οὕτω δὲ ὡς ὁ ὅρος"
+   },
+   {
+    "line": "431a28",
+    "gr": "τὸ αὐτὸ μὲν καὶ ἕν, τὸ δ’ εἶναι οὐ τὸ αὐτό"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The difficulty about things not of one kind is no different from that about contraries, and by exchanging the terms of the proportion the same holds.",
+    "line": "431a24",
+    "gr": "τί γὰρ διαφέρει τὸ ἀπορεῖν πῶς τὰ μὴ ὁμογενῆ κρίνει"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "426b12-427a14",
+    "line": "431a21",
+    "gr": "εἴρηται μὲν καὶ πρότερον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "discrimination",
+    "term": "ἐπικρίνειν",
+    "group": 1,
+    "line": "431a20",
+    "gr": "τίνι δ’ ἐπικρίνει τί διαφέρει γλυκὺ καὶ θερμόν"
+   },
+   {
+    "c": "common sense",
+    "term": "ἕν τι",
+    "group": 1,
+    "line": "431a21",
+    "gr": "ἔστι γὰρ ἕν τι"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 1,
+    "line": "431a22",
+    "gr": "ἓν τῷ ἀνάλογον καὶ τῷ ἀριθμῷ ὄντα"
+   },
+   {
+    "c": "contrary",
+    "term": "ἐναντίον",
+    "group": 2,
+    "line": "431a25",
+    "gr": "ἢ τὰ ἐναντία"
+   },
+   {
+    "c": "analogy",
+    "term": "ἀνάλογον",
+    "group": 2,
+    "line": "431a22",
+    "gr": "ἓν τῷ ἀνάλογον"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "It is not said what \"these\" are that are one by analogy and number, nor what the letters C and D stand for. The text is patched with additions and brackets. That the judging thing is one like a boundary is clear; the steps of the proportion are not.",
+  "other": "The letters C and D may be the perceivings of white and black, or something else in the soul that answers to them."
+ },
+ {
+  "from": "431b2",
+  "to": "431b10",
+  "starts": "τὰ μὲν οὖν εἴδη",
+  "does": "states",
+  "also": [
+   "argues"
+  ],
+  "question": "How does the thinking power come to pursue or avoid, with and without perceiving?",
+  "claim": "The thinking power thinks the forms in the images. As what is to be pursued or avoided is marked out for it in those, so it is moved also apart from perception, when it is occupied with images. Perceiving that the beacon is fire, and seeing it move, it knows that it is the enemy's; but sometimes it calculates and deliberates about what is to come in view of what is present, by the images or thoughts in the soul as if seeing, and when it says that there is the pleasant or painful, here it avoids or pursues, and so in action generally.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431b2",
+    "gr": "τὰ μὲν οὖν εἴδη τὸ νοητικὸν ἐν τοῖς φαντάσμασι νοεῖ"
+   },
+   {
+    "line": "431b4",
+    "gr": "καὶ ἐκτὸς τῆς αἰσθήσεως, ὅταν ἐπὶ τῶν φαντασμάτων ᾖ, κινεῖται"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "thinking",
+    "term": "νοητικόν",
+    "group": 1,
+    "line": "431b2",
+    "gr": "τὸ νοητικὸν ἐν τοῖς φαντάσμασι νοεῖ"
+   },
+   {
+    "c": "imagination",
+    "term": "φάντασμα",
+    "group": 1,
+    "line": "431b2",
+    "gr": "ἐν τοῖς φαντάσμασι"
+   },
+   {
+    "c": "pursuit and avoidance",
+    "term": "διωκτόν, φευκτόν",
+    "group": 1,
+    "line": "431b3",
+    "gr": "τὸ διωκτὸν καὶ φευκτόν"
+   },
+   {
+    "c": "choice and deliberation",
+    "term": "βουλεύεσθαι",
+    "group": 1,
+    "line": "431b7",
+    "gr": "λογίζεται καὶ βουλεύεται"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 2,
+    "line": "431b2",
+    "gr": "τὰ μὲν οὖν εἴδη"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "\"In those\" (431b3) may point to the images or to things perceived. \"By the common\" in the beacon example (431b5) has no noun: Smith supplies the general faculty of sense.",
+  "other": "The forms could be what is thought in the images, or the images could be where the forms are thought; the words allow either stress."
+ },
+ {
+  "from": "431b10",
+  "to": "431b12",
+  "starts": "καὶ τὸ ἄνευ δὲ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "How do the true and false, apart from action, stand to the good and bad?",
+  "claim": "What is without action, the true and the false, is in the same kind as the good and the bad, but differs in being so without qualification, while the other is so for someone.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431b11",
+    "gr": "ἐν τῷ αὐτῷ γένει ἐστὶ τῷ ἀγαθῷ καὶ τῷ κακῷ"
+   },
+   {
+    "line": "431b12",
+    "gr": "ἀλλὰ τῷ γε ἁπλῶς διαφέρει καὶ τινί"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "truth and falsity",
+    "term": "ἀληθές, ψεῦδος",
+    "group": 1,
+    "line": "431b10",
+    "gr": "τὸ ἀληθὲς καὶ τὸ ψεῦδος"
+   },
+   {
+    "c": "good",
+    "term": "ἀγαθόν",
+    "group": 1,
+    "line": "431b11",
+    "gr": "τῷ ἀγαθῷ καὶ τῷ κακῷ"
+   },
+   {
+    "c": "practical thought",
+    "term": "πρᾶξις",
+    "group": 2,
+    "line": "431b10",
+    "gr": "τὸ ἄνευ δὲ πράξεως"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The Greek says only \"it differs by the without-qualification and the for-someone\"; it does not say outright which belongs to which.",
+  "other": "\"For someone\" (τινί) could also be \"for some particular thing\"."
+ },
+ {
+  "from": "431b12",
+  "to": "431b17",
+  "starts": "τὰ δὲ ἐν ἀφαιρέσει",
+  "does": "argues",
+  "also": [],
+  "question": "How does the mind think the things spoken of in abstraction, the objects of mathematics?",
+  "claim": "It thinks them as one would think the snub not as snub but, separately, as hollow, without the flesh in which the hollow is. So it thinks mathematical things, which are not separate, as separate, when it thinks them.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "431b15",
+    "gr": "οὕτω τὰ μαθηματικά, οὐ κεχωρισμένα <ὄντα>, ὡς κεχωρισμένα νοεῖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The hollow can be thought without the flesh it is in.",
+    "line": "431b14",
+    "gr": "ἄνευ τῆς σαρκὸς ἂν ἐνόει ἐν ᾗ τὸ κοῖλον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "abstraction",
+    "term": "ἀφαίρεσις",
+    "group": 1,
+    "line": "431b12",
+    "gr": "τὰ δὲ ἐν ἀφαιρέσει λεγόμενα"
+   },
+   {
+    "c": "mathematical object",
+    "term": "μαθηματικά",
+    "group": 1,
+    "line": "431b15",
+    "gr": "οὕτω τὰ μαθηματικά"
+   },
+   {
+    "c": "separability",
+    "term": "κεχωρισμένος",
+    "group": 1,
+    "line": "431b16",
+    "gr": "ὡς κεχωρισμένα νοεῖ"
+   },
+   {
+    "c": "matter",
+    "term": "σάρξ",
+    "group": 2,
+    "line": "431b14",
+    "gr": "ἄνευ τῆς σαρκὸς ἂν ἐνόει"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "Several words are the editor's additions or bracketed. The reason is a likeness, not a proof.",
+  "other": ""
+ },
+ {
+  "from": "431b17",
+  "to": "431b19",
+  "starts": "ὅλως δὲ ὁ νοῦς",
+  "does": "raises a question",
+  "also": [
+   "states"
+  ],
+  "question": "Can the mind think anything separate while it is not itself separate from magnitude?",
+  "claim": "He says that in general the mind, in actuality, is its things. He then asks whether it can think any of the separate things while it is not itself separate from magnitude, or not, and says this must be examined later.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "431b17",
+    "gr": "ἆρα δ’ ἐνδέχεται τῶν κεχωρισμένων τι νοεῖν"
+   },
+   {
+    "line": "431b19",
+    "gr": "σκεπτέον ὕστερον"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "",
+    "line": "431b19",
+    "gr": "σκεπτέον ὕστερον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "431b17",
+    "gr": "ὁ νοῦς ἐστιν, ὁ κατ’ ἐνέργειαν, τὰ πράγματα"
+   },
+   {
+    "c": "separability",
+    "term": "κεχωρισμένος",
+    "group": 1,
+    "line": "431b18",
+    "gr": "ὄντα αὐτὸν μὴ κεχωρισμένον μεγέθους"
+   },
+   {
+    "c": "object of thought",
+    "term": "τὰ κεχωρισμένα",
+    "group": 1,
+    "line": "431b18",
+    "gr": "τῶν κεχωρισμένων τι νοεῖν"
+   },
+   {
+    "c": "magnitude",
+    "term": "μέγεθος",
+    "group": 2,
+    "line": "431b18",
+    "gr": "μὴ κεχωρισμένον μεγέθους"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "The first sentence is his own assertion; the voice given is that of the question.",
+  "other": "He says \"not separate from magnitude\" of the mind in a participle, which may state a fact or give a condition (\"if it is not\")."
+ }
+]

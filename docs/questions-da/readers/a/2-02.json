@@ -1,0 +1,1067 @@
+[
+ {
+  "from": "413a11",
+  "to": "413a20",
+  "starts": "Ἐπεὶ δ’ ἐκ",
+  "does": "sets the plan",
+  "also": [
+   "argues"
+  ],
+  "question": "How should an account that defines the soul be given?",
+  "claim": "What is clear and better known by the account comes from what is unclear but more evident, so he will try to go over the soul again in that way. A defining account should not only show the that, as most do, but should contain and bring out the cause. Most accounts now are like conclusions: squaring as 'an equal-sided rectangle equal to an oblong' is one, while squaring as 'finding a mean' states the cause.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413a12",
+    "gr": "πειρατέον πάλιν οὕτω γ’ ἐπελθεῖν περὶ αὐτῆς"
+   },
+   {
+    "line": "413a13",
+    "gr": "οὐ γὰρ μόνον τὸ ὅτι δεῖ τὸν ὁριστικὸν λόγον δηλοῦν"
+   },
+   {
+    "line": "413a15",
+    "gr": "ἀλλὰ καὶ τὴν αἰτίαν ἐνυπάρχειν καὶ ἐμφαίνεσθαι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the clear and better known comes out of what is unclear but more evident",
+    "line": "413a11",
+    "gr": "ἐκ τῶν ἀσαφῶν μὲν φανερωτέρων δὲ γίνεται τὸ σαφὲς"
+   },
+   {
+    "why": "a definition should hold the cause as well as the fact",
+    "line": "413a13",
+    "gr": "οὐ γὰρ μόνον τὸ ὅτι δεῖ"
+   }
+  ],
+  "follows": "The account in the last chapter may be of the kind that only states the fact; he does not say so.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition",
+    "term": "ὁριστικὸς λόγος",
+    "group": 1,
+    "line": "413a14",
+    "gr": "τὸν ὁριστικὸν λόγον δηλοῦν"
+   },
+   {
+    "c": "method",
+    "term": "ἐπελθεῖν",
+    "group": 1,
+    "line": "413a13",
+    "gr": "πάλιν οὕτω γ’ ἐπελθεῖν"
+   },
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 1,
+    "line": "413a15",
+    "gr": "τὴν αἰτίαν ἐνυπάρχειν καὶ ἐμφαίνεσθαι"
+   },
+   {
+    "c": "starting points",
+    "term": "τὰ ἀσαφῆ μὲν φανερώτερα δέ",
+    "group": 2,
+    "line": "413a11",
+    "gr": "ἐκ τῶν ἀσαφῶν μὲν φανερωτέρων δὲ"
+   }
+  ],
+  "views": [
+   {
+    "who": "most definitions",
+    "said": "they state only that something is so, like conclusions",
+    "line": "413a14",
+    "gr": "ὥσπερ οἱ πλεῖστοι τῶν ὅρων λέγουσιν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "413a20",
+  "to": "413a25",
+  "starts": "λέγομεν οὖν, ἀρχὴν",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "By what is a thing with soul marked off from one without?",
+  "claim": "Taking a new start, he says that what has soul is marked off from what has none by living. Living is said in several ways, and we say a thing lives if even one of these is in it: mind, perception, movement and rest in place, and also the movement of feeding, wasting and growth.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413a21",
+    "gr": "διωρίσθαι τὸ ἔμψυχον τοῦ ἀψύχου τῷ ζῆν"
+   },
+   {
+    "line": "413a22",
+    "gr": "πλεοναχῶς δὲ τοῦ ζῆν λεγομένου"
+   },
+   {
+    "line": "413a22",
+    "gr": "κἂν ἕν τι τούτων ἐνυπάρχῃ μόνον, ζῆν αὐτό φαμεν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "life",
+    "term": "ζῆν",
+    "group": 1,
+    "line": "413a22",
+    "gr": "πλεοναχῶς δὲ τοῦ ζῆν λεγομένου"
+   },
+   {
+    "c": "living thing",
+    "term": "ἔμψυχον",
+    "group": 1,
+    "line": "413a21",
+    "gr": "τὸ ἔμψυχον τοῦ ἀψύχου"
+   },
+   {
+    "c": "starting points",
+    "term": "ἀρχή",
+    "group": 3,
+    "line": "413a20",
+    "gr": "ἀρχὴν λαβόντες τῆς σκέψεως"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "413a25",
+  "to": "413a31",
+  "starts": "διὸ καὶ τὰ",
+  "does": "argues",
+  "also": [],
+  "question": "Do plants live?",
+  "claim": "This is why all plants too are thought to live. They plainly have in themselves a power and source by which they grow and waste in opposite directions, not up only but both ways and every way, and they live on as long as they can take in food.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413a25",
+    "gr": "τὰ φυόμενα πάντα δοκεῖ ζῆν"
+   },
+   {
+    "line": "413a26",
+    "gr": "φαίνεται γὰρ ἐν αὑτοῖς ἔχοντα δύναμιν καὶ ἀρχὴν τοιαύτην"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "they have in themselves a source of growing and wasting",
+    "line": "413a26",
+    "gr": "φαίνεται γὰρ ἐν αὑτοῖς ἔχοντα δύναμιν"
+   },
+   {
+    "why": "they grow alike in both directions and every way",
+    "line": "413a28",
+    "gr": "οὐ γὰρ ἄνω μὲν αὔξεται, κάτω δ’ οὔ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "plant",
+    "term": "φυόμενα",
+    "group": 1,
+    "line": "413a25",
+    "gr": "τὰ φυόμενα πάντα δοκεῖ ζῆν"
+   },
+   {
+    "c": "life",
+    "term": "ζῆν",
+    "group": 1,
+    "line": "413a26",
+    "gr": "πάντα δοκεῖ ζῆν"
+   },
+   {
+    "c": "growth",
+    "term": "αὔξησις",
+    "group": 1,
+    "line": "413a27",
+    "gr": "δι’ ἧς αὔξησίν τε καὶ φθίσιν λαμβάνουσι"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 2,
+    "line": "413a27",
+    "gr": "ἀρχὴν τοιαύτην"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "He puts it first as what is thought (δοκεῖ), then gives his own reason for it."
+ },
+ {
+  "from": "413a31",
+  "to": "413b1",
+  "starts": "χωρίζεσθαι δὲ τοῦτο",
+  "does": "argues",
+  "also": [],
+  "question": "Can the power to feed exist apart from the other powers of living things?",
+  "claim": "This power can exist apart from the others, but the others cannot exist apart from it in mortal things. Plants make it plain, since they have no other power of soul.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413a31",
+    "gr": "χωρίζεσθαι δὲ τοῦτο μὲν τῶν ἄλλων δυνατόν"
+   },
+   {
+    "line": "413a31",
+    "gr": "τὰ δ’ ἄλλα τούτου ἀδύνατον ἐν τοῖς θνητοῖς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "plants have no other power of soul",
+    "line": "413a33",
+    "gr": "οὐδεμία γὰρ αὐτοῖς ὑπάρχει δύναμις ἄλλη ψυχῆς"
+   }
+  ],
+  "follows": "The limit to mortal things leaves room for something immortal that has other powers without this one.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "separability",
+    "term": "χωρίζεσθαι",
+    "group": 1,
+    "line": "413a31",
+    "gr": "χωρίζεσθαι δὲ τοῦτο μὲν τῶν ἄλλων"
+   },
+   {
+    "c": "order of the powers of soul",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "413a33",
+    "gr": "οὐδεμία γὰρ αὐτοῖς ὑπάρχει δύναμις ἄλλη"
+   },
+   {
+    "c": "nutrition",
+    "term": "τροφή",
+    "group": 1,
+    "line": "413a31",
+    "gr": "χωρίζεσθαι δὲ τοῦτο μὲν"
+   },
+   {
+    "c": "plant",
+    "term": "φυόμενα",
+    "group": 2,
+    "line": "413a32",
+    "gr": "φανερὸν δ’ ἐπὶ τῶν φυομένων"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "413b1",
+  "to": "413b10",
+  "starts": "τὸ μὲν οὖν",
+  "does": "argues",
+  "also": [
+   "defines"
+  ],
+  "question": "What makes a thing alive, and what makes it an animal?",
+  "claim": "Living belongs to living things because of this source; being an animal is due first of all to perception, for we call things animals that have perception even if they do not move or change place. Of perception, touch is the first to belong to all. As feeding can exist apart from touch and all perception, so can touch apart from the other senses. The cause of each of these two facts will be told later.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413b1",
+    "gr": "τὸ μὲν οὖν ζῆν διὰ τὴν ἀρχὴν ταύτην ὑπάρχει"
+   },
+   {
+    "line": "413b2",
+    "gr": "τὸ δὲ ζῷον διὰ τὴν αἴσθησιν πρώτως"
+   },
+   {
+    "line": "413b4",
+    "gr": "αἰσθήσεως δὲ πρῶτον ὑπάρχει πᾶσιν ἁφή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "we call things animals that perceive though they do not move",
+    "line": "413b2",
+    "gr": "καὶ γὰρ τὰ μὴ κινούμενα μηδ’ ἀλλάττοντα τόπον"
+   },
+   {
+    "why": "all animals plainly have the sense of touch",
+    "line": "413b8",
+    "gr": "τὰ δὲ ζῷα πάντα φαίνεται τὴν ἁπτικὴν αἴσθησιν ἔχοντα"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "434a22-434b24",
+    "line": "413b10",
+    "gr": "ὕστερον ἐροῦμεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 1,
+    "line": "413b2",
+    "gr": "τὸ δὲ ζῷον διὰ τὴν αἴσθησιν πρώτως"
+   },
+   {
+    "c": "life",
+    "term": "ζῆν",
+    "group": 1,
+    "line": "413b1",
+    "gr": "τὸ μὲν οὖν ζῆν διὰ τὴν ἀρχὴν ταύτην"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 1,
+    "line": "413b2",
+    "gr": "διὰ τὴν αἴσθησιν πρώτως"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 1,
+    "line": "413b6",
+    "gr": "οὕτως ἡ ἁφὴ τῶν ἄλλων αἰσθήσεων"
+   },
+   {
+    "c": "nutrition",
+    "term": "θρεπτικόν",
+    "group": 1,
+    "line": "413b7",
+    "gr": "θρεπτικὸν δὲ λέγομεν τὸ τοιοῦτον μόριον τῆς ψυχῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Each of these two' may be the two cases of being apart (feeding, touch), or that feeding goes with all living things and touch with all animals."
+ },
+ {
+  "from": "413b11",
+  "to": "413b13",
+  "starts": "νῦν δ’ ἐπὶ",
+  "does": "sums up",
+  "also": [],
+  "question": "What is soul the source of, and by what is it marked off?",
+  "claim": "For now let only this be said: soul is the source of the things mentioned and is marked off by them, by what feeds, what perceives, what thinks, and by movement.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413b11",
+    "gr": "ἐστὶν ἡ ψυχὴ τῶν εἰρημένων τούτων ἀρχὴ"
+   },
+   {
+    "line": "413b12",
+    "gr": "τούτοις ὥρισται, θρεπτικῷ, αἰσθητικῷ, διανοητικῷ, κινήσει"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "413a22-413b9",
+    "line": "413b11",
+    "gr": "τῶν εἰρημένων τούτων ἀρχὴ"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "413b12",
+    "gr": "τούτοις ὥρισται, θρεπτικῷ, αἰσθητικῷ"
+   },
+   {
+    "c": "principle",
+    "term": "ἀρχή",
+    "group": 1,
+    "line": "413b12",
+    "gr": "τούτων ἀρχὴ"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "θρεπτικόν, αἰσθητικόν, διανοητικόν",
+    "group": 2,
+    "line": "413b12",
+    "gr": "θρεπτικῷ, αἰσθητικῷ, διανοητικῷ, κινήσει"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "413b13",
+  "to": "413b16",
+  "starts": "πότερον δὲ τούτων",
+  "does": "raises a question",
+  "also": [],
+  "question": "Is each of these a soul or a part of soul, and if a part, is it separable only in account or also in place?",
+  "claim": "Is each of these a soul or a part of soul, and if a part, is it separable only in account or also in place? About some of them this is not hard to see, but some bring a puzzle.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "413b13",
+    "gr": "πότερον δὲ τούτων ἕκαστόν ἐστι ψυχὴ ἢ μόριον ψυχῆς"
+   },
+   {
+    "line": "413b14",
+    "gr": "πότερον οὕτως ὥστ’ εἶναι χωριστὸν λόγῳ μόνον ἢ καὶ τόπῳ"
+   },
+   {
+    "line": "413b16",
+    "gr": "ἔνια δὲ ἀπορίαν ἔχει"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μόριον",
+    "group": 1,
+    "line": "413b14",
+    "gr": "μόριον ψυχῆς"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστόν",
+    "group": 1,
+    "line": "413b14",
+    "gr": "χωριστὸν λόγῳ μόνον ἢ καὶ τόπῳ"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "ψυχή",
+    "group": 3,
+    "line": "413b13",
+    "gr": "τούτων ἕκαστόν ἐστι ψυχὴ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "413b16",
+  "to": "413b24",
+  "starts": "ὥσπερ γὰρ ἐπὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Are the powers of perceiving, moving, imagining and desiring apart from each other in place?",
+  "claim": "Some plants go on living when divided and parted, as if the soul in each were one in actuality and several in potentiality. The same is seen with other differences of soul in insects that are cut up: each piece has perception and movement in place, and if perception then also imagination and desire, since where there is perception there is pain and pleasure, and where these are there is of necessity appetite.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413b18",
+    "gr": "ἐντελεχείᾳ μὲν μιᾶς ἐν ἑκάστῳ φυτῷ, δυνάμει δὲ πλειόνων"
+   },
+   {
+    "line": "413b21",
+    "gr": "αἴσθησιν ἑκάτερον τῶν μερῶν ἔχει καὶ κίνησιν τὴν κατὰ τόπον"
+   },
+   {
+    "line": "413b22",
+    "gr": "εἰ δ’ αἴσθησιν, καὶ φαντασίαν καὶ ὄρεξιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "divided plants plainly go on living",
+    "line": "413b16",
+    "gr": "ἐπὶ τῶν φυτῶν ἔνια διαιρούμενα φαίνεται ζῶντα"
+   },
+   {
+    "why": "each piece of a cut insect has perception and movement",
+    "line": "413b21",
+    "gr": "καὶ γὰρ αἴσθησιν ἑκάτερον τῶν μερῶν ἔχει"
+   },
+   {
+    "why": "perception brings pain and pleasure, and these bring appetite",
+    "line": "413b23",
+    "gr": "ὅπου μὲν γὰρ αἴσθησις, καὶ λύπη τε καὶ ἡδονή"
+   }
+  ],
+  "follows": "Since each piece has all these powers together, they are not kept in separate places in the body.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μέρος, διαφορά",
+    "group": 1,
+    "line": "413b19",
+    "gr": "περὶ ἑτέρας διαφορὰς τῆς ψυχῆς"
+   },
+   {
+    "c": "unity",
+    "term": "μία",
+    "group": 2,
+    "line": "413b18",
+    "gr": "ἐντελεχείᾳ μὲν μιᾶς ἐν ἑκάστῳ φυτῷ"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "413b21",
+    "gr": "αἴσθησιν ἑκάτερον τῶν μερῶν ἔχει"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 2,
+    "line": "413b22",
+    "gr": "καὶ φαντασίαν καὶ ὄρεξιν"
+   },
+   {
+    "c": "pleasure and pain",
+    "term": "ἡδονή, λύπη",
+    "group": 2,
+    "line": "413b23",
+    "gr": "καὶ λύπη τε καὶ ἡδονή"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Imagination is said to follow perception, but the reasons that come after speak only to appetite. Compare 414b16 and 415a10-11, where some animals are said not to have it."
+ },
+ {
+  "from": "413b24",
+  "to": "413b27",
+  "starts": "περὶ δὲ τοῦ",
+  "does": "states",
+  "also": [],
+  "question": "Can mind exist apart from the other powers?",
+  "claim": "About mind and the power of contemplating nothing is plain yet, but it seems to be another kind of soul, and this alone seems able to exist apart, as the everlasting from the perishable.",
+  "voice": "tentative",
+  "rests_on": [
+   {
+    "line": "413b24",
+    "gr": "περὶ δὲ τοῦ νοῦ καὶ τῆς θεωρητικῆς δυνάμεως οὐδέν πω φανερόν"
+   },
+   {
+    "line": "413b25",
+    "gr": "ἔοικε ψυχῆς γένος ἕτερον εἶναι"
+   },
+   {
+    "line": "413b26",
+    "gr": "τοῦτο μόνον ἐνδέχεσθαι χωρίζεσθαι"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "mind",
+    "term": "νοῦς",
+    "group": 1,
+    "line": "413b24",
+    "gr": "περὶ δὲ τοῦ νοῦ"
+   },
+   {
+    "c": "separability",
+    "term": "χωρίζεσθαι",
+    "group": 1,
+    "line": "413b26",
+    "gr": "τοῦτο μόνον ἐνδέχεσθαι χωρίζεσθαι"
+   },
+   {
+    "c": "kinds of soul",
+    "term": "γένος",
+    "group": 2,
+    "line": "413b26",
+    "gr": "ψυχῆς γένος ἕτερον εἶναι"
+   },
+   {
+    "c": "the everlasting",
+    "term": "ἀΐδιον",
+    "group": 3,
+    "line": "413b27",
+    "gr": "καθάπερ τὸ ἀΐδιον τοῦ φθαρτοῦ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Separate from what is not said: from the other powers, from the body, or both. 'As the everlasting from the perishable' may be only a comparison, or may say that mind is everlasting."
+ },
+ {
+  "from": "413b27",
+  "to": "413b31",
+  "starts": "τὰ δὲ λοιπὰ",
+  "does": "argues",
+  "also": [],
+  "question": "Are the remaining parts of the soul separable, and do they differ in account?",
+  "claim": "It is plain from this that the remaining parts of the soul are not separable, as some say they are. That they differ in account is plain: being able to perceive and being able to hold beliefs are different, if perceiving is different from believing, and so with each of the others mentioned.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413b27",
+    "gr": "τὰ δὲ λοιπὰ μόρια τῆς ψυχῆς φανερὸν ἐκ τούτων ὅτι οὐκ ἔστι"
+   },
+   {
+    "line": "413b29",
+    "gr": "τῷ δὲ λόγῳ ὅτι ἕτερα, φανερόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "perceiving and believing are different, so the powers are too",
+    "line": "413b30",
+    "gr": "εἴπερ καὶ τὸ αἰσθάνεσθαι τοῦ δοξάζειν"
+   },
+   {
+    "why": "the case of the divided plants and insects",
+    "line": "413b28",
+    "gr": "φανερὸν ἐκ τούτων ὅτι οὐκ ἔστι χωριστά"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "413b16-413b24",
+    "line": "413b28",
+    "gr": "φανερὸν ἐκ τούτων"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "parts of the soul",
+    "term": "μόρια",
+    "group": 1,
+    "line": "413b27",
+    "gr": "τὰ δὲ λοιπὰ μόρια τῆς ψυχῆς"
+   },
+   {
+    "c": "separability",
+    "term": "χωριστά",
+    "group": 1,
+    "line": "413b28",
+    "gr": "ὅτι οὐκ ἔστι χωριστά"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 2,
+    "line": "413b29",
+    "gr": "τῷ δὲ λόγῳ ὅτι ἕτερα"
+   },
+   {
+    "c": "belief",
+    "term": "δοξάζειν",
+    "group": 3,
+    "line": "413b30",
+    "gr": "δοξαστικῷ ἕτερον, εἴπερ καὶ τὸ αἰσθάνεσθαι τοῦ δοξάζειν"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "the parts of the soul are separable",
+    "line": "413b28",
+    "gr": "καθάπερ τινές φασιν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "'As some say' is taken with 'separable', as the view denied; grammar alone would also allow that some say they are not separable."
+ },
+ {
+  "from": "413b32",
+  "to": "414a3",
+  "starts": "ἔτι δ’ ἐνίοις",
+  "does": "states",
+  "also": [],
+  "question": "How are these powers and the senses spread among animals?",
+  "claim": "Some animals have all of these, some have certain of them, others only one, and this makes the difference between animals; the cause is to be examined later. It is much the same with the senses: some have all, some certain ones, some only the most necessary one, touch.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413b32",
+    "gr": "ἐνίοις μὲν τῶν ζῴων ἅπανθ’ ὑπάρχει ταῦτα"
+   },
+   {
+    "line": "413b33",
+    "gr": "τοῦτο δὲ ποιεῖ διαφορὰν τῶν ζῴων"
+   },
+   {
+    "line": "414a3",
+    "gr": "τὰ δὲ μίαν τὴν ἀναγκαιοτάτην, ἁφήν"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "434a22-434b27",
+    "line": "414a1",
+    "gr": "ὕστερον ἐπισκεπτέον"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 1,
+    "line": "413b33",
+    "gr": "διαφορὰν τῶν ζῴων"
+   },
+   {
+    "c": "order of the powers of soul",
+    "term": "ὑπάρχειν",
+    "group": 1,
+    "line": "413b32",
+    "gr": "ἐνίοις μὲν τῶν ζῴων ἅπανθ’ ὑπάρχει"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "414a2",
+    "gr": "παραπλήσιον δὲ καὶ περὶ τὰς αἰσθήσεις"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "414a3",
+    "gr": "τὴν ἀναγκαιοτάτην, ἁφήν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "He says 'animals', but the ones with only one power would be plants, unless 'one' means one besides feeding."
+ },
+ {
+  "from": "414a4",
+  "to": "414a14",
+  "starts": "ἐπεὶ δὲ ᾧ",
+  "does": "argues",
+  "also": [],
+  "question": "Is the soul form and account, or matter and subject?",
+  "claim": "That by which we live and perceive is said in two ways, as is that by which we know (knowledge, or the soul) and that by which we are healthy (health, or a part or the whole of the body). In these, knowledge and health are shape, form, account and a kind of activity of what receives them. The soul is that by which, first of all, we live, perceive and think; so it would be an account and form, not matter and the subject.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414a12",
+    "gr": "ἡ ψυχὴ δὲ τοῦτο ᾧ ζῶμεν καὶ αἰσθανόμεθα καὶ διανοούμεθα πρώτως"
+   },
+   {
+    "line": "414a13",
+    "gr": "ὥστε λόγος τις ἂν εἴη καὶ εἶδος, ἀλλ’ οὐχ ὕλη"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "knowledge and health are form and activity of what receives them",
+    "line": "414a8",
+    "gr": "ἡ μὲν ἐπιστήμη τε καὶ ὑγίεια μορφὴ καὶ εἶδός τι"
+   },
+   {
+    "why": "the activity of what acts is thought to be in what is acted on",
+    "line": "414a11",
+    "gr": "δοκεῖ γὰρ ἐν τῷ πάσχοντι καὶ διατιθεμένῳ"
+   },
+   {
+    "why": "the soul is that by which we first live, perceive and think",
+    "line": "414a12",
+    "gr": "ἡ ψυχὴ δὲ τοῦτο ᾧ ζῶμεν"
+   }
+  ],
+  "follows": "'First of all' puts the soul on the side of knowledge and health, not on the side of what receives them.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "414a12",
+    "gr": "ἡ ψυχὴ δὲ τοῦτο ᾧ ζῶμεν"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 1,
+    "line": "414a9",
+    "gr": "μορφὴ καὶ εἶδός τι καὶ λόγος"
+   },
+   {
+    "c": "that by which",
+    "term": "ᾧ",
+    "group": 1,
+    "line": "414a4",
+    "gr": "ᾧ ζῶμεν καὶ αἰσθανόμεθα διχῶς λέγεται"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "414a14",
+    "gr": "οὐχ ὕλη καὶ τὸ ὑποκείμενον"
+   },
+   {
+    "c": "acting and being acted on",
+    "term": "ποιητικόν, πάσχον",
+    "group": 4,
+    "line": "414a11",
+    "gr": "ἐν τῷ πάσχοντι καὶ διατιθεμένῳ ἡ τῶν ποιητικῶν ὑπάρχειν ἐνέργεια"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "In the example of knowing, the soul itself is the second member, the one that knows by knowledge; how 'first of all' (πρώτως) then places the soul on the side of form is not explained.",
+  "other": "πρώτως may go with all three verbs or with 'that by which'."
+ },
+ {
+  "from": "414a14",
+  "to": "414a19",
+  "starts": "τριχῶς γὰρ λεγομένης",
+  "does": "argues",
+  "also": [],
+  "question": "Is the body the actuality of the soul, or the soul of the body?",
+  "claim": "Substance is said in three ways, as form, as matter, and as what is from both; matter is potentiality and form actuality. Since what is from both is the thing with soul, the body is not the actuality of the soul, but the soul is the actuality of a certain body.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414a17",
+    "gr": "ἐπεὶ τὸ ἐξ ἀμφοῖν ἔμψυχον"
+   },
+   {
+    "line": "414a18",
+    "gr": "οὐ τὸ σῶμά ἐστιν ἐντελέχεια ψυχῆς, ἀλλ’ αὕτη σώματός τινος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "matter is potentiality, form is actuality",
+    "line": "414a16",
+    "gr": "ἡ μὲν ὕλη δύναμις, τὸ δὲ εἶδος ἐντελέχεια"
+   },
+   {
+    "why": "what is from both is the thing with soul",
+    "line": "414a17",
+    "gr": "τὸ ἐξ ἀμφοῖν ἔμψυχον"
+   }
+  ],
+  "follows": "In the thing with soul the body is the matter; this step is not stated here but was argued at 412a16-21.",
+  "points": [
+   {
+    "to": "back",
+    "where": "412a6-412a9",
+    "line": "414a15",
+    "gr": "καθάπερ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "414a18",
+    "gr": "οὐ τὸ σῶμά ἐστιν ἐντελέχεια ψυχῆς"
+   },
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 2,
+    "line": "414a14",
+    "gr": "τριχῶς γὰρ λεγομένης τῆς οὐσίας"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 1,
+    "line": "414a17",
+    "gr": "τὸ δὲ εἶδος ἐντελέχεια"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "414a16",
+    "gr": "ἡ μὲν ὕλη δύναμις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "414a19",
+  "to": "414a27",
+  "starts": "καὶ διὰ τοῦτο",
+  "does": "reports a view",
+  "also": [
+   "argues",
+   "objects"
+  ],
+  "question": "Can the soul be without a body, or be a body, and does it matter what body it is in?",
+  "claim": "Those are right who think that the soul neither is without body nor is a body. It is not a body but something of a body, and so it is in a body, and one of a certain sort, not as earlier thinkers had it when they fitted it to a body without settling in which and of what sort. This also agrees with reason: the actuality of each thing by nature comes to be in what is potentially it and in its own matter.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414a19",
+    "gr": "καλῶς ὑπολαμβάνουσιν οἷς δοκεῖ μήτ’ ἄνευ σώματος εἶναι μήτε σῶμά τι"
+   },
+   {
+    "line": "414a21",
+    "gr": "σώματος δέ τι, καὶ διὰ τοῦτο ἐν σώματι ὑπάρχει"
+   },
+   {
+    "line": "414a25",
+    "gr": "ἑκάστου γὰρ ἡ ἐντελέχεια ἐν τῷ δυνάμει ὑπάρχοντι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the soul is not a body but something of a body",
+    "line": "414a20",
+    "gr": "σῶμα μὲν γὰρ οὐκ ἔστι, σώματος δέ τι"
+   },
+   {
+    "why": "no chance thing plainly receives any chance thing",
+    "line": "414a24",
+    "gr": "οὐδὲ φαινομένου τοῦ τυχόντος δέχεσθαι τὸ τυχόν"
+   },
+   {
+    "why": "each thing's actuality comes to be in its own matter",
+    "line": "414a26",
+    "gr": "τῇ οἰκείᾳ ὕλῃ πέφυκεν ἐγγίνεσθαι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "414a20",
+    "gr": "μήτε σῶμά τι ἡ ψυχή"
+   },
+   {
+    "c": "separability",
+    "term": "ἄνευ σώματος",
+    "group": 2,
+    "line": "414a20",
+    "gr": "ἄνευ σώματος εἶναι"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 4,
+    "line": "414a26",
+    "gr": "τῇ οἰκείᾳ ὕλῃ"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "οἱ πρότερον",
+    "group": 2,
+    "line": "414a22",
+    "gr": "οὐχ ὥσπερ οἱ πρότερον"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 4,
+    "line": "414a25",
+    "gr": "ἑκάστου γὰρ ἡ ἐντελέχεια"
+   }
+  ],
+  "views": [
+   {
+    "who": "some who are not named",
+    "said": "the soul is not without a body and is not a body",
+    "line": "414a19",
+    "gr": "οἷς δοκεῖ μήτ’ ἄνευ σώματος εἶναι",
+    "taken": "accepted"
+   },
+   {
+    "who": "earlier thinkers",
+    "said": "they fitted the soul to a body without saying in which body or of what sort",
+    "line": "414a22",
+    "gr": "οὐχ ὥσπερ οἱ πρότερον εἰς σῶμα ἐνήρμοζον αὐτήν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": "He says of the soul with no exception that it is not without a body, though at 413b26 mind seemed able to exist apart."
+ },
+ {
+  "from": "414a27",
+  "to": "414a28",
+  "starts": "ὅτι μὲν οὖν",
+  "does": "sums up",
+  "also": [],
+  "question": "What is soul?",
+  "claim": "It is plain from this that the soul is an actuality and account of what has the power to be such.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "414a27",
+    "gr": "ἐντελέχειά τίς ἐστι καὶ λόγος τοῦ δύναμιν ἔχοντος εἶναι τοιούτου"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "414a4-414a27",
+    "line": "414a28",
+    "gr": "φανερὸν ἐκ τούτων"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "ἐντελέχεια, λόγος",
+    "group": 1,
+    "line": "414a27",
+    "gr": "ἐντελέχειά τίς ἐστι καὶ λόγος"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 1,
+    "line": "414a28",
+    "gr": "τοῦ δύναμιν ἔχοντος εἶναι τοιούτου"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'To be such' does not say what; Smith supplies 'besouled'."
+ }
+]

@@ -1,0 +1,1270 @@
+[
+ {
+  "from": "419b4",
+  "to": "419b9",
+  "starts": "Νῦν δὲ πρῶτον",
+  "does": "draws a distinction",
+  "also": [
+   "sets the plan"
+  ],
+  "question": "In what two ways is there sound?",
+  "claim": "Sound and hearing are to be marked out first. Sound is twofold, one kind being an activity, the other a potentiality. We say some things have no sound, like sponge and wool, and others have it, like bronze and all that is solid and smooth, because they can sound, that is, can produce actual sound between themselves and the hearing.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419b5",
+    "gr": "ὁ μὲν γὰρ ἐνέργειά τις, ὁ δὲ δύναμις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "We say that some things have no sound and others have it because they can make one.",
+    "line": "419b7",
+    "gr": "ὅτι δύναται ψοφῆσαι"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "419b5",
+    "gr": "διττὸς ὁ ψόφος"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 4,
+    "line": "419b5",
+    "gr": "ἐνέργειά τις"
+   },
+   {
+    "c": "potentiality",
+    "term": "δύναμις",
+    "group": 4,
+    "line": "419b5",
+    "gr": "ὁ δὲ δύναμις"
+   },
+   {
+    "c": "hearing",
+    "term": "ἀκοή",
+    "group": 2,
+    "line": "419b4",
+    "gr": "περὶ ψόφου καὶ ἀκοῆς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "419b9",
+  "to": "419b13",
+  "starts": "γίνεται δ’ ὁ",
+  "does": "argues",
+  "also": [],
+  "question": "How does actual sound come about?",
+  "claim": "Actual sound is always of something, against something and in something, since what makes it is a blow. So when there is only one thing no sound can come about, for what strikes and what is struck are different. And there is no blow without movement from place to place.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419b9",
+    "gr": "γίνεται δ’ ὁ κατ’ ἐνέργειαν ψόφος ἀεί τινος πρός τι"
+   },
+   {
+    "line": "419b11",
+    "gr": "ἀδύνατον ἑνὸς ὄντος γενέσθαι ψόφον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "What makes sound is a blow.",
+    "line": "419b10",
+    "gr": "πληγὴ γάρ ἐστιν ἡ ποιοῦσα"
+   },
+   {
+    "why": "What strikes and what is struck are different.",
+    "line": "419b11",
+    "gr": "ἕτερον γὰρ τὸ τύπτον καὶ τὸ τυπτόμενον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "419b9",
+    "gr": "κατ’ ἐνέργειαν ψόφος"
+   },
+   {
+    "c": "change and motion",
+    "term": "φορά",
+    "group": 4,
+    "line": "419b13",
+    "gr": "ἄνευ φορᾶς"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 4,
+    "line": "419b9",
+    "gr": "κατ’ ἐνέργειαν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "419b13",
+  "to": "419b18",
+  "starts": "ὥσπερ δ’ εἴπομεν",
+  "does": "argues",
+  "also": [],
+  "question": "Which bodies make a sound when struck?",
+  "claim": "Sound is not a blow between just any bodies. Wool struck makes no sound, but bronze does, and whatever is smooth and hollow. Bronze does so because it is smooth. Hollow things make many blows after the first by reflection, because what has been moved cannot get out.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419b14",
+    "gr": "οὐ τῶν τυχόντων πληγὴ ὁ ψόφος"
+   },
+   {
+    "line": "419b15",
+    "gr": "χαλκὸς καὶ ὅσα λεῖα καὶ κοῖλα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Wool makes no sound when struck.",
+    "line": "419b14",
+    "gr": "οὐθένα γὰρ ποιεῖ ψόφον ἔρια ἂν πληγῇ"
+   },
+   {
+    "why": "Hollow bodies repeat the blow by reflection.",
+    "line": "419b16",
+    "gr": "τὰ δὲ κοῖλα τῇ ἀνακλάσει πολλὰς ποιεῖ πληγὰς"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "419b6-419b8",
+    "line": "419b13",
+    "gr": "ὥσπερ δ’ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "419b14",
+    "gr": "πληγὴ ὁ ψόφος"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "419b18",
+  "to": "419b25",
+  "starts": "ἔτι ἀκούεται ἐν",
+  "does": "argues",
+  "also": [],
+  "question": "What part do air and water play in making sound?",
+  "claim": "Sound is heard in air and, less, in water, but neither air nor water has the deciding part in sound. There must be a blow of solids against each other and against the air, and this happens when the air stays when struck and is not scattered. So it sounds if it is struck fast and hard.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419b19",
+    "gr": "οὐκ ἔστι δὲ ψόφου κύριος ὁ ἀὴρ οὐδὲ τὸ ὕδωρ"
+   },
+   {
+    "line": "419b19",
+    "gr": "δεῖ στερεῶν πληγὴν γενέσθαι πρὸς ἄλληλα καὶ πρὸς τὸν ἀέρα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The movement of what strikes must be ahead of the breaking up of the air.",
+    "line": "419b23",
+    "gr": "φθάσαι τὴν κίνησιν τοῦ ῥαπίζοντος τὴν θρύψιν τοῦ ἀέρος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "419b19",
+    "gr": "οὐκ ἔστι δὲ ψόφου κύριος"
+   },
+   {
+    "c": "medium",
+    "term": "ἐν ἀέρι",
+    "group": 3,
+    "line": "419b18",
+    "gr": "ἀκούεται ἐν ἀέρι"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 4,
+    "line": "419b23",
+    "gr": "τὴν κίνησιν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "419b25",
+  "to": "419b33",
+  "starts": "ἠχὼ δὲ γίνεται",
+  "does": "states",
+  "also": [
+   "argues"
+  ],
+  "question": "How does an echo come about, and does it always come about?",
+  "claim": "An echo comes about when, air having been made one by a vessel that bounds it and keeps it from breaking up, the air is pushed back again like a ball. It seems that an echo always comes about, though not a clear one, since with sound it is as with light: light too is always reflected, or there would not be light everywhere, but not always so as to cast a shadow, as it is from water or bronze.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419b27",
+    "gr": "πάλιν ὁ ἀὴρ ἀπωσθῇ, ὥσπερ σφαῖρα"
+   },
+   {
+    "line": "419b27",
+    "gr": "ἔοικε δ’ ἀεὶ γίνεσθαι ἠχώ, ἀλλ’ οὐ σαφής"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It goes with sound as with light, which is always reflected.",
+    "line": "419b29",
+    "gr": "καὶ γὰρ τὸ φῶς ἀεὶ ἀνακλᾶται"
+   },
+   {
+    "why": "Otherwise there would be darkness outside what the sun shines on.",
+    "line": "419b30",
+    "gr": "οὐδὲ γὰρ ἂν ἐγίνετο πάντῃ φῶς"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "419b28",
+    "gr": "ἐπὶ τοῦ ψόφου"
+   },
+   {
+    "c": "light",
+    "term": "φῶς",
+    "group": 2,
+    "line": "419b29",
+    "gr": "τὸ φῶς ἀεὶ ἀνακλᾶται"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "How an echo comes about he asserts. That it always comes about he puts with \"it seems\", though he gives his own reason.",
+  "other": "The words can mean that the air first struck is thrown back from the enclosed air, or that the enclosed air itself is thrown back."
+ },
+ {
+  "from": "419b33",
+  "to": "420a4",
+  "starts": "τὸ δὲ κενὸν",
+  "does": "reports a view",
+  "also": [
+   "argues"
+  ],
+  "question": "What has the deciding part in hearing: the void, or air?",
+  "claim": "The void is rightly said to have the deciding part in hearing, since air is thought to be void, and air is what makes us hear when it is moved as one continuous thing. Because air breaks up easily it does not ring out unless what is struck is smooth. So what can make a sound is what can move air that is one by continuity as far as the hearing.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "419b33",
+    "gr": "τὸ δὲ κενὸν ὀρθῶς λέγεται κύριον τοῦ ἀκούειν"
+   },
+   {
+    "line": "420a3",
+    "gr": "ψοφητικὸν μὲν οὖν τὸ κινητικὸν ἑνὸς ἀέρος συνεχείᾳ μέχρις ἀκοῆς"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Air is thought to be void, and air is what makes us hear.",
+    "line": "419b34",
+    "gr": "δοκεῖ γὰρ εἶναι κενὸν ὁ ἀήρ"
+   },
+   {
+    "why": "A smooth surface is one, and so the air becomes one.",
+    "line": "420a2",
+    "gr": "ἓν γὰρ τὸ τοῦ λείου ἐπίπεδον"
+   }
+  ],
+  "follows": "The saying is right only of what people take to be void, namely air. He does not say here that air is a real void.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "hearing",
+    "term": "ἀκούειν",
+    "group": 1,
+    "line": "419b33",
+    "gr": "κύριον τοῦ ἀκούειν"
+   },
+   {
+    "c": "sound",
+    "term": "ψοφητικόν",
+    "group": 1,
+    "line": "420a3",
+    "gr": "ψοφητικὸν μὲν οὖν"
+   },
+   {
+    "c": "medium",
+    "term": "ἀήρ",
+    "group": 2,
+    "line": "419b34",
+    "gr": "κενὸν ὁ ἀήρ"
+   },
+   {
+    "c": "the continuous",
+    "term": "συνεχής",
+    "group": 2,
+    "line": "419b35",
+    "gr": "συνεχὴς καὶ εἷς"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed",
+    "said": "The void has the deciding part in hearing.",
+    "line": "419b33",
+    "gr": "κενὸν ὀρθῶς λέγεται κύριον τοῦ ἀκούειν",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "420a4",
+  "to": "420a7",
+  "starts": "ἀκοῇ δὲ συμφυὴς",
+  "does": "argues",
+  "also": [],
+  "question": "How is the hearing moved, and why does an animal not hear with every part?",
+  "claim": "Air is grown together with the hearing. Because it is in air, when the air outside is moved the air inside is moved. So the animal does not hear in every part, nor does the air pass through it in every part, since it does not have air in every part.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420a4",
+    "gr": "ἀκοῇ δὲ συμφυὴς <ἔστιν> ἀήρ"
+   },
+   {
+    "line": "420a4",
+    "gr": "κινουμένου τοῦ ἔξω ὁ εἴσω κινεῖται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The animal does not have air in every part.",
+    "line": "420a6",
+    "gr": "οὐ γὰρ πάντῃ ἔχει ἀέρα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "hearing",
+    "term": "ἀκοή",
+    "group": 1,
+    "line": "420a4",
+    "gr": "ἀκοῇ δὲ συμφυὴς"
+   },
+   {
+    "c": "sense organ",
+    "term": "ἀκοή",
+    "group": 1,
+    "line": "420a4",
+    "gr": "κινουμένου τοῦ ἔξω ὁ εἴσω"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The editor marks the closing words (420a6-7, about the part that is to be moved and is ensouled) as corrupt, so that end of the sentence cannot be read safely.",
+  "other": ""
+ },
+ {
+  "from": "420a7",
+  "to": "420a11",
+  "starts": "αὐτὸς μὲν δὴ",
+  "does": "argues",
+  "also": [],
+  "question": "Why is the air in the ears walled in and unmoving?",
+  "claim": "Air itself is without sound because it breaks up easily, but when it is kept from breaking up, its movement is sound. The air in the ears is built in so as to be unmoving, in order that one may perceive exactly all the differences of movement.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420a8",
+    "gr": "ὅταν δὲ κωλυθῇ θρύπτεσθαι, ἡ τούτου κίνησις ψόφος"
+   },
+   {
+    "line": "420a9",
+    "gr": "ἐγκατῳκοδόμηται πρὸς τὸ ἀκίνητος εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is for exact perception of all the differences of movement.",
+    "line": "420a10",
+    "gr": "ὅπως ἀκριβῶς αἰσθάνηται πάσας τὰς διαφορὰς"
+   },
+   {
+    "why": "Air breaks up easily.",
+    "line": "420a8",
+    "gr": "διὰ τὸ εὔθρυπτον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "420a9",
+    "gr": "κίνησις ψόφος"
+   },
+   {
+    "c": "hearing",
+    "term": "ἀκοή",
+    "group": 1,
+    "line": "420a9",
+    "gr": "ὁ δ’ ἐν τοῖς ὠσὶν"
+   },
+   {
+    "c": "sense organ",
+    "term": "οὖς",
+    "group": 1,
+    "line": "420a9",
+    "gr": "ἐν τοῖς ὠσὶν ἐγκατῳκοδόμηται"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "ὅπως",
+    "group": 4,
+    "line": "420a10",
+    "gr": "ὅπως ἀκριβῶς αἰσθάνηται"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "420a11",
+  "to": "420a15",
+  "starts": "διὰ ταῦτα δὲ",
+  "does": "argues",
+  "also": [],
+  "question": "Why do we hear in water, and when does hearing fail?",
+  "claim": "We hear in water too because it does not get in to the air grown together with the ear, nor even into the ear, because of its windings. When this does happen one does not hear, nor if the membrane is hurt, just as with the skin over the pupil.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420a11",
+    "gr": "ἐν ὕδατι ἀκούομεν"
+   },
+   {
+    "line": "420a12",
+    "gr": "οὐκ εἰσέρχεται πρὸς αὐτὸν τὸν συμφυῆ ἀέρα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The water does not reach the air grown together with the ear.",
+    "line": "420a12",
+    "gr": "ὅτι οὐκ εἰσέρχεται πρὸς αὐτὸν"
+   },
+   {
+    "why": "The windings keep it out of the ear.",
+    "line": "420a13",
+    "gr": "διὰ τὰς ἕλικας"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "hearing",
+    "term": "ἀκούειν",
+    "group": 1,
+    "line": "420a11",
+    "gr": "ἐν ὕδατι ἀκούομεν"
+   },
+   {
+    "c": "sense organ",
+    "term": "οὖς",
+    "group": 1,
+    "line": "420a13",
+    "gr": "εἰς τὸ οὖς"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "420a15",
+  "to": "420a19",
+  "starts": "ἀλλ’ οὐ σημεῖον",
+  "does": "argues",
+  "also": [],
+  "question": "Is ringing in the ear a sign of whether one hears?",
+  "claim": "That the ear rings like a horn is not a sign of hearing or not hearing. The air in the ears is always moving with a movement of its own, but sound is from something else and not the ear's own. This is why people say we hear by what is empty and echoing: we hear by what holds air within bounds.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420a15",
+    "gr": "οὐ σημεῖον τοῦ ἀκούειν ἢ μὴ τὸ ἠχεῖν τὸ οὖς"
+   },
+   {
+    "line": "420a17",
+    "gr": "ὁ ψόφος ἀλλότριος καὶ οὐκ ἴδιος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The air in the ears always has some movement of its own.",
+    "line": "420a16",
+    "gr": "ἀεὶ γὰρ οἰκείαν τινὰ κίνησιν ὁ ἀὴρ κινεῖται"
+   },
+   {
+    "why": "We hear by what has air marked off within it.",
+    "line": "420a19",
+    "gr": "ἀκούομεν τῷ ἔχοντι ὡρισμένον τὸν ἀέρα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "hearing",
+    "term": "ἀκούειν",
+    "group": 1,
+    "line": "420a15",
+    "gr": "σημεῖον τοῦ ἀκούειν"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "420a17",
+    "gr": "ὁ ψόφος ἀλλότριος"
+   },
+   {
+    "c": "sense organ",
+    "term": "οὖς",
+    "group": 1,
+    "line": "420a15",
+    "gr": "τὸ ἠχεῖν τὸ οὖς"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 4,
+    "line": "420a16",
+    "gr": "οἰκείαν τινὰ κίνησιν"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed (\"they say\")",
+    "said": "We hear by what is empty and echoing.",
+    "line": "420a18",
+    "gr": "φασιν ἀκούειν τῷ κενῷ καὶ ἠχοῦντι",
+    "taken": "accepted in part"
+   }
+  ],
+  "sure": "medium",
+  "doubt": "The Greek printed here says the ringing is not a sign, while Smith's English makes it a test. Also he has just called the air in the ears unmoving (420a10) and now says it always moves with its own movement, and he does not say how the two fit.",
+  "other": ""
+ },
+ {
+  "from": "420a19",
+  "to": "420a26",
+  "starts": "πότερον δὲ ψοφεῖ",
+  "does": "answers",
+  "also": [
+   "raises a question"
+  ],
+  "question": "Which sounds, what is struck or what strikes?",
+  "claim": "He asks whether what is struck or what strikes sounds, and answers with \"or both, in different ways?\". For sound is a movement of what can be moved in the way things bounce off smooth surfaces when one strikes them. So not everything that is struck or strikes sounds: one needle on another does not. What is struck must be even, so that the air bounces off and shakes in one mass.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420a20",
+    "gr": "ἢ καὶ ἄμφω, τρόπον δ’ ἕτερον"
+   },
+   {
+    "line": "420a25",
+    "gr": "δεῖ τὸ τυπτόμενον ὁμαλὸν εἶναι"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Sound is a movement of what can move as things bounce off smooth surfaces.",
+    "line": "420a21",
+    "gr": "ἔστι γὰρ ὁ ψόφος κίνησις τοῦ δυναμένου κινεῖσθαι"
+   },
+   {
+    "why": "The air must bounce and shake as one mass.",
+    "line": "420a25",
+    "gr": "ὥστε τὸν ἀέρα ἀθροῦν ἀφάλλεσθαι καὶ σείεσθαι"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "419b13-419b18",
+    "line": "420a23",
+    "gr": "ὥσπερ εἴρηται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "420a21",
+    "gr": "ὁ ψόφος κίνησις"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "420a21",
+    "gr": "κίνησις τοῦ δυναμένου"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The answer is put as a question, and he does not say in what different way each of the two sounds. I take it as his because he goes on to give a reason.",
+  "other": ""
+ },
+ {
+  "from": "420a26",
+  "to": "420a29",
+  "starts": "αἱ δὲ διαφοραὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Where do the differences between sounding things show themselves?",
+  "claim": "The differences of sounding things show in actual sound. As colors are not seen without light, so the high and the low are not without sound.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420a27",
+    "gr": "ἐν τῷ κατ’ ἐνέργειαν ψόφῳ δηλοῦνται"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "It is as with colors, which are not seen without light.",
+    "line": "420a27",
+    "gr": "ὥσπερ γὰρ ἄνευ φωτὸς οὐχ ὁρᾶται τὰ χρώματα"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "420a27",
+    "gr": "κατ’ ἐνέργειαν ψόφῳ"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐνέργεια",
+    "group": 4,
+    "line": "420a27",
+    "gr": "κατ’ ἐνέργειαν"
+   },
+   {
+    "c": "color",
+    "term": "χρῶμα",
+    "group": 3,
+    "line": "420a28",
+    "gr": "τὰ χρώματα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "420a29",
+  "to": "420b5",
+  "starts": "ταῦτα δὲ λέγεται",
+  "does": "argues",
+  "also": [
+   "sums up"
+  ],
+  "question": "What are the high and the low in sound?",
+  "claim": "\"Sharp\" and \"heavy\" are said of sound by transfer from things touched. The sharp moves the sense much in a little time, the heavy little in much time. The sharp is not itself fast or the heavy slow, but the movement of each comes to be such because of speed or slowness. It seems like the sharp and the blunt in touch, where one as it were stabs and the other pushes. So much for sound.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420a29",
+    "gr": "ταῦτα δὲ λέγεται κατὰ μεταφορὰν ἀπὸ τῶν ἁπτῶν"
+   },
+   {
+    "line": "420a31",
+    "gr": "οὐ δὴ ταχὺ τὸ ὀξύ, τὸ δὲ βαρὺ βραδύ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "The sharp moves the sense much in a little time.",
+    "line": "420a30",
+    "gr": "τὸ μὲν γὰρ ὀξὺ κινεῖ τὴν αἴσθησιν ἐν ὀλίγῳ χρόνῳ"
+   },
+   {
+    "why": "The sharp as it were stabs, the blunt as it were pushes.",
+    "line": "420b2",
+    "gr": "τὸ μὲν γὰρ ὀξὺ οἷον κεντεῖ"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 1,
+    "line": "420b5",
+    "gr": "περὶ μὲν οὖν ψόφου"
+   },
+   {
+    "c": "touch",
+    "term": "ἁφή",
+    "group": 2,
+    "line": "420b1",
+    "gr": "περὶ τὴν ἁφὴν ὀξεῖ"
+   },
+   {
+    "c": "time",
+    "term": "χρόνος",
+    "group": 4,
+    "line": "420a30",
+    "gr": "ἐν ὀλίγῳ χρόνῳ"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 4,
+    "line": "420a33",
+    "gr": "ἡ κίνησις τοιαύτη"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "He denies that the sharp is fast and the heavy slow, yet ends \"so that it turns out that the one is fast, the other slow\", where it is not plain whether that is said of touch or of sound.",
+  "other": ""
+ },
+ {
+  "from": "420b5",
+  "to": "420b9",
+  "starts": "ἡ δὲ φωνὴ",
+  "does": "defines",
+  "also": [],
+  "question": "What has voice?",
+  "claim": "Voice is a certain sound of a thing with soul. Nothing without soul has voice, but the flute, the lyre and other such things are said to by likeness: they have range, tune and articulation, and voice has these too.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420b5",
+    "gr": "ἡ δὲ φωνὴ ψόφος τίς ἐστιν ἐμψύχου"
+   },
+   {
+    "line": "420b6",
+    "gr": "τῶν γὰρ ἀψύχων οὐθὲν φωνεῖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Soulless things are said to have voice only by likeness.",
+    "line": "420b6",
+    "gr": "καθ’ ὁμοιότητα λέγεται φωνεῖν"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "voice",
+    "term": "φωνή",
+    "group": 1,
+    "line": "420b5",
+    "gr": "ἡ δὲ φωνὴ"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 2,
+    "line": "420b5",
+    "gr": "ψόφος τίς ἐστιν"
+   },
+   {
+    "c": "living thing",
+    "term": "ἔμψυχον",
+    "group": 2,
+    "line": "420b6",
+    "gr": "ἐμψύχου"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "420b9",
+  "to": "420b13",
+  "starts": "πολλὰ δὲ τῶν",
+  "does": "argues",
+  "also": [],
+  "question": "Do all animals have voice?",
+  "claim": "Many animals have no voice, such as the bloodless ones and, among those with blood, fish. This is reasonable if sound is a certain movement of air. Those said to have voice, like the ones in the Achelous, make a sound with their gills or some other such part.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420b9",
+    "gr": "πολλὰ δὲ τῶν ζῴων οὐκ ἔχουσι φωνήν"
+   },
+   {
+    "line": "420b12",
+    "gr": "ψοφοῦσι τοῖς βραγχίοις"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Sound is a certain movement of air.",
+    "line": "420b11",
+    "gr": "εἴπερ ἀέρος κίνησίς τίς ἐστιν ὁ ψόφος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "voice",
+    "term": "φωνή",
+    "group": 1,
+    "line": "420b9",
+    "gr": "οὐκ ἔχουσι φωνήν"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "420b9",
+    "gr": "πολλὰ δὲ τῶν ζῴων"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 2,
+    "line": "420b11",
+    "gr": "ἐστιν ὁ ψόφος"
+   }
+  ],
+  "views": [
+   {
+    "who": "unnamed (\"said to\")",
+    "said": "Some fish, such as those in the Achelous, have voice.",
+    "line": "420b12",
+    "gr": "οἱ λεγόμενοι φωνεῖν",
+    "taken": "rejected"
+   }
+  ],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "420b13",
+  "to": "420b16",
+  "starts": "φωνὴ δ’ ἐστὶ",
+  "does": "argues",
+  "also": [
+   "defines"
+  ],
+  "question": "Which animals can have voice?",
+  "claim": "Voice is a sound of an animal, and not with just any part. Since everything sounds when something strikes something in something, and this last is air, it is reasonable that only those that take in air should have voice.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420b13",
+    "gr": "φωνὴ δ’ ἐστὶ ζῴου ψόφος οὐ τῷ τυχόντι μορίῳ"
+   },
+   {
+    "line": "420b16",
+    "gr": "ταῦτα μόνα ὅσα δέχεται τὸν ἀέρα"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Everything sounds when something strikes something in something, and that is air.",
+    "line": "420b14",
+    "gr": "ἐπεὶ πᾶν ψοφεῖ τύπτοντός τινος"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "voice",
+    "term": "φωνή",
+    "group": 1,
+    "line": "420b13",
+    "gr": "φωνὴ δ’ ἐστὶ"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 2,
+    "line": "420b13",
+    "gr": "ζῴου ψόφος"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "420b13",
+    "gr": "ζῴου"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "420b16",
+  "to": "420b22",
+  "starts": "τῷ γὰρ ἤδη",
+  "does": "argues",
+  "also": [],
+  "question": "What does nature use the breath for?",
+  "claim": "Nature uses the air breathed in for two works, as it uses the tongue for taste and for speech. There taste is necessary, and so belongs to more animals, while expression is for the sake of the good (\"the well\"). In the same way breath serves the inner heat, as something necessary, and voice, so that this good may be there.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420b17",
+    "gr": "καταχρῆται ἡ φύσις ἐπὶ δύο ἔργα"
+   },
+   {
+    "line": "420b22",
+    "gr": "πρὸς τὴν φωνὴν ὅπως ὑπάρχῃ τὸ εὖ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Nature does the same with the tongue.",
+    "line": "420b17",
+    "gr": "καθάπερ τῇ γλώττῃ ἐπί τε τὴν γεῦσιν καὶ τὴν διάλεκτον"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "ahead",
+    "where": "",
+    "line": "420b21",
+    "gr": "τὸ δ’ αἴτιον ἐν ἑτέροις εἰρήσεται"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "voice",
+    "term": "φωνή",
+    "group": 1,
+    "line": "420b22",
+    "gr": "πρὸς τὴν φωνὴν"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "ἕνεκα",
+    "group": 2,
+    "line": "420b20",
+    "gr": "ἕνεκα τοῦ εὖ"
+   },
+   {
+    "c": "function",
+    "term": "ἔργον",
+    "group": 2,
+    "line": "420b17",
+    "gr": "ἐπὶ δύο ἔργα"
+   },
+   {
+    "c": "taste",
+    "term": "γεῦσις",
+    "group": 2,
+    "line": "420b18",
+    "gr": "ἐπί τε τὴν γεῦσιν"
+   },
+   {
+    "c": "heat",
+    "term": "θερμότης",
+    "group": 2,
+    "line": "420b20",
+    "gr": "τὴν θερμότητα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "\"In others\" may mean in another work or in another place of this one. He does not name it."
+ },
+ {
+  "from": "420b22",
+  "to": "420b27",
+  "starts": "ὄργανον δὲ τῇ",
+  "does": "states",
+  "also": [
+   "argues"
+  ],
+  "question": "What are the organs of breathing, and what are they for?",
+  "claim": "The organ for breathing is the pharynx, and what this part is for is the lung, for by this part land animals have more heat than the others. The region around the heart is the first to need breathing. So the air must go inside when it is breathed in.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420b22",
+    "gr": "ὄργανον δὲ τῇ ἀναπνοῇ ὁ φάρυγξ"
+   },
+   {
+    "line": "420b25",
+    "gr": "δεῖται δὲ τῆς ἀναπνοῆς καὶ ὁ περὶ τὴν καρδίαν τόπος πρῶτος"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "Through the lung land animals have more heat than others.",
+    "line": "420b24",
+    "gr": "πλέον ἔχει τὸ θερμὸν τὰ πεζὰ τῶν ἄλλων"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "voice",
+    "term": "φωνή",
+    "group": 3,
+    "line": "420b22",
+    "gr": "ὄργανον δὲ τῇ ἀναπνοῇ"
+   },
+   {
+    "c": "heat",
+    "term": "θερμόν",
+    "group": 2,
+    "line": "420b24",
+    "gr": "τὸ θερμὸν"
+   },
+   {
+    "c": "end (what a thing is for)",
+    "term": "οὗ ἕνεκα",
+    "group": 4,
+    "line": "420b23",
+    "gr": "οὗ δ’ ἕνεκα τὸ μόριόν"
+   },
+   {
+    "c": "body",
+    "term": "μόριον",
+    "group": 2,
+    "line": "420b24",
+    "gr": "τούτῳ γὰρ τῷ μορίῳ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "420b27",
+  "to": "421a3",
+  "starts": "ὥστε ἡ πληγὴ",
+  "does": "defines",
+  "also": [
+   "argues"
+  ],
+  "question": "What is voice?",
+  "claim": "Voice is the blow of the breathed air, by the soul in these parts, against the so-called windpipe. Not every sound of an animal is voice, as one can sound with the tongue or cough: what strikes must have soul and do so with some imagination, for voice is a sound that signifies. It is not a sound of the breathed air as a cough is. With this air one strikes the air in the windpipe against the windpipe.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "420b27",
+    "gr": "ἡ πληγὴ τοῦ ἀναπνεομένου ἀέρος ὑπὸ τῆς ἐν τούτοις τοῖς μορίοις ψυχῆς"
+   },
+   {
+    "line": "420b32",
+    "gr": "σημαντικὸς γὰρ δή τις ψόφος ἐστὶν ἡ φωνή"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "An animal can make sounds with the tongue or in coughing that are not voice.",
+    "line": "420b30",
+    "gr": "ἔστι γὰρ καὶ τῇ γλώττῃ ψοφεῖν"
+   },
+   {
+    "why": "Voice is a sound that signifies.",
+    "line": "420b32",
+    "gr": "σημαντικὸς γὰρ δή τις ψόφος"
+   },
+   {
+    "why": "We cannot use the voice while breathing in or out, only while holding the breath.",
+    "line": "421a2",
+    "gr": "τὸ μὴ δύνασθαι φωνεῖν ἀναπνέοντα μηδ’ ἐκπνέοντα"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "420b13-420b14",
+    "line": "420b30",
+    "gr": "καθάπερ εἴπομεν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "voice",
+    "term": "φωνή",
+    "group": 1,
+    "line": "420b29",
+    "gr": "ἀρτηρίαν φωνή ἐστιν"
+   },
+   {
+    "c": "soul",
+    "term": "ψυχή",
+    "group": 2,
+    "line": "420b28",
+    "gr": "τοῖς μορίοις ψυχῆς"
+   },
+   {
+    "c": "imagination",
+    "term": "φαντασία",
+    "group": 2,
+    "line": "420b32",
+    "gr": "μετὰ φαντασίας τινός"
+   },
+   {
+    "c": "sound",
+    "term": "ψόφος",
+    "group": 2,
+    "line": "420b29",
+    "gr": "πᾶς ζῴου ψόφος"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The first clause calls voice the blow of the breathed air. The last says voice is not of the breathed air as a cough is but uses it to strike the air in the windpipe. He does not spell out how the two fit.",
+  "other": ""
+ },
+ {
+  "from": "421a3",
+  "to": "421a6",
+  "starts": "φανερὸν δὲ καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Why are fish without voice?",
+  "claim": "It is clear too why fish are without voice: they have no pharynx. They do not have this part because they do not take in air or breathe. For what cause this is so belongs to another discussion.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "421a4",
+    "gr": "οὐ γὰρ ἔχουσι φάρυγγα"
+   },
+   {
+    "line": "421a5",
+    "gr": "οὐ δέχονται τὸν ἀέρα οὐδ’ ἀναπνέουσιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "They have no pharynx.",
+    "line": "421a4",
+    "gr": "οὐ γὰρ ἔχουσι φάρυγγα"
+   },
+   {
+    "why": "They do not take in air or breathe.",
+    "line": "421a5",
+    "gr": "ὅτι οὐ δέχονται τὸν ἀέρα"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "other work",
+    "where": "",
+    "line": "421a6",
+    "gr": "ἕτερός ἐστι λόγος"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "voice",
+    "term": "φωνή",
+    "group": 1,
+    "line": "421a4",
+    "gr": "οἱ ἰχθύες ἄφωνοι"
+   },
+   {
+    "c": "animal",
+    "term": "ἰχθύς",
+    "group": 2,
+    "line": "421a4",
+    "gr": "οἱ ἰχθύες"
+   },
+   {
+    "c": "cause",
+    "term": "αἰτία",
+    "group": 4,
+    "line": "421a6",
+    "gr": "δι’ ἣν μὲν οὖν αἰτίαν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ }
+]

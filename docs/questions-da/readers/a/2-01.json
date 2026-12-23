@@ -1,0 +1,898 @@
+[
+ {
+  "from": "412a3",
+  "to": "412a6",
+  "starts": "Τὰ μὲν δὴ",
+  "does": "sets the plan",
+  "also": [],
+  "question": "What is soul, and what would be the account of it that is most common to all soul?",
+  "claim": "The views of earlier thinkers have been told. He will start again as if from the beginning and try to settle what soul is and what its most common account would be.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412a4",
+    "gr": "πάλιν δ’ ὥσπερ ἐξ ὑπαρχῆς ἐπανίωμεν"
+   },
+   {
+    "line": "412a5",
+    "gr": "διορίσαι τί ἐστι ψυχὴ καὶ τίς ἂν εἴη κοινότατος λόγος"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "403b20-411b30",
+    "line": "412a3",
+    "gr": "ὑπὸ τῶν πρότερον παραδεδομένα περὶ ψυχῆς"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "λόγος",
+    "group": 1,
+    "line": "412a5",
+    "gr": "κοινότατος λόγος αὐτῆς"
+   },
+   {
+    "c": "order of inquiry",
+    "term": "ἐξ ὑπαρχῆς",
+    "group": 2,
+    "line": "412a4",
+    "gr": "ἐξ ὑπαρχῆς ἐπανίωμεν"
+   },
+   {
+    "c": "earlier thinkers",
+    "term": "οἱ πρότερον",
+    "group": 3,
+    "line": "412a3",
+    "gr": "ὑπὸ τῶν πρότερον παραδεδομένα"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "412a6",
+  "to": "412a11",
+  "starts": "λέγομεν δὴ γένος",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "In what ways is something called substance, and in what ways actuality?",
+  "claim": "Substance is one kind of the things that are. Of it one sort is matter, which in itself is not a this; another is shape and form, by which a thing is at once called a this; the third is what is made of these. Matter is potentiality and form is actuality, and actuality is meant in two ways, as knowledge is and as contemplating is.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412a7",
+    "gr": "τὸ μέν, ὡς ὕλην, ὃ καθ’ αὑτὸ οὐκ ἔστι τόδε τι"
+   },
+   {
+    "line": "412a8",
+    "gr": "μορφὴν καὶ εἶδος, καθ’ ἣν ἤδη λέγεται τόδε τι"
+   },
+   {
+    "line": "412a9",
+    "gr": "ἔστι δ’ ἡ μὲν ὕλη δύναμις, τὸ δ’ εἶδος ἐντελέχεια"
+   },
+   {
+    "line": "412a10",
+    "gr": "καὶ τοῦτο διχῶς, τὸ μὲν ὡς ἐπιστήμη"
+   }
+  ],
+  "reasons": [],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 1,
+    "line": "412a6",
+    "gr": "γένος ἕν τι τῶν ὄντων τὴν οὐσίαν"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 1,
+    "line": "412a9",
+    "gr": "ἡ μὲν ὕλη δύναμις"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 1,
+    "line": "412a8",
+    "gr": "μορφὴν καὶ εἶδος"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 1,
+    "line": "412a10",
+    "gr": "εἶδος ἐντελέχεια"
+   },
+   {
+    "c": "first and second actuality",
+    "term": "ἐντελέχεια",
+    "group": 1,
+    "line": "412a10",
+    "gr": "τοῦτο διχῶς, τὸ μὲν ὡς ἐπιστήμη"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "412a11",
+  "to": "412a16",
+  "starts": "οὐσίαι δὲ μάλιστ’",
+  "does": "argues",
+  "also": [],
+  "question": "What sort of substance is a natural body that has life?",
+  "claim": "Bodies, and among them natural bodies, are thought to be substances most of all. Some natural bodies have life and some do not, life being feeding, growing and wasting through oneself. So every natural body that shares in life would be a substance, in the sense of a compound one.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412a15",
+    "gr": "πᾶν σῶμα φυσικὸν μετέχον ζωῆς οὐσία ἂν εἴη"
+   },
+   {
+    "line": "412a16",
+    "gr": "οὐσία δ’ οὕτως ὡς συνθέτη"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "natural bodies are the starting points of the others",
+    "line": "412a12",
+    "gr": "ταῦτα γὰρ τῶν ἄλλων ἀρχαί"
+   },
+   {
+    "why": "bodies are thought to be substances most of all",
+    "line": "412a11",
+    "gr": "οὐσίαι δὲ μάλιστ’ εἶναι δοκοῦσι τὰ σώματα"
+   }
+  ],
+  "follows": "The living body is compound because it is a body together with what makes it alive; he does not say here what the two components are.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "substance",
+    "term": "οὐσία",
+    "group": 1,
+    "line": "412a11",
+    "gr": "οὐσίαι δὲ μάλιστ’ εἶναι δοκοῦσι τὰ σώματα"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "412a15",
+    "gr": "πᾶν σῶμα φυσικὸν μετέχον ζωῆς"
+   },
+   {
+    "c": "life",
+    "term": "ζωή",
+    "group": 1,
+    "line": "412a14",
+    "gr": "ζωὴν δὲ λέγομεν τὴν δι’ αὑτοῦ τροφήν"
+   },
+   {
+    "c": "living thing",
+    "term": "ζωὴν ἔχον",
+    "group": 2,
+    "line": "412a13",
+    "gr": "τὰ μὲν ἔχει ζωήν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The premise about bodies is put as what is thought (δοκοῦσι); the conclusion he builds on it is his own."
+ },
+ {
+  "from": "412a16",
+  "to": "412a21",
+  "starts": "ἐπεὶ δ’ ἐστὶ",
+  "does": "argues",
+  "also": [],
+  "question": "Is the soul the body, or what sort of substance is it?",
+  "claim": "The soul would not be body, because the living body is a body of a certain sort, one having life, and body is not among things said of a subject but is rather subject and matter. So the soul must be substance as the form of a natural body that potentially has life. Substance in this sense is actuality, so soul is the actuality of such a body.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412a17",
+    "gr": "οὐκ ἂν εἴη σῶμα ἡ ψυχή"
+   },
+   {
+    "line": "412a19",
+    "gr": "ἀναγκαῖον ἄρα τὴν ψυχὴν οὐσίαν εἶναι ὡς εἶδος σώματος φυσικοῦ"
+   },
+   {
+    "line": "412a21",
+    "gr": "τοιούτου ἄρα σώματος ἐντελέχεια"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "body is subject and matter, not something said of a subject",
+    "line": "412a17",
+    "gr": "οὐ γάρ ἐστι τῶν καθ’ ὑποκειμένου τὸ σῶμα"
+   },
+   {
+    "why": "the substance in question is actuality",
+    "line": "412a21",
+    "gr": "ἡ δ’ οὐσία ἐντελέχεια"
+   }
+  ],
+  "follows": "Having life belongs to the body as something said of a subject, so what accounts for it stands on the side of form.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "412a19",
+    "gr": "τὴν ψυχὴν οὐσίαν εἶναι ὡς εἶδος"
+   },
+   {
+    "c": "form",
+    "term": "εἶδος",
+    "group": 1,
+    "line": "412a20",
+    "gr": "εἶδος σώματος φυσικοῦ δυνάμει ζωὴν ἔχοντος"
+   },
+   {
+    "c": "soul and body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "412a17",
+    "gr": "οὐκ ἂν εἴη σῶμα ἡ ψυχή"
+   },
+   {
+    "c": "matter",
+    "term": "ὑποκείμενον",
+    "group": 2,
+    "line": "412a19",
+    "gr": "ὑποκείμενον καὶ ὕλη"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 1,
+    "line": "412a21",
+    "gr": "ἡ δ’ οὐσία ἐντελέχεια"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'Substance is actuality' is said without limit, though matter has just been called a kind of substance and potentiality; it has to be read of substance as form."
+ },
+ {
+  "from": "412a22",
+  "to": "412a28",
+  "starts": "αὕτη δὲ λέγεται",
+  "does": "argues",
+  "also": [],
+  "question": "In which of the two senses of actuality is the soul an actuality?",
+  "claim": "Actuality is meant in two ways, as knowledge and as contemplating. The soul is plainly actuality as knowledge is, so it is the first actuality of a natural body that potentially has life.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412a23",
+    "gr": "φανερὸν οὖν ὅτι ὡς ἐπιστήμη"
+   },
+   {
+    "line": "412a27",
+    "gr": "διὸ ἡ ψυχή ἐστιν ἐντελέχεια ἡ πρώτη σώματος φυσικοῦ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "both sleep and waking are found where soul is present, and waking answers to contemplating, sleep to having without using",
+    "line": "412a23",
+    "gr": "ἐν γὰρ τῷ ὑπάρχειν τὴν ψυχὴν καὶ ὕπνος καὶ ἐγρήγορσίς"
+   },
+   {
+    "why": "in the same person knowledge comes to be before its use",
+    "line": "412a26",
+    "gr": "προτέρα δὲ τῇ γενέσει ἐπὶ τοῦ αὐτοῦ ἡ ἐπιστήμη"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "412a10-412a11",
+    "line": "412a22",
+    "gr": "αὕτη δὲ λέγεται διχῶς"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "first and second actuality",
+    "term": "ἐντελέχεια ἡ πρώτη",
+    "group": 1,
+    "line": "412a27",
+    "gr": "ἐντελέχεια ἡ πρώτη"
+   },
+   {
+    "c": "definition of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "412a27",
+    "gr": "ἡ ψυχή ἐστιν ἐντελέχεια ἡ πρώτη σώματος φυσικοῦ"
+   },
+   {
+    "c": "knowledge",
+    "term": "ἐπιστήμη",
+    "group": 2,
+    "line": "412a22",
+    "gr": "ἡ μὲν ὡς ἐπιστήμη"
+   },
+   {
+    "c": "sleep and waking",
+    "term": "ὕπνος, ἐγρήγορσις",
+    "group": 2,
+    "line": "412a24",
+    "gr": "καὶ ὕπνος καὶ ἐγρήγορσίς ἐστιν"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "412a28",
+  "to": "412b6",
+  "starts": "τοιοῦτον δὲ ὃ",
+  "does": "defines",
+  "also": [],
+  "question": "What common account can be given of every soul?",
+  "claim": "A body that potentially has life is one that has organs; even the parts of plants are organs, though quite simple ones. If something common to every soul has to be said, it would be the first actuality of a natural body that has organs.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412a28",
+    "gr": "τοιοῦτον δὲ ὃ ἂν ᾖ ὀργανικόν"
+   },
+   {
+    "line": "412b4",
+    "gr": "εἰ δή τι κοινὸν ἐπὶ πάσης ψυχῆς δεῖ λέγειν"
+   },
+   {
+    "line": "412b5",
+    "gr": "εἴη ἂν ἐντελέχεια ἡ πρώτη σώματος φυσικοῦ ὀργανικοῦ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the parts of plants do jobs: the leaf covers the pod, the pod the fruit, and roots, like the mouth, draw in food",
+    "line": "412b3",
+    "gr": "αἱ δὲ ῥίζαι τῷ στόματι ἀνάλογον"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "ψυχή",
+    "group": 1,
+    "line": "412b5",
+    "gr": "εἴη ἂν ἐντελέχεια ἡ πρώτη σώματος φυσικοῦ ὀργανικοῦ"
+   },
+   {
+    "c": "body with organs",
+    "term": "ὀργανικόν",
+    "group": 1,
+    "line": "412a28",
+    "gr": "τοιοῦτον δὲ ὃ ἂν ᾖ ὀργανικόν"
+   },
+   {
+    "c": "first and second actuality",
+    "term": "ἐντελέχεια ἡ πρώτη",
+    "group": 1,
+    "line": "412b5",
+    "gr": "ἐντελέχεια ἡ πρώτη"
+   },
+   {
+    "c": "plant",
+    "term": "φυτόν",
+    "group": 2,
+    "line": "412b1",
+    "gr": "ὄργανα δὲ καὶ τὰ τῶν φυτῶν μέρη"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "The 'if' (εἰ δή) may be more than a manner of speaking: he gives the common account on condition that one has to be given. ὀργανικόν may mean 'having organs' or 'serving as a tool'; the note on plant parts favours the first."
+ },
+ {
+  "from": "412b6",
+  "to": "412b9",
+  "starts": "διὸ καὶ οὐ",
+  "does": "argues",
+  "also": [],
+  "question": "Are the soul and the body one?",
+  "claim": "One should not ask whether soul and body are one, just as one should not ask it of the wax and its shape, or in general of a thing's matter and that whose matter it is. One and being are said in several ways, and the actuality is what is so called in the chief sense.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412b6",
+    "gr": "οὐ δεῖ ζητεῖν εἰ ἓν ἡ ψυχὴ καὶ τὸ σῶμα"
+   },
+   {
+    "line": "412b9",
+    "gr": "τὸ κυρίως ἡ ἐντελέχειά ἐστιν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "one and being are said in several ways, and the actuality is the chief one",
+    "line": "412b8",
+    "gr": "τὸ γὰρ ἓν καὶ τὸ εἶναι ἐπεὶ πλεοναχῶς λέγεται"
+   },
+   {
+    "why": "the same holds of wax and shape",
+    "line": "412b7",
+    "gr": "ὥσπερ οὐδὲ τὸν κηρὸν καὶ τὸ σχῆμα"
+   }
+  ],
+  "follows": "Since the soul is the body's actuality, the two are one in the chief sense of 'one', and that is why there is nothing to ask.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "412b6",
+    "gr": "εἰ ἓν ἡ ψυχὴ καὶ τὸ σῶμα"
+   },
+   {
+    "c": "unity",
+    "term": "ἕν",
+    "group": 1,
+    "line": "412b8",
+    "gr": "τὸ γὰρ ἓν καὶ τὸ εἶναι ἐπεὶ πλεοναχῶς λέγεται"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 2,
+    "line": "412b9",
+    "gr": "ἡ ἐντελέχειά ἐστιν"
+   },
+   {
+    "c": "matter",
+    "term": "ὕλη",
+    "group": 2,
+    "line": "412b8",
+    "gr": "ὕλην καὶ τὸ οὗ ἡ ὕλη"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "Smith has 'the relation of an actuality to that of which it is the actuality'; the Greek says only 'the actuality'."
+ },
+ {
+  "from": "412b10",
+  "to": "412b17",
+  "starts": "καθόλου μὲν οὖν",
+  "does": "argues",
+  "also": [
+   "sums up"
+  ],
+  "question": "What does it mean to say that soul is substance in the sense of the account?",
+  "claim": "It has been said in general what the soul is: substance in the sense that answers to the account, that is, what it is to be for a body of this sort. If a tool such as an axe were a natural body, being an axe would be its substance and its soul, and without it there would be an axe only in name. In fact it is an axe, because soul is the what-it-is-to-be not of that sort of body but of a natural one with a source of movement and rest in itself.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412b10",
+    "gr": "οὐσία γὰρ ἡ κατὰ τὸν λόγον"
+   },
+   {
+    "line": "412b11",
+    "gr": "τοῦτο δὲ τὸ τί ἦν εἶναι τῷ τοιῳδὶ σώματι"
+   },
+   {
+    "line": "412b16",
+    "gr": "φυσικοῦ τοιουδί, ἔχοντος ἀρχὴν κινήσεως καὶ στάσεως ἐν ἑαυτῷ"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "a supposed case: were an axe a natural body, being an axe would be its substance and soul",
+    "line": "412b13",
+    "gr": "τὸ πελέκει εἶναι ἡ οὐσία αὐτοῦ"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "412a19-412b6",
+    "line": "412b10",
+    "gr": "καθόλου μὲν οὖν εἴρηται τί ἐστιν ἡ ψυχή"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "definition of soul",
+    "term": "τί ἐστιν",
+    "group": 1,
+    "line": "412b10",
+    "gr": "εἴρηται τί ἐστιν ἡ ψυχή"
+   },
+   {
+    "c": "what a thing is",
+    "term": "τὸ τί ἦν εἶναι",
+    "group": 1,
+    "line": "412b11",
+    "gr": "τὸ τί ἦν εἶναι τῷ τοιῳδὶ σώματι"
+   },
+   {
+    "c": "account",
+    "term": "λόγος",
+    "group": 1,
+    "line": "412b10",
+    "gr": "οὐσία γὰρ ἡ κατὰ τὸν λόγον"
+   },
+   {
+    "c": "same in name only",
+    "term": "ὁμωνύμως",
+    "group": 2,
+    "line": "412b14",
+    "gr": "ἀλλ’ ἢ ὁμωνύμως"
+   },
+   {
+    "c": "change and motion",
+    "term": "κίνησις",
+    "group": 2,
+    "line": "412b17",
+    "gr": "ἀρχὴν κινήσεως καὶ στάσεως ἐν ἑαυτῷ"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'As it is, it is an axe' (412b15) may mean that it stays an axe even with no soul to lose, or just that it is only an axe."
+ },
+ {
+  "from": "412b17",
+  "to": "412b25",
+  "starts": "θεωρεῖν δὲ καὶ",
+  "does": "argues",
+  "also": [],
+  "question": "How does the account of soul apply to the parts of a living body and then to the whole?",
+  "claim": "What was said should be looked at in the parts too. If the eye were an animal, sight would be its soul, since sight is the eye's substance in the sense of the account and the eye is the matter of sight; when sight goes, there is an eye only in name, like one of stone or paint. The case of the part is then to be carried over to the whole living body: as part stands to part, so perception as a whole stands to the whole body that can perceive, as such.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412b18",
+    "gr": "εἰ γὰρ ἦν ὁ ὀφθαλμὸς ζῷον, ψυχὴ ἂν ἦν αὐτοῦ ἡ ὄψις"
+   },
+   {
+    "line": "412b22",
+    "gr": "δεῖ δὴ λαβεῖν τὸ ἐπὶ μέρους ἐφ’ ὅλου τοῦ ζῶντος σώματος"
+   },
+   {
+    "line": "412b24",
+    "gr": "οὕτως ἡ ὅλη αἴσθησις πρὸς τὸ ὅλον σῶμα τὸ αἰσθητικόν"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "sight is the substance of the eye in the sense of the account",
+    "line": "412b19",
+    "gr": "αὕτη γὰρ οὐσία ὀφθαλμοῦ ἡ κατὰ τὸν λόγον"
+   },
+   {
+    "why": "part stands to part as whole to whole",
+    "line": "412b23",
+    "gr": "ἀνάλογον γὰρ ἔχει ὡς τὸ μέρος πρὸς τὸ μέρος"
+   }
+  ],
+  "follows": "",
+  "points": [
+   {
+    "to": "back",
+    "where": "412b10-412b17",
+    "line": "412b18",
+    "gr": "δεῖ τὸ λεχθέν"
+   }
+  ],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "412b23",
+    "gr": "ὅλου τοῦ ζῶντος σώματος"
+   },
+   {
+    "c": "sight",
+    "term": "ὄψις",
+    "group": 2,
+    "line": "412b19",
+    "gr": "αὕτη γὰρ οὐσία ὀφθαλμοῦ"
+   },
+   {
+    "c": "sense organ",
+    "term": "ὀφθαλμός",
+    "group": 2,
+    "line": "412b20",
+    "gr": "ὁ δ’ ὀφθαλμὸς ὕλη ὄψεως"
+   },
+   {
+    "c": "same in name only",
+    "term": "ὁμωνύμως",
+    "group": 2,
+    "line": "412b21",
+    "gr": "πλὴν ὁμωνύμως, καθάπερ ὁ λίθινος"
+   },
+   {
+    "c": "perception",
+    "term": "αἴσθησις",
+    "group": 2,
+    "line": "412b24",
+    "gr": "ἡ ὅλη αἴσθησις"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": "'As part to part' may mean one sense to one organ, or one part of perception to one part of the body; the Greek does not spell it out."
+ },
+ {
+  "from": "412b25",
+  "to": "412b27",
+  "starts": "ἔστι δὲ οὐ",
+  "does": "draws a distinction",
+  "also": [],
+  "question": "Which body is meant by 'potentially having life'?",
+  "claim": "What is potentially such as to live is not the body that has lost its soul but the one that has it. The seed and the fruit are potentially a body of this sort.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412b25",
+    "gr": "οὐ τὸ ἀποβεβληκὸς τὴν ψυχὴν τὸ δυνάμει ὂν ὥστε ζῆν"
+   },
+   {
+    "line": "412b26",
+    "gr": "τὸ δὲ σπέρμα καὶ ὁ καρπὸς τὸ δυνάμει τοιονδὶ σῶμα"
+   }
+  ],
+  "reasons": [],
+  "follows": "A seed is one step further back: it is potentially the kind of body that is itself potentially alive.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "potentiality",
+    "term": "δυνάμει",
+    "group": 1,
+    "line": "412b26",
+    "gr": "τὸ δυνάμει ὂν ὥστε ζῆν"
+   },
+   {
+    "c": "body",
+    "term": "σῶμα",
+    "group": 1,
+    "line": "412b27",
+    "gr": "τὸ δυνάμει τοιονδὶ σῶμα"
+   },
+   {
+    "c": "seed",
+    "term": "σπέρμα",
+    "group": 1,
+    "line": "412b27",
+    "gr": "σπέρμα καὶ ὁ καρπὸς"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "How the second sentence fits the first is not said: whether seed and fruit are examples of the body meant, or potential in a further, earlier way.",
+  "other": "Smith takes seeds and fruits as bodies that do meet the condition."
+ },
+ {
+  "from": "412b27",
+  "to": "413a3",
+  "starts": "ὡς μὲν οὖν",
+  "does": "sums up",
+  "also": [],
+  "question": "How do soul and body stand to each other as actuality and potentiality?",
+  "claim": "Waking is actuality as cutting and seeing are; the soul is so as sight and the power of the tool are; the body is what is in potentiality. As the pupil and sight are an eye, so the soul and the body are an animal.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "412b28",
+    "gr": "οὕτω καὶ ἡ ἐγρήγορσις ἐντελέχεια"
+   },
+   {
+    "line": "413a1",
+    "gr": "ὡς δ’ ἡ ὄψις καὶ ἡ δύναμις τοῦ ὀργάνου, ἡ ψυχή"
+   },
+   {
+    "line": "413a2",
+    "gr": "τὸ δὲ σῶμα τὸ δυνάμει ὄν"
+   },
+   {
+    "line": "413a3",
+    "gr": "ἡ ψυχὴ καὶ τὸ σῶμα ζῷον"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the likeness with the eye, made of pupil and sight",
+    "line": "413a2",
+    "gr": "ἀλλ’ ὥσπερ ὀφθαλμὸς ἡ κόρη καὶ ἡ ὄψις"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "first and second actuality",
+    "term": "ἐντελέχεια",
+    "group": 1,
+    "line": "412b28",
+    "gr": "ἡ ἐγρήγορσις ἐντελέχεια"
+   },
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "413a3",
+    "gr": "ἡ ψυχὴ καὶ τὸ σῶμα ζῷον"
+   },
+   {
+    "c": "potentiality",
+    "term": "δυνάμει",
+    "group": 1,
+    "line": "413a2",
+    "gr": "τὸ δὲ σῶμα τὸ δυνάμει ὄν"
+   },
+   {
+    "c": "animal",
+    "term": "ζῷον",
+    "group": 2,
+    "line": "413a3",
+    "gr": "κἀκεῖ ἡ ψυχὴ καὶ τὸ σῶμα ζῷον"
+   }
+  ],
+  "views": [],
+  "sure": "high",
+  "doubt": "",
+  "other": ""
+ },
+ {
+  "from": "413a3",
+  "to": "413a7",
+  "starts": "ὅτι μὲν οὖν",
+  "does": "argues",
+  "also": [],
+  "question": "Is the soul, or some part of it, separable from the body?",
+  "claim": "It is not unclear that the soul is not separable from the body, or that certain parts of it are not, if it is by nature divisible: the actuality of some is that of the bodily parts themselves. But nothing prevents some from being separable, because they are not actualities of any body.",
+  "voice": "own",
+  "rests_on": [
+   {
+    "line": "413a4",
+    "gr": "οὐκ ἔστιν ἡ ψυχὴ χωριστὴ τοῦ σώματος, ἢ μέρη τινὰ αὐτῆς"
+   },
+   {
+    "line": "413a6",
+    "gr": "οὐ μὴν ἀλλ’ ἔνιά γε οὐθὲν κωλύει"
+   }
+  ],
+  "reasons": [
+   {
+    "why": "the actuality of some is that of the bodily parts themselves",
+    "line": "413a5",
+    "gr": "ἐνίων γὰρ ἡ ἐντελέχεια τῶν μερῶν ἐστὶν αὐτῶν"
+   },
+   {
+    "why": "some would be separable through not being actualities of any body",
+    "line": "413a7",
+    "gr": "διὰ τὸ μηθενὸς εἶναι σώματος ἐντελεχείας"
+   }
+  ],
+  "follows": "",
+  "points": [],
+  "concepts": [
+   {
+    "c": "separability",
+    "term": "χωριστή",
+    "group": 1,
+    "line": "413a4",
+    "gr": "οὐκ ἔστιν ἡ ψυχὴ χωριστὴ τοῦ σώματος"
+   },
+   {
+    "c": "parts of the soul",
+    "term": "μέρη",
+    "group": 1,
+    "line": "413a4",
+    "gr": "μέρη τινὰ αὐτῆς, εἰ μεριστὴ πέφυκεν"
+   },
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "413a4",
+    "gr": "ἡ ψυχὴ χωριστὴ τοῦ σώματος"
+   },
+   {
+    "c": "actuality",
+    "term": "ἐντελέχεια",
+    "group": 4,
+    "line": "413a7",
+    "gr": "διὰ τὸ μηθενὸς εἶναι σώματος ἐντελεχείας"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The second half says only that nothing prevents it. Whether he asserts that some parts are actualities of no body, or only allows for it, the words leave open.",
+  "other": "He does not name which parts might be separable. 'Of the parts themselves' (413a6) is taken as the parts of the body, as Smith does."
+ },
+ {
+  "from": "413a8",
+  "to": "413a10",
+  "starts": "ἔτι δὲ ἄδηλον",
+  "does": "raises a question",
+  "also": [
+   "sums up"
+  ],
+  "question": "Is the soul the body's actuality in the way described, or as a sailor is of a ship?",
+  "claim": "It is further unclear whether the soul is the actuality of the body in this way or as a sailor is of a ship. With that he closes: let this stand as an outline sketch about the soul.",
+  "voice": "asks",
+  "rests_on": [
+   {
+    "line": "413a8",
+    "gr": "ἔτι δὲ ἄδηλον εἰ οὕτως ἐντελέχεια τοῦ σώματος ἡ ψυχὴ"
+   },
+   {
+    "line": "413a9",
+    "gr": "ὥσπερ πλωτὴρ πλοίου"
+   }
+  ],
+  "reasons": [],
+  "follows": "A sailor can leave the ship, so the question seems to touch on whether the soul can be apart from the body.",
+  "points": [],
+  "concepts": [
+   {
+    "c": "soul and body",
+    "term": "ψυχή, σῶμα",
+    "group": 1,
+    "line": "413a8",
+    "gr": "ἐντελέχεια τοῦ σώματος ἡ ψυχὴ"
+   },
+   {
+    "c": "separability",
+    "term": "πλωτὴρ πλοίου",
+    "group": 3,
+    "line": "413a9",
+    "gr": "ὥσπερ πλωτὴρ πλοίου"
+   },
+   {
+    "c": "definition of soul",
+    "term": "διωρίσθω",
+    "group": 2,
+    "line": "413a9",
+    "gr": "τύπῳ μὲν οὖν ταύτῃ διωρίσθω"
+   }
+  ],
+  "views": [],
+  "sure": "medium",
+  "doubt": "The word 'or' (ἢ) is added by the editor. Without it the line reads 'whether the soul is the body's actuality in this way, as a sailor is of a ship'.",
+  "other": "Without the added 'or', only one alternative is named, as Smith has it."
+ }
+]
