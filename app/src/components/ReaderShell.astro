@@ -276,6 +276,21 @@ const intro =
 </div>
 
 <script>
+  // A saved link that names a line now in another book goes to that book.
+  import { fetchColumns } from '@shared/lib/data';
+  import { movedTo } from '../lib/moved-line';
+  const [, prefix, work, book] = /^(.*)\/([^/]+)\/book\/(\d+)\/?$/.exec(location.pathname) ?? [];
+  const cite = new URLSearchParams(location.search).get('loc') ?? location.hash.slice(1);
+  const [, column, line] = /^(\d+[ab]):?(\w*)$/.exec(cite) ?? [];
+  if (work && column && !document.getElementById(line ? `L${column}-${line}` : `col-${column}`)) {
+    fetchColumns(work).then((columns) => {
+      const to = movedTo(Number(book), cite, columns);
+      if (to) location.replace(`${prefix}/${work}/book/${to}${location.search}${location.hash}`);
+    }).catch(() => {});
+  }
+</script>
+
+<script>
   // Contents drawer, the Book menu, Help, and the head's one-row fit. The
   // reader island owns the view, translation and Aa state (Reader.svelte).
   const head = document.querySelector<HTMLElement>('.b-rh')!;
