@@ -60,6 +60,26 @@ wording more narrowly than John's own taps do. The wording leaves two things ope
 The rule code already does both. The 53 numbers this touches were read again by two fresh readers with John's taps as examples (`R7.md`), and a third
 for the six where they differed or could not settle it. The script then stood on 45 of 52. The rule's text would be clearer if it said these two things. It has not been changed.
 
+## John's word on the ten (2026-12-23)
+
+Answered on https://claude.ai/artifact/4VWTnJCA8wWrGFaubb6d9p, and in `johns-answers.json`.
+
+| Number | Rule | The rules' word | The readers' word | John |
+|---|---|---|---|---|
+| 407b1 | R3 | **with blessedness** | and enforced is | the rules' (asked again, kept) |
+| 421a1 | R3 | windpipe is used | **in voice the breath** | the readers' |
+| 422a1 | R3 | hard-eyed animals | **is like the eye** | the readers' |
+| 427b1 | R3 | and the soul continues | **to have accounted for error** | the readers' |
+| 432b1 | R3 | is very hard to say | **which is in its being** | the readers' |
+| 435a1 | R3 | case of alteration | **or media for there** | the readers' |
+| 417b10 | R4 | **knowing or understanding** | What in the case | the rules' |
+| 408a20 | R5 | parts of the body | is the soul identical | his own: **a ratio between the elements** |
+| 418b30 | R1 | not of course when | **when it is potentially** | the readers' |
+| 433b20 | R1 | within the province | **the examination of it** | the readers' |
+
+**R3 (a column's first line, placed by its share of the sentence).** On these six column starts John took the readers' word over R3's on five. The six were
+on the page because the readers doubted R3 there, so this does not say how often R3 is wrong. R3 is unchanged.
+
 ## A slip in the rule code
 
 `END` in `rules3.py` looks for `·` (U+00B7) and ASCII `;`. The corpus writes U+0387 and U+037E, so only a full stop ends a Greek
@@ -67,6 +87,20 @@ sentence. John's cards were made that way. Counting the others would change 45 n
 full stops, as the code does, so their answers say nothing on which is better. It is not on John's page: he is being asked about it apart, against cards he
 has already ruled on. Until he rules, the script stays as it is.
 It has since been tested on his 212 cards for the other translations: `raised-dot/README.md`.
+
+**What a ruling would change here.** Of the 16, ten already stand off the script's word, by the readers or by John: 405b15, 406a20, 414b30, 419a35, 419b1, 423b5,
+427b1, 432b1, 432b10 (by two words), 435a1. A ruling leaves those alone unless they are read again. Counting every stop lands nearer the settled word on eight
+of the ten, John's three among them, further on 419a35, and as near on 432b10. The other six stand on the script's word, all R3, and would move by 3 to 6
+words: 411a1, 411b1, 420b1, 421b1, 425b1, 426b1.
+
+| Number | Now | With every stop |
+|---|---|---|
+| 411a1 | of animal for not | of certain classes of |
+| 411b1 | is with the whole | whole i e whether |
+| 420b1 | There seems to be | of parallelism between what |
+| 421b1 | to smells only metaphorically | for example 'sweet' is |
+| 425b1 | directed at one and | the same moment to |
+| 426b1 | the case of colours | sense of taste and |
 
 ## Checks
 
