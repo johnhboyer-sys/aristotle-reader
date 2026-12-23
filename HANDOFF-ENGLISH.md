@@ -174,6 +174,11 @@ text) and all are applied. Not deployed. Files: `docs/english-sweep/da-smith/`.
   The other 36 column starts are entered where they already stood. All 36 were
   compared with the print: 23 are on the printed line, and 13 are estimates kept
   one line off it. `columns.json` marks each (`lines_from_print`).
+- **With Level columns off, Greek and English line up again in fewer places**: 45
+  rows before, 38 now, most of it in Book I (I.3 is now one long row). The reader
+  starts a row where an English column begins a paragraph; the old guesses often
+  fell on a paragraph, the printed numbers often do not. With Level columns on
+  (the default) the two sides are as level as before, or closer.
 
 **When this met main** (release branch built from main 6c251a5c19; the first two steps are done there)
 
