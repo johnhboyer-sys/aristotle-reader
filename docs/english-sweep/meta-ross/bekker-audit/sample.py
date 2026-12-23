@@ -10,7 +10,8 @@ if '--score' in sys.argv:
         y = Y[r['n']]; w = C[r['chapter']]['words']; q = (y.get('objection') or y)['i'] if r['how'].startswith('R3,') else y['i']
         if abs(q - r['i']) > 2: bad.append(r); print(r['n'], '|', r['how'], r['rule'], r['i'], ' '.join(w[r['i']:r['i'] + 5]), '| fresh', y['rule'], q, ' '.join(w[q:q + 5]), '|', r['greek'], '|', y['why'])
     print(f"same word {sum(((Y[r['n']].get('objection') or Y[r['n']]) if r['how'].startswith('R3,') else Y[r['n']])['i'] == r['i'] for r in pick)}, within 2 {len(pick) - len(bad)}, apart {len(bad)} of {len(pick)}"); sys.exit()
-old = {n for n, _ in json.load(open(f'{O}/sample.json'))} if RD else set(); pick = g.sample([r for r in R if not r['card'] and r['n'] not in old], 100)      # round 2, after the reread: none of round 1's numbers; pick.sort(key=lambda r: R.index(r)); json.dump([[r['n'], r['i']] for r in pick], open(sf, 'w'))
+# round 2, after the reread, takes none of round 1's numbers
+old = {n for n, _ in json.load(open(f'{O}/sample.json'))} if RD else set(); pick = g.sample([r for r in R if not r['card'] and r['n'] not in old], 100); pick.sort(key=lambda r: R.index(r)); json.dump([[r['n'], r['i']] for r in pick], open(sf, 'w'))
 for k, part in zip('34' if RD else '12', (pick[:50], pick[50:])):
     out = []
     for r in part:
