@@ -1,0 +1,329 @@
+[
+ {
+  "n": "698a5",
+  "i": 32,
+  "w": "walk others move in",
+  "rule": "R4",
+  "why": "κίνησιν ὁποιανοῦν = any sort of movement, after the bracket; 8/31 of 25-53",
+  "settled": true,
+  "better": {
+   "i": 25,
+   "w": "for some animals fly",
+   "why": "the line's own τὰ μὲν γὰρ πτήσει starts here; 'walk' is the next line's πορείᾳ"
+  }
+ },
+ {
+  "n": "698b5",
+  "i": 390,
+  "w": "each animal as a",
+  "rule": "R1",
+  "why": "ἕκαστόν τι δεῖ ἔχειν = each animal must have; 'it is plain that' before it is other lines', so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "698b20",
+  "i": 167,
+  "w": "what is thus immovable",
+  "rule": "R6",
+  "why": "μηδὲν εἶναι = be no; clause opens with τὸ οὕτως ἀκίνητον, after the earlier line's 'and'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "699a1",
+  "i": 276,
+  "w": "so stoutly as to",
+  "rule": "R3",
+  "why": "4/55 of 270-349",
+  "settled": true,
+  "better": {
+   "i": 272,
+   "w": "one blew gently or",
+   "why": "ῥιπτῇ τις = one blew; R3 cuts between 'or' and 'so stoutly'"
+  }
+ },
+ {
+  "n": "699a35",
+  "i": 315,
+  "w": "that which remains at",
+  "rule": "R1",
+  "why": "μένον = that which remains at rest",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "699b20",
+  "i": 116,
+  "w": "senses of the word",
+  "rule": "R4",
+  "why": "ὑφ' ἡμῶν = by us (140), after the line's other English; 21/23 of 78-119",
+  "settled": true,
+  "better": {
+   "i": 120,
+   "w": "the former is of",
+   "why": "τὸ μὲν γὰρ ἐξ ἀνάγκης starts here; R4's word is inside the earlier lines' clause"
+  }
+ },
+ {
+  "n": "700a10",
+  "i": 481,
+  "w": "be moved for example",
+  "rule": "R1",
+  "why": "κινήσεται = be moved",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "700a15",
+  "i": 557,
+  "w": "Or is this impossible",
+  "rule": "R7",
+  "why": "after 'earth ... thing' the words to the sentence end are mostly ἀπερείδεσθαι and τῶν ἔξω τι ἠρεμούντων",
+  "settled": true,
+  "better": {
+   "i": 561,
+   "w": "and must it not",
+   "why": "'Or is this impossible' is still ἢ ἀδύνατον of the line before; ἀλλ' ὑφ' ὧν starts here"
+  }
+ },
+ {
+  "n": "702b35",
+  "i": 303,
+  "w": "the extremes i e",
+  "rule": "R1",
+  "why": "τὰ ἄκρα = the extremes; only the one word ἀπερείδοιντο comes late, so no R4",
+  "settled": true,
+  "better": {
+   "i": 297,
+   "w": "For otherwise when the",
+   "why": "the line opens the sentence and 'For otherwise' is its γὰρ ἄν"
+  }
+ },
+ {
+  "n": "703a5",
+  "i": 9,
+  "w": "of movement- a definition",
+  "rule": "R1",
+  "why": "κινήσεως = of movement; the dash ends the R7 stretch",
+  "settled": true,
+  "better": {
+   "i": 17,
+   "w": "desire is the middle",
+   "why": "the aside between the dashes is the line before; ἐστὶν ἡ ὄρεξις τὸ μέσον starts here"
+  }
+ },
+ {
+  "n": "703a30",
+  "i": 372,
+  "w": "the animal organism must",
+  "rule": "R1",
+  "why": "τὸ ζῷον = the animal organism; three own words to three earlier, so no R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "703b1",
+  "i": 478,
+  "w": "and the remaining parts",
+  "rule": "R3",
+  "why": "36/49 of 427-496",
+  "settled": true,
+  "better": {
+   "i": 482,
+   "w": "live by continuity of",
+   "why": "ζῆν = live; 'the remaining parts' is τἆλλα of the line before"
+  }
+ },
+ {
+  "n": "703b25",
+  "i": 253,
+  "w": "an indication that the",
+  "rule": "R6",
+  "why": "ὅτι = that; clause opens with σημεῖον after the earlier line's 'while'; even split, so no R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "704b20",
+  "i": 103,
+  "w": "three pairs of two",
+  "rule": "R1",
+  "why": "συζυγίαι τρεῖς = three pairs; 'of two each' spells out 'pairs', so no R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "705a15",
+  "i": 144,
+  "w": "and in general that",
+  "rule": "R7",
+  "why": "ταῖς καμπαῖς = the joints, then ten words of the line before; next is καὶ ὅλως",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "705a20",
+  "i": 203,
+  "w": "change of position by",
+  "rule": "R4",
+  "why": "ἐλαχίστοις χρώμενον μέρεσι comes wholly after ποιεῖται τὴν μεταβολήν; 5/19 of 194-226",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "705a25",
+  "i": 282,
+  "w": "that which is active",
+  "rule": "R7",
+  "why": "'in it the distinction', then mostly τοῦ πεισομένου καί of the line before; ποιήσοντος = that which is active follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "706a15",
+  "i": 674,
+  "w": "all go forward in",
+  "rule": "R6",
+  "why": "ἐπὶ τὸ καταντικρύ = in the direction opposite; clause opens with πάντα προέρχονται after the earlier line's 'but'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "706b10",
+  "i": 228,
+  "w": "for man is the",
+  "rule": "R7",
+  "why": "ὁ ἄνθρωπος = man (225, after a comma, so no R6), then par excellence = μάλιστα of the line before; own clause follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "706b15",
+  "i": 284,
+  "w": "these parts are more",
+  "rule": "R4",
+  "why": "διὰ τὸ τὰς ἀρχάς comes last; 10/23 of 273-298",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "706b25",
+  "i": 104,
+  "w": "of parts right and",
+  "rule": "R1",
+  "why": "μερῶν = of parts; later lines' words follow at once, so no R7",
+  "settled": true,
+  "better": {
+   "i": 123,
+   "w": "each of them has",
+   "why": "only μερῶν stands early; ἑκατέρῳ, πάντα ταῦτα κοινὴν ἀρχὴν ἔχει starts here"
+  }
+ },
+ {
+  "n": "708a25",
+  "i": 160,
+  "w": "movement not sufficient for",
+  "rule": "R4",
+  "why": "αὕτη ἡ κίνησις comes after 'but also need to walk'; 10/27 of 147-181",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "709a1",
+  "i": 158,
+  "w": "becomes the hypotenuse of",
+  "rule": "R3",
+  "why": "3/14 of 151-183",
+  "settled": true,
+  "better": {
+   "i": 157,
+   "w": "it becomes the hypotenuse",
+   "why": "γίνεται = it becomes, and the clause starts here"
+  }
+ },
+ {
+  "n": "709a15",
+  "i": 353,
+  "w": "so that its leg",
+  "rule": "R7",
+  "why": "μέρος = part, then 'is long' is πολύ of the line before; ὥστε = so that",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "711a25",
+  "i": 178,
+  "w": "for the back leg",
+  "rule": "R1",
+  "why": "ἐκ τοῦ κεκάμφθαι τὸ σκέλος = for the back leg from being bent",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "711b15",
+  "i": 419,
+  "w": "forwards For these lead",
+  "rule": "R1",
+  "why": "ἐπὶ τὴν περιφέρειαν = forwards; the sentence ends at once, so no R7",
+  "settled": true,
+  "better": {
+   "i": 437,
+   "w": "The reason that they",
+   "why": "a whole sentence of earlier lines follows 'forwards'; διὰ τὴν αὐτὴν αἰτίαν starts here"
+  }
+ },
+ {
+  "n": "711b25",
+  "i": 555,
+  "w": "the hind legs too",
+  "rule": "R1",
+  "why": "καὶ τούτοις = the hind legs, too; 'for' is the line before's γάρ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "711b30",
+  "i": 618,
+  "w": "least better for their",
+  "rule": "R4",
+  "why": "πρὸς τὴν τοιαύτην λειτουργίαν comes last; 4/18 of 612-637",
+  "settled": true,
+  "better": {
+   "i": 613,
+   "w": "it is necessary or",
+   "why": "ἀναγκαῖον ἢ βέλτιον starts here; R4 cuts 'at least'"
+  }
+ },
+ {
+  "n": "712b1",
+  "i": 137,
+  "w": "hind limbs move in",
+  "rule": "R3",
+  "why": "7/13 of 129-143",
+  "settled": true,
+  "better": {
+   "i": 139,
+   "w": "move in this separate",
+   "why": "ποιοῦνται τὴν κίνησιν = move; R3 falls inside the line before's 'the hind limbs'"
+  }
+ },
+ {
+  "n": "713a25",
+  "i": 419,
+  "w": "otherwise than outwards",
+  "rule": "R7",
+  "why": "οὐχ οἷόν τε = cannot, then 'bend them' is the line before's; 'they' is its αὐτά; ἄλλως ἢ ἔξω follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "713b10",
+  "i": 157,
+  "w": "the reason that they",
+  "rule": "R1",
+  "why": "ἐστι διὰ τό = the reason ... is that; even split with 'they are bandy', so no R7",
+  "settled": true,
+  "better": null
+ }
+]
