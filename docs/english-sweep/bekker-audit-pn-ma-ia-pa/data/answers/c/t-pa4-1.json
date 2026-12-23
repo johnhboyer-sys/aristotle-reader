@@ -1,0 +1,508 @@
+[
+ {
+  "n": "676b5",
+  "i": 230,
+  "w": "just as it is",
+  "rule": "R1",
+  "why": "καθάπερ τἆλλα = just as … in all other; 'it is single' is repeated by the translator and counts for neither",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "676b25",
+  "i": 142,
+  "w": "vexing this part when",
+  "rule": "R1",
+  "why": "δάκνουσα = vexing; 'this part' only repeats 'that part', supplied, so own 1, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "677b1",
+  "i": 868,
+  "w": "its character should depend",
+  "rule": "R3",
+  "why": "18/25 of 38 words (841-878) = 27",
+  "settled": true,
+  "better": {
+   "i": 867,
+   "w": "on its character should",
+   "why": "868 cuts the phrase 'on its character' = ποιάν τιν' οὖσαν, whose participle opens this line"
+  }
+ },
+ {
+  "n": "677b10",
+  "i": 996,
+  "w": "according to locality and",
+  "rule": "R1",
+  "why": "τοῖς τόποις = according to locality; but the Greek words go with bile, whose English is 'one character in this part, another in that', so both places render them",
+  "settled": false,
+  "better": {
+   "i": 970,
+   "w": "in this part another",
+   "why": "χολὴν … διαφέρεσθαι τοῖς τόποις is rendered here of the bile"
+  }
+ },
+ {
+  "n": "677b15",
+  "i": 53,
+  "w": "the fat being suet",
+  "rule": "R6",
+  "why": "στεατώδης = being suet; the clause opens with this line's words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "678a10",
+  "i": 138,
+  "w": "channels through which the",
+  "rule": "R4",
+  "why": "εἰς τὰς φλέβας ἐκ τῆς κοιλίας comes last; 39/51 of 75 words (81-155) = 57",
+  "settled": true,
+  "better": {
+   "i": 143,
+   "w": "shall pass as it",
+   "why": "'channels through which' is δεῖ τι εἶναι δι' οὗ of the line before; this line's English begins at πορεύσεται"
+  }
+ },
+ {
+  "n": "679a15",
+  "i": 854,
+  "w": "These then are the",
+  "rule": "R5",
+  "why": "μόνον alone closes the sentence, 11 words of that sentence's English still follow 'the only one'; next clause Πλείω μὲν οὖν = These then are the reasons",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "679a35",
+  "i": 1170,
+  "w": "if we compare relative",
+  "rule": "R1",
+  "why": "τὰ μείζω πρὸς τὰ ἐλάττω = if we compare relative sizes; own 5, earlier 5 (is but small in proportion): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "680a15",
+  "i": 1939,
+  "w": "but there are several",
+  "rule": "R5",
+  "why": "χύδην, ἀνώνυμα close the sentence, 12 words of a14 (and which … its body) follow 'which have no name'; Ὄντων δὲ πλειόνων = but there are several",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "680a20",
+  "i": 2003,
+  "w": "there is a great",
+  "rule": "R1",
+  "why": "(οὐχ) ὁμοίως ἐδώδιμοι = there is a great difference in the edible qualities; 'For' is καὶ γάρ of a19; own 9, earlier 3 (of the flesh): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "680b15",
+  "i": 2476,
+  "w": "Now the necessary symmetry",
+  "rule": "R6",
+  "why": "μήν = Now, συνεχὲς εἶναι τὸ ᾠόν = were the ovum to form a continuous ring; the rest before it is supplied, so back to the clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "680b20",
+  "i": 2604,
+  "w": "one ovum of each",
+  "rule": "R7",
+  "why": "own 5 (were they an even number), earlier 18+ (would have to be arranged … symmetry): moves; κατὰ διάμετρον and ἐπ' follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "681b15",
+  "i": 3635,
+  "w": "it is quite plain",
+  "rule": "R1",
+  "why": "δηλονότι = it is quite plain; 'But' is δέ of b14 and 'besides these organs' is supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "681b25",
+  "i": 3778,
+  "w": "back would have interfered",
+  "rule": "R4",
+  "why": "διάστασιν εἰσιούσης τροφῆς comes after the hardness of the back; 13/21 of 33 words (3758-3790) = 20",
+  "settled": true,
+  "better": {
+   "i": 3774,
+   "w": "the hardness of the",
+   "why": "3778 splits this line's own phrase, which begins here"
+  }
+ },
+ {
+  "n": "682a30",
+  "i": 4367,
+  "w": "We have now done",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "682b25",
+  "i": 376,
+  "w": "spaces and so increase",
+  "rule": "R5",
+  "why": "four words close the sentence, 8 words of σκληρύνεται μᾶλλον follow (and so … bodies); 7/11 of 24 words (361-384) = 15",
+  "settled": true,
+  "better": {
+   "i": 367,
+   "w": "can yet draw their",
+   "why": "376 splits 'the insected spaces'; συνιόντα ἐς τὰς τομάς begins here"
+  }
+ },
+ {
+  "n": "683a35",
+  "i": 1143,
+  "w": "and by doing so",
+  "rule": "R7",
+  "why": "own 1 (then), earlier 3 (extend the legs): moves; are necessarily shot up follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "683b35",
+  "i": 119,
+  "w": "being so twisted as",
+  "rule": "R6",
+  "why": "περιφερές = convexity, and the clause opens with κάμπτουσι καὶ ἑλίσσουσιν; only κοῖλον comes late",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "684a10",
+  "i": 278,
+  "w": "the legs in the",
+  "rule": "R5",
+  "why": "γίνεται alone (depend) closes the sentence, 18 words of earlier lines follow; διὸ αἱ μὲν μαῖαι λεπτοσκελεῖς = the legs in the former",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "684b10",
+  "i": 51,
+  "w": "between these and the",
+  "rule": "R5",
+  "why": "four words close the sentence, 8 words of ἐντὸς τῶν ὀφθαλμῶν follow; 24/28 of 38 words (18-55) = 33",
+  "settled": true,
+  "better": {
+   "i": 56,
+   "w": "Now in all other",
+   "why": "51 is inside the line before's English; the line's next sentence begins here"
+  }
+ },
+ {
+  "n": "685b10",
+  "i": 1129,
+  "w": "either twining tentacles as",
+  "rule": "R1",
+  "why": "τοῖς ποσί = twining tentacles with μέν = either; 'as in some species' is τὰ μέν, shared by both lines, so it does not move",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "687a5",
+  "i": 1110,
+  "w": "have now been stated",
+  "rule": "R1",
+  "why": "εἴρηται = have now been stated; own 4, earlier 12 to the first semicolon, but no own words follow in the next part, so it stays",
+  "settled": true,
+  "better": {
+   "i": 1136,
+   "w": "and lastly why man",
+   "why": "all the line but εἴρηται stands here, after 22 words of a3-a4"
+  }
+ },
+ {
+  "n": "687a10",
+  "i": 1201,
+  "w": "suppose that his endowment",
+  "rule": "R4",
+  "why": "διὰ τὸ φρονιμώτατον εἶναι comes after his endowment with hands; 2/8 of 23 words (1195-1217) = 6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "687a20",
+  "i": 1376,
+  "w": "would put the most",
+  "rule": "R2",
+  "why": "ἐχρήσατο = would put to use; own 2, earlier 3 (the most organs), but only two own words (to use) would follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "687a25",
+  "i": 1460,
+  "w": "to that of all",
+  "rule": "R1",
+  "why": "τῶν ζῴων = to that of all other animals",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "687b20",
+  "i": 1888,
+  "w": "tool must be held",
+  "rule": "R4",
+  "why": "Καὶ διὰ τοῦτο καλεῖται μέγας stands far earlier (1814); 8/13 of 22 words (1874-1895) = 14",
+  "settled": true,
+  "better": {
+   "i": 1879,
+   "w": "the central part of",
+   "why": "1888 is in the line before's English; τὸ μέσον begins here"
+  }
+ },
+ {
+  "n": "687b25",
+  "i": 1940,
+  "w": "The arms in man",
+  "rule": "R1",
+  "why": "the line opens the sentence; αἱ καμπαὶ τῶν βραχιόνων",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "687b30",
+  "i": 2009,
+  "w": "such as are polydactylous",
+  "rule": "R4",
+  "why": "μόνον πρὸς τὴν πορείαν comes after to use their forefeet; 16/33 of 53 words (1983-2035) = 26",
+  "settled": true,
+  "better": {
+   "i": 2013,
+   "w": "to use their forefeet",
+   "why": "2009 is τοῖς πολυδακτύλοις of the line before; this line's English begins here"
+  }
+ },
+ {
+  "n": "688a15",
+  "i": 2240,
+  "w": "to such expansion in",
+  "rule": "R2",
+  "why": "πλατύν = to such expansion; own 3, earlier 3 (in this part): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "688a20",
+  "i": 2296,
+  "w": "the heart and neighbouring",
+  "rule": "R1",
+  "why": "περὶ τὴν καρδίαν; own 5, earlier 2 (require protection): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "689a10",
+  "i": 3231,
+  "w": "The proof of this",
+  "rule": "R2",
+  "why": "δειχθήσεται περὶ αὐτοῦ; own 8, earlier 8 (for the present … granted): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "689b5",
+  "i": 3652,
+  "w": "rate a small representative",
+  "rule": "R5",
+  "why": "four words close the sentence, 8 words of σημείου γ' follow (at any rate … of it); 14/18 of 26 words (3632-3657) = 20",
+  "settled": true,
+  "better": {
+   "i": 3643,
+   "w": "they have a kind",
+   "why": "3652 splits 'at any rate'; ἔχουσί τινα στόλον begins here"
+  }
+ },
+ {
+  "n": "689b30",
+  "i": 3994,
+  "w": "nature has given them",
+  "rule": "R6",
+  "why": "ἀπέδωκεν ἡ φύσις; the clause opens with this line's words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "690a5",
+  "i": 4112,
+  "w": "For in some of",
+  "rule": "R6",
+  "why": "γάρ = For opens the clause; αὐτῶν = of these animals",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "690a15",
+  "i": 4292,
+  "w": "but renders the act",
+  "rule": "R7",
+  "why": "own 1 (adds), earlier 3 (to the weight), 'of the foot' supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "690b5",
+  "i": 4672,
+  "w": "disease of any one",
+  "rule": "R1",
+  "why": "ἑνὸς μορίου πονήσαντος; own 6 (with would = ἦν), earlier 5 (extend to the whole organ): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "690b20",
+  "i": 121,
+  "w": "of the river crocodile",
+  "rule": "R4",
+  "why": "ἐν τῷ στόματι comes after the exception; 23/30 of 47 words (85-131) = 36",
+  "settled": true,
+  "better": {
+   "i": 117,
+   "w": "with the single exception",
+   "why": "121 is inside the phrase for πλὴν τοῦ κροκοδείλου, which begins here"
+  }
+ },
+ {
+  "n": "691a10",
+  "i": 469,
+  "w": "like the teeth of",
+  "rule": "R7",
+  "why": "own 4 (in the four-footed Ovipara), earlier 6 (are of the sharp interfitting kind): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "691a15",
+  "i": 533,
+  "w": "to the hardness of",
+  "rule": "R2",
+  "why": "σκληρότης = to the hardness; own 3, earlier 3 (of the integument): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "691b30",
+  "i": 1196,
+  "w": "same right as the",
+  "rule": "R4",
+  "why": "εἴ γε δεῖ τοῖς εἰρημένοις is put first, ἀλλὰ τὸ ἀνάλογον last; 18/33 of 52 words (1168-1219) = 28",
+  "settled": true,
+  "better": {
+   "i": 1208,
+   "w": "but only to have",
+   "why": "1196 is inside the line before's English; ἀλλὰ τὸ ἀνάλογον begins here"
+  }
+ },
+ {
+  "n": "692b5",
+  "i": 16,
+  "w": "or smaller development of",
+  "rule": "R2",
+  "why": "καὶ ἧττον = or smaller; own 2, earlier 2 (of parts), development supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "693b1",
+  "i": 653,
+  "w": "of these animals and",
+  "rule": "R3",
+  "why": "14/16 of 23 words (633-655) = 20",
+  "settled": true,
+  "better": {
+   "i": 656,
+   "w": "and as these wings",
+   "why": "653 is inside the phrase 'peculiarity of these animals'; διόπερ, with nearly all the line, begins here"
+  }
+ },
+ {
+  "n": "693b10",
+  "i": 785,
+  "w": "But while in all",
+  "rule": "R7",
+  "why": "own 2 (In birds), all the rest to 'number' earlier: moves to ἀλλὰ τοῖς μέν",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "694b15",
+  "i": 1696,
+  "w": "that their feet are",
+  "rule": "R7",
+  "why": "own 1 (are), earlier 4 (not meant for swimming): moves to οὐ στεγανόποδα",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "695a5",
+  "i": 1973,
+  "w": "its ischium extended but",
+  "rule": "R1",
+  "why": "βραχὺ τὸ ἰσχίον; own words to 'leg' outnumber earlier (as is the case in man and in quadrupeds): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "696a15",
+  "i": 615,
+  "w": "interval between them would",
+  "rule": "R2",
+  "why": "μεταξύ = interval between them; the 7 words after it are supplied, too few for R5: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "696b5",
+  "i": 1023,
+  "w": "For an operculum requires",
+  "rule": "R1",
+  "why": "ὅτι = For stands first, so the opening is not wholly late; the clause is this line's own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "696b15",
+  "i": 1160,
+  "w": "of all this reference",
+  "rule": "R1",
+  "why": "περὶ τούτων = of all this; own 3, then 'reference must be made' is the next line's: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "696b20",
+  "i": 1228,
+  "w": "with more force and",
+  "rule": "R2",
+  "why": "τὴν φύσιν μᾶλλον = with more force and rapidity, which renders τοιαύτην τὴν φύσιν of both lines and so counts as own: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "697a15",
+  "i": 1686,
+  "w": "characters which distinguish fishes",
+  "rule": "R4",
+  "why": "ἰχθύων γένος comes after ταύτας ἔχει τὰς διαφοράς; 4/13 of 12 words (1682-1693) = 4",
+  "settled": true,
+  "better": {
+   "i": 1682,
+   "w": "Such then are the",
+   "why": "the whole sentence is this line's; 1686 splits 'the characters'"
+  }
+ }
+]

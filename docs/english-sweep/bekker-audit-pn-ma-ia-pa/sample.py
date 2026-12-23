@@ -6,12 +6,17 @@ import json, os, random, sys
 O, D, NM, WK, N = sys.argv[1:6]; H = os.path.dirname(os.path.abspath(__file__)); R = json.load(open(f'{H}/result.json')); C = json.load(open(f'{O}/chapters.json')); g = random.Random('20261224' + NM); WK = WK.split(',')
 f = f'{D}/packets/{NM}'
 if '--score' in sys.argv:
-    want = json.load(open(f + '.json'))['want']; Y = {x['n']: x for x in json.load(open(sys.argv[-1]))}; pick = [r for r in R if r['n'] in want]; bad = []
+    want = json.load(open(f + '.json'))['want']; Y = {x['n']: x for x in json.load(open(sys.argv[-1]))}; pick = [r for r in R if r['n'] in want]
+    strict = own = real = 0
     for r in pick:
-        y = Y[r['n']]; o = y.get('objection'); w = C[r['chapter']]['words']; d = abs(y['i'] - r['i'])
-        if d > 2: bad.append(r); print(r['n'], r['how'], r['rule'], r['i'], '“' + ' '.join(w[r['i']:r['i'] + 5]), '” | fresh', y['rule'], y['i'], '“' + y['w'], '” | better, says the fresh:', o and o['i'], '| script', r['script'], r['script_rule'], '| readers', r['readers'], r['third'], '|', r['greek'], '|', y['why'])
-    k = [r for r in bad if (Y[r['n']].get('objection') or {}).get('i') is not None and abs(Y[r['n']]['objection']['i'] - r['i']) <= 2]
-    print(f"{NM}: same word {sum(Y[r['n']]['i'] == r['i'] for r in pick)}, within 2 {len(pick) - len(bad)}, apart {len(bad)} of {len(pick)} ({100 * len(bad) / len(pick):.0f}%); of the {len(bad)} apart, the fresh reader’s own better word is ours on {len(k)}"); sys.exit()
+        y = Y[r['n']]; o = (y.get('objection') or {}).get('i'); w = C[r['chapter']]['words']; d = abs(y['i'] - r['i'])
+        if d <= 2: continue
+        strict += 1; mine = o is not None and abs(o - r['i']) <= 2
+        if r['over_r3'] and mine: own += 1; continue
+        if r['over_r3'] and abs(y['i'] - r['rules_word']) <= 2: tag = 'R3’s word, no objection or another'
+        else: tag = 'APART'; real += 1
+        print(tag, r['n'], r['how'], r['rule'], r['i'], '“' + ' '.join(w[r['i']:r['i'] + 5]), '” | fresh', y['rule'], y['i'], '“' + y['w'], '” | its better', o, '| script', r['script'], r['script_rule'], '|', r['own'], '|', r['greek'], '|', y['why'][:140])
+    n_ = len(pick); print(f"{NM}: over two words apart, by the word given {strict} of {n_} ({100 * strict / n_:.0f}%). Of these {own} are column starts where the fresh reader gives R3’s word and names ours as better; {strict - own - real} where it gives R3’s word and does not; {real} ({100 * real / n_:.0f}%) are on another place altogether"); sys.exit()
 OPEN = WK == ['open']; pool = [r for r in R if r['how'] == 'open' and r['n'] not in ('469a25', '469a27', '437a19', '651b20', '664a12', '667b10', '672b10', '673a32', '673b1')] if OPEN else [r for r in R if r['work'] in WK and r['how'] not in ('open', 'chapter opening', 'chapter edge', 'by hand') and r['chapter'] == r['greek_chapter']]; pick = pool if OPEN else g.sample(pool, int(N)); pick.sort(key=R.index); out = []
 for r in pick:
     c = C[r['chapter']]; W = c['words']; L = [x[0] for x in c['greek']]; j = L.index(r['n']); q = 120 if r['top'] or r['script_rule'] in ('R4', 'R5') else 60; lo = max(0, r['i'] - g.randint(q, q + 70)); hi = min(len(W), r['i'] + g.randint(q, q + 70)); e, p = '', c['wstart'][lo]

@@ -1,0 +1,87 @@
+[
+ {
+  "n": "437a19",
+  "i": 750,
+  "w": "enough has been said",
+  "rule": "R1",
+  "why": "πρότερον εἴρηται = enough has been said already",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "469a25",
+  "i": 569,
+  "w": "the sensitive soul, together",
+  "rule": "R4",
+  "why": "μέσῳ τοῦ σώματος ... μορίων comes after the line's ἥ τε τῆς αἰσθητικῆς; 16/35 of words 546-596",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "469a27",
+  "i": 597,
+  "w": "But it follows by",
+  "rule": "R6",
+  "why": "κατὰ τὸν λόγον = by deduction; clause opens with this line's δέ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "651b20",
+  "i": 531,
+  "w": "The marrow also is",
+  "rule": "R1",
+  "why": "sentence start: καὶ ὁ μυελός = The marrow also",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "664a12",
+  "i": 1412,
+  "w": "So much, then, of",
+  "rule": "R6",
+  "why": "Περὶ = of (1415); 'So much, then' is ταύτῃ διωρίσθω and μὲν οὖν, this line's; the commas round 'then' not taken as a clause edge",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "667b10",
+  "i": 2532,
+  "w": "they are found on",
+  "rule": "R1",
+  "why": "φαίνεται = they are found; own 3, earlier 2 (on dissection): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "672b10",
+  "i": 1265,
+  "w": "The latter are separated",
+  "rule": "R1",
+  "why": "ταῦτα κεχωρισμένα = The latter are separated; sentence start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "673a32",
+  "i": 902,
+  "w": "The purposes, then, for",
+  "rule": "R1",
+  "why": "Τίνος ἕνεκεν = The purposes; sentence start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "673b1",
+  "i": 943,
+  "w": "points, and it is",
+  "rule": "R3",
+  "why": "8/18 of words 930-959",
+  "settled": true,
+  "better": {
+   "i": 944,
+   "w": "and it is of",
+   "why": "splits 'at these points', the line before; ἐξ ἧς = and it is of this"
+  }
+ }
+]

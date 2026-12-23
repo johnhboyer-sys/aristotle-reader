@@ -1,0 +1,608 @@
+[
+ {
+  "n": "676b5",
+  "i": 230,
+  "w": "just as it is",
+  "rule": "R1",
+  "why": "own (just as it is), \"single in\" is a supplied repeat: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "676b15",
+  "i": 340,
+  "w": "are precisely similar in",
+  "rule": "R2",
+  "why": "own 3 (are precisely similar), earlier 3 (in them all): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "676b25",
+  "i": 142,
+  "w": "vexing this part when",
+  "rule": "R1",
+  "why": "own 1 (vexing), earlier 0; \"this part\" is a supplied repeat of μόριον, already rendered: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "676b35",
+  "i": 314,
+  "w": "it to be present",
+  "rule": "R2",
+  "why": "own 6 (it to be present or absent), earlier at most 4 (in the whole genus, also ἁπάντων): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "677a5",
+  "i": 396,
+  "w": "by a considerable interval",
+  "rule": "R7",
+  "why": "own 2 (is separated), earlier 3 (as already mentioned): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "677a30",
+  "i": 772,
+  "w": "saying of old writers",
+  "rule": "R1",
+  "why": "λέγουσι τῶν ἀρχαίων = saying of old writers; \"It was therefore no bad\" is all earlier (Διὸ χαριέστατα), so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "677b15",
+  "i": 53,
+  "w": "the fat being suet",
+  "rule": "R1",
+  "why": "own 6 (the fat being suet or lard) and more shared, earlier 3 (of the former): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "678a15",
+  "i": 195,
+  "w": "to contain the roots",
+  "rule": "R1",
+  "why": "own 2 (to contain), earlier 2 (the roots): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "678b10",
+  "i": 249,
+  "w": "The Crustacea have teeth",
+  "rule": "R1",
+  "why": "own 4 (The Crustacea have teeth), earlier 2 (corresponding to): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "678b35",
+  "i": 571,
+  "w": "for these also are",
+  "rule": "R1",
+  "why": "own 2 (for these), earlier 1 (also): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "679a10",
+  "i": 769,
+  "w": "The reasons for this",
+  "rule": "R7",
+  "why": "own 1 (more), earlier 2 (use of = χρῆσθαι), \"it\" supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "679a25",
+  "i": 1041,
+  "w": "are in consequence cold",
+  "rule": "R7",
+  "why": "own 1 (having), earlier 2 (no blood): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "679a35",
+  "i": 1170,
+  "w": "if we compare relative",
+  "rule": "R1",
+  "why": "own 5 (if we compare relative sizes), earlier 5 (is but small in proportion): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "679b20",
+  "i": 1462,
+  "w": "with Whelks with the",
+  "rule": "R1",
+  "why": "κήρυκες = with Whelks; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "680a20",
+  "i": 2003,
+  "w": "there is a great",
+  "rule": "R1",
+  "why": "own 9 (there is a great difference in the edible qualities), earlier 3 (of the flesh): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "681a20",
+  "i": 3145,
+  "w": "they have no feeling",
+  "rule": "R1",
+  "why": "own 3 (they have no), earlier 1 (feeling): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "681b20",
+  "i": 3716,
+  "w": "by some is called",
+  "rule": "R2",
+  "why": "own 2 (by some), earlier 2 (is called): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "681b35",
+  "i": 3927,
+  "w": "and the channel through",
+  "rule": "R7",
+  "why": "own 1 (food), earlier 3 (is taken in): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "682b25",
+  "i": 367,
+  "w": "can yet draw their",
+  "rule": "R1",
+  "why": "own 10 (can yet draw their segments up into the insected spaces), earlier 8 (and so increase the hardness of their bodies): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "683a5",
+  "i": 640,
+  "w": "are provided with teeth",
+  "rule": "R1",
+  "why": "own 2 (are provided), earlier 2 (with teeth): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "683a10",
+  "i": 725,
+  "w": "and were their sting",
+  "rule": "R7",
+  "why": "own 1 (are = εἶναι), earlier 3 (made for flight = πτηνά): moves; if \"made\" goes with \"are\" it is a tie",
+  "settled": false,
+  "better": {
+   "i": 721,
+   "w": "are made for flight",
+   "why": "the count can equally be taken the other way"
+  }
+ },
+ {
+  "n": "683a15",
+  "i": 806,
+  "w": "they are small and",
+  "rule": "R1",
+  "why": "own 4 (they are small and), earlier 1 (weak): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "683a25",
+  "i": 991,
+  "w": "for cheapness makes a",
+  "rule": "R1",
+  "why": "own 2 (for cheapness), earlier 1 (makes): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "683a35",
+  "i": 1143,
+  "w": "and by doing so",
+  "rule": "R7",
+  "why": "own 1 (then = πάλιν), earlier 3 (extend the legs): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "683b20",
+  "i": 202,
+  "w": "just as do plants",
+  "rule": "R1",
+  "why": "own words throughout (just as do plants), earlier at most 1 (do): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "683b30",
+  "i": 63,
+  "w": "For while in some",
+  "rule": "R7",
+  "why": "own 2 (very considerably), earlier 3 (as regards size): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "684a30",
+  "i": 548,
+  "w": "So it is with",
+  "rule": "R7",
+  "why": "own 5 (in a more perfect condition), earlier 7 (to such animals as can use it): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "684b15",
+  "i": 134,
+  "w": "the hind part of",
+  "rule": "R1",
+  "why": "own 6 (the hind part of their body), earlier 5 (has been drawn up close): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "685a5",
+  "i": 458,
+  "w": "in the Poulps alone",
+  "rule": "R1",
+  "why": "own 3 (in the Poulps), earlier 2 (alone called): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "685b10",
+  "i": 1136,
+  "w": "or proboscises as in",
+  "rule": "R7",
+  "why": "own 2 (twining tentacles), earlier 4 (as in some species = τά): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "685b20",
+  "i": 1290,
+  "w": "in the Sepias and",
+  "rule": "R1",
+  "why": "own 6 (in the Sepias and the Poulps), earlier 5 (where it is very narrow): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "686a10",
+  "i": 202,
+  "w": "in such suitable proportions",
+  "rule": "R1",
+  "why": "own 2 (such suitable), earlier 2 (in ... proportions): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "686a20",
+  "i": 369,
+  "w": "to the oesophagus encircling",
+  "rule": "R1",
+  "why": "own 5 (to the oesophagus encircling them), earlier 5 (and keeping them from injury): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "686a30",
+  "i": 502,
+  "w": "easy task were this",
+  "rule": "R1",
+  "why": "own 3 (easy task were), earlier 1 (this): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "687a20",
+  "i": 1381,
+  "w": "to use and the",
+  "rule": "R7",
+  "why": "own 2 (would put), earlier 3 (the most organs): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "687a25",
+  "i": 1460,
+  "w": "to that of all",
+  "rule": "R1",
+  "why": "τῶν ζῴων = all other animals, stepping back over \"to that of\"; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "688a5",
+  "i": 2108,
+  "w": "on each forefoot though",
+  "rule": "R1",
+  "why": "own 3 (on each forefoot, shared with προσθίους), earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "688a15",
+  "i": 2240,
+  "w": "to such expansion in",
+  "rule": "R2",
+  "why": "own 3 (to such expansion), earlier 3 (in this part): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "688a20",
+  "i": 2296,
+  "w": "the heart and neighbouring",
+  "rule": "R1",
+  "why": "own 4 (the heart and neighbouring), earlier 3 (organs require protection): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "688b5",
+  "i": 2618,
+  "w": "In the elephant also",
+  "rule": "R1",
+  "why": "own 3 (In the elephant), earlier at most 1 (also): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "688b10",
+  "i": 2704,
+  "w": "and the dugs so",
+  "rule": "R7",
+  "why": "own 1 (dugs), earlier 2 (are numerous): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "688b20",
+  "i": 2860,
+  "w": "be placed lengthways and",
+  "rule": "R2",
+  "why": "own 2 (be placed), earlier 1 (lengthways): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "689a5",
+  "i": 3170,
+  "w": "of the fluid residue",
+  "rule": "R2",
+  "why": "own 3 (of the fluid), earlier 1 (residue): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "689a10",
+  "i": 3231,
+  "w": "The proof of this",
+  "rule": "R1",
+  "why": "own 9 (The proof of this will be given hereafter, but = δέ), earlier 8 (for the present let it taken for granted): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "689b30",
+  "i": 3994,
+  "w": "nature has given them",
+  "rule": "R6",
+  "why": "own 6 (nature has given them a tail, tail shared), earlier at most 5 (of some kind or other): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "690a5",
+  "i": 4115,
+  "w": "of these animals there",
+  "rule": "R7",
+  "why": "own 1 (For), earlier 2 (in some = τὰ μέν): moves; R6 back to \"For\" fails on the same count",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "690a15",
+  "i": 4289,
+  "w": "of the foot but",
+  "rule": "R7",
+  "why": "own 1 (adds), earlier 3 (to the weight), \"Such an addition\" supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "690a30",
+  "i": 4549,
+  "w": "be both long and",
+  "rule": "R1",
+  "why": "own 2 (be both), earlier 1 (long): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "690b5",
+  "i": 4672,
+  "w": "disease of any one",
+  "rule": "R1",
+  "why": "own 7 (disease of any one part; would extend = συμπαθὲς ἦν, both lines), earlier 4 (to the whole organ): stays; if \"would extend\" is earlier only, 5 to 6 and it moves",
+  "settled": false,
+  "better": {
+   "i": 4683,
+   "w": "whereas if the foot",
+   "why": "the count can equally be taken the other way"
+  }
+ },
+ {
+  "n": "691a5",
+  "i": 363,
+  "w": "the sensations of taste",
+  "rule": "R1",
+  "why": "own 4 (the sensations, tongueless animals), earlier 3 (of taste, have): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "691a10",
+  "i": 469,
+  "w": "like the teeth of",
+  "rule": "R7",
+  "why": "own 4 (in the four-footed Ovipara), earlier 6 (are of the sharp interfitting kind): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "691a15",
+  "i": 533,
+  "w": "to the hardness of",
+  "rule": "R2",
+  "why": "own 3 (to the hardness), earlier 3 (of the integument): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "691b25",
+  "i": 1109,
+  "w": "the mouth has been",
+  "rule": "R1",
+  "why": "own 8 (the mouth has been so framed by nature), earlier 5 (as to serve both purposes): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "692a20",
+  "i": 1518,
+  "w": "and the reason for",
+  "rule": "R7",
+  "why": "own 1 (smaller), earlier 2 (in others): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "692a25",
+  "i": 1607,
+  "w": "We have now done",
+  "rule": "R7",
+  "why": "own 3 (of natural heat), earlier 4 (and scantiness of blood): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "692b5",
+  "i": 16,
+  "w": "or smaller development of",
+  "rule": "R2",
+  "why": "own 2 (or smaller), earlier 2 (of parts), \"development\" supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "693b10",
+  "i": 785,
+  "w": "But while in all",
+  "rule": "R7",
+  "why": "own 2 (In birds), earlier about 20 (then, as in those other ... four in number): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "693b20",
+  "i": 964,
+  "w": "the vent and to",
+  "rule": "R1",
+  "why": "own 2 (the vent), earlier at most 1 (to): stays; the \"to\" before it is πρός of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "694b15",
+  "i": 1696,
+  "w": "that their feet are",
+  "rule": "R7",
+  "why": "own 1 (are = εἶναι), earlier 4 (not meant for swimming): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "695a5",
+  "i": 1973,
+  "w": "its ischium extended but",
+  "rule": "R1",
+  "why": "own 14 (its ischium, but a short way, the fundament, and then immediately came the leg), earlier 11 (extended, from, as is the case in man and in quadrupeds): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "695a10",
+  "i": 2045,
+  "w": "these legs being replaced",
+  "rule": "R2",
+  "why": "own 4 (these legs being replaced), earlier 2 (by wings): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "695b10",
+  "i": 113,
+  "w": "there may be of",
+  "rule": "R2",
+  "why": "own 3 (there may be), earlier 3 (of like nature): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "696a10",
+  "i": 525,
+  "w": "these serpent-like fishes being",
+  "rule": "R1",
+  "why": "own 3 (these serpent-like fishes), earlier 2 (being without): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "696a15",
+  "i": 625,
+  "w": "On the other hand",
+  "rule": "R7",
+  "why": "own 3 (interval between them), earlier 7 (would be just as great an evil = the apodosis μόγις ἂν ἐκινοῦντο carried over with διά): moves; if those words are only supplied it stays",
+  "settled": false,
+  "better": {
+   "i": 615,
+   "w": "interval between them would",
+   "why": "the count can equally be taken the other way"
+  }
+ },
+ {
+  "n": "696b20",
+  "i": 1233,
+  "w": "than such as are",
+  "rule": "R7",
+  "why": "own 2 (with more), earlier 3 (force and rapidity = τοιαύτην): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "697a25",
+  "i": 1818,
+  "w": "in front of the",
+  "rule": "R7",
+  "why": "own 1 (This), earlier 2 (is placed): moves",
+  "settled": true,
+  "better": null
+ }
+]
