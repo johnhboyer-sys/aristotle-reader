@@ -1,0 +1,694 @@
+{
+ "book": 3,
+ "lecture": 15,
+ "ross": [
+  [
+   "1002b33",
+   "the question whether the elements",
+   "διαπορῆσαι πότερον δυνάμει",
+   "high",
+   ""
+  ],
+  [
+   "1002b34",
+   "If in some other way, there",
+   "εἰ μὲν γὰρ ἄλλως πως",
+   "high",
+   ""
+  ],
+  [
+   "1003a1",
+   "for the potency is prior",
+   "πρότερον γὰρ ἡ δύναμις",
+   "high",
+   ""
+  ],
+  [
+   "1003a2",
+   "and it is not necessary",
+   "τὸ δὲ δυνατὸν οὐκ ἀναγκαῖον",
+   "high",
+   ""
+  ],
+  [
+   "1003a3",
+   "it is possible that everything",
+   "ἐνδέχεται μηθὲν εἶναι",
+   "high",
+   "the if-clause opens with three words on 1003a2, so it starts there"
+  ],
+  [
+   "1003a4",
+   "For even that which is not yet",
+   "δυνατὸν γὰρ εἶναι καὶ τὸ μήπω ὄν",
+   "high",
+   ""
+  ],
+  [
+   "1003a5",
+   "but nothing that is incapable",
+   "οὐθὲν δὲ γίγνεται τῶν εἶναι ἀδυνάτων",
+   "high",
+   ""
+  ],
+  [
+   "1003a6",
+   "(12) We must not only raise",
+   "οὖν τὰς ἀπορίας ἀναγκαῖον ἀπορῆσαι",
+   "high",
+   ""
+  ],
+  [
+   "1003a7",
+   "but also ask whether they",
+   "πότερον καθόλου εἰσὶν",
+   "high",
+   ""
+  ],
+  [
+   "1003a8",
+   "If they are universal, they",
+   "μὲν γὰρ καθόλου",
+   "high",
+   ""
+  ],
+  [
+   "1003a9",
+   "indicates not a 'this'",
+   "τόδε τι σημαίνει ἀλλὰ τοιόνδε",
+   "high",
+   "the clause opens with four words on 1003a8; broken before its verb"
+  ],
+  [
+   "1003a10",
+   "And if we are",
+   "ἔσται τόδε τι καὶ ἓν θέσθαι",
+   "high",
+   ""
+  ],
+  [
+   "1003a11",
+   "Socrates will be several animals",
+   "ἔσται ζῷα ὁ Σωκράτης",
+   "high",
+   ""
+  ],
+  [
+   "1003a12",
+   "if each of these indicates",
+   "εἴπερ σημαίνει ἕκαστον",
+   "high",
+   ""
+  ],
+  [
+   "1003a13",
+   "these results follow",
+   "ταῦτα συμβαίνει",
+   "high",
+   "the if-clause opens with three words on 1003a12, so it starts there"
+  ],
+  [
+   "1003a14",
+   "but of the nature of individuals",
+   "ἀλλ’ ὡς τὰ καθ’ ἕκαστα",
+   "high",
+   ""
+  ],
+  [
+   "1003a15",
+   "for the knowledge of anything",
+   "γὰρ ἡ ἐπιστήμη πάντων",
+   "high",
+   ""
+  ],
+  [
+   "1003a16",
+   "there must be other principles",
+   "τῶν ἀρχῶν",
+   "low",
+   "Ross turns the order round: the if-clause (1003a16-17) comes first and stands in the row before, and these words are half of 1003a15; 'prior to them' is this line's τῶν ἀρχῶν"
+  ],
+  [
+   "1003a17",
+   "namely those that are universally",
+   "ἔσεσθαι αὐτῶν ἐπιστήμη",
+   "low",
+   "Ross puts this line's own words earlier ('if there is to be knowledge of the principles', in the row of 1003a15); his last clause, which renders 1003a16, is left for the last line"
+  ]
+ ],
+ "starts": [
+  {
+   "line": "1002b32",
+   "gr": "σύνεγγυς δὲ τούτων ἐστὶ",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.2",
+    "M1:2.2.2.1.2.2.3.2.2.1"
+   ],
+   "ross_line": "1002b32",
+   "ross_at": "(13) Closely connected with this",
+   "moerbeke": "His autem affine est quaerere",
+   "pointer": [
+    "456",
+    "his autem affine est quaerere"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 456, the Latin Aristotle and the Greek agree. The first member, the raising of the question, begins at the same words: Aristotle has no remark before the question itself."
+  },
+  {
+   "line": "1002b34",
+   "gr": "εἰ μὲν γὰρ ἄλλως πως",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.2.2"
+   ],
+   "ross_line": "1002b34",
+   "ross_at": "If in some other way",
+   "moerbeke": "Nam si aliter",
+   "pointer": [
+    "520",
+    "nam si aliter"
+   ],
+   "conf": "high",
+   "why": "His words, the Latin Aristotle and the Greek agree; n. 520 expounds what follows."
+  },
+  {
+   "line": "1003a2",
+   "gr": "εἰ δ’ ἔστι",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.2.3"
+   ],
+   "ross_line": "1003a2",
+   "ross_at": "But if the elements exist",
+   "moerbeke": "Si vero potestate sunt elementa",
+   "pointer": [
+    "521",
+    "si vero"
+   ],
+   "conf": "high",
+   "why": "His words (fuller in n. 519, 'si vero potestate'), the Latin Aristotle and the Greek agree; n. 521 expounds what follows."
+  },
+  {
+   "line": "1003a6",
+   "gr": "καὶ",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.3",
+    "M1:2.2.2.1.2.2.3.2.3.1"
+   ],
+   "ross_line": "1003a7",
+   "ross_at": "but also ask whether they",
+   "moerbeke": "Et utrum universalia sint",
+   "pointer": [
+    "523",
+    "et utrum"
+   ],
+   "conf": "high",
+   "why": "The Latin 'et utrum' is the καὶ at the end of 1003a6 with πότερον in 1003a7. The first member, the raising of the question, begins at the same words: nothing stands before the question."
+  },
+  {
+   "line": "1003a8",
+   "gr": "μὲν γὰρ καθόλου",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.3.2"
+   ],
+   "ross_line": "1003a8",
+   "ross_at": "If they are universal, they",
+   "moerbeke": "Nam si universalia",
+   "pointer": [
+    "524",
+    "nam si"
+   ],
+   "conf": "high",
+   "why": "The clause opens with εἰ, the last word of 1003a7; the validator cannot take that word alone (εἰσὶν begins the same way), so the row starts at the next word. N. 523 has 'nam si universalia' and n. 524 expounds what follows."
+  },
+  {
+   "line": "1003a9",
+   "gr": "εἰ δ’",
+   "ids": [],
+   "ross_line": "1003a10",
+   "ross_at": "And if we are",
+   "moerbeke": "Sed si est hoc aliquid",
+   "pointer": [
+    "526",
+    "sed si est"
+   ],
+   "conf": "high",
+   "why": "No id begins here. In n. 526 he opens the reply to one who would grant that a common predicate signifies a this; the Latin Aristotle and the Greek agree."
+  },
+  {
+   "line": "1003a13",
+   "gr": "εἰ δὲ μὴ καθόλου",
+   "ids": [
+    "M1:2.2.2.1.2.2.3.2.3.3"
+   ],
+   "ross_line": "1003a13",
+   "ross_at": "if they are not universals",
+   "moerbeke": "Si autem non universalia",
+   "pointer": [
+    "527",
+    "si autem"
+   ],
+   "conf": "high",
+   "why": "His words (fuller in n. 523, 'si autem non universalia'), the Latin Aristotle and the Greek agree; n. 527 expounds what follows."
+  }
+ ],
+ "paras": [
+  {
+   "n": "519",
+   "from": "1002b32",
+   "to": "1002b34",
+   "conf": "high",
+   "why": "Divides the text, then expounds the question whether the elements are in potency or in some other way."
+  },
+  {
+   "n": "520",
+   "from": "1002b34",
+   "to": "1003a2",
+   "conf": "high",
+   "why": "The argument from 'nam si aliter' to the possible not being necessarily actual."
+  },
+  {
+   "n": "521",
+   "from": "1003a2",
+   "to": "1003a6",
+   "conf": "high",
+   "why": "The contrary argument, and at the end the summing up ('concludit epilogando') of 1003a5-6."
+  },
+  {
+   "n": "522",
+   "from": "1003a2",
+   "to": "1003a6",
+   "conf": "medium",
+   "why": "His own note on where the question of potency and act is settled. It looks to the whole question from 1002b32; put with the paragraph before it so as not to go back."
+  },
+  {
+   "n": "523",
+   "from": "1003a6",
+   "to": "1003a7",
+   "conf": "high",
+   "why": "Divides the text, then states the question whether the principles are universal or singular."
+  },
+  {
+   "n": "524",
+   "from": "1003a7",
+   "to": "1003a9",
+   "conf": "high",
+   "why": "The argument that they are not universal: no common predicate signifies a this."
+  },
+  {
+   "n": "525",
+   "from": "1003a8",
+   "to": "1003a9",
+   "conf": "high",
+   "why": "The minor premise (1003a9, substance is a this) and the conclusion (1003a8, they will not be substances)."
+  },
+  {
+   "n": "526",
+   "from": "1003a9",
+   "to": "1003a13",
+   "conf": "high",
+   "why": "The reply to one who grants that a common predicate is a this, with the closing words 'ea contingunt' of 1003a13."
+  },
+  {
+   "n": "527",
+   "from": "1003a13",
+   "to": "1003a17",
+   "conf": "high",
+   "why": "The contrary argument, to the end of the book."
+  },
+  {
+   "n": "528",
+   "from": "1003a13",
+   "to": "1003a17",
+   "conf": "medium",
+   "why": "His own note: where the question is settled, and why the last argument does not hold. The first sentence looks to the whole question from 1003a6, the rest answers these lines."
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "519",
+   "la": "et utrum universalia",
+   "en": "And there is also the problem",
+   "greek": [
+    [
+     "1003a6",
+     "καὶ"
+    ],
+    [
+     "1003a7",
+     "πότερον καθόλου εἰσὶν"
+    ]
+   ]
+  },
+  {
+   "n": "519",
+   "la": "nam si aliter",
+   "en": "If they exist",
+   "greek": [
+    [
+     "1002b34",
+     "εἰ μὲν γὰρ ἄλλως πως"
+    ]
+   ]
+  },
+  {
+   "n": "519",
+   "la": "si vero potestate",
+   "en": "But if the elements",
+   "greek": [
+    [
+     "1003a2",
+     "εἰ δ’ ἔστι"
+    ],
+    [
+     "1003a3",
+     "δυνάμει"
+    ]
+   ]
+  },
+  {
+   "n": "519",
+   "la": "aliquo alio modo",
+   "en": "in some other way",
+   "greek": [
+    [
+     "1002b33",
+     "τιν’ ἕτερον"
+    ],
+    [
+     "1002b34",
+     "τρόπον"
+    ]
+   ]
+  },
+  {
+   "n": "520",
+   "la": "nam si aliter",
+   "en": "If they exist",
+   "greek": [
+    [
+     "1002b34",
+     "εἰ μὲν γὰρ ἄλλως πως"
+    ]
+   ]
+  },
+  {
+   "n": "520",
+   "la": "essent aliter",
+   "en": "in some other way",
+   "greek": [
+    [
+     "1002b34",
+     "ἄλλως πως"
+    ]
+   ]
+  },
+  {
+   "n": "520",
+   "la": "aliquid esset prius principiis",
+   "en": "there would be something prior to principles",
+   "greek": [
+    [
+     "1002b34",
+     "πρότερόν τι ἔσται τῶν ἀρχῶν"
+    ]
+   ]
+  },
+  {
+   "n": "521",
+   "la": "si vero",
+   "en": "But if the elements",
+   "greek": [
+    [
+     "1003a2",
+     "εἰ δ’ ἔστι"
+    ]
+   ]
+  },
+  {
+   "n": "521",
+   "la": "nihil sit entium",
+   "en": "no beings exist",
+   "greek": [
+    [
+     "1003a3",
+     "μηθὲν εἶναι τῶν ὄντων"
+    ]
+   ]
+  },
+  {
+   "n": "521",
+   "la": "nondum est ens",
+   "en": "does not yet exist",
+   "greek": [
+    [
+     "1003a4",
+     "μήπω ὄν"
+    ]
+   ]
+  },
+  {
+   "n": "521",
+   "la": "necessarium est dubitare de principiis",
+   "en": "it is necessary to inquire about the principles",
+   "greek": [
+    [
+     "1003a6",
+     "ἀναγκαῖον ἀπορῆσαι περὶ τῶν ἀρχῶν"
+    ]
+   ]
+  },
+  {
+   "n": "523",
+   "la": "et utrum",
+   "en": "And here is also the problem",
+   "greek": [
+    [
+     "1003a6",
+     "καὶ"
+    ],
+    [
+     "1003a7",
+     "πότερον"
+    ]
+   ]
+  },
+  {
+   "n": "523",
+   "la": "nam si universalia",
+   "en": "For if they are universals",
+   "greek": [
+    [
+     "1003a8",
+     "μὲν γὰρ καθόλου"
+    ]
+   ]
+  },
+  {
+   "n": "523",
+   "la": "si autem non universalia",
+   "en": "However, if they are not universals",
+   "greek": [
+    [
+     "1003a13",
+     "εἰ δὲ μὴ καθόλου"
+    ]
+   ]
+  },
+  {
+   "n": "524",
+   "la": "nam si",
+   "en": "For if they are",
+   "greek": [
+    [
+     "1003a8",
+     "μὲν γὰρ"
+    ]
+   ]
+  },
+  {
+   "n": "524",
+   "la": "significat hoc aliquid",
+   "en": "signifies a particular thing",
+   "greek": [
+    [
+     "1003a9",
+     "τόδε τι σημαίνει"
+    ]
+   ]
+  },
+  {
+   "n": "524",
+   "la": "tale sive quale",
+   "en": "such and such a thing or of what sort a thing is",
+   "greek": [
+    [
+     "1003a9",
+     "τοιόνδε"
+    ]
+   ]
+  },
+  {
+   "n": "525",
+   "la": "substantia significat hoc aliquid",
+   "en": "substance signifies a particular thing",
+   "greek": [
+    [
+     "1003a9",
+     "ἡ δ’ οὐσία τόδε τι"
+    ]
+   ]
+  },
+  {
+   "n": "525",
+   "la": "non sunt substantiae",
+   "en": "they are not substances",
+   "greek": [
+    [
+     "1003a8",
+     "οὐκ ἔσονται οὐσίαι"
+    ]
+   ]
+  },
+  {
+   "n": "526",
+   "la": "sed si est",
+   "en": "But if it is",
+   "greek": [
+    [
+     "1003a9",
+     "εἰ δ’"
+    ],
+    [
+     "1003a10",
+     "ἔσται"
+    ]
+   ]
+  },
+  {
+   "n": "527",
+   "la": "si autem",
+   "en": "However, if they are not",
+   "greek": [
+    [
+     "1003a13",
+     "εἰ δὲ μὴ"
+    ]
+   ]
+  },
+  {
+   "n": "527",
+   "la": "omnes scientiae sint universales",
+   "en": "all sciences are universal",
+   "greek": [
+    [
+     "1003a14",
+     "καθόλου"
+    ],
+    [
+     "1003a15",
+     "γὰρ ἡ ἐπιστήμη πάντων"
+    ]
+   ]
+  },
+  {
+   "n": "527",
+   "la": "non erunt scibilia",
+   "en": "they would not be knowable",
+   "greek": [
+    [
+     "1003a14",
+     "οὐκ ἔσονται ἐπιστηταί"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "522",
+   "la": "in nono huius",
+   "en": "in Book IX",
+   "work": "Meta",
+   "cited": "1049b10",
+   "lines": [
+    "1049b10",
+    "1049b27"
+   ],
+   "en_from": "To all such potency, then",
+   "en_to": "the mover already exists actually.",
+   "conf": "high",
+   "why": "IX 8: act is prior to potency in formula and substance, and in time in one sense only; the particular thing that comes to be is first in potency."
+  },
+  {
+   "n": "522",
+   "la": "in duodecimo huius",
+   "en": "in Book XII",
+   "work": "Meta",
+   "cited": "1071b19",
+   "lines": [
+    "1071b12",
+    "1071b22"
+   ],
+   "en_from": "But if there is something which is capable",
+   "en_to": "Therefore they must be actuality.",
+   "conf": "medium",
+   "why": "XII 6: there must be a principle whose very essence is actuality. Rowan's number 2500 points a little further on, to the doubt at 1071b22 whether potency is prior."
+  },
+  {
+   "n": "524",
+   "la": "in quinto huius",
+   "en": "in Book V",
+   "work": "Meta",
+   "cited": "1020a33",
+   "lines": [
+    "1020a33",
+    "1020b1"
+   ],
+   "en_from": "'Quality' means",
+   "en_to": "the essential differentia is a quality.",
+   "conf": "high",
+   "why": "V 14: the first sense of quality is the differentia of the substance, his 'substantialis qualitas'."
+  },
+  {
+   "n": "525",
+   "la": "in praedicamentis",
+   "en": "in the Categories",
+   "work": "Cat",
+   "cited": "2a11",
+   "lines": [
+    "2a11",
+    "2a19"
+   ],
+   "en_from": "Substance, in the truest",
+   "en_to": "are termed secondary substances.",
+   "conf": "high",
+   "why": "'Maxime et proprie substantiae dicuntur' is 2a11. That first substances truly signify a this is said at 3b10-13, which he may also have in mind."
+  },
+  {
+   "n": "528",
+   "la": "in septimo huius",
+   "en": "in Book VII",
+   "work": "Meta",
+   "cited": "1038b35",
+   "lines": [
+    "1038b34",
+    "1039a3"
+   ],
+   "en_from": "If, then, we view the matter",
+   "en_to": "especially the 'third man'.",
+   "conf": "medium",
+   "why": "VII 13 concludes that no universal is a substance and no common predicate signifies a this. That what is common is not a principle comes nearer in VII 16, 1040b16-27; the reference is to the discussion as a whole."
+  }
+ ],
+ "doubts": [
+  "1003a7: the passage 'nam si universalia' (n. 524) begins at εἰ, the last word of 1003a7. The tool reads εἰ there as standing twice, because of εἰσὶν, so the start and its marks are given from μὲν γὰρ in 1003a8.",
+  "1003a15-17: Ross puts ἄνπερ μέλλῃ ἔσεσθαι αὐτῶν ἐπιστήμη before ὥστ’ ἔσονται ἀρχαὶ ἕτεραι, so the English beside the last two lines does not render those lines word for word.",
+  "n. 519: Rowan's cross-reference 'Third (501)' looks like a slip for 521, where the third part is expounded.",
+  "n. 521: the draft division begins the part on universal and singular at 'et utrum' (1003a6), as Aquinas does, and n. 521 takes 'has igitur dubitationes quaerere necesse est' (1003a5-6) as the close of the part before. In the Greek (ταύτας τε οὖν … καὶ πότερον) and in Ross ('We must not only … but also') that clause and the new question are one sentence, so the part begins in the middle of it.",
+  "n. 521: Rowan has 'beings will not exist' for 'erunt non entia', which says of the principles that they will be non-beings.",
+  "n. 521: Rowan's 'in summing this tip' looks like a slip for 'in summing this up'.",
+  "n. 523: Rowan heads the paragraph 'And here is also the problem'; his n. 519 and his text of Aristotle have 'And there is also the problem'.",
+  "n. 524: Rowan's last sentence, 'a particular thing does not signify anything common', turns round the Latin 'nullum communium significat hoc aliquid' (nothing common signifies a particular thing).",
+  "n. 524: Rowan's 'onein-many' looks like a slip for 'one-in-many'.",
+  "n. 525: Rowan's English has a stray opening quotation mark before 'for substances of this kind'."
+ ]
+}

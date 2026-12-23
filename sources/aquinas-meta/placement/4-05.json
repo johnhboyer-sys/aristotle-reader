@@ -1,0 +1,781 @@
+{
+ "book": 4,
+ "lecture": 5,
+ "ross": [
+  [
+   "1005a19",
+   "We must state whether",
+   "Λεκτέον δὲ πότερον",
+   "high",
+   ""
+  ],
+  [
+   "1005a20",
+   "to inquire into the truths",
+   "τῶν ἐν τοῖς μαθήμασι",
+   "high",
+   "περί τε, two words at the end of a19, goes with this line"
+  ],
+  [
+   "1005a21",
+   "and into substance.",
+   "τῆς οὐσίας",
+   "high",
+   "καὶ περὶ, two words at the end of a20, goes with this line"
+  ],
+  [
+   "1005a22",
+   "for these truths hold good",
+   "ἅπασι γὰρ ὑπάρχει",
+   "medium",
+   "Ross puts the inquiry (σκέψις, a22) before 'one science … the philosopher' (a21); his sentence is kept whole on a21"
+  ],
+  [
+   "1005a23",
+   "and not for some special",
+   "ἀλλ’ οὐ γένει τινὶ",
+   "high",
+   "οὖσιν, one word, stays with a22"
+  ],
+  [
+   "1005a24",
+   "And all men use them",
+   "μὲν πάντες",
+   "high",
+   "καὶ χρῶνται, two words at the end of a23, goes with this line"
+  ],
+  [
+   "1005a25",
+   "But men use them just",
+   "ἐπὶ τοσοῦτον δὲ χρῶνται",
+   "high",
+   ""
+  ],
+  [
+   "1005a26",
+   "that is, as far as",
+   "δ’ ἔστιν ὅσον ἐπέχει",
+   "high",
+   "τοῦτο at the end of a25 goes with this line"
+  ],
+  [
+   "1005a27",
+   "Therefore since these truths",
+   "ὥστ’ ἐπεὶ δῆλον",
+   "high",
+   ""
+  ],
+  [
+   "1005a28",
+   "(for this is what is common",
+   "αὐτοῖς τὸ κοινόν",
+   "high",
+   "(τοῦτο γὰρ, two words at the end of a27, goes with this line"
+  ],
+  [
+   "1005a29",
+   "belongs the inquiry into these",
+   "τούτων ἐστὶν ἡ θεωρία",
+   "high",
+   ""
+  ],
+  [
+   "1005a30",
+   "tries to say anything",
+   "ἐγχειρεῖ λέγειν τι",
+   "high",
+   ""
+  ],
+  [
+   "1005a31",
+   "neither the geometer nor",
+   "οὔτε γεωμέτρης",
+   "high",
+   ""
+  ],
+  [
+   "1005a32",
+   "and their procedure was intelligible",
+   "εἰκότως τοῦτο δρῶντες",
+   "medium",
+   "τοῦτο δρῶντες could also be 'have done so', in the clause before"
+  ],
+  [
+   "1005a33",
+   "and about being. But since",
+   "καὶ περὶ τοῦ ὄντος",
+   "high",
+   "φύσεως σκοπεῖν, two words, stays with a32"
+  ],
+  [
+   "1005a34",
+   "who is above even",
+   "τις ἀνωτέρω",
+   "medium",
+   "'there is one kind of thinker' already renders τις; broken at the relative clause"
+  ],
+  [
+   "1005a35",
+   "the discussion of these truths",
+   "καὶ ἡ",
+   "medium",
+   "Ross turns the order round: 'discussion of these truths' is b1, 'him whose inquiry is universal' is a35; the clause is kept whole here"
+  ],
+  [
+   "1005b1",
+   "Physics also is a kind",
+   "ἔστι δὲ σοφία τις καὶ ἡ φυσική",
+   "medium",
+   "the first words of b1 are Englished in the clause on a35"
+  ],
+  [
+   "1005b2",
+   "but it is not the first kind",
+   "ἀλλ’ οὐ πρώτη",
+   "high",
+   ""
+  ],
+  [
+   "1005b3",
+   "the terms on which truth",
+   "περὶ τῆς ἀληθείας ὃν τρόπον",
+   "high",
+   ""
+  ],
+  [
+   "1005b4",
+   "are due to a want of training",
+   "τῶν ἀναλυτικῶν τοῦτο δρῶσιν",
+   "high",
+   "δι’ ἀπαιδευσίαν, two words at the end of b3, goes with this line"
+  ],
+  [
+   "1005b5",
+   "already when they come",
+   "ἥκειν προεπισταμένους",
+   "medium",
+   "'know' (προεπισταμένους) comes earlier in Ross, with b4"
+  ],
+  [
+   "1005b6",
+   "Evidently then it belongs",
+   "οὖν τοῦ φιλοσόφου",
+   "medium",
+   "ὅτι μὲν at the end of b5 goes with this line; 'Evidently' is δῆλον, b8, which Ross puts first"
+  ],
+  [
+   "1005b7",
+   "to inquire also into the principles",
+   "καὶ περὶ τῶν συλλογιστικῶν ἀρχῶν ἐστὶν ἐπισκέψασθαι",
+   "high",
+   "ᾗ πέφυκεν, two words, stays with b6"
+  ],
+  [
+   "1005b8",
+   "But he who knows best",
+   "τὸν μάλιστα γνωρίζοντα",
+   "high",
+   "δῆλον, one word, is Englished at b6"
+  ]
+ ],
+ "ross_end": "about each genus must be",
+ "starts": [
+  {
+   "line": "1005a19",
+   "gr": "Λεκτέον δὲ πότερον",
+   "ids": [
+    "M2:0.1.2.3",
+    "M2:0.1.2.3.1",
+    "M2:0.1.2.3.1.1"
+   ],
+   "ross_line": "1005a19",
+   "ross_at": "We must state whether",
+   "moerbeke": "Dicendum autem, utrum unius",
+   "pointer": [
+    "534",
+    "dicendum est autem utrum unius"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 534; the general part and the raising of the question begin at the same words, since the question itself is the first member."
+  },
+  {
+   "line": "1005a21",
+   "gr": "φανερὸν δὴ ὅτι",
+   "ids": [
+    "M2:0.1.2.3.1.2"
+   ],
+   "ross_line": "1005a21",
+   "ross_at": "Evidently, the inquiry",
+   "moerbeke": "Palam autem, quia unius est",
+   "pointer": [
+    "589",
+    "Palam autem"
+   ],
+   "conf": "high",
+   "why": "n. 589 gives the answer, one science and that philosophy."
+  },
+  {
+   "line": "1005a22",
+   "gr": "ἅπασι γὰρ ὑπάρχει",
+   "ids": [
+    "M2:0.1.2.3.1.3",
+    "M2:0.1.2.3.1.3.1",
+    "M2:0.1.2.3.1.3.1.1"
+   ],
+   "ross_line": "1005a22",
+   "ross_at": "for these truths hold good",
+   "moerbeke": "Omnibus enim insunt existentibus",
+   "pointer": [
+    "590",
+    "Omnibus enim"
+   ],
+   "conf": "high",
+   "why": "n. 590 opens the proof here; its first member and the argument by reason have no ibi and begin at the same words, with no prefatory remark."
+  },
+  {
+   "line": "1005a29",
+   "gr": "διόπερ οὐθεὶς",
+   "ids": [
+    "M2:0.1.2.3.1.3.1.2",
+    "M2:0.1.2.3.1.3.1.2.1"
+   ],
+   "ross_line": "1005a29",
+   "ross_at": "And for this reason no one",
+   "moerbeke": "Unde nullus particulariter intendentium",
+   "pointer": [
+    "592",
+    "unde nullus"
+   ],
+   "conf": "high",
+   "why": "The sign begins here; its first member, the proof brought in, begins at the same words."
+  },
+  {
+   "line": "1005a31",
+   "gr": "ἀλλὰ τῶν φυσικῶν ἔνιοι",
+   "ids": [
+    "M2:0.1.2.3.1.3.1.2.2",
+    "M2:0.1.2.3.1.3.1.2.2.1"
+   ],
+   "ross_line": "1005a31",
+   "ross_at": "Some natural philosophers indeed",
+   "moerbeke": "Nisi physicorum quidam",
+   "pointer": [
+    "593",
+    "nisi physicorum"
+   ],
+   "conf": "medium",
+   "why": "n. 593 comes to the passage with 'nisi physicorum' and expounds from there; the ibi of n. 592, 'sed quoniam est adhuc', would put it at 1005a33."
+  },
+  {
+   "line": "1005a33",
+   "gr": "ἐπεὶ δ’ ἔστιν ἔτι",
+   "ids": [],
+   "ross_line": "1005a33",
+   "ross_at": "But since there is one",
+   "moerbeke": "Sed quoniam est adhuc",
+   "pointer": [
+    "592",
+    "sed quoniam est adhuc"
+   ],
+   "conf": "medium",
+   "why": "The place the ibi of n. 592 names for the exclusion of errors; n. 593 begins that part at 1005a31, and takes these words as the refutation ('Hoc autem falsum est')."
+  },
+  {
+   "line": "1005b2",
+   "gr": "ὅσα δ’ ἐγχειροῦσι",
+   "ids": [
+    "M2:0.1.2.3.1.3.1.2.2.2"
+   ],
+   "ross_line": "1005b2",
+   "ross_at": "And the attempts of some",
+   "moerbeke": "Quicumque vero conantur",
+   "pointer": [
+    "594",
+    "quicumque vero"
+   ],
+   "conf": "high",
+   "why": "n. 594 expounds the second error from here; the ibi of n. 593 reads 'quicumque autem utuntur', which can only be this place."
+  },
+  {
+   "line": "1005b5",
+   "gr": "ὅτι μὲν",
+   "ids": [
+    "M2:0.1.2.3.1.3.2"
+   ],
+   "ross_line": "1005b6",
+   "ross_at": "Evidently then it belongs",
+   "moerbeke": "Quoniam igitur philosophi",
+   "pointer": [
+    "595",
+    "quoniam igitur"
+   ],
+   "conf": "high",
+   "why": "n. 595 draws the main conclusion from here."
+  }
+ ],
+ "paras": [
+  {
+   "n": "588",
+   "from": "1005a19",
+   "to": "1005a21",
+   "conf": "high",
+   "why": "Divides the text, then expounds the question and why the axioms are given to mathematics."
+  },
+  {
+   "n": "589",
+   "from": "1005a21",
+   "to": "1005a22",
+   "conf": "high",
+   "why": "The answer."
+  },
+  {
+   "n": "590",
+   "from": "1005a22",
+   "to": "1005a29",
+   "conf": "high",
+   "why": "The argument: major, minor, and its proof from use (a22-24), with the conclusion (a27-29)."
+  },
+  {
+   "n": "591",
+   "from": "1005a24",
+   "to": "1005a26",
+   "conf": "high",
+   "why": "Why all sciences use the axioms (each genus is being, a24-25) and how far (a25-26)."
+  },
+  {
+   "n": "592",
+   "from": "1005a29",
+   "to": "1005a31",
+   "conf": "high",
+   "why": "The sign: no particular science, neither geometer nor arithmetician."
+  },
+  {
+   "n": "593",
+   "from": "1005a31",
+   "to": "1005b2",
+   "conf": "high",
+   "why": "The natural philosophers, to 'non prima'."
+  },
+  {
+   "n": "594",
+   "from": "1005b2",
+   "to": "1005b5",
+   "conf": "high",
+   "why": "Those who wanted the principles demonstrated."
+  },
+  {
+   "n": "595",
+   "from": "1005b5",
+   "to": "1005b8",
+   "conf": "high",
+   "why": "The conclusion, then a note of his own on self-evident propositions."
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "588",
+   "la": "congruit autem",
+   "en": "And it is fitting",
+   "greek": [
+    [
+     "1005b8",
+     "προσήκει δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "588",
+   "la": "in scientiis mathematicis vocantur dignitates",
+   "en": "are called axioms in the mathematical sciences",
+   "greek": [
+    [
+     "1005a20",
+     "τῶν ἐν τοῖς μαθήμασι καλουμένων ἀξιωμάτων"
+    ]
+   ]
+  },
+  {
+   "n": "589",
+   "la": "Palam autem",
+   "en": "Now it is evident",
+   "greek": [
+    [
+     "1005a21",
+     "φανερὸν δὴ"
+    ]
+   ]
+  },
+  {
+   "n": "590",
+   "la": "Omnibus enim",
+   "en": "For these principles",
+   "greek": [
+    [
+     "1005a22",
+     "ἅπασι γὰρ"
+    ]
+   ]
+  },
+  {
+   "n": "590",
+   "la": "quoniam igitur",
+   "en": "It is evident",
+   "greek": [
+    [
+     "1005b5",
+     "ὅτι μὲν"
+    ],
+    [
+     "1005b6",
+     "οὖν"
+    ]
+   ]
+  },
+  {
+   "n": "590",
+   "la": "unde nullus",
+   "en": "Hence no one",
+   "greek": [
+    [
+     "1005a29",
+     "διόπερ οὐθεὶς"
+    ]
+   ]
+  },
+  {
+   "n": "590",
+   "la": "insunt omnibus entibus, et non solum alicui generi entium separatim ab aliis",
+   "en": "pertain to all beings, and not just to one class of beings distinct from the others",
+   "greek": [
+    [
+     "1005a22",
+     "ἅπασι γὰρ ὑπάρχει τοῖς"
+    ],
+    [
+     "1005a23",
+     "οὖσιν ἀλλ’ οὐ γένει τινὶ χωρὶς ἰδίᾳ τῶν ἄλλων"
+    ]
+   ]
+  },
+  {
+   "n": "591",
+   "la": "quantum sufficit eis",
+   "en": "insofar as they have need of them",
+   "greek": [
+    [
+     "1005a25",
+     "ἐφ’ ὅσον αὐτοῖς ἱκανόν"
+    ]
+   ]
+  },
+  {
+   "n": "591",
+   "la": "de quo ipsa scientia demonstrationes affert",
+   "en": "about which it makes demonstrations",
+   "greek": [
+    [
+     "1005a26",
+     "περὶ οὗ φέρουσι τὰς ἀποδείξεις"
+    ]
+   ]
+  },
+  {
+   "n": "592",
+   "la": "unde nullus",
+   "en": "Hence no one",
+   "greek": [
+    [
+     "1005a29",
+     "διόπερ οὐθεὶς"
+    ]
+   ]
+  },
+  {
+   "n": "592",
+   "la": "sed quoniam est adhuc",
+   "greek": [
+    [
+     "1005a33",
+     "ἐπεὶ δ’ ἔστιν ἔτι"
+    ]
+   ]
+  },
+  {
+   "n": "592",
+   "la": "utrum sint vera aut non",
+   "en": "the truth or falsity",
+   "greek": [
+    [
+     "1005a30",
+     "εἰ ἀληθῆ ἢ μή"
+    ]
+   ]
+  },
+  {
+   "n": "592",
+   "la": "nec geometra, aut arithmeticus",
+   "en": "Neither the geometer nor the arithmetician",
+   "greek": [
+    [
+     "1005a31",
+     "οὔτε γεωμέτρης οὔτ’ ἀριθμητικός"
+    ]
+   ]
+  },
+  {
+   "n": "593",
+   "la": "nisi physicorum",
+   "en": "However, some",
+   "greek": [
+    [
+     "1005a31",
+     "ἀλλὰ τῶν φυσικῶν"
+    ]
+   ]
+  },
+  {
+   "n": "593",
+   "la": "quicumque autem utuntur",
+   "greek": [
+    [
+     "1005b2",
+     "ὅσα δ’ ἐγχειροῦσι"
+    ]
+   ]
+  },
+  {
+   "n": "593",
+   "la": "de tota natura",
+   "en": "the whole of nature",
+   "greek": [
+    [
+     "1005a32",
+     "τῆς ὅλης"
+    ],
+    [
+     "1005a33",
+     "φύσεως"
+    ]
+   ]
+  },
+  {
+   "n": "593",
+   "la": "unum aliquod genus entis",
+   "en": "one class of universal being",
+   "greek": [
+    [
+     "1005a34",
+     "ἓν γάρ τι γένος τοῦ ὄντος"
+    ]
+   ]
+  },
+  {
+   "n": "593",
+   "la": "Physica enim est quaedam pars philosophiae: sed non prima",
+   "en": "the philosophy of nature is a part of philosophy but not the first part",
+   "greek": [
+    [
+     "1005b1",
+     "ἔστι δὲ σοφία τις καὶ ἡ φυσική"
+    ],
+    [
+     "1005b2",
+     "ἀλλ’ οὐ πρώτη"
+    ]
+   ]
+  },
+  {
+   "n": "594",
+   "la": "quicumque vero",
+   "en": "And whatever",
+   "greek": [
+    [
+     "1005b2",
+     "ὅσα δ’ ἐγχειροῦσι"
+    ]
+   ]
+  },
+  {
+   "n": "594",
+   "la": "propter ignorantiam",
+   "en": "through ignorance of",
+   "greek": [
+    [
+     "1005b3",
+     "δι’ ἀπαιδευσίαν"
+    ]
+   ]
+  },
+  {
+   "n": "594",
+   "la": "analyticorum",
+   "en": "analytics",
+   "greek": [
+    [
+     "1005b4",
+     "τῶν ἀναλυτικῶν"
+    ]
+   ]
+  },
+  {
+   "n": "594",
+   "la": "oportet scientes de his pervenire",
+   "en": "they must know these principles in order to attain scientific knowledge",
+   "greek": [
+    [
+     "1005b4",
+     "δεῖ γὰρ περὶ τούτων"
+    ],
+    [
+     "1005b5",
+     "ἥκειν προεπισταμένους"
+    ]
+   ]
+  },
+  {
+   "n": "594",
+   "la": "audientes",
+   "en": "those who are learning",
+   "greek": [
+    [
+     "1005b5",
+     "ἀκούοντας"
+    ]
+   ]
+  },
+  {
+   "n": "594",
+   "la": "oportet de his pervenire scientes",
+   "en": "those who have scientific knowledge must attain science from these principles",
+   "greek": [
+    [
+     "1005b4",
+     "δεῖ γὰρ περὶ τούτων"
+    ],
+    [
+     "1005b5",
+     "ἥκειν προεπισταμένους"
+    ]
+   ]
+  },
+  {
+   "n": "595",
+   "la": "quoniam igitur",
+   "en": "It is evident",
+   "greek": [
+    [
+     "1005b5",
+     "ὅτι μὲν"
+    ],
+    [
+     "1005b6",
+     "οὖν"
+    ]
+   ]
+  },
+  {
+   "n": "595",
+   "la": "de omni substantia inquantum huiusmodi",
+   "en": "every substance as such",
+   "greek": [
+    [
+     "1005b6",
+     "περὶ πάσης τῆς οὐσίας"
+    ],
+    [
+     "1005b7",
+     "ᾗ πέφυκεν"
+    ]
+   ]
+  },
+  {
+   "n": "595",
+   "la": "de primis syllogismorum principiis",
+   "en": "the first syllogistic principles",
+   "greek": [
+    [
+     "1005b7",
+     "περὶ τῶν συλλογιστικῶν ἀρχῶν"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "588",
+   "la": "in tertio",
+   "en": "in Book III",
+   "work": "Meta",
+   "cited": "996b26",
+   "lines": [
+    "996b26",
+    "996b33"
+   ],
+   "en_from": "But (2), taking the starting-points",
+   "en_to": "that which we now seek.",
+   "conf": "high",
+   "why": "Book III's discussion of whether one science treats the principles of demonstration and substance; first listed briefly at 995b6-10."
+  },
+  {
+   "n": "593",
+   "la": "in octavo physicorum",
+   "en": "in the Physics, Book VIII",
+   "work": "Phys",
+   "cited": "258b12",
+   "lines": [
+    "258b10",
+    "258b16"
+   ],
+   "en_from": "Since there must always be motion",
+   "en_to": "nor in an accidental sense.",
+   "conf": "medium",
+   "why": "Physics VIII argues for an unmoved mover in several places (258b4-9, 259a20-b1, 267b17-26 too); here it is stated as a thing that must exist, free of all change."
+  },
+  {
+   "n": "595",
+   "la": "primo posteriorum",
+   "en": "in Book I of the Posterior Analytics",
+   "work": "APo",
+   "cited": "72b24",
+   "lines": [
+    "72b18",
+    "72b25"
+   ],
+   "en_from": "Our own doctrine is",
+   "en_to": "recognize the definitions.",
+   "conf": "high",
+   "why": "'We know the principles by knowing the terms' (ᾗ τοὺς ὅρους γνωρίζομεν) is what he reports."
+  },
+  {
+   "n": "595",
+   "la": "in libro de hebdomadibus",
+   "en": "in De Hebdomadibus",
+   "work": null,
+   "why": "Boethius, De hebdomadibus (Quomodo substantiae), on the two kinds of common conception, near the beginning; not held"
+  },
+  {
+   "n": "595",
+   "la": "in primo physicorum",
+   "en": "in Book I of the Physics",
+   "work": "Phys",
+   "cited": "184a23",
+   "lines": [
+    "184a21",
+    "184a26"
+   ],
+   "en_from": "Now what is to us plain",
+   "en_to": "like parts.",
+   "conf": "high",
+   "why": "Our knowledge must advance from the general to the particular (ἐκ τῶν καθόλου ἐπὶ τὰ καθ’ ἕκαστα)."
+  }
+ ],
+ "doubts": [
+  "n. 592: the ibi for the exclusion of errors reads 'sed quoniam est adhuc' (1005a33), but n. 593 opens the same part with 'nisi physicorum' (1005a31) and expounds from there; the ids are placed at 1005a31 and the ibi has a row of its own. Rowan gives 'However, some' in both paragraphs, which is the second place, not a rendering of the Latin of n. 592.",
+  "n. 593: the ibi 'quicumque autem utuntur' does not match the Latin Aristotle, 'Quicumque vero conantur', nor n. 594, 'quicumque vero'; it looks like a slip. Rowan leaves the words out.",
+  "n. 592: Rowan has 'by using an example' for 'per signum' (and 'by an example' in n. 590); the Latin says by a sign.",
+  "n. 595: Rowan has 'And common principles are of this kind' for 'Huiusmodi autem sunt communia'; the Latin has just been speaking of terms that all conceive, so 'common terms' seems meant.",
+  "n. 594: the Latin gives two readings of one sentence, 'oportet scientes de his pervenire' and, 'secundum aliam literam', 'oportet de his pervenire scientes'; the second is the one in the Latin Aristotle as printed.",
+  "1005a35 to 1005b1: Ross turns the sentence round, so the English of b1's first words stands in the row for a35."
+ ]
+}

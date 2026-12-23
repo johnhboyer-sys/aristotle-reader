@@ -1,0 +1,607 @@
+{
+ "book": 4,
+ "lecture": 10,
+ "ross": [
+  [
+   "1009a17",
+   "with all opponents",
+   "πρὸς ἅπαντας",
+   "medium",
+   "the clause opens with four words on 1009a16; English order puts 'the same method' (1009a17) before the negative, so the break is at the next phrase"
+  ],
+  [
+   "1009a18",
+   "and others compulsion",
+   "οἱ δὲ βίας",
+   "high",
+   ""
+  ],
+  [
+   "1009a19",
+   "can easily be cured",
+   "εὐΐατος",
+   "high",
+   ""
+  ],
+  [
+   "1009a20",
+   "but their thought",
+   "ἀλλὰ πρὸς τὴν διάνοιαν",
+   "high",
+   ""
+  ],
+  [
+   "1009a21",
+   "But those who argue",
+   "δὲ λόγου χάριν λέγουσι",
+   "high",
+   ""
+  ],
+  [
+   "1009a22",
+   "and in words.",
+   "καὶ τοῦ ἐν τοῖς ὀνόμασιν",
+   "high",
+   ""
+  ],
+  [
+   "1009a23",
+   "have been led to this opinion",
+   "αὕτη ἡ δόξα",
+   "medium",
+   "'have been led' renders ἐλήλυθε on 1009a22; Ross turns the order round"
+  ],
+  [
+   "1009a24",
+   "that contradictories or contraries",
+   "τὰς ἀντιφάσεις καὶ τἀναντία",
+   "high",
+   ""
+  ],
+  [
+   "1009a25",
+   "If, then, that which is not",
+   "εἰ οὖν μὴ ἐνδέχεται γίγνεσθαι τὸ μὴ",
+   "high",
+   ""
+  ],
+  [
+   "1009a26",
+   "the thing must have existed before",
+   "προϋπῆρχεν ὁμοίως τὸ πρᾶγμα",
+   "high",
+   ""
+  ],
+  [
+   "1009a27",
+   "as Anaxagoras says",
+   "Ἀναξαγόρας μεμῖχθαι",
+   "high",
+   ""
+  ],
+  [
+   "1009a28",
+   "for he says the void",
+   "καὶ γὰρ οὗτος τὸ κενὸν",
+   "high",
+   ""
+  ],
+  [
+   "1009a29",
+   "exist alike in every part",
+   "ὁτιοῦν ὑπάρχειν μέρος",
+   "medium",
+   "'alike' is ὁμοίως on 1009a28, but it stands inside the English predicate; could break at 'in every part'"
+  ],
+  [
+   "1009a30",
+   "and the other non-being",
+   "μὴ ὄν",
+   "high",
+   ""
+  ],
+  [
+   "1009a31",
+   "that in a sense they speak rightly",
+   "ὅτι τρόπον μέν τινα ὀρθῶς λέγουσι",
+   "high",
+   ""
+  ],
+  [
+   "1009a32",
+   "For 'that which is' has two meanings",
+   "τὸ γὰρ ὂν λέγεται διχῶς",
+   "high",
+   ""
+  ],
+  [
+   "1009a33",
+   "a thing can come to be",
+   "γίγνεσθαί τι",
+   "medium",
+   "'can' is ἐνδέχεται on 1009a32; it cannot be parted from its subject in the English"
+  ],
+  [
+   "1009a34",
+   "be in being and not in being",
+   "εἶναι καὶ ὂν καὶ μὴ ὄν",
+   "medium",
+   "καὶ ἅμα τὸ is three words on 1009a33, but 'the same thing' is finished only by αὐτὸ here"
+  ],
+  [
+   "1009a35",
+   "For the same thing can be potentially",
+   "μὲν γὰρ ἐνδέχεται ἅμα ταὐτὸ εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "1009a36",
+   "but it cannot actually",
+   "ἐντελεχείᾳ δ’ οὔ",
+   "high",
+   ""
+  ],
+  [
+   "1009a37",
+   "that among existing things",
+   "καὶ ἄλλην τινὰ οὐσίαν εἶναι τῶν ὄντων",
+   "high",
+   ""
+  ],
+  [
+   "1009a38",
+   "nor destruction nor generation",
+   "οὔτε φθορὰ οὔτε γένεσις",
+   "high",
+   ""
+  ]
+ ],
+ "ross_end": "some have inferred from observation",
+ "starts": [
+  {
+   "line": "1009a16",
+   "gr": "ἔστι δ’ οὐχ ὁ",
+   "ids": [
+    "M2:0.1.2.3.2.2.1.2",
+    "M2:0.1.2.3.2.2.1.2.1"
+   ],
+   "ross_line": "1009a16",
+   "ross_at": "But the same method of discussion",
+   "moerbeke": "Est autem non idem modus homiliae",
+   "pointer": [
+    "611",
+    "est autem non idem modus"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 611 is these words; n. 663 'Dicit ergo primo, quod non est idem modus homiliae' opens the first member at the same words, with no separate preface."
+  },
+  {
+   "line": "1009a22",
+   "gr": "ἐλήλυθε δὲ τοῖς διαποροῦσιν",
+   "ids": [
+    "M2:0.1.2.3.2.2.1.2.2",
+    "M2:0.1.2.3.2.2.1.2.2.1",
+    "M2:0.1.2.3.2.2.1.2.2.1.1"
+   ],
+   "ross_line": "1009a22",
+   "ross_at": "Those who really feel the difficulties",
+   "moerbeke": "Venit autem dubitantibus haec opinio",
+   "pointer": [
+    "665",
+    "venit autem"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 663 and the 'cum dicit' of n. 665. The first members have no ibi, and n. 665 reads the opening sentence as already the doubt about contradictories, so all three begin here."
+  },
+  {
+   "line": "1009a30",
+   "gr": "πρὸς μὲν οὖν τοὺς ἐκ τούτων",
+   "ids": [
+    "M2:0.1.2.3.2.2.1.2.2.1.2",
+    "M2:0.1.2.3.2.2.1.2.2.1.2.a1"
+   ],
+   "ross_line": "1009a30",
+   "ross_at": "To those, then, whose belief",
+   "moerbeke": "Igitur ex his ad suscipientes dicemus",
+   "pointer": [
+    "667",
+    "igitur ex"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 665 and the 'cum dicit' of n. 667; 'Primo sic, dicens' takes the first solution from the same words, with no separate preface."
+  },
+  {
+   "line": "1009a36",
+   "gr": "ἔτι δ’ ἀξιώσομεν αὐτοὺς",
+   "ids": [
+    "M2:0.1.2.3.2.2.1.2.2.1.2.a2"
+   ],
+   "ross_line": "1009a36",
+   "ross_at": "And again we shall ask them",
+   "moerbeke": "Amplius autem dignificemus ipsos",
+   "pointer": [
+    "668",
+    "amplius autem"
+   ],
+   "conf": "high",
+   "why": "'Amplius autem' stands once here, and n. 668 expounds the substance without motion."
+  }
+ ],
+ "paras": [
+  {
+   "n": "663",
+   "from": "1009a16",
+   "to": "1009a20",
+   "conf": "high",
+   "why": "Sets out the division, then expounds the two sorts of opponent and the cure of those who doubt, as far as 'ad mentem'."
+  },
+  {
+   "n": "664",
+   "from": "1009a20",
+   "to": "1009a22",
+   "conf": "high",
+   "why": "Those who speak 'causa orationis' (ὅσοι on 1009a20) and their cure."
+  },
+  {
+   "n": "665",
+   "from": "1009a22",
+   "to": "1009a26",
+   "conf": "high",
+   "why": "Divides the part, then expounds the doubt from sensible things as far as the thing having been both beforehand."
+  },
+  {
+   "n": "666",
+   "from": "1009a26",
+   "to": "1009a30",
+   "conf": "high",
+   "why": "Anaxagoras and Democritus, from ὥσπερ καὶ to μὴ ὄν."
+  },
+  {
+   "n": "667",
+   "from": "1009a30",
+   "to": "1009a36",
+   "conf": "high",
+   "why": "The first solution, from πρὸς μὲν οὖν to ἐντελεχείᾳ δ’ οὔ."
+  },
+  {
+   "n": "668",
+   "from": "1009a36",
+   "to": "1009a38",
+   "conf": "high",
+   "why": "The second solution, the unmoved substance."
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "663",
+   "la": "venit autem dubitantibus",
+   "en": "Those who",
+   "greek": [
+    [
+     "1009a22",
+     "ἐλήλυθε δὲ τοῖς διαποροῦσιν"
+    ]
+   ]
+  },
+  {
+   "n": "663",
+   "la": "idem modus",
+   "en": "the same method",
+   "greek": [
+    [
+     "1009a17",
+     "αὐτὸς τρόπος"
+    ]
+   ]
+  },
+  {
+   "n": "663",
+   "la": "homiliae",
+   "en": "of discussion",
+   "greek": [
+    [
+     "1009a17",
+     "τῆς ἐντεύξεως"
+    ]
+   ]
+  },
+  {
+   "n": "663",
+   "la": "ignorantia est facile curabilis",
+   "en": "ignorance is easily cured",
+   "greek": [
+    [
+     "1009a19",
+     "εὐΐατος ἡ ἄγνοια"
+    ]
+   ]
+  },
+  {
+   "n": "663",
+   "la": "ad mentem",
+   "en": "to their thought",
+   "greek": [
+    [
+     "1009a20",
+     "πρὸς τὴν διάνοιαν"
+    ]
+   ]
+  },
+  {
+   "n": "664",
+   "la": "causa orationis",
+   "en": "for the sake of argument",
+   "greek": [
+    [
+     "1009a21",
+     "λόγου χάριν"
+    ]
+   ]
+  },
+  {
+   "n": "664",
+   "la": "medela",
+   "en": "cure",
+   "greek": [
+    [
+     "1009a21",
+     "ἴασις"
+    ]
+   ]
+  },
+  {
+   "n": "664",
+   "la": "argumentatio",
+   "en": "refutation",
+   "greek": [
+    [
+     "1009a21",
+     "ἔλεγχος"
+    ]
+   ]
+  },
+  {
+   "n": "664",
+   "la": "quae est in voce orationis et in nominibus",
+   "en": "of what they express in speech and in words",
+   "greek": [
+    [
+     "1009a21",
+     "τοῦ ἐν τῇ"
+    ],
+    [
+     "1009a22",
+     "φωνῇ λόγου καὶ τοῦ ἐν τοῖς ὀνόμασιν"
+    ]
+   ]
+  },
+  {
+   "n": "665",
+   "la": "venit autem",
+   "en": "Those who",
+   "greek": [
+    [
+     "1009a22",
+     "ἐλήλυθε δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "665",
+   "la": "similiter autem",
+   "en": "And similarly",
+   "greek": [
+    [
+     "1009a38",
+     "ὅμοιως δὲ καὶ"
+    ]
+   ]
+  },
+  {
+   "n": "665",
+   "la": "igitur ex his",
+   "en": "Concerning those",
+   "greek": [
+    [
+     "1009a30",
+     "πρὸς μὲν οὖν τοὺς ἐκ τούτων"
+    ]
+   ]
+  },
+  {
+   "n": "665",
+   "la": "ex sensibilibus",
+   "en": "with regard to sensible things",
+   "greek": [
+    [
+     "1009a23",
+     "ἐκ τῶν αἰσθητῶν"
+    ]
+   ]
+  },
+  {
+   "n": "665",
+   "la": "Quod enim non est, non contingit fieri",
+   "en": "non-being cannot come into being",
+   "greek": [
+    [
+     "1009a25",
+     "μὴ ἐνδέχεται γίγνεσθαι τὸ μὴ"
+    ],
+    [
+     "1009a26",
+     "ὄν"
+    ]
+   ]
+  },
+  {
+   "n": "666",
+   "la": "omnia in omnibus miscentur",
+   "en": "everything is mixed in everything else",
+   "greek": [
+    [
+     "1009a27",
+     "μεμῖχθαι πᾶν ἐν παντί"
+    ]
+   ]
+  },
+  {
+   "n": "666",
+   "la": "vacuum et plenum",
+   "en": "the void and the full",
+   "greek": [
+    [
+     "1009a28",
+     "τὸ κενὸν καὶ τὸ πλῆρες"
+    ]
+   ]
+  },
+  {
+   "n": "666",
+   "la": "ens et non ens",
+   "en": "being and non-being",
+   "greek": [
+    [
+     "1009a29",
+     "τὸ μὲν ὂν τούτων εἶναι τὸ δὲ"
+    ],
+    [
+     "1009a30",
+     "μὴ ὄν"
+    ]
+   ]
+  },
+  {
+   "n": "667",
+   "la": "igitur ex",
+   "en": "Concerning those",
+   "greek": [
+    [
+     "1009a30",
+     "πρὸς μὲν οὖν τοὺς ἐκ τούτων"
+    ]
+   ]
+  },
+  {
+   "n": "667",
+   "la": "ad suscipientes",
+   "en": "concerning those who base their opinions",
+   "greek": [
+    [
+     "1009a30",
+     "ὑπολαμβάνοντας"
+    ]
+   ]
+  },
+  {
+   "n": "667",
+   "la": "ex his",
+   "en": "on these grounds",
+   "greek": [
+    [
+     "1009a30",
+     "ἐκ τούτων"
+    ]
+   ]
+  },
+  {
+   "n": "667",
+   "la": "quodammodo recte dicunt, et quodammodo ignorant",
+   "en": "in one sense they speak the truth and in another they do not know",
+   "greek": [
+    [
+     "1009a31",
+     "τρόπον μέν τινα ὀρθῶς λέγουσι τρόπον δέ τινα ἀγνοοῦσιν"
+    ]
+   ]
+  },
+  {
+   "n": "667",
+   "la": "Ens enim dupliciter dicitur",
+   "en": "being has two meanings",
+   "greek": [
+    [
+     "1009a32",
+     "τὸ γὰρ ὂν λέγεται διχῶς"
+    ]
+   ]
+  },
+  {
+   "n": "667",
+   "la": "perfecte",
+   "en": "in complete actuality",
+   "greek": [
+    [
+     "1009a36",
+     "ἐντελεχείᾳ"
+    ]
+   ]
+  },
+  {
+   "n": "668",
+   "la": "amplius autem",
+   "en": "Further, we shall",
+   "greek": [
+    [
+     "1009a36",
+     "ἔτι δ’ ἀξιώσομεν"
+    ]
+   ]
+  },
+  {
+   "n": "668",
+   "la": "dignum dicimus",
+   "en": "we deem it fitting",
+   "greek": [
+    [
+     "1009a36",
+     "ἀξιώσομεν"
+    ]
+   ]
+  },
+  {
+   "n": "668",
+   "la": "cui nec insit motus, nec generatio, nec corruptio",
+   "en": "to which neither motion nor generation nor corruption belongs",
+   "greek": [
+    [
+     "1009a37",
+     "ᾗ οὔτε κίνησις ὑπάρχει"
+    ],
+    [
+     "1009a38",
+     "οὔτε φθορὰ οὔτε γένεσις"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "668",
+   "la": "octavo physicorum",
+   "en": "Book VIII of the Physics",
+   "work": "Phys",
+   "cited": "258b14",
+   "lines": [
+    "258b10",
+    "258b16"
+   ],
+   "en_from": "Since there must always be motion",
+   "en_to": "accidental sense.",
+   "conf": "medium",
+   "why": "Phys. VIII 6 concludes to a first mover outside all change; the book is named but no chapter, and the conclusion is drawn again at 260a17 and 267b18."
+  }
+ ],
+ "doubts": [
+  "1009a22: the draft's rough place for M2:0.1.2.3.2.2.1.2.2.1 and its first member .1.1 is 1009a30, but n. 665 expounds both from «venit autem», 1009a22.",
+  "1009a22: ἐλήλυθε δὲ … ἐκ τῶν αἰσθητῶν could be read as a preface to both opinions (ἡ μὲν here, ὅμοιως δὲ καὶ at 1009a38), which would put the first sub-part at ἡ μὲν τοῦ ἅμα, 1009a23; n. 665 takes the whole sentence of the first opinion alone («opinio de hoc quod contradictio simul verificetur, quibusdam venit … ex sensibilibus»), so all begin together.",
+  "1009a29: the Latin Aristotle has the two members the other way round, «hoc quidem horum esse non ens, illud vero ens», where the Greek has τὸ μὲν ὂν … τὸ δὲ μὴ ὄν.",
+  "n. 663: Rowan's 'adopted different versions of the above-mentioned error' is not the Latin «ex diversis viis in praedictum errorem devenerunt», which says that they came to the error by different ways.",
+  "n. 664: «ex quaedam protervia» looks like a slip for «ex quadam protervia».",
+  "n. 666: Rowan's 'anything at A seemed to come from anything else' has a stray 'at A'; the Latin is «quodlibet ex quolibet fieri».",
+  "n. 667: Rowan's 'being does not come from actual being but from potential being' differs from the Latin «ens fit ex non ente actu, ente vero in potentia», being comes from what is not being in act but is being in potency.",
+  "n. 668: Rowan's 'one could not conclude to the existence of this kind of substance by reason of what has been said above, namely, that contraries belong to it, because nothing is generated from them' differs from the Latin «Tali autem substantiae non poterit concludi ex ratione praedicta, quod insint contraria, quia ex ea non fit aliquid»: it cannot be concluded of such a substance that contraries are in it, because nothing comes to be from it."
+ ]
+}

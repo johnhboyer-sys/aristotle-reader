@@ -1,0 +1,809 @@
+{
+ "book": 4,
+ "lecture": 2,
+ "ross": [
+  [
+   "1003b23",
+   "being and unity are the same",
+   "ὂν καὶ τὸ ἓν ταὐτὸν",
+   "medium",
+   "the article stands on the line before; «If, now,» (three Greek words) left there, though the whole clause could go here"
+  ],
+  [
+   "1003b24",
+   "as principle and cause are",
+   "ὥσπερ ἀρχὴ καὶ αἴτιον",
+   "high",
+   ""
+  ],
+  [
+   "1003b25",
+   "(though it makes no difference",
+   "διαφέρει δὲ οὐθὲν",
+   "high",
+   ""
+  ],
+  [
+   "1003b26",
+   "in fact this would even strengthen",
+   "καὶ πρὸ ἔργου μᾶλλον",
+   "high",
+   ""
+  ],
+  [
+   "1003b27",
+   "and so are 'existent man'",
+   "καὶ ὢν ἄνθρωπος καὶ ἄνθρωπος",
+   "high",
+   ""
+  ],
+  [
+   "1003b28",
+   "and the doubling of the words",
+   "τὴν λέξιν ἐπαναδιπλούμενον",
+   "low",
+   "Ross puts the doubling first and «does not express anything different» (line before) after it"
+  ],
+  [
+   "1003b29",
+   "(it is clear that the two things",
+   "δῆλον δ’ ὅτι οὐ χωρίζεται",
+   "high",
+   ""
+  ],
+  [
+   "1003b30",
+   "and similarly 'one existent man'",
+   "ὁμοίως δὲ καὶ ἐπὶ τοῦ ἑνός",
+   "high",
+   ""
+  ],
+  [
+   "1003b31",
+   "that the addition in these cases",
+   "ἡ πρόσθεσις ἐν τούτοις",
+   "medium",
+   "«that» (ὅτι) ends the line before; it goes with the clause it opens"
+  ],
+  [
+   "1003b32",
+   "apart from being; and if, further",
+   "παρὰ τὸ ὄν, ἔτι δ’",
+   "medium",
+   "a tail of three words; could begin at «and if, further»"
+  ],
+  [
+   "1003b33",
+   "and similarly is from its very nature",
+   "ὁμοίως δὲ καὶ ὅπερ ὄν τι",
+   "high",
+   ""
+  ],
+  [
+   "1003b34",
+   "there must be exactly as many species",
+   "τοσαῦτα καὶ τοῦ ὄντος",
+   "medium",
+   "Ross turns the order: «as of unity» renders the line before"
+  ],
+  [
+   "1003b35",
+   "is the work of a science which is generically one-I",
+   "αὐτῆς ἐπιστήμης τῷ γένει",
+   "medium",
+   "«to investigate» (θεωρῆσαι, this line) stands earlier in Ross"
+  ],
+  [
+   "1003b36",
+   "the discussion of the same and the similar",
+   "ταὐτοῦ καὶ ὁμοίου",
+   "medium",
+   "«the discussion of» renders περὶ, the last word of the line before"
+  ],
+  [
+   "1004a1",
+   "and nearly all contraries",
+   "πάντα ἀνάγεται τἀναντία",
+   "high",
+   ""
+  ],
+  [
+   "1004a2",
+   "let us take them",
+   "δ’ ἡμῖν ταῦτα",
+   "high",
+   ""
+  ],
+  [
+   "1004a3",
+   "And there are as many parts of philosophy",
+   "τοσαῦτα μέρη φιλοσοφίας",
+   "high",
+   ""
+  ],
+  [
+   "1004a4",
+   "so that there must necessarily be",
+   "ἀναγκαῖον εἶναί τινα πρώτην",
+   "high",
+   ""
+  ],
+  [
+   "1004a5",
+   "For being falls immediately",
+   "γὰρ εὐθὺς γένη ἔχον τὸ ὂν",
+   "high",
+   ""
+  ],
+  [
+   "1004a6",
+   "the sciences too will correspond",
+   "ἐπιστῆμαι ἀκολουθήσουσι τούτοις",
+   "medium",
+   "the clause opens with three words on the line before; «for which reason» left there"
+  ],
+  [
+   "1004a7",
+   "like the mathematician",
+   "ὥσπερ ὁ μαθηματικὸς",
+   "high",
+   ""
+  ],
+  [
+   "1004a8",
+   "and there is a first and a second science",
+   "καὶ πρώτη τις καὶ δευτέρα ἔστιν ἐπιστήμη",
+   "high",
+   ""
+  ],
+  [
+   "1004a9",
+   "and other successive ones",
+   "ἐφεξῆς ἐν τοῖς μαθήμασιν",
+   "high",
+   ""
+  ]
+ ],
+ "ross_end": "and plurality is opposed to unity",
+ "starts": [
+  {
+   "line": "1003b22",
+   "gr": "εἰ δὴ τὸ",
+   "ids": [
+    "M2:0.1.2.2",
+    "M2:0.1.2.2.1",
+    "M2:0.1.2.2.1.1",
+    "M2:0.1.2.2.1.1.1",
+    "M2:0.1.2.2.1.1.1.1"
+   ],
+   "ross_line": "1003b22",
+   "ross_at": "If, now, being and unity",
+   "moerbeke": "Si igitur ens et unum",
+   "pointer": [
+    "534",
+    "si igitur ens et unum"
+   ],
+   "conf": "high",
+   "why": "his ibi in n. 534; the nested first members have no ibi and begin with it («Dicit ergo primo, quod ens et unum sunt idem», n. 548). The statement of the point stays under the headings; the first counted argument begins at b26"
+  },
+  {
+   "line": "1003b26",
+   "gr": "ταὐτὸ γὰρ",
+   "ids": [
+    "M2:0.1.2.2.1.1.1.1.a1"
+   ],
+   "ross_line": "1003b26",
+   "ross_at": "for 'one man' and 'man'",
+   "moerbeke": "Idem enim unus homo",
+   "pointer": [
+    "550",
+    "idem enim"
+   ],
+   "conf": "high",
+   "why": "his ibi, the Latin, and the Greek agree"
+  },
+  {
+   "line": "1003b32",
+   "gr": "ἔτι δ’ ἡ",
+   "ids": [
+    "M2:0.1.2.2.1.1.1.1.a2"
+   ],
+   "ross_line": "1003b32",
+   "ross_at": "and if, further",
+   "moerbeke": "Amplius autem cuiuscumque",
+   "pointer": [
+    "554",
+    "amplius autem"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin, and the Greek agree"
+  },
+  {
+   "line": "1003b33",
+   "gr": "ὥσθ’ ὅσα",
+   "ids": [
+    "M2:0.1.2.2.1.1.1.2",
+    "M2:0.1.2.2.1.1.1.2.1"
+   ],
+   "ross_line": "1003b33",
+   "ross_at": "all this being so",
+   "moerbeke": "Quare quotcumque unius",
+   "pointer": [
+    "561",
+    "Quare quotcumque"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin, and the Greek agree; the first sub-part has no ibi and begins with its parent"
+  },
+  {
+   "line": "1004a2",
+   "gr": "καὶ",
+   "ids": [
+    "M2:0.1.2.2.1.1.1.2.2"
+   ],
+   "ross_line": "1004a3",
+   "ross_at": "And there are as many parts",
+   "moerbeke": "Et tot partes sunt",
+   "pointer": [
+    "563",
+    "Et tot partes"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin, and the Greek agree; καὶ ends the line and Ross's «And» falls in the next row"
+  }
+ ],
+ "paras": [
+  {
+   "n": "548",
+   "from": "1003b22",
+   "to": "1003b24",
+   "conf": "high",
+   "why": "after the division he expounds «ens et unum sunt idem et una natura» and the two ways of being one"
+  },
+  {
+   "n": "549",
+   "from": "1003b24",
+   "to": "1003b26",
+   "conf": "high",
+   "why": "not one in notion; it makes no difference; magis prae opere"
+  },
+  {
+   "n": "550",
+   "from": "1003b26",
+   "to": "1003b29",
+   "conf": "high",
+   "why": "the first argument and its minor premise"
+  },
+  {
+   "n": "551",
+   "from": "1003b29",
+   "to": "1003b30",
+   "conf": "high",
+   "why": "man and existent man are not separated in generation or corruption"
+  },
+  {
+   "n": "552",
+   "from": "1003b30",
+   "to": "1003b32",
+   "conf": "high",
+   "why": "the same of one; the addition shows the same; one is nothing apart from being"
+  },
+  {
+   "n": "553",
+   "from": "1003b30",
+   "to": "1003b32",
+   "conf": "medium",
+   "why": "his own corollary from the whole first argument (b26-32): one and being differ in notion; put with the argument's conclusion, not carried back to b24"
+  },
+  {
+   "n": "554",
+   "from": "1003b32",
+   "to": "1003b33",
+   "conf": "high",
+   "why": "the second argument"
+  },
+  {
+   "n": "555",
+   "from": "1003b32",
+   "to": "1003b33",
+   "conf": "high",
+   "why": "proof of the premise that being and one are said per se of the substance"
+  },
+  {
+   "n": "556",
+   "from": "1003b32",
+   "to": "1003b33",
+   "conf": "medium",
+   "why": "digression: Avicenna on being, against the second argument; no lines of its own, kept with the text it explains"
+  },
+  {
+   "n": "557",
+   "from": "1003b32",
+   "to": "1003b33",
+   "conf": "medium",
+   "why": "digression: Avicenna on one; no lines of its own, kept with the text it explains"
+  },
+  {
+   "n": "558",
+   "from": "1003b32",
+   "to": "1003b33",
+   "conf": "medium",
+   "why": "digression: reply on being; no lines of its own, kept with the text it explains"
+  },
+  {
+   "n": "559",
+   "from": "1003b32",
+   "to": "1003b33",
+   "conf": "medium",
+   "why": "digression: reply on one; no lines of its own, kept with the text it explains"
+  },
+  {
+   "n": "560",
+   "from": "1003b32",
+   "to": "1003b33",
+   "conf": "medium",
+   "why": "digression: the one that is convertible with being and the one that is the principle of number; no lines of its own, kept with the text it explains"
+  },
+  {
+   "n": "561",
+   "from": "1003b33",
+   "to": "1004a1",
+   "conf": "high",
+   "why": "as many species of being as of one; the contraries reduced to this principle"
+  },
+  {
+   "n": "562",
+   "from": "1003b36",
+   "to": "1004a2",
+   "conf": "high",
+   "why": "why «fere», and the ecloga of contraries"
+  },
+  {
+   "n": "563",
+   "from": "1004a2",
+   "to": "1004a9",
+   "conf": "high",
+   "why": "the parts of philosophy; the likeness to the mathematician"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "548",
+   "la": "et philosophi est de omnibus posse speculari",
+   "greek": [
+    [
+     "1004a34",
+     "ἔστι τοῦ φιλοσόφου περὶ πάντων"
+    ],
+    [
+     "1004b1",
+     "δύνασθαι θεωρεῖν"
+    ]
+   ]
+  },
+  {
+   "n": "548",
+   "la": "quare quoniam unum multipliciter",
+   "greek": [
+    [
+     "1004a22",
+     "ὥστ’ ἐπειδὴ πολλαχῶς τὸ ἓν"
+    ]
+   ]
+  },
+  {
+   "n": "548",
+   "la": "quoniam autem unius est opposita considerare",
+   "greek": [
+    [
+     "1004a9",
+     "ἐπεὶ δὲ μιᾶς τἀντικείμενα"
+    ],
+    [
+     "1004a10",
+     "θεωρῆσαι"
+    ]
+   ]
+  },
+  {
+   "n": "548",
+   "la": "quare quotcumque unius",
+   "greek": [
+    [
+     "1003b33",
+     "ὥσθ’ ὅσα περ τοῦ ἑνὸς"
+    ]
+   ]
+  },
+  {
+   "n": "548",
+   "la": "ens et unum sunt idem et una natura",
+   "en": "being and unity are the same and are a single nature",
+   "greek": [
+    [
+     "1003b23",
+     "ὂν καὶ τὸ ἓν ταὐτὸν καὶ μία φύσις"
+    ]
+   ]
+  },
+  {
+   "n": "548",
+   "la": "sicut principium et causa",
+   "en": "like principle and cause",
+   "greek": [
+    [
+     "1003b24",
+     "ὥσπερ ἀρχὴ καὶ αἴτιον"
+    ]
+   ]
+  },
+  {
+   "n": "549",
+   "la": "Nihil tamen differt",
+   "en": "it makes no difference",
+   "greek": [
+    [
+     "1003b25",
+     "διαφέρει δὲ οὐθὲν"
+    ]
+   ]
+  },
+  {
+   "n": "549",
+   "la": "si similiter accipiamus",
+   "en": "if we consider them to be used in the same sense",
+   "greek": [
+    [
+     "1003b25",
+     "ἂν ὁμοίως ὑπολάβωμεν"
+    ]
+   ]
+  },
+  {
+   "n": "549",
+   "la": "magis prae opere",
+   "en": "rather support our undertaking",
+   "greek": [
+    [
+     "1003b26",
+     "πρὸ ἔργου μᾶλλον"
+    ]
+   ]
+  },
+  {
+   "n": "550",
+   "la": "idem enim",
+   "en": "For one man",
+   "greek": [
+    [
+     "1003b26",
+     "ταὐτὸ γὰρ"
+    ]
+   ]
+  },
+  {
+   "n": "550",
+   "la": "idem enim est dictum homo, et unus homo",
+   "en": "it is the same thing to say “man” and “one man",
+   "greek": [
+    [
+     "1003b26",
+     "ταὐτὸ γὰρ εἷς ἄνθρωπος καὶ ἄνθρωπος"
+    ]
+   ]
+  },
+  {
+   "n": "550",
+   "la": "non demonstratur aliquid alterum cum secundum dictionem replicamus",
+   "en": "nothing different is expressed when in speaking we repeat the terms",
+   "greek": [
+    [
+     "1003b27",
+     "οὐχ ἕτερόν τι δηλοῖ κατὰ"
+    ],
+    [
+     "1003b28",
+     "τὴν λέξιν ἐπαναδιπλούμενον"
+    ]
+   ]
+  },
+  {
+   "n": "552",
+   "la": "non separantur in generatione et corruptione",
+   "en": "are not separated either in generation or in corruption",
+   "greek": [
+    [
+     "1003b29",
+     "οὐ χωρίζεται οὔτ’ ἐπὶ γενέσεως οὔτ’"
+    ],
+    [
+     "1003b30",
+     "ἐπὶ φθορᾶς"
+    ]
+   ]
+  },
+  {
+   "n": "552",
+   "la": "similiter apparet de uno",
+   "en": "so too this is evident of what is one",
+   "greek": [
+    [
+     "1003b30",
+     "ὁμοίως δὲ καὶ ἐπὶ τοῦ ἑνός"
+    ]
+   ]
+  },
+  {
+   "n": "552",
+   "la": "appositio in istis ostendit idem",
+   "en": "the apposition of these [i.e., of one or being to man] expresses the same thing",
+   "greek": [
+    [
+     "1003b31",
+     "ἡ πρόσθεσις ἐν τούτοις ταὐτὸ δηλοῖ"
+    ]
+   ]
+  },
+  {
+   "n": "552",
+   "la": "unum non est aliud praeter ens",
+   "en": "unity does not differ from being",
+   "greek": [
+    [
+     "1003b31",
+     "οὐδὲν ἕτερον τὸ ἓν"
+    ],
+    [
+     "1003b32",
+     "παρὰ τὸ ὄν"
+    ]
+   ]
+  },
+  {
+   "n": "554",
+   "la": "amplius autem",
+   "en": "Further, the substance",
+   "greek": [
+    [
+     "1003b32",
+     "ἔτι δ’"
+    ]
+   ]
+  },
+  {
+   "n": "554",
+   "la": "Substantia enim cuiuslibet rei est unum per se et non secundum accidens",
+   "en": "the substance of a thing is one in itself and not accidentally",
+   "greek": [
+    [
+     "1003b32",
+     "ἡ ἑκάστου οὐσία ἕν ἐστιν οὐ κατὰ συμβεβηκός"
+    ]
+   ]
+  },
+  {
+   "n": "561",
+   "la": "Quare quotcumque",
+   "en": "Hence there are",
+   "greek": [
+    [
+     "1003b33",
+     "ὥσθ’ ὅσα περ"
+    ]
+   ]
+  },
+  {
+   "n": "561",
+   "la": "et tot partes",
+   "greek": [
+    [
+     "1004a2",
+     "καὶ"
+    ],
+    [
+     "1004a3",
+     "τοσαῦτα μέρη"
+    ]
+   ]
+  },
+  {
+   "n": "561",
+   "la": "tot sint species entis, quot sunt species unius",
+   "en": "there must be as many species of being as there are of unity",
+   "greek": [
+    [
+     "1003b33",
+     "ὅσα περ τοῦ ἑνὸς"
+    ],
+    [
+     "1003b34",
+     "εἴδη, τοσαῦτα καὶ τοῦ ὄντος"
+    ]
+   ]
+  },
+  {
+   "n": "561",
+   "la": "eodem et simili et huiusmodi",
+   "en": "sameness, likeness and so forth",
+   "greek": [
+    [
+     "1003b36",
+     "ταὐτοῦ καὶ ὁμοίου καὶ τῶν ἄλλων τῶν τοιούτων"
+    ]
+   ]
+  },
+  {
+   "n": "561",
+   "la": "ad hoc principium",
+   "en": "starting point",
+   "greek": [
+    [
+     "1004a1",
+     "εἰς τὴν ἀρχὴν ταύτην"
+    ]
+   ]
+  },
+  {
+   "n": "561",
+   "la": "reducuntur omnia contraria fere",
+   "en": "almost” all contraries may be referred",
+   "greek": [
+    [
+     "1003b36",
+     "σχεδὸν δὲ"
+    ],
+    [
+     "1004a1",
+     "πάντα ἀνάγεται τἀναντία"
+    ]
+   ]
+  },
+  {
+   "n": "562",
+   "la": "in ecloga, id est in electione contrariorum",
+   "en": "in our selection,” or extract, “of contraries",
+   "greek": [
+    [
+     "1004a2",
+     "ἐν τῇ ἐκλογῇ τῶν ἐναντίων"
+    ]
+   ]
+  },
+  {
+   "n": "563",
+   "la": "Et tot partes",
+   "en": "And there are",
+   "greek": [
+    [
+     "1004a2",
+     "καὶ"
+    ],
+    [
+     "1004a3",
+     "τοσαῦτα μέρη"
+    ]
+   ]
+  },
+  {
+   "n": "563",
+   "la": "necesse est inter partes philosophiae esse quamdam primam",
+   "en": "among the parts of philosophy there must be a first part",
+   "greek": [
+    [
+     "1004a4",
+     "ἀναγκαῖον εἶναί τινα πρώτην"
+    ]
+   ]
+  },
+  {
+   "n": "563",
+   "la": "continua aliis partibus",
+   "en": "continuous with the others",
+   "greek": [
+    [
+     "1004a4",
+     "ἐχομένην αὐτῶν"
+    ]
+   ]
+  },
+  {
+   "n": "563",
+   "la": "consequentes hoc",
+   "en": "correspond to “these",
+   "greek": [
+    [
+     "1004a6",
+     "ἀκολουθήσουσι τούτοις"
+    ]
+   ]
+  },
+  {
+   "n": "563",
+   "la": "philosophus est similis mathematico",
+   "en": "the philosopher resembles the mathematician",
+   "greek": [
+    [
+     "1004a6",
+     "ἔστι γὰρ ὁ φιλόσοφος"
+    ],
+    [
+     "1004a7",
+     "ὥσπερ ὁ μαθηματικὸς"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "562",
+   "la": "in decimo huius",
+   "en": "Book X",
+   "work": "Meta",
+   "cited": "1054a30",
+   "lines": [
+    "1054a29",
+    "1054a32"
+   ],
+   "en_from": "To the one belong, as we indicated",
+   "en_to": "the other and the unlike and the unequal.",
+   "conf": "medium",
+   "why": "Book X, where the contraries are reduced to one and many and the «division of the contraries» is itself named; he may mean the longer treatment of contrariety from 1055a3 as well"
+  },
+  {
+   "n": "563",
+   "la": "in septimo",
+   "en": "in Books VII",
+   "work": "Meta",
+   "cited": "1029a34",
+   "lines": [
+    "1029a33",
+    "1029b8"
+   ],
+   "en_from": "Some of the sensible substances are generally admitted",
+   "en_to": "knowable by nature knowable to oneself.",
+   "conf": "medium",
+   "why": "Book VII as a whole treats sensible substance; these lines give his reason, that one begins from what is better known to us, and Rowan points to n. 1300 on them"
+  },
+  {
+   "n": "563",
+   "la": "octavo huius",
+   "en": "VIII of this work",
+   "work": "Meta",
+   "cited": "1042a24",
+   "lines": [
+    "1042a24",
+    "1042a26"
+   ],
+   "en_from": "But now let us resume the discussion",
+   "en_to": "sensible substances all have matter.",
+   "conf": "medium",
+   "why": "the whole book is meant; here it takes up the sensible substances"
+  },
+  {
+   "n": "563",
+   "la": "in duodecimo huius",
+   "en": "in Book XII",
+   "work": "Meta",
+   "cited": "1071b4",
+   "lines": [
+    "1071b3",
+    "1071b5"
+   ],
+   "en_from": "Since there were three kinds of substance",
+   "en_to": "an eternal unmovable substance.",
+   "conf": "medium",
+   "why": "the whole treatment of immaterial substance is meant; it begins here, where Rowan points (n. 2488)"
+  }
+ ],
+ "doubts": [
+  "n. 550-551 and 553: Rowan gives «ens homo» as «human being» (and «quin generetur ens homo» as «without a human being being generated»); the Latin says «existent man», a man that is, and the argument about being is lost in the English.",
+  "n. 554: «ponit secundam rationem ad idem» means a second argument to the same conclusion; Rowan has «which has to do with sameness or identity of subject».",
+  "n. 563: Aquinas reads «sequuntur» of the sciences as following on one and being («consequentes hoc, id est unum et ens»); in the Greek τούτοις (1004a6) more naturally means the genera, as Ross has it.",
+  "n. 562: the «ecloga» is taken as a part of this work, Book X; Ross's «Selection of Contraries» is another writing, and Book X itself (1054a30) points back to such a division.",
+  "1003b28: the Latin Aristotle has «ipsum est homo, et homo, et unus homo» where the Greek printed here has τὸ εἷς ἄνθρωπος καὶ εἷς ὢν ἄνθρωπος; Aquinas in n. 550 follows the Latin («est ens homo, et homo, et unus homo»).",
+  "1003b30: Ross's «'one existent man' adds nothing to 'existent man'» is a free filling-out of ὁμοίως δὲ καὶ ἐπὶ τοῦ ἑνός; Aquinas (n. 552) takes the words of one not being separated from man in generation and corruption.",
+  "1003b34: the Latin Aristotle has nothing for τὸ τί ἐστι («de quibus quidem est eiusdem scientiae genere speculari»), and Aquinas does not mention it.",
+  "Draft division: M2:0.1.2.2.1, .1.1, .1.1.1 and .1.1.1.1 are given the rough place 1003b26, but «Dicit ergo primo» (n. 548) begins at the words «si igitur ens et unum», 1003b22; only the first argument begins at b26."
+ ]
+}

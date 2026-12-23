@@ -1,0 +1,240 @@
+{
+ "book": 4,
+ "lecture": 11,
+ "ross": [
+  [
+   "1009b1",
+   "some have inferred from observation",
+   "ἐνίοις ἐκ τῶν αἰσθητῶν ἐλήλυθεν",
+   "high",
+   "Ross turns the clause round; the opening three words are on 1009a38"
+  ],
+  [
+   "1009b2",
+   "For they think that the truth",
+   "τὸ μὲν γὰρ ἀληθὲς",
+   "high",
+   ""
+  ],
+  [
+   "1009b3",
+   "and that the same thing is thought",
+   "τὸ δ’ αὐτὸ",
+   "medium",
+   "προσήκειν οὐδὲ ὀλιγότητι is a three-word tail, but its English cannot be parted from «large or small number»"
+  ],
+  [
+   "1009b4",
+   "and bitter by others",
+   "τοῖς δὲ πικρόν",
+   "high",
+   "δοκεῖν εἶναι is a two-word tail"
+  ],
+  [
+   "1009b5",
+   "or all were mad",
+   "ἢ πάντες παρεφρόνουν",
+   "high",
+   ""
+  ],
+  [
+   "1009b6",
+   "these would be thought ill",
+   "δοκεῖν ἂν τούτους κάμνειν",
+   "high",
+   ""
+  ],
+  [
+   "1009b7",
+   "And again, they say that many",
+   "ἔτι δὲ καὶ πολλοῖς",
+   "high",
+   ""
+  ],
+  [
+   "1009b8",
+   "receive impressions contrary to ours",
+   "φαίνεσθαι καὶ ἡμῖν",
+   "medium",
+   "the verb and «ours» are here, but τἀναντία is on 1009b7"
+  ],
+  [
+   "1009b9",
+   "things do not always seem the same",
+   "ταὐτὰ κατὰ τὴν αἴσθησιν ἀεὶ δοκεῖν",
+   "medium",
+   "reordered: «to the senses» comes earlier in Ross, and οὐ is on 1009b8"
+  ],
+  [
+   "1009b10",
+   "and which are false is not obvious",
+   "ἢ ψευδῆ, ἄδηλον",
+   "high",
+   ""
+  ],
+  [
+   "1009b11",
+   "And this is why Democritus",
+   "διὸ Δημόκριτός γέ φησιν",
+   "high",
+   "ἀλλ’ ὁμοίως is a two-word tail"
+  ],
+  [
+   "1009b12",
+   "or to us at least",
+   "ἢ ἡμῖν γ’ ἄδηλον",
+   "high",
+   "ἀληθὲς is a one-word tail"
+  ]
+ ],
+ "ross_end": "knowledge to be sensation",
+ "starts": [
+  {
+   "line": "1009a38",
+   "gr": "ὅμοιως δὲ καὶ",
+   "ids": [
+    "M2:0.1.2.3.2.2.1.2.2.2",
+    "M2:0.1.2.3.2.2.1.2.2.2.1"
+   ],
+   "ross_line": "1009a38",
+   "ross_at": "And (2) similarly",
+   "moerbeke": "Similiter autem et quae circa apparentia",
+   "pointer": [
+    "665",
+    "similiter autem"
+   ],
+   "conf": "high",
+   "why": "the «ibi» of n. 665, taken up in n. 669 as «similiter et veritas quae est circa apparentia»; the first member begins with its parent"
+  },
+  {
+   "line": "1009b2",
+   "gr": "τὸ μὲν γὰρ ἀληθὲς",
+   "ids": [
+    "M2:0.1.2.3.2.2.1.2.2.2.1.1"
+   ],
+   "ross_line": "1009b2",
+   "ross_at": "For they think that the truth",
+   "moerbeke": "Verum enim non pluralitate iudicari",
+   "conf": "medium",
+   "why": "no «ibi»; by the owner’s rule the prefatory statement that the view came from sensible things goes under the heading, and the argument begins at γὰρ; n. 669 «Dicit ergo primo» could instead put the start at 1009a38"
+  }
+ ],
+ "paras": [
+  {
+   "n": "669",
+   "from": "1009a38",
+   "to": "1009b9",
+   "conf": "high",
+   "why": "divides the text, then expounds the opening statement and the three contrarieties (1009b3-4, b7-8, b8-9); the reply about numbers and health, 1009b2-6, is left for n. 671"
+  },
+  {
+   "n": "670",
+   "from": "1009b9",
+   "to": "1009b12",
+   "conf": "high",
+   "why": "which are true is not evident; the saying of Democritus"
+  },
+  {
+   "n": "671",
+   "from": "1009b2",
+   "to": "1009b6",
+   "back": true,
+   "conf": "high",
+   "why": "he returns to what Aristotle said «in principio»: truth is not judged by many or few, and the case of the sick and the mad"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "669",
+   "la": "nos autem et ad hanc orationem",
+   "en": "But in reply",
+   "greek": [
+    [
+     "1010a15",
+     "ἡμεῖς δὲ καὶ πρὸς τοῦτον τὸν λόγον"
+    ]
+   ]
+  },
+  {
+   "n": "669",
+   "la": "omnino vero propter existimare",
+   "en": "In general",
+   "greek": [
+    [
+     "1009b12",
+     "ὅλως δὲ διὰ τὸ ὑπολαμβάνειν"
+    ]
+   ]
+  },
+  {
+   "n": "669",
+   "la": "similiter et veritas quae est circa apparentia",
+   "en": "the theory that truth consists in appearances",
+   "greek": [
+    [
+     "1009a38",
+     "ὅμοιως δὲ καὶ"
+    ],
+    [
+     "1009b1",
+     "ἡ περὶ τὰ φαινόμενα ἀλήθεια"
+    ]
+   ]
+  },
+  {
+   "n": "669",
+   "la": "quibusdam gustantibus videtur dulce, quod aliis videtur amarum esse",
+   "en": "the same thing appears to taste sweet to some atid bitter to others",
+   "greek": [
+    [
+     "1009b3",
+     "τὸ δ’ αὐτὸ τοῖς μὲν γλυκὺ γευομένοις"
+    ],
+    [
+     "1009b4",
+     "δοκεῖν εἶναι τοῖς δὲ πικρόν"
+    ]
+   ]
+  },
+  {
+   "n": "670",
+   "la": "aut nihil est determinate verum in rebus; aut si quid est verum, non est nobis manifestum",
+   "en": "either nothing is definitely true or, if anything is true, it is not evident to us",
+   "greek": [
+    [
+     "1009b11",
+     "ἤτοι οὐθὲν εἶναι"
+    ],
+    [
+     "1009b12",
+     "ἀληθὲς ἢ ἡμῖν γ’ ἄδηλον"
+    ]
+   ]
+  },
+  {
+   "n": "671",
+   "la": "ex multitudine et paucitate",
+   "en": "on the number, large or small",
+   "greek": [
+    [
+     "1009b2",
+     "οὐ πλήθει κρίνεσθαι"
+    ],
+    [
+     "1009b3",
+     "οὐδὲ ὀλιγότητι"
+    ]
+   ]
+  }
+ ],
+ "refs": [],
+ "doubts": [
+  "n. 669: the part «Primo ponit rationem eorum» has no «ibi». It is begun at 1009b2 (τὸ μὲν γὰρ ἀληθὲς), after the statement that the view came to some from sensible things; but Aquinas’s «Dicit ergo primo, quod sicut opinio …» expounds that statement under this part, so 1009a38 is also possible.",
+  "n. 671: Aquinas takes 1009b2-6 last, after 1009b9-12, and says himself that Aristotle answers this «in principio».",
+  "n. 671: Rowan has health and sickness «do not seem to diff er only by reason of the greater or smaller number of people involved»; the Latin says the opposite, «non videntur differre nisi secundum multitudinem et paucitatem» (they do not seem to differ except by number). «diff er» is also a slip of printing.",
+  "n. 669: Rowan’s «atid bitter» is a slip for «and bitter».",
+  "n. 669: Rowan’s first section number, «(351:C 669)», does not agree with his own «first (357)» lower in the paragraph; 357 is the section at 1009a38.",
+  "n. 670: Rowan joins «Cognitionem enim rerum accipimus per sensus. Iudicium autem sensus non est certum» as «for even though we acquire our knowledge of things through the senses, their judgment is not certain»; the Latin gives two plain statements."
+ ]
+}
