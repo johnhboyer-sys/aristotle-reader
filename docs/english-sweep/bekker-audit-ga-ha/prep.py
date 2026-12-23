@@ -21,7 +21,7 @@ WRE = re.compile(r"[A-Za-z’'-]+"); FN = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]
 exec(part(co, 'def rebuild', 'def load_units'))
 CTX = {}; DIST = a.dist + '/'; WORK = lambda c: WK
 exec(part(r3, '_lt = {}', 'def run_rule')); exec(part(r3, 'def frac_rule', 'def main')); exec(part(ru, 'def ctx(c)', '# ---- cases for every tick'))
-DOT, EVERY = END, re.compile('\\s*[.\u00b7\u0387;\u037e:]')
+DOT, EVERY = END, re.compile('[\\s)\\]"\'\u201d\u2019\u00bb\u203a>]*[.\u00b7\u0387;\u037e:]')     # a stop may follow a closing bracket or quotation mark
 PUNCT = re.compile(r"[.;:,?!—–\n(\"“‘]"); STRONG = re.compile(r"[.;:?!—–\n]")
 class O: pass
 def cut(b, ch):

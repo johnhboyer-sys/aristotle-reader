@@ -8,7 +8,7 @@ reader's answers. This is a blind reading, and seeing the present place spoils i
 
 For each chapter: the Greek lines with their numbers, then the English. A star marks a line to place. After a starred line, `[s 12/31]` says that its first
 word is number 12, counting from 0, of the 31 words of its Greek sentence. A Greek sentence ends at a full stop, a raised dot `·` or a question mark
-`;`. `[s 0/31]` means the line opens a sentence. In the English, `‹120›` stands before word 120. Words are runs of letters, apostrophes and
+`;`, also where a closing bracket or quotation mark stands before it. `[s 0/31]` means the line opens a sentence. In the English, `‹120›` stands before word 120. Words are runs of letters, apostrophes and
 hyphens; a dash parts two words; figures are not words. Count on from the last mark.
 
 A chapter may open or close in the middle of a Greek line; then only the words inside the chapter are shown. A long chapter may be cut into two packets.
@@ -84,6 +84,9 @@ Do not object over taste, or over two words or fewer.
 
 If the translator is too free for the line's start to be fixed to within about three words, set `free` to true and give your best word. Say so rather than forcing it.
 Do not use `free` for mere difficulty.
+
+If a whole line has no English (the translator leaves the passage out), give the word that follows the gap, set `free` to true and begin `why` with
+"not translated". Two numbers may then share a word.
 
 ## What to write
 
