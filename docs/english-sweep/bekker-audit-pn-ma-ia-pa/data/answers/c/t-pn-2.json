@@ -1,0 +1,457 @@
+[
+ {
+  "n": "452a30",
+  "i": 1548,
+  "w": "too regular sequence is observed",
+  "rule": "R1",
+  "why": "καί = too; 'so' is οὕτω of the line before; 'regular sequence' is supplied again, so no R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "452b10",
+  "i": 1766,
+  "w": "it is not by the",
+  "rule": "R1",
+  "why": "οὐ τῷ ἀποτείνειν = it is not by reaching out; only πόρρω comes late; 'For' is γάρ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "454a10",
+  "i": 417,
+  "w": "it is clear that its",
+  "rule": "R7",
+  "why": "from 'is' (ἐστι), 'a movement' and 'through the body' are the earlier line's, 5 words to 4; φανερόν follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "455b15",
+  "i": 707,
+  "w": "for we assign equally the",
+  "rule": "R6",
+  "why": "γάρ = for, this line's own, opens the clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "456a20",
+  "i": 1281,
+  "w": "and since movement is in",
+  "rule": "R7",
+  "why": "τῶν ὁλοπτέρων = of the class holoptera, then earlier lines up to 'diaphragm'; κινεῖται δέ follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "456b15",
+  "i": 286,
+  "w": "Persons too who have fallen",
+  "rule": "R7",
+  "why": "φάντασμα = the phantasm, then the earlier line up to 'dream'; the line's next sentence follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "457a20",
+  "i": 865,
+  "w": "there is ever a large",
+  "rule": "R6",
+  "why": "ἀναφέρεται πολλή = there is a large quantity ascending; the clause opens with it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "457b15",
+  "i": 1299,
+  "w": "feel a sudden shiver of",
+  "rule": "R7",
+  "why": "θερμόν = hot, then 'poured on them' is the line before; ἐξαίφνης φρίκη follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "457b20",
+  "i": 1384,
+  "w": "For as has been observed",
+  "rule": "R6",
+  "why": "γάρ and ὥσπερ εἴρηται, both this line's, open the sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "457b30",
+  "i": 1521,
+  "w": "the brain or in creatures",
+  "rule": "R1",
+  "why": "ὁ ἐγκέφαλος = the brain; only ψυχρότατον comes late; 'For' is δ' of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "458b30",
+  "i": 478,
+  "w": "the presentative faculty of the",
+  "rule": "R1",
+  "why": "τὸ φανταστικὸν τῆς ψυχῆς; only ἕτερον comes late; 'be identical with' is too short for R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "459b5",
+  "i": 245,
+  "w": "This explains why the affection",
+  "rule": "R7",
+  "why": "ἀνάγκη τοῦτο = This must, then the sentence is mostly the earlier line's to its last word 'change'; διὸ τὸ πάθος follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "459b20",
+  "i": 477,
+  "w": "for the things really at",
+  "rule": "R7",
+  "why": "ῥεόντων = which flow, then 'very rapidly' and the expansion of μεταβάλλουσιν are earlier; τὰ ἠρεμοῦντα κινούμενα φαίνεται = things at rest are seen moving",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "460b1",
+  "i": 978,
+  "w": "now therefore assume one proposition",
+  "rule": "R3",
+  "why": "5/66 of the 113 words from 969",
+  "settled": true,
+  "better": {
+   "i": 976,
+   "w": "let us now therefore assume",
+   "why": "978 is inside the verb phrase; ὑποκείσθω = let us assume opens the clause"
+  }
+ },
+ {
+  "n": "461a20",
+  "i": 332,
+  "w": "described motion when too violent",
+  "rule": "R4",
+  "why": "μείζονος οὔσης τῆς εἰρημένης κινήσεως comes after ἀφανίζονται πάμπαν; 50/77 of the sentence",
+  "settled": true,
+  "better": {
+   "i": 325,
+   "w": "become sometimes quite obliterated by",
+   "why": "the fraction cuts 'the above described motion'; the line's English starts here with ἀφανίζονται"
+  }
+ },
+ {
+  "n": "461a30",
+  "i": 473,
+  "w": "with those also which proceed",
+  "rule": "R1",
+  "why": "καὶ ἀπὸ τῶν ἄλλων = with those also from the other; 'so on' is ὁμοιοτρόπως of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "461b20",
+  "i": 852,
+  "w": "which in their rapid metamorphoses",
+  "rule": "R6",
+  "why": "ταχέως μεταβάλλοντα = in their rapid metamorphoses stands before παρεικάζουσιν; back to the clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "462a25",
+  "i": 1444,
+  "w": "Some persons too return answers",
+  "rule": "R7",
+  "why": "σαφῶς ἐγνώρισαν = identified clearly; 'with the real sounds' is added; 'as soon as they awoke' is the line before; the next sentence follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "463a5",
+  "i": 395,
+  "w": "At all events even scientific",
+  "rule": "R1",
+  "why": "γοῦν καὶ τῶν ἰατρῶν = At all events, even physicians",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "464a25",
+  "i": 710,
+  "w": "who are liable to derangement",
+  "rule": "R1",
+  "why": "τῶν ἐκστατικῶν; 'some persons' is ἐνίους of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "465a1",
+  "i": 175,
+  "w": "at present we have to",
+  "rule": "R3",
+  "why": "1/17 of words 174-189",
+  "settled": true,
+  "better": {
+   "i": 181,
+   "w": "the causes of some creatures",
+   "why": "'at present' is νῦν of the line before; περὶ τὰς αἰτίας = the causes"
+  }
+ },
+ {
+  "n": "465a20",
+  "i": 101,
+  "w": "in many things their mode",
+  "rule": "R1",
+  "why": "ἴδιαι φθοραὶ πολλοῖς = in many things their mode of dissolution; 'for' is γάρ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "466b1",
+  "i": 261,
+  "w": "the amount of their moisture",
+  "rule": "R3",
+  "why": "7/20 of words 251-278",
+  "settled": true,
+  "better": {
+   "i": 263,
+   "w": "of their moisture if the",
+   "why": "'the amount' is τῷ πλήθει of the line before; ὑγροῦ = of their moisture"
+  }
+ },
+ {
+  "n": "468b25",
+  "i": 108,
+  "w": "of the branch but at",
+  "rule": "R7",
+  "why": "ὁ ὄζος = the bud, then 'is in a way the starting-point' is the line before; τοῦ κλάδου follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "469a10",
+  "i": 359,
+  "w": "occupied with subordinate offices Certainly",
+  "rule": "R5",
+  "why": "three words close the sentence and eight earlier words follow; 18/21 of words 332-362",
+  "settled": true,
+  "better": {
+   "i": 363,
+   "w": "Certainly however all sanguineous animals",
+   "why": "359 is inside the line before's English; ἀλλὰ μήν = Certainly, however"
+  }
+ },
+ {
+  "n": "469a25",
+  "i": 545,
+  "w": "animals",
+  "rule": "R2",
+  "why": "the line's English is not in this chapter: μέσῳ τοῦ σώματος τῶν τριῶν μορίων stands in chapter 4 at 'the central one of the three divisions of the body' (about its word 41); last word given as the nearest place",
+  "settled": false,
+  "better": null
+ },
+ {
+  "n": "469a30",
+  "i": 80,
+  "w": "both principles are located in",
+  "rule": "R1",
+  "why": "τῆς ἀρχῆς οὔσης ἑκατέρας = both principles are; only οὐσίας comes late; 'Now' is δέ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "470a5",
+  "i": 233,
+  "w": "Clearly therefore if the bodily",
+  "rule": "R7",
+  "why": "τάχος = speedily, then 'as to elude observation' is the line before; δῆλον τοίνυν follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "470b5",
+  "i": 216,
+  "w": "We must proceed-and it will",
+  "rule": "R1",
+  "why": "λεκτέον, third of the opening words, = We must give an account, so the opening words are not late as a whole",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "470b15",
+  "i": 102,
+  "w": "there is less need for",
+  "rule": "R1",
+  "why": "δέονται = there is need; 'less' alone is the line before's; 'and then' is added",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "472b25",
+  "i": 279,
+  "w": "final cause of the presence",
+  "rule": "R4",
+  "why": "the λέγω parenthesis comes after οὐθὲν εἰρήκασιν οἱ τοῦτον; 9/30 of words 265-309",
+  "settled": true,
+  "better": {
+   "i": 289,
+   "w": "to wit the admission and",
+   "why": "279 is inside τίνος ἕνεκα of the line before; λέγω δέ = to wit"
+  }
+ },
+ {
+  "n": "473a20",
+  "i": 65,
+  "w": "and without the latter the",
+  "rule": "R7",
+  "why": "καὶ ἡ διὰ τῶν μυκτήρων = Even the breath through the nostrils, 8 words, then 10 of the line before; χωρὶς ἐκείνης follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "474a30",
+  "i": 74,
+  "w": "which is the immediate vehicle",
+  "rule": "R7",
+  "why": "μορίῳ = division, then 'of this region' is the line before; τὴν ἀρχὴν εἶναι τὴν τοιαύτην follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "474b15",
+  "i": 248,
+  "w": "from its opposites Hence it",
+  "rule": "R1",
+  "why": "ἡ ὑπὸ τῶν ἐναντίων; 'It suffers extinction' is σβέσις μέν of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "475a5",
+  "i": 116,
+  "w": "some of which live as",
+  "rule": "R1",
+  "why": "ἔνιαι ζῶσι = some live",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "475a10",
+  "i": 183,
+  "w": "this region is like the",
+  "rule": "R1",
+  "why": "τὸν τόπον τοῦτον = this region; 'The way in which they move' is κινοῦσι of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "475a15",
+  "i": 244,
+  "w": "for refrigeration but in insects",
+  "rule": "R7",
+  "why": "κίνησις = motion, then 'is not sufficient' is the line before; κατάψυξιν follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "475a25",
+  "i": 367,
+  "w": "time produce sufficient refrigeration But",
+  "rule": "R2",
+  "why": "χρόνον διαρκεῖ καταψύχουσα; 'for a long' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "476a25",
+  "i": 97,
+  "w": "We shall state further on",
+  "rule": "R7",
+  "why": "φύσις lies in 'created', then 'for this purpose' is earlier; the new sentence follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "477a5",
+  "i": 297,
+  "w": "employ for this purpose the",
+  "rule": "R1",
+  "why": "διὰ τοῦ κοίλου = employ the hollow; 'for this purpose' is supplied, the discharge being rendered already",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "477a10",
+  "i": 342,
+  "w": "for a life in water",
+  "rule": "R2",
+  "why": "ἔνυδρα = for a life in water; none of the line's words follow, so no R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "477b20",
+  "i": 257,
+  "w": "it in a hot place",
+  "rule": "R5",
+  "why": "four words close the sentence and twelve earlier words follow; 17/21 of words 236-261",
+  "settled": true,
+  "better": {
+   "i": 262,
+   "w": "for the opposing quality would",
+   "why": "257 is inside ἐν θερμῷ θεῖσα of the line before; ἐφθάρη γάρ starts here"
+  }
+ },
+ {
+  "n": "478b10",
+  "i": 253,
+  "w": "This then is the largest",
+  "rule": "R1",
+  "why": "μὲν οὖν οὗτός ἐστιν = This then is; only 'the largest' is earlier",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "478b15",
+  "i": 316,
+  "w": "fall the chest according as",
+  "rule": "R4",
+  "why": "πνεῦμα καὶ ἐξιέντων comes after ὡς τὰ βράγχια τοῖς ἰχθύσιν; 13/21 of words 299-326",
+  "settled": true,
+  "better": {
+   "i": 321,
+   "w": "the breath is admitted or",
+   "why": "316 splits 'let fall' in the line before's English; πνεῦμα = the breath"
+  }
+ },
+ {
+  "n": "479a1",
+  "i": 209,
+  "w": "and in those that are",
+  "rule": "R3",
+  "why": "26/35 of words 174-220; a clause start in this line's own English",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "479b15",
+  "i": 85,
+  "w": "or of water The following",
+  "rule": "R7",
+  "why": "'admission and expulsion of the breath' renders the line before; τὸ ὑγρόν follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "480b25",
+  "i": 469,
+  "w": "must not escape us since",
+  "rule": "R7",
+  "why": "θεωροῦσιν = investigate, then 'diverse provinces' is διαφέροντα of the line before; οὐ δεῖ λανθάνειν follows",
+  "settled": true,
+  "better": null
+ }
+]

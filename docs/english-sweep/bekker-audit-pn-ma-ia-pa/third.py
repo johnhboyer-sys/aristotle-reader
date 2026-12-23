@@ -13,7 +13,7 @@ for x in F:
     add(t['rules'], 'script'); add(t['rules_fs'], 'script, full stops only'); add(t['links'], 'links')
     if t['now_chapter'] == t['chapter']: add(t['now'], 'now')
     ks = sorted(opt); key[n] = {AL[k]: dict(i=i, **opt[i]) for k, i in enumerate(ks)}
-    core = [i for i in ks if opt[i]['who'] != ['now']] ; lo, hi = max(0, min(ks) - 45), min(len(W), max(ks) + 45); e, p = '', c['wstart'][lo]
+    core = [i for i in ks if opt[i]['who'] != ['now']] ; lo, hi = max(0, min(ks) - (110 if t.get('top') or t['by'] in ('R4', 'R5') else 45)), min(len(W), max(ks) + (110 if t.get('top') or t['by'] in ('R4', 'R5') else 45)); e, p = '', c['wstart'][lo]
     for i in range(lo, hi):
         s = c['wstart'][i]; e += c['raw'][p:s]; p = s
         if i in opt: e += f'[{AL[ks.index(i)]}] '

@@ -22,11 +22,18 @@ for n, t in T.items():
     if x['stand'] is not None: i, rule, how, why = x['stand'], 'R3', 'both readers over R3', a['objection']['why']
     elif y: i, rule, how, why, better = y['i'], y['rule'], 'third' if y['settled'] else 'unsettled', y['why'], y.get('better')
     else: q = b if b['i'] == t['rules'] else a; i, rule, how, why = q['i'], q['rule'], 'two', q['why']
-    said = i
+    oa, ob = a.get('objection'), b.get('objection')
+    # John's setting for a column's first line. Both blind readers object to R3's word: where they agree within two words theirs stands (compare.py);
+    # where they differ the third reader decides between them. Only one objects: R3's word stays, and the page asks him if a third reader sides with the objector.
+    if t.get('top') and how == 'third' and oa and ob and better:
+        near = min(abs(better['i'] - oa['i']), abs(better['i'] - ob['i'])) <= 2
+        if near: i, how, why, better = better['i'], 'readers over R3, the third deciding', better['why'], None
+        else: how = 'unsettled'
+    said = i; k = t['chapter']
     if n == c['greek'][0][0]: i, how, better = 0, 'chapter opening', None; why = 'the line opens the chapter' if said == 0 else f'the line opens the chapter; by the rules alone, word {said}'
-    if n in LATER: i, rule, why = LATER[n]; how = 'later'; better = None
-    rows.append(dict(n=n, work=t['work'], chapter=t['chapter'], i=i, rule=rule, how=how, why=why, said=said, better=better, objections=[o['i'] for o in objs], readers=[a['i'], b['i']], reader_rules=[a['rule'], b['rule']], third=y and y['i'], free=bool(a['free'] or b['free']),
-                     script=t['rules'], script_rule=t['by'], script_full_stops=t['rules_fs'], now=t['now'], now_chapter=t['now_chapter'], top=bool(t.get('top')), closing=t.get('closing', 0), greek=t['greek'], words=' '.join(c['words'][i:i + 6]), sent=x['third']))
+    if n in LATER: i, rule, why = LATER[n][:3]; k = LATER[n][3] if len(LATER[n]) > 3 else k; how = 'later'; better = None
+    rows.append(dict(n=n, work=t['work'], chapter=k, greek_chapter=t['chapter'], i=i, rule=rule, how=how, why=why, said=said, better=better, objections=[o['i'] for o in objs], readers=[a['i'], b['i']], reader_rules=[a['rule'], b['rule']], third=y and y['i'], free=bool(a['free'] or b['free']),
+                     script=t['rules'], script_rule=t['by'], script_full_stops=t['rules_fs'], now=t['now'], now_chapter=t['now_chapter'], top=bool(t.get('top')), closing=t.get('closing', 0), greek=t['greek'], words=' '.join(C[k]['words'][i:i + 6]), sent=x['third']))
 bad = []
 def fault(m): bad.append(m); print('  FAULT', m)
 WRE = re.compile(r"[A-Za-z’'-]+"); low = lambda w: w.lower().replace('’', "'"); rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); order = lambda n: (int(n[:3]), n[3], int(n[4:])); (HERE / 'proposed').mkdir(exist_ok=True)
@@ -48,7 +55,8 @@ for wk in dict.fromkeys(r['work'] for r in rows):
     out = []
     for r in R:
         k = r['chapter']
-        if r['n'] not in [g[0] for g in C[k]['greek']]: fault(f"{r['n']} is not in {k}")
+        if k != r['greek_chapter']: print('  in another chapter than its Greek line, on purpose:', r['n'], k)
+        elif r['n'] not in [g[0] for g in C[k]['greek']]: fault(f"{r['n']} is not in {k}")
         if k not in pos: continue
         t = prose[k]; o = pos[k][r['i']]
         while o and t[o - 1] in '(\'"‘“[': o -= 1
