@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>10. What comes out first</title>
+<meta name="claude:search" content="One short question about what to publish first in a commentary reader: one commentator alone, or several together. Two options, A and B, each with a button that saves the choice. A plain decision page or two-way poll.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Sofia+Sans:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161614);--ink:light-dark(#141412,#ecebe5);--soft:light-dark(#5d5c57,#a9a79f);--line:light-dark(#c9c7bf,#46443e);--red:light-dark(#b1261c,#ef7a6c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Literata,Georgia,serif;overflow-x:clip}
+main{max-width:720px;margin:auto;padding:24px 18px 56px}
+h1{font:700 32px/1.1 "Sofia Sans",system-ui,sans-serif;margin:0 0 10px}
+p{margin:0 0 12px;max-width:62ch}
+.rec{font-weight:600;margin-bottom:0}
+#o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start;margin:22px 0 26px}
+.h{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:10px}
+h2{font:700 19px/1.25 "Sofia Sans",system-ui,sans-serif;margin:0}
+button{font:600 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:48px;min-width:116px;padding:0 16px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:disabled{cursor:default;opacity:1}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+img{display:block;width:100%;max-width:390px;height:auto;border:1px solid var(--line)}
+blockquote{margin:0 0 12px;padding:12px 0;border-block:1px solid var(--line);max-width:62ch}
+.o p{margin:0}
+#s{font:600 17px/1.35 "Sofia Sans",system-ui,sans-serif;margin:14px 0 0;min-height:24px}
+#s.bad{color:var(--red)}
+@media(max-width:760px){#o{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<h1>10. What comes out first</h1>
+<p>Should Aquinas’s commentary on De anima come out by itself, or wait for the Greek commentators?</p>
+<div id="o">
+<section class="o"><div class="h"><h2>A. Aquinas alone</h2><button type="button" id="cA" data-k="A" data-l="Aquinas alone" aria-pressed="false">Choose A</button></div><p>All 56 lectures, in Latin and English.</p></section>
+<section class="o"><div class="h"><h2>B. Aquinas with the Greeks</h2><button type="button" id="cB" data-k="B" data-l="Aquinas with the Greeks" aria-pressed="false">Choose B</button></div><p>Themistius, Philoponus, Simplicius and Sophonias too. We have all four only as far as 403a2, so this comes out later.</p></section>
+</div>
+<p class="rec">I recommend A: the Greek commentators can be added as they are finished.</p>
+<p id="s" role="status"></p>
+</main>
+<script>
+{
+// The answer is one document, answer/choice: {question, choice, label, savedAt}.
+const Q = "10", s = document.getElementById('s'), bs = [...document.querySelectorAll('button')];
+let saved = null, busy = false;
+const say = (t, bad) => { s.textContent = t; s.classList.toggle('bad', !!bad); };
+function draw(now){
+  for (const b of bs) {
+    const k = b.dataset.k, on = !now && saved === k;
+    b.textContent = now === k ? 'Saving…' : on ? 'Saved: ' + k : 'Choose ' + k;
+    b.setAttribute('aria-pressed', on); b.disabled = !!now;
+  }
+}
+const late = new Promise(r => setTimeout(r, 20000, 'late'));
+const dbp = (async () => { try { return window.claude ? await claude.use('db') : null; } catch (e) { return null; } })();
+const cannot = 'This view can’t save. Please answer in chat.';
+dbp.then(db => {
+  if (!db) return say(cannot, true);
+  db.doc('answer/choice').onSnapshot(n => {
+    if (busy || n.metadata.hasPendingWrites) return;
+    const d = n.exists ? n.data() : null;
+    saved = d && bs.some(b => b.dataset.k === d.choice) ? d.choice : null;
+    draw(); if (saved) say('Your answer is saved: ' + saved + '. Tap another to change it.');
+  }, () => { if (!busy) say('This page lost its connection. Reload it, or answer in chat.', true); });
+});
+for (const b of bs) b.addEventListener('click', async () => {
+  const k = b.dataset.k; if (busy || saved === k) return;
+  busy = true; draw(k); say('Saving…');
+  try {
+    const db = await Promise.race([dbp, late]);
+    if (!db || db === 'late') throw 0;
+    const w = db.doc('answer/choice').set({ question: Q, choice: k, label: b.dataset.l, savedAt: new Date().toISOString() });
+    const r = await Promise.race([w.then(() => 'ok'), new Promise(r => setTimeout(r, 20000, 'slow'))]);
+    if (r !== 'ok') throw 0;
+    saved = k; say('Your answer is saved: ' + k + '. Tap another to change it.');
+  } catch (e) { say('Not saved. Try again, or answer in chat.', true); }
+  busy = false; draw(); b.focus({ preventScroll: true });
+});
+}
+</script>
+</body>
+</html>
