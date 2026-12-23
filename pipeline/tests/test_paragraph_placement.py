@@ -142,14 +142,15 @@ def test_every_shipped_paragraphs_file_loads():
                     slots.setdefault(c["dir"], c)
     files = sorted((root / "sources").glob("*/paragraphs.yaml"))
     # one is De Mundo's verse line openings (25 entries, 2026-11-07)
-    assert len(files) == 9
+    # and one Smith's De anima (Empedocles, 5 entries, 2026-12-23)
+    assert len(files) == 10
     total = 0
     for f in files:
         cfg = slots[f.parent.name]
         cfg = dict(cfg, books=cfg.get("books", 1))
         loaded = stage1_archive._load_paragraphs(cfg, stage1_archive._load_prose(cfg))
         total += sum(len(v) for v in loaded.values())
-    assert total == 648
+    assert total == 653
 
 
 @pytest.mark.parametrize("entry, text", [

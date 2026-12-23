@@ -6,8 +6,8 @@ sources/da-smith/italics.yaml (240 italics), sources/english-corrections.json.
 The 33 Bekker numbers are bekker.py's. Every card must land exactly once, and
 the new parse must equal the old one with only the cards applied.
 
-usage (repo root): python3 docs/english-sweep/da-smith/apply.py <italics.json>
-(italics.json: the 240 italics read from the print, offsets into the old parse)"""
+usage (repo root): python3 docs/english-sweep/da-smith/apply.py
+(italics-read.json: the 240 italics read from the print, offsets into the old parse)"""
 import json, re, sys
 from pathlib import Path
 
@@ -17,7 +17,7 @@ from aristotle_pipeline import stage1_archive
 HERE = Path(__file__).parent
 SRC = Path('sources/da-smith')
 CFG = {'dir': 'da-smith', 'books': 3, 'chapter_marker': 'part'}
-CARDS = json.load(open('docs/mockups/2026-12-22-commentary-views/smith/overlay/list.json', encoding='utf-8'))
+CARDS = json.load(open(HERE / 'cards.json', encoding='utf-8'))
 ANSWERS = json.load(open(HERE / 'answers.json', encoding='utf-8'))['answers']
 SCAN = 'worksofaristotle03arisuoft (J. A. Smith, Oxford 1931), DA {bekker}, page image n{page}'
 KIND = {'dash': 'hyphen or spacing', 'word': 'dropped words'}
@@ -154,7 +154,7 @@ for b in (1, 2, 3):
         starts[k] = n
         n += len(old[k])
 out = []
-for x in json.load(open(sys.argv[1], encoding='utf-8')):
+for x in json.load(open(HERE / 'italics-read.json', encoding='utf-8')):
     k = max((k for k in starts if k[0] == x['b'] and starts[k] <= x['o']), key=lambda k: starts[k])
     o, e = x['o'] - starts[k], x['e'] - starts[k]
     word = old[k][o:e]

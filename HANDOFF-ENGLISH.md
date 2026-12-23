@@ -139,3 +139,61 @@ no translation is removed from the site; every error is fixed; Ostwald waits.
   read them as a record and a starting point, not as a ready pipeline step.
 - `docs/english-sweep/notes/`: each checker group's notes and rejected
   candidates (with reasons), including edition findings per translation.
+
+## 8. Smith's De anima, set as printed (2026-12-23)
+
+John answered 115 cards on a review page (each showed the scan beside the site's
+text) and all are applied. On branch `claude/blissful-curie-p286lm`; not merged,
+not deployed. Files: `docs/english-sweep/da-smith/`.
+
+**John's rulings**
+
+- **419a15 stays "the object of the organ". Deliberate.** It is what Oxford
+  prints. Do not change it to "to the organ". (John: "that is a standard phrase
+  and the ink has it"; "keep 'of the organ' as printed".)
+- **411b14 stays "the separate role of each". Deliberate.** The print has "rôle";
+  John keeps the plain spelling.
+- Everything else as printed: 81 dashes that stood as hyphens, 24 other readings
+  (stops, commas, quotation marks, "(2)" at 432a6, Greek letters at 405b26-29 and
+  429a3-4), four new paragraphs (405b30, 411a7, 412b10, 427a5), Empedocles' verse
+  in lines (404b13-15, 410a4-6), 240 italics, 33 Bekker numbers.
+
+**How it is stored**
+
+- Words: `sources/da-smith/book-0N.html`, with 95 entries in
+  `english-corrections.json`; 7 older entries now give the printed dash or Greek.
+- Verse lines: `sources/da-smith/paragraphs.yaml`, as in De Mundo.
+- Italics: `sources/da-smith/italics.yaml`, beside the text and never in it, so
+  search, copying and the word data read the same words. New
+  `stage1_italics.py`; one line each in `stage1_archive.run` and `stage7_emit`;
+  the reader draws them (`shared/lib/italics.ts`, two lines in `Reader.svelte`).
+  Any archive primary can have such a file.
+- Bekker numbers: 28 were column starts the build only estimated. They are now
+  line-1 entries in `anchors.yaml`, and `manifests/DA.yaml` has `anchor_cuts:
+  true`. That put 416a35, 418b30, 419a35 and 428b30 right too. 419b25 had a wrong
+  phrase. **416b1 also moved, by one line**: 416a35 could not be right without it.
+  The other column starts are entered where they already stood.
+
+**When this meets main**
+
+- `test_english_corrections.py` counts the entries: 3,158 here, **3,160** with
+  main's two. That line will conflict.
+- **Run `python3 docs/english-sweep/da-smith/level.py` once.** `pipeline/data/level/DA`
+  is on main only and counts Smith's words; a hyphen made a dash is two words, not
+  one. Without it the level columns lose I.3, II.8 and III.1. A test in
+  `test_da_smith_print.py` fails until it is run.
+- `claude/level-space` re-cuts columns by estimate in shared code. It leaves an
+  explicit line-1 entry alone, so these numbers survive it (tried, 2026-12-23).
+- The Aquinas placements on `claude/nice-cerf-75dwsl` quote Smith. Three phrases
+  need the new words: 2-03 at 413a25 ("decay, and growth"), 3-04 at 427b25 ("we
+  find varieties—knowledge"), 3-13 at 432a8 ("and (2) when the mind is actively
+  aware"). Its checker passes 56 lectures on the old text and 49 on the new until
+  they are changed; the seven failures are these three phrases.
+- The word-hover answers for the De anima
+  (`docs/mockups/2026-11-18-word-hover/production/`) were made on the old text.
+  They are not on the site; `level-shift.json` has the moves.
+
+**Check**: `docs/english-sweep/da-smith/check.py <old DA> <new DA>` compares two
+builds word by word, and fails on a stray word, a lost italic or a number out of
+place. `apply.py` and `bekker.py` are the scripts that made the change; they run
+on the text as it was before.

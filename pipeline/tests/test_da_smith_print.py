@@ -4,6 +4,7 @@ the four paragraphs, the italics, and the column starts."""
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -88,3 +89,21 @@ def test_bekker_numbers_stand_at_the_prints_words(ref, words):
     at = {str(e["bekker"]): e["at"] for e in yaml.safe_load((SRC / "anchors.yaml").read_text(encoding="utf-8"))}
     assert at[ref].startswith(words)
     assert CFG["anchor_cuts"] is True
+
+
+def test_level_columns_count_smiths_words_as_they_now_stand():
+    # pipeline/data/level ties Greek words to Smith's by their place in the chapter; a
+    # dash that was a hyphen makes two words of one. docs/english-sweep/da-smith/level.py moves them.
+    files = sorted((ROOT / "pipeline" / "data" / "level" / "DA").glob("book-*.json"))
+    if not files:
+        pytest.skip("no level data in this checkout")
+    fold = lambda w: w.lower().replace("’", "'")
+    off = []
+    for book, path in enumerate(files, 1):
+        rows = json.loads(path.read_text(encoding="utf-8"))["t"]["english"]["a"]
+        assert rows
+        for column, line, _, chapter, place, word in rows:
+            words = re.findall(r"[A-Za-z’'-]+", PROSE[(book, int(chapter))])
+            if place >= len(words) or fold(words[place]) != fold(word):
+                off.append(f"{column}{line} {word}")
+    assert not off, f"run docs/english-sweep/da-smith/level.py: {len(off)} words, {off[:5]}"

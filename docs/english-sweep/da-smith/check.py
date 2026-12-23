@@ -14,8 +14,10 @@ from pathlib import Path
 import yaml
 
 HERE = Path(__file__).parent
-CARDS = {c['id']: c for c in json.load(open('docs/mockups/2026-12-22-commentary-views/smith/overlay/list.json', encoding='utf-8'))}
+CARDS = {c['id']: c for c in json.load(open(HERE / 'cards.json', encoding='utf-8'))}
 ANSWERS = json.load(open(HERE / 'answers.json', encoding='utf-8'))['answers']
+GOAL = {c['bekker']: c['at'] for c in json.load(open(HERE / 'columns.json', encoding='utf-8'))['starts'] if c['moved']}
+GOAL |= {'416a35': 'food is acted upon by', '418b30': 'when it is potentially, not', '419a35': 'found both in air and water', '428b30': 'If then imagination presents no'}
 MOVED = {c['bekker'] for c in json.load(open(HERE / 'columns.json', encoding='utf-8'))['starts'] if c['moved']}
 MOVED |= {'416a35', '418b30', '419a35', '428b30'}
 bad = []
@@ -95,6 +97,9 @@ for b in O:
         if k in MOVED:
             if x == y:
                 bad.append(f'{k} did not move')
+            plain = lambda s: re.sub(r'\W', '', s)[:18]
+            if y is None or not plain(z[N[b][2][k]:][:60]).startswith(plain(GOAL[k])[:17]):
+                bad.append(f'{k} stands at {z[N[b][2][k]:][:40]!r}, not {GOAL[k][:30]!r}')
             seen[k] = 1
         elif x != y:
             say = lambda s, d: flat(s[d[k]:d[k] + 40]) if k in d else 'none'
