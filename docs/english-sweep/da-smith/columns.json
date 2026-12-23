@@ -1,10 +1,11 @@
 {
- "about": "Where the columns of Smith's De anima begin in the English. moved = John's yes of 2026-12-23 (28 column starts and 419b25; 416a35, 418b30, 419a35 and 428b30 follow from them, and so does 416b1: with 416a35 at \"food is acted upon\" it has to begin a line later, at the print's place). The rest are where the site already began the column, all within a line of the print. The words are the text's before that day's corrections.",
+ "about": "Where the columns of Smith's De anima begin in the English. moved = John's yes of 2026-12-23 (28 column starts and 419b25; 416a35, 418b30, 419a35 and 428b30 follow from them, and so does 416b1: with 416a35 at \"food is acted upon\" it has to begin a line later, at the print's place). The rest are where the site already began the column, all within a line of the print. Every start here was compared with the line that carries the column's number in the print (2026-12-23); lines_from_print says how far the ones left alone stand from it. 0: on the printed line. 1 or -1: the estimated place was kept, one line after or before the print; these are not checked places, and a better estimate may move them. The words are the text's before that day's corrections.",
  "starts": [
   {
    "bekker": "402b1",
    "at": "We must consider also whether soul is divisible or is without parts, and whether it is eve",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "403a1",
@@ -19,12 +20,14 @@
   {
    "bekker": "404a1",
    "at": "This is what led Democritus to say that soul is a sort of fire or hot substance; his 'form",
-   "moved": false
+   "moved": false,
+   "lines_from_print": -1
   },
   {
    "bekker": "404b1",
    "at": "What Anaxagoras says about them is more obscure; in many places he tells us that the cause",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "405a1",
@@ -34,7 +37,8 @@
   {
    "bekker": "405b1",
    "at": "Of more superficial writers, some, e.g. Hippo, have pronounced it to be water; they seem t",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "406a1",
@@ -44,12 +48,14 @@
   {
    "bekker": "406b1",
    "at": "Now the body is moved from place to place with movements of locomotion. Hence it would fol",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "407a1",
    "at": "All this implies that the movements of the soul are identified with the local movements of",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "407b1",
@@ -59,12 +65,14 @@
   {
    "bekker": "408a1",
    "at": "It is more appropriate to call health (or generally one of the good states of the body) a ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "408b1",
    "at": "More legitimate doubts might remain as to its movement in view of the following facts. We ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": -1
   },
   {
    "bekker": "409a1",
@@ -74,12 +82,14 @@
   {
    "bekker": "409b1",
    "at": "For if the soul is present throughout the whole percipient body, there must, if the soul b",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 1
   },
   {
    "bekker": "410a1",
    "at": "what God, man, flesh, bone (or any other compound) is? For each is, not merely the element",
-   "moved": false
+   "moved": false,
+   "lines_from_print": -1
   },
   {
    "bekker": "410b1",
@@ -94,12 +104,14 @@
   {
    "bekker": "411b1",
    "at": "whether it is with the whole soul we think, perceive, move ourselves, act or are acted upo",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "412b1",
    "at": "the leaf serves to shelter the pericarp, the pericarp to shelter the fruit, while the root",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 1
   },
   {
    "bekker": "413a1",
@@ -109,17 +121,20 @@
   {
    "bekker": "413b1",
    "at": "This is the originative power the possession of which leads us to speak of things as livin",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "414a1",
    "at": "A similar arrangement is found also within the field of the senses; some classes of animal",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "414b1",
    "at": "If any order of living things has the sensory, it must also have the appetitive; for appet",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "415a1",
@@ -129,7 +144,8 @@
   {
    "bekker": "415b1",
    "at": "That is the goal towards which all things strive, that for the sake of which they do whats",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "416a1",
@@ -149,12 +165,14 @@
   {
    "bekker": "417b1",
    "at": "The two kinds of transition are distinct. Also the expression 'to be acted upon' has more ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 1
   },
   {
    "bekker": "418a1",
    "at": "There are no separate names for the two stages of potentiality; we have pointed out that t",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "418b1",
@@ -174,17 +192,20 @@
   {
    "bekker": "420a1",
    "at": "When the surface on which it impinges is quite smooth, what is produced by the original im",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "420b1",
    "at": "There seems to be a sort of parallelism between what is acute or grave to hearing and what",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "421a1",
    "at": "This is confirmed by our inability to speak when we are breathing either out or in-we can ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "421b1",
@@ -209,7 +230,8 @@
   {
    "bekker": "423b1",
    "at": "The problem, then, is: does the perception of all objects of sense take place in the same ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "424a1",
@@ -219,22 +241,26 @@
   {
    "bekker": "424b1",
    "at": "The explanation is that they have no mean of contrary qualities, and so no principle in th",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "425a1",
    "at": "water as well as air can transmit colour, both being transparent, then the possessor of ei",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "425b1",
    "at": "to the bitterness and the yellowness of bile, the assertion of the identity of both cannot",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "426a1",
    "at": "If it is true that the movement, both the acting and the being acted upon, is to be found ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 1
   },
   {
    "bekker": "426b1",
@@ -244,7 +270,8 @@
   {
    "bekker": "427a1",
    "at": "Is it the case then that what discriminates, though both numerically one and indivisible, ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 1
   },
   {
    "bekker": "427b1",
@@ -269,12 +296,14 @@
   {
    "bekker": "429b1",
    "at": "in the case of a loud sound we cannot hear easily immediately after, or in the case of a b",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "430a1",
    "at": "What it thinks must be in it just as characters may be said to be on a writing-tablet on w",
-   "moved": false
+   "moved": false,
+   "lines_from_print": -1
   },
   {
    "bekker": "430b1",
@@ -284,12 +313,14 @@
   {
    "bekker": "431b1",
    "at": "The faculty of thinking then thinks the forms in the images, and as in the former case wha",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 1
   },
   {
    "bekker": "432a1",
    "at": "It follows that the soul is analogous to the hand; for as the hand is a tool of tools, so ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "432b1",
@@ -299,22 +330,26 @@
   {
    "bekker": "433a1",
    "at": "Further, even when the mind does command and thought bids us pursue or avoid something, so",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "433b1",
    "at": "Those who distinguish parts in the soul, if they distinguish and divide in accordance with",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 0
   },
   {
    "bekker": "434a1",
    "at": "those which have no sense but touch, what it is that in them originates movement. Can they",
-   "moved": false
+   "moved": false,
+   "lines_from_print": -1
   },
   {
    "bekker": "434b1",
    "at": "Stationary living things, it is true, have as their nutriment that from which they have ar",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 1
   },
   {
    "bekker": "435a1",
@@ -324,7 +359,8 @@
   {
    "bekker": "435b1",
    "at": "Without touch there can be no other sense, and the organ of touch cannot consist of earth ",
-   "moved": false
+   "moved": false,
+   "lines_from_print": 1
   },
   {
    "bekker": "419b25",
