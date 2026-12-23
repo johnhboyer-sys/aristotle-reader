@@ -1,0 +1,398 @@
+[
+ {
+  "work": "APo",
+  "id": "1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.1.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.1.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.2.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.2.2.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.3.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.3.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.3.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.2.2.1.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.1.2",
+  "verdict": "fault",
+  "why": "The Latin says that equal mutual predication is impossible, not only that it does not occur.",
+  "la": "impossibile est quod fiat mutua praedicatio ad invicem sic, id est secundum aliquem praedictorum modorum",
+  "ask": "Whether two things can be equally predicated of each other",
+  "tell": "Two things cannot be equally predicated of each other"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.1.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.2.1.2.2",
+  "verdict": "fault",
+  "why": "The question asks how many modes there are, but the answer gives no number and does not say it is speaking of per se predication.",
+  "la": "Alii autem modi, quos supra posuit, reducuntur ad istos",
+  "tell": "Per se predication has two modes, to which others reduce"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.2.1.2.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.1.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.3.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.1.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.2.1",
+  "verdict": "fault",
+  "why": "The comparison does not always lead to one account; it can end in two or more, and then there is no single definition.",
+  "la": "Si vero talis consideratio non inducat in unam rationem communem, sed inducat in duas rationes diversas, aut etiam in plures",
+  "tell": "Definition is sought by comparing like things, then different ones"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.2.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.2.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3.2.1",
+  "verdict": "fault",
+  "why": "The answer tells as true what those positing many principles must say, and the next part shows that their principles do not let it stand.",
+  "la": "his qui ponunt multa principia, necesse est dicere quod generatio sit aliud praeter alterationem, ut dictum est: sed tamen hoc est impossibile subsistere",
+  "tell": "Positing one principle means denying generation; positing many, asserting it"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1.2",
+  "verdict": "fault",
+  "why": "The Latin limits this to the present inquiry, since the moving cause is assigned elsewhere; the answer drops that limit.",
+  "la": "Et talis nunc assignanda est, scilicet materialis: de causa enim movente dictum est prius in sermonibus de motu",
+  "tell": "The material cause, not the moving, must now be assigned"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.2.1.2.2.1.3.1",
+  "verdict": "fine"
+ }
+]
