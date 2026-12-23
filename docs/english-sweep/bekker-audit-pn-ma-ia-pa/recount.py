@@ -3,6 +3,7 @@ A number is taken where the R1/R6 place is followed, before the sentence ends or
 links the two sides are within two words of each other and a move would be over two words, or R7 run on the links ends over two words from the settled place. Options carry no reasons and no source."""
 import json, os, re, sys
 O, D, NM, WK, N = sys.argv[1:6]; H = os.path.dirname(os.path.abspath(__file__)); BK = sys.argv[6].split(',') if len(sys.argv) > 6 else None
+import glob; DONE = {x['n'] for f in glob.glob(f'{D}/c/r7-*.json') for x in json.load(open(f))} | {n for f in glob.glob(f'{D}/packets/r7-*.json') if not f.rsplit('/', 1)[1].startswith(NM) for n in json.load(open(f))['want']}
 R = json.load(open(f'{H}/result.json')); T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}; C = json.load(open(f'{O}/chapters.json')); STRONG = re.compile(r"[.;:?!—–\n]"); AL = 'ABCDEFGHIJ'; blocks = []
 def run(c, n, p):
     """(earlier, own) up to the last earlier word, and where R7 puts the number, by the links"""
@@ -20,7 +21,8 @@ def run(c, n, p):
         k += me in at(q)
     return len(early), own, (z + 1 if len(early) > own and k >= 3 else p), (z + 1 if k >= 2 else p)
 for r in R:
-    if r['work'] not in WK.split(',') or BK and r['chapter'].split('.')[1] not in BK or r['how'] in ('chapter opening', 'later') or r['top'] or r['rule'] not in ('R1', 'R2', 'R6', 'R7'): continue
+    if r['n'] in DONE: continue
+    if r['work'] not in WK.split(',') or BK and r['chapter'].split('.')[1] not in BK or r['how'] in ('chapter opening', 'later', 'chapter edge') or r['top'] or r['rule'] not in ('R1', 'R2', 'R6', 'R7'): continue
     n = r['n']; c = C[r['chapter']]; W = c['words']; b = T[n].get('before_r7'); starts = {r['i']} | ({b[0]} if b and b[1] in ('R1', 'R6') else set()) | set(r['readers']); hit = False; opt = {r['i']} | set(r['readers']) | ({r['third']} if r['third'] is not None else set()) | ({r['script']} if r['script'] is not None else set()) | ({b[0]} if b else set())
     for p in starts:
         e, o, q, go = run(c, n, p)      # go: the place if the number moved

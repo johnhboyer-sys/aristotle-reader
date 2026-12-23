@@ -19,7 +19,7 @@ EDGE = {}; RE = {}; TIE = {}
 for f in sorted(glob.glob(f'{D}/c/r7-*.json')): RE.update({x['n']: x for x in json.load(open(f))})
 for f in sorted(glob.glob(f'{D}/c/tie-*.json')): TIE.update({x['n']: x for x in json.load(open(f))})
 for y in (json.load(open(f'{D}/c/t-chap-1.json')) if Path(f'{D}/c/t-chap-1.json').exists() else []):
-    p, k = json.load(open(f'{D}/packets/t-chap-1.json'))['chapter'][y['n']].split('+'); n_ = len(C[p]['words']); q = y['better']['i'] if y['n'] == '673b1' and y.get('better') else y['i']; EDGE[y['n']] = (q, y['rule'], y['why'], p) if q < n_ else (q - n_, y['rule'], y['why'], k)
+    p, k = json.load(open(f'{D}/packets/t-chap-1.json'))['chapter'][y['n']].split('+'); n_ = len(C[p]['words']); q = y['better']['i'] if y['n'] in ('673b1', '664a12') and y.get('better') else y['i']; EDGE[y['n']] = (q, y['rule'], y['why'], p) if q < n_ else (q - n_, y['rule'], y['why'], k)
 rows = []
 for n, t in T.items():
     if n not in F: continue
@@ -90,7 +90,7 @@ def tell(R, name):
     print(f"| {name} | {len(R)} | {q(d)} | {sum(r['now'] is None for r in R)} | {sum(r['how'] == 'unsettled' for r in R)} | {sum(v <= 2 for v in e)} of {len(e)} |")
 print('| | numbers | same word | 1-2 | 3-5 | 6-11 | over 11 | furthest | none now | unsettled | within 2 of the script |'); [tell([r for r in rows if r['work'] == w], w) for w in dict.fromkeys(r['work'] for r in rows)]; tell(rows, 'all')
 print('how:', dict(collections.Counter(r['how'] for r in rows)), '; unsettled', [r['n'] for r in rows if r['how'] == 'unsettled'])
-print('script overturned (over 2 words), by its rule:', {q: f"{sum(r['script_rule'] == q and abs(r['i'] - r['script']) > 2 for r in rows)} of {sum(r['script_rule'] == q for r in rows)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
-print('the same, chapter openings left out:', {q: f"{sum(r['script_rule'] == q and r['how'] != 'chapter opening' and abs(r['i'] - r['script']) > 2 for r in rows)} of {sum(r['script_rule'] == q and r['how'] != 'chapter opening' for r in rows)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
+print('script overturned (over 2 words), by its rule:', {q: f"{sum(r['script_rule'] == q and r['script'] is not None and abs(r['i'] - r['script']) > 2 for r in rows)} of {sum(r['script_rule'] == q for r in rows)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
+print('the same, chapter openings left out:', {q: f"{sum(r['script_rule'] == q and r['how'] != 'chapter opening' and r['script'] is not None and abs(r['i'] - r['script']) > 2 for r in rows)} of {sum(r['script_rule'] == q and r['how'] != 'chapter opening' for r in rows)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
 print('chapter openings where the rules name a later word:', [(r['n'], r['rules_word']) for r in rows if r['how'] == 'chapter opening' and r['rules_word']]); print('short opener cut off by a comma:', [(r['n'], ' '.join(C[r['greek_chapter']]['words'][r['sentence_opener']:r['rules_word'] + 3])) for r in rows if r['sentence_opener'] is not None])
 print('better than the rules’ word, says the third:', [(r['n'], r['rule'], r['i'], r['better']['i']) for r in rows if r['better']]); print(len(rows), 'numbers,', len(bad), 'faults'); sys.exit(bool(bad))

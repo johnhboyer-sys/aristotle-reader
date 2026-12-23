@@ -1,0 +1,91 @@
+[
+ {
+  "n": "437a19",
+  "i": 750,
+  "w": "enough has been said",
+  "rule": "R2",
+  "why": "πρότερον εἴρηται = enough has been said already",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "469a25",
+  "i": 569,
+  "w": "the sensitive soul together",
+  "rule": "R4",
+  "why": "μέσῳ τοῦ σώματος τῶν τριῶν μορίων = the central one of the three divisions comes last; 546 + round(16/35 × 51)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "469a27",
+  "i": 597,
+  "w": "But it follows by",
+  "rule": "R6",
+  "why": "κατὰ τὸν λόγον = by deduction; But (δέ) opens the clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "651b20",
+  "i": 531,
+  "w": "The marrow also is",
+  "rule": "R1",
+  "why": "ὁ μυελός = The marrow, in the English chapter before the edge",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "664a12",
+  "i": 1415,
+  "w": "of the parts which",
+  "rule": "R1",
+  "why": "Περὶ τῶν μορίων = of the parts; the clause starts there, after \"then,\"",
+  "settled": true,
+  "better": {
+   "i": 1412,
+   "w": "So much then of",
+   "why": "the line opens its sentence and So much = ταύτῃ διωρίσθω is its own; the number belongs at the head of the paragraph"
+  }
+ },
+ {
+  "n": "667b10",
+  "i": 2532,
+  "w": "they are found on",
+  "rule": "R6",
+  "why": "φαίνεται = they are found; clause start; R7: own 3, earlier 2 (on dissection): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "672b10",
+  "i": 1265,
+  "w": "The latter are separated",
+  "rule": "R1",
+  "why": "ταῦτα κεχωρισμένα = The latter are separated",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "673a32",
+  "i": 902,
+  "w": "The purposes then for",
+  "rule": "R1",
+  "why": "Τίνος ἕνεκεν = The purposes for which",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "673b1",
+  "i": 943,
+  "w": "points and it is",
+  "rule": "R3",
+  "why": "930 + round(8/18 × 30)",
+  "settled": true,
+  "better": {
+   "i": 944,
+   "w": "and it is of",
+   "why": "943 is the last word of \"at these points\", the line before's; ἐξ ἧς = and it is of this"
+  }
+ }
+]
