@@ -1,0 +1,69 @@
+You are checking scholarly work on Aristotle's De anima. The task is to say where three lectures of Aquinas's commentary stand against Aristotle's Greek lines, and then to compare your answer with an earlier one. The lectures are Book I, lect. 3, Book I, lect. 8, Book II, lect. 4.
+
+RULES
+- This is a reading task. Do not change, create, commit, or push any file, and do not open a pull request or an issue. Your only output is your reply here.
+- Work from the Greek and the Latin in the files below. Do not look for or use any other translation of these passages, or anyone's notes on them.
+- Do step 1 completely before you open the file named in step 2. Do not go back and change step 1 afterwards.
+- If you cannot open a file, or can read only part of it, say so in your reply and do not guess what it says.
+- Do not assume that the work is right or that it is wrong. "No findings" is a useful answer if it is true.
+
+THE FILES
+Public repository https://github.com/johnhboyer-sys/aristotle-reader, branch claude/nice-cerf-75dwsl, commit f32671c747f769eb0d251534a94bc6cd504b0009. No sign-in is needed. Use exactly this commit.
+
+Step 1 files, one for each lecture. Each holds Aristotle's Greek by line, J. A. Smith's English, Moerbeke's Latin, the list of parts that begin in the lecture, and Aquinas in Latin and English:
+sources/aquinas-da/outside-check/read/lecture-1-03.txt
+https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/f32671c747f769eb0d251534a94bc6cd504b0009/sources/aquinas-da/outside-check/read/lecture-1-03.txt
+sources/aquinas-da/outside-check/read/lecture-1-08.txt
+https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/f32671c747f769eb0d251534a94bc6cd504b0009/sources/aquinas-da/outside-check/read/lecture-1-08.txt
+sources/aquinas-da/outside-check/read/lecture-2-04.txt
+https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/f32671c747f769eb0d251534a94bc6cd504b0009/sources/aquinas-da/outside-check/read/lecture-2-04.txt
+
+Step 2 file (the earlier answer; do not open it until step 1 is done):
+sources/aquinas-da/outside-check/answers/lectures-a.txt
+https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/f32671c747f769eb0d251534a94bc6cd504b0009/sources/aquinas-da/outside-check/answers/lectures-a.txt
+
+Do not open these at all, because they hold earlier answers or notes: anything in sources/aquinas-da/placement/, sources/aquinas-da/division/, or docs/mockups/2026-11-30-commentary-compare/, and any other file in sources/aquinas-da/outside-check/answers/.
+
+STEP 1. Place each lecture yourself. Do one lecture fully before you go on to the next. Do it by reading, not with a script.
+
+(a) SMITH: one row for every Greek line in "Lines to place".
+How to cut Smith's English into lines. For each Greek line, give the first English words that belong to it. That line's English then runs up to the words you give for the next line, so together the pieces keep all of his text in his own order.
+- Judge by which Greek words the English renders.
+- Break where an English phrase or clause begins, never in the middle of one.
+- If a clause opens with only its first one or two Greek words at the end of a line, start it on the next line. If it opens with three Greek words or more, start it on that line, and break it again at the best phrase for the next line.
+- One or two Greek words that finish a clause at the start of a line stay with the line before.
+- Where Smith changes the order of the Greek, keep his order and put each break at the best place.
+- Copy at least four English words exactly, and more if those words come twice nearby. If a line has no English of its own, write = instead.
+
+(b) PARTS: one row for every part listed in section 4 of the file.
+Where a part begins. Aquinas often quotes the first Latin words of a part ("ibi, ..." or "cum dicit ..."). Find those words in Moerbeke's Latin, then the Greek they render, and check that what Aquinas goes on to explain is those lines. Where he quotes nothing, go by what he explains. Give the line and the first three or so Greek words, copied from that line.
+
+(c) PARAGRAPHS: for every numbered paragraph of Aquinas, the first and last Greek line it explains.
+- A line shared by two paragraphs may be given to both.
+- If a paragraph only sets out how the text is divided, give all the lines of the whole that it divides, stopping at the end of the lecture, and add D.
+- If a paragraph is a preamble or digression inside the explanation of some lines, give those lines. If it belongs to no lines, write none.
+
+STEP 2. Open the earlier answer, which is in the same form. Compare it with yours, row by row. For each difference, go back to the Greek or the Latin and decide which is right. For SMITH rows, report every difference that moves words to another line.
+
+YOUR REPLY
+Use plain text in this form and nothing else, so that it can be copied in one go.
+
+STEP 1
+LECTURE 1.3
+SMITH
+line | first English words
+PARTS
+part number | line | first Greek words
+PARAGRAPHS
+paragraph number | first line | last line
+(add " | D" where the rule says so, or write: paragraph number | none)
+Then LECTURE 1.8 and LECTURE 2.4 in the same way.
+STEP 2
+One block for each difference:
+lecture | SMITH or PART or PARAGRAPH | line, part, or paragraph number
+MINE: ...
+EARLIER: ...
+RIGHT: MINE or EARLIER or EITHER, with the Greek or Latin words that decide it, and one sentence of reason
+FILES: each file you opened, and whether you read all of it
+NOT READ OR NOT DONE: anything you could not read or did not finish, or "nothing"
+MODEL: your model name and version, or "I can't tell"

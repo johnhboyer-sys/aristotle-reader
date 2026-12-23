@@ -105,7 +105,7 @@ def head(c, what): return f"""You are checking scholarly work on Aristotle's De 
 
 RULES
 - This is a reading task. Do not change, create, commit, or push any file, and do not open a pull request or an issue. Your only output is your reply here.
-- Work from the Greek and the Latin in the files below. Do not look for or use a published translation or anyone's notes on these passages.
+- Work from the Greek and the Latin in the files below. Do not look for or use any other translation of these passages, or anyone's notes on them.
 - Do step 1 completely before you open the file named in step 2. Do not go back and change step 1 afterwards.
 - If you cannot open a file, or can read only part of it, say so in your reply and do not guess what it says.
 - Do not assume that the work is right or that it is wrong. "No findings" is a useful answer if it is true.

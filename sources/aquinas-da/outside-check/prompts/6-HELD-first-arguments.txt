@@ -1,0 +1,43 @@
+You are checking scholarly work on Aristotle's De anima. The task is to settle 5 separate places, lettered in the file, and then to compare your answers with earlier ones. A to E ask where a part of Aquinas's commentary begins in Aristotle.
+
+RULES
+- This is a reading task. Do not change, create, commit, or push any file, and do not open a pull request or an issue. Your only output is your reply here.
+- Work from the Greek and the Latin in the files below. Do not look for or use any other translation of these passages, or anyone's notes on them.
+- Do step 1 completely before you open the file named in step 2. Do not go back and change step 1 afterwards.
+- If you cannot open a file, or can read only part of it, say so in your reply and do not guess what it says.
+- Do not assume that the work is right or that it is wrong. "No findings" is a useful answer if it is true.
+
+THE FILES
+Public repository https://github.com/johnhboyer-sys/aristotle-reader, branch claude/nice-cerf-75dwsl, commit f32671c747f769eb0d251534a94bc6cd504b0009. No sign-in is needed. Use exactly this commit.
+
+Step 1 file (everything you need for each place):
+sources/aquinas-da/outside-check/read/places-held.txt
+https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/f32671c747f769eb0d251534a94bc6cd504b0009/sources/aquinas-da/outside-check/read/places-held.txt
+
+Step 2 file (the earlier answers; do not open it until step 1 is done):
+sources/aquinas-da/outside-check/answers/places-held.txt
+https://raw.githubusercontent.com/johnhboyer-sys/aristotle-reader/f32671c747f769eb0d251534a94bc6cd504b0009/sources/aquinas-da/outside-check/answers/places-held.txt
+
+Do not open these at all, because they hold earlier answers or notes: anything in sources/aquinas-da/placement/, sources/aquinas-da/division/, or docs/mockups/2026-11-30-commentary-compare/, and any other file in sources/aquinas-da/outside-check/answers/.
+
+STEP 1. Answer every place yourself, by reading, not with a script.
+
+A to E. Where a part begins. Aquinas often quotes the first Latin words of a part ("ibi, ..." or "cum dicit ..."). Find those words in Moerbeke's Latin, then the Greek they render, and check that what Aquinas goes on to explain is those lines. Where he quotes nothing, go by what he explains. Give the line and the first three or so Greek words, copied from that line.
+
+For every place, say how sure you are (SURE, FAIRLY SURE, or DOUBTFUL), and name any other place that could fairly be right.
+
+STEP 2. Open the earlier answers and compare them with yours. For each difference, go back to the Greek or the Latin and decide which is right.
+
+YOUR REPLY
+Use plain text in this form and nothing else, so that it can be copied in one go.
+
+STEP 1
+For A to E: letter | line | first Greek words | how sure | other possible place, or none
+STEP 2
+One block for each letter:
+letter | SAME or DIFFERENT
+RIGHT: MINE or EARLIER or EITHER (leave this out if they are the same)
+WHY: the Greek or Latin words that decide it, and one or two sentences
+FILES: each file you opened, and whether you read all of it
+NOT READ OR NOT DONE: anything you could not read or did not finish, or "nothing"
+MODEL: your model name and version, or "I can't tell"
