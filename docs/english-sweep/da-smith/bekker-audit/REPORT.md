@@ -29,7 +29,8 @@ No. `order.py`, on the 429 numbers with a printed line and neighbours on both si
 - Main part against even spacing, where only one fits: 5 to 5. That is too thin to say which of these two the print follows.
 
 Clear cases: 405b15, 413a30, 415b15, 421a25, 424a25, 428b5. So the print stayed a rough check. The deciding readers saw it, and gave a reason where they
-left it by over a line at a reordered number. 209 of the 466 proposed places are on the printed line and 433 within a line (11 words).
+left it by over a line at a reordered number (16 numbers). Three came back with no reason (418a5, 418a10, 427a5); checked
+afterwards, the line's opening words are at the chosen place in each, and the print stands by the line's end. 209 of the 466 proposed places are on the printed line and 433 within a line (11 words).
 Smith's own notes on his Greek are in `smith-notes.json`. One is a real change of order: at 428b20-24 he moves ἃ συμβέβηκε τοῖς αἰσθητοῖς up.
 
 ## By rule: how often the script was overturned (over two words)
@@ -46,7 +47,7 @@ Smith's own notes on his Greek are in `smith-notes.json`. One is a real change o
 
 ## R7: the first reading was wrong, and why
 
-The first readers turned down R7 on 42 of the 52 numbers where the script used it. The fault was in the brief (`BRIEF.md`, `THIRD.md`), which took the rule's
+At least one of the first two readers turned down R7 on 42 of the 52 numbers where the script used it. The fault was in the brief (`BRIEF.md`, `THIRD.md`), which took the rule's
 wording more narrowly than John's own taps do. The wording leaves two things open:
 
 1. *Mostly* is measured up to the last earlier word, not to the end of the sentence (NE 1172b5, 1125b10, 1099a25: John chose the later place).
