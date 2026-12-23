@@ -28,7 +28,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 OWNER = 'John'
 SETTABLE = {'en', 'la', 'ibi', 'said', 'first', 'broad', 'arg', 'unsure'}
-NODE = {'id', 'parent', 'en', 'la', 'said', 'first', 'ibi', 'broad', 'arg', 'reached'}
+NODE = {'id', 'parent', 'en', 'la', 'said', 'first', 'ibi', 'broad', 'arg', 'unreached', 'lecture', 'mark'}
 
 
 class Refused(Exception):
@@ -92,7 +92,7 @@ def apply(nodes, steps, paras):
             i = by_id[i]['parent']
 
     def quoted(ref, n):
-        if n['said'] not in idx or (n['first'] not in idx and not n.get('reached')):
+        if n['said'] not in idx or (n['first'] not in idx and not n.get('unreached')):
             raise Refused(f'{ref}: {n["id"]}: said {n["said"]!r} or first {n["first"]!r} is no paragraph')
         text = flat(paras[idx[n['said']]]['la'])
         for f in ('la', 'ibi'):
@@ -100,7 +100,7 @@ def apply(nodes, steps, paras):
                 raise Refused(f'{ref}: {n["id"]}: {f} is not in {n["said"]}: {n[f][:60]!r}')
         if not n.get('la') or not n.get('en'):
             raise Refused(f'{ref}: {n["id"]}: no heading or no Latin')
-        if n.get('reached'):
+        if n.get('unreached'):
             n['lectio'] = None
         else:
             n['lectio'] = paras[idx[n['first']]]['lectio']

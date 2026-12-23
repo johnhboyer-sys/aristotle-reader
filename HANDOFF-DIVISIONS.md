@@ -67,7 +67,10 @@ Then the 375 cards. The cards page offers the 354 plainly right ones work by wor
 
 This section is newer than the ones below it.
 
-- **Question 1 (page 14) is answered: A**, by voice in the coordinating session, checked in its transcript. His words are in `fixes/applied.json`. Applied to the outlines: 244 parts changed, all of them named in the steps, and all checks pass. Two findings fell away with it (Phys-1#10 and Mete#9), so the cards page holds 373. Questions 2 to 5 (pages 15 to 18) are open, and no finding is accepted.
+- **Question 1 (page 14) is answered: A**, by voice in the coordinating session, checked in its transcript. His words are in `fixes/applied.json`. Applied to the outlines: 244 parts changed, all of them named in the steps, and all checks pass. Two findings fell away with it (Phys-1#10 and Mete#9), so the cards page holds 373. No finding is accepted.
+- **Question 2 (page 15) is answered: B, with his own rule for the marks**, by voice, checked in the same way. 22 parts are added, plain, as Aquinas's; nothing else changed. The mark goes on the lecture another author wrote (`lectures.json`), and each part says whose division it is (`by`). See the README, "Whose lecture, and whose division". The answer used to rename one *Politics* part to "The polities distinguished"; that step is taken out, because John rejects such headings and had not been shown it.
+- Another session, "Divisions by the authors who finished Aquinas", drafts the continuators' own divisions. They are not part of this track.
+- Questions 3 to 5 (pages 16 to 18) are open.
 - John also wondered whether such parts could be collapsed. That is for the page and belongs to the book view session. Here the levels only have to stay clean: the parts hang under their `arg` node.
 - **Headings of the kind "The argument stated" are rejected.** The rule and his words are in `BRIEF.md`, rule 3. A rough search finds about 820 headings with such a verb, not all of them bad. New drafts go in `fixes/headings/`, old beside new with the Latin. **None is applied: John has approved no wording.** He is to see ten samples first.
 - Some proposed headings in `fixes/findings.json` have the same fault, and need the same treatment before he is asked to accept them.

@@ -55,7 +55,7 @@ mark{background:none;color:var(--red);text-decoration:underline}
 <body>
 <main>
 <h1>Aquinas's division of the text</h1>
-<p class="sub">Provisional drafts of eleven commentaries, from the Latin of Corpus Thomisticum. Not yet read. One ruling is in: a counted argument is listed, with its parts beneath it.</p>
+<p class="sub">Provisional drafts of eleven commentaries, from the Latin of Corpus Thomisticum. Not yet read. Two rulings are in: a counted argument is listed, with its parts beneath it; and a part Aquinas announces is shown as his even where another author wrote the lecture.</p>
 <nav class="works" id="works" role="tablist" aria-label="Commentary"></nav>
 <div class="bar">
   <span class="seg" role="group" aria-label="Depth"><button id="mOut" aria-pressed="true">Outline</button><button id="mAll" aria-pressed="false">Every part</button></span>
@@ -63,6 +63,7 @@ mark{background:none;color:var(--red);text-decoration:underline}
   <input type="search" id="q" placeholder="Find a heading" aria-label="Find a heading">
   <span class="stat" id="stat"></span>
 </div>
+<p class="sub" id="hands"></p>
 <div id="tree" aria-live="polite"><p class="empty">Loading…</p></div>
 </main>
 <script>
@@ -73,7 +74,7 @@ function roman(n){const v=[[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];let s='';
 function romanLow(n){return roman(n).toLowerCase()}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=s=>esc(s).replace(/_([^_]+)_/g,'<i>$1</i>');
-const tree=document.getElementById('tree'),q=document.getElementById('q'),stat=document.getElementById('stat');
+const tree=document.getElementById('tree'),q=document.getElementById('q'),stat=document.getElementById('stat'),hands=document.getElementById('hands');
 let rows=[],open=[],mode='out',cache={},work=null,par=[];
 function marks(){const cnt=[];return rows.map((r,i)=>{const d=r[0];cnt.length=d+1;cnt[d]=(cnt[d]||0)+1;if(r[5])return'';const f=MK[d]||(()=>'•');return d?String(f(cnt[d]))+(d<6&&d>0?'.':''):''})}
 function render(){
@@ -91,6 +92,7 @@ function show(){
     const h=el.querySelector('.h');h.innerHTML=fmt(rows[i][1]).replace(term?new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'):/$^/,x=>'<mark>'+x+'</mark>')+(rows[i][9]?'<span class="dg" title="unsure">†</span>':'');
     const t=el.querySelector('.tw');if(!t.disabled)t.textContent=open[i]?'▾':'▸'});
   const w=WORKS.find(x=>x[0]===work);stat.textContent=`${n} shown · ${w[3]} broad, ${w[2]} parts · ${w[4]} marked †`;
+  hands.innerHTML=w[5].length?'Lectures by another hand: '+Object.entries(w[5].reduce((a,[n,s])=>((a[n]=a[n]||[]).push(s),a),{})).map(([n,s])=>`<b>${esc(n)}</b>, ${esc(s.join('; '))}`).join('. ')+'. Aquinas announces some of these parts himself, and they stand below as his.':'';
   tree.querySelector('.empty')?.remove();
   if(!n)tree.insertAdjacentHTML('beforeend','<p class="empty">No heading matches.</p>');
 }

@@ -10507,7 +10507,7 @@
  },
  "2B": {
   "question": "Parts announced where another hand finished",
-  "answer": "shown, pointing to the continuator",
+  "answer": "shown as his, plain; the lecture that takes it up is marked with its author",
   "ops": {
    "Int": [
     {
@@ -10521,7 +10521,8 @@
       "first": null,
       "ibi": "similiter autem se habent",
       "broad": false,
-      "reached": "taken up by Cajetan, Book II, lect. 3"
+      "unreached": true,
+      "lecture": "2.3"
      }
     },
     {
@@ -10535,7 +10536,8 @@
       "first": null,
       "ibi": "aliae autem habent ad id quod est non homo",
       "broad": false,
-      "reached": "taken up by Cajetan, Book II, lect. 3"
+      "unreached": true,
+      "lecture": "2.3"
      }
     },
     {
@@ -10549,7 +10551,8 @@
       "first": null,
       "ibi": "in his vero in quibus",
       "broad": false,
-      "reached": "taken up by Cajetan, Book II, lect. 3"
+      "unreached": true,
+      "lecture": "2.3"
      }
     },
     {
@@ -10563,7 +10566,8 @@
       "first": null,
       "ibi": "quoniam vero contraria est",
       "broad": false,
-      "reached": "taken up by Cajetan, Book II, lect. 4"
+      "unreached": true,
+      "lecture": "2.4"
      }
     },
     {
@@ -10577,7 +10581,8 @@
       "first": null,
       "ibi": "at vero unum de pluribus",
       "broad": true,
-      "reached": "taken up by Cajetan, Book II, lect. 5"
+      "unreached": true,
+      "lecture": "2.5"
      }
     },
     {
@@ -10591,7 +10596,8 @@
       "first": null,
       "ibi": "his vero determinatis",
       "broad": true,
-      "reached": "taken up by Cajetan, Book II, lect. 8"
+      "unreached": true,
+      "lecture": "2.8"
      }
     },
     {
@@ -10605,7 +10611,8 @@
       "first": null,
       "ibi": "utrum autem contraria est affirmatio",
       "broad": true,
-      "reached": "taken up by Cajetan, Book II, lect. 13"
+      "unreached": true,
+      "lecture": "2.13"
      }
     }
    ],
@@ -10621,7 +10628,8 @@
       "first": null,
       "ibi": "quoniam autem primum oportet de materia",
       "broad": true,
-      "reached": "taken up by the anonymous continuator, Book I, lect. 18"
+      "unreached": true,
+      "lecture": "1.18"
      }
     },
     {
@@ -10635,7 +10643,8 @@
       "first": null,
       "ibi": "de mixtione quidem igitur",
       "broad": true,
-      "reached": "taken up by the anonymous continuator, Book II, lect. 1"
+      "unreached": true,
+      "lecture": "2.1"
      }
     }
    ],
@@ -10651,7 +10660,8 @@
       "first": null,
       "ibi": "de positione",
       "broad": true,
-      "reached": "taken up by the anonymous continuator, Book II, lect. 11"
+      "unreached": true,
+      "lecture": "2.11"
      }
     },
     {
@@ -10665,7 +10675,8 @@
       "first": null,
       "ibi": "de coruscatione autem et tonitruo",
       "broad": true,
-      "reached": "taken up by the anonymous continuator, Book II, lect. 16"
+      "unreached": true,
+      "lecture": "2.16"
      }
     },
     {
@@ -10679,7 +10690,8 @@
       "first": null,
       "ibi": "de residuis autem",
       "broad": true,
-      "reached": "taken up by the anonymous continuator, Book III, lect. 1"
+      "unreached": true,
+      "lecture": "3.1"
      }
     },
     {
@@ -10693,7 +10705,8 @@
       "first": null,
       "ibi": "quoniam autem quatuor",
       "broad": true,
-      "reached": "taken up by the anonymous continuator, Book IV, lect. 1"
+      "unreached": true,
+      "lecture": "4.1"
      }
     }
    ],
@@ -10709,7 +10722,8 @@
       "first": null,
       "ibi": "utrum autem finita vel infinita",
       "broad": false,
-      "reached": "taken up by Peter of Auvergne, Book III, on chapter 4"
+      "unreached": true,
+      "lecture": "3.ch4"
      }
     },
     {
@@ -10723,7 +10737,8 @@
       "first": null,
       "ibi": "quoniam autem necesse finita",
       "broad": false,
-      "reached": "taken up by Peter of Auvergne, Book III, on chapter 5"
+      "unreached": true,
+      "lecture": "3.ch5"
      }
     },
     {
@@ -10737,7 +10752,8 @@
       "first": null,
       "ibi": "quoniam autem neque infinita",
       "broad": false,
-      "reached": "taken up by Peter of Auvergne, Book III, on chapter 6"
+      "unreached": true,
+      "lecture": "3.ch6"
      }
     },
     {
@@ -10751,7 +10767,8 @@
       "first": null,
       "ibi": "de gravi autem et levi",
       "broad": true,
-      "reached": "taken up by Peter of Auvergne, Book IV"
+      "unreached": true,
+      "lecture": "4"
      }
     }
    ],
@@ -10767,7 +10784,8 @@
       "first": null,
       "ibi": "sumendum autem",
       "broad": true,
-      "reached": "taken up by Peter of Auvergne, Book III, lect. 7"
+      "unreached": true,
+      "lecture": "3.7"
      }
     },
     {
@@ -10781,7 +10799,8 @@
       "first": null,
       "ibi": "habet autem dubitationem",
       "broad": true,
-      "reached": "taken up by Peter of Auvergne, Book III, lect. 8"
+      "unreached": true,
+      "lecture": "3.8"
      }
     },
     {
@@ -10795,7 +10814,8 @@
       "first": null,
       "ibi": "in omnibus artibus et scientiis",
       "broad": true,
-      "reached": "taken up by Peter of Auvergne, Book IV, lect. 1"
+      "unreached": true,
+      "lecture": "4.1"
      }
     },
     {
@@ -10809,17 +10829,8 @@
       "first": null,
       "ibi": "de politia optima facturum",
       "broad": true,
-      "reached": "taken up by Peter of Auvergne, Book VII, lect. 1"
-     }
-    },
-    {
-     "op": "set",
-     "id": "2.2.2.1.1.2.1",
-     "was": {
-      "en": "The number and kinds of polities"
-     },
-     "to": {
-      "en": "The polities distinguished"
+      "unreached": true,
+      "lecture": "7.1"
      }
     }
    ],
@@ -10835,7 +10846,8 @@
       "first": null,
       "ibi": "de sensibili quidem igitur substantia",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "lecture": null
      }
     }
    ]
@@ -10854,7 +10866,8 @@
        "first": null,
        "ibi": "similiter autem se habent",
        "broad": false,
-       "reached": "taken up by Cajetan, Book II, lect. 3"
+       "unreached": true,
+       "lecture": "2.3"
       }
      },
      {
@@ -10868,7 +10881,8 @@
        "first": null,
        "ibi": "aliae autem habent ad id quod est non homo",
        "broad": false,
-       "reached": "taken up by Cajetan, Book II, lect. 3"
+       "unreached": true,
+       "lecture": "2.3"
       }
      },
      {
@@ -10882,7 +10896,8 @@
        "first": null,
        "ibi": "in his vero in quibus",
        "broad": false,
-       "reached": "taken up by Cajetan, Book II, lect. 3"
+       "unreached": true,
+       "lecture": "2.3"
       }
      },
      {
@@ -10896,7 +10911,8 @@
        "first": null,
        "ibi": "quoniam vero contraria est",
        "broad": false,
-       "reached": "taken up by Cajetan, Book II, lect. 4"
+       "unreached": true,
+       "lecture": "2.4"
       }
      },
      {
@@ -10910,7 +10926,8 @@
        "first": null,
        "ibi": "at vero unum de pluribus",
        "broad": true,
-       "reached": "taken up by Cajetan, Book II, lect. 5"
+       "unreached": true,
+       "lecture": "2.5"
       }
      },
      {
@@ -10924,7 +10941,8 @@
        "first": null,
        "ibi": "his vero determinatis",
        "broad": true,
-       "reached": "taken up by Cajetan, Book II, lect. 8"
+       "unreached": true,
+       "lecture": "2.8"
       }
      },
      {
@@ -10938,7 +10956,8 @@
        "first": null,
        "ibi": "utrum autem contraria est affirmatio",
        "broad": true,
-       "reached": "taken up by Cajetan, Book II, lect. 13"
+       "unreached": true,
+       "lecture": "2.13"
       }
      }
     ]
@@ -10956,7 +10975,8 @@
        "first": null,
        "ibi": "similiter autem se habent",
        "broad": false,
-       "reached": "taken up by Cajetan, Book II, lect. 3"
+       "unreached": true,
+       "lecture": "2.3"
       }
      },
      {
@@ -10970,7 +10990,8 @@
        "first": null,
        "ibi": "aliae autem habent ad id quod est non homo",
        "broad": false,
-       "reached": "taken up by Cajetan, Book II, lect. 3"
+       "unreached": true,
+       "lecture": "2.3"
       }
      },
      {
@@ -10984,7 +11005,8 @@
        "first": null,
        "ibi": "in his vero in quibus",
        "broad": false,
-       "reached": "taken up by Cajetan, Book II, lect. 3"
+       "unreached": true,
+       "lecture": "2.3"
       }
      },
      {
@@ -10998,7 +11020,8 @@
        "first": null,
        "ibi": "quoniam vero contraria est",
        "broad": false,
-       "reached": "taken up by Cajetan, Book II, lect. 4"
+       "unreached": true,
+       "lecture": "2.4"
       }
      },
      {
@@ -11012,7 +11035,8 @@
        "first": null,
        "ibi": "at vero unum de pluribus",
        "broad": true,
-       "reached": "taken up by Cajetan, Book II, lect. 5"
+       "unreached": true,
+       "lecture": "2.5"
       }
      },
      {
@@ -11026,7 +11050,8 @@
        "first": null,
        "ibi": "his vero determinatis",
        "broad": true,
-       "reached": "taken up by Cajetan, Book II, lect. 8"
+       "unreached": true,
+       "lecture": "2.8"
       }
      },
      {
@@ -11040,7 +11065,8 @@
        "first": null,
        "ibi": "utrum autem contraria est affirmatio",
        "broad": true,
-       "reached": "taken up by Cajetan, Book II, lect. 13"
+       "unreached": true,
+       "lecture": "2.13"
       }
      }
     ]
@@ -11063,7 +11089,8 @@
       "first": null,
       "ibi": "similiter autem se habent",
       "broad": false,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11077,7 +11104,8 @@
       "first": null,
       "ibi": "aliae autem habent ad id quod est non homo",
       "broad": false,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11091,7 +11119,8 @@
       "first": null,
       "ibi": "in his vero in quibus",
       "broad": false,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11105,7 +11134,8 @@
       "first": null,
       "ibi": "quoniam vero contraria est",
       "broad": false,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11119,7 +11149,8 @@
       "first": null,
       "ibi": "at vero unum de pluribus",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11133,7 +11164,8 @@
       "first": null,
       "ibi": "his vero determinatis",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11147,7 +11179,8 @@
       "first": null,
       "ibi": "utrum autem contraria est affirmatio",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     }
    ],
@@ -11163,7 +11196,8 @@
       "first": null,
       "ibi": "quoniam autem primum oportet de materia",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11177,7 +11211,8 @@
       "first": null,
       "ibi": "de mixtione quidem igitur",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     }
    ],
@@ -11193,7 +11228,8 @@
       "first": null,
       "ibi": "de positione",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11207,7 +11243,8 @@
       "first": null,
       "ibi": "de coruscatione autem et tonitruo",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11221,7 +11258,8 @@
       "first": null,
       "ibi": "de residuis autem",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11235,7 +11273,8 @@
       "first": null,
       "ibi": "quoniam autem quatuor",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     }
    ],
@@ -11251,7 +11290,8 @@
       "first": null,
       "ibi": "utrum autem finita vel infinita",
       "broad": false,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11265,7 +11305,8 @@
       "first": null,
       "ibi": "quoniam autem necesse finita",
       "broad": false,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11279,7 +11320,8 @@
       "first": null,
       "ibi": "quoniam autem neque infinita",
       "broad": false,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11293,7 +11335,8 @@
       "first": null,
       "ibi": "de gravi autem et levi",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     }
    ],
@@ -11309,7 +11352,8 @@
       "first": null,
       "ibi": "sumendum autem",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11323,7 +11367,8 @@
       "first": null,
       "ibi": "habet autem dubitationem",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11337,7 +11382,8 @@
       "first": null,
       "ibi": "in omnibus artibus et scientiis",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     },
     {
@@ -11351,17 +11397,8 @@
       "first": null,
       "ibi": "de politia optima facturum",
       "broad": true,
-      "reached": "not reached by Aquinas"
-     }
-    },
-    {
-     "op": "set",
-     "id": "2.2.2.1.1.2.1",
-     "was": {
-      "en": "The number and kinds of polities"
-     },
-     "to": {
-      "en": "The polities distinguished"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     }
    ],
@@ -11377,7 +11414,8 @@
       "first": null,
       "ibi": "de sensibili quidem igitur substantia",
       "broad": true,
-      "reached": "not reached by Aquinas"
+      "unreached": true,
+      "mark": "not reached by Aquinas"
      }
     }
    ]
@@ -11396,7 +11434,8 @@
        "first": null,
        "ibi": "similiter autem se habent",
        "broad": false,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11410,7 +11449,8 @@
        "first": null,
        "ibi": "aliae autem habent ad id quod est non homo",
        "broad": false,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11424,7 +11464,8 @@
        "first": null,
        "ibi": "in his vero in quibus",
        "broad": false,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11438,7 +11479,8 @@
        "first": null,
        "ibi": "quoniam vero contraria est",
        "broad": false,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11452,7 +11494,8 @@
        "first": null,
        "ibi": "at vero unum de pluribus",
        "broad": true,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11466,7 +11509,8 @@
        "first": null,
        "ibi": "his vero determinatis",
        "broad": true,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11480,7 +11524,8 @@
        "first": null,
        "ibi": "utrum autem contraria est affirmatio",
        "broad": true,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      }
     ]
@@ -11498,7 +11543,8 @@
        "first": null,
        "ibi": "similiter autem se habent",
        "broad": false,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11512,7 +11558,8 @@
        "first": null,
        "ibi": "aliae autem habent ad id quod est non homo",
        "broad": false,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11526,7 +11573,8 @@
        "first": null,
        "ibi": "in his vero in quibus",
        "broad": false,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11540,7 +11588,8 @@
        "first": null,
        "ibi": "quoniam vero contraria est",
        "broad": false,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11554,7 +11603,8 @@
        "first": null,
        "ibi": "at vero unum de pluribus",
        "broad": true,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11568,7 +11618,8 @@
        "first": null,
        "ibi": "his vero determinatis",
        "broad": true,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      },
      {
@@ -11582,7 +11633,8 @@
        "first": null,
        "ibi": "utrum autem contraria est affirmatio",
        "broad": true,
-       "reached": "not reached by Aquinas"
+       "unreached": true,
+       "mark": "not reached by Aquinas"
       }
      }
     ]

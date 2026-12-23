@@ -40,7 +40,7 @@ UNDER_ARG = {'op': 'add', 'node': {'id': f'{ARG}.t', 'parent': ARG, 'en': 'A ste
 UNDER_ARG['node']['la'] = next(p['la'] for p in json.load(open(HERE.parent / 'in/Mem.json', encoding='utf-8'))
                                if p['k'] == NODE[ARG]['first'])[:40]
 STUB = {'op': 'add', 'node': {'id': f'{P}.s', 'parent': P, 'en': 'A part not reached', 'la': 'Ultimo autem epilogat', 'said': '2.6.13',
-                              'first': None, 'ibi': None, 'broad': False, 'reached': 'not reached by Aquinas'}}
+                              'first': None, 'ibi': None, 'broad': False, 'unreached': True, 'mark': 'not reached by Aquinas'}}
 
 # what it is, the finding's steps, words the refusal must hold (None: must be applied)
 CASES = [
@@ -49,6 +49,8 @@ CASES = [
     ('a good move', [{'op': 'move', 'id': LAST, 'was': NODE[LAST]['parent'], 'to': '2.2'}], None),
     ('a good drop', [new(), {'op': 'drop', 'id': f'{P}.t1', 'was': {'en': 'Summary'}}, heading(P, 'A new heading')], None),
     ('a good part never reached', [STUB], None),
+    ('a part sent to a lecture that is Aquinas\'s own', [{**STUB, 'node': {**STUB['node'], 'lecture': '1.1'}}], 'not one by another hand'),
+    ('a part sent to a lecture that does not exist', [{**STUB, 'node': {**STUB['node'], 'lecture': '9.9'}}], 'not one by another hand'),
     ('a heading that is not there', [heading(P, 'New', was='Some other heading')], 'not'),
     ('a heading that would not change', [heading(P, NODE[P]['en'])], 'would not change'),
     ('a part that is not there', [{'op': 'move', 'id': '9.9', 'was': '2', 'to': '2.2'}], 'not in the tree'),

@@ -26,7 +26,7 @@ ASK = {
     'q2': ('15. Parts finished by another hand',
            'When Aquinas announces parts that he never reached, and another author wrote them, how are they shown?', 'GC',
            lambda i: i in ('2', '2.1', '2.1.1', '2.1.1.1', '2.1.1.2', '2.1.q2.1', '2.q2.1'),
-           'Nobody continued one part, on Metaphysics XIII, so even under B it reads “not reached by Aquinas”.'),
+           'Nobody continued one part, on Metaphysics XIII.'),
     'q3': ('16. A closing summary he does not announce',
            'When Aquinas notes that Aristotle sums up, but his division never counted it, is the summary a part?', 'Sens',
            lambda i: i in ('2.1.1', '2.1.1.1', '2.1.1.2', '2.1.1.2.1', '2.1.1.2.2', '2.1.1.2.3', '2.1.1.q3.1.2.15'),
@@ -76,7 +76,7 @@ def outline(work, answer, questions, shown, draft):
         while p:
             d, p = d + (p in seen), above.get(p)
         moved = old.get(n['id']) != (n['en'], n['parent'], bool(n.get('arg')))
-        where = '' if r is None else r[2] if n['broad'] or n.get('reached') else r[3]
+        where = '' if r is None else r[2] if n['broad'] or n.get('unreached') else r[3]
         out.append([d, n['en'], where, mark or ('new' if moved else ''), int(bool(n['broad']))])
     return out
 

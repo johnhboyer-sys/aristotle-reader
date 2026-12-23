@@ -16,9 +16,18 @@ The De anima's division is in `../aquinas-da/division/berquist/` and has been ru
   - `findings.json`: the 432 findings, each read against its Latin, with a verdict (`right`, `doubtful`, `wrong`, or settled by a `question`), the reason, and the exact steps.
   - `questions.json`: the exact steps of each answer to the five general questions. `questions-shown.json`: their Latin, the names of the choices, and the recommendations.
   - `structure.py`: the steps (set, add, move, drop) and what it refuses. `test_structure.py` tests it, and tries every answer with every finding.
+  - `headings/`: new headings for the kind John rejects, drafts only (`headings/BRIEF.md`).
   - `question_pages.py` + `question-template.html` → `page/q1/` … `page/q5/` (not tracked): one page for each question. The outlines on them are read from the tree each answer produces. The links are in `HANDOFF-DIVISIONS.md`.
   - `review_page.py` + `review-template.html` → `page/review/` (not tracked), the page of 375 finding cards https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL.
   - `take.py`: turns what those pages saved into entries of `applied.json`.
 - `rulings.html`: the first questions page, kept for its outlines. It no longer saves; a page for each question took its place. Two of its drawings (questions 3 and 4) do not match what the answers do.
 
 Not yet read by the owner.
+
+## Whose lecture, and whose division
+
+John's rule (question 2, 2026-12-23): a part Aquinas announces is shown as his, plain, even where he never reached it. The mark goes on the lectures another author wrote, and on the divisions that author makes.
+
+- `lectures.json` (made by `lectures.py`): every lecture of each work with its `authors`. Meteora II, 10 has two. The De caelo continuation goes by Aristotle's chapters (`3.ch4`).
+- Each part in `<Work>.json` has `by`, whose division it is. All are `Thomas Aquinas` now; no division by another hand is in these files.
+- A part he announced and did not reach has `unreached: true` and no `first`. `lecture` is the key in `lectures.json` of the lecture where another author takes it up (`4` means Book IV as a whole), or null if nobody did.

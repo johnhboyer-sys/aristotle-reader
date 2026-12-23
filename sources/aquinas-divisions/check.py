@@ -5,7 +5,7 @@ fields present; ids unique; each parent earlier in the list (or a --context id);
 in paragraph `said`; `said` not after `first`; `lectio` is the lectio of `first`; a part not before its parent nor
 before its elder sibling; a broad node's parent broad (or context); a listed argument (`arg`) not broad and a leaf
 (with --listed-parts it may have parts: only where the owner has ruled so); a part announced but never reached
-(`reached` says who takes it up) has no `first`, no parts under it, and stands after its siblings;
+(`unreached`; `lecture` is the one that takes it up, if any) has no `first`, no parts under it, and stands after its siblings;
 every lectio of the books named lies under the broad outline (at or after its first broad node, which starts the
 first lectio). Refuses an empty list.
 """
@@ -34,9 +34,11 @@ def main(argv):
     if not out:
         sys.exit('empty: nothing checked')
     bad, seen, last_child, kids = [], {}, {}, set()
+    who = {x['k']: x['authors'] for x in json.load(open(HERE / 'lectures.json', encoding='utf-8'))[work]}
+    names = {a for v in who.values() for a in v}
     for i, n in enumerate(out):
         t = n.get('id', f'#{i}')
-        stub = bool(n.get('reached'))
+        stub = bool(n.get('unreached'))
         for f in ('id', 'en', 'la', 'said') + (() if stub else ('first', 'lectio')):
             if n.get(f) in (None, ''):
                 bad.append(f'{t}: no {f}')
@@ -50,8 +52,14 @@ def main(argv):
         elif par is not None and par not in seen and par not in context:
             bad.append(f'{t}: parent {par} missing or later in the list')
         seen[t] = n
-        if par in seen and seen[par].get('reached'):
+        if par in seen and seen[par].get('unreached'):
             bad.append(f'{t}: child of {par}, a part never reached')
+        if n.get('by') and n['by'] not in names:
+            bad.append(f'{t}: by {n["by"]!r}, who wrote no lecture of this work')
+        if n.get('lecture'):
+            took = [a for k, v in who.items() if k == n['lecture'] or k.startswith(n['lecture'] + '.') for a in v]
+            if not stub or not took or took == ['Thomas Aquinas'] * len(took):
+                bad.append(f'{t}: lecture {n["lecture"]!r} is not one by another hand that takes the part up')
         if stub:
             if n.get('first') or n.get('lectio') or n.get('arg'):
                 bad.append(f'{t}: a part never reached cannot have a first paragraph or be listed')
@@ -85,7 +93,7 @@ def main(argv):
             if pp.get('arg') and not listed_parts:
                 bad.append(f'{t}: child of the listed argument {par}')
             prev = last_child.get(par)
-            if prev and prev.get('reached'):
+            if prev and prev.get('unreached'):
                 bad.append(f'{t}: after {prev["id"]}, a part never reached')
             if prev and prev.get('first') in idx and idx[n['first']] < idx[prev['first']]:
                 bad.append(f'{t}: first {n["first"]} before its elder sibling {prev["id"]} ({prev["first"]})')

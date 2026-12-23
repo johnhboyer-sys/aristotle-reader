@@ -10,6 +10,7 @@
   "lectio": "pr",
   "broad": true,
   "depth": 0,
+  "by": "Thomas Aquinas",
   "from": "314a3",
   "from_how": "child"
  },
@@ -24,6 +25,7 @@
   "lectio": "pr",
   "broad": true,
   "depth": 1,
+  "by": "Thomas Aquinas",
   "from": "314a3",
   "from_how": "parent"
  },
@@ -38,6 +40,7 @@
   "lectio": "1.1",
   "broad": true,
   "depth": 1,
+  "by": "Thomas Aquinas",
   "from": "314a3",
   "from_how": "child"
  },
@@ -52,6 +55,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 2,
+  "by": "Thomas Aquinas",
   "from": "314a3",
   "from_how": "parent"
  },
@@ -66,6 +70,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 2,
+  "by": "Thomas Aquinas",
   "from": "314a3",
   "from_how": "cue"
  },
@@ -80,6 +85,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 2,
+  "by": "Thomas Aquinas",
   "from": "314a4",
   "from_how": "cue"
  },
@@ -94,6 +100,7 @@
   "lectio": "1.1",
   "broad": true,
   "depth": 1,
+  "by": "Thomas Aquinas",
   "from": "314a6",
   "from_how": "cue"
  },
@@ -108,6 +115,7 @@
   "lectio": "1.1",
   "broad": true,
   "depth": 2,
+  "by": "Thomas Aquinas",
   "from": "314a8",
   "from_how": "child"
  },
@@ -122,6 +130,7 @@
   "lectio": "1.1",
   "broad": true,
   "depth": 3,
+  "by": "Thomas Aquinas",
   "from": "314a8",
   "from_how": "child"
  },
@@ -136,6 +145,7 @@
   "lectio": "1.1",
   "broad": true,
   "depth": 4,
+  "by": "Thomas Aquinas",
   "from": "314a8",
   "from_how": "child"
  },
@@ -150,6 +160,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 5,
+  "by": "Thomas Aquinas",
   "from": "314a8",
   "from_how": "parent"
  },
@@ -164,6 +175,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 5,
+  "by": "Thomas Aquinas",
   "from": "314a8",
   "from_how": "cue"
  },
@@ -178,6 +190,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "314a8",
   "from_how": "parent"
  },
@@ -192,6 +205,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "314a11",
   "from_how": "cue"
  },
@@ -206,6 +220,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "314a13",
   "from_how": "cue"
  },
@@ -220,6 +235,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 5,
+  "by": "Thomas Aquinas",
   "from": "314a16",
   "from_how": "cue"
  },
@@ -234,6 +250,7 @@
   "lectio": "1.1",
   "broad": false,
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "314a18",
   "from_how": "child"
  },
@@ -249,6 +266,7 @@
   "broad": false,
   "arg": true,
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "314a18",
   "from_how": "parent"
  },
@@ -264,6 +282,7 @@
   "broad": false,
   "arg": true,
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "314a18",
   "from_how": "cue"
  },
@@ -279,6 +298,7 @@
   "broad": false,
   "arg": true,
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "314a24",
   "from_how": "cue"
  },
@@ -295,6 +315,7 @@
   "unsure": "1.2.1 divides this part itself: the reason manifested, then objections to it (necesse est autem); nested here",
   "en_draft": "Why one principle meant no difference of generation from alteration, and many principles a difference",
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "314a29",
   "from_how": "cue"
  },
@@ -309,6 +330,7 @@
   "lectio": "1.2",
   "broad": false,
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "314b3",
   "from_how": "child"
  },
@@ -323,6 +345,7 @@
   "lectio": "1.2",
   "broad": false,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "314b3",
   "from_how": "parent"
  },
@@ -337,6 +360,7 @@
   "lectio": "1.2",
   "broad": false,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "314b3",
   "from_how": "cue"
  },
@@ -351,6 +375,7 @@
   "lectio": "1.2",
   "broad": false,
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "314b10",
   "from_how": "cue"
  },
@@ -365,6 +390,7 @@
   "lectio": "1.2",
   "broad": false,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "314b13",
   "from_how": "child"
  },
@@ -379,6 +405,7 @@
   "lectio": "1.2",
   "broad": false,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "314b13",
   "from_how": "parent"
  },
@@ -393,6 +420,7 @@
   "lectio": "1.2",
   "broad": false,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "314b13",
   "from_how": "cue"
  },
@@ -408,6 +436,7 @@
   "broad": false,
   "arg": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "314b13",
   "from_how": "parent"
  },
@@ -423,6 +452,7 @@
   "broad": false,
   "arg": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "314b26",
   "from_how": "cue"
  },
@@ -437,6 +467,7 @@
   "lectio": "1.2",
   "broad": false,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "315a3",
   "from_how": "cue"
  },
@@ -452,6 +483,7 @@
   "broad": false,
   "arg": true,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "315a3",
   "from_how": "parent"
  },
@@ -467,6 +499,7 @@
   "broad": false,
   "arg": true,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "315a19",
   "from_how": "cue"
  },
@@ -481,6 +514,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 4,
+  "by": "Thomas Aquinas",
   "from": "315a26",
   "from_how": "cue"
  },
@@ -495,6 +529,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 5,
+  "by": "Thomas Aquinas",
   "from": "315a29",
   "from_how": "child"
  },
@@ -509,6 +544,7 @@
   "lectio": "1.3",
   "broad": false,
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "315a29",
   "from_how": "parent"
  },
@@ -523,6 +559,7 @@
   "lectio": "1.3",
   "broad": false,
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "315a29",
   "from_how": "cue"
  },
@@ -537,6 +574,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 5,
+  "by": "Thomas Aquinas",
   "from": "315b6",
   "from_how": "cue"
  },
@@ -551,6 +589,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "315b9",
   "from_how": "child"
  },
@@ -565,6 +604,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "315b9",
   "from_how": "child"
  },
@@ -579,6 +619,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "315b9",
   "from_how": "child"
  },
@@ -593,6 +634,7 @@
   "lectio": "1.3",
   "broad": false,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "315b9",
   "from_how": "parent"
  },
@@ -607,6 +649,7 @@
   "lectio": "1.3",
   "broad": false,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "315b9",
   "from_how": "cue"
  },
@@ -621,6 +664,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "315b15",
   "from_how": "cue"
  },
@@ -636,6 +680,7 @@
   "broad": true,
   "en_draft": "The difficulty: whether generation is aggregation",
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "315b15",
   "from_how": "parent"
  },
@@ -650,6 +695,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "315b24",
   "from_how": "cue"
  },
@@ -664,6 +710,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "315b24",
   "from_how": "parent"
  },
@@ -678,6 +725,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "315b30",
   "from_how": "cue"
  },
@@ -692,6 +740,7 @@
   "lectio": "1.3",
   "broad": true,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "316a5",
   "from_how": "child"
  },
@@ -706,6 +755,7 @@
   "lectio": "1.3",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "316a5",
   "from_how": "parent"
  },
@@ -720,6 +770,7 @@
   "lectio": "1.3",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "316a5",
   "from_how": "cue"
  },
@@ -734,6 +785,7 @@
   "lectio": "1.4",
   "broad": true,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "316a14",
   "from_how": "cue"
  },
@@ -748,6 +800,7 @@
   "lectio": "1.4",
   "broad": true,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "316a19",
   "from_how": "child"
  },
@@ -762,6 +815,7 @@
   "lectio": "1.4",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "316a19",
   "from_how": "child"
  },
@@ -776,6 +830,7 @@
   "lectio": "1.4",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "316a19",
   "from_how": "parent"
  },
@@ -790,6 +845,7 @@
   "lectio": "1.4",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "316a19",
   "from_how": "cue"
  },
@@ -804,6 +860,7 @@
   "lectio": "1.4",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "316a24",
   "from_how": "cue"
  },
@@ -818,6 +875,7 @@
   "lectio": "1.4",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "316a24",
   "from_how": "parent"
  },
@@ -832,6 +890,7 @@
   "lectio": "1.4",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "316a34",
   "from_how": "cue"
  },
@@ -846,6 +905,7 @@
   "lectio": "1.4",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "316a34",
   "from_how": "parent"
  },
@@ -860,6 +920,7 @@
   "lectio": "1.4",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "316b2",
   "from_how": "cue"
  },
@@ -875,6 +936,7 @@
   "broad": false,
   "arg": true,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "316b2",
   "from_how": "parent"
  },
@@ -890,6 +952,7 @@
   "broad": false,
   "arg": true,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "316b5",
   "from_how": "cue"
  },
@@ -905,6 +968,7 @@
   "broad": false,
   "arg": true,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "316b9",
   "from_how": "cue"
  },
@@ -919,6 +983,7 @@
   "lectio": "1.5",
   "broad": true,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "316b18",
   "from_how": "cue"
  },
@@ -933,6 +998,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "316b18",
   "from_how": "parent"
  },
@@ -947,6 +1013,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "316b19",
   "from_how": "cue"
  },
@@ -961,6 +1028,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "316b19",
   "from_how": "parent"
  },
@@ -975,6 +1043,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "316b21",
   "from_how": "cue"
  },
@@ -990,6 +1059,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "316b21",
   "from_how": "parent"
  },
@@ -1005,6 +1075,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "316b33",
   "from_how": "cue"
  },
@@ -1019,6 +1090,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "317a1",
   "from_how": "cue"
  },
@@ -1033,6 +1105,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "317a1",
   "from_how": "parent"
  },
@@ -1047,6 +1120,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "317a17",
   "from_how": "cue"
  },
@@ -1061,6 +1135,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "317a17",
   "from_how": "parent"
  },
@@ -1075,6 +1150,7 @@
   "lectio": "1.5",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "317a27",
   "from_how": "cue"
  },
@@ -1089,6 +1165,7 @@
   "lectio": "1.6",
   "broad": true,
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "317a32",
   "from_how": "cue"
  },
@@ -1103,6 +1180,7 @@
   "lectio": "1.6",
   "broad": true,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "317b1",
   "from_how": "child"
  },
@@ -1117,6 +1195,7 @@
   "lectio": "1.6",
   "broad": true,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "317b1",
   "from_how": "parent"
  },
@@ -1131,6 +1210,7 @@
   "lectio": "1.6",
   "broad": true,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "317b1",
   "from_how": "cue"
  },
@@ -1145,6 +1225,7 @@
   "lectio": "1.6",
   "broad": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "317b3",
   "from_how": "child"
  },
@@ -1159,6 +1240,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "317b3",
   "from_how": "child"
  },
@@ -1173,6 +1255,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "317b3",
   "from_how": "parent"
  },
@@ -1187,6 +1270,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "317b3",
   "from_how": "cue"
  },
@@ -1201,6 +1285,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "317b3",
   "from_how": "cue"
  },
@@ -1215,6 +1300,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "317b3",
   "from_how": "cue"
  },
@@ -1229,6 +1315,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "317b3",
   "from_how": "parent"
  },
@@ -1243,6 +1330,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "317b7",
   "from_how": "cue"
  },
@@ -1257,6 +1345,7 @@
   "lectio": "1.6",
   "broad": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "317b13",
   "from_how": "cue"
  },
@@ -1271,6 +1360,7 @@
   "lectio": "1.6",
   "broad": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "317b18",
   "from_how": "cue"
  },
@@ -1285,6 +1375,7 @@
   "lectio": "1.6",
   "broad": true,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "317b20",
   "from_how": "child"
  },
@@ -1299,6 +1390,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "317b20",
   "from_how": "parent"
  },
@@ -1313,6 +1405,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "317b20",
   "from_how": "cue"
  },
@@ -1327,6 +1420,7 @@
   "lectio": "1.6",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "317b23",
   "from_how": "cue"
  },
@@ -1342,6 +1436,7 @@
   "broad": true,
   "unsure": "1.7.1 makes 1.8 the second part of this one (ibi propter quid autem); followed 1.6.8, which makes it a third part",
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "317b33",
   "from_how": "cue"
  },
@@ -1356,6 +1451,7 @@
   "lectio": "1.7",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "318a1",
   "from_how": "child"
  },
@@ -1370,6 +1466,7 @@
   "lectio": "1.7",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "318a1",
   "from_how": "parent"
  },
@@ -1384,6 +1481,7 @@
   "lectio": "1.7",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "318a1",
   "from_how": "cue"
  },
@@ -1398,6 +1496,7 @@
   "lectio": "1.7",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "318a13",
   "from_how": "cue"
  },
@@ -1412,6 +1511,7 @@
   "lectio": "1.7",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "318a13",
   "from_how": "parent"
  },
@@ -1426,6 +1526,7 @@
   "lectio": "1.7",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "318a19",
   "from_how": "cue"
  },
@@ -1441,6 +1542,7 @@
   "broad": false,
   "arg": true,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "318a19",
   "from_how": "parent"
  },
@@ -1456,6 +1558,7 @@
   "broad": false,
   "arg": true,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "318a21",
   "from_how": "cue"
  },
@@ -1470,6 +1573,7 @@
   "lectio": "1.7",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "318a21",
   "from_how": "cue"
  },
@@ -1484,6 +1588,7 @@
   "lectio": "1.8",
   "broad": true,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "318a25",
   "from_how": "cue"
  },
@@ -1498,6 +1603,7 @@
   "lectio": "1.8",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "318a25",
   "from_how": "parent"
  },
@@ -1512,6 +1618,7 @@
   "lectio": "1.8",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "318a35",
   "from_how": "cue"
  },
@@ -1526,6 +1633,7 @@
   "lectio": "1.8",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "318b16",
   "from_how": "child"
  },
@@ -1540,6 +1648,7 @@
   "lectio": "1.8",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "318b16",
   "from_how": "child"
  },
@@ -1559,6 +1668,7 @@
    "1A"
   ],
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "318b16",
   "from_how": "parent"
  },
@@ -1577,6 +1687,7 @@
    "1A"
   ],
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "318b16",
   "from_how": "cue"
  },
@@ -1595,6 +1706,7 @@
    "1A"
   ],
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "318b18",
   "from_how": "cue"
  },
@@ -1609,6 +1721,7 @@
   "lectio": "1.8",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "318b18",
   "from_how": "parent"
  },
@@ -1623,6 +1736,7 @@
   "lectio": "1.8",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "318b24",
   "from_how": "cue"
  },
@@ -1637,6 +1751,7 @@
   "lectio": "1.8",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "318b27",
   "from_how": "cue"
  },
@@ -1651,6 +1766,7 @@
   "lectio": "1.8",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "318b33",
   "from_how": "cue"
  },
@@ -1665,6 +1781,7 @@
   "lectio": "1.9",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "319a3",
   "from_how": "cue"
  },
@@ -1679,6 +1796,7 @@
   "lectio": "1.9",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "319a11",
   "from_how": "child"
  },
@@ -1693,6 +1811,7 @@
   "lectio": "1.9",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "319a11",
   "from_how": "parent"
  },
@@ -1707,6 +1826,7 @@
   "lectio": "1.9",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "319a11",
   "from_how": "cue"
  },
@@ -1721,6 +1841,7 @@
   "lectio": "1.9",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "319a17",
   "from_how": "cue"
  },
@@ -1735,6 +1856,7 @@
   "lectio": "1.9",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "319a22",
   "from_how": "cue"
  },
@@ -1750,6 +1872,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "319a22",
   "from_how": "parent"
  },
@@ -1765,6 +1888,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "319a29",
   "from_how": "cue"
  },
@@ -1780,6 +1904,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "319a33",
   "from_how": "cue"
  },
@@ -1794,6 +1919,7 @@
   "lectio": "1.10",
   "broad": true,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "319b6",
   "from_how": "cue"
  },
@@ -1808,6 +1934,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "319b6",
   "from_how": "parent"
  },
@@ -1822,6 +1949,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "319b8",
   "from_how": "cue"
  },
@@ -1836,6 +1964,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "319b14",
   "from_how": "child"
  },
@@ -1850,6 +1979,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "319b14",
   "from_how": "child"
  },
@@ -1864,6 +1994,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "319b14",
   "from_how": "parent"
  },
@@ -1879,6 +2010,7 @@
   "broad": false,
   "arg": true,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "319b14",
   "from_how": "parent"
  },
@@ -1894,6 +2026,7 @@
   "broad": false,
   "arg": true,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "319b14",
   "from_how": "parent"
  },
@@ -1908,6 +2041,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "319b14",
   "from_how": "cue"
  },
@@ -1922,6 +2056,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "319b14",
   "from_how": "parent"
  },
@@ -1936,6 +2071,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "319b17",
   "from_how": "cue"
  },
@@ -1950,6 +2086,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "319b21",
   "from_how": "cue"
  },
@@ -1964,6 +2101,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "319b31",
   "from_how": "cue"
  },
@@ -1978,6 +2116,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "319b31",
   "from_how": "parent"
  },
@@ -1992,6 +2131,7 @@
   "lectio": "1.10",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "320a2",
   "from_how": "cue"
  },
@@ -2006,6 +2146,7 @@
   "lectio": "1.11",
   "broad": true,
   "depth": 6,
+  "by": "Thomas Aquinas",
   "from": "320a8",
   "from_how": "cue"
  },
@@ -2020,6 +2161,7 @@
   "lectio": "1.11",
   "broad": true,
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "320a8",
   "from_how": "parent"
  },
@@ -2035,6 +2177,7 @@
   "broad": true,
   "en_draft": "Augmentation: its difference from the other changes, and its mode",
   "depth": 7,
+  "by": "Thomas Aquinas",
   "from": "320a10",
   "from_how": "cue"
  },
@@ -2049,6 +2192,7 @@
   "lectio": "1.11",
   "broad": true,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "320a16",
   "from_how": "child"
  },
@@ -2063,6 +2207,7 @@
   "lectio": "1.11",
   "broad": false,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "320a16",
   "from_how": "parent"
  },
@@ -2077,6 +2222,7 @@
   "lectio": "1.11",
   "broad": false,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "320a16",
   "from_how": "cue"
  },
@@ -2091,6 +2237,7 @@
   "lectio": "1.11",
   "broad": false,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "320a16",
   "from_how": "parent"
  },
@@ -2105,6 +2252,7 @@
   "lectio": "1.11",
   "broad": false,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "320a19",
   "from_how": "cue"
  },
@@ -2119,6 +2267,7 @@
   "lectio": "1.11",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "320a19",
   "from_how": "parent"
  },
@@ -2133,6 +2282,7 @@
   "lectio": "1.11",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "320a22",
   "from_how": "cue"
  },
@@ -2147,6 +2297,7 @@
   "lectio": "1.12",
   "broad": true,
   "depth": 8,
+  "by": "Thomas Aquinas",
   "from": "320a27",
   "from_how": "cue"
  },
@@ -2161,6 +2312,7 @@
   "lectio": "1.12",
   "broad": true,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "320a29",
   "from_how": "child"
  },
@@ -2175,6 +2327,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "320a29",
   "from_how": "child"
  },
@@ -2189,6 +2342,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "320a29",
   "from_how": "parent"
  },
@@ -2203,6 +2357,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "320a29",
   "from_how": "cue"
  },
@@ -2217,6 +2372,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "320a32",
   "from_how": "cue"
  },
@@ -2231,6 +2387,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "320b5",
   "from_how": "child"
  },
@@ -2245,6 +2402,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "320b5",
   "from_how": "child"
  },
@@ -2259,6 +2417,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "320b5",
   "from_how": "parent"
  },
@@ -2273,6 +2432,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "320b5",
   "from_how": "cue"
  },
@@ -2288,6 +2448,7 @@
   "broad": false,
   "arg": true,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "320b10",
   "from_how": "cue"
  },
@@ -2303,6 +2464,7 @@
   "broad": false,
   "arg": true,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "320b11",
   "from_how": "cue"
  },
@@ -2317,6 +2479,7 @@
   "lectio": "1.12",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "320b12",
   "from_how": "cue"
  },
@@ -2331,6 +2494,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "320b14",
   "from_how": "cue"
  },
@@ -2345,6 +2509,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "320b14",
   "from_how": "parent"
  },
@@ -2359,6 +2524,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "320b16",
   "from_how": "cue"
  },
@@ -2373,6 +2539,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "320b16",
   "from_how": "cue"
  },
@@ -2387,6 +2554,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "320b16",
   "from_how": "parent"
  },
@@ -2401,6 +2569,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "320b17",
   "from_how": "cue"
  },
@@ -2415,6 +2584,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "320b17",
   "from_how": "parent"
  },
@@ -2429,6 +2599,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "320b22",
   "from_how": "cue"
  },
@@ -2443,6 +2614,7 @@
   "lectio": "1.13",
   "broad": false,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "320b28",
   "from_how": "cue"
  },
@@ -2457,6 +2629,7 @@
   "lectio": "1.14",
   "broad": true,
   "depth": 9,
+  "by": "Thomas Aquinas",
   "from": "320b34",
   "from_how": "cue"
  },
@@ -2471,6 +2644,7 @@
   "lectio": "1.14",
   "broad": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "320b34",
   "from_how": "parent"
  },
@@ -2485,6 +2659,7 @@
   "lectio": "1.14",
   "broad": true,
   "depth": 10,
+  "by": "Thomas Aquinas",
   "from": "321a2",
   "from_how": "cue"
  },
@@ -2499,6 +2674,7 @@
   "lectio": "1.14",
   "broad": true,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "321a5",
   "from_how": "child"
  },
@@ -2513,6 +2689,7 @@
   "lectio": "1.14",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "321a5",
   "from_how": "parent"
  },
@@ -2528,6 +2705,7 @@
   "broad": false,
   "arg": true,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "321a5",
   "from_how": "parent"
  },
@@ -2543,6 +2721,7 @@
   "broad": false,
   "arg": true,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "321a5",
   "from_how": "parent"
  },
@@ -2557,6 +2736,7 @@
   "lectio": "1.14",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "321a5",
   "from_how": "cue"
  },
@@ -2571,6 +2751,7 @@
   "lectio": "1.14",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "321a9",
   "from_how": "cue"
  },
@@ -2585,6 +2766,7 @@
   "lectio": "1.14",
   "broad": true,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "321a29",
   "from_how": "cue"
  },
@@ -2599,6 +2781,7 @@
   "lectio": "1.14",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "321a29",
   "from_how": "parent"
  },
@@ -2613,6 +2796,7 @@
   "lectio": "1.14",
   "broad": false,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "321a34",
   "from_how": "cue"
  },
@@ -2627,6 +2811,7 @@
   "lectio": "1.15",
   "broad": true,
   "depth": 11,
+  "by": "Thomas Aquinas",
   "from": "321b10",
   "from_how": "cue"
  },
@@ -2641,6 +2826,7 @@
   "lectio": "1.15",
   "broad": true,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "child"
  },
@@ -2655,6 +2841,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2669,6 +2856,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2683,6 +2871,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2698,6 +2887,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2713,6 +2903,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2728,6 +2919,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2742,6 +2934,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "cue"
  },
@@ -2756,6 +2949,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2771,6 +2965,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2786,6 +2981,7 @@
   "broad": false,
   "arg": true,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "321b16",
   "from_how": "parent"
  },
@@ -2800,6 +2996,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "321b22",
   "from_how": "cue"
  },
@@ -2814,6 +3011,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "321b22",
   "from_how": "parent"
  },
@@ -2828,6 +3026,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "321b24",
   "from_how": "cue"
  },
@@ -2842,6 +3041,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "321b24",
   "from_how": "parent"
  },
@@ -2856,6 +3056,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "321b28",
   "from_how": "cue"
  },
@@ -2870,6 +3071,7 @@
   "lectio": "1.15",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "321b32",
   "from_how": "cue"
  },
@@ -2884,6 +3086,7 @@
   "lectio": "1.16",
   "broad": true,
   "depth": 12,
+  "by": "Thomas Aquinas",
   "from": "321b35",
   "from_how": "cue"
  },
@@ -2898,6 +3101,7 @@
   "lectio": "1.16",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "322a4",
   "from_how": "child"
  },
@@ -2912,6 +3116,7 @@
   "lectio": "1.16",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "322a4",
   "from_how": "parent"
  },
@@ -2926,6 +3131,7 @@
   "lectio": "1.16",
   "broad": false,
   "depth": 14,
+  "by": "Thomas Aquinas",
   "from": "322a4",
   "from_how": "cue"
  },
@@ -2940,6 +3146,7 @@
   "lectio": "1.16",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "322a6",
   "from_how": "child"
  },
@@ -2954,6 +3161,7 @@
   "lectio": "1.16",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "322a6",
   "from_how": "parent"
  },
@@ -2968,6 +3176,7 @@
   "lectio": "1.16",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "322a6",
   "from_how": "cue"
  },
@@ -2982,6 +3191,7 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 15,
+  "by": "Thomas Aquinas",
   "from": "322a16",
   "from_how": "cue"
  },
@@ -2996,6 +3206,7 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "322a19",
   "from_how": "child"
  },
@@ -3010,6 +3221,7 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 17,
+  "by": "Thomas Aquinas",
   "from": "322a19",
   "from_how": "parent"
  },
@@ -3024,6 +3236,7 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 17,
+  "by": "Thomas Aquinas",
   "from": "322a19",
   "from_how": "cue"
  },
@@ -3038,6 +3251,7 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 17,
+  "by": "Thomas Aquinas",
   "from": "322a20",
   "from_how": "cue"
  },
@@ -3052,6 +3266,7 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 18,
+  "by": "Thomas Aquinas",
   "from": "322a20",
   "from_how": "parent"
  },
@@ -3066,6 +3281,7 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 18,
+  "by": "Thomas Aquinas",
   "from": "322a24",
   "from_how": "cue"
  },
@@ -3080,6 +3296,7 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 16,
+  "by": "Thomas Aquinas",
   "from": "322a25",
   "from_how": "cue"
  },
@@ -3094,7 +3311,48 @@
   "lectio": "1.17",
   "broad": false,
   "depth": 13,
+  "by": "Thomas Aquinas",
   "from": "322a28",
   "from_how": "cue"
+ },
+ {
+  "id": "2.1.q2.1",
+  "parent": "2.1",
+  "en": "What generation and corruption in common require",
+  "la": "in secunda determinat de quibusdam quae ad hoc requiruntur",
+  "said": "1.1.2",
+  "first": null,
+  "ibi": "quoniam autem primum oportet de materia",
+  "broad": true,
+  "unreached": true,
+  "lecture": "1.18",
+  "lectio": null,
+  "fixed": [
+   "2B"
+  ],
+  "depth": 3,
+  "by": "Thomas Aquinas",
+  "from": null,
+  "from_how": "none"
+ },
+ {
+  "id": "2.q2.1",
+  "parent": "2",
+  "en": "Generation and corruption of the elements",
+  "la": "secundo determinat de generatione et corruptione elementorum",
+  "said": "1.1.2",
+  "first": null,
+  "ibi": "de mixtione quidem igitur",
+  "broad": true,
+  "unreached": true,
+  "lecture": "2.1",
+  "lectio": null,
+  "fixed": [
+   "2B"
+  ],
+  "depth": 2,
+  "by": "Thomas Aquinas",
+  "from": null,
+  "from_how": "none"
  }
 ]

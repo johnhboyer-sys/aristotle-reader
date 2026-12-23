@@ -60,11 +60,12 @@ def one(work, rulings, taken, dest):
         return 1, f'{work}: REFUSED {e}'
     kids = {}
     for i, n in enumerate(nodes):
-        kids.setdefault(n['parent'], []).append((len(paras) if n.get('reached') else idx[n['first']], i, n))
+        kids.setdefault(n['parent'], []).append((len(paras) if n.get('unreached') else idx[n['first']], i, n))
     out = []
 
     def walk(n, depth):
         n['depth'] = depth
+        n.setdefault('by', 'Thomas Aquinas')   # whose division this is
         out.append(n)
         for _, _, c in sorted(kids.get(n['id'], [])):
             walk(c, depth + 1)
