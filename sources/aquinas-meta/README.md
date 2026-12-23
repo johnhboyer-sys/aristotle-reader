@@ -7,6 +7,10 @@
 - `rowan/REPORT.md`: what is wrong in Isidore's Rowan, with the words.
 - `kenny-headings.json`: short headings that Joseph Kenny put into the page, left out of the English because they are not Rowan's.
 
+## To look at again
+
+**John to double-check when he has time: prefatory remarks that Aquinas takes into his first member.** He said “Yes” on 23 December 2026 to leaving such a remark under the heading for the whole part, and asked to look again. The example is 1071b3–5: the first member now begins at “For substances are the first of existing things” (1071b5), not at “Since there were three kinds of substance” (1071b3). All 51 starts it touches are listed together at the top of `placement/DOUBTS.md`, each with where it would move if he changed his mind.
+
 ## Where the texts come from
 
 | Text | Source | Kept in |

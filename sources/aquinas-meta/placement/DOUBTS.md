@@ -2,7 +2,112 @@
 
 Written by `tools/doubts.py` from the placement files; do not edit by hand. The bar shows where the line's English begins.
 
-Every line, start, paragraph, and reference listed here was read a second time by one reader on 23 December 2026. The Ross lines, the starts, and the references stand as they were; one digression, nn. 1203–1222, was given a single range of lines. Two rules settled the starts that could go two ways: where Aquinas gives one pointer when he announces a part and another when he comes to it, the second is followed (997a25, 1005a31, 1011b15, 1060b28, 1061a10), and a distinct prefatory remark goes under the heading for the whole part, as the owner has ruled. He confirmed on 23 December 2026 that this holds even where Aquinas himself takes the remark into the first member (“Dicit ergo primo …”), with 1071b3–5 as the case put to him. So 47 starts whose only doubt was that question are no longer listed. Four that a reader had kept with their parent for that reason were moved to the words after the remark (1029a10, 1030b28, 1036b23, and 1049b19); they are listed, since whether the remark is distinct enough is a judgement.
+Every line, start, paragraph, and reference listed here was read a second time by one reader on 23 December 2026. The Ross lines, the starts, and the references stand as they were; one digression, nn. 1203–1222, was given a single range of lines. Two rules settled the starts that could go two ways: where Aquinas gives one pointer when he announces a part and another when he comes to it, the second is followed (997a25, 1005a31, 1011b15, 1060b28, 1061a10), and a distinct prefatory remark goes under the heading for the whole part, as the owner has ruled. He confirmed on 23 December 2026 that this holds even where Aquinas himself takes the remark into the first member (“Dicit ergo primo …”), with 1071b3–5 as the case put to him. Those starts are in the list just below.
+
+## John to double-check when he has time: prefatory remarks that Aquinas takes into his first member (51)
+
+He ruled that a distinct prefatory remark of Aristotle's goes under the heading for the whole part, and that the first member begins after it. On 23 December 2026 he said “Yes” to applying this even where Aquinas takes the remark into his first member, and asked for a note to look at it again.
+
+The example is 1071b3–5: “Since there were three kinds of substance … we must assert that it is necessary that there should be an eternal unmovable substance. For substances are the first of existing things …” Aquinas takes the opening sentence under «Dicit ergo primo». **(a)**, as the files stand: it goes under the heading for the whole part, and the first member begins at “For substances are the first”. **(b)**: the first member begins with it, at “Since there were three kinds”.
+
+Each line gives the place now, and then the place under (b), which is where the whole part begins. For (b), give the start that place and join it to its parent's row; `review` marks these 51 in the placement files.
+
+- **982a6** (I.2, Description of wisdom gathered from men's opinions about the wise man): εἰ δὴ λάβοι τις / “If one were to take”. Under (b): **982a4**, Ἐπεὶ δὲ ταύτην / “Since we are”.
+- **982b12** (I.3, Proof by argument that wisdom is speculative): διὰ γὰρ τὸ θαυμάζειν / “For it is owing to their wonder”. Under (b): **982b11**, Ὅτι δ’ οὐ ποιητική / “That it is not a science of production”.
+- **984a19** (I.5, The argument compelling them to posit a moving cause): εἰ γὰρ ὅτι μάλιστα / “However true it may be”. Under (b): **984a18**, προϊόντων δ’ οὕτως / “but as men thus advanced”.
+- **985a22** (I.6, First shortcoming): οὐ μὴν / “neither does so sufficiently”. Under (b): **985a21**, καὶ Ἐμπεδοκλῆς / “And Empedocles, though”.
+- **985b26** (I.7, First motive): ἐπεὶ δὲ τούτων / “Since of these principles”. Under (b): **985b23**, Ἐν δὲ τούτοις / “Contemporaneously with these philosophers”.
+- **986a15** (I.8, What the Pythagoreans thought of the principles): φαίνονται / “Evidently, then, these thinkers”. Under (b): **986a13**, ἀλλ’ οὗ δὴ χάριν / “But the object of our review”.
+- **986b18** (I.9, All who posited one being, in general): Παρμενίδης / “Parmenides seems to fasten”. Under (b): **986b17**, οὐ μὴν / “Yet this much is germane”.
+- **987a3** (I.9, Summary of the natural philosophers' opinions): παρὰ / “on the one hand from the earliest”. Under (b): **987a2**, ἐκ μὲν οὖν τῶν εἰρημένων / “From what has been said, then”.
+- **987a32** (I.10, Plato's opinion on the substances of things): ἐκ νέου τε γὰρ / “For, having in his youth”. Under (b): **987a29**, Μετὰ δὲ τὰς εἰρημένας / “After the systems we have named”.
+- **988a2** (I.10, Proof from natural reason that the dyad is wrongly put on the side of matter): οἱ μὲν γὰρ ἐκ τῆς ὕλης / “For they make many things”. Under (b): **988a1**, καίτοι συμβαίνει / “Yet what happens is the contrary”.
+- **988a20** (I.11, No cause added by the earlier philosophers to the four): ὅμως δὲ τοσοῦτόν γ’ ἔχομεν / “but yet we have learnt”. Under (b): **988a18**, Συντόμως μὲν οὖν / “Our review of”.
+- **988b24** (I.12, First argument): τῶν γὰρ σωμάτων τὰ / “For they posit”. Under (b): **988b22**, Ὅσοι μὲν οὖν ἕν / “Those, then, who say”.
+- **988b34** (I.12, Objection to positing an element other than fire as principle): τῇ μὲν γὰρ ἂν / “For (1) in a way”. Under (b): **988b29**, καὶ πρὸς τούτοις / “and besides this”.
+- **991b4** (I.15, First argument): καίτοι τῶν εἰδῶν / “yet when the Forms exist”. Under (b): **991b3**, ἐν δὲ τῷ Φαίδωνι / “In the Phaedo”.
+- **996b10** (III.4, First argument): ᾗ μὲν γὰρ / “For inasmuch as”. Under (b): **996b8**, ἐκ μὲν οὖν / “To judge from our previous”.
+- **996b33** (III.5, First argument): τί γὰρ μᾶλλον / “for why should it be”. Under (b): **996b33**, μιᾶς μὲν οὖν / “It is not reasonable”.
+- **997b14** (III.7, First way): δῆλον γὰρ ὡς ὁμοίως / “For clearly on the same principle”. Under (b): **997b12**, ἔτι δὲ εἴ τις / “Further, if we are”.
+- **1006a8** (IV.6, The first principle as not demonstrable _simpliciter_): ὅλως μὲν γὰρ ἁπάντων / “For it is impossible that there should be demonstration”. Under (b): **1006a5**, ἀξιοῦσι δὴ καὶ τοῦτο / “Some indeed demand”.
+- **1008b14** (IV.9, The sixth argument stated): διὰ τί γὰρ βαδίζει / “For why does a man walk”. Under (b): **1008b12**, ὅθεν καὶ μάλιστα / “Thus, then, it is”.
+- **1009b2** (IV.11, The argument from the diversity of judgments about sensibles): τὸ μὲν γὰρ ἀληθὲς / “For they think that the truth”. Under (b): **1009a38**, ὅμοιως δὲ καὶ / “And (2) similarly”.
+- **1012a18** (IV.16, First cause): ὅταν γὰρ λύειν μὴ / “when men cannot refute”. Under (b): **1012a17**, ἐλήλυθε δ’ ἐνίοις / “Some people have acquired”.
+- **1017b27** (V.11, First sense): οἷον τὸ / “e.g. 'the pale'”. Under (b): **1017b27**, Ταὐτὰ λέγεται / “'The same' means”.
+- **1020b14** (V.16, First principal sense): πρώτη μὲν γὰρ / “The primary quality”. Under (b): **1020b13**, σχεδὸν δὴ κατὰ δύο τρόπους / “Quality, then, seems to have”.
+- **1025b4** (VI.1, Agreement of this science with the others in considering principles): ἔστι γάρ τι αἴτιον / “For, while there is a cause of health”. Under (b): **1025b3**, Αἱ ἀρχαὶ / “WE are seeking”.
+- **1025b30** (VI.1, The way of defining proper to natural philosophy: with sensible matter): ἔστι δὲ τῶν ὁριζομένων / “Of things defined”. Under (b): **1025b28**, δεῖ δὲ τὸ τί / “Now, we must not fail to notice”.
+- **1027a30** (VI.3, Refutation of the opinion that all things come about of necessity): εἰ γὰρ μὴ / “For otherwise”. Under (b): **1027a29**, Ὅτι δ’ εἰσὶν ἀρχαὶ / “That there are principles”.
+- **1029a10** (VII.2, The ancients' reason why matter alone is substance): εἰ / “For if this is not substance”. Under (b): **1029a10**, καὶ ἔτι ἡ ὕλη οὐσία γίγνεται / “and further, on this view”. _Moved here on 23 December 2026; the reader had it at the place under (b)._
+- **1030b28** (VII.4, The doubt about the snub raised): εἰ μὲν γὰρ / “For if snub nose”. Under (b): **1030b28**, ἔστι δὲ ἀπορία καὶ ἑτέρα / “But there is also a second difficulty”. _Moved here on 23 December 2026; the reader had it at the place under (b)._
+- **1035b4** (VII.10, The solution made plain): ὅσα μὲν γὰρ τοῦ λόγου / “The parts of the formula, into which”. Under (b): **1035b3**, εἴρηται μὲν οὖν καὶ / “The truth has indeed now been stated”.
+- **1036b23** (VII.11, The true solution as to natural things): ἔνια γὰρ / “for some things surely”. Under (b): **1036b22**, διὸ καὶ / “And so to reduce”. _Moved here on 23 December 2026; the reader had it at the place under (b)._
+- **1037b10** (VII.12, The doubt why a definition is one): λέγω / “I mean this problem”. Under (b): **1037b8**, Νῦν δὲ λέγωμεν πρῶτον / “Now let us treat first”.
+- **1037b29** (VII.12, How one comes to be from genus and difference): οὐδὲν γὰρ ἕτερόν ἐστιν / “There is nothing in the definition”. Under (b): **1037b27**, δεῖ / “We must first inquire”.
+- **1038b9** (VII.13, From the universal as predicated of many): πρῶτον / “For firstly the substance”. Under (b): **1038b8**, ἔοικε γὰρ ἀδύνατον / “For it seems impossible”.
+- **1039a26** (VII.14, The division: one animal in all the species, or another in each): εἰ γὰρ / “For if the Forms exist”. Under (b): **1039a24**, Φανερὸν δ’ ἐξ αὐτῶν τούτων / “It is clear also”.
+- **1040a15** (VII.15, The reply excluded as to the ideas themselves): λεκτέον πρῶτον μὲν / “we must reply first”. Under (b): **1040a14**, εἰ δέ τις φαίη / “If any one were to say”.
+- **1043b34** (VIII.3, First likeness): ὅ τε γὰρ ὁρισμὸς / “For a definition is”. Under (b): **1043b32**, φανερὸν δὲ καὶ / “It is also obvious”.
+- **1045a8** (VIII.5, First argument): πάντων / “In the case of all things”. Under (b): **1045a7**, Περὶ δὲ τῆς ἀπορίας / “To return to the difficulty”.
+- **1046b33** (IX.3, First argument): δῆλον γὰρ ὅτι / “For it is clear that”. Under (b): **1046b32**, οἷς / “It is not hard to see”.
+- **1049b19** (IX.7, Priority in time in passive potencies): λέγω δὲ τοῦτο / “I mean that”. Under (b): **1049b17**, τῷ / “(2) In time it is prior”. _Moved here on 23 December 2026; the reader had it at the place under (b)._
+- **1052a19** (X.1, Two modes of the one: the continuous and the whole): τό τε γὰρ συνεχὲς / “(1) There is the continuous”. Under (b): **1052a15**, Τὸ ἓν ὅτι μὲν λέγεται / “WE have said previously”.
+- **1055b18** (X.6, Induction in the single contraries): πᾶσα γὰρ ἐναντίωσις / “For every contrariety involves”. Under (b): **1055b17**, φανερὸν δὲ καὶ διὰ / “And this is obvious also by induction”.
+- **1056b6** (X.8, First argument): τὰ γὰρ πολλὰ / “for the many are opposed also”. Under (b): **1056b5**, τὸ γὰρ ἓν / “One will then be few”.
+- **1058a9** (X.10, This difference shown to be contrariety by induction): δῆλον δὲ καὶ ἐκ τῆς ἐπαγωγῆς / “(as can be shown also by induction)”. Under (b): **1058a8**, ἐναντίωσις / “This, then, will be a contrariety”.
+- **1060a37** (XI.2, First doubt): πρῶτον / “firstly, if each of these”. Under (b): **1060a36**, εἰ δ’ αὖ τις / “If on the other hand we are to set up”.
+- **1064b19** (XI.8, Shown by induction from the sciences): οὔτε γὰρ οἰκοδομικὴ / “For neither does architecture”. Under (b): **1064b17**, ὅτι μὲν οὖν οὐδεμία / “Evidently none of the traditional”.
+- **1064b32** (XI.8, Shown from the definition of being per accidens): πᾶν δή φαμεν εἶναι / “We say that everything either”. Under (b): **1064b30**, ὅτι δ’ οὐδ’ ἐνδεχόμενόν / “That a science of the accidental”.
+- **1065b17** (XI.9, What the definition puts on the side of the subject of motion): ὅταν γὰρ τὸ οἰκοδομητόν / “When the 'buildable'”. Under (b): **1065b16**, ὅτι / “That what we say is true”.
+- **1068a14** (XI.12, First argument): ὅτι οὐκ ἔστι / “because there is no movement of movement”. Under (b): **1068a13**, οὐδὲ ποιοῦντος / “nor of agent and patient”.
+- **1070b1** (XII.4, First argument): τί οὖν τοῦτ’ ἔσται / “What then will this common”. Under (b): **1070a35**, ἀλλ’ ἄτοπον εἰ ταὐτὰ / “But it would be paradoxical”.
+- **1071b5** (XII.5, The need to posit an eternal substance, from the eternity of motion and time): αἵ τε γὰρ οὐσίαι πρῶται / “For substances are the first”. Under (b): **1071b3**, Ἐπεὶ δ’ ἦσαν τρεῖς οὐσίαι / “Since there were three”.
+- **1071b23** (XII.6, Argument for the false side: potency prior to act): δοκεῖ γὰρ / “for it is thought”. Under (b): **1071b22**, καίτοι ἀπορία / “Yet there is a difficulty”.
+
+### Others that rest on the same ruling (40)
+
+These were not in doubt for this reason alone, and in some of them Aquinas may himself begin after the remark. They would need a look if the answer were (b).
+
+- **989a22** (I.12, First argument): γιγνόμενά τε γὰρ ἐξ / “For we see these bodies”. Under (b): **989a19**, τὸ δ’ / “but the same is true”.
+- **999b25** (III.10, First argument): εἰ μὲν γὰρ εἴδει / “If they are one in kind only”. Under (b): **999b24**, ἔτι δὲ περὶ τῶν ἀρχῶν / “(9) Again, one might ask”.
+- **1003a34** (IV.1, First example): ἀλλ’ ὥσπερ καὶ τὸ / “Everything which is healthy”. Under (b): **1003a33**, Τὸ δὲ ὂν λέγεται / “There are many senses in which a thing may”.
+- **1004b1** (IV.4, First argument): εἰ γὰρ μὴ τοῦ φιλοσόφου / “For if it is not the function”. Under (b): **1004a34**, καὶ ἔστι τοῦ φιλοσόφου / “and that it is the function of the philosopher”.
+- **1010b2** (IV.14, First argument): πρῶτον μὲν ὅτι / “firstly, because even if”. Under (b): **1010b1**, περὶ δὲ τῆς ἀληθείας / “Regarding the nature of truth”.
+- **1011b25** (IV.16, First argument): δῆλον δὲ πρῶτον μὲν / “This is clear, in the first place”. Under (b): **1011b23**, Ἀλλὰ μὴν οὐδὲ μεταξὺ / “But on the other hand there cannot”.
+- **1013b31** (V.3, First division): καὶ αὐτῶν τῶν ὁμοειδῶν / “and even of those which are”. Under (b): **1013b29**, τρόποι δὲ τῶν αἰτίων / “but the varieties of causes”. _Has another doubt too._
+- **1014a27** (V.4, First example): οἷον φωνῆς / “e.g. the elements of speech”. Under (b): **1014a26**, Στοιχεῖον λέγεται / “'Element' means”.
+- **1014b6** (V.4, First sense): ὅθεν ἐλήλυθε / “Hence come the facts”. Under (b): **1014b3**, καὶ μεταφέροντες / “(2) People also transfer”.
+- **1015b17** (V.7, One per accidens in singular terms): κατὰ συμβεβηκὸς μὲν / “(1) Instances of”. Under (b): **1015b16**, Ἓν λέγεται / “'One' means (1)”.
+- **1016b32** (V.8, First sense): ἀριθμῷ / “in number those whose matter is one”. Under (b): **1016b31**, ἔτι δὲ τὰ μὲν / “Again, some things are one in number”.
+- **1017a4** (V.8, First sense): τὰ μὲν γὰρ / “some things are many because”. Under (b): **1017a3**, φανερὸν δὲ καὶ / “Evidently 'many' will have”.
+- **1017b23** (V.10, First sense): τό θ’ / “(A) the ultimate substratum”. Under (b): **1017b23**, συμβαίνει δὴ / “It follows, then, that”.
+- **1018a6** (V.11, First sense): γὰρ ὧν ἡ ὕλη / “for both the things whose matter”. Under (b): **1018a5**, τὰ δὲ καθ’ αὑτὰ / “others (2) are the same”.
+- **1018b32** (V.13, First sense): κατὰ μὲν γὰρ τὸν / “For in definition universals”. Under (b): **1018b30**, ἄλλον δὲ τρόπον / “but (2) in another sense”.
+- **1019a33** (V.14, First sense): ἕνα μὲν τρόπον / “in one sense will mean”. Under (b): **1019a32**, λεγομένης δὲ / “'Potency' having this”. _Has another doubt too._
+- **1019b30** (V.14, First sense): τὸ μὲν οὖν δυνατὸν / “The possible, then,”. Under (b): **1019b27**, τὸ δ’ / “The contrary of this”. _Has another doubt too._
+- **1021a16** (V.17, First sense): οἷον τὸ θερμαντικὸν / “e.g. that which is capable of heating”. Under (b): **1021a14**, τὰ δὲ / “(2) Things that are active”. _Has another doubt too._
+- **1021b31** (V.18, First way): τὰ μὲν τῷ κατὰ τὸ εὖ / “some because in respect of goodness”. Under (b): **1021b30**, τὰ μὲν οὖν καθ’ αὑτὰ / “Things, then, that are called complete”.
+- **1022a14** (V.19, First sense): ἕνα μὲν τρόπον / “(1) the form”. Under (b): **1022a14**, Τὸ καθ’ ὃ λέγεται πολλαχῶς / “'That in virtue of which' has several”.
+- **1022a25** (V.19, First sense): ἓν μὲν γὰρ / “The following belong to a thing”. Under (b): **1022a24**, ὥστε καὶ / “Therefore 'in virtue of itself'”.
+- **1022b1** (V.20, First sense): ἢ κατὰ τόπον / “in respect either of place”. Under (b): **1022b1**, Διάθεσις λέγεται / “'Disposition' means”.
+- **1022b33** (V.20, First sense): ἄνισον μὲν / “for a thing is called unequal”. Under (b): **1022b32**, καὶ ὁσαχῶς δὲ / “Indeed there are just as many”.
+- **1023a8** (V.20, First sense): ἕνα μὲν τρόπον τὸ ἄγειν / “(1) to treat a thing”. Under (b): **1023a8**, Τὸ ἔχειν λέγεται πολλαχῶς / “To 'have' or 'hold' means”.
+- **1024a23** (V.21, First condition): οὐ γὰρ δεῖ οὔτε / “For the parts removed must”. Under (b): **1024a22**, πρὸς δὲ τούτοις οὐδ’ ὅσα ὅλα / “Besides, not even the things”.
+- **1026a34** (VI.2, First sense): ὧν ἓν μὲν / “of which one was seen”. Under (b): **1026a33**, Ἀλλ’ ἐπεὶ τὸ ὂν / “But since the unqualified term”.
+- **1026b4** (VI.2, Proof by a sign: no science treats being per accidens): σημεῖον δέ / “This is confirmed by the fact”. Under (b): **1026b2**, ἐπεὶ δὴ πολλαχῶς / “since 'being' has many meanings”.
+- **1028b34** (VII.2, First mode): καὶ γὰρ τὸ τί ἦν εἶναι / “for both the essence”. Under (b): **1028b33**, Λέγεται δ’ ἡ οὐσία / “The word 'substance' is applied”.
+- **1029a31** (VII.2, First reason): ὑστέρα γὰρ / “for it is posterior”. Under (b): **1029a30**, τὴν μὲν τοίνυν / “The substance compounded of both”.
+- **1029b14** (VII.3, Exclusion from essence of what is predicated per accidens): οὐ γάρ ἐστι τὸ σοὶ / “For being you”. Under (b): **1029b13**, καὶ πρῶτον εἴπωμεν / “And first let us make”. _Has another doubt too._
+- **1050a4** (IX.8, Proof from things now in potency, now in act): πρῶτον μὲν ὅτι τὰ / “firstly, (a) because”. Under (b): **1050a4**, Ἀλλὰ μὴν καὶ οὐσίᾳ γε / “But (3) it is also prior”. _Has another doubt too._
+- **1054a13** (X.3, First reason): τῷ / “from the facts that its meanings”. Under (b): **1054a13**, ὅτι δὲ ταὐτὸ σημαίνει πως / “That in a sense unity means”.
+- **1055a24** (X.5, First definition): καὶ γὰρ πλεῖστον διαφέρει / “For not only is (1)”. Under (b): **1055a23**, ἀνάγκη δὲ καὶ τοὺς ἄλλους ὅρους / “And the other commonly accepted definitions”.
+- **1057a22** (X.9, First example): οἷον ἀπὸ τῆς ὑπάτης / “e.g. if we were to pass”. Under (b): **1057a19**, πάντα / “For (1) all intermediates”.
+- **1066b2** (XI.10, First argument): εἰ γὰρ μήτε μέγεθος / “For if it is neither”. Under (b): **1066b1**, χωριστὸν μὲν / “The infinite cannot be a separate”.
+- **1066b22** (XI.10, Proof by probable arguments): εἰ / “If the definition of a body”. Under (b): **1066b22**, ὅτι δ’ ἐν τοῖς αἰσθητοῖς / “but that the infinite is not among”.
+- **1066b26** (XI.10, Natural arguments from the active and the passive): οὔτε γὰρ σύνθετον / “The infinite can neither be composite”. Under (b): **1066b26**, φυσικῶς δὲ ἐκ τῶνδε / “Concretely, the truth is evident”.
+- **1066b27** (XI.10, No infinite composite body): σύνθετον μὲν γὰρ / “For (a) it cannot be a composite”. Under (b): **1066b26**, οὔτε γὰρ σύνθετον / “The infinite can neither be composite”.
+- **1067b6** (XI.11, First way): κινεῖ γὰρ / “for it causes movement”. Under (b): **1067b6**, ἔστι δέ [τι] καὶ ἐπὶ / “The same distinction”.
+- **1069b6** (XII.2, First proof): οὐ / “for the contraries do not change”. Under (b): **1069b3**, Ἡ δ’ αἰσθητὴ οὐσία / “Sensible substance is changeable”.
 
 ## Ross’s lines marked low (57)
 
