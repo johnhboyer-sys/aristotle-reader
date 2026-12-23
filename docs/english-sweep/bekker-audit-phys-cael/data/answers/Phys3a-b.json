@@ -1,0 +1,589 @@
+[
+ {
+  "n": "200b12",
+  "i": 0,
+  "w": "Nature has been defined",
+  "rule": "R1",
+  "why": "opens the chapter: φύσις = Nature",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "200b15",
+  "i": 35,
+  "w": "the meaning of 'nature'",
+  "rule": "R6",
+  "why": "τὴν φύσιν = 'nature'; clause opens at 'the meaning'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "200b20",
+  "i": 107,
+  "w": "'what is infinitely",
+  "rule": "R1",
+  "why": "τὸ εἰς ἄπειρον διαιρετόν = what is infinitely divisible",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "200b25",
+  "i": 171,
+  "w": "of the common attributes",
+  "rule": "R2",
+  "why": "κοινῶν = common, stepping back over 'of the'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "200b30",
+  "i": 242,
+  "w": "agent and patient",
+  "rule": "R1",
+  "why": "ποιητικὸν καὶ παθητικόν = agent and patient",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "200b35",
+  "i": 304,
+  "w": "it is impossible",
+  "rule": "R1",
+  "why": "οὐδὲν ἔστι λαβεῖν = it is impossible to find; 'But' is the line before's δέ",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201a1",
+  "i": 321,
+  "w": "quantum nor quale nor",
+  "rule": "R3",
+  "why": "fraction 31/38; one word before 'nor quale'",
+  "span": [
+   283,
+   329
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201a5",
+  "i": 376,
+  "w": "privation in quality",
+  "rule": "R2",
+  "why": "στέρησις = privation",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201a10",
+  "i": 423,
+  "w": "in the various classes",
+  "rule": "R1",
+  "why": "ἕκαστον γένος = the various classes, with its preposition",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201a15",
+  "i": 495,
+  "w": "passing away of what",
+  "rule": "R2",
+  "why": "φθορά = passing away",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201a20",
+  "i": 540,
+  "w": "The same thing",
+  "rule": "R1",
+  "why": "ταὐτά = the same thing",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201a25",
+  "i": 631,
+  "w": "it is itself also",
+  "rule": "R2",
+  "why": "καὶ αὐτό = it itself also",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201a30",
+  "i": 717,
+  "w": "potentially a statue",
+  "rule": "R1",
+  "why": "δυνάμει ἀνδριάς = potentially a statue",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201a35",
+  "i": 780,
+  "w": "in contraries",
+  "rule": "R2",
+  "why": "ἐπὶ τῶν ἐναντίων = in contraries",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b1",
+  "i": 792,
+  "w": "illness' are not",
+  "rule": "R3",
+  "why": "fraction 7/55; falls on κάμνειν = illness",
+  "span": [
+   782,
+   860
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b5",
+  "i": 847,
+  "w": "clearly it is the",
+  "rule": "R6",
+  "why": "ἐντελέχεια = fulfilment; clause opens with φανερόν = clearly",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b10",
+  "i": 928,
+  "w": "For the actuality of",
+  "rule": "R7",
+  "why": "ἐστιν = is; then line 9's 'the process of building'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b15",
+  "i": 994,
+  "w": "kinds also",
+  "rule": "R2",
+  "why": "κινήσεων = kinds",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b16",
+  "i": 0,
+  "w": "The soundness of this",
+  "rule": "R1",
+  "why": "ὅτι καλῶς εἴρηται = the soundness of this definition",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b20",
+  "i": 46,
+  "w": "some people put it",
+  "rule": "R1",
+  "why": "ἔνιοι = some people",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b25",
+  "i": 101,
+  "w": "it is thought to",
+  "rule": "R1",
+  "why": "δοκεῖ εἶναι ἡ κίνησις = it is thought to be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b30",
+  "i": 164,
+  "w": "thing that is merely",
+  "rule": "R1",
+  "why": "τὸ δυνατόν = a thing that is merely capable; 'a' is joined to 'actuality'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "201b35",
+  "i": 240,
+  "w": "sheer actuality yet none",
+  "rule": "R2",
+  "why": "ἁπλῆν = sheer",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a1",
+  "i": 250,
+  "w": "then the suggested mode",
+  "rule": "R3",
+  "why": "fraction 1/20; falls on τοίνυν = then",
+  "span": [
+   248,
+   277
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a5",
+  "i": 302,
+  "w": "is subject to motion",
+  "rule": "R1",
+  "why": "ἡ κίνησις ὑπάρχει = is subject to motion",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a10",
+  "i": 387,
+  "w": "or a 'such'",
+  "rule": "R1",
+  "why": "ἢ τοιόνδε = or a 'such'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a13",
+  "i": 0,
+  "w": "The solution of the",
+  "rule": "R1",
+  "why": "opens the chapter: τὸ ἀπορούμενον φανερόν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a15",
+  "i": 37,
+  "w": "and the actuality",
+  "rule": "R1",
+  "why": "καὶ ἡ ἐνέργεια = and the actuality",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a20",
+  "i": 126,
+  "w": "the steep descent",
+  "rule": "R2",
+  "why": "κάταντες = steep descent",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a25",
+  "i": 205,
+  "w": "Since then they are",
+  "rule": "R1",
+  "why": "ἐπεὶ οὖν = since then",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a30",
+  "i": 283,
+  "w": "and 'moved'",
+  "rule": "R2",
+  "why": "καὶ κινουμένου = and 'moved'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202a35",
+  "i": 360,
+  "w": "How will there be",
+  "rule": "R7",
+  "why": "κινεῖσθαι = a thing will have; then line 34's 'two motions at the same time'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202b1",
+  "i": 386,
+  "w": "one will say",
+  "rule": "R3",
+  "why": "fraction 1/12; three words before 'it is contrary'",
+  "span": [
+   384,
+   410
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202b5",
+  "i": 446,
+  "w": "will necessarily be learning",
+  "rule": "R1",
+  "why": "ἔσται μανθάνειν = will be learning",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202b10",
+  "i": 536,
+  "w": "what can act to",
+  "rule": "R1",
+  "why": "τὸ δυνάμει ὄν = what can act",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202b15",
+  "i": 612,
+  "w": "not things which",
+  "rule": "R4",
+  "why": "ταὐτὰ πάντα ὑπάρχει comes after 'things which are in a way the same'; fraction 2/16",
+  "span": [
+   609,
+   635
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202b20",
+  "i": 705,
+  "w": "as learning or agency",
+  "rule": "R1",
+  "why": "τῇ μαθήσει = as learning",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202b25",
+  "i": 768,
+  "w": "defined-alteration is the",
+  "rule": "R1",
+  "why": "ἀλλοίωσις = alteration, joined to 'defined' by the dash",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202b30",
+  "i": 0,
+  "w": "The science of nature",
+  "rule": "R1",
+  "why": "opens the chapter: ἡ περὶ φύσεως ἐπιστήμη",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "202b35",
+  "i": 62,
+  "w": "who specializes in physics",
+  "rule": "R1",
+  "why": "περὶ φύσεως πραγματευόμενον = who specializes in physics",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203a1",
+  "i": 94,
+  "w": "this problem is clearly",
+  "rule": "R3",
+  "why": "fraction 6/12; falls on ἡ θεωρία ἡ περὶ αὐτοῦ = this problem",
+  "span": [
+   88,
+   98
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203a5",
+  "i": 148,
+  "w": "and not as a",
+  "rule": "R6",
+  "why": "οὐχ ὡς συμβεβηκός = not as an attribute; clause start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203a10",
+  "i": 217,
+  "w": "in the objects of",
+  "rule": "R1",
+  "why": "αἰσθητοῖς = objects of sense, stepping back over 'in the'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203a15",
+  "i": 283,
+  "w": "the figure that results",
+  "rule": "R1",
+  "why": "γίγνεσθαι τὸ εἶδος = the figure that results",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203a20",
+  "i": 365,
+  "w": "make the elements infinite",
+  "rule": "R1",
+  "why": "ἄπειρα ποιοῦσι τὰ στοιχεῖα = make the elements infinite",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203a25",
+  "i": 440,
+  "w": "he maintains that once",
+  "rule": "R7",
+  "why": "ἔοικε = probably; then line 24's ἐντεῦθεν = for this reason that",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203a30",
+  "i": 515,
+  "w": "at the same time",
+  "rule": "R2",
+  "why": "ἅμα = at the same time",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203b1",
+  "i": 594,
+  "w": "a source of all",
+  "rule": "R3",
+  "why": "fraction 6/10; two words after 'body'",
+  "span": [
+   587,
+   598
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203b5",
+  "i": 636,
+  "w": "We cannot say that",
+  "rule": "R1",
+  "why": "οὔτε οἷόν τε = we cannot say",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203b10",
+  "i": 724,
+  "w": "That is why",
+  "rule": "R1",
+  "why": "διό = that is why",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203b15",
+  "i": 794,
+  "w": "of the physicists",
+  "rule": "R2",
+  "why": "τῶν φυσιολόγων = of the physicists",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203b20",
+  "i": 849,
+  "w": "things come to be",
+  "rule": "R2",
+  "why": "τὸ γιγνόμενον = things come to be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203b25",
+  "i": 901,
+  "w": "but also mathematical magnitudes",
+  "rule": "R1",
+  "why": "καὶ τὰ μαθηματικὰ μεγέθη = but also mathematical magnitudes",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "203b30",
+  "i": 993,
+  "w": "for in the case",
+  "rule": "R4",
+  "why": "ἐνδέχεσθαι = what may be, after ἐν τοῖς ἀϊδίοις; fraction 0/9",
+  "span": [
+   993,
+   1004
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "204a1",
+  "i": 1065,
+  "w": "which are infinitely many",
+  "rule": "R3",
+  "why": "fraction 9/11; falls on ἄπειρα τῷ πλήθει",
+  "span": [
+   1048,
+   1068
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "204a5",
+  "i": 1130,
+  "w": "What admits of being",
+  "rule": "R1",
+  "why": "τὸ διέξοδον ἔχον = what admits of being gone through",
+  "span": null,
+  "free": false,
+  "objection": null
+ }
+]

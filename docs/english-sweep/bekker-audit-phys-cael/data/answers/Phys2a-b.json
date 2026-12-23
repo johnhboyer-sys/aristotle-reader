@@ -1,0 +1,713 @@
+[
+ {
+  "n": "192b8",
+  "i": 0,
+  "w": "Of things that exist",
+  "rule": "R1",
+  "why": "chapter start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192b10",
+  "i": 21,
+  "w": "the plants and the",
+  "rule": "R1",
+  "why": "φυτά = plants, article taken in",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192b15",
+  "i": 78,
+  "w": "or of growth and",
+  "rule": "R6",
+  "why": "τὰ δὲ κατ' αὔξησιν = or of growth",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192b20",
+  "i": 136,
+  "w": "of earth or of",
+  "rule": "R1",
+  "why": "γηΐνοις = of earth",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192b25",
+  "i": 215,
+  "w": "Nevertheless it is not",
+  "rule": "R1",
+  "why": "ὅμως = Nevertheless",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192b30",
+  "i": 301,
+  "w": "in others those which",
+  "rule": "R7",
+  "why": "οἰκία = houses; then line 29's words to 'the thing'",
+  "span": null,
+  "free": false,
+  "objection": {
+   "i": 283,
+   "w": "houses and the other",
+   "why": "the line's first six words, οἰκία ... ἕκαστον, all stand here, before the place R7 gives"
+  }
+ },
+ {
+  "n": "192b35",
+  "i": 369,
+  "w": "The term 'according to",
+  "rule": "R1",
+  "why": "κατὰ φύσιν opens the sentence",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193a1",
+  "i": 410,
+  "w": "'has a nature' but",
+  "rule": "R3",
+  "why": "fraction 5/15",
+  "span": [
+   404,
+   420
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193a5",
+  "i": 466,
+  "w": "what is obvious by",
+  "rule": "R1",
+  "why": "φανερά = what is obvious",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193a10",
+  "i": 526,
+  "w": "substance of a natural",
+  "rule": "R1",
+  "why": "οὐσία = substance",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193a15",
+  "i": 600,
+  "w": "shows that the arrangement",
+  "rule": "R4",
+  "why": "κατὰ συμβεβηκός comes after the arrangement and rules",
+  "span": [
+   562,
+   632
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193a20",
+  "i": 662,
+  "w": "so on, that",
+  "rule": "R2",
+  "why": "τῶν ἄλλων ὁτιοῦν = so on",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193a25",
+  "i": 725,
+  "w": "substance, all else being",
+  "rule": "R2",
+  "why": "οὐσίαν = substance",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193a30",
+  "i": 787,
+  "w": "of motion or change",
+  "rule": "R2",
+  "why": "κινήσεως = of motion",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193a35",
+  "i": 866,
+  "w": "yet having the form",
+  "rule": "R1",
+  "why": "πω δ' ἔχει = yet having",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b1",
+  "i": 897,
+  "w": "yet its own 'nature'",
+  "rule": "R3",
+  "why": "fraction 7/32",
+  "span": [
+   889,
+   925
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b5",
+  "i": 955,
+  "w": "The combination of the",
+  "rule": "R7",
+  "why": "ἀλλ' ἢ κατὰ τὸν λόγον = except in statement; then lines 3-4's words to 'motion'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b10",
+  "i": 1024,
+  "w": "the nature of a",
+  "rule": "R1",
+  "why": "τὴν φύσιν = the nature",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b15",
+  "i": 1110,
+  "w": "Doctoring must start from",
+  "rule": "R6",
+  "why": "ἀνάγκη = must; Doctoring is this line's ἰάτρευσιν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b20",
+  "i": 1190,
+  "w": "is in a way",
+  "rule": "R2",
+  "why": "πώς ἐστιν = is in a way",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b22",
+  "i": 0,
+  "w": "We have distinguished, then",
+  "rule": "R1",
+  "why": "chapter start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b25",
+  "i": 35,
+  "w": "and points, and these",
+  "rule": "R1",
+  "why": "καὶ στιγμάς = and points",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b30",
+  "i": 93,
+  "w": "and whether the earth",
+  "rule": "R1",
+  "why": "καὶ δὴ καὶ πότερον = and whether",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "193b35",
+  "i": 159,
+  "w": "nor does any falsity",
+  "rule": "R1",
+  "why": "οὐδὲ γίγνεται ψεῦδος = nor does any falsity result",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194a1",
+  "i": 192,
+  "w": "which are less separable",
+  "rule": "R3",
+  "why": "fraction 4/9",
+  "span": [
+   185,
+   199
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194a5",
+  "i": 232,
+  "w": "'line', and 'figure', do",
+  "rule": "R1",
+  "why": "γραμμή = line",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194a10",
+  "i": 283,
+  "w": "geometry investigates physical lines",
+  "rule": "R1",
+  "why": "γεωμετρία = geometry",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194a15",
+  "i": 339,
+  "w": "matter only. Here too",
+  "rule": "R2",
+  "why": "ὕλην = matter",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194a20",
+  "i": 410,
+  "w": "It was only very",
+  "rule": "R1",
+  "why": "ἐπὶ μικρόν = It was only very slightly",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194a25",
+  "i": 482,
+  "w": "of the house and",
+  "rule": "R1",
+  "why": "οἰκίας = of the house",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194a30",
+  "i": 567,
+  "w": "this stage is the",
+  "rule": "R1",
+  "why": "τοῦτο = this stage",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194a35",
+  "i": 651,
+  "w": "We also are in",
+  "rule": "R7",
+  "why": "ὑπαρχόντων = was there; then line 34's 'for our sake'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b1",
+  "i": 679,
+  "w": "therefore, which govern the",
+  "rule": "R3",
+  "why": "fraction 7/23, counted from εἴρηται",
+  "span": [
+   668,
+   704
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b5",
+  "i": 738,
+  "w": "the matter. For the",
+  "rule": "R2",
+  "why": "ὕλης = the matter",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b10",
+  "i": 811,
+  "w": "How far then must",
+  "rule": "R1",
+  "why": "πόσου = How far",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b15",
+  "i": 890,
+  "w": "of the primary type",
+  "rule": "R1",
+  "why": "τῆς πρώτης = of the primary; only διορίσαι is late",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b16",
+  "i": 0,
+  "w": "Now that we have",
+  "rule": "R1",
+  "why": "chapter start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b20",
+  "i": 43,
+  "w": "to grasp its primary",
+  "rule": "R1",
+  "why": "λαβεῖν = to grasp",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b25",
+  "i": 109,
+  "w": "the bronze of the",
+  "rule": "R1",
+  "why": "χαλκός = the bronze",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b30",
+  "i": 176,
+  "w": "or coming to rest",
+  "rule": "R7",
+  "why": "πρώτη = the primary; then line 29's 'source of the change'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "194b35",
+  "i": 259,
+  "w": "the cause.) The same",
+  "rule": "R2",
+  "why": "τὸ αἴτιον = the cause",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195a1",
+  "i": 290,
+  "w": "flesh, purging, drugs, or",
+  "rule": "R3",
+  "why": "fraction 17/23",
+  "span": [
+   261,
+   299
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195a5",
+  "i": 347,
+  "w": "there are several causes",
+  "rule": "R1",
+  "why": "πολλὰ ... εἶναι = there are several",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195a10",
+  "i": 431,
+  "w": "but again not in",
+  "rule": "R1",
+  "why": "πονεῖν is absorbed in 'vice versa'; ἀλλ' οὐ = but again not",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195a15",
+  "i": 503,
+  "w": "All the causes now",
+  "rule": "R1",
+  "why": "ἅπαντα = All",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195a20",
+  "i": 559,
+  "w": "substratum, e.g. the",
+  "rule": "R2",
+  "why": "ὑποκείμενον = substratum",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195a25",
+  "i": 629,
+  "w": "and the end of",
+  "rule": "R1",
+  "why": "καὶ τέλος = and the end",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195a30",
+  "i": 697,
+  "w": "one may be prior",
+  "rule": "R1",
+  "why": "προτέρως ἄλλο ἄλλου = one may be prior to another",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195a35",
+  "i": 756,
+  "w": "'being Polyclitus' and 'sculptor'",
+  "rule": "R1",
+  "why": "Πολυκλείτῳ εἶναι = being Polyclitus",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b1",
+  "i": 787,
+  "w": "generally, 'a living creature'",
+  "rule": "R3",
+  "why": "fraction 14/16",
+  "span": [
+   763,
+   790
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b5",
+  "i": 834,
+  "w": "or as actual; e",
+  "rule": "R1",
+  "why": "τὰ δ' ὡς ἐνεργοῦντα = or as actual",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b10",
+  "i": 894,
+  "w": "Again we may use",
+  "rule": "R1",
+  "why": "ἔτι = Again",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b15",
+  "i": 949,
+  "w": "of that, and these",
+  "rule": "R2",
+  "why": "τοῦ συμβεβηκότος = of that",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b20",
+  "i": 1008,
+  "w": "being-built house; but this",
+  "rule": "R2",
+  "why": "οἰκοδομουμένῳ = being-built house",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b25",
+  "i": 1075,
+  "w": "and so generally. Further",
+  "rule": "R2",
+  "why": "καὶ οὕτως = and so",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b30",
+  "i": 1121,
+  "w": "suffice for our account",
+  "rule": "R2",
+  "why": "ἱκανῶς = suffice, the line's only word",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b31",
+  "i": 0,
+  "w": "But chance also and",
+  "rule": "R1",
+  "why": "chapter start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "195b35",
+  "i": 50,
+  "w": "or different, and generally",
+  "rule": "R1",
+  "why": "αὐτόματον is absorbed in 'they'; ἢ ἕτερον = or different",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196a1",
+  "i": 69,
+  "w": "They say that nothing",
+  "rule": "R3",
+  "why": "opens the sentence, fraction 0/41",
+  "span": [
+   69,
+   123
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196a5",
+  "i": 117,
+  "w": "to go and buy",
+  "rule": "R2",
+  "why": "ἀγοράσαι ἐλθόντα = to go and buy",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196a10",
+  "i": 181,
+  "w": "took account of chance",
+  "rule": "R2",
+  "why": "οὐδὲν διώρισεν = (none) took account",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196a15",
+  "i": 242,
+  "w": "chance), nevertheless they speak",
+  "rule": "R2",
+  "why": "τύχην = chance",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196a20",
+  "i": 319,
+  "w": "omitted to mention it-and",
+  "rule": "R2",
+  "why": "παρέλειπον = omitted to mention",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196a25",
+  "i": 395,
+  "w": "too who ascribe this",
+  "rule": "R1",
+  "why": "οἳ καί = too who",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196a30",
+  "i": 445,
+  "w": "the existence or generation",
+  "rule": "R1",
+  "why": "εἶναι μήτε γίγνεσθαι = the existence or generation",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196a35",
+  "i": 514,
+  "w": "as is assigned to",
+  "rule": "R7",
+  "why": "εἶναι = having; then line 34's 'no such cause'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196b1",
+  "i": 540,
+  "w": "have been said about",
+  "rule": "R3",
+  "why": "fraction 12/15",
+  "span": [
+   521,
+   544
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "196b5",
+  "i": 596,
+  "w": "exactly the opposite. Others",
+  "rule": "R2",
+  "why": "τοὐναντίον = exactly the opposite; ἦν is absorbed in 'should have expected'",
+  "span": null,
+  "free": false,
+  "objection": null
+ }
+]

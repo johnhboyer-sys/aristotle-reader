@@ -1,0 +1,583 @@
+[
+ {
+  "n": "227b3",
+  "i": 0,
+  "w": "There are many senses",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "227b5",
+  "i": 29,
+  "w": "categories to which it",
+  "rule": "R1",
+  "why": "κατηγορίας = categories",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "227b10",
+  "i": 99,
+  "w": "and every blackening with",
+  "rule": "R7",
+  "why": "εἶδος ἔσται = will be specifically; then line 9's 'the same with every other whitening'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "227b15",
+  "i": 191,
+  "w": "as to whether a",
+  "rule": "R1",
+  "why": "εἰ = as to whether; 'a difficulty may be raised' is line 14's",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "227b20",
+  "i": 272,
+  "w": "as in the present",
+  "rule": "R6",
+  "why": "τὸ δὲ περιφερές = the circular path; back to the start of its clause",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "227b25",
+  "i": 373,
+  "w": "e.g. a man",
+  "rule": "R1",
+  "why": "οἷον ἄνθρωπον = e.g. a man",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "227b30",
+  "i": 471,
+  "w": "be one and incapable",
+  "rule": "R1",
+  "why": "εἶναι = be; 'must' is δεῖ of line 29",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228a1",
+  "i": 539,
+  "w": "of community of nature",
+  "rule": "R3",
+  "why": "share 45/47 of the sentence",
+  "span": [
+   458,
+   542
+  ],
+  "free": false,
+  "objection": {
+   "i": 535,
+   "w": "nor merely in virtue",
+   "why": "μηδὲ κοινόν begins at 'nor merely'; the share falls inside the phrase"
+  }
+ },
+ {
+  "n": "228a5",
+  "i": 604,
+  "w": "it is possible for",
+  "rule": "R1",
+  "why": "ἐνδέχεται = it is possible; 'if' is line 4's",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228a10",
+  "i": 682,
+  "w": "a person's health at",
+  "rule": "R4",
+  "why": "ἡ αὐτὴ καὶ μία = one and the same, after most of the line's English",
+  "span": [
+   680,
+   712
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228a15",
+  "i": 769,
+  "w": "but if the state",
+  "rule": "R5",
+  "why": "one word ἀριθμῷ closes the sentence; over 8 words of line 14 follow it",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228a20",
+  "i": 859,
+  "w": "our present inquiry",
+  "rule": "R2",
+  "why": "νῦν σκέψεως = present inquiry",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228a25",
+  "i": 947,
+  "w": "specifically although we give",
+  "rule": "R1",
+  "why": "τῷ εἴδει = specifically",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228a30",
+  "i": 1031,
+  "w": "the ends of the",
+  "rule": "R2",
+  "why": "τὰ ἔσχατα = the ends",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228b1",
+  "i": 1071,
+  "w": "end of each is",
+  "rule": "R3",
+  "why": "share 2/8 of the sentence",
+  "span": [
+   1067,
+   1081
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228b5",
+  "i": 1136,
+  "w": "that includes intervals of",
+  "rule": "R4",
+  "why": "οὐ μία = not one, after most of the line's English",
+  "span": [
+   1133,
+   1160
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228b10",
+  "i": 1210,
+  "w": "be specifically one, though",
+  "rule": "R1",
+  "why": "τῷ εἴδει μίαν εἶναι = be specifically one",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228b15",
+  "i": 1286,
+  "w": "only that it is",
+  "rule": "R2",
+  "why": "μόνον = only; 'provided' is ἐάν of line 14",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228b20",
+  "i": 1371,
+  "w": "there may be regular",
+  "rule": "R1",
+  "why": "ἂν ἀλλοιοῖτο = there may be alteration",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228b25",
+  "i": 1444,
+  "w": "not such that any",
+  "rule": "R1",
+  "why": "μὴ ἐφαρμόττει = not such that ... fits",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "228b30",
+  "i": 1533,
+  "w": "occurs in connexion with",
+  "rule": "R2",
+  "why": "ἀκολουθεῖ = occurs in connexion with",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229a1",
+  "i": 1570,
+  "w": "from itself. Irregular motion",
+  "rule": "R3",
+  "why": "share 16/17 of the sentence",
+  "span": [
+   1543,
+   1571
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229a5",
+  "i": 1637,
+  "w": "one and continuous",
+  "rule": "R2",
+  "why": "μία καὶ συνεχής = one and continuous",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229a7",
+  "i": 0,
+  "w": "We have further to",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229a10",
+  "i": 46,
+  "w": "a motion to health",
+  "rule": "R1",
+  "why": "τῇ εἰς ὑγίειαν = a motion to health",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229a15",
+  "i": 151,
+  "w": "a motion from disease",
+  "rule": "R1",
+  "why": "τῇ ἐκ νόσου = a motion from disease",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229a20",
+  "i": 231,
+  "w": "from changing to disease",
+  "rule": "R2",
+  "why": "τὸ εἰς νόσον = changing to disease",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229a25",
+  "i": 303,
+  "w": "the former the gain",
+  "rule": "R2",
+  "why": "ἡ δὲ λῆψις = the former the gain",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229a30",
+  "i": 380,
+  "w": "'to health' is distinct",
+  "rule": "R1",
+  "why": "εἰς ὑγίειαν = to health",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229b1",
+  "i": 421,
+  "w": "a contrary to the",
+  "rule": "R3",
+  "why": "share 19/39 of the sentence",
+  "span": [
+   395,
+   448
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229b5",
+  "i": 493,
+  "w": "by another, it being",
+  "rule": "R1",
+  "why": "μὴ δι' αὑτοῦ = by another, in its place after line 4; only the parenthesis is moved up",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229b10",
+  "i": 548,
+  "w": "On the other hand",
+  "rule": "R7",
+  "why": "ταῦτα = which; then line 9's 'too are contraries'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229b15",
+  "i": 624,
+  "w": "wherever a pair of",
+  "rule": "R1",
+  "why": "ὅσοις = wherever; 'And' is δέ of line 14",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229b20",
+  "i": 724,
+  "w": "is opposed in a",
+  "rule": "R1",
+  "why": "πρὸς ἑκάτερον λέγεται = is opposed to either",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229b23",
+  "i": 0,
+  "w": "But since a motion",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229b25",
+  "i": 40,
+  "w": "another motion, but it",
+  "rule": "R7",
+  "why": "κίνησις = a motion; then line 24's 'has for its contrary in the strict sense'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "229b30",
+  "i": 131,
+  "w": "motion from one of",
+  "rule": "R7",
+  "why": "ὑποκειμένοις = subjects; then line 29's 'between which motion takes place'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230a1",
+  "i": 178,
+  "w": "that there are contrary",
+  "rule": "R3",
+  "why": "share 5/13 of the sentence",
+  "span": [
+   171,
+   188
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230a5",
+  "i": 262,
+  "w": "the coming to rest",
+  "rule": "R7",
+  "why": "μᾶλλόν ἐστιν = is rather; then line 4's 'a coming to rest'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230a10",
+  "i": 333,
+  "w": "of such things there",
+  "rule": "R1",
+  "why": "τούτων = of such things; 'So, too' is καί of line 9",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230a15",
+  "i": 434,
+  "w": "and ceasing to be",
+  "rule": "R2",
+  "why": "καὶ φθορά = and ceasing to be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230a20",
+  "i": 554,
+  "w": "or unnatural, in the",
+  "rule": "R1",
+  "why": "καὶ παρὰ φύσιν = or unnatural; half the line's other English follows it",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230a25",
+  "i": 606,
+  "w": "in the sense that",
+  "rule": "R7",
+  "why": "ἐναντίαι = contrary; then line 24's 'to each other'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230a30",
+  "i": 678,
+  "w": "unnatural, then violent perishing",
+  "rule": "R2",
+  "why": "(παρὰ) φύσιν = unnatural",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230b1",
+  "i": 712,
+  "w": "natural becomings, and violent",
+  "rule": "R3",
+  "why": "share 15/37 of the sentence",
+  "span": [
+   691,
+   741
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230b5",
+  "i": 777,
+  "w": "on the critical days",
+  "rule": "R1",
+  "why": "κρισίμοις ἡμέραις = critical days",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230b10",
+  "i": 850,
+  "w": "Now motions and states",
+  "rule": "R7",
+  "why": "ἐστιν = has; then line 9's 'this quality and the other that'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230b15",
+  "i": 919,
+  "w": "its natural motion is",
+  "rule": "R1",
+  "why": "ἡ κατὰ φύσιν αὐτοῦ = its natural motion",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230b20",
+  "i": 975,
+  "w": "the same thing: one",
+  "rule": "R7",
+  "why": "ἐναντία οὕτως = a similar contrariety; then line 19's 'in the motion of'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230b25",
+  "i": 1062,
+  "w": "of that which comes",
+  "rule": "R1",
+  "why": "ἱστάμενον = that which comes to a standstill",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "230b30",
+  "i": 1155,
+  "w": "it still appears to",
+  "rule": "R1",
+  "why": "ἔτι δοκεῖ = it still appears",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "231a1",
+  "i": 1234,
+  "w": "part of it is",
+  "rule": "R3",
+  "why": "share 12/18 of the sentence",
+  "span": [
+   1199,
+   1251
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "231a5",
+  "i": 1296,
+  "w": "With regard to coming",
+  "rule": "R6",
+  "why": "ἀπορήσειε = the question may be raised; clause opens with περὶ τοῦ ἵστασθαι",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "231a10",
+  "i": 1389,
+  "w": "Further, some things have",
+  "rule": "R7",
+  "why": "(παρὰ) φύσιν = unnatural; then line 9's 'state of rest'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "231a15",
+  "i": 1468,
+  "w": "whereas the upward motion",
+  "rule": "R6",
+  "why": "ἡ δ' ἄνω = whereas the upward motion",
+  "span": null,
+  "free": false,
+  "objection": null
+ }
+]

@@ -1,0 +1,771 @@
+[
+ {
+  "n": "188a19",
+  "i": 0,
+  "w": "All thinkers then agree",
+  "rule": "R1",
+  "why": "chapter opening",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188a20",
+  "i": 13,
+  "w": "the All as one",
+  "rule": "R1",
+  "why": "ἓν τὸ πᾶν = the All as one",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188a25",
+  "i": 96,
+  "w": "below before and behind",
+  "rule": "R2",
+  "why": "κάτω = below",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188a30",
+  "i": 161,
+  "w": "which are not derived",
+  "rule": "R6",
+  "why": "μὴ ἐξ ἄλλων = not derived from anything else, moved to its clause start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188a35",
+  "i": 243,
+  "w": "For how could 'white'",
+  "rule": "R1",
+  "why": "πῶς γὰρ = For how",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188b1",
+  "i": 278,
+  "w": "intermediate colour Similarly 'musical'",
+  "rule": "R3",
+  "why": "column fraction 12/36",
+  "span": [
+   264,
+   304
+  ],
+  "free": false,
+  "objection": {
+   "i": 273,
+   "w": "but from black or",
+   "why": "ἀλλ' ἐκ μέλανος = but from black; the fraction falls inside 'some intermediate colour'"
+  }
+ },
+ {
+  "n": "188b5",
+  "i": 331,
+  "w": "but into 'not-white'-and not",
+  "rule": "R1",
+  "why": "ἀλλ' εἰς τὸ μὴ λευκόν = but into not-white",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188b10",
+  "i": 386,
+  "w": "complex follow the same",
+  "rule": "R1",
+  "why": "σύνθετα = complex; 'but' is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188b15",
+  "i": 434,
+  "w": "corresponding opposite It does",
+  "rule": "R2",
+  "why": "ἀντικειμένην = corresponding opposite",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188b20",
+  "i": 500,
+  "w": "from shapelessness-each of these",
+  "rule": "R1",
+  "why": "ἐξ ἀσχημοσύνης = from shapelessness",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188b25",
+  "i": 549,
+  "w": "Everything therefore that comes",
+  "rule": "R1",
+  "why": "ὥστε πάντα = Everything, therefore",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188b30",
+  "i": 620,
+  "w": "the truth itself They",
+  "rule": "R2",
+  "why": "αὐτῆς τῆς ἀληθείας = the truth itself; 'by' is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "188b35",
+  "i": 681,
+  "w": "again Love and Strife",
+  "rule": "R5",
+  "why": "τίθενται τῆς γενέσεως, three words closing the sentence; line 34's English stands after them",
+  "span": [
+   623,
+   684
+  ],
+  "free": false,
+  "objection": {
+   "i": 685,
+   "w": "and these differ from",
+   "why": "the fraction falls inside line 34's 'Love and Strife'; ταῦτα δ' = and these"
+  }
+ },
+ {
+  "n": "189a1",
+  "i": 718,
+  "w": "as they are analogous",
+  "rule": "R3",
+  "why": "column fraction 23/26",
+  "span": [
+   685,
+   721
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189a5",
+  "i": 776,
+  "w": "others what is more",
+  "rule": "R1",
+  "why": "πρότερον has no separate English; οἱ δὲ = others",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189a10",
+  "i": 832,
+  "w": "It is clear then",
+  "rule": "R6",
+  "why": "τὰς ἀρχὰς = our principles; clause opens with φανερόν = It is clear",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189a11",
+  "i": 0,
+  "w": "The next question is",
+  "rule": "R1",
+  "why": "chapter opening",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189a15",
+  "i": 54,
+  "w": "a finite number is",
+  "rule": "R1",
+  "why": "πεπερασμένων = a finite number",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189a20",
+  "i": 115,
+  "w": "remain principles This will",
+  "rule": "R2",
+  "why": "μένειν = remain",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189a25",
+  "i": 191,
+  "w": "and make things out",
+  "rule": "R1",
+  "why": "καὶ ποιεῖ = and make",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189a30",
+  "i": 265,
+  "w": "But what is a",
+  "rule": "R1",
+  "why": "τὴν δ' ἀρχὴν = But what is a first principle",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189a35",
+  "i": 341,
+  "w": "accept both the former",
+  "rule": "R1",
+  "why": "ἀληθῆ νομίσειεν = accept, before πρότερον = former",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189b1",
+  "i": 354,
+  "w": "assume a third somewhat",
+  "rule": "R3",
+  "why": "column fraction 13/39",
+  "span": [
+   338,
+   385
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189b5",
+  "i": 404,
+  "w": "There is therefore much",
+  "rule": "R7",
+  "why": "συμπεπλεγμένα ἐστίν = are involved; then line 4's words to 'contraries'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189b10",
+  "i": 467,
+  "w": "more and less which",
+  "rule": "R2",
+  "why": "μᾶλλον καὶ ἧττον = more and less",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189b15",
+  "i": 527,
+  "w": "whereas some of the",
+  "rule": "R6",
+  "why": "ὑστέρων τινές = some of the more recent; δ' = whereas opens the clause",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189b20",
+  "i": 595,
+  "w": "there will be two",
+  "rule": "R1",
+  "why": "ἔσονται = there will be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189b25",
+  "i": 665,
+  "w": "not in genus in",
+  "rule": "R7",
+  "why": "αἱ ἀρχαὶ = the principles; then line 24's words to 'posterior'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189b30",
+  "i": 0,
+  "w": "We will now give",
+  "rule": "R1",
+  "why": "chapter opening",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "189b35",
+  "i": 85,
+  "w": "musical' what is 'not-musical",
+  "rule": "R2",
+  "why": "μουσικόν = musical",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190a1",
+  "i": 94,
+  "w": "man becomes a musical",
+  "rule": "R3",
+  "why": "column fraction 14/19",
+  "span": [
+   79,
+   98
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190a5",
+  "i": 135,
+  "w": "As regards one of",
+  "rule": "R7",
+  "why": "γίγνεσθαι μουσικὸν ἄνθρωπον = becomes a musical man; then lines 3-4 to 'complex'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190a10",
+  "i": 212,
+  "w": "it survives through the",
+  "rule": "R1",
+  "why": "ὑπομένον = it survives",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190a15",
+  "i": 282,
+  "w": "always be an underlying",
+  "rule": "R1",
+  "why": "ἀεὶ ὑποκεῖσθαι = always be underlying",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190a20",
+  "i": 348,
+  "w": "'unmusical' does not survive",
+  "rule": "R1",
+  "why": "ἄμουσον = unmusical",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190a25",
+  "i": 407,
+  "w": "we speak of 'a",
+  "rule": "R6",
+  "why": "ἐκ χαλκοῦ ἀνδριάντα = a statue from bronze; φαμεν = we speak of opens the clause",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190a30",
+  "i": 479,
+  "w": "man' and 'an unmusical",
+  "rule": "R1",
+  "why": "ἀνθρώπου = man; ἐξ ἀμούσου is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190a35",
+  "i": 563,
+  "w": "in such a relation",
+  "rule": "R1",
+  "why": "πρὸς ἕτερον = in such a relation",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190b1",
+  "i": 575,
+  "w": "since substance alone is",
+  "rule": "R3",
+  "why": "column fraction 55/80",
+  "span": [
+   488,
+   613
+  ],
+  "free": false,
+  "objection": {
+   "i": 584,
+   "w": "but everything else of",
+   "why": "τὰ δ' ἄλλα πάντα = but everything else; the fraction falls at the start of 190a36's English"
+  }
+ },
+ {
+  "n": "190b5",
+  "i": 637,
+  "w": "seed Generally things which",
+  "rule": "R2",
+  "why": "σπέρματος = seed; ἐκ is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190b10",
+  "i": 690,
+  "w": "It is plain that",
+  "rule": "R1",
+  "why": "φανερὸν ὅτι = It is plain that",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190b15",
+  "i": 764,
+  "w": "the absence of shape",
+  "rule": "R1",
+  "why": "ἀσχημοσύνην = the absence of shape",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190b20",
+  "i": 833,
+  "w": "everything comes to be",
+  "rule": "R1",
+  "why": "γίγνεται πᾶν = everything comes to be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190b25",
+  "i": 895,
+  "w": "the man the gold-the",
+  "rule": "R1",
+  "why": "ἄνθρωπος = the man",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190b30",
+  "i": 974,
+  "w": "and a sense in",
+  "rule": "R7",
+  "why": "τὰς ἀρχάς = the principles; then line 29's 'to be two'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "190b35",
+  "i": 1051,
+  "w": "a contrary The principles",
+  "rule": "R2",
+  "why": "ἐναντίον = a contrary; οὐκ is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a1",
+  "i": 1077,
+  "w": "there is a difference",
+  "rule": "R3",
+  "why": "column fraction 20/28",
+  "span": [
+   1053,
+   1085
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a5",
+  "i": 1137,
+  "w": "for the contraries and",
+  "rule": "R1",
+  "why": "τοῖς ἐναντίοις = for the contraries",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a10",
+  "i": 1201,
+  "w": "the matter and the",
+  "rule": "R4",
+  "why": "τι τῶν ἐχόντων μορφὴν = any thing which has form, after the rest of the line",
+  "span": [
+   1187,
+   1227
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a15",
+  "i": 1271,
+  "w": "more has been stated",
+  "rule": "R2",
+  "why": "πλείω = more",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a20",
+  "i": 1335,
+  "w": "is not yet clear",
+  "rule": "R7",
+  "why": "ἢ τὸ ὑποκείμενον = or the substratum; then line 19's οὐσία to 'object'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a23",
+  "i": 0,
+  "w": "We will now proceed",
+  "rule": "R1",
+  "why": "chapter opening",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a25",
+  "i": 31,
+  "w": "were misled in their",
+  "rule": "R7",
+  "why": "πρῶτοι = The first; then line 24's 'of those who studied science'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a30",
+  "i": 96,
+  "w": "For what is cannot",
+  "rule": "R7",
+  "why": "εἶναι = are; then line 29's 'impossible'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191a35",
+  "i": 184,
+  "w": "or from what is",
+  "rule": "R1",
+  "why": "ἢ μὴ ὄντος = or from what is not",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191b1",
+  "i": 215,
+  "w": "way of putting our",
+  "rule": "R3",
+  "why": "column fraction 31/64",
+  "span": [
+   167,
+   265
+  ],
+  "free": false,
+  "objection": {
+   "i": 224,
+   "w": "as 'a doctor does",
+   "why": "ἢ τὸ τὸν ἰατρὸν = as 'a doctor'; the fraction falls inside 191a36's 'in the first way'"
+  }
+ },
+ {
+  "n": "191b5",
+  "i": 276,
+  "w": "housebuilder and turns gray",
+  "rule": "R2",
+  "why": "οἰκοδόμος = housebuilder; ᾗ is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191b10",
+  "i": 342,
+  "w": "'qua not-being' It was",
+  "rule": "R2",
+  "why": "ᾗ μὴ ὄν = qua not-being",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191b15",
+  "i": 429,
+  "w": "in a qualified sense",
+  "rule": "R1",
+  "why": "κατὰ συμβεβηκός = in a qualified sense",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191b20",
+  "i": 516,
+  "w": "might come to be",
+  "rule": "R1",
+  "why": "γίγνοιτο = might come to be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191b25",
+  "i": 602,
+  "w": "being-nor from not-being either",
+  "rule": "R2",
+  "why": "ὄντος = being; ἐξ is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191b30",
+  "i": 673,
+  "w": "So as we said",
+  "rule": "R1",
+  "why": "ὥσθ' = So",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "191b35",
+  "i": 0,
+  "w": "Others indeed have apprehended",
+  "rule": "R1",
+  "why": "chapter opening",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192a1",
+  "i": 27,
+  "w": "not-being accepting on this",
+  "rule": "R3",
+  "why": "column fraction 9/14",
+  "span": [
+   11,
+   35
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192a5",
+  "i": 85,
+  "w": "while the privation in",
+  "rule": "R7",
+  "why": "τὴν ὕλην = the matter; then line 4's words to 'it has'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192a10",
+  "i": 155,
+  "w": "that there must be",
+  "rule": "R1",
+  "why": "ὅτι δεῖ τινὰ = that there must be some",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192a15",
+  "i": 221,
+  "w": "may often seem if",
+  "rule": "R1",
+  "why": "ἂν φαντασθείη = may seem",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192a20",
+  "i": 290,
+  "w": "its own extinction Yet",
+  "rule": "R2",
+  "why": "τῆς αὑτοῦ φθορᾶς = its own extinction",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192a25",
+  "i": 346,
+  "w": "accidens The matter comes",
+  "rule": "R2",
+  "why": "συμβεβηκός = accidens; κατὰ is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192a30",
+  "i": 428,
+  "w": "which it should come",
+  "rule": "R2",
+  "why": "οὗ = which; ἐξ is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192a35",
+  "i": 518,
+  "w": "it is one or",
+  "rule": "R1",
+  "why": "μία ἢ πολλαὶ = it is one or many",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "192b1",
+  "i": 547,
+  "w": "then But of the",
+  "rule": "R3",
+  "why": "column fraction 29/30",
+  "span": [
+   506,
+   547
+  ],
+  "free": false,
+  "objection": null
+ }
+]

@@ -1,0 +1,554 @@
+[
+ {
+  "n": "234b10",
+  "i": 0,
+  "w": "Further, everything that changes",
+  "rule": "R1",
+  "why": "chapter's first words",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "234b15",
+  "i": 72,
+  "w": "it follows, therefore, that",
+  "rule": "R1",
+  "why": "ἀνάγκη οὖν = it follows, therefore",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "234b20",
+  "i": 155,
+  "w": "It is evident, therefore",
+  "rule": "R1",
+  "why": "φανερὸν οὖν opens the sentence",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "234b25",
+  "i": 236,
+  "w": "the motion of the",
+  "rule": "R1",
+  "why": "κίνησις τῶν μερῶν = the motion of the part, given twice; earliest taken",
+  "span": null,
+  "free": false,
+  "objection": {
+   "i": 244,
+   "w": "the motion of the",
+   "why": "The Greek line starts after ΕΖ; 'the motion of the part AB and EZ' is still mostly line 24, and the second 'motion of the part' leads straight into 'Then the whole'."
+  }
+ },
+ {
+  "n": "234b30",
+  "i": 321,
+  "w": "motion DZ is not",
+  "rule": "R1",
+  "why": "κίνησις ἡ ἐφ' ἧς ΔΖ; 'whole' is the line before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "234b35",
+  "i": 429,
+  "w": "a motion of the whole",
+  "rule": "R1",
+  "why": "τοῦ ὅλου κίνησις = a motion of the whole",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235a1",
+  "i": 452,
+  "w": "these motions will be",
+  "rule": "R3",
+  "why": "15/20 of the sentence; αὗται δ' ἴσαι stands in this line",
+  "span": [
+   425,
+   460
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235a5",
+  "i": 511,
+  "w": "for it can be",
+  "rule": "R6",
+  "why": "οὔτε γὰρ τοῦ ὅλου; clause opens with γάρ = for",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235a10",
+  "i": 612,
+  "w": "and it must be",
+  "rule": "R1",
+  "why": "καὶ ἀνάγκη = and it must",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235a15",
+  "i": 694,
+  "w": "it follows that the",
+  "rule": "R7",
+  "why": "κίνησις = a motion; then 'belonging to it' (παντὸς ἔστι) is line 14",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235a20",
+  "i": 753,
+  "w": "B. Then if all",
+  "rule": "R1",
+  "why": "ἐφ' ᾧ Β = B, closing the sentence",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235a25",
+  "i": 832,
+  "w": "In the same way",
+  "rule": "R1",
+  "why": "τὸν αὐτὸν δὲ τρόπον opens the sentence",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235a30",
+  "i": 900,
+  "w": "GE, we may argue",
+  "rule": "R1",
+  "why": "ΓΕ, λέγειν ὅτι = GE, we may argue that",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235a35",
+  "i": 999,
+  "w": "and in fact of",
+  "rule": "R1",
+  "why": "καὶ ὅλως πᾶν = and in fact of everything",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b1",
+  "i": 1044,
+  "w": "finite or infinite, they",
+  "rule": "R3",
+  "why": "4/11 of the sentence; εἶναι ἢ ἄπειρα is here",
+  "span": [
+   1036,
+   1057
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b5",
+  "i": 1116,
+  "w": "that infinity does so",
+  "rule": "R1",
+  "why": "τὸ δ' ἄπειρον = that infinity does so",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b6",
+  "i": 0,
+  "w": "Since everything that changes",
+  "rule": "R1",
+  "why": "chapter's first words",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b10",
+  "i": 48,
+  "w": "with changing, is at",
+  "rule": "R7",
+  "why": "ἀπολείπειν = leaving; then 'if not identical' (ἤτοι ταὐτόν) is line 9",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b15",
+  "i": 110,
+  "w": "not-being. Therefore it will",
+  "rule": "R1",
+  "why": "τὸ μὴ ὄν = not-being",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b20",
+  "i": 210,
+  "w": "that which has changed",
+  "rule": "R1",
+  "why": "ἀνάγκη τὸ μεταβεβληκὸς εἶναι = that which has changed must be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b25",
+  "i": 293,
+  "w": "Thus we have the",
+  "rule": "R1",
+  "why": "ὥστε opens the sentence",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b30",
+  "i": 381,
+  "w": "and its truth is",
+  "rule": "R1",
+  "why": "καὶ μάλιστα δῆλον = and its truth is most obvious",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "235b35",
+  "i": 473,
+  "w": "and let it be",
+  "rule": "R7",
+  "why": "ΑΓ = AG; then 'be divisible' (διαιρετόν) is line 34",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236a1",
+  "i": 524,
+  "w": "for it must either",
+  "rule": "R3",
+  "why": "7/18 of the sentence; ἢ μεταβεβληκέναι follows at once",
+  "span": [
+   510,
+   545
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236a5",
+  "i": 593,
+  "w": "that in which the",
+  "rule": "R1",
+  "why": "ἐν ᾧ μεταβέβληκεν = that in which the completion of change",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236a10",
+  "i": 704,
+  "w": "Now the primary when",
+  "rule": "R1",
+  "why": "τὸ μὲν οὖν opens the sentence",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236a15",
+  "i": 781,
+  "w": "the time occupied by",
+  "rule": "R1",
+  "why": "πρώτῳ τοῦ χρόνου; 'the time' comes first in the English",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236a20",
+  "i": 883,
+  "w": "for it is at",
+  "rule": "R1",
+  "why": "μὲν γὰρ τῷ Α ἠρεμεῖ = for it is at rest in A",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236a25",
+  "i": 978,
+  "w": "the whole is not",
+  "rule": "R1",
+  "why": "οὐκ ἐν τῷ ὅλῳ πρώτῳ = the whole is not the primary when",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236a30",
+  "i": 1063,
+  "w": "and let OI be",
+  "rule": "R7",
+  "why": "τὸ μεταβάλλον = that changes; then line 29's 'having been shown to be divisible'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236a35",
+  "i": 1143,
+  "w": "that neither of that",
+  "rule": "R1",
+  "why": "ὅτι οὔτε τοῦ μεταβάλλοντος; 'It is evident' is line 36",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b1",
+  "i": 1162,
+  "w": "With regard, however, to",
+  "rule": "R3",
+  "why": "0/11: the sentence's first word",
+  "span": [
+   1162,
+   1187
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b5",
+  "i": 1222,
+  "w": "Of these the man",
+  "rule": "R1",
+  "why": "ἄνθρωπος = the man, back over 'Of these the'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b10",
+  "i": 1285,
+  "w": "Take the case of",
+  "rule": "R1",
+  "why": "οἷον ἐν τοῖς μεγέθεσιν = Take the case of magnitudes",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b15",
+  "i": 1374,
+  "w": "Thus there can be",
+  "rule": "R7",
+  "why": "τὴν διαίρεσιν = the process of division; then line 14's 'may be continued without end'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b19",
+  "i": 0,
+  "w": "Now everything that changes",
+  "rule": "R1",
+  "why": "chapter's first words",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b20",
+  "i": 12,
+  "w": "for the time in",
+  "rule": "R6",
+  "why": "ἐν χρόνῳ = the time in which; clause opens with 'for' (δέ)",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b25",
+  "i": 102,
+  "w": "be made evident by",
+  "rule": "R1",
+  "why": "ἐκ τῶνδε φανερόν = be made evident by the following argument",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b30",
+  "i": 195,
+  "w": "in no part of",
+  "rule": "R1",
+  "why": "μηθενὶ τῶν τούτου = in no part of which",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "236b35",
+  "i": 298,
+  "w": "in half the time",
+  "rule": "R7",
+  "why": "κεκίνηται μέγεθος = has traversed the distance; then line 34's 'KL in the primary time ChRh'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237a1",
+  "i": 332,
+  "w": "is equal has traversed",
+  "rule": "R3",
+  "why": "3/21 of the sentence; ὁμοταχές is here",
+  "span": [
+   325,
+   371
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237a5",
+  "i": 376,
+  "w": "the extreme moment of",
+  "rule": "R1",
+  "why": "ἔσχατον αὐτοῦ νῦν = the extreme moment of the time",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237a10",
+  "i": 483,
+  "w": "all time is divisible",
+  "rule": "R1",
+  "why": "ἅπας χρόνος = all time; 'If' is line 9's εἰ",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237a15",
+  "i": 549,
+  "w": "it follows that it",
+  "rule": "R1",
+  "why": "ἀνάγκη = it follows that it must",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237a20",
+  "i": 619,
+  "w": "For suppose that a",
+  "rule": "R7",
+  "why": "μεταβέβληκεν = has changed; then line 19's 'in a period of time'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237a25",
+  "i": 702,
+  "w": "a period of time",
+  "rule": "R1",
+  "why": "χρόνος = a period of time",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237a30",
+  "i": 782,
+  "w": "over which what is",
+  "rule": "R1",
+  "why": "ἐν ᾧ μεταβάλλει τὸ μεταβάλλον = over which what is changing changes",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237a35",
+  "i": 854,
+  "w": "previously have been changing",
+  "rule": "R1",
+  "why": "μεταβάλλειν πρότερον; 'must' is line 34",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237b1",
+  "i": 864,
+  "w": "good of change with",
+  "rule": "R3",
+  "why": "4/17 of the sentence; within two words of καί = also",
+  "span": [
+   858,
+   883
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237b5",
+  "i": 924,
+  "w": "a process of change",
+  "rule": "R1",
+  "why": "τοῦ μὲν μεταβάλλειν = a process of change; 'and' is line 4",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237b10",
+  "i": 1003,
+  "w": "also that that which",
+  "rule": "R1",
+  "why": "ὅτι καὶ τὸ γεγονός = also that that which has become",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237b15",
+  "i": 1099,
+  "w": "that which perishes must",
+  "rule": "R1",
+  "why": "φθειρομένῳ = that which perishes",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "237b20",
+  "i": 1178,
+  "w": "previously have been in",
+  "rule": "R1",
+  "why": "γίγνεσθαι πρότερον = previously have been in process",
+  "span": null,
+  "free": false,
+  "objection": null
+ }
+]

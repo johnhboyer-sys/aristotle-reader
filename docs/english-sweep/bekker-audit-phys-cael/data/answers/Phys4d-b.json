@@ -1,0 +1,584 @@
+[
+ {
+  "n": "220a27",
+  "i": 0,
+  "w": "The smallest number, in",
+  "rule": "R1",
+  "why": "Ἐλάχιστος opens the chapter",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220a30",
+  "i": 48,
+  "w": "there is no minimum",
+  "rule": "R1",
+  "why": "οὐκ ἔστιν ἐλάχιστος = there is no minimum",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220b1",
+  "i": 84,
+  "w": "is clear, too, that",
+  "rule": "R3",
+  "why": "share of the sentence",
+  "span": [
+   83,
+   105
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220b5",
+  "i": 136,
+  "w": "is fast or slow",
+  "rule": "R1",
+  "why": "ταχὺς καὶ βραδύς = is fast or slow",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220b10",
+  "i": 201,
+  "w": "is always different, for",
+  "rule": "R1",
+  "why": "ἀεὶ ἕτερος = is always different",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220b15",
+  "i": 261,
+  "w": "only do we measure",
+  "rule": "R1",
+  "why": "μόνον = only",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220b20",
+  "i": 322,
+  "w": "the number of the",
+  "rule": "R6",
+  "why": "one horse is late in the clause, which opens with this line's τὸν ἀριθμόν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220b25",
+  "i": 391,
+  "w": "for the movement goes",
+  "rule": "R6",
+  "why": "clause opens with γάρ = for, then the movement",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220b30",
+  "i": 449,
+  "w": "we say that the",
+  "rule": "R1",
+  "why": "φαμεν = we say",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221a1",
+  "i": 489,
+  "w": "of being moved, and",
+  "rule": "R3",
+  "why": "share of the sentence",
+  "span": [
+   482,
+   590
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221a5",
+  "i": 533,
+  "w": "both it and its",
+  "rule": "R1",
+  "why": "καὶ αὐτήν = both it; only τῷ χρόνῳ comes later",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221a10",
+  "i": 595,
+  "w": "is one of two",
+  "rule": "R1",
+  "why": "δυοῖν ἐστιν θάτερον = is one of two things",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221a15",
+  "i": 654,
+  "w": "time, just as 'unit'",
+  "rule": "R1",
+  "why": "χρόνῳ = time; in is the line before's ἐν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221a20",
+  "i": 720,
+  "w": "time, any more than",
+  "rule": "R1",
+  "why": "χρόνος = time; coexist with is the line before's",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221a25",
+  "i": 789,
+  "w": "in time necessarily involves",
+  "rule": "R1",
+  "why": "ἐν χρόνῳ = in time; earlier words after it are only half",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221a30",
+  "i": 872,
+  "w": "place. A thing, then",
+  "rule": "R2",
+  "why": "τοῦ τόπου = place; by is the line before's ὑπό",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221b1",
+  "i": 917,
+  "w": "the same of getting",
+  "rule": "R3",
+  "why": "share of the sentence",
+  "span": [
+   873,
+   928
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221b5",
+  "i": 970,
+  "w": "time, nor is their",
+  "rule": "R2",
+  "why": "χρόνου = time; by is the line before's ὑπό",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221b10",
+  "i": 1040,
+  "w": "For time is not",
+  "rule": "R7",
+  "why": "what is in time, then line 9's words to moved; new sentence οὐ γὰρ κίνησις",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221b15",
+  "i": 1100,
+  "w": "a number of the",
+  "rule": "R1",
+  "why": "ἀριθμόν = a number",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221b20",
+  "i": 1173,
+  "w": "in so far as",
+  "rule": "R1",
+  "why": "ᾗ ποσόν = in so far as it has quantity",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221b25",
+  "i": 1248,
+  "w": "be commensurate with the",
+  "rule": "R2",
+  "why": "εἶναι σύμμετρον = be commensurate",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "221b30",
+  "i": 1309,
+  "w": "time: for there is",
+  "rule": "R7",
+  "why": "εἶναι = are, then line 29's necessarily in; χρόνῳ = time",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222a1",
+  "i": 1353,
+  "w": "g. a future event",
+  "rule": "R3",
+  "why": "share of the sentence",
+  "span": [
+   1287,
+   1366
+  ],
+  "free": false,
+  "objection": {
+   "i": 1348,
+   "w": "was, some will be",
+   "why": "falls inside e.g.; the line opens with ἦν = was, then some will be"
+  }
+ },
+ {
+  "n": "222a5",
+  "i": 1405,
+  "w": "the incommensurability of the",
+  "rule": "R1",
+  "why": "ἀσύμμετρον εἶναι = the incommensurability",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222a10",
+  "i": 0,
+  "w": "The 'now' is the",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222a15",
+  "i": 69,
+  "w": "but in so far",
+  "rule": "R6",
+  "why": "ᾗ δὲ συνδεῖ = but in so far as it connects",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222a20",
+  "i": 163,
+  "w": "but in essence they",
+  "rule": "R7",
+  "why": "and the uniting, then line 19's words to reference; τὸ δ' εἶναι = but in essence",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222a25",
+  "i": 240,
+  "w": "'At some time' means",
+  "rule": "R1",
+  "why": "ποτέ = 'At some time'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222a30",
+  "i": 326,
+  "w": "Surely not, if motion",
+  "rule": "R1",
+  "why": "ἢ οὔ = Surely not",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222b1",
+  "i": 381,
+  "w": "a beginning of time",
+  "rule": "R3",
+  "why": "share of the sentence",
+  "span": [
+   374,
+   437
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222b5",
+  "i": 448,
+  "w": "for the 'now' is",
+  "rule": "R6",
+  "why": "not is inside a clause wholly this line's, from for",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222b10",
+  "i": 532,
+  "w": "time which is not",
+  "rule": "R1",
+  "why": "χρόνου = time; past is the line before's",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222b15",
+  "i": 607,
+  "w": "'Suddenly' refers to what",
+  "rule": "R1",
+  "why": "ἐξαίφνης = 'Suddenly'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222b20",
+  "i": 687,
+  "w": "it must be in itself",
+  "rule": "R1",
+  "why": "ἔσται = it must be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222b25",
+  "i": 762,
+  "w": "as a rule we chiefly",
+  "rule": "R1",
+  "why": "εἰώθαμεν = as a rule we",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222b30",
+  "i": 0,
+  "w": "These distinctions having been",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223a1",
+  "i": 64,
+  "w": "with a regular movement",
+  "rule": "R3",
+  "why": "share of the sentence",
+  "span": [
+   38,
+   96
+  ],
+  "free": false,
+  "objection": {
+   "i": 51,
+   "w": "into the condition in",
+   "why": "the line opens with εἰς τὸ ὑποκείμενον = into the condition in question; the share falls on the line's last words"
+  }
+ },
+ {
+  "n": "223a5",
+  "i": 104,
+  "w": "for we say 'before'",
+  "rule": "R6",
+  "why": "clause for we say 'before' is wholly this line's",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223a10",
+  "i": 172,
+  "w": "and to future time",
+  "rule": "R2",
+  "why": "καὶ τὸν μέλλοντα = and to future",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223a15",
+  "i": 224,
+  "w": "and every movement is",
+  "rule": "R1",
+  "why": "καὶ πᾶσα κίνησις = and every movement",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223a20",
+  "i": 285,
+  "w": "for they are all",
+  "rule": "R6",
+  "why": "γὰρ πάντα = for they are all",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223a25",
+  "i": 359,
+  "w": "can be, counted. But",
+  "rule": "R2",
+  "why": "ἀριθμητόν = can be counted",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223a30",
+  "i": 422,
+  "w": "what sort of movement",
+  "rule": "R7",
+  "why": "καί = also, then line 29's raise the question; ποίας = what sort",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223b1",
+  "i": 482,
+  "w": "movement, not of any",
+  "rule": "R3",
+  "why": "share of the sentence",
+  "span": [
+   473,
+   489
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223b5",
+  "i": 556,
+  "w": "there were dogs, and",
+  "rule": "R1",
+  "why": "εἶεν κύνες = there were dogs",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223b10",
+  "i": 621,
+  "w": "and for this reason",
+  "rule": "R5",
+  "why": "φορᾶς pulled back into the two changes; next clause καὶ διὰ τοῦτο",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223b15",
+  "i": 690,
+  "w": "by some definite time",
+  "rule": "R1",
+  "why": "τινὶ ὡρισμένῳ = by some definite",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223b20",
+  "i": 756,
+  "w": "of this is the",
+  "rule": "R2",
+  "why": "ὁ ταύτης = of this",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223b25",
+  "i": 813,
+  "w": "human affairs form a",
+  "rule": "R1",
+  "why": "τὰ ἀνθρώπινα πράγματα = human affairs",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223b30",
+  "i": 876,
+  "w": "because time is the",
+  "rule": "R1",
+  "why": "διότι = because",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "224a1",
+  "i": 936,
+  "w": "to be measured is",
+  "rule": "R3",
+  "why": "share of the sentence",
+  "span": [
+   929,
+   948
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "224a5",
+  "i": 985,
+  "w": "the equilateral and the",
+  "rule": "R1",
+  "why": "τὸ ἰσόπλευρον = the equilateral; earlier words after it are only half",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "224a10",
+  "i": 1068,
+  "w": "of one kind is",
+  "rule": "R1",
+  "why": "τοιόνδε = of one kind",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "224a15",
+  "i": 1148,
+  "w": "differ; one group are",
+  "rule": "R2",
+  "why": "διαφέρει = differ",
+  "span": null,
+  "free": false,
+  "objection": null
+ }
+]

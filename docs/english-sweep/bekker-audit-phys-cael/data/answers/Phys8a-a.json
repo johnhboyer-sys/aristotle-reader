@@ -1,0 +1,671 @@
+[
+ {
+  "n": "250b11",
+  "i": 0,
+  "w": "It remains to consider",
+  "rule": "R1",
+  "why": "chapter opening; πότερον brought in by the 'following question' frame",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "250b15",
+  "i": 73,
+  "w": "to all naturally constituted",
+  "rule": "R1",
+  "why": "συνεστῶσι πᾶσιν = to all ... constituted; only one earlier word follows",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "250b20",
+  "i": 151,
+  "w": "assert that there is",
+  "rule": "R7",
+  "why": "τῶν κόσμων = of which; then line 19's words to 'perishing'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "250b25",
+  "i": 221,
+  "w": "who says that all",
+  "rule": "R1",
+  "why": "ἐκεῖνος = who",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "250b30",
+  "i": 294,
+  "w": "as follows",
+  "rule": "R1",
+  "why": "οὕτως = as follows",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251a1",
+  "i": 306,
+  "w": "disjoined makes manifold arise",
+  "rule": "R3",
+  "why": "68/77 of the sentence either ... life",
+  "span": [
+   214,
+   317
+  ],
+  "free": false,
+  "objection": {
+   "i": 310,
+   "w": "Thus they Become nor",
+   "why": "τῇ μὲν γίγνονται = Thus they Become; the fraction falls inside the verse of 250b31"
+  }
+ },
+ {
+  "n": "251a5",
+  "i": 352,
+  "w": "We must consider then",
+  "rule": "R5",
+  "why": "ὑποληπτέον alone closes the sentence; σκεπτέον = We must consider",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251a10",
+  "i": 410,
+  "w": "of the movable in",
+  "rule": "R1",
+  "why": "τοῦ κινητοῦ = of the movable",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251a15",
+  "i": 485,
+  "w": "is capable of local",
+  "rule": "R1",
+  "why": "κατὰ τόπον μεταβλητόν = is capable of local change",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251a20",
+  "i": 574,
+  "w": "that which was capable",
+  "rule": "R1",
+  "why": "τὸ δυνατὸν = that which was capable; only ἐγένετο comes late",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251a25",
+  "i": 666,
+  "w": "and another time when",
+  "rule": "R1",
+  "why": "ὁτὲ δ' οὐθέν = and another time when there is no such thing",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251a30",
+  "i": 746,
+  "w": "but not cooling whereas",
+  "rule": "R1",
+  "why": "ψύχει δ' οὔ = but not cooling",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251b1",
+  "i": 813,
+  "w": "But at any rate",
+  "rule": "R3",
+  "why": "line opens the sentence",
+  "span": [
+   813,
+   855
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251b5",
+  "i": 890,
+  "w": "and the other movable",
+  "rule": "R1",
+  "why": "τὸ δὲ κινητόν = and the other movable",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251b10",
+  "i": 988,
+  "w": "a process of change",
+  "rule": "R1",
+  "why": "μεταβολή = a process of change",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251b15",
+  "i": 1066,
+  "w": "in saying that it",
+  "rule": "R7",
+  "why": "φαίνονται πάντες = we see that all; then line 14's words to 'agreement'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251b20",
+  "i": 1128,
+  "w": "and is unthinkable apart",
+  "rule": "R7",
+  "why": "χρόνον = time; line 19's 'cannot exist' follows; then καὶ νοῆσαι",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251b25",
+  "i": 1201,
+  "w": "except the moment Therefore",
+  "rule": "R1",
+  "why": "παρὰ τὸ νῦν = except the moment",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "251b30",
+  "i": 1267,
+  "w": "of motion would involve",
+  "rule": "R1",
+  "why": "κίνησιν συνέβαινεν = of motion would involve",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252a1",
+  "i": 1370,
+  "w": "it therefore at the",
+  "rule": "R3",
+  "why": "20/23 of the sentence for when ... motive",
+  "span": [
+   1306,
+   1379
+  ],
+  "free": false,
+  "objection": {
+   "i": 1362,
+   "w": "when a thing ceases",
+   "why": "the line's English is the whole clause from 'when a thing ceases to be movent'; the fraction parts 'does' from 'it'"
+  }
+ },
+ {
+  "n": "252a5",
+  "i": 1464,
+  "w": "in fact such a",
+  "rule": "R1",
+  "why": "γὰρ ἔοικε τὸ οὕτω λέγειν = in fact such a view",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252a10",
+  "i": 1548,
+  "w": "Probably also those who",
+  "rule": "R1",
+  "why": "τάχα δὲ καὶ = Probably also",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252a15",
+  "i": 1626,
+  "w": "at some moment and",
+  "rule": "R1",
+  "why": "ποτε = at some moment",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252a20",
+  "i": 1716,
+  "w": "with Empedocles and any",
+  "rule": "R1",
+  "why": "Ἐμπεδοκλῆς = with Empedocles",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252a25",
+  "i": 1799,
+  "w": "or demonstrative reasoning The",
+  "rule": "R7",
+  "why": "φέρειν = employ; line 24's 'either inductive' follows; then ἢ ἀπόδειξιν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252a30",
+  "i": 1892,
+  "w": "one another thus from",
+  "rule": "R1",
+  "why": "ἀλλήλους = one another",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252a35",
+  "i": 1980,
+  "w": "that things happened in",
+  "rule": "R1",
+  "why": "ὡς ... ἐγίγνετο = that things happened",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252b1",
+  "i": 2004,
+  "w": "first principle to explain",
+  "rule": "R3",
+  "why": "4/17 of the sentence but he ... application",
+  "span": [
+   1994,
+   2035
+  ],
+  "free": false,
+  "objection": {
+   "i": 1998,
+   "w": "think fit to seek",
+   "why": "ἀξιοῖ = think fit; the fraction falls inside 'a first principle'"
+  }
+ },
+ {
+  "n": "252b5",
+  "i": 2071,
+  "w": "Let this conclude what",
+  "rule": "R7",
+  "why": "οὐσῶν = are; line 4's words run to the sentence end; the new sentence begins ὅτι μὲν οὖν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252b7",
+  "i": 0,
+  "w": "The arguments that may",
+  "rule": "R1",
+  "why": "chapter opening",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252b10",
+  "i": 48,
+  "w": "process of change is",
+  "rule": "R1",
+  "why": "μεταβολή = process of change",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252b15",
+  "i": 120,
+  "w": "whether the whole or",
+  "rule": "R1",
+  "why": "οὔτε τὸ ὅλον = whether the whole",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252b20",
+  "i": 217,
+  "w": "a beginning of motion",
+  "rule": "R1",
+  "why": "ἀρχὴ κινήσεως = a beginning of motion; ἐξ ἡμῶν αὐτῶν = spontaneously, a little later",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252b25",
+  "i": 298,
+  "w": "this can occur in",
+  "rule": "R1",
+  "why": "τοῦτο δυνατὸν = this can",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252b30",
+  "i": 375,
+  "w": "not always the same",
+  "rule": "R4",
+  "why": "μίαν τῷ ἀριθμῷ comes after 'motion to opposites is'; 12/24 of the sentence",
+  "span": [
+   365,
+   384
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "252b35",
+  "i": 465,
+  "w": "But still however this",
+  "rule": "R1",
+  "why": "ἀλλ' ὅμως = But still",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a1",
+  "i": 480,
+  "w": "that is the same",
+  "rule": "R3",
+  "why": "9/16 of the sentence But still ... eternal",
+  "span": [
+   465,
+   490
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a5",
+  "i": 559,
+  "w": "the same motive force",
+  "rule": "R1",
+  "why": "τοῦ αὐτοῦ κινητικοῦ = the same motive force",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a10",
+  "i": 645,
+  "w": "thus an animal is",
+  "rule": "R6",
+  "why": "πρότερον = first; the clause opens with γάρ = thus",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a15",
+  "i": 719,
+  "w": "its locomotion So it",
+  "rule": "R1",
+  "why": "κατὰ τόπον = its locomotion",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a20",
+  "i": 789,
+  "w": "there is some motion",
+  "rule": "R1",
+  "why": "ἐνούσης μέντοι τινός = there is some motion",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a22",
+  "i": 0,
+  "w": "Our enquiry will resolve",
+  "rule": "R1",
+  "why": "chapter opening",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a25",
+  "i": 54,
+  "w": "all things are always",
+  "rule": "R1",
+  "why": "πάντα ἀεὶ κινεῖσθαι = all things are always in motion",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a30",
+  "i": 140,
+  "w": "admit of both conditions",
+  "rule": "R1",
+  "why": "ἀμφοτέρων μεταλαμβάνειν = admit of both conditions",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253a35",
+  "i": 218,
+  "w": "moreover it would be",
+  "rule": "R6",
+  "why": "οὐδὲ μόνον = moreover ... not only; the clause is this line's from its start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253b1",
+  "i": 230,
+  "w": "on almost all sciences",
+  "rule": "R3",
+  "why": "9/21 of the sentence moreover ... them",
+  "span": [
+   218,
+   246
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253b5",
+  "i": 274,
+  "w": "the point that we",
+  "rule": "R1",
+  "why": "τοῦ νῦν ῥηθέντος = the point that we have just raised",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253b10",
+  "i": 362,
+  "w": "by some that not",
+  "rule": "R1",
+  "why": "τινες = by some",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253b15",
+  "i": 452,
+  "w": "that about the stone",
+  "rule": "R1",
+  "why": "τῷ περὶ τοῦ = that about",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253b20",
+  "i": 538,
+  "w": "The amount removed is",
+  "rule": "R1",
+  "why": "τὸ ἀφαιρεθὲν = The amount removed",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253b25",
+  "i": 635,
+  "w": "of the alteration itself",
+  "rule": "R1",
+  "why": "ἡ ἀλλοίωσις = of the alteration itself",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253b30",
+  "i": 710,
+  "w": "for alteration is a",
+  "rule": "R1",
+  "why": "γὰρ ἡ ἀλλοίωσις = for alteration",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "253b35",
+  "i": 789,
+  "w": "from the fact then",
+  "rule": "R7",
+  "why": "ἐκ τούτων = from them; line 34's 'only by violence' follows; then εἴπερ οὖν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254a1",
+  "i": 805,
+  "w": "in respect of place",
+  "rule": "R3",
+  "why": "9/15 of the sentence from the fact ... motion",
+  "span": [
+   789,
+   815
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254a5",
+  "i": 864,
+  "w": "at rest and sometimes",
+  "rule": "R1",
+  "why": "ἠρεμεῖν = at rest",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254a10",
+  "i": 945,
+  "w": "be at rest before",
+  "rule": "R1",
+  "why": "ἠρεμοῦν πρότερον = be at rest before; only παρὰ φύσιν comes late",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254a15",
+  "i": 1028,
+  "w": "We have now to",
+  "rule": "R7",
+  "why": "ἐνίοτε = occasional; line 14's 'motion and ... rest' runs to the sentence end",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254a20",
+  "i": 1101,
+  "w": "in motion then it",
+  "rule": "R1",
+  "why": "κινεῖται = in motion",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254a25",
+  "i": 1192,
+  "w": "as certain persons assert",
+  "rule": "R1",
+  "why": "καθάπερ φασί τινες = as certain persons assert",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254a30",
+  "i": 1271,
+  "w": "are thought to be",
+  "rule": "R1",
+  "why": "εἶναι δοκοῦσιν = are thought to be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254a35",
+  "i": 1356,
+  "w": "at rest We have",
+  "rule": "R1",
+  "why": "ἠρεμεῖν = at rest",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254b1",
+  "i": 1373,
+  "w": "see some things that",
+  "rule": "R3",
+  "why": "1/9 of the sentence we see ... at rest",
+  "span": [
+   1372,
+   1384
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "254b5",
+  "i": 1446,
+  "w": "and of being at",
+  "rule": "R1",
+  "why": "καὶ ἠρεμεῖν = and of being at rest",
+  "span": null,
+  "free": false,
+  "objection": null
+ }
+]

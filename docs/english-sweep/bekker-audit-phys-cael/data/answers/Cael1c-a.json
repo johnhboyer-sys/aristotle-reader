@@ -1,0 +1,541 @@
+[
+ {
+  "n": "276a18",
+  "i": 0,
+  "w": "We must now proceed",
+  "rule": "R1",
+  "why": "opens the chapter; explain why = διότι λέγωμεν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276a20",
+  "i": 25,
+  "w": "have not proved universally",
+  "rule": "R1",
+  "why": "δεδεῖχθαι = have proved",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276a25",
+  "i": 85,
+  "w": "On the other hand",
+  "rule": "R1",
+  "why": "sentence start, ἐν ᾧ δὲ βίᾳ",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276a30",
+  "i": 169,
+  "w": "natural And the natural",
+  "rule": "R2",
+  "why": "φύσιν closes the sentence before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276b1",
+  "i": 208,
+  "w": "and their intermediates must",
+  "rule": "R3",
+  "why": "column first line, 9/20",
+  "span": [
+   198,
+   219
+  ],
+  "free": false,
+  "objection": {
+   "i": 203,
+   "w": "fire I mean and",
+   "why": "the line's own run πῦρ καὶ γῆν starts at fire; 208 falls inside the list"
+  }
+ },
+ {
+  "n": "276b5",
+  "i": 273,
+  "w": "and another towards the",
+  "rule": "R7",
+  "why": "πέφυκε = naturally, then line 4's away from the centre",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276b10",
+  "i": 336,
+  "w": "of the movements Therefore",
+  "rule": "R2",
+  "why": "τῶν κινήσεων closes the sentence before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276b15",
+  "i": 383,
+  "w": "earth must in its",
+  "rule": "R1",
+  "why": "τὴν γῆν = earth",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276b20",
+  "i": 450,
+  "w": "this we must make",
+  "rule": "R1",
+  "why": "οὕτως = this",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276b25",
+  "i": 524,
+  "w": "proportionate to the distance",
+  "rule": "R1",
+  "why": "κατὰ λόγον = proportionate",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "276b30",
+  "i": 596,
+  "w": "a natural movement the",
+  "rule": "R1",
+  "why": "κατὰ φύσιν = natural, with its article",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277a1",
+  "i": 635,
+  "w": "case is one in",
+  "rule": "R3",
+  "why": "column first line, 5/31",
+  "span": [
+   626,
+   678
+  ],
+  "free": false,
+  "objection": {
+   "i": 640,
+   "w": "but numerically more than",
+   "why": "πλείω δέ = but numerically more than one; 635 stands in line 276b32's εἴδει ταὐτά"
+  }
+ },
+ {
+  "n": "277a5",
+  "i": 699,
+  "w": "this if the portions",
+  "rule": "R1",
+  "why": "τοῦτο = this",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277a10",
+  "i": 769,
+  "w": "the centre and the",
+  "rule": "R1",
+  "why": "μέσον = the centre",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277a15",
+  "i": 836,
+  "w": "the starting-point and the",
+  "rule": "R1",
+  "why": "ταῦτα ἐξ οὗ = the starting-point",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277a20",
+  "i": 906,
+  "w": "does not take any",
+  "rule": "R1",
+  "why": "οὐχ οὗ ἔτυχεν = does not take any direction which chance",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277a25",
+  "i": 978,
+  "w": "so that here too",
+  "rule": "R1",
+  "why": "ὥστε καὶ τούτοις = so that here too",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277a30",
+  "i": 1046,
+  "w": "were infinite speed would",
+  "rule": "R1",
+  "why": "ἦν = were",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277b1",
+  "i": 1082,
+  "w": "is not the action",
+  "rule": "R3",
+  "why": "column first line, 1/13",
+  "span": [
+   1080,
+   1100
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277b5",
+  "i": 1152,
+  "w": "towards its own place",
+  "rule": "R7",
+  "why": "γῆ = earth, then line 4's the quicker always is its movement",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277b10",
+  "i": 1232,
+  "w": "the discussions which fall",
+  "rule": "R1",
+  "why": "πρώτης φιλοσοφίας λόγων = the discussions which fall under First Philosophy",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277b15",
+  "i": 1290,
+  "w": "the place first of",
+  "rule": "R7",
+  "why": "τῶν στοιχείων = of the elements, then line 14's will be three also",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277b20",
+  "i": 1366,
+  "w": "and below is the",
+  "rule": "R6",
+  "why": "κατωτέρω δέ = and below, clause start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277b25",
+  "i": 1449,
+  "w": "the place of each",
+  "rule": "R7",
+  "why": "καὶ πόσα = and number, then line 24's of the bodily elements",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277b27",
+  "i": 3,
+  "w": "not only that the",
+  "rule": "R1",
+  "why": "οὐ μόνον = not only; We must show is λέγωμεν of line 29",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "277b30",
+  "i": 39,
+  "w": "From one point of",
+  "rule": "R1",
+  "why": "ὡδὶ σκοπουμένοις = From one point of view",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278a1",
+  "i": 89,
+  "w": "is one thing and",
+  "rule": "R3",
+  "why": "column first line, 6/27",
+  "span": [
+   82,
+   113
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278a5",
+  "i": 144,
+  "w": "but if we are",
+  "rule": "R6",
+  "why": "τὴν χαλκῆν = the copper; clause opens with δέ = but",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278a10",
+  "i": 227,
+  "w": "a particular thing Now",
+  "rule": "R2",
+  "why": "τῶν καθ' ἕκαστον closes the sentence before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278a15",
+  "i": 299,
+  "w": "and any shape or",
+  "rule": "R6",
+  "why": "ὧν δέ μορφή τις = and any shape, clause start",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278a20",
+  "i": 369,
+  "w": "Hence there either are",
+  "rule": "R1",
+  "why": "ὥστε = Hence",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278a25",
+  "i": 444,
+  "w": "and we may allow",
+  "rule": "R7",
+  "why": "λέγεται = to say, then line 24's formula of the shape",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278a30",
+  "i": 506,
+  "w": "flesh to be the",
+  "rule": "R1",
+  "why": "ἡ σάρξ = flesh; only two own words would follow an R7 move",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278a35",
+  "i": 570,
+  "w": "in indissoluble union The",
+  "rule": "R1",
+  "why": "διαλυθῆναι = in indissoluble union",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278b1",
+  "i": 583,
+  "w": "you took it would",
+  "rule": "R3",
+  "why": "column first line, 1/6",
+  "span": [
+   581,
+   589
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278b5",
+  "i": 636,
+  "w": "but of the whole",
+  "rule": "R1",
+  "why": "ἀλλ' ἐξ ἁπάσης = but of the whole",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278b10",
+  "i": 697,
+  "w": "what we mean by",
+  "rule": "R1",
+  "why": "τί λέγομεν = what we mean",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278b15",
+  "i": 765,
+  "w": "which we take to",
+  "rule": "R7",
+  "why": "καλεῖν οὐρανόν = to the name heaven, then line 14's extremity or upper region",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278b20",
+  "i": 825,
+  "w": "the extreme circumference since",
+  "rule": "R2",
+  "why": "ἐσχάτης περιφορᾶς closes the sentence before",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278b25",
+  "i": 877,
+  "w": "For if there is",
+  "rule": "R1",
+  "why": "εἰ γὰρ ἔστιν = For if there is",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278b30",
+  "i": 935,
+  "w": "it cannot be that",
+  "rule": "R1",
+  "why": "οὐδὲ τὸ ἀπὸ τοῦ μέσου = it cannot be that which moves from the centre",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "278b35",
+  "i": 1001,
+  "w": "these Then it is",
+  "rule": "R2",
+  "why": "ταῦτα = these, closing the sentence before; besides is παρὰ of line 34",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279a1",
+  "i": 1014,
+  "w": "the heaven But if",
+  "rule": "R3",
+  "why": "column first line, 10/12",
+  "span": [
+   1002,
+   1015
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279a5",
+  "i": 1075,
+  "w": "since it makes no",
+  "rule": "R1",
+  "why": "οὐδὲν γὰρ διαφέρει = since it makes no difference",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279a10",
+  "i": 1149,
+  "w": "nor have there ever",
+  "rule": "R1",
+  "why": "οὔτ' ἐγένοντο = nor have there ever been",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279a15",
+  "i": 1220,
+  "w": "is the number of",
+  "rule": "R1",
+  "why": "ἀριθμὸς κινήσεως = is the number of movement",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279a20",
+  "i": 1295,
+  "w": "of the things which",
+  "rule": "R1",
+  "why": "τῶν ὑπὲρ τὴν ἐξωτάτω = of the things which lie beyond",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279a25",
+  "i": 1356,
+  "w": "has been called its",
+  "rule": "R1",
+  "why": "αἰὼν κέκληται = has been called its duration",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279a30",
+  "i": 1412,
+  "w": "So too in its",
+  "rule": "R5",
+  "why": "καὶ ζῆν = and life; then eight words of line 29; next clause καὶ γάρ = So, too",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279a35",
+  "i": 1461,
+  "w": "it has no defect",
+  "rule": "R1",
+  "why": "ἔχει φαῦλον οὐδέν = it has no defect",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "279b1",
+  "i": 1472,
+  "w": "Its unceasing movement then",
+  "rule": "R3",
+  "why": "column first line, 0/6",
+  "span": [
+   1472,
+   1478
+  ],
+  "free": false,
+  "objection": null
+ }
+]
