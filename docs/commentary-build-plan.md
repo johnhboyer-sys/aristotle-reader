@@ -13,7 +13,7 @@ John's order of work: each commentary readable as a book, then comparison, then 
 - **Aquinas on De anima**, all 56 lectures: Latin (Marietti, ed. Pirotta, 1959, by way of Corpus Thomisticum) beside Foster–Humphries (1951). Both are complete in `sources/aquinas-da/aquinas-de-anima.json`, 874 paragraphs. What is missing is where each lecture stands against Aristotle's lines. Two lectures have it, I.1 and II.16; the rest come from `sources/aquinas-da/placement/` `[texts]`.
 - **Philoponus, Simplicius, Themistius, Sophonias**, 402a1–403a2 only, Greek beside an AI translation marked as a draft. Going further needs new translations, which nobody has begun.
 
-My recommendation `[John]`: put Aquinas out first, alone, and the Greek commentators when each has at least a whole chapter. The release list (section 4) works commentator by commentator, so either order needs no extra code.
+**The order (ruled, John, 2026-12-23):** "Quietly roll out as we get them up. So aquinas will go first". Aquinas goes out alone, then each Greek commentator when it is ready. The site makes no announcement and shows no "new" or "coming soon". The release list (section 4) works commentator by commentator, so adding one changes data and that list, not code. This sets the order; it is not leave to merge or deploy.
 
 ## 2. The data model, corrected against D
 
@@ -187,17 +187,17 @@ Each begins with a test that fails. "D checks" are the 82 results of `accept2.js
 |---|---|---|---|
 | 0 | A model of another family reviews this plan. Its findings are answered here | — | review |
 | 1 | The release list and the deploy gate | The four tests of section 4, on a made-up build with a commentary in it: today's gates let it through | — |
-| 2 | Types, converter and gates, on lect. I.1 and II.16 | A copy of each file with one thing broken (a start word changed, a paragraph dropped, Smith cut twice, a part missing) must be refused, one test a rule. Then: converted and drawn back, both equal D's data | rulings 5 and 7 `[John]`, for lect. I.1 only |
+| 2 | Types, converter and gates, on lect. I.1 and II.16 | A copy of each file with one thing broken (a start word changed, a paragraph dropped, Smith cut twice, a part missing) must be refused, one test a rule. Then: converted and drawn back, both equal D's data | ruling 7 `[John]`, for lect. I.1 only; 5 is ruled (§8) |
 | 3 | Emit: `commentaries.json`, `index.json`, unit files | A `--public` run writes no commentary; a private run writes exactly the units held. A run that finds no source fails, never writes an empty list | 2 |
 | 4 | The route, text only: every paragraph and Aristotle's lines in the static HTML | With scripts off, lect. II.16 shows all twelve paragraphs in both languages and lines 419b4–33. With the flag off the route does not exist and the sitemap does not name it | 1, 3 |
 | 5 | The lecture page as D has it: bar, strip, both layouts, language switches, the contents with the open lecture's division, phone sheets | The D checks for Aquinas, at 1440, 1024, 390 and 375, all failing on the plain page | 4; rulings 3, 4 and page 2b `[John]`; 1 and 2 are ruled (§8) |
 | 6 | Moving about: next and previous, Go to line, the hash, the way back to the reader | D-L6 and D-L3 on real pages; a line in a lecture not held says so; Back returns to the place left | 5 |
 | 7 | Night mode and the reader's saved text settings | D-N1 to D-N3; text size set in the reader is the size here | 5 |
 | 8 | All the lectures | `aquinas_check.py` on every unit; 874 paragraphs, each once; 56 units. D-L2 and D-L4 on the ten deepest lectures, since lect. II.16 is not the worst | `[texts]` |
-| 9 | The Greek commentators: notes, parts, quotations, passages, reports, the lens | The remaining D checks | 5 |
+| 9 | After Aquinas is out, each Greek commentator as it is ready: notes, parts, quotations, passages, reports, the lens | The remaining D checks. Before that, at step 5: with Aquinas alone in the list, no page names another commentator, and the menu, the drawer and the "Other commentary" row show no empty place; a made-up second commentator, added to data and list only, appears in all three | 5 |
 | 10 | The way in from the reader and the work page | With the flag off, the reader's pages are what they are today, but for the names of script files. With it on, for all 30 chapters, the link opens the drawer and each commentator in it leads to what he says on the chapter's first line; with twelve names in a test list, every one can be reached at 390 and 1440 px | 6, 8; the case of one commentator (§3) `[John]` |
 | 11 | Chapter view, whole division, comparison | That session's `tools/check.cjs`, run on the built pages. For the chapters: lectures I.2, I.11, II.6, III.11 and III.16 each treat parts of two, so the page must give each chapter only its own paragraphs (from `Para.from`) | `[views]`, 8 |
-| 12 | Rehearsal: a full public build, all gates, link check at 0 broken, held files 404 | Section 4, on the real build | 1–10 |
+| 12 | Rehearsal: a full public build, all gates, link check at 0 broken, held files 404 | Section 4, on the real build, with Aquinas alone released | 1–8, 10 |
 | 13 | Release | John reads it, then says so | `[John]` |
 
 Steps 1 to 7 need neither of the other two sessions. Merging to `main` is safe from step 1 on, because the gate stands before there is anything to hold back.
@@ -231,9 +231,21 @@ Each question's page, and what is ruled so far: `HANDOFF-COMMENTARY.md`, "Waitin
 
 **Waiting for the views session's page 2b:** how several headings in a row are set, as the six before 419b4. John: "let's have it be elegant. The opening looked like a pileup." Step 5 does not start its headings before he has chosen.
 
-Before step 5: (3) red; (4) the lecture's heading; and page 2b. Before step 2: (5) the unused draft English of Aquinas, deleted or kept; (7) lect. I.1's headings. Before step 10: what the link does where a chapter has only one commentator (§3); (6) itself is ruled.
+Before step 5: (3) red; (4) the lecture's heading; and page 2b. Before step 2: (7) lect. I.1's headings. Before step 10: what the link does where a chapter has only one commentator (§3); (6) itself is ruled.
 
-Before release: which commentators, and when; where a reader reports a mistake in an AI translation (the decisions doc assumed GitHub issues; the site's support page would do); and the texts themselves, which he has not read through.
+Before a Greek commentator is released: where a reader reports a mistake in an AI translation (the decisions doc assumed GitHub issues; the site's support page would do).
+
+**The draft English of Aquinas, lect. I.1 (ruled, John, 2026-12-23): "8: delete".** The build never takes it: the converter reads the English from `fh` and refuses a unit where that is missing, and does not fall back to `en`. It is still in the mock-up's data (`data/commentary.json` and `.js`: `en` of the eight Aquinas notes, and `en` of the 15 paragraphs and their `cuts`). The question said that no page shows it. That was wrong: the comparison view, `r11/B`, which D's Compare button opens, shows it as "Draft translation", and so do rounds 9 and 10. It goes once B reads Foster–Humphries or is replaced by the views session's comparison, which already does.
+
+### Before Aquinas can go out
+
+1. Step 0: a model of another family reviews this plan.
+2. John's answers: red (3), the lecture's heading (4), lect. I.1's headings (7), stacked headings (page 2b), and the link where Aquinas is the only commentator (§3). With Aquinas alone, that last is every chapter.
+3. Steps 1 to 8, 10 and 12. Steps 9 and 11 can follow the release.
+4. The 56 placements `[texts]`: the doubtful places in that session's `sources/aquinas-da/placement/DOUBTS.md` read, and the headings of Books II and III, still drafts, read against the Latin by a model of another family and then by John.
+5. The slips in the web copy of Foster–Humphries put right against the book.
+6. Aristotle's English in the strip `[John]`: Smith (1931) or Wallace (1882). D and the placements use Smith, which the site already serves. The views session's brief ruled Smith out, because the US copyright may run to the end of 2026. My advice is Smith, released on or after 1 January 2027. Wallace would mean placing his sentences by the line for all 56 lectures: D has that for 402a1–403a2 only, and the views session has cut him at the lectures' edges, by estimate.
+7. John reads it on the preview and says so (step 13).
 
 Not asked, because nothing depends on it yet: search in the commentaries, exporting a note, printing.
 
