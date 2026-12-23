@@ -74,6 +74,12 @@ Lines where the owner of the text chose between ‹A›, the line's first word, 
 He chose B on 25 of 32 such lines. The A answers are lines whose words between A and B are really the line's own, or lines with nothing left to follow.
 R7 does not apply when only a word or two of the earlier line stands among many of this line's own words.
 
+## Small points the first readers asked about
+
+- An English word for a skipped postpositive ("Now", "Thus", "But", "for") is the line's own word. When it opens the clause, R6 takes the number back to it.
+- *Mostly* in R7 means more than half. On an even split the number stays. Words the translator added, in brackets or not, count for neither side.
+- A dash or a comma in the Greek does not end a Greek sentence.
+
 ## How to work
 
 Go line by line and read. First find the English of the line before, the line, and the line after. Then apply the rules. Do not space numbers evenly

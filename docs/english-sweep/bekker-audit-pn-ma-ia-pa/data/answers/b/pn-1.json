@@ -1,0 +1,629 @@
+[
+ {
+  "n": "436a1",
+  "i": 0,
+  "w": "Having now definitely considered",
+  "rule": "R3",
+  "why": "fraction 0, the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "436a5",
+  "i": 39,
+  "w": "What has been already",
+  "rule": "R1",
+  "why": "τὰ εἰρημένα = What has been already determined",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "436a10",
+  "i": 116,
+  "w": "in addition pleasure and",
+  "rule": "R1",
+  "why": "(πρὸς) τούτοις ἡδονή = in addition pleasure",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "436a15",
+  "i": 179,
+  "w": "inhalation and exhalation life",
+  "rule": "R1",
+  "why": "ἀναπνοή = inhalation",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "436a20",
+  "i": 241,
+  "w": "of most physical inquirers",
+  "rule": "R1",
+  "why": "(περὶ) φύσεως οἱ πλεῖστοι = most physical inquirers, back over \"of\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "436b1",
+  "i": 263,
+  "w": "disquisition on medicine the",
+  "rule": "R3",
+  "why": "22/47 of words 237 to 292; the packet's count runs on past ἰατρικῆς] to οὐκ ἄδηλον",
+  "free": false,
+  "objection": {
+   "i": 266,
+   "w": "the latter usually base",
+   "why": "οἱ δ' = the latter; the rule's word is still in the English of a21, εἰς τὰ περὶ ἰατρικῆς"
+  }
+ },
+ {
+  "n": "436b5",
+  "i": 316,
+  "w": "others means of defending",
+  "rule": "R7",
+  "why": "ὄντα τυγχάνει = are (309), then mostly πάθη ταύτης of b4; the line's φυλακαὶ καὶ σωτηρίαι follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "436b10",
+  "i": 353,
+  "w": "We have already in",
+  "rule": "R2",
+  "why": "εἴρηται πρότερον = We have already explained; only πάθος comes late, and too little of the line follows for R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "436b15",
+  "i": 440,
+  "w": "and taste because of",
+  "rule": "R6",
+  "why": "ἡ δὲ γεῦσις = and taste, the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "436b20",
+  "i": 504,
+  "w": "that possess them they",
+  "rule": "R1",
+  "why": "(τοῖς) ἔχουσι = that possess; \"To all\" is b19's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437a1",
+  "i": 538,
+  "w": "in animals which have",
+  "rule": "R3",
+  "why": "34/43 of words 480 to 552; falls at τοῖς δὲ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437a5",
+  "i": 602,
+  "w": "but for developing intelligence",
+  "rule": "R6",
+  "why": "πρὸς δὲ νοῦν = but for developing intelligence, the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437a10",
+  "i": 660,
+  "w": "the distinctive qualities of",
+  "rule": "R1",
+  "why": "τὰς τοῦ ψόφου διαφοράς = the distinctive qualities of sound",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437a15",
+  "i": 717,
+  "w": "is a thought-symbol Accordingly",
+  "rule": "R2",
+  "why": "σύμβολόν ἐστιν = is a thought-symbol",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437a19",
+  "i": 0,
+  "w": "Of the distinctive potency",
+  "rule": "R1",
+  "why": "chapter opens inside this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437a20",
+  "i": 39,
+  "w": "inquirers now usually take",
+  "rule": "R7",
+  "why": "αἰσθητηρίοις = sensory organs (23), then a19's words; ἔνιοι ζητοῦσι follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437a25",
+  "i": 117,
+  "w": "naturally takes place in",
+  "rule": "R1",
+  "why": "πέφυκε συμβαίνειν = naturally takes place; \"This\" is a24's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437a30",
+  "i": 193,
+  "w": "The true explanation of",
+  "rule": "R1",
+  "why": "αἴτιον = The true explanation",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437b1",
+  "i": 250,
+  "w": "black' i e its",
+  "rule": "R3",
+  "why": "16/22 of words 226 to 258",
+  "free": false,
+  "objection": {
+   "i": 248,
+   "w": "called 'the black' i",
+   "why": "τὸ καλούμενον μέλαν = called 'the black'; the rule's word splits that phrase"
+  }
+ },
+ {
+  "n": "437b5",
+  "i": 315,
+  "w": "does not occur unless",
+  "rule": "R1",
+  "why": "οὐ γίγνεται = does not occur",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437b10",
+  "i": 386,
+  "w": "the eye sees itself",
+  "rule": "R1",
+  "why": "αὑτὸν ὁρᾷ ὁ ὀφθαλμός = the eye sees itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437b15",
+  "i": 461,
+  "w": "as the Timaeus does",
+  "rule": "R1",
+  "why": "ὥσπερ ὁ Τίμαιος λέγει = as the Timaeus does; only ἐξιοῦσαν comes later",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437b20",
+  "i": 529,
+  "w": "in a degree so",
+  "rule": "R1",
+  "why": "ἠρέμα = in a degree so slight",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "437b25",
+  "i": 607,
+  "w": "issuing forth from the",
+  "rule": "R5",
+  "why": "three words close the sentence, eight of b24's words stand after \"vision\" (597); 10/13 of words 590 to 611",
+  "free": false,
+  "objection": {
+   "i": 612,
+   "w": "e g in the",
+   "why": "λέγει γοῦν οὕτως starts here; the rule's word is inside ἐξιόντος τοῦ φωτός of b24"
+  }
+ },
+ {
+  "n": "437b30",
+  "i": 661,
+  "w": "out through them leaping",
+  "rule": "R1",
+  "why": "ἔξω διαθρῷσκον = out through them leaping",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438a1",
+  "i": 693,
+  "w": "fire fenced within the",
+  "rule": "R3",
+  "why": "8/33 of words 683 to 722, the packet's count taking in all four verses",
+  "free": false,
+  "objection": {
+   "i": 698,
+   "w": "In its own delicate",
+   "why": "λεπτῇσιν ὀθόνῃσι = In its own delicate tissues; the rule's word is πῦρ of 437b32"
+  }
+ },
+ {
+  "n": "438a5",
+  "i": 738,
+  "w": "from the visible objects",
+  "rule": "R2",
+  "why": "ἀπὸ τῶν ὁρωμένων = from the visible objects",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438a10",
+  "i": 842,
+  "w": "It is strange too",
+  "rule": "R7",
+  "why": "πω = even in his time (819), then mostly a9's words to \"reflexion\"; ἄτοπον δὲ καί follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438a15",
+  "i": 912,
+  "w": "But water is more",
+  "rule": "R7",
+  "why": "κοινόν = common (905), then a14's words to \"air\"; ἀλλ' εὐφυλακτότερον follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438a20",
+  "i": 972,
+  "w": "In sanguineous animals the",
+  "rule": "R6",
+  "why": "clause opens with ἐν τοῖς ἔχουσιν αἷμα of this line, before τὸ λευκόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438a25",
+  "i": 1035,
+  "w": "which gives them similar",
+  "rule": "R2",
+  "why": "τοῦτο ποιεῖ τὴν σκέπην = which gives them similar protection",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438a30",
+  "i": 1129,
+  "w": "of light with light",
+  "rule": "R1",
+  "why": "φωτὶ πρὸς φῶς = of light with light",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438b1",
+  "i": 1149,
+  "w": "And how could the",
+  "rule": "R3",
+  "why": "18/27 of words 1122 to 1161; falls at τό τ' ἐντός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438b5",
+  "i": 1193,
+  "w": "vision is caused by",
+  "rule": "R6",
+  "why": "κίνησίς ἐστιν ἡ ποιοῦσα = is caused by a process; the clause opens with this line's τὸ ὁρᾶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438b10",
+  "i": 1275,
+  "w": "but obviously somewhere within",
+  "rule": "R7",
+  "why": "ἐστιν = is (1265), then b8-9's words to \"eye\"; ἀλλὰ δῆλον ὅτι ἐντός follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438b15",
+  "i": 1347,
+  "w": "had gone out because",
+  "rule": "R2",
+  "why": "ἀποσβεσθέντος = had gone out",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438b20",
+  "i": 1434,
+  "w": "that the part immediately",
+  "rule": "R7",
+  "why": "ὑποληπτέον = we must conceive (1418), then b19's words to \"water\"; ἀέρος δὲ τὸ τῶν ψόφων follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438b25",
+  "i": 1526,
+  "w": "smoke-like evaporation arises from",
+  "rule": "R2",
+  "why": "ἡ καπνώδης = smoke-like; \"and\" is b24's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "438b30",
+  "i": 1587,
+  "w": "the bodily parts The",
+  "rule": "R2",
+  "why": "τῷ σώματι μορίων = the bodily parts",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439a1",
+  "i": 1603,
+  "w": "is a particular form",
+  "rule": "R3",
+  "why": "18/22 of words 1577 to 1608; falls at ἐστίν, one word before εἶδός τι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439a5",
+  "i": 1644,
+  "w": "This then is the",
+  "rule": "R1",
+  "why": "τοῦτον τὸν τρόπον = This is the way",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439a6",
+  "i": 0,
+  "w": "Of the sensibles corresponding",
+  "rule": "R1",
+  "why": "Περὶ τῶν αἰσθητῶν = Of the sensibles",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439a10",
+  "i": 49,
+  "w": "what account we are",
+  "rule": "R1",
+  "why": "τί ποτε δεῖ λέγειν = what account we are to give; \"We must next consider\" is a12's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439a15",
+  "i": 130,
+  "w": "and in what sense",
+  "rule": "R1",
+  "why": "ἢ ἕτερον = and in what sense it is different",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439a20",
+  "i": 205,
+  "w": "in a translucent medium",
+  "rule": "R1",
+  "why": "ἐν διαφανεῖ = in a translucent medium",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439a25",
+  "i": 271,
+  "w": "in a greater or",
+  "rule": "R2",
+  "why": "τοῖς μὲν μᾶλλον τοῖς δ' ἧττον = in a greater or less degree",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439a30",
+  "i": 346,
+  "w": "facts-colour being actually either",
+  "rule": "R1",
+  "why": "τὸ χρῶμα = colour, run together with \"facts\" in the text",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439b1",
+  "i": 418,
+  "w": "also in the interior",
+  "rule": "R3",
+  "why": "41/45 of words 346 to 424; falls at καὶ ἐντός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439b5",
+  "i": 492,
+  "w": "whereas in determinate bodies",
+  "rule": "R6",
+  "why": "ἐν δὲ τοῖς σώμασιν = whereas in determinate bodies",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439b10",
+  "i": 562,
+  "w": "But since the colour",
+  "rule": "R6",
+  "why": "ἐπεὶ δ' = But since",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439b15",
+  "i": 649,
+  "w": "present in air produces",
+  "rule": "R4",
+  "why": "ἐνεῖναι ἐν τῷ διαφανεῖ comes after τοῦθ' ὅπερ ἐν τῷ ἀέρι ποιεῖ; 2/20 of words 645 to 679",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439b20",
+  "i": 728,
+  "w": "conceivable that the White",
+  "rule": "R4",
+  "why": "παρ' ἄλληλα τιθέμενα comes after τὸ λευκὸν καὶ τό; 1/25 of words 726 to 776",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439b25",
+  "i": 809,
+  "w": "in fact a species",
+  "rule": "R7",
+  "why": "εἶναι = be (804), then μεικτόν of b24; καὶ εἶδός τι χρόας follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "439b30",
+  "i": 888,
+  "w": "but according to some",
+  "rule": "R6",
+  "why": "καθ' ὑπεροχὴν δέ = but according to some relation of excess",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440a1",
+  "i": 959,
+  "w": "some few such colours",
+  "rule": "R3",
+  "why": "18/41 of words 935 to 988",
+  "free": false,
+  "objection": {
+   "i": 956,
+   "w": "purple crimson and some",
+   "why": "τὸ ἁλουργόν = purple, the line's exact start; the rule's word is inside its list"
+  }
+ },
+ {
+  "n": "440a5",
+  "i": 1016,
+  "w": "the latter though now",
+  "rule": "R1",
+  "why": "ταύτας = the latter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440a10",
+  "i": 1104,
+  "w": "or enveloped in a",
+  "rule": "R1",
+  "why": "ἢ ἐν ἀέρι = or enveloped in a haze",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440a15",
+  "i": 1180,
+  "w": "determinate ratio To introduce",
+  "rule": "R2",
+  "why": "λόγῳ = determinate ratio",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440a20",
+  "i": 1270,
+  "w": "not to emanations If",
+  "rule": "R2",
+  "why": "καὶ μὴ ταῖς ἀπορροίαις = not to emanations",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440a25",
+  "i": 1352,
+  "w": "is itself unaffected will",
+  "rule": "R4",
+  "why": "κινούμενον ὑπὸ τοῦ ὑποκειμένου comes last; 11/20 of words 1328 to 1370",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440a30",
+  "i": 1495,
+  "w": "that there is no",
+  "rule": "R5",
+  "why": "τοῖς πόρρωθεν = to persons at a distance (1447), 14 of a29's words follow; ὅτι = that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440b1",
+  "i": 1514,
+  "w": "suppose i e by",
+  "rule": "R3",
+  "why": "6/57 of words 1502 to 1612",
+  "free": false,
+  "objection": {
+   "i": 1509,
+   "w": "not merely such as",
+   "why": "μὴ μόνον = not merely; the rule's word falls inside ὅνπερ οἴονταί τινες"
+  }
+ },
+ {
+  "n": "440b5",
+  "i": 1584,
+  "w": "the only totals capable",
+  "rule": "R1",
+  "why": "ταῦτα μόνον = the only totals; only μείγνυται of b4 stands among the line's words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440b10",
+  "i": 1675,
+  "w": "Not in this way",
+  "rule": "R4",
+  "why": "ὅσα μὴ διαιρεῖται comes last; fraction 0, the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440b15",
+  "i": 1757,
+  "w": "and it is no",
+  "rule": "R1",
+  "why": "καὶ ταύτην = and that this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440b20",
+  "i": 1845,
+  "w": "some will be based",
+  "rule": "R7",
+  "why": "μειγνύμενα = the ingredients (1832), then b19's words to \"ratios\"; τὰ μὲν ἐν ἀριθμοῖς follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "440b25",
+  "i": 1922,
+  "w": "is a question which",
+  "rule": "R7",
+  "why": "ψόφων = sounds (1910), then b24's words to \"number\"; ὕστερον ἐπισκεπτέον follows",
+  "free": false,
+  "objection": null
+ }
+]

@@ -1,0 +1,560 @@
+[
+ {
+  "n": "445b3",
+  "i": 0,
+  "w": "One might ask",
+  "rule": "R1",
+  "why": "sentence and chapter open",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "445b5",
+  "i": 14,
+  "w": "Savour Odour Sound",
+  "rule": "R1",
+  "why": "χυμὸς = Savour",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "445b10",
+  "i": 94,
+  "w": "a perceptible magnitude",
+  "rule": "R2",
+  "why": "αἰσθητόν closes the clause before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "445b15",
+  "i": 189,
+  "w": "since assuredly it does",
+  "rule": "R6",
+  "why": "γὰρ δή = since assuredly opens the clause of ἐκ τῶν μαθηματικῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "445b20",
+  "i": 313,
+  "w": "our treatise on Movement",
+  "rule": "R2",
+  "why": "τοῖς λόγοις = our treatise; 'in' is the line before's ἐν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "445b25",
+  "i": 372,
+  "w": "in Colour White",
+  "rule": "R1",
+  "why": "ἐν χρώματι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "445b30",
+  "i": 446,
+  "w": "while continuity always subsists",
+  "rule": "R6",
+  "why": "δὲ συνέχεια; 'while' = δέ opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446a1",
+  "i": 478,
+  "w": "ten-thousandth part in",
+  "rule": "R3",
+  "why": "6/27 of words 465-523",
+  "free": false,
+  "objection": {
+   "i": 480,
+   "w": "in a grain of",
+   "why": "R3's word splits 'its ten-thousandth part', the line before's; τῆς κέγχρου starts here"
+  }
+ },
+ {
+  "n": "446a5",
+  "i": 553,
+  "w": "extremely small constituents",
+  "rule": "R2",
+  "why": "τὰ μικρὰ πάμπαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446a10",
+  "i": 635,
+  "w": "But even if this",
+  "rule": "R1",
+  "why": "οὐ μὴν ἀλλ'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446a15",
+  "i": 745,
+  "w": "that some magnitudes",
+  "rule": "R1",
+  "why": "ὅτι ἔνια μεγέθη",
+  "free": false,
+  "objection": {
+   "i": 740,
+   "w": "Thus therefore we have",
+   "why": "line opens the Greek sentence and μὲν οὖν = Thus, therefore; the sentence start reads better"
+  }
+ },
+ {
+  "n": "446a20",
+  "i": 843,
+  "w": "One might ask",
+  "rule": "R7",
+  "why": "after χυμοὺς καὶ φθόγγους the words 'are limited in number' are the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446a25",
+  "i": 930,
+  "w": "reaches us some time",
+  "rule": "R2",
+  "why": "ὕστερον ἀφικνεῖται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446a30",
+  "i": 1001,
+  "w": "a corresponding interval of",
+  "rule": "R1",
+  "why": "χρόνον = interval of time",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446b1",
+  "i": 1022,
+  "w": "time is divisible",
+  "rule": "R3",
+  "why": "2/19 of words 1019-1050",
+  "free": false,
+  "objection": {
+   "i": 1020,
+   "w": "any given time is",
+   "why": "R3's word falls inside 'any given time' = χρόνος πᾶς"
+  }
+ },
+ {
+  "n": "446b5",
+  "i": 1103,
+  "w": "just as in the",
+  "rule": "R1",
+  "why": "ὥσπερ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446b10",
+  "i": 1230,
+  "w": "Light For certainly",
+  "rule": "R2",
+  "why": "φῶς closes the question",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446b15",
+  "i": 1334,
+  "w": "but the movement of",
+  "rule": "R6",
+  "why": "μεμέρισται δ' ἀμφοτέρων ἡ κίνησις; clause opens with δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446b20",
+  "i": 1413,
+  "w": "of several persons in",
+  "rule": "R1",
+  "why": "πολλούς = several persons",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446b25",
+  "i": 1504,
+  "w": "hear the same object",
+  "rule": "R2",
+  "why": "ἀκούουσιν closes the question",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "446b30",
+  "i": 1629,
+  "w": "before reaching their goal",
+  "rule": "R7",
+  "why": "after 'arrive first' comes 'at a point midway', the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447a1",
+  "i": 1653,
+  "w": "this arrival at",
+  "rule": "R3",
+  "why": "16/23 of words 1619-1667",
+  "free": false,
+  "objection": {
+   "i": 1640,
+   "w": "a movement of something",
+   "why": "R3's word falls inside 'assert this arrival', far into the line; τινὸς κίνησις starts here"
+  }
+ },
+ {
+  "n": "447a5",
+  "i": 1733,
+  "w": "while the part first",
+  "rule": "R7",
+  "why": "after πάσχει 'by the part contiguous' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447a10",
+  "i": 1816,
+  "w": "of Light illumination",
+  "rule": "R1",
+  "why": "τοῦ φωτός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447a12",
+  "i": 0,
+  "w": "Another question respecting",
+  "rule": "R1",
+  "why": "chapter opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447a15",
+  "i": 47,
+  "w": "The above assumption explains",
+  "rule": "R7",
+  "why": "after ἐκκρούει all is earlier lines' to the question mark; διὸ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447a20",
+  "i": 142,
+  "w": "than when sounded",
+  "rule": "R1",
+  "why": "ἢ ἐν τῇ διὰ πασῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447a25",
+  "i": 243,
+  "w": "Now if the two",
+  "rule": "R1",
+  "why": "ἐὰν ἄρα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447a30",
+  "i": 345,
+  "w": "is produced and of",
+  "rule": "R2",
+  "why": "γίγνεται closes the clause before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447b1",
+  "i": 365,
+  "w": "are capable of mixture",
+  "rule": "R3",
+  "why": "20/24 of words 327-372",
+  "free": false,
+  "objection": {
+   "i": 369,
+   "w": "whose extremes are contraries",
+   "why": "R3's word is in the line before's μείγνυνται; ὧν τὰ ἔσχατα starts here"
+  }
+ },
+ {
+  "n": "447b5",
+  "i": 426,
+  "w": "since no one",
+  "rule": "R1",
+  "why": "ἐπεὶ μία οὐ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447b10",
+  "i": 517,
+  "w": "unless they have been",
+  "rule": "R7",
+  "why": "after οὐκ ἔστιν αἰσθάνεσθαι most words are the line before's; ἂν μὴ μειχθῇ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447b15",
+  "i": 620,
+  "w": "then the actualized perception",
+  "rule": "R1",
+  "why": "τοίνυν ἡ αἴσθησις; 'If' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447b20",
+  "i": 705,
+  "w": "the faculty is one",
+  "rule": "R2",
+  "why": "ἡ δύναμις closes the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447b25",
+  "i": 790,
+  "w": "else than such coinstantaneous",
+  "rule": "R7",
+  "why": "λέγειν comes early, then the line before's words to 'nothing'; ἑτέρῳ ἀλλ' ἤ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "447b30",
+  "i": 914,
+  "w": "for instance as Taste",
+  "rule": "R7",
+  "why": "after σύστοιχα come the line before's words (ὡς αὔτως ἑαυταῖς)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448a1",
+  "i": 920,
+  "w": "so Sight perceives White",
+  "rule": "R3",
+  "why": "52/61 of words 831-934",
+  "free": false,
+  "objection": {
+   "i": 924,
+   "w": "and as the latter",
+   "why": "R3's word starts the line before's οὕτως ἡ ὄψις; ὡς δ' αὕτη starts here"
+  }
+ },
+ {
+  "n": "448a5",
+  "i": 980,
+  "w": "it is impossible to",
+  "rule": "R2",
+  "why": "ἂν ἐνδέχοιτο αἰσθάνεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448a10",
+  "i": 1073,
+  "w": "unless indeed on condition",
+  "rule": "R1",
+  "why": "ἐὰν μή",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448a15",
+  "i": 1164,
+  "w": "stand yet more aloof",
+  "rule": "R4",
+  "why": "'in the same province' comes after the λέγω clause; 17/59 of words 1140-1222",
+  "free": false,
+  "objection": {
+   "i": 1152,
+   "w": "e g I call",
+   "why": "R4's word opens the English of 448a13; this line's own English (λέγω δ' οἷον) starts here"
+  }
+ },
+ {
+  "n": "448a20",
+  "i": 1247,
+  "w": "concords assert that",
+  "rule": "R1",
+  "why": "συμφωνίας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448a25",
+  "i": 1348,
+  "w": "should be absolutely imperceptible",
+  "rule": "R7",
+  "why": "after 'any' (οὐδένα) 'portion of time' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448a30",
+  "i": 1441,
+  "w": "of his seeing and",
+  "rule": "R2",
+  "why": "εἰ ὁρᾷ; 'as well as' is the line before's καί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448b1",
+  "i": 1455,
+  "w": "any magnitude whether time",
+  "rule": "R3",
+  "why": "51/85 of words 1375-1507",
+  "free": false,
+  "objection": {
+   "i": 1474,
+   "w": "either a thing which",
+   "why": "R3's word is in the English of 448b2-3 (εἴπερ ἔστι τι μέγεθος); οὔτε χρόνος οὔτε πρᾶγμα starts here"
+  }
+ },
+ {
+  "n": "448b5",
+  "i": 1554,
+  "w": "only in the sense",
+  "rule": "R7",
+  "why": "after χρόνον come the line before's words (τὸν αὐτὸν συνεχῶς)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448b10",
+  "i": 1659,
+  "w": "he is said to",
+  "rule": "R1",
+  "why": "λέγεται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448b15",
+  "i": 1849,
+  "w": "nothing that one sees",
+  "rule": "R1",
+  "why": "ὃ ὁρᾷ δ' οὐκ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448b20",
+  "i": 1933,
+  "w": "First then is it",
+  "rule": "R1",
+  "why": "πρῶτον μὲν οὖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448b25",
+  "i": 2008,
+  "w": "the same in species",
+  "rule": "R2",
+  "why": "ταὐτά closes the question",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "448b30",
+  "i": 2210,
+  "w": "the senses will be",
+  "rule": "R1",
+  "why": "αἰσθήσεις αἱ αὐταί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "449a1",
+  "i": 2228,
+  "w": "they were each",
+  "rule": "R3",
+  "why": "10/12 of words 2189-2235",
+  "free": false,
+  "objection": {
+   "i": 2225,
+   "w": "should say that they",
+   "why": "R3's word splits 'that they were'; φαίη = should say"
+  }
+ },
+ {
+  "n": "449a5",
+  "i": 2322,
+  "w": "of heterogeneous objects",
+  "rule": "R2",
+  "why": "ἑτέρων closes the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "449a10",
+  "i": 2439,
+  "w": "though it perceives each",
+  "rule": "R7",
+  "why": "after πρότερον all is earlier lines' to the comma",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "449a15",
+  "i": 2526,
+  "w": "and sweet and has",
+  "rule": "R1",
+  "why": "καὶ γλυκύ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "449a20",
+  "i": 2649,
+  "w": "but not the same",
+  "rule": "R7",
+  "why": "after ἑνί 'and the same' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "449a25",
+  "i": 2735,
+  "w": "in the interval of",
+  "rule": "R1",
+  "why": "τοῦ ἀποστήματος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "449a30",
+  "i": 2810,
+  "w": "perceptibility begins will have",
+  "rule": "R2",
+  "why": "αἰσθητόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "449b1",
+  "i": 2828,
+  "w": "This concludes our survey",
+  "rule": "R3",
+  "why": "0/18, the sentence start",
+  "free": false,
+  "objection": null
+ }
+]
