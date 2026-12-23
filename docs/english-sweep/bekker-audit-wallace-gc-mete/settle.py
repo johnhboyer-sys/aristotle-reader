@@ -51,6 +51,8 @@ for r in rows:
     for m in range(8, 60):
         at = ' '.join(w[:m]); hits = [(q, h.start()) for q, s in prose.items() for h in rx(at).finditer(s)]
         if len(hits) == 1 or m >= len(w): break
+    if len(hits) > 1 and (k, o) in hits and not [q for q, _ in hits if q != k and any(g[0].startswith(re.match(r'\d+[ab]', r['n']).group()) for g in C[q]['greek'])] and sum(q == k for q, _ in hits) == 1:
+        print('  note:', r['n'], 'stands on the last words of its chapter, and they occur elsewhere too, but only once in its column, where the build looks:', at); hits = [(k, o)]
     if hits != [(k, o)]: bad.append(f"{r['n']}: phrase stands at {hits}, wanted {(k, o)}")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
 os.makedirs(f'{H}/{K}', exist_ok=True); sfx = f'-book{B}' if B else ''
