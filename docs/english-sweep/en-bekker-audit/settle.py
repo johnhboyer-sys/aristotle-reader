@@ -1,7 +1,7 @@
 """The audit's result for one translation, books done so far. python3 -I settle.py OUT READ PREFIX HERE NAME BOOK...
 Writes HERE/result-NAME.json (word numbers, no text) and HERE/anchors-NAME-proposed.yaml, and checks the set as a whole. The live anchors are not read or written."""
 import collections, glob, json, os, re, sys
-O, RD, PX, H, NAME = sys.argv[1:6]; BK = list(map(int, sys.argv[6:])); T = [t for t in json.load(open(f'{O}/ticks.json')) if t['book'] in BK]; C = json.load(open(f'{O}/chapters.json')); rows = []; L = lambda p: json.load(open(p))
+O, RD, PX, H, NAME = sys.argv[1:6]; BK = list(map(int, sys.argv[6:])); T = [t for t in json.load(open(f'{O}/ticks.json')) if t['book'] in BK]; C = json.load(open(f'{O}/chapters.json')); rows = []; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import lone; L = lambda p: json.load(open(p))
 FIX = L(f'{H}/fix-{NAME}.json') if os.path.exists(f'{H}/fix-{NAME}.json') else {}      # places changed after the readings, with the reason
 F, Y = {}, {}
 for b in BK:
@@ -9,6 +9,7 @@ for b in BK:
 for f in glob.glob(f'{RD}/answers/{PX}[0-9]*t-c.json'): Y.update({x['n']: x for x in L(f)})
 W2 = {x: {y['n']: y for f in [f'{RD}/answers/{PX}w-{x}.json'] if os.path.exists(f) for y in L(f)} for x in 'ab'}; X = {y['n']: y for f in [f'{RD}/answers/{PX}x-c.json'] if os.path.exists(f) for y in L(f)}      # the R7 reread (again.py), and the reader who decided where the two rereaders differ
 lack = [n for n, x in F.items() if x['third'] and n not in Y]
+G = lone.readings(O, RD, PX); LONE = []
 for t in T:
     n = t['bekker']; x = F[n]; a, b = x['a'], x['b']; y = Y.get(n) if x['third'] else None; better = None; free = a['free'] or b['free']
     if x['tap']: i, rule, how = x['tap']['i'], 'John', 'John'
@@ -24,6 +25,19 @@ for t in T:
             if abs(p['i'] - i) > 2 or how == 'unsettled': r = q if q['i'] == t['rules2'] else p; i, rule, better = r['i'], r['rule'], None if p['settled'] or q['settled'] else (p.get('better') or {}).get('i'); rule = 'R7' if t['links'] is not None and i - t['links'] > 2 else 'R1'; how = 'reread'
         elif n in X: i, rule, how, better = X[n]['i'], X[n]['rule'], 'reread, decided' if X[n]['settled'] else 'unsettled', (X[n].get('better') or {}).get('i')
         else: how = 'WAITS: rereaders differ'
+    # a number that rested on fewer than three readings: a fourth blind reading, a fifth where that differs; three readings within two words carry it
+    d = {w: p for w, p in G.get(n, [])}; before4 = i
+    if 'fourth' in d and n not in FIX:
+        near = [w for w in ('fourth', 'fourth better') if w in d and abs(d[w] - i) <= 2]
+        if near: how = 'fourth agrees' if how != 'unsettled' else 'unsettled' if lone.support(G[n], i) < 3 else 'three readings'
+        elif 'fifth' in d:
+            best = max(sorted({p for _, p in G[n]}), key=lambda p: (lone.support(G[n], p), sum(q == p for _, q in G[n]), p == i))
+            if lone.support(G[n], best) >= 3:
+                how = 'three readings'
+                if abs(best - i) > 2: i, better = best, None; rule = 'R3 left' if t['first'] and abs(i - x['a']['i']) > 2 else 'R7' if t['links'] is not None and i - t['links'] > 2 else 'R1'
+            else: how = 'unsettled'; better = better if better is not None and abs(better - i) > 2 else d['fourth']
+        else: how = 'WAITS FOR A FIFTH'
+        LONE.append((n, how, before4, i))
     rows.append(dict(n=n, before_reread=first_place, chapter=t['chapter'], i=i, rule=rule, how=how, free=free, better=better, readers=[a['i'], b['i']], readers_rule=[a['rule'], b['rule']], objections=[(r.get('objection') or {}).get('i') for r in (a, b)], script=t['rules'], script_rule=t['by'], script_every_stop=t['rules2'], rule_every_stop=t['by2'], closing=t.get('closing'), live=t['live'], first=t['first'], why_third=x['why']))
 bad = [f'needs a third reader: {lack}'] if lack else []; ns = [r['n'] for r in rows]
 if len(set(ns)) != len(ns): bad.append('a number twice')
@@ -51,7 +65,7 @@ print(NAME, 'books', BK, len(rows), 'numbers;', len(bad), 'faults'); [print('  F
 def tell(name, key, rr=None):
     rr = [r for r in rr or rows if r[key] is not None and r['how'] != 'unsettled']; d = [abs(r['i'] - r[key]) for r in rr]
     if d: print(f' {name}: {len(d)}; same word {sum(v == 0 for v in d)}, 1-2 {sum(1 <= v <= 2 for v in d)}, 3-5 {sum(3 <= v <= 5 for v in d)}, 6-11 {sum(6 <= v <= 11 for v in d)}, over 11 {sum(v > 11 for v in d)}, furthest {max(d)}')
-print(' the R7 reread: read', sum(r['n'] in W2['a'] for r in rows), 'moved over two words', [(r['n'], r['before_reread'], r['i']) for r in rows if abs(r['before_reread'] - r['i']) > 2]); print(' settled by', dict(collections.Counter(r['how'] for r in rows)), '| too free', [r['n'] for r in rows if r['free']], '| unsettled', [r['n'] for r in rows if r['how'] == 'unsettled'])
+print(' the R7 reread: read', sum(r['n'] in W2['a'] for r in rows), 'moved over two words', [(r['n'], r['before_reread'], r['i']) for r in rows if abs(r['before_reread'] - r['i']) > 2]); print(' resting on fewer than three readings, read again:', len(LONE), dict(collections.Counter(h for _, h, _, _ in LONE)), 'moved over two words', [(n, a, b) for n, h, a, b in LONE if abs(a - b) > 2]); print(' settled by', dict(collections.Counter(r['how'] for r in rows)), '| too free', [r['n'] for r in rows if r['free']], '| unsettled', [r['n'] for r in rows if r['how'] == 'unsettled'])
 tell('from the live site', 'live'); tell('from the script', 'script'); tell('from the script, every stop', 'script_every_stop'); cs = [r for r in rows if r['first']]; tell('column starts from the live site', 'live', cs)
 for k, s in (('script_rule', 'script'), ('rule_every_stop', 'script_every_stop')): print(f' {s} overturned by over two words:', {q: f"{sum(r[k] == q and abs(r['i'] - r[s]) > 2 for r in rows)} of {sum(r[k] == q for r in rows)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
 print(' rule that fixed the place', dict(collections.Counter(r['rule'] for r in rows)), '| R3 left', [r['n'] for r in rows if r['rule'] == 'R3 left'], '| better than the rule’s', [(r['n'], r['rule']) for r in rows if r['better'] is not None and r['how'] != 'unsettled'])
