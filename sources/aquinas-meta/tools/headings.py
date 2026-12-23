@@ -6,7 +6,7 @@ import build, third_copy
 build.HEADS.clear(); C = third_copy.third(); w = lambda s: ' '.join(re.findall(r'[a-z]+|\d+', s.lower())); big = {}
 for n in C:
     if n in build.where: big[build.where[n]] = big.get(build.where[n], '') + ' ' + w(C[n][1])
-SENTENCES = ('In regard', 'Or again it may mean', 'Here he', 'He argues', 'Now ', 'The first ', '(1) ')
+SENTENCES = ('In regard', 'In the first part', 'He accordingly', '(2) ', 'Or again it may mean', 'Here he', 'He argues', 'Now ', 'The first ', '(1) ')
 out = []
 for page in ('en', 'la-en'):
     for n, xs in build.parse(page).items():
