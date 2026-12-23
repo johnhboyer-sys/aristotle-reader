@@ -1,0 +1,27 @@
+/* node check.cjs PAGE_DIR [SHOTS] : the page at 390 and 1440, light and dark. Exits 1 on any fault. */
+const {chromium}=require('playwright'),fs=require('fs'),dir=process.argv[2],shots=process.argv[3],list=JSON.parse(fs.readFileSync(__dirname+'/list.json'));
+(async()=>{const b=await chromium.launch();let ok=0,bad=0;const t=(c,m)=>{c?ok++:(bad++,console.log('FAIL',m))};
+for(const w of [390,1440])for(const scheme of ['light','dark']){const at=`${w} ${scheme}: `,cx=await b.newContext({viewport:{width:w,height:844},colorScheme:scheme,deviceScaleFactor:shots?2:1}),p=await cx.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.addInitScript(()=>{const D={},L={},snap=k=>({exists:!!D[k],data:()=>D[k],metadata:{hasPendingWrites:false,fromCache:false}}),doc=k=>({set:async v=>{if(window.__down)throw Error('down');D[k]=v;(L[k]||[]).forEach(f=>f(snap(k)))},get:async()=>snap(k),onSnapshot:f=>{(L[k]=L[k]||[]).push(f);f(snap(k))}});window.__D=D;window.claude={use:async()=>({doc})}});
+ await p.goto('file://'+dir+'/index.html');await p.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));await p.evaluate(()=>document.querySelectorAll('img').forEach(i=>i.loading='eager'));await p.waitForTimeout(2500);
+ const r=await p.evaluate(()=>{const v=e=>e.getClientRects().length,A=[...document.querySelectorAll('.c')];return{side:document.documentElement.scrollWidth-innerWidth,img:[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src),n:document.images.length,
+  small:[...document.querySelectorAll('button,summary,a')].filter(e=>v(e)&&e.getBoundingClientRect().height<43.5).map(e=>e.textContent),over:[...document.querySelectorAll('main *:not(.pic *)')].filter(e=>v(e)&&(e.getBoundingClientRect().right>innerWidth+.5||e.getBoundingClientRect().left<-.5)).map(e=>e.tagName+e.className),
+  ids:A.map(c=>c.id),mis:[...document.querySelectorAll('.pic')].filter(p=>{const b=p.getBoundingClientRect(),i=p.querySelector('img'),r=i.getBoundingClientRect(),s=getComputedStyle(p);const c=r.left+parseFloat(s.getPropertyValue('--c'))*s.getPropertyValue('--k')-b.left;return c<-1||c>b.width+1||innerWidth<600&&r.left<b.left-1&&r.right>b.right+1&&Math.abs(c-b.width/2)>1||r.width>b.width&&(r.left>b.left+.5||r.right<b.right-.5)}).map(p=>p.closest('.c').id),
+  pair:[...document.querySelectorAll('.pic:not(.flat)')].filter(p=>{const[a,b]=[...p.children].map(x=>x.getBoundingClientRect());return a.left!==b.left||a.width!==b.width||a.top!==b.top}).length,ov:document.querySelectorAll('.pic:not(.flat)').length}});
+ t(r.side<=0,at+'scrolls sideways '+r.side);t(r.n>100&&!r.img.length,at+'pictures missing '+r.img.slice(0,3));t(!r.small.length,at+'small taps '+r.small.slice(0,3));t(!r.over.length,at+'runs off the side '+r.over.slice(0,3));
+ t(r.ids.length===list.length&&list.every(x=>r.ids.includes(x.id)),at+`cards ${r.ids.length}, list ${list.length}`);t(!r.mis.length,at+'place not in view '+r.mis);t(r.ov>90&&!r.pair,at+'overlay and print differ in place '+r.pair);
+ const vis=()=>p.evaluate(()=>{const g=s=>[...document.querySelectorAll('.pic:not(.flat) '+s)].filter(e=>getComputedStyle(e).visibility==='visible').length;return[g('.o'),g('.p')]});
+ let v=await vis();t(v[0]===r.ov&&v[1]===0,at+'opens on '+v);await p.click('#sc');v=await vis();t(v[1]===r.ov&&v[0]===0,at+'print view '+v);await p.locator('.pic:not(.flat)').first().click();v=await vis();t(v[0]===1,at+'tap a picture '+v);await p.click('#ov');
+ const D=k=>p.evaluate(k=>__D['answers/'+k],k),n=()=>p.locator('#n').textContent(),rest=()=>p.locator('#rest').textContent(),N=r.ids.length,[a,c,d,f]=['a419','c408','g405',list.find(x=>x.kind==='punct').id];
+ t(await rest()===`Accept all ${N}`&&await n()===`0 of ${N}`,at+'start '+await rest());
+ await p.click(`#${a} [data-v=accept]`);await p.waitForTimeout(50);t((await D(a))?.choice==='accept'&&(await D(a)).text===list.find(x=>x.id===a).proposed&&await n()===`1 of ${N}`,at+'accept');
+ await p.click(`#${c} [data-v=reject]`);await p.waitForTimeout(50);t((await D(c))?.choice==='reject',at+'reject');
+ await p.click(`#${d} [data-v=own]`);t(!await D(d),at+'typing saved too soon');await p.fill(`#${d} textarea`,'zoē');await p.click(`#${d} [data-v=save]`);await p.waitForTimeout(50);t((await D(d))?.text==='zoē'&&await p.getAttribute(`#${d} .b [data-v=own]`,'aria-pressed')==='true',at+'own words');
+ await p.evaluate(()=>window.__down=1);await p.click(`#${f} [data-v=accept]`);await p.waitForTimeout(50);t(/Not saved/.test(await p.locator(`#${f} .say`).textContent())&&await p.getAttribute(`#${f} [data-v=accept]`,'aria-pressed')==='false'&&await n()===`3 of ${N}`,at+'says saved when the store failed');
+ await p.click('#rest');await p.waitForTimeout(50);t(/Not saved/.test(await p.locator('#restsay').textContent())&&await n()===`3 of ${N}`,at+'rest, store down');await p.evaluate(()=>window.__down=0);
+ await p.click('#rest');await p.waitForTimeout(50);const R=await D('rest');t(R?.ids.length===N-3&&![a,c,d].some(i=>R.ids.includes(i))&&await n()===`${N} of ${N}`&&await p.isDisabled('#rest'),at+'accept the rest '+await n());
+ await p.click(`#${f} [data-v=reject]`);await p.waitForTimeout(50);t((await D(f))?.choice==='reject'&&await p.locator(`#${f}[data-rest]`).count()===0,at+'change one after');
+ t(!errs.length,at+errs);
+ if(shots){await p.reload();await p.waitForTimeout(700);await p.screenshot({path:`${shots}/${w}-${scheme}.png`,fullPage:true})}
+ await cx.close()}
+await b.close();console.log(`${ok} passed, ${bad} failed`);process.exit(bad||!ok?1:0)})();
