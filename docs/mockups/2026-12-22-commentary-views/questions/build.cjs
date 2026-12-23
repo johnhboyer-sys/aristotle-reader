@@ -1,0 +1,72 @@
+/* One page per question. node questions/build.cjs OUT [1 2 4 5]
+   Takes the pictures from ../app.html, served at BASE, and writes OUT/q1 … OUT/q5, each a page and its pictures. */
+const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process'), { chromium } = require('playwright');
+const [OUT, ...only] = process.argv.slice(2), BASE = process.env.BASE || 'http://localhost:8811/2026-12-22-commentary-views/app.html';
+const P = [390, 844], D = [1440, 900];
+/* small changes to the mock-up that only a picture needs */
+const noBarLink = `document.querySelector('#allc')?.remove()`;
+const chapLink = noBarLink + `;document.querySelector('#ch-1\\\\.1 .h').insertAdjacentHTML('beforeend','<a class="cm" href="#chapter/1.1">Commentary</a>')`;
+const tapA1 = `document.querySelector('button.mk').click();document.activeElement.blur()`;
+const all = `document.querySelectorAll('[data-who=sophonias]').forEach(b=>{const a=b.cloneNode();a.removeAttribute('data-who');a.className='';a.setAttribute('aria-pressed','false');a.textContent='All';b.after(a)});document.querySelectorAll('.foot button').forEach(b=>b.style.fontSize='13px')`;
+const open = `document.querySelector('[data-ro]:nth-of-type(1)');[...document.querySelectorAll('[data-ro]')].find(b=>b.textContent.startsWith('Philoponus')).click();document.activeElement.blur()`;
+/* the desktop page at the width of a phone, so its headings can be read at their own size */
+const narrow = `document.querySelector('[data-lang=orig]').click();document.activeElement.blur();const c=document.createElement('style');c.textContent='.side,.hd{display:none!important}.main{flex:none!important;width:390px!important;padding:0 14px 0 52px!important}.ar{margin:0 -14px 0 -52px!important;padding:0 14px 0 52px!important}';document.head.append(c)`;
+const shot = (hash, q = '', js = '', o = {}) => ({ hash, q, js, ...o });
+const reader = (q, js) => shot('reader/1.1', q, js), rail = near => ({ near, hash: 'lecture/2.16', q: 'depth=face&near=' + near, js: near === 'group' ? '' : whole, p: { vp: [1440, 1400], clip: [0, 60, 303, 1330] }, d: { vp: [1440, 1400] } });
+/* the rail's list begins with a whole row */
+const whole = `{const s=document.querySelector('.side'),t=s.querySelector('.top').getBoundingClientRect().bottom,x=[...s.querySelectorAll('#cur')][0],rows=[...x.parentElement.children].filter(e=>e.getBoundingClientRect().height>20&&e.getBoundingClientRect().top>=t-1);if(rows[0]&&rows[0]!==x)s.scrollTop+=rows[0].getBoundingClientRect().top-t-2}`;
+const heads = d => ({ hash: 'lecture/2.16', q: 'near=names&depth=' + d, js: '', p: { vp: [1024, 1500], js: narrow, part: '.ar' }, d: { vp: [1440, 1250], clip: [304, 190, 1136, 1060] } });
+const Q = [
+  { n: 1, t: 'Way in from the reader', q: 'How should a reader get from Aristotle’s text to the commentary?',
+    rec: 'I recommend A. It is one link a chapter. A comment begins on 35 of the first 54 lines, so red numbers crowd the margin.',
+    o: [['Link', '“Commentary” by the chapter number', [['', reader('way=head')], ['After a tap on “Commentary”', shot('chapter/1.1')]]],
+        ['Margin', 'Red numbers where a comment begins', [['', reader('way=mark', noBarLink)], ['After a tap on a1', reader('way=mark', noBarLink + ';' + tapA1)]]],
+        ['Both', 'The word and the red numbers', [['', reader('way=mark', chapLink)], ['After a tap on “Commentary”', shot('chapter/1.1')], ['After a tap on a1', reader('way=mark', chapLink + ';' + tapA1)]]]] },
+  { n: 2, t: 'Heading levels in the text', q: 'How should the headings in the main text show their level on a laptop?',
+    rec: 'I recommend B. Each kind of mark has its own typeface, so the level shows at a glance.',
+    o: [['Size', 'One typeface, smaller at each level', [['', heads('size')]]],
+        ['Typeface', 'Bold, then italic, then sans', [['', heads('face')]]],
+        ['Typeface and path', 'The same, with the full path first', [['', heads('full')]]]] },
+  { n: 4, t: 'Neighbouring lectures in the rail', q: 'How much of the lectures before and after should the rail show?',
+    rec: 'I recommend C. It shows where hearing stands among the five senses.',
+    o: [['Titles', 'The titles of the other lectures', [['', rail('names')]]],
+        ['One each way', 'One before and one after, with parts', [['', rail('step')]]],
+        ['Whole group', 'Its whole group: the five senses', [['', rail('group')]]]] },
+  { n: 5, t: 'Comparing commentators', q: 'How should a reader compare the commentators on a passage?',
+    rec: 'I recommend A. You read one commentator in full, and Aristotle stays in place when you change to another.',
+    o: [['One at a time', 'A tap on a name changes the commentator', [['', shot('one/philoponus/402a4')], ['After a tap on Simplicius', shot('one/simplicius/402a4')]]],
+        ['All under the text', 'Each one’s opening words under the passage', [['', shot('under/402a4')], ['After a tap on Philoponus', shot('under/402a4', '', open)]]],
+        ['Both', 'One at a time, with “All” after the names', [['', shot('one/philoponus/402a4', '', all)], ['After a tap on All', shot('under/402a4')]]]] },
+].filter(q => !only.length || only.includes(String(q.n)));
+const L = 'ABC', esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+(async () => {
+  const b = await chromium.launch(), jobs = [], bad = [];
+  for (const q of Q) { const dir = path.join(OUT, 'q' + q.n); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
+    q.o.forEach(([, , figs], i) => figs.forEach(([, s], k) => ['p', 'd'].forEach(dev => ['light', 'dark'].forEach(th => jobs.push({ s, dev, th, f: path.join(dir, `${L[i].toLowerCase()}${k + 1}-${dev}-${th}`) }))))); }
+  const size = {};
+  const run = async j => { const own = j.s[j.dev] || {}, [w, h] = own.vp || (j.dev === 'p' ? P : D), ph = w < 500;
+    const c = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: j.dev === 'p' ? 3 : 2, isMobile: ph, hasTouch: ph }), p = await c.newPage();
+    p.on('pageerror', e => bad.push(j.f + ' ' + e.message));
+    await p.goto(BASE + '?theme=' + j.th + (j.s.q ? '&' + j.s.q : '') + '#' + j.s.hash); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(900);
+    const js = own.js || j.s.js; if (js) { await p.evaluate(js); await p.waitForTimeout(500); }
+    if (await p.evaluate(() => document.body.dataset.ok) !== j.s.hash) bad.push(j.f + ' is not the page asked for');
+    let clip = own.clip && { x: own.clip[0], y: own.clip[1], width: own.clip[2], height: own.clip[3] };
+    if (own.part) { await p.evaluate(() => scrollTo(0, 0)); const r = await p.locator(own.part).first().boundingBox(); clip = { x: r.x, y: r.y, width: 390, height: 1240 }; }
+    await p.screenshot({ path: j.f + '.png', ...(clip ? { clip } : {}) }); size[j.f] = clip ? [clip.width, clip.height] : [w, h]; await c.close(); };
+  const q = [...jobs]; await Promise.all(Array.from({ length: 6 }, async () => { while (q.length) await run(q.shift()); })); await b.close();
+  execFileSync('python3', ['-I', '-c', `import sys
+from PIL import Image
+for f in sys.stdin.read().split():
+    Image.open(f+'.png').convert('RGB').save(f+'.webp',quality=82,method=4)`], { input: jobs.map(j => j.f).join('\n') });
+  jobs.forEach(j => fs.unlinkSync(j.f + '.png'));
+  const tpl = fs.readFileSync(path.join(__dirname, 'page.html'), 'utf8');
+  for (const q of Q) { const dir = path.join(OUT, 'q' + q.n), at = (i, k, d) => size[path.join(dir, `${L[i].toLowerCase()}${k + 1}-${d}-light`)];
+    const figs = q.o.map(([name, what, fs1], i) => `<section class="opt" data-k="${L[i]}"${i ? ' hidden' : ''} aria-labelledby="h${L[i]}">
+<h2 id="h${L[i]}"><b>${L[i]}</b> ${esc(name)}</h2><p>${esc(what)}</p>
+${fs1.map(([cap], k) => { const p = at(i, k, 'p'), d = at(i, k, 'd'); return `<figure>${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}<img data-f="${L[i].toLowerCase()}${k + 1}" alt="${esc(name + ': ' + (cap || what)).replace(/"/g, '&quot;')}" style="--p:${p.join('/')};--d:${d.join('/')};--w:${p[0]}px"></figure>`; }).join('\n')}
+</section>`).join('\n');
+    const T = `${q.n}. ${q.t}`;
+    fs.writeFileSync(path.join(dir, 'index.html'), tpl.replaceAll('{{T}}', esc(T)).replaceAll('{{Q}}', esc(q.q)).replace('{{REC}}', esc(q.rec)).replace('{{FIGS}}', figs)
+      .replace('{{TABS}}', q.o.map(([name], i) => `<button data-t="${L[i]}" aria-pressed="${!i}" aria-label="${L[i]}, ${esc(name)}">${L[i]}</button>`).join('')).replace('{{NAMES}}', JSON.stringify(Object.fromEntries(q.o.map((o, i) => [L[i], o[0]]))))); }
+  bad.forEach(x => console.log('FAIL', x)); console.log(jobs.length, 'pictures,', bad.length, 'faults'); process.exit(bad.length ? 1 : 0);
+})();

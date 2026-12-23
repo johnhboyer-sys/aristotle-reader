@@ -34,3 +34,16 @@ Opens on the picks: the chapter link, one at a time, headings by face, all five 
 ## Checks
 
 `node tools/check.cjs` runs them all, at 390 and 1440 px, light and dark: text or controls on top of each other, sideways scrolling, 44 px tap areas, contrast, every link followed, options switching in place, no two levels of heading alike and none indented, every part of the division to its lecture and back, and every note word for word in D's data. `node tools/check.cjs --prove` breaks a copy once per check and wants each to fail.
+
+## One page per question
+
+John, 2026-12-23: "For each, I need a single artifact." Each open question has its own private page, with A, B and C switching in place and a button that saves the choice. The numbers are those of the list John was given.
+
+| | Question | Page |
+|---|---|---|
+| 1 | Way in from the reader | https://claude.ai/artifact/F81PjNbr9bgWN7guCAQMH3 |
+| 2 | Heading levels in the text | https://claude.ai/artifact/HV41qTeHThq13XXp9NkiQV |
+| 4 | Neighbouring lectures in the rail | https://claude.ai/artifact/QdzA8D5EK5nFU3Txkic8cT |
+| 5 | Comparing commentators | https://claude.ai/artifact/MbuG8U8Y2eVwDiXPr59cAY |
+
+`questions/build.cjs OUT` takes the pictures from `app.html` (serve `docs/mockups` on port 8811 first) and writes the pages; `questions/check.cjs OUT` checks them. A saved choice is the document `answers/choice` in the page's own database. "Both" in 1 and 5 is drawn for the picture only; `app.html` does not have it.
