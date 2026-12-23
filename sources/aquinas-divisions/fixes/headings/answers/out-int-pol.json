@@ -1,0 +1,738 @@
+[
+ {
+  "work": "Int",
+  "id": "2.1.2.1",
+  "mode": "answer",
+  "mode_la": "primo, praemittit differentiam; secundo, manifestat eam",
+  "ask": "Whether every significant vocal sound signifies truth or falsity",
+  "tell": "Some vocal sounds signify truth or falsity, others neither",
+  "la": "necesse est quod etiam vocum significativarum similiter quaedam significent sine vero et falso, quaedam autem cum vero et falso",
+  "why": "The Latin lays down a difference between vocal sounds, which the heading only names."
+ },
+ {
+  "work": "Int",
+  "id": "2.1.2.2",
+  "mode": "answer",
+  "mode_la": "dicit primo quod veritas et falsitas est circa compositionem et divisionem",
+  "ask": "Whether truth and falsity require composition or division",
+  "tell": "Truth and falsity, known or spoken, require composition or division",
+  "la": "Unde patet quod veritas et falsitas sicut in cognoscente et dicente non est nisi circa compositionem et divisionem. Et hoc modo philosophus loquitur hic",
+  "why": "The part argues a position, and its later paragraphs limit it to truth as it is in one who knows or speaks."
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.2.3.1",
+  "mode": "answer",
+  "mode_la": "primo, proponit quod intendit; secundo, manifestat propositum",
+  "ask": "Whether verbs said by themselves are nouns",
+  "tell": "Verbs said by themselves are nouns in the common sense",
+  "la": "ipsa verba in quantum nominant, id est significant agere vel pati, sub nominibus comprehenduntur communiter acceptis"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "orationem enunciativam definit ex significatione veri et falsi",
+  "ask": "What an enunciation is",
+  "tell": "An enunciation is speech that is true or false",
+  "la": "enunciatio est oratio, in qua verum vel falsum est",
+  "why": "The question is worded to fit the definition the heading gives."
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1",
+  "mode": "answer",
+  "mode_la": "primo, manifestat primam, scilicet quod enunciatio vel est una simpliciter vel coniunctione una",
+  "ask": "How the enunciation is divided by its unity",
+  "tell": "An enunciation is one _simpliciter_ or one by conjunction",
+  "la": "enunciatio dicitur vel una absolute, scilicet quae unum de uno significat, vel una secundum quid, scilicet quae est coniunctione una",
+  "why": "The question is worded to fit the division the heading gives."
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.2",
+  "mode": "answer",
+  "mode_la": "secundo, manifestat secundam, scilicet quod enunciatio simpliciter una vel est affirmativa vel negativa",
+  "ask": "Whether every simple enunciation is affirmative or negative",
+  "tell": "Every simple enunciation is affirmative or negative",
+  "la": "simplex enunciatio est vox significativa de eo quod est aliquid: quod pertinet ad affirmationem; vel non est aliquid: quod pertinet ad negationem",
+  "why": "The question is worded to fit the answer the heading gives."
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "primo, praemittit quaedam, quae sunt necessaria ad propositum manifestandum",
+  "ask": "What the first division presupposes",
+  "tell": "Neither the verb nor a definition breaks an enunciation's unity",
+  "la": "absoluta unitas enunciationis non impeditur, neque per compositionem quam importat verbum, neque per multitudinem nominum ex quibus constat definitio"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "primo, proponit quod intendit; secundo, manifestat propositum per exempla",
+  "ask": "Whether indefinite enunciations are contraries",
+  "tell": "Indefinite enunciations are not contraries, but may signify contraries",
+  "la": "huiusmodi enunciationes indefinitae non sunt contrariae secundum modum quo proferuntur. Contingit tamen quandoque ratione significati eas habere contrarietatem"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.1.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.2.3.1",
+  "mode": "answer",
+  "mode_la": "primo proponit quod intendit; secundo, probat propositum",
+  "ask": "Whether opposed indefinites can both be true",
+  "tell": "Opposed indefinites can both be true",
+  "la": "non semper oportet quod unum sit verum, et aliud sit falsum, sed possunt simul esse vera"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.1",
+  "mode": "answer",
+  "mode_la": "Dicit ergo primo, manifestum esse quod unius affirmationis est una negatio sola",
+  "ask": "Whether an affirmation has only one negation",
+  "tell": "An affirmation has only one negation",
+  "la": "sola una est negatio universalis affirmationis: et idem apparet in aliis"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2",
+  "mode": "answer",
+  "mode_la": "manifestat propositum: et primo, per rationem; secundo, per exempla",
+  "ask": "Why an affirmation has only one negation",
+  "tell": "A negation denies exactly what the affirmation affirmed",
+  "la": "ita scilicet ut negatio neget id quod affirmatio posuit, et nihil aliud; ergo uni affirmationi opponitur una sola negatio"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "ostendit quod sola unitas nominis non sufficit ad unitatem enunciationis",
+  "ask": "Whether one name alone makes one enunciation",
+  "tell": "One name for unconnected things does not make one enunciation",
+  "la": "si unum nomen imponatur duabus rebus, ex quibus non fit unum, non est affirmatio una"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.1",
+  "mode": "answer",
+  "mode_la": "primo, proponit dissimilitudinem; secundo, probat eam",
+  "ask": "How truth differs in singular future contingents",
+  "tell": "Of singular future contingents, neither opposite need be determinately true",
+  "la": "in singularibus quae sunt de futuro hoc non est necesse, quod una determinate sit vera et altera falsa. Et hoc quidem dicitur quantum ad materiam contingentem"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.1.2.1",
+  "mode": "answer",
+  "mode_la": "ostendit quod veritas non omnino deest in singularibus futuris utrique oppositorum",
+  "ask": "Whether both opposites can lack truth in singular futures",
+  "tell": "In singular futures, opposites cannot both lack truth",
+  "la": "praedicta positio est impossibilis, scilicet quod veritas desit utrique oppositorum",
+  "why": "The Latin asks this only of singular futures."
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2",
+  "mode": "answer",
+  "mode_la": "nunc autem ostendit inconvenientia ad quae adduxerat esse impossibilia",
+  "ask": "Whether future contingents are necessary or determinately true",
+  "tell": "Future contingents are neither necessary nor determinately true",
+  "la": "in his quae sunt necesse est determinate alterum esse verum et alterum falsum: quod non contingit in futuris quae possunt esse et non esse",
+  "why": "The opening denies only that all things are of necessity; the section ends by denying determinate truth to one of the opposites about future contingents."
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "quasi concludens subdit quod quia affirmatio significat aliquid de aliquo",
+  "ask": "What the subject of an affirmation can be",
+  "tell": "The subject is either a noun or an infinite noun",
+  "la": "sic oportet quod subiectum talis affirmationis sit vel nomen, vel nomen infinitum",
+  "why": "The question is worded to fit the answer the heading gives."
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.1.1.1.2",
+  "mode": "answer",
+  "mode_la": "videlicet quod nomen infinitum quodam modo significat unum",
+  "ask": "How an infinite noun signifies one thing",
+  "tell": "An infinite noun signifies one thing in reason, not _simpliciter_",
+  "la": "etiam negatio est unum secundum quid, scilicet secundum rationem"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Sed quando est tertium adiacens praedicatur, oportet esse duas oppositiones eodem subiecto existente",
+  "ask": "How one subject allows two oppositions",
+  "tell": "A finite or infinite predicate gives one subject two oppositions",
+  "la": "oportet esse duas oppositiones eodem subiecto existente secundum differentiam nominis praedicati, quod potest esse finitum vel infinitum"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.1.2",
+  "mode": "answer",
+  "mode_la": "exponit quod dixerat, est tertium adiacens",
+  "ask": "Why \"is\" is called third adjacent",
+  "tell": "\"Is\" is the third word, joined to the predicate",
+  "la": "hoc verbum est, adiacet, scilicet praedicato, tamquam tertium nomen vel verbum in affirmatione"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.3",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.1.1.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Concludit ergo primo ex praemissis, quod civitas est eorum quae sunt secundum naturam",
+  "ask": "How man's civil nature follows from the city's",
+  "tell": "Man is naturally civil, since the city is natural",
+  "la": "cum civitas non sit nisi congregatio hominum, sequitur, quod homo sit animal naturaliter civile"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.1.1.1",
+  "mode": "answer",
+  "mode_la": "Necesse est ut primum dicamus de oeconomia quae est dispensativa vel gubernativa domus",
+  "ask": "Why the household is to be treated first",
+  "tell": "The city is made up of households as its parts",
+  "la": "omnis civitas componitur ex domibus sicut ex partibus",
+  "why": "The Latin gives the household the first place in the treatment, and not in nature."
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.2.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ostendit quales sunt secundum animam qui naturaliter principantur vel subiiciuntur",
+  "ask": "How reason marks natural rulers and subjects",
+  "tell": "Those eminent in reason naturally rule those deficient in reason",
+  "la": "propter eminentiam rationis in quibusdam, et defectum in aliis, isti sunt naturaliter domini aliorum"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2",
+  "mode": "problem",
+  "mode_la": "movet dubitationem de ista servitute legali",
+  "ask": "Whether slavery by law is just"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.1",
+  "mode": "answer",
+  "mode_la": "Primo ponit solutionem. Secundo manifestat eam",
+  "ask": "How slavery from war is just",
+  "tell": "Slavery from war is just by human law, not _simpliciter_",
+  "la": "hoc iustum dicitur esse secundum quid, ut possibile fuit legem poni; non tamen est iustum simpliciter"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2",
+  "mode": "answer",
+  "mode_la": "manifestat solutionem praemissam. Et primo per rationes",
+  "ask": "Why slavery from war is not _simpliciter_ just",
+  "tell": "Wars can be unjust, and captives undeserving of slavery",
+  "la": "non est simpliciter iusta. Secundam rationem ponit ibi, et indignum servire et cetera: quae talis est. Contingit per bellum aliquem superari cui indignum est servire"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit, dicens, quod est quaedam scientia despotica, id est dominativa, et quaedam servilis",
+  "ask": "Whether master and slave each have a science",
+  "tell": "There is a master's science and a slave's science",
+  "la": "est quaedam scientia despotica, id est dominativa, et quaedam servilis",
+  "why": "The Latin says that there are these two sciences, which the heading only names."
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.2.2.2.2",
+  "mode": "answer",
+  "mode_la": "manifestat de utraque. Et primo de servili. Secundo de despotica",
+  "ask": "What the master's and the slave's sciences teach",
+  "tell": "The slave's science teaches service; the master's, using slaves",
+  "la": "despotica scientia dicitur per quam aliquis scit bene uti servis, non autem illa per quam aliquis acquirit servos",
+  "why": "\"Each science\" does not name the two sciences."
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2",
+  "mode": "problem",
+  "mode_la": "movet quasdam dubitationes. Primo movet eas. Secundo incipit eas solvere",
+  "ask": "How money-making is related to household management"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.1",
+  "mode": "problem",
+  "mode_la": "In prima movet dubitationem. In secunda prosequitur eam",
+  "ask": "Whether money-making is a part or a different kind",
+  "why": "The Latin asks between two members, a part or another species of art."
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2",
+  "mode": "answer",
+  "mode_la": "Secundo determinat propositam quaestionem",
+  "ask": "Whether money-making is part of, or serves, household management",
+  "tell": "Money-making is not household management, but serves it",
+  "la": "veritas est quod non est eadem pecuniativa oeconomicae, ut supra dictum est, sed tamen ei subservit",
+  "why": "The part ends by settling the question, and the heading names only where the solution comes from."
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.1.3.2.3",
+  "mode": "answer",
+  "mode_la": "concludit determinationem veritatis",
+  "ask": "How riches differ from money",
+  "tell": "True riches lie in life's necessities more than in money",
+  "la": "ditiores sunt qui abundant in rebus necessariis ad vitam vere loquendo, quam illi qui abundant in denariis"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.1",
+  "mode": "answer",
+  "mode_la": "hoc probat tali ratione",
+  "ask": "Why money-changing seeks riches without limit",
+  "tell": "Money-changing seeks money as an end, hence without limit",
+  "la": "pecuniae se habent ad pecuniativam campsoriam, sicut finis: haec enim intendit acquirere pecunias",
+  "why": "The Latin says this only of money-changing; the money-making that serves the household has a limit."
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.2",
+  "mode": "problem",
+  "mode_la": "solvit dubitationem quamdam ex praemissis",
+  "ask": "Whether household riches have a limit"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.2.1",
+  "mode": "problem",
+  "mode_la": "Primo movet eam. Secundo solvit",
+  "ask": "Why householders increase money without limit",
+  "why": "The part raises the doubt, and the solution beside it gives the cause of what householders do."
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.1.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.1.2.3",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Secundo subiungit exempla",
+  "ask": "Why examples of gain are worth collecting",
+  "tell": "Examples of gain are useful to those who seek money",
+  "la": "haec enim erunt utilia his qui intendunt acquirere pecunias"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit exemplum. Secundo ostendit ad quid est utile",
+  "ask": "How Thales grew rich from olives",
+  "tell": "Thales secured the olives early and set the price",
+  "la": "multis simul et subito quaerentibus emere olivas, taxavit pretium, sicut voluit"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "primo narrat factum; secundo ostendit quod redit in idem cum primo",
+  "ask": "How a Sicilian grew rich from iron",
+  "tell": "A Sicilian bought all the iron, becoming the only seller",
+  "la": "emit simul omne ferrum de mineris in quibus fodiebatur. Unde cum venissent mercatores, ipse solus vendebat"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.2.1",
+  "mode": "problem",
+  "mode_la": "Primo movet quaestionem circa dominum et servum. Secundo circa alios principatus",
+  "ask": "Whether those ruled have moral virtues"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.2.3.1",
+  "mode": "problem",
+  "mode_la": "hic movet quamdam aliam dubitationem, quae ex praemissa solutione oritur",
+  "ask": "Whether artisans also need virtue"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.2.1",
+  "mode": "answer",
+  "mode_la": "Primo exponit excusationem. Secundo assignat rationem dictorum",
+  "ask": "Where the family virtues are to be treated",
+  "tell": "The family virtues are to be treated with the polities",
+  "la": "in his quae dicenda sunt de politiis, id est de civitatibus, necessarium est tractare de virtute mulieris et viri, et patris et filiorum",
+  "why": "The Latin says where these virtues must be treated and gives reasons for it."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1",
+  "mode": "problem",
+  "mode_la": "Primo movet quamdam quaestionem trimembrem",
+  "ask": "How much citizens should have in common"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1.2",
+  "mode": "answer",
+  "mode_la": "excludit unum trium membrorum. Impossibile est enim dicere quod cives in nullo communicent",
+  "ask": "Why citizens must share in something",
+  "tell": "A city is itself a sharing, at least of place",
+  "la": "civitas est quaedam communicatio. Unde contra rationem civitatis esset quod cives in nullo communicarent"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1.3",
+  "mode": "problem",
+  "mode_la": "relinquit duo alia membra sub dubitatione",
+  "ask": "Whether everything shareable should be common, as Socrates held",
+  "why": "The Latin asks only about what can be shared, since some things, such as the members of the body, cannot be."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2.1.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2.1.2.1",
+  "mode": "problem",
+  "mode_la": "considerare de possessione, utrum oporteat ordinare quod illi qui debent conversari secundum optimam conversationem civilem",
+  "ask": "Whether possessions should be common"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo narrat eas. Secundo disputat contra eas",
+  "ask": "What Socrates's other laws are",
+  "no_tell": "Many separate laws are listed, too many for ten words."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.2.2.2.2.2.1.1",
+  "mode": "answer",
+  "mode_la": "Primo proponit quod intendit. Secundo manifestat propositum",
+  "ask": "Whether Socrates's statutes contain anything of monarchy",
+  "tell": "Socrates's statutes have nothing of monarchy and lean toward oligarchy",
+  "la": "nihil est ibi monarchicum, id est pertinens ad principatum unius: sed omnia sunt oligarchica et democratica",
+  "why": "The heading gives the answer, and the question is worded to fit it."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo narrat eius ordinationem",
+  "ask": "What Phaleas's polity was",
+  "tell": "Phaleas would have all citizens' possessions equal",
+  "la": "Voluit enim quod omnes possessiones civium essent aequales"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.3.1.1.2.1",
+  "mode": "answer",
+  "mode_la": "Primo ponit rationem; et dicit, quod etiam si aliquis omnibus civibus ordinet moderatam possessionem",
+  "ask": "Why desires need regulation more than possessions",
+  "tell": "Moderate possessions alone do not give citizens a good life",
+  "la": "adhuc istud non sufficit ad bonam vitam civium: magis enim oportet regulare interiores concupiscentias animae"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.3.2",
+  "mode": "answer",
+  "mode_la": "enarrat ordinem politiae ipsius",
+  "ask": "What Hippodamus's polity was",
+  "no_tell": "It has divisions, judgments, and four further laws, too many for ten words."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.1.2",
+  "mode": "answer",
+  "mode_la": "agit de politia Lacedaemoniorum. Et primo quantum ad ea quae habentur a civibus",
+  "ask": "Whether Lacedaemonian citizens' holdings and ordering are good",
+  "tell": "Lacedaemonian citizens' holdings and ordering both have faults",
+  "la": "Ultimo autem epilogando concludit quod ea quae dicta sunt, videntur improbabilia in politia Lacedaemoniorum",
+  "why": "The opening names only the two topics; the section finds fault under both and ends by saying so."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.1.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.2.1",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.1.2.4.2.2.1",
+  "mode": "answer",
+  "mode_la": "Et primo excludit unam rationem unitatis",
+  "ask": "Whether the same walls make one city",
+  "tell": "The same walls do not make one city",
+  "la": "non potest dici, quod homines inhabitantes civitatem conservent identitatem civitatis propter muros eosdem"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.1.1",
+  "mode": "answer",
+  "mode_la": "Primo dicit de quo est intentio",
+  "ask": "What must be outlined before comparing the two virtues",
+  "tell": "The citizen's virtue must be outlined first",
+  "la": "Ad hoc autem, quod ista quaestio debitam inquisitionem accipiat, oportet primo ostendere, quae sit virtus civis, quodam typo",
+  "why": "The heading gives the answer, and the question is worded to fit it."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.2.3.1",
+  "mode": "problem",
+  "mode_la": "movet dubitationem circa praemissa. Et circa hoc duo facit. Primo obiicit contra praemissa",
+  "ask": "Whether the good citizen excels the good man",
+  "why": "The Latin raises this as a doubt, which the part beside it solves."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.2.3.2.1.1",
+  "mode": "problem",
+  "mode_la": "quomodo utrumque sit verum, oportet considerare ex sequentibus",
+  "ask": "How two claims about training can both be true"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.2.1",
+  "mode": "problem",
+  "mode_la": "Primo movet dubitationem. Secundo solvit eam",
+  "ask": "Whether only sharers in rule are citizens"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.2.3",
+  "mode": "answer",
+  "mode_la": "Primo ostendit, quomodo aliquis diversimode in diversis politiis est civis",
+  "ask": "How citizens differ from polity to polity",
+  "tell": "Citizens differ by polity; the full citizen shares in rule",
+  "la": "maxime ille dicitur civis in qualibet politia, qui participat honoribus civitatis"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.1.1.1",
+  "mode": "answer",
+  "mode_la": "oportet primo duo praemittere; quorum primum est propter quid civitas sit instituta",
+  "ask": "What distinguishes just from unjust polities",
+  "tell": "The city's end and the kinds of rule distinguish polities",
+  "la": "Ex his enim duobus poterit accipi differentia iustae et iniustae politiae",
+  "why": "The Latin names the two things, which the heading only counts."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.1.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2",
+  "mode": "none",
+  "open": "The part begins by dividing polities by whether one, few, or many rule, but ends by saying that oligarchy and democracy differ per se by wealth and poverty, and by number only per accidens."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2.2",
+  "mode": "none"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2.3.2.1",
+  "mode": "problem",
+  "mode_la": "movet dubitationem. Et primo ponit dubitationem, secundo excludit quamdam responsionem",
+  "ask": "Whether democracy and oligarchy have been rightly defined",
+  "why": "The Latin doubts whether the two definitions are good."
+ }
+]
