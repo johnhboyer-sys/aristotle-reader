@@ -1,0 +1,479 @@
+[
+ {
+  "n": "1031a15",
+  "i": 3,
+  "w": "whether each thing and",
+  "rule": "R1",
+  "why": "Πότερον = whether; the words before are σκεπτέον of the next line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031a20",
+  "i": 61,
+  "w": "to be different",
+  "rule": "R1",
+  "why": "ἕτερον εἶναι = to be different; 'thought' is δόξειεν, the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031a25",
+  "i": 143,
+  "w": "the same as that",
+  "rule": "R2",
+  "why": "ταὐτά = the same, finishing the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031a30",
+  "i": 232,
+  "w": "have no other substances",
+  "rule": "R1",
+  "why": "μὴ εἰσὶν = have no; 'which' is ὧν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031b1",
+  "i": 275,
+  "w": "there will firstly be",
+  "rule": "R3",
+  "why": "250 + round(21/44 × 52) = 275",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031b5",
+  "i": 336,
+  "w": "if the good-itself has",
+  "rule": "R1",
+  "why": "εἰ μήτε τῷ ἀγαθῷ = if the good-itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031b10",
+  "i": 416,
+  "w": "so that if the",
+  "rule": "R7",
+  "why": "τί ἦν εἶναι = essences, then the line before's English to 'does'; ὥστ' εἰ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031b15",
+  "i": 496,
+  "w": "or rather perhaps even",
+  "rule": "R6",
+  "why": "μᾶλλον δ' = or rather, at the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031b20",
+  "i": 579,
+  "w": "and because to know",
+  "rule": "R7",
+  "why": "and its essence, then earlier lines' English to 'arguments'; καὶ ὅτι γε follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031b25",
+  "i": 640,
+  "w": "for both that to",
+  "rule": "R6",
+  "why": "ᾧ = that to which; the clause opens with 'for', this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031b30",
+  "i": 731,
+  "w": "e g to the",
+  "rule": "R7",
+  "why": "ἄλλο = another, then παρ' ἐκεῖνο of the line before to 'one'; οἷον follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032a1",
+  "i": 773,
+  "w": "formula of them is",
+  "rule": "R3",
+  "why": "760 + round(8/18 × 29) = 773",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032a5",
+  "i": 846,
+  "w": "each primary and self-subsistent",
+  "rule": "R6",
+  "why": "πρώτων = primary, clause opens with 'each'; 'Clearly' is the next line's δῆλον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032a10",
+  "i": 906,
+  "w": "one could answer it",
+  "rule": "R2",
+  "why": "λύων ἐπιτύχοι = one could answer successfully, finishing the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032a12",
+  "i": 0,
+  "w": "Of things that come",
+  "rule": "R1",
+  "why": "Τῶν γιγνομένων = Of things that come to be",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032a15",
+  "i": 53,
+  "w": "any category it may",
+  "rule": "R2",
+  "why": "ἑκάστην κατηγορίαν = any category; 'in' is καθ' of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032a20",
+  "i": 149,
+  "w": "all things produced either",
+  "rule": "R1",
+  "why": "ἅπαντα τὰ γιγνόμενα = all things produced",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032a25",
+  "i": 237,
+  "w": "though this is in",
+  "rule": "R6",
+  "why": "αὕτη δὲ = though this, at the opening of the parenthesis",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032a30",
+  "i": 282,
+  "w": "just as natural products",
+  "rule": "R1",
+  "why": "ὥσπερ = just as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032b1",
+  "i": 315,
+  "w": "proceed the things of",
+  "rule": "R3",
+  "why": "304 + round(8/28 × 38) = 315",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032b5",
+  "i": 377,
+  "w": "and health is the",
+  "rule": "R7",
+  "why": "ἡ νόσος = disease, then ἐκείνης ἀπουσία of the line before to 'health'; ἡ δὲ ὑγίεια follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032b10",
+  "i": 460,
+  "w": "the process from this",
+  "rule": "R1",
+  "why": "ἡ ἀπὸ τούτου κίνησις = the process from this point; 'Then' is εἶτα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032b15",
+  "i": 527,
+  "w": "Of the productions or",
+  "rule": "R1",
+  "why": "Τῶν γενέσεων = Of the productions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032b20",
+  "i": 606,
+  "w": "And this depends on",
+  "rule": "R6",
+  "why": "τοῦτο δ' = And this, at the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032b25",
+  "i": 681,
+  "w": "art as in healing",
+  "rule": "R2",
+  "why": "τέχνης = art; 'by' is ἀπὸ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1032b30",
+  "i": 749,
+  "w": "the stones are the",
+  "rule": "R1",
+  "why": "οἱ λίθοι = the stones; οἷον has no English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033a1",
+  "i": 801,
+  "w": "the process and it",
+  "rule": "R3",
+  "why": "790 + round(5/9 × 20) = 801",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033a5",
+  "i": 864,
+  "w": "The brazen circle then",
+  "rule": "R1",
+  "why": "χαλκοῦς κύκλος = brazen circle, with its article",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033a10",
+  "i": 943,
+  "w": "its matter e g",
+  "rule": "R2",
+  "why": "ὕλην = matter, with 'its' for the article",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033a15",
+  "i": 1031,
+  "w": "in bricks and timber",
+  "rule": "R1",
+  "why": "ἐν πλίνθοις = in bricks; 'or' is ἢ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033a20",
+  "i": 1135,
+  "w": "that a statue is",
+  "rule": "R1",
+  "why": "ὡς = that; 'even' is οὐδὲ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033a24",
+  "i": 0,
+  "w": "Since anything which is",
+  "rule": "R1",
+  "why": "Ἐπεὶ = Since",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033a25",
+  "i": 11,
+  "w": "I call the starting-point",
+  "rule": "R1",
+  "why": "λέγω = I call; 'and this' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033a30",
+  "i": 85,
+  "w": "incidentally because the brazen",
+  "rule": "R1",
+  "why": "κατὰ συμβεβηκὸς = incidentally; 'except' is εἰ μὴ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033b1",
+  "i": 157,
+  "w": "must make it out",
+  "rule": "R3",
+  "why": "150 + round(4/11 × 18) = 157",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033b5",
+  "i": 221,
+  "w": "Obviously then the form",
+  "rule": "R1",
+  "why": "φανερὸν ἄρα = Obviously then",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033b10",
+  "i": 296,
+  "w": "we bring the form",
+  "rule": "R6",
+  "why": "εἰς τοδὶ τὸ εἶδος = the form into this; the clause opens with ποιεῖ, 'we bring'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033b15",
+  "i": 381,
+  "w": "the medium in which",
+  "rule": "R1",
+  "why": "ἐν ᾧ = the medium in which",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033b20",
+  "i": 467,
+  "w": "Is there then a",
+  "rule": "R1",
+  "why": "ἔστι τις = Is there",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033b25",
+  "i": 553,
+  "w": "'this brazen sphere' but",
+  "rule": "R1",
+  "why": "ἡ σφαῖρα ἡ χαλκῆ ἡδί = this brazen sphere; 'analogous to' is ὥσπερ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1033b30",
+  "i": 622,
+  "w": "some cases indeed it",
+  "rule": "R1",
+  "why": "τινων = some cases; 'In' is ἐπὶ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034a1",
+  "i": 700,
+  "w": "next above them has",
+  "rule": "R3",
+  "why": "685 + round(9/21 × 35) = 700",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034a5",
+  "i": 765,
+  "w": "and to the causing",
+  "rule": "R2",
+  "why": "καὶ τοῦ εἴδους αἴτιον εἶναι = and to the causing of the form",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034a9",
+  "i": 0,
+  "w": "The question might be",
+  "rule": "R1",
+  "why": "Ἀπορήσειε = The question might be raised",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034a10",
+  "i": 16,
+  "w": "e g health while",
+  "rule": "R7",
+  "why": "ἀπὸ ταὐτομάτου = spontaneously, then καὶ τέχνῃ of the line before, 'as well as by art'; οἷον ὑγίεια follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034a15",
+  "i": 103,
+  "w": "can be set in",
+  "rule": "R1",
+  "why": "δυνατὰ = can; 'many things' is πολλὰ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034a20",
+  "i": 190,
+  "w": "the art but can",
+  "rule": "R2",
+  "why": "τὴν τέχνην = the art",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034a25",
+  "i": 283,
+  "w": "from something which contains",
+  "rule": "R2",
+  "why": "ἔχοντός τι μέρος = from something which contains a part; 'or' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034a30",
+  "i": 357,
+  "w": "it causes that to",
+  "rule": "R1",
+  "why": "ποιεῖ = it causes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034b1",
+  "i": 441,
+  "w": "the seed comes has",
+  "rule": "R3",
+  "why": "415 + round(12/32 × 68 = 25.5) = 441",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034b5",
+  "i": 529,
+  "w": "those whose matter can",
+  "rule": "R1",
+  "why": "ὅσων ἡ ὕλη = those whose matter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034b10",
+  "i": 594,
+  "w": "quality and the other",
+  "rule": "R2",
+  "why": "ποιοῦ = quality",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1034b15",
+  "i": 676,
+  "w": "but the wood of",
+  "rule": "R7",
+  "why": "τὸ ποιὸν = the quality, then οὐ γίγνεται of the line before to 'be'; ἀλλὰ τὸ ποιὸν ξύλον follows",
+  "free": false,
+  "objection": null
+ }
+]

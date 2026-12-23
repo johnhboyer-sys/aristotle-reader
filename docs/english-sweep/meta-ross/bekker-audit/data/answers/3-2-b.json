@@ -1,0 +1,528 @@
+[
+ {
+  "n": "999a24",
+  "i": 0,
+  "w": "There is a difficulty",
+  "rule": "R1",
+  "why": "Ἔστι ἀπορία opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999a25",
+  "i": 11,
+  "w": "and the most necessary",
+  "rule": "R1",
+  "why": "καὶ ἀναγκαιοτάτη = and the most necessary",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999a30",
+  "i": 92,
+  "w": "is necessary, and there",
+  "rule": "R1",
+  "why": "ἀναγκαῖόν ἐστι = is necessary; 'if this' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999b1",
+  "i": 169,
+  "w": "of individuals, or from",
+  "rule": "R3",
+  "why": "133 + round(26/35 x 48) = 133 + 36",
+  "free": false,
+  "objection": {
+   "i": 174,
+   "w": "and not from others",
+   "why": "the fraction falls inside 'each set of individuals', the line before's phrase; the line opens at εἶναι παρὰ δ' ἔνια μὴ = and not from others"
+  }
+ },
+ {
+  "n": "999b5",
+  "i": 230,
+  "w": "perish and are in",
+  "rule": "R7",
+  "why": "πάντα = all, then the line before's 'perceptible things'; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999b10",
+  "i": 311,
+  "w": "for no movement is",
+  "rule": "R6",
+  "why": "οὐδεμία = no; 'for' is this line's γάρ and opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999b15",
+  "i": 401,
+  "w": "nothing will be at",
+  "rule": "R7",
+  "why": "μήτε ἐκείνη = nor matter, then 'is to be' (ἔσται of the line before); own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999b20",
+  "i": 474,
+  "w": "houses.-Besides this, will",
+  "rule": "R2",
+  "why": "οἰκίας = houses, ends the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999b25",
+  "i": 538,
+  "w": "one might ask the",
+  "rule": "R6",
+  "why": "ἀπορήσειεν ἄν τις = one might ask, clause start; the earlier 'about the first principles' is the lesser part",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999b30",
+  "i": 625,
+  "w": "is the same in",
+  "rule": "R1",
+  "why": "εἴδει τῆς αὐτῆς οὔσης = is the same in kind",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000a1",
+  "i": 703,
+  "w": "numerically one, and by",
+  "rule": "R3",
+  "why": "692 + round(6/14 x 26) = 692 + 11",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000a5",
+  "i": 759,
+  "w": "One difficulty which is",
+  "rule": "R1",
+  "why": "Οὐθενὸς ἐλάττων ἀπορία = One difficulty which is as great as any",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000a10",
+  "i": 818,
+  "w": "thought only of what",
+  "rule": "R1",
+  "why": "μόνον ἐφρόντισαν = thought only",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000a15",
+  "i": 879,
+  "w": "of these causes is",
+  "rule": "R1",
+  "why": "τῶν αἰτίων τούτων = of these causes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000a20",
+  "i": 945,
+  "w": "the language of proof",
+  "rule": "R1",
+  "why": "ἀποδείξεως λεγόντων = the language of proof",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000a25",
+  "i": 1011,
+  "w": "most consistently-Empedocles, even",
+  "rule": "R7",
+  "why": "τις = one, then the line before's 'suppose to speak'; μάλιστα ὁμολογουμένως follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000a30",
+  "i": 1063,
+  "w": "is and will be",
+  "rule": "R1",
+  "why": "ἔσθ' = is",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000b1",
+  "i": 1096,
+  "w": "for if strife had",
+  "rule": "R3",
+  "why": "the line opens the sentence, fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000b5",
+  "i": 1146,
+  "w": "all the elements; for",
+  "rule": "R2",
+  "why": "ἅπαντα = all the elements, ends the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000b10",
+  "i": 1207,
+  "w": "on his theory it",
+  "rule": "R1",
+  "why": "συμβαίνει αὐτῷ = on his theory it follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000b15",
+  "i": 1285,
+  "w": "as the time was",
+  "rule": "R7",
+  "why": "τ' ἀνόρουσε = And sprang, then the line before's εἰς τιμάς 'to assert its rights'; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000b20",
+  "i": 1339,
+  "w": "perishable except the elements",
+  "rule": "R2",
+  "why": "φθαρτὰ πλὴν τῶν στοιχείων ends the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000b25",
+  "i": 1405,
+  "w": "these also must consist",
+  "rule": "R1",
+  "why": "ἀναγκαῖον καὶ ταύτας = these also must",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1000b30",
+  "i": 1474,
+  "w": "why will things composed",
+  "rule": "R1",
+  "why": "(διὰ) τί = why",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001a1",
+  "i": 1512,
+  "w": "different principles; they maintain",
+  "rule": "R3",
+  "why": "1504 + round(5/12 x 18) = 1504 + 8",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001a5",
+  "i": 1549,
+  "w": "the most necessary for",
+  "rule": "R1",
+  "why": "ἀναγκαιότατον = most necessary comes first of the line's opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001a10",
+  "i": 1618,
+  "w": "and the Pythagoreans thought",
+  "rule": "R1",
+  "why": "καὶ οἱ Πυθαγόρειοι = and the Pythagoreans",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001a15",
+  "i": 1672,
+  "w": "at least, this is",
+  "rule": "R1",
+  "why": "γοῦν = at least, αὕτη = this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001a20",
+  "i": 1741,
+  "w": "If we do not",
+  "rule": "R1",
+  "why": "εἰ τις μὴ = If we do not",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001a25",
+  "i": 1802,
+  "w": "evidently number also will",
+  "rule": "R1",
+  "why": "δῆλον = evidently",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001a30",
+  "i": 1877,
+  "w": "a being-itself and a",
+  "rule": "R1",
+  "why": "τι αὐτὸ ὂν = a being-itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b1",
+  "i": 1933,
+  "w": "one and this is",
+  "rule": "R3",
+  "why": "1907 + round(20/24 x 31) = 1907 + 26",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b5",
+  "i": 1991,
+  "w": "is there to be",
+  "rule": "R1",
+  "why": "ἔσται = is there to be, the earliest of the line's first words with English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b10",
+  "i": 2053,
+  "w": "evidently assuming that whatever",
+  "rule": "R1",
+  "why": "ὡς δηλονότι = evidently assuming",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b15",
+  "i": 2138,
+  "w": "in such a way",
+  "rule": "R1",
+  "why": "ὥστε [καὶ οὕτως] = in such a way as to",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b20",
+  "i": 2200,
+  "w": "as some say, number",
+  "rule": "R1",
+  "why": "καθάπερ λέγουσί τινες = as some say, before γενέσθαι 'proceeds'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b25",
+  "i": 2260,
+  "w": "and this principle, or",
+  "rule": "R4",
+  "why": "τινὸς καὶ ταύτης comes last in the English; 2247 + round(11/19 x 23) = 2247 + 13",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b26",
+  "i": 0,
+  "w": "A question connected with",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b30",
+  "i": 44,
+  "w": "and relations and dispositions",
+  "rule": "R1",
+  "why": "καὶ τὰ πρός τι = and relations",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002a1",
+  "i": 90,
+  "w": "and air, of which",
+  "rule": "R3",
+  "why": "71 + round(16/46 x 54) = 71 + 19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002a5",
+  "i": 141,
+  "w": "and the surface than",
+  "rule": "R1",
+  "why": "καὶ αὕτη = and the surface",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002a10",
+  "i": 209,
+  "w": "modifications of this, so",
+  "rule": "R2",
+  "why": "τούτου πάθη = modifications of this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002a15",
+  "i": 272,
+  "w": "But if this is",
+  "rule": "R1",
+  "why": "ἀλλὰ μὴν εἰ τοῦτο = But if this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002a20",
+  "i": 322,
+  "w": "another in depth, another",
+  "rule": "R2",
+  "why": "τὸ δ' εἰς βάθος = another in depth",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002a25",
+  "i": 399,
+  "w": "the same account applies",
+  "rule": "R1",
+  "why": "αὐτὸς λόγος = same account, with its article",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002a30",
+  "i": 478,
+  "w": "For if substance, not",
+  "rule": "R6",
+  "why": "οὐσία, ἐὰν = if substance; 'For' is this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002b1",
+  "i": 545,
+  "w": "their boundaries simultaneously become",
+  "rule": "R3",
+  "why": "536 + round(5/17 x 30) = 536 + 9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002b5",
+  "i": 619,
+  "w": "cease to be, from",
+  "rule": "R2",
+  "why": "φθείρονται = cease to be",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002b10",
+  "i": 685,
+  "w": "the same argument applies",
+  "rule": "R2",
+  "why": "αὐτὸς λόγος = same argument, with its article",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002b12",
+  "i": 0,
+  "w": "In general one might",
+  "rule": "R1",
+  "why": "Ὅλως = In general",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002b15",
+  "i": 43,
+  "w": "while they differ from",
+  "rule": "R6",
+  "why": "τῶν δεῦρο = from the things in this world; 'while they differ' is this line's μέν, διαφέρει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002b20",
+  "i": 108,
+  "w": "or of this individual",
+  "rule": "R2",
+  "why": "ἢ τησδὶ τῆς φωνῆς = or of this individual articulate sound",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002b25",
+  "i": 184,
+  "w": "of things be determinate",
+  "rule": "R1",
+  "why": "ὄντων = things, with its preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1002b30",
+  "i": 248,
+  "w": "But if we are",
+  "rule": "R1",
+  "why": "ἀλλὰ μὴν εἴ = But if",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1003a1",
+  "i": 309,
+  "w": "first principles; for the",
+  "rule": "R3",
+  "why": "296 + round(10/26 x 35) = 296 + 13",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1003a5",
+  "i": 359,
+  "w": "that which is not",
+  "rule": "R1",
+  "why": "μὴ ὄν = that which is not; the earlier 'comes to be' is not the greater part",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1003a10",
+  "i": 427,
+  "w": "we are to be",
+  "rule": "R1",
+  "why": "ἔσται (θέσθαι) = we are to be allowed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1003a15",
+  "i": 493,
+  "w": "for the knowledge of",
+  "rule": "R6",
+  "why": "ἡ ἐπιστήμη = the knowledge; 'for' is this line's γάρ",
+  "free": false,
+  "objection": null
+ }
+]

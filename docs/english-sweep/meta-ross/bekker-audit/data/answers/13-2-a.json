@@ -1,0 +1,510 @@
+[
+ {
+  "n": "1079b12",
+  "i": 0,
+  "w": "Above all one might",
+  "rule": "R1",
+  "why": "Πάντων μάλιστα = Above all",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1079b15",
+  "i": 39,
+  "w": "nor any change in",
+  "rule": "R2",
+  "why": "οὔτε μεταβολῆς οὐδεμιᾶς = nor any change; finishes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1079b20",
+  "i": 113,
+  "w": "But this argument",
+  "rule": "R1",
+  "why": "ἀλλ' οὗτος ὁ λόγος = But this argument",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1079b25",
+  "i": 171,
+  "w": "And to say that",
+  "rule": "R6",
+  "why": "λέγειν = to say; the clause opens with And = δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1079b30",
+  "i": 234,
+  "w": "And evidently this might",
+  "rule": "R6",
+  "why": "δῆλον = evidently; the clause opens with And = δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1079b35",
+  "i": 297,
+  "w": "forms-of-a-genus; therefore the",
+  "rule": "R2",
+  "why": "εἰδῶν = forms, ending the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a1",
+  "i": 323,
+  "w": "how, therefore, could the",
+  "rule": "R3",
+  "why": "column's first line, fraction 0/11: the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a5",
+  "i": 376,
+  "w": "many other things come",
+  "rule": "R1",
+  "why": "πολλὰ ἕτερα = many other things; 'and' is the line before's καί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a10",
+  "i": 445,
+  "w": "more abstract and accurate",
+  "rule": "R1",
+  "why": "λογικωτέρων = more abstract; 'by' is the line before's διά",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a12",
+  "i": 0,
+  "w": "Since we have discussed",
+  "rule": "R1",
+  "why": "Ἐπεὶ διώρισται = Since we have discussed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a15",
+  "i": 31,
+  "w": "If number is an",
+  "rule": "R1",
+  "why": "εἴπερ = If, earliest of the first three words (ἀνάγκη = it follows, later)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a20",
+  "i": 84,
+  "w": "unit, or (b) they",
+  "rule": "R2",
+  "why": "μονάδι = unit, closing the clause; 'with any' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a25",
+  "i": 146,
+  "w": "the rest of the",
+  "rule": "R1",
+  "why": "ἄλλος = rest, stepping back over the article",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a30",
+  "i": 206,
+  "w": "successive numbers. And so",
+  "rule": "R2",
+  "why": "ἐφεξῆς ἀριθμῶν = successive numbers",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080a35",
+  "i": 259,
+  "w": "the rest of the",
+  "rule": "R2",
+  "why": "ἄλλος ἀριθμός = the rest of the number series; only 'similarly' after it is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080b1",
+  "i": 307,
+  "w": "separable from things, or",
+  "rule": "R3",
+  "why": "299 + round(6/43 x 54) = 299 + 8",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080b5",
+  "i": 358,
+  "w": "only ways in which",
+  "rule": "R4",
+  "why": "καθ' οὓς = in which, after 'These are of necessity the only', most of the line's other English; 353 + round(4/50 x 61)",
+  "free": false,
+  "objection": {
+   "i": 353,
+   "w": "These are of necessity",
+   "why": "the sentence opens with this line's own οὗτοί εἰσιν ἐξ ἀνάγκης; only 'ways' is the line before's, so the sentence start (as R6 would give) reads better than mid-phrase"
+  }
+ },
+ {
+  "n": "1080b10",
+  "i": 418,
+  "w": "reasonably enough; for there",
+  "rule": "R2",
+  "why": "εὐλόγως = reasonably enough",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080b15",
+  "i": 471,
+  "w": "number alone exists, as",
+  "rule": "R1",
+  "why": "μόνον ἀριθμὸν εἶναι = number alone exists",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080b20",
+  "i": 526,
+  "w": "they suppose the units",
+  "rule": "R2",
+  "why": "ὑπολαμβάνουσιν = they suppose; 'the units' is earlier but not most of the words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080b25",
+  "i": 586,
+  "w": "those which are the",
+  "rule": "R1",
+  "why": "τὰ μαθηματικά = those which are the objects of mathematics",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080b30",
+  "i": 660,
+  "w": "any two units taken",
+  "rule": "R2",
+  "why": "ὁποιασοῦν μονάδας = any two units taken at random",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080b35",
+  "i": 719,
+  "w": "the ways have been",
+  "rule": "R2",
+  "why": "εἰρημένοι οἱ τρόποι = the ways have been mentioned",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1080b37",
+  "i": 0,
+  "w": "First, then, let us",
+  "rule": "R1",
+  "why": "Πρῶτον = First",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081a1",
+  "i": 13,
+  "w": "if inassociable, in which",
+  "rule": "R3",
+  "why": "0 + round(9/16 x 23) = 13",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081a5",
+  "i": 60,
+  "w": "with those in other",
+  "rule": "R7",
+  "why": "ἀριθμῷ = number, then the line before's 'are inassociable'; πρὸς ἀλλήλας follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081a10",
+  "i": 117,
+  "w": "and another one of",
+  "rule": "R7",
+  "why": "μία = one, then the line before's 'of man-himself'; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081a15",
+  "i": 171,
+  "w": "the indefinite dyad, and",
+  "rule": "R2",
+  "why": "ἀορίστου = indefinite, with its article",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081a20",
+  "i": 235,
+  "w": "and the truths proved",
+  "rule": "R1",
+  "why": "καὶ τὰ δεικνύμενα = and the truths proved",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081a25",
+  "i": 292,
+  "w": "unequals (coming into being",
+  "rule": "R2",
+  "why": "ἀνίσων = unequals; 'from' is the line before's ἐξ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081a30",
+  "i": 356,
+  "w": "and then there is",
+  "rule": "R1",
+  "why": "ἔπειτα = and then",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081a35",
+  "i": 422,
+  "w": "and a fifth",
+  "rule": "R2",
+  "why": "καὶ πέμπτη = and a fifth",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081b1",
+  "i": 461,
+  "w": "way, though in truth",
+  "rule": "R3",
+  "why": "431 + round(21/26 x 37) = 431 + 30",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081b5",
+  "i": 508,
+  "w": "necessary that there should",
+  "rule": "R1",
+  "why": "ἀναγκαῖον = necessary; 'and' is the line before's καί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081b10",
+  "i": 576,
+  "w": "but not also a",
+  "rule": "R6",
+  "why": "οὐκέτι = not also; the clause opens with but = δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081b15",
+  "i": 630,
+  "w": "by adding another",
+  "rule": "R1",
+  "why": "δυάδα is the figure 2, not a word; the next word after it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081b20",
+  "i": 666,
+  "w": "the same happens in",
+  "rule": "R1",
+  "why": "τὸν αὐτὸν τρόπον = the same",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081b25",
+  "i": 719,
+  "w": "but if this is",
+  "rule": "R6",
+  "why": "εἰ τοῦτο = if this is so; the clause opens with but = δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081b30",
+  "i": 770,
+  "w": "is absurd and fictitious",
+  "rule": "R2",
+  "why": "ἄτοπά ἐστι = is absurd; 'All this' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1081b35",
+  "i": 830,
+  "w": "follow of necessity. But",
+  "rule": "R7",
+  "why": "ἕτερα = others, then the line before's 'similar to these'; συμβαίνει ἐξ ἀνάγκης follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082a1",
+  "i": 862,
+  "w": "E.g. in the",
+  "rule": "R3",
+  "why": "column's first line, fraction 0/20: the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082a5",
+  "i": 902,
+  "w": "the units in this",
+  "rule": "R2",
+  "why": "τὰς μονάδας τὰς ἐν = the units in; 'must differ' after is only the lesser part",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082a10",
+  "i": 960,
+  "w": "and if there are",
+  "rule": "R1",
+  "why": "εἴτ' ἐνέσονται = and if there are",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082a15",
+  "i": 1011,
+  "w": "its nature was to",
+  "rule": "R2",
+  "why": "ἦν = its nature was, δυοποιός = to double",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082a20",
+  "i": 1076,
+  "w": "is different from 'animal'",
+  "rule": "R2",
+  "why": "παρά = is different from",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082a25",
+  "i": 1137,
+  "w": "for points too are",
+  "rule": "R6",
+  "why": "αἱ στιγμαί = points; the clause opens with for = γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082a30",
+  "i": 1194,
+  "w": "and as the",
+  "rule": "R7",
+  "why": "πρότεραί εἰσι = are prior, then the line before's 'to those in the'; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082a35",
+  "i": 1240,
+  "w": "so that all the",
+  "rule": "R1",
+  "why": "ὥστε πᾶσαι = so that all",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b1",
+  "i": 1279,
+  "w": "animals are composed of",
+  "rule": "R3",
+  "why": "1257 + round(16/24 x 33) = 1257 + 22",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b5",
+  "i": 1326,
+  "w": "do we see unit",
+  "rule": "R1",
+  "why": "ὁρῶμεν = do we see",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b10",
+  "i": 1399,
+  "w": "will be undifferentiated, though",
+  "rule": "R2",
+  "why": "ἀδιάφοροι ἔσονται = will be undifferentiated",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b15",
+  "i": 1465,
+  "w": "it must be prior",
+  "rule": "R2",
+  "why": "προτέραν ἀναγκαῖον εἶναι = it must be prior",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b20",
+  "i": 1530,
+  "w": "the number of the",
+  "rule": "R1",
+  "why": "ἀριθμός = the number, earliest of the first three words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b25",
+  "i": 1598,
+  "w": "who claim that the",
+  "rule": "R1",
+  "why": "οἱ ἀξιοῦντες = who claim",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b30",
+  "i": 1663,
+  "w": "for if we do",
+  "rule": "R7",
+  "why": "λέγειν = say, then the earlier lines' English to 'the given number'; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b35",
+  "i": 1739,
+  "w": "when we count and",
+  "rule": "R1",
+  "why": "ὅταν ἀριθμῶμεν = when we count",
+  "free": false,
+  "objection": null
+ }
+]

@@ -1,0 +1,555 @@
+[
+ {
+  "n": "984b23",
+  "i": 0,
+  "w": "One might suspect that",
+  "rule": "R1",
+  "why": "sentence opening, ὑποπτεύσειε τις = One might suspect",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "984b25",
+  "i": 26,
+  "w": "as a principle",
+  "rule": "R1",
+  "why": "ὡς ἀρχήν = as a principle",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "984b30",
+  "i": 75,
+  "w": "among existing things there",
+  "rule": "R1",
+  "why": "οὖσιν = existing things, back over the preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985a1",
+  "i": 135,
+  "w": "the beautiful, but also",
+  "rule": "R3",
+  "why": "113 + 16/46 of 64 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985a5",
+  "i": 195,
+  "w": "and not to its",
+  "rule": "R1",
+  "why": "καὶ μὴ πρὸς = and not to",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985a10",
+  "i": 251,
+  "w": "is the good itself",
+  "rule": "R1",
+  "why": "αὐτὸ τἀγαθόν ἐστι = is the good itself; too little between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985a15",
+  "i": 306,
+  "w": "often strike fine blows",
+  "rule": "R1",
+  "why": "τύπτουσι πολλάκις = often strike",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985a20",
+  "i": 379,
+  "w": "necessarily is, then he",
+  "rule": "R1",
+  "why": "ἐξ ἀνάγκης ἐστί = necessarily is",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985a25",
+  "i": 436,
+  "w": "For whenever the universe",
+  "rule": "R6",
+  "why": "ὅταν = whenever, back to the clause start For = γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985a30",
+  "i": 495,
+  "w": "the dividing of this",
+  "rule": "R1",
+  "why": "τὸ τὴν αἰτίαν διελεῖν = the dividing of this cause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b1",
+  "i": 533,
+  "w": "only; he treats fire",
+  "rule": "R3",
+  "why": "483 + 46/62 of 68 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b5",
+  "i": 582,
+  "w": "his associate Democritus say",
+  "rule": "R1",
+  "why": "αὐτοῦ = his; only one earlier word follows, so no R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b10",
+  "i": 639,
+  "w": "And as those who",
+  "rule": "R7",
+  "why": "ὕλην = material, then the line before's causes of things; new sentence follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b15",
+  "i": 697,
+  "w": "position. For they say",
+  "rule": "R2",
+  "why": "θέσιν = position closes the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b20",
+  "i": 755,
+  "w": "these thinkers, like the",
+  "rule": "R1",
+  "why": "οὗτοι = these thinkers",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b23",
+  "i": 0,
+  "w": "Contemporaneously with these philosophers",
+  "rule": "R1",
+  "why": "sentence opening, ἐν τούτοις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b25",
+  "i": 25,
+  "w": "having been brought up",
+  "rule": "R1",
+  "why": "ἐντραφέντες = having been brought up",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b30",
+  "i": 86,
+  "w": "another being soul and",
+  "rule": "R1",
+  "why": "τὸ δὲ τοιονδὶ ψυχή = another being soul",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986a1",
+  "i": 142,
+  "w": "first things in the",
+  "rule": "R3",
+  "why": "41 + 76/100 of 133 words",
+  "free": false,
+  "objection": {
+   "i": 136,
+   "w": "and numbers seemed to",
+   "why": "δ' ἀριθμοί = and numbers opens a clause six words earlier; the fraction lands inside the phrase the first things"
+  }
+ },
+ {
+  "n": "986a5",
+  "i": 188,
+  "w": "with the attributes and",
+  "rule": "R1",
+  "why": "πάθη = attributes, back over article and preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986a10",
+  "i": 244,
+  "w": "they say that the",
+  "rule": "R6",
+  "why": "τὰ φερόμενα = the bodies; clause opens with φασιν = they say, same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986a15",
+  "i": 301,
+  "w": "the principles and how",
+  "rule": "R2",
+  "why": "ἀρχὰς = the principles",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986a20",
+  "i": 373,
+  "w": "for it is both",
+  "rule": "R6",
+  "why": "καὶ γὰρ ἄρτιον εἶναι; clause opens with for = γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986a25",
+  "i": 428,
+  "w": "and female, resting and",
+  "rule": "R1",
+  "why": "καὶ θῆλυ = and female",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986a30",
+  "i": 474,
+  "w": "expressed himself similarly to",
+  "rule": "R1",
+  "why": "bracketed words have no English; ἀπεφήνατο = expressed himself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986b1",
+  "i": 523,
+  "w": "other contrarieties, but the",
+  "rule": "R3",
+  "why": "516 + 6/18 of 21 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986b5",
+  "i": 582,
+  "w": "under the causes we",
+  "rule": "R1",
+  "why": "τὰς εἰρημένας αἰτίας = the causes we have named, back over the preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986b10",
+  "i": 640,
+  "w": "nature were more than",
+  "rule": "R5",
+  "why": "four words close the sentence, ten of the line before's between; 623 + 14/18 of 22 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986b15",
+  "i": 712,
+  "w": "and yet generate it",
+  "rule": "R7",
+  "why": "τὸ ὂν = being, then ἓν ὑποθέμενοι = to be one; ὅμως γεννῶσιν follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986b20",
+  "i": 768,
+  "w": "on that which is",
+  "rule": "R1",
+  "why": "τοῦ κατὰ τὴν ὕλην = on that which is one in matter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986b25",
+  "i": 841,
+  "w": "God. Now these thinkers",
+  "rule": "R2",
+  "why": "θεόν = God closes the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "986b30",
+  "i": 903,
+  "w": "nothing else (on this",
+  "rule": "R1",
+  "why": "ἄλλο οὐθέν = nothing else",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a1",
+  "i": 963,
+  "w": "of these he ranges",
+  "rule": "R3",
+  "why": "962 + 1/15 of 16 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a5",
+  "i": 1020,
+  "w": "fire and such things",
+  "rule": "R1",
+  "why": "πῦρ = fire",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a10",
+  "i": 1087,
+  "w": "the Italian school, then",
+  "rule": "R1",
+  "why": "τῶν Ἰταλικῶν = the Italian school; Down to is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a15",
+  "i": 1146,
+  "w": "but added this much",
+  "rule": "R6",
+  "why": "προσεπέθεσαν = added, clause opens with but = δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a20",
+  "i": 1209,
+  "w": "On this subject, then",
+  "rule": "R1",
+  "why": "τούτων = this subject, back over the preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a25",
+  "i": 1271,
+  "w": "because 2 is the first",
+  "rule": "R7",
+  "why": "δυάδα = the figure 2, then the line before's were the same; διότι = because",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a29",
+  "i": 0,
+  "w": "After the systems we",
+  "rule": "R1",
+  "why": "μετὰ τὰς φιλοσοφίας = After the systems",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a30",
+  "i": 11,
+  "w": "which in most respects",
+  "rule": "R7",
+  "why": "πραγματεία = philosophy, then of Plato from the line before; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987b1",
+  "i": 68,
+  "w": "in later years. Socrates",
+  "rule": "R3",
+  "why": "30 + 28/30 of 41 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987b5",
+  "i": 110,
+  "w": "held that the problem",
+  "rule": "R1",
+  "why": "ὑπέλαβεν = held",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987b10",
+  "i": 180,
+  "w": "the Ideas that have",
+  "rule": "R7",
+  "why": "πολλὰ = many, then the line before's existed by participation in; τοῖς εἴδεσιν follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987b15",
+  "i": 237,
+  "w": "and Forms he says",
+  "rule": "R1",
+  "why": "καὶ τὰ εἴδη = and Forms",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987b20",
+  "i": 298,
+  "w": "As matter, the great",
+  "rule": "R7",
+  "why": "στοιχεῖα = elements, then the line before's of all things; new sentence follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987b25",
+  "i": 356,
+  "w": "of the reality of",
+  "rule": "R2",
+  "why": "τῆς οὐσίας = of the reality",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987b30",
+  "i": 425,
+  "w": "His divergence from the",
+  "rule": "R6",
+  "why": "ἀριθμοὺς = the Numbers; clause opens with μὴ ὥσπερ οἱ = His divergence from, and ποιῆσαι = making",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a1",
+  "i": 499,
+  "w": "of some plastic material",
+  "rule": "R3",
+  "why": "425 + 54/57 of 78 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a5",
+  "i": 558,
+  "w": "And the relation of",
+  "rule": "R4",
+  "why": "ὁμοίως ἔχει = is similar comes last; fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a10",
+  "i": 617,
+  "w": "of the essence and",
+  "rule": "R1",
+  "why": "τοῦ τί ἐστι = of the essence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a15",
+  "i": 704,
+  "w": "one to each of",
+  "rule": "R7",
+  "why": "ἀπέδωκεν = he has assigned, then the line before's English to elements; ἑκατέροις ἑκατέραν follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a18",
+  "i": 0,
+  "w": "Our review of those",
+  "rule": "R4",
+  "why": "συντόμως = concise comes last; fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a20",
+  "i": 22,
+  "w": "been concise and summary",
+  "rule": "R5",
+  "why": "three words close the sentence, nine of the line before's between; 0 + 16/19 of 26 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a25",
+  "i": 89,
+  "w": "and whether they suppose",
+  "rule": "R7",
+  "why": "ὑποθῶσι = suppose, then the line before's one or more first principles; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a30",
+  "i": 152,
+  "w": "of air or fire",
+  "rule": "R1",
+  "why": "ἀέρα = air, back over the preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988a35",
+  "i": 209,
+  "w": "i.e. the substantial reality",
+  "rule": "R1",
+  "why": "καὶ τὴν οὐσίαν = i.e. the substantial reality",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988b1",
+  "i": 228,
+  "w": "in the Forms; for",
+  "rule": "R3",
+  "why": "207 + 16/67 of 90 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988b5",
+  "i": 284,
+  "w": "of every other thing",
+  "rule": "R1",
+  "why": "ἑκάστῳ τῶν ἄλλων = of every other thing",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988b10",
+  "i": 358,
+  "w": "anything that exists either",
+  "rule": "R4",
+  "why": "ἕνεκα τούτων = for the sake of these comes late; 338 + 17/35 of 41 words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988b15",
+  "i": 432,
+  "w": "the good is a",
+  "rule": "R2",
+  "why": "τἀγαθὸν αἴτιον = the good is a cause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "988b20",
+  "i": 517,
+  "w": "with regard to the",
+  "rule": "R1",
+  "why": "πῶς = the way in which, back over with regard to",
+  "free": false,
+  "objection": null
+ }
+]
