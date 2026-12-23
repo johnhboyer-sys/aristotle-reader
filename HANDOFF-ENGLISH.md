@@ -156,7 +156,9 @@ not deployed. Files: `docs/english-sweep/da-smith/`.
   line-1 entries in `anchors.yaml`, and `manifests/DA.yaml` has `anchor_cuts:
   true`. That put 416a35, 418b30, 419a35 and 428b30 right too. 419b25 had a wrong
   phrase. **416b1 also moved, by one line**: 416a35 could not be right without it.
-  The other column starts are entered where they already stood.
+  The other 36 column starts are entered where they already stood. All 36 were
+  compared with the print: 23 are on the printed line, and 13 are estimates kept
+  one line off it. `columns.json` marks each (`lines_from_print`).
 
 **When this meets main**
 
