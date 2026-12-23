@@ -7,6 +7,7 @@
   import { markEnglishHtml, overlayPieces } from '../lib/english-hit';
   import { measureGreekTrack as measureTrack, measuresGreekTrack } from '../lib/greek-track';
   import { curlyEnglish, curlyEnglishHtml, greekElision } from '../lib/typography';
+  import { italicTags, markItalics } from '../lib/italics';
   import { sanitizeHtml } from '../lib/html';
   import { lineParts, cellParts, locateToken, type LinePart } from '../lib/line-parts';
   import { getWork, visibleTranslations, plainFull, bookLabel as workBookLabel, type TranslationRef } from '../lib/works';
@@ -986,7 +987,7 @@
     // Sidenote [[sN]] and figure [[figN]] markers are rendered elsewhere (the
     // right rail / an inline figure), so strip them from the prose flow.
     text = text.replace(/\s*\[\[(?:s|fig)\d+\]\]\s*/g, ' ');
-    const html = markEnglishHtml(text, marks.units, marks.phrase, marks.forms);
+    const html = italicTags(markEnglishHtml(text, marks.units, marks.phrase, marks.forms));
     return b ? curlyEnglishHtml(html) : html;
   }
   // §Phase-3 B5: the printed number is stored as `display`; identity is the
@@ -1236,7 +1237,7 @@
         .map(off => snapPastMarker(text, off))
         .filter(off => off > a && off < b)
         .map(off => off - a);
-      return flowParts(slice, ticks, paras);
+      return markItalics(flowParts(slice, ticks, paras), a, seg.english?.italics);
     };
     // Sidenote numbers ([[sN]] markers) falling in the primary English slice
     // [a, b) — the reader floats these into the right rail (busse works).

@@ -18,7 +18,7 @@ from pathlib import Path
 
 import yaml
 
-from . import stage1_perseus
+from . import stage1_italics, stage1_perseus
 from .config import BUILD_DIR, SOURCES_DIR, Manifest
 from .stage1_english import add_bekker_gutter, build_alignment
 from .stage1_common import write_json
@@ -403,6 +403,7 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
 def run(manifest: Manifest, spine: dict, chapters: list[dict]) -> tuple[Path, Path]:
     eng_cfg = manifest.data["english"]
     english = build_english(manifest, spine, chapters, eng_cfg["primary"])
+    stage1_italics.attach(english, eng_cfg["primary"], _load_prose(eng_cfg["primary"]))
     out_dir = BUILD_DIR / "stage1"
     out_dir.mkdir(parents=True, exist_ok=True)
     eng_path = out_dir / "english_chunks.json"

@@ -1,0 +1,9 @@
+# Line openings in OUR text where the print sets verse on its own lines: Empedocles,
+# pp. n204 and n218 of J. A. Smith, Oxford Works vol. III (1931), worksofaristotle03arisuoft.
+# A verse line after ',' needs an entry here; one after ':' or '.' already breaks.
+# offset = characters into the chapter's prose; at = our own opening words.
+- {book: 1, chapter: 2, offset: 4169, at: "By Ether Ether divine, by"}
+- {book: 1, chapter: 2, offset: 4218, at: "By Love Love, and Hate"}
+- {book: 1, chapter: 5, offset: 2998, at: "The kindly Earth in its"}
+- {book: 1, chapter: 5, offset: 3043, at: "Won of clear Water two"}
+- {book: 1, chapter: 5, offset: 3085, at: "And four of Fire; and"}

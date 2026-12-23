@@ -42,6 +42,7 @@ english:
     books: 3
     chapter_marker: part          # "Part N" lines (Ross archive uses bare numbers)
     anchors: "da-smith/anchors.yaml"   # Tier 2 gloss-aligned Bekker anchors (vid=smith)
+    anchor_cuts: true             # its {column}1 entries place the column breaks (docs/english-sweep/da-smith)
   # Second translation: Edwin Wallace (Cambridge, 1882), public domain, from
   # Wikisource ("Aristotle's Psychology"). Chapter counts per book (5/12/13)
   # match the canonical grc-TEI division exactly, so this is a clean Tier 0
