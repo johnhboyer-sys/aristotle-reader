@@ -7,7 +7,7 @@ John wants to read a commentary on Aristotle as a book: one commentator, with Ar
 ## Where it stands
 
 - **The book view, D, is finished as a mock-up**, and every design question on it is ruled ("Waiting on John"). Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
-- **The build plan is `docs/commentary-build-plan.md`.** Before anyone builds, a model of another family has to review it (step 0): Grok, or Codex if Grok cannot be reached (John, 2026-12-23, "Grok or codex."). That has not been done: the cloud session has no key for either and no computer attached. The brief and the script that gathers what the reviewer needs are in `docs/commentary-plan-review/`.
+- **The build plan is `docs/commentary-build-plan.md`.** Before anyone builds, a model of another family has to review it (step 0): Grok, or Codex if Grok cannot be reached (John, 2026-12-23, "Grok or codex."). That has not been done. The cloud session can reach neither, so the owner runs it: the prompt to paste is `docs/commentary-plan-review/PROMPT.txt`. It names a fixed commit; if the plan changes before the review is run, change the commit in it.
 - Branch `claude/determined-darwin-ldae53`, taken from `claude/charming-pasteur-j0kmh9` (150f1409). Not merged with `main`. No pull request.
 
 | To look at | |
