@@ -1,0 +1,72 @@
+"""The audit's result for one work, as far as it has been read. From the repo root, with the pipeline's python (yaml).
+python settle.py WORK KEY READ [BOOKS]     BOOKS such as 1-3; all when left out
+Writes <WORK>/result.json and <WORK>/anchors-proposed.yaml beside this file, and checks the set as a whole. The live anchors are read, never written."""
+import collections, glob, json, os, re, sys
+sys.path.insert(0, 'pipeline')
+import yaml
+from aristotle_pipeline import stage1_archive
+WK, K, R = sys.argv[1:4]; HERE = os.path.dirname(os.path.abspath(__file__)) + '/' + WK; os.makedirs(HERE, exist_ok=True)
+cfg = yaml.safe_load(open(f'manifests/{WK}.yaml'))['english']['primary']; C = json.load(open(f'{R}/chapters.json'))['chapters']; T = json.load(open(f'{K}/ticks.json')); NB = cfg['books']
+lo, hi = map(int, sys.argv[4].split('-')) if len(sys.argv) > 4 else (1, NB); bk = lambda x: int(x['chapter'].split('.')[0]); T = [t for t in T if lo <= bk(t) <= hi]
+F, third = {}, {}
+for b in range(lo, hi + 1): F.update({x['n']: x for x in json.load(open(f'{K}/first-{b}.json'))})
+for f in sorted(glob.glob(f'{R}/answers/t[0-9]*-c.json')): third.update({x['n']: x for x in json.load(open(f)) if x['n'] in F})
+assert set(third) == {n for n, x in F.items() if x['third']}, f"third reader: {set(third) ^ {n for n, x in F.items() if x['third']}}"
+LATER = json.load(open(f'{HERE}/later.json')) if os.path.exists(f'{HERE}/later.json') else {}      # changed after the end check: {number: {i, rule, how, why, settled, better}}
+WRE = re.compile(r"[A-Za-z’'-]+"); low = lambda w: w.lower().replace('’', "'"); COL = re.compile(r'[ab]1$')
+prose = {f'{b}.{c}': re.sub(r'\[\^[^\]]+\]|\[\[[^\]]+\]\]', '', t) for (b, c), t in stage1_archive._load_prose(cfg).items()}; pos = {}
+for k in C:
+    m = list(WRE.finditer(prose[k])); assert [low(x.group()) for x in m] == [low(w) for w in C[k]['words']], k; pos[k] = [x.start() for x in m]
+# a line the translator leaves out: both readers found it so
+UN = {n for n, x in F.items() if x['a']['free'] and x['b']['free'] and all(re.search('not translated|untranslated|no English|omit', x[r]['why'], re.I) for r in 'ab')}
+rows = []
+for t in T:
+    n = t['bekker']
+    if t['opening']: i, rule, how, y, rd = 0, 'opening', 'chapter opening', dict(why='the chapter opens inside this line; the number marks its opening'), []
+    else:
+        x = F[n]; y = third.get(n); rd = [x['a']['i'], x['b']['i']]
+        if n in LATER: y = LATER[n]; i, rule, how = y['i'], y['rule'], y['how'] if y.get('settled', True) else 'unsettled'
+        elif y: i, rule, how = y['i'], y['rule'], 'third' if y['settled'] else 'unsettled'
+        elif x['stand'] is not None: s = next(x[r] for r in 'ab' if x[r]['objection']['i'] == x['stand']); i, rule, how, y = x['stand'], 'R3 overruled', 'two, against R3', dict(why=s['objection'].get('why'), r3=dict(i=s['i'], w=s['w']))
+        else: y = x['b'] if x['b']['i'] == t['rules'] else x['a']; i, rule, how = y['i'], y['rule'], 'two'
+    rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=y['why'], better=y.get('better'), r3=y.get('r3'), untranslated=n in UN,
+        readers=rd, objections=[F[n][r]['objection']['i'] for r in 'ab' if F[n][r].get('objection')] if n in F else [], sent=F[n]['third'] if n in F else [], script=t['rules'], script_rule=t['by'], script_full_stop_only=t['rules_dot'], live=t['now'], live_chapter=t['now_chapter'],
+        greek=t['greek'], words=' '.join(C[t['chapter']]['words'][i:i + 6])))
+# ---- the set as a whole
+bad = []; ns = [r['n'] for r in rows]
+if len(set(ns)) != len(ns): bad.append('a number twice')
+want = [g[0] for k in C if lo <= int(k.split('.')[0]) <= hi for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0]) and not g[2]]
+if [w for w in want if w not in ns]: bad.append(f'Greek lines 1, 5, 10 ... with no number: {[w for w in want if w not in ns]}')
+base = lambda r: C[r['chapter']]['base'] + r['i']; out = []; shared = []
+for p, r in zip(rows, rows[1:]):
+    if base(r) < base(p) or (base(r) == base(p) and not (p['untranslated'] or r['untranslated'])): bad.append(f"runs back or shares a word: {p['n']} {p['i']} {p['words']!r} / {r['n']} {r['i']}")
+    elif base(r) == base(p): (r if COL.search(p['n']) else p)['dropped'] = True; shared.append((p['n'], r['n']))
+for r in rows:
+    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']]: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
+key = lambda r: (int(re.match(r'\d+', r['n'])[0]), r['n'][3], int(re.sub(r'^\d+[ab]', '', r['n'])))
+if ns != [r['n'] for r in sorted(rows, key=key)]: bad.append('not in Bekker order')
+rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\x00'.join(prose.values()); at0, q = {}, 0
+for k, t in prose.items(): at0[k] = q; q += len(t) + 1
+for r in rows:
+    if r.get('dropped'): continue
+    t = prose[r['chapter']]; o = pos[r['chapter']][r['i']]
+    while o and t[o - 1] in '(\'"‘“[': o -= 1
+    w = t[o:].split()
+    for m in range(8, 40):
+        at = ' '.join(w[:m]); hits = [h.start() for h in rx(at).finditer(allp)]
+        if len(hits) == 1 or m >= len(w): break
+    if hits != [at0[r['chapter']] + o]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
+    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
+json.dump(rows, open(f'{HERE}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+open(f'{HERE}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the English Bekker numbers of {WK} ({cfg["name"]}), books {lo}-{hi}. Nothing reads this file.\n' + ''.join(out))
+S = [r for r in rows if r['how'] not in ('unsettled', 'chapter opening')]
+print(WK, f'books {lo}-{hi}:', len(rows), 'numbers;', len(bad), 'faults in the set'); [print('  FAULT', b) for b in bad]
+def tell(name, k, V=S):
+    d = [abs(r['i'] - r[k]) for r in V if r[k] is not None]; print(f'{name} ({len(d)}): same word {d.count(0)}, 1-2 {sum(1 <= v <= 2 for v in d)}, 3-5 {sum(3 <= v <= 5 for v in d)}, 6-11 {sum(6 <= v <= 11 for v in d)}, over 11 {sum(v > 11 for v in d)}, furthest {max(d)}')
+print('how settled:', dict(collections.Counter(r['how'] for r in rows))); print('unsettled', [r['n'] for r in rows if r['how'] == 'unsettled'])
+tell('against the live site', 'live'); tell('  column starts', 'live', [r for r in S if COL.search(r['n'])]); tell('against the script', 'script'); tell('against the script, full stop only', 'script_full_stop_only')
+print('better place than the rules’:', [(r['n'], r['rule'], r['i'], r['better']['i']) for r in rows if r['better'] and r['how'] != 'unsettled'])
+far = lambda r: r['script'] is not None and abs(r['i'] - r['script']) > 2
+print('script overturned (over 2 words), by its rule:', {q: f"{sum(r['script_rule'] == q and far(r) for r in S)} of {sum(r['script_rule'] == q for r in S)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')}, 'no script place', [r['n'] for r in S if r['script'] is None])
+print('not translated', [r['n'] for r in rows if r['untranslated']], '; left out of the anchors, their word being another number’s', [r['n'] for r in rows if r.get('dropped')])
+sys.exit(bool(bad))

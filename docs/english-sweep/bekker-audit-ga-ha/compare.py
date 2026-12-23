@@ -1,15 +1,19 @@
 """The two blind readings beside each other, one book. python3 -I compare.py KEY READ BOOK     (KEY and READ as prep.py wrote them)
 Writes KEY/first-BOOK.json: every number, what the two said, and why a third reader is wanted, if one is."""
-import collections, glob, json, re, sys
+import collections, glob, json, os, re, sys
 K, R, B = sys.argv[1:4]; T = [t for t in json.load(open(f'{K}/ticks.json')) if t['chapter'].split('.')[0] == B and not t['opening']]; ans = {'a': [], 'b': []}
 for f in sorted(glob.glob(f'{R}/packets/{B}-*.json')):
     s = re.search(r'packets/(.+)\.json', f)[1]
     for r in 'ab': ans[r] += json.load(open(f'{R}/answers/{s}-{r}.json'))
 A, Bb = ({x['n']: x for x in ans[r]} for r in 'ab'); assert set(A) == set(Bb) == {t['bekker'] for t in T}, 'not every number read twice'
+# numbers whose sentence count was corrected after the packet went out: read again where the count was used
+RE = set(json.load(open(f'{K}/recount.json'))) if os.path.exists(f'{K}/recount.json') else set()
 near = lambda i, j: i is not None and j is not None and abs(i - j) <= 2; out = []
 for t in T:
     n = t['bekker']; a, b = A[n], Bb[n]; d = abs(a['i'] - b['i']); why = []; stand = None; col = bool(re.search(r'[ab]1$', n)); oa, ob = a.get('objection'), b.get('objection')
-    if col and oa and ob and near(oa['i'], ob['i']): stand = oa['i'] if oa['i'] == t['rules'] or ob['i'] != t['rules'] else ob['i']      # both object to R3's word and agree on a better: theirs stands
+    recount = n in RE and {a['rule'], b['rule'], t['by']} & {'R3', 'R4', 'R5'}
+    if recount: why.append('recount')
+    if not recount and col and oa and ob and near(oa['i'], ob['i']): stand = oa['i'] if oa['i'] == t['rules'] or ob['i'] != t['rules'] else ob['i']      # both object to R3's word and agree on a better: theirs stands
     else:
         if d > 2: why.append('differ')
         if oa or ob: why.append('objection')
