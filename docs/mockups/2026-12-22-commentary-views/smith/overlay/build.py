@@ -137,6 +137,9 @@ for t,c,fold,cls in G:
 last=f'<section id="last"><h2>Bekker numbers <span>{len(ab)}</span></h2>{bekc}</section>'
 for k,v in dict(BODY=body,LAST=last).items(): page=page.replace('{{'+k+'}}',v)
 assert '{{' not in page; open(OUT+'/index.html','w').write(page)
+RULED={'a419':'of the organ. John, 2026-12-23: keep "of the organ" as printed'}
+for x in ITEMS:
+    if x['id'] in RULED: x['ruling']=RULED[x['id']]
 ids=[x['id'] for x in ITEMS]; assert len(ids)==len(set(ids)),[i for i in ids if ids.count(i)>1]
 json.dump(ITEMS,open(H+'/list.json','w'),ensure_ascii=False,indent=0); print(len(ITEMS),'cards',{k:sum(x['kind']==k for x in ITEMS) for k in dict.fromkeys(x['kind'] for x in ITEMS)},pics,'pictures',sum(os.path.getsize(f'{OUT}/{f}') for f in os.listdir(OUT))//1024,'KB')
 # the same page in one file, to send

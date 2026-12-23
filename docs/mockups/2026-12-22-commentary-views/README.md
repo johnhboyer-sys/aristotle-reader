@@ -80,6 +80,8 @@ The biggest group is not in the words. The English columns start at a guessed se
 
 John: "put up an artifact review page and use my overlay tool for this", "For OCR correction". Private page: https://claude.ai/artifact/BdumSZJ1Gv1GiR6hNYX85q. Nothing is approved and no site data is changed. Answers are saved in the page under `answers/<card id>`; the last button writes `answers/rest` with the ids it accepts. A card's own answer wins over `rest`.
 
+**419a15 is ruled.** John, 2026-12-23: "keep "of the organ" as printed". The site keeps "the object of the organ". Do not change it back to "to".
+
 John, 2026-12-23: "The buttons are still confusing. Label them based on what would be used." Each button now shows its reading, the print first. The stored values did not change: `accept` is still the proposed reading and `reject` the one on the site. The last button now covers only the 107 plain slips, not the six judgement cards, the italics or the Bekker numbers.
 
 - `smith/overlay/prep.py` makes the tool's input. Letter places come from archive.org's own OCR of the scan (`worksofaristotle03arisuoft_chocr.html.gz`), so Kraken was not needed. Only text lines are pasted onto a white page: running heads, chapter numbers, footnotes and the numbers in the margin are left out. Raised note numbers in the text stay, and show blue.
