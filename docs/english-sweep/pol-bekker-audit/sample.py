@@ -4,7 +4,7 @@ import json, random, sys
 O, A, RF = sys.argv[1:4]; N = next((int(x) for x in sys.argv[4:] if x.isdigit()), 60); R = json.load(open(RF)); C = json.load(open(f'{O}/chapters.json')); RD = 2 if '--again' in sys.argv else 1; g = random.Random(20261223 if RD == 1 else 20261224)
 if RD == 2: OLD = set(json.load(open(f'{A}/packets/s1.json')))      # a second check, after a rereading: none of the first check's numbers
 else: OLD = set()
-CK = [r for r in R if r['how'] not in ('unsettled', 'open R3', 'John') and r['n'] not in OLD]; pick = sorted(g.sample([r['n'] for r in CK], N), key=[r['n'] for r in R].index); D = {r['n']: r for r in R}; pick = [D[n] for n in pick]
+CK = [r for r in R if r['how'] not in ('unsettled', 'open R3', 'no English', 'John') and r['n'] not in OLD]; pick = sorted(g.sample([r['n'] for r in CK], N), key=[r['n'] for r in R].index); D = {r['n']: r for r in R}; pick = [D[n] for n in pick]
 if '--score' in sys.argv:
     Y = {x['n']: x for x in json.load(open(f'{A}/answers/s{RD}-a.json'))}; bad = []; same = 0
     for r in pick:

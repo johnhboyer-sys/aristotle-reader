@@ -12,7 +12,7 @@ for f in glob.glob(f'{A}/answers/t*-c.json'): Y.update({x['n']: x for x in json.
 out = {}
 for r in R:
     n = r['n']; c = C[r['chapter']]; why = []
-    if r['how'].startswith(('two, across', 'order')) or r['rule'].startswith('R3') or 'chapter opening' in r['how']: continue
+    if r['how'].startswith(('two, across', 'order', 'no English')) or r['rule'].startswith('R3') or 'chapter opening' in r['how']: continue
     L = [g[0] for g in c['greek']]; G = c['greek'][L.index(n)]; tok = dict(map(lambda x: (x[0], x[1]), c['tok']))
     if r['rule'] in ('R1', 'R2', 'R6'):
         q = r7(c, n, r['i'])

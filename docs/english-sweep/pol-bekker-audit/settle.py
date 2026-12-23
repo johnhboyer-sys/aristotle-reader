@@ -28,6 +28,7 @@ for f in sorted(glob.glob(f'{A}/answers/[rq][0-9]*-[abc].json')): Z.setdefault(f
 AG = {n for n in AG if n in F and all(n in Z.get(r, {}) for r in 'ab')} if '--partial' in sys.argv else {n for n in AG if n in F}
 assert all(n in Z.get(r, {}) for n in AG for r in 'ab'), 'a number to be read again has not been read twice'
 apart = [n for n in AG if n not in Z.get('c', {}) and (abs(Z['a'][n]['i'] - Z['b'][n]['i']) > 2 or not Z['a'][n]['settled'] or not Z['b'][n]['settled'])]; assert not apart, f'read again and still apart: {apart}'
+GAP = {'ross': ('1311b10', '1311b15', '1311b20')}.get(SLOT, ())      # Ellis leaves out 1311b6-23 (dots in his text): these have no English to stand on, and get no phrase
 rows = []
 for t in T:
     n = t['bekker']; x = F[n]; y = third.get(n); a, b = x['a'], x['b']; col = n.endswith(('a1', 'b1')); obj = [z['objection'] for z in (a, b) if z.get('objection')]; bet = None; W = C[t['chapter']]['words']
@@ -48,6 +49,7 @@ for t in T:
     if n in X['a']:
         a, b = X['a'][n], X['b'][n]; assert abs(a['i'] - b['i']) <= 2, (n, 'the two readers of the chapter breaks differ'); g = a['i']; ch = [k for k in C if k[0] == ch[0] and C[k]['base'] <= g][-1]
         i, rule, how, why, bet, obj = g - C[ch]['base'], a['rule'], 'two, across a chapter break', a['why'], a.get('objection') and b.get('objection'), []; W = C[ch]['words']; bet = bet and dict(bet, i=bet['i'] - C[ch]['base'])
+    if n in GAP: how, why, bet = 'no English', 'Ellis leaves out the English of 1311b6-23', None
     if n in LATER: i, rule, why = LATER[n]['i'], LATER[n]['rule'], LATER[n]['why']; how = LATER[n].get('how', 'end check'); bet = None
     rows.append(dict(n=n, chapter=ch, greek_chapter=t['chapter'], g=C[ch]['base'] + i, i=i, words=' '.join(W[i:i + 6]), rule=rule, how=how, why=why, better=bet, readers=[a['i'], b['i']], free=[a['free'], b['free']], objections=[[o['i'], o['why']] for o in obj],
         r3=y['i'] if y and y['rule'] == 'R3' else a['i'] if a['rule'] == 'R3' else None, today=None if t['now'] is None else t['now'] + C[t['chapter']]['base'] - C[ch]['base'], today_real=t['real'], script=t['rules'], script_rule=t['by'], script_full_stop=t['rules_plain'], script_full_stop_rule=t['by_plain'], sent=x['third'], greek=t['greek']))
@@ -57,12 +59,13 @@ want = [l for l in spine if re.fullmatch(r'\d+[ab](1|\d*[05])', l)]; miss = [w f
 if miss: bad.append(f'Greek lines with no number: {miss}')
 if len(set(ns)) != len(ns): bad.append('a number twice')
 if [IX[n] for n in ns] != sorted(IX[n] for n in ns): bad.append('not in Bekker order')
-back = [(p['n'], p['i'], p['how'], r['n'], r['i'], r['how']) for p, r in zip(rows, rows[1:]) if p['chapter'][0] == r['chapter'][0] and r['g'] <= p['g']]
+back = [(p['n'], p['i'], p['how'], r['n'], r['i'], r['how']) for p, r in zip([x for x in rows if x['how'] != 'no English'], [x for x in rows if x['how'] != 'no English'][1:]) if p['chapter'][0] == r['chapter'][0] and r['g'] <= p['g']]
 if back: bad.append(f'runs backwards or shares a word: {back}')
 for r in rows:
     if r['n'] not in [g[0] for g in C[r['chapter']]['greek']] and 'chapter break' not in r['how']: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = []
 for r in rows:
+    if r['how'] == 'no English': continue
     k = r['chapter']; s = prose[k]; o = pos[k][r['i']]
     while o and s[o - 1] in '(\'"‘“[': o -= 1
     w = s[o:].split()
@@ -75,9 +78,9 @@ for r in rows:
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
 json.dump(rows, open(f'{OUT}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(f'{OUT}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the Bekker numbers of {NAME.title()}\'s Politics, books {BK[0]}-{BK[-1]} (audit of 2026-12). Nothing reads this file.\n' + ''.join(out))
-assert [str(e['bekker']) for e in yaml.safe_load(open(f'{OUT}/anchors-proposed.yaml', encoding='utf-8'))] == ns
+assert [str(e['bekker']) for e in yaml.safe_load(open(f'{OUT}/anchors-proposed.yaml', encoding='utf-8'))] == [r['n'] for r in rows if r['how'] != 'no English']
 Cn = collections.Counter; print(NAME, 'books', BK, len(rows), 'numbers;', len(bad), 'faults in the set'); [print('  FAULT', z) for z in bad]
-OPEN = ('unsettled', 'open R3')
+OPEN = ('unsettled', 'open R3', 'no English')
 def tell(name, key, rs):
     d = [abs(r['i'] - r[key]) for r in rs if r['how'] not in OPEN and r[key] is not None]; print(f"  {name}: {len(d)} compared; same word {sum(v == 0 for v in d)}, 1-2 {sum(1 <= v <= 2 for v in d)}, 3-5 {sum(3 <= v <= 5 for v in d)}, 6-11 {sum(6 <= v <= 11 for v in d)}, over 11 {sum(v > 11 for v in d)}, furthest {max(d)}")
 print('how settled:', dict(Cn(r['how'] for r in rows))); tell('against today', 'today', rows); tell('against the script', 'script', rows); tell('against the script, full stop only', 'script_full_stop', rows)
