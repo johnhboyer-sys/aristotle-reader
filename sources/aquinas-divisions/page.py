@@ -33,31 +33,35 @@ def span(work, a, b):
     return f'{x} – {y}'
 
 
+def rows(w, nodes, paras):
+    idx = {p['k']: i for i, p in enumerate(paras)}
+    out = []
+    for i, n in enumerate(nodes):
+        if n.get('reached'):
+            out.append([n['depth'], n['en'], n['reached'], '', int(n['broad']), 0, n['la'], n.get('ibi') or '', n['said'], ''])
+            continue
+        end = len(paras) - 1
+        for m in nodes[i + 1:]:
+            if m['depth'] <= n['depth'] and not m.get('reached'):
+                end = max(idx[n['first']], idx[m['first']] - 1)
+                break
+        rng = span(w, n['lectio'] if n['lectio'] != 'pr' else 'pr', paras[end]['lectio'])
+        out.append([n['depth'], n['en'], rng, n.get('from') or '', int(n['broad']), int(bool(n.get('arg'))),
+                    n['la'], n.get('ibi') or '', n['said'], n.get('unsure') or ''])
+    return out
+
+
 def main(src=HERE, dest=HERE / 'page'):
     dest.mkdir(exist_ok=True)
     counts = {}
     for w, _ in WORKS:
         nodes = json.load(open(src / f'{w}.json', encoding='utf-8'))
-        paras = json.load(open(HERE / f'in/{w}.json', encoding='utf-8'))
-        idx = {p['k']: i for i, p in enumerate(paras)}
-        rows = []
-        for i, n in enumerate(nodes):
-            if n.get('reached'):
-                rows.append([n['depth'], n['en'], n['reached'], '', int(n['broad']), 0, n['la'], n.get('ibi') or '', n['said'], ''])
-                continue
-            end = len(paras) - 1
-            for m in nodes[i + 1:]:
-                if m['depth'] <= n['depth'] and not m.get('reached'):
-                    end = max(idx[n['first']], idx[m['first']] - 1)
-                    break
-            rng = span(w, n['lectio'] if n['lectio'] != 'pr' else 'pr', paras[end]['lectio'])
-            rows.append([n['depth'], n['en'], rng, n.get('from') or '', int(n['broad']), int(bool(n.get('arg'))),
-                         n['la'], n.get('ibi') or '', n['said'], n.get('unsure') or ''])
-        (dest / f'{w}.json').write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-        counts[w] = [len(rows), sum(r[4] for r in rows), sum(1 for r in rows if r[9])]
-    html = (HERE / 'page-template.html').read_text(encoding='utf-8')
-    html = html.replace('/*WORKS*/', json.dumps([[w, t, *counts[w]] for w, t in WORKS], ensure_ascii=False))
-    (dest / 'index.html').write_text(html, encoding='utf-8')
+        table = rows(w, nodes, json.load(open(HERE / f'in/{w}.json', encoding='utf-8')))
+        (dest / f'{w}.json').write_text(json.dumps(table, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        counts[w] = [len(table), sum(r[4] for r in table), sum(1 for r in table if r[9])]
+    text = (HERE / 'page-template.html').read_text(encoding='utf-8')
+    text = text.replace('/*WORKS*/', json.dumps([[w, t, *counts[w]] for w, t in WORKS], ensure_ascii=False))
+    (dest / 'index.html').write_text(text, encoding='utf-8')
     print(counts)
 
 

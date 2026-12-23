@@ -1,6 +1,6 @@
 """The owner's taps -> applied.json: python3 -I take.py SAVED.json DATE [--write]
 
-SAVED.json holds what the rulings page saved: {"rulings": {"q1": {"choice": "A"}}, "findings": {"EN-1_3": {"choice":
+SAVED.json holds what the question pages (rulings) and the cards page (findings, bulk) saved, put together by hand: {"rulings": {"q1": {"choice": "A"}}, "findings": {"EN-1_3": {"choice":
 "accept"}}, "bulk": {"EN": {"ids": [...]}}}. Without --write it only says what it would take. A finding's own ruling stands
 before a bulk one; a rejected finding is not taken; one that falls away with an answer, or that only an answer settles, is
 named and left. Entries already in applied.json stay. assemble.py then applies them, or refuses.
@@ -35,7 +35,7 @@ def take(saved, date, findings, questions, applied):
             left[why].append(f['finding'])
         elif i in said and f['finding'] not in have:
             new.append(f['finding'])
-    return [{'take': t, 'by': 'John', 'date': date, 'where': 'the rulings page'} for t in new], left
+    return [{'take': t, 'by': 'John', 'date': date, 'where': 'its question page' if t in questions else 'the cards page'} for t in new], left
 
 
 def main(argv):

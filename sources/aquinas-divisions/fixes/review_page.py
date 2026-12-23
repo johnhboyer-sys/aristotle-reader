@@ -1,9 +1,8 @@
 """The page on which the owner rules: python3 -I review_page.py -> ../page/review/index.html, cards.json (not tracked).
 
-The questions, each with its choices drawn as outlines (questions-shown.json) and the number of parts each choice touches
-(counted from questions.json), then a card for each finding that no question settles: where it stands, the Latin,
-what is there now, what would stand there, and what is recommended. The page saves to its own database:
-rulings/<q1..q5> {choice}, findings/<ref, with _ for #> {choice: accept|reject}, bulk/<work> {ids}: one tap for
+A card for each finding that no general question settles: where it stands, the Latin, what is there now, what would stand
+there, and what is recommended. The questions have a page each (question_pages.py). The page saves to its own database:
+findings/<ref, with _ for #> {choice: accept|reject}, bulk/<work> {ids}: one tap for
 all the findings of a work it names. A finding's own ruling stands before a bulk one. take.py turns them into applied.json.
 """
 import json
@@ -16,7 +15,7 @@ from page import ROMAN, WORKS  # noqa: E402
 
 FIELDS = {'la': 'Words quoted', 'ibi': 'Cue', 'said': 'Where he says it', 'first': 'Where the part begins',
           'broad': 'In the broad outline', 'arg': 'Listed in a counted series', 'unsure': 'Doubt noted'}
-NUM = 'no one two three four five six seven eight nine ten eleven'.split()
+FALLS = {'1A': 'counted arguments are listed with their parts beneath (14 A)', '1C': 'counted arguments are listed and their parts dropped (14 C)'}
 
 
 def load(name):
@@ -58,32 +57,9 @@ def lines(ops, nodes):
     return out
 
 
-def effect(ops):
-    n = {'headings changed': set(), 'parts added': set(), 'parts dropped': set(), 'parts moved': set()}
-    every = set()
-    for w, steps in ops.items():
-        for o in steps:
-            key = (w, o.get('id') or o['node']['id'])
-            every.add(key)
-            what = {'add': 'parts added', 'drop': 'parts dropped', 'move': 'parts moved'}.get(o['op'])
-            if what or 'en' in o['to']:
-                n[what or 'headings changed'].add(key)
-    if not every:
-        return 'Changes nothing in the drafts.'
-    word = lambda c, s: f'{c} {s.replace("parts", "part").replace("headings", "heading") if c == 1 else s}'
-    bits = ', '.join(word(len(v), k) for k, v in n.items() if v)
-    works = f'{NUM[len(ops)]} work{"s" if len(ops) > 1 else ""}'
-    return f'Touches {word(len(every), "parts")} in {works}' + (f': {bits}.' if bits else '.')
-
-
 def main():
-    findings, questions, shown = load('findings.json'), load('questions.json'), load('questions-shown.json')
+    findings = load('findings.json')
     review = {f['n']: f for f in json.load(open(HERE.parent / 'review/findings.json', encoding='utf-8'))}
-    for q in shown:
-        settles = sum(1 for f in findings if str(f.get('question')) == q['id'][1])
-        q['settles'] = settles
-        for o in q['opts']:
-            o['effect'] = effect(questions[q['id'][1] + o['k']]['ops'])
     cards = []
     for work, title in WORKS:
         nodes = {n['id']: n for n in json.load(open(HERE.parent / f'{work}.json', encoding='utf-8'))}
@@ -101,16 +77,17 @@ def main():
                           'place': place(work, r['key']), 'group': 'judge' if f['verdict'] != 'right' else work,
                           'yes': f['verdict'] == 'right' or f.get('lean') == 'accept', 'doubt': f['verdict'] == 'doubtful',
                           'why': f['reason'], 'la': la, 'steps': lines(f['ops'], nodes),
-                          'gone': [k for k, v in f.get('when', {}).items() if not v]})
+                          'gone': [FALLS[k] for k, v in f.get('when', {}).items() if not v]})
     waiting = [f['finding'] for f in findings if f['verdict'] == 'question' and not f.get('question')]
-    if waiting or len(cards) + sum(q['settles'] for q in shown) != len(findings):
-        sys.exit(f'{len(findings)} findings, and {len(cards)} cards + {[q["settles"] for q in shown]} settled by a question')
+    settled = sum(1 for f in findings if f['verdict'] == 'question')
+    if waiting or len(cards) + settled != len(findings):
+        sys.exit(f'{len(findings)} findings, and {len(cards)} cards + {settled} settled by a question')
     out = HERE.parent / 'page/review'
     out.mkdir(parents=True, exist_ok=True)
-    (out / 'cards.json').write_text(json.dumps({'questions': shown, 'cards': cards}, ensure_ascii=False, separators=(',', ':')),
+    (out / 'cards.json').write_text(json.dumps({'cards': cards}, ensure_ascii=False, separators=(',', ':')),
                                     encoding='utf-8')
     (out / 'index.html').write_text((HERE / 'review-template.html').read_text(encoding='utf-8'), encoding='utf-8')
-    print(f'{len(shown)} questions settle {sum(q["settles"] for q in shown)} findings; {len(cards)} cards, '
+    print(f'{settled} findings wait on a question; {len(cards)} cards, '
           f'{sum(1 for c in cards if c["group"] == "judge")} of them to judge; {(out / "cards.json").stat().st_size} bytes')
 
 

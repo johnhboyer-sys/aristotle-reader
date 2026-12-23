@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Aquinas's divisions, rulings</title>
-<meta name="claude:search" content="A review page for the draft outlines of Aquinas's commentaries on Aristotle. It asks five questions with the choices drawn as outlines, then shows a card for each proposed correction with the Latin, what is there now, and what is proposed. The reader taps Accept or Reject, and each tap is saved. White page, black type, red marks.">
+<meta name="claude:search" content="A review page for the draft outlines of Aquinas's commentaries on Aristotle. It shows a card for each proposed correction with the Latin, what is there now, and what is proposed. The reader taps Accept or Reject, and each tap is saved. White page, black type, red marks.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -39,16 +39,6 @@ dd{margin:0}
 .two button{text-align:center;min-height:50px}
 .two .rec{border-color:var(--red);color:var(--red)}
 [aria-pressed=true],.two button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--bg)}
-.opts{display:grid;gap:8px;margin:10px 0}
-.opts details{border:1px solid var(--rule);border-radius:6px;padding:0 10px}
-.opts summary{min-height:44px;padding:9px 0;cursor:pointer;color:var(--mute);font-size:16px}
-.opt{border-top:1px solid var(--rule);padding-top:12px}
-.opt>button{width:100%;margin:6px 0}
-.ol{padding-bottom:8px}
-.r{display:flex;justify-content:space-between;gap:10px;padding:3px 0;font-size:16px}
-.r.b .h{font-weight:600}.r.arg .h{font-style:italic}.r.new{font-weight:400}.r.new .h{color:var(--red)}.r.gone .h{text-decoration:line-through;color:var(--mute)}
-.r span:last-child{color:var(--mute);white-space:nowrap}
-.tag{display:block;font-size:15px;font-weight:400}
 .done .body{display:none}
 .line{display:flex;gap:10px;justify-content:space-between;align-items:center}
 .line b{color:var(--red);font-weight:500}
@@ -69,24 +59,12 @@ dd{margin:0}
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=s=>esc(s).replace(/_([^_]+)_/g,'<i>$1</i>');
-let Q=[],C=[],db=null,ready=false,view='q',busy=new Set(),err={},open=new Set(),ask=false;
-const S={rulings:{},findings:{},bulk:{}};
+let C=[],db=null,ready=false,view='judge',busy=new Set(),err={},open=new Set(),ask=false;
+const S={findings:{},bulk:{}};
 const bulkIds=w=>new Set(S.bulk[w]?.ids||[]);
 const ruled=c=>S.findings[c.id]?.choice||(bulkIds(c.work).has(c.id)?'accept':'');
-const away=c=>c.gone.find(k=>S.rulings['q'+k[0]]?.choice===k[1]);
 const can=()=>db&&ready;
 const latin=la=>`<blockquote>${la.map(([k,t])=>`<p><span class="k">${esc(k)}</span><span class="la" lang="la">${esc(t)}</span></p>`).join('')}</blockquote>`;
-const outline=rs=>'<div class="ol">'+rs.map(([d,h,rg,k,m,tag])=>`<div class="r ${k} ${m}" style="padding-left:${d*14}px"><span class="h">${fmt(h)}${tag?`<span class="tag">${esc(tag)}</span>`:''}</span><span>${esc(rg)}</span></div>`).join('')+'</div>';
-function question(q,i){
-  const ch=S.rulings[q.id]?.choice,o=q.opts.find(x=>x.k===ch),shut=ch&&!open.has(q.id);
-  return `<article id="${q.id}" class="${shut?'done':''}"><h2>${i+1}. ${fmt(q.title)}</h2>
-  ${shut?`<div class="line"><span>Your answer: <b>${esc(ch+'. '+o.label)}</b></span><button data-open="${q.id}">Change</button></div>`:''}
-  <div class="body"><p>${fmt(q.ask)}</p><p class="mute small">${fmt(q.where)}</p>${latin(q.latin)}
-  <p>I recommend <b>${q.rec[0]}</b>. ${fmt(q.rec[1])}${q.settles?` Any answer settles ${q.settles} of the review’s findings.`:''}</p>
-  <div class="opts">${q.opts.map(x=>`<div class="opt"><p>${fmt(x.say)} <span class="mute">${esc(x.effect)}</span></p>
-   <details><summary>The outline under ${x.k}</summary>${outline(x.rows)}</details>
-   <button data-doc="rulings/${q.id}" data-v="${x.k}" aria-pressed="${ch===x.k}" ${can()&&!busy.has('rulings/'+q.id)?'':'disabled'}>${x.k}. ${esc(x.label)}</button></div>`).join('')}</div>
-  ${err['rulings/'+q.id]?'<p class="err">Not saved. Tap again.</p>':''}</div></article>`}
 function card(c){
   const v=ruled(c),shut=v&&!open.has(c.id),path='findings/'+c.id,n=c.steps.length,off=can()&&!busy.has(path)?'':'disabled';
   const step=([w,a,b])=>`<div><dt>${fmt(w)}</dt>${a==null?'':`<dd class="now">${fmt(a)}</dd>`}${b==null?'':`<dd class="new">${fmt(b)}</dd>`}</div>`;
@@ -94,20 +72,20 @@ function card(c){
   ${shut?`<div class="line"><span><b>${v==='accept'?'Accepted':'Rejected'}</b> <span class="mute small ref">${esc(c.ref)}</span></span><button data-open="${c.id}">Change</button></div>`:''}
   <div class="body"><p>I would ${c.yes?'accept':'<b>reject</b>'} this${c.doubt?', with some doubt':''}. ${fmt(c.why)} <span class="mute small ref">${esc(c.ref)}</span></p>${latin(c.la)}
   <dl>${c.steps.slice(0,6).map(step).join('')}</dl>${n>6?`<details><summary class="mute">The other ${n-6} changes on this card</summary><dl>${c.steps.slice(6).map(step).join('')}</dl></details>`:''}
-  ${c.gone.length?`<p class="mute small">This falls away if you answer ${c.gone.join(' or ')}.</p>`:''}
+  ${c.gone.length?`<p class="mute small">This falls away if ${esc(c.gone.join(', or if '))}.</p>`:''}
   <div class="two">${[['accept','Accept',c.yes],['reject','Reject',!c.yes]].map(([k,t,r])=>`<button data-doc="${path}" data-v="${k}" class="${r?'rec':''}" aria-pressed="${v===k}" ${off}>${t}</button>`).join('')}</div>
   ${err[path]?'<p class="err">Not saved. Tap again.</p>':''}</div></article>`}
-const inView=()=>C.filter(c=>c.group===view&&!away(c));
+const inView=()=>C.filter(c=>c.group===view);
 const rest=()=>inView().filter(c=>c.yes&&!ruled(c));
 function all(){
-  if(view==='q'||view==='judge')return'';
+  if(view==='judge')return'';
   const n=rest().length,b=bulkIds(view),w=C.find(c=>c.work===view).title,p='bulk/'+view,off=can()&&!busy.has(p)?'':'disabled';
   if(!n&&!b.size)return'';
   return `<div class="all" id="all">${n?`<p>I checked these ${n} against the Latin and think them plainly right. You can go through them, or accept them together.</p>
   ${ask?`<button data-bulk="yes" ${off}>Yes, accept all ${n}</button> <button data-bulk="no">No</button>`:`<button data-bulk="ask" ${off}>Accept the ${n} left in ${esc(w)}</button>`}`:''}
   ${b.size?`<p class="mute">You accepted ${b.size} here together.</p><button data-bulk="undo" ${off}>Undo that</button>`:''}${err[p]?'<p class="err">Not saved. Tap again.</p>':''}</div>`}
 function groups(){
-  const g=[['q','The five questions',Q.length,Q.filter(q=>S.rulings[q.id]?.choice).length]],a=(k,t)=>{const l=C.filter(c=>c.group===k&&!away(c));if(l.length)g.push([k,t,l.length,l.filter(ruled).length])};
+  const g=[],a=(k,t)=>{const l=C.filter(c=>c.group===k);if(l.length)g.push([k,t,l.length,l.filter(ruled).length])};
   a('judge','Doubtful or wrong');for(const c of C)if(c.group!=='judge'&&!g.some(x=>x[0]===c.group))a(c.group,c.title);
   return g}
 function head(){
@@ -119,7 +97,7 @@ function head(){
 let last='';
 function draw(force){   // only the articles that changed are replaced
   head();
-  const items=view==='q'?Q.map(question):[all(),...inView().map(card)].filter(Boolean),key=view+'|'+items.length+(items[0]||'').slice(0,40);
+  const items=[all(),...inView().map(card)].filter(Boolean),key=view+'|'+items.length+(items[0]||'').slice(0,40);
   const L=$('list');
   if(force||key!==last||L.children.length!==items.length){L.innerHTML=items.join('');[...L.children].forEach((e,i)=>e._h=items[i])}
   else items.forEach((h,i)=>{const e=L.children[i];if(e._h===h)return;const t=document.createElement('template');t.innerHTML=h;const x=t.content.firstElementChild;
@@ -141,10 +119,9 @@ $('list').addEventListener('click',async e=>{
   const old=[...bulkIds(view)],ids=k==='undo'?[]:[...new Set([...old,...rest().map(c=>c.id)])];
   await save('bulk/'+view,{ids,at:new Date().toISOString()});ask=false;draw(true)});
 $('pick').onchange=e=>{view=e.target.value;ask=false;draw(true);scrollTo(0,0);history.replaceState(null,'','#'+view)};
-addEventListener('claude:export',e=>{e.detail.setRows('#list',[...Q.map(q=>({Item:q.title,Latin:q.latin.map(x=>x[1]).join(' | '),Proposed:q.opts.map(o=>`${o.k}. ${o.label} (${o.effect})`).join(' | '),Ruling:S.rulings[q.id]?.choice||''})),
-  ...C.map(c=>({Item:`${c.ref}: ${c.title}, ${c.place}`,Latin:c.la.map(x=>x[1]).join(' | '),Proposed:c.steps.map(([w,a,b])=>`${w}: ${a??''} → ${b??''}`).join(' | '),Ruling:ruled(c)}))])});
+addEventListener('claude:export',e=>{e.detail.setRows('#list',C.map(c=>({Item:`${c.ref}: ${c.title}, ${c.place}`,Latin:c.la.map(x=>x[1]).join(' | '),Proposed:c.steps.map(([w,a,b])=>`${w}: ${a??''} → ${b??''}`).join(' | '),Ruling:ruled(c)})))});
 (async()=>{
-  try{const d=await(await fetch('cards.json')).json();Q=d.questions;C=d.cards}catch(e){$('list').innerHTML='<p class="err">The cards could not be loaded. Open the page again.</p>';return}
+  try{const d=await(await fetch('cards.json')).json();C=d.cards}catch(e){$('list').innerHTML='<p class="err">The cards could not be loaded. Open the page again.</p>';return}
   const h=location.hash.slice(1);if(C.some(c=>c.group===h))view=h;draw(true);
   $('say').textContent='Looking for your saved rulings…';
   const late=setTimeout(()=>{if(!ready)$('say').textContent='Your saved rulings have not loaded, so nothing can be saved yet. You can still answer in the chat.'},10000);
@@ -155,7 +132,7 @@ addEventListener('claude:export',e=>{e.detail.setRows('#list',[...Q.map(q=>({Ite
     if(s.metadata?.fromCache&&!got.has(k)&&!s.docs.length)return;
     if(!s.metadata?.fromCache)got.add(k);
     S[k]=Object.fromEntries(s.docs.filter(d=>d.exists).map(d=>[d.id,d.data()]));
-    if(got.size===3&&!ready){ready=true;clearTimeout(late);$('say').textContent=''}
+    if(got.size===2&&!ready){ready=true;clearTimeout(late);$('say').textContent=''}
     draw()},()=>{ready=false;clearTimeout(late);$('say').textContent='The page lost its saved rulings. Open it again before you go on.';draw()});
 })();
 }

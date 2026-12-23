@@ -17,7 +17,7 @@
   "opts": [
    {
     "k": "A",
-    "label": "Listed; the member keeps its parts",
+    "label": "Listed, with its parts beneath",
     "say": "\"First argument\", \"Second argument\", as rule 2 heads them, and Aquinas's three parts of the second argument stay beneath it.",
     "rows": [
      [
@@ -185,7 +185,7 @@
    },
    {
     "k": "C",
-    "label": "Listed; the member's parts dropped",
+    "label": "Listed, its parts dropped",
     "say": "The De anima's shape: listed members have nothing under them, so Aquinas's division of the second argument is not shown.",
     "rows": [
      [
@@ -262,28 +262,12 @@
    [
     "Anonymous, II.1",
     "nunc in secundo libro determinat de generatione et corruptione in speciali, scilicet de generatione et corruptione elementorum"
-   ],
-   [
-    "Aquinas, Int 2.2.1",
-    "secundo de illis in quibus subiicitur nomen finitum universaliter sumptum; ibi: similiter autem se habent"
-   ],
-   [
-    "Cajetan, II.3",
-    "hic intendit distinguere enunciationes, in quibus subiicitur nomen finitum universaliter sumptum"
-   ],
-   [
-    "Aquinas, Pol 3.1.1",
-    "In secunda determinat de singulis earum, in quarto libro … in secunda docet qualiter optima politia sit instituenda, in principio septimi libri"
-   ],
-   [
-    "Peter of Auvergne, IV.1 and VII.1",
-    "prosequitur de aliis politiis … intendit nunc declarare quomodo et ex quibus instituenda est simpliciter optima"
    ]
   ],
   "opts": [
    {
     "k": "A",
-    "label": "Left out (as drafted)",
+    "label": "Left out",
     "say": "The outline ends where Aquinas's text ends; his plan shows only as single-child levels.",
     "rows": [
      [
@@ -325,7 +309,7 @@
    },
    {
     "k": "B",
-    "label": "Shown, pointing to the continuation",
+    "label": "Shown, pointing to the continuator",
     "say": "The parts Aquinas announces go in, in his words and with his cue, and lead to the continuator's lectures. They are not divided further (the continuators' own divisions are not drafted).",
     "rows": [
      [
@@ -383,7 +367,7 @@
    },
    {
     "k": "C",
-    "label": "Shown, marked only as not reached",
+    "label": "Shown, marked “not reached by Aquinas”",
     "say": "The parts Aquinas announces go in, but lead nowhere: the outline stays within Aquinas's own text.",
     "rows": [
      [
@@ -459,7 +443,7 @@
   "opts": [
    {
     "k": "A",
-    "label": "Not a part (as drafted)",
+    "label": "Not a part",
     "say": "Rule 1 as written: no announcement, no part. The summary is read inside the last part. The 8 already made parts come out. Closings he counts in a division stay, and so does Metaphysics I, lect. 9 (1.9.12), which he divides himself.",
     "rows": [
      [
@@ -501,7 +485,7 @@
    },
    {
     "k": "B",
-    "label": "A part, as the last of its stretch",
+    "label": "A part, the last of its stretch",
     "say": "Aquinas's \"ultimo\" is taken as a division word: the summary becomes the last part of what it sums up.",
     "rows": [
      [
@@ -551,7 +535,7 @@
   ],
   "rec": [
    "A",
-   "His division never counted it. The case for B is that he does say here what Aristotle does."
+   "His division never counted it."
   ]
  },
  {
@@ -576,7 +560,7 @@
   "opts": [
    {
     "k": "A",
-    "label": "Book XII's plan (as drafted)",
+    "label": "Book XII’s plan",
     "say": "Book XI is a summary; Book XII is one part, divided as Book XII divides itself. The separate substances sit five levels down.",
     "rows": [
      [
@@ -667,7 +651,7 @@
    },
    {
     "k": "B",
-    "label": "Book XI's plan",
+    "label": "Book XI’s plan",
     "say": "Two parts, as 11.1.1 states: the summary runs to XII.4, and the inquiry into the separate substances stands at the second level. Book XII's own division is split between them.",
     "rows": [
      [
@@ -766,7 +750,7 @@
   ],
   "rec": [
    "B",
-   "It is his one plan that covers both books. It does split Book XII’s own division. The reviewer leaned to A."
+   "It is his one plan that covers both books."
   ]
  },
  {
@@ -843,7 +827,7 @@
    },
    {
     "k": "C",
-    "label": "Enunciation (as drafted)",
+    "label": "Enunciation",
     "say": "Nothing changes.",
     "rows": [
      [

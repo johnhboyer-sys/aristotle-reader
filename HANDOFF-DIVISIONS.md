@@ -1,6 +1,6 @@
 # Handoff: Aquinas's divisions of his other eleven commentaries
 
-Written 2026-12-22. Branch `claude/gifted-hawking-miqo0s`, taken from `claude/charming-pasteur-j0kmh9`; never main, and main is not merged into it. The wider commentary track is `HANDOFF-COMMENTARY.md`. This file covers only the provisional divisions of Int, APo, Phys, Cael, GC, Mete, Sens, Mem, Meta, EN, and Pol. The De anima division is done and lives in `sources/aquinas-da/division/berquist/`. Everything here is in `sources/aquinas-divisions/`, whose README says what each file is.
+Written 2026-12-23. Branch `claude/gifted-hawking-miqo0s`, taken from `claude/charming-pasteur-j0kmh9`; never main, and main is not merged into it. The wider commentary track is `HANDOFF-COMMENTARY.md`. This file covers only the provisional divisions of Int, APo, Phys, Cael, GC, Mete, Sens, Mem, Meta, EN, and Pol. The De anima division is done and lives in `sources/aquinas-da/division/berquist/`. Everything here is in `sources/aquinas-divisions/`, whose README says what each file is.
 
 ## Where it stands
 
@@ -12,11 +12,23 @@ Written 2026-12-22. Branch `claude/gifted-hawking-miqo0s`, taken from `claude/ch
   - 2 are wrong (`SensMem-Sens#13`, `Meta-3#13`).
 - **The mechanism for changes of structure is written and tested** (`fixes/structure.py`, `fixes/test_structure.py`).
 - **The exact steps of every answer are written** (`fixes/questions.json`). Every combination of answers was tried with all the findings at once, and every finding alone under each answer. All pass the checks.
-- **The rulings page is up:** https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL (slug `f4892703-0a4d-45cc-b699-94f26d6ece1f`). It has the five questions and 375 cards. The older questions page (slug `b2b7cdf0-5558-478a-983d-bce9bd028d17`) held no answers; it now points to the new one and saves nothing.
+- **Each question has a page of its own**, because John wants one question to an artifact. All are private to him. An answer is stored in that page's own database, at the path shown, as `{choice, at}`:
+
+  | Page | Link | Slug | Path |
+  |---|---|---|---|
+  | 14. A counted argument Aquinas divides further (question 1) | https://claude.ai/artifact/Prpsv8ojmHN4FV1siQvdBu | `b91e0043-9f0f-4f1f-8cad-64846e0ebd60` | `rulings/q1` |
+  | 15. Parts finished by another hand (question 2) | https://claude.ai/artifact/9ToQPUWjhYHFQazkcBpMB2 | `44870b57-c5b6-4364-a31c-ae70e927902d` | `rulings/q2` |
+  | 16. A closing summary he does not announce (question 3) | https://claude.ai/artifact/XgaJbrwr9PTZa7uim2ttyW | `f878b0d9-9604-4f0c-8e66-e18331d7d7c1` | `rulings/q3` |
+  | 17. The plan of Metaphysics XI–XII (question 4) | https://claude.ai/artifact/2skDw1E47GXwAhYgJK3XEX | `0f2ef6d9-0be2-4ca0-9db1-1c1485865f98` | `rulings/q4` |
+  | 18. The English for “enunciatio” (question 5) | https://claude.ai/artifact/3KQqCapkf18pEt5wBwWsex | `12c45a00-bc08-4514-b124-817a5484be49` | `rulings/q5` |
+
+  The numbers 14 to 18 come from a combined list the coordinating session gave John. The letters A, B, C are the same everywhere.
+- **The cards page** holds the 375 findings and no questions: https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL (slug `f4892703-0a4d-45cc-b699-94f26d6ece1f`), collections `findings` and `bulk`. It held no answers when the questions were taken off it.
+- **The first questions page** (slug `b2b7cdf0-5558-478a-983d-bce9bd028d17`) held no answers and saves nothing. Its line at the top still sends the reader to the cards page for the questions, which is now out of date.
 
 ## What waits on John
 
-He can answer in the chat ("1A 2B 3A 4B, statement") or on the page. Rulings come only from him.
+He can answer in the chat ("1A 2B 3A 4B, statement", or by the numbers 14 to 18) or on the pages. Rulings come only from him.
 
 | Question | Answer | Parts touched |
 |---|---|---|
@@ -34,11 +46,11 @@ He can answer in the chat ("1A 2B 3A 4B, statement") or on the page. Rulings com
 | | B: enunciative speech | 51 |
 | | C: enunciation, as drafted | 0 |
 
-Then the 375 cards. The page offers the 354 plainly right ones work by work, singly or all together with one confirmed tap.
+Then the 375 cards. The cards page offers the 354 plainly right ones work by work, singly or all together with one confirmed tap.
 
 ## Next, in order
 
-1. **Read the rulings.** `db_list` on slug `f4892703…`, collections `rulings`, `findings`, and `bulk`. Put them in one JSON file as `fixes/take.py` describes, and run it with the date, first without `--write`. For an answer given in the chat, write the entry in `fixes/applied.json` by hand, and say where he gave it.
+1. **Read the rulings.** `db_get` each question page's path from the table above, and `db_list` the cards page's `findings` and `bulk`. Put them in one JSON file as `fixes/take.py` describes, and run it with the date, first without `--write`. For an answer given in the chat, write the entry in `fixes/applied.json` by hand, and say where he gave it.
 2. **Apply:** `python3 -I assemble.py`. It refuses, and writes nothing, if a ruling no longer fits.
 3. **Check and show:** `python3 -I fixes/test_structure.py`, then `python3 -I page.py`, and republish the drafts page (slug `22f3c2a1-15a0-4995-b282-ee7191323ae0`). Its line "Not yet read" will then need changing. John's comment "Enunciation??" there (thread `a89239dc`) is still open; answer it once question 5 is ruled.
 4. **A model of another family must check the applied changes** (Grok or Codex) before they are called done. The drafter, the reviewer, and the sorter of the findings are all Claude models.
@@ -54,7 +66,7 @@ Then the 375 cards. The page offers the 354 plainly right ones work by work, sin
 ## What was tested, and what was not
 
 - The mechanism: 8 good cases applied, 30 bad ones refused, each for the reason expected, with no file written.
-- The rulings page: in the real viewer's code, a tap on an answer and on a card was saved and was there after a reload. The page's own database took a write and gave it back; those test entries are deleted. A tap in the Claude app itself, by John, has not been seen. If he says he tapped and nothing is there, ask what the page showed.
+- The pages: in the real viewer's code, a tap on each question page and on a card was saved, could be changed, and was there after a reload. Each page's own database took a write; those test entries are deleted. A tap in the Claude app itself, by John, has not been seen. If he says he tapped and nothing is there, ask what the page showed.
 
 ## Facts worth knowing
 

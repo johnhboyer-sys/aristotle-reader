@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<meta name="claude:search" content="One question about the draft outlines of Aquinas's commentaries on Aristotle: {{TITLE}}. It shows the Latin and each choice drawn as an outline. The reader taps one choice, and it is saved. White page, black type, red marks.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* The drafts page's look: a scholar's working outline, white page, black ink, one red. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#1b1916,#ece6dc);--mute:light-dark(#5f5850,#a89f92);--rule:light-dark(#ddd6cc,#36312b);--red:light-dark(#a8201a,#e8796e);--hi:light-dark(#f6efe6,#221e1a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:22px max(4vw,16px) 70px}
+h1{font-size:32px;line-height:1.08;font-weight:500;margin:0 0 10px;text-wrap:balance}
+h2{font-size:22px;font-weight:500;line-height:1.2;margin:0 0 8px}
+p{margin:0 0 10px}
+blockquote{margin:0 0 22px;padding:10px 12px;background:var(--hi);border-radius:6px;font-size:17px;font-style:italic}
+blockquote p:last-child{margin:0}
+.k{font-style:normal;color:var(--mute);font-size:15px;margin-right:4px}
+section{border-top:1px solid var(--rule);padding:16px 0 20px}
+.r{padding:4px 0;line-height:1.3}
+.b{font-weight:600}
+.w{color:var(--mute);font-size:15px;font-weight:400;white-space:nowrap;margin-left:4px}
+.w.long{white-space:normal}
+.new{color:var(--red)}
+.gone{color:var(--mute);text-decoration:line-through}
+.key{color:var(--mute);font-size:15px}
+button{font:inherit;width:100%;min-height:50px;margin-top:12px;padding:8px 14px;border:1px solid var(--red);border-radius:6px;background:none;color:var(--red);cursor:pointer}
+button[aria-pressed=true]{background:var(--red);color:var(--bg)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#say:empty{display:none}
+#say{position:sticky;top:0;background:var(--bg);color:var(--red);padding:8px 0;margin:0;border-bottom:1px solid var(--rule)}
+</style>
+</head>
+<body>
+<main>
+<h1>{{TITLE}}</h1>
+<p>{{ASK}}</p>
+<blockquote>{{LATIN}}</blockquote>
+<p id="say" role="status"></p>
+<div id="opts"></div>
+<section><p>{{REC}}</p><p>{{NOTE}}</p><p class="key">Red marks what changes from the draft. Struck out means dropped.</p></section>
+</main>
+<script>
+{
+const D=/*DATA*/,$=i=>document.getElementById(i),path='rulings/'+D.id;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),fmt=s=>esc(s).replace(/_([^_]+)_/g,'<i>$1</i>');
+let db=null,ready=false,busy=false,ch='';
+$('opts').innerHTML=D.opts.map(o=>`<section><h2>${o.k}. ${esc(o.label)}</h2>${o.rows.map(([d,h,w,m,b])=>`<div class="r ${m} ${b?'b':''}" style="padding-left:${d*14}px">${fmt(h)}${w?` <span class="w ${w.length>30?'long':''}">${esc(w)}</span>`:''}</div>`).join('')}<button data-k="${o.k}" aria-pressed="false" disabled>Choose ${o.k}</button></section>`).join('');
+const say=t=>{$('say').textContent=t};
+function draw(){for(const b of document.querySelectorAll('button')){const on=b.dataset.k===ch;b.setAttribute('aria-pressed',on);b.textContent=on?`${b.dataset.k} is your answer. Saved.`:`Choose ${b.dataset.k}`;b.disabled=!ready||busy}}
+const saved=()=>say(ch?`Saved: ${ch}. Tap another to change it.`:'');
+$('opts').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!ready||busy||b.dataset.k===ch)return;
+  busy=true;draw();say('Saving…');
+  try{await db.doc(path).set({choice:b.dataset.k,at:new Date().toISOString()});ch=b.dataset.k;saved()}catch(x){say('Not saved. Tap again, or answer in the chat.')}
+  busy=false;draw()});
+(async()=>{
+  say('Loading…');
+  const late=setTimeout(()=>{if(!ready)say('Saving has not started yet. You can answer in the chat.')},10000);
+  try{db=await claude.use('db')}catch(e){db=null}
+  if(!db){clearTimeout(late);say('This view cannot save. Please answer in the chat.');return}
+  db.doc(path).onSnapshot(s=>{if(s.metadata?.fromCache&&!ready)return;clearTimeout(late);const first=!ready;ready=true;
+    if(busy)return;const v=s.exists?s.data().choice||'':'';if(first||v!==ch){ch=v;saved()}draw()},
+    ()=>{ready=false;clearTimeout(late);draw();say('The page lost its connection. Open it again, or answer in the chat.')});
+})();
+}
+</script>
+</body>
+</html>
