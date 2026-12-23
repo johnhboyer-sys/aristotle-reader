@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smith’s text against the print</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Sofia+Sans:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f4f3ee;--ink:#141413;--mid:#55544f;--edge:#c4c2b9;--red:#b42419;--mark:#ffe08a;--on:#141413;--onink:#f4f3ee}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#141413;--ink:#e6e5df;--mid:#aeaca5;--edge:#45433e;--red:#ff7b70;--mark:#6b5310;--on:#e6e5df;--onink:#141413}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141413;--ink:#e6e5df;--mid:#aeaca5;--edge:#45433e;--red:#ff7b70;--mark:#6b5310;--on:#e6e5df;--onink:#141413}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.45 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:22px 16px 80px}
+h1{font:600 30px/1.1 Literata,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+p{margin:0}
+.lead{font-size:18px}
+.lead+.lead{margin-top:8px}
+section{border-top:2px solid var(--ink);margin-top:34px;padding-top:14px}
+h2{font:700 23px/1.2 "Sofia Sans",system-ui,sans-serif;margin:0 0 6px}
+h2 b{color:var(--red);margin-right:4px}
+h3{font:700 17px/1.2 "Sofia Sans",system-ui,sans-serif;margin:22px 0 0}
+h4{font:700 17px/1.2 "Sofia Sans",system-ui,sans-serif;margin:20px 0 6px}
+h4 span,summary span{color:var(--red);margin-left:4px}
+figure{margin:0}
+figure img+img{margin-top:8px}
+.slips img{max-width:560px}
+figcaption{font-weight:600;font-size:15px;color:var(--mid);margin:12px 0 5px}
+img{display:block;width:100%;height:auto;background:#fdfcd6}
+.two{display:grid}
+.v{grid-area:1/1;font:400 18px/1.55 Literata,Georgia,serif}
+.v[aria-hidden=true]{visibility:hidden}
+.v p+p{text-indent:1.2em}
+mark{background:var(--mark);color:inherit;padding:0 1px}
+.row{display:flex;gap:8px;margin-top:16px}
+button{font:700 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:50px;border:1px solid var(--mid);border-radius:0;background:none;color:var(--ink);cursor:pointer;padding:0 12px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.row [data-t]{width:54px;flex:none;padding:0}
+[aria-pressed=true]{background:var(--on);color:var(--onink);border-color:var(--on)}
+.go,#ok{flex:1;background:#b42419;border-color:#b42419;color:#fff}
+.go.kept,#ok.kept{background:none;border-color:var(--ink);color:var(--ink)}
+#ok{display:block;width:100%;margin-top:18px}
+.name{font-size:16px;margin-top:8px;min-height:1.45em}
+.rec{font-weight:700;margin-top:2px}
+.gk{font:400 18px/1.5 "Gentium Book Plus",Literata,Georgia,serif;margin-top:12px}
+details{margin-top:12px}
+summary{font-weight:700;min-height:48px;display:flex;align-items:center;gap:2px;cursor:pointer;list-style:none;border:1px solid var(--edge);padding:0 12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:24px;font-weight:500}
+details[open]>summary::after{content:"–"}
+details>p{margin:12px 0}
+ul{list-style:none;margin:0;padding:0}
+li{padding:10px 0;border-bottom:1px solid var(--edge);font:400 17px/1.45 Literata,Georgia,serif;overflow-wrap:anywhere}
+li>b{font:700 16px/1.4 "Sofia Sans",system-ui,sans-serif;margin-right:6px}
+li i{font-style:normal}
+li img{margin:6px 0 8px}
+li a{font:500 15px/1 "Sofia Sans",system-ui,sans-serif;color:var(--mid);display:inline-flex;align-items:center;min-height:44px}
+.dash span{display:block;color:var(--mid);font-size:16px}
+.dash a{margin-left:6px}
+.sp{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:baseline}
+.sp span{font:600 15px/1.4 "Sofia Sans",system-ui,sans-serif;color:var(--mid)}
+.flip{display:flex;gap:8px;margin:14px 0 10px}
+.flip button{flex:1}
+.ln{position:relative;border-top:1px solid var(--edge);padding:26px 0 8px}
+.ln>b{position:absolute;left:0;top:5px;font:700 15px/1.2 "Sofia Sans",system-ui,sans-serif;color:var(--red)}
+.ln p{text-indent:0!important}
+.ln .g{font:400 18px/1.45 "Gentium Book Plus",Literata,Georgia,serif;margin-bottom:5px}
+.bk{margin-top:16px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (min-width:900px){main{padding-top:34px}h1{font-size:38px}.ln{padding-left:72px;padding-top:8px;display:grid;grid-template-columns:1fr 1.3fr;gap:20px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Smith’s text against the print</h1>
+<p class="lead">I compared the whole De anima, all 88 pages, with the scan of the 1931 printing. The words match, apart from one lost “2)”. Nothing has been changed.</p>
+<p class="lead">{{Q}} questions, then {{N}} plain slips to approve together.</p>
+{{CASES}}
+<section id="slips"><h2>Plain slips <b>{{N}}</b></h2><p class="ask">Each has only one possible correction.</p>{{GROUPS}}
+<button id="ok">Approve all {{N}}</button><p class="name" role="status"></p></section>
+<p class="lead" style="margin-top:34px">Smith’s footnotes are not on the site, so I did not compare them. The Bekker lines are counted from the numbers in the print’s margin and can be a line out.</p>
+</main>
+<script>
+{
+const $$ = (s, e = document) => [...e.querySelectorAll(s)], late = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('late')), ms))]);
+const db = (async () => window.claude && claude.use ? await claude.use('db') : null)().catch(() => null);
+const show = (box, k) => $$('.v', box).forEach(v => v.setAttribute('aria-hidden', v.dataset.v !== k));
+/* one saved answer: what the store has confirmed, never what was only tapped */
+function answer(id, want, paint){
+  const s = { kept: null, busy: false, fault: '' }, tell = () => paint(s), ref = db.then(d => d && d.doc('answers/' + id));
+  ref.then(d => d && d.onSnapshot(x => { if (x.metadata.hasPendingWrites || x.metadata.fromCache) return; s.kept = x.exists ? x.data().choice : null; if (s.kept) s.fault = ''; tell(); }, () => {})).catch(() => {});
+  s.save = async () => { const [v, name] = want(); if (s.busy || s.kept === v) return; s.busy = true; s.fault = ''; tell();
+    try { const d = await late(ref, 15000); if (!d) throw 0; await late(d.set({ choice: v, name, at: new Date().toISOString() }), 15000); const r = await late(d.get(), 15000); if (!r.exists || r.data().choice !== v) throw 0; s.kept = v; }
+    catch (e) { s.fault = 'Not saved. Tap again, or write it in the chat.'; }
+    s.busy = false; tell(); };
+  tell(); return s;
+}
+$$('.q').forEach(q => { let view = 'A', touched = false; const N = { A: q.dataset.a, B: q.dataset.b }, go = q.querySelector('.go'), line = q.querySelector('.name');
+  const s = answer(q.id, () => [view, N[view]], s => { if (!touched && N[s.kept]) view = s.kept; $$('[data-t]', q).forEach(b => b.setAttribute('aria-pressed', b.dataset.t === view)); $$('.two', q).forEach(t => show(t, view));
+    const own = s.kept === view && !s.busy; go.classList.toggle('kept', own); go.textContent = s.busy ? 'Saving…' : own ? `Saved: ${view}` : s.kept ? `Change to ${view}` : `Choose ${view}`;
+    line.textContent = s.fault || `${view}: ${N[view]}`; });
+  const draw = () => { s.fault = ''; $$('[data-t]', q).forEach(b => b.setAttribute('aria-pressed', b.dataset.t === view)); $$('.two', q).forEach(t => show(t, view)); const own = s.kept === view; go.classList.toggle('kept', own); go.textContent = own ? `Saved: ${view}` : s.kept ? `Change to ${view}` : `Choose ${view}`; line.textContent = `${view}: ${N[view]}`; };
+  q.addEventListener('click', e => { const b = e.target.closest('button'); if (!b || s.busy) return; touched = true; if (b.dataset.t) { view = b.dataset.t; draw(); } else if (b === go) s.save(); }); });
+{ const b = document.getElementById('ok'), line = b.nextElementSibling, t = b.textContent, s = answer('slips', () => ['all', t], s => { const own = s.kept === 'all' && !s.busy; b.classList.toggle('kept', own); b.textContent = s.busy ? 'Saving…' : own ? 'Approved' : t; line.textContent = s.fault; }); b.addEventListener('click', () => s.save()); }
+$$('.flip').forEach(f => f.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $$('button', f).forEach(x => x.setAttribute('aria-pressed', x === b)); show(f.nextElementSibling, b.dataset.f); }));
+}
+</script>
+</body>
+</html>

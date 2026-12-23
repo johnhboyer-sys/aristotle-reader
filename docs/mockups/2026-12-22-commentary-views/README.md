@@ -69,3 +69,9 @@ Question 4b is drawn by `questions/rail.cjs` over `app.html`, for its pictures o
 "Smith or Wallace?" is drawn by `questions/english.cjs`, which reads both translations from the site's own data (`DA_DATA=folder node questions/build.cjs OUT en`), so no text of Smith's is stored here beyond the words that mark where a passage begins and ends. `questions/english-check.py` compares the passages with that data word for word, and with the archive.org text of the 1931 and 1882 printings.
 
 "Both" in 1 and 5 is drawn for the picture only; `app.html` does not have it.
+
+## Smith's text against the 1931 print (2026-12-23)
+
+The site's whole De anima in Smith's English, compared with the scan the November sweep used. Nothing in the data has been changed; John decides on the private page https://claude.ai/artifact/MvuXkryyDRr7hGh1qEPv3b. `smith/findings.json` holds the list: 141 plain slips, 240 italics, and the questions he has to answer. `smith/build.py` draws the page from working files that are not kept here (page images, the site's text), and `smith/check.cjs` tests it.
+
+The biggest group is not in the words. The English columns start at a guessed sentence break, because `sources/da-smith/anchors.yaml` has no entry for a column's line 1, except 402a1 and 431a1, and `manifests/DA.yaml` does not set `anchor_cuts`. 28 columns start two to six printed lines off, and the site marks those starts as certain. The aligner's own file, `alignment-results/smith/DA_smith_gloss_map.json`, has the starts, and all of them fall within two lines of the print. If John approves: add them to the anchors file, set `anchor_cuts: true`, and move 419b25 to "An echo occurs". That also repairs 416a35, 418b30, 419a35 and 428b30. This has not been tried in a build.
