@@ -134,3 +134,11 @@ Made by `build_refs_s.py` (session scratchpad), with the same checks as the Phil
 - Aquinas's Latin, both lectures: "idest" → "id est" (owner's house style, 2026-12-05; the texts in `sources/` had it, D's data did not). Lect. 1: n. 6 (three), n. 8 (one), and the same words in the notes aq-1 and aq-3. Lect. 16: n. 442 and n. 450, by rebuilding `commentary-2-16.js` from the corrected sources. The unused `lens` block of commentary.json still has one. Check: DATA-latin.
 - Lect. 16 ends at 419b33, not 419b32: it closes partway through b33, at the words before τὸ δὲ κενὸν, where lect. 17 begins. The head said 419b4–32 while its own division said b33 (`tools/lecture_2_16.py`, `end`). Check: D-L5.
 - Seen and not changed, since the text belongs to `sources/aquinas-da/`: slips in the Foster–Humphries of lect. 16. n. 439 "withsound", "two ‘arts" (parts), "the, answer", "considermig"; n. 442 "ofsomething"; n. 443 "pelled by it-no air" (a dash). D will take the corrections when `tools/lecture_2_16.py` is run again.
+
+## 2026-12-23, the draft English of Aquinas, lect. 1, taken out
+
+- Owner: "8: delete", then, when it turned out that the comparison view still showed it: "For 8, switch in approved trans". Last commit that has the draft: 85b4447114.
+- notes aq-1 to aq-7: `en` is now Foster–Humphries (1951), n. 3–15, with the words of the paragraphs' `fh` and the quotation marks of `sources/aquinas-da/aquinas-de-anima.json`. That file has 11 slips of the scan in n. 4–15 which `fh` had already put right ("aud" for "and", stray commas, capitals); the file itself is not touched. Foster and Humphries break n. 9 in two where the Latin is one paragraph; here it runs on, so that Latin and English still pair.
+- lectures.aquinas, lectio 1: `en` is gone from the 15 paragraphs and from their `cuts`. The English is `fh`. Lect. 16 never had the draft.
+- lens.words: the English of Aquinas's three excerpts (read by rounds 9 and 10 only) is Foster–Humphries, n. 4–6.
+- `_about` in both places says so. Labels in r9, r10 and r11: "Draft translation" → "Foster–Humphries (1951)".

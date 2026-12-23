@@ -9,7 +9,7 @@ Working mockups for the commentary layer (track: `HANDOFF-COMMENTARY.md` at the 
 ## Contents
 
 - `r9/`, `r10/`, `r11/`: each round's two pages, `D/index.html` and `B/index.html`. Open D in a browser; Compare leads to B and Back returns. All rounds read the same `data/`, the latest.
-- `data/`: the text (CAG Greek via Open Greek and Latin; Aquinas from Corpus Thomisticum; English drafts made for the mockups; Smith and Wallace from the site's data) and `CHANGES.md`, the log of every edit. `lens.js` is the word data for the lens, built by `tools/build_lens.py` from the site's own analyses and lemma map.
+- `data/`: the text (CAG Greek via Open Greek and Latin; Aquinas from Corpus Thomisticum; Aquinas's English Foster–Humphries, 1951; the Greek commentators' English drafts made for the mockups; Smith and Wallace from the site's data) and `CHANGES.md`, the log of every edit. `lens.js` is the word data for the lens, built by `tools/build_lens.py` from the site's own analyses and lemma map.
 - `tools/`: `build_lens.py` (lens data) and `wallace.py` (Wallace's English, each sentence placed by hand at the Greek it renders). Both read site data saved in `tools/sitedata/` (not committed): `DA/book-01.json` as `da-b1.json`, `DA/analyses.json` as `da-analyses.json`, and `lemma-map/{letter}.json` as `lm-{letter}.json`, from https://aristotle-data.johnhboyer.com (use curl). Run them from this folder.
 - `AQUINAS-BRIEF.md`: the brief for Aquinas in the book view.
 - `BRIEF.md`: the design brief and scoring criteria. `RUBRIC-10.md`: the written standard for a 10.

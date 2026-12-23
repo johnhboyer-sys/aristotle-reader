@@ -89,7 +89,7 @@ Owner: 'Do we really need to say "GREEK" here? just give edition: CAG XV, ed. Ha
 Owner: the label is "AI translation (Draft)", and a click on it explains that we use AI because the published translations are under copyright. "For aquinas, just the actual translation. No ai translation when there is human translation hosted."
 
 - `trLabel`/`trBtn`: the label is a button; on a laptop it opens the small popover (`openPop`), on a phone a sheet ('ai'). It sits in the English column head, or in the reference line when the heads are hidden (one column, a phone, the lens open at mid width: the `.wcol` spans). The same `.wcol` rule now keeps the edition visible on a phone, which the Greek-head change had dropped there.
-- Aquinas: `ATRS` holds Foster–Humphries only (it covers all 15 paragraphs); with one choice the head shows his name as text, and the Aa sheet no longer offers a choice. A saved `atr: 'draft'` falls back to Foster–Humphries. The draft English stays in the data; D does not show it, but B does.
+- Aquinas: `ATRS` holds Foster–Humphries only (it covers all 15 paragraphs); with one choice the head shows his name as text, and the Aa sheet no longer offers a choice. A saved `atr: 'draft'` falls back to Foster–Humphries. The draft English stayed in the data, and B showed it, until 2026-12-23, when it was taken out and B turned to Foster–Humphries (data/CHANGES.md).
 - Checks: D-A4 rewritten (Foster–Humphries every paragraph, no choice, nothing named Draft or AI, also with the old choice saved), D-A5 reads Foster–Humphries only, new D-T1 (label and note, laptop and phone), D-F12 now also on iPhone 13. All failed on the old page first.
 
 ## 2026-12-02, no yellow in the strip; plain "Simplicius"

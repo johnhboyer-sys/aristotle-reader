@@ -501,7 +501,7 @@ const citeFull = cite => esc(citeText(cite));
 
 /* ---------- commentators ---------- */
 const theName = id => CM[id] ? CM[id].name : 'the ' + id.replace(/-/g, ' ');
-const transLabel = c => c.lang === 'la' ? 'Draft translation' : 'AI translation';
+const transLabel = c => c.lang === 'la' ? 'Foster–Humphries (1951)' : 'AI translation';
 const shortKind = c => c.lang === 'la' ? 'Latin, on Moerbeke' : (c.kind || '').split(';')[0];
 const REPORTS = []; D.notes.forEach(n => (n.reports || []).forEach(r => REPORTS.push({of: r.of, via: r.via || null, what: r.what, note: n})));
 

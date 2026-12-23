@@ -495,7 +495,7 @@ const nb = s => String(s || '').replace(/ …/g, ' …');
 const bk = s => `<span class="bk">${esc(s)}</span>`;
 const firstWords = (s, k) => { const w = String(s || '').replace(/…/g, ' ').split(/\s+/).filter(Boolean); return w.slice(0, k).join(' ').replace(/[,·.;]+$/, '') + (w.length > k ? ' …' : ''); };
 const incipit = s => s ? firstWords(s, 5) : 'No text held';
-const trLabel = c => c.lang === 'la' ? 'draft translation' : 'AI translation';
+const trLabel = c => c.lang === 'la' ? 'Foster–Humphries (1951)' : 'AI translation';
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 // the full reference, edition included; an editor's name in the citation is dropped when the edition names him
 const fullRef = (u, c) => citeText(c.edition ? u.note.cite.replace(/\s*\([^)]*\)\s*$/, '') : u.note.cite) + (c.edition ? ' · ' + c.edition : '');
