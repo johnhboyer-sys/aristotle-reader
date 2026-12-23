@@ -22,7 +22,7 @@ const compared = works.filter((w) => visibleTranslations(w).length > 1).length;
 const pageTitle = 'About the Aristotle Reader — Aristotle in Greek & English, Free';
 const metaDescription =
   `The Aristotle Reader is a free website for reading Aristotle in Greek and English: ${works.length} works,` +
-  ' side by side, with parsing and LSJ on every Greek word, Bekker numbers, and full-text search.';
+  ' side by side, with click-to-parse Greek, the LSJ dictionary, Bekker numbers, and full-text search.';
 const canonical = Astro.site ? new URL(`${base}/about/`, Astro.site).href : undefined;
 const ogImage = Astro.site ? new URL(`${base}/${shareCard()}`, Astro.site).href : undefined;
 const jsonLd = {
@@ -74,8 +74,8 @@ const jsonLd = {
     <h2 class="b-h2">What you can do</h2>
     <ul>
       <li>Click a Greek word for its form, its meaning, and its entry in Liddell, Scott, and Jones.</li>
-      <li><a href={`${base}/search`}>Search</a> the Greek, the English, or both. A search for a Greek word finds all its forms.</li>
-      <li>Find and cite any passage by Bekker number.</li>
+      <li><a href={`${base}/search`}>Search</a> the Greek, the English, or both. By default, a search for a Greek word finds all its forms.</li>
+      <li>Find and cite passages by Bekker number.</li>
       <li>Compare translations. {compared} works have more than one.</li>
       <li>Look up a word in the <a href={`${base}/lemma/`}>lexicon</a> and see where Aristotle uses it.</li>
     </ul>
