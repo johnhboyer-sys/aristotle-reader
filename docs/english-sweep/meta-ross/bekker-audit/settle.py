@@ -13,6 +13,9 @@ LATER = json.load(open(f'{HERE}/later.json')) if os.path.exists(f'{HERE}/later.j
 # the numbers where R7 turns on a word or two, read again by two fresh readers with the count spelled out (R7-COUNT.md); a third where they differ
 again = json.load(open(f'{O}/again.json')) if os.path.exists(f'{O}/again.json') else []; G = {}
 for f in sorted(glob.glob(f'{A}/answers/r*-[abc].json')): G.setdefault(f[-6], {}).update({x['n']: x for x in json.load(open(f))})
+# every number that rested on one deciding reader, read blind once more (d), and again where that reading was over two words off (e): lone.py
+lone = dict(json.load(open(f'{O}/lone.json'))) if os.path.exists(f'{O}/lone.json') else {}; D = {}
+for f in sorted(glob.glob(f'{A}/answers/[de][0-9]-a.json')): D.setdefault(f.rsplit('/', 1)[1][0], {}).update({x['n']: x for x in json.load(open(f))})
 need = {n for n, x in F.items() if x['third']}; bad = []
 if need - set(third): (print if PART else bad.append)(f'no third reader yet: {len(need - set(third))}')
 if not PART and len(F) != len(T): bad.append(f'only {len(F)} of {len(T)} read')
@@ -50,6 +53,16 @@ for t in T:
             if not q['settled']: how = card = 'unsettled'
             elif z and abs(z['i'] - i) > 3 and g[2]: card = 'better word'
             alt = dict(z, by=1) if card and z else None
+    if n in lone:
+        assert i == lone[n], (n, 'the deciding place has changed since lone.py'); d, e = (D.get(k, {}).get(n) for k in 'de')
+        if d is None: bad.append(f'{n}: rests on one deciding reader')
+        elif near(d['i'], i): how += ', confirmed'
+        elif e is None: bad.append(f'{n}: no second blind reading')
+        else:      # a word that three readings stand within two words of carries it: the one most stand by, then the nearest to them
+            V = [x['a'], x['b']] + [v for v in (y, *(G.get(k, {}).get(n) for k in 'abc' if n in again), d, e) if v]; near3 = lambda v: [w['i'] for w in V if near(w['i'], v['i'])]
+            v = min(V, key=lambda v: (-len(near3(v)), sum(abs(w - v['i']) for w in near3(v)), v['i'] != i)); top = len(near3(v)); rival = [w for w in V if len(near3(w)) == top and not near(w['i'], v['i'])]
+            if top >= 3 and not rival: i, rule, why, how = v['i'], v['rule'], v['why'], 'three readings' + ('' if near(v['i'], i) else ', moved')
+            else: how = card = 'split'; w = max((w for w in V if not near(w['i'], i)), key=lambda w: len(near3(w))); alt = dict(i=w['i'], w=w['w'], why=w['why'], by=len(near3(w)))
     if n in LATER: i, rule, how, why = LATER[n]; card = None
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=why, card=card, other=alt if card else None, r3_word=r3, readers=[x['a']['i'], x['b']['i']], script=t['rules'], script_rule=t['by'],
         script_dot=t['rules_dot'], script_dot_rule=t['by_dot'], live=t['now'], live_real=t['real'], on_site=t['on_site'], column=x['column'], sent=x['third'], greek=t['greek'], words=' '.join(C[t['chapter']]['words'][i:i + 6])))
