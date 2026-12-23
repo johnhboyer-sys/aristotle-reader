@@ -1317,7 +1317,7 @@
     "line": "413a4",
     "gr": "οὐκ ἔστιν ἡ ψυχὴ χωριστὴ τοῦ σώματος, ἢ μέρη τινὰ αὐτῆς",
     "en": "the soul is not separable from the body, or some parts of it are not",
-    "says": "It is not unclear that the soul, or certain parts of it if it has parts, is not separable from the body.",
+    "says": "It is plain enough that the soul, or certain parts of it if it has parts, is not separable from the body.",
     "part": "part",
     "en_ours": true
    },
@@ -2099,7 +2099,7 @@
   "q": "If mind were a circle turning for ever, how would it think, and what would it always be thinking?",
   "main": false,
   "theme": "Mind",
-  "short": "He names no way and no object. Thinking by points or by stretches fails, and all our thinking has limits. This suggests that mind is no such circle, but he leaves these as questions.",
+  "short": "He names no way and no object. Thinking by points or by stretches fails, and all our thinking has limits. Later he says it is clear from this that the soul cannot go round in a circle (408a29-30).",
   "raised": [
    {
     "from": "407a10",
@@ -2183,10 +2183,20 @@
     "en": "thinking has more resemblance to a coming to rest or arrest than to a movement",
     "says": "Thinking is more like a resting or a stopping than a movement.",
     "part": "leans"
+   },
+   {
+    "from": "408a29",
+    "to": "408a30",
+    "line": "408a30",
+    "gr": "οὔτε κύκλῳ περιφέρεσθαι, δῆλον ἐκ τῶν εἰρημένων",
+    "en": "nor be carried round in a circle, is clear from what has been said",
+    "en_ours": true,
+    "says": "It is clear from what has been said that the soul cannot be carried round in a circle. This denies the view; it does not say how such a mind would think.",
+    "part": "leans"
    }
   ],
   "status": "left open",
-  "undecided": "How a thing with parts could think what has none, or the reverse, is asked and left. He never says outright that a circling mind could not think.",
+  "undecided": "How a thing with parts could think what has none, or the reverse, is asked and left.",
   "open_words": "",
   "sure": "medium",
   "a": [
@@ -2662,7 +2672,7 @@
  },
  {
   "id": "what-perishes-when-soul-leaves",
-  "q": "If the body's parts do not each have a soul, what is it that perishes when the soul leaves?",
+  "q": "If the soul is not the ratio of the body’s mixture, what is it that perishes when the soul leaves?",
   "main": false,
   "theme": "Soul and body",
   "short": "He gives no answer. Later he says that the body then scatters and rots, and that an eye without sight is an eye in name only, but he does not apply this here.",
@@ -2690,7 +2700,7 @@
  },
  {
   "id": "which-changes-in-emotions",
-  "q": "In anger, thinking and the like, what is it that changes place, what is altered, and how?",
+  "q": "Of anger, thinking and the like, which come about by something changing place, which by alteration, and how?",
   "main": false,
   "theme": "Soul and body",
   "short": "He puts it off. Some of these come about by certain things moving from place to place, others by alteration. Which, and how, is 'another discussion'.",
@@ -2708,7 +2718,7 @@
   "views": [],
   "answers": [],
   "status": "put off",
-  "undecided": "Which things change, and how. That the heart moves in anger or fear is given only as an example.",
+  "undecided": "Which come about in which way, and how. That the heart moves in anger or fear is given only as an example.",
   "open_words": "'Another discussion' (408b11) may promise a treatment elsewhere or only set the matter aside.",
   "sure": "medium",
   "a": 42,
@@ -3950,7 +3960,7 @@
   "q": "Why can living things feed without perceiving, and animals have touch without the other senses?",
   "main": false,
   "theme": "Parts and powers",
-  "short": "All that lives must grow and decay, and so must feed, but not all need perceive. An animal cannot survive without touch; the other senses are for living well.",
+  "short": "All that lives must grow and decay, and so must feed, but not all need perceive. No animal survives without touch; the other senses are for living well, though animals that move about need them to survive.",
   "raised": [
    {
     "from": "413b4",
@@ -4005,7 +4015,7 @@
     "line": "434b24",
     "gr": "αἱ δὲ ἄλλαι τοῦ τε εὖ ἕνεκα",
     "en": "All the other senses subserve well-being",
-    "says": "The other senses are for living well and belong only to certain kinds of animal.",
+    "says": "The other senses are for living well and belong only to certain kinds of animal; those that move about must have them, to perceive from a distance.",
     "part": "part"
    }
   ],
@@ -4414,7 +4424,7 @@
   "q": "What is the soul of each kind of living thing: a plant, a beast, a human being?",
   "main": false,
   "theme": "What the soul is",
-  "short": "For plants he says: the feeding power, which keeps in being what has it. For beasts and human beings he says which powers they have, but never what their soul is as a whole.",
+  "short": "For plants he says: the feeding power, which keeps in being what has it and generates its like. For beasts and human beings he says which powers they have, but never what their soul is as a whole.",
   "raised": [
    {
     "from": "414b25",
@@ -4457,6 +4467,16 @@
     "en_ours": true
    },
    {
+    "from": "416b23",
+    "to": "416b25",
+    "line": "416b25",
+    "gr": "εἴη ἂν ἡ πρώτη ψυχὴ γεννητικὴ οἷον αὐτό",
+    "en": "the first soul would be what generates another like itself",
+    "en_ours": true,
+    "says": "Things are rightly named from their end, and the end here is to generate another like oneself; so the first soul would be what generates its like.",
+    "part": "part"
+   },
+   {
     "from": "432a15",
     "to": "432a18",
     "line": "432a15",
@@ -4484,7 +4504,7 @@
   "q": "Why do the powers of soul come in a fixed order, the higher never found without the lower?",
   "main": false,
   "theme": "Parts and powers",
-  "short": "He gives a cause for the first steps: whatever grows and decays must feed, and no animal could survive without touch. Why thinking needs all the powers below it he does not say.",
+  "short": "He gives causes for some steps: whatever grows and decays must feed; no animal could survive without touch; without perceiving no one could learn or understand. Why reasoning needs every one of the lower powers he does not say.",
   "raised": [
    {
     "from": "414b33",
@@ -4499,12 +4519,32 @@
   "views": [],
   "answers": [
    {
+    "from": "432a3",
+    "to": "432a8",
+    "line": "432a7",
+    "gr": "μὴ αἰσθανόμενος μηθὲν οὐθὲν ἂν μάθοι οὐδὲ ξυνείη",
+    "en": "one who perceived nothing would learn and understand nothing",
+    "en_ours": true,
+    "says": "The things thought are in the forms of things perceived, so without perceiving no one could learn or understand anything.",
+    "part": "part"
+   },
+   {
     "from": "434a22",
     "to": "434a26",
     "line": "434a25",
     "gr": "ἀνάγκη ἄρα ἐνεῖναι τὴν θρεπτικὴν δύναμιν ἐν πᾶσι τοῖς φυομένοις",
     "en": "Therefore the nutritive faculty must be found in everything that grows",
     "says": "Growing and decaying are impossible without food, so whatever grows and decays must have the feeding power.",
+    "part": "part"
+   },
+   {
+    "from": "434a32",
+    "to": "434b8",
+    "line": "434b3",
+    "gr": "οὐχ οἷόν τε δὲ σῶμα ἔχειν μὲν ψυχὴν καὶ νοῦν κριτικόν",
+    "en": "nor can a body have soul and a mind that judges",
+    "en_ours": true,
+    "says": "A body that moves about cannot have soul and a mind that judges without perceiving.",
     "part": "part"
    },
    {
@@ -4527,13 +4567,14 @@
    }
   ],
   "status": "answered in part",
-  "undecided": "Why reasoning is never found without the lower powers in perishable things is not explained, nor does he say that III 12-13 answers this question.",
+  "undecided": "Why reasoning is never found without all the other powers, movement from place to place among them; nor does he say that these passages answer this question.",
   "open_words": "\"Must be examined\" (σκεπτέον, 415a1) is all the Greek says; \"later\" is Smith's addition.",
   "sure": "medium",
   "a": 74,
   "b": 76,
   "differed": "",
   "see": [
+   "moving-body-without-perception",
    "feeding-without-perceiving"
   ],
   "scholars": []
@@ -4572,7 +4613,7 @@
   "q": "What is each power of the soul: the one that feeds, the one that perceives, the one that thinks?",
   "main": false,
   "theme": "Parts and powers",
-  "short": "Feeding is a power to keep its possessor in being. What perceives is potentially such as its object is actually. The power to think has no nature but this, that it is able.",
+  "short": "The power that feeds keeps its possessor in being and generates another like it. What perceives is potentially such as its object is actually. The power to think has no nature but this, that it is able.",
   "raised": [
    {
     "from": "415a14",
@@ -4594,6 +4635,16 @@
     "says": "The feeding power is one that keeps in being what has it, as such a thing.",
     "part": "part",
     "en_ours": true
+   },
+   {
+    "from": "416b23",
+    "to": "416b25",
+    "line": "416b25",
+    "gr": "εἴη ἂν ἡ πρώτη ψυχὴ γεννητικὴ οἷον αὐτό",
+    "en": "the first soul would be what generates another like itself",
+    "en_ours": true,
+    "says": "Things are rightly named from their end, and the end here is to generate another like oneself; so the first soul would be what generates its like.",
+    "part": "part"
    },
    {
     "from": "418a3",
@@ -4967,7 +5018,7 @@
   "q": "What is the thinkable, the thing that thinking is of?",
   "main": false,
   "theme": "Mind",
-  "short": "He says where it is found, in the perceptible forms, and how it stands to mind, but he does not define it. Whether anything separate from size can be thought he leaves for later.",
+  "short": "He says where it is found, in the perceptible forms, and how it stands to mind, but he does not define it. Whether mind can think anything that exists separately he leaves for later.",
   "raised": [
    {
     "from": "415a20",
@@ -6372,7 +6423,7 @@
   "q": "Is touch one sense, or several going under one name?",
   "main": false,
   "theme": "The five senses",
-  "short": "Not fully settled. Having many pairs of contraries does not prove touch several. At the tongue, touch and taste turn out to be two.",
+  "short": "Not fully settled. That touch has many pairs of contraries need not make it several, since other senses have several too; but what one thing its objects share is not plain. At the tongue, touch and taste are two.",
   "raised": [
    {
     "from": "422b17",
@@ -6405,7 +6456,7 @@
     "line": "422b28",
     "gr": "ἐπὶ τῶν ἄλλων αἰσθήσεων εἰσὶν ἐναντιώσεις πλείους",
     "en": "in the case of the other senses more than one pair of contraries are to be met with",
-    "says": "That touch has many pairs of contraries does not make it several senses, for the others have several pairs too.",
+    "says": "There is a sort of answer to the puzzle: the other senses have several pairs too. But what one thing underlies the objects of touch, as sound does for hearing, is not plain.",
     "part": "part"
    },
    {
@@ -6428,7 +6479,7 @@
    }
   ],
   "status": "answered in part",
-  "undecided": "Whether touch apart from taste is one sense.",
+  "undecided": "Whether touch apart from taste is one sense, and what one thing all its objects share.",
   "open_words": "At 423a16 \"the perceptions, being several\" (αἱ αἰσθήσεις πλείους οὖσαι) can mean that touch itself is several senses, or only that several perceptions, taste among them, come through the flesh.",
   "sure": "medium",
   "a": [
@@ -8529,7 +8580,7 @@
   "answers": [
    {
     "from": "432a24",
-    "to": "432a31",
+    "to": "432b4",
     "line": "432a24",
     "gr": "τρόπον γάρ τινα ἄπειρα φαίνεται",
     "en": "For in a sense there is an infinity of parts",
@@ -8950,7 +9001,9 @@
   "a": 163,
   "b": 162,
   "differed": "B also listed \"how will it be fed?\" (434b1) as a place where the question is raised; it is a step in the proof, so it is given with the answer.",
-  "see": [],
+  "see": [
+   "why-powers-in-order"
+  ],
   "scholars": []
  },
  {

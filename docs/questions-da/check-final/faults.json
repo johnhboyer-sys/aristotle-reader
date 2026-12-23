@@ -1,0 +1,102 @@
+[
+ {
+  "id": "why-powers-in-order",
+  "field": "short, undecided",
+  "what_it_says": "Why thinking needs all the powers below it he does not say. / Why reasoning is never found without the lower powers in perishable things is not explained.",
+  "fault": "False as it stands. He gives reasons why mind is not found without perceiving, in two places the entry never cites. (1) 434b3-8: a body that moves about cannot have soul and a judging mind but no perceiving; it would perish (434a32-b2), and to lack it would be better for neither soul nor body. (2) 432a3-9: the things thought are in the perceptible forms, and for this reason no one could learn or understand anything without perceiving. What he does not explain is why reasoning needs ALL the others, movement from place to place for instance. The entry 'moving-body-without-perception' already reports the first argument, so the two entries contradict each other.",
+  "greek_line": "434b3",
+  "greek": "οὐχ οἷόν τε δὲ σῶμα ἔχειν μὲν ψυχὴν καὶ νοῦν κριτικόν",
+  "better": "Short: 'He gives causes for some of the steps: whatever grows and decays must feed; no animal could survive without touch; and without perceiving no one could learn or understand anything. Why reasoning needs every one of the lower powers he does not say.' Add two answers, both `part`: 432a3-432a8 (line 432a7, οὔτε μὴ αἰσθανόμενος μηθὲν οὐθὲν ἂν μάθοι, 'Without perceiving anything one could not learn or understand anything') and 434b3-434b8 (line 434b3, 'A body that moves about cannot have a judging mind without perceiving'). Undecided: 'Why reasoning is never found without all the other powers, movement from place to place among them, is not explained; nor does he say that these passages answer this question.'",
+  "grave": true
+ },
+ {
+  "id": "circling-mind-thinks",
+  "field": "short, undecided",
+  "what_it_says": "This suggests that mind is no such circle, but he leaves these as questions. / He never says outright that a circling mind could not think.",
+  "fault": "Too weak. He draws the conclusion himself: at 408a29-30 he says it is clear from what has been said that the soul cannot go round in a circle, and the soul meant in this passage is mind (407a3-5). The entry never cites that line, though 'soul-a-harmony' quotes the first half of the same sentence. Only the questions how it would think and what it would always think are left unanswered.",
+  "greek_line": "408a30",
+  "greek": "οὔτε κύκλῳ περιφέρεσθαι, δῆλον ἐκ τῶν εἰρημένων",
+  "better": "Short: 'He names no way and no object. Thinking by points or by stretches fails, and all our thinking has limits. Later he says it is clear from this that the soul cannot go round in a circle (408a29-30).' Add an answer 408a29-408a30, line 408a30, `leans`: 'It is clear from what has been said that the soul cannot be carried round in a circle.' Undecided: 'How a thing with parts could think what has none, or the reverse, is asked and left.' The status can stay, since the questions as worded get no answer.",
+  "grave": true
+ },
+ {
+  "id": "feeding-without-perceiving",
+  "field": "short; answers[434b24-434b29].says",
+  "what_it_says": "The other senses are for living well.",
+  "fault": "Leaves out what the cited lines go on to say: some animals, those that move about, must have the other senses too, if they are to survive. Taste also is called necessary, along with touch, just before (434b22-23). Read alone, the short answer tells a student that no animal needs sight or smell to live; the entry 'why-some-have-more-powers' says the opposite. (435b19-21 does speak flatly of 'living well', so this is an omission and not an invention.)",
+  "greek_line": "434b25",
+  "greek": "ἀλλὰ τισίν, οἷον τῷ πορευτικῷ, ἀνάγκη ὑπάρχειν",
+  "better": "Short, last sentence: 'An animal cannot survive without touch; the other senses are for living well, though animals that move about need them to survive.' Says: 'The other senses are for living well and belong only to certain kinds of animal; those that move about must have them, to perceive from a distance.'",
+  "grave": false
+ },
+ {
+  "id": "what-each-power-is",
+  "field": "short; answers",
+  "what_it_says": "Feeding is a power to keep its possessor in being.",
+  "fault": "Half of his account is missing. He says that feeding and reproduction are one power (416a19), and that, since things should be named from their end, the first soul would be the one that generates another like itself. No entry cites these lines.",
+  "greek_line": "416b25",
+  "greek": "εἴη ἂν ἡ πρώτη ψυχὴ γεννητικὴ οἷον αὐτό",
+  "better": "Short, first sentence: 'The power that feeds keeps its possessor in being, and is also the power to generate another like it.' Add an answer 416b23-416b25, `part`: 'Since it is right to name everything from its end, and the end is to generate another like itself, the first soul would be what generates another like itself.'",
+  "grave": false
+ },
+ {
+  "id": "soul-of-each-kind",
+  "field": "short; answers",
+  "what_it_says": "For plants he says: the feeding power, which keeps in being what has it.",
+  "fault": "Same omission. For the one soul the entry says he does tell us about, it leaves out what he says it should be named from: generating another like itself.",
+  "greek_line": "416b24",
+  "greek": "τέλος δὲ τὸ γεννῆσαι οἷον αὐτό",
+  "better": "'For plants he says: the feeding power, which keeps in being what has it and generates another like it.' Add the answer 416b23-416b25, `part`, as in 'what-each-power-is'.",
+  "grave": false
+ },
+ {
+  "id": "which-changes-in-emotions",
+  "field": "q, undecided",
+  "what_it_says": "In anger, thinking and the like, what is it that changes place, what is altered, and how?",
+  "fault": "The question is turned from the affections to the things moved. ποῖα most simply takes up τὰ μέν ... τὰ δέ: which of these come about by change of place, which by alteration. Smith's 'nature of the parts' lies behind the entry's wording. The short answer has it right ('Some of these come about by ... Which, and how'), so question and answer do not match.",
+  "greek_line": "408b9",
+  "greek": "τούτων δὲ συμβαίνει τὰ μὲν κατὰ φοράν τινων κινουμένων",
+  "better": "Q: 'Of anger, thinking and the like, which come about by something changing place, which by alteration, and how?' Undecided: 'Which come about in which way, and how. That the heart moves in anger or fear is given only as an example.'",
+  "grave": false
+ },
+ {
+  "id": "what-perishes-when-soul-leaves",
+  "field": "q",
+  "what_it_says": "If the body's parts do not each have a soul, what is it that perishes when the soul leaves?",
+  "fault": "Drops the condition that makes this a puzzle: 'if the soul is not the ratio of the mixture'. Without it a student cannot see why there is a difficulty, or how this belongs with the question before it.",
+  "greek_line": "408a27",
+  "greek": "εἰ μὴ ἔστιν ἡ ψυχὴ ὁ λόγος τῆς μίξεως",
+  "better": "'If the soul is not the ratio of the body's mixture, and so the parts do not each have a soul, what is it that perishes when the soul leaves?'",
+  "grave": false
+ },
+ {
+  "id": "what-is-thinkable",
+  "field": "short",
+  "what_it_says": "Whether anything separate from size can be thought he leaves for later.",
+  "fault": "'Separate from size' is said of mind, not of the thing thought. The Greek asks whether mind, not being itself separate from size, can think any of the separate things. The entry's own 'undecided' and the entry 'can-mind-think-separate-things' have it right.",
+  "greek_line": "431b18",
+  "greek": "τῶν κεχωρισμένων τι νοεῖν ὄντα αὐτὸν μὴ κεχωρισμένον",
+  "better": "'Whether mind can think anything that exists separately he leaves for later.'",
+  "grave": false
+ },
+ {
+  "id": "touch-one-or-many",
+  "field": "short; answers[422b27-422b33].says; undecided",
+  "what_it_says": "Having many pairs of contraries does not prove touch several. / That touch has many pairs of contraries does not make it several senses, for the others have several pairs too.",
+  "fault": "Stated too flatly. He calls this only 'a sort of solution' to the puzzle, and at once says what still stands against it: it is not plain what one thing underlies the objects of touch, as sound does for hearing. The answer's own range covers those lines, but the entry does not mention them.",
+  "greek_line": "422b32",
+  "greek": "ἀλλὰ τί τὸ ἓν τὸ ὑποκείμενον",
+  "better": "Says: 'There is a sort of answer to the puzzle: the other senses have several pairs too. But what one thing underlies the objects of touch, as sound does for hearing, is not plain.' Short: 'Not fully settled. That touch has many pairs of contraries need not make it several, since other senses have several pairs too; but what one thing its objects share is not plain. At the tongue, touch and taste turn out to be two.' Undecided: add 'and what one thing all the objects of touch share'.",
+  "grave": false
+ },
+ {
+  "id": "how-many-parts-of-soul",
+  "field": "answers[432a24-432a31].to",
+  "what_it_says": "Range 432a24-432a31, for 'the ones that feed, perceive, imagine and desire'.",
+  "fault": "The part that desires is not in those lines. It is added at 432b3, so a student who opens the range will not find it.",
+  "greek_line": "432b3",
+  "greek": "πρὸς δὲ τούτοις τὸ ὀρεκτικόν",
+  "better": "Set `to` to 432b4.",
+  "grave": false
+ }
+]
