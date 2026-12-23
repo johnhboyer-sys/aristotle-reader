@@ -210,11 +210,11 @@ false
 {
 "n": "314b5",
 "chapter": "1.1",
-"i": 458,
+"i": 457,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "διαφέρειν τὴν ἀλλοίωσιν; 'must maintain that' is earlier",
+"how": "three of four",
+"why": "the line's infinitive clause opens here; 'must maintain' is from earlier",
 "better": null,
 "free": [
 false,
@@ -223,7 +223,8 @@ false
 "readers": [
 458,
 457,
-455
+455,
+457
 ],
 "other": null,
 "sent": [],
@@ -233,8 +234,8 @@ false
 "now": 455,
 "stored": true,
 "greek": "διαφέρειν τὴν ἀλλοίωσιν τῆς γενέσεως· συνιόντων γὰρ",
-"words": "'alteration' is distinct from coming-to-be for",
-"at": "'alteration' is distinct from coming-to-be: for coming-to-be and"
+"words": "that 'alteration' is distinct from coming-to-be",
+"at": "that 'alteration' is distinct from coming-to-be: for coming-to-be"
 },
 {
 "n": "314b10",
@@ -1259,7 +1260,7 @@ false
 "i": 1668,
 "half": 0,
 "rule": "R6",
-"how": "two",
+"how": "three of four",
 "why": "δή is 'Hence', which opens the sentence",
 "better": null,
 "free": [
@@ -1269,9 +1270,15 @@ false
 "readers": [
 1668,
 1668,
-1672
+1672,
+1668
 ],
-"other": null,
+"other": {
+"i": 1672,
+"w": "the process of dividing",
+"rule": "R1",
+"why": "κατὰ μέρος διαιροῦντι is 'the process of dividing ... part by part'; a clause start after the bracket"
+},
 "sent": [],
 "script": 1669,
 "script_rule": "R6",
@@ -1288,7 +1295,7 @@ false
 "i": 1750,
 "half": 0,
 "rule": "R3",
-"how": "two",
+"how": "unsettled",
 "why": "5/11 of 1744-1757",
 "better": null,
 "free": [
@@ -1298,9 +1305,15 @@ false
 "readers": [
 1750,
 1750,
+1750,
 1750
 ],
-"other": null,
+"other": {
+"i": 1755,
+"w": "of atomic magnitudes we",
+"rule": "R3",
+"why": "the fraction falls inside the line before's 'believed to establish the necessity'; the line's own words resume at 'of atomic magnitudes' (R7: own 4, earlier 7)"
+},
 "sent": [],
 "script": 1750,
 "script_rule": "R3",
@@ -6707,7 +6720,7 @@ false
 "i": 1222,
 "half": 0,
 "rule": "R3",
-"how": "two",
+"how": "unsettled",
 "why": "2/14 of words 1218-1242",
 "better": null,
 "free": [
@@ -6717,9 +6730,15 @@ false
 "readers": [
 1222,
 1222,
+1222,
 1222
 ],
-"other": null,
+"other": {
+"i": 1219,
+"w": "amongst the divisible susceptible",
+"rule": "R3",
+"why": "the fraction falls inside the phrase 'amongst the divisible susceptible materials', which is all this line's"
+},
 "sent": [],
 "script": 1221,
 "script_rule": "R3",
