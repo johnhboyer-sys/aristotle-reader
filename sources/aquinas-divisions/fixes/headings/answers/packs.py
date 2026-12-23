@@ -5,6 +5,7 @@ outside (after merge.py) -> outside/items-<share>.txt, every heading as it now s
 A section is a parent with all the parts under it, and its Latin runs to the end of the last of them, since the end decides what a heading may say.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -16,6 +17,16 @@ SHARES = {'meta-1': [('Meta', 'M1'), ('Meta', 'M2')], 'meta-2': [('Meta', 'M3'),
 HEADS = json.load(open(H.parent / 'short/headings.json', encoding='utf-8'))
 share = lambda s: [h for w, p in SHARES[s] for h in HEADS if h['work'] == w and h['id'].startswith(p)]
 judged = lambda e: e['mode'] != 'none' or bool(e.get('fix'))   # what the second reader sees
+STEP = re.compile(r'(Direct |Indirect |First |Second |Two |An? )?(Proof|Refutation|Repl|Argument|Objection|Solution|Conclusion|Answer|Confirmation|Sign|Example|Doubt)', re.I)
+
+
+def reading(name):
+    """The first reading of a share. A heading that names a step ("Proof that …", "Objection from …") keeps it, whatever the mode, so it has no ask or tell."""
+    now = {(h['work'], h['id']): h['new'] for h in HEADS}
+    return {(e['work'], e['id']): {'work': e['work'], 'id': e['id'], 'mode': 'none'} if STEP.match(now[e['work'], e['id']]) and not e.get('fix') else e
+            for e in json.load(open(H / f'out-{name}.json', encoding='utf-8'))}
+
+
 cut = lambda t, n: t if len(t) <= n else f'{t[:n // 2]} [… {len(t) - n} characters left out …] {t[-(n // 2):]}'
 
 
@@ -48,7 +59,7 @@ def main(kind, names):
         items = share(name)
         c = {(h['work'], h['id']): h['new'] for h in HEADS}
         if kind == 'read':
-            first = {(e['work'], e['id']): e for e in json.load(open(H / f'out-{name}.json', encoding='utf-8'))}
+            first = reading(name)
             c |= {k: e.get('ask') or e.get('fix') or c[k] for k, e in first.items()}
             items = [h for h in items if judged(first[h['work'], h['id']])]
         if kind == 'outside':

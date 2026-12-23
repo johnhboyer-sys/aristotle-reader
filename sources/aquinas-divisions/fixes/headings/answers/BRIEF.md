@@ -16,7 +16,7 @@ What follows is our reading of it, not his words.
 Go by what Aquinas says is being done, in the paragraph and in the parts under it.
 - **problem**: a difficulty is raised or explored, and what follows treats it. Signs: "movet quaestionem", "movet dubitationem", "inquirit utrum", "obiicit".
 - **answer**: a position is stated or argued. Signs: "proponit quod intendit", "ostendit", "probat", "concludit", "determinat veritatem", "solvit".
-- **none**: the heading only names a proof, an example, a summary, an opinion, or a matter to be treated, and asks nothing and takes no side ("Proof from the effect of shame", "Three opinions on comets").
+- **none**: the heading only names a proof, an example, a summary, an opinion, or a matter to be treated, and asks nothing and takes no side ("Proof from the effect of shame", "Three opinions on comets"). A heading that names a step keeps its word and is always none: "Proof that …", "Refutation of …", "Objection that …", "Reply to …", "Solution to …", "Doubt about …", "Conclusion: …", "Example of …".
 
 The verb is evidence, not a rule to apply by machine: "ostendit utrum", "dicit de quo est intentio" can go either way. A part inside a problem may itself be in answer mode ("solvit"); the part above it stays in problem mode. Every heading that opens with a question word (Whether, How, What, Which, Why, Where, When, Who, To whom, In what …) is problem or answer, never none. So is every heading that gives an answer ("Material principles as many").
 

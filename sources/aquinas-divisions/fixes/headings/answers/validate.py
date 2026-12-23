@@ -51,7 +51,7 @@ def main(files):
         items = packs.share(name)
         first = {}
         if kind == 'check':
-            first = {(e['work'], e['id']): e for e in json.load(open(H / f'out-{name}.json', encoding='utf-8'))}
+            first = packs.reading(name)
             items = [h for h in items if packs.judged(first[h['work'], h['id']])]
         want, got = [(h['work'], h['id']) for h in items], [(e['work'], e['id']) for e in es]
         if sorted(want) != sorted(got):

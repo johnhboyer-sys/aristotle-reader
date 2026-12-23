@@ -37,7 +37,7 @@ def main(choice):
     mine = load('mine.json') if (H / 'mine.json').exists() else {}
     first, second, out, bad, note = {}, {}, [], [], []
     for s in packs.SHARES:
-        first |= {(e['work'], e['id']): e for e in load(f'out-{s}.json')}
+        first |= packs.reading(s)
         second |= {(e['work'], e['id']): e for e in load(f'check-{s}.json')}
     for h in packs.HEADS:
         k = h['work'], h['id']
