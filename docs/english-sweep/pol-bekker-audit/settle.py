@@ -46,11 +46,11 @@ for t in T:
         z = y or (q if q['i'] == t['rules'] or q['i'] == i else p); i, rule, how, why, bet = z['i'], z['rule'], ('again, third' if y else 'again') if z['settled'] else 'unsettled', z['why'], z.get('better') or (None if y else p.get('better') or q.get('better'))
         if bet and abs(bet['i'] - i) <= 2: bet = None
     ch = t['chapter']
-    if n in X['a']:
+    if n in X['a'] and n not in LATER:
         a, b = X['a'][n], X['b'][n]; assert abs(a['i'] - b['i']) <= 2, (n, 'the two readers of the chapter breaks differ'); g = a['i']; ch = [k for k in C if k[0] == ch[0] and C[k]['base'] <= g][-1]
         i, rule, how, why, bet, obj = g - C[ch]['base'], a['rule'], 'two, across a chapter break', a['why'], a.get('objection') and b.get('objection'), []; W = C[ch]['words']; bet = bet and dict(bet, i=bet['i'] - C[ch]['base'])
     if n in GAP: how, why, bet = 'no English', 'Ellis leaves out the English of ' + ('1335b21-26' if n[:4] == '1335' else '1311b6-23'), None
-    if n in LATER: i, rule, why = LATER[n]['i'], LATER[n]['rule'], LATER[n]['why']; how = LATER[n].get('how', 'end check'); bet = None
+    if n in LATER: i, rule, why = LATER[n]['i'], LATER[n]['rule'], LATER[n]['why']; how = LATER[n].get('how', 'end check'); bet = LATER[n].get('better'); ch = LATER[n].get('chapter', ch); W = C[ch]['words']
     rows.append(dict(n=n, chapter=ch, greek_chapter=t['chapter'], g=C[ch]['base'] + i, i=i, words=' '.join(W[i:i + 6]), rule=rule, how=how, why=why, better=bet, readers=[a['i'], b['i']], free=[a['free'], b['free']], objections=[[o['i'], o['why']] for o in obj],
         r3=y['i'] if y and y['rule'] == 'R3' else a['i'] if a['rule'] == 'R3' else None, today=None if t['now'] is None else t['now'] + C[t['chapter']]['base'] - C[ch]['base'], today_real=t['real'], script=t['rules'], script_rule=t['by'], script_full_stop=t['rules_plain'], script_full_stop_rule=t['by_plain'], sent=x['third'], greek=t['greek']))
 # ---- the set as a whole
@@ -62,7 +62,7 @@ if [IX[n] for n in ns] != sorted(IX[n] for n in ns): bad.append('not in Bekker o
 back = [(p['n'], p['i'], p['how'], r['n'], r['i'], r['how']) for p, r in zip([x for x in rows if x['how'] != 'no English'], [x for x in rows if x['how'] != 'no English'][1:]) if p['chapter'][0] == r['chapter'][0] and r['g'] <= p['g']]
 if back: bad.append(f'runs backwards or shares a word: {back}')
 for r in rows:
-    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']] and 'chapter break' not in r['how']: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
+    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']] and 'chapter break' not in r['how'] and 'chapter' not in LATER.get(r['n'], {}): bad.append(f"{r['n']} is not in chapter {r['chapter']}")
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = []
 for r in rows:
     if r['how'] == 'no English': continue
