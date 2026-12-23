@@ -1,0 +1,617 @@
+[
+ {
+  "work": "Int",
+  "id": "2.1.2.1",
+  "c": "Vocal sounds with and without truth or falsity",
+  "key_la": "quaedam significent sine vero et falso, quaedam autem cum vero et falso"
+ },
+ {
+  "work": "Int",
+  "id": "2.1.2.2",
+  "c": "Truth and falsity in composition and division",
+  "key_la": "veritas et falsitas est circa compositionem et divisionem"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.1.2.1.1",
+  "c": "Proof from the parts of composite nouns",
+  "key_la": "pars nominis separata nihil significat, per nomina composita"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.2.1.1",
+  "c": "The three particles that define the verb",
+  "key_la": "Ponit autem tres particulas in definitione verbi"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.2.3.1",
+  "c": "Whether verbs said by themselves are nouns",
+  "key_la": "ipsa verba secundum se dicta sunt nomina"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.1.1",
+  "c": "The enunciation as speech true or false",
+  "key_la": "enunciatio est oratio, in qua verum vel falsum est"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.1",
+  "c": "The two divisions of the enunciation",
+  "key_la": "duas divisiones enunciationis ponit"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2",
+  "c": "The grounds of the two divisions",
+  "key_la": "manifestat propositas divisiones"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1",
+  "c": "Enunciations one _simpliciter_ and one by conjunction",
+  "key_la": "enunciatio vel est una simpliciter vel coniunctione una"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1.1",
+  "c": "What the first division presupposes",
+  "key_la": "omnem orationem enunciativam oportet constare ex verbo quod est praesentis temporis, vel ex casu verbi"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1.2",
+  "c": "The ways an enunciation is one",
+  "key_la": "enunciatio dicitur vel una absolute, scilicet quae unum de uno significat, vel una secundum quid"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.2",
+  "c": "The simple enunciation as affirmative or negative",
+  "key_la": "enunciatio dividitur in affirmationem et negationem"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.1.2.1",
+  "c": "The name of contradiction",
+  "key_la": "oppositioni huiusmodi imponatur nomen hoc, quod dicatur contradictio"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.1.1.2.1",
+  "c": "Whether indefinite enunciations are contraries",
+  "key_la": "quando de universalibus subiectis affirmatur aliquid vel negatur non tamen universaliter, non sunt contrariae enunciationes"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.1.1.2.2",
+  "c": "Examples of indefinite enunciations",
+  "key_la": "cum dicitur, est albus homo, non est albus homo"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.2.3.1",
+  "c": "Whether opposed indefinites can both be true",
+  "key_la": "non semper oportet quod unum sit verum, et aliud sit falsum, sed possunt simul esse vera"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.1",
+  "c": "Whether an affirmation has only one negation",
+  "key_la": "unius affirmationis est una negatio sola"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2",
+  "c": "Why an affirmation has only one negation",
+  "key_la": "manifestat propositum: et primo, per rationem; secundo, per exempla"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2.1",
+  "c": "Proof from what a negation denies",
+  "key_la": "negatio neget id quod affirmatio posuit, et nihil aliud"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2.2",
+  "c": "Examples from each kind of subject",
+  "key_la": "Secundo, manifestat idem quando subiectum affirmationis est universale universaliter sumptum"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.2.2.1",
+  "c": "Whether one name alone makes one enunciation",
+  "key_la": "si unum nomen imponatur duabus rebus, ex quibus non fit unum, non est affirmatio una"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.1",
+  "c": "How truth differs in singular future contingents",
+  "key_la": "Sed in singularibus et futuris est quaedam dissimilitudo"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.1.2.1",
+  "c": "Whether both opposites can lack truth",
+  "key_la": "veritas non omnino deest in singularibus futuris utrique oppositorum"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2",
+  "c": "Why not all things are of necessity",
+  "key_la": "ostendit inconvenientia ad quae adduxerat esse impossibilia",
+  "unsure": "The part also concludes how truth stands in singular future contingents, which the heading does not name."
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.2",
+  "c": "Proof that the absurd consequences follow",
+  "key_la": "probat quod dicta inconvenientia consequantur ex dicta positione"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3",
+  "c": "Proof that the absurd consequences are impossible",
+  "key_la": "ostendit praedicta esse impossibilia"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1",
+  "c": "Proof from reason",
+  "key_la": "et primo, per rationem"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1.1",
+  "c": "Proof from human deliberation",
+  "key_la": "homo sit principium futurorum"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1.2",
+  "c": "Proof from possibility in natural things",
+  "key_la": "est in eis natura possibilitatis, per quam se habent ad fieri et non fieri"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.2",
+  "c": "Example of a garment that need not be cut",
+  "key_la": "possibile est etiam eam non incidi"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.1.1.1.1",
+  "c": "The subject as noun or infinite noun",
+  "key_la": "oportet quod subiectum talis affirmationis sit vel nomen, vel nomen infinitum"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.1.1.1.2",
+  "c": "How an infinite noun signifies one thing",
+  "key_la": "nomen infinitum quodam modo significat unum"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.1.1",
+  "c": "How one subject allows two oppositions",
+  "key_la": "oportet esse duas oppositiones eodem subiecto existente secundum differentiam nominis praedicati"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.1.2",
+  "c": "Why \"is\" is called third adjacent",
+  "key_la": "hoc verbum est, adiacet, scilicet praedicato, tamquam tertium nomen vel verbum in affirmatione"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.3",
+  "c": "Figure of the four enunciations",
+  "key_la": "Sit enim quaedam quadrata figura"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.1.1",
+  "c": "The opinion that all kinds of rule are one",
+  "key_la": "ista regimina non differunt, sed sunt omnino idem"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.1.1.2.2.1",
+  "c": "Women treated as slaves among the barbarians",
+  "key_la": "apud barbaros femina et servus habentur quasi eiusdem ordinis"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.1",
+  "c": "Proof from the naturalness of the city",
+  "key_la": "Et primo concludit hoc ex naturalitate civitatis"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.1.1",
+  "c": "The city as a natural gathering of men",
+  "key_la": "cum civitas non sit nisi congregatio hominum, sequitur, quod homo sit animal naturaliter civile"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.2",
+  "c": "Proof from human speech",
+  "key_la": "solus homo supra alia animalia habeat loquutionem"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.1.1.1",
+  "c": "Why the household comes first",
+  "key_la": "oportet ad cognoscendum totum praecognoscere partes"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2",
+  "c": "The parts of the household",
+  "key_la": "In prima determinat de combinatione domini et servi. In secunda de aliis duabus combinationibus"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.2.2.2.2.1.1",
+  "c": "How reason marks natural rulers and subjects",
+  "key_la": "propter eminentiam rationis in quibusdam, et defectum in aliis, isti sunt naturaliter domini aliorum"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2",
+  "c": "Whether slavery by law is just",
+  "key_la": "movet dubitationem de ista servitute legali"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.1",
+  "c": "How slavery from war is just",
+  "key_la": "ponunt servitutem quae ex bello provenit esse iustum"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2",
+  "c": "Why slavery from war is not _simpliciter_ just",
+  "key_la": "ergo servitus quae sequitur ex tali bello non est simpliciter iusta"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.1",
+  "c": "Proof from unjust wars and undeserving captives",
+  "key_la": "Contingit per bellum aliquem superari cui indignum est servire"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2",
+  "c": "Proof from common sayings",
+  "key_la": "probat propositum per ea quae communiter dicuntur"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2.1.1",
+  "c": "The saying that captured nobles are not slaves",
+  "key_la": "non volunt homines dicere quod nobiles homines quando capiuntur in bello fiant servi"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2.2.1",
+  "c": "The saying that nobles are free everywhere",
+  "key_la": "homines nobiles sunt ingenui non solum cum sunt apud seipsos"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.2.2.2.1",
+  "c": "Two sciences, the master's and the slave's",
+  "key_la": "est quaedam scientia despotica, id est dominativa, et quaedam servilis"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.2.2.2.2",
+  "c": "What each science teaches",
+  "key_la": "manifestat de utraque. Et primo de servili. Secundo de despotica"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2",
+  "c": "How money-making is related to household management",
+  "key_la": "pecuniativa aliquo modo ad oeconomicam pertinet"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.1",
+  "c": "Two doubts on money-making's relation to the household",
+  "key_la": "utrum ars pecuniativa, id est acquirendi pecunias, sit omnino eadem oeconomiae, vel sit potius pars quaedam ipsius"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.1",
+  "c": "The doubt whether money-making is a part",
+  "key_la": "utrum pecuniativa sit quaedam pars ipsius oeconomicae, aut sit altera species ab oeconomica",
+  "unsure": "The part only puts the question its parent already names, so the two headings are close."
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2",
+  "c": "Solution from the kinds of possessive art",
+  "key_la": "primo ostendit differentiam pecuniativae ad aliam possessivam"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.1.3.2.3",
+  "c": "How riches differ from money",
+  "key_la": "dicunt aliud esse divitias et pecuniam, sive pecuniativam"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.1",
+  "c": "Why money-making seeks riches without limit",
+  "key_la": "pecuniativa quaerit pecunias absque termino"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.2",
+  "c": "Whether household riches have a limit",
+  "key_la": "videtur quod necessarium sit esse aliquem terminum divitiarum in oeconomica"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.2.1",
+  "c": "A doubt from householders' endless increase of money",
+  "key_la": "omnes enim oeconomici augent denarios in infinitum"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.1.2.1",
+  "c": "Four parts, from trade to mining",
+  "key_la": "ponit quatuor partes huius pecuniativae: quarum prima et maxima est mercativa"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.1.2.3",
+  "c": "The most artful, base, and servile works",
+  "key_la": "illae operationes sunt maxime artificiales, in quibus minimum operatur fortuna"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.1",
+  "c": "Why examples of gain are worth collecting",
+  "key_la": "haec enim erunt utilia his qui intendunt acquirere pecunias"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2",
+  "c": "The examples of Thales and a Sicilian",
+  "key_la": "subiungit duo exempla"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2.1.1",
+  "c": "How Thales grew rich from olives",
+  "key_la": "consideravit per astrologiam, cuius erat peritus, quod in futuro anno, futura esset ubertas olivarum praeter consuetudinem"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2.2.1",
+  "c": "How a Sicilian grew rich from iron",
+  "key_la": "emit simul omne ferrum de mineris in quibus fodiebatur"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.1.2",
+  "c": "Conjugal rule beside political, paternal beside royal",
+  "key_la": "Et primo nuptialis principatus ad politicum. Secundo paterni ad regalem"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.2.1",
+  "c": "Whether those ruled have moral virtues",
+  "key_la": "utrum praeter huiusmodi virtutes sit aliqua alia dignior virtus conveniens servo, sicut sunt virtutes morales"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.2.3.1",
+  "c": "Whether artisans also need virtue",
+  "key_la": "artifices, ad hoc quod sint boni artifices, oporteat habere aliquam virtutem"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.2.1",
+  "c": "Family virtues left to the treatment of polities",
+  "key_la": "necessarium est tractare de virtute mulieris et viri, et patris et filiorum"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.1.1",
+  "c": "The search among others' polities for the best",
+  "key_la": "oportet considerare politias, id est ordinationes civitatis quas alii tradiderunt"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2",
+  "c": "Others' polities and those who spoke of them",
+  "key_la": "primo ponit diversas ordinationes civitatum traditas a diversis"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1",
+  "c": "How much citizens should have in common",
+  "key_la": "utrum omnes cives debeant communicare in omnibus, aut in nullo"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1.2",
+  "c": "Why citizens must share in something",
+  "key_la": "contra rationem civitatis esset quod cives in nullo communicarent"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1.3",
+  "c": "Whether all should be common, as Socrates held",
+  "key_la": "utrum melius sit se habere conversationem, politicam sicut nunc, aut secundum legem quam Socrates in sua politica scripsit"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2",
+  "c": "Objections to Socrates's law of community",
+  "key_la": "Et primo ostendit inconvenientiam praedictae positionis de communitate uxorum et possessionum"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2.1.1.2",
+  "c": "Three faults in Socrates's law",
+  "key_la": "prosequitur tria eorum quae dixerat"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2.1.2.1",
+  "c": "Whether possessions should be common",
+  "key_la": "habeant possessiones communes vel non communes"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.1",
+  "c": "What Socrates's other laws are",
+  "key_la": "hic inquirit de aliis consequentibus legibus"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.1.2",
+  "c": "Laws on the city's parts and training",
+  "key_la": "Et primo quantum ad partes civitatis. Secundo quantum ad disciplinam civium"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.2.1.2",
+  "c": "Objections to the city's measure and divisions",
+  "key_la": "improbat dicta Socratis quantum ad mensuram quam civitati imponebat"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.2.2.2.2.2.1.1",
+  "c": "The lack of monarchy in Socrates's statutes",
+  "key_la": "nihil est ibi monarchicum, id est pertinens ad principatum unius"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.1",
+  "c": "What Phaleas's polity was",
+  "key_la": "Primo narrat eius ordinationem"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.1.2",
+  "c": "Phaleas and Plato on possessions",
+  "key_la": "Voluit enim quod omnes possessiones civium essent aequales"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.3.1.1.2.1",
+  "c": "Why desires need regulation more than possessions",
+  "key_la": "magis enim oportet regulare interiores concupiscentias animae"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.3.2",
+  "c": "What Hippodamus's polity was",
+  "key_la": "enarrat ordinem politiae ipsius"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.1.2",
+  "c": "What Lacedaemonian citizens have and how they are ordered",
+  "key_la": "Et primo quantum ad ea quae habentur a civibus. Secundo quantum ad ordinem ipsorum civium"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.1.1",
+  "c": "Objections to lifelong and unwritten rule",
+  "key_la": "cosmi et seniores principabantur per totam vitam suam sine correctione"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.2.1",
+  "c": "The remedies against rulers and against the office",
+  "key_la": "Primo ponit remedia, quae erant contra personas male principantium"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.2.2",
+  "c": "Objections to leaving the office vacant",
+  "key_la": "ista institutio ultima de vacatione cosmorum habet aliquid politiae"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.1.2.4.2.2.1",
+  "c": "Whether the same walls make one city",
+  "key_la": "homines inhabitantes civitatem conservent identitatem civitatis propter muros eosdem"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.1.1",
+  "c": "The citizen's virtue to be outlined first",
+  "key_la": "oportet primo ostendere, quae sit virtus civis, quodam typo",
+  "unsure": "The part also puts the question whether the two virtues are the same, but two headings above it already say that."
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.2.3.1",
+  "c": "Objection that the good citizen excels the good man",
+  "key_la": "sed esse bonum civem sit multo melius"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.2.3.2.1.1",
+  "c": "How two claims about training can both be true",
+  "key_la": "quomodo utrumque sit verum, oportet considerare ex sequentibus"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.2.1",
+  "c": "Whether only sharers in rule are citizens",
+  "key_la": "utrum scilicet ille solus sit civis, qui potest communicare in principatu civitatis"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.2.3",
+  "c": "How citizens differ from polity to polity",
+  "key_la": "quomodo aliquis diversimode in diversis politiis est civis"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.1.1.1",
+  "c": "Two things needed to distinguish polities",
+  "key_la": "oportet primo duo praemittere; quorum primum est propter quid civitas sit instituta"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.1.2",
+  "c": "Kinds of rule in household and city",
+  "key_la": "distinguit species principatus. Et primo in oeconomicis. Secundo in politicis"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2",
+  "c": "The kinds of right and of unjust polities",
+  "key_la": "consequens est determinare de politiis quot sint numero et quae sint"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2",
+  "c": "The polities ruled by one, few, or many",
+  "key_la": "Aut enim in civitate dominatur unus, aut pauci, aut multi"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2.2",
+  "c": "Names of the right and corrupt polities",
+  "key_la": "distinguit utrasque politias per propria nomina"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2.3.2.1",
+  "c": "Doubt about the definitions of democracy and oligarchy",
+  "key_la": "prima dubitatio est contra definitionem, scilicet democratiae et oligarchiae"
+ }
+]

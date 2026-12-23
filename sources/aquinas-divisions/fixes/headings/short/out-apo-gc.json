@@ -1,0 +1,671 @@
+[
+ {
+  "work": "APo",
+  "id": "1.2.2.2.1",
+  "c": "The truth needed to avoid Plato's difficulty",
+  "key_la": "praedicta dubitatio vitari non potest, nisi supposita praedeterminata veritate"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.1.1.3",
+  "c": "Support for the definition from common usage",
+  "key_la": "significatio autem nominis accipienda est ab eo, quod intendunt communiter loquentes per illud nomen significare"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.1.3.1",
+  "c": "Derivation from the definition of knowing",
+  "key_la": "si scire hoc significat quod diximus, scilicet, causam rei cognoscere et cetera, necesse est quod demonstrativa scientia"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.1.3.2",
+  "c": "Why each condition of the premises is needed",
+  "key_la": "nisi praemissae conditiones demonstrationi adessent, scientiam facere non posset"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.1.2.1.1.1",
+  "c": "The immediate proposition as principle of demonstration",
+  "key_la": "principium demonstrationis sit propositio immediata"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.1",
+  "c": "The necessity of what is known by demonstration",
+  "key_la": "necessarium erit id quod scitur secundum demonstrationem"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.2.2.3.2.2.1",
+  "c": "The three ways of erring",
+  "key_la": "tripliciter contingit decipi circa acceptionem universalis"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.1.1.1",
+  "c": "Why demonstrative knowledge requires necessary principles",
+  "key_la": "oportet quod sit ex necessariis principiis. Cuius illationis necessitas ex hoc apparet, quia quod scitur impossibile est aliter se habere"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.1.2",
+  "c": "Necessary conclusions from premises not necessary",
+  "key_la": "conclusio necessaria non potest sciri ex principiis non necessariis; secundo, quod licet non possit sciri necessarium ex non necessariis, tamen syllogizari potest"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.1.2.3",
+  "c": "Why principles and conclusion share one genus",
+  "key_la": "Oportet igitur principia et conclusiones circa idem genus sumi"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.1.2.3.1",
+  "c": "How far the genus must be the same",
+  "key_la": "aut esse simpliciter idem genus, circa quod sumuntur principia et conclusiones"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.1.2.3.2",
+  "c": "Proof from the middle and extremes of demonstration",
+  "key_la": "Oportet in demonstratione eiusdem generis esse media et extrema"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.1.2.1.1.1",
+  "c": "Two conclusions on everlasting and corruptible things",
+  "key_la": "neque demonstratio, neque scientia est corruptibilium, loquendo simpliciter"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.2.2.1",
+  "c": "Why no science proves its proper principles",
+  "key_la": "manifestum est quod non est uniuscuiusque scientiae demonstrare principia sua propria",
+  "unsure": "Close to its parent, which already states the conclusion; only the \"why\" is added."
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.1.3.2.2.3",
+  "c": "How demonstration passes to another genus",
+  "key_la": "demonstratio non procedit in aliud genus, nisi sicut dictum est quod demonstratio geometriae procedit ad scientias inferiores"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.2.2.1.2.1.1.1",
+  "c": "Proper principles, and common principles taken by analogy",
+  "key_la": "alia sunt propria uniuscuiusque scientiae, alia vero communia"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.2.2.1.2.2.2.1.1",
+  "c": "Argument that terms assert nothing",
+  "key_la": "termini autem, id est definitiones, non dicunt aliquid esse vel non esse"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.2.3.1.3.2.2",
+  "c": "Which sciences divide _quia_ and _propter quid_",
+  "key_la": "ad quarum unam pertinet quia, ad aliam autem propter quid"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.3.2.2",
+  "c": "When negative propositions are mediate or immediate",
+  "key_la": "primo, ostendit quomodo propositio negativa sit mediata; secundo, quomodo sit immediata"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.1.3.2.2.1.2",
+  "c": "Terms taken from different categories",
+  "key_la": "contingit unum terminorum accipi in uno praedicamento, in quo non est alius"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.1.2.2.1.1.2.1.2",
+  "c": "Whether one or both premises are false",
+  "key_la": "praedictus syllogismus fieri potest ex utrisque falsis"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1",
+  "c": "Whether demonstrations can proceed to infinity",
+  "key_la": "hic inquirit utrum demonstrationes possint in infinitum procedere"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.1.2",
+  "c": "What the matter of demonstration must be",
+  "key_la": "resumit quae sit materia demonstrationum"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.1.2.3",
+  "c": "Per se and accidental predication",
+  "key_la": "Sunt autem quaedam, quae neutro istorum modorum per accidens praedicantur; et ista dicuntur per se"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.1.2",
+  "c": "The questions about ascent, descent, and middle terms",
+  "key_la": "Circa primum movet tres quaestiones secundum tres terminos syllogismi"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2",
+  "c": "Solution to the question of an infinite process",
+  "key_la": "Postquam philosophus movit quaestiones, hic incipit eas determinare"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.1.2.2.1",
+  "c": "What substantial and accidental predicates signify",
+  "key_la": "illa quae substantiam significant, oportet quod significent respectu eius de quo praedicantur, quod vere illud est, aut quod vere illud aliquid"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.1.1",
+  "c": "Two suppositions about accidents",
+  "key_la": "universaliter non est possibile quod qualitas habeat quamcunque aliam qualitatem sibi inhaerentem"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.1.2",
+  "c": "Whether two things are equally predicated of each other",
+  "key_la": "Sed hoc non fit aeque, id est secundum aequalem rationem praedicandi"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.1.3.1.2",
+  "c": "Why essential predicates are not infinite",
+  "key_la": "resumit quod supra probaverat, scilicet huiusmodi praedicata non esse infinita"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.2.1",
+  "c": "Five suppositions about predicates",
+  "key_la": "primo resumit quod de unoquoque possunt aliqua praedicari, quidquid significent"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.1.2.2.1.2.2",
+  "c": "Proof from the finite number of predicates",
+  "key_la": "In sursum autem neutra sunt infinita, scilicet neque substantialia praedicata, neque accidentalia"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.2.1",
+  "c": "Proof from per se predication",
+  "key_la": "hic autem intendit ostendere analytice, quia hoc probat solum in his, quae praedicantur per se"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.1.2.2.2.2.1.2.2",
+  "c": "The two modes of per se predication",
+  "key_la": "ponit duos modos praedicandi per se"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.1.3",
+  "c": "Which of each pair of demonstrations is better",
+  "key_la": "Et primo, de comparatione demonstrationis particularis et universalis; secundo, de comparatione affirmativae et negativae"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.2.1.2.2",
+  "c": "The subjects and principles of science",
+  "key_la": "Et primo, de subiectis de quibus est scientia; secundo, de principiis"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.2.1.2.2.2.1.1.1",
+  "c": "Why false and true syllogisms differ in principles",
+  "key_la": "Syllogismorum autem falsorum et verorum sunt diversa principia"
+ },
+ {
+  "work": "APo",
+  "id": "2.1.2.2.2.1.2.1",
+  "c": "Doubts whether science and opinion coincide",
+  "key_la": "remanet dubium qualiter possit homo aliquid idem opinari et scire"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.1.1.1",
+  "c": "The four questions",
+  "key_la": "Quatuor autem sunt quae quaeruntur, scilicet quia, propter quid, si est et quid est"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1",
+  "c": "Arguments against three particular ways of demonstration",
+  "key_la": "excludit quosdam speciales modos, quibus posset videri quod possit demonstrari quod quid est"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.1.3",
+  "c": "The absurdity that follows from convertible terms",
+  "key_la": "manifestat quomodo hoc inconveniens sequatur ex praemissis"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.1.3.1",
+  "c": "Why two immediate propositions are examined",
+  "key_la": "sed quia oportet semper reducere ad duas primas immediatas, ideo, ut brevior et expeditior sit consideratio, assumamus a principio tales propositiones"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.2.2.1",
+  "c": "Answer that division can take every essential predicate",
+  "key_la": "dividendo accipiat omnia quae praedicantur in eo quod quid est"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.3.1.1.1.1",
+  "c": "Whether a definition's conditions can demonstrate it",
+  "key_la": "utrum contingat demonstrare quid sit aliquid secundum suam substantiam, ex tali suppositione"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.1.2.2.1.3.1.1.1.2",
+  "c": "Arguments against demonstrating from the conditions of definition",
+  "key_la": "ostendens quod non potest quod quid est praedicto modo demonstrari"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2",
+  "c": "What a thing is, and its definition",
+  "key_la": "Et primo, quantum ad ipsum quod quid est; secundo, quantum ad definitionem, quae est ratio significativa eius"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2.1",
+  "c": "Two ways to show what a thing is",
+  "key_la": "ponit duos modos manifestandi quod quid est"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2.1.2.1.2",
+  "c": "Examples of the eclipse and thunder",
+  "key_la": "Sit defectus, id est eclipsis, in quo a, quae est maior extremitas"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.1.2.2.2.2.2.2",
+  "c": "The three kinds of definition",
+  "key_la": "triplex est genus definitionis per comparationem ad demonstrationem"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.1.2",
+  "c": "How the several causes serve as middles",
+  "key_la": "ostendit quomodo diversae causae sumuntur ut media demonstrationis in diversis rebus"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.1.1",
+  "c": "The question about causes earlier than their effects",
+  "key_la": "utrum in causis quae non simul fiunt cum suis causatis, sit dicere quod causatum secundum tempus continuum consequatur ad causam vel non"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.1.2",
+  "c": "Why the question matters for demonstration",
+  "key_la": "Hoc enim necessarium est scire demonstratori"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.1.2.2.1.2.1.3.2.1",
+  "c": "The immediate middle in past and future things",
+  "key_la": "necesse est accipere esse aliquod medium et primum quae sint immediata"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.1.2.1",
+  "c": "How wide the predicates must be",
+  "key_la": "unumquodque quod accipitur sit in plus, omnia autem non sint in plus, sed convertantur cum re"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.1.1.2.1.1",
+  "c": "Whether one defining by division must know everything",
+  "key_la": "non est necessarium quod ille qui dividendo definit, sciat omnia quae sunt in mundo"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.1.2.2",
+  "c": "How the three requirements are met and suffice",
+  "key_la": "primo, ostendit quomodo tria praedicta possunt observari; secundo, ostendit quod praedicta tria observata sufficiant"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.1.2.2.2.1",
+  "c": "How to look for one common account",
+  "key_la": "considerandum quousque perveniatur ad aliquam unam rationem communem"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.1.1",
+  "c": "Whether cause and effect follow from each other",
+  "key_la": "Est ergo quaestio utrum ad unum istorum consequatur aliud"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.1.2.2.1",
+  "c": "Argument that each is demonstrated through the other",
+  "key_la": "causa et causatum simul se consequuntur, si hoc verum est, quod per invicem demonstrentur"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.2.1.1",
+  "c": "Whether one effect can have different causes",
+  "key_la": "utrum contingat quod eiusdem effectus non sit eadem causa in omnibus, sed alia et alia, vel non"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.2.1.3",
+  "c": "How the middle must correspond to the effect",
+  "key_la": "oportet quod medium quod accipitur pro causa, similiter se habeat cum effectu",
+  "unsure": "The part opens with causes and effects taken accidentally, which the heading leaves out."
+ },
+ {
+  "work": "APo",
+  "id": "2.2.1.2.2.2.2.2.2.3",
+  "c": "Doubt which of several middles to take",
+  "key_la": "si illorum plurium mediorum oporteat aliquam causam accipere, utrum oporteat eam accipere ex parte universalis primi"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.2.2.1",
+  "c": "What is doubted about knowing first principles",
+  "key_la": "movet dubitationes tres circa praedictam cognitionem principiorum"
+ },
+ {
+  "work": "APo",
+  "id": "2.2.2.2.2.1.2",
+  "c": "How the universal comes from experience of singulars",
+  "key_la": "quomodo scilicet ex experimento singularium fiat universale in anima"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3",
+  "c": "How the number of principles divided the ancients",
+  "key_la": "illi qui ponebant unum principium, negabant differentiam generationis et alterationis, quam adstruebant ponentes plura principia"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3.2.1",
+  "c": "What follows from one principle, and from many",
+  "key_la": "omnibus illis philosophis qui ex uno principio materiali ponunt omnia esse producta, necesse est dicere quod generatio et corruptio idem sit alterationi"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.1.3.2.2.1.1",
+  "c": "Whether many principles allow generation distinct from alteration",
+  "key_la": "his qui ponunt multa principia, necesse est dicere quod generatio sit aliud praeter alterationem, ut dictum est: sed tamen hoc est impossibile subsistere"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2",
+  "c": "What generation and the other motions are",
+  "key_la": "hic incipit determinare de generatione et alteratione, et de aliis motibus",
+  "unsure": "The part also takes in Democritus's opinion, so the heading may be a little too narrow."
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.1",
+  "c": "Which motions must be treated, and why",
+  "key_la": "primo ponit suam intentionem; secundo suae intentionis rationem assignat"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2",
+  "c": "Generation, alteration, and augmentation",
+  "key_la": "primo determinat de generatione et alteratione, eo quod earum connexa est consideratio; secundo determinat de augmentatione"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.1",
+  "c": "Two questions about indivisible magnitudes",
+  "key_la": "praemittit duas quaestiones, quae necessariae sunt ad solvendum praedictam difficultatem"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.2",
+  "c": "Answers to the two questions",
+  "key_la": "Et primo prosequitur secundam, quam brevius pertransit; secundo prosequitur primam"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.2.2.2.1",
+  "c": "Why the question is taken up again",
+  "key_la": "ut melius solvatur, oportet a principio repetere quaestionem"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.1.2.2.2.2.2.2",
+  "c": "Whether a body is divisible at every point",
+  "key_la": "omne corpus sensibile sit divisibile secundum quodcumque signum"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2",
+  "c": "The truth about generation and alteration",
+  "key_la": "hic incipit inquirere de eis secundum opinionem propriam"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.1",
+  "c": "Whether all generation is in a certain respect",
+  "key_la": "nihil generatur vel corrumpitur, sed semper generatur aliquid ex aliquo et in aliquid"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.1.1",
+  "c": "Doubt from generation out of non-being _simpliciter_",
+  "key_la": "si sit aliqua generatio simpliciter, sequitur quod aliquid generabitur ex simpliciter non ente"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.1.1.2",
+  "c": "Argument that nothing comes from non-being _simpliciter_",
+  "key_la": "Sic ergo videtur et antecedens esse impossibile, scilicet quod aliquid generetur simpliciter ex non ente"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.1.1",
+  "c": "Doubt how generation _simpliciter_ comes about",
+  "key_la": "rursus oportet tentare quomodo simpliciter generatio sit"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.1.3",
+  "c": "Whether what becomes substance is actually anything",
+  "key_la": "Restat ergo quaerendum utrum sit in actu aliquod aliorum praedicamentorum"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2",
+  "c": "The cause of perpetual generation",
+  "key_la": "inquirendum est quae est causa quod generatio sit semper"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1",
+  "c": "Which cause of perpetual generation is sought",
+  "key_la": "causam dico positam in materiae specie, id est materialem causam"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1.1",
+  "c": "Why there is always generation",
+  "key_la": "quae est causa quod generatio sit semper, et illa scilicet quae est simpliciter, et illa quae est secundum partem"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.1.2",
+  "c": "The question limited to the material cause",
+  "key_la": "Et talis nunc assignanda est, scilicet materialis"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.2.2",
+  "c": "Whether corruption would use up all things",
+  "key_la": "Manifestum est autem quod omne finitum consumitur, si semper ab eo fiat ablatio"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.1.1.3.1",
+  "c": "Opinion of those who judge generation by sense",
+  "key_la": "multis videtur quod simpliciter generatio et secundum quid magis differunt per hoc quod est magis vel minus sensibile"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1",
+  "c": "Generation in substance and in the other categories",
+  "key_la": "ex hoc quod aliquid accipit formam substantialem, dicitur generari simpliciter: ex hoc autem quod accipit formam accidentalem, dicitur generari secundum quid"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.1",
+  "c": "Why only some things are generated _simpliciter_",
+  "key_la": "in his quae non ex invicem transmutantur, quare unum dicitur generari simpliciter et alterum secundum quid"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.2",
+  "c": "Solution from the difference of the categories",
+  "key_la": "sunt distincta secundum praedicamenta; ita quod unum eorum significat hoc aliquid, id est substantiam"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.3",
+  "c": "Summary on generation _simpliciter_ and perpetual generation",
+  "key_la": "causa continuitatis generationis, per modum materiae, est subiectum, quod transmutatur in contraria"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.1",
+  "c": "Why the difference must be examined",
+  "key_la": "hoc ideo, quia superius dictum fuit quod generatio et alteratio sunt diversae transmutationes adinvicem"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.2",
+  "c": "How generation and alteration differ",
+  "key_la": "subiungit quod alteratio est, quando manet idem subiectum sensibile"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.1.2.2.2.1.1",
+  "c": "Whether the sensible subject remains",
+  "key_la": "alteratio est, quando manet idem subiectum sensibile"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.1",
+  "c": "The two questions about augmentation",
+  "key_la": "De qua duo considerare oportet: primo, in quo differat a generatione et alteratione; secundo, per quem modum augmentatur"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.1",
+  "c": "Difference in what each change concerns",
+  "key_la": "sit solum in circa quid, id est in genere circa quod est quaelibet istarum transmutationum"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.1",
+  "c": "Which changes require change of place",
+  "key_la": "necesse est id quod augmentatur aut deminuitur, secundum locum transmutari"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.2",
+  "c": "How a growing thing changes place",
+  "key_la": "manifestat quod dixerat, scilicet quod id quod augmentatur vel deminuitur, mutatur secundum locum"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.2.1",
+  "c": "Contrast with motion in a straight line",
+  "key_la": "alio modo transmutat locum id quod augmentatur vel deminuitur, quam id quod fertur, id est movetur motu recto"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.1.2.2.2",
+  "c": "Contrast with the motion of a sphere",
+  "key_la": "partes eius quod augmentatur, mutant quidem locum, sed non eodem modo sicut partes sphaerae"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.1.2.1.2.3.2",
+  "c": "Proof that matter always has form and passion",
+  "key_la": "primo quod materia non possit esse sine forma; secundo quod non possit esse sine passione"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.1",
+  "c": "What kind of thing makes another grow",
+  "key_la": "quale sit id quod aliquid augetur vel deminuitur"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.1",
+  "c": "The principal doubt: how every part grows",
+  "key_la": "consequens est quod cuilibet parti eius quod augetur, oporteat aliquid addi"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.2",
+  "c": "What it is that grows",
+  "key_la": "remanet quaestio, quid illud est quod augetur"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.2.1",
+  "c": "Whether the food also grows",
+  "key_la": "utrum ergo crus augetur et fit maius, cibus autem qui apponitur vel additur, non augetur, sed auget"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.2.2",
+  "c": "Solution from the substance that remains",
+  "key_la": "oportet id quod augetur, manere secundum substantiam"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1",
+  "c": "How every part can grow",
+  "key_la": "tertium est quod quodlibet signum sensatum, id est quaelibet pars sensibilis, eius quod augetur, fiat maior in augmento"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1.2",
+  "c": "Solution from species and matter",
+  "key_la": "caro vel os potest dici vel ut materia carnis, vel ut species carnis"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1.2.2.1",
+  "c": "Proof from what remains in growth",
+  "key_la": "dictum enim est quod id quod augetur oportet permanere, non autem permanet quaelibet pars secundum materiam considerata, sed solum secundum speciem"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.1.2.2.2",
+  "c": "Examples of species remaining while matter changes",
+  "key_la": "species carnis permaneat eadem, tanquam mensura quaedam; non tamen semper permaneat eadem materia in qua talis species suscipitur"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.2",
+  "c": "How augmentation and diminution come about",
+  "key_la": "Et primo determinat qualiter fiat augmentum; secundo determinat qualiter fiat deminutio"
+ },
+ {
+  "work": "GC",
+  "id": "2.1.1.2.2.2.2.2.2.2.3.2.1.2.2.1.3.1",
+  "c": "Food in potency to quantity and to flesh",
+  "key_la": "cibus nutriens est inquantum convertitur in carnem, inquantum autem suscipit maiorem quantitatem, est augens"
+ }
+]
