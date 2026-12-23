@@ -52,6 +52,13 @@ Test this every time you land on an R1, R2 or R6 place. It has two fine points:
 
 Look for earlier words only until the first sentence end (`.` `;` `:` `?` `!` or a dash) or the first word that renders a later line.
 
+**Counting *mostly*.** From the place, go word by word to that first sentence end or later line's word, and find the last word in the stretch that renders an earlier
+line. Count the words from the place up to and including it. *Earlier*: a word that renders an earlier line's Greek. *Own*: a word that renders this
+line's (also when it renders both, or repeats an earlier word because this line's Greek asks for it). An article, "of", "to", "in" or a helping verb goes with the
+word it belongs to. A word the translator supplies, with no Greek behind it, counts for neither. **More earlier than own: the number goes just after that last
+earlier word**, if three of the line's own words follow. **A tie, or fewer: it stays.** Wherever you use R7, or turn it down where earlier words follow the
+place, put the count in `why`: "own 2 (the limit), earlier 3 (of our knowledge): moves".
+
 Order: R5 if it applies; else R3 (a column's first line) or R4, with the fraction; else R1/R2, then R6, then R7.
 
 ## R7 by example

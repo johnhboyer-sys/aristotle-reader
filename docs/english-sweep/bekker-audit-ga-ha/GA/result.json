@@ -3511,7 +3511,7 @@
 "n": "723a1",
 "chapter": "1.18",
 "i": 994,
-"rule": "R1",
+"rule": "R3 overruled",
 "how": "third",
 "why": "αἵματος ἢ σάρκα ἀπὸ σαρκός = blood or flesh from flesh; R3's word is in the line before's εἶναι συνώνυμον",
 "better": null,
@@ -3933,11 +3933,15 @@
 {
 "n": "724a1",
 "chapter": "1.18",
-"i": 2003,
-"rule": "R1",
+"i": 2007,
+"rule": "R3",
 "how": "third",
-"why": "τὸ χαίρειν = the pleasure opens the line; R3's word leaves it behind",
-"better": null,
+"why": "R3; τὸ χαίρειν = the pleasure opens the line; R3's word leaves it behind",
+"better": {
+"i": 2003,
+"w": "the pleasure is diminished in",
+"why": "τὸ χαίρειν = the pleasure opens the line; R3's word leaves it behind"
+},
 "r3": {
 "i": 2007,
 "w": "in the persons concerned Moreover"
@@ -3959,8 +3963,8 @@
 "live": 1969,
 "live_chapter": "1.18",
 "greek": "τὸ χαίρειν τοῖς πλησιάζουσιν. ἔτι πρὸς τῷ τέλει ἡ χαρά,",
-"words": "the pleasure is diminished in the",
-"at": "the pleasure is diminished in the persons concerned)."
+"words": "in the persons concerned Moreover the",
+"at": "in the persons concerned). Moreover, the pleasure is"
 },
 {
 "n": "724a5",
@@ -4350,11 +4354,15 @@
 {
 "n": "725a1",
 "chapter": "1.18",
-"i": 3006,
-"rule": "R6",
+"i": 3009,
+"rule": "R3",
 "how": "third",
-"why": "συντήγματος ἔχει δύναμιν = they imply that it is a kind of waste-product; R3's word is inside that clause",
-"better": null,
+"why": "R3; συντήγματος ἔχει δύναμιν = they imply that it is a kind of waste-product; R3's word is inside that clause",
+"better": {
+"i": 3006,
+"w": "they imply that it is",
+"why": "συντήγματος ἔχει δύναμιν = they imply that it is a kind of waste-product; R3's word is inside that clause"
+},
 "r3": {
 "i": 3009,
 "w": "it is a kind of"
@@ -4376,8 +4384,8 @@
 "live": 2971,
 "live_chapter": "1.18",
 "greek": "συντήγματος ἔχει δύναμιν. τὰ δὲ συντήγματα τῶν",
-"words": "they imply that it is a",
-"at": "they imply that it is a kind of"
+"words": "it is a kind of waste-product",
+"at": "it is a kind of waste-product. But these"
 },
 {
 "n": "725a5",
@@ -9190,7 +9198,7 @@
 "n": "736b1",
 "chapter": "2.3",
 "i": 200,
-"rule": "R7",
+"rule": "R3 overruled",
 "how": "third",
 "why": "φανερόν = plain, then 'from the discussions ... first' is earlier lines'; προϊόντα δέ = As they develop, while R3's word splits 'acquire the sensitive soul'",
 "better": null,
@@ -15004,11 +15012,15 @@
 {
 "n": "750b1",
 "chapter": "3.1",
-"i": 1099,
-"rule": "R5",
+"i": 1094,
+"rule": "R3",
 "how": "third",
-"why": "σπέρματος = generative secretion, one closing word with 8 words of 750a35 after it; next clause Τίσι = in which. R3's word is the end of 750a35's phrase",
-"better": null,
+"why": "R3; σπέρματος = generative secretion, one closing word with 8 words of 750a35 after it; next clause Τίσι = in which. R3's word is the end of 750a35's phrase",
+"better": {
+"i": 1099,
+"w": "in which birds wind-eggs are",
+"why": "σπέρματος = generative secretion, one closing word with 8 words of 750a35 after it; next clause Τίσι = in which. R3's word is the end of 750a35's phrase"
+},
 "r3": {
 "i": 1094,
 "w": "years We have now stated"
@@ -15028,8 +15040,8 @@
 "live": 1120,
 "live_chapter": "3.1",
 "greek": "σπέρματος. Τίσι μὲν οὖν γίγνεται τὰ ὑπηνέμια τῶν ὀρνίθων,",
-"words": "in which birds wind-eggs are found",
-"at": "in which birds wind-eggs are found, and also"
+"words": "years We have now stated in",
+"at": "years. We have now stated in which birds"
 },
 {
 "n": "750b5",
@@ -20059,11 +20071,15 @@
 {
 "n": "762b1",
 "chapter": "3.11",
-"i": 1168,
-"rule": "R1",
+"i": 1164,
+"rule": "R3",
 "how": "third",
-"why": "ἐν τοῖς τοιούτοις begins the line's unbroken English; R3's word is in ζητεῖν τί of the line before",
-"better": null,
+"why": "R3; ἐν τοῖς τοιούτοις begins the line's unbroken English; R3's word is in ζητεῖν τί of the line before",
+"better": {
+"i": 1168,
+"w": "in such animals the formation",
+"why": "ἐν τοῖς τοιούτοις begins the line's unbroken English; R3's word is in ζητεῖν τί of the line before"
+},
 "r3": {
 "i": 1164,
 "w": "investigation what it is in"
@@ -20085,8 +20101,8 @@
 "live": 1180,
 "live_chapter": "3.11",
 "greek": "τὸ κατὰ τὴν ὑλικὴν ἀρχὴν συνιστάμενόν ἐστιν ἐν τοῖς τοιούτοις.",
-"words": "in such animals the formation of",
-"at": "in such animals the formation of which corresponds"
+"words": "investigation what it is in such",
+"at": "investigation, what it is in such animals the"
 },
 {
 "n": "762b5",
@@ -27715,11 +27731,15 @@
 {
 "n": "781a1",
 "chapter": "5.1",
-"i": 2599,
-"rule": "R1",
+"i": 2596,
+"rule": "R3",
 "how": "third",
-"why": "τὰ ὄμματα = their eyes; 'those which have' is τὰ δ' ἔχοντα of the line before",
-"better": null,
+"why": "R3; τὰ ὄμματα = their eyes; 'those which have' is τὰ δ' ἔχοντα of the line before",
+"better": {
+"i": 2599,
+"w": "their eyes lying deep in",
+"why": "τὰ ὄμματα = their eyes; 'those which have' is τὰ δ' ἔχοντα of the line before"
+},
 "r3": {
 "i": 2596,
 "w": "those which have their eyes"
@@ -27741,8 +27761,8 @@
 "live": 2626,
 "live_chapter": "5.1",
 "greek": "τὰ ὄμματα ἐν κοίλῳ κείμενα ὁρατικὰ τῶν πόρρωθεν διὰ",
-"words": "their eyes lying deep in the",
-"at": "their eyes lying deep in the head can"
+"words": "those which have their eyes lying",
+"at": "those which have their eyes lying deep in"
 },
 {
 "n": "781a5",
@@ -28959,11 +28979,15 @@
 {
 "n": "784a1",
 "chapter": "5.3",
-"i": 1735,
-"rule": "R1",
+"i": 1739,
+"rule": "R3",
 "how": "third",
-"why": "πρόσθιον = front opens the line; 'head' is κεφαλῆς of the line before",
-"better": null,
+"why": "R3; πρόσθιον = front opens the line; 'head' is κεφαλῆς of the line before",
+"better": {
+"i": 1735,
+"w": "front part of the head",
+"why": "πρόσθιον = front opens the line; 'head' is κεφαλῆς of the line before"
+},
 "r3": {
 "i": 1739,
 "w": "head alone goes bald in"
@@ -28985,8 +29009,8 @@
 "live": 1726,
 "live_chapter": "5.3",
 "greek": "πρόσθιον μόνον γίγνονται φαλακροὶ καὶ τῶν ζῴων οἱ ἄνθρωποι",
-"words": "front part of the head alone",
-"at": "front part of the head alone goes bald"
+"words": "head alone goes bald in man",
+"at": "head alone goes bald in man and that"
 },
 {
 "n": "784a5",

@@ -47,6 +47,15 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 493b6 | "to both sexes)" |  | a closing bracket with no opening one |
 | HA 493b32 | "is termed the palm'" |  | an opening quotation mark is missing |
 | HA 496b22-23 | "in the great majority of animals is not provided with a 'gall-bladder'; but the latter is present in some" | ἐν τοῖς πλείστοις ἔχει χολήν, ἐπ' ἐνίοις δ' οὐκ ἔπεστιν | the reverse of the Greek; perhaps the translator's own reading |
+| HA throughout | "wrapped-the hard part-is" (500a9), "that-an exceptional instance, by the way-he" (501a1), "form-for" (502a24) |  | a hyphen stands where a dash belongs, and two words run together; many places |
+| HA 498b9-10 | "never overpasses the right foot with the left" | οὐ προβαίνει τῷ ἀριστερῷ τὸ δεξιόν | left and right look reversed |
+| HA 499a26-27 | "there are small hooves on the tip of the first joint of the toes" | ἔσχισται μικρόν, ὅσον ἄχρι τῆς πρώτης καμπῆς ... τέτταρα | "four" is missing; perhaps another reading |
+| HA 502b1 | "it bends these legs like man" | κάμπτει καὶ τούτους καὶ τὰ σκέλη | probably "these and its legs" |
+| HA 505a8 | "Morever" |  | "Moreover" |
+| HA 505a33 | "viviparous quadrupeds...." | no gap in the Greek | stray dots |
+| HA 505a33-b1 | "with regard to the organs connected with the other senses, hearing and smell, they are devoid alike" | οὔτ' ἀκοῆς οὔτ' ὀσφρήσεως | says a second time what stands just before |
+| HA 506a18 | "much the same as with the viviparous" | τὸν αὐτὸν τρόπον ἔχει | the comparison is with the birds just named |
+| HA 506b15 | "others have the organ" |  | a sentence opens with a small letter |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).

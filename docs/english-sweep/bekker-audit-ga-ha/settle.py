@@ -12,6 +12,11 @@ F, third = {}, {}
 for b in range(lo, hi + 1): F.update({x['n']: x for x in json.load(open(f'{K}/first-{b}.json'))})
 for f in sorted(glob.glob(f'{R}/answers/t[0-9]*-c.json')): third.update({x['n']: x for x in json.load(open(f)) if x['n'] in F})
 assert set(third) == {n for n, x in F.items() if x['third']}, f"third reader: {set(third) ^ {n for n, x in F.items() if x['third']}}"
+# the numbers where R7 is close were read again by two fresh readers with the count spelled out, and a third where those differ; these answers replace the first ones
+G = {}
+for f in sorted(glob.glob(f'{R}/answers/r{WK}-[0-9]*-[abc].json')): G.setdefault(f[-6], {}).update({x['n']: x for x in json.load(open(f)) if x['n'] in F})
+again = set(G.get('a', {})) | set(G.get('b', {})); open_ = [n for n in again if n not in G.get('c', {}) and (n not in G.get('a', {}) or n not in G.get('b', {}) or abs(G['a'][n]['i'] - G['b'][n]['i']) > 2 or not (G['a'][n]['settled'] and G['b'][n]['settled']))]
+if open_: print('REREAD, STILL APART:', open_); json.dump(open_, open(f'{K}/apart.json', 'w'))
 LATER = json.load(open(f'{HERE}/later.json')) if os.path.exists(f'{HERE}/later.json') else {}      # changed after the end check: {number: {i, rule, how, why, settled, better}}
 WRE = re.compile(r"[A-Za-z’'-]+"); low = lambda w: w.lower().replace('’', "'"); COL = re.compile(r'[ab]1$')
 prose = {f'{b}.{c}': re.sub(r'\[\^[^\]]+\]|\[\[[^\]]+\]\]', '', t) for (b, c), t in stage1_archive._load_prose(cfg).items()}; pos = {}
@@ -27,7 +32,14 @@ for t in T:
     else:
         x = F[n]; y = third.get(n); rd = [x['a']['i'], x['b']['i']]
         if n in LATER: y = LATER[n]; i, rule, how = y['i'], y['rule'], y['how'] if y.get('settled', True) else 'unsettled'
-        elif y: i, rule, how = y['i'], y['rule'], 'third' if y['settled'] else 'unsettled'
+        elif n in again and n not in open_:
+            a, b = G['a'][n], G['b'][n]; rd += [a['i'], b['i']]; y = G.get('c', {}).get(n)
+            if y: i, rule, how = y['i'], y['rule'], 'reread, third' if y['settled'] else 'unsettled'
+            else: y = b if b['i'] == t['rules'] else a; i, rule, how = y['i'], y['rule'], 'reread'
+            y = dict(y, better=y.get('better') or a.get('better') or b.get('better'))
+        elif y and COL.search(n) and y.get('r3') and not (x['a'].get('objection') and x['b'].get('objection')):      # one blind reader alone doubts R3 and the third is with it: the rule's word stands, and it is a card
+            i, rule, how = y['r3']['i'], 'R3', 'third'; y = dict(y, better=dict(i=y['i'], w=y['w'], why=y['why']), why='R3; ' + y['why'])
+        elif y: i, rule, how = y['i'], y['rule'] if not (COL.search(n) and y.get('r3')) else 'R3 overruled', 'third' if y['settled'] else 'unsettled'
         elif x['stand'] is not None: s = next(x[r] for r in 'ab' if x[r]['objection']['i'] == x['stand']); i, rule, how, y = x['stand'], 'R3 overruled', 'two, against R3', dict(why=s['objection'].get('why'), r3=dict(i=s['i'], w=s['w']))
         else: y = x['b'] if x['b']['i'] == t['rules'] else x['a']; i, rule, how = y['i'], y['rule'], 'two'
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=y['why'], better=y.get('better'), r3=y.get('r3'), untranslated=n in UN,
