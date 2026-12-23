@@ -1,0 +1,534 @@
+[
+ {
+  "k": "1.18.1",
+  "kind": "exposition",
+  "la": "quod quidem potest dupliciter intelligi",
+  "note": "Two readings of \"indeterminate\"."
+ },
+ {
+  "k": "1.18.4",
+  "kind": "exposition",
+  "la": "Nam sicut dicit Commentator super loco isto",
+  "note": "Averroes on place in mathematical bodies."
+ },
+ {
+  "k": "1.18.7",
+  "kind": "corollary",
+  "la": "Ex his ergo quae dicta sunt concludit corollarium quoddam",
+  "note": "Unmoved movers touch what they move in one way and not in another."
+ },
+ {
+  "k": "1.18.7",
+  "kind": "exposition",
+  "la": "Ad evidentiam illorum quae hic dicuntur considerandum est, quod agens sive faciens potest sumi dupliciter",
+  "note": "His distinction of \"agent\" taken commonly and taken naturally."
+ },
+ {
+  "k": "1.18.8",
+  "kind": "corollary",
+  "la": "Et ex hoc concludit ulterius quoddam corollarium",
+  "note": "Every natural agent that touches is touched."
+ },
+ {
+  "k": "1.18.9",
+  "kind": "closing",
+  "la": "Ulterius epilogat, dicens quod de tactu in naturalibus dictum est hoc modo",
+  "note": "Epilogue on contact."
+ },
+ {
+  "k": "1.19.6",
+  "kind": "corollary",
+  "la": "Hanc autem rationem convertit de conclusione faciens alteram praemissarum",
+  "note": "The argument turned about: agent and patient as contraries; with what follows for generation. Not announced."
+ },
+ {
+  "k": "1.20.2",
+  "kind": "corollary",
+  "la": "Subiungit ad horum declarationem, quae dicatur materia una aliquorum",
+  "note": "An addition on what \"one matter\" means, not announced or counted."
+ },
+ {
+  "k": "1.20.4",
+  "kind": "closing",
+  "la": "Ultimo epilogat, et est planum in littera",
+  "note": "Epilogue."
+ },
+ {
+  "k": "1.21.7",
+  "kind": "exposition",
+  "la": "Nulla enim, ut dicit Commentator, est differentia inter utramque opinionem",
+  "note": "Averroes on Leucippus and Empedocles."
+ },
+ {
+  "k": "1.21.10",
+  "kind": "closing",
+  "la": "Quod autem contingit dicere de indivisibilibus corporibus, relinquatur nunc",
+  "note": "Indivisible bodies put off."
+ },
+ {
+  "k": "1.22.1",
+  "kind": "mismatch",
+  "la": "secundo quod non moventur a vacuo",
+  "note": "At 1.22.7 the part is announced as \"non moventur in vacuo\"; the heading follows 1.22.7."
+ },
+ {
+  "k": "1.22.2",
+  "kind": "mismatch",
+  "la": "Et hoc triplici ratione; quarum prima talis est",
+  "note": "Three arguments promised; only two are given (1.22.2, 1.22.3). What follows at 1.22.4 is given as a refutation of Plato."
+ },
+ {
+  "k": "1.22.3",
+  "kind": "exposition",
+  "la": "Sic ergo secundum quod deducit Commentator, quomodocumque componant ea contingit eis impossibile",
+  "note": "Averroes’s deduction, with the division of figure alone or figure with quality."
+ },
+ {
+  "k": "1.22.4",
+  "kind": "pointer",
+  "la": "reprobat opinionem Platonis",
+  "note": "\"Deinde cum dicit: hoc enim et solida\". Not announced; it stands where the third argument promised at 1.22.2 should.",
+  "en": "Refutation of Plato’s opinion that indivisible surfaces are principles",
+  "under": "A:1.2.2.2.1.2.1.1.a1.1"
+ },
+ {
+  "k": "1.22.7",
+  "kind": "doubt",
+  "la": "Est autem hoc intelligendum de potentia propinqua ad formas contrarias",
+  "note": "His own caution on the potency of matter."
+ },
+ {
+  "k": "1.22.10",
+  "kind": "corollary",
+  "la": "Universaliter autem superfluum est dicere poros esse propter actionem",
+  "note": "A further general argument against pores, not announced or counted."
+ },
+ {
+  "k": "1.22.10",
+  "kind": "closing",
+  "la": "Ulterius autem epilogat, quod ita ponere poros ut quidam existimant, aut est mendacium, aut inutile",
+  "note": "Epilogue on pores, before the part on division."
+ },
+ {
+  "k": "1.23.2",
+  "kind": "mismatch",
+  "la": "Primo ergo praemittit quoddam principium manifestum",
+  "note": "A \"primo\" with no second; the principle (some beings in potency, some in act) is part of the first condition."
+ },
+ {
+  "k": "1.23.2",
+  "kind": "doubt",
+  "la": "Si autem aliquis dicat quod magis passiva sunt magis porosa",
+  "note": "An objection on the veins of metals, answered with \"dico quod\"."
+ },
+ {
+  "k": "1.23.5",
+  "kind": "mismatch",
+  "la": "ostendit quod praedicta opinio non est sufficiens ad actionem et passionem",
+  "note": "A third member after the two announced at 1.23.2. Kept as a part, unsure, because he divides it in two."
+ },
+ {
+  "k": "1.23.6",
+  "kind": "closing",
+  "la": "Ultimo epilogat, et patet in littera",
+  "note": "Epilogue."
+ },
+ {
+  "k": "1.24.1",
+  "kind": "exposition",
+  "la": "Quid autem intendat per hoc quod dixit, secundum eundem modum methodi, declarat",
+  "note": "The list of questions about mixture (what, what is mixable, how, whether) explains \"secundum eundem modum methodi\"; only the last two become members, at 1.24.2."
+ },
+ {
+  "k": "1.24.2",
+  "kind": "mismatch",
+  "la": "Alias autem quaestiones non prosequitur, quia ex cognitione istarum reliquae innotescunt",
+  "note": "Four questions listed at 1.24.1, two pursued; he says why."
+ },
+ {
+  "k": "1.24.2",
+  "kind": "mismatch",
+  "la": "primo ponit rationes ostendentes mixtionem non esse",
+  "note": "\"Rationes\" in the plan, but one argument with three branches is given."
+ },
+ {
+  "k": "1.24.5",
+  "kind": "mismatch",
+  "la": "sicut primo patet in artibus",
+  "note": "No \"secundo\": \"Idem ostendit in alterationibus naturalibus\" follows. Not made parts."
+ },
+ {
+  "k": "1.24.5",
+  "kind": "corollary",
+  "la": "Et propter hoc non bene dixerunt, aliquando omnia fuisse simul",
+  "note": "Against those who held that all things were once together."
+ },
+ {
+  "k": "1.24.7",
+  "kind": "doubt",
+  "la": "Ad evidentiam autem huius quaestionis duo sunt consideranda, super quae ista quaestio est fundata",
+  "note": "His own long digression, all of 1.24.7; its \"primum ... secundum\" make no parts."
+ },
+ {
+  "k": "1.24.7",
+  "kind": "exposition",
+  "la": "Quidam utriusque rationes vitare volentes in maius inconveniens inciderunt",
+  "note": "Within the digression: other men’s opinions on how the forms of elements remain in the mixed body, and his own answer."
+ },
+ {
+  "k": "1.25.7",
+  "kind": "pointer",
+  "la": "Et quae sint ista declarat",
+  "note": "\"ibi: activorum autem et passivorum\". A lemma with no announced member.",
+  "en": "Things mixable by nature, hindered by accident: a drop of wine in much water",
+  "under": "A:1.2.3.2.2.2.2.1"
+ },
+ {
+  "k": "1.25.8",
+  "kind": "doubt",
+  "la": "Contra hoc autem quod hic dicitur, obiicitur a quibusdam",
+  "note": "Objections of others, of Avicenna and Algazel, on the balance of powers, and his answer."
+ },
+ {
+  "k": "1.25.8",
+  "kind": "mismatch",
+  "la": "et hoc est primum quod requiritur in miscibilibus",
+  "note": "No numbered second; \"Requiritur etiam ad facilem mixtionem\" (1.25.10) seems to answer it. Not listed."
+ },
+ {
+  "k": "1.25.12",
+  "kind": "closing",
+  "la": "recapitulat quae dicta sunt de mixtione, per quod etiam quarta quaestio declaratur",
+  "note": "\"Deinde cum dicit: manifestum igitur\". Summary of the whole treatment of mixture, not announced."
+ },
+ {
+  "k": "2.1.3",
+  "kind": "doubt",
+  "la": "Advertendum autem est circa primum, quod non reprobat opinionem ponentium plura elementa",
+  "note": "His remark on which opinion is refuted."
+ },
+ {
+  "k": "2.1.4",
+  "kind": "exposition",
+  "la": "Potest ergo breviter sic ratio formari",
+  "note": "His syllogism of the argument against Plato."
+ },
+ {
+  "k": "2.1.4",
+  "kind": "corollary",
+  "la": "Adhuc etiam peccat Plato, quia cum elementa sint corpora solida",
+  "note": "A further objection to Plato, not counted."
+ },
+ {
+  "k": "2.1.5",
+  "kind": "corollary",
+  "la": "Unde non est verum quod Empedocles dixit et quidam alii, scilicet quod elementa non transmutantur",
+  "note": "Against Empedocles; not announced."
+ },
+ {
+  "k": "2.2.1",
+  "kind": "doubt",
+  "la": "Si autem dicatur quod velit inquirere principia formalia substantialia",
+  "note": "His remark on substantial forms known through qualities."
+ },
+ {
+  "k": "2.2.3",
+  "kind": "pointer",
+  "la": "removet quoddam dubium",
+  "note": "\"Deinde cum dicit: quamvis prior\". Not announced at 2.2.2.",
+  "en": "Solution to a doubt: sight prior to touch, its object no form of the elements",
+  "under": "A:2.2.1.1.2.2.1"
+ },
+ {
+  "k": "2.2.9",
+  "kind": "doubt",
+  "la": "Sed videtur quod haec ratio philosophi non valeat, cum sit ex duabus affirmativis in secunda figura",
+  "note": "His doubt on the form of the argument."
+ },
+ {
+  "k": "2.2.12",
+  "kind": "doubt",
+  "la": "De aspero autem et leni non facit philosophus mentionem",
+  "note": "His remark on rough and smooth."
+ },
+ {
+  "k": "2.2.12",
+  "kind": "closing",
+  "la": "Concludit igitur ex praedictis, manifestum esse quod omnes aliae differentiae tangibilium qualitatum ad illas quatuor reducuntur",
+  "note": "Conclusion of the reduction."
+ },
+ {
+  "k": "2.2.13",
+  "kind": "doubt",
+  "la": "Sed videtur hoc non esse verum: quia in I Meteororum dicitur, quod stellae",
+  "note": "His doubt on heat and cold from the stars."
+ },
+ {
+  "k": "2.3.1",
+  "kind": "exposition",
+  "la": "Ad evidentiam primae partis sciendum est, quod elementum communiter sumptum potest dici",
+  "note": "His distinction of senses of \"element\", the first qualities among them."
+ },
+ {
+  "k": "2.3.2",
+  "kind": "exposition",
+  "la": "Duo autem dixit philosophus: primum est quod elementa non sunt plura quam quatuor",
+  "note": "He sorts two sayings on which the ancients agree; the count is his way of explaining the confirmation, not a division of the text."
+ },
+ {
+  "k": "2.3.3",
+  "kind": "pointer",
+  "la": "ponit specialiter opinionem Empedoclis et eam declarat",
+  "note": "\"Deinde cum dicit: quidam autem et mox\". Not announced.",
+  "en": "Empedocles’s opinion on the four elements in particular",
+  "under": "A:2.2.1.2.1.2"
+ },
+ {
+  "k": "2.3.3",
+  "kind": "exposition",
+  "la": "Secundum autem quosdam aliter inducitur haec littera, ut legatur secundum opinionem Aristotelis",
+  "note": "Another reading of the passage on pure and mixed elements."
+ },
+ {
+  "k": "2.3.4",
+  "kind": "pointer",
+  "la": "removet quandam dubitationem",
+  "note": "\"Deinde cum dicit: entibus autem\". Not announced; it bears on the number of the elements, not on the opinions of others.",
+  "en": "Solution to a doubt: four elements, but only two first places",
+  "under": "A:2.2.1.2.1"
+ },
+ {
+  "k": "2.3.5",
+  "kind": "doubt",
+  "la": "Non est autem intelligendum, ut quidam dicunt, quod terra licet sit magis sicca quam frigida",
+  "note": "His remark against others: earth not drier than fire."
+ },
+ {
+  "k": "2.4.3",
+  "kind": "corollary",
+  "la": "Et ideo concludit manifestum esse quod, cum quodlibet generetur ex quolibet",
+  "note": "The generation of simple bodies is circular."
+ },
+ {
+  "k": "2.4.3",
+  "kind": "doubt",
+  "la": "Dubitatur autem de hoc quod hic dicit philosophus",
+  "note": "His doubt on the shared quality that remains, and a second (\"Sed adhuc videtur dubium remanere\")."
+ },
+ {
+  "k": "2.4.5",
+  "kind": "doubt",
+  "la": "In hac tamen generatione notandum est, quod semper necesse est vincere alteram activarum qualitatum",
+  "note": "His remark on which qualities must be overcome."
+ },
+ {
+  "k": "2.4.6",
+  "kind": "pointer",
+  "la": "ostendit ex quibus duobus elementis non potest generari tertium",
+  "note": "\"Deinde cum dicit: in his autem quae per consequentiam\". Not announced at 2.4.3.",
+  "en": "Elements from which no third is generated: neighbors that share a quality",
+  "under": "A:2.2.2.1.1.1.1.2.2.2"
+ },
+ {
+  "k": "2.4.6",
+  "kind": "corollary",
+  "la": "Ex dictis igitur manifestum est quod elementa, quae ex uno in unum ex veloci generatione transeunt",
+  "note": "One quality corrupted where one comes from one, two where one comes from two."
+ },
+ {
+  "k": "2.4.6",
+  "kind": "closing",
+  "la": "Ultimo epilogat, et patet in littera",
+  "note": "Epilogue."
+ },
+ {
+  "k": "2.4.6",
+  "kind": "doubt",
+  "la": "Dubitatur de hoc quod hic dicit philosophus, quod corrupta frigiditate terrae et humiditate aeris fiet ignis",
+  "note": "His doubt whether pure fire is generated."
+ },
+ {
+  "k": "2.5.2",
+  "kind": "pointer",
+  "la": "removet quandam responsionem quae posset dari ad praedicta",
+  "note": "\"Deinde cum dicit: sed tamen neque ignis\". Not announced at 2.5.1.",
+  "en": "Refutation of the reply that fire is only hot air",
+  "under": "A:2.2.2.1.1.1.2.1"
+ },
+ {
+  "k": "2.5.3",
+  "kind": "exposition",
+  "la": "Commentator autem aliter deducit istam rationem",
+  "note": "Averroes’s form of the argument."
+ },
+ {
+  "k": "2.5.4",
+  "kind": "closing",
+  "la": "recapitulando concludit principale propositum",
+  "note": "\"Ultimo autem cum dicit: necesse igitur est\". Conclusion of the lecture, with the number of contrarieties; not announced."
+ },
+ {
+  "k": "2.6.4",
+  "kind": "doubt",
+  "la": "Advertendum est quod istae qualitates non sunt propriae elementorum",
+  "note": "His remark: the qualities are only for example."
+ },
+ {
+  "k": "2.6.4",
+  "kind": "exposition",
+  "la": "Ex omnibus istis verbis intendit hic philosophus talem rationem",
+  "note": "His syllogism of the argument."
+ },
+ {
+  "k": "2.7.2",
+  "kind": "exposition",
+  "la": "Potest etiam aliter formari et sic",
+  "note": "A second form of the argument from comparability."
+ },
+ {
+  "k": "2.7.2",
+  "kind": "mismatch",
+  "la": "secundo deducendo ad quandam aliam inconvenientiam quae sequitur ad ipsam",
+  "note": "One absurdity announced; at 2.7.5 \"ad alia inconvenientia; et sunt duo\"."
+ },
+ {
+  "k": "2.7.4",
+  "kind": "exposition",
+  "la": "Haec autem comparatio potest fieri dupliciter, scilicet secundum similitudinem, et secundum proportionem",
+  "note": "His distinction of two comparisons in power."
+ },
+ {
+  "k": "2.7.4",
+  "kind": "doubt",
+  "la": "Sed videtur quod istud quod dicit philosophus sit falsum",
+  "note": "Two doubts of his own on the comparison of elements with stars and sun, and his answers."
+ },
+ {
+  "k": "2.7.7",
+  "kind": "mismatch",
+  "la": "destruit opinionem Empedoclis de principiis moventibus per tres rationes",
+  "note": "A member beyond the two announced at 2.7.1; kept as a part, unsure, to hold its arguments."
+ },
+ {
+  "k": "2.7.10",
+  "kind": "mismatch",
+  "la": "reprobat opinionem Empedoclis in hoc quod dicebat animam componi ex elementis",
+  "note": "Another member beyond the two announced at 2.7.1; kept as a part, unsure, to hold its arguments."
+ },
+ {
+  "k": "2.7.11",
+  "kind": "closing",
+  "la": "Sed de his determinare est opus alterius contemplationis",
+  "note": "The soul put off to the De anima."
+ },
+ {
+  "k": "2.8.1",
+  "kind": "mismatch",
+  "la": "Et dividitur in quatuor partes",
+  "note": "It is not said what is divided. The second opinion is indicated at the same lemma (\"quicumque enim\") as the first of the four, so it has no part of its own."
+ },
+ {
+  "k": "2.8.8",
+  "kind": "mismatch",
+  "la": "primo probat quod in quolibet elemento est aer et ignis",
+  "note": "The text looks faulty: the plan (2.8.7) and the proof need \"in quolibet mixto\"; and this \"primo\" has no second."
+ },
+ {
+  "k": "2.8.10",
+  "kind": "closing",
+  "la": "Ultimo recapitulat, et est planum",
+  "note": "Epilogue."
+ },
+ {
+  "k": "2.9.2",
+  "kind": "doubt",
+  "la": "Ad evidentiam eorum quae hic dicuntur notandum est, quod omnium corporum quaedam sunt principia extrinseca",
+  "note": "His own account of extrinsic and intrinsic principles."
+ },
+ {
+  "k": "2.9.2",
+  "kind": "corollary",
+  "la": "Ad declarationem autem dictorum ponit quandam divisionem",
+  "note": "The division of necessary, impossible, and possible beings, and the final cause; not announced as a member."
+ },
+ {
+  "k": "2.9.5",
+  "kind": "exposition",
+  "la": "Potest autem sic ratio formari",
+  "note": "His syllogism of the first argument."
+ },
+ {
+  "k": "2.9.8",
+  "kind": "mismatch",
+  "la": "Et primo in naturalibus",
+  "note": "No \"secundo\" for artificial things: \"Similiter nec lignum\" follows. Not made parts."
+ },
+ {
+  "k": "2.9.10",
+  "kind": "pointer",
+  "la": "Sed adhuc manifestat hoc idem per aliud quod ipsi dicunt",
+  "note": "\"ibi: amplius autem\". A further proof of the second argument, not counted among the three.",
+  "en": "The formal cause as set aside by making qualities the tools of matter",
+  "under": "A:2.2.2.2.2.2.2.2.2.a2"
+ },
+ {
+  "k": "2.10.3",
+  "kind": "doubt",
+  "la": "Hoc autem est intelligendum, quia in uno et eodem generabili prius est generatio quam loci mutatio",
+  "note": "His caution."
+ },
+ {
+  "k": "2.10.4",
+  "kind": "doubt",
+  "la": "Considerandum est autem, quod motus unius medietatis circuli non est contrarius motui alterius medietatis per se",
+  "note": "His remark on contrariety in the oblique circle."
+ },
+ {
+  "k": "2.10.4",
+  "kind": "corollary",
+  "la": "Ex hoc autem concludit quod tempus generationis est aequale tempori corruptionis",
+  "note": "Drawn before the corollary that is announced (2.10.5)."
+ },
+ {
+  "k": "2.10.6",
+  "kind": "exposition",
+  "la": "Prima tamen expositio magis est secundum litteram",
+  "note": "Two expositions of \"confusio\": of the elements, or of the sun with other planets."
+ },
+ {
+  "k": "2.10.6",
+  "kind": "doubt",
+  "la": "Ad evidentiam autem eorum quae hic dicuntur, duo sunt consideranda",
+  "note": "His own long digression on the generator and on the period; its \"primum ... secundum\" make no parts."
+ },
+ {
+  "k": "2.10.8",
+  "kind": "closing",
+  "la": "Ultimo epilogat quae dicta sunt, et est planum in littera",
+  "note": "Epilogue."
+ },
+ {
+  "k": "2.11.5",
+  "kind": "exposition",
+  "la": "Est ergo summa solutionis in hoc",
+  "note": "His summary of the solution."
+ },
+ {
+  "k": "2.12.1",
+  "kind": "exposition",
+  "la": "Ad evidentiam primae partis sciendum est, quod sicut supra dictum est",
+  "note": "His distinction of absolute and suppositional necessity."
+ },
+ {
+  "k": "2.12.6",
+  "kind": "closing",
+  "la": "Hoc ergo, scilicet quod generatio sit perpetua, non in rectum sed circulariter, rationabiliter apparuit",
+  "note": "Conclusion of the gathered argument."
+ },
+ {
+  "k": "2.12.11",
+  "kind": "doubt",
+  "la": "Sed videtur in solutionibus istarum duarum quaestionum esse contradictio",
+  "note": "His doubt on the two solutions, and his answer."
+ }
+]

@@ -1,0 +1,328 @@
+[
+ {
+  "k": "4.1.1",
+  "kind": "exposition",
+  "la": "Circa primum intelligendum est, quod scientiae omnes aliquod subiectum considerant",
+  "note": "Peter's own distinction of univocal and analogous subjects, to explain the major premise."
+ },
+ {
+  "k": "4.1.1",
+  "kind": "mismatch",
+  "la": "Primo probat minorem, et eam ponit",
+  "note": "He supposes the minor and then says the minor is proved; what follows proves \"propositionem suam maiorem\". The text looks faulty (read \"maiorem\")."
+ },
+ {
+  "k": "4.1.12",
+  "kind": "mismatch",
+  "la": "Et primo quantum ad ea, quae consideranda sunt in quarto",
+  "note": "The \"primo\" has no named second; the paragraph is cut short, and its matter is set out only in 4.1.13. The second member is taken at 4.1.14."
+ },
+ {
+  "k": "4.1.13",
+  "kind": "pointer",
+  "la": "Deinde cum dicit deinde quae quantum ad quaedam quae consideranda sunt consequenter",
+  "note": "Resumes no announced member; its matter (kinds of polities, the most common polity, which suits whom) is still that of the fourth book.",
+  "en": "Order of considering the most common polity and which suits whom",
+  "under": "P2:1.1.3.1"
+ },
+ {
+  "k": "4.1.14",
+  "kind": "exposition",
+  "la": "Est autem intelligendum, quod prius considerat de corrumpentibus et salvantibus eas, puta in quinto istius",
+  "note": "Peter explains why corruption and preservation come before institution in execution."
+ },
+ {
+  "k": "4.1.14",
+  "kind": "beyond",
+  "la": "considerandum erit, quomodo instituendae sint a principio huiusmodi politiae, et ex quibus",
+  "note": "Taken up in Books VI and VII: 6.1.1, \"intendit nunc ostendere ex quibus et quomodo sunt instituendae\", the best polity \"in principio septimi\"."
+ },
+ {
+  "k": "4.1.14",
+  "kind": "beyond",
+  "la": "considerandum est quae sunt principia corruptiva et salvativa huiusmodi politiarum",
+  "note": "Taken up in Book V: 5.1.1, \"in isto quinto libro determinat de principiis salvantibus et corrumpentibus rempublicam\"."
+ },
+ {
+  "k": "4.2.1",
+  "kind": "mismatch",
+  "la": "secundo determinat de quibusdam partibus principalibus politiae, ibi, quae autem sit et cetera",
+  "note": "The lemma seems to be that of 4.10.1 (the best polity for most cities); the matter announced, the principal parts, begins at 4.12.1. The part is placed at 4.12.1."
+ },
+ {
+  "k": "4.2.1",
+  "kind": "mismatch",
+  "la": "In secunda prosequitur de illis, de quibus non est dictum prius",
+  "note": "The first part is divided into two (4.2-4.6 and 4.7-4.9), but lectures 10 and 11 belong to neither. They answer to the order given at 4.1.13, and are placed as a third and fourth member."
+ },
+ {
+  "k": "4.2.7",
+  "kind": "exposition",
+  "la": "Et est intelligendum ad evidentiam dicti, quod sicut partium animalis quaedam sunt quae non pertinent ad speciem",
+  "note": "Peter's comparison of the city's parts with those of an animal, to explain the first cause."
+ },
+ {
+  "k": "4.2.13",
+  "kind": "closing",
+  "la": "Et tunc concludit, quod sunt plures politiae",
+  "note": "Closing conclusion, not announced."
+ },
+ {
+  "k": "4.3.2",
+  "kind": "exposition",
+  "la": "Circa primum intelligendum est, quod sicut dictum est prius, partium materialium quaedam sunt quae pertinent ad speciem",
+  "note": "Peter's distinction of material parts that belong to the species from those that do not."
+ },
+ {
+  "k": "4.3.12",
+  "kind": "closing",
+  "la": "Sic igitur apparet, quod sunt plures partes civitatis differentes secundum speciem et rationem",
+  "note": "Concludes the enumeration of the city's parts; not announced."
+ },
+ {
+  "k": "4.3.12",
+  "kind": "doubt",
+  "la": "Si autem aliquis dicat quod superius dictum est, quod sunt sex, tres rectae, et tres transgressae",
+  "note": "Peter's own objection and reply: six are the genera of polity, which have species under them."
+ },
+ {
+  "k": "4.3.14",
+  "kind": "closing",
+  "la": "Ulterius concludit quod dictum est prius quod sunt plures politiae quam quae dictae sunt",
+  "note": "Closing conclusion, not announced."
+ },
+ {
+  "k": "4.4.2",
+  "kind": "mismatch",
+  "la": "et primo ostendit quod sunt plures politiae populares et plures paucorum",
+  "note": "This \"primo\" has no second; the pair that follows, \"primo in generali, secundo in speciali et divisim\", gives the parts."
+ },
+ {
+  "k": "4.4.4",
+  "kind": "mismatch",
+  "la": "Secundo assignat rationem istorum. Secunda ibi, non oportet autem",
+  "note": "The lemma seems to open the incidental point at 4.5.1 (\"istud non debet nos latere\"); the reasons are resumed at 4.5.3, \"cum dicit quod autem\"."
+ },
+ {
+  "k": "4.4.4",
+  "kind": "mismatch",
+  "la": "In secunda modos paucorum, ibi, quare siquidem",
+  "note": "\"Quare siquidem\" opens 4.4.14, still on democracy; the kinds of oligarchy open at 4.4.15 with \"oligarchiae autem\"."
+ },
+ {
+  "k": "4.4.8",
+  "kind": "exposition",
+  "la": "Et est intelligendum quod decretum intelligitur dupliciter",
+  "note": "Peter's distinction of two senses of decree, and of decree from law."
+ },
+ {
+  "k": "4.4.11",
+  "kind": "exposition",
+  "la": "sunt enim tria quae faciunt ad bene persuadendum secundum Aristotelem secundo rhetoricae",
+  "note": "Peter brings in the three grounds of persuasion from the Rhetoric."
+ },
+ {
+  "k": "4.4.13",
+  "kind": "doubt",
+  "la": "Sed aliquis argueret contra illud quod dicit, quod ubi leges non praevalent, non est respublica",
+  "note": "Peter's own objection from royal monarchy, with two replies."
+ },
+ {
+  "k": "4.4.14",
+  "kind": "closing",
+  "la": "Ulterius concludit quod species popularis determinantur hoc modo",
+  "note": "Closes the kinds of democracy; not announced."
+ },
+ {
+  "k": "4.4.18",
+  "kind": "closing",
+  "la": "In fine concludit quod tot sunt species popularis et paucorum, ut dictum est",
+  "note": "Closes the kinds of democracy and oligarchy; not announced."
+ },
+ {
+  "k": "4.5.1",
+  "kind": "doubt",
+  "la": "Sed illud non videtur esse verum; quia leges sunt de conferentibus ad finem reipublicae",
+  "note": "Peter's own doubt whether men can live by one polity under another's laws, and his answer."
+ },
+ {
+  "k": "4.5.6",
+  "kind": "closing",
+  "la": "Et tunc concludit dicens, quod species popularis, et tot, et tales sunt",
+  "note": "Closes the reasons for the kinds of democracy; not announced."
+ },
+ {
+  "k": "4.6.5",
+  "kind": "closing",
+  "la": "Et tunc recapitulat istos modos",
+  "note": "Recapitulation of the kinds of aristocracy, not announced."
+ },
+ {
+  "k": "4.7.5",
+  "kind": "exposition",
+  "la": "Est enim intelligendum quod leges rationem sumunt ex fine",
+  "note": "Peter explains from the city's end why laws are best simpliciter or on a supposition."
+ },
+ {
+  "k": "4.8.2",
+  "kind": "exposition",
+  "la": "Circa primam partem intelligendum est, quod circa principatum tria est considerare",
+  "note": "Peter's distinction of persons, acts, and institution of rulers, from which he takes the three parts that follow."
+ },
+ {
+  "k": "4.8.2",
+  "kind": "closing",
+  "la": "Et tunc concludit, quod unus modus mixtionis politiae ex statu populari et paucorum est iste qui dictus est",
+  "note": "Closes the first mode of mixture; not announced."
+ },
+ {
+  "k": "4.8.7",
+  "kind": "closing",
+  "la": "Et tunc recapitulat; et dicit, quod patet qualiter se habet respublica",
+  "note": "Recapitulation on polity and mixed aristocracy, not announced."
+ },
+ {
+  "k": "4.9.4",
+  "kind": "closing",
+  "la": "Ulterius concludit quod hae et tot sunt species tyrannidis, et propter causas dictas",
+  "note": "Closes the kinds of tyranny; not announced."
+ },
+ {
+  "k": "4.10.5",
+  "kind": "exposition",
+  "la": "Circa quod intelligendum est, quod astutia est inclinatio ad inveniendum diversos modos et vias ad finem non rectum",
+  "note": "Peter's distinction of cunning, fraud, and guile."
+ },
+ {
+  "k": "4.10.9",
+  "kind": "corollary",
+  "la": "Et propter hoc manifestum est, quod talis civitas optime gubernatur",
+  "note": "Corollary that the city of middle citizens is best governed; neither announced nor counted."
+ },
+ {
+  "k": "4.10.18",
+  "kind": "closing",
+  "la": "Et tunc concludit dicens, quod quae sit optima respublica et propter quam causam, manifestum est ex determinatis",
+  "note": "Closes the best polity for most; not announced."
+ },
+ {
+  "k": "4.11.3",
+  "kind": "mismatch",
+  "la": "Deinde cum dicit ubi quidem ostendit, quae et qualis, quibus et qualibus conveniat",
+  "note": "Announced at 4.11.2 with the lemma \"quidem igitur\"; the printed lemma seems to have lost its \"ubi\"."
+ },
+ {
+  "k": "4.11.7",
+  "kind": "mismatch",
+  "la": "Deinde cum dicit peccant autem removet errorem quorumdam",
+  "note": "Announced at 4.11.5 with the lemma \"pereant autem\"; \"peccant\" fits the matter, \"Philosophus dicit quod isti peccaverunt\"."
+ },
+ {
+  "k": "4.11.12",
+  "kind": "closing",
+  "la": "Et tunc concludit quod haec sunt sophismata de legislatione",
+  "note": "Closes the laws of oligarchy; not announced."
+ },
+ {
+  "k": "4.11.19",
+  "kind": "mismatch",
+  "la": "Deinde cum dicit erant autem ostendit quare vocaverunt eam paucorum statum",
+  "note": "Announced at 4.11.18 with the lemma \"fuerat enim\"."
+ },
+ {
+  "k": "4.12.4",
+  "kind": "mismatch",
+  "la": "Prima adhuc dividitur in duas. In prima ostendit quibus rebuspublicis competant membra praedicta. Et dividitur in tres",
+  "note": "He announces two and names no second; the three that follow are the parts."
+ },
+ {
+  "k": "4.12.8",
+  "kind": "closing",
+  "la": "Et ulterius concludit quod omnes isti modi sunt de statu populari",
+  "note": "Closes the four modes of democracy; not announced."
+ },
+ {
+  "k": "4.12.12",
+  "kind": "closing",
+  "la": "Ulterius concludit, quasi recapitulando, quod consiliativum de eis, quae ordinantur ad rempublicam, habet dividi, sicut dictum est",
+  "note": "Closes the modes of deliberating; not announced."
+ },
+ {
+  "k": "4.12.12",
+  "kind": "mismatch",
+  "la": "ostendit, quis modus mixtus est ex praecedenti, et civili",
+  "note": "At 4.12.11 the same mode was announced as \"mixtus ex paucorum et optimatum statu\"."
+ },
+ {
+  "k": "4.12.15",
+  "kind": "exposition",
+  "la": "videtur esse cautela contra aliquid, quod posset dici contra primum expediens",
+  "note": "Peter reads the third expedient as an answer to a possible objection to the first."
+ },
+ {
+  "k": "4.12.18",
+  "kind": "closing",
+  "la": "Et tunc concludit intentum suum, quod de principante consiliativo in rebuspublicis determinatum sit hoc modo",
+  "note": "Closes the deliberative part; not announced."
+ },
+ {
+  "k": "4.13.3",
+  "kind": "exposition",
+  "la": "Et est intelligendum, quod unumquodque naturalium aliqua operatione determinatur",
+  "note": "Peter explains why the name of office belongs to what can perform the acts of ruling."
+ },
+ {
+  "k": "4.13.6",
+  "kind": "mismatch",
+  "la": "ostendit, quod in parvis civitatibus expedit unum plures principatus tenere",
+  "note": "At 4.13.5 it was announced as \"in parvis non expedit\", said of dividing one office into several; the terms of the two members cross."
+ },
+ {
+  "k": "4.13.10",
+  "kind": "exposition",
+  "la": "Circa primum intelligendum est, quod principatus distinguitur, sicut alia naturalia",
+  "note": "Peter's own long distinction by remote and near end and by matter, solving the third, second, and first questions; \"haec omnia innuit philosophus breviter\". Makes no parts."
+ },
+ {
+  "k": "4.13.12",
+  "kind": "mismatch",
+  "la": "declarat quod in quadam potentia populari non est consilium",
+  "note": "At 4.13.11 it was announced as \"consilium in populari statu quoddam est\"."
+ },
+ {
+  "k": "4.13.13",
+  "kind": "closing",
+  "la": "Et consequenter recapitulat dicens, quod de his intantum determinatum sit",
+  "note": "Closes the distinction of offices; not announced."
+ },
+ {
+  "k": "4.14.10",
+  "kind": "mismatch",
+  "la": "Deinde cum dicit modi quidem recolligit determinata, remittens de consideratione aliorum propositorum prius ad sequentia",
+  "note": "Announced at 4.13.2 with the lemma \"quod igitur sunt\"."
+ },
+ {
+  "k": "4.14.10",
+  "kind": "exposition",
+  "la": "Istae enim duae potentiae specie differunt, sicut potentia ducatus exercitus, et potentia quae est domina contractuum",
+  "note": "On what is called the power of an office."
+ },
+ {
+  "k": "4.15.2",
+  "kind": "mismatch",
+  "la": "Quarta species est, quae est iudicativa eorum quae feruntur",
+  "note": "Of the kinds of judgment on homicide the first, second, and fourth are given, and no third."
+ },
+ {
+  "k": "4.15.2",
+  "kind": "doubt",
+  "la": "Istud autem est irrationabile; quia hoc est committere se fortunae et iudicio divino",
+  "note": "Peter's own remark on trial by combat, fire, and water."
+ },
+ {
+  "k": "4.15.4",
+  "kind": "closing",
+  "la": "Et tunc concludit, quod tot contingit esse modos iudiciorum",
+  "note": "Closes the modes of instituting judgment; not announced."
+ }
+]

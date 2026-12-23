@@ -1,7 +1,8 @@
 """python3 -I compare.py <Work> <a.json> <b.json> [--lectures L,L] [--list] : how far two readers of the same lectures agree.
 
 Two parts are the same if both readers quote the same place as announcing them (their `la` overlap in the same
-paragraph), or if both begin in the same paragraph at the same lemma. Of the parts both found, it counts those that
+paragraph), if both begin in the same paragraph at the same lemma, or if both
+are the same member (say, the second) of a counted series that both found. Of the parts both found, it counts those that
 begin in the same place, stand under the same parent, and are alike listed or not. --list prints the rest.
 """
 import importlib.util
@@ -39,6 +40,17 @@ def match(a, b, text):
         if x not in pairs and y not in used:
             pairs[x] = y
             used.add(y)
+    A, B = {n['id']: n for n in a}, {n['id']: n for n in b}
+    more = True
+    while more:   # listed parts with the same place in a series both found, whatever words each reader quoted
+        more = False
+        for x in a:
+            for y in b:
+                if x['id'] not in pairs and y['id'] not in used and x.get('arg') and y.get('arg') and x['first'] == y['first'] \
+                        and x['en'].split()[0] == y['en'].split()[0] and x['parent'] in A and pairs.get(x['parent']) == y['parent']:
+                    pairs[x['id']] = y['id']
+                    used.add(y['id'])
+                    more = True
     return pairs
 
 

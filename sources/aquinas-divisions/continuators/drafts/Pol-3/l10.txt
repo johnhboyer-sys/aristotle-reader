@@ -1,0 +1,38 @@
+@under mper
+P | An accidental principle of the corruption of monarchies | Secundo adiungit unum principium per accidens | 9.2 | 10.1 | eorum autem
+  P | The love of honor as a cause of insurrection | Et primo ponit causam istam sive principium | 10.1
+  P | The fewness of those who rise from love of honor | Secundo ostendit quod pauci insurgunt propter illam | 10.1 | 10.2 | sed tamen paucissimi
+@under mcor
+B | The principles that corrupt monarchies in particular | Secundo determinat de principiis corrumpentibus in speciali | 9.1 | 10.3 | corrumpuntur autem
+  B | The corruption of tyranny | Et primo tyrannidis | 10.3
+    P | The modes in which tyranny is corrupted | In prima tangit modos quibus corrumpitur | 10.3
+      A | First mode | Primus modus est a causa extrinseca | 10.3
+      A | Second mode | tangit secundum modum corruptionis | 10.4 | 10.4 | aliquando autem
+    P | The causes for which tyranny is most of all corrupted | In secunda tangit causas propter quas maxime corrumpitur | 10.3 | 10.5 | duabus autem
+      P | The causes of tyranny's corruption in themselves | Et primo tangit causas istas secundum se et absolute | 10.5
+        P | Hatred and contempt | In prima tangit illas causas | 10.5
+          A | First cause | odium debetur tyranno magis per se | 10.5 | 10.5 | - | "duae causae ... scilicet odium et contemptus": counted, but without "primo ... secundo"
+          A | Second cause | De contemptu autem adiungit, quod propter contemptum multoties corrumpitur tyrannis | 10.5
+        P | Anger as a cause reduced to hatred | In secunda tangit quamdam aliam quae reducitur ad unam illarum | 10.5 | 10.6 | partem autem quamdam
+          P | Anger as a part of hatred | In prima reducit iram ad odium | 10.6
+          P | The differences between anger and hatred | In secunda assignat duas differentias inter iram et odium | 10.6 | 10.7 | saepe autem
+            A | First difference | et dicit, quod frequenter ira est magis operosa | 10.7
+            A | Second difference | Secunda differentia est, quod ira est cum tristitia | 10.7
+      P | The causes of tyranny's corruption compared with those of oligarchy and democracy | Secundo concludit causas corruptionis eiusdem in comparatione ad respublicas intentas | 10.5 | 10.8 | ut autem in summa
+  B | The corruption of kingship | Secundo regni | 10.3 | 10.9 | regnum autem
+    P | The corruption of kingship in itself | Et primo regni absolute et secundum se | 10.9
+      P | Kingship least corrupted from without | In prima tangit ex quibus minime corrumpitur regnum | 10.9
+      P | The corruption of kingship from within | In secunda ostendit quibus modis corrumpitur | 10.9 | 10.10 | corrumpitur
+        P | The two modes of kingship's corruption from within | Et primo facit hoc | 10.10
+          A | First mode | Uno modo quando illi qui attingunt ad principatum et sunt principes regni, faciunt seditionem | 10.10
+          A | Second mode | Alio modo corrumpitur quando rex vult principari tyrannice | 10.10
+        P | Why few kingships now arise | Secundo ostendit quare nunc non fiunt multa regna | 10.10 | 10.11 | non fiunt
+          A | First reason | Prima est, quod regnum debet esse principatus voluntarius | 10.11
+          A | Second reason | Secunda ratio est, quia quae est proportio dignitatis et honoris regis | 10.11
+    P | The corruption of hereditary kingship | Secundo regni quod procedit secundum genus | 10.9 | 10.12 | regnum autem
+      A | First cause | Prima est, quia multi de facili fiunt contemptibiles | 10.12
+      A | Second cause | Secunda causa est, quia non habet rex tantam potentiam | 10.12
+N | mismatch | 10.1 | Alio modo insurgunt quandoque quam sint modi prius dicti | "aliqui uno modo insurgunt propter appetitum honoris. Alio modo ..." gives one mode only; the text looks faulty, and no series is made of it.
+N | mismatch | 10.9 | Secundo regni quod procedit secundum genus, ibi, regnum autem et cetera | The part opens at 5.10.12 with "in iis autem"; "regnum autem" is the lemma of the whole part on kingship.
+N | mismatch | 10.10 | regnum ab extrinseco duobus modis corrumpitur | Should be "ab intrinseco": the paragraph opens "quibus modis corrumpatur ex se", and 5.10.9 denies corruption from without.
+N | closing | 10.12 | Et nunc recapitulat; et dicit, quod monarchiae propter istas causas et alias similes corrumpuntur | Closing recapitulation, not announced.

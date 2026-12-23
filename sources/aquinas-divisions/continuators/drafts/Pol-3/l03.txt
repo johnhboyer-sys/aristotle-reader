@@ -1,0 +1,29 @@
+@under disp
+P | How seditions grow strong from small beginnings | In secunda declarat qualiter inchoatae exinde de facili invalescunt | 2.4 | 3.1 | fiunt quidem igitur
+  A | First cause | In prima dicit, quod seditiones non fiunt de parvis, sed de magnis | 3.1
+    P | Small quarrels among the rulers | In prima tangit causam illam | 3.1
+    P | Remedy against quarrels among the rulers | In secunda dat remedium contra illam | 3.1 | 3.2 | propter quod
+  A | Second cause | tangit secundam causam | 3.3 | 3.3 | totaliter autem
+    P | The quarrels of the notables | Et primo proponit | 3.3
+    P | Examples of quarrels of the notables | Secundo manifestat per exempla | 3.3 | 3.4 | velut in Hestiaea
+      A | First example | sicut accidit in Hestiaea civitate | 3.4
+      A | Second example | ponit secundum exemplum | 3.5 | 3.5 | et in Delphis
+      A | Third example | ponit tertium exemplum | 3.6 | 3.6 | circa Mytilenem
+      A | Fourth example | ponit quartum exemplum | 3.7 | 3.7 | et Phoceis
+      A | Fifth example | ponit quintum exemplum | 3.8 | 3.8 | fuit autem
+@under univ
+P | The term of the change: the polity into which a polity is changed | Secundo declarat terminum huius transmutationis, declarando quae respublica in quam transmutatur | 2.1 | 3.9 | sunt enim | - | The part opens (5.3.9) at "transmutatur autem", not at the lemma announced
+  P | Change through the fame or growth of some part of the city | Et primo proponit | 3.9
+  P#term | Examples of change through the fame or growth of a part | Secundo manifestat | 3.9 | 3.10 | ut apud
+    A | First example | sicut accidit Athenis | 3.10
+    A | Second example | ponit secundum exemplum | 3.11 | 3.11 | et rursus
+    A | Third example | ponit tertium exemplum | 3.12 | 3.12 | et in Argo
+    A | Fourth example | ponit quartum exemplum | 3.13 | 3.13 | et in Syracusis
+    A | Fifth example | ponit quintum exemplum | 3.14 | 3.14 | et in Chalcide
+    A | Sixth example | ponit sextum exemplum | 3.15 | 3.15 | et in Ambracia
+N | mismatch | 2.1 | declarando quae respublica in quam transmutatur, ibi, sunt enim et cetera | The lemma announced is "sunt enim"; the part opens at 5.3.9 with "transmutatur autem".
+N | corollary | 3.16 | concludit unam regulam universalem | A universal rule drawn from the examples, "et universaliter": whoever has done something great through power moves sedition. Not announced.
+P#how | How polities are most of all changed: when the opposed parts are equal | In tertia declarat qualiter maxime fiat huiusmodi transmutatio | 2.1 | 3.17 | movetur quoque
+N | closing | 3.17 | Et tunc concludit, quod universaliter principia et causae seditionum rerumpublicarum secundum hunc modum fiunt | Closing summary of the causes, not announced.
+N | pointer | 3.18 | movent autem declarat, quomodo et qualiter dissidentes movent respublicas | Answers to no announced member (5.2.1 announces three, and this follows the third). Inside it "Per violentiam dupliciter. Uno modo ... Alio modo", not listed because the passage is no part. | Changing polities by violence or by deceit | how
+N | closing | 3.18 | Et tunc recapitulat quod simpliciter, hoc est universaliter | Closing recapitulation of the causes in universal, not announced.

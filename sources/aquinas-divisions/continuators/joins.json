@@ -1,0 +1,242 @@
+{
+ "Int": {
+  "takes_up": [
+   {
+    "part": "C:1",
+    "aquinas": "2.2.2.2.1.1.2.1.1.q2.1",
+    "k": "2.3.1",
+    "la": "hic intendit distinguere enunciationes, in quibus subiicitur nomen finitum universaliter sumptum"
+   },
+   {
+    "part": "C:2",
+    "aquinas": "2.2.2.2.1.1.2.1.1.q2.2",
+    "k": "2.3.9",
+    "la": "in quibus subiicitur nomen infinitum"
+   },
+   {
+    "part": "C:3",
+    "aquinas": "2.2.2.2.1.1.2.1.q2.1",
+    "k": "2.3.12",
+    "la": "determinat de enunciationibus in quibus ponuntur verba adiectiva"
+   },
+   {
+    "part": "C:4",
+    "aquinas": "2.2.2.2.1.1.2.q2.1",
+    "k": "2.4.1",
+    "la": "hic intendit removere quaedam dubia circa praedicta"
+   },
+   {
+    "part": "C:5",
+    "aquinas": "2.2.2.2.1.q2.1",
+    "k": "2.5.1",
+    "la": "additur aliquid subiecto vel praedicato tollens eius unitatem"
+   },
+   {
+    "part": "C:6",
+    "aquinas": "2.2.2.2.q2.1",
+    "k": "2.8.1",
+    "la": "ex eo quod aliquid additur, non suis partibus, sed compositioni eius"
+   },
+   {
+    "part": "C:7",
+    "aquinas": "2.2.2.2.q2.2",
+    "k": "2.13.1",
+    "la": "secundum divisionem a s. Thoma in principio huius secundi factam",
+    "note": "Cajetan himself says that he follows Aquinas's division."
+   }
+  ],
+  "differs": [
+   {
+    "aquinas": "2.2.2.2.1.1.2.1.q2.1",
+    "his_k": "2.2.1",
+    "his": "in quibus alia verba ponuntur",
+    "k": "2.3.12",
+    "theirs": "in quibus ponuntur verba adiectiva",
+    "note": "Aquinas's \"other verbs\" are the adjectival verbs in Cajetan."
+   },
+   {
+    "aquinas": "2.2.2.2.q2.1",
+    "his_k": "2.1.1",
+    "his": "additur ad determinandum veritatem vel falsitatem compositionis",
+    "k": "2.8.3",
+    "theirs": "modificare proprie non videntur compositionem ipsam",
+    "note": "Aquinas announces what is added to determine the truth or falsity of the composition. Cajetan takes this of the four modes (possible, impossible, necessary, contingent) and says that true and false do not properly modify."
+   }
+  ]
+ },
+ "Cael": {
+  "takes_up": [
+   {
+    "part": "P:1.1.2.1",
+    "aquinas": "2.3.2.1.2.2.2.2.q2.1",
+    "k": "3.ch4.2",
+    "la": "primo opiniones ponentium elementa infinita"
+   },
+   {
+    "part": "P:1.1.2.2",
+    "aquinas": "2.3.2.1.2.2.2.2.q2.2",
+    "k": "3.ch4.2",
+    "la": "ponit opiniones ponentium elementum unum esse tantum"
+   },
+   {
+    "part": "P:1.2",
+    "aquinas": "2.3.2.1.2.2.2.q2.1",
+    "k": "3.ch4.1",
+    "la": "ostendit qualia sunt, quoniam generabilia, et quomodo"
+   },
+   {
+    "part": "P:2",
+    "aquinas": "2.3.2.q2.1",
+    "k": "4.ch2.1",
+    "la": "intendit nunc considerationem facere de gravi et levi, et differentiis et accidentibus ipsorum"
+   }
+  ],
+  "differs": [
+   {
+    "aquinas": "2.3.2.1.2.2.2.q2.1",
+    "his_k": "3.8.6",
+    "his": "tertio inquirit quomodo sit corporum generatio",
+    "k": "3.ch4.1",
+    "theirs": "Primo ergo inquirit de numero ipsorum",
+    "note": "For Aquinas the number of the elements belongs to the question which and what kind they are, and their generation is a further question, a level higher. Peter makes one part of the two: how many the elements are, and of what kind, namely generable. So his first part as a whole answers to no part of Aquinas's."
+   },
+   {
+    "aquinas": "2.3.2.q2.1",
+    "his_k": "3.2.1",
+    "his": "secundo determinando veritatem, in quarto libro",
+    "k": "4.ch2.1",
+    "theirs": "redit nunc ad considerandum de his secundum quod mobilia sunt motu recto",
+    "note": "For Aquinas Book IV gives the truth, after the opinions of Book III. For Peter it is a new consideration, of the same bodies as moved in a straight line, and it has its own opinions and its own truth."
+   }
+  ]
+ },
+ "GC": {
+  "takes_up": [
+   {
+    "part": "A:1",
+    "aquinas": "2.1.q2.1",
+    "k": "1.18.1",
+    "la": "incipit determinare de quibusdam quae ad haec requiruntur"
+   },
+   {
+    "part": "A:2",
+    "aquinas": "2.q2.1",
+    "k": "2.1.1",
+    "la": "nunc in secundo libro determinat de generatione et corruptione in speciali, scilicet de generatione et corruptione elementorum"
+   }
+  ],
+  "differs": [
+   {
+    "aquinas": "2.q2.1",
+    "his_k": "1.1.2",
+    "his": "secundo determinat de generatione et corruptione elementorum",
+    "k": "2.4.1",
+    "theirs": "universaliter tam de generatione simplicium quam mixtorum",
+    "note": "Aquinas gives the whole second book to the elements. The continuator says the same at 2.1.1, but then widens it to compounds, and to the causes of generation and corruption."
+   }
+  ]
+ },
+ "Mete": {
+  "takes_up": [
+   {
+    "part": "A:1",
+    "aquinas": "2.2.1.2.1.2.1.q2.1",
+    "k": "2.11.1",
+    "la": "hic determinat de positione et contrarietate, et aliis passionibus sive affectibus eorum"
+   },
+   {
+    "part": "A:2",
+    "aquinas": "2.2.1.2.1.2.2.q2.1",
+    "k": "2.16.1",
+    "la": "hic determinat de his quae generantur ex eadem in nube"
+   },
+   {
+    "part": "A:2.2.4",
+    "aquinas": "2.2.1.2.q2.1",
+    "k": "3.1.1",
+    "la": "dicendum est consequenter de residuis effectibus sive passionibus, quae sunt minus principales"
+   },
+   {
+    "part": "A:5",
+    "aquinas": "2.2.q2.1",
+    "k": "4.1.1",
+    "la": "secundum quod veniunt in compositionem mixti"
+   }
+  ],
+  "differs": [
+   {
+    "aquinas": "2.2.1.2.1.2.1.q2.1",
+    "his_k": "2.7.1",
+    "his": "in secunda de speciebus ventorum",
+    "k": "2.11.1",
+    "theirs": "hic determinat de positione et contrarietate, et aliis passionibus sive affectibus eorum",
+    "note": "Aquinas names the part by the species of winds, the continuator by their position, contrariety, and affections."
+   },
+   {
+    "aquinas": "2.2.1.2.1.2.2.q2.1",
+    "his_k": "2.13.1",
+    "his": "de tonitruo, qui causatur ex uento in nubibus",
+    "k": "2.16.1",
+    "theirs": "Postquam philosophus determinavit de his quae generantur ex exhalatione sicca circa terram et in terra, sicut de ventis et terraemotu",
+    "note": "For Aquinas thunder is the second passion caused by wind, beside the earthquake. The continuator divides by place: the winds and the earthquake about and in the earth, and then what comes to be in the cloud."
+   },
+   {
+    "aquinas": "2.2.1.2.q2.1",
+    "his_k": "2.1.1",
+    "his": "in secunda de quibusdam consequentibus, et hoc in tertio libro",
+    "k": "2.16.3",
+    "theirs": "in principio tertii libri reddit causam aliorum minus manifestorum",
+    "note": "Aquinas makes Book III one part, equal to the whole of Book II. The continuator takes only its beginning (3.1-2) as \"the rest\", and as a member of the part on thunder and lightning; the refractions (3.3-8) and the minerals (3.9) he opens as new parts that Aquinas had not announced."
+   }
+  ]
+ },
+ "Pol": {
+  "takes_up": [
+   {
+    "part": "P1:1",
+    "aquinas": "2.2.2.1.1.2.q2.1",
+    "k": "3.7.1",
+    "la": "determinat in parte ista de iusto paucorum potentia, et multorum"
+   },
+   {
+    "part": "P1:2",
+    "aquinas": "2.2.2.1.1.2.q2.2",
+    "k": "3.8.1",
+    "la": "in parte ista inquirit quem oportet esse principantem in civitate",
+    "note": "The same place in Aristotle, but not the same question."
+   },
+   {
+    "part": "P1:3",
+    "aquinas": "2.2.2.1.q2.1",
+    "k": "3.13.1",
+    "la": "hic prosequitur de unaquaque ipsarum"
+   }
+  ],
+  "differs": [
+   {
+    "aquinas": "2.2.2.1.1.2.q2.1",
+    "his_k": "3.5.1",
+    "his": "quid sit iustum in unaquaque politia",
+    "k": "3.7.1",
+    "theirs": "determinat in parte ista de iusto paucorum potentia, et multorum",
+    "note": "Aquinas announces what is just in each polity, Peter only in oligarchy and democracy."
+   },
+   {
+    "aquinas": "2.2.2.1.1.2.q2.2",
+    "his_k": "3.5.1",
+    "his": "Tertio ostendit quae politiarum sit potior",
+    "k": "3.8.1",
+    "theirs": "in parte ista inquirit quem oportet esse principantem in civitate",
+    "note": "Aquinas announces which polity is better; Peter asks who ought to rule in the city."
+   },
+   {
+    "aquinas": "2.2.2.1.q2.1",
+    "his_k": "3.1.1",
+    "his": "In secunda determinat de singulis earum, in quarto libro",
+    "k": "3.13.1",
+    "theirs": "In prima determinat de optima politia, scilicet de regno",
+    "note": "For Aquinas the polities one by one begin with Book IV. For Peter they begin in Book III, with kingship, and Book IV is their second member."
+   }
+  ]
+ }
+}
