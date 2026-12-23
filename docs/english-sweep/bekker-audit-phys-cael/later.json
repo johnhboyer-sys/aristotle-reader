@@ -1,8 +1,434 @@
 {
  "Phys": {
-  "227a7": {"i": 299, "rule": "R1", "how": "order", "card": "order", "why": "the Greek edition moves 227a7-10 up to the head of the column, while the English keeps the old order: its words stand at 205, before 226b35. A number may not run back, so it is held where the English of the column's own first line (227a1) begins", "better": {"i": 205, "w": "Now every change implies", "why": "the English of ἐπεὶ δὲ πᾶσα μεταβολή"}}
+  "227a7": {
+   "i": 299,
+   "rule": "R1",
+   "how": "order",
+   "card": "order",
+   "why": "the Greek edition moves 227a7-10 up to the head of the column, while the English keeps the old order: its words stand at 205, before 226b35. A number may not run back, so it is held where the English of the column's own first line (227a1) begins",
+   "better": {
+    "i": 205,
+    "w": "Now every change implies",
+    "why": "the English of ἐπεὶ δὲ πᾶσα μεταβολή"
+   }
+  },
+  "185b10": {
+   "i": 826,
+   "rule": "R1",
+   "why": "συνεχές = in the sense of continuous",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 829,
+    "w": "of continuous it is",
+    "why": "συνεχές = continuous",
+    "rule": "R1"
+   },
+   "was": 826,
+   "washow": "third"
+  },
+  "189a35": {
+   "i": 344,
+   "rule": "R7",
+   "why": "ἀληθῆ νομίσειεν = accept; then line 34's τόν τε = both the; πρότερον = former",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 341,
+    "w": "accept both the former",
+    "why": "ἀληθῆ νομίσειεν = accept, before πρότερον = former",
+    "rule": "R1"
+   },
+   "was": 344,
+   "washow": "third"
+  },
+  "191a23": {
+   "i": 0,
+   "rule": "R1",
+   "why": "chapter opening",
+   "how": "vote: three of four",
+   "was": 6,
+   "washow": "third"
+  },
+  "194a30": {
+   "i": 567,
+   "rule": "R1",
+   "why": "τοῦτο = this stage",
+   "how": "vote: three of four",
+   "was": 564,
+   "washow": "third"
+  },
+  "200b1": {
+   "i": 590,
+   "rule": "R3",
+   "why": "the fraction falls inside 'since a house'; τέχνην, the line's first word, is 'artificial products'",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 594,
+    "w": "house is of such-and-such",
+    "why": "19/49 of the sentence; ἐπεὶ ἡ οἰκία = since a house",
+    "rule": "R3"
+   },
+   "was": 590,
+   "washow": "R3 put aside: a reader and the third"
+  },
+  "203a5": {
+   "i": 143,
+   "rule": "R4",
+   "why": "οὐχ ὡς συμβεβηκός comes after οὐσίαν and τὸ ἄπειρον",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 148,
+    "w": "and not as a",
+    "why": "οὐχ ὡς συμβεβηκός = not as an attribute; clause start",
+    "rule": "R6"
+   },
+   "was": 143,
+   "washow": "third"
+  },
+  "206a10": {
+   "i": 22,
+   "rule": "R7",
+   "why": "συμβαίνει, δῆλον = leads obviously; then line 9's 'to many impossible consequences'",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 16,
+    "w": "leads obviously to many",
+    "why": "συμβαίνει, δῆλον = leads obviously",
+    "rule": "R2"
+   },
+   "was": 22,
+   "washow": "third"
+  },
+  "209a30": {
+   "i": 973,
+   "rule": "R6",
+   "why": "οὐ μόνον = not only; clause opens with ἀπορεῖν ἀναγκαῖον",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 980,
+    "w": "place-not only as to",
+    "why": "οὐ μόνον = not only, in the joined word",
+    "rule": "R1"
+   },
+   "was": 973,
+   "washow": "third"
+  },
+  "210a20": {
+   "i": 77,
+   "rule": "R2",
+   "why": "ἐν τῷ λόγῳ = in the definition (of the specific form)",
+   "how": "vote: three of four",
+   "was": 84,
+   "washow": "third"
+  },
+  "212a20": {
+   "i": 1419,
+   "rule": "R2",
+   "why": "πᾶς = as a whole",
+   "how": "vote: three of four",
+   "was": 1425,
+   "washow": "third"
+  },
+  "215b5": {
+   "i": 853,
+   "rule": "R7",
+   "why": "ἀήρ = air, then line 4's λεπτότερον = is thinner; then καὶ ἀσωματώτερον",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 850,
+    "w": "air is thinner and",
+    "why": "ἀήρ = air",
+    "rule": "R1"
+   },
+   "was": 853,
+   "washow": "third"
+  },
+  "216b20": {
+   "i": 2044,
+   "rule": "R7",
+   "why": "τοῦ ἁπτοῦ = of the tangible, then line 19's 'is by touch'; ὅτι μὲν τοίνυν opens the next sentence",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 2038,
+    "w": "of the tangible is",
+    "why": "τοῦ ἁπτοῦ = of the tangible",
+    "rule": "R2"
+   },
+   "was": 2044,
+   "washow": "third"
+  },
+  "229a30": {
+   "i": 380,
+   "rule": "R1",
+   "why": "εἰς ὑγίειαν = 'to health'",
+   "how": "vote: three of four",
+   "was": 386,
+   "washow": "third"
+  },
+  "233a1": {
+   "i": 665,
+   "rule": "R3",
+   "why": "the words after 659 are the line before (τὴν ἐλάττω δίεισιν); all the rest of this line starts at 665, as in R7",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 659,
+    "w": "say which is less",
+    "why": "3/5 of ἔστω οὖν ἐφ' ἧς ΓΚ = GK, say",
+    "rule": "R3"
+   },
+   "was": 665,
+   "washow": "R3 put aside: a reader and the third"
+  },
+  "235a30": {
+   "i": 900,
+   "rule": "R1",
+   "why": "ΓΕ, λέγειν",
+   "how": "vote: three of four",
+   "was": 903,
+   "washow": "third"
+  },
+  "237b25": {
+   "i": 25,
+   "rule": "R1",
+   "why": "ἐστιν πεπερασμένην κινεῖσθαι = it is ... that a thing should undergo a finite motion",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 32,
+    "w": "undergo a finite motion",
+    "why": "πεπερασμένην κινεῖσθαι = undergo a finite motion; ἐστιν belongs to 'impossible' before; own and earlier words are then equal, so R7 does not move it",
+    "rule": "R1"
+   },
+   "was": 25,
+   "washow": "third"
+  },
+  "239b20": {
+   "i": 207,
+   "rule": "R5",
+   "why": "μέγεθος = spaces, one word, with 12 words of line 19 after it; next clause μὴ καταλαμβάνεσθαι = is not overtaken",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 198,
+    "w": "The result of the",
+    "why": "μέγεθος = spaces, one closing word with twelve earlier words after it; next clause opens at 'The result'",
+    "rule": "R5"
+   },
+   "was": 207,
+   "washow": "third"
+  },
+  "240b20": {
+   "i": 215,
+   "rule": "R1",
+   "why": "οὐκ ἐνδέχεται = it cannot",
+   "how": "vote: three of four",
+   "was": 222,
+   "washow": "third"
+  },
+  "250b11": {
+   "i": 7,
+   "rule": "R1",
+   "why": "Πότερον γέγονέ ποτε = Was there ever a becoming; the words before are the translators' addition",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 0,
+    "w": "It remains to consider",
+    "why": "chapter opening; πότερον brought in by the 'following question' frame",
+    "rule": "R1"
+   },
+   "was": 7,
+   "washow": "third"
+  },
+  "253a10": {
+   "i": 652,
+   "rule": "R7",
+   "why": "πρότερον = first, then line 9's 'at rest'; μετὰ ταῦτα βαδίζει = and afterwards walks",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 645,
+    "w": "thus an animal is",
+    "why": "πρότερον = first; the clause opens with γάρ = thus",
+    "rule": "R6"
+   },
+   "was": 652,
+   "washow": "third"
+  },
+  "266a20": {
+   "i": 164,
+   "rule": "R1",
+   "why": "τῇ Ε = to E",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 160,
+    "w": "by continuing to add",
+    "why": "τῇ Ε = by continuing to add to E, the verb supplied",
+    "rule": "R1"
+   },
+   "was": 164,
+   "washow": "third"
+  },
+  "186b1": {
+   "i": 488,
+   "rule": "R3",
+   "how": "recount",
+   "why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good"
+  },
+  "207b1": {
+   "i": 45,
+   "rule": "R3",
+   "how": "recount",
+   "why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good"
+  },
+  "244a1": {
+   "i": 562,
+   "rule": "R3",
+   "how": "recount",
+   "why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good"
+  }
  },
  "Cael": {
-  "310a15": {"i": 1647, "rule": "R2", "how": "order", "why": "the line is one word, τρόπον, whose English stands inside the first sentence of chapter 3 ('the terms in which they state them'), after 310a16. The last word of chapter 2 is the only place that keeps the order"}
+  "310a15": {
+   "i": 1647,
+   "rule": "R2",
+   "how": "order",
+   "why": "the line is one word, τρόπον, whose English stands inside the first sentence of chapter 3 ('the terms in which they state them'), after 310a16. The last word of chapter 2 is the only place that keeps the order"
+  },
+  "271a10": {
+   "i": 174,
+   "rule": "R4",
+   "why": "ἄπειροι ἂν εἶεν = are infinite, after 'through the same two points'",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 178,
+    "w": "which pass through the",
+    "why": "περὶ τὰ αὐτὰ σημεῖα = which pass through the same two points",
+    "rule": "R1"
+   },
+   "was": 174,
+   "washow": "third"
+  },
+  "283b10": {
+   "i": 2155,
+   "rule": "R6",
+   "why": "γὰρ ἐνεργείᾳ ὄν = since then it exists in actuality; 'since' is joined to the word before",
+   "how": "vote: three of four",
+   "was": 2158,
+   "washow": "third"
+  },
+  "284b10": {
+   "i": 36,
+   "rule": "R1",
+   "why": "προσάπτειν = to apply; only Εὐθύς is left for the next sentence, so no R7",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 59,
+    "w": "At the start we",
+    "why": "προσάπτειν = to apply; after 'universe' lines 8-9 to 'way', then Εὐθὺς = At the start",
+    "rule": "R7"
+   },
+   "was": 36,
+   "washow": "third"
+  },
+  "295a10": {
+   "i": 1740,
+   "rule": "R6",
+   "why": "φερομένη διὰ τὴν δίνησιν = the so-called whirling movement, at the clause start",
+   "how": "vote: three of four",
+   "was": 1756,
+   "washow": "third"
+  },
+  "298b30": {
+   "i": 486,
+   "rule": "R1",
+   "why": "πάντα γίνεσθαι = all else has been generated",
+   "how": "vote: three of four",
+   "was": 483,
+   "washow": "third"
+  },
+  "300a1": {
+   "i": 1352,
+   "rule": "R3",
+   "why": "Τιμαίῳ διώρισται = the Timaeus explains; 'than another, as' is still the English of the line before",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 1349,
+    "w": "than another as the",
+    "why": "fraction 12/24; three words before the Timaeus",
+    "rule": "R3"
+   },
+   "was": 1352,
+   "washow": "R3 put aside: a reader and the third"
+  },
+  "306a5": {
+   "i": 569,
+   "rule": "R1",
+   "why": "ὁμοίως πάντα = all alike",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 566,
+    "w": "according to which all",
+    "why": "ἀλλ' ὁμοίως πάντα = all alike, stepping back over the link words",
+    "rule": "R1"
+   },
+   "was": 569,
+   "washow": "third"
+  },
+  "306b1": {
+   "i": 958,
+   "rule": "R3",
+   "why": "13/22 of the sentence; στοιχείου = the element",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 961,
+    "w": "body is either an",
+    "why": "column's first line; falls in πᾶν εἶναι ἢ στοιχεῖον",
+    "rule": "R3"
+   },
+   "was": 958,
+   "washow": "third"
+  },
+  "311a35": {
+   "i": 308,
+   "rule": "R7",
+   "why": "χρῆναι ποιεῖν = following, run together with ἔφαμεν (the advice which we gave); then τοὺς = to those",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 295,
+    "w": "and in so doing",
+    "why": "ποιεῖν = in so doing",
+    "rule": "R6"
+   },
+   "was": 308,
+   "washow": "third"
+  },
+  "282b1": {
+   "i": 1080,
+   "rule": "R3",
+   "how": "recount",
+   "why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good"
+  },
+  "289a1": {
+   "i": 673,
+   "rule": "R3",
+   "how": "recount",
+   "why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good"
+  }
  }
 }

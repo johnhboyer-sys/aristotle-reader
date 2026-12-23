@@ -450,10 +450,15 @@
 "chapter": "1.2",
 "i": 826,
 "rule": "R1",
-"how": "third",
-"card": null,
-"why": "συνεχές = in the sense of continuous; 'If their One is one' fills out line 9's εἰ",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "συνεχές = in the sense of continuous",
+"better": {
+"i": 829,
+"w": "of continuous it is",
+"why": "συνεχές = continuous",
+"rule": "R1"
+},
 "readers": [
 826,
 829
@@ -721,7 +726,7 @@
 221
 ],
 "third": null,
-"script": 222,
+"script": 223,
 "script_rule": "R4",
 "script_fullstop": 225,
 "script_fullstop_rule": "R4",
@@ -818,11 +823,11 @@
 {
 "n": "186b1",
 "chapter": "1.3",
-"i": 489,
+"i": 488,
 "rule": "R3",
-"how": "R3 put aside: both readers",
+"how": "recount",
 "card": null,
-"why": "the fraction falls inside οὐκ ἔσται of the line before; τοῦ ὄντος = from being",
+"why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good",
 "better": null,
 "readers": [
 482,
@@ -836,10 +841,10 @@
 "now": 460,
 "estimated": false,
 "greek": "τοῦ ὄντος)· ἔσται τι ἄρα οὐκ ὄν. οὐ δὴ ἔσται ἄλλῳ ὑπάρχον",
-"words": "from 'being' Something therefore which is",
+"words": "different from 'being' Something therefore which",
 "sent": [],
 "r3": "both",
-"at": "from 'being'. Something, therefore, which is not will"
+"at": "different from 'being'. Something, therefore, which is not"
 },
 {
 "n": "186b5",
@@ -2132,10 +2137,15 @@
 "chapter": "1.6",
 "i": 344,
 "rule": "R7",
-"how": "third",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "why": "ἀληθῆ νομίσειεν = accept; then line 34's τόν τε = both the; πρότερον = former",
-"better": null,
+"better": {
+"i": 341,
+"w": "accept both the former",
+"why": "ἀληθῆ νομίσειεν = accept, before πρότερον = former",
+"rule": "R1"
+},
 "readers": [
 344,
 341
@@ -2585,7 +2595,7 @@
 575
 ],
 "third": null,
-"script": 575,
+"script": 578,
 "script_rule": "R3",
 "script_fullstop": 575,
 "script_fullstop_rule": "R3",
@@ -2912,11 +2922,11 @@
 {
 "n": "191a23",
 "chapter": "1.8",
-"i": 6,
+"i": 0,
 "rule": "R1",
-"how": "third",
+"how": "vote: three of four",
 "card": null,
-"why": "Ὅτι = that; the chapter's English opens with line 24's λέγωμεν μετὰ ταῦτα, so the chapter-opening clause does not apply",
+"why": "chapter opening",
 "better": null,
 "readers": [
 0,
@@ -2930,12 +2940,12 @@
 "now": 0,
 "estimated": false,
 "greek": "Ὅτι δὲ μοναχῶς οὕτω λύεται καὶ ἡ τῶν ἀρχαίων",
-"words": "that the difficulty of the early",
+"words": "We will now proceed to show",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "that the difficulty of the early thinkers, as"
+"at": "We will now proceed to show that the"
 },
 {
 "n": "191a25",
@@ -4245,11 +4255,11 @@
 {
 "n": "194a30",
 "chapter": "2.2",
-"i": 564,
+"i": 567,
 "rule": "R1",
-"how": "third",
+"how": "vote: three of four",
 "card": null,
-"why": "ἔσχατον, among the first three words, = last, stepping back over 'which is'",
+"why": "τοῦτο = this stage",
 "better": null,
 "readers": [
 567,
@@ -4263,12 +4273,12 @@
 "now": 567,
 "estimated": false,
 "greek": "τοῦτο <τὸ> ἔσχατον καὶ τὸ οὗ ἕνεκα· διὸ καὶ ὁ ποιητὴς",
-"words": "which is last this stage is",
+"words": "this stage is the end or",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "which is last, this stage is the end"
+"at": "this stage is the end or 'that for"
 },
 {
 "n": "194a35",
@@ -5354,7 +5364,7 @@
 300
 ],
 "third": 300,
-"script": 305,
+"script": 306,
 "script_rule": "R4",
 "script_fullstop": 319,
 "script_fullstop_rule": "R4",
@@ -6949,10 +6959,15 @@
 "chapter": "2.9",
 "i": 590,
 "rule": "R3",
-"how": "R3 put aside: a reader and the third",
-"card": null,
-"why": "τέχνην, the line's first word, = artificial products; the fraction splits 'since a house'",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "the fraction falls inside 'since a house'; τέχνην, the line's first word, is 'artificial products'",
+"better": {
+"i": 594,
+"w": "house is of such-and-such",
+"why": "19/49 of the sentence; ἐπεὶ ἡ οἰκία = since a house",
+"rule": "R3"
+},
 "readers": [
 594,
 594
@@ -8079,10 +8094,15 @@
 "chapter": "3.4",
 "i": 143,
 "rule": "R4",
-"how": "third",
-"card": null,
-"why": "οὐχ ὡς συμβεβηκός τινι ἑτέρῳ as a whole comes after οὐσίαν and τὸ ἄπειρον; fraction 31/42",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "οὐχ ὡς συμβεβηκός comes after οὐσίαν and τὸ ἄπειρον",
+"better": {
+"i": 148,
+"w": "and not as a",
+"why": "οὐχ ὡς συμβεβηκός = not as an attribute; clause start",
+"rule": "R6"
+},
 "readers": [
 143,
 148
@@ -9319,10 +9339,15 @@
 "chapter": "3.6",
 "i": 22,
 "rule": "R7",
-"how": "third",
-"card": null,
-"why": "συμβαίνει, δῆλον = leads obviously; then line 9's πολλὰ ἀδύνατα",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "συμβαίνει, δῆλον = leads obviously; then line 9's 'to many impossible consequences'",
+"better": {
+"i": 16,
+"w": "leads obviously to many",
+"why": "συμβαίνει, δῆλον = leads obviously",
+"rule": "R2"
+},
 "readers": [
 16,
 22
@@ -9869,28 +9894,28 @@
 {
 "n": "207b1",
 "chapter": "3.7",
-"i": 40,
+"i": 45,
 "rule": "R3",
-"how": "two",
+"how": "recount",
 "card": null,
-"why": "fraction; next to 'and the infinite'",
+"why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good",
 "better": null,
 "readers": [
 40,
 40
 ],
 "third": null,
-"script": 40,
+"script": 45,
 "script_rule": "R3",
 "script_fullstop": 40,
 "script_fullstop_rule": "R3",
 "now": 39,
 "estimated": false,
 "greek": "ἐντὸς καὶ τὸ ἄπειρον, περιέχει δὲ τὸ εἶδος)· εὐλόγως δὲ καὶ",
-"words": "the matter and the infinite are",
+"words": "are contained inside what contains them",
 "sent": [],
 "r3": null,
-"at": "the matter and the infinite are contained inside"
+"at": "are contained inside what contains them, while it"
 },
 {
 "n": "207b5",
@@ -10657,10 +10682,15 @@
 "chapter": "4.1",
 "i": 973,
 "rule": "R6",
-"how": "third",
-"card": null,
-"why": "οὐ μόνον = not only (980); its clause opens with ἀπορεῖν ἀναγκαῖον of the same line",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "οὐ μόνον = not only; clause opens with ἀπορεῖν ἀναγκαῖον",
+"better": {
+"i": 980,
+"w": "place-not only as to",
+"why": "οὐ μόνον = not only, in the joined word",
+"rule": "R1"
+},
 "readers": [
 980,
 973
@@ -11073,11 +11103,11 @@
 {
 "n": "210a20",
 "chapter": "4.3",
-"i": 84,
-"rule": "R7",
-"how": "third",
+"i": 77,
+"rule": "R2",
+"how": "vote: three of four",
 "card": null,
-"why": "ἐν τῷ λόγῳ = 'in' the definition (77), then the longer 'of the specific form' = τοῦ εἴδους of line 19; the next sentence is this line's",
+"why": "ἐν τῷ λόγῳ = in the definition (of the specific form)",
 "better": null,
 "readers": [
 77,
@@ -11091,12 +11121,12 @@
 "now": 77,
 "estimated": false,
 "greek": "ἐν τῷ λόγῳ. ἔτι ὡς ἡ ὑγίεια ἐν θερμοῖς καὶ ψυχροῖς",
-"words": "As health is 'in' the hot",
+"words": "'in' the definition of the specific",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "As health is 'in' the hot and the"
+"at": "'in' the definition of the specific form. (5)"
 },
 {
 "n": "210a25",
@@ -11904,11 +11934,11 @@
 {
 "n": "212a20",
 "chapter": "4.4",
-"i": 1425,
-"rule": "R7",
-"how": "third",
+"i": 1419,
+"rule": "R2",
+"how": "vote: three of four",
 "card": null,
-"why": "πᾶς = (as a) whole, then line 19's 'it is motionless' to the sentence end; ὥστε opens the next sentence",
+"why": "πᾶς = as a whole",
 "better": null,
 "readers": [
 1419,
@@ -11922,12 +11952,12 @@
 "now": 1425,
 "estimated": false,
 "greek": "πᾶς. ὥστε τὸ τοῦ περιέχοντος πέρας ἀκίνητον πρῶτον, τοῦτ'",
-"words": "Hence we conclude that the innermost",
+"words": "as a whole it is motionless",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "Hence we conclude that the innermost motionless boundary"
+"at": "as a whole it is motionless. Hence we"
 },
 {
 "n": "212a25",
@@ -13249,10 +13279,15 @@
 "chapter": "4.8",
 "i": 853,
 "rule": "R7",
-"how": "third",
-"card": null,
-"why": "ἀήρ = air (850), then line 4's λεπτότερον = is thinner; then καὶ ἀσωματώτερον",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "ἀήρ = air, then line 4's λεπτότερον = is thinner; then καὶ ἀσωματώτερον",
+"better": {
+"i": 850,
+"w": "air is thinner and",
+"why": "ἀήρ = air",
+"rule": "R1"
+},
 "readers": [
 850,
 853
@@ -13719,10 +13754,15 @@
 "chapter": "4.8",
 "i": 2044,
 "rule": "R7",
-"how": "third",
-"card": null,
-"why": "τοῦ ἁπτοῦ = (of the) tangible, then line 19's 'is by touch' to the sentence end; ὅτι μὲν τοίνυν opens the next",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "τοῦ ἁπτοῦ = of the tangible, then line 19's 'is by touch'; ὅτι μὲν τοίνυν opens the next sentence",
+"better": {
+"i": 2038,
+"w": "of the tangible is",
+"why": "τοῦ ἁπτοῦ = of the tangible",
+"rule": "R2"
+},
 "readers": [
 2038,
 2044
@@ -14044,7 +14084,7 @@
 725
 ],
 "third": 729,
-"script": 729,
+"script": 728,
 "script_rule": "R3",
 "script_fullstop": 729,
 "script_fullstop_rule": "R3",
@@ -15781,7 +15821,7 @@
 1353
 ],
 "third": null,
-"script": 1352,
+"script": 1351,
 "script_rule": "R3",
 "script_fullstop": 1354,
 "script_fullstop_rule": "R3",
@@ -16147,7 +16187,7 @@
 64
 ],
 "third": 51,
-"script": 50,
+"script": 49,
 "script_rule": "R3",
 "script_fullstop": 47,
 "script_fullstop_rule": "R3",
@@ -18267,7 +18307,7 @@
 ],
 "third": null,
 "script": 769,
-"script_rule": "R7",
+"script_rule": "R5",
 "script_fullstop": 769,
 "script_fullstop_rule": "R7",
 "now": 769,
@@ -18725,11 +18765,11 @@
 {
 "n": "229a30",
 "chapter": "5.5",
-"i": 386,
-"rule": "R7",
-"how": "third",
+"i": 380,
+"rule": "R1",
+"how": "vote: three of four",
 "card": null,
-"why": "εἰς ὑγίειαν = to health; then line 29's 'is distinct, I mean' (οὐ ταὐτό, λέγω δέ)",
+"why": "εἰς ὑγίειαν = 'to health'",
 "better": null,
 "readers": [
 380,
@@ -18743,12 +18783,12 @@
 "now": 380,
 "estimated": false,
 "greek": "εἰς ὑγίειαν τῷ ἐκ νόσου καὶ τὸ ἐξ ὑγιείας τῷ εἰς νόσον. ἐπεὶ",
-"words": "from 'from disease' and 'from health'",
+"words": "'to health' is distinct I mean",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "from 'from disease', and 'from health' from 'to"
+"at": "'to health' is distinct, I mean, from 'from"
 },
 {
 "n": "229b1",
@@ -19080,7 +19120,7 @@
 554
 ],
 "third": 554,
-"script": 549,
+"script": 547,
 "script_rule": "R4",
 "script_fullstop": 548,
 "script_fullstop_rule": "R4",
@@ -20089,10 +20129,15 @@
 "chapter": "6.2",
 "i": 665,
 "rule": "R3",
-"how": "R3 put aside: a reader and the third",
-"card": null,
-"why": "'which is less than GD' after it is line 232b33 (τὴν ἐλάττω); the rest of this line, ἐπεὶ δὲ τὸ βραδύτερον, starts at 'And since'",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "the words after 659 are the line before (τὴν ἐλάττω δίεισιν); all the rest of this line starts at 665, as in R7",
+"better": {
+"i": 659,
+"w": "say which is less",
+"why": "3/5 of ἔστω οὖν ἐφ' ἧς ΓΚ = GK, say",
+"rule": "R3"
+},
 "readers": [
 659,
 659
@@ -21114,11 +21159,11 @@
 {
 "n": "235a30",
 "chapter": "6.4",
-"i": 903,
-"rule": "R7",
-"how": "third",
+"i": 900,
+"rule": "R1",
+"how": "vote: three of four",
 "card": null,
-"why": "ΓΕ = GE; then 'we may' is line 28's ἔστι; λέγειν ὅτι = argue that",
+"why": "ΓΕ, λέγειν",
 "better": null,
 "readers": [
 900,
@@ -21132,12 +21177,12 @@
 "now": 900,
 "estimated": false,
 "greek": "ΓΕ, λέγειν ὅτι τὸ ὅλον ἔσται κατὰ τὴν ὅλην (εἰ γὰρ ἄλλο,",
-"words": "argue that the whole being-in-motion will",
+"words": "GE we may argue that the",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "argue that the whole being-in-motion will correspond to"
+"at": "GE, we may argue that the whole being-in-motion"
 },
 {
 "n": "235a35",
@@ -22220,10 +22265,15 @@
 "chapter": "6.7",
 "i": 25,
 "rule": "R1",
-"how": "third",
-"card": null,
-"why": "ἐστιν πεπερασμένην κινεῖσθαι = it is ... that a thing should undergo a finite motion; earlier words are the fewer",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "ἐστιν πεπερασμένην κινεῖσθαι = it is ... that a thing should undergo a finite motion",
+"better": {
+"i": 32,
+"w": "undergo a finite motion",
+"why": "πεπερασμένην κινεῖσθαι = undergo a finite motion; ἐστιν belongs to 'impossible' before; own and earlier words are then equal, so R7 does not move it",
+"rule": "R1"
+},
 "readers": [
 25,
 32
@@ -23060,10 +23110,15 @@
 "chapter": "6.9",
 "i": 207,
 "rule": "R5",
-"how": "third",
-"card": null,
-"why": "μέγεθος = spaces, with 12 words of line 19 after it; next clause μὴ καταλαμβάνεσθαι = is not overtaken, 'The result of the argument' being line 21",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "μέγεθος = spaces, one word, with 12 words of line 19 after it; next clause μὴ καταλαμβάνεσθαι = is not overtaken",
+"better": {
+"i": 198,
+"w": "The result of the",
+"why": "μέγεθος = spaces, one closing word with twelve earlier words after it; next clause opens at 'The result'",
+"rule": "R5"
+},
 "readers": [
 207,
 198
@@ -23482,11 +23537,11 @@
 {
 "n": "240b20",
 "chapter": "6.10",
-"i": 222,
-"rule": "R7",
-"how": "third",
+"i": 215,
+"rule": "R1",
+"how": "vote: three of four",
 "card": null,
-"why": "οὐκ ἐνδέχεται = it cannot; then 'be in motion of itself' is lines 18-19 (κινεῖσθαι, καθ' αὑτό)",
+"why": "οὐκ ἐνδέχεται = it cannot",
 "better": null,
 "readers": [
 215,
@@ -23500,12 +23555,12 @@
 "now": 214,
 "estimated": false,
 "greek": "οὐκ ἐνδέχεται. μεταβαλλέτω γὰρ ἐκ τοῦ ΑΒ εἰς τὸ ΒΓ,",
-"words": "For suppose that it is changing",
+"words": "it cannot be in motion of",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "For suppose that it is changing from AB"
+"at": "it cannot be in motion of itself. For"
 },
 {
 "n": "240b25",
@@ -24474,28 +24529,28 @@
 {
 "n": "244a1",
 "chapter": "7.2",
-"i": 561,
+"i": 562,
 "rule": "R3",
-"how": "R3 put aside: both readers",
+"how": "recount",
 "card": null,
-"why": "the fraction falls in line 243b20's 'is in doing so being either pulled'; ὠθούμενον = pushed",
+"why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good",
 "better": null,
 "readers": [
 555,
 555
 ],
 "third": null,
-"script": 560,
+"script": 562,
 "script_rule": "R3",
 "script_fullstop": 563,
 "script_fullstop_rule": "R3",
 "now": 618,
 "estimated": false,
 "greek": "ὠθούμενον ἢ δινούμενον, ὥστε κοινή ἐστιν ἁπασῶν τῶν τριῶν ἡ",
-"words": "pushed or twirled thus carrying belongs",
+"words": "or twirled thus carrying belongs to",
 "sent": [],
 "r3": "both",
-"at": "pushed or twirled; thus carrying belongs to all"
+"at": "or twirled; thus carrying belongs to all the"
 },
 {
 "n": "244a5",
@@ -26319,10 +26374,15 @@
 "chapter": "8.1",
 "i": 7,
 "rule": "R1",
-"how": "third",
-"card": null,
-"why": "Πότερον γέγονέ ποτε = Was there ever a becoming; the sentence before has no Greek",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "Πότερον γέγονέ ποτε = Was there ever a becoming; the words before are the translators' addition",
+"better": {
+"i": 0,
+"w": "It remains to consider",
+"why": "chapter opening; πότερον brought in by the 'following question' frame",
+"rule": "R1"
+},
 "readers": [
 0,
 7
@@ -27313,10 +27373,15 @@
 "chapter": "8.2",
 "i": 652,
 "rule": "R7",
-"how": "third",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "why": "πρότερον = first, then line 9's 'at rest'; μετὰ ταῦτα βαδίζει = and afterwards walks",
-"better": null,
+"better": {
+"i": 645,
+"w": "thus an animal is",
+"why": "πρότερον = first; the clause opens with γάρ = thus",
+"rule": "R6"
+},
 "readers": [
 645,
 652
@@ -32495,10 +32560,15 @@
 "chapter": "8.10",
 "i": 164,
 "rule": "R1",
-"how": "third",
-"card": null,
-"why": "τῇ Ε = to E; 'continuing to add' is line 19's προστιθείς; too few own words follow 'use up' for R7",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "τῇ Ε = to E",
+"better": {
+"i": 160,
+"w": "by continuing to add",
+"why": "τῇ Ε = by continuing to add to E, the verb supplied",
+"rule": "R1"
+},
 "readers": [
 160,
 164

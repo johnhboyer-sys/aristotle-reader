@@ -12,10 +12,11 @@ if '--contested' in sys.argv:            # after the end check: every number tha
     N = int(sys.argv[sys.argv.index('--contested') + 1]); op = {c['greek'][0][0] for c in C.values()}
     allp = [r for r in R if r['greek'] and r['how'] != 'order' and not r['card'] and (r['how'] == 'third' or r['how'].startswith('R3 put aside: a reader') or r['n'] in op and r['i'])]
     sets = [allp[q * len(allp) // N:(q + 1) * len(allp) // N] for q in range(N)]
+elif '--numbers' in sys.argv: allp = [r for r in R if r['n'] in sys.argv[sys.argv.index('--numbers') + 1].split(',')]; N = 1; sets = [allp]
 else: sets = None
 pick = sets and allp or g.sample([r for r in R if not r['card'] and r['greek']], N); pick.sort(key=lambda r: R.index(r)); json.dump(pick, open(f, 'w'), ensure_ascii=False); out = []
 for r in pick:
-    c = C[r['chapter']]; ws = c['words']; L = [x[0] for x in c['greek']]; j = L.index(T[r['n']]['line']); lo = max(0, r['i'] - g.randint(90, 170)); hi = min(len(ws), r['i'] + g.randint(90, 170)); e, p = '', c['wstart'][lo]
+    c = C[r['chapter']]; ws = c['words']; L = [x[0] for x in c['greek']]; j = L.index(T[r['n']]['line']); wide = 120 if '--numbers' in sys.argv else 0; lo = max(0, r['i'] - wide - g.randint(90, 170)); hi = min(len(ws), r['i'] + wide + g.randint(90, 170)); e, p = '', c['wstart'][lo]
     for i in range(lo, hi): e += c['raw'][p:c['wstart'][i]] + (f'‹{i}›' if i % 5 == 0 or i == lo else ''); p = c['wstart'][i]
     e += c['raw'][p:c['wend'][hi - 1]]; s = c['greek'][j][3]
     out.append('\n'.join([f"## {r['n']}   (chapter {r['chapter']}){'   COLUMN START' if r['n'].endswith(('a1', 'b1')) else ''}", ''] + [('* ' if q == j else '  ') + f'{L[q].replace("~2", "")}  {c["greek"][q][1]}' for q in range(max(0, j - 6), min(len(L), j + 7))] + ['', f'Sentence count: [s {s[0]}/{s[1]}]', '', ('… ' if lo else '') + e + (' …' if hi < len(ws) else ''), '']))

@@ -1340,10 +1340,15 @@
 "chapter": "1.4",
 "i": 174,
 "rule": "R4",
-"how": "third",
-"card": null,
-"why": "ἄπειροι ἂν εἶεν = are infinite in number, after 'which pass through the same two points'; δ' = while",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "ἄπειροι ἂν εἶεν = are infinite, after 'through the same two points'",
+"better": {
+"i": 178,
+"w": "which pass through the",
+"why": "περὶ τὰ αὐτὰ σημεῖα = which pass through the same two points",
+"rule": "R1"
+},
 "readers": [
 178,
 174
@@ -5768,11 +5773,11 @@
 {
 "n": "282b1",
 "chapter": "1.12",
-"i": 1078,
+"i": 1080,
 "rule": "R3",
-"how": "R3 put aside: a reader and the third",
+"how": "recount",
 "card": null,
-"why": "the line opens with the first ἀΐδιον, after 'anything ungenerated'; 1083 is the second ἀΐδιον",
+"why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good",
 "better": null,
 "readers": [
 1083,
@@ -5786,13 +5791,13 @@
 "now": 1085,
 "estimated": false,
 "greek": "ἀΐδιον, εἴτε ἄφθαρτον, ἀΐδιον. Δῆλον δὲ καὶ ἐκ τοῦ",
-"words": "is eternal and anything indestructible is",
+"words": "and anything indestructible is eternal This",
 "sent": [
 "differ",
 "objection"
 ],
 "r3": "one",
-"at": "is eternal and anything indestructible is eternal. This"
+"at": "and anything indestructible is eternal. This is clear"
 },
 {
 "n": "282b5",
@@ -6189,11 +6194,11 @@
 {
 "n": "283b10",
 "chapter": "1.12",
-"i": 2158,
-"rule": "R1",
-"how": "third",
+"i": 2155,
+"rule": "R6",
+"how": "vote: three of four",
 "card": null,
-"why": "ἐνεργείᾳ = in actuality; 'then it exists' is mostly ὑπάρχει of line 9",
+"why": "γὰρ ἐνεργείᾳ ὄν = since then it exists in actuality; 'since' is joined to the word before",
 "better": null,
 "readers": [
 2155,
@@ -6207,12 +6212,12 @@
 "now": 2162,
 "estimated": true,
 "greek": "γὰρ ἐνεργείᾳ ὄν), ἀλλὰ τοῦ πέρυσιν καὶ ἐν τῷ παρελθόντι",
-"words": "in actuality-but of not existing last",
+"words": "then it exists in actuality-but of",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "in actuality-but of not existing last year or"
+"at": "then it exists in actuality-but of not existing"
 },
 {
 "n": "283b15",
@@ -6609,10 +6614,15 @@
 "chapter": "2.2",
 "i": 36,
 "rule": "R1",
-"how": "third",
-"card": null,
-"why": "προσάπτειν = to apply; only Εὐθύς is left for the next sentence, too little for R7",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "προσάπτειν = to apply; only Εὐθύς is left for the next sentence, so no R7",
+"better": {
+"i": 59,
+"w": "At the start we",
+"why": "προσάπτειν = to apply; after 'universe' lines 8-9 to 'way', then Εὐθὺς = At the start",
+"rule": "R7"
+},
 "readers": [
 59,
 36
@@ -8381,16 +8391,16 @@
 "chapter": "2.6",
 "i": 673,
 "rule": "R3",
-"how": "R3 put aside: both readers",
+"how": "recount",
 "card": null,
-"why": "falls in line 34's English (κινηθῆναι τὸν οὐρανόν); ἐν ὁτῳοῦν χρόνῳ = in any and every time",
+"why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good",
 "better": null,
 "readers": [
 665,
 683
 ],
 "third": null,
-"script": 665,
+"script": 673,
 "script_rule": "R3",
 "script_fullstop": 669,
 "script_fullstop_rule": "R3",
@@ -10916,11 +10926,11 @@
 {
 "n": "295a10",
 "chapter": "2.13",
-"i": 1756,
-"rule": "R7",
-"how": "third",
+"i": 1740,
+"rule": "R6",
+"how": "vote: three of four",
 "card": null,
-"why": "δίνησιν = the so-called whirling movement; then mostly line 9's words (by which its parts came together, was also constrained) to the sentence end; ταύτην τὴν αἰτίαν = the form of causation",
+"why": "φερομένη διὰ τὴν δίνησιν = the so-called whirling movement, at the clause start",
 "better": null,
 "readers": [
 1740,
@@ -10934,12 +10944,12 @@
 "now": 1740,
 "estimated": false,
 "greek": "μέσον φερομένη διὰ τὴν δίνησιν· ταύτην γὰρ τὴν αἰτίαν πάντες",
-"words": "The form of causation supposed they",
+"words": "the so-called 'whirling' movement by which",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "(The form of causation supposed they all borrow"
+"at": "the so-called 'whirling' movement by which its parts"
 },
 {
 "n": "295a15",
@@ -12469,11 +12479,11 @@
 {
 "n": "298b30",
 "chapter": "3.1",
-"i": 483,
+"i": 486,
 "rule": "R1",
-"how": "third",
+"how": "vote: three of four",
 "card": null,
-"why": "φασι = maintained, earliest of πάντα γίνεσθαί φασι",
+"why": "πάντα γίνεσθαι = all else has been generated",
 "better": null,
 "readers": [
 486,
@@ -12487,12 +12497,12 @@
 "now": 486,
 "estimated": false,
 "greek": "πάντα γίνεσθαί φασι καὶ ῥεῖν, εἶναι δὲ παγίως οὐθέν, ἓν",
-"words": "maintained was that all else has",
+"words": "all else has been generated and",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "maintained was that all else has been generated"
+"at": "all else has been generated and, as they"
 },
 {
 "n": "299a1",
@@ -12865,10 +12875,15 @@
 "chapter": "3.1",
 "i": 1352,
 "rule": "R3",
-"how": "R3 put aside: a reader and the third",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "why": "Τιμαίῳ διώρισται = the Timaeus explains; 'than another, as' is still the English of the line before",
-"better": null,
+"better": {
+"i": 1349,
+"w": "than another as the",
+"why": "fraction 12/24; three words before the Timaeus",
+"rule": "R3"
+},
 "readers": [
 1349,
 1349
@@ -15215,10 +15230,15 @@
 "chapter": "3.7",
 "i": 569,
 "rule": "R1",
-"how": "third",
-"card": null,
-"why": "ὁμοίως πάντα = all alike; 'according to which' leans on κατὰ τὴν αἴσθησιν, line 4",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "ὁμοίως πάντα = all alike",
+"better": {
+"i": 566,
+"w": "according to which all",
+"why": "ἀλλ' ὁμοίως πάντα = all alike, stepping back over the link words",
+"rule": "R1"
+},
 "readers": [
 566,
 569
@@ -15373,10 +15393,15 @@
 "chapter": "3.7",
 "i": 958,
 "rule": "R3",
-"how": "third",
-"card": null,
-"why": "13/22 of the sentence; it falls on στοιχείου = the element",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "13/22 of the sentence; στοιχείου = the element",
+"better": {
+"i": 961,
+"w": "body is either an",
+"why": "column's first line; falls in πᾶν εἶναι ἢ στοιχεῖον",
+"rule": "R3"
+},
 "readers": [
 958,
 961
@@ -17345,10 +17370,15 @@
 "chapter": "4.4",
 "i": 308,
 "rule": "R7",
-"how": "third",
-"card": null,
-"why": "ποιεῖν = in so doing; then mostly line 34's ὅπερ ἔφαμεν (we shall be following ... which we gave); τοὺς = to those",
-"better": null,
+"how": "vote: split",
+"card": "split",
+"why": "χρῆναι ποιεῖν = following, run together with ἔφαμεν (the advice which we gave); then τοὺς = to those",
+"better": {
+"i": 295,
+"w": "and in so doing",
+"why": "ποιεῖν = in so doing",
+"rule": "R6"
+},
 "readers": [
 308,
 295

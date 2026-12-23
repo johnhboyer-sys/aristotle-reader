@@ -1,0 +1,389 @@
+[
+ {
+  "n": "206a10",
+  "i": 16,
+  "w": "leads obviously to many",
+  "rule": "R2",
+  "why": "συμβαίνει δῆλον = leads obviously; after it line 9's words are only half (many impossible consequences), else 22 'there will be'",
+  "span": null,
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "206b20",
+  "i": 675,
+  "w": "every determinate magnitude is",
+  "rule": "R1",
+  "why": "παντὸς ὡρισμένου = every determinate magnitude",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "207a35",
+  "i": 23,
+  "w": "but that there should",
+  "rule": "R6",
+  "why": "ἐπὶ τὴν διαίρεσιν = in the direction of division (34); its clause opens with δέ and εἶναι = but that there should be",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "209a30",
+  "i": 980,
+  "w": "place-not only as to",
+  "rule": "R1",
+  "why": "οὐ μόνον = not only; 'not' is joined to 'place' in one word",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "210a20",
+  "i": 77,
+  "w": "'in' the definition of",
+  "rule": "R2",
+  "why": "ἐν τῷ λόγῳ = in the definition; 'of the specific form' there only fills out λόγῳ",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "211a1",
+  "i": 46,
+  "w": "is the place Place",
+  "rule": "R3",
+  "why": "8/58 of We assume ... or down",
+  "span": [
+   35,
+   116
+  ],
+  "free": false,
+  "objection": {
+   "i": 42,
+   "w": "that of which it",
+   "why": "ἐκεῖνο οὗ τόπος ἐστί = that of which it is the place; the fraction falls inside this phrase"
+  }
+ },
+ {
+  "n": "211a20",
+  "i": 337,
+  "w": "e g the parts",
+  "rule": "R7",
+  "why": "καθ' αὑτό = by its own nature (328); then line 19's 'is capable of being moved'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "211a35",
+  "i": 595,
+  "w": "it is not moved",
+  "rule": "R7",
+  "why": "ὄν = is (590); then line 34's 'in continuity with another'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "211b10",
+  "i": 750,
+  "w": "it obviously cannot be",
+  "rule": "R7",
+  "why": "τὰ τρία = Three (747), then line 9's 'of these'; 747, the sentence start, is as good",
+  "span": null,
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "212a10",
+  "i": 1278,
+  "w": "the displacement of the",
+  "rule": "R1",
+  "why": "τὴν μετάστασιν = the displacement",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "212a20",
+  "i": 1419,
+  "w": "as a whole it",
+  "rule": "R2",
+  "why": "πᾶς = as a whole; line 19's 'it is motionless' is only half of what follows, else 1425 'Hence we conclude'",
+  "span": null,
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "213a30",
+  "i": 247,
+  "w": "what has nothing in",
+  "rule": "R1",
+  "why": "ἐν ᾧ = what has ... in it",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "214b12",
+  "i": 4,
+  "w": "that there is no",
+  "rule": "R1",
+  "why": "Ὅτι οὐκ ἔστιν = that there is no; the chapter's English opens with line 13's λέγωμεν πάλιν",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "214b30",
+  "i": 284,
+  "w": "that not a single",
+  "rule": "R7",
+  "why": "μᾶλλον = rather (269); then mostly lines 28-29's words, the last being 'is the opposite'",
+  "span": null,
+  "free": false,
+  "objection": {
+   "i": 276,
+   "w": "if one studies the",
+   "why": "ἄν τις ἐπισκοπῇ = if one studies the matter, this line's own words, are passed over"
+  }
+ },
+ {
+  "n": "215a20",
+  "i": 621,
+  "w": "anywhere for why should",
+  "rule": "R2",
+  "why": "που = anywhere",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "215b5",
+  "i": 850,
+  "w": "air is thinner and",
+  "rule": "R1",
+  "why": "ἀήρ = air; only 'thinner' after it is line 4's",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "216b20",
+  "i": 2038,
+  "w": "of the tangible is",
+  "rule": "R2",
+  "why": "τοῦ ἁπτοῦ = of the tangible; line 19's 'is by touch' is only half of what follows, else 2044 'It is clear'",
+  "span": null,
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "216b35",
+  "i": 180,
+  "w": "the void turns out",
+  "rule": "R1",
+  "why": "τὸ κενόν = the void, αἴτιον = a condition; line 34's words mixed in are about half, else 192 'but only of'",
+  "span": null,
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "217b1",
+  "i": 729,
+  "w": "can become more hot",
+  "rule": "R3",
+  "why": "19/91 of For as the same matter ... not present; next to μᾶλλον θερμόν = become more hot",
+  "span": [
+   704,
+   821
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "218a5",
+  "i": 153,
+  "w": "or some of its",
+  "rule": "R2",
+  "why": "ἢ ἔνια = or some; fewer than three own words follow 'of its parts', so no R7",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "218a10",
+  "i": 231,
+  "w": "it always remain one",
+  "rule": "R6",
+  "why": "ἓν καὶ ταὐτόν = one and the same (234); clause opens after the dash with ἀεὶ διαμένει",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "218b10",
+  "i": 683,
+  "w": "we must consider this",
+  "rule": "R7",
+  "why": "ὁ χρόνος = time (670); then mostly line 9's words to 'change'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "219a30",
+  "i": 535,
+  "w": "time-we may assume this",
+  "rule": "R7",
+  "why": "δοκεῖ = is thought (531); then line 29's 'to be time'; 'we' is joined to 'time' in one word",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "220a10",
+  "i": 1216,
+  "w": "with the point for",
+  "rule": "R7",
+  "why": "καὶ τοῦτο = Here, too (1210); then line 9's 'there is a correspondence'; 1210, the sentence start, is as good",
+  "span": null,
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "221b30",
+  "i": 1308,
+  "w": "in time for there",
+  "rule": "R2",
+  "why": "χρόνῳ = in time",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "222b10",
+  "i": 532,
+  "w": "time which is not",
+  "rule": "R2",
+  "why": "χρόνου = time; if τό is taken as 'the part', 528",
+  "span": null,
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "223a1",
+  "i": 51,
+  "w": "into the condition in",
+  "rule": "R3",
+  "why": "21/47 of for the distinction ... straight line; lands on εἰς τὸ ὑποκείμενον",
+  "span": [
+   18,
+   90
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223a20",
+  "i": 285,
+  "w": "for they are all",
+  "rule": "R6",
+  "why": "πάντα = all (288); clause opens with γάρ = for",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "223b1",
+  "i": 482,
+  "w": "movement not of any",
+  "rule": "R3",
+  "why": "5/9 of And so it is ... kind of it; one word past συνεχοῦς = continuous",
+  "span": [
+   473,
+   489
+  ],
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "224a25",
+  "i": 54,
+  "w": "in statements which refer",
+  "rule": "R1",
+  "why": "λέγεται κατὰ μέρη = in statements which refer to part",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "224a35",
+  "i": 254,
+  "w": "further we have c",
+  "rule": "R1",
+  "why": "ἔτι = further",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "224b1",
+  "i": 274,
+  "w": "which and e that",
+  "rule": "R3",
+  "why": "25/34 of We have, then ... to something",
+  "span": [
+   227,
+   290
+  ],
+  "free": false,
+  "objection": {
+   "i": 279,
+   "w": "which it proceeds for",
+   "why": "ὅ = which it proceeds; the fraction falls in ἐξ οὗ, the line before"
+  }
+ },
+ {
+  "n": "225a25",
+  "i": 1196,
+  "w": "yet that which is",
+  "rule": "R7",
+  "why": "μὴ λευκόν = not-white (1191); then line 24's 'might be a man'",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "226a25",
+  "i": 873,
+  "w": "Quantity and Place for",
+  "rule": "R1",
+  "why": "ποσόν = Quantity",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "226b20",
+  "i": 16,
+  "w": "'contiguous' and 'continuous' and",
+  "rule": "R1",
+  "why": "τὸ ἐχόμενον = contiguous",
+  "span": null,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "226b25",
+  "i": 81,
+  "w": "if it changes continuously",
+  "rule": "R6",
+  "why": "φύσιν συνεχῶς μεταβάλλον = changes continuously in a natural manner; clause starts at 'if'",
+  "span": null,
+  "free": false,
+  "objection": null
+ }
+]

@@ -6,7 +6,8 @@ python3 -I prep.py --work Phys --books 8 --translator Hardie --dist DIST --repo 
   --rules  docs/level-columns of claude/level-space, unpacked. The rule code is read from there, not copied.
 
 A Greek sentence ends at a full stop, U+0387 or U+037E. The rule code as it stands looks for U+00B7 and U+003B, so there only
-a full stop ends one. ticks.json has the script's place both ways: `rules` (every stop) and `rules_dot` (full stop only)."""
+a full stop ends one. A stop after a closing bracket or quotation mark counts too (a finding of the Politics audit; the first readers' packets
+here went out without it, see REPORT.md). ticks.json has the script's place both ways: `rules` (every stop) and `rules_dot` (full stop only)."""
 import argparse, bisect, collections, glob, hashlib, json, os, re, subprocess, sys, unicodedata
 ap = argparse.ArgumentParser()
 for x in ('work', 'books', 'translator', 'dist', 'repo', 'rules', 'out'): ap.add_argument('--' + x, required=True)
@@ -23,7 +24,7 @@ WRE = re.compile(r"[A-Za-z’'-]+"); FN = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]
 exec(part(co, 'def rebuild', 'def load_units'))
 CTX = {}; WORK = lambda c: WK
 exec(part(r3, 'END = ', 'def run_rule')); exec(part(r3, 'def frac_rule', 'def main')); exec(part(ru, 'def ctx(c)', '# ---- cases for every tick'))
-DOT = END; ALL = re.compile("\\s*[.\u00b7\u0387;\u037e:]"); assert not DOT.match('\u0387') and not DOT.match('\u037e') and ALL.match('\u0387') and ALL.match('\u037e')
+DOT = END; ALL = re.compile("[\\s)\\]\"'\u201d\u2019\u00bb\u203a>]*[.\u00b7\u0387;\u037e:]"); assert not DOT.match('\u0387') and not DOT.match('\u037e') and ALL.match('\u0387') and ALL.match(')\u037e')
 TXT = {}
 def linetext(work): return TXT                  # the chapter's own lines, a line printed twice kept apart
 PUNCT = re.compile(r"[.;:,?!—–\n(\"“‘]"); STRONG = re.compile(r"[.;:?!—–\n]")
