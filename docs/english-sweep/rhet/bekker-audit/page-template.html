@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bekker ticks — Rhetoric</title>
+<meta name="claude:search" content="A ruling page of cards, each a Greek line of the Rhetoric beside the English of Roberts or Freese, with two places where the line could begin marked A and B. The reader picks one or taps another word.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Gentium+Book+Plus:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141311);--ink:light-dark(#1b1a17,#ebe6dc);--mut:light-dark(#6b665c,#9b958a);--line:light-dark(#d8d2c6,#34312c);--red:light-dark(#c2402a,#e8604a);--card:light-dark(#fffdf8,#1c1b18);--pick:light-dark(#1b1a17,#ebe6dc);--a:light-dark(#2f6f8f,#5fa8cc);--b:light-dark(#8a5a1c,#d19a4a);--abg:light-dark(#dcebf3,#1d3442);--bbg:light-dark(#f3e6d0,#40301a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Gentium Book Plus",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px);max-width:820px;margin:0 auto}
+h1{font:600 clamp(30px,6vw,44px)/1.05 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;margin:0}
+.count{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px);font:500 18px Oswald,sans-serif;color:var(--red)}
+.count span{max-width:820px;margin:0 auto;display:block}
+.case{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 22px}
+.tr{font:12px/1.2 sans-serif;color:#777;margin:-4px 0 8px}
+.key{font:600 24px/1 Oswald,sans-serif;color:var(--red);margin:0 0 8px}
+.gr{font-size:20px;line-height:1.4;margin:0}
+.ctx{font-size:14.5px;color:var(--mut);line-height:1.35;margin:0}
+.en{margin:14px 0;padding-top:12px;border-top:1px solid var(--line);line-height:2.1}
+.mk{font:600 13px/1 Oswald,sans-serif;padding:3px 6px 2px;border-radius:4px;margin:0 3px;vertical-align:super;border:1px solid;display:inline-block}
+.mk.A{color:var(--a);background:var(--abg)}.mk.B{color:var(--b);background:var(--bbg)}
+.opts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:14px}.opt b{font:600 13px/1 Oswald,sans-serif;padding:3px 6px 2px;border-radius:4px;border:1px solid;margin-right:8px;flex:none}.opt b.A{color:var(--a);background:var(--abg)}.opt b.B{color:var(--b);background:var(--bbg)}@media(max-width:600px){.opts{grid-template-columns:1fr}}
+.w{border-radius:3px}.case.pick .w{cursor:pointer;text-decoration:underline dotted var(--mut);text-underline-offset:4px}
+.case.pick .w:hover{background:var(--line)}.w.start{background:var(--red);color:var(--bg);padding:1px 3px}
+.case.pick .en{outline:2px dashed var(--red);outline-offset:6px;border-radius:6px}
+.opt{all:unset;cursor:pointer;box-sizing:border-box;min-height:52px;display:flex;align-items:center;justify-content:center;text-align:center;border:1.5px solid var(--line);border-radius:10px;font:500 18px/1.25 Oswald,sans-serif;padding:6px 10px;background:var(--bg)}
+.opt:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.opt[aria-pressed=true]{border-color:var(--pick);box-shadow:0 0 0 2px var(--pick)}
+.saved{font-size:15px;color:var(--mut);min-height:1.4em;margin-top:8px}
+.foot{font-size:15px;color:var(--mut)}
+/*CTX-CSS*/
+.ctxl{display:flex;gap:8px;align-items:baseline;margin:0}
+.ctxl .ln{flex:none;width:3.6em;text-align:right;font:11px/1 sans-serif;color:var(--mut);opacity:.8;font-variant-numeric:tabular-nums}
+.ctxl .lt{flex:1;min-width:0}
+.ctxl.gr{margin:3px 0}.ctxl.gr .ln{color:var(--ink);opacity:1;font-weight:600}
+/*CTX-CSS-END*/
+.case.side{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(12px,3vw,32px);margin-inline:min(0px,calc((100% - min(1100px,94vw))/2))}.case.side>*{grid-column:1/-1}.case.side>.gcol{grid-column:1}.case.side>.en{grid-column:2;margin:0;padding:0;border:0;line-height:1.75}@media(max-width:600px){.case.side{padding:12px 10px}.case.side .ctxl{gap:5px}.case.side .ctxl .ln{width:1.4em}.case.side .gr{font-size:17px}.case.side>.en{font-size:15.5px}}
+/*GW-CSS*/
+.gw{cursor:pointer;border-radius:3px;padding:4px 3px;margin:0 -3px;-webkit-tap-highlight-color:transparent}
+.case .gr{line-height:1.55}.case .ctx{line-height:1.65}
+.gw:hover,.gw.on{background:var(--line)}
+.gw:focus-visible{outline:2px solid var(--red);outline-offset:0}
+.pop{position:absolute;z-index:5;width:min(300px,calc(100vw - 16px));background:var(--card);color:var(--ink);border:1px solid var(--mut);border-radius:10px;padding:10px 12px;box-shadow:0 6px 22px #0004;font:15px/1.35 sans-serif}
+.pop .g{font:20px/1.2 "Gentium Book Plus",Georgia,serif}
+.pop .e+.e{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.pop .p{color:var(--mut);font-size:13px}.pop .n{color:var(--mut)}
+/*GW-CSS-END*/
+</style>
+</head>
+<body>
+<div class="count"><span id="count">0 / /*N*/0</span></div>
+<section class="band">
+  <h1>Bekker ticks — Rhetoric</h1>
+  <p class="foot" style="margin:10px 0 0"><!--INTRO--></p>
+  <div id="cs" style="margin-top:20px"></div>
+  <p class="foot" id="dbnote"></p>
+</section>
+<script>
+{
+const D = /*DATA*/[];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+/*CTX-JS*/
+const gl = (n, t, cls) => `<p class="ctxl ${cls}"><span class="ln">${esc(n)}</span><span class="lt">${gk(t)}</span></p>`;
+/*CTX-JS-END*/
+const LX = /*LX*/{};
+/*GW-JS*/
+const GW = /[̀-ΆΈ-Ͽἀ-ᾼι-῿]+['’ʼ᾽]?/g;
+const gk = t => { let o = '', at = 0; for (const m of t.matchAll(GW)) { o += esc(t.slice(at, m.index)) + `<span class="gw" role="button" tabindex="0" data-f="${esc(m[0].replace(/[’ʼ᾽]/, "'"))}">${esc(m[0])}</span>`; at = m.index + m[0].length; } return o + esc(t.slice(at)); };
+/*GW-JS-END*/
+const cs = document.getElementById('cs');
+cs.innerHTML = D.map(c => `<div class="case side" data-q="${esc(c.id)}"><div class="key">${esc(c.n)}</div><div class="tr">${esc(c.tr)}</div>
+<div class="gcol">${c.before.map(x => gl(x.n, x.t, 'ctx')).join('')}${gl(c.ln, c.greek, 'gr')}${c.after.map(x => gl(x.n, x.t, 'ctx')).join('')}
+</div><div class="en">… ${c.w.map(([g, w, i]) => esc(g) + (i === c.a[0] ? '<span class="mk A">A</span>' : i === c.b[0] ? '<span class="mk B">B</span>' : '') + `<span class="w" data-w="${i}">${esc(w)}</span>`).join('')} …</div>
+<div class="opts"><button class="opt" type="button" data-k="A" aria-pressed="false"><b class="A">A</b>${esc(c.a[1])}</button><button class="opt" type="button" data-k="B" aria-pressed="false"><b class="B">B</b>${esc(c.b[1])}</button><button class="opt" type="button" data-k="neither" aria-pressed="false">Another word</button></div>
+<div class="saved" aria-live="polite"></div></div>`).join('');
+const cnt = () => { const n = cs.querySelectorAll('.opt[aria-pressed=true]').length; document.getElementById('count').textContent = n + ' / ' + D.length; };
+const show = (qid, k, msg, w) => { const box = cs.querySelector(`[data-q="${qid}"]`); box.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.k === k))); box.classList.toggle('pick', k === 'neither' && w == null); box.querySelectorAll('.w.start').forEach(x => x.classList.remove('start')); if (k === 'neither' && w != null) box.querySelector(`.w[data-w="${w}"]`)?.classList.add('start'); box.querySelector('.saved').textContent = msg; cnt(); };
+const card = id => D.find(c => c.id === id);
+const save = async (qid, rec, msg) => {
+  const c = card(qid), k = rec.choice, q = k === 'A' ? c.a : k === 'B' ? c.b : null;
+  const out = { choice: q ? k : 'C', i: q ? q[0] : rec.word, word: q ? q[1] : rec.text, at: new Date().toISOString() };
+  if (!db) return show(qid, k, 'Not saved: sign in on claude.ai to save.', rec.word);
+  try { await db.doc('answers/' + qid).set(out); show(qid, k, msg, rec.word); } catch { show(qid, k, 'Could not save. Tap again.', rec.word); }
+};
+let db = null;
+const note = document.getElementById('dbnote');
+cs.addEventListener('click', async e => {
+  const wd = e.target.closest('.case.pick .w');
+  if (wd) { const qid = wd.closest('.case').dataset.q, n = +wd.dataset.w; return save(qid, { choice: 'neither', word: n, text: wd.textContent }, 'Saved: line starts at “' + wd.textContent + '”.'); }
+  const b = e.target.closest('.opt'); if (!b) return;
+  const qid = b.closest('.case').dataset.q, k = b.dataset.k;
+  if (k === 'neither') return show(qid, k, 'Tap the word where the line starts.');
+  save(qid, { choice: k }, 'Saved.');
+});
+(async () => {
+  const t = setTimeout(() => { if (!db) note.textContent = 'Choices are not saving here: open this page on claude.ai, signed in.'; }, 10000);
+  try { db = await window.claude?.use('db'); } catch { db = null; }
+  clearTimeout(t);
+  if (!db) { note.textContent = 'Choices are not saving here: open this page on claude.ai, signed in.'; return; }
+  for (const c of D) {
+    try { const d = await db.doc('answers/' + c.id).get(); const v = d && (typeof d.data === 'function' ? d.data() : d.data || d); if (v && v.choice) v.choice === 'C' ? show(c.id, 'neither', 'Saved: line starts at “' + v.word + '”.', v.i) : show(c.id, v.choice, 'Saved.'); } catch {}
+  }
+})();
+cnt();
+/*GW-POP*/
+{
+  let pop = null, cur = null;
+  const close = (back) => { if (pop) pop.remove(); pop = null; if (cur) { cur.classList.remove('on'); if (back) cur.focus(); } cur = null; };
+  const open = el => {
+    if (cur === el) return close();
+    close();
+    const rows = LX[el.dataset.f] || [];
+    pop = document.createElement('div'); pop.className = 'pop'; pop.setAttribute('role', 'dialog');
+    pop.innerHTML = rows.length
+      ? rows.map(r => `<div class="e"><div class="g">${esc(r[0])}</div>${r[1] ? `<div class="p">${esc(r[1])}</div>` : ''}${r[2] ? `<div>${esc(r[2])}</div>` : ''}</div>`).join('')
+      : `<div class="g">${esc(el.dataset.f)}</div><div class="n">no entry</div>`;
+    document.body.appendChild(pop); cur = el; el.classList.add('on');
+    const r = el.getBoundingClientRect(), sx = scrollX, sy = scrollY, w = pop.offsetWidth, h = pop.offsetHeight;
+    const left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - 8));
+    const below = r.bottom + 6 + h <= innerHeight || r.top - 6 - h < 0;
+    pop.style.left = (left + sx) + 'px'; pop.style.top = ((below ? r.bottom + 6 : r.top - 6 - h) + sy) + 'px';
+  };
+  cs.addEventListener('click', e => { const g = e.target.closest('.gw'); if (g) open(g); });
+  cs.addEventListener('keydown', e => { const g = e.target.closest?.('.gw'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(g); } });
+  document.addEventListener('click', e => { if (pop && !e.target.closest('.gw') && !e.target.closest('.pop')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) close(true); });
+}
+/*GW-POP-END*/
+}
+</script>
+</body>
+</html>
