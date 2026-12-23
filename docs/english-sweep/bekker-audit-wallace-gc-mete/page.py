@@ -24,7 +24,7 @@ for K in WORKS:
     fst = {k: c['greek'][0][0] for k, c in C[K].items()}
     for r in R[K]:
         b = r['better']
-        if r['how'] == 'unsettled': o = C[K][r['chapter']]['words']; q = card(K, r, [r['i'], o[r['i']]], [2344, o[2344]]) if r['n'] == '319b5' else sys.exit(f"unsettled, and no second place given here: {r['n']}"); g = 'one'
+        if r['how'] == 'unsettled': q = card(K, r, [r['i'], r['at']], [r['other']['i'], r['other']['w']]); g = 'split'; q['why'] = 'split'
         elif b and abs(b['i'] - r['i']) > 2: q = card(K, r, [r['i'], r['at']], [b['i'], b['w']]); g = 'open' if fst[r['chapter']] == r['n'] else r['rule'] if r['rule'] in ('R4', 'R5') else 'one'
         else: continue
         q['g'] = g; far[q['id']] = abs(q['a'][0] - q['b'][0]); cards.setdefault(g, []).append(q)
@@ -34,7 +34,7 @@ Q = {'R4': ask('R4', 'R4: the line’s opening words come late', f"The rule uses
      'R5': ask('R5', 'R5: three or four words close the last sentence', f"The rule uses the sentence fraction. There are {closing['lines']} such lines here. On {closing['bad']} a reader found the fraction bad, nearly always because it fell in the line before. Put the number:", [['next', 'On the next clause'], ['fraction', 'On the fraction, as now'], ['each', 'Ask each time']]),
      'open': ask('open', 'The line that opens a chapter', f"On {len(cards['open'])} chapters R1 lands a few words in, because the translator adds an opening. Put the number:", [['first', 'On the chapter’s first word'], ['rules', 'Where the rules put it'], ['each', 'Ask each time']])}
 D = []
-for g in ('R4', 'R5', 'open', 'one'):
+for g in ('R4', 'R5', 'open', 'split', 'one'):
     if g in Q: D.append(Q[g])
     D += sorted(cards.get(g, []), key=lambda q: -far[q['id']])
 n = len([d for d in D if 'rule' not in d]); s = open(TPL, encoding='utf-8').read()

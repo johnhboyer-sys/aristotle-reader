@@ -14,7 +14,10 @@ def answers(pat):
     for f in sorted(glob.glob(f'{R}/answers/{pat}')): Y.update({x['n']: x for x in json.load(open(f))})
     return Y
 third = answers('t*-c.json'); need = {t['bekker'] for t in T if F[t['bekker']]['third']}; assert need <= set(third), ('a number that needs a third reader has none', need - set(third))
-later = answers('u*-d.json')                       # read again: out of order, or touched by a pattern the end check found
+D, E = answers('[xyz]*-d.json'), answers('[xyz]*-e.json'); Z = answers('z*-c.json'); wait = []           # the reread after the first end check
+def carry(V, script):
+    near = lambda v: [q for q in V if abs(q['i'] - v['i']) <= 2]; best = max(V, key=lambda v: (len(near(v)), sum(q['i'] == v['i'] for q in V), v['i'] == script)); rest = [q for q in V if q not in near(best)]
+    return best, len(near(best)), (max(rest, key=lambda v: (sum(abs(q['i'] - v['i']) <= 2 for q in rest), v['i'] == script)) if rest else None)
 FIX = json.load(open(f'{H}/{K}/later.json')) if os.path.exists(f'{H}/{K}/later.json') else {}         # {number: {i, w, rule, why}}, each with its reason
 WRE = re.compile(r"[A-Za-z’'-]+"); prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'dir': w_['dir'], 'books': w_['books'], 'chapter_marker': w_['marker']}).items()}; pos = {}
 for k in C:
@@ -27,10 +30,22 @@ for t in T:
     if x['third']: y = third[n]; how = 'third' if y['settled'] else 'unsettled'
     elif x['r3'] is not None: o = a['objection'] if a['objection']['i'] == x['r3'] else b['objection']; y = dict(o, rule='R3'); how = 'two, over R3'
     else: y = b if b['i'] == t['rules'] and a['i'] != t['rules'] else a; how = 'two'
-    if n in later: y = later[n]; how = 'read again' if y['settled'] else 'unsettled'
+    # the reread after the first end check: at a column start a reader's better word is their word
+    vote = lambda q: dict(q['objection'], rule='R3') if re.search('[ab]1$', n) and q.get('objection') else q
+    split = None
+    if n in D and x['third']:                     # five readers: a, b, the third, and two more (d, e); three within two words of each other carry it
+        V = [vote(q) for q in (a, b, third[n], D[n], E[n])]; y, k_, second = carry(V, t['rules']); how = 'three of five' if k_ >= 3 else 'unsettled'; split = second
+    elif n in D and abs(vote(D[n])['i'] - y['i']) > 2:        # two agreed and a third fresh reader does not: a fourth must side with the two
+        if n not in E: wait.append(n)
+        else: V = [vote(q) for q in (a, b, D[n], E[n])]; y, k_, second = carry(V, t['rules']); how = 'three of four' if k_ >= 3 else 'unsettled'; split = second
+    if n in Z:                                    # the split turned on R7: a decider counted its words one by one (R7-COUNT.md)
+        y = Z[n]; how = 'R7 counted' if y['settled'] else 'unsettled'; split = None if y['settled'] else y['better']; y = y if y['settled'] else dict(y, better=None)
+        if n in wait: wait.remove(n)
+    if how in ('three of five', 'three of four', 'R7 counted') and not y.get('better') and n in third and third[n].get('better') and abs(third[n]['i'] - y['i']) <= 2: y = dict(y, better=third[n]['better'])
     if n in FIX: y = FIX[n]; how = y.get('how', 'end check')
     assert agrees(C[k]['words'], y['i'], low(y['w'])), (n, y['i'], y['w'])
-    rows.append(dict(n=n, chapter=k, i=y['i'], half=part(k, y['i'], y['w']), rule=y['rule'], how=how, why=y['why'], better=y.get('better'), free=[a['free'], b['free']], readers=rd, sent=x['third'], script=t['rules'], script_rule=t['by'], script1=t['rules1'], now=t['now'], stored=t['stored'], greek=t['greek'], words=' '.join(C[k]['words'][y['i']:y['i'] + 6])))
+    rows.append(dict(n=n, chapter=k, i=y['i'], half=part(k, y['i'], y['w']), rule=y['rule'], how=how, why=y['why'], better=y.get('better'), free=[a['free'], b['free']], readers=rd + [q[n]['i'] for q in (third, D, E) if n in q], other=split and dict(i=split['i'], w=split['w'], rule=split.get('rule'), why=split.get('why')), sent=x['third'], script=t['rules'], script_rule=t['by'], script1=t['rules1'], now=t['now'], stored=t['stored'], greek=t['greek'], words=' '.join(C[k]['words'][y['i']:y['i'] + 6])))
+if wait: print('  a fourth reader is needed on:', wait); json.dump(wait, open(f'{R}/wait.json', 'w'))
 bad = []; ns = [r['n'] for r in rows]; cur = {str(e['bekker']) for e in yaml.safe_load(open(f"sources/{w_['dir']}/anchors.yaml", encoding='utf-8'))}; ch = lambda k: not B or k[0] in B
 where = {l: k for k in C for l, *_ in C[k]['greek'] if ch(k)}; miss = {n for n in cur if n in where} - set(ns)
 if miss: bad.append(f'numbers of the live file missing: {miss}')

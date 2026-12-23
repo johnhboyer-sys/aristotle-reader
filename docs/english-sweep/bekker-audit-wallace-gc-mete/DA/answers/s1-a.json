@@ -1,0 +1,550 @@
+[
+ {
+  "n": "402a15",
+  "i": 234,
+  "w": "just as deductive argument",
+  "rule": "R1",
+  "why": "ὥσπερ καὶ is 'just as'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "402b5",
+  "i": 515,
+  "w": "Special care must be",
+  "rule": "R1",
+  "why": "εὐλαβητέον opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "402b15",
+  "i": 714,
+  "w": "question may be raised",
+  "rule": "R1",
+  "why": "ἀπορήσειεν is 'question may be raised'; 'still the further' is πάλιν above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "402b25",
+  "i": 868,
+  "w": "we shall be in",
+  "rule": "R2",
+  "why": "ἕξομεν λέγειν is 'we shall be in a position to speak'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "403a25",
+  "i": 1330,
+  "w": "The feelings then are",
+  "rule": "R1",
+  "why": "ἔχει is absorbed in 'then'; τὰ πάθη opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "403a30",
+  "i": 1446,
+  "w": "Take, for instance",
+  "rule": "R7",
+  "why": "ἕκαστον αὐτῶν is 'Every such state', followed by the line before's words to 'transcendentalist'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "403b1",
+  "i": 1479,
+  "w": "blood or heat",
+  "rule": "R3",
+  "why": "15/17 of the 28 words from 'The transcendentalist'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "403b15",
+  "i": 1779,
+  "w": "they fall within",
+  "rule": "R7",
+  "why": "opens on 'can be treated abstractly', then mostly the line before's words up to 'body'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "404a30",
+  "i": 666,
+  "w": "of Hector as lying",
+  "rule": "R1",
+  "why": "ὁ Ἕκτωρ is 'of Hector'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "404b5",
+  "i": 761,
+  "w": "As matter of fact",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "405b15",
+  "i": 1980,
+  "w": "Like, in short, they",
+  "rule": "R7",
+  "why": "ἑνός is 'one of their number', then the line before's words up to 'it'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "406b10",
+  "i": 855,
+  "w": "And yet about the",
+  "rule": "R5",
+  "why": "ἑτέρου ἕνεκεν is 'for other ends', with eight words of the line before still after it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "408a5",
+  "i": 188,
+  "w": "into some special harmony",
+  "rule": "R2",
+  "why": "τινί is 'some special', closing the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "409a15",
+  "i": 1571,
+  "w": "this law is the",
+  "rule": "R1",
+  "why": "συμβαίνει τὸ λεχθέν is 'this law is the result'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "409a31",
+  "i": 0,
+  "w": "There are then, as",
+  "rule": "R6",
+  "why": "the line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "410b5",
+  "i": 1100,
+  "w": "that God is most",
+  "rule": "R1",
+  "why": "ἀφρονέστατον εἶναι τὸν θεόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "411a20",
+  "i": 1861,
+  "w": "that animals become possessed",
+  "rule": "R2",
+  "why": "τοῖς ζῴοις ἔμψυχα τὰ ζῷα γίνεται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "411a25",
+  "i": 1938,
+  "w": "attach to the soul",
+  "rule": "R1",
+  "why": "ὑπάρχει τῇ ψυχῇ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "411a30",
+  "i": 2002,
+  "w": "and powers of growth",
+  "rule": "R7",
+  "why": "ψυχῆς is 'the soul', then the line before's words up to 'movement'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "411b1",
+  "i": 2030,
+  "w": "these belongs, and whether",
+  "rule": "R3",
+  "why": "46/71 of the 102 words from 'Knowledge' to 'parts'",
+  "free": false,
+  "objection": {
+   "i": 2025,
+   "w": "the soul that each",
+   "why": "the fraction splits 'each of these'; the line opens on τῇ ψυχῇ"
+  }
+ },
+ {
+  "n": "411b5",
+  "i": 2105,
+  "w": "which is its cause",
+  "rule": "R2",
+  "why": "αἴτιον closes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "411b10",
+  "i": 2204,
+  "w": "this something else could",
+  "rule": "R1",
+  "why": "ἐκεῖνο is 'this something else'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "412b15",
+  "i": 725,
+  "w": "The object in question",
+  "rule": "R1",
+  "why": "νῦν δ' ἔστι πέλεκυς is the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "413a30",
+  "i": 292,
+  "w": "and they continue to",
+  "rule": "R6",
+  "why": "τρέφεταί τε καὶ ζῇ διὰ τέλους is this clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "414a10",
+  "i": 1040,
+  "w": "of the recipient faculty",
+  "rule": "R2",
+  "why": "τοῦ δεκτικοῦ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "414a20",
+  "i": 1234,
+  "w": "is not independent of",
+  "rule": "R1",
+  "why": "ἄνευ σώματος εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "414b25",
+  "i": 441,
+  "w": "the forms of soul",
+  "rule": "R2",
+  "why": "ψυχαῖς is 'the forms of soul'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "415b10",
+  "i": 380,
+  "w": "that is to say",
+  "rule": "R7",
+  "why": "τρόπους τρεῖς is 'the three senses', then the line before's words up to 'used'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "416a15",
+  "i": 929,
+  "w": "rather it is the",
+  "rule": "R1",
+  "why": "μᾶλλον ἡ ψυχή",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "418b1",
+  "i": 90,
+  "w": "to set in movement",
+  "rule": "R3",
+  "why": "4/15 of the 20 words from 'Now'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "419a15",
+  "i": 794,
+  "w": "to the visual organ",
+  "rule": "R2",
+  "why": "τὸ αἰσθητήριον closes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "419b20",
+  "i": 237,
+  "w": "be a percussion of",
+  "rule": "R1",
+  "why": "πληγὴν γενέσθαι; 'there must' is δεῖ above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "420a1",
+  "i": 517,
+  "w": "easy dissipation of the",
+  "rule": "R3",
+  "why": "4/13 of the 26 words from 'At the same time'",
+  "free": false,
+  "objection": {
+   "i": 522,
+   "w": "no sound whatever is",
+   "why": "the fraction falls inside 'the easy dissipation', which is the line before's; οὐ γεγωνεῖ begins here"
+  }
+ },
+ {
+  "n": "422a15",
+  "i": 111,
+  "w": "is not perceived by",
+  "rule": "R1",
+  "why": "οὐχ οὕτως ὁρᾶται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "422a20",
+  "i": 209,
+  "w": "Sight, we saw, is",
+  "rule": "R1",
+  "why": "ἡ ὄψις opens the sentence after the translator's bracketed gloss",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "422a25",
+  "i": 274,
+  "w": "just as sight dealt",
+  "rule": "R1",
+  "why": "καθάπερ ἡ ὄψις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "422b17",
+  "i": 0,
+  "w": "Touch and its object",
+  "rule": "R6",
+  "why": "the line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "424a25",
+  "i": 134,
+  "w": "any part displays this",
+  "rule": "R1",
+  "why": "ᾧ ἡ τοιαύτη δύναμις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "424b5",
+  "i": 382,
+  "w": "is without the faculty",
+  "rule": "R1",
+  "why": "μὴ δυνάμενον ἰδεῖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "424b25",
+  "i": 55,
+  "w": "since all the properties",
+  "rule": "R7",
+  "why": "opens on 'we, as matters stand, perceive', then the line before's words up to 'sense'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "425a30",
+  "i": 799,
+  "w": "At the same time",
+  "rule": "R7",
+  "why": "ἡμᾶς ὁρᾶν is 'we see', then earlier lines' words up to 'Cleon'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "425b12",
+  "i": 0,
+  "w": "In addition to actually",
+  "rule": "R6",
+  "why": "the line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "425b20",
+  "i": 182,
+  "w": "The difficulty so raised",
+  "rule": "R1",
+  "why": "φανερὸν τοίνυν opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "426b10",
+  "i": 1157,
+  "w": "it judges of the",
+  "rule": "R1",
+  "why": "κρίνει is 'it judges'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "426b20",
+  "i": 1348,
+  "w": "it would then be",
+  "rule": "R1",
+  "why": "δῆλον ἂν εἴη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "426b25",
+  "i": 1430,
+  "w": "which asserts that the",
+  "rule": "R1",
+  "why": "λέγει ὅτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "427a17",
+  "i": 0,
+  "w": "Two differentiae are chiefly",
+  "rule": "R6",
+  "why": "the line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "427b5",
+  "i": 238,
+  "w": "knowing like by like",
+  "rule": "R2",
+  "why": "τὸ ὅμοιον τῷ ὁμοίῳ γνωρίζειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "427b25",
+  "i": 571,
+  "w": "conception includes a number",
+  "rule": "R1",
+  "why": "τῆς ὑπολήψεως διαφοραί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "428a20",
+  "i": 964,
+  "w": "opinion is followed by",
+  "rule": "R1",
+  "why": "δόξῃ ἕπεται πίστις; 'But' is ἀλλά above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "428b15",
+  "i": 1406,
+  "w": "this movement, it follows",
+  "rule": "R1",
+  "why": "αὕτη ἡ κίνησις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "429b5",
+  "i": 433,
+  "w": "the explanation being that",
+  "rule": "R6",
+  "why": "γάρ, in this line, opens the clause that holds 'the faculty of sense'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "430b10",
+  "i": 311,
+  "w": "And therefore it is",
+  "rule": "R5",
+  "why": "μήκει is 'extended length', with ten words of the line before still after it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "431a5",
+  "i": 62,
+  "w": "faculty of sense which",
+  "rule": "R2",
+  "why": "αἰσθητικοῦ is 'faculty of sense'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "431b10",
+  "i": 851,
+  "w": "and, in a word",
+  "rule": "R2",
+  "why": "καὶ ὅλως ἓν πράξει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b5",
+  "i": 483,
+  "w": "The very opposition of",
+  "rule": "R6",
+  "why": "ὀρέξεις ἐναντίαι opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b10",
+  "i": 557,
+  "w": "because the future is",
+  "rule": "R2",
+  "why": "διὰ τὸ μὴ ὁρᾶν τὸ μέλλον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434b20",
+  "i": 570,
+  "w": "and colour and smell",
+  "rule": "R1",
+  "why": "καὶ χρῶμα καὶ ὀσμή",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435a15",
+  "i": 54,
+  "w": "all the other elements",
+  "rule": "R6",
+  "why": "ἄλλα ἔξω γῆς opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435b20",
+  "i": 510,
+  "w": "senses, the animal has",
+  "rule": "R1",
+  "why": "αἰσθήσεις ἔχει τὸ ζῷον",
+  "free": false,
+  "objection": null
+ }
+]

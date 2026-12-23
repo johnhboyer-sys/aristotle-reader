@@ -16,6 +16,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 1,
 "script_rule": "R3",
@@ -32,8 +33,8 @@ false
 "i": 57,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ἀλλοιώσεως is the line's earliest word in English; 'is to be' is shared with its εἶναι, so only 'identified with' is clearly the line before's",
+"how": "R7 counted",
+"why": "R1 on 'alteration' (ἀλλοιώσεως, third word). Up to 'with': own 4 ('alteration', be = εἶναι, identified with = αὐτὴν + φύσιν, both lines), earlier 2 (is to = ὑποληπτέον): stays",
 "better": null,
 "free": [
 false,
@@ -41,8 +42,12 @@ false
 ],
 "readers": [
 63,
+57,
+57,
+57,
 57
 ],
+"other": null,
 "sent": [
 "differ"
 ],
@@ -72,6 +77,7 @@ false
 130,
 130
 ],
+"other": null,
 "sent": [],
 "script": 132,
 "script_rule": "R1",
@@ -99,6 +105,7 @@ false
 197,
 197
 ],
+"other": null,
 "sent": [],
 "script": 197,
 "script_rule": "R1",
@@ -126,6 +133,7 @@ false
 255,
 255
 ],
+"other": null,
 "sent": [],
 "script": 255,
 "script_rule": "R1",
@@ -153,6 +161,7 @@ false
 316,
 316
 ],
+"other": null,
 "sent": [],
 "script": 316,
 "script_rule": "R1",
@@ -180,6 +189,7 @@ false
 386,
 386
 ],
+"other": null,
 "sent": [],
 "script": 386,
 "script_rule": "R3",
@@ -207,6 +217,7 @@ false
 458,
 457
 ],
+"other": null,
 "sent": [],
 "script": 458,
 "script_rule": "R1",
@@ -234,6 +245,7 @@ false
 530,
 530
 ],
+"other": null,
 "sent": [],
 "script": 530,
 "script_rule": "R1",
@@ -247,11 +259,11 @@ false
 {
 "n": "314b15",
 "chapter": "1.1",
-"i": 607,
+"i": 600,
 "half": 0,
-"rule": "R1",
-"how": "third",
-"why": "αὔξησιν καὶ φθίσιν; only οὕτω καὶ ἀλλοίωσιν stands earlier, which is not most of the line",
+"rule": "R4",
+"how": "three of five",
+"why": "'growth' comes after 'we see it altering'; 13/19 of 577-609",
 "better": null,
 "free": [
 false,
@@ -259,8 +271,17 @@ false
 ],
 "readers": [
 600,
-607
+607,
+607,
+600,
+600
 ],
+"other": {
+"i": 607,
+"w": "'growth' and 'diminution'",
+"rule": "R1",
+"why": "αὔξησιν καὶ φθίσιν; under half the line stands before it"
+},
 "sent": [
 "differ"
 ],
@@ -270,8 +291,8 @@ false
 "now": 607,
 "stored": true,
 "greek": "αὔξησιν καὶ φθίσιν, οὕτω καὶ ἀλλοίωσιν. Οὐ μὴν",
-"words": "'growth' and 'diminution' Nevertheless the statements",
-"at": "'growth' and 'diminution'. Nevertheless, the statements of those"
+"words": "in it the changes of magnitude",
+"at": "in it the changes of magnitude called 'growth'"
 },
 {
 "n": "314b20",
@@ -288,8 +309,10 @@ false
 ],
 "readers": [
 659,
+659,
 659
 ],
+"other": null,
 "sent": [],
 "script": 659,
 "script_rule": "R7",
@@ -317,6 +340,7 @@ false
 726,
 726
 ],
+"other": null,
 "sent": [],
 "script": 726,
 "script_rule": "R1",
@@ -344,6 +368,7 @@ false
 797,
 797
 ],
+"other": null,
 "sent": [],
 "script": 797,
 "script_rule": "R3",
@@ -371,6 +396,7 @@ false
 848,
 848
 ],
+"other": null,
 "sent": [],
 "script": 848,
 "script_rule": "R1",
@@ -396,8 +422,10 @@ false
 ],
 "readers": [
 934,
+934,
 934
 ],
+"other": null,
 "sent": [],
 "script": 934,
 "script_rule": "R7",
@@ -425,6 +453,7 @@ false
 1004,
 1004
 ],
+"other": null,
 "sent": [],
 "script": 1004,
 "script_rule": "R1",
@@ -452,6 +481,7 @@ false
 1092,
 1092
 ],
+"other": null,
 "sent": [],
 "script": 1092,
 "script_rule": "R6",
@@ -479,6 +509,7 @@ false
 1183,
 1183
 ],
+"other": null,
 "sent": [],
 "script": 1183,
 "script_rule": "R1",
@@ -495,8 +526,8 @@ false
 "i": 0,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "the line opens the chapter, and 'the whole subject' is in its first clause",
+"how": "three of five",
+"why": "chapter opening",
 "better": null,
 "free": [
 false,
@@ -504,8 +535,12 @@ false
 ],
 "readers": [
 0,
+0,
+0,
+0,
 0
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -521,11 +556,11 @@ false
 {
 "n": "315a30",
 "chapter": "1.2",
-"i": 56,
+"i": 71,
 "half": 0,
-"rule": "R1",
-"how": "third",
-"why": "ὅπως ὑπάρχει τοῖς πράγμασι is 'the conditions under which things'; 'pass-away' and part of 'these changes' are also the line's, so earlier words do not outnumber its own",
+"rule": "R7",
+"how": "R7 counted",
+"why": "R1 on 'the conditions' (ὅπως ὑπάρχει). Up to 'changes': own 6 (the conditions under which things, pass-away), earlier 9 (come-to-be and, he confined his inquiry to these changes = μόνον περὶ γενέσεως ἐσκέψατο): moves; own words following are and, discussed (περὶ), coming-to-be",
 "better": null,
 "free": [
 false,
@@ -533,8 +568,12 @@ false
 ],
 "readers": [
 71,
+56,
+56,
+71,
 56
 ],
+"other": null,
 "sent": [
 "differ"
 ],
@@ -544,8 +583,8 @@ false
 "now": 63,
 "stored": true,
 "greek": "φθορᾶς, ὅπως ὑπάρχει τοῖς πράγμασι, καὶ περὶ γενέσεως",
-"words": "the conditions under which things come-to-be",
-"at": "the conditions under which things come-to-be and pass-away,"
+"words": "and he discussed not all coming-to-be",
+"at": "and he discussed not all coming-to-be, but only"
 },
 {
 "n": "315a35",
@@ -564,6 +603,7 @@ false
 152,
 152
 ],
+"other": null,
 "sent": [],
 "script": 152,
 "script_rule": "R5",
@@ -591,6 +631,7 @@ false
 167,
 167
 ],
+"other": null,
 "sent": [],
 "script": 167,
 "script_rule": "R3",
@@ -618,6 +659,7 @@ false
 249,
 249
 ],
+"other": null,
 "sent": [],
 "script": 249,
 "script_rule": "R1",
@@ -645,6 +687,7 @@ false
 305,
 305
 ],
+"other": null,
 "sent": [],
 "script": 305,
 "script_rule": "R1",
@@ -672,6 +715,7 @@ false
 360,
 360
 ],
+"other": null,
 "sent": [],
 "script": 360,
 "script_rule": "R1",
@@ -699,6 +743,7 @@ false
 421,
 421
 ],
+"other": null,
 "sent": [],
 "script": 421,
 "script_rule": "R1",
@@ -726,6 +771,7 @@ false
 499,
 499
 ],
+"other": null,
 "sent": [],
 "script": 499,
 "script_rule": "R1",
@@ -751,8 +797,10 @@ false
 ],
 "readers": [
 561,
+561,
 561
 ],
+"other": null,
 "sent": [],
 "script": 561,
 "script_rule": "R7",
@@ -780,6 +828,7 @@ false
 626,
 626
 ],
+"other": null,
 "sent": [],
 "script": 626,
 "script_rule": "R6",
@@ -807,6 +856,7 @@ false
 639,
 639
 ],
+"other": null,
 "sent": [],
 "script": 639,
 "script_rule": "R3",
@@ -834,6 +884,7 @@ false
 710,
 710
 ],
+"other": null,
 "sent": [],
 "script": 710,
 "script_rule": "R1",
@@ -861,6 +912,7 @@ false
 783,
 783
 ],
+"other": null,
 "sent": [],
 "script": 783,
 "script_rule": "R5",
@@ -888,6 +940,7 @@ false
 860,
 860
 ],
+"other": null,
 "sent": [],
 "script": 860,
 "script_rule": "R1",
@@ -904,8 +957,8 @@ false
 "i": 942,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ὡσαύτως, among the first three words, is 'the same principle'; 'Hence' is the line before's",
+"how": "three of five",
+"why": "ὡσαύτως is among the first three words",
 "better": null,
 "free": [
 false,
@@ -913,8 +966,12 @@ false
 ],
 "readers": [
 942,
+942,
+942,
+942,
 942
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -944,6 +1001,7 @@ false
 1033,
 1033
 ],
+"other": null,
 "sent": [],
 "script": 1033,
 "script_rule": "R1",
@@ -969,8 +1027,10 @@ false
 ],
 "readers": [
 1126,
+1126,
 1126
 ],
+"other": null,
 "sent": [],
 "script": 1126,
 "script_rule": "R7",
@@ -998,6 +1058,7 @@ false
 1210,
 1210
 ],
+"other": null,
 "sent": [],
 "script": 1210,
 "script_rule": "R3",
@@ -1025,6 +1086,7 @@ false
 1271,
 1270
 ],
+"other": null,
 "sent": [],
 "script": 1273,
 "script_rule": "R1",
@@ -1052,6 +1114,7 @@ false
 1349,
 1349
 ],
+"other": null,
 "sent": [],
 "script": 1349,
 "script_rule": "R1",
@@ -1068,7 +1131,7 @@ false
 "i": 1453,
 "half": 0,
 "rule": "R1",
-"how": "third",
+"how": "three of five",
 "why": "ἐξ ἁφῶν ἢ στιγμῶν",
 "better": {
 "i": 1449,
@@ -1081,8 +1144,12 @@ false
 ],
 "readers": [
 1453,
-1453
+1453,
+1453,
+1451,
+1451
 ],
+"other": null,
 "sent": [
 "objection"
 ],
@@ -1110,8 +1177,10 @@ false
 ],
 "readers": [
 1516,
+1516,
 1516
 ],
+"other": null,
 "sent": [],
 "script": 1516,
 "script_rule": "R4",
@@ -1139,6 +1208,7 @@ false
 1597,
 1597
 ],
+"other": null,
 "sent": [],
 "script": 1597,
 "script_rule": "R1",
@@ -1166,6 +1236,7 @@ false
 1668,
 1668
 ],
+"other": null,
 "sent": [],
 "script": 1669,
 "script_rule": "R6",
@@ -1193,6 +1264,7 @@ false
 1750,
 1750
 ],
+"other": null,
 "sent": [],
 "script": 1750,
 "script_rule": "R3",
@@ -1218,8 +1290,10 @@ false
 ],
 "readers": [
 1812,
+1812,
 1812
 ],
+"other": null,
 "sent": [],
 "script": 1812,
 "script_rule": "R7",
@@ -1235,9 +1309,9 @@ false
 "chapter": "1.2",
 "i": 1931,
 "half": 0,
-"rule": "R1",
-"how": "third",
-"why": "εἰ γάρ opens the sentence in both languages",
+"rule": "R6",
+"how": "three of five",
+"why": "εἰ γάρ opens the sentence",
 "better": null,
 "free": [
 false,
@@ -1245,8 +1319,12 @@ false
 ],
 "readers": [
 1931,
+1931,
+1931,
+1931,
 1931
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -1276,6 +1354,7 @@ false
 2009,
 2009
 ],
+"other": null,
 "sent": [],
 "script": 2009,
 "script_rule": "R1",
@@ -1303,6 +1382,7 @@ false
 2091,
 2091
 ],
+"other": null,
 "sent": [],
 "script": 2091,
 "script_rule": "R1",
@@ -1330,6 +1410,7 @@ false
 2162,
 2162
 ],
+"other": null,
 "sent": [],
 "script": 2162,
 "script_rule": "R1",
@@ -1357,6 +1438,7 @@ false
 2241,
 2241
 ],
+"other": null,
 "sent": [],
 "script": 2241,
 "script_rule": "R1",
@@ -1384,6 +1466,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R1",
@@ -1411,6 +1494,7 @@ false
 48,
 48
 ],
+"other": null,
 "sent": [],
 "script": 48,
 "script_rule": "R1",
@@ -1438,6 +1522,7 @@ false
 56,
 56
 ],
+"other": null,
 "sent": [],
 "script": 56,
 "script_rule": "R3",
@@ -1465,6 +1550,7 @@ false
 117,
 117
 ],
+"other": null,
 "sent": [],
 "script": 117,
 "script_rule": "R1",
@@ -1492,6 +1578,7 @@ false
 204,
 204
 ],
+"other": null,
 "sent": [],
 "script": 204,
 "script_rule": "R1",
@@ -1508,7 +1595,7 @@ false
 "i": 289,
 "half": 0,
 "rule": "R6",
-"how": "third",
+"how": "three of five",
 "why": "λεκτέον is spread over 'the following restatement must be offered'; only 'concise' in the clause is the line before's",
 "better": null,
 "free": [
@@ -1517,8 +1604,17 @@ true
 ],
 "readers": [
 296,
-296
+296,
+289,
+289,
+289
 ],
+"other": {
+"i": 296,
+"w": "must here be offered",
+"rule": "R1",
+"why": "νῦν λεκτέον = must here be offered; concise is the line before"
+},
 "sent": [
 "free",
 "script elsewhere"
@@ -1549,6 +1645,7 @@ false
 380,
 380
 ],
+"other": null,
 "sent": [],
 "script": 380,
 "script_rule": "R1",
@@ -1576,6 +1673,7 @@ false
 467,
 467
 ],
+"other": null,
 "sent": [],
 "script": 467,
 "script_rule": "R1",
@@ -1601,8 +1699,10 @@ false
 ],
 "readers": [
 566,
+566,
 566
 ],
+"other": null,
 "sent": [],
 "script": 566,
 "script_rule": "R4",
@@ -1630,6 +1730,7 @@ false
 648,
 648
 ],
+"other": null,
 "sent": [],
 "script": 648,
 "script_rule": "R1",
@@ -1657,6 +1758,7 @@ false
 663,
 663
 ],
+"other": null,
 "sent": [],
 "script": 663,
 "script_rule": "R3",
@@ -1684,6 +1786,7 @@ false
 725,
 725
 ],
+"other": null,
 "sent": [],
 "script": 725,
 "script_rule": "R1",
@@ -1711,6 +1814,7 @@ false
 802,
 802
 ],
+"other": null,
 "sent": [],
 "script": 802,
 "script_rule": "R1",
@@ -1738,6 +1842,7 @@ false
 874,
 874
 ],
+"other": null,
 "sent": [],
 "script": 873,
 "script_rule": "R1",
@@ -1765,6 +1870,7 @@ false
 954,
 954
 ],
+"other": null,
 "sent": [],
 "script": 954,
 "script_rule": "R5",
@@ -1778,11 +1884,11 @@ false
 {
 "n": "318a25",
 "chapter": "1.3",
-"i": 1025,
+"i": 1046,
 "half": 0,
-"rule": "R6",
-"how": "third",
-"why": "ἄπαυστον ἀναγκαῖον is 'necessarily ceaseless', and its clause opens with the line's μεταβολήν; only the one word φθοράν comes late, which is not enough for R4",
+"rule": "R4",
+"how": "three of five",
+"why": "φθοράν comes after the rest of the line; 16/22 of 1023-1054",
 "better": null,
 "free": [
 false,
@@ -1790,8 +1896,17 @@ false
 ],
 "readers": [
 1025,
+1046,
+1025,
+1046,
 1046
 ],
+"other": {
+"i": 1025,
+"w": "is this form of",
+"rule": "R6",
+"why": "necessarily ceaseless is the line, and so is this form of change before it"
+},
 "sent": [
 "differ",
 "objection"
@@ -1802,8 +1917,8 @@ false
 "now": 1023,
 "stored": true,
 "greek": "φθορὰν ἄπαυστον ἀναγκαῖον εἶναι τὴν μεταβολήν; Περὶ μὲν",
-"words": "is this form of change necessarily",
-"at": "is this form of change necessarily ceaseless? Is"
+"words": "the coming-to-be of this a passing-away",
+"at": "the coming-to-be of this a passing-away of something"
 },
 {
 "n": "318a30",
@@ -1822,6 +1937,7 @@ false
 1094,
 1094
 ],
+"other": null,
 "sent": [],
 "script": 1094,
 "script_rule": "R1",
@@ -1849,6 +1965,7 @@ false
 1190,
 1190
 ],
+"other": null,
 "sent": [],
 "script": 1190,
 "script_rule": "R1",
@@ -1876,6 +1993,7 @@ false
 1201,
 1201
 ],
+"other": null,
 "sent": [],
 "script": 1202,
 "script_rule": "R3",
@@ -1903,6 +2021,7 @@ false
 1258,
 1258
 ],
+"other": null,
 "sent": [],
 "script": 1259,
 "script_rule": "R1",
@@ -1919,8 +2038,8 @@ false
 "i": 1354,
 "half": 0,
 "rule": "R7",
-"how": "third",
-"why": "ὁδός is 'passage', but 'The … then, into what … not' is mostly the line before's",
+"how": "three of five",
+"why": "ὁδός = passage, but then into what is not is the line before",
 "better": null,
 "free": [
 false,
@@ -1928,8 +2047,12 @@ false
 ],
 "readers": [
 1354,
+1354,
+1354,
+1354,
 1354
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -1959,6 +2082,7 @@ false
 1441,
 1441
 ],
+"other": null,
 "sent": [],
 "script": 1442,
 "script_rule": "R1",
@@ -1986,6 +2110,7 @@ false
 1523,
 1523
 ],
+"other": null,
 "sent": [],
 "script": 1523,
 "script_rule": "R1",
@@ -2011,8 +2136,10 @@ false
 ],
 "readers": [
 1592,
+1592,
 1592
 ],
+"other": null,
 "sent": [],
 "script": 1592,
 "script_rule": "R4",
@@ -2040,6 +2167,7 @@ false
 1683,
 1683
 ],
+"other": null,
 "sent": [],
 "script": 1683,
 "script_rule": "R1",
@@ -2056,8 +2184,8 @@ false
 "i": 1734,
 "half": 0,
 "rule": "R5",
-"how": "third",
-"why": "τὸ αἴτιον is pulled back to 'explained why', before the whole of the line before's English; διὰ γάρ opens at 'For'",
+"how": "three of five",
+"why": "τὸ αἴτιον pulled back to explained why; next clause opens at For",
 "better": null,
 "free": [
 false,
@@ -2065,8 +2193,12 @@ false
 ],
 "readers": [
 1734,
+1734,
+1734,
+1734,
 1734
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -2096,6 +2228,7 @@ false
 1746,
 1746
 ],
+"other": null,
 "sent": [],
 "script": 1746,
 "script_rule": "R3",
@@ -2123,6 +2256,7 @@ false
 1821,
 1821
 ],
+"other": null,
 "sent": [],
 "script": 1822,
 "script_rule": "R5",
@@ -2150,6 +2284,7 @@ false
 1881,
 1881
 ],
+"other": null,
 "sent": [],
 "script": 1881,
 "script_rule": "R1",
@@ -2177,6 +2312,7 @@ false
 1958,
 1958
 ],
+"other": null,
 "sent": [],
 "script": 1958,
 "script_rule": "R1",
@@ -2204,6 +2340,7 @@ false
 2033,
 2033
 ],
+"other": null,
 "sent": [],
 "script": 2033,
 "script_rule": "R1",
@@ -2220,8 +2357,8 @@ false
 "i": 2125,
 "half": 0,
 "rule": "R7",
-"how": "third",
-"why": "φασίν is 'they speak', but 'of a coming-to-be out of' is the line before's",
+"how": "three of five",
+"why": "they speak is φασίν, but the words after it are the line before up to out of",
 "better": null,
 "free": [
 false,
@@ -2229,8 +2366,12 @@ false
 ],
 "readers": [
 2125,
+2125,
+2125,
+2125,
 2125
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -2258,8 +2399,10 @@ false
 ],
 "readers": [
 2209,
+2209,
 2209
 ],
+"other": null,
 "sent": [],
 "script": 2209,
 "script_rule": "R7",
@@ -2287,6 +2430,7 @@ false
 2283,
 2283
 ],
+"other": null,
 "sent": [],
 "script": 2283,
 "script_rule": "R3",
@@ -2303,8 +2447,8 @@ false
 "i": 2349,
 "half": 0,
 "rule": "R4",
-"how": "unsettled",
-"why": "εἰρήσθω, the whole line, has no English word; the fraction 6/7 gives 2349, the sentence's start would be 2344",
+"how": "three of five",
+"why": "εἰρήσθω has no English of its own; 6/7 of words 2344-2349",
 "better": null,
 "free": [
 true,
@@ -2312,8 +2456,12 @@ true
 ],
 "readers": [
 2349,
+2349,
+2349,
+2349,
 2349
 ],
+"other": null,
 "sent": [
 "free",
 "no script place"
@@ -2344,6 +2492,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R4",
@@ -2371,6 +2520,7 @@ false
 47,
 47
 ],
+"other": null,
 "sent": [],
 "script": 47,
 "script_rule": "R1",
@@ -2398,6 +2548,7 @@ false
 118,
 118
 ],
+"other": null,
 "sent": [],
 "script": 118,
 "script_rule": "R1",
@@ -2425,6 +2576,7 @@ false
 198,
 198
 ],
+"other": null,
 "sent": [],
 "script": 198,
 "script_rule": "R1",
@@ -2452,6 +2604,7 @@ false
 281,
 281
 ],
+"other": null,
 "sent": [],
 "script": 281,
 "script_rule": "R1",
@@ -2468,8 +2621,8 @@ false
 "i": 330,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "νῦν δέ is 'but in fact' and the rest of the line follows it; only the one word φθορά comes late, which is not enough for R4",
+"how": "three of five",
+"why": "only φθορά comes late; νῦν δέ = but in fact",
 "better": null,
 "free": [
 false,
@@ -2477,8 +2630,17 @@ false
 ],
 "readers": [
 330,
-365
+365,
+330,
+330,
+366
 ],
+"other": {
+"i": 366,
+"w": "a coming-to-be Consequently such",
+"rule": "R4",
+"why": "φθορά comes after 'but in fact ... man', most of the line; fraction 13/14 of 345-367"
+},
 "sent": [
 "differ"
 ],
@@ -2508,6 +2670,7 @@ false
 421,
 421
 ],
+"other": null,
 "sent": [],
 "script": 421,
 "script_rule": "R3",
@@ -2535,6 +2698,7 @@ false
 483,
 483
 ],
+"other": null,
 "sent": [],
 "script": 483,
 "script_rule": "R1",
@@ -2562,6 +2726,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R6",
@@ -2589,6 +2754,7 @@ false
 20,
 20
 ],
+"other": null,
 "sent": [],
 "script": 20,
 "script_rule": "R1",
@@ -2616,6 +2782,7 @@ false
 97,
 97
 ],
+"other": null,
 "sent": [],
 "script": 97,
 "script_rule": "R1",
@@ -2643,6 +2810,7 @@ false
 168,
 168
 ],
+"other": null,
 "sent": [],
 "script": 168,
 "script_rule": "R6",
@@ -2670,6 +2838,7 @@ false
 254,
 254
 ],
+"other": null,
 "sent": [],
 "script": 254,
 "script_rule": "R1",
@@ -2697,6 +2866,7 @@ false
 336,
 336
 ],
+"other": null,
 "sent": [],
 "script": 336,
 "script_rule": "R6",
@@ -2724,6 +2894,7 @@ false
 415,
 415
 ],
+"other": null,
 "sent": [],
 "script": 415,
 "script_rule": "R3",
@@ -2737,24 +2908,29 @@ false
 {
 "n": "320b5",
 "chapter": "1.5",
-"i": 474,
-"half": 0,
-"rule": "R2",
-"how": "third",
-"why": "συμβεβηκός closes the sentence as 'indirectly'",
-"better": {
 "i": 490,
-"w": "But if it is to",
-"why": "fifteen words of 320b3 follow the one closing word; all the rest of the line begins here"
-},
+"half": 0,
+"rule": "R5",
+"how": "three of five",
+"why": "συμβεβηκός ('indirectly') is cut off by earlier lines' English",
+"better": null,
 "free": [
 false,
 false
 ],
 "readers": [
 474,
+490,
+474,
+490,
 490
 ],
+"other": {
+"i": 474,
+"w": "indirectly. And the second",
+"rule": "R2",
+"why": "συμβεβηκός = indirectly"
+},
 "sent": [
 "differ",
 "objection"
@@ -2765,8 +2941,8 @@ false
 "now": 475,
 "stored": true,
 "greek": "συμβεβηκός. Ἀλλὰ μὴν εἴ γ' ἔν τινι ὑπάρξει, εἰ μὲν κεχωρισμένον",
-"words": "indirectly And the second alternative necessarily",
-"at": "indirectly. And the second alternative necessarily implies that"
+"words": "But if it is to be",
+"at": "But if it is to be 'in' another"
 },
 {
 "n": "320b10",
@@ -2785,6 +2961,7 @@ false
 573,
 573
 ],
+"other": null,
 "sent": [],
 "script": 573,
 "script_rule": "R5",
@@ -2812,6 +2989,7 @@ false
 672,
 672
 ],
+"other": null,
 "sent": [],
 "script": 670,
 "script_rule": "R4",
@@ -2828,8 +3006,8 @@ false
 "i": 762,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ὁμογενοῦς is 'generically'; what follows is a later line's, so R7 does not move it",
+"how": "three of five",
+"why": "ὁμογενοῦς = generically",
 "better": null,
 "free": [
 false,
@@ -2837,8 +3015,12 @@ false
 ],
 "readers": [
 762,
+762,
+762,
+762,
 762
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -2868,6 +3050,7 @@ false
 862,
 862
 ],
+"other": null,
 "sent": [],
 "script": 862,
 "script_rule": "R1",
@@ -2895,6 +3078,7 @@ false
 934,
 934
 ],
+"other": null,
 "sent": [],
 "script": 934,
 "script_rule": "R1",
@@ -2922,6 +3106,7 @@ false
 1006,
 1006
 ],
+"other": null,
 "sent": [],
 "script": 1007,
 "script_rule": "R3",
@@ -2947,8 +3132,10 @@ false
 ],
 "readers": [
 1076,
+1076,
 1076
 ],
+"other": null,
 "sent": [],
 "script": 1076,
 "script_rule": "R7",
@@ -2976,6 +3163,7 @@ false
 1162,
 1162
 ],
+"other": null,
 "sent": [],
 "script": 1162,
 "script_rule": "R1",
@@ -3003,6 +3191,7 @@ false
 1248,
 1248
 ],
+"other": null,
 "sent": [],
 "script": 1248,
 "script_rule": "R1",
@@ -3030,6 +3219,7 @@ false
 1320,
 1320
 ],
+"other": null,
 "sent": [],
 "script": 1320,
 "script_rule": "R1",
@@ -3057,6 +3247,7 @@ false
 1392,
 1392
 ],
+"other": null,
 "sent": [],
 "script": 1392,
 "script_rule": "R1",
@@ -3073,8 +3264,8 @@ false
 "i": 1466,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "τις with ἄν is 'One might' and 'further' is δὲ καί; the words of ἀπορήσειε do not outnumber them",
+"how": "R7 counted",
+"why": "R1 on 'One' (τις). Up to 'difficulty': own 3 (One, might = ἄν, further = καὶ), earlier 3 (raise a difficulty = Ἀπορήσειε): tie, stays",
 "better": null,
 "free": [
 false,
@@ -3082,8 +3273,12 @@ false
 ],
 "readers": [
 1472,
+1466,
+1466,
+1472,
 1466
 ],
+"other": null,
 "sent": [
 "differ"
 ],
@@ -3113,6 +3308,7 @@ false
 1562,
 1562
 ],
+"other": null,
 "sent": [],
 "script": 1562,
 "script_rule": "R1",
@@ -3140,6 +3336,7 @@ false
 1589,
 1589
 ],
+"other": null,
 "sent": [],
 "script": 1587,
 "script_rule": "R3",
@@ -3167,6 +3364,7 @@ false
 1646,
 1646
 ],
+"other": null,
 "sent": [],
 "script": 1646,
 "script_rule": "R5",
@@ -3194,6 +3392,7 @@ false
 1735,
 1735
 ],
+"other": null,
 "sent": [],
 "script": 1735,
 "script_rule": "R1",
@@ -3210,8 +3409,8 @@ false
 "i": 1812,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "καί is 'also'; the words before it in the clause are supplied for this line",
+"how": "three of five",
+"why": "καί = also, and the clause opens with words supplied for it",
 "better": null,
 "free": [
 false,
@@ -3219,8 +3418,17 @@ false
 ],
 "readers": [
 1812,
-1815
+1815,
+1812,
+1812,
+1812
 ],
+"other": {
+"i": 1815,
+"w": "also a that the",
+"rule": "R1",
+"why": "καί; 'We must recognize' is supplied"
+},
 "sent": [
 "differ"
 ],
@@ -3250,6 +3458,7 @@ false
 1893,
 1893
 ],
+"other": null,
 "sent": [],
 "script": 1893,
 "script_rule": "R1",
@@ -3277,6 +3486,7 @@ false
 1978,
 1978
 ],
+"other": null,
 "sent": [],
 "script": 1978,
 "script_rule": "R5",
@@ -3304,6 +3514,7 @@ false
 2052,
 2052
 ],
+"other": null,
 "sent": [],
 "script": 2052,
 "script_rule": "R6",
@@ -3331,6 +3542,7 @@ false
 2152,
 2152
 ],
+"other": null,
 "sent": [],
 "script": 2152,
 "script_rule": "R1",
@@ -3358,6 +3570,7 @@ false
 2177,
 2177
 ],
+"other": null,
 "sent": [],
 "script": 2177,
 "script_rule": "R3",
@@ -3385,6 +3598,7 @@ false
 2252,
 2252
 ],
+"other": null,
 "sent": [],
 "script": 2252,
 "script_rule": "R1",
@@ -3412,6 +3626,7 @@ false
 2368,
 2368
 ],
+"other": null,
 "sent": [],
 "script": 2368,
 "script_rule": "R1",
@@ -3437,8 +3652,10 @@ false
 ],
 "readers": [
 2460,
+2460,
 2460
 ],
+"other": null,
 "sent": [],
 "script": 2460,
 "script_rule": "R7",
@@ -3455,8 +3672,8 @@ false
 "i": 2530,
 "half": 0,
 "rule": "R4",
-"how": "third",
-"why": "τινος ποσοῦ comes after 'not of quantified-flesh'; 1/9 of 2528-2541",
+"how": "three of five",
+"why": "τινος ποσοῦ comes after not of quantified-flesh; 1/9 of words 2528-2541",
 "better": {
 "i": 2535,
 "w": "not of quantified-flesh but",
@@ -3468,8 +3685,12 @@ false
 ],
 "readers": [
 2530,
+2530,
+2530,
+2530,
 2530
 ],
+"other": null,
 "sent": [
 "objection",
 "script elsewhere"
@@ -3500,6 +3721,7 @@ false
 2615,
 2615
 ],
+"other": null,
 "sent": [],
 "script": 2615,
 "script_rule": "R6",
@@ -3527,6 +3749,7 @@ false
 2693,
 2693
 ],
+"other": null,
 "sent": [],
 "script": 2693,
 "script_rule": "R1",
@@ -3543,8 +3766,8 @@ false
 "i": 0,
 "half": 0,
 "rule": "R3",
-"how": "third",
-"why": "column start that opens its sentence and the chapter",
+"how": "three of five",
+"why": "column's first line opens the sentence and chapter",
 "better": null,
 "free": [
 false,
@@ -3552,8 +3775,12 @@ false
 ],
 "readers": [
 0,
+0,
+0,
+0,
 0
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -3583,6 +3810,7 @@ false
 72,
 72
 ],
+"other": null,
 "sent": [],
 "script": 72,
 "script_rule": "R6",
@@ -3610,6 +3838,7 @@ false
 152,
 152
 ],
+"other": null,
 "sent": [],
 "script": 152,
 "script_rule": "R4",
@@ -3635,8 +3864,10 @@ false
 ],
 "readers": [
 231,
+231,
 231
 ],
+"other": null,
 "sent": [],
 "script": 231,
 "script_rule": "R7",
@@ -3664,6 +3895,7 @@ false
 289,
 289
 ],
+"other": null,
 "sent": [],
 "script": 289,
 "script_rule": "R6",
@@ -3691,6 +3923,7 @@ false
 372,
 372
 ],
+"other": null,
 "sent": [],
 "script": 372,
 "script_rule": "R5",
@@ -3707,8 +3940,8 @@ false
 "i": 440,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ὀνομάτων ἕκαστον is 'every term'; 'as of all such terms' only takes it up again, and 'Now' is the line before's",
+"how": "three of five",
+"why": "ὥσπερ καὶ τῶν ἄλλων ὀνομάτων ἕκαστον; 'Now' is the line before",
 "better": null,
 "free": [
 false,
@@ -3716,8 +3949,12 @@ false
 ],
 "readers": [
 440,
+440,
+440,
+440,
 440
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -3747,6 +3984,7 @@ false
 517,
 517
 ],
+"other": null,
 "sent": [],
 "script": 515,
 "script_rule": "R3",
@@ -3774,6 +4012,7 @@ false
 575,
 575
 ],
+"other": null,
 "sent": [],
 "script": 575,
 "script_rule": "R1",
@@ -3787,11 +4026,11 @@ false
 {
 "n": "323a10",
 "chapter": "1.6",
-"i": 649,
+"i": 647,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ποιητικά is 'to act'; 'suffer action' of the line before does not outnumber 'to act and'",
+"how": "R7 counted",
+"why": "ποιητικά is 'such as to act'; R5 fails (only 2 earlier words before 'Hence'). Up to 'action': own 5 (such as to 'act' and), earlier 2 ('suffer action'): stays",
 "better": null,
 "free": [
 false,
@@ -3799,8 +4038,12 @@ false
 ],
 "readers": [
 654,
+649,
+649,
+654,
 649
 ],
+"other": null,
 "sent": [
 "differ"
 ],
@@ -3810,8 +4053,8 @@ false
 "now": 650,
 "stored": true,
 "greek": "καὶ ποιητικά· ὥστε φανερὸν ὅτι ταῦτα ἅπτεσθαι πέφυκεν",
-"words": "to 'act' and 'suffer action' Hence",
-"at": "to 'act' and 'suffer action'. Hence it is"
+"words": "such as to 'act' and 'suffer",
+"at": "such as to 'act' and 'suffer action'. Hence"
 },
 {
 "n": "323a15",
@@ -3819,8 +4062,8 @@ false
 "i": 729,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ἐροῦμεν ὡσαύτως comes first; 'Clearly therefore' is the line before's",
+"how": "three of five",
+"why": "ἐροῦμεν ὡσαύτως comes first; 'Clearly therefore' is the line before",
 "better": null,
 "free": [
 false,
@@ -3828,8 +4071,12 @@ false
 ],
 "readers": [
 729,
+729,
+729,
+729,
 729
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -3859,6 +4106,7 @@ false
 828,
 828
 ],
+"other": null,
 "sent": [],
 "script": 828,
 "script_rule": "R5",
@@ -3884,8 +4132,10 @@ false
 ],
 "readers": [
 965,
+965,
 965
 ],
+"other": null,
 "sent": [],
 "script": 965,
 "script_rule": "R7",
@@ -3913,6 +4163,7 @@ false
 1038,
 1038
 ],
+"other": null,
 "sent": [],
 "script": 1038,
 "script_rule": "R1",
@@ -3940,6 +4191,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R3",
@@ -3956,8 +4208,8 @@ false
 "i": 37,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "μᾶλλον is 'more'; its clause opens with 'neither of two likes', mostly this line's θάτερον θατέρου",
+"how": "three of five",
+"why": "μᾶλλον is 'more'; its clause opens with 'neither of two likes', θάτερον of the same line",
 "better": null,
 "free": [
 false,
@@ -3965,8 +4217,17 @@ false
 ],
 "readers": [
 37,
-41
+41,
+37,
+37,
+37
 ],
+"other": {
+"i": 41,
+"w": "is more apt than",
+"rule": "R1",
+"why": "μᾶλλον is 'more', stepping back over 'is'"
+},
 "sent": [
 "differ",
 "script elsewhere"
@@ -3997,6 +4258,7 @@ false
 113,
 113
 ],
+"other": null,
 "sent": [],
 "script": 113,
 "script_rule": "R1",
@@ -4024,6 +4286,7 @@ false
 188,
 188
 ],
+"other": null,
 "sent": [],
 "script": 188,
 "script_rule": "R5",
@@ -4051,6 +4314,7 @@ false
 274,
 274
 ],
+"other": null,
 "sent": [],
 "script": 274,
 "script_rule": "R1",
@@ -4078,6 +4342,7 @@ false
 345,
 345
 ],
+"other": null,
 "sent": [],
 "script": 345,
 "script_rule": "R1",
@@ -4094,7 +4359,7 @@ false
 "i": 410,
 "half": 13,
 "rule": "R6",
-"how": "third",
+"how": "three of five",
 "why": "οὐ τὸ τυχόν is 'not any things selected at random'; the clause starts at the dash",
 "better": {
 "i": 400,
@@ -4107,8 +4372,17 @@ false
 ],
 "readers": [
 410,
-411
+411,
+410,
+400,
+410
 ],
+"other": {
+"i": 400,
+"w": "only those things which",
+"rule": "R4",
+"why": "'not any things at random' comes after ἀλλ' ὅσα ἢ ἐναντία; fraction 2/37 of words 397-443"
+},
 "sent": [
 "objection"
 ],
@@ -4138,6 +4412,7 @@ false
 468,
 468
 ],
+"other": null,
 "sent": [],
 "script": 468,
 "script_rule": "R3",
@@ -4154,8 +4429,8 @@ false
 "i": 521,
 "half": 0,
 "rule": "R2",
-"how": "third",
-"why": "ἀλλήλοις is 'one another'; 'unlike' before it is the line before's",
+"how": "three of five",
+"why": "ἀλλήλοις closes the sentence, nothing of the line before after it",
 "better": null,
 "free": [
 false,
@@ -4163,8 +4438,12 @@ false
 ],
 "readers": [
 521,
+521,
+521,
+521,
 521
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -4194,6 +4473,7 @@ false
 585,
 585
 ],
+"other": null,
 "sent": [],
 "script": 585,
 "script_rule": "R1",
@@ -4221,6 +4501,7 @@ false
 659,
 659
 ],
+"other": null,
 "sent": [],
 "script": 659,
 "script_rule": "R6",
@@ -4248,6 +4529,7 @@ false
 751,
 751
 ],
+"other": null,
 "sent": [],
 "script": 751,
 "script_rule": "R1",
@@ -4275,6 +4557,7 @@ false
 820,
 820
 ],
+"other": null,
 "sent": [],
 "script": 819,
 "script_rule": "R1",
@@ -4291,8 +4574,8 @@ false
 "i": 896,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "φαμεν is 'we speak'; 'not only … but also' belongs to this line's pair of doctor and wine",
+"how": "three of five",
+"why": "φαμεν comes before 'doctor'; 'for' is the line before",
 "better": null,
 "free": [
 false,
@@ -4300,8 +4583,12 @@ false
 ],
 "readers": [
 896,
+896,
+896,
+896,
 896
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -4331,6 +4618,7 @@ false
 985,
 985
 ],
+"other": null,
 "sent": [],
 "script": 985,
 "script_rule": "R1",
@@ -4358,6 +4646,7 @@ false
 1001,
 1001
 ],
+"other": null,
 "sent": [],
 "script": 1001,
 "script_rule": "R3",
@@ -4374,8 +4663,8 @@ false
 "i": 1063,
 "half": 0,
 "rule": "R7",
-"how": "third",
-"why": "ταῦτα is 'Those', but most words up to 'matter' are the line before's",
+"how": "three of five",
+"why": "the words from 'Those'/'forms' on are mostly the line before's up to 'matter'",
 "better": null,
 "free": [
 false,
@@ -4383,8 +4672,12 @@ false
 ],
 "readers": [
 1063,
+1063,
+1063,
+1063,
 1063
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -4414,6 +4707,7 @@ false
 1134,
 1135
 ],
+"other": null,
 "sent": [],
 "script": 1135,
 "script_rule": "R1",
@@ -4441,6 +4735,7 @@ false
 1213,
 1213
 ],
+"other": null,
 "sent": [],
 "script": 1213,
 "script_rule": "R1",
@@ -4468,6 +4763,7 @@ false
 1279,
 1279
 ],
+"other": null,
 "sent": [],
 "script": 1280,
 "script_rule": "R1",
@@ -4484,8 +4780,8 @@ false
 "i": 0,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "the line's sentence has no English, so the chapter's first word is the only place for it",
+"how": "three of five",
+"why": "the Greek opening sentence has no English; the chapter starts here",
 "better": null,
 "free": [
 true,
@@ -4493,8 +4789,12 @@ true
 ],
 "readers": [
 0,
+0,
+0,
+0,
 0
 ],
+"other": null,
 "sent": [
 "free",
 "no script place"
@@ -4525,6 +4825,7 @@ false
 51,
 51
 ],
+"other": null,
 "sent": [],
 "script": 51,
 "script_rule": "R1",
@@ -4552,6 +4853,7 @@ false
 132,
 132
 ],
+"other": null,
 "sent": [],
 "script": 133,
 "script_rule": "R1",
@@ -4579,6 +4881,7 @@ false
 145,
 145
 ],
+"other": null,
 "sent": [],
 "script": 145,
 "script_rule": "R3",
@@ -4606,6 +4909,7 @@ false
 196,
 196
 ],
+"other": null,
 "sent": [],
 "script": 196,
 "script_rule": "R1",
@@ -4633,6 +4937,7 @@ false
 294,
 294
 ],
+"other": null,
 "sent": [],
 "script": 294,
 "script_rule": "R1",
@@ -4660,6 +4965,7 @@ false
 366,
 366
 ],
+"other": null,
 "sent": [],
 "script": 366,
 "script_rule": "R6",
@@ -4687,6 +4993,7 @@ false
 451,
 451
 ],
+"other": null,
 "sent": [],
 "script": 451,
 "script_rule": "R1",
@@ -4714,6 +5021,7 @@ false
 510,
 510
 ],
+"other": null,
 "sent": [],
 "script": 510,
 "script_rule": "R1",
@@ -4741,6 +5049,7 @@ false
 590,
 590
 ],
+"other": null,
 "sent": [],
 "script": 590,
 "script_rule": "R1",
@@ -4768,6 +5077,7 @@ false
 664,
 664
 ],
+"other": null,
 "sent": [],
 "script": 663,
 "script_rule": "R6",
@@ -4795,6 +5105,7 @@ false
 692,
 692
 ],
+"other": null,
 "sent": [],
 "script": 692,
 "script_rule": "R3",
@@ -4820,8 +5131,10 @@ false
 ],
 "readers": [
 743,
+743,
 743
 ],
+"other": null,
 "sent": [],
 "script": 742,
 "script_rule": "R7",
@@ -4849,6 +5162,7 @@ false
 813,
 813
 ],
+"other": null,
 "sent": [],
 "script": 813,
 "script_rule": "R1",
@@ -4876,6 +5190,7 @@ false
 866,
 866
 ],
+"other": null,
 "sent": [],
 "script": 866,
 "script_rule": "R6",
@@ -4903,6 +5218,7 @@ false
 956,
 956
 ],
+"other": null,
 "sent": [],
 "script": 956,
 "script_rule": "R6",
@@ -4930,6 +5246,7 @@ false
 1035,
 1035
 ],
+"other": null,
 "sent": [],
 "script": 1035,
 "script_rule": "R1",
@@ -4957,6 +5274,7 @@ false
 1102,
 1102
 ],
+"other": null,
 "sent": [],
 "script": 1102,
 "script_rule": "R1",
@@ -4973,8 +5291,8 @@ false
 "i": 1172,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ἀδιαιρέτων στερεῶν, stepping back over 'of'",
+"how": "three of five",
+"why": "ἀδιαιρέτων στερεῶν, with its of",
 "better": null,
 "free": [
 false,
@@ -4982,8 +5300,12 @@ false
 ],
 "readers": [
 1172,
+1172,
+1172,
+1172,
 1172
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -5013,6 +5335,7 @@ false
 1198,
 1198
 ],
+"other": null,
 "sent": [],
 "script": 1198,
 "script_rule": "R3",
@@ -5029,8 +5352,8 @@ false
 "i": 1263,
 "half": 0,
 "rule": "R5",
-"how": "third",
-"why": "θερμόν alone closes the sentence, and eight words of the line before follow it; ἀνάγκη γάρ opens at 'for'",
+"how": "three of five",
+"why": "one word closes the sentence, eight words of the line before follow it",
 "better": null,
 "free": [
 false,
@@ -5038,8 +5361,12 @@ false
 ],
 "readers": [
 1263,
+1263,
+1263,
+1263,
 1263
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -5058,8 +5385,8 @@ false
 "i": 1322,
 "half": 4,
 "rule": "R7",
-"how": "third",
-"why": "after 'any indivisible' the words up to 'is' are the line before's; ὥστε δῆλον begins after the dash",
+"how": "three of five",
+"why": "after any indivisible the words are the line before up to is",
 "better": null,
 "free": [
 false,
@@ -5067,8 +5394,12 @@ false
 ],
 "readers": [
 1322,
+1322,
+1322,
+1322,
 1322
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -5098,6 +5429,7 @@ false
 1406,
 1406
 ],
+"other": null,
 "sent": [],
 "script": 1404,
 "script_rule": "R6",
@@ -5125,6 +5457,7 @@ false
 1508,
 1508
 ],
+"other": null,
 "sent": [],
 "script": 1508,
 "script_rule": "R6",
@@ -5152,6 +5485,7 @@ false
 1577,
 1577
 ],
+"other": null,
 "sent": [],
 "script": 1577,
 "script_rule": "R1",
@@ -5179,6 +5513,7 @@ false
 1648,
 1648
 ],
+"other": null,
 "sent": [],
 "script": 1648,
 "script_rule": "R1",
@@ -5206,6 +5541,7 @@ false
 1740,
 1741
 ],
+"other": null,
 "sent": [],
 "script": 1741,
 "script_rule": "R1",
@@ -5233,6 +5569,7 @@ false
 1759,
 1759
 ],
+"other": null,
 "sent": [],
 "script": 1759,
 "script_rule": "R3",
@@ -5260,6 +5597,7 @@ false
 1832,
 1832
 ],
+"other": null,
 "sent": [],
 "script": 1832,
 "script_rule": "R1",
@@ -5276,8 +5614,8 @@ false
 "i": 1903,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "ἔχον is 'had'; its clause opens with πάσχοι τὸν αὐτὸν τρόπον of the same line",
+"how": "three of five",
+"why": "πάσχοι τὸν αὐτὸν τρόπον opens the clause that holds had",
 "better": null,
 "free": [
 false,
@@ -5285,8 +5623,12 @@ false
 ],
 "readers": [
 1903,
+1903,
+1903,
+1903,
 1903
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -5316,6 +5658,7 @@ false
 1983,
 1983
 ],
+"other": null,
 "sent": [],
 "script": 1983,
 "script_rule": "R1",
@@ -5343,6 +5686,7 @@ false
 2053,
 2053
 ],
+"other": null,
 "sent": [],
 "script": 2053,
 "script_rule": "R1",
@@ -5370,6 +5714,7 @@ false
 2145,
 2145
 ],
+"other": null,
 "sent": [],
 "script": 2145,
 "script_rule": "R1",
@@ -5385,9 +5730,9 @@ false
 "chapter": "1.9",
 "i": 0,
 "half": 0,
-"rule": "R6",
-"how": "third",
-"why": "the line opens the chapter",
+"rule": "R1",
+"how": "three of five",
+"why": "chapter start",
 "better": null,
 "free": [
 false,
@@ -5395,8 +5740,12 @@ false
 ],
 "readers": [
 0,
+0,
+0,
+0,
 0
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -5424,8 +5773,10 @@ false
 ],
 "readers": [
 19,
+19,
 19
 ],
+"other": null,
 "sent": [],
 "script": 19,
 "script_rule": "R1",
@@ -5453,6 +5804,7 @@ false
 113,
 113
 ],
+"other": null,
 "sent": [],
 "script": 113,
 "script_rule": "R1",
@@ -5480,6 +5832,7 @@ false
 125,
 125
 ],
+"other": null,
 "sent": [],
 "script": 123,
 "script_rule": "R3",
@@ -5507,6 +5860,7 @@ false
 190,
 190
 ],
+"other": null,
 "sent": [],
 "script": 190,
 "script_rule": "R1",
@@ -5534,6 +5888,7 @@ false
 291,
 291
 ],
+"other": null,
 "sent": [],
 "script": 291,
 "script_rule": "R1",
@@ -5561,6 +5916,7 @@ false
 375,
 377
 ],
+"other": null,
 "sent": [],
 "script": 375,
 "script_rule": "R1",
@@ -5574,11 +5930,11 @@ false
 {
 "n": "327a20",
 "chapter": "1.9",
-"i": 428,
+"i": 427,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "ἐξ ὑγροῦ is 'from the liquid', and its clause opens with γέγονεν; 'for' is the line before's γάρ",
+"how": "three of five",
+"why": "ἐξ ὑγροῦ γέγονεν, moved to the clause start",
 "better": null,
 "free": [
 false,
@@ -5586,8 +5942,12 @@ false
 ],
 "readers": [
 427,
+427,
+428,
+427,
 427
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -5597,8 +5957,8 @@ false
 "now": 428,
 "stored": true,
 "greek": "φύσιν πεπηγὸς ἐξ ὑγροῦ γέγονεν· οὐδ' ἐνυπάρχει τὰ",
-"words": "it has passed from the liquid",
-"at": "it has passed from the liquid to the"
+"words": "for it has passed from the",
+"at": "for it has passed from the liquid to"
 },
 {
 "n": "327a25",
@@ -5617,6 +5977,7 @@ false
 508,
 508
 ],
+"other": null,
 "sent": [],
 "script": 508,
 "script_rule": "R1",
@@ -5644,6 +6005,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R6",
@@ -5660,8 +6022,8 @@ false
 "i": 79,
 "half": 0,
 "rule": "R5",
-"how": "third",
-"why": "four words close the sentence and nine of the line before's follow 'according to some thinkers'; 6/10 of 69-84",
+"how": "three of five",
+"why": "four words close the sentence, nine of the line before stand between; 6/10 of words 69-84",
 "better": {
 "i": 83,
 "w": "with another They argue",
@@ -5673,8 +6035,12 @@ false
 ],
 "readers": [
 79,
+79,
+79,
+79,
 79
 ],
+"other": null,
 "sent": [
 "objection",
 "script elsewhere"
@@ -5705,6 +6071,7 @@ false
 93,
 93
 ],
+"other": null,
 "sent": [],
 "script": 93,
 "script_rule": "R3",
@@ -5732,6 +6099,7 @@ false
 151,
 151
 ],
+"other": null,
 "sent": [],
 "script": 151,
 "script_rule": "R1",
@@ -5748,8 +6116,8 @@ false
 "i": 237,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ὄντων φανερῶν; 'these distinctions' is the line before's",
+"how": "three of five",
+"why": "ὄντων φανερῶν",
 "better": null,
 "free": [
 false,
@@ -5757,8 +6125,12 @@ false
 ],
 "readers": [
 237,
+237,
+237,
+237,
 237
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -5786,8 +6158,10 @@ false
 ],
 "readers": [
 319,
+319,
 319
 ],
+"other": null,
 "sent": [],
 "script": 319,
 "script_rule": "R7",
@@ -5815,6 +6189,7 @@ false
 372,
 373
 ],
+"other": null,
 "sent": [],
 "script": 373,
 "script_rule": "R1",
@@ -5842,6 +6217,7 @@ false
 438,
 438
 ],
+"other": null,
 "sent": [],
 "script": 438,
 "script_rule": "R1",
@@ -5869,6 +6245,7 @@ false
 518,
 518
 ],
+"other": null,
 "sent": [],
 "script": 518,
 "script_rule": "R1",
@@ -5896,6 +6273,7 @@ false
 583,
 583
 ],
+"other": null,
 "sent": [],
 "script": 583,
 "script_rule": "R1",
@@ -5923,6 +6301,7 @@ false
 604,
 604
 ],
+"other": null,
 "sent": [],
 "script": 599,
 "script_rule": "R3",
@@ -5950,6 +6329,7 @@ false
 672,
 672
 ],
+"other": null,
 "sent": [],
 "script": 672,
 "script_rule": "R1",
@@ -5977,6 +6357,7 @@ false
 765,
 765
 ],
+"other": null,
 "sent": [],
 "script": 765,
 "script_rule": "R1",
@@ -5993,8 +6374,8 @@ false
 "i": 843,
 "half": 0,
 "rule": "R2",
-"how": "third",
-"why": "ὀξύ finishes the clause",
+"how": "three of five",
+"why": "ὀξύ closes the clause",
 "better": null,
 "free": [
 false,
@@ -6002,8 +6383,12 @@ false
 ],
 "readers": [
 843,
+843,
+843,
+843,
 843
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -6033,6 +6418,7 @@ false
 946,
 946
 ],
+"other": null,
 "sent": [],
 "script": 946,
 "script_rule": "R1",
@@ -6046,11 +6432,11 @@ false
 {
 "n": "328a25",
 "chapter": "1.10",
-"i": 1047,
+"i": 1048,
 "half": 0,
 "rule": "R7",
-"how": "third",
-"why": "μεγάλα is 'a large bulk', but ten of the sixteen words from there to 'a little' are the line before's",
+"how": "R7 counted",
+"why": "R1 on 'a large bulk' (μεγάλα). Up to 'or': own 6 (a large bulk, be brought together), earlier 9 (of these easily-divisible 'reciprocating' materials, with a little, or), 'one of' supplied: moves",
 "better": null,
 "free": [
 false,
@@ -6058,8 +6444,12 @@ false
 ],
 "readers": [
 1047,
-1031
+1031,
+1047,
+1048,
+1047
 ],
+"other": null,
 "sent": [
 "differ"
 ],
@@ -6069,8 +6459,8 @@ false
 "now": 1030,
 "stored": true,
 "greek": "μεγάλα μικροῖς συντιθέμενα οὐ ποιεῖ μίξιν, ἀλλ' αὔξησιν τοῦ",
-"words": "or with a small piece of",
-"at": "(or with a small piece) of another, the"
+"words": "with a small piece of another",
+"at": "with a small piece) of another, the effect"
 },
 {
 "n": "328a30",
@@ -6078,8 +6468,8 @@ false
 "i": 1130,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ἐκ τῆς αὑτοῦ φύσεως stands before εἰς τὸ κρατοῦν in the English",
+"how": "three of five",
+"why": "ἐκ τῆς αὑτοῦ φύσεως stands before εἰς τὸ κρατοῦν",
 "better": null,
 "free": [
 false,
@@ -6087,8 +6477,17 @@ false
 ],
 "readers": [
 1130,
-1130
+1130,
+1130,
+1130,
+1135
 ],
+"other": {
+"i": 1135,
+"w": "towards the dominant: yet",
+"rule": "R1",
+"why": "the line opens on 'towards the dominant'"
+},
 "sent": [
 "script elsewhere"
 ],
@@ -6118,6 +6517,7 @@ false
 1203,
 1203
 ],
+"other": null,
 "sent": [],
 "script": 1203,
 "script_rule": "R6",
@@ -6145,6 +6545,7 @@ false
 1222,
 1222
 ],
+"other": null,
 "sent": [],
 "script": 1221,
 "script_rule": "R3",
@@ -6172,6 +6573,7 @@ false
 1280,
 1280
 ],
+"other": null,
 "sent": [],
 "script": 1282,
 "script_rule": "R4",
@@ -6199,6 +6601,7 @@ false
 1352,
 1352
 ],
+"other": null,
 "sent": [],
 "script": 1352,
 "script_rule": "R1",
@@ -6226,6 +6629,7 @@ false
 1426,
 1426
 ],
+"other": null,
 "sent": [],
 "script": 1425,
 "script_rule": "R6",
@@ -6253,6 +6657,7 @@ false
 1510,
 1510
 ],
+"other": null,
 "sent": [],
 "script": 1509,
 "script_rule": "R1",
@@ -6269,8 +6674,8 @@ false
 "i": 0,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "the line opens the chapter, and its place in the clause goes back to the chapter's first word",
+"how": "three of five",
+"why": "opens the chapter",
 "better": null,
 "free": [
 false,
@@ -6278,8 +6683,12 @@ false
 ],
 "readers": [
 0,
+0,
+0,
+0,
 0
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -6309,6 +6718,7 @@ false
 44,
 44
 ],
+"other": null,
 "sent": [],
 "script": 44,
 "script_rule": "R1",
@@ -6336,6 +6746,7 @@ false
 117,
 117
 ],
+"other": null,
 "sent": [],
 "script": 117,
 "script_rule": "R1",
@@ -6363,6 +6774,7 @@ false
 141,
 141
 ],
+"other": null,
 "sent": [],
 "script": 141,
 "script_rule": "R3",
@@ -6376,11 +6788,11 @@ false
 {
 "n": "329a5",
 "chapter": "2.1",
-"i": 191,
+"i": 187,
 "half": 0,
 "rule": "R5",
-"how": "third",
-"why": "two closing words, 'of things', stand before the whole parenthesis of earlier lines; the first Greek word after the stop is Ὅτι, 'that', and 'we may agree' is the next line's",
+"how": "three of five",
+"why": "two closing words, 'of things', then the parenthesis of earlier lines before the next sentence",
 "better": null,
 "free": [
 false,
@@ -6388,8 +6800,17 @@ false
 ],
 "readers": [
 191,
+187,
+191,
+187,
 187
 ],
+"other": {
+"i": 191,
+"w": "that the primary materials",
+"rule": "R5",
+"why": "two closing words 'of things' pulled back over 'Some, for instance'; next clause opens with Ὅτι"
+},
 "sent": [
 "differ",
 "script elsewhere"
@@ -6400,8 +6821,8 @@ false
 "now": 162,
 "stored": true,
 "greek": "τοῖς πράγμασιν. Ὅτι μὲν οὖν τὰ πρῶτα ἀρχὰς καὶ στοιχεῖα",
-"words": "that the primary materials whose change",
-"at": "that the primary materials, whose change (whether it"
+"words": "Now we may agree that the",
+"at": "Now we may agree that the primary materials,"
 },
 {
 "n": "329a10",
@@ -6418,8 +6839,10 @@ false
 ],
 "readers": [
 242,
+244,
 244
 ],
+"other": null,
 "sent": [],
 "script": 244,
 "script_rule": "R1",
@@ -6445,8 +6868,10 @@ false
 ],
 "readers": [
 304,
+304,
 304
 ],
+"other": null,
 "sent": [],
 "script": 304,
 "script_rule": "R7",
@@ -6474,6 +6899,7 @@ false
 360,
 360
 ],
+"other": null,
 "sent": [],
 "script": 360,
 "script_rule": "R1",
@@ -6501,6 +6927,7 @@ false
 452,
 452
 ],
+"other": null,
 "sent": [],
 "script": 452,
 "script_rule": "R1",
@@ -6517,8 +6944,8 @@ false
 "i": 491,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "διοριστέον is 'we must give a detailed explanation'; the earlier line's words after it do not outnumber the line's own",
+"how": "R7 counted",
+"why": "R1 on 'we must' (διοριστέον). Up to 'matter': own 12 (we must, give a detailed explanation of, the primary bodies = τὰ πρῶτα / περὶ τούτων, as well), earlier 10 (however, since they too are similarly derived from the matter): stays",
 "better": null,
 "free": [
 false,
@@ -6526,8 +6953,12 @@ false
 ],
 "readers": [
 491,
+491,
+491,
+513,
 491
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -6557,6 +6988,7 @@ false
 573,
 573
 ],
+"other": null,
 "sent": [],
 "script": 573,
 "script_rule": "R1",
@@ -6584,6 +7016,7 @@ false
 606,
 606
 ],
+"other": null,
 "sent": [],
 "script": 606,
 "script_rule": "R3",
@@ -6611,6 +7044,7 @@ false
 664,
 664
 ],
+"other": null,
 "sent": [],
 "script": 664,
 "script_rule": "R1",
@@ -6638,6 +7072,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R1",
@@ -6654,8 +7089,8 @@ false
 "i": 57,
 "half": 12,
 "rule": "R1",
-"how": "third",
-"why": "καὶ κατὰ ἁπτὴν ἐναντίωσιν begins at the second part of the run; only διαφέρουσι comes later",
+"how": "three of five",
+"why": "καὶ κατὰ ἁπτὴν ἐναντίωσιν comes before 'are differentiated'",
 "better": null,
 "free": [
 false,
@@ -6663,8 +7098,12 @@ false
 ],
 "readers": [
 57,
+57,
+57,
+57,
 57
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -6694,6 +7133,7 @@ false
 128,
 128
 ],
+"other": null,
 "sent": [],
 "script": 128,
 "script_rule": "R1",
@@ -6721,6 +7161,7 @@ false
 175,
 175
 ],
+"other": null,
 "sent": [],
 "script": 174,
 "script_rule": "R6",
@@ -6748,6 +7189,7 @@ false
 246,
 246
 ],
+"other": null,
 "sent": [],
 "script": 245,
 "script_rule": "R1",
@@ -6775,6 +7217,7 @@ false
 302,
 302
 ],
+"other": null,
 "sent": [],
 "script": 302,
 "script_rule": "R6",
@@ -6802,6 +7245,7 @@ false
 397,
 397
 ],
+"other": null,
 "sent": [],
 "script": 397,
 "script_rule": "R3",
@@ -6829,6 +7273,7 @@ false
 463,
 463
 ],
+"other": null,
 "sent": [],
 "script": 463,
 "script_rule": "R1",
@@ -6856,6 +7301,7 @@ false
 541,
 541
 ],
+"other": null,
 "sent": [],
 "script": 541,
 "script_rule": "R1",
@@ -6883,6 +7329,7 @@ false
 617,
 617
 ],
+"other": null,
 "sent": [],
 "script": 617,
 "script_rule": "R1",
@@ -6910,6 +7357,7 @@ false
 693,
 693
 ],
+"other": null,
 "sent": [],
 "script": 691,
 "script_rule": "R1",
@@ -6937,6 +7385,7 @@ false
 771,
 771
 ],
+"other": null,
 "sent": [],
 "script": 771,
 "script_rule": "R1",
@@ -6964,6 +7413,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R4",
@@ -6991,6 +7441,7 @@ false
 58,
 58
 ],
+"other": null,
 "sent": [],
 "script": 58,
 "script_rule": "R3",
@@ -7018,6 +7469,7 @@ false
 110,
 110
 ],
+"other": null,
 "sent": [],
 "script": 110,
 "script_rule": "R1",
@@ -7045,6 +7497,7 @@ false
 163,
 163
 ],
+"other": null,
 "sent": [],
 "script": 163,
 "script_rule": "R1",
@@ -7070,8 +7523,10 @@ false
 ],
 "readers": [
 231,
+231,
 231
 ],
+"other": null,
 "sent": [],
 "script": 233,
 "script_rule": "R6",
@@ -7088,8 +7543,8 @@ false
 "i": 308,
 "half": 0,
 "rule": "R7",
-"how": "third",
-"why": "the line opens on 'advocate', but 'four from the start' is the line before's",
+"how": "three of five",
+"why": "opens on 'advocate', but 'four from the start' is the line before's",
 "better": null,
 "free": [
 false,
@@ -7097,8 +7552,12 @@ false
 ],
 "readers": [
 308,
+308,
+308,
+308,
 308
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -7128,6 +7587,7 @@ false
 385,
 385
 ],
+"other": null,
 "sent": [],
 "script": 385,
 "script_rule": "R1",
@@ -7155,6 +7615,7 @@ false
 450,
 450
 ],
+"other": null,
 "sent": [],
 "script": 450,
 "script_rule": "R1",
@@ -7182,6 +7643,7 @@ false
 521,
 521
 ],
+"other": null,
 "sent": [],
 "script": 521,
 "script_rule": "R5",
@@ -7209,6 +7671,7 @@ false
 587,
 587
 ],
+"other": null,
 "sent": [],
 "script": 587,
 "script_rule": "R1",
@@ -7236,6 +7699,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R4",
@@ -7263,6 +7727,7 @@ false
 46,
 46
 ],
+"other": null,
 "sent": [],
 "script": 46,
 "script_rule": "R1",
@@ -7290,6 +7755,7 @@ false
 119,
 119
 ],
+"other": null,
 "sent": [],
 "script": 119,
 "script_rule": "R1",
@@ -7317,6 +7783,7 @@ false
 190,
 190
 ],
+"other": null,
 "sent": [],
 "script": 190,
 "script_rule": "R1",
@@ -7344,6 +7811,7 @@ false
 272,
 272
 ],
+"other": null,
 "sent": [],
 "script": 272,
 "script_rule": "R6",
@@ -7371,6 +7839,7 @@ false
 343,
 343
 ],
+"other": null,
 "sent": [],
 "script": 343,
 "script_rule": "R1",
@@ -7398,6 +7867,7 @@ false
 411,
 411
 ],
+"other": null,
 "sent": [],
 "script": 411,
 "script_rule": "R1",
@@ -7425,6 +7895,7 @@ false
 435,
 435
 ],
+"other": null,
 "sent": [],
 "script": 435,
 "script_rule": "R3",
@@ -7452,6 +7923,7 @@ false
 491,
 491
 ],
+"other": null,
 "sent": [],
 "script": 491,
 "script_rule": "R1",
@@ -7479,6 +7951,7 @@ false
 553,
 553
 ],
+"other": null,
 "sent": [],
 "script": 553,
 "script_rule": "R1",
@@ -7506,6 +7979,7 @@ false
 622,
 622
 ],
+"other": null,
 "sent": [],
 "script": 624,
 "script_rule": "R1",
@@ -7533,6 +8007,7 @@ false
 705,
 705
 ],
+"other": null,
 "sent": [],
 "script": 703,
 "script_rule": "R4",
@@ -7560,6 +8035,7 @@ false
 781,
 781
 ],
+"other": null,
 "sent": [],
 "script": 781,
 "script_rule": "R1",
@@ -7585,8 +8061,10 @@ false
 ],
 "readers": [
 857,
+857,
 857
 ],
+"other": null,
 "sent": [],
 "script": 857,
 "script_rule": "R7",
@@ -7614,6 +8092,7 @@ false
 921,
 921
 ],
+"other": null,
 "sent": [],
 "script": 921,
 "script_rule": "R1",
@@ -7641,6 +8120,7 @@ false
 967,
 967
 ],
+"other": null,
 "sent": [],
 "script": 967,
 "script_rule": "R3",
@@ -7657,8 +8137,8 @@ false
 "i": 0,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "the English leaves this Greek sentence out, so the chapter's first word is the only place for it",
+"how": "three of five",
+"why": "the line's own sentence is not in the English, so it stands at the chapter's opening",
 "better": null,
 "free": [
 true,
@@ -7666,8 +8146,12 @@ false
 ],
 "readers": [
 0,
+0,
+0,
+0,
 0
 ],
+"other": null,
 "sent": [
 "free",
 "no script place"
@@ -7696,8 +8180,10 @@ false
 ],
 "readers": [
 21,
+21,
 21
 ],
+"other": null,
 "sent": [],
 "script": 21,
 "script_rule": "R7",
@@ -7725,6 +8211,7 @@ false
 91,
 91
 ],
+"other": null,
 "sent": [],
 "script": 92,
 "script_rule": "R1",
@@ -7752,6 +8239,7 @@ false
 187,
 187
 ],
+"other": null,
 "sent": [],
 "script": 187,
 "script_rule": "R5",
@@ -7779,6 +8267,7 @@ false
 270,
 270
 ],
+"other": null,
 "sent": [],
 "script": 270,
 "script_rule": "R1",
@@ -7806,6 +8295,7 @@ false
 348,
 348
 ],
+"other": null,
 "sent": [],
 "script": 348,
 "script_rule": "R1",
@@ -7831,8 +8321,10 @@ false
 ],
 "readers": [
 422,
+422,
 422
 ],
+"other": null,
 "sent": [],
 "script": 421,
 "script_rule": "R7",
@@ -7860,6 +8352,7 @@ false
 492,
 492
 ],
+"other": null,
 "sent": [],
 "script": 492,
 "script_rule": "R6",
@@ -7887,6 +8380,7 @@ false
 514,
 514
 ],
+"other": null,
 "sent": [],
 "script": 512,
 "script_rule": "R3",
@@ -7914,6 +8408,7 @@ false
 573,
 573
 ],
+"other": null,
 "sent": [],
 "script": 573,
 "script_rule": "R1",
@@ -7941,6 +8436,7 @@ false
 662,
 662
 ],
+"other": null,
 "sent": [],
 "script": 662,
 "script_rule": "R1",
@@ -7966,8 +8462,10 @@ false
 ],
 "readers": [
 740,
+740,
 740
 ],
+"other": null,
 "sent": [],
 "script": 740,
 "script_rule": "R7",
@@ -7995,6 +8493,7 @@ false
 811,
 811
 ],
+"other": null,
 "sent": [],
 "script": 811,
 "script_rule": "R1",
@@ -8022,6 +8521,7 @@ false
 881,
 881
 ],
+"other": null,
 "sent": [],
 "script": 881,
 "script_rule": "R1",
@@ -8049,6 +8549,7 @@ false
 954,
 954
 ],
+"other": null,
 "sent": [],
 "script": 955,
 "script_rule": "R1",
@@ -8074,8 +8575,10 @@ false
 ],
 "readers": [
 1032,
+1032,
 1032
 ],
+"other": null,
 "sent": [],
 "script": 1032,
 "script_rule": "R7",
@@ -8103,6 +8606,7 @@ false
 1050,
 1050
 ],
+"other": null,
 "sent": [],
 "script": 1053,
 "script_rule": "R5",
@@ -8130,6 +8634,7 @@ false
 1119,
 1117
 ],
+"other": null,
 "sent": [],
 "script": 1119,
 "script_rule": "R1",
@@ -8157,6 +8662,7 @@ false
 1208,
 1208
 ],
+"other": null,
 "sent": [],
 "script": 1208,
 "script_rule": "R1",
@@ -8184,6 +8690,7 @@ false
 1285,
 1285
 ],
+"other": null,
 "sent": [],
 "script": 1285,
 "script_rule": "R1",
@@ -8209,8 +8716,10 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R4",
@@ -8238,6 +8747,7 @@ false
 49,
 49
 ],
+"other": null,
 "sent": [],
 "script": 49,
 "script_rule": "R1",
@@ -8265,6 +8775,7 @@ false
 138,
 138
 ],
+"other": null,
 "sent": [],
 "script": 138,
 "script_rule": "R1",
@@ -8281,8 +8792,8 @@ false
 "i": 213,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "ἐν δὲ τῷ ποσῷ τὸ ἴσον is put first in the English and its clause starts at 'though'; only ὅμοιον comes later",
+"how": "three of five",
+"why": "ἐν τῷ ποσῷ τὸ ἴσον comes first in the English, and its clause starts here",
 "better": null,
 "free": [
 false,
@@ -8290,8 +8801,17 @@ false
 ],
 "readers": [
 216,
+213,
+213,
+213,
 213
 ],
+"other": {
+"i": 216,
+"w": "equality in the quantum",
+"rule": "R1",
+"why": "ὅμοιον and ἐν τῷ ποσῷ τὸ ἴσον are inverted; this is the line's earliest English"
+},
 "sent": [
 "differ"
 ],
@@ -8321,6 +8841,7 @@ false
 292,
 292
 ],
+"other": null,
 "sent": [],
 "script": 292,
 "script_rule": "R1",
@@ -8348,6 +8869,7 @@ false
 310,
 310
 ],
+"other": null,
 "sent": [],
 "script": 310,
 "script_rule": "R3",
@@ -8375,6 +8897,7 @@ false
 365,
 365
 ],
+"other": null,
 "sent": [],
 "script": 365,
 "script_rule": "R6",
@@ -8400,8 +8923,10 @@ false
 ],
 "readers": [
 452,
+452,
 452
 ],
+"other": null,
 "sent": [],
 "script": 452,
 "script_rule": "R4",
@@ -8427,8 +8952,10 @@ false
 ],
 "readers": [
 528,
+528,
 528
 ],
+"other": null,
 "sent": [],
 "script": 528,
 "script_rule": "R1",
@@ -8454,8 +8981,10 @@ false
 ],
 "readers": [
 624,
+624,
 624
 ],
+"other": null,
 "sent": [],
 "script": 624,
 "script_rule": "R7",
@@ -8483,6 +9012,7 @@ false
 704,
 704
 ],
+"other": null,
 "sent": [],
 "script": 704,
 "script_rule": "R1",
@@ -8508,8 +9038,10 @@ false
 ],
 "readers": [
 798,
+798,
 798
 ],
+"other": null,
 "sent": [],
 "script": 798,
 "script_rule": "R7",
@@ -8537,6 +9069,7 @@ false
 859,
 859
 ],
+"other": null,
 "sent": [],
 "script": 859,
 "script_rule": "R1",
@@ -8564,6 +9097,7 @@ false
 879,
 879
 ],
+"other": null,
 "sent": [],
 "script": 879,
 "script_rule": "R3",
@@ -8591,6 +9125,7 @@ false
 943,
 943
 ],
+"other": null,
 "sent": [],
 "script": 945,
 "script_rule": "R1",
@@ -8618,6 +9153,7 @@ false
 1024,
 1024
 ],
+"other": null,
 "sent": [],
 "script": 1024,
 "script_rule": "R1",
@@ -8645,6 +9181,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R1",
@@ -8672,6 +9209,7 @@ false
 94,
 94
 ],
+"other": null,
 "sent": [],
 "script": 94,
 "script_rule": "R1",
@@ -8699,6 +9237,7 @@ false
 185,
 185
 ],
+"other": null,
 "sent": [],
 "script": 185,
 "script_rule": "R1",
@@ -8726,6 +9265,7 @@ false
 262,
 262
 ],
+"other": null,
 "sent": [],
 "script": 262,
 "script_rule": "R1",
@@ -8753,6 +9293,7 @@ false
 342,
 342
 ],
+"other": null,
 "sent": [],
 "script": 340,
 "script_rule": "R6",
@@ -8780,6 +9321,7 @@ false
 391,
 391
 ],
+"other": null,
 "sent": [],
 "script": 391,
 "script_rule": "R3",
@@ -8807,6 +9349,7 @@ false
 458,
 458
 ],
+"other": null,
 "sent": [],
 "script": 458,
 "script_rule": "R1",
@@ -8823,7 +9366,7 @@ false
 "i": 549,
 "half": 0,
 "rule": "R4",
-"how": "third",
+"how": "three of five",
 "why": "'a cold which is hot' comes after 'both by combining destroy'; 530 + round(9/34 x 70)",
 "better": {
 "i": 542,
@@ -8836,8 +9379,17 @@ false
 ],
 "readers": [
 549,
+549,
+549,
+563,
 549
 ],
+"other": {
+"i": 563,
+"w": "a cold which (for",
+"rule": "R1",
+"why": "renders the opening; 'by combining destroy' alone stands earlier"
+},
 "sent": [
 "objection"
 ],
@@ -8867,6 +9419,7 @@ false
 622,
 622
 ],
+"other": null,
 "sent": [],
 "script": 622,
 "script_rule": "R1",
@@ -8894,6 +9447,7 @@ false
 713,
 713
 ],
+"other": null,
 "sent": [],
 "script": 713,
 "script_rule": "R1",
@@ -8921,6 +9475,7 @@ false
 791,
 791
 ],
+"other": null,
 "sent": [],
 "script": 791,
 "script_rule": "R1",
@@ -8948,6 +9503,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R1",
@@ -8975,6 +9531,7 @@ false
 65,
 65
 ],
+"other": null,
 "sent": [],
 "script": 65,
 "script_rule": "R3",
@@ -9002,6 +9559,7 @@ false
 122,
 122
 ],
+"other": null,
 "sent": [],
 "script": 123,
 "script_rule": "R1",
@@ -9027,8 +9585,10 @@ false
 ],
 "readers": [
 202,
+202,
 202
 ],
+"other": null,
 "sent": [],
 "script": 203,
 "script_rule": "R7",
@@ -9056,6 +9616,7 @@ false
 278,
 278
 ],
+"other": null,
 "sent": [],
 "script": 278,
 "script_rule": "R1",
@@ -9083,6 +9644,7 @@ false
 351,
 351
 ],
+"other": null,
 "sent": [],
 "script": 351,
 "script_rule": "R1",
@@ -9110,6 +9672,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R1",
@@ -9137,6 +9700,7 @@ false
 13,
 13
 ],
+"other": null,
 "sent": [],
 "script": 13,
 "script_rule": "R1",
@@ -9164,6 +9728,7 @@ false
 84,
 84
 ],
+"other": null,
 "sent": [],
 "script": 84,
 "script_rule": "R1",
@@ -9191,6 +9756,7 @@ false
 195,
 195
 ],
+"other": null,
 "sent": [],
 "script": 195,
 "script_rule": "R1",
@@ -9207,8 +9773,8 @@ false
 "i": 204,
 "half": 0,
 "rule": "R3",
-"how": "third",
-"why": "the fraction (about 214) falls on the previous line's 'it is impossible'; all of the line but εἶναι is the 'since' clause, so it starts there",
+"how": "three of five",
+"why": "all of the line but its first word is the 'since' clause; the fraction falls after it, on the previous line's 'impossible'",
 "better": null,
 "free": [
 false,
@@ -9216,8 +9782,17 @@ false
 ],
 "readers": [
 214,
+214,
+204,
+214,
 214
 ],
+"other": {
+"i": 214,
+"w": "it is impossible for",
+"rule": "R3",
+"why": "10/20 of words 197-229"
+},
 "sent": [
 "objection"
 ],
@@ -9247,6 +9822,7 @@ false
 252,
 252
 ],
+"other": null,
 "sent": [],
 "script": 252,
 "script_rule": "R1",
@@ -9272,8 +9848,10 @@ false
 ],
 "readers": [
 340,
+340,
 340
 ],
+"other": null,
 "sent": [],
 "script": 340,
 "script_rule": "R7",
@@ -9301,6 +9879,7 @@ false
 394,
 394
 ],
+"other": null,
 "sent": [],
 "script": 394,
 "script_rule": "R1",
@@ -9316,9 +9895,9 @@ false
 "chapter": "2.9",
 "i": 471,
 "half": 0,
-"rule": "R2",
-"how": "third",
-"why": "ἀεί is 'always' and the line's 'Participants as well' follows; the earlier line's words after it are not the greater part",
+"rule": "R1",
+"how": "R7 counted",
+"why": "R1 on 'always' (ἀεὶ); R5 fails (fewer than 8 earlier words before 'Besides'). Up to 'Forms': own 5 (always, Participants, as well as = καὶ), earlier 2 (are, Forms): stays",
 "better": null,
 "free": [
 false,
@@ -9326,8 +9905,12 @@ false
 ],
 "readers": [
 471,
+478,
+471,
+471,
 478
 ],
+"other": null,
 "sent": [
 "differ"
 ],
@@ -9357,6 +9940,7 @@ false
 548,
 548
 ],
+"other": null,
 "sent": [],
 "script": 547,
 "script_rule": "R1",
@@ -9384,6 +9968,7 @@ false
 623,
 623
 ],
+"other": null,
 "sent": [],
 "script": 623,
 "script_rule": "R6",
@@ -9411,6 +9996,7 @@ false
 705,
 705
 ],
+"other": null,
 "sent": [],
 "script": 704,
 "script_rule": "R1",
@@ -9438,6 +10024,7 @@ false
 716,
 716
 ],
+"other": null,
 "sent": [],
 "script": 716,
 "script_rule": "R3",
@@ -9465,6 +10052,7 @@ false
 775,
 775
 ],
+"other": null,
 "sent": [],
 "script": 775,
 "script_rule": "R1",
@@ -9492,6 +10080,7 @@ false
 846,
 846
 ],
+"other": null,
 "sent": [],
 "script": 846,
 "script_rule": "R6",
@@ -9519,6 +10108,7 @@ false
 29,
 29
 ],
+"other": null,
 "sent": [],
 "script": 29,
 "script_rule": "R1",
@@ -9544,8 +10134,10 @@ false
 ],
 "readers": [
 100,
+100,
 100
 ],
+"other": null,
 "sent": [],
 "script": 100,
 "script_rule": "R7",
@@ -9571,8 +10163,10 @@ false
 ],
 "readers": [
 164,
+164,
 164
 ],
+"other": null,
 "sent": [],
 "script": 164,
 "script_rule": "R7",
@@ -9589,8 +10183,8 @@ false
 "i": 240,
 "half": 0,
 "rule": "R7",
-"how": "third",
-"why": "after 'The movements' the words to 'more than one' are the line before's; καὶ ἐναντίας follows",
+"how": "three of five",
+"why": "after 'The movements' the words to 'one' are the line before's",
 "better": null,
 "free": [
 false,
@@ -9598,8 +10192,12 @@ false
 ],
 "readers": [
 240,
+240,
+240,
+240,
 240
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -9629,6 +10227,7 @@ false
 319,
 319
 ],
+"other": null,
 "sent": [],
 "script": 319,
 "script_rule": "R3",
@@ -9656,6 +10255,7 @@ false
 389,
 389
 ],
+"other": null,
 "sent": [],
 "script": 387,
 "script_rule": "R1",
@@ -9681,8 +10281,10 @@ false
 ],
 "readers": [
 447,
+447,
 447
 ],
+"other": null,
 "sent": [],
 "script": 449,
 "script_rule": "R1",
@@ -9699,8 +10301,8 @@ false
 "i": 531,
 "half": 0,
 "rule": "R4",
-"how": "third",
-"why": "μείζων, τοῖς δὲ ἐλάττων comes after 'the period, which is their measure'; 521 + round(6/15 x 24)",
+"how": "three of five",
+"why": "μείζων comes after 'the period, which is their measure'; 6/15 of words 521-544",
 "better": {
 "i": 540,
 "w": "longer and to others shorter",
@@ -9712,8 +10314,17 @@ false
 ],
 "readers": [
 540,
+531,
+531,
+531,
 531
 ],
+"other": {
+"i": 540,
+"w": "longer and to others",
+"rule": "R2",
+"why": "μείζων is 'longer'"
+},
 "sent": [
 "differ",
 "objection"
@@ -9744,6 +10355,7 @@ false
 595,
 595
 ],
+"other": null,
 "sent": [],
 "script": 595,
 "script_rule": "R1",
@@ -9771,6 +10383,7 @@ false
 677,
 677
 ],
+"other": null,
 "sent": [],
 "script": 677,
 "script_rule": "R4",
@@ -9798,6 +10411,7 @@ false
 741,
 741
 ],
+"other": null,
 "sent": [],
 "script": 741,
 "script_rule": "R1",
@@ -9825,6 +10439,7 @@ false
 807,
 807
 ],
+"other": null,
 "sent": [],
 "script": 807,
 "script_rule": "R3",
@@ -9852,6 +10467,7 @@ false
 864,
 864
 ],
+"other": null,
 "sent": [],
 "script": 865,
 "script_rule": "R1",
@@ -9879,6 +10495,7 @@ false
 931,
 931
 ],
+"other": null,
 "sent": [],
 "script": 931,
 "script_rule": "R1",
@@ -9906,6 +10523,7 @@ false
 1000,
 1000
 ],
+"other": null,
 "sent": [],
 "script": 1000,
 "script_rule": "R1",
@@ -9933,6 +10551,7 @@ false
 1085,
 1085
 ],
+"other": null,
 "sent": [],
 "script": 1085,
 "script_rule": "R1",
@@ -9960,6 +10579,7 @@ false
 1155,
 1155
 ],
+"other": null,
 "sent": [],
 "script": 1155,
 "script_rule": "R1",
@@ -9987,6 +10607,7 @@ false
 1243,
 1243
 ],
+"other": null,
 "sent": [],
 "script": 1243,
 "script_rule": "R1",
@@ -10014,6 +10635,7 @@ false
 0,
 0
 ],
+"other": null,
 "sent": [],
 "script": 0,
 "script_rule": "R4",
@@ -10041,6 +10663,7 @@ false
 9,
 9
 ],
+"other": null,
 "sent": [],
 "script": 9,
 "script_rule": "R1",
@@ -10068,6 +10691,7 @@ false
 26,
 26
 ],
+"other": null,
 "sent": [],
 "script": 26,
 "script_rule": "R3",
@@ -10095,6 +10719,7 @@ false
 98,
 98
 ],
+"other": null,
 "sent": [],
 "script": 98,
 "script_rule": "R1",
@@ -10122,6 +10747,7 @@ false
 204,
 204
 ],
+"other": null,
 "sent": [],
 "script": 204,
 "script_rule": "R6",
@@ -10149,6 +10775,7 @@ false
 296,
 296
 ],
+"other": null,
 "sent": [],
 "script": 297,
 "script_rule": "R1",
@@ -10176,6 +10803,7 @@ false
 399,
 399
 ],
+"other": null,
 "sent": [],
 "script": 399,
 "script_rule": "R1",
@@ -10201,8 +10829,10 @@ false
 ],
 "readers": [
 475,
+475,
 475
 ],
+"other": null,
 "sent": [],
 "script": 475,
 "script_rule": "R7",
@@ -10230,6 +10860,7 @@ false
 566,
 566
 ],
+"other": null,
 "sent": [],
 "script": 566,
 "script_rule": "R1",
@@ -10257,6 +10888,7 @@ false
 670,
 670
 ],
+"other": null,
 "sent": [],
 "script": 670,
 "script_rule": "R1",
@@ -10284,6 +10916,7 @@ false
 684,
 684
 ],
+"other": null,
 "sent": [],
 "script": 684,
 "script_rule": "R3",
@@ -10311,6 +10944,7 @@ false
 739,
 739
 ],
+"other": null,
 "sent": [],
 "script": 740,
 "script_rule": "R1",
@@ -10327,8 +10961,8 @@ false
 "i": 825,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "the clause renders μὴ πεπερασμένης οὔσης, ἀίδιον εἶναι; the parenthesis before it is the translator's explanation",
+"how": "three of five",
+"why": "the clause renders μὴ πεπερασμένης οὔσης, ἀίδιον εἶναι",
 "better": null,
 "free": [
 false,
@@ -10336,8 +10970,12 @@ false
 ],
 "readers": [
 825,
+825,
+825,
+825,
 825
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -10356,8 +10994,8 @@ false
 "i": 913,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "κινήσει is 'movement'; 'in circular' is the line before's, so the words before the place are not mostly this line's",
+"how": "three of five",
+"why": "κινήσει is 'movement'",
 "better": null,
 "free": [
 false,
@@ -10365,8 +11003,12 @@ false
 ],
 "readers": [
 913,
+913,
+913,
+913,
 913
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
@@ -10396,6 +11038,7 @@ false
 1008,
 1008
 ],
+"other": null,
 "sent": [],
 "script": 1008,
 "script_rule": "R3",
@@ -10423,6 +11066,7 @@ false
 1079,
 1079
 ],
+"other": null,
 "sent": [],
 "script": 1079,
 "script_rule": "R1",
@@ -10439,8 +11083,8 @@ false
 "i": 1155,
 "half": 0,
 "rule": "R6",
-"how": "third",
-"why": "ἀνάγκη is first met in 'presupposes', and its clause opens on γάρ and holds this line's ἀλλ' εἰ σύ",
+"how": "three of five",
+"why": "the clause opens with this line's γάρ",
 "better": null,
 "free": [
 false,
@@ -10448,8 +11092,17 @@ false
 ],
 "readers": [
 1155,
-1155
+1155,
+1155,
+1155,
+1162
 ],
+"other": {
+"i": 1162,
+"w": "his coming-to-be does not",
+"rule": "R1",
+"why": "the line's first words are 'his coming-to-be does not presuppose'"
+},
 "sent": [
 "script elsewhere"
 ],
@@ -10468,8 +11121,8 @@ false
 "i": 1245,
 "half": 0,
 "rule": "R1",
-"how": "third",
-"why": "ἀριθμῷ ταὐτὰ ἔσται is 'will be numerically the same'; 'as well as specifically' is mostly the translator's expansion, not enough for R7",
+"how": "three of five",
+"why": "ἀριθμῷ ταὐτὰ ἔσται is 'will be numerically the same'",
 "better": null,
 "free": [
 false,
@@ -10477,8 +11130,12 @@ false
 ],
 "readers": [
 1245,
+1245,
+1245,
+1245,
 1245
 ],
+"other": null,
 "sent": [
 "script elsewhere"
 ],
