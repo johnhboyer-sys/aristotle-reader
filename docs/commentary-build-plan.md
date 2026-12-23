@@ -1,6 +1,6 @@
 # Building the commentary book view: plan
 
-*Written 2026-12-22, against `main` at 6c251a5c. Nothing here is built. A model of another family has to review this plan before the build starts (step 0).*
+*Written 2026-12-22, against `main` at 6c251a5c; brought up to date with every ruling on 2026-12-23. Nothing here is built. A model of another family has to review this plan before the build starts (step 0).*
 
 What gets built is D, the book view: one commentator read as a book, on De anima. The page to copy is `docs/mockups/2026-11-30-commentary-compare/r11/D/index.html`, and its rulings are in `HANDOFF-COMMENTARY.md`. This plan replaces two parts of `commentary-layer-decisions.md`: its data types (§2.2) and its URLs (§8, item 8). Its anchoring rules (§5) and gates (§6) stand, with the changes named below.
 
@@ -31,7 +31,7 @@ The model in the decisions doc was drafted on 2026-08-07, before any page existe
 | A paraphrase paragraph is one `continuous` note | Themistius (21 parts) and Sophonias (19) have parts of ours, each with its own range, citation, English and quotations, some out of Bekker order | `Note.parts` |
 | Notes have no quotations or reports | A quotation of De anima, a reference to another work with its passage, a report of a lost reader with its source ("via Plutarch"), and variant readings | `quotes`, `reports` |
 | Nothing for other works' passages | D opens the passage beside the text: 24 passages: 17 of Aristotle, 6 of Plato, 1 of Porphyry | `passages`, one file per commentary |
-| Nothing for the English of Aristotle by the line | The strip shows Smith line by line, and Wallace by the sentence with its place in the line | `smith`, `wallace`, per unit |
+| Nothing for the English of Aristotle by the line | The strip shows Smith line by line. D also has Wallace, by the sentence with its place in the line, for 402a1–403a2 | `smith` on every unit. Smith is the one ruled for (§8), so Aquinas's pages have no Wallace and no switch between the two; `wallace` stays optional, for the Greek commentators' pages |
 | One shard per book of Aristotle (`book-01.json`) | A page is one lecture, or one chapter for the Greek commentators. Aquinas's Book II has 24 lectures | One file per **unit** |
 | `BekkerPos` is column and number | The site has since given repeated lines a letter: 416b25a–c, 417a30a, 428b20a, 430b20a–b, 434a30a | `sub` is added. **430b20 still occurs twice with no letter** in the live data; both rows must be kept and nothing may be anchored to the second by number alone |
 | `Work.commentaries` | Taken: it means works on this site that comment on this one (Categories → Isagoge), read by `Landing.astro:61` and `:246` | The new list never enters `works.ts`; it is `commentaries.json`. The old field keeps its name |
@@ -188,9 +188,9 @@ Each begins with a test that fails. "D checks" are the 82 results of `accept2.js
 | 0 | A model of another family reviews this plan. Its findings are answered here | — | review |
 | 1 | The release list and the deploy gate | The four tests of section 4, on a made-up build with a commentary in it: today's gates let it through | — |
 | 2 | Types, converter and gates, on lect. I.1 and II.16 | A copy of each file with one thing broken (a start word changed, a paragraph dropped, Smith cut twice, a part missing) must be refused, one test a rule. Then: converted and drawn back, both equal D's data, but for lect. I.1's headings, which come from `berquist/` | 5 and 7 are ruled (§8) |
-| 3 | Emit: `commentaries.json`, `index.json`, unit files | A `--public` run writes no commentary; a private run writes exactly the units held. A run that finds no source fails, never writes an empty list | 2 |
+| 3 | Emit: `commentaries.json`, `index.json`, `division.json`, unit files | A `--public` run writes no commentary; a private run writes exactly the units held. `division.json` agrees with the unit files and with `berquist/` (§8). A run that finds no source fails, never writes an empty list | 2 |
 | 4 | The route, text only: every paragraph and Aristotle's lines in the static HTML | With scripts off, lect. II.16 shows all twelve paragraphs in both languages and lines 419b4–33. With the flag off the route does not exist and the sitemap does not name it | 1, 3 |
-| 5 | The lecture page as D has it: bar, strip, both layouts, language switches, the contents with the open lecture's division, phone sheets | The D checks for Aquinas, at 1440, 1024, 390 and 375, all failing on the plain page | 4; all its rulings are in (§8) |
+| 5 | The lecture page as D has it: bar, strip, both layouts, language switches, the contents with the open lecture's division, phone sheets | The D checks for Aquinas, at 1440, 1024, 390 and 375, all failing on the plain page. D is older than the rulings of 2026-12-23, so the checks on red, the lecture's heading, the levels, stacked headings and the contents are first rewritten to §8, and must fail on D too | 4; all its rulings are in (§8) |
 | 6 | Moving about: next and previous, Go to line, the hash, the way back to the reader | D-L6 and D-L3 on real pages; a line in a lecture not held says so; Back returns to the place left | 5 |
 | 7 | Night mode and the reader's saved text settings | D-N1 to D-N3; text size set in the reader is the size here | 5 |
 | 8 | All the lectures | `aquinas_check.py` on every unit; 874 paragraphs, each once; 56 units. D-L2 and D-L4 on the ten deepest lectures, since lect. II.16 is not the worst | `[texts]` |
@@ -241,7 +241,7 @@ Each question's page, and what is ruled so far: `HANDOFF-COMMENTARY.md`, "Waitin
 
 **Lect. I.1's headings (ruling 7, page 9, John, 2026-12-23): B, "The later division".** They come from `division/berquist/`, as for every other lecture, not from D's own of 1 December. Test at step 2: every heading of lect. I.1 is in `berquist/`, and none of D's older ones is left.
 
-Nothing before step 5 waits on John now, but for his word that the outside review is done.
+No design question waits on John now. Steps 1 to 12 wait on the review (step 0) and on what `[texts]` and `[views]` mark; the release waits on his word and on the date (below).
 
 Before a Greek commentator is released: where a reader reports a mistake in an AI translation (the decisions doc assumed GitHub issues; the site's support page would do).
 
