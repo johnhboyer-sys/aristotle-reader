@@ -13,7 +13,9 @@ out = {}
 for r in R:
     n = r['n']; c = C[r['chapter']]; why = []
     if r['how'].startswith(('two, across', 'order', 'no English')) or r['rule'].startswith('R3') or 'chapter opening' in r['how']: continue
-    L = [g[0] for g in c['greek']]; G = c['greek'][L.index(n)]; tok = dict(map(lambda x: (x[0], x[1]), c['tok']))
+    L = [g[0] for g in c['greek']]
+    if n not in L: continue
+    G = c['greek'][L.index(n)]; tok = dict(map(lambda x: (x[0], x[1]), c['tok']))
     if r['rule'] in ('R1', 'R2', 'R6'):
         q = r7(c, n, r['i'])
         if abs(q - r['i']) > 2 or r['script_rule'] == 'R7' and abs(r['script'] - r['i']) > 2: why.append('R7 by the links')

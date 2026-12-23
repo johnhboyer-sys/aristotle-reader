@@ -28,6 +28,23 @@ for f in sorted(glob.glob(f'{A}/answers/[rq][0-9]*-[abc].json')): Z.setdefault(f
 AG = {n for n in AG if n in F and all(n in Z.get(r, {}) for r in 'ab')} if '--partial' in sys.argv else {n for n in AG if n in F}
 assert all(n in Z.get(r, {}) for n in AG for r in 'ab'), 'a number to be read again has not been read twice'
 apart = [n for n in AG if n not in Z.get('c', {}) and (abs(Z['a'][n]['i'] - Z['b'][n]['i']) > 2 or not Z['a'][n]['settled'] or not Z['b'][n]['settled'])]; assert not apart, f'read again and still apart: {apart}'
+# numbers that rested on one deciding reader (votes.py, blind.py): one more blind reading, and a second where that is over two words off; three readings within two words carry it
+V = {}; ALLR = {}
+for f in sorted(glob.glob(f'{A}/answers/[vw][0-9]*-a.json')): V.update({x['n']: x for x in json.load(open(f))})
+for f in sorted(glob.glob(f'{A}/answers/[btrqvw][0-9]*.json')):
+    for x in json.load(open(f)): ALLR.setdefault(x['n'], []).append((os.path.basename(f)[0], x))
+MORE = []
+def carried(n, i, rule, how, words):
+    """(place, rule, how, why or None, other place or None) once every reading of n is counted"""
+    read = 'read' in rule or 'opening' in how; v = []
+    for f, x in ALLR[n]:
+        o = x.get('objection') or x.get('better'); v.append(((o['i'], x['rule'] + ', read', o['why']) if read and o and abs(o['i'] - x['i']) > 2 else (x['i'], x['rule'], x['why'])))
+    k = lambda p: sum(abs(z[0] - p) <= 2 for z in v)
+    if k(i) >= 3: return i, rule, how + ', and three readings', None, None
+    best = max((z for z in v if abs(z[0] - i) > 2), key=lambda z: k(z[0]))
+    if k(best[0]) >= 3 and not read: return best[0], best[1], 'moved by three readings', best[2], None
+    if not any(f == 'w' for f, _ in ALLR[n]): MORE.append(n); return i, rule, how, None, None
+    return i, rule, 'unsettled', f'{len(v)} readings are split', dict(i=best[0], w=' '.join(words[best[0]:best[0] + 4]), why=best[2])
 GAP = {'ross': ('1311b10', '1311b15', '1311b20', '1335b25')}.get(SLOT, ())      # Ellis leaves out 1311b6-23 and 1335b21-26 (dots in his text): these have no English to stand on, and get no phrase
 rows = []
 for t in T:
@@ -49,10 +66,14 @@ for t in T:
     if n in X['a'] and n not in LATER:
         a, b = X['a'][n], X['b'][n]; assert abs(a['i'] - b['i']) <= 2, (n, 'the two readers of the chapter breaks differ'); g = a['i']; ch = [k for k in C if k[0] == ch[0] and C[k]['base'] <= g][-1]
         i, rule, how, why, bet, obj = g - C[ch]['base'], a['rule'], 'two, across a chapter break', a['why'], a.get('objection') and b.get('objection'), []; W = C[ch]['words']; bet = bet and dict(bet, i=bet['i'] - C[ch]['base'])
+    if n in V and n not in GAP:
+        i, rule, how, y2, b2 = carried(n, i, rule, how, W); why = y2 or why; bet = b2 or (bet if y2 is None else None)
     if n in GAP: how, why, bet = 'no English', 'Ellis leaves out the English of ' + ('1335b21-26' if n[:4] == '1335' else '1311b6-23'), None
     if n in LATER: i, rule, why = LATER[n]['i'], LATER[n]['rule'], LATER[n]['why']; how = LATER[n].get('how', 'end check'); bet = LATER[n].get('better'); ch = LATER[n].get('chapter', ch); W = C[ch]['words']
-    rows.append(dict(n=n, chapter=ch, greek_chapter=t['chapter'], g=C[ch]['base'] + i, i=i, words=' '.join(W[i:i + 6]), rule=rule, how=how, why=why, better=bet, readers=[a['i'], b['i']], free=[a['free'], b['free']], objections=[[o['i'], o['why']] for o in obj],
+    rows.append(dict(readings=[x['i'] for _, x in ALLR[n]], n=n, chapter=ch, greek_chapter=t['chapter'], g=C[ch]['base'] + i, i=i, words=' '.join(W[i:i + 6]), rule=rule, how=how, why=why, better=bet, readers=[a['i'], b['i']], free=[a['free'], b['free']], objections=[[o['i'], o['why']] for o in obj],
         r3=y['i'] if y and y['rule'] == 'R3' else a['i'] if a['rule'] == 'R3' else None, today=None if t['now'] is None else t['now'] + C[t['chapter']]['base'] - C[ch]['base'], today_real=t['real'], script=t['rules'], script_rule=t['by'], script_full_stop=t['rules_plain'], script_full_stop_rule=t['by_plain'], sent=x['third'], greek=t['greek']))
+json.dump(MORE, open(f'{A}/more.json', 'w'))
+if MORE: print('one more blind reading is over two words off, a second is needed:', len(MORE), MORE)
 # ---- the set as a whole
 bad = []; ns = [r['n'] for r in rows]; spine = [g[0] for k in C for g in C[k]['greek'] if not g[2]]; IX = {l: q for q, l in enumerate(spine)}
 want = [l for l in spine if re.fullmatch(r'\d+[ab](1|\d*[05])', l)]; miss = [w for w in want if w not in ns]; assert want
