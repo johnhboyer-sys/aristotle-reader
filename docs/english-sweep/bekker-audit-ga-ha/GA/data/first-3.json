@@ -1,0 +1,7080 @@
+[
+{
+"n": "749a10",
+"a": {
+"n": "749a10",
+"i": 0,
+"w": "WE have now spoken",
+"rule": "R1",
+"why": "line and sentence open together",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749a10",
+"i": 0,
+"w": "WE have now spoken",
+"rule": "R1",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 4,
+"now": 0
+},
+{
+"n": "749a15",
+"a": {
+"n": "749a15",
+"i": 66,
+"w": "with those that walk",
+"rule": "R1",
+"why": "πρὸς τὰ πεζά = with those that walk; \"and\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749a15",
+"i": 66,
+"w": "with those that walk",
+"rule": "R1",
+"why": "πρὸς τὰ πεζά = with those that walk",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 66,
+"by": "R1",
+"rules_dot": 66,
+"links": 66,
+"now": 70
+},
+{
+"n": "749a20",
+"a": {
+"n": "749a20",
+"i": 111,
+"w": "as has been often",
+"rule": "R1",
+"why": "ὥσπερ εἴρηται πολλάκις",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749a20",
+"i": 111,
+"w": "as has been often",
+"rule": "R1",
+"why": "ὥσπερ εἴρηται πολλάκις = as has been often said",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 111,
+"by": "R1",
+"rules_dot": 111,
+"links": 111,
+"now": 111
+},
+{
+"n": "749a25",
+"a": {
+"n": "749a25",
+"i": 175,
+"w": "fishes produce an egg",
+"rule": "R1",
+"why": "τῶν ἰχθύων = fishes; \"All other oviparous\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749a25",
+"i": 175,
+"w": "fishes produce an egg",
+"rule": "R1",
+"why": "τῶν ἰχθύων = fishes",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 175,
+"by": "R1",
+"rules_dot": 175,
+"links": 175,
+"now": 172
+},
+{
+"n": "749a30",
+"a": {
+"n": "749a30",
+"i": 243,
+"w": "in others low down",
+"rule": "R7",
+"why": "ἔχει = \"it is\", then \"high up near the hypozoma\" is earlier; own words resume at τὰ δὲ κάτω",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749a30",
+"i": 243,
+"w": "in others low down",
+"rule": "R7",
+"why": "ἔχει τὰς ὑστέρας = it is, then the earlier line's \"high up near the hypozoma\"; τὰ δὲ κάτω = in others low",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 243,
+"by": "R7",
+"rules_dot": 243,
+"links": 236,
+"now": 243
+},
+{
+"n": "749a35",
+"a": {
+"n": "749a35",
+"i": 291,
+"w": "Some embryos are formed",
+"rule": "R1",
+"why": "κυήματα = Some embryos",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749a35",
+"i": 291,
+"w": "Some embryos are formed",
+"rule": "R1",
+"why": "κυήματα = some embryos",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 291,
+"by": "R1",
+"rules_dot": 291,
+"links": 291,
+"now": null
+},
+{
+"n": "749b1",
+"a": {
+"n": "749b1",
+"i": 303,
+"w": "zephyria’ by some these",
+"rule": "R3",
+"why": "291 + round(10/66 x 79)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749b1",
+"i": 303,
+"w": "zephyria’ by some these",
+"rule": "R3",
+"why": "10/66 of 79 words from 291",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 303,
+"by": "R3",
+"rules_dot": 302,
+"links": 301,
+"now": 291
+},
+{
+"n": "749b5",
+"a": {
+"n": "749b5",
+"i": 346,
+"w": "while the body is",
+"rule": "R7",
+"why": "ἀπόκρισιν = secretion, then \"is diverted to the wings and wing-feathers\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749b5",
+"i": 346,
+"w": "while the body is",
+"rule": "R7",
+"why": "ἀπόκρισιν = secretion, then the earlier line's wings and feathers; τὸ δὲ σῶμα = while the body",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 346,
+"by": "R7",
+"rules_dot": 346,
+"links": 338,
+"now": 346
+},
+{
+"n": "749b10",
+"a": {
+"n": "749b10",
+"i": 396,
+"w": "the birds of prey",
+"rule": "R1",
+"why": "τὰ μὲν γαμψώνυχα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749b10",
+"i": 396,
+"w": "the birds of prey",
+"rule": "R1",
+"why": "τὰ μὲν γαμψώνυχα = the birds of prey",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 396,
+"by": "R1",
+"rules_dot": 396,
+"links": 396,
+"now": 396
+},
+{
+"n": "749b15",
+"a": {
+"n": "749b15",
+"i": 453,
+"w": "their males tread often",
+"rule": "R1",
+"why": "ἄρρενα αὐτῶν = their males; wherefore is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749b15",
+"i": 453,
+"w": "their males tread often",
+"rule": "R1",
+"why": "ἄρρενα αὐτῶν = their males",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 453,
+"by": "R1",
+"rules_dot": 453,
+"links": 453,
+"now": 453
+},
+{
+"n": "749b20",
+"a": {
+"n": "749b20",
+"i": 513,
+"w": "they are flyers like",
+"rule": "R1",
+"why": "ἐστιν ὥσπερ = they are ... like; only \"flyers\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749b20",
+"i": 513,
+"w": "they are flyers like",
+"rule": "R1",
+"why": "ἐστιν = they are; only \"flyers\" is the earlier line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 513,
+"by": "R1",
+"rules_dot": 513,
+"links": 513,
+"now": 513
+},
+{
+"n": "749b25",
+"a": {
+"n": "749b25",
+"i": 569,
+"w": "their food whereas the",
+"rule": "R2",
+"why": "τὴν τροφήν = their food",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749b25",
+"i": 569,
+"w": "their food whereas the",
+"rule": "R1",
+"why": "τὴν τροφήν = their food",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 569,
+"by": "R1",
+"rules_dot": 569,
+"links": 569,
+"now": 571
+},
+{
+"n": "749b30",
+"a": {
+"n": "749b30",
+"i": 623,
+"w": "the nutriment is used",
+"rule": "R1",
+"why": "earliest of τέκνωσιν, καταναλίσκεται, τροφή",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749b30",
+"i": 623,
+"w": "the nutriment is used",
+"rule": "R1",
+"why": "εἰς τὴν τέκνωσιν καταναλίσκεται ἡ τροφή = the nutriment is used up in producing young",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 622,
+"by": "R4",
+"rules_dot": 624,
+"links": 628,
+"now": 623
+},
+{
+"n": "749b35",
+"a": {
+"n": "749b35",
+"i": 676,
+"w": "contribute to making the",
+"rule": "R7",
+"why": "ἀσθένεια = weakness, then \"of the legs\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "749b35",
+"i": 676,
+"w": "contribute to making the",
+"rule": "R7",
+"why": "ἀσθένεια = weakness, then the earlier line's \"of the legs\"; συμβάλλεται = contribute",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 676,
+"by": "R7",
+"rules_dot": 676,
+"links": 672,
+"now": 672
+},
+{
+"n": "750a1",
+"a": {
+"n": "750a1",
+"i": 688,
+"w": "and to be fertile",
+"rule": "R3",
+"why": "668 + round(16/25 x 32)",
+"free": false,
+"objection": {
+"i": 685,
+"w": "inclined to tread and",
+"why": "ὀχευτικὴν εἶναι, the line's first words; the fraction falls inside the phrase"
+}
+},
+"b": {
+"n": "750a1",
+"i": 688,
+"w": "and to be fertile",
+"rule": "R3",
+"why": "16/25 of 32 words from 668",
+"free": false,
+"objection": {
+"i": 685,
+"w": "inclined to tread and",
+"why": "ὀχευτικήν, the line's first word, is \"inclined to tread\"; the fraction falls inside the phrase"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 685,
+"rules": 688,
+"by": "R3",
+"rules_dot": 690,
+"links": 685,
+"now": 729
+},
+{
+"n": "750a5",
+"a": {
+"n": "750a5",
+"i": 739,
+"w": "and their legs are",
+"rule": "R7",
+"why": "ἔχει = have, then \"a strong walk\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750a5",
+"i": 739,
+"w": "and their legs are",
+"rule": "R7",
+"why": "ἔχει = have, then the earlier line's \"a strong walk\"; καὶ τὰ σκέλη = and their legs",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 739,
+"by": "R7",
+"rules_dot": 739,
+"links": 735,
+"now": 739
+},
+{
+"n": "750a10",
+"a": {
+"n": "750a10",
+"i": 793,
+"w": "Even this bird does",
+"rule": "R1",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750a10",
+"i": 793,
+"w": "Even this bird does",
+"rule": "R1",
+"why": "τίκτει δ' οὐδ' αὕτη = even this bird does not lay",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 793,
+"by": "R1",
+"rules_dot": 793,
+"links": 793,
+"now": 793
+},
+{
+"n": "750a15",
+"a": {
+"n": "750a15",
+"i": 857,
+"w": "and lays eggs in",
+"rule": "R1",
+"why": "καὶ ... τίκτει",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750a15",
+"i": 857,
+"w": "and lays eggs in",
+"rule": "R1",
+"why": "καὶ ἐν ἀλλοτρίαις τίκτει = and lays eggs in the nests of others",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 857,
+"by": "R1",
+"rules_dot": 857,
+"links": 857,
+"now": 857
+},
+{
+"n": "750a20",
+"a": {
+"n": "750a20",
+"i": 916,
+"w": "one and many It",
+"rule": "R2",
+"why": "ἑνὸς καὶ πολλῶν; \"between\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750a20",
+"i": 916,
+"w": "one and many It",
+"rule": "R2",
+"why": "ἑνὸς καὶ πολλῶν = one and many",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 916,
+"by": "R1",
+"rules_dot": 916,
+"links": 916,
+"now": 919
+},
+{
+"n": "750a25",
+"a": {
+"n": "750a25",
+"i": 973,
+"w": "corn and the like",
+"rule": "R1",
+"why": "ὁ σῖτος = corn",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750a25",
+"i": 973,
+"w": "corn and the like",
+"rule": "R1",
+"why": "ὁ σῖτος = corn",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 973,
+"by": "R1",
+"rules_dot": 973,
+"links": 973,
+"now": 973
+},
+{
+"n": "750a30",
+"a": {
+"n": "750a30",
+"i": 1016,
+"w": "the plants become exhausted",
+"rule": "R2",
+"why": "τὰ φυτά = the plants; earlier words after it are not the greater part",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750a30",
+"i": 1016,
+"w": "the plants become exhausted",
+"rule": "R2",
+"why": "τὰ φυτά = the plants",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1016,
+"by": "R1",
+"rules_dot": 1016,
+"links": 1016,
+"now": 1020
+},
+{
+"n": "750a35",
+"a": {
+"n": "750a35",
+"i": 1083,
+"w": "and the generative secretion",
+"rule": "R7",
+"why": "περιττώματος = the residue, then \"is being used up\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750a35",
+"i": 1083,
+"w": "and the generative secretion",
+"rule": "R7",
+"why": "περιττώματος = the residue, then the earlier line's \"is being used up\"; καὶ ἅμα = and",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1083,
+"by": "R7",
+"rules_dot": 1083,
+"links": 1078,
+"now": 1077
+},
+{
+"n": "750b1",
+"a": {
+"n": "750b1",
+"i": 1094,
+"w": "years We have now",
+"rule": "R3",
+"why": "1044 + round(36/37 x 51)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750b1",
+"i": 1094,
+"w": "years We have now",
+"rule": "R3",
+"why": "36/37 of 51 words from 1044",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1099,
+"by": "R5",
+"rules_dot": 1099,
+"links": 1085,
+"now": 1120
+},
+{
+"n": "750b5",
+"a": {
+"n": "750b5",
+"i": 1144,
+"w": "birds have no discharge",
+"rule": "R7",
+"why": "σπερματικήν = for generation, then \"that exists in the female of all animals\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750b5",
+"i": 1144,
+"w": "birds have no discharge",
+"rule": "R7",
+"why": "σπερματικήν = for generation, then the earlier line's \"that exists in the female\"; τοῖς δ' ὀρνέοις = birds",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1144,
+"by": "R7",
+"rules_dot": 1144,
+"links": 1135,
+"now": 1144
+},
+{
+"n": "750b10",
+"a": {
+"n": "750b10",
+"i": 1195,
+"w": "an embryonic formation without",
+"rule": "R1",
+"why": "ἄνευ ὀχείας σύστασις κυημάτων",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750b10",
+"i": 1195,
+"w": "an embryonic formation without",
+"rule": "R1",
+"why": "σύστασις κυημάτων ἄνευ ὀχείας = an embryonic formation without impregnation",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1192,
+"by": "R4",
+"rules_dot": 1193,
+"links": 1195,
+"now": 1190
+},
+{
+"n": "750b15",
+"a": {
+"n": "750b15",
+"i": 1244,
+"w": "so far as size",
+"rule": "R2",
+"why": "μεγέθεσιν = so far as size is concerned",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750b15",
+"i": 1244,
+"w": "so far as size",
+"rule": "R1",
+"why": "τοῖς μεγέθεσιν = so far as size is concerned",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1247,
+"by": "R1",
+"rules_dot": 1247,
+"links": 1247,
+"now": 1250
+},
+{
+"n": "750b20",
+"a": {
+"n": "750b20",
+"i": 1305,
+"w": "they need the male",
+"rule": "R1",
+"why": "προσδέονται = they need",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750b20",
+"i": 1305,
+"w": "they need the male",
+"rule": "R1",
+"why": "προσδέονται = they need",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1305,
+"by": "R1",
+"rules_dot": 1305,
+"links": 1305,
+"now": 1305
+},
+{
+"n": "750b25",
+"a": {
+"n": "750b25",
+"i": 1362,
+"w": "pleasant for food because",
+"rule": "R2",
+"why": "ἡδέα = pleasant; \"less\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750b25",
+"i": 1362,
+"w": "pleasant for food because",
+"rule": "R1",
+"why": "ἡδέα = pleasant",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1359,
+"by": "R6",
+"rules_dot": 1359,
+"links": 1362,
+"now": 1359
+},
+{
+"n": "750b30",
+"a": {
+"n": "750b30",
+"i": 1414,
+"w": "the fact has been",
+"rule": "R2",
+"why": "ἑώραται συμβαῖνον = the fact has been observed; four earlier words follow, not the greater part",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750b30",
+"i": 1414,
+"w": "the fact has been",
+"rule": "R2",
+"why": "ἑώραται συμβαῖνον = the fact has been observed",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1414,
+"by": "R1",
+"rules_dot": 1414,
+"links": 1414,
+"now": 1414
+},
+{
+"n": "750b35",
+"a": {
+"n": "750b35",
+"i": 1480,
+"w": "with women intercourse with",
+"rule": "R1",
+"why": "ἐπὶ τῶν γυναικῶν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "750b35",
+"i": 1480,
+"w": "with women intercourse with",
+"rule": "R1",
+"why": "ἐπὶ τῶν γυναικῶν = with women",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1480,
+"by": "R1",
+"rules_dot": 1480,
+"links": 1480,
+"now": 1480
+},
+{
+"n": "751a1",
+"a": {
+"n": "751a1",
+"i": 1490,
+"w": "the catamenia for the",
+"rule": "R3",
+"why": "1472 + round(14/62 x 78)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751a1",
+"i": 1490,
+"w": "the catamenia for the",
+"rule": "R3",
+"why": "14/62 of 78 words from 1472; also τῶν γυναικείων = the catamenia",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1490,
+"by": "R3",
+"rules_dot": 1490,
+"links": 1488,
+"now": 1550
+},
+{
+"n": "751a5",
+"a": {
+"n": "751a5",
+"i": 1534,
+"w": "and the uterus is",
+"rule": "R7",
+"why": "εἶναι = is, then \"small\" is earlier; own words resume at καί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751a5",
+"i": 1534,
+"w": "and the uterus is",
+"rule": "R7",
+"why": "εἶναι = is, then the earlier line's \"small\"; καὶ πρὸς τῷ διαζώματι = and ... by the hypozoma",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1532,
+"by": "R1",
+"rules_dot": 1532,
+"links": 1532,
+"now": 1574
+},
+{
+"n": "751a10",
+"a": {
+"n": "751a10",
+"i": 1599,
+"w": "some are wont to",
+"rule": "R1",
+"why": "τινές is the earliest of the first three words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751a10",
+"i": 1599,
+"w": "some are wont to",
+"rule": "R1",
+"why": "τινὲς εἰώθασι λέγειν = some are wont to speak",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1604,
+"by": "R1",
+"rules_dot": 1604,
+"links": 1604,
+"now": 1599
+},
+{
+"n": "751a15",
+"a": {
+"n": "751a15",
+"i": 1661,
+"w": "immediately on smelling the",
+"rule": "R7",
+"why": "ἀγομένων = which are taken out, then \"to act as decoys ... or not\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751a15",
+"i": 1661,
+"w": "immediately on smelling the",
+"rule": "R7",
+"why": "ἀγομένων = taken out, then the earlier line's decoys and impregnated or not; ὀσμώμεναι = on smelling",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1661,
+"by": "R7",
+"rules_dot": 1661,
+"links": 1647,
+"now": 1662
+},
+{
+"n": "751a20",
+"a": {
+"n": "751a20",
+"i": 1721,
+"w": "And such birds are",
+"rule": "R1",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751a20",
+"i": 1721,
+"w": "And such birds are",
+"rule": "R1",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1721,
+"by": "R1",
+"rules_dot": 1721,
+"links": 1721,
+"now": 1721
+},
+{
+"n": "751a25",
+"a": {
+"n": "751a25",
+"i": 1781,
+"w": "birds produce their egg",
+"rule": "R1",
+"why": "οἱ μὲν ὄρνιθες",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751a25",
+"i": 1781,
+"w": "birds produce their egg",
+"rule": "R1",
+"why": "οἱ μὲν ὄρνιθες = birds",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1781,
+"by": "R1",
+"rules_dot": 1781,
+"links": 1781,
+"now": 1781
+},
+{
+"n": "751a30",
+"a": {
+"n": "751a30",
+"i": 1839,
+"w": "of externally oviparous fishes",
+"rule": "R1",
+"why": "τῶν θύραζε ᾠοτοκούντων stands before ἄρθροις in the English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751a30",
+"i": 1839,
+"w": "of externally oviparous fishes",
+"rule": "R1",
+"why": "τῶν θύραζε ᾠοτοκούντων = of externally oviparous fishes; only ἄρθροις comes late",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1839,
+"by": "R1",
+"rules_dot": 1839,
+"links": 1839,
+"now": 1839
+},
+{
+"n": "751b1",
+"a": {
+"n": "751b1",
+"i": 1904,
+"w": "blood is the material",
+"rule": "R3",
+"why": "1885 + round(14/23 x 31)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751b1",
+"i": 1904,
+"w": "blood is the material",
+"rule": "R3",
+"why": "14/23 of 31 words from 1885; also αἷμα = blood",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1904,
+"by": "R3",
+"rules_dot": 1904,
+"links": 1901,
+"now": null
+},
+{
+"n": "751b5",
+"a": {
+"n": "751b5",
+"i": 1956,
+"w": "eggs the animal receives",
+"rule": "R1",
+"why": "τῶν ᾠῶν = eggs",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751b5",
+"i": 1956,
+"w": "eggs the animal receives",
+"rule": "R1",
+"why": "τῶν ᾠῶν = eggs",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1956,
+"by": "R1",
+"rules_dot": 1956,
+"links": 1956,
+"now": 1952
+},
+{
+"n": "751b10",
+"a": {
+"n": "751b10",
+"i": 2019,
+"w": "the white and pure",
+"rule": "R1",
+"why": "λευκὸν καὶ καθαρόν, with its article",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751b10",
+"i": 2019,
+"w": "the white and pure",
+"rule": "R1",
+"why": "λευκὸν καὶ καθαρόν = the white and pure",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2020,
+"by": "R1",
+"rules_dot": 2020,
+"links": 2020,
+"now": 2019
+},
+{
+"n": "751b15",
+"a": {
+"n": "751b15",
+"i": 2086,
+"w": "yellow because the white",
+"rule": "R2",
+"why": "ὠχράν = yellow; \"less\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751b15",
+"i": 2086,
+"w": "yellow because the white",
+"rule": "R1",
+"why": "ὠχράν = yellow",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2086,
+"by": "R1",
+"rules_dot": 2086,
+"links": 2086,
+"now": 2085
+},
+{
+"n": "751b20",
+"a": {
+"n": "751b20",
+"i": 2151,
+"w": "and white compared with",
+"rule": "R7",
+"why": "τῶν ἰχθύων = fish, then \"eggs are of one colour\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751b20",
+"i": 2151,
+"w": "and white compared with",
+"rule": "R7",
+"why": "τῶν ἰχθύων = fish, then the earlier line's \"eggs are of one colour\"; καὶ ὡς μὲν ὠχρὰ λευκά = and white",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2151,
+"by": "R7",
+"rules_dot": 2151,
+"links": 2145,
+"now": 2151
+},
+{
+"n": "751b25",
+"a": {
+"n": "751b25",
+"i": 2217,
+"w": "impregnated by the male",
+"rule": "R1",
+"why": "ὀχευθῇ is the earliest of the first three words",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751b25",
+"i": 2217,
+"w": "impregnated by the male",
+"rule": "R1",
+"why": "ὀχευθῇ = impregnated, before τινι καιρῷ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2217,
+"by": "R1",
+"rules_dot": 2217,
+"links": 2217,
+"now": 2217
+},
+{
+"n": "751b30",
+"a": {
+"n": "751b30",
+"i": 2290,
+"w": "hence the eggs of",
+"rule": "R1",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "751b30",
+"i": 2290,
+"w": "hence the eggs of",
+"rule": "R1",
+"why": "διό = hence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2290,
+"by": "R1",
+"rules_dot": 2290,
+"links": 2290,
+"now": 2290
+},
+{
+"n": "752a1",
+"a": {
+"n": "752a1",
+"i": 2360,
+"w": "it and equally distributed",
+"rule": "R3",
+"why": "2345 + round(8/14 x 27)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752a1",
+"i": 2360,
+"w": "it and equally distributed",
+"rule": "R3",
+"why": "8/14 of 27 words from 2345",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2360,
+"by": "R3",
+"rules_dot": 2357,
+"links": 2353,
+"now": 2400
+},
+{
+"n": "752a5",
+"a": {
+"n": "752a5",
+"i": 2415,
+"w": "and boil them over",
+"rule": "R1",
+"why": "ἕψῃ = and boil them",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752a5",
+"i": 2415,
+"w": "and boil them over",
+"rule": "R1",
+"why": "ἕψῃ πυρί = and boil them over a fire",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2416,
+"by": "R1",
+"rules_dot": 2416,
+"links": 2416,
+"now": 2416
+},
+{
+"n": "752a9",
+"a": {
+"n": "752a9",
+"i": 0,
+"w": "The principle of the",
+"rule": "R1",
+"why": "not translated in this chapter's English: its words close the English of chapter 1 (We have thus stated why)",
+"free": true,
+"objection": null
+},
+"b": {
+"n": "752a9",
+"i": 0,
+"w": "The principle of the",
+"rule": "R2",
+"why": "not translated here: its English stands at the end of chapter 1's text, word 2474, \"We have thus stated why\"",
+"free": true,
+"objection": null
+},
+"gap": 0,
+"third": [
+"free"
+],
+"stand": null,
+"rules": null,
+"by": null,
+"rules_dot": null,
+"links": null,
+"now": 0
+},
+{
+"n": "752a10",
+"a": {
+"n": "752a10",
+"i": 0,
+"w": "The principle of the",
+"rule": "R1",
+"why": "ᾠῶν εἴρηται stands in chapter 1's English; ἡ τοῦ ἄρρενος ἀρχή opens this one",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752a10",
+"i": 0,
+"w": "The principle of the",
+"rule": "R5",
+"why": "ᾠῶν εἴρηται stands in chapter 1's English; Ἀποκρίνεται ἡ τοῦ ἄρρενος ἀρχή opens this one",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 5,
+"now": null
+},
+{
+"n": "752a15",
+"a": {
+"n": "752a15",
+"i": 69,
+"w": "for it is necessary",
+"rule": "R1",
+"why": "σκεπάζειν γὰρ δεῖ opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752a15",
+"i": 69,
+"w": "for it is necessary",
+"rule": "R1",
+"why": "σκεπάζειν γὰρ δεῖ = for it is necessary to shelter",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 69,
+"by": "R1",
+"rules_dot": 69,
+"links": 69,
+"now": 69
+},
+{
+"n": "752a20",
+"a": {
+"n": "752a20",
+"i": 148,
+"w": "sometimes to the twig",
+"rule": "R1",
+"why": "τὰ μὲν ἐν τοῖς κλάδοις",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752a20",
+"i": 148,
+"w": "sometimes to the twig",
+"rule": "R1",
+"why": "τὰ μὲν ἐν τοῖς κλάδοις = sometimes to the twig",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 148,
+"by": "R1",
+"rules_dot": 148,
+"links": 148,
+"now": 148
+},
+{
+"n": "752a25",
+"a": {
+"n": "752a25",
+"i": 209,
+"w": "is it derived from",
+"rule": "R2",
+"why": "συμβαίνει ἐκ τῆς ὑστέρας; \"how\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752a25",
+"i": 211,
+"w": "derived from the uterus",
+"rule": "R2",
+"why": "ἐκ τῆς ὑστέρας συμβαίνει = derived from the uterus",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 212,
+"by": "R1",
+"rules_dot": 212,
+"links": 212,
+"now": 215
+},
+{
+"n": "752a30",
+"a": {
+"n": "752a30",
+"i": 277,
+"w": "with animals for when",
+"rule": "R2",
+"why": "ζῴοις = with animals",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752a30",
+"i": 277,
+"w": "with animals for when",
+"rule": "R2",
+"why": "τοῖς ζῴοις = with animals",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 278,
+"by": "R1",
+"rules_dot": 278,
+"links": 278,
+"now": 279
+},
+{
+"n": "752a35",
+"a": {
+"n": "752a35",
+"i": 349,
+"w": "but no sooner has",
+"rule": "R1",
+"why": "ἐξελθὸν δ' εὐθύς",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752a35",
+"i": 349,
+"w": "but no sooner has",
+"rule": "R1",
+"why": "ἐξελθὸν δ' εὐθύς = but no sooner has it come out",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 349,
+"by": "R1",
+"rules_dot": 349,
+"links": 349,
+"now": 349
+},
+{
+"n": "752b1",
+"a": {
+"n": "752b1",
+"i": 366,
+"w": "evaporating because there is",
+"rule": "R3",
+"why": "296 + round(37/44 x 83)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752b1",
+"i": 366,
+"w": "evaporating because there is",
+"rule": "R3",
+"why": "37/44 of 83 words from 296",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 366,
+"by": "R3",
+"rules_dot": 367,
+"links": 365,
+"now": 379
+},
+{
+"n": "752b5",
+"a": {
+"n": "752b5",
+"i": 433,
+"w": "and cast out the",
+"rule": "R7",
+"why": "from \"the bird\" on, mostly the earlier line (be drenched with water or ... in any other way)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752b5",
+"i": 433,
+"w": "and cast out the",
+"rule": "R7",
+"why": "ῥιγώσασα = chilled, then the earlier line's \"in any other way\"; ἐκβάλῃ = and cast out",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 433,
+"by": "R7",
+"rules_dot": 433,
+"links": 427,
+"now": 427
+},
+{
+"n": "752b10",
+"a": {
+"n": "752b10",
+"i": 492,
+"w": "the yolk from this",
+"rule": "R2",
+"why": "τὸ ὠχρὸν ἀπὸ τούτου",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752b10",
+"i": 492,
+"w": "the yolk from this",
+"rule": "R2",
+"why": "τὸ ὠχρόν = the yolk",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 492,
+"by": "R1",
+"rules_dot": 492,
+"links": 492,
+"now": 496
+},
+{
+"n": "752b15",
+"a": {
+"n": "752b15",
+"i": 563,
+"w": "the reason of this",
+"rule": "R1",
+"why": "αἴτιον = the reason",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752b15",
+"i": 563,
+"w": "the reason of this",
+"rule": "R1",
+"why": "αἴτιον = the reason",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 563,
+"by": "R1",
+"rules_dot": 563,
+"links": 563,
+"now": 563
+},
+{
+"n": "752b20",
+"a": {
+"n": "752b20",
+"i": 634,
+"w": "the egg but also",
+"rule": "R7",
+"why": "τίθησι = places, then \"the material of the creature in\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752b20",
+"i": 633,
+"w": "in the egg but",
+"rule": "R7",
+"why": "τίθησι = places, then the earlier line's \"the material of the creature\"; τῷ ᾠῷ = in the egg",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 634,
+"by": "R1",
+"rules_dot": 634,
+"links": 634,
+"now": 633
+},
+{
+"n": "752b25",
+"a": {
+"n": "752b25",
+"i": 699,
+"w": "to what people think",
+"rule": "R1",
+"why": "ἢ οἵ τε ἄνθρωποι οἴονται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752b25",
+"i": 699,
+"w": "to what people think",
+"rule": "R1",
+"why": "ἢ οἵ τε ἄνθρωποι οἴονται = to what people think",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 699,
+"by": "R1",
+"rules_dot": 699,
+"links": 699,
+"now": 699
+},
+{
+"n": "752b30",
+"a": {
+"n": "752b30",
+"i": 766,
+"w": "the temperature of the",
+"rule": "R1",
+"why": "ἡ ὥρα εὔκρατος; \"if\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752b30",
+"i": 766,
+"w": "the temperature of the",
+"rule": "R1",
+"why": "ἡ ὥρα ᾖ εὔκρατος = the temperature of the season is favourable",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 768,
+"by": "R1",
+"rules_dot": 768,
+"links": 768,
+"now": 765
+},
+{
+"n": "752b35",
+"a": {
+"n": "752b35",
+"i": 831,
+"w": "do so rather for",
+"rule": "R2",
+"why": "ποιεῖ μᾶλλον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "752b35",
+"i": 831,
+"w": "do so rather for",
+"rule": "R2",
+"why": "ποιεῖ = do so",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 831,
+"by": "R1",
+"rules_dot": 831,
+"links": 831,
+"now": 831
+},
+{
+"n": "753a1",
+"a": {
+"n": "753a1",
+"i": 848,
+"w": "are formed in the",
+"rule": "R3",
+"why": "843 + round(5/16 x 15)",
+"free": false,
+"objection": {
+"i": 843,
+"w": "The eggs of these",
+"why": "the eggs and the quadrupeds are this line's; 'are formed in the same way' is the line before"
+}
+},
+"b": {
+"n": "753a1",
+"i": 848,
+"w": "are formed in the",
+"rule": "R3",
+"why": "5/16 of 15 words from 843",
+"free": false,
+"objection": {
+"i": 843,
+"w": "The eggs of these",
+"why": "the line's own τὰ τῶν τετραπόδων ᾠά opens the sentence, \"The eggs of these quadrupeds\"; \"are formed in the same way\" is the line before"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 843,
+"rules": 848,
+"by": "R3",
+"rules_dot": 849,
+"links": 843,
+"now": 843
+},
+{
+"n": "753a5",
+"a": {
+"n": "753a5",
+"i": 889,
+"w": "the inquiry into their",
+"rule": "R2",
+"why": "θεωρία, with its article",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753a5",
+"i": 889,
+"w": "the inquiry into their",
+"rule": "R2",
+"why": "θεωρία περὶ τῆς αἰτίας = the inquiry into their causes",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 891,
+"by": "R1",
+"rules_dot": 891,
+"links": 891,
+"now": 889
+},
+{
+"n": "753a10",
+"a": {
+"n": "753a10",
+"i": 953,
+"w": "only to the moment",
+"rule": "R1",
+"why": "μέχρι τοῦ τεκεῖν μόνον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753a10",
+"i": 953,
+"w": "only to the moment",
+"rule": "R1",
+"why": "μέχρι τοῦ τεκεῖν μόνον = only to the moment of giving birth",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 954,
+"by": "R1",
+"rules_dot": 954,
+"links": 954,
+"now": 952
+},
+{
+"n": "753a15",
+"a": {
+"n": "753a15",
+"i": 1028,
+"w": "and therefore if the",
+"rule": "R1",
+"why": "διόπερ = and therefore",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753a15",
+"i": 1028,
+"w": "and therefore if the",
+"rule": "R1",
+"why": "διόπερ = and therefore",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1028,
+"by": "R1",
+"rules_dot": 1028,
+"links": 1028,
+"now": 1028
+},
+{
+"n": "753a20",
+"a": {
+"n": "753a20",
+"i": 1086,
+"w": "and the brooding hen",
+"rule": "R1",
+"why": "καὶ ἡ ἐπῳάζουσα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753a20",
+"i": 1086,
+"w": "and the brooding hen",
+"rule": "R1",
+"why": "καὶ ἡ ἐπῳάζουσα = and the brooding hen",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1086,
+"by": "R1",
+"rules_dot": 1086,
+"links": 1086,
+"now": 1086
+},
+{
+"n": "753a25",
+"a": {
+"n": "753a25",
+"i": 1156,
+"w": "with the yolk in",
+"rule": "R2",
+"why": "ἡ λέκιθος comes before τοῖς ᾠοῖς in the English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753a25",
+"i": 1156,
+"w": "with the yolk in",
+"rule": "R2",
+"why": "ἡ λέκιθος = with the yolk",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1156,
+"by": "R1",
+"rules_dot": 1156,
+"links": 1156,
+"now": 1157
+},
+{
+"n": "753a30",
+"a": {
+"n": "753a30",
+"i": 1235,
+"w": "others have too much",
+"rule": "R1",
+"why": "(τοῖς) δὲ πλεονάζειν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753a30",
+"i": 1236,
+"w": "have too much and",
+"rule": "R1",
+"why": "πλεονάζειν = have too much",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 1236,
+"by": "R1",
+"rules_dot": 1236,
+"links": 1236,
+"now": 1235
+},
+{
+"n": "753a35",
+"a": {
+"n": "753a35",
+"i": 1297,
+"w": "the nature of the",
+"rule": "R1",
+"why": "τὴν φύσιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753a35",
+"i": 1297,
+"w": "the nature of the",
+"rule": "R1",
+"why": "τὴν φύσιν = the nature",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1297,
+"by": "R1",
+"rules_dot": 1297,
+"links": 1297,
+"now": 1249
+},
+{
+"n": "753b1",
+"a": {
+"n": "753b1",
+"i": 1311,
+"w": "congeals in frosts but",
+"rule": "R3",
+"why": "1309 + round(3/11 x 9)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753b1",
+"i": 1311,
+"w": "congeals in frosts but",
+"rule": "R3",
+"why": "3/11 of 9 words from 1309",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1311,
+"by": "R3",
+"rules_dot": 1312,
+"links": 1310,
+"now": 1296
+},
+{
+"n": "753b5",
+"a": {
+"n": "753b5",
+"i": 1354,
+"w": "though earthy in nature",
+"rule": "R1",
+"why": "τὴν φύσιν γεῶδες; \"because\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753b5",
+"i": 1354,
+"w": "though earthy in nature",
+"rule": "R1",
+"why": "τὸ εἶναι τὴν φύσιν γεῶδες = though earthy in nature",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1353,
+"by": "R1",
+"rules_dot": 1353,
+"links": 1353,
+"now": 1353
+},
+{
+"n": "753b10",
+"a": {
+"n": "753b10",
+"i": 1419,
+"w": "in the development of",
+"rule": "R2",
+"why": "περὶ τὴν γένεσιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753b10",
+"i": 1419,
+"w": "in the development of",
+"rule": "R1",
+"why": "περὶ τὴν γένεσιν = in the development",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1419,
+"by": "R1",
+"rules_dot": 1419,
+"links": 1419,
+"now": 1419
+},
+{
+"n": "753b15",
+"a": {
+"n": "753b15",
+"i": 1485,
+"w": "of the parts to",
+"rule": "R1",
+"why": "ταῦτα πρὸς ἄλληλα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753b15",
+"i": 1485,
+"w": "of the parts to",
+"rule": "R1",
+"why": "ταῦτα πρὸς ἄλληλα = of the parts to one another",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1485,
+"by": "R1",
+"rules_dot": 1485,
+"links": 1485,
+"now": 1483
+},
+{
+"n": "753b20",
+"a": {
+"n": "753b20",
+"i": 1548,
+"w": "has been marked off",
+"rule": "R1",
+"why": "ἀφορισθείσης",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753b20",
+"i": 1548,
+"w": "has been marked off",
+"rule": "R1",
+"why": "ἀφορισθείσης = has been marked off",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1548,
+"by": "R1",
+"rules_dot": 1548,
+"links": 1548,
+"now": 1554
+},
+{
+"n": "753b25",
+"a": {
+"n": "753b25",
+"i": 1613,
+"w": "larger for it becomes",
+"rule": "R2",
+"why": "πλεῖον = larger",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753b25",
+"i": 1613,
+"w": "larger for it becomes",
+"rule": "R2",
+"why": "πλεῖον = larger",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1613,
+"by": "R1",
+"rules_dot": 1613,
+"links": 1613,
+"now": 1614
+},
+{
+"n": "753b30",
+"a": {
+"n": "753b30",
+"i": 1687,
+"w": "runs to the surrounding",
+"rule": "R2",
+"why": "τείνει = runs",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753b30",
+"i": 1687,
+"w": "runs to the surrounding",
+"rule": "R1",
+"why": "τείνει = runs",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1687,
+"by": "R1",
+"rules_dot": 1687,
+"links": 1687,
+"now": 1687
+},
+{
+"n": "753b35",
+"a": {
+"n": "753b35",
+"i": 1765,
+"w": "the outermost membrane the",
+"rule": "R2",
+"why": "τὸν ἐξωτάτω ὑμένα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "753b35",
+"i": 1765,
+"w": "the outermost membrane the",
+"rule": "R1",
+"why": "τὸν ἐξωτάτω ὑμένα = the outermost membrane",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1765,
+"by": "R1",
+"rules_dot": 1765,
+"links": 1765,
+"now": 1692
+},
+{
+"n": "754a1",
+"a": {
+"n": "754a1",
+"i": 1782,
+"w": "the same time the",
+"rule": "R3",
+"why": "1781 + round(1/33 x 38)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a1",
+"i": 1782,
+"w": "the same time the",
+"rule": "R3",
+"why": "1/33 of 38 words from 1781",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1782,
+"by": "R3",
+"rules_dot": 1782,
+"links": 1788,
+"now": 1757
+},
+{
+"n": "754a5",
+"a": {
+"n": "754a5",
+"i": 1833,
+"w": "the mother Now in",
+"rule": "R2",
+"why": "τῇ μητρί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a5",
+"i": 1833,
+"w": "the mother Now in",
+"rule": "R2",
+"why": "τῇ μητρί = the mother",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1832,
+"by": "R1",
+"rules_dot": 1832,
+"links": 1832,
+"now": 1835
+},
+{
+"n": "754a10",
+"a": {
+"n": "754a10",
+"i": 1899,
+"w": "running the chorion collapses",
+"rule": "R1",
+"why": "ὁ πρὸς τὸ χόριον comes before συμπίπτει in the English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a10",
+"i": 1899,
+"w": "running the chorion collapses",
+"rule": "R1",
+"why": "ὁ πρὸς τὸ χόριον = running (to) the chorion, just before συμπίπτει = collapses",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1899,
+"by": "R1",
+"rules_dot": 1899,
+"links": 1899,
+"now": 1899
+},
+{
+"n": "754a15",
+"a": {
+"n": "754a15",
+"i": 1964,
+"w": "along with its umbilicus",
+"rule": "R2",
+"why": "μετὰ τοῦ ὀμφαλοῦ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a15",
+"i": 1964,
+"w": "along with its umbilicus",
+"rule": "R1",
+"why": "μετὰ τοῦ ὀμφαλοῦ = along with its umbilicus",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1964,
+"by": "R1",
+"rules_dot": 1964,
+"links": 1964,
+"now": 1964
+},
+{
+"n": "754a20",
+"a": {
+"n": "754a20",
+"i": 2022,
+"w": "the masses concerned",
+"rule": "R7",
+"why": "ἐστίν = are, then \"obscure because of the smallness of\" is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a20",
+"i": 2021,
+"w": "of the masses concerned",
+"rule": "R2",
+"why": "ὄγκων = of the masses, the line's only word with English at the end",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 2022,
+"by": "R1",
+"rules_dot": 2022,
+"links": 2022,
+"now": 2019
+},
+{
+"n": "754a21",
+"a": {
+"n": "754a21",
+"i": 0,
+"w": "The class of fishes",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a21",
+"i": 0,
+"w": "The class of fishes",
+"rule": "R6",
+"why": "line opens the sentence; clause words before 'is also' are its own",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R4",
+"rules_dot": 0,
+"links": 4,
+"now": 0
+},
+{
+"n": "754a25",
+"a": {
+"n": "754a25",
+"i": 43,
+"w": "except one which they",
+"rule": "R1",
+"why": "πλὴν ἑνὸς = except one",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a25",
+"i": 43,
+"w": "except one which they",
+"rule": "R1",
+"why": "πλὴν ἑνός = except one",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 43,
+"by": "R1",
+"rules_dot": 43,
+"links": 43,
+"now": 43
+},
+{
+"n": "754a30",
+"a": {
+"n": "754a30",
+"i": 105,
+"w": "for as the size",
+"rule": "R1",
+"why": "τὸ γὰρ μέγεθος = for as the size",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a30",
+"i": 105,
+"w": "for as the size",
+"rule": "R6",
+"why": "τὸ γὰρ μέγεθος; for/as (γάρ, ὥσπερ) are this line's and open the clause",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 105,
+"by": "R1",
+"rules_dot": 105,
+"links": 105,
+"now": 105
+},
+{
+"n": "754a35",
+"a": {
+"n": "754a35",
+"i": 159,
+"w": "but those of the",
+"rule": "R1",
+"why": "τὰ δὲ τῶν ἄλλων = but those of the rest",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754a35",
+"i": 159,
+"w": "but those of the",
+"rule": "R6",
+"why": "τὰ δὲ τῶν ἄλλων = but those of the rest",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 159,
+"by": "R1",
+"rules_dot": 159,
+"links": 159,
+"now": 159
+},
+{
+"n": "754b1",
+"a": {
+"n": "754b1",
+"i": 171,
+"w": "for they are sheltered",
+"rule": "R3",
+"why": "fraction 0; σκεπάζεται γὰρ opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754b1",
+"i": 171,
+"w": "for they are sheltered",
+"rule": "R3",
+"why": "σκεπάζεται γάρ opens the sentence, fraction 0",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 171,
+"by": "R3",
+"rules_dot": 174,
+"links": 171,
+"now": 183
+},
+{
+"n": "754b5",
+"a": {
+"n": "754b5",
+"i": 229,
+"w": "second umbilicus which runs",
+"rule": "R1",
+"why": "ἕτερον = second; its article ends the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754b5",
+"i": 229,
+"w": "second umbilicus which runs",
+"rule": "R1",
+"why": "ἕτερον = second; the article is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 229,
+"by": "R1",
+"rules_dot": 229,
+"links": 229,
+"now": 228
+},
+{
+"n": "754b10",
+"a": {
+"n": "754b10",
+"i": 294,
+"w": "but not where it",
+"rule": "R7",
+"why": "\"in these also\" then mostly 754b9's words (begins on the surface of the egg); ἀλλ' οὐχ ᾗ follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754b10",
+"i": 294,
+"w": "but not where it",
+"rule": "R7",
+"why": "'in these also' is followed by 'begins on the surface of the egg' (line before); then ἀλλ' οὐχ ᾗ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 294,
+"by": "R7",
+"rules_dot": 294,
+"links": 284,
+"now": 294
+},
+{
+"n": "754b15",
+"a": {
+"n": "754b15",
+"i": 358,
+"w": "While the young develops",
+"rule": "R1",
+"why": "γιγνομένου τοῦ ζῴου = while the young develops",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754b15",
+"i": 358,
+"w": "While the young develops",
+"rule": "R6",
+"why": "γιγνομένου τοῦ ζῴου = while the young develops",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 358,
+"by": "R1",
+"rules_dot": 358,
+"links": 358,
+"now": 358
+},
+{
+"n": "754b20",
+"a": {
+"n": "754b20",
+"i": 428,
+"w": "The question may be",
+"rule": "R1",
+"why": "Ἀπορήσειαν ἄν τις = the question may be raised",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754b20",
+"i": 428,
+"w": "The question may be",
+"rule": "R1",
+"why": "Ἀπορήσειαν ἄν τις = the question may be raised",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 428,
+"by": "R1",
+"rules_dot": 428,
+"links": 428,
+"now": 428
+},
+{
+"n": "754b25",
+"a": {
+"n": "754b25",
+"i": 483,
+"w": "for the egg is",
+"rule": "R6",
+"why": "κατὰ τὴν πρόσφυσιν = at the point of attachment, but the clause before it is this line's ἐστι τοιοῦτον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754b25",
+"i": 484,
+"w": "the egg is of",
+"rule": "R6",
+"why": "κατὰ τὴν πρόσφυσιν = at the point of attachment, but 'is of the same nature' (ἐστι τοιοῦτον) before it is this line's; 'for' is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 492,
+"by": "R1",
+"rules_dot": 492,
+"links": 492,
+"now": 483
+},
+{
+"n": "754b30",
+"a": {
+"n": "754b30",
+"i": 566,
+"w": "the young fish when",
+"rule": "R1",
+"why": "τελεωθὲν τὸ ζῷον = the young fish when perfected; \"in these\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754b30",
+"i": 566,
+"w": "the young fish when",
+"rule": "R1",
+"why": "τελεωθὲν τὸ ζῷον = the young fish when perfected; 'in these' is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 566,
+"by": "R1",
+"rules_dot": 566,
+"links": 566,
+"now": 566
+},
+{
+"n": "754b35",
+"a": {
+"n": "754b35",
+"i": 636,
+"w": "but otherwise it takes",
+"rule": "R7",
+"why": "after \"and for the reasons given\" comes 754b33-34's English; τὰ δ' ἄλλα follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "754b35",
+"i": 636,
+"w": "but otherwise it takes",
+"rule": "R7",
+"why": "'and for the reasons given' is followed by the line before's 'the development ... birds'; then τὰ δ' ἄλλα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 636,
+"by": "R7",
+"rules_dot": 636,
+"links": 621,
+"now": 621
+},
+{
+"n": "755a1",
+"a": {
+"n": "755a1",
+"i": 642,
+"w": "the same way For",
+"rule": "R3",
+"why": "636 + round(5/7 x 9); αὐτὸν τρόπον = the same way",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755a1",
+"i": 642,
+"w": "the same way",
+"rule": "R3",
+"why": "5/7 of 'but otherwise ... way'; also αὐτὸν τρόπον itself",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 642,
+"by": "R3",
+"rules_dot": 643,
+"links": 642,
+"now": 645
+},
+{
+"n": "755a5",
+"a": {
+"n": "755a5",
+"i": 696,
+"w": "the flesh in like",
+"rule": "R1",
+"why": "ἐπέρχεται ἡ σὰρξ = the flesh encroaches; the consuming is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755a5",
+"i": 698,
+"w": "in like manner encroaches",
+"rule": "R4",
+"why": "ἐπέρχεται = encroaches comes after the flesh in like manner; 39/46 of the sentence",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 697,
+"by": "R4",
+"rules_dot": 697,
+"links": 701,
+"now": 696
+},
+{
+"n": "755a6",
+"a": {
+"n": "755a6",
+"i": 0,
+"w": "Most of the other",
+"rule": "R1",
+"why": "not translated in this chapter's English: the sentence stands at the end of chapter 3 (Such is the process of development)",
+"free": true,
+"objection": null
+},
+"b": {
+"n": "755a6",
+"i": 0,
+"w": "Most of the other",
+"rule": "R1",
+"why": "not translated in this chapter: its English ('Such is the process of development in those fish') closes chapter 3, from word 707 there",
+"free": true,
+"objection": null
+},
+"gap": 0,
+"third": [
+"free"
+],
+"stand": null,
+"rules": null,
+"by": null,
+"rules_dot": null,
+"links": null,
+"now": 0
+},
+{
+"n": "755a10",
+"a": {
+"n": "755a10",
+"i": 23,
+"w": "previously stated and the",
+"rule": "R2",
+"why": "πρότερον = previously",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755a10",
+"i": 23,
+"w": "previously stated, and",
+"rule": "R1",
+"why": "πρότερον = previously",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 23,
+"by": "R1",
+"rules_dot": 23,
+"links": 23,
+"now": 25
+},
+{
+"n": "755a15",
+"a": {
+"n": "755a15",
+"i": 86,
+"w": "for those animals which",
+"rule": "R7",
+"why": "ἐστιν = is, then only 755a14's words; καὶ γὰρ τὰ σκωληκοτοκοῦντα follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755a15",
+"i": 86,
+"w": "for those animals which",
+"rule": "R7",
+"why": "ἐστιν = is, then 'like that of a scolex' is the line before's; then καὶ γάρ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 86,
+"by": "R7",
+"rules_dot": 86,
+"links": 80,
+"now": 86
+},
+{
+"n": "755a20",
+"a": {
+"n": "755a20",
+"i": 148,
+"w": "in animals by the",
+"rule": "R7",
+"why": "τοῦτο = This, then δημιουργεῖ (is effected) of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755a20",
+"i": 148,
+"w": "in animals by the",
+"rule": "R7",
+"why": "τοῦτο = This, then 'is effected' (δημιουργεῖ) is the line before's; the rest is this line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 148,
+"by": "R7",
+"rules_dot": 148,
+"links": 145,
+"now": 145
+},
+{
+"n": "755a25",
+"a": {
+"n": "755a25",
+"i": 208,
+"w": "because these animals have",
+"rule": "R7",
+"why": "αὔξησιν = growth, then \"in the uterus\" of the line before; διὰ follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755a25",
+"i": 208,
+"w": "because these animals have",
+"rule": "R7",
+"why": "αὔξησιν = growth, then 'in the uterus' is the line before's; then διὰ τήν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 208,
+"by": "R7",
+"rules_dot": 208,
+"links": 203,
+"now": 208
+},
+{
+"n": "755a30",
+"a": {
+"n": "755a30",
+"i": 265,
+"w": "even as it is",
+"rule": "R6",
+"why": "νῦν = as it is; clause opens here",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755a30",
+"i": 266,
+"w": "as it is most",
+"rule": "R1",
+"why": "νῦν = as it is; 'even' is the line before's καί",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 266,
+"by": "R1",
+"rules_dot": 266,
+"links": 266,
+"now": 266
+},
+{
+"n": "755a35",
+"a": {
+"n": "755a35",
+"i": 317,
+"w": "what Nature has taken",
+"rule": "R1",
+"why": "πλήθους ἡ φύσις ἀφελοῦσα = what Nature has taken away in number",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755a35",
+"i": 317,
+"w": "what Nature has taken",
+"rule": "R6",
+"why": "πλήθους ἡ φύσις ἀφελοῦσα = what Nature has taken away in number",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 317,
+"by": "R6",
+"rules_dot": 317,
+"links": 318,
+"now": 317
+},
+{
+"n": "755a36",
+"a": {
+"n": "755a36",
+"i": 0,
+"w": "A proof that these",
+"rule": "R1",
+"why": "not translated in this chapter's English: the sentence stands at the end of chapter 4 (So much for the growth)",
+"free": true,
+"objection": null
+},
+"b": {
+"n": "755a36",
+"i": 0,
+"w": "A proof that these",
+"rule": "R1",
+"why": "not translated in this chapter: its English ('So much for the growth of such eggs and its reason') closes chapter 4, from word 328 there",
+"free": true,
+"objection": null
+},
+"gap": 0,
+"third": [
+"free"
+],
+"stand": null,
+"rules": null,
+"by": null,
+"rules_dot": null,
+"links": null,
+"now": 0
+},
+{
+"n": "755b1",
+"a": {
+"n": "755b1",
+"i": 0,
+"w": "A proof that these",
+"rule": "R1",
+"why": "τῶν ᾠῶν εἴρηται is at the end of chapter 4's English, so no fraction can be taken; Ὅτι δ' ᾠοτοκοῦσι opens this one",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755b1",
+"i": 0,
+"w": "A proof that these",
+"rule": "R3",
+"why": "the English of τῶν ᾠῶν εἴρηται closes chapter 4; what is left of the line opens this sentence",
+"free": true,
+"objection": null
+},
+"gap": 0,
+"third": [
+"free"
+],
+"stand": null,
+"rules": 2,
+"by": "R1",
+"rules_dot": 2,
+"links": 2,
+"now": null
+},
+{
+"n": "755b5",
+"a": {
+"n": "755b5",
+"i": 36,
+"w": "Where however both sexes",
+"rule": "R1",
+"why": "ὅσων ἐστὶ = where both sexes exist",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755b5",
+"i": 40,
+"w": "exist and the eggs",
+"rule": "R4",
+"why": "τῶν τοιούτων ᾠῶν = the eggs comes after ὅσων ἐστὶ τὸ μὲν θῆλυ; 4/26 of the sentence",
+"free": false,
+"objection": {
+"i": 36,
+"w": "Where, however, both sexes",
+"why": "'Where both sexes exist' is all this line's and opens the sentence; the number falls inside the phrase"
+}
+},
+"gap": 4,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 40,
+"by": "R4",
+"rules_dot": 40,
+"links": 50,
+"now": 36
+},
+{
+"n": "755b10",
+"a": {
+"n": "755b10",
+"i": 103,
+"w": "where the one bears",
+"rule": "R1",
+"why": "ἐν ὅσοις = where",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755b10",
+"i": 103,
+"w": "where the one bears",
+"rule": "R1",
+"why": "ἐν ὅσοις = where",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 103,
+"by": "R1",
+"rules_dot": 103,
+"links": 103,
+"now": 103
+},
+{
+"n": "755b15",
+"a": {
+"n": "755b15",
+"i": 166,
+"w": "and it is manifest",
+"rule": "R6",
+"why": "σπέρμα = semen; the clause before it is this line's φαίνεται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755b15",
+"i": 167,
+"w": "it is manifest that",
+"rule": "R6",
+"why": "σπέρμα = semen; 'it is manifest' (φαίνεται) before it is this line's, 'and' the line before's",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 170,
+"by": "R1",
+"rules_dot": 170,
+"links": 170,
+"now": 167
+},
+{
+"n": "755b20",
+"a": {
+"n": "755b20",
+"i": 241,
+"w": "But as it is",
+"rule": "R1",
+"why": "νῦν δ' = but, as it is",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755b20",
+"i": 241,
+"w": "But, as it is",
+"rule": "R1",
+"why": "νῦν δ' = But, as it is",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 241,
+"by": "R1",
+"rules_dot": 241,
+"links": 241,
+"now": 241
+},
+{
+"n": "755b25",
+"a": {
+"n": "755b25",
+"i": 315,
+"w": "generate from themselves perfect",
+"rule": "R1",
+"why": "ἐξ αὑτῶν γεννᾷ = generate from themselves; \"all those that\" is ὅσα of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755b25",
+"i": 315,
+"w": "generate from themselves perfect",
+"rule": "R1",
+"why": "ἐξ αὑτῶν γεννᾷ = generate from themselves; 'all those that' is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 315,
+"by": "R1",
+"rules_dot": 315,
+"links": 315,
+"now": 310
+},
+{
+"n": "755b30",
+"a": {
+"n": "755b30",
+"i": 362,
+"w": "oviparous quadrupeds and any",
+"rule": "R1",
+"why": "ᾠοτοκεῖ = oviparous",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755b30",
+"i": 362,
+"w": "oviparous quadrupeds, and",
+"rule": "R1",
+"why": "ᾠοτοκεῖ = oviparous",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 362,
+"by": "R1",
+"rules_dot": 362,
+"links": 362,
+"now": 364
+},
+{
+"n": "755b35",
+"a": {
+"n": "755b35",
+"i": 422,
+"w": "and it is plain",
+"rule": "R7",
+"why": "αὐτῶν = their, then only 755b34's words; καὶ τούτων φανερόν follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "755b35",
+"i": 422,
+"w": "and it is plain",
+"rule": "R7",
+"why": "αὐτῶν = their, then 'union lasts a long time' is the line before's; then καὶ τούτων φανερόν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 422,
+"by": "R7",
+"rules_dot": 422,
+"links": 416,
+"now": 422
+},
+{
+"n": "756a1",
+"a": {
+"n": "756a1",
+"i": 450,
+"w": "exist in the whole",
+"rule": "R3",
+"why": "440 + round(10/23 x 24); εἶναι = exist",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756a1",
+"i": 450,
+"w": "exist in the whole",
+"rule": "R3",
+"why": "10/23 of the sentence; εἶναι = exist",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 450,
+"by": "R3",
+"rules_dot": 450,
+"links": 447,
+"now": 440
+},
+{
+"n": "756a5",
+"a": {
+"n": "756a5",
+"i": 501,
+"w": "they think the same",
+"rule": "R7",
+"why": "θεωροῦντας = speculating, then ἐξ ὀλίγων of the line before; οἴεσθαι follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756a5",
+"i": 501,
+"w": "they think the same",
+"rule": "R7",
+"why": "θεωροῦντας = speculating, then 'on a small induction' is the line before's; then οἴεσθαι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 501,
+"by": "R7",
+"rules_dot": 501,
+"links": 496,
+"now": 501
+},
+{
+"n": "756a10",
+"a": {
+"n": "756a10",
+"i": 565,
+"w": "laying the more abundant",
+"rule": "R1",
+"why": "τίκτειν = laying; τοῦ ends the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756a10",
+"i": 565,
+"w": "laying the more abundant",
+"rule": "R1",
+"why": "τίκτειν = laying",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 565,
+"by": "R1",
+"rules_dot": 565,
+"links": 565,
+"now": 566
+},
+{
+"n": "756a15",
+"a": {
+"n": "756a15",
+"i": 633,
+"w": "All these facts are",
+"rule": "R1",
+"why": "ταῦτα πάντα = all these facts",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756a15",
+"i": 633,
+"w": "All these facts are",
+"rule": "R1",
+"why": "ταῦτα πάντα = all these facts",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 633,
+"by": "R1",
+"rules_dot": 633,
+"links": 633,
+"now": 633
+},
+{
+"n": "756a20",
+"a": {
+"n": "756a20",
+"i": 688,
+"w": "in those kinds where",
+"rule": "R1",
+"why": "ἐν ὅσοις = in those kinds where",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756a20",
+"i": 688,
+"w": "in those kinds where",
+"rule": "R1",
+"why": "ἐν ὅσοις = in those kinds where",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 688,
+"by": "R1",
+"rules_dot": 688,
+"links": 688,
+"now": 688
+},
+{
+"n": "756a25",
+"a": {
+"n": "756a25",
+"i": 764,
+"w": "the milt of the",
+"rule": "R1",
+"why": "ὁ θορὸς ἀναλίσκεται = the milt is used up; \"here it is that\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756a25",
+"i": 764,
+"w": "the milt of the",
+"rule": "R1",
+"why": "ἀναλίσκεται ὁ θορός = the milt ... is used up",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 764,
+"by": "R1",
+"rules_dot": 764,
+"links": 764,
+"now": 764
+},
+{
+"n": "756a30",
+"a": {
+"n": "756a30",
+"i": 837,
+"w": "semen of the male",
+"rule": "R1",
+"why": "ἄρρενος γονῆς = semen of the male; without the = the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756a30",
+"i": 837,
+"w": "semen of the male",
+"rule": "R1",
+"why": "ἄρρενος γονῆς = semen of the male; 'without the' is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 837,
+"by": "R1",
+"rules_dot": 837,
+"links": 837,
+"now": 841
+},
+{
+"n": "756b1",
+"a": {
+"n": "756b1",
+"i": 903,
+"w": "does not prevent it",
+"rule": "R3",
+"why": "897 + round(5/29 x 36)",
+"free": false,
+"objection": {
+"i": 907,
+"w": "copulate like the dolphins",
+"why": "the fraction falls inside ἐμποδίζει τὸ οὐραῖον, the next line; δελφῖνες ὀχεύονται παραπίπτοντες begins at copulate"
+}
+},
+"b": {
+"n": "756b1",
+"i": 903,
+"w": "does not prevent it",
+"rule": "R3",
+"why": "5/29 of 'for fish ... quickly'",
+"free": false,
+"objection": {
+"i": 907,
+"w": "copulate like the dolphins",
+"why": "δελφῖνες ὀχεύονται = copulate like the dolphins; the fraction falls inside the next line's bracketed clause"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 907,
+"rules": 903,
+"by": "R3",
+"rules_dot": 903,
+"links": 907,
+"now": 891
+},
+{
+"n": "756b5",
+"a": {
+"n": "756b5",
+"i": 947,
+"w": "even the fishermen repeat",
+"rule": "R1",
+"why": "καὶ οἱ ἁλιεῖς = even the fishermen",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756b5",
+"i": 947,
+"w": "even the fishermen repeat",
+"rule": "R1",
+"why": "καὶ οἱ ἁλιεῖς = even the fishermen",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 947,
+"by": "R1",
+"rules_dot": 947,
+"links": 947,
+"now": 947
+},
+{
+"n": "756b10",
+"a": {
+"n": "756b10",
+"i": 996,
+"w": "the uterus and what",
+"rule": "R2",
+"why": "τὰς ὑστέρας = the uterus; εἰς ends the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756b10",
+"i": 996,
+"w": "the uterus, and what",
+"rule": "R1",
+"why": "τὰς ὑστέρας = the uterus; 'to' is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 996,
+"by": "R1",
+"rules_dot": 996,
+"links": 996,
+"now": 998
+},
+{
+"n": "756b13",
+"a": {
+"n": "756b13",
+"i": 0,
+"w": "A similar story is",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756b13",
+"i": 0,
+"w": "A similar story is",
+"rule": "R1",
+"why": "Ὁμοίως = a similar story",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "756b15",
+"a": {
+"n": "756b15",
+"i": 27,
+"w": "and among quadrupeds that",
+"rule": "R7",
+"why": "\"and the ibis\", then 756b14's unite at the mouth; καὶ τῶν τετραπόδων follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756b15",
+"i": 27,
+"w": "and among quadrupeds that",
+"rule": "R7",
+"why": "'and the ibis' is followed by 'unite at the mouth' (line before); then καὶ τῶν τετραπόδων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 27,
+"by": "R7",
+"rules_dot": 27,
+"links": 20,
+"now": 27
+},
+{
+"n": "756b20",
+"a": {
+"n": "756b20",
+"i": 73,
+"w": "but they are often",
+"rule": "R6",
+"why": "τὴν δὲ ... κοινωνίαν πολλάκις = but they are often seen uniting",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756b20",
+"i": 73,
+"w": "but they are often",
+"rule": "R6",
+"why": "τὴν δὲ τοῖς ῥύγχεσι πρὸς ἄλληλα; the clause opens with this line's δέ, πολλάκις, κοινωνίαν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 73,
+"by": "R6",
+"rules_dot": 73,
+"links": 78,
+"now": 73
+},
+{
+"n": "756b25",
+"a": {
+"n": "756b25",
+"i": 125,
+"w": "But the raven family",
+"rule": "R1",
+"why": "τὸ δὲ κορακῶδες γένος = but the raven family",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756b25",
+"i": 125,
+"w": "But the raven family",
+"rule": "R1",
+"why": "τὸ δὲ κορακῶδες γένος = but the raven family",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 125,
+"by": "R1",
+"rules_dot": 125,
+"links": 125,
+"now": 125
+},
+{
+"n": "756b30",
+"a": {
+"n": "756b30",
+"i": 190,
+"w": "and eggs are found",
+"rule": "R7",
+"why": "\"these birds\", then 756b29's have a uterus like others; καὶ ᾠὰ φαίνεται follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "756b30",
+"i": 190,
+"w": "and eggs are found",
+"rule": "R7",
+"why": "'these birds' is followed by 'have a uterus like others' (line before); then καὶ ᾠά",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 190,
+"by": "R7",
+"rules_dot": 190,
+"links": 183,
+"now": 182
+},
+{
+"n": "757a1",
+"a": {
+"n": "757a1",
+"i": 246,
+"w": "which we shall speak",
+"rule": "R3",
+"why": "225 + round(15/27 x 37); ἐροῦμεν = we shall speak",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757a1",
+"i": 246,
+"w": "which we shall speak",
+"rule": "R3",
+"why": "15/27 of the sentence; ἐροῦμεν = we shall speak",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 246,
+"by": "R3",
+"rules_dot": 247,
+"links": 247,
+"now": 225
+},
+{
+"n": "757a5",
+"a": {
+"n": "757a5",
+"i": 291,
+"w": "has two pudenda those",
+"rule": "R1",
+"why": "δύο αἰδοῖα ἔχειν = has two pudenda",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757a5",
+"i": 291,
+"w": "has two pudenda, those",
+"rule": "R1",
+"why": "δύο αἰδοῖα ἔχειν = has two pudenda",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 291,
+"by": "R1",
+"rules_dot": 291,
+"links": 291,
+"now": 291
+},
+{
+"n": "757a10",
+"a": {
+"n": "757a10",
+"i": 357,
+"w": "Both male and female",
+"rule": "R1",
+"why": "καὶ οἱ ἄρρενες καὶ αἱ θήλειαι = both male and female",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757a10",
+"i": 357,
+"w": "Both male and female",
+"rule": "R1",
+"why": "καὶ οἱ ἄρρενες καὶ αἱ θήλειαι opens the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 357,
+"by": "R1",
+"rules_dot": 357,
+"links": 357,
+"now": 357
+},
+{
+"n": "757a14",
+"a": {
+"n": "757a14",
+"i": 0,
+"w": "Touching the generation of",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757a14",
+"i": 0,
+"w": "Touching the generation of",
+"rule": "R1",
+"why": "Περὶ δὲ τῆς = touching the",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "757a15",
+"a": {
+"n": "757a15",
+"i": 10,
+"w": "why it is that",
+"rule": "R1",
+"why": "διὰ τίνα ποτὲ αἰτίαν = why it is",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757a15",
+"i": 10,
+"w": "why it is that",
+"rule": "R1",
+"why": "διὰ τίνα αἰτίαν = why",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R1",
+"rules_dot": 10,
+"links": 10,
+"now": 10
+},
+{
+"n": "757a20",
+"a": {
+"n": "757a20",
+"i": 65,
+"w": "For the males and",
+"rule": "R7",
+"why": "ὑστέρας ἔχουσιν, then near the hypozoma of the line before; τὰ γὰρ ἄρρενα follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757a20",
+"i": 65,
+"w": "For the males and",
+"rule": "R7",
+"why": "'have ... uterus' is mixed with the line before's 'near the hypozoma'; then τὰ γὰρ ἄρρενα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 59,
+"by": "R1",
+"rules_dot": 59,
+"links": 59,
+"now": 65
+},
+{
+"n": "757a25",
+"a": {
+"n": "757a25",
+"i": 133,
+"w": "is required for copulation",
+"rule": "R1",
+"why": "πρὸς τὴν ὀχείαν ἱκανόν = is required for copulation",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757a25",
+"i": 134,
+"w": "required for copulation, as",
+"rule": "R1",
+"why": "πρὸς τὴν ὀχείαν ἱκανόν = required for copulation",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 135,
+"by": "R1",
+"rules_dot": 135,
+"links": 135,
+"now": 137
+},
+{
+"n": "757a30",
+"a": {
+"n": "757a30",
+"i": 191,
+"w": "resemble in a way",
+"rule": "R1",
+"why": "ἔοικε = resemble",
+"free": false,
+"objection": {
+"i": 188,
+"w": "The latter indeed resemble",
+"why": "the subject is only supplied from ἔοικε, \"indeed\" is this line's γάρ, and nothing of an earlier line but in a way stands in the sentence opening"
+}
+},
+"b": {
+"n": "757a30",
+"i": 191,
+"w": "resemble in a way",
+"rule": "R1",
+"why": "τινὰ ἔοικε = resemble in a way",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 191,
+"by": "R1",
+"rules_dot": 191,
+"links": 191,
+"now": 188
+},
+{
+"n": "757a35",
+"a": {
+"n": "757a35",
+"i": 249,
+"w": "the egg is imperfect",
+"rule": "R1",
+"why": "προΐεσθαι ἀτελές = the egg is imperfect when deposited; \"because\" is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757a35",
+"i": 252,
+"w": "imperfect when deposited",
+"rule": "R1",
+"why": "προΐεσθαι ἀτελές = imperfect when deposited",
+"free": false,
+"objection": null
+},
+"gap": 3,
+"third": [
+"differ"
+],
+"stand": null,
+"rules": 248,
+"by": "R6",
+"rules_dot": 248,
+"links": 252,
+"now": 255
+},
+{
+"n": "757b1",
+"a": {
+"n": "757b1",
+"i": 264,
+"w": "In birds the wind-eggs",
+"rule": "R3",
+"why": "fraction 0; Τῶν μὲν οὖν ὀρνίθων opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b1",
+"i": 264,
+"w": "In birds the wind-eggs",
+"rule": "R3",
+"why": "line opens the sentence, fraction 0",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 264,
+"by": "R3",
+"rules_dot": 264,
+"links": 264,
+"now": 264
+},
+{
+"n": "757b5",
+"a": {
+"n": "757b5",
+"i": 312,
+"w": "he causes them to",
+"rule": "R7",
+"why": "πάλιν = again, then 757b4's leaving off treading; ποιεῖ follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b5",
+"i": 312,
+"w": "he causes them to",
+"rule": "R7",
+"why": "πάλιν = again, then 'after leaving off treading for a time' is the line before's; then ποιεῖ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 312,
+"by": "R7",
+"rules_dot": 312,
+"links": 304,
+"now": 312
+},
+{
+"n": "757b10",
+"a": {
+"n": "757b10",
+"i": 384,
+"w": "and hence there is",
+"rule": "R7",
+"why": "ταῦτα = these eggs, then are not two-coloured of the line before; διόπερ follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b10",
+"i": 384,
+"w": "and hence there is",
+"rule": "R7",
+"why": "ταῦτα = these eggs, then 'are not two-coloured' is the line before's; then διόπερ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 384,
+"by": "R7",
+"rules_dot": 384,
+"links": 379,
+"now": 384
+},
+{
+"n": "757b15",
+"a": {
+"n": "757b15",
+"i": 447,
+"w": "so far as is",
+"rule": "R1",
+"why": "μέχρι τοῦ ἐνδεχομένου = so far as is possible",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b15",
+"i": 447,
+"w": "so far as is",
+"rule": "R1",
+"why": "μέχρι τοῦ ἐνδεχομένου = so far as is possible",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 447,
+"by": "R1",
+"rules_dot": 447,
+"links": 447,
+"now": 454
+},
+{
+"n": "757b20",
+"a": {
+"n": "757b20",
+"i": 517,
+"w": "there had been no",
+"rule": "R1",
+"why": "μὴ ἐνῆν ἄρρεν = there had been no male; If is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b20",
+"i": 517,
+"w": "there had been no",
+"rule": "R1",
+"why": "μὴ ἐνῆν ἄρρεν = there had been no male sex; 'If' is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 517,
+"by": "R1",
+"rules_dot": 517,
+"links": 517,
+"now": 515
+},
+{
+"n": "757b25",
+"a": {
+"n": "757b25",
+"i": 595,
+"w": "in so far as",
+"rule": "R4",
+"why": "μεταβάλλει πάλιν μετὰ τὴν ὀχείαν is put at the chapter's end; 558 + round(31/48 x 57), at ᾗ δ' οὐ φυτόν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b25",
+"i": 580,
+"w": "exist in all birds",
+"rule": "R4",
+"why": "μεταβάλλει πάλιν μετὰ τὴν ὀχείαν is moved to the end of the paragraph (word 660); 31/48 of the sentence",
+"free": false,
+"objection": {
+"i": 594,
+"w": "but in so far",
+"why": "the fraction falls in 757b23's English; ᾗ δ' οὐ φυτόν = 'but in so far as it is not a plant' is this line's first English in its place"
+}
+},
+"gap": 15,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 629,
+"by": "R4",
+"rules_dot": 618,
+"links": 659,
+"now": 594
+},
+{
+"n": "757b30",
+"a": {
+"n": "757b30",
+"i": 655,
+"w": "principles which is why",
+"rule": "R2",
+"why": "ἀρχάς = principles; what follows is 757b24-25 moved, with nothing of this line after it",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b30",
+"i": 655,
+"w": "principles, which is why",
+"rule": "R1",
+"why": "τὰς ἀρχάς = principles; nothing of the line follows",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 655,
+"by": "R1",
+"rules_dot": 655,
+"links": 655,
+"now": 655
+},
+{
+"n": "757b31",
+"a": {
+"n": "757b31",
+"i": 0,
+"w": "The young are produced",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b31",
+"i": 0,
+"w": "The young are produced",
+"rule": "R6",
+"why": "Τὸν αὐτὸν τρόπον = in the same way; the words before it (ποιεῖται τόν) are this line's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 4,
+"now": 0
+},
+{
+"n": "757b35",
+"a": {
+"n": "757b35",
+"i": 48,
+"w": "Therefore those who say",
+"rule": "R7",
+"why": "ὦπται = has been seen, among 757b34's words; διόπερ follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "757b35",
+"i": 48,
+"w": "Therefore those who say",
+"rule": "R7",
+"why": "ὦπται = has been seen, mixed with the line before's 'often', 'uniting with the female'; then διόπερ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 48,
+"by": "R7",
+"rules_dot": 48,
+"links": 40,
+"now": 48
+},
+{
+"n": "758a1",
+"a": {
+"n": "758a1",
+"i": 58,
+"w": "lay eggs without copulation",
+"rule": "R3",
+"why": "48 + round(8/19 x 24)",
+"free": false,
+"objection": {
+"i": 50,
+"w": "who say that all",
+"why": "φάσκοντες τοὺς ἰχθῦς πάντας begins there; the fraction falls at the end of the line, on τίκτειν"
+}
+},
+"b": {
+"n": "758a1",
+"i": 58,
+"w": "lay eggs without copulation",
+"rule": "R3",
+"why": "8/19 of the sentence",
+"free": false,
+"objection": {
+"i": 50,
+"w": "who say that all",
+"why": "φάσκοντες τοὺς ἰχθῦς πάντας = who say that all fish: the line's own opening, in its place"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 50,
+"rules": 58,
+"by": "R3",
+"rules_dot": 61,
+"links": 50,
+"now": 72
+},
+{
+"n": "758a5",
+"a": {
+"n": "758a5",
+"i": 119,
+"w": "in insects and naturally",
+"rule": "R1",
+"why": "τῶν ἐντόμων = in insects; ὥσπερ (as) is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758a5",
+"i": 119,
+"w": "in insects, and naturally",
+"rule": "R1",
+"why": "τῶν ἐντόμων = in insects",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 119,
+"by": "R1",
+"rules_dot": 119,
+"links": 119,
+"now": 121
+},
+{
+"n": "758a10",
+"a": {
+"n": "758a10",
+"i": 184,
+"w": "being obscure when it",
+"rule": "R1",
+"why": "ἄδηλος ἐστίν = being obscure",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758a10",
+"i": 184,
+"w": "being obscure when it",
+"rule": "R1",
+"why": "ἄδηλος ... ἐστίν = being obscure",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 184,
+"by": "R1",
+"rules_dot": 184,
+"links": 184,
+"now": 192
+},
+{
+"n": "758a15",
+"a": {
+"n": "758a15",
+"i": 251,
+"w": "eggs the cephalopoda lay",
+"rule": "R2",
+"why": "ᾠῶν = eggs; the article ends the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758a15",
+"i": 251,
+"w": "eggs; the cephalopoda lay",
+"rule": "R2",
+"why": "ᾠῶν = eggs closes the clause; the article is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 251,
+"by": "R1",
+"rules_dot": 251,
+"links": 251,
+"now": 252
+},
+{
+"n": "758a20",
+"a": {
+"n": "758a20",
+"i": 315,
+"w": "Both these eggs and",
+"rule": "R1",
+"why": "καὶ ταῦτα καὶ τὰ = both these eggs and those",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758a20",
+"i": 315,
+"w": "Both these eggs and",
+"rule": "R1",
+"why": "καὶ ταῦτα καί = both these eggs and",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 315,
+"by": "R1",
+"rules_dot": 315,
+"links": 315,
+"now": 315
+},
+{
+"n": "758a25",
+"a": {
+"n": "758a25",
+"i": 377,
+"w": "at the Enquiries",
+"rule": "R1",
+"why": "ἐκ τῶν ἱστοριῶν = at the Enquiries",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758a25",
+"i": 377,
+"w": "at the Enquiries",
+"rule": "R1",
+"why": "ἐκ τῶν ἱστοριῶν = at the Enquiries",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 378,
+"by": "R1",
+"rules_dot": 378,
+"links": 378,
+"now": 377
+},
+{
+"n": "758a26",
+"a": {
+"n": "758a26",
+"i": 0,
+"w": "We have now spoken",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758a26",
+"i": 0,
+"w": "We have now spoken",
+"rule": "R6",
+"why": "Περὶ τῶν ἄλλων ζῴων ... εἴρηται; the clause opens with this line's εἴρηται",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 4,
+"now": 0
+},
+{
+"n": "758a30",
+"a": {
+"n": "758a30",
+"i": 44,
+"w": "are generated by copulation",
+"rule": "R1",
+"why": "ἐξ ὀχείας γίγνεται = are generated by copulation; that some is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758a30",
+"i": 44,
+"w": "are generated by copulation",
+"rule": "R1",
+"why": "ἐξ ὀχείας γίγνεται = are generated by copulation",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 40,
+"by": "R4",
+"rules_dot": 40,
+"links": 44,
+"now": 36
+},
+{
+"n": "758a35",
+"a": {
+"n": "758a35",
+"i": 101,
+"w": "egg the first embryo",
+"rule": "R1",
+"why": "ᾠὸν = egg; perfect is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758a35",
+"i": 101,
+"w": "egg, the first embryo",
+"rule": "R2",
+"why": "ᾠόν = egg; 'perfect' is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 99,
+"by": "R1",
+"rules_dot": 99,
+"links": 99,
+"now": 102
+},
+{
+"n": "758b1",
+"a": {
+"n": "758b1",
+"i": 139,
+"w": "but it is perfected",
+"rule": "R3",
+"why": "121 + round(13/22 x 30); δὲ γίγνεται τέλειον = but it is perfected",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758b1",
+"i": 139,
+"w": "but it is perfected",
+"rule": "R3",
+"why": "13/22 of the sentence; δὲ γίγνεται τέλειον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 139,
+"by": "R3",
+"rules_dot": 139,
+"links": 139,
+"now": 151
+},
+{
+"n": "758b5",
+"a": {
+"n": "758b5",
+"i": 188,
+"w": "wherefore they call the",
+"rule": "R7",
+"why": "ὄστρακον = shell, then of the egg of the line before; διὸ follows",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758b5",
+"i": 188,
+"w": "wherefore they call the",
+"rule": "R7",
+"why": "ὄστρακον = shell, then 'of the egg' is the line before's; then διό",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 188,
+"by": "R7",
+"rules_dot": 188,
+"links": 184,
+"now": 188
+},
+{
+"n": "758b10",
+"a": {
+"n": "758b10",
+"i": 256,
+"w": "And yet some even",
+"rule": "R1",
+"why": "καίτοι = and yet",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758b10",
+"i": 256,
+"w": "And yet some even",
+"rule": "R1",
+"why": "καίτοι = and yet",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 256,
+"by": "R1",
+"rules_dot": 256,
+"links": 256,
+"now": 256
+},
+{
+"n": "758b15",
+"a": {
+"n": "758b15",
+"i": 327,
+"w": "All these products that",
+"rule": "R1",
+"why": "πάντα τὰ σκωληκώδη = all these products; προελθόντα comes a little later",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758b15",
+"i": 327,
+"w": "All these products that",
+"rule": "R1",
+"why": "προελθόντα δὲ πάντα; πάντα = all opens the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 327,
+"by": "R6",
+"rules_dot": 327,
+"links": 332,
+"now": 327
+},
+{
+"n": "758b20",
+"a": {
+"n": "758b20",
+"i": 386,
+"w": "its imperfection oviposits as",
+"rule": "R4",
+"why": "πρὸ ὥρας comes after the line's other English; 376 + round(7/24 x 33)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758b20",
+"i": 392,
+"w": "before the right time",
+"rule": "R7",
+"why": "ᾠοτοκεῖ = oviposits, then 'as it were' is the line before's; then πρὸ ὥρας",
+"free": false,
+"objection": null
+},
+"gap": 6,
+"third": [
+"differ"
+],
+"stand": null,
+"rules": 386,
+"by": "R4",
+"rules_dot": 386,
+"links": 388,
+"now": 384
+},
+{
+"n": "758b25",
+"a": {
+"n": "758b25",
+"i": 442,
+"w": "become immovable and their",
+"rule": "R1",
+"why": "ἀκινητίσαντα = become immovable",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758b25",
+"i": 442,
+"w": "become immovable and their",
+"rule": "R1",
+"why": "ἀκινητίσαντα = become immovable",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 442,
+"by": "R1",
+"rules_dot": 442,
+"links": 442,
+"now": 442
+},
+{
+"n": "758b30",
+"a": {
+"n": "758b30",
+"i": 493,
+"w": "at first take nourishment",
+"rule": "R1",
+"why": "τὸ πρῶτον = at first",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758b30",
+"i": 493,
+"w": "at first take nourishment",
+"rule": "R1",
+"why": "τὸ πρῶτον = at first",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 493,
+"by": "R1",
+"rules_dot": 493,
+"links": 493,
+"now": 493
+},
+{
+"n": "758b35",
+"a": {
+"n": "758b35",
+"i": 561,
+"w": "but at first it",
+"rule": "R1",
+"why": "τὸ δὲ πρῶτον = but at first",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "758b35",
+"i": 561,
+"w": "but at first it",
+"rule": "R1",
+"why": "τὸ δὲ πρῶτον = but at first",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 561,
+"by": "R1",
+"rules_dot": 561,
+"links": 561,
+"now": 561
+},
+{
+"n": "759a1",
+"a": {
+"n": "759a1",
+"i": 593,
+"w": "such an addition to",
+"rule": "R3",
+"why": "578 + round(13/35 x 40); τὸ τοιοῦτον περίττωμα = such an addition",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759a1",
+"i": 593,
+"w": "such an addition to",
+"rule": "R3",
+"why": "13/35 of the sentence; τὸ τοιοῦτον = such",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 593,
+"by": "R3",
+"rules_dot": 593,
+"links": 593,
+"now": 578
+},
+{
+"n": "759a5",
+"a": {
+"n": "759a5",
+"i": 641,
+"w": "And some of them",
+"rule": "R1",
+"why": "γίγνεται δὲ τὰ μὲν = and some of them come into being",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759a5",
+"i": 641,
+"w": "And some of them",
+"rule": "R6",
+"why": "γίγνεται δὲ τὰ μέν; the clause opens with this line's words",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 641,
+"by": "R1",
+"rules_dot": 641,
+"links": 641,
+"now": 641
+},
+{
+"n": "759a8",
+"a": {
+"n": "759a8",
+"i": 0,
+"w": "There is much difficulty",
+"rule": "R6",
+"why": "bee generation follows in the same clause; whole clause is this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759a8",
+"i": 0,
+"w": "There is much difficulty",
+"rule": "R1",
+"why": "sentence and chapter open here",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 4,
+"now": 0
+},
+{
+"n": "759a10",
+"a": {
+"n": "759a10",
+"i": 29,
+"w": "they produce eggs without",
+"rule": "R1",
+"why": "ἄνευ ὀχείας γεννᾶν = they produce eggs without copulation; 'that' is ὥστ' of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759a10",
+"i": 29,
+"w": "they produce eggs without",
+"rule": "R1",
+"why": "ἄνευ ὀχείας γεννᾶν; 'that' is ὥστ' of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 30,
+"by": "R1",
+"rules_dot": 30,
+"links": 30,
+"now": 34
+},
+{
+"n": "759a15",
+"a": {
+"n": "759a15",
+"i": 93,
+"w": "by some, who say",
+"rule": "R1",
+"why": "τινες = by some",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759a15",
+"i": 93,
+"w": "by some, who say",
+"rule": "R1",
+"why": "τινες = by some",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 94,
+"by": "R1",
+"rules_dot": 94,
+"links": 94,
+"now": 95
+},
+{
+"n": "759a20",
+"a": {
+"n": "759a20",
+"i": 168,
+"w": "and kings from that",
+"rule": "R1",
+"why": "καὶ τοὺς βασιλεῖς = and kings",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759a20",
+"i": 168,
+"w": "and kings from that",
+"rule": "R1",
+"why": "καὶ τοὺς βασιλεῖς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 168,
+"by": "R1",
+"rules_dot": 168,
+"links": 168,
+"now": 168
+},
+{
+"n": "759a25",
+"a": {
+"n": "759a25",
+"i": 229,
+"w": "if we reason first",
+"rule": "R1",
+"why": "συλλογιζομένοις = if we reason",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759a25",
+"i": 229,
+"w": "if we reason first",
+"rule": "R1",
+"why": "συλλογιζομένοις",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 229,
+"by": "R1",
+"rules_dot": 229,
+"links": 229,
+"now": 229
+},
+{
+"n": "759a30",
+"a": {
+"n": "759a30",
+"i": 293,
+"w": "if new bees come",
+"rule": "R6",
+"why": "ἔσται = new bees come into existence; clause opens with if",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759a30",
+"i": 293,
+"w": "if new bees come",
+"rule": "R6",
+"why": "ἔσται = new bees come into existence; clause opens with it",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 293,
+"by": "R1",
+"rules_dot": 293,
+"links": 293,
+"now": 315
+},
+{
+"n": "759a35",
+"a": {
+"n": "759a35",
+"i": 386,
+"w": "their own offspring nor",
+"rule": "R5",
+"why": "three words close the sentence, ἄτοπον pulled forward to 'strange'; fraction 16/19 of 359-390",
+"free": false,
+"objection": {
+"i": 389,
+"w": "nor food. With what",
+"why": "μὴ τροφὴν = nor food; 'their own offspring' is the line before"
+}
+},
+"b": {
+"n": "759a35",
+"i": 386,
+"w": "their own offspring nor",
+"rule": "R5",
+"why": "three words close the sentence, ἄτοπον pulled far back; fraction 16/19",
+"free": false,
+"objection": {
+"i": 389,
+"w": "nor food. With what",
+"why": "μὴ τροφὴν, the line's first words; 'their own offspring' is the line before"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 389,
+"by": "R1",
+"rules_dot": 389,
+"links": 389,
+"now": 359
+},
+{
+"n": "759b1",
+"a": {
+"n": "759b1",
+"i": 413,
+"w": "their own offspring. But",
+"rule": "R3",
+"why": "fraction 11/13 of 398-415",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759b1",
+"i": 413,
+"w": "their own offspring",
+"rule": "R3",
+"why": "fraction 11/13 of the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 413,
+"by": "R3",
+"rules_dot": 413,
+"links": 407,
+"now": 391
+},
+{
+"n": "759b5",
+"a": {
+"n": "759b5",
+"i": 456,
+"w": "Nor is the opposite",
+"rule": "R1",
+"why": "οὐδὲ τοὐναντίον = Nor the opposite",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759b5",
+"i": 456,
+"w": "Nor is the opposite",
+"rule": "R1",
+"why": "οὐδὲ τοὐναντίον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 456,
+"by": "R1",
+"rules_dot": 456,
+"links": 456,
+"now": 456
+},
+{
+"n": "759b10",
+"a": {
+"n": "759b10",
+"i": 523,
+"w": "without the presence of",
+"rule": "R1",
+"why": "ἄνευ τῶν βασιλέων = without the presence of the kings",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759b10",
+"i": 523,
+"w": "without the presence of",
+"rule": "R1",
+"why": "ἄνευ τῶν βασιλέων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 523,
+"by": "R1",
+"rules_dot": 523,
+"links": 523,
+"now": 523
+},
+{
+"n": "759b15",
+"a": {
+"n": "759b15",
+"i": 593,
+"w": "a similar state of",
+"rule": "R1",
+"why": "ὅμοιόν τι πάθος = a similar state; following words not mostly earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759b15",
+"i": 593,
+"w": "a similar state of",
+"rule": "R1",
+"why": "ὅμοιόν τι πάθος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 592,
+"by": "R1",
+"rules_dot": 592,
+"links": 592,
+"now": 593
+},
+{
+"n": "759b20",
+"a": {
+"n": "759b20",
+"i": 671,
+"w": "men say. And an",
+"rule": "R2",
+"why": "φασιν = men say; 'as' is ὥς of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759b20",
+"i": 671,
+"w": "men say. And an",
+"rule": "R2",
+"why": "φασιν; 'as' is ὥς of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 672,
+"by": "R1",
+"rules_dot": 672,
+"links": 672,
+"now": 673
+},
+{
+"n": "759b25",
+"a": {
+"n": "759b25",
+"i": 744,
+"w": "But the drones are",
+"rule": "R7",
+"why": "after 'unite' stands γεννᾶν of the line before, to the sentence end",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759b25",
+"i": 744,
+"w": "But the drones are",
+"rule": "R7",
+"why": "after 'unite' comes 'to generate them' = γεννᾶν of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 744,
+"by": "R7",
+"rules_dot": 744,
+"links": 739,
+"now": 744
+},
+{
+"n": "759b30",
+"a": {
+"n": "759b30",
+"i": 807,
+"w": "but containing in themselves",
+"rule": "R1",
+"why": "ἐχούσας δ' ἐν αὑταῖς = but containing in themselves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759b30",
+"i": 807,
+"w": "but containing in themselves",
+"rule": "R6",
+"why": "ἐχούσας δ' ἐν αὑταῖς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 807,
+"by": "R1",
+"rules_dot": 807,
+"links": 807,
+"now": 807
+},
+{
+"n": "759b35",
+"a": {
+"n": "759b35",
+"i": 860,
+"w": "it is necessary that",
+"rule": "R1",
+"why": "ἀναγκαῖον εἶναι = it is necessary, before 'the same account'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "759b35",
+"i": 860,
+"w": "it is necessary that",
+"rule": "R1",
+"why": "ἀναγκαῖον εἶναι; 'then' is ἤδη of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 859,
+"by": "R1",
+"rules_dot": 859,
+"links": 859,
+"now": 816
+},
+{
+"n": "760a1",
+"a": {
+"n": "760a1",
+"i": 902,
+"w": "the presence of the",
+"rule": "R3",
+"why": "fraction 10/22 of 885-921",
+"free": false,
+"objection": {
+"i": 907,
+"w": "it would necessarily follow",
+"why": "κἂν ἀναγκαῖον ἦν is this line's; 'without the presence of the kings' is the line before"
+}
+},
+"b": {
+"n": "760a1",
+"i": 902,
+"w": "the presence of the",
+"rule": "R3",
+"why": "fraction 10/22 of the sentence",
+"free": false,
+"objection": {
+"i": 907,
+"w": "it would necessarily follow",
+"why": "902 stands inside ἄνευ τῶν βασιλέων of the line before; κἂν ... ἀναγκαῖον ἦν begins here"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 907,
+"rules": 902,
+"by": "R3",
+"rules_dot": 902,
+"links": 889,
+"now": 840
+},
+{
+"n": "760a5",
+"a": {
+"n": "760a5",
+"i": 954,
+"w": "a peculiar and extraordinary",
+"rule": "R1",
+"why": "γένους καὶ ἰδίου = a peculiar kind; 'As ... are' is Ὄντος of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760a5",
+"i": 954,
+"w": "a peculiar and extraordinary",
+"rule": "R1",
+"why": "γένους καὶ ἰδίου = a peculiar ... kind; 'As ... are' is ὄντος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 955,
+"by": "R1",
+"rules_dot": 955,
+"links": 955,
+"now": 951
+},
+{
+"n": "760a10",
+"a": {
+"n": "760a10",
+"i": 1021,
+"w": "like flies and similar",
+"rule": "R7",
+"why": "after 'bees', 'themselves are ... generated' is the line before's αὐταὶ γεννῶνται",
+"free": false,
+"objection": {
+"i": 1016,
+"w": "bees themselves are not",
+"why": "αἱ μέλιτται οὐχ open the line, and 'bees' and 'not' stand here"
+}
+},
+"b": {
+"n": "760a10",
+"i": 1021,
+"w": "like flies and similar",
+"rule": "R7",
+"why": "'themselves are ... generated' = αὐταὶ γεννῶνται of the line before",
+"free": false,
+"objection": {
+"i": 1016,
+"w": "bees themselves are not",
+"why": "αἱ μέλιτται οὐχ, the line's first words, are 'bees' and 'not'; only a bare majority between is earlier"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 1021,
+"by": "R7",
+"rules_dot": 1021,
+"links": 1016,
+"now": 1016
+},
+{
+"n": "760a15",
+"a": {
+"n": "760a15",
+"i": 1071,
+"w": "are like them in",
+"rule": "R1",
+"why": "ἐοίκασιν αὐτοῖς = are like them",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760a15",
+"i": 1071,
+"w": "are like them in",
+"rule": "R1",
+"why": "ἐοίκασιν αὐτοῖς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1071,
+"by": "R1",
+"rules_dot": 1071,
+"links": 1071,
+"now": 1068
+},
+{
+"n": "760a20",
+"a": {
+"n": "760a20",
+"i": 1134,
+"w": "if the latter had",
+"rule": "R1",
+"why": "εἰ δ' εἶχον = if the latter had had",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760a20",
+"i": 1134,
+"w": "if the latter had",
+"rule": "R1",
+"why": "εἰ δ' εἶχον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1134,
+"by": "R1",
+"rules_dot": 1134,
+"links": 1134,
+"now": 1134
+},
+{
+"n": "760a25",
+"a": {
+"n": "760a25",
+"i": 1196,
+"w": "nor from the drones",
+"rule": "R1",
+"why": "οὔτ' ἐκ τῶν κηφήνων = nor from the drones",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760a25",
+"i": 1196,
+"w": "nor from the drones",
+"rule": "R1",
+"why": "οὔτ' ἐκ τῶν κηφήνων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1196,
+"by": "R1",
+"rules_dot": 1196,
+"links": 1196,
+"now": 1196
+},
+{
+"n": "760a30",
+"a": {
+"n": "760a30",
+"i": 1248,
+"w": "but do not also",
+"rule": "R1",
+"why": "αὑτὰς δὲ μηκέτι γεννᾶν = but do not also generate their own",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760a30",
+"i": 1248,
+"w": "but do not also",
+"rule": "R6",
+"why": "αὑτὰς δὲ μηκέτι γεννᾶν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1248,
+"by": "R1",
+"rules_dot": 1248,
+"links": 1248,
+"now": 1248
+},
+{
+"n": "760a35",
+"a": {
+"n": "760a35",
+"i": 1321,
+"w": "And so beautifully is",
+"rule": "R7",
+"why": "after 'the process reaches', 'its limit in the third stage' is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760a35",
+"i": 1321,
+"w": "And so beautifully is",
+"rule": "R7",
+"why": "after 'the process reaches', 'its limit in the third stage' is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1321,
+"by": "R7",
+"rules_dot": 1321,
+"links": 1312,
+"now": 1293
+},
+{
+"n": "760b1",
+"a": {
+"n": "760b1",
+"i": 1331,
+"w": "three kinds always continue",
+"rule": "R3",
+"why": "fraction 7/19 of 1321-1347",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760b1",
+"i": 1331,
+"w": "three kinds always continue",
+"rule": "R3",
+"why": "fraction 7/19 of the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1331,
+"by": "R3",
+"rules_dot": 1331,
+"links": 1329,
+"now": 1321
+},
+{
+"n": "760b5",
+"a": {
+"n": "760b5",
+"i": 1379,
+"w": "causes more residual matter",
+"rule": "R1",
+"why": "περίττωμα ποιοῦσι πλεῖον = causes more residual matter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760b5",
+"i": 1379,
+"w": "causes more residual matter",
+"rule": "R1",
+"why": "ποιοῦσι περίττωμα πλεῖον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1379,
+"by": "R1",
+"rules_dot": 1379,
+"links": 1379,
+"now": 1379
+},
+{
+"n": "760b10",
+"a": {
+"n": "760b10",
+"i": 1453,
+"w": "their bodies being, as",
+"rule": "R6",
+"why": "συστάντος = being constituted; clause opens with τοῦ σώματος αὐτῶν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760b10",
+"i": 1453,
+"w": "their bodies being, as",
+"rule": "R6",
+"why": "συστάντος τοῦ σώματος αὐτῶν; clause opens with this line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1455,
+"by": "R4",
+"rules_dot": 1449,
+"links": 1455,
+"now": 1453
+},
+{
+"n": "760b15",
+"a": {
+"n": "760b15",
+"i": 1521,
+"w": "but also their fathers",
+"rule": "R7",
+"why": "after 'having to support', 'not only their young' is the line before's καὶ τέκνα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760b15",
+"i": 1521,
+"w": "but also their fathers",
+"rule": "R7",
+"why": "after 'having to support', 'not only their young' is καὶ τέκνα of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1514,
+"by": "R1",
+"rules_dot": 1514,
+"links": 1514,
+"now": 1525
+},
+{
+"n": "760b20",
+"a": {
+"n": "760b20",
+"i": 1580,
+"w": "as their children, for",
+"rule": "R1",
+"why": "ὡς τέκνα = as their children",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760b20",
+"i": 1580,
+"w": "as their children, for",
+"rule": "R2",
+"why": "ὡς τέκνα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1580,
+"by": "R1",
+"rules_dot": 1580,
+"links": 1580,
+"now": 1583
+},
+{
+"n": "760b25",
+"a": {
+"n": "760b25",
+"i": 1644,
+"w": "at first produce a",
+"rule": "R1",
+"why": "τὸ μὲν πρῶτον = at first",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760b25",
+"i": 1644,
+"w": "at first produce a",
+"rule": "R1",
+"why": "τὸ μὲν πρῶτον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1644,
+"by": "R1",
+"rules_dot": 1644,
+"links": 1644,
+"now": 1644
+},
+{
+"n": "760b30",
+"a": {
+"n": "760b30",
+"i": 1716,
+"w": "the facts, however, have",
+"rule": "R6",
+"why": "line opens the sentence; τὰ συμβαίνοντα is this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760b30",
+"i": 1716,
+"w": "the facts, however, have",
+"rule": "R6",
+"why": "clause of οὐ μὴν εἴληπται opens",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1718,
+"by": "R1",
+"rules_dot": 1718,
+"links": 1718,
+"now": 1716
+},
+{
+"n": "760b35",
+"a": {
+"n": "760b35",
+"i": 1776,
+"w": "whereas, whenever insects are",
+"rule": "R1",
+"why": "ὅσα δ' = whereas, whenever",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "760b35",
+"i": 1776,
+"w": "whereas, whenever insects are",
+"rule": "R1",
+"why": "ὅσα δ'",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1776,
+"by": "R1",
+"rules_dot": 1776,
+"links": 1776,
+"now": null
+},
+{
+"n": "761a1",
+"a": {
+"n": "761a1",
+"i": 1789,
+"w": "long time but produce",
+"rule": "R3",
+"why": "fraction 8/18 of 1776-1805",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761a1",
+"i": 1789,
+"w": "long time but produce",
+"rule": "R3",
+"why": "fraction 8/18 of the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1789,
+"by": "R3",
+"rules_dot": 1792,
+"links": 1787,
+"now": 1753
+},
+{
+"n": "761a5",
+"a": {
+"n": "761a5",
+"i": 1843,
+"w": "for they have nothing",
+"rule": "R1",
+"why": "γὰρ ἔχουσιν οὐθὲν = for they have nothing",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761a5",
+"i": 1843,
+"w": "for they have nothing",
+"rule": "R6",
+"why": "γὰρ ἔχουσιν οὐθὲν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1843,
+"by": "R1",
+"rules_dot": 1843,
+"links": 1843,
+"now": 1843
+},
+{
+"n": "761a10",
+"a": {
+"n": "761a10",
+"i": 1897,
+"w": "and from bees, they",
+"rule": "R1",
+"why": "ἢ πρὸς τὰς μελίττας = and from bees",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761a10",
+"i": 1897,
+"w": "and from bees, they",
+"rule": "R1",
+"why": "ἢ πρὸς τὰς μελίττας",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1897,
+"by": "R1",
+"rules_dot": 1897,
+"links": 1897,
+"now": 1897
+},
+{
+"n": "761a12",
+"a": {
+"n": "761a12",
+"i": 0,
+"w": "Having spoken of the",
+"rule": "R6",
+"why": "generation of insects; the clause opens with εἴρηται of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761a12",
+"i": 0,
+"w": "Having spoken of the",
+"rule": "R1",
+"why": "chapter opens",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R6",
+"rules_dot": 0,
+"links": 2,
+"now": 0
+},
+{
+"n": "761a15",
+"a": {
+"n": "761a15",
+"i": 27,
+"w": "those in the other",
+"rule": "R2",
+"why": "τοῖς ἄλλοις = those in the other classes",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761a15",
+"i": 27,
+"w": "those in the other",
+"rule": "R2",
+"why": "τοῖς ἄλλοις",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 27,
+"by": "R1",
+"rules_dot": 27,
+"links": 27,
+"now": 32
+},
+{
+"n": "761a20",
+"a": {
+"n": "761a20",
+"i": 99,
+"w": "their nature answers to",
+"rule": "R6",
+"why": "ἀντίστροφον ἔχειν = answers, led by τὴν φύσιν; 'Because' is the line before's διὰ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761a20",
+"i": 101,
+"w": "answers to that of",
+"rule": "R1",
+"why": "φυτοῖς ἀντίστροφον ἔχειν; 'Because' is διὰ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 101,
+"by": "R1",
+"rules_dot": 101,
+"links": 101,
+"now": 98
+},
+{
+"n": "761a25",
+"a": {
+"n": "761a25",
+"i": 156,
+"w": "one may say practically",
+"rule": "R4",
+"why": "καὶ τοῖς τοιούτοις comes last as 'and such places'; fraction 9/26 of 147-173",
+"free": false,
+"objection": {
+"i": 153,
+"w": "but few and one",
+"why": "μικρὸν = but few, where this line's English begins"
+}
+},
+"b": {
+"n": "761a25",
+"i": 156,
+"w": "one may say practically",
+"rule": "R4",
+"why": "'and such places' comes after the rest of the line; fraction 9/26",
+"free": false,
+"objection": {
+"i": 153,
+"w": "but few and one",
+"why": "μικρὸν καὶ πάμπαν: this line's English begins here"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 156,
+"by": "R4",
+"rules_dot": 157,
+"links": 165,
+"now": 152
+},
+{
+"n": "761a30",
+"a": {
+"n": "761a30",
+"i": 209,
+"w": "of testacea is to",
+"rule": "R1",
+"why": "ἔχειν τὰ ὀστρακόδερμα = of testacea is to be; 'the object' is βούλεται before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761a30",
+"i": 209,
+"w": "of testacea is to",
+"rule": "R1",
+"why": "οὕτως ἔχειν τὰ ὀστρακόδερμα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 210,
+"by": "R1",
+"rules_dot": 210,
+"links": 210,
+"now": 210
+},
+{
+"n": "761a35",
+"a": {
+"n": "761a35",
+"i": 268,
+"w": "not much less material",
+"rule": "R1",
+"why": "οὐ πολλῷ ἧττον = not much less",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761a35",
+"i": 268,
+"w": "not much less material",
+"rule": "R1",
+"why": "οὐ πολλῷ ἧττον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 268,
+"by": "R1",
+"rules_dot": 268,
+"links": 268,
+"now": 266
+},
+{
+"n": "761b1",
+"a": {
+"n": "761b1",
+"i": 283,
+"w": "for fresh water, though",
+"rule": "R3",
+"why": "line opens the sentence; τὸ μὲν γὰρ πότιμον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761b1",
+"i": 283,
+"w": "for fresh water, though",
+"rule": "R3",
+"why": "line opens the sentence, fraction 0",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 283,
+"by": "R3",
+"rules_dot": 279,
+"links": 283,
+"now": 295
+},
+{
+"n": "761b5",
+"a": {
+"n": "761b5",
+"i": 339,
+"w": "and cephalopoda and crustacea",
+"rule": "R1",
+"why": "καὶ τὰ μαλάκια = and cephalopoda",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761b5",
+"i": 339,
+"w": "and cephalopoda and crustacea",
+"rule": "R1",
+"why": "καὶ τὰ μαλάκια",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 339,
+"by": "R1",
+"rules_dot": 339,
+"links": 339,
+"now": 339
+},
+{
+"n": "761b10",
+"a": {
+"n": "761b10",
+"i": 378,
+"w": "fresh water and hot",
+"rule": "R1",
+"why": "ποτίμου = fresh water; 'than' is τοῦ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761b10",
+"i": 378,
+"w": "fresh water and hot",
+"rule": "R2",
+"why": "ποτίμου; 'than' is τοῦ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 378,
+"by": "R1",
+"rules_dot": 378,
+"links": 378,
+"now": 380
+},
+{
+"n": "761b15",
+"a": {
+"n": "761b15",
+"i": 442,
+"w": "and distance make a",
+"rule": "R1",
+"why": "καὶ πορρώτερον = and distance",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761b15",
+"i": 443,
+"w": "distance make a great",
+"rule": "R1",
+"why": "πορρώτερον, merged with ἐγγύτερον in 'distance'",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 443,
+"by": "R1",
+"rules_dot": 443,
+"links": 443,
+"now": 444
+},
+{
+"n": "761b20",
+"a": {
+"n": "761b20",
+"i": 509,
+"w": "for that which is",
+"rule": "R6",
+"why": "clause opens with γὰρ and τὸ πεπυρωμένον, all this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761b20",
+"i": 509,
+"w": "for that which is",
+"rule": "R4",
+"why": "'either air' comes late; fraction 0, the sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 509,
+"by": "R4",
+"rules_dot": 509,
+"links": 517,
+"now": 509
+},
+{
+"n": "761b25",
+"a": {
+"n": "761b25",
+"i": 570,
+"w": "emit a sort of",
+"rule": "R1",
+"why": "προϊεμένων = emit; 'some' is ἐνίων before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761b25",
+"i": 570,
+"w": "emit a sort of",
+"rule": "R1",
+"why": "προϊεμένων; 'some' is ἐνίων of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 570,
+"by": "R1",
+"rules_dot": 570,
+"links": 570,
+"now": 569
+},
+{
+"n": "761b30",
+"a": {
+"n": "761b30",
+"i": 627,
+"w": "way are produced mussels",
+"rule": "R1",
+"why": "γίγνονται τὸν τρόπον = way are produced; 'the last' is τοῦτον before",
+"free": false,
+"objection": {
+"i": 624,
+"w": "In the last way",
+"why": "sentence start; only τοῦτον stands before it, and the number would split 'the last way'"
+}
+},
+"b": {
+"n": "761b30",
+"i": 624,
+"w": "In the last way",
+"rule": "R6",
+"why": "τὸν τρόπον, γίγνονται; clause start",
+"free": false,
+"objection": null
+},
+"gap": 3,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 624,
+"by": "R6",
+"rules_dot": 624,
+"links": 628,
+"now": 624
+},
+{
+"n": "761b35",
+"a": {
+"n": "761b35",
+"i": 696,
+"w": "Hence when once one",
+"rule": "R7",
+"why": "after 'to plants', 'in the manner stated above' is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "761b35",
+"i": 696,
+"w": "Hence when once one",
+"rule": "R7",
+"why": "after 'to plants', 'in the manner stated above' is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 696,
+"by": "R7",
+"rules_dot": 696,
+"links": 689,
+"now": 696
+},
+{
+"n": "762a1",
+"a": {
+"n": "762a1",
+"i": 709,
+"w": "number of them. For",
+"rule": "R3",
+"why": "fraction 8/10 of 696-711",
+"free": false,
+"objection": {
+"i": 712,
+"w": "For all these creatures",
+"why": "'a number of them' is the line before; from here on it is this line's πάντα γὰρ ταῦτα"
+}
+},
+"b": {
+"n": "762a1",
+"i": 709,
+"w": "number of them. For",
+"rule": "R3",
+"why": "fraction 8/10 of the sentence",
+"free": false,
+"objection": {
+"i": 712,
+"w": "For all these creatures",
+"why": "'a number of them' is πλῆθος τῶν τοιούτων of the line before; πάντα γὰρ ταῦτα starts here"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 712,
+"rules": 709,
+"by": "R3",
+"rules_dot": 709,
+"links": 699,
+"now": 738
+},
+{
+"n": "762a5",
+"a": {
+"n": "762a5",
+"i": 768,
+"w": "Again, since the nutriment",
+"rule": "R7",
+"why": "after 'each' (ἕκαστον) come seven words of παραφυομένων, to the sentence end",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762a5",
+"i": 768,
+"w": "Again, since the nutriment",
+"rule": "R7",
+"why": "after 'each', 'of the creatures growing alongside of it' is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 768,
+"by": "R7",
+"rules_dot": 768,
+"links": 760,
+"now": 768
+},
+{
+"n": "762a10",
+"a": {
+"n": "762a10",
+"i": 830,
+"w": "formed in this way",
+"rule": "R1",
+"why": "τὰ συνιστάμενα = formed; 'all things' is πάντα before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762a10",
+"i": 829,
+"w": "things formed in this",
+"rule": "R1",
+"why": "τὰ συνιστάμενα; 'all' is πάντα of the line before",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 827,
+"by": "R6",
+"rules_dot": 827,
+"links": 829,
+"now": 827
+},
+{
+"n": "762a15",
+"a": {
+"n": "762a15",
+"i": 886,
+"w": "thing putrefied is only",
+"rule": "R1",
+"why": "σαπρὸν = thing putrefied; 'the' is τὸ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762a15",
+"i": 886,
+"w": "thing putrefied is only",
+"rule": "R1",
+"why": "σαπρὸν; 'the' is τὸ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 886,
+"by": "R1",
+"rules_dot": 886,
+"links": 886,
+"now": 888
+},
+{
+"n": "762a20",
+"a": {
+"n": "762a20",
+"i": 961,
+"w": "and air in water",
+"rule": "R1",
+"why": "ἐν δ' ὕδατι πνεῦμα = and air in water",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762a20",
+"i": 961,
+"w": "and air in water",
+"rule": "R6",
+"why": "ἐν δ' ὕδατι πνεῦμα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 961,
+"by": "R1",
+"rules_dot": 961,
+"links": 961,
+"now": 961
+},
+{
+"n": "762a25",
+"a": {
+"n": "762a25",
+"i": 1017,
+"w": "what is forming is",
+"rule": "R1",
+"why": "τὸ συνιστάμενον = what is forming; earlier words after it are not the most",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762a25",
+"i": 1024,
+"w": "or less honourable in",
+"rule": "R1",
+"why": "καὶ ἀτιμότερον",
+"free": false,
+"objection": null
+},
+"gap": 7,
+"third": [
+"differ"
+],
+"stand": null,
+"rules": 1029,
+"by": "R7",
+"rules_dot": 1029,
+"links": 1024,
+"now": 1016
+},
+{
+"n": "762a30",
+"a": {
+"n": "762a30",
+"i": 1086,
+"w": "and solidifying in the",
+"rule": "R1",
+"why": "καὶ πηγνυμένου = and solidifying",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762a30",
+"i": 1086,
+"w": "and solidifying in the",
+"rule": "R1",
+"why": "καὶ πηγνυμένου",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1086,
+"by": "R1",
+"rules_dot": 1086,
+"links": 1086,
+"now": 1086
+},
+{
+"n": "762a35",
+"a": {
+"n": "762a35",
+"i": 1151,
+"w": "It may be asked",
+"rule": "R5",
+"why": "ἱκανῶς alone closes the sentence, pulled back; next clause Ζητήσειε",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762a35",
+"i": 1151,
+"w": "It may be asked",
+"rule": "R5",
+"why": "ἱκανῶς alone closes the sentence, 'whether ... or not' still follows",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1151,
+"by": "R5",
+"rules_dot": 1151,
+"links": 1138,
+"now": 1151
+},
+{
+"n": "762b1",
+"a": {
+"n": "762b1",
+"i": 1164,
+"w": "investigation, what it is",
+"rule": "R3",
+"why": "fraction 8/18 of 1151-1179",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762b1",
+"i": 1164,
+"w": "investigation, what it is",
+"rule": "R3",
+"why": "fraction 8/18 of the sentence",
+"free": false,
+"objection": {
+"i": 1168,
+"w": "in such animals the",
+"why": "'investigation, what it is' is the line before (ζητεῖν τί); this line's English begins here"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 1164,
+"by": "R3",
+"rules_dot": 1164,
+"links": 1171,
+"now": 1180
+},
+{
+"n": "762b5",
+"a": {
+"n": "762b5",
+"i": 1220,
+"w": "to correspond to this",
+"rule": "R1",
+"why": "τὸ τοιοῦτον = to correspond to this",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762b5",
+"i": 1220,
+"w": "to correspond to this",
+"rule": "R1",
+"why": "τὸ τοιοῦτον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1220,
+"by": "R1",
+"rules_dot": 1220,
+"links": 1220,
+"now": 1224
+},
+{
+"n": "762b10",
+"a": {
+"n": "762b10",
+"i": 1286,
+"w": "some animals) there is",
+"rule": "R1",
+"why": "τισι τῶν ζῴων = some animals; 'in' is ἔν of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762b10",
+"i": 1286,
+"w": "some animals) there is",
+"rule": "R1",
+"why": "τισι; 'in' is ἔν of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1286,
+"by": "R1",
+"rules_dot": 1286,
+"links": 1286,
+"now": 1288
+},
+{
+"n": "762b15",
+"a": {
+"n": "762b15",
+"i": 1357,
+"w": "put together and combine",
+"rule": "R7",
+"why": "after 'heat', 'of the warm season in the environment' is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762b15",
+"i": 1357,
+"w": "put together and combine",
+"rule": "R7",
+"why": "after 'heat', 'of the warm season in the environment' is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1357,
+"by": "R7",
+"rules_dot": 1357,
+"links": 1349,
+"now": 1357
+},
+{
+"n": "762b20",
+"a": {
+"n": "762b20",
+"i": 1419,
+"w": "while some of it",
+"rule": "R1",
+"why": "τὸ μὲν = while some of it",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762b20",
+"i": 1419,
+"w": "while some of it",
+"rule": "R1",
+"why": "τὸ μὲν; 'and' is καὶ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1420,
+"by": "R1",
+"rules_dot": 1420,
+"links": 1420,
+"now": 1418
+},
+{
+"n": "762b25",
+"a": {
+"n": "762b25",
+"i": 1488,
+"w": "by nature, are nevertheless",
+"rule": "R2",
+"why": "τὴν φύσιν = by nature",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762b25",
+"i": 1488,
+"w": "by nature, are nevertheless",
+"rule": "R2",
+"why": "τὴν φύσιν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1488,
+"by": "R1",
+"rules_dot": 1488,
+"links": 1488,
+"now": 1490
+},
+{
+"n": "762b30",
+"a": {
+"n": "762b30",
+"i": 1549,
+"w": "as some say, they",
+"rule": "R1",
+"why": "ὥσπερ φασί τινες = as some say",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762b30",
+"i": 1549,
+"w": "as some say, they",
+"rule": "R1",
+"why": "ὥσπερ φασί τινες",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1549,
+"by": "R1",
+"rules_dot": 1549,
+"links": 1549,
+"now": 1549
+},
+{
+"n": "762b35",
+"a": {
+"n": "762b35",
+"i": 1623,
+"w": "is impossible (I mean",
+"rule": "R2",
+"why": "ἀδύνατον = is impossible",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "762b35",
+"i": 1623,
+"w": "is impossible",
+"rule": "R1",
+"why": "ἀδύνατον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1624,
+"by": "R1",
+"rules_dot": 1624,
+"links": 1624,
+"now": 1580
+},
+{
+"n": "763a1",
+"a": {
+"n": "763a1",
+"i": 1639,
+"w": "in animals from the",
+"rule": "R3",
+"why": "fraction 12/22 of 1619-1655",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763a1",
+"i": 1639,
+"w": "in animals from the",
+"rule": "R3",
+"why": "fraction 12/22; also ζῴοις",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1639,
+"by": "R3",
+"rules_dot": 1640,
+"links": 1640,
+"now": 1619
+},
+{
+"n": "763a5",
+"a": {
+"n": "763a5",
+"i": 1699,
+"w": "But it is less",
+"rule": "R6",
+"why": "δ' ἔχει λόγον = But it is ... reasonable; only 'less' is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763a5",
+"i": 1699,
+"w": "But it is less",
+"rule": "R6",
+"why": "δ' ἔχει λόγον; clause start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1709,
+"by": "R7",
+"rules_dot": 1709,
+"links": 1699,
+"now": 1699
+},
+{
+"n": "763a10",
+"a": {
+"n": "763a10",
+"i": 1772,
+"w": "grow like a scolex",
+"rule": "R2",
+"why": "αὔξησιν ὁμοίως τοῖς σκώληξιν = grow like a scolex",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763a10",
+"i": 1772,
+"w": "grow like a scolex",
+"rule": "R1",
+"why": "αὔξησιν ὁμοίως τοῖς σκώληξιν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1772,
+"by": "R1",
+"rules_dot": 1772,
+"links": 1772,
+"now": 1771
+},
+{
+"n": "763a15",
+"a": {
+"n": "763a15",
+"i": 1839,
+"w": "the lower part is",
+"rule": "R7",
+"why": "after 'upper part', 'has grown ... in the lower part' is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763a15",
+"i": 1839,
+"w": "the lower part is",
+"rule": "R7",
+"why": "after 'upper part', 'has grown ... in the lower part' is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1839,
+"by": "R7",
+"rules_dot": 1839,
+"links": 1822,
+"now": 1839
+},
+{
+"n": "763a20",
+"a": {
+"n": "763a20",
+"i": 1895,
+"w": "in them and the",
+"rule": "R1",
+"why": "ἔχουσι = in them",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763a20",
+"i": 1895,
+"w": "in them and the",
+"rule": "R2",
+"why": "ἔχουσι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1893,
+"by": "R1",
+"rules_dot": 1893,
+"links": 1893,
+"now": 1897
+},
+{
+"n": "763a25",
+"a": {
+"n": "763a25",
+"i": 1954,
+"w": "these and the other",
+"rule": "R4",
+"why": "εἴρηται σχεδόν stands first in the English; fraction 10/16 of 1942-1960",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763a25",
+"i": 1954,
+"w": "these and the other",
+"rule": "R4",
+"why": "εἴρηται σχεδόν opens the English; fraction 10/16",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1953,
+"by": "R4",
+"rules_dot": 1953,
+"links": 1956,
+"now": 1942
+},
+{
+"n": "763a30",
+"a": {
+"n": "763a30",
+"i": 1999,
+"w": "the so-called limnostrea, a",
+"rule": "R1",
+"why": "τὰ καλούμενα λιμνόστρεα = the so-called limnostrea",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763a30",
+"i": 1999,
+"w": "the so-called limnostrea",
+"rule": "R1",
+"why": "τὰ καλούμενα λιμνόστρεα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1999,
+"by": "R1",
+"rules_dot": 1999,
+"links": 1999,
+"now": 1999
+},
+{
+"n": "763b1",
+"a": {
+"n": "763b1",
+"i": 2071,
+"w": "when certain Chians carried",
+"rule": "R3",
+"why": "line opens the sentence; ἐπεὶ γὰρ Χῖοί τινες",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763b1",
+"i": 2071,
+"w": "when certain Chians carried",
+"rule": "R3",
+"why": "line opens the sentence, fraction 0",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2071,
+"by": "R3",
+"rules_dot": 2070,
+"links": 2071,
+"now": 2056
+},
+{
+"n": "763b5",
+"a": {
+"n": "763b5",
+"i": 2110,
+"w": "eggs contribute nothing to",
+"rule": "R1",
+"why": "ᾠὰ οὐθὲν συμβάλλεται = eggs contribute nothing",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763b5",
+"i": 2110,
+"w": "eggs contribute nothing to",
+"rule": "R1",
+"why": "ᾠὰ οὐθὲν συμβάλλεται",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2108,
+"by": "R6",
+"rules_dot": 2108,
+"links": 2110,
+"now": 2108
+},
+{
+"n": "763b10",
+"a": {
+"n": "763b10",
+"i": 2172,
+"w": "smaller; in others as",
+"rule": "R2",
+"why": "ἐλάττω = smaller; 'and sometimes' is ὁτὲ δ' before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763b10",
+"i": 2172,
+"w": "smaller; in others as",
+"rule": "R2",
+"why": "ἐλάττω; 'and sometimes' is ὁτὲ δ' of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2172,
+"by": "R1",
+"rules_dot": 2172,
+"links": 2172,
+"now": 2173
+},
+{
+"n": "763b15",
+"a": {
+"n": "763b15",
+"i": 2229,
+"w": "The details concerning these",
+"rule": "R1",
+"why": "τὰ δὲ καθ' ἕκαστα = The details",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "763b15",
+"i": 2229,
+"w": "The details concerning these",
+"rule": "R1",
+"why": "τὰ δὲ καθ' ἕκαστα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2229,
+"by": "R1",
+"rules_dot": 2229,
+"links": 2229,
+"now": 2229
+}
+]

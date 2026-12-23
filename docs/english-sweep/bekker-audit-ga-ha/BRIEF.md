@@ -20,7 +20,7 @@ Every rule names the English word that gets the number.
 **R1. Line start.** The number goes where the Greek line starts in the English: the earliest English word that renders the line's first Greek words (its
 first three that have English; skip postpositives such as δέ, γάρ, μέν, οὖν, τε, δή, ἄρα, ἄν), stepping back over up to three short function words
 ("with", "the", "for") that open the phrase. The step back may take in an article or preposition that opens the phrase. It does not cross a word that
-clearly renders the line before.
+clearly renders the line before; an article or preposition whose Greek stands at the end of the line before is that line's.
 
 **R2. No spillover skip.** When a line opens by finishing the previous sentence or clause, the number stays on those opening words. It does not skip
 ahead to the new sentence. (R5 and R7 are the exceptions.)
@@ -35,7 +35,7 @@ Do so whenever you truly prefer it by more than two words; do not when the two a
 in R3. (Not when only one stray word comes late and the line really opens in its place.)
 
 **R5. A short sentence ending pulled back.** When a line opens with at most four words (postpositives not counted) that close the previous sentence, and
-at least 8 words of the previous line's English still stand between the R1 place and the English of the line's next sentence: with one or two such
+at least 8 words of the English of the line just before (not of lines before that) still stand between the R1 place and the English of the line's next sentence: with one or two such
 words, the number goes to the English of the next clause (the first Greek word after the sentence end); with three or four, to the sentence fraction.
 
 **R6. Clause start.** When the English clause that holds the place opens with words that render the same Greek line, and most of the words before the place

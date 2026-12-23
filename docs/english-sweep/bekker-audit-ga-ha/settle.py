@@ -46,14 +46,14 @@ for r in rows:
     if r['n'] not in [g[0] for g in C[r['chapter']]['greek']]: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
 key = lambda r: (int(re.match(r'\d+', r['n'])[0]), r['n'][3], int(re.sub(r'^\d+[ab]', '', r['n'])))
 if ns != [r['n'] for r in sorted(rows, key=key)]: bad.append('not in Bekker order')
-rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\x00'.join(prose.values()); at0, q = {}, 0
+rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\n'.join(prose.values()); at0, q = {}, 0
 far_twins = []
 for k, t in prose.items(): at0[k] = q; q += len(t) + 1
 for r in rows:
     if r.get('dropped'): continue
     t = prose[r['chapter']]; o = pos[r['chapter']][r['i']]
     while o and t[o - 1] in '(\'"‘“[': o -= 1
-    w = t[o:].split()
+    w = allp[at0[r['chapter']] + o:][:1500].split()                # a phrase may run on into the next chapter, as the column's text does
     for m in range(8, 40):
         at = ' '.join(w[:m]); hits = [h.start() for h in rx(at).finditer(allp)]
         if len(hits) == 1 or m >= len(w): break

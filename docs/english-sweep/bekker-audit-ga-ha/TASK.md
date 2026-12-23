@@ -8,4 +8,5 @@ Animals, Thompson), a set (such as 2-1) and your letter (a or b). DIR is the fol
 3. Write your answers to DIR/<work>/answers/<set>-<letter>.json.
 4. Run `python3 -I DIR/packets.py DIR/<work> --check DIR/<work>/answers/<set>-<letter>.json` and correct until it prints OK.
 
-Do not start other agents. Report back in one line only: the OK line, and anything in the brief or packet that was unclear or broken.
+Do not start other agents. Report back in a few short lines only: the OK line; every place where the English
+looks garbled, or words seem to have dropped out against the Greek (the line, the English words, the Greek), or a passage is not translated; and anything in the packet that was broken.
