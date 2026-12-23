@@ -165,6 +165,16 @@ not deployed. Files: `docs/english-sweep/da-smith/`.
   fell on a paragraph, the printed numbers often do not. With Level columns on
   (the default) the two sides are as level as before, or closer.
 
+**The Bekker numbers are under audit, and the release waits for it.** All 489 were read
+again by John's R1-R7. The proposal moves 139 by more than two words. It is in
+`docs/english-sweep/da-smith/bekker-audit/anchors-proposed.yaml` and nothing reads it
+yet; `REPORT.md` beside it has the counts, the test of the print and the rule
+questions. Ten numbers and one rule question wait for John on
+https://claude.ai/artifact/4VWTnJCA8wWrGFaubb6d9p. If he takes the numbers, copy the
+file over `sources/da-smith/anchors.yaml` with his answers put in, move the numbers
+in `alignment-results/smith` as `bekker.py` does, and change the places that
+`check.py` and `test_da_smith_print.py` expect.
+
 **When this meets main**
 
 - `test_english_corrections.py` counts the entries: 3,158 here, **3,160** with

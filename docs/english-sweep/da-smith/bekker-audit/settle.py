@@ -20,6 +20,8 @@ prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'dir': 'da-s
 pos = {}
 for k, t in prose.items():
     m = list(WRE.finditer(t)); assert [low(x.group()) for x in m] == [low(w) for w in C[k]['words']], k; pos[k] = [x.start() for x in m]
+# after the end check: the fresh reader and the deciding reader's `better` agree on the chapter's opening word
+LATER = {'412a3': (0, 'R1', 'the chapter opens with this line: Let the foregoing = τὰ μὲν δὴ ... παραδεδομένα')}
 rows = []
 for t in T:
     n = t['bekker']; x = F[n]; y = third.get(n); P = t['printed_line']; rd = [x['a']['i'], x['b']['i']]
@@ -30,6 +32,7 @@ for t in T:
         y = dict(y, better=y.get('better') or a.get('better') or b.get('better'))
     elif y: i, rule, how = y['i'], y['rule'], 'third' if y['settled'] else 'unsettled'
     else: i, rule, how = (x['b']['i'], x['b']['rule'], 'two') if x['b']['i'] == t['rules'] else (x['a']['i'], x['a']['rule'], 'two')
+    if n in LATER: i, rule, why = LATER[n]; how, y = 'end check', dict(why=why)
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=(y or x['a'])['why'], better=(y or {}).get('better'), print_reason=(y or {}).get('print'), other_count=(y or {}).get('other_count'),
         readers=rd, script=t['rules'], script_rule=t['by'], branch=t['now'], live=t['live'], printed_line=P,
         off_print=None if not P else 0 if P[0] <= i <= P[1] else i - P[0] if i < P[0] else i - P[1], reordered=bool(ORD.get(n, {}).get('reordered')), greek=t['greek'], words=' '.join(C[t['chapter']]['words'][i:i + 6]), sent=F[n]['third'] or []))
