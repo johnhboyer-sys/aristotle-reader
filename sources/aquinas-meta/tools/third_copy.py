@@ -13,19 +13,19 @@ def pages():
         t = open(f'{P}/{v}', encoding='utf-8').read()
         t = re.sub(r'\n\s*\d+\s*\n+\f', '\n', t).replace('\f', '\n')
         yield v, t.split('\n')
-ALONE = ('1161', '1188', '1405', '1485', '1618')   # first paragraphs of a lesson with neither tag nor heading before them
+
 def chunks():
     """(kind, book, lesson, section, page, text): kind 'c' commentary, 'a' Aristotle"""
     out = []
     for v, ls in pages():
         i = next(k for k, l in enumerate(ls) if re.match(r'^PROLOGUE\s*$|^BOOK VI\s*$', l) and k > 60); cur = None; mode = None; last = 0 if v == 'vI.txt' else 1143
         for l in ls[i:]:
-            if re.match(r'^\s*(FOOTNOTES|Footnotes)\s*$', l) or re.match(r'^(Ari )?Bk \d+ Lsn \d+ Sct \d+\w? Fn ', l): break
+            if re.match(r'^\s*(FOOTNOTES|Footnotes)\s*$', l) or re.match(r'^(?:Vol 2 )?(Ari )?Bk \d+ Lsn \d+ Sct \d+\w? Fn ', l): break
             if re.match(r'^LESSON \d+\b', l): mode = 'h'; cur = None; continue
             if re.match(r"^ARISTOTLE.S TEXT", l): mode = 'a'; cur = None; continue
             m = re.match(r'^' + NUM + r'\.\s+(.*)$', l)     # the first paragraph of a lesson has no tag, and no heading stands before it
-            if m and m[1] == str(last + 1) and (mode != 'c' or m[1] in ALONE): mode = 'c'; last += 1; cur = ['c', None, None, m[1], None, [m[2]]]; out.append(cur); continue
-            m = re.match(r'^(Ari )?Bk (\d+) Lsn (\d+) Sct (\d+\w?) p (\d+) \|\s*(.*)$', l)
+            if m and m[1] == str(last + 1) and mode != 'c': mode = 'c'; last += 1; cur = ['c', None, None, m[1], None, [m[2]]]; out.append(cur); continue
+            m = re.match(r'^(?:Vol 2 )?(Ari )?Bk (\d+) Lsn (\d+) Sct (\d+\w?) p (\d+) \|\s*(.*)$', l)
             if m:
                 k = 'a' if m[1] else 'c'; body = m[6]; q = re.match(NUM + r'\.\s*(.*)', body)
                 if q and q[1] == m[4]: body = q[2]

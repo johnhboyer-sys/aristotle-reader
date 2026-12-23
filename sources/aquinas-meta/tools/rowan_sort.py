@@ -13,7 +13,7 @@ def kind(x):
     a, c, n = x['isidore'], x['third'], x['n']
     if key(x) in judged: return judged[key(x)]
     if x.get('kind') == 'spacing': return ['spacing', '']
-    if NOISE.search(c) or n in ('1', '369', '1161', '1188', '1405', '1485', '1618') or n == '368' and c.startswith('369'): return ['not a difference', 'headings, tags, or a paragraph the third copy numbers otherwise']
+    if NOISE.search(c) or n in ('1', '369') or n == '368' and c.startswith('369'): return ['not a difference', 'headings, tags, or a paragraph the third copy numbers otherwise']
     if not c and re.fullmatch(r'\(?(i{1,3}|iv|v|[a-e]{1,2}|\d)\)?|Objection|objection|e\.?g|Question|Conclusion|N\.B|modes|more or less', a.strip()): return ['Kenny’s addition', '']
     if not a and ' '.join(w(c)) in heads and len(w(c)) > 1: return ['Aristotle’s words dropped', '']
     if not a and re.fullmatch(r'C [\dD]+|\d+:C', c): return ['reference', '']

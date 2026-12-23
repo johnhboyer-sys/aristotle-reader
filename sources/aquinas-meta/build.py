@@ -1,12 +1,12 @@
 """Aquinas, Sententia libri Metaphysicae, by Cathala's (Marietti's) paragraph number: Latin beside Rowan's English.
 
-    python3 -I build.py            writes aquinas-metaphysics.json and NUMBERING.md; stops on anything it does not expect
+    python3 -I build.py            writes aquinas-metaphysics.json and build.log; stops on anything it does not expect
 
 Latin:   ../aquinas-latin/Meta.json (Corpus Thomisticum, with its corrections applied; n restarts in every lectio)
 English: ../aquinas-meta-rowan/en/ (Isidore's English page), exactly as saved, no correction applied. Where that page has
          lost a paragraph, or part of one, or prints another in its place, the words come from Isidore's other page,
          ../aquinas-meta-rowan/la-en/ (Latin beside English), and the row says so in `en_from`.
-Rows: {n, book, lectio, ct_id, ct_n, la, en[, en_from][, no_en]}. n is a string: "1" … "2663", with "1118a", "1442a" … "1442f", "2137a",
+Rows: {n, book, lectio, ct_id, ct_n, la, en[, en_from, en_why]}. n is a string: "1" … "2663", with "1118a", "1442a" … "1442f", "2137a",
 and "pr" for the prooemium. Blank lines in `en` are Isidore's paragraph breaks. Kenny's own short headings are left out of `en`
 (they are not Rowan's) and kept in `kenny-headings.json`."""
 import collections, html, json, os, re, sys
