@@ -19,6 +19,7 @@ Opens on the picks: the chapter link, one at a time, headings by face, all five 
 - Way in from the reader (John, 2026-12-23): A, the "Commentary" link that opens a list of commentators, on phone and laptop. "For 1, the new a looks good." On the laptop: "Yeah but it might need to change once we add more commentators." So the list must be able to grow, and he expects to look at it again; the row of names along the top of the commentary page has the same limit. Open: what the link does where a chapter has only Aquinas.
 - Contents list (John, 2026-12-23, on the book view's question 3): "For 3, a". The open lecture shows all its parts. The pictures for question 4 already do.
 - The rail (John, 2026-12-23, on question 4): "we want to emphasize the divisions relative to Aristotle's book and chapter divisions (this is the Aristotle reader, not aquinas reader). So add that to c and then we have two options (tabs at top: by lectures; by divisio) or something like that", then "Tabs at top of rail". So C, the whole group, stands, set out by chapter, with two tabs at the top of the rail. Drawn on page 4b, which asks which tab opens first.
+- Color (John, 2026-12-23, on the book view's question 6): "For 6: both black". Aquinas's headings and the Greek lemmata are both black. Red stays for line numbers and the reader's place in the contents. `app.html` and the pictures on page 5 were drawn before this and still show the lemma in red.
 - The other choices are being put to him one at a time.
 
 ## What is real and what is missing
