@@ -96,7 +96,8 @@ X = '1.2.2.2'
 p(X, 'How the elements are generable', 'inquirit quomodo sunt generabilia', '3.ch6.2', '3.ch6.6', 'quoniam autem generabilia', '305a14', T)
 p(X+'.1', 'Proof that the elements are generated from each other', 'primo ostendit quod sunt generabilia ex invicem', '3.ch6.6', None, None, '305a14', T)
 p(X+'.1.1', 'Division: generation from no body, from another body, or from each other', 'Circa primum primo ponit quamdam divisionem', '3.ch6.6', None, None, '305a14')
-p(X+'.1.2', 'Each member of the division: all excluded but generation from each other', 'Deinde cum dicit ex non corpore prosequitur membra', '3.ch6.7', None, 'ex non corpore', '305a16')
+p(X+'.1.2', 'Each member of the division: all excluded but generation from each other', 'Deinde cum dicit ex non corpore prosequitur membra', '3.ch6.7', None, 'ex non corpore', '305a16',
+  unsure='only a "primo" names the division before it (3.ch6.6); this second member comes without a "secundo"')
 p(X+'.1.2.1', 'The elements as not generated from what is not a body', 'primo excludit alterum membrum primae divisionis', '3.ch6.7', None, None, '305a16')
 p(X+'.1.2.2', 'The elements as not generated from another body', 'secundo cum dicit sed adhuc neque ex corpore; alterum secundae', '3.ch6.7', '3.ch6.8', 'sed adhuc neque ex corpore', '305a22')
 p(X+'.1.2.3', 'Conclusion that the elements are generated from each other', 'tertio cum dicit quoniam autem concludit alterum membrum secundae sicut verum', '3.ch6.7', '3.ch6.9', 'quoniam autem', '305a31')
@@ -112,6 +113,8 @@ a(X+'.2.1', 4, 'Quartam, ibi, necesse autem', '3.ch7.2', '3.ch7.5', 'necesse aut
 Y = X+'.2.2'
 p(Y, 'Refutation of generation by transmutation, whether of figures or into surfaces', 'Secundo cum dicit relinquitur quod non per transfigurationem, improbat alteram opinionem', '3.ch7.2', '3.ch7.6', 'relinquitur', '305b28', T)
 p(Y+'.1', 'The two forms of the opinion: change of figure and resolution into surfaces', 'Et primo praemittit diversitatem ipsius opinionis', '3.ch7.6', None, None, '305b28')
+a(Y+'.1', 1, 'uno modo per transfigurationem', '3.ch7.6', None, None, '305b29', 'mode')
+a(Y+'.1', 2, 'Alio modo per resolutionem corporis corrumpendi ad superficies primas', '3.ch7.6', None, None, '305b30', 'mode')
 p(Y+'.2', 'Refutation of both forms of the opinion', 'Secundo cum dicit si quidem transfiguratione, prosequitur improbando', '3.ch7.6', '3.ch7.7', 'si quidem transfiguratione', '305b31')
 p(Y+'.2.1', 'Refutation of generation by change of figure', 'improbat opiniones istas. Et primo primam', '3.ch7.7', None, None, '305b31')
 Z = Y+'.2.2'
@@ -159,6 +162,8 @@ p('2.1.2', "Order of considering: others' opinions first, then the truth", 'secu
 p('2.2', 'Meaning of heavy and light, and inquiry into them', 'Secundo cum dicit dicitur autem hoc, prosequitur', '4.ch2.1', '4.ch2.4', 'dicitur autem hoc', '308a7', T)
 p('2.2.1', 'What is meant by heavy and light', 'primo praemittit quid dicimus grave et leve', '4.ch2.4', None, None, '308a7', T)
 p('2.2.1.1', 'Distinction of heavy and light _simpliciter_ and in relation to another', 'primo distinguit grave et leve', '4.ch2.4', None, None, '308a7')
+a('2.2.1.1', 1, 'uno enim modo dicitur grave simpliciter, nihil habens levitatis', '4.ch2.4', None, None, '308a7', 'mode')
+a('2.2.1.1', 2, 'alio autem modo in respectu ad alterum', '4.ch2.4', None, None, '308a8', 'mode')
 p('2.2.1.2', 'Suppositions about up and down', 'secundo cum dicit magis autem, praemittit quasdam suppositiones', '4.ch2.4', '4.ch2.5', 'magis autem', '308a13')
 p('2.2.1.2.1', 'What is called up and what down', 'proponit quid appellat ista primo', '4.ch2.5', None, None, '308a13')
 a('2.2.1.2.1', 1, 'primo quidem, quia eorum quae moventur, quaedam moventur semper a medio', '4.ch2.5', None, None, '308a14', 'supposition')
@@ -195,7 +200,8 @@ p(Z+'.2.1.3', 'Absurdities if solid and void are the cause by their proportion',
 p(Z+'.2.2', 'Absurdities proper to Democritus, from the void as cause of motion upward', 'Secundo cum dicit inconveniens autem et si propter vacuum, declarat quaedam propria consequi ipsis', '4.ch2.17', '4.ch2.20', 'inconveniens autem et si propter vacuum', '309b17',
   note='Peter draws one absurdity from the opinion (that the void does not itself move up), and from it the five listed here.')
 AB = 'absurdity'
-a(Z+'.2.2', 1, 'Et hoc est primum inconveniens, quod sequitur ex primo', '4.ch2.20', None, None, '309b18', AB)
+a(Z+'.2.2', 1, 'Et hoc est primum inconveniens, quod sequitur ex primo', '4.ch2.20', None, None, '309b18', AB,
+  unsure='numbered only at its close; it opens at "quare oportet, ut videtur"')
 a(Z+'.2.2', 2, 'Secundum autem est; si vacuum et plenum actu existentia sint causa passionum hujusmodi', '4.ch2.20', None, None, '309b23', AB)
 a(Z+'.2.2', 3, 'Tertium autem inconveniens tangit dicens', '4.ch2.20', None, None, '309b24', AB)
 a(Z+'.2.2', 4, 'Quartum tangit dicens', '4.ch2.20', None, None, '309b25', AB)
@@ -219,7 +225,7 @@ Y = X+'.2.1'
 p(Y, 'Why some bodies move up and others down', 'primo inquirit propter quam causam quaedam corporum moveantur sursum, et quaedam deorsum', '4.ch3.2', None, None, '310a20', T)
 p(Y+'.1', 'Cause of motion up and down', 'Circa primum primo facit quod dictum est', '4.ch3.2', None, None, '310a20')
 p(Y+'.1.1', 'The final cause: motion to its own place as motion to its perfection', 'primo manifestat causam, propter quam moventur praedictis motibus', '4.ch3.2', None, None, '310a20')
-a(Y+'.1.1', 1, 'Circa primum primo ponit rationem', '4.ch3.2', None, None, '310a20')
+a(Y+'.1.1', 1, 'In prima parte dicit, quod de motu hujusmodi corporum in sua loca naturalia consimiliter existimandum est', '4.ch3.2', None, None, '310a20')
 p(Y+'.1.1.a1.1', 'Argument from the likeness of local motion to the other motions', 'Circa primum primo ponit rationem', '4.ch3.2', None, None, '310a20')
 p(Y+'.1.1.a1.1.1', 'Local motion as from determinate potency to determinate act, by a determinate mover', 'primo ostendit, quod illud quod movetur secundum locum, non movetur a contingenti in contingens', '4.ch3.2', None, None, '310a20')
 p(Y+'.1.1.a1.1.2', 'Heavy and light as moved to their places as to their perfection', 'secundo cum dicit si igitur ad sursum, ex hoc arguit intentum', '4.ch3.2', '4.ch3.3', 'si igitur ad sursum', '310a31')
@@ -251,7 +257,7 @@ p(S, 'Differences of heavy and light by which simple bodies move up or down', 'E
 p(S+'.1', 'Existence of the heavy and the light, _simpliciter_ and in a certain respect', 'primo ostendit quod est aliquid simpliciter grave et leve, et aliqua gravia et levia secundum quid', '4.ch6.7', None, None, '311b13')
 U = S+'.1.1'
 p(U, 'Existence of the heavy and the light _simpliciter_', 'Circa primum primo ostendit quod est aliquid simpliciter grave et leve. Secundo', '4.ch6.7', None, None, '311b13')
-a(U, 1, 'Adhuc circa primum ponit rationem', '4.ch6.7', None, None, '311b13')
+a(U, 1, 'In prima parte dicit, quod ex his quae dicentur manifestum erit', '4.ch6.7', None, None, '311b13')
 p(U+'.a1.1', 'Argument from the body beneath all others and the body above all others', 'Adhuc circa primum ponit rationem', '4.ch6.7', None, None, '311b13')
 p(U+'.a1.1.1', 'The conclusion, from the definitions: something light and something heavy _simpliciter_', 'primo praemittit conclusionem suam resumendo definitiones gravis et levis', '4.ch6.7', None, None, '311b13')
 p(U+'.a1.1.2', 'Proof from earth as beneath all bodies and fire as above all', 'Secundo cum dicit videmus enim subjungit rationem', '4.ch6.7', '4.ch6.8', 'videmus enim', '311b19')
@@ -314,6 +320,7 @@ note('3.ch5.9', 'mismatch', 'quod adhuc, si ignis indivisibilis existens et pyra
 note('3.ch5.11', 'mismatch', 'Adhuc quoniam determinatum est prius quod plures sunt motus naturales et simplices', 'One common argument is announced ("per unam communem rationem"), but a second follows (304b19, "Adhuc"); it is not counted, and stays inside the part.')
 note('3.ch6.3', 'mismatch', 'Secundo cum dicit si autem stabit secundo', 'The text looks faulty: "secundo" for "secundum", that is, the second member of the division.')
 note('3.ch6.3', 'doubt', 'Et est intelligendum, quod non est impossibile duo infinita esse', "Peter's remark: how there can be two infinites, each finite at one end.")
+note('3.ch6.4', 'mismatch', 'his enim duobus modis videmus ignem et alia corpora corrumpi', 'Two ways in which fire is destroyed are counted (305a9) but not numbered; they support the argument and are not listed.')
 note('3.ch6.5', 'mismatch', 'igitur lex qua dissolvuntur, et non stat dissolutio ad aliquod divisibile vel indivisibile aeternum existens', 'The text looks faulty: "lex qua" for "ex quo".')
 note('3.ch6.7', 'exposition', 'Et est intelligendum quod litera illa quae dicit omne enim quod fit aut sine corpore erit', 'The text of 305a17-18 as obscure, with the words Alexander supplies.')
 note('3.ch7.2', 'exposition', 'Circa primum est intelligendum, quod Empedocles posuit quatuor corpora prima', 'The opinions of Empedocles, Democritus, and Anaxagoras on segregation, before the first argument.')
@@ -340,6 +347,7 @@ note('3.ch8.7', 'mismatch', 'Secundam cum dicit, similiter autem', 'The lemma an
 note('3.ch8.8', 'exposition', 'Proclus autem rationem hanc assignat differentiae', "Proclus on natural and mathematical bodies, and Peter's answer.")
 note('3.ch8.9', 'exposition', 'Dicit autem Proclus quod non est simile de igne et gladio', "Proclus on fire and the sword, and Peter's answer.")
 note('3.ch8.10', 'exposition', 'Proclus autem dicit contrarium hujusmodi, scilicet quod igni essentialius inest dividere et segregare', "Proclus on what is essential to fire, and Peter's answer.")
+note('3.ch8.12', 'mismatch', 'Item, si dicatur quod pyramides inaequales sunt; quaedam quidem magnae, quaedam vero parvae', "A second objection to Plato's saying (307b16), neither counted nor announced; it stays inside the part.")
 note('3.ch8.13', 'beyond', 'erit sermo de hujusmodi virtutibus, passionibus, et operibus', 'The powers, passions, and works of the elements are promised (307b22-24); no part of this work is named for them.')
 note('4.ch2.7', 'doubt', 'Ratio autem, quae movit Platonem, non concludit', "Peter's answer to Plato's reason that the world is alike on every side.")
 note('4.ch2.12', 'closing', 'sic quidem igitur quidam determinaverunt de gravi et levi', "Closes Plato's opinion (308b28-29); not announced.")

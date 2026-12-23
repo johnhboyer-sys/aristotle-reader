@@ -721,7 +721,8 @@
   "ibi": "ex non corpore",
   "lectio": "3.ch6",
   "broad": false,
-  "by": "Peter of Auvergne"
+  "by": "Peter of Auvergne",
+  "unsure": "only a \"primo\" names the division before it (3.ch6.6); this second member comes without a \"secundo\""
  },
  {
   "id": "P:1.2.2.2.1.2.1",
@@ -882,6 +883,32 @@
   "lectio": "3.ch7",
   "broad": false,
   "by": "Peter of Auvergne"
+ },
+ {
+  "id": "P:1.2.2.2.2.2.2.1.a1",
+  "parent": "P:1.2.2.2.2.2.2.1",
+  "en": "First mode",
+  "la": "uno modo per transfigurationem",
+  "said": "3.ch7.6",
+  "first": "3.ch7.6",
+  "ibi": null,
+  "lectio": "3.ch7",
+  "broad": false,
+  "by": "Peter of Auvergne",
+  "arg": true
+ },
+ {
+  "id": "P:1.2.2.2.2.2.2.1.a2",
+  "parent": "P:1.2.2.2.2.2.2.1",
+  "en": "Second mode",
+  "la": "Alio modo per resolutionem corporis corrumpendi ad superficies primas",
+  "said": "3.ch7.6",
+  "first": "3.ch7.6",
+  "ibi": null,
+  "lectio": "3.ch7",
+  "broad": false,
+  "by": "Peter of Auvergne",
+  "arg": true
  },
  {
   "id": "P:1.2.2.2.2.2.2.2",
@@ -1390,6 +1417,32 @@
   "by": "Peter of Auvergne"
  },
  {
+  "id": "P:2.2.1.1.a1",
+  "parent": "P:2.2.1.1",
+  "en": "First mode",
+  "la": "uno enim modo dicitur grave simpliciter, nihil habens levitatis",
+  "said": "4.ch2.4",
+  "first": "4.ch2.4",
+  "ibi": null,
+  "lectio": "4.ch2",
+  "broad": false,
+  "by": "Peter of Auvergne",
+  "arg": true
+ },
+ {
+  "id": "P:2.2.1.1.a2",
+  "parent": "P:2.2.1.1",
+  "en": "Second mode",
+  "la": "alio autem modo in respectu ad alterum",
+  "said": "4.ch2.4",
+  "first": "4.ch2.4",
+  "ibi": null,
+  "lectio": "4.ch2",
+  "broad": false,
+  "by": "Peter of Auvergne",
+  "arg": true
+ },
+ {
   "id": "P:2.2.1.2",
   "parent": "P:2.2.1",
   "en": "Suppositions about up and down",
@@ -1777,7 +1830,8 @@
   "lectio": "4.ch2",
   "broad": false,
   "by": "Peter of Auvergne",
-  "arg": true
+  "arg": true,
+  "unsure": "numbered only at its close; it opens at \"quare oportet, ut videtur\""
  },
  {
   "id": "P:2.2.2.1.2.2.2.2.2.2.a2",
@@ -2017,7 +2071,7 @@
   "id": "P:2.2.2.2.2.1.1.1.a1",
   "parent": "P:2.2.2.2.2.1.1.1",
   "en": "First argument",
-  "la": "Circa primum primo ponit rationem",
+  "la": "In prima parte dicit, quod de motu hujusmodi corporum in sua loca naturalia consimiliter existimandum est",
   "said": "4.ch3.2",
   "first": "4.ch3.2",
   "ibi": null,
@@ -2355,7 +2409,7 @@
   "id": "P:2.2.2.2.2.2.2.2.2.1.1.1.a1",
   "parent": "P:2.2.2.2.2.2.2.2.2.1.1.1",
   "en": "First argument",
-  "la": "Adhuc circa primum ponit rationem",
+  "la": "In prima parte dicit, quod ex his quae dicentur manifestum erit",
   "said": "4.ch6.7",
   "first": "4.ch6.7",
   "ibi": null,
