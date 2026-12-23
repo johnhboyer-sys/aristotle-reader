@@ -139,3 +139,94 @@ no translation is removed from the site; every error is fixed; Ostwald waits.
   read them as a record and a starting point, not as a ready pipeline step.
 - `docs/english-sweep/notes/`: each checker group's notes and rejected
   candidates (with reasons), including edition findings per translation.
+
+## 8. Smith's De anima, set as printed (2026-12-23)
+
+John answered 115 cards on a review page (each showed the scan beside the site's
+text) and all are applied. Not deployed. Files: `docs/english-sweep/da-smith/`.
+
+**John's rulings**
+
+- **419a15 stays "the object of the organ". Deliberate.** It is what Oxford
+  prints. Do not change it to "to the organ". (John: "that is a standard phrase
+  and the ink has it"; "keep 'of the organ' as printed".)
+- **411b14 stays "the separate role of each". Deliberate.** The print has "rôle";
+  John keeps the plain spelling.
+- Everything else as printed: 81 dashes that stood as hyphens, 24 other readings
+  (stops, commas, quotation marks, "(2)" at 432a6, Greek letters at 405b26-29 and
+  429a3-4), four new paragraphs (405b30, 411a7, 412b10, 427a5), Empedocles' verse
+  in lines (404b13-15, 410a4-6), 240 italics, 33 Bekker numbers.
+
+**How it is stored**
+
+- Words: `sources/da-smith/book-0N.html`, with 95 entries in
+  `english-corrections.json`; 7 older entries now give the printed dash or Greek.
+- Verse lines: `sources/da-smith/paragraphs.yaml`, as in De Mundo.
+- Italics: `sources/da-smith/italics.yaml`, beside the text and never in it, so
+  search, copying and the word data read the same words. New
+  `stage1_italics.py`; one line each in `stage1_archive.run` and `stage7_emit`;
+  the reader draws them (`shared/lib/italics.ts`, two lines in `Reader.svelte`).
+  Any archive primary can have such a file.
+- Bekker numbers: 28 were column starts the build only estimated. They are now
+  line-1 entries in `anchors.yaml`, and `manifests/DA.yaml` has `anchor_cuts:
+  true`. That put 416a35, 418b30, 419a35 and 428b30 right too. 419b25 had a wrong
+  phrase. **416b1 also moved, by one line**: 416a35 could not be right without it.
+  The other 36 column starts are entered where they already stood. All 36 were
+  compared with the print: 23 are on the printed line, and 13 are estimates kept
+  one line off it. `columns.json` marks each (`lines_from_print`).
+- **With Level columns off, Greek and English line up again in fewer places**: 45
+  rows on live, 38 with the print's numbers, 30 with ours (2026-12-23); the longest row is
+  6 columns, 5 on live, most of it in Book I (I.3 is now one long row). The reader
+  starts a row where an English column begins a paragraph; the old guesses often
+  fell on a paragraph, the printed numbers often do not. With Level columns on
+  (the default) the two sides are as level as before, or closer.
+
+**The Bekker numbers are our own, all 489 (2026-12-23).** Every one was read again by
+John's R1-R7, and the places from the print are gone. `REPORT.md` in
+`docs/english-sweep/da-smith/bekker-audit/` has the counts and the test of the print.
+John ruled on the ten in doubt (`johns-answers.json`): the readers' word on seven, the
+rules' on two, his own on 408a20. `apply_audit.py`, from the repo root, writes
+`anchors.yaml` and the gloss map from the audit and his answers. `bekker.py` is
+superseded; do not run it again. Open with him: whether a raised dot and a question mark
+end a Greek sentence. It would move six more numbers here by over two words (REPORT.md).
+
+**Tested on a copy of main, not released (2026-12-23), with John's ten answers in.**
+`build:public` passed (7,563 pages, 414,629 links, 0 broken). Only De anima's data and the
+search and phrase files made from it changed; its words did not. All 489 numbers stand on
+their words, and the five data gates pass. Pipeline 4,419, app 258, scripts 337 with the
+browser proofs, shared 2,206. The 3 tests in `s1-round3-real` need `/private/tmp`, and pass
+with that path changed. svelte-check: 0 errors. `level.py` changes nothing on a second run,
+and `english-corrections.json` has main's 3,160 entries. The three quoted phrases on
+`claude/nice-cerf-75dwsl` still need the new words: 49 of 56 lectures check as they are,
+56 of 56 with the phrases changed. The release needs John's word.
+
+**John, on the call, 2026-12-23: place the numbers ourselves, "for everything" (transcript).** An edition's
+numbers mark a printed line, and where that line begins is partly an accident of the
+page. In Smith, of 466 numbers with a printed line, the Greek line starts on that
+line in 209, on the line before in 215, and at its first word in only 51. This holds
+for the other translations too (he named Ostwald, whose numbers we take from the
+edition's lines). The Bekker placement track carries that work.
+
+**When this met main** (release branch built from main 6c251a5c19; the first two steps are done there)
+
+- `test_english_corrections.py` counts the entries: 3,158 here, **3,160** with
+  main's two. That line will conflict.
+- **Run `python3 docs/english-sweep/da-smith/level.py` once.** `pipeline/data/level/DA`
+  is on main only and counts Smith's words; a hyphen made a dash is two words, not
+  one. Without it the level columns lose I.3, II.8 and III.1. A test in
+  `test_da_smith_print.py` fails until it is run.
+- `claude/level-space` re-cuts columns by estimate in shared code. It leaves an
+  explicit line-1 entry alone, so these numbers survive it (tried, 2026-12-23).
+- The Aquinas placements on `claude/nice-cerf-75dwsl` quote Smith. Three phrases
+  need the new words: 2-03 at 413a25 ("decay, and growth"), 3-04 at 427b25 ("we
+  find varieties—knowledge"), 3-13 at 432a8 ("and (2) when the mind is actively
+  aware"). Its checker passes 56 lectures on the old text and 49 on the new until
+  they are changed; the seven failures are these three phrases.
+- The word-hover answers for the De anima
+  (`docs/mockups/2026-11-18-word-hover/production/`) were made on the old text.
+  They are not on the site; `level-shift.json` has the moves.
+
+**Check**: `docs/english-sweep/da-smith/check.py <old DA> <new DA>` compares two
+builds word by word, and fails on a stray word, a lost italic or a number out of
+place. `apply.py` and `bekker.py` are the scripts that made the change; they run
+on the text as it was before.
