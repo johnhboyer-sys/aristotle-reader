@@ -23,7 +23,7 @@ def run(c, n, p):
 for r in R:
     if r['n'] in DONE: continue
     if r['work'] not in WK.split(',') or BK and r['chapter'].split('.')[1] not in BK or r['how'] in ('chapter opening', 'later', 'chapter edge') or r['top'] or r['rule'] not in ('R1', 'R2', 'R6', 'R7'): continue
-    n = r['n']; c = C[r['chapter']]; W = c['words']; b = T[n].get('before_r7'); starts = {r['i']} | ({b[0]} if b and b[1] in ('R1', 'R6') else set()) | set(r['readers']); hit = False; opt = {r['i']} | set(r['readers']) | ({r['third']} if r['third'] is not None else set()) | ({r['script']} if r['script'] is not None else set()) | ({b[0]} if b else set())
+    n = r['n']; c = C[r['chapter']]; W = c['words']; b = T[n].get('before_r7'); starts = {r['i']} | ({b[0]} if b and b[1] in ('R1', 'R6') else set()) | set(r['own'].values()); hit = False; opt = {r['i']} | set(r['own'].values()) | ({r['script']} if r['script'] is not None else set()) | ({b[0]} if b else set())
     for p in starts:
         e, o, q, go = run(c, n, p)      # go: the place if the number moved
         if e and (abs(e - o) <= 2 and go - p > 2 or abs(q - r['i']) > 2): hit = True; opt |= {p, q, go}

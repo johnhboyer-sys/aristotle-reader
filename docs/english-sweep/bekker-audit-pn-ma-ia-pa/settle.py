@@ -91,7 +91,8 @@ for wk in dict.fromkeys(r['work'] for r in rows):
         for m in range(8, 60):
             at = ' '.join(w[:m]); hits = [(q, h.start()) for q, s in prose.items() for h in rx(at).finditer(s)]
             if len(hits) == 1 or m >= len(w): break
-        if hits != [(k, o)]: fault(f"{r['n']}: its phrase stands at {hits}, wanted {(k, o)}")
+        if len(hits) > 1 and m >= len(w) and [h for h in hits if h[0] == k] == [(k, o)]: print(f"  {r['n']}: too near the chapter's end for a phrase found once in the work: “{at}” (once in its chapter; the build looks only in the number's own column)")
+        elif hits != [(k, o)]: fault(f"{r['n']}: its phrase stands at {hits}, wanted {(k, o)}")
         r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
     (HERE / 'proposed' / f'{SRC[wk]}.yaml').write_text(f'# PROPOSED places for the English Bekker numbers of {wk}. Nothing reads this file.\n' + ''.join(out), encoding='utf-8')
 json.dump(rows, open(HERE / 'result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
