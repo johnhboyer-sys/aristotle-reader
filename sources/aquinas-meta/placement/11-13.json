@@ -1,0 +1,700 @@
+{
+ "book": 11,
+ "lecture": 13,
+ "ross": [
+  [
+   "1068b26",
+   "Things which are in one proximate",
+   "ὅσα ἐν ἑνὶ τόπῳ πρώτῳ",
+   "high",
+   ""
+  ],
+  [
+   "1068b27",
+   "and things which are in different",
+   "ὅσα ἐν ἄλλῳ",
+   "high",
+   ""
+  ],
+  [
+   "1068b28",
+   "that at which a changing",
+   "εἰς ὃ πέφυκε πρότερον ἀφικνεῖσθαι",
+   "high",
+   ""
+  ],
+  [
+   "1068b29",
+   "before it arrives at the extreme",
+   "ὃ ἔσχατον μεταβάλλει",
+   "medium",
+   "Ross puts “if it changes continuously according to its nature” (this line) earlier, in the row before"
+  ],
+  [
+   "1068b30",
+   "That which is most distant",
+   "τὸ κατ’ εὐθεῖαν ἀπέχον πλεῖστον",
+   "high",
+   ""
+  ],
+  [
+   "1068b31",
+   "That is successive which",
+   "ἑξῆς δὲ οὗ μετὰ τὴν ἀρχὴν",
+   "high",
+   ""
+  ],
+  [
+   "1068b32",
+   "and has nothing of the same class",
+   "μηθὲν μεταξύ ἐστι",
+   "high",
+   ""
+  ],
+  [
+   "1068b33",
+   "between it and that which it succeeds",
+   "οὗ ἐφεξῆς ἐστίν",
+   "medium",
+   "“between” is μεταξύ of the line before, but “between it and that” should not be cut"
+  ],
+  [
+   "1068b34",
+   "units in that of a unit",
+   "μονάδος",
+   "high",
+   ""
+  ],
+  [
+   "1068b35",
+   "For the successive succeeds",
+   "τὸ γὰρ ἑξῆς τινὸς ἐφεξῆς",
+   "high",
+   ""
+  ],
+  [
+   "1069a1",
+   "'one' does not succeed",
+   "ἓν ἑξῆς τῶν δύο",
+   "medium",
+   "the clause opens with οὐ γὰρ τὸ on the line before, but only “not” of the English stands there"
+  ],
+  [
+   "1069a2",
+   "That which, being successive",
+   "ὃ ἂν ἑξῆς ὂν ἅπτηται",
+   "high",
+   ""
+  ],
+  [
+   "1069a3",
+   "and these are either contraries",
+   "ταῦτα δὲ τὰ ἐναντία",
+   "high",
+   ""
+  ],
+  [
+   "1069a4",
+   "and there is no middle term",
+   "δ’ οὐδὲν ἀνὰ μέσον",
+   "high",
+   ""
+  ],
+  [
+   "1069a5",
+   "The continuous is a species",
+   "τὸ δὲ συνεχὲς",
+   "high",
+   ""
+  ],
+  [
+   "1069a6",
+   "when the limits of each",
+   "ὅταν ταὐτὸ γένηται καὶ ἓν τὸ ἑκατέρου πέρας",
+   "high",
+   ""
+  ],
+  [
+   "1069a7",
+   "so that plainly the continuous",
+   "ὥστε δῆλον ὅτι τὸ συνεχὲς",
+   "high",
+   ""
+  ],
+  [
+   "1069a8",
+   "out of which a unity",
+   "ἐξ ὧν ἕν τι",
+   "high",
+   ""
+  ],
+  [
+   "1069a9",
+   "And plainly the successive",
+   "ὅτι πρῶτον τὸ ἐφεξῆς, δῆλον",
+   "high",
+   ""
+  ],
+  [
+   "1069a10",
+   "but that which touches is successive",
+   "τοῦτο δ’ ἐφεξῆς",
+   "high",
+   ""
+  ],
+  [
+   "1069a11",
+   "it is not necessarily continuous",
+   "οὔπω συνεχές",
+   "medium",
+   "only two Greek words, but a whole clause; it could stay with the line before"
+  ],
+  [
+   "1069a12",
+   "therefore a point is not",
+   "ὥστ’ οὐκ ἔστι στιγμὴ",
+   "high",
+   ""
+  ],
+  [
+   "1069a13",
+   "for contact belongs to points",
+   "γὰρ ὑπάρχει τὸ ἅπτεσθαι",
+   "high",
+   ""
+  ],
+  [
+   "1069a14",
+   "and there is something between",
+   "τῶν μὲν μεταξύ τι",
+   "high",
+   ""
+  ]
+ ],
+ "starts": [
+  {
+   "line": "1068b26",
+   "gr": "Ἅμα κατὰ τόπον",
+   "ids": [
+    "M4:2.1.3.2.3.2",
+    "M4:2.1.3.2.3.2.1"
+   ],
+   "ross_line": "1068b26",
+   "ross_at": "Things which are in one",
+   "moerbeke": "Simul autem secundum locum",
+   "pointer": [
+    "2355",
+    "simul secundum locum"
+   ],
+   "conf": "high",
+   "why": "the ibi of n. 2355; the first member has no ibi, and there is no prefatory remark, so both begin here"
+  },
+  {
+   "line": "1069a7",
+   "gr": "ὥστε δῆλον ὅτι",
+   "ids": [
+    "M4:2.1.3.2.3.2.2",
+    "M4:2.1.3.2.3.2.2.a1"
+   ],
+   "ross_line": "1069a7",
+   "ross_at": "so that plainly",
+   "moerbeke": "Quare palam quod continuum",
+   "pointer": [
+    "2413",
+    "quare palam"
+   ],
+   "conf": "high",
+   "why": "his words; the first corollary is the first thing said, with no prefatory remark"
+  },
+  {
+   "line": "1069a8",
+   "gr": "καὶ",
+   "ids": [
+    "M4:2.1.3.2.3.2.2.a2"
+   ],
+   "ross_line": "1069a9",
+   "ross_at": "And plainly the successive",
+   "moerbeke": "Et quia primum quod consequenter",
+   "conf": "high",
+   "why": "no ibi; n. 2414 expounds the priority of the next (πρῶτον τὸ ἐφεξῆς); the clause opens with καὶ at the end of this line"
+  },
+  {
+   "line": "1069a12",
+   "gr": "ὥστ’ οὐκ ἔστι στιγμὴ",
+   "ids": [
+    "M4:2.1.3.2.3.2.2.a3"
+   ],
+   "ross_line": "1069a12",
+   "ross_at": "therefore a point is not",
+   "moerbeke": "quare non est punctum huic unitati",
+   "conf": "high",
+   "why": "no ibi; n. 2415: “punctus et unitas non sunt idem”"
+  }
+ ],
+ "paras": [
+  {
+   "n": "2404",
+   "from": "1068b26",
+   "to": "1068b26",
+   "conf": "high",
+   "why": "divides the lecture, then expounds “together in place”"
+  },
+  {
+   "n": "2405",
+   "from": "1068b26",
+   "to": "1068b27",
+   "conf": "high",
+   "why": "“apart”: καὶ χωρὶς ὅσα ἐν ἄλλῳ"
+  },
+  {
+   "n": "2406",
+   "from": "1068b27",
+   "to": "1068b27",
+   "conf": "high",
+   "why": "“touching”"
+  },
+  {
+   "n": "2407",
+   "from": "1068b27",
+   "to": "1068b29",
+   "conf": "high",
+   "why": "“between”"
+  },
+  {
+   "n": "2408",
+   "from": "1068b30",
+   "to": "1068b30",
+   "conf": "high",
+   "why": "“contrary in place”"
+  },
+  {
+   "n": "2409",
+   "from": "1068b31",
+   "to": "1069a1",
+   "conf": "high",
+   "why": "“successive”, to the new moon and the second day"
+  },
+  {
+   "n": "2410",
+   "from": "1069a1",
+   "to": "1069a2",
+   "conf": "high",
+   "why": "“contiguous”"
+  },
+  {
+   "n": "2411",
+   "from": "1069a2",
+   "to": "1069a5",
+   "conf": "high",
+   "why": "what is between is between contraries"
+  },
+  {
+   "n": "2412",
+   "from": "1069a5",
+   "to": "1069a7",
+   "conf": "high",
+   "why": "“continuous”"
+  },
+  {
+   "n": "2413",
+   "from": "1069a7",
+   "to": "1069a8",
+   "conf": "high",
+   "why": "first corollary"
+  },
+  {
+   "n": "2414",
+   "from": "1069a8",
+   "to": "1069a12",
+   "conf": "high",
+   "why": "second corollary"
+  },
+  {
+   "n": "2415",
+   "from": "1069a12",
+   "to": "1069a14",
+   "conf": "high",
+   "why": "third corollary"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "2404",
+   "la": "quare palam",
+   "en": "It is evident",
+   "greek": [
+    [
+     "1069a7",
+     "ὥστε δῆλον"
+    ]
+   ]
+  },
+  {
+   "n": "2404",
+   "la": "in uno loco primo",
+   "en": "in one primary place",
+   "greek": [
+    [
+     "1068b26",
+     "ἐν ἑνὶ τόπῳ πρώτῳ"
+    ]
+   ]
+  },
+  {
+   "n": "2405",
+   "la": "Seorsum",
+   "en": "separate",
+   "greek": [
+    [
+     "1068b26",
+     "χωρὶς"
+    ]
+   ]
+  },
+  {
+   "n": "2405",
+   "la": "quaecumque sunt in alio",
+   "en": "Things which are in different places",
+   "greek": [
+    [
+     "1068b27",
+     "ὅσα ἐν ἄλλῳ"
+    ]
+   ]
+  },
+  {
+   "n": "2406",
+   "la": "Tangi autem adinvicem dicuntur, quorum ultima sunt simul",
+   "en": "those whose extremities are said to touch one another are said to be in contact",
+   "greek": [
+    [
+     "1068b27",
+     "ἅπτεσθαι δὲ ὧν τὰ ἄκρα ἅμα"
+    ]
+   ]
+  },
+  {
+   "n": "2407",
+   "la": "Medium",
+   "en": "an intermediate",
+   "greek": [
+    [
+     "1068b27",
+     "μεταξὺ"
+    ]
+   ]
+  },
+  {
+   "n": "2407",
+   "la": "natum est prius pervenire quam in ultimum",
+   "en": "it is natural for something that continuously changes to arrive before it reaches its limit",
+   "greek": [
+    [
+     "1068b28",
+     "πέφυκε πρότερον ἀφικνεῖσθαι"
+    ],
+    [
+     "1068b29",
+     "ὃ ἔσχατον"
+    ]
+   ]
+  },
+  {
+   "n": "2408",
+   "la": "Contrarium vero secundum locum",
+   "en": "contrary in place",
+   "greek": [
+    [
+     "1068b30",
+     "ἐναντίον κατὰ τόπον"
+    ]
+   ]
+  },
+  {
+   "n": "2408",
+   "la": "plurimum distans secundum rectam lineam",
+   "en": "most distant in a straight line",
+   "greek": [
+    [
+     "1068b30",
+     "τὸ κατ’ εὐθεῖαν ἀπέχον πλεῖστον"
+    ]
+   ]
+  },
+  {
+   "n": "2409",
+   "la": "Consequenter",
+   "en": "subsequent",
+   "greek": [
+    [
+     "1068b31",
+     "ἑξῆς"
+    ]
+   ]
+  },
+  {
+   "n": "2409",
+   "la": "post aliquod primum principium",
+   "en": "after some starting point",
+   "greek": [
+    [
+     "1068b31",
+     "μετὰ τὴν ἀρχὴν"
+    ]
+   ]
+  },
+  {
+   "n": "2409",
+   "la": "secundum positionem, sive secundum speciem",
+   "en": "by position or by form",
+   "greek": [
+    [
+     "1068b31",
+     "θέσει ἢ εἴδει"
+    ]
+   ]
+  },
+  {
+   "n": "2409",
+   "la": "nihil prohibet",
+   "en": "nothing prevents",
+   "greek": [
+    [
+     "1068b34",
+     "οὐθὲν κωλύει"
+    ]
+   ]
+  },
+  {
+   "n": "2409",
+   "la": "neque nova luna ad secundam",
+   "en": "nor does the first day of the new moon follow the second",
+   "greek": [
+    [
+     "1069a1",
+     "οὐδ’ ἡ νουμηνία τῆς δευτέρας"
+    ]
+   ]
+  },
+  {
+   "n": "2410",
+   "la": "habitum",
+   "en": "the contiguous",
+   "greek": [
+    [
+     "1069a1",
+     "ἐχόμενον"
+    ]
+   ]
+  },
+  {
+   "n": "2410",
+   "la": "est consequenter et tangit",
+   "en": "is subsequent and in contact with something else",
+   "greek": [
+    [
+     "1069a2",
+     "ἑξῆς ὂν ἅπτηται"
+    ]
+   ]
+  },
+  {
+   "n": "2411",
+   "la": "omnis permutatio sit inter opposita",
+   "en": "every change is between opposites",
+   "greek": [
+    [
+     "1069a2",
+     "πᾶσα μεταβολὴ ἐν τοῖς"
+    ],
+    [
+     "1069a3",
+     "ἀντικειμένοις"
+    ]
+   ]
+  },
+  {
+   "n": "2411",
+   "la": "contraria et contradictoria",
+   "en": "contraries or contradictories",
+   "greek": [
+    [
+     "1069a3",
+     "τὰ ἐναντία καὶ ἀντίφασις"
+    ]
+   ]
+  },
+  {
+   "n": "2411",
+   "la": "contradictionis nullum sit medium",
+   "en": "there is no intermediate between contradictories",
+   "greek": [
+    [
+     "1069a3",
+     "ἀντιφάσεως"
+    ],
+    [
+     "1069a4",
+     "οὐδὲν ἀνὰ μέσον"
+    ]
+   ]
+  },
+  {
+   "n": "2412",
+   "la": "continuum addit aliquid supra habitum",
+   "en": "the continuous adds something to the contiguous",
+   "greek": [
+    [
+     "1069a5",
+     "τὸ δὲ συνεχὲς ὅπερ ἐχόμενόν τι"
+    ]
+   ]
+  },
+  {
+   "n": "2412",
+   "la": "unus et idem terminus",
+   "en": "one and the same extremity",
+   "greek": [
+    [
+     "1069a6",
+     "ταὐτὸ γένηται καὶ ἓν τὸ ἑκατέρου πέρας"
+    ]
+   ]
+  },
+  {
+   "n": "2413",
+   "la": "quare palam",
+   "en": "It is evident",
+   "greek": [
+    [
+     "1069a7",
+     "ὥστε δῆλον"
+    ]
+   ]
+  },
+  {
+   "n": "2413",
+   "la": "ex quibus natum est fieri unum secundum contactum",
+   "en": "from which one thing naturally results in virtue of their contact",
+   "greek": [
+    [
+     "1069a8",
+     "ἐξ ὧν ἕν τι πέφυκε γίγνεσθαι κατὰ τὴν σύναψιν"
+    ]
+   ]
+  },
+  {
+   "n": "2414",
+   "la": "si est continuum, est necesse quod tangat",
+   "en": "if a thing is continuous, there must be contact",
+   "greek": [
+    [
+     "1069a10",
+     "εἰ συνεχές, ἅπτεται"
+    ]
+   ]
+  },
+  {
+   "n": "2414",
+   "la": "non sequitur, si tangit, quod sit continuum",
+   "en": "if there is contact it does not follow that there is continuity",
+   "greek": [
+    [
+     "1069a10",
+     "εἰ δ’ ἅπτεται"
+    ],
+    [
+     "1069a11",
+     "οὔπω συνεχές"
+    ]
+   ]
+  },
+  {
+   "n": "2414",
+   "la": "in quibus non est contactus",
+   "en": "in things in which there is no contact",
+   "greek": [
+    [
+     "1069a11",
+     "ἐν οἷς δὲ μὴ ἔστιν ἁφή"
+    ]
+   ]
+  },
+  {
+   "n": "2414",
+   "la": "non est nascentia",
+   "en": "there is no natural coherence",
+   "greek": [
+    [
+     "1069a11",
+     "οὐκ ἔστι σύμφυσις"
+    ]
+   ]
+  },
+  {
+   "n": "2415",
+   "la": "punctus et unitas non sunt idem",
+   "en": "the point and the unit are not the same",
+   "greek": [
+    [
+     "1069a12",
+     "οὐκ ἔστι στιγμὴ μονάδι ταὐτόν"
+    ]
+   ]
+  },
+  {
+   "n": "2415",
+   "la": "secundum puncta est contactus",
+   "en": "there is contact between points",
+   "greek": [
+    [
+     "1069a12",
+     "ταῖς μὲν"
+    ],
+    [
+     "1069a13",
+     "ὑπάρχει τὸ ἅπτεσθαι"
+    ]
+   ]
+  },
+  {
+   "n": "2415",
+   "la": "inter duo puncta semper est aliquid medium",
+   "en": "there is always some intermediate between two points",
+   "greek": [
+    [
+     "1069a14",
+     "τῶν μὲν μεταξύ τι"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "2415",
+   "la": "in sexto physicorum",
+   "en": "in Book V of the Physics",
+   "work": "Phys",
+   "cited": "231b9",
+   "lines": [
+    "231b6",
+    "231b10"
+   ],
+   "en_from": "Nor, again, can a point",
+   "en_to": "a period of time.",
+   "conf": "high",
+   "why": "Physics VI 1: between points there is always a line"
+  }
+ ],
+ "doubts": [
+  "n. 2415: Rowan has “in Book V of the Physics”; the Latin has “in sexto physicorum”, and the passage is in Book VI (231b6-10).",
+  "n. 2406: Rowan’s “those whose extremities are said to touch one another are said to be in contact” is not the Latin, “Tangi autem adinvicem dicuntur, quorum ultima sunt simul” (those are said to touch whose extremities are together); “simul” is lost.",
+  "n. 2404: Rowan’s section number is printed “(T021:C 2404)”, a slip for 1021; and he has “a corollary” where the Latin has “quaedam corollaria”, of which n. 2413 counts three.",
+  "n. 2408: Rowan’s “admits of being above and below” is not the Latin, “invenitur secundum naturam sursum et deorsum” (is found by nature above and below); “secundum naturam” is lost.",
+  "n. 2409: “praemissam divisionem” looks like a slip for “definitionem”: what is made clear is the definition of the successive. Rowan has “the above distinction”.",
+  "n. 2414: “nascentia” stands where the Latin Aristotle printed with the lecture has “connascentia” (σύμφυσις, 1069a11).",
+  "n. 2414: Rowan’s “no one of them is an intermediate” for “nihil eorum esse medium” is hard to follow; the sense wanted is that nothing of their kind is between them.",
+  "1069a8: the second corollary opens with the single word καὶ at the end of the line; its other words are on 1069a9."
+ ]
+}

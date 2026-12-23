@@ -1,0 +1,527 @@
+{
+ "book": 12,
+ "lecture": 1,
+ "ross": [
+  [
+   "1069a18",
+   "The subject of our inquiry",
+   "Περὶ τῆς οὐσίας",
+   "high",
+   ""
+  ],
+  [
+   "1069a19",
+   "and the causes we are seeking",
+   "καὶ τὰ αἴτια ζητοῦνται",
+   "medium",
+   "Ross brings τῶν γὰρ οὐσιῶν (line 18) to the end as “are those of substances”; the break is at the phrase for καὶ τὰ αἴτια"
+  ],
+  [
+   "1069a20",
+   "substance is its first part",
+   "ἡ οὐσία πρῶτον μέρος",
+   "high",
+   ""
+  ],
+  [
+   "1069a21",
+   "and is succeeded by quality",
+   "εἶτα τὸ ποιόν",
+   "high",
+   "ἡ οὐσία, a tail of two words, stays with the line before"
+  ],
+  [
+   "1069a22",
+   "in the full sense",
+   "ἁπλῶς",
+   "medium",
+   "Ross takes ταῦτα (“these latter”) forward into line 21 and leaves ὡς εἰπεῖν out"
+  ],
+  [
+   "1069a23",
+   "or else even the not-white",
+   "καὶ τὸ οὐ λευκὸν",
+   "high",
+   "ἢ, one word at the end of line 22, goes with this line"
+  ],
+  [
+   "1069a24",
+   "e.g. 'there is a not-white'",
+   "οἷον ἔστιν οὐ λευκόν",
+   "high",
+   "ταῦτα, a tail of one word, stays with the line before"
+  ],
+  [
+   "1069a25",
+   "And the early philosophers",
+   "μαρτυροῦσι δὲ καὶ οἱ ἀρχαῖοι",
+   "high",
+   ""
+  ],
+  [
+   "1069a26",
+   "the principles and elements and causes",
+   "ἀρχὰς καὶ στοιχεῖα καὶ αἴτια",
+   "high",
+   ""
+  ],
+  [
+   "1069a27",
+   "as substances (for genera",
+   "οὐσίας",
+   "medium",
+   "Ross puts μᾶλλον τιθέασιν (“tend to rank”) before “universals”, in the row for line 26"
+  ],
+  [
+   "1069a28",
+   "and these they tend to describe",
+   "ἀρχὰς καὶ οὐσίας εἶναι μᾶλλον",
+   "high",
+   "ἅ φασιν, two words at the end of line 27, goes with this line"
+  ],
+  [
+   "1069a29",
+   "but the thinkers of old",
+   "δὲ πάλαι",
+   "high",
+   "οἱ, one word at the end of line 28, goes with this line"
+  ],
+  [
+   "1069a30",
+   "There are three kinds of substance",
+   "οὐσίαι δὲ τρεῖς",
+   "high",
+   "κοινόν, σῶμα, a tail of two words, stays with the line before"
+  ]
+ ],
+ "ross_end": "(of which one subdivision is eternal",
+ "starts": [
+  {
+   "line": "1069a18",
+   "gr": "Περὶ τῆς οὐσίας",
+   "ids": [
+    "M4:2.2",
+    "M4:2.2.1",
+    "M4:2.2.1.1"
+   ],
+   "ross_line": "1069a18",
+   "ross_at": "The subject of our inquiry",
+   "moerbeke": "De substantia quidem theoria est",
+   "conf": "high",
+   "why": "no ibi: the whole book, its first part, and the thesis (“dicens quod in hac scientia est theoria”) all begin at the book's first words; the thesis is itself a listed part, so there is no separate prefatory remark"
+  },
+  {
+   "line": "1069a19",
+   "gr": "καὶ γὰρ εἰ ὡς ὅλον",
+   "ids": [
+    "M4:2.2.1.2",
+    "M4:2.2.1.2.a1"
+   ],
+   "ross_line": "1069a19",
+   "ross_at": "For if the universe",
+   "moerbeke": "Quod si totum quoddam omne",
+   "pointer": [
+    "2417",
+    "Etenim et si"
+   ],
+   "conf": "high",
+   "why": "“Etenim et si” is καὶ γὰρ εἰ, though the printed Latin has “Quod si”; he goes on to the whole and the series; the first proof begins at the same words as the four together"
+  },
+  {
+   "line": "1069a21",
+   "gr": "ἅμα δὲ οὐδ’ ὄντα",
+   "ids": [
+    "M4:2.2.1.2.a2"
+   ],
+   "ross_line": "1069a21",
+   "ross_at": "At the same time these latter",
+   "moerbeke": "Similiter autem nec entia",
+   "pointer": [
+    "2419",
+    "similiter autem"
+   ],
+   "conf": "high",
+   "why": "“Similiter autem” gives ἅμα δὲ; he expounds that quality and motion are not beings simply"
+  },
+  {
+   "line": "1069a24",
+   "gr": "ἔτι οὐδὲν τῶν ἄλλων",
+   "ids": [
+    "M4:2.2.1.2.a3"
+   ],
+   "ross_line": "1069a24",
+   "ross_at": "Further, none of the categories",
+   "moerbeke": "Amplius nihil aliorum separabile",
+   "pointer": [
+    "2422",
+    "amplius nihil"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin and the Greek agree"
+  },
+  {
+   "line": "1069a25",
+   "gr": "μαρτυροῦσι δὲ καὶ",
+   "ids": [
+    "M4:2.2.1.2.a4"
+   ],
+   "ross_line": "1069a25",
+   "ross_at": "And the early philosophers",
+   "moerbeke": "Testantur autem et antiqui opere",
+   "pointer": [
+    "2423",
+    "testantur autem"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin and the Greek agree"
+  }
+ ],
+ "paras": [
+  {
+   "n": "2416",
+   "from": "1069a18",
+   "to": "1069a19",
+   "conf": "high",
+   "why": "divides the text, then expounds the thesis: the study is of substance, whose principles and causes are sought"
+  },
+  {
+   "n": "2417",
+   "from": "1069a19",
+   "to": "1069a21",
+   "conf": "high",
+   "why": "first proof: substance is first in a whole and in a series"
+  },
+  {
+   "n": "2418",
+   "from": "1069a19",
+   "to": "1069a21",
+   "conf": "high",
+   "why": "Averroes's other reading of the same lines, both conditionals"
+  },
+  {
+   "n": "2419",
+   "from": "1069a21",
+   "to": "1069a22",
+   "conf": "high",
+   "why": "second proof: the others are not beings simply, but qualities and motions"
+  },
+  {
+   "n": "2420",
+   "from": "1069a22",
+   "to": "1069a24",
+   "conf": "high",
+   "why": "the not-white and the not-straight, from ἢ at the end of line 22"
+  },
+  {
+   "n": "2421",
+   "from": "1069a22",
+   "to": "1069a24",
+   "conf": "medium",
+   "why": "draws the conclusion of the second proof, with no new words of Aristotle; it could be given all of lines 21 to 24, but is kept from going back before n. 2420"
+  },
+  {
+   "n": "2422",
+   "from": "1069a24",
+   "to": "1069a24",
+   "conf": "high",
+   "why": "third proof: nothing else is separable"
+  },
+  {
+   "n": "2423",
+   "from": "1069a25",
+   "to": "1069a30",
+   "conf": "high",
+   "why": "fourth proof: the ancients and the moderns, as far as “body” in line 30"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "2416",
+   "la": "substantiae vero tres",
+   "en": "Now there are three",
+   "greek": [
+    [
+     "1069a30",
+     "οὐσίαι δὲ τρεῖς"
+    ]
+   ]
+  },
+  {
+   "n": "2416",
+   "la": "theoria",
+   "en": "the study",
+   "greek": [
+    [
+     "1069a18",
+     "ἡ θεωρία"
+    ]
+   ]
+  },
+  {
+   "n": "2416",
+   "la": "principia et causae substantiarum",
+   "en": "the principles and causes of substances",
+   "greek": [
+    [
+     "1069a18",
+     "τῶν γὰρ οὐσιῶν αἱ ἀρχαὶ"
+    ],
+    [
+     "1069a19",
+     "καὶ τὰ αἴτια"
+    ]
+   ]
+  },
+  {
+   "n": "2417",
+   "la": "Etenim et si",
+   "en": "For if the totality",
+   "greek": [
+    [
+     "1069a19",
+     "καὶ γὰρ εἰ"
+    ]
+   ]
+  },
+  {
+   "n": "2417",
+   "la": "si omne",
+   "en": "For if the totality",
+   "nth_en": 2,
+   "greek": [
+    [
+     "1069a19",
+     "εἰ ὡς ὅλον τι τὸ πᾶν"
+    ]
+   ]
+  },
+  {
+   "n": "2417",
+   "la": "substantia est prima pars",
+   "en": "substance is its first part",
+   "greek": [
+    [
+     "1069a20",
+     "ἡ οὐσία πρῶτον μέρος"
+    ]
+   ]
+  },
+  {
+   "n": "2417",
+   "la": "ita etiam substantia erit primum",
+   "en": "substance again will be first",
+   "greek": [
+    [
+     "1069a20",
+     "κἂν οὕτως πρῶτον"
+    ],
+    [
+     "1069a21",
+     "ἡ οὐσία"
+    ]
+   ]
+  },
+  {
+   "n": "2418",
+   "la": "si ut totum quoddam",
+   "en": "If the totality of things is a kind of whole",
+   "greek": [
+    [
+     "1069a19",
+     "εἰ ὡς ὅλον τι"
+    ]
+   ]
+  },
+  {
+   "n": "2418",
+   "la": "et si in eo quod consequenter",
+   "en": "And if things constitute a whole by reason of succession",
+   "greek": [
+    [
+     "1069a20",
+     "καὶ εἰ τῷ ἐφεξῆς"
+    ]
+   ]
+  },
+  {
+   "n": "2419",
+   "la": "similiter autem",
+   "en": "But in like manner",
+   "greek": [
+    [
+     "1069a21",
+     "ἅμα δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "2419",
+   "la": "non dicuntur simpliciter entia",
+   "en": "are not called beings in an unqualified sense",
+   "greek": [
+    [
+     "1069a21",
+     "οὐδ’ ὄντα"
+    ],
+    [
+     "1069a22",
+     "ὡς εἰπεῖν ἁπλῶς"
+    ]
+   ]
+  },
+  {
+   "n": "2419",
+   "la": "qualitas et motus",
+   "en": "quality and motion",
+   "greek": [
+    [
+     "1069a22",
+     "ποιότητες καὶ κινήσεις"
+    ]
+   ]
+  },
+  {
+   "n": "2420",
+   "la": "non album et non rectum",
+   "en": "the not-white and the not-straight",
+   "greek": [
+    [
+     "1069a23",
+     "τὸ οὐ λευκὸν καὶ τὸ οὐκ εὐθύ"
+    ]
+   ]
+  },
+  {
+   "n": "2420",
+   "la": "Dicimus enim quod non album est",
+   "en": "For we say that the not-white is",
+   "greek": [
+    [
+     "1069a23",
+     "λέγομεν γοῦν εἶναι"
+    ],
+    [
+     "1069a24",
+     "ἔστιν οὐ λευκόν"
+    ]
+   ]
+  },
+  {
+   "n": "2422",
+   "la": "amplius nihil",
+   "en": "Again, none",
+   "greek": [
+    [
+     "1069a24",
+     "ἔτι οὐδὲν"
+    ]
+   ]
+  },
+  {
+   "n": "2423",
+   "la": "testantur autem",
+   "en": "The ancient philosophers",
+   "greek": [
+    [
+     "1069a25",
+     "μαρτυροῦσι δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "2423",
+   "la": "universalia magis esse substantias",
+   "en": "universals are substances to a greater degree",
+   "greek": [
+    [
+     "1069a26",
+     "τὰ καθόλου"
+    ],
+    [
+     "1069a27",
+     "οὐσίας μᾶλλον τιθέασιν"
+    ]
+   ]
+  },
+  {
+   "n": "2423",
+   "la": "logice inquirebant",
+   "en": "they investigated things from the viewpoint of dialectics",
+   "greek": [
+    [
+     "1069a28",
+     "διὰ τὸ λογικῶς ζητεῖν"
+    ]
+   ]
+  },
+  {
+   "n": "2423",
+   "la": "particularia, ut ignem et terram; non autem hoc commune, quod est corpus",
+   "en": "particular entities, such as fire and earth, but not this common principle, body",
+   "greek": [
+    [
+     "1069a29",
+     "τὰ καθ’ ἕκαστα, οἷον πῦρ καὶ γῆν, ἀλλ’ οὐ τὸ"
+    ],
+    [
+     "1069a30",
+     "κοινόν, σῶμα"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "2416",
+   "la": "in quinto",
+   "en": "in Book V",
+   "work": "Meta",
+   "cited": "1013a17",
+   "lines": [
+    "1013a16",
+    "1013a17"
+   ],
+   "en_from": "(Causes are spoken of",
+   "en_to": "all causes are beginnings.)",
+   "conf": "medium",
+   "why": "n. 760, the paragraph Rowan points to, expounds these lines; how principle and cause differ is Aquinas's own remark there and in n. 751"
+  },
+  {
+   "n": "2416",
+   "la": "in praecedenti libro",
+   "en": "in the preceding book",
+   "work": null,
+   "why": "Metaphysics XI, its later chapters on imperfect being as a whole; no one passage meant"
+  },
+  {
+   "n": "2416",
+   "la": "in libro physicorum",
+   "en": "in the Physics",
+   "work": null,
+   "why": "Physics, on imperfect beings (motion, chance, the infinite) in general; no one passage meant"
+  },
+  {
+   "n": "2416",
+   "la": "in septimo et in octavo huius",
+   "en": "in Books VII and VIII of this work",
+   "work": null,
+   "why": "Metaphysics VII and VIII, on substance, as whole books; no one passage meant"
+  },
+  {
+   "n": "2416",
+   "la": "in primo physicorum",
+   "en": "in Book I of the Physics",
+   "work": null,
+   "why": "Physics I, on the principles of changeable substance, as a whole book; no one passage meant"
+  }
+ ],
+ "doubts": [
+  "Rough places: the draft puts the whole book, the thesis, and the first proof at 1069a22; the Latin puts them at 1069a18 and 1069a19, and the second proof at 1069a21.",
+  "n. 2417: his opening words «Etenim et si» are not in the Latin Aristotle as printed, which has «Quod si totum quoddam omne»; they give καὶ γὰρ εἰ exactly, and later in the paragraph he has «quod si omne».",
+  "n. 2417: the Latin has «et deinde quantitas, et qualitas, et alia genera»; Rowan leaves out quality («and then quantity, and then the other categories»). The Greek and the Latin Aristotle put quality first.",
+  "n. 2418: he quotes «et si in eo quod consequenter»; the Latin Aristotle as printed has «Et si eo quod consequenter».",
+  "n. 2423: «testantur ipso facto, quod» means that they testify by what they did (ἔργῳ, «opere»); Rowan has «testify to the fact that».",
+  "1069a30: Ross's «not what is common to both, body» stays in the row for line 29, so the row for line 30 holds only words that the next lecture expounds, though n. 2423 runs to κοινόν, σῶμα in line 30."
+ ]
+}

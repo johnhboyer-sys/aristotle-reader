@@ -1,0 +1,312 @@
+{
+ "book": 11,
+ "lecture": 4,
+ "ross": [
+  [
+   "1061b18",
+   "the mathematician uses",
+   "ὁ μαθηματικὸς χρῆται",
+   "high",
+   ""
+  ],
+  [
+   "1061b19",
+   "it must be the business",
+   "ἂν εἴη",
+   "medium",
+   "Ross holds back the object (καὶ τὰς τούτων, line 18) to the end of the clause; its verb is on this line"
+  ],
+  [
+   "1061b20",
+   "That when equals",
+   "ἀπὸ τῶν ἴσων",
+   "high",
+   "ὅτι γὰρ, two words at the end of line 19, goes with its clause"
+  ],
+  [
+   "1061b21",
+   "is common to all quantities",
+   "μέν ἐστιν ἐπὶ πάντων τῶν ποσῶν",
+   "high",
+   "κοινὸν, one word at the end of line 20, goes with its clause"
+  ],
+  [
+   "1061b22",
+   "studies a part of its proper matter",
+   "περί τι μέρος τῆς οἰκείας ὕλης ποιεῖται τὴν θεωρίαν",
+   "medium",
+   "Ross puts ἀπολαβοῦσα (line 21), «which it has detached», after these words"
+  ],
+  [
+   "1061b23",
+   "e.g. lines or angles",
+   "οἷον περὶ γραμμὰς ἢ γωνίας",
+   "high",
+   ""
+  ],
+  [
+   "1061b24",
+   "not, however, qua being",
+   "οὐχ ᾗ δ’ ὄντα",
+   "high",
+   "ποσῶν, a tail of one word, stays with the line before"
+  ],
+  [
+   "1061b25",
+   "in one or two or three dimensions",
+   "ἓν ἢ δύο ἢ τρία",
+   "high",
+   "ἐφ’, one word at the end of line 24, goes with its phrase"
+  ],
+  [
+   "1061b26",
+   "in so far as each of them has some attribute",
+   "τούτων ἑκάστῳ τι συμβέβηκεν",
+   "high",
+   "ᾗ, one word at the end of line 25, goes with its clause"
+  ],
+  [
+   "1061b27",
+   "in so far as each particular thing is",
+   "τῶν τοιούτων ἕκαστον",
+   "high",
+   "ᾗ ὂν, two words at the end of line 26, goes with its clause"
+  ],
+  [
+   "1061b28",
+   "as mathematics; for",
+   "τῇ μαθηματικῇ",
+   "medium",
+   "Ross draws «Physics» (τὴν φυσικὴν ἐπιστήμην, this line) to the head of the sentence, which begins on line 27"
+  ],
+  [
+   "1061b29",
+   "for physics studies the attributes",
+   "γὰρ ἡ φυσικὴ",
+   "high",
+   "τὰ συμβεβηκότα, two words at the end of line 28, goes with its clause"
+  ],
+  [
+   "1061b30",
+   "qua moving and not qua being",
+   "ᾗ κινούμενα καὶ οὐχ ᾗ ὄντα",
+   "high",
+   ""
+  ],
+  [
+   "1061b31",
+   "only in so far as the underlying",
+   "καθ’ ὅσον ὄντα τὰ ὑποκείμενά ἐστιν",
+   "high",
+   "τούτων εἶναι, a tail of two words, stays with the line before"
+  ],
+  [
+   "1061b32",
+   "and not in virtue of any other",
+   "ἀλλ’ οὐχ ᾗ ἕτερόν τι",
+   "high",
+   ""
+  ],
+  [
+   "1061b33",
+   "must be classed as parts of Wisdom",
+   "μέρη τῆς σοφίας εἶναι θετέον",
+   "high",
+   ""
+  ]
+ ],
+ "ross_end": "There is a principle in things",
+ "starts": [
+  {
+   "line": "1061b17",
+   "gr": "ἐπεὶ δὲ καὶ",
+   "ids": [
+    "M4:2.1.2.1.2",
+    "M4:2.1.2.1.2.1",
+    "M4:2.1.2.1.2.1.1"
+   ],
+   "ross_line": "1061b17",
+   "ross_at": "Since even",
+   "moerbeke": "Quoniam autem mathematicus utitur communibus proprie",
+   "pointer": [
+    "2194",
+    "quoniam autem"
+   ],
+   "conf": "high",
+   "why": "His «quoniam autem» opens the Latin here. The two first members have no ibi; the argument from mathematics begins with these very words (n. 2207), with no prefatory remark before it."
+  },
+  {
+   "line": "1061b27",
+   "gr": "τὸν αὐτὸν δ’ ἔχει τρόπον",
+   "ids": [
+    "M4:2.1.2.1.2.1.2"
+   ],
+   "ross_line": "1061b27",
+   "ross_at": "Physics is in the same position",
+   "moerbeke": "Eodem autem habet modo et circa naturalem scientiam",
+   "pointer": [
+    "2209",
+    "eodem autem"
+   ],
+   "conf": "high",
+   "why": "«eodem autem» stands once in the Latin, and n. 2209 expounds these lines."
+  }
+ ],
+ "paras": [
+  {
+   "n": "2206",
+   "from": "1061b17",
+   "to": "1061b27",
+   "conf": "medium",
+   "why": "Divides the text, then gives the argument of the first part («Utitur autem in prima parte tali ratione»), which is these lines; the division itself reaches to 1061b33 and beyond."
+  },
+  {
+   "n": "2207",
+   "from": "1061b17",
+   "to": "1061b19",
+   "conf": "high",
+   "why": "The mathematician's use of the common principles, and first philosophy's; its last sentence introduces the example."
+  },
+  {
+   "n": "2208",
+   "from": "1061b19",
+   "to": "1061b27",
+   "conf": "high",
+   "why": "The example of equals from equals, down to what philosophy considers."
+  },
+  {
+   "n": "2209",
+   "from": "1061b27",
+   "to": "1061b33",
+   "conf": "high",
+   "why": "Natural science, and the conclusion that both are parts of wisdom."
+  },
+  {
+   "n": "2210",
+   "from": "1061b17",
+   "to": "1061b19",
+   "back": true,
+   "conf": "medium",
+   "why": "A note of his own, giving the reason why common principles belong to first philosophy, which is what these lines state; it could also stand with the whole lecture."
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "2206",
+   "la": "est autem quoddam",
+   "en": "There is a principle",
+   "greek": [
+    [
+     "1061b34",
+     "Ἔστι δέ τις ἐν τοῖς οὖσιν ἀρχὴ"
+    ]
+   ]
+  },
+  {
+   "n": "2206",
+   "la": "eodem autem",
+   "en": "Now what applies",
+   "greek": [
+    [
+     "1061b27",
+     "τὸν αὐτὸν δ’ ἔχει τρόπον"
+    ]
+   ]
+  },
+  {
+   "n": "2207",
+   "la": "principiis communibus proprie",
+   "en": "the common axioms in a particular way",
+   "greek": [
+    [
+     "1061b18",
+     "τοῖς κοινοῖς ἰδίως"
+    ]
+   ]
+  },
+  {
+   "n": "2208",
+   "la": "si ab aequalibus aequalia demas, quae relinquuntur aequalia sunt",
+   "en": "when equals are subtracted from equals the remainders are equal",
+   "greek": [
+    [
+     "1061b20",
+     "ἀπὸ τῶν ἴσων ἴσων ἀφαιρεθέντων ἴσα τὰ λειπόμενα"
+    ]
+   ]
+  },
+  {
+   "n": "2208",
+   "la": "est commune in omnibus quantis",
+   "en": "is common to all instances of quantity",
+   "greek": [
+    [
+     "1061b20",
+     "κοινὸν"
+    ],
+    [
+     "1061b21",
+     "μέν ἐστιν ἐπὶ πάντων τῶν ποσῶν"
+    ]
+   ]
+  },
+  {
+   "n": "2208",
+   "la": "inquantum est continuum",
+   "en": "as continuous",
+   "greek": [
+    [
+     "1061b24",
+     "ᾗ συνεχὲς"
+    ]
+   ]
+  },
+  {
+   "n": "2208",
+   "la": "inquantum aliquid accidit unicuique eorum",
+   "en": "inasmuch as each has certain accidents",
+   "greek": [
+    [
+     "1061b25",
+     "ᾗ"
+    ],
+    [
+     "1061b26",
+     "τούτων ἑκάστῳ τι συμβέβηκεν"
+    ]
+   ]
+  },
+  {
+   "n": "2209",
+   "la": "eodem autem",
+   "en": "Now what applies",
+   "greek": [
+    [
+     "1061b27",
+     "τὸν αὐτὸν δ’ ἔχει τρόπον"
+    ]
+   ]
+  },
+  {
+   "n": "2209",
+   "la": "partes esse primae philosophiae",
+   "en": "parts of first philosophy",
+   "greek": [
+    [
+     "1061b33",
+     "μέρη τῆς σοφίας εἶναι"
+    ]
+   ]
+  }
+ ],
+ "refs": [],
+ "doubts": [
+  "Paragraph 2207: «Sic enim accepta sunt principia suiipsorum secundum quod sunt alicui materiae particulari appropriata» does not follow as printed: «sic» should point to the principles taken in their community, but the clause goes on to their being appropriated to a particular matter; a «non» may have dropped out before «secundum quod». Rowan has «principles of the sciences», which the Latin («suiipsorum») does not say.",
+  "Paragraph 2206: Rowan's «he draws his conclusions about one principle of demonstration which is prior to the others» is not the Latin «determinat de quodam principio demonstrationis quod est inter alia primum» (he treats of a principle that is first among the others).",
+  "Paragraph 2206: Rowan's «he clarifies his thesis by considering the science of mathematics» is weaker than «ostendit propositum», he proves or shows the point.",
+  "Paragraph 2206: Rowan's reference «932:C 22o6» has a letter o for a zero.",
+  "Paragraph 2208: Rowan's «continuous quantity» stands for «magnitudinis».",
+  "Paragraph 2210: it belongs to no one passage of the text; it is placed at 1061b17-19, whose claim it explains, though it comes after the exposition of 1061b33."
+ ]
+}
