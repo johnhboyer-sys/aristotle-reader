@@ -1,9 +1,9 @@
-"""Packet for the deciding reader of a book: python3 -I third.py OUT READ PREFIX BOOK [--taps]   (after compare.py)
+"""Packet for the deciding reader of a book: python3 -I third.py OUT READ PREFIX BOOK[,BOOK...] [--taps]   (after compare.py)
 Every candidate word is a lettered option in the order of the text; who or what gave it stays in OUT/third-key-<book>.json.
 --taps makes instead a packet of the lines John ruled on, those that would have needed a third reader, to test the deciding step."""
 import json, os, sys
 O, RD, PX, b = sys.argv[1:5]; TP = '--taps' in sys.argv; C = json.load(open(f'{O}/chapters.json')); T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}
-F = [x for x in json.load(open(f'{O}/first-{b}.json')) if (x['why'] and x['tap'] if TP else x['third'])]; key, blocks, name = {}, [], f"{PX}{b}{'v' if TP else 't'}"
+F = [x for q in b.split(',') for x in json.load(open(f'{O}/first-{q}.json')) if (x['why'] and x['tap'] if TP else x['third'])]; key, blocks, name = {}, [], f"{PX}{b.replace(',', '_')}{'v' if TP else 't'}"
 AZ = 'ABCDEFGHIJKL'
 for x in F:
     n = x['n']; t = T[n]; c = C[t['chapter']]; W = c['words']; L = [g[0] for g in c['greek']]; j = L.index(n); opt = {}

@@ -1,11 +1,12 @@
 """The audit's result for one translation, books done so far. python3 -I settle.py OUT READ PREFIX HERE NAME BOOK...
 Writes HERE/result-NAME.json (word numbers, no text) and HERE/anchors-NAME-proposed.yaml, and checks the set as a whole. The live anchors are not read or written."""
-import collections, json, os, re, sys
+import collections, glob, json, os, re, sys
 O, RD, PX, H, NAME = sys.argv[1:6]; BK = list(map(int, sys.argv[6:])); T = [t for t in json.load(open(f'{O}/ticks.json')) if t['book'] in BK]; C = json.load(open(f'{O}/chapters.json')); rows = []; L = lambda p: json.load(open(p))
 FIX = L(f'{H}/fix-{NAME}.json') if os.path.exists(f'{H}/fix-{NAME}.json') else {}      # places changed after the readings, with the reason
 F, Y = {}, {}
 for b in BK:
-    F.update({x['n']: x for x in L(f'{O}/first-{b}.json')}); f = f'{RD}/answers/{PX}{b}t-c.json'; Y.update({x['n']: x for x in L(f)} if os.path.exists(f) else {})
+    F.update({x['n']: x for x in L(f'{O}/first-{b}.json')})
+for f in glob.glob(f'{RD}/answers/{PX}[0-9]*t-c.json'): Y.update({x['n']: x for x in L(f)})
 lack = [n for n, x in F.items() if x['third'] and n not in Y]
 for t in T:
     n = t['bekker']; x = F[n]; a, b = x['a'], x['b']; y = Y.get(n) if x['third'] else None; better = None; free = a['free'] or b['free']
