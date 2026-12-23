@@ -175,6 +175,13 @@ file over `sources/da-smith/anchors.yaml` with his answers put in, move the numb
 in `alignment-results/smith` as `bekker.py` does, and change the places that
 `check.py` and `test_da_smith_print.py` expect.
 
+**John, 2026-12-23: place the numbers ourselves, "for everything".** An edition's
+numbers mark a printed line, and where that line begins is partly an accident of the
+page. In Smith, of 466 numbers with a printed line, the Greek line starts on that
+line in 209, on the line before in 215, and at its first word in only 51. This holds
+for the other translations too (he named Ostwald, whose numbers we take from the
+edition's lines). The Bekker placement track carries that work.
+
 **When this meets main**
 
 - `test_english_corrections.py` counts the entries: 3,158 here, **3,160** with

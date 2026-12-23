@@ -33,6 +33,9 @@ left it by over a line at a reordered number (16 numbers). Three came back with 
 afterwards, the line's opening words are at the chosen place in each, and the print stands by the line's end. 209 of the 466 proposed places are on the printed line and 433 within a line (11 words).
 Smith's own notes on his Greek are in `smith-notes.json`. One is a real change of order: at 428b20-24 he moves ἃ συμβέβηκε τοῖς αἰσθητοῖς up.
 
+How close the print is, measured from the proposed places: of 466 numbers, the Greek line starts on the printed line in 209, on the line before in
+215, earlier in 32 and later in 10. It starts at the printed line's first word in 51. The usual window is from 7 words before that word to 3 after.
+
 ## By rule: how often the script was overturned (over two words)
 
 | R1 | R3 | R4 | R5 | R6 | R7 | all |
