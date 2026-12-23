@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smith Bekker numbers</title>
+<meta name="claude:search" content="Review cards for the Bekker line numbers in an English translation of Aristotle's De anima. Each card shows the Greek line, the English with two possible places marked, and buttons that pick one or let the reader tap another word.">
+<link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:wght@400;700&family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#111,#eee);--dim:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#d9d9d9,#3a3a3a);--a:light-dark(#b3142b,#ff8a94);--b:light-dark(#0b57b7,#86b7ff);--top:light-dark(#111,#000)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--top);color:#fff;padding:24px 16px}
+header>*{max-width:968px;margin-inline:auto}main{max-width:1000px;margin-inline:auto}
+h1{font-size:32px;line-height:1.05;font-weight:800;margin:0 auto 14px}
+header p{margin:0 auto 10px}header p:last-child{margin-bottom:0}
+main{padding:0 16px 60px}
+article{padding:26px 0;border-bottom:1px solid var(--line)}
+h2{font-size:26px;line-height:1.1;font-weight:800;margin:0 0 14px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+h2 small{font-size:14px;font-weight:600;color:var(--dim)}
+.two{display:grid;gap:16px}
+.gr{font:17px/1.6 "Gentium Book Plus",Georgia,serif;color:var(--dim)}
+.gr div{display:grid;grid-template-columns:2.2em 1fr}.gr .on{color:var(--ink);font-weight:700}.gr span{font:13px/2.1 "Schibsted Grotesk",sans-serif}
+.en{font:18px/1.75 "Gentium Book Plus",Georgia,serif;margin:0}
+.m{font-weight:700;border-bottom:2px solid;padding-bottom:1px}.ma{color:var(--a)}.mb{color:var(--b)}.mc{background:var(--ink);color:var(--bg)}
+.m::before{content:"|";margin-right:3px;font-weight:700}
+.pick .en span{cursor:pointer}.pick .en{outline:2px dashed var(--line);outline-offset:8px}
+.bt{display:grid;gap:10px;margin-top:18px}
+button{font:600 16px/1.3 "Schibsted Grotesk",sans-serif;min-height:52px;padding:8px 14px;border:2px solid;background:none;color:var(--ink);text-align:left;cursor:pointer;border-radius:4px}
+button small{display:block;font-weight:400;font-size:13px;color:var(--dim)}
+.A{border-color:var(--a)}.B{border-color:var(--b)}.C{border-color:var(--line)}
+.A[aria-pressed=true]{background:var(--a);color:var(--bg)}.B[aria-pressed=true]{background:var(--b);color:var(--bg)}.C[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button[aria-pressed=true] small{color:inherit}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.st{min-height:1.5em;margin:10px 0 0;font-size:14px;color:var(--dim)}
+@media(min-width:760px){.two{grid-template-columns:5fr 6fr;gap:32px}.bt{grid-template-columns:1fr 1fr 1fr}}
+</style></head><body>
+<header><h1>Ten numbers in Smith</h1>
+<p>The printed numbers do not follow Smith’s reordering. Where he moves a line’s opening words by more than a line, the print stands with them in 3 of 31 places. It stands with the main part of the line in 18. So the print was used only as a check.</p>
+<p>All 489 numbers were read twice or more. On these ten, your rules give one word and the readers think another is better. All the readers are one model family.</p>
+</header>
+<main id="list"></main>
+<script>
+{
+const D=/*DATA*/[];
+const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const list=document.getElementById('list'),V={};let db=null;const local={get(){try{return JSON.parse(localStorage.getItem('smith-bekker')||'{}')}catch{return{}}},put(k,v){try{const o=this.get();o[k]=v;localStorage.setItem('smith-bekker',JSON.stringify(o))}catch{}}};
+function add(k,num,right,body,buttons){
+  const el=$('article');el.id='n'+k;const h=$('h2',0,num);h.append($('small',0,right));el.append(h,body);
+  const bt=$('div','bt'),st=$('p','st');st.setAttribute('role','status');el.append(bt,st);
+  const v=V[k]={el,st,ans:null,bs:{},show(){for(const c in v.bs)v.bs[c].setAttribute('aria-pressed',String(v.ans?.choice===c||(c==='C'&&el.classList.contains('pick'))));v.paint?.()}};
+  for(const [c,t,s] of buttons){const b=$('button',c,t);b.type='button';b.append($('small',0,s));b.onclick=()=>v.tap(c);v.bs[c]=b;bt.append(b)}
+  v.save=async a=>{v.ans=a;el.classList.remove('pick');v.show();local.put(k,a);
+    if(!db){st.textContent='Kept on this phone only. Not saved yet.';return}
+    st.textContent='Saving…';try{await db.doc('answers/'+k).set(a);st.textContent='Saved.'}catch{st.textContent='Not saved. Tap again.'}};
+  list.append(el);return v}
+for(const c of D){
+  const two=$('div','two'),g=$('div','gr');g.lang='grc';for(const [n,t,on] of c.greek){const r=$('div',on?'on':'');r.append($('span',0,n.replace(/^\d+[ab]/,'')),$('b',0,t));r.lastChild.style.fontWeight='inherit';g.append(r)}
+  const p=$('p','en');if(c.more)p.append('… ');const ws=[];
+  c.text.forEach(([gap,w],i)=>{p.append(gap.replace(/\s+/g,' '));const s=$('span',0,w);s.dataset.i=c.lo+i;ws.push(s);p.append(s)});p.append(c.tail+' …');two.append(g,p);
+  const [bk,ch]=c.ch.split('.'),v=add(c.n,c.n,['','I','II','III'][bk]+'.'+ch,two,[['A',c.a[1],'the rule'],['B',c.b[1],'the readers'],['C','Another word','then tap it above']]);
+  v.paint=()=>{for(const s of ws){const i=+s.dataset.i;s.className=(i===c.a[0]?'m ma':i===c.b[0]?'m mb':'')+(v.ans&&v.ans.choice==='C'&&v.ans.i===i?' m mc':'')}
+    v.bs.C.firstChild.textContent=v.ans?.choice==='C'?v.ans.word:'Another word'};
+  v.tap=x=>{if(x==='C'){v.el.classList.toggle('pick');v.show();v.st.textContent=v.el.classList.contains('pick')?'Tap the word where the line starts.':'';return}
+    const q=x==='A'?c.a:c.b;v.save({choice:x,i:q[0],word:q[1],at:new Date().toISOString()})};
+  p.onclick=e=>{const s=e.target.closest('span');if(!s||!v.el.classList.contains('pick'))return;const i=+s.dataset.i;v.save({choice:'C',i,word:ws.slice(i-c.lo,i-c.lo+5).map(x=>x.textContent).join(' '),at:new Date().toISOString()})};
+  v.show()}
+{ const b=$('div');b.append($('p',0,'For a column’s first line, your rule counts how far into the Greek sentence the line falls. The count stops only at a full stop. The raised dot (·) was meant to end a sentence too, but the script missed it. The cards you ruled on earlier were made without it.'),$('p',0,'In the De anima, counting it would move 16 numbers by more than two words.'));
+  const v=add('raised-dot','Raised dot','the rule itself',b,[['A','Full stop only','as now'],['B','Raised dot too','as first meant']]);v.tap=x=>v.save({choice:x,word:x==='A'?'Full stop only':'Raised dot too',at:new Date().toISOString()});v.show() }
+const put=(k,a)=>{const v=V[k];if(v&&a&&/^[ABC]$/.test(a.choice)){v.ans=a;v.show()}};
+for(const [k,a] of Object.entries(local.get()))put(k,a);
+(async()=>{db=await (window.claude?.use?.('db')??null);if(!db)return;try{const s=await db.collection('answers').get();s.docs.forEach(d=>{put(d.id,d.data());if(V[d.id])V[d.id].st.textContent='Saved.'})}catch{}})();
+}
+</script></body></html>
