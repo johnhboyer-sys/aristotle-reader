@@ -41,9 +41,14 @@ dd{font:400 19px/1.4 Literata,"Gentium Book Plus",Georgia,serif;overflow-wrap:an
 mark{background:var(--mark);color:inherit;padding:0 2px}
 .note{margin-top:10px}
 .gk{font:400 19px/1.45 "Gentium Book Plus",Literata,Georgia,serif;margin-top:8px}
-.b{display:flex;gap:8px;margin-top:14px}
+.sent{font:400 19px/1.45 Literata,"Gentium Book Plus",Georgia,serif;margin-top:12px}
+.b{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 button{font:700 17px/1.1 "Sofia Sans",system-ui,sans-serif;min-height:48px;border:1px solid var(--mid);border-radius:0;background:none;color:var(--ink);cursor:pointer;padding:0 10px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.b button{flex:1.4}.b [data-v=own]{flex:1}
+.b button{flex:1 1 calc(50% - 4px);min-width:fit-content;max-width:100%;padding:8px 10px}
+.b small{display:block;font:600 14px/1.2 "Sofia Sans",system-ui,sans-serif;margin-bottom:4px}
+.b span{font:400 21px/1.25 Literata,"Gentium Book Plus",Georgia,serif}
+.b [data-v=own]{flex:1 1 100%}
+.pick:not(:empty){margin-top:10px;font-weight:600}.pick span{font:400 19px/1.4 Literata,"Gentium Book Plus",Georgia,serif;overflow-wrap:anywhere}
 [aria-pressed=true]{background:var(--on);color:var(--onink);border-color:var(--on)}
 .c[data-rest] [data-v=accept]{border:3px solid var(--on)}
 .own{display:flex;gap:8px;margin-top:8px}.own[hidden]{display:none}
@@ -62,7 +67,7 @@ li dl{margin-top:2px}li dd{font-size:17px}
 #rest{display:block;width:100%;min-height:56px;margin-top:30px;background:#b42419;border-color:#b42419;color:#fff}
 #rest:disabled{background:none;border-color:var(--ink);color:var(--ink);cursor:default}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
-@media (min-width:900px){.pic{--k:.9}main{padding-top:32px}h1{font-size:34px}.b{max-width:520px}}
+@media (min-width:900px){.pic{--k:.9}main{padding-top:32px}h1{font-size:34px}.b,.own{max-width:560px}}
 </style>
 </head>
 <body>
@@ -78,11 +83,12 @@ li dl{margin-top:2px}li dd{font-size:17px}
 {
 const $$ = (s, e = document) => [...e.querySelectorAll(s)], $ = (s, e = document) => e.querySelector(s), late = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error('late')), ms))]);
 const db = (async () => window.claude && claude.use ? await claude.use('db') : null)().catch(() => null);
-const cards = $$('.c'), S = {}; let rest = [];               /* S: what the store has confirmed for each card */
+const cards = $$('.c'), slips = cards.filter(c => 'slip' in c.dataset), S = {}; let rest = [];               /* S: what the store has confirmed for each card */
 const own = i => S[i] && S[i].choice, done = i => own(i) || rest.includes(i);
 async function put(id, v){ const d = await late(db, 15000); if (!d) throw 0; const r = d.doc('answers/' + id); await late(r.set(v), 15000); const g = await late(r.get(), 15000); if (!g.exists || g.data().at !== v.at) throw 0; }
-function paint(c){ const s = S[c.id], k = own(c.id), b = c.dataset.busy; $$('.b button', c).forEach(x => x.setAttribute('aria-pressed', b ? b === x.dataset.v : k === x.dataset.v)); c.toggleAttribute('data-rest', !k && rest.includes(c.id)); const t = $('textarea', c); if (k === 'own' && !c.dataset.typing) { t.value = s.text; $('.own', c).hidden = false; } }
-function count(){ const n = cards.filter(c => done(c.id)).length, left = cards.length - n, r = $('#rest'); $('#n').textContent = n + ' of ' + cards.length; if (r.dataset.busy) return; r.disabled = !left; r.textContent = !left ? 'All answered' : n ? `Accept the other ${left}` : `Accept all ${left}`; }
+function paint(c){ const s = S[c.id], k = own(c.id), b = c.dataset.busy; $$('.b button', c).forEach(x => x.setAttribute('aria-pressed', b ? b === x.dataset.v : k === x.dataset.v)); c.toggleAttribute('data-rest', !k && rest.includes(c.id)); const t = $('textarea', c); if (k === 'own' && !c.dataset.typing) { t.value = s.text; $('.own', c).hidden = false; }
+  const w = b ? '' : k === 'own' ? s.text : k || rest.includes(c.id) ? $(`[data-v=${k || 'accept'}] span`, c).textContent : '', p = $('.pick', c); if ((p.dataset.w || '') !== w) { p.dataset.w = w; p.textContent = w ? 'Your choice: ' : ''; if (w) p.append(Object.assign(document.createElement('span'), { textContent: w })); } }
+function count(){ const n = cards.filter(c => done(c.id)).length, left = cards.length - n, r = $('#rest'); $('#n').textContent = n + ' of ' + cards.length; if (r.dataset.busy) return; const open = slips.filter(c => !done(c.id)).length; r.disabled = !open; r.textContent = open ? `Use the print for ${open < slips.length ? 'the other' : 'all'} ${open > 1 ? open + ' slips' : 'slip'}` : left ? `${left} still to answer` : 'All answered'; }
 const all = () => { cards.forEach(paint); count(); };
 db.then(d => { if (!d) return; const see = (id, f) => d.doc('answers/' + id).onSnapshot(x => { if (x.metadata.hasPendingWrites || x.metadata.fromCache) return; f(x.exists ? x.data() : null); }, () => {});
   see('rest', v => { rest = v && v.ids || []; all(); }); cards.forEach(c => see(c.id, v => { S[c.id] = v; paint(c); count(); })); }).catch(() => {});
@@ -96,7 +102,7 @@ document.addEventListener('click', e => { const pic = e.target.closest('.pic:not
 document.addEventListener('input', e => { const c = e.target.closest('.c'); if (c) c.dataset.typing = 1; });
 const view = on => { document.body.classList.toggle('scan', on); $$('.alt').forEach(x => x.classList.remove('alt')); $('#sc').setAttribute('aria-pressed', on); $('#ov').setAttribute('aria-pressed', !on); };
 $('#ov').onclick = () => view(false); $('#sc').onclick = () => view(true);
-$('#rest').onclick = async () => { const r = $('#rest'); if (r.dataset.busy) return; $('#restsay').textContent = ''; const ids = cards.map(c => c.id).filter(i => !own(i)); r.dataset.busy = 1; r.textContent = 'Saving…';
+$('#rest').onclick = async () => { const r = $('#rest'); if (r.dataset.busy) return; $('#restsay').textContent = ''; const ids = slips.map(c => c.id).filter(i => !own(i)); r.dataset.busy = 1; r.textContent = 'Saving…';
   try { await put('rest', { choice: 'accept', ids, at: new Date().toISOString() }); rest = ids; } catch (e) { $('#restsay').textContent = 'Not saved. Tap again.'; } delete r.dataset.busy; all(); };
 all();
 }
