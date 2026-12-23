@@ -9,7 +9,7 @@
   "ibi": "verum autem aliquando est dicere",
   "lectio": "2.7",
   "broad": true,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:1.1",
@@ -21,7 +21,7 @@
   "ibi": "verum autem aliquando est dicere",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2",
@@ -33,7 +33,7 @@
   "ibi": "sed quando in adiecto",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2.1",
@@ -45,7 +45,7 @@
   "ibi": "sed quando in adiecto",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2.1.1",
@@ -57,7 +57,7 @@
   "ibi": "sed quando in adiecto",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2.1.2",
@@ -69,7 +69,7 @@
   "ibi": "vel etiam quando",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2.1.2.1",
@@ -81,7 +81,7 @@
   "ibi": "vel etiam quando est",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2.1.2.2",
@@ -93,8 +93,8 @@
   "ibi": "secundum accidens",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan",
-  "unsure": "He says \"Et primo, hoc proponit\" and then only \"Deinde cum dicit ... probat hoc\", without \"secundo\"; taken as the second member."
+  "unsure": "He says \"Et primo, hoc proponit\" and then only \"Deinde cum dicit ... probat hoc\", without \"secundo\"; taken as the second member.",
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2.2",
@@ -106,7 +106,7 @@
   "ibi": "quare in quantiscumque",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2.2.a1",
@@ -118,9 +118,9 @@
   "ibi": "neque contrarietas aliqua",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan",
   "arg": true,
-  "unsure": "He counts \"duas conditiones\" but does not number them here; 2.7.9 has \"secundae conditionis\"."
+  "unsure": "He counts \"duas conditiones\" but does not number them here; 2.7.9 has \"secundae conditionis\".",
+  "by": "Cajetan"
  },
  {
   "id": "P:1.2.2.a2",
@@ -132,8 +132,8 @@
   "ibi": "et secundum se, et non secundum accidens",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan",
-  "arg": true
+  "arg": true,
+  "by": "Cajetan"
  },
  {
   "id": "P:1.3",
@@ -145,7 +145,7 @@
   "ibi": "quod autem non est",
   "lectio": "2.7",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2",
@@ -157,7 +157,7 @@
   "ibi": null,
   "lectio": "2.10",
   "broad": true,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1",
@@ -169,7 +169,7 @@
   "ibi": null,
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.1",
@@ -181,8 +181,8 @@
   "ibi": null,
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
-  "unsure": "The lemma, \"consequentiae vero fiunt secundum infrascriptum ordinem\", stands in 2.10.3, after an introductory count of the modals."
+  "unsure": "The lemma, \"consequentiae vero fiunt secundum infrascriptum ordinem\", stands in 2.10.3, after an introductory count of the modals.",
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.1.a1",
@@ -194,9 +194,9 @@
   "ibi": "consequentiae vero fiunt secundum infrascriptum ordinem",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
   "arg": true,
-  "unsure": "The four orders are the ancients' as Aristotle reports them (\"Formaverunt enim quatuor ordines modalium\"); listed as a counted series."
+  "unsure": "The four orders are the ancients' as Aristotle reports them (\"Formaverunt enim quatuor ordines modalium\"); listed as a counted series.",
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.1.a2",
@@ -208,8 +208,8 @@
   "ibi": null,
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
-  "arg": true
+  "arg": true,
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.1.a3",
@@ -221,8 +221,8 @@
   "ibi": null,
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
-  "arg": true
+  "arg": true,
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.1.a4",
@@ -234,8 +234,8 @@
   "ibi": null,
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
-  "arg": true
+  "arg": true,
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2",
@@ -247,7 +247,7 @@
   "ibi": "ergo impossibile",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.1",
@@ -259,7 +259,7 @@
   "ibi": "ergo impossibile et non impossibile",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2",
@@ -271,7 +271,7 @@
   "ibi": "necessarium autem",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.1",
@@ -283,7 +283,7 @@
   "ibi": "necessarium autem",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.1.1",
@@ -295,7 +295,7 @@
   "ibi": "necessarium autem",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.1.2",
@@ -307,7 +307,7 @@
   "ibi": "non enim est negatio eius",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.1.3",
@@ -319,7 +319,7 @@
   "ibi": "causa autem cur",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.1.4",
@@ -331,7 +331,7 @@
   "ibi": "aut certe impossibile est",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2",
@@ -343,7 +343,7 @@
   "ibi": "at vero neque necessarium",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.1",
@@ -355,7 +355,7 @@
   "ibi": "at vero neque necessarium",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.1.a1",
@@ -367,9 +367,9 @@
   "ibi": "at vero neque necessarium",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
   "arg": true,
-  "unsure": "\"Ground\" for \"motivum\"."
+  "unsure": "\"Ground\" for \"motivum\".",
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.1.a1.1",
@@ -381,7 +381,7 @@
   "ibi": "at vero neque necessarium esse, neque necessarium non esse",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.1.a1.2",
@@ -393,7 +393,7 @@
   "ibi": "illi enim",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.1.a1.2.1",
@@ -405,8 +405,8 @@
   "ibi": "cum dico, possibile esse",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
-  "unsure": "A pair inside the exposition of a minor premise: \"primum horum explanans ... Quoad secundum vero subdit\". Perhaps too fine for a part."
+  "unsure": "A pair inside the exposition of a minor premise: \"primum horum explanans ... Quoad secundum vero subdit\". Perhaps too fine for a part.",
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.1.a1.2.2",
@@ -418,8 +418,8 @@
   "ibi": "Si vero dicas",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
-  "unsure": "See the member before it."
+  "unsure": "See the member before it.",
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.1.a1.3",
@@ -431,7 +431,7 @@
   "ibi": "relinquitur ergo",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.1.a2",
@@ -443,8 +443,8 @@
   "ibi": "hoc enim verum est",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan",
-  "arg": true
+  "arg": true,
+  "by": "Cajetan"
  },
  {
   "id": "P:2.1.2.2.2.2",
@@ -456,6 +456,6 @@
   "ibi": "sequuntur enim",
   "lectio": "2.10",
   "broad": false,
-  "author": "Cajetan"
+  "by": "Cajetan"
  }
 ]

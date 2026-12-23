@@ -8,8 +8,8 @@
   "first": "3.4.1",
   "ibi": "primo autem de figura",
   "lectio": "3.4",
-  "author": "Anonymous",
-  "broad": true
+  "broad": true,
+  "by": "Anonymous"
  },
  {
   "id": "P:1.1",
@@ -20,8 +20,8 @@
   "first": "3.4.1",
   "ibi": null,
   "lectio": "3.4",
-  "author": "Anonymous",
-  "broad": false
+  "broad": false,
+  "by": "Anonymous"
  },
  {
   "id": "P:1.1.1",
@@ -32,8 +32,8 @@
   "first": "3.4.1",
   "ibi": null,
   "lectio": "3.4",
-  "author": "Anonymous",
-  "broad": false
+  "broad": false,
+  "by": "Anonymous"
  },
  {
   "id": "P:1.1.1.1",
@@ -44,8 +44,8 @@
   "first": "3.4.1",
   "ibi": null,
   "lectio": "3.4",
-  "author": "Anonymous",
-  "broad": false
+  "broad": false,
+  "by": "Anonymous"
  },
  {
   "id": "P:1.1.1.2",
@@ -56,9 +56,9 @@
   "first": "3.4.2",
   "ibi": "fit quidem igitur",
   "lectio": "3.4",
-  "author": "Anonymous",
   "broad": false,
-  "unsure": "The next lemma (3.4.3, the cloud's position towards the star) has no number, and stays in this part; it may be a third member."
+  "unsure": "The next lemma (3.4.3, the cloud's position towards the star) has no number, and stays in this part; it may be a third member.",
+  "by": "Anonymous"
  },
  {
   "id": "P:1.1.2",
@@ -69,8 +69,8 @@
   "first": "3.4.4",
   "ibi": "undique autem",
   "lectio": "3.4",
-  "author": "Anonymous",
-  "broad": false
+  "broad": false,
+  "by": "Anonymous"
  },
  {
   "id": "P:1.1.3",
@@ -81,8 +81,8 @@
   "first": "3.4.5",
   "ibi": "oportet autem",
   "lectio": "3.4",
-  "author": "Anonymous",
-  "broad": false
+  "broad": false,
+  "by": "Anonymous"
  },
  {
   "id": "P:1.2",
@@ -93,8 +93,8 @@
   "first": "3.4.6",
   "ibi": "saepius autem",
   "lectio": "3.4",
-  "author": "Anonymous",
-  "broad": false
+  "broad": false,
+  "by": "Anonymous"
  },
  {
   "id": "P:2",
@@ -105,9 +105,9 @@
   "first": "4.9.1",
   "ibi": null,
   "lectio": "4.9",
-  "author": "Anonymous",
   "broad": true,
-  "unsure": "The lecture announces no division; its four lemmas are in the notes. The last two terms of the heading come from 4.9.4 and 4.9.5."
+  "unsure": "The lecture announces no division; its four lemmas are in the notes. The last two terms of the heading come from 4.9.4 and 4.9.5.",
+  "by": "Anonymous"
  },
  {
   "id": "P:2.1",
@@ -118,9 +118,9 @@
   "first": "4.9.2",
   "ibi": null,
   "lectio": "4.9",
-  "author": "Anonymous",
   "broad": false,
-  "unsure": "A counted series, not a numbered member of a division; made a part so that the signs have what they are signs of above them."
+  "unsure": "A counted series, not a numbered member of a division; made a part so that the signs have what they are signs of above them.",
+  "by": "Anonymous"
  },
  {
   "id": "P:2.1.a1",
@@ -131,9 +131,9 @@
   "first": "4.9.2",
   "ibi": null,
   "lectio": "4.9",
-  "author": "Anonymous",
   "broad": false,
-  "arg": true
+  "arg": true,
+  "by": "Anonymous"
  },
  {
   "id": "P:2.1.a2",
@@ -144,9 +144,9 @@
   "first": "4.9.2",
   "ibi": null,
   "lectio": "4.9",
-  "author": "Anonymous",
   "broad": false,
-  "arg": true
+  "arg": true,
+  "by": "Anonymous"
  },
  {
   "id": "P:2.1.a3",
@@ -157,8 +157,8 @@
   "first": "4.9.2",
   "ibi": null,
   "lectio": "4.9",
-  "author": "Anonymous",
   "broad": false,
-  "arg": true
+  "arg": true,
+  "by": "Anonymous"
  }
 ]

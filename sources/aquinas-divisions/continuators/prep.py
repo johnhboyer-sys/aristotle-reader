@@ -5,12 +5,14 @@ with the same numbering of books, lectures, and paragraphs as its Aquinas. The p
 tracked: only what the outlines quote is kept here) and each must match its sha256 below, so that the outlines are
 always checked against the text they were drafted from. The text is read by ../../aquinas-latin/build.py's own reader.
 
-in/<Work>.json: {k, lectio, la, author, ct_id}. k is "lib.lectio.n" (Mete "lib.cap.n"), going on from Aquinas's keys
+in/<Work>.json: {k, lectio, la, by, ct_id}. k is "lib.lectio.n" (Mete "lib.cap.n"), going on from Aquinas's keys
 in ../in/<Work>.json. Two exceptions:
 - Mete II.10: the last words of the lecture, from the middle of a paragraph of Aquinas, are "2.10.6b".
 - Cael: CT and aquinas.cc both print Peter's text as eight unbroken paragraphs, one a chapter. They are cut here before
   each sentence that takes up a lemma ("Deinde cum dicit", "Consequenter cum dicit", ...). The numbers are ours:
-  "3.c8.1", where c8 is CT's chapter 8 of Book III.
+  "3.ch4.1", where ch4 is aquinas.cc's chapter (and ../lectures.json's); CT calls the same one Book III, chapter 8. To point to
+  a place, use the chapter and the quoted words: the last number is only the count of our cuts, not a lecture or a paragraph
+  of Peter's.
 in/<Work>.txt: a reading aid, as ../prep.py makes it.
 With --compare (slow, so run the works side by side): how its words agree with aquinas.cc's Latin (../../aquinas-latin/continuations/<Work>.json).
 """
@@ -30,6 +32,7 @@ AUTHOR = {'Int': 'Cajetan', 'Cael': 'Peter of Auvergne', 'Pol': 'Peter of Auverg
 PAGES = {'Int': ['xpe'], 'Cael': ['xcm'], 'Pol': ['xpo03', 'xpo04', 'xpo05', 'xpo06', 'xpo07'], 'GC': ['xgc'],
          'Mete': ['xme210', 'xme216']}   # xme213 is the printed text of II.13-15, where Aquinas's own is now known
 SHA = json.loads((HERE / 'ct-sha256.json').read_text()) if (HERE / 'ct-sha256.json').exists() else {}
+CHAPTER = {(3, 8): '3.ch4', (3, 9): '3.ch5', (3, 10): '3.ch6', (3, 11): '3.ch7', (3, 12): '3.ch8', (4, 1): '4.ch2', (4, 2): '4.ch3', (4, 3): '4.ch6'}   # CT's to aquinas.cc's
 LEMMA = re.compile(r'(?<=[.?!])\s+(?=(?:Deinde|Consequenter|Postea) (?:cum dicit|cum ait|ibi))')
 
 
@@ -71,7 +74,7 @@ def main():
             loc = r['loc']
             b = loc.get('l', loc.get('cap'))
             if w == 'Cael':
-                lec = f"{loc['lib']}.c{b}"
+                lec = CHAPTER[loc['lib'], b]
                 for n, piece in enumerate(LEMMA.split(r['la']), 1):
                     paras.append({'k': f'{lec}.{n}', 'lectio': lec, 'la': piece.strip()})
             else:
@@ -80,9 +83,14 @@ def main():
                 paras.append({'k': f"{lec}.{loc.get('n') or 1}{tail}", 'lectio': lec, 'la': r['la']})   # no n: a lecture of one paragraph
             paras[-1]['ct_id'] = r['ct_id']
         for p in paras:
-            p['author'] = AUTHOR[w]
+            p['by'] = AUTHOR[w]
         if len({p['k'] for p in paras}) != len(paras):
             sys.exit(f'{w}: a key used twice')
+        who = {x['k']: x['authors'] for x in json.load(open(HERE.parent / 'lectures.json'))[w]}
+        wrong = [p['k'] for p in paras if AUTHOR[w] not in who.get(p['lectio'], [])]
+        missing = [k for k, a in who.items() if AUTHOR[w] in a and k not in {p['lectio'] for p in paras}]
+        if wrong or missing:
+            sys.exit(f'{w}: not as ../lectures.json has it: {wrong[:5]} {missing[:5]}')
         theirs = {p['k'] for p in json.load(open(HERE.parent / f'in/{w}.json'))} if (HERE.parent / f'in/{w}.json').exists() else set()
         if theirs & {p['k'] for p in paras}:
             sys.exit(f"{w}: a key also used for Aquinas: {sorted(theirs & {p['k'] for p in paras})[:3]}")
