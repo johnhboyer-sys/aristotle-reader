@@ -1,0 +1,909 @@
+[
+ {
+  "n": "1397a10",
+  "i": 43,
+  "w": "for instance self-control is",
+  "rule": "R1",
+  "why": "οἷον ὅτι = for instance",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397a15",
+  "i": 93,
+  "w": "it is not fitting",
+  "rule": "R1",
+  "why": "οὐδ' = not, with \"it is\" opening the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397a20",
+  "i": 135,
+  "w": "Another topic is derived",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397a25",
+  "i": 225,
+  "w": "between having ordered and",
+  "rule": "R1",
+  "why": "κελεῦσαι = having ordered, stepping back over \"between\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397a30",
+  "i": 307,
+  "w": "at your hands Wherefore",
+  "rule": "R2",
+  "why": "ὑπὸ σοῦ = at your hands, end of the previous clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397b1",
+  "i": 331,
+  "w": "to do so and",
+  "rule": "R3",
+  "why": "11/17 of 310-342",
+  "free": false,
+  "objection": {
+   "i": 323,
+   "w": "he who inflicts suffering",
+   "why": "ποιήσας = he who inflicts suffering; the fraction falls inside the tail of that phrase"
+  }
+ },
+ {
+  "n": "1397b5",
+  "i": 386,
+  "w": "And when Alphesiboea asked",
+  "rule": "R1",
+  "why": "ἐρομένης δὲ = And when Alphesiboea asked, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397b10",
+  "i": 464,
+  "w": "the judges should decide",
+  "rule": "R1",
+  "why": "κρίνεσθαι = the judges should decide",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397b15",
+  "i": 552,
+  "w": "a man who beats",
+  "rule": "R4",
+  "why": "τοὺς πλησίον comes after the man who beats his father; 3/22 of 548-576",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397b20",
+  "i": 604,
+  "w": "there is no question",
+  "rule": "R1",
+  "why": "μήτε μᾶλλον = there is no question of greater",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397b25",
+  "i": 673,
+  "w": "neither did Alexander in",
+  "rule": "R1",
+  "why": "καὶ Ἀχιλλέα Ἀλέξανδρος = neither did Alexander",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1397b30",
+  "i": 728,
+  "w": "Another topic is derived",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a1",
+  "i": 810,
+  "w": "they were told that",
+  "rule": "R3",
+  "why": "8/19 of 795-829",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a5",
+  "i": 883,
+  "w": "against Aristophon when he",
+  "rule": "R7",
+  "why": "Ἰφικράτης, then \"employed it\" (ἐχρήσατο) is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a10",
+  "i": 943,
+  "w": "anyone were to make",
+  "rule": "R1",
+  "why": "τοῦτό τις εἴπειεν = anyone were to make use; own and earlier words about equal after it, so no R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a15",
+  "i": 1029,
+  "w": "Another topic is derived",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a20",
+  "i": 1098,
+  "w": "and I myself am",
+  "rule": "R7",
+  "why": "πρᾶξαι = did, then \"something noble\" is earlier; next clause is καὶ ὅτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a25",
+  "i": 1159,
+  "w": "declaring that it was",
+  "rule": "R1",
+  "why": "ἔφη = declaring",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398a30",
+  "i": 1232,
+  "w": "Another from division For",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398b1",
+  "i": 1276,
+  "w": "argued that in matters",
+  "rule": "R3",
+  "why": "9/16 of 1261-1286",
+  "free": false,
+  "objection": {
+   "i": 1280,
+   "w": "of parentage women always",
+   "why": "τῶν τέκνων = of parentage; the fraction falls inside \"is argued\""
+  }
+ },
+ {
+  "n": "1398b5",
+  "i": 1321,
+  "w": "was its father Thettaliscus",
+  "rule": "R1",
+  "why": "τὸν υἱόν = was its father",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398b10",
+  "i": 1379,
+  "w": "we must not entrust",
+  "rule": "R1",
+  "why": "οὐ χρηστέον = we must not entrust; ἀλλοτρίαν alone is late, too little follows for R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398b15",
+  "i": 1440,
+  "w": "by no means a",
+  "rule": "R1",
+  "why": "ἥκιστα φιλόλογοι = by no means a people fond of learning",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398b20",
+  "i": 1510,
+  "w": "the city flourished Another",
+  "rule": "R2",
+  "why": "πόλις = the city; nothing of the line follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398b25",
+  "i": 1589,
+  "w": "to contradict for instance",
+  "rule": "R1",
+  "why": "ἐναντίον κρίνειν = to contradict",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1398b30",
+  "i": 1646,
+  "w": "have so decided for",
+  "rule": "R2",
+  "why": "οὕτω κεκρίκασιν = have so decided",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a1",
+  "i": 1700,
+  "w": "as his father's meaning",
+  "rule": "R3",
+  "why": "27/62 of 1668-1740",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a5",
+  "i": 1741,
+  "w": "for at any rate",
+  "rule": "R6",
+  "why": "Κόνων γοῦν = for at any rate Conon, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a10",
+  "i": 1803,
+  "w": "recognized by the city",
+  "rule": "R1",
+  "why": "ὧν ἡ πόλις νομίζει = recognized by the city; only τετίμηκεν is late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a15",
+  "i": 1857,
+  "w": "and by the good",
+  "rule": "R7",
+  "why": "κακόν = the evil, then \"of being envied\" is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a20",
+  "i": 1931,
+  "w": "and one has to",
+  "rule": "R7",
+  "why": "ἢ ἀποτρέπειν δέῃ, then \"in regard to two opposites\" is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a25",
+  "i": 2007,
+  "w": "speak in public for",
+  "rule": "R2",
+  "why": "δημηγορεῖν = speak in public",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a30",
+  "i": 2074,
+  "w": "Again since men do",
+  "rule": "R1",
+  "why": "ἄλλος, ἐπειδὴ = Again, since",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399a35",
+  "i": 2135,
+  "w": "Another topic is derived",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b1",
+  "i": 2179,
+  "w": "are boys Similarly Theodectes",
+  "rule": "R3",
+  "why": "34/55 of 2135-2205",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b5",
+  "i": 2219,
+  "w": "Another topic consists in",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b10",
+  "i": 2283,
+  "w": "one or other of",
+  "rule": "R5",
+  "why": "four closing words, 11 earlier words follow; 8/12 of 2270-2289",
+  "free": false,
+  "objection": {
+   "i": 2290,
+   "w": "You are about to",
+   "why": "the fraction falls inside the earlier line's phrase; the line's own next sentence starts here"
+  }
+ },
+ {
+  "n": "1399b15",
+  "i": 2339,
+  "w": "Another topic is derived",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b20",
+  "i": 2429,
+  "w": "Another topic consists in",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b25",
+  "i": 2503,
+  "w": "they may suffer more",
+  "rule": "R1",
+  "why": "λάβωσιν = they may suffer",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b30",
+  "i": 2553,
+  "w": "not to do him",
+  "rule": "R7",
+  "why": "Ὀδυσσέα, then \"before all others\" (προείλετο) is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1399b35",
+  "i": 2600,
+  "w": "are the reasons which",
+  "rule": "R1",
+  "why": "ἐστιν ἃ = are the reasons which",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400a1",
+  "i": 2650,
+  "w": "and dissuade from their",
+  "rule": "R3",
+  "why": "44/48 of 2598-2654",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400a5",
+  "i": 2686,
+  "w": "Another topic is derived",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400a10",
+  "i": 2773,
+  "w": "against the law being",
+  "rule": "R1",
+  "why": "τοῦ νόμου = against the law",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400a15",
+  "i": 2828,
+  "w": "Another topic appropriate to",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400a20",
+  "i": 2881,
+  "w": "prove that I have",
+  "rule": "R1",
+  "why": "ἀποδεῖξαι = prove",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400a25",
+  "i": 2940,
+  "w": "for there must be",
+  "rule": "R1",
+  "why": "ἔστιν γάρ τι = for there must be a reason",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400a30",
+  "i": 3003,
+  "w": "Another topic is derived",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400a35",
+  "i": 3073,
+  "w": "declared that it was",
+  "rule": "R1",
+  "why": "ἐνδέχεσθαι ἔφη = declared that it was",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b1",
+  "i": 3132,
+  "w": "this has not been",
+  "rule": "R3",
+  "why": "3/9 of 3126-3144",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b5",
+  "i": 3181,
+  "w": "Another topic when something",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b10",
+  "i": 3274,
+  "w": "For instance in the",
+  "rule": "R1",
+  "why": "οἷον = For instance",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b15",
+  "i": 3339,
+  "w": "she had done the",
+  "rule": "R2",
+  "why": "θάτερον ἐποίησεν = she had done the other",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b20",
+  "i": 3393,
+  "w": "Conon used to call",
+  "rule": "R1",
+  "why": "Κόνων = Conon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b25",
+  "i": 3471,
+  "w": "and Chaeremon of Pentheus",
+  "rule": "R1",
+  "why": "καὶ ὡς Χαιρήμων = and Chaeremon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b30",
+  "i": 3524,
+  "w": "demonstrative those are specially",
+  "rule": "R7",
+  "why": "συλλογισμῶν, then \"whether refutative or\" is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1400b35",
+  "i": 14,
+  "w": "real but only apparent",
+  "rule": "R1",
+  "why": "εἶναι = real (the second one)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401a1",
+  "i": 33,
+  "w": "syllogism Now of the",
+  "rule": "R3",
+  "why": "31/32 of 0-33",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401a5",
+  "i": 82,
+  "w": "this or that and",
+  "rule": "R1",
+  "why": "τὸ καὶ τό = this or that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401a10",
+  "i": 147,
+  "w": "He saved some avenged",
+  "rule": "R7",
+  "why": "λέγειν = to state, then \"the heads of several syllogisms\" is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401a15",
+  "i": 210,
+  "w": "namely the mysteries or",
+  "rule": "R6",
+  "why": "τὰ γὰρ μυστήρια = namely, the mysteries, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401a20",
+  "i": 248,
+  "w": "or were to say",
+  "rule": "R1",
+  "why": "ἢ ὅτι = or were to say that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401a25",
+  "i": 305,
+  "w": "has a double meaning",
+  "rule": "R2",
+  "why": "λέγεται = has a (double) meaning",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401a30",
+  "i": 385,
+  "w": "knows the letters one",
+  "rule": "R1",
+  "why": "ἐπιστάμενον = knows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401a35",
+  "i": 475,
+  "w": "Polycrates said of Thrasybulus",
+  "rule": "R1",
+  "why": "Πολυκράτους = Polycrates",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401b1",
+  "i": 527,
+  "w": "this in fact is",
+  "rule": "R3",
+  "why": "15/20 of 502-534",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401b5",
+  "i": 603,
+  "w": "exaggerates the supposed fact",
+  "rule": "R1",
+  "why": "οὐκ ἐποίησεν is not rendered; αὐξήσῃ = exaggerates",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401b10",
+  "i": 669,
+  "w": "this argument also is",
+  "rule": "R2",
+  "why": "καὶ τοῦτο = this argument also",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401b15",
+  "i": 735,
+  "w": "derived from accident for",
+  "rule": "R1",
+  "why": "διὰ τὸ συμβεβηκός = derived from accident",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401b20",
+  "i": 811,
+  "w": "Another fallacy is that",
+  "rule": "R1",
+  "why": "ἄλλος = Another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401b25",
+  "i": 886,
+  "w": "sing and dance in",
+  "rule": "R4",
+  "why": "ἐν τοῖς ἱεροῖς comes after the poor sing and dance; 4/22 of 883-897",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401b30",
+  "i": 940,
+  "w": "taking what is not",
+  "rule": "R1",
+  "why": "ἀναίτιον ὡς αἴτιον = taking what is not the cause for the cause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1401b35",
+  "i": 1012,
+  "w": "For instance Alexander Paris",
+  "rule": "R1",
+  "why": "οἷον = For instance",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a1",
+  "i": 1055,
+  "w": "the first time for",
+  "rule": "R3",
+  "why": "6/7 of 1036-1057",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a5",
+  "i": 1125,
+  "w": "For instance in Dialectic",
+  "rule": "R7",
+  "why": "συλλογισμός, then \"arises as the result ... case\" is earlier; new sentence is οἷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a10",
+  "i": 1196,
+  "w": "Agathon says One might",
+  "rule": "R1",
+  "why": "Ἀγάθων λέγει = Agathon says",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a15",
+  "i": 1252,
+  "w": "but as in the",
+  "rule": "R1",
+  "why": "ἀλλ' ὥσπερ = but as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a20",
+  "i": 1347,
+  "w": "for instance if he",
+  "rule": "R7",
+  "why": "ᾖ = he is, then \"likely to be guilty\" is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a25",
+  "i": 1433,
+  "w": "Wherefore men were justly",
+  "rule": "R1",
+  "why": "ἐντεῦθεν = Wherefore",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a30",
+  "i": 0,
+  "w": "Next to what has",
+  "rule": "R6",
+  "why": "ἐχόμενον τῶν εἰρημένων = Next to what has been said; εἴρηται is rendered at the end of chapter 24",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402a35",
+  "i": 52,
+  "w": "is brought as shown",
+  "rule": "R1",
+  "why": "φέρονται = is brought",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402b1",
+  "i": 98,
+  "w": "that love is good",
+  "rule": "R3",
+  "why": "10/17 of 85-106",
+  "free": false,
+  "objection": {
+   "i": 92,
+   "w": "the enthymeme was intended",
+   "why": "τὸ ἐνθύμημα = the enthymeme; the fraction falls on the earlier line's \"love\""
+  }
+ },
+ {
+  "n": "1402b5",
+  "i": 149,
+  "w": "that the good man",
+  "rule": "R1",
+  "why": "ὅτι = that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402b10",
+  "i": 227,
+  "w": "that one should make",
+  "rule": "R1",
+  "why": "ὅτι = that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402b15",
+  "i": 290,
+  "w": "Conclusions are drawn from",
+  "rule": "R1",
+  "why": "τὰ μὲν συνηγμένα = Conclusions are drawn",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402b20",
+  "i": 358,
+  "w": "the particular whether true",
+  "rule": "R1",
+  "why": "τοῦ ἐν μέρει = the particular",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402b25",
+  "i": 432,
+  "w": "the defendant always has",
+  "rule": "R1",
+  "why": "ἀπολογούμενον = the defendant",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402b30",
+  "i": 502,
+  "w": "thinks if the refutation",
+  "rule": "R1",
+  "why": "οἴεται = thinks",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1402b35",
+  "i": 592,
+  "w": "This will be attained",
+  "rule": "R1",
+  "why": "τοῦτο = This",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a1",
+  "i": 640,
+  "w": "the greater the number",
+  "rule": "R3",
+  "why": "5/11 of 634-646",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a5",
+  "i": 670,
+  "w": "Analytics that no sign",
+  "rule": "R2",
+  "why": "Ἀναλυτικῶν = Analytics; the line has no next sentence for R5 or R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a10",
+  "i": 754,
+  "w": "similar to those cited",
+  "rule": "R1",
+  "why": "ὅμοιον = similar",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a15",
+  "i": 841,
+  "w": "for by means of",
+  "rule": "R7",
+  "why": "τοῦτο = the argument, then \"at once becomes irrefutable\" is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a20",
+  "i": 44,
+  "w": "just as others serve",
+  "rule": "R1",
+  "why": "ὥσπερ καὶ = just as others",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a25",
+  "i": 95,
+  "w": "of a different kind",
+  "rule": "R1",
+  "why": "εἶδός τι ἄλλο = of a different kind",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a30",
+  "i": 180,
+  "w": "they bring forward enthymemes",
+  "rule": "R4",
+  "why": "ὅτι οὐκ ἔστιν comes after they bring forward enthymemes; 0/8",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403a35",
+  "i": 259,
+  "w": "for examples maxims enthymemes",
+  "rule": "R1",
+  "why": "ὑπὲρ = for",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1403b1",
+  "i": 261,
+  "w": "maxims enthymemes and what",
+  "rule": "R3",
+  "why": "18/40 of 236-291",
+  "free": false,
+  "objection": null
+ }
+]
