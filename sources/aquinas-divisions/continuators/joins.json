@@ -191,6 +191,43 @@
   ]
  },
  "Pol": {
+  "add": [
+   {
+    "why": "Announced in the first run; its members are the top parts of the run on Book V.",
+    "node": {
+     "id": "P:V",
+     "parent": "P1:3",
+     "en": "The corruption and preservation of polities",
+     "la": "Secundo ostendit ex quibus corrumpuntur et salvantur, in principio quinti libri",
+     "said": "3.13.1",
+     "first": "5.1.1",
+     "ibi": "de aliis quidem",
+     "lectio": "5.1",
+     "broad": true,
+     "by": "Peter of Auvergne"
+    }
+   }
+  ],
+  "within": [
+   {
+    "part": "P3:1",
+    "under": "P:V",
+    "why": "First member of the division of Book V (5.1.1)."
+   },
+   {
+    "part": "P3:2",
+    "under": "P:V",
+    "why": "Second member of the division of Book V (5.1.1)."
+   },
+   {
+    "part": "P2:1",
+    "under": "P1:3.1",
+    "k": "3.13.1",
+    "la": "In secunda determinat de aliis, in principio quarti libri",
+    "ibi": "in omnibus artibus",
+    "why": "The other polities are the second member of the polities each in itself, after kingship."
+   }
+  ],
   "takes_up": [
    {
     "part": "P1:1",
@@ -210,6 +247,12 @@
     "aquinas": "2.2.2.1.q2.1",
     "k": "3.13.1",
     "la": "hic prosequitur de unaquaque ipsarum"
+   },
+   {
+    "part": "P4:1.2",
+    "aquinas": "2.2.2.q2.1",
+    "k": "6.1.1",
+    "la": "in secunda parte ex quibus et quomodo respublica optima et recta in principio septimi"
    }
   ],
   "differs": [
@@ -236,6 +279,14 @@
     "k": "3.13.1",
     "theirs": "In prima determinat de optima politia, scilicet de regno",
     "note": "For Aquinas the polities one by one begin with Book IV. For Peter they begin in Book III, with kingship, and Book IV is their second member."
+   },
+   {
+    "aquinas": "2.2.2.q2.1",
+    "his_k": "3.1.1",
+    "his": "in secunda docet qualiter optima politia sit instituenda",
+    "k": "6.1.1",
+    "theirs": "Et primo declarat ex quibus et quomodo instituendae sunt respublicae transgressae",
+    "note": "Aquinas sets the institution of the best polity (Books VII and VIII) over against the whole of Books III to VI. Peter makes the institution of polities one part, in two members: the deviant polities in Book VI, and the best in Books VII and VIII."
    }
   ]
  }

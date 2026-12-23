@@ -10,7 +10,7 @@ B | Preservation of tyranny by relaxing it | Secundo modum, qui est per remissio
             P | Accounts to be rendered of receipts and expenses | Et primo facit hoc | 12.3
             P | Removal of a doubt: whether money will fail the tyrant | Secundo removet dubium | 12.3 | 12.4 | nec erit ei
           P | Receipt of revenues | Tertio ostendit quid circa receptionem | 12.2 | 12.5 | deinde redditur
-        P | Conduct as to company with others | Secundo qualiter quo ad conversationes | 12.2 | 12.6 | et oportet autem
+        P | Conduct as to dealings with others | Secundo qualiter quo ad conversationes | 12.2 | 12.6 | et oportet autem
           P | Conduct toward the citizens | Et primo in comparatione ad cives | 12.6
             P | Exterior acts | Primo ostendit qualiter salvatur per comparationem bene se habens quantum ad actus exteriores | 12.6
               P | Exterior acts as to the tyrant's own person | Primo facit quod dictum est quantum ad personam propriam | 12.6
@@ -54,3 +54,5 @@ N | mismatch | 12.17 | ostendit quid maxime observandum quantum ad iniurias | A 
 N | mismatch | 12.20 | Secundo cum dicit, praeterea egregios viros per familiaritatem sibi et cetera adiungit quaedam | The part opens at 5.12.21 with "adhuc autem insignes".
 N | mismatch | 12.23 | equidem omnibus declarat quae istarum rerumpublicarum sunt brevis durationis per se | The second member announced at 5.8.1 with the lemma "atqui omnium"; it opens here with "equidem omnibus".
 N | closing | 12.27 | Et tunc recapitulat; et dicit quod quae sint principia et causae quibus corrumpantur respublicae et monarchiae | Closing recapitulation of the whole teaching on corruption and preservation, not announced.
+N | mismatch | 12.6 | Secundo cum dicit, insuper non, quantum ad actus exteriores in quibus est iustitia vel iniustitia | The lemmas announced here and at 5.12.10 differ from those where the parts open: "insuper non", "adhuc autem" (5.12.7); "eodemque modo", "similiter autem" (5.12.8); "videri etiam oportet", "adhuc autem" (5.12.11).
+N | mismatch | 12.3 | Secundo removet dubium, ibi, nec erit ei | The part opens at 5.12.4 with "non oportet".
