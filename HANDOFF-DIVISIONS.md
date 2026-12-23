@@ -63,6 +63,13 @@ Then the 375 cards. The cards page offers the 354 plainly right ones work by wor
 - **Question 3, answer A, keeps** the closings he counts in a division, and Metaphysics 1.9.12, which he does not count but divides himself.
 - **Some findings change with an answer** (`when` in `findings.json`). `Phys-1#10` and `Mete#9` fall away under 1A or 1C, and 23 more fall away or shrink under 1C.
 
+## A De anima ruling that bears on this track
+
+On 2026-12-23 the coordinating session reported that John had ruled, for now, on seventeen De anima passages with no part of their own in Aquinas's division: they stay inside the part before them, with no new headings. Nine open with a pointer ("cum dicit") that was never announced; most of the rest are closing summaries. The ruling is not about these eleven works and is not applied to them. If John extends it:
+
+- Question 3, answer A, agrees with it, except for Metaphysics 1.9.12. Answer B does not.
+- The drafts often make a part from a pointer alone, since `BRIEF.md` lets "cum dicit" mark where a part begins. A rough search finds 138 parts quoted only from the place where they open: Meta 59, Phys 27, Cael 13, APo 11, Mete 9, Sens 6, Pol 5, EN 4, GC 3, and Int 1. These are candidates. Some may be announced earlier, and none has been read for this.
+
 ## What was tested, and what was not
 
 - The mechanism: 8 good cases applied, 30 bad ones refused, each for the reason expected, with no file written.
