@@ -1,4 +1,5 @@
-"""The new headings as entries that ../structure.py can apply: python3 -I ready.py -> ready.json. Run it after merge.py.
+"""The new headings as entries that ../structure.py can apply: python3 -I ready.py -> ready.json. Run it after short/merge.py: it takes
+the shorter headings John chose the manner of (short/headings.json), not the longer ones here.
 
 One entry to a work, "headings-Phys", with a step for each heading. If question 5 is answered, the heading takes the word it
 chooses. Nothing here is applied until ../applied.json names it, with John's ruling.
@@ -18,7 +19,7 @@ def word(text, answer):
 
 
 def main():
-    new = json.load(open(H / 'headings.json', encoding='utf-8'))
+    new = json.load(open(H / 'short/headings.json', encoding='utf-8'))
     questions = json.load(open(H.parent / 'questions.json', encoding='utf-8'))
     out = []
     for w in dict.fromkeys(h['work'] for h in new):

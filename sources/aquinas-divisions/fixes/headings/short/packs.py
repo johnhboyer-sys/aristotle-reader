@@ -1,4 +1,5 @@
-"""Reading packs: python3 -I packs.py draft|read [share ...]. draft -> pack-<share>.txt; read (after out-<share>.json) -> read-<share>.txt."""
+"""Reading packs: python3 -I packs.py draft|read|outside [share ...]. draft -> pack-<share>.txt; read (after out-<share>.json) -> read-<share>.txt;
+outside (after merge.py) -> outside/items-<share>.txt, with the joined wording, for a model of another family."""
 import json
 import sys
 from pathlib import Path
@@ -23,6 +24,8 @@ def main(kind, names):
         c = {}
         for f in H.glob('out-*.json') if kind == 'read' else []:
             c.update({(e['work'], e['id']): e['c'] for e in json.load(open(f, encoding='utf-8'))})
+        if kind == 'outside':
+            c = {(e['work'], e['id']): e['new'] for e in json.load(open(H / 'headings.json', encoding='utf-8'))}
         out, tree = [], {}
         for h in items:
             w = h['work']
@@ -48,13 +51,14 @@ def main(kind, names):
             fam = [m for m in ns if m['parent'] == n['parent']]
             kids = [m for m in ns if m['parent'] == n['id']]
             out.append('\n'.join([f'## {w} {n["id"]}  ({n["first"]})',
-                                  ('>> ' + c[w, n['id']]) if kind == 'read' else f'old: {n["en"]}',
+                                  ('>> ' + c[w, n['id']]) if kind != 'draft' else f'old: {n["en"]}',
                                   'above: ' + ' < '.join(up),
                                   'beside: ' + ' | '.join(('(this)' if m is n else say(m)) for m in fam),
                                   *(['below: ' + ' | '.join(say(m) for m in kids)] if kids else []),
                                   f'announced ({n["said"]}): {n["la"]}',
                                   f'Latin: {text[:1300]}{" …" if len(text) > 1300 else ""}']))
-        f = H / f'{"pack" if kind == "draft" else "read"}-{name}.txt'
+        f = H / {'draft': f'pack-{name}.txt', 'read': f'read-{name}.txt', 'outside': f'outside/items-{name}.txt'}[kind]
+        f.parent.mkdir(exist_ok=True)
         f.write_text('\n\n'.join(out) + '\n', encoding='utf-8')
         print(f.name, len(items), f.stat().st_size)
 

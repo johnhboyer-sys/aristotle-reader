@@ -1,6 +1,6 @@
 """The page of new headings: python3 -I page.py -> ../../page/headings/{index.html, headings.json} (not tracked).
 
-One entry for each new heading: the part above it, the heading now, the new one, and the Latin. It saves to its own database:
+One entry for each new heading (short/headings.json, the manner John chose): the part above it, the heading now, the new one, and the Latin. It saves to its own database:
 no/<key> {no: true|false} for each heading John turns down, ok/<work> {keys, at} for the rest of a work, taken together.
 """
 import importlib.util
@@ -15,7 +15,7 @@ spec.loader.exec_module(pg)
 
 
 def main():
-    new = json.load(open(H / 'headings.json', encoding='utf-8'))
+    new = json.load(open(H / 'short/headings.json', encoding='utf-8'))
     now = {(h['work'], h['id']): h['new'] for h in new}
     out = []
     for w, title in pg.WORKS:

@@ -1,0 +1,835 @@
+[
+ {
+  "work": "Meta",
+  "id": "M1:1.1.1.1.2.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:1.1.1.1.2.2.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.1.1.2.2.1.1.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.1.1.2.2.1.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.1.1.2.2.1.2.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.1.1.2.2.1.2.2.1.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.1.2.1.2.2.2.1.1.2.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.1.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.1.2.2.2.1.4.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.1.2.2.2.1.4.2.a3.q1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.1.3.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.1.1.2.2.1",
+  "verdict": "fault",
+  "why": "It says only that the question has two parts and names neither; the second, who best knows a thing with several causes, appears nowhere.",
+  "la": "quis maxime cognoscit rem illam eorum qui considerant illas causas?",
+  "better": "The question which science is wisdom, and who knows best"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.1.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.1.1.2.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.1.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.1.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.1.2.2.1",
+  "verdict": "fault",
+  "why": "It gives the number of answers and not the matter, and would fit any threefold question.",
+  "la": "utrum scilicet praeter omnia huiusmodi sit aliquid separatum, aut praeter quaedam eorum et non praeter alia, aut praeter nihil eorum",
+  "better": "Whether something is separate from all composites, some, or none"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.1.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.1.2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.1.1.1",
+  "verdict": "fault",
+  "why": "Men are only the example; the question is about all things in one species, so the heading is narrower than the part.",
+  "la": "utrum sit una substantia, id est forma omnium existentium in una specie, puta hominum",
+  "better": "Whether many, such as all men, share one form"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.1.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.1.3.2.1",
+  "verdict": "fault",
+  "why": "It names a premise as if it were the point, and does not mark the part as an argument, whose conclusion is that all things would be corruptible or all incorruptible.",
+  "la": "cum ex eisdem principiis idem sequatur effectus, videtur quod omnia vel sint corruptibilia, vel omnia sint incorruptibilia",
+  "better": "Argument that all would be corruptible or all incorruptible"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.1.3.2.3.1",
+  "verdict": "fault",
+  "why": "It says to whom a question is put and not what the question is.",
+  "la": "si ex eisdem principiis sunt omnia existentia, quare quaedam existentium naturaliter sunt sempiterna, quaedam vero corrumpantur",
+  "better": "The question why some things are eternal and others corrupted"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.1.3.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.1.3.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.2.3.a4.q1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.2.3.a4.q1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M1:2.2.2.1.2.2.3.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.1.2.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.1.2.3.2.2.1.1.1.6.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.1.2.3.2.2.1.2.2.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.1.2.3.2.2.1.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.1.2.3.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.1.1.1.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.1.1.1.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.1.2.1.1.2.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.1.2.2.2.2.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.1.2.2.2.2.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.2.1.1.2.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M2:0.2.2.1.2.2.1.2.1.2",
+  "verdict": "fault",
+  "why": "The part takes up three things, and the heading leaves out the second, the nature of being per accidens.",
+  "la": "quae est eius natura, et quae est eius causa; et ex his erit tertium manifestum, quare eius non potest esse scientia",
+  "better": "The source, nature, and unknowability of being per accidens"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.1.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.1.1.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.1.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.1.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.2",
+  "verdict": "fault",
+  "why": "It reports that the solution is expounded and does not name what this part adds, how the parts are prior and posterior to the whole.",
+  "la": "nondum enim ostenderat quomodo partes sunt priores et posteriores",
+  "better": "Order of parts to whole, applied to the question"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.1.2.3.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.2.3.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.1.2.2.3.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.1.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.1.2.2.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.1.2.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.1.2.1.1.4.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.2.1",
+  "verdict": "fault",
+  "why": "The part only raises the doubt, with two reasons for it, but the heading reads as the answer, and neither it nor its parent marks a doubt.",
+  "la": "Unde merito dubitatur quid est quod faciat definitionem hominis esse unam, et hominem cuius ratio est definitio",
+  "better": "Doubt about what makes definition and thing one"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.1.2.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.1.2.2.1.1.1",
+  "verdict": "fault",
+  "why": "It repeats its parent in other words and adds nothing of its own, such as the absurd results by which the opinion is refuted.",
+  "la": "ponit rationes contra praedictam positionem ducentes ad inconvenientia",
+  "better": "Absurd results if nothing can act unless acting"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.1.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.2.1",
+  "verdict": "fault",
+  "why": "It names a premise taken as manifest; what the part proves is that act is prior to potency.",
+  "la": "Sed sempiterna sunt priora corruptibilibus substantia et perfectione: hoc enim manifestum est. Ergo actus est potentia prior substantia et perfectione",
+  "better": "Act as prior, since nothing eternal is in potency"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M3:0.1.1.2.2.3.1.2.3.2.1.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.1.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.1.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:1.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.2.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.2.1.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.1.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.1.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.1.1.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.1.1.3.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.1.2.5",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.3.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.3.1.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.1.3.2.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.1.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.1.1.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.1.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.2.3.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.3.1.2.1",
+  "verdict": "fault",
+  "why": "The part only raises questions, which a later sibling solves, but the heading reads as the teaching itself.",
+  "la": "Primo movet quaestiones principaliter intentas",
+  "better": "Questions on how and what the first intellect understands"
+ },
+ {
+  "work": "Meta",
+  "id": "M4:2.2.2.2.2.1.2.3.2.2.2",
+  "verdict": "fine"
+ }
+]
