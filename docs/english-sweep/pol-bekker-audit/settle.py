@@ -22,6 +22,12 @@ FN = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]\]"); pos = {}
 for k in C:
     m = [x for x in WRE.finditer(FN.sub(lambda z: '\0' * len(z.group()), prose[k]))]; assert [low(x.group()) for x in m] == [low(w) for w in C[k]['words']], f'{k}: the source is not the text that was read'; pos[k] = [x.start() for x in m]
 X = {r: {x['n']: x for x in json.load(open(f'{A}/answers/x1-{r}.json'))} if os.path.exists(f'{A}/answers/x1-{r}.json') else {} for r in 'ab'}      # cross.py: numbers whose English stands in the chapter beside
+# numbers that fit the pattern the end check found, read again by two fresh readers (again.py, AGAIN.md) and by a third where those differ; their answers replace the first
+AG = {n for n in json.load(open(f'{A}/again.json'))} if os.path.exists(f'{A}/again.json') else set(); Z = {}
+for f in sorted(glob.glob(f'{A}/answers/[rq][0-9]*-[abc].json')): Z.setdefault(f[-6], {}).update({x['n']: x for x in json.load(open(f))})
+AG = {n for n in AG if n in F and all(n in Z.get(r, {}) for r in 'ab')} if '--partial' in sys.argv else {n for n in AG if n in F}
+assert all(n in Z.get(r, {}) for n in AG for r in 'ab'), 'a number to be read again has not been read twice'
+apart = [n for n in AG if n not in Z.get('c', {}) and (abs(Z['a'][n]['i'] - Z['b'][n]['i']) > 2 or not Z['a'][n]['settled'] or not Z['b'][n]['settled'])]; assert not apart, f'read again and still apart: {apart}'
 rows = []
 for t in T:
     n = t['bekker']; x = F[n]; y = third.get(n); a, b = x['a'], x['b']; col = n.endswith(('a1', 'b1')); obj = [z['objection'] for z in (a, b) if z.get('objection')]; bet = None; W = C[t['chapter']]['words']
@@ -34,6 +40,10 @@ for t in T:
             if any(abs(o['i'] - bet['i']) <= 2 for o in obj): i, rule, how, why, bet = bet['i'], 'R3, read', 'third with a reader against R3', bet['why'], None
             else: how = 'open R3'
     else: z = b if b['i'] == t['rules'] else a; i, rule, how, why = z['i'], z['rule'], 'two', z['why']
+    if n in AG:
+        p, q = Z['a'][n], Z['b'][n]; y = Z.get('c', {}).get(n)
+        z = y or (q if q['i'] == t['rules'] or q['i'] == i else p); i, rule, how, why, bet = z['i'], z['rule'], ('again, third' if y else 'again') if z['settled'] else 'unsettled', z['why'], z.get('better') or (None if y else p.get('better') or q.get('better'))
+        if bet and abs(bet['i'] - i) <= 2: bet = None
     ch = t['chapter']
     if n in X['a']:
         a, b = X['a'][n], X['b'][n]; assert abs(a['i'] - b['i']) <= 2, (n, 'the two readers of the chapter breaks differ'); g = a['i']; ch = [k for k in C if k[0] == ch[0] and C[k]['base'] <= g][-1]
