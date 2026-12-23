@@ -1,0 +1,603 @@
+[
+ {
+  "n": "324b25",
+  "i": 0,
+  "w": "Some philosophers think that",
+  "rule": "R1",
+  "why": "the opening Greek sentence has no English here, so the chapter's first word is the only place",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "324b30",
+  "i": 51,
+  "w": "and other transparent bodies",
+  "rule": "R1",
+  "why": "καὶ τῶν διαφανῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324b35",
+  "i": 132,
+  "w": "are in reciprocal symmetry'",
+  "rule": "R2",
+  "why": "the line opens by finishing the sentence, σύμμετροι πρὸς ἀλλήλους εἰσίν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a1",
+  "i": 145,
+  "w": "that applied to all",
+  "rule": "R3",
+  "why": "136 + round(5/18 x 33)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a5",
+  "i": 196,
+  "w": "a void with a",
+  "rule": "R2",
+  "why": "κενοῦ κεχωρισμένου closes the sentence; too few earlier words follow for R5 or R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a10",
+  "i": 294,
+  "w": "but not at others",
+  "rule": "R1",
+  "why": "τῇ δὲ μή",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a15",
+  "i": 366,
+  "w": "and so they assert",
+  "rule": "R6",
+  "why": "'they assert' (φασι) is this line's and opens the clause holding 'the universe'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a20",
+  "i": 451,
+  "w": "lunatic seems to be",
+  "rule": "R1",
+  "why": "μαινομένων; 'no' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a25",
+  "i": 510,
+  "w": "and passing-away or motion",
+  "rule": "R1",
+  "why": "οὔτε φθορὰν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a30",
+  "i": 590,
+  "w": "one on the contrary",
+  "rule": "R2",
+  "why": "ἕν finishes the clause; 'not' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a35",
+  "i": 664,
+  "w": "the genuinely-one on the",
+  "rule": "R1",
+  "why": "τοῦ κατ' ἀλήθειαν ἑνός; 'From' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b1",
+  "i": 692,
+  "w": "of the other philosophers",
+  "rule": "R3",
+  "why": "663 + round(21/58 x 79)",
+  "free": false,
+  "objection": {
+   "i": 687,
+   "w": "just as Empedocles and",
+   "why": "the fraction falls inside 'some of the other philosophers'; the line begins at ὥσπερ, 'just as'"
+  }
+ },
+ {
+  "n": "325b5",
+  "i": 743,
+  "w": "Empedocles too is practically",
+  "rule": "R7",
+  "why": "after 'solids' the words to the sentence end are the line before's (ὑπεισδυομένων)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b10",
+  "i": 813,
+  "w": "indivisible while the intervals",
+  "rule": "R2",
+  "why": "ἀδιαίρετα finishes the clause; 'to be' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b15",
+  "i": 866,
+  "w": "it is also obvious",
+  "rule": "R6",
+  "why": "φαίνεται is 'obvious', and its clause opens with 'it is'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b20",
+  "i": 956,
+  "w": "it is evident that",
+  "rule": "R1",
+  "why": "φανερὸν ὅτι, at the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b25",
+  "i": 1035,
+  "w": "Plato has set forth",
+  "rule": "R2",
+  "why": "γέγραφε Πλάτων finishes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b30",
+  "i": 1102,
+  "w": "Thus the 'comings-to-be' and",
+  "rule": "R6",
+  "why": "δὴ τούτων αἱ γενέσεις opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b35",
+  "i": 1172,
+  "w": "of 'indivisible solids' although",
+  "rule": "R1",
+  "why": "ἀδιαιρέτων στερεῶν, back over 'of'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a1",
+  "i": 1198,
+  "w": "digression I The Atomists",
+  "rule": "R3",
+  "why": "1166 + round(20/41 x 65)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a5",
+  "i": 1263,
+  "w": "for that being so",
+  "rule": "R5",
+  "why": "one word closes the sentence and eight words of the line before follow it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a10",
+  "i": 1322,
+  "w": "to which we must",
+  "rule": "R7",
+  "why": "after 'any indivisible' the words to 'heavier it is' are the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a15",
+  "i": 1406,
+  "w": "further not only is",
+  "rule": "R1",
+  "why": "μήν is 'further'; 'But' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a20",
+  "i": 1508,
+  "w": "it will also qua",
+  "rule": "R6",
+  "why": "the clause of 'also, qua chilled' opens with 'it will' (ποιήσει)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a25",
+  "i": 1577,
+  "w": "that there should be",
+  "rule": "R1",
+  "why": "τὸ ... εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a30",
+  "i": 1648,
+  "w": "the substance of all",
+  "rule": "R1",
+  "why": "ἡ φύσις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a35",
+  "i": 1741,
+  "w": "these characterized It is",
+  "rule": "R2",
+  "why": "ταῦτα finishes the question",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b1",
+  "i": 1759,
+  "w": "reals' i e causes",
+  "rule": "R3",
+  "why": "1743 + round(9/14 x 25)",
+  "free": false,
+  "objection": {
+   "i": 1763,
+   "w": "from which the phenomena",
+   "why": "the fraction splits 'original reals', the line before's ἀρχάς; συμβαινόντων is 'from which the phenomena result'"
+  }
+ },
+ {
+  "n": "326b5",
+  "i": 1832,
+  "w": "'being moved' qua that",
+  "rule": "R1",
+  "why": "ἄλλο δὲ κινούμενον, at the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b10",
+  "i": 1903,
+  "w": "it would suffer action",
+  "rule": "R6",
+  "why": "the clause that holds 'had' opens with πάσχοι τὸν αὐτὸν τρόπον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b15",
+  "i": 1983,
+  "w": "But further even if",
+  "rule": "R1",
+  "why": "Ἀλλὰ μὴν εἰ καὶ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b20",
+  "i": 2053,
+  "w": "it clearly follows that",
+  "rule": "R1",
+  "why": "δῆλον ὅτι; 'whence' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b25",
+  "i": 2145,
+  "w": "to advocate pores in",
+  "rule": "R1",
+  "why": "οὕτως λέγειν τοὺς πόρους",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b29",
+  "i": 0,
+  "w": "Let us explain the",
+  "rule": "R6",
+  "why": "the line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b30",
+  "i": 19,
+  "w": "suffering action and let",
+  "rule": "R2",
+  "why": "πάσχειν finishes the clause; 'let us explain' was moved to the front",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b35",
+  "i": 113,
+  "w": "in the metals there",
+  "rule": "R1",
+  "why": "ἐν τοῖς μεταλλευομένοις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327a1",
+  "i": 125,
+  "w": "the substance So long",
+  "rule": "R3",
+  "why": "98 + round(15/16 x 29)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327a5",
+  "i": 190,
+  "w": "the fire heats the",
+  "rule": "R1",
+  "why": "τὸ πῦρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327a10",
+  "i": 291,
+  "w": "this is false i",
+  "rule": "R1",
+  "why": "τοῦτο ψεῦδος; 'Since, however' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327a15",
+  "i": 377,
+  "w": "manner only viz by",
+  "rule": "R1",
+  "why": "τὸν τρόπον μόνον; 'this' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327a20",
+  "i": 427,
+  "w": "for it has passed",
+  "rule": "R6",
+  "why": "the clause of 'from the liquid' opens with 'it has passed' (γέγονεν)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327a25",
+  "i": 508,
+  "w": "either by the admixture",
+  "rule": "R1",
+  "why": "ἢ μιχθέντος τινὸς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327a30",
+  "i": 0,
+  "w": "But we have still",
+  "rule": "R1",
+  "why": "Λοιπὸν δὲ opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327a35",
+  "i": 79,
+  "w": "thing to be combined",
+  "rule": "R5",
+  "why": "four words close the sentence and nine of the line before follow 'according to some thinkers': 69 + round(6/10 x 16)",
+  "free": false,
+  "objection": {
+   "i": 83,
+   "w": "with another They argue",
+   "why": "the fraction splits 'one thing', the line before's; ἑτέρῳ is 'with another'"
+  }
+ },
+ {
+  "n": "327b1",
+  "i": 93,
+  "w": "constituents persist unaltered they",
+  "rule": "R3",
+  "why": "85 + round(5/50 x 80)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327b5",
+  "i": 151,
+  "w": "if both the combining",
+  "rule": "R1",
+  "why": "εἰ ἀμφοτέρων; 'even' is the line before's κἂν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327b10",
+  "i": 237,
+  "w": "are clear the difficulties",
+  "rule": "R1",
+  "why": "ὄντων φανερῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327b15",
+  "i": 319,
+  "w": "and thus fashioning the",
+  "rule": "R7",
+  "why": "after 'combining' comes the line before's 'with the wax'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327b20",
+  "i": 373,
+  "w": "'once upon a time",
+  "rule": "R1",
+  "why": "ποτὲ is the earliest of the line's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327b25",
+  "i": 438,
+  "w": "The compound may be-actually",
+  "rule": "R1",
+  "why": "ὄντος τοῦ γεγονότος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327b30",
+  "i": 518,
+  "w": "and 'white' persist nor",
+  "rule": "R1",
+  "why": "καὶ τὸ λευκόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "327b35",
+  "i": 583,
+  "w": "that perception fails to",
+  "rule": "R1",
+  "why": "ὥστε μὴ δῆλον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328a1",
+  "i": 604,
+  "w": "until any and every",
+  "rule": "R3",
+  "why": "564 + round(24/34 x 56)",
+  "free": false,
+  "objection": {
+   "i": 597,
+   "w": "Or ought we to",
+   "why": "the fraction falls inside 'not until any and every'; the line begins at ἢ οὔ, 'Or ought we to say No'"
+  }
+ },
+ {
+  "n": "328a5",
+  "i": 672,
+  "w": "any and every part",
+  "rule": "R1",
+  "why": "ὁτιοῦν μέρος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328a10",
+  "i": 765,
+  "w": "But we maintain that",
+  "rule": "R1",
+  "why": "Φαμὲν δ' opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328a15",
+  "i": 843,
+  "w": "sharp but not to",
+  "rule": "R2",
+  "why": "ὀξύ finishes the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328a20",
+  "i": 946,
+  "w": "those Which have the",
+  "rule": "R1",
+  "why": "ὅσων ἡ αὐτὴ ὕλη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328a25",
+  "i": 1031,
+  "w": "a large bulk of",
+  "rule": "R1",
+  "why": "μεγάλα; 'or' is the line before's καὶ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328a30",
+  "i": 1130,
+  "w": "out of its own",
+  "rule": "R1",
+  "why": "ἐκ τῆς αὑτοῦ φύσεως comes first in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328a35",
+  "i": 1203,
+  "w": "whereas this effect takes",
+  "rule": "R6",
+  "why": "the clause of 'in bulk' opens with this line's χρονίως τοῦτο δρᾷ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328b1",
+  "i": 1222,
+  "w": "susceptible materials those whose",
+  "rule": "R3",
+  "why": "1218 + round(2/14 x 25)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328b5",
+  "i": 1280,
+  "w": "Viscous liquids it is",
+  "rule": "R1",
+  "why": "ταῦτα opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328b10",
+  "i": 1352,
+  "w": "showing a slight tendency",
+  "rule": "R1",
+  "why": "φαίνεται, after the dash",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328b15",
+  "i": 1426,
+  "w": "the foregoing account that",
+  "rule": "R1",
+  "why": "τῶν εἰρημένων; 'from' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "328b20",
+  "i": 1510,
+  "w": "perception' On the contrary",
+  "rule": "R2",
+  "why": "αἴσθησιν finishes the sentence",
+  "free": false,
+  "objection": null
+ }
+]
