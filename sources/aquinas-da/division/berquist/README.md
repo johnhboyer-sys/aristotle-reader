@@ -29,6 +29,6 @@ The rule put to John: where Aristotle has a distinct prefatory remark, it goes u
 
 - Settled by it, and already placed so in `../../placement/`: 427b17, 428a19, 432b27, and 409a1 (where the two headings above "First argument", I.2.2.1.2.1 and I.2.2.1.2.1.1, begin with it). In `out-1.json` and `out-3.json` these still have their older starts; the placement files are what the pages are built from.
 - 414b3 and 432b15 fit the rule as they are. In each, Aristotle states the point first (414b1–2, 432b14–15) and the argument follows.
-- **Extended the same day.** The remark goes under the whole part even where Aquinas explains it within his first part. John: "Yes.", and then "But add note to double check when I have time". The twelve places it would move are in `REVISIT-opening-remarks.md`; none has been moved.
+- **Extended the same day.** The remark goes under the whole part even where Aquinas explains it within his first part. John: "Yes.", and then "But add note to double check when I have time". It stands for now. The twelve places it would move are in `REVISIT-opening-remarks.md`; none has been moved.
 - **Open: 409b25** (I.12, against Empedocles). It stays where it is until John rules on it.
 - **Not yet looked at by John:** 415b12 (II.7) has the same shape as 432b14–15, "That it is the last, is clear; for …" (ὅτι μὲν οὖν ὡς οὐσία, δῆλον· τὸ γὰρ αἴτιον …), but "First argument" begins there with its part. By the rule it would begin at τὸ γὰρ αἴτιον, later in the same line. Nothing was moved. Weaker cases are in `REVISIT-opening-remarks.md`.

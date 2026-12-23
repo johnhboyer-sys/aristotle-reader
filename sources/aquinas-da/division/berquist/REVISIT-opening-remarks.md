@@ -1,6 +1,6 @@
 # To revisit: opening remarks that Aquinas takes into his first part
 
-On 2026-12-23 John ruled that a distinct prefatory remark goes under the heading for the whole part, and the first part comes after it (see `README.md`, same date). The same day he extended it. The case was *Metaphysics* 1071b3–5, where Aquinas takes Aristotle's opening remark into his own first member ("Dicit ergo primo …"). Asked "Should the first part start at 'For substances are the first,' as your rule has it?", he answered "Yes.", and then "But add note to double check when I have time". He set no date.
+On 2026-12-23 John ruled that a distinct prefatory remark goes under the heading for the whole part, and the first part comes after it (see `README.md`, same date). The same day he extended it. The case was *Metaphysics* 1071b3–5, where Aquinas takes Aristotle's opening remark into his own first member ("Dicit ergo primo …"). Asked "Should the first part start at 'For substances are the first,' as your rule has it?", he answered "Yes.", and then "But add note to double check when I have time". The extension stands for now; John will double-check it, and set no date.
 
 So the remark goes under the heading for the whole part even where Aquinas explains it within his first part. **Nothing below has been moved.** In these places the whole part and its first part begin at the same words. They were placed that way because Aquinas gives one pointer for both, and nobody weighed the opening remark by itself.
 
