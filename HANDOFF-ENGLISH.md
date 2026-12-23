@@ -165,15 +165,21 @@ not deployed. Files: `docs/english-sweep/da-smith/`.
   fell on a paragraph, the printed numbers often do not. With Level columns on
   (the default) the two sides are as level as before, or closer.
 
-**The Bekker numbers are under audit, and the release waits for it.** All 489 were read
-again by John's R1-R7. The proposal moves 139 by more than two words. It is in
-`docs/english-sweep/da-smith/bekker-audit/anchors-proposed.yaml` and nothing reads it
-yet; `REPORT.md` beside it has the counts, the test of the print and the rule
-questions. Ten numbers wait for John on
-https://claude.ai/artifact/4VWTnJCA8wWrGFaubb6d9p. If he takes the numbers, copy the
-file over `sources/da-smith/anchors.yaml` with his answers put in, move the numbers
-in `alignment-results/smith` as `bekker.py` does, and change the places that
-`check.py` and `test_da_smith_print.py` expect.
+**The Bekker numbers are our own, all 489 (2026-12-23).** Every one was read again by
+John's R1-R7, and the places from the print are gone. `REPORT.md` in
+`docs/english-sweep/da-smith/bekker-audit/` has the counts and the test of the print.
+John is ruling on ten at https://claude.ai/artifact/4VWTnJCA8wWrGFaubb6d9p. His answers
+go in `johns-answers.json` there, six so far. 421a1, 422a1, 427b1 and 435a1 are open and
+stand at the rules' word. To put in more: add them to that file in the shape the page
+saves, and run `apply_audit.py` from the repo root. It writes `anchors.yaml` and the gloss
+map. `bekker.py` is superseded; do not run it again.
+
+**Tested on a copy of main, not released (2026-12-23).** With the rules' word on all ten:
+`build:public` passed (7,563 pages, 414,629 links, 0 broken), only De anima's data changed
+and its words did not, the five data gates pass, and all 489 numbers stand on their words.
+Pipeline 4,419, app 258, scripts 337 with the browser proofs, shared 2,206; 3 shared tests
+in `s1-round3-real` fail anywhere but John's laptop, for want of a file in `/private/tmp`.
+svelte-check has 0 errors on a clean install. The release still needs John's word.
 
 **John, on the call, 2026-12-23: place the numbers ourselves, "for everything" (transcript).** An edition's
 numbers mark a printed line, and where that line begins is partly an accident of the

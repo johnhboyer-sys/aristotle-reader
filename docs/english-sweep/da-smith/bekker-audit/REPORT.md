@@ -1,8 +1,9 @@
 # The Bekker numbers of Smith's De anima: audit, 2026-12-23
 
 All 489 numbers were placed by at least two readers working apart, by R1-R7 (`docs/level-columns/bekker-tick-rules.md` on
-`claude/level-space`), blind to the present place, the script's place and the print. **All readers are one model family.** Nothing
-here is in the build: the result is `anchors-proposed.yaml`. `sources/da-smith/anchors.yaml` is as it was.
+`claude/level-space`), blind to the present place, the script's place and the print. **All readers are one model family.** The
+result is in `sources/da-smith/anchors.yaml` by `apply_audit.py`, with John's picks from `johns-answers.json`. `anchors-proposed.yaml` is the
+audit's own answer before his picks.
 
 ## Result
 
