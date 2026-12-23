@@ -15,6 +15,21 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-23 — DEPLOYED to Cloudflare: main at 13fffe1b70 (#258)
+
+John: "Do it all", then "Great" to putting it on all the sites. App-only build in the worktree `.claude/worktrees/ai-visibility`, with `build/dist` a clone of the
+main checkout's 9,887 data files, each MD5 checked against live's ETag. #254, #256, and #257 change no site file.
+
+**What shipped:** #258, search titles that name the author, "(Free)" on work pages, an author record on the home page,
+and `/about/` with its footer link.
+
+**Gates (the script's):** pages 7561 in the build against 7559 in the live sitemap; link integrity 0 broken; leak check,
+gated slots, held works, search indexes, and search shards all ok. Data: 0 to upload; the 22 keys in the bucket and
+not the build are kept. Worker version `6e72dcd6`. Tag `deploy/2026-12-23` at 13fffe1b70, pushed by the script.
+
+**Live-verified:** 88 pages byte-identical to the build (every work page, 30 lexicon entries, and the rest of the top
+level); `/bonitz/` 404; a word click on `/EN/book/1/` opens its entry, with no console errors in Chrome.
+
 ## 2026-12-12 — DEPLOYED to Cloudflare: main at 2c5eada3bf (#255)
 
 On John's "okay you can do pr, review it, merge, deplly". App-only build in the worktree
