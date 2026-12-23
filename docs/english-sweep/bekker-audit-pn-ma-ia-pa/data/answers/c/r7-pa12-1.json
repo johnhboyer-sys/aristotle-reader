@@ -1,0 +1,768 @@
+[
+ {
+  "n": "639a10",
+  "i": 133,
+  "w": "and not to one",
+  "rule": "R1",
+  "why": "own 5 (and not to one who), earlier 4 (has a like ability): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "639b15",
+  "i": 648,
+  "w": "For this is the",
+  "rule": "R6",
+  "why": "own 2 (For this), earlier 2 (the Reason), \"is\" supplied: tie, stays; counting \"is\" with Reason would move it",
+  "settled": false,
+  "better": {
+   "i": 653,
+   "w": "and the Reason forms",
+   "why": "equally open under the count, see why"
+  }
+ },
+ {
+  "n": "639b20",
+  "i": 745,
+  "w": "Now in the works",
+  "rule": "R6",
+  "why": "clause is this line's (in the works of nature); own 9, earlier 8 (Now, the final cause is still more dominant): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "640a35",
+  "i": 1560,
+  "w": "they are necessary conditions",
+  "rule": "R1",
+  "why": "own 10 (they, conditions of his existence, or if we cannot quite), earlier 10 (are necessary, say this, which would be best of all): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "640b10",
+  "i": 1761,
+  "w": "a hot nature earth",
+  "rule": "R1",
+  "why": "own 2 (a hot), earlier 1 (nature): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "641b25",
+  "i": 3275,
+  "w": "and from this it",
+  "rule": "R7",
+  "why": "own 11 (to which ... in the way), earlier 15 (we always say ... of the motion): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "641b30",
+  "i": 3351,
+  "w": "For these it is",
+  "rule": "R1",
+  "why": "own 2 (For these), earlier 2 (by nature), \"it is\" supplied: tie, stays; counting \"it is\" with nature would move it",
+  "settled": false,
+  "better": {
+   "i": 3357,
+   "w": "the offspring being at",
+   "why": "equally open under the count, see why"
+  }
+ },
+ {
+  "n": "642a15",
+  "i": 3731,
+  "w": "both of these must",
+  "rule": "R1",
+  "why": "own 7 (both of these, so far as possible), earlier 7 (must, be taken into account, in explaining), \"the works of nature\" supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "642a20",
+  "i": 3812,
+  "w": "to speak of the",
+  "rule": "R1",
+  "why": "own 7 (to speak of the ratio as constituting), earlier 5 (the essence and real nature), \"of things\" supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "642a25",
+  "i": 3898,
+  "w": "upon this method of",
+  "rule": "R1",
+  "why": "own 5 (upon this method of treatment), earlier at most 1 (was): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "642b35",
+  "i": 160,
+  "w": "nay impossible is it",
+  "rule": "R1",
+  "why": "own 2 (nay impossible), earlier 0, \"is it to do this\" supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "643a15",
+  "i": 449,
+  "w": "different groups must not",
+  "rule": "R1",
+  "why": "own 3 (different groups, not), earlier 3 (must, be included): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "643b5",
+  "i": 803,
+  "w": "almost all species in",
+  "rule": "R1",
+  "why": "own 1 (almost = ὡς εἰπεῖν), earlier 1 (all), \"species\" supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "644a15",
+  "i": 30,
+  "w": "For even these have",
+  "rule": "R6",
+  "why": "own 3 (For even these), earlier 1 (have = ἔστι): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "644a25",
+  "i": 159,
+  "w": "such as Socrates and",
+  "rule": "R1",
+  "why": "own 5 (such as Socrates and Coriscus), earlier 4 (are the real existences), sentence end: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "644b25",
+  "i": 25,
+  "w": "and divine but less",
+  "rule": "R7",
+  "why": "own 1 (are = οὔσας), earlier 3 (excellent beyond compare): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "644b35",
+  "i": 143,
+  "w": "than a leisurely view",
+  "rule": "R7",
+  "why": "own 1 (is), earlier 2 (more delightful): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "645a30",
+  "i": 490,
+  "w": "vessels and the like-without",
+  "rule": "R1",
+  "why": "own 4 (vessels and the like), then the dash ends the stretch, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "645a35",
+  "i": 576,
+  "w": "but their composition and",
+  "rule": "R6",
+  "why": "συνθέσεως = composition; clause opens with ἀλλά; no earlier words follow, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "645b15",
+  "i": 734,
+  "w": "every bodily member subserves",
+  "rule": "R1",
+  "why": "own 7 (every bodily member; subserves some partial end = ἕνεκά του of both lines), earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646a20",
+  "i": 166,
+  "w": "such properties of matter",
+  "rule": "R1",
+  "why": "own 4 (such properties of matter), earlier at most 4 (as there may be): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646b5",
+  "i": 472,
+  "w": "and the same is",
+  "rule": "R1",
+  "why": "own 3 (and; the same = ὁμοίως τοῦτο, both lines), earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646b10",
+  "i": 536,
+  "w": "generation or development often",
+  "rule": "R1",
+  "why": "own 3 (generation or development), earlier 1 (often): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646b15",
+  "i": 605,
+  "w": "But inasmuch as there",
+  "rule": "R6",
+  "why": "own 5 (But inasmuch as there is), earlier 3 (a great variety): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646b20",
+  "i": 669,
+  "w": "are distributed separately to",
+  "rule": "R1",
+  "why": "clause starts after the comma; own 4 (are distributed separately, different), earlier 4 (to the homogeneous parts): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646b30",
+  "i": 799,
+  "w": "these mutual relations could",
+  "rule": "R1",
+  "why": "own 6 (these mutual relations could not, possibly), earlier 6 (from the very beginning have been): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "647a5",
+  "i": 916,
+  "w": "before said heterogeneous and",
+  "rule": "R1",
+  "why": "own 8 (before said; and each one of the latter = ἡ δ' αἴσθησις πᾶσιν), earlier 1 (heterogeneous): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "647b15",
+  "i": 52,
+  "w": "the parts enumerated are",
+  "rule": "R1",
+  "why": "own 6 (the parts, are to be found), earlier 5 (enumerated, not, in all animals): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "647b20",
+  "i": 161,
+  "w": "The first question to",
+  "rule": "R5",
+  "why": "two words close the sentence, over 8 earlier words follow (own 5: a portion, in no sense; earlier 14): goes to Πρῶτον",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "647b30",
+  "i": 309,
+  "w": "which are intended in",
+  "rule": "R1",
+  "why": "own 3 (which are intended), then at most 3 not its own (in each case), then own again: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "648a5",
+  "i": 459,
+  "w": "distinction exists also in",
+  "rule": "R1",
+  "why": "own 1 (distinction), earlier 1 (exists = ἔχει): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "648a15",
+  "i": 579,
+  "w": "such variations as occur",
+  "rule": "R1",
+  "why": "own 4 (such variations as occur), earlier 3 (must be held): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "648b5",
+  "i": 965,
+  "w": "and that they are",
+  "rule": "R7",
+  "why": "own 3 (it appears manifest), earlier 13 (that these are ... dependent): moves to ἔτι δ'; \"the causes\" repeats an αἴτια already rendered, but if counted it moves on",
+  "settled": false,
+  "better": {
+   "i": 972,
+   "w": "of sleep and waking",
+   "why": "equally open under the count, see why"
+  }
+ },
+ {
+  "n": "649a35",
+  "i": 1949,
+  "w": "seeing that the terms",
+  "rule": "R6",
+  "why": "clause opens with ἐπειδή; own all (seeing that the terms hot and hotter), earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "649b5",
+  "i": 2037,
+  "w": "while that other is",
+  "rule": "R1",
+  "why": "own 3 (while that other), earlier at most 2 (is hotter): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "649b15",
+  "i": 75,
+  "w": "and accidentally fluid but",
+  "rule": "R1",
+  "why": "own 2 (and accidentally), earlier 1 (fluid): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "650a5",
+  "i": 475,
+  "w": "by the force of",
+  "rule": "R1",
+  "why": "own 5 (by the force of heat), earlier 5 (these are concocted and changed), \"that\" supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "650a10",
+  "i": 561,
+  "w": "in such animals at",
+  "rule": "R7",
+  "why": "own 5 (the parts inside the mouth), earlier 10 (on which the first share in the duty clearly devolves): moves; \"such animals as\" = ὅσων, but animals may be taken as ζῴοις of the line before",
+  "settled": false,
+  "better": {
+   "i": 564,
+   "w": "at least as live",
+   "why": "equally open under the count, see why"
+  }
+ },
+ {
+  "n": "650b10",
+  "i": 1107,
+  "w": "will find a more",
+  "rule": "R7",
+  "why": "own 2 (the whole), earlier 3 (question of nutrition): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "650b15",
+  "i": 16,
+  "w": "There are none for",
+  "rule": "R1",
+  "why": "own 2 (There are), earlier 1 (none): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "650b30",
+  "i": 240,
+  "w": "This also explains why",
+  "rule": "R7",
+  "why": "own 1 (is), earlier 3 (congealed by cold): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "651a30",
+  "i": 128,
+  "w": "is chiefly composed of",
+  "rule": "R1",
+  "why": "own 2 (is chiefly), earlier 1 (composed): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "652a5",
+  "i": 403,
+  "w": "marrow for the substance",
+  "rule": "R7",
+  "why": "own 1 (also), earlier 11 (a matter of necessity that some of these bones shall contain): moves; but only \"marrow\" stands before the semicolon, so the three-word test is doubtful",
+  "settled": false,
+  "better": {
+   "i": 391,
+   "w": "also a matter of",
+   "why": "equally open under the count, see why"
+  }
+ },
+ {
+  "n": "652a30",
+  "i": 95,
+  "w": "Indeed this is the",
+  "rule": "R7",
+  "why": "own 1 (fat = πῖον), earlier 2 (and unctuous), \"character\" supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "652b10",
+  "i": 355,
+  "w": "The reason for this",
+  "rule": "R1",
+  "why": "own 2 (The reason), earlier 2 (for this), \"being so\" supplied: tie, stays; if \"being so\" is taken with τούτου it moves",
+  "settled": false,
+  "better": {
+   "i": 361,
+   "w": "is that of all",
+   "why": "equally open under the count, see why"
+  }
+ },
+ {
+  "n": "652b25",
+  "i": 562,
+  "w": "as the Poulp by",
+  "rule": "R1",
+  "why": "own 3 (as the Poulp), earlier 2 (by analogy): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "653a5",
+  "i": 759,
+  "w": "from the earth and",
+  "rule": "R7",
+  "why": "own 1 (vapour), earlier 2 (steams up): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "653a25",
+  "i": 1011,
+  "w": "For these also are",
+  "rule": "R7",
+  "why": "own 1 (fruits), earlier 2 (are boiled): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "653a35",
+  "i": 1159,
+  "w": "bone which some call",
+  "rule": "R1",
+  "why": "own 6 (bone which some call the Bregma), earlier 6 (is the last to become solidified): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "653b5",
+  "i": 1275,
+  "w": "will cause disease madness",
+  "rule": "R1",
+  "why": "own 2 (will cause), earlier 1 (disease): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "653b10",
+  "i": 1330,
+  "w": "have now nearly all",
+  "rule": "R1",
+  "why": "own 1 (have), earlier 1 (nearly = σχεδόν), \"now\" supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654a15",
+  "i": 561,
+  "w": "or rather of a",
+  "rule": "R6",
+  "why": "own 10 (of a substance which is intermediate to flesh and sinew), earlier 9 (so as not to be so readily destructible as): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654a25",
+  "i": 737,
+  "w": "just as she has",
+  "rule": "R7",
+  "why": "own 3 (nature, to them), earlier 14 (led to assign, their hard support, so as to ensure ... inflexibility): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654a30",
+  "i": 823,
+  "w": "more earthy and bone-like",
+  "rule": "R1",
+  "why": "own 4 (more earthy and bone-like), earlier 2 (than flesh): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654b15",
+  "i": 308,
+  "w": "of an animal shall",
+  "rule": "R1",
+  "why": "own 5 (of an animal shall bend), earlier 2 (during locomotion): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654b25",
+  "i": 466,
+  "w": "In these cases the",
+  "rule": "R7",
+  "why": "θατέρου = of the one/of the other, own 3, earlier more (end, are alike in shape): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "655a10",
+  "i": 751,
+  "w": "dry countries generally But",
+  "rule": "R1",
+  "why": "own 1 (dry), earlier 1 (countries), \"generally\" supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "655a15",
+  "i": 841,
+  "w": "that when struck they",
+  "rule": "R7",
+  "why": "own 1 (hard), earlier 3 (are its bones): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "655b10",
+  "i": 1313,
+  "w": "while in others they",
+  "rule": "R1",
+  "why": "own 3 (while in others), earlier 2 (they have): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "655b15",
+  "i": 1389,
+  "w": "in the composition of",
+  "rule": "R7",
+  "why": "own 1 (always = πάντα), earlier 2 (more earth): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "655b25",
+  "i": 1555,
+  "w": "we were considering the",
+  "rule": "R1",
+  "why": "own 5 (we were considering the homogeneous), earlier 1 (fluids): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "656a5",
+  "i": 204,
+  "w": "in some animals than",
+  "rule": "R1",
+  "why": "own 2 (in some), earlier 1 (animals), then own: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "656a20",
+  "i": 438,
+  "w": "were the region of",
+  "rule": "R1",
+  "why": "own 6 (were the region of the brain), earlier 4 (thickly covered with flesh): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "657a15",
+  "i": 37,
+  "w": "the animal does not",
+  "rule": "R1",
+  "why": "own 4 (the animal does stand), earlier 2 (not erect): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "657a35",
+  "i": 154,
+  "w": "while the lids are",
+  "rule": "R7",
+  "why": "own 1 (is), earlier 3 (fine and delicate): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "657b20",
+  "i": 513,
+  "w": "for nictitation than two",
+  "rule": "R1",
+  "why": "own 2 (for nictitation), earlier at most 2 (than two): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "658a5",
+  "i": 826,
+  "w": "at considerable distances If",
+  "rule": "R7",
+  "why": "own 1 (use), earlier 2 (their vision): moves; three own words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "658a15",
+  "i": 47,
+  "w": "Of hairy animals man",
+  "rule": "R1",
+  "why": "own 1 (hairy), earlier 1 (Of = τῶν), \"animals\" supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "658b5",
+  "i": 447,
+  "w": "the most fluid and",
+  "rule": "R1",
+  "why": "own 4 (the most, the most), earlier 3 (fluid and, heat): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "658b20",
+  "i": 73,
+  "w": "in old age they",
+  "rule": "R1",
+  "why": "own 6 (in old age they often, so), earlier 2 (become, bushy): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "658b25",
+  "i": 123,
+  "w": "necessitates the growth of",
+  "rule": "R7",
+  "why": "own 7 (in all places where these endings occur), earlier 8 (the exudation of moisture of a corporeal character): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "658b35",
+  "i": 88,
+  "w": "For the elephant uses",
+  "rule": "R7",
+  "why": "own 2 (an extraordinary), earlier 3 (size and strength): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659a5",
+  "i": 183,
+  "w": "also that its excessive",
+  "rule": "R1",
+  "why": "own 1 (also = καί), earlier 1 (that), then a later line: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659a15",
+  "i": 290,
+  "w": "the elephant's proboscis as",
+  "rule": "R1",
+  "why": "own 3 (the elephant's proboscis), earlier 3 (as already said): tie, stays; but μυκτήρ ἐστιν itself is \"is a nostril\"",
+  "settled": false,
+  "better": {
+   "i": 296,
+   "w": "is a nostril Now",
+   "why": "equally open under the count, see why"
+  }
+ },
+ {
+  "n": "659a25",
+  "i": 426,
+  "w": "But in elephants though",
+  "rule": "R7",
+  "why": "own 2 (the weight), earlier 5 (but to serve as hands), \"of the body\" supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659a35",
+  "i": 557,
+  "w": "to supply their place",
+  "rule": "R1",
+  "why": "πρός = to supply; own 4 (to supply their place), earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659b25",
+  "i": 882,
+  "w": "his upper teeth together",
+  "rule": "R1",
+  "why": "own 3 (his upper teeth), earlier 1 (together, with unite): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659b30",
+  "i": 950,
+  "w": "the distinctness with which",
+  "rule": "R1",
+  "why": "own 13 (the distinctness with which the lips are formed; is in direct proportion to), earlier 12 (the degree ... are fashioned): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659b35",
+  "i": 1026,
+  "w": "nature has made man's",
+  "rule": "R1",
+  "why": "own 3 (nature has made), earlier 2 (tongue unlike), \"man's\" supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "660a25",
+  "i": 157,
+  "w": "That this is so",
+  "rule": "R7",
+  "why": "own 6 (are those which suit it best), earlier 7 (for advancing and retiring in every direction): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "660b20",
+  "i": 609,
+  "w": "the separate part which",
+  "rule": "R1",
+  "why": "own 3 (the separate part), earlier at most 3 (which subserves it): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "660b30",
+  "i": 756,
+  "w": "The tongue however of",
+  "rule": "R1",
+  "why": "own 8 (The tongue, of this animal, is not attached), earlier 5 (however, to the upper jaw): stays",
+  "settled": true,
+  "better": null
+ }
+]
