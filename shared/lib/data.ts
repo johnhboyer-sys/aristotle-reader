@@ -36,6 +36,8 @@ export interface EnglishChunk {
   // Bekker line ticks for the English gutter; `real` = a true TEI milestone
   // (column start / ~line 20), otherwise a proportional estimate.
   bekker?: { n: number; offset: number; real: boolean }[];
+  // [start, end) of each run the print sets in italics (lib/italics.ts).
+  italics?: [number, number][];
 }
 
 export interface ChapterStart {
