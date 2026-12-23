@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Said in many ways</title>
+<meta name="claude:search" content="An experimental, AI-made guide to scholarly debates over Aristotle on being, reference to one (pros hen), homonymy, and analogy, down to Aquinas, Cajetan, and modern scholars. Organized by five questions, each with passages, positions, short quotations, and what is still open, plus a bibliography. Plain grey page in the look of the Aristotle Reader.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital@0;1&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&family=Oswald:wght@700&family=Sofia+Sans:wght@400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ebeae4,#121211);--paper:light-dark(#f4f3ef,#1a1a18);--ink:light-dark(#141413,#e6e5df);--mid:light-dark(#5d5c57,#a7a59e);--line:light-dark(#cfcec7,#34332f);--red:light-dark(#b42419,#ff7b70);--hl:light-dark(#f3e2a4,#5a4917);--sans:"Sofia Sans",system-ui,sans-serif;--read:Literata,Georgia,serif;--greek:"Gentium Book Plus",Literata,Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--read);overflow-x:clip;overflow-wrap:break-word}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{color:var(--red)}a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3,h4,p,ul,ol,dl,dd,blockquote,figure{margin:0;padding:0}ul,ol{list-style:none}
+p{max-width:68ch}p+p{margin-top:.7em}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;padding:20px 0;font:500 16px/1.3 var(--sans)}
+.top a{font-weight:650;font-size:20px;text-decoration:none}.top span{color:var(--mid)}
+h1{font:700 clamp(42px,8vw,76px)/1.02 Oswald,var(--sans);text-transform:uppercase;margin:14px 0 14px}
+.stand{font-size:clamp(19px,2.3vw,23px);line-height:1.45}
+.warn{margin-top:18px;padding-left:16px;border-left:3px solid var(--red);font-size:16px;color:var(--mid);max-width:70ch}
+h2{font:650 clamp(25px,3.4vw,34px)/1.15 var(--sans);text-wrap:balance}
+h3{font:650 19px/1.3 var(--sans);margin:34px 0 12px}
+h4{font:650 18px/1.35 var(--sans)}
+.note,.brief+.x{font:400 15.5px/1.5 var(--sans);color:var(--mid)}
+section{border-top:1px solid var(--ink);margin-top:56px;padding-top:22px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);margin-top:30px}
+nav div{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;font:500 16px/1 var(--sans)}
+nav a{flex:none;padding:16px 0;text-decoration:none;color:var(--mid)}
+/* the picture: two structures */
+.fig{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.fig>div{background:var(--paper);border:1px solid var(--line);padding:22px}
+.fig h3{margin:0;font-size:22px}.fig .gk{font:20px/1.4 var(--greek);color:var(--mid)}
+svg{display:block;width:100%;max-width:440px;height:auto;margin:12px auto 6px;font:500 15px var(--sans)}
+svg text{fill:var(--ink);text-anchor:middle}svg .m{fill:var(--mid)}svg .r{fill:var(--red)}
+svg line{stroke:var(--ink);stroke-width:1.6}svg circle{fill:var(--hl);stroke:var(--ink);stroke-width:1.6}
+.names{font:400 16px/1.45 var(--sans);margin-top:12px}.names li{display:grid;grid-template-columns:7.2em 1fr;gap:10px;padding:7px 0;border-top:1px solid var(--line)}.names b{font-weight:600}
+.key{margin-top:18px;font-size:18px}
+.qs{counter-reset:q;margin-top:8px;max-width:46em}.qs li{counter-increment:q;display:grid;grid-template-columns:2em 1fr;padding:11px 0;border-bottom:1px solid var(--line);font:500 18px/1.4 var(--sans)}.qs li::before{content:counter(q);color:var(--red);font:700 20px/1.25 Oswald,var(--sans)}
+.ap{display:grid;grid-template-columns:repeat(3,1fr);gap:0 34px;margin-top:6px}.ap article{border-top:1px solid var(--line);padding:16px 0 24px;margin-top:14px}.ap h3{margin:0 0 6px;font-size:20px}.ap p{font-size:16.5px}
+.who{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 10px;font:500 15.5px/1.5 var(--sans)}.who small{color:var(--mid);font-size:13.5px}.who .reported a,.who .abstract a{text-decoration-style:dotted}
+.who a,cite a{display:inline-block;padding:5px 0}
+.q header{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:baseline}.num{font:700 clamp(46px,7vw,68px)/.95 Oswald,var(--sans);color:var(--red)}
+.brief{font-size:19px;line-height:1.55;margin-top:14px}
+.pass{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 40px}.pos,.two{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary h3{display:inline-block}summary::after{content:"";display:inline-block;width:9px;height:9px;margin:0 0 3px 12px;border:solid var(--red);border-width:0 2px 2px 0;transform:rotate(45deg)}details[open]>summary::after{transform:rotate(225deg);margin-bottom:-2px}
+summary h2{display:inline}
+.pass li{padding:14px 0 16px;border-top:1px solid var(--line)}.pass h4{font-size:16.5px;margin-bottom:7px}.pass p{font-size:16px;line-height:1.5}.pass .grc{font:19px/1.5 var(--greek)}.pass .la{font-style:italic}.pass .note{font-size:15px}
+.pos article{padding:18px 0 22px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 0;padding-left:16px;border-left:3px solid var(--red)}blockquote p{line-height:1.5}blockquote .orig{color:var(--mid);font-size:15.5px;font-style:italic;margin-top:4px}cite{display:block;margin-top:5px;font:400 15px/1.4 var(--sans);color:var(--mid)}
+.sorting{padding:14px 0;border-block:1px solid var(--line);max-width:none}
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}.obj div{border-top:1px solid var(--line);padding:12px 0 10px}.obj dt{font:600 16.5px/1.4 var(--sans)}.obj dd{font-size:16.5px;line-height:1.55}.obj dd{max-width:68ch}
+.ex{margin-bottom:16px}.ex li{display:grid;grid-template-columns:5.2em 1fr;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:16.5px;line-height:1.5}.ex b{font:600 16px/1.55 var(--sans);color:var(--red)}
+.open li,.check li{padding-left:20px;position:relative;margin-top:9px;max-width:70ch}.open li::before,.check li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--red)}
+.bib{columns:2;column-gap:48px;margin-top:16px}.bib li{break-inside:avoid;padding:12px 0 14px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}.bib li:target{background:var(--hl)}.bib p+p{margin-top:.3em}
+.tags{font:400 14.5px/1.5 var(--sans);color:var(--mid)}.tags span:not(.ext){font-weight:600;margin-right:10px}.tags .reported,.tags .abstract{color:var(--red)}
+.miss{counter-reset:m;columns:2;column-gap:48px;margin-top:16px}.miss li{counter-increment:m;break-inside:avoid;padding:10px 0 12px 34px;position:relative;border-top:1px solid var(--line);font-size:16px;line-height:1.5}.miss li::before{content:counter(m);position:absolute;left:0;color:var(--red);font:700 17px/1.5 Oswald,var(--sans)}.miss p+p{margin-top:.2em;color:var(--mid)}
+.ask{background:var(--ink);color:var(--bg);border:0;margin:56px 0 0;padding:44px 0 52px}.ask h2{font-size:clamp(30px,5vw,46px)}.ask p{margin-top:12px;font-size:19px}
+@media(max-width:900px){.ap{grid-template-columns:1fr 1fr}.pos,.two,.bib,.miss{display:block;columns:1}}
+@media(max-width:640px){.fig,.ap{grid-template-columns:1fr}.fig>div{padding:18px 16px}.ap article{margin-top:0}section{margin-top:44px}summary{border-top:1px solid var(--line);margin-top:20px;display:flex;justify-content:space-between;align-items:center;min-height:52px}summary h3{margin:0}summary::after{flex:none;margin:0 6px 0 12px}.fold+h3{margin-top:26px}section>.fold>summary:has(h2){border:0;margin:0}.q header{gap:14px}.ex li{grid-template-columns:4.4em 1fr}}
+</style></head><body>
+<div class="wrap">
+<div class="top"><a href="https://aristotle.johnhboyer.com">Aristotle Reader</a><span>Scholarly debates · experiment</span></div>
+<h1>{{TITLE}}</h1>
+<p class="stand">{{STAND}}</p>
+<p class="warn">Experimental, and made by AI. Claude wrote it by following citations from work to work, and only Claude has checked it. The main books by Owen, Shields, Joseph Owens, Zingano, Rocca, McInerny, and Montagnes, and Irwin’s article, could not be opened. What they hold comes from other people’s accounts and is marked <b>secondhand</b>. <a href="#checked">How it was checked</a></p>
+</div>
+<nav aria-label="Sections"><div class="wrap">{{NAV}}<a href="#bib">Bibliography</a><a href="#missing">Not read</a></div></nav>
+<main class="wrap">
+<section style="border:0;margin-top:14px"><h2>Two patterns, and one name for both</h2>
+<div class="fig">
+<div><h3>Toward one</h3><p class="gk" lang="grc">πρὸς ἕν</p>
+<svg viewBox="0 0 400 230" role="img" aria-label="Diet, medicine, complexion and body are each called healthy by a different relation to health">
+<line x1="200" y1="112" x2="78" y2="42"/><line x1="200" y1="112" x2="322" y2="42"/><line x1="200" y1="112" x2="78" y2="186"/><line x1="200" y1="112" x2="322" y2="186"/>
+<circle cx="200" cy="112" r="44"/><text x="200" y="117" font-weight="650">health</text>
+<text x="78" y="28">a diet</text><text x="322" y="28">a medicine</text><text x="78" y="208">a complexion</text><text x="322" y="208">a body</text>
+<text class="m" x="98" y="88">keeps it</text><text class="m" x="304" y="88">makes it</text><text class="m" x="66" y="150">is a sign of it</text><text class="m" x="312" y="152">can have it</text></svg>
+<p>Many things, each related in its own way to one first thing.</p>
+<ul class="names"><li><b>Aristotle</b><span>“toward one”, never “analogy”</span></li><li><b>Aquinas</b><span>analogy, as order to one</span></li><li><b>Cajetan</b><span>analogy of attribution, so called by misuse</span></li><li><b>Owen</b><span>focal meaning</span></li><li><b>Irwin</b><span>focal connection</span></li><li><b>Shields</b><span>core-dependent homonymy</span></li></ul></div>
+<div><h3>Proportion</h3><p class="gk" lang="grc">ἀναλογία</p>
+<svg viewBox="0 0 400 230" role="img" aria-label="Sight is to body as reason is to soul">
+<line x1="92" y1="62" x2="92" y2="164"/><line x1="308" y1="62" x2="308" y2="164"/>
+<text x="92" y="48" font-size="19" font-weight="650">sight</text><text x="92" y="192" font-size="19" font-weight="650">body</text><text x="308" y="48" font-size="19" font-weight="650">reason</text><text x="308" y="192" font-size="19" font-weight="650">soul</text>
+<text class="r" x="200" y="127" font-size="44" font-weight="600">=</text><text class="m" x="138" y="118">is in</text><text class="m" x="262" y="118">is in</text></svg>
+<p>Four terms, and the same relation twice. Nothing comes first.</p>
+<ul class="names"><li><b>Aristotle</b><span>“analogy”</span></li><li><b>Aquinas</b><span>proportionality, one kind of analogy (De veritate)</span></li><li><b>Cajetan</b><span>analogy of proportionality, the only true analogy</span></li></ul></div>
+</div>
+<p class="key">Much of the debate below comes from calling both of these “analogy”. Being is Aristotle’s hard case: which pattern does it follow, or does it follow both?</p>
+<h3>The five questions</h3><ol class="qs">{{INDEX}}</ol></section>
+<section id="approaches"><h2>Six approaches</h2><div class="ap">{{APPROACHES}}</div><p class="note">{{APPROACHNOTE}}</p></section>
+{{QUESTIONS}}
+<section id="reads"><h2>Who reads whom</h2><p style="margin-top:12px">{{READS}}</p></section>
+<section id="bib"><details class="fold" open><summary><h2>Bibliography</h2></summary><p class="note" style="margin-top:8px">{{COUNTS}}. The links lead to the copy read or to the publisher. “Second reader” means the work was read again by a reader who had not seen the first one’s notes.</p><ul class="bib">{{BIB}}</ul></details></section>
+<section id="missing"><details class="fold" open><summary><h2>What wasn’t read, most needed first</h2></summary><ol class="miss">{{MISSING}}</ol></details></section>
+<section id="checked"><h2>How it was checked</h2><ul class="check">{{CHECK}}</ul></section>
+</main>
+<section class="ask"><div class="wrap"><h2>Is this worth developing?</h2><p>Yes, yes with changes, or no.</p></div></section>
+<script>{
+const small=matchMedia('(max-width:640px)').matches;
+const show=()=>{let e=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(!e)return;const d=e.querySelector(':scope>details')||e.closest('details');if(d&&!d.open){d.open=true;e.scrollIntoView()}};
+if(small)for(const d of document.querySelectorAll('details.fold'))d.open=false;
+addEventListener('hashchange',show);show();
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){const t=document.getElementById(a.getAttribute('href').slice(1));const d=t&&(t.querySelector(':scope>details')||t.closest('details'));if(d)d.open=true}});
+}</script></body></html>

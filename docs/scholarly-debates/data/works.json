@@ -287,6 +287,101 @@
   ]
  },
  {
+  "id": "ashworth2010",
+  "author": "E. Jennifer Ashworth",
+  "title": "Review of Joshua P. Hochschild, The Semantics of Analogy: Rereading Cajetan's De Nominum Analogia",
+  "year": 2010,
+  "container": "Notre Dame Philosophical Reviews",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://ndpr.nd.edu/reviews/the-semantics-of-analogy-rereading-cajetan-s-de-nominum-analogia/",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://ndpr.nd.edu/reviews/the-semantics-of-analogy-rereading-cajetan-s-de-nominum-analogia/",
+    "why_open": "open access review journal",
+    "thesis": "Hochschild rightly destroys the view that Cajetan set out to expound Aquinas, but overrates how far Cajetan was driven by the fallacy of equivocation and misplaces the credit for parting logic from metaphysics, which belongs to Scotus.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Categories 1",
+     "DNA ch. 10, nos. 16, 22, 115, 125"
+    ],
+    "changed_position": "",
+    "remarks": "The page has no numbers; places are given by opening words of paragraphs.",
+    "positions": [
+     {
+      "question": "Is the old picture of Cajetan as Aquinas's expositor right?",
+      "claim": "No.",
+      "page": "para. \"In his study\""
+     },
+     {
+      "question": "Who first kept semantics apart from metaphysics?",
+      "claim": "Scotus.",
+      "page": "para. \"In trying to support\""
+     },
+     {
+      "question": "If \"being\" is analogous both by attribution and by proportionality, is equivocation avoided?",
+      "claim": "No, it returns.",
+      "page": "para. \"Be that as it may\""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ashworthdettore2025",
+  "author": "E. Jennifer Ashworth and Domenic D'Ettore",
+  "title": "Medieval Theories of Analogy",
+  "year": 1999,
+  "container": "Stanford Encyclopedia of Philosophy",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://plato.stanford.edu/entries/analogy-medieval/",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "introduction, sects. 3-8",
+    "reported_by": "",
+    "opened_url": "https://plato.stanford.edu/entries/analogy-medieval/",
+    "why_open": "open access",
+    "thesis": "In logic and theology \"analogy\" came in the thirteenth century to mean being said in a prior and posterior sense, which is not its Greek sense. Late medieval Thomists, answering Scotus, brought proportionality forward; whether that matches Aquinas is disputed.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "EN I.6",
+     "Metaph. IV.2",
+     "An. Post. II.14",
+     "Phys. VII.4 249a22-25",
+     "In I Sent. d.19 q.5 a.2 ad 1"
+    ],
+    "changed_position": "",
+    "remarks": "First published 1999; the version read is the substantive revision of 3 December 2025, now with D'Ettore as co-author. Another reader may hold a record for the same entry: merge by URL.",
+    "positions": [
+     {
+      "question": "Does Boethius give Aristotle's analogia and pros hen as separate things?",
+      "claim": "Yes: analogia is his second kind of deliberate equivocal; \"from one\" and \"to one\" are the last two, and these match pros hen.",
+      "page": "sect. 4"
+     },
+     {
+      "question": "Did Cajetan invent the ranking of proportionality?",
+      "claim": "No, Thomas Sutton has it earlier.",
+      "page": "sect. 8"
+     },
+     {
+      "question": "Do the \"change of mind\" readers account for the Aristotelian commentaries?",
+      "claim": "They set them aside as not Aquinas's own view.",
+      "page": "sect. 8"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "aubenque1962",
   "author": "Aubenque, Pierre",
   "title": "Le problème de l'être chez Aristote. Essai sur la problématique aristotélicienne",
@@ -1216,6 +1311,62 @@
   ]
  },
  {
+  "id": "contat2017",
+  "author": "Alain Contat",
+  "title": "L'analogia dell'ente e l'Essere sussistente nel tomismo contemporaneo",
+  "year": 2017,
+  "container": "Alpha Omega",
+  "volume": "20.3",
+  "pages": "635-697",
+  "doi": "",
+  "catalogue": "https://api.openalex.org/works/W2887900370",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "part",
+    "read_extent": "pp. 635-659, 661-669, 680-697",
+    "reported_by": "",
+    "opened_url": "https://riviste.upra.org/index.php/ao/article/download/287/188",
+    "why_open": "open access journal",
+    "thesis": "A survey with a verdict. Each modern Thomist account of analogy follows from its account of being: Penido's from Cajetan's two acts, Lotz's from transcendental method, Fabro's from intensive act of being. History shows Aquinas settled on reference of one to another; Fabro is closest.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "In I Sent. d.19 q.5 a.2 ad 1",
+     "De ver. q.2 a.11",
+     "SCG I.34",
+     "De pot. q.7 a.7",
+     "ST I q.13 a.5",
+     "Metaph. IV.2",
+     "Aquinas In I Ethic. l.7"
+    ],
+    "changed_position": "",
+    "remarks": "The issue is dated 2017 on its first page; OpenAlex gives 2018. He admits that historical reading alone cannot settle the matter (p. 687).",
+    "positions": [
+     {
+      "question": "Did Aquinas change his mind?",
+      "claim": "He gave up the exclusiveness of proportionality, and from Contra Gentiles always chose reference of one to another.",
+      "page": "687"
+     },
+     {
+      "question": "How deep was the change?",
+      "claim": "The aims stay the same; what changes is the logical form given to them.",
+      "page": "645"
+     },
+     {
+      "question": "How does Aquinas use Aristotle here?",
+      "claim": "Freely, choosing among Aristotle's models what the theology needs.",
+      "page": "646"
+     },
+     {
+      "question": "Which kind is basic?",
+      "claim": "Reverse the school formula: reference formally, proportionality virtually.",
+      "page": "689"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "courtine2005",
   "author": "Courtine, Jean-François",
   "title": "Inventio analogiae. Métaphysique et ontothéologie",
@@ -1405,6 +1556,53 @@
   ]
  },
  {
+  "id": "darley2016",
+  "author": "Alan Philip Darley",
+  "title": "Predication or Participation? What is the Nature of Aquinas' Doctrine of Analogy?",
+  "year": 2016,
+  "container": "The Heythrop Journal",
+  "volume": "57.2",
+  "pages": "312-324",
+  "doi": "10.1111/heyj.12321",
+  "catalogue": "https://api.openalex.org/works/W2334031757",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "part",
+    "read_extent": "the long text in OpenAlex's abstract field, which holds most of the article; its second half is garbled there, so only the clean first part is quoted",
+    "reported_by": "",
+    "opened_url": "https://api.openalex.org/works/W2334031757",
+    "why_open": "abstract / opening text deposited in OpenAlex (openly served catalogue record); the publisher's own page (Wiley, marked bronze open access) refused our client",
+    "thesis": "McInerny is right that analogy is a second intention, a matter of names, and that Aquinas does not speak of an \"analogy of being\"; but in Aquinas the logic of divine names presupposes real participation, so naming alone will not do.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.16 a.6",
+     "EN I.6 1096b25",
+     "In I Sent. d.19 q.5 a.2 ad 1"
+    ],
+    "changed_position": "",
+    "remarks": "Pages cannot be fixed from this source. Stefańczyk 2025, pp. 78-81, is very close in wording to this article on Aristotle and pros hen.",
+    "positions": [
+     {
+      "question": "Is Aquinas's analogy Aristotle's?",
+      "claim": "The device is Aristotle's pros hen under a new name; Aristotle kept analogia for something else.",
+      "page": "312-324 (page not shown)"
+     },
+     {
+      "question": "What does Aristotle's device do in Aquinas?",
+      "claim": "It becomes a way for God and creatures to share names, a use Aristotle did not make of it.",
+      "page": "312-324 (page not shown)"
+     },
+     {
+      "question": "Is the Sentences text a division of three types?",
+      "claim": "It does not say so.",
+      "page": "312-324 (page not shown)"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "decorte1996",
   "author": "Jos Decorte",
   "title": "Henry of Ghent on analogy: critical reflections on Jean Paulus’ interpretation",
@@ -1519,6 +1717,41 @@
       "question": "How did the doctrine come to be ascribed to Aristotle?",
       "claim": "From the meeting of three texts of Aristotle.",
       "page": "3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dewan2007",
+  "author": "Lawrence Dewan",
+  "title": "St. Thomas and Analogy: The Logician and the Metaphysician",
+  "year": 2007,
+  "container": "Laudemus viros gloriosos: Essays in Honor of Armand Maurer, ed. R. E. Houser, University of Notre Dame Press; reprinted in Dewan, Form and Being (CUA Press), pp. 81-95",
+  "volume": "",
+  "pages": "132-145",
+  "doi": "10.2307/j.ctt284w0z.11 (reprint)",
+  "catalogue": "https://api.crossref.org/works/10.2307/j.ctt284w0z.11 (reprint); original as cited in munoz2023 p. 42 n. 72",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "ashworthdettore2025, sect. 8; munoz2023, p. 42",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: McInerny misreads the Sentences text by passing over what Aquinas says and leaving words out; the omitted words favour Cajetan.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "In I Sent. d.19 q.5 a.2 ad 1"
+    ],
+    "changed_position": "",
+    "remarks": "The reports do not say that Dewan defends all of Cajetan.",
+    "positions": [
+     {
+      "question": "Who reads the Sentences text rightly?",
+      "claim": "Cajetan rather than McInerny.",
+      "page": "SEP sect. 8"
      }
     ]
    }
@@ -1795,6 +2028,52 @@
       "question": "How many sciences rest on pros hen?",
       "claim": "Very likely ontology alone.",
       "page": "para. 11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fabro1960",
+  "author": "Cornelio Fabro",
+  "title": "Partecipazione e causalità secondo S. Tommaso d'Aquino",
+  "year": 1960,
+  "container": "Società Editrice Internazionale (first edition); cited by Contat from Opere Complete 19, EDIVI, Segni 2010",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://openlibrary.org/works/OL1442423W",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "contat2017, pp. 661-671",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: attribution, intrinsic because of participation, is the ground; proportionality follows from it. Aristotle supplies proportion of acts within things, Plato dependence on a first; Aquinas's act of being takes up both.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Metaph. IV.2",
+     "De pot. q.7 a.2 ad 2"
+    ],
+    "changed_position": "",
+    "remarks": "Note that Fabro gives Aristotle proportionality and Plato attribution, though attribution's pros hen form is itself Aristotle's (Metaph. IV.2); Montagnes, as reported by Artola, gives Aristotle the order to a first.",
+    "positions": [
+     {
+      "question": "Which analogy is basic?",
+      "claim": "Attribution (Fabro p. 648, quoted by Contat).",
+      "page": "Contat 666"
+     },
+     {
+      "question": "What is Aristotle's share?",
+      "claim": "Proportionality carries the Aristotelian side, attribution the Platonic (Fabro 1974, Review of Metaphysics 27, p. 483, quoted by Contat).",
+      "page": "Contat 668 n. 66"
+     },
+     {
+      "question": "Why did modern Thomists prefer proportionality?",
+      "claim": "A formalist bending of the school since essence and existence were set side by side (Fabro p. 499, quoted by Contat).",
+      "page": "Contat 668"
      }
     ]
    }
@@ -2280,6 +2559,93 @@
   ]
  },
  {
+  "id": "hill2011",
+  "author": "Benjamin Hill",
+  "title": "Review of Joshua P. Hochschild, The Semantics of Analogy: Rereading Cajetan's De Nominum Analogia",
+  "year": 2011,
+  "container": "Philosophy in Review",
+  "volume": "31.3",
+  "pages": "213-217",
+  "doi": "",
+  "catalogue": "https://api.openalex.org/works/W2279353974",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://journals.uvic.ca/index.php/pir/article/download/7737/2519",
+    "why_open": "journal's own open access",
+    "thesis": "A favourable account: Hochschild shows that Cajetan answers Scotus. Open worries remain about how many concepts there are in proportional unity.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Cajetan DNA"
+    ],
+    "changed_position": "",
+    "remarks": "",
+    "positions": [
+     {
+      "question": "Is Cajetan clear on the concepts involved?",
+      "claim": "No, he seems inconsistent.",
+      "page": "216"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hochschild2001",
+  "author": "Joshua P. Hochschild",
+  "title": "Logic or Metaphysics in Cajetan's Theory of Analogy: Can Extrinsic Denomination be a Semantic Property?",
+  "year": 2001,
+  "container": "Proceedings of the Society for Medieval Logic and Metaphysics",
+  "volume": "1",
+  "pages": "45-69",
+  "doi": "",
+  "catalogue": "https://faculty.fordham.edu/klima/SMLM/",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "all (pp. 45-65; bibliography pp. 66-69)",
+    "reported_by": "",
+    "opened_url": "https://faculty.fordham.edu/klima/SMLM/PSMLM1/PSMLM1.pdf",
+    "why_open": "society's own free online proceedings",
+    "thesis": "McInerny's charge fails: that attribution names its secondary things extrinsically follows from the meaning of the term, so it is a semantic claim whatever the facts of the thing. Cajetan's modes answer a philosophical question, how a concept can be partly the same and partly different, and are not drawn from a text of Aquinas.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Categories 1",
+     "In I Sent. d.19 q.5 a.2 ad 1",
+     "Cajetan DNA nos. 4, 8, 11, 23"
+    ],
+    "changed_position": "",
+    "remarks": "He leaves open (p. 65) whether Cajetan is justified in saying that proportionality always involves intrinsic denomination.",
+    "positions": [
+     {
+      "question": "Did Cajetan mean to report Aquinas?",
+      "claim": "There is little sign of it.",
+      "page": "58"
+     },
+     {
+      "question": "Is the threefold division drawn from the Sentences text?",
+      "claim": "No, Cajetan cites it only afterwards.",
+      "page": "60 n. 53"
+     },
+     {
+      "question": "Logic or metaphysics in Cajetan?",
+      "claim": "Logic: extrinsic denomination can be a semantic property.",
+      "page": "63"
+     },
+     {
+      "question": "How do the modes relate to Aristotle?",
+      "claim": "Each definition is built on the model of Categories 1.",
+      "page": "60"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "hochschild2007",
   "author": "Joshua P. Hochschild",
   "title": "Cajetan on Scotus on Univocity",
@@ -2288,8 +2654,48 @@
   "volume": "7",
   "pages": "32-42",
   "doi": "",
-  "catalogue": "https://openalex.org/W2995562808",
+  "catalogue": "https://faculty.fordham.edu/klima/SMLM/",
   "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://faculty.fordham.edu/klima/SMLM/PSMLM7/PSMLM7.pdf",
+    "why_open": "society's own free online proceedings",
+    "thesis": "In three works Cajetan's analogy theory answers Scotus: reasoning needs a unified term, and proportional unity is enough. The answer is semantic but rests on a metaphysical distinction between kinds of unity, and goes further than Aquinas went.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "An. Post. II.14-17",
+     "ST I q.13 a.5",
+     "Cajetan In De ente q.3",
+     "DNA nos. 104-113"
+    ],
+    "changed_position": "",
+    "remarks": "Compare hochschild2001: there the stress is that the modes are defined without metaphysics; here that the answer depends on a metaphysical distinction. Not a stated retraction.",
+    "positions": [
+     {
+      "question": "What question was Cajetan answering?",
+      "claim": "Scotus's, with other Thomists' failure to meet it.",
+      "page": "39"
+     },
+     {
+      "question": "Did Aquinas answer it?",
+      "claim": "Hard to find a direct answer in him.",
+      "page": "40"
+     },
+     {
+      "question": "Logic or metaphysics?",
+      "claim": "The semantic answer depends in the end on metaphysics.",
+      "page": "41"
+     },
+     {
+      "question": "Does Cajetan replace Aquinas?",
+      "claim": "He extends him.",
+      "page": "42"
+     }
+    ]
+   },
    {
     "reader": "d",
     "access": "part",
@@ -2322,6 +2728,136 @@
       "question": "Is Scotus's definition of univocity new?",
       "claim": "He knows no earlier philosopher who defined univocity by the power to found a contradiction, though earlier commentators mention this as a feature of univocal terms.",
       "page": "39 n. 16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hochschild2010",
+  "author": "Joshua P. Hochschild",
+  "title": "The Semantics of Analogy: Rereading Cajetan's De Nominum Analogia",
+  "year": 2010,
+  "container": "University of Notre Dame Press, Notre Dame, Indiana",
+  "volume": "",
+  "pages": "xx + 249 pp.; \"Systematizing Aquinas?\" pp. 17-32; \"Some Insufficient Semantic Rules for Analogy\" pp. 65-82; \"The Semantics of Analogy\" pp. 99-121",
+  "doi": "10.2307/j.ctvpj7459",
+  "catalogue": "https://api.crossref.org/works/10.2307/j.ctvpj7459.7",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "ashworth2010; hill2011, pp. 213-217; Richard Cross, Journal of Theological Studies 63 (2012), pp. 360-362 (abstract text in OpenAlex)",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: De nominum analogia is not a system of Aquinas's views but a semantic answer to Scotus. Of the three modes only proportionality gives terms neither univocal nor equivocal that still carry valid inference.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Cajetan DNA"
+    ],
+    "changed_position": "",
+    "remarks": "Hill p. 213 sets it nearer to Riva and Ashworth than to McInerny.",
+    "positions": [
+     {
+      "question": "Does Cajetan report Aquinas?",
+      "claim": "He never meant to (Ashworth's report).",
+      "page": "NDPR 2010, para. \"In his study\""
+     },
+     {
+      "question": "Would Aquinas's own analogy meet Scotus?",
+      "claim": "No, it was not made for it (Cross's report).",
+      "page": "Cross 360-362 (page not shown)"
+     },
+     {
+      "question": "Why is analogy possible in names?",
+      "claim": "Because analogical relations are real (Hochschild p. 138, quoted by Hill).",
+      "page": "Hill 215"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hochschild2013",
+  "author": "Joshua P. Hochschild",
+  "title": "Proportionality and Divine Naming: Did St. Thomas Change His Mind about Analogy?",
+  "year": 2013,
+  "container": "The Thomist",
+  "volume": "77.4",
+  "pages": "531-558",
+  "doi": "10.1353/tho.2013.0001",
+  "catalogue": "https://api.openalex.org/works/W2604142436",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "ashworthdettore2025, sects. 6 and 8; the first lines are in OpenAlex",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: no change of mind. Aquinas picks attribution when the question is the causal bond of creature to God, proportionality when it is the form of their likeness; and every causal attribution presupposes a proportionality.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De ver. q.2 a.11",
+     "ST I q.13 a.5",
+     "SCG I.34",
+     "De pot. q.7 a.7",
+     "In I Sent. d.35 q.1 a.4"
+    ],
+    "changed_position": "",
+    "remarks": "Not opened: Project MUSE showed a verification page and PhilArchive/PhilPapers and CORE answered 403. The SEP authors give no page. Directly opposed to Fabro and Contat, who make attribution the ground of proportionality.",
+    "positions": [
+     {
+      "question": "Did Aquinas drop proportionality?",
+      "claim": "Never.",
+      "page": "SEP sect. 6"
+     },
+     {
+      "question": "Then why do the texts differ?",
+      "claim": "Because the questions differ.",
+      "page": "SEP sect. 6"
+     },
+     {
+      "question": "Which kind is basic?",
+      "claim": "Proportionality: causal attribution presupposes it.",
+      "page": "SEP sect. 6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hochschild2019",
+  "author": "Joshua P. Hochschild",
+  "title": "Aquinas's Two Concepts of Analogy and a Complex Semantics for Naming the Simple God",
+  "year": 2019,
+  "container": "The Thomist",
+  "volume": "83.2",
+  "pages": "155-184",
+  "doi": "10.1353/tho.2019.0013",
+  "catalogue": "https://api.openalex.org/works/W3005888445",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "only its opening lines (OpenAlex) were seen; no position is recorded",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "Not read. The opening places Aquinas on divine names within a tradition from Aristotle through Dionysius. A web search summary of the PhilArchive abstract said that it distinguishes two concepts of analogy Aquinas inherited from Aristotle and gives analogy a smaller part in divine naming; that summary is not a source and must be checked.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Dionysius, Divine Names",
+     "ST I q.13"
+    ],
+    "changed_position": "",
+    "remarks": "WEAKEST RECORD. Same refusals as hochschild2013. By its title and summary it bears directly on \"is it Aristotle's?\", so it is high on the wanted list.",
+    "positions": [
+     {
+      "question": "Where does the topic come from?",
+      "claim": "From Greek thinkers, Aristotle and earlier, then Dionysius.",
+      "page": "155"
      }
     ]
    }
@@ -2547,7 +3083,7 @@
      {
       "question": "What of the texts where Aquinas comments on Aristotle's analogy and pros hen?",
       "claim": "Most later reference texts sit in the Aristotelian commentaries and only expound Aristotle; EN I.6 with its preference for proportion is Aristotle's point, not a rejection of reference by Aquinas.",
-      "page": "44-45"
+      "page": "45"
      },
      {
       "question": "Are Aristotle's own proportions analogies in the later sense?",
@@ -2601,6 +3137,53 @@
       "question": "Has Aristotle a theory of analogy?",
       "claim": "No explicit one.",
       "page": "section \"History of the Concept of Analogy\" (web text, no pages)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knasas2024",
+  "author": "John F. X. Knasas",
+  "title": "Analogy and Aquinas's 'Ontotheology'",
+  "year": 2024,
+  "container": "Filosofija. Sociologija",
+  "volume": "35.3",
+  "pages": "264-271",
+  "doi": "10.6001/fil-soc.2024.35.3.3",
+  "catalogue": "https://api.openalex.org/works/W4401964672",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://www.lmaleidykla.lt/ojs/index.php/filosofija-sociologija/article/download/5406/4634",
+    "why_open": "open access journal",
+    "thesis": "Analogy is the grasp of sameness in difference, an object of the mind's first operation: a real common notion, seen only through its instances. Both proportionality and intrinsic and extrinsic attribution are kinds of it.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De ver. q.1 a.1",
+     "De ver. q.21 a.1",
+     "In I Sent. d.19 q.5 a.2 ad 1"
+    ],
+    "changed_position": "",
+    "remarks": "A living defence of the common analogous notion which Montagnes, Wippel and Rocca deny. He does not name them here. For Aristotle he only borrows the \"healthy\" example.",
+    "positions": [
+     {
+      "question": "Concept or judgement?",
+      "claim": "Concept: the notion of being is grasped by the first act of the mind.",
+      "page": "265"
+     },
+     {
+      "question": "What is analogy?",
+      "claim": "Sameness seen in difference.",
+      "page": "267"
+     },
+     {
+      "question": "How is being said of substance and accident?",
+      "claim": "By intrinsic attribution.",
+      "page": "267"
      }
     ]
    }
@@ -2851,6 +3434,89 @@
   ]
  },
  {
+  "id": "long2011",
+  "author": "Steven A. Long",
+  "title": "Analogia Entis: On the Analogy of Being, Metaphysics, and the Act of Faith",
+  "year": 2011,
+  "container": "University of Notre Dame Press",
+  "volume": "",
+  "pages": "",
+  "doi": "10.7274/24780489",
+  "catalogue": "https://openlibrary.org/works/OL15981056W ; https://api.openalex.org/works/W656559562 (open copy, dated 2024)",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "publisher's description (OpenAlex W656559562)",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As described: later silence is not retraction. Aquinas did not come back to questions already answered; the Summa presupposes De veritate, and proper proportionality is needed. The case is made from Aristotle as well as Aquinas.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De ver. q.2 a.11",
+     "ST I q.13 a.5"
+    ],
+    "changed_position": "",
+    "remarks": "OPEN BUT NOT FETCHED: Notre Dame's repository (curate.nd.edu, via doi 10.7274/24780489) answered our client with an empty bot-check response (202). A person can open it in a browser. Most useful single follow-up, since it argues from Aristotle.",
+    "positions": [
+     {
+      "question": "Did Aquinas change his mind?",
+      "claim": "No; historians take silence for change.",
+      "page": "publisher's description"
+     },
+     {
+      "question": "What is the Summa's relation to De veritate?",
+      "claim": "It presupposes it.",
+      "page": "publisher's description"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lyttkens1952",
+  "author": "Hampus Lyttkens",
+  "title": "The Analogy between God and the World: An Investigation of Its Background and Interpretation of Its Use by Thomas of Aquino",
+  "year": 1952,
+  "container": "Almqvist & Wiksells, Uppsala",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://doi.org/10.2307/2217152 (E. L. Mascall's review, Philosophical Quarterly 5, 1955, p. 186, which carries the title)",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "klubertanz1960, pp. 5, 13-19",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: Aquinas has three analogies of cause and effect; proportionality is only a logical help. The later commentators' identifications have no textual footing. The background runs from Aristotle's mathematical analogia and his separate pros hen, through Neoplatonism, Albert and Averroes.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "In I Sent. d.19 q.5 a.2 ad 1",
+     "De ver. q.2 a.11",
+     "SCG I.34"
+    ],
+    "changed_position": "",
+    "remarks": "Klubertanz p. 5 n. 3 notes that the Averroes link is not traced in detail.",
+    "positions": [
+     {
+      "question": "Where do analogia and pros hen come from?",
+      "claim": "Two different things in Aristotle, joined later (Klubertanz's report).",
+      "page": "Klubertanz 5"
+     },
+     {
+      "question": "What is proportionality for in Aquinas?",
+      "claim": "A logical aid.",
+      "page": "Klubertanz 14"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "mandolino2020",
   "author": "Giovanni Mandolino",
   "title": "Il circolo aristotelico di Bagdad e Avicenna (Ibn Sīnā)",
@@ -3073,6 +3739,99 @@
   ]
  },
  {
+  "id": "mcinerny1961",
+  "author": "Ralph M. McInerny",
+  "title": "The Logic of Analogy: An Interpretation of St. Thomas",
+  "year": 1961,
+  "container": "Martinus Nijhoff, The Hague",
+  "volume": "",
+  "pages": "",
+  "doi": "10.1007/978-94-010-2960-5",
+  "catalogue": "https://www.springer.com/978-94-010-2960-5",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "hochschild2001, p. 46; rocca1993, p. 651 n. 41",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: analogy is a doctrine about names, a logical one. Cajetan mixed metaphysical considerations into it by dividing kinds of analogy according to intrinsic and extrinsic denomination, and the division should go.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13 a.6",
+     "In I Sent. d.19 q.5 a.2 ad 1"
+    ],
+    "changed_position": "",
+    "remarks": "The Maritain Center site at Notre Dame (www3.nd.edu/~maritain/jmc/etext/LOA1.htm) hosts a text of this book, but answered 403 to our client, so nothing from it was used. A person can open it in a browser.",
+    "positions": [
+     {
+      "question": "Is analogy logic or metaphysics?",
+      "claim": "Logic; Cajetan confused the two orders.",
+      "page": "Hochschild 2001, 46"
+     },
+     {
+      "question": "Should attribution and proportionality be kept apart?",
+      "claim": "No.",
+      "page": "Hochschild 2001, 46"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mcinerny1996",
+  "author": "Ralph M. McInerny",
+  "title": "Aquinas and Analogy",
+  "year": 1996,
+  "container": "The Catholic University of America Press, Washington, D.C.",
+  "volume": "",
+  "pages": "ch. \"Where Cajetan Went Wrong\" pp. 3-29; \"Analogy in Aristotle\" pp. 30-48; \"Analogous Names\" pp. 86-101; \"Analogy and Participation\" pp. 152-164",
+  "doi": "10.2307/j.ctt284tq6",
+  "catalogue": "https://openlibrary.org/works/OL57279W (year, publisher); chapter pages from https://api.crossref.org/works/10.2307/j.ctt284tq6.5",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "publisher's description (OpenAlex W2182741885); darley2016; munoz2023, p. 42; ashworthdettore2025, sect. 8",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: Cajetan invented a division found nowhere in Aquinas by misreading In I Sent. d.19 q.5 a.2 ad 1 and by letting Greek usage rule the Latin loan-word. What Aquinas calls analogy of names answers to Aristotle's \"said in many ways\", not to Aristotle's analogia.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "In I Sent. d.19 q.5 a.2 ad 1",
+     "Metaph. IV.2 (legetai pollachos)",
+     "EN I.6"
+    ],
+    "changed_position": "",
+    "remarks": "The publisher's blurb says \"not found in Aquinas's writings or anywhere else\"; this is the publisher's wording. The strong form of the claim needs checking in the chapter \"Analogy in Aristotle\", pp. 30-48.",
+    "positions": [
+     {
+      "question": "What in Aristotle matches Aquinas's analogy?",
+      "claim": "Not his analogia but his \"said in many ways\".",
+      "page": "publisher's description"
+     },
+     {
+      "question": "Is word-for-word matching of analogia in Greek and Latin sound?",
+      "claim": "No, it is a source of confusion.",
+      "page": "publisher's description"
+     },
+     {
+      "question": "How do the two uses of the word differ?",
+      "claim": "Aristotle can use it for real orderings; Aquinas uses it only for an order among meanings (Darley's report).",
+      "page": "Darley 312-324 (page not shown)"
+     },
+     {
+      "question": "Where did Cajetan go wrong on the word?",
+      "claim": "He let Greek use rule the Latin use of a borrowed word (Muñoz, citing McInerny pp. 161-162).",
+      "page": "Muñoz 42"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "menndraft",
   "author": "Stephen Menn",
   "title": "The Aim and the Argument of Aristotle's Metaphysics, section Iβ2",
@@ -3219,6 +3978,52 @@
       "question": "Did Boethius identify pros hen with analogy?",
       "claim": "No: analogy (equal ratios) is a separate case of deliberate equivocation, beside likeness, derivation from one and reference to one.",
       "page": "64"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "munoz2023",
+  "author": "Ceferino Muñoz Medina",
+  "title": "El debate sobre la analogía en Cayetano. Una revisión panorámica de las posiciones fundamentales de los últimos años",
+  "year": 2023,
+  "container": "Disputatio",
+  "volume": "12, no. 26",
+  "pages": "33-52",
+  "doi": "10.63413/disputatio.722",
+  "catalogue": "https://api.openalex.org/works/W7169863171",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://studiahumanitatis.eu/ojs/index.php/disputatio/article/download/2023-munoz-cayetano/563",
+    "why_open": "open access journal",
+    "thesis": "Survey of the readers of Cajetan in groups: defenders of continuity, those who give logic priority, critics, those who read him on his own terms. Conclusion: Cajetan's is a new, post-Scotist and mainly logical doctrine and should not be called Aquinas's.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "In I Sent. d.19 q.5 a.2 ad 1",
+     "Metaph. IV.2"
+    ],
+    "changed_position": "",
+    "remarks": "He says proportionality is \"apparently absent\" from Aquinas's work (p. 41), which De ver. q.2 a.11 contradicts; treat that sentence with care.",
+    "positions": [
+     {
+      "question": "Is analogy Aristotle's?",
+      "claim": "Aristotle lays down the doctrine, and Muñoz places it in Metaph. IV (being said in many ways but toward one), not in Aristotle's analogia.",
+      "page": "33"
+     },
+     {
+      "question": "Should Cajetan's doctrine be called Aquinas's?",
+      "claim": "No.",
+      "page": "47"
+     },
+     {
+      "question": "Did Cajetan start from the Sentences text?",
+      "claim": "Yes, whatever some say; he cites it expressly.",
+      "page": "46"
      }
     ]
    }
@@ -3494,6 +4299,48 @@
   ]
  },
  {
+  "id": "penido1931",
+  "author": "Maurílio Teixeira-Leite Penido",
+  "title": "Le rôle de l'analogie en théologie dogmatique",
+  "year": 1931,
+  "container": "Vrin, Paris (Bibliothèque thomiste 15)",
+  "volume": "",
+  "pages": "",
+  "doi": "",
+  "catalogue": "https://www.persee.fr/doc/phlou_0776-555x_1932_num_34_34_2660_t1_0268_0000_2 (review in Revue néo-scolastique, 1932)",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "contat2017, pp. 646-653",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: Cajetan is the right guide. True metaphysical analogy is proper proportionality, with attribution virtually included because every existence depends on a first.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "De ver. q.2 a.11",
+     "Aquinas In I Ethic. l.7 n. 96",
+     "Super Ps. 34 v. 7"
+    ],
+    "changed_position": "",
+    "remarks": "The best case for lasting proportionality: the comment on EN I.6 is later than De veritate. Klubertanz pp. 44-45 replies that there Aquinas is only following Aristotle.",
+    "positions": [
+     {
+      "question": "Attribution or proportionality?",
+      "claim": "Proportionality formally, with attribution mixed in (Penido p. 57, quoted by Contat).",
+      "page": "Contat 650"
+     },
+     {
+      "question": "What proves continuity from Aquinas to Cajetan?",
+      "claim": "Aquinas's late commentary on EN I.6 (Contat's report).",
+      "page": "Contat 648"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "pickstock2005",
   "author": "Catherine Pickstock",
   "title": "Duns Scotus: His Historical and Contemporary Significance",
@@ -3556,6 +4403,47 @@
       "question": "Is pros hen enough for a science of being?",
       "claim": "No.",
       "page": "abstract"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ramirez1953",
+  "author": "Santiago Ramírez",
+  "title": "En torno a un famoso texto de santo Tomás sobre la analogía",
+  "year": 1953,
+  "container": "Sapientia",
+  "volume": "8",
+  "pages": "166-192",
+  "doi": "",
+  "catalogue": "bibliographic details as cited in klubertanz1960 p. 14 n. 29, rocca1993 p. 651 n. 41 and munoz2023 p. 39 n. 47; no catalogue entry reached",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "klubertanz1960, p. 14 n. 29; munoz2023, p. 39",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: the Sentences text is not parallel to De ver. q.2 a.11; its third member is intrinsic attribution, not proportionality.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "In I Sent. d.19 q.5 a.2 ad 1",
+     "De ver. q.2 a.11"
+    ],
+    "changed_position": "Muñoz p. 39 sets this \"segunda etapa\" against the \"primer Ramírez\" of 1922 (p. 38), who defended continuity from Aquinas to Cajetan.",
+    "remarks": "The year, volume and pages come from three independent citations, not from a catalogue.",
+    "positions": [
+     {
+      "question": "Is Cajetan's textual base sound?",
+      "claim": "No.",
+      "page": "Klubertanz 14 n. 29"
+     },
+     {
+      "question": "What did he now think of Cajetan?",
+      "claim": "That Cajetan added to Aquinas (Muñoz's report of his \"second stage\").",
+      "page": "Muñoz 39"
      }
     ]
    }
@@ -3651,6 +4539,110 @@
       "question": "How does analogy differ from pros hen?",
       "claim": "Following Owen: focal meaning is inclusion of one definition in others; analogy only sets terms in a proportion.",
       "page": "16 n. 15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rocca1993",
+  "author": "Gregory P. Rocca",
+  "title": "Aquinas on God-Talk: Hovering over the Abyss",
+  "year": 1993,
+  "container": "Theological Studies",
+  "volume": "54",
+  "pages": "641-661",
+  "doi": "",
+  "catalogue": "https://theologicalstudies.net/articles/aquinas-on-god-talk-hovering-over-the-abyss/",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://theologicalstudies.net/wp-content/uploads/2022/08/54.4.2.pdf",
+    "why_open": "journal's own free archive",
+    "thesis": "Aquinas keeps negative and positive theology together by analogy, and analogy is a matter of true judgements, not of a shared concept. Its unity lies in the one reality to which the things named are related. Cajetan's scheme, built on two early texts, has been largely refuted.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13 a.2, a.5, a.6",
+     "SCG I.34",
+     "De ver. q.2 a.11",
+     "In I Sent. d.19 q.5 a.2 ad 1"
+    ],
+    "changed_position": "",
+    "remarks": "Refers for the Aristotle material to his 1989 CUA dissertation, \"Analogy as Judgment and Faith in God's Incomprehensibility\", pp. 179-196. His charge that Cajetan denied any intrinsic direct analogy is contested by Cajetan no. 11 (attribution \"formally, not materially\") and by Hochschild 2001.",
+    "positions": [
+     {
+      "question": "Is the Thomist analogy Aristotle's, and under what name?",
+      "claim": "The idea of an intelligible ambiguity is Aristotle's; the word analogia belongs in him to mathematics and biology.",
+      "page": "656 n. 55"
+     },
+     {
+      "question": "Where does the unity of analogy lie?",
+      "claim": "In a single reality, not a single concept.",
+      "page": "656"
+     },
+     {
+      "question": "Concept or judgement?",
+      "claim": "Judgement; he owns that Aquinas nowhere says so.",
+      "page": "653"
+     },
+     {
+      "question": "Does Cajetan report Aquinas?",
+      "claim": "No; the critics have mostly won the argument over the typology.",
+      "page": "651"
+     },
+     {
+      "question": "Did Aquinas change his mind?",
+      "claim": "Yes, following Klubertanz and Montagnes: he left proportionality as the only possible analogy once he saw that direct two-term judgement did not harm transcendence.",
+      "page": "651 n. 41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rocca2004",
+  "author": "Gregory P. Rocca",
+  "title": "Speaking the Incomprehensible God: Thomas Aquinas on the Interplay of Positive and Negative Theology",
+  "year": 2004,
+  "container": "The Catholic University of America Press, Washington, D.C.",
+  "volume": "",
+  "pages": "xxvi + 412 pp.; ch. \"Analogy in Aristotle\" pp. 77-92; \"The Various Meanings of Analogy in Aquinas\" pp. 93-134; \"The Unity and Diversity of Analogy as a Web of Predication\" pp. 135-153; \"Analogy as Judgment in Aquinas\" pp. 154-196",
+  "doi": "10.2307/j.ctt2853rp",
+  "catalogue": "https://api.crossref.org/works/10.2307/j.ctt2853rp.9",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "reported",
+    "read_extent": "",
+    "reported_by": "cross2006 (Journal of Theological Studies 57, pp. 360-363, abstract text in OpenAlex); Austin Stevenson, unpublished review on his own site; Peter C. Phan, Catholic Books Review 2004",
+    "opened_url": "",
+    "why_open": "",
+    "thesis": "As reported: for Aquinas analogy is basically logical or semantic, though often resting on metaphysical claims; it lies in judgement; proportionality is secondary to \"referential multivocity\", the many-to-one and one-to-another order.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "ST I q.13",
+     "De ver. q.2 a.11"
+    ],
+    "changed_position": "",
+    "remarks": "THE CHAPTER ON ARISTOTLE (pp. 77-92) WAS NOT OPENED and no review found says what it argues, beyond that it treats Aristotle first. For Rocca on Aristotle use rocca1993 n. 55, in his own words. Phan states the book is the 1989 dissertation revised. Stevenson's review is unpublished, on his own site.",
+    "positions": [
+     {
+      "question": "Names or being?",
+      "claim": "Logical at base, but often parasitic on metaphysics, so as to join the two schools (Cross's report).",
+      "page": "Cross 360-363 (abstract; exact page not shown)"
+     },
+     {
+      "question": "What place has proportionality?",
+      "claim": "Secondary to and dependent on referential multivocity (Stevenson's report).",
+      "page": "Stevenson, para. on Part Two"
+     },
+     {
+      "question": "What makes the many meanings one?",
+      "claim": "A single reality to which they refer, not a common meaning (Rocca p. 151, quoted by Stevenson).",
+      "page": "Stevenson, quoting Rocca 151"
      }
     ]
    }
@@ -4060,6 +5052,105 @@
       "question": "Does being satisfy it?",
       "claim": "Here only a question put to Aristotle: is being shown non-univocal in the first place?",
       "page": "§6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "stefanczyk2025",
+  "author": "Andrzej P. Stefańczyk",
+  "title": "Naming the Ineffable: St. Thomas Aquinas's Teaching on the Divine Names",
+  "year": 2025,
+  "container": "Przegląd Tomistyczny",
+  "volume": "31",
+  "pages": "53-94 (first page); OpenAlex gives 51-92",
+  "doi": "10.12775/PT.2544-1000.31.02",
+  "catalogue": "https://api.openalex.org/works/W7117667804",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "part",
+    "read_extent": "pp. 78-86 (section 4.1, Analogy)",
+    "reported_by": "",
+    "opened_url": "https://apcz.umk.pl/PT/article/download/67821/44823",
+    "why_open": "journal's own free copy",
+    "thesis": "Aquinas took Aristotle's many-to-one naming and gave it the name analogy, for the sake of the divine names. Such naming needs a real ground in causal dependence.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "EN I.6 1096b14-29",
+     "SCG I.34",
+     "ST I q.13 a.5",
+     "Aquinas In De div. nom. VII l.4"
+    ],
+    "changed_position": "",
+    "remarks": "The passages on Aristotle stand very close in wording to Darley 2016 without citing it in the pages read; do not count them as independent witnesses.",
+    "positions": [
+     {
+      "question": "Is it Aristotle's?",
+      "claim": "The relation is, the name is not.",
+      "page": "80"
+     },
+     {
+      "question": "Does Aristotle himself separate the two?",
+      "claim": "Yes.",
+      "page": "78 n. 78"
+     },
+     {
+      "question": "Names or being?",
+      "claim": "Naming cannot stand alone.",
+      "page": "82"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "theron2002",
+  "author": "Stephen Theron",
+  "title": "Metaphysical Analogy",
+  "year": 2002,
+  "container": "Proceedings of the Society for Medieval Logic and Metaphysics",
+  "volume": "2",
+  "pages": "26-33",
+  "doi": "",
+  "catalogue": "https://faculty.fordham.edu/klima/SMLM/",
+  "readings": [
+   {
+    "reader": "c",
+    "access": "read",
+    "read_extent": "all",
+    "reported_by": "",
+    "opened_url": "https://faculty.fordham.edu/klima/SMLM/PSMLM2/PSMLM2.pdf",
+    "why_open": "society's own free online proceedings",
+    "thesis": "Words are analogous because things are. The analogy between acts of being comes first, and the analogy of names is one case of it.",
+    "sense_of_analogy": null,
+    "turns_on": [
+     "Categories 1",
+     "ST I q.4 a.3 ad 3"
+    ],
+    "changed_position": "",
+    "remarks": "Gives us Rocca's own sentence against McInerny, from the closed 1998 review. The dated volume is a pre-print series.",
+    "positions": [
+     {
+      "question": "Names or being?",
+      "claim": "Being first.",
+      "page": "29"
+     },
+     {
+      "question": "Is analogy as a kind of equivocity Aristotelian?",
+      "claim": "Support for that view can be found in Aristotle; its effect was to push metaphysical analogy aside.",
+      "page": "30"
+     },
+     {
+      "question": "Did Aristotle discuss words only?",
+      "claim": "No: in the Categories he speaks of synonymous and homonymous things.",
+      "page": "29"
+     },
+     {
+      "question": "Is it a fault in Cajetan to differ from Aquinas?",
+      "claim": "No.",
+      "page": "32"
      }
     ]
    }
