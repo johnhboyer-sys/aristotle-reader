@@ -473,8 +473,7 @@
    "line": "1029a10",
    "gr": "καὶ ἔτι ἡ ὕλη οὐσία γίγνεται",
    "ids": [
-    "M3:0.1.1.1.2.1.2.2.2",
-    "M3:0.1.1.1.2.1.2.2.2.1"
+    "M3:0.1.1.1.2.1.2.2.2"
    ],
    "ross_line": "1029a10",
    "ross_at": "and further, on this view",
@@ -484,7 +483,19 @@
     "et adhuc"
    ],
    "conf": "high",
-   "why": "His words in nn. 1278 and 1281. The thesis that matter is substance could be taken as prefatory, but he expounds it under 'dicit ergo primo', as part of the argument."
+   "why": "His words in nn. 1278 and 1281. The statement goes under this whole part; the first member begins after it."
+  },
+  {
+   "line": "1029a10",
+   "gr": "εἰ",
+   "ids": [
+    "M3:0.1.1.1.2.1.2.2.2.1"
+   ],
+   "ross_line": "1029a11",
+   "ross_at": "For if this is not substance",
+   "moerbeke": "Si enim non ipsa",
+   "conf": "medium",
+   "why": "No ibi. “And further, on this view matter becomes substance” states the point for the whole part; the ancients’ reason begins at “if”. The reader had put it with its parent, because Aquinas takes the statement in under “Dicit ergo primo”; the owner confirmed on 2026-12-23 that this does not count against the ruling. What is left to judge is whether the statement is distinct enough."
   },
   {
    "line": "1029a20",
@@ -2109,7 +2120,7 @@
  "doubts": [
   "n. 1299–1300: the Latin Aristotle and Aquinas have 1029b1–2 (Quoniam autem in principio) before 1029b3–12 (Praeopere enim); this Greek text and Ross have them after, so M3:0.1.1.1.2.1.3.3 comes before M3:0.1.1.1.2.1.3.2 in the starts, and nn. 1300–1305 are marked as going back.",
   "n. 1280: the Latin Aristotle has 'Ipsum enim hoc manifestum' and Aquinas explains 'est manifestum'; the Greek at 1029a10 has ἄδηλον, 'obscure'. He gives the opposite sense.",
-  "n. 1281: the words 'et adhuc materia substantia sit' state the point before the argument ('Si enim non ipsa'), so M3:0.1.1.1.2.1.2.2.2.1 could begin at 1029a10 εἰ; I left it with its parent because he expounds these words under 'Dicit ergo primo'.",
+  "n. 1281: the words 'et adhuc materia substantia sit' state the point before the argument ('Si enim non ipsa'), so M3:0.1.1.1.2.1.2.2.2.1 could begin at 1029a10 εἰ; I left it with its parent because he expounds these words under 'Dicit ergo primo'. Since moved: the owner confirmed on 2026-12-23 that this does not count against the ruling.",
   "n. 1294–1296: the two reasons in the draft cover only the setting aside of the composite; the remarks that matter is in a way manifest and that the third, form, must be examined (1029a32–33) have no part of their own.",
   "n. 1293: the Latin says the composite becomes an actual being through the form ('per ipsam compositum fit ens actu'); Rowan says that form 'becomes an actual being by means of the composite itself', which reverses it.",
   "n. 1285: the Latin has 'neque qualitas'; the Greek has ποσὸν and the Latin Aristotle 'nec quantitas', and Rowan prints 'nor a quantity'. 'Qualitas' looks like a slip.",

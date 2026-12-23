@@ -705,8 +705,7 @@
    "line": "1036b22",
    "gr": "διὸ καὶ",
    "ids": [
-    "M3:0.1.1.1.2.2.1.1.1.2.1.2.3.1.2.3",
-    "M3:0.1.1.1.2.2.1.1.1.2.1.2.3.1.2.3.1"
+    "M3:0.1.1.1.2.2.1.1.1.2.1.2.3.1.2.3"
    ],
    "ross_line": "1036b22",
    "ross_at": "And so to reduce",
@@ -715,8 +714,20 @@
     "1516",
     "quare omnia"
    ],
+   "conf": "high",
+   "why": "The ibi is plain for the true solution. The first member begins after the general statement."
+  },
+  {
+   "line": "1036b23",
+   "gr": "ἔνια γὰρ",
+   "ids": [
+    "M3:0.1.1.1.2.2.1.1.1.2.1.2.3.1.2.3.1"
+   ],
+   "ross_line": "1036b23",
+   "ross_at": "for some things surely",
+   "moerbeke": "Quaedam enim forsan",
    "conf": "medium",
-   "why": "The ibi is plain for the true solution. The first member could begin after the general statement, at ἔνια γὰρ (1036b23), if that is counted a preface; but n. 1516 gives the statement itself under «dicit ergo primo», and the next words only give its reason."
+   "why": "No ibi. That it is useless to reduce all things so and take away the matter is said of natural things and mathematicals alike, so it goes under the whole solution; natural things begin at “for some things”. The reader had put it with its parent, because Aquinas takes the statement in under “Dicit ergo primo”; the owner confirmed on 2026-12-23 that this does not count against the ruling. What is left to judge is whether the statement is distinct enough."
   },
   {
    "line": "1036b32",
@@ -1827,7 +1838,7 @@
   }
  ],
  "doubts": [
-  "n. 1516: the draft gives the true solution a first member with no ibi. The words «superfluum est omnes species rerum reducere ad numeros» (1036b22–23) speak of sensible and intelligible matter alike, so they might be a preface to both members, with the first beginning at ἔνια γὰρ (1036b23). They are kept in the first member because he brings them in with «Dicit ergo primo».",
+  "n. 1516: the draft gives the true solution a first member with no ibi. The words «superfluum est omnes species rerum reducere ad numeros» (1036b22–23) speak of sensible and intelligible matter alike, so they might be a preface to both members, with the first beginning at ἔνια γὰρ (1036b23). They are kept in the first member because he brings them in with «Dicit ergo primo». Since moved: the owner confirmed on 2026-12-23 that this does not count against the ruling.",
   "n. 1514: the draft counts three arguments, as n. 1512 does, but Aquinas adds that the third «non est alia ratio a secunda», only an absurdity that follows from it.",
   "n. 1515: the conclusion at 1036b21–22 («concludit: dictum esse …») closes the whole difficulty, but the draft has no part for it, so it falls under the third argument.",
   "n. 1501: Rowan leaves out the threefold division of the first part («Circa primum tria facit … ibi, palam autem et cetera»), so two pointers have no English.",

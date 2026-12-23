@@ -545,8 +545,7 @@
    "line": "1030b28",
    "gr": "ἔστι δὲ ἀπορία καὶ ἑτέρα",
    "ids": [
-    "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.3.2",
-    "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.3.2.1"
+    "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.3.2"
    ],
    "ross_line": "1030b28",
    "ross_at": "But there is also a second difficulty",
@@ -556,7 +555,19 @@
     "est autem"
    ],
    "conf": "high",
-   "why": "n. 1347 puts «est alia dubitatio de praedictis» under «Dicit ergo primo», so the raising of the doubt begins at the same words as the whole part."
+   "why": "His ibi for the second doubt. The announcement goes under the whole part; the doubt itself begins after it."
+  },
+  {
+   "line": "1030b28",
+   "gr": "εἰ μὲν γὰρ",
+   "ids": [
+    "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2.3.2.1"
+   ],
+   "ross_line": "1030b28",
+   "ross_at": "For if snub nose",
+   "moerbeke": "Si enim idem est simus nasus",
+   "conf": "medium",
+   "why": "No ibi. “There is another difficulty about them” only announces the doubt; the doubt itself begins at “if”. The reader had put it with its parent, because Aquinas takes the statement in under “Dicit ergo primo”; the owner confirmed on 2026-12-23 that this does not count against the ruling. What is left to judge is whether the statement is distinct enough."
   },
   {
    "line": "1031a7",
