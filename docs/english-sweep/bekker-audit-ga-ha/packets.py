@@ -12,7 +12,7 @@ if '--check' in sys.argv:
     for x in A:
         if x['n'] not in CH: continue
         W = C[CH[x['n']]]['words']
-        for o in [x] + [x[k] for k in ('objection', 'better') if x.get(k)]:
+        for o in [x] + [x[k] for k in ('objection', 'better', 'r3') if x.get(k)]:
             w = low(o['w']); i = o['i']
             if not w or low(' '.join(W[i:i + len(w)])) != w:
                 near = [j for j in range(max(0, i - 25), i + 26) if low(' '.join(W[j:j + len(w)])) == w]
