@@ -43,3 +43,42 @@ def column_range(first: str, last: str) -> list[str]:
                 continue
             out.append(f"{page}{side}")
     return out
+
+
+def line_place(lines: list[dict], n: int) -> int:
+    """Where line `n` stands in a column's Greek: its first place, or that of
+    the first line past it when the edition has no line of that number."""
+    for i, line in enumerate(lines):
+        if line["n"] == n:
+            return i
+    return next((i for i, line in enumerate(lines) if line["n"] > n), len(lines))
+
+
+def printed_order(line_ns: list[int], runs: list[dict]) -> list[int]:
+    """A column's line numbers in the order a translation prints them.
+
+    `runs` are the column's declared moves, each {from, to, before}: the lines
+    from..to stand directly before the line `before` (Ross's Metaphysics prints
+    1029b3-12 before 1029b1). The rest keep the order of their numbers. A run
+    that names a line the column lacks, or that moves nothing, raises."""
+    order = sorted(set(line_ns))
+    for r in runs:
+        lo, hi, before = r["from"], r["to"], r["before"]
+        run = [n for n in order if lo <= n <= hi]
+        rest = [n for n in order if not lo <= n <= hi]
+        if lo not in run or hi not in run or before not in rest:
+            raise ValueError(f"moved lines {r}: a line is not in the column")
+        at = rest.index(before)
+        moved = rest[:at] + run + rest[at:]
+        if moved == order:
+            raise ValueError(f"moved lines {r}: they already stand there")
+        order = moved
+    return order
+
+
+def runs_back(ticks: list[dict], line_ns: list[int], runs: list[dict]) -> list[tuple[int, int]]:
+    """The (line, next line) pairs at which the numbers down a translation run
+    back, read in its declared order (printed_order)."""
+    rank = {n: i for i, n in enumerate(printed_order(line_ns, runs))} if runs else {}
+    ns = [t["n"] for t in sorted(ticks, key=lambda t: t["offset"])]
+    return [(a, b) for a, b in zip(ns, ns[1:]) if rank.get(b, b) < rank.get(a, a)]

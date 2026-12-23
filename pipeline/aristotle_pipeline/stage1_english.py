@@ -21,6 +21,7 @@ from pathlib import Path
 from lxml import etree
 
 from .config import BUILD_DIR, Manifest
+from .refs import printed_order
 from .stage1_common import StandoffChunkMixin, carry_trailing_paragraphs, local_name, write_json
 
 _WS = re.compile(r"\s+")
@@ -162,12 +163,16 @@ def _snap_word(text: str, off: int) -> int:
     return min(cands, key=lambda c: abs(c - off)) if cands else off
 
 
-def add_bekker_gutter(english: dict, spine: dict, dense: bool = False) -> None:
+def add_bekker_gutter(english: dict, spine: dict, dense: bool = False,
+                      moved: dict[str, list[dict]] | None = None) -> None:
     """Attach to each English chunk a `bekker` list of {n, offset, real}: Bekker
     line ticks at the Greek's cadence (line 1, then every 5th line) down the
     English prose. Real anchors are the TEI line milestones (column start + the
     ~line-20 mark); intervening ticks are proportional estimates (real=False),
-    word-snapped. The reader renders them as a left gutter beside the prose."""
+    word-snapped. The reader renders them as a left gutter beside the prose.
+    `moved` is {column: [run, ...]} for lines the translation prints out of
+    order (refs.printed_order): there the gutter counts places in the printed
+    order instead of numbers, and the runs go out with the chunk as `moved`."""
     line_ms = english.get("_line_ms", {})
     greek_by_id = {s["id"]: s["lines"] for s in spine["segments"]}
     for c in english["chunks"]:
@@ -175,6 +180,11 @@ def add_bekker_gutter(english: dict, spine: dict, dense: bool = False) -> None:
         if not greek:
             continue
         text, tlen = c["text"], len(c["text"])
+        if runs := (moved or {}).get(c.get("column")):
+            c["bekker"] = _moved_gutter(text, printed_order([l["n"] for l in greek], runs),
+                                        dict(line_ms.get(c["id"], [])), dense)
+            c["moved"] = runs
+            continue
         first_line, last = greek[0]["n"], greek[-1]["n"]
         reals = {int(n): off for n, off in line_ms.get(c["id"], [])}
         # The column starts at its first Bekker line, unless an anchor found a
@@ -213,6 +223,25 @@ def add_bekker_gutter(english: dict, spine: dict, dense: bool = False) -> None:
             by_off[off] = {"n": t, "offset": off, "real": real}
         ticks = sorted(by_off.values(), key=lambda x: x["offset"])
         c["bekker"] = ticks
+
+
+def _moved_gutter(text: str, order: list[int], reals: dict[int, int], dense: bool) -> list[dict]:
+    """add_bekker_gutter for a column whose lines the translation prints in
+    `order`: the same cadence, each number at its place in that order."""
+    place = {n: i for i, n in enumerate(order)}
+    reals = {place[n]: off for n, off in reals.items() if n in place}
+    if 0 not in reals.values():
+        reals.setdefault(0, 0)
+    pts = sorted({*reals.items(), (len(order) - 1, len(text))})
+    ticks: dict[int, dict] = {}
+    for i, n in enumerate(order):
+        if n != 1 and n % 5 and not (dense and i in reals):
+            continue
+        real = i in reals
+        off = reals[i] if real else _snap_word(text, round(_interp_offset(pts, i)))
+        if off not in ticks or (real and not ticks[off]["real"]):
+            ticks[off] = {"n": n, "offset": off, "real": real}
+    return [ticks[off] for off in sorted(ticks)]
 
 
 def _snap_to_sentence(greek_lines, target_line):

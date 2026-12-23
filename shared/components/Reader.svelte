@@ -2,6 +2,7 @@
   import { onMount, onDestroy, tick } from 'svelte';
   import { fade } from 'svelte/transition';
   import { rowGroups } from '../lib/row-groups';
+  import { lineIndex } from '../lib/moved-lines';
   import { hitTokens, fetchBook, parseBekker, lineAnchor, lineRef, nearestLineAnchor, fetchSidenotes, fetchFigures, fetchQuotations, fetchLevel, type LevelData, type Segment, type GreekLine, type Token, type BookData, type OverlayPiece, type Quotation, anchorCite, citeOfId, citeLabelOf, isChapterSection, isNonBekker, tickCite } from '../lib/data';
   import { READ } from '../lib/level-columns';
   import { animateLevel, centreTarget, clearLevel, focusIsVisible, levelViewportHeight, scrollToPlace, setupLevel, stopLevelAnimation, updateLevel, watchBekkerTick, type LeveledRow } from '../lib/level-layout';
@@ -1062,6 +1063,10 @@
             const marked = flow.map((p, j) => ({ ...p, sourceColumn: source.seg.column,
               ...(p.n === 1 && !p.para ? { column: source.seg.column } : {}),
               ...(j === firstTick ? { anchor: source.seg.column } : {}),
+              // A column that opens on a moved line names itself there (b3), as
+              // no line 1 stands at its head to do it.
+              ...(j === firstTick && source.seg.english?.moved && p.n !== 1
+                ? { open: `${source.seg.column.slice(-1)}${p.n}`, openRef: String(p.n) } : {}),
             }));
             // A paragraph start inside a joined row keeps its break in the English.
             const join: FlowPart = source.paragraph ? { text: null, n: null, real: false, para: true } : { text: ' ', n: null, real: false };
@@ -1618,15 +1623,11 @@
       .sort((a, b) => a.beforeLine - b.beforeLine || (a.wordIndex || 0) - (b.wordIndex || 0));
     if (!starts.length) return [{ chapter: null, bekker: '', lines: greek, flow: flowFor(0, text.length), sidenotes: sidesIn(0, text.length), figs: figsIn(0, text.length), ...overlaysFor(null) }];
 
-    const lineIdx = (beforeLine: number) => {
-      const i = greek.findIndex(l => l.n >= beforeLine);
-      return i === -1 ? greek.length : i;
-    };
     // Each chapter boundary is a cut at (line index, word index within the line),
     // and in the English at an offset kept clear of any marker.
     const bounds = starts.map(s => ({
       chapter: s.chapter, bekker: s.bekker, engOffset: snapPastMarker(text, s.engOffset),
-      idx: lineIdx(s.beforeLine), word: s.wordIndex || 0,
+      idx: lineIndex(greek, s.beforeLine), word: s.wordIndex || 0,
     }));
 
     // The Greek lines spanning a block from cut (idxA,wA) to cut (idxB,wB),

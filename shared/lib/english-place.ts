@@ -8,6 +8,7 @@
 // a run of chapter slices, so a hit is placed in its own slice and the snippet
 // never runs across into the next chapter's text.
 import type { OverlayPiece, Segment } from './data';
+import { placeIn, printedOrder } from './moved-lines';
 import { englishTermMatcher, englishWords, type EnglishWord } from './search';
 import { esc } from './text';
 import type { TranslationRef } from './works';
@@ -224,11 +225,14 @@ function lineFor(seg: Segment, piece: Piece, offset: number): { line: number; su
   if (ticks.length) {
     let i = 0;
     while (i + 1 < ticks.length && ticks[i + 1].offset <= offset) i++;
-    const a = ticks[i];
-    const b = ticks[i + 1];
+    const order = piece.chapter === null ? printedOrder(seg) : null;
+    const place = placeIn(order);
+    const a = { ...ticks[i], n: place(ticks[i].n) };
+    const b = ticks[i + 1] && { ...ticks[i + 1], n: place(ticks[i + 1].n) };
     estimate = b && b.offset > a.offset && offset >= a.offset
       ? a.n + Math.floor(((offset - a.offset) * (b.n - a.n)) / (b.offset - a.offset))
       : a.n;
+    if (order) estimate = order[estimate] ?? null;
   } else if (piece.chapter === null) {
     estimate = lines[Math.min(lines.length - 1,
       Math.floor((offset / Math.max(1, piece.text.length)) * lines.length))].n;

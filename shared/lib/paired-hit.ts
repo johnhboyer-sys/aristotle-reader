@@ -11,6 +11,7 @@
 // Pure: no Svelte, no fetching. Ported between the sister readers as one file.
 import type { BookData, Segment } from './data';
 import { englishPlace, overlayPieces, plainEnglish, translationTexts } from './english-hit';
+import { lineIndex, placeIn, printedOrder } from './moved-lines';
 import { englishWords } from './search';
 import type { TranslationRef } from './works';
 
@@ -106,6 +107,14 @@ export function pairUnits(book: Book, translations: Ref[]): PairIndex {
   if (!pins.length) {
     for (const seg of segs) {
       const ticks = seg.english?.bekker ?? [];
+      const order = printedOrder(seg);
+      if (order) {
+        const units = movedUnits(seg, order, translations);
+        index.units.push(...units);
+        index.bySection.set(seg.column, units);
+        index.owners.set(seg.id, seg.greek.flatMap(l => l.tokens.map(() => units.find(u => u.greek.some(g => g.n === l.n && g.sub === l.sub))!)));
+        continue;
+      }
       const starts = [...new Set([seg.greek[0]?.n ?? 1, ...ticks.map(t => t.n)])].sort((a,b) => a-b);
       const units = starts.map((n, i): PairUnit => {
         const end = starts[i+1] ?? Infinity;
@@ -218,9 +227,43 @@ export function pairUnits(book: Book, translations: Ref[]): PairIndex {
   return index;
 }
 
+// The primary's text for the places [from, to) of its printed order: the old
+// B-view rule (bekkerEnglish), counted in places.
+function printedEnglish(seg: Segment, order: number[], from: number, to: number): string {
+  const place = placeIn(order);
+  const { text, bekker: ticks = [] } = seg.english!;
+  const start = [...ticks].reverse().find(t => place(t.n) <= from)?.offset ?? 0;
+  return text.slice(start, ticks.find(t => place(t.n) >= to)?.offset ?? text.length).trim();
+}
+
+// The tick units of a column whose primary prints lines out of order. A unit
+// is a run of lines that stand together in the Greek and in the English both,
+// so it ends at a tick and wherever a moved line parts the two.
+function movedUnits(seg: Segment, order: number[], translations: Ref[]): PairUnit[] {
+  const ticks = new Set(seg.english?.bekker?.map(t => t.n));
+  const at = order.map(n => lineIndex(seg.greek, n));
+  const starts = order.flatMap((n, i) => {
+    const follows = i > 0 && seg.greek.slice(at[i - 1], at[i]).every(l => l.n === order[i - 1]) && at[i] > at[i - 1];
+    return !follows || ticks.has(n) ? [i] : [];
+  });
+  return starts.map((from, i): PairUnit => {
+    const to = starts[i + 1] ?? order.length;
+    const lines = new Set(order.slice(from, to));
+    return {
+      section: seg.column, turn: -1,
+      first: seg.greek.slice(0, at[from]).reduce((sum, l) => sum + l.tokens.length, 0),
+      greek: seg.greek.filter(l => lines.has(l.n)).map(l => ({ n: l.n, sub: l.sub, from: 0, to: l.text.length, text: l.text.trim() })),
+      english: Object.fromEntries(translations.map(t => [t.id, t.slot === 'english'
+        ? printedEnglish(seg, order, from, to) : bekkerEnglish(seg, t, order[from], order[to - 1] + 1)])),
+    };
+  });
+}
+
 // The old B-view rule: text from the last tick at or before the line,
 // up to the next tick. Other translations use their own tick offsets.
 export function bekkerEnglish(seg: Segment, t: Ref, from: number, to: number): string {
+  const order = t.slot === 'english' ? printedOrder(seg) : null;
+  if (order) return printedEnglish(seg, order, placeIn(order)(from), placeIn(order)(to - 1) + 1);
   const pieces = t.slot === 'english' ? (seg.english ? [seg.english] : []) : overlayPieces(seg,t);
   const start = (piece: typeof pieces[number]) => {
     const chapter = 'chapter' in piece ? piece.chapter : undefined;
@@ -244,6 +287,15 @@ export function pairContext(index: PairIndex, seg: Segment, unit: PairUnit, cont
   const reach = context === 's' ? Infinity : 1;
   const from = unit.greek[0]?.n ?? 1;
   const to = unit.greek.at(-1)?.n ?? from;
+  const order = printedOrder(seg);
+  if (order) {
+    const places = unit.greek.map(l => placeIn(order)(l.n));
+    const greek = seg.greek.slice(Math.max(0, lineIndex(seg.greek, from) - reach), lineIndex(seg.greek, to) + reach + 1);
+    return { ...unit, greek: greek.map(l => ({ n: l.n, sub: l.sub, from: 0, to: l.text.length, text: l.text })),
+      english: Object.fromEntries(index.translations.map(t => [t.id, t.slot === 'english'
+        ? printedEnglish(seg, order, Math.min(...places) - reach, Math.max(...places) + reach + 1)
+        : bekkerEnglish(seg, t, from - reach, to + reach + 1)])) };
+  }
   const greek = seg.greek.filter(l => l.n >= from-reach && l.n <= to+reach);
   return { ...unit, greek: greek.map(l => ({n:l.n,sub:l.sub,from:0,to:l.text.length,text:l.text})),
     english: Object.fromEntries(index.translations.map(t => [t.id, bekkerEnglish(seg,t,from-reach,to+reach+1)])) };
@@ -398,7 +450,8 @@ export function pairGreekText(unit: PairUnit): string {
 export function pairGreekWindow(seg: Segment, unit: PairUnit, line: number, context: '1' | '3' | 's', lastTok?: number, sub?: string): PairUnit {
   if (context === 's') return unit;
   const count = Number(context);
-  const at = Math.max(0, seg.greek.findIndex(l => l.n > line || (l.n === line && (l.sub ?? '') >= (sub ?? ''))));
+  const own = seg.greek.findIndex(l => l.n === line && (l.sub ?? '') >= (sub ?? ''));
+  const at = Math.max(0, own >= 0 ? own : seg.greek.findIndex(l => l.n > line));
   const from = Math.max(0, Math.min(at - Math.floor(count / 2), seg.greek.length - count));
   let to = from + count;
   if (lastTok !== undefined) {
@@ -418,12 +471,16 @@ export function pairEnglishWindow(seg: Segment, t: Ref, unit: PairUnit, line: nu
   let center = hitOffset;
   if (center === undefined) {
     const pieces = t.slot === 'english' ? (seg.english ? [seg.english] : []) : overlayPieces(seg, t);
+    const order = t.slot === 'english' ? printedOrder(seg) : null;
+    const place = placeIn(order);
+    const lastPlace = order ? order.length - 1 : seg.greek.at(-1)?.n;
+    line = place(line);
     for (const piece of pieces) {
-      const ticks = piece.bekker ?? [];
+      const ticks = (piece.bekker ?? []).map(tick => ({ ...tick, n: place(tick.n) }));
       const before = [...ticks].reverse().find(tick => tick.n <= line);
       const after = ticks.find(tick => tick.n > line);
       if (!before) continue;
-      const end = after ?? { n: (seg.greek.at(-1)?.n ?? line) + 1, offset: piece.text.length };
+      const end = after ?? { n: (lastPlace ?? line) + 1, offset: piece.text.length };
       const offset = before.offset + (end.offset - before.offset) * (line - before.n) / Math.max(1, end.n - before.n);
       // The span is a trimmed slice of this piece (possibly with its peers).
       const plainPiece = plainEnglish(piece.text);

@@ -38,6 +38,8 @@ export interface EnglishChunk {
   bekker?: { n: number; offset: number; real: boolean }[];
   // [start, end) of each run the print sets in italics (lib/italics.ts).
   italics?: [number, number][];
+  // Lines printed out of the order of their numbers (lib/moved-lines.ts).
+  moved?: { from: number; to: number; before: number }[];
 }
 
 export interface ChapterStart {
@@ -94,6 +96,8 @@ export interface ChapterRef {
   column: string;
   line: string;
   bekker: string;
+  // Its last lines, where their numbers pass the next chapter's first (tailChapter).
+  tail?: { column: string; from: number; to: number };
 }
 
 export interface BookData {

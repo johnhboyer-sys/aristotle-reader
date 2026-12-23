@@ -1,4 +1,5 @@
 import type { BookData, OverlayPiece } from './data';
+import { placeIn, printedOrder } from './moved-lines';
 import type { Work } from './works';
 
 export interface ResumePassage { greek: string; english: string | null; chapter: string | null; }
@@ -61,7 +62,9 @@ export function resumePassage(data: BookData | null | undefined, work: Pick<Work
       let text = '', start = 0;
       if (translation.slot === 'english' && seg.english) {
         text = seg.english.text;
-        start = chapter?.engOffset ?? lineOffset(text, seg.english.bekker, line, seg.greek.at(-1)?.n || line);
+        const order = printedOrder(seg), place = placeIn(order);
+        start = chapter?.engOffset ?? lineOffset(text, seg.english.bekker?.map(t => ({ ...t, n: place(t.n) })), place(line),
+          order ? order.length - 1 : seg.greek.at(-1)?.n || line);
         const before = data.segments.slice(0,index).map(s => s.english?.text || '').join(' ');
         if (before) { start += before.length + 1; text = before + ' ' + text; }
         text += ' ' + data.segments.slice(index + 1).map(s => s.english?.text || '').join(' ');

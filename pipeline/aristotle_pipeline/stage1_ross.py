@@ -20,6 +20,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from .config import BUILD_DIR, SOURCES_DIR
+from .refs import line_place
 from .stage1_common import join_paragraph_parts, write_json
 
 # Confidence levels the aligner produces that we trust as *real* Bekker ticks
@@ -430,15 +431,20 @@ def _chapter_segments(spine: dict, chapters: list[dict]):
             idx_of[c["chapter"]] = gidx
             chapter_key[gidx] = (book, int(c["chapter"]))
             gidx += 1
-        # Boundaries as (col_index, line) for advancing the running chapter.
-        bounds = [(col_order.get(c["column"], 0), int(c["line"]), idx_of[c["chapter"]]) for c in chs_sorted]
+        # Boundaries as (col_index, place in the column) for advancing the
+        # running chapter. The place, not the number: 1029b runs 3-12, 1, 2, 13,
+        # and its lines 3-12 end the chapter before the one that opens at 1.
+        bounds = []
+        for c in chs_sorted:
+            ci, n = col_order.get(c["column"], 0), int(c["line"])
+            bounds.append((ci, line_place(segs[ci]["lines"] if segs else [], n), idx_of[c["chapter"]]))
         bi = 0
         cur = bounds[0][2] if bounds else None
         for ci, seg in enumerate(segs):
             run: list[int] = []
-            for line in seg["lines"]:
-                # Advance to the last chapter whose start is <= (ci, line.n).
-                while bi + 1 < len(bounds) and (bounds[bi + 1][0], bounds[bi + 1][1]) <= (ci, line["n"]):
+            for li, line in enumerate(seg["lines"]):
+                # Advance to the last chapter whose start is <= (ci, li).
+                while bi + 1 < len(bounds) and (bounds[bi + 1][0], bounds[bi + 1][1]) <= (ci, li):
                     if run:
                         result[cur].append((seg["id"], seg["column"], run))
                         run = []

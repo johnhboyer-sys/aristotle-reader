@@ -79,6 +79,7 @@
   import { betaQueryToGreek, betaToGreek, liveGreek } from '../lib/betacode';
   import { addMark, deleteBack, GREEK_MARKS, insertText, KEY_ROWS, type KeyEdit } from '../lib/greek-keys';
   import { lineOfPosition, lineTokens, sectionsAfter, segTokens, subOfPosition } from '../lib/greek-lines';
+  import { tailChapter } from '../lib/moved-lines';
   import { formGroups } from '../lib/form-panel';
   import { lineRenderParts } from '../lib/speakers';
   import WordPopup from './WordPopup.svelte';
@@ -2741,6 +2742,8 @@
       // outline is empty, group the hit under a placeholder rather than
       // throwing and collapsing the whole page.
       if (!chs.length) return { chapter: '—', order: 0 };
+      const own = tailChapter(chs, column, line);
+      if (own) return own;
       const ci = colIdx.get(column) ?? 0;
       let found = chs[0];
       for (const c of chs) {
@@ -2753,7 +2756,7 @@
   }
 
   // What grouping reads of an outline entry: its label and where it starts.
-  type OutlineRef = Pick<ChapterRef, 'chapter' | 'column' | 'line'>;
+  type OutlineRef = Pick<ChapterRef, 'chapter' | 'column' | 'line' | 'tail'>;
 
   // Stephanus works (all of Plato) ship an EMPTY chapters.json — they're cited by
   // page+section, so the outline lives in sections.json instead. Adapt a book's

@@ -19,12 +19,12 @@ import json
 import re
 import shutil
 import unicodedata
-from bisect import bisect_left
 from collections import defaultdict
 from pathlib import Path
 
 from .config import BUILD_DIR, REPO_ROOT, SOURCES_DIR, Manifest
 from .parse_filter import apply_morphology_override, filter_parses
+from .refs import line_place
 from .stage6_search import emit_translation_indexes
 
 
@@ -244,25 +244,25 @@ def chapter_ranges(spine, chapters) -> dict[tuple, str]:
     '1097a15–1098b8' (crossing pages). End = one Bekker line before the next
     chapter begins; the book's last line for the final chapter of a book."""
     book_cols: dict[int, list[str]] = defaultdict(list)
-    col_lines: dict[tuple, list[int]] = {}
+    col_lines: dict[tuple, list[dict]] = {}
     col_max: dict[tuple, int] = {}
     for seg in spine["segments"]:
         b, c = seg["book"], seg["column"]
         if c not in book_cols[b]:
             book_cols[b].append(c)
-        ns = sorted({l["n"] for l in seg["lines"]})
-        col_lines[(b, c)], col_max[(b, c)] = ns, ns[-1]
+        col_lines[(b, c)], col_max[(b, c)] = seg["lines"], max(l["n"] for l in seg["lines"])
 
     def step_back(book, col, line):
         """The Bekker position one line before (col, line) within this book —
-        the last line the column actually carries before it, not line - 1: an
+        the last line the column actually carries before it, in the order the
+        Greek is printed (1029b runs 3-12, 1, 2, 13), not line - 1: an
         edition can skip a number (PA 689a prints 13-14 as one line, so there
         is no 14), and a span ending on a line that does not exist is a
         dangling anchor the reader cannot resolve."""
-        ns = col_lines[(book, col)]
-        i = bisect_left(ns, line)
+        lines = col_lines[(book, col)]
+        i = line_place(lines, line)
         if i > 0:
-            return col, ns[i - 1]
+            return col, lines[i - 1]["n"]
         cols = book_cols[book]
         i = cols.index(col)
         if i > 0:
@@ -297,6 +297,24 @@ def chapter_ranges(spine, chapters) -> dict[tuple, str]:
                 else f"{scol}{sline}–{ecol}{eline}"
             )
     return ranges
+
+
+def chapter_tails(spine, chapters) -> dict[tuple, dict]:
+    """(book, chapter) -> {column, from, to}: the lines that end a chapter
+    although their numbers are higher than the line the next one opens at
+    (1029b3-12 end Metaphysics VII.3; VII.4 opens at 1029b1). A chapter looked
+    up by number alone would give them to the next one."""
+    lines = {(s["book"], s["column"]): s["lines"] for s in spine["segments"]}
+    by_book: dict[int, list[dict]] = defaultdict(list)
+    for ch in chapters:
+        by_book[ch["book"]].append(ch)
+    tails: dict[tuple, dict] = {}
+    for book, chs in by_book.items():
+        for ch, nxt in zip(chs, chs[1:]):
+            col, n = lines.get((book, nxt["column"]), []), int(nxt["line"])
+            if over := [l["n"] for l in col[:line_place(col, n)] if l["n"] > n]:
+                tails[(book, ch["chapter"])] = {"column": nxt["column"], "from": min(over), "to": max(over)}
+    return tails
 
 
 def _paired_tokens(seg: dict, tok_seg: dict) -> list[list[dict]]:
@@ -386,6 +404,7 @@ def emit_books(spine, tokens_doc, english, range_map, out_dir: Path, ross=None,
                         "notes": eng["notes"],
                         "markers": eng["markers"],
                         "bekker": eng.get("bekker", []),
+                        **({"moved": eng["moved"]} if eng.get("moved") else {}),
                         **({"italics": eng["italics"]} if eng.get("italics") else {}),
                     }
                     if eng
@@ -612,6 +631,7 @@ def run(manifest: Manifest) -> Path:
             shutil.copy(fg, out_dir / "figures.json")
 
     range_map = chapter_ranges(spine, english.get("chapters", []))
+    tails = chapter_tails(spine, english.get("chapters", []))
     book_stats = emit_books(spine, tokens_doc, english, range_map, out_dir, ross, third, overlays)
     analyses_stats = emit_analyses(out_dir)
 
@@ -624,6 +644,7 @@ def run(manifest: Manifest) -> Path:
                 "column": ch["column"],
                 "line": ch["line"],
                 "bekker": range_map[(ch["book"], ch["chapter"])],
+                **({"tail": tail} if (tail := tails.get((ch["book"], ch["chapter"]))) else {}),
             }
         )
     (out_dir / "chapters.json").write_text(

@@ -20,6 +20,7 @@ import yaml
 
 from . import stage1_italics, stage1_perseus
 from .config import BUILD_DIR, SOURCES_DIR, Manifest
+from .refs import printed_order, runs_back
 from .stage1_english import add_bekker_gutter, build_alignment
 from .stage1_common import write_json
 from .stage1_ross import build_chunks, parse_translation
@@ -40,12 +41,14 @@ def _load_prose(cfg: dict) -> dict[tuple[int, int], str]:
     )
 
 
-def _resolve_anchors(rel: str, chunks: list[dict]) -> dict[str, list]:
+def _resolve_anchors(rel: str, chunks: list[dict],
+                     orders: dict[str, list[int]] | None = None) -> dict[str, list]:
     """Hand-keyed Bekker anchors → {chunk_id: [(line, offset), ...]}.
 
     anchors file is a YAML list of {bekker: "412a10", at: "verbatim phrase"}.
     Each phrase is located in the chunk(s) of its Bekker column; the resulting
     (line, offset) becomes a real gutter tick. Unresolved anchors are reported.
+    `orders` holds the printed order of each column with moved lines.
     """
     path = SOURCES_DIR / rel
     if not path.exists():
@@ -86,7 +89,9 @@ def _resolve_anchors(rel: str, chunks: list[dict]) -> dict[str, list]:
     # offset (the gutter would keep one), or that puts the lines out of order.
     for cid, n, off, ref in pinned:
         found = line_ms.get(cid, [])
-        if any(m == n or o == off or (m < n) != (o < off) for m, o in found):
+        order = (orders or {}).get(cid.split(":")[-1])
+        at = (lambda x: order.index(x) if x in order else x) if order else (lambda x: x)
+        if any(m == n or o == off or (at(m) < at(n)) != (o < off) for m, o in found):
             missing.append(ref)
         else:
             line_ms.setdefault(cid, []).append((n, off))
@@ -249,7 +254,30 @@ def build_overlay(spine: dict, chapters: list[dict], cfg: dict,
     return chunks
 
 
-def _column_starts(rel: str, prose: dict[tuple[int, int], str]) -> tuple[dict, list]:
+def _moved_orders(moved: dict[str, list[dict]], spine: dict) -> dict[str, list[int]]:
+    """{column: its lines in the order the translation prints them} for the
+    manifest's `moved_lines`; a column the work lacks raises."""
+    lines = {s["column"]: [l["n"] for l in s["lines"]] for s in spine["segments"]}
+    if unknown := sorted(set(moved) - set(lines)):
+        raise ValueError(f"moved lines: no such column: {unknown}")
+    return {col: printed_order(lines[col], runs) for col, runs in moved.items()}
+
+
+def _check_moved(english: dict, spine: dict, moved: dict[str, list[dict]]) -> None:
+    """Every declared run holds a placed number, and in a column with moved
+    lines the numbers run in the declared order and no other."""
+    lines = {s["id"]: [l["n"] for l in s["lines"]] for s in spine["segments"]}
+    for c in english["chunks"]:
+        for r in (runs := moved.get(c["column"], [])):
+            if not any(t["real"] and r["from"] <= t["n"] <= r["to"] for t in c["bekker"]):
+                raise ValueError(f"moved lines: no anchor in {c['column']}{r['from']}-{r['to']}")
+        if runs and (back := runs_back(c["bekker"], lines[c["id"]], runs)):
+            raise ValueError(f"moved lines: {c['column']} runs back at {back}")
+
+
+def _column_starts(rel: str, prose: dict[tuple[int, int], str],
+                   opens: dict[str, int] | None = None,
+                   every: bool = True) -> tuple[dict, list]:
     """The `{column}1` (and `cut: true`) entries of an anchors file as the align-map build_chunks
     cuts on ({"book:chapter": {"anchors": [...]}}): each phrase is located in the
     chapter prose, so a column's English begins where its first Bekker line does
@@ -261,7 +289,13 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str]) -> tuple[dict, l
     A column that opens below line 1 (Rh. Al. 1420b5, De Plantis 815b10) has no
     `{column}1` entry; its break is the entry marked `cut: true`, which keeps its
     own citation and the flag build_chunks looks for. An unmarked entry there
-    only places a tick."""
+    only places a tick.
+
+    `opens` ({column: line}) names the columns that open on a moved line (Ross's
+    1029b opens at line 3): the break is that line's entry, and line 1, which
+    stands further down, is none. With `every` false only those columns, and
+    the entries marked `cut: true`, are cut."""
+    opens = opens or {}
     entries = yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []
     amap: dict[str, dict] = {}
     breaks, bad = [], []
@@ -269,7 +303,14 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str]) -> tuple[dict, l
         m = _BEKKER.match(str(e["bekker"]).strip())
         # line 1, or an entry marked `cut: true`: the first line of a column
         # that opens below line 1 (Rh. Al. 1420b5, under the end of the Rhetoric)
-        if not m or (m.group(2) != "1" and e.get("cut") is not True):
+        if not m:
+            continue
+        cut = e.get("cut") is True
+        if (first := opens.get(m.group(1))) is not None:
+            cut = int(m.group(2)) == first
+        elif not cut and not (every and m.group(2) == "1"):
+            continue
+        if first is not None and not cut:
             continue
         pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
         hits = [(key, h.start()) for key, text in prose.items()
@@ -280,7 +321,7 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str]) -> tuple[dict, l
         (book, chap), off = hits[0]
         amap.setdefault(f"{book}:{chap}", {"anchors": []})["anchors"].append(
             {"citation": m.group(0), "offset": off, "confidence": "certain",
-             "cut": e.get("cut") is True})
+             "cut": cut})
         breaks.append((book, m.group(1), pattern, m.group(0)))
     if bad:
         raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
@@ -327,7 +368,15 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
     prose = _load_prose(cfg)
     # `anchor_cuts: true` (Lin): column breaks come from the anchors file's
     # line-1 entries rather than from the proportional estimate.
-    amap, breaks = _column_starts(cfg["anchors"], prose) if cfg.get("anchor_cuts") else (None, [])
+    # `moved_lines`: runs of lines this translation prints out of order.
+    moved: dict[str, list[dict]] = {}
+    for r in cfg.get("moved_lines", []):
+        moved.setdefault(r["column"], []).append({k: r[k] for k in ("from", "to", "before")})
+    orders = _moved_orders(moved, spine)
+    opens = {col: order[0] for col, order in orders.items() if order[0] != min(order)}
+    cuts = bool(cfg.get("anchor_cuts"))
+    amap, breaks = (_column_starts(cfg["anchors"], prose, opens, cuts)
+                    if cuts or opens else (None, []))
     pieces = build_chunks(spine, chapters, prose, amap)
     paragraphs = _load_paragraphs(cfg, prose)
     placed = 0
@@ -391,12 +440,13 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
         "translation": cfg["name"],
         "chunks": [c for c in chunks if c["text"].strip()],
         "chapters": chapters,
-        "_line_ms": _resolve_anchors(cfg["anchors"], chunks) if cfg.get("anchors") else {},
+        "_line_ms": _resolve_anchors(cfg["anchors"], chunks, orders) if cfg.get("anchors") else {},
     }
     # Dense gutter (tick at every resolved anchor line) when the translation is
     # hand-anchored per Bekker segment; otherwise the plain 5-line cadence.
-    add_bekker_gutter(english, spine, dense=bool(cfg.get("anchors")))
+    add_bekker_gutter(english, spine, dense=bool(cfg.get("anchors")), moved=moved)
     english.pop("_line_ms", None)
+    _check_moved(english, spine, moved)
     return english
 
 
