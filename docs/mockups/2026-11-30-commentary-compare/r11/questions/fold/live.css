@@ -1,0 +1,23 @@
+.lv{--paper:light-dark(#f1f0eb,#171716);--soft:light-dark(#e9e8e3,#201f1c);--mid:light-dark(#5d5c57,#a7a59e);--edge:light-dark(#7d7c76,#7f7d76);--redi:light-dark(#b42419,#ff7b70);--ink:light-dark(#141413,#e0dfd9);--ui:"Sofia Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:10px 16px 14px 24px}
+.lv a{color:inherit;text-decoration:none}
+.lv button{border:0}
+.lv .lx{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 10px;align-items:baseline;padding:6px 0;font:500 14.5px/1.3 var(--ui)}
+.lv .lx b{font-weight:650;font-size:15px}.lv .lx .c{position:static;background:none;border:0;padding:0;font-size:13px;font-variant-numeric:tabular-nums}.lv .lx .s{grid-column:1/-1;font-weight:600}
+.lv .cur{border-left:3px solid var(--redi);margin:0 0 0 -14px;padding:0 0 6px 11px}
+.lv .cur>.lx b,.lv .cur>.lx .c{color:var(--redi)}
+.lv .sr{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;min-height:32px;padding:6px 0 6px calc(var(--i,0)*14px);font:500 14.5px/1.3 var(--ui)}
+.lv .sr .m{min-width:18px;margin-right:6px;color:var(--mid);font-size:13px;white-space:nowrap}
+.lv .sr .t{display:block;margin:0}
+.lv .sr:hover .t{text-decoration:underline;text-underline-offset:3px}
+.lv .sr[aria-current=true],.lv .sr[aria-current=true] .m{color:var(--redi)}.lv .sr[aria-current=true]{font-weight:650}
+.lv .sr.path{display:block;padding-left:0}.lv .sr.path .m{display:block}
+.lvs{display:grid;grid-template-columns:repeat(2,304px);gap:16px 32px;align-items:start;margin:14px 0 0}
+.lvs h3{font:700 19px/1.25 "Sofia Sans",system-ui,sans-serif;margin:0 0 4px}
+.lvs h3+p{font-size:16px;line-height:1.4;margin:0 0 10px;min-height:6.9em}
+.lvs .again{margin-top:10px;font-size:15px;min-height:44px}
+.lvt{display:none}
+.lv.ph1{display:none}
+@media(max-width:900px){.lvs{grid-template-columns:minmax(0,1fr);margin-left:-18px;margin-right:-18px}.lvs h3,.lvs h3+p,.lvs .again{margin-left:18px;margin-right:18px}.lvs h3+p{min-height:0}.lvs section[data-off]{display:none}
+.lvt{display:flex}.lvt button{flex:1}.lvt button+button{border-left:0}
+.lv{padding:8px 20px 14px;border-width:1px 0}.lv.dk1{display:none}.lv.ph1{display:block}
+.lv .lx b,.lv .sr{font-size:16px}.lv .lx{font-size:15.5px}.lv .sr{min-height:44px;padding-top:11px;padding-bottom:11px}.lv .sr .m{font-size:14px}}

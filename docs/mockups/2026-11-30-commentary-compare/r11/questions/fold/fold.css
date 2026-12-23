@@ -1,0 +1,8 @@
+.rw{display:flex;align-items:flex-start}
+.rw[hidden]{display:none}
+.rw>.sr{flex:1 1 auto;min-width:0}
+.far1{flex:none;width:32px;min-height:32px;margin-right:-10px;padding:0;border:0;background:none;color:var(--mid);display:grid;place-items:center;cursor:pointer}
+.far1:hover{color:var(--ink)}
+.far1[aria-expanded=true] svg{transform:rotate(180deg)}
+.fall{display:block;min-height:32px;margin:2px 0 4px;padding:0;border:0;background:none;color:var(--ink);font:600 14px/1.2 var(--ui);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--edge);cursor:pointer}
+@media (max-width:900px){.far1{width:44px;min-height:44px;margin-right:-14px}.fall{min-height:44px;font-size:16px;margin:0}}

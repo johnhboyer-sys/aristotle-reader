@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Folding the contents</title>
+<meta name="claude:search" content="One design question about the contents list of a commentary reader: start with the deeper parts of a lecture closed, or with every part open. Two working lists to try, whole screens for A and B, on a desktop and a phone, light and dark; buttons save the choice. A plain decision page or two-way poll.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Sofia+Sans:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161614);--ink:light-dark(#141412,#ecebe5);--line:light-dark(#b9b7af,#55534c);--red:light-dark(#b1261c,#ef7a6c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Literata,Georgia,serif}
+main{max-width:1500px;margin:auto;padding:24px 18px 30px}
+h1{font:700 32px/1.1 "Sofia Sans",system-ui,sans-serif;margin:0 0 10px}
+p{margin:0 0 12px;max-width:62ch}
+.rec{font-weight:600;margin:28px 0 0}
+h2{font:700 21px/1.25 "Sofia Sans",system-ui,sans-serif;margin:30px 0 10px}
+.g{display:grid;align-items:end;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.g.p{gap:10px;max-width:860px}
+figure{margin:0}
+figcaption{font:600 16px/1.25 "Sofia Sans",system-ui,sans-serif;margin:0 0 6px}
+button{font:600 17px/1 "Sofia Sans",system-ui,sans-serif;min-height:48px;padding:0 14px;border:1.5px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:disabled{cursor:default;opacity:1}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.z{display:block;width:100%;min-height:0;padding:0;border:1px solid var(--line);background:none;cursor:zoom-in}
+.z img{display:block;width:100%;height:auto}
+.t{display:flex;margin-top:14px}.t button+button{border-left:0}
+.c{position:sticky;bottom:0;background:var(--bg);border-top:1.5px solid var(--ink);padding:10px 18px max(10px,env(safe-area-inset-bottom,0px))}
+.c>div{max-width:560px;margin:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.c button{padding:0 4px}
+#s{font:600 16px/1.3 "Sofia Sans",system-ui,sans-serif;margin:8px auto 0;max-width:560px}#s:empty{display:none}
+#s.bad{color:var(--red)}
+dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}
+.b{display:flex;gap:8px;align-items:center;padding:8px 12px;border-bottom:1.5px solid var(--ink)}
+.b button{min-width:48px}.b #x{margin-left:auto}
+#w{font:600 16px/1.25 "Sofia Sans",system-ui,sans-serif;margin:0 0 0 4px}
+#v{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+#v div{display:grid;margin:auto}#v img{grid-area:1/1;display:block;width:100%;height:auto;visibility:hidden}#v img.on{visibility:visible}
+@media(max-width:760px){.g.d{grid-template-columns:minmax(0,1fr)}}
+.lv{--paper:light-dark(#f1f0eb,#171716);--soft:light-dark(#e9e8e3,#201f1c);--mid:light-dark(#5d5c57,#a7a59e);--edge:light-dark(#7d7c76,#7f7d76);--redi:light-dark(#b42419,#ff7b70);--ink:light-dark(#141413,#e0dfd9);--ui:"Sofia Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:10px 16px 14px 24px}
+.lv a{color:inherit;text-decoration:none}
+.lv button{border:0}
+.lv .lx{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 10px;align-items:baseline;padding:6px 0;font:500 14.5px/1.3 var(--ui)}
+.lv .lx b{font-weight:650;font-size:15px}.lv .lx .c{position:static;background:none;border:0;padding:0;font-size:13px;font-variant-numeric:tabular-nums}.lv .lx .s{grid-column:1/-1;font-weight:600}
+.lv .cur{border-left:3px solid var(--redi);margin:0 0 0 -14px;padding:0 0 6px 11px}
+.lv .cur>.lx b,.lv .cur>.lx .c{color:var(--redi)}
+.lv .sr{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;min-height:32px;padding:6px 0 6px calc(var(--i,0)*14px);font:500 14.5px/1.3 var(--ui)}
+.lv .sr .m{min-width:18px;margin-right:6px;color:var(--mid);font-size:13px;white-space:nowrap}
+.lv .sr .t{display:block;margin:0}
+.lv .sr:hover .t{text-decoration:underline;text-underline-offset:3px}
+.lv .sr[aria-current=true],.lv .sr[aria-current=true] .m{color:var(--redi)}.lv .sr[aria-current=true]{font-weight:650}
+.lv .sr.path{display:block;padding-left:0}.lv .sr.path .m{display:block}
+.lvs{display:grid;grid-template-columns:repeat(2,304px);gap:16px 32px;align-items:start;margin:14px 0 0}
+.lvs h3{font:700 19px/1.25 "Sofia Sans",system-ui,sans-serif;margin:0 0 4px}
+.lvs h3+p{font-size:16px;line-height:1.4;margin:0 0 10px;min-height:6.9em}
+.lvs .again{margin-top:10px;font-size:15px;min-height:44px}
+.lvt{display:none}
+.lv.ph1{display:none}
+@media(max-width:900px){.lvs{grid-template-columns:minmax(0,1fr);margin-left:-18px;margin-right:-18px}.lvs h3,.lvs h3+p,.lvs .again{margin-left:18px;margin-right:18px}.lvs h3+p{min-height:0}.lvs section[data-off]{display:none}
+.lvt{display:flex}.lvt button{flex:1}.lvt button+button{border-left:0}
+.lv{padding:8px 20px 14px;border-width:1px 0}.lv.dk1{display:none}.lv.ph1{display:block}
+.lv .lx b,.lv .sr{font-size:16px}.lv .lx{font-size:15.5px}.lv .sr{min-height:44px;padding-top:11px;padding-bottom:11px}.lv .sr .m{font-size:14px}}
+.rw{display:flex;align-items:flex-start}
+.rw[hidden]{display:none}
+.rw>.sr{flex:1 1 auto;min-width:0}
+.far1{flex:none;width:32px;min-height:32px;margin-right:-10px;padding:0;border:0;background:none;color:var(--mid);display:grid;place-items:center;cursor:pointer}
+.far1:hover{color:var(--ink)}
+.far1[aria-expanded=true] svg{transform:rotate(180deg)}
+.fall{display:block;min-height:32px;margin:2px 0 4px;padding:0;border:0;background:none;color:var(--ink);font:600 14px/1.2 var(--ui);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--edge);cursor:pointer}
+@media (max-width:900px){.far1{width:44px;min-height:44px;margin-right:-14px}.fall{min-height:44px;font-size:16px;margin:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>Folding the contents</h1>
+<p>Should the contents start with the deeper parts closed, or with every part open?</p>
+<p>The example is Book III, lect. 5, which has 21 parts. In both, an arrow opens or closes a part, and what you open or close is remembered.</p>
+<h2>Try it</h2><p>Tap a heading to make it your place in the lecture.</p><div class="lvt" role="group" aria-label="Which list"><button type="button" data-o="A" aria-pressed="true">A</button><button type="button" data-o="B" aria-pressed="false">B</button></div><div class="lvs"><section data-o="A"><h3>A. Deeper parts closed</h3><p>The list starts with as many levels open as fit in about ten lines. The parts around your place open as you read. A short list starts whole.</p><div class="lv dk1"><div class="cur"><a class="lx" href="#" aria-current="page"><b>Lect. 5</b><span class="c">427b27–428b9</span><span class="s">Inquiry into what imagination is</span></a><a class="sr" style="--i:1" data-id="III.2.2.2.1" data-lv="2" href="#" aria-current="true"><span class="m">1.</span><span class="t">Statement of the inquiry into imagination</span></a><a class="sr" style="--i:1" data-id="III.2.2.2.2" data-lv="2" href="#"><span class="m">2.</span><span class="t">Pursuit of the inquiry into imagination</span></a><a class="sr" style="--i:2" data-id="III.2.2.2.2.1" data-lv="3" href="#"><span class="m">a.</span><span class="t">Imagination as none of the powers or habits that judge</span></a><a class="sr" style="--i:3" data-id="III.2.2.2.2.1.1" data-lv="4" href="#"><span class="m">i.</span><span class="t">The powers and habits that judge: sense, intellect, opinion, and knowledge</span></a><a class="sr" style="--i:3" data-id="III.2.2.2.2.1.2" data-lv="4" href="#"><span class="m">ii.</span><span class="t">Imagination as none of the four judging powers</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.2.1" data-lv="5" href="#"><span class="m">(1)</span><span class="t">Imagination as not sense</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.1.1" data-lv="6" href="#"><span class="m">(a)</span><span class="t">Imagination as neither sense in potency nor sense in act</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.1.2" data-lv="6" href="#"><span class="m">(b)</span><span class="t">Imagination as not sense in potency</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.1.3" data-lv="6" href="#"><span class="m">(c)</span><span class="t">Four arguments that imagination is not sense in act</span></a><a class="sr" style="--i:6" data-id="III.2.2.2.2.1.2.1.3.a1" data-lv="7" href="#"><span class="m">(i)</span><span class="t">First argument</span></a><a class="sr" style="--i:6" data-id="III.2.2.2.2.1.2.1.3.a2" data-lv="7" href="#"><span class="m">(ii)</span><span class="t">Second argument</span></a><a class="sr" style="--i:6" data-id="III.2.2.2.2.1.2.1.3.a3" data-lv="7" href="#"><span class="m">(iii)</span><span class="t">Third argument</span></a><a class="sr" style="--i:6" data-id="III.2.2.2.2.1.2.1.3.a4" data-lv="7" href="#"><span class="m">(iv)</span><span class="t">Fourth argument</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.2.2" data-lv="5" href="#"><span class="m">(2)</span><span class="t">Imagination as not intellect or knowledge</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.2.3" data-lv="5" href="#"><span class="m">(3)</span><span class="t">Two arguments from the beasts that imagination is not opinion</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.3.a1" data-lv="6" href="#"><span class="m">(a)</span><span class="t">First argument</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.3.a2" data-lv="6" href="#"><span class="m">(b)</span><span class="t">Second argument</span></a><a class="sr" style="--i:3" data-id="III.2.2.2.2.1.3" data-lv="4" href="#"><span class="m">iii.</span><span class="t">Imagination as no compound of the judging powers</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.3.1" data-lv="5" href="#"><span class="m">(1)</span><span class="t">The thesis that imagination is no compound of opinion and sense</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.3.2" data-lv="5" href="#"><span class="m">(2)</span><span class="t">The opinion such a compound would need: of the same thing as the sense</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.3.3" data-lv="5" href="#"><span class="m">(3)</span><span class="t">Refutation of imagination as a compound of opinion and sense</span></a></div></div><div class="lv ph1"><div class="cur"><a class="lx" href="#" aria-current="page"><b>Lect. 5</b><span class="c">427b27–428b9</span><span class="s">Inquiry into what imagination is</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.1" data-lv="2" href="#" aria-current="true"><span class="m">1.</span><span class="t">Statement of the inquiry into imagination</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2" data-lv="2" href="#"><span class="m">2.</span><span class="t">Pursuit of the inquiry into imagination</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1" data-lv="3" href="#"><span class="m">2. a.</span><span class="t">Imagination as none of the powers or habits that judge</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.1" data-lv="4" href="#"><span class="m">2. a. i.</span><span class="t">The powers and habits that judge: sense, intellect, opinion, and knowledge</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2" data-lv="4" href="#"><span class="m">2. a. ii.</span><span class="t">Imagination as none of the four judging powers</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1" data-lv="5" href="#"><span class="m">2. a. ii. (1)</span><span class="t">Imagination as not sense</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.1" data-lv="6" href="#"><span class="m">2. a. ii. (1) (a)</span><span class="t">Imagination as neither sense in potency nor sense in act</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.2" data-lv="6" href="#"><span class="m">2. a. ii. (1) (b)</span><span class="t">Imagination as not sense in potency</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3" data-lv="6" href="#"><span class="m">2. a. ii. (1) (c)</span><span class="t">Four arguments that imagination is not sense in act</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3.a1" data-lv="7" href="#"><span class="m">2. a. ii. (1) (c) (i)</span><span class="t">First argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3.a2" data-lv="7" href="#"><span class="m">2. a. ii. (1) (c) (ii)</span><span class="t">Second argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3.a3" data-lv="7" href="#"><span class="m">2. a. ii. (1) (c) (iii)</span><span class="t">Third argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3.a4" data-lv="7" href="#"><span class="m">2. a. ii. (1) (c) (iv)</span><span class="t">Fourth argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.2" data-lv="5" href="#"><span class="m">2. a. ii. (2)</span><span class="t">Imagination as not intellect or knowledge</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.3" data-lv="5" href="#"><span class="m">2. a. ii. (3)</span><span class="t">Two arguments from the beasts that imagination is not opinion</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.3.a1" data-lv="6" href="#"><span class="m">2. a. ii. (3) (a)</span><span class="t">First argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.3.a2" data-lv="6" href="#"><span class="m">2. a. ii. (3) (b)</span><span class="t">Second argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.3" data-lv="4" href="#"><span class="m">2. a. iii.</span><span class="t">Imagination as no compound of the judging powers</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.3.1" data-lv="5" href="#"><span class="m">2. a. iii. (1)</span><span class="t">The thesis that imagination is no compound of opinion and sense</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.3.2" data-lv="5" href="#"><span class="m">2. a. iii. (2)</span><span class="t">The opinion such a compound would need: of the same thing as the sense</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.3.3" data-lv="5" href="#"><span class="m">2. a. iii. (3)</span><span class="t">Refutation of imagination as a compound of opinion and sense</span></a></div></div><button type="button" class="again">Start A again</button></section>
+<section data-o="B" data-off><h3>B. Every part open</h3><p>This is what you chose on question 3. You close what you do not want.</p><div class="lv dk1"><div class="cur"><a class="lx" href="#" aria-current="page"><b>Lect. 5</b><span class="c">427b27–428b9</span><span class="s">Inquiry into what imagination is</span></a><a class="sr" style="--i:1" data-id="III.2.2.2.1" data-lv="2" href="#" aria-current="true"><span class="m">1.</span><span class="t">Statement of the inquiry into imagination</span></a><a class="sr" style="--i:1" data-id="III.2.2.2.2" data-lv="2" href="#"><span class="m">2.</span><span class="t">Pursuit of the inquiry into imagination</span></a><a class="sr" style="--i:2" data-id="III.2.2.2.2.1" data-lv="3" href="#"><span class="m">a.</span><span class="t">Imagination as none of the powers or habits that judge</span></a><a class="sr" style="--i:3" data-id="III.2.2.2.2.1.1" data-lv="4" href="#"><span class="m">i.</span><span class="t">The powers and habits that judge: sense, intellect, opinion, and knowledge</span></a><a class="sr" style="--i:3" data-id="III.2.2.2.2.1.2" data-lv="4" href="#"><span class="m">ii.</span><span class="t">Imagination as none of the four judging powers</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.2.1" data-lv="5" href="#"><span class="m">(1)</span><span class="t">Imagination as not sense</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.1.1" data-lv="6" href="#"><span class="m">(a)</span><span class="t">Imagination as neither sense in potency nor sense in act</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.1.2" data-lv="6" href="#"><span class="m">(b)</span><span class="t">Imagination as not sense in potency</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.1.3" data-lv="6" href="#"><span class="m">(c)</span><span class="t">Four arguments that imagination is not sense in act</span></a><a class="sr" style="--i:6" data-id="III.2.2.2.2.1.2.1.3.a1" data-lv="7" href="#"><span class="m">(i)</span><span class="t">First argument</span></a><a class="sr" style="--i:6" data-id="III.2.2.2.2.1.2.1.3.a2" data-lv="7" href="#"><span class="m">(ii)</span><span class="t">Second argument</span></a><a class="sr" style="--i:6" data-id="III.2.2.2.2.1.2.1.3.a3" data-lv="7" href="#"><span class="m">(iii)</span><span class="t">Third argument</span></a><a class="sr" style="--i:6" data-id="III.2.2.2.2.1.2.1.3.a4" data-lv="7" href="#"><span class="m">(iv)</span><span class="t">Fourth argument</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.2.2" data-lv="5" href="#"><span class="m">(2)</span><span class="t">Imagination as not intellect or knowledge</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.2.3" data-lv="5" href="#"><span class="m">(3)</span><span class="t">Two arguments from the beasts that imagination is not opinion</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.3.a1" data-lv="6" href="#"><span class="m">(a)</span><span class="t">First argument</span></a><a class="sr" style="--i:5" data-id="III.2.2.2.2.1.2.3.a2" data-lv="6" href="#"><span class="m">(b)</span><span class="t">Second argument</span></a><a class="sr" style="--i:3" data-id="III.2.2.2.2.1.3" data-lv="4" href="#"><span class="m">iii.</span><span class="t">Imagination as no compound of the judging powers</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.3.1" data-lv="5" href="#"><span class="m">(1)</span><span class="t">The thesis that imagination is no compound of opinion and sense</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.3.2" data-lv="5" href="#"><span class="m">(2)</span><span class="t">The opinion such a compound would need: of the same thing as the sense</span></a><a class="sr" style="--i:4" data-id="III.2.2.2.2.1.3.3" data-lv="5" href="#"><span class="m">(3)</span><span class="t">Refutation of imagination as a compound of opinion and sense</span></a></div></div><div class="lv ph1"><div class="cur"><a class="lx" href="#" aria-current="page"><b>Lect. 5</b><span class="c">427b27–428b9</span><span class="s">Inquiry into what imagination is</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.1" data-lv="2" href="#" aria-current="true"><span class="m">1.</span><span class="t">Statement of the inquiry into imagination</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2" data-lv="2" href="#"><span class="m">2.</span><span class="t">Pursuit of the inquiry into imagination</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1" data-lv="3" href="#"><span class="m">2. a.</span><span class="t">Imagination as none of the powers or habits that judge</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.1" data-lv="4" href="#"><span class="m">2. a. i.</span><span class="t">The powers and habits that judge: sense, intellect, opinion, and knowledge</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2" data-lv="4" href="#"><span class="m">2. a. ii.</span><span class="t">Imagination as none of the four judging powers</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1" data-lv="5" href="#"><span class="m">2. a. ii. (1)</span><span class="t">Imagination as not sense</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.1" data-lv="6" href="#"><span class="m">2. a. ii. (1) (a)</span><span class="t">Imagination as neither sense in potency nor sense in act</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.2" data-lv="6" href="#"><span class="m">2. a. ii. (1) (b)</span><span class="t">Imagination as not sense in potency</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3" data-lv="6" href="#"><span class="m">2. a. ii. (1) (c)</span><span class="t">Four arguments that imagination is not sense in act</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3.a1" data-lv="7" href="#"><span class="m">2. a. ii. (1) (c) (i)</span><span class="t">First argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3.a2" data-lv="7" href="#"><span class="m">2. a. ii. (1) (c) (ii)</span><span class="t">Second argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3.a3" data-lv="7" href="#"><span class="m">2. a. ii. (1) (c) (iii)</span><span class="t">Third argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.1.3.a4" data-lv="7" href="#"><span class="m">2. a. ii. (1) (c) (iv)</span><span class="t">Fourth argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.2" data-lv="5" href="#"><span class="m">2. a. ii. (2)</span><span class="t">Imagination as not intellect or knowledge</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.3" data-lv="5" href="#"><span class="m">2. a. ii. (3)</span><span class="t">Two arguments from the beasts that imagination is not opinion</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.3.a1" data-lv="6" href="#"><span class="m">2. a. ii. (3) (a)</span><span class="t">First argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.2.3.a2" data-lv="6" href="#"><span class="m">2. a. ii. (3) (b)</span><span class="t">Second argument</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.3" data-lv="4" href="#"><span class="m">2. a. iii.</span><span class="t">Imagination as no compound of the judging powers</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.3.1" data-lv="5" href="#"><span class="m">2. a. iii. (1)</span><span class="t">The thesis that imagination is no compound of opinion and sense</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.3.2" data-lv="5" href="#"><span class="m">2. a. iii. (2)</span><span class="t">The opinion such a compound would need: of the same thing as the sense</span></a><a class="sr path" style="--i:0" data-id="III.2.2.2.2.1.3.3" data-lv="5" href="#"><span class="m">2. a. iii. (3)</span><span class="t">Refutation of imagination as a compound of opinion and sense</span></a></div></div><button type="button" class="again">Start B again</button></section></div>
+<h2>Whole screens</h2>
+<p>Tap a picture to enlarge it. There, the letters change it in place.</p>
+<div class="t" role="group" aria-label="Pictures of the page"><button type="button" id="tl" data-t="l" aria-pressed="true">Light page</button><button type="button" id="td" data-t="k" aria-pressed="false">Dark page</button></div>
+<div id="o"><h2>Desktop</h2><div class="g d"><figure><figcaption>A. Deeper parts closed</figcaption><button type="button" class="z" data-w="" data-v="d" data-l="A" aria-label="Enlarge A, Desktop"><img src="a-dl.webp" width="1440" height="900" alt="Desktop, A: Deeper parts closed"></button></figure><figure><figcaption>B. Every part open</figcaption><button type="button" class="z" data-w="" data-v="d" data-l="B" aria-label="Enlarge B, Desktop"><img src="b-dl.webp" width="1440" height="900" alt="Desktop, B: Every part open"></button></figure></div><h2>Phone</h2><div class="g p"><figure><figcaption>A. Deeper parts closed</figcaption><button type="button" class="z" data-w="" data-v="p" data-l="A" aria-label="Enlarge A, Phone"><img src="a-pl.webp" width="390" height="844" alt="Phone, A: Deeper parts closed"></button></figure><figure><figcaption>B. Every part open</figcaption><button type="button" class="z" data-w="" data-v="p" data-l="B" aria-label="Enlarge B, Phone"><img src="b-pl.webp" width="390" height="844" alt="Phone, B: Every part open"></button></figure></div></div>
+<p class="rec">I recommend A: you see the plan of the lecture at once, and everything else is one tap away.</p>
+</main>
+<script>
+/* Folding for the contents list. fold(cur, options) works on one lecture's block (.cur) of the contents: its rows are a.sr with
+   data-id and data-lv, the level. The same function draws the pictures (build.cjs) and runs on the page.
+   start 'few': a list of more than `fit` rows starts with as many whole levels open as fit in that many; 'all': every part open.
+   The branch of the part being read is open too. What the reader opens or closes wins over both, and is kept in localStorage under `key`. */
+function fold(cur, { start = 'few', fit = 10, key = '' } = {}) {
+  const rows = [...cur.querySelectorAll('a.sr')], lv = r => +r.dataset.lv, id = r => r.dataset.id, up = new Map(), kids = new Map(rows.map(r => [r, []])), line = [];
+  for (const r of rows) { while (line.length && lv(line.at(-1)) >= lv(r)) line.pop(); const p = line.at(-1) || null; up.set(r, p); if (p) kids.get(p).push(r); line.push(r); }
+  let top = Math.min(...rows.map(lv)); const last = Math.max(...rows.map(lv)); let limit = top;
+  for (let k = top; k <= last; k++) if (rows.filter(r => lv(r) <= k).length <= fit) limit = k;
+  const folds = limit < last;
+  let mine = { all: null, open: {} }, here = rows.find(r => r.getAttribute('aria-current') === 'true') || rows[0];
+  if (key) try { mine = { ...mine, ...JSON.parse(localStorage.getItem(key) || '{}') }; } catch (e) {}
+  const keep = () => { if (key) try { localStorage.setItem(key, JSON.stringify(mine)); } catch (e) {} };
+  const above = r => { const o = []; for (let x = up.get(r); x; x = up.get(x)) o.push(x); return o; };
+  const open = r => id(r) in mine.open ? mine.open[id(r)] : (mine.all ?? start === 'all') || lv(r) < limit || r === here || above(here).includes(r);
+  const seen = r => above(r).every(open);
+  const all = document.createElement('button'); all.type = 'button'; all.className = 'fall';
+  if (folds) cur.querySelector('.lx').after(all);
+  const arrow = new Map();
+  for (const r of rows) { const w = document.createElement('div'); w.className = 'rw'; r.replaceWith(w); w.append(r);
+    if (kids.get(r).length) { const b = document.createElement('button'); b.type = 'button'; b.className = 'far1'; b.setAttribute('aria-label', 'Parts of “' + r.querySelector('.t').textContent + '”');
+      b.innerHTML = '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+      b.addEventListener('click', () => { mine.open[id(r)] = !open(r); keep(); draw(); }); w.append(b); arrow.set(r, b); } }
+  function draw() {
+    for (const r of rows) { r.parentElement.hidden = !seen(r); if (arrow.has(r)) arrow.get(r).setAttribute('aria-expanded', open(r)); }
+    /* a closed branch shows the reader's place on the nearest heading in sight */
+    const at = seen(here) ? here : above(here).find(seen);
+    for (const r of rows) if (r === at) r.setAttribute('aria-current', 'true'); else r.removeAttribute('aria-current');
+    all.textContent = rows.every(open) ? 'Show fewer' : `Show all ${rows.length} parts`;
+  }
+  all.addEventListener('click', () => { mine = { all: !rows.every(open), open: {} }; keep(); draw(); });
+  draw();
+  return { rows, folds, limit, shown: () => rows.filter(seen).map(id), read: i => { here = rows.find(r => id(r) === i) || here; draw(); }, reset: () => { mine = { all: null, open: {} }; if (key) try { localStorage.removeItem(key); } catch (e) {} here = rows[0]; draw(); } };
+}
+{
+const secs = [...document.querySelectorAll('.lvs section')], tabs = [...document.querySelectorAll('.lvt button')];
+for (const s of secs) { const k = s.dataset.o, fs = [...s.querySelectorAll('.cur')].map((c, i) => fold(c, { start: k === 'A' ? 'few' : 'all', key: 'fold-' + k + i }));
+  s.addEventListener('click', e => { const a = e.target.closest('.lv a'); if (!a) return; e.preventDefault(); if (a.dataset.id) fs.forEach(f => f.read(a.dataset.id)); });
+  s.querySelector('.again').addEventListener('click', () => fs.forEach(f => f.reset())); }
+for (const t of tabs) t.addEventListener('click', () => { for (const s of secs) s.toggleAttribute('data-off', s.dataset.o !== t.dataset.o); for (const x of tabs) x.setAttribute('aria-pressed', x === t); });
+}
+</script>
+<div class="c"><div><button type="button" id="cA" data-k="A" aria-pressed="false">Choose A</button><button type="button" id="cB" data-k="B" aria-pressed="false">Choose B</button></div><p id="s" role="status"></p></div>
+<dialog id="big" aria-label="Enlarged picture"><div class="b"><span id="ls" role="group" aria-label="Option"></span><p id="w"></p><button type="button" id="x">Close</button></div><div id="v" tabindex="0"><div></div></div></dialog>
+<script>
+{
+// pictures: <who><letter>-<d desktop | p phone><l light | k dark>.webp
+const NAMES = {"A":"Deeper parts closed","B":"Every part open"}, KS = Object.keys(NAMES), $ = i => document.getElementById(i), zs = [...document.querySelectorAll('.z')];
+let tone = 'l', cur = null;
+const src = (z, k) => `${z.dataset.w}${k.toLowerCase()}-${z.dataset.v}${tone}.webp`;
+const paint = () => { for (const z of zs) z.firstElementChild.src = src(z, z.dataset.l); for (const b of [$('tl'), $('td')]) b.setAttribute('aria-pressed', b.dataset.t === tone); };
+for (const b of [$('tl'), $('td')]) b.addEventListener('click', () => { tone = b.dataset.t; paint(); });
+$('ls').innerHTML = KS.map(k => `<button type="button" data-z="${k}">${k}</button>`).join(' ');
+const at = k => { cur = k; $('w').textContent = NAMES[k]; for (const i of $('v').querySelectorAll('img')) i.classList.toggle('on', i.dataset.k === k); for (const b of $('ls').children) b.setAttribute('aria-pressed', b.dataset.z === k); };
+for (const z of zs) z.addEventListener('click', () => {
+  const box = $('v').firstElementChild, desk = z.dataset.v === 'd';
+  box.innerHTML = KS.map(k => `<img data-k="${k}" src="${src(z, k)}" alt="${k}: ${NAMES[k]}">`).join('');
+  at(z.dataset.l); $('big').showModal(); document.documentElement.style.overflow = 'hidden';
+  const W = $('v').clientWidth, H = $('v').clientHeight, w = desk ? Math.max(W, H * 1.6, 1150) : Math.min(W, 460);
+  box.style.width = w + 'px'; $('v').scrollTop = 0; $('v').scrollLeft = 0;
+});
+$('ls').addEventListener('click', e => { const b = e.target.closest('button'); if (b) at(b.dataset.z); });
+$('x').addEventListener('click', () => $('big').close());
+$('big').addEventListener('close', () => { document.documentElement.style.overflow = ''; });
+
+// The answer is one document, answer/choice: {question, choice, label, savedAt}.
+const Q = "fold", s = $('s'), bs = [...document.querySelectorAll('.c button')];
+let saved = null, busy = false;
+const say = (t, bad) => { s.textContent = t; s.classList.toggle('bad', !!bad); };
+function draw(now){
+  for (const b of bs) {
+    const k = b.dataset.k, on = !now && saved === k;
+    b.textContent = now === k ? 'Saving…' : on ? 'Saved: ' + k : 'Choose ' + k;
+    b.setAttribute('aria-pressed', on); b.disabled = !!now;
+  }
+}
+const done = () => say('Your answer is saved: ' + saved + ', ' + NAMES[saved].toLowerCase() + '.');
+const late = new Promise(r => setTimeout(r, 20000, 'late'));
+const dbp = (async () => { try { return window.claude ? await claude.use('db') : null; } catch (e) { return null; } })();
+dbp.then(db => {
+  if (!db) return say('This view can’t save. Please answer in chat.', true);
+  db.doc('answer/choice').onSnapshot(n => {
+    if (busy || n.metadata.hasPendingWrites) return;
+    const d = n.exists ? n.data() : null;
+    saved = d && NAMES[d.choice] ? d.choice : null; draw(); if (saved) done();
+  }, () => { if (!busy) say('This page lost its connection. Reload it, or answer in chat.', true); });
+});
+for (const b of bs) b.addEventListener('click', async () => {
+  const k = b.dataset.k; if (busy || saved === k) return;
+  busy = true; draw(k); say('Saving…');
+  try {
+    const db = await Promise.race([dbp, late]);
+    if (!db || db === 'late') throw 0;
+    const w = db.doc('answer/choice').set({ question: Q, choice: k, label: NAMES[k], savedAt: new Date().toISOString() });
+    if (await Promise.race([w.then(() => 'ok'), new Promise(r => setTimeout(r, 20000, 'slow'))]) !== 'ok') throw 0;
+    saved = k; done();
+  } catch (e) { say('Not saved. Try again, or answer in chat.', true); }
+  busy = false; draw(); b.focus({ preventScroll: true });
+});
+}
+</script>
+</body>
+</html>

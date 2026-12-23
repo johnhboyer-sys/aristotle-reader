@@ -6,7 +6,7 @@ John wants to read a commentary on Aristotle as a book: one commentator, with Ar
 
 ## Where it stands
 
-- **The book view, D, is finished as a mock-up**, and every design question on it is ruled ("Waiting on John"). Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
+- **The book view, D, is finished as a mock-up**, and every design question on it is ruled but one, how the contents fold ("Waiting on John"). Nothing of it is in `app/`, `shared/` or `pipeline/` (one exception, below).
 - **The build plan is `docs/commentary-build-plan.md`.** Before anyone builds, a model of another family has to review it (step 0): Grok, or Codex if Grok cannot be reached (John, 2026-12-23, "Grok or codex."). That has not been done. The cloud session can reach neither, so the owner runs it: the prompt to paste is `docs/commentary-plan-review/PROMPT.txt`. It names a fixed commit; if the plan changes before the review is run, change the commit in it.
 - Branch `claude/determined-darwin-ldae53`, taken from `claude/charming-pasteur-j0kmh9` (150f1409). Not merged with `main`. No pull request.
 
@@ -53,6 +53,13 @@ D itself still shows the state before these rulings; the build follows the plan,
 **Open**
 
 - **The date of release**, to confirm with John before anything goes live. Smith's US copyright may run to the end of 2026; I advise 1 January 2027 or later. John was told and did not comment.
+
+- **Folding the contents** (wanted, John, 2026-12-23, by voice; the starting state is open): "Maybe have certain ability to collapse and expand divisio headings", because in full "it can get a little too overwhelming". The page to answer: https://claude.ai/artifact/T5HHvd3pdegjzkvjzC6p7C (answer at `answer/choice`, A or B). It bears on ruling 1: every part stays in the list, and the question is only whether the deeper ones start closed. **It is not in the build plan yet**; the plan is frozen until the outside review is back, and then this goes into §8 and step 5.
+  - The same in A and B: an arrow at the right of each part that has parts; one control under the lecture's title, "Show all 21 parts" / "Show fewer"; what the reader opens or closes wins, and is remembered. If the reader closes the branch they are in, the heading above it is marked as their place.
+  - A, recommended: a list of more than ten parts starts with as many whole levels open as fit in ten, and the branch being read opens by itself. Tried on all 56 lectures: 26 start complete, 30 fold, and none starts with more than twelve lines. The other idea was to close only the parts under a counted argument. In the De anima that would close nothing, since no counted argument there has parts (the case came from Metaphysics IX, lect. 8).
+  - B: every part open at the start.
+  - Headings in the reading text do not fold.
+  - Source: `r11/questions/fold/`; `fold.js` is the whole behaviour, `build.cjs` says how to draw the page again. On a phone it follows page 4b, which has the path before each heading and no indent.
 
 Later: where readers report a mistake in an AI translation.
 
