@@ -2,7 +2,7 @@
 
 John's model: Berquist's "Aquinas's Division of the Text of the Posterior Analytics" (Dumb Ox), an outline of the whole work that stops at the lecture, headings as short noun phrases in Aquinas's terms, siblings named by the term that divides them. His rule for parts: a part exists only where Aquinas says what Aristotle does ("circa hoc n facit", "primo … secundo …", with "ibi"). He wants both levels: the broad outline and every subdivision inside each lectio.
 
-**To revisit:** `REVISIT-seventeen-passages.md`. John ruled on 2026-12-23, for now, that seventeen passages get no part of their own. Look again once the Aquinas pages are built and John has read them. `REVISIT-breaks-inside-a-sentence.md`: every place where a part begins inside a sentence, listed at John's request.
+**To revisit:** `REVISIT-seventeen-passages.md`. John ruled on 2026-12-23, for now, that seventeen passages get no part of their own. Look again once the Aquinas pages are built and John has read them. `REVISIT-breaks-inside-a-sentence.md`: every place where a part begins inside a sentence, listed at John's request. `REVISIT-opening-remarks.md`: the places his extended rule on opening remarks would move, which he wants to double-check.
 
 - `BRIEF.md`: the brief (the rule for parts was sent to the agent as a follow-up message, as above).
 - `out-1.json`: Book I, 104 nodes, `broad` marking the outline (18). Positions (`la`, `said`, `first`, `ibi`, `from`, `greek`) from `../whole.json`; headings new; six parts dropped (n. 10's three difficulties, n. 46's three sayings of Plato). Written by `make_out1.py`; checked with `../check.py` (OK).
@@ -29,5 +29,6 @@ The rule put to John: where Aristotle has a distinct prefatory remark, it goes u
 
 - Settled by it, and already placed so in `../../placement/`: 427b17, 428a19, 432b27, and 409a1 (where the two headings above "First argument", I.2.2.1.2.1 and I.2.2.1.2.1.1, begin with it). In `out-1.json` and `out-3.json` these still have their older starts; the placement files are what the pages are built from.
 - 414b3 and 432b15 fit the rule as they are. In each, Aristotle states the point first (414b1–2, 432b14–15) and the argument follows.
+- **Extended the same day.** The remark goes under the whole part even where Aquinas explains it within his first part. John: "Yes.", and then "But add note to double check when I have time". The twelve places it would move are in `REVISIT-opening-remarks.md`; none has been moved.
 - **Open: 409b25** (I.12, against Empedocles). It stays where it is until John rules on it.
-- **Not yet looked at by John:** 415b12 (II.7) has the same shape as 432b14–15, "That it is the last, is clear; for …" (ὅτι μὲν οὖν ὡς οὐσία, δῆλον· τὸ γὰρ αἴτιον …), but "First argument" begins there with its part. By the rule it would begin at τὸ γὰρ αἴτιον, later in the same line. Weaker cases: 407a2 (I.8) and 421b21 (II.20), where the point is stated in a few words and the reason follows. Nothing was moved.
+- **Not yet looked at by John:** 415b12 (II.7) has the same shape as 432b14–15, "That it is the last, is clear; for …" (ὅτι μὲν οὖν ὡς οὐσία, δῆλον· τὸ γὰρ αἴτιον …), but "First argument" begins there with its part. By the rule it would begin at τὸ γὰρ αἴτιον, later in the same line. Nothing was moved. Weaker cases are in `REVISIT-opening-remarks.md`.
