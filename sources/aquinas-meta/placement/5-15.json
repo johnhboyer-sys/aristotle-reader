@@ -1,0 +1,792 @@
+{
+ "book": 5,
+ "lecture": 15,
+ "ross": [
+  [
+   "1020a7",
+   "'Quantum' means",
+   "Ποσὸν λέγεται",
+   "high",
+   ""
+  ],
+  [
+   "1020a8",
+   "of which each is",
+   "ἢ ἕκαστον",
+   "high",
+   "ὧν ἑκάτερον, two words at the end of the line before, goes here"
+  ],
+  [
+   "1020a9",
+   "A quantum is a plurality",
+   "μὲν οὖν ποσόν τι",
+   "high",
+   "πλῆθος, one word at the end of the line before, goes here"
+  ],
+  [
+   "1020a10",
+   "'Plurality' means",
+   "λέγεται δὲ πλῆθος",
+   "high",
+   ""
+  ],
+  [
+   "1020a11",
+   "'magnitude' that which",
+   "μέγεθος δὲ τὸ",
+   "high",
+   ""
+  ],
+  [
+   "1020a12",
+   "in two breadth",
+   "τὸ δ’ ἐπὶ δύο πλάτος",
+   "high",
+   "συνεχὲς μῆκος, a two-word tail, stays with the line before"
+  ],
+  [
+   "1020a13",
+   "Of these, limited plurality",
+   "τούτων δὲ πλῆθος",
+   "high",
+   ""
+  ],
+  [
+   "1020a14",
+   "limited length is a line",
+   "γραμμὴ",
+   "high",
+   "μῆκος δὲ, at the end of the line before, goes here"
+  ],
+  [
+   "1020a15",
+   "Again, some things are called quanta",
+   "μὲν λέγεται",
+   "high",
+   "ἔτι τὰ, at the end of the line before, goes here"
+  ],
+  [
+   "1020a16",
+   "e.g. the line is a quantum by its own",
+   "οἷον ἡ μὲν γραμμὴ",
+   "high",
+   ""
+  ],
+  [
+   "1020a17",
+   "Of the things that are quanta by their",
+   "τῶν δὲ καθ’ αὑτὰ",
+   "high",
+   "κατὰ συμβεβηκός, a two-word tail, stays with the line before"
+  ],
+  [
+   "1020a18",
+   "e.g. the line is a quantum (for",
+   "οἷον ἡ γραμμὴ ποσόν τι",
+   "high",
+   "οὐσίαν ἐστίν, a two-word tail, stays with the line before"
+  ],
+  [
+   "1020a19",
+   "which states what it is",
+   "τί ἐστι λέγοντι",
+   "medium",
+   "Ross turns the order round: «a certain kind of quantum is present» also renders this line but stands before the definition"
+  ],
+  [
+   "1020a20",
+   "of this kind of substance",
+   "τῆς τοιαύτης ἐστὶν οὐσίας",
+   "high",
+   ""
+  ],
+  [
+   "1020a21",
+   "long and short",
+   "μακρὸν καὶ βραχύ",
+   "high",
+   ""
+  ],
+  [
+   "1020a22",
+   "heavy and light",
+   "βαρὺ καὶ κοῦφον",
+   "high",
+   "ταπεινόν, a one-word tail, stays with the line before"
+  ],
+  [
+   "1020a23",
+   "And also great and small",
+   "ἔστι δὲ καὶ τὸ μέγα καὶ τὸ μικρὸν",
+   "high",
+   ""
+  ],
+  [
+   "1020a24",
+   "both in themselves",
+   "καὶ καθ’ αὑτὰ",
+   "high",
+   "ἔλαττον, a one-word tail, stays with the line before"
+  ],
+  [
+   "1020a25",
+   "are by their own nature attributes",
+   "πάθη καθ’ αὑτά",
+   "high",
+   ""
+  ],
+  [
+   "1020a26",
+   "Of things that are quanta incidentally",
+   "τῶν δὲ κατὰ συμβεβηκὸς λεγομένων",
+   "medium",
+   "«these names» (ταῦτα τὰ ὀνόματα) is this line's, but Ross puts it at the head of the clause before"
+  ],
+  [
+   "1020a27",
+   "some are so called in the sense",
+   "τὰ μὲν οὕτως λέγεται",
+   "high",
+   ""
+  ],
+  [
+   "1020a28",
+   "and the white were quanta",
+   "καὶ τὸ λευκὸν",
+   "medium",
+   "breaks a pair of subjects; the clause opens with three words on the line before; the next break would be «viz. because»"
+  ],
+  [
+   "1020a29",
+   "and some are quanta in the way",
+   "ὡς κίνησις καὶ χρόνος",
+   "high",
+   "τὰ δὲ, at the end of the line before, goes here"
+  ],
+  [
+   "1020a30",
+   "and continuous because",
+   "καὶ συνεχῆ",
+   "high",
+   ""
+  ],
+  [
+   "1020a31",
+   "I mean not that",
+   "λέγω δὲ οὐ",
+   "high",
+   ""
+  ],
+  [
+   "1020a32",
+   "movement also is a quantum",
+   "καὶ ἡ κίνησις ποσή",
+   "high",
+   "ἐκεῖνο, a one-word tail, stays with the line before"
+  ],
+  [
+   "1020a33",
+   "'Quality' means",
+   "ποιὸν λέγεται",
+   "high",
+   ""
+  ]
+ ],
+ "ross_end": "e.g. man is an animal",
+ "starts": [
+  {
+   "line": "1020a7",
+   "gr": "Ποσὸν λέγεται",
+   "ids": [
+    "M2:0.2.1.2.2.2.2",
+    "M2:0.2.1.2.2.2.2.1",
+    "M2:0.2.1.2.2.2.2.1.1"
+   ],
+   "ross_line": "1020a7",
+   "ross_at": "'Quantum' means",
+   "moerbeke": "Quantum vero dicitur quod est divisibile",
+   "pointer": [
+    "954",
+    "quantum vero dicitur quod est divisibile"
+   ],
+   "conf": "high",
+   "why": "the «ibi» of n. 954; the name of quantity and its notion are first members, and the definition comes at once with no prefatory remark"
+  },
+  {
+   "line": "1020a8",
+   "gr": "πλῆθος",
+   "ids": [
+    "M2:0.2.1.2.2.2.2.1.2"
+   ],
+   "ross_line": "1020a9",
+   "ross_at": "A quantum is a plurality",
+   "moerbeke": "Multitudo ergo quantum aliquid",
+   "pointer": [
+    "978",
+    "multitudo ergo"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin Aristotle, and the Greek agree"
+  },
+  {
+   "line": "1020a14",
+   "gr": "ἔτι τὰ",
+   "ids": [
+    "M2:0.2.1.2.2.2.2.1.3",
+    "M2:0.2.1.2.2.2.2.1.3.1"
+   ],
+   "ross_line": "1020a15",
+   "ross_at": "Again, some things",
+   "moerbeke": "Amplius autem alia dicuntur",
+   "pointer": [
+    "979",
+    "amplius autem"
+   ],
+   "conf": "high",
+   "why": "the first member, per se and per accidens, begins with its parent; no prefatory remark"
+  },
+  {
+   "line": "1020a17",
+   "gr": "τῶν δὲ καθ’ αὑτὰ",
+   "ids": [
+    "M2:0.2.1.2.2.2.2.1.3.2"
+   ],
+   "ross_line": "1020a17",
+   "ross_at": "Of the things that are quanta",
+   "moerbeke": "Eorum vero quae sunt secundum se",
+   "pointer": [
+    "980",
+    "eorum vero"
+   ],
+   "conf": "high",
+   "why": "his words, the Latin Aristotle, and the Greek agree"
+  },
+  {
+   "line": "1020a26",
+   "gr": "τῶν δὲ κατὰ συμβεβηκὸς",
+   "ids": [
+    "M2:0.2.1.2.2.2.2.1.3.3",
+    "M2:0.2.1.2.2.2.2.1.3.3.a1"
+   ],
+   "ross_line": "1020a26",
+   "ross_at": "Of things that are quanta incidentally",
+   "moerbeke": "Secundum accidens vero dictarum quantitatum",
+   "pointer": [
+    "984",
+    "secundum accidens"
+   ],
+   "conf": "high",
+   "why": "the first sense begins with its parent: one sentence, with no separate prefatory remark (its own clause is τὰ μὲν οὕτως, 1020a27)"
+  },
+  {
+   "line": "1020a28",
+   "gr": "τὰ δὲ",
+   "ids": [
+    "M2:0.2.1.2.2.2.2.1.3.3.a2"
+   ],
+   "ross_line": "1020a29",
+   "ross_at": "and some are quanta in the way",
+   "moerbeke": "Alia ut motus et tempus",
+   "conf": "high",
+   "why": "no «ibi»; n. 985 takes up movement and time as the second sense"
+  }
+ ],
+ "paras": [
+  {
+   "n": "977",
+   "from": "1020a7",
+   "to": "1020a8",
+   "conf": "high",
+   "why": "divides the text, then expounds the definition of quantity"
+  },
+  {
+   "n": "978",
+   "from": "1020a8",
+   "to": "1020a14",
+   "conf": "high",
+   "why": "multitude and magnitude, their definitions, and their limited forms"
+  },
+  {
+   "n": "979",
+   "from": "1020a14",
+   "to": "1020a17",
+   "conf": "high",
+   "why": "per se and per accidens; the line and the musical"
+  },
+  {
+   "n": "980",
+   "from": "1020a17",
+   "to": "1020a19",
+   "conf": "high",
+   "why": "what is quantity per se as a substance"
+  },
+  {
+   "n": "981",
+   "from": "1020a19",
+   "to": "1020a22",
+   "conf": "high",
+   "why": "what is quantity per se as a modification or state"
+  },
+  {
+   "n": "982",
+   "from": "1020a23",
+   "to": "1020a26",
+   "conf": "high",
+   "why": "great and small, and the transfer of the names"
+  },
+  {
+   "n": "983",
+   "from": "1020a17",
+   "to": "1020a25",
+   "back": true,
+   "conf": "medium",
+   "why": "a note of his own, on why quantity alone has some things signified as subjects and others as modifications: the distinction of 1020a17-25; one could also leave it beside 1020a23-26"
+  },
+  {
+   "n": "984",
+   "from": "1020a26",
+   "to": "1020a28",
+   "conf": "high",
+   "why": "the first sense of quantity per accidens"
+  },
+  {
+   "n": "985",
+   "from": "1020a28",
+   "to": "1020a32",
+   "conf": "high",
+   "why": "the second sense: movement and time"
+  },
+  {
+   "n": "986",
+   "from": "1020a28",
+   "to": "1020a32",
+   "conf": "high",
+   "why": "a note on why time, and movement, are counted here as quantity per accidens, against the Categories"
+  }
+ ],
+ "uncovered": [
+  [
+   "1020a33",
+   "1020a33",
+   "the line is the next lecture’s; only the bracketed article [Τὸ] stands before its first words, and the Latin has nothing for it"
+  ]
+ ],
+ "marks": [
+  {
+   "n": "977",
+   "la": "quale autem",
+   "en": "Quality means",
+   "greek": [
+    [
+     "1020a33",
+     "ποιὸν λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "977",
+   "la": "ad aliquid dicuntur",
+   "en": "Some things",
+   "greek": [
+    [
+     "1020b26",
+     "Πρός τι λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "977",
+   "la": "quantum dicitur quod est divisibile in ea quae insunt",
+   "en": "quantity means what is divisible into constituent parts",
+   "greek": [
+    [
+     "1020a7",
+     "Ποσὸν λέγεται τὸ διαιρετὸν εἰς ἐνυπάρχοντα"
+    ]
+   ]
+  },
+  {
+   "n": "977",
+   "la": "utrumque aut singulum",
+   "en": "both or one of these constituents",
+   "greek": [
+    [
+     "1020a7",
+     "ὧν ἑκάτερον"
+    ],
+    [
+     "1020a8",
+     "ἢ ἕκαστον"
+    ]
+   ]
+  },
+  {
+   "n": "977",
+   "la": "unum aliquid",
+   "en": "a one",
+   "greek": [
+    [
+     "1020a8",
+     "ἕν τι"
+    ]
+   ]
+  },
+  {
+   "n": "978",
+   "la": "multitudo ergo",
+   "en": "Therefore plurality",
+   "greek": [
+    [
+     "1020a8",
+     "πλῆθος"
+    ],
+    [
+     "1020a9",
+     "μὲν οὖν"
+    ]
+   ]
+  },
+  {
+   "n": "978",
+   "la": "quod est divisibile secundum potentiam in partes non continuas",
+   "en": "what is divisible potentially into parts which are not continuous",
+   "greek": [
+    [
+     "1020a10",
+     "τὸ διαιρετὸν δυνάμει εἰς μὴ συνεχῆ"
+    ]
+   ]
+  },
+  {
+   "n": "978",
+   "la": "Magnitudo autem quod est divisibile in partes continuas",
+   "en": "magnitude as what is divisible into parts which are continuous",
+   "greek": [
+    [
+     "1020a11",
+     "μέγεθος δὲ τὸ εἰς συνεχῆ"
+    ]
+   ]
+  },
+  {
+   "n": "978",
+   "la": "multitudo est finita, dicitur numerus",
+   "en": "multitude is limited, it is called number",
+   "greek": [
+    [
+     "1020a13",
+     "πλῆθος μὲν τὸ πεπερασμένον ἀριθμὸς"
+    ]
+   ]
+  },
+  {
+   "n": "979",
+   "la": "amplius autem",
+   "en": "Again, some things",
+   "greek": [
+    [
+     "1020a14",
+     "ἔτι τὰ"
+    ],
+    [
+     "1020a15",
+     "μὲν"
+    ]
+   ]
+  },
+  {
+   "n": "979",
+   "la": "linea",
+   "en": "a line",
+   "greek": [
+    [
+     "1020a16",
+     "ἡ μὲν γραμμὴ"
+    ]
+   ]
+  },
+  {
+   "n": "979",
+   "la": "musicum",
+   "en": "the musical",
+   "greek": [
+    [
+     "1020a16",
+     "τὸ δὲ μουσικὸν"
+    ]
+   ]
+  },
+  {
+   "n": "980",
+   "la": "eorum vero",
+   "en": "And of those",
+   "greek": [
+    [
+     "1020a17",
+     "τῶν δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "980",
+   "la": "sicut linea",
+   "en": "as line",
+   "greek": [
+    [
+     "1020a18",
+     "οἷον ἡ γραμμὴ"
+    ]
+   ]
+  },
+  {
+   "n": "981",
+   "la": "multum et paucum",
+   "en": "much and little",
+   "greek": [
+    [
+     "1020a20",
+     "τὸ πολὺ καὶ τὸ ὀλίγον"
+    ]
+   ]
+  },
+  {
+   "n": "981",
+   "la": "productum et breve",
+   "en": "long and short",
+   "greek": [
+    [
+     "1020a21",
+     "μακρὸν καὶ βραχύ"
+    ]
+   ]
+  },
+  {
+   "n": "981",
+   "la": "latum et strictum",
+   "en": "broad and narrow",
+   "greek": [
+    [
+     "1020a21",
+     "πλατὺ καὶ στενόν"
+    ]
+   ]
+  },
+  {
+   "n": "981",
+   "la": "profundum et humile sive altum",
+   "en": "high and low or deep",
+   "greek": [
+    [
+     "1020a21",
+     "βαθὺ καὶ"
+    ],
+    [
+     "1020a22",
+     "ταπεινόν"
+    ]
+   ]
+  },
+  {
+   "n": "981",
+   "la": "grave et leve",
+   "en": "heavy and light",
+   "greek": [
+    [
+     "1020a22",
+     "βαρὺ καὶ κοῦφον"
+    ]
+   ]
+  },
+  {
+   "n": "982",
+   "la": "magnum et parvum, maius et minus",
+   "en": "large and small, and larger and smaller",
+   "greek": [
+    [
+     "1020a23",
+     "τὸ μέγα καὶ τὸ μικρὸν καὶ μεῖζον καὶ"
+    ],
+    [
+     "1020a24",
+     "ἔλαττον"
+    ]
+   ]
+  },
+  {
+   "n": "982",
+   "la": "secundum se",
+   "en": "essentially",
+   "greek": [
+    [
+     "1020a24",
+     "καθ’ αὑτὰ"
+    ]
+   ]
+  },
+  {
+   "n": "982",
+   "la": "ad invicem",
+   "en": "in relation to each other",
+   "greek": [
+    [
+     "1020a24",
+     "πρὸς ἄλληλα"
+    ]
+   ]
+  },
+  {
+   "n": "982",
+   "la": "transferuntur etiam ad alia",
+   "en": "are also transferred to other things",
+   "greek": [
+    [
+     "1020a25",
+     "μεταφέρονται μέντοι καὶ ἐπ’ ἄλλα"
+    ]
+   ]
+  },
+  {
+   "n": "984",
+   "la": "secundum accidens",
+   "en": "But of things",
+   "greek": [
+    [
+     "1020a26",
+     "τῶν δὲ κατὰ συμβεβηκὸς"
+    ]
+   ]
+  },
+  {
+   "n": "984",
+   "la": "album et musicum",
+   "en": "white and musical",
+   "greek": [
+    [
+     "1020a27",
+     "τὸ μουσικὸν"
+    ],
+    [
+     "1020a28",
+     "τὸ λευκὸν"
+    ]
+   ]
+  },
+  {
+   "n": "985",
+   "la": "motus et tempus",
+   "en": "motion and time",
+   "greek": [
+    [
+     "1020a29",
+     "κίνησις καὶ χρόνος"
+    ]
+   ]
+  },
+  {
+   "n": "985",
+   "la": "quaedam quanta et continua",
+   "en": "quantitative and continuous",
+   "greek": [
+    [
+     "1020a29",
+     "πόσ’ ἄττα"
+    ],
+    [
+     "1020a30",
+     "καὶ συνεχῆ"
+    ]
+   ]
+  },
+  {
+   "n": "985",
+   "la": "ea, quorum sunt",
+   "en": "the subjects to which they belong",
+   "greek": [
+    [
+     "1020a30",
+     "ἐκεῖνα"
+    ],
+    [
+     "1020a30",
+     "ὧν ἐστὶ ταῦτα πάθη"
+    ]
+   ]
+  },
+  {
+   "n": "985",
+   "la": "eius quod movetur",
+   "en": "the thing which is moved",
+   "greek": [
+    [
+     "1020a31",
+     "τὸ κινούμενον"
+    ]
+   ]
+  },
+  {
+   "n": "985",
+   "la": "eius in quo aliquid movetur",
+   "en": "the space through which it is moved",
+   "greek": [
+    [
+     "1020a31",
+     "ὃ ἐκινήθη"
+    ]
+   ]
+  },
+  {
+   "n": "985",
+   "la": "et motus est quantus",
+   "en": "motion is also quantitative",
+   "greek": [
+    [
+     "1020a32",
+     "καὶ ἡ κίνησις ποσή"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "982",
+   "la": "in praedicamentis",
+   "en": "in the Categories",
+   "work": "Cat",
+   "cited": "5b16",
+   "lines": [
+    "5b15",
+    "5b22"
+   ],
+   "en_from": "But these are not quantitative",
+   "en_to": "or a grain large.",
+   "conf": "high",
+   "why": "the great and the small are said relatively, by reference to something else"
+  },
+  {
+   "n": "986",
+   "la": "in praedicamentis",
+   "en": "in the Categories",
+   "work": "Cat",
+   "cited": "4b24",
+   "lines": [
+    "4b20",
+    "4b24"
+   ],
+   "en_from": "Quantity is either discrete",
+   "en_to": "time and place.",
+   "conf": "high",
+   "why": "time and place are listed among the continuous quantities; 5a6-14 argues it, and 5a38-5b10 says that only the things listed are quantities in their own right"
+  }
+ ],
+ "doubts": [
+  "n. 978: the Latin «Latitudo finita, corpus» looks like a slip that has lost some words: the Latin Aristotle has «latitudo, superficies: et profundum, corpus» (1020a14), Rowan gives «a limited width, surface; and a limited depth, body», and Aquinas himself ends «Simile est de superficie et corpore».",
+  "n. 978: Rowan's heading «Therefore plurality (483)» answers «multitudo ergo», which is 1020a8 (πλῆθος μὲν οὖν); the Greek printed beside 483 in the numbered sections begins only at 1020a10 (λέγεται δὲ πλῆθος).",
+  "n. 978: Rowan's English has two misprints: «inagnitude» for «magnitude», and «The same things holds true».",
+  "n. 982: Rowan's «its something is said to be large and small relatively» looks like a misprint for «as something is said» (Latin «sicut aliquid dicitur»).",
+  "n. 980: Rowan's «a limited quantity divisible in length» leaves out «continua» («quantitas continua secundum longitudinem divisibilis, finita»).",
+  "n. 985: the Latin says that motion and time are called quantitative and continuous because the things they belong to are divisible («propterea quod ea, quorum sunt, sunt divisibilia»); Rowan says they are so called «because of the subjects to which they belong» and makes motion and time themselves the things that «are divisible».",
+  "n. 977: after «unum aliquid» the Latin has «hoc est aliquid demonstratum», where the Latin Aristotle has «et hoc aliquid» (καὶ τόδε τι, 1020a8); it may be his gloss on «hoc aliquid», so only «unum aliquid» is marked.",
+  "n. 983 is a note of his own on the distinction of 1020a17-25, and stands after he has expounded 1020a23-26; it is given those lines with `back`.",
+  "1020a33 belongs to the next lecture except for the bracketed article [Τὸ]; no paragraph here expounds it."
+ ]
+}

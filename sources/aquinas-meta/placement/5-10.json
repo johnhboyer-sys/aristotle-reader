@@ -1,0 +1,620 @@
+{
+ "book": 5,
+ "lecture": 10,
+ "ross": [
+  [
+   "1017b10",
+   "We call 'substance'",
+   "Οὐσία λέγεται",
+   "high",
+   ""
+  ],
+  [
+   "1017b11",
+   "and water and everything",
+   "καὶ ὕδωρ καὶ ὅσα τοιαῦτα",
+   "high",
+   ""
+  ],
+  [
+   "1017b12",
+   "and the things composed of them",
+   "ἐκ τούτων συνεστῶτα",
+   "high",
+   ""
+  ],
+  [
+   "1017b13",
+   "All these are called substance",
+   "ἅπαντα δὲ ταῦτα λέγεται οὐσία",
+   "high",
+   ""
+  ],
+  [
+   "1017b14",
+   "but everything else is predicated",
+   "ἀλλὰ κατὰ τούτων τὰ ἄλλα",
+   "high",
+   ""
+  ],
+  [
+   "1017b15",
+   "(2) That which, being present",
+   "τρόπον ὃ",
+   "high",
+   ""
+  ],
+  [
+   "1017b16",
+   "as are not predicated of a subject",
+   "ὅσα μὴ λέγεται καθ’ ὑποκειμένου",
+   "medium",
+   "Ross puts 'is the cause of their being' (b15) after this clause, so it falls here"
+  ],
+  [
+   "1017b17",
+   "(3) The parts which are present",
+   "ἔτι ὅσα μόρια ἐνυπάρχοντά ἐστιν",
+   "high",
+   ""
+  ],
+  [
+   "1017b18",
+   "limiting them and marking them",
+   "τε καὶ τόδε τι σημαίνοντα",
+   "high",
+   ""
+  ],
+  [
+   "1017b19",
+   "as the body is by the destruction",
+   "οἷον ἐπιπέδου σῶμα",
+   "high",
+   ""
+  ],
+  [
+   "1017b20",
+   "and the plane by the destruction",
+   "γραμμῆς",
+   "medium",
+   "clause opens with two words on b19 and ends with one here; it could stay on b19"
+  ],
+  [
+   "1017b21",
+   "for if it is destroyed",
+   "ἀναιρουμένου τε γὰρ",
+   "high",
+   ""
+  ],
+  [
+   "1017b22",
+   "the formula of which is a definition",
+   "οὗ ὁ λόγος ὁρισμός",
+   "high",
+   ""
+  ],
+  [
+   "1017b23",
+   "It follows, then, that",
+   "συμβαίνει δὴ",
+   "high",
+   ""
+  ],
+  [
+   "1017b24",
+   "(A) the ultimate substratum",
+   "ὑποκείμενον ἔσχατον",
+   "high",
+   ""
+  ],
+  [
+   "1017b25",
+   "and (B) that which, being a 'this'",
+   "ἂν τόδε τι ὂν",
+   "high",
+   ""
+  ],
+  [
+   "1017b26",
+   "or form of each thing",
+   "καὶ τὸ εἶδος",
+   "medium",
+   "'of each thing' is b25 ἑκάστου, put last by Ross; the short phrase could stay on b25"
+  ]
+ ],
+ "ross_end": "'The same' means (1)",
+ "starts": [
+  {
+   "line": "1017b10",
+   "gr": "Οὐσία λέγεται",
+   "ids": [
+    "M2:0.2.1.2.1.3",
+    "M2:0.2.1.2.1.3.1",
+    "M2:0.2.1.2.1.3.1.a1"
+   ],
+   "ross_line": "1017b10",
+   "ross_at": "We call 'substance'",
+   "moerbeke": "Substantia dicitur, et simplicia corpora",
+   "pointer": [
+    "842",
+    "substantia dicitur"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 842. Aristotle has no prefatory remark here: the simple bodies, with which the first sense begins, are named in the opening sentence, so all three begin together."
+  },
+  {
+   "line": "1017b14",
+   "gr": "ἄλλον δὲ",
+   "ids": [
+    "M2:0.2.1.2.1.3.1.a2"
+   ],
+   "ross_line": "1017b15",
+   "ross_at": "(2) That which, being present",
+   "moerbeke": "Alio vero modo quodcumque fuerit causa",
+   "pointer": [
+    "899",
+    "alio vero"
+   ],
+   "conf": "high",
+   "why": "ibi, and the exposition of the intrinsic cause of being follows; Ross gives ἄλλον δὲ τρόπον only by his number"
+  },
+  {
+   "line": "1017b17",
+   "gr": "ἔτι ὅσα μόρια",
+   "ids": [
+    "M2:0.2.1.2.1.3.1.a3"
+   ],
+   "ross_line": "1017b17",
+   "ross_at": "(3) The parts which are present",
+   "moerbeke": "Amplius quaecumque particulae existentes",
+   "pointer": [
+    "900",
+    "amplius quaecumque"
+   ],
+   "conf": "high",
+   "why": "cum dicit; the limiting parts are expounded at once"
+  },
+  {
+   "line": "1017b21",
+   "gr": "ἔτι τὸ τί",
+   "ids": [
+    "M2:0.2.1.2.1.3.1.a4"
+   ],
+   "ross_line": "1017b21",
+   "ross_at": "(4) The essence",
+   "moerbeke": "Amplius quod quid erat esse",
+   "pointer": [
+    "902",
+    "amplius quod"
+   ],
+   "conf": "high",
+   "why": "ibi; the quiddity is expounded at once"
+  },
+  {
+   "line": "1017b23",
+   "gr": "συμβαίνει δὴ",
+   "ids": [
+    "M2:0.2.1.2.1.3.2"
+   ],
+   "ross_line": "1017b23",
+   "ross_at": "It follows, then, that",
+   "moerbeke": "Accidit itaque secundum duos modos",
+   "pointer": [
+    "903",
+    "accidit itaque"
+   ],
+   "conf": "high",
+   "why": "ibi in n. 898 and cum dicit in n. 903"
+  },
+  {
+   "line": "1017b23",
+   "gr": "τό θ’",
+   "ids": [
+    "M2:0.2.1.2.1.3.2.a1"
+   ],
+   "ross_line": "1017b24",
+   "ross_at": "(A) the ultimate substratum",
+   "moerbeke": "subiectum ultimum, quod non adhuc",
+   "conf": "high",
+   "why": "Aristotle first states that there are two senses; that remark goes under the heading for the whole reduction, and the first sense begins after it. n. 903: «id quod ultimo subiicitur»"
+  },
+  {
+   "line": "1017b25",
+   "gr": "τοιοῦτον δὲ",
+   "ids": [
+    "M2:0.2.1.2.1.3.2.a2"
+   ],
+   "ross_line": "1017b25",
+   "ross_at": "and of this nature is the shape",
+   "moerbeke": "Tale vero uniuscuiusque forma et species",
+   "pointer": [
+    "904",
+    "forma et species uniuscuiusque rei, dicitur tale"
+   ],
+   "conf": "medium",
+   "why": "Aquinas takes 'hoc aliquid' and 'separabile' with the first sense (n. 903) and comes to the second only at 'tale'. In Aristotle, as Ross numbers him, the second begins at καὶ ὃ ἂν τόδε τι (b24)."
+  }
+ ],
+ "paras": [
+  {
+   "n": "898",
+   "from": "1017b10",
+   "to": "1017b14",
+   "conf": "high",
+   "why": "divides the text, then expounds the first sense to 'alia dicuntur de his'"
+  },
+  {
+   "n": "899",
+   "from": "1017b14",
+   "to": "1017b16",
+   "conf": "high",
+   "why": "the second sense, to the example of the soul"
+  },
+  {
+   "n": "900",
+   "from": "1017b17",
+   "to": "1017b21",
+   "conf": "high",
+   "why": "the third sense, to number limiting all things"
+  },
+  {
+   "n": "901",
+   "from": "1017b17",
+   "to": "1017b21",
+   "conf": "high",
+   "why": "his criticism of the third sense just expounded"
+  },
+  {
+   "n": "902",
+   "from": "1017b21",
+   "to": "1017b22",
+   "conf": "high",
+   "why": "the fourth sense, the quiddity"
+  },
+  {
+   "n": "903",
+   "from": "1017b23",
+   "to": "1017b25",
+   "conf": "high",
+   "why": "the two senses, the ultimate subject, 'hoc aliquid' and 'separabile'"
+  },
+  {
+   "n": "904",
+   "from": "1017b25",
+   "to": "1017b26",
+   "conf": "high",
+   "why": "from 'tale' to the end"
+  },
+  {
+   "n": "905",
+   "from": "1017b23",
+   "to": "1017b26",
+   "back": true,
+   "conf": "medium",
+   "why": "a note on what the whole reduction to two leaves out (the third sense, and matter), so it looks back over all of it; b25 to b26 alone was possible"
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "898",
+   "la": "accidit itaque",
+   "en": "It follows",
+   "greek": [
+    [
+     "1017b23",
+     "συμβαίνει δὴ"
+    ]
+   ]
+  },
+  {
+   "n": "898",
+   "la": "simplicia corpora, ut terra et ignis et aqua",
+   "en": "the simple bodies: earth, fire, water",
+   "greek": [
+    [
+     "1017b10",
+     "τά τε ἁπλᾶ σώματα, οἷον γῆ καὶ πῦρ"
+    ],
+    [
+     "1017b11",
+     "καὶ ὕδωρ"
+    ]
+   ]
+  },
+  {
+   "n": "898",
+   "la": "universaliter omnia corpora",
+   "en": "in general it means all bodies",
+   "greek": [
+    [
+     "1017b11",
+     "ὅλως σώματα"
+    ]
+   ]
+  },
+  {
+   "n": "898",
+   "la": "et Daemonia",
+   "en": "and demons",
+   "greek": [
+    [
+     "1017b12",
+     "καὶ δαιμόνια"
+    ]
+   ]
+  },
+  {
+   "n": "898",
+   "la": "non dicuntur de alio subiecto, sed alia dicuntur de his",
+   "en": "they are not predicated of another subject but other things are predicated of them",
+   "greek": [
+    [
+     "1017b13",
+     "οὐ καθ’ ὑποκειμένου"
+    ],
+    [
+     "1017b14",
+     "λέγεται ἀλλὰ κατὰ τούτων τὰ ἄλλα"
+    ]
+   ]
+  },
+  {
+   "n": "899",
+   "la": "alio vero",
+   "en": "In another sense",
+   "greek": [
+    [
+     "1017b14",
+     "ἄλλον δὲ"
+    ],
+    [
+     "1017b15",
+     "τρόπον"
+    ]
+   ]
+  },
+  {
+   "n": "899",
+   "la": "causa essendi",
+   "en": "the cause of the being",
+   "greek": [
+    [
+     "1017b15",
+     "αἴτιον τοῦ εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "899",
+   "la": "non dicuntur de subiecto",
+   "en": "are not predicated of a subject",
+   "greek": [
+    [
+     "1017b16",
+     "μὴ λέγεται καθ’ ὑποκειμένου"
+    ]
+   ]
+  },
+  {
+   "n": "900",
+   "la": "amplius quaecumque",
+   "en": "Again, substance",
+   "greek": [
+    [
+     "1017b17",
+     "ἔτι ὅσα"
+    ]
+   ]
+  },
+  {
+   "n": "900",
+   "la": "significant hoc aliquid",
+   "en": "designate them as individuals",
+   "greek": [
+    [
+     "1017b18",
+     "τόδε τι σημαίνοντα"
+    ]
+   ]
+  },
+  {
+   "n": "900",
+   "la": "quibus destructis destruitur totum",
+   "en": "by whose destruction the whole is destroyed",
+   "greek": [
+    [
+     "1017b18",
+     "ὧν ἀναιρουμένων ἀναιρεῖται τὸ"
+    ],
+    [
+     "1017b19",
+     "ὅλον"
+    ]
+   ]
+  },
+  {
+   "n": "900",
+   "la": "ut quidam dicunt",
+   "en": "as some say",
+   "greek": [
+    [
+     "1017b19",
+     "ὥς φασί τινες"
+    ]
+   ]
+  },
+  {
+   "n": "900",
+   "la": "terminare omnia",
+   "en": "limit all things",
+   "greek": [
+    [
+     "1017b21",
+     "ὁρίζειν πάντα"
+    ]
+   ]
+  },
+  {
+   "n": "902",
+   "la": "amplius quod",
+   "en": "Again, the quiddity",
+   "greek": [
+    [
+     "1017b21",
+     "ἔτι τὸ τί"
+    ],
+    [
+     "1017b22",
+     "ἦν εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "902",
+   "la": "dicitur substantia uniuscuiusque",
+   "en": "is also called its substance",
+   "greek": [
+    [
+     "1017b22",
+     "οὐσία λέγεται ἑκάστου"
+    ]
+   ]
+  },
+  {
+   "n": "902",
+   "la": "cuius definitio est ratio",
+   "en": "whose intelligible expression is the definition",
+   "greek": [
+    [
+     "1017b22",
+     "οὗ ὁ λόγος ὁρισμός"
+    ]
+   ]
+  },
+  {
+   "n": "903",
+   "la": "accidit itaque",
+   "en": "It follows",
+   "greek": [
+    [
+     "1017b23",
+     "συμβαίνει δὴ"
+    ]
+   ]
+  },
+  {
+   "n": "903",
+   "la": "id quod ultimo subiicitur",
+   "en": "the ultimate subject",
+   "greek": [
+    [
+     "1017b24",
+     "ὑποκείμενον ἔσχατον"
+    ]
+   ]
+  },
+  {
+   "n": "903",
+   "la": "hoc aliquid",
+   "en": "a particular thing",
+   "greek": [
+    [
+     "1017b25",
+     "τόδε τι"
+    ]
+   ]
+  },
+  {
+   "n": "903",
+   "la": "separabile",
+   "en": "capable of existing apart",
+   "greek": [
+    [
+     "1017b25",
+     "χωριστὸν"
+    ]
+   ]
+  },
+  {
+   "n": "904",
+   "la": "forma et species uniuscuiusque rei",
+   "en": "the form and species of a thing",
+   "greek": [
+    [
+     "1017b25",
+     "ἑκάστου ἡ μορφὴ"
+    ],
+    [
+     "1017b26",
+     "καὶ τὸ εἶδος"
+    ]
+   ]
+  },
+  {
+   "n": "904",
+   "la": "dicitur tale",
+   "en": "is said to be of this nature",
+   "greek": [
+    [
+     "1017b25",
+     "τοιοῦτον"
+    ]
+   ]
+  },
+  {
+   "n": "904",
+   "la": "forma et species",
+   "en": "the form and species",
+   "greek": [
+    [
+     "1017b25",
+     "ἡ μορφὴ"
+    ],
+    [
+     "1017b26",
+     "καὶ τὸ εἶδος"
+    ]
+   ],
+   "nth": 2,
+   "nth_en": 2
+  }
+ ],
+ "refs": [
+  {
+   "n": "898",
+   "la": "Apuleius sic definit",
+   "en": "Apuleius defines thus",
+   "work": null,
+   "why": "Apuleius, De deo Socratis 13, his definition of demons quoted; not held"
+  },
+  {
+   "n": "898",
+   "la": "in praedicamentis",
+   "en": "in the Categories",
+   "work": "Cat",
+   "cited": "2a11",
+   "lines": [
+    "2a11",
+    "2a14"
+   ],
+   "en_from": "Substance, in the truest",
+   "en_to": "the individual man or horse.",
+   "conf": "high",
+   "why": "the description of first substance as neither predicated of a subject nor present in one"
+  }
+ ],
+ "doubts": [
+  "n. 904, second sense of the reduction (3.2.a2): the draft makes it begin with «Sed etiam forma et species uniuscuiusque rei, dicitur tale», and it is placed at τοιοῦτον δὲ (1017b25). Aquinas takes 'hoc aliquid' and 'separabile' (1017b24-25) as marks of the first sense, the particular substance; in Aristotle's Greek (τό θ’ … καὶ ὃ ἂν) and in Ross they open the second.",
+  "n. 903, Rowan: he sets «(2)» before «And a particular substance differs from universal substance», as if the second sense began there. The Latin («Et quantum ad haec tria differt») is still on the first sense; the second comes in n. 904.",
+  "n. 905: the paragraph expounds no words of Aristotle but says what the reduction omits; it is given the whole reduction, 1017b23-26, and so goes back before n. 904.",
+  "n. 899, Rowan: the section number «(411)» should be (441).",
+  "n. 898, Latin: «animalia quae constant et huiusmodi corporibus» looks like a slip for «ex huiusmodi corporibus» (Rowan: 'composed of').",
+  "n. 898, Rowan: 'an ethereal body' for «corpore aerea», which is 'of air'.",
+  "n. 900, Latin: «in quibus destructis destruitur totum»; the Latin Aristotle has «quibus destructis», and «in» looks like a slip.",
+  "n. 902, Latin: «cuius definitio est ratio» turns round the Latin Aristotle's «cuius ratio est definitio»; Rowan's English follows the order of the latter.",
+  "1017b13, the Latin Aristotle: «Haee autem omnia» is a slip for «Haec».",
+  "1017b21, the Latin Aristotle: «nihil esse et terminate omnia» is a slip for «terminare» (ὁρίζειν; n. 900 has «terminare omnia»).",
+  "1017b17: the Latin Aristotle's third section is headed 1017b18, but «Amplius quaecumque» renders ἔτι ὅσα on 1017b17."
+ ]
+}

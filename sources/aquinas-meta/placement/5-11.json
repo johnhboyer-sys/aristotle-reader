@@ -1,0 +1,610 @@
+{
+ "book": 5,
+ "lecture": 11,
+ "ross": [
+  [
+   "1017b27",
+   "'The same' means",
+   "Ταὐτὰ λέγεται",
+   "high",
+   ""
+  ],
+  [
+   "1017b28",
+   "e.g. 'the pale'",
+   "λευκὸν",
+   "high",
+   "οἷον τὸ at the end of 1017b27 goes with this line"
+  ],
+  [
+   "1017b29",
+   "and 'a man' and 'musical'",
+   "καὶ ἄνθρωπος καὶ μουσικὸν",
+   "high",
+   ""
+  ],
+  [
+   "1017b30",
+   "and 'the musical' is 'a man'",
+   "τὸ δὲ μουσικὸν ἄνθρωπος",
+   "high",
+   ""
+  ],
+  [
+   "1017b31",
+   "(The complex entity is",
+   "δὲ τοῦτο",
+   "high",
+   "ἑκατέρῳ at the end of 1017b30 goes with this line"
+  ],
+  [
+   "1017b32",
+   "for both 'the man'",
+   "καὶ ὁ ἄνθρωπος",
+   "medium",
+   "Ross turns the order round: τῷ ἀνθρώπῳ τῷ μουσικῷ, begun on 1017b31, comes last in his clause, so all of it stands here"
+  ],
+  [
+   "1017b33",
+   "and this the same as they",
+   "καὶ τούτοις ἐκεῖνο",
+   "high",
+   ""
+  ],
+  [
+   "1017b34",
+   "for it is not true to say",
+   "οὐ γὰρ ἀληθὲς εἰπεῖν",
+   "high",
+   ""
+  ],
+  [
+   "1017b35",
+   "as 'the musical'",
+   "καὶ τὸ μουσικόν",
+   "medium",
+   "a tail of three words; it could stay with 1017b34, and the line begin at 'for universal attributes'"
+  ],
+  [
+   "1018a1",
+   "but accidents do not",
+   "δὲ συμβεβηκότα οὐ",
+   "high",
+   ""
+  ],
+  [
+   "1018a2",
+   "For 'Socrates' and 'musical Socrates'",
+   "ταὐτὸ γὰρ δοκεῖ Σωκράτης",
+   "high",
+   ""
+  ],
+  [
+   "1018a3",
+   "but 'Socrates' is not predicable",
+   "τὸ δὲ Σωκράτης οὐκ ἐπὶ πολλῶν",
+   "high",
+   ""
+  ],
+  [
+   "1018a4",
+   "as we say 'every man'",
+   "ὥσπερ πᾶς ἄνθρωπος",
+   "high",
+   ""
+  ],
+  [
+   "1018a5",
+   "others (2) are the same",
+   "τὰ δὲ καθ’ αὑτὰ",
+   "high",
+   ""
+  ],
+  [
+   "1018a6",
+   "for both the things whose matter",
+   "γὰρ ὧν ἡ ὕλη",
+   "high",
+   ""
+  ],
+  [
+   "1018a7",
+   "and those whose essence is one",
+   "ὧν ἡ οὐσία μία",
+   "high",
+   ""
+  ],
+  [
+   "1018a8",
+   "of the being either of more",
+   "ἢ πλειόνων τοῦ εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "1018a9",
+   "ie. when we say a thing",
+   "λέγῃ αὐτὸ αὑτῷ ταὐτόν",
+   "high",
+   "οἷον ὅταν at the end of 1018a8 goes with this line"
+  ]
+ ],
+ "ross_end": "Things are called 'other'",
+ "starts": [
+  {
+   "line": "1017b27",
+   "gr": "Ταὐτὰ λέγεται",
+   "ids": [
+    "M2:0.2.1.2.2",
+    "M2:0.2.1.2.2.1",
+    "M2:0.2.1.2.2.1.1",
+    "M2:0.2.1.2.2.1.1.1",
+    "M2:0.2.1.2.2.1.1.1.1",
+    "M2:0.2.1.2.2.1.1.1.1.1",
+    "M2:0.2.1.2.2.1.1.1.1.1.1"
+   ],
+   "ross_line": "1017b27",
+   "ross_at": "'The same' means",
+   "moerbeke": "Eadem dicuntur, secundum accidens",
+   "pointer": [
+    "842",
+    "eadem dicuntur"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 842, 'eadem dicuntur', gives the first words; each of the parts under it, down to the senses per accidens, is a first member and begins with it."
+  },
+  {
+   "line": "1017b27",
+   "gr": "οἷον τὸ",
+   "ids": [
+    "M2:0.2.1.2.2.1.1.1.1.1.1.a1"
+   ],
+   "ross_line": "1017b28",
+   "ross_at": "e.g. 'the pale'",
+   "moerbeke": "ut album et musicum idem",
+   "conf": "medium",
+   "why": "Uno modo sicut duo accidentia, ut album et musicum. The words before it name accidental sameness in general and belong to the heading over all three senses; the first sense could also begin with them at Ταὐτὰ."
+  },
+  {
+   "line": "1017b29",
+   "gr": "καὶ ἄνθρωπος καὶ μουσικὸν",
+   "ids": [
+    "M2:0.2.1.2.2.1.1.1.1.1.1.a2"
+   ],
+   "ross_line": "1017b29",
+   "ross_at": "and 'a man' and 'musical'",
+   "moerbeke": "Et homo et musicum quia alterum alteri accidit",
+   "conf": "high",
+   "why": "Secundo modo: homo est musicus, the predicate the same as the subject."
+  },
+  {
+   "line": "1017b30",
+   "gr": "τὸ δὲ μουσικὸν ἄνθρωπος",
+   "ids": [
+    "M2:0.2.1.2.2.1.1.1.1.1.1.a3"
+   ],
+   "ross_line": "1017b30",
+   "ross_at": "and 'the musical' is 'a man'",
+   "moerbeke": "Sed et musicum homo",
+   "conf": "high",
+   "why": "Tertio modo: musicus est homo, the subject the same as the accident."
+  },
+  {
+   "line": "1018a5",
+   "gr": "τὰ δὲ καθ’ αὑτὰ",
+   "ids": [
+    "M2:0.2.1.2.2.1.1.1.1.1.2"
+   ],
+   "ross_line": "1018a5",
+   "ross_at": "others (2) are the same",
+   "moerbeke": "Alia vero secundum se quemadmodum et unum",
+   "pointer": [
+    "911",
+    "alia vero"
+   ],
+   "conf": "high",
+   "why": "His words in n. 911 (and the ibi of n. 907) are the Latin for these."
+  },
+  {
+   "line": "1018a6",
+   "gr": "γὰρ ὧν ἡ ὕλη",
+   "ids": [
+    "M2:0.2.1.2.2.1.1.1.1.1.2.a1"
+   ],
+   "ross_line": "1018a6",
+   "ross_at": "for both the things whose matter",
+   "moerbeke": "Etenim quorum materia una",
+   "conf": "high",
+   "why": "Quorum unus est, quorum materia est una. The clause's καὶ is the last word of 1018a5. What stands before it, that the same per se has as many senses as the one, is a prefatory remark and goes under the heading."
+  },
+  {
+   "line": "1018a7",
+   "gr": "ὧν ἡ οὐσία μία",
+   "ids": [
+    "M2:0.2.1.2.2.1.1.1.1.1.2.a2"
+   ],
+   "ross_line": "1018a7",
+   "ross_at": "and those whose essence is one",
+   "moerbeke": "et quorum substantia una",
+   "conf": "high",
+   "why": "Alio modo, quorum substantia est una. The clause's καὶ is the last word of 1018a6."
+  }
+ ],
+ "paras": [
+  {
+   "n": "906",
+   "from": "1017b27",
+   "to": "1018a9",
+   "sets_out": true,
+   "conf": "high",
+   "why": "Only divides the text; the part it divides runs on past the lecture."
+  },
+  {
+   "n": "907",
+   "from": "1017b27",
+   "to": "1018a9",
+   "sets_out": true,
+   "conf": "high",
+   "why": "Only divides the text, with a note on the parts of the one and of multitude."
+  },
+  {
+   "n": "908",
+   "from": "1017b27",
+   "to": "1017b30",
+   "conf": "high",
+   "why": "The three senses of the same per accidens, to musicum homini accidit."
+  },
+  {
+   "n": "909",
+   "from": "1017b30",
+   "to": "1017b33",
+   "conf": "high",
+   "why": "Accident or subject taken with the compound: from ἑκατέρῳ δὲ τοῦτο to καὶ τούτοις ἐκεῖνο."
+  },
+  {
+   "n": "910",
+   "from": "1017b33",
+   "to": "1018a5",
+   "conf": "high",
+   "why": "From διὸ καὶ πάντα ταῦτα καθόλου to the closing words οὕτως λέγεται ταὐτά."
+  },
+  {
+   "n": "911",
+   "from": "1018a5",
+   "to": "1018a7",
+   "conf": "high",
+   "why": "The senses of the same per se, to ὧν ἡ οὐσία μία."
+  },
+  {
+   "n": "912",
+   "from": "1018a7",
+   "to": "1018a9",
+   "conf": "high",
+   "why": "From ὥστε φανερὸν to the end, with his own argument that the relation of identity is one of reason."
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "906",
+   "la": "potestas dicitur",
+   "en": "In one sense",
+   "greek": [
+    [
+     "1019a15",
+     "Δύναμις λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "906",
+   "la": "priora et posteriora dicuntur",
+   "en": "Things are said to be",
+   "greek": [
+    [
+     "1018b9",
+     "Πρότερα καὶ ὕστερα λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "907",
+   "la": "opposita dicuntur",
+   "en": "By opposites",
+   "greek": [
+    [
+     "1018a20",
+     "Ἀντικείμενα λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "907",
+   "la": "similia dicuntur",
+   "en": "Things are said to be like",
+   "greek": [
+    [
+     "1018a15",
+     "ὅμοια λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "907",
+   "la": "diversa vero dicuntur",
+   "en": "Those things are said to be other",
+   "greek": [
+    [
+     "1018a9",
+     "ἕτερα"
+    ],
+    [
+     "1018a10",
+     "δὲ λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "907",
+   "la": "differentia vero",
+   "en": "Things are said to be different",
+   "greek": [
+    [
+     "1018a12",
+     "Διάφορα δὲ λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "907",
+   "la": "alia vero secundum se",
+   "en": "And others",
+   "greek": [
+    [
+     "1018a5",
+     "τὰ δὲ καθ’ αὑτὰ"
+    ]
+   ]
+  },
+  {
+   "n": "908",
+   "la": "album et musicum dicuntur idem, quia accidunt eidem subiecto",
+   "en": "“white” and “musical” are said to be the same because they are accidents of the same subject",
+   "greek": [
+    [
+     "1017b27",
+     "οἷον τὸ"
+    ],
+    [
+     "1017b28",
+     "λευκὸν καὶ τὸ μουσικὸν τὸ αὐτὸ ὅτι τῷ αὐτῷ συμβέβηκε"
+    ]
+   ]
+  },
+  {
+   "n": "908",
+   "la": "quia accidit musicum homini",
+   "en": "because musical is an accident of a man",
+   "greek": [
+    [
+     "1017b29",
+     "ὅτι θάτερον θατέρῳ συμβέβηκεν"
+    ]
+   ]
+  },
+  {
+   "n": "908",
+   "la": "musicus est homo",
+   "en": "the musical thing is a man",
+   "greek": [
+    [
+     "1017b30",
+     "τὸ δὲ μουσικὸν ἄνθρωπος"
+    ]
+   ]
+  },
+  {
+   "n": "909",
+   "la": "hoc, scilicet accidens esse idem utrique simul accepto",
+   "en": "the accident is the same as both of the simple terms taken together",
+   "greek": [
+    [
+     "1017b30",
+     "ἑκατέρῳ"
+    ],
+    [
+     "1017b31",
+     "δὲ τοῦτο"
+    ]
+   ]
+  },
+  {
+   "n": "909",
+   "la": "illi, id est subiecto simplici",
+   "en": "this, i.e., as the subject taken singly",
+   "greek": [
+    [
+     "1017b31",
+     "τούτῳ"
+    ]
+   ]
+  },
+  {
+   "n": "909",
+   "la": "horum utrumque simul acceptum",
+   "en": "both of these (the composite “musical man”)",
+   "greek": [
+    [
+     "1017b31",
+     "ἑκάτερον ἐκείνων"
+    ]
+   ]
+  },
+  {
+   "n": "909",
+   "la": "et homini musico, quod est compositum, dicuntur idem per accidens et homo et musicum",
+   "en": "both “man” and “musical” are said to be accidentally the same as “musical man,”",
+   "greek": [
+    [
+     "1017b31",
+     "τῷ ἀνθρώπῳ"
+    ],
+    [
+     "1017b32",
+     "τῷ μουσικῷ καὶ ὁ ἄνθρωπος καὶ τὸ μουσικὸν ταὐτὸ"
+    ],
+    [
+     "1017b33",
+     "λέγεται"
+    ]
+   ]
+  },
+  {
+   "n": "910",
+   "la": "Non enim est verum dicere, quod omnis homo sit idem musico",
+   "en": "For it is not true to say that every man is the same as what is musical",
+   "greek": [
+    [
+     "1017b34",
+     "οὐ γὰρ ἀληθὲς εἰπεῖν ὅτι πᾶς ἄνθρωπος ταὐτὸ"
+    ],
+    [
+     "1017b35",
+     "καὶ τὸ μουσικόν"
+    ]
+   ]
+  },
+  {
+   "n": "910",
+   "la": "idem videtur esse subiecto Socrates et Socrates musicus",
+   "en": "Socrates and musical Socrates seem to be the same in subject",
+   "greek": [
+    [
+     "1018a2",
+     "ταὐτὸ γὰρ δοκεῖ Σωκράτης καὶ Σωκράτης"
+    ],
+    [
+     "1018a3",
+     "εἶναι μουσικός"
+    ]
+   ]
+  },
+  {
+   "n": "910",
+   "la": "non est in multis",
+   "en": "he is not present in many",
+   "greek": [
+    [
+     "1018a3",
+     "οὐκ ἐπὶ πολλῶν"
+    ]
+   ]
+  },
+  {
+   "n": "910",
+   "la": "omnis Socrates sicut omnis homo",
+   "en": "“every Socrates” as we say “every man.”",
+   "greek": [
+    [
+     "1018a3",
+     "οὐ πᾶς"
+    ],
+    [
+     "1018a4",
+     "Σωκράτης λέγεται ὥσπερ πᾶς ἄνθρωπος"
+    ]
+   ]
+  },
+  {
+   "n": "911",
+   "la": "alia vero",
+   "en": "And others",
+   "greek": [
+    [
+     "1018a5",
+     "τὰ δὲ"
+    ]
+   ]
+  },
+  {
+   "n": "911",
+   "la": "quorum materia est una",
+   "en": "their matter is one",
+   "greek": [
+    [
+     "1018a6",
+     "ὧν ἡ ὕλη μία"
+    ]
+   ]
+  },
+  {
+   "n": "911",
+   "la": "quorum substantia est una",
+   "en": "their substance is one",
+   "greek": [
+    [
+     "1018a7",
+     "ὧν ἡ οὐσία μία"
+    ]
+   ]
+  },
+  {
+   "n": "912",
+   "la": "identitas est unitas vel unio",
+   "en": "sameness (identitas) is a unity or union",
+   "greek": [
+    [
+     "1018a7",
+     "ἡ ταυτότης ἑνότης τίς ἐστιν"
+    ]
+   ]
+  },
+  {
+   "n": "912",
+   "la": "utitur eo ut pluribus",
+   "en": "uses this as many",
+   "greek": [
+    [
+     "1018a8",
+     "χρῆται ὡς πλείοσιν"
+    ]
+   ]
+  },
+  {
+   "n": "912",
+   "la": "cum dicitur aliquid esse idem sibiipsi",
+   "en": "when we say that something is the same as itself",
+   "greek": [
+    [
+     "1018a8",
+     "οἷον ὅταν"
+    ],
+    [
+     "1018a9",
+     "λέγῃ αὐτὸ αὑτῷ ταὐτόν"
+    ]
+   ]
+  },
+  {
+   "n": "912",
+   "la": "utitur eo quod est unum secundum rem, ut duobus",
+   "en": "uses something which is one in reality as though it were two",
+   "greek": [
+    [
+     "1018a9",
+     "ὡς δυσὶ γὰρ χρῆται αὐτῷ"
+    ]
+   ]
+  }
+ ],
+ "refs": [],
+ "doubts": [
+  "The draft's rough place, 1018a5, is wrong for every part from M2:0.2.1.2.2.1 down to the three senses per accidens: Aquinas expounds them from the lecture's first words, 1017b27.",
+  "1017b27: the first sense per accidens is begun at οἷον τὸ λευκὸν, leaving 'the same is said accidentally' to the heading; since that remark is only a few words, it could as well begin with the heading.",
+  "n. 909: Aquinas takes 'utrique hoc' to mean that the accident is the same as both taken together (musical man); in the Greek of 1017b30-31, and in Ross, it is the compound that is the same as each of the two simple terms.",
+  "n. 908: 'subiectum accidit praedicato' gives the reason for the third sense the other way round from Aristotle at 1017b30, where the musical is an accident of the man (musicum homini accidit).",
+  "n. 910: the Latin has 'sic dicuntur eadem', said to be the same in this way; Rowan has 'said to be one in this way'.",
+  "n. 912: the Latin says that the relation 'haberet aliam relationem, quae sibi esset idem', would have another relation by which it was the same as itself; Rowan has 'something that is also the same as itself', and drops the relation.",
+  "n. 907: in Rowan's English the numbers '(449:C q18)' and '(447:C 91D' are misprints, and the second lacks its closing bracket."
+ ]
+}
