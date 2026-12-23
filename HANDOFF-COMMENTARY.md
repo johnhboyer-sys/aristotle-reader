@@ -47,6 +47,12 @@ Since 2026-12-23 each question has a page of its own (John: "For each, I need a 
 - **4b. The contents** (2026-12-23, tapped A): two tabs at the top, By lectures and By division, both by Aristotle's book and chapter; it opens on By lectures. As drawn: https://claude.ai/artifact/Si1DXnMGNZdfbqfCAkkoT5
 - **The link while Aquinas is alone** (2026-12-23, "straight to aquinas until more are added"): straight to him; the drawer once there are two (plan §3).
 - **Aristotle's English in the strip** (2026-12-23, "Smith"): Smith (1931).
+- **Commentaries that another author finished** (question 15, 2026-12-23, by voice; not the De anima, which is Aquinas's throughout). **Not in the build plan yet**: it goes in after the outside review. In the contents:
+  - The chief mark is on the commentary text: a lecture by the other author is marked as his. "the main highlight is going to be, is the commentary text by the other author or not".
+  - His divisions may stand in the same list, marked as his: "the divisions made by that author can be in the rail, but highlighted as such."
+  - A part that Aquinas announces but never reached is shown as Aquinas's, with no mark: "That's part of Aquinas' division, and we just show that as Aquinas' division."
+  - Naming the author in the mark, where he is known, is the coordinating session's reading and not John's words. How the mark looks is not drawn.
+  - The data it needs: who wrote each lecture, and who made each part. The first is there: the other authors' Latin is in files of its own, `sources/aquinas-latin/continuations/` (GC, Int, Cael, Mete, Pol), each paragraph with an `author`. The second is not: the divisions have no such field, and the other authors' divisions are not drafted. Where Aquinas stops: `sources/aquinas-latin/README.md`. In the Meteora one "from here on" is not enough: II, lect. 10 is begun by Aquinas and ended by the other author, who also wrote 11 and 12; 13 to 15 are Aquinas's; from 16 on it is the other author again. So the mark must also work inside a lecture. Peter of Auvergne on the De caelo is only in eight long blocks, one a chapter, with no lectures or paragraphs.
 
 D itself still shows the state before these rulings; the build follows the plan, §8.
 
