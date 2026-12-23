@@ -1,0 +1,371 @@
+[
+ {
+  "n": "981a15",
+  "i": 368,
+  "w": "who have theory without",
+  "rule": "R1",
+  "why": "own 3 (who have theory), earlier 2 (without experience): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "982a10",
+  "i": 67,
+  "w": "of them in detail",
+  "rule": "R2",
+  "why": "own 2 (of them), earlier 2 (in detail): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "982b30",
+  "i": 759,
+  "w": "so that according to",
+  "rule": "R7",
+  "why": "own 2 (human, is), earlier 3 (nature, in bondage): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "983a10",
+  "i": 944,
+  "w": "All the sciences indeed",
+  "rule": "R7",
+  "why": "own 4 (God, can have, God), earlier 5 (alone, or, above all others): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "983b30",
+  "i": 468,
+  "w": "had a similar view",
+  "rule": "R2",
+  "why": "own 3 (had a view), earlier 3 (similar, of nature): stays; turns on giving 'a' to 'view'",
+  "settled": false,
+  "better": {
+   "i": 474,
+   "w": "for they made Ocean"
+  }
+ },
+ {
+  "n": "984b20",
+  "i": 1191,
+  "w": "of Clazomenae is credited",
+  "rule": "R2",
+  "why": "own 4 (of Clazomenae, with expressing), earlier 3 (is credited, earlier): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "987a15",
+  "i": 1146,
+  "w": "but added this much",
+  "rule": "R6",
+  "why": "own 2 (but added), earlier 2 (this much): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "987a30",
+  "i": 7,
+  "w": "the philosophy of Plato",
+  "rule": "R2",
+  "why": "own 2 (the philosophy), earlier 2 (of Plato): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "987b20",
+  "i": 298,
+  "w": "As matter the great",
+  "rule": "R7",
+  "why": "own 2 (the elements), earlier 3 (of all things): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "987b25",
+  "i": 356,
+  "w": "of the reality of",
+  "rule": "R2",
+  "why": "own 3 (of the reality), earlier 3 (of other things): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "991a30",
+  "i": 920,
+  "w": "but of Forms themselves",
+  "rule": "R7",
+  "why": "own 4 (the Forms are patterns), earlier 5 (not only of sensible things): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "991b20",
+  "i": 1225,
+  "w": "numerical ratio of certain",
+  "rule": "R1",
+  "why": "own 1 (numerical), earlier 1 (ratio; its article goes with it): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "991b30",
+  "i": 1390,
+  "w": "principles do they proceed",
+  "rule": "R7",
+  "why": "own 2 (do, exist), earlier 4 (these, or, from what): moves; principles, do, proceed follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "992b10",
+  "i": 2016,
+  "w": "to be easy to",
+  "rule": "R2",
+  "why": "own 2 (to be), earlier 1 (easy): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "993b30",
+  "i": 429,
+  "w": "being but they themselves",
+  "rule": "R2",
+  "why": "own 4 (being, but they themselves), earlier 3 (are the cause): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "994a10",
+  "i": 108,
+  "w": "of something else and",
+  "rule": "R2",
+  "why": "ἄλλου = of something else; 'for the sake' is ἕνεκα of the line before; no earlier words follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "994a15",
+  "i": 187,
+  "w": "nor even the intermediate",
+  "rule": "R7",
+  "why": "own 3 (the final term), earlier 5 (is the cause of none): moves; if 'is the cause' is counted as supplied, 3 to 2 and it stays",
+  "settled": false,
+  "better": {
+   "i": 179,
+   "w": "the final term is"
+  }
+ },
+ {
+  "n": "995a20",
+  "i": 270,
+  "w": "and the principles of",
+  "rule": "R4",
+  "why": "ἀρχάς comes after the line's other English (belongs, to investigate); 245 + round(18/22 x 30) = 270",
+  "settled": false,
+  "better": {
+   "i": 266,
+   "w": "to investigate the causes"
+  }
+ },
+ {
+  "n": "996a5",
+  "i": 737,
+  "w": "which is hardest of",
+  "rule": "R1",
+  "why": "own 3 (which is hardest), earlier 2 (of all): stays; 'there is the question' is supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "996b10",
+  "i": 345,
+  "w": "for applying the name",
+  "rule": "R2",
+  "why": "own 4 (for applying the name), earlier 4 (to each of them): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "996b25",
+  "i": 603,
+  "w": "it would seem to",
+  "rule": "R1",
+  "why": "own 5 (it would seem to belong), earlier 2 (to different): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "997a5",
+  "i": 824,
+  "w": "even other sciences use",
+  "rule": "R2",
+  "why": "own 4 (even other sciences, them), earlier 3 (use, as familiar): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "997b10",
+  "i": 1371,
+  "w": "a procedure like that",
+  "rule": "R1",
+  "why": "own 2 (a procedure), earlier 1 (like): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "998b5",
+  "i": 215,
+  "w": "we know each thing",
+  "rule": "R1",
+  "why": "own 2 (we know), earlier 2 (each thing): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "999a20",
+  "i": 875,
+  "w": "for what reason should",
+  "rule": "R1",
+  "why": "own 8 (for what reason should we suppose, to exist), earlier 7 (any such thing, alongside of the individual): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "999b5",
+  "i": 230,
+  "w": "perish and are in",
+  "rule": "R7",
+  "why": "own 1 (all), earlier 2 (perceptible things): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "999b15",
+  "i": 401,
+  "w": "nothing will be at",
+  "rule": "R7",
+  "why": "own 2 (nor matter), earlier 3 (is to be): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1003a5",
+  "i": 359,
+  "w": "that which is not",
+  "rule": "R2",
+  "why": "own 4 (that which is not), earlier 3 (comes to be): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1004a5",
+  "i": 694,
+  "w": "For being falls immediately",
+  "rule": "R6",
+  "why": "clause opens with this line's For being; own 2, earlier at most 1 (falls): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1004a10",
+  "i": 755,
+  "w": "to investigate opposites and",
+  "rule": "R2",
+  "why": "own 2 (to investigate), earlier 1 (opposites): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1004a15",
+  "i": 837,
+  "w": "negation means just the",
+  "rule": "R1",
+  "why": "own 2 (negation means), earlier 2 (the absence), 'just' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1004a25",
+  "i": 984,
+  "w": "its definitions cannot be",
+  "rule": "R1",
+  "why": "own 2 (its definitions), earlier 1 (cannot): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1004a30",
+  "i": 1069,
+  "w": "they are related to",
+  "rule": "R2",
+  "why": "own 3 (they are related), earlier 2 (to it): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1004b10",
+  "i": 1260,
+  "w": "of which they have",
+  "rule": "R1",
+  "why": "own 7 (of which they have no correct idea), earlier 6 (is prior to these other things): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1004b25",
+  "i": 1436,
+  "w": "in respect of the",
+  "rule": "R2",
+  "why": "own 5 (in respect of the purpose), earlier 4 (of the philosophic life): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1005b5",
+  "i": 283,
+  "w": "already when they come",
+  "rule": "R7",
+  "why": "own 1 (know), earlier 2 (these things): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1005b30",
+  "i": 610,
+  "w": "for the same man",
+  "rule": "R1",
+  "why": "own 4 (for the same man), earlier 4 (at the same time): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1006b15",
+  "i": 703,
+  "w": "but also has one",
+  "rule": "R1",
+  "why": "own 3 (but also, one), earlier 2 (has, significance): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1007a15",
+  "i": 1184,
+  "w": "to enumerate its accidental",
+  "rule": "R2",
+  "why": "own 5 (to enumerate its accidental attributes), earlier 5 (which are infinite in number): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1007a35",
+  "i": 1466,
+  "w": "the accidental always implies",
+  "rule": "R1",
+  "why": "own 2 (the accidental), earlier 1 (always): stays",
+  "settled": true,
+  "better": null
+ }
+]

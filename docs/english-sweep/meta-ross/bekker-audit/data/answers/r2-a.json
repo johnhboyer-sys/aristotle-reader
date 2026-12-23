@@ -1,0 +1,370 @@
+[
+ {
+  "n": "1007b15",
+  "i": 1676,
+  "w": "the accident is an",
+  "rule": "R7",
+  "why": "own 8 (the accident is an accident of an accident), earlier 7 (not in cases of the latter kind): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1008a10",
+  "i": 2144,
+  "w": "negations are similarly compatible",
+  "rule": "R7",
+  "why": "own 5 (negations are similarly compatible or), earlier at most 4 (the theory is true, supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1008a15",
+  "i": 2211,
+  "w": "the assertion not always",
+  "rule": "R7",
+  "why": "own 5 (the assertion not always true), earlier 4 (where the negation is): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1008a25",
+  "i": 2369,
+  "w": "For if contradictories can",
+  "rule": "R7",
+  "why": "own 3 (and their contradictories), earlier 4 (will be the same): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1009a25",
+  "i": 259,
+  "w": "If then that which",
+  "rule": "R7",
+  "why": "own 4 (contraries coming into existence), earlier 5 (out of the same thing): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1010b5",
+  "i": 1505,
+  "w": "and colours are of",
+  "rule": "R7",
+  "why": "own 1 (magnitudes), earlier 3 (are as great): moves; the second 'are' goes with 'of such a nature', own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1011a10",
+  "i": 91,
+  "w": "to get this by",
+  "rule": "R7",
+  "why": "own 2 (to get), earlier 1 (this): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1011a25",
+  "i": 309,
+  "w": "they will soon find",
+  "rule": "R7",
+  "why": "own 2 (give it), earlier 3 (in this way): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1011b15",
+  "i": 684,
+  "w": "and why people do",
+  "rule": "R7",
+  "why": "own 2 (the assertion), earlier 3 (that they are = οὕτω): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1012a5",
+  "i": 291,
+  "w": "and when it does",
+  "rule": "R7",
+  "why": "own 2 (and when), earlier 0 (it does so fills the ellipsis, supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1013a5",
+  "i": 90,
+  "w": "and the foundation of",
+  "rule": "R7",
+  "why": "own 2 (the keel), earlier 3 (of a ship): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1013a15",
+  "i": 207,
+  "w": "this also is called",
+  "rule": "R7",
+  "why": "own 1 (first), earlier 2 (be known): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1013b5",
+  "i": 241,
+  "w": "as they are spoken",
+  "rule": "R7",
+  "why": "own 5 (as they are spoken of), earlier 5 (in several senses it follows): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1013b30",
+  "i": 592,
+  "w": "are many in number",
+  "rule": "R7",
+  "why": "own 2 (are many), earlier 2 (in number): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1014a5",
+  "i": 753,
+  "w": "as for instance if",
+  "rule": "R7",
+  "why": "own 1 (nearer), earlier 2 (than others): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1014b30",
+  "i": 184,
+  "w": "and wood the nature",
+  "rule": "R7",
+  "why": "own 6 (is said to be the nature), earlier 7 (of a statue and of bronze utensils): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1015a30",
+  "i": 124,
+  "w": "is ever irksome' and",
+  "rule": "R7",
+  "why": "own 1 (is; ever supplied), earlier 1 (irksome): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1018a15",
+  "i": 384,
+  "w": "Those things are called",
+  "rule": "R7",
+  "why": "own 2 (their otherness), earlier 3 (in their essence): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1018b30",
+  "i": 334,
+  "w": "are called prior in",
+  "rule": "R7",
+  "why": "own 2 (are called), earlier 1 (prior): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1020a10",
+  "i": 35,
+  "w": "it is measurable 'Plurality'",
+  "rule": "R7",
+  "why": "own 2 (it is = ᾖ), earlier 1 (measurable): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1021b20",
+  "i": 111,
+  "w": "a good thief and",
+  "rule": "R7",
+  "why": "own 2 (a good), earlier 1 (thief): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1021b30",
+  "i": 237,
+  "w": "the ultimate purpose is",
+  "rule": "R7",
+  "why": "own 4 (the ultimate purpose, also), earlier 3 (is, an end): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1022a10",
+  "i": 107,
+  "w": "the limit of knowledge",
+  "rule": "R7",
+  "why": "own 2 (the limit), earlier 2 (of knowledge): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1023b10",
+  "i": 297,
+  "w": "the voyage took place",
+  "rule": "R7",
+  "why": "own 4 (the voyage took place), earlier 3 (from the equinox): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1023b15",
+  "i": 43,
+  "w": "It means b of",
+  "rule": "R7",
+  "why": "own 3 (in a sense), earlier 4 (a part of three): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1024a20",
+  "i": 149,
+  "w": "things must be such",
+  "rule": "R6",
+  "why": "δεῖ τοιαῦτα = must be such, back to the clause start; own from there on, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1024a25",
+  "i": 221,
+  "w": "a cup is not",
+  "rule": "R7",
+  "why": "own 5 (a cup is not mutilated), earlier 5 (if it is bored through): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1024b10",
+  "i": 239,
+  "w": "Those things are said",
+  "rule": "R7",
+  "why": "own 6 (Those things are said to be), earlier 1 (other): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1024b25",
+  "i": 116,
+  "w": "We call things false",
+  "rule": "R7",
+  "why": "own 2 (We call), earlier 1 (things): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1025a15",
+  "i": 8,
+  "w": "can be truly asserted",
+  "rule": "R7",
+  "why": "own 2 (can be, with asserted = εἰπεῖν), earlier 1 (truly): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1026b20",
+  "i": 308,
+  "w": "have been lettered and",
+  "rule": "R7",
+  "why": "own 2 (have been), earlier 1 (lettered); have come to be fills the ellipsis, supplied: stays",
+  "settled": false,
+  "better": {
+   "i": 316,
+   "w": "musical and all the",
+   "why": "if have come to be counts as rendering γέγονε, the earlier line's words outnumber the own"
+  }
+ },
+ {
+  "n": "1026b25",
+  "i": 371,
+  "w": "as far as we",
+  "rule": "R7",
+  "why": "own 5 (as far as we can), earlier 5 (say further regarding the accidental): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1028a20",
+  "i": 173,
+  "w": "some other determination of",
+  "rule": "R7",
+  "why": "own 3 (some other determination), earlier 2 (of it): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1029b20",
+  "i": 139,
+  "w": "the term itself is",
+  "rule": "R7",
+  "why": "own 3 (the term itself), earlier 3 (is not present): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1032b30",
+  "i": 749,
+  "w": "the stones are the",
+  "rule": "R7",
+  "why": "own 2 (the stones), earlier 0 (are the limiting-point is supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1033b30",
+  "i": 622,
+  "w": "some cases indeed it",
+  "rule": "R7",
+  "why": "In = ἐπί, the line before; own 2 (some cases), earlier 1 (indeed): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1034a30",
+  "i": 357,
+  "w": "it causes that to",
+  "rule": "R7",
+  "why": "own 2 (it causes), earlier 1 (that): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1036b20",
+  "i": 421,
+  "w": "the Form-itself of all",
+  "rule": "R7",
+  "why": "own 2 (the Form-itself), earlier 2 (of all); to hold that is supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "1037a10",
+  "i": 817,
+  "w": "the universal in its",
+  "rule": "R7",
+  "why": "own 2 (the individual), earlier 3 (is analogous to): moves, if in its composition counts with the universal as own words following",
+  "settled": false,
+  "better": {
+   "i": 812,
+   "w": "the individual is analogous",
+   "why": "if in its composition is only supplied, fewer than three own words follow and the number stays"
+  }
+ },
+ {
+  "n": "1037a25",
+  "i": 1034,
+  "w": "material parts will not",
+  "rule": "R7",
+  "why": "the = τά, the line before; own 1 (material), earlier 1 (parts): stays",
+  "settled": true,
+  "better": null
+ }
+]

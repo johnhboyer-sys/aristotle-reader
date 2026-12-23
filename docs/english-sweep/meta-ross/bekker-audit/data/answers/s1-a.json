@@ -1,0 +1,456 @@
+[
+ {
+  "n": "980a21",
+  "i": 0,
+  "w": "ALL men by nature",
+  "rule": "R1",
+  "why": "chapter opening, Πάντες ἄνθρωποι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "980a25",
+  "i": 52,
+  "w": "going to do anything",
+  "rule": "R1",
+  "why": "μέλλοντες = going; 'not' is μηθέν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "981a15",
+  "i": 368,
+  "w": "who have theory without",
+  "rule": "R2",
+  "why": "λόγον ἐχόντων = who have theory; 'those' is τῶν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985a5",
+  "i": 195,
+  "w": "and not to its",
+  "rule": "R1",
+  "why": "καὶ μὴ πρὸς ἃ = and not to its",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b10",
+  "i": 639,
+  "w": "And as those who",
+  "rule": "R7",
+  "why": "ὕλην = material, then the line before's 'causes of things'; own sentence follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "985b25",
+  "i": 25,
+  "w": "having been brought up",
+  "rule": "R1",
+  "why": "ἐντραφέντες; 'but also' is καί of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "987a10",
+  "i": 1087,
+  "w": "the Italian school",
+  "rule": "R1",
+  "why": "τῶν Ἰταλικῶν; 'Down to' is μέχρι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "989b15",
+  "i": 837,
+  "w": "all were mixed except",
+  "rule": "R1",
+  "why": "εἶναι μεμιγμένα πάντα; 'he says' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "991b5",
+  "i": 1002,
+  "w": "exist, still the things",
+  "rule": "R2",
+  "why": "ὄντων = exist; 'the Forms' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "992a1",
+  "i": 1419,
+  "w": "a prior but this",
+  "rule": "R3",
+  "why": "1411 + round(10/12 x 10)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "992a20",
+  "i": 1683,
+  "w": "what principle will the",
+  "rule": "R2",
+  "why": "τίνος = what; 'from' is ἐκ of the line before, too few earlier words between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "993a30",
+  "i": 0,
+  "w": "THE investigation of the",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "996b10",
+  "i": 353,
+  "w": "For inasmuch as it",
+  "rule": "R7",
+  "why": "προσαγορεύειν = applying the name, then 'to each of them' is the line before; own sentence follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "996b25",
+  "i": 603,
+  "w": "it would seem to",
+  "rule": "R1",
+  "why": "δόξειεν = it would seem; 'Therefore' is ὥστε of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "998a5",
+  "i": 1776,
+  "w": "spiral orbits in the",
+  "rule": "R1",
+  "why": "ἕλικες; 'and' is καί of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "998b15",
+  "i": 349,
+  "w": "should one regard the",
+  "rule": "R1",
+  "why": "πότερον δεῖ νομίζειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999a30",
+  "i": 92,
+  "w": "is necessary, and there",
+  "rule": "R1",
+  "why": "ἀναγκαῖόν ἐστι; 'if this' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "999b1",
+  "i": 169,
+  "w": "of individuals, or from",
+  "rule": "R3",
+  "why": "133 + round(26/35 x 48)",
+  "free": false,
+  "objection": {
+   "i": 174,
+   "w": "and not from others",
+   "why": "the fraction splits 'each set of individuals', still the line before; εἶναι παρὰ δ' ἔνια μὴ εἶναι starts at 'and not from others'"
+  }
+ },
+ {
+  "n": "1001b26",
+  "i": 0,
+  "w": "A question connected with",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1003a25",
+  "i": 54,
+  "w": "investigate the attribute of",
+  "rule": "R1",
+  "why": "θεωροῦσι = investigate, earliest of the first three words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1004a15",
+  "i": 837,
+  "w": "negation means just the",
+  "rule": "R1",
+  "why": "ἡ ἀπόφασις = negation",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1006a1",
+  "i": 17,
+  "w": "thing to be and",
+  "rule": "R3",
+  "why": "0 + round(9/19 x 35)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1006a10",
+  "i": 145,
+  "w": "but if there are",
+  "rule": "R6",
+  "why": "εἰ δέ = but if, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1008a1",
+  "i": 1999,
+  "w": "the negative of the",
+  "rule": "R3",
+  "why": "1983 + round(10/14 x 22)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1008b30",
+  "i": 2946,
+  "w": "for he who has",
+  "rule": "R1",
+  "why": "καὶ γὰρ ὁ δοξάζων = for he who has opinions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1008b35",
+  "i": 3011,
+  "w": "thinks four things are",
+  "rule": "R1",
+  "why": "τέτταρα πέντε οἰόμενος; 'he who' is ὁ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1009a5",
+  "i": 3098,
+  "w": "from determining anything in",
+  "rule": "R2",
+  "why": "ὁρίσαι = from determining",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1010a30",
+  "i": 1325,
+  "w": "but this is-so",
+  "rule": "R7",
+  "why": "μόνος = only, then the line before's English to 'generation'; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1011b5",
+  "i": 513,
+  "w": "relative to opinion and",
+  "rule": "R7",
+  "why": "ἅπαντα = everything, then 'relative' is πρός τι of the line before; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1012a10",
+  "i": 386,
+  "w": "even in these there",
+  "rule": "R1",
+  "why": "καὶ ἐν τούτοις = even in these",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1012a25",
+  "i": 602,
+  "w": "that all things are",
+  "rule": "R7",
+  "why": "λόγος = doctrine, then 'of Heraclitus' is the line before; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1014a5",
+  "i": 753,
+  "w": "as, for instance, if",
+  "rule": "R7",
+  "why": "ἐγγύτερον = nearer, then 'than others' is the line before; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1016a15",
+  "i": 500,
+  "w": "its movement may be",
+  "rule": "R2",
+  "why": "κίνησιν αὐτῆς = its movement; five closing words, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1016a35",
+  "i": 793,
+  "w": "every definition is divisible",
+  "rule": "R2",
+  "why": "πᾶς λόγος = every definition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1017b10",
+  "i": 0,
+  "w": "We call 'substance'",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1020b30",
+  "i": 58,
+  "w": "that which can be",
+  "rule": "R2",
+  "why": "τμητόν = that which can be cut",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1021a20",
+  "i": 421,
+  "w": "except in the sense",
+  "rule": "R2",
+  "why": "ἀλλ' ἢ ὃν τρόπον = except in the sense",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1022a10",
+  "i": 111,
+  "w": "and if of knowledge",
+  "rule": "R7",
+  "why": "πέρας = limit, then 'of knowledge' is the line before; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1022b5",
+  "i": 6,
+  "w": "of the haver and",
+  "rule": "R1",
+  "why": "ἔχοντος = of the haver",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1023a1",
+  "i": 272,
+  "w": "has little of the",
+  "rule": "R3",
+  "why": "262 + round(3/8 x 27), the English running to 'kernel-less'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1023a5",
+  "i": 336,
+  "w": "the one-eyed man but",
+  "rule": "R1",
+  "why": "ἑτερόφθαλμος = the one-eyed man",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1023b5",
+  "i": 225,
+  "w": "and plants come from",
+  "rule": "R1",
+  "why": "καὶ ἐκ γῆς τὰ φυτά",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1024a1",
+  "i": 197,
+  "w": "Again (3) of quanta",
+  "rule": "R3",
+  "why": "k = 0, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1028a10",
+  "i": 0,
+  "w": "THERE are several senses",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1030b5",
+  "i": 995,
+  "w": "that definition and essence",
+  "rule": "R1",
+  "why": "ὅτι ... ὁρισμός = that definition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1031b20",
+  "i": 579,
+  "w": "and because to know",
+  "rule": "R7",
+  "why": "'and its essence', then the line before's English to 'arguments'; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1035b10",
+  "i": 877,
+  "w": "for the semicircle is",
+  "rule": "R6",
+  "why": "γὰρ ἡμικύκλιον = for the semicircle, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1035b25",
+  "i": 1125,
+  "w": "a dead finger is",
+  "rule": "R2",
+  "why": "ὁ τεθνεώς = a dead finger; 'but' is ἀλλ' of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1036a25",
+  "i": 1660,
+  "w": "must, as we have",
+  "rule": "R1",
+  "why": "φατέον = must; 'some parts' is τὰ μέν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1036a26",
+  "i": 0,
+  "w": "Another question is naturally",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ }
+]
