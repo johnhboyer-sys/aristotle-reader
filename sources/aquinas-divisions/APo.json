@@ -1070,6 +1070,57 @@
   "from_how": "cue"
  },
  {
+  "id": "2.1.1.1.1.1.3.3.2.a2.q1.1",
+  "parent": "2.1.1.1.1.1.3.3.2.a2",
+  "en": "The same thing proved through itself when three terms are taken",
+  "la": "Primo enim, dicit quod manifestum est",
+  "said": "1.8.6",
+  "first": "1.8.6",
+  "ibi": null,
+  "broad": false,
+  "lectio": "1.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "72b32",
+  "from_how": "parent"
+ },
+ {
+  "id": "2.1.1.1.1.1.3.3.2.a2.q1.2",
+  "parent": "2.1.1.1.1.1.3.3.2.a2",
+  "en": "Form of the argument in three terms",
+  "la": "proponit formam argumentandi in tribus terminis",
+  "said": "1.8.6",
+  "first": "1.8.6",
+  "ibi": "cum enim",
+  "broad": false,
+  "lectio": "1.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "72b32",
+  "from_how": "cue"
+ },
+ {
+  "id": "2.1.1.1.1.1.3.3.2.a2.q1.3",
+  "parent": "2.1.1.1.1.1.3.3.2.a2",
+  "en": "Circular demonstration as concluding the same through the same",
+  "la": "ostendit quod in circulari demonstratione concluditur idem per idem",
+  "said": "1.8.6",
+  "first": "1.8.6",
+  "ibi": "si igitur cum sit a",
+  "broad": false,
+  "lectio": "1.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "72b32",
+  "from_how": "cue"
+ },
+ {
   "id": "2.1.1.1.1.1.3.3.2.a3",
   "parent": "2.1.1.1.1.1.3.3.2",
   "en": "Third argument",
@@ -2743,7 +2794,7 @@
  {
   "id": "2.1.1.1.1.2.3.1.2.2.1.2.2.2.1",
   "parent": "2.1.1.1.1.2.3.1.2.2.1.2.2.2",
-  "en": "Definitions as not saying that anything is or is not",
+  "en": "First argument",
   "la": "distinguit definitiones a suppositionibus per duas rationes",
   "said": "1.19.5",
   "first": "1.19.5",
@@ -2751,6 +2802,10 @@
   "lectio": "1.19",
   "broad": false,
   "unsure": "the two reasons are made parts, not a listed series, because Aquinas divides the first (\"Circa primum duo facit\")",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "76b39",
   "from_how": "child"
@@ -2786,13 +2841,17 @@
  {
   "id": "2.1.1.1.1.2.3.1.2.2.1.2.2.2.2",
   "parent": "2.1.1.1.1.2.3.1.2.2.1.2.2.2",
-  "en": "Definitions as neither universal nor particular",
+  "en": "Second argument",
   "la": "quarum secunda incipit",
   "said": "1.19.5",
   "first": "1.19.7",
   "ibi": "amplius petitio",
   "lectio": "1.19",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "77a3",
   "from_how": "cue"
@@ -3466,13 +3525,17 @@
  {
   "id": "2.1.1.1.1.2.3.1.3.1.2.1.1.1",
   "parent": "2.1.1.1.1.2.3.1.3.1.2.1.1",
-  "en": "First example: the planets as near because they do not twinkle",
+  "en": "First example",
   "la": "Prima dividitur in duas partes secundum duo exempla quae ponit",
   "said": "1.23.5",
   "first": "1.23.6",
   "ibi": null,
   "lectio": "1.23",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "78a39",
   "from_how": "child"
@@ -3508,13 +3571,17 @@
  {
   "id": "2.1.1.1.1.2.3.1.3.1.2.1.1.2",
   "parent": "2.1.1.1.1.2.3.1.3.1.2.1.1",
-  "en": "Second example: the moon as spherical from its waxing",
+  "en": "Second example",
   "la": "secunda pars incipit",
   "said": "1.23.5",
   "first": "1.23.8",
   "ibi": "item sic lunam",
   "lectio": "1.23",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "78a39",
   "from_how": "parent"
@@ -5184,13 +5251,17 @@
  {
   "id": "2.1.1.2.2.2.1.2.2.1",
   "parent": "2.1.1.2.2.2.1.2.2",
-  "en": "First way of proof",
+  "en": "First way",
   "la": "Et dividitur haec pars in partes duas, secundum duos modos quibus ostendit propositum",
   "said": "1.34.1",
   "first": "1.34.1",
   "ibi": null,
   "lectio": "1.34",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "83a37",
   "from_how": "child"
@@ -5441,13 +5512,17 @@
  {
   "id": "2.1.1.2.2.2.1.2.2.2",
   "parent": "2.1.1.2.2.2.1.2.2",
-  "en": "Second way of proof: otherwise everything would be demonstrable",
+  "en": "Second way",
   "la": "Secunda pars incipit",
   "said": "1.34.1",
   "first": "1.34.11",
   "ibi": "adhuc autem alius",
   "lectio": "1.34",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "83b32",
   "from_how": "cue"
@@ -7051,8 +7126,42 @@
   "arg": true,
   "unsure": "1.43.11 (an objection excluded) and 1.43.12 (the conclusion) belong to this argument",
   "depth": 10,
-  "from": "88b10",
-  "from_how": "parent"
+  "from": "88b20",
+  "from_how": "child"
+ },
+ {
+  "id": "2.1.2.2.1.2.2.2.2.a2.q1.1",
+  "parent": "2.1.2.2.1.2.2.2.2.a2",
+  "en": "Refutation of an objection",
+  "la": "excludit quamdam obviationem",
+  "said": "1.43.11",
+  "first": "1.43.11",
+  "ibi": "si autem dicat aliquis",
+  "broad": false,
+  "lectio": "1.43",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "88b20",
+  "from_how": "cue"
+ },
+ {
+  "id": "2.1.2.2.1.2.2.2.2.a2.q1.2",
+  "parent": "2.1.2.2.1.2.2.2.2.a2",
+  "en": "Conclusion of the second argument",
+  "la": "concludit propositum",
+  "said": "1.43.12",
+  "first": "1.43.12",
+  "ibi": "si vero neque ex omnibus",
+  "broad": false,
+  "lectio": "1.43",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "88b21",
+  "from_how": "cue"
  },
  {
   "id": "2.1.2.2.1.2.2.2.2.a3",
@@ -10610,13 +10719,17 @@
  {
   "id": "2.2.1.2.2.2.2.1.2.1",
   "parent": "2.2.1.2.2.2.2.1.2",
-  "en": "The argument from the nature of cause and effect",
+  "en": "First argument",
   "la": "Quarum prima sumitur ex ratione causae et causati",
   "said": "2.18.3",
   "first": "2.18.3",
   "ibi": null,
   "lectio": "2.18",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "98b1",
   "from_how": "parent"
@@ -10624,13 +10737,17 @@
  {
   "id": "2.2.1.2.2.2.2.1.2.2",
   "parent": "2.2.1.2.2.2.2.1.2",
-  "en": "The argument from their being demonstrated through each other",
+  "en": "Second argument",
   "la": "Secundam rationem ponit",
   "said": "2.18.4",
   "first": "2.18.4",
   "ibi": "et si demonstrentur per altera",
   "lectio": "2.18",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "98b1",
   "from_how": "cue"

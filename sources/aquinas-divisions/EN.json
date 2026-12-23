@@ -2968,7 +2968,7 @@
  {
   "id": "E1:2.1.2.2.1.2.2.3.1",
   "parent": "E1:2.1.2.2.1.2.2.3",
-  "en": "First argument against the reply",
+  "en": "First argument",
   "la": "Et hoc duabus rationibus",
   "said": "1.15.5",
   "first": "1.15.5",
@@ -2976,6 +2976,10 @@
   "lectio": "1.15",
   "broad": false,
   "unsure": "Aquinas counts two reasons but divides the first, so both are made parts rather than listed members",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1100a21",
   "from_how": "child"
@@ -3011,13 +3015,17 @@
  {
   "id": "E1:2.1.2.2.1.2.2.3.2",
   "parent": "E1:2.1.2.2.1.2.2.3",
-  "en": "Second argument against the reply",
+  "en": "Second argument",
   "la": "quarum secundam ponit",
   "said": "1.15.5",
   "first": "1.15.9",
   "ibi": "sed revertendum ad prius quaesitum",
   "lectio": "1.15",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1100a31",
   "from_how": "cue"
@@ -4977,13 +4985,17 @@
  {
   "id": "E1:2.2.2.1.1.1.1.2.1.1.1.2.2.2.1",
   "parent": "E1:2.2.2.1.1.1.1.2.1.1.1.2.2.2",
-  "en": "Virtue in the mean from the property of operations",
+  "en": "First argument",
   "la": "Primo quidem secundum proprietatem operationum",
   "said": "2.6.4",
   "first": "2.6.4",
   "ibi": null,
   "lectio": "2.6",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "1106a24",
   "from_how": "parent"
@@ -4991,13 +5003,17 @@
  {
   "id": "E1:2.2.2.1.1.1.1.2.1.1.1.2.2.2.2",
   "parent": "E1:2.2.2.1.1.1.1.2.1.1.1.2.2.2",
-  "en": "Virtue in the mean from the nature of virtue",
+  "en": "Second argument",
   "la": "Secundo secundum naturam virtutis",
   "said": "2.6.4",
   "first": "2.6.5",
   "ibi": "adhuc autem et hoc erit manifestum",
   "lectio": "2.6",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "1106a24",
   "from_how": "cue"
@@ -5131,13 +5147,17 @@
  {
   "id": "E1:2.2.2.1.1.1.1.2.1.1.1.2.2.2.3",
   "parent": "E1:2.2.2.1.1.1.1.2.1.1.1.2.2.2",
-  "en": "Virtue in the mean from the notion of good and evil",
+  "en": "Third argument",
   "la": "Tertio secundum propriam rationem boni vel mali",
   "said": "2.6.4",
   "first": "2.7.1",
   "ibi": "adhuc peccare quidem",
   "lectio": "2.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "1106b28",
   "from_how": "cue"
@@ -11075,7 +11095,7 @@
  {
   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2.1",
   "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2",
-  "en": "First property: the liberal man as exceeding in giving",
+  "en": "First property",
   "la": "Quarum prima est",
   "said": "4.2.7",
   "first": "4.2.7",
@@ -11083,6 +11103,10 @@
   "lectio": "4.2",
   "broad": false,
   "unsure": "Aquinas counts four properties but divides the fourth, so all four are made parts",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 17,
   "from": "1120b4",
   "from_how": "parent"
@@ -11090,13 +11114,17 @@
  {
   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2.2",
   "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2",
-  "en": "Second property: liberality as measured by the giver's substance",
+  "en": "Second property",
   "la": "Secundam proprietatem ponit",
   "said": "4.2.8",
   "first": "4.2.8",
   "ibi": "secundum substantiam autem",
   "lectio": "4.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 17,
   "from": "1120b7",
   "from_how": "cue"
@@ -11104,13 +11132,17 @@
  {
   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2.3",
   "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2",
-  "en": "Third property: those who inherit wealth as more liberal",
+  "en": "Third property",
   "la": "Tertiam proprietatem ponit",
   "said": "4.2.9",
   "first": "4.2.9",
   "ibi": "liberaliores autem",
   "lectio": "4.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 17,
   "from": "1120b11",
   "from_how": "cue"
@@ -11118,13 +11150,17 @@
  {
   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2.4",
   "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.1.1.2.1.2",
-  "en": "Fourth property: the liberal man as not easily rich",
+  "en": "Fourth property",
   "la": "Quartam proprietatem ponit",
   "said": "4.2.10",
   "first": "4.2.10",
   "ibi": "ditari autem non facile",
   "lectio": "4.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 17,
   "from": "1120b14",
   "from_how": "cue"
@@ -13181,6 +13217,42 @@
   "from_how": "cue"
  },
  {
+  "id": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.1.1.2.a4.q1.1",
+  "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.1.1.2.a4",
+  "en": "First example",
+  "la": "Quorum primum sumitur ex dictis Homeri",
+  "said": "4.10.7",
+  "first": "4.10.7",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.10",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 21,
+  "from": "1124b14",
+  "from_how": "parent"
+ },
+ {
+  "id": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.1.1.2.a4.q1.2",
+  "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.1.1.2.a4",
+  "en": "Second example",
+  "la": "Aliud autem exemplum sumit ex historia Graecorum",
+  "said": "4.10.7",
+  "first": "4.10.7",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.10",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 21,
+  "from": "1124b14",
+  "from_how": "parent"
+ },
+ {
   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.1.1.2.a5",
   "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.1.1.2",
   "en": "Fifth property",
@@ -13468,6 +13540,42 @@
   "depth": 19,
   "from": "1125a3",
   "from_how": "cue"
+ },
+ {
+  "id": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.2.1.a2.q1.1",
+  "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.2.1.a2",
+  "en": "First reason",
+  "la": "Quarum una est",
+  "said": "4.10.20",
+  "first": "4.10.20",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.10",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 20,
+  "from": "1125a3",
+  "from_how": "parent"
+ },
+ {
+  "id": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.2.1.a2.q1.2",
+  "parent": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.2.1.a2",
+  "en": "Second reason",
+  "la": "Alia ratio est",
+  "said": "4.10.20",
+  "first": "4.10.20",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.10",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 20,
+  "from": "1125a3",
+  "from_how": "parent"
  },
  {
   "id": "E2:2.2.2.1.1.2.1.2.1.1.1.2.1.2.1.2.2.2",
@@ -15536,7 +15644,7 @@
  {
   "id": "E2:2.2.2.1.1.2.1.2.2.1.2.2.2.1",
   "parent": "E2:2.2.2.1.1.2.1.2.2.1.2.2.2",
-  "en": "First objection: shame about what is base only in opinion",
+  "en": "First objection",
   "la": "Quarum prima est",
   "said": "4.17.9",
   "first": "4.17.9",
@@ -15544,6 +15652,10 @@
   "lectio": "4.17",
   "broad": false,
   "unsure": "Aquinas counts three objections but divides the reply to the second, so all three are made parts",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1128b23",
   "from_how": "parent"
@@ -15551,13 +15663,17 @@
  {
   "id": "E2:2.2.2.1.1.2.1.2.2.1.2.2.2.2",
   "parent": "E2:2.2.2.1.1.2.1.2.2.1.2.2.2",
-  "en": "Second objection: shame on the supposition that the virtuous man did base things",
+  "en": "Second objection",
   "la": "Secundam obviationem ponit",
   "said": "4.17.11",
   "first": "4.17.11",
   "ibi": "sic autem ad turpia habere",
   "lectio": "4.17",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1128b25",
   "from_how": "cue"
@@ -15593,13 +15709,17 @@
  {
   "id": "E2:2.2.2.1.1.2.1.2.2.1.2.2.2.3",
   "parent": "E2:2.2.2.1.1.2.1.2.2.1.2.2.2",
-  "en": "Third objection: shamelessness being bad, shame as virtuous",
+  "en": "Third objection",
   "la": "Tertiam obviationem ponit",
   "said": "4.17.14",
   "first": "4.17.14",
   "ibi": "si autem inverecundia",
   "lectio": "4.17",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1128b31",
   "from_how": "cue"
@@ -18932,7 +19052,7 @@
  {
   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.2.1.1.2.3.1.1",
   "parent": "E2:2.2.2.1.1.2.2.1.1.2.2.2.2.1.1.2.3.1",
-  "en": "First argument: from the definition of doing injustice",
+  "en": "First argument",
   "la": "Circa primum ponit duas rationes",
   "said": "5.14.8",
   "first": "5.14.8",
@@ -18940,6 +19060,10 @@
   "lectio": "5.14",
   "broad": false,
   "unsure": "Aquinas counts two arguments but divides the first in three, so both are made parts",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 19,
   "from": "1136a32",
   "from_how": "child"
@@ -18989,13 +19113,17 @@
  {
   "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.2.1.1.2.3.1.2",
   "parent": "E2:2.2.2.1.1.2.2.1.1.2.2.2.2.1.1.2.3.1",
-  "en": "Second argument: from one who is willingly harmed by another",
+  "en": "Second argument",
   "la": "Secundam rationem ponit",
   "said": "5.14.11",
   "first": "5.14.11",
   "ibi": "adhuc volens",
   "lectio": "5.14",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 19,
   "from": "1136b1",
   "from_how": "cue"
@@ -21545,7 +21673,7 @@
  {
   "id": "E2:2.2.2.1.2.2.2.1.2.1.2.2.2.2.1.1",
   "parent": "E2:2.2.2.1.2.2.2.1.2.1.2.2.2.2.1",
-  "en": "First argument: the young become mathematicians but not prudent",
+  "en": "First argument",
   "la": "Circa primum ponit duas rationes",
   "said": "6.7.14",
   "first": "6.7.14",
@@ -21553,6 +21681,10 @@
   "lectio": "6.7",
   "broad": false,
   "unsure": "Aquinas counts two arguments but divides the first, so both are made parts",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 16,
   "from": "1142a15",
   "from_how": "child"
@@ -21588,13 +21720,17 @@
  {
   "id": "E2:2.2.2.1.2.2.2.1.2.1.2.2.2.2.1.2",
   "parent": "E2:2.2.2.1.2.2.2.1.2.1.2.2.2.2.1",
-  "en": "Second argument: from error in counsel about universal or singular",
+  "en": "Second argument",
   "la": "Secundam rationem ponit",
   "said": "6.7.18",
   "first": "6.7.18",
   "ibi": "adhuc peccatum",
   "lectio": "6.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 16,
   "from": "1142a20",
   "from_how": "cue"
@@ -23162,6 +23298,60 @@
   "from_how": "cue"
  },
  {
+  "id": "E3:2.2.2.2.1.1.1.1.2.2.2.2.a2.q1.1",
+  "parent": "E3:2.2.2.2.1.1.1.1.2.2.2.2.a2",
+  "en": "First mode",
+  "la": "Quorum primus est ex conversatione gentis",
+  "said": "7.1.12",
+  "first": "7.1.12",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "7.1",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1145a27",
+  "from_how": "parent"
+ },
+ {
+  "id": "E3:2.2.2.2.1.1.1.1.2.2.2.2.a2.q1.2",
+  "parent": "E3:2.2.2.2.1.1.1.1.2.2.2.2.a2",
+  "en": "Second mode",
+  "la": "Secundo contingit aliquibus",
+  "said": "7.1.12",
+  "first": "7.1.12",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "7.1",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1145a27",
+  "from_how": "parent"
+ },
+ {
+  "id": "E3:2.2.2.2.1.1.1.1.2.2.2.2.a2.q1.3",
+  "parent": "E3:2.2.2.2.1.1.1.1.2.2.2.2.a2",
+  "en": "Third mode",
+  "la": "Tertio propter magnum augmentum malitiae",
+  "said": "7.1.12",
+  "first": "7.1.12",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "7.1",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1145a27",
+  "from_how": "parent"
+ },
+ {
   "id": "E3:2.2.2.2.1.1.1.2",
   "parent": "E3:2.2.2.2.1.1.1",
   "en": "What has been said of these dispositions, and what remains to be said",
@@ -23307,7 +23497,7 @@
  {
   "id": "E3:2.2.2.2.1.1.2.1.2.a1",
   "parent": "E3:2.2.2.2.1.1.2.1.2",
-  "en": "First probable opinion",
+  "en": "Fourth probable opinion",
   "la": "Quorum primum accipitur secundum comparationem continentiae ad temperantiam",
   "said": "7.1.16",
   "first": "7.1.16",
@@ -23315,6 +23505,9 @@
   "lectio": "7.1",
   "broad": false,
   "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1145b11",
   "from_how": "parent"
@@ -23322,7 +23515,7 @@
  {
   "id": "E3:2.2.2.2.1.1.2.1.2.a2",
   "parent": "E3:2.2.2.2.1.1.2.1.2",
-  "en": "Second probable opinion",
+  "en": "Fifth probable opinion",
   "la": "Secundum accipitur per comparationem ad prudentiam",
   "said": "7.1.17",
   "first": "7.1.17",
@@ -23330,6 +23523,9 @@
   "lectio": "7.1",
   "broad": false,
   "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1145b11",
   "from_how": "parent"
@@ -23337,13 +23533,16 @@
  {
   "id": "E3:2.2.2.2.1.1.2.1.3",
   "parent": "E3:2.2.2.2.1.1.2.1",
-  "en": "A probable opinion on their matter",
+  "en": "Sixth probable opinion: on their matter",
   "la": "Tertio circa eorum materiam",
   "said": "7.1.15",
   "first": "7.1.18",
   "ibi": "adhuc incontinentes",
   "lectio": "7.1",
   "broad": false,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1145b19",
   "from_how": "cue"
@@ -23366,13 +23565,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.2.1",
   "parent": "E3:2.2.2.2.1.1.2.2",
-  "en": "The difficulty about the act of the continent and the incontinent: whether one who knows can be incontinent",
+  "en": "First difficulty",
   "la": "primam quidem contra tertium probabile, de actu continentis et incontinentis",
   "said": "7.2.2",
   "first": "7.2.3",
   "ibi": null,
   "lectio": "7.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1145b22",
   "from_how": "child"
@@ -23478,13 +23681,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.2.2",
   "parent": "E3:2.2.2.2.1.1.2.2",
-  "en": "The difficulty about the comparison of continence with prudence",
+  "en": "Second difficulty",
   "la": "Secundo ponit aliam contra quintum, quod erat de comparatione ad prudentiam",
   "said": "7.2.2",
   "first": "7.2.8",
   "ibi": "prudentia ergo contratendente",
   "lectio": "7.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1146a4",
   "from_how": "cue"
@@ -23550,13 +23757,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.2.3",
   "parent": "E3:2.2.2.2.1.1.2.2",
-  "en": "The difficulty about the comparison of continence with temperance",
+  "en": "Third difficulty",
   "la": "tertia dubitatio est circa quartum dubitabile quod erat de comparatione ad temperantiam",
   "said": "7.2.2",
   "first": "7.2.11",
   "ibi": "adhuc si quidem",
   "lectio": "7.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1146a9",
   "from_how": "cue"
@@ -23564,13 +23775,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.2.4",
   "parent": "E3:2.2.2.2.1.1.2.2",
-  "en": "The difficulty about the definition of continence",
+  "en": "Fourth difficulty",
   "la": "quarta dubitatio est contra secundum probabile, quod erat de diffinitione continentiae",
   "said": "7.2.2",
   "first": "7.2.12",
   "ibi": "adhuc, si omni opinioni",
   "lectio": "7.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1146a16",
   "from_how": "cue"
@@ -23651,13 +23866,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.2.5",
   "parent": "E3:2.2.2.2.1.1.2.2",
-  "en": "The difficulty about the goodness and badness of continence and incontinence",
+  "en": "Fifth difficulty",
   "la": "quinta dubitatio est contra primum probabile, quod erat de bonitate et malitia continentiae et incontinentiae",
   "said": "7.2.2",
   "first": "7.2.16",
   "ibi": "adhuc in persuaderi",
   "lectio": "7.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1146a31",
   "from_how": "cue"
@@ -23665,13 +23884,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.2.6",
   "parent": "E3:2.2.2.2.1.1.2.2",
-  "en": "The difficulty about the matter of continence and incontinence",
+  "en": "Sixth difficulty",
   "la": "sexta dubitatio est contra sextum probabile, de materia continentiae et incontinentiae",
   "said": "7.2.2",
   "first": "7.2.17",
   "ibi": "adhuc si circa omnia",
   "lectio": "7.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1146b2",
   "from_how": "cue"
@@ -23848,13 +24071,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.3.2.1.3.1.1",
   "parent": "E3:2.2.2.2.1.1.2.3.2.1.3.1",
-  "en": "First distinction: knowledge in habit, used and not used",
+  "en": "First distinction",
   "la": "Quarum prima est, quod dupliciter dicimus aliquem scire",
   "said": "7.3.11",
   "first": "7.3.11",
   "ibi": null,
   "lectio": "7.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1146b35",
   "from_how": "parent"
@@ -23862,13 +24089,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.3.2.1.3.1.2",
   "parent": "E3:2.2.2.2.1.1.2.3.2.1.3.1",
-  "en": "Second distinction: the universal and the singular proposition",
+  "en": "Second distinction",
   "la": "Secundam distinctionem ponit",
   "said": "7.3.12",
   "first": "7.3.12",
   "ibi": "adhuc quia duo modi",
   "lectio": "7.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1146b35",
   "from_how": "cue"
@@ -23876,13 +24107,17 @@
  {
   "id": "E3:2.2.2.2.1.1.2.3.2.1.3.1.3",
   "parent": "E3:2.2.2.2.1.1.2.3.2.1.3.1",
-  "en": "Third distinction: the habit loosed and the habit bound",
+  "en": "Third distinction",
   "la": "Tertiam distinctionem ponit",
   "said": "7.3.15",
   "first": "7.3.15",
   "ibi": "adhuc habere",
   "lectio": "7.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1147a10",
   "from_how": "cue"
@@ -24716,6 +24951,42 @@
   "broad": false,
   "arg": true,
   "depth": 17,
+  "from": "1149a25",
+  "from_how": "parent"
+ },
+ {
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.2.1.2.a1.q1.1",
+  "parent": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.2.1.2.a1",
+  "en": "First example",
+  "la": "Quorum primum est de ministris",
+  "said": "7.6.3",
+  "first": "7.6.3",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "7.6",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 18,
+  "from": "1149a25",
+  "from_how": "parent"
+ },
+ {
+  "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.2.1.2.a1.q1.2",
+  "parent": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.2.1.2.a1",
+  "en": "Second example",
+  "la": "Aliud exemplum est de canibus",
+  "said": "7.6.3",
+  "first": "7.6.3",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "7.6",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 18,
   "from": "1149a25",
   "from_how": "parent"
  },
@@ -26404,13 +26675,17 @@
  {
   "id": "E3:2.2.2.2.1.2.2.1.1.3.2.1.1",
   "parent": "E3:2.2.2.2.1.2.2.1.1.3.2.1",
-  "en": "First distinction: the good _simpliciter_ and the good for someone",
+  "en": "First distinction",
   "la": "Dicit ergo primo, quod bonum dupliciter dicitur",
   "said": "7.12.2",
   "first": "7.12.2",
   "ibi": null,
   "lectio": "7.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1152b33",
   "from_how": "parent"
@@ -26478,13 +26753,17 @@
  {
   "id": "E3:2.2.2.2.1.2.2.1.1.3.2.1.2",
   "parent": "E3:2.2.2.2.1.2.2.1.1.3.2.1",
-  "en": "Second distinction: the good as operation and as habit",
+  "en": "Second distinction",
   "la": "Secundam distinctionem ponit ibi: adhuc quia boni",
   "said": "7.12.4",
   "first": "7.12.4",
   "ibi": "adhuc quia boni",
   "lectio": "7.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1152b33",
   "from_how": "cue"
@@ -26690,13 +26969,17 @@
  {
   "id": "E3:2.2.2.2.1.2.2.1.2.1.2.1.1",
   "parent": "E3:2.2.2.2.1.2.2.1.2.1.2.1",
-  "en": "First argument: from happiness as unimpeded operation",
+  "en": "First argument",
   "la": "Primum ostendit duabus rationibus",
   "said": "7.13.7",
   "first": "7.13.7",
   "ibi": null,
   "lectio": "7.13",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1153b9",
   "from_how": "child"
@@ -26805,13 +27088,17 @@
  {
   "id": "E3:2.2.2.2.1.2.2.1.2.1.2.1.2",
   "parent": "E3:2.2.2.2.1.2.2.1.2.1.2.1",
-  "en": "Second argument: from the sign that all pursue pleasure",
+  "en": "Second argument",
   "la": "quarum secunda incipit ibi",
   "said": "7.13.7",
   "first": "7.13.12",
   "ibi": "et persequi autem omnia",
   "lectio": "7.13",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1153b25",
   "from_how": "cue"
@@ -27107,13 +27394,17 @@
  {
   "id": "E3:2.2.2.2.1.2.2.2.2.3.2.1.1",
   "parent": "E3:2.2.2.2.1.2.2.2.2.3.2.1",
-  "en": "First reason: bodily pleasure as medicine against sorrow",
+  "en": "First reason",
   "la": "Circa primum assignat duas rationes",
   "said": "7.14.8",
   "first": "7.14.8",
   "ibi": null,
   "lectio": "7.14",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1154a26",
   "from_how": "child"
@@ -27149,13 +27440,17 @@
  {
   "id": "E3:2.2.2.2.1.2.2.2.2.3.2.1.2",
   "parent": "E3:2.2.2.2.1.2.2.2.2.3.2.1",
-  "en": "Second reason: bodily pleasures as sought by those who cannot enjoy others",
+  "en": "Second reason",
   "la": "Quarum secunda ponitur ibi",
   "said": "7.14.8",
   "first": "7.14.13",
   "ibi": "adhuc persecutae sunt",
   "lectio": "7.14",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1154a31",
   "from_how": "cue"
@@ -33613,13 +33908,17 @@
  {
   "id": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2.1",
   "parent": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2",
-  "en": "First reason: the benefactor loving the one benefited as his work",
+  "en": "First reason",
   "la": "Circa quarum primam duo facit",
   "said": "9.7.5",
   "first": "9.7.5",
   "ibi": null,
   "lectio": "9.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1167b28",
   "from_how": "parent"
@@ -33655,13 +33954,17 @@
  {
   "id": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2.2",
   "parent": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2",
-  "en": "Second reason: the benefactor's good as in his act",
+  "en": "Second reason",
   "la": "Secundam rationem ponit ibi simul autem",
   "said": "9.7.9",
   "first": "9.7.9",
   "ibi": "simul autem",
   "lectio": "9.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1168a9",
   "from_how": "cue"
@@ -33727,13 +34030,17 @@
  {
   "id": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2.3",
   "parent": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2",
-  "en": "Third reason: loving as like doing",
+  "en": "Third reason",
   "la": "Tertiam rationem ponit ibi, et amatio quidem",
   "said": "9.7.13",
   "first": "9.7.13",
   "ibi": "et amatio quidem",
   "lectio": "9.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1168a19",
   "from_how": "cue"
@@ -33741,13 +34048,17 @@
  {
   "id": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2.4",
   "parent": "E3:2.2.2.2.2.2.3.1.2.2.3.3.2",
-  "en": "Fourth reason: what is done with labor as loved more",
+  "en": "Fourth reason",
   "la": "Quartam rationem ponit ibi, adhuc autem",
   "said": "9.7.14",
   "first": "9.7.14",
   "ibi": "adhuc autem",
   "lectio": "9.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1168a21",
   "from_how": "cue"
@@ -34566,13 +34877,17 @@
  {
   "id": "E3:2.2.2.2.2.2.3.2.1.2.2.2.1",
   "parent": "E3:2.2.2.2.2.2.3.2.1.2.2.2",
-  "en": "First argument: the friend as the greatest of external goods",
+  "en": "First argument",
   "la": "Videtur enim esse inconveniens, quod omnia exteriora bona dentur felici",
   "said": "9.10.4",
   "first": "9.10.4",
   "ibi": null,
   "lectio": "9.10",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1169b10",
   "from_how": "parent"
@@ -34580,13 +34895,17 @@
  {
   "id": "E3:2.2.2.2.2.2.3.2.1.2.2.2.2",
   "parent": "E3:2.2.2.2.2.2.3.2.1.2.2.2",
-  "en": "Second argument: the happy man's need of friends to benefit",
+  "en": "Second argument",
   "la": "Secundam rationem ponit ibi: sique amici",
   "said": "9.10.5",
   "first": "9.10.5",
   "ibi": "sique amici",
   "lectio": "9.10",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1169b10",
   "from_how": "cue"
@@ -34622,13 +34941,17 @@
  {
   "id": "E3:2.2.2.2.2.2.3.2.1.2.2.2.3",
   "parent": "E3:2.2.2.2.2.2.3.2.1.2.2.2",
-  "en": "Third argument: the blessed man as not solitary",
+  "en": "Third argument",
   "la": "Tertiam rationem ponit ibi, inconveniens autem",
   "said": "9.10.7",
   "first": "9.10.7",
   "ibi": "inconveniens autem",
   "lectio": "9.10",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1169b16",
   "from_how": "cue"
@@ -35704,7 +36027,7 @@
  {
   "id": "E3:2.3.1.1.1.2.1",
   "parent": "E3:2.3.1.1.1.2",
-  "en": "First argument, from the affinity of pleasure to the human race",
+  "en": "First argument",
   "la": "Quarum prima sumitur ex affinitate delectationis ad nos",
   "said": "10.1.3",
   "first": "10.1.3",
@@ -35712,6 +36035,10 @@
   "lectio": "10.1",
   "broad": false,
   "unsure": "three counted reasons made parts, not listed members, because Aquinas divides the third",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 7,
   "from": "1172a19",
   "from_how": "parent"
@@ -35719,13 +36046,17 @@
  {
   "id": "E3:2.3.1.1.1.2.2",
   "parent": "E3:2.3.1.1.1.2",
-  "en": "Second argument, from the relation of pleasure to virtue",
+  "en": "Second argument",
   "la": "Secundam rationem ponit ibi: videtur autem",
   "said": "10.1.4",
   "first": "10.1.4",
   "ibi": "videtur autem",
   "lectio": "10.1",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 7,
   "from": "1172a21",
   "from_how": "cue"
@@ -35733,13 +36064,17 @@
  {
   "id": "E3:2.3.1.1.1.2.3",
   "parent": "E3:2.3.1.1.1.2",
-  "en": "Third argument, from the doubt about pleasure",
+  "en": "Third argument",
   "la": "Tertiam rationem ponit ibi, aliterque",
   "said": "10.1.6",
   "first": "10.1.6",
   "ibi": "aliterque",
   "lectio": "10.1",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 7,
   "from": "1172a27",
   "from_how": "cue"
@@ -35901,7 +36236,7 @@
  {
   "id": "E3:2.3.1.1.2.1.1.2.1",
   "parent": "E3:2.3.1.1.2.1.1.2",
-  "en": "First argument, from what is chosen for nothing else",
+  "en": "First argument",
   "la": "Quarum prima est",
   "said": "10.2.5",
   "first": "10.2.5",
@@ -35909,6 +36244,10 @@
   "lectio": "10.2",
   "broad": false,
   "unsure": "two counted reasons made parts, because Aquinas divides the second",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1172b20",
   "from_how": "parent"
@@ -35916,13 +36255,17 @@
  {
   "id": "E3:2.3.1.1.2.1.1.2.2",
   "parent": "E3:2.3.1.1.2.1.1.2",
-  "en": "Second argument, from pleasure added to any good",
+  "en": "Second argument",
   "la": "Secundam rationem ponit ibi: appositamque",
   "said": "10.2.6",
   "first": "10.2.6",
   "ibi": "appositamque",
   "lectio": "10.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "1172b23",
   "from_how": "cue"
@@ -36098,7 +36441,7 @@
  {
   "id": "E3:2.3.1.1.2.1.2.2.1.1",
   "parent": "E3:2.3.1.1.2.1.2.2.1",
-  "en": "First argument, from the good as a quality, and its refutation",
+  "en": "First argument",
   "la": "Quarum prima talis est",
   "said": "10.3.1",
   "first": "10.3.1",
@@ -36106,6 +36449,10 @@
   "lectio": "10.3",
   "broad": false,
   "unsure": "four counted reasons made parts, because Aquinas divides the second and third",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1173a15",
   "from_how": "parent"
@@ -36113,13 +36460,17 @@
  {
   "id": "E3:2.3.1.1.2.1.2.2.1.2",
   "parent": "E3:2.3.1.1.2.1.2.2.1",
-  "en": "Second argument, from pleasure as indeterminate, and its refutation",
+  "en": "Second argument",
   "la": "Secundam rationem ponit ibi: dicunt autem",
   "said": "10.3.3",
   "first": "10.3.3",
   "ibi": "dicunt autem",
   "lectio": "10.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1173a15",
   "from_how": "cue"
@@ -36155,13 +36506,17 @@
  {
   "id": "E3:2.3.1.1.2.1.2.2.1.3",
   "parent": "E3:2.3.1.1.2.1.2.2.1",
-  "en": "Third argument, from pleasure as motion or generation, and its refutation",
+  "en": "Third argument",
   "la": "Tertiam rationem ponit ibi, perfectumque",
   "said": "10.3.10",
   "first": "10.3.10",
   "ibi": "perfectumque",
   "lectio": "10.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1173a29",
   "from_how": "cue"
@@ -36253,13 +36608,17 @@
  {
   "id": "E3:2.3.1.1.2.1.2.2.1.4",
   "parent": "E3:2.3.1.1.2.1.2.2.1",
-  "en": "Fourth argument, from shameful pleasures, and its refutation",
+  "en": "Fourth argument",
   "la": "hic excludit quartam, quae sumitur ex turpitudine quarumdam delectationum",
   "said": "10.4.1",
   "first": "10.4.1",
   "ibi": "Ad proferentes autem",
   "lectio": "10.4",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1173b20",
   "from_how": "cue"
@@ -36455,7 +36814,7 @@
  {
   "id": "E3:2.3.1.1.2.2.1.2.2.1",
   "parent": "E3:2.3.1.1.2.2.1.2.2",
-  "en": "First argument, from pleasure as complete at any time",
+  "en": "First argument",
   "la": "Quarum prima talis est",
   "said": "10.5.4",
   "first": "10.5.4",
@@ -36463,6 +36822,10 @@
   "lectio": "10.5",
   "broad": false,
   "unsure": "two counted reasons made parts, because Aquinas divides the first",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1174a19",
   "from_how": "child"
@@ -36527,13 +36890,17 @@
  {
   "id": "E3:2.3.1.1.2.2.1.2.2.2",
   "parent": "E3:2.3.1.1.2.2.1.2.2",
-  "en": "Second argument, from pleasure in the now",
+  "en": "Second argument",
   "la": "Secundam rationem ponit ibi: videbitur autem",
   "said": "10.5.14",
   "first": "10.5.14",
   "ibi": "videbitur autem",
   "lectio": "10.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1174b7",
   "from_how": "cue"
@@ -36919,7 +37286,7 @@
  {
   "id": "E3:2.3.1.1.2.2.2.2.1.1.2.1",
   "parent": "E3:2.3.1.1.2.2.2.2.1.1.2",
-  "en": "First sign: operation strengthened by its proper pleasure",
+  "en": "First sign",
   "la": "Et primo per hoc, quod operatio per propriam delectationem confortatur",
   "said": "10.7.4",
   "first": "10.7.4",
@@ -36927,6 +37294,10 @@
   "lectio": "10.7",
   "broad": false,
   "unsure": "two signs made parts, because Aquinas divides the second",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "1175a29",
   "from_how": "parent"
@@ -36934,13 +37305,17 @@
  {
   "id": "E3:2.3.1.1.2.2.2.2.1.1.2.2",
   "parent": "E3:2.3.1.1.2.2.2.2.1.1.2",
-  "en": "Second sign: operation hindered by alien pleasure",
+  "en": "Second sign",
   "la": "secundo per hoc quod per extraneam delectationem impeditur",
   "said": "10.7.4",
   "first": "10.7.6",
   "ibi": "adhuc autem magis",
   "lectio": "10.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "1175b1",
   "from_how": "cue"

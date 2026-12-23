@@ -1125,6 +1125,94 @@
   "from_how": "cue"
  },
  {
+  "id": "P1:2.1.1.3.2.2.2.1.1.a3.q1.1",
+  "parent": "P1:2.1.1.3.2.2.2.1.1.a3",
+  "en": "Premises of the third argument",
+  "la": "primo praemittit quaedam ex quibus argumentatur",
+  "said": "1.9.10",
+  "first": "1.9.10",
+  "ibi": null,
+  "broad": false,
+  "lectio": "1.9",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "187b21",
+  "from_how": "parent"
+ },
+ {
+  "id": "P1:2.1.1.3.2.2.2.1.1.a3.q1.1.q1.1",
+  "parent": "P1:2.1.1.3.2.2.2.1.1.a3.q1.1",
+  "en": "First premise",
+  "la": "Primum est quod omnia simul sunt",
+  "said": "1.9.10",
+  "first": "1.9.10",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "1.9",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 12,
+  "from": "187b21",
+  "from_how": "parent"
+ },
+ {
+  "id": "P1:2.1.1.3.2.2.2.1.1.a3.q1.1.q1.2",
+  "parent": "P1:2.1.1.3.2.2.2.1.1.a3.q1.1",
+  "en": "Second premise",
+  "la": "Secundum est",
+  "said": "1.9.10",
+  "first": "1.9.10",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "1.9",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 12,
+  "from": "187b21",
+  "from_how": "parent"
+ },
+ {
+  "id": "P1:2.1.1.3.2.2.2.1.1.a3.q1.1.q1.3",
+  "parent": "P1:2.1.1.3.2.2.2.1.1.a3.q1.1",
+  "en": "Third premise",
+  "la": "Tertium est",
+  "said": "1.9.10",
+  "first": "1.9.10",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "1.9",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 12,
+  "from": "187b21",
+  "from_how": "parent"
+ },
+ {
+  "id": "P1:2.1.1.3.2.2.2.1.1.a3.q1.2",
+  "parent": "P1:2.1.1.3.2.2.2.1.1.a3",
+  "en": "Deduction of the third argument",
+  "la": "secundo ponit deductionem rationis",
+  "said": "1.9.10",
+  "first": "1.9.11",
+  "ibi": "remota enim",
+  "broad": false,
+  "lectio": "1.9",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "187b27",
+  "from_how": "cue"
+ },
+ {
   "id": "P1:2.1.1.3.2.2.2.1.1.a4",
   "parent": "P1:2.1.1.3.2.2.2.1.1",
   "en": "Fourth argument",
@@ -3488,7 +3576,7 @@
  {
   "id": "P1:2.2.2.1.2.2.2.1.1",
   "parent": "P1:2.2.2.1.2.2.2.1",
-  "en": "Opinion denying fortune and chance",
+  "en": "First opinion",
   "la": "Circa primum ponit tres opiniones",
   "said": "2.7.1",
   "first": "2.7.2",
@@ -3496,6 +3584,10 @@
   "lectio": "2.7",
   "broad": false,
   "unsure": "Aquinas counts three opinions (\"ponit tres opiniones\"), but divides the first and second, so they are parts, not listed members",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "196a7",
   "from_how": "child"
@@ -3591,13 +3683,17 @@
  {
   "id": "P1:2.2.2.1.2.2.2.1.2",
   "parent": "P1:2.2.2.1.2.2.2.1",
-  "en": "Opinion that chance is the cause of the heavens",
+  "en": "Second opinion",
   "la": "secunda incipit",
   "said": "2.7.1",
   "first": "2.7.6",
   "ibi": "sunt autem quidam qui caeli huius",
   "lectio": "2.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "196a24",
   "from_how": "cue"
@@ -3663,13 +3759,17 @@
  {
   "id": "P1:2.2.2.1.2.2.2.1.3",
   "parent": "P1:2.2.2.1.2.2.2.1",
-  "en": "Opinion that fortune is a divine cause hidden from human understanding",
+  "en": "Third opinion",
   "la": "tertia ibi",
   "said": "2.7.1",
   "first": "2.7.9",
   "ibi": "sunt autem quidam quibus videtur",
   "lectio": "2.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "196b5",
   "from_how": "cue"
@@ -4667,13 +4767,17 @@
  {
   "id": "P1:2.2.2.2.2.2.2.2.1.2.2.1",
   "parent": "P1:2.2.2.2.2.2.2.2.1.2.2",
-  "en": "First ground: the sins of nature, such as monsters",
+  "en": "First ground",
   "la": "Et dividitur in tres partes, secundum tria ex quibus aliqui moveri videbantur ad hoc negandum",
   "said": "2.14.1",
   "first": "2.14.2",
   "ibi": null,
   "lectio": "2.14",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "199b7",
   "from_how": "child"
@@ -4741,13 +4845,17 @@
  {
   "id": "P1:2.2.2.2.2.2.2.2.1.2.2.2",
   "parent": "P1:2.2.2.2.2.2.2.2.1.2.2",
-  "en": "Second ground: natural things as proceeding from prior principles",
+  "en": "Second ground",
   "la": "Secundum incipit ibi: omnino autem destruit",
   "said": "2.14.1",
   "first": "2.14.7",
   "ibi": "omnino autem destruit",
   "lectio": "2.14",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "199b14",
   "from_how": "cue"
@@ -4755,13 +4863,17 @@
  {
   "id": "P1:2.2.2.2.2.2.2.2.1.2.2.3",
   "parent": "P1:2.2.2.2.2.2.2.2.1.2.2",
-  "en": "Third ground: nature as not deliberating",
+  "en": "Third ground",
   "la": "tertium ibi: inconveniens autem",
   "said": "2.14.1",
   "first": "2.14.8",
   "ibi": "inconveniens autem",
   "lectio": "2.14",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "199b26",
   "from_how": "cue"
@@ -6575,13 +6687,17 @@
  {
   "id": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2.1",
   "parent": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2",
-  "en": "First argument: from natural place",
+  "en": "First argument",
   "la": "Circa primam rationem tria facit",
   "said": "3.9.1",
   "first": "3.9.2",
   "ibi": null,
   "lectio": "3.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "205a12",
   "from_how": "child"
@@ -6734,13 +6850,17 @@
  {
   "id": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2.2",
   "parent": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2",
-  "en": "Second argument: from heavy and light, up and the middle",
+  "en": "Second argument",
   "la": "Secunda incipit ibi",
   "said": "3.9.1",
   "first": "3.9.10",
   "ibi": "omnino autem manifestum",
   "lectio": "3.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "205b24",
   "from_how": "cue"
@@ -6748,13 +6868,17 @@
  {
   "id": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2.3",
   "parent": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2",
-  "en": "Third argument: from the differences of place",
+  "en": "Third argument",
   "la": "tertia ibi",
   "said": "3.9.1",
   "first": "3.9.11",
   "ibi": "amplius omne corpus sensibile",
   "lectio": "3.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "205b31",
   "from_how": "cue"
@@ -6762,13 +6886,17 @@
  {
   "id": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2.4",
   "parent": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2",
-  "en": "Fourth argument: from the impossibility of an infinite place",
+  "en": "Fourth argument",
   "la": "quarta ibi",
   "said": "3.9.1",
   "first": "3.9.12",
   "ibi": "simpliciter autem si impossibile",
   "lectio": "3.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "205b35",
   "from_how": "cue"
@@ -8544,13 +8672,17 @@
  {
   "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1.1",
   "parent": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1",
-  "en": "First preliminary: place sought only because of local motion",
+  "en": "First preliminary",
   "la": "Circa primum quatuor praemittit. Quorum primum est",
   "said": "4.5.5",
   "first": "4.5.5",
   "ibi": null,
   "lectio": "4.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "211a17",
   "from_how": "parent"
@@ -8558,13 +8690,17 @@
  {
   "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1.2",
   "parent": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1",
-  "en": "Second preliminary: things moved per se and per accidens",
+  "en": "Second preliminary",
   "la": "Secundum ponit ibi: est autem quod movetur aliud",
   "said": "4.5.6",
   "first": "4.5.6",
   "ibi": "est autem quod movetur aliud",
   "lectio": "4.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "211a17",
   "from_how": "cue"
@@ -8572,13 +8708,17 @@
  {
   "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1.3",
   "parent": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1",
-  "en": "Third preliminary: being primarily in the extremity of the container",
+  "en": "Third preliminary",
   "la": "Tertium ponit ibi: quoniam autem dicimus esse",
   "said": "4.5.7",
   "first": "4.5.7",
   "ibi": "quoniam autem dicimus esse",
   "lectio": "4.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "211a23",
   "from_how": "cue"
@@ -8586,13 +8726,17 @@
  {
   "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1.4",
   "parent": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1",
-  "en": "Fourth preliminary: the contained as in place only when divided from the container",
+  "en": "Fourth preliminary",
   "la": "Quartum ponit ibi: cum quidem igitur non divisum",
   "said": "4.5.8",
   "first": "4.5.8",
   "ibi": "cum quidem igitur non divisum",
   "lectio": "4.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 15,
   "from": "211a29",
   "from_how": "cue"
@@ -13761,13 +13905,17 @@
  {
   "id": "P2:1.2.2.1.2.2.1",
   "parent": "P2:1.2.2.1.2.2",
-  "en": "Motion one as complete",
+  "en": "First mode",
   "la": "Dicit ergo primo, quod sive motus dicatur unus",
   "said": "5.7.5",
   "first": "5.7.5",
   "ibi": null,
   "lectio": "5.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "228b11",
   "from_how": "parent"
@@ -13775,13 +13923,17 @@
  {
   "id": "P2:1.2.2.1.2.2.2",
   "parent": "P2:1.2.2.1.2.2",
-  "en": "Motion one as regular",
+  "en": "Second mode",
   "la": "Secundum ponit",
   "said": "5.7.5",
   "first": "5.7.6",
   "ibi": "amplius autem aliter",
   "lectio": "5.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "228b15",
   "from_how": "cue"
@@ -14480,13 +14632,17 @@
  {
   "id": "P2:1.2.2.2.2.1.1",
   "parent": "P2:1.2.2.2.2.1",
-  "en": "First doubt: why natural and unnatural motions seem found in local motion alone",
+  "en": "First doubt",
   "la": "Prima pars dividitur in tres, secundum tres dubitationes quas movet",
   "said": "5.10.1",
   "first": "5.10.2",
   "ibi": null,
   "lectio": "5.10",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "230a29",
   "from_how": "child"
@@ -14578,13 +14734,17 @@
  {
   "id": "P2:1.2.2.2.2.1.2",
   "parent": "P2:1.2.2.2.2.1",
-  "en": "Second doubt: whether every rest that has not always been has a generation",
+  "en": "Second doubt",
   "la": "movet secundam dubitationem",
   "said": "5.10.7",
   "first": "5.10.7",
   "ibi": "habet autem dubitationem",
   "lectio": "5.10",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "230b21",
   "from_how": "cue"
@@ -14622,13 +14782,17 @@
  {
   "id": "P2:1.2.2.2.2.1.3",
   "parent": "P2:1.2.2.2.2.1",
-  "en": "Third doubt: whether what leaves a term rests in that term",
+  "en": "Third doubt",
   "la": "movet tertiam quaestionem",
   "said": "5.10.9",
   "first": "5.10.9",
   "ibi": "habet autem dubitationem si contraria",
   "lectio": "5.10",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "230b28",
   "from_how": "cue"
@@ -14819,13 +14983,17 @@
  {
   "id": "P2:2.1.1.1.2.1.1",
   "parent": "P2:2.1.1.1.2.1",
-  "en": "Argument from the definitions of the continuous, the touching, and the successive",
+  "en": "First argument",
   "la": "Circa primam rationem duo facit",
   "said": "6.1.3",
   "first": "6.1.3",
   "ibi": null,
   "lectio": "6.1",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "231a29",
   "from_how": "child"
@@ -14891,13 +15059,17 @@
  {
   "id": "P2:2.1.1.1.2.1.2",
   "parent": "P2:2.1.1.1.2.1",
-  "en": "Argument from the continuous as divisible without end",
+  "en": "Second argument",
   "la": "Secundam rationem principalem ponit",
   "said": "6.1.6",
   "first": "6.1.6",
   "ibi": "amplius dividerentur",
   "lectio": "6.1",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "231b10",
   "from_how": "cue"
@@ -15188,13 +15360,17 @@
  {
   "id": "P2:2.1.1.2.2.2.1.2.1",
   "parent": "P2:2.1.1.2.2.2.1.2",
-  "en": "Proof from equally swift mobiles",
+  "en": "First argument",
   "la": "quarum prima sumitur per aeque velocia",
   "said": "6.3.2",
   "first": "6.3.2",
   "ibi": null,
   "lectio": "6.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "232a19",
   "from_how": "parent"
@@ -15202,13 +15378,17 @@
  {
   "id": "P2:2.1.1.2.2.2.1.2.2",
   "parent": "P2:2.1.1.2.2.2.1.2",
-  "en": "Proof from the swifter and the slower",
+  "en": "Second argument",
   "la": "secunda per velocius et tardius",
   "said": "6.3.2",
   "first": "6.3.3",
   "ibi": "quoniam autem omnis",
   "lectio": "6.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "232a23",
   "from_how": "cue"
@@ -15428,13 +15608,17 @@
  {
   "id": "P2:2.1.1.2.2.2.1.2.3",
   "parent": "P2:2.1.1.2.2.2.1.2",
-  "en": "Proof from one and the same mobile",
+  "en": "Third argument",
   "la": "tertia per idem mobile",
   "said": "6.3.2",
   "first": "6.3.11",
   "ibi": "amplius autem et ex consuetis",
   "lectio": "6.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "233a12",
   "from_how": "cue"
@@ -17330,13 +17514,17 @@
  {
   "id": "P2:2.2.2.2.1.2.1.1",
   "parent": "P2:2.2.2.2.1.2.1",
-  "en": "Zeno’s first argument: the halving of the distance",
+  "en": "First argument",
   "la": "Quarum prima talis est",
   "said": "6.11.4",
   "first": "6.11.4",
   "ibi": null,
   "lectio": "6.11",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "239b14",
   "from_how": "parent"
@@ -17344,13 +17532,17 @@
  {
   "id": "P2:2.2.2.2.1.2.1.2",
   "parent": "P2:2.2.2.2.1.2.1",
-  "en": "Zeno’s second argument: the Achilles",
+  "en": "Second argument",
   "la": "Secundam rationem ponit",
   "said": "6.11.5",
   "first": "6.11.5",
   "ibi": "secunda autem vocata",
   "lectio": "6.11",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "239b14",
   "from_how": "cue"
@@ -17358,13 +17550,17 @@
  {
   "id": "P2:2.2.2.2.1.2.1.3",
   "parent": "P2:2.2.2.2.1.2.1",
-  "en": "Zeno’s third argument: the arrow in flight at rest",
+  "en": "Third argument",
   "la": "Tertiam rationem ponit",
   "said": "6.11.7",
   "first": "6.11.7",
   "ibi": "tertia autem",
   "lectio": "6.11",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "239b30",
   "from_how": "cue"
@@ -17372,13 +17568,17 @@
  {
   "id": "P2:2.2.2.2.1.2.1.4",
   "parent": "P2:2.2.2.2.1.2.1",
-  "en": "Zeno’s fourth argument: equal masses passing in the stadium",
+  "en": "Fourth argument",
   "la": "Quartam rationem ponit",
   "said": "6.11.8",
   "first": "6.11.8",
   "ibi": "quarta autem",
   "lectio": "6.11",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "239b33",
   "from_how": "cue"
@@ -18669,13 +18869,17 @@
  {
   "id": "P2:3.2.1.3.1.1",
   "parent": "P2:3.2.1.3.1",
-  "en": "First requirement for comparison: things not equivocal",
+  "en": "First requirement",
   "la": "primo ponit unum quod requiritur ad comparationem",
   "said": "7.7.6",
   "first": "7.7.7",
   "ibi": null,
   "lectio": "7.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "248b12",
   "from_how": "child"
@@ -18753,13 +18957,17 @@
  {
   "id": "P2:3.2.1.3.1.2",
   "parent": "P2:3.2.1.3.1",
-  "en": "Second requirement for comparison: one first subject",
+  "en": "Second requirement",
   "la": "secundo secundum",
   "said": "7.7.6",
   "first": "7.7.10",
   "ibi": "aut quia sunt in alio",
   "lectio": "7.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "248b21",
   "from_how": "cue"
@@ -18825,13 +19033,17 @@
  {
   "id": "P2:3.2.1.3.1.3",
   "parent": "P2:3.2.1.3.1",
-  "en": "Third requirement for comparison: no difference of species",
+  "en": "Third requirement",
   "la": "tertio concludit tertium",
   "said": "7.7.6",
   "first": "7.7.12",
   "ibi": "sic ergo non solum oportet",
   "lectio": "7.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "249a3",
   "from_how": "cue"
@@ -22512,13 +22724,17 @@
  {
   "id": "P2:4.2.2.1.2.1.2.2.1.2.1",
   "parent": "P2:4.2.2.1.2.1.2.2.1.2",
-  "en": "The first doubt: whether continuous motion is made of rests",
+  "en": "First doubt",
   "la": "Et dividitur in partes tres, secundum tres dubitationes quas ex praemissis solvit",
   "said": "8.17.1",
   "first": "8.17.1",
   "ibi": null,
   "lectio": "8.17",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "262b15",
   "from_how": "child"
@@ -22554,13 +22770,17 @@
  {
   "id": "P2:4.2.2.1.2.1.2.2.1.2.2",
   "parent": "P2:4.2.2.1.2.1.2.2.1.2",
-  "en": "The second doubt: Zeno’s argument from halving",
+  "en": "Second doubt",
   "la": "secunda pars incipit",
   "said": "8.17.1",
   "first": "8.17.4",
   "ibi": "eodem autem modo obviandum est",
   "lectio": "8.17",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "263a4",
   "from_how": "cue"
@@ -22638,13 +22858,17 @@
  {
   "id": "P2:4.2.2.1.2.1.2.2.1.2.3",
   "parent": "P2:4.2.2.1.2.1.2.2.1.2",
-  "en": "The third doubt: whether what comes to be is and is not at once",
+  "en": "Third doubt",
   "la": "tertia ibi",
   "said": "8.17.1",
   "first": "8.17.8",
   "ibi": "manifestum autem",
   "lectio": "8.17",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "263b9",
   "from_how": "cue"
@@ -23299,13 +23523,17 @@
  {
   "id": "P2:4.2.2.2.2.1.2.2.1",
   "parent": "P2:4.2.2.2.2.1.2.2",
-  "en": "First demonstration: from a finite power in a finite magnitude",
+  "en": "First argument",
   "la": "Et hoc duabus rationibus: circa quarum primam tria facit",
   "said": "8.21.16",
   "first": "8.21.16",
   "ibi": null,
   "lectio": "8.21",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "266b7",
   "from_how": "child"
@@ -23355,13 +23583,17 @@
  {
   "id": "P2:4.2.2.2.2.1.2.2.2",
   "parent": "P2:4.2.2.2.2.1.2.2",
-  "en": "Second demonstration: from a finite power in a finite magnitude of the same kind",
+  "en": "Second argument",
   "la": "ponit ad idem aliam demonstrationem",
   "said": "8.21.19",
   "first": "8.21.19",
   "ibi": "est autem hoc demonstrare",
   "lectio": "8.21",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "266b20",
   "from_how": "cue"

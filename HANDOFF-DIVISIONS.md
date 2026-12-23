@@ -63,6 +63,15 @@ Then the 375 cards. The cards page offers the 354 plainly right ones work by wor
 - **Question 3, answer A, keeps** the closings he counts in a division, and Metaphysics 1.9.12, which he does not count but divides himself.
 - **Some findings change with an answer** (`when` in `findings.json`). `Phys-1#10` and `Mete#9` fall away under 1A or 1C, and 23 more fall away or shrink under 1C.
 
+## 2026-12-23, later: question 14 answered, and the headings John rejects
+
+This section is newer than the ones below it.
+
+- **Question 1 (page 14) is answered: A**, by voice in the coordinating session, checked in its transcript. His words are in `fixes/applied.json`. Applied to the outlines: 244 parts changed, all of them named in the steps, and all checks pass. Two findings fell away with it (Phys-1#10 and Mete#9), so the cards page holds 373. Questions 2 to 5 (pages 15 to 18) are open, and no finding is accepted.
+- John also wondered whether such parts could be collapsed. That is for the page and belongs to the book view session. Here the levels only have to stay clean: the parts hang under their `arg` node.
+- **Headings of the kind "The argument stated" are rejected.** The rule and his words are in `BRIEF.md`, rule 3. A rough search finds about 820 headings with such a verb, not all of them bad. New drafts go in `fixes/headings/`, old beside new with the Latin. **None is applied: John has approved no wording.** He is to see ten samples first.
+- Some proposed headings in `fixes/findings.json` have the same fault, and need the same treatment before he is asked to accept them.
+
 ## A De anima ruling that bears on this track
 
 On 2026-12-23 the coordinating session reported that John had ruled, for now, on seventeen De anima passages with no part of their own in Aquinas's division: they stay inside the part before them, with no new headings. Nine open with a pointer ("cum dicit") that was never announced; most of the rest are closing summaries. The ruling is not about these eleven works and is not applied to them. If John extends it:

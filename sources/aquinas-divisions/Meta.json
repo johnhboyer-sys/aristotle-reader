@@ -4282,6 +4282,40 @@
   "from_how": "cue"
  },
  {
+  "id": "M1:2.2.1.2.2.2.1.4.2.a3.q1.1",
+  "parent": "M1:2.2.1.2.2.2.1.4.2.a3",
+  "en": "Statement of the third argument",
+  "la": "Primo ponit rationem",
+  "said": "2.4.11",
+  "first": "2.4.11",
+  "ibi": null,
+  "broad": false,
+  "lectio": "2.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "994b21",
+  "from_how": "parent"
+ },
+ {
+  "id": "M1:2.2.1.2.2.2.1.4.2.a3.q1.2",
+  "parent": "M1:2.2.1.2.2.2.1.4.2.a3",
+  "en": "Exclusion of an objection to the third argument",
+  "la": "Secundo excludit obiectionem quamdam",
+  "said": "2.4.11",
+  "first": "2.4.12",
+  "ibi": "non enim simile",
+  "broad": false,
+  "lectio": "2.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "994b23",
+  "from_how": "cue"
+ },
+ {
   "id": "M1:2.2.1.2.2.2.1.4.2.a4",
   "parent": "M1:2.2.1.2.2.2.1.4.2",
   "en": "Fourth argument",
@@ -5450,13 +5484,17 @@
  {
   "id": "M1:2.2.2.1.2.2.1.3.1",
   "parent": "M1:2.2.2.1.2.2.1.3",
-  "en": "Whether one science considers all substances",
+  "en": "First question",
   "la": "Et dividitur in partes duas, secundum quod circa hoc duas quaestiones disputat",
   "said": "3.6.1",
   "first": "3.6.1",
   "ibi": null,
   "lectio": "3.6",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "997a16",
   "from_how": "child"
@@ -5506,7 +5544,7 @@
  {
   "id": "M1:2.2.2.1.2.2.1.3.2",
   "parent": "M1:2.2.2.1.2.2.1.3",
-  "en": "Whether this science considers substance alone or its accidents too",
+  "en": "Second question",
   "la": "Secunda incipit ibi, amplius autem utrum sensibiles substantiae",
   "said": "3.6.1",
   "first": "3.6.7",
@@ -5514,6 +5552,10 @@
   "lectio": "3.6",
   "broad": false,
   "unsure": "3.6.1 gives the cue \"amplius autem utrum sensibiles substantiae\", which opens 3.7; the second question begins at 3.6.7 (\"Deinde cum dicit amplius autem\")",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "997a25",
   "from_how": "cue"
@@ -6383,13 +6425,17 @@
  {
   "id": "M1:2.2.2.1.2.2.3.1.2.2.2.1.1",
   "parent": "M1:2.2.2.1.2.2.3.1.2.2.2.1",
-  "en": "Objection from composites as sensible",
+  "en": "First objection",
   "la": "Primo quidem ex hoc, quod ea quae sunt composita ex materia et forma sunt sensibilia",
   "said": "3.9.5",
   "first": "3.9.5",
   "ibi": null,
   "lectio": "3.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "999b3",
   "from_how": "parent"
@@ -6397,13 +6443,17 @@
  {
   "id": "M1:2.2.2.1.2.2.3.1.2.2.2.1.2",
   "parent": "M1:2.2.2.1.2.2.3.1.2.2.2.1",
-  "en": "Objection from composites as mobile",
+  "en": "Second objection",
   "la": "secundo obiicit ex hoc quod composita ex materia et forma sunt mobilia",
   "said": "3.9.6",
   "first": "3.9.6",
   "ibi": "amplius autem",
   "lectio": "3.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "999b3",
   "from_how": "cue"
@@ -7078,13 +7128,17 @@
  {
   "id": "M1:2.2.2.1.2.2.3.2.1.2.1.3.2.1",
   "parent": "M1:2.2.2.1.2.2.3.2.1.2.1.3.2",
-  "en": "First argument: from Parmenides's reasoning",
+  "en": "First argument",
   "la": "Est ergo prima ratio talis",
   "said": "3.12.6",
   "first": "3.12.6",
   "ibi": null,
   "lectio": "3.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1001b1",
   "from_how": "child"
@@ -7120,13 +7174,17 @@
  {
   "id": "M1:2.2.2.1.2.2.3.2.1.2.1.3.2.2",
   "parent": "M1:2.2.2.1.2.2.3.2.1.2.1.3.2",
-  "en": "Second argument: from Zeno's supposition about the indivisible",
+  "en": "Second argument",
   "la": "quarum secunda incipit ibi, amplius si indivisibile",
   "said": "3.12.6",
   "first": "3.12.9",
   "ibi": "amplius si indivisibile",
   "lectio": "3.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 14,
   "from": "1001b7",
   "from_how": "cue"
@@ -7374,6 +7432,40 @@
   "unsure": "Aquinas divides the fourth argument (the argument; a likeness at \"similiter autem se habet\"); kept as one listed member",
   "depth": 13,
   "from": "1002a28",
+  "from_how": "cue"
+ },
+ {
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.2.3.a4.q1.1",
+  "parent": "M1:2.2.2.1.2.2.3.2.1.2.2.3.a4",
+  "en": "Statement of the fourth argument",
+  "la": "primo ponit ipsam",
+  "said": "3.13.9",
+  "first": "3.13.9",
+  "ibi": null,
+  "broad": false,
+  "lectio": "3.13",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1002a28",
+  "from_how": "parent"
+ },
+ {
+  "id": "M1:2.2.2.1.2.2.3.2.1.2.2.3.a4.q1.2",
+  "parent": "M1:2.2.2.1.2.2.3.2.1.2.2.3.a4",
+  "en": "The fourth argument made clear by a likeness",
+  "la": "Secundo manifestat eam in quodam simili",
+  "said": "3.13.9",
+  "first": "3.13.12",
+  "ibi": "similiter autem se habet",
+  "broad": false,
+  "lectio": "3.13",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1002b8",
   "from_how": "cue"
  },
  {
@@ -8052,8 +8144,42 @@
   "broad": false,
   "arg": true,
   "depth": 11,
-  "from": "1004b17",
+  "from": "1005a2",
+  "from_how": "child"
+ },
+ {
+  "id": "M2:0.1.2.2.2.1.1.a3.q1.1",
+  "parent": "M2:0.1.2.2.2.1.1.a3",
+  "en": "Reduction of contraries to the one and being",
+  "la": "Amplius contrariorum hic ponit tertiam rationem",
+  "said": "4.4.9",
+  "first": "4.4.9",
+  "ibi": null,
+  "broad": false,
+  "lectio": "4.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 12,
+  "from": "1005a2",
   "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.2.2.1.1.a3.q1.2",
+  "parent": "M2:0.1.2.2.2.1.1.a3",
+  "en": "Converse proof",
+  "la": "hic ostendit conversim",
+  "said": "4.4.15",
+  "first": "4.4.15",
+  "ibi": "Palam igitur",
+  "broad": false,
+  "lectio": "4.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 12,
+  "from": "1005a2",
+  "from_how": "cue"
  },
  {
   "id": "M2:0.1.2.2.2.1.2",
@@ -8523,13 +8649,17 @@
  {
   "id": "M2:0.1.2.3.2.2.1.1.1.1",
   "parent": "M2:0.1.2.3.2.2.1.1.1",
-  "en": "First argument: from the signification of a name",
+  "en": "First argument",
   "la": "Circa primum ponit septem rationes",
   "said": "4.7.1",
   "first": "4.7.1",
   "ibi": null,
   "lectio": "4.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1006a26",
   "from_how": "child"
@@ -8691,13 +8821,17 @@
  {
   "id": "M2:0.1.2.3.2.2.1.1.1.2",
   "parent": "M2:0.1.2.3.2.2.1.1.1",
-  "en": "Second argument: from substantial and accidental predication",
+  "en": "Second argument",
   "la": "Secunda ibi, omnino vero destruunt",
   "said": "4.7.1",
   "first": "4.7.14",
   "ibi": "omnino vero destruunt",
   "lectio": "4.7",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1007a20",
   "from_how": "cue"
@@ -8733,13 +8867,17 @@
  {
   "id": "M2:0.1.2.3.2.2.1.1.1.3",
   "parent": "M2:0.1.2.3.2.2.1.1.1",
-  "en": "Third argument: from one and diverse",
+  "en": "Third argument",
   "la": "Tertia ibi, amplius si contradictiones",
   "said": "4.7.1",
   "first": "4.8.1",
   "ibi": "amplius si contradictiones",
   "lectio": "4.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1007b18",
   "from_how": "cue"
@@ -8847,27 +8985,177 @@
  {
   "id": "M2:0.1.2.3.2.2.1.1.1.4",
   "parent": "M2:0.1.2.3.2.2.1.1.1",
-  "en": "Fourth argument: from the certainty of knowledge",
+  "en": "Fourth argument",
   "la": "Quarta ibi, amplius autem circa omnia",
   "said": "4.7.1",
   "first": "4.8.7",
   "ibi": "amplius autem circa omnia",
   "lectio": "4.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
+  "from": "1006a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.3.2.2.1.1.1.4.q1.1",
+  "parent": "M2:0.1.2.3.2.2.1.1.1.4",
+  "en": "Absurdities if affirmation and negation are true only together",
+  "la": "tunc sequuntur duo inconvenientia",
+  "said": "4.8.11",
+  "first": "4.8.11",
+  "ibi": null,
+  "broad": false,
+  "lectio": "4.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1006a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.3.2.2.1.1.1.4.q1.1.q1.1",
+  "parent": "M2:0.1.2.3.2.2.1.1.1.4.q1.1",
+  "en": "First absurdity",
+  "la": "quorum primum est",
+  "said": "4.8.11",
+  "first": "4.8.11",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 15,
+  "from": "1006a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.3.2.2.1.1.1.4.q1.1.q1.2",
+  "parent": "M2:0.1.2.3.2.2.1.1.1.4.q1.1",
+  "en": "Second absurdity",
+  "la": "Secundum inconveniens est",
+  "said": "4.8.12",
+  "first": "4.8.12",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 15,
+  "from": "1006a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.3.2.2.1.1.1.4.q1.2",
+  "parent": "M2:0.1.2.3.2.2.1.1.1.4",
+  "en": "Absurdities if they are true apart as well",
+  "la": "sequuntur quatuor inconvenientia",
+  "said": "4.8.13",
+  "first": "4.8.13",
+  "ibi": null,
+  "broad": false,
+  "lectio": "4.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1006a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.3.2.2.1.1.1.4.q1.2.q1.1",
+  "parent": "M2:0.1.2.3.2.2.1.1.1.4.q1.2",
+  "en": "First absurdity",
+  "la": "quorum unum est",
+  "said": "4.8.13",
+  "first": "4.8.13",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 15,
+  "from": "1006a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.3.2.2.1.1.1.4.q1.2.q1.2",
+  "parent": "M2:0.1.2.3.2.2.1.1.1.4.q1.2",
+  "en": "Second absurdity",
+  "la": "Secundum est",
+  "said": "4.8.14",
+  "first": "4.8.14",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 15,
+  "from": "1006a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.3.2.2.1.1.1.4.q1.2.q1.3",
+  "parent": "M2:0.1.2.3.2.2.1.1.1.4.q1.2",
+  "en": "Third absurdity",
+  "la": "Tertium est",
+  "said": "4.8.15",
+  "first": "4.8.15",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 15,
+  "from": "1006a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.1.2.3.2.2.1.1.1.4.q1.2.q1.4",
+  "parent": "M2:0.1.2.3.2.2.1.1.1.4.q1.2",
+  "en": "Fourth absurdity",
+  "la": "Quartum sequitur",
+  "said": "4.8.16",
+  "first": "4.8.16",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "4.8",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 15,
   "from": "1006a26",
   "from_how": "parent"
  },
  {
   "id": "M2:0.1.2.3.2.2.1.1.1.5",
   "parent": "M2:0.1.2.3.2.2.1.1.1",
-  "en": "Fifth argument: from the notion of truth",
+  "en": "Fifth argument",
   "la": "Quinta ibi, amplius igitur quomodo",
   "said": "4.7.1",
   "first": "4.9.1",
   "ibi": "amplius igitur quomodo",
   "lectio": "4.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1008b2",
   "from_how": "cue"
@@ -8875,13 +9163,17 @@
  {
   "id": "M2:0.1.2.3.2.2.1.1.1.6",
   "parent": "M2:0.1.2.3.2.2.1.1.1",
-  "en": "Sixth argument: from choice and avoidance",
+  "en": "Sixth argument",
   "la": "Sexta ibi, unde et maxime manifestum est",
   "said": "4.7.1",
   "first": "4.9.3",
   "ibi": "unde et maxime manifestum est",
   "lectio": "4.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1008b12",
   "from_how": "cue"
@@ -8917,13 +9209,17 @@
  {
   "id": "M2:0.1.2.3.2.2.1.1.1.7",
   "parent": "M2:0.1.2.3.2.2.1.1.1",
-  "en": "Seventh argument: from the degrees of falsity",
+  "en": "Seventh argument",
   "la": "Septima ibi, amplius quia si maxime",
   "said": "4.7.1",
   "first": "4.9.8",
   "ibi": "amplius quia si maxime",
   "lectio": "4.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "1006a26",
   "from_how": "parent"
@@ -10944,6 +11240,42 @@
   "from_how": "cue"
  },
  {
+  "id": "M2:0.2.1.1.2.1.a3.q1.1",
+  "parent": "M2:0.2.1.1.2.1.a3",
+  "en": "First conclusion",
+  "la": "Quarum prima est",
+  "said": "5.6.4",
+  "first": "5.6.4",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "5.6",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "1015a26",
+  "from_how": "parent"
+ },
+ {
+  "id": "M2:0.2.1.1.2.1.a3.q1.2",
+  "parent": "M2:0.2.1.1.2.1.a3",
+  "en": "Second conclusion",
+  "la": "Secunda conclusio est",
+  "said": "5.6.5",
+  "first": "5.6.5",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "5.6",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "1015a26",
+  "from_how": "parent"
+ },
+ {
   "id": "M2:0.2.1.1.2.1.a4",
   "parent": "M2:0.2.1.1.2.1",
   "en": "Fourth sense",
@@ -11168,7 +11500,7 @@
   "lectio": "5.7",
   "broad": false,
   "depth": 11,
-  "from": "1016a17",
+  "from": "1015b36",
   "from_how": "child"
  },
  {
@@ -11182,7 +11514,7 @@
   "lectio": "5.7",
   "broad": false,
   "depth": 12,
-  "from": "1016a17",
+  "from": "1015b36",
   "from_how": "child"
  },
  {
@@ -11196,7 +11528,7 @@
   "lectio": "5.7",
   "broad": false,
   "depth": 13,
-  "from": "1016a17",
+  "from": "1015b36",
   "from_how": "child"
  },
  {
@@ -11210,7 +11542,7 @@
   "lectio": "5.7",
   "broad": false,
   "depth": 14,
-  "from": "1016a17",
+  "from": "1015b36",
   "from_how": "child"
  },
  {
@@ -11225,8 +11557,42 @@
   "broad": false,
   "arg": true,
   "depth": 15,
-  "from": "1016a17",
+  "from": "1015b36",
+  "from_how": "child"
+ },
+ {
+  "id": "M2:0.2.1.2.1.1.2.1.1.1.1.a1.q1.1",
+  "parent": "M2:0.2.1.2.1.1.2.1.1.1.1.a1",
+  "en": "The continuous through another",
+  "la": "Prosequitur ergo primo continua secundum aliud",
+  "said": "5.7.9",
+  "first": "5.7.9",
+  "ibi": null,
+  "broad": false,
+  "lectio": "5.7",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 16,
+  "from": "1015b36",
   "from_how": "parent"
+ },
+ {
+  "id": "M2:0.2.1.2.1.1.2.1.1.1.1.a1.q1.2",
+  "parent": "M2:0.2.1.2.1.1.2.1.1.1.1.a1",
+  "en": "The continuous of itself",
+  "la": "prosequitur de illis quae sunt secundum se continua",
+  "said": "5.7.15",
+  "first": "5.7.15",
+  "ibi": "secundum se",
+  "broad": false,
+  "lectio": "5.7",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 16,
+  "from": "1015b36",
+  "from_how": "cue"
  },
  {
   "id": "M2:0.2.1.2.1.1.2.1.1.1.1.a2",
@@ -16986,13 +17352,17 @@
  {
   "id": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.1",
   "parent": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2",
-  "en": "First solution: essence and definition belonging to species of a genus alone",
+  "en": "First solution",
   "la": "secundum quod duas ponit solutiones",
   "said": "7.3.13",
   "first": "7.3.13",
   "ibi": null,
   "lectio": "7.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 21,
   "from": "1029b28",
   "from_how": "parent"
@@ -17000,13 +17370,17 @@
  {
   "id": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2.2",
   "parent": "M3:0.1.1.1.2.2.1.1.1.1.1.1.2.2",
-  "en": "Second solution: essence and definition belonging first to substance, and to accidents secondarily",
+  "en": "Second solution",
   "la": "Secunda pars incipit ibi, aut et definitio sicut et quod quid",
   "said": "7.3.13",
   "first": "7.4.1",
   "ibi": "aut et definitio sicut et quod quid",
   "lectio": "7.4",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 21,
   "from": "1030a17",
   "from_how": "cue"
@@ -17829,13 +18203,17 @@
  {
   "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3.1",
   "parent": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3",
-  "en": "The doubt why some things come to be by art and by chance, others by art only",
+  "en": "First doubt",
   "la": "Et dividitur in partes tres, secundum quod tria dubia sunt quae manifestare intendit",
   "said": "7.8.1",
   "first": "7.8.1",
   "ibi": null,
   "lectio": "7.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 20,
   "from": "1034a10",
   "from_how": "child"
@@ -17871,13 +18249,17 @@
  {
   "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3.2",
   "parent": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3",
-  "en": "The doubt how what is generated comes from something like it",
+  "en": "Second doubt",
   "la": "Secunda pars incipit ibi, palam vero ex dictis",
   "said": "7.8.1",
   "first": "7.8.13",
   "ibi": "palam vero ex dictis",
   "lectio": "7.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 20,
   "from": "1034a25",
   "from_how": "child"
@@ -17941,13 +18323,17 @@
  {
   "id": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3.3",
   "parent": "M3:0.1.1.1.2.2.1.1.1.1.2.2.3",
-  "en": "The doubt whether only substantial forms are not generated",
+  "en": "Third doubt",
   "la": "Tertia ibi, non solum autem de substantia",
   "said": "7.8.1",
   "first": "7.8.28",
   "ibi": "non solum autem de substantia",
   "lectio": "7.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 20,
   "from": "1034b7",
   "from_how": "cue"
@@ -19235,13 +19621,17 @@
  {
   "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.1",
   "parent": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1",
-  "en": "First argument: no definition of corruptible singulars",
+  "en": "First argument",
   "la": "Circa primum ponit tres rationes: quarum primam ponit",
   "said": "7.15.1",
   "first": "7.15.1",
   "ibi": null,
   "lectio": "7.15",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 23,
   "from": "1040a9",
   "from_how": "parent"
@@ -19249,13 +19639,17 @@
  {
   "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.2",
   "parent": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1",
-  "en": "Second argument: every definition made of names common to many",
+  "en": "Second argument",
   "la": "ponit secundam rationem",
   "said": "7.15.8",
   "first": "7.15.8",
   "ibi": "necessarium vero",
   "lectio": "7.15",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 23,
   "from": "1040a9",
   "from_how": "cue"
@@ -19392,13 +19786,17 @@
  {
   "id": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1.3",
   "parent": "M3:0.1.1.1.2.2.1.1.2.2.1.1.2.1.2.1",
-  "en": "Third argument: no definition of singulars among eternal things, as the sun and the moon",
+  "en": "Third argument",
   "la": "ponit tertiam rationem principalem",
   "said": "7.15.22",
   "first": "7.15.22",
   "ibi": "quemadmodum ergo",
   "lectio": "7.15",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 23,
   "from": "1040a27",
   "from_how": "cue"
@@ -22018,13 +22416,17 @@
  {
   "id": "M3:0.1.1.2.2.3.1.2.3.1.1",
   "parent": "M3:0.1.1.2.2.3.1.2.3.1",
-  "en": "First argument: from the form",
+  "en": "First argument",
   "la": "Quarum prima sumitur ex parte formae",
   "said": "9.8.1",
   "first": "9.8.1",
   "ibi": null,
   "lectio": "9.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 17,
   "from": "1050a7",
   "from_how": "parent"
@@ -22032,13 +22434,17 @@
  {
   "id": "M3:0.1.1.2.2.3.1.2.3.1.2",
   "parent": "M3:0.1.1.2.2.3.1.2.3.1",
-  "en": "Second argument: from the end",
+  "en": "Second argument",
   "la": "Secunda ex parte finis, quae ponitur ibi, et quia omne ad principium vadit",
   "said": "9.8.1",
   "first": "9.8.2",
   "ibi": "et quia omne ad principium vadit",
   "lectio": "9.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 17,
   "from": "1050a7",
   "from_how": "cue"
@@ -25306,6 +25712,42 @@
   "arg": true,
   "depth": 13,
   "from": "1060a7",
+  "from_how": "cue"
+ },
+ {
+  "id": "M4:2.1.1.2.1.a2.q1.1",
+  "parent": "M4:2.1.1.2.1.a2",
+  "en": "First question that follows",
+  "la": "movet quaestionem quae videtur sequi",
+  "said": "11.2.4",
+  "first": "11.2.4",
+  "ibi": "adhuc autem",
+  "broad": false,
+  "arg": true,
+  "lectio": "11.2",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1060a13",
+  "from_how": "cue"
+ },
+ {
+  "id": "M4:2.1.1.2.1.a2.q1.2",
+  "parent": "M4:2.1.1.2.1.a2",
+  "en": "Second question that follows",
+  "la": "movet aliam quaestionem",
+  "said": "11.2.5",
+  "first": "11.2.5",
+  "ibi": "si autem",
+  "broad": false,
+  "arg": true,
+  "lectio": "11.2",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 14,
+  "from": "1060a19",
   "from_how": "cue"
  },
  {
@@ -28788,13 +29230,17 @@
  {
   "id": "M4:2.2.2.2.1.2.2.3.1.1",
   "parent": "M4:2.2.2.2.1.2.2.3.1",
-  "en": "First way of sameness by proportion: the causes",
+  "en": "First way",
   "la": "Prima pars dividitur in duas partes, secundum quod duos modos assignat",
   "said": "12.4.10",
   "first": "12.4.10",
   "ibi": null,
   "lectio": "12.4",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 17,
   "from": "1070b22",
   "from_how": "child"
@@ -28931,13 +29377,17 @@
  {
   "id": "M4:2.2.2.2.1.2.2.3.1.2",
   "parent": "M4:2.2.2.2.1.2.2.3.1",
-  "en": "Second way of sameness by proportion: act and potency",
+  "en": "Second way",
   "la": "Secunda incipit",
   "said": "12.4.10",
   "first": "12.4.23",
   "ibi": "amplius autem alio modo",
   "lectio": "12.4",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 17,
   "from": "1071a3",
   "from_how": "cue"

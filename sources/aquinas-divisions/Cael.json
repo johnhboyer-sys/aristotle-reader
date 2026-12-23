@@ -1396,8 +1396,42 @@
   "broad": false,
   "arg": true,
   "depth": 9,
-  "from": "271b28",
+  "from": "272a5",
+  "from_how": "child"
+ },
+ {
+  "id": "2.1.2.1.2.1.1.2.a1.q1.1",
+  "parent": "2.1.2.1.2.1.1.2.a1",
+  "en": "Proof of the conditional: an infinite body as not able to be moved circularly",
+  "la": "Primo ergo probat conditionalem",
+  "said": "1.9.7",
+  "first": "1.9.7",
+  "ibi": null,
+  "broad": false,
+  "lectio": "1.9",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 10,
+  "from": "272a5",
   "from_how": "parent"
+ },
+ {
+  "id": "2.1.2.1.2.1.1.2.a1.q1.2",
+  "parent": "2.1.2.1.2.1.1.2.a1",
+  "en": "Destruction of the consequent: the heaven as moved circularly",
+  "la": "probat destructionem consequentis",
+  "said": "1.9.8",
+  "first": "1.9.8",
+  "ibi": "caelum autem videmus",
+  "broad": false,
+  "lectio": "1.9",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 10,
+  "from": "272a5",
+  "from_how": "cue"
  },
  {
   "id": "2.1.2.1.2.1.1.2.a2",
@@ -1472,6 +1506,40 @@
   "arg": true,
   "depth": 9,
   "from": "272b28",
+  "from_how": "cue"
+ },
+ {
+  "id": "2.1.2.1.2.1.1.2.a6.q1.1",
+  "parent": "2.1.2.1.2.1.1.2.a6",
+  "en": "The argument leading to the impossible",
+  "la": "primo ducendo ad impossibile hoc modo",
+  "said": "1.11.3",
+  "first": "1.11.3",
+  "ibi": null,
+  "broad": false,
+  "lectio": "1.11",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 10,
+  "from": "272b28",
+  "from_how": "parent"
+ },
+ {
+  "id": "2.1.2.1.2.1.1.2.a6.q1.2",
+  "parent": "2.1.2.1.2.1.1.2.a6",
+  "en": "The argument converted into a direct proof",
+  "la": "format rationem e converso, ut sit probatio ostensiva",
+  "said": "1.11.4",
+  "first": "1.11.4",
+  "ibi": "est autem et convertibiliter",
+  "broad": false,
+  "lectio": "1.11",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 10,
+  "from": "273a1",
   "from_how": "cue"
  },
  {
@@ -1720,13 +1788,17 @@
  {
   "id": "2.1.2.1.2.1.2.2.2.1.2.2.1",
   "parent": "2.1.2.1.2.1.2.2.2.1.2.2",
-  "en": "First objection: the lesser heaviness as not measuring the greater",
+  "en": "First objection",
   "la": "primo primam",
   "said": "1.12.7",
   "first": "1.12.7",
   "ibi": null,
   "lectio": "1.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "273b15",
   "from_how": "child"
@@ -1764,13 +1836,17 @@
  {
   "id": "2.1.2.1.2.1.2.2.2.1.2.2.2",
   "parent": "2.1.2.1.2.1.2.2.2.1.2.2",
-  "en": "Second objection: the parts taken as unequal in magnitude",
+  "en": "Second objection",
   "la": "secundo secundam",
   "said": "1.12.7",
   "first": "1.12.9",
   "ibi": "nec utique magnitudinem",
   "lectio": "1.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "273b23",
   "from_how": "cue"
@@ -2619,13 +2695,17 @@
  {
   "id": "2.1.2.2.2.1.1.1.1",
   "parent": "2.1.2.2.2.1.1.1",
-  "en": "First argument: from natural and violent motion and rest",
+  "en": "First argument",
   "la": "Circa primum ponit tres rationes",
   "said": "1.16.2",
   "first": "1.16.3",
   "ibi": null,
   "lectio": "1.16",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "276a27",
   "from_how": "child"
@@ -2689,13 +2769,17 @@
  {
   "id": "2.1.2.2.2.1.1.1.2",
   "parent": "2.1.2.2.2.1.1.1",
-  "en": "Second argument: from the same nature of the bodies in every world",
+  "en": "Second argument",
   "la": "secunda incipit ibi",
   "said": "1.16.2",
   "first": "1.16.6",
   "ibi": "adhuc necesse",
   "lectio": "1.16",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "276a30",
   "from_how": "cue"
@@ -2773,13 +2857,17 @@
  {
   "id": "2.1.2.2.2.1.1.1.3",
   "parent": "2.1.2.2.2.1.1.1",
-  "en": "Third argument: from motion to places one in number",
+  "en": "Third argument",
   "la": "tertia ibi",
   "said": "1.16.2",
   "first": "1.17.1",
   "ibi": "sed adhuc",
   "lectio": "1.17",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "276b26",
   "from_how": "cue"
@@ -3113,13 +3201,17 @@
  {
   "id": "2.1.2.2.2.2.1.2.1",
   "parent": "2.1.2.2.2.2.1.2",
-  "en": "First syllogism: the heaven as a form in matter",
+  "en": "First syllogism",
   "la": "quorum primum primo ponit",
   "said": "1.19.3",
   "first": "1.19.3",
   "ibi": null,
   "lectio": "1.19",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "278a10",
   "from_how": "child"
@@ -3169,13 +3261,17 @@
  {
   "id": "2.1.2.2.2.2.1.2.2",
   "parent": "2.1.2.2.2.2.1.2",
-  "en": "Second syllogism: a form in matter as found in many",
+  "en": "Second syllogism",
   "la": "secundo secundum",
   "said": "1.19.3",
   "first": "1.19.7",
   "ibi": "quorum autem est forma quaedam",
   "lectio": "1.19",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 9,
   "from": "278a15",
   "from_how": "cue"
@@ -5497,13 +5593,17 @@
  {
   "id": "2.2.1.1.1.1.2.3.1.1",
   "parent": "2.2.1.1.1.1.2.3.1",
-  "en": "Exclusion of the fable of Atlas holding up the heaven",
+  "en": "First opinion",
   "la": "Quarum prima est fabularis",
   "said": "2.1.8",
   "first": "2.1.8",
   "ibi": null,
   "lectio": "2.1",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "284a24",
   "from_how": "parent"
@@ -5511,13 +5611,17 @@
  {
   "id": "2.2.1.1.1.1.2.3.1.2",
   "parent": "2.2.1.1.1.1.2.3.1",
-  "en": "Exclusion of Empedocles's opinion: the heaven kept up by the speed of its whirl",
+  "en": "Second opinion",
   "la": "excludit opinionem Empedoclis",
   "said": "2.1.9",
   "first": "2.1.9",
   "ibi": "neque propter circumgyrationem",
   "lectio": "2.1",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "284a24",
   "from_how": "cue"
@@ -5525,13 +5629,17 @@
  {
   "id": "2.2.1.1.1.1.2.3.1.3",
   "parent": "2.2.1.1.1.1.2.3.1",
-  "en": "Exclusion of Plato's opinion: the heaven kept in motion by a soul",
+  "en": "Third opinion",
   "la": "excludit tertiam opinionem, quae est Platonis",
   "said": "2.1.10",
   "first": "2.1.10",
   "ibi": "sed adhuc neque ab anima",
   "lectio": "2.1",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "284a27",
   "from_how": "cue"
@@ -5806,13 +5914,17 @@
  {
   "id": "2.2.1.1.1.2.1.1.2.3.1",
   "parent": "2.2.1.1.1.2.1.1.2.3",
-  "en": "First fault: two of six positions given the heaven, the rest left out",
+  "en": "First way",
   "la": "Primus autem modus est",
   "said": "2.2.8",
   "first": "2.2.8",
   "ibi": null,
   "lectio": "2.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "285a10",
   "from_how": "parent"
@@ -5820,13 +5932,17 @@
  {
   "id": "2.2.1.1.1.2.1.1.2.3.2",
   "parent": "2.2.1.1.1.2.1.1.2.3",
-  "en": "Second fault: the more principal positions left out",
+  "en": "Second way",
   "la": "Secundum modum ponit",
   "said": "2.2.9",
   "first": "2.2.9",
   "ibi": "nihil minus",
   "lectio": "2.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "285a10",
   "from_how": "cue"
@@ -5894,13 +6010,17 @@
  {
   "id": "2.2.1.1.1.2.1.1.2.3.3",
   "parent": "2.2.1.1.1.2.1.1.2.3",
-  "en": "Third fault: right and left put in all things",
+  "en": "Third way",
   "la": "Tertium modum ponit",
   "said": "2.2.13",
   "first": "2.2.13",
   "ibi": "et quia haec",
   "lectio": "2.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "285a22",
   "from_how": "cue"
@@ -6287,6 +6407,76 @@
   "from_how": "cue"
  },
  {
+  "id": "2.2.1.1.1.2.2.3.1.a3.q1.1",
+  "parent": "2.2.1.1.1.2.2.3.1.a3",
+  "en": "Statement of the third conditional",
+  "la": "Et primo proponit quod intendit",
+  "said": "2.4.7",
+  "first": "2.4.7",
+  "ibi": null,
+  "broad": false,
+  "lectio": "2.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "286a22",
+  "from_how": "parent"
+ },
+ {
+  "id": "2.2.1.1.1.2.2.3.1.a3.q1.2",
+  "parent": "2.2.1.1.1.2.2.3.1.a3",
+  "en": "Proof of the third conditional",
+  "la": "probat hoc duabus rationibus",
+  "said": "2.4.7",
+  "first": "2.4.7",
+  "ibi": "contrariorum enim",
+  "broad": false,
+  "lectio": "2.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "286a23",
+  "from_how": "cue"
+ },
+ {
+  "id": "2.2.1.1.1.2.2.3.1.a3.q1.2.q1.1",
+  "parent": "2.2.1.1.1.2.2.3.1.a3.q1.2",
+  "en": "First argument",
+  "la": "Quarum prima talis est",
+  "said": "2.4.7",
+  "first": "2.4.7",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "2.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 12,
+  "from": "286a23",
+  "from_how": "parent"
+ },
+ {
+  "id": "2.2.1.1.1.2.2.3.1.a3.q1.2.q1.2",
+  "parent": "2.2.1.1.1.2.2.3.1.a3.q1.2",
+  "en": "Second argument",
+  "la": "Secundam rationem ponit",
+  "said": "2.4.8",
+  "first": "2.4.8",
+  "ibi": "et privatione",
+  "broad": false,
+  "arg": true,
+  "lectio": "2.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 12,
+  "from": "286a25",
+  "from_how": "cue"
+ },
+ {
   "id": "2.2.1.1.1.2.2.3.1.a4",
   "parent": "2.2.1.1.1.2.2.3.1",
   "en": "Fourth conditional",
@@ -6314,6 +6504,42 @@
   "arg": true,
   "depth": 10,
   "from": "286a31",
+  "from_how": "cue"
+ },
+ {
+  "id": "2.2.1.1.1.2.2.3.1.a5.q1.1",
+  "parent": "2.2.1.1.1.2.2.3.1.a5",
+  "en": "First argument",
+  "la": "Quarum prima est",
+  "said": "2.4.10",
+  "first": "2.4.10",
+  "ibi": null,
+  "broad": false,
+  "arg": true,
+  "lectio": "2.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "286a31",
+  "from_how": "parent"
+ },
+ {
+  "id": "2.2.1.1.1.2.2.3.1.a5.q1.2",
+  "parent": "2.2.1.1.1.2.2.3.1.a5",
+  "en": "Second argument",
+  "la": "Secundam rationem ponit",
+  "said": "2.4.11",
+  "first": "2.4.11",
+  "ibi": "adhuc autem",
+  "broad": false,
+  "arg": true,
+  "lectio": "2.4",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "286a34",
   "from_how": "cue"
  },
  {
@@ -6913,13 +7139,17 @@
  {
   "id": "2.2.1.1.2.2.2.1",
   "parent": "2.2.1.1.2.2.2",
-  "en": "First argument: from the form of circular motion",
+  "en": "First argument",
   "la": "Quarum prima sumitur ex ipsa forma motus circularis",
   "said": "2.8.3",
   "first": "2.8.3",
   "ibi": null,
   "lectio": "2.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "288a17",
   "from_how": "parent"
@@ -6927,13 +7157,17 @@
  {
   "id": "2.2.1.1.2.2.2.2",
   "parent": "2.2.1.1.2.2.2",
-  "en": "Second argument: from mover and moved together",
+  "en": "Second argument",
   "la": "Secundam rationem ponit",
   "said": "2.8.7",
   "first": "2.8.7",
   "ibi": "adhuc quoniam omne",
   "lectio": "2.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "288a27",
   "from_how": "cue"
@@ -6941,13 +7175,17 @@
  {
   "id": "2.2.1.1.2.2.2.3",
   "parent": "2.2.1.1.2.2.2",
-  "en": "Third argument: from the moved alone",
+  "en": "Third argument",
   "la": "Hic ponit tertiam rationem, quae sumitur solum ex parte mobilis",
   "said": "2.9.1",
   "first": "2.9.1",
   "ibi": null,
   "lectio": "2.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "288a17",
   "from_how": "parent"
@@ -6955,13 +7193,17 @@
  {
   "id": "2.2.1.1.2.2.2.4",
   "parent": "2.2.1.1.2.2.2",
-  "en": "Fourth argument: from the mover",
+  "en": "Fourth argument",
   "la": "Quartam rationem ponit",
   "said": "2.9.3",
   "first": "2.9.3",
   "ibi": "adhuc autem et irrationabile",
   "lectio": "2.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "288b22",
   "from_how": "cue"
@@ -7223,13 +7465,17 @@
  {
   "id": "2.2.1.2.1.2.1.1",
   "parent": "2.2.1.2.1.2.1",
-  "en": "First argument: from the comparison of stars and circles",
+  "en": "First argument",
   "la": "Quarum prima sumitur per comparationem stellarum ad orbes",
   "said": "2.11.1",
   "first": "2.11.1",
   "ibi": null,
   "lectio": "2.11",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "289b4",
   "from_how": "child"
@@ -7307,13 +7553,17 @@
  {
   "id": "2.2.1.2.1.2.1.2",
   "parent": "2.2.1.2.1.2.1",
-  "en": "Second argument: from the spherical figure of the stars",
+  "en": "Second argument",
   "la": "hic ponit rationem secundam, quae sumitur ex figura stellarum",
   "said": "2.12.1",
   "first": "2.12.1",
   "ibi": null,
   "lectio": "2.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "289b4",
   "from_how": "parent"
@@ -7377,13 +7627,17 @@
  {
   "id": "2.2.1.2.1.2.1.3",
   "parent": "2.2.1.2.1.2.1",
-  "en": "Third argument: from the stars having no organs of progressive motion",
+  "en": "Third argument",
   "la": "hic ponit ad idem tertiam rationem",
   "said": "2.13.1",
   "first": "2.13.1",
   "ibi": null,
   "lectio": "2.13",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "289b4",
   "from_how": "parent"
@@ -7770,13 +8024,17 @@
  {
   "id": "2.2.1.2.2.1.2.1",
   "parent": "2.2.1.2.2.1.2",
-  "en": "First question: why the planets nearer the first sphere are not moved by more motions",
+  "en": "First question",
   "la": "movet dubitationes duas",
   "said": "2.17.2",
   "first": "2.17.2",
   "ibi": null,
   "lectio": "2.17",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "292a3",
   "from_how": "child"
@@ -7812,13 +8070,17 @@
  {
   "id": "2.2.1.2.2.1.2.2",
   "parent": "2.2.1.2.2.1.2",
-  "en": "Second question: why many stars in the first sphere and one in each other",
+  "en": "Second question",
   "la": "quarum secunda incipit ibi",
   "said": "2.17.2",
   "first": "2.17.7",
   "ibi": "et hoc itaque",
   "lectio": "2.17",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "292a10",
   "from_how": "cue"
@@ -8335,13 +8597,17 @@
  {
   "id": "2.2.2.2.1.1.2.1",
   "parent": "2.2.2.2.1.1.2",
-  "en": "First opinion: the earth moved about the middle",
+  "en": "First opinion",
   "la": "Et ponit duas opiniones",
   "said": "2.21.1",
   "first": "2.21.1",
   "ibi": null,
   "lectio": "2.21",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "293b23",
   "from_how": "child"
@@ -8392,13 +8658,17 @@
  {
   "id": "2.2.2.2.1.1.2.2",
   "parent": "2.2.2.2.1.1.2",
-  "en": "Second opinion: the earth in the middle, wound about the axis",
+  "en": "Second opinion",
   "la": "quarum secundam ponit ibi",
   "said": "2.21.1",
   "first": "2.21.5",
   "ibi": "quidam autem et positam",
   "lectio": "2.21",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "293b30",
   "from_how": "cue"
@@ -8457,8 +8727,42 @@
   "broad": false,
   "arg": true,
   "depth": 9,
-  "from": "294a1",
+  "from": "294a3",
+  "from_how": "child"
+ },
+ {
+  "id": "2.2.2.2.1.1.3.2.a1.q1.1",
+  "parent": "2.2.2.2.1.1.3.2.a1",
+  "en": "The first argument from the straight line that cuts the sun",
+  "la": "Quarum prima est quod faciunt argumentum",
+  "said": "2.21.7",
+  "first": "2.21.7",
+  "ibi": null,
+  "broad": false,
+  "lectio": "2.21",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 10,
+  "from": "294a3",
   "from_how": "parent"
+ },
+ {
+  "id": "2.2.2.2.1.1.3.2.a1.q1.2",
+  "parent": "2.2.2.2.1.1.3.2.a1",
+  "en": "Exclusion of the first argument",
+  "la": "Hoc autem argumentum excludit",
+  "said": "2.21.7",
+  "first": "2.21.7",
+  "ibi": "non attendentes",
+  "broad": false,
+  "lectio": "2.21",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 10,
+  "from": "294a3",
+  "from_how": "cue"
  },
  {
   "id": "2.2.2.2.1.1.3.2.a2",
@@ -8534,13 +8838,17 @@
  {
   "id": "2.2.2.2.1.2.3.1",
   "parent": "2.2.2.2.1.2.3",
-  "en": "First solution: the earth rooted without end below",
+  "en": "First solution",
   "la": "ponit quinque solutiones",
   "said": "2.22.4",
   "first": "2.22.4",
   "ibi": null,
   "lectio": "2.22",
-  "broad": true,
+  "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "294a24",
   "from_how": "child"
@@ -8576,13 +8884,17 @@
  {
   "id": "2.2.2.2.1.2.3.2",
   "parent": "2.2.2.2.1.2.3",
-  "en": "Second solution: the earth floating on water, Thales's",
+  "en": "Second solution",
   "la": "Secunda incipit ibi",
   "said": "2.22.4",
   "first": "2.22.6",
   "ibi": "hi autem in aqua",
   "lectio": "2.22",
-  "broad": true,
+  "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "294a28",
   "from_how": "cue"
@@ -8677,13 +8989,17 @@
  {
   "id": "2.2.2.2.1.2.3.3",
   "parent": "2.2.2.2.1.2.3",
-  "en": "Third solution: the earth borne up by air, Anaximenes's",
+  "en": "Third solution",
   "la": "tertia ibi",
   "said": "2.22.4",
   "first": "2.23.1",
   "ibi": "Anaximenes autem",
   "lectio": "2.23",
-  "broad": true,
+  "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "294b13",
   "from_how": "cue"
@@ -8764,13 +9080,17 @@
  {
   "id": "2.2.2.2.1.2.3.4",
   "parent": "2.2.2.2.1.2.3",
-  "en": "Fourth solution: the earth held by the whirl of the heaven, Empedocles's",
+  "en": "Fourth solution",
   "la": "quarta ibi",
   "said": "2.22.4",
   "first": "2.24.1",
   "ibi": "quoniam autem manet",
   "lectio": "2.24",
-  "broad": true,
+  "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "295a14",
   "from_how": "cue"
@@ -8907,13 +9227,17 @@
  {
   "id": "2.2.2.2.1.2.3.5",
   "parent": "2.2.2.2.1.2.3",
-  "en": "Fifth solution: the earth's like relation to every part of the heaven",
+  "en": "Fifth solution",
   "la": "quinta ibi",
   "said": "2.22.4",
   "first": "2.25.1",
   "ibi": "sunt autem quidam",
   "lectio": "2.25",
-  "broad": true,
+  "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 8,
   "from": "295b10",
   "from_how": "cue"
@@ -9135,13 +9459,17 @@
  {
   "id": "2.2.2.2.2.1.1.1.3.1",
   "parent": "2.2.2.2.2.1.1.1.3",
-  "en": "First argument: circular motion as violent to the earth, and so not everlasting",
+  "en": "First argument",
   "la": "In quarum prima accipit hoc pro principio",
   "said": "2.26.2",
   "first": "2.26.2",
   "ibi": null,
   "lectio": "2.26",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "296a27",
   "from_how": "parent"
@@ -9149,13 +9477,17 @@
  {
   "id": "2.2.2.2.2.1.1.1.3.2",
   "parent": "2.2.2.2.2.1.1.1.3",
-  "en": "Second argument: every body moved circularly as moved by more than one motion",
+  "en": "Second argument",
   "la": "Secundam rationem ponit",
   "said": "2.26.3",
   "first": "2.26.3",
   "ibi": "adhuc omnia",
   "lectio": "2.26",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "296a34",
   "from_how": "cue"
@@ -9163,13 +9495,17 @@
  {
   "id": "2.2.2.2.2.1.1.1.3.3",
   "parent": "2.2.2.2.2.1.1.1.3",
-  "en": "Third argument: from the natural motion of the earth and its parts to the middle",
+  "en": "Third argument",
   "la": "Tertiam rationem ponit",
   "said": "2.26.4",
   "first": "2.26.4",
   "ibi": "adhuc autem latio",
   "lectio": "2.26",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "296b6",
   "from_how": "cue"
@@ -9261,13 +9597,17 @@
  {
   "id": "2.2.2.2.2.1.1.1.3.4",
   "parent": "2.2.2.2.2.1.1.1.3",
-  "en": "Fourth argument: heavy things thrown up falling to the same place",
+  "en": "Fourth argument",
   "la": "Quartam rationem ponit",
   "said": "2.26.8",
   "first": "2.26.8",
   "ibi": "et quia vi proiecta",
   "lectio": "2.26",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "296b23",
   "from_how": "cue"
@@ -9412,6 +9752,40 @@
   "arg": true,
   "depth": 10,
   "from": "297a30",
+  "from_how": "cue"
+ },
+ {
+  "id": "2.2.2.2.2.2.1.1.3.a2.q1.1",
+  "parent": "2.2.2.2.2.2.1.1.3.a2",
+  "en": "Statement of the second objection",
+  "la": "Et primo ponit ipsam obviationem",
+  "said": "2.27.6",
+  "first": "2.27.6",
+  "ibi": null,
+  "broad": false,
+  "lectio": "2.27",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "297a30",
+  "from_how": "parent"
+ },
+ {
+  "id": "2.2.2.2.2.2.1.1.3.a2.q1.2",
+  "parent": "2.2.2.2.2.2.1.1.3.a2",
+  "en": "Solution to the second objection",
+  "la": "Secundo ponit solutionem",
+  "said": "2.27.7",
+  "first": "2.27.7",
+  "ibi": "videre autem",
+  "broad": false,
+  "lectio": "2.27",
+  "fixed": [
+   "1A"
+  ],
+  "depth": 11,
+  "from": "297b2",
   "from_how": "cue"
  },
  {
@@ -9960,13 +10334,17 @@
  {
   "id": "2.3.2.1.1.1.2.1.2.2.2.1",
   "parent": "2.3.2.1.1.1.2.1.2.2.2",
-  "en": "First argument: heavy bodies from weightless points",
+  "en": "First argument",
   "la": "ponit speciales rationes ad improbandum positionem praedictam",
   "said": "3.3.6",
   "first": "3.3.6",
   "ibi": null,
   "lectio": "3.3",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "299a30",
   "from_how": "child"
@@ -10105,13 +10483,17 @@
  {
   "id": "2.3.2.1.1.1.2.1.2.2.2.2",
   "parent": "2.3.2.1.1.1.2.1.2.2.2",
-  "en": "Second argument: surfaces joined only by lines",
+  "en": "Second argument",
   "la": "hic ponit secundam rationem",
   "said": "3.4.1",
   "first": "3.4.1",
   "ibi": null,
   "lectio": "3.4",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "299a25",
   "from_how": "parent"
@@ -10119,13 +10501,17 @@
  {
   "id": "2.3.2.1.1.1.2.1.2.2.2.3",
   "parent": "2.3.2.1.1.1.2.1.2.2.2",
-  "en": "Third argument: the heavier body as made of more surfaces",
+  "en": "Third argument",
   "la": "ponit tertiam rationem",
   "said": "3.4.4",
   "first": "3.4.4",
   "ibi": "adhuc si quidem",
   "lectio": "3.4",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "299b23",
   "from_how": "cue"
@@ -10133,13 +10519,17 @@
  {
   "id": "2.3.2.1.1.1.2.1.2.2.2.4",
   "parent": "2.3.2.1.1.1.2.1.2.2.2",
-  "en": "Fourth argument: all magnitude able to be taken away",
+  "en": "Fourth argument",
   "la": "ponit quartam rationem",
   "said": "3.4.5",
   "first": "3.4.5",
   "ibi": "totaliter autem accidit",
   "lectio": "3.4",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "300a7",
   "from_how": "cue"
@@ -10147,13 +10537,17 @@
  {
   "id": "2.3.2.1.1.1.2.1.2.2.2.5",
   "parent": "2.3.2.1.1.1.2.1.2.2.2",
-  "en": "Fifth argument: time likewise taken away",
+  "en": "Fifth argument",
   "la": "ponit quintam rationem",
   "said": "3.4.6",
   "first": "3.4.6",
   "ibi": "adhuc autem",
   "lectio": "3.4",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "300a12",
   "from_how": "cue"

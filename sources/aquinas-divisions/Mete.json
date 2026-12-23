@@ -854,13 +854,17 @@
  {
   "id": "2.2.1.1.2.2.3.2.2.3.2.1.1",
   "parent": "2.2.1.1.2.2.3.2.2.3.2.1",
-  "en": "First cause: motion",
+  "en": "First cause",
   "la": "Prima dividitur in duas, secundum duas causas quas assignat",
   "said": "1.5.5",
   "first": "1.5.5",
   "ibi": null,
   "lectio": "1.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "341a19",
   "from_how": "child"
@@ -910,13 +914,17 @@
  {
   "id": "2.2.1.1.2.2.3.2.2.3.2.1.2",
   "parent": "2.2.1.1.2.2.3.2.2.3.2.1",
-  "en": "Second cause, proper to the sun: the surrounding air set on fire",
+  "en": "Second cause",
   "la": "secunda incipit ibi",
   "said": "1.5.5",
   "first": "1.5.8",
   "ibi": "et quia ambiens",
   "lectio": "1.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "341a30",
   "from_how": "cue"
@@ -1946,13 +1954,17 @@
  {
   "id": "2.2.1.1.3.1.3.2.1.1",
   "parent": "2.2.1.1.3.1.3.2.1",
-  "en": "The opinion that the Milky Way is the path of a star, and its refutation",
+  "en": "First opinion",
   "la": "Prima dividitur in tres, secundum tres opiniones quas ponit",
   "said": "1.12.1",
   "first": "1.12.2",
   "ibi": null,
   "lectio": "1.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "345a18",
   "from_how": "child"
@@ -1988,13 +2000,17 @@
  {
   "id": "2.2.1.1.3.1.3.2.1.2",
   "parent": "2.2.1.1.3.1.3.2.1",
-  "en": "Anaxagoras's opinion: the light of stars unseen by the sun, and its refutation",
+  "en": "Second opinion",
   "la": "secunda incipit ibi",
   "said": "1.12.1",
   "first": "1.12.4",
   "ibi": "qui autem circa Anaxagoram",
   "lectio": "1.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "345a25",
   "from_how": "cue"
@@ -2060,13 +2076,17 @@
  {
   "id": "2.2.1.1.3.1.3.2.1.3",
   "parent": "2.2.1.1.3.1.3.2.1",
-  "en": "The opinion that the Milky Way is a reflection of sight to the sun, and its refutation",
+  "en": "Third opinion",
   "la": "tertia ibi",
   "said": "1.12.1",
   "first": "1.12.7",
   "ibi": "amplius autem est tertia",
   "lectio": "1.12",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "345b9",
   "from_how": "cue"
@@ -2664,13 +2684,17 @@
  {
   "id": "2.2.1.1.3.2.1.2.2.2.2.1",
   "parent": "2.2.1.1.3.2.1.2.2.2.2",
-  "en": "First difficulty: hail most in spring and autumn, least in winter",
+  "en": "First difficulty",
   "la": "Et proponit duas difficultates circa generationem grandinis",
   "said": "1.15.2",
   "first": "1.15.2",
   "ibi": null,
   "lectio": "1.15",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "347b34",
   "from_how": "parent"
@@ -2678,13 +2702,17 @@
  {
   "id": "2.2.1.1.3.2.1.2.2.2.2.2",
   "parent": "2.2.1.1.3.2.1.2.2.2.2",
-  "en": "Second difficulty: no time for water to freeze aloft",
+  "en": "Second difficulty",
   "la": "secundam ponit ibi",
   "said": "1.15.2",
   "first": "1.15.3",
   "ibi": "inconveniens autem",
   "lectio": "1.15",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 12,
   "from": "348a4",
   "from_how": "cue"
@@ -4216,13 +4244,17 @@
  {
   "id": "2.2.1.2.1.1.2.2.2.2.3.1.1",
   "parent": "2.2.1.2.1.1.2.2.2.2.3.1",
-  "en": "Objection to the opinion that the sea was generated once: no cause of saltness",
+  "en": "First opinion",
   "la": "prosequitur de salsedine maris secundum tres opiniones philosophorum naturalium",
   "said": "2.5.1",
   "first": "2.5.2",
   "ibi": null,
   "lectio": "2.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "357a15",
   "from_how": "parent"
@@ -4230,13 +4262,17 @@
  {
   "id": "2.2.1.2.1.1.2.2.2.2.3.1.2",
   "parent": "2.2.1.2.1.1.2.2.2.2.3.1",
-  "en": "Objection to the opinion that earth mixed in makes the sea salt",
+  "en": "Second opinion",
   "la": "prosequitur secundam opinionem",
   "said": "2.5.3",
   "first": "2.5.3",
   "ibi": "at vero et quicumque terram",
   "lectio": "2.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "357a15",
   "from_how": "cue"
@@ -4244,13 +4280,17 @@
  {
   "id": "2.2.1.2.1.1.2.2.2.2.3.1.3",
   "parent": "2.2.1.2.1.1.2.2.2.2.3.1",
-  "en": "Refutation of Empedocles's opinion that the sea is the sweat of the earth",
+  "en": "Third opinion",
   "la": "improbat tertiam opinionem tribus rationibus",
   "said": "2.5.4",
   "first": "2.5.4",
   "ibi": "similiter autem derisibile",
   "lectio": "2.5",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 13,
   "from": "357a24",
   "from_how": "cue"

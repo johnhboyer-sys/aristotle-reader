@@ -3132,13 +3132,17 @@
  {
   "id": "2.1.2.1.2.2.2.2.2.2.1",
   "parent": "2.1.2.1.2.2.2.2.2.2",
-  "en": "Thales's example",
+  "en": "First example",
   "la": "subiungit duo exempla",
   "said": "1.9.13",
   "first": "1.9.13",
   "ibi": null,
   "lectio": "1.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "1259a19",
   "from_how": "child"
@@ -3174,13 +3178,17 @@
  {
   "id": "2.1.2.1.2.2.2.2.2.2.2",
   "parent": "2.1.2.1.2.2.2.2.2.2",
-  "en": "The example from Sicily",
+  "en": "Second example",
   "la": "quorum secundum incipit ibi, in Sicilia autem",
   "said": "1.9.13",
   "first": "1.9.15",
   "ibi": "in Sicilia autem",
   "lectio": "1.9",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "1259a23",
   "from_how": "cue"
@@ -5695,6 +5703,10 @@
   "ibi": null,
   "lectio": "2.8",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "1266b28",
   "from_how": "parent"
@@ -5710,6 +5722,10 @@
   "lectio": "2.8",
   "broad": false,
   "unsure": "a listed argument with its own two parts, so kept as a part",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "1266b28",
   "from_how": "cue"
@@ -7599,13 +7615,17 @@
  {
   "id": "2.2.1.2.1.2.3.3.2.2.1",
   "parent": "2.2.1.2.1.2.3.3.2.2",
-  "en": "Election of rulers for wealth",
+  "en": "First, about the election of rulers for wealth",
   "la": "Et hoc quantum ad duo",
   "said": "2.16.5",
   "first": "2.16.5",
   "ibi": null,
   "lectio": "2.16",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "1273a31",
   "from_how": "child"
@@ -7699,13 +7719,17 @@
  {
   "id": "2.2.1.2.1.2.3.3.2.2.2",
   "parent": "2.2.1.2.1.2.3.3.2.2",
-  "en": "Many offices held by one man",
+  "en": "Second, about many offices held by one man",
   "la": "quorum secundum ponit ibi, pravum autem utique",
   "said": "2.16.5",
   "first": "2.16.8",
   "ibi": "pravum autem utique",
   "lectio": "2.16",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 11,
   "from": "1273b8",
   "from_how": "cue"
@@ -8248,6 +8272,10 @@
   "lectio": "3.2",
   "broad": false,
   "unsure": "doubts kept as parts, not listed: the fourth has parts of its own",
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1275b34",
   "from_how": "parent"
@@ -8262,6 +8290,10 @@
   "ibi": "equidem cum hoc",
   "lectio": "3.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1275b34",
   "from_how": "parent"
@@ -8276,6 +8308,10 @@
   "ibi": "de eo autem quod est iuste",
   "lectio": "3.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1276a6",
   "from_how": "cue"
@@ -8290,6 +8326,10 @@
   "ibi": "videtur autem sermo",
   "lectio": "3.2",
   "broad": false,
+  "arg": true,
+  "fixed": [
+   "1A"
+  ],
   "depth": 10,
   "from": "1276a17",
   "from_how": "cue"

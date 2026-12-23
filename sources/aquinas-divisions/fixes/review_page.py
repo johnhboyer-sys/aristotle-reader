@@ -58,13 +58,21 @@ def lines(ops, nodes):
 
 
 def main():
-    findings = load('findings.json')
+    findings, answers = load('findings.json'), {e['take'] for e in load('applied.json')}
+    out_of_play = []
+    for f in findings:   # a question already answered: the steps that now hold, or none
+        for k in f.get('when', {}):
+            if set(k.split('+')) <= answers and f['verdict'] != 'question':
+                f['ops'] = f['when'][k]
+                if not f['ops']:
+                    out_of_play.append(f['finding'])
+        f['when'] = {k: v for k, v in f.get('when', {}).items() if not {x[0] for x in k.split('+')} & {a[0] for a in answers if a[1:].isalpha()}}
     review = {f['n']: f for f in json.load(open(HERE.parent / 'review/findings.json', encoding='utf-8'))}
     cards = []
     for work, title in WORKS:
         nodes = {n['id']: n for n in json.load(open(HERE.parent / f'{work}.json', encoding='utf-8'))}
         for f in findings:
-            if f['work'] != work or f['verdict'] == 'question':
+            if f['work'] != work or f['verdict'] == 'question' or f['finding'] in out_of_play:
                 continue
             r = review[f['finding']]
             la, seen = [[r['key'], r['la']]], r['la']
@@ -80,14 +88,14 @@ def main():
                           'gone': [FALLS[k] for k, v in f.get('when', {}).items() if not v]})
     waiting = [f['finding'] for f in findings if f['verdict'] == 'question' and not f.get('question')]
     settled = sum(1 for f in findings if f['verdict'] == 'question')
-    if waiting or len(cards) + settled != len(findings):
+    if waiting or len(cards) + settled + len(out_of_play) != len(findings):
         sys.exit(f'{len(findings)} findings, and {len(cards)} cards + {settled} settled by a question')
     out = HERE.parent / 'page/review'
     out.mkdir(parents=True, exist_ok=True)
     (out / 'cards.json').write_text(json.dumps({'cards': cards}, ensure_ascii=False, separators=(',', ':')),
                                     encoding='utf-8')
     (out / 'index.html').write_text((HERE / 'review-template.html').read_text(encoding='utf-8'), encoding='utf-8')
-    print(f'{settled} findings wait on a question; {len(cards)} cards, '
+    print(f'{settled} findings belong to a question, {out_of_play} fell away with an answer; {len(cards)} cards, '
           f'{sum(1 for c in cards if c["group"] == "judge")} of them to judge; {(out / "cards.json").stat().st_size} bytes')
 
 
