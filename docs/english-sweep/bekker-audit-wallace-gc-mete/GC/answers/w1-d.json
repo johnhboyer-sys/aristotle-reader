@@ -1,0 +1,446 @@
+[
+ {
+  "n": "314a1",
+  "i": 0,
+  "w": "Our next task is",
+  "rule": "R3",
+  "why": "column start, count 0/46: the chapter's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "314a10",
+  "i": 130,
+  "w": "to assert that coming-to-be",
+  "rule": "R1",
+  "why": "φάναι is 'to assert'; ἀνάγκη 'are bound' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "314a15",
+  "i": 197,
+  "w": "as 'being altered'",
+  "rule": "R1",
+  "why": "τῷ ἀλλοιοῦσθαι is 'as being altered'; no sentence end, no earlier words after it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "314a20",
+  "i": 255,
+  "w": "marrow and everything else",
+  "rule": "R1",
+  "why": "μυελόν is 'marrow'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "314a25",
+  "i": 316,
+  "w": "the views of the",
+  "rule": "R1",
+  "why": "λέγοντες is 'the views'; R7 own 7, earlier 3 (seem diametrically opposed): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "314b1",
+  "i": 386,
+  "w": "is according to them",
+  "rule": "R3",
+  "why": "382 + round(1/4 x 15) = 386",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "314b5",
+  "i": 455,
+  "w": "must maintain that 'alteration'",
+  "rule": "R6",
+  "why": "διαφέρειν τὴν ἀλλοίωσιν begins at 'alteration'; its clause opens at 'must maintain', the governing verb understood with διαφέρειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "314b10",
+  "i": 530,
+  "w": "and ii that they",
+  "rule": "R1",
+  "why": "καὶ ὅτι is 'and (ii) that'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "314b25",
+  "i": 726,
+  "w": "hard and the same",
+  "rule": "R2",
+  "why": "σκληρόν is 'hard'; nothing of the line before follows, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315a1",
+  "i": 797,
+  "w": "'alteration' then the substratum",
+  "rule": "R3",
+  "why": "792 + round(3/25 x 42) = 797",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315a5",
+  "i": 848,
+  "w": "For he denies that",
+  "rule": "R6",
+  "why": "οὔ φησιν is 'he denies'; the clause opens on 'For', this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315a15",
+  "i": 1004,
+  "w": "their qualities And to",
+  "rule": "R2",
+  "why": "τοῖς πάθεσιν is 'their qualities'; no earlier words follow, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315a20",
+  "i": 1092,
+  "w": "Are we to regard",
+  "rule": "R1",
+  "why": "θετέον is 'Are we to regard'; R7 own 6 or more, earlier 2-3 (as original real): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315a25",
+  "i": 1183,
+  "w": "prior to it in",
+  "rule": "R1",
+  "why": "πρότερα is 'prior'; 'and' is the line before's καὶ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315a35",
+  "i": 152,
+  "w": "Democritus however does seem",
+  "rule": "R5",
+  "why": "one closing word (Δημοκρίτου) and 20 words of the line before follow it; Οὗτος is 'Democritus'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315b1",
+  "i": 167,
+  "w": "also to be distinguished",
+  "rule": "R3",
+  "why": "152 + round(8/13 x 25) = 167",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315b5",
+  "i": 249,
+  "w": "of 'action' or 'passion'",
+  "rule": "R1",
+  "why": "τοῦ ποιεῖν is 'of action'; 'e.g.' is the line before's οἷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315b10",
+  "i": 305,
+  "w": "in the appearance and",
+  "rule": "R1",
+  "why": "ἐν τῷ φαίνεσθαι is 'in the appearance'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315b15",
+  "i": 360,
+  "w": "and Comedy are both",
+  "rule": "R1",
+  "why": "καὶ κωμῳδία; R7 own 4 (and Comedy are composed), earlier 3 (of the same): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315b20",
+  "i": 421,
+  "w": "If on the one",
+  "rule": "R1",
+  "why": "Εἰ μέν opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315b25",
+  "i": 499,
+  "w": "in dealing with all",
+  "rule": "R1",
+  "why": "τούτων πάντων is 'in dealing with all these difficulties'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "315b35",
+  "i": 626,
+  "w": "if one 'transposes' the",
+  "rule": "R6",
+  "why": "the clause of τροπῇ καὶ διαθιγῇ opens with μετακινοῦντα, 'if one transposes'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316a1",
+  "i": 639,
+  "w": "of the figures' as",
+  "rule": "R3",
+  "why": "611 + round(20/24 x 34) = 639",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316a5",
+  "i": 710,
+  "w": "diminishes our power of",
+  "rule": "R1",
+  "why": "Αἴτιον τοῦ ἐπ' ἔλαττον is 'diminishes'; 'Lack of experience' is the next line's ἡ ἀπειρία",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316a10",
+  "i": 783,
+  "w": "The rival treatments of",
+  "rule": "R5",
+  "why": "one closing word (ῥᾷον, 'too ready') with 9 words of the line before after it; the next clause opens at 'The rival treatments'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316a15",
+  "i": 860,
+  "w": "to suppose that a",
+  "rule": "R1",
+  "why": "εἴ τις θείη is 'to suppose'; 'For' is the line before's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316a25",
+  "i": 1033,
+  "w": "something not divided whereas",
+  "rule": "R1",
+  "why": "τι is 'something'; 'there will be' is the line before's ἔσται, so R6 fails",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316b1",
+  "i": 1210,
+  "w": "as it were-is extracted",
+  "rule": "R3",
+  "why": "1195 + round(8/25 x 47) = 1210",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316b5",
+  "i": 1271,
+  "w": "a magnitude should consist",
+  "rule": "R2",
+  "why": "μέγεθος εἶναι is 'a magnitude should consist'; R7 own 4, earlier 2 (of, not), and too little follows: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316b10",
+  "i": 1349,
+  "w": "a piece of wood",
+  "rule": "R1",
+  "why": "τὸ ξύλον; R7 own 7, earlier 4 (I put it together): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316b25",
+  "i": 1597,
+  "w": "at any and every",
+  "rule": "R2",
+  "why": "καθ' ὁτιοῦν σημεῖον; nothing of the line before follows, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "316b30",
+  "i": 1672,
+  "w": "the process of dividing",
+  "rule": "R1",
+  "why": "κατὰ μέρος διαιροῦντι is 'the process of dividing ... part by part'; a clause start after the bracket",
+  "free": false,
+  "objection": {
+   "i": 1668,
+   "w": "Hence it is urged",
+   "why": "'Hence' is this line's own δή and opens the sentence; only the supplied 'it is urged' stands between"
+  }
+ },
+ {
+  "n": "317a1",
+  "i": 1750,
+  "w": "believed to establish the",
+  "rule": "R3",
+  "why": "1744 + round(5/11 x 14) = 1750",
+  "free": false,
+  "objection": {
+   "i": 1755,
+   "w": "of atomic magnitudes we",
+   "why": "the fraction falls inside the line before's 'believed to establish the necessity'; the line's own words resume at 'of atomic magnitudes' (R7: own 4, earlier 7)"
+  }
+ },
+ {
+  "n": "317a15",
+  "i": 2009,
+  "w": "division takes place through",
+  "rule": "R1",
+  "why": "διαίρεσιν γενέσθαι; R7 own 3, earlier 3 (through and through): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317a20",
+  "i": 2091,
+  "w": "the whole error lies",
+  "rule": "R2",
+  "why": "σφάλλεται πάντα is 'the whole error lies'; no earlier words follow, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317a25",
+  "i": 2162,
+  "w": "When then the change",
+  "rule": "R1",
+  "why": "Ὅταν opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317a30",
+  "i": 2241,
+  "w": "clearer in the sequel",
+  "rule": "R2",
+  "why": "δῆλον is 'clearer'; 'will become' is the line before's ἔσται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317a32",
+  "i": 0,
+  "w": "Now that we have",
+  "rule": "R1",
+  "why": "the line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317a35",
+  "i": 48,
+  "w": "and ill out of",
+  "rule": "R1",
+  "why": "καὶ κάμνον is 'and ill'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317b1",
+  "i": 56,
+  "w": "being big and big",
+  "rule": "R3",
+  "why": "0 + round(37/46 x 70) = 56",
+  "free": false,
+  "objection": {
+   "i": 59,
+   "w": "big out of being-small",
+   "why": "the fraction falls inside the line before's phrase 'out of being big and'; μέγα ἐκ μικροῦ begins at the second 'big'"
+  }
+ },
+ {
+  "n": "317b5",
+  "i": 117,
+  "w": "not-beautiful but unqualified coming-to-be",
+  "rule": "R1",
+  "why": "μὴ καλοῦ is 'not-beautiful'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317b10",
+  "i": 204,
+  "w": "e g we cannot",
+  "rule": "R1",
+  "why": "οἷον is 'e.g.', the second part of the run 'either-e'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317b20",
+  "i": 380,
+  "w": "out of what potentially",
+  "rule": "R1",
+  "why": "ἐκ δυνάμει ὄντος; 'whether' is the line before's εἴτ', so R6 fails; R7 own 10, earlier 9: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317b25",
+  "i": 467,
+  "w": "the thing that is",
+  "rule": "R2",
+  "why": "τὸ φθειρόμενον comes first of the line's words; 'into which' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "317b35",
+  "i": 648,
+  "w": "of the perpetuity of",
+  "rule": "R1",
+  "why": "τοῦ γένεσιν ἀεὶ εἶναι is 'of the perpetuity of coming-to-be'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318a1",
+  "i": 663,
+  "w": "Cause' in this connexion",
+  "rule": "R3",
+  "why": "column start, count 0/20: the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318a5",
+  "i": 725,
+  "w": "always being moved And",
+  "rule": "R2",
+  "why": "κινούμενον ἀεί; no earlier words follow, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318a10",
+  "i": 802,
+  "w": "passing-away and coming-to-be never",
+  "rule": "R1",
+  "why": "φθορὰ καὶ γένεσις; 'due that' is the line before's δι' ἣν",
+  "free": false,
+  "objection": null
+ }
+]

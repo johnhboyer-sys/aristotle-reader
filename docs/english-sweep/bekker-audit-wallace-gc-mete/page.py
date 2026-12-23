@@ -24,7 +24,7 @@ for K in WORKS:
     fst = {k: c['greek'][0][0] for k, c in C[K].items()}
     for r in R[K]:
         b = r['better']
-        if r['how'] == 'unsettled': q = card(K, r, [r['i'], r['at']], [r['other']['i'], r['other']['w']]); g = 'split'; q['why'] = 'split'
+        if r['how'] == 'unsettled': q = card(K, r, [r['i'], r['at']], [r['other']['i'], r['other']['w']]); g = 'split'; q['tr'] += ' · readers split'
         elif b and abs(b['i'] - r['i']) > 2: q = card(K, r, [r['i'], r['at']], [b['i'], b['w']]); g = 'open' if fst[r['chapter']] == r['n'] else r['rule'] if r['rule'] in ('R4', 'R5') else 'one'
         else: continue
         q['g'] = g; far[q['id']] = abs(q['a'][0] - q['b'][0]); cards.setdefault(g, []).append(q)
@@ -32,7 +32,7 @@ closing = json.load(open(f'{H}/r5.json')); nR4 = sum(r['rule'] == 'R4' for K in 
 ask = lambda i, t, x, o: dict(id='rule-' + i, rule=t, text=x, opts=o)
 Q = {'R4': ask('R4', 'R4: the line’s opening words come late', f"The rule uses the sentence fraction. It fixed {nR4} numbers here. On {len(cards['R4'])} of them the fraction fell in another line’s English or inside a phrase. Where that happens, put the number:", [['own', 'Where the line’s own English starts'], ['fraction', 'On the fraction, as now'], ['each', 'Ask each time']]),
      'R5': ask('R5', 'R5: three or four words close the last sentence', f"The rule uses the sentence fraction. There are {closing['lines']} such lines here. On {closing['bad']} a reader found the fraction bad, nearly always because it fell in the line before. Put the number:", [['next', 'On the next clause'], ['fraction', 'On the fraction, as now'], ['each', 'Ask each time']]),
-     'open': ask('open', 'The line that opens a chapter', f"On {len(cards['open'])} chapters R1 lands a few words in, because the translator adds an opening. Put the number:", [['first', 'On the chapter’s first word'], ['rules', 'Where the rules put it'], ['each', 'Ask each time']])}
+     'open': ask('open', 'The line that opens a chapter', "In three chapters of the Meteorology the translator adds an opening, so R1 lands a few words in. The readers put two of the three on the first word (338a20, 342b25) and split on the third, below. Put the number:", [['first', 'On the chapter’s first word'], ['rules', 'Where the rules put it'], ['each', 'Ask each time']])}
 D = []
 for g in ('R4', 'R5', 'open', 'split', 'one'):
     if g in Q: D.append(Q[g])
@@ -43,7 +43,7 @@ def sub(a, b, k=1):
     assert s.count(a) == k, (s.count(a), a[:80]); s = s.replace(a, b)
 T = 'Bekker ticks — Wallace, Joachim, Webster'; sub('Bekker ticks — Smith, De anima', T, 2)
 s = re.sub(r'<meta name="claude:search" content="[^"]*">', f'<meta name="claude:search" content="A ruling page of {n} cards and three questions on the rules. Each card is a Greek line of the De anima, On Generation and Corruption or the Meteorology beside its English, with two marked places where the line could begin. The reader picks one or taps another word.">', s)
-s = re.sub(r'<p class="foot" style="margin:10px 0 0">.*?</p>', '<p class="foot" style="margin:10px 0 0">A is where the rules put it. B is where the AI readers put it. Tap a Greek word for its parse and definition.</p>', s, flags=re.S)
+s = re.sub(r'<p class="foot" style="margin:10px 0 0">.*?</p>', '<p class="foot" style="margin:10px 0 0">A is where the rules put it. B is where the AI readers would put it. Where the readers split, A and B are their two places. Tap a Greek word for its parse and definition.</p>', s, flags=re.S)
 s = re.sub(r'/\* first word of the scan.*?\*/\n', '', s, flags=re.S); s = re.sub(r'const SCAN = .*?;\n', '', s, flags=re.S)
 sub("""(i === SCAN[c.id] ? '<span class="mk P">Scan</span>' : '') + """, ''); sub('.mk.P{color:var(--ink);background:var(--bg)}', '')
 sub('0 / 10', f'0 / {len(D)}')

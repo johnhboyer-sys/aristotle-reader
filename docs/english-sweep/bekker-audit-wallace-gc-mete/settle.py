@@ -14,7 +14,7 @@ def answers(pat):
     for f in sorted(glob.glob(f'{R}/answers/{pat}')): Y.update({x['n']: x for x in json.load(open(f))})
     return Y
 third = answers('t*-c.json'); need = {t['bekker'] for t in T if F[t['bekker']]['third']}; assert need <= set(third), ('a number that needs a third reader has none', need - set(third))
-D, E = answers('[xyz]*-d.json'), answers('[xyz]*-e.json'); Z = answers('z*-c.json'); wait = []           # the reread after the first end check
+D, E = answers('[w-z]*-d.json'), answers('[w-z]*-e.json'); Z, Z2 = answers('z1-c.json'), answers('z2-c.json'); wait = []           # the reread after the first end check
 def carry(V, script):
     near = lambda v: [q for q in V if abs(q['i'] - v['i']) <= 2]; best = max(V, key=lambda v: (len(near(v)), sum(q['i'] == v['i'] for q in V), v['i'] == script)); rest = [q for q in V if q not in near(best)]
     return best, len(near(best)), (max(rest, key=lambda v: (sum(abs(q['i'] - v['i']) <= 2 for q in rest), v['i'] == script)) if rest else None)
@@ -39,12 +39,17 @@ for t in T:
         if n not in E: wait.append(n)
         else: V = [vote(q) for q in (a, b, D[n], E[n])]; y, k_, second = carry(V, t['rules']); how = 'three of four' if k_ >= 3 else 'unsettled'; split = second
     if n in Z:                                    # the split turned on R7: a decider counted its words one by one (R7-COUNT.md)
-        y = Z[n]; how = 'R7 counted' if y['settled'] else 'unsettled'; split = None if y['settled'] else y['better']; y = y if y['settled'] else dict(y, better=None)
+        most = y                                  # where most readers put it
+        if n in Z2 and abs(Z2[n]['i'] - Z[n]['i']) > 2:          # one counter went against most readers, and a second counter does not follow it
+            y = dict(Z2[n], settled=abs(Z2[n]['i'] - most['i']) <= 2, better=dict(i=Z[n]['i'], w=Z[n]['w'], why=Z[n]['why']))
+            if y['settled']: y['better'] = None
+        else: y = Z[n]
+        how = 'R7 counted' if y['settled'] else 'unsettled'; split = None if y['settled'] else y['better']; y = y if y['settled'] else dict(y, better=None)
         if n in wait: wait.remove(n)
     if how in ('three of five', 'three of four', 'R7 counted') and not y.get('better') and n in third and third[n].get('better') and abs(third[n]['i'] - y['i']) <= 2: y = dict(y, better=third[n]['better'])
     if n in FIX: y = FIX[n]; how = y.get('how', 'end check')
     assert agrees(C[k]['words'], y['i'], low(y['w'])), (n, y['i'], y['w'])
-    rows.append(dict(n=n, chapter=k, i=y['i'], half=part(k, y['i'], y['w']), rule=y['rule'], how=how, why=y['why'], better=y.get('better'), free=[a['free'], b['free']], readers=rd + [q[n]['i'] for q in (third, D, E) if n in q], other=split and dict(i=split['i'], w=split['w'], rule=split.get('rule'), why=split.get('why')), sent=x['third'], script=t['rules'], script_rule=t['by'], script1=t['rules1'], now=t['now'], stored=t['stored'], greek=t['greek'], words=' '.join(C[k]['words'][y['i']:y['i'] + 6])))
+    rows.append(dict(n=n, chapter=k, i=y['i'], half=part(k, y['i'], y['w']), rule=y['rule'], how=how, why=y['why'], better=y.get('better'), free=[a['free'], b['free']], readers=rd + [q[n]['i'] for q in (third, D, E, Z, Z2) if n in q], other=split and dict(i=split['i'], w=split['w'], rule=split.get('rule'), why=split.get('why')), sent=x['third'], script=t['rules'], script_rule=t['by'], script1=t['rules1'], now=t['now'], stored=t['stored'], greek=t['greek'], words=' '.join(C[k]['words'][y['i']:y['i'] + 6])))
 if wait: print('  a fourth reader is needed on:', wait); json.dump(wait, open(f'{R}/wait.json', 'w'))
 bad = []; ns = [r['n'] for r in rows]; cur = {str(e['bekker']) for e in yaml.safe_load(open(f"sources/{w_['dir']}/anchors.yaml", encoding='utf-8'))}; ch = lambda k: not B or k[0] in B
 where = {l: k for k in C for l, *_ in C[k]['greek'] if ch(k)}; miss = {n for n in cur if n in where} - set(ns)

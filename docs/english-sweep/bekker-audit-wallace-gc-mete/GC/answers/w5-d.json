@@ -1,0 +1,451 @@
+[
+ {
+  "n": "330b10",
+  "i": 163,
+  "w": "assert there is one",
+  "rule": "R1",
+  "why": "'one only ... assert' opens the line; 'those who' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "330b25",
+  "i": 385,
+  "w": "and so on with",
+  "rule": "R6",
+  "why": "the line's first words, back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "330b30",
+  "i": 450,
+  "w": "either out of ice",
+  "rule": "R1",
+  "why": "'neither out of ice'; 'nothing' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331a1",
+  "i": 521,
+  "w": "and more like blends",
+  "rule": "R3",
+  "why": "505 + round(13/16 x 20) = 521",
+  "free": false,
+  "objection": {
+   "i": 525,
+   "w": "And further the members",
+   "why": "the fraction falls inside 'intermediates and more like blends', the line before's; after it comes this line's next sentence"
+  }
+ },
+ {
+  "n": "331a5",
+  "i": 587,
+  "w": "by cold rather than",
+  "rule": "R1",
+  "why": "'cold rather than moist', back over 'by'; 'Water' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331a7",
+  "i": 0,
+  "w": "It has been established",
+  "rule": "R1",
+  "why": "the chapter's opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331a10",
+  "i": 46,
+  "w": "the qualities of the",
+  "rule": "R1",
+  "why": "'the qualities of the objects of touch'; 'in respect to' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331a15",
+  "i": 119,
+  "w": "all involve a contrariety",
+  "rule": "R1",
+  "why": "the line's first words; 'the elements' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331a20",
+  "i": 190,
+  "w": "It is evident therefore",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331a25",
+  "i": 272,
+  "w": "but slow between those",
+  "rule": "R6",
+  "why": "the clause opens with this line's own 'slow'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331a30",
+  "i": 343,
+  "w": "the hot be overcome",
+  "rule": "R1",
+  "why": "own 2 (the hot), earlier 2 (be overcome): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331a35",
+  "i": 411,
+  "w": "cold and dry-so",
+  "rule": "R1",
+  "why": "the line's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331b1",
+  "i": 435,
+  "w": "cold and dry Fire",
+  "rule": "R3",
+  "why": "424 + round(11/23 x 23) = 435",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331b5",
+  "i": 491,
+  "w": "of Air into Earth",
+  "rule": "R1",
+  "why": "the line's first words; 'and' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331b10",
+  "i": 554,
+  "w": "if Water and Earth",
+  "rule": "R1",
+  "why": "'So too' renders the adverb of the line before; the line's 'if' follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331b15",
+  "i": 622,
+  "w": "the cold of the",
+  "rule": "R1",
+  "why": "'the cold of the Water ... passed-away' are the line's first words; 'when' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331b20",
+  "i": 705,
+  "w": "the hot of the",
+  "rule": "R1",
+  "why": "'the hot of the Air ... passed-away' are the line's first words; 'when' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331b25",
+  "i": 781,
+  "w": "For flame is par",
+  "rule": "R6",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "331b35",
+  "i": 921,
+  "w": "Hence too it clearly",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332a1",
+  "i": 967,
+  "w": "stated that all the",
+  "rule": "R3",
+  "why": "965 + round(1/15 x 27) = 967",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332a10",
+  "i": 91,
+  "w": "it is Water as",
+  "rule": "R1",
+  "why": "'is Water' with its subject; 'that' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332a15",
+  "i": 187,
+  "w": "this contrary therefore will",
+  "rule": "R5",
+  "why": "one closing word ('it will do so'), nine words of the line before between it and the next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332a20",
+  "i": 270,
+  "w": "they all originate But",
+  "rule": "R2",
+  "why": "'they all' closes the previous sentence, too little between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332a25",
+  "i": 348,
+  "w": "as some thinkers assert",
+  "rule": "R1",
+  "why": "the line's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332a35",
+  "i": 492,
+  "w": "the elements' will inevitably",
+  "rule": "R6",
+  "why": "the clause is this line's, 'the elements' being the supplied subject of 'be two'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332b1",
+  "i": 514,
+  "w": "and inseparable from them",
+  "rule": "R3",
+  "why": "498 + round(7/9 x 20) = 514",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332b5",
+  "i": 573,
+  "w": "to one another cannot",
+  "rule": "R2",
+  "why": "own 3 (to one another), earlier 2 (cannot occur): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332b10",
+  "i": 662,
+  "w": "Nor can a 'middle-element'",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332b20",
+  "i": 811,
+  "w": "Now if when A",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332b25",
+  "i": 881,
+  "w": "into Water for it",
+  "rule": "R2",
+  "why": "the line's first words close the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "332b30",
+  "i": 954,
+  "w": "the moist for these",
+  "rule": "R2",
+  "why": "the line's first word closes the clause before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333a1",
+  "i": 1050,
+  "w": "A and F Let",
+  "rule": "R3",
+  "why": "1032 + round(10/12 x 21) = 1050",
+  "free": false,
+  "objection": {
+   "i": 1053,
+   "w": "Let K then belong",
+   "why": "the fraction falls inside the list 'E W A and F', the line before's; this line's sentence begins just after it"
+  }
+ },
+ {
+  "n": "333a5",
+  "i": 1117,
+  "w": "will belong not only",
+  "rule": "R1",
+  "why": "'belong ... to Q' opens the line; 'another contrariety' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333a10",
+  "i": 1208,
+  "w": "and indeed even more",
+  "rule": "R1",
+  "why": "the line's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333a15",
+  "i": 1285,
+  "w": "vice versa hence they",
+  "rule": "R2",
+  "why": "'vice versa' stands for the line's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333a20",
+  "i": 49,
+  "w": "all not only equal",
+  "rule": "R2",
+  "why": "'all ... equal' closes the quotation; 'these' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333a25",
+  "i": 138,
+  "w": "a pint of Water",
+  "rule": "R1",
+  "why": "own 4 (a pint of Water), earlier 2 (e.g.): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333a35",
+  "i": 292,
+  "w": "A further objection to",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333b1",
+  "i": 310,
+  "w": "increase by addition For",
+  "rule": "R3",
+  "why": "292 + round(10/12 x 21) = 310",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333b5",
+  "i": 365,
+  "w": "For the things which",
+  "rule": "R6",
+  "why": "'For' and 'come-to-be' are this line's; the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333b25",
+  "i": 704,
+  "w": "to have defined or",
+  "rule": "R1",
+  "why": "the line's first word; 'either' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "333b35",
+  "i": 859,
+  "w": "have absolutely no movement",
+  "rule": "R2",
+  "why": "own 1 (have), earlier 3, but only two words ('or rest') would follow in that sentence: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "334a1",
+  "i": 879,
+  "w": "For though Strife",
+  "rule": "R3",
+  "why": "the line opens the sentence, fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "334a5",
+  "i": 943,
+  "w": "'sank down upon the",
+  "rule": "R6",
+  "why": "R1 gives 'upon the Earth'; the clause opens with the line's own 'sank down'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "334a10",
+  "i": 1024,
+  "w": "An additional paradox is",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "334a15",
+  "i": 0,
+  "w": "The discussion of these",
+  "rule": "R1",
+  "why": "the chapter's opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "334a20",
+  "i": 94,
+  "w": "bricks come-to-be out of",
+  "rule": "R1",
+  "why": "'bricks ... a wall' are the line's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "334a25",
+  "i": 185,
+  "w": "But flesh too presumably",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "334a30",
+  "i": 262,
+  "w": "juxtaposed each to each",
+  "rule": "R2",
+  "why": "the line's first words close the sentence before",
+  "free": false,
+  "objection": null
+ }
+]

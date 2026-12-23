@@ -415,6 +415,7 @@ false
 1079,
 1079,
 1079,
+1079,
 1079
 ],
 "other": null,
@@ -650,7 +651,9 @@ false
 1779,
 1779,
 1764,
-1779
+1779,
+1764,
+1764
 ],
 "other": null,
 "sent": [
@@ -860,7 +863,9 @@ false
 406,
 428,
 406,
-406
+406,
+428,
+428
 ],
 "other": null,
 "sent": [
@@ -1304,11 +1309,11 @@ false
 {
 "n": "405a25",
 "chapter": "1.2",
-"i": 1624,
+"i": 1636,
 "half": 0,
-"rule": "R1",
+"rule": "R7",
 "how": "R7 counted",
-"why": "own 6 (that of movement belonging to it), earlier 6 (as being of the subtlest nature): stays; R5 fails, only 6 words of the line before",
+"why": "R5 fails (only 6 earlier words between); own 4 (that of movement belonging), 'to it' supplied, earlier 6 (as being of the subtlest nature): moves",
 "better": null,
 "free": [
 false,
@@ -1319,6 +1324,8 @@ false
 1636,
 1624,
 1636,
+1636,
+1624,
 1636
 ],
 "other": null,
@@ -1331,8 +1338,8 @@ false
 "now": 1630,
 "stored": true,
 "greek": "κινητικὸν εἶναι. καὶ Ἡράκλειτος δὲ τὴν ἀρχὴν εἶναί φησι",
-"words": "that of movement belonging to it",
-"at": "that of movement belonging to it as being"
+"words": "Heraclitus also identifies the soul with",
+"at": "Heraclitus also identifies the soul with his principle"
 },
 {
 "n": "405a30",
@@ -1721,7 +1728,8 @@ false
 "readers": [
 318,
 318,
-313
+313,
+318
 ],
 "other": null,
 "sent": [],
@@ -1958,7 +1966,9 @@ false
 1051,
 1051,
 1045,
-1045
+1045,
+1051,
+1051
 ],
 "other": null,
 "sent": [
@@ -2597,7 +2607,9 @@ false
 465,
 465,
 450,
-459
+459,
+450,
+450
 ],
 "other": null,
 "sent": [
@@ -2972,6 +2984,7 @@ false
 "readers": [
 1582,
 1582,
+1571,
 1571
 ],
 "other": null,
@@ -5278,7 +5291,9 @@ false
 449,
 449,
 456,
-449
+449,
+441,
+441
 ],
 "other": null,
 "sent": [
@@ -5850,11 +5865,11 @@ false
 {
 "n": "416a25",
 "chapter": "2.4",
-"i": 1096,
+"i": 1107,
 "half": 0,
-"rule": "R1",
-"how": "R7 counted",
-"why": "own 6 (e g health from sickness; does, with 'take'), earlier 5 (but the change, not always): stays",
+"rule": "R7",
+"how": "unsettled",
+"why": "own 5 (e. g. health from sickness), earlier 6 (but the change does not always, for ἀλλ' οὐ πάντα with γίνεται understood): moves; if 'the change' is counted as supplied it would stay",
 "better": null,
 "free": [
 false,
@@ -5865,9 +5880,16 @@ false
 1110,
 1107,
 1110,
-1096
+1096,
+1096,
+1107
 ],
-"other": null,
+"other": {
+"i": 1096,
+"w": "e g health from",
+"rule": null,
+"why": "own 6 (e g health from sickness; does, with 'take'), earlier 5 (but the change, not always): stays"
+},
 "sent": [
 "script elsewhere"
 ],
@@ -5877,8 +5899,8 @@ false
 "now": 1104,
 "stored": true,
 "greek": "ποσά, οἷον ὑγιὲς ἐκ κάμνοντος. φαίνεται δ' οὐδ' ἐκεῖνα τὸν",
-"words": "e g health from sickness but",
-"at": "e. g. health from sickness, but the change"
+"words": "take the form of a quantitative",
+"at": "take the form of a quantitative increase. But"
 },
 {
 "n": "416a30",
@@ -7012,6 +7034,7 @@ false
 400,
 400,
 397,
+397,
 397
 ],
 "other": {
@@ -7307,7 +7330,8 @@ false
 1099,
 1099,
 1099,
-1109
+1109,
+1099
 ],
 "other": null,
 "sent": [
@@ -7401,7 +7425,8 @@ false
 0,
 4,
 4,
-0
+0,
+4
 ],
 "other": {
 "i": 0,
@@ -8520,7 +8545,8 @@ false
 14,
 14,
 28,
-28
+28,
+14
 ],
 "other": null,
 "sent": [
@@ -9145,7 +9171,8 @@ false
 952,
 952,
 958,
-958
+958,
+952
 ],
 "other": null,
 "sent": [
@@ -9352,7 +9379,9 @@ false
 1442,
 1447,
 1442,
-1442
+1442,
+1447,
+1447
 ],
 "other": null,
 "sent": [
@@ -10727,7 +10756,8 @@ false
 95,
 87,
 87,
-87
+87,
+95
 ],
 "other": {
 "i": 87,
@@ -11889,6 +11919,7 @@ false
 312,
 312,
 312,
+312,
 312
 ],
 "other": null,
@@ -12385,7 +12416,8 @@ false
 719,
 748,
 719,
-719
+719,
+748
 ],
 "other": {
 "i": 719,
@@ -13604,6 +13636,7 @@ false
 131,
 131,
 131,
+131,
 131
 ],
 "other": null,
@@ -13665,7 +13698,9 @@ false
 264,
 269,
 269,
-264
+264,
+269,
+269
 ],
 "other": null,
 "sent": [
@@ -14101,7 +14136,9 @@ false
 345,
 345,
 338,
-338
+338,
+345,
+345
 ],
 "other": null,
 "sent": [

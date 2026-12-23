@@ -1,0 +1,455 @@
+[
+ {
+  "n": "318a15",
+  "i": 874,
+  "w": "'what is not' is",
+  "rule": "R1",
+  "why": "τὸ δὲ μὴ ὂν opens on the second 'what is not'; 'and' is only δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318a20",
+  "i": 954,
+  "w": "That is impossible",
+  "rule": "R5",
+  "why": "one word (ὑπολείπει) closes the sentence and over 8 words of the line before stand between; goes to τοῦτο γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318a30",
+  "i": 1094,
+  "w": "of this but a",
+  "rule": "R1",
+  "why": "first τουδί is 'this', stepping back over 'of'; own words fill the stretch up to the later τουδί, so R7 does not move it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318a35",
+  "i": 1190,
+  "w": "'comes-to-be-learned' not 'comes-to-be'",
+  "rule": "R1",
+  "why": "ἐπιστήμονα γίνεσθαι is 'comes-to-be-learned'; no earlier line's words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318b1",
+  "i": 1201,
+  "w": "into those which signify",
+  "rule": "R3",
+  "why": "3/19 of the 36 words 1195-1230 is 6",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318b5",
+  "i": 1258,
+  "w": "the coming-to-be of Earth",
+  "rule": "R1",
+  "why": "γῆς γένεσις is 'the coming-to-be of Earth'; 'whilst' is ἡ δέ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318b15",
+  "i": 1441,
+  "w": "constitutive differences signify more",
+  "rule": "R1",
+  "why": "διαφοραί is the line's earliest English; 'whose' is ἧς of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318b20",
+  "i": 1523,
+  "w": "there is a change",
+  "rule": "R1",
+  "why": "μεταβάλλῃ is 'there is a change'; 'when' is ὅταν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "318b30",
+  "i": 1683,
+  "w": "things are commonly said",
+  "rule": "R1",
+  "why": "τὰ φθειρόμενα is 'things'; 'explains why' is διό of the line before; a later line's word follows at once",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319a1",
+  "i": 1746,
+  "w": "out of which and",
+  "rule": "R3",
+  "why": "9/39 of the 52 words 1734-1785 is 12",
+  "free": false,
+  "objection": {
+   "i": 1763,
+   "w": "is or is not",
+   "why": "the fraction falls on 'out of which', the English of 319a2 (ἐξ ἧς); the line opens εἶναι ἢ τῷ μή, 'is or is not'"
+  }
+ },
+ {
+  "n": "319a5",
+  "i": 1821,
+  "w": "For at present we",
+  "rule": "R5",
+  "why": "two words (νῦν τρόπον) close the sentence, with 'where two things ... another' of the line before after them; goes to the next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319a10",
+  "i": 1881,
+  "w": "is said to 'come-to-be-learned'",
+  "rule": "R1",
+  "why": "λέγεται is 'is said'; the words after are mostly own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319a15",
+  "i": 1958,
+  "w": "one of the two",
+  "rule": "R7",
+  "why": "λέγεται is 'we speak', own 2, but the words after it up to 'in' are the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319a20",
+  "i": 2033,
+  "w": "it is such as",
+  "rule": "R1",
+  "why": "μεταβλητικόν ἐστι is 'is such as to change', stepping back over 'it'; 'because' is ὅτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319b1",
+  "i": 2283,
+  "w": "of one another",
+  "rule": "R3",
+  "why": "11/16 of the 30 words 2262-2291 is 21",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319b6",
+  "i": 0,
+  "w": "Next we must state",
+  "rule": "R6",
+  "why": "chapter opening, all the sentence's opening is this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319b10",
+  "i": 47,
+  "w": "of each of these",
+  "rule": "R1",
+  "why": "ἑκατέρου τούτων; own 4, earlier 1 ('occurs'): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319b15",
+  "i": 118,
+  "w": "nothing perceptible persists",
+  "rule": "R1",
+  "why": "μὴ ὑπομένοντος αἰσθητοῦ τινός; 'But when' is the line before's; own words outnumber earlier: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319b20",
+  "i": 198,
+  "w": "water comes-to-be out of",
+  "rule": "R1",
+  "why": "ὕδωρ γένηται; 'as when' is οἷον ὅταν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "319b25",
+  "i": 281,
+  "w": "Suppose e g that",
+  "rule": "R1",
+  "why": "οἷον is 'Suppose, e.g.'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320a1",
+  "i": 421,
+  "w": "an 'accident' in any",
+  "rule": "R3",
+  "why": "30/41 of the 64 words 374-437 is 47",
+  "free": false,
+  "objection": {
+   "i": 412,
+   "w": "persists of which the",
+   "why": "the fraction falls inside 'or an accident', nine words after the line's opening ὑπομένῃ, 'persists'"
+  }
+ },
+ {
+  "n": "320a5",
+  "i": 483,
+  "w": "of 'contrarieties' of some",
+  "rule": "R1",
+  "why": "ἐναντιώσεών τινων; nothing of the line before follows it, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320a8",
+  "i": 0,
+  "w": "We must explain",
+  "rule": "R6",
+  "why": "chapter opening; the clause opens with λοιπὸν εἰπεῖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320a10",
+  "i": 20,
+  "w": "and the process of",
+  "rule": "R1",
+  "why": "καὶ φθίνει is among the first three words and comes before 'each'; own words outnumber 'the things that grow': stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320a15",
+  "i": 97,
+  "w": "both growth and 'alteration'",
+  "rule": "R1",
+  "why": "ἀμφότερα is 'both', second part of the run",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320a20",
+  "i": 168,
+  "w": "For that which is",
+  "rule": "R6",
+  "why": "φερόμενον is 'which is being moved'; the clause opens with 'For', γάρ of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320a25",
+  "i": 254,
+  "w": "the parts of the",
+  "rule": "R1",
+  "why": "τὰ τοῦ φθίνοντος; only 5 words of the line before follow, so no R5; own 6, earlier 5: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320a30",
+  "i": 336,
+  "w": "though potentially magnitude",
+  "rule": "R6",
+  "why": "δυνάμει μέν is 'potentially'; the clause opens with 'though', μέν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320b1",
+  "i": 415,
+  "w": "the matter is 'separate'",
+  "rule": "R3",
+  "why": "1/19 of the 31 words 413-443 is 2",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320b10",
+  "i": 573,
+  "w": "water as in a",
+  "rule": "R5",
+  "why": "three words (τὴν ὕλην αὐτοῦ) close the sentence and 9 words of the line before follow; 22/25 of the 44 words 534-577 is 39",
+  "free": false,
+  "objection": {
+   "i": 578,
+   "w": "This is impossible For",
+   "why": "the fraction falls inside 'contained in the water as in a vessel', all the line before's; just after it is the turn to Ἀπείρους γάρ"
+  }
+ },
+ {
+  "n": "320b15",
+  "i": 672,
+  "w": "us to regard the",
+  "rule": "R1",
+  "why": "θετέον is 'us to regard', well before 'points'; most of the line's English follows it, so no R4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320b25",
+  "i": 862,
+  "w": "Qualities are in their",
+  "rule": "R1",
+  "why": "τὰ πάθη; 'unless' is εἰ μή of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "320b30",
+  "i": 934,
+  "w": "as such or in",
+  "rule": "R1",
+  "why": "ὅλως is 'as such or in general'; nothing of the line before follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321a1",
+  "i": 1006,
+  "w": "of our inquiry",
+  "rule": "R3",
+  "why": "5/20 of the 39 words 996-1034 is 10",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321a10",
+  "i": 1162,
+  "w": "neither is it open",
+  "rule": "R1",
+  "why": "οὐδ' οὕτως ἐνδέχεται; 'But' is Ἀλλὰ μήν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321a15",
+  "i": 1248,
+  "w": "and to that which",
+  "rule": "R1",
+  "why": "καὶ τῷ φθαρέντι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321a20",
+  "i": 1320,
+  "w": "of the growing magnitude",
+  "rule": "R1",
+  "why": "τοῦ αὐξανομένου μεγέθους; own 4, earlier 3 ('is made bigger'): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321a25",
+  "i": 1392,
+  "w": "though the quality",
+  "rule": "R1",
+  "why": "Ἀλλ' ἔνθα μὲν τὸ πάθος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321a35",
+  "i": 1562,
+  "w": "viz of the food",
+  "rule": "R1",
+  "why": "οἷον τῆς τροφῆς; own 4, earlier 2 ('does not'): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321b1",
+  "i": 1589,
+  "w": "in volume We say",
+  "rule": "R3",
+  "why": "20/25 of the 56 words 1544-1599 is 45",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321b5",
+  "i": 1646,
+  "w": "on the other hand",
+  "rule": "R5",
+  "why": "one word (τοῦτο, 'Flesh') closes the sentence, with the line before's English after it; goes to ᾧ δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321b10",
+  "i": 1735,
+  "w": "when it has undergone",
+  "rule": "R1",
+  "why": "τοῦτο παθόν, among the first three words, comes first; 'but' is Ἀλλ' of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321b20",
+  "i": 1893,
+  "w": "such part-like every",
+  "rule": "R1",
+  "why": "τοιούτων μορίων; 'every' is ἕκαστον of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321b25",
+  "i": 1978,
+  "w": "particle after particle",
+  "rule": "R5",
+  "why": "one word (ὕδωρ) closes the sentence and 9 words of the line before follow it; goes to ἀεὶ γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321b30",
+  "i": 2052,
+  "w": "For there the fact",
+  "rule": "R6",
+  "why": "ὕλη is 'matter'; the clause opens with γάρ and ἐνταῦθα of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "321b35",
+  "i": 2152,
+  "w": "The whole however",
+  "rule": "R1",
+  "why": "the line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "322a1",
+  "i": 2177,
+  "w": "and is said to",
+  "rule": "R3",
+  "why": "10/30 of the 74 words 2152-2225 is 25",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "322a5",
+  "i": 2252,
+  "w": "'whereby' a thing grows",
+  "rule": "R1",
+  "why": "ᾧ is 'whereby'; 'that' is τό of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "322a10",
+  "i": 2368,
+  "w": "were able to convert",
+  "rule": "R1",
+  "why": "δύναιτο is 'were able'; 'the wine' is ὁ of the line before",
+  "free": false,
+  "objection": null
+ }
+]

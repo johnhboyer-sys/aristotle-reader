@@ -1,0 +1,455 @@
+[
+ {
+  "n": "322a25",
+  "i": 2615,
+  "w": "though not its 'growth';",
+  "rule": "R6",
+  "why": "clause opens on δὲ οὐκ ἀεί; R7 count own 2 (though not), earlier 2 (its growth): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "322a30",
+  "i": 2693,
+  "w": "a duct and also",
+  "rule": "R1",
+  "why": "αὐλός is 'a duct'; what follows is the line's own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "322b5",
+  "i": 72,
+  "w": "Hence we must begin",
+  "rule": "R6",
+  "why": "ἀνάγκη δή is 'Hence we must', the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "322b10",
+  "i": 152,
+  "w": "without an agent and",
+  "rule": "R6",
+  "why": "δυνατόν is 'cannot'; the clause opens on μηδενὸς ποιοῦντος, and 4 of the 7 words before 'cannot' are the line's (without an agent, there)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "322b20",
+  "i": 289,
+  "w": "it is not true",
+  "rule": "R6",
+  "why": "φάσκειν is 'to say'; its clause opens on the line's own οὐκ ἀληθές, 'it is not true'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "322b25",
+  "i": 372,
+  "w": "Hence we must give",
+  "rule": "R5",
+  "why": "πρῶτον alone closes the old sentence, pulled back before ten words of the previous line; next clause Ὥστε is 'Hence'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323a1",
+  "i": 517,
+  "w": "also have a Place':",
+  "rule": "R3",
+  "why": "492 + round(12/14 x 29) = 517",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323a5",
+  "i": 575,
+  "w": "which, being separate magnitudes",
+  "rule": "R1",
+  "why": "ὅσα is 'which'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323a20",
+  "i": 828,
+  "w": "on the contrary, to",
+  "rule": "R5",
+  "why": "θερμόν alone closes the sentence with 15 words of the line before still to come; ἀλλά is 'on the contrary'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323a30",
+  "i": 1038,
+  "w": "Nevertheless it is commonly",
+  "rule": "R1",
+  "why": "ἀλλά is 'Nevertheless'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323b1",
+  "i": 0,
+  "w": "Next in order we",
+  "rule": "R3",
+  "why": "the line opens the chapter and its sentence, fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323b10",
+  "i": 113,
+  "w": "the great is contrary",
+  "rule": "R1",
+  "why": "τὸ πολύ is 'the great'; R7 count own 2 (the great), earlier 2 (is contrary): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323b15",
+  "i": 188,
+  "w": "but qua possessing an",
+  "rule": "R5",
+  "why": "four words close the sentence and nine of the previous line's follow; 147 + round(26/30 x 47) = 188",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323b20",
+  "i": 274,
+  "w": "by the other. Why,",
+  "rule": "R1",
+  "why": "ὑπὸ τοῦ ὁμοίου is 'by the other'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "323b25",
+  "i": 345,
+  "w": "i.e. in no",
+  "rule": "R1",
+  "why": "καὶ τὸ μηθαμῇ is 'i.e. in no respect'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324a1",
+  "i": 468,
+  "w": "belongs to any kind",
+  "rule": "R3",
+  "why": "444 + round(15/22 x 35) = 468",
+  "free": false,
+  "objection": {
+   "i": 463,
+   "w": "and so in general",
+   "why": "ὅλως δέ, the line's opening, is 'and so in general'; the fraction falls inside that phrase's clause"
+  }
+ },
+ {
+  "n": "324a10",
+  "i": 585,
+  "w": "and the cold thing",
+  "rule": "R1",
+  "why": "καὶ τὸ ψυχρόν is 'and the cold thing'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324a15",
+  "i": 659,
+  "w": "are yet in contact",
+  "rule": "R6",
+  "why": "ὅμως ἅπτεσθαι is 'are yet in contact'; clause starts at 'are'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324a20",
+  "i": 751,
+  "w": "in speaking of the",
+  "rule": "R1",
+  "why": "ἐπί is 'in speaking of'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324a25",
+  "i": 820,
+  "w": "action and passion as",
+  "rule": "R1",
+  "why": "τοῦ ποιεῖν is 'action'; 'of' renders περί of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324a35",
+  "i": 985,
+  "w": "thus the art of",
+  "rule": "R1",
+  "why": "οἷον is 'thus'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324b1",
+  "i": 1001,
+  "w": "that which is being",
+  "rule": "R3",
+  "why": "990 + round(6/9 x 16) = 1001",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324b10",
+  "i": 1135,
+  "w": "of the active powers",
+  "rule": "R1",
+  "why": "τῶν ποιητικῶν is 'of the active powers'; 'some' is τά of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324b15",
+  "i": 1213,
+  "w": "health is not 'active',",
+  "rule": "R1",
+  "why": "ἡ ὑγίεια is 'health'; 'That is why' is Διό of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324b20",
+  "i": 1279,
+  "w": "could not suffer any",
+  "rule": "R1",
+  "why": "οὐθὲν ἂν πάσχοι is 'could not suffer any action'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324b30",
+  "i": 51,
+  "w": "and other transparent bodies,",
+  "rule": "R1",
+  "why": "καὶ τῶν διαφανῶν is 'and other transparent bodies'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "324b35",
+  "i": 132,
+  "w": "are in reciprocal symmetry'.",
+  "rule": "R1",
+  "why": "σύμμετροι πρὸς ἀλλήλους εἰσίν is 'are in reciprocal symmetry'; no R5, no earlier words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a1",
+  "i": 145,
+  "w": "that applied to all",
+  "rule": "R3",
+  "why": "136 + round(5/18 x 33) = 145",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a5",
+  "i": 196,
+  "w": "a void with a",
+  "rule": "R1",
+  "why": "κενοῦ is 'a void'; only 5 earlier words before 'nor', so no R5; R7 own 9, earlier 5: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a10",
+  "i": 294,
+  "w": "but not at others,",
+  "rule": "R1",
+  "why": "τῇ δὲ μή is 'but not at others'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a15",
+  "i": 366,
+  "w": "and so they assert",
+  "rule": "R6",
+  "why": "τὸ πᾶν is 'that the universe'; the clause opens 'and so they assert', φασι of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a20",
+  "i": 451,
+  "w": "lunatic seems to be",
+  "rule": "R1",
+  "why": "μαινομένων is 'lunatic'; 'no' is οὐδένα of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a25",
+  "i": 510,
+  "w": "and passing-away or motion",
+  "rule": "R1",
+  "why": "οὔτε φθοράν is 'and passing-away'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a30",
+  "i": 590,
+  "w": "one\": on the contrary,",
+  "rule": "R1",
+  "why": "ἕν is 'one'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325a35",
+  "i": 664,
+  "w": "the genuinely-one, on the",
+  "rule": "R1",
+  "why": "τοῦ is 'the'; 'From' is ἐκ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b1",
+  "i": 692,
+  "w": "of the other philosophers",
+  "rule": "R3",
+  "why": "663 + round(21/58 x 79) = 692",
+  "free": false,
+  "objection": {
+   "i": 687,
+   "w": "just as Empedocles and",
+   "why": "the line opens ὥσπερ Ἐμπεδοκλῆς, 'just as Empedocles'; the fraction falls inside the phrase for τῶν ἄλλων τινές"
+  }
+ },
+ {
+  "n": "325b10",
+  "i": 813,
+  "w": "indivisible, while the intervals",
+  "rule": "R1",
+  "why": "ἀδιαίρετα is 'indivisible'; 'to be' is εἶναι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b15",
+  "i": 866,
+  "w": "it is also obvious",
+  "rule": "R1",
+  "why": "φαίνεται is 'it is also obvious'; earlier words before the next sentence are only 7, so no R5; R7 own 8, earlier 7: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b20",
+  "i": 956,
+  "w": "it is evident that",
+  "rule": "R1",
+  "why": "φανερόν, among the first three, is 'it is evident'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b25",
+  "i": 1035,
+  "w": "Plato has set forth",
+  "rule": "R1",
+  "why": "γέγραφε Πλάτων is 'Plato has set forth'; R7 own 4, earlier 3 (in the Timaeus): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "325b30",
+  "i": 1102,
+  "w": "Thus the 'comings-to-be' and",
+  "rule": "R6",
+  "why": "αἱ γενέσεις is 'the comings-to-be'; the clause opens on δή, 'Thus'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a1",
+  "i": 1198,
+  "w": "digression: (I) The Atomists",
+  "rule": "R3",
+  "why": "1166 + round(20/41 x 65) = 1198",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a15",
+  "i": 1406,
+  "w": "further, not only is",
+  "rule": "R1",
+  "why": "μήν is 'further'; 'But' is Ἀλλά of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a20",
+  "i": 1508,
+  "w": "it will also, qua",
+  "rule": "R6",
+  "why": "καὶ ... ταύτῃ is 'also, qua chilled'; the clause opens 'it will', the line's ποιήσει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a25",
+  "i": 1577,
+  "w": "that there should be",
+  "rule": "R1",
+  "why": "τὸ μικρὰ ... εἶναι is 'that there should be small'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a30",
+  "i": 1647,
+  "w": "is the substance of",
+  "rule": "R6",
+  "why": "ἡ φύσις is 'the substance'; its clause opens with the copula 'is'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326a35",
+  "i": 1741,
+  "w": "these characterized? It is",
+  "rule": "R1",
+  "why": "ταῦτα is 'these'; R7 own 1, earlier 1 (characterized): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "326b1",
+  "i": 1759,
+  "w": "reals', i.e. causes",
+  "rule": "R3",
+  "why": "1743 + round(9/14 x 25) = 1759",
+  "free": false,
+  "objection": {
+   "i": 1765,
+   "w": "the phenomena result. Moreover,",
+   "why": "the fraction splits 'original reals', which is ἀρχάς of the line before; the line opens on συμβαινόντων, 'the phenomena result'"
+  }
+ },
+ {
+  "n": "326b5",
+  "i": 1832,
+  "w": "'being moved' qua that),",
+  "rule": "R1",
+  "why": "κινούμενον, among the first three, is 'being moved'; R7 own 2, earlier 1 (qua): stays",
+  "free": false,
+  "objection": null
+ }
+]

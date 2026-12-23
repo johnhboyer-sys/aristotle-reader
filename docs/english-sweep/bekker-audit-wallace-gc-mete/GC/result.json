@@ -14,6 +14,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -42,6 +43,7 @@ false
 ],
 "readers": [
 63,
+57,
 57,
 57,
 57,
@@ -75,6 +77,7 @@ false
 ],
 "readers": [
 130,
+130,
 130
 ],
 "other": null,
@@ -102,6 +105,7 @@ false,
 false
 ],
 "readers": [
+197,
 197,
 197
 ],
@@ -131,6 +135,7 @@ false
 ],
 "readers": [
 255,
+255,
 255
 ],
 "other": null,
@@ -158,6 +163,7 @@ false,
 false
 ],
 "readers": [
+316,
 316,
 316
 ],
@@ -187,6 +193,7 @@ false
 ],
 "readers": [
 386,
+386,
 386
 ],
 "other": null,
@@ -215,7 +222,8 @@ false
 ],
 "readers": [
 458,
-457
+457,
+455
 ],
 "other": null,
 "sent": [],
@@ -242,6 +250,7 @@ false,
 false
 ],
 "readers": [
+530,
 530,
 530
 ],
@@ -338,6 +347,7 @@ false
 ],
 "readers": [
 726,
+726,
 726
 ],
 "other": null,
@@ -366,6 +376,7 @@ false
 ],
 "readers": [
 797,
+797,
 797
 ],
 "other": null,
@@ -393,6 +404,7 @@ false,
 false
 ],
 "readers": [
+848,
 848,
 848
 ],
@@ -451,6 +463,7 @@ false
 ],
 "readers": [
 1004,
+1004,
 1004
 ],
 "other": null,
@@ -479,6 +492,7 @@ false
 ],
 "readers": [
 1092,
+1092,
 1092
 ],
 "other": null,
@@ -506,6 +520,7 @@ false,
 false
 ],
 "readers": [
+1183,
 1183,
 1183
 ],
@@ -556,11 +571,11 @@ false
 {
 "n": "315a30",
 "chapter": "1.2",
-"i": 71,
+"i": 56,
 "half": 0,
-"rule": "R7",
+"rule": "R1",
 "how": "R7 counted",
-"why": "R1 on 'the conditions' (ὅπως ὑπάρχει). Up to 'changes': own 6 (the conditions under which things, pass-away), earlier 9 (come-to-be and, he confined his inquiry to these changes = μόνον περὶ γενέσεως ἐσκέψατο): moves; own words following are and, discussed (περὶ), coming-to-be",
+"why": "R1 is 'the conditions' (ὅπως ὑπάρχει); R6 no, the clause opens on 315a29's 'Plato investigated'. R7 count 56-70: own 9 (the conditions under which things; pass-away; to these changes, which takes up both γενέσεως and φθορᾶς), earlier 6 (come-to-be and; he confined his inquiry = μόνον ἐσκέψατο): stays. Also after 'changes' only 'and' and 'coming-to-be' are clearly the line's own, short of three",
 "better": null,
 "free": [
 false,
@@ -569,6 +584,8 @@ false
 "readers": [
 71,
 56,
+56,
+71,
 56,
 71,
 56
@@ -583,8 +600,8 @@ false
 "now": 63,
 "stored": true,
 "greek": "φθορᾶς, ὅπως ὑπάρχει τοῖς πράγμασι, καὶ περὶ γενέσεως",
-"words": "and he discussed not all coming-to-be",
-"at": "and he discussed not all coming-to-be, but only"
+"words": "the conditions under which things come-to-be",
+"at": "the conditions under which things come-to-be and pass-away,"
 },
 {
 "n": "315a35",
@@ -600,6 +617,7 @@ false,
 false
 ],
 "readers": [
+152,
 152,
 152
 ],
@@ -629,6 +647,7 @@ false
 ],
 "readers": [
 167,
+167,
 167
 ],
 "other": null,
@@ -656,6 +675,7 @@ false,
 false
 ],
 "readers": [
+249,
 249,
 249
 ],
@@ -685,6 +705,7 @@ false
 ],
 "readers": [
 305,
+305,
 305
 ],
 "other": null,
@@ -712,6 +733,7 @@ false,
 false
 ],
 "readers": [
+360,
 360,
 360
 ],
@@ -741,6 +763,7 @@ false
 ],
 "readers": [
 421,
+421,
 421
 ],
 "other": null,
@@ -768,6 +791,7 @@ false,
 false
 ],
 "readers": [
+499,
 499,
 499
 ],
@@ -826,6 +850,7 @@ false
 ],
 "readers": [
 626,
+626,
 626
 ],
 "other": null,
@@ -853,6 +878,7 @@ false,
 false
 ],
 "readers": [
+639,
 639,
 639
 ],
@@ -882,6 +908,7 @@ false
 ],
 "readers": [
 710,
+710,
 710
 ],
 "other": null,
@@ -910,6 +937,7 @@ false
 ],
 "readers": [
 783,
+783,
 783
 ],
 "other": null,
@@ -937,6 +965,7 @@ false,
 false
 ],
 "readers": [
+860,
 860,
 860
 ],
@@ -999,6 +1028,7 @@ false
 ],
 "readers": [
 1033,
+1033,
 1033
 ],
 "other": null,
@@ -1056,6 +1086,7 @@ false
 ],
 "readers": [
 1210,
+1210,
 1210
 ],
 "other": null,
@@ -1084,7 +1115,8 @@ false
 ],
 "readers": [
 1271,
-1270
+1270,
+1271
 ],
 "other": null,
 "sent": [],
@@ -1111,6 +1143,7 @@ false,
 false
 ],
 "readers": [
+1349,
 1349,
 1349
 ],
@@ -1206,6 +1239,7 @@ false
 ],
 "readers": [
 1597,
+1597,
 1597
 ],
 "other": null,
@@ -1234,7 +1268,8 @@ false
 ],
 "readers": [
 1668,
-1668
+1668,
+1672
 ],
 "other": null,
 "sent": [],
@@ -1261,6 +1296,7 @@ false,
 false
 ],
 "readers": [
+1750,
 1750,
 1750
 ],
@@ -1352,6 +1388,7 @@ false
 ],
 "readers": [
 2009,
+2009,
 2009
 ],
 "other": null,
@@ -1379,6 +1416,7 @@ false,
 false
 ],
 "readers": [
+2091,
 2091,
 2091
 ],
@@ -1408,6 +1446,7 @@ false
 ],
 "readers": [
 2162,
+2162,
 2162
 ],
 "other": null,
@@ -1435,6 +1474,7 @@ false,
 false
 ],
 "readers": [
+2241,
 2241,
 2241
 ],
@@ -1464,6 +1504,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -1491,6 +1532,7 @@ false,
 false
 ],
 "readers": [
+48,
 48,
 48
 ],
@@ -1520,6 +1562,7 @@ false
 ],
 "readers": [
 56,
+56,
 56
 ],
 "other": null,
@@ -1548,6 +1591,7 @@ false
 ],
 "readers": [
 117,
+117,
 117
 ],
 "other": null,
@@ -1575,6 +1619,7 @@ false,
 false
 ],
 "readers": [
+204,
 204,
 204
 ],
@@ -1643,6 +1688,7 @@ false
 ],
 "readers": [
 380,
+380,
 380
 ],
 "other": null,
@@ -1670,6 +1716,7 @@ false,
 false
 ],
 "readers": [
+467,
 467,
 467
 ],
@@ -1728,6 +1775,7 @@ false
 ],
 "readers": [
 648,
+648,
 648
 ],
 "other": null,
@@ -1755,6 +1803,7 @@ false,
 false
 ],
 "readers": [
+663,
 663,
 663
 ],
@@ -1784,6 +1833,7 @@ false
 ],
 "readers": [
 725,
+725,
 725
 ],
 "other": null,
@@ -1811,6 +1861,7 @@ false,
 false
 ],
 "readers": [
+802,
 802,
 802
 ],
@@ -1840,6 +1891,7 @@ false
 ],
 "readers": [
 874,
+874,
 874
 ],
 "other": null,
@@ -1867,6 +1919,7 @@ false,
 false
 ],
 "readers": [
+954,
 954,
 954
 ],
@@ -1935,6 +1988,7 @@ false
 ],
 "readers": [
 1094,
+1094,
 1094
 ],
 "other": null,
@@ -1962,6 +2016,7 @@ false,
 false
 ],
 "readers": [
+1190,
 1190,
 1190
 ],
@@ -1991,6 +2046,7 @@ false
 ],
 "readers": [
 1201,
+1201,
 1201
 ],
 "other": null,
@@ -2018,6 +2074,7 @@ false,
 false
 ],
 "readers": [
+1258,
 1258,
 1258
 ],
@@ -2080,6 +2137,7 @@ false
 ],
 "readers": [
 1441,
+1441,
 1441
 ],
 "other": null,
@@ -2107,6 +2165,7 @@ false,
 false
 ],
 "readers": [
+1523,
 1523,
 1523
 ],
@@ -2164,6 +2223,7 @@ false,
 false
 ],
 "readers": [
+1683,
 1683,
 1683
 ],
@@ -2226,6 +2286,7 @@ false
 ],
 "readers": [
 1746,
+1746,
 1746
 ],
 "other": null,
@@ -2253,6 +2314,7 @@ false,
 false
 ],
 "readers": [
+1821,
 1821,
 1821
 ],
@@ -2282,6 +2344,7 @@ false
 ],
 "readers": [
 1881,
+1881,
 1881
 ],
 "other": null,
@@ -2310,6 +2373,7 @@ false
 ],
 "readers": [
 1958,
+1958,
 1958
 ],
 "other": null,
@@ -2337,6 +2401,7 @@ false,
 false
 ],
 "readers": [
+2033,
 2033,
 2033
 ],
@@ -2428,6 +2493,7 @@ false
 ],
 "readers": [
 2283,
+2283,
 2283
 ],
 "other": null,
@@ -2490,6 +2556,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -2517,6 +2584,7 @@ false,
 false
 ],
 "readers": [
+47,
 47,
 47
 ],
@@ -2546,6 +2614,7 @@ false
 ],
 "readers": [
 118,
+118,
 118
 ],
 "other": null,
@@ -2574,6 +2643,7 @@ false
 ],
 "readers": [
 198,
+198,
 198
 ],
 "other": null,
@@ -2601,6 +2671,7 @@ false,
 false
 ],
 "readers": [
+281,
 281,
 281
 ],
@@ -2668,6 +2739,7 @@ false
 ],
 "readers": [
 421,
+421,
 421
 ],
 "other": null,
@@ -2695,6 +2767,7 @@ false,
 false
 ],
 "readers": [
+483,
 483,
 483
 ],
@@ -2724,6 +2797,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -2751,6 +2825,7 @@ false,
 false
 ],
 "readers": [
+20,
 20,
 20
 ],
@@ -2780,6 +2855,7 @@ false
 ],
 "readers": [
 97,
+97,
 97
 ],
 "other": null,
@@ -2807,6 +2883,7 @@ false,
 false
 ],
 "readers": [
+168,
 168,
 168
 ],
@@ -2836,6 +2913,7 @@ false
 ],
 "readers": [
 254,
+254,
 254
 ],
 "other": null,
@@ -2864,6 +2942,7 @@ false
 ],
 "readers": [
 336,
+336,
 336
 ],
 "other": null,
@@ -2891,6 +2970,7 @@ false,
 false
 ],
 "readers": [
+415,
 415,
 415
 ],
@@ -2959,6 +3039,7 @@ false
 ],
 "readers": [
 573,
+573,
 573
 ],
 "other": null,
@@ -2986,6 +3067,7 @@ false,
 false
 ],
 "readers": [
+672,
 672,
 672
 ],
@@ -3048,6 +3130,7 @@ false
 ],
 "readers": [
 862,
+862,
 862
 ],
 "other": null,
@@ -3076,6 +3159,7 @@ false
 ],
 "readers": [
 934,
+934,
 934
 ],
 "other": null,
@@ -3103,6 +3187,7 @@ false,
 false
 ],
 "readers": [
+1006,
 1006,
 1006
 ],
@@ -3161,6 +3246,7 @@ false
 ],
 "readers": [
 1162,
+1162,
 1162
 ],
 "other": null,
@@ -3188,6 +3274,7 @@ false,
 false
 ],
 "readers": [
+1248,
 1248,
 1248
 ],
@@ -3217,6 +3304,7 @@ false
 ],
 "readers": [
 1320,
+1320,
 1320
 ],
 "other": null,
@@ -3244,6 +3332,7 @@ false,
 false
 ],
 "readers": [
+1392,
 1392,
 1392
 ],
@@ -3276,6 +3365,7 @@ false
 1466,
 1466,
 1472,
+1466,
 1466
 ],
 "other": null,
@@ -3306,6 +3396,7 @@ false
 ],
 "readers": [
 1562,
+1562,
 1562
 ],
 "other": null,
@@ -3333,6 +3424,7 @@ false,
 false
 ],
 "readers": [
+1589,
 1589,
 1589
 ],
@@ -3362,6 +3454,7 @@ false
 ],
 "readers": [
 1646,
+1646,
 1646
 ],
 "other": null,
@@ -3389,6 +3482,7 @@ false,
 false
 ],
 "readers": [
+1735,
 1735,
 1735
 ],
@@ -3456,6 +3550,7 @@ false
 ],
 "readers": [
 1893,
+1893,
 1893
 ],
 "other": null,
@@ -3483,6 +3578,7 @@ false,
 false
 ],
 "readers": [
+1978,
 1978,
 1978
 ],
@@ -3512,6 +3608,7 @@ false
 ],
 "readers": [
 2052,
+2052,
 2052
 ],
 "other": null,
@@ -3539,6 +3636,7 @@ false,
 false
 ],
 "readers": [
+2152,
 2152,
 2152
 ],
@@ -3568,6 +3666,7 @@ false
 ],
 "readers": [
 2177,
+2177,
 2177
 ],
 "other": null,
@@ -3596,6 +3695,7 @@ false
 ],
 "readers": [
 2252,
+2252,
 2252
 ],
 "other": null,
@@ -3623,6 +3723,7 @@ false,
 false
 ],
 "readers": [
+2368,
 2368,
 2368
 ],
@@ -3719,6 +3820,7 @@ false
 ],
 "readers": [
 2615,
+2615,
 2615
 ],
 "other": null,
@@ -3746,6 +3848,7 @@ false,
 false
 ],
 "readers": [
+2693,
 2693,
 2693
 ],
@@ -3808,6 +3911,7 @@ false
 ],
 "readers": [
 72,
+72,
 72
 ],
 "other": null,
@@ -3835,6 +3939,7 @@ false,
 false
 ],
 "readers": [
+152,
 152,
 152
 ],
@@ -3893,6 +3998,7 @@ false
 ],
 "readers": [
 289,
+289,
 289
 ],
 "other": null,
@@ -3920,6 +4026,7 @@ false,
 false
 ],
 "readers": [
+372,
 372,
 372
 ],
@@ -3982,6 +4089,7 @@ false
 ],
 "readers": [
 517,
+517,
 517
 ],
 "other": null,
@@ -4009,6 +4117,7 @@ false,
 false
 ],
 "readers": [
+575,
 575,
 575
 ],
@@ -4041,7 +4150,8 @@ false
 649,
 649,
 654,
-649
+649,
+647
 ],
 "other": null,
 "sent": [
@@ -4104,6 +4214,7 @@ false
 ],
 "readers": [
 828,
+828,
 828
 ],
 "other": null,
@@ -4161,6 +4272,7 @@ false
 ],
 "readers": [
 1038,
+1038,
 1038
 ],
 "other": null,
@@ -4188,6 +4300,7 @@ false,
 false
 ],
 "readers": [
+0,
 0,
 0
 ],
@@ -4256,6 +4369,7 @@ false
 ],
 "readers": [
 113,
+113,
 113
 ],
 "other": null,
@@ -4283,6 +4397,7 @@ false,
 false
 ],
 "readers": [
+188,
 188,
 188
 ],
@@ -4312,6 +4427,7 @@ false
 ],
 "readers": [
 274,
+274,
 274
 ],
 "other": null,
@@ -4339,6 +4455,7 @@ false,
 false
 ],
 "readers": [
+345,
 345,
 345
 ],
@@ -4410,6 +4527,7 @@ false
 ],
 "readers": [
 468,
+468,
 468
 ],
 "other": null,
@@ -4471,6 +4589,7 @@ false
 ],
 "readers": [
 585,
+585,
 585
 ],
 "other": null,
@@ -4498,6 +4617,7 @@ false,
 false
 ],
 "readers": [
+659,
 659,
 659
 ],
@@ -4527,6 +4647,7 @@ false
 ],
 "readers": [
 751,
+751,
 751
 ],
 "other": null,
@@ -4554,6 +4675,7 @@ false,
 false
 ],
 "readers": [
+820,
 820,
 820
 ],
@@ -4616,6 +4738,7 @@ false
 ],
 "readers": [
 985,
+985,
 985
 ],
 "other": null,
@@ -4643,6 +4766,7 @@ false,
 false
 ],
 "readers": [
+1001,
 1001,
 1001
 ],
@@ -4705,6 +4829,7 @@ false
 ],
 "readers": [
 1134,
+1135,
 1135
 ],
 "other": null,
@@ -4733,6 +4858,7 @@ false
 ],
 "readers": [
 1213,
+1213,
 1213
 ],
 "other": null,
@@ -4760,6 +4886,7 @@ false,
 false
 ],
 "readers": [
+1279,
 1279,
 1279
 ],
@@ -4823,6 +4950,7 @@ false
 ],
 "readers": [
 51,
+51,
 51
 ],
 "other": null,
@@ -4850,6 +4978,7 @@ false,
 false
 ],
 "readers": [
+132,
 132,
 132
 ],
@@ -4879,6 +5008,7 @@ false
 ],
 "readers": [
 145,
+145,
 145
 ],
 "other": null,
@@ -4906,6 +5036,7 @@ false,
 false
 ],
 "readers": [
+196,
 196,
 196
 ],
@@ -4935,6 +5066,7 @@ false
 ],
 "readers": [
 294,
+294,
 294
 ],
 "other": null,
@@ -4962,6 +5094,7 @@ false,
 false
 ],
 "readers": [
+366,
 366,
 366
 ],
@@ -4991,6 +5124,7 @@ false
 ],
 "readers": [
 451,
+451,
 451
 ],
 "other": null,
@@ -5018,6 +5152,7 @@ false,
 false
 ],
 "readers": [
+510,
 510,
 510
 ],
@@ -5047,6 +5182,7 @@ false
 ],
 "readers": [
 590,
+590,
 590
 ],
 "other": null,
@@ -5075,6 +5211,7 @@ false
 ],
 "readers": [
 664,
+664,
 664
 ],
 "other": null,
@@ -5102,6 +5239,7 @@ false,
 false
 ],
 "readers": [
+692,
 692,
 692
 ],
@@ -5160,6 +5298,7 @@ false
 ],
 "readers": [
 813,
+813,
 813
 ],
 "other": null,
@@ -5187,6 +5326,7 @@ false,
 false
 ],
 "readers": [
+866,
 866,
 866
 ],
@@ -5216,6 +5356,7 @@ false
 ],
 "readers": [
 956,
+956,
 956
 ],
 "other": null,
@@ -5244,6 +5385,7 @@ false
 ],
 "readers": [
 1035,
+1035,
 1035
 ],
 "other": null,
@@ -5271,6 +5413,7 @@ false,
 false
 ],
 "readers": [
+1102,
 1102,
 1102
 ],
@@ -5332,6 +5475,7 @@ false,
 false
 ],
 "readers": [
+1198,
 1198,
 1198
 ],
@@ -5427,6 +5571,7 @@ false
 ],
 "readers": [
 1406,
+1406,
 1406
 ],
 "other": null,
@@ -5454,6 +5599,7 @@ false,
 false
 ],
 "readers": [
+1508,
 1508,
 1508
 ],
@@ -5483,6 +5629,7 @@ false
 ],
 "readers": [
 1577,
+1577,
 1577
 ],
 "other": null,
@@ -5511,7 +5658,8 @@ false
 ],
 "readers": [
 1648,
-1648
+1648,
+1647
 ],
 "other": null,
 "sent": [],
@@ -5539,6 +5687,7 @@ false
 ],
 "readers": [
 1740,
+1741,
 1741
 ],
 "other": null,
@@ -5567,6 +5716,7 @@ false
 ],
 "readers": [
 1759,
+1759,
 1759
 ],
 "other": null,
@@ -5594,6 +5744,7 @@ false,
 false
 ],
 "readers": [
+1832,
 1832,
 1832
 ],
@@ -5656,6 +5807,7 @@ false
 ],
 "readers": [
 1983,
+1983,
 1983
 ],
 "other": null,
@@ -5684,6 +5836,7 @@ false
 ],
 "readers": [
 2053,
+2053,
 2053
 ],
 "other": null,
@@ -5711,6 +5864,7 @@ false,
 false
 ],
 "readers": [
+2145,
 2145,
 2145
 ],
@@ -5802,6 +5956,7 @@ false
 ],
 "readers": [
 113,
+113,
 113
 ],
 "other": null,
@@ -5829,6 +5984,7 @@ false,
 false
 ],
 "readers": [
+125,
 125,
 125
 ],
@@ -5858,6 +6014,7 @@ false
 ],
 "readers": [
 190,
+190,
 190
 ],
 "other": null,
@@ -5885,6 +6042,7 @@ false,
 false
 ],
 "readers": [
+291,
 291,
 291
 ],
@@ -5914,7 +6072,8 @@ false
 ],
 "readers": [
 375,
-377
+377,
+375
 ],
 "other": null,
 "sent": [],
@@ -5975,6 +6134,7 @@ false
 ],
 "readers": [
 508,
+508,
 508
 ],
 "other": null,
@@ -6002,6 +6162,7 @@ false,
 false
 ],
 "readers": [
+0,
 0,
 0
 ],
@@ -6069,6 +6230,7 @@ false
 ],
 "readers": [
 93,
+93,
 93
 ],
 "other": null,
@@ -6096,6 +6258,7 @@ false,
 false
 ],
 "readers": [
+151,
 151,
 151
 ],
@@ -6187,6 +6350,7 @@ false
 ],
 "readers": [
 372,
+373,
 373
 ],
 "other": null,
@@ -6214,6 +6378,7 @@ false,
 false
 ],
 "readers": [
+438,
 438,
 438
 ],
@@ -6243,6 +6408,7 @@ false
 ],
 "readers": [
 518,
+518,
 518
 ],
 "other": null,
@@ -6270,6 +6436,7 @@ false,
 false
 ],
 "readers": [
+583,
 583,
 583
 ],
@@ -6299,6 +6466,7 @@ false
 ],
 "readers": [
 604,
+604,
 604
 ],
 "other": null,
@@ -6327,6 +6495,7 @@ false
 ],
 "readers": [
 672,
+672,
 672
 ],
 "other": null,
@@ -6354,6 +6523,7 @@ false,
 false
 ],
 "readers": [
+765,
 765,
 765
 ],
@@ -6416,6 +6586,7 @@ false
 ],
 "readers": [
 946,
+946,
 946
 ],
 "other": null,
@@ -6447,7 +6618,8 @@ false
 1031,
 1047,
 1048,
-1047
+1047,
+1048
 ],
 "other": null,
 "sent": [
@@ -6515,6 +6687,7 @@ false
 ],
 "readers": [
 1203,
+1203,
 1203
 ],
 "other": null,
@@ -6542,6 +6715,7 @@ false,
 false
 ],
 "readers": [
+1222,
 1222,
 1222
 ],
@@ -6571,6 +6745,7 @@ false
 ],
 "readers": [
 1280,
+1280,
 1280
 ],
 "other": null,
@@ -6598,6 +6773,7 @@ false,
 false
 ],
 "readers": [
+1352,
 1352,
 1352
 ],
@@ -6627,6 +6803,7 @@ false
 ],
 "readers": [
 1426,
+1426,
 1426
 ],
 "other": null,
@@ -6654,6 +6831,7 @@ false,
 false
 ],
 "readers": [
+1510,
 1510,
 1510
 ],
@@ -6716,6 +6894,7 @@ false
 ],
 "readers": [
 44,
+44,
 44
 ],
 "other": null,
@@ -6744,6 +6923,7 @@ false
 ],
 "readers": [
 117,
+117,
 117
 ],
 "other": null,
@@ -6771,6 +6951,7 @@ false,
 false
 ],
 "readers": [
+141,
 141,
 141
 ],
@@ -6897,6 +7078,7 @@ false
 ],
 "readers": [
 360,
+360,
 360
 ],
 "other": null,
@@ -6924,6 +7106,7 @@ false,
 false
 ],
 "readers": [
+452,
 452,
 452
 ],
@@ -6956,6 +7139,7 @@ false
 491,
 491,
 513,
+491,
 491
 ],
 "other": null,
@@ -6986,6 +7170,7 @@ false
 ],
 "readers": [
 573,
+573,
 573
 ],
 "other": null,
@@ -7013,6 +7198,7 @@ false,
 false
 ],
 "readers": [
+606,
 606,
 606
 ],
@@ -7042,6 +7228,7 @@ false
 ],
 "readers": [
 664,
+664,
 664
 ],
 "other": null,
@@ -7069,6 +7256,7 @@ false,
 false
 ],
 "readers": [
+0,
 0,
 0
 ],
@@ -7131,6 +7319,7 @@ false
 ],
 "readers": [
 128,
+128,
 128
 ],
 "other": null,
@@ -7158,6 +7347,7 @@ false,
 false
 ],
 "readers": [
+175,
 175,
 175
 ],
@@ -7187,6 +7377,7 @@ false
 ],
 "readers": [
 246,
+246,
 246
 ],
 "other": null,
@@ -7214,6 +7405,7 @@ false,
 false
 ],
 "readers": [
+302,
 302,
 302
 ],
@@ -7243,6 +7435,7 @@ false
 ],
 "readers": [
 397,
+397,
 397
 ],
 "other": null,
@@ -7270,6 +7463,7 @@ false,
 false
 ],
 "readers": [
+463,
 463,
 463
 ],
@@ -7299,6 +7493,7 @@ false
 ],
 "readers": [
 541,
+541,
 541
 ],
 "other": null,
@@ -7326,6 +7521,7 @@ false,
 false
 ],
 "readers": [
+617,
 617,
 617
 ],
@@ -7355,6 +7551,7 @@ false
 ],
 "readers": [
 693,
+693,
 693
 ],
 "other": null,
@@ -7382,6 +7579,7 @@ false,
 false
 ],
 "readers": [
+771,
 771,
 771
 ],
@@ -7411,6 +7609,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -7438,6 +7637,7 @@ false,
 false
 ],
 "readers": [
+58,
 58,
 58
 ],
@@ -7467,6 +7667,7 @@ false
 ],
 "readers": [
 110,
+110,
 110
 ],
 "other": null,
@@ -7494,6 +7695,7 @@ false,
 false
 ],
 "readers": [
+163,
 163,
 163
 ],
@@ -7585,6 +7787,7 @@ false
 ],
 "readers": [
 385,
+385,
 385
 ],
 "other": null,
@@ -7612,6 +7815,7 @@ false,
 false
 ],
 "readers": [
+450,
 450,
 450
 ],
@@ -7641,6 +7845,7 @@ false
 ],
 "readers": [
 521,
+521,
 521
 ],
 "other": null,
@@ -7668,6 +7873,7 @@ false,
 false
 ],
 "readers": [
+587,
 587,
 587
 ],
@@ -7697,6 +7903,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -7724,6 +7931,7 @@ false,
 false
 ],
 "readers": [
+46,
 46,
 46
 ],
@@ -7753,6 +7961,7 @@ false
 ],
 "readers": [
 119,
+119,
 119
 ],
 "other": null,
@@ -7780,6 +7989,7 @@ false,
 false
 ],
 "readers": [
+190,
 190,
 190
 ],
@@ -7809,6 +8019,7 @@ false
 ],
 "readers": [
 272,
+272,
 272
 ],
 "other": null,
@@ -7836,6 +8047,7 @@ false,
 false
 ],
 "readers": [
+343,
 343,
 343
 ],
@@ -7865,6 +8077,7 @@ false
 ],
 "readers": [
 411,
+411,
 411
 ],
 "other": null,
@@ -7892,6 +8105,7 @@ false,
 false
 ],
 "readers": [
+435,
 435,
 435
 ],
@@ -7921,6 +8135,7 @@ false
 ],
 "readers": [
 491,
+491,
 491
 ],
 "other": null,
@@ -7949,7 +8164,8 @@ false
 ],
 "readers": [
 553,
-553
+553,
+554
 ],
 "other": null,
 "sent": [],
@@ -7976,6 +8192,7 @@ false,
 false
 ],
 "readers": [
+622,
 622,
 622
 ],
@@ -8005,6 +8222,7 @@ false
 ],
 "readers": [
 705,
+705,
 705
 ],
 "other": null,
@@ -8032,6 +8250,7 @@ false,
 false
 ],
 "readers": [
+781,
 781,
 781
 ],
@@ -8090,6 +8309,7 @@ false
 ],
 "readers": [
 921,
+921,
 921
 ],
 "other": null,
@@ -8117,6 +8337,7 @@ false,
 false
 ],
 "readers": [
+967,
 967,
 967
 ],
@@ -8209,6 +8430,7 @@ false
 ],
 "readers": [
 91,
+91,
 91
 ],
 "other": null,
@@ -8236,6 +8458,7 @@ false,
 false
 ],
 "readers": [
+187,
 187,
 187
 ],
@@ -8265,6 +8488,7 @@ false
 ],
 "readers": [
 270,
+270,
 270
 ],
 "other": null,
@@ -8292,6 +8516,7 @@ false,
 false
 ],
 "readers": [
+348,
 348,
 348
 ],
@@ -8350,6 +8575,7 @@ false
 ],
 "readers": [
 492,
+492,
 492
 ],
 "other": null,
@@ -8377,6 +8603,7 @@ false,
 false
 ],
 "readers": [
+514,
 514,
 514
 ],
@@ -8406,6 +8633,7 @@ false
 ],
 "readers": [
 573,
+573,
 573
 ],
 "other": null,
@@ -8433,6 +8661,7 @@ false,
 false
 ],
 "readers": [
+662,
 662,
 662
 ],
@@ -8491,6 +8720,7 @@ false
 ],
 "readers": [
 811,
+811,
 811
 ],
 "other": null,
@@ -8519,6 +8749,7 @@ false
 ],
 "readers": [
 881,
+881,
 881
 ],
 "other": null,
@@ -8546,6 +8777,7 @@ false,
 false
 ],
 "readers": [
+954,
 954,
 954
 ],
@@ -8604,6 +8836,7 @@ false
 ],
 "readers": [
 1050,
+1050,
 1050
 ],
 "other": null,
@@ -8632,6 +8865,7 @@ false
 ],
 "readers": [
 1119,
+1117,
 1117
 ],
 "other": null,
@@ -8660,6 +8894,7 @@ false
 ],
 "readers": [
 1208,
+1208,
 1208
 ],
 "other": null,
@@ -8687,6 +8922,7 @@ false,
 false
 ],
 "readers": [
+1285,
 1285,
 1285
 ],
@@ -8745,6 +8981,7 @@ false
 ],
 "readers": [
 49,
+49,
 49
 ],
 "other": null,
@@ -8772,6 +9009,7 @@ false,
 false
 ],
 "readers": [
+138,
 138,
 138
 ],
@@ -8839,6 +9077,7 @@ false
 ],
 "readers": [
 292,
+292,
 292
 ],
 "other": null,
@@ -8867,6 +9106,7 @@ false
 ],
 "readers": [
 310,
+310,
 310
 ],
 "other": null,
@@ -8894,6 +9134,7 @@ false,
 false
 ],
 "readers": [
+365,
 365,
 365
 ],
@@ -9010,6 +9251,7 @@ false
 ],
 "readers": [
 704,
+704,
 704
 ],
 "other": null,
@@ -9067,6 +9309,7 @@ false
 ],
 "readers": [
 859,
+859,
 859
 ],
 "other": null,
@@ -9094,6 +9337,7 @@ false,
 false
 ],
 "readers": [
+879,
 879,
 879
 ],
@@ -9123,6 +9367,7 @@ false
 ],
 "readers": [
 943,
+943,
 943
 ],
 "other": null,
@@ -9150,6 +9395,7 @@ false,
 false
 ],
 "readers": [
+1024,
 1024,
 1024
 ],
@@ -9179,6 +9425,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -9206,6 +9453,7 @@ false,
 false
 ],
 "readers": [
+94,
 94,
 94
 ],
@@ -9235,6 +9483,7 @@ false
 ],
 "readers": [
 185,
+185,
 185
 ],
 "other": null,
@@ -9262,6 +9511,7 @@ false,
 false
 ],
 "readers": [
+262,
 262,
 262
 ],
@@ -9291,6 +9541,7 @@ false
 ],
 "readers": [
 342,
+342,
 342
 ],
 "other": null,
@@ -9319,6 +9570,7 @@ false
 ],
 "readers": [
 391,
+391,
 391
 ],
 "other": null,
@@ -9346,6 +9598,7 @@ false,
 false
 ],
 "readers": [
+458,
 458,
 458
 ],
@@ -9417,6 +9670,7 @@ false
 ],
 "readers": [
 622,
+622,
 622
 ],
 "other": null,
@@ -9444,6 +9698,7 @@ false,
 false
 ],
 "readers": [
+713,
 713,
 713
 ],
@@ -9473,6 +9728,7 @@ false
 ],
 "readers": [
 791,
+791,
 791
 ],
 "other": null,
@@ -9500,6 +9756,7 @@ false,
 false
 ],
 "readers": [
+0,
 0,
 0
 ],
@@ -9529,6 +9786,7 @@ false
 ],
 "readers": [
 65,
+65,
 65
 ],
 "other": null,
@@ -9557,7 +9815,8 @@ false
 ],
 "readers": [
 122,
-122
+122,
+123
 ],
 "other": null,
 "sent": [],
@@ -9614,6 +9873,7 @@ false
 ],
 "readers": [
 278,
+278,
 278
 ],
 "other": null,
@@ -9641,6 +9901,7 @@ false,
 false
 ],
 "readers": [
+351,
 351,
 351
 ],
@@ -9670,6 +9931,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -9697,6 +9959,7 @@ false,
 false
 ],
 "readers": [
+13,
 13,
 13
 ],
@@ -9726,6 +9989,7 @@ false
 ],
 "readers": [
 84,
+84,
 84
 ],
 "other": null,
@@ -9753,6 +10017,7 @@ false,
 false
 ],
 "readers": [
+195,
 195,
 195
 ],
@@ -9820,6 +10085,7 @@ false
 ],
 "readers": [
 252,
+252,
 252
 ],
 "other": null,
@@ -9877,6 +10143,7 @@ false
 ],
 "readers": [
 394,
+394,
 394
 ],
 "other": null,
@@ -9908,7 +10175,8 @@ false
 478,
 471,
 471,
-478
+478,
+471
 ],
 "other": null,
 "sent": [
@@ -9938,6 +10206,7 @@ false
 ],
 "readers": [
 548,
+548,
 548
 ],
 "other": null,
@@ -9965,6 +10234,7 @@ false,
 false
 ],
 "readers": [
+623,
 623,
 623
 ],
@@ -9994,6 +10264,7 @@ false
 ],
 "readers": [
 705,
+705,
 705
 ],
 "other": null,
@@ -10021,6 +10292,7 @@ false,
 false
 ],
 "readers": [
+716,
 716,
 716
 ],
@@ -10050,6 +10322,7 @@ false
 ],
 "readers": [
 775,
+775,
 775
 ],
 "other": null,
@@ -10078,6 +10351,7 @@ false
 ],
 "readers": [
 846,
+846,
 846
 ],
 "other": null,
@@ -10105,6 +10379,7 @@ false,
 false
 ],
 "readers": [
+29,
 29,
 29
 ],
@@ -10225,6 +10500,7 @@ false
 ],
 "readers": [
 319,
+319,
 319
 ],
 "other": null,
@@ -10252,6 +10528,7 @@ false,
 false
 ],
 "readers": [
+389,
 389,
 389
 ],
@@ -10353,6 +10630,7 @@ false
 ],
 "readers": [
 595,
+595,
 595
 ],
 "other": null,
@@ -10380,6 +10658,7 @@ false,
 false
 ],
 "readers": [
+677,
 677,
 677
 ],
@@ -10409,6 +10688,7 @@ false
 ],
 "readers": [
 741,
+741,
 741
 ],
 "other": null,
@@ -10436,6 +10716,7 @@ false,
 false
 ],
 "readers": [
+807,
 807,
 807
 ],
@@ -10465,6 +10746,7 @@ false
 ],
 "readers": [
 864,
+864,
 864
 ],
 "other": null,
@@ -10492,6 +10774,7 @@ false,
 false
 ],
 "readers": [
+931,
 931,
 931
 ],
@@ -10521,6 +10804,7 @@ false
 ],
 "readers": [
 1000,
+1000,
 1000
 ],
 "other": null,
@@ -10548,6 +10832,7 @@ false,
 false
 ],
 "readers": [
+1085,
 1085,
 1085
 ],
@@ -10577,6 +10862,7 @@ false
 ],
 "readers": [
 1155,
+1155,
 1155
 ],
 "other": null,
@@ -10604,6 +10890,7 @@ false,
 false
 ],
 "readers": [
+1243,
 1243,
 1243
 ],
@@ -10633,6 +10920,7 @@ false
 ],
 "readers": [
 0,
+0,
 0
 ],
 "other": null,
@@ -10660,6 +10948,7 @@ false,
 false
 ],
 "readers": [
+9,
 9,
 9
 ],
@@ -10689,6 +10978,7 @@ false
 ],
 "readers": [
 26,
+26,
 26
 ],
 "other": null,
@@ -10716,6 +11006,7 @@ false,
 false
 ],
 "readers": [
+98,
 98,
 98
 ],
@@ -10745,6 +11036,7 @@ false
 ],
 "readers": [
 204,
+204,
 204
 ],
 "other": null,
@@ -10773,6 +11065,7 @@ false
 ],
 "readers": [
 296,
+296,
 296
 ],
 "other": null,
@@ -10800,6 +11093,7 @@ false,
 false
 ],
 "readers": [
+399,
 399,
 399
 ],
@@ -10858,6 +11152,7 @@ false
 ],
 "readers": [
 566,
+566,
 566
 ],
 "other": null,
@@ -10885,6 +11180,7 @@ false,
 false
 ],
 "readers": [
+670,
 670,
 670
 ],
@@ -10914,6 +11210,7 @@ false
 ],
 "readers": [
 684,
+684,
 684
 ],
 "other": null,
@@ -10941,6 +11238,7 @@ false,
 false
 ],
 "readers": [
+739,
 739,
 739
 ],
@@ -11036,6 +11334,7 @@ false
 ],
 "readers": [
 1008,
+1008,
 1008
 ],
 "other": null,
@@ -11063,6 +11362,7 @@ false,
 false
 ],
 "readers": [
+1079,
 1079,
 1079
 ],
