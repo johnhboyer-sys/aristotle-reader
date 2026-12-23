@@ -46,4 +46,6 @@ John, 2026-12-23: "For each, I need a single artifact." Each open question has i
 | 4 | Neighbouring lectures in the rail | https://claude.ai/artifact/QdzA8D5EK5nFU3Txkic8cT |
 | 5 | Comparing commentators | https://claude.ai/artifact/MbuG8U8Y2eVwDiXPr59cAY |
 
-`questions/build.cjs OUT` takes the pictures from `app.html` (serve `docs/mockups` on port 8811 first) and writes the pages; `questions/check.cjs OUT` checks them. A saved choice is the document `answers/choice` in the page's own database. "Both" in 1 and 5 is drawn for the picture only; `app.html` does not have it.
+`questions/build.cjs OUT` takes the pictures from `app.html` (serve `docs/mockups` on port 8811 first) and writes the pages; `questions/check.cjs OUT` checks them. A saved choice is the document `answers/choice` in the page's own database. On 1, John, 2026-12-23: "I incline toward A but it should not dump you directly on themistius. It should bring up the drawer so user can pick commentator." A leaning, not yet a ruling. A tap on "Commentary" now opens the panel that the red numbers open, with one row for each commentator who has something on the chapter; the commentary opens after a pick. Drawn for the page only: in `app.html` the link still goes to the chapter page.
+
+"Both" in 1 and 5 is drawn for the picture only; `app.html` does not have it.

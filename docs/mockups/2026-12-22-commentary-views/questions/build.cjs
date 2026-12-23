@@ -6,6 +6,12 @@ const P = [390, 844], D = [1440, 900];
 /* small changes to the mock-up that only a picture needs */
 const noBarLink = `document.querySelector('#allc')?.remove()`;
 const chapLink = noBarLink + `;document.querySelector('#ch-1\\\\.1 .h').insertAdjacentHTML('beforeend','<a class="cm" href="#chapter/1.1">Commentary</a>')`;
+/* a tap on "Commentary": the panel the red numbers open, with a row for each commentator who has something on the chapter */
+const drawer = `{const id='1.1',ls=DA.lectures.filter(l=>l.ch.some(x=>x[0]===id)),h=document.querySelector('#ch-1\\\\.1 .h'),a=h.querySelector('.cm').getBoundingClientRect(),p=document.createElement('div'),s=document.createElement('div');
+const mine=w=>NOTES.filter(n=>n.by===w),has=['themistius','philoponus','simplicius','aquinas','sophonias'].filter(w=>w==='aquinas'?ls.length:id==='1.1'&&mine(w).length);
+const what=w=>w==='aquinas'?(ls.length>1?'Lectures '+ls[0].l+'–'+ls[ls.length-1].l:'Lecture '+ls[0].l):mine(w).length+' '+(mine(w)[0].lemma?'notes':'parts')+', to 403a2';
+p.className='pop';p.innerHTML='<div class="t"><span class="bk">I.1 · '+h.querySelector('.bk').textContent.split(' · ')[1]+'</span><button class="ib" aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="1.7"/></svg></button></div>'+has.map(w=>'<a href="#" data-pick="'+w+'">'+DA.by.find(b=>b.id===w).name+'<span style="grid-column:2;grid-row:1">'+what(w)+'</span></a>').join('');
+s.className='shade on1';document.body.append(p,s);if(innerWidth>900){p.style.left=a.left+'px';p.style.top=a.bottom+scrollY+6+'px'}}`;
 const tapA1 = `document.querySelector('button.mk').click();document.activeElement.blur()`;
 const all = `document.querySelectorAll('[data-who=sophonias]').forEach(b=>{const a=b.cloneNode();a.removeAttribute('data-who');a.className='';a.setAttribute('aria-pressed','false');a.textContent='All';b.after(a)});document.querySelectorAll('.foot button').forEach(b=>b.style.fontSize='13px')`;
 const open = `document.querySelector('[data-ro]:nth-of-type(1)');[...document.querySelectorAll('[data-ro]')].find(b=>b.textContent.startsWith('Philoponus')).click();document.activeElement.blur()`;
@@ -19,9 +25,9 @@ const heads = d => ({ hash: 'lecture/2.16', q: 'near=names&depth=' + d, js: '', 
 const Q = [
   { n: 1, t: 'Way in from the reader', q: 'How should a reader get from Aristotle’s text to the commentary?',
     rec: 'I recommend A. It is one link a chapter. A comment begins on 35 of the first 54 lines, so red numbers crowd the margin.',
-    o: [['Link', '“Commentary” by the chapter number', [['', reader('way=head')], ['After a tap on “Commentary”', shot('chapter/1.1')]]],
+    o: [['Link', '“Commentary” by the chapter number', [['', reader('way=head')], ['After a tap on “Commentary”', reader('way=head', drawer)], ['After a tap on Philoponus', shot('one/philoponus/402a1')]]],
         ['Margin', 'Red numbers where a comment begins', [['', reader('way=mark', noBarLink)], ['After a tap on a1', reader('way=mark', noBarLink + ';' + tapA1)]]],
-        ['Both', 'The word and the red numbers', [['', reader('way=mark', chapLink)], ['After a tap on “Commentary”', shot('chapter/1.1')], ['After a tap on a1', reader('way=mark', chapLink + ';' + tapA1)]]]] },
+        ['Both', 'The word and the red numbers', [['', reader('way=mark', chapLink)], ['After a tap on “Commentary”', reader('way=mark', chapLink + ';' + drawer)], ['After a tap on a1', reader('way=mark', chapLink + ';' + tapA1)]]]] },
   { n: 2, t: 'Heading levels in the text', q: 'How should the headings in the main text show their level on a laptop?',
     rec: 'I recommend B. Each kind of mark has its own typeface, so the level shows at a glance.',
     o: [['Size', 'One typeface, smaller at each level', [['', heads('size')]]],
