@@ -27,6 +27,26 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | GA 772b23-24 | "because of the movement — taking place in the embryo" | διὰ τὴν γιγνομένην ἐν τῷ κυήματι κίνησιν | a stray dash |
 | GA 770b24 | "at least, is it not a change into another nature" | οὐ γὰρ εἰς ἄλλην φύσιν | probably "it is not" |
 | GA 771b1-2 | "with regard to the number of young produced, the solid-hoofed produce one" | μονοτόκα δέ, τὰ δ' ὀλιγοτόκα, τὰ δὲ πολυτόκα τῶν ζῴων ἐστίν | the three kinds are not named; words may have dropped out |
+| GA 780a5 | "And so they see less well in the dusk" | nothing in the Greek | check the print |
+| GA 780a30 | "that it may not cast a shade the liquid behind it by wrinkling" | ὅπως μὴ ἐπισκιάζῃ ῥυτιδούμενον | "on" has dropped out after "shade" |
+| GA 781a35 | "And the ears seemed to be filled with air" | δοκεῖ | "seem"? |
+| GA 783a15 | "The reason of this is the same as it is also all wild animals" | ταὐτὸ καὶ ἐπὶ τῶν ἀγρίων πάντων | "in" has dropped out |
+| GA 783b21 | "the cause of this phenomena in plants" | τούτου τοῦ πάθους | "phenomenon" |
+| GA 784a24 | "uni-coloured or vari-coloured); but in man" |  | a closing bracket with no opening one |
+| GA 788b14 | "their being found too early" | τοῦ δὲ πρὸ ὥρας γίγνεσθαι | probably "formed" |
+| HA 487a4 | "milk in such as have it flesh and the like" | γάλα ἐν τοῖς ἔχουσι, σάρξ τε | a comma is missing after "have it" |
+| HA 487b4 | "and by and by change their shape" | ἔπειτα μεταβάλλει | "they" may have dropped out |
+| HA 488a27 | "man and the mule" | ὄνος καὶ ὀρεύς | "ass" in the Greek; another reading or a slip |
+| HA 488a34 | "chirping and twittering some are prone to silence" |  | a stop is missing after "twittering" |
+| HA 489a8 | "'intestine or 'bowel'" |  | a closing quotation mark is missing |
+| HA 490a1 | "the calamary" ends the list | σηπία καὶ τευθὶς καὶ πολύπους | the octopus is missing |
+| HA 490b21 | "Such as are viviparous are hair-coated" | οὐ πάντα τρίχας ἔχει | the "not all" is missing, so it says the opposite |
+| HA 491a10 (Greek) | the Greek prints συρβεβηκότα | συμβεβηκότα? | a slip in our Greek text |
+| HA 492b13 | "by means of the nose,-smelling, or" |  | stray punctuation |
+| HA 492b16 | "constitutes, a septum or partition" |  | a stray comma |
+| HA 493b6 | "to both sexes)" |  | a closing bracket with no opening one |
+| HA 493b32 | "is termed the palm'" |  | an opening quotation mark is missing |
+| HA 496b22-23 | "in the great majority of animals is not provided with a 'gall-bladder'; but the latter is present in some" | ἐν τοῖς πλείστοις ἔχει χολήν, ἐπ' ἐνίοις δ' οὐκ ἔπεστιν | the reverse of the Greek; perhaps the translator's own reading |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).
