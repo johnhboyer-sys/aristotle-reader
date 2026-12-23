@@ -1,8 +1,9 @@
 # The Bekker numbers of Smith's De anima: audit, 2026-12-23
 
 All 489 numbers were placed by at least two readers working apart, by R1-R7 (`docs/level-columns/bekker-tick-rules.md` on
-`claude/level-space`), blind to the present place, the script's place and the print. **All readers are one model family.** Nothing
-here is in the build: the result is `anchors-proposed.yaml`. `sources/da-smith/anchors.yaml` is as it was.
+`claude/level-space`), blind to the present place, the script's place and the print. **All readers are one model family.** The
+result is in `sources/da-smith/anchors.yaml` by `apply_audit.py`, with John's picks from `johns-answers.json`. `anchors-proposed.yaml` is the
+audit's own answer before his picks.
 
 ## Result
 
@@ -65,6 +66,7 @@ for the six where they differed or could not settle it. The script then stood on
 sentence. John's cards were made that way. Counting the others would change 45 numbers here, 16 by over two words. The readers counted to
 full stops, as the code does, so their answers say nothing on which is better. It is not on John's page: he is being asked about it apart, against cards he
 has already ruled on. Until he rules, the script stays as it is.
+It has since been tested on his 212 cards for the other translations: `raised-dot/README.md`.
 
 ## Checks
 
