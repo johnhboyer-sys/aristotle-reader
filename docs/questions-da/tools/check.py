@@ -11,6 +11,7 @@ BASE = base(); IX = {r['id']: i for i, r in enumerate(BASE)}
 DOES = {'raises a question','reports a view','objects','argues','defines','draws a distinction','answers','sums up','digresses','states','sets the plan'}
 VOICE = {'own','asks','reported','supposed','tentative'}; TAKEN = {'accepted','accepted in part','rejected','not judged here'}
 HOW = {'asks','puzzle','sets as a task','against an opponent','left standing'}; TO = {'back','ahead','other work'}; PART = {'whole','part','leans'}
+THEMES = {'How to study the soul','What the soul is','Soul and body','Parts and powers','Does the soul move?','Is the soul made of elements?','Food and growth','Perceiving','The five senses','Imagination','Mind','What moves animals'}
 STATUS = {'answered','answered in part','open here','left open','put off'}; SURE = {'high','medium','low'}
 def words(s):
     """Greek words with accents kept; punctuation, brackets and editors' signs dropped."""
@@ -30,6 +31,39 @@ def quote_at(line, gr):
         if [w for w, _ in FLAT[k:k+len(q)]] == q and BASE[FLAT[min(k+len(q), len(FLAT))-1][1]]['b'] == BASE[i]['b']: return None
     near = [BASE[FLAT[k][1]]['id'] for k in range(max(0, FIRST.get(i,0)-120), min(len(FLAT), FIRST.get(i,0)+120)) if [w for w, _ in FLAT[k:k+len(q)]] == q]
     return f'«{gr}» does not begin on {line}' + (f'; it stands at {near[0]}' if near else ' or near it')
+def ew(t): return re.findall(r'[a-z0-9]+', t.lower())
+EF = [(w, i) for i, r in enumerate(BASE) for w in ew(r['en'])]
+def english_at(line, en):
+    q = ew(en); i = IX.get(line)
+    if len(q) < 3 or i is None: return f'English too short or no line: «{en}»'
+    if any([w for w, _ in EF[k:k+len(q)]] == q for k in range(len(EF)) if abs(EF[k][1] - i) <= 2): return None
+    return f'English «{en}» is not in Smith at {line}'
+def final(d, c):
+    ids = set()
+    for n, q in enumerate(d):
+        at = f"#{n+1} {q.get('id')}"; c.text(at, q, 'id', 'q', 'short'); c.one(at, 'theme', q.get('theme'), THEMES); c.one(at, 'status', q.get('status'), {'answered','answered in part','left open','put off'}); c.one(at, 'sure', q.get('sure'), SURE); c.one(at, 'main', q.get('main'), {True, False})
+        if q.get('id') in ids: c.bad(at, 'id used twice')
+        ids.add(q.get('id'))
+        if len(q.get('q', '').split()) > 24: c.bad(at, 'question too long')
+        if len(q.get('short', '').split()) > 44: c.bad(at, 'short too long')
+        if not q.get('raised'): c.bad(at, 'raised nowhere')
+        if q.get('status', '').startswith('answered') != bool([a for a in q.get('answers', []) if a.get('part') != 'leans' or q['status'] == 'answered in part']): c.bad(at, 'status and answers do not fit')
+        if q.get('status') == 'answered in part' and not q.get('undecided'): c.bad(at, 'answered in part, and nothing undecided')
+        if q.get('a') is None and q.get('b') is None and not q.get('added'): c.bad(at, 'from neither reader')
+        for f in ('raised', 'views', 'answers'):
+            for r in q.get(f, []):
+                sp = c.span(f'{at} {f}', r)
+                if not sp: continue
+                c.q(f'{at} {f}', r.get('line'), r.get('gr'), *sp, top=16)
+                if not r.get('en'): c.bad(f'{at} {f}', 'no English')
+                elif not r.get('en_ours'):
+                    m = english_at(r.get('line'), r['en']); c.quotes += 1
+                    if m: c.bad(f'{at} {f}', m)
+                if f == 'raised': c.one(at, 'how', r.get('how'), HOW)
+                if f == 'answers': c.one(at, 'part', r.get('part'), PART); c.text(at, r, 'says')
+                if f == 'views':
+                    c.text(at, r, 'who', 'said')
+                    if r.get('reply'): c.q(f'{at} reply', r.get('reply_line'), r.get('reply_gr'), top=16)
 class C:
     def __init__(s): s.e = []; s.quotes = 0
     def bad(s, at, m): s.e.append(f'{at}: {m}')
@@ -38,7 +72,7 @@ class C:
     def text(s, at, o, *fs):
         for f in fs:
             if not isinstance(o.get(f), str) or not o[f].strip(): s.bad(at, f'{f} is empty')
-    def q(s, at, line, gr, lo=None, hi=None, short=2):
+    def q(s, at, line, gr, lo=None, hi=None, short=2, top=12):
         s.quotes += 1; m = quote_at(line, gr or '')
         if m: return s.bad(at, m)
         n = len(words(gr))
@@ -100,6 +134,7 @@ def run(path, d=None):
     m = re.fullmatch(r'(\d)-(\d\d)\.json', f)
     if m: passages(d, int(m[1]), int(m[2]), c)
     elif 'questions' in f: questions(d, c)
+    elif f.startswith('final'): final(d, c)
     else: c.bad(f, 'file name not known')
     return c, len(d)
 def selftest():
