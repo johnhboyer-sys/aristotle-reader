@@ -99,6 +99,7 @@ def bib(i):
     if st == 'reported' and i not in VIA: die('say through whom', i, w.get('reported_by'))
     return f'<li id="b-{i}"><p><b>{E(a, quote=False)}</b>, {f"""<a href="{E(url)}">{title}</a>""" if url.startswith("http") else title} ({year}). {E(where, quote=False)}.</p><p>{E(C.BIB[i], quote=False)}</p><p class="tags"><span class="{st}">{STATUS[st]}</span>{"<span>second reader</span>" if i in REREAD else ""}{ext}{via}</p></li>'
 from bibfix import BIBWHERE, BIBTITLE, VIA
+from figures import FIGS
 
 for i in C.BIB:
     if i not in W: die('bibliography without a record', i)
@@ -112,7 +113,7 @@ rep = dict(TITLE=E(C.TITLE), STAND=E(C.STAND), APPROACHES=ap, APPROACHNOTE=note,
   NAV=''.join(f'<a href="#q-{q["id"]}">{E(q["short"])}</a>' for q in C.QUESTIONS), INDEX=''.join(f'<li><a href="#q-{q["id"]}">{E(q["q"], quote=False)}</a></li>' for q in C.QUESTIONS),
   BIB=''.join(bib(i) for i in sorted(C.BIB, key=key)), MISSING=''.join(f'<li><p><b>{E(a, quote=False)}</b></p><p>{E(b, quote=False)}. {E(c, quote=False)}: {E(d, quote=False)}.</p></li>' for a, b, c, d in C.MISSING),
   CHECK=''.join(f'<li>{rich(c)}</li>' for c in C.CHECK), COUNTS=f'{len(C.BIB)} works: {n["read"]} read whole, {n["part"]} in part, {n["abstract"]} from an abstract, {n["reported"]} secondhand')
-for k, v in rep.items():
+for k, v in (rep | FIGS).items():
     if '{{'+k+'}}' not in T: die('template lacks', k)
     T = T.replace('{{'+k+'}}', v)
 if '{{' in T: die('unfilled', re.search(r'\{\{.*?\}\}', T)[0])

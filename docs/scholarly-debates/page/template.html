@@ -27,13 +27,15 @@ nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid
 nav div{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;font:500 16px/1 var(--sans)}
 nav a{flex:none;padding:16px 0;text-decoration:none;color:var(--mid)}
 /* the picture: two structures */
-.fig{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
-.fig>div{background:var(--paper);border:1px solid var(--line);padding:22px}
-.fig h3{margin:0;font-size:22px}.fig .gk{font:20px/1.4 var(--greek);color:var(--mid)}
-svg{display:block;width:100%;max-width:440px;height:auto;margin:12px auto 6px;font:500 15px var(--sans)}
-svg text{fill:var(--ink);text-anchor:middle}svg .m{fill:var(--mid)}svg .r{fill:var(--red)}
-svg line{stroke:var(--ink);stroke-width:1.6}svg circle{fill:var(--hl);stroke:var(--ink);stroke-width:1.6}
-.names{font:400 16px/1.45 var(--sans);margin-top:12px}.names li{display:grid;grid-template-columns:7.2em 1fr;gap:10px;padding:7px 0;border-top:1px solid var(--line)}.names b{font-weight:600}
+.fig{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr);gap:0 44px;margin-top:22px;padding:24px 0 30px;border-top:1px solid var(--line)}
+.fig h3{margin:0;font-size:26px}.fig .gk{font:21px/1.4 var(--greek);color:var(--mid)}.pat>p{margin-top:.35em}
+svg{display:block;width:100%;height:auto}svg text{text-anchor:middle;fill:var(--ink)}
+.w{font-family:Oswald,var(--sans);font-weight:700;font-size:21px}.fig svg .w[x="2"]{text-anchor:start}.v{font:italic 400 15.5px var(--read)}
+.ln{fill:none;stroke:var(--ink);stroke-width:2.6}.gap{fill:none;stroke:var(--bg);stroke-width:3}.hd{fill:var(--ink)}
+.one{fill:var(--red)}svg .onet{fill:var(--bg);font-size:inherit}.out{fill:var(--ink)}.in{fill:var(--bg)}svg .outt{fill:var(--bg);font-size:19px}svg .int{font-size:18px}.eq{stroke:var(--ink);stroke-width:3.5}
+figcaption{font:400 15.5px/1.5 var(--sans);color:var(--mid);margin-top:12px;max-width:44ch}figcaption b{color:var(--ink);font-weight:650}
+ul.names li.cap{display:block;border:0;color:var(--mid)}
+.names{font:400 15.5px/1.4 var(--sans);margin-top:14px}.names li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:6px 0;border-top:1px solid var(--line)}.names b{font-weight:600}
 .key{margin-top:18px;font-size:18px}
 .qs{counter-reset:q;margin-top:8px;max-width:46em}.qs li{counter-increment:q;display:grid;grid-template-columns:2em 1fr;padding:11px 0;border-bottom:1px solid var(--line);font:500 18px/1.4 var(--sans)}.qs li::before{content:counter(q);color:var(--red);font:700 20px/1.25 Oswald,var(--sans)}
 .ap{display:grid;grid-template-columns:repeat(3,1fr);gap:0 34px;margin-top:6px}.ap article{border-top:1px solid var(--line);padding:16px 0 24px;margin-top:14px}.ap h3{margin:0 0 6px;font-size:20px}.ap p{font-size:16.5px}
@@ -55,8 +57,8 @@ blockquote{margin:14px 0 0;padding-left:16px;border-left:3px solid var(--red)}bl
 .tags{font:400 14.5px/1.5 var(--sans);color:var(--mid)}.tags span:not(.ext){font-weight:600;margin-right:10px}.tags .reported,.tags .abstract{color:var(--red)}
 .miss{counter-reset:m;columns:2;column-gap:48px;margin-top:16px}.miss li{counter-increment:m;break-inside:avoid;padding:10px 0 12px 34px;position:relative;border-top:1px solid var(--line);font-size:16px;line-height:1.5}.miss li::before{content:counter(m);position:absolute;left:0;color:var(--red);font:700 17px/1.5 Oswald,var(--sans)}.miss p+p{margin-top:.2em;color:var(--mid)}
 .ask{background:var(--ink);color:var(--bg);border:0;margin:56px 0 0;padding:44px 0 52px}.ask h2{font-size:clamp(30px,5vw,46px)}.ask p{margin-top:12px;font-size:19px}
-@media(max-width:900px){.ap{grid-template-columns:1fr 1fr}.pos,.two,.bib,.miss{display:block;columns:1}}
-@media(max-width:640px){.fig,.ap{grid-template-columns:1fr}.fig>div{padding:18px 16px}.ap article{margin-top:0}section{margin-top:44px}summary{border-top:1px solid var(--line);margin-top:20px;display:flex;justify-content:space-between;align-items:center;min-height:52px}summary h3{margin:0}summary::after{flex:none;margin:0 6px 0 12px}.fold+h3{margin-top:26px}section>.fold>summary:has(h2){border:0;margin:0}.q header{gap:14px}.ex li{grid-template-columns:4.4em 1fr}}
+@media(max-width:900px){.fig{grid-template-columns:1fr 1fr;gap:0 36px}.pat{display:contents}.pat>*{grid-column:1/-1}.pat .names{order:9;margin-top:22px}.fig figure{margin-top:22px}.ap{grid-template-columns:1fr 1fr}.pos,.two,.bib,.miss{display:block;columns:1}}
+@media(max-width:640px){.fig,.ap{grid-template-columns:1fr}.fig figure{max-width:400px;margin-inline:auto;width:100%}.ap article{margin-top:0}section{margin-top:44px}summary{border-top:1px solid var(--line);margin-top:20px;display:flex;justify-content:space-between;align-items:center;min-height:52px}summary h3{margin:0}summary::after{flex:none;margin:0 6px 0 12px}.fold+h3{margin-top:26px}section>.fold>summary:has(h2){border:0;margin:0}.q header{gap:14px}.ex li{grid-template-columns:4.4em 1fr}}
 </style></head><body>
 <div class="wrap">
 <div class="top"><a href="https://aristotle.johnhboyer.com">Aristotle Reader</a><span>Scholarly debates · experiment</span></div>
@@ -68,21 +70,16 @@ blockquote{margin:14px 0 0;padding-left:16px;border-left:3px solid var(--red)}bl
 <main class="wrap">
 <section style="border:0;margin-top:14px"><h2>Two patterns, and one name for both</h2>
 <div class="fig">
-<div><h3>Toward one</h3><p class="gk" lang="grc">πρὸς ἕν</p>
-<svg viewBox="0 0 400 230" role="img" aria-label="Diet, medicine, complexion and body are each called healthy by a different relation to health">
-<line x1="200" y1="112" x2="78" y2="42"/><line x1="200" y1="112" x2="322" y2="42"/><line x1="200" y1="112" x2="78" y2="186"/><line x1="200" y1="112" x2="322" y2="186"/>
-<circle cx="200" cy="112" r="44"/><text x="200" y="117" font-weight="650">health</text>
-<text x="78" y="28">a diet</text><text x="322" y="28">a medicine</text><text x="78" y="208">a complexion</text><text x="322" y="208">a body</text>
-<text class="m" x="98" y="88">keeps it</text><text class="m" x="304" y="88">makes it</text><text class="m" x="66" y="150">is a sign of it</text><text class="m" x="312" y="152">can have it</text></svg>
-<p>Many things, each related in its own way to one first thing.</p>
-<ul class="names"><li><b>Aristotle</b><span>“toward one”, never “analogy”</span></li><li><b>Aquinas</b><span>analogy, as order to one</span></li><li><b>Cajetan</b><span>analogy of attribution, so called by misuse</span></li><li><b>Owen</b><span>focal meaning</span></li><li><b>Irwin</b><span>focal connection</span></li><li><b>Shields</b><span>core-dependent homonymy</span></li></ul></div>
-<div><h3>Proportion</h3><p class="gk" lang="grc">ἀναλογία</p>
-<svg viewBox="0 0 400 230" role="img" aria-label="Sight is to body as reason is to soul">
-<line x1="92" y1="62" x2="92" y2="164"/><line x1="308" y1="62" x2="308" y2="164"/>
-<text x="92" y="48" font-size="19" font-weight="650">sight</text><text x="92" y="192" font-size="19" font-weight="650">body</text><text x="308" y="48" font-size="19" font-weight="650">reason</text><text x="308" y="192" font-size="19" font-weight="650">soul</text>
-<text class="r" x="200" y="127" font-size="44" font-weight="600">=</text><text class="m" x="138" y="118">is in</text><text class="m" x="262" y="118">is in</text></svg>
-<p>Four terms, and the same relation twice. Nothing comes first.</p>
-<ul class="names"><li><b>Aristotle</b><span>“analogy”</span></li><li><b>Aquinas</b><span>proportionality, one kind of analogy (De veritate)</span></li><li><b>Cajetan</b><span>analogy of proportionality, the only true analogy</span></li></ul></div>
+<div class="pat"><h3>Toward one</h3><p class="gk" lang="grc">πρὸς ἕν</p><p>Different relations, one first thing.</p>
+<ul class="names"><li class="cap">What each calls it</li><li><b>Aristotle</b><span>“toward one”, never “analogy”</span></li><li><b>Aquinas</b><span>analogy, as order to one</span></li><li><b>Cajetan</b><span>analogy of attribution, so called by misuse</span></li><li><b>Owen</b><span>focal meaning</span></li><li><b>Irwin</b><span>focal connection</span></li><li><b>Shields</b><span>core-dependent homonymy</span></li></ul></div>
+<figure>{{FIG_HEALTH}}<figcaption><b>Healthy.</b> Each thing is called healthy by its own link to health.</figcaption></figure>
+<figure>{{FIG_SUBSTANCE}}<figcaption><b>Being.</b> Each thing is said to be by its own link to substance (<a href="https://aristotle.johnhboyer.com/Meta/book/4?loc=1003b:5">Metaphysics IV.2</a>).</figcaption></figure>
+</div>
+<div class="fig">
+<div class="pat"><h3>Proportion</h3><p class="gk" lang="grc">ἀναλογία</p><p>One relation, repeated. Nothing comes first.</p>
+<ul class="names"><li class="cap">What each calls it</li><li><b>Aristotle</b><span>“analogy”</span></li><li><b>Aquinas</b><span>proportionality, one kind of analogy (De veritate)</span></li><li><b>Cajetan</b><span>analogy of proportionality, the only true analogy</span></li></ul></div>
+<figure>{{FIG_SIGHT}}<figcaption><b>Good.</b> Sight and reason are good in the same way, each in its own place (<a href="https://aristotle.johnhboyer.com/EN/book/1?loc=1096b:28">Ethics I.6</a>).</figcaption></figure>
+<figure>{{FIG_STRAIGHT}}<figcaption><b>Being?</b> Each category has its matching term (<a href="https://aristotle.johnhboyer.com/Meta/book/14?loc=1093b:18">Metaphysics XIV.6</a>). Whether this makes being one by analogy is question 3.</figcaption></figure>
 </div>
 <p class="key">Much of the debate below comes from calling both of these “analogy”. Being is Aristotle’s hard case: which pattern does it follow, or does it follow both?</p>
 <h3>The five questions</h3><ol class="qs">{{INDEX}}</ol></section>

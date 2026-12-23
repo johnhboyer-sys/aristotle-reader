@@ -43,7 +43,7 @@ reading stay out of this public repository.
 | `.../data/works.json` | 125 records (a work read by two readers has two readings; the Stanford entry on analogy is there twice, as `ashworth1999` and `ashworthdettore2025`): catalogue details, what was read, theses and positions in our words, no quotations |
 | `.../data/links.csv` | 248 links: who cites whom, for what, and agrees, disagrees, corrects, extends, reports, or mentions |
 | `.../notes/part-a.md` to `part-d.md` | Each reader's notes: disputes, who answers whom, whose sorting, open points, wanted |
-| `.../page/content.py`, `template.html`, `bibfix.py` | The page's words, look, and bibliography fixes |
+| `.../page/content.py`, `template.html`, `figures.py`, `bibfix.py` | The page's words, look, the two pictures, and bibliography fixes |
 | `.../page/page.html`, `excerpts.json` | The built page, and the excerpts on it with their sources |
 | `.../tools/checkquotes.py` | Checks quotations against page text; `test_checkquotes.py` holds the failing cases |
 | `.../tools/build_page.py` | Builds the page; stops if any quotation or passage isn't where it says |
