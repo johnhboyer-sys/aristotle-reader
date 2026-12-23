@@ -1,7 +1,8 @@
 """The owner's taps -> applied.json: python3 -I take.py SAVED.json DATE [--write]
 
 SAVED.json holds what the question pages (rulings) and the cards page (findings, bulk) saved, put together by hand: {"rulings": {"q1": {"choice": "A"}}, "findings": {"EN-1_3": {"choice":
-"accept"}}, "bulk": {"EN": {"ids": [...]}}}. Without --write it only says what it would take. A finding's own ruling stands
+"accept"}}, "bulk": {"EN": {"ids": [...]}}}. The headings page adds "no" and "ok" as it saved them: {"no": {"Phys_P1_2.2": {"no": true}},
+"ok": {"Phys": {"keys": [...]}}}; a work is taken only when he accepted its rest, without what he turned down. Without --write it only says what it would take. A finding's own ruling stands
 before a bulk one; a rejected finding is not taken; one that falls away with an answer, or that only an answer settles, is
 named and left. Entries already in applied.json stay. assemble.py then applies them, or refuses.
 """
@@ -38,10 +39,27 @@ def take(saved, date, findings, questions, applied):
     return [{'take': t, 'by': 'John', 'date': date, 'where': 'its question page' if t in questions else 'the cards page'} for t in new], left
 
 
+def heads(saved, date, ready, have):
+    """an entry for each work whose headings he accepted; "but" holds every heading of it that he did not"""
+    known = {e['work']: {f'{e["work"]}_{o["id"]}'.replace(':', '_'): o['id'] for o in e['ops']} for e in ready}
+    no = {k for k, v in saved.get('no', {}).items() if v.get('no')}
+    ok = {w: set(v['keys']) for w, v in saved.get('ok', {}).items() if v.get('keys')}
+    strange = (no | {k for ks in ok.values() for k in ks}) - {k for d in known.values() for k in d}
+    if strange:
+        raise SystemExit(f'not known: {sorted(strange)}')
+    out = []
+    for w, keys in ok.items():
+        if f'headings-{w}' not in have:
+            but = [i for k, i in known[w].items() if k in no or k not in keys]
+            out.append({'take': f'headings-{w}', 'by': 'John', 'date': date, 'where': 'the headings page', **({'but': but} if but else {})})
+    return out
+
+
 def main(argv):
     read = lambda p: json.load(open(p, encoding='utf-8'))
     applied = read(HERE / 'applied.json')
     new, left = take(read(argv[0]), argv[1], read(HERE / 'findings.json'), read(HERE / 'questions.json'), applied)
+    new += heads(read(argv[0]), argv[1], read(HERE / 'headings/ready.json'), {e['take'] for e in applied})
     print(f'{len(new)} to take: {[e["take"] for e in new]}')
     print('\n'.join(f'{why}: {refs}' for why, refs in left.items() if refs) or 'none left')
     if '--write' in argv:

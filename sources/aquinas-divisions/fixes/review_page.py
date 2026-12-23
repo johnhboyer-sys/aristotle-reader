@@ -59,7 +59,7 @@ def lines(ops, nodes):
 
 def main():
     findings, answers = load('findings.json'), {e['take'] for e in load('applied.json')}
-    out_of_play = []
+    out_of_play, to_headings = [], [f['finding'] for f in findings if f.get('headings') and not f['ops']]   # those are judged on the headings page
     for f in findings:   # a question already answered: the steps that now hold, or none
         for k in f.get('when', {}):
             if set(k.split('+')) <= answers and f['verdict'] != 'question':
@@ -72,7 +72,7 @@ def main():
     for work, title in WORKS:
         nodes = {n['id']: n for n in json.load(open(HERE.parent / f'{work}.json', encoding='utf-8'))}
         for f in findings:
-            if f['work'] != work or f['verdict'] == 'question' or f['finding'] in out_of_play:
+            if f['work'] != work or f['verdict'] == 'question' or f['finding'] in out_of_play + to_headings:
                 continue
             r = review[f['finding']]
             la, seen = [[r['key'], r['la']]], r['la']
@@ -88,14 +88,14 @@ def main():
                           'gone': [FALLS[k] for k, v in f.get('when', {}).items() if not v]})
     waiting = [f['finding'] for f in findings if f['verdict'] == 'question' and not f.get('question')]
     settled = sum(1 for f in findings if f['verdict'] == 'question')
-    if waiting or len(cards) + settled + len(out_of_play) != len(findings):
+    if waiting or len(cards) + settled + len(set(out_of_play + to_headings)) != len(findings):
         sys.exit(f'{len(findings)} findings, and {len(cards)} cards + {settled} settled by a question')
     out = HERE.parent / 'page/review'
     out.mkdir(parents=True, exist_ok=True)
     (out / 'cards.json').write_text(json.dumps({'cards': cards}, ensure_ascii=False, separators=(',', ':')),
                                     encoding='utf-8')
     (out / 'index.html').write_text((HERE / 'review-template.html').read_text(encoding='utf-8'), encoding='utf-8')
-    print(f'{settled} findings belong to a question, {out_of_play} fell away with an answer; {len(cards)} cards, '
+    print(f'{settled} findings belong to a question, {out_of_play} fell away with an answer, {len(to_headings)} are on the headings page; {len(cards)} cards, '
           f'{sum(1 for c in cards if c["group"] == "judge")} of them to judge; {(out / "cards.json").stat().st_size} bytes')
 
 

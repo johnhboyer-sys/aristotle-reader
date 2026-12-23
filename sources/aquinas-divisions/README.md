@@ -16,7 +16,7 @@ The De anima's division is in `../aquinas-da/division/berquist/` and has been ru
   - `findings.json`: the 432 findings, each read against its Latin, with a verdict (`right`, `doubtful`, `wrong`, or settled by a `question`), the reason, and the exact steps.
   - `questions.json`: the exact steps of each answer to the five general questions. `questions-shown.json`: their Latin, the names of the choices, and the recommendations.
   - `structure.py`: the steps (set, add, move, drop) and what it refuses. `test_structure.py` tests it, and tries every answer with every finding.
-  - `headings/`: new headings for the kind John rejects, drafts only (`headings/BRIEF.md`).
+  - `headings/`: new headings for the kind John rejects, drafts only (`headings/BRIEF.md`). `merge.py` joins the two readings and later decisions (`mine.json`) into `headings.json`; `ready.py` makes them applicable (`ready.json`); `page.py` builds the page John rules on.
   - `question_pages.py` + `question-template.html` → `page/q1/` … `page/q5/` (not tracked): one page for each question. The outlines on them are read from the tree each answer produces. The links are in `HANDOFF-DIVISIONS.md`.
   - `review_page.py` + `review-template.html` → `page/review/` (not tracked), the page of 375 finding cards https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL.
   - `take.py`: turns what those pages saved into entries of `applied.json`.

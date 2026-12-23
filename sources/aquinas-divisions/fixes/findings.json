@@ -349,16 +349,12 @@
   "verdict": "right",
   "amended": true,
   "reason": "“Them” has no noun, and the heading drops half of what is said: these men must hold that generation differs from alteration, and cannot. My wording says both.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.1.1.3.2.2.1.1",
-    "was": {
-     "en": "Statement that for them generation cannot be other than alteration"
-    },
-    "to": {
-     "en": "Statement that those who posit many principles must distinguish generation from alteration, yet cannot"
-    }
+    "was": "Statement that for them generation cannot be other than alteration",
+    "en": "Statement that those who posit many principles must distinguish generation from alteration, yet cannot"
    }
   ]
  },
@@ -482,46 +478,27 @@
   "work": "GC",
   "verdict": "right",
   "reason": "None of the four headings says which question.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1",
-    "was": {
-     "en": "The principal question determined"
-    },
-    "to": {
-     "en": "Why, in things not generated from one another, one is generated _simpliciter_ and another in a certain respect"
-    }
+    "was": "The principal question determined",
+    "en": "Why, in things not generated from one another, one is generated _simpliciter_ and another in a certain respect"
    },
    {
-    "op": "set",
     "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.1",
-    "was": {
-     "en": "The question raised"
-    },
-    "to": {
-     "en": "Statement of the question"
-    }
+    "was": "The question raised",
+    "en": "Statement of the question"
    },
    {
-    "op": "set",
     "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.2",
-    "was": {
-     "en": "The question solved"
-    },
-    "to": {
-     "en": "Solution: what signifies substance is generated _simpliciter_"
-    }
+    "was": "The question solved",
+    "en": "Solution: what signifies substance is generated _simpliciter_"
    },
    {
-    "op": "set",
     "id": "2.1.1.2.2.1.2.1.2.3.3.2.2.1.3",
-    "was": {
-     "en": "Summary"
-    },
-    "to": {
-     "en": "Summary of generation _simpliciter_ and in a certain respect"
-    }
+    "was": "Summary",
+    "en": "Summary of generation _simpliciter_ and in a certain respect"
    }
   ]
  },
@@ -572,7 +549,7 @@
     "node": {
      "id": "2.1.1.2.2.2.2.2.1.2.1.1.2.IntGC-GC_9.1",
      "parent": "2.1.1.2.2.2.2.2.1.2.1.1.2",
-     "en": "Statement that many impossibilities follow if matter without magnitude is in a body",
+     "en": "Many impossibilities, if matter without magnitude is in a body as in a vessel",
      "la": "Et primo proponit quod intendit",
      "said": "1.12.3",
      "first": "1.12.3",
@@ -1000,7 +977,7 @@
     "node": {
      "id": "2.1.2.2.2.2.2.1.1.2.2.SensMem-Sens_8.2",
      "parent": "2.1.2.2.2.2.2.1.1.2.2",
-     "en": "The last part of the definition shown: savour as bringing taste from potency to act",
+     "en": "Proof of the last part of the definition: savour as bringing taste from potency to act",
      "la": "manifestat definitionem saporis, et quantum ad ultimam partem eius",
      "said": "1.10.14",
      "first": "1.10.14",
@@ -1180,16 +1157,12 @@
   "work": "Mem",
   "verdict": "right",
   "reason": "“Manifestat hoc quod ultimo dixerat”: the example shows only that man does not understand without a phantasm.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.2.1.2",
-    "was": {
-     "en": "The premise shown by the example of the geometer"
-    },
-    "to": {
-     "en": "The need of a phantasm in understanding shown by the example of the geometer"
-    }
+    "was": "The premise shown by the example of the geometer",
+    "en": "The need of a phantasm in understanding shown by the example of the geometer"
    }
   ]
  },
@@ -1729,16 +1702,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "2.2.1.2.1.1.2.1.2.2.1",
-    "was": {
-     "en": "Special ways of demonstrating it excluded"
-    },
-    "to": {
-     "en": "Exclusion of special ways of demonstrating what a thing is"
-    }
-   },
-   {
-    "op": "set",
     "id": "2.2.1.2.1.1.2.1.2.2.1.1",
     "was": {
      "en": "Not through convertible terms"
@@ -1766,6 +1729,13 @@
     "to": {
      "en": "What a thing is as not demonstrated by taking what is required for it"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "2.2.1.2.1.1.2.1.2.2.1",
+    "was": "Special ways of demonstrating it excluded",
+    "en": "Exclusion of special ways of demonstrating what a thing is"
    }
   ]
  },
@@ -1821,16 +1791,12 @@
   "work": "APo",
   "verdict": "right",
   "reason": "“It” has no noun.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.2.1.2.1.1.2.1.2.2.1.1.3.1",
-    "was": {
-     "en": "The way to make it manifest"
-    },
-    "to": {
-     "en": "The fitting way to make the absurdity manifest: two immediate propositions"
-    }
+    "was": "The way to make it manifest",
+    "en": "The fitting way to make the absurdity manifest: two immediate propositions"
    }
   ]
  },
@@ -1839,16 +1805,12 @@
   "work": "APo",
   "verdict": "right",
   "reason": "“Against it” is the very fault rule 3 names.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.2.1.2.1.1.2.1.2.2.1.3.1.1.1.2",
-    "was": {
-     "en": "Arguments against it"
-    },
-    "to": {
-     "en": "Arguments that what a thing is is not demonstrated from such a supposition"
-    }
+    "was": "Arguments against it",
+    "en": "Arguments that what a thing is is not demonstrated from such a supposition"
    }
   ]
  },
@@ -1957,16 +1919,12 @@
   "work": "APo",
   "verdict": "right",
   "reason": "The heading does not say what the doubt is.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.2.1.2.2.2.2.2.2.3",
-    "was": {
-     "en": "A doubt raised from the foregoing"
-    },
-    "to": {
-     "en": "Doubt whether the cause of the several middles is taken from the first universal or from the singulars"
-    }
+    "was": "A doubt raised from the foregoing",
+    "en": "Doubt whether the cause of the several middles is taken from the first universal or from the singulars"
    }
   ]
  },
@@ -2206,16 +2164,12 @@
   "work": "Phys",
   "verdict": "right",
   "reason": "The part states the whole intention, both nature acting for an end and necessity.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "P1:2.2.2.2.2.2.2.1",
-    "was": {
-     "en": "Nature as among the causes that act for an end, proposed"
-    },
-    "to": {
-     "en": "The intention: nature as acting for an end, and necessity in natural things"
-    }
+    "was": "Nature as among the causes that act for an end, proposed",
+    "en": "The intention: nature as acting for an end, and necessity in natural things"
    }
   ]
  },
@@ -2224,16 +2178,12 @@
   "work": "Phys",
   "verdict": "right",
   "reason": "“Prosequitur propositum” is rendered “Determination of” everywhere else in this commentary.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "P1:2.2.2.2.2.2.2.2",
-    "was": {
-     "en": "Pursuit of the end and necessity in nature"
-    },
-    "to": {
-     "en": "Determination of the end and necessity in nature"
-    }
+    "was": "Pursuit of the end and necessity in nature",
+    "en": "Determination of the end and necessity in nature"
    }
   ]
  },
@@ -2430,36 +2380,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "P1:2.2.1.2.1.1",
-    "was": {
-     "en": "The question of their difference"
-    },
-    "to": {
-     "en": "The question how the mathematician differs from the natural philosopher"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P1:2.2.1.2.1.2",
-    "was": {
-     "en": "Arguments on the question of their difference"
-    },
-    "to": {
-     "en": "Arguments on the question of the difference"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P1:2.2.1.2.1.3",
-    "was": {
-     "en": "Solution to the question of their difference"
-    },
-    "to": {
-     "en": "Solution to the question of the difference"
-    }
-   },
-   {
-    "op": "set",
     "id": "P1:2.2.1.2.1.3.2.1",
     "was": {
      "en": "Confirmation from the difference of their definitions"
@@ -2468,6 +2388,23 @@
      "en": "Confirmation from the definitions the mathematician and the natural philosopher assign"
     }
    }
+  ],
+  "headings": [
+   {
+    "id": "P1:2.2.1.2.1.1",
+    "was": "The question of their difference",
+    "en": "The question how the mathematician differs from the natural philosopher"
+   },
+   {
+    "id": "P1:2.2.1.2.1.2",
+    "was": "Arguments on the question of their difference",
+    "en": "Arguments on the question of the difference"
+   },
+   {
+    "id": "P1:2.2.1.2.1.3",
+    "was": "Solution to the question of their difference",
+    "en": "Solution to the question of the difference"
+   }
   ]
  },
  {
@@ -2475,16 +2412,12 @@
   "work": "Phys",
   "verdict": "right",
   "reason": "“Their” has no noun.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "P1:2.1.1.3.1.2.1",
-    "was": {
-     "en": "How their arguments are to be solved"
-    },
-    "to": {
-     "en": "How Parmenides's and Melissus's arguments are to be solved"
-    }
+    "was": "How their arguments are to be solved",
+    "en": "How Parmenides's and Melissus's arguments are to be solved"
    }
   ]
  },
@@ -2766,16 +2699,12 @@
   "verdict": "right",
   "amended": true,
   "reason": "“The truth determined” names no matter. My wording keeps to noun phrases.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "P2:1.2.2.1.1.3.2.3",
-    "was": {
-     "en": "The truth determined"
-    },
-    "to": {
-     "en": "The truth: the same quality regained as not making the motion one in number"
-    }
+    "was": "The truth determined",
+    "en": "The truth: the same quality regained as not making the motion one in number"
    }
   ]
  },
@@ -2784,16 +2713,12 @@
   "work": "Phys",
   "verdict": "right",
   "reason": "The heading does not say which question.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "P2:1.2.2.2.1.2.1.2.1",
-    "was": {
-     "en": "The question raised"
-    },
-    "to": {
-     "en": "The question which rest is contrary to which motion"
-    }
+    "was": "The question raised",
+    "en": "The question which rest is contrary to which motion"
    }
   ]
  },
@@ -2802,16 +2727,12 @@
   "work": "Phys",
   "verdict": "right",
   "reason": "“The truth determined” names no matter.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "P2:1.2.2.2.1.2.1.2.2",
-    "was": {
-     "en": "The truth determined"
-    },
-    "to": {
-     "en": "The truth about the contrariety of rest to motion and of rest to rest"
-    }
+    "was": "The truth determined",
+    "en": "The truth about the contrariety of rest to motion and of rest to rest"
    }
   ]
  },
@@ -2820,21 +2741,17 @@
   "work": "Phys",
   "verdict": "right",
   "reason": "“The truth determined” names no matter.",
-  "ops": [
-   {
-    "op": "set",
-    "id": "P2:1.2.2.2.2.1.1.2.1.1",
-    "was": {
-     "en": "The truth determined"
-    },
-    "to": {
-     "en": "The truth: natural and unnatural generation, corruption, increase, and alteration"
-    }
-   }
-  ],
+  "ops": [],
   "when": {
    "1C": []
-  }
+  },
+  "headings": [
+   {
+    "id": "P2:1.2.2.2.2.1.1.2.1.1",
+    "was": "The truth determined",
+    "en": "The truth: natural and unnatural generation, corruption, increase, and alteration"
+   }
+  ]
  },
  {
   "finding": "Phys-2#14",
@@ -3286,162 +3203,12 @@
   "ops": [
    {
     "op": "set",
-    "id": "P2:2.1.1.2.2.2.1.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: time divisible as length and motion are"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.1.1.2.2.2.1.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that time is divisible as length and motion are"
-    }
-   },
-   {
-    "op": "set",
     "id": "P2:2.1.1.1.2",
     "was": {
      "en": "The proof"
     },
     "to": {
-     "en": "Arguments against composing a continuum of indivisibles, and points in them made plain"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.1.1.2.2.1.3",
-    "was": {
-     "en": "Proof"
-    },
-    "to": {
-     "en": "Proof that motion over a magnitude of indivisibles is composed of indivisibles"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.1.1.2.2.2.1.2.2.1.2.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: the swifter as moved over an equal magnitude in less time"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.1.1.2.2.2.1.2.2.1.2.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that the swifter is moved over an equal magnitude in less time"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.1.1.2.2.2.1.2.2.2.2",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: time continuous if magnitude is"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.1.1.2.2.2.2.3",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that time and magnitude are alike infinite"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.1.1.2.2.2.2.3.1",
-    "was": {
-     "en": "The proposition restated"
-    },
-    "to": {
-     "en": "The proposition: no infinite magnitude crossed in finite time, nor a finite in infinite time"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.1.1.2.2.2.2.3.2",
-    "was": {
-     "en": "Proof"
-    },
-    "to": {
-     "en": "Proof that neither time nor magnitude is infinite without the other"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.2.1.1.1.3.1.1",
-    "was": {
-     "en": "The conclusion"
-    },
-    "to": {
-     "en": "Conclusion: one and the same now as the end of the past and of the future"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.2.1.1.1.3.1.2",
-    "was": {
-     "en": "Proof of the conclusion"
-    },
-    "to": {
-     "en": "Proof that the end of the past and of the future is one now"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.2.2.1.1.1.1.2.1.2",
-    "was": {
-     "en": "The proposition made plain"
-    },
-    "to": {
-     "en": "The division of the five together made plain"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.2.2.1.1.1.2.1.1.1.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: what has been changed as in the term to which"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.2.2.1.1.1.2.1.1.1.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that what has been changed is in the term to which"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.2.2.1.1.1.2.2.2.1.2.1.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: being changed before every having been changed"
+     "en": "Arguments against composing a continuum of indivisibles, and explanation of the arguments' doubtful premises"
     }
    },
    {
@@ -3456,56 +3223,6 @@
    },
    {
     "op": "set",
-    "id": "P2:2.2.2.1.1.2.1.1.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: no infinite time over a finite magnitude"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.2.2.1.1.2.1.1.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that no infinite time is taken over a finite magnitude"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:2.2.2.1.2.2.2.2",
-    "was": {
-     "en": "Proof"
-    },
-    "to": {
-     "en": "Proof that what is moved is never in one and the same state through a time"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:3.1.2.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that the movers and the moved do not go on without end"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:3.1.3.1.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that nothing is between mover and moved"
-    }
-   },
-   {
-    "op": "set",
     "id": "P2:3.1.3.2",
     "was": {
      "en": "Proof that all alteration is by sensible qualities"
@@ -3513,230 +3230,10 @@
     "to": {
      "en": "All alteration as by sensible qualities"
     }
-   },
-   {
-    "op": "set",
-    "id": "P2:3.1.3.2.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: all alteration by sensible qualities"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:3.1.3.2.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that all alteration is by sensible qualities"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:3.1.3.2.2.2.2.2.1.2.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: change of virtue and vice as following on an alteration"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:3.1.3.2.2.2.2.2.1.2.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that change of virtue and vice follows on an alteration"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.1.1.1.1",
-    "was": {
-     "en": "The question stated"
-    },
-    "to": {
-     "en": "The question stated: whether motion ever began or will ever end"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.1.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: the whole self-mover as not moving itself as a whole"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.1.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that the whole self-mover does not move itself as a whole"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: each part of the self-mover as not moved by the other"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that each part of the self-mover is not moved by the other"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.2.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: a part of the self-mover as not moving itself"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.2.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that a part of the self-mover does not move itself"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.1.3.2.1.1.1.2.2.2.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that the self-mover has an immobile mover and a moved part"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.1.3.2.1.1.2.1",
-    "was": {
-     "en": "The proposition"
-    },
-    "to": {
-     "en": "The proposition: the first mover as everlasting"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.2.1.2.1.2.1.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Proof that no motion but local motion is continuous"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.2.1.2.1.2.1.2.1.1",
-    "was": {
-     "en": "The proposition shown"
-    },
-    "to": {
-     "en": "Proof from the opposites between which changes run"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.2.1.2.1.2.2.1.1",
-    "was": {
-     "en": "The proposition shown"
-    },
-    "to": {
-     "en": "Circular motion alone as able to be continuous without end"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.2.1.2.1.2.2.2.1",
-    "was": {
-     "en": "The intention"
-    },
-    "to": {
-     "en": "The intention: reflected motion as not continuous, by logical arguments"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.2.1.2.1.2.2.2.2",
-    "was": {
-     "en": "Proof of the proposition"
-    },
-    "to": {
-     "en": "Logical proof that reflected motion is not continuous"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.2.2.2.1.2.2.1.1",
-    "was": {
-     "en": "The conclusion intended"
-    },
-    "to": {
-     "en": "The conclusion: no finite power in an infinite magnitude"
-    }
-   },
-   {
-    "op": "set",
-    "id": "P2:4.2.2.2.2.1.3.2.1",
-    "was": {
-     "en": "The proposition shown"
-    },
-    "to": {
-     "en": "Proof of one mover from the continuity of motion"
-    }
    }
   ],
   "when": {
    "1C": [
-    {
-     "op": "set",
-     "id": "P2:2.1.1.2.2.2.1.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: time divisible as length and motion are"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.1.1.2.2.2.1.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that time is divisible as length and motion are"
-     }
-    },
     {
      "op": "set",
      "id": "P2:2.1.1.1.2",
@@ -3744,107 +3241,7 @@
       "en": "The proof"
      },
      "to": {
-      "en": "Arguments against composing a continuum of indivisibles, and points in them made plain"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.1.1.2.2.1.3",
-     "was": {
-      "en": "Proof"
-     },
-     "to": {
-      "en": "Proof that motion over a magnitude of indivisibles is composed of indivisibles"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.1.1.2.2.2.2.3",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that time and magnitude are alike infinite"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.1.1.2.2.2.2.3.1",
-     "was": {
-      "en": "The proposition restated"
-     },
-     "to": {
-      "en": "The proposition: no infinite magnitude crossed in finite time, nor a finite in infinite time"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.1.1.2.2.2.2.3.2",
-     "was": {
-      "en": "Proof"
-     },
-     "to": {
-      "en": "Proof that neither time nor magnitude is infinite without the other"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.2.1.1.1.3.1.1",
-     "was": {
-      "en": "The conclusion"
-     },
-     "to": {
-      "en": "Conclusion: one and the same now as the end of the past and of the future"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.2.1.1.1.3.1.2",
-     "was": {
-      "en": "Proof of the conclusion"
-     },
-     "to": {
-      "en": "Proof that the end of the past and of the future is one now"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.2.2.1.1.1.1.2.1.2",
-     "was": {
-      "en": "The proposition made plain"
-     },
-     "to": {
-      "en": "The division of the five together made plain"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.2.2.1.1.1.2.1.1.1.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: what has been changed as in the term to which"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.2.2.1.1.1.2.1.1.1.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that what has been changed is in the term to which"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.2.2.1.1.1.2.2.2.1.2.1.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: being changed before every having been changed"
+      "en": "Arguments against composing a continuum of indivisibles, and explanation of the arguments' doubtful premises"
      }
     },
     {
@@ -3859,56 +3256,6 @@
     },
     {
      "op": "set",
-     "id": "P2:2.2.2.1.1.2.1.1.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: no infinite time over a finite magnitude"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.2.2.1.1.2.1.1.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that no infinite time is taken over a finite magnitude"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:2.2.2.1.2.2.2.2",
-     "was": {
-      "en": "Proof"
-     },
-     "to": {
-      "en": "Proof that what is moved is never in one and the same state through a time"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:3.1.2.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that the movers and the moved do not go on without end"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:3.1.3.1.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that nothing is between mover and moved"
-     }
-    },
-    {
-     "op": "set",
      "id": "P2:3.1.3.2",
      "was": {
       "en": "Proof that all alteration is by sensible qualities"
@@ -3916,199 +3263,211 @@
      "to": {
       "en": "All alteration as by sensible qualities"
      }
-    },
-    {
-     "op": "set",
-     "id": "P2:3.1.3.2.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: all alteration by sensible qualities"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:3.1.3.2.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that all alteration is by sensible qualities"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:3.1.3.2.2.2.2.2.1.2.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: change of virtue and vice as following on an alteration"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:3.1.3.2.2.2.2.2.1.2.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that change of virtue and vice follows on an alteration"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.1.1.1.1",
-     "was": {
-      "en": "The question stated"
-     },
-     "to": {
-      "en": "The question stated: whether motion ever began or will ever end"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.1.3.2.1.1.1.2.2.1.1.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: the whole self-mover as not moving itself as a whole"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.1.3.2.1.1.1.2.2.1.1.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that the whole self-mover does not move itself as a whole"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: each part of the self-mover as not moved by the other"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that each part of the self-mover is not moved by the other"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.2.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: a part of the self-mover as not moving itself"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.2.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that a part of the self-mover does not move itself"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.1.3.2.1.1.1.2.2.2.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that the self-mover has an immobile mover and a moved part"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.1.3.2.1.1.2.1",
-     "was": {
-      "en": "The proposition"
-     },
-     "to": {
-      "en": "The proposition: the first mover as everlasting"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.2.1.2.1.2.1.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Proof that no motion but local motion is continuous"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.2.1.2.1.2.1.2.1.1",
-     "was": {
-      "en": "The proposition shown"
-     },
-     "to": {
-      "en": "Proof from the opposites between which changes run"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.2.1.2.1.2.2.1.1",
-     "was": {
-      "en": "The proposition shown"
-     },
-     "to": {
-      "en": "Circular motion alone as able to be continuous without end"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.2.1.2.1.2.2.2.1",
-     "was": {
-      "en": "The intention"
-     },
-     "to": {
-      "en": "The intention: reflected motion as not continuous, by logical arguments"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.2.1.2.1.2.2.2.2",
-     "was": {
-      "en": "Proof of the proposition"
-     },
-     "to": {
-      "en": "Logical proof that reflected motion is not continuous"
-     }
-    },
-    {
-     "op": "set",
-     "id": "P2:4.2.2.2.2.1.3.2.1",
-     "was": {
-      "en": "The proposition shown"
-     },
-     "to": {
-      "en": "Proof of one mover from the continuity of motion"
-     }
     }
    ]
-  }
+  },
+  "headings": [
+   {
+    "id": "P2:2.1.1.2.2.2.1.1",
+    "was": "The proposition",
+    "en": "The proposition: time divisible as length and motion are"
+   },
+   {
+    "id": "P2:2.1.1.2.2.2.1.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that time is divisible as length and motion are"
+   },
+   {
+    "id": "P2:2.1.1.2.2.1.3",
+    "was": "Proof",
+    "en": "Proof that motion over a magnitude of indivisibles is composed of indivisibles"
+   },
+   {
+    "id": "P2:2.1.1.2.2.2.1.2.2.1.2.1",
+    "was": "The proposition",
+    "en": "The proposition: the swifter as moved over an equal magnitude in less time"
+   },
+   {
+    "id": "P2:2.1.1.2.2.2.1.2.2.1.2.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that the swifter is moved over an equal magnitude in less time"
+   },
+   {
+    "id": "P2:2.1.1.2.2.2.1.2.2.2.2",
+    "was": "The proposition",
+    "en": "The proposition: time continuous if magnitude is"
+   },
+   {
+    "id": "P2:2.1.1.2.2.2.2.3",
+    "was": "Proof of the proposition",
+    "en": "Proof that time and magnitude are alike infinite"
+   },
+   {
+    "id": "P2:2.1.1.2.2.2.2.3.1",
+    "was": "The proposition restated",
+    "en": "The proposition: no infinite magnitude crossed in finite time, nor a finite in infinite time"
+   },
+   {
+    "id": "P2:2.1.1.2.2.2.2.3.2",
+    "was": "Proof",
+    "en": "Proof that neither time nor magnitude is infinite without the other"
+   },
+   {
+    "id": "P2:2.2.1.1.1.3.1.1",
+    "was": "The conclusion",
+    "en": "Conclusion: one and the same now as the end of the past and of the future"
+   },
+   {
+    "id": "P2:2.2.1.1.1.3.1.2",
+    "was": "Proof of the conclusion",
+    "en": "Proof that the end of the past and of the future is one now"
+   },
+   {
+    "id": "P2:2.2.2.1.1.1.1.2.1.2",
+    "was": "The proposition made plain",
+    "en": "The division of the five together made plain"
+   },
+   {
+    "id": "P2:2.2.2.1.1.1.2.1.1.1.1",
+    "was": "The proposition",
+    "en": "The proposition: what has been changed as in the term to which"
+   },
+   {
+    "id": "P2:2.2.2.1.1.1.2.1.1.1.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that what has been changed is in the term to which"
+   },
+   {
+    "id": "P2:2.2.2.1.1.1.2.2.2.1.2.1.1",
+    "was": "The proposition",
+    "en": "The proposition: being changed before every having been changed"
+   },
+   {
+    "id": "P2:2.2.2.1.1.2.1.1.1",
+    "was": "The proposition",
+    "en": "The proposition: no infinite time over a finite magnitude"
+   },
+   {
+    "id": "P2:2.2.2.1.1.2.1.1.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that no infinite time is taken over a finite magnitude"
+   },
+   {
+    "id": "P2:2.2.2.1.2.2.2.2",
+    "was": "Proof",
+    "en": "Proof that what is moved is never in one and the same state through a time"
+   },
+   {
+    "id": "P2:3.1.2.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that the movers and the moved do not go on without end"
+   },
+   {
+    "id": "P2:3.1.3.1.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that nothing is between mover and moved"
+   },
+   {
+    "id": "P2:3.1.3.2.1",
+    "was": "The proposition",
+    "en": "The proposition: all alteration by sensible qualities"
+   },
+   {
+    "id": "P2:3.1.3.2.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that all alteration is by sensible qualities"
+   },
+   {
+    "id": "P2:3.1.3.2.2.2.2.2.1.2.1",
+    "was": "The proposition",
+    "en": "The proposition: change of virtue and vice as following on an alteration"
+   },
+   {
+    "id": "P2:3.1.3.2.2.2.2.2.1.2.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that change of virtue and vice follows on an alteration"
+   },
+   {
+    "id": "P2:4.1.1.1.1",
+    "was": "The question stated",
+    "en": "The question stated: whether motion ever began or will ever end"
+   },
+   {
+    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.1.1",
+    "was": "The proposition",
+    "en": "The proposition: the whole self-mover as not moving itself as a whole"
+   },
+   {
+    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.1.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that the whole self-mover does not move itself as a whole"
+   },
+   {
+    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1.1",
+    "was": "The proposition",
+    "en": "The proposition: each part of the self-mover as not moved by the other"
+   },
+   {
+    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.1.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that each part of the self-mover is not moved by the other"
+   },
+   {
+    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.2.1",
+    "was": "The proposition",
+    "en": "The proposition: a part of the self-mover as not moving itself"
+   },
+   {
+    "id": "P2:4.2.1.3.2.1.1.1.2.2.1.2.2.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that a part of the self-mover does not move itself"
+   },
+   {
+    "id": "P2:4.2.1.3.2.1.1.1.2.2.2.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that the self-mover has an immobile mover and a moved part"
+   },
+   {
+    "id": "P2:4.2.1.3.2.1.1.2.1",
+    "was": "The proposition",
+    "en": "The proposition: the first mover as everlasting"
+   },
+   {
+    "id": "P2:4.2.2.1.2.1.2.1.2",
+    "was": "Proof of the proposition",
+    "en": "Proof that no motion but local motion is continuous"
+   },
+   {
+    "id": "P2:4.2.2.1.2.1.2.1.2.1.1",
+    "was": "The proposition shown",
+    "en": "Proof from the opposites between which changes run"
+   },
+   {
+    "id": "P2:4.2.2.1.2.1.2.2.1.1",
+    "was": "The proposition shown",
+    "en": "Circular motion alone as able to be continuous without end"
+   },
+   {
+    "id": "P2:4.2.2.1.2.1.2.2.2.1",
+    "was": "The intention",
+    "en": "The intention: reflected motion as not continuous, by logical arguments"
+   },
+   {
+    "id": "P2:4.2.2.1.2.1.2.2.2.2",
+    "was": "Proof of the proposition",
+    "en": "Logical proof that reflected motion is not continuous"
+   },
+   {
+    "id": "P2:4.2.2.2.2.1.2.2.1.1",
+    "was": "The conclusion intended",
+    "en": "The conclusion: no finite power in an infinite magnitude"
+   },
+   {
+    "id": "P2:4.2.2.2.2.1.3.2.1",
+    "was": "The proposition shown",
+    "en": "Proof of one mover from the continuity of motion"
+   }
+  ]
  },
  {
   "finding": "Phys-3#2",
@@ -4265,16 +3624,6 @@
    },
    {
     "op": "set",
-    "id": "P2:3.2.1.2.2.1.1",
-    "was": {
-     "en": "The objection"
-    },
-    "to": {
-     "en": "The argument"
-    }
-   },
-   {
-    "op": "set",
     "id": "P2:3.2.1.2.2.2",
     "was": {
      "en": "Objection to the contrary"
@@ -4282,6 +3631,13 @@
     "to": {
      "en": "Argument to the contrary"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "P2:3.2.1.2.2.1.1",
+    "was": "The objection",
+    "en": "The argument"
    }
   ]
  },
@@ -4344,7 +3700,7 @@
      "en": "The question whether sameness is taken from the affection or from the subject"
     },
     "to": {
-     "en": "The question on the answer: sameness of the affection or of the subject"
+     "en": "A question on the answer: what must be the same in alterations compared"
     }
    },
    {
@@ -4352,7 +3708,7 @@
     "node": {
      "id": "P2:3.2.1.3.2.3.2.2.2.Phys-3_9.1",
      "parent": "P2:3.2.1.3.2.3.2.2.2",
-     "en": "The question raised",
+     "en": "Whether the affection must be the same, or the subject",
      "la": "et est quaestio quam primo movet, talis",
      "said": "7.8.12",
      "first": "7.8.12",
@@ -4389,16 +3745,13 @@
     "to": {
      "en": "Argument against the position of Anaxagoras and Empedocles: a fiction without reason"
     }
-   },
+   }
+  ],
+  "headings": [
    {
-    "op": "set",
     "id": "P2:4.1.2.2.2",
-    "was": {
-     "en": "Against the reason they assumed: that it is so by nature"
-    },
-    "to": {
-     "en": "Argument against the reason Anaxagoras and Empedocles assumed: that motion is so by nature"
-    }
+    "was": "Against the reason they assumed: that it is so by nature",
+    "en": "Argument against the reason Anaxagoras and Empedocles assumed: that motion is so by nature"
    }
   ]
  },
@@ -4407,26 +3760,17 @@
   "work": "Phys",
   "verdict": "right",
   "reason": "“Where it is plain” does not say what is plain.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "P2:4.2.1.3.2.1.1.1.1.2.1",
-    "was": {
-     "en": "Where it is plain: things moved by force and things that move themselves"
-    },
-    "to": {
-     "en": "What is plainly moved by another: things moved by force and things that move themselves"
-    }
+    "was": "Where it is plain: things moved by force and things that move themselves",
+    "en": "What is plainly moved by another: things moved by force and things that move themselves"
    },
    {
-    "op": "set",
     "id": "P2:4.2.1.3.2.1.1.1.1.2.2",
-    "was": {
-     "en": "Where it is doubtful: heavy and light things moved by nature"
-    },
-    "to": {
-     "en": "What is doubtfully moved by another: heavy and light things moved by nature"
-    }
+    "was": "Where it is doubtful: heavy and light things moved by nature",
+    "en": "What is doubtfully moved by another: heavy and light things moved by nature"
    }
   ]
  },
@@ -5013,16 +4357,12 @@
   "work": "Cael",
   "verdict": "right",
   "reason": "The heading names Aristotle.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.2.3.2",
-    "was": {
-     "en": "The question determined by Aristotle's own opinion"
-    },
-    "to": {
-     "en": "Determination of the truth about the world's generation and corruption"
-    }
+    "was": "The question determined by Aristotle's own opinion",
+    "en": "Determination of the truth about the world's generation and corruption"
    }
   ]
  },
@@ -5031,16 +4371,12 @@
   "work": "Cael",
   "verdict": "right",
   "reason": "The pronoun has no noun.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.2.2.2.2.3.2.2.2.2.1",
-    "was": {
-     "en": "Their condition concluded from the premises"
-    },
-    "to": {
-     "en": "Condition of the beings outside the heaven, concluded from the premises"
-    }
+    "was": "Their condition concluded from the premises",
+    "en": "Condition of the beings outside the heaven, concluded from the premises"
    }
   ]
  },
@@ -5049,16 +4385,12 @@
   "work": "Cael",
   "verdict": "right",
   "reason": "The pronoun has no noun.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.2.2.2.2.3.2.2.2.2.1.1",
-    "was": {
-     "en": "Conditions of the things here removed from them"
-    },
-    "to": {
-     "en": "Removal of the condition of the things here from the beings outside the heaven"
-    }
+    "was": "Conditions of the things here removed from them",
+    "en": "Removal of the condition of the things here from the beings outside the heaven"
    }
   ]
  },
@@ -5103,16 +4435,12 @@
   "work": "Cael",
   "verdict": "right",
   "reason": "The word he explains in the Latin is “aeternum”; “aeon” is the Greek.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.2.2.2.2.3.2.2.2.2.1.2.2",
-    "was": {
-     "en": "The name \"aeon\" explained"
-    },
-    "to": {
-     "en": "Explanation of the name “eternal”"
-    }
+    "was": "The name \"aeon\" explained",
+    "en": "Explanation of the name “eternal”"
    }
   ]
  },
@@ -5139,16 +4467,12 @@
   "work": "Cael",
   "verdict": "right",
   "reason": "The pronoun has no noun.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.2.2.2.2.3.2.2.2.2.2",
-    "was": {
-     "en": "Their condition shown from what is commonly said"
-    },
-    "to": {
-     "en": "Condition of the beings outside the heaven, shown from what is commonly said"
-    }
+    "was": "Their condition shown from what is commonly said",
+    "en": "Condition of the beings outside the heaven, shown from what is commonly said"
    }
   ]
  },
@@ -5257,46 +4581,27 @@
   "work": "Cael",
   "verdict": "right",
   "reason": "“Statement of the intention” names no matter.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.2.3.1.1",
-    "was": {
-     "en": "Statement of the intention"
-    },
-    "to": {
-     "en": "The question proposed: whether the world is generated or ungenerated, corruptible or incorruptible"
-    }
+    "was": "Statement of the intention",
+    "en": "The question proposed: whether the world is generated or ungenerated, corruptible or incorruptible"
    },
    {
-    "op": "set",
     "id": "2.1.1.2.1",
-    "was": {
-     "en": "Statement of the intention"
-    },
-    "to": {
-     "en": "The intention: the parts of the universe according to species"
-    }
+    "was": "Statement of the intention",
+    "en": "The intention: the parts of the universe according to species"
    },
    {
-    "op": "set",
     "id": "2.1.2.1.2.2.1",
-    "was": {
-     "en": "Statement of the intention"
-    },
-    "to": {
-     "en": "The intention: a common proof that no body is infinite"
-    }
+    "was": "Statement of the intention",
+    "en": "The intention: a common proof that no body is infinite"
    },
    {
-    "op": "set",
     "id": "2.1.2.2.1",
-    "was": {
-     "en": "Statement of the intention"
-    },
-    "to": {
-     "en": "The intention: that there cannot be many worlds"
-    }
+    "was": "Statement of the intention",
+    "en": "The intention: that there cannot be many worlds"
    }
   ]
  },
@@ -5305,26 +4610,17 @@
   "work": "Cael",
   "verdict": "right",
   "reason": "“Statement of the intention” names no matter.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.1.1.2.2.1.2.2.1.1",
-    "was": {
-     "en": "Statement of the intention"
-    },
-    "to": {
-     "en": "Statement: the fifth body as ungenerated, incorruptible, without growth, and unalterable"
-    }
+    "was": "Statement of the intention",
+    "en": "Statement: the fifth body as ungenerated, incorruptible, without growth, and unalterable"
    },
    {
-    "op": "set",
     "id": "2.1.2.2.2.1.1.2.2.1",
-    "was": {
-     "en": "Statement of the intention"
-    },
-    "to": {
-     "en": "Statement: natural bodies as moved neither by another nor by violence"
-    }
+    "was": "Statement of the intention",
+    "en": "Statement: natural bodies as moved neither by another nor by violence"
    }
   ]
  },
@@ -5334,16 +4630,6 @@
   "verdict": "right",
   "reason": "The principle is one, that impossible and false are not the same; what he numbers under it are not principles.",
   "ops": [
-   {
-    "op": "set",
-    "id": "2.1.2.3.2.2.1.2.1.1.1.1",
-    "was": {
-     "en": "Principles set down first"
-    },
-    "to": {
-     "en": "The principle that impossible and false do not signify the same"
-    }
-   },
    {
     "op": "set",
     "id": "2.1.2.3.2.2.1.2.1.1.1.1.a1",
@@ -5383,6 +4669,13 @@
     "to": {
      "en": "Fourth point"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "2.1.2.3.2.2.1.2.1.1.1.1",
+    "was": "Principles set down first",
+    "en": "The principle that impossible and false do not signify the same"
    }
   ]
  },
@@ -5833,21 +5126,17 @@
   "work": "Cael",
   "verdict": "right",
   "reason": "“It” has no noun, and what is proved is the last thing said, the many earths moved about the middle.",
-  "ops": [
-   {
-    "op": "set",
-    "id": "2.2.2.2.1.1.2.1.2",
-    "was": {
-     "en": "A proof offered for it"
-    },
-    "to": {
-     "en": "The Pythagoreans' proof of many earths moved about the middle: the eclipses of the moon"
-    }
-   }
-  ],
+  "ops": [],
   "when": {
    "1C": []
-  }
+  },
+  "headings": [
+   {
+    "id": "2.2.2.2.1.1.2.1.2",
+    "was": "A proof offered for it",
+    "en": "The Pythagoreans' proof of many earths moved about the middle: the eclipses of the moon"
+   }
+  ]
  },
  {
   "finding": "Cael-2#19",
@@ -5905,16 +5194,6 @@
   "reason": "“Infert duas conclusiones. Quarum prima est … Secunda conclusio est”; the heading names only the second. If you answer 1C this falls away.",
   "ops": [
    {
-    "op": "set",
-    "id": "2.2.2.2.2.1.1.1.3.3.3",
-    "was": {
-     "en": "Conclusion: the earth not moved in the middle"
-    },
-    "to": {
-     "en": "Two conclusions: the earth in the middle of the world, and immovable"
-    }
-   },
-   {
     "op": "add",
     "node": {
      "id": "2.2.2.2.2.1.1.1.3.3.3.Cael-2_23.1",
@@ -5945,7 +5224,14 @@
   ],
   "when": {
    "1C": []
-  }
+  },
+  "headings": [
+   {
+    "id": "2.2.2.2.2.1.1.1.3.3.3",
+    "was": "Conclusion: the earth not moved in the middle",
+    "en": "Two conclusions: the earth in the middle of the world, and immovable"
+   }
+  ]
  },
  {
   "finding": "Cael-2#24",
@@ -6558,16 +5844,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "2.2.1.1.2.2.3.2.2.3.2",
-    "was": {
-     "en": "The question solved"
-    },
-    "to": {
-     "en": "Solution to the question of heat"
-    }
-   },
-   {
-    "op": "set",
     "id": "2.2.1.1.2.2.3.2.2.3.2.1",
     "was": {
      "en": "Solution to the question of heat"
@@ -6576,6 +5852,13 @@
      "en": "The solution: two causes of heat from the heavenly bodies"
     }
    }
+  ],
+  "headings": [
+   {
+    "id": "2.2.1.1.2.2.3.2.2.3.2",
+    "was": "The question solved",
+    "en": "Solution to the question of heat"
+   }
   ]
  },
  {
@@ -6583,16 +5866,12 @@
   "work": "Mete",
   "verdict": "right",
   "reason": "The child repeats its parent.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.2.1.2.1.1.2.2.2.2.1.2.1.2.3",
-    "was": {
-     "en": "The doubt solved"
-    },
-    "to": {
-     "en": "The solution itself: sweet water raised, salt water left in the natural place of water"
-    }
+    "was": "The doubt solved",
+    "en": "The solution itself: sweet water raised, salt water left in the natural place of water"
    }
   ]
  },
@@ -6652,32 +5931,12 @@
    },
    {
     "op": "set",
-    "id": "2.2.1.1.3.1.3.2.1.1.1",
-    "was": {
-     "en": "The opinion stated"
-    },
-    "to": {
-     "en": "The Pythagoreans' opinion stated"
-    }
-   },
-   {
-    "op": "set",
     "id": "2.2.1.1.3.1.3.2.1.1.2",
     "was": {
      "en": "Refutation of the opinion"
     },
     "to": {
      "en": "Refutation of the Pythagoreans' opinion"
-    }
-   },
-   {
-    "op": "set",
-    "id": "2.2.1.1.3.1.3.2.1.3.1",
-    "was": {
-     "en": "The opinion recited"
-    },
-    "to": {
-     "en": "The third opinion recited"
     }
    },
    {
@@ -6696,32 +5955,12 @@
    "1A": [
     {
      "op": "set",
-     "id": "2.2.1.1.3.1.3.2.1.1.1",
-     "was": {
-      "en": "The opinion stated"
-     },
-     "to": {
-      "en": "The Pythagoreans' opinion stated"
-     }
-    },
-    {
-     "op": "set",
      "id": "2.2.1.1.3.1.3.2.1.1.2",
      "was": {
       "en": "Refutation of the opinion"
      },
      "to": {
       "en": "Refutation of the Pythagoreans' opinion"
-     }
-    },
-    {
-     "op": "set",
-     "id": "2.2.1.1.3.1.3.2.1.3.1",
-     "was": {
-      "en": "The opinion recited"
-     },
-     "to": {
-      "en": "The third opinion recited"
      }
     },
     {
@@ -6768,32 +6007,12 @@
     },
     {
      "op": "set",
-     "id": "2.2.1.1.3.1.3.2.1.1.1",
-     "was": {
-      "en": "The opinion stated"
-     },
-     "to": {
-      "en": "The Pythagoreans' opinion stated"
-     }
-    },
-    {
-     "op": "set",
      "id": "2.2.1.1.3.1.3.2.1.1.2",
      "was": {
       "en": "Refutation of the opinion"
      },
      "to": {
       "en": "Refutation of the Pythagoreans' opinion"
-     }
-    },
-    {
-     "op": "set",
-     "id": "2.2.1.1.3.1.3.2.1.3.1",
-     "was": {
-      "en": "The opinion recited"
-     },
-     "to": {
-      "en": "The third opinion recited"
      }
     },
     {
@@ -6807,7 +6026,19 @@
      }
     }
    ]
-  }
+  },
+  "headings": [
+   {
+    "id": "2.2.1.1.3.1.3.2.1.1.1",
+    "was": "The opinion stated",
+    "en": "The Pythagoreans' opinion stated"
+   },
+   {
+    "id": "2.2.1.1.3.1.3.2.1.3.1",
+    "was": "The opinion recited",
+    "en": "The third opinion recited"
+   }
+  ]
  },
  {
   "finding": "Mete#19",
@@ -7381,16 +6612,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "M1:2.1.1.2.2.1.1.1.2.2.1",
-    "was": {
-     "en": "Account of their opinions"
-    },
-    "to": {
-     "en": "Account of the opinions positing a cause of the good"
-    }
-   },
-   {
-    "op": "set",
     "id": "M1:2.1.1.2.2.1.1.1.2.2.1.1",
     "was": {
      "en": "Reasons that moved them to posit a cause besides the material"
@@ -7408,6 +6629,13 @@
     "to": {
      "en": "Diverse ways of positing the cause of the good"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "M1:2.1.1.2.2.1.1.1.2.2.1",
+    "was": "Account of their opinions",
+    "en": "Account of the opinions positing a cause of the good"
    }
   ]
  },
@@ -7577,16 +6805,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "M2:0.1.2.3.1.1",
-    "was": {
-     "en": "The question raised"
-    },
-    "to": {
-     "en": "The question whether one science considers substance and the axioms"
-    }
-   },
-   {
-    "op": "set",
     "id": "M2:0.1.2.3.1.2",
     "was": {
      "en": "Solution: one science, philosophy, considers substance and the axioms alike"
@@ -7594,6 +6812,13 @@
     "to": {
      "en": "Solution to the question: one science considers both"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "M2:0.1.2.3.1.1",
+    "was": "The question raised",
+    "en": "The question whether one science considers substance and the axioms"
    }
   ]
  },
@@ -7919,7 +7144,7 @@
     "node": {
      "id": "M2:0.2.2.1.2.2.1.1.1.Meta-3_2.1",
      "parent": "M2:0.2.2.1.2.2.1.1.1",
-     "en": "The sign shown in the practical sciences",
+     "en": "The sign in the practical sciences",
      "la": "Et hoc manifestat primo in practicis scientiis",
      "said": "6.2.4",
      "first": "6.2.4",
@@ -7932,7 +7157,7 @@
     "node": {
      "id": "M2:0.2.2.1.2.2.1.1.1.Meta-3_2.2",
      "parent": "M2:0.2.2.1.2.2.1.1.1",
-     "en": "The sign shown in the speculative sciences",
+     "en": "The sign in the speculative sciences",
      "la": "Et deinde ostendit idem in scientiis speculativis",
      "said": "6.2.5",
      "first": "6.2.5",
@@ -7955,7 +7180,7 @@
      "en": "The subject divided into matter, form, and composite"
     },
     "to": {
-     "en": "The division of the subject stated"
+     "en": "The subject, or first substance, as said analogically of matter, form, and composite"
     }
    }
   ]
@@ -8837,66 +8062,37 @@
   "work": "Meta",
   "verdict": "right",
   "reason": "“Shown by” does not say what is shown, in six headings.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "M4:2.1.2.1.1.2.1",
-    "was": {
-     "en": "Shown by the example of geometry"
-    },
-    "to": {
-     "en": "Proof from the example of geometry that one science considers all things reduced to being"
-    }
+    "was": "Shown by the example of geometry",
+    "en": "Proof from the example of geometry that one science considers all things reduced to being"
    },
    {
-    "op": "set",
     "id": "M4:2.1.3.1.1.2.1.1.1",
-    "was": {
-     "en": "Shown by induction from the sciences"
-    },
-    "to": {
-     "en": "Proof by induction that no science considers being per accidens"
-    }
+    "was": "Shown by induction from the sciences",
+    "en": "Proof by induction that no science considers being per accidens"
    },
    {
-    "op": "set",
     "id": "M4:2.1.3.1.1.2.1.2.1",
-    "was": {
-     "en": "Shown from the definition of being per accidens"
-    },
-    "to": {
-     "en": "Proof from the definition of being per accidens"
-    }
+    "was": "Shown from the definition of being per accidens",
+    "en": "Proof from the definition of being per accidens"
    },
    {
-    "op": "set",
     "id": "M4:2.1.3.1.1.2.1.2.2",
-    "was": {
-     "en": "Shown from its causes, unlike those of being per se"
-    },
-    "to": {
-     "en": "Proof from the causes of being per accidens"
-    }
+    "was": "Shown from its causes, unlike those of being per se",
+    "en": "Proof from the causes of being per accidens"
    },
    {
-    "op": "set",
     "id": "M4:2.2.2.2.1.1.2.2.3.1",
-    "was": {
-     "en": "Shown from the difference of formal and moving causes"
-    },
-    "to": {
-     "en": "Proof from the difference of formal and moving causes"
-    }
+    "was": "Shown from the difference of formal and moving causes",
+    "en": "Proof from the difference of formal and moving causes"
    },
    {
-    "op": "set",
     "id": "M4:2.1.3.2.1.2.5",
-    "was": {
-     "en": "The same shown by examples"
-    },
-    "to": {
-     "en": "Examples of the one act of mover and mobile"
-    }
+    "was": "The same shown by examples",
+    "en": "Examples of the one act of mover and mobile"
    }
   ]
  },
@@ -8955,16 +8151,6 @@
   "verdict": "right",
   "reason": "Eight headings in a row say “its” or “it” and never name the first mover.",
   "ops": [
-   {
-    "op": "set",
-    "id": "M4:2.2.2.2.2.1.2.1.1.1",
-    "was": {
-     "en": "Its perfection shown"
-    },
-    "to": {
-     "en": "Proof of the first mover's perfection"
-    }
-   },
    {
     "op": "set",
     "id": "M4:2.2.2.2.2.1.2.1.1.1.2",
@@ -9035,6 +8221,13 @@
      "en": "Delight in the soul of the heaven desiring and understanding the first mover"
     }
    }
+  ],
+  "headings": [
+   {
+    "id": "M4:2.2.2.2.2.1.2.1.1.1",
+    "was": "Its perfection shown",
+    "en": "Proof of the first mover's perfection"
+   }
   ]
  },
  {
@@ -9050,7 +8243,7 @@
      "en": "How they failed in these three"
     },
     "to": {
-     "en": "The three failings of those who say the principles are contraries made clear"
+     "en": "How those who say the principles are contraries failed in each of three points"
     }
    },
    {
@@ -9700,16 +8893,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "E1:2.2.2.1.1.1.2.1.2.1.2.2.1",
-    "was": {
-     "en": "Statement that some held choice to be desire, anger, will, or opinion"
-    },
-    "to": {
-     "en": "The thesis that choice is not desire, anger, will, or opinion"
-    }
-   },
-   {
-    "op": "set",
     "id": "E1:2.2.2.1.1.1.2.1.2.1.2.2.2",
     "was": {
      "en": "Proof that choice is none of these"
@@ -9717,6 +8900,13 @@
     "to": {
      "en": "Proof that choice is not desire, anger, will, or opinion"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "E1:2.2.2.1.1.1.2.1.2.1.2.2.1",
+    "was": "Statement that some held choice to be desire, anger, will, or opinion",
+    "en": "The thesis that choice is not desire, anger, will, or opinion"
    }
   ]
  },
@@ -9744,16 +8934,12 @@
   "work": "EN",
   "verdict": "right",
   "reason": "A clause, with “this” lacking its noun.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "E1:2.2.2.1.1.1.2.1.2.2.1.1.2.1.3",
-    "was": {
-     "en": "That this follows from the premises: nothing else remains"
-    },
-    "to": {
-     "en": "Proof from the division of causes that counsel is about things in our power"
-    }
+    "was": "That this follows from the premises: nothing else remains",
+    "en": "Proof from the division of causes that counsel is about things in our power"
    }
   ]
  },
@@ -10329,26 +9515,17 @@
   "work": "EN",
   "verdict": "right",
   "reason": "“The second member” cannot be read without the text.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "E2:2.2.2.1.1.2.1.2.1.2.2.2.2.1.2.2",
-    "was": {
-     "en": "Reply to the question as to the second member"
-    },
-    "to": {
-     "en": "Reply as to the hearer's pain or pleasure: undetermined"
-    }
+    "was": "Reply to the question as to the second member",
+    "en": "Reply as to the hearer's pain or pleasure: undetermined"
    },
    {
-    "op": "set",
     "id": "E2:2.2.2.1.1.2.1.2.1.2.2.2.2.1.2.3",
-    "was": {
-     "en": "Something determined as to the first member: the reproaches spoken"
-    },
-    "to": {
-     "en": "Reply as to what is said: not every reproach to be made"
-    }
+    "was": "Something determined as to the first member: the reproaches spoken",
+    "en": "Reply as to what is said: not every reproach to be made"
    }
   ]
  },
@@ -10535,16 +9712,12 @@
   "work": "EN",
   "verdict": "right",
   "reason": "The heading does not say which question.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.1.1.2",
-    "was": {
-     "en": "Another question determined before"
-    },
-    "to": {
-     "en": "Another question already determined: how reciprocation stands to the just"
-    }
+    "was": "Another question determined before",
+    "en": "Another question already determined: how reciprocation stands to the just"
    }
   ]
  },
@@ -10631,7 +9804,7 @@
     "node": {
      "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.1.2.1.2.2.1.2.1.EN-3_11.1",
      "parent": "E2:2.2.2.1.1.2.2.1.1.2.2.2.1.2.1.2.2.1.2.1",
-     "en": "The natural just shown by its effect or power",
+     "en": "The natural just as to its effect or power: the same everywhere",
      "la": "Uno modo secundum effectum vel virtutem",
      "said": "5.12.3",
      "first": "5.12.3",
@@ -10644,7 +9817,7 @@
     "node": {
      "id": "E2:2.2.2.1.1.2.2.1.1.2.2.2.1.2.1.2.2.1.2.1.EN-3_11.2",
      "parent": "E2:2.2.2.1.1.2.2.1.1.2.2.2.1.2.1.2.2.1.2.1",
-     "en": "The natural just shown by its cause",
+     "en": "The natural just as to its cause: nature, not human opinion",
      "la": "Alio modo manifestat hoc iustum secundum causam",
      "said": "5.12.3",
      "first": "5.12.3",
@@ -10939,16 +10112,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2",
-    "was": {
-     "en": "The matter shown"
-    },
-    "to": {
-     "en": "The general and the special matter of continence and incontinence"
-    }
-   },
-   {
-    "op": "set",
     "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2",
     "was": {
      "en": "The special matter"
@@ -10956,6 +10119,13 @@
     "to": {
      "en": "The special matter of continence and incontinence"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2",
+    "was": "The matter shown",
+    "en": "The general and the special matter of continence and incontinence"
    }
   ]
  },
@@ -10967,16 +10137,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.1.1",
-    "was": {
-     "en": "The point shown"
-    },
-    "to": {
-     "en": "Continence and incontinence said diversely about necessary and not necessary pleasures"
-    }
-   },
-   {
-    "op": "set",
     "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.1.1.2",
     "was": {
      "en": "How one is diversely called continent or incontinent about them"
@@ -10984,6 +10144,13 @@
     "to": {
      "en": "How one is diversely called continent or incontinent about human pleasures"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.1.1",
+    "was": "The point shown",
+    "en": "Continence and incontinence said diversely about necessary and not necessary pleasures"
    }
   ]
  },
@@ -11043,16 +10210,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.2.2.2.1",
-    "was": {
-     "en": "Statement of the point"
-    },
-    "to": {
-     "en": "Statement that incontinence about unnatural pleasures is not _simpliciter_"
-    }
-   },
-   {
-    "op": "set",
     "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.2.2.2.1.1",
     "was": {
      "en": "Such desires as beyond the bounds of human vice"
@@ -11070,16 +10227,18 @@
     "to": {
      "en": "Mastery of unnatural desires as continence by likeness"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.2.2.2.1",
+    "was": "Statement of the point",
+    "en": "Statement that incontinence about unnatural pleasures is not _simpliciter_"
    },
    {
-    "op": "set",
     "id": "E3:2.2.2.2.1.1.2.3.2.2.1.2.2.1.2.2.2.2",
-    "was": {
-     "en": "The point made plain"
-    },
-    "to": {
-     "en": "The statement about unnatural desires made plain"
-    }
+    "was": "The point made plain",
+    "en": "The statement about unnatural desires made plain"
    }
   ]
  },
@@ -11696,21 +10855,17 @@
   "work": "EN",
   "verdict": "right",
   "reason": "“It” has no noun.",
-  "ops": [
-   {
-    "op": "set",
-    "id": "E3:2.2.2.2.2.2.3.2.1.2.2.2.2.2",
-    "was": {
-     "en": "A doubt concluded from it: whether friends are needed more in good fortune or in bad"
-    },
-    "to": {
-     "en": "A doubt concluded from the second argument: whether friends are needed more in good fortune or in bad"
-    }
-   }
-  ],
+  "ops": [],
   "when": {
    "1C": []
-  }
+  },
+  "headings": [
+   {
+    "id": "E3:2.2.2.2.2.2.3.2.1.2.2.2.2.2",
+    "was": "A doubt concluded from it: whether friends are needed more in good fortune or in bad",
+    "en": "A doubt concluded from the second argument: whether friends are needed more in good fortune or in bad"
+   }
+  ]
  },
  {
   "finding": "EN-5#10",
@@ -11720,16 +10875,6 @@
   "ops": [
    {
     "op": "set",
-    "id": "E3:2.2.2.2.2.2.3.1.2.2.1.2.2.1.1",
-    "was": {
-     "en": "Statement"
-    },
-    "to": {
-     "en": "Statement that benevolence does not lead to friendship for the useful or the pleasant"
-    }
-   },
-   {
-    "op": "set",
     "id": "E3:2.2.2.2.2.2.3.1.2.2.1.2.2.1.2",
     "was": {
      "en": "Proof: no benevolence in those friendships"
@@ -11737,6 +10882,13 @@
     "to": {
      "en": "Proof: no place for benevolence in friendships for the useful or the pleasant"
     }
+   }
+  ],
+  "headings": [
+   {
+    "id": "E3:2.2.2.2.2.2.3.1.2.2.1.2.2.1.1",
+    "was": "Statement",
+    "en": "Statement that benevolence does not lead to friendship for the useful or the pleasant"
    }
   ]
  },
@@ -11763,16 +10915,12 @@
   "work": "EN",
   "verdict": "right",
   "reason": "“The same” stands for a noun the heading does not give.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "E3:2.3.1.1.2.2.2.2.1.1.2",
-    "was": {
-     "en": "The same shown by signs"
-    },
-    "to": {
-     "en": "Proof by signs that pleasures differ in species as operations do"
-    }
+    "was": "The same shown by signs",
+    "en": "Proof by signs that pleasures differ in species as operations do"
    }
   ]
  },
@@ -11781,16 +10929,12 @@
   "work": "EN",
   "verdict": "right",
   "reason": "“The principal point” does not say what the point is.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "E3:2.2.2.2.2.2.3.1.2.1.2.1.3",
-    "was": {
-     "en": "The principal point made plain"
-    },
-    "to": {
-     "en": "Explanation: each work of friendship as belonging to the virtuous man toward himself"
-    }
+    "was": "The principal point made plain",
+    "en": "Explanation: each work of friendship as belonging to the virtuous man toward himself"
    }
   ]
  },
@@ -12485,16 +11629,12 @@
   "work": "Pol",
   "verdict": "right",
   "reason": "“The point proposed” does not stand alone.",
-  "ops": [
+  "ops": [],
+  "headings": [
    {
-    "op": "set",
     "id": "2.2.2.1.1.1.2.2.1.2.3.2.1.1",
-    "was": {
-     "en": "The point proposed"
-    },
-    "to": {
-     "en": "What is to be considered: how ruler and subject both need and need not learn the same things"
-    }
+    "was": "The point proposed",
+    "en": "What is to be considered: how ruler and subject both need and need not learn the same things"
    }
   ]
  }

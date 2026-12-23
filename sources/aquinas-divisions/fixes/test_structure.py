@@ -6,6 +6,7 @@ written. The last cases take the real questions.json and findings.json with ever
 """
 import contextlib
 import io
+import itertools
 import json
 import sys
 import tempfile
@@ -86,6 +87,9 @@ ENTRIES = [
     ('a finding that falls away with an answer', [{'take': 'T#1', **RULING}, {'take': '1B', **RULING}], 'falls away'),
     ('an answer that changes nothing', [{'take': '1B', **RULING}], None),
     ('a part under a listed argument, ruled by 1A', [{'take': 'T#2', **RULING}, {'take': '1A', **RULING}], None),
+    ('one step he turned down', [{'take': 'T#3', **RULING, 'but': [LAST]}], None),
+    ('a turned-down step that is not there', [{'take': 'T#3', **RULING, 'but': ['9.9']}], 'turned down, but not among'),
+    ('every step turned down', [{'take': 'T#3', **RULING, 'but': [P, LAST]}], 'nothing to apply'),
     ('the owner\'s own words', [{'take': 'T#1', **RULING, 'ops': [heading(P, 'His own heading')]}], None),
 ]
 
@@ -129,16 +133,24 @@ def case(job):
     if kind == 'entry':
         name, applied, words = ENTRIES[i]
         findings = [{'finding': 'T#1', 'work': 'Mem', 'ops': [heading(P, 'New')], 'when': {'1B': []}},
-                    {'finding': 'T#2', 'work': 'Mem', 'ops': [UNDER_ARG]}]
+                    {'finding': 'T#2', 'work': 'Mem', 'ops': [UNDER_ARG]},
+                    {'finding': 'T#3', 'work': 'Mem', 'ops': [heading(P, 'New'), heading(LAST, 'Newer')]}]
         return judge(name, words, *run(findings, applied, {'1A': {'ops': {}}, '1B': {'ops': {}}}))
-    findings, questions = (json.load(open(HERE / f'{f}.json', encoding='utf-8')) for f in ('findings', 'questions'))
+    findings, questions, heads = (json.load(open(HERE / f'{f}.json', encoding='utf-8')) for f in ('findings', 'questions', 'headings/ready'))
     answers = set(i)
-    ready = [f for f in findings if f['verdict'] in ('right', 'doubtful')]
+    ready = [f for f in findings if f['verdict'] in ('right', 'doubtful') and (f['ops'] or not f.get('headings'))]   # the rest is with the headings
+    done = {e['take'] for e in json.load(open(HERE / 'applied.json', encoding='utf-8')) if e['take'] in questions}
+    heads = heads if done <= answers else []   # they were drafted on the answers already given
+    findings += heads
     take = [f for f in ready if not any(set(k.split('+')) <= answers and not v for k, v in f.get('when', {}).items())]
-    applied = [{'take': x, **RULING} for x in (*i, *(f['finding'] for f in take))]
+    applied = [{'take': x, **RULING} for x in (*i, *(f['finding'] for f in take), *(h['finding'] for h in heads))]
     code, said, trees = run(findings, applied, questions, only=assemble.WORKS)
     if code or len(trees) != len(assemble.WORKS):
         return f'{i} with {len(take)} findings: ' + '\n'.join(x for x in said.splitlines() if 'check: OK' not in x)[-600:]
+    now = {(w, n['id']): n['en'] for w, t in trees.items() for n in t}
+    lost = [(h['work'], o['id']) for h in heads for o in h['ops'] if (h['work'], o['id']) in now and not {'5A', '5B'} & answers and now[h['work'], o['id']] != o['to']['en']]
+    if lost:
+        return f'{i}: new headings that are not there: {lost[:9]}'
     left = [n['en'] for n in trees['Int'] if 'nunciation' in n['en']]
     if left and '5C' not in answers:
         return f'{i}: the old word is left in {left}'
@@ -155,7 +167,10 @@ def taps():
     try:
         take.take({'findings': {'T_9': {'choice': 'accept'}}}, '2026-01-01', findings, {}, [])
     except SystemExit:
-        return []
+        ready = [{'work': 'Phys', 'ops': [{'id': 'P1:1'}, {'id': 'P1:2'}, {'id': 'P1:3'}]}, {'work': 'EN', 'ops': [{'id': 'E1:1'}]}]
+        saved = {'no': {'Phys_P1_1': {'no': True}, 'Phys_P1_2': {'no': False}, 'EN_E1_1': {'no': True}}, 'ok': {'Phys': {'keys': ['Phys_P1_1', 'Phys_P1_2']}, 'EN': {'keys': []}}}
+        got = take.heads(saved, '2026-01-01', ready, set())
+        return [] if [(e['take'], e.get('but')) for e in got] == [('headings-Phys', ['P1:1', 'P1:3'])] else [f'taps on headings: {got}']
     return ['taps: a finding nobody knows was taken']
 
 
@@ -170,6 +185,9 @@ def main():
         return 1
     # each answer once with every finding, the answers of the different questions side by side
     real = [tuple(v[i % len(v)] for v in by.values()) for i in range(max(map(len, by.values())))]
+    done = {e['take'][0]: e['take'] for e in json.load(open(HERE / 'applied.json', encoding='utf-8')) if e['take'] in q}
+    rest = [[done[k]] if k in done else v for k, v in by.items()]
+    real += [t for t in itertools.product(*rest) if t not in real]   # what is still open, every way, with the new headings too
     jobs = [('step', i) for i in range(len(CASES))] + [('entry', i) for i in range(len(ENTRIES))] + [('real', r) for r in real]
     with ProcessPoolExecutor(3) as pool:
         bad = [b for b in pool.map(case, jobs) if b] + taps()

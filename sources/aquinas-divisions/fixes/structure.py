@@ -3,10 +3,12 @@
 The drafts in ../out/ are never edited. What changes them is kept in three files here:
   findings.json   the 432 findings of ../review/, each with a verdict, a reason and the exact change it would make
   questions.json  the exact change each answer to each general question would make ("1A", "2B", ...)
+  headings/ready.json   the new headings, one entry to a work ("headings-Phys"), made by headings/ready.py
   applied.json    what is applied: a list of {"take": "Phys-1#2" or "1A", "by", "date", "where"}
 
 Only what applied.json names is applied, questions first, then findings, each in the order listed. An entry must say
 who ruled, when, and where; `by` must be the owner. A finding the owner words differently carries "ops" of its own.
+An entry for a work's headings may carry "but": the ids of those he turned down, which are left as they are.
 An answer may change nothing ("2A": left out, as drafted); it is still recorded. A finding may carry "when": the
 steps it takes instead if a question is answered so ({"5A": [...]}, or {"1B+4B": [...]} for both together). An empty
 list there means the finding falls away with that answer. An answer may carry "when" too, by work: the parts 2B adds to
@@ -43,6 +45,8 @@ def load(folder=HERE):
     """(applied entries with their steps, {ref: entry}); refuses an entry without a ruling or that names nothing."""
     applied = json.load(open(folder / 'applied.json', encoding='utf-8'))
     findings = {f['finding']: f for f in json.load(open(folder / 'findings.json', encoding='utf-8'))}
+    if (folder / 'headings/ready.json').exists():
+        findings.update({f['finding']: f for f in json.load(open(folder / 'headings/ready.json', encoding='utf-8'))})
     questions = json.load(open(folder / 'questions.json', encoding='utf-8'))
     out, chosen, seen, asked = [], [], set(), {}
     for e in applied:
@@ -67,15 +71,22 @@ def load(folder=HERE):
         worded = next((q['when'][a] for a in sorted(answers) if a in q.get('when', {})), {})
         for work, ops in q['ops'].items():
             out.append((ref, work, worded.get(work, ops)))
-    for ref, f, e in chosen:   # after the loop: an answer may stand anywhere in the file
-        ops = e.get('ops', f['ops'])
+    for ref, f, e in sorted(chosen, key=lambda c: c[1].get('verdict') == 'headings'):   # after the loop: an answer may stand anywhere in the file; headings come last
+        ops, without = e.get('ops', f['ops']), e.get('but')   # "but": the headings of this work he turned down
         fits = sorted((k for k in f.get('when', {}) if set(k.split('+')) <= answers), key=lambda k: -k.count('+'))
         if fits and 'ops' not in e:
             ops = f['when'][fits[0]]
             if not ops:
                 raise Refused(f'{ref}: falls away, because {fits[0]} was answered')
+        if without:
+            if set(without) - {o.get('id') for o in ops}:
+                raise Refused(f'{ref}: turned down, but not among its steps: {sorted(set(without) - {o.get("id") for o in ops})}')
+            ops = [o for o in ops if o.get('id') not in without]
         if not ops:
             raise Refused(f'{ref}: nothing to apply (it waits on question {f.get("question")})')
+        if f.get('verdict') == 'headings':   # a part that another ruling drops needs no heading
+            dropped = {o['id'] for _, w, steps in out for o in steps if w == f['work'] and o['op'] == 'drop'}
+            ops = [o for o in ops if o['id'] not in dropped]
         out.append((ref, f['work'], ops))
     return out, seen
 

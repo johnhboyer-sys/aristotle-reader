@@ -4,7 +4,7 @@ Written 2026-12-23. Branch `claude/gifted-hawking-miqo0s`, taken from `claude/ch
 
 ## Where it stands
 
-- **Nothing is applied.** The eleven outlines are still the drafts: 9,977 parts, `check.py` passes on all eleven, `fixes/applied.json` is empty.
+- **Applied: the answers to questions 1 and 2, and nothing else.** `check.py` passes on all eleven outlines. No finding and no new heading is applied.
 - **All 432 findings are read against the Latin and sorted** (`fixes/findings.json`, with a reason and the exact steps for each):
   - 57 are settled by a general question: 40 by question 1, 6 by question 2, 10 by question 3, and 1 by question 4.
   - 354 are plainly right. In 25 findings I changed the reviewer's fix; these are marked `amended`.
@@ -23,7 +23,7 @@ Written 2026-12-23. Branch `claude/gifted-hawking-miqo0s`, taken from `claude/ch
   | 18. The English for “enunciatio” (question 5) | https://claude.ai/artifact/3KQqCapkf18pEt5wBwWsex | `12c45a00-bc08-4514-b124-817a5484be49` | `rulings/q5` |
 
   The numbers 14 to 18 come from a combined list the coordinating session gave John. The letters A, B, C are the same everywhere.
-- **The cards page** holds the 375 findings and no questions: https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL (slug `f4892703-0a4d-45cc-b699-94f26d6ece1f`), collections `findings` and `bulk`. It held no answers when the questions were taken off it.
+- **The cards page** holds the findings (342 now) and no questions: https://claude.ai/artifact/XCPQpnreyv1RqKtjhrRfTL (slug `f4892703-0a4d-45cc-b699-94f26d6ece1f`), collections `findings` and `bulk`. It held no answers when the questions were taken off it.
 - **The first questions page** (slug `b2b7cdf0-5558-478a-983d-bce9bd028d17`) held no answers and saves nothing. Its line at the top still sends the reader to the cards page for the questions, which is now out of date.
 
 ## What waits on John
@@ -62,6 +62,21 @@ Then the 375 cards. The cards page offers the 354 plainly right ones work by wor
 - **Question 2 adds parts no finding mentioned:** four in De caelo, which Peter of Auvergne continued from Book III, chapter 4, and one in the Metaphysics (12.5.1, on Book XIII). Nobody continued that one, so it reads "not reached by Aquinas" under B as well as C.
 - **Question 3, answer A, keeps** the closings he counts in a division, and Metaphysics 1.9.12, which he does not count but divides himself.
 - **Some findings change with an answer** (`when` in `findings.json`). `Phys-1#10` and `Mete#9` fall away under 1A or 1C, and 23 more fall away or shrink under 1C.
+
+## 2026-12-23, last: the new headings are ready for John
+
+This section is newer than all the others.
+
+- **1,128 headings of the rejected kind have a new draft**, and 135 that were looked at stay as they are. **None is applied.** Two readers of the same model family worked on them: the first drafted from the Latin, the second judged each draft without seeing the reasons. The second faulted 101 of 1,245, and those are corrected. A last group of 18 ("The proposition: …" and the like) was drafted and read in the same way; 8 were faulted and corrected.
+- **The headings page**: https://claude.ai/artifact/J4VJB8AUAvsgKHAU62miJN (slug `8a2806d1-2738-41df-aca6-6a21d9db7e03`). Each entry shows the heading now, the new one, the part above it, and the Latin. John turns down single headings and accepts the rest of a work together. It saves `no/<work>_<part>` as `{no, at}` and `ok/<work>` as `{keys, at}`, with `:` in a part's id written `_`.
+- He has also seen ten samples in the chat and has not yet said whether they are the manner he wants. If he wants another manner, the drafts are redone before anything is applied.
+- **To apply them:** put what the page saved into the file `fixes/take.py` reads (`no` and `ok`), run it, then `assemble.py`, `fixes/test_structure.py`, and `page.py`. Each work is one entry in `fixes/applied.json`, such as `headings-Phys`, with `but` for the ones he turned down.
+- **Order matters for question 5.** Answer it before the headings, or with them: the entries take the word he chooses (`fixes/headings/ready.py`). If the headings are applied first and question 5 is answered later, the present steps of 5A and 5B still apply, since questions always go first.
+- **The cards page now holds 342 cards.** 31 findings asked only for a heading that the headings page also changes, and 17 more had such a step. Those steps were taken out of the findings, and the reviewer's wording is kept under `headings` in `fixes/findings.json`. If John turns down a new heading, look there for the other wording. The remaining findings whose proposed headings had the rejected fault are reworded.
+- Tested: the new headings alone change exactly the 1,128 parts they name. With all the findings at once they pass every check in all 12 combinations of the open answers.
+- Not done: about 60 headings begin "Determination of", "Exposition of", "Conclusion of", or "The reason". They are left alone. Most are the second of a pair, beside "The intention" or "The doubt", and say what Aristotle does there. Some say little ("The reason for the doubt"). Ask John whether he minds them.
+- Two old headings repeat the one above them: Cael `2.1.1.2.2.2.2.2` and `2.3.2.1.1.2.1.1.1.2`.
+- A model of another family must still check whatever is applied.
 
 ## 2026-12-23, later: question 14 answered, and the headings John rejects
 
