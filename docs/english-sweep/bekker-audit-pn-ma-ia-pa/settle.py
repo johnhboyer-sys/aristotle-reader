@@ -19,6 +19,12 @@ for n, t in T.items():
     if n not in F: continue
     x = F[n]; y = third.get(n); a, b = x['a'], x['b']; c = C[t['chapter']]; better = None
     objs = [o for o in (a.get('objection'), b.get('objection'), (y or {}).get('better')) if o]
+    # both words, always: what the rules name, and what the readers think better (the third's word where there is one), so either can be applied later
+    ruled = y['i'] if y else (b['i'] if b['i'] == t['rules'] else a['i']); bw = (y or {}).get('better') or (None if y and not x['stand'] else a.get('objection') if a.get('objection') and b.get('objection') else None); bw = bw and bw['i']
+    # a short opener (up to six words) that a comma cuts off from the place, in the same English sentence and with no word of an earlier line in it
+    W, raw, ws, we = c['words'], c['raw'], c['wstart'], c['wend']; L = [g_[0] for g_ in c['greek']]; me = L.index(n); q = ruled; gap = lambda q: raw[we[q - 1]:ws[q]]
+    while q > 0 and ruled - q <= 6 and not re.search(r'[.;:?!—–\n]', gap(q)): q -= 1
+    cut = ruled > 0 and ruled - 6 <= q < ruled and ',' in gap(ruled) and not any(L.index(l) < me for w_ in range(q, ruled) for l in c['links'].get(str(w_), []) if l in L); opener = q if cut else None
     if x['stand'] is not None: i, rule, how, why = x['stand'], 'R3', 'both readers over R3', a['objection']['why']
     elif y: i, rule, how, why, better = y['i'], y['rule'], 'third' if y['settled'] else 'unsettled', y['why'], y.get('better')
     else: q = b if b['i'] == t['rules'] else a; i, rule, how, why = q['i'], q['rule'], 'two', q['why']
@@ -29,10 +35,10 @@ for n, t in T.items():
         near = min(abs(better['i'] - oa['i']), abs(better['i'] - ob['i'])) <= 2
         if near: i, how, why, better = better['i'], 'readers over R3, the third deciding', better['why'], None
         else: how = 'unsettled'
-    said = i; k = t['chapter']
-    if n == c['greek'][0][0]: i, how, better = 0, 'chapter opening', None; why = 'the line opens the chapter' if said == 0 else f'the line opens the chapter; by the rules alone, word {said}'
+    k = t['chapter']
+    if n == c['greek'][0][0]: i, how, better = 0, 'chapter opening', None; why = 'the line opens the chapter' if ruled == 0 else f'the line opens the chapter; by the rules alone, word {ruled}'
     if n in LATER: i, rule, why = LATER[n][:3]; k = LATER[n][3] if len(LATER[n]) > 3 else k; how = 'later'; better = None
-    rows.append(dict(n=n, work=t['work'], chapter=k, greek_chapter=t['chapter'], i=i, rule=rule, how=how, why=why, said=said, better=better, objections=[o['i'] for o in objs], readers=[a['i'], b['i']], reader_rules=[a['rule'], b['rule']], third=y and y['i'], free=bool(a['free'] or b['free']),
+    rows.append(dict(n=n, work=t['work'], chapter=k, greek_chapter=t['chapter'], i=i, rule=rule, how=how, why=why, rules_word=ruled, readers_better=bw, sentence_opener=opener, better=better, objections=[o['i'] for o in objs], readers=[a['i'], b['i']], reader_rules=[a['rule'], b['rule']], third=y and y['i'], free=bool(a['free'] or b['free']),
                      script=t['rules'] if k == t['chapter'] else None, script_rule=t['by'], script_full_stops=t['rules_fs'], now=t['now'] if k == t['chapter'] else t['now'] - len(c['words']), now_chapter=t['now_chapter'], top=bool(t.get('top')), closing=t.get('closing', 0), greek=t['greek'], words=' '.join(C[k]['words'][i:i + 6]), sent=x['third']))
 bad = []
 def fault(m): bad.append(m); print('  FAULT', m)
@@ -75,4 +81,5 @@ print('| | numbers | same word | 1-2 | 3-5 | 6-11 | over 11 | furthest | none no
 print('how:', dict(collections.Counter(r['how'] for r in rows)), '; unsettled', [r['n'] for r in rows if r['how'] == 'unsettled'])
 print('script overturned (over 2 words), by its rule:', {q: f"{sum(r['script_rule'] == q and abs(r['i'] - r['script']) > 2 for r in rows)} of {sum(r['script_rule'] == q for r in rows)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
 print('the same, chapter openings left out:', {q: f"{sum(r['script_rule'] == q and r['how'] != 'chapter opening' and abs(r['i'] - r['script']) > 2 for r in rows)} of {sum(r['script_rule'] == q and r['how'] != 'chapter opening' for r in rows)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
+print('chapter openings where the rules name a later word:', [(r['n'], r['rules_word']) for r in rows if r['how'] == 'chapter opening' and r['rules_word']]); print('short opener cut off by a comma:', [(r['n'], ' '.join(C[r['greek_chapter']]['words'][r['sentence_opener']:r['rules_word'] + 3])) for r in rows if r['sentence_opener'] is not None])
 print('better than the rules’ word, says the third:', [(r['n'], r['rule'], r['i'], r['better']['i']) for r in rows if r['better']]); print(len(rows), 'numbers,', len(bad), 'faults'); sys.exit(bool(bad))
