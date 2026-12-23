@@ -1,0 +1,471 @@
+[
+ {
+  "n": "646a30",
+  "i": 275,
+  "w": "induction for a house does",
+  "rule": "R1",
+  "why": "ἐπαγωγῆς = induction, 'by' is ἐκ τῆς; the sentence ends there, so no R7",
+  "settled": true,
+  "better": {
+   "i": 310,
+   "w": "Nor is induction required to",
+   "why": "the English of a27-29 comes after 275; the clause is repeated at 310, where ἀλλὰ καὶ κατὰ τὸν λόγον follows as in the Greek"
+  }
+ },
+ {
+  "n": "646b5",
+  "i": 472,
+  "w": "and the same is true",
+  "rule": "R6",
+  "why": "δέ = and opens the clause; 'the same' renders τοῦτο as well as Ὁμοίως, so it is own: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646b20",
+  "i": 669,
+  "w": "are distributed separately to the",
+  "rule": "R1",
+  "why": "κατὰ μέρος διείληφε = are distributed separately; the comma after 'then' starts the clause here; too few own words follow 'parts' for R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646b30",
+  "i": 799,
+  "w": "these mutual relations could not",
+  "rule": "R2",
+  "why": "οὕτω πρὸς ἄλληλα ἔχοντα = these mutual relations; own 6 (these mutual relations, could not, possibly), earlier 6 (from the very beginning have been): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "646b35",
+  "i": 879,
+  "w": "For these causes then some",
+  "rule": "R7",
+  "why": "the line's first sentence has no English of its own, being merged with b34's; Διὰ μὲν οὖν = For these causes then is the first sure word",
+  "settled": false,
+  "better": {
+   "i": 868,
+   "w": "out of a combination of",
+   "why": "if 'out of a combination of heterogeneous parts' is taken for πόλλ' ἀνομοιομερῆ, the number stays there"
+  }
+ },
+ {
+  "n": "647a5",
+  "i": 916,
+  "w": "before said heterogeneous and each",
+  "rule": "R1",
+  "why": "εἶπον πρότερον = before said; own 2, earlier 1 (heterogeneous); 'and each one of the latter' takes up ἡ δ' αἴσθησις: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "647b1",
+  "i": 1377,
+  "w": "all these viscera have a",
+  "rule": "R3",
+  "why": "1/16 of the 18 words 1376-1393 = 1",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "647b15",
+  "i": 53,
+  "w": "parts enumerated are not to",
+  "rule": "R1",
+  "why": "μορίων = parts; own 5 (parts, are to be found), earlier 5 (enumerated, not, in all animals): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "647b20",
+  "i": 151,
+  "w": "in no sense has the",
+  "rule": "R2",
+  "why": "οὐδαμῶς = in no sense; 'has the same designation as the whole' spells out the predicate πρόσωπον, so it is own: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "647b35",
+  "i": 387,
+  "w": "upper and of the lower",
+  "rule": "R4",
+  "why": "ταύταις ταῖς διαφοραῖς stands after 'or the bloods of different animals' (6 of the line's other 10 words); 41/48 of the 62 words 334-395 = 53",
+  "settled": true,
+  "better": {
+   "i": 396,
+   "w": "and dealing with classes one",
+   "why": "R4's word is inside 'the upper and the lower halves', the line before's; Καὶ ὅλως = and dealing with classes"
+  }
+ },
+ {
+  "n": "648a25",
+  "i": 742,
+  "w": "animals or what parts of",
+  "rule": "R1",
+  "why": "τῶν ζῴων = animals, only ψυχρά comes late; own 5 (animals or parts of animals), earlier 5 (what, are hot, and what): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "648b5",
+  "i": 965,
+  "w": "and that they are moreover",
+  "rule": "R7",
+  "why": "own 1 (manifest), earlier 13 (that these are ... dependent); ἔτι δέ = and moreover follows; 'the causes' only repeats αἴτια",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "648b10",
+  "i": 1021,
+  "w": "hot and cold solid and",
+  "rule": "R1",
+  "why": "θερμὸν καὶ ψυχρόν = hot and cold; earlier words outnumber own, but none of the line's words follow them: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "649b20",
+  "i": 174,
+  "w": "The same remark applies also",
+  "rule": "R7",
+  "why": "own 3 (strictly and absolutely), earlier 13 (applicable to that only ... fluid = κατὰ τὸν αὐτὸν λόγον ἔχει spelled out); καὶ ἐπὶ θερμῶν follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "649b35",
+  "i": 425,
+  "w": "In what sense then the",
+  "rule": "R7",
+  "why": "own 8 (We must attribute to such substances the possession), earlier 9 (of opposite properties in a greater or less degree); Πῶς μὲν οὖν follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "650a1",
+  "i": 430,
+  "w": "blood is hot and in",
+  "rule": "R3",
+  "why": "3/18 of the 27 words 425-451 = 4.5, taken up",
+  "settled": true,
+  "better": {
+   "i": 429,
+   "w": "the blood is hot and",
+   "why": "R3's word splits 'the blood'"
+  }
+ },
+ {
+  "n": "650a5",
+  "i": 475,
+  "w": "by the force of heat",
+  "rule": "R1",
+  "why": "own 5 (by the force of heat), earlier 5 (these are concocted and changed), 'that' of the cleft supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "650a10",
+  "i": 561,
+  "w": "in such animals at least",
+  "rule": "R7",
+  "why": "own 5 (the parts inside the mouth), earlier 8 or more (the first share in the duty clearly devolves); ὅσων = in such animals as",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "650b15",
+  "i": 16,
+  "w": "There are none for instance",
+  "rule": "R1",
+  "why": "[οὐκ] ἔχει = There are none; own 2, earlier 1 (none): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "651a30",
+  "i": 128,
+  "w": "is chiefly composed of earth",
+  "rule": "R2",
+  "why": "τὸ δὲ πολὺ γῆς = is chiefly composed of earth; no step back over 'and'; the sentence closes at 'earth;'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "651b5",
+  "i": 325,
+  "w": "of the substance analogous to",
+  "rule": "R1",
+  "why": "ἀνάλογον = of the substance analogous to flesh; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "652a5",
+  "i": 403,
+  "w": "marrow for the substance contained",
+  "rule": "R7",
+  "why": "own 1 (also = καί), earlier 11 (a matter of necessity ... contain); μυελόν = marrow and the genitive clause follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "652a25",
+  "i": 17,
+  "w": "think that the brain itself",
+  "rule": "R1",
+  "why": "δοκεῖ = think; 'there are many who' (4) is πολλοῖς against 1 own (For), so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "652a30",
+  "i": 95,
+  "w": "Indeed this is the very",
+  "rule": "R7",
+  "why": "own 1 (fat), earlier 3 (and unctuous character); Διὸ καὶ συνεχής follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "652b10",
+  "i": 355,
+  "w": "The reason for this being",
+  "rule": "R1",
+  "why": "αἴτιον = The reason; own 2, earlier 2 (for this), 'being so' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "653b10",
+  "i": 1330,
+  "w": "have now nearly all been",
+  "rule": "R2",
+  "why": "εἴρηται = have been considered; own 1 (have), earlier 1 (nearly), 'now' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654a5",
+  "i": 425,
+  "w": "them from injury is on",
+  "rule": "R5",
+  "why": "four closing words, 11 earlier words (which holds ... from injury) before the next sentence; 12/16 of the 29 words 403-431 = 22",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654a15",
+  "i": 561,
+  "w": "or rather of a substance",
+  "rule": "R6",
+  "why": "μεταξὺ ... τὴν φύσιν ἔχει = of a substance which is intermediate, back to the clause start; own 10, earlier 9 (so as not ... destructible as): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654b15",
+  "i": 305,
+  "w": "that the body of an",
+  "rule": "R1",
+  "why": "τοῦ ζῴου κάμπτεσθαι τὸ σῶμα = that the body of an animal shall bend; only 'during locomotion' is earlier: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654b20",
+  "i": 391,
+  "w": "being hollowed and the other",
+  "rule": "R1",
+  "why": "ὄντος κοίλου = being hollowed; 'the one' is τοῦ μέν of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "654b25",
+  "i": 466,
+  "w": "In these cases the bones",
+  "rule": "R7",
+  "why": "own 4 (of the one bone), earlier 11 (and the upper end of the other are alike in shape); συνδέδεται νεύροις follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "655a10",
+  "i": 751,
+  "w": "dry countries generally But the",
+  "rule": "R2",
+  "why": "ξηροῖς = dry; own 1, earlier 1 (countries), 'generally' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "656a25",
+  "i": 521,
+  "w": "the senses are located in",
+  "rule": "R4",
+  "why": "διὰ τίνα αἰτίαν = the reason for this, after all the line's other words; 3/28 of the 54 words 515-568 = 6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "656a30",
+  "i": 609,
+  "w": "are manifestly in immediate connexion",
+  "rule": "R1",
+  "why": "φανερῶς ἠρτημέναι εἰσίν = are manifestly in immediate connexion, a clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "656a35",
+  "i": 698,
+  "w": "of the opinion here maintained",
+  "rule": "R4",
+  "why": "τὸ λεγόμενον φανερόν comes after 'hear and smell'; 60/63 of the 108 words 595-702 = 103",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "657b5",
+  "i": 265,
+  "w": "and such birds as resemble",
+  "rule": "R6",
+  "why": "ὀρνίθων ὅσοι = such birds as, back to the clause start",
+  "settled": true,
+  "better": {
+   "i": 260,
+   "w": "As to the oviparous quadrupeds",
+   "why": "the sentence and the line's own καὶ τὰ ᾠοτόκα begin here; only Τῶν stands before the line break"
+  }
+ },
+ {
+  "n": "657b10",
+  "i": 339,
+  "w": "close the eye with the",
+  "rule": "R1",
+  "why": "τῷ κάτω βλεφάρῳ μύουσι = close the eye with the lower lid",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "657b20",
+  "i": 513,
+  "w": "for nictitation than two and",
+  "rule": "R2",
+  "why": "too free: τὴν φύσιν εἶναι αὐτῶν has no plain English, 'for nictitation' at most stands for it",
+  "settled": false,
+  "better": {
+   "i": 517,
+   "w": "and in these birds this",
+   "why": "οὗτοι δ' ἔχουσιν ἀρχήν = and in these birds this starting-point, the first sure words of the line"
+  }
+ },
+ {
+  "n": "657b35",
+  "i": 734,
+  "w": "the lid were attached to",
+  "rule": "R1",
+  "why": "διὰ τοῦ βλεφάρου προσπεφυκότος = the lid were attached; βλέποντα alone comes late; 'just as though' is οἷον",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "658a35",
+  "i": 355,
+  "w": "of the body For nature",
+  "rule": "R7",
+  "why": "own 2 (the condition), earlier 3 (of the rest); σώματος = of the body follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659a15",
+  "i": 290,
+  "w": "the elephant's proboscis as already",
+  "rule": "R1",
+  "why": "ἡ προβοσκίς = the elephant's proboscis; own 3, earlier 3 (as already said): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659a25",
+  "i": 426,
+  "w": "But in elephants though they",
+  "rule": "R7",
+  "why": "own 2 (the weight), earlier 5 (but to serve as hands), 'of the body' supplied; οἱ δ' ἐλέφαντες follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659a30",
+  "i": 480,
+  "w": "A nostril then is given",
+  "rule": "R1",
+  "why": "τὴν ἀναπνοὴν ἔχει μυκτῆρα = A nostril is given for respiration",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659a35",
+  "i": 557,
+  "w": "to supply their place and",
+  "rule": "R7",
+  "why": "own 1 (also = καί), earlier 6 (as already said made by nature); πρὸς ... βοήθειαν follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "659b30",
+  "i": 950,
+  "w": "the distinctness with which the",
+  "rule": "R1",
+  "why": "τοῦ διηρθρῶσθαι = the distinctness; earlier words follow, but only οἱ of the line is left after them: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "660a25",
+  "i": 157,
+  "w": "That this is so is",
+  "rule": "R7",
+  "why": "own 6 (are those which suit it best), earlier 7 (for advancing and retiring in every direction); Δηλοῖ δέ follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "660a35",
+  "i": 297,
+  "w": "All birds use their tongues",
+  "rule": "R5",
+  "why": "two closing words, 12 earlier words (But it is the birds ... tongues) before the next clause Καὶ χρῶνται",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "660b30",
+  "i": 756,
+  "w": "The tongue however of this",
+  "rule": "R1",
+  "why": "οὐκ ἔχουσι τὴν γλῶτταν = The tongue is not attached; own words outnumber 'however' and 'to the upper jaw'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "661a1",
+  "i": 863,
+  "w": "as to be taken by",
+  "rule": "R3",
+  "why": "23/30 of the 45 words 828-872 = 34.5, taken up",
+  "settled": true,
+  "better": {
+   "i": 867,
+   "w": "by careless observers for a",
+   "why": "R3's word is ὥστε δοκεῖν of the line before; τοῖς μὴ σκοποῦσιν ἀκριβῶς = by careless observers"
+  }
+ }
+]

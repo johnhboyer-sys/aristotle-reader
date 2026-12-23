@@ -12,8 +12,14 @@ F, third = {}, {}
 for g in G:
     F.update({x['n']: x for x in json.load(open(f'{O}/first-{g}.json'))})
     for f in sorted(glob.glob(f'{D}/c/t-{g}-*.json')): third.update({x['n']: x for x in json.load(open(f))})
-assert set(third) == {n for n, x in F.items() if x['third']}, ('third readings', set(third) ^ {n for n, x in F.items() if x['third']})
+need = {n for n, x in F.items() if x['third']}; assert need <= set(third), ('no third reading', need - set(third))
 LATER = json.load(open(HERE / 'later.json')) if (HERE / 'later.json').exists() else {}      # {number: [word, rule, reason]}: changed after the end check, or to keep the order
+# chapters.py: the numbers at a chapter's edge. The joined text's numbers go back to the chapter they fall in.
+EDGE = {}; RE = {}; TIE = {}
+for f in sorted(glob.glob(f'{D}/c/r7-*.json')): RE.update({x['n']: x for x in json.load(open(f))})
+for f in sorted(glob.glob(f'{D}/c/tie-*.json')): TIE.update({x['n']: x for x in json.load(open(f))})
+for y in (json.load(open(f'{D}/c/t-chap-1.json')) if Path(f'{D}/c/t-chap-1.json').exists() else []):
+    p, k = json.load(open(f'{D}/packets/t-chap-1.json'))['chapter'][y['n']].split('+'); n_ = len(C[p]['words']); q = y['better']['i'] if y['n'] == '673b1' and y.get('better') else y['i']; EDGE[y['n']] = (q, y['rule'], y['why'], p) if q < n_ else (q - n_, y['rule'], y['why'], k)
 rows = []
 for n, t in T.items():
     if n not in F: continue
@@ -28,7 +34,11 @@ for n, t in T.items():
     if x['stand'] is not None: i, rule, how, why = x['stand'], 'R3', 'both readers over R3', a['objection']['why']
     elif y: i, rule, how, why, better = y['i'], y['rule'], 'third' if y['settled'] else 'unsettled', y['why'], y.get('better')
     else: q = b if b['i'] == t['rules'] else a; i, rule, how, why = q['i'], q['rule'], 'two', q['why']
-    oa, ob = a.get('objection'), b.get('objection')
+    oa, ob = a.get('objection'), b.get('objection'); z = RE.get(n); open_ = None
+    if z:                                   # R7 counted out: where it differs by over two words a last reader (tie-*) decides; `other` is the place if supplied words are counted the other way
+        if n in TIE: i, rule, how, why, better = TIE[n]['i'], TIE[n]['rule'], 'last reader', TIE[n]['why'], TIE[n].get('better')
+        elif abs(z['i'] - i) > 2: how = 'recount differs'
+        elif not z['settled'] and z.get('better'): open_ = z['better']['i']
     # John's setting for a column's first line. Both blind readers object to R3's word: where they agree within two words theirs stands (compare.py);
     # where they differ the third reader decides between them. Only one objects: R3's word stays, and the page asks him if a third reader sides with the objector.
     if t.get('top') and how == 'third' and oa and ob and better:
@@ -37,9 +47,10 @@ for n, t in T.items():
         else: how = 'unsettled'
     k = t['chapter']
     if n == c['greek'][0][0]: i, how, better = 0, 'chapter opening', None; why = 'the line opens the chapter' if ruled == 0 else f'the line opens the chapter; by the rules alone, word {ruled}'
+    if n in EDGE: i, rule, why, k = EDGE[n]; how = 'chapter edge'; better = None
     if n in LATER: i, rule, why = LATER[n][:3]; k = LATER[n][3] if len(LATER[n]) > 3 else k; how = 'later'; better = None
-    rows.append(dict(n=n, work=t['work'], chapter=k, greek_chapter=t['chapter'], i=i, rule=rule, how=how, why=why, rules_word=ruled, readers_better=bw, sentence_opener=opener, better=better, objections=[o['i'] for o in objs], readers=[a['i'], b['i']], reader_rules=[a['rule'], b['rule']], third=y and y['i'], free=bool(a['free'] or b['free']),
-                     script=t['rules'] if k == t['chapter'] else None, script_rule=t['by'], script_full_stops=t['rules_fs'], now=t['now'] if k == t['chapter'] else t['now'] - len(c['words']), now_chapter=t['now_chapter'], top=bool(t.get('top')), closing=t.get('closing', 0), greek=t['greek'], words=' '.join(C[k]['words'][i:i + 6]), sent=x['third']))
+    rows.append(dict(n=n, work=t['work'], chapter=k, greek_chapter=t['chapter'], i=i, rule=rule, how=how, why=why, rules_word=ruled, readers_better=bw, sentence_opener=opener, if_supplied_counts=open_, better=better, objections=[o['i'] for o in objs], readers=[a['i'], b['i']], reader_rules=[a['rule'], b['rule']], third=y and y['i'], free=bool(a['free'] or b['free']),
+                     script=t['rules'] if k == t['chapter'] else None, script_rule=t['by'], script_full_stops=t['rules_fs'], now=t['now'] if k == t['chapter'] else t['now'] - len(c['words']) if list(C).index(k) > list(C).index(t['chapter']) else t['now'] + len(C[k]['words']), now_chapter=t['now_chapter'], top=bool(t.get('top')), closing=t.get('closing', 0), greek=t['greek'], words=' '.join(C[k]['words'][i:i + 6]), sent=x['third']))
 bad = []
 def fault(m): bad.append(m); print('  FAULT', m)
 WRE = re.compile(r"[A-Za-z’'-]+"); low = lambda w: w.lower().replace('’', "'"); rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); order = lambda n: (int(n[:3]), n[3], int(n[4:])); (HERE / 'proposed').mkdir(exist_ok=True)
