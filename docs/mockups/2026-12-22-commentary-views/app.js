@@ -47,7 +47,7 @@ const pathMarks = (n, l) => { const o = []; for (let x = n; x && rel(x, l) >= 1;
 const chain = n => { const o = []; for (let x = n.up; x && x.id !== 'W'; x = x.up) o.unshift(x); return o; };
 
 /* ---------- state ---------- */
-const S = { way: 'head', depth: 'all', near: 'group', lang: 'both', side: true, ar: 'gr', who: 'all' };
+const S = { way: 'head', depth: 'face', near: 'group', lang: 'both', side: true, ar: 'gr', who: 'all' };
 let R = { v: 'chapter', a: ['3.5'] }, OPENS = new Set(), CUR = null, SHUT = null;
 const L = { reader: c => `#reader/${c}`, chapter: c => `#chapter/${c}`, lec: (l, n) => `#lecture/${l.id}${n ? '/' + n : ''}`,
   div: id => `#division/${id.replace(/\./g, '-')}`, one: (w, p, n) => `#one/${w}/${DA.pass[p].from}${n ? '/' + n : ''}`, under: p => `#under/${DA.pass[p].from}` };
@@ -66,10 +66,10 @@ const gkBetween = (a, z) => G.slice(IX[a], IX[z] + 1);
 const two = (a, b, c = '') => `<div class="two${S.lang === 'both' ? '' : ' one1'} ${c}">${S.lang !== 'en' ? a : ''}${S.lang !== 'orig' ? b : ''}</div>`;
 const aqP = (n, noNum) => `<div class="pr" id="n${n}" data-n="${n}">${noNum ? '' : `<span class="no">n. ${n}</span>`}${two(`<div lang="la">${paras(AQ[n][0])}</div>`, `<div>${paras(AQ[n][1])}</div>`)}</div>`;
 
-/* one row of a lecture's division, at the depth setting chosen */
+/* one row of a lecture's division: every level indented on a desktop, the path on a phone */
 function row(n, l, o = {}){
-  const path = phone() || S.depth === 'path', r = Math.max(0, rel(n, l) - (o.shift || 0)), far = !inLec(n, l);
-  const i = path ? 0 : S.depth === 'six' ? Math.min(r, 5) : r;
+  const path = phone(), r = Math.max(0, rel(n, l) - (o.shift || 0)), far = !inLec(n, l);
+  const i = path ? 0 : r;
   const right = far ? `Lect. ${n.l}${n.l1 > n.l && !hits(n, l) ? '–' + n.l1 : ''}` : '';
   const to = far && !hits(n, l) ? L.lec(lecOf(n.n0), n.n0) : L.lec(l, Math.max(n.n0, l.n0));
   return `<a class="sr${path ? ' path' : ''}${far ? ' far' : ''}" style="--i:${i}" data-id="${n.id}" data-lv="${r + 1}" href="${to}"><span class="m">${path ? pathMarks(n, l) : mark(n, l)}</span><span class="t">${T(n.en)}</span>${right ? `<span class="r">${right}</span>` : ''}</a>`;
@@ -98,11 +98,10 @@ function sidebar(l){
   }
   return h;
 }
-/* a heading in the text */
+/* a heading in the text: flush left, its level told by its type; a phone keeps the whole path before it */
 function head(n, l, leaf){
-  const path = phone() || S.depth === 'path', r = Math.max(0, rel(n, l) - 1);
-  const i = path ? 0 : S.depth === 'six' ? Math.min(r, 4) : r;
-  return `<h3 class="dh${leaf ? ' leaf' : ''}" style="--i:${i}" data-h="${n.id}">${path && rel(n, l) > 0 ? `<span class="pm">${pathMarks(n, l)}</span>` : ''}${T(n.en)}<span class="bk">${rng(n.from, n.to)}</span></h3>`;
+  const r = rel(n, l), m = phone() || S.depth === 'full' ? pathMarks(n, l) : mark(n, l);
+  return `<h3 class="dh l${Math.min(9, Math.max(1, r))}${leaf ? ' leaf' : ''}" aria-level="${Math.max(1, r) + 2}" data-h="${n.id}" data-r="${r}">${m ? `<span class="pm">${m}</span>` : ''}${T(n.en)}<span class="bk">${rng(n.from, n.to)}</span></h3>`;
 }
 
 /* ---------- Aquinas, one lecture (D) ---------- */
@@ -135,7 +134,7 @@ function vLecture(id, at){
   side(at || l.n0);
   if (at) jump('n' + at); 
 }
-function body(c){ document.body.className = c + (S.side && !phone() ? '' : ' noside'); }
+function body(c){ document.body.dataset.depth = S.depth; document.body.className = c + (S.side && !phone() ? '' : ' noside'); }
 /* the part being read, marked in the contents; "Division" opens there */
 function side(n){
   const l = LE[R.a[0]], f = frame(l), all = f.mine.filter(x => x.n0 <= n && n <= x.n1), under = x => { while (x && x !== CUR) x = x.up; return x; },
@@ -329,7 +328,8 @@ function go(){
 function redraw(){
   const v = R.v; let key = null, y = 0;
   const at = v === 'lecture' ? '.pr,.part' : v === 'reader' ? '.gl[data-l]' : v === 'under' ? '.pg' : null;
-  if (at) { const top = $('.hd').offsetHeight + 8, e = $$(at).findIndex(x => x.getBoundingClientRect().bottom > top); if (e >= 0) { key = e; y = $$(at)[e].getBoundingClientRect().top; } }
+  if (at) { const top = $('.hd').offsetHeight + 8, all = $$(at).map(x => x.getBoundingClientRect()), whole = all.findIndex(x => x.top >= top && x.top < innerHeight * .6), e = whole >= 0 ? whole : all.findIndex(x => x.bottom > top);   // the first that begins in sight, or else the one being read
+    if (e >= 0) { key = e; y = $$(at)[e].getBoundingClientRect().top; } }
   // the sidebar: the first of this lecture's parts in sight keeps its height; if the lecture's own heading is in sight, start over from it
   const s = $('.side'), st = s ? s.scrollTop : 0, sy = scrollY, own = s && v === 'lecture' && $('#cur') && st > $('#cur').offsetTop - 40 ? $$('#cur .sr:not(.far)').find(x => x.offsetTop > st + 60) : null, oy = own ? own.offsetTop - st : 0, wasOpen = document.body.classList.contains('openside');
   if (v === 'reader') { const a = $$('.ch').filter(x => x.getBoundingClientRect().top < 200).pop(); if (a) R.a = [a.dataset.c]; }

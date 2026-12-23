@@ -100,17 +100,36 @@ a.lx:hover .s,a.sr:hover .t{text-decoration:underline;text-underline-offset:3px}
 .gl.off{color:var(--faint)}
 .wa p{font-size:16.5px;line-height:1.65}
 .wa p+p{text-indent:1.4em}
-.dh{font:650 17px/1.35 var(--rd);margin:0;padding:9px 0 0 calc(var(--i,0)*22px)}
-.dh .bk{margin-left:8px;font-weight:500}
+.dh{font:650 17px/1.35 var(--rd);margin:0;padding:9px 0 0}
+.dh .bk{margin-left:9px;font-weight:500;font-style:normal;letter-spacing:0;text-transform:none}
 .dh .pm{font:500 14px/1.3 var(--ui);color:var(--mid);margin-right:8px;white-space:nowrap}
-.dh.leaf{font-weight:500;padding-bottom:6px}
+/* one face, smaller at each level */
+[data-depth=size] .l1{font-size:27px}[data-depth=size] .l2{font-size:24px}[data-depth=size] .l3{font-size:21.5px}
+[data-depth=size] .l4{font-size:19.5px}[data-depth=size] .l5{font-size:18px}[data-depth=size] .l6{font-size:16.75px}
+[data-depth=size] .l7{font-size:15.75px}[data-depth=size] .l8{font-size:14.75px}[data-depth=size] .l9{font-size:14px}
+/* three faces, three levels to each, as the marks go: 1. a. i. upright, (1) (a) (i) italic, 1) a) i) sans */
+[data-depth=face] .l1,[data-depth=full] .l1{font-size:26px}
+[data-depth=face] .l2,[data-depth=full] .l2{font-size:23px}
+[data-depth=face] .l3,[data-depth=full] .l3{font-size:20px}
+[data-depth=face] .l4,[data-depth=full] .l4{font-size:19.5px;font-style:italic;font-weight:600}
+[data-depth=face] :is(.l4,.l5,.l6) i,[data-depth=full] :is(.l4,.l5,.l6) i{font-style:normal}
+[data-depth=face] .l5,[data-depth=full] .l5{font-size:18px;font-style:italic;font-weight:600}
+[data-depth=face] .l6,[data-depth=full] .l6{font-size:18px;font-style:italic;font-weight:400}
+[data-depth=face] .l7,[data-depth=full] .l7{font-family:var(--ui);font-weight:700;font-size:16.5px}
+[data-depth=face] .l8,[data-depth=full] .l8{font-family:var(--ui);font-weight:500;font-size:16.5px}
+[data-depth=face] .l9,[data-depth=full] .l9{font-family:var(--ui);font-weight:500;font-size:15px;color:var(--mid)}
+/* a level is as tall in one style as in another, so nothing moves when they are switched */
+.dh.l1{line-height:35px}.dh.l2{line-height:31px}.dh.l3{line-height:28px}.dh.l4{line-height:27px}.dh.l5{line-height:25px}
+.dh.l6{line-height:24px}.dh.l7,.dh.l8{line-height:23px}.dh.l9{line-height:22px}
+.dh .pm,.dh .bk{line-height:1}
+.dh.leaf{padding-bottom:6px}
 .dh.leaf .bk{color:var(--redi)}
 .ar .part{margin-bottom:10px}
 .cols{position:sticky;top:var(--hh);z-index:5;background:var(--paper);padding:14px 0 10px;border-bottom:1px solid var(--line)}
 .tx .dh{padding-top:26px;color:var(--ink)}
 .tx .dh+.dh{padding-top:4px}
-.tx .dh.leaf{color:var(--redi);font-weight:600;font-style:italic;padding-bottom:0}
-.tx .dh.leaf .bk{font-style:normal;color:var(--mid)}
+.tx .dh.leaf{padding-bottom:0}
+.tx .dh.l1{padding-top:38px}
 .pr{position:relative;padding:14px 0 6px;scroll-margin-top:110px}
 .pr .no{position:absolute;left:-62px;width:50px;text-align:right;top:22px;font:500 13px/1 var(--ui);color:var(--mid);white-space:nowrap}
 .pr p{hyphens:auto}
@@ -320,8 +339,8 @@ a.lx:hover .s,a.sr:hover .t{text-decoration:underline;text-underline-offset:3px}
   .ar .gl,.band .gl{padding-left:calc(46px + 1em)}
   .ar .gl .n,.band .gl .n{left:0;width:38px}
   .ar .wa,.band .wa{padding-left:46px}
-  .dh{padding-left:0!important}
-  .dh .bk{display:block;margin:0}
+  .dh.l1{font-size:22px!important}.dh.l2{font-size:20.5px!important}.dh.l3{font-size:19.5px!important}.dh.l4{font-size:18.5px!important}
+  .dh .bk{display:block;margin:0;line-height:20px}
   .tx .two{column-gap:0}
   .tx .two:not(.one1)>:first-child,.nt .two:not(.one1)>:first-child,.full .two:not(.one1)>:first-child{padding-right:10px;border-right:1px solid var(--line)}
   .tx .two:not(.one1)>:last-child,.nt .two:not(.one1)>:last-child,.full .two:not(.one1)>:last-child{padding-left:10px}

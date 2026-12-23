@@ -7,10 +7,15 @@ Mock-ups of the views around the book view (D). No site code. Open `index.html` 
 | Chapters | the index of chapters; one chapter (III.5); two ways in from the reader: a link by the chapter number, or red line numbers in the margin |
 | Division | the whole division (drill-down on a phone, a list on a desktop); one part; that part's lecture |
 | Compare | one commentator at a time in D's layout; or everyone under Aristotle's text, passage by passage |
-| Depth | Book II lecture 16: every level indented, indent stopping at the sixth, path marks |
+| Depth | Book II lecture 16: the rail indents every level; in the text, headings stand flush and their level is told by size, by face, or by face with the whole path |
 | Neighbours | Book II lecture 16: titles only, one lecture each way, all five senses |
 
-Opens on the picks: the chapter link, one at a time, every level, all five senses. John has not ruled on any of them.
+Opens on the picks: the chapter link, one at a time, headings by face, all five senses.
+
+## Rulings
+
+- Depth (John, 2026-12-23): "indent works best for rail, not so well for the main reader. There, use formatting to help distinguish levels." The indent that stopped at the sixth level and the rail with path marks are gone. Phones keep their path marks. Which formatting is still open.
+- The other choices are being put to him one at a time.
 
 ## What is real and what is missing
 
@@ -28,4 +33,4 @@ Opens on the picks: the chapter link, one at a time, every level, all five sense
 
 ## Checks
 
-`node tools/check.cjs` runs them all, at 390 and 1440 px, light and dark: text or controls on top of each other, sideways scrolling, 44 px tap areas, contrast, every link followed, options switching in place, every part of the division to its lecture and back, and every note word for word in D's data. `node tools/check.cjs --prove` breaks a copy once per check and wants each to fail.
+`node tools/check.cjs` runs them all, at 390 and 1440 px, light and dark: text or controls on top of each other, sideways scrolling, 44 px tap areas, contrast, every link followed, options switching in place, no two levels of heading alike and none indented, every part of the division to its lecture and back, and every note word for word in D's data. `node tools/check.cjs --prove` breaks a copy once per check and wants each to fail.

@@ -1,5 +1,5 @@
 /* Checks on the mock-ups. Needs Playwright and nothing else.
-     node tools/check.cjs            every check on this folder; or one of: pages shell place links round notes
+     node tools/check.cjs            every check on this folder; or one of: pages shell place levels links round notes
      node tools/check.cjs --prove    breaks a copy of the folder once per check, and wants each check to fail
    A check that looked at nothing counts as failed. */
 const { chromium } = require('playwright');
@@ -9,7 +9,7 @@ const TYPE = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript
 const serve = dir => new Promise(ok => { const s = http.createServer((q, r) => { const f = path.join(dir, decodeURIComponent(q.url.split('?')[0]).replace(/\.\./g, '')); fs.readFile(f, (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPE[path.extname(f)] || 'text/plain' }); r.end(e ? '' : b); }); }).listen(0, () => ok(s)); });
 
 const ROUTES = [['reader/3.5', 'way=head'], ['reader/1.1', 'way=mark'], ['reader/3.5', 'way=mark'], ['index'], ['chapter/3.5'], ['chapter/1.1'], ['chapter/1.5'], ['chapter/2.4'],
-  ['division'], ['division/III-3-1-1-1-2'], ['lecture/2.16', 'depth=all&near=names'], ['lecture/2.16', 'depth=six&near=names'], ['lecture/2.16', 'depth=path&near=names'],
+  ['division'], ['division/III-3-1-1-1-2'], ['lecture/2.16', 'depth=size&near=names'], ['lecture/2.16', 'depth=face&near=names'], ['lecture/2.16', 'depth=full&near=names'],
   ['lecture/2.16', 'near=step'], ['lecture/2.16', 'near=group'], ['lecture/2.6'], ['lecture/3.10/728'], ['one/philoponus/402a4'], ['one/aquinas/402a1'], ['one/sophonias/402b9'], ['under'], ['under/402a4']];
 const OPEN = { index: '', reader: '.mk', lecture: '.hd [data-side]', one: '.fold', under: '[data-ro]' };       // what to open on a phone, and look again
 
@@ -78,10 +78,18 @@ async function run(dir, only, few){                                  // few: eno
     const p = await open(`index.html#${v}-${v === 'chapters' ? 3 : 1}`, w, 0), f = p.frames()[1]; await f.waitForFunction(() => document.body && document.body.dataset.ok); await p.waitForTimeout(500);
     await f.evaluate(([s, a]) => { const e = document.querySelector(s); scrollTo(0, a ? 40 : e.getBoundingClientRect().top + scrollY - 200); }, [sel, at]); await p.waitForTimeout(80);
     const where = async () => [await f.evaluate(s => document.querySelector(s).getBoundingClientRect().top, sel), ...Object.values(await p.locator('#stage iframe').boundingBox())];
-    const a = await where(), seen = new Set([await f.evaluate(() => document.body.innerHTML)]);
+    const a = await where(), look = async () => (await p.locator('#stage').screenshot()).toString('base64'), seen = new Set([await look()]);
     for (const o of v === 'chapters' ? [3, 2] : [1, 2, 0]) { await p.locator('#opts button').nth(o).click(); await p.waitForTimeout(140); const z = await where(); add('place', 1);
-      if (!at || v === 'neighbours') if (Math.abs(a[0] - z[0]) > 1) fail('place', `${v} ${w}: ${sel} moved ${Math.round(z[0] - a[0])}px`); if (a.slice(1).some((x, i) => Math.abs(x - z[i + 1]) > .5)) fail('place', `${v} ${w}: the frame moved`); seen.add(await f.evaluate(() => document.body.innerHTML)); }
+      if (!at || v === 'neighbours') if (Math.abs(a[0] - z[0]) > 1) fail('place', `${v} ${w}: ${sel} moved ${Math.round(z[0] - a[0])}px`); if (a.slice(1).some((x, i) => Math.abs(x - z[i + 1]) > .5)) fail('place', `${v} ${w}: the frame moved`); seen.add(await look()); }
     if (seen.size < (v === 'chapters' ? 2 : 3)) fail('place', `${v} ${w}: the options look the same`); await p.context().close(); });
+  // 3b. levels: on a desktop the rail indents every level by one step; in the text no heading is indented, and no two levels look alike
+  if (want('levels')) for (const w of [390, 1440]) for (const d of ['size', 'face', 'full']) jobs.push(async () => { const p = await open(`app.html?depth=${d}&near=names#lecture/2.16`, w, 0);
+    const o = await p.evaluate(phone => { const bad = [], look = {}, left = new Set(), rail = {}; let n = 0;
+      document.querySelectorAll('.dh').forEach(e => { const s = getComputedStyle(e), k = [s.fontFamily, s.fontSize, s.fontWeight, s.fontStyle, s.color].join(), r = e.dataset.r; n++; left.add(e.getBoundingClientRect().left + parseFloat(s.paddingLeft)); if (look[r] && look[r] !== k) bad.push('level ' + r + ' has two looks'); look[r] = k; });
+      const v = Object.values(look); if (new Set(v).size < v.length) bad.push('two levels look alike'); if (v.length < 8) bad.push('only ' + v.length + ' levels seen'); if (left.size !== 1) bad.push('a heading in the text is indented');
+      if (!phone) { document.querySelectorAll('#cur .sr').forEach(e => { n++; (rail[e.dataset.lv] = rail[e.dataset.lv] || new Set()).add(parseFloat(getComputedStyle(e).paddingLeft)); }); const x = Object.keys(rail).sort((a, b) => a - b).map(q => [...rail[q]]); if (x.length < 8 || x.some(q => q.length > 1) || x.some((q, i) => i && q[0] <= x[i - 1][0])) bad.push('the rail does not indent every level'); }
+      return { n, bad }; }, w < 500);
+    add('levels', o.n); o.bad.forEach(x => fail('levels', `${d} ${w}: ${x}`)); await p.context().close(); });
   // 4. every link on every page, followed until no new one turns up
   if (want('links')) for (const w of [390, 1440]) jobs.push(async () => {
     const p = await open('app.html#index', w, 0);
@@ -110,7 +118,7 @@ async function run(dir, only, few){                                  // few: eno
   let i = 0; await Promise.all([...Array(Math.min(8, os.cpus().length * 2))].map(async () => { while (i < jobs.length) { const j = jobs[i++]; try { await j(); } catch (e) { fail('errors', e.message.split('\n')[0]); } } }));
   await b.close(); s.close(); return { bad, n };
 }
-const SAY = { errors: 'pages opened without an error', overlap: 'pieces of text, none on another', side: 'pages and boxes, none scrolling sideways', contrast: 'pieces of text, all readable', tap: 'things to tap at 390 px, all 44 px', shell: 'settings of the buttons', place: 'switches in place', links: 'links followed', round: 'parts to their lecture and back', notes: 'paragraphs of notes, all from D' };
+const SAY = { errors: 'pages opened without an error', overlap: 'pieces of text, none on another', side: 'pages and boxes, none scrolling sideways', contrast: 'pieces of text, all readable', tap: 'things to tap at 390 px, all 44 px', shell: 'settings of the buttons', place: 'switches in place', levels: 'headings and rail rows, each level its own', links: 'links followed', round: 'parts to their lecture and back', notes: 'paragraphs of notes, all from D' };
 (async () => {
   if (process.argv[2] !== '--prove') { const { bad, n } = await run(HERE, process.argv[2]); let ko = 0;
     for (const k of Object.keys(SAY)) { if (process.argv[2] && !(k in n) && !bad[k]) continue; const f = [...bad[k] || []]; if (!n[k]) f.push('looked at nothing'); if (f.length) ko++; console.log(`${f.length ? 'FAIL' : 'ok  '} ${k}: ${n[k] || 0} ${SAY[k]}`); f.slice(0, 14).forEach(x => console.log('       ' + x)); if (f.length > 14) console.log(`       and ${f.length - 14} more`); }
@@ -119,7 +127,7 @@ const SAY = { errors: 'pages opened without an error', overlap: 'pieces of text,
   const css = s => d => fs.appendFileSync(path.join(d, 'app.css'), '\n' + s), sub = (f, a, z) => d => { const p = path.join(d, f), t = fs.readFileSync(p, 'utf8'); if (!t.includes(a)) throw Error('nothing to break: ' + a); fs.writeFileSync(p, t.replace(a, z)); };
   const BREAK = [['pages', 'overlap', css('.tr{grid-template-columns:minmax(0,1fr) 68px 40px 142px!important}')], ['pages', 'side', css('.pg1{min-width:1600px}')], ['pages', 'tap', css('.ib{height:30px!important}')], ['pages', 'contrast', css(':root{--mid:#9a9992!important}')],
     ['pages', 'errors', sub('app.html', '<script src="data/aquinas.js"></script>', '')], ['shell', 'shell', sub('index.html', "'index', {}]", "'indexx', {}]")], ['place', 'place', sub('app.js', "scrollTo(0, e.getBoundingClientRect().top + scrollY - y);", 'scrollTo(0, 0);')],
-    ['links', 'links', sub('app.js', "`#chapter/${c}`", "`#chapter/${c === '2.9' ? '2.99' : c}`")], ['round', 'round', sub('app.js', "a.href = L.div(leaf.id)", "a.href = L.div('I')")], ['notes', 'notes', sub('data/notes.js', 'soul', 'sole')]];
+    ['levels', 'levels', css('.dh.l7{font:500 16.5px/1.35 var(--ui)!important}')], ['links', 'links', sub('app.js', "`#chapter/${c}`", "`#chapter/${c === '2.9' ? '2.99' : c}`")], ['round', 'round', sub('app.js', "a.href = L.div(leaf.id)", "a.href = L.div('I')")], ['notes', 'notes', sub('data/notes.js', 'soul', 'sole')]];
   const res = await Promise.all(BREAK.filter(x => !process.argv[3] || process.argv.slice(3).includes(x[1])).map(async ([part, k, f]) => { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'cv-')); for (const x of ['index.html', 'app.html', 'app.css', 'app.js', 'data']) fs.cpSync(path.join(HERE, x), path.join(d, x), { recursive: true }); f(d);
     const { bad } = await run(d, part, 1); fs.rmSync(d, { recursive: true }); return [k, bad[k] ? [...bad[k]][0] : null]; }));
   res.forEach(([k, m]) => console.log(m ? `ok   ${k} fails when broken: ${m}` : `FAIL ${k} did not notice`)); process.exit(res.every(r => r[1]) ? 0 : 1);
