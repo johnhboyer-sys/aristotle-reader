@@ -296,7 +296,7 @@
   "id": "2.1.2.3.2.1.1.2",
   "verdict": "fault",
   "why": "It repeats the parent and only turns \"distinguished\" into \"distinction\"; what the part adds is the three senses of each name.",
-  "la": "Et dicit quod eodem modo genitum dicitur tribus modis",
+  "la": "Ponit autem primo quod hoc nomen ingenitum dicitur tribus modis",
   "better": "Three senses each of ungenerated, generated, corruptible, and incorruptible"
  },
  {
@@ -1057,7 +1057,10 @@
  {
   "work": "Pol",
   "id": "2.2.1.2.1.2.1.2",
-  "verdict": "fine"
+  "verdict": "fault",
+  "why": "\"Possessions\" names only one of the three things the citizens have, which the Latin gives as slaves, women, and possessions.",
+  "la": "Et primo quantum ad ea quae habentur a civibus. Secundo quantum ad ordinem ipsorum civium",
+  "better": "The Lacedaemonian polity as to what the citizens have and their order"
  },
  {
   "work": "Pol",
@@ -1095,7 +1098,7 @@
   "verdict": "fault",
   "why": "It names only the preliminary step and misses the question intended, whether the two virtues are the same.",
   "la": "consequens considerare, utrum debeamus ponere eamdem virtutem boni civis et boni viri, vel non",
-  "better": "The question whether the good citizen's and the good man's virtue are the same"
+  "better": "Intention: whether the good citizen's and good man's virtue are the same"
  },
  {
   "work": "Pol",
@@ -1105,7 +1108,10 @@
  {
   "work": "Pol",
   "id": "2.2.2.1.1.1.2.2.1.2.3.2.1.1",
-  "verdict": "fine"
+  "verdict": "fault",
+  "why": "It is a clipped sentence and leaves out what is proposed, how both claims can be true.",
+  "la": "quomodo utrumque sit verum, oportet considerare ex sequentibus",
+  "better": "Agreement of two claims: different training for ruler and subject, both for the citizen"
  },
  {
   "work": "Pol",
