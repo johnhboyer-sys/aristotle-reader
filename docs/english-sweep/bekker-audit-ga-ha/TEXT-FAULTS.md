@@ -70,6 +70,14 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 525a26 | "bolbidia" | βολιταίναις | "bolitaina" at 525a19 |
 | HA 527a5 | "at the orifice Of the stomach" |  | a stray capital |
 | HA 527b7 | "been stated' that" |  | a stray quotation mark |
+| HA 532b12 | "furnished with frontward stings" | ὀπισθοκέντροις | the Greek says stings in the rear |
+| HA 533a8-9 | "we find there the black rim, and the fatty part surrounding it" | καὶ τὸ ἐντὸς τοῦ μέλανος, τὴν καλουμένην κόρην | the pupil is not rendered; words may have dropped out |
+| HA 534a20 | "the fish are Soon attracted" |  | a stray capital |
+| HA 537a21 | "while the capture is taking Place" |  | a stray capital |
+| HA 540a29-30 | "the sea tortoise.... And these creatures" | no gap in the Greek | stray dots |
+| HA 540b10-11 | "where the tail from its thinness is no impediment" | ὅσοις μὴ ἐμποδίζει τὸ οὐραῖον δεινὸν ἔχον πάχος | "thickness" in the Greek |
+| HA 541a24-25 | "take to running at their genitals" | ἀπορραίνουσι | looks garbled |
+| HA 543a24 | "The smyrus differs from the smyraena; for the muraena" | σμύραινα | one name in two spellings |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).

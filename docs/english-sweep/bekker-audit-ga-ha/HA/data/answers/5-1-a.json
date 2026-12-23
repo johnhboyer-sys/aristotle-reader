@@ -1,0 +1,824 @@
+[
+ {
+  "n": "538b28",
+  "i": 0,
+  "w": "As to the parts",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "538b30",
+  "i": 21,
+  "w": "and sleep, and the",
+  "rule": "R1",
+  "why": "καὶ ὕπνου = and sleep",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539a1",
+  "i": 33,
+  "w": "been touched upon. It",
+  "rule": "R3",
+  "why": "0 + 31/34 × 36 = 33",
+  "free": false,
+  "objection": {
+   "i": 28,
+   "w": "all these topics have",
+   "why": "περὶ ἁπάντων = all these topics; the whole clause but \"now\" is this line's"
+  }
+ },
+ {
+  "n": "539a5",
+  "i": 83,
+  "w": "so we must attempt",
+  "rule": "R7",
+  "why": "πρότερον = previous (78); own 1 (previous), earlier 3 (genus by genus): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539a10",
+  "i": 142,
+  "w": "crustaceans, and then to",
+  "rule": "R1",
+  "why": "μαλακοστράκων; περὶ τῶν stands in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539a15",
+  "i": 195,
+  "w": "some quadrupeds are viviparous",
+  "rule": "R1",
+  "why": "τῶν τετραπόδων ἔνια; own 2 (some quadrupeds), earlier 2 (are viviparous): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539a20",
+  "i": 262,
+  "w": "grow inside other plants",
+  "rule": "R1",
+  "why": "ἑτέροις ἐγγίνεται φυτοῖς = grow inside other plants; τὰ δ' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539a25",
+  "i": 332,
+  "w": "out of the secretions",
+  "rule": "R1",
+  "why": "ἐκ τῶν ... περιττωμάτων; αὐτοῖς has no word of its own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539a30",
+  "i": 387,
+  "w": "but there are others",
+  "rule": "R1",
+  "why": "ἔνια δέ = but there are others",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539b1",
+  "i": 453,
+  "w": "mode than the one",
+  "rule": "R3",
+  "why": "422 + 22/31 × 43 = 453",
+  "free": false,
+  "objection": {
+   "i": 449,
+   "w": "there be some other",
+   "why": "αὐτοῖς συμβῇ τρόπος ἄλλος = there be some other mode; the fraction falls inside the phrase"
+  }
+ },
+ {
+  "n": "539b5",
+  "i": 508,
+  "w": "is not independent of",
+  "rule": "R1",
+  "why": "οὐκ ἄνευ ἄρρενος; τῶν δ' (and in others) is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539b10",
+  "i": 600,
+  "w": "but a something imperfect",
+  "rule": "R1",
+  "why": "ἀλλ' ἀτελές; ἐξ οὐδενός is absorbed in \"never identical ... with the parents\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539b15",
+  "i": 663,
+  "w": "and then after this",
+  "rule": "R1",
+  "why": "εἶτα μετὰ ταῦτα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539b17",
+  "i": 0,
+  "w": "Those animals, then, cover",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539b20",
+  "i": 42,
+  "w": "have in all cases",
+  "rule": "R1",
+  "why": "ἔχει ... πάντα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539b25",
+  "i": 102,
+  "w": "The case is similar",
+  "rule": "R1",
+  "why": "ὁ αὐτὸς τρόπος = the case is similar; own 5, earlier 1 (other): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "539b30",
+  "i": 169,
+  "w": "as is the case",
+  "rule": "R7",
+  "why": "τὸ ἄρρεν = the male (162); own 2, earlier 5 (mounts on top of her): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a1",
+  "i": 239,
+  "w": "on one another, in",
+  "rule": "R3",
+  "why": "231 + 5/26 × 39 = 7.5, rounded up; \"lying\" (237) is only two words off",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a5",
+  "i": 281,
+  "w": "the hind only very",
+  "rule": "R1",
+  "why": "αἱ θήλειαι ... ἐλάφους = the hind",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a10",
+  "i": 373,
+  "w": "with the dog. Cats",
+  "rule": "R1",
+  "why": "κύων = the dog, stepping back over \"with the\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a15",
+  "i": 451,
+  "w": "but like the other",
+  "rule": "R1",
+  "why": "ἀλλὰ καθάπερ καὶ τὰ ἄλλα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a20",
+  "i": 503,
+  "w": "Elephants, also, copulate in",
+  "rule": "R1",
+  "why": "ἐλέφαντες",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a25",
+  "i": 550,
+  "w": "time, as is the",
+  "rule": "R1",
+  "why": "χρόνον = time; πολύν is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a27",
+  "i": 0,
+  "w": "Oviparous quadrupeds cover one",
+  "rule": "R4",
+  "why": "\"in the same way\" comes after τετράποδα = quadrupeds; fraction 0/14",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a30",
+  "i": 38,
+  "w": "And these creatures have",
+  "rule": "R7",
+  "why": "χερσαία = the land (32); own 2, earlier 4 (and the sea tortoise): moves, a new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540a33",
+  "i": 0,
+  "w": "Long animals devoid of",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540b1",
+  "i": 9,
+  "w": "intertwine in coition, belly",
+  "rule": "R3",
+  "why": "0 + 11/18 × 15 = 9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540b5",
+  "i": 56,
+  "w": "in the act of",
+  "rule": "R1",
+  "why": "ποιοῦνται τὴν ὀχείαν = in the act of coition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540b6",
+  "i": 0,
+  "w": "All fishes, with the",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540b10",
+  "i": 42,
+  "w": "where the tail from",
+  "rule": "R4",
+  "why": "\"belly to back\" comes after ὅσοις μὴ ἐμποδίζει = where ... is no impediment; 19 + 18/33 × 43 = 42",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540b15",
+  "i": 105,
+  "w": "In all the cartilaginous",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540b20",
+  "i": 168,
+  "w": "many instances been observed",
+  "rule": "R1",
+  "why": "πολλῶν = many instances, ὑπό is the line before; own 2, earlier 2 (been observed): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540b25",
+  "i": 237,
+  "w": "in cartilaginous fishes the",
+  "rule": "R1",
+  "why": "σελαχωδῶν ἰχθύων; own 5, earlier 4 (in some species, differs): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "540b30",
+  "i": 307,
+  "w": "male serpents and male",
+  "rule": "R1",
+  "why": "οἱ ὄφεις ... οἱ ἄρρενες; own 6, earlier 4 (a pair of ducts): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541a1",
+  "i": 351,
+  "w": "interior, and so have",
+  "rule": "R3",
+  "why": "341 + 7/15 × 21 = 351; \"and\" (352) is next to it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541a5",
+  "i": 406,
+  "w": "but there are separate",
+  "rule": "R7",
+  "why": "ἔξωθεν = outwardly (393); own 1, earlier 12 (one and the same duct ... residuum): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541a10",
+  "i": 478,
+  "w": "and the she-tortoise, though",
+  "rule": "R1",
+  "why": "τούτων δ' ἡ θήλεια = and the she-tortoise",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541a15",
+  "i": 563,
+  "w": "rutting season the females",
+  "rule": "R1",
+  "why": "ὀχείας ὥραν; περὶ τὴν τῆς is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541a20",
+  "i": 642,
+  "w": "they take advantage of",
+  "rule": "R1",
+  "why": "θήραν ποιοῦνται δι' ἀλλήλων, expanded; all from \"they\" is this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541a25",
+  "i": 723,
+  "w": "both the males and",
+  "rule": "R1",
+  "why": "καὶ τὰ ἄρρενα καὶ τὰ θήλεα; own 6, earlier 3 (take to running): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541a30",
+  "i": 813,
+  "w": "and protrude the tongue",
+  "rule": "R7",
+  "why": "ἄρρην = male (803); own 1, earlier 9 (and the female partridge keep the mouth wide open): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b1",
+  "i": 0,
+  "w": "Molluscs, such as the",
+  "rule": "R3",
+  "why": "column start, fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b5",
+  "i": 40,
+  "w": "head against the ground",
+  "rule": "R7",
+  "why": "ἐρείσῃ = rests (37); own 1, earlier 2 (its so-called): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b10",
+  "i": 94,
+  "w": "and they further assert",
+  "rule": "R6",
+  "why": "εἶναι δὲ τὸ τοιοῦτον; the clause opens here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b15",
+  "i": 158,
+  "w": "their so-called nostrils into",
+  "rule": "R1",
+  "why": "τὸν καλούμενον μυκτῆρα; ἐναρμόττουσι (they fit) is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b19",
+  "i": 0,
+  "w": "Crustaceans copulate, as the",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b20",
+  "i": 5,
+  "w": "the lobster, the carid",
+  "rule": "R1",
+  "why": "ἀστακοί = the lobster",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b25",
+  "i": 75,
+  "w": "Lobsters and carids copulate",
+  "rule": "R1",
+  "why": "οἱ ἀστακοὶ καὶ αἱ καρίδες; own 4, earlier 3 (in like manner): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b30",
+  "i": 124,
+  "w": "the female differs in",
+  "rule": "R1",
+  "why": "οὐδὲν ἡ θήλεια ... διαφέρει; μὲν οὖν (Now) is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "541b34",
+  "i": 0,
+  "w": "Insects copulate at the",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542a1",
+  "i": 8,
+  "w": "smaller individuals mount the",
+  "rule": "R3",
+  "why": "0 + 8/13 × 13 = 8",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542a5",
+  "i": 60,
+  "w": "when compared to the",
+  "rule": "R1",
+  "why": "λόγον τοῦ ὅλου σώματος = when compared to the size of the body",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542a10",
+  "i": 146,
+  "w": "above described, the fly",
+  "rule": "R7",
+  "why": "ὀχεύεται = copulate (142); own 1, earlier 3 (in the manner): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542a15",
+  "i": 203,
+  "w": "gives a counter pull",
+  "rule": "R1",
+  "why": "ἀντισπᾷ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542a20",
+  "i": 274,
+  "w": "of the animal. Animals",
+  "rule": "R1",
+  "why": "τῶν ζῴων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542a25",
+  "i": 327,
+  "w": "and breed in autumn",
+  "rule": "R1",
+  "why": "καὶ τὸν τόκον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542a30",
+  "i": 395,
+  "w": "breed frequently. Many animals",
+  "rule": "R1",
+  "why": "τοὺς τόκους = breed; own 1, earlier 1 (frequently): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542b1",
+  "i": 423,
+  "w": "under sexual excitement in",
+  "rule": "R3",
+  "why": "415 + 9/20 × 18 = 423",
+  "free": false,
+  "objection": {
+   "i": 426,
+   "w": "in winter, and the",
+   "why": "\"under sexual excitement\" is Ὀργᾷ πρὸς τὴν ὁμιλίαν, the line before; ἐν τῷ χειμῶνι begins here"
+  }
+ },
+ {
+  "n": "542b5",
+  "i": 466,
+  "w": "winter solstice. Accordingly, when",
+  "rule": "R1",
+  "why": "χειμερινάς = winter; own 1, earlier 1 (solstice): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542b10",
+  "i": 531,
+  "w": "And these days are",
+  "rule": "R7",
+  "why": "ἁλκυόνος = Halcyon (527); own 1, earlier 3 (and her brood): moves, a new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542b15",
+  "i": 577,
+  "w": "there are not always",
+  "rule": "R1",
+  "why": "γίνεσθαι = there are; own 2, earlier 2 (not always): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542b20",
+  "i": 40,
+  "w": "after the winter solstice",
+  "rule": "R1",
+  "why": "ἐκ τροπῶν; εὐθύς (just) is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542b25",
+  "i": 113,
+  "w": "Stesichorus in one of",
+  "rule": "R1",
+  "why": "Στησίχορος; διὸ καί is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "542b30",
+  "i": 175,
+  "w": "and the ant. The",
+  "rule": "R1",
+  "why": "καὶ μύρμηκες",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543a1",
+  "i": 226,
+  "w": "in other words, such",
+  "rule": "R3",
+  "why": "209 + 10/31 × 52 = 226; \"shoal-fishes\" (224) is two words off",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543a5",
+  "i": 282,
+  "w": "The trichias and the",
+  "rule": "R1",
+  "why": "ὁ τριχίας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543a10",
+  "i": 387,
+  "w": "late, it looks as",
+  "rule": "R7",
+  "why": "προΐεσθαι = spawn (382); own 1, earlier 4 (early and in others): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543a14",
+  "i": 0,
+  "w": "Of cartilaginous fishes, the",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543a15",
+  "i": 17,
+  "w": "at the beginning of",
+  "rule": "R1",
+  "why": "ἀρχομένου τοῦ φθινοπώρου",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543a20",
+  "i": 92,
+  "w": "muraena. This animal lays",
+  "rule": "R1",
+  "why": "σμύραινα; οἷον ἡ is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543a25",
+  "i": 165,
+  "w": "muraena is mottled and",
+  "rule": "R1",
+  "why": "σμύραινα ποικίλον; ἡ μέν is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543a30",
+  "i": 234,
+  "w": "as a general rule",
+  "rule": "R1",
+  "why": "σχεδὸν πᾶσι = as a general rule; \"Fishes\" is the next line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543b1",
+  "i": 262,
+  "w": "the way, near the",
+  "rule": "R3",
+  "why": "259 + 2/10 × 13 = 262; \"near\" (264) is two words off",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543b5",
+  "i": 321,
+  "w": "orcys or large-sized tunny",
+  "rule": "R1",
+  "why": "ὄρκυνες; the article is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543b6",
+  "i": 0,
+  "w": "Fish for the most",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543b10",
+  "i": 57,
+  "w": "Other fishes breed both",
+  "rule": "R1",
+  "why": "ἔνια = other fishes; own 2, earlier 1 (breed): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543b15",
+  "i": 142,
+  "w": "between the middle of",
+  "rule": "R7",
+  "why": "χελῶνες = chelon (136); own 1, earlier 5 (begins to be in roe): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543b20",
+  "i": 207,
+  "w": "some, as has been",
+  "rule": "R1",
+  "why": "ἔνια = some, the earliest of εἴρηται, θέρους, ἔνια",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543b25",
+  "i": 277,
+  "w": "quadrupeds diversity of locality",
+  "rule": "R1",
+  "why": "ζῴων τῶν τετραπόδων; καὶ τῶν is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "543b30",
+  "i": 334,
+  "w": "and its copulations, causing",
+  "rule": "R1",
+  "why": "καὶ τὰς ὀχείας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544a1",
+  "i": 0,
+  "w": "The molluscs also breed",
+  "rule": "R3",
+  "why": "column start, fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544a5",
+  "i": 56,
+  "w": "harden. And the two",
+  "rule": "R1",
+  "why": "στιφρά = harden",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544a10",
+  "i": 121,
+  "w": "for the number of",
+  "rule": "R7",
+  "why": "τὸ ζῷον = the creature (116); own 2, earlier 3 (is extraordinarily prolific): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544a15",
+  "i": 192,
+  "w": "The purple murex breeds",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544a20",
+  "i": 252,
+  "w": "is unfurnished with them",
+  "rule": "R1",
+  "why": "ἔχουσι; ἀεί (at no season) is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544a25",
+  "i": 0,
+  "w": "Of birds the wild",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544a30",
+  "i": 67,
+  "w": "that are capable of",
+  "rule": "R1",
+  "why": "ἡμεροῦσθαι δύναται; ἤ (or) is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544b1",
+  "i": 120,
+  "w": "the pigeon family there",
+  "rule": "R3",
+  "why": "119 + 1/7 × 8 = 120",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544b5",
+  "i": 172,
+  "w": "it is neglected by",
+  "rule": "R1",
+  "why": "οὐδεὶς τρέφει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "544b10",
+  "i": 250,
+  "w": "spring brood is the",
+  "rule": "R1",
+  "why": "ἔκγονα τοῦ ἔαρος; the article is the line before",
+  "free": false,
+  "objection": null
+ }
+]

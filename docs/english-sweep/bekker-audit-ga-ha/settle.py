@@ -76,6 +76,9 @@ for r in rows:
 json.dump(rows, open(f'{HERE}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(f'{HERE}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the English Bekker numbers of {WK} ({cfg["name"]}), books {lo}-{hi}. Nothing reads this file.\n' + ''.join(out))
 S = [r for r in rows if r['how'] not in ('unsettled', 'chapter opening')]
+for r in rows:
+    if not re.search('[A-Za-z]', C[r['chapter']]['words'][r['i']]): bad.append(f"{r['n']}: stands on a mark, not a word")
+print('on two words joined by a hyphen for a dash:', [(r['n'], C[r['chapter']]['words'][r['i']]) for r in rows if '-' in C[r['chapter']]['words'][r['i']]])
 print(WK, f'books {lo}-{hi}:', len(rows), 'numbers;', len(bad), 'faults in the set'); [print('  FAULT', b) for b in bad]
 def tell(name, k, V=S):
     d = [abs(r['i'] - r[k]) for r in V if r[k] is not None]; print(f'{name} ({len(d)}): same word {d.count(0)}, 1-2 {sum(1 <= v <= 2 for v in d)}, 3-5 {sum(3 <= v <= 5 for v in d)}, 6-11 {sum(6 <= v <= 11 for v in d)}, over 11 {sum(v > 11 for v in d)}, furthest {max(d)}')
