@@ -1,8 +1,8 @@
-/* One page per question. node questions/build.cjs OUT [1 2 2b 4 5]
+/* One page per question. node questions/build.cjs OUT [1 2 2b 4 4b 5]
    Takes the pictures from ../app.html, served at BASE, and writes OUT/q1 … OUT/q5, each a page and its pictures. */
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process'), { chromium } = require('playwright');
 const [OUT, ...only] = process.argv.slice(2), BASE = process.env.BASE || 'http://localhost:8811/2026-12-22-commentary-views/app.html';
-const opening = require('./opening.cjs');
+const opening = require('./opening.cjs'), { rail: tabs } = require('./rail.cjs');
 const P = [390, 844], D = [1440, 900];
 /* small changes to the mock-up that only a picture needs */
 const noBarLink = `document.querySelector('#allc')?.remove()`;
@@ -24,6 +24,7 @@ const reader = (q, js) => shot('reader/1.1', q, js), rail = near => ({ near, has
 const whole = `{const s=document.querySelector('.side'),t=s.querySelector('.top').getBoundingClientRect().bottom,x=[...s.querySelectorAll('#cur')][0],rows=[...x.parentElement.children].filter(e=>e.getBoundingClientRect().height>20&&e.getBoundingClientRect().top>=t-1);if(rows[0]&&rows[0]!==x)s.scrollTop+=rows[0].getBoundingClientRect().top-t-2}`;
 const heads = d => ({ hash: 'lecture/2.16', q: 'near=names&depth=' + d, js: '', p: { vp: [1024, 1500], js: narrow, part: '.ar' }, d: { vp: [1440, 1250], clip: [304, 190, 1136, 1060] } });
 const start = (lec, v) => ({ hash: 'lecture/' + lec, q: 'depth=face&near=group', js: (lec === '3.7' ? opening.parts37 + ';' : '') + opening.face(v), d: { clip: [304, 60, 1136, 780] } });
+const tab = (lec, t) => ({ hash: 'lecture/' + lec, q: 'depth=face&near=' + (t === 'lec' ? 'names' : 'group'), js: opening.face('aligned') + ';' + tabs(t), d: { vp: [1440, 1160] } });
 const Q = [
   { n: 1, t: 'Way in from the reader', q: 'How should a reader get from Aristotle’s text to the commentary?',
     rec: 'I recommend A. It is one link a chapter. A comment begins on 35 of the first 54 lines, so red numbers crowd the margin.',
@@ -44,6 +45,10 @@ const Q = [
     o: [['Titles', 'The titles of the other lectures', [['', rail('names')]]],
         ['One each way', 'One before and one after, with parts', [['', rail('step')]]],
         ['Whole group', 'Its whole group: the five senses', [['', rail('group')]]]] },
+  { n: '4b', t: 'The rail by book and chapter', q: 'The rail has two tabs, both set out by Aristotle’s chapters. Which should be open first?',
+    rec: 'I recommend A. It runs through every chapter of the book, and the lecture you are reading already shows its parts.',
+    o: [['By lectures', 'Each chapter, and the lectures on it', [['', tab('2.16', 'lec')], ['One lecture on two chapters', tab('2.6', 'lec')]]],
+        ['By division', 'Each chapter, and the parts that begin in it', [['', tab('2.16', 'div')], ['One lecture on two chapters', tab('2.6', 'div')]]]] },
   { n: 5, t: 'Comparing commentators', q: 'How should a reader compare the commentators on a passage?',
     rec: 'I recommend A. You read one commentator in full, and Aristotle stays in place when you change to another.',
     o: [['One at a time', 'A tap on a name changes the commentator', [['', shot('one/philoponus/402a4')], ['After a tap on Simplicius', shot('one/simplicius/402a4')]]],
