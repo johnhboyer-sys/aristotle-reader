@@ -1,0 +1,513 @@
+[
+ {
+  "n": "432a15",
+  "i": 0,
+  "w": "The soul of animals",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432a20",
+  "i": 67,
+  "w": "of it, separable either",
+  "rule": "R1",
+  "why": "'of it' renders αὐτῆς; the distinct part belongs to the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432a25",
+  "i": 165,
+  "w": "to the \"rational,\" \"spirited",
+  "rule": "R1",
+  "why": "'rational' is among the first words; stepped back over 'to the'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432a30",
+  "i": 228,
+  "w": "every animal — the sentient",
+  "rule": "R2",
+  "why": "line opens by finishing the clause with πᾶσι τοῖς ζῴοις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432b1",
+  "i": 248,
+  "w": "is different in its",
+  "rule": "R3",
+  "why": "242 + round(4/26 x 42)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432b5",
+  "i": 315,
+  "w": "to parcel this out",
+  "rule": "R2",
+  "why": "τὸ τοῦτο διασπᾶν closes the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432b10",
+  "i": 412,
+  "w": "all animals, to be",
+  "rule": "R4",
+  "why": "'which characterize all animal life' comes after the rest of the line; 395 + round(10/20 x 34)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432b15",
+  "i": 482,
+  "w": "Evidently it is not",
+  "rule": "R6",
+  "why": "line starts at 'not'; the clause opens with δῆλον of the same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432b20",
+  "i": 564,
+  "w": "There are many animals",
+  "rule": "R1",
+  "why": "'There are' renders ἔστι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432b25",
+  "i": 614,
+  "w": "exhibit both development and",
+  "rule": "R2",
+  "why": "'exhibit' renders ἔχει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "432b30",
+  "i": 705,
+  "w": "does it even then",
+  "rule": "R1",
+  "why": "'even then advise' renders ἤδη κελεύει; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433a1",
+  "i": 745,
+  "w": "the object be terrible",
+  "rule": "R3",
+  "why": "693 + round(25/32 x 67)",
+  "free": false,
+  "objection": {
+   "i": 749,
+   "w": "or some other part",
+   "why": "the fraction splits the clause about the terrible, which is the line before's; the line's own ἂν δ' ἡδύ starts here"
+  }
+ },
+ {
+  "n": "433a5",
+  "i": 822,
+  "w": "it requires something besides",
+  "rule": "R1",
+  "why": "renders ἑτέρου τινὸς κυρίου; 'shews that' is ὡς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433a9",
+  "i": 0,
+  "w": "There are, however, at",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433a10",
+  "i": 16,
+  "w": "we regard imagination as",
+  "rule": "R1",
+  "why": "'we' renders τις; 'if' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433a15",
+  "i": 98,
+  "w": "from the speculative by",
+  "rule": "R2",
+  "why": "τοῦ θεωρητικοῦ finishes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433a20",
+  "i": 198,
+  "w": "just as, similarly, imagination",
+  "rule": "R7",
+  "why": "line opens on 'the object of desire', but 'supplies it with a starting-point' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433a25",
+  "i": 311,
+  "w": "Desire, however, excites to",
+  "rule": "R1",
+  "why": "renders ἡ δ' ὄρεξις κινεῖ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433a30",
+  "i": 393,
+  "w": "which is contingent and",
+  "rule": "R2",
+  "why": "renders ἐστὶ τὸ ἐνδεχόμενον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b1",
+  "i": 420,
+  "w": "moves to action. Those",
+  "rule": "R3",
+  "why": "404 + round(11/13 x 19)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b5",
+  "i": 483,
+  "w": "The very opposition of",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b10",
+  "i": 557,
+  "w": "because the future is",
+  "rule": "R1",
+  "why": "renders διὰ τὸ μὴ ὁρᾶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b15",
+  "i": 664,
+  "w": "being on the one",
+  "rule": "R1",
+  "why": "renders τὸ μὲν ἀκίνητον, with its opening 'being'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b20",
+  "i": 767,
+  "w": "and must therefore be",
+  "rule": "R6",
+  "why": "line starts at 'among the functions'; 'must be investigated' before it in the clause is the line's θεωρητέον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b25",
+  "i": 861,
+  "w": "are in real magnitude",
+  "rule": "R2",
+  "why": "renders ὄντα, μεγέθει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b30",
+  "i": 960,
+  "w": "other animals besides men",
+  "rule": "R1",
+  "why": "'in it' is ταύτης of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "433b31",
+  "i": 12,
+  "w": "it falls to us",
+  "rule": "R1",
+  "why": "renders σκεπτέον; the bracketed words before it are the translator's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434a1",
+  "i": 29,
+  "w": "possess no sense but",
+  "rule": "R3",
+  "why": "12 + round(10/24 x 41)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434a5",
+  "i": 100,
+  "w": "so also they possess",
+  "rule": "R1",
+  "why": "renders καὶ ταῦτ' ἔνεστι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434a10",
+  "i": 204,
+  "w": "images which represent sensations",
+  "rule": "R7",
+  "why": "line opens at 'to form', but 'one conception out of several' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434a15",
+  "i": 324,
+  "w": "the superior force of",
+  "rule": "R1",
+  "why": "renders ἄνω ἀρχικωτέρα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434a20",
+  "i": 437,
+  "w": "form of opinion, rather",
+  "rule": "R1",
+  "why": "renders δόξα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434a22",
+  "i": 0,
+  "w": "Everything that is animate",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434a25",
+  "i": 37,
+  "w": "dissolution, and this it",
+  "rule": "R2",
+  "why": "renders φθίσιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434a30",
+  "i": 119,
+  "w": "the form without the",
+  "rule": "R2",
+  "why": "renders εἰδῶν ἄνευ τῆς ὕλης",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434b1",
+  "i": 193,
+  "w": "would not attain its",
+  "rule": "R3",
+  "why": "170 + round(11/23 x 48)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434b5",
+  "i": 264,
+  "w": "Nor indeed, for that",
+  "rule": "R1",
+  "why": "'Nor' renders οὐδὲ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434b10",
+  "i": 394,
+  "w": "or compound. It cannot",
+  "rule": "R2",
+  "why": "renders ἢ μικτόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434b15",
+  "i": 484,
+  "w": "sight, and hearing, perceive",
+  "rule": "R4",
+  "why": "δι' ἑτέρων αἰσθάνονται comes after the list of senses; 477 + round(4/11 x 19)",
+  "free": false,
+  "objection": {
+   "i": 481,
+   "w": "such as smell, sight",
+   "why": "the fraction falls inside the list, all of which is this line's; the list opens here"
+  }
+ },
+ {
+  "n": "434b20",
+  "i": 570,
+  "w": "and colour and smell",
+  "rule": "R1",
+  "why": "renders καὶ χρῶμα καὶ ὀσμὴ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434b25",
+  "i": 645,
+  "w": "do not belong to",
+  "rule": "R1",
+  "why": "'not' (οὐ) is the earliest English of the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "434b30",
+  "i": 762,
+  "w": "That which produces local",
+  "rule": "R1",
+  "why": "renders τὸ κινοῦν κατὰ τόπον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435a1",
+  "i": 831,
+  "w": "both propelling and propelled",
+  "rule": "R3",
+  "why": "762 + round(42/69 x 113)",
+  "free": false,
+  "objection": {
+   "i": 824,
+   "w": "of which there may",
+   "why": "the fraction falls in the line before's ἄμφω; the line's πολλὰ δὲ τὰ μέσα is the parenthesis starting here"
+  }
+ },
+ {
+  "n": "435a5",
+  "i": 909,
+  "w": "both impresses and is",
+  "rule": "R1",
+  "why": "renders ποιεῖ καὶ πάσχει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435a10",
+  "i": 1017,
+  "w": "its extremity",
+  "rule": "R1",
+  "why": "renders τοῦ πέρατος; 'through to' is μέχρι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435a11",
+  "i": 0,
+  "w": "The body of the",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435a15",
+  "i": 54,
+  "w": "all the other elements",
+  "rule": "R1",
+  "why": "renders ἄλλα ἔξω γῆς; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435a20",
+  "i": 130,
+  "w": "the animal cannot be",
+  "rule": "R4",
+  "why": "'any such element' comes after most of the line; 126 + round(2/11 x 21)",
+  "free": false,
+  "objection": {
+   "i": 127,
+   "w": "the body of the",
+   "why": "the fraction splits 'the body of the animal', which is wholly this line's"
+  }
+ },
+ {
+  "n": "435a25",
+  "i": 211,
+  "w": "and such like parts",
+  "rule": "R1",
+  "why": "renders καὶ τοῖς τοιούτοις μορίοις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435b1",
+  "i": 222,
+  "w": "Plants, again, do not",
+  "rule": "R3",
+  "why": "197 + round(17/28 x 41)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435b5",
+  "i": 279,
+  "w": "involve the animal's death",
+  "rule": "R7",
+  "why": "line opens on 'sense', but 'alone must' is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435b10",
+  "i": 336,
+  "w": "it may incidentally destroy",
+  "rule": "R1",
+  "why": "renders κατὰ συμβεβηκός; stepped back over 'it may'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435b15",
+  "i": 421,
+  "w": "The object of any",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435b20",
+  "i": 510,
+  "w": "senses, the animal has",
+  "rule": "R1",
+  "why": "renders αἰσθήσεις ἔχει τὸ ζῷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "435b25",
+  "i": 598,
+  "w": "so that it may",
+  "rule": "R1",
+  "why": "renders ὅπως σημαίνῃ",
+  "free": false,
+  "objection": null
+ }
+]
