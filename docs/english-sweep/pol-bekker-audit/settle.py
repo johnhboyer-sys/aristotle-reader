@@ -72,7 +72,7 @@ for r in rows:
     for m in range(min(8, len(w)), 60):
         at = ' '.join(w[:m]); hits = [(q, h.start()) for q, z in prose.items() for h in rx(at).finditer(z)]
         if len(hits) == 1 or m >= len(w): break
-    while len(hits) > 1 and r['how'] == 'unsettled' and r['i'] > 0 and pos[k][r['i']] > len(s) - 60:      # the last words of a chapter, too few to be a phrase found once: start it earlier
+    while len(hits) > 1 and r['i'] > 0 and pos[k][r['i']] > len(s) - 60:      # the last words of a chapter, too few to be a phrase found once: start it earlier
         r['i'] -= 1; r['g'] -= 1; o = pos[k][r['i']]; at = ' '.join(s[o:].split()); hits = [(q, h.start()) for q, z in prose.items() for h in rx(at).finditer(z)]; r['words'] = ' '.join(C[k]['words'][r['i']:]); r['moved_for_phrase'] = True
     if hits != [(k, o)]: bad.append(f"{r['n']}: phrase {at!r} stands at {hits}, wanted {(k, o)}")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
