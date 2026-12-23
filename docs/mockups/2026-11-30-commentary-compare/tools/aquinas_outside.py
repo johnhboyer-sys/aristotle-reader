@@ -1,6 +1,6 @@
 """Files for a check by a model of another family: what it reads, our answers (kept apart), and the prompts to paste.
 Usage: AQ_SITE=… python3 -I aquinas_outside.py read                 writes read/ and answers/
-       AQ_SITE=… python3 -I aquinas_outside.py prompts <commit>     writes prompts/, with links to that commit
+       AQ_SITE=… python3 -I aquinas_outside.py prompts <commit> [6] writes prompts/ 1 to 5, or 6 alone, with links to that commit
        AQ_SITE=… python3 -I aquinas_outside.py score <reply.txt>…   a pasted reply to a lecture prompt against our placement
        AQ_SITE=… python3 -I aquinas_outside.py selftest             our own answers must score full marks, and planted changes must be found
 Folder: sources/aquinas-da/outside-check/"""
@@ -49,9 +49,9 @@ def answers(b, l):
 STARTS = [  # letter, lecture, part, Greek lines shown, paragraphs shown
  ('A', 1, 6, 'I.2.2.1.1.1.1.2.5', '406a26', '406b15', (74, 83, 84, 85)), ('B', 3, 14, 'III.4', '432a10', '432a26', (309, 794, 795, 796)),
  ('C', 2, 21, 'II.2.2.2.1.2.1.2.1.2.4.1.2', '422a16', '422b3', (501, 508, 509, 510, 511)), ('D', 3, 2, 'III.1.2.1.2', '425b9', '425b20', (583, 584, 585, 586))]
-HELD = [('A', 1, 11, 'I.2.2.1.2.1.1.1', '408b30', '409a7', (168, 169, 170)), ('B', 1, 12, 'I.2.2.2.1.1', '409b18', '410a3', (178, 179, 180)),
- ('C', 3, 4, 'III.2.2.1.2.a1', '427b11', '427b24', (632, 633, 634)), ('D', 3, 5, 'III.2.2.2.2.1.2.3.a1', '428a16', '428a26', (648, 649, 650)),
- ('E', 3, 14, 'III.4.2.1.2.3.1', '432b21', '433a3', (811, 812, 813, 814))]
+FIRST = [('A', 1, 11, ['I.2.2.1.2', 'I.2.2.1.2.1', 'I.2.2.1.2.1.1', 'I.2.2.1.2.1.1.1'], '408b30', '409a7', (168, 169, 170)), ('B', 1, 12, ['I.2.2.2', 'I.2.2.2.1', 'I.2.2.2.1.1'], '409b18', '410a13', (178, 179, 180)),
+ ('C', 3, 4, ['III.2.2.1.2', 'III.2.2.1.2.a1'], '427b11', '427b24', (632, 633, 634)), ('D', 3, 5, ['III.2.2.2.2.1.2.3', 'III.2.2.2.2.1.2.3.a1'], '428a16', '428a26', (648, 649, 650)),
+ ('E', 3, 14, ['III.4.2.1.2.3', 'III.4.2.1.2.3.1'], '432b21', '433a3', (811, 812, 813, 814))]
 BREAKS = [('E', 1, 5, '405a14'), ('F', 1, 8, '407a23'), ('G', 1, 8, '407b4'), ('H', 1, 11, '409b1'), ('I', 1, 13, '411a18'), ('J', 2, 3, '413a12'),
  ('K', 2, 5, '414b30'), ('L', 2, 6, '415a13'), ('M', 2, 8, '416a4'), ('N', 2, 23, '423b19'), ('O', 3, 12, '431a26')]
 def smith_at(b, k):
@@ -66,8 +66,8 @@ def moerbeke(b, l, f, z):
         if here <= num(z) and (after is None or after >= num(f)): keep.append(r['la'])
     return keep
 def start_block(c, b, l, i, f, z, ns):
-    x = A.BY[i]; T = A.SMITH[b]; s, e = A.approx(b, f) - 300, A.approx(b, z) + 450
-    return [f'===== {c} =====', f'Kind: where a part begins. {cite(b, l)}', f"Part {i}: “{x['en']}”. Aquinas announces it in n. {x['said']}: {x['la']}", '', 'GREEK', *greek(f, z), '', 'SMITH', words_from(T, max(0, s), min(len(T), e)),
+    I = [i] if isinstance(i, str) else i; T = A.SMITH[b]; s, e = A.approx(b, f) - 300, A.approx(b, z) + 450
+    return [f'===== {c} =====', f'Kind: where a part begins. {cite(b, l)}', *[f"Part {i}: “{x['en']}”. Aquinas announces it in n. {x['said']}: {x['la']}" for i in I for x in [A.BY[i]]], '', 'GREEK', *greek(f, z), '', 'SMITH', words_from(T, max(0, s), min(len(T), e)),
             '', 'MOERBEKE', *moerbeke(b, l, f, z), '', 'AQUINAS', *['\n' + para(n) for n in ns], '']
 def around(k): i = A.IDX[k]; return [x['key'] for x in A.LINES[i - 3:i + 4]]
 def break_block(c, b, l, k):
@@ -75,7 +75,8 @@ def break_block(c, b, l, k):
     s = min(s, smith_at(b, ks[0]) - 150); e = max(e, (smith_at(b, ks[-1]) or 0) + 250)
     return [f'===== {c} =====', f'Kind: how the English falls on the Greek lines. {cite(b, l)}. Place these lines: {ks[1]} to {ks[-2]}', '', 'GREEK', *greek(ks[0], ks[-1]), '', 'SMITH', words_from(T, max(0, s), min(len(T), e)), '']
 def start_answer(c, b, l, i, *_):
-    s = next(s for s in A.placement(b, l)['starts'] if i in s['ids']); return f"{c} | {s['line']} | {s['gr']}"
+    at = lambda i: next(s for s in A.placement(b, l)['starts'] if i in s['ids'])
+    return f"{c} | {at(i)['line']} | {at(i)['gr']}" if isinstance(i, str) else '\n'.join(f"{c} | {q} | {at(q)['line']} | {at(q)['gr']}" for q in i)
 def break_answer(c, b, l, k):
     o = []
     for q in around(k)[1:-1]:
@@ -98,7 +99,7 @@ def read():
         print(put(f'answers/lectures-{k}.txt', '\n\n'.join(answers(*x) for x in v)))
     print(put('read/places.txt', '\n'.join(sum([start_block(*x) for x in STARTS] + [break_block(*x) for x in BREAKS], []))))
     print(put('answers/places.txt', '\n'.join([start_answer(*x) for x in STARTS] + [break_answer(*x) for x in BREAKS])))
-    print(put('read/places-held.txt', '\n'.join(sum([start_block(*x) for x in HELD], [])))); print(put('answers/places-held.txt', '\n'.join(start_answer(*x) for x in HELD)))
+    print(put('read/first-arguments.txt', '\n'.join(sum([start_block(*x) for x in FIRST], [])))); print(put('answers/first-arguments.txt', '\n'.join(start_answer(*x) for x in FIRST)))
 
 # ---------- prompts ----------
 def head(c, what): return f"""You are checking scholarly work on Aristotle's De anima. {what}
@@ -123,6 +124,7 @@ CUT = """How to cut Smith's English into lines. For each Greek line, give the fi
 - Where Smith changes the order of the Greek, keep his order and put each break at the best place.
 - Copy at least four English words exactly, and more if those words come twice nearby. If a line has no English of its own, write = instead."""
 START = """Where a part begins. Aquinas often quotes the first Latin words of a part ("ibi, ..." or "cum dicit ..."). Find those words in Moerbeke's Latin, then the Greek they render, and check that what Aquinas goes on to explain is those lines. Where he quotes nothing, go by what he explains. Give the line and the first three or so Greek words, copied from that line."""
+INSIDE = """ Place every part listed under the letter, each on its own row. A part and the part inside it may begin at the same place or at different places: decide each one from the text."""
 END = """FILES: each file you opened, and whether you read all of it
 NOT READ OR NOT DONE: anything you could not read or did not finish, or "nothing"
 MODEL: your model name and version, or "I can't tell\""""
@@ -205,9 +207,9 @@ EARLIER: ...
 RIGHT: MINE or EARLIER or EITHER, with the Greek or Latin words that decide it, and one sentence of reason
 {END}
 """
-def p_places(c, held=False):
-    f = 'places-held' if held else 'places'; X = HELD if held else STARTS
-    kinds = f'{X[0][0]} to {X[-1][0]} ask where a part of Aquinas\'s commentary begins in Aristotle.' + ('' if held else f' {BREAKS[0][0]} to {BREAKS[-1][0]} ask how Smith\'s English falls on the Greek lines.')
+def p_places(c, held=False):   # held: the five first arguments, where each place asks for several parts
+    f = 'first-arguments' if held else 'places'; X = FIRST if held else STARTS
+    kinds = f'{X[0][0]} to {X[-1][0]} ' + ('ask where two or more parts of Aquinas\'s commentary, one inside the other, begin in Aristotle.' if held else 'ask where a part of Aquinas\'s commentary begins in Aristotle.') + ('' if held else f' {BREAKS[0][0]} to {BREAKS[-1][0]} ask how Smith\'s English falls on the Greek lines.')
     return head(c, f'The task is to settle {len(X) + (0 if held else len(BREAKS))} separate places, lettered in the file, and then to compare your answers with earlier ones. {kinds}') + f"""
 
 Step 1 file (everything you need for each place):
@@ -219,7 +221,7 @@ Step 2 file (the earlier answers; do not open it until step 1 is done):
 
 STEP 1. Answer every place yourself, by reading, not with a script.
 
-{X[0][0]} to {X[-1][0]}. {START}
+{X[0][0]} to {X[-1][0]}. {START}{INSIDE if held else ''}
 """ + ('' if held else f"""
 {BREAKS[0][0]} to {BREAKS[-1][0]}. {CUT}
 """) + f"""
@@ -231,7 +233,7 @@ YOUR REPLY
 Use plain text in this form and nothing else, so that it can be copied in one go.
 
 STEP 1
-For {X[0][0]} to {X[-1][0]}: letter | line | first Greek words | how sure | other possible place, or none
+For {X[0][0]} to {X[-1][0]}: letter |{' part number |' if held else ''} line | first Greek words | how sure | other possible place, or none
 """ + ('' if held else f"For {BREAKS[0][0]} to {BREAKS[-1][0]}, one row for each Greek line: letter | line | first English words\nand after the rows of each letter: letter | how sure | other possible break, or none\n") + f"""STEP 2
 One block for each letter:
 letter | SAME or DIFFERENT
@@ -239,10 +241,12 @@ RIGHT: MINE or EARLIER or EITHER (leave this out if they are the same)
 WHY: the Greek or Latin words that decide it, and one or two sentences
 {END}
 """
-def prompts(c):
-    A.need(re.fullmatch(r'[0-9a-f]{40}', c), 'the full commit is wanted'); print(put('prompts/1-themistius.txt', p_them(c)))
+def prompts(c, only=None):
+    A.need(re.fullmatch(r'[0-9a-f]{40}', c), 'the full commit is wanted')
+    if only == '6': print(put('prompts/6-first-arguments.txt', p_places(c, True))); return
+    print(put('prompts/1-themistius.txt', p_them(c)))
     for i, k in enumerate(SETS): print(put(f'prompts/{i + 2}-lectures-{k}.txt', p_lect(c, k)))
-    print(put('prompts/5-doubtful-places.txt', p_places(c))); print(put('prompts/6-HELD-first-arguments.txt', p_places(c, True)))
+    print(put('prompts/5-doubtful-places.txt', p_places(c)))
 
 # ---------- a reply against our placement ----------
 FLAT = str.maketrans('‘’“”–—‑', "''\"\"---")
@@ -301,7 +305,7 @@ def selftest():
 if __name__ == '__main__':
     A.need(A.SITE, 'set AQ_SITE to the folder of the site’s data'); c = sys.argv[1] if len(sys.argv) > 1 else ''
     if c == 'read': read()
-    elif c == 'prompts': prompts(sys.argv[2])
+    elif c == 'prompts': prompts(*sys.argv[2:4])
     elif c == 'score':
         for f in sys.argv[2:]: print(f); report(*score(open(f, encoding='utf-8').read()))
     elif c == 'selftest': selftest()
