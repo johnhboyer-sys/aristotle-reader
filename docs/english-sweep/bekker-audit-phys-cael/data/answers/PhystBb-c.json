@@ -1,0 +1,376 @@
+[
+ {
+  "n": "226b20",
+  "i": 16,
+  "w": "'contiguous' and 'continuous' and to",
+  "rule": "R1",
+  "why": "τὸ ἐχόμενον καὶ συνεχές = 'contiguous' and 'continuous'",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "226b25",
+  "i": 81,
+  "w": "if it changes continuously in",
+  "rule": "R1",
+  "why": "φύσιν συνεχῶς μεταβάλλον = if it changes continuously in a natural manner; the line has no next sentence for R5 and no own words left for R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "226b30",
+  "i": 171,
+  "w": "the highest note sounding immediately",
+  "rule": "R1",
+  "why": "φθέγξασθαι τὴν νεάτην = the highest note sounding; only 'immediately' is the line before",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "227a7",
+  "i": 205,
+  "w": "Now every change implies a",
+  "rule": "R1",
+  "why": "ἐπεὶ δὲ πᾶσα μεταβολὴ = Now every change; the transposed passage",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "227a20",
+  "i": 539,
+  "w": "succession is a property of",
+  "rule": "R1",
+  "why": "τὸ ἐφεξῆς ἔστιν = succession is a property; only 'of things prior' is line 19, so R7 does not move it",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "227b5",
+  "i": 29,
+  "w": "categories to which it may",
+  "rule": "R1",
+  "why": "κατηγορίας = categories",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "227b10",
+  "i": 99,
+  "w": "and every blackening with every",
+  "rule": "R7",
+  "why": "εἶδος ἔσται = will be specifically; then line 9's 'the same with every other whitening'",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "227b15",
+  "i": 191,
+  "w": "as to whether a motion",
+  "rule": "R1",
+  "why": "εἰ = as to whether; 'a difficulty may be raised' is line 14's ἀπορήσειε",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "227b30",
+  "i": 471,
+  "w": "be one and incapable of",
+  "rule": "R1",
+  "why": "εἶναι καὶ ἄτομον = be ... and incapable of subdivision; 'must' is δεῖ of line 29",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "228b25",
+  "i": 1443,
+  "w": "is not such that any",
+  "rule": "R1",
+  "why": "μὴ ἐφαρμόττει = is not such that ... fits",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "229a30",
+  "i": 386,
+  "w": "from 'from disease' and 'from",
+  "rule": "R7",
+  "why": "εἰς ὑγίειαν = to health; then line 29's 'is distinct, I mean' (οὐ ταὐτό, λέγω δέ)",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "229b5",
+  "i": 493,
+  "w": "by another it being possible",
+  "rule": "R1",
+  "why": "μὴ δι' αὑτοῦ = by another; only the parenthesis is moved up, so not R4",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "229b30",
+  "i": 131,
+  "w": "motion from one of these",
+  "rule": "R7",
+  "why": "ὑποκειμένοις = subjects; then line 29's 'between which motion takes place'",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "230a20",
+  "i": 554,
+  "w": "or unnatural in the other",
+  "rule": "R1",
+  "why": "καὶ παρὰ φύσιν = or unnatural; only half the line's other English precedes it, so not R4",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "230b25",
+  "i": 1062,
+  "w": "of that which comes to",
+  "rule": "R1",
+  "why": "ἱστάμενον = that which comes to a standstill, with 'of'",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "233a1",
+  "i": 659,
+  "w": "say which is less than",
+  "rule": "R3",
+  "why": "3/5 of ἔστω οὖν ἐφ' ἧς ΓΚ = GK, say",
+  "span": [
+   658,
+   659
+  ],
+  "settled": true,
+  "better": {
+   "i": 665,
+   "w": "And since B the slower",
+   "why": "'which is less than GD' after it is line 232b33 (τὴν ἐλάττω); the rest of this line, ἐπεὶ δὲ τὸ βραδύτερον, starts at 'And since'"
+  }
+ },
+ {
+  "n": "233a5",
+  "i": 715,
+  "w": "the magnitude is divided the",
+  "rule": "R2",
+  "why": "μέγεθος = the magnitude, finishing the clause",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "233a15",
+  "i": 857,
+  "w": "half the time taken to",
+  "rule": "R1",
+  "why": "τῷ ἡμίσει χρόνῳ = half the time; 'in' is line 14's ἐν, and the clause opens with line 14's εἴπερ",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "234a15",
+  "i": 269,
+  "w": "Also the present will be",
+  "rule": "R6",
+  "why": "οὐκ ἂν καθ' αὑτὸ = not in the proper sense; its clause, Also the present will be, is this line's καὶ ... εἴη τὸ νῦν",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "234b25",
+  "i": 236,
+  "w": "the motion of the part",
+  "rule": "R1",
+  "why": "κίνησις τῶν μερῶν = the motion of the part, given twice; too few earlier words for R5 or R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "235a1",
+  "i": 445,
+  "w": "parts may be subtracted from",
+  "rule": "R3",
+  "why": "15/20 of the sentence 'Again ... subtracted from it'",
+  "span": [
+   425,
+   450
+  ],
+  "settled": true,
+  "better": {
+   "i": 439,
+   "w": "the motion of each of",
+   "why": "ἡ ἑκατέρων τῶν μερῶν κίνησις = the motion of each of the parts; the fraction falls on the last word of that phrase"
+  }
+ },
+ {
+  "n": "235a30",
+  "i": 903,
+  "w": "argue that the whole being-in-motion",
+  "rule": "R7",
+  "why": "ΓΕ = GE; then 'we may' is line 28's ἔστι; λέγειν ὅτι = argue that",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "235b10",
+  "i": 48,
+  "w": "with changing is at any",
+  "rule": "R7",
+  "why": "τὸ ἀπολείπειν = leaving; then line 9's ἤτοι ταὐτόν = if not identical",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "236a15",
+  "i": 781,
+  "w": "the time occupied by the",
+  "rule": "R1",
+  "why": "πρώτῳ τοῦ χρόνου: 'the time' comes first in the English; 'and' is οὐδ' of line 14",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "236b20",
+  "i": 7,
+  "w": "and that in two senses",
+  "rule": "R1",
+  "why": "λέγεται δ' ... καὶ ὡς ... καὶ ὡς = and that in two senses",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "236b25",
+  "i": 102,
+  "w": "be made evident by the",
+  "rule": "R1",
+  "why": "ἐκ τῶνδε φανερόν = be made evident by the following argument",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "236b35",
+  "i": 298,
+  "w": "in half the time a",
+  "rule": "R7",
+  "why": "κεκίνηται μέγεθος = has traversed the distance; then line 34's 'KL in the primary time ChRh'",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "237b25",
+  "i": 25,
+  "w": "it is impossible that a",
+  "rule": "R1",
+  "why": "ἐστιν πεπερασμένην κινεῖσθαι = it is ... that a thing should undergo a finite motion; earlier words are the fewer",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "238a5",
+  "i": 278,
+  "w": "whether the thing in motion",
+  "rule": "R6",
+  "why": "ἐάν τε μὴ = or not; its clause 'whether the thing in motion changes' is mostly this line's μεταβάλλῃ",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "238b10",
+  "i": 916,
+  "w": "for the motion of the",
+  "rule": "R1",
+  "why": "τὸ ἄπειρον κινηθῆναι = for the motion of the infinite; only ἄλλως comes later",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "239b15",
+  "i": 130,
+  "w": "this that in a race",
+  "rule": "R1",
+  "why": "οὗτος, ὅτι = this, that; 'it amounts to' is line 14's ἔστι",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "239b20",
+  "i": 207,
+  "w": "is not overtaken but it",
+  "rule": "R5",
+  "why": "μέγεθος = spaces, with 12 words of line 19 after it; next clause μὴ καταλαμβάνεσθαι = is not overtaken, 'The result of the argument' being line 21",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "240a5",
+  "i": 500,
+  "w": "bodies of equal size B",
+  "rule": "R7",
+  "why": "ΑΑ = A, A; then line 4's 'be the stationary'; ἴσοι ὄγκοι = bodies of equal size",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "240a10",
+  "i": 586,
+  "w": "the first G reaches the",
+  "rule": "R1",
+  "why": "τὸ πρῶτον Γ = the first G; fewer than three own words follow in the next sentence, so R7 does not move it",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "240a25",
+  "i": 824,
+  "w": "not being in a certain",
+  "rule": "R5",
+  "why": "μέρη = parts, one closing word with line 24's words after it to 'so'; next clause opens at 'not being'",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "240b20",
+  "i": 222,
+  "w": "For suppose that it is",
+  "rule": "R7",
+  "why": "οὐκ ἐνδέχεται = it cannot; then 'be in motion of itself' is lines 18-19 (κινεῖσθαι, καθ' αὑτό)",
+  "span": null,
+  "settled": true,
+  "better": null
+ }
+]

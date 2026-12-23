@@ -1,0 +1,450 @@
+[
+ {
+  "n": "242b35",
+  "i": 682,
+  "w": "it is generically the same",
+  "rule": "R1",
+  "why": "γένει μὲν = generically, stepping back over 'it is', which opens the clause",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "244a15",
+  "i": 827,
+  "w": "either from oneself to something",
+  "rule": "R1",
+  "why": "ἢ ἀφ' αὑτοῦ = either from oneself; 'impossible' is line 14 and κινεῖν ends the line",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "244b5",
+  "i": 897,
+  "w": "that which undergoes alteration are",
+  "rule": "R2",
+  "why": "τὸ πρῶτον ἀλλοιούμενον = that which undergoes alteration; only 'are adjacent' after it is earlier, so no R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "245a5",
+  "i": 1222,
+  "w": "and that which undergoes alteration",
+  "rule": "R2",
+  "why": "καὶ τὸ πρῶτον ἀλλοιούμενον = and that which undergoes alteration; only 'are adjacent' is earlier, so no R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "246b20",
+  "i": 806,
+  "w": "while defect disposes its possessor",
+  "rule": "R7",
+  "why": "παθητικόν = to be affected, then line 19's ὡδί to 'admitted'; ἡ δὲ κακία = while defect",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "247a10",
+  "i": 958,
+  "w": "Now those that depend upon",
+  "rule": "R6",
+  "why": "ἐν τῇ πράξει = upon action; the clause opens with οὖν = Now, and 'that depend' goes with ἐν",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "247a15",
+  "i": 1028,
+  "w": "the presence in any one",
+  "rule": "R1",
+  "why": "ἐγγίγνεσθαι = the presence; the phrase to 'excellence' is all this line's",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "248a20",
+  "i": 195,
+  "w": "in a circle and of",
+  "rule": "R1",
+  "why": "κύκλῳ = in a circle, the earliest of the line's first words; τουτὶ κινεῖσθαι comes later in the line",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "249a30",
+  "i": 1530,
+  "w": "one alteration to be of",
+  "rule": "R2",
+  "why": "ἑτέρᾳ ἑτέρα = one alteration ... with another; only two own words follow line 29's, so no R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "249b5",
+  "i": 1622,
+  "w": "Are we then to find",
+  "rule": "R1",
+  "why": "πότερον οὖν with δεῖ = Are we, then, to; opens the sentence",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "249b15",
+  "i": 1829,
+  "w": "the question whether supposing that",
+  "rule": "R1",
+  "why": "πότερον = the question whether; ἀλλά is But",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "250a15",
+  "i": 314,
+  "w": "the whole of G is",
+  "rule": "R1",
+  "why": "τὴν ὅλην τὴν Γ = the whole of G; πρός is line 14; only 'is proportionate' after it is earlier",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "250b11",
+  "i": 7,
+  "w": "Was there ever a becoming",
+  "rule": "R1",
+  "why": "Πότερον γέγονέ ποτε = Was there ever a becoming; the sentence before has no Greek",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "251a20",
+  "i": 574,
+  "w": "that which was capable of",
+  "rule": "R1",
+  "why": "τὸ δυνατὸν = that which was capable; only ἐγένετο comes late",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "252b20",
+  "i": 217,
+  "w": "a beginning of motion in",
+  "rule": "R1",
+  "why": "ἀρχὴ κινήσεως = a beginning of motion; 'we produce' is ἐγγίγνεται, line 19; ἐξ ἡμῶν αὐτῶν = spontaneously",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "253a10",
+  "i": 652,
+  "w": "and afterwards walks not having",
+  "rule": "R7",
+  "why": "πρότερον = first, then line 9's 'at rest'; μετὰ ταῦτα βαδίζει = and afterwards walks",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "254b20",
+  "i": 181,
+  "w": "that it may chance to",
+  "rule": "R1",
+  "why": "κινούμενον τύχῃ = it may chance to be suffering, stepping back over 'that'",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "254b35",
+  "i": 420,
+  "w": "we distinguished the cases in",
+  "rule": "R1",
+  "why": "ἐθήκαμεν = we distinguished; only 'the cases' after it is line 34's, so no R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "257b25",
+  "i": 2307,
+  "w": "there should be some movent",
+  "rule": "R4",
+  "why": "αὑτοῦ κινούμενον = moved by itself, after the English of the εἴπερ clause; 16/23",
+  "span": [
+   2276,
+   2319
+  ],
+  "settled": true,
+  "better": {
+   "i": 2317,
+   "w": "moved by itself In the",
+   "why": "the fraction falls in line 24's English; the line's opening αὑτοῦ κινούμενον stands here and ἔτι follows at once"
+  }
+ },
+ {
+  "n": "258a30",
+  "i": 2978,
+  "w": "or the remainder of B",
+  "rule": "R7",
+  "why": "τῆς Α = of A, then line 29's κινήσει = continue to impart motion; ἢ τῆς Β follows, 'the remainder' being repeated for it",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "258b15",
+  "i": 79,
+  "w": "else is itself unmoved and",
+  "rule": "R4",
+  "why": "ἁπλῶς ... κατὰ συμβεβηκός comes after κινητικόν = capacity of moving; 12/23",
+  "span": [
+   54,
+   100
+  ],
+  "settled": true,
+  "better": {
+   "i": 88,
+   "w": "which can affect it neither",
+   "why": "the fraction falls between ἑτέρου (line 16) and line 14's words; this clause is the English of καὶ ἁπλῶς καὶ κατὰ συμβεβηκός"
+  }
+ },
+ {
+  "n": "260a20",
+  "i": 0,
+  "w": "This matter will be made",
+  "rule": "R4",
+  "why": "Οὐ μὴν ἀλλὰ ... ἄλλην ἀρχήν comes after μᾶλλον = clearer; 0/12, the chapter's first word",
+  "span": [
+   0,
+   13
+  ],
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "260b5",
+  "i": 270,
+  "w": "we cannot have this without",
+  "rule": "R2",
+  "why": "οὐκ ἐνδέχεται ὑπάρχειν = we cannot have; line 4's words after it are only half, so no R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "261a30",
+  "i": 1173,
+  "w": "and at a previous stage",
+  "rule": "R4",
+  "why": "κίνησιν εἶναι συνεχῆ comes last, after φανερὸν ἔσται τῇ αὐτῇ μεθόδῳ; 11/21",
+  "span": [
+   1150,
+   1192
+  ],
+  "settled": true,
+  "better": {
+   "i": 1183,
+   "w": "there should be a motion",
+   "why": "the fraction falls on line 29's καὶ πρότερον; κίνησιν εἶναι συνεχῆ καὶ ἀΐδιον stands whole here"
+  }
+ },
+ {
+  "n": "262b25",
+  "i": 1163,
+  "w": "has served as finishing-point and",
+  "rule": "R1",
+  "why": "κέχρηται = has served; line 24's 'as finishing-point' is only half of what follows, so no R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "263a10",
+  "i": 1457,
+  "w": "we have reckoned an infinite",
+  "rule": "R7",
+  "why": "συμβαίνει = we have the result, then line 9's 'when the whole distance is traversed'; ἠριθμηκέναι follows",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "263a20",
+  "i": 1620,
+  "w": "and suppose that the inquiry",
+  "rule": "R7",
+  "why": "διεξελθεῖν = to traverse, then line 19's 'an infinite number of distances'",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "263b10",
+  "i": 1950,
+  "w": "the point of time that",
+  "rule": "R1",
+  "why": "διαιροῦν σημεῖον = the point that divides",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "263b15",
+  "i": 2050,
+  "w": "so far as the thing",
+  "rule": "R2",
+  "why": "the dative πράγματι = so far as the thing is concerned",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "263b25",
+  "i": 2252,
+  "w": "at the same time to",
+  "rule": "R1",
+  "why": "ἅμα = at the same time; 'or else' is line 24 and ἀνάγκη ends the line",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "263b30",
+  "i": 2335,
+  "w": "then inasmuch as in the",
+  "rule": "R7",
+  "why": "χρόνῳ ἐχομένῳ = time, consecutive; line 29's 'a time-atom' and 'D has already become white and so is white' are just over half",
+  "span": null,
+  "settled": true,
+  "better": {
+   "i": 2312,
+   "w": "time B a time-atom consecutive",
+   "why": "χρόνῳ ἐχομένῳ, ἐν τῷ Β is rendered here; the rule passes over it on a bare majority"
+  }
+ },
+ {
+  "n": "264a15",
+  "i": 2669,
+  "w": "and that at the moment",
+  "rule": "R7",
+  "why": "φερόμενον = proceeds in locomotion, then line 14's 'from A to G'; ὅταν ἔλθῃ follows",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "264a20",
+  "i": 2780,
+  "w": "come to a stand at",
+  "rule": "R2",
+  "why": "ἵστασθαι = come to a stand; 'must' is line 19",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "264a25",
+  "i": 2880,
+  "w": "always undergo a particular motion",
+  "rule": "R1",
+  "why": "αἰεὶ κινούμενον = always undergo; 'does not' is line 24's μή",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "264a30",
+  "i": 2958,
+  "w": "is undergoing locomotion from A",
+  "rule": "R1",
+  "why": "φερόμενον = is undergoing locomotion; line 29's 'from A to' is only half, so no R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "264b20",
+  "i": 3364,
+  "w": "of rotatory motion is never",
+  "rule": "R1",
+  "why": "ἐν τῷ κύκλῳ = of rotatory motion; 'Moreover the progress' is line 19",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "264b25",
+  "i": 3436,
+  "w": "in any other arc of",
+  "rule": "R4",
+  "why": "περιφερείᾳ οὐδεμιᾷ comes after 'there cannot be continuous motion'; 8/13, and the phrase starts here",
+  "span": [
+   3425,
+   3442
+  ],
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "266a20",
+  "i": 164,
+  "w": "to E I shall use",
+  "rule": "R1",
+  "why": "τῇ Ε = to E; 'continuing to add' is line 19's προστιθείς; too few own words follow 'use up' for R7",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "266b1",
+  "i": 430,
+  "w": "of the power so added",
+  "rule": "R3",
+  "why": "column's first line; 24/37",
+  "span": [
+   377,
+   458
+  ],
+  "settled": true,
+  "better": {
+   "i": 422,
+   "w": "another finite power and continually",
+   "why": "the fraction falls inside 'the magnitude of the power'; μείζω λαμβάνων ἀεὶ πεπερασμένην starts here"
+  }
+ },
+ {
+  "n": "267b5",
+  "i": 1590,
+  "w": "So too in order that",
+  "rule": "R7",
+  "why": "τὸ κινοῦν = the movent, then line 4's 'is never subject to ... change'; δεῖ δὲ οὐδέ opens the next sentence",
+  "span": null,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "267b25",
+  "i": 1957,
+  "w": "and does cause it during",
+  "rule": "R7",
+  "why": "κίνησιν = a motion, then line 24's 'that is eternal'; καὶ ἄπειρον χρόνον follows",
+  "span": null,
+  "settled": true,
+  "better": null
+ }
+]

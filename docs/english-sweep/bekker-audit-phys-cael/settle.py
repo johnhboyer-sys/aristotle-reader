@@ -26,7 +26,7 @@ for t in T:
         elif better: card = 'better'
     elif x['r3'] == 'both': o = min((x[r]['objection'] for r in 'ab'), key=lambda o: abs(o['i'] - (t['links'] if t['links'] is not None else o['i']))); i, rule, how, why = o['i'], 'R3', 'R3 put aside: both readers', o['why']
     else: v = min((x['a'], x['b']), key=lambda v: abs(v['i'] - t['rules']) if t['rules'] is not None else 0); i, rule, how, why = v['i'], v['rule'], 'two', v['why']
-    if n in LATER: i, why, how, card, better = LATER[n]['i'], LATER[n]['why'], 'end check', None, None; rule = LATER[n].get('rule', rule)
+    if n in LATER: v = LATER[n]; i, why, how, card, better, rule = v['i'], v['why'], v.get('how', 'end check'), v.get('card'), v.get('better'), v.get('rule', rule)
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, card=card, why=why, better=better, readers=[x[r]['i'] for r in 'ab'] if x else [], third=y['i'] if y else None, script=t['rules'], script_rule=t['by'], script_fullstop=t['rules_dot'], script_fullstop_rule=t['by_dot'], now=t['now'], estimated=not t['real'], greek=t['greek'], words=' '.join(ws[i:i + 6]), sent=x['third'] if x else [], r3=x['r3'] if x else None))
 bad = []; ns = [r['n'] for r in rows]
 if len(set(ns)) != len(ns): bad.append('a number twice')
@@ -42,15 +42,18 @@ if [chk.index(r['chapter']) for r in rows] != sorted(chk.index(r['chapter']) for
 for r in rows:
     if r['greek'] and r['n'] not in [g[0].replace('~2', '') for g in C[r['chapter']]['greek']]: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
     if not 0 <= r['i'] < len(C[r['chapter']]['words']): bad.append(f"{r['n']} off the text")
+# a phrase is looked for in the whole translation, chapter after chapter, so one at a chapter's end may run on into the next
+joined, base = '', {}
+for k in C: base[k] = len(joined); joined += prose[k] + '\n\n'
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = []
 for r in rows:
-    k = r['chapter']; t = prose[k]; o = pos[k][r['i']]
+    k = r['chapter']; t = prose[k]; o = base[k] + pos[k][r['i']]; t = joined
     while o and t[o - 1] in '(\'"‘“[': o -= 1
-    w = t[o:].split()
+    w = t[o:o + 1200].split()
     for m in range(8, 60):
-        at = ' '.join(w[:m]); hits = [(q, h.start()) for q, s in prose.items() for h in rx(at).finditer(s)]
+        at = ' '.join(w[:m]); hits = [h.start() for h in rx(at).finditer(joined)]
         if len(hits) == 1 or m >= len(w): break
-    if hits != [(k, o)]: bad.append(f"{r['n']}: phrase stands at {hits}, wanted {(k, o)}")
+    if hits != [o]: bad.append(f"{r['n']}: phrase stands at {hits}, wanted {o}")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
 os.makedirs(f'{HERE}/{W}', exist_ok=True); json.dump(rows, open(f'{HERE}/{W}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 if whole: open(f'{HERE}/{W}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the Bekker numbers of sources/{SRC[0]} (audit of December 2026). Nothing reads this file.\n' + ''.join(out))
