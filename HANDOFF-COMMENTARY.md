@@ -48,6 +48,7 @@ Since 2026-12-23 each question has a page of its own (John: "For each, I need a 
 - **4 (page 7). The lecture's heading** in the site's Oswald. I recommend yes. https://claude.ai/artifact/8cTtPf97ZyLeSQto3fcdXX
 - **7 (page 9). Lect. 1's headings.** D has those of 1 December ("Making the hearer well disposed"); the division of Book I he read later has others ("Dignity and usefulness of the science of the soul"). I recommend one division everywhere, the later. https://claude.ai/artifact/K5ZXYdovQRBFAD69WLbYRW
 - **Aristotle's English in the strip**: Smith (1931), as in D, or Wallace (1882). I advise Smith, released on or after 1 January 2027 (plan §8).
+- **4b. The contents, by Aristotle's books and chapters** (2026-12-23): "Tabs at top of rail", By lectures and By division, both by book and chapter, since "this is the Aristotle reader, not aquinas reader". He has yet to approve the drawing and to say which tab opens first. https://claude.ai/artifact/Si1DXnMGNZdfbqfCAkkoT5 (plan §8)
 - **The link where a chapter has only Aquinas**: straight to him, or the drawer with one name (plan §3). No page; asked in the coordinating chat.
 
 Later: where readers report a mistake in an AI translation.
@@ -68,7 +69,7 @@ His threads still open on the older artifact, for him to close: bc1f633d (settle
 - "Whole passage first": the passage's head stays pinned under the bar with its switch at the right, and reads "Aristotle · De an. 402a1–403a2".
 
 **Contents**
-- Aquinas's contents list all 56 lectures with Aristotle's chapters, "Lect. N" at 17px; the open lecture's division sits under it.
+- Aquinas's contents list all 56 lectures with Aristotle's chapters, "Lect. N" at 17px; the open lecture's division sits under it. (Being changed: see 4b above.)
 - On the phone (900px and under) each heading carries its whole path in small grey type, with no indent, and the Bekker range on its own line below. The marks: 1. a. i. (1) (a) (i) 1) a) i).
 - Three things kept apart: finding a lecture; the division inside the lecture being read; the full division of the work. The division done "nicely and accurately" is what makes this reader stand out.
 - Every commentary must be navigable by Aristotle's book and chapter: "what does Themistius or Aquinas say on De anima III.5", without Bekker numbers. (The views session.)
