@@ -1,0 +1,359 @@
+[
+ {
+  "n": "716a10",
+  "i": 113,
+  "w": "way in which this semen",
+  "rule": "R4",
+  "why": "τοῦ ἄρρενος συμβαίνει γίγνεσθαι comes after δεῖ μὴ λανθάνειν; 82 + round(15/22 x 45)",
+  "settled": true,
+  "better": {
+   "i": 107,
+   "w": "but we must observe carefully",
+   "why": "the line's English begins here with δεῖ μὴ λανθάνειν; 113 is inside πῶς of the line before"
+  },
+  "r3": null
+ },
+ {
+  "n": "716b15",
+  "i": 12,
+  "w": "the former first we find",
+  "rule": "R2",
+  "why": "ὄρχεις = the former; the line finishes the previous sentence",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "717a30",
+  "i": 236,
+  "w": "of the spermatic secretion steadier",
+  "rule": "R1",
+  "why": "τοῦ σπερματικοῦ περιττώματος = of the spermatic secretion",
+  "settled": true,
+  "better": {
+   "i": 231,
+   "w": "for they make the movement",
+   "why": "the line opens the Greek sentence and γάρ = for opens its English; 236 splits a phrase"
+  },
+  "r3": null
+ },
+ {
+  "n": "717b1",
+  "i": 293,
+  "w": "removed the ducts are drawn",
+  "rule": "R3",
+  "why": "266 + round(19/53 x 76), the sentence starting at οὐθὲν γάρ = For the testes; ἀνασπῶνται οἱ πόροι starts one word on, at 294",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "718a10",
+  "i": 136,
+  "w": "and the ducts are straight",
+  "rule": "R6",
+  "why": "εὐθεῖς = straight; the clause opens with τοὺς πόρους of this line",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "719a5",
+  "i": 95,
+  "w": "which are viviparous from the",
+  "rule": "R2",
+  "why": "ἐξ ἀρχῆς ζῳοτοκοῦσιν = viviparous from the beginning (εὐθύς has no English), stepping back over which are",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "719a25",
+  "i": 360,
+  "w": "which produce young by the",
+  "rule": "R5",
+  "why": "four closing words, over 8 earlier words follow; 349 + round(7/11 x 18)",
+  "settled": true,
+  "better": {
+   "i": 367,
+   "w": "for their eggs are high",
+   "why": "360 is inside διγονίαν ποιουμένων of the line before; this line's own English resumes at τὰ μὲν γὰρ ᾠά"
+  },
+  "r3": null
+ },
+ {
+  "n": "719b35",
+  "i": 67,
+  "w": "The passage is the same",
+  "rule": "R1",
+  "why": "not translated: the bracketed Greek is left out; the word after the gap",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "720a1",
+  "i": 67,
+  "w": "The passage is the same",
+  "rule": "R3",
+  "why": "not translated: the bracketed Greek is left out, so no fraction; the word after the gap",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "720a10",
+  "i": 139,
+  "w": "from the fact that all",
+  "rule": "R7",
+  "why": "after This comes is clear = δῆλον of the line before; then ἐκ τοῦ",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "720a15",
+  "i": 199,
+  "w": "it is in the front",
+  "rule": "R6",
+  "why": "τοῖς ζῳοτόκοις = in vivipara; the clause opens with ἐν τοῖς προσθίοις of this line",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "720b25",
+  "i": 107,
+  "w": "the same passage serves to",
+  "rule": "R1",
+  "why": "ὁ αὐτός = the same",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "721a15",
+  "i": 139,
+  "w": "in many cases as also",
+  "rule": "R7",
+  "why": "after this comes has been observed = τεθεώρηται of the line before; then ἐπὶ πολλῶν",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "722a15",
+  "i": 185,
+  "w": "and yet this also comes",
+  "rule": "R7",
+  "why": "ἀπέρχεται = come, then from the pericarp is the line before; καίτοι = and yet",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "722a25",
+  "i": 323,
+  "w": "for they are prior to",
+  "rule": "R1",
+  "why": "γὰρ ἐκεῖνα = for they; only prior (to) is the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "723a1",
+  "i": 994,
+  "w": "blood or flesh from flesh",
+  "rule": "R1",
+  "why": "αἵματος ἢ σάρκα ἀπὸ σαρκός = blood or flesh from flesh; R3's word is in the line before's εἶναι συνώνυμον",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 999,
+   "w": "will not be identical with"
+  }
+ },
+ {
+  "n": "723a5",
+  "i": 1061,
+  "w": "the semen come from one",
+  "rule": "R5",
+  "why": "four closing words, over 8 earlier words follow; 1046 + round(8/12 x 22)",
+  "settled": true,
+  "better": {
+   "i": 1068,
+   "w": "for why should not all",
+   "why": "1061 is inside ἀφ' ἑνὸς ἀπιέναι of the line before; διὰ τί γὰρ οὐκ starts here"
+  },
+  "r3": null
+ },
+ {
+  "n": "723a30",
+  "i": 1423,
+  "w": "from the woman and the",
+  "rule": "R1",
+  "why": "ἀπὸ τῆς γυναικός = from the woman",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "723a35",
+  "i": 1490,
+  "w": "the sexual part does not",
+  "rule": "R2",
+  "why": "μορίου = the sexual part",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "724a1",
+  "i": 2003,
+  "w": "the pleasure is diminished in",
+  "rule": "R1",
+  "why": "τὸ χαίρειν = the pleasure opens the line; R3's word leaves it behind",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 2007,
+   "w": "in the persons concerned Moreover"
+  }
+ },
+ {
+  "n": "724a15",
+  "i": 2197,
+  "w": "the first thing to do",
+  "rule": "R1",
+  "why": "πρῶτον λαβεῖν = the first thing to do",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "724a25",
+  "i": 2334,
+  "w": "we say that the thing",
+  "rule": "R1",
+  "why": "γιγνόμενα λέγομεν = we say that the thing made",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "725a1",
+  "i": 3006,
+  "w": "they imply that it is",
+  "rule": "R6",
+  "why": "συντήγματος ἔχει δύναμιν = they imply that it is a kind of waste-product; R3's word is inside that clause",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 3009,
+   "w": "it is a kind of"
+  }
+ },
+ {
+  "n": "725b25",
+  "i": 3823,
+  "w": "in all the rest of",
+  "rule": "R2",
+  "why": "τῷ ἄλλῳ χρόνῳ ἅπαντος = all the rest of life, with its preposition",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "726b5",
+  "i": 152,
+  "w": "But since it is from",
+  "rule": "R7",
+  "why": "τι = something, then formed from this is the line before; ἐπεὶ δ' follows",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "726b25",
+  "i": 443,
+  "w": "On this subject then so",
+  "rule": "R1",
+  "why": "not translated: the bracketed Greek is left out; the word after the gap",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "728a10",
+  "i": 152,
+  "w": "not only of semen but",
+  "rule": "R1",
+  "why": "οὐ μόνον = not only",
+  "settled": true,
+  "better": {
+   "i": 147,
+   "w": "it is due to emission",
+   "why": "the main clause starts here, and it is due to emission = προϊεμένου ἐστίν of this line"
+  },
+  "r3": null
+ },
+ {
+  "n": "729a1",
+  "i": 936,
+  "w": "are really two eggs But",
+  "rule": "R3",
+  "why": "911 + round(24/28 x 29); ᾠῶν = eggs is one word before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "729b5",
+  "i": 81,
+  "w": "does the semen communicate nothing",
+  "rule": "R1",
+  "why": "κοινωνεῖ = does communicate; Or is the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "730a15",
+  "i": 756,
+  "w": "to the material and the",
+  "rule": "R1",
+  "why": "ὕλην = the material, with its preposition",
+  "settled": true,
+  "better": {
+   "i": 752,
+   "w": "gives a certain quality to",
+   "why": "ποιάν τινα κατασκευάζει is this line's too; all the English from here answers to it"
+  },
+  "r3": null
+ },
+ {
+  "n": "730b5",
+  "i": 89,
+  "w": "in the female For the",
+  "rule": "R1",
+  "why": "ἐν τῷ θήλει = in the female",
+  "settled": true,
+  "better": {
+   "i": 84,
+   "w": "the birth must take place",
+   "why": "ὑπάρχειν τὸν τόκον is this line's too and comes first in the English"
+  },
+  "r3": null
+ },
+ {
+  "n": "730b15",
+  "i": 222,
+  "w": "by means of the motion",
+  "rule": "R1",
+  "why": "διὰ τῆς κινήσεως = by means of the motion",
+  "settled": true,
+  "better": null,
+  "r3": null
+ }
+]

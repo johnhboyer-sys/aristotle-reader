@@ -19,6 +19,7 @@ for k in C:
     m = list(WRE.finditer(prose[k])); assert [low(x.group()) for x in m] == [low(w) for w in C[k]['words']], k; pos[k] = [x.start() for x in m]
 # a line the translator leaves out: both readers found it so
 UN = {n for n, x in F.items() if x['a']['free'] and x['b']['free'] and all(re.search('not translated|untranslated|no English|omit', x[r]['why'], re.I) for r in 'ab')}
+UN |= {n for n, y in third.items() if y['why'].lower().startswith('not translated')}
 rows = []
 for t in T:
     n = t['bekker']
@@ -46,6 +47,7 @@ for r in rows:
 key = lambda r: (int(re.match(r'\d+', r['n'])[0]), r['n'][3], int(re.sub(r'^\d+[ab]', '', r['n'])))
 if ns != [r['n'] for r in sorted(rows, key=key)]: bad.append('not in Bekker order')
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\x00'.join(prose.values()); at0, q = {}, 0
+far_twins = []
 for k, t in prose.items(): at0[k] = q; q += len(t) + 1
 for r in rows:
     if r.get('dropped'): continue
@@ -55,7 +57,9 @@ for r in rows:
     for m in range(8, 40):
         at = ' '.join(w[:m]); hits = [h.start() for h in rx(at).finditer(allp)]
         if len(hits) == 1 or m >= len(w): break
-    if hits != [at0[r['chapter']] + o]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
+    own = at0[r['chapter']] + o; near = [h for h in hits if abs(h - own) < 9000]      # the site looks a phrase up in its own column, some 2,500 letters
+    if len(hits) > 1 and near == [own]: far_twins.append(r['n'])
+    elif hits != [own]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
 json.dump(rows, open(f'{HERE}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(f'{HERE}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the English Bekker numbers of {WK} ({cfg["name"]}), books {lo}-{hi}. Nothing reads this file.\n' + ''.join(out))
@@ -69,4 +73,4 @@ print('better place than the rules’:', [(r['n'], r['rule'], r['i'], r['better'
 far = lambda r: r['script'] is not None and abs(r['i'] - r['script']) > 2
 print('script overturned (over 2 words), by its rule:', {q: f"{sum(r['script_rule'] == q and far(r) for r in S)} of {sum(r['script_rule'] == q for r in S)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')}, 'no script place', [r['n'] for r in S if r['script'] is None])
 print('not translated', [r['n'] for r in rows if r['untranslated']], '; left out of the anchors, their word being another number’s', [r['n'] for r in rows if r.get('dropped')])
-sys.exit(bool(bad))
+print('phrase also found far off, outside the column', far_twins); sys.exit(bool(bad))
