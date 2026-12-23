@@ -20,17 +20,22 @@ both sources word for word, and rebuilds the old boundaries to see that it notic
 allow-list is gone, so stage 2 fails on any unpaired column.
 
 **The level columns.** `level.py` (run once, safe to run again) moved Freese's anchors in
-II.1 by 511 words and III.1 by 452, and added 65-76 anchors for the reopened lines in each
-translation, read by hand and not by a model run. The other chapters did not move.
+II.1 by 511 words and III.1 by 452, and added 61-76 anchors for the reopened lines in each
+translation, read by hand and not by a model run. The other chapters did not move. A fresh
+reader who had not seen them read 80 at random (20 a chapter and translation): 73 the same
+word, 4 within two words, 3 further off (two in Freese II.1, one in Roberts II.1). All 281
+were then held against the new word links below: 9 were over two words off, 4 of them fair
+readings of the same phrase. In all, two anchors were moved and five taken out.
 
 **Old links.** `/Rhet/book/1?loc=1377b:20` and `/Rhet/book/1#1378a5` go on to book II
 (`app/src/lib/moved-line.ts`, for every work). The desktop app does not do this.
 
-**Not done.** The word-hover alignment
-(`docs/mockups/2026-11-18-word-hover/production/fable/out/Rhet-*`) was made on the old
-books. `Rhet-01-15-*-p6` and `Rhet-02-26-*` hold the reopened Greek with no English, and
-Freese's word numbers in `Rhet-02-01` and `Rhet-03-01` are short by 511 and 452. Those
-chapters want running again before that work is used.
+**Word hover.** The site does not read these links yet. The chapters whose Greek changed
+were aligned again on 2026-12-23 by the same prompt (v6) and method, 14 prompts:
+`Rhet-01-15-*-p5`, `Rhet-02-01-*`, `Rhet-02-26-*`, `Rhet-03-01-*` in
+`docs/mockups/2026-11-18-word-hover/production/fable/out/`. I.15 has five parts now, not
+six, and II.26 one, not two; parts 1-4 of I.15 did not change. Cut and prompt from the book
+files of this branch, not the ones listed in `src-2026-12-11.sha256`.
 
 ## The other works, checked the same way (2026-12-23, read only)
 

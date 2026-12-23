@@ -18,7 +18,7 @@ OLD_START = {2: ('1378a', 16), 3: ('1404a', 6)}
 # line.token word@place, for the reopened lines only
 ROWS = {
     (2, 'english'): """1377b16.4 must@7 1377b16.6 exhorting@10 1377b17.0 praising@13 1377b17.4 accusing@16 1377b18.1 opinions@23
-1377b18.4 useful@28 1377b19.2 for@35 1377b19.9 enthymemes@43 1377b20.2 each@49 1377b20.8 speeches@55 1377b21.0 judgement@63
+1377b18.4 useful@28 1377b19.2 subject@39 1377b19.9 enthymemes@43 1377b20.2 each@49 1377b20.8 speeches@55 1377b21.0 judgement@63
 1377b21.7 deliberative@69 1377b22.2 judicial@72 1377b22.5 necessary@81 1377b22.10 speech@88 1377b23.2 demonstrative@90
 1377b23.5 convincing@92 1377b24.0 certain@106 1377b24.4 judge@114 1377b24.8 difference@126 1377b25.1 conviction@131
 1377b25.2 especially@132 1377b26.1 forensic@140 1377b26.6 show@146 1377b27.2 think@159 1377b27.4 disposed@163
@@ -28,7 +28,7 @@ ROWS = {
 1378a4.7 good@313 1378a5.1 unemotional@319 1378a5.5 reverse@327 1378a6.5 conviction@333 1378a6.8 three@334
 1378a7.7 belief@346 1378a8.3 sense@354 1378a8.7 goodwill@357 1378a9.0 wrong@361 1378a9.6 advice@372 1378a10.1 all@378
 1378a10.9 want@387 1378a11.0 opinions@393 1378a11.5 viciousness@401 1378a12.0 say@406 1378a12.2 sensible@413
-1378a12.9 goodwill@418 1378a13.1 may@421 1378a13.4 best@429 1378a13.6 know@434 1378a14.4 necessary@443
+1378a12.9 goodwill@418 1378a13.1 may@421 1378a13.4 best@429 1378a13.6 know@434 
 1378a14.8 appears@449 1378a15.4 hearers@458""",
     (2, 'secondary'): """1377b16.6 supporting@10 1377b17.0 eulogies@18 1377b17.4 prosecution@23 1377b18.1 opinions@34 1377b18.8 convince@47
 1377b19.9 enthymemes@53 1377b20.2 each@63 1377b20.6 kinds@67 1377b20.9 since@83 1377b22.3 verdict@103 1377b22.6 not@109 1377b22.10 speech@118 1377b23.2 demonstrative@119 1377b23.5 belief@123
@@ -38,10 +38,10 @@ ROWS = {
 1377b31.5 friendly@229 1377b32.0 angry@242 1377b32.7 totally@249 1378a1.1 intensity@258 1378a1.6 friendly@262
 1378a2.1 judgement@271 1378a2.6 little@278 1378a2.11 hostile@285 1378a3.0 opposite@289 1378a3.4 eager@295
 1378a3.6 hopes@300 1378a4.2 pleasant@308 1378a4.7 good@320 1378a5.1 indifferent@327 1378a5.5 not@333
-1378a6.5 confidence@342 1378a6.8 three@348 1378a7.7 believe@353 1378a7.10 proof@359 1378a8.3 sense@363
-1378a8.7 goodwill@368 1378a9.0 False@369 1378a9.6 advice@373 1378a10.5 one@376 1378a10.9 want@392 1378a11.0 form@398
+1378a6.5 confidence@342 1378a6.8 three@337 1378a7.7 believe@353 1378a7.10 proof@359 1378a8.3 sense@363
+1378a8.7 goodwill@368 1378a9.0 False@369 1378a9.6 advice@373 1378a10.5 one@376 1378a10.9 want@392 1378a11.0 form@387
 1378a11.5 badness@407 1378a12.0 say@411 1378a12.2 sensible@420 1378a12.9 disposed@426 1378a13.1 may@431
-1378a13.4 recommend@436 1378a13.6 know@439 1378a14.4 follows@452 1378a14.8 thought@458 1378a15.5 trust@469""",
+1378a13.6 know@439 1378a14.4 follows@452 1378a14.8 thought@458 1378a15.5 trust@469""",
     (3, 'english'): """1403b6.1 three@2 1403b6.5 attention@7 1403b7.0 first@12 1403b7.5 proofs@16 1403b7.7 secondly@17 1403b8.1 style@18
 1403b8.6 arrangement@22 1403b9.3 proofs@34 1403b9.10 three@40 1403b10.3 nature@46 1403b10.6 why@48 1403b11.2 affected@67
 1403b11.4 judges@63 1403b12.1 speakers@77 1403b12.4 demonstrated@89 1403b13.4 enthymemes@98 1403b13.7 derived@101
@@ -64,8 +64,8 @@ ROWS = {
 1403b18.4 first@170 1403b18.7 naturally@177 1403b19.0 first@181 1403b19.3 facts@189 1403b20.0 second@192
 1403b20.3 facts@198 1403b20.5 language@201 1403b20.7 third@203 1403b21.1 affects@216 1403b21.4 greatly@221
 1403b21.7 neglected@229 1403b22.7 tragic@243 1403b22.9 recitation@247 1403b23.4 themselves@254 1403b24.3 plain@257
-1403b24.9 oratory@268 1403b25.7 poetry@273 1403b26.3 studied@278 1403b26.5 Glaucon@280 1403b27.5 voice@296
-1403b27.9 express@298 1403b28.1 emotions-of@301 1403b28.4 loudly@303 1403b28.7 softly@304 1403b28.9 between@306
+1403b24.9 oratory@268 1403b25.7 poetry@270 1403b26.3 studied@278 1403b26.5 Glaucon@280 1403b27.5 voice@296
+1403b27.9 management@293 1403b28.1 emotions-of@301 1403b28.4 loudly@303 1403b28.7 softly@304 1403b28.9 between@306
 1403b29.5 high@310 1403b29.7 low@311 1403b29.9 intermediate@313 1403b30.0 rhythms@318 1403b30.4 three@325
 1403b31.5 rhythm-that@333 1403b32.0 prizes@352 1403b32.4 contests@356 1403b33.1 more@367
 1403b33.5 poets@370 1403b34.4 contests@376 1403b34.7 defects@383 1403b35.0 institutions@387 1403b35.4 treatise@390
