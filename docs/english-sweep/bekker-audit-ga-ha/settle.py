@@ -25,6 +25,21 @@ for k in C:
 # a line the translator leaves out: both readers found it so
 UN = {n for n, x in F.items() if x['a']['free'] and x['b']['free'] and all(re.search('not translated|untranslated|no English|omit', x[r]['why'], re.I) for r in 'ab')}
 UN |= {n for n, y in third.items() if y['why'].lower().startswith('not translated')}
+# A number a deciding reader settled needs three readings within two words of each other. Where it has fewer, a fourth reader read it blind (set dWORK), and where that
+# reading is over two words from the settled place, a fifth (eWORK). A cluster of three carries; with none the number is unsettled.
+X = {}
+for q in 'de':
+    X[q] = {}
+    for f in sorted(glob.glob(f'{R}/answers/{q}{WK}-*-c.json')): X[q].update({x['n']: x for x in json.load(open(f)) if x['n'] in F})
+need = {'d': [], 'e': []}; moved = []
+def weigh(n, i, rule, how, y, rd):
+    more = [X[q][n] for q in 'de' if n in X[q]]; near = lambda j: sum(abs(j - k) <= 2 for k in rd + [z['i'] for z in more])
+    if near(i) >= 3: return i, rule, how + (', confirmed' if more else ''), y
+    if n not in X['d']: need['d'].append(n); return i, rule, how, y
+    if n not in X['e']: need['e'].append(n); return i, rule, how, y
+    best = max([i] + [z['i'] for z in more] + rd, key=lambda j: (near(j), j == i))
+    if near(best) < 3 or sum(abs(j - best) > 2 and near(j) >= 3 for j in rd) >= 3: return i, rule, 'unsettled', dict(y, better=dict(i=more[0]['i'], w=more[0]['w'], why=more[0]['why']))
+    z = next((z for z in more if z['i'] == best), None); moved.append((n, i, best)); return best, z['rule'] if z else rule, 'three of the readings', dict(z or y, better=None)
 rows = []
 for t in T:
     n = t['bekker']
@@ -42,6 +57,9 @@ for t in T:
         elif y: i, rule, how = y['i'], y['rule'] if not (COL.search(n) and y.get('r3')) else 'R3 overruled', 'third' if y['settled'] else 'unsettled'
         elif x['stand'] is not None: s = next(x[r] for r in 'ab' if x[r]['objection']['i'] == x['stand']); i, rule, how, y = x['stand'], 'R3 overruled', 'two, against R3', dict(why=s['objection'].get('why'), r3=dict(i=s['i'], w=s['w']))
         else: y = x['b'] if x['b']['i'] == t['rules'] else x['a']; i, rule, how = y['i'], y['rule'], 'two'
+        if how in ('third', 'reread, third') and n not in UN and not (COL.search(n) and y.get('better')):
+            rd3 = ([x[r]['objection']['i'] if COL.search(n) and x[r].get('objection') else x[r]['i'] for r in 'ab'] + ([third[n]['i']] if n in third else []) + [G[r][n]['i'] for r in 'abc' if n in again and n in G.get(r, {})])
+            i, rule, how, y = weigh(n, i, rule, how, y, rd3)
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=y['why'], better=y.get('better'), r3=y.get('r3'), untranslated=n in UN,
         readers=rd, objections=[F[n][r]['objection']['i'] for r in 'ab' if F[n][r].get('objection')] if n in F else [], sent=F[n]['third'] if n in F else [], script=t['rules'], script_rule=t['by'], script_full_stop_only=t['rules_dot'], live=t['now'], live_chapter=t['now_chapter'],
         greek=t['greek'], words=' '.join(C[t['chapter']]['words'][i:i + 6])))
@@ -88,4 +106,5 @@ print('better place than the rules’:', [(r['n'], r['rule'], r['i'], r['better'
 far = lambda r: r['script'] is not None and abs(r['i'] - r['script']) > 2
 print('script overturned (over 2 words), by its rule:', {q: f"{sum(r['script_rule'] == q and far(r) for r in S)} of {sum(r['script_rule'] == q for r in S)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')}, 'no script place', [r['n'] for r in S if r['script'] is None])
 print('not translated', [r['n'] for r in rows if r['untranslated']], '; left out of the anchors, their word being another number’s', [r['n'] for r in rows if r.get('dropped')])
+print('want a fourth reading', len(need['d']), '; a fifth', len(need['e']), '; moved by the extra readings', moved); json.dump(need, open(f'{K}/need.json', 'w'))
 print('phrase also found far off, outside the column', far_twins); sys.exit(bool(bad))

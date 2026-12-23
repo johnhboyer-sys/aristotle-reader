@@ -3,6 +3,10 @@ cut off-centre, so the place cannot be guessed from the middle. Adapted from da-
 import json, random, re, sys
 W_, R, H = sys.argv[1:4]; N = next((int(a) for a in sys.argv[4:] if a.isdigit()), 60); res = json.load(open(f'{H}/{W_}/result.json')); C = json.load(open(f'{R}/chapters.json'))['chapters']; g = random.Random(20261223)
 pick = g.sample([r for r in res if r['how'] not in ('unsettled', 'chapter opening') and not r['untranslated']], N); pick.sort(key=res.index); tag = f's{W_}'
+again = [a[6:] for a in sys.argv if a.startswith('--set=')]; more = [a[7:] for a in sys.argv if a.startswith('--need=')]      # --set=NAME: another random set; --need=KEY/need.json with --set=dGA-1: the numbers settle.py wants read once more
+if again: tag = again[0]; g = random.Random(tag); 
+if again and more: want = json.load(open(more[0]))[tag[0]]; pick = [r for r in res if r['n'] in want]
+elif again: pick = g.sample([r for r in res if r['how'] not in ('unsettled', 'chapter opening') and not r['untranslated']], N); pick.sort(key=res.index)
 if '--score' in sys.argv:
     Y = {x['n']: x for x in json.load(open(f'{R}/answers/{tag}-c.json'))}; bad = []
     for r in pick:

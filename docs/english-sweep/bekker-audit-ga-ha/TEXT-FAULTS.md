@@ -78,6 +78,15 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 540b10-11 | "where the tail from its thinness is no impediment" | ὅσοις μὴ ἐμποδίζει τὸ οὐραῖον δεινὸν ἔχον πάχος | "thickness" in the Greek |
 | HA 541a24-25 | "take to running at their genitals" | ἀπορραίνουσι | looks garbled |
 | HA 543a24 | "The smyrus differs from the smyraena; for the muraena" | σμύραινα | one name in two spellings |
+| HA 555a17 | "some wax in the honeycomb" | ἐν τῷ πηλῷ | "in the clay"; another reading or a slip |
+| HA 558a31 | "twenty in number" | πλείω ἢ εἴκοσιν | "more than" is missing |
+| HA 541a12 | "some are led ... to surmise" | οἱ πλεῖστοι | "most" in the Greek |
+| HA 542b9-10 | the halcyon verse | ποικίλας | "mottled" is not translated |
+| HA 549b10 | "at times less then a finger's breadth" | ἐλάττους ἢ δακτυλιαῖοι | "than" |
+| HA 548a11 (Greek) | the Greek prints κανούμενοι | καλούμενοι? | a slip in our Greek text |
+| HA 551b3 (Greek) | the Greek prints τρυφήν | τροφήν? | a slip in our Greek text |
+| GA 718b10 (Greek) | the line ends νῦ | νῦν? | a slip in our Greek text |
+| HA and GA throughout (Greek) | ς inside a word: πρεςβυτάτας (546a4), ὥςπερ (546a5, 777b30), πρόςφυσιν (548b9) |  | should be σ; one search would find them all |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).
