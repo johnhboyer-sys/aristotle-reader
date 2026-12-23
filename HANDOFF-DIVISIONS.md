@@ -76,6 +76,8 @@ This section is newer than all the others.
 - Tested: the new headings alone change exactly the 1,128 parts they name. With all the findings at once they pass every check in all 12 combinations of the open answers.
 - Not done: about 60 headings begin "Determination of", "Exposition of", "Conclusion of", or "The reason". They are left alone. Most are the second of a pair, beside "The intention" or "The doubt", and say what Aristotle does there. Some say little ("The reason for the doubt"). Ask John whether he minds them.
 - Two old headings repeat the one above them: Cael `2.1.1.2.2.2.2.2` and `2.3.2.1.1.2.1.1.1.2`.
+- **Where Aquinas stops in the *Peri hermeneias* is disputed.** The session on the continuators reports this, from the 1882 Leonine's note (sources in `continuators/AUTHORSHIP.md` on the branch `claude/aquinas-continuators-divisions`; not checked again here). The three manuscripts ranked highest break off at the opening of II, lect. 2, n. 14 (19b26). The print goes on to the end of n. 15 (19b31). One part here begins there: `2.2.2.2.1.1.2.1.1.1.3`, the figure of the four enunciations. Its division stands, since Aquinas announces it at 2.2.1, but its new heading quotes the doubtful text. Nothing is changed. John decides whether the page should note the doubt.
+- The same session found that `lectures.json` agrees with the printed texts, and that "Anonymous" there stands for two authors whom no source calls one man. The page may need to tell them apart.
 - A model of another family must still check whatever is applied.
 
 ## 2026-12-23, later: question 14 answered, and the headings John rejects
