@@ -2,7 +2,7 @@
 links) puts it, counted in the words of its chapter. Adapted from da-smith/bekker-audit/prep.py (claude/blissful-curie-p286lm).
 
 The rule code is not copied: it is read from docs/level-columns on claude/level-space, unpacked in --rules.
-A Greek sentence ends at . U+00B7 U+0387 ; U+037E or : here ("rules"). The rule code as it stands misses U+0387 and
+A Greek sentence ends at . U+00B7 U+0387 ; U+037E or : here, a closing bracket or quotation mark before it or not ("rules"). The rule code as it stands misses U+0387 and
 U+037E; its place is kept beside ours as "rules_plain".
 
 python3 -I prep.py --dist DIST --repo CHECKOUT --rules LEVEL_COLUMNS_DIR --slot english|ross --out OUT
@@ -26,10 +26,10 @@ WRE = re.compile(r"[A-Za-z’'-]+"); FN = re.compile(r"\[\^[^\]]+\]|\[\[[^\]]+\]
 exec(part(co, 'def rebuild', 'def load_units'))
 CTX = {}; DIST = a.dist + '/'; WORK = lambda c: 'Pol'
 exec(part(r3, '_lt = {}', 'def run_rule')); exec(part(r3, 'def frac_rule', 'def main')); exec(part(ru, 'def ctx(c)', '# ---- cases for every tick'))
-PLAIN = END; ALL = re.compile("\\s*[.\u00b7\u0387;\u037e:]"); assert ALL.match('\u0387') and not PLAIN.match('\u0387') and not PLAIN.match('\u037e')
+PLAIN = END; ALL = re.compile("[\\s)\\]\"'\u201d\u2019\u00bb\u203a>]*[.\u00b7\u0387;\u037e:]"); assert ALL.match(')\u0387') and ALL.match('".') and not PLAIN.match('\u0387') and not PLAIN.match('\u037e')
 PUNCT = re.compile(r"[.;:,?!—–\n(\"“‘]"); STRONG = re.compile(r"[.;:?!—–\n]")
 class O: pass
-CAD = re.compile(r'\d+[ab](1|\d*[05])$'); rows, chapters = [], {}
+TODAY = {}; CAD = re.compile(r'\d+[ab](1|\d*[05])$'); rows, chapters = [], {}
 for f in sorted(glob.glob(f'{DIST}Pol/book-*.json')):
     b = int(f[-7:-5]); assert hashlib.sha256(open(f, 'rb').read()).hexdigest() == SHA[f'Pol-{b:02d}.json'], f'book {b} is not the file the links were made from'
     book = json.load(open(f))
@@ -48,6 +48,7 @@ for f in sorted(glob.glob(f'{DIST}Pol/book-*.json')):
         r = rebuild(book, c['chapters'], a.slot); assert r['words'] == c['words']
         for lab, off, real, pg, n in r['ticks']: today[f'{pg}{n}'] = (base + min(bisect.bisect_left(r['wstart'], off), len(r['wstart']) - 1), real)
         todo.append((ch, c, r, units, base)); base += len(c['words'])
+    TODAY.update(today)
     for ch, c, r, units, base in todo:
         W = r['words']; raw = r['english_raw']; F = O(); F.W = W; F.B, F.S = [], []; prev = 0
         for s_, e_ in zip(r['wstart'], r['wend']):
@@ -82,6 +83,11 @@ for f in sorted(glob.glob(f'{DIST}Pol/book-*.json')):
             sent[l] = [i - s, e - s + 1]
         chapters[f'{b}.{ch}'] = dict(base=base, links={w: sorted(v, key=lines.index) for w, v in sorted(wline.items())}, words=W, raw=raw, wstart=r['wstart'], wend=r['wend'],
                                      greek=[[l, r['lines'][l], first[l], sent[l], [w for _, w in toks[l]]] for l in lines], tok=[[g, tokw.get(g, [])] for g in order])
+# 1334a10 holds only the end of a word broken over the line, which the corpus joins to line 9 (σχολά|ζειν): no word of its own, but a number
+k = '7.14'; G = chapters[k]['greek']; assert G[-1][0] == '1334a9' and G[-1][1].endswith('σχολάζειν.') and chapters['7.15']['greek'][0][0] == '1334a11'
+s_, n_ = G[-1][3]; G.append(['1334a10', '(-ζειν. — the end of σχολάζειν, broken over the line)', 0, [s_ + len(G[-1][4]) - 1, n_], ['(-ζειν.']])
+j = next(i for i, x in enumerate(rows) if x['chapter'] == '7.15'); now = TODAY['1334a10']; W = chapters[k]
+rows.insert(j, dict(bekker='1334a10', chapter=k, now=now[0] - W['base'], real=now[1], rules=None, by=None, rules_plain=None, by_plain=None, links=None, greek=G[-1][1], text={}))
 os.remove(f'{a.out}/_cut.json')
 assert len({x['bekker'] for x in rows}) == len(rows)
 json.dump(rows, open(f'{a.out}/ticks.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); json.dump(chapters, open(f'{a.out}/chapters.json', 'w', encoding='utf-8'), ensure_ascii=False)

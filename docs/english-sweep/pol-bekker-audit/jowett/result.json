@@ -1,0 +1,4497 @@
+[
+{
+"n": "1252a1",
+"chapter": "1.1",
+"i": 0,
+"words": "Every state is a community of",
+"rule": "R3",
+"how": "two",
+"why": "column start opens the sentence, fraction 0",
+"better": null,
+"readers": [
+0,
+0
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 0,
+"today": 0,
+"today_real": true,
+"script": 0,
+"script_rule": "R3",
+"script_full_stop": 0,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "Ἐπειδὴ πᾶσαν πόλιν ὁρῶμεν κοινωνίαν τινὰ οὖσαν καὶ",
+"at": "Every state is a community of some kind,"
+},
+{
+"n": "1252a5",
+"chapter": "1.1",
+"i": 52,
+"words": "which embraces all the rest aims",
+"rule": "R4",
+"how": "third",
+"why": "τοῦ κυριωτάτου πάντων = 'and at the highest good' (67), after the line's other English; 32/44 of words 0-71",
+"better": {
+"i": 45,
+"w": "which is the highest of",
+"why": "ἡ πασῶν κυριωτάτη is this line's and its English opens the clause here; 52 falls in the middle of it"
+},
+"readers": [
+52,
+52
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+45,
+"ἡ πασῶν κυριωτάτη is this line's and opens the clause; the fraction falls inside the line's English"
+],
+[
+45,
+"ἡ πασῶν κυριωτάτη, the first of this line's English, starts here"
+]
+],
+"r3": null,
+"today": 45,
+"today_real": true,
+"script": 52,
+"script_rule": "R4",
+"script_full_stop": 52,
+"script_full_stop_rule": "R4",
+"sent": [
+"objection"
+],
+"greek": "καὶ τοῦ κυριωτάτου πάντων ἡ πασῶν κυριωτάτη καὶ πάσας",
+"at": "which embraces all the rest, aims at good"
+},
+{
+"n": "1252a10",
+"chapter": "1.1",
+"i": 90,
+"words": "they differ not in kind but",
+"rule": "R1",
+"how": "two",
+"why": "διαφέρειν = they differ; R7 fails, only 'For example' of this line would follow",
+"better": null,
+"readers": [
+90,
+90
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 91,
+"today_real": true,
+"script": 89,
+"script_rule": "R1",
+"script_full_stop": 89,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "διαφέρειν ἀλλ' οὐκ εἴδει τούτων ἕκαστον, οἷον ἂν μὲν",
+"at": "they differ, not in kind, but only in"
+},
+{
+"n": "1252a15",
+"chapter": "1.1",
+"i": 169,
+"words": "according to the rules of the",
+"rule": "R1",
+"how": "two",
+"why": "κατὰ τοὺς λόγους; 'when' is ὅταν of the line before",
+"better": null,
+"readers": [
+169,
+169
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 169,
+"today_real": true,
+"script": 169,
+"script_rule": "R1",
+"script_full_stop": 169,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "δὲ κατὰ τοὺς λόγους τῆς ἐπιστήμης τῆς τοιαύτης κατὰ μέρος",
+"at": "according to the rules of the political science,"
+},
+{
+"n": "1252a20",
+"chapter": "1.1",
+"i": 243,
+"words": "parts of the whole We must",
+"rule": "R2",
+"how": "two",
+"why": "μόρια τοῦ παντός; 'least' is the line before",
+"better": null,
+"readers": [
+243,
+243
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 243,
+"today_real": true,
+"script": 243,
+"script_rule": "R1",
+"script_full_stop": 243,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "μόρια τοῦ παντός), οὕτω καὶ πόλιν ἐξ ὧν σύγκειται",
+"at": "parts of the whole. We must therefore look"
+},
+{
+"n": "1252a25",
+"chapter": "1.2",
+"i": 11,
+"words": "whether a state or anything else",
+"rule": "R6",
+"how": "two",
+"why": "ἐν τοῖς ἄλλοις = anything else; clause opens with ἐν τούτοις = a state",
+"better": null,
+"readers": [
+11,
+11
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 17,
+"today_real": true,
+"script": 11,
+"script_rule": "R1",
+"script_full_stop": 11,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ὥσπερ ἐν τοῖς ἄλλοις, καὶ ἐν τούτοις κάλλιστ' ἂν οὕτω",
+"at": "whether a state or anything else, will obtain"
+},
+{
+"n": "1252a30",
+"chapter": "1.2",
+"i": 82,
+"words": "an image of themselves and of",
+"rule": "R1",
+"how": "third",
+"why": "οἷον αὐτό, τοιοῦτον = an image of themselves; καταλιπεῖν is only the fourth word",
+"better": {
+"i": 78,
+"w": "to leave behind them an",
+"why": "καταλιπεῖν is this line's too, so the line's English begins with this phrase"
+},
+"readers": [
+82,
+82
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+78,
+"καταλιπεῖν is this line's too and its English stands just before; the phrase begins here"
+],
+[
+78,
+"καταλιπεῖν is this line's too, so its English begins here"
+]
+],
+"r3": null,
+"today": 82,
+"today_real": true,
+"script": 77,
+"script_rule": "R4",
+"script_full_stop": 77,
+"script_full_stop_rule": "R4",
+"sent": [
+"objection",
+"script elsewhere"
+],
+"greek": "οἷον αὐτό, τοιοῦτον καταλιπεῖν ἕτερον), ἄρχον δὲ φύσει καὶ",
+"at": "an image of themselves), and of natural ruler"
+},
+{
+"n": "1252b1",
+"chapter": "1.2",
+"i": 147,
+"words": "distinguished between the female and the",
+"rule": "R3",
+"how": "two",
+"why": "2/26 of words 144-177; διώρισται",
+"better": null,
+"readers": [
+147,
+147
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 147,
+"today": 146,
+"today_real": true,
+"script": 147,
+"script_rule": "R3",
+"script_full_stop": 146,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "οὖν διώρισται τὸ θῆλυ καὶ τὸ δοῦλον (οὐθὲν γὰρ ἡ φύσις",
+"at": "distinguished between the female and the slave. For"
+},
+{
+"n": "1252b5",
+"chapter": "1.2",
+"i": 193,
+"words": "But among barbarians no distinction is",
+"rule": "R7",
+"how": "two",
+"why": "δουλεῦον = intended, then only earlier words to the sentence end; new sentence ἐν δὲ τοῖς βαρβάροις",
+"better": null,
+"readers": [
+193,
+193
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 193,
+"today_real": true,
+"script": 193,
+"script_rule": "R7",
+"script_full_stop": 193,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "δουλεῦον)· ἐν δὲ τοῖς βαρβάροις τὸ θῆλυ καὶ τὸ δοῦλον τὴν",
+"at": "But among barbarians no distinction is made between"
+},
+{
+"n": "1252b10",
+"chapter": "1.2",
+"i": 251,
+"words": "two relationships between man and woman",
+"rule": "R1",
+"how": "third",
+"why": "τῶν δύο κοινωνιῶν = two relationships; 'Out of these' is ἐκ τούτων of the line before",
+"better": null,
+"readers": [
+251,
+251
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 251,
+"today_real": true,
+"script": 248,
+"script_rule": "R6",
+"script_full_stop": 248,
+"script_full_stop_rule": "R6",
+"sent": [
+"script elsewhere"
+],
+"greek": "τῶν δύο κοινωνιῶν οἰκία πρώτη, καὶ ὀρθῶς Ἡσίοδος",
+"at": "two relationships between man and woman, master and"
+},
+{
+"n": "1252b15",
+"chapter": "1.2",
+"i": 325,
+"words": "the Cretan 'companions of the manger",
+"rule": "R2",
+"how": "two",
+"why": "ὁ Κρὴς ὁμοκάπους",
+"better": null,
+"readers": [
+325,
+325
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 325,
+"today_real": true,
+"script": 325,
+"script_rule": "R1",
+"script_full_stop": 325,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "δὲ ὁ Κρὴς ὁμοκάπους· ἡ δ' ἐκ πλειόνων οἰκιῶν κοινωνία",
+"at": "the Cretan, 'companions of the manger.' But when"
+},
+{
+"n": "1252b20",
+"chapter": "1.2",
+"i": 408,
+"words": "because the Hellenes were under royal",
+"rule": "R6",
+"how": "two",
+"why": "ἐκ βασιλευομένων γὰρ comes first in English, ἔθνη = barbarians later; clause opens with γάρ",
+"better": null,
+"readers": [
+408,
+408
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 419,
+"today_real": true,
+"script": 408,
+"script_rule": "R6",
+"script_full_stop": 408,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "ἔθνη· ἐκ βασιλευομένων γὰρ συνῆλθον· πᾶσα γὰρ οἰκία",
+"at": "because the Hellenes were under royal rule before"
+},
+{
+"n": "1252b25",
+"chapter": "1.2",
+"i": 483,
+"words": "have a king because they themselves",
+"rule": "R1",
+"how": "two",
+"why": "βασιλεύεσθαι = have a king",
+"better": null,
+"readers": [
+483,
+483
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 483,
+"today_real": true,
+"script": 483,
+"script_rule": "R7",
+"script_full_stop": 483,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "βασιλεύεσθαι, ὅτι καὶ αὐτοὶ οἱ μὲν ἔτι καὶ νῦν οἱ δὲ τὸ",
+"at": "have a king, because they themselves either are"
+},
+{
+"n": "1252b30",
+"chapter": "1.2",
+"i": 546,
+"words": "in the bare needs of life",
+"rule": "R1",
+"how": "two",
+"why": "ζῆν ἕνεκεν = in the bare needs of life; originating is γινομένη",
+"better": null,
+"readers": [
+546,
+546
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 550,
+"today_real": true,
+"script": 548,
+"script_rule": "R1",
+"script_full_stop": 548,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ζῆν ἕνεκεν, οὖσα δὲ τοῦ εὖ ζῆν. διὸ πᾶσα πόλις φύσει ἔστιν,",
+"at": "in the bare needs of life, and continuing"
+},
+{
+"n": "1253a1",
+"chapter": "1.2",
+"i": 629,
+"words": "and to be self-sufficing is the",
+"rule": "R3",
+"how": "two",
+"why": "line opens the Greek sentence, fraction 0; 'and' = δ'",
+"better": null,
+"readers": [
+629,
+629
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 629,
+"today": 630,
+"today_real": true,
+"script": 629,
+"script_rule": "R3",
+"script_full_stop": 629,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "ἡ δ' αὐτάρκεια καὶ τέλος καὶ βέλτιστον. ἐκ τούτων οὖν",
+"at": "and to be self-sufficing is the end and"
+},
+{
+"n": "1253a5",
+"chapter": "1.2",
+"i": 685,
+"words": "the Tribeless lawless hearthless one whom",
+"rule": "R1",
+"how": "two",
+"why": "ὁ = the; 'he is like' is ὥσπερ",
+"better": null,
+"readers": [
+685,
+685
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 686,
+"today_real": true,
+"script": 685,
+"script_rule": "R1",
+"script_full_stop": 685,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καὶ ὁ ὑφ' Ὁμήρου λοιδορηθεὶς \"ἀφρήτωρ ἀθέμιστος ἀνέστιος\"·",
+"at": "the \"Tribeless, lawless, hearthless one, \" whom Homer"
+},
+{
+"n": "1253a10",
+"chapter": "1.2",
+"i": 739,
+"words": "and man is the only animal",
+"rule": "R6",
+"how": "two",
+"why": "μόνον ἄνθρωπος; clause opens with 'and' = δέ",
+"better": null,
+"readers": [
+739,
+739
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 740,
+"today_real": true,
+"script": 739,
+"script_rule": "R1",
+"script_full_stop": 739,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "δὲ μόνον ἄνθρωπος ἔχει τῶν ζῴων· ἡ μὲν οὖν φωνὴ τοῦ",
+"at": "and man is the only animal whom she"
+},
+{
+"n": "1253a15",
+"chapter": "1.2",
+"i": 807,
+"words": "inexpedient and therefore likewise the just",
+"rule": "R1",
+"how": "two",
+"why": "τὸ βλαβερόν; the καί before it is the line before",
+"better": null,
+"readers": [
+807,
+807
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 807,
+"today_real": true,
+"script": 807,
+"script_rule": "R1",
+"script_full_stop": 807,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τὸ βλαβερόν, ὥστε καὶ τὸ δίκαιον καὶ τὸ ἄδικον· τοῦτο γὰρ",
+"at": "inexpedient, and therefore likewise the just and the"
+},
+{
+"n": "1253a20",
+"chapter": "1.2",
+"i": 871,
+"words": "since the whole is of necessity",
+"rule": "R6",
+"how": "two",
+"why": "τὸ γὰρ ὅλον; clause opens with 'since' = γάρ",
+"better": null,
+"readers": [
+871,
+871
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 871,
+"today_real": true,
+"script": 871,
+"script_rule": "R1",
+"script_full_stop": 871,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τὸ γὰρ ὅλον πρότερον ἀναγκαῖον εἶναι τοῦ μέρους· ἀναιρουμένου",
+"at": "since the whole is of necessity prior to"
+},
+{
+"n": "1253a25",
+"chapter": "1.2",
+"i": 958,
+"words": "that the state is a creation",
+"rule": "R1",
+"how": "two",
+"why": "ὅτι ἡ πόλις; 'The proof' is δῆλον of the next line",
+"better": null,
+"readers": [
+958,
+958
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 956,
+"today_real": true,
+"script": 958,
+"script_rule": "R1",
+"script_full_stop": 958,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ὅτι μὲν οὖν ἡ πόλις καὶ φύσει καὶ πρότερον ἢ ἕκαστος,",
+"at": "that the state is a creation of nature and"
+},
+{
+"n": "1253a30",
+"chapter": "1.2",
+"i": 1037,
+"words": "and yet he who first founded",
+"rule": "R7",
+"how": "third",
+"why": "πᾶσιν ... τοιαύτην κοινωνίαν = social (1028) and all men; six of the nine words to 'by nature' are φύσει ἡ ὁρμὴ ἐν; ὁ δὲ πρῶτος συστήσας follows",
+"better": null,
+"readers": [
+1037,
+1033
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 1033,
+"today_real": true,
+"script": 1037,
+"script_rule": "R7",
+"script_full_stop": 1037,
+"script_full_stop_rule": "R7",
+"sent": [
+"differ"
+],
+"greek": "πᾶσιν ἐπὶ τὴν τοιαύτην κοινωνίαν· ὁ δὲ πρῶτος συστήσας",
+"at": "and yet he who first founded the state"
+},
+{
+"n": "1253a35",
+"chapter": "1.2",
+"i": 1094,
+"words": "virtue which he may use for",
+"rule": "R1",
+"how": "third",
+"why": "ἀρετῇ, οἷς = virtue, which; the words before are φύεται φρονήσει of the line before",
+"better": null,
+"readers": [
+1094,
+1094
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 1094,
+"today_real": true,
+"script": 1087,
+"script_rule": "R1",
+"script_full_stop": 1087,
+"script_full_stop_rule": "R1",
+"sent": [
+"script elsewhere"
+],
+"greek": "ἀρετῇ, οἷς ἐπὶ τἀναντία ἔστι χρῆσθαι μάλιστα. διὸ ἀνοσιώτατον",
+"at": "virtue, which he may use for the worst"
+},
+{
+"n": "1253b1",
+"chapter": "1.3",
+"i": 0,
+"words": "Seeing then that the state is",
+"rule": "R3",
+"how": "two",
+"why": "column start opens the sentence, fraction 0",
+"better": null,
+"readers": [
+0,
+0
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 0,
+"today": 0,
+"today_real": true,
+"script": 0,
+"script_rule": "R3",
+"script_full_stop": 0,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "Ἐπεὶ δὲ φανερὸν ἐξ ὧν μορίων ἡ πόλις συνέστηκεν,",
+"at": "Seeing then that the state is made up"
+},
+{
+"n": "1253b5",
+"chapter": "1.3",
+"i": 46,
+"words": "Now we should begin by examining",
+"rule": "R6",
+"how": "two",
+"why": "πρῶτον ... ζητητέον = we should begin by examining, all this line",
+"better": null,
+"readers": [
+46,
+46
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 46,
+"today_real": true,
+"script": 46,
+"script_rule": "R1",
+"script_full_stop": 46,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "δ' ἐν τοῖς ἐλαχίστοις πρῶτον ἕκαστον ζητητέον, πρῶτα δὲ",
+"at": "Now we should begin by examining everything in"
+},
+{
+"n": "1253b10",
+"chapter": "1.3",
+"i": 117,
+"words": "and thirdly the procreative relation this",
+"rule": "R7",
+"how": "two",
+"why": "σύζευξις = the conjunction, then mostly earlier words to 'own'; καὶ τρίτον follows",
+"better": null,
+"readers": [
+117,
+117
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 117,
+"today_real": true,
+"script": 117,
+"script_rule": "R7",
+"script_full_stop": 117,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "σύζευξις) καὶ τρίτον τεκνοποιητική (καὶ γὰρ αὕτη οὐκ",
+"at": "and thirdly, the procreative relation (this also has"
+},
+{
+"n": "1253b15",
+"chapter": "1.3",
+"i": 172,
+"words": "Let us first speak of master",
+"rule": "R6",
+"how": "two",
+"why": "περὶ δεσπότου; clause opens with εἴπωμεν = Let us speak",
+"better": null,
+"readers": [
+172,
+172
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 172,
+"today_real": true,
+"script": 172,
+"script_rule": "R6",
+"script_full_stop": 172,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "περὶ δεσπότου καὶ δούλου εἴπωμεν, ἵνα τά τε πρὸς τὴν",
+"at": "Let us first speak of master and slave,"
+},
+{
+"n": "1253b20",
+"chapter": "1.3",
+"i": 234,
+"words": "as I was saying at the",
+"rule": "R2",
+"how": "two",
+"why": "καθάπερ εἴπομεν ἀρχόμενοι; only four earlier words follow",
+"better": null,
+"readers": [
+234,
+234
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 234,
+"today_real": true,
+"script": 234,
+"script_rule": "R1",
+"script_full_stop": 234,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καθάπερ εἴπομεν ἀρχόμενοι· τοῖς δὲ παρὰ φύσιν",
+"at": "as I was saying at the outset, are"
+},
+{
+"n": "1253b25",
+"chapter": "1.4",
+"i": 27,
+"words": "live well or indeed live at",
+"rule": "R1",
+"how": "third",
+"why": "ζῆν καὶ εὖ ζῆν; seven own words against six earlier ones ('unless ... necessaries'), so no R7",
+"better": null,
+"readers": [
+27,
+27
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 27,
+"today_real": true,
+"script": 40,
+"script_rule": "R7",
+"script_full_stop": 40,
+"script_full_stop_rule": "R7",
+"sent": [
+"script elsewhere"
+],
+"greek": "καὶ ζῆν καὶ εὖ ζῆν), ὥσπερ δὴ ταῖς ὡρισμέναις τέχναις",
+"at": "live well, or indeed live at all, unless"
+},
+{
+"n": "1253b30",
+"chapter": "1.4",
+"i": 102,
+"words": "for in the arts the servant",
+"rule": "R6",
+"how": "two",
+"why": "γὰρ ὑπηρέτης; clause opens with γάρ and ταῖς τέχναις",
+"better": null,
+"readers": [
+102,
+102
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 102,
+"today_real": true,
+"script": 102,
+"script_rule": "R6",
+"script_full_stop": 102,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "γὰρ ὑπηρέτης ἐν ὀργάνου εἴδει ταῖς τέχναις ἐστίν)· οὕτω καὶ",
+"at": "for in the arts the servant is a"
+},
+{
+"n": "1253b35",
+"chapter": "1.4",
+"i": 174,
+"words": "like the statues of Daedalus or",
+"rule": "R7",
+"how": "two",
+"why": "τὸ αὑτοῦ ἔργον = its own work, then seven earlier words; ὥσπερ τὰ Δαιδάλου follows",
+"better": null,
+"readers": [
+174,
+174
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 164,
+"today_real": true,
+"script": 174,
+"script_rule": "R7",
+"script_full_stop": 174,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "τὸ αὑτοῦ ἔργον, <καὶ> ὥσπερ τὰ Δαιδάλου φασὶν ἢ τοὺς",
+"at": "like the statues of Daedalus, or the tripods"
+},
+{
+"n": "1254a1",
+"chapter": "1.4",
+"i": 223,
+"words": "servants nor masters slaves Here however",
+"rule": "R3, read",
+"how": "third with a reader against R3",
+"why": "ὑπηρετῶν = servants; 'would not want' is οὐδὲν ἂν ἔδει of the line before",
+"better": null,
+"readers": [
+220,
+220
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+223,
+"ὑπηρετῶν; 'would not want' is οὐδὲν ἂν ἔδει of the line before"
+]
+],
+"r3": 220,
+"today": 227,
+"today_real": true,
+"script": 220,
+"script_rule": "R3",
+"script_full_stop": 220,
+"script_full_stop_rule": "R3",
+"sent": [
+"objection"
+],
+"greek": "ὑπηρετῶν οὔτε τοῖς δεσπόταις δούλων. τὰ μὲν οὖν λεγόμενα",
+"at": "servants, nor masters slaves. Here, however, another distinction"
+},
+{
+"n": "1254a5",
+"chapter": "1.4",
+"i": 280,
+"words": "Further as production and action are",
+"rule": "R1",
+"how": "two",
+"why": "ἔτι δ' ἐπεί",
+"better": null,
+"readers": [
+280,
+280
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 280,
+"today_real": true,
+"script": 280,
+"script_rule": "R1",
+"script_full_stop": 280,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἔτι δ' ἐπεὶ διαφέρει ἡ ποίησις εἴδει καὶ ἡ πρᾶξις,",
+"at": "Further, as production and action are different in"
+},
+{
+"n": "1254a10",
+"chapter": "1.4",
+"i": 336,
+"words": "only a part of something else",
+"rule": "R1",
+"how": "two",
+"why": "μόνον = only; 'not' is οὐ of the line before",
+"better": null,
+"readers": [
+336,
+336
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 336,
+"today_real": true,
+"script": 334,
+"script_rule": "R1",
+"script_full_stop": 334,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "μόνον ἄλλου ἐστὶ μόριον, ἀλλὰ καὶ ὅλως ἄλλου· ὁμοίως δὲ",
+"at": "only a part of something else, but wholly"
+},
+{
+"n": "1254a15",
+"chapter": "1.4",
+"i": 406,
+"words": "but another's man is by nature",
+"rule": "R1",
+"how": "two",
+"why": "ἀλλ' ἄλλου ἄνθρωπος",
+"better": null,
+"readers": [
+406,
+406
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 406,
+"today_real": true,
+"script": 406,
+"script_rule": "R1",
+"script_full_stop": 406,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἀλλ' ἄλλου ἄνθρωπος ὤν, οὗτος φύσει δοῦλός ἐστιν, ἄλλου",
+"at": "but another's man, is by nature a slave;"
+},
+{
+"n": "1254a20",
+"chapter": "1.5",
+"i": 33,
+"words": "There is no difficulty in answering",
+"rule": "R1",
+"how": "two",
+"why": "σκεπτέον is not translated; οὐ χαλεπόν is the first with English",
+"better": null,
+"readers": [
+33,
+33
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 33,
+"today_real": true,
+"script": 33,
+"script_rule": "R6",
+"script_full_stop": 33,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "σκεπτέον. οὐ χαλεπὸν δὲ καὶ τῷ λόγῳ θεωρῆσαι καὶ ἐκ",
+"at": "There is no difficulty in answering this question,"
+},
+{
+"n": "1254a25",
+"chapter": "1.5",
+"i": 90,
+"words": "subjects and that rule is the",
+"rule": "R7",
+"how": "two",
+"why": "ἔστιν = there are, then earlier words up to ἀρχομένων = subjects",
+"better": null,
+"readers": [
+90,
+90
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 90,
+"today_real": true,
+"script": 90,
+"script_rule": "R1",
+"script_full_stop": 90,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἀρχομένων ἔστιν (καὶ ἀεὶ βελτίων ἡ ἀρχὴ ἡ τῶν βελτιόνων",
+"at": "subjects (and that rule is the better which"
+},
+{
+"n": "1254a30",
+"chapter": "1.5",
+"i": 164,
+"words": "discrete a distinction between the ruling",
+"rule": "R7",
+"how": "two",
+"why": "ἐν ἅπασιν = in all things, then earlier words up to διῃρημένων = discrete",
+"better": null,
+"readers": [
+164,
+164
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 164,
+"today_real": true,
+"script": 164,
+"script_rule": "R1",
+"script_full_stop": 164,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "διῃρημένων, ἐν ἅπασιν ἐμφαίνεται τὸ ἄρχον καὶ τὸ ἀρχόμενον,",
+"at": "discrete, a distinction between the ruling and the"
+},
+{
+"n": "1254a35",
+"chapter": "1.5",
+"i": 238,
+"words": "and body and of these two",
+"rule": "R1",
+"how": "two",
+"why": "καὶ σώματος",
+"better": null,
+"readers": [
+238,
+238
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 238,
+"today_real": true,
+"script": 238,
+"script_rule": "R1",
+"script_full_stop": 238,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καὶ σώματος, ὧν τὸ μὲν ἄρχον ἐστὶ φύσει τὸ δ' ἀρχόμενον.",
+"at": "and body: and of these two, the one"
+},
+{
+"n": "1254b1",
+"chapter": "1.5",
+"i": 315,
+"words": "natures the body will often appear",
+"rule": "R3",
+"how": "two",
+"why": "4/21 of words 310-334",
+"better": null,
+"readers": [
+315,
+315
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 315,
+"today": 314,
+"today_real": true,
+"script": 315,
+"script_rule": "R3",
+"script_full_stop": 310,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "μοχθηρῶς ἐχόντων δόξειεν ἂν ἄρχειν πολλάκις τὸ σῶμα",
+"at": "natures the body will often appear to rule"
+},
+{
+"n": "1254b5",
+"chapter": "1.5",
+"i": 358,
+"words": "with a despotical rule whereas the",
+"rule": "R7",
+"how": "third",
+"why": "ἄρχει = rules (355), then 'the body' = τοῦ σώματος of the line before; δεσποτικὴν ἀρχήν follows",
+"better": null,
+"readers": [
+355,
+358
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 355,
+"today_real": true,
+"script": 358,
+"script_rule": "R7",
+"script_full_stop": 358,
+"script_full_stop_rule": "R7",
+"sent": [
+"differ"
+],
+"greek": "ἄρχει δεσποτικὴν ἀρχήν, ὁ δὲ νοῦς τῆς ὀρέξεως πολιτικὴν",
+"at": "with a despotical rule, whereas the intellect rules"
+},
+{
+"n": "1254b10",
+"chapter": "1.5",
+"i": 417,
+"words": "The same holds good of animals",
+"rule": "R6",
+"how": "two",
+"why": "sentence is this line's; opens with ὡσαύτως",
+"better": null,
+"readers": [
+417,
+417
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 417,
+"today_real": true,
+"script": 417,
+"script_rule": "R6",
+"script_full_stop": 417,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "πάλιν ἐν ἀνθρώπῳ καὶ τοῖς ἄλλοις ζῴοις ὡσαύτως· τὰ",
+"at": "The same holds good of animals in relation"
+},
+{
+"n": "1254b15",
+"chapter": "1.5",
+"i": 474,
+"words": "this principle of necessity extends to",
+"rule": "R1",
+"how": "two",
+"why": "αὐτὸν τρόπον",
+"better": null,
+"readers": [
+474,
+474
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 474,
+"today_real": true,
+"script": 474,
+"script_rule": "R1",
+"script_full_stop": 474,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "αὐτὸν δὲ τρόπον ἀναγκαῖον εἶναι καὶ ἐπὶ πάντων ἀνθρώπων.",
+"at": "this principle, of necessity, extends to all mankind."
+},
+{
+"n": "1254b20",
+"chapter": "1.5",
+"i": 535,
+"words": "inferiors that they should be under",
+"rule": "R4",
+"how": "third",
+"why": "ἄρχεσθαι ταύτην τὴν ἀρχήν (536) comes after εἴπερ καὶ τοῖς εἰρημένοις; 37/45 of words 482-545",
+"better": null,
+"readers": [
+536,
+535
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+532,
+"εἴπερ καὶ τοῖς εἰρημένοις, the first of this line's English, starts here"
+]
+],
+"r3": null,
+"today": 536,
+"today_real": true,
+"script": 535,
+"script_rule": "R4",
+"script_full_stop": 535,
+"script_full_stop_rule": "R4",
+"sent": [
+"objection"
+],
+"greek": "ἄρχεσθαι ταύτην τὴν ἀρχήν, εἴπερ καὶ τοῖς εἰρημένοις. ἔστι",
+"at": "inferiors that they should be under the rule"
+},
+{
+"n": "1254b25",
+"chapter": "1.5",
+"i": 605,
+"words": "for both with their bodies minister",
+"rule": "R6",
+"how": "third",
+"why": "πρὸς τἀναγκαῖα τῷ σώματι = with their bodies ... the needs of life; clause opens with γάρ and ἀμφοῖν",
+"better": null,
+"readers": [
+605,
+605
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 605,
+"today_real": true,
+"script": 595,
+"script_rule": "R4",
+"script_full_stop": 596,
+"script_full_stop_rule": "R4",
+"sent": [
+"script elsewhere"
+],
+"greek": "ἡ γὰρ πρὸς τἀναγκαῖα τῷ σώματι βοήθεια γίνεται παρ'",
+"at": "for both with their bodies minister to the"
+},
+{
+"n": "1254b30",
+"chapter": "1.5",
+"i": 642,
+"words": "such services useful for political life",
+"rule": "R1",
+"how": "two",
+"why": "τὰς τοιαύτας ἐργασίας; 'useless for' is ἄχρηστα πρός",
+"better": null,
+"readers": [
+642,
+642
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 642,
+"today_real": true,
+"script": 641,
+"script_rule": "R1",
+"script_full_stop": 641,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τὰς τοιαύτας ἐργασίας, ἀλλὰ χρήσιμα πρὸς πολιτικὸν",
+"at": "such services, useful for political life in the"
+},
+{
+"n": "1254b35",
+"chapter": "1.5",
+"i": 681,
+"words": "in the mere forms of their",
+"rule": "R1",
+"how": "two",
+"why": "τὸ σῶμα μόνον = in the mere forms of their bodies",
+"better": null,
+"readers": [
+681,
+681
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 681,
+"today_real": true,
+"script": 681,
+"script_rule": "R1",
+"script_full_stop": 681,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τὸ σῶμα μόνον ὅσον αἱ τῶν θεῶν εἰκόνες, τοὺς ὑπολειπομένους",
+"at": "in the mere forms of their bodies as"
+},
+{
+"n": "1255a1",
+"chapter": "1.5",
+"i": 752,
+"words": "clear then that some men are",
+"rule": "R3",
+"how": "two",
+"why": "2/21 of words 750-774",
+"better": null,
+"readers": [
+752,
+752
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 752,
+"today": 750,
+"today_real": true,
+"script": 752,
+"script_rule": "R3",
+"script_full_stop": 752,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "τοίνυν εἰσὶ φύσει τινὲς οἱ μὲν ἐλεύθεροι οἱ δὲ δοῦλοι, φανερόν,",
+"at": "clear, then, that some men are by nature"
+},
+{
+"n": "1255a5",
+"chapter": "1.6",
+"i": 32,
+"words": "There is a slave or slavery",
+"rule": "R7",
+"how": "two",
+"why": "καὶ ὁ δοῦλος = and slave, then five earlier words; ἔστι γάρ τις opens a new sentence",
+"better": null,
+"readers": [
+32,
+32
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 32,
+"today_real": true,
+"script": 32,
+"script_rule": "R7",
+"script_full_stop": 32,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "καὶ ὁ δοῦλος. ἔστι γάρ τις καὶ κατὰ νόμον δοῦλος καὶ",
+"at": "There is a slave or slavery by law"
+},
+{
+"n": "1255a10",
+"chapter": "1.6",
+"i": 103,
+"words": "and is superior in brute strength",
+"rule": "R1",
+"how": "two",
+"why": "καὶ κατὰ δύναμιν κρείττονος",
+"better": null,
+"readers": [
+103,
+103
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 104,
+"today_real": true,
+"script": 103,
+"script_rule": "R1",
+"script_full_stop": 103,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καὶ κατὰ δύναμιν κρείττονος ἔσται δοῦλον καὶ ἀρχόμενον",
+"at": "and is superior in brute strength, another shall"
+},
+{
+"n": "1255a15",
+"chapter": "1.6",
+"i": 160,
+"words": "superior power is only found where",
+"rule": "R1",
+"how": "two",
+"why": "ἀεὶ τὸ κρατοῦν = superior power is only; 'and' is the line before",
+"better": null,
+"readers": [
+160,
+160
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 158,
+"today_real": true,
+"script": 159,
+"script_rule": "R1",
+"script_full_stop": 159,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἔστιν ἀεὶ τὸ κρατοῦν ἐν ὑπεροχῇ ἀγαθοῦ τινος, ὥστε δοκεῖν",
+"at": "superior power is only found where there is"
+},
+{
+"n": "1255a20",
+"chapter": "1.6",
+"i": 218,
+"words": "the other views have no force",
+"rule": "R6",
+"how": "two",
+"why": "οὔτε ἰσχυρὸν οὐθέν; clause opens with ἅτεροι λόγοι",
+"better": null,
+"readers": [
+218,
+218
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 218,
+"today_real": true,
+"script": 218,
+"script_rule": "R6",
+"script_full_stop": 218,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "οὔτε ἰσχυρὸν οὐθὲν ἔχουσιν οὔτε πιθανὸν ἅτεροι λόγοι, ὡς",
+"at": "the other views have no force or plausibility"
+},
+{
+"n": "1255a25",
+"chapter": "1.6",
+"i": 287,
+"words": "of the war be unjust And",
+"rule": "R1",
+"how": "two",
+"why": "εἶναι τῶν πολέμων",
+"better": null,
+"readers": [
+287,
+287
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 288,
+"today_real": true,
+"script": 287,
+"script_rule": "R1",
+"script_full_stop": 287,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "εἶναι τῶν πολέμων, καὶ τὸν ἀνάξιον δουλεύειν οὐδαμῶς",
+"at": "of the war be unjust? And again, no"
+},
+{
+"n": "1255a30",
+"chapter": "1.6",
+"i": 361,
+"words": "they really mean the natural slave",
+"rule": "R1",
+"how": "two",
+"why": "οὐθὲν ἄλλο ζητοῦσιν ἤ",
+"better": null,
+"readers": [
+361,
+361
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 361,
+"today_real": true,
+"script": 361,
+"script_rule": "R1",
+"script_full_stop": 361,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "οὐθὲν ἄλλο ζητοῦσιν ἢ τὸ φύσει δοῦλον ὅπερ ἐξ",
+"at": "they really mean the natural slave of whom"
+},
+{
+"n": "1255a35",
+"chapter": "1.6",
+"i": 414,
+"words": "thereby implying that there are two",
+"rule": "R1",
+"how": "two",
+"why": "ὡς ὄν τι",
+"better": null,
+"readers": [
+414,
+414
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 414,
+"today_real": true,
+"script": 414,
+"script_rule": "R1",
+"script_full_stop": 414,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ὡς ὄν τι τὸ μὲν ἁπλῶς εὐγενὲς καὶ ἐλεύθερον τὸ δ'",
+"at": "thereby implying that there are two sorts of"
+},
+{
+"n": "1255a40",
+"chapter": "1.6",
+"i": 463,
+"words": "freedom and slavery noble and humble",
+"rule": "R1",
+"how": "two",
+"why": "τὸ δοῦλον καὶ ἐλεύθερον",
+"better": null,
+"readers": [
+463,
+463
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 463,
+"today_real": true,
+"script": 464,
+"script_rule": "R1",
+"script_full_stop": 464,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τὸ δοῦλον καὶ ἐλεύθερον, καὶ τοὺς εὐγενεῖς καὶ τοὺς",
+"at": "freedom and slavery, noble and humble birth, by"
+},
+{
+"n": "1255b1",
+"chapter": "1.6",
+"i": 477,
+"words": "evil They think that as men",
+"rule": "R3",
+"how": "two",
+"why": "20/21 of words 455-477",
+"better": null,
+"readers": [
+477,
+477
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 477,
+"today": 478,
+"today_real": true,
+"script": 477,
+"script_rule": "R3",
+"script_full_stop": 477,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "δυσγενεῖς. ἀξιοῦσι γάρ, ὥσπερ ἐξ ἀνθρώπου ἄνθρωπον καὶ",
+"at": "evil? They think that as men and animals"
+},
+{
+"n": "1255b5",
+"chapter": "1.6",
+"i": 523,
+"words": "and that all are not either",
+"rule": "R1",
+"how": "two",
+"why": "καὶ οὐκ εἰσιν",
+"better": null,
+"readers": [
+523,
+523
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 523,
+"today_real": true,
+"script": 523,
+"script_rule": "R1",
+"script_full_stop": 523,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καὶ οὐκ <ἀεί> εἰσιν οἱ μὲν φύσει δοῦλοι οἱ δ' ἐλεύθεροι, δῆλον,",
+"at": "and that all are not either slaves by"
+},
+{
+"n": "1255b10",
+"chapter": "1.6",
+"i": 594,
+"words": "for the interests of part and",
+"rule": "R6",
+"how": "third",
+"why": "αὐτὸ συμφέρει = the interests ... are the same; clause opens with γάρ",
+"better": null,
+"readers": [
+594,
+594
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 594,
+"today_real": true,
+"script": 590,
+"script_rule": "R4",
+"script_full_stop": 587,
+"script_full_stop_rule": "R4",
+"sent": [
+"script elsewhere"
+],
+"greek": "γὰρ αὐτὸ συμφέρει τῷ μέρει καὶ τῷ ὅλῳ, καὶ σώματι καὶ",
+"at": "for the interests of part and whole, of"
+},
+{
+"n": "1255b15",
+"chapter": "1.6",
+"i": 650,
+"words": "merely on law and force the",
+"rule": "R1",
+"how": "two",
+"why": "κατὰ νόμον = on law; 'but where it' is τοῖς δέ of the line before",
+"better": null,
+"readers": [
+650,
+649
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 646,
+"today_real": true,
+"script": 650,
+"script_rule": "R1",
+"script_full_stop": 650,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἀλλὰ κατὰ νόμον καὶ βιασθεῖσι, τοὐναντίον).",
+"at": "merely on law and force the reverse is"
+},
+{
+"n": "1255b20",
+"chapter": "1.7",
+"i": 73,
+"words": "whereas constitutional rule is a government",
+"rule": "R6",
+"how": "two",
+"why": "ἡ δὲ πολιτική; clause opens with δέ",
+"better": null,
+"readers": [
+73,
+73
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 73,
+"today_real": true,
+"script": 73,
+"script_rule": "R6",
+"script_full_stop": 73,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "ἡ δὲ πολιτικὴ ἐλευθέρων καὶ ἴσων ἀρχή. ὁ μὲν οὖν δεσπότης",
+"at": "whereas constitutional rule is a government of freemen"
+},
+{
+"n": "1255b25",
+"chapter": "1.7",
+"i": 145,
+"words": "by instructing slaves in their ordinary",
+"rule": "R1",
+"how": "two",
+"why": "ἐδίδασκε = by instructing",
+"better": null,
+"readers": [
+145,
+145
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 146,
+"today_real": true,
+"script": 145,
+"script_rule": "R1",
+"script_full_stop": 145,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἐδίδασκε τὰ ἐγκύκλια διακονήματα τοὺς παῖδας· εἴη δ'",
+"at": "by instructing slaves in their ordinary duties. And"
+},
+{
+"n": "1255b30",
+"chapter": "1.7",
+"i": 194,
+"words": "But all such branches of knowledge",
+"rule": "R6",
+"how": "two",
+"why": "αἱ μὲν οὖν τοιαῦται πᾶσαι; 'But' = μὲν οὖν",
+"better": null,
+"readers": [
+194,
+194
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 194,
+"today_real": true,
+"script": 194,
+"script_rule": "R1",
+"script_full_stop": 194,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "αἱ μὲν οὖν τοιαῦται πᾶσαι δουλικαὶ ἐπιστῆμαί εἰσι·",
+"at": "But all such branches of knowledge are servile."
+},
+{
+"n": "1255b35",
+"chapter": "1.7",
+"i": 257,
+"words": "know how to execute Hence those",
+"rule": "R5",
+"how": "third",
+"why": "three words close the sentence and eight of the line before (253-260) stand before 'Hence'; 9/12 of words 243-260",
+"better": {
+"i": 261,
+"w": "Hence those who are in",
+"why": "257 is inside ἐπίστασθαι δεῖ ποιεῖν of the line before; διὸ ὅσοις of this line begins here"
+},
+"readers": [
+257,
+257
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+261,
+"the fraction falls in the line before's English (ἐπίστασθαι δεῖ ποιεῖν); διὸ ὅσοις of this line begins here"
+],
+[
+261,
+"the fraction falls inside the line before's English (ἐπίστασθαι δεῖ ποιεῖν); διὸ ὅσοις, this line's, begins here"
+]
+],
+"r3": null,
+"today": 248,
+"today_real": true,
+"script": 257,
+"script_rule": "R5",
+"script_full_stop": 257,
+"script_full_stop_rule": "R5",
+"sent": [
+"objection"
+],
+"greek": "ταῦτα ἐπίστασθαι ἐπιτάττειν. διὸ ὅσοις ἐξουσία μὴ αὐτοὺς",
+"at": "know how to execute. Hence those who are"
+},
+{
+"n": "1255b40",
+"chapter": "1.7",
+"i": 322,
+"words": "Enough of the distinction between master",
+"rule": "R1",
+"how": "unsettled",
+"why": "the line is only τρόπον, which has no word of its own; τοῦτον διωρίσθω τὸν τρόπον is all in 'Enough', so nothing fixes the start",
+"better": null,
+"readers": [
+322,
+329
+],
+"free": [
+true,
+true
+],
+"objections": [],
+"r3": null,
+"today": 322,
+"today_real": true,
+"script": 322,
+"script_rule": "R1",
+"script_full_stop": 322,
+"script_full_stop_rule": "R1",
+"sent": [
+"differ",
+"free"
+],
+"greek": "τρόπον.",
+"at": "Enough of the distinction between master and slave."
+},
+{
+"n": "1256a1",
+"chapter": "1.8",
+"i": 0,
+"words": "Let us now inquire into property",
+"rule": "R3",
+"how": "two",
+"why": "column start opens the sentence, fraction 0",
+"better": null,
+"readers": [
+0,
+0
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 0,
+"today": 0,
+"today_real": true,
+"script": 0,
+"script_rule": "R3",
+"script_full_stop": 0,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "Ὅλως δὲ περὶ πάσης κτήσεως καὶ χρηματιστικῆς θεωρήσωμεν",
+"at": "Let us now inquire into property generally, and"
+},
+{
+"n": "1256a5",
+"chapter": "1.8",
+"i": 52,
+"words": "or a part of it or",
+"rule": "R1",
+"how": "two",
+"why": "ἢ μέρος τι",
+"better": null,
+"readers": [
+52,
+52
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 52,
+"today_real": true,
+"script": 52,
+"script_rule": "R1",
+"script_full_stop": 52,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἢ μέρος τι, ἢ ὑπηρετική, καὶ εἰ ὑπηρετική, πότερον ὡς ἡ",
+"at": "or a part of it, or instrumental to"
+},
+{
+"n": "1256a10",
+"chapter": "1.8",
+"i": 139,
+"words": "bronze of the statuary Now it",
+"rule": "R2",
+"how": "two",
+"why": "ἀνδριαντοποιῷ δὲ χαλκόν",
+"better": null,
+"readers": [
+139,
+139
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 139,
+"today_real": true,
+"script": 139,
+"script_rule": "R1",
+"script_full_stop": 139,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἀνδριαντοποιῷ δὲ χαλκόν). ὅτι μὲν οὖν οὐχ ἡ αὐτὴ ἡ οἰκονομικὴ",
+"at": "bronze of the statuary. Now it is easy"
+},
+{
+"n": "1256a15",
+"chapter": "1.8",
+"i": 212,
+"words": "If the getter of wealth has",
+"rule": "R1",
+"how": "two",
+"why": "εἰ γάρ ἐστι τοῦ χρηματιστικοῦ",
+"better": null,
+"readers": [
+212,
+212
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 212,
+"today_real": true,
+"script": 212,
+"script_rule": "R1",
+"script_full_stop": 212,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "εἰ γάρ ἐστι τοῦ χρηματιστικοῦ θεωρῆσαι πόθεν χρήματα καὶ",
+"at": "If the getter of wealth has to consider"
+},
+{
+"n": "1256a20",
+"chapter": "1.8",
+"i": 263,
+"words": "and therefore there are many kinds",
+"rule": "R1",
+"how": "two",
+"why": "διό = and therefore",
+"better": null,
+"readers": [
+263,
+263
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 265,
+"today_real": true,
+"script": 263,
+"script_rule": "R1",
+"script_full_stop": 263,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "διὸ καὶ βίοι πολλοὶ καὶ τῶν ζῴων καὶ τῶν ἀνθρώπων",
+"at": "and therefore there are many kinds of lives"
+},
+{
+"n": "1256a25",
+"chapter": "1.8",
+"i": 320,
+"words": "carnivorous or herbivorous or omnivorous and",
+"rule": "R1",
+"how": "two",
+"why": "ζῳοφάγα = carnivorous; 'accordingly as' is διὰ τό of the line before",
+"better": null,
+"readers": [
+320,
+318
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 320,
+"today_real": true,
+"script": 316,
+"script_rule": "R6",
+"script_full_stop": 316,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "ζῳοφάγα τὰ δὲ καρποφάγα τὰ δὲ παμφάγα αὐτῶν εἶναι,",
+"at": "carnivorous or herbivorous or omnivorous: and their habits"
+},
+{
+"n": "1256a30",
+"chapter": "1.8",
+"i": 381,
+"words": "In the lives of men too",
+"rule": "R6",
+"how": "two",
+"why": "τῶν ἀνθρώπων = of men; clause opens with οἱ τούτων βίοι",
+"better": null,
+"readers": [
+381,
+381
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 381,
+"today_real": true,
+"script": 381,
+"script_rule": "R6",
+"script_full_stop": 381,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "καὶ τῶν ἀνθρώπων. πολὺ γὰρ διαφέρουσιν οἱ τούτων βίοι.",
+"at": "In the lives of men too there is"
+},
+{
+"n": "1256a35",
+"chapter": "1.8",
+"i": 435,
+"words": "Others support themselves by hunting which",
+"rule": "R7",
+"how": "two",
+"why": "γεωργοῦντες = cultivating, then five earlier words; οἱ δ' ἀπὸ θήρας opens a new sentence",
+"better": null,
+"readers": [
+435,
+435
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 429,
+"today_real": true,
+"script": 435,
+"script_rule": "R7",
+"script_full_stop": 435,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "γεωργοῦντες)· οἱ δ' ἀπὸ θήρας ζῶσι, καὶ θήρας ἕτεροι ἑτέρας,",
+"at": "Others support themselves by hunting, which is of"
+},
+{
+"n": "1256a40",
+"chapter": "1.8",
+"i": 493,
+"words": "Such are the modes of subsistence",
+"rule": "R1",
+"how": "two",
+"why": "οἱ μὲν οὖν βίοι τοσοῦτοι",
+"better": null,
+"readers": [
+493,
+493
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 480,
+"today_real": true,
+"script": 493,
+"script_rule": "R1",
+"script_full_stop": 493,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "οἱ μὲν οὖν βίοι τοσοῦτοι σχεδόν εἰσιν, ὅσοι γε αὐτόφυτον",
+"at": "Such are the modes of subsistence which prevail"
+},
+{
+"n": "1256b1",
+"chapter": "1.8",
+"i": 520,
+"words": "there is the shepherd the husbandman",
+"rule": "R3",
+"how": "two",
+"why": "19/27 of words 493-531; νομαδικός",
+"better": null,
+"readers": [
+520,
+520
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 520,
+"today": 509,
+"today_real": true,
+"script": 520,
+"script_rule": "R3",
+"script_full_stop": 520,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "πορίζονται τὴν τροφήν, νομαδικὸς λῃστρικὸς ἁλιευτικὸς",
+"at": "there is the shepherd, the husbandman, the brigand,"
+},
+{
+"n": "1256b5",
+"chapter": "1.8",
+"i": 552,
+"words": "the life of a shepherd may",
+"rule": "R1",
+"how": "two",
+"why": "νομαδικόν (βίον) = the life of a shepherd; 'thus' is οἷον",
+"better": null,
+"readers": [
+552,
+552
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 552,
+"today_real": true,
+"script": 554,
+"script_rule": "R1",
+"script_full_stop": 554,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "νομαδικὸν ἅμα καὶ λῃστρικόν, οἱ δὲ γεωργικὸν καὶ θηρευτικόν·",
+"at": "the life of a shepherd may be combined"
+},
+{
+"n": "1256b10",
+"chapter": "1.8",
+"i": 621,
+"words": "For some animals bring forth together",
+"rule": "R1",
+"how": "two",
+"why": "καὶ γάρ",
+"better": null,
+"readers": [
+621,
+621
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 621,
+"today_real": true,
+"script": 621,
+"script_rule": "R1",
+"script_full_stop": 621,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καὶ γὰρ κατὰ τὴν ἐξ ἀρχῆς γένεσιν τὰ μὲν συνεκτίκτει",
+"at": "For some animals bring forth, together with their"
+},
+{
+"n": "1256b15",
+"chapter": "1.8",
+"i": 676,
+"words": "In like manner we may infer",
+"rule": "R1",
+"how": "third",
+"why": "φύσιν is not translated; ὥστε ὁμοίως δῆλον = in like manner we may infer",
+"better": null,
+"readers": [
+676,
+676
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 672,
+"today_real": true,
+"script": 672,
+"script_rule": "R6",
+"script_full_stop": 672,
+"script_full_stop_rule": "R6",
+"sent": [
+"script elsewhere"
+],
+"greek": "φύσιν. ὥστε ὁμοίως δῆλον ὅτι καὶ γενομένοις οἰητέον",
+"at": "In like manner we may infer that, after"
+},
+{
+"n": "1256b20",
+"chapter": "1.8",
+"i": 724,
+"words": "and for the provision of clothing",
+"rule": "R6",
+"how": "third",
+"why": "ἐσθὴς = clothing; the clause opens with καὶ and γίνηται (the provision of)",
+"better": null,
+"readers": [
+724,
+724
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 729,
+"today_real": true,
+"script": 729,
+"script_rule": "R1",
+"script_full_stop": 729,
+"script_full_stop_rule": "R1",
+"sent": [
+"script elsewhere"
+],
+"greek": "καὶ ἐσθὴς καὶ ἄλλα ὄργανα γίνηται ἐξ αὐτῶν. εἰ οὖν ἡ",
+"at": "and for the provision of clothing and various"
+},
+{
+"n": "1256b25",
+"chapter": "1.8",
+"i": 793,
+"words": "against men who though intended by",
+"rule": "R1",
+"how": "two",
+"why": "τῶν ἀνθρώπων ὅσοι; 'and' is καί of the line before",
+"better": null,
+"readers": [
+793,
+793
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 792,
+"today_real": true,
+"script": 794,
+"script_rule": "R1",
+"script_full_stop": 794,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τῶν ἀνθρώπων ὅσοι πεφυκότες ἄρχεσθαι μὴ θέλουσιν, ὡς",
+"at": "against men who, though intended by nature to"
+},
+{
+"n": "1256b30",
+"chapter": "1.8",
+"i": 862,
+"words": "for the community of the family",
+"rule": "R2",
+"how": "two",
+"why": "εἰς κοινωνίαν",
+"better": null,
+"readers": [
+862,
+862
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 862,
+"today_real": true,
+"script": 862,
+"script_rule": "R1",
+"script_full_stop": 862,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "εἰς κοινωνίαν πόλεως ἢ οἰκίας. καὶ ἔοικεν ὅ γ' ἀληθινὸς",
+"at": "for the community of the family or state,"
+},
+{
+"n": "1256b35",
+"chapter": "1.8",
+"i": 928,
+"words": "for the instruments of any art",
+"rule": "R6",
+"how": "two",
+"why": "οὐδὲν γὰρ ὄργανον; clause opens with γάρ",
+"better": null,
+"readers": [
+928,
+928
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 928,
+"today_real": true,
+"script": 928,
+"script_rule": "R1",
+"script_full_stop": 928,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "οὐδὲν γὰρ ὄργανον ἄπειρον οὐδεμιᾶς ἐστι τέχνης οὔτε πλήθει",
+"at": "for the instruments of any art are never"
+},
+{
+"n": "1256b40",
+"chapter": "1.9",
+"i": 0,
+"words": "There is another variety of the",
+"rule": "R1",
+"how": "two",
+"why": "Ἔστι δὲ γένος ἄλλο = There is another variety",
+"better": null,
+"readers": [
+0,
+0
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 18,
+"today_real": false,
+"script": 0,
+"script_rule": "R1",
+"script_full_stop": 0,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "Ἔστι δὲ γένος ἄλλο κτητικῆς, ἣν μάλιστα καλοῦσι, καὶ",
+"at": "There is another variety of the art of"
+},
+{
+"n": "1257a1",
+"chapter": "1.9",
+"i": 26,
+"words": "that riches and property have no",
+"rule": "R3",
+"how": "two",
+"why": "0 + 17/22 × 33 = 25.5, rounded up",
+"better": null,
+"readers": [
+26,
+26
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 26,
+"today": 33,
+"today_real": true,
+"script": 26,
+"script_rule": "R3",
+"script_full_stop": 22,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "πέρας εἶναι πλούτου καὶ κτήσεως· ἣν ὡς μίαν καὶ τὴν",
+"at": "that riches and property have no limit. Being"
+},
+{
+"n": "1257a5",
+"chapter": "1.9",
+"i": 67,
+"words": "is gained by experience and art",
+"rule": "R1",
+"how": "third",
+"why": "τέχνης γίνεται: 'is gained' comes first; 'by experience' only equals it and just 'and art' would follow, so no R7",
+"better": null,
+"readers": [
+67,
+71
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 71,
+"today_real": true,
+"script": 67,
+"script_rule": "R1",
+"script_full_stop": 67,
+"script_full_stop_rule": "R1",
+"sent": [
+"differ"
+],
+"greek": "τινὸς καὶ τέχνης γίνεται μᾶλλον. λάβωμεν δὲ περὶ αὐτῆς",
+"at": "is gained by experience and art. Let us"
+},
+{
+"n": "1257a10",
+"chapter": "1.9",
+"i": 137,
+"words": "uses of the shoe He who",
+"rule": "R2",
+"how": "two",
+"why": "ὑποδήματος χρήσεις = uses of the shoe; 'both' is the line before",
+"better": null,
+"readers": [
+137,
+137
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 136,
+"today_real": true,
+"script": 137,
+"script_rule": "R1",
+"script_full_stop": 137,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "γὰρ ὑποδήματος χρήσεις· καὶ γὰρ ὁ ἀλλαττόμενος",
+"at": "uses of the shoe. He who gives a"
+},
+{
+"n": "1257a15",
+"chapter": "1.9",
+"i": 195,
+"words": "the art of exchange extends to",
+"rule": "R1",
+"how": "two",
+"why": "μεταβλητική = the art of exchange",
+"better": null,
+"readers": [
+195,
+195
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 195,
+"today_real": true,
+"script": 197,
+"script_rule": "R1",
+"script_full_stop": 197,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "μεταβλητικὴ πάντων, ἀρξαμένη τὸ μὲν πρῶτον ἐκ τοῦ",
+"at": "the art of exchange extends to all of"
+},
+{
+"n": "1257a20",
+"chapter": "1.9",
+"i": 259,
+"words": "community indeed which is the family",
+"rule": "R1",
+"how": "third",
+"why": "κοινωνίᾳ = community; 'In the first' is ἐν τῇ πρώτῃ of the line before",
+"better": null,
+"readers": [
+259,
+259
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 259,
+"today_real": true,
+"script": 256,
+"script_rule": "R6",
+"script_full_stop": 256,
+"script_full_stop_rule": "R6",
+"sent": [
+"script elsewhere"
+],
+"greek": "κοινωνίᾳ (τοῦτο δ' ἐστὶν οἰκία) φανερὸν ὅτι οὐδὲν ἔστιν ἔργον",
+"at": "community, indeed, which is the family, this art"
+},
+{
+"n": "1257a25",
+"chapter": "1.9",
+"i": 332,
+"words": "among barbarous nations who exchange with",
+"rule": "R1",
+"how": "third",
+"why": "βαρβαρικῶν ἐθνῶν = among barbarous nations; starting from 'barter' (ἀλλαγήν), R7 leads here too",
+"better": null,
+"readers": [
+332,
+332
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 333,
+"today_real": true,
+"script": 329,
+"script_rule": "R4",
+"script_full_stop": 327,
+"script_full_stop_rule": "R4",
+"sent": [
+"script elsewhere"
+],
+"greek": "βαρβαρικῶν ἐθνῶν, κατὰ τὴν ἀλλαγήν. αὐτὰ γὰρ τὰ",
+"at": "among barbarous nations who exchange with one another"
+},
+{
+"n": "1257a30",
+"chapter": "1.9",
+"i": 377,
+"words": "but is needed for the satisfaction",
+"rule": "R6",
+"how": "two",
+"why": "εἰς ἀναπλήρωσιν ... ἦν = is needed for the satisfaction; clause opens with this line's words",
+"better": null,
+"readers": [
+377,
+377
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 378,
+"today_real": true,
+"script": 377,
+"script_rule": "R6",
+"script_full_stop": 377,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "(εἰς ἀναπλήρωσιν γὰρ τῆς κατὰ φύσιν αὐταρκείας ἦν)· ἐκ",
+"at": "but is needed for the satisfaction of men's"
+},
+{
+"n": "1257a35",
+"chapter": "1.9",
+"i": 448,
+"words": "and hence men agreed to employ",
+"rule": "R7",
+"how": "two",
+"why": "ἀναγκαίων = necessaries, then 'are not easily carried about' is the line before; διὸ = and hence",
+"better": null,
+"readers": [
+448,
+448
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 449,
+"today_real": true,
+"script": 448,
+"script_rule": "R7",
+"script_full_stop": 448,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "ἀναγκαίων· διὸ πρὸς τὰς ἀλλαγὰς τοιοῦτόν τι συνέθεντο",
+"at": "and hence men agreed to employ in their"
+},
+{
+"n": "1257a40",
+"chapter": "1.9",
+"i": 498,
+"words": "they put a stamp upon it",
+"rule": "R1",
+"how": "two",
+"why": "ἐπιβαλλόντων = they put; 'in process of time' is the line before",
+"better": null,
+"readers": [
+498,
+498
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 498,
+"today_real": true,
+"script": 499,
+"script_rule": "R1",
+"script_full_stop": 499,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καὶ χαρακτῆρα ἐπιβαλλόντων, ἵνα ἀπολύσῃ τῆς μετρήσεως",
+"at": "they put a stamp upon it, to save"
+},
+{
+"n": "1257b1",
+"chapter": "1.9",
+"i": 517,
+"words": "use of coin had once been",
+"rule": "R3",
+"how": "two",
+"why": "515 + 1/33 × 56 = 1.7",
+"better": null,
+"readers": [
+517,
+517
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 517,
+"today": null,
+"today_real": null,
+"script": 517,
+"script_rule": "R3",
+"script_full_stop": 517,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "οὖν ἤδη νομίσματος ἐκ τῆς ἀναγκαίας ἀλλαγῆς",
+"at": "use of coin had once been discovered, out"
+},
+{
+"n": "1257b5",
+"chapter": "1.9",
+"i": 567,
+"words": "profit might be made Originating in",
+"rule": "R2",
+"how": "two",
+"why": "ποιήσει κέρδος = profit might be made; 'greatest' is the line before",
+"better": null,
+"readers": [
+567,
+567
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 571,
+"today_real": true,
+"script": 567,
+"script_rule": "R1",
+"script_full_stop": 567,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ποιήσει κέρδος. διὸ δοκεῖ ἡ χρηματιστικὴ μάλιστα περὶ τὸ",
+"at": "profit might be made. Originating in the use"
+},
+{
+"n": "1257b10",
+"chapter": "1.9",
+"i": 635,
+"words": "Others maintain that coined money is",
+"rule": "R7",
+"how": "two",
+"why": "'and retail trade' is followed by 'are concerned with coin' from the line before; ὁτὲ δὲ = Others maintain",
+"better": null,
+"readers": [
+635,
+635
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 628,
+"today_real": true,
+"script": 635,
+"script_rule": "R7",
+"script_full_stop": 635,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "καὶ τὴν καπηλικήν. ὁτὲ δὲ πάλιν λῆρος εἶναι δοκεῖ τὸ",
+"at": "Others maintain that coined money is a mere"
+},
+{
+"n": "1257b15",
+"chapter": "1.9",
+"i": 699,
+"words": "be wealth of which a man",
+"rule": "R1",
+"how": "two",
+"why": "εἶναι πλοῦτον = be wealth",
+"better": null,
+"readers": [
+699,
+699
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 699,
+"today_real": true,
+"script": 699,
+"script_rule": "R1",
+"script_full_stop": 699,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "εἶναι πλοῦτον οὗ εὐπορῶν λιμῷ ἀπολεῖται, καθάπερ καὶ τὸν",
+"at": "be wealth of which a man may have"
+},
+{
+"n": "1257b20",
+"chapter": "1.9",
+"i": 771,
+"words": "in their true form they are",
+"rule": "R7",
+"how": "two",
+"why": "κατὰ φύσιν = natural, then the line before runs to 'thing'; the rest of this line follows",
+"better": null,
+"readers": [
+771,
+771
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 771,
+"today_real": true,
+"script": 771,
+"script_rule": "R7",
+"script_full_stop": 771,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "κατὰ φύσιν, καὶ αὕτη μὲν οἰκονομική, ἡ δὲ καπηλικὴ",
+"at": "in their true form they are part of"
+},
+{
+"n": "1257b25",
+"chapter": "1.9",
+"i": 839,
+"words": "As in the art of medicine",
+"rule": "R1",
+"how": "two",
+"why": "ὥσπερ γὰρ ἡ ἰατρικὴ = As in the art of medicine",
+"better": null,
+"readers": [
+839,
+839
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 839,
+"today_real": true,
+"script": 839,
+"script_rule": "R1",
+"script_full_stop": 839,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ὥσπερ γὰρ ἡ ἰατρικὴ τοῦ ὑγιαίνειν εἰς ἄπειρόν ἐστι, καὶ",
+"at": "As in the art of medicine there is"
+},
+{
+"n": "1257b30",
+"chapter": "1.9",
+"i": 917,
+"words": "and the acquisition of wealth But",
+"rule": "R7",
+"how": "two",
+"why": "πλοῦτος = riches, then ὁ τοιοῦτος = of the spurious kind; καὶ χρημάτων κτῆσις follows",
+"better": null,
+"readers": [
+917,
+917
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 912,
+"today_real": true,
+"script": 915,
+"script_rule": "R1",
+"script_full_stop": 915,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "πλοῦτος καὶ χρημάτων κτῆσις. τῆς δ' οἰκονομικῆς αὖ χρηματιστικῆς",
+"at": "and the acquisition of wealth. But the art"
+},
+{
+"n": "1257b35",
+"chapter": "1.9",
+"i": 987,
+"words": "The source of the confusion is",
+"rule": "R1",
+"how": "two",
+"why": "αἴτιον = The source",
+"better": null,
+"readers": [
+987,
+987
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 987,
+"today_real": true,
+"script": 987,
+"script_rule": "R1",
+"script_full_stop": 987,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "αἴτιον δὲ τὸ σύνεγγυς αὐτῶν. ἐπαλλάττει γὰρ ἡ χρῆσις,",
+"at": "The source of the confusion is the near"
+},
+{
+"n": "1257b40",
+"chapter": "1.9",
+"i": 1076,
+"words": "they ought either to increase their",
+"rule": "R1",
+"how": "two",
+"why": "δεῖν = they ought",
+"better": null,
+"readers": [
+1076,
+1076
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 1080,
+"today_real": true,
+"script": 1077,
+"script_rule": "R1",
+"script_full_stop": 1077,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "δεῖν ἢ αὔξειν τὴν τοῦ νομίσματος οὐσίαν εἰς ἄπειρον. αἴτιον",
+"at": "they ought either to increase their money without"
+},
+{
+"n": "1258a1",
+"chapter": "1.9",
+"i": 1108,
+"words": "and not upon living well and",
+"rule": "R3",
+"how": "two",
+"why": "1093 + 11/15 × 20 = 14.7",
+"better": null,
+"readers": [
+1108,
+1108
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 1108,
+"today": 1132,
+"today_real": true,
+"script": 1108,
+"script_rule": "R3",
+"script_full_stop": 1109,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "μὴ τὸ εὖ ζῆν· εἰς ἄπειρον οὖν ἐκείνης τῆς ἐπιθυμίας οὔσης,",
+"at": "and not upon living well; and, as their"
+},
+{
+"n": "1258a5",
+"chapter": "1.9",
+"i": 1158,
+"words": "they are absorbed in getting wealth",
+"rule": "R1",
+"how": "two",
+"why": "πᾶσα ἡ διατριβὴ ... ἐστι = they are absorbed",
+"better": null,
+"readers": [
+1158,
+1158
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 1158,
+"today_real": true,
+"script": 1158,
+"script_rule": "R1",
+"script_full_stop": 1158,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "πᾶσα ἡ διατριβὴ περὶ τὸν χρηματισμόν ἐστι, καὶ τὸ",
+"at": "they are absorbed in getting wealth: and so"
+},
+{
+"n": "1258a10",
+"chapter": "1.9",
+"i": 1210,
+"words": "using in turn every faculty in",
+"rule": "R1",
+"how": "two",
+"why": "ἑκάστῃ χρώμενοι = using in turn every",
+"better": null,
+"readers": [
+1210,
+1210
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 1210,
+"today_real": true,
+"script": 1210,
+"script_rule": "R1",
+"script_full_stop": 1210,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἑκάστῃ χρώμενοι τῶν δυνάμεων οὐ κατὰ φύσιν. ἀνδρείας",
+"at": "using in turn every faculty in a manner"
+},
+{
+"n": "1258a15",
+"chapter": "1.9",
+"i": 1300,
+"words": "the art of wealth-getting which is",
+"rule": "R1",
+"how": "third",
+"why": "ἀναγκαίας χρηματιστικῆς = the art of wealth-getting which is unnecessary",
+"better": null,
+"readers": [
+1300,
+1300
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 1300,
+"today_real": true,
+"script": 1304,
+"script_rule": "R1",
+"script_full_stop": 1304,
+"script_full_stop_rule": "R1",
+"sent": [
+"script elsewhere"
+],
+"greek": "ἀναγκαίας χρηματιστικῆς, καὶ τίς, καὶ δι' αἰτίαν τίνα ἐν",
+"at": "the art of wealth-getting which is unnecessary, and"
+},
+{
+"n": "1258a20",
+"chapter": "1.10",
+"i": 19,
+"words": "of the manager of a household",
+"rule": "R1",
+"how": "third",
+"why": "οἰκονομικοῦ = of the manager of a household; the clause opens with πότερον of the line before, so no R6",
+"better": null,
+"readers": [
+16,
+19
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 20,
+"today_real": true,
+"script": 13,
+"script_rule": "R4",
+"script_full_stop": 13,
+"script_full_stop_rule": "R4",
+"sent": [
+"differ",
+"script elsewhere"
+],
+"greek": "οἰκονομικοῦ καὶ πολιτικοῦ ἐστιν ἡ χρηματιστικὴ ἢ οὔ, ἀλλὰ",
+"at": "of the manager of a household and of"
+},
+{
+"n": "1258a25",
+"chapter": "1.10",
+"i": 89,
+"words": "the things which nature supplies he",
+"rule": "R5",
+"how": "third",
+"why": "three words close the sentence and nine of the line before (85-93) follow them; 58/61 of words 0-93",
+"better": {
+"i": 94,
+"w": "he may be compared to",
+"why": "89 is inside ταῦτα διαθεῖναι of the line before; οὐ γὰρ τῆς ὑφαντικῆς of this line begins here"
+},
+"readers": [
+89,
+89
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+94,
+"89 falls inside the line before (order the things); οὐ γὰρ τῆς ὑφαντικῆς begins here"
+],
+[
+94,
+"89 is inside ταῦτα διαθεῖναι of the line before; this line's next sentence, οὐ γὰρ τῆς ὑφαντικῆς, opens at 94"
+]
+],
+"r3": null,
+"today": 76,
+"today_real": true,
+"script": 87,
+"script_rule": "R5",
+"script_full_stop": 87,
+"script_full_stop_rule": "R5",
+"sent": [
+"objection"
+],
+"greek": "προσήκει τὸν οἰκονόμον. οὐ γὰρ τῆς ὑφαντικῆς ἔρια",
+"at": "the things which nature supplies; he may be"
+},
+{
+"n": "1258a30",
+"chapter": "1.10",
+"i": 160,
+"words": "of a household must have health",
+"rule": "R1",
+"how": "two",
+"why": "κατὰ τὴν οἰκίαν = of a household; words of the line before after it are only half",
+"better": null,
+"readers": [
+160,
+160
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 161,
+"today_real": true,
+"script": 160,
+"script_rule": "R1",
+"script_full_stop": 160,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "κατὰ τὴν οἰκίαν, ὥσπερ ζῆν ἢ ἄλλο τι τῶν ἀναγκαίων.",
+"at": "of a household must have health just as"
+},
+{
+"n": "1258a35",
+"chapter": "1.10",
+"i": 240,
+"words": "the means of life must be",
+"rule": "R2",
+"how": "two",
+"why": "φύσει τοῦτο ὑπάρχειν = the means of life ... be provided by nature",
+"better": null,
+"readers": [
+240,
+240
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 240,
+"today_real": true,
+"script": 240,
+"script_rule": "R6",
+"script_full_stop": 240,
+"script_full_stop_rule": "R6",
+"sent": [],
+"greek": "φύσει τοῦτο ὑπάρχειν. φύσεως γάρ ἐστιν ἔργον τροφὴν τῷ",
+"at": "the means of life must be provided beforehand"
+},
+{
+"n": "1258a40",
+"chapter": "1.10",
+"i": 318,
+"words": "the former necessary and honorable while",
+"rule": "R1",
+"how": "two",
+"why": "καὶ ταύτης μὲν ἀναγκαίας = the former necessary",
+"better": null,
+"readers": [
+318,
+318
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 282,
+"today_real": true,
+"script": 318,
+"script_rule": "R1",
+"script_full_stop": 318,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καὶ ταύτης μὲν ἀναγκαίας καὶ ἐπαινουμένης, τῆς",
+"at": "the former necessary and honorable, while that which"
+},
+{
+"n": "1258b1",
+"chapter": "1.10",
+"i": 323,
+"words": "while that which consists in exchange",
+"rule": "R3, read",
+"how": "third with a reader against R3",
+"why": "δὲ μεταβλητικῆς = while that which consists in exchange; 327 is inside the phrase",
+"better": null,
+"readers": [
+327,
+327
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+323,
+"327 is inside a phrase; μεταβλητικῆς = that which consists in exchange, δέ = while"
+]
+],
+"r3": 327,
+"today": 323,
+"today_real": true,
+"script": 327,
+"script_rule": "R3",
+"script_full_stop": 327,
+"script_full_stop_rule": "R3",
+"sent": [
+"objection"
+],
+"greek": "δὲ μεταβλητικῆς ψεγομένης δικαίως (οὐ γὰρ κατὰ φύσιν",
+"at": "while that which consists in exchange is justly"
+},
+{
+"n": "1258b5",
+"chapter": "1.10",
+"i": 382,
+"words": "but not to increase at interest",
+"rule": "R6",
+"how": "two",
+"why": "ὁ δὲ τόκος αὐτὸ ποιεῖ πλέον = but ... increase at interest; δὲ = but opens the clause",
+"better": null,
+"readers": [
+382,
+382
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 382,
+"today_real": true,
+"script": 382,
+"script_rule": "R1",
+"script_full_stop": 382,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ὁ δὲ τόκος αὐτὸ ποιεῖ πλέον (ὅθεν καὶ τοὔνομα τοῦτ' εἴληφεν·",
+"at": "but not to increase at interest. And this"
+},
+{
+"n": "1258b10",
+"chapter": "1.11",
+"i": 9,
+"words": "we will now proceed to the",
+"rule": "R1",
+"how": "two",
+"why": "δεῖ διελθεῖν = we will now proceed",
+"better": null,
+"readers": [
+9,
+9
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 9,
+"today_real": true,
+"script": 11,
+"script_rule": "R4",
+"script_full_stop": 11,
+"script_full_stop_rule": "R4",
+"sent": [],
+"greek": "πρὸς τὴν χρῆσιν δεῖ διελθεῖν. πάντα δὲ τὰ τοιαῦτα τὴν",
+"at": "we will now proceed to the practical part."
+},
+{
+"n": "1258b15",
+"chapter": "1.11",
+"i": 79,
+"words": "A man ought to know which",
+"rule": "R7",
+"how": "two",
+"why": "'any other animals' is followed by 'are most likely to give a return', which fills out ποία τις of the line before; δεῖ γὰρ ἔμπειρον εἶναι = A man ought to know",
+"better": null,
+"readers": [
+79,
+79
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 69,
+"today_real": true,
+"script": 79,
+"script_rule": "R7",
+"script_full_stop": 79,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "τῶν λοιπῶν ζῴων (δεῖ γὰρ ἔμπειρον εἶναι πρὸς ἄλληλά",
+"at": "A man ought to know which of these"
+},
+{
+"n": "1258b20",
+"chapter": "1.11",
+"i": 132,
+"words": "which may be useful to man",
+"rule": "R2",
+"how": "two",
+"why": "ὅσων ἔστι τυγχάνειν βοηθείας = which may be useful",
+"better": null,
+"readers": [
+132,
+132
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 132,
+"today_real": true,
+"script": 132,
+"script_rule": "R1",
+"script_full_stop": 132,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ὅσων ἔστι τυγχάνειν βοηθείας. τῆς μὲν οὖν οἰκειοτάτης χρηματιστικῆς",
+"at": "which may be useful to man. These are"
+},
+{
+"n": "1258b25",
+"chapter": "1.11",
+"i": 196,
+"words": "the second is usury the third",
+"rule": "R1",
+"how": "two",
+"why": "δεύτερον δὲ τοκισμός",
+"better": null,
+"readers": [
+196,
+196
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 196,
+"today_real": true,
+"script": 196,
+"script_rule": "R1",
+"script_full_stop": 196,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "δεύτερον δὲ τοκισμός, τρίτον δὲ μισθαρνία (ταύτης",
+"at": "the second is usury, the third, service for"
+},
+{
+"n": "1258b30",
+"chapter": "1.11",
+"i": 260,
+"words": "and from things growing from the",
+"rule": "R1",
+"how": "two",
+"why": "καὶ τῶν ἀπὸ γῆς γιγνομένων",
+"better": null,
+"readers": [
+260,
+260
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 260,
+"today_real": true,
+"script": 260,
+"script_rule": "R1",
+"script_full_stop": 260,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "καὶ τῶν ἀπὸ γῆς γιγνομένων, ἀκάρπων μὲν χρησίμων δέ,",
+"at": "and from things growing from the earth which,"
+},
+{
+"n": "1258b35",
+"chapter": "1.11",
+"i": 328,
+"words": "in practice but it would be",
+"rule": "R2",
+"how": "two",
+"why": "πρὸς τὰς ἐργασίας = in practice",
+"better": null,
+"readers": [
+328,
+328
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 328,
+"today_real": true,
+"script": 328,
+"script_rule": "R1",
+"script_full_stop": 328,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "πρὸς τὰς ἐργασίας, φορτικὸν δὲ τὸ ἐνδιατρίβειν. εἰσὶ δὲ",
+"at": "in practice, but it would be tiresome to"
+},
+{
+"n": "1258b40",
+"chapter": "1.11",
+"i": 395,
+"words": "Works have been written upon these",
+"rule": "R1",
+"how": "two",
+"why": "γεγραμμένα = Works have been written",
+"better": null,
+"readers": [
+395,
+395
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 343,
+"today_real": true,
+"script": 395,
+"script_rule": "R1",
+"script_full_stop": 395,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "γεγραμμένα περὶ τούτων, οἷον Χαρητίδῃ τῷ Παρίῳ καὶ",
+"at": "Works have been written upon these subjects by"
+},
+{
+"n": "1259a1",
+"chapter": "1.11",
+"i": 411,
+"words": "and Apollodorus the Lemnian who have",
+"rule": "R3",
+"how": "two",
+"why": "395 + 12/34 × 46 = 16.2",
+"better": null,
+"readers": [
+411,
+411
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 411,
+"today": 411,
+"today_real": true,
+"script": 411,
+"script_rule": "R3",
+"script_full_stop": 412,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "Ἀπολλοδώρῳ τῷ Λημνίῳ περὶ γεωργίας καὶ ψιλῆς καὶ",
+"at": "and Apollodorus the Lemnian, who have treated of"
+},
+{
+"n": "1259a5",
+"chapter": "1.11",
+"i": 463,
+"words": "for all this is useful to",
+"rule": "R5",
+"how": "two",
+"why": "two closing words, then over eight words of the line before; πάντα γάρ = for all",
+"better": null,
+"readers": [
+463,
+463
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 446,
+"today_real": true,
+"script": 464,
+"script_rule": "R5",
+"script_full_stop": 464,
+"script_full_stop_rule": "R5",
+"sent": [],
+"greek": "δεῖ συλλέγειν. πάντα γὰρ ὠφέλιμα ταῦτ' ἐστὶ τοῖς",
+"at": "for all this is useful to persons who"
+},
+{
+"n": "1259a10",
+"chapter": "1.11",
+"i": 525,
+"words": "According to the story he knew",
+"rule": "R7",
+"how": "two",
+"why": "'philosophy was' is followed by 'of no use' (ἀνωφελοῦς) of the line before; φασιν = According to the story",
+"better": null,
+"readers": [
+525,
+525
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 519,
+"today_real": true,
+"script": 525,
+"script_rule": "R7",
+"script_full_stop": 525,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "τῆς φιλοσοφίας οὔσης, κατανοήσαντά φασιν αὐτὸν ἐλαιῶν",
+"at": "According to the story, he knew by his"
+},
+{
+"n": "1259a15",
+"chapter": "1.11",
+"i": 590,
+"words": "came and many were wanted all",
+"rule": "R1",
+"how": "two",
+"why": "ἧκε, πολλῶν ζητουμένων = came, and many were wanted",
+"better": null,
+"readers": [
+590,
+590
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 590,
+"today_real": true,
+"script": 590,
+"script_rule": "R1",
+"script_full_stop": 590,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἧκε, πολλῶν ζητουμένων ἅμα καὶ ἐξαίφνης, ἐκμισθοῦντα ὃν",
+"at": "came, and many were wanted all at once"
+},
+{
+"n": "1259a20",
+"chapter": "1.11",
+"i": 654,
+"words": "I was saying his device for",
+"rule": "R1",
+"how": "two",
+"why": "εἴπομεν = I was saying; 'as' is ὥσπερ of the line before",
+"better": null,
+"readers": [
+654,
+654
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 654,
+"today_real": true,
+"script": 654,
+"script_rule": "R1",
+"script_full_stop": 654,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "εἴπομεν, καθόλου τὸ τοιοῦτον χρηματιστικόν, ἐάν τις δύνηται",
+"at": "I was saying, his device for getting wealth"
+},
+{
+"n": "1259a25",
+"chapter": "1.11",
+"i": 714,
+"words": "the iron mines afterwards when the",
+"rule": "R1",
+"how": "two",
+"why": "τῶν σιδηρείων = the iron mines; 'from' is ἐκ of the line before",
+"better": null,
+"readers": [
+714,
+714
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 714,
+"today_real": true,
+"script": 714,
+"script_rule": "R1",
+"script_full_stop": 714,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τῶν σιδηρείων, μετὰ δὲ ταῦτα ὡς ἀφίκοντο ἐκ τῶν ἐμπορίων",
+"at": "the iron mines; afterwards, when the merchants from"
+},
+{
+"n": "1259a30",
+"chapter": "1.11",
+"i": 762,
+"words": "remain at Syracuse for he thought",
+"rule": "R1",
+"how": "two",
+"why": "μένειν = remain",
+"better": null,
+"readers": [
+762,
+762
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 762,
+"today_real": true,
+"script": 760,
+"script_rule": "R1",
+"script_full_stop": 760,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "μένειν ἐν Συρακούσαις, ὡς πόρους εὑρίσκοντα τοῖς αὐτοῦ",
+"at": "remain at Syracuse, for he thought that the"
+},
+{
+"n": "1259a35",
+"chapter": "1.11",
+"i": 824,
+"words": "devices for obtaining it as a",
+"rule": "R1",
+"how": "two",
+"why": "πόρων = devices for obtaining it; 'such' is the line before",
+"better": null,
+"readers": [
+824,
+824
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 824,
+"today_real": true,
+"script": 824,
+"script_rule": "R7",
+"script_full_stop": 824,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "πόρων, ὥσπερ οἰκίᾳ, μᾶλλον δέ· διόπερ τινὲς καὶ πολιτεύονται",
+"at": "devices for obtaining it as a household, or"
+},
+{
+"n": "1259a40",
+"chapter": "1.12",
+"i": 46,
+"words": "both free but the rule differs",
+"rule": "R1",
+"how": "two",
+"why": "ἀμφοῖν = both",
+"better": null,
+"readers": [
+46,
+46
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 48,
+"today_real": true,
+"script": 46,
+"script_rule": "R1",
+"script_full_stop": 46,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "μὲν ἀμφοῖν, οὐ τὸν αὐτὸν δὲ τρόπον τῆς ἀρχῆς, ἀλλὰ",
+"at": "both free, but the rule differs, the rule"
+},
+{
+"n": "1259b1",
+"chapter": "1.12",
+"i": 52,
+"words": "the rule over his children being",
+"rule": "R3, read",
+"how": "both readers against R3",
+"why": "57 is inside a phrase; the line's English (wife and children clauses, transposed) opens here",
+"better": null,
+"readers": [
+57,
+57
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+52,
+"57 is inside a phrase; the line's English (wife and children clauses, transposed) opens here"
+],
+[
+52,
+"57 is inside this line's own clause; its English (γυναικὸς πολιτικῶς, τέκνων βασιλικῶς) opens at 52"
+]
+],
+"r3": 57,
+"today": 66,
+"today_real": true,
+"script": 57,
+"script_rule": "R3",
+"script_full_stop": 56,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "γυναικὸς μὲν πολιτικῶς τέκνων δὲ βασιλικῶς· τό τε γὰρ",
+"at": "the rule over his children being a royal,"
+},
+{
+"n": "1259b5",
+"chapter": "1.12",
+"i": 107,
+"words": "the citizens rule and are ruled",
+"rule": "R7",
+"how": "two",
+"why": "πλείσταις = most, then 'constitutional states' of the line before; μεταβάλλει τὸ ἄρχον = the citizens rule",
+"better": null,
+"readers": [
+107,
+107
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 104,
+"today_real": true,
+"script": 106,
+"script_rule": "R1",
+"script_full_stop": 106,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "πλείσταις μεταβάλλει τὸ ἄρχον καὶ τὸ ἀρχόμενον (ἐξ ἴσου",
+"at": "the citizens rule and are ruled by turns,"
+},
+{
+"n": "1259b10",
+"chapter": "1.12",
+"i": 179,
+"words": "the female is of this kind",
+"rule": "R1",
+"how": "third",
+"why": "τὸ θῆλυ = the female; 'to' is πρὸς of the line before; earlier words after it only equal its own, so no R7",
+"better": null,
+"readers": [
+179,
+179
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 178,
+"today_real": true,
+"script": 173,
+"script_rule": "R6",
+"script_full_stop": 173,
+"script_full_stop_rule": "R6",
+"sent": [
+"script elsewhere"
+],
+"greek": "τὸ θῆλυ τοῦτον ἔχει τὸν τρόπον. ἡ δὲ τῶν τέκνων ἀρχὴ",
+"at": "the female is of this kind, but there"
+},
+{
+"n": "1259b15",
+"chapter": "1.12",
+"i": 244,
+"words": "a king is the natural superior",
+"rule": "R1",
+"how": "two",
+"why": "τὸν βασιλέα = a king",
+"better": null,
+"readers": [
+244,
+244
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 244,
+"today_real": true,
+"script": 244,
+"script_rule": "R1",
+"script_full_stop": 244,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τὸν βασιλέα διαφέρειν μὲν δεῖ, τῷ γένει δ' εἶναι τὸν αὐτόν·",
+"at": "a king is the natural superior of his"
+},
+{
+"n": "1259b20",
+"chapter": "1.13",
+"i": 19,
+"words": "to human excellence more than to",
+"rule": "R1",
+"how": "two",
+"why": "περὶ τὴν ἀρετὴν τούτων = to human excellence; 'and' is the line before",
+"better": null,
+"readers": [
+19,
+19
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 19,
+"today_real": true,
+"script": 19,
+"script_rule": "R1",
+"script_full_stop": 19,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "περὶ τὴν ἀρετὴν τούτων ἢ περὶ τὴν τῆς κτήσεως, ὃν καλοῦμεν",
+"at": "to human excellence more than to the excellence"
+},
+{
+"n": "1259b25",
+"chapter": "1.13",
+"i": 82,
+"words": "the like or whether slaves possess",
+"rule": "R1",
+"how": "two",
+"why": "τῶν ἄλλων τῶν τοιούτων = the like",
+"better": null,
+"readers": [
+82,
+82
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 81,
+"today_real": true,
+"script": 82,
+"script_rule": "R1",
+"script_full_stop": 82,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "τῶν ἄλλων τῶν τοιούτων ἕξεων, ἢ οὐκ ἔστιν οὐδεμία παρὰ τὰς",
+"at": "the like; or whether slaves possess only bodily"
+},
+{
+"n": "1259b30",
+"chapter": "1.13",
+"i": 148,
+"words": "whether they too have virtues ought",
+"rule": "R1",
+"how": "two",
+"why": "πότερα καὶ τούτων = whether they too",
+"better": null,
+"readers": [
+148,
+148
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 148,
+"today_real": true,
+"script": 148,
+"script_rule": "R1",
+"script_full_stop": 148,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "πότερα καὶ τούτων εἰσὶν ἀρεταί, καὶ δεῖ τὴν γυναῖκα εἶναι",
+"at": "whether they too have virtues: ought a woman"
+},
+{
+"n": "1259b35",
+"chapter": "1.13",
+"i": 207,
+"words": "why should one of them always",
+"rule": "R1",
+"how": "two",
+"why": "διὰ τί τὸν μὲν = why should one",
+"better": null,
+"readers": [
+207,
+207
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 207,
+"today_real": true,
+"script": 207,
+"script_rule": "R1",
+"script_full_stop": 207,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "διὰ τί τὸν μὲν ἄρχειν δέοι ἂν τὸν δὲ ἄρχεσθαι",
+"at": "why should one of them always rule, and"
+},
+{
+"n": "1259b40",
+"chapter": "1.13",
+"i": 279,
+"words": "how can he rule well If",
+"rule": "R1",
+"how": "two",
+"why": "πῶς ἄρξει καλῶς",
+"better": null,
+"readers": [
+279,
+279
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 279,
+"today_real": true,
+"script": 279,
+"script_rule": "R1",
+"script_full_stop": 279,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "πῶς ἄρξει καλῶς; εἴθ' ὁ ἀρχόμενος, πῶς ἀρχθήσεται",
+"at": "how can he rule well? If the subject,"
+},
+{
+"n": "1260a1",
+"chapter": "1.13",
+"i": 291,
+"words": "well If he be licentious and",
+"rule": "R3",
+"how": "two",
+"why": "284 + 5/6 × 8 = 6.7",
+"better": null,
+"readers": [
+291,
+291
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 291,
+"today": 292,
+"today_real": true,
+"script": 291,
+"script_rule": "R3",
+"script_full_stop": 292,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "καλῶς; ἀκόλαστος γὰρ ὢν καὶ δειλὸς οὐδὲν ποιήσει",
+"at": "well? If he be licentious and cowardly, he"
+},
+{
+"n": "1260a5",
+"chapter": "1.13",
+"i": 340,
+"words": "in it one part naturally rules",
+"rule": "R7",
+"how": "two",
+"why": "ψυχήν = soul, then 'has shown us the way' is the line before; ἐν ταύτῃ = in it",
+"better": null,
+"readers": [
+340,
+340
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 333,
+"today_real": true,
+"script": 340,
+"script_rule": "R7",
+"script_full_stop": 340,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "ψυχήν· ἐν ταύτῃ γάρ ἐστι φύσει τὸ μὲν ἄρχον τὸ δ'",
+"at": "in it one part naturally rules, and the"
+},
+{
+"n": "1260a10",
+"chapter": "1.13",
+"i": 419,
+"words": "from that in which the male",
+"rule": "R7",
+"how": "third",
+"why": "ἄρχει = rules, then 'over the slave after another manner' is the line before; καὶ τὸ ἄρρεν follows",
+"better": null,
+"readers": [
+419,
+419
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 423,
+"today_real": true,
+"script": 408,
+"script_rule": "R1",
+"script_full_stop": 408,
+"script_full_stop_rule": "R1",
+"sent": [
+"script elsewhere"
+],
+"greek": "ἄρχει καὶ τὸ ἄρρεν τοῦ θήλεος καὶ ἀνὴρ παιδός, καὶ πᾶσιν",
+"at": "from that in which the male rules over"
+},
+{
+"n": "1260a15",
+"chapter": "1.13",
+"i": 491,
+"words": "all should partake of them but",
+"rule": "R7",
+"how": "third",
+"why": "ὑποληπτέον = be supposed (482); five of the nine words to 'also' are ἔχειν καὶ περὶ τὰς of the line before; δεῖν μετέχειν πάντας follows",
+"better": null,
+"readers": [
+491,
+487
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 488,
+"today_real": true,
+"script": 482,
+"script_rule": "R1",
+"script_full_stop": 482,
+"script_full_stop_rule": "R1",
+"sent": [
+"differ",
+"script elsewhere"
+],
+"greek": "ἠθικὰς ἀρετὰς ὑποληπτέον, δεῖν μὲν μετέχειν πάντας, ἀλλ' οὐ",
+"at": "all should partake of them, but only in"
+},
+{
+"n": "1260a20",
+"chapter": "1.13",
+"i": 557,
+"words": "of them Clearly then moral virtue",
+"rule": "R1",
+"how": "two",
+"why": "αὐτοῖς = of them",
+"better": null,
+"readers": [
+557,
+557
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 555,
+"today_real": true,
+"script": 559,
+"script_rule": "R7",
+"script_full_stop": 559,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "αὐτοῖς. ὥστε φανερὸν ὅτι ἔστιν ἠθικὴ ἀρετὴ τῶν εἰρημένων",
+"at": "of them. Clearly, then, moral virtue belongs to"
+},
+{
+"n": "1260a25",
+"chapter": "1.13",
+"i": 624,
+"words": "if we look at them in",
+"rule": "R2",
+"how": "two",
+"why": "ἐπισκοποῦσιν = if we look at them",
+"better": null,
+"readers": [
+624,
+624
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 626,
+"today_real": true,
+"script": 624,
+"script_rule": "R1",
+"script_full_stop": 624,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἐπισκοποῦσιν· καθόλου γὰρ οἱ λέγοντες ἐξαπατῶσιν ἑαυτοὺς",
+"at": "if we look at them in detail, for"
+},
+{
+"n": "1260a30",
+"chapter": "1.13",
+"i": 688,
+"words": "Silence is a woman's glory but",
+"rule": "R5",
+"how": "two",
+"why": "περὶ πάντων is pulled back to 'All classes'; two words, so to the quotation γυναικὶ κόσμον",
+"better": null,
+"readers": [
+688,
+688
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 672,
+"today_real": true,
+"script": 688,
+"script_rule": "R5",
+"script_full_stop": 682,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "περὶ πάντων· \"γυναικὶ κόσμον ἡ σιγὴ φέρει\", ἀλλ' ἀνδρὶ",
+"at": "\"Silence is a woman's glory, \" but this"
+},
+{
+"n": "1260a35",
+"chapter": "1.13",
+"i": 755,
+"words": "he will obviously require only so",
+"rule": "R1",
+"how": "two",
+"why": "δεῖται = he will require",
+"better": null,
+"readers": [
+755,
+755
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 758,
+"today_real": true,
+"script": 756,
+"script_rule": "R1",
+"script_full_stop": 756,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ὅτι καὶ ἀρετῆς δεῖται μικρᾶς, καὶ τοσαύτης ὅπως μήτε",
+"at": "he will obviously require only so much virtue"
+},
+{
+"n": "1260a40",
+"chapter": "1.13",
+"i": 824,
+"words": "the slave shares in his master's",
+"rule": "R1",
+"how": "two",
+"why": "δοῦλος = the slave",
+"better": null,
+"readers": [
+824,
+824
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 812,
+"today_real": true,
+"script": 825,
+"script_rule": "R1",
+"script_full_stop": 825,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "δοῦλος κοινωνὸς ζωῆς, ὁ δὲ πορρώτερον, καὶ τοσοῦτον ἐπιβάλλει",
+"at": "the slave shares in his master's life; the"
+},
+{
+"n": "1260b1",
+"chapter": "1.13",
+"i": 855,
+"words": "has a special and separate slavery",
+"rule": "R3",
+"how": "two",
+"why": "850 + 4/21 × 25 = 4.8",
+"better": null,
+"readers": [
+855,
+855
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": 855,
+"today": 855,
+"today_real": true,
+"script": 855,
+"script_rule": "R3",
+"script_full_stop": 850,
+"script_full_stop_rule": "R3",
+"sent": [],
+"greek": "ἀφωρισμένην τινὰ ἔχει δουλείαν, καὶ ὁ μὲν δοῦλος",
+"at": "has a special and separate slavery; and whereas"
+},
+{
+"n": "1260b5",
+"chapter": "1.13",
+"i": 907,
+"words": "in his duties Wherefore they are",
+"rule": "R7",
+"how": "two",
+"why": "δεσποτικήν = mastership, then 'which trains the slave' is the line before; ἔργων = in his duties",
+"better": null,
+"readers": [
+907,
+907
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 909,
+"today_real": true,
+"script": 907,
+"script_rule": "R7",
+"script_full_stop": 907,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "ἔργων [δεσποτικήν]. διὸ λέγουσιν οὐ καλῶς οἱ λόγου τοὺς δούλους",
+"at": "in his duties. Wherefore they are mistaken who"
+},
+{
+"n": "1260b10",
+"chapter": "1.13",
+"i": 954,
+"words": "their several virtues what in their",
+"rule": "R1",
+"how": "two",
+"why": "ἕκαστον αὐτῶν ἀρετῆς = their several virtues",
+"better": null,
+"readers": [
+954,
+954
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 954,
+"today_real": true,
+"script": 954,
+"script_rule": "R1",
+"script_full_stop": 954,
+"script_full_stop_rule": "R1",
+"sent": [],
+"greek": "ἕκαστον αὐτῶν ἀρετῆς καὶ τῆς πρὸς σφᾶς αὐτοὺς ὁμιλίας,",
+"at": "their several virtues, what in their intercourse with"
+},
+{
+"n": "1260b15",
+"chapter": "1.13",
+"i": 1030,
+"words": "women and children must be trained",
+"rule": "R7",
+"how": "two",
+"why": "ἀρετήν = virtue stands amid the line before, which runs to 'whole'; ἀναγκαῖον ... παιδεύειν = must be trained follows",
+"better": null,
+"readers": [
+1030,
+1030
+],
+"free": [
+false,
+false
+],
+"objections": [],
+"r3": null,
+"today": 1025,
+"today_real": true,
+"script": 1030,
+"script_rule": "R7",
+"script_full_stop": 1030,
+"script_full_stop_rule": "R7",
+"sent": [],
+"greek": "ἀρετήν, ἀναγκαῖον πρὸς τὴν πολιτείαν βλέποντας παιδεύειν",
+"at": "women and children must be trained by education"
+},
+{
+"n": "1260b20",
+"chapter": "1.13",
+"i": 1083,
+"words": "a state are women Of these",
+"rule": "R5",
+"how": "third",
+"why": "four words close the sentence and ten of the line before follow them; 13/17 of words 1069-1086",
+"better": {
+"i": 1087,
+"w": "Of these matters enough has",
+"why": "1083 is inside ἥμισυ μέρος τῶν ἐλευθέρων of the line before; ὥστ', ἐπεὶ περὶ μὲν τούτων begins here"
+},
+"readers": [
+1083,
+1083
+],
+"free": [
+false,
+false
+],
+"objections": [
+[
+1087,
+"1083 is inside the line before's English (half the free are women); ὥστ' ἐπεὶ περὶ τούτων begins here"
+],
+[
+1087,
+"1083 is inside the English of the line before; this line's next sentence, ὥστ' ἐπεὶ περὶ μὲν τούτων, opens at 1087"
+]
+],
+"r3": null,
+"today": 1072,
+"today_real": true,
+"script": 1083,
+"script_rule": "R5",
+"script_full_stop": 1082,
+"script_full_stop_rule": "R5",
+"sent": [
+"objection"
+],
+"greek": "κοινωνοὶ γίνονται τῆς πολιτείας. ὥστ', ἐπεὶ περὶ μὲν τούτων",
+"at": "a state are women. Of these matters, enough"
+}
+]
