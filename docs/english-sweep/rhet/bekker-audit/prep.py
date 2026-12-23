@@ -25,7 +25,7 @@ exec(part(l2, 'CONJ=', '_orig=')); exec(part(l2, 'def phrase_bounds', 'def insta
 exec(part(co, 'WRE = ', '# key ->')); exec(part(co, 'def rebuild', 'def load_units'))
 CTX = {}; DIST = a.dist + '/'; WORK = lambda c: 'Rhet'
 exec(part(r3, '_lt = {}', 'def run_rule')); exec(part(r3, 'def frac_rule', 'def main')); exec(part(ru, 'def ctx(c)', '# ---- cases for every tick'))
-END_FULL, END_ALL = END, re.compile('\\s*[.\u00b7\u0387;\u037e:]')
+END_FULL, END_ALL = END, re.compile('[\\s)\\]"\'\u201d\u2019\u00bb\u203a>]*[.\u00b7\u0387;\u037e:]')      # a stop after a closing bracket or quotation mark counts too
 PUNCT = re.compile(r"[.;:,?!—–\n(\"“‘]"); STRONG = re.compile(r"[.;:?!—–\n]"); CAD = re.compile(r'\d+[ab](1|\d*[05])')
 class O: pass
 BOOK = {b: json.load(open(f'{a.dist}/Rhet/book-{b:02d}.json')) for b in (1, 2, 3)}

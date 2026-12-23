@@ -1,0 +1,624 @@
+[
+ {
+  "n": "1354a5",
+  "i": 43,
+  "w": "a certain extent all men",
+  "rule": "R1",
+  "why": "τινός = a certain extent; only \"all men\" after it is the line before, so R7 does not move it",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1354a30",
+  "i": 336,
+  "w": "the judge must surely refuse",
+  "rule": "R1",
+  "why": "αὐτὸν δή που τὸν δικαστὴν δεῖ = the judge must surely; only διώρικεν is late",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1355b10",
+  "i": 1545,
+  "w": "It is clear further that",
+  "rule": "R1",
+  "why": "καὶ ὅτι = (it is clear) further that; the clause is resumed here",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1355b15",
+  "i": 1632,
+  "w": "Furthermore it is plain that",
+  "rule": "R1",
+  "why": "πρὸς δὲ τούτοις = furthermore",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1356a5",
+  "i": 247,
+  "w": "the speaker's personal character when",
+  "rule": "R1",
+  "why": "τοῦ ἤθους = the speaker's personal character; \"by\" is διά of the line before",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1356a10",
+  "i": 312,
+  "w": "what people think of his",
+  "rule": "R2",
+  "why": "προδεδοξάσθαι ποιόν τινα = what people think of his character before",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1356a15",
+  "i": 381,
+  "w": "Our judgements when we are",
+  "rule": "R1",
+  "why": "ἀποδίδομεν τὰς κρίσεις = our judgements; opens the sentence",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1356b20",
+  "i": 853,
+  "w": "Types of oratory I say",
+  "rule": "R7",
+  "why": "ῥητορείας = of oratory, then \"has its advantages\" is ἔχει ἀγαθόν of the line before; oratory is resumed here",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1356b30",
+  "i": 961,
+  "w": "from other statements that are",
+  "rule": "R2",
+  "why": "διὰ τοιούτων = from other statements that are so; the sentence end stops R7",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1357a10",
+  "i": 1241,
+  "w": "are so little accepted that",
+  "rule": "R1",
+  "why": "διὰ τὸ μὴ εἶναι ἔνδοξα = are so little accepted that; earlier words after it are not the majority",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1357b25",
+  "i": 1984,
+  "w": "description has been given of",
+  "rule": "R1",
+  "why": "διώρισται περὶ αὐτῶν; \"more explicit\" is μᾶλλον φανερῶς of earlier lines",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1358b30",
+  "i": 445,
+  "w": "speakers will sometimes not try",
+  "rule": "R5",
+  "why": "ἑκάστοις τέλος closes the sentence, with nine earlier words before the next clause",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1359a35",
+  "i": 80,
+  "w": "for this class includes some",
+  "rule": "R1",
+  "why": "ἔστιν γάρ ... ἔνια opens the sentence",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1359b25",
+  "i": 409,
+  "w": "so that if any is",
+  "rule": "R7",
+  "why": "τίνες καὶ πόσαι = number and extent, then \"of the country's sources of revenue\" is the line before; ὅπως follows",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1360a10",
+  "i": 742,
+  "w": "or removed if it is",
+  "rule": "R7",
+  "why": "προστεθῇ = may be increased, then \"if it is too small\" is the line before; καὶ εἴ τις περίεργος follows",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1360a20",
+  "i": 882,
+  "w": "that its whole welfare depends",
+  "rule": "R1",
+  "why": "ἐστὶν ἡ σωτηρία = its whole welfare depends; the laws are the line before",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1360b10",
+  "i": 75,
+  "w": "them is concerned with happiness",
+  "rule": "R4",
+  "why": "τῶν ἐναντίων = against it, after αἵ τε προτροπαί; 65 + 8/20 of 25",
+  "settled": true,
+  "free": false,
+  "better": {
+   "i": 66,
+   "w": "all advice to do things",
+   "why": "75 is the last word of its own phrase; αἵ τε προτροπαὶ καὶ αἱ ἀποτροπαί, most of the line, begins here"
+  }
+ },
+ {
+  "n": "1360b30",
+  "i": 292,
+  "w": "As we have already ascertained",
+  "rule": "R1",
+  "why": "ὁμοίως is spread over \"As we have already ... so now\"; mostly this line's own words, so no R7",
+  "settled": true,
+  "free": true,
+  "better": null
+ },
+ {
+  "n": "1361b30",
+  "i": 1345,
+  "w": "or if he is not",
+  "rule": "R7",
+  "why": "ὤν = is, then \"not free from disease\" is μὴ ἄνοσος of the line before; μηδὲ ἰσχυρός follows",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1362a15",
+  "i": 4,
+  "w": "what our aims future or",
+  "rule": "R1",
+  "why": "ὧν δεῖ στοχάζεσθαι = what our aims should be; \"plain\" is the next line's φανερόν",
+  "settled": true,
+  "free": false,
+  "better": {
+   "i": 0,
+   "w": "It is now plain what",
+   "why": "the line opens the chapter, and only the next line's φανερόν stands before; the first number belongs at the first word"
+  }
+ },
+ {
+  "n": "1363a15",
+  "i": 1051,
+  "w": "the Corinthians conceived themselves to",
+  "rule": "R1",
+  "why": "ὑπέλαβον Κορίνθιοι = the Corinthians conceived themselves; only \"to be insulted\" is earlier",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1363a20",
+  "i": 1119,
+  "w": "this will include the things",
+  "rule": "R1",
+  "why": "new sentence; προαιροῦνται is merged in the clause before, which renders τὰ προαιρετά",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1363a25",
+  "i": 1199,
+  "w": "if it is as men",
+  "rule": "R2",
+  "why": "ἐὰν ὡς βούλονται = if it is as men wish",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1363b20",
+  "i": 264,
+  "w": "for then the larger number",
+  "rule": "R5",
+  "why": "ἀγαθὸν εἶναι closes the sentence, with over eight earlier words after it; ὑπερέχει γάρ is here",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1364b10",
+  "i": 1422,
+  "w": "each science being authoritative in",
+  "rule": "R2",
+  "why": "αὑτῆς ἑκάστη = each science, its own sphere; only \"being authoritative\" between is earlier",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1364b20",
+  "i": 1600,
+  "w": "either absolutely or in virtue",
+  "rule": "R7",
+  "why": "ὑπάρχον = attaches, then \"to better men\" is the line before; ἢ ἁπλῶς follows",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1364b30",
+  "i": 1765,
+  "w": "least desire to bring about",
+  "rule": "R2",
+  "why": "ἧττον = least desire to bring about, the verb supplied with it",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1365b20",
+  "i": 2885,
+  "w": "when we are speaking for",
+  "rule": "R7",
+  "why": "φέρειν = base, then \"our arguments\" is the line before; ἐν τῷ προτρέπειν follows",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1366a1",
+  "i": 223,
+  "w": "the constitution in which one",
+  "rule": "R3",
+  "why": "217 + 4/11 of 16",
+  "settled": true,
+  "free": false,
+  "better": {
+   "i": 219,
+   "w": "the word implies is the",
+   "why": "τοὔνομα, the line's first word, is here; the fraction parts \"is\" from its noun"
+  }
+ },
+ {
+  "n": "1366a20",
+  "i": 493,
+  "w": "the means and methods by",
+  "rule": "R1",
+  "why": "διὰ τίνων τε καὶ πῶς; own and earlier words after it are even, so no R7",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1366b20",
+  "i": 445,
+  "w": "Prudence is that virtue of",
+  "rule": "R5",
+  "why": "τἀναντία alone closes the sentence, with ten earlier words after it",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1367a5",
+  "i": 779,
+  "w": "not oneself and services done",
+  "rule": "R1",
+  "why": "μὴ περὶ αὑτόν = not oneself",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1367a30",
+  "i": 1105,
+  "w": "of what it specially admires",
+  "rule": "R2",
+  "why": "ἐπαινουμένων = of what it specially admires",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1367b15",
+  "i": 1500,
+  "w": "they are better and nobler",
+  "rule": "R1",
+  "why": "ἐπὶ τὸ βέλτιον καὶ τὸ κάλλιον; \"than the appropriate ones\" completes the comparative",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1368b15",
+  "i": 182,
+  "w": "the bad quality or qualities",
+  "rule": "R1",
+  "why": "ἢ μίαν ἢ πλείους = quality or qualities; the sentence is recast",
+  "settled": true,
+  "free": true,
+  "better": null
+ },
+ {
+  "n": "1368b30",
+  "i": 389,
+  "w": "out of all the aims",
+  "rule": "R4",
+  "why": "πόσα καὶ ποῖα comes after σκεπτέον and τούτων; 380 + 6/29 of 45, which is also where τούτων begins",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1369a30",
+  "i": 847,
+  "w": "are important e g the",
+  "rule": "R2",
+  "why": "διοίσει τι = are important; the colon stops R7",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1369b5",
+  "i": 984,
+  "w": "Those things happen through compulsion",
+  "rule": "R1",
+  "why": "βίᾳ δὲ ὅσα opens the sentence",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1369b25",
+  "i": 1243,
+  "w": "the exchange of a greater",
+  "rule": "R1",
+  "why": "μείζονος ἐλάττονος μετάληψιν = the exchange of a greater evil for a less",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1370b15",
+  "i": 677,
+  "w": "Some pleasant feeling is associated",
+  "rule": "R5",
+  "why": "ἧττον alone closes the sentence, with over eight earlier words after it",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1370b20",
+  "i": 740,
+  "w": "or doing any little thing",
+  "rule": "R1",
+  "why": "καὶ ποιοῦντές τι = or doing any little thing",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1371a20",
+  "i": 1209,
+  "w": "of goodness a thing that",
+  "rule": "R7",
+  "why": "αὐτῷ = himself, then \"as the possessor\" is ὑπάρχειν of the line before; τὸ ἀγαθόν follows",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1372a5",
+  "i": 21,
+  "w": "in which they do it",
+  "rule": "R5",
+  "why": "four closing words, λέγωμεν νῦν put first; 12 + 3/7 of 22",
+  "settled": true,
+  "free": false,
+  "better": {
+   "i": 26,
+   "w": "and the persons to whom",
+   "why": "21 falls inside πῶς ἔχοντες of the line before; καὶ τίνας is here"
+  }
+ },
+ {
+  "n": "1372b20",
+  "i": 876,
+  "w": "that you want necessaries as",
+  "rule": "R1",
+  "why": "ὡς ἀναγκαίου = that you want necessaries",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1373a15",
+  "i": 1427,
+  "w": "something fine and pleasant in",
+  "rule": "R1",
+  "why": "τὸ ἡδὺ καὶ τὸ καλόν = something fine and pleasant",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1373a30",
+  "i": 1688,
+  "w": "eatables are concerned or things",
+  "rule": "R1",
+  "why": "ἐδώδιμα = eatables",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1373a35",
+  "i": 1755,
+  "w": "outrages done to the women",
+  "rule": "R1",
+  "why": "οἰκείων ὕβρεις = outrages ... in his household; only the women are the line before",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1373b20",
+  "i": 228,
+  "w": "been divided into two classes",
+  "rule": "R4",
+  "why": "ἕνα τῶν κοινωνούντων comes after ἃ δεῖ πράττειν; 215 + 7/16 of 30",
+  "settled": true,
+  "free": false,
+  "better": {
+   "i": 240,
+   "w": "some one of its members",
+   "why": "228 falls inside \"have been divided\", ὥρισται of the line before; ἕνα τῶν κοινωνούντων is here"
+  }
+ },
+ {
+  "n": "1373b35",
+  "i": 445,
+  "w": "either understand and intend the",
+  "rule": "R1",
+  "why": "the pairs are reversed: ἑκόντος καὶ εἰδότος comes first",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1374a5",
+  "i": 585,
+  "w": "that he has encroached but",
+  "rule": "R7",
+  "why": "τι = the object, then \"stolen not being consecrated\" is the line before; ἢ ἐπεργάσασθαι follows",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1374a20",
+  "i": 804,
+  "w": "We have now discussed the",
+  "rule": "R1",
+  "why": "εἴρηται, among the first three words, comes first; \"the kind about which\" is not a majority, so no R7",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1374b5",
+  "i": 1111,
+  "w": "and it must make us",
+  "rule": "R6",
+  "why": "ἁμαρτήματα/ἀδικήματα follow μὴ τοῦ ἴσου ἀξιοῦν = make us distinguish; back to the clause start",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1375a20",
+  "i": 530,
+  "w": "-So much then for the",
+  "rule": "R1",
+  "why": "ἄν has no English; περὶ μὲν οὖν = so much, then, for",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1375b1",
+  "i": 176,
+  "w": "to-day or yesterday they are",
+  "rule": "R3",
+  "why": "156 + 14/23 of 33",
+  "settled": true,
+  "free": false,
+  "better": {
+   "i": 174,
+   "w": "Not of to-day or yesterday",
+   "why": "176 falls inside the phrase; the verse and the Greek line both begin here"
+  }
+ },
+ {
+  "n": "1376a20",
+  "i": 978,
+  "w": "and that probabilities are never",
+  "rule": "R7",
+  "why": "after τὰ εἰκότα most words to \"court\" are οὐκ ἔστιν ἐξαπατῆσαι of the line before",
+  "settled": true,
+  "free": false,
+  "better": {
+   "i": 970,
+   "w": "probabilities cannot be bribed to",
+   "why": "τὰ εἰκότα ἐπὶ ἀργυρίῳ, half the line, is rendered here and the move leaves it behind"
+  }
+ },
+ {
+  "n": "1376b5",
+  "i": 1220,
+  "w": "of those who have signed",
+  "rule": "R4",
+  "why": "ἢ φυλάττοντες comes last; 1208 + 7/14 of 24",
+  "settled": true,
+  "free": false,
+  "better": {
+   "i": 1226,
+   "w": "or have the custody of",
+   "why": "1220 falls on οἱ ἐπιγεγραμμένοι of the line before; ἢ φυλάττοντες is here"
+  }
+ },
+ {
+  "n": "1376b20",
+  "i": 1424,
+  "w": "the duty of the judge",
+  "rule": "R1",
+  "why": "δικαίου ἐστὶ βραβευτὴς ὁ δικαστής = the duty of the judge as umpire is to decide what is just",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1376b30",
+  "i": 1560,
+  "w": "the judges or not and",
+  "rule": "R2",
+  "why": "κριταῖς = the judges",
+  "settled": true,
+  "free": false,
+  "better": null
+ },
+ {
+  "n": "1377a25",
+  "i": 2078,
+  "w": "in a case where you",
+  "rule": "R7",
+  "why": "αὐτόν = you yourself, then \"were unwilling to accept an oath\" is the line before; ὑπὲρ ὧν follows",
+  "settled": true,
+  "free": false,
+  "better": null
+ }
+]
