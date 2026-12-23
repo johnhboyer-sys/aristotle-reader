@@ -1,0 +1,941 @@
+[
+ {
+  "n": "1354a1",
+  "i": 0,
+  "w": "Rhetoric is a counterpart",
+  "rule": "R3",
+  "why": "fraction 0, sentence opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354a5",
+  "i": 46,
+  "w": "a certain point",
+  "rule": "R1",
+  "why": "τινός = a certain point; \"up to\" is μέχρι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354a10",
+  "i": 115,
+  "w": "chance; and such an",
+  "rule": "R7",
+  "why": "\"possible to examine the reason\" is this line's, but most words up to \"others by\" are the line before's; αὐτομάτου = chance",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354a15",
+  "i": 178,
+  "w": "which are the body",
+  "rule": "R1",
+  "why": "ὅπερ ἐστὶ σῶμα = which are the body",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354a20",
+  "i": 237,
+  "w": "especially those that",
+  "rule": "R1",
+  "why": "καὶ μάλιστα = especially",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354a25",
+  "i": 300,
+  "w": "to arouse him",
+  "rule": "R1",
+  "why": "προάγοντας = to arouse",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354a30",
+  "i": 367,
+  "w": "has not laid down",
+  "rule": "R2",
+  "why": "διώρικεν = has laid down a ruling",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354b1",
+  "i": 445,
+  "w": "sense, capable of",
+  "rule": "R3",
+  "why": "30/37 of First (393) to number (456)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354b5",
+  "i": 494,
+  "w": "most important of all",
+  "rule": "R1",
+  "why": "μέγιστον = most important",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354b10",
+  "i": 549,
+  "w": "so that they are",
+  "rule": "R1",
+  "why": "ὥστε = so that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354b15",
+  "i": 620,
+  "w": "be left to",
+  "rule": "R2",
+  "why": "καταλείπειν τοῖς κριταῖς = be left to the judges; all this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354b20",
+  "i": 697,
+  "w": "how to put",
+  "rule": "R1",
+  "why": "πλὴν ὅπως = how to put",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354b25",
+  "i": 752,
+  "w": "than that of",
+  "rule": "R7",
+  "why": "οὔσης = is, then \"nobler and more worthy of a statesman\" is the line before's; ἢ τῆς = than that of",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1354b30",
+  "i": 830,
+  "w": "decide upon their own",
+  "rule": "R1",
+  "why": "περὶ οἰκείων κρίνει = decide upon their own affairs",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a1",
+  "i": 903,
+  "w": "not give a real",
+  "rule": "R3",
+  "why": "17/20 of for (873) to decision (907)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a5",
+  "i": 962,
+  "w": "proof is a sort",
+  "rule": "R1",
+  "why": "πίστις ἀπόδειξίς τις = proof is a sort of demonstration",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a10",
+  "i": 1034,
+  "w": "it is clear",
+  "rule": "R7",
+  "why": "μέρους τινός = of one of its parts, then \"to consider ... manner\" is the line before's; δῆλον = it is clear",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a15",
+  "i": 1095,
+  "w": "come under the purview",
+  "rule": "R1",
+  "why": "τῆς αὐτῆς ἐστι ... ἰδεῖν = come under the purview of the same",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a20",
+  "i": 1165,
+  "w": "and have rather inclined",
+  "rule": "R1",
+  "why": "καὶ διότι μᾶλλον ἀπονενεύκασι = and have rather inclined",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a25",
+  "i": 1218,
+  "w": "we possessed the most",
+  "rule": "R1",
+  "why": "ἔχοιμεν = we possessed; \"even if\" is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a30",
+  "i": 1281,
+  "w": "the orator should be",
+  "rule": "R6",
+  "why": "δεῖ δύνασθαι = the orator should be able; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355a35",
+  "i": 1352,
+  "w": "for both are equally",
+  "rule": "R7",
+  "why": "\"of all the arts prove opposites\" and \"Dialectic\" render the line before; then ὁμοίως γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355b1",
+  "i": 1410,
+  "w": "the body, but not",
+  "rule": "R3",
+  "why": "11/17 of Besides (1389) to concerned (1420)",
+  "free": false,
+  "objection": {
+   "i": 1403,
+   "w": "to defend oneself with",
+   "why": "βοηθεῖν ἑαυτῷ = to defend oneself; the fraction falls inside \"with the help of the body\", which is σώματι of the line before"
+  }
+ },
+ {
+  "n": "1355b5",
+  "i": 1465,
+  "w": "virtue, and above all",
+  "rule": "R2",
+  "why": "ἀρετῆς = virtue",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355b10",
+  "i": 1532,
+  "w": "and further, that",
+  "rule": "R1",
+  "why": "καὶ ὅτι = and further, that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355b15",
+  "i": 1602,
+  "w": "It is further evident",
+  "rule": "R1",
+  "why": "πρὸς δὲ τούτοις = further",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355b20",
+  "i": 1673,
+  "w": "rhetoricians; but in",
+  "rule": "R2",
+  "why": "ῥήτωρ = rhetoricians",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355b25",
+  "i": 0,
+  "w": "Rhetoric then may be",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355b30",
+  "i": 54,
+  "w": "the properties of magnitudes",
+  "rule": "R1",
+  "why": "πάθη τοῖς μεγέθεσι = the properties of magnitudes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1355b35",
+  "i": 112,
+  "w": "As for proofs",
+  "rule": "R1",
+  "why": "τῶν δὲ πίστεων = As for proofs",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356a1",
+  "i": 178,
+  "w": "Now the proofs",
+  "rule": "R3",
+  "why": "fraction 0, sentence opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356a5",
+  "i": 231,
+  "w": "moral character when his",
+  "rule": "R1",
+  "why": "τοῦ ἤθους = moral character; \"by\" is διά of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356a10",
+  "i": 298,
+  "w": "any preconceived idea",
+  "rule": "R2",
+  "why": "προδεδοξάσθαι = any preconceived idea",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356a15",
+  "i": 369,
+  "w": "for the judgements we",
+  "rule": "R6",
+  "why": "οὐ γὰρ ὁμοίως ἀποδίδομεν; clause opens with this line's words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356a20",
+  "i": 434,
+  "w": "we establish the true",
+  "rule": "R1",
+  "why": "δείξωμεν = we establish, among the first three words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356a25",
+  "i": 495,
+  "w": "and the manner in",
+  "rule": "R2",
+  "why": "καὶ πῶς = and the manner",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356a30",
+  "i": 550,
+  "w": "and partly from other",
+  "rule": "R1",
+  "why": "τὰ δὲ καὶ δι' ἄλλας = and partly from other",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356a35",
+  "i": 610,
+  "w": "these arts and their",
+  "rule": "R4",
+  "why": "πρὸς ἀλλήλας = mutual relations, after εἴρηται σχεδὸν ἱκανῶς; 9/14 of We (600) to relations (615)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356b1",
+  "i": 630,
+  "w": "of argument, induction",
+  "rule": "R3",
+  "why": "13/27 of But (616) to Rhetoric (645)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356b5",
+  "i": 668,
+  "w": "a rhetorical syllogism",
+  "rule": "R1",
+  "why": "ῥητορικὸν συλλογισμόν = a rhetorical syllogism",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356b10",
+  "i": 718,
+  "w": "from the Analytics",
+  "rule": "R2",
+  "why": "ἐκ τῶν Ἀναλυτικῶν = from the Analytics",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356b15",
+  "i": 766,
+  "w": "that such is",
+  "rule": "R1",
+  "why": "ὅτι οὕτως ἔχει = that such is the rule",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356b20",
+  "i": 827,
+  "w": "for what has been",
+  "rule": "R7",
+  "why": "ῥητορείας = Rhetoric, then \"enjoys both these advantages\" is the line before's; καθάπερ γάρ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356b25",
+  "i": 881,
+  "w": "those which depend upon",
+  "rule": "R2",
+  "why": "οἱ ἐνθυμηματικοί = those which depend upon enthymemes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356b30",
+  "i": 948,
+  "w": "by propositions that are",
+  "rule": "R2",
+  "why": "διὰ τοιούτων = by propositions that are convincing",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1356b35",
+  "i": 1040,
+  "w": "It is the same",
+  "rule": "R2",
+  "why": "καθάπερ καὶ ἡ διαλεκτική = It is the same with Dialectic",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357a1",
+  "i": 1078,
+  "w": "are common subjects",
+  "rule": "R3",
+  "why": "25/29 of which (1046) to deliberation (1082)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357a5",
+  "i": 1137,
+  "w": "which seem to admit",
+  "rule": "R2",
+  "why": "φαινομένων ἐνδέχεσθαι = which seem to admit",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357a10",
+  "i": 1205,
+  "w": "because it is not",
+  "rule": "R1",
+  "why": "διὰ τὸ μὴ εἶναι = because it is not",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357a15",
+  "i": 1269,
+  "w": "generally speaking, be other",
+  "rule": "R1",
+  "why": "ὡς τὰ πολλά = generally speaking",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357a20",
+  "i": 1344,
+  "w": "it is enough",
+  "rule": "R1",
+  "why": "ἱκανὸν γάρ = it is enough",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357a25",
+  "i": 1413,
+  "w": "our deliberation and examination",
+  "rule": "R1",
+  "why": "βουλεύονται καὶ σκοποῦσι = our deliberation and examination",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357a30",
+  "i": 1468,
+  "w": "it is evident that",
+  "rule": "R1",
+  "why": "φανερὸν ὅτι = it is evident that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357a35",
+  "i": 1526,
+  "w": "however unreservedly, as",
+  "rule": "R1",
+  "why": "ἁπλῶς δέ = however unreservedly; \"not\" is οὐχ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357b1",
+  "i": 1555,
+  "w": "it is probable as",
+  "rule": "R3",
+  "why": "31/38 of For (1515) to particular (1563)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357b5",
+  "i": 1593,
+  "w": "have no distinguishing name",
+  "rule": "R2",
+  "why": "ἐστι κατὰ τὴν διαφοράν = have (no) distinguishing (name)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357b10",
+  "i": 1654,
+  "w": "same meaning",
+  "rule": "R5",
+  "why": "three words close the sentence, nine of the line before's follow; 8/11 of for (1644) to conclusion (1657)",
+  "free": false,
+  "objection": {
+   "i": 1658,
+   "w": "Among signs, some",
+   "why": "the fraction falls inside \"the same meaning\", the line before's; the rest of the line (ἔστιν δὲ τῶν σημείων) starts at Among"
+  }
+ },
+ {
+  "n": "1357b15",
+  "i": 1716,
+  "w": "one were to say",
+  "rule": "R1",
+  "why": "τις εἴπειεν = one were to say",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357b20",
+  "i": 1807,
+  "w": "even if the fact",
+  "rule": "R1",
+  "why": "κἂν ἀληθὲς ᾖ = even if the fact be true, moved ahead of τοῦτο",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357b25",
+  "i": 1871,
+  "w": "while others cannot",
+  "rule": "R5",
+  "why": "three words close the sentence, the line before's English follows; 37/40 of We (1833) to cannot (1873)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357b30",
+  "i": 1933,
+  "w": "but one of them",
+  "rule": "R6",
+  "why": "δὲ θάτερον = but one of them; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1357b35",
+  "i": 1998,
+  "w": "reason, however, for asking",
+  "rule": "R2",
+  "why": "εἰ διὰ τοῦτο αἰτεῖ = reason for asking; only πω (yet) is late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a1",
+  "i": 2032,
+  "w": "We have now stated",
+  "rule": "R3",
+  "why": "fraction 0, sentence opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a5",
+  "i": 2075,
+  "w": "belong to Rhetoric",
+  "rule": "R1",
+  "why": "ἐστι κατὰ τὴν ῥητορικήν = belong to Rhetoric",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a10",
+  "i": 2128,
+  "w": "this will be clearer",
+  "rule": "R1",
+  "why": "ἔσται τὸ λεγόμενον = this will be",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a15",
+  "i": 2179,
+  "w": "which will furnish",
+  "rule": "R1",
+  "why": "ἔσται ἐκ τούτου = which will; only μᾶλλον (equally) is late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a20",
+  "i": 2237,
+  "w": "and there are propositions",
+  "rule": "R1",
+  "why": "καὶ περὶ τούτων ἄλλαι = and there are propositions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a25",
+  "i": 2319,
+  "w": "For if once",
+  "rule": "R1",
+  "why": "ἂν γάρ = For if",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a30",
+  "i": 2379,
+  "w": "the specific and universal",
+  "rule": "R1",
+  "why": "τά τε εἴδη = the specific; only \"enthymemes\" is late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358a35",
+  "i": 2441,
+  "w": "their elements and propositions",
+  "rule": "R1",
+  "why": "τὰ στοιχεῖα = their elements",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358b1",
+  "i": 31,
+  "w": "and the person",
+  "rule": "R3",
+  "why": "12/28 of For (15) to refers (52)",
+  "free": false,
+  "objection": {
+   "i": 25,
+   "w": "the subject of which",
+   "why": "περὶ οὗ λέγει = the subject of which he treats opens the line; the fraction skips it whole"
+  }
+ },
+ {
+  "n": "1358b5",
+  "i": 93,
+  "w": "the dicast, of things",
+  "rule": "R1",
+  "why": "ὁ δὲ ... ὁ δικαστής = the dicast",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358b10",
+  "i": 138,
+  "w": "who speak in the",
+  "rule": "R1",
+  "why": "κοινῇ δημηγοροῦντες = who speak in the assembly",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358b15",
+  "i": 203,
+  "w": "to the forensic",
+  "rule": "R7",
+  "why": "\"whether he exhorts or dissuades\" (5 words), then \"always advises about things to come\" (6) is the line before's; τῷ δὲ δικαζομένῳ follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358b20",
+  "i": 272,
+  "w": "or of the future",
+  "rule": "R1",
+  "why": "καὶ τὰ μέλλοντα = or of the future",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358b25",
+  "i": 339,
+  "w": "such as justice and",
+  "rule": "R1",
+  "why": "ἢ δίκαιον = such as justice; the line before's words after it are only half",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358b30",
+  "i": 408,
+  "w": "the end which each",
+  "rule": "R2",
+  "why": "ἑκάστοις τέλος = the end which each has",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1358b35",
+  "i": 487,
+  "w": "or is dissuading",
+  "rule": "R1",
+  "why": "ἢ ... ἀποτρέπουσιν = or is dissuading",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359a1",
+  "i": 535,
+  "w": "what is expedient or",
+  "rule": "R3",
+  "why": "10/45 of Similarly (521) to lived (585)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359a5",
+  "i": 586,
+  "w": "To him such a",
+  "rule": "R1",
+  "why": "τούτῳ δέ = To him",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359a10",
+  "i": 643,
+  "w": "is a syllogism composed",
+  "rule": "R1",
+  "why": "συλλογισμός ἐστι = is a syllogism",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359a15",
+  "i": 702,
+  "w": "to have in readiness",
+  "rule": "R1",
+  "why": "ἔχειν προτάσεις = to have propositions; ἐπιδεικτικῷ is merged in \"each of the three kinds\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359a20",
+  "i": 757,
+  "w": "whether good or bad",
+  "rule": "R1",
+  "why": "τὸ ἀγαθὸν ἢ τὸ κακόν = whether good or bad; only μικρόν (small) is late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359a25",
+  "i": 818,
+  "w": "or less good",
+  "rule": "R2",
+  "why": "ἀγαθὸν ἢ ἔλαττον = or less good",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359a30",
+  "i": 0,
+  "w": "We must first ascertain",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359a35",
+  "i": 72,
+  "w": "for they include certain",
+  "rule": "R1",
+  "why": "ἔστιν γάρ = for they include",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b1",
+  "i": 134,
+  "w": "limited to finding out",
+  "rule": "R3",
+  "why": "3/13 of for (130) to perform (148)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b5",
+  "i": 150,
+  "w": "there is no need",
+  "rule": "R1",
+  "why": "οὐ δεῖ = there is no need; after the earlier lines' words only διὰ τό (since) is left, so no R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b10",
+  "i": 231,
+  "w": "of analytical science",
+  "rule": "R1",
+  "why": "ἔκ τε τῆς ἀναλυτικῆς = of analytical science",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b15",
+  "i": 287,
+  "w": "in thus altering their",
+  "rule": "R6",
+  "why": "ἐπισκευάζων = altering their character; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b20",
+  "i": 346,
+  "w": "men deliberate and deliberative",
+  "rule": "R4",
+  "why": "οἱ συμβουλεύοντες comes after τὰ μέγιστα; 10/19 of Now (334) to number (355)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b25",
+  "i": 390,
+  "w": "the nature and extent",
+  "rule": "R1",
+  "why": "τίνες καὶ πόσαι = the nature and extent",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b30",
+  "i": 461,
+  "w": "expenses. Of these things",
+  "rule": "R2",
+  "why": "δαπανημάτων = expenses",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1359b35",
+  "i": 528,
+  "w": "become; of what",
+  "rule": "R2",
+  "why": "ὑπάρξαι = become",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360a1",
+  "i": 603,
+  "w": "regard to the weaker",
+  "rule": "R3",
+  "why": "24/40 of These (555) to own (634)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360a5",
+  "i": 674,
+  "w": "for similar results",
+  "rule": "R5",
+  "why": "ἀποβαίνουσιν = the results, one word, with nineteen earlier words after it; next clause ἀπὸ γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360a10",
+  "i": 736,
+  "w": "it may be increased",
+  "rule": "R2",
+  "why": "προστεθῇ = it may be increased",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360a15",
+  "i": 796,
+  "w": "contracts and agreements may",
+  "rule": "R1",
+  "why": "συνθῆκαι καὶ συμβολαί = contracts and agreements; πρὸς τούτους (with those) is late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360a20",
+  "i": 879,
+  "w": "the safety of the",
+  "rule": "R1",
+  "why": "ἡ σωτηρία τῆς πόλεως = the safety of the State",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360a25",
+  "i": 952,
+  "w": "strained to excess",
+  "rule": "R7",
+  "why": "φθείρονται = are ruined, then \"by being relaxed or\" is the line before's; ἐπιτεινόμεναι = strained",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360a30",
+  "i": 1012,
+  "w": "the likeness of a",
+  "rule": "R2",
+  "why": "μυκτῆρα δοκεῖν εἶναι = the likeness of a nose",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360a35",
+  "i": 1085,
+  "w": "since they help us",
+  "rule": "R6",
+  "why": "γὰρ λαβεῖν ἔστιν = since they help us to understand; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1360b1",
+  "i": 1124,
+  "w": "deliberative orator must be",
+  "rule": "R3",
+  "why": "10/15 of Such (1113) to informed (1129)",
+  "free": false,
+  "objection": null
+ }
+]
