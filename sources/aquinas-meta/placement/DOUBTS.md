@@ -2,7 +2,7 @@
 
 Written by `tools/doubts.py` from the placement files; do not edit by hand. The bar shows where the line's English begins.
 
-Every line, start, paragraph, and reference listed here was read a second time by one reader on 23 December 2026. The Ross lines, the starts, and the references stand as they were; one digression, nn. 1203–1222, was given a single range of lines. Two rules settled the starts that could go two ways: where Aquinas gives one pointer when he announces a part and another when he comes to it, the second is followed (997a25, 1005a31, 1011b15, 1060b28, 1061a10), and a distinct prefatory remark goes under the heading for the whole part, by the owner’s provisional ruling. If that ruling is taken back, every start whose reason names it moves up to its parent’s place.
+Every line, start, paragraph, and reference listed here was read a second time by one reader on 23 December 2026. The Ross lines, the starts, and the references stand as they were; one digression, nn. 1203–1222, was given a single range of lines. Two rules settled the starts that could go two ways: where Aquinas gives one pointer when he announces a part and another when he comes to it, the second is followed (997a25, 1005a31, 1011b15, 1060b28, 1061a10), and a distinct prefatory remark goes under the heading for the whole part, as the owner has ruled. Many of these starts are doubtful only because Aquinas himself takes the remark into the first member (“Dicit ergo primo …”); if the ruling is not meant to reach that case, they move up to their parent’s place.
 
 ## Ross’s lines marked low (57)
 

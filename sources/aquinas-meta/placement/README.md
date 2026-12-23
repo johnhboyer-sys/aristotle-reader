@@ -46,7 +46,7 @@ Of the paragraphs that are more than one line apart, twenty are one digression, 
 ## What was settled on rereading
 
 - **Two cues for one part.** In five places Aquinas announces a part with one phrase and opens it with another (997a25, 1005a31, 1011b15, 1060b28, 1061a10). The second is followed, since he expounds from there.
-- **A distinct prefatory remark** goes under the heading for the whole part, and “First argument” begins after it, as the owner has ruled provisionally. It is the reason for most of the starts marked medium, and each says so. If the ruling is taken back, those starts move up to their parent's place.
+- **A distinct prefatory remark** goes under the heading for the whole part, and “First argument” begins after it, as the owner has ruled. It is the reason for most of the starts marked medium, and each says so, because Aquinas often takes the remark into the first member himself (“Dicit ergo primo …”). Whether the ruling reaches that case is still to be asked; if not, those starts move up to their parent's place. His other ruling, that no parts of our own are added, is the provisional one; the 40 passages with no part are listed in `DIVISION.md` and `DOUBTS.md`.
 - **Digressions** are given the lines they answer or explain, marked `back` where that is earlier than the paragraph before. The De anima files do it otherwise: there a paragraph may not go back, and one digression has no lines. The page will want one rule for both.
 - Nn. 1203–1222 were given one range, 1027a30 to 1027b14.
 - Six lectures and the lectures after them put the break in Ross at different words. The later one was followed.
