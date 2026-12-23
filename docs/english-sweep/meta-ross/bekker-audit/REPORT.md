@@ -44,8 +44,8 @@ These readers had the counting rule too, so check 3 does not test the rule itsel
 | 53 of 1,267 | 9 of 222 | 8 of 57 | 1 of 23 | 9 of 118 | 22 of 155 | 102 of 1,842 |
 
 - **R3**: all nine are places where both blind readers objected and agreed within two words, so their word stands, as John ordered: 982a1, 986a1, 999b1, 1003b1, 1005b1, 1021b1,
-  1030b1, 1051b1, 1069a1. In none did both object and differ. Seven more had one objector and the third with it; they are on the page. R3 drew no objection from the blind readers on the other 208.
-- **R1** goes wrong mostly where R7 should have moved it (23 of 53) and a link hid that. **R7** goes wrong mostly where a link gave the line's own word to the line before.
+  1030b1, 1051b1, 1069a1. In none did both object and differ. Seven more had one objector and the third with it; they are on the page. R3 drew no objection from the blind readers on the other 208 of the 224 column starts.
+- **R1** goes wrong mostly where R7 should have moved it (23 of 53). When **R7** is overturned, the number mostly goes back to the line's first words (all 22 were not looked into one by one).
 
 ## Every stop or only the full stop
 
@@ -58,7 +58,7 @@ quotation mark or bracket, which the shared code does not.
 1. **R5 with three or four closing words.** Eleven lines: 984b15, 986b10, 988a20, 989a15, 997b30, 1009b25, 1058a5, 1059a35, 1064a15, 1073a5, 1090b20. In all eleven the fraction falls
    inside the line before's English, three to seven words short of the next clause. No reader here objected. 986b10 and 1059a35 are on the page as samples.
 2. **A line that opens a chapter.** Where Ross puts other words first, R1 leaves the chapter's first words before its first number: 993a11 (11 words), 1073a14 (18), 1086b14 (4), on the page; also
-   1031a15, 1041a6 and 1045b27 (3 each), not on it. At 993a11 and 1086b14 all three readers wanted the chapter's first word; at 1073a14 two wanted a word near it.
+   1031a15, 1041a6 and 1045b27 (3 each), not on it. At 993a11 and 1086b14 all three readers wanted the chapter's first word; at 1073a14 two wanted word 11, "But we must not ignore".
 
 ## What the site cannot show yet
 
