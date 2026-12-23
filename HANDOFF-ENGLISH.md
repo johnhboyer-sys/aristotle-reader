@@ -168,11 +168,11 @@ not deployed. Files: `docs/english-sweep/da-smith/`.
 **The Bekker numbers are our own, all 489 (2026-12-23).** Every one was read again by
 John's R1-R7, and the places from the print are gone. `REPORT.md` in
 `docs/english-sweep/da-smith/bekker-audit/` has the counts and the test of the print.
-John is ruling on ten at https://claude.ai/artifact/4VWTnJCA8wWrGFaubb6d9p. His answers
-go in `johns-answers.json` there, six so far. 421a1, 422a1, 427b1 and 435a1 are open and
-stand at the rules' word. To put in more: add them to that file in the shape the page
-saves, and run `apply_audit.py` from the repo root. It writes `anchors.yaml` and the gloss
-map. `bekker.py` is superseded; do not run it again.
+John ruled on the ten in doubt (`johns-answers.json`): the readers' word on seven, the
+rules' on two, his own on 408a20. `apply_audit.py`, from the repo root, writes
+`anchors.yaml` and the gloss map from the audit and his answers. `bekker.py` is
+superseded; do not run it again. Open with him: whether a raised dot and a question mark
+end a Greek sentence. It would move six more numbers here by over two words (REPORT.md).
 
 **Tested on a copy of main, not released (2026-12-23).** With the rules' word on all ten:
 `build:public` passed (7,563 pages, 414,629 links, 0 broken), only De anima's data changed
