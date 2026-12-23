@@ -1,5 +1,4 @@
-"""Reading packs: python3 -I packs.py draft|read|outside [share ...]. draft -> pack-<share>.txt; read (after out-<share>.json) -> read-<share>.txt;
-outside (after merge.py) -> outside/items-<share>.txt, with the joined wording, for a model of another family."""
+"""Reading packs: python3 -I packs.py draft|read [share ...]. draft -> pack-<share>.txt; read (after out-<share>.json) -> read-<share>.txt."""
 import json
 import sys
 from pathlib import Path
@@ -24,8 +23,6 @@ def main(kind, names):
         c = {}
         for f in H.glob('out-*.json') if kind == 'read' else []:
             c.update({(e['work'], e['id']): e['c'] for e in json.load(open(f, encoding='utf-8'))})
-        if kind == 'outside':
-            c = {(e['work'], e['id']): e['new'] for e in json.load(open(H / 'headings.json', encoding='utf-8'))}
         out, tree = [], {}
         for h in items:
             w = h['work']
@@ -57,8 +54,7 @@ def main(kind, names):
                                   *(['below: ' + ' | '.join(say(m) for m in kids)] if kids else []),
                                   f'announced ({n["said"]}): {n["la"]}',
                                   f'Latin: {text[:1300]}{" …" if len(text) > 1300 else ""}']))
-        f = H / {'draft': f'pack-{name}.txt', 'read': f'read-{name}.txt', 'outside': f'outside/items-{name}.txt'}[kind]
-        f.parent.mkdir(exist_ok=True)
+        f = H / f'{"pack" if kind == "draft" else "read"}-{name}.txt'
         f.write_text('\n\n'.join(out) + '\n', encoding='utf-8')
         print(f.name, len(items), f.stat().st_size)
 

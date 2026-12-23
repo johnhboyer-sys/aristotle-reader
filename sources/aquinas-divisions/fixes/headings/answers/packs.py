@@ -1,5 +1,6 @@
-"""Packs that show a whole section: python3 -I packs.py draft|read [share ...]. draft -> pack-<share>.txt, every short heading (../short/headings.json);
-read (after out-<share>.json) -> read-<share>.txt, only the headings changed, with nothing said of what they were or why.
+"""Packs that show a whole section: python3 -I packs.py draft|read|outside [share ...]. draft -> pack-<share>.txt, every short heading (../short/headings.json);
+read (after out-<share>.json) -> read-<share>.txt, only the headings changed, with nothing said of what they were or why;
+outside (after merge.py) -> outside/items-<share>.txt, every heading as it now stands, for a model of another family.
 
 A section is a parent with all the parts under it, and its Latin runs to the end of the last of them, since the end decides what a heading may say.
 """
@@ -49,6 +50,8 @@ def main(kind, names):
             chg = {(e['work'], e['id']): e['new'] for e in json.load(open(H / f'out-{name}.json', encoding='utf-8')) if e['do'] == 'change'}
             c |= chg
             items = [h for h in items if (h['work'], h['id']) in chg]
+        if kind == 'outside':
+            c = {(h['work'], h['id']): h['new'] for h in json.load(open(H / 'headings.json', encoding='utf-8'))}
         want, works, fams = {(h['work'], h['id']) for h in items}, {}, {}
         for h in items:
             w = works.setdefault(h['work'], Work(h['work']))
@@ -81,7 +84,7 @@ def main(kind, names):
             out.append('\n'.join(L))
         if seen != len(items):
             sys.exit(f'{name}: {seen} shown of {len(items)}')
-        f = H / f'{"pack" if kind == "draft" else "read"}-{name}.txt'
+        f = H / {'draft': f'pack-{name}.txt', 'read': f'read-{name}.txt', 'outside': f'outside/items-{name}.txt'}[kind]
         f.write_text('\n\n'.join(out) + '\n', encoding='utf-8')
         print(f.name, len(items), 'headings', len(fams), 'sections', f.stat().st_size)
 
