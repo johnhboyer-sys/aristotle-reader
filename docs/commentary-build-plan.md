@@ -115,7 +115,7 @@ The texts session's `aquinas_lecture.py` writes D's own shape (`commentary-B-L.j
 - `/DA/commentary/`: the list of commentators and what each covers. `/DA/commentary/aquinas/`: the contents. Their layout is `[views]`; until then `/DA/commentary/aquinas/` sends the reader to lecture I.1.
 - `/DA/commentary/aquinas/division/`: the whole division, one address a part. `/DA/commentary/chapter/3-5/`: what each commentator says on a chapter. `[views]`
 - In a page: `#n-443` for a paragraph, `#402a4` for a line, the form the reader already uses. The page keeps the hash in step with scrolling by `replaceState`, as `Reader.svelte` does.
-- Settings are not in the address: languages, layout and Levels are saved as the reader saves its own.
+- Settings are not in the address: languages and layout are saved as the reader saves its own.
 
 **In (ruled, John, 2026-12-23).** The word "Commentary" by the chapter number, one link a chapter. It opens a drawer to pick a commentator and does not go straight to one: from the bottom on a phone, a small box under the link on a laptop. It lists the commentators who have something on that chapter, and each name opens what he says on the chapter's first line. Drawn on the views session's page 1: https://claude.ai/artifact/F81PjNbr9bgWN7guCAQMH3. The work's page gets a "Commentary" section in the place where the Categories lists the Isagoge.
 
@@ -190,7 +190,7 @@ Each begins with a test that fails. "D checks" are the 82 results of `accept2.js
 | 2 | Types, converter and gates, on lect. I.1 and II.16 | A copy of each file with one thing broken (a start word changed, a paragraph dropped, Smith cut twice, a part missing) must be refused, one test a rule. Then: converted and drawn back, both equal D's data | rulings 5 and 7 `[John]`, for lect. I.1 only |
 | 3 | Emit: `commentaries.json`, `index.json`, unit files | A `--public` run writes no commentary; a private run writes exactly the units held. A run that finds no source fails, never writes an empty list | 2 |
 | 4 | The route, text only: every paragraph and Aristotle's lines in the static HTML | With scripts off, lect. II.16 shows all twelve paragraphs in both languages and lines 419b4–33. With the flag off the route does not exist and the sitemap does not name it | 1, 3 |
-| 5 | The lecture page as D has it: bar, strip, both layouts, language switches, the contents with the open lecture's division, phone sheets | The D checks for Aquinas, at 1440, 1024, 390 and 375, all failing on the plain page | 4; rulings 1, 3, 4 and page 2b `[John]`; 2 is ruled (§8) |
+| 5 | The lecture page as D has it: bar, strip, both layouts, language switches, the contents with the open lecture's division, phone sheets | The D checks for Aquinas, at 1440, 1024, 390 and 375, all failing on the plain page | 4; rulings 3, 4 and page 2b `[John]`; 1 and 2 are ruled (§8) |
 | 6 | Moving about: next and previous, Go to line, the hash, the way back to the reader | D-L6 and D-L3 on real pages; a line in a lecture not held says so; Back returns to the place left | 5 |
 | 7 | Night mode and the reader's saved text settings | D-N1 to D-N3; text size set in the reader is the size here | 5 |
 | 8 | All the lectures | `aquinas_check.py` on every unit; 874 paragraphs, each once; 56 units. D-L2 and D-L4 on the ten deepest lectures, since lect. II.16 is not the worst | `[texts]` |
@@ -227,11 +227,11 @@ Brought into line on 2026-12-22: colours, night mode and its button, reading fac
 
 Each question's page, and what is ruled so far: `HANDOFF-COMMENTARY.md`, "Waiting on John".
 
-**Ruled, 2026-12-23.** The contents indent every level. In the text, on a wide screen, levels are told by typeface: levels 1–3 bold, 4–6 italic, 7–9 sans, flush left, each with its own mark only, not the whole path. The phone keeps the whole path. D shows neither yet; step 5 builds them. Its tests: in lect. II.16 no two levels look alike and none is indented in the text; in the contents each level stands further in than the one above it.
+**Ruled, 2026-12-23.** The contents show all the parts of the open lecture (ruling 1, "For 3, a") and indent every level; D's Levels buttons A to D go. In the text, on a wide screen, levels are told by typeface: levels 1–3 bold, 4–6 italic, 7–9 sans, flush left, each with its own mark only, not the whole path. The phone keeps the whole path. D shows neither yet; step 5 builds them. Its tests: in lect. II.16 no two levels look alike and none is indented in the text; in the contents all 18 parts are listed and each level stands further in than the one above it.
 
 **Waiting for the views session's page 2b:** how several headings in a row are set, as the six before 419b4. John: "let's have it be elegant. The opening looked like a pileup." Step 5 does not start its headings before he has chosen.
 
-Before step 5: (1) all the parts of the open lecture in the contents, or only the way down; (3) red; (4) the lecture's heading; and page 2b. Before step 2: (5) the unused draft English of Aquinas, deleted or kept; (7) lect. I.1's headings. Before step 10: what the link does where a chapter has only one commentator (§3); (6) itself is ruled.
+Before step 5: (3) red; (4) the lecture's heading; and page 2b. Before step 2: (5) the unused draft English of Aquinas, deleted or kept; (7) lect. I.1's headings. Before step 10: what the link does where a chapter has only one commentator (§3); (6) itself is ruled.
 
 Before release: which commentators, and when; where a reader reports a mistake in an AI translation (the decisions doc assumed GitHub issues; the site's support page would do); and the texts themselves, which he has not read through.
 

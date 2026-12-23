@@ -34,13 +34,13 @@ Since 2026-12-23 each question has a page of its own (John: "For each, I need a 
 
 **Ruled**
 
+- **1. The contents** (2026-12-23, "For 3, a"): all the parts of the open lecture. D's Levels buttons go.
 - **Depth in the contents** (2026-12-23): every level indented. "indent works best for rail, not so well for the main reader. There, use formatting to help distinguish levels."
 - **2. Levels in the text, on the laptop** (2026-12-23): by typeface, B on the views session's page: bold, then italic, then sans, three levels to each, all flush left, with only the heading's own mark before it and not the whole path. "I went with B but let's have it be elegant. The opening looked like a pileup." The sizes are in that session's `app.css`, `[data-depth=face]`. **How stacked headings are set** (six stand before 419b4) waits for its page 2b. The phone keeps the whole path before each heading.
 - **6. The way in from the reader** (2026-12-23): the word "Commentary" by the chapter number, opening a drawer to pick a commentator (a small box under the link on a laptop), not one commentary directly. "Yeah but it might need to change once we add more commentators": the list must be able to grow, and he looks at it again then (plan §3).
 
 **Open**
 
-- **1 (page 3). The contents**: all the parts of the open lecture, or only the way down to the part being read. I recommend all the parts. https://claude.ai/artifact/Nf9iTEsUUtuQyHytgSFDae
 - **3 (page 6). Red**: headings and lemmata red, both black, or only the lemmata red. I recommend black, by his rule of 12 November for the reader. https://claude.ai/artifact/Bj4btFxEwyCVdSVR7H9XUd
 - **4 (page 7). The lecture's heading** in the site's Oswald. I recommend yes. https://claude.ai/artifact/8cTtPf97ZyLeSQto3fcdXX
 - **5 (page 8). The unused draft English of Aquinas** in D's data. I recommend deleting it. https://claude.ai/artifact/G5u55Nyw78T3dkCnanX3Cd
