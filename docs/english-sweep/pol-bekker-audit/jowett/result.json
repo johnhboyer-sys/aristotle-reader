@@ -38,12 +38,12 @@ false
 "i": 52,
 "words": "which embraces all the rest aims",
 "rule": "R4",
-"how": "third",
-"why": "τοῦ κυριωτάτου πάντων = 'and at the highest good' (67), after the line's other English; 32/44 of words 0-71",
+"how": "again",
+"why": "καὶ τοῦ κυριωτάτου πάντων = 'and at the highest good', after most of the line's English; 32/44 of words 0-71",
 "better": {
 "i": 45,
-"w": "which is the highest of",
-"why": "ἡ πασῶν κυριωτάτη is this line's and its English opens the clause here; 52 falls in the middle of it"
+"w": "which is the highest",
+"why": "ἡ πασῶν κυριωτάτη, the bulk of this line, starts here; 'embraces' is already the next line's περιέχουσα"
 },
 "readers": [
 52,
@@ -80,12 +80,12 @@ false
 "n": "1252a10",
 "chapter": "1.1",
 "greek_chapter": "1.1",
-"g": 90,
-"i": 90,
-"words": "they differ not in kind but",
+"g": 89,
+"i": 89,
+"words": "that they differ not in kind",
 "rule": "R1",
-"how": "two",
-"why": "διαφέρειν = they differ; R7 fails, only 'For example' of this line would follow",
+"how": "again",
+"why": "διαφέρειν = differ, stepping back over 'that they'",
 "better": null,
 "readers": [
 90,
@@ -105,7 +105,7 @@ false
 "script_full_stop_rule": "R1",
 "sent": [],
 "greek": "διαφέρειν ἀλλ' οὐκ εἴδει τούτων ἕκαστον, οἷον ἂν μὲν",
-"at": "they differ, not in kind, but only in"
+"at": "that they differ, not in kind, but only"
 },
 {
 "n": "1252a15",
@@ -145,9 +145,9 @@ false
 "g": 243,
 "i": 243,
 "words": "parts of the whole We must",
-"rule": "R2",
-"how": "two",
-"why": "μόρια τοῦ παντός; 'least' is the line before",
+"rule": "R1",
+"how": "again",
+"why": "μόρια τοῦ παντός",
 "better": null,
 "readers": [
 243,
@@ -208,13 +208,9 @@ false
 "i": 82,
 "words": "an image of themselves and of",
 "rule": "R1",
-"how": "third",
-"why": "οἷον αὐτό, τοιοῦτον = an image of themselves; καταλιπεῖν is only the fourth word",
-"better": {
-"i": 78,
-"w": "to leave behind them an",
-"why": "καταλιπεῖν is this line's too, so the line's English begins with this phrase"
-},
+"how": "again, third",
+"why": "οἷον αὐτό, τοιοῦτον ... ἕτερον = an image of themselves; most of the line's English (natural ruler and subject) follows",
+"better": null,
 "readers": [
 82,
 82
@@ -535,9 +531,9 @@ false
 "g": 1029,
 "i": 739,
 "words": "and man is the only animal",
-"rule": "R6",
-"how": "two",
-"why": "μόνον ἄνθρωπος; clause opens with 'and' = δέ",
+"rule": "R1",
+"how": "again",
+"why": "δὲ μόνον ἄνθρωπος ἔχει; five closing words, so not R5",
 "better": null,
 "readers": [
 739,
@@ -850,7 +846,7 @@ false
 "i": 234,
 "words": "as I was saying at the",
 "rule": "R2",
-"how": "two",
+"how": "again",
 "why": "καθάπερ εἴπομεν ἀρχόμενοι; only four earlier words follow",
 "better": null,
 "readers": [
@@ -880,9 +876,9 @@ false
 "g": 1759,
 "i": 27,
 "words": "live well or indeed live at",
-"rule": "R1",
-"how": "third",
-"why": "ζῆν καὶ εὖ ζῆν; seven own words against six earlier ones ('unless ... necessaries'), so no R7",
+"rule": "R2",
+"how": "again",
+"why": "καὶ ζῆν καὶ εὖ ζῆν; seven own words against six earlier ones, so R7 does not move it",
 "better": null,
 "readers": [
 27,
@@ -1357,8 +1353,8 @@ false
 "i": 535,
 "words": "inferiors that they should be under",
 "rule": "R4",
-"how": "third",
-"why": "ἄρχεσθαι ταύτην τὴν ἀρχήν (536) comes after εἴπερ καὶ τοῖς εἰρημένοις; 37/45 of words 482-545",
+"how": "again",
+"why": "ἄρχεσθαι ταύτην τὴν ἀρχήν comes after 'as for all inferiors' (εἴπερ καὶ τοῖς εἰρημένοις); 37/45 of 482-545",
 "better": null,
 "readers": [
 536,
@@ -1395,8 +1391,8 @@ false
 "i": 605,
 "words": "for both with their bodies minister",
 "rule": "R6",
-"how": "third",
-"why": "πρὸς τἀναγκαῖα τῷ σώματι = with their bodies ... the needs of life; clause opens with γάρ and ἀμφοῖν",
+"how": "again",
+"why": "ἡ γὰρ πρὸς τἀναγκαῖα τῷ σώματι; the clause opens here",
 "better": null,
 "readers": [
 605,
@@ -1830,9 +1826,9 @@ false
 "g": 3548,
 "i": 594,
 "words": "for the interests of part and",
-"rule": "R6",
-"how": "third",
-"why": "αὐτὸ συμφέρει = the interests ... are the same; clause opens with γάρ",
+"rule": "R1",
+"how": "again",
+"why": "γὰρ αὐτὸ συμφέρει",
 "better": null,
 "readers": [
 594,
@@ -2034,8 +2030,8 @@ false
 "i": 322,
 "words": "Enough of the distinction between master",
 "rule": "R1",
-"how": "unsettled",
-"why": "the line is only τρόπον, which has no word of its own; τοῦτον διωρίσθω τὸν τρόπον is all in 'Enough', so nothing fixes the start",
+"how": "again, third",
+"why": "τοῦτον τὸν τρόπον with διωρίσθω = Enough of; the line has no further clause, so R5 and R7 have nowhere to move it",
 "better": null,
 "readers": [
 322,
@@ -2469,12 +2465,12 @@ false
 "n": "1256b20",
 "chapter": "1.8",
 "greek_chapter": "1.8",
-"g": 4667,
-"i": 724,
-"words": "and for the provision of clothing",
-"rule": "R6",
-"how": "third",
-"why": "ἐσθὴς = clothing; the clause opens with καὶ and γίνηται (the provision of)",
+"g": 4672,
+"i": 729,
+"words": "clothing and various instruments Now if",
+"rule": "R1",
+"how": "again",
+"why": "καὶ ἐσθὴς καὶ ἄλλα ὄργανα; 'for the provision of' is βοηθείας ἕνεκεν ἵνα",
 "better": null,
 "readers": [
 724,
@@ -2496,7 +2492,7 @@ false
 "script elsewhere"
 ],
 "greek": "καὶ ἐσθὴς καὶ ἄλλα ὄργανα γίνηται ἐξ αὐτῶν. εἰ οὖν ἡ",
-"at": "and for the provision of clothing and various"
+"at": "clothing and various instruments. Now if nature makes"
 },
 {
 "n": "1256b25",
@@ -2536,9 +2532,9 @@ false
 "g": 4805,
 "i": 862,
 "words": "for the community of the family",
-"rule": "R2",
-"how": "two",
-"why": "εἰς κοινωνίαν",
+"rule": "R1",
+"how": "again",
+"why": "εἰς κοινωνίαν πόλεως",
 "better": null,
 "readers": [
 862,
@@ -2789,8 +2785,8 @@ false
 "i": 332,
 "words": "among barbarous nations who exchange with",
 "rule": "R1",
-"how": "third",
-"why": "βαρβαρικῶν ἐθνῶν = among barbarous nations; starting from 'barter' (ἀλλαγήν), R7 leads here too",
+"how": "again",
+"why": "βαρβαρικῶν ἐθνῶν; 'is still practiced' is ἔτι ποιεῖ of the line before",
 "better": null,
 "readers": [
 332,
@@ -3132,8 +3128,8 @@ false
 "i": 987,
 "words": "The source of the confusion is",
 "rule": "R1",
-"how": "two",
-"why": "αἴτιον = The source",
+"how": "again",
+"why": "αἴτιον δέ opens the sentence",
 "better": null,
 "readers": [
 987,
@@ -3320,8 +3316,8 @@ false
 "i": 19,
 "words": "of the manager of a household",
 "rule": "R1",
-"how": "third",
-"why": "οἰκονομικοῦ = of the manager of a household; the clause opens with πότερον of the line before, so no R6",
+"how": "again, third",
+"why": "οἰκονομικοῦ = of the manager of a household; the clause opens with Whether (πότερον, line before), so no R6",
 "better": null,
 "readers": [
 16,
@@ -3400,8 +3396,8 @@ false
 "i": 160,
 "words": "of a household must have health",
 "rule": "R1",
-"how": "two",
-"why": "κατὰ τὴν οἰκίαν = of a household; words of the line before after it are only half",
+"how": "again",
+"why": "κατὰ τὴν οἰκίαν; own and earlier words are even up to 'health'",
 "better": null,
 "readers": [
 160,
@@ -3623,9 +3619,9 @@ false
 "g": 6850,
 "i": 132,
 "words": "which may be useful to man",
-"rule": "R2",
-"how": "two",
-"why": "ὅσων ἔστι τυγχάνειν βοηθείας = which may be useful",
+"rule": "R1",
+"how": "again",
+"why": "ὅσων ἔστι τυγχάνειν βοηθείας",
 "better": null,
 "readers": [
 132,
@@ -3748,8 +3744,8 @@ false
 "i": 395,
 "words": "Works have been written upon these",
 "rule": "R1",
-"how": "two",
-"why": "γεγραμμένα = Works have been written",
+"how": "again",
+"why": "γεγραμμένα περὶ τούτων",
 "better": null,
 "readers": [
 395,
@@ -4128,9 +4124,9 @@ false
 "g": 7741,
 "i": 179,
 "words": "the female is of this kind",
-"rule": "R1",
-"how": "third",
-"why": "τὸ θῆλυ = the female; 'to' is πρὸς of the line before; earlier words after it only equal its own, so no R7",
+"rule": "R2",
+"how": "again",
+"why": "τὸ θῆλυ τοῦτον ἔχει τὸν τρόπον; six words, so not R5, and own and earlier words after it are even",
 "better": null,
 "readers": [
 179,
@@ -4476,9 +4472,9 @@ false
 "g": 8397,
 "i": 557,
 "words": "of them Clearly then moral virtue",
-"rule": "R1",
-"how": "two",
-"why": "αὐτοῖς = of them",
+"rule": "R2",
+"how": "again",
+"why": "αὐτοῖς = of them; no earlier words follow, so neither R5 nor R7",
 "better": null,
 "readers": [
 557,
@@ -4864,8 +4860,8 @@ false
 "i": 93,
 "words": "all the constitutions with which we",
 "rule": "R1",
-"how": "third",
-"why": "ταύτας τὰς ὑπαρχούσας = all the constitutions; 'because' is διὰ τὸ of the line before",
+"how": "again",
+"why": "ταύτας τὰς νῦν ὑπαρχούσας is in place, only καλῶς ἔχειν ('faulty') is late",
 "better": null,
 "readers": [
 93,
@@ -5931,8 +5927,8 @@ false
 "i": 526,
 "words": "unlawful loves homicides will happen more",
 "rule": "R4",
-"how": "third",
-"why": "ἐπὶ τούτων ἀναγκαῖον συμβαίνειν comes after the list; 518 + round(7/15 × 17)",
+"how": "again",
+"why": "ἐπὶ τούτων ἀναγκαῖον συμβαίνειν = will happen amongst those, after the examples; 7/15 of words 518-534",
 "better": null,
 "readers": [
 526,
@@ -6378,8 +6374,8 @@ false
 "i": 587,
 "words": "money and other such objects in",
 "rule": "R2",
-"how": "two",
-"why": "ἕκαστον τῶν τοιούτων = money and other such objects",
+"how": "again",
+"why": "ἕκαστον τῶν τοιούτων; only 'in a measure' follows from earlier",
 "better": null,
 "readers": [
 587,
@@ -6471,8 +6467,8 @@ false
 "i": 752,
 "words": "convictions for perjury flatteries of rich",
 "rule": "R4",
-"how": "third",
-"why": "κοινὴν εἶναι τὴν οὐσίαν comes last, at 'possession of private property'; 715 + round(31/49 × 59)",
+"how": "again",
+"why": "κοινὴν εἶναι τὴν οὐσίαν = possession of private property, last in the sentence; 31/49 of words 715-773",
 "better": null,
 "readers": [
 752,
@@ -7296,8 +7292,8 @@ false
 "i": 321,
 "words": "or some other huge site if",
 "rule": "R1",
-"how": "two",
-"why": "ἤ τινος ἄλλης",
+"how": "again",
+"why": "ἤ τινος ἄλλης ἀπεράντου",
 "better": null,
 "readers": [
 321,
@@ -7420,8 +7416,8 @@ false
 "i": 570,
 "words": "For liberality and temperance are the",
 "rule": "R6",
-"how": "third",
-"why": "εἰσὶν = are; the clause before it is αὗται of the same line",
+"how": "again",
+"why": "εἰσὶν ἕξεις αἱρεταί from 'are'; the clause before it is mostly αὗται = liberality and temperance",
 "better": null,
 "readers": [
 570,
@@ -7449,13 +7445,17 @@ false
 "n": "1265a40",
 "chapter": "2.6",
 "greek_chapter": "2.6",
-"g": 4544,
+"g": 4549,
+"i": 636,
+"words": "unlimited and he thinks that it",
+"rule": "R7",
+"how": "again, third",
+"why": "τὴν τεκνοποιίαν = the population (2 words), then is to remain = ἀφεῖναι of the line before (3 words); ἀόριστον follows",
+"better": {
 "i": 631,
-"words": "the population is to remain unlimited",
-"rule": "R1",
-"how": "third",
-"why": "τὴν τεκνοποιίαν = the population; only 'is to remain' is the line before, too little for R7",
-"better": null,
+"w": "the population is to",
+"why": "the line's very first words, at a clause start; 636 splits 'to remain unlimited'"
+},
 "readers": [
 631,
 631
@@ -7476,7 +7476,7 @@ false
 "script elsewhere"
 ],
 "greek": "τὴν τεκνοποιίαν ἀόριστον ὡς ἱκανῶς ἀνομαλισθησομένην",
-"at": "the population is to remain unlimited, and he"
+"at": "unlimited, and he thinks that it will be"
 },
 {
 "n": "1265b1",
@@ -7517,8 +7517,8 @@ false
 "i": 717,
 "words": "whether few or many would get",
 "rule": "R1",
-"how": "third",
-"why": "ἐάν τ' = whether, the earliest of the first three words",
+"how": "again, third",
+"why": "μηδὲν ἔχειν is late, but the third word ἐάν τ' = whether stands in place and opens the line's English",
 "better": null,
 "readers": [
 717,
@@ -7648,9 +7648,9 @@ false
 "g": 4827,
 "i": 914,
 "words": "will the good management of a",
-"rule": "R1",
-"how": "two",
-"why": "συμφέρει πρὸς οἰκονομίαν = will good management be promoted",
+"rule": "R2",
+"how": "again",
+"why": "συμφέρει πρὸς οἰκονομίαν = will the good management of a household be promoted; fewer than eight earlier words follow",
 "better": null,
 "readers": [
 914,
@@ -7803,9 +7803,9 @@ false
 "g": 5071,
 "i": 1158,
 "words": "the constitution is better which is",
-"rule": "R1",
-"how": "third",
-"why": "πολιτεία is the earliest of the first three words",
+"rule": "R2",
+"how": "again",
+"why": "πλειόνων συγκειμένη πολιτεία βελτίων; the earliest of these words is 'constitution'",
 "better": null,
 "readers": [
 1158,
@@ -7992,8 +7992,8 @@ false
 "i": 29,
 "words": "else has introduced such novelties as",
 "rule": "R1",
-"how": "third",
-"why": "ἄλλος κεκαινοτόμηκεν = else has introduced, before γυναῖκας",
+"how": "again",
+"why": "ἄλλος κεκαινοτόμηκεν; only γυναῖκας is late",
 "better": null,
 "readers": [
 29,
@@ -8118,8 +8118,8 @@ false
 "i": 212,
 "words": "the amount of property should also",
 "rule": "R1",
-"how": "third",
-"why": "πλῆθος = the amount; only 'of property' after it is the line before, too little for R7",
+"how": "again",
+"why": "πλῆθος = the amount; 'of property' alone is earlier",
 "better": null,
 "readers": [
 216,
@@ -8151,8 +8151,8 @@ false
 "i": 269,
 "words": "That the equalization of property exercises",
 "rule": "R6",
-"how": "third",
-"why": "τινὰ δύναμιν = an influence; the clause before it is mostly ἡ τῆς οὐσίας ὁμαλότης of the same line",
+"how": "again",
+"why": "τινὰ δύναμιν = an influence; the clause before it is mostly ἡ τῆς οὐσίας ὁμαλότης",
 "better": null,
 "readers": [
 269,
@@ -9230,8 +9230,8 @@ false
 "i": 805,
 "words": "is the law to be commended",
 "rule": "R1",
-"how": "third",
-"why": "ἔχει νόμος = is the law",
+"how": "again",
+"why": "ἔχει νόμος; own and earlier words are even up to 'commended'",
 "better": null,
 "readers": [
 805,
@@ -9577,8 +9577,8 @@ false
 "i": 1460,
 "words": "habit of lightly changing the laws",
 "rule": "R4",
-"how": "two",
-"why": "βέλτιον μικρόν comes after τὸ δ' ἐθίζειν εὐχερῶς λύειν in English; 2/26 of words 1458-1485",
+"how": "again",
+"why": "τὸ μὲν βέλτιον μικρόν = when the advantage is small, after the habit clause; 2/26 of words 1458-1485",
 "better": null,
 "readers": [
 1460,
@@ -9731,9 +9731,9 @@ false
 "g": 8550,
 "i": 117,
 "words": "Nothing however of this kind has",
-"rule": "R1",
-"how": "two",
-"why": "οὐδέν πω τοιοῦτον = Nothing of this kind",
+"rule": "R2",
+"how": "again",
+"why": "οὐδέν πω τοιοῦτον συμβέβηκεν",
 "better": null,
 "readers": [
 117,
@@ -9949,9 +9949,13 @@ false
 "i": 459,
 "words": "to the love either of men",
 "rule": "R4",
-"how": "two",
-"why": "or of women comes after all ... are prone; 453 + 7/17 of 15 words",
-"better": null,
+"how": "again",
+"why": "ἢ πρὸς τὴν τῶν γυναικῶν = or of women, after 'all ... are prone'; 7/17 of words 453-467",
+"better": {
+"i": 465,
+"w": "or of women This",
+"why": "'to the love either of men' is the line before; the line's own first words are 'or of women'"
+},
 "readers": [
 459,
 459
@@ -10168,12 +10172,12 @@ false
 "i": 787,
 "words": "holds up to shame the sale",
 "rule": "R4",
-"how": "third",
-"why": "πωλεῖν τὴν ὑπάρχουσαν comes after 'rightly holds up to shame'; 782 + round(4/20 × 26)",
+"how": "again, third",
+"why": "πωλεῖν τὴν ὑπάρχουσαν = the sale of an inheritance, after most of the line's English; 4/20 of words 782 to 807",
 "better": {
 "i": 783,
 "w": "although the legislator rightly",
-"why": "the whole clause is this line's (ἐποίησεν οὐ καλόν, ὀρθῶς ποιήσας); the fraction cuts it in the middle"
+"why": "the clause start, and all its words down to 'the sale' are this line's; 787 cuts the subject from its verb"
 },
 "readers": [
 787,
@@ -10555,8 +10559,8 @@ false
 "i": 1460,
 "words": "run away from the law into",
 "rule": "R1",
-"how": "two",
-"why": "ἀποδιδράσκοντας = run away",
+"how": "again",
+"why": "ἀποδιδράσκοντας",
 "better": null,
 "readers": [
 1460,
@@ -10742,9 +10746,9 @@ false
 "g": 10164,
 "i": 1731,
 "words": "or are not an advantage to",
-"rule": "R1",
-"how": "third",
-"why": "ἢ μὴ βέλτιον = or are not an advantage",
+"rule": "R2",
+"how": "again",
+"why": "ἢ μὴ βέλτιον = or are not an advantage; only 'to states' is earlier",
 "better": null,
 "readers": [
 1731,
@@ -10838,8 +10842,8 @@ false
 "i": 1899,
 "words": "For the very poor can scarcely",
 "rule": "R6",
-"how": "two",
-"why": "οὐ ῥᾴδιον τοῖς λίαν πένησιν; clause opens with this line's words",
+"how": "again",
+"why": "γὰρ οὐ ῥᾴδιον τοῖς λίαν πένησιν; the clause opens with this line's words",
 "better": null,
 "readers": [
 1899,
@@ -11438,8 +11442,8 @@ false
 "i": 699,
 "words": "It is no proof of the",
 "rule": "R1",
-"how": "third",
-"why": "οὐδὲν σημεῖον = It is no proof, before τὸν δῆμον",
+"how": "again",
+"why": "οὐδὲν σημεῖον is among the first three words and stands first",
 "better": null,
 "readers": [
 699,
@@ -11596,9 +11600,9 @@ false
 "g": 11583,
 "i": 970,
 "words": "the Cretans have no foreign dominions",
-"rule": "R1",
-"how": "two",
-"why": "κοινωνοῦσιν οἱ Κρῆτες = the Cretans have",
+"rule": "R2",
+"how": "again",
+"why": "ἀρχῆς κοινωνοῦσιν οἱ Κρῆτες; the clause ends at a comma in Greek, so not R5, and the English sentence ends before the earlier words",
 "better": null,
 "readers": [
 970,
@@ -11655,12 +11659,12 @@ false
 "n": "1272b30",
 "chapter": "2.11",
 "greek_chapter": "2.11",
-"g": 11686,
-"i": 55,
-"words": "of the Carthaginian institutions are excellent",
+"g": 11687,
+"i": 56,
+"words": "the Carthaginian institutions are excellent The",
 "rule": "R2",
-"how": "third",
-"why": "(παρ') αὐτοῖς = of the Carthaginian; too few words between for R5",
+"how": "again",
+"why": "αὐτοῖς = Carthaginian, with its article; only 'excellent' is left after it, so no R7",
 "better": null,
 "readers": [
 55,
@@ -11682,7 +11686,7 @@ false
 "script elsewhere"
 ],
 "greek": "αὐτοῖς καλῶς· σημεῖον δὲ πολιτείας συντεταγμένης τὸ τὸν",
-"at": "of the Carthaginian institutions are excellent The superiority"
+"at": "the Carthaginian institutions are excellent The superiority of"
 },
 {
 "n": "1272b35",
@@ -12004,8 +12008,8 @@ false
 "i": 679,
 "words": "the chiefs of the state deem",
 "rule": "R1",
-"how": "two",
-"why": "τὸ κύριον = the chiefs of the state",
+"how": "again",
+"why": "(τὸ) κύριον = the chiefs of the state",
 "better": null,
 "readers": [
 679,
@@ -12511,12 +12515,12 @@ false
 "n": "1274a30",
 "chapter": "2.12",
 "greek_chapter": "2.12",
-"g": 13168,
-"i": 510,
-"words": "as Charondas was of Zaleucus But",
-"rule": "R2",
-"how": "third",
-"why": "δὲ Χαρώνδαν = as Charondas was",
+"g": 13173,
+"i": 515,
+"words": "But their account is quite inconsistent",
+"rule": "R7",
+"how": "again, third",
+"why": "as Charondas is the line's, was of Zaleucus is the line before; ἀλλὰ ταῦτα follows",
 "better": null,
 "readers": [
 510,
@@ -12538,7 +12542,7 @@ false
 "script elsewhere"
 ],
 "greek": "δὲ Χαρώνδαν. ἀλλὰ ταῦτα μὲν λέγουσιν ἀσκεπτότερον τῶν",
-"at": "as Charondas was of Zaleucus. But their account"
+"at": "But their account is quite inconsistent with chronology."
 },
 {
 "n": "1274a35",
@@ -12860,8 +12864,8 @@ false
 "i": 85,
 "words": "made up of many parts these",
 "rule": "R1",
-"how": "two",
-"why": "συνεστώτων ἐκ πολλῶν = made up of many",
+"how": "again",
+"why": "συνεστώτων ἐκ πολλῶν μορίων",
 "better": null,
 "readers": [
 85,
@@ -12918,12 +12922,12 @@ false
 "n": "1275a5",
 "chapter": "3.1",
 "greek_chapter": "3.1",
-"g": 139,
-"i": 139,
-"words": "not be a citizen in an",
-"rule": "R1",
-"how": "two",
-"why": "οὐκ ἔστι πολίτης; only 'in an oligarchy' stands between, so no R5 or R7",
+"g": 137,
+"i": 137,
+"words": "will often not be a citizen",
+"rule": "R2",
+"how": "again",
+"why": "οὐκ ἔστι = will not be; 'often' alone is πολλάκις of the line before",
 "better": null,
 "readers": [
 139,
@@ -12943,7 +12947,7 @@ false
 "script_full_stop_rule": "R1",
 "sent": [],
 "greek": "οὐκ ἔστι πολίτης. τοὺς μὲν οὖν ἄλλως πως τυγχάνοντας",
-"at": "not be a citizen in an oligarchy. Leaving"
+"at": "will often not be a citizen in an"
 },
 {
 "n": "1275a10",
@@ -13015,8 +13019,8 @@ false
 "i": 380,
 "words": "such exception can be taken and",
 "rule": "R1",
-"how": "third",
-"why": "τοιοῦτον ἔγκλημα = such exception; 'against whom no' is μηδὲν ἔχοντα of the line before",
+"how": "again, third",
+"why": "τοιοῦτον ἔγκλημα = such exception; only περὶ τῶν (about) stands earlier",
 "better": null,
 "readers": [
 380,
@@ -13238,8 +13242,8 @@ false
 "i": 748,
 "words": "it is the holder of a",
 "rule": "R1",
-"how": "third",
-"why": "ἐστι = it is, the earliest of the line's first words, and ὁ κατὰ τὴν ἀρχὴν ὡρισμένος follows at once; only δικαστής comes late, so no R4",
+"how": "again",
+"why": "ἐστι = it is, and ὁ κατὰ τὴν ἀρχὴν ὡρισμένος follows; only καὶ δικαστής is late",
 "better": null,
 "readers": [
 755,
@@ -13497,8 +13501,8 @@ false
 "i": 113,
 "words": "and then the acts of the",
 "rule": "R4",
-"how": "two",
-"why": "πόλεως = of the state comes after the democracy's acts; 98 + round(10/28 × 43), which is also the clause start",
+"how": "again",
+"why": "τῆς πόλεως = of the state, after 'of the democracy will be'; 10/28 of words 98-140",
 "better": null,
 "readers": [
 113,
@@ -13623,8 +13627,8 @@ false
 "i": 332,
 "words": "shall we say that while the",
 "rule": "R1",
-"how": "third",
-"why": "πότερον = the question form 'shall we say', answered by 'Or shall we say'; 'Again' is ἀλλά of the line before",
+"how": "again",
+"why": "πότερον = the question 'shall', then ἕως ἂν ᾖ = while",
 "better": null,
 "readers": [
 332,
@@ -13779,9 +13783,9 @@ false
 "g": 1709,
 "i": 548,
 "words": "It is quite another question whether",
-"rule": "R6",
-"how": "third",
-"why": "λόγος ἕτερος = quite another question, earliest of the line's first words, at the head of its clause; no next sentence in the chapter for R5",
+"rule": "R1",
+"how": "again",
+"why": "λόγος ἕτερος is among the first three words and stands first",
 "better": null,
 "readers": [
 564,
@@ -14013,7 +14017,7 @@ false
 "i": 330,
 "words": "the good state all the citizens",
 "rule": "R2",
-"how": "two",
+"how": "again",
 "why": "τῇ σπουδαίᾳ πόλει; 'in' is ἐν of the line before",
 "better": null,
 "readers": [
@@ -14077,8 +14081,8 @@ false
 "i": 487,
 "words": "the good ruler is a good",
 "rule": "R1",
-"how": "two",
-"why": "σπουδαῖον with its article",
+"how": "again",
+"why": "σπουδαῖον = good, with its article",
 "better": null,
 "readers": [
 487,
@@ -14259,12 +14263,12 @@ false
 "n": "1277b5",
 "chapter": "3.4",
 "greek_chapter": "3.4",
-"g": 2628,
-"i": 898,
-"words": "the good citizen ought not to",
-"rule": "R1",
-"how": "third",
-"why": "πολίτην τὸν ἀγαθὸν = the good citizen, and μανθάνειν = to learn; the earlier line's words are about half of the stretch, not most",
+"g": 2639,
+"i": 909,
+"words": "except for their own occasional use",
+"rule": "R7",
+"how": "again",
+"why": "from 'the good citizen' on, 'ought not' and 'the crafts of inferiors' outnumber this line's words; the number goes after them",
 "better": null,
 "readers": [
 898,
@@ -14286,7 +14290,7 @@ false
 "differ"
 ],
 "greek": "πολίτην τὸν ἀγαθὸν μανθάνειν, εἰ μή ποτε χρείας χάριν",
-"at": "the good citizen ought not to learn the"
+"at": "except for their own occasional use; if they"
 },
 {
 "n": "1277b10",
@@ -14394,8 +14398,8 @@ false
 "i": 1202,
 "words": "for the duty of the one",
 "rule": "R6",
-"how": "third",
-"why": "κτᾶσθαι = to acquire; the clause opens with γάρ and ἔργον ἐστίν of this line",
+"how": "again",
+"why": "κτᾶσθαι = to acquire; the clause opens with this line's γάρ and ἔργον",
 "better": null,
 "readers": [
 1202,
@@ -14427,8 +14431,8 @@ false
 "i": 1267,
 "words": "the flute-player or user of the",
 "rule": "R2",
-"how": "two",
-"why": "αὐλητὴς = the flute-player; no gap for R5",
+"how": "again",
+"why": "αὐλητὴς ὁ χρώμενος",
 "better": null,
 "readers": [
 1267,
@@ -14520,8 +14524,8 @@ false
 "i": 150,
 "words": "who are citizens absolutely but children",
 "rule": "R1",
-"how": "third",
-"why": "οἱ μὲν ἁπλῶς = who are citizens absolutely",
+"how": "again",
+"why": "οἱ μὲν ἁπλῶς",
 "better": null,
 "readers": [
 150,
@@ -14708,13 +14712,17 @@ false
 "n": "1278a35",
 "chapter": "3.5",
 "greek_chapter": "3.5",
-"g": 3555,
-"i": 513,
-"words": "as is evident there are different",
-"rule": "R4",
-"how": "third",
-"why": "εἴδη πλείω πολίτου comes after 'Hence, as is evident' = φανερὸν ἐκ τούτων; 1/27 of words 512 to 545",
-"better": null,
+"g": 3558,
+"i": 516,
+"words": "there are different kinds of citizens",
+"rule": "R6",
+"how": "again, third",
+"why": "εἴδη πλείω = different kinds; the clause opens at there are",
+"better": {
+"i": 512,
+"w": "Hence as is evident",
+"why": "Hence = μὲν οὖν and as is evident = φανερὸν ἐκ τούτων, both this line's; the new paragraph starts here"
+},
 "readers": [
 513,
 516
@@ -14741,7 +14749,7 @@ false
 "objection"
 ],
 "greek": "μὲν οὖν εἴδη πλείω πολίτου, φανερὸν ἐκ τούτων, καὶ ὅτι λέγεται",
-"at": "as is evident, there are different kinds of"
+"at": "there are different kinds of citizens; and he"
 },
 {
 "n": "1278a40",
@@ -14946,12 +14954,12 @@ false
 "i": 228,
 "words": "greatly overbalance the good mankind meet",
 "rule": "R4",
-"how": "third",
-"why": "συνέχουσι τὴν πολιτικὴν κοινωνίαν comes after the parenthesis; 8/12 of words 203 to 239",
+"how": "again",
+"why": "συνέχουσι = maintain, after 'there is possibly some noble element'; 8/12 of words 203-239",
 "better": {
-"i": 211,
-"w": "in which there is",
-"why": "228 is ὑπερβάλῃ λίαν, two lines on; most of this line, ἴσως γὰρ ἔνεστί τι τοῦ καλοῦ, starts at 'in which there is'"
+"i": 236,
+"w": "maintain the political community",
+"why": "συνέχουσι τὴν πολιτικὴν κοινωνίαν stands here exactly; 'overbalance' is two lines on"
 },
 "readers": [
 228,
@@ -14992,8 +15000,8 @@ false
 "i": 262,
 "words": "a natural sweetness and happiness There",
 "rule": "R2",
-"how": "two",
-"why": "γλυκύτητος φυσικῆς",
+"how": "again",
+"why": "γλυκύτητος φυσικῆς; only 'and happiness' follows from earlier",
 "better": null,
 "readers": [
 262,
@@ -15053,9 +15061,9 @@ false
 "g": 4085,
 "i": 382,
 "words": "but essentially for the good of",
-"rule": "R1",
-"how": "third",
-"why": "αὑτὸ μὲν = but essentially; 'for the good of' only fills out the genitive τῶν ἀρχομένων",
+"rule": "R6",
+"how": "again",
+"why": "(καθ') αὑτὸ μὲν = but essentially; 'for the good of' goes with this line's genitive",
 "better": null,
 "readers": [
 382,
@@ -15145,12 +15153,12 @@ false
 "n": "1279a10",
 "chapter": "3.6",
 "greek_chapter": "3.6",
-"g": 4204,
-"i": 501,
-"words": "likeness the citizens think that they",
-"rule": "R1",
-"how": "third",
-"why": "ὁμοιότητα = likeness; 'and' is καί of the line before; 'the citizens' serves as subject of ἀξιοῦσιν",
+"g": 4207,
+"i": 504,
+"words": "think that they ought to hold",
+"rule": "R7",
+"how": "again",
+"why": "ὁμοιότητα = likeness, one word, then 'the citizens' is πολιτῶν of the line before; the number goes to ἀξιοῦσιν",
 "better": null,
 "readers": [
 501,
@@ -15172,7 +15180,7 @@ false
 "script elsewhere"
 ],
 "greek": "καθ' ὁμοιότητα, κατὰ μέρος ἀξιοῦσιν ἄρχειν, πρότερον μέν,",
-"at": "likeness, the citizens think that they ought to"
+"at": "think that they ought to hold office by"
 },
 {
 "n": "1279a15",
@@ -15845,8 +15853,8 @@ false
 "i": 308,
 "words": "whether of the principal or of",
 "rule": "R4",
-"how": "two",
-"why": "δόντι τὸ λοιπόν comes last in the English; 40/51 of words 254-322",
+"how": "again",
+"why": "δόντι τὸ λοιπόν = he who paid the remaining, last; 40/51 of words 254-322",
 "better": null,
 "readers": [
 308,
@@ -16067,12 +16075,12 @@ false
 "n": "1280b20",
 "chapter": "3.9",
 "greek_chapter": "3.9",
-"g": 5856,
-"i": 689,
-"words": "their exchanges neither would this be",
-"rule": "R2",
-"how": "third",
-"why": "τὰς μεταδόσεις = their exchanges; 'in' is περί of the line before",
+"g": 5864,
+"i": 697,
+"words": "Let us suppose that one man",
+"rule": "R7",
+"how": "again",
+"why": "τὰς μεταδόσεις = their exchanges, then 'neither would this be a state' is earlier; the number goes after it to οἷον εἰ",
 "better": null,
 "readers": [
 688,
@@ -16094,7 +16102,7 @@ false
 "script elsewhere"
 ],
 "greek": "τὰς μεταδόσεις, οἷον εἰ ὁ μὲν εἴη τέκτων ὁ δὲ γεωργὸς",
-"at": "their exchanges, neither would this be a state."
+"at": "Let us suppose that one man is a"
 },
 {
 "n": "1280b25",
@@ -16290,8 +16298,8 @@ false
 "i": 1070,
 "words": "speak of a part of justice",
 "rule": "R4",
-"how": "two",
-"why": "λέγουσι comes after φανερὸν ἐκ τῶν εἰρημένων in the English; 13/18 of words 1051-1076, on 'speak' itself",
+"how": "again",
+"why": "λέγουσι = speak, after 'From what has been said it will be clearly seen'; 13/18 of words 1051-1076 falls on it",
 "better": null,
 "readers": [
 1070,
@@ -16413,9 +16421,9 @@ false
 "g": 6494,
 "i": 250,
 "words": "everybody else being excluded from power",
-"rule": "R4",
-"how": "two",
-"why": "ἀτίμους εἶναι = will be dishonored comes last; 4/12 of words 246-258, on πάντας",
+"rule": "R1",
+"how": "again",
+"why": "ἀτίμους εἶναι πάντας; πάντας = everybody stands first",
 "better": null,
 "readers": [
 250,
@@ -16445,8 +16453,8 @@ false
 "i": 320,
 "words": "is bad in any case for",
 "rule": "R4",
-"how": "two",
-"why": "τὸ κύριον = the supreme power comes after φαῦλον, ὅλως, ἄνθρωπον; 4/22 of words 314-347",
+"how": "again",
+"why": "τὸ κύριον = the supreme power, after most of the line; 4/22 of words 314-347",
 "better": null,
 "readers": [
 320,
@@ -16635,8 +16643,8 @@ false
 "i": 276,
 "words": "some men differ from brutes But",
 "rule": "R2",
-"how": "third",
-"why": "ἔνιοι = some men; 'wherein do' is the line before",
+"how": "again",
+"why": "ἔνιοι τῶν θηρίων; 'do ... differ' is διαφέρουσιν of the line before",
 "better": null,
 "readers": [
 276,
@@ -16699,8 +16707,8 @@ false
 "i": 389,
 "words": "will necessarily be full of enemies",
 "rule": "R1",
-"how": "third",
-"why": "ἀναγκαῖον εἶναι = will necessarily be, the earliest of the line's first three words",
+"how": "again",
+"why": "πολεμίων ἀναγκαῖον εἶναι; 'are excluded from office' is ἄτιμοι of the line before",
 "better": null,
 "readers": [
 389,
@@ -16949,8 +16957,8 @@ false
 "i": 887,
 "words": "That inferior persons should have authority",
 "rule": "R4",
-"how": "two",
-"why": "δοκεῖ ἄτοπον comes after the rest of the line; 0/22, so the sentence's first word",
+"how": "again",
+"why": "δοκεῖ ἄτοπον εἶναι = would appear strange, late; 0/22 gives the sentence's first word",
 "better": null,
 "readers": [
 887,
@@ -16980,8 +16988,8 @@ false
 "i": 955,
 "words": "a small property qualification sit in",
 "rule": "R4",
-"how": "two",
-"why": "βουλεύουσι καὶ δικάζουσιν comes after ἀπὸ μικρῶν τιμημάτων; 6/27 of words 947-983",
+"how": "again",
+"why": "βουλεύουσι καὶ δικάζουσιν = deliberate and judge, after the qualification; 6/27 of words 947-983",
 "better": null,
 "readers": [
 955,
@@ -17441,12 +17449,12 @@ false
 "n": "1283a15",
 "chapter": "3.12",
 "greek_chapter": "3.12",
-"g": 8333,
-"i": 503,
-"words": "Whereas the rival claims of candidates",
-"rule": "R6",
-"how": "third",
-"why": "ἀναγκαῖον = can only be, the earliest of the first words; before it in the clause stands this line's ἀμφισβήτησιν = the rival claims",
+"g": 8344,
+"i": 514,
+"words": "based on the possession of elements",
+"rule": "R4",
+"how": "again",
+"why": "ἐν τούτοις = on the possession of elements, after 'the rival claims ... can only be'; 5/11 of words 503-527",
 "better": null,
 "readers": [
 503,
@@ -17468,7 +17476,7 @@ false
 "differ"
 ],
 "greek": "ἐν τούτοις ἀναγκαῖον ποιεῖσθαι τὴν ἀμφισβήτησιν.",
-"at": "Whereas the rival claims of candidates for office"
+"at": "based on the possession of elements which enter"
 },
 {
 "n": "1283a20",
@@ -17477,9 +17485,9 @@ false
 "g": 8404,
 "i": 574,
 "words": "justice and valor are equally so",
-"rule": "R2",
-"how": "two",
-"why": "δικαιοσύνης καὶ τῆς πολιτικῆς ἀρετῆς = justice and valor",
+"rule": "R1",
+"how": "again",
+"why": "δικαιοσύνης καὶ τῆς πολιτικῆς ἀρετῆς",
 "better": null,
 "readers": [
 574,
@@ -17540,8 +17548,8 @@ false
 "i": 97,
 "words": "All men have a claim in",
 "rule": "R6",
-"how": "third",
-"why": "διαμφισβητοῦσι = have a claim; the clause opens with πάντες of this line",
+"how": "again",
+"why": "διαμφισβητοῦσι = have a claim; the clause opens with this line's πάντες",
 "better": null,
 "readers": [
 97,
@@ -17728,8 +17736,8 @@ false
 "i": 408,
 "words": "those who found their claims on",
 "rule": "R4",
-"how": "two",
-"why": "οὐδὲν λέγειν δίκαιον comes after the claimants; 1/18 of words 407-425",
+"how": "again",
+"why": "οὐδὲν λέγειν δίκαιον = to have no basis of justice, late; 1/18 of words 407-425",
 "better": null,
 "readers": [
 408,
@@ -17759,8 +17767,8 @@ false
 "i": 471,
 "words": "on the ground that they are",
 "rule": "R2",
-"how": "two",
-"why": "δι' ἐλευθερίαν = on the ground that they are freeborn",
+"how": "again",
+"why": "δι' ἐλευθερίαν = on the ground that they are freeborn; no earlier words follow",
 "better": null,
 "readers": [
 471,
@@ -17945,8 +17953,8 @@ false
 "i": 792,
 "words": "although not enough to make up",
 "rule": "R1",
-"how": "two",
-"why": "μέντοι δυνατοὶ = although (not) enough",
+"how": "again",
+"why": "(μὴ) μέντοι δυνατοὶ πλήρωμα παρασχέσθαι",
 "better": null,
 "readers": [
 792,
@@ -17972,12 +17980,12 @@ false
 "n": "1284a10",
 "chapter": "3.13",
 "greek_chapter": "3.13",
-"g": 9293,
-"i": 867,
-"words": "in virtue and in political capacity",
-"rule": "R2",
-"how": "two",
-"why": "ἀρετήν = virtue, stepping back over in",
+"g": 9294,
+"i": 868,
+"words": "virtue and in political capacity Such",
+"rule": "R1",
+"how": "again",
+"why": "ἀρετήν; 'in' is κατ' of the line before",
 "better": null,
 "readers": [
 867,
@@ -17997,7 +18005,7 @@ false
 "script_full_stop_rule": "R1",
 "sent": [],
 "greek": "ἀρετὴν ὄντες καὶ τὴν πολιτικὴν δύναμιν· ὥσπερ γὰρ θεὸν",
-"at": "in virtue and in political capacity. Such an"
+"at": "virtue and in political capacity. Such an one"
 },
 {
 "n": "1284a15",
@@ -18071,8 +18079,8 @@ false
 "i": 1033,
 "words": "because she feared that he would",
 "rule": "R1",
-"how": "third",
-"why": "ὡς = because; μετὰ τῶν ἄλλων has no English of its own",
+"how": "again",
+"why": "μετὰ τῶν ἄλλων has no English of its own in place; ὡς = because",
 "better": null,
 "readers": [
 1033,
@@ -18803,8 +18811,8 @@ false
 "i": 635,
 "words": "and presided over the sacrifices except",
 "rule": "R1",
-"how": "third",
-"why": "καὶ τῶν θυσιῶν = and presided over the sacrifices, the verb being supplied",
+"how": "again, third",
+"why": "καὶ τῶν θυσιῶν = and presided over the sacrifices; the verb is supplied again for this line's genitive, so no R7",
 "better": null,
 "readers": [
 635,
@@ -18960,8 +18968,8 @@ false
 "i": 8,
 "words": "the Lacedaemonian and the absolute royalty",
 "rule": "R2",
-"how": "two",
-"why": "καὶ ἡ Λακωνική = the Lacedaemonian; the pair is reversed in English",
+"how": "again",
+"why": "καὶ ἡ Λακωνική; only 'the absolute royalty' follows from earlier",
 "better": null,
 "readers": [
 8,
@@ -19381,8 +19389,8 @@ false
 "i": 758,
 "words": "and so oligarchies naturally grew up",
 "rule": "R1",
-"how": "third",
-"why": "ἐντεῦθέν ποθεν εὔλογον = and so ... naturally",
+"how": "again",
+"why": "ἐντεῦθεν = and so; the path to honor is ἔντιμον at the end of the line",
 "better": null,
 "readers": [
 758,
@@ -19600,12 +19608,12 @@ false
 "i": 56,
 "words": "a democracy or aristocracy there may",
 "rule": "R4",
-"how": "third",
-"why": "ἐνδέχεται στρατηγίαν ἀίδιον = there may be a general, after οἷον ἐν δημοκρατίᾳ; 17/32 of words 27 to 81",
+"how": "again",
+"why": "ἐνδέχεται στρατηγίαν = there may be a general, after the example; 17/32 of words 27-81",
 "better": {
 "i": 52,
 "w": "as for example in",
-"why": "56 splits 'in a democracy'; this line's English begins at οἷον = as, for example"
+"why": "the line's English (οἷον ἐν δημοκρατίᾳ) starts here; the fraction falls inside 'in a democracy'"
 },
 "readers": [
 56,
@@ -19704,12 +19712,12 @@ false
 "n": "1287a20",
 "chapter": "3.16",
 "greek_chapter": "3.16",
-"g": 12262,
-"i": 241,
-"words": "of any individual On the same",
+"g": 12263,
+"i": 242,
+"words": "any individual On the same principle",
 "rule": "R2",
-"how": "two",
-"why": "τινά = any (individual)",
+"how": "again",
+"why": "τινά = any; too few earlier words for R5",
 "better": null,
 "readers": [
 241,
@@ -19729,7 +19737,7 @@ false
 "script_full_stop_rule": "R1",
 "sent": [],
 "greek": "τινά, κατὰ τὸν αὐτὸν δὲ λόγον τοῦτον, κἂν εἴ τινας ἄρχειν",
-"at": "of any individual. On the same principle, even"
+"at": "any individual. On the same principle, even if"
 },
 {
 "n": "1287a25",
@@ -19848,8 +19856,8 @@ false
 "i": 501,
 "words": "for a bribe he would rather",
 "rule": "R1",
-"how": "two",
-"why": "διὰ κέρδος = for a bribe",
+"how": "again",
+"why": "διὰ κέρδος",
 "better": null,
 "readers": [
 501,
@@ -20104,9 +20112,9 @@ false
 "g": 12964,
 "i": 943,
 "words": "ought to rule equally with himself",
-"rule": "R2",
-"how": "third",
-"why": "δεῖν ὁμοίως = ought to ... equally",
+"rule": "R1",
+"how": "again, third",
+"why": "δεῖν = ought to; only rule is the line before's, so R7 fails",
 "better": null,
 "readers": [
 943,
@@ -20271,8 +20279,8 @@ false
 "i": 273,
 "words": "office to the well-to-do according to",
 "rule": "R2",
-"how": "two",
-"why": "τοῖς εὐπόροις τὰς ἀρχάς = office to the well-to-do",
+"how": "again",
+"why": "τοῖς εὐπόροις τὰς ἀρχάς; four earlier words follow, too few for R5 and fewer than its own",
 "better": null,
 "readers": [
 273,
@@ -20329,12 +20337,12 @@ false
 "n": "1288a25",
 "chapter": "3.17",
 "greek_chapter": "3.17",
-"g": 13372,
-"i": 394,
-"words": "or ostracize or exile such a",
-"rule": "R1",
-"how": "third",
-"why": "φυγαδεύειν οὐδ' ὀστρακίζειν = or ostracize, or exile, the verbs swapped; 'to kill' is the line before",
+"g": 13369,
+"i": 391,
+"words": "right to kill or ostracize or",
+"rule": "R4",
+"how": "again, third",
+"why": "φυγαδεύειν οὐδ' ὀστρακίζειν = or ostracize or exile, after surely it would be right (most of the line's other English); 4/18 of words 385 to 411",
 "better": null,
 "readers": [
 394,
@@ -20356,7 +20364,7 @@ false
 "script elsewhere"
 ],
 "greek": "φυγαδεύειν οὐδ' ὀστρακίζειν δή που τὸν τοιοῦτον πρέπον ἐστίν,",
-"at": "or ostracize, or exile such a person, or"
+"at": "right to kill, or ostracize, or exile such"
 },
 {
 "n": "1288a30",
@@ -20960,8 +20968,8 @@ false
 "i": 27,
 "words": "Of kingly rule and of aristocracy",
 "rule": "R1",
-"how": "third",
-"why": "πολιτείας is untranslated; περὶ ἀριστοκρατίας καὶ βασιλείας = Of kingly rule and of aristocracy",
+"how": "again",
+"why": "δὲ πολιτείας is not translated; περὶ μὲν ἀριστοκρατίας καὶ βασιλείας starts here",
 "better": null,
 "readers": [
 27,
@@ -21372,8 +21380,8 @@ false
 "i": 191,
 "words": "the lesser and sometimes the greater",
 "rule": "R2",
-"how": "two",
-"why": "ἐλάττω = the lesser; only six earlier words follow, so neither R5 nor R7",
+"how": "again",
+"why": "ἐλάττω ὁτὲ δὲ πλείω; seven own words against six earlier",
 "better": null,
 "readers": [
 191,
@@ -21403,8 +21411,8 @@ false
 "i": 256,
 "words": "for example the rich or the",
 "rule": "R1",
-"how": "third",
-"why": "κοινήν has no English of its own here; λέγω δ' οἷον = for example",
+"how": "again",
+"why": "κοινήν has no plain English; λέγω δ' οἷον = for example",
 "better": null,
 "readers": [
 256,
@@ -22089,12 +22097,12 @@ false
 "i": 1027,
 "words": "and husbandmen- is immaterial to the",
 "rule": "R4",
-"how": "third",
-"why": "πρὸς τὸν λόγον = to the argument, after the line's other English; 1001 + round(11/14 x 33)",
+"how": "again",
+"why": "πρὸς τὸν λόγον = to the argument, last; 11/14 of words 1001-1033",
 "better": {
 "i": 1015,
 "w": "for it may often",
-"why": "καὶ γὰρ ὁπλιτεύειν, the bulk of the line, starts here; the fraction splits 'warriors and husbandmen'"
+"why": "καὶ γάρ, where this line's English starts; the fraction splits 'warriors and husbandmen'"
 },
 "readers": [
 1027,
@@ -22166,8 +22174,8 @@ false
 "i": 1129,
 "words": "between disputants we were just now",
 "rule": "R2",
-"how": "two",
-"why": "τοῖς ἀμφισβητοῦσιν = between disputants; five words close the sentence, and R7 stops at the semicolon",
+"how": "again",
+"why": "περὶ τῶν δικαίων τοῖς ἀμφισβητοῦσιν, five words; the English clause ends right after it",
 "better": null,
 "readers": [
 1129,
@@ -22416,8 +22424,8 @@ false
 "i": 1523,
 "words": "as is thought by some are",
 "rule": "R1",
-"how": "third",
-"why": "καθάπερ ὑπολαμβάνουσί τινες; after b34's words only οὕτως is left, so no R7",
+"how": "again",
+"why": "καθάπερ ὑπολαμβάνουσί τινες",
 "better": null,
 "readers": [
 1523,
@@ -22668,8 +22676,8 @@ false
 "i": 1993,
 "words": "the authority of every office is",
 "rule": "R2",
-"how": "two",
-"why": "πᾶσαι αἱ ἀρχαί = the authority of every office",
+"how": "again",
+"why": "πᾶσαι αἱ ἀρχαί; only 'is undermined' follows from earlier",
 "better": null,
 "readers": [
 1993,
@@ -23152,8 +23160,8 @@ false
 "i": 446,
 "words": "to any one who obtains the",
 "rule": "R1",
-"how": "two",
-"why": "τῷ κτωμένῳ = to any one who obtains the required amount; earlier words after it are not the greater part",
+"how": "again",
+"why": "τῷ κτωμένῳ",
 "better": null,
 "readers": [
 446,
@@ -23612,8 +23620,8 @@ false
 "i": 210,
 "words": "they are called noblemen and gentlemen",
 "rule": "R2",
-"how": "two",
-"why": "τούτους προσαγορεύουσιν = they are called; only three earlier words follow",
+"how": "again",
+"why": "τούτους προσαγορεύουσιν; own and earlier words are even",
 "better": null,
 "readers": [
 210,
@@ -23954,9 +23962,9 @@ false
 "g": 5908,
 "i": 207,
 "words": "here neither of these is the",
-"rule": "R6",
-"how": "two",
-"why": "δέ γε οὐδέτερον = here neither; clause start",
+"rule": "R1",
+"how": "again",
+"why": "δέ γε οὐδέτερον",
 "better": null,
 "readers": [
 207,
@@ -24265,13 +24273,9 @@ false
 "i": 113,
 "words": "pass into royalty Among barbarians there",
 "rule": "R4",
-"how": "third",
-"why": "πρὸς τὴν βασιλείαν = into royalty, after κατὰ νόμον εἶναι ἀμφοτέρας; 92 + round(19/86 x 96)",
-"better": {
-"i": 104,
-"w": "which are both according",
-"why": "κατὰ νόμον εἶναι ἀμφοτέρας, most of the line, stands here; the fraction skips it"
-},
+"how": "again",
+"why": "πρὸς τὴν βασιλείαν = into royalty, after 'both according to law'; 19/86 of words 92-187 falls beside it",
+"better": null,
 "readers": [
 113,
 113
@@ -24615,13 +24619,17 @@ false
 "n": "1295b20",
 "chapter": "4.11",
 "greek_chapter": "4.11",
-"g": 7071,
+"g": 7079,
+"i": 452,
+"words": "rule despotically the other knows not",
+"rule": "R4",
+"how": "again",
+"why": "δουλικὴν ἀρχήν = like slaves, last; 8/20 of words 442-466",
+"better": {
 "i": 444,
-"words": "the one class cannot obey and",
-"rule": "R1",
-"how": "third",
-"why": "first three words δουλικήν, ἀρχήν, οἱ; the halves are exchanged, and οἱ δ' ἄρχεσθαι οὐδεμίαν = the one class cannot obey comes first",
-"better": null,
+"w": "the one class cannot",
+"why": "οἱ δ' ἄρχεσθαι μὲν οὐδεμίαν, where this line's English starts; the fraction falls inside 'can only rule'"
+},
 "readers": [
 452,
 452
@@ -24651,7 +24659,7 @@ false
 "objection"
 ],
 "greek": "δουλικὴν ἀρχήν, οἱ δ' ἄρχεσθαι μὲν οὐδεμίαν ἀρχήν, ἄρχειν",
-"at": "the one class cannot obey, and can only"
+"at": "rule despotically; the other knows not how to"
 },
 {
 "n": "1295b25",
@@ -25592,8 +25600,8 @@ false
 "i": 191,
 "words": "and gymnastic exercises they legislate in",
 "rule": "R1",
-"how": "two",
-"why": "καὶ τοῦ γυμνάζεσθαι = and gymnastic exercises; stays on the sentence ending (R2)",
+"how": "again",
+"why": "καὶ τοῦ γυμνάζεσθαι",
 "better": null,
 "readers": [
 191,
@@ -25936,8 +25944,8 @@ false
 "i": 64,
 "words": "as they differ from one another",
 "rule": "R4",
-"how": "two",
-"why": "πολιτείας (constitutions) comes after ἐν τῷ διαφέρειν ἕκαστον (as they differ); 10/18 of words 55-71",
+"how": "again",
+"why": "πολιτείας = constitutions, after 'as they differ from one another'; 10/18 of words 55-71",
 "better": null,
 "readers": [
 64,
@@ -26038,8 +26046,8 @@ false
 "i": 189,
 "words": "That all things should be decided",
 "rule": "R6",
-"how": "third",
-"why": "(τὸ) πάντας καὶ περὶ ἁπάντων = That all things should be decided by all",
+"how": "again",
+"why": "πάντας καὶ περὶ ἁπάντων = all things ... by all; the clause opens here",
 "better": null,
 "readers": [
 189,
@@ -26227,9 +26235,9 @@ false
 "g": 9688,
 "i": 539,
 "words": "just because of this moderation the",
-"rule": "R1",
-"how": "two",
-"why": "διὰ τὸ μετριάζειν = just because of this moderation; earlier words after it are not a majority",
+"rule": "R2",
+"how": "again",
+"why": "τοιαύτη διὰ τὸ μετριάζειν; five earlier words follow, too few for R5 and no more than its own",
 "better": null,
 "readers": [
 539,
@@ -26289,9 +26297,9 @@ false
 "g": 9756,
 "i": 607,
 "words": "the government is of necessity oligarchical",
-"rule": "R1",
-"how": "two",
-"why": "εἶναι τὴν τάξιν ταύτην = the government is; earlier words after it are only half",
+"rule": "R2",
+"how": "again",
+"why": "εἶναι τὴν τάξιν ταύτην; three earlier words follow, no more than its own",
 "better": null,
 "readers": [
 607,
@@ -26633,8 +26641,8 @@ false
 "i": 143,
 "words": "what are to be included under",
 "rule": "R1",
-"how": "third",
-"why": "ποίας, in the first three words, = what; διορίσαι ῥᾴδιον comes later; 'But' = δέ of a14",
+"how": "again, third",
+"why": "διορίσαι ῥᾴδιον is late, but the third word ποίας = what opens the line's English",
 "better": null,
 "readers": [
 150,
@@ -26898,8 +26906,8 @@ false
 "i": 630,
 "words": "several local tribunals are to have",
 "rule": "R1",
-"how": "third",
-"why": "ἀρχεῖα πολλά = several tribunals",
+"how": "again",
+"why": "ἀρχεῖα πολλὰ = several tribunals; the earlier words among them (local, are to) are no more than its own",
 "better": null,
 "readers": [
 630,
@@ -26931,7 +26939,7 @@ false
 "i": 709,
 "words": "another after the women and so",
 "rule": "R1",
-"how": "two",
+"how": "again",
 "why": "ἄλλον καὶ γυναικῶν = another after the women",
 "better": null,
 "readers": [
@@ -27117,8 +27125,8 @@ false
 "i": 1052,
 "words": "I will now inquire into appointments",
 "rule": "R1",
-"how": "two",
-"why": "πειρατέον ... διελθεῖν = I will now inquire",
+"how": "again",
+"why": "πειρατέον διελθεῖν = I will now inquire; only four earlier words follow, so neither R5 nor R7 moves it",
 "better": null,
 "readers": [
 1052,
@@ -27274,8 +27282,8 @@ false
 "i": 1429,
 "words": "but should appoint from all or",
 "rule": "R6",
-"how": "third",
-"why": "ἐξ ἁπάντων δ' = but should appoint from all",
+"how": "again",
+"why": "ἐξ ἁπάντων δ' = but ... from all; the clause opens with δ', and 'should appoint' is supplied for this phrase",
 "better": null,
 "readers": [
 1429,
@@ -27568,8 +27576,8 @@ false
 "i": 296,
 "words": "but they do not require many",
 "rule": "R6",
-"how": "two",
-"why": "ἐμπίπτει = require; clause opens with but they, this line's δέ and subject",
+"how": "again",
+"why": "ἐμπίπτει δὲ = but they ... require; clause opens with δέ",
 "better": null,
 "readers": [
 296,
@@ -27785,8 +27793,8 @@ false
 "i": 7,
 "words": "is now nearly completed Next in",
 "rule": "R1",
-"how": "two",
-"why": "εἴρηται = is ... completed",
+"how": "again",
+"why": "εἴρηται = is completed; no run of earlier words long enough to move it",
 "better": null,
 "readers": [
 7,
@@ -28861,12 +28869,12 @@ false
 "n": "1303a10",
 "chapter": "5.3",
 "greek_chapter": "5.3",
-"g": 1780,
-"i": 551,
-"words": "soldiers had to be taken from",
-"rule": "R4",
-"how": "two",
-"why": "στρατεύεσθαι comes after 'at the time of the Peloponnesian War'; fraction 56/61 of 445-560",
+"g": 1765,
+"i": 536,
+"words": "at the time of the Peloponnesian",
+"rule": "R1",
+"how": "again, third",
+"why": "ὑπὸ τὸν Λακωνικὸν πόλεμον = at the time of the Peloponnesian War, earliest of the first three words; after the sentence end too few of the line's words follow for R7",
 "better": null,
 "readers": [
 551,
@@ -28886,7 +28894,7 @@ false
 "script_full_stop_rule": "R4",
 "sent": [],
 "greek": "στρατεύεσθαι ὑπὸ τὸν Λακωνικὸν πόλεμον. συμβαίνει δὲ",
-"at": "soldiers had to be taken from the roll"
+"at": "at the time of the Peloponnesian War, the"
 },
 {
 "n": "1303a15",
@@ -28923,12 +28931,12 @@ false
 "n": "1303a20",
 "chapter": "5.3",
 "greek_chapter": "5.3",
-"g": 1904,
-"i": 675,
-"words": "and changed by him into a",
-"rule": "R6",
-"how": "third",
-"why": "clause opens with κατεσκεύασεν = changed, of this line",
+"g": 1908,
+"i": 679,
+"words": "into a constitutional and democratical government",
+"rule": "R1",
+"how": "again, third",
+"why": "πολιτείαν καὶ δημοκρατίαν = into a constitutional and democratical government; before it only changed is surely this line's, so no R6",
 "better": null,
 "readers": [
 679,
@@ -28950,7 +28958,7 @@ false
 "differ"
 ],
 "greek": "πολιτείαν καὶ δημοκρατίαν κατεσκεύασεν. —ἔτι διὰ τὸ παρὰ",
-"at": "and changed by him into a constitutional and"
+"at": "into a constitutional and democratical government. Again, the"
 },
 {
 "n": "1303a25",
@@ -29086,8 +29094,8 @@ false
 "i": 981,
 "words": "as I said before they are",
 "rule": "R4",
-"how": "two",
-"why": "οὐ μετέχουσι τῶν ἴσων comes after καθάπερ εἴρηται and ἴσοι ὄντες; fraction 11/33",
+"how": "again",
+"why": "οὐ μετέχουσι τῶν ἴσων = have not an equal share, after 'as I said before, they are equals'; 11/33 of 965-1011",
 "better": null,
 "readers": [
 981,
@@ -29367,8 +29375,8 @@ false
 "i": 375,
 "words": "of whom he was proxenus to",
 "rule": "R1",
-"how": "two",
-"why": "πρόξενος ὤν = of whom he was proxenus",
+"how": "again",
+"why": "πρόξενος ὢν τῆς πόλεως = of whom he was proxenus",
 "better": null,
 "readers": [
 375,
@@ -29398,8 +29406,8 @@ false
 "i": 425,
 "words": "A certain man betrothed his daughter",
 "rule": "R1",
-"how": "third",
-"why": "τις = a certain man; only 'betrothed his daughter' is earlier, since 'to a person whose' is τοῦ ὑπομνηστευθέντος, so R7 does not move it",
+"how": "again",
+"why": "τις = a certain man; the three earlier words after it do not outnumber its own",
 "better": null,
 "readers": [
 425,
@@ -29499,8 +29507,8 @@ false
 "i": 599,
 "words": "uniting with the notables killed Phoxus",
 "rule": "R1",
-"how": "third",
-"why": "μετὰ τῶν γνωρίμων is the earliest of the line's first words in the English",
+"how": "again",
+"why": "μετὰ τῶν γνωρίμων = uniting with the notables, the earliest of the first words; it opens its clause",
 "better": null,
 "readers": [
 596,
@@ -29886,9 +29894,9 @@ false
 "g": 3607,
 "i": 330,
 "words": "They are not so now but",
-"rule": "R4",
-"how": "two",
-"why": "αἴτιον (the reason, 340) follows νῦν δὲ μή and τότε; fraction 0/48 is the sentence start",
+"rule": "R6",
+"how": "again",
+"why": "the line opens the sentence; γίγνεσθαι νῦν δὲ μή = they are not so now",
 "better": null,
 "readers": [
 330,
@@ -30042,8 +30050,8 @@ false
 "i": 633,
 "words": "These are the principal causes of",
 "rule": "R6",
-"how": "third",
-"why": "γίγνονται = are; the clause opens with ταύτας = These, of this line",
+"how": "again",
+"why": "γίγνονται πᾶσαι σχεδὸν διὰ ταύτας = these are the principal; sentence opens with this line's words",
 "better": null,
 "readers": [
 636,
@@ -30238,8 +30246,8 @@ false
 "i": 249,
 "words": "ruled well by the Basilidae but",
 "rule": "R1",
-"how": "third",
-"why": "καλῶς ἐπιμελομένων = ruled well; fewer than three own words follow the Basilidae, so no R7",
+"how": "again",
+"why": "καλῶς ἐπιμελομένων = ruled well; R7 fails, since fewer than three own words follow 'Basilidae'",
 "better": null,
 "readers": [
 249,
@@ -30271,7 +30279,7 @@ false
 "i": 308,
 "words": "although the oligarchy are quite a",
 "rule": "R1",
-"how": "two",
+"how": "again",
 "why": "κἂν πάνυ ὀλίγοι ὦσιν = although the oligarchy are quite a small number",
 "better": null,
 "readers": [
@@ -30488,8 +30496,8 @@ false
 "i": 689,
 "words": "they do not all share in",
 "rule": "R1",
-"how": "two",
-"why": "μὴ = do not comes before μεγίστων ἀρχῶν; they = οἱ ὀλίγοι of this line",
+"how": "again",
+"why": "μὴ μετέχωσιν οἱ ὀλίγοι = they do not share, before 'the highest offices'; no step over the conjunction",
 "better": null,
 "readers": [
 689,
@@ -31140,8 +31148,8 @@ false
 "g": 5762,
 "i": 655,
 "words": "in a well-balanced aristocracy I have",
-"rule": "R2",
-"how": "two",
+"rule": "R1",
+"how": "again",
 "why": "ἐν ἀριστοκρατίᾳ εὖ μεμειγμένῃ",
 "better": null,
 "readers": [
@@ -31212,8 +31220,8 @@ false
 "i": 695,
 "words": "and so with greater ease the",
 "rule": "R6",
-"how": "third",
-"why": "ἄλλο = something else; the clause opens with εὐχερέστερον κινοῦσιν of this line",
+"how": "again",
+"why": "καὶ ἄλλο ... εὐχερέστερον: the clause opens with καί and most words before 'something else' are this line's",
 "better": null,
 "readers": [
 695,
@@ -31245,8 +31253,8 @@ false
 "i": 757,
 "words": "the magistrates and thinking that they",
 "rule": "R1",
-"how": "two",
-"why": "τῶν ἐν τοῖς πράγμασι = the magistrates",
+"how": "again",
+"why": "(τῶν ἐν τοῖς) πράγμασι = the magistrates, with its article",
 "better": null,
 "readers": [
 757,
@@ -31338,12 +31346,12 @@ false
 "i": 925,
 "words": "chief causes of revolutions and dissensions",
 "rule": "R4",
-"how": "third",
-"why": "τῶν πολιτειῶν καὶ αἱ στάσεις comes after εἴρηται; 6/13 of 918-932",
+"how": "again",
+"why": "τῶν πολιτειῶν καὶ αἱ στάσεις = and dissensions in states, after 'I have explained'; 6/13 of 918-932",
 "better": {
 "i": 929,
 "w": "and dissensions in states",
-"why": "the line's first words stand together here; the fraction falls in the line before"
+"why": "\"and dissensions in states\" is καὶ αἱ στάσεις, πολιτειῶν; \"causes of revolutions\" is the line before"
 },
 "readers": [
 925,
@@ -31415,7 +31423,7 @@ false
 "i": 105,
 "words": "does not take place at once",
 "rule": "R1",
-"how": "two",
+"how": "again",
 "why": "διὰ τὸ μὴ ἀθρόα γίγνεσθαι = does not take place at once",
 "better": null,
 "readers": [
@@ -31679,12 +31687,12 @@ false
 "i": 525,
 "words": "on their guard and like sentinels",
 "rule": "R4",
-"how": "third",
-"why": "τήρησιν = their attention comes last; 16/25 of 500-538",
+"how": "again",
+"why": "τὴν τῆς πολιτείας τήρησιν = their attention, after 'and bring distant dangers near'; 16/25 of 500-538",
 "better": {
 "i": 513,
-"w": "and bring distant dangers near",
-"why": "καὶ τὸ πόρρω ἐγγὺς ποιεῖν stands here; the fraction falls in 1308a29"
+"w": "and bring distant dangers",
+"why": "\"and bring distant dangers near\" is this line's; \"on their guard\" is φυλάττωσι, the line before"
 },
 "readers": [
 525,
@@ -31756,8 +31764,8 @@ false
 "i": 639,
 "words": "annually in those cities in which",
 "rule": "R6",
-"how": "third",
-"why": "πόλεσι = cities; the clause opens with κατὰ τοῦτον τὸν χρόνον = annually",
+"how": "again",
+"why": "πόλεσι = cities; the clause opens with annually, κατὰ τοῦτον τὸν χρόνον",
 "better": null,
 "readers": [
 639,
@@ -31829,8 +31837,8 @@ false
 "i": 693,
 "words": "as the amount is greater or",
 "rule": "R1",
-"how": "third",
-"why": "κατὰ τὴν πολλαπλασίωσιν = as the amount is greater; only two words could follow an R7 move",
+"how": "again, third",
+"why": "κατὰ τὴν πολλαπλασίωσιν = as the amount is greater",
 "better": null,
 "readers": [
 693,
@@ -32122,7 +32130,7 @@ false
 "i": 1134,
 "words": "will not want to have them",
 "rule": "R1",
-"how": "two",
+"how": "again",
 "why": "οὐ βουλήσονται = will not want",
 "better": null,
 "readers": [
@@ -32401,8 +32409,8 @@ false
 "i": 135,
 "words": "we should regard his skill rather",
 "rule": "R6",
-"how": "third",
-"why": "εἰς τὴν ἐμπειρίαν = (regard) his skill; clause start",
+"how": "again",
+"why": "εἰς τὴν ἐμπειρίαν = regard his skill, βλέπειν understood; clause start",
 "better": null,
 "readers": [
 135,
@@ -32923,8 +32931,8 @@ false
 "i": 10,
 "words": "of its destruction and preservation What",
 "rule": "R1",
-"how": "two",
-"why": "φθείρεται = destruction; 'causes' is ἐξ ὧν, the line before",
+"how": "again",
+"why": "φθείρεται = its destruction; 'the causes' is ἐξ ὧν of the line before",
 "better": null,
 "readers": [
 10,
@@ -33021,12 +33029,12 @@ false
 "n": "1310b10",
 "chapter": "5.10",
 "greek_chapter": "5.10",
-"g": 8656,
-"i": 103,
-"words": "of the better classes against the",
+"g": 8653,
+"i": 100,
+"words": "is the resource of the better",
 "rule": "R1",
-"how": "third",
-"why": "ἐπιεικέσι = the better classes; 'against the people' does not outweigh it",
+"how": "again, third",
+"why": "γέγονεν = is, earliest of the first three words; earlier and own words then balance, so no R7",
 "better": null,
 "readers": [
 103,
@@ -33048,7 +33056,7 @@ false
 "script elsewhere"
 ],
 "greek": "ἐπιεικέσι γέγονεν, καὶ καθίσταται βασιλεὺς ἐκ τῶν ἐπιεικῶν",
-"at": "of the better classes against the people, and"
+"at": "is the resource of the better classes against"
 },
 {
 "n": "1310b15",
@@ -33401,8 +33409,8 @@ false
 "i": 723,
 "words": "out of fear or contempt or",
 "rule": "R1",
-"how": "third",
-"why": "διὰ φόβον καὶ διὰ καταφρόνησιν; 'subjects attack their sovereigns' is the next line",
+"how": "again",
+"why": "διά ... διὰ φόβον = out of fear; 'subjects attack' is the next line's",
 "better": null,
 "readers": [
 723,
@@ -33558,8 +33566,8 @@ false
 "i": 948,
 "words": "Evagoras of Cyprus again was slain",
 "rule": "R1",
-"how": "two",
-"why": "Εὐαγόρᾳ among the first words",
+"how": "again",
+"why": "Εὐαγόρᾳ τῷ Κυπρίῳ, among the first words, opens the English",
 "better": null,
 "readers": [
 948,
@@ -33589,13 +33597,9 @@ false
 "i": 1012,
 "words": "his two daughters in marriage did",
 "rule": "R4",
-"how": "third",
-"why": "ἐλάττων ἐγένετο πρόφασις comes last; 10/56 of 995-1090",
-"better": {
-"i": 1005,
-"w": "when Archelaus having promised him",
-"why": "the clause of ἢ διότι starts here; the fraction falls inside 'one of his two daughters'"
-},
+"how": "again",
+"why": "ἐλάττων ἐγένετο πρόφασις = a pretext ... a less reason, after the daughters; 10/56 of 995-1090",
+"better": null,
 "readers": [
 1012,
 1012
@@ -33630,9 +33634,9 @@ false
 "g": 9622,
 "i": 1069,
 "words": "with his son by Cleopatra- Crataeas",
-"rule": "R2",
-"how": "third",
-"why": "καὶ τὸν ἐκ τῆς Κλεοπάτρας, five words so no R5; the dash stops R7",
+"rule": "R1",
+"how": "again",
+"why": "τὸν ἐκ τῆς Κλεοπάτρας = with his son by Cleopatra; five closing words, so no R5, and the dash ends the search for earlier words",
 "better": null,
 "readers": [
 1069,
@@ -33664,8 +33668,8 @@ false
 "i": 1139,
 "words": "he thought that the connection between",
 "rule": "R1",
-"how": "two",
-"why": "ᾤετο; own and earlier words after it are even",
+"how": "again",
+"why": "ᾤετο εἶναι = he thought; nine own words against nine earlier, so R7 does not move it",
 "better": null,
 "readers": [
 1139,
@@ -33729,12 +33733,12 @@ false
 "n": "1311b30",
 "chapter": "5.10",
 "greek_chapter": "5.10",
-"g": 9810,
-"i": 1257,
-"words": "torn away from his wife by",
-"rule": "R2",
-"how": "third",
-"why": "ἐξελκυσθεὶς = torn away; too few earlier words for R5, and only 'slew him' would follow an R7 move",
+"g": 9819,
+"i": 1266,
+"words": "In the conspiracy against Archelaus Decamnichus",
+"rule": "R7",
+"how": "again, third",
+"why": "after torn away come from his wife by Penthilus and him (Πενθίλον), mostly the line before; καὶ τῆς Ἀρχελάου follows",
 "better": null,
 "readers": [
 1257,
@@ -33756,7 +33760,7 @@ false
 "script elsewhere"
 ],
 "greek": "ἐξελκυσθεὶς διέφθειρεν. καὶ τῆς Ἀρχελάου δ' ἐπιθέσεως Δεκάμνιχος",
-"at": "torn away from his wife by Penthilus, slew"
+"at": "In the conspiracy against Archelaus, Decamnichus stimulated the"
 },
 {
 "n": "1311b35",
@@ -33766,8 +33770,8 @@ false
 "i": 1318,
 "words": "cited of murders and conspiracies which",
 "rule": "R4",
-"how": "two",
-"why": "διὰ τοιαύτας αἰτίας comes last; 4/13 of the sentence",
+"how": "again",
+"why": "διὰ τοιαύτας αἰτίας = from similar causes, at the end; 4/13 of 1313-1328",
 "better": null,
 "readers": [
 1318,
@@ -33985,8 +33989,8 @@ false
 "i": 1655,
 "words": "There are men who will not",
 "rule": "R6",
-"how": "third",
-"why": "προαιρεῖται κινδυνεύειν = will risk; the clause opens with 'men who' for ἐπιτιθεμένων ἕκαστος",
+"how": "again",
+"why": "ἕκαστος προαιρεῖται κινδυνεύειν = men who will ... risk; the clause opens with ἕκαστος",
 "better": null,
 "readers": [
 1659,
@@ -34278,7 +34282,7 @@ false
 "i": 2087,
 "words": "offer many opportunities to their assailants",
 "rule": "R1",
-"how": "two",
+"how": "again",
 "why": "πολλοὺς καιροὺς παραδιδόασι",
 "better": null,
 "readers": [
@@ -34590,8 +34594,8 @@ false
 "i": 140,
 "words": "greater There is a story that",
 "rule": "R2",
-"how": "two",
-"why": "μείζον' αὐτήν",
+"how": "again",
+"why": "μείζον' = greater, closing the sentence",
 "better": null,
 "readers": [
 140,
@@ -35396,12 +35400,12 @@ false
 "n": "1314b20",
 "chapter": "5.11",
 "greek_chapter": "5.11",
-"g": 12583,
-"i": 1564,
-"words": "look upon him with reverence and",
+"g": 12581,
+"i": 1562,
+"words": "they should look upon him with",
 "rule": "R1",
-"how": "third",
-"why": "αἰδεῖσθαι = look upon him with reverence; 'not with fear' does not outweigh it",
+"how": "again",
+"why": "αἰδεῖσθαι = look upon with reverence, back over \"they should\"",
 "better": null,
 "readers": [
 1562,
@@ -35423,7 +35427,7 @@ false
 "differ"
 ],
 "greek": "ἀλλὰ μᾶλλον αἰδεῖσθαι· τούτου μέντοι τυγχάνειν οὐ ῥᾴδιον",
-"at": "look upon him with reverence, and not with"
+"at": "they should look upon him with reverence, and"
 },
 {
 "n": "1314b25",
@@ -35433,8 +35437,8 @@ false
 "i": 1615,
 "words": "nor any of his associates should",
 "rule": "R1",
-"how": "third",
-"why": "μηδ' ἄλλον μηδένα is the earliest of the first words; too little of the line follows for R7",
+"how": "again",
+"why": "ἀλλὰ μηδ' ἄλλον μηδένα = nor any; only νέαν is late, and too few own words follow for R7",
 "better": null,
 "readers": [
 1615,
@@ -35973,8 +35977,8 @@ false
 "i": 98,
 "words": "sitting statue in the Agora of",
 "rule": "R4",
-"how": "two",
-"why": "εἶναι τοῦ κρίναντος comes last; 4/15 of 'and as some say ... person'",
+"how": "again",
+"why": "εἶναι τοῦ κρίναντος = is the likeness of this person, after the statue; 4/15 of 93-110",
 "better": null,
 "readers": [
 98,
@@ -36062,12 +36066,12 @@ false
 "n": "1315b35",
 "chapter": "5.12",
 "greek_chapter": "5.12",
-"g": 13698,
-"i": 257,
-"words": "at Syracuse was the most lasting",
-"rule": "R2",
-"how": "third",
-"why": "Συρακούσας = at Syracuse; only four words follow in the sentence, so no R5",
+"g": 13704,
+"i": 263,
+"words": "Even this however was short not",
+"rule": "R7",
+"how": "again",
+"why": "Συρακούσας = at Syracuse, then four words of the earlier sentence; the new sentence is this line's",
 "better": null,
 "readers": [
 257,
@@ -36089,7 +36093,7 @@ false
 "script elsewhere"
 ],
 "greek": "Συρακούσας. ἔτη δ' οὐδ' αὕτη πολλὰ διέμεινεν, ἀλλὰ τὰ",
-"at": "at Syracuse was the most lasting. Even this,"
+"at": "Even this, however, was short, not more than"
 },
 {
 "n": "1315b40",
@@ -36373,8 +36377,8 @@ false
 "i": 730,
 "words": "an oligarchy changes into a tyranny",
 "rule": "R1",
-"how": "two",
-"why": "μεταβάλλει ἐξ ὀλιγαρχίας",
+"how": "again",
+"why": "μεταβάλλει ἐξ ὀλιγαρχίας = an oligarchy changes",
 "better": null,
 "readers": [
 730,
@@ -36541,8 +36545,8 @@ false
 "i": 976,
 "words": "of the change are very numerous",
 "rule": "R1",
-"how": "two",
-"why": "ὧν γίγνονται αἱ μεταβολαί",
+"how": "again",
+"why": "ὧν γίγνονται αἱ μεταβολαί = of the change; three earlier words do not outnumber it",
 "better": null,
 "readers": [
 976,
@@ -36672,8 +36676,8 @@ false
 "i": 45,
 "words": "how and from what causes they",
 "rule": "R1",
-"how": "third",
-"why": "ἐκ ποίων τε γίνεται = how and from what causes they arise",
+"how": "again",
+"why": "ἐκ ποίων τε = how",
 "better": null,
 "readers": [
 45,
@@ -36891,8 +36895,8 @@ false
 "i": 348,
 "words": "for the popular element may consist",
 "rule": "R6",
-"how": "third",
-"why": "γεωργικὸν πλῆθος = popular element ... husbandmen; clause opens with γάρ",
+"how": "again",
+"why": "γὰρ ... πλῆθος = for the popular element; clause start",
 "better": null,
 "readers": [
 348,
@@ -37172,8 +37176,8 @@ false
 "i": 319,
 "words": "of all offices or of as",
 "rule": "R1",
-"how": "two",
-"why": "ἀρχὰς ἢ πάσας = of all offices",
+"how": "again",
+"why": "ἀρχὰς ἢ πάσας = all offices, back over the preposition",
 "better": null,
 "readers": [
 319,
@@ -37336,8 +37340,8 @@ false
 "i": 604,
 "words": "that all should count equally for",
 "rule": "R1",
-"how": "third",
-"why": "τοῦτο δ' ἐστὶ τὸ ἴσον ἔχειν ἅπαντας = that all should count equally",
+"how": "again",
+"why": "τοῦτο δ' ἐστὶ τὸ ἴσον ἔχειν ἅπαντας = that all should count equally, the larger part of the line; only 'in their truest form' stands before it",
 "better": null,
 "readers": [
 604,
@@ -37520,12 +37524,12 @@ false
 "n": "1318a35",
 "chapter": "6.3",
 "greek_chapter": "6.3",
-"g": 1490,
-"i": 318,
-"words": "by six of the rich and",
-"rule": "R1",
-"how": "third",
-"why": "τοῖς ἕξ = by six; only 'of the rich' is a34's, not enough for R7",
+"g": 1498,
+"i": 326,
+"words": "by fifteen of the poor and",
+"rule": "R7",
+"how": "again",
+"why": "τοῖς ἓξ = by six, then 'of the rich and is disapproved' (πλουσίων, ἔδοξε) from the line before; own words follow",
 "better": null,
 "readers": [
 318,
@@ -37547,7 +37551,7 @@ false
 "script elsewhere"
 ],
 "greek": "τοῖς ἓξ τῶν δ' ἀπορωτέρων τοῖς πεντεκαίδεκα, προσγεγένηνται",
-"at": "by six of the rich and is disapproved"
+"at": "by fifteen of the poor, and the remaining"
 },
 {
 "n": "1318a40",
@@ -37832,12 +37836,12 @@ false
 "n": "1318b40",
 "chapter": "6.4",
 "greek_chapter": "6.4",
-"g": 2075,
-"i": 439,
-"words": "absolute freedom is allowed there is",
-"rule": "R1",
-"how": "third",
-"why": "(ἐξουσία) τοῦ πράττειν ὅ τι ἂν ἐθέλῃ is fused into 'absolute freedom', which fixes the place",
+"g": 2079,
+"i": 443,
+"words": "there is nothing to restrain the",
+"rule": "R7",
+"how": "again, third",
+"why": "only absolute renders τοῦ πράττειν ὅ τι ἂν ἐθέλῃ; freedom is allowed = ἐξουσία, the line before; οὐ δύναται follows",
 "better": null,
 "readers": [
 439,
@@ -37860,7 +37864,7 @@ true
 "script elsewhere"
 ],
 "greek": "τοῦ πράττειν ὅ τι ἂν ἐθέλῃ τις οὐ δύναται φυλάττειν τὸ ἐν",
-"at": "absolute freedom is allowed, there is nothing to"
+"at": "there is nothing to restrain the evil which"
 },
 {
 "n": "1319a1",
@@ -37963,8 +37967,8 @@ false
 "i": 613,
 "words": "A useful corrective to the evil",
 "rule": "R6",
-"how": "third",
-"why": "πρὸς ὃ λέγομεν = to the evil of which I am speaking; clause opens with χρήσιμος",
+"how": "again",
+"why": "πρὸς ὃ λέγομεν = to the evil of which I am speaking; the clause opens with χρήσιμος, useful",
 "better": null,
 "readers": [
 613,
@@ -38070,8 +38074,8 @@ false
 "i": 748,
 "words": "people of this class can readily",
 "rule": "R1",
-"how": "third",
-"why": "(τοιοῦτον) γένος = people of this class; after 'agora' only 'whereas husbandmen' is this line's, too little for R7",
+"how": "again, third",
+"why": "γένος = people of this class; five closing words, so no R5; after agora only whereas husbandmen is this line's, too few for R7",
 "better": null,
 "readers": [
 748,
@@ -38490,8 +38494,8 @@ false
 "i": 132,
 "words": "often get property confiscated in the",
 "rule": "R4",
-"how": "two",
-"why": "χαριζόμενοι τοῖς δήμοις = in order to please the people, after the line's other English; 126 + round(4/12 × 19)",
+"how": "again",
+"why": "χαριζόμενοι τοῖς δήμοις = to please the people, at the end; 4/12 of 126-144",
 "better": null,
 "readers": [
 132,
@@ -38583,8 +38587,8 @@ false
 "i": 317,
 "words": "for the money must be obtained",
 "rule": "R6",
-"how": "third",
-"why": "ἀπὸ εἰσφορᾶς = by a property tax; clause opens with γάρ, ἀναγκαῖον γίνεσθαι",
+"how": "again",
+"why": "ἀπό τε γὰρ ... ἀναγκαῖον = for the money must be obtained by",
 "better": null,
 "readers": [
 317,
@@ -38857,8 +38861,8 @@ false
 "i": 30,
 "words": "with the corresponding form of democracy",
 "rule": "R1",
-"how": "third",
-"why": "πρὸς τὴν ἐναντίαν δημοκρατίαν = with the corresponding form of democracy",
+"how": "again",
+"why": "πρὸς τὴν ἐναντίαν = with the corresponding form",
 "better": null,
 "readers": [
 30,
@@ -38921,8 +38925,8 @@ false
 "i": 132,
 "words": "narrowed a little gives another form",
 "rule": "R1",
-"how": "two",
-"why": "ἐπιτείνοντας μικρόν = narrowed a little, before ὀλιγαρχίαν = form of oligarchy",
+"how": "again",
+"why": "ἐπιτείνοντας = narrowed; only ὀλιγαρχίαν is late",
 "better": null,
 "readers": [
 132,
@@ -39107,8 +39111,8 @@ false
 "i": 170,
 "words": "of the rich in civil contests",
 "rule": "R2",
-"how": "third",
-"why": "τῶν εὐπόρων = of the rich; only three earlier words follow, so neither R5 nor R7",
+"how": "again",
+"why": "τῶν εὐπόρων = of the rich; three earlier words do not outnumber it",
 "better": null,
 "readers": [
 170,
@@ -39326,8 +39330,8 @@ false
 "i": 71,
 "words": "a larger number and we should",
 "rule": "R7",
-"how": "third",
-"why": "ὥσπερ ... εἰρημένον stands early (53), followed by b8-9; own words resume at πλείους = a larger number",
+"how": "again",
+"why": "ὥσπερ εἰρημένον = as we have already remarked comes first, then twelve words of the line before, then πλείους = a larger number",
 "better": null,
 "readers": [
 71,
@@ -39421,13 +39425,9 @@ false
 "i": 210,
 "words": "shared among different persons one for",
 "rule": "R4",
-"how": "third",
-"why": "ἑτέρους ἐφ' ἕτερα = shared among different persons, after 'in more populous towns'; 191 + round(15/31 x 39)",
-"better": {
-"i": 205,
-"w": "in more populous towns",
-"why": "the line's English begins here and runs on unbroken"
-},
+"how": "again",
+"why": "ἑτέρους ἐφ' ἕτερα comes after 'in more populous towns'; 15/31 of 191-229, which is also its own start",
+"better": null,
 "readers": [
 210,
 210
@@ -39628,8 +39628,8 @@ false
 "i": 494,
 "words": "In like manner an effort should",
 "rule": "R1",
-"how": "third",
-"why": "ὡσαύτως = In like manner, earliest of the first three words",
+"how": "again",
+"why": "ὡσαύτως πειρᾶσθαι = in like manner an effort; only ἀναγεγραμμένων is late",
 "better": null,
 "readers": [
 494,
@@ -39723,8 +39723,8 @@ false
 "i": 714,
 "words": "for they themselves require a guard",
 "rule": "R6",
-"how": "third",
-"why": "γὰρ δέονται φυλακῆς = for they require a guard",
+"how": "again",
+"why": "γὰρ δέονται = for they require; clause start",
 "better": null,
 "readers": [
 714,
@@ -39942,8 +39942,8 @@ false
 "i": 1079,
 "words": "to the preservation and repair of",
 "rule": "R1",
-"how": "third",
-"why": "τοῦ σῴζεσθαι = the preservation, stepping back over 'to the'; περὶ τὰ ἱερά comes later as 'temples'",
+"how": "again",
+"why": "περὶ ... τοῦ σῴζεσθαι = to the preservation",
 "better": null,
 "readers": [
 1080,
@@ -40484,8 +40484,8 @@ false
 "i": 493,
 "words": "to the interval between the natures",
 "rule": "R1",
-"how": "third",
-"why": "ὑπεροχήν is 'degree of excellence'; ἥνπερ εἴληχε ταῦτα = the interval between the natures",
+"how": "again, third",
+"why": "ὑπεροχήν is already given by degree of excellence, so to the interval belongs to ἥνπερ εἴληχε",
 "better": null,
 "readers": [
 496,
@@ -40513,12 +40513,12 @@ false
 "n": "1323b20",
 "chapter": "7.1",
 "greek_chapter": "7.1",
-"g": 570,
-"i": 570,
-"words": "wise men ought to choose them",
-"rule": "R1",
-"how": "third",
-"why": "αἱρεῖσθαι τοὺς εὖ φρονοῦντας = wise men ought to choose; 'and all' is καὶ πάντας of b19",
+"g": 582,
+"i": 582,
+"words": "and not the soul for the",
+"rule": "R7",
+"how": "again, third",
+"why": "after wise men come ought and for the sake of the soul, more words of earlier lines than of this one; ἀλλ' οὐκ ἐκείνων ἕνεκεν follows",
 "better": null,
 "readers": [
 570,
@@ -40540,7 +40540,7 @@ false
 "script elsewhere"
 ],
 "greek": "αἱρεῖσθαι τοὺς εὖ φρονοῦντας, ἀλλ' οὐκ ἐκείνων ἕνεκεν τὴν ψυχήν.",
-"at": "wise men ought to choose them for the"
+"at": "and not the soul for the sake of"
 },
 {
 "n": "1323b25",
@@ -40800,8 +40800,8 @@ false
 "i": 179,
 "words": "and not of the individual is",
 "rule": "R4",
-"how": "two",
-"why": "thought and speculation come after most of the line; 173 + 4/34 of 51 words",
+"how": "again",
+"why": "διανοίας καὶ θεωρίας = thought and speculation, after the line's other English; 4/34 of 173-223",
 "better": null,
 "readers": [
 179,
@@ -41081,9 +41081,13 @@ false
 "i": 669,
 "words": "indicated by the number of obelisks",
 "rule": "R4",
-"how": "two",
-"why": "fixed ... round his tomb comes after most of the line; 653 + 10/19 of 31 words",
-"better": null,
+"how": "again",
+"why": "καταπηγνύουσι περὶ τὸν τάφον = fixed round his tomb, after 'whom a man has slain'; 10/19 of 653-683",
+"better": {
+"i": 675,
+"w": "which are fixed in",
+"why": "\"which are fixed\" is καταπηγνύουσι; \"indicated by the number of obelisks\" is the line before"
+},
 "readers": [
 669,
 669
@@ -41329,8 +41333,8 @@ false
 "i": 1085,
 "words": "The end at which the best",
 "rule": "R1",
-"how": "third",
-"why": "πρὸς τί τέλος = The end at which; only σκέψεως is moved to the end",
+"how": "again",
+"why": "πρὸς τί τέλος = the end at which; only σκέψεως is late",
 "better": null,
 "readers": [
 1085,
@@ -41623,8 +41627,8 @@ false
 "i": 525,
 "words": "is assumed to be virtuous activity",
 "rule": "R1",
-"how": "two",
-"why": "θετέον = is assumed to be",
+"how": "again",
+"why": "εὐπραγίαν θετέον = is assumed to be virtuous activity",
 "better": null,
 "readers": [
 525,
@@ -41685,8 +41689,8 @@ false
 "i": 639,
 "words": "choose to live alone should be",
 "rule": "R1",
-"how": "two",
-"why": "ζῆν οὕτω προῃρημένας = choose to live alone",
+"how": "again",
+"why": "ζῆν οὕτω προῃρημένας = choose to live alone; only three earlier words follow",
 "better": null,
 "readers": [
 639,
@@ -41715,9 +41719,9 @@ false
 "g": 2650,
 "i": 695,
 "words": "over and above their own energies",
-"rule": "R2",
-"how": "two",
-"why": "παρὰ τὰς οἰκείας = over and above their own",
+"rule": "R1",
+"how": "again",
+"why": "παρὰ τὰς οἰκείας = over and above their own; six own words against six earlier, so no move",
 "better": null,
 "readers": [
 695,
@@ -41778,8 +41782,8 @@ false
 "i": 65,
 "words": "There will be a certain number",
 "rule": "R6",
-"how": "third",
-"why": "πλήθους πολιτῶν = a certain number of citizens; 'There will be' is supplied and opens the sentence",
+"how": "again",
+"why": "οἷον περί τε πλήθους = a certain number; the sentence opens with words supplied for it",
 "better": null,
 "readers": [
 65,
@@ -41842,7 +41846,7 @@ false
 "i": 127,
 "words": "suited to him First among the",
 "rule": "R2",
-"how": "third",
+"how": "again",
 "why": "ἐπιτηδείως ἔχουσαν = suited to him",
 "better": null,
 "readers": [
@@ -42215,9 +42219,9 @@ false
 "g": 3446,
 "i": 764,
 "words": "When the population is very large",
-"rule": "R6",
-"how": "two",
-"why": "τῇ πολυανθρωπίᾳ τῇ λίαν = When the population is very large, sentence start",
+"rule": "R1",
+"how": "again",
+"why": "τῇ πολυανθρωπίᾳ τῇ λίαν = when the population is very large; after 'ought not to be' fewer than three own words follow, so R7 fails",
 "better": null,
 "readers": [
 764,
@@ -42464,8 +42468,8 @@ false
 "i": 35,
 "words": "and the increase of population will",
 "rule": "R1",
-"how": "third",
-"why": "καὶ τὴν πολυανθρωπίαν comes before εὐνομίαν in the English; only four earlier words follow, so no R7",
+"how": "again",
+"why": "καὶ τὴν πολυανθρωπίαν = and the increase of population; only εὐνομίαν is late",
 "better": null,
 "readers": [
 35,
@@ -42722,8 +42726,8 @@ false
 "i": 432,
 "words": "the control and command will be",
 "rule": "R4",
-"how": "third",
-"why": "ἐλεύθερον καὶ τῶν πεζευόντων comes after ὃ κύριόν ἐστι; 428 + round(4/16 x 17) = 432",
+"how": "again",
+"why": "ἐλεύθερον καὶ τῶν πεζευόντων = freemen and infantry, after 'who have the control'; 4/16 of 428-444",
 "better": null,
 "readers": [
 432,
@@ -42755,8 +42759,8 @@ false
 "i": 479,
 "words": "although small in comparison with many",
 "rule": "R1",
-"how": "third",
-"why": "κεκτημένοι τῷ μεγέθει = although small; only τριήρεις is moved to the end",
+"how": "again",
+"why": "κεκτημένοι τῷ μεγέθει = although small; only τριήρεις is late",
 "better": null,
 "readers": [
 479,
@@ -43161,9 +43165,9 @@ false
 "g": 4966,
 "i": 147,
 "words": "even though living beings are included",
-"rule": "R6",
-"how": "third",
-"why": "πολλὰ δ' ἔμψυχα is the earliest of the first words; its clause opens at even",
+"rule": "R1",
+"how": "again",
+"why": "πολλὰ δ' ἔμψυχα = even though living beings; only πόλεως is late",
 "better": null,
 "readers": [
 147,
@@ -43317,12 +43321,12 @@ false
 "n": "1328b15",
 "chapter": "7.8",
 "greek_chapter": "7.8",
-"g": 5227,
-"i": 408,
-"words": "in men's dealings with one another",
+"g": 5230,
+"i": 411,
+"words": "with one another These are the",
 "rule": "R2",
-"how": "third",
-"why": "πρὸς ἀλλήλους = in men's dealings with one another",
+"how": "again",
+"why": "πρὸς ἀλλήλους = with one another",
 "better": null,
 "readers": [
 408,
@@ -43344,7 +43348,7 @@ false
 "script elsewhere"
 ],
 "greek": "πρὸς ἀλλήλους. τὰ μὲν οὖν ἔργα ταῦτ' ἐστὶν ὧν δεῖται πᾶσα",
-"at": "in men's dealings with one another. These are"
+"at": "with one another. These are the services which"
 },
 {
 "n": "1328b20",
@@ -44122,12 +44126,12 @@ false
 "n": "1330a5",
 "chapter": "7.10",
 "greek_chapter": "7.10",
-"g": 6526,
-"i": 503,
-"words": "we will hereafter explain what are",
-"rule": "R2",
-"how": "unsettled",
-"why": "ἡμῖν, ὕστερον ἐροῦμεν = we will hereafter explain; seven a4 words follow, too few for R5; for R7 they are 7 of 13, a bare majority, so 516 (They ought) is nearly as good",
+"g": 6539,
+"i": 516,
+"words": "They ought however to be open",
+"rule": "R7",
+"how": "again",
+"why": "ὕστερον ἐροῦμεν, ἡμῖν = six words, against seven for δι' ἣν αἰτίαν συνδοκεῖ of the line before; δεῖ δὲ τούτων κοινωνεῖν follows",
 "better": null,
 "readers": [
 516,
@@ -44149,7 +44153,7 @@ false
 "differ"
 ],
 "greek": "καὶ ἡμῖν, ὕστερον ἐροῦμεν. δεῖ δὲ τούτων κοινωνεῖν",
-"at": "we will hereafter explain what are our own"
+"at": "They ought, however, to be open to all"
 },
 {
 "n": "1330a10",
@@ -44802,8 +44806,8 @@ false
 "i": 1,
 "words": "the walls are to be divided",
 "rule": "R1",
-"how": "third",
-"why": "τὰ δὲ τείχη is set first; As is ἐπεί of a19",
+"how": "again",
+"why": "τὰ δὲ τείχη = the walls; only κατανενεμῆσθαι is late",
 "better": null,
 "readers": [
 1,
@@ -45116,8 +45120,8 @@ false
 "i": 18,
 "words": "the state which is to be",
 "rule": "R1",
-"how": "third",
-"why": "τὴν μέλλουσαν ἔσεσθαι πόλιν comes before δεῖ συνεστάναι in the English",
+"how": "again, third",
+"why": "δεῖ συνεστάναι is late, but the third word τήν, with μέλλουσαν ... πόλιν, = the state which is to be, in place",
 "better": null,
 "readers": [
 18,
@@ -45182,8 +45186,8 @@ false
 "i": 123,
 "words": "physicians do not always understand the",
 "rule": "R6",
-"how": "third",
-"why": "ποῖόν τι = the nature; the clause opens with κρίνουσιν ἐνίοτε of this line",
+"how": "again",
+"why": "ποῖόν τι = the nature; clause \"physicians do not always understand\" is mostly this line's",
 "better": null,
 "readers": [
 123,
@@ -45720,8 +45724,8 @@ false
 "i": 184,
 "words": "every one in the country unites",
 "rule": "R1",
-"how": "third",
-"why": "πάντες οἱ κατὰ τὴν χώραν; earlier words after it are only half, so no R7",
+"how": "again",
+"why": "πάντες οἱ κατὰ τὴν χώραν = every one in the country; earlier words do not outnumber its own",
 "better": null,
 "readers": [
 184,
@@ -45951,8 +45955,8 @@ false
 "i": 590,
 "words": "In which of them the end",
 "rule": "R1",
-"how": "two",
-"why": "ποτέρῳ = which, with its preposition",
+"how": "again",
+"why": "(ἐν) ποτέρῳ = in which",
 "better": null,
 "readers": [
 590,
@@ -46237,12 +46241,12 @@ false
 "n": "1333b20",
 "chapter": "7.14",
 "greek_chapter": "7.14",
-"g": 10033,
-"i": 1055,
-"words": "have written about the Lacedaemonian constitution",
+"g": 10032,
+"i": 1054,
+"words": "who have written about the Lacedaemonian",
 "rule": "R1",
-"how": "two",
-"why": "γραφόντων = have written",
+"how": "again",
+"why": "γραφόντων = who have written",
 "better": null,
 "readers": [
 1054,
@@ -46262,7 +46266,7 @@ false
 "script_full_stop_rule": "R1",
 "sent": [],
 "greek": "γραφόντων περὶ <τῆς> πολιτείας αὐτῶν, ὅτι διὰ τὸ γεγυμνάσθαι",
-"at": "have written about the Lacedaemonian constitution have praised"
+"at": "who have written about the Lacedaemonian constitution have"
 },
 {
 "n": "1333b25",
@@ -46432,12 +46436,12 @@ false
 "n": "1334a5",
 "chapter": "7.14",
 "greek_chapter": "7.14",
-"g": 10339,
-"i": 1361,
-"words": "the provision of leisure and the",
-"rule": "R4",
-"how": "third",
-"why": "μαρτυρεῖ τὰ γιγνόμενα = Facts prove stands first; 1343 + round(19/29 x 27) = 1361",
+"g": 10343,
+"i": 1365,
+"words": "and the establishment of peace For",
+"rule": "R7",
+"how": "again",
+"why": "ἕνεκεν = to; \"the provision of leisure\" is the line before, then τῆς εἰρήνης",
 "better": null,
 "readers": [
 1365,
@@ -46459,7 +46463,7 @@ false
 "differ"
 ],
 "greek": "ἕνεκεν τάξῃ καὶ τῆς εἰρήνης, μαρτυρεῖ τὰ γιγνόμενα τοῖς",
-"at": "the provision of leisure and the establishment of"
+"at": "and the establishment of peace. For most of"
 },
 {
 "n": "1334a10",
@@ -46500,7 +46504,7 @@ false
 "i": 46,
 "words": "as has been often repeated is",
 "rule": "R1",
-"how": "two",
+"how": "again",
 "why": "ὥσπερ εἴρηται πολλάκις",
 "better": null,
 "readers": [
@@ -46593,8 +46597,8 @@ false
 "i": 201,
 "words": "and to be in the possession",
 "rule": "R1",
-"how": "two",
-"why": "καὶ πάντων τῶν μακαριζομένων ἀπολαύοντας",
+"how": "again",
+"why": "καὶ πάντων ... ἀπολαύοντας = and to be in the possession of every good",
 "better": null,
 "readers": [
 201,
@@ -46757,8 +46761,8 @@ false
 "i": 483,
 "words": "accord and when in accord they",
 "rule": "R1",
-"how": "two",
-"why": "πρὸς ἄλληλα συμφωνεῖν = accord; these two must is ταῦτα δεῖ",
+"how": "again",
+"why": "πρὸς ἄλληλα συμφωνεῖν = accord",
 "better": null,
 "readers": [
 483,
@@ -46881,8 +46885,8 @@ false
 "i": 8,
 "words": "the frames of the children whom",
 "rule": "R1",
-"how": "third",
-"why": "τὰ σώματα = the frames; how is ὅπως of b29",
+"how": "again",
+"why": "τὰ σώματα = the frames; only βέλτιστα is late",
 "better": null,
 "readers": [
 8,
@@ -47771,8 +47775,8 @@ false
 "i": 325,
 "words": "who in their laws attempt to",
 "rule": "R4",
-"how": "third",
-"why": "τῶν παίδων, κλαυθμούς come after 'are wrong' and 'attempt to check'; 322 + round(3/16 x 17) = 325; the sentence start, 322, would read a little better",
+"how": "again",
+"why": "τῶν παίδων καὶ τοὺς κλαυθμοὺς = crying and screaming of children, at the end; 3/16 of 322-338",
 "better": null,
 "readers": [
 325,
@@ -47939,8 +47943,8 @@ false
 "i": 549,
 "words": "the rulers take care that there",
 "rule": "R1",
-"how": "third",
-"why": "ἄρχουσι = the rulers; Let is ἔστω of b14, and 'take care' is too little for R7",
+"how": "again",
+"why": "ἄρχουσι = the rulers; 'take care' does not outnumber it",
 "better": null,
 "readers": [
 549,
@@ -48034,8 +48038,8 @@ false
 "i": 714,
 "words": "if he were quite second-rate to",
 "rule": "R1",
-"how": "two",
-"why": "τῶν εὐτελῶν ὑποκριτῶν; not even is οὐδὲ",
+"how": "again",
+"why": "τῶν εὐτελῶν = if he were quite second-rate",
 "better": null,
 "readers": [
 714,
@@ -48158,8 +48162,8 @@ false
 "i": 889,
 "words": "the care of them should be",
 "rule": "R1",
-"how": "third",
-"why": "τὴν ἐπιμέλειαν αὐτῶν = the care of them; 'be the concern' shares ποιεῖσθαι τὴν ἐπιμέλειαν, so a4's words are not the most",
+"how": "again",
+"why": "ποιεῖσθαι τὴν ἐπιμέλειαν αὐτῶν = the care of them should be; κοινῇ's words do not clearly outnumber them",
 "better": null,
 "readers": [
 889,
@@ -48470,8 +48474,8 @@ false
 "i": 220,
 "words": "of the freeman less fit for",
 "rule": "R4",
-"how": "two",
-"why": "πράξεις (exercise) comes after 'makes' and 'less fit'; 205 + 17/34 × 29 = 219.5, rounded up",
+"how": "again",
+"why": "τὰς πράξεις τὰς τῆς ἀρετῆς = exercise of virtue, after 'makes'; 17/34 of 206-233",
 "better": null,
 "readers": [
 220,
@@ -48889,9 +48893,9 @@ false
 "g": 1201,
 "i": 573,
 "words": "sitting in order hear the voice",
-"rule": "R2",
-"how": "two",
-"why": "ἥμενοι ἑξείης = sitting in order; too few earlier words follow for R5 or R7",
+"rule": "R1",
+"how": "again",
+"why": "ἥμενοι ἑξείης = sitting in order; ἀοιδοῦ alone is late",
 "better": null,
 "readers": [
 573,
@@ -48952,12 +48956,12 @@ false
 "i": 711,
 "words": "are acquired through them With a",
 "rule": "R1",
-"how": "third",
-"why": "γίγνεσθαι δι' αὐτῶν = are acquired through them; ὁμοίως still follows, so R4 is not needed (it gives 713)",
+"how": "again",
+"why": "ἐνδέχεσθαι γίγνεσθαι δι' αὐτῶν = are acquired through them; 'With a like view' still follows, so not R4",
 "better": {
 "i": 707,
-"w": "other sorts of knowledge are",
-"why": "μαθήσεις ἑτέρας is this line's and its English begins here, right after πολλάς of a39"
+"w": "other sorts of knowledge",
+"why": "\"other sorts of knowledge\" is μαθήσεις ἑτέρας, the first of this line's English"
 },
 "readers": [
 713,
@@ -49163,8 +49167,8 @@ false
 "i": 164,
 "words": "It is notorious that the Lacedaemonians",
 "rule": "R1",
-"how": "two",
-"why": "ἴσμεν = It is notorious; b24's three words after it are not the majority",
+"how": "again",
+"why": "ἴσμεν = it is notorious",
 "better": null,
 "readers": [
 164,
@@ -49225,8 +49229,8 @@ false
 "i": 278,
 "words": "for they make them useful to",
 "rule": "R6",
-"how": "third",
-"why": "χρησίμους ποιήσαντες = make them useful; clause start",
+"how": "again",
+"why": "χρησίμους ποιήσαντες = they make them useful; clause start",
 "better": null,
 "readers": [
 278,
@@ -49616,9 +49620,9 @@ false
 "g": 2327,
 "i": 379,
 "words": "and refined intellectual enjoyment the objection",
-"rule": "R2",
-"how": "two",
-"why": "καὶ διαγωγὴν ἐλευθέριον = and refined intellectual enjoyment; b4's words after it only equal the line's own",
+"rule": "R1",
+"how": "again",
+"why": "καὶ διαγωγὴν ἐλευθέριον",
 "better": null,
 "readers": [
 379,
@@ -49894,12 +49898,12 @@ false
 "n": "1340a5",
 "chapter": "8.5",
 "greek_chapter": "8.5",
-"g": 2806,
-"i": 858,
-"words": "to all ages and characters may",
-"rule": "R4",
-"how": "third",
-"why": "καὶ ἤθεσιν = and characters, after προσφιλής = adapted; 819 + round(44/65 x 57) = 858",
+"g": 2809,
+"i": 861,
+"words": "and characters may it not have",
+"rule": "R1",
+"how": "again, third",
+"why": "καὶ πᾶσιν ἤθεσιν = and characters; to all ages is the line before",
 "better": null,
 "readers": [
 858,
@@ -49921,7 +49925,7 @@ false
 "differ"
 ],
 "greek": "καὶ πᾶσιν ἤθεσιν ἡ χρῆσις αὐτῆς ἐστι προσφιλής), ἀλλ'",
-"at": "to all ages and characters), may it not"
+"at": "and characters), may it not have also some"
 },
 {
 "n": "1340a10",
@@ -50508,8 +50512,8 @@ false
 "i": 393,
 "words": "if students of music stop short",
 "rule": "R1",
-"how": "two",
-"why": "περὶ τὴν μάθησιν, εἰ = if students of music; \"right measure will be attained\" is the line before",
+"how": "again",
+"why": "περὶ τὴν μάθησιν, εἰ = if students of music",
 "better": null,
 "readers": [
 393,
@@ -50601,8 +50605,8 @@ false
 "i": 574,
 "words": "the impediment which the flute presents",
 "rule": "R1",
-"how": "third",
-"why": "τὸ κωλύειν = the impediment, earliest of the first words; παιδείαν comes late as educational",
+"how": "again",
+"why": "τὸ κωλύειν = the impediment; only παιδείαν is late",
 "better": null,
 "readers": [
 574,
@@ -50634,8 +50638,8 @@ false
 "i": 631,
 "words": "with their success both before and",
 "rule": "R4",
-"how": "third",
-"why": "καὶ μετὰ τὰ Μηδικά comes after the English of φρονηματισθέντες ἐκ τῶν ἔργων; 610 + round(15/30 x 42) = 631; the clause start, 628, would read a little better",
+"how": "again",
+"why": "καὶ μετὰ τὰ Μηδικὰ = and after the Persian War, after 'elated with their success'; 15/30 of 610-651",
 "better": null,
 "readers": [
 631,
@@ -50778,8 +50782,8 @@ false
 "i": 797,
 "words": "the Goddess disliked the instrument because",
 "rule": "R4",
-"how": "third",
-"why": "τὴν ἀσχημοσύνην τοῦ προσώπου comes after δυσχεράνασαν = disliked; 788 + round(8/17 x 20) = 797",
+"how": "again",
+"why": "τὴν ἀσχημοσύνην τοῦ προσώπου = made the face ugly, after 'disliked the instrument'; 8/17 of 788-807",
 "better": null,
 "readers": [
 797,
@@ -50937,8 +50941,8 @@ false
 "i": 110,
 "words": "we would refer the more exact",
 "rule": "R1",
-"how": "third",
-"why": "ἀκριβολογίαν ἀποδώσομεν = we would refer the more exact; 'to these' is παρ' ἐκείνων of the next line",
+"how": "again",
+"why": "ἀποδώσομεν = we would refer, among the first words that have English",
 "better": null,
 "readers": [
 110,
@@ -51385,8 +51389,8 @@ false
 "i": 724,
 "words": "and the mean followed and whereas",
 "rule": "R1",
-"how": "third",
-"why": "καὶ χρῆναι διώκειν = and the mean (should be) followed; φαμέν is moved up to 'we say'",
+"how": "again",
+"why": "καὶ χρῆναι διώκειν = and ... followed",
 "better": null,
 "readers": [
 724,
@@ -51450,8 +51454,8 @@ false
 "i": 823,
 "words": "in education under the idea that",
 "rule": "R1",
-"how": "two",
-"why": "εἰς τὴν παιδείαν = in education",
+"how": "again",
+"why": "εἰς τὴν παιδείαν = in education; the next words are the following line's",
 "better": null,
 "readers": [
 823,
