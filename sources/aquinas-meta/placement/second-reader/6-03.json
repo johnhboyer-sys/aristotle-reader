@@ -1,0 +1,903 @@
+{
+ "book": 6,
+ "lecture": 3,
+ "ross": [
+  [
+   "1027a29",
+   "That there are principles",
+   "Ὅτι δ’ εἰσὶν ἀρχαὶ",
+   "high",
+   ""
+  ],
+  [
+   "1027a30",
+   "without ever being in course",
+   "ἄνευ τοῦ γίγνεσθαι",
+   "high",
+   ""
+  ],
+  [
+   "1027a31",
+   "all things will be of necessity",
+   "ἐξ ἀνάγκης πάντ’ ἔσται",
+   "high",
+   "'For otherwise' is εἰ γὰρ μὴ, three words on 1027a30"
+  ],
+  [
+   "1027a32",
+   "must have a cause",
+   "αἴτιόν τι ἀνάγκη εἶναι",
+   "high",
+   ""
+  ],
+  [
+   "1027a33",
+   "Will A exist or not?",
+   "γὰρ ἔσται τοδὶ ἢ οὔ;",
+   "high",
+   "πότερον alone at the end of 1027a32 goes with its clause"
+  ],
+  [
+   "1027a34",
+   "And B will exist",
+   "τοῦτο δὲ ἐὰν ἄλλο",
+   "high",
+   ""
+  ],
+  [
+   "1027b1",
+   "from a limited extent",
+   "ἀπὸ πεπερασμένου χρόνου",
+   "high",
+   ""
+  ],
+  [
+   "1027b2",
+   "by violence, if he goes out",
+   "βίᾳ, ἐάν γε ἐξέλθῃ",
+   "high",
+   "ὥστε ὁδὶ ἀποθανεῖται, three words, stands on 1027b1; Ross leaves out the bracketed νόσῳ ἢ"
+  ],
+  [
+   "1027b3",
+   "and he will get thirsty if something else",
+   "τοῦτο δὲ ἐὰν ἄλλο",
+   "high",
+   ""
+  ],
+  [
+   "1027b4",
+   "or to some past event",
+   "τῶν γεγονότων τι",
+   "high",
+   "ἢ εἰς at the end of 1027b3 goes with its phrase"
+  ],
+  [
+   "1027b5",
+   "and this is either the case",
+   "τοῦτο δ’ ἤτοι ὑπάρχει",
+   "high",
+   ""
+  ],
+  [
+   "1027b6",
+   "or of necessity not die",
+   "ἢ οὐκ ἀποθανεῖται",
+   "high",
+   ""
+  ],
+  [
+   "1027b7",
+   "the same account will hold",
+   "ὁ αὐτὸς λόγος",
+   "high",
+   "the tail τὰ γενόμενα stays with 'jumps over'"
+  ],
+  [
+   "1027b8",
+   "Everything, therefore,",
+   "ἐξ ἀνάγκης ἄρα πάντα ἔσται",
+   "medium",
+   "λέγω δὲ τὸ γεγονός (1027b8) is put by Ross inside the sentence of 1027b7 and stays there"
+  ],
+  [
+   "1027b9",
+   "e.g. it is necessary that he who lives",
+   "οἷον τὸ ἀποθανεῖν τὸν ζῶντα",
+   "high",
+   ""
+  ],
+  [
+   "1027b10",
+   "e.g. the presence of contraries",
+   "οἷον τὰ ἐναντία",
+   "high",
+   ""
+  ],
+  [
+   "1027b11",
+   "but depends on the happening",
+   "ἀλλ’ ἐὰν τοδὶ γένηται",
+   "high",
+   "the tail οὔπω stays with 1027b10"
+  ],
+  [
+   "1027b12",
+   "but this no longer points",
+   "αὕτη δ’ οὐκέτι εἰς ἄλλο",
+   "high",
+   "the tail βαδίζει ἀρχῆς stays with 1027b11"
+  ],
+  [
+   "1027b13",
+   "for the fortuitous",
+   "ὁπότερ’ ἔτυχεν",
+   "medium",
+   "ἔσται οὖν ἡ τοῦ opens the clause on 1027b12, but its αὕτη, 'This', is on 1027b13"
+  ],
+  [
+   "1027b14",
+   "But to what sort of starting-point",
+   "ἀλλ’ εἰς ἀρχὴν ποίαν",
+   "high",
+   ""
+  ],
+  [
+   "1027b15",
+   "whether to matter",
+   "πότερον ὡς εἰς ὕλην",
+   "high",
+   "the tail τοιαύτη stays with 1027b14"
+  ],
+  [
+   "1027b16",
+   "must be carefully considered",
+   "μάλιστα σκεπτέον",
+   "medium",
+   "'or to the motive power' opens with ἢ ὡς εἰς on 1027b15, but τὸ κινῆσαν is on 1027b16"
+  ]
+ ],
+ "ross_end": "Let us dismiss accidental being",
+ "starts": [
+  {
+   "line": "1027a29",
+   "gr": "Ὅτι δ’ εἰσὶν ἀρχαὶ",
+   "ids": [
+    "M2:0.2.2.1.2.2.1.2.2"
+   ],
+   "ross_line": "1027a29",
+   "ross_at": "That there are principles",
+   "moerbeke": "Quod autem sint principia et causae",
+   "pointer": [
+    "1180",
+    "quod autem sint principia et esse"
+   ],
+   "conf": "high",
+   "why": "The 'ibi' of n. 1180, the Latin Aristotle and the Greek agree. The statement of the point stands under the heading of the whole part."
+  },
+  {
+   "line": "1027a30",
+   "gr": "εἰ γὰρ μὴ",
+   "ids": [
+    "M2:0.2.2.1.2.2.1.2.2.1"
+   ],
+   "ross_line": "1027a30",
+   "ross_at": "For otherwise",
+   "moerbeke": "Si enim non hoc, ex necessitate",
+   "conf": "medium",
+   "why": "No ibi. By the owner's ruling on a prefatory statement: Aristotle states the point (1027a29-30), and the refutation begins with 'For otherwise', taken up in n. 1194. Also possible: 1027a29, since n. 1191 puts the statement under 'Dicit ergo primo'."
+  },
+  {
+   "line": "1027b11",
+   "gr": "δῆλον ἄρα ὅτι",
+   "ids": [
+    "M2:0.2.2.1.2.2.1.2.2.2"
+   ],
+   "ross_line": "1027b11",
+   "ross_at": "Clearly then the process",
+   "moerbeke": "Palam ergo quia usque ad aliquod",
+   "pointer": [
+    "1201",
+    "palam ergo"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 1191 and the words of n. 1201 agree, and n. 1201 expounds these lines."
+  },
+  {
+   "line": "1027b14",
+   "gr": "ἀλλ’ εἰς ἀρχὴν ποίαν",
+   "ids": [
+    "M2:0.2.2.1.2.2.1.2.2.3"
+   ],
+   "ross_line": "1027b14",
+   "ross_at": "But to what sort of starting-point",
+   "moerbeke": "Sed ad principium quale et causam",
+   "pointer": [
+    "1202",
+    "sed ad principium"
+   ],
+   "conf": "high",
+   "why": "The ibi of n. 1191 and the words of n. 1202 agree, and n. 1202 expounds these lines."
+  }
+ ],
+ "paras": [
+  {
+   "n": "1191",
+   "from": "1027a29",
+   "to": "1027a30",
+   "conf": "high",
+   "why": "Sets out the division, then expounds the opening statement: causes generable and corruptible without generation and corruption."
+  },
+  {
+   "n": "1192",
+   "from": "1027a29",
+   "to": "1027a30",
+   "conf": "high",
+   "why": "A difficulty from Avicenna against the statement just expounded."
+  },
+  {
+   "n": "1193",
+   "from": "1027a29",
+   "to": "1027a30",
+   "conf": "high",
+   "why": "Answers it and returns to the same statement."
+  },
+  {
+   "n": "1194",
+   "from": "1027a30",
+   "to": "1027a32",
+   "conf": "high",
+   "why": "'If this is not so, all will be of necessity', with the second premise, that what comes to be has a cause not accidental."
+  },
+  {
+   "n": "1195",
+   "from": "1027a32",
+   "to": "1027a34",
+   "conf": "high",
+   "why": "Whether this will be or not; it will if its cause is, and the cause if another is."
+  },
+  {
+   "n": "1196",
+   "from": "1027a34",
+   "to": "1027b1",
+   "conf": "high",
+   "why": "Taking time away from a finite time one comes to the now."
+  },
+  {
+   "n": "1197",
+   "from": "1027b1",
+   "to": "1027b6",
+   "conf": "high",
+   "why": "The example of the man who goes out, thirsts, and eats pungent food, to 'will die or not die'."
+  },
+  {
+   "n": "1198",
+   "from": "1027b5",
+   "to": "1027b6",
+   "conf": "medium",
+   "why": "Explains why the conclusion of 1027b5-6 follows of necessity; it bears on the whole example from 1027b1."
+  },
+  {
+   "n": "1199",
+   "from": "1027b6",
+   "to": "1027b10",
+   "conf": "high",
+   "why": "The leap to past events, and the contraries in the same body."
+  },
+  {
+   "n": "1200",
+   "from": "1027b10",
+   "to": "1027b11",
+   "conf": "medium",
+   "why": "The last sentence gives 'by disease or violence, not yet'; what goes before is his own inference that the premises are false, and touches 1027b8-10."
+  },
+  {
+   "n": "1201",
+   "from": "1027b11",
+   "to": "1027b14",
+   "conf": "high",
+   "why": "The conclusion: it goes back to a principle that has no further cause."
+  },
+  {
+   "n": "1202",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "high",
+   "why": "To what kind of cause the reduction is made. Its last sentence gives 1027b17-18, beyond the lecture's lines."
+  },
+  {
+   "n": "1203",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Opens his digression on fate and providence, against the teaching that not all is reduced to a per se cause. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1204",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "The two consequences of fate and providence that go against the text. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1205",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "The higher the cause, the wider its causality. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1206",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Example of the two plants. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1207",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Three grades of causes. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1208",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "The second grade, the heavenly body. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1209",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "The first grade, the divine cause. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1210",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Contingent things reduced to particular causes. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1211",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "The same reduced to a heavenly cause. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1212",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Some things are still accidental after that reduction. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1213",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Rational souls are not under the heavenly body. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1214",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Conclusion on fate. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1215",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "The same reduced to the divine cause. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1216",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Aristotle speaks here of particular causes. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1217",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Fate does not take away contingency; he recalls the contraries of 1027b9-10. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1218",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "The harder question of providence. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1219",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "One cause gives the effect and its proper accidents. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1220",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Providence gives necessity and contingency. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1221",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Effects follow the condition of their proximate causes. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  },
+  {
+   "n": "1222",
+   "from": "1027b14",
+   "to": "1027b16",
+   "conf": "medium",
+   "why": "Conclusion: providence does not make all necessary, against the argument of 1027a30-b11. Digression; set at the last lines, on the reduction to a cause, which it follows; it bears on the whole passage from 1027a29."
+  }
+ ],
+ "uncovered": [],
+ "marks": [
+  {
+   "n": "1191",
+   "la": "palam ergo quia usque ad aliquod",
+   "en": "It is evident",
+   "greek": [
+    [
+     "1027b11",
+     "δῆλον ἄρα ὅτι μέχρι τινὸς"
+    ]
+   ]
+  },
+  {
+   "n": "1191",
+   "la": "sed ad principium quale",
+   "en": "But to what kind of principle",
+   "greek": [
+    [
+     "1027b14",
+     "ἀλλ’ εἰς ἀρχὴν ποίαν"
+    ]
+   ]
+  },
+  {
+   "n": "1191",
+   "la": "sunt generabilia et corruptibilia",
+   "en": "are generable and corruptible",
+   "greek": [
+    [
+     "1027a29",
+     "γενητὰ καὶ φθαρτὰ"
+    ]
+   ]
+  },
+  {
+   "n": "1191",
+   "la": "sine generatione et corruptione",
+   "en": "without generation and corruption",
+   "greek": [
+    [
+     "1027a30",
+     "ἄνευ τοῦ γίγνεσθαι καὶ φθείρεσθαι"
+    ]
+   ]
+  },
+  {
+   "n": "1194",
+   "la": "Si enim non est verum hoc",
+   "en": "For if this statement were not true",
+   "greek": [
+    [
+     "1027a30",
+     "εἰ γὰρ μὴ"
+    ],
+    [
+     "1027a31",
+     "τοῦτ’"
+    ]
+   ]
+  },
+  {
+   "n": "1194",
+   "la": "omnia erunt ex necessitate",
+   "en": "all things would be of necessity",
+   "greek": [
+    [
+     "1027a31",
+     "ἐξ ἀνάγκης πάντ’ ἔσται"
+    ]
+   ]
+  },
+  {
+   "n": "1194",
+   "la": "cuiuslibet quod fit et corrumpitur, necesse sit esse aliquam causam per se et non per accidens",
+   "en": "there must be some proper cause, and not merely an accidental one, of each thing which is generated and corrupted",
+   "greek": [
+    [
+     "1027a31",
+     "τοῦ γιγνομένου καὶ φθειρομένου"
+    ],
+    [
+     "1027a32",
+     "μὴ κατὰ συμβεβηκὸς αἴτιόν τι ἀνάγκη εἶναι"
+    ]
+   ]
+  },
+  {
+   "n": "1195",
+   "la": "utrum sit futurum vel non",
+   "en": "whether a thing will be or not",
+   "greek": [
+    [
+     "1027a32",
+     "πότερον"
+    ],
+    [
+     "1027a33",
+     "γὰρ ἔσται τοδὶ ἢ οὔ"
+    ]
+   ]
+  },
+  {
+   "n": "1196",
+   "la": "perveniatur ad ipsum nunc",
+   "en": "the present moment is reached",
+   "greek": [
+    [
+     "1027b1",
+     "ἥξει ἐπὶ τὸ νῦν"
+    ]
+   ]
+  },
+  {
+   "n": "1197",
+   "la": "vel per infirmitatem, vel per violentiam, si exit",
+   "en": "either from illness or violence, if he leaves",
+   "greek": [
+    [
+     "1027b2",
+     "[νόσῳ ἢ] βίᾳ, ἐάν γε ἐξέλθῃ"
+    ]
+   ]
+  },
+  {
+   "n": "1197",
+   "la": "si sitit",
+   "en": "if he is thirsty",
+   "greek": [
+    [
+     "1027b2",
+     "ἐὰν διψήσῃ"
+    ]
+   ]
+  },
+  {
+   "n": "1197",
+   "la": "ad aliquod quod nunc est",
+   "en": "something which exists now",
+   "greek": [
+    [
+     "1027b3",
+     "εἰς ὃ νῦν ὑπάρχει"
+    ]
+   ]
+  },
+  {
+   "n": "1197",
+   "la": "in aliquod factorum",
+   "en": "something that has already happened",
+   "greek": [
+    [
+     "1027b3",
+     "ἢ εἰς"
+    ],
+    [
+     "1027b4",
+     "τῶν γεγονότων τι"
+    ]
+   ]
+  },
+  {
+   "n": "1197",
+   "la": "si comedit mordicantia",
+   "en": "if he eats highly seasoned",
+   "greek": [
+    [
+     "1027b4",
+     "εἰ ἐσθίει δριμέα"
+    ]
+   ]
+  },
+  {
+   "n": "1197",
+   "la": "iste moriatur vel non moriatur, ex necessitate erit",
+   "en": "this man will die or not die, will happen of necessity",
+   "greek": [
+    [
+     "1027b5",
+     "ἐξ ἀνάγκης ἀποθανεῖται"
+    ],
+    [
+     "1027b6",
+     "ἢ οὐκ ἀποθανεῖται"
+    ]
+   ]
+  },
+  {
+   "n": "1199",
+   "la": "supersiliat ad facta",
+   "en": "jumps back to something that has already happened",
+   "greek": [
+    [
+     "1027b6",
+     "ὑπερπηδήσῃ τις εἰς"
+    ],
+    [
+     "1027b7",
+     "τὰ γενόμενα"
+    ]
+   ]
+  },
+  {
+   "n": "1199",
+   "la": "Hoc autem dico inquantum est factum",
+   "en": "I say this insofar as it has occurred",
+   "greek": [
+    [
+     "1027b8",
+     "λέγω δὲ τὸ γεγονός"
+    ]
+   ]
+  },
+  {
+   "n": "1199",
+   "la": "omnia futura ex necessitate eveniant",
+   "en": "all future events happen of necessity",
+   "greek": [
+    [
+     "1027b8",
+     "ἐξ ἀνάγκης ἄρα πάντα ἔσται τὰ"
+    ],
+    [
+     "1027b9",
+     "ἐσόμενα"
+    ]
+   ]
+  },
+  {
+   "n": "1199",
+   "la": "viventem fore moriturum",
+   "en": "one now living is going to die",
+   "greek": [
+    [
+     "1027b9",
+     "τὸ ἀποθανεῖν τὸν ζῶντα"
+    ]
+   ]
+  },
+  {
+   "n": "1199",
+   "la": "duo contraria esse in eodem corpore",
+   "en": "there are two contraries in the same body",
+   "greek": [
+    [
+     "1027b10",
+     "τὰ ἐναντία ἐν τῷ αὐτῷ"
+    ]
+   ]
+  },
+  {
+   "n": "1200",
+   "la": "per infirmitatem vel violentiam",
+   "en": "either from illness or violence",
+   "greek": [
+    [
+     "1027b10",
+     "νόσῳ ἢ βίᾳ"
+    ]
+   ]
+  },
+  {
+   "n": "1201",
+   "la": "palam ergo",
+   "en": "It is evident",
+   "greek": [
+    [
+     "1027b11",
+     "δῆλον ἄρα"
+    ]
+   ]
+  },
+  {
+   "n": "1201",
+   "la": "vadit usque ad aliquod principium",
+   "en": "goes back to some principle",
+   "greek": [
+    [
+     "1027b11",
+     "μέχρι τινὸς"
+    ],
+    [
+     "1027b12",
+     "βαδίζει ἀρχῆς"
+    ]
+   ]
+  },
+  {
+   "n": "1201",
+   "la": "quodcumque evenit",
+   "en": "everything that happens by chance",
+   "greek": [
+    [
+     "1027b13",
+     "ὁπότερ’ ἔτυχεν"
+    ]
+   ]
+  },
+  {
+   "n": "1201",
+   "la": "non erit aliqua alia causa",
+   "en": "there will be no other cause",
+   "greek": [
+    [
+     "1027b13",
+     "αἴτιον τῆς γενέσεως αὐτῆς ἄλλο"
+    ],
+    [
+     "1027b14",
+     "οὐθέν"
+    ]
+   ]
+  },
+  {
+   "n": "1202",
+   "la": "sed ad principium",
+   "en": "But to what kind of principle",
+   "greek": [
+    [
+     "1027b14",
+     "ἀλλ’ εἰς ἀρχὴν"
+    ]
+   ]
+  },
+  {
+   "n": "1202",
+   "la": "anagoge",
+   "en": "avnagwgh",
+   "greek": [
+    [
+     "1027b14",
+     "ἡ ἀναγωγὴ"
+    ]
+   ]
+  },
+  {
+   "n": "1202",
+   "la": "ad quale principium et ad qualem causam",
+   "en": "to what kind of principle and what kind of cause",
+   "greek": [
+    [
+     "1027b14",
+     "εἰς ἀρχὴν ποίαν καὶ αἴτιον ποῖον"
+    ]
+   ]
+  },
+  {
+   "n": "1202",
+   "la": "sicut materia",
+   "en": "a material cause",
+   "greek": [
+    [
+     "1027b15",
+     "ὡς εἰς ὕλην"
+    ]
+   ]
+  },
+  {
+   "n": "1202",
+   "la": "cuius gratia",
+   "en": "that for the sake of which",
+   "greek": [
+    [
+     "1027b15",
+     "τὸ οὗ ἕνεκα"
+    ]
+   ]
+  },
+  {
+   "n": "1202",
+   "la": "sicut movens",
+   "en": "a mover",
+   "greek": [
+    [
+     "1027b15",
+     "ἢ ὡς εἰς"
+    ],
+    [
+     "1027b16",
+     "τὸ κινῆσαν"
+    ]
+   ]
+  },
+  {
+   "n": "1217",
+   "la": "ad compositionem ex contrariis sequitur mors animalis",
+   "en": "the death of an animal is a result of its being composed of contraries",
+   "greek": [
+    [
+     "1027b9",
+     "τὸ ἀποθανεῖν τὸν ζῶντα"
+    ],
+    [
+     "1027b10",
+     "τὰ ἐναντία ἐν τῷ αὐτῷ"
+    ]
+   ]
+  }
+ ],
+ "refs": [
+  {
+   "n": "1192",
+   "la": "in sua metaphysica",
+   "en": "in his Metaphysics",
+   "work": null,
+   "why": "Avicenna, Metaphysics; not held"
+  },
+  {
+   "n": "1202",
+   "la": "in secundo physicorum",
+   "en": "in Book II of the Physics",
+   "work": "Phys",
+   "cited": "198a2",
+   "lines": [
+    "198a2",
+    "198a5"
+   ],
+   "en_from": "Both belong to",
+   "en_to": "possible causes is infinite.",
+   "conf": "high",
+   "why": "Chance and the spontaneous both belong to the causes from which motion begins, which is what he says was shown there."
+  },
+  {
+   "n": "1202",
+   "la": "praetermittendum est loqui de ente per accidens, ex quo determinatum est sufficienter",
+   "en": "we must omit any discussion of accidental being",
+   "work": "Meta",
+   "aristotle": [
+    [
+     "1027b17",
+     "Περὶ μὲν οὖν τοῦ κατὰ συμβεβηκὸς ὄντος ἀφείσθω"
+    ],
+    [
+     "1027b18",
+     "διώρισται γὰρ ἱκανῶς"
+    ]
+   ],
+   "conf": "high",
+   "why": "The Latin Aristotle printed with this lecture ends with these words, which stand just after its lines."
+  }
+ ],
+ "doubts": [
+  "1027a29: the first member (…1.2.2.1) has no ibi. It is set at 1027a30, 'For otherwise', by the ruling on a prefatory statement; but n. 1191 puts the statement itself under 'Dicit ergo primo', which would begin the member at 1027a29.",
+  "1027b17: the Latin Aristotle of this lecture ends 'Ergo de ente secundum accidens praetermittatur. Determinatum est enim sufficienter', and n. 1202 expounds it, but the Greek for it is 1027b17-18, outside the lecture's lines.",
+  "n. 1203 to n. 1222 are a digression on fate and providence with no lines of their own; they are set at 1027b14-16, the last lines, though they bear on the whole argument from 1027a29.",
+  "1027b2: the Latin Aristotle has 'si exit, aut si facit; sed hoc, si aliud', with nothing for τοῦτο δὲ ἐὰν διψήσῃ here; Aquinas in n. 1197 has the thirst at this step ('si sitit').",
+  "n. 1191: Rowan's opening quotation mark before 'without generation and corruption, i.e.' is never closed.",
+  "n. 1197: Rowan puts 'the aforesaid future event' in quotation marks, but 'praedictum futurum' is Aquinas's own phrase, not Aristotle's.",
+  "n. 1199: the Latin 'in consequente est causa futura' looks like a slip for 'effectus futurus'; Rowan writes 'a future effect'.",
+  "n. 1201: the Latin 'ipsum erit cuius causa erit quodcumque evenit' makes whatever happens the cause of the principle; the sense wanted, and Rowan's, is that the principle is the cause of whatever happens.",
+  "n. 1201: Rowan's number 554 is matched in the worksheet with Greek beginning at ἔσται οὖν (1027b12), but his words 'It is evident' and the Latin 'palam ergo' are δῆλον ἄρα at 1027b11.",
+  "n. 1202: Rowan's 'avnagwgh,,' is a garbled print of the Greek word ἀναγωγή.",
+  "n. 1218 and n. 1220: Rowan has 'foreknown by God' for 'provisum a Deo', which is 'provided for' or 'foreseen', as he has it in n. 1222."
+ ]
+}
