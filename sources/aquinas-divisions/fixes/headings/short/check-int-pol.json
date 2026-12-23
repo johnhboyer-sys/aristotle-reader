@@ -1,0 +1,515 @@
+[
+ {
+  "work": "Int",
+  "id": "2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.1.1.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.1.2.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.1.3.2.2.2.1.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Int",
+  "id": "2.2.2.2.1.1.2.1.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.1.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.1.1",
+  "verdict": "fault",
+  "why": "It names the premise, that the city is a natural gathering of men, and not the point drawn from it, that man is naturally civil.",
+  "la": "Et cum civitas non sit nisi congregatio hominum, sequitur, quod homo sit animal naturaliter civile.",
+  "better": "How man's civil nature follows from the city's"
+ },
+ {
+  "work": "Pol",
+  "id": "1.2.3.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.1.3.2.3.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.1.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.1.3.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.1.2.2.2.2.1.3.2.3.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.1.2.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.1.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.1.2.2.2.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.2.3.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.1.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.1.2.1.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.1.2.4.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.1.2.3.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.1.2.2.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Pol",
+  "id": "2.2.2.1.1.2.1.3.2.2.3.2.1",
+  "verdict": "fine"
+ }
+]

@@ -1,0 +1,343 @@
+[
+ {
+  "work": "Phys",
+  "id": "P1:2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.1.3.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.1.3.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.1.3.1.2.3.1.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.1.3.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.2.1.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.2.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.1.2.2.2.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.1.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.1.2.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.1.2.1.3.1",
+  "verdict": "fault",
+  "why": "Abstraction is the corollary, not the solution, which is that both consider the same things differently; the heading fits only the later children.",
+  "la": "mathematicus et naturalis determinant de eisdem, scilicet punctis, lineis et superficiebus et huiusmodi, sed non eodem modo",
+  "better": "How mathematician and natural philosopher consider lines and surfaces differently"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.1.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.2.1.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.2.1.2.2.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.2.1.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.2.1.2.2.2.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.2.2.2.2.1.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.2.2.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:2.2.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.1.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.1.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.1.3.2.1",
+  "verdict": "fault",
+  "why": "The Latin gives no reason why motion fits no other genus; that it fits none is itself the reason it cannot be defined otherwise, and \"other\" has nothing to refer to.",
+  "la": "Cuius ratio est, quia motus non collocari potest in aliquo alio genere quam in genere actus existentis in potentia",
+  "better": "The one genus in which motion can be placed"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.2.1.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.1.2.1.2.3.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.2.2.1.2.3.2.2.2.2.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.2.2.2.1.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.2.2.2.1.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.2.2.2.1.2.2.3.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.1.2.2.2.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.1.2.2.1.2.2.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.1.2.2.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.1.4.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.2.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.2.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.2.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.1.2.2.2.3.1.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.2.2.2.1.1.2.2.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.2.2.2.1.1.2.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.2.2.2.1.1.2.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.2.2.2.2.3.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.2.2.2.2.3.2.1.1.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.1.2.2.2.2.3.2.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.2.2.2.1.1.1.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.2.2.2.1.1.1.2.1",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.2.2.2.1.1.1.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.2.2.2.1.2.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.2.2.2.2.2.2.1.3",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.2.2.2.2.2.2.2",
+  "verdict": "fine"
+ },
+ {
+  "work": "Phys",
+  "id": "P1:3.1.1.2.2.2.2.2.2.2.2.2.3",
+  "verdict": "fine"
+ }
+]
