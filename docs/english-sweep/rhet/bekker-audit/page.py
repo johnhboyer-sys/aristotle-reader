@@ -8,10 +8,11 @@ for s in NAME:
 want = [(s, n) for s in R for n, r in R[s].items() if r['how'] in ('open', 'unsettled')]; order = json.load(open(f'{H}/cards.json')) if os.path.exists(f'{H}/cards.json') else [dict(slot=s, n=n) for s, n in want]
 assert sorted(want) == sorted((o['slot'], o['n']) for o in order), (set(want) ^ {(o['slot'], o['n']) for o in order}); D = []
 for o in order:
-    s, n = o['slot'], o['n']; r = R[s][n]; c = C[s][r['chapter']]; W = c['words']; L = [g[0] for g in c['greek']]; j = L.index(n); a, b = r['i'], o.get('b') if o.get('b') is not None else r['better']['i']
+    s, n = o['slot'], o['n']; r = R[s][n]; c = C[s][r['chapter']]; W = c['words']; G = list({g[0]: g for k in C[s] for g in C[s][k]['greek']}.values()); L = [g[0] for g in G]; j = L.index(n); a, b = r['i'], o.get('b') if o.get('b') is not None else r['better']['i']
     lo, hi = max(0, min(a, b) - 45), min(len(W), max(a, b) + 45); num = lambda l: re.sub(r'^\d+[ab]', '', l); raw = lambda i: c['raw'][c['wstart'][i]:c['wend'][i]]
-    D.append(dict(id=f'{NAME[s].lower()}-{n}', n=n, tr=f"Rhet/{NAME[s]} · {'I II III'.split()[int(r['chapter'][0]) - 1]}.{r['chapter'][2:]}", ln=num(n), greek=c['greek'][j][1], before=[dict(n=num(L[q]), t=c['greek'][q][1]) for q in range(max(0, j - 4), j)], after=[dict(n=num(L[q]), t=c['greek'][q][1]) for q in range(j + 1, min(len(L), j + 4))],
+    D.append(dict(id=f'{NAME[s].lower()}-{n}', n=n, tr=f"Rhet/{NAME[s]} · {'I II III'.split()[int(r['chapter'][0]) - 1]}.{r['chapter'][2:]}", ln=num(n), greek=G[j][1], before=[dict(n=num(L[q]), t=G[q][1]) for q in range(max(0, j - 4), j)], after=[dict(n=num(L[q]), t=G[q][1]) for q in range(j + 1, min(len(L), j + 4))],
         w=[['' if i == lo else c['raw'][c['wend'][i - 1]:c['wstart'][i]], raw(i), i] for i in range(lo, hi)], a=[a, ' '.join(W[a:a + 4])], b=[b, ' '.join(W[b:b + 4])]))
+    if o.get('h'): D[-1].update(h=o['h'], p=o['p'])
     assert a != b and lo <= a < hi and lo <= b < hi
 LX, tot, hit, miss = lookup.table(D); js = lambda x: json.dumps(x, ensure_ascii=False).replace('<', '\\u003c'); t = open(f'{H}/page-template.html', encoding='utf-8').read()
 intro = open(f'{H}/page-intro.txt', encoding='utf-8').read().strip() if os.path.exists(f'{H}/page-intro.txt') else 'A is where the rules put it. B is where the AI readers put it. Tap a Greek word for its parse and definition.'

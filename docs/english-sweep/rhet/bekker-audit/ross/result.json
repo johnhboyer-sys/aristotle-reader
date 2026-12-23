@@ -32,7 +32,7 @@
 "chapter": "1.1",
 "i": 43,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "τινός = a certain extent; only \"all men\" after it is the line before, so R7 does not move it",
 "rules_word": 43,
 "better": null,
@@ -40,6 +40,7 @@
 "readers": [
 43,
 48,
+43,
 43
 ],
 "objections": [],
@@ -175,12 +176,13 @@
 "chapter": "1.1",
 "i": 336,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "αὐτὸν δή που τὸν δικαστὴν δεῖ = the judge must surely; only διώρικεν is late",
 "rules_word": 336,
 "better": null,
 "free": false,
 "readers": [
+336,
 336,
 336,
 336
@@ -685,12 +687,13 @@
 "chapter": "1.1",
 "i": 1545,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "καὶ ὅτι = (it is clear) further that; the clause is resumed here",
 "rules_word": 1545,
 "better": null,
 "free": false,
 "readers": [
+1545,
 1545,
 1545,
 1545
@@ -716,12 +719,13 @@
 "chapter": "1.1",
 "i": 1632,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "πρὸς δὲ τούτοις = furthermore",
 "rules_word": 1632,
 "better": null,
 "free": false,
 "readers": [
+1632,
 1632,
 1632,
 1632
@@ -887,12 +891,13 @@
 "chapter": "1.2",
 "i": 247,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "τοῦ ἤθους = the speaker's personal character; \"by\" is διά of the line before",
 "rules_word": 247,
 "better": null,
 "free": false,
 "readers": [
+247,
 247,
 247,
 247
@@ -918,12 +923,13 @@
 "chapter": "1.2",
 "i": 312,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "προδεδοξάσθαι ποιόν τινα = what people think of his character before",
 "rules_word": 312,
 "better": null,
 "free": false,
 "readers": [
+312,
 312,
 312,
 312
@@ -949,12 +955,13 @@
 "chapter": "1.2",
 "i": 381,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἀποδίδομεν τὰς κρίσεις = our judgements; opens the sentence",
 "rules_word": 381,
 "better": null,
 "free": false,
 "readers": [
+381,
 381,
 381,
 381
@@ -1204,12 +1211,13 @@
 "chapter": "1.2",
 "i": 853,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "ῥητορείας = of oratory, then \"has its advantages\" is ἔχει ἀγαθόν of the line before; oratory is resumed here",
 "rules_word": 853,
 "better": null,
 "free": false,
 "readers": [
+853,
 853,
 853,
 853
@@ -1263,12 +1271,13 @@
 "chapter": "1.2",
 "i": 961,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "διὰ τοιούτων = from other statements that are so; the sentence end stops R7",
 "rules_word": 961,
 "better": null,
 "free": false,
 "readers": [
+961,
 961,
 961,
 961
@@ -1378,17 +1387,19 @@
 {
 "n": "1357a10",
 "chapter": "1.2",
-"i": 1241,
-"rule": "R1",
-"how": "third",
-"why": "διὰ τὸ μὴ εἶναι ἔνδοξα = are so little accepted that; earlier words after it are not the majority",
-"rules_word": 1241,
+"i": 1250,
+"rule": "R7",
+"how": "three",
+"why": "μὴ εἶναι ἔνδοξα stands at 1241, then \"call for proof\" of the line before; ἀνάγκη τούτων τὸ μέν follows",
+"rules_word": 1250,
 "better": null,
 "free": false,
 "readers": [
 1241,
 1250,
-1241
+1241,
+1250,
+1250
 ],
 "objections": [],
 "script": 1241,
@@ -1400,11 +1411,11 @@
 "closing": null,
 "added": false,
 "greek": "διὰ τὸ μὴ εἶναι ἔνδοξα, ἀνάγκη δὲ τούτων τὸ μὲν",
-"words": "are so little accepted that they",
+"words": "Reasonings of the former kind will",
 "sent": [
 "differ"
 ],
-"at": "are so little accepted that they call for"
+"at": "Reasonings of the former kind will necessarily be"
 },
 {
 "n": "1357a15",
@@ -1691,12 +1702,13 @@
 "chapter": "1.2",
 "i": 1984,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "διώρισται περὶ αὐτῶν; \"more explicit\" is μᾶλλον φανερῶς of earlier lines",
 "rules_word": 1984,
 "better": null,
 "free": false,
 "readers": [
+1984,
 1984,
 1984,
 1984
@@ -2170,12 +2182,13 @@
 "chapter": "1.3",
 "i": 445,
 "rule": "R5",
-"how": "third",
+"how": "reread",
 "why": "ἑκάστοις τέλος closes the sentence, with nine earlier words before the next clause",
 "rules_word": 445,
 "better": null,
 "free": false,
 "readers": [
+445,
 445,
 445,
 445
@@ -2425,12 +2438,13 @@
 "chapter": "1.4",
 "i": 80,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἔστιν γάρ ... ἔνια opens the sentence",
 "rules_word": 80,
 "better": null,
 "free": false,
 "readers": [
+80,
 80,
 80,
 80
@@ -2599,12 +2613,13 @@
 "chapter": "1.4",
 "i": 409,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "τίνες καὶ πόσαι = number and extent, then \"of the country's sources of revenue\" is the line before; ὅπως follows",
 "rules_word": 409,
 "better": null,
 "free": false,
 "readers": [
+409,
 409,
 409,
 409
@@ -2745,12 +2760,13 @@
 "chapter": "1.4",
 "i": 742,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "προστεθῇ = may be increased, then \"if it is too small\" is the line before; καὶ εἴ τις περίεργος follows",
 "rules_word": 742,
 "better": null,
 "free": false,
 "readers": [
+742,
 742,
 742,
 742
@@ -2804,7 +2820,7 @@
 "chapter": "1.4",
 "i": 882,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἐστὶν ἡ σωτηρία = its whole welfare depends; the laws are the line before",
 "rules_word": 882,
 "better": null,
@@ -2812,7 +2828,8 @@
 "readers": [
 882,
 882,
-882
+882,
+883
 ],
 "objections": [],
 "script": 876,
@@ -3097,12 +3114,14 @@
 "chapter": "1.5",
 "i": 292,
 "rule": "R1",
-"how": "third",
-"why": "ὁμοίως is spread over \"As we have already ... so now\"; mostly this line's own words, so no R7",
+"how": "three",
+"why": "ὁμοίως is spread over the whole 'As we have already ... so now'",
 "rules_word": 292,
 "better": null,
 "free": true,
 "readers": [
+292,
+309,
 292,
 309,
 292
@@ -3549,12 +3568,13 @@
 "chapter": "1.5",
 "i": 1345,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "ὤν = is, then \"not free from disease\" is μὴ ἄνοσος of the line before; μηδὲ ἰσχυρός follows",
 "rules_word": 1345,
 "better": null,
 "free": false,
 "readers": [
+1345,
 1345,
 1345,
 1345
@@ -4153,12 +4173,13 @@
 "chapter": "1.6",
 "i": 1051,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ὑπέλαβον Κορίνθιοι = the Corinthians conceived themselves; only \"to be insulted\" is earlier",
 "rules_word": 1051,
 "better": null,
 "free": false,
 "readers": [
+1051,
 1051,
 1051,
 1051
@@ -4184,12 +4205,13 @@
 "chapter": "1.6",
 "i": 1119,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "new sentence; προαιροῦνται is merged in the clause before, which renders τὰ προαιρετά",
 "rules_word": 1119,
 "better": null,
 "free": false,
 "readers": [
+1119,
 1119,
 1119,
 1119
@@ -4215,12 +4237,13 @@
 "chapter": "1.6",
 "i": 1199,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "ἐὰν ὡς βούλονται = if it is as men wish",
 "rules_word": 1199,
 "better": null,
 "free": false,
 "readers": [
+1199,
 1199,
 1199,
 1199
@@ -4414,12 +4437,13 @@
 "chapter": "1.7",
 "i": 264,
 "rule": "R5",
-"how": "third",
+"how": "reread",
 "why": "ἀγαθὸν εἶναι closes the sentence, with over eight earlier words after it; ὑπερέχει γάρ is here",
 "rules_word": 264,
 "better": null,
 "free": false,
 "readers": [
+264,
 264,
 264,
 264
@@ -4809,12 +4833,13 @@
 "chapter": "1.7",
 "i": 1422,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "αὑτῆς ἑκάστη = each science, its own sphere; only \"being authoritative\" between is earlier",
 "rules_word": 1422,
 "better": null,
 "free": false,
 "readers": [
+1422,
 1422,
 1422,
 1422
@@ -4868,12 +4893,13 @@
 "chapter": "1.7",
 "i": 1600,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "ὑπάρχον = attaches, then \"to better men\" is the line before; ἢ ἁπλῶς follows",
 "rules_word": 1600,
 "better": null,
 "free": false,
 "readers": [
+1600,
 1600,
 1600,
 1600
@@ -4927,12 +4953,13 @@
 "chapter": "1.7",
 "i": 1765,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "ἧττον = least desire to bring about, the verb supplied with it",
 "rules_word": 1765,
 "better": null,
 "free": false,
 "readers": [
+1765,
 1765,
 1765,
 1765
@@ -5322,12 +5349,13 @@
 "chapter": "1.7",
 "i": 2885,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "φέρειν = base, then \"our arguments\" is the line before; ἐν τῷ προτρέπειν follows",
 "rules_word": 2885,
 "better": null,
 "free": false,
 "readers": [
+2885,
 2885,
 2885,
 2885
@@ -5437,17 +5465,19 @@
 "chapter": "1.8",
 "i": 219,
 "rule": "R3",
-"how": "R3 third",
-"why": "τοὔνομα, the line's first word, is here; the fraction parts \"is\" from its noun",
+"how": "R3 both",
+"why": "τοὔνομα, the line's first word, is 'the word implies'; the fraction falls between 'is' and its noun",
 "rules_word": 223,
 "better": null,
 "free": false,
 "readers": [
 223,
 223,
+223,
 223
 ],
 "objections": [
+219,
 219
 ],
 "script": 223,
@@ -5554,12 +5584,13 @@
 "chapter": "1.8",
 "i": 493,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "διὰ τίνων τε καὶ πῶς; own and earlier words after it are even, so no R7",
 "rules_word": 493,
 "better": null,
 "free": false,
 "readers": [
+493,
 493,
 493,
 493
@@ -5781,12 +5812,13 @@
 "chapter": "1.9",
 "i": 445,
 "rule": "R5",
-"how": "third",
+"how": "reread",
 "why": "τἀναντία alone closes the sentence, with ten earlier words after it",
 "rules_word": 445,
 "better": null,
 "free": false,
 "readers": [
+445,
 445,
 445,
 445
@@ -5924,12 +5956,13 @@
 "chapter": "1.9",
 "i": 779,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "μὴ περὶ αὑτόν = not oneself",
 "rules_word": 779,
 "better": null,
 "free": false,
 "readers": [
+779,
 779,
 779,
 779
@@ -6067,12 +6100,13 @@
 "chapter": "1.9",
 "i": 1105,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "ἐπαινουμένων = of what it specially admires",
 "rules_word": 1105,
 "better": null,
 "free": false,
 "readers": [
+1105,
 1105,
 1105,
 1105
@@ -6213,12 +6247,13 @@
 "chapter": "1.9",
 "i": 1500,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἐπὶ τὸ βέλτιον καὶ τὸ κάλλιον; \"than the appropriate ones\" completes the comparative",
 "rules_word": 1500,
 "better": null,
 "free": false,
 "readers": [
+1500,
 1500,
 1500,
 1500
@@ -6664,12 +6699,13 @@
 "chapter": "1.10",
 "i": 182,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἢ μίαν ἢ πλείους = quality or qualities; the sentence is recast",
 "rules_word": 182,
 "better": null,
 "free": true,
 "readers": [
+182,
 182,
 182,
 182
@@ -6751,7 +6787,7 @@
 "chapter": "1.10",
 "i": 389,
 "rule": "R4",
-"how": "third",
+"how": "reread",
 "why": "πόσα καὶ ποῖα comes after σκεπτέον and τούτων; 380 + 6/29 of 45, which is also where τούτων begins",
 "rules_word": 389,
 "better": null,
@@ -6759,6 +6795,7 @@
 "readers": [
 389,
 405,
+389,
 389
 ],
 "objections": [],
@@ -6981,7 +7018,7 @@
 "chapter": "1.10",
 "i": 847,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "διοίσει τι = are important; the colon stops R7",
 "rules_word": 847,
 "better": null,
@@ -6989,9 +7026,11 @@
 "readers": [
 847,
 847,
+847,
 847
 ],
 "objections": [
+857,
 857
 ],
 "script": 847,
@@ -7070,12 +7109,13 @@
 "chapter": "1.10",
 "i": 984,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "βίᾳ δὲ ὅσα opens the sentence",
 "rules_word": 984,
 "better": null,
 "free": false,
 "readers": [
+984,
 984,
 984,
 984
@@ -7185,12 +7225,13 @@
 "chapter": "1.10",
 "i": 1243,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "μείζονος ἐλάττονος μετάληψιν = the exchange of a greater evil for a less",
 "rules_word": 1243,
 "better": null,
 "free": false,
 "readers": [
+1243,
 1243,
 1243,
 1243
@@ -7580,12 +7621,13 @@
 "chapter": "1.11",
 "i": 677,
 "rule": "R5",
-"how": "third",
+"how": "reread",
 "why": "ἧττον alone closes the sentence, with over eight earlier words after it",
 "rules_word": 677,
 "better": null,
 "free": false,
 "readers": [
+677,
 677,
 677,
 677
@@ -7611,12 +7653,13 @@
 "chapter": "1.11",
 "i": 740,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "καὶ ποιοῦντές τι = or doing any little thing",
 "rules_word": 740,
 "better": null,
 "free": false,
 "readers": [
+740,
 740,
 740,
 740
@@ -7841,13 +7884,14 @@
 "chapter": "1.11",
 "i": 1209,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "αὐτῷ = himself, then \"as the possessor\" is ὑπάρχειν of the line before; τὸ ἀγαθόν follows",
 "rules_word": 1209,
 "better": null,
 "free": false,
 "readers": [
 1205,
+1209,
 1209,
 1209
 ],
@@ -8526,7 +8570,7 @@
 "chapter": "1.12",
 "i": 876,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ὡς ἀναγκαίου = that you want necessaries",
 "rules_word": 876,
 "better": null,
@@ -8534,6 +8578,7 @@
 "readers": [
 876,
 873,
+876,
 876
 ],
 "objections": [],
@@ -8726,12 +8771,13 @@
 "chapter": "1.12",
 "i": 1427,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "τὸ ἡδὺ καὶ τὸ καλόν = something fine and pleasant",
 "rules_word": 1427,
 "better": null,
 "free": false,
 "readers": [
+1427,
 1427,
 1427,
 1427
@@ -8813,12 +8859,13 @@
 "chapter": "1.12",
 "i": 1688,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἐδώδιμα = eatables",
 "rules_word": 1688,
 "better": null,
 "free": false,
 "readers": [
+1688,
 1688,
 1688,
 1688
@@ -8844,12 +8891,13 @@
 "chapter": "1.12",
 "i": 1755,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "οἰκείων ὕβρεις = outrages ... in his household; only the women are the line before",
 "rules_word": 1755,
 "better": null,
 "free": false,
 "readers": [
+1755,
 1755,
 1755,
 1755
@@ -9081,7 +9129,7 @@
 "chapter": "1.13",
 "i": 445,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "the pairs are reversed: ἑκόντος καὶ εἰδότος comes first",
 "rules_word": 445,
 "better": null,
@@ -9089,7 +9137,8 @@
 "readers": [
 445,
 445,
-445
+445,
+446
 ],
 "objections": [],
 "script": 454,
@@ -9140,12 +9189,13 @@
 "chapter": "1.13",
 "i": 585,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "τι = the object, then \"stolen not being consecrated\" is the line before; ἢ ἐπεργάσασθαι follows",
 "rules_word": 585,
 "better": null,
 "free": false,
 "readers": [
+585,
 585,
 585,
 585
@@ -9225,17 +9275,19 @@
 {
 "n": "1374a20",
 "chapter": "1.13",
-"i": 804,
-"rule": "R1",
-"how": "third",
-"why": "εἴρηται, among the first three words, comes first; \"the kind about which\" is not a majority, so no R7",
-"rules_word": 804,
+"i": 812,
+"rule": "R7",
+"how": "three",
+"why": "εἴρηται (We have now discussed) is followed by περὶ ὧν of the line before; the number goes after it, on νόμοι ἀγορεύουσιν",
+"rules_word": 812,
 "better": null,
 "free": false,
 "readers": [
 804,
 812,
-804
+804,
+812,
+813
 ],
 "objections": [],
 "script": 812,
@@ -9247,11 +9299,11 @@
 "closing": null,
 "added": false,
 "greek": "νόμοι ἀγορεύουσιν εἴρηται, τῶν δ' ἀγράφων δύο ἔστιν εἴδη·",
-"words": "We have now discussed the kind",
+"words": "the laws have something to say",
 "sent": [
 "differ"
 ],
-"at": "We have now discussed the kind about which"
+"at": "the laws have something to say. The other"
 },
 {
 "n": "1374a25",
@@ -9373,15 +9425,17 @@
 "chapter": "1.13",
 "i": 1111,
 "rule": "R6",
-"how": "third",
-"why": "ἁμαρτήματα/ἀδικήματα follow μὴ τοῦ ἴσου ἀξιοῦν = make us distinguish; back to the clause start",
+"how": "three",
+"why": "μὴ τοῦ ἴσου ἀξιοῦν = make us distinguish, opening the clause that holds ἀδικήματα",
 "rules_word": 1111,
 "better": null,
 "free": false,
 "readers": [
 1111,
 1111,
-1111
+1111,
+1114,
+1116
 ],
 "objections": [],
 "script": 1120,
@@ -9684,12 +9738,13 @@
 "chapter": "1.14",
 "i": 530,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἄν has no English; περὶ μὲν οὖν = so much, then, for",
 "rules_word": 530,
 "better": null,
 "free": false,
 "readers": [
+530,
 530,
 530,
 530
@@ -9799,7 +9854,7 @@
 "chapter": "1.15",
 "i": 176,
 "rule": "R3",
-"how": "third",
+"how": "reread",
 "why": "156 + 14/23 of 33",
 "rules_word": 176,
 "better": null,
@@ -9807,9 +9862,12 @@
 "readers": [
 176,
 176,
+176,
 176
 ],
-"objections": [],
+"objections": [
+174
+],
 "script": 173,
 "script_rule": "R3",
 "script_full_stops": 172,
@@ -10360,12 +10418,13 @@
 "chapter": "1.15",
 "i": 1424,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "δικαίου ἐστὶ βραβευτὴς ὁ δικαστής = the duty of the judge as umpire is to decide what is just",
 "rules_word": 1424,
 "better": null,
 "free": false,
 "readers": [
+1424,
 1424,
 1424,
 1424
@@ -10419,12 +10478,13 @@
 "chapter": "1.15",
 "i": 1560,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "κριταῖς = the judges",
 "rules_word": 1560,
 "better": null,
 "free": false,
 "readers": [
+1560,
 1560,
 1560,
 1560
@@ -10590,13 +10650,14 @@
 "chapter": "1.15",
 "i": 2078,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "αὐτόν = you yourself, then \"were unwilling to accept an oath\" is the line before; ὑπὲρ ὧν follows",
 "rules_word": 2078,
 "better": null,
 "free": false,
 "readers": [
 2070,
+2078,
 2078,
 2078
 ],
@@ -10957,7 +11018,7 @@
 "chapter": "2.1",
 "i": 631,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "δύο τούτων = two of these; 'one or' before it is the earlier line's (τὸ μὲν ἓν ἢ)",
 "rules_word": 631,
 "better": null,
@@ -10965,7 +11026,8 @@
 "readers": [
 632,
 631,
-631
+631,
+632
 ],
 "objections": [],
 "script": 623,
@@ -11131,12 +11193,13 @@
 "chapter": "2.2",
 "i": 285,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "ἐκείνῳ = his getting it, 'getting it' only filling out the pronoun; too few words between for R5",
 "rules_word": 285,
 "better": null,
 "free": false,
 "readers": [
+285,
 285,
 285,
 285
@@ -11532,13 +11595,14 @@
 "chapter": "2.2",
 "i": 1287,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "ὡς παρὰ ἡττόνων = seem to think that they were conferred by inferiors, ὡς being 'seem to think'",
 "rules_word": 1287,
 "better": null,
 "free": false,
 "readers": [
 1290,
+1287,
 1287,
 1287
 ],
@@ -11648,13 +11712,14 @@
 "chapter": "2.2",
 "i": 1600,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "ὀλιγωρία = such a slight; only 'is unjustifiable' after it is earlier, so no majority for R7",
 "rules_word": 1600,
 "better": null,
 "free": false,
 "readers": [
 1605,
+1600,
 1600,
 1600
 ],
@@ -12137,12 +12202,13 @@
 "chapter": "2.4",
 "i": 0,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "the line opens the chapter; 'now turn to' carries δέ and leads straight into φιλοῦσι καὶ μισοῦσι",
 "rules_word": 0,
 "better": null,
 "free": false,
 "readers": [
+0,
 0,
 0,
 0
@@ -12252,12 +12318,13 @@
 "chapter": "2.4",
 "i": 277,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "φιλουμένους ὑπὸ = are liked by; 'those whom we like' is also this line's τῶν φιλουμένων αὐτοῖς",
 "rules_word": 277,
 "better": null,
 "free": false,
 "readers": [
+277,
 277,
 277,
 277
@@ -12759,12 +12826,13 @@
 "chapter": "2.5",
 "i": 91,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "ἀλλὰ σύνεγγυς = but so near; 'not remote' after 'appear' is the earlier line's μὴ πόρρω",
 "rules_word": 91,
 "better": null,
 "free": false,
 "readers": [
+91,
 91,
 91,
 91
@@ -12790,13 +12858,14 @@
 "chapter": "2.5",
 "i": 164,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "συντεινούσας = in ways that tend, but 'to cause us great pain' is εἰς λύπην μεγάλην of the line before; διὸ = Hence",
 "rules_word": 164,
 "better": null,
 "free": false,
 "readers": [
 155,
+164,
 164,
 164
 ],
@@ -12959,17 +13028,19 @@
 {
 "n": "1382b20",
 "chapter": "2.5",
-"i": 577,
-"rule": "R7",
-"how": "third",
-"why": "παρρησιαστικοί = outspoken, then 'whom we have to fear' completes the earlier clause; ἀλλὰ οἱ πρᾶοι follows",
-"rules_word": 577,
+"i": 571,
+"rule": "R1",
+"how": "three",
+"why": "παρρησιαστικοί = outspoken",
+"rules_word": 571,
 "better": null,
 "free": false,
 "readers": [
 571,
 571,
-577
+577,
+571,
+571
 ],
 "objections": [],
 "script": 577,
@@ -12981,11 +13052,11 @@
 "closing": null,
 "added": false,
 "greek": "παρρησιαστικοί, ἀλλὰ οἱ πρᾶοι καὶ εἴρωνες καὶ πανοῦργοι·",
-"words": "but the quiet dissembling unscrupulous since",
+"words": "outspoken whom we have to fear",
 "sent": [
 "script elsewhere"
 ],
-"at": "but the quiet, dissembling, unscrupulous; since we never"
+"at": "outspoken whom we have to fear, but the"
 },
 {
 "n": "1382b25",
@@ -13020,15 +13091,17 @@
 "chapter": "2.5",
 "i": 700,
 "rule": "R1",
-"how": "third",
-"why": "τι φθαρτικὸν πάθος = something destructive happening; 'happen' is shared with πείσεσθαι, so no clear majority of earlier words",
+"how": "three",
+"why": "τι φθαρτικὸν πάθος = something destructive (will happen)",
 "rules_word": 700,
 "better": null,
 "free": false,
 "readers": [
 700,
 700,
-700
+700,
+706,
+706
 ],
 "objections": [],
 "script": 706,
@@ -13107,13 +13180,14 @@
 "chapter": "2.5",
 "i": 921,
 "rule": "R6",
-"how": "third",
+"how": "reread",
 "why": "ἄλλοι μείζους ἔπαθον = it has happened to others; the clause opens with δεικνύναι = pointing out, this line's",
 "rules_word": 921,
 "better": null,
 "free": false,
 "readers": [
 924,
+921,
 921,
 921
 ],
@@ -13166,12 +13240,13 @@
 "chapter": "2.5",
 "i": 1051,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "τὰ σωτήρια ἐγγύς = the near presence of what inspires confidence; the earlier words after it are no majority",
 "rules_word": 1051,
 "better": null,
 "free": false,
 "readers": [
+1051,
 1051,
 1051,
 1051
@@ -13253,12 +13328,13 @@
 "chapter": "2.5",
 "i": 1289,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "οἴωνται = we believe; 'superior' is this line's too",
 "rules_word": 1289,
 "better": null,
 "free": false,
 "readers": [
+1289,
 1289,
 1289,
 1289
@@ -13340,12 +13416,13 @@
 "chapter": "2.5",
 "i": 1427,
 "rule": "R6",
-"how": "third",
+"how": "reread",
 "why": "φοβερῶν = causes of fear; the clause opens with εἴρηται = So much",
 "rules_word": 1427,
 "better": null,
 "free": false,
 "readers": [
+1427,
 1427,
 1427,
 1427
@@ -14025,12 +14102,13 @@
 "chapter": "2.6",
 "i": 1611,
 "rule": "R6",
-"how": "third",
+"how": "reread",
 "why": "ἐκ τῶν ἐναντίων = we need only consider the converse cases; clause start",
 "rules_word": 1611,
 "better": null,
 "free": false,
 "readers": [
+1611,
 1611,
 1611,
 1611
@@ -14056,12 +14134,13 @@
 "chapter": "2.7",
 "i": 68,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἂν ᾖ σφόδρα δεόμενος = if shown to one who is in great need",
 "rules_word": 68,
 "better": null,
 "free": false,
 "readers": [
+68,
 68,
 68,
 68
@@ -14591,13 +14670,14 @@
 "chapter": "2.8",
 "i": 890,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "τοῖς τοιούτοις καιροῖς ὄντας = in such times of trial, the victims; the earlier words after it are no majority",
 "rules_word": 890,
 "better": null,
 "free": false,
 "readers": [
 902,
+890,
 890,
 890
 ],
@@ -14862,13 +14942,14 @@
 "chapter": "2.9",
 "i": 555,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἀγαθά = the goods; 'of nature' alone after it is earlier",
 "rules_word": 555,
 "better": null,
 "free": false,
 "readers": [
 558,
+555,
 555,
 555
 ],
@@ -15285,12 +15366,13 @@
 "chapter": "2.10",
 "i": 388,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "καὶ ἀντεραστάς = or in love",
 "rules_word": 388,
 "better": null,
 "free": false,
 "readers": [
+388,
 388,
 388,
 388
@@ -15400,7 +15482,7 @@
 "chapter": "2.11",
 "i": 71,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "ἔστιν = have got, but 'not', 'them', 'ourselves' are the earlier line's; διὸ καὶ ἐπιεικές follows",
 "rules_word": 71,
 "better": null,
@@ -15408,6 +15490,7 @@
 "readers": [
 71,
 66,
+71,
 71
 ],
 "objections": [],
@@ -15851,12 +15934,13 @@
 "chapter": "2.12",
 "i": 528,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "ἀρετὴ τοῦ καλοῦ = moral goodness leads us to choose what is noble, the verb supplied in this clause",
 "rules_word": 528,
 "better": null,
 "free": false,
 "readers": [
+528,
 528,
 528,
 528
@@ -15882,13 +15966,14 @@
 "chapter": "2.12",
 "i": 547,
 "rule": "R3",
-"how": "third",
+"how": "reread",
 "why": "6/24 of the 42 words 537-578 is 10.5, between 547 and 548; 547 is also ἄλλων ἡλικιῶν",
 "rules_word": 547,
 "better": null,
 "free": false,
 "readers": [
 548,
+547,
 547,
 547
 ],
@@ -16404,12 +16489,13 @@
 "chapter": "2.15",
 "i": 28,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "τὰ ἤθη ποιὰ ἄττα συμβαίνει τοῖς ἀνθρώποις = human character is affected; 'by which' is δι' ὅσα",
 "rules_word": 28,
 "better": null,
 "free": false,
 "readers": [
+28,
 28,
 28,
 28
@@ -16547,7 +16633,7 @@
 "chapter": "2.16",
 "i": 91,
 "rule": "R1",
-"how": "third",
+"how": "three",
 "why": "διατρίβειν περὶ = occupied with; 'regularly' is εἰωθέναι of the line before",
 "rules_word": 91,
 "better": null,
@@ -16555,7 +16641,9 @@
 "readers": [
 91,
 91,
-91
+91,
+87,
+87
 ],
 "objections": [],
 "script": 87,
@@ -16970,12 +17058,13 @@
 "chapter": "2.19",
 "i": 30,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "εἶναι δυνατόν = it is possible; 'It may plausibly be argued' heads the whole list",
 "rules_word": 30,
 "better": null,
 "free": false,
 "readers": [
+30,
 30,
 30,
 30
@@ -17225,12 +17314,13 @@
 "chapter": "2.19",
 "i": 635,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "πράττουσιν = does do, the earliest of the line's first three words",
 "rules_word": 635,
 "better": null,
 "free": false,
 "readers": [
+635,
 635,
 635,
 635
@@ -18081,12 +18171,13 @@
 "chapter": "2.21",
 "i": 474,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἐπίλογον = the supplement; only 'first' after it is earlier",
 "rules_word": 474,
 "better": null,
 "free": false,
 "readers": [
+474,
 474,
 474,
 474
@@ -18224,12 +18315,13 @@
 "chapter": "2.21",
 "i": 740,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "καὶ ἐπὶ τὸ = Or, if he is calling on them",
 "rules_word": 740,
 "better": null,
 "free": false,
 "readers": [
+740,
 740,
 740,
 740
@@ -18629,17 +18721,19 @@
 {
 "n": "1396a15",
 "chapter": "2.22",
-"i": 378,
-"rule": "R6",
-"how": "third",
-"why": "ὑπαρχόντων καλῶν = the noble deeds; the clause opens with ἐπαινοῦσι πάντες = All eulogy",
-"rules_word": 378,
+"i": 383,
+"rule": "R4",
+"how": "three",
+"why": "ὑπαρχόντων ἢ δοκούντων = real or imaginary, after all eulogy and noble deeds; 3/10 of words 378-394",
+"rules_word": 383,
 "better": null,
 "free": false,
 "readers": [
 385,
 378,
-378
+378,
+383,
+383
 ],
 "objections": [],
 "script": 383,
@@ -18651,11 +18745,11 @@
 "closing": null,
 "added": false,
 "greek": "ὑπαρχόντων ἢ δοκούντων ὑπάρχειν καλῶν ἐπαινοῦσι πάντες.",
-"words": "All eulogy is based upon the",
+"words": "the noble deeds--real or imaginary--that stand",
 "sent": [
 "differ"
 ],
-"at": "All eulogy is based upon the noble deeds--real"
+"at": "the noble deeds--real or imaginary--that stand to the"
 },
 {
 "n": "1396a20",
@@ -18690,12 +18784,13 @@
 "chapter": "2.22",
 "i": 508,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "δρᾶν = do, then 'the same thing' is the line before; καὶ γὰρ συμβουλεύοντα opens the new sentence",
 "rules_word": 508,
 "better": null,
 "free": false,
 "readers": [
+508,
 508,
 508,
 508
@@ -18887,17 +18982,19 @@
 {
 "n": "1396b25",
 "chapter": "2.22",
-"i": 988,
-"rule": "R2",
-"how": "third",
-"why": "καὶ συλλογισμός = syllogistic proof and; the three earlier words after it are no majority",
-"rules_word": 988,
+"i": 994,
+"rule": "R7",
+"how": "three",
+"why": "καὶ συλλογισμός = syllogistic proof, but \"disproof in dialectic\" is the line before; new sentence follows",
+"rules_word": 994,
 "better": null,
 "free": false,
 "readers": [
 994,
 988,
-988
+988,
+994,
+994
 ],
 "objections": [],
 "script": 988,
@@ -18909,11 +19006,11 @@
 "closing": 2,
 "added": false,
 "greek": "καὶ συλλογισμός. ἔστι δὲ τὸ μὲν δεικτικὸν ἐνθύμημα τὸ ἐξ",
-"words": "syllogistic proof and disproof in dialectic",
+"words": "The demonstrative enthymeme is formed by",
 "sent": [
 "differ"
 ],
-"at": "syllogistic proof and disproof in dialectic. The demonstrative"
+"at": "The demonstrative enthymeme is formed by the conjunction"
 },
 {
 "n": "1396b30",
@@ -19032,7 +19129,7 @@
 "chapter": "2.23",
 "i": 90,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "οὐδ' ἄν = Then ... no, opening the main clause",
 "rules_word": 90,
 "better": null,
@@ -19040,9 +19137,12 @@
 "readers": [
 90,
 90,
+90,
 90
 ],
-"objections": [],
+"objections": [
+98
+],
 "script": 90,
 "script_rule": "R1",
 "script_full_stops": 90,
@@ -19147,18 +19247,20 @@
 "chapter": "2.23",
 "i": 349,
 "rule": "R3",
-"how": "R3 third",
-"why": "357 is the last word of the question that renders ποιήσας ποιῆσαι, the line's first words; the question's start serves the reader",
+"how": "R3 both",
+"why": "the fraction hits the last word of the clause that renders ποιήσας ποιῆσαι; its start serves the reader",
 "rules_word": 357,
 "better": null,
 "free": false,
 "readers": [
 357,
 357,
+357,
 357
 ],
 "objections": [
 352,
+349,
 349
 ],
 "script": 357,
@@ -19237,12 +19339,13 @@
 "chapter": "2.23",
 "i": 573,
 "rule": "R4",
-"how": "third",
+"how": "reread",
 "why": "τοὺς πλησίον τύπτει comes only after 'who strikes his father'; 3/22 of the sentence, and 'a man' is the subject of τύπτει",
 "rules_word": 573,
 "better": null,
 "free": false,
 "readers": [
+573,
 573,
 573,
 573
@@ -19268,12 +19371,13 @@
 "chapter": "2.23",
 "i": 688,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "μήτε μᾶλλον μήτε ἧττον = in a case of parity",
 "rules_word": 688,
 "better": null,
 "free": false,
 "readers": [
+688,
 688,
 688,
 688
@@ -20394,12 +20498,13 @@
 "chapter": "2.23",
 "i": 3477,
 "rule": "R6",
-"how": "third",
+"how": "reread",
 "why": "ἐνδέχεσθαι ἔφη = replied, 'Impossible'; clause start",
 "rules_word": 3477,
 "better": null,
 "free": false,
 "readers": [
+3477,
 3477,
 3477,
 3477
@@ -20792,14 +20897,16 @@
 "chapter": "2.24",
 "i": 356,
 "rule": "R2",
-"how": "third",
-"why": "λέγεται = having the meaning of; six words to the next sentence, so not R5, and only 'worth speech' is earlier",
+"how": "three",
+"why": "λέγεται = having the meaning; only six words to the next sentence, so not R5, and earlier words are not the majority",
 "rules_word": 356,
 "better": null,
 "free": false,
 "readers": [
 362,
 356,
+356,
+362,
 356
 ],
 "objections": [
@@ -20910,12 +21017,13 @@
 "chapter": "2.24",
 "i": 670,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "αὐξήσῃ τὸ πρᾶγμα = we paint a highly-coloured picture of the situation; own words outnumber the earlier ones after it",
 "rules_word": 670,
 "better": null,
 "free": false,
 "readers": [
+670,
 670,
 670,
 670
@@ -21221,12 +21329,13 @@
 "chapter": "2.24",
 "i": 1420,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "ᾖ = he is, then 'open to the charge' is the earlier line's ἔνοχος; first whole word after it",
 "rules_word": 1420,
 "better": null,
 "free": false,
 "readers": [
+1420,
 1420,
 1420,
 1420
@@ -21423,12 +21532,14 @@
 "chapter": "2.25",
 "i": 337,
 "rule": "R1",
-"how": "third",
+"how": "three",
 "why": "τὰ μὲν ἐκ τῶν = those which argue from; 'Enthymemes based upon Probabilities' is the next line",
 "rules_word": 337,
 "better": null,
 "free": false,
 "readers": [
+337,
+332,
 337,
 332,
 337
@@ -21454,12 +21565,13 @@
 "chapter": "2.25",
 "i": 406,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "τοῦ ἐν μέρει ὄντος = particular proposition; the clause before it is mostly the earlier line's",
 "rules_word": 406,
 "better": null,
 "free": false,
 "readers": [
+406,
 406,
 406,
 406
@@ -21485,12 +21597,13 @@
 "chapter": "2.25",
 "i": 475,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἀπολογούμενον = in defence, earliest of the opening words; 'always' is the line before",
 "rules_word": 475,
 "better": null,
 "free": false,
 "readers": [
+475,
 475,
 475,
 475
@@ -21603,7 +21716,7 @@
 "chapter": "2.25",
 "i": 752,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "Ἀναλυτικῶν is the whole line, so it has no next sentence for R5 or R7 to move to",
 "rules_word": 752,
 "better": null,
@@ -21611,6 +21724,7 @@
 "readers": [
 752,
 767,
+752,
 752
 ],
 "objections": [
@@ -21693,12 +21807,13 @@
 "chapter": "2.26",
 "i": 57,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ὥσπερ καὶ = just as",
 "rules_word": 57,
 "better": null,
 "free": false,
 "readers": [
+57,
 57,
 57,
 57
@@ -22002,21 +22117,23 @@
 {
 "n": "1404a1",
 "chapter": "3.1",
-"i": 416,
+"i": 425,
 "rule": "R3",
-"how": "R3 third",
-"why": "καλῶς ὑπολαμβανόμενον = very properly regarded; the fraction falls inside 'an elevated subject', which renders φορτικόν of the line before",
+"how": "R3 both",
+"why": "421 is inside a phrase of the line before (φορτικόν); the line's own sentence ἀλλ' ὅλης οὔσης opens at 'Still'",
 "rules_word": 421,
 "better": null,
 "free": false,
 "readers": [
 421,
 421,
+421,
 421
 ],
 "objections": [
 425,
-416
+416,
+425
 ],
 "script": null,
 "script_rule": null,
@@ -22027,11 +22144,11 @@
 "closing": 2,
 "added": false,
 "greek": "καλῶς ὑπολαμβανόμενον. ἀλλ' ὅλης οὔσης πρὸς δόξαν τῆς",
-"words": "is-very properly-not regarded as an elevated",
+"words": "Still the whole business of rhetoric",
 "sent": [
 "objection"
 ],
-"at": "is-very properly-not regarded as an elevated subject of"
+"at": "Still, the whole business of rhetoric being concerned"
 },
 {
 "n": "1404a5",
@@ -22066,12 +22183,13 @@
 "chapter": "3.1",
 "i": 541,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ὡδὶ ἢ ὡδὶ εἰπεῖν = the way in which a thing is said; δηλῶσαι follows",
 "rules_word": 541,
 "better": null,
 "free": false,
 "readers": [
+541,
 541,
 541,
 541
@@ -22753,12 +22871,13 @@
 "chapter": "3.2",
 "i": 1152,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "τόδε ἀντὶ τοῦδε εἰπεῖν = in whatever words you put; σημαίνει (your meaning is) follows",
 "rules_word": 1152,
 "better": null,
 "free": false,
 "readers": [
+1152,
 1152,
 1152,
 1152
@@ -23008,15 +23127,21 @@
 "chapter": "3.3",
 "i": 208,
 "rule": "R1",
-"how": "third",
+"how": "unsettled",
 "why": "τὸ εἰωθός = the usual level; only half the clause before it is this line's (ἐξαλλάττει = lift above is earlier), so no R6",
 "rules_word": 208,
-"better": null,
+"better": {
+"i": 202,
+"w": "since they lift our",
+"why": "τὸ εἰωθός = the usual level; clause opens with γάρ = since and holds τὴν λέξιν = our style"
+},
 "free": false,
 "readers": [
 208,
 202,
-208
+208,
+205,
+202
 ],
 "objections": [],
 "script": 202,
@@ -23067,12 +23192,13 @@
 "chapter": "3.3",
 "i": 341,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "μουσεῖον = school of the Muses; 'had he inherited' is the lesser part, so no R7",
 "rules_word": 341,
 "better": null,
 "free": false,
 "readers": [
+341,
 341,
 341,
 341
@@ -23098,12 +23224,13 @@
 "chapter": "3.3",
 "i": 395,
 "rule": "R2",
-"how": "third",
+"how": "reread",
 "why": "ψυχῆς ἐπιθυμίαν = his soul's desire; the earlier words after it are not the greater part",
 "rules_word": 395,
 "better": null,
 "free": false,
 "readers": [
+395,
 395,
 395,
 395
@@ -23717,12 +23844,13 @@
 "chapter": "3.5",
 "i": 585,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "οἷον ψόφῳ καὶ χρώματι = Thus either sound or colour; 'will fail to work out' goes with οὐ κοινόν",
 "rules_word": 585,
 "better": null,
 "free": false,
 "readers": [
+585,
 585,
 585,
 585
@@ -23944,12 +24072,13 @@
 "chapter": "3.7",
 "i": 122,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἡ οἰκεία λέξις is the earliest of the opening words; πρᾶγμα (story) follows; the earlier words do not outnumber the line's",
 "rules_word": 122,
 "better": null,
 "free": false,
 "readers": [
+122,
 122,
 122,
 122
@@ -25297,12 +25426,13 @@
 "chapter": "3.10",
 "i": 703,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "γάμον ἐγχρονιζουσῶν = put off marrying; 'his daughters' is the line before",
 "rules_word": 703,
 "better": null,
 "free": false,
 "readers": [
+703,
 703,
 703,
 703
@@ -26283,12 +26413,13 @@
 "chapter": "3.11",
 "i": 1675,
 "rule": "R3",
-"how": "third",
+"how": "reread",
 "why": "0/4: διό = Consequently, the sentence's first word; the Attic orators sentence was moved ahead of it",
 "rules_word": 1675,
 "better": null,
 "free": false,
 "readers": [
+1675,
 1675,
 1675,
 1675
@@ -26512,12 +26643,13 @@
 "chapter": "3.12",
 "i": 553,
 "rule": "R6",
-"how": "third",
+"how": "reread",
 "why": "οὖν ... δοκεῖ = and therefore people think that; these words of the line open the statement before 'if' = εἰ",
 "rules_word": 553,
 "better": null,
 "free": false,
 "readers": [
+553,
 553,
 553,
 553
@@ -26571,12 +26703,13 @@
 "chapter": "3.12",
 "i": 727,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἐν πᾶσιν τούτοις = in all these branches",
 "rules_word": 727,
 "better": null,
 "free": false,
 "readers": [
+727,
 727,
 727,
 727
@@ -27592,13 +27725,14 @@
 "chapter": "3.15",
 "i": 486,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "λόγον goes into 'answered'; 'for my words there' = αὐτῶν, ἐκεῖ of the line before; then ἢ δώσειν = I am ready to do so",
 "rules_word": 486,
 "better": null,
 "free": false,
 "readers": [
 482,
+486,
 486,
 486
 ],
@@ -28567,19 +28701,21 @@
 {
 "n": "1418b1",
 "chapter": "3.17",
-"i": 814,
+"i": 817,
 "rule": "R3",
-"how": "third",
-"why": "7/11 of the 22 words 800-821; ἤ = than is only three words on",
+"how": "R3 both",
+"why": "ἢ τὸν λόγον ἀκριβῆ opens here; the fraction falls inside χρηστὸν φαίνεσθαι of the line before",
 "rules_word": 814,
 "better": null,
 "free": false,
 "readers": [
 814,
 814,
+814,
 814
 ],
 "objections": [
+817,
 817
 ],
 "script": 814,
@@ -28591,11 +28727,11 @@
 "closing": 4,
 "added": false,
 "greek": "ἢ τὸν λόγον ἀκριβῆ. τῶν δὲ ἐνθυμημάτων τὰ ἐλεγκτικὰ",
-"words": "an honest fellow than as a",
+"words": "than as a subtle reasoner Refutative",
 "sent": [
 "objection"
 ],
-"at": "an honest fellow than as a subtle reasoner."
+"at": "than as a subtle reasoner. Refutative enthymemes are"
 },
 {
 "n": "1418b5",
@@ -28630,12 +28766,13 @@
 "chapter": "3.17",
 "i": 939,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "ἐναντίωσις = case for the other side, then πολύχους ᾖ of the line before; πρότερον τὰ ἐναντία opens here",
 "rules_word": 939,
 "better": null,
 "free": false,
 "readers": [
+939,
 939,
 939,
 939
@@ -28661,12 +28798,13 @@
 "chapter": "3.17",
 "i": 1008,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "why": "from 'our minds' to 'prejudiced' 8 of 14 words are ἄνθρωπον προδιαβεβλημένον of the line before; then τὸν αὐτὸν τρόπον οὐδέ",
 "rules_word": 1008,
 "better": null,
 "free": false,
 "readers": [
+1008,
 1008,
 1008,
 1008
@@ -28751,12 +28889,13 @@
 "chapter": "3.17",
 "i": 1209,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "καὶ τὸν Χάρωνα = and puts into the mouth of Charon",
 "rules_word": 1209,
 "better": null,
 "free": false,
 "readers": [
+1209,
 1209,
 1209,
 1209
@@ -29240,12 +29379,13 @@
 "chapter": "3.19",
 "i": 239,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "πολλάκις εἰπεῖν = repeat frequently, before εὐμαθής = easily understood; 'repeat' is joined to 'introduction'",
 "rules_word": 239,
 "better": null,
 "free": false,
 "readers": [
+239,
 239,
 239,
 239
@@ -29271,12 +29411,13 @@
 "chapter": "3.19",
 "i": 344,
 "rule": "R1",
-"how": "third",
+"how": "reread",
 "why": "ἄμφω εἶπον = you have both handled, just before τὸ αὐτό = the same point",
 "rules_word": 344,
 "better": null,
 "free": false,
 "readers": [
+344,
 344,
 344,
 344

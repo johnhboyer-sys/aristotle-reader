@@ -31,6 +31,7 @@ h1{font:600 clamp(30px,6vw,44px)/1.05 Oswald,"Arial Narrow",sans-serif;text-tran
 .opt{all:unset;cursor:pointer;box-sizing:border-box;min-height:52px;display:flex;align-items:center;justify-content:center;text-align:center;border:1.5px solid var(--line);border-radius:10px;font:500 18px/1.25 Oswald,sans-serif;padding:6px 10px;background:var(--bg)}
 .opt:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .opt[aria-pressed=true]{border-color:var(--pick);box-shadow:0 0 0 2px var(--pick)}
+h2{font:600 26px/1.1 Oswald,"Arial Narrow",sans-serif;margin:34px 0 6px}.gd{margin:0 0 14px}
 .saved{font-size:15px;color:var(--mut);min-height:1.4em;margin-top:8px}
 .foot{font-size:15px;color:var(--mut)}
 /*CTX-CSS*/
@@ -73,7 +74,7 @@ const GW = /[̀-ΆΈ-Ͽἀ-ᾼι-῿]+['’ʼ᾽]?/g;
 const gk = t => { let o = '', at = 0; for (const m of t.matchAll(GW)) { o += esc(t.slice(at, m.index)) + `<span class="gw" role="button" tabindex="0" data-f="${esc(m[0].replace(/[’ʼ᾽]/, "'"))}">${esc(m[0])}</span>`; at = m.index + m[0].length; } return o + esc(t.slice(at)); };
 /*GW-JS-END*/
 const cs = document.getElementById('cs');
-cs.innerHTML = D.map(c => `<div class="case side" data-q="${esc(c.id)}"><div class="key">${esc(c.n)}</div><div class="tr">${esc(c.tr)}</div>
+cs.innerHTML = D.map(c => (c.h ? `<h2>${esc(c.h)}</h2><p class="foot gd">${esc(c.p)}</p>` : '') + `<div class="case side" data-q="${esc(c.id)}"><div class="key">${esc(c.n)}</div><div class="tr">${esc(c.tr)}</div>
 <div class="gcol">${c.before.map(x => gl(x.n, x.t, 'ctx')).join('')}${gl(c.ln, c.greek, 'gr')}${c.after.map(x => gl(x.n, x.t, 'ctx')).join('')}
 </div><div class="en">… ${c.w.map(([g, w, i]) => esc(g) + (i === c.a[0] ? '<span class="mk A">A</span>' : i === c.b[0] ? '<span class="mk B">B</span>' : '') + `<span class="w" data-w="${i}">${esc(w)}</span>`).join('')} …</div>
 <div class="opts"><button class="opt" type="button" data-k="A" aria-pressed="false"><b class="A">A</b>${esc(c.a[1])}</button><button class="opt" type="button" data-k="B" aria-pressed="false"><b class="B">B</b>${esc(c.b[1])}</button><button class="opt" type="button" data-k="neither" aria-pressed="false">Another word</button></div>
