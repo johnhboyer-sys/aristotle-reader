@@ -1,0 +1,1737 @@
+[
+ {
+  "id": "soul-and-body-one",
+  "q": "Are the soul and the body one thing?",
+  "main": true,
+  "theme": "Soul and body",
+  "short": "He says there is no need to ask, any more than of wax and its shape, because actuality is what is one in the chief sense. He does not say outright that they are one.",
+  "raised": [
+   {
+    "from": "412b4",
+    "to": "412b9",
+    "line": "412b6",
+    "gr": "οὐ δεῖ ζητεῖν εἰ ἓν ἡ ψυχὴ καὶ τὸ σῶμα",
+    "en": "one should not inquire whether the soul and the body are one",
+    "how": "asks",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "412b4",
+    "to": "412b9",
+    "line": "412b8",
+    "gr": "τὸ γὰρ ἓν καὶ τὸ εἶναι ἐπεὶ πλεοναχῶς λέγεται",
+    "en": "for since one and being are said in many ways",
+    "says": "Of the many senses of \"one\" and \"being\", the chief one is actuality; and he has just called the soul the actuality of a body.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He never says in so many words that soul and body are one; he gives only the reason why the question need not be asked.",
+  "open_words": "οὐ δεῖ ζητεῖν (412b6): there is no need to ask because they are plainly one, or the question is wrongly put. The Greek says only that one should not ask; \"meaningless\" is Smith's word.",
+  "sure": "medium",
+  "a": 64,
+  "b": 67,
+  "differed": "Both readers called it answered, and both noted that he does not say outright that they are one. That note settles it for the lower status."
+ },
+ {
+  "id": "sailor-and-ship",
+  "q": "Is the soul the actuality of the body in the way a sailor is of a ship?",
+  "main": true,
+  "theme": "Soul and body",
+  "short": "He gives no answer. He says that this is not yet clear, closes his outline of the soul there, and never comes back to the sailor and the ship.",
+  "raised": [
+   {
+    "from": "413a3",
+    "to": "413a10",
+    "line": "413a8",
+    "gr": "ἄδηλον εἰ οὕτως ἐντελέχεια τοῦ σώματος ἡ ψυχὴ <ἢ> ὥσπερ πλωτὴρ πλοίου",
+    "en": "it is unclear whether the soul is the actuality of the body in this way <or> as a sailor is of a ship",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "left open",
+  "undecided": "Whether the comparison fits at all, and what it would mean for the soul to be without the body, is not said.",
+  "open_words": "The word \"or\" (<ἢ>) at 413a8 is added by the editor. With it: \"in this way, or as a sailor is of a ship\". Without it: \"in this way, as a sailor is of a ship\".",
+  "sure": "high",
+  "a": 65,
+  "b": 68,
+  "differed": ""
+ },
+ {
+  "id": "account-showing-cause",
+  "q": "What account of the soul would show the cause, and not merely state the fact?",
+  "main": false,
+  "theme": "What the soul is",
+  "short": "He sets out to find one, and argues that the soul is form because it is that by which we first of all live, perceive and think. He does not say that this is the account he wanted.",
+  "raised": [
+   {
+    "from": "413a11",
+    "to": "413a20",
+    "line": "413a12",
+    "gr": "πειρατέον πάλιν οὕτω γ’ ἐπελθεῖν περὶ αὐτῆς",
+    "en": "we must try to go over it again in this way",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "413b11",
+    "to": "413b13",
+    "line": "413b11",
+    "gr": "ἐστὶν ἡ ψυχὴ τῶν εἰρημένων τούτων ἀρχὴ",
+    "en": "soul is the source of these phenomena",
+    "says": "As a first statement: the soul is the source of feeding, perceiving, thinking and movement, and is marked off by them.",
+    "part": "part"
+   },
+   {
+    "from": "414a4",
+    "to": "414a19",
+    "line": "414a12",
+    "gr": "ἡ ψυχὴ δὲ τοῦτο ᾧ ζῶμεν καὶ αἰσθανόμεθα καὶ διανοούμεθα πρώτως",
+    "en": "it is the soul by or with which primarily we live, perceive, and think",
+    "says": "Because the soul is that by which we first of all live, perceive and think, it must be account and form, and not matter.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He never says that this is the account containing the cause that he asked for.",
+  "open_words": "That 414a4-28 carries out the task of 413a11-16 is taken from the order of the chapter; he does not say so.",
+  "sure": "low",
+  "a": 66,
+  "b": null,
+  "differed": "Only A listed it. It is kept because \"we must try\" (πειρατέον, 413a12) sets a task with a stated standard. A also gave 415b8-12, where the soul is a cause of the living body; that is about a different matter and is dropped."
+ },
+ {
+  "id": "feeding-without-perceiving",
+  "q": "Why can living things feed without perceiving, and animals have touch without the other senses?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "All that lives must grow and decay, and so must feed, but not all need perceive. An animal cannot survive without touch; the other senses are for living well.",
+  "raised": [
+   {
+    "from": "413b4",
+    "to": "413b10",
+    "line": "413b9",
+    "gr": "δι’ ἣν δ’ αἰτίαν ἑκάτερον τούτων συμβέβηκεν, ὕστερον ἐροῦμεν",
+    "en": "What the explanation of these two facts is, we must discuss later",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "434a22",
+    "to": "434a30",
+    "line": "434a24",
+    "gr": "ἀνάγκη γὰρ τὸ γενόμενον αὔξησιν ἔχειν καὶ ἀκμὴν καὶ φθίσιν",
+    "en": "For what has been born must grow, reach maturity, and decay",
+    "says": "Whatever lives must grow, reach its prime and decay, which is impossible without food. So all living things must have the feeding power.",
+    "part": "part"
+   },
+   {
+    "from": "434a27",
+    "to": "434b8",
+    "line": "434a27",
+    "gr": "αἴσθησιν δ’ οὐκ ἀναγκαῖον ἐν ἅπασι τοῖς ζῶσιν",
+    "en": "But sensation need not be found in all things that live",
+    "says": "Perceiving is not needed in all. Things that stay in one place have food where they grow, and some bodies cannot take in forms without matter.",
+    "part": "part"
+   },
+   {
+    "from": "424a32",
+    "to": "424b3",
+    "line": "424b1",
+    "gr": "αἴτιον γὰρ τὸ μὴ ἔχειν μεσότητα",
+    "en": "The explanation is that they have no mean",
+    "says": "Plants do not perceive because they have no mean and no source able to receive the forms of perceptible things.",
+    "part": "part"
+   },
+   {
+    "from": "434b11",
+    "to": "434b24",
+    "line": "434b16",
+    "gr": "ἁπτόμενον δέ, εἰ μὴ ἕξει αἴσθησιν, οὐ δυνήσεται τὰ μὲν φεύγειν",
+    "en": "if it has no sensation, will be unable to avoid some things",
+    "says": "Without touch an animal could not avoid some things and take others, and so could not survive.",
+    "part": "part"
+   },
+   {
+    "from": "434b24",
+    "to": "434b29",
+    "line": "434b24",
+    "gr": "αἱ δὲ ἄλλαι τοῦ τε εὖ ἕνεκα",
+    "en": "All the other senses subserve well-being",
+    "says": "The other senses are for living well and belong only to certain kinds of animal.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "He does not say in those later chapters that he is keeping the promise made here.",
+  "open_words": "\"Each of these two\" (ἑκάτερον τούτων, 413b10): that feeding is found apart from touch and touch apart from the other senses, or that plants share in feeding and all animals have touch. The later chapters give a cause either way.",
+  "sure": "medium",
+  "a": 67,
+  "b": 69,
+  "differed": "The readers agreed. The cause given for plants at 424b1 was in neither list and is added."
+ },
+ {
+  "id": "powers-separable-in-place",
+  "q": "Is each power of the soul separate from the others in place, or only in account?",
+  "main": true,
+  "theme": "Parts and powers",
+  "short": "Mind aside, the powers are not separable, though they differ in account: a divided insect has perception, movement and desire in each piece. About mind nothing is clear yet.",
+  "raised": [
+   {
+    "from": "413b13",
+    "to": "413b16",
+    "line": "413b14",
+    "gr": "πότερον οὕτως ὥστ’ εἶναι χωριστὸν λόγῳ μόνον ἢ καὶ τόπῳ",
+    "en": "whether it is so in such a way as to be separable in account only or also in place",
+    "how": "asks",
+    "en_ours": true
+   }
+  ],
+  "views": [
+   {
+    "who": "Some people",
+    "said": "The parts of the soul are separable.",
+    "from": "413b27",
+    "to": "413b29",
+    "line": "413b28",
+    "gr": "καθάπερ τινές φασιν",
+    "en": "in spite of certain statements to the contrary",
+    "reply": "The divided plants and insects make it plain that, mind aside, they are not.",
+    "reply_line": "413b28",
+    "reply_gr": "φανερὸν ἐκ τούτων ὅτι οὐκ ἔστι χωριστά"
+   }
+  ],
+  "answers": [
+   {
+    "from": "411b19",
+    "to": "411b27",
+    "line": "411b26",
+    "gr": "ἀλλήλοις μὲν ὡς οὐ χωριστὰ ὄντα",
+    "en": "the several parts of the soul are indisseverable from one another",
+    "says": "When certain insects are divided, all the parts of the soul are in each piece, as not being separable from one another.",
+    "part": "part"
+   },
+   {
+    "from": "413b16",
+    "to": "413b24",
+    "line": "413b21",
+    "gr": "καὶ γὰρ αἴσθησιν ἑκάτερον τῶν μερῶν ἔχει",
+    "en": "each of the segments possesses both sensation",
+    "says": "Each piece of a divided insect has perception and movement, and therefore imagination and desire as well.",
+    "part": "part"
+   },
+   {
+    "from": "413b27",
+    "to": "413b31",
+    "line": "413b29",
+    "gr": "τῷ δὲ λόγῳ ὅτι ἕτερα, φανερόν",
+    "en": "that they are different in account is plain",
+    "says": "The parts other than mind are not separable, but they do differ in account.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether mind is separable, and in which sense, is not settled here.",
+  "open_words": "\"Separable\" (χωριστόν) is used of parts within one living thing. In another sense feeding is separated from the rest, since plants have it alone (413a31).",
+  "sure": "high",
+  "a": 68,
+  "b": 70,
+  "differed": "A also listed 432b2 as a second place. It is dropped: there he asks how the part that imagines stands to the others \"if\" one sets down separate parts."
+ },
+ {
+  "id": "mind-separate",
+  "q": "Is mind separate from the body and from the rest of the soul, and in what sense?",
+  "main": true,
+  "theme": "Mind",
+  "short": "He goes from \"nothing is clear yet\" to calling mind, and above all the mind that makes all things, separate. He never says whether in place or only in account.",
+  "raised": [
+   {
+    "from": "413b24",
+    "to": "413b29",
+    "line": "413b24",
+    "gr": "περὶ δὲ τοῦ νοῦ καὶ τῆς θεωρητικῆς δυνάμεως οὐδέν πω φανερόν",
+    "en": "We have no evidence as yet about mind or the power to think",
+    "how": "puzzle"
+   },
+   {
+    "from": "429a10",
+    "to": "429a13",
+    "line": "429a11",
+    "gr": "εἴτε χωριστοῦ ὄντος εἴτε μὴ χωριστοῦ κατὰ μέγεθος ἀλλὰ κατὰ λόγον",
+    "en": "whether it is separable, or not separable in size but only in account",
+    "how": "left standing",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "413a3",
+    "to": "413a7",
+    "line": "413a6",
+    "gr": "οὐ μὴν ἀλλ’ ἔνιά γε οὐθὲν κωλύει",
+    "en": "Yet some may be separable",
+    "says": "Nothing prevents some parts from being separable, because they are not actualities of any body. Mind is not named.",
+    "part": "leans"
+   },
+   {
+    "from": "413b24",
+    "to": "413b27",
+    "line": "413b26",
+    "gr": "καὶ τοῦτο μόνον ἐνδέχεσθαι χωρίζεσθαι",
+    "en": "and that this alone can be separated",
+    "says": "It seems to be another kind of soul, and the only one that can be separated, as the everlasting from the perishable.",
+    "part": "leans",
+    "en_ours": true
+   },
+   {
+    "from": "429a18",
+    "to": "429a27",
+    "line": "429a24",
+    "gr": "διὸ οὐδὲ μεμῖχθαι εὔλογον αὐτὸν τῷ σώματι",
+    "en": "For this reason it cannot reasonably be regarded as blended with the body",
+    "says": "It is not reasonable that mind should be mixed with the body; it has no organ.",
+    "part": "part"
+   },
+   {
+    "from": "429a29",
+    "to": "429b5",
+    "line": "429b5",
+    "gr": "μὲν γὰρ αἰσθητικὸν οὐκ ἄνευ σώματος, ὁ δὲ χωριστός",
+    "en": "what perceives is not without body, but mind is separate",
+    "says": "The power of perceiving is not without body, but mind is separate.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "430a14",
+    "to": "430a25",
+    "line": "430a17",
+    "gr": "οὗτος ὁ νοῦς χωριστὸς καὶ ἀπαθὴς καὶ ἀμιγής",
+    "en": "this mind is separate, unaffected and unmixed",
+    "says": "The mind that makes all things is separate; once separated, it is only what it is.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He never says whether it is separate in place or only in account, nor whether all of mind is meant; 431b17-19 still leaves room for a mind \"not separate from size\".",
+  "open_words": "\"Separate\" (χωριστός, 429b5, 430a17): apart from the body, able to come apart from it, apart from the other powers, or separate only in account.",
+  "sure": "medium",
+  "a": 69,
+  "b": 71,
+  "differed": "The readers agreed on the status. B took 429b5 as a leaning, A as a statement. The words there are a plain statement (ὁ δὲ χωριστός), so it is counted as part of the answer."
+ },
+ {
+  "id": "why-some-have-more-powers",
+  "q": "Why do some animals have all the powers of soul and all the senses, and others only some or one?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "For the senses he gives the cause: touch and taste are needed to live, the others for living well, or for survival in animals that move about. For thinking he gives none.",
+  "raised": [
+   {
+    "from": "413b32",
+    "to": "414a3",
+    "line": "414a1",
+    "gr": "διὰ τίνα δ’ αἰτίαν, ὕστερον ἐπισκεπτέον",
+    "en": "the cause must be considered later",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "434a30",
+    "to": "434b8",
+    "line": "434a32",
+    "gr": "εἰ οὖν πᾶν σῶμα πορευτικόν, μὴ ἔχον αἴσθησιν, φθείροιτο ἂν",
+    "en": "Every body capable of forward movement would, if unendowed with sensation, perish",
+    "says": "A body that moves about would perish without perceiving, for how would it be fed? Stationary things have food where they grow.",
+    "part": "part"
+   },
+   {
+    "from": "434b22",
+    "to": "434b29",
+    "line": "434b24",
+    "gr": "αἱ δὲ ἄλλαι τοῦ τε εὖ ἕνεκα",
+    "en": "All the other senses subserve well-being",
+    "says": "Touch and taste are necessary to the animal. The rest are for living well, but animals that move about must have them, to perceive from a distance.",
+    "part": "part"
+   },
+   {
+    "from": "435b19",
+    "to": "435b25",
+    "line": "435b20",
+    "gr": "οὐ τοῦ εἶναι ἕνεκα ἀλλὰ τοῦ εὖ",
+    "en": "not for their being, but for their well-being",
+    "says": "An animal has the senses other than touch for living well, not in order to be.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "No cause is given why only some animals have imagination, or why so few can reason.",
+  "open_words": "Taste is called necessary at 434b22, but at 435b22 it stands among the senses that are for living well.",
+  "sure": "medium",
+  "a": 70,
+  "b": 72,
+  "differed": ""
+ },
+ {
+  "id": "hunger-thirst-flavor",
+  "q": "How are hunger, thirst and flavor related to food and to the sense of touch?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "Hunger is desire for the dry and hot, thirst for the moist and cold, and flavor is a kind of seasoning of these. Touch is the sense of food, and taste is a kind of touch.",
+  "raised": [
+   {
+    "from": "414b6",
+    "to": "414b16",
+    "line": "414b14",
+    "gr": "διασαφητέον δὲ περὶ αὐτῶν ὕστερον",
+    "en": "We must later clear up these points",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "414b6",
+    "to": "414b14",
+    "line": "414b11",
+    "gr": "πεῖνα δὲ καὶ δίψα ἐπιθυμία",
+    "en": "Hunger and thirst are forms of desire",
+    "says": "Hunger is desire for the dry and hot, thirst for the moist and cold; flavor is like a seasoning of these and is one of the things touched.",
+    "part": "part"
+   },
+   {
+    "from": "422a8",
+    "to": "422a11",
+    "line": "422a8",
+    "gr": "Τὸ δὲ γευστόν ἐστιν ἁπτόν τι",
+    "en": "What can be tasted is always something that can be touched",
+    "says": "What is tasted is something touched, for flavor is in something moist as its matter.",
+    "part": "part"
+   },
+   {
+    "from": "434b18",
+    "to": "434b22",
+    "line": "434b21",
+    "gr": "ὥστε καὶ τὴν γεῦσιν ἀνάγκη ἁφὴν εἶναί τινα",
+    "en": "Hence it is that taste also must be a sort of touch",
+    "says": "Taste must be a kind of touch, because it is the sense of what can be touched and gives nourishment.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He promises to clear this up later, but hunger and thirst do not come back.",
+  "open_words": "\"About them\" (περὶ αὐτῶν, 414b14) may cover everything said of food and touch in 414b6-14, or only hunger, thirst and flavor.",
+  "sure": "medium",
+  "a": 71,
+  "b": 73,
+  "differed": ""
+ },
+ {
+  "id": "lowest-animals-imagination",
+  "q": "Do animals that have only the sense of touch have imagination, and if so in what way?",
+  "main": false,
+  "theme": "Imagination",
+  "short": "He inclines to say yes, but in an indefinite way, and puts this as a question. Elsewhere he says that some animals have no imagination, and he does not reconcile the two.",
+  "raised": [
+   {
+    "from": "414b14",
+    "to": "414b16",
+    "line": "414b16",
+    "gr": "περὶ δὲ φαντασίας ἄδηλον, ὕστερον δ’ ἐπισκεπτέον",
+    "en": "The case of imagination is obscure; we must examine it later",
+    "how": "sets as a task"
+   },
+   {
+    "from": "433b31",
+    "to": "434a5",
+    "line": "434a1",
+    "gr": "πότερον ἐνδέχεται φαντασίαν ὑπάρχειν τούτοις, ἢ οὔ",
+    "en": "Can they have imagination or not",
+    "how": "asks"
+   },
+   {
+    "from": "433b31",
+    "to": "434a5",
+    "line": "434a4",
+    "gr": "φαντασία δὲ πῶς ἂν ἐνείη",
+    "en": "But how can they have imagination",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "413b19",
+    "to": "413b24",
+    "line": "413b22",
+    "gr": "εἰ δ’ αἴσθησιν, καὶ φαντασίαν καὶ ὄρεξιν",
+    "en": "if sensation, necessarily also imagination and appetition",
+    "says": "Of the pieces of a divided insect: if they have perception, they also have imagination and desire.",
+    "part": "part"
+   },
+   {
+    "from": "415a8",
+    "to": "415a11",
+    "line": "415a10",
+    "gr": "ἀλλὰ τοῖς μὲν οὐδὲ φαντασία",
+    "en": "while others have not even imagination",
+    "says": "Of the living things that cannot reason, some have not even imagination, while others live by it alone.",
+    "part": "part"
+   },
+   {
+    "from": "428a8",
+    "to": "428a11",
+    "line": "428a10",
+    "gr": "δοκεῖ δ’ οὔ",
+    "en": "this is held not to be the case",
+    "says": "It is thought that not all beasts have imagination.",
+    "part": "leans"
+   },
+   {
+    "from": "433b27",
+    "to": "433b30",
+    "line": "433b28",
+    "gr": "ὀρεκτικὸν δὲ οὐκ ἄνευ φαντασίας",
+    "en": "it is not capable of appetite without possessing imagination",
+    "says": "No animal can desire without imagination, and he gives desire to these animals too (434a2-3).",
+    "part": "part"
+   },
+   {
+    "from": "434a4",
+    "to": "434a7",
+    "line": "434a5",
+    "gr": "καὶ ταῦτ’ ἔνεστι μέν, ἀορίστως δ’ ἔνεστιν",
+    "en": "these too are in them, but in them indefinitely",
+    "says": "Perhaps, as their movements are indefinite, so they have imagination and appetite, but indefinitely.",
+    "part": "leans",
+    "en_ours": true
+   },
+   {
+    "from": "434a5",
+    "to": "434a7",
+    "line": "434a5",
+    "gr": "ἡ μὲν οὖν αἰσθητικὴ φαντασία, ὥσπερ εἴρηται, καὶ ἐν τοῖς ἄλλοις",
+    "en": "the imagination that goes with perceiving, as was said, is in the other animals too",
+    "says": "Imagination of the kind that goes with perceiving is found in the other animals too. He does not say \"all\".",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "How \"some have not even imagination\" (415a10) fits with \"no desire without imagination\" (433b28) is not said.",
+  "open_words": "\"Indefinitely\" (ἀορίστως, 434a4-5): imagination of a vague kind, or hardly imagination at all. At 428a10-11 the Greek as printed can be read as giving imagination to the ant and the bee and denying it to the grub; Smith denies it to all three.",
+  "sure": "medium",
+  "a": 72,
+  "b": 74,
+  "differed": "The readers agreed on the status. The line that follows the tentative answer (434a5-7) was in neither list and is added."
+ },
+ {
+  "id": "soul-of-each-kind",
+  "q": "What is the soul of each kind of living thing: a plant, a beast, a human being?",
+  "main": false,
+  "theme": "What the soul is",
+  "short": "For plants he says: the feeding power, which keeps in being what has it. For beasts and human beings he says which powers they have, but never what their soul is as a whole.",
+  "raised": [
+   {
+    "from": "414b25",
+    "to": "414b33",
+    "line": "414b32",
+    "gr": "ὥστε καθ’ ἕκαστον ζητητέον, τίς ἑκάστου ψυχή, οἷον τίς φυτοῦ",
+    "en": "Hence we must ask in the case of each order of living things, What is its soul",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "414a29",
+    "to": "414b1",
+    "line": "414a33",
+    "gr": "τοῖς μὲν φυτοῖς τὸ θρεπτικὸν μόνον",
+    "en": "Plants have none but the first, the nutritive",
+    "says": "Plants have the feeding power alone.",
+    "part": "part"
+   },
+   {
+    "from": "415a11",
+    "to": "415a13",
+    "line": "415a12",
+    "gr": "ὁ περὶ τούτων ἑκάστου λόγος, οὗτος οἰκειότατος καὶ περὶ ψυχῆς",
+    "en": "the account of each of these is also the most fitting account of soul",
+    "says": "The account of each of these powers is also the most fitting account of soul.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "416b17",
+    "to": "416b20",
+    "line": "416b18",
+    "gr": "δύναμίς ἐστιν οἵα σώζειν τὸ ἔχον αὐτὴν",
+    "en": "a power such as to preserve what has it",
+    "says": "The source studied here, the feeding soul, is a power to keep in being what has it, as such a thing.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "432a15",
+    "to": "432a18",
+    "line": "432a15",
+    "gr": "ἡ ψυχὴ κατὰ δύο ὥρισται δυνάμεις ἡ τῶν ζῴων",
+    "en": "The soul of animals is characterized by two faculties",
+    "says": "The soul of animals has been marked off by two powers: judging, and causing movement from place to place.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He never states what the soul of a beast or of a human being is, beyond naming and describing their powers.",
+  "open_words": "",
+  "sure": "medium",
+  "a": 73,
+  "b": 75,
+  "differed": "The readers agreed on the status. B's places that only list the powers of human beings are dropped, since they do not say what the soul is; 415a12-13 is added."
+ },
+ {
+  "id": "why-powers-in-order",
+  "q": "Why do the powers of soul come in a fixed order, the higher never found without the lower?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "He gives a cause for the first steps: whatever grows and decays must feed, and no animal could survive without touch. Why thinking needs all the powers below it he does not say.",
+  "raised": [
+   {
+    "from": "414b33",
+    "to": "415a11",
+    "line": "414b33",
+    "gr": "διὰ τίνα δ’ αἰτίαν τῷ ἐφεξῆς οὕτως ἔχουσι, σκεπτέον",
+    "en": "the cause of their being in this order must be examined",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "434a22",
+    "to": "434a26",
+    "line": "434a25",
+    "gr": "ἀνάγκη ἄρα ἐνεῖναι τὴν θρεπτικὴν δύναμιν ἐν πᾶσι τοῖς φυομένοις",
+    "en": "Therefore the nutritive faculty must be found in everything that grows",
+    "says": "Growing and decaying are impossible without food, so whatever grows and decays must have the feeding power.",
+    "part": "part"
+   },
+   {
+    "from": "434b11",
+    "to": "434b24",
+    "line": "434b23",
+    "gr": "φανερὸν ὅτι οὐχ οἷόν τε ἄνευ ἁφῆς εἶναι ζῷον",
+    "en": "it is clear that without touch it is impossible for an animal to be",
+    "says": "An animal without touch could not survive, so whatever has another sense has touch as well.",
+    "part": "part"
+   },
+   {
+    "from": "435a11",
+    "to": "435a19",
+    "line": "435a12",
+    "gr": "ἄνευ μὲν γὰρ ἁφῆς οὐδεμίαν ἐνδέχεται ἄλλην αἴσθησιν ἔχειν",
+    "en": "For without touch it is impossible to have any other sense",
+    "says": "Without touch no other sense is possible, since every body with soul in it is capable of touch.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Why reasoning is never found without the lower powers in perishable things is not explained, nor does he say that III 12-13 answers this question.",
+  "open_words": "\"Must be examined\" (σκεπτέον, 415a1) is all the Greek says; \"later\" is Smith's addition.",
+  "sure": "medium",
+  "a": 74,
+  "b": 76,
+  "differed": ""
+ },
+ {
+  "id": "contemplating-mind-in-order",
+  "q": "Does the mind that only contemplates belong in the order of powers, or does it stand apart?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He gives no answer. He says only that this mind needs \"another account\", and does not come back to its place among the powers.",
+  "raised": [
+   {
+    "from": "415a7",
+    "to": "415a13",
+    "line": "415a11",
+    "gr": "περὶ δὲ τοῦ θεωρητικοῦ νοῦ ἕτερος λόγος",
+    "en": "about the contemplating mind there is another account",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "undecided": "What is to be said of this mind, and how it stands to the powers below it, is not stated.",
+  "open_words": "ἕτερος λόγος (415a12): it belongs to another discussion, or it is a different case. What exactly is to be asked about this mind he does not say; the question is taken from the lines around it.",
+  "sure": "low",
+  "a": 75,
+  "b": 77,
+  "differed": "A called it answered in part, B put off. A's places (432b27, 433a14) say that this mind thinks nothing about action; they do not say where it stands among the powers. \"Another account\" (ἕτερος λόγος) settles it for B."
+ },
+ {
+  "id": "what-each-power-is",
+  "q": "What is each power of the soul: the one that feeds, the one that perceives, the one that thinks?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "Feeding is a power to keep its possessor in being. What perceives is potentially such as its object is actually. The power to think has no nature but this, that it is able.",
+  "raised": [
+   {
+    "from": "415a14",
+    "to": "415a22",
+    "line": "415a16",
+    "gr": "εἰ δὲ χρὴ λέγειν τί ἕκαστον αὐτῶν",
+    "en": "if we are to express what each is",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "416b17",
+    "to": "416b20",
+    "line": "416b18",
+    "gr": "δύναμίς ἐστιν οἵα σώζειν τὸ ἔχον αὐτὴν ᾗ τοιοῦτον",
+    "en": "a power such as to preserve what has it, as such",
+    "says": "The feeding power is one that keeps in being what has it, as such a thing.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "418a3",
+    "to": "418a6",
+    "line": "418a3",
+    "gr": "τὸ δ’ αἰσθητικὸν δυνάμει ἐστὶν οἷον τὸ αἰσθητὸν ἤδη ἐντελεχείᾳ",
+    "en": "what has the power of sensation is potentially like what the perceived object is actually",
+    "says": "What perceives is potentially such as the perceptible thing already is in actuality.",
+    "part": "part"
+   },
+   {
+    "from": "424a17",
+    "to": "424a24",
+    "line": "424a18",
+    "gr": "αἴσθησίς ἐστι τὸ δεκτικὸν τῶν αἰσθητῶν εἰδῶν ἄνευ τῆς ὕλης",
+    "en": "a sense is what can receive the perceptible forms without the matter",
+    "says": "A sense is what can receive the perceptible forms without the matter.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "429a15",
+    "to": "429a24",
+    "line": "429a21",
+    "gr": "μηδ’ αὐτοῦ εἶναι φύσιν μηδεμίαν ἀλλ’ ἢ ταύτην, ὅτι δυνατός",
+    "en": "it has no nature of its own but this, that it is able",
+    "says": "Mind, by which the soul thinks and supposes, has no nature but its being able; before it thinks it is actually none of the things there are.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "The power to think is described but not closed with a definition, and how the mind that makes all things belongs to it is not told.",
+  "open_words": "",
+  "sure": "medium",
+  "a": 76,
+  "b": 78,
+  "differed": "A called it answered in part, B answered. What he says of mind starts from an \"if\" (429a13), is not drawn together into a definition, and he adds a second mind in III 5. That settles it for A."
+ },
+ {
+  "id": "what-is-thinking",
+  "q": "What is thinking?",
+  "main": true,
+  "theme": "Mind",
+  "short": "He gives no definition. He says that it is not perceiving, that if it is like perceiving it is a receiving of the form of its object, and that the soul never thinks without an image.",
+  "raised": [
+   {
+    "from": "415a16",
+    "to": "415a22",
+    "line": "415a18",
+    "gr": "πρότερον ἔτι λεκτέον τί τὸ νοεῖν",
+    "en": "we must first say what thinking is",
+    "how": "sets as a task",
+    "en_ours": true
+   },
+   {
+    "from": "427b27",
+    "to": "427b29",
+    "line": "427b27",
+    "gr": "περὶ δὲ τοῦ νοεῖν, ἐπεὶ ἕτερον τοῦ αἰσθάνεσθαι",
+    "en": "about thinking, since it is different from perceiving",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427b6",
+    "to": "427b16",
+    "line": "427b11",
+    "gr": "οὐδὲ τοῦτό ἐστι ταὐτὸ τῷ αἰσθάνεσθαι",
+    "en": "this too is not the same as perceiving",
+    "says": "It is not the same as perceiving: thinking can be false, and belongs only to what has reason.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "427b27",
+    "to": "427b29",
+    "line": "427b28",
+    "gr": "τούτου δὲ τὸ μὲν φαντασία δοκεῖ εἶναι τὸ δὲ ὑπόληψις",
+    "en": "is held to be in part imagination, in part judgement",
+    "says": "It is thought to be in part imagination and in part supposing.",
+    "part": "leans"
+   },
+   {
+    "from": "429a13",
+    "to": "429a18",
+    "line": "429a15",
+    "gr": "ἀπαθὲς ἄρα δεῖ εἶναι, δεκτικὸν δὲ τοῦ εἴδους",
+    "en": "it must then be unaffected, but able to receive the form",
+    "says": "If thinking is like perceiving, what thinks must be unaffected but able to receive the form, and stand to its objects as perceiving does.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "430a2",
+    "to": "430a7",
+    "line": "430a3",
+    "gr": "ἐπὶ μὲν γὰρ τῶν ἄνευ ὕλης τὸ αὐτό ἐστι τὸ νοοῦν",
+    "en": "in the case of objects which involve no matter, what thinks and what is thought are identical",
+    "says": "In things without matter, what thinks and what is thought are the same.",
+    "part": "part"
+   },
+   {
+    "from": "431a14",
+    "to": "431a17",
+    "line": "431a16",
+    "gr": "διὸ οὐδέποτε νοεῖ ἄνευ φαντάσματος ἡ ψυχή",
+    "en": "That is why the soul never thinks without an image",
+    "says": "The soul never thinks without an image.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He gives no one statement of what thinking is, and builds much of what he says on \"if thinking is like perceiving\".",
+  "open_words": "",
+  "sure": "medium",
+  "a": 78,
+  "b": 79,
+  "differed": "The readers agreed. \"Never without an image\" (431a16) is added to the places."
+ },
+ {
+  "id": "what-is-perceiving",
+  "q": "What is perceiving?",
+  "main": true,
+  "theme": "Perceiving",
+  "short": "It is being acted on by a perceptible thing and made like it. Each sense receives the form of the thing without its matter, as wax takes the mark of a ring without the gold.",
+  "raised": [
+   {
+    "from": "415a16",
+    "to": "415a22",
+    "line": "415a18",
+    "gr": "καὶ τί τὸ αἰσθάνεσθαι",
+    "en": "and what perceiving is",
+    "how": "sets as a task",
+    "en_ours": true
+   },
+   {
+    "from": "416b32",
+    "to": "416b34",
+    "line": "416b32",
+    "gr": "λέγωμεν κοινῇ περὶ πάσης αἰσθήσεως",
+    "en": "let us now speak of sensation in the widest sense",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "416b33",
+    "to": "416b34",
+    "line": "416b33",
+    "gr": "ἡ δ’ αἴσθησις ἐν τῷ κινεῖσθαί τε καὶ πάσχειν συμβαίνει",
+    "en": "perceiving comes about in being moved and acted on",
+    "says": "It comes about in being moved and acted on.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "417b16",
+    "to": "417b21",
+    "line": "417b18",
+    "gr": "τὸ κατ’ ἐνέργειαν δὲ ὁμοίως λέγεται τῷ θεωρεῖν",
+    "en": "Actual sensation corresponds to the stage of the exercise of knowledge",
+    "says": "Active perceiving is like using knowledge one already has, not like learning, but it needs its object from outside.",
+    "part": "part"
+   },
+   {
+    "from": "418a3",
+    "to": "418a6",
+    "line": "418a5",
+    "gr": "πάσχει μὲν οὖν οὐχ ὅμοιον ὄν, πεπονθὸς δ’ ὡμοίωται",
+    "en": "it is acted on while not like, and once acted on it has been made like",
+    "says": "What perceives is not like its object while being acted on; once acted on, it has been made like it.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "424a17",
+    "to": "424a24",
+    "line": "424a18",
+    "gr": "αἴσθησίς ἐστι τὸ δεκτικὸν τῶν αἰσθητῶν εἰδῶν ἄνευ τῆς ὕλης",
+    "en": "a sense is what can receive the perceptible forms without the matter",
+    "says": "Of every sense: it is what can receive the perceptible forms without the matter, as wax takes the mark of a ring.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "425b26",
+    "to": "426a1",
+    "line": "425b26",
+    "gr": "ἡ δὲ τοῦ αἰσθητοῦ ἐνέργεια καὶ τῆς αἰσθήσεως ἡ αὐτὴ μέν ἐστι",
+    "en": "The activity of the sensible object and that of the percipient sense is one and the same",
+    "says": "The activity of the perceptible thing and of the sense is one and the same, though what it is to be each is different.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "How far \"being acted on\" is the right word stays unsettled: he keeps it for want of a better one (418a2), and at 431a5 says that what perceives is not acted on or altered.",
+  "open_words": "\"Receiving the form without the matter\" (424a18): the organ itself takes on the color or warmth, or one only becomes aware of it. The sentence defines a sense, that is, the power; what he says of the act of perceiving stands around it.",
+  "sure": "medium",
+  "a": 77,
+  "b": 80,
+  "differed": "The readers agreed. A also gave 424a17 as a place where the question is raised; it is where it is answered."
+ },
+ {
+  "id": "what-is-food",
+  "q": "What is food?",
+  "main": false,
+  "theme": "Food and growth",
+  "short": "Food is what keeps a living thing in being. It is food only in relation to something with soul in it, and it makes the feeding power ready to act. He calls this an outline.",
+  "raised": [
+   {
+    "from": "415a20",
+    "to": "415a23",
+    "line": "415a21",
+    "gr": "περὶ ἐκείνων πρῶτον ἂν δέοι διορίσαι",
+    "en": "it is these that would first have to be determined",
+    "how": "sets as a task",
+    "en_ours": true
+   },
+   {
+    "from": "416a19",
+    "to": "416a21",
+    "line": "416a20",
+    "gr": "περὶ τροφῆς ἀναγκαῖον διωρίσθαι πρῶτον",
+    "en": "It is necessary first to give precision to our account of food",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "416b9",
+    "to": "416b11",
+    "line": "416b11",
+    "gr": "ἡ τροφὴ πρὸς ἔμψυχόν ἐστι, καὶ οὐ κατὰ συμβεβηκός",
+    "en": "food is essentially related to what has soul in it",
+    "says": "Food is relative to what has soul in it, and not incidentally.",
+    "part": "part"
+   },
+   {
+    "from": "416b11",
+    "to": "416b20",
+    "line": "416b13",
+    "gr": "ᾗ δὲ τόδε τι καὶ οὐσία, τροφή",
+    "en": "it is food in so far as what is fed is a this and a substance",
+    "says": "It makes a living thing grow in so far as that has size; it is food in so far as it preserves its substance.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "434b18",
+    "to": "434b20",
+    "line": "434b19",
+    "gr": "ἡ δὲ τροφὴ τὸ σῶμα ἁπτόν",
+    "en": "nutriment, which is just tangible body",
+    "says": "Food is the body that can be touched.",
+    "part": "part"
+   },
+   {
+    "from": "416b30",
+    "to": "416b31",
+    "line": "416b30",
+    "gr": "τύπῳ μὲν οὖν ἡ τροφὴ τί ἐστιν εἴρηται",
+    "en": "What food is has now been said in outline",
+    "says": "He says himself that what food is has been said, in outline.",
+    "part": "whole",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "He leaves the clearer account of food to \"the proper discussions\" (416b31).",
+  "open_words": "",
+  "sure": "medium",
+  "a": 80,
+  "b": 81,
+  "differed": "A called it answered, B answered in part because more is promised. \"What food is has been said\" (τί ἐστιν εἴρηται, 416b30) settles it for A; the promise is of a clearer account, not of the answer."
+ },
+ {
+  "id": "what-is-perceptible",
+  "q": "What is the perceptible, the thing that perceiving is of?",
+  "main": true,
+  "theme": "Perceiving",
+  "short": "It is of three kinds: what only one sense perceives, like color; what all share, like movement and number; and what is perceived incidentally. The first is perceptible in the chief sense.",
+  "raised": [
+   {
+    "from": "415a20",
+    "to": "415a22",
+    "line": "415a22",
+    "gr": "οἷον περὶ τροφῆς καὶ αἰσθητοῦ καὶ νοητοῦ",
+    "en": "with food, with what is perceptible, or with what is intelligible",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "418a7",
+    "to": "418a20",
+    "line": "418a8",
+    "gr": "λέγεται δὲ τὸ αἰσθητὸν τριχῶς",
+    "en": "The term ‘object of sense’ covers three kinds of objects",
+    "says": "It is said in three ways: what is proper to one sense, what is common to all, and what is perceived incidentally.",
+    "part": "whole"
+   },
+   {
+    "from": "418a24",
+    "to": "418a25",
+    "line": "418a24",
+    "gr": "τὰ ἴδια κυρίως ἐστὶν αἰσθητά",
+    "en": "those proper to each sense are perceptible in the chief sense",
+    "says": "The objects proper to each sense are perceptible in the chief sense.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "417b19",
+    "to": "417b28",
+    "line": "417b27",
+    "gr": "τὰ αἰσθητὰ τῶν καθ’ ἕκαστα καὶ τῶν ἔξωθεν",
+    "en": "the sensible objects are individual and external",
+    "says": "Perceptible things are among the particulars and the things outside us.",
+    "part": "part"
+   },
+   {
+    "from": "426a20",
+    "to": "426a26",
+    "line": "426a23",
+    "gr": "διχῶς γὰρ λεγομένης τῆς αἰσθήσεως καὶ τοῦ αἰσθητοῦ",
+    "en": "since perceiving and the perceptible are spoken of in two ways",
+    "says": "\"Perceptible\" is said both of what can be perceived and of what is actually being perceived.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "He tells the kinds apart, but gives no one definition that covers all three.",
+  "open_words": "",
+  "sure": "medium",
+  "a": 79,
+  "b": 82,
+  "differed": "A took the perceptible and the thinkable as one question, answered in part; B as two. They can be answered separately, so B is followed. 426a23 is added."
+ },
+ {
+  "id": "what-is-thinkable",
+  "q": "What is the thinkable, the thing that thinking is of?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He says where it is found, in the perceptible forms, and how it stands to mind, but he does not define it. Whether anything separate from size can be thought he leaves for later.",
+  "raised": [
+   {
+    "from": "415a20",
+    "to": "415a22",
+    "line": "415a22",
+    "gr": "οἷον περὶ τροφῆς καὶ αἰσθητοῦ καὶ νοητοῦ",
+    "en": "with food, with what is perceptible, or with what is intelligible",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "417b22",
+    "to": "417b24",
+    "line": "417b22",
+    "gr": "ἡ δ’ ἐπιστήμη τῶν καθόλου",
+    "en": "what knowledge apprehends is universals",
+    "says": "Knowledge, unlike perceiving, is of universals, and these are in a way in the soul itself.",
+    "part": "part"
+   },
+   {
+    "from": "430a2",
+    "to": "430a9",
+    "line": "430a6",
+    "gr": "ἐν δὲ τοῖς ἔχουσιν ὕλην δυνάμει ἕκαστον ἔστι τῶν νοητῶν",
+    "en": "in the things that have matter, each of the thinkables is present potentially",
+    "says": "Without matter, it is the same as what thinks it. In things that have matter it is present only potentially.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "432a3",
+    "to": "432a6",
+    "line": "432a4",
+    "gr": "ἐν τοῖς εἴδεσι τοῖς αἰσθητοῖς τὰ νοητά ἐστι",
+    "en": "the objects of thought are in the sensible forms",
+    "says": "The things thought are in the perceptible forms, both the so-called abstract ones and the states and affections of perceptible things.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He gives no account of what makes a thing thinkable, and leaves for later whether mind can think anything that is separate (431b17-19).",
+  "open_words": "432a3-4 rests on \"as is thought\" (ὡς δοκεῖ): nothing exists apart from things with size. How firmly he holds this is open.",
+  "sure": "medium",
+  "a": 79,
+  "b": 83,
+  "differed": "See the entry on the perceptible: one question in A, two in B. 417b22 is added."
+ },
+ {
+  "id": "what-is-reproduction",
+  "q": "What is reproduction, and why do living things do it?",
+  "main": true,
+  "theme": "Food and growth",
+  "short": "It is making another like oneself, an animal an animal, a plant a plant. Living things do it to share in the everlasting and divine as far as they can, since none can last for ever itself.",
+  "raised": [
+   {
+    "from": "415a22",
+    "to": "415a26",
+    "line": "415a23",
+    "gr": "πρῶτον περὶ τροφῆς καὶ γεννήσεως λεκτέον",
+    "en": "first of all we must treat of nutrition and reproduction",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "415a26",
+    "to": "415b7",
+    "line": "415a29",
+    "gr": "ἵνα τοῦ ἀεὶ καὶ τοῦ θείου μετέχωσιν ᾗ δύνανται",
+    "en": "it may partake in the eternal and divine",
+    "says": "It is making another like oneself, so as to share in the everlasting and divine as far as possible.",
+    "part": "whole"
+   },
+   {
+    "from": "416b14",
+    "to": "416b17",
+    "line": "416b15",
+    "gr": "γενέσεως ποιητικόν, οὐ τοῦ τρεφομένου, ἀλλ’ οἷον τὸ τρεφόμενον",
+    "en": "what brings about the coming to be, not of what is fed, but of something like it",
+    "says": "Food also makes for the coming to be of something like the thing fed; nothing generates itself, it only preserves itself.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "How reproduction comes about is not told here.",
+  "open_words": "He says only that reproduction \"must be spoken of\" (415a23); the wording of the question is taken from what he then says about it.",
+  "sure": "low",
+  "a": 81,
+  "b": null,
+  "differed": "Only A listed it, as answered in part. It is kept because it is announced beside food and then treated. A thought it unfinished because he does not say how reproduction comes about, but he does not ask that here."
+ },
+ {
+  "id": "what-holds-fire-and-earth",
+  "q": "What keeps the fire and the earth in a living body from being torn apart?",
+  "main": false,
+  "theme": "Food and growth",
+  "short": "The soul. Fire and earth are carried in opposite directions and would be torn apart unless something prevented it; if there is such a thing, he says, it is the soul.",
+  "raised": [
+   {
+    "from": "415b28",
+    "to": "416a9",
+    "line": "416a6",
+    "gr": "τί τὸ συνέχον εἰς τἀναντία φερόμενα τὸ πῦρ καὶ τὴν γῆν",
+    "en": "what is the force that holds together the earth and the fire",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "Plants grow downward because earth is carried that way by nature, and upward because fire is.",
+    "from": "415b28",
+    "to": "416a2",
+    "line": "415b29",
+    "gr": "τοῖς φυτοῖς κάτω μὲν συρριζουμένοις",
+    "en": "growth in plants is to be explained, the downward rooting",
+    "reply": "He takes up and down wrongly: roots are to plants what the head is to animals. And what then holds the earth and the fire together?",
+    "reply_line": "416a2",
+    "reply_gr": "οὔτε γὰρ τὸ ἄνω καὶ κάτω καλῶς λαμβάνει"
+   }
+  ],
+  "answers": [
+   {
+    "from": "416a6",
+    "to": "416a9",
+    "line": "416a8",
+    "gr": "εἰ δ’ ἔσται, τοῦτ’ ἔστιν ἡ ψυχή",
+    "en": "if there is, this must be the soul",
+    "says": "If there is something that prevents them from being torn apart, it is the soul.",
+    "part": "whole"
+   },
+   {
+    "from": "411b6",
+    "to": "411b9",
+    "line": "411b7",
+    "gr": "δοκεῖ γὰρ τοὐναντίον μᾶλλον ἡ ψυχὴ τὸ σῶμα συνέχειν",
+    "en": "on the contrary it seems rather to be the soul that holds the body together",
+    "says": "The soul seems to hold the body together; at any rate, when it leaves, the body falls apart and decays.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered",
+  "undecided": "How the soul does this he does not say.",
+  "open_words": "",
+  "sure": "high",
+  "a": 83,
+  "b": 84,
+  "differed": "The readers agreed. 411b7-9, from Book I, is added as a leaning to the same answer."
+ },
+ {
+  "id": "cause-of-growth",
+  "q": "What makes living things feed and grow: fire and the other elements in them, or the soul?",
+  "main": false,
+  "theme": "Food and growth",
+  "short": "The soul. Fire is only a joint cause in a way: it grows without limit as long as there is fuel, but in things formed by nature size and growth have a limit and a proportion.",
+  "raised": [
+   {
+    "from": "416a9",
+    "to": "416a18",
+    "line": "416a9",
+    "gr": "δοκεῖ δέ τισιν ἡ τοῦ πυρὸς φύσις ἁπλῶς αἰτία τῆς τροφῆς",
+    "en": "By some the element of fire is held to be the cause of nutrition",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles",
+    "said": "Plants grow downward by the earth in them and upward by the fire.",
+    "from": "415b28",
+    "to": "416a2",
+    "line": "415b29",
+    "gr": "τοῖς φυτοῖς κάτω μὲν συρριζουμένοις",
+    "en": "growth in plants is to be explained, the downward rooting",
+    "reply": "He takes up and down wrongly.",
+    "reply_line": "416a2",
+    "reply_gr": "οὔτε γὰρ τὸ ἄνω καὶ κάτω καλῶς λαμβάνει"
+   },
+   {
+    "who": "Some people",
+    "said": "Fire is simply the cause of feeding and growth, since it alone of the bodies is seen to be fed and to grow.",
+    "from": "416a9",
+    "to": "416a13",
+    "line": "416a10",
+    "gr": "ἁπλῶς αἰτία τῆς τροφῆς καὶ τῆς αὐξήσεως εἶναι",
+    "en": "to be the cause of nutrition and growth",
+    "reply": "It is in a way a joint cause, but not simply the cause, for the growth of fire has no limit.",
+    "reply_line": "416a14",
+    "reply_gr": "συναίτιον μέν πώς ἐστιν, οὐ μὴν ἁπλῶς γε αἴτιον"
+   }
+  ],
+  "answers": [
+   {
+    "from": "416a6",
+    "to": "416a9",
+    "line": "416a8",
+    "gr": "ἡ ψυχή, καὶ τὸ αἴτιον τοῦ αὐξάνεσθαι καὶ τρέφεσθαι",
+    "en": "the soul and the cause of nutrition and growth",
+    "says": "What holds fire and earth together is the soul, and it is the cause of growing and being fed.",
+    "part": "part"
+   },
+   {
+    "from": "416a13",
+    "to": "416a18",
+    "line": "416a14",
+    "gr": "συναίτιον μέν πώς ἐστιν, οὐ μὴν ἁπλῶς γε αἴτιον, ἀλλὰ μᾶλλον",
+    "en": "A concurrent cause in a sense it certainly is, but not the principal cause",
+    "says": "Fire is in a way a joint cause, but the cause is rather the soul: limit and proportion belong to soul, not to fire.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "In what way fire is a joint cause he does not say here; later he says that heat brings about digestion (416b28-29).",
+  "open_words": "",
+  "sure": "high",
+  "a": 82,
+  "b": 85,
+  "differed": "A listed the wider question (the elements or the soul), B only fire. They are one question, and are joined. He does not ask it outright; he works through the view as a problem."
+ },
+ {
+  "id": "like-fed-by-like",
+  "q": "Is a living thing fed by what is like it, or by what is contrary to it?",
+  "main": false,
+  "theme": "Food and growth",
+  "short": "Both, in a way. Food not yet digested is contrary to what it feeds; once digested it is like it. So each side is partly right and partly wrong.",
+  "raised": [
+   {
+    "from": "416a29",
+    "to": "416a34",
+    "line": "416a29",
+    "gr": "ἀπορίαν δ’ ἔχει· φασὶ γὰρ οἱ μὲν τὸ ὅμοιον τῷ ὁμοίῳ τρέφεσθαι",
+    "en": "But there is a difficulty: some say that like is fed by like",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [
+   {
+    "who": "Some people",
+    "said": "Like is fed by like, and grows by it.",
+    "from": "416a29",
+    "to": "416a30",
+    "line": "416a30",
+    "gr": "τὸ ὅμοιον τῷ ὁμοίῳ τρέφεσθαι",
+    "en": "that like is fed, as well as increased in amount, by like",
+    "reply": "True of digested food.",
+    "reply_line": "416b7",
+    "reply_gr": "ᾗ δὲ πεπεμμένη, τὸ ὅμοιον τῷ ὁμοίῳ"
+   },
+   {
+    "who": "Others",
+    "said": "Contrary is fed by contrary, since like is not acted on by like, and food must be changed and digested.",
+    "from": "416a31",
+    "to": "416a34",
+    "line": "416a31",
+    "gr": "τὸ ἐναντίον τῷ ἐναντίῳ",
+    "en": "what feeds and what is fed are contrary to one another",
+    "reply": "True of undigested food.",
+    "reply_line": "416b6",
+    "reply_gr": "ᾗ μὲν γὰρ ἄπεπτος, τὸ ἐναντίον τῷ ἐναντίῳ τρέφεται"
+   }
+  ],
+  "answers": [
+   {
+    "from": "416b3",
+    "to": "416b9",
+    "line": "416b6",
+    "gr": "ᾗ μὲν γὰρ ἄπεπτος, τὸ ἐναντίον τῷ ἐναντίῳ τρέφεται",
+    "en": "in so far as it is undigested, contrary is fed by contrary",
+    "says": "As undigested, contrary is fed by contrary; as digested, like by like. Both sides are in a way right and not right.",
+    "part": "whole",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "He gets there through \"if both\" are food (εἰ δ’ ἄμφω, 416b4), what is first added and what it becomes in the end. He does not say outright that both are, but his conclusion rests on it.",
+  "sure": "high",
+  "a": [
+   84,
+   85
+  ],
+  "b": [
+   86,
+   87
+  ],
+  "differed": "Both readers also listed \"Is food what is added last, or what is there first?\" (416b3) as a question of its own. He says only that it makes a difference which is meant, and uses it to solve this puzzle, so it is taken in here."
+ },
+ {
+  "id": "like-acted-on-by-like",
+  "q": "Can a thing be acted on by what is like it?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "In one way yes, in another no. What is being acted on is unlike the thing that acts; once it has been acted on, it is like it.",
+  "raised": [
+   {
+    "from": "416b35",
+    "to": "417a2",
+    "line": "417a1",
+    "gr": "τοῦτο δὲ πῶς δυνατὸν ἢ ἀδύνατον, εἰρήκαμεν",
+    "en": "in what sense this is possible and in what sense impossible, we have explained",
+    "how": "asks"
+   }
+  ],
+  "views": [
+   {
+    "who": "Some people",
+    "said": "Like is acted on by like.",
+    "from": "416b35",
+    "to": "416b35",
+    "line": "416b35",
+    "gr": "φασὶ δέ τινες καὶ τὸ ὅμοιον ὑπὸ τοῦ ὁμοίου πάσχειν",
+    "en": "some say that like is acted on by like",
+    "reply": "In one way a thing is acted on by its like, in another by its unlike.",
+    "reply_line": "417a18",
+    "reply_gr": "διὸ ἔστι μὲν ὡς ὑπὸ τοῦ ὁμοίου πάσχει",
+    "en_ours": true
+   }
+  ],
+  "answers": [
+   {
+    "from": "417a17",
+    "to": "417a20",
+    "line": "417a20",
+    "gr": "πάσχει μὲν γὰρ τὸ ἀνόμοιον, πεπονθὸς δ’ ὅμοιόν ἐστιν",
+    "en": "what is being acted on is unlike, but once acted on it is like",
+    "says": "What is being acted on is the unlike; once acted on, it is like.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "418a3",
+    "to": "418a6",
+    "line": "418a5",
+    "gr": "πάσχει μὲν οὖν οὐχ ὅμοιον ὄν, πεπονθὸς δ’ ὡμοίωται",
+    "en": "it is acted on while not like, and once acted on it has been made like",
+    "says": "The same, said of what perceives.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "For the full treatment he points to his general discussion of acting and being acted on.",
+  "open_words": "",
+  "sure": "high",
+  "a": 86,
+  "b": 88,
+  "differed": ""
+ },
+ {
+  "id": "senses-not-perceived",
+  "q": "Why do we not perceive the senses themselves?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "Because the power to perceive is only potential. Like something that can burn, it does not set itself going, but needs something already active to do it.",
+  "raised": [
+   {
+    "from": "417a2",
+    "to": "417a6",
+    "line": "417a2",
+    "gr": "διὰ τί καὶ τῶν αἰσθήσεων αὐτῶν οὐ γίνεται αἴσθησις",
+    "en": "why do we not perceive the senses themselves",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "417a6",
+    "to": "417a9",
+    "line": "417a6",
+    "gr": "τὸ αἰσθητικὸν οὐκ ἔστιν ἐνεργείᾳ, ἀλλὰ δυνάμει μόνον, διὸ οὐκ αἰσθάνεται",
+    "en": "what perceives is not in activity but only potential, and so does not perceive",
+    "says": "What perceives is not in activity but only potential; that is why it does not perceive, as what can burn does not burn by itself.",
+    "part": "whole",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "How this fits with III 2, where he holds that we do perceive that we see (425b12), he does not say.",
+  "open_words": "\"It does not perceive\" (417a7) has no object in the Greek. He gives it as one answer to this puzzle and the next, and the comparison with burning suits the next one better.",
+  "sure": "medium",
+  "a": 87,
+  "b": 89,
+  "differed": ""
+ },
+ {
+  "id": "no-perception-without-objects",
+  "q": "Why do the senses not perceive without things outside, though they have the elements in them?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "Because the power to perceive is only potential, and needs something outside to set it going, as what can burn needs actual fire to set it burning.",
+  "raised": [
+   {
+    "from": "417a2",
+    "to": "417a6",
+    "line": "417a3",
+    "gr": "διὰ τί ἄνευ τῶν ἔξω οὐ ποιοῦσιν αἴσθησιν",
+    "en": "why without the stimulation of external objects do they not produce sensation",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "417a6",
+    "to": "417a9",
+    "line": "417a7",
+    "gr": "καθάπερ τὸ καυστὸν οὐ καίεται αὐτὸ καθ’ αὑτὸ ἄνευ τοῦ καυστικοῦ",
+    "en": "just as what can burn does not burn by itself without what can set it burning",
+    "says": "It is only potential, like what can burn, which does not burn by itself without what can set it burning.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "417b19",
+    "to": "417b25",
+    "line": "417b20",
+    "gr": "τοῦ μὲν τὰ ποιητικὰ τῆς ἐνεργείας ἔξωθεν",
+    "en": "the objects that excite the sensory powers to activity",
+    "says": "What brings about active perceiving, the thing seen or heard, is outside.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "",
+  "sure": "high",
+  "a": 88,
+  "b": 90,
+  "differed": ""
+ },
+ {
+  "id": "kinds-of-potential",
+  "q": "In how many ways can something be said to be potential or actual?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "One can be a knower by being the kind of thing that can learn, or by having knowledge and not using it. Both are potential, in different ways; the one now using it is actual.",
+  "raised": [
+   {
+    "from": "417a21",
+    "to": "417a22",
+    "line": "417a21",
+    "gr": "διαιρετέον δὲ καὶ περὶ δυνάμεως καὶ ἐντελεχείας",
+    "en": "distinctions must also be made about potentiality and actuality",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "417a22",
+    "to": "417b2",
+    "line": "417a26",
+    "gr": "ἑκάτερος δὲ τούτων οὐ τὸν αὐτὸν τρόπον δυνατός ἐστιν",
+    "en": "each of these is able, but not in the same way",
+    "says": "One is able because his kind and matter are such, another because he can use what he knows at will; a third is already using it.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "417b29",
+    "to": "418a1",
+    "line": "417b30",
+    "gr": "τοῦ μὲν ὥσπερ ἂν εἴποιμεν τὸν παῖδα δύνασθαι στρατηγεῖν",
+    "en": "in the sense in which we might say of a boy that he may become a general",
+    "says": "A boy can be a general in one sense, a grown man in another. So it is, he says, with the power to perceive.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "He says that the difference between the two has no name (418a1).",
+  "open_words": "",
+  "sure": "high",
+  "a": 89,
+  "b": 91,
+  "differed": ""
+ },
+ {
+  "id": "using-knowledge-alteration",
+  "q": "Is going from having knowledge to using it no alteration at all, or a different kind of alteration?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He leaves the choice open. He says that it is not well to call it alteration, but also that the word has to be used, because there is no better one.",
+  "raised": [
+   {
+    "from": "417b2",
+    "to": "417b9",
+    "line": "417b6",
+    "gr": "ὅπερ ἢ οὐκ ἔστιν ἀλλοιοῦσθαι",
+    "en": "which is either not an alteration of it at all",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "417b8",
+    "to": "417b9",
+    "line": "417b8",
+    "gr": "οὐ καλῶς ἔχει λέγειν τὸ φρονοῦν, ὅταν φρονῇ, ἀλλοιοῦσθαι",
+    "en": "it is not well to say that what thinks is altered when it thinks",
+    "says": "It is not well to say that what thinks is altered when it thinks, any more than the builder when he builds.",
+    "part": "leans",
+    "en_ours": true
+   },
+   {
+    "from": "418a1",
+    "to": "418a3",
+    "line": "418a2",
+    "gr": "χρῆσθαι ἀναγκαῖον τῷ πάσχειν καὶ ἀλλοιοῦσθαι ὡς κυρίοις ὀνόμασιν",
+    "en": "one must use \"being acted on\" and \"being altered\" as if they were the proper words",
+    "says": "The difference has no name, so \"being acted on\" and \"being altered\" must be used as if they were the proper words.",
+    "part": "leans",
+    "en_ours": true
+   },
+   {
+    "from": "431a4",
+    "to": "431a7",
+    "line": "431a6",
+    "gr": "διὸ ἄλλο εἶδος τοῦτο κινήσεως",
+    "en": "This must therefore be a different kind from movement",
+    "says": "Of perceiving, which he likened to using knowledge: it is not altered, and this is another kind of movement.",
+    "part": "leans"
+   }
+  ],
+  "status": "left open",
+  "undecided": "Both sides agree that it is no ordinary alteration; whether to refuse the word or to mark off a second kind is not decided.",
+  "open_words": "ἄλλο εἶδος κινήσεως (431a6): another kind of movement, or, as Smith has it, something different in kind from movement.",
+  "sure": "medium",
+  "a": 90,
+  "b": 92,
+  "differed": "A called it left open, B answered in part. The \"either ... or\" (ἤ ... ἤ, 417b6-7) is never decided, and 418a2 settles only which words to use. That settles it for A."
+ },
+ {
+  "id": "learning-being-acted-on",
+  "q": "Is learning not a being acted on at all, or are there two kinds of alteration?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He leaves the choice open. Either the learner is not to be called acted on, or there are two kinds of alteration: one to a lack, the other to a settled state and a thing's own nature.",
+  "raised": [
+   {
+    "from": "417b12",
+    "to": "417b16",
+    "line": "417b13",
+    "gr": "ἤτοι οὐδὲ πάσχειν φατέον",
+    "en": "ought not to be said ‘to be acted upon’ at all",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "left open",
+  "undecided": "He does not choose, though just before he had spoken of the learner as \"altered through learning\" (417a31).",
+  "open_words": "",
+  "sure": "medium",
+  "a": 91,
+  "b": 93,
+  "differed": ""
+ },
+ {
+  "id": "think-at-will",
+  "q": "Why can we think when we wish, but not perceive when we wish?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "Perceiving is of particular things outside us, which must be there. Knowledge is of universals, and these are in a way in the soul itself, so thinking is up to us.",
+  "raised": [
+   {
+    "from": "417b19",
+    "to": "417b28",
+    "line": "417b28",
+    "gr": "περὶ μὲν τούτων διασαφῆσαι καιρὸς γένοιτ’ ἂν καὶ εἰςαῦθις",
+    "en": "there may be an occasion to make these matters clear another time",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "417b19",
+    "to": "417b27",
+    "line": "417b22",
+    "gr": "τῶν καθ’ ἕκαστον ἡ κατ’ ἐνέργειαν αἴσθησις, ἡ δ’ ἐπιστήμη τῶν καθόλου",
+    "en": "what actual sensation apprehends is individuals, while what knowledge apprehends is universals",
+    "says": "Active perceiving is of particulars, which are outside and must be there; knowledge is of universals, which are in a way in the soul itself.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "In what way the universals are in the soul he does not say; he leaves a clearer account for another time (417b28).",
+  "open_words": "He does not ask this as a question. He states the difference with its cause, and says that it may be made clear another time.",
+  "sure": "medium",
+  "a": 92,
+  "b": 94,
+  "differed": "A called it answered, B answered in part. He gives the cause in so many words (\"the cause is that\", αἴτιον δ’ ὅτι, 417b21; \"that is why\", διό, 417b23). That settles it for A; what is put off is a clearer account."
+ },
+ {
+  "id": "object-of-each-sense",
+  "q": "What does each of the five senses perceive?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "Sight perceives color, hearing sound, taste flavor, smell odor, and touch the differences of body as body, such as hot and cold. What odor is, and what the objects of touch have in common, stays unclear.",
+  "raised": [
+   {
+    "from": "418a7",
+    "to": "418a8",
+    "line": "418a7",
+    "gr": "Λεκτέον δὲ καθ’ ἑκάστην αἴσθησιν περὶ τῶν αἰσθητῶν πρῶτον",
+    "en": "for each sense we must speak first of the things perceived",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "418a11",
+    "to": "418a17",
+    "line": "418a13",
+    "gr": "ὄψις χρώματος καὶ ἀκοὴ ψόφου καὶ γεῦσις χυμοῦ",
+    "en": "colour is the special object of sight, sound of hearing, flavour of taste",
+    "says": "Color is proper to sight, sound to hearing, flavor to taste; touch has several differences.",
+    "part": "part"
+   },
+   {
+    "from": "418a26",
+    "to": "418a28",
+    "line": "418a26",
+    "gr": "ὁρατὸν δ’ ἐστὶ χρῶμά τε",
+    "en": "what is visible is (a) colour",
+    "says": "What is visible is color, and something else that has no name.",
+    "part": "part"
+   },
+   {
+    "from": "422a6",
+    "to": "422a7",
+    "line": "422a6",
+    "gr": "ἔστι δ’ ἡ ὀσμὴ τοῦ ξηροῦ",
+    "en": "Smells come from what is dry",
+    "says": "Smell is of the dry, as flavor is of the moist.",
+    "part": "part"
+   },
+   {
+    "from": "423b26",
+    "to": "423b29",
+    "line": "423b27",
+    "gr": "ἁπταὶ μὲν οὖν εἰσὶν αἱ διαφοραὶ τοῦ σώματος ᾗ σῶμα",
+    "en": "What can be touched are distinctive qualities of body as body",
+    "says": "What can be touched are the differences of body as body: hot and cold, dry and moist.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "It is not clear, he says, what sort of thing odor is (421a8), nor what one thing underlies the objects of touch as sound does for hearing (422b32).",
+  "open_words": "The Greek announces a subject and an order, objects first, more than it asks a question.",
+  "sure": "medium",
+  "a": 93,
+  "b": 95,
+  "differed": ""
+ }
+]

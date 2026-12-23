@@ -1,0 +1,1443 @@
+[
+ {
+  "id": "light",
+  "q": "What is light?",
+  "main": true,
+  "theme": "The five senses",
+  "short": "Light is the activity of what is transparent, brought about by the presence in it of fire or something like fire. It is not a body, nor something that flows from a body, and it does not travel.",
+  "raised": [
+   {
+    "from": "418b2",
+    "to": "418b4",
+    "line": "418b3",
+    "gr": "περὶ φωτὸς πρῶτον λεκτέον τί ἐστιν",
+    "en": "our first task is to explain what light is",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [
+   {
+    "who": "Empedocles, and anyone else who has said the same",
+    "said": "Light travels, and at some moment is between the earth and what surrounds it, without our noticing.",
+    "from": "418b20",
+    "to": "418b26",
+    "line": "418b21",
+    "gr": "ὡς φερομένου τοῦ φωτὸς καὶ γιγνομένου ποτὲ μεταξὺ",
+    "en": "in speaking of light as ‘travelling’ or being at a given moment between",
+    "reply": "He rejects it as against both argument and what appears. That it should escape us all the way from east to west is too much to ask.",
+    "reply_line": "418b25",
+    "reply_gr": "ἀπ’ ἀνατολῆς δ’ ἐπὶ δυσμὰς τὸ λανθάνειν μέγα λίαν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "418b4",
+    "to": "418b13",
+    "line": "418b9",
+    "gr": "φῶς δέ ἐστιν ἡ τούτου ἐνέργεια, τοῦ διαφανοῦς ᾗ διαφανές",
+    "en": "light is the activity of this, of the transparent as transparent",
+    "says": "Light is the activity of the transparent as transparent.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "418b13",
+    "to": "418b20",
+    "line": "418b16",
+    "gr": "πυρὸς ἢ τοιούτου τινὸς παρουσία ἐν τῷ διαφανεῖ",
+    "en": "it is the presence of fire or something resembling fire in what is transparent",
+    "says": "It is not fire, nor a body, nor an outflow of a body, but the presence of fire or something like it in the transparent.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "What it is in fire and in the body above that makes the transparent actually transparent he does not name: only that it is \"one and the same\" thing (418b13).",
+  "open_words": "",
+  "sure": "high",
+  "a": 94,
+  "b": 97,
+  "differed": ""
+ },
+ {
+  "id": "transparent",
+  "q": "What does it mean for something to be transparent, as air and water are?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "The transparent is what is visible, but only through the color of something else. Air and water are transparent because of a nature present in both, and in the eternal body above.",
+  "raised": [
+   {
+    "from": "418b13",
+    "to": "418b14",
+    "line": "418b13",
+    "gr": "τί μὲν οὖν τὸ διαφανὲς καὶ τί τὸ φῶς, εἴρηται",
+    "en": "We have now explained what the transparent is and what light is",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "418b4",
+    "to": "418b9",
+    "line": "418b4",
+    "gr": "διαφανὲς δὲ λέγω ὃ ἔστι μὲν ὁρατόν, οὐ καθ’ αὑτὸ",
+    "en": "by ‘transparent’ I mean what is visible, and yet not visible in itself",
+    "says": "By \"transparent\" he means what is visible not in itself, to put it simply, but through a color that belongs to something else.",
+    "part": "whole"
+   },
+   {
+    "from": "418b7",
+    "to": "418b9",
+    "line": "418b8",
+    "gr": "ἔστι τις φύσις ἐνυπάρχουσα ἡ αὐτὴ ἐν τούτοις ἀμφοτέροις",
+    "en": "there is a certain nature present in them, the same in both of these",
+    "says": "Air and water are transparent not as air or as water, but by a nature found in both and in the eternal body above.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "What this shared nature is he does not say.",
+  "open_words": "He names this as a question only when he says that it has been answered.",
+  "sure": "high",
+  "a": 95,
+  "b": 98,
+  "differed": ""
+ },
+ {
+  "id": "seen-in-the-dark",
+  "q": "Why are some things, such as fungus and the scales and eyes of fish, seen in the dark and not in light?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "He gives no answer here: why they are seen is \"another discussion\". He says only that such things look fiery and shine, have no common name, and are not seen in the dark by their own color.",
+  "raised": [
+   {
+    "from": "419a1",
+    "to": "419a7",
+    "line": "419a6",
+    "gr": "δι’ ἣν μὲν οὖν αἰτίαν ταῦτα ὁρᾶται, ἄλλος λόγος",
+    "en": "Why we see these at all is another question",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "undecided": "The cause is not given; the other discussion is not named.",
+  "open_words": "",
+  "sure": "high",
+  "a": 96,
+  "b": [
+   99,
+   96
+  ],
+  "differed": "B also listed, as a question of its own, what the visible thing without a name is (418a26-28). There he only promises that his meaning will become clear; 419a1-7 makes it clear with these same examples, so it belongs here."
+ },
+ {
+  "id": "seeing-through-a-void",
+  "q": "If there were nothing at all between the eye and the thing, would we see it better?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "No, we would see nothing. The eye has to be acted on, and the color cannot do this directly; it acts on what lies between, and that acts on the eye.",
+  "raised": [
+   {
+    "from": "419a15",
+    "to": "419a17",
+    "line": "419a15",
+    "gr": "οὐ γὰρ καλῶς τοῦτο λέγει Δημόκριτος",
+    "en": "Democritus misrepresents the facts",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "If the space between were empty, even an ant in the sky would be seen sharply.",
+    "from": "419a15",
+    "to": "419a17",
+    "line": "419a16",
+    "gr": "εἰ γένοιτο κενὸν τὸ μεταξύ, ὁρᾶσθαι ἂν ἀκριβῶς",
+    "en": "if the interspace were empty one could distinctly see",
+    "reply": "This is impossible.",
+    "reply_line": "419a17",
+    "reply_gr": "τοῦτο γὰρ ἀδύνατόν ἐστιν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "419a12",
+    "to": "419a21",
+    "line": "419a20",
+    "gr": "κενοῦ δὲ γενομένου οὐχ ὅτι ἀκριβῶς, ἀλλ’ ὅλως οὐθὲν ὀφθήσεται",
+    "en": "if there were nothing, so far from seeing with greater distinctness, we should see nothing at all",
+    "says": "There must be something between; if it became empty, nothing at all would be seen, let alone sharply.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "He does not put it as a question. It is the question that the view of Democritus answers.",
+  "sure": "high",
+  "a": 97,
+  "b": null,
+  "differed": "Only A listed it. Kept: he names the opposing view, calls it impossible and argues the point (419a15-21)."
+ },
+ {
+  "id": "color-needs-light",
+  "q": "Why can color be seen only in light?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "Color is by its nature what can set the actually transparent in motion, and it is light that makes the transparent actual. This suggests that without light a color has nothing to act on.",
+  "raised": [
+   {
+    "from": "419a22",
+    "to": "419a23",
+    "line": "419a22",
+    "gr": "δι’ ἣν μὲν οὖν αἰτίαν τὸ χρῶμα ἀναγκαῖον ἐν φωτὶ ὁρᾶσθαι",
+    "en": "We have now explained the cause why colour cannot be seen otherwise than in light",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "418a31",
+    "to": "418b3",
+    "line": "418a31",
+    "gr": "πᾶν δὲ χρῶμα κινητικόν ἐστι τοῦ κατ’ ἐνέργειαν διαφανοῦς",
+    "en": "Every colour has in it the power to set in movement what is actually transparent",
+    "says": "Every color can move the actually transparent. That is its nature, and that is why it is not visible without light.",
+    "part": "part"
+   },
+   {
+    "from": "419a7",
+    "to": "419a15",
+    "line": "419a11",
+    "gr": "ἡ δ’ ἐντελέχεια τοῦ διαφανοῦς φῶς ἐστιν",
+    "en": "the actuality of what is transparent is just light",
+    "says": "The actuality of the transparent is light.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "He names this as a question only when he says that the cause has been told. The last step, that without light there is nothing for color to move, is left to the reader.",
+  "sure": "high",
+  "a": 98,
+  "b": 100,
+  "differed": ""
+ },
+ {
+  "id": "touch-through-a-medium",
+  "q": "Do touch and taste, like the other senses, work through something in between, or by direct contact?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "In II.11 he says we perceive everything through something in between; with touch it is our own flesh, and the nearness makes us miss it. Yet III.13 says touch works by contact with the things themselves.",
+  "raised": [
+   {
+    "from": "419a30",
+    "to": "419a31",
+    "line": "419a30",
+    "gr": "περὶ δὲ ἁφῆς καὶ γεύσεως ἔχει μὲν ὁμοίως, οὐ φαίνεται δέ",
+    "en": "The same, in spite of all appearances, applies also to touch and taste",
+    "how": "sets as a task"
+   },
+   {
+    "from": "423a22",
+    "to": "423b1",
+    "line": "423a28",
+    "gr": "ἀδύνατον ἅψασθαι ἄλλο ἄλλου ἐν ὕδατι",
+    "en": "in water two bodies cannot be in contact with one another",
+    "how": "puzzle"
+   },
+   {
+    "from": "423b1",
+    "to": "423b3",
+    "line": "423b1",
+    "gr": "πότερον οὖν πάντων ὁμοίως ἐστὶν ἡ αἴσθησις, ἢ ἄλλων ἄλλως",
+    "en": "does the perception of all objects of sense take place in the same way, or does it not",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "Unnamed (\"as it is now thought\")",
+    "said": "Taste and touch work by contact, the other senses from a distance.",
+    "from": "423b1",
+    "to": "423b4",
+    "line": "423b2",
+    "gr": "καθάπερ νῦν δοκεῖ ἡ μὲν γεῦσις καὶ ἡ ἁφὴ τῷ ἅπτεσθαι",
+    "en": "e.g. taste and touch requiring contact (as they are commonly thought to do)",
+    "reply": "It is not so: the hard and the soft too are perceived through other things.",
+    "reply_line": "423b4",
+    "reply_gr": "τὸ δ’ οὐκ ἔστιν, ἀλλὰ καὶ τὸ σκληρὸν καὶ τὸ μαλακὸν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "423b4",
+    "to": "423b12",
+    "line": "423b7",
+    "gr": "αἰσθανόμεθά γε πάντων διὰ τοῦ μέσου",
+    "en": "we do perceive everything through a medium",
+    "says": "We perceive all things through what is in the middle. Some are perceived from far, others from near, and with these it escapes us.",
+    "part": "part"
+   },
+   {
+    "from": "423a11",
+    "to": "423a17",
+    "line": "423a15",
+    "gr": "ὥστε ἀναγκαῖον τὸ σῶμα εἶναι τὸ μεταξὺ τοῦ ἁπτικοῦ προσπεφυκός",
+    "en": "so the body must be what is between for the power of touch, grown on to it",
+    "says": "What is between, for touch, is the body itself, grown on to the power of touch. That is why it is not obvious.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "423b12",
+    "to": "423b17",
+    "line": "423b14",
+    "gr": "τῶν δὲ ἁπτῶν οὐχ ὑπὸ τοῦ μεταξὺ ἀλλ’ ἅμα τῷ μεταξύ",
+    "en": "we are affected not by but along with the medium",
+    "says": "One difference remains: we perceive what we touch together with what is between, not by its acting on us.",
+    "part": "part"
+   },
+   {
+    "from": "422a8",
+    "to": "422a17",
+    "line": "422a15",
+    "gr": "ὡς μὲν οὖν τὸ μεταξὺ οὐθὲν ἔστιν",
+    "en": "so in the way of something in between, there is nothing",
+    "says": "Of taste he says that nothing is in between; earlier in the passage he speaks of a foreign body (422a9).",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "435a14",
+    "to": "435a19",
+    "line": "435a17",
+    "gr": "ἡ δ’ ἁφὴ τῷ αὐτῶν ἅπτεσθαί ἐστιν",
+    "en": "Touch takes place by direct contact with its objects",
+    "says": "Touch is by touching the things themselves, and it alone seems to perceive through itself; the other organs do so through something else.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He does not show how \"all things through a middle\" (423b7) fits with touch perceiving \"through itself\" (435a19), or with nothing being in between for taste (422a16).",
+  "open_words": "At 422a9 what is denied is a \"foreign\" body in between. One can take this to leave room for our own flesh, or as a different account from II.11. He does not say which.",
+  "sure": "medium",
+  "a": [
+   99,
+   112
+  ],
+  "b": [
+   101,
+   113,
+   114
+  ],
+  "differed": "B made a separate question of whether things can touch in water or air (423a22-b1). It leads straight into \"so then, is perception of all things alike?\" (423b1), and is part of it. Both readers had \"answered\"; 435a17-19 and 422a16 speak against that."
+ },
+ {
+  "id": "smelling-by-breathing-in",
+  "q": "Why do we, and other breathing animals, smell only while breathing in, when some animals smell without breathing at all?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "The sense is the same but the organ seems to differ. In animals that take in air it has a covering, like an eyelid, which is drawn back as they breathe in; in others it is uncovered.",
+  "raised": [
+   {
+    "from": "419a35",
+    "to": "419b3",
+    "line": "419b2",
+    "gr": "ἀδυνατεῖ ὀσμᾶσθαι μὴ ἀναπνέοντα. ἡ δ’ αἰτία καὶ περὶ τούτων ὕστερον λεχθήσεται",
+    "en": "perceive smells only when they breathe air in. The explanation of this too will be given later",
+    "how": "sets as a task"
+   },
+   {
+    "from": "421b9",
+    "to": "421b19",
+    "line": "421b13",
+    "gr": "ἄπορον φαίνεται εἰ πάντα μὲν ὁμοίως ὀσμᾶται, ὁ δ’ ἄνθρωπος ἀναπνέων",
+    "en": "it seems puzzling, if all smell alike, but man when breathing in",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "421b21",
+    "to": "421b26",
+    "line": "421b25",
+    "gr": "ὀσφραίνεσθαι μὲν οὖν ἀναγκαῖον, ἀλλ’ οὐκ ἀναπνέοντα",
+    "en": "so they must smell, but not by breathing in",
+    "says": "Bloodless animals too must be smelling, only not by breathing in.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "421b26",
+    "to": "422a6",
+    "line": "422a2",
+    "gr": "ἔχειν ἐπικάλυμμα, ὃ ἀναπνεόντων ἀποκαλύπτεται",
+    "en": "it probably has a curtain over it, which is drawn back in inhalation",
+    "says": "In those that take in air the organ seems to have a covering, drawn back when they breathe in. So they cannot smell in water.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "He gives the covering with \"it seems\" (421b26), but then explains by it why breathing animals cannot smell in water (422a3-6). The \"if\" at 421b13 can put in doubt that all smell alike, or grant it and find only man puzzling.",
+  "sure": "medium",
+  "a": [
+   100,
+   107
+  ],
+  "b": [
+   102,
+   108
+  ],
+  "differed": ""
+ },
+ {
+  "id": "sound",
+  "q": "What is sound, and how does it come about and reach our hearing?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "A sound comes from a blow of solid things against each other and against the air. The air, if it holds together, is moved in one piece as far as the air inside the ear.",
+  "raised": [
+   {
+    "from": "419b4",
+    "to": "419b4",
+    "line": "419b4",
+    "gr": "πρῶτον περὶ ψόφου καὶ ἀκοῆς διορίσωμεν",
+    "en": "to begin with, make certain distinctions about sound and hearing",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [
+   {
+    "who": "Unnamed",
+    "said": "The void has the deciding part in hearing.",
+    "from": "419b33",
+    "to": "420a2",
+    "line": "419b33",
+    "gr": "τὸ δὲ κενὸν ὀρθῶς λέγεται κύριον τοῦ ἀκούειν",
+    "en": "It is rightly said that an empty space plays the chief part in the production of hearing",
+    "reply": "Rightly said, since air is thought to be void, and air makes us hear when it is moved in one piece.",
+    "reply_line": "419b34",
+    "reply_gr": "δοκεῖ γὰρ εἶναι κενὸν ὁ ἀήρ"
+   }
+  ],
+  "answers": [
+   {
+    "from": "419b9",
+    "to": "419b25",
+    "line": "419b19",
+    "gr": "δεῖ στερεῶν πληγὴν γενέσθαι πρὸς ἄλληλα καὶ πρὸς τὸν ἀέρα",
+    "en": "an impact of two solids against one another and against the air",
+    "says": "Solids must strike each other and the air, and the air must stay and not be scattered.",
+    "part": "part"
+   },
+   {
+    "from": "420a3",
+    "to": "420a11",
+    "line": "420a3",
+    "gr": "ψοφητικὸν μὲν οὖν τὸ κινητικὸν ἑνὸς ἀέρος συνεχείᾳ μέχρις ἀκοῆς",
+    "en": "setting in movement a single mass of air which is continuous from the impinging body up to the organ of hearing",
+    "says": "What can sound is what can move one continuous stretch of air up to the hearing, where air grown into the ear is moved in turn.",
+    "part": "part"
+   },
+   {
+    "from": "420a21",
+    "to": "420a26",
+    "line": "420a21",
+    "gr": "ἔστι γὰρ ὁ ψόφος κίνησις τοῦ δυναμένου κινεῖσθαι",
+    "en": "sound is a movement of what is able to be moved",
+    "says": "Sound is a movement of what can be moved in the way things bounce off smooth surfaces when struck.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "\"Let us mark out about sound and hearing\" does not say what is to be found out. The question is taken from what he then does, up to \"about sound, let this be settled\" (420b5).",
+  "sure": "medium",
+  "a": 101,
+  "b": null,
+  "differed": "Only A listed it. Kept: he sets the task at 419b4 and closes it at 420b5. What hearing at work is (425b26-426a8) is left out, since the task here is to tell how sound comes about."
+ },
+ {
+  "id": "striker-or-struck",
+  "q": "When one thing hits another, which of the two makes the sound?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "Both, he answers, but in different ways. He does not say what the difference is.",
+  "raised": [
+   {
+    "from": "420a19",
+    "to": "420a21",
+    "line": "420a19",
+    "gr": "πότερον δὲ ψοφεῖ τὸ τυπτόμενον ἢ τὸ τύπτον",
+    "en": "Which is it that ‘sounds’, the striking body or the struck",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "420a20",
+    "to": "420a26",
+    "line": "420a20",
+    "gr": "ἢ καὶ ἄμφω, τρόπον δ’ ἕτερον",
+    "en": "it is both, but each in a different way",
+    "says": "Both, though in a different way; still, not everything that strikes or is struck sounds, as two needles show.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "In what different ways the two sound he does not say.",
+  "open_words": "The answer is worded as a question (\"or both, but in a different way?\"). He then supports it and goes on to speak of both as sounding (420a23-24).",
+  "sure": "medium",
+  "a": 102,
+  "b": 103,
+  "differed": ""
+ },
+ {
+  "id": "breath-and-fish",
+  "q": "Why do land animals need breath for the warmth inside them, and why do fish not breathe?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "He answers neither here. The cause of the first \"will be told elsewhere\"; the second is \"another discussion\". He says only that lungs and the region of the heart need the breath.",
+  "raised": [
+   {
+    "from": "420b16",
+    "to": "420b22",
+    "line": "420b21",
+    "gr": "τὸ δ’ αἴτιον ἐν ἑτέροις εἰρήσεται",
+    "en": "Why its former use is indispensable must be discussed elsewhere",
+    "how": "asks"
+   },
+   {
+    "from": "421a3",
+    "to": "421a6",
+    "line": "421a6",
+    "gr": "δι’ ἣν μὲν οὖν αἰτίαν, ἕτερός ἐστι λόγος",
+    "en": "Why they do not is a question belonging to another inquiry",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "undecided": "Both causes are left to other discussions, which he does not name.",
+  "open_words": "At 421a6 the Greek says only \"for what cause\", without saying of what. Not breathing, just mentioned, is the likeliest; it could also be the lack of a windpipe.",
+  "sure": "medium",
+  "a": [
+   103,
+   105
+  ],
+  "b": [
+   104,
+   106
+  ],
+  "differed": ""
+ },
+ {
+  "id": "fish-voice",
+  "q": "Why do fish have no voice?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "Because they do not take in air, and so have no windpipe, the part that voice needs. The noises that some fish make come from their gills or some other such part, and are not voice.",
+  "raised": [
+   {
+    "from": "421a3",
+    "to": "421a4",
+    "line": "421a3",
+    "gr": "φανερὸν δὲ καὶ διότι οἱ ἰχθύες ἄφωνοι",
+    "en": "It is clear also why fish are voiceless",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "420b9",
+    "to": "420b16",
+    "line": "420b15",
+    "gr": "εὐλόγως ἂν φωνοίη ταῦτα μόνα ὅσα δέχεται τὸν ἀέρα",
+    "en": "it is only to be expected that no animals utter voice except those which take in air",
+    "says": "It is reasonable that only animals that take in air have voice, since sounding needs air to sound in.",
+    "part": "part"
+   },
+   {
+    "from": "421a3",
+    "to": "421a6",
+    "line": "421a4",
+    "gr": "οὐ γὰρ ἔχουσι φάρυγγα",
+    "en": "they have no windpipe",
+    "says": "They have no windpipe, and they lack it because they do not take in air or breathe.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "Why fish do not breathe is left to another discussion (421a6).",
+  "open_words": "",
+  "sure": "high",
+  "a": 104,
+  "b": 105,
+  "differed": ""
+ },
+ {
+  "id": "what-smell-is",
+  "q": "What sort of thing is a smell?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "He says it is less clear than color or sound, because our sense of smell is poor. Smells have kinds like those of flavors, whose names they borrow, and smell belongs to the dry.",
+  "raised": [
+   {
+    "from": "421a7",
+    "to": "421a13",
+    "line": "421a8",
+    "gr": "οὐ γὰρ δῆλον ποῖόν τί ἐστιν ἡ ὀσμή",
+    "en": "for it is not clear what sort of thing smell is",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "421a16",
+    "to": "421b3",
+    "line": "421a26",
+    "gr": "ὥσπερ χυμὸς ὁ μὲν γλυκὺς ὁ δὲ πικρός, οὕτω καὶ ὀσμαί",
+    "en": "As flavours may be divided into (a) sweet, (b) bitter, so with smells",
+    "says": "Smells are sweet, bitter, sharp and so on, as flavors are, and take their names from these by likeness.",
+    "part": "part"
+   },
+   {
+    "from": "422a6",
+    "to": "422a7",
+    "line": "422a6",
+    "gr": "ἔστι δ’ ἡ ὀσμὴ τοῦ ξηροῦ (ὥσπερ ὁ χυμὸς τοῦ ὑγροῦ)",
+    "en": "smell is of the dry, as flavor is of the wet",
+    "says": "Smell is of the dry, as flavor is of the wet.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He never says outright what a smell is, as he says of color that it moves the transparent and of sound that it is a kind of movement.",
+  "open_words": "\"It is not clear what sort of thing smell is\" may only state a difficulty, and not set a question to be answered.",
+  "sure": "medium",
+  "a": 106,
+  "b": 107,
+  "differed": ""
+ },
+ {
+  "id": "smell-without-breath",
+  "q": "Do animals that do not breathe have some other sense in place of smell?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "No. What they perceive is smell, and the sense for what smells good or bad is smelling. The strong smells that destroy human beings destroy them too.",
+  "raised": [
+   {
+    "from": "421b18",
+    "to": "421b21",
+    "line": "421b20",
+    "gr": "ἑτέραν ἄν τιν’ αἴσθησιν ἔχοι παρὰ τὰς λεγομένας",
+    "en": "have some novel sense not reckoned among the usual five",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "421b21",
+    "to": "421b26",
+    "line": "421b21",
+    "gr": "ἀλλ’ ἀδύνατον, εἴπερ τῆς ὀσμῆς αἰσθάνεται",
+    "en": "this is impossible, since it is scent that is perceived",
+    "says": "It is impossible: if they perceive smell, their sense is the sense of smell.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "",
+  "sure": "high",
+  "a": 108,
+  "b": 109,
+  "differed": ""
+ },
+ {
+  "id": "touch-one-or-many",
+  "q": "Is touch one sense, or several going under one name?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "Not fully settled. Having many pairs of contraries does not prove touch several. At the tongue, touch and taste turn out to be two. What single thing all touch is about \"is not plain\".",
+  "raised": [
+   {
+    "from": "422b17",
+    "to": "422b27",
+    "line": "422b19",
+    "gr": "ἔχει δ’ ἀπορίαν πότερον πλείους εἰσὶν ἢ μία",
+    "en": "It is a problem whether touch is a single sense or a group of senses",
+    "how": "puzzle"
+   },
+   {
+    "from": "422b32",
+    "to": "422b33",
+    "line": "422b32",
+    "gr": "τί τὸ ἓν τὸ ὑποκείμενον, ὥσπερ ἀκοῇ ψόφος, οὕτω τῇ ἁφῇ",
+    "en": "what the one underlying thing is for touch, as sound is for hearing",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [
+   {
+    "who": "Unnamed (\"it is thought\")",
+    "said": "Each sense is of one pair of contraries, as sight is of white and black; but touch has many pairs.",
+    "from": "422b23",
+    "to": "422b27",
+    "line": "422b23",
+    "gr": "πᾶσα γὰρ αἴσθησις μιᾶς ἐναντιώσεως εἶναι δοκεῖ",
+    "en": "for every sense is thought to be of one pair of contraries",
+    "reply": "The other senses too have several pairs, as voice is high or low, loud or soft, smooth or rough.",
+    "reply_line": "422b28",
+    "reply_gr": "ἐπὶ τῶν ἄλλων αἰσθήσεων εἰσὶν ἐναντιώσεις πλείους",
+    "en_ours": true
+   }
+  ],
+  "answers": [
+   {
+    "from": "422b27",
+    "to": "422b33",
+    "line": "422b28",
+    "gr": "ἐπὶ τῶν ἄλλων αἰσθήσεων εἰσὶν ἐναντιώσεις πλείους",
+    "en": "in the case of the other senses more than one pair of contraries are to be met with",
+    "says": "That touch has many pairs of contraries does not make it several senses, for the others have several pairs too.",
+    "part": "part"
+   },
+   {
+    "from": "423a11",
+    "to": "423a21",
+    "line": "423a17",
+    "gr": "δηλοῖ δ’ ὅτι πλείους ἡ ἐπὶ τῆς γλώττης ἁφή",
+    "en": "That they are manifold is clear when we consider touching with the tongue",
+    "says": "What comes through the flesh is several, as the tongue shows: touch and taste meet there, yet are two.",
+    "part": "part"
+   },
+   {
+    "from": "424b22",
+    "to": "424b24",
+    "line": "424b22",
+    "gr": "οὐκ ἔστιν αἴσθησις ἑτέρα παρὰ τὰς πέντε",
+    "en": "there is no sixth sense in addition to the five enumerated",
+    "says": "Later he counts five senses, with touch as one of them.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether touch apart from taste is one sense is not decided, nor what one thing underlies hot and cold, wet and dry, hard and soft, as sound underlies high and low.",
+  "open_words": "At 423a16 \"the perceptions, being several\" (αἱ αἰσθήσεις πλείους οὖσαι) can mean that touch itself is several senses, or only that several perceptions, taste among them, come through the flesh.",
+  "sure": "medium",
+  "a": [
+   109,
+   111
+  ],
+  "b": [
+   110,
+   112
+  ],
+  "differed": ""
+ },
+ {
+  "id": "organ-of-touch",
+  "q": "Is the flesh the organ of touch, or is the organ something further inside?",
+  "main": false,
+  "theme": "The five senses",
+  "short": "The organ is inside, and the flesh is what lies between it and the thing touched, as air does for sight. A thing laid on an organ is not perceived, but a thing laid on the flesh is.",
+  "raised": [
+   {
+    "from": "422b19",
+    "to": "422b23",
+    "line": "422b20",
+    "gr": "τί τὸ αἰσθητήριον τὸ τοῦ ἁπτικοῦ, πότερον ἡ σὰρξ",
+    "en": "what is the organ of touch; is it or is it not the flesh",
+    "how": "puzzle"
+   },
+   {
+    "from": "422b34",
+    "to": "423a2",
+    "line": "422b34",
+    "gr": "πότερον δ’ ἐστὶ τὸ αἰσθητήριον ἐντός, ἢ οὔ, ἀλλ’ εὐθέως ἡ σάρξ",
+    "en": "whether the organ of touch lies inward or not",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "422b34",
+    "to": "423a6",
+    "line": "423a1",
+    "gr": "οὐδὲν δοκεῖ σημεῖον εἶναι τὸ γίνεσθαι τὴν αἴσθησιν ἅμα θιγγανομένων",
+    "en": "that perception comes at once on contact seems to be no sign",
+    "says": "That we feel at once on contact is no sign that flesh is the organ: the same would happen through a thin skin stretched over it.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "423b17",
+    "to": "423b26",
+    "line": "423b22",
+    "gr": "δῆλον ὅτι ἐντὸς τὸ τοῦ ἁπτοῦ αἰσθητικόν",
+    "en": "what has the power of perceiving the tangible is seated inside",
+    "says": "What perceives the tangible is inside, and flesh is what lies between.",
+    "part": "whole"
+   },
+   {
+    "from": "426b15",
+    "to": "426b17",
+    "line": "426b15",
+    "gr": "ἡ σὰρξ οὐκ ἔστι τὸ ἔσχατον αἰσθητήριον",
+    "en": "the flesh cannot be the ultimate sense-organ",
+    "says": "Flesh is not the last sense organ; if it were, what judges would have to judge by touching.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "Which part inside us is the organ he does not say.",
+  "open_words": "",
+  "sure": "high",
+  "a": 110,
+  "b": 111,
+  "differed": ""
+ },
+ {
+  "id": "excess-destroys-senses",
+  "q": "Why does what is too strong, such as glare or loud noise, destroy the sense organs?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "Because a sense is a kind of ratio. A movement too strong for the organ undoes the ratio, as striking the strings too hard undoes their harmony and pitch.",
+  "raised": [
+   {
+    "from": "424a28",
+    "to": "424a32",
+    "line": "424a28",
+    "gr": "διὰ τί ποτε τῶν αἰσθητῶν αἱ ὑπερβολαὶ φθείρουσι τὰ αἰσθητήρια",
+    "en": "why excesses in the objects of perception destroy the sense organs",
+    "how": "asks",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424a26",
+    "to": "424a32",
+    "line": "424a30",
+    "gr": "ἐὰν γὰρ ᾖ ἰσχυροτέρα τοῦ αἰσθητηρίου ἡ κίνησις, λύεται ὁ λόγος",
+    "en": "if the movement is too strong for the organ, the ratio is undone",
+    "says": "A movement too strong for the organ undoes the ratio, and that ratio was the sense.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "426a27",
+    "to": "426b7",
+    "line": "426b7",
+    "gr": "ἡ δ’ αἴσθησις ὁ λόγος· ὑπερβάλλοντα δὲ λύει ἢ φθείρει",
+    "en": "the sense is the ratio, and things in excess undo or destroy it",
+    "says": "He argues again, from sound and hearing, that a sense is a ratio, which excess undoes or destroys.",
+    "part": "whole",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "What the ratio is a ratio of he does not say here.",
+  "open_words": "The word for \"ratio\" (λόγος) can also mean an account or a form. The likeness with the tuning of strings speaks for ratio.",
+  "sure": "high",
+  "a": 113,
+  "b": 115,
+  "differed": "A also gave 435b15-19 as an answer. It is left out: it tells why excess in touch destroys the animal as well, not why excess destroys an organ."
+ },
+ {
+  "id": "plants-do-not-perceive",
+  "q": "Why do plants not perceive, though they have a share of soul and are warmed and cooled?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "Because they have no mean, no middle state, and nothing in them that can receive the forms of things; they are affected together with the matter. In III.13 he gives another cause: they are of earth.",
+  "raised": [
+   {
+    "from": "424a32",
+    "to": "424b1",
+    "line": "424a32",
+    "gr": "διὰ τί ποτε τὰ φυτὰ οὐκ αἰσθάνεται, ἔχοντά τι μόριον ψυχικὸν",
+    "en": "why plants cannot perceive, in spite of their having a portion of soul in them",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b1",
+    "to": "424b3",
+    "line": "424b1",
+    "gr": "αἴτιον γὰρ τὸ μὴ ἔχειν μεσότητα",
+    "en": "the cause is that they do not have a mean",
+    "says": "They have no mean, and no principle that can receive the forms of perceptible things, but are affected along with the matter.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "435a21",
+    "to": "435b3",
+    "line": "435b1",
+    "gr": "τὰ φυτὰ διὰ τοῦτο οὐδεμίαν ἔχει αἴσθησιν, ὅτι γῆς ἐστιν",
+    "en": "plants, because they consist of earth, have no sensation",
+    "says": "Plants have no perception because they are of earth, and the organ of touch cannot be of earth alone.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "How the two causes go together, having no mean and being of earth, he does not say.",
+  "open_words": "\"Affected together with the matter\" can mean that matter enters the plant, or that the plant is affected in its own matter. The words do not settle it.",
+  "sure": "high",
+  "a": 114,
+  "b": 116,
+  "differed": ""
+ },
+ {
+  "id": "affected-without-perceiving",
+  "q": "Can smells, sounds or colors have any effect on things that cannot perceive them?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "He first argues that they cannot: thunder splits wood by its air, not its sound. But hot, cold and flavors do act on lifeless things, and he ends by asking whether smell and sound affect some bodies, such as air.",
+  "raised": [
+   {
+    "from": "424b3",
+    "to": "424b5",
+    "line": "424b3",
+    "gr": "εἰ πάθοι ἄν τι ὑπ’ ὀσμῆς τὸ ἀδύνατον ὀσφρανθῆναι",
+    "en": "Can what cannot smell be said to be affected by smells",
+    "how": "puzzle"
+   },
+   {
+    "from": "424b12",
+    "to": "424b16",
+    "line": "424b14",
+    "gr": "ἆρ’ οὖν κἀκεῖνα ποιήσει",
+    "en": "Must we not, then, admit that the objects of the other senses also may affect them",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b5",
+    "to": "424b12",
+    "line": "424b7",
+    "gr": "τῶν ἀδυνάτων ὀσφρανθῆναι οὐθὲν οἷόν τε πάσχειν ὑπ’ ὀσμῆς",
+    "en": "what cannot smell cannot be affected by smells",
+    "says": "If a smell makes anything, it makes smelling; so nothing unable to smell is affected by it.",
+    "part": "leans"
+   },
+   {
+    "from": "424b12",
+    "to": "424b13",
+    "line": "424b12",
+    "gr": "ἀλλὰ τὰ ἁπτὰ καὶ οἱ χυμοὶ ποιοῦσιν",
+    "en": "bodies are affected by what is tangible and by flavours",
+    "says": "Objects of touch and flavors do act on bodies; otherwise nothing would affect and alter things without soul.",
+    "part": "part"
+   },
+   {
+    "from": "424b14",
+    "to": "424b16",
+    "line": "424b14",
+    "gr": "ἢ οὐ πᾶν σῶμα παθητικὸν ὑπ’ ὀσμῆς καὶ ψόφου",
+    "en": "or is not every body such as to be affected by smell and sound",
+    "says": "Perhaps not every body is affected by smell and sound, but only those without firm bounds, such as air.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "For smell and sound he ends in a question, and he does not come back to color. Whether the last suggestion withdraws the first argument is not said.",
+  "open_words": "Smith reads the last question as saying that all bodies can be affected by smell and sound. The words οὐ πᾶν σῶμα more simply give \"not every body\".",
+  "sure": "low",
+  "a": 115,
+  "b": 117,
+  "differed": "A took \"light, sound and smell do nothing to bodies\" (424b9-12) as a settled part, B as a leaning. B is followed, since he goes on to question it. The plain statement at 424b12-13, on touch and flavor, neither had."
+ },
+ {
+  "id": "smelling-more-than-affected",
+  "q": "What is smelling, or any perceiving, beyond simply being affected by something?",
+  "main": true,
+  "theme": "Perceiving",
+  "short": "He says, as a question, that smelling is perceiving, while air that is affected only becomes something to be perceived. What perceiving adds to being affected he does not say here.",
+  "raised": [
+   {
+    "from": "424b16",
+    "to": "424b18",
+    "line": "424b16",
+    "gr": "τί οὖν ἐστι τὸ ὀσμᾶσθαι παρὰ τὸ πάσχειν τι",
+    "en": "what then is smelling over and above being affected in some way",
+    "how": "asks",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b16",
+    "to": "424b18",
+    "line": "424b17",
+    "gr": "ἢ τὸ μὲν ὀσμᾶσθαι αἰσθάνεσθαι",
+    "en": "or is it that smelling is perceiving",
+    "says": "Smelling is perceiving; the air, once affected, quickly becomes perceptible.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "What makes some ways of being affected a perceiving. At the start of the chapter he says that sense receives forms without the matter (424a17-19), but he does not bring that in here.",
+  "open_words": "He asks about smelling only. That the question holds for every sense is suggested by the chapter, which is about all of them.",
+  "sure": "medium",
+  "a": 116,
+  "b": 118,
+  "differed": ""
+ },
+ {
+  "id": "only-five-senses",
+  "q": "Are there any senses besides sight, hearing, smell, taste and touch?",
+  "main": true,
+  "theme": "The five senses",
+  "short": "No. A missing sense would mean a missing organ, and animals that are complete already have every organ there could be. This holds unless there is some other body or quality not found here.",
+  "raised": [
+   {
+    "from": "424b22",
+    "to": "424b24",
+    "line": "424b22",
+    "gr": "οὐκ ἔστιν αἴσθησις ἑτέρα παρὰ τὰς πέντε",
+    "en": "there is no sixth sense in addition to the five enumerated",
+    "how": "sets as a task"
+   },
+   {
+    "from": "425a11",
+    "to": "425a13",
+    "line": "425a11",
+    "gr": "εἰ μή τι ἕτερον ἔστι σῶμα",
+    "en": "if there is not some other body",
+    "how": "left standing",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "424b24",
+    "to": "425a13",
+    "line": "425a9",
+    "gr": "πᾶσαι ἄρα αἱ αἰσθήσεις ἔχονται ὑπὸ τῶν μὴ ἀτελῶν μηδὲ πεπηρωμένων",
+    "en": "all the possible senses are possessed by those animals that are not imperfect or mutilated",
+    "says": "Animals that are not incomplete or maimed have all the senses. None would be missing, unless there is some other body or a quality of no body here.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "Whether there is some other body, or a quality that belongs to none of the bodies here, is left as an \"if\".",
+  "open_words": "He does not ask it, but sets out to prove the negative. The closing \"unless\" can be a real reservation, or a condition that he takes to be plainly met.",
+  "sure": "medium",
+  "a": [
+   117,
+   118
+  ],
+  "b": [
+   119,
+   120
+  ],
+  "differed": ""
+ },
+ {
+  "id": "sense-for-common-objects",
+  "q": "Is there a special sense for what several senses share, such as movement, shape, size and number?",
+  "main": true,
+  "theme": "Perceiving",
+  "short": "No. We already perceive these with a perception that is common, and not by accident. If they had a special sense, the other senses would perceive them only as sight now perceives what is sweet.",
+  "raised": [
+   {
+    "from": "425a14",
+    "to": "425a16",
+    "line": "425a14",
+    "gr": "οὐδὲ τῶν κοινῶν οἷόν τ’ εἶναι αἰσθητήριόν τι ἴδιον",
+    "en": "there cannot be a special sense-organ for the common sensibles either",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "425a14",
+    "to": "425a24",
+    "line": "425a20",
+    "gr": "ὥστε δῆλον ὅτι ἀδύνατον ὁτουοῦν ἰδίαν αἴσθησιν εἶναι τούτων",
+    "en": "it is clearly impossible that there should be a special sense for any one of the common sensibles",
+    "says": "It is impossible that any of these should have a special sense of its own.",
+    "part": "whole"
+   },
+   {
+    "from": "425a24",
+    "to": "425a30",
+    "line": "425a27",
+    "gr": "τῶν δὲ κοινῶν ἤδη ἔχομεν αἴσθησιν κοινήν, οὐ κατὰ συμβεβηκός",
+    "en": "but of the common ones we already have a common perception, not an incidental one",
+    "says": "We already have a common perception of these, not an incidental one, so there is no special sense for them.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "How this common perception works he does not explain here.",
+  "open_words": "At 425a15 each sense perceives these \"incidentally\", at 425a28 we perceive them \"not incidentally\"; the first may tell what would hold if they had their own sense. \"Common perception\" can mean one shared by the senses, or a further power.",
+  "sure": "medium",
+  "a": 119,
+  "b": 121,
+  "differed": ""
+ },
+ {
+  "id": "why-several-senses",
+  "q": "Why do we have several senses and not just one?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "Perhaps so that we less easily miss what goes along with all their objects, such as movement, size and number. In III.12-13 he adds that the senses beyond touch serve living well, and some animals' survival.",
+  "raised": [
+   {
+    "from": "425b4",
+    "to": "425b5",
+    "line": "425b4",
+    "gr": "τίνος ἕνεκα πλείους ἔχομεν αἰσθήσεις, ἀλλ’ οὐ μίαν μόνην",
+    "en": "why we have more senses than one",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "425b5",
+    "to": "425b11",
+    "line": "425b5",
+    "gr": "ἢ ὅπως ἧττον λανθάνῃ τὰ ἀκολουθοῦντα καὶ κοινά",
+    "en": "Is it to prevent a failure to apprehend the common sensibles",
+    "says": "Or so that common things like size escape us less? With sight alone, size and color would seem the same thing.",
+    "part": "leans"
+   },
+   {
+    "from": "434b22",
+    "to": "434b29",
+    "line": "434b24",
+    "gr": "αἱ δὲ ἄλλαι τοῦ τε εὖ ἕνεκα",
+    "en": "All the other senses subserve well-being",
+    "says": "The senses beyond touch and taste are for living well; animals that move about also need them to survive.",
+    "part": "part"
+   },
+   {
+    "from": "435b19",
+    "to": "435b25",
+    "line": "435b20",
+    "gr": "οὐ τοῦ εἶναι ἕνεκα ἀλλὰ τοῦ εὖ",
+    "en": "not for their being, but for their well-being",
+    "says": "The animal has the senses other than touch not in order to be, but to be well.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "The answer given to the question itself is worded as a question, and the purposes named in III.12-13 are not brought back to it.",
+  "open_words": "",
+  "sure": "medium",
+  "a": 120,
+  "b": 122,
+  "differed": "A had \"answered\", B \"answered in part\". B is followed: the reply opens with \"or so that\" (ἢ ὅπως, 425b5) and is argued for, but he does not go on to build on it."
+ },
+ {
+  "id": "perceiving-that-we-see",
+  "q": "Do we perceive that we see by sight itself, or by some other sense?",
+  "main": true,
+  "theme": "Perceiving",
+  "short": "By sight itself. Another sense would need yet another to perceive it, without end, unless some sense perceives itself; so grant this to the first. What sees is itself colored, he adds, but only \"in a way\".",
+  "raised": [
+   {
+    "from": "425b12",
+    "to": "425b13",
+    "line": "425b12",
+    "gr": "ἀνάγκη ἢ τῇ ὄψει αἰσθάνεσθαι ὅτι ὁρᾷ, ἢ ἑτέρᾳ",
+    "en": "it must be either by sight that we are aware of seeing, or by some sense other than sight",
+    "how": "puzzle"
+   },
+   {
+    "from": "425b17",
+    "to": "425b19",
+    "line": "425b19",
+    "gr": "εἰ ὄψεταί τις τὸ ὁρῶν, καὶ χρῶμα ἕξει τὸ ὁρῶν πρῶτον",
+    "en": "if we are to see that which sees, that which sees originally must be coloured",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "425b13",
+    "to": "425b17",
+    "line": "425b17",
+    "gr": "ὥστ’ ἐπὶ τῆς πρώτης τοῦτο ποιητέον",
+    "en": "we ought to do this in the first case",
+    "says": "Another sense brings an endless series, or one that perceives itself; so this should be granted to the first.",
+    "part": "whole"
+   },
+   {
+    "from": "425b20",
+    "to": "425b22",
+    "line": "425b20",
+    "gr": "οὐχ ἓν τὸ τῇ ὄψει αἰσθάνεσθαι",
+    "en": "‘to perceive by sight’ has more than one meaning",
+    "says": "Perceiving by sight is not one single thing: by sight we also judge dark and light when we are not seeing.",
+    "part": "part"
+   },
+   {
+    "from": "425b22",
+    "to": "425b25",
+    "line": "425b22",
+    "gr": "τὸ ὁρῶν ἔστιν ὡς κεχρωμάτισται",
+    "en": "in a sense even that which sees is coloured",
+    "says": "What sees is in a way colored, since each organ receives the perceptible thing without its matter.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "In what way sight perceives its own seeing he does not say, nor which of his two replies removes the puzzle about color.",
+  "open_words": "He does not write \"by sight\" in the conclusion, but \"at the first one\" (ἐπὶ τῆς πρώτης). In this argument the first is most naturally sight.",
+  "sure": "medium",
+  "a": [
+   121,
+   122
+  ],
+  "b": [
+   123,
+   124
+  ],
+  "differed": ""
+ },
+ {
+  "id": "unseen-colors",
+  "q": "Do colors and flavors exist when no one is seeing or tasting them?",
+  "main": true,
+  "theme": "Perceiving",
+  "short": "In one way yes, in another no. A color or flavor at work exists only while someone sees or tastes it. As something that can be seen or tasted, it need not come and go with the sense.",
+  "raised": [
+   {
+    "from": "426a20",
+    "to": "426a26",
+    "line": "426a20",
+    "gr": "οὐθὲν οἰόμενοι οὔτε λευκὸν οὔτε μέλαν εἶναι ἄνευ ὄψεως",
+    "en": "without sight there was no white or black",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "The earlier students of nature",
+    "said": "There is no white or black without sight, and no flavor without taste.",
+    "from": "426a20",
+    "to": "426a22",
+    "line": "426a20",
+    "gr": "οὐθὲν οἰόμενοι οὔτε λευκὸν οὔτε μέλαν εἶναι ἄνευ ὄψεως",
+    "en": "without sight there was no white or black",
+    "reply": "They were right in one way and wrong in another: they spoke simply of what is not said simply.",
+    "reply_line": "426a22",
+    "reply_gr": "τῇ μὲν γὰρ ἔλεγον ὀρθῶς, τῇ δ’ οὐκ ὀρθῶς"
+   }
+  ],
+  "answers": [
+   {
+    "from": "426a15",
+    "to": "426a19",
+    "line": "426a19",
+    "gr": "τὰ δὲ κατὰ δύναμιν λεγόμενα οὐκ ἀνάγκη",
+    "en": "while as potentialities one of them may exist without the other",
+    "says": "Flavor and tasting at work must end and last together. Those spoken of as potential need not.",
+    "part": "part"
+   },
+   {
+    "from": "426a20",
+    "to": "426a26",
+    "line": "426a24",
+    "gr": "ἐπὶ τούτων μὲν συμβαίνει τὸ λεχθέν, ἐπὶ δὲ τῶν ἑτέρων οὐ συμβαίνει",
+    "en": "the statement is true of the latter, false of the former",
+    "says": "The old saying holds of sense and object at work, but not of them as potential.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "He does not ask it himself. It is the question that the view he corrects answers.",
+  "sure": "high",
+  "a": 123,
+  "b": 125,
+  "differed": ""
+ },
+ {
+  "id": "telling-white-from-sweet",
+  "q": "By what do we tell apart the objects of different senses, such as white and sweet?",
+  "main": true,
+  "theme": "Perceiving",
+  "short": "By perception, and by some one undivided thing to which both are plain at the same undivided time. Two separate senses could no more do it than two separate people. He does not name this one thing.",
+  "raised": [
+   {
+    "from": "426b12",
+    "to": "426b14",
+    "line": "426b14",
+    "gr": "τινὶ καὶ αἰσθανόμεθα ὅτι διαφέρει",
+    "en": "with what do we perceive that they are different",
+    "how": "asks"
+   },
+   {
+    "from": "431a20",
+    "to": "431a21",
+    "line": "431a20",
+    "gr": "τίνι δ’ ἐπικρίνει τί διαφέρει γλυκὺ καὶ θερμόν",
+    "en": "by what it judges how sweet and hot differ",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "426b14",
+    "to": "426b15",
+    "line": "426b14",
+    "gr": "ἀνάγκη δὴ αἰσθήσει· αἰσθητὰ γάρ ἐστιν",
+    "en": "It must be by sense; for what is before us is sensible objects",
+    "says": "It must be by perception, since these are things perceived.",
+    "part": "part"
+   },
+   {
+    "from": "426b17",
+    "to": "426b23",
+    "line": "426b18",
+    "gr": "δεῖ ἑνί τινι ἄμφω δῆλα εἶναι",
+    "en": "both must be plain to some one thing",
+    "says": "Not by separate things: both must be plain to some one thing, for one and the same thing says that they differ.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "426b23",
+    "to": "426b29",
+    "line": "426b28",
+    "gr": "ὥστε ἀχώριστον καὶ ἐν ἀχωρίστῳ χρόνῳ",
+    "en": "Both the discriminating power and the time of its exercise must be one and undivided",
+    "says": "What judges is undivided, and judges in an undivided time.",
+    "part": "part"
+   },
+   {
+    "from": "431a17",
+    "to": "431b1",
+    "line": "431a21",
+    "gr": "ἔστι γὰρ ἕν τι, οὕτω δὲ ὡς ὁ ὅρος",
+    "en": "for it is some one thing, but in the way a limit is",
+    "says": "It is one thing in the way a limit is one.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "What this one thing is, and where in the body, he does not say.",
+  "open_words": "Ross prints τινὶ at 426b14, which makes it a statement: \"by something we perceive that they differ\". Accented τίνι it is a question, as Smith has it. At 431a20 the question is plain, though he adds that it was told before. The text of 431a21-b1 is hard and may be damaged.",
+  "sure": "medium",
+  "a": 124,
+  "b": [
+   126,
+   127
+  ],
+  "differed": "B listed the point about separate times (426b23-29) as a question of its own. He denies it at once as the second half of one argument, so it is an answer here."
+ },
+ {
+  "id": "one-judge-of-contraries",
+  "q": "How can one undivided thing take in contraries, such as white and black, at the same moment?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "He compares it to a point, which is one and can also be used as two: as one it judges at once, as two it judges two things. Whether this fully meets his own objection he does not say.",
+  "raised": [
+   {
+    "from": "426b29",
+    "to": "427a1",
+    "line": "426b29",
+    "gr": "ἀδύνατον ἅμα τὰς ἐναντίας κινήσεις κινεῖσθαι τὸ αὐτὸ ᾗ ἀδιαίρετον",
+    "en": "it is impossible for the same thing, as undivided, to be moved with contrary movements at once",
+    "how": "puzzle",
+    "en_ours": true
+   },
+   {
+    "from": "427a2",
+    "to": "427a9",
+    "line": "427a2",
+    "gr": "ἆρ’ οὖν ἅμα μὲν ἀριθμῷ ἀδιαίρετον καὶ ἀχώριστον τὸ κρῖνον",
+    "en": "Is it the case then that what discriminates, though both numerically one and indivisible",
+    "how": "asks"
+   },
+   {
+    "from": "431a24",
+    "to": "431a25",
+    "line": "431a24",
+    "gr": "τί γὰρ διαφέρει τὸ ἀπορεῖν πῶς τὰ μὴ ὁμογενῆ κρίνει",
+    "en": "what difference does it make whether we raise the problem of discrimination between disparates",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427a2",
+    "to": "427a9",
+    "line": "427a4",
+    "gr": "τῷ εἶναι μὲν γὰρ διαιρετόν, τόπῳ δὲ καὶ ἀριθμῷ ἀδιαίρετον",
+    "en": "it is divisible in its being but spatially and numerically undivided",
+    "says": "It may be one in place and number but divisible in being. He doubts this at once: nothing can be white and black together.",
+    "part": "leans"
+   },
+   {
+    "from": "427a9",
+    "to": "427a16",
+    "line": "427a12",
+    "gr": "ᾗ δὲ διαιρετὸν ὑπάρχει, δὶς τῷ αὐτῷ χρῆται σημείῳ ἅμα",
+    "en": "so far forth as it is divisible it twice over uses the same dot at one and the same time",
+    "says": "Like a point, it is one in so far as undivided, and as divisible it uses the same point twice at once.",
+    "part": "part"
+   },
+   {
+    "from": "431a21",
+    "to": "431b1",
+    "line": "431a28",
+    "gr": "τὸ αὐτὸ μὲν καὶ ἕν, τὸ δ’ εἶναι οὐ τὸ αὐτό",
+    "en": "the same and one, though their being is not the same",
+    "says": "For contraries and for things of different kinds the same account holds: they are one and the same, but not in their being.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "The likeness of the point says how one thing can do two things at once. It does not say how one thing can receive contrary forms at once, which was the objection (427a5-9).",
+  "open_words": "He closes with \"let this be settled in this way\" (427a14-16), so one could count it answered. But that closes the account of the perceiving principle as a whole.",
+  "sure": "medium",
+  "a": [
+   125,
+   126
+  ],
+  "b": 128,
+  "differed": "A listed as a question whether perceiving and thinking take in forms (427a9). The \"if\" there is a step in the objection, not a question. The readers placed 431a24 differently; it asks \"how\", so it belongs here."
+ }
+]

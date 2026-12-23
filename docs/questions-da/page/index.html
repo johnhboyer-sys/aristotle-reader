@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Questions in De Anima</title>
+<meta name="claude:search" content="Every question Aristotle raises in the De Anima: where he raises it, whose views he weighs, and where he answers it. Tap a question to see the lines in Greek and English with links to the Aristotle Reader. Experimental, made by AI. A plain list in warm grey and red, with a small map of the three books beside each question.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Oswald:wght@700&family=Sofia+Sans:wght@400;500;600;650&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ebeae4;--paper:#f1f0eb;--ink:#141413;--mid:#5d5c57;--line:#cfcec7;--red:#b42419;--soft:#e2e0d8;--on:#fff;--hl:#f3e2a4;
+--sans:"Sofia Sans",system-ui,sans-serif;--read:Literata,Georgia,"Times New Roman",serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#121211;--paper:#1a1a18;--ink:#e0dfd9;--mid:#a7a59e;--line:#383733;--red:#ff7b70;--soft:#262521;--on:#121211;--hl:#5a4917}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121211;--paper:#1a1a18;--ink:#e0dfd9;--mid:#a7a59e;--line:#383733;--red:#ff7b70;--soft:#262521;--on:#121211;--hl:#5a4917}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:12px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--read);overflow-x:clip}
+main,header{max-width:1000px;margin:auto;padding-inline:max(18px,4vw)}
+a{color:var(--red)}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+header{padding-top:18px}
+.brand{font:500 15px/1.3 var(--sans);color:var(--mid);display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;margin:0 0 26px}
+.brand a{color:var(--ink);font-weight:650;text-decoration:none}
+h1{font:700 clamp(38px,8vw,64px)/1.08 Oswald,var(--sans);text-transform:uppercase;margin:0 0 16px;color:var(--red);text-wrap:balance}
+.lead{font-size:19px;margin:0 0 12px;max-width:44em;text-wrap:pretty}
+.how{font:400 15px/1.5 var(--sans);color:var(--mid);max-width:44em;margin:0 0 26px}
+.bar{border-top:1px solid var(--ink);padding-top:16px;display:grid;gap:12px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:8px 14px;border:1px solid var(--line);background:none;font:600 15px/1.2 var(--sans);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg.st button{border:0;padding:8px 10px 8px 0;margin-right:8px;font-weight:500;color:var(--mid);display:inline-flex;align-items:center;gap:7px}
+.seg.st button[aria-pressed=true]{background:none;color:var(--ink);font-weight:650;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+input[type=search]{width:100%;max-width:420px;height:46px;padding:0 12px;border:1px solid var(--line);border-radius:0;background:var(--paper);font:400 16px var(--sans);appearance:none}
+input::placeholder{color:var(--mid);opacity:1}
+.count{font:400 15px/1.5 var(--sans);color:var(--mid);margin:16px 0 12px}
+h2{font:650 20px/1.2 var(--sans);margin:30px 0 0;padding-bottom:8px}
+.q{border-top:1px solid var(--line)}
+.q:last-of-type{border-bottom:1px solid var(--line)}
+.q>h3{margin:0;font:inherit}
+.q>h3>button{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:4px 28px;align-items:center;width:100%;text-align:left;padding:14px 0;border:0;background:none;cursor:pointer}
+.t{font-size:19px;line-height:1.35}
+.q>h3>button:hover .t,.open .t{color:var(--red)}
+.side{display:grid;gap:6px}
+.s{font:500 14px/1.2 var(--sans);color:var(--mid);display:flex;align-items:center;gap:7px}
+.dot{flex:none;width:12px;height:12px;border:1.5px solid var(--ink);border-radius:50%;background:linear-gradient(90deg,var(--ink) var(--f,0%),transparent var(--f,0%))}
+.dot.off{border-style:dotted}
+.tr{position:relative;display:block;height:27px;margin-inline:6px}
+.tr::before{content:"";position:absolute;inset:6px 0 auto;border-top:1.5px solid var(--line)}
+.tr i,.key i{font-style:normal}
+.bk{position:absolute;top:1px;height:11px;border-left:1.5px solid var(--line)}
+.bn{position:absolute;top:14px;transform:translateX(-50%);font:500 12px/1 var(--sans);color:var(--mid)}
+.ra,.an{position:absolute;top:1px;width:11px;height:11px;margin-left:-5px;border-radius:50%}
+.ra{border:2px solid var(--red);background:var(--bg)}
+.an{background:var(--ink);width:9px;height:9px;top:2px;margin-left:-4px}
+.key{white-space:nowrap}.key i{display:inline-block;position:static;margin:0 2px 0 8px;vertical-align:-1px}
+.body{padding:2px 0 26px;max-width:44em}
+.short{font-size:18px;margin:0 0 6px;padding:14px 16px;background:var(--paper)}
+h4{font:650 15px/1.3 var(--sans);margin:22px 0 2px;color:var(--ink)}
+.it{padding:8px 0 4px}
+.it p,p.it{margin:0}
+.it+.it{border-top:1px solid var(--line);margin-top:8px}
+.ref{font:600 15px/1.3 var(--sans);display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px;margin-right:12px}
+.tag{font:500 14px/1.3 var(--sans);color:var(--mid)}
+.en{margin-top:4px!important}
+.gr{color:var(--mid);font-size:16px}
+.see a{display:block;padding:9px 0}
+summary{font:500 15px/1.3 var(--sans);min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:3px;color:var(--mid)}
+.note{font:400 15px/1.5 var(--sans);color:var(--mid);margin:4px 0 0}
+.lines{background:var(--paper);padding:10px 14px;margin:0 0 6px;font-size:15.5px;line-height:1.5}
+.lines div{display:grid;grid-template-columns:30px minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+mark{background:var(--hl);color:inherit}
+.lines b{font:500 13px/1.8 var(--sans);color:var(--red);font-weight:500}
+.sh{border:0;background:none;padding:0;min-height:44px;font:500 15px/1.3 var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--ink)}
+#verdict{border-top:1px solid var(--ink);margin:56px 0 60px;padding-top:20px}
+#verdict h2{margin:0;padding:0;font:600 25px/1.25 var(--read);max-width:22em}
+#verdict .seg{margin:18px 0}
+#verdict .seg button{font-size:17px;padding:10px 20px;border-color:var(--ink);background:var(--paper)}
+#verdict .seg button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--on)}
+textarea{display:block;width:100%;max-width:36em;min-height:96px;padding:10px 12px;border:1px solid var(--line);border-radius:0;background:var(--paper);font:400 16px/1.5 var(--read)}
+label{font:500 15px/1.4 var(--sans);display:block;margin-bottom:6px}
+#send{min-height:44px;margin-top:10px;padding:8px 18px;border:1px solid var(--ink);background:none;font:600 15px var(--sans);cursor:pointer}
+#said{font:500 16px/1.4 var(--sans);min-height:1.4em;margin:14px 0 0}
+@media(max-width:640px){.q>h3>button{grid-template-columns:minmax(0,1fr);gap:9px}.side{grid-template-columns:auto minmax(80px,150px);justify-content:space-between;align-items:center;gap:14px}.lines div{grid-template-columns:28px minmax(0,1fr);padding-bottom:7px}.lines .e{grid-column:2;color:var(--mid)}h1{margin-bottom:14px}#view button{padding-inline:10px;font-size:14.5px}#view{gap:6px}.seg.st{column-gap:4px}}
+</style>
+</head>
+<body>
+<header>
+<p class="brand"><a href="https://aristotle.johnhboyer.com/">Aristotle Reader</a><span>Experimental, made by AI</span></p>
+<h1>Aristotle’s questions in the De Anima</h1>
+<p class="lead">What he asks, whose views he weighs, and where he answers. Tap a question to see the lines.</p>
+<p class="how">Two AI readings, made apart, were compared and settled from the Greek. A script checked every quotation against the text. No person has checked it yet. <a href="#verdict">One question for you</a> is at the end.</p>
+</header>
+<main>
+<div class="bar">
+<div class="seg" id="view" role="group" aria-label="Which questions"></div>
+<div class="seg st" id="stat" role="group" aria-label="Answered or not"></div>
+<input type="search" id="find" placeholder="Find a word: mind, touch, Plato" aria-label="Find a word in the questions" autocomplete="off">
+</div>
+<p class="count" id="count" aria-live="polite">Loading the questions…</p>
+<div id="list"></div>
+<section id="verdict">
+<h2>Is this worth doing for the rest of Aristotle?</h2>
+<div class="seg" id="vote" role="group" aria-label="Your answer"><button id="v-yes" data-v="yes" aria-pressed="false">Yes</button><button id="v-changes" data-v="yes, with changes" aria-pressed="false">Yes, with changes</button><button id="v-no" data-v="no" aria-pressed="false">No</button></div>
+<div id="why" hidden><label for="words">What should change? (optional)</label><textarea id="words"></textarea><button id="send">Save</button></div>
+<p id="said" role="status"></p>
+</section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ST={'answered':['Answered','100%'],'answered in part':['Answered in part','50%'],'left open':['Never answered','0%'],'put off':['Put off','0%']};
+const HOW={'against an opponent':'An objection to an opponent','left standing':'Left standing as an “if”','sets as a task':'Set as a task','puzzle':'Put as a puzzle','asks':''};
+const PART={whole:'',part:'Part of an answer',leans:'A hint, not an answer'};
+const SURE={high:'',medium:'Fairly sure of this entry, not certain.',low:'Not sure of this entry. Check the lines.'};
+let D=null,view='open',stat='',find='',open=new Set(),shown=new Set();
+const url=(b,l)=>`https://aristotle.johnhboyer.com/DA/book/${b}/#${l}`;
+const L=id=>D.lines[D.ix[id]];
+const RN=['','I','II','III'];
+const cite=(a,z)=>{const p=L(a),q=L(z),m=/^(\d+)([ab])(\d+)/,x=p.l.match(m),y=q.l.match(m);
+ return `${RN[p.b]}.${p.c}, ${p.l}`+(p.l===q.l?'':'–'+(x[1]+x[2]===y[1]+y[2]?y[3]:x[1]===y[1]?y[2]+y[3]:q.l))};
+function track(q){const n=D.lines.length,p=i=>(D.ix[i]/n*100).toFixed(1),c=D.cut.map(i=>i/n*100);
+ const B=s=>[...new Set(s.map(r=>RN[L(r.from).b]))].join(', ');
+ return `<span class="tr" role="img" aria-label="Raised in Book ${B(q.raised)}${q.answers.some(r=>r.part!=='leans')?'. Answer in Book '+B(q.answers.filter(r=>r.part!=='leans')):''}">`+
+ [0,...c,100].map(l=>`<i class="bk" style="left:${l}%"></i>`).join('')+[0,...c].map((l,k)=>`<i class="bn" style="left:${(l+[...c,100][k])/2}%">${RN[k+1]}</i>`).join('')+
+ q.answers.filter(r=>r.part!=='leans').map(r=>`<i class="an" style="left:${p(r.from)}%"></i>`).join('')+q.raised.map(r=>`<i class="ra" style="left:${p(r.from)}%"></i>`).join('')+'</span>'}
+const quote=r=>`<p class="en">“${E(r.en)}”${r.en_ours?' <span class="tag">(our wording)</span>':''}</p><p class="gr" lang="grc">${E(r.gr)}</p>`;
+const mark=(t,h,i)=>{const m=(h||[]).find(x=>x[0]===i);return m?E(t.slice(0,m[1]))+'<mark>'+E(t.slice(m[1],m[2]))+'</mark>'+E(t.slice(m[2])):E(t)};
+function lines(k,r){if(!shown.has(k))return'';let h='';for(let i=D.ix[r.from];i<=D.ix[r.to];i++){const t=D.lines[i],n=t.l.match(/[ab](\d+)/)[1];h+=`<div><b>${n%5===0||i===D.ix[r.from]?n:''}</b><span lang="grc">${mark(t.g,r.hg,i)}</span><span class="e">${mark(t.e,r.he,i)}</span></div>`}return`<div class="lines">${h}</div>`}
+const refs=(k,r,b)=>`${b?`<p class="tag">${b}</p>`:''}<div><a class="ref" href="${url(L(r.from).b,L(r.from).l)}" target="_blank" rel="noopener">${cite(r.from,r.to)}</a><button class="sh" data-k="${k}" aria-expanded="${shown.has(k)}">${shown.has(k)?'Hide lines':'Show lines'}</button></div>${lines(k,r)}`;
+function body(q){const S=(h,a,f)=>a.length?`<h4>${h}</h4>`+a.map(f).join(''):'';
+ return `<div class="body"><p class="short">${E(q.short)}</p>`+
+ S(q.raised.every(r=>r.how==='sets as a task')?'Where he takes it up':'Where he raises it',q.raised,(r,i)=>`<div class="it">${quote(r)}${refs(q.id+':r'+i,r,HOW[r.how])}</div>`)+
+ S('Views he weighs',q.views,(r,i)=>`<div class="it"><p><b>${E(r.who[0].toUpperCase()+r.who.slice(1))}:</b> ${E(r.said)}</p>${r.reply?`<p>His reply: ${E(r.reply)}</p>`:''}${refs(q.id+':v'+i,r)}</div>`)+
+ S(q.status==='answered'?'Where he answers it':'What he says toward an answer',q.answers,(r,i)=>`<div class="it"><p>${E(r.says)}</p>${refs(q.id+':a'+i,r,q.status==='answered'&&r.part==='whole'?'':PART[r.part])}</div>`)+
+ (q.undecided?`<h4>Not settled</h4><p class="it">${E(q.undecided)}</p>`:'')+
+ (q.open_words?`<h4>Room for another reading</h4><p class="it">${E(q.open_words)}</p>`:'')+
+ (q.scholars||[]).map(s=>`<h4>What interpreters say</h4><p class="it">${E(s.text)} <a href="${E(s.url)}" target="_blank" rel="noopener">${E(s.source)}</a></p>`).join('')+
+ (q.see.length?`<h4>See also</h4><p class="it see">${q.see.map(i=>`<a href="#${i}">${E(D.q.find(x=>x.id===i).q)}</a>`).join('')}</p>`:'')+(SURE[q.sure]?`<p class="note">${SURE[q.sure]}</p>`:'')+(q.differed?`<details><summary>How the two readings compared</summary><p class="note">${E(q.differed)}</p></details>`:'')+'</div>'}
+function row(q){const o=open.has(q.id),s=ST[q.status];return `<article class="q${o?' open':''}" id="${q.id}"><h3><button data-q="${q.id}" id="b-${q.id}" aria-expanded="${o}"><span class="t">${E(q.q)}</span><span class="side"><span class="s"><i class="dot${q.status==='put off'?' off':''}" style="--f:${s[1]}"></i>${s[0]}</span>${track(q)}</span></button></h3>${o?body(q):''}</article>`}
+const inView=q=>view==='all'||(view==='open'?q.opening:q.main);
+const hit=q=>!find||q._t.includes(find);
+function draw(){const base=D.q.filter(q=>find?hit(q):inView(q)),a=base.filter(q=>!stat||q.status===stat);
+ $('view').innerHTML=[['open','The opening list, I.1'],['main','Main questions'],['all','All '+D.q.length]].map(([k,t])=>`<button id="w-${k}" data-w="${k}" aria-pressed="${!find&&view===k}">${t}</button>`).join('');
+ $('stat').innerHTML=Object.keys(ST).map((k,i)=>!base.some(q=>q.status===k)?'':`<button id="s-${i}" data-s="${k}" aria-pressed="${stat===k}"><i class="dot${k==='put off'?' off':''}" style="--f:${ST[k][1]}"></i>${ST[k][0]} ${base.filter(q=>q.status===k).length}</button>`).join('');
+ $('count').innerHTML=(find?`${a.length} found in all questions. `:view==='open'?'The questions with which the work opens, in his order. ':'')+'<span class="key"><i class="ra"></i> raised <i class="an"></i> answered in whole or part</span>';
+ let h='';if(view==='open'||find)h=a.map(row).join('');else for(const t of D.themes){const g=a.filter(q=>q.theme===t);if(g.length)h+=`<h2>${t}</h2>`+g.map(row).join('')}
+ $('list').innerHTML=h||'<p class="count">Nothing here. Try another word or filter.</p>'}
+function keep(id,f){const y=$(id)?.getBoundingClientRect().top;f();const e=$(id);if(e){if(y!=null)scrollBy(0,e.getBoundingClientRect().top-y);e.focus({preventScroll:true})}}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!D)return;const d=b.dataset;
+ if(d.q)keep(b.id,()=>{open.has(d.q)?open.delete(d.q):open.add(d.q);const q=D.q.find(q=>q.id===d.q);$(d.q).outerHTML=row(q)});
+ else if(d.k){const id=d.k.split(':')[0],y=b.getBoundingClientRect().top;shown.has(d.k)?shown.delete(d.k):shown.add(d.k);$(id).outerHTML=row(D.q.find(q=>q.id===id));const n=document.querySelector(`[data-k="${d.k}"]`);scrollBy(0,n.getBoundingClientRect().top-y);n.focus({preventScroll:true})}
+ else if(d.w)keep(b.id,()=>{view=d.w;stat='';find='';$('find').value='';draw()});
+ else if(d.s)keep(b.id,()=>{stat=stat===d.s?'':d.s;draw()})});
+$('find').addEventListener('input',e=>{find=e.target.value.trim().toLowerCase();if(D)draw()});
+function go(){const q=D.q.find(q=>'#'+q.id===location.hash);if(!q)return;open.add(q.id);if(!inView(q))view='all';stat='';draw();$(q.id).scrollIntoView()}
+addEventListener('hashchange',()=>D&&go());
+fetch('questions.json').then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{D=d;D.ix={};D.lines.forEach((l,i)=>D.ix[l.i]=i);D.cut=[2,3].map(b=>D.lines.findIndex(l=>l.b===b));
+ D.q.forEach(q=>q._t=[q.q,q.short,q.theme,...q.views.flatMap(v=>[v.who,v.said]),...q.answers.map(a=>a.says)].join(' ').toLowerCase());draw();go()}).catch(()=>{$('count').textContent='The questions did not load. Reload the page to try again.'});
+
+// the one answer
+const say=t=>$('said').textContent=t;let db=null,mine={},busy=false,touched=false;
+const ready=(async()=>{try{db=await window.claude?.use('db')||null}catch{db=null}if(!db)return;try{const s=await db.doc('verdict/answer').get();if(s.exists&&!touched){mine={...s.data()};$('words').value=mine.words||'';paint();say('Saved: '+mine.answer+'.')}}catch{}})();
+function paint(){document.querySelectorAll('#vote button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===mine.answer));$('why').hidden=!mine.answer||mine.answer==='yes'}
+async function save(){if(busy)return;busy=true;say('Saving…');await ready;let sent;try{if(!db)throw 0;do{sent=JSON.stringify(mine);await db.doc('verdict/answer').set({...mine,at:new Date().toISOString()})}while(sent!==JSON.stringify(mine));say('Saved: '+mine.answer+'. You can change it.')}catch{say('Not saved. Please try again, or just say it in the chat.')}busy=false}
+$('vote').addEventListener('click',e=>{const v=e.target.closest('button')?.dataset.v;if(!v)return;touched=true;mine={answer:v,words:$('words').value};paint();save()});
+$('words').addEventListener('input',()=>{touched=true});
+$('send').addEventListener('click',()=>{mine={...mine,words:$('words').value};save()});
+}
+</script>
+</body>
+</html>

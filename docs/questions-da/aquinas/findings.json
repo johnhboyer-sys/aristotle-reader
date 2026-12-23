@@ -1,0 +1,1439 @@
+{
+ "counts": {
+  "aquinas_questions": 140,
+  "matched": 133,
+  "missed_real": 0,
+  "not_aristotles": 7
+ },
+ "note": "Counted: each place where Aquinas's own words say that Aristotle asks, doubts, inquires, sets aside or solves, or takes up a task of finding what a thing is. Parts where he only says that something is shown or an error excluded are not counted. Three entries of the readers' lists are matched twice, because Aquinas marks them at two places (A 11, 25, 69). a and b are counted from 0, as in pairs.json. Questions that Aquinas raises on his own account are left out. B 141 covers both A 141 and A 142.",
+ "matched": [
+  {
+   "part": "I.1.2",
+   "lines": "402a7-402a8 402a23-402a24 412a4-412a6",
+   "aquinas": "n. 8: «quid sit anima, seu naturam ipsius et substantiam»",
+   "aquinas_answer_lines": "412a6-413a10, 413a11-414a28",
+   "a": 0,
+   "b": 0,
+   "q": "What is the soul?"
+  },
+  {
+   "part": "I.1.2",
+   "lines": "402a7-402a10",
+   "aquinas": "n. 8: «postea quaecumque accidunt circa ipsam, id est passiones eius»",
+   "aquinas_answer_lines": "",
+   "a": 1,
+   "b": 1,
+   "q": "What belongs to the soul besides its being, either to it alone or to animals through it?"
+  },
+  {
+   "part": "I.1.3.1.1",
+   "lines": "402a11-402a18 402a16-402a18",
+   "aquinas": "n. 9: «cum sit una communis quaestio animae et multis aliis»",
+   "aquinas_answer_lines": "",
+   "a": 2,
+   "b": 2,
+   "q": "Is there one method for finding out what a thing is, whatever the thing?"
+  },
+  {
+   "part": "I.1.3.1.1",
+   "lines": "402a16-402a20",
+   "aquinas": "n. 9: «quidam dicunt, quod demonstrando: quidam, quod dividendo»",
+   "aquinas_answer_lines": "",
+   "a": 3,
+   "b": 3,
+   "q": "If there is no common method, how does one find out what a given thing is: by demonstration, by division, or in some other way?"
+  },
+  {
+   "part": "I.1.3.1.2",
+   "lines": "402a19-402a22",
+   "aquinas": "n. 10: «difficile est scire, ex quibus sumantur principia»",
+   "aquinas_answer_lines": "",
+   "a": 4,
+   "b": 4,
+   "q": "From what starting points should one inquire into what a thing is?"
+  },
+  {
+   "part": "I.1.3.1.2.1",
+   "lines": "402a23-402a25",
+   "aquinas": "n. 11: «quaerendum est in quo genere sit ponenda anima»",
+   "aquinas_answer_lines": "412a6-b9",
+   "a": 5,
+   "b": 5,
+   "q": "What kind of being is the soul: a thing in its own right (a substance), a quality, a quantity, or something else?"
+  },
+  {
+   "part": "I.1.3.1.2.1",
+   "lines": "402a25-402b1",
+   "aquinas": "n. 11: «quaerendum erit utrum sit potentia, vel actus»",
+   "aquinas_answer_lines": "412a15-28",
+   "a": 6,
+   "b": 6,
+   "q": "Is the soul something only potential, or is it rather an actuality?"
+  },
+  {
+   "part": "I.1.3.1.2.1",
+   "lines": "402b1-402b1 413a4-413a5",
+   "aquinas": "n. 11: «quaerendum erit, utrum anima sit composita, aut simplex; et utrum partibilis vel impartibilis»",
+   "aquinas_answer_lines": "411b5-27",
+   "a": 7,
+   "b": 7,
+   "q": "Can the soul be divided into parts, or has it no parts?"
+  },
+  {
+   "part": "I.1.3.1.2.1",
+   "lines": "402b1-402b2",
+   "aquinas": "n. 11: «quaestio utrum sit unius speciei omnis anima ad omnem animam, aut non»",
+   "aquinas_answer_lines": "",
+   "a": 8,
+   "b": 8,
+   "q": "Is all soul of the same kind, or not?"
+  },
+  {
+   "part": "I.1.3.1.2.1",
+   "lines": "402b2-402b3",
+   "aquinas": "n. 11: «adhuc est quaestio utrum differant etiam genere, vel non»",
+   "aquinas_answer_lines": "",
+   "a": 9,
+   "b": 9,
+   "q": "If souls are not all of the same kind, do they differ in species or in genus?"
+  },
+  {
+   "part": "I.1.3.1.2.1",
+   "lines": "402b5-402b8",
+   "aquinas": "n. 12: «quaestio, utrum sit quaerenda solum una communis ratio animae»",
+   "aquinas_answer_lines": "414b20-32",
+   "a": 10,
+   "b": 10,
+   "q": "Is there one account of soul for all, or a different account for each kind of soul?"
+  },
+  {
+   "part": "I.1.3.1.2.1",
+   "lines": "402b7-402b8",
+   "aquinas": "n. 13: «animal autem universal»",
+   "aquinas_answer_lines": "",
+   "a": null,
+   "b": 11,
+   "q": "Is the animal in general, or any other common term, nothing at all, or something that comes later?"
+  },
+  {
+   "part": "I.1.3.1.2.2",
+   "lines": "402b9-402b9 413b13-413b14",
+   "aquinas": "n. 14: «utrum hae sint diversae animae»",
+   "aquinas_answer_lines": "413b32-414a1 (n. 270, on 413b13)",
+   "a": 11,
+   "b": 12,
+   "q": "Are there several souls, or one soul with several parts?"
+  },
+  {
+   "part": "I.1.3.1.2.2",
+   "lines": "402b9-402b10",
+   "aquinas": "n. 211: «utrum prius de anima ipsa determinandum sit, aut de partibus eius, quasi hanc quaestionem determinans»",
+   "aquinas_answer_lines": "412a4-6 (n. 211)",
+   "a": 12,
+   "b": 13,
+   "q": "Should one look first into the whole soul or into its parts?"
+  },
+  {
+   "part": "I.1.3.1.2.2",
+   "lines": "402b11-402b14",
+   "aquinas": "n. 14: «utrum primo debeamus quaerere potentias ipsas quam actus, aut primo actus quam potentias»",
+   "aquinas_answer_lines": "415a16-20",
+   "a": 14,
+   "b": 15,
+   "q": "Should one look first into the parts of the soul or into what they do, for instance the mind or thinking?"
+  },
+  {
+   "part": "I.1.3.1.2.2",
+   "lines": "402b14-402b16",
+   "aquinas": "n. 14: «utrum sint prius quaerenda obiecta horum actuum quam potentiae»",
+   "aquinas_answer_lines": "415a20-22",
+   "a": 15,
+   "b": 16,
+   "q": "If what they do comes first, should one look still earlier into its objects, for instance what is perceived before what perceives?"
+  },
+  {
+   "part": "I.1.3.2.1",
+   "lines": "403a3-403a5 403a10-403a12",
+   "aquinas": "n. 16: «movet dubitationem circa passiones animae, et solvit eam»",
+   "aquinas_answer_lines": "403a5-25",
+   "a": 16,
+   "b": 17,
+   "q": "Does everything the soul undergoes belong also to the body that has it, or is something proper to the soul alone?"
+  },
+  {
+   "part": "I.1.3.2.1.2",
+   "lines": "403a10-403a16",
+   "aquinas": "n. 21: «utrum scilicet contingat animam separari»",
+   "aquinas_answer_lines": "413a3-7, 430a22-23",
+   "a": 18,
+   "b": 20,
+   "q": "Can the soul exist apart from the body?"
+  },
+  {
+   "part": "I.1.3.2.2",
+   "lines": "403a27-403a28",
+   "aquinas": "n. 23: «physici est considerare de anima aut omni simpliciter aut huiusmodi»",
+   "aquinas_answer_lines": "403a27-28",
+   "a": 19,
+   "b": 21,
+   "q": "Is it for the student of nature to study all soul, or only the kind whose affections are in matter?"
+  },
+  {
+   "part": "I.1.3.2.2.2",
+   "lines": "403b7-403b9",
+   "aquinas": "n. 24: «investigat differentiam, quae invenitur in istis definitionibus»",
+   "aquinas_answer_lines": "403b8-12",
+   "a": 20,
+   "b": 22,
+   "q": "Who is the real student of nature: the one who states the matter, the one who states the form, or the one who uses both?"
+  },
+  {
+   "part": "I.1.3.2.2.2",
+   "lines": "403b9-403b16",
+   "aquinas": "n. 28: «sunt aliqui, qui aliter considerant passiones materiae, ideo ostendit qui sint»",
+   "aquinas_answer_lines": "403b9-16",
+   "a": 21,
+   "b": 23,
+   "q": "What then are the other two, the one who gives only the matter and the one who gives only the form?"
+  },
+  {
+   "part": "I.2",
+   "lines": "403b20-403b24",
+   "aquinas": "n. 30: «necesse est accipere opiniones antiquorum»",
+   "aquinas_answer_lines": "",
+   "a": 22,
+   "b": 24,
+   "q": "What did earlier thinkers say about the soul, and what of it is right and what wrong?"
+  },
+  {
+   "part": "I.2.1.1",
+   "lines": "403b24-403b25",
+   "aquinas": "n. 32: «principium nostrae quaestionis, id est inquisitionis»",
+   "aquinas_answer_lines": "403b25-28",
+   "a": 23,
+   "b": 25,
+   "q": "What is most of all thought to belong to the soul by nature?"
+  },
+  {
+   "part": "I.2.2.1.1.1.1",
+   "lines": "405b31-405b31 406a10-406a12 408a34-408b5",
+   "aquinas": "n. 69: «inquirit de anima contra opiniones philosophorum»",
+   "aquinas_answer_lines": "406a12-b15, 408a34-b31",
+   "a": 25,
+   "b": 27,
+   "q": "Is the soul itself moved?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.1.2",
+   "lines": "406b22-406b23 406b23-406b24",
+   "aquinas": "n. 89: «difficile aut impossibile est dicere, quod illa corpora sphaerica indivisibilia quiescant»",
+   "aquinas_answer_lines": "",
+   "a": 28,
+   "b": 29,
+   "q": "If ever-moving spheres move the body, do they also bring it to rest, and how?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.2.2",
+   "lines": "407a10-407a15 407a15-407a17 407a17-407a18 407a18-407a19",
+   "aquinas": "n. 113: «qualiter intelligat»",
+   "aquinas_answer_lines": "",
+   "a": 30,
+   "b": 31,
+   "q": "If the mind is a circle with size, how could it think, with a part or with the whole?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.2.2",
+   "lines": "407a18-407a19",
+   "aquinas": "n. 117: «quomodo intelligit impartibile»",
+   "aquinas_answer_lines": "",
+   "a": null,
+   "b": 32,
+   "q": "How could mind think what has parts with something partless, or what is partless with something that has parts?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.2.2",
+   "lines": "407b5-407b12",
+   "aquinas": "n. 129: «dimittamus ipsam ad praesens»",
+   "aquinas_answer_lines": "",
+   "a": 32,
+   "b": 35,
+   "q": "Why is the heaven carried round in a circle?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.2.2",
+   "lines": "407b13-407b17",
+   "aquinas": "n. 130: «propter quam causam uniatur corpori»",
+   "aquinas_answer_lines": "",
+   "a": 33,
+   "b": 37,
+   "q": "Why is the soul joined to a body?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.2.2",
+   "lines": "407b15-407b17 407b20-407b23 414a22-414a25",
+   "aquinas": "n. 130: «quomodo se habeat corpus ad eam»",
+   "aquinas_answer_lines": "",
+   "a": 34,
+   "b": 38,
+   "q": "What sort of body must it be, if a soul is to be in it?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.2.2",
+   "lines": "407b20-407b23",
+   "aquinas": "n. 131: «quaelibet anima in quodlibet corpus ingrediatur»",
+   "aquinas_answer_lines": "407b20-26",
+   "a": 35,
+   "b": 39,
+   "q": "Can any soul go into any body?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.3.2",
+   "lines": "407b30-407b34",
+   "aquinas": "n. 135: «disputat contra opinionem praedictam»",
+   "aquinas_answer_lines": "407b32-408a28",
+   "a": 36,
+   "b": 40,
+   "q": "Is the soul a kind of harmony, a balance or blend of the body's parts?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.3.2.2",
+   "lines": "408a18-408a21",
+   "aquinas": "n. 141: «quaero ergo, utrum anima sit ipsa ratio»",
+   "aquinas_answer_lines": "",
+   "a": 38,
+   "b": 41,
+   "q": "Is the soul the ratio of the body's mixture, or something different that comes to be in the parts?"
+  },
+  {
+   "part": "I.2.2.1.1.1.2.3.2.2",
+   "lines": "408a21-408a22 408a22-408a23",
+   "aquinas": "n. 142: «utrum amicitia sit causa cuiuslibet congregationis»",
+   "aquinas_answer_lines": "",
+   "a": 39,
+   "b": 43,
+   "q": "Is Love the cause of any chance mixture or of the one according to the ratio, and is it itself that ratio or something else?"
+  },
+  {
+   "part": "I.2.2.1.1.2",
+   "lines": "405b31-405b31 406a10-406a12 408a34-408b5",
+   "aquinas": "n. 146: «movet dubitationem illorum, qui dixerunt animam moveri ex operibus animae»",
+   "aquinas_answer_lines": "408b5-29",
+   "a": 25,
+   "b": 27,
+   "q": "Is the soul itself moved?"
+  },
+  {
+   "part": "I.2.2.1.2.1.1",
+   "lines": "409a1-409a3 409a2-409a2",
+   "aquinas": "n. 169: «oportebit dicere quod unitas seu punctum dividetur in duas partes»",
+   "aquinas_answer_lines": "",
+   "a": 45,
+   "b": 48,
+   "q": "How could a unit, which has no parts and no difference in it, be moved, and by what?"
+  },
+  {
+   "part": "I.2.2.1.2.1.1",
+   "lines": "409a18-409a19 409a20-409a21",
+   "aquinas": "n. 173: «Quae enim est differentia puncti solitarii»",
+   "aquinas_answer_lines": "",
+   "a": 46,
+   "b": 49,
+   "q": "How could the mover among the units itself be a unit, since only position could set one apart from another?"
+  },
+  {
+   "part": "I.2.2.2.1",
+   "lines": "410a13-410a16 410a17-410a17 410a17-410a18 410a18-410a19",
+   "aquinas": "n. 181: «utrum anima sit composita tantum ex principiis substantiae, aut ex principiis omnium generum»",
+   "aquinas_answer_lines": "",
+   "a": 54,
+   "b": 57,
+   "q": "Will the soul be made from the elements of every kind of being, or only from those of substances, and how will it then know the rest?"
+  },
+  {
+   "part": "I.2.2.2.1",
+   "lines": "410b10-410b12",
+   "aquinas": "n. 188: «hoc est valde dubium quid sit»",
+   "aquinas_answer_lines": "",
+   "a": 56,
+   "b": 59,
+   "q": "What makes the elements in the soul one?"
+  },
+  {
+   "part": "I.2.2.2.2.1.2",
+   "lines": "411a9-411a11",
+   "aquinas": "n. 193: «propter quam causam anima in eis non facit animal»",
+   "aquinas_answer_lines": "",
+   "a": 57,
+   "b": 60,
+   "q": "Why does soul in air or fire not make an animal, when it does in mixed bodies?"
+  },
+  {
+   "part": "I.2.2.2.2.1.2",
+   "lines": "411a11-411a13",
+   "aquinas": "n. 194: «Alia dubitatio est, quia quaeret aliquis»",
+   "aquinas_answer_lines": "",
+   "a": 58,
+   "b": 61,
+   "q": "Why is the soul in air better and more deathless than the soul in animals?"
+  },
+  {
+   "part": "I.2.2.2.2.2.1.2",
+   "lines": "411a20-411a23",
+   "aquinas": "n. 197: «Necesse est ergo alterum duorum inconvenientium sequi ex hoc»",
+   "aquinas_answer_lines": "",
+   "a": 59,
+   "b": null,
+   "q": "Is the soul the same in all its parts, or is it missing from some part of the whole world?"
+  },
+  {
+   "part": "I.2.2.3.1",
+   "lines": "411a26-411b3",
+   "aquinas": "n. 202: «movet duas quaestiones»",
+   "aquinas_answer_lines": "411b5-27",
+   "a": 60,
+   "b": 62,
+   "q": "Do we think, perceive, desire, move and grow each with the whole soul, or with different parts of it?"
+  },
+  {
+   "part": "I.2.2.3.1",
+   "lines": "411b3-411b5",
+   "aquinas": "n. 203: «utrum hoc, quod est vivere, conveniat alicui partium»",
+   "aquinas_answer_lines": "411b27-30",
+   "a": 61,
+   "b": 63,
+   "q": "Does being alive rest on one of these activities, on several, on all, or on something else?"
+  },
+  {
+   "part": "I.2.2.3.2.1.2",
+   "lines": "411b6-411b7 411b10-411b11 411b11-411b12 411b12-411b14",
+   "aquinas": "n. 206: «iterum erit quaestio quid uniat illud»",
+   "aquinas_answer_lines": "",
+   "a": 62,
+   "b": 64,
+   "q": "If the soul is by nature divided, what holds it together, and is that thing one or itself divided?"
+  },
+  {
+   "part": "I.2.2.3.2.1.2",
+   "lines": "411b14-411b15 411b17-411b18",
+   "aquinas": "n. 207: «dubitabit autem»",
+   "aquinas_answer_lines": "",
+   "a": 63,
+   "b": 65,
+   "q": "Does each part of the soul have a power over some part of the body, and what would the mind hold together?"
+  },
+  {
+   "part": "II.1",
+   "lines": "412a5-412a6",
+   "aquinas": "n. 211: «communissima ratio ipsius»",
+   "aquinas_answer_lines": "412a6-b9",
+   "a": null,
+   "b": 66,
+   "q": "What is the most common account of soul, one that fits every soul?"
+  },
+  {
+   "part": "II.2.1.1.1.2.3",
+   "lines": "412b6-412b9",
+   "aquinas": "n. 220: «excludit quamdam dubitationem»",
+   "aquinas_answer_lines": "412b6-9",
+   "a": 64,
+   "b": 67,
+   "q": "Are the soul and the body one?"
+  },
+  {
+   "part": "II.2.1.1.2.2",
+   "lines": "413a8-413a9",
+   "aquinas": "n. 243: «hoc nondum est manifestum»",
+   "aquinas_answer_lines": "",
+   "a": 65,
+   "b": 68,
+   "q": "Is the soul the actuality of the body in the way described, or as a sailor is of a ship?"
+  },
+  {
+   "part": "II.2.1.2.1",
+   "lines": "413a11-413a16",
+   "aquinas": "n. 245: «determinat modum demonstrationis»",
+   "aquinas_answer_lines": "",
+   "a": 66,
+   "b": null,
+   "q": "What account of the soul shows the cause, and not only the fact?"
+  },
+  {
+   "part": "II.2.1.2.2.1.3.1",
+   "lines": "402b9-402b9 413b13-413b14",
+   "aquinas": "n. 262: «utrum quodlibet eorum sit anima per se, aut sit pars animae»",
+   "aquinas_answer_lines": "413b32-414a1 (n. 270)",
+   "a": 11,
+   "b": 12,
+   "q": "Are there several souls, or one soul with several parts?"
+  },
+  {
+   "part": "II.2.1.2.2.1.3.1",
+   "lines": "413b14-413b16 432b2-432b3",
+   "aquinas": "n. 262: «quod separentur adinvicem solum secundum rationem»",
+   "aquinas_answer_lines": "413b15-32",
+   "a": 68,
+   "b": 70,
+   "q": "If each power is a part of the soul, can it exist apart from the others in place, or only be told apart in account?"
+  },
+  {
+   "part": "II.2.1.2.2.1.3.2.1.1",
+   "lines": "413b16-413b16 413b24-413b27 429a10-429a12",
+   "aquinas": "n. 268: «nihil est adhuc manifestum»",
+   "aquinas_answer_lines": "429a24-b5, 430a17-23",
+   "a": 69,
+   "b": 71,
+   "q": "Can the mind exist apart, and in what sense is it separate?"
+  },
+  {
+   "part": "II.2.1.2.2.1.3.2.2",
+   "lines": "413b32-414a1",
+   "aquinas": "n. 270: «Quare autem hoc sit, quod quaedam habent unum, quaedam plura, quaedam omnia, posterius dicetur»",
+   "aquinas_answer_lines": "434a22-435b25",
+   "a": 70,
+   "b": 72,
+   "q": "Why do some animals have all the powers and senses, some only certain of them, and some one alone?"
+  },
+  {
+   "part": "II.2.2.1.2.1.1",
+   "lines": "414b32-414b33",
+   "aquinas": "n. 299: «secundum unumquodque animatum quaerendum est, quae sit uniuscuiusque anima»",
+   "aquinas_answer_lines": "",
+   "a": 73,
+   "b": 75,
+   "q": "What is the soul of each living thing, such as a plant, a human being or a beast?"
+  },
+  {
+   "part": "II.2.2.1.2.1.2",
+   "lines": "414b33-415a1",
+   "aquinas": "n. 300: «considerandum est propter quam causam partes animae hoc modo se habeant consequenter»",
+   "aquinas_answer_lines": "434a22-435b25",
+   "a": 74,
+   "b": 76,
+   "q": "Why do the powers of soul come in a fixed order, each needing the one before it?"
+  },
+  {
+   "part": "II.2.2.1.2.1.2",
+   "lines": "415a11-415a12",
+   "aquinas": "n. 302: «de intellectu speculativo est alia ratio»",
+   "aquinas_answer_lines": "",
+   "a": 75,
+   "b": 77,
+   "q": "What is to be said of the mind that only contemplates, which he leaves out of the order of powers?"
+  },
+  {
+   "part": "II.2.2.1.2.2.1",
+   "lines": "415a14-415a17",
+   "aquinas": "n. 299: «quo ordine determinare oporteat»",
+   "aquinas_answer_lines": "",
+   "a": 76,
+   "b": 78,
+   "q": "What is each power of the soul: the one that feeds, the one that perceives, the one that thinks?"
+  },
+  {
+   "part": "II.2.2.2.1.1.1.1",
+   "lines": "415a22-415a23 416a19-416a21",
+   "aquinas": "n. 310: «primo dicendum est de alimento»",
+   "aquinas_answer_lines": "416a19-b31",
+   "a": 80,
+   "b": 81,
+   "q": "What is food?"
+  },
+  {
+   "part": "II.2.2.2.1.1.1.1",
+   "lines": "415a22-415a23",
+   "aquinas": "n. 310: «de generatione, quae est actus eius»",
+   "aquinas_answer_lines": "415a26-b7",
+   "a": 81,
+   "b": null,
+   "q": "What is generation, and what is it for?"
+  },
+  {
+   "part": "II.2.2.2.1.1.2.1.3",
+   "lines": "416a29-416b3",
+   "aquinas": "n. 336: «movet quamdam dubitationem circa praedeterminata»",
+   "aquinas_answer_lines": "416b3-9",
+   "a": 84,
+   "b": 86,
+   "q": "Is like fed by like, or by its contrary?"
+  },
+  {
+   "part": "II.2.2.2.1.1.2.1.3.2",
+   "lines": "416b3-416b4",
+   "aquinas": "n. 339: «utrum alimentum dicatur id quod ultimo advenit»",
+   "aquinas_answer_lines": "416b4-9",
+   "a": 85,
+   "b": 87,
+   "q": "Is food what is added last, or what is there first?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.1.1",
+   "lines": "416b35-417a2",
+   "aquinas": "n. 351: «hoc quomodo esse possit, vel non, quod simile simili patiatur»",
+   "aquinas_answer_lines": "417a17-20",
+   "a": 86,
+   "b": 88,
+   "q": "How can like be acted on by like, and how can it not?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.1.2",
+   "lines": "417a2-417a3",
+   "aquinas": "n. 353: «sub quaestione proposuit»",
+   "aquinas_answer_lines": "417a6-9",
+   "a": 87,
+   "b": 89,
+   "q": "Why do we not perceive the senses themselves?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.1.2",
+   "lines": "417a3-417a6",
+   "aquinas": "n. 354: «Etiam habet dubitationem, quare non faciunt sensum»",
+   "aquinas_answer_lines": "417a6-9",
+   "a": 88,
+   "b": 90,
+   "q": "Why do the senses give no perception without things outside, though the elements are in them?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.1.2.3.1.1",
+   "lines": "417a21-417a22",
+   "aquinas": "n. 358: «distinguit potentiam et actum»",
+   "aquinas_answer_lines": "417a22-b2",
+   "a": 89,
+   "b": 91,
+   "q": "In what different ways is something said to be potential or actual?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.1.2.3.1.3.2.2.1",
+   "lines": "417b5-417b7",
+   "aquinas": "n. 367: «utrum quod educitur de potentia in actum scientiae patiatur»",
+   "aquinas_answer_lines": "417b5-12",
+   "a": 90,
+   "b": 92,
+   "q": "Is passing from having knowledge to using it no alteration at all, or another kind of alteration?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.1.2.3.1.3.2.2.2",
+   "lines": "417b12-417b16",
+   "aquinas": "n. 369: «utrum cum aliquis exit de prima potentia in actum scientiae, alteretur et patiatur»",
+   "aquinas_answer_lines": "417b12-16",
+   "a": 91,
+   "b": 93,
+   "q": "Should we say that a learner is not acted on at all, or that there are two kinds of alteration?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.1.2.3.2.2",
+   "lines": "417b28-417b28",
+   "aquinas": "n. 375: «unde potest considerare ea cum vult»",
+   "aquinas_answer_lines": "417b19-27",
+   "a": 92,
+   "b": 94,
+   "q": "Why can we think when we wish, but not perceive when we wish?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1",
+   "lines": "418a7-418a8",
+   "aquinas": "n. 383: «incipit determinare de sensibili et sensu»",
+   "aquinas_answer_lines": "418a11-424a16",
+   "a": 93,
+   "b": 95,
+   "q": "What does each sense perceive?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.1.1.2.1.2.1",
+   "lines": "418b13-418b14",
+   "aquinas": "n. 404: «ostendit quid sit diaphanum»",
+   "aquinas_answer_lines": "418b4-9",
+   "a": 95,
+   "b": 98,
+   "q": "What is the transparent?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.1.1.2.1.2.2",
+   "lines": "418b3-418b4 418b13-418b14",
+   "aquinas": "n. 404: «determinat de lumine»",
+   "aquinas_answer_lines": "418b9-20",
+   "a": 94,
+   "b": 97,
+   "q": "What is light?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.1.2.2",
+   "lines": "419a30-419a31",
+   "aquinas": "n. 437: «propter causam quae inferius dicetur»",
+   "aquinas_answer_lines": "423a22-b26",
+   "a": 99,
+   "b": 101,
+   "q": "Why does it not appear that touch and taste, too, need something between?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.1.2.2",
+   "lines": "419b1-419b3 421b13-421b19",
+   "aquinas": "n. 438: «Horum autem causa posterius dicetur»",
+   "aquinas_answer_lines": "421b26-422a6",
+   "a": 100,
+   "b": 102,
+   "q": "Why do human beings and other breathing animals smell only while breathing in?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.2.1",
+   "lines": "419b4-419b4",
+   "aquinas": "n. 439: «determinat de sono in communi»",
+   "aquinas_answer_lines": "419b9-420a19",
+   "a": 101,
+   "b": null,
+   "q": "What are sound and hearing, and how does sound come about?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.2.1.1.2",
+   "lines": "420a19-420a20",
+   "aquinas": "n. 459: «movet quaestionem circa generationem soni»",
+   "aquinas_answer_lines": "420a20-26",
+   "a": 102,
+   "b": 103,
+   "q": "Which makes the sound, what is struck or what strikes?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.3.1.1.1",
+   "lines": "421a7-421a9",
+   "aquinas": "n. 479: «ostendit difficultatem determinandi de odorabili»",
+   "aquinas_answer_lines": "421a16-b3",
+   "a": 106,
+   "b": 107,
+   "q": "What sort of thing is smell?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.3.2.1.2",
+   "lines": "421b13-421b19",
+   "aquinas": "n. 496: «movet dubitationem circa praedicta»",
+   "aquinas_answer_lines": "421b26-422a6",
+   "a": 107,
+   "b": 108,
+   "q": "Do all animals smell in the same way, when human beings smell only while breathing in?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.3.2.1.2.2",
+   "lines": "421b19-421b21",
+   "aquinas": "n. 497: «obiicit in contrarium duabus rationibus»",
+   "aquinas_answer_lines": "421b21-26",
+   "a": 108,
+   "b": 109,
+   "q": "Have the bloodless animals, which do not breathe, some other sense besides the known ones?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.5.1.1",
+   "lines": "422b17-422b19 422b19-422b20",
+   "aquinas": "n. 518: «Utrum sint plures sensus tactus, an unus tantum»",
+   "aquinas_answer_lines": "422b23-33, 423a17-21",
+   "a": 109,
+   "b": 110,
+   "q": "Is touch one sense or several?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.5.1.1",
+   "lines": "422b20-422b23 422b34-423a1",
+   "aquinas": "n. 525: «pertractat secundam quaestionem»",
+   "aquinas_answer_lines": "422b34-423a17, 423b17-26",
+   "a": 110,
+   "b": 111,
+   "q": "What is the organ of touch: the flesh, or something inside for which the flesh is only what lies between?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.5.1.2.1.3",
+   "lines": "422b32-422b33",
+   "aquinas": "n. 521: «non potest inveniri aliquid unum, quod sit commune subiectum»",
+   "aquinas_answer_lines": "422b32-33",
+   "a": 111,
+   "b": 112,
+   "q": "What is the one thing that all objects of touch have in common, as sound is for hearing?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.5.1.2.2.3",
+   "lines": "423a22-423b1",
+   "aquinas": "n. 530: «circa tactum potest aliquis dubitare, utrum scilicet habeat medium extraneum»",
+   "aquinas_answer_lines": "423a22-b12",
+   "a": null,
+   "b": 113,
+   "q": "Can one thing touch another in water or in air?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.5.1.2.2.3.2",
+   "lines": "423a22-423b1 423b1-423b3",
+   "aquinas": "n. 541: «considerandum est, utrum omnium sensibilium fiat similiter sensus, aut diversorum diversimode»",
+   "aquinas_answer_lines": "423b4-17",
+   "a": 112,
+   "b": 114,
+   "q": "Do we perceive everything in the same way, or touch and taste by contact and the rest from a distance?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.2.1.1",
+   "lines": "415a18-415a18 416b32-416b32 424a17-424a17",
+   "aquinas": "n. 551: «ostendit quid sit sensus»",
+   "aquinas_answer_lines": "424a17-24",
+   "a": 77,
+   "b": 80,
+   "q": "What is perceiving?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.2.2",
+   "lines": "424a28-424a29",
+   "aquinas": "n. 556: «concludit solutionem quamdam duorum quae possunt quaeri»",
+   "aquinas_answer_lines": "424a28-32, 426a27-b7",
+   "a": 113,
+   "b": 115,
+   "q": "Why does what is too strong, such as glare or loud noise, destroy the sense organs?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.2.2",
+   "lines": "424a32-424b1",
+   "aquinas": "n. 557: «ratio alterius quaestionis propter quid scilicet plantae non sentiunt»",
+   "aquinas_answer_lines": "424a32-b3",
+   "a": 114,
+   "b": 116,
+   "q": "Why do plants not perceive, though they have a part of soul and are warmed and cooled?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.2.3.1",
+   "lines": "424b3-424b5 424b14-424b14",
+   "aquinas": "n. 558: «movet quamdam dubitationem circa passionem a sensibilibus»",
+   "aquinas_answer_lines": "424b5-18",
+   "a": 115,
+   "b": 117,
+   "q": "Can something that cannot perceive be affected by smell, color or sound?"
+  },
+  {
+   "part": "II.2.2.2.1.2.1.2.2.3.5",
+   "lines": "424b16-424b17",
+   "aquinas": "n. 563: «quid est odorare»",
+   "aquinas_answer_lines": "424b17-18",
+   "a": 116,
+   "b": 118,
+   "q": "What is smelling, over and above being affected in some way?"
+  },
+  {
+   "part": "III.1",
+   "lines": "424b22-424b24",
+   "aquinas": "n. 565: «inquirit, an sit aliquis alius sensus»",
+   "aquinas_answer_lines": "424b22-425a13",
+   "a": 117,
+   "b": 119,
+   "q": "Are there any senses besides the five?"
+  },
+  {
+   "part": "III.1.1.1.1.1",
+   "lines": "425a11-425a13",
+   "aquinas": "n. 574: «nullus sensus deficit nobis»",
+   "aquinas_answer_lines": "425a11-13",
+   "a": 118,
+   "b": 120,
+   "q": "Is there some other body or quality, found in nothing here, for which we lack a sense?"
+  },
+  {
+   "part": "III.1.1.1.2",
+   "lines": "425a14-425a16",
+   "aquinas": "n. 565: «non est alius sensus praeter quinque, cuius obiectum sunt sensibilia communia»",
+   "aquinas_answer_lines": "425a14-b3",
+   "a": 119,
+   "b": 121,
+   "q": "Is there a special sense for what several senses share, such as movement, shape, size and number?"
+  },
+  {
+   "part": "III.1.1.2",
+   "lines": "425b4-425b5",
+   "aquinas": "n. 582: «inquirit causam pluralitatis sensuum»",
+   "aquinas_answer_lines": "425b5-11",
+   "a": 120,
+   "b": 122,
+   "q": "Why do we have several senses and not just one?"
+  },
+  {
+   "part": "III.1.2.1.1",
+   "lines": "425b12-425b13",
+   "aquinas": "n. 584: «Primo movet quaestionem»",
+   "aquinas_answer_lines": "425b20-25",
+   "a": 121,
+   "b": 123,
+   "q": "Do we perceive that we see by sight itself, or by another sense?"
+  },
+  {
+   "part": "III.1.2.1.2.2",
+   "lines": "425b17-425b19",
+   "aquinas": "n. 587: «per modum dubitationis»",
+   "aquinas_answer_lines": "425b20-25",
+   "a": 122,
+   "b": 124,
+   "q": "If we perceive by sight that we see, must what sees have a color?"
+  },
+  {
+   "part": "III.1.2.1.3.2.3",
+   "lines": "426a20-426a26",
+   "aquinas": "n. 594: «utrum sensus et sensibilia simul corrumpantur et salventur»",
+   "aquinas_answer_lines": "426a15-26",
+   "a": 123,
+   "b": 125,
+   "q": "Do colors and flavors exist when no one is seeing or tasting them?"
+  },
+  {
+   "part": "III.1.2.2.2",
+   "lines": "426b12-426b14 431a20-431a21 431a24-431a25",
+   "aquinas": "n. 599: «inquirit de illa discretione sensibilium»",
+   "aquinas_answer_lines": "426b12-427a14",
+   "a": 124,
+   "b": 126,
+   "q": "With what do we tell apart things that belong to different senses, such as white and sweet, and how?"
+  },
+  {
+   "part": "III.1.2.2.2.1.3",
+   "lines": "426b23-426b24",
+   "aquinas": "n. 605: «oportet simul utrumque cognosci»",
+   "aquinas_answer_lines": "426b23-29",
+   "a": null,
+   "b": 127,
+   "q": "Could we judge that two things differ by perceiving them at separate times?"
+  },
+  {
+   "part": "III.1.2.2.2.2",
+   "lines": "426b29-427a1 427a2-427a3 427a5-427a9",
+   "aquinas": "n. 606: «obiicit in contrarium»",
+   "aquinas_answer_lines": "427a9-14",
+   "a": 125,
+   "b": 128,
+   "q": "How can one undivided thing be moved in contrary ways at once? Is it one in number but divided in being?"
+  },
+  {
+   "part": "III.2",
+   "lines": "427a19-427a22",
+   "aquinas": "n. 615: «nunc vult inquirere, utrum sapere et intelligere excedant facultatem principii»",
+   "aquinas_answer_lines": "427b6-14",
+   "a": 127,
+   "b": 129,
+   "q": "Is thinking the same as perceiving?"
+  },
+  {
+   "part": "III.2.1.2.1",
+   "lines": "427a29-427b5",
+   "aquinas": "n. 624: «debuerunt assignare aliquam causam etiam deceptionis»",
+   "aquinas_answer_lines": "",
+   "a": 128,
+   "b": 130,
+   "q": "If like knows like, how does error come about?"
+  },
+  {
+   "part": "III.2.2.1",
+   "lines": "427b16-427b17",
+   "aquinas": "n. 632: «phantasia non est opinio»",
+   "aquinas_answer_lines": "427b16-24",
+   "a": 129,
+   "b": 131,
+   "q": "Is imagining the same as supposing something to be so?"
+  },
+  {
+   "part": "III.2.2.1.3",
+   "lines": "427b24-427b26",
+   "aquinas": "n. 636: «horum differentia non est hic agendum, sed alibi»",
+   "aquinas_answer_lines": "",
+   "a": 130,
+   "b": 132,
+   "q": "How do knowledge, belief, understanding and their contraries differ from one another?"
+  },
+  {
+   "part": "III.2.2.2",
+   "lines": "427b27-427b29",
+   "aquinas": "n. 637: «incipit inquirere quid sit»",
+   "aquinas_answer_lines": "428b10-429a2",
+   "a": 131,
+   "b": 133,
+   "q": "What is imagination?"
+  },
+  {
+   "part": "III.2.2.2.2.1",
+   "lines": "428a1-428a5",
+   "aquinas": "n. 638: «phantasia non est aliqua potentiarum vel habituum»",
+   "aquinas_answer_lines": "428a5-b9",
+   "a": 132,
+   "b": 134,
+   "q": "Is imagination one of the powers by which we judge and are right or wrong: perception, belief, knowledge or mind?"
+  },
+  {
+   "part": "III.3.1.1.1.1.1.1.1",
+   "lines": "413b16-413b16 413b24-413b27 429a10-429a12",
+   "aquinas": "n. 673: «aliquid est quod praetermittit, de quo erat apud antiquos dubium»",
+   "aquinas_answer_lines": "429a24-b5, 430a17-23",
+   "a": 69,
+   "b": 71,
+   "q": "Can the mind exist apart, and in what sense is it separate?"
+  },
+  {
+   "part": "III.3.1.1.1.1.1.1.1",
+   "lines": "429a10-429a12",
+   "aquinas": "n. 674: «quam differentiam habet ab aliis»",
+   "aquinas_answer_lines": "429a18-b5",
+   "a": 136,
+   "b": 137,
+   "q": "What sets apart the part of the soul that thinks?"
+  },
+  {
+   "part": "III.3.1.1.1.1.1.1.1",
+   "lines": "429a12-429a13",
+   "aquinas": "n. 674: «quomodo sit ipsum intelligere»",
+   "aquinas_answer_lines": "429a13-b9",
+   "a": 137,
+   "b": 138,
+   "q": "How does thinking come about?"
+  },
+  {
+   "part": "III.3.1.1.1.1.1.1.2.1",
+   "lines": "429a13-429a15",
+   "aquinas": "n. 676: «Horum autem duorum secundum verius est»",
+   "aquinas_answer_lines": "429a15-18",
+   "a": 138,
+   "b": 139,
+   "q": "Is thinking a being acted on by its object, or something else of that sort?"
+  },
+  {
+   "part": "III.3.1.1.1.1.2",
+   "lines": "429b12-429b17",
+   "aquinas": "n. 712: «alio et alio modo, cognoscit carnem, et quod quid est eius»",
+   "aquinas_answer_lines": "429b16-22",
+   "a": 139,
+   "b": 140,
+   "q": "Do we judge flesh, and what it is to be flesh, by two different things, or by one thing in two conditions?"
+  },
+  {
+   "part": "III.3.1.1.1.1.3.1",
+   "lines": "405b19-405b23 429b22-429b26",
+   "aquinas": "n. 720: «quomodo intellectus potest intelligere, cum intelligere sit pati quoddam»",
+   "aquinas_answer_lines": "429b29-430a2",
+   "a": 24,
+   "b": 26,
+   "q": "If the mind is unaffected and has nothing in common with anything, how can it know or think?"
+  },
+  {
+   "part": "III.3.1.1.1.1.3.1.2",
+   "lines": "429b26-429b26",
+   "aquinas": "n. 721: «Secundam dubitationem ponit»",
+   "aquinas_answer_lines": "430a2-5",
+   "a": 141,
+   "b": 141,
+   "q": "Can the mind itself be thought?"
+  },
+  {
+   "part": "III.3.1.1.1.1.3.1.2",
+   "lines": "429b27-429b29",
+   "aquinas": "n. 721: «sequetur, si hoc non solum est intelligibile, sed intellectus»",
+   "aquinas_answer_lines": "430a5-9",
+   "a": 142,
+   "b": 141,
+   "q": "If the mind can be thought, will other things have mind too, or will mind have something mixed into it?"
+  },
+  {
+   "part": "III.3.1.1.1.1.3.2.2.2",
+   "lines": "430a5-430a6",
+   "aquinas": "n. 727: «restat ut consideretur causa non semper intelligendi»",
+   "aquinas_answer_lines": "430a6-9",
+   "a": 143,
+   "b": 142,
+   "q": "Why does the mind not always think?"
+  },
+  {
+   "part": "III.3.1.1.2.2.1.3",
+   "lines": "430b21-430b23",
+   "aquinas": "n. 759: «quando cognoscit intellectus malum, aut nigrum»",
+   "aquinas_answer_lines": "430b23",
+   "a": 144,
+   "b": 144,
+   "q": "How does one know what is bad, or black?"
+  },
+  {
+   "part": "III.3.1.2.2.2.2.2",
+   "lines": "431b17-431b19",
+   "aquinas": "n. 785: «movet quaestionem de his quae sunt separata a materia»",
+   "aquinas_answer_lines": "",
+   "a": 146,
+   "b": 146,
+   "q": "Can the mind think any of the things that exist separately, if it is itself not separate from what has size?"
+  },
+  {
+   "part": "III.3.2.1",
+   "lines": "431b23-431b24",
+   "aquinas": "n. 788: «qualiter hoc sit oportet inquirere»",
+   "aquinas_answer_lines": "431b24-432a3",
+   "a": 147,
+   "b": 147,
+   "q": "In what way is the soul all the things it knows and perceives?"
+  },
+  {
+   "part": "III.3.2.2.2.2",
+   "lines": "432a12-432a13",
+   "aquinas": "n. 794: «inquirit in quo differant primi intellectus»",
+   "aquinas_answer_lines": "432a13-14",
+   "a": 148,
+   "b": 148,
+   "q": "What makes the first and simplest thoughts different from images?"
+  },
+  {
+   "part": "III.4.1",
+   "lines": "432a18-432a19 432b7-432b8 432b13-432b14",
+   "aquinas": "n. 795: «speculandum est de alia parte»",
+   "aquinas_answer_lines": "433a9-b18",
+   "a": 149,
+   "b": 149,
+   "q": "What in the soul makes an animal move from place to place?"
+  },
+  {
+   "part": "III.4.1",
+   "lines": "432a19-432a20",
+   "aquinas": "n. 795: «An non sit pars animae, sed sit tota anima»",
+   "aquinas_answer_lines": "",
+   "a": 150,
+   "b": 150,
+   "q": "Is what moves the animal one part of the soul, or the whole soul?"
+  },
+  {
+   "part": "III.4.1",
+   "lines": "432a19-432a20",
+   "aquinas": "n. 795: «Utrum scilicet sit aliqua pars animae separabilis ab aliis»",
+   "aquinas_answer_lines": "",
+   "a": 151,
+   "b": null,
+   "q": "If what moves the animal is a part of the soul, is it separate in size or only in account?"
+  },
+  {
+   "part": "III.4.1",
+   "lines": "432a21-432a22",
+   "aquinas": "n. 795: «remanet considerandum utrum sit quaedam alia pars animae»",
+   "aquinas_answer_lines": "",
+   "a": 152,
+   "b": 151,
+   "q": "Is the part that moves the animal a special one, or one of those usually named?"
+  },
+  {
+   "part": "III.4.2.1.1",
+   "lines": "432a22-432a23",
+   "aquinas": "n. 796: «habet dubitationem, quomodo oporteat distinguere partes animae»",
+   "aquinas_answer_lines": "",
+   "a": 153,
+   "b": 152,
+   "q": "In what sense should we speak of parts of the soul?"
+  },
+  {
+   "part": "III.4.2.1.1",
+   "lines": "432a22-432a24",
+   "aquinas": "n. 796: «et quot sunt»",
+   "aquinas_answer_lines": "",
+   "a": 154,
+   "b": 153,
+   "q": "How many parts of the soul are there?"
+  },
+  {
+   "part": "III.4.2.1.1.2",
+   "lines": "432a31-432b3",
+   "aquinas": "n. 801: «habet multam dubitationem cum qua praedictarum potentiarum debeat esse eadem vel altera»",
+   "aquinas_answer_lines": "",
+   "a": 155,
+   "b": 154,
+   "q": "Is the part that imagines the same as any of the other parts, or different from them?"
+  },
+  {
+   "part": "III.4.2.1.1.2",
+   "lines": "432b11-432b13",
+   "aquinas": "n. 807: «respiratio et expiratio»",
+   "aquinas_answer_lines": "",
+   "a": 156,
+   "b": 155,
+   "q": "What makes animals breathe in and out?"
+  },
+  {
+   "part": "III.4.2.1.1.2",
+   "lines": "432b11-432b13",
+   "aquinas": "n. 807: «de quibus posterius determinandum est, quid causet ea»",
+   "aquinas_answer_lines": "",
+   "a": 157,
+   "b": 156,
+   "q": "What makes animals sleep and wake?"
+  },
+  {
+   "part": "III.4.2.2.1.2.3",
+   "lines": "433b19-433b21",
+   "aquinas": "n. 832: «summarie determinat de organo motus localis»",
+   "aquinas_answer_lines": "433b21-27",
+   "a": 159,
+   "b": 158,
+   "q": "With what bodily instrument does desire move the animal?"
+  },
+  {
+   "part": "III.4.2.2.2.2",
+   "lines": "433b31-434a1",
+   "aquinas": "n. 838: «considerandum est quid moveat ea»",
+   "aquinas_answer_lines": "434a2-5",
+   "a": 160,
+   "b": 159,
+   "q": "What moves the incomplete animals, those that have only touch?"
+  },
+  {
+   "part": "III.4.2.2.2.2",
+   "lines": "434a1-434a2",
+   "aquinas": "n. 838: «utrum scilicet in eis sit phantasia et concupiscentia, vel non»",
+   "aquinas_answer_lines": "434a2-3",
+   "a": 161,
+   "b": 160,
+   "q": "Do animals that have only touch feel appetite?"
+  },
+  {
+   "part": "III.4.2.2.2.2",
+   "lines": "414b16-414b16 434a1-434a2 434a4-434a4",
+   "aquinas": "n. 839: «Restat ergo quaerendum, quomodo in eis sit phantasia»",
+   "aquinas_answer_lines": "434a4-5",
+   "a": 72,
+   "b": 74,
+   "q": "Do all animals have imagination, even those with touch alone, and in what way?"
+  },
+  {
+   "part": "III.4.2.2.2.3.3",
+   "lines": "434a16-434a21",
+   "aquinas": "n. 845: «ostendit quae ratio sit movens»",
+   "aquinas_answer_lines": "434a16-21",
+   "a": 162,
+   "b": 161,
+   "q": "What moves us to act: the belief about the particular case, the general belief, or both?"
+  },
+  {
+   "part": "III.5.2.2.1.2",
+   "lines": "434b4-434b5",
+   "aquinas": "n. 854: «excludit quoddam, per quod posset obviari praedictae rationi»",
+   "aquinas_answer_lines": "434b3-8",
+   "a": 163,
+   "b": 162,
+   "q": "Could a body that moves about and has soul and mind be without perception?"
+  }
+ ],
+ "missed": [
+  {
+   "part": "II.2.2.2.1.2.1.2.1.2.4.1.1",
+   "from": "422a8",
+   "to": "422a16",
+   "line": "422a8",
+   "gr": "τοῦτ’ αἴτιον τοῦ μὴ εἶναι αἰσθητὸν διὰ τοῦ μεταξὺ",
+   "q": "Is what we taste perceived through something between?",
+   "aquinas": "n. 501: «inquirit an gustabile percipiatur per medium»; n. 505: «excludit quamdam obiectionem» (the sweet thing put in water).",
+   "verdict": "do not add",
+   "why": "The Greek states that it is not and gives the reason. No question or puzzle word stands here, and the case of being in water is an inference (διὸ κἂν εἰ), not a puzzle. The real question about touch and taste is 419a30 and 423a22, which the readers have."
+  },
+  {
+   "part": "III.1.2.1.3.2.3.2",
+   "from": "426a27",
+   "to": "426b7",
+   "line": "426a30",
+   "gr": "διὰ τοῦτο καὶ φθείρει ἕκαστον ὑπερβάλλον",
+   "q": "Why do some things perceived destroy the sense, and others please it?",
+   "aquinas": "n. 597: «demonstrat ex praemissis solutionem alterius quaestionis: quare scilicet quaedam sensibilia corrumpant sensum, et quaedam delectant»",
+   "verdict": "do not add",
+   "why": "The Greek draws a consequence (\"and for this reason\") and does not ask. The first half was asked at 424a28 and both readers already give these lines as an answer there. The second half, why blends please, is nowhere asked."
+  },
+  {
+   "part": "III.3.1.1.1.3.2.2",
+   "from": "430a23",
+   "to": "430a25",
+   "line": "430a23",
+   "gr": "οὐ μνημονεύομεν δέ",
+   "q": "If this mind is undying, why do we not remember?",
+   "aquinas": "n. 744: «excludit quamdam obiectionem. Posset enim aliquis credere»",
+   "verdict": "do not add",
+   "why": "The objection is one that Aquinas says someone might make. The Greek states that we do not remember and says why; it does not ask. The two verbs also leave open what is not remembered and when; \"after death\" (post mortem) is Aquinas's."
+  },
+  {
+   "part": "III.4.2.2.1.1.3",
+   "from": "433a6",
+   "to": "433a8",
+   "line": "433a6",
+   "gr": "οὐδ’ ἡ ὄρεξις ταύτης κυρία τῆς κινήσεως",
+   "q": "If desire moves us, why do the self-controlled not do what they desire?",
+   "aquinas": "n. 829: «excludit quamdam obiectionem supra positam ad ostendendum quod appetitus non movet»",
+   "verdict": "do not add",
+   "why": "At 433a6 this is asserted as one more step in going through the candidates, not asked. It belongs under the question what moves the animal (A 149, B 149), where both readers have it. What Aquinas adds is where it is met: see answers_differ."
+  },
+  {
+   "part": "I.2.1.3.2.3",
+   "from": "405b8",
+   "to": "405b10",
+   "line": "405b8",
+   "gr": "πλὴν τῆς γῆς",
+   "q": "Why did no one say that the soul is earth?",
+   "aquinas": "n. 64: «posset quaeri, quare in consideratione de anima non facit mentionem de terra sicut de aliis elementis»",
+   "verdict": "do not add",
+   "why": "Aquinas says that someone could ask it. The Greek only reports that no one put earth forward, except as one of all the elements."
+  },
+  {
+   "part": "I.2.2.1.2.1.1",
+   "from": "409a21",
+   "to": "409a28",
+   "line": "409a21",
+   "gr": "εἰ μὲν οὖν εἰσὶν ἕτεραι αἱ ἐν τῷ σώματι",
+   "q": "Are the units of the soul the same as the points of the body, or different from them?",
+   "aquinas": "n. 173: «Quaero ergo, utrum puncta, quae sunt anima, sint eadem cum punctis corporis, aut alia»",
+   "verdict": "do not add",
+   "why": "In the Greek these are the two \"ifs\" of an argument, each leading to a question that both readers have (A 47, B 50 and A 48, B 51). The brief excludes an \"if\" that is only a step."
+  },
+  {
+   "part": "III.4.2.1.1.2",
+   "from": "432b3",
+   "to": "432b7",
+   "line": "432b4",
+   "gr": "ἄτοπον δὴ τὸ τοῦτο διασπᾶν",
+   "q": "To which part of the soul does desire belong, if the soul is divided in two or three?",
+   "aquinas": "n. 802: «inconveniens videbitur sequestrare»",
+   "verdict": "do not add",
+   "why": "He says outright that it is absurd to split it. That is an objection stated, not a question; it is unlike the imagining part just before (432b1-2), which he says has much puzzle in it and which both readers have."
+  }
+ ],
+ "answers_differ": [
+  {
+   "a": 149,
+   "b": 149,
+   "q": "What in the soul makes an animal move from place to place?",
+   "part": "III.4.2.2.1.1.3",
+   "aquinas_answer_lines": "433b5-10 (n. 829: «haec ratio solvitur; quia in homine sunt contrarii appetitus, quorum unum continentes sequuntur, et alii repugnant»)",
+   "readers_answer_lines": "A does not list 433b5-10 and calls the denial at 433a6 unexplained except by its own inference; B lists 433b5-19 for another point and says the fit with 433a6 \"is not spelled out\"",
+   "who_is_right_on_the_greek": "Aquinas, in part",
+   "why": "The Greek does say that desires come to be contrary to one another when reason and appetites are contrary (433b5-6, ὀρέξεις γίνονται ἐναντίαι ἀλλήλαις), which meets the case of 433a7-8. It does not name the self-controlled again or say that it is replying. Add 433b5-10 as a part, with the link marked as inferred."
+  },
+  {
+   "a": 137,
+   "b": 138,
+   "q": "How does thinking come about?",
+   "part": "III.3.1.1.1.1.1.2",
+   "aquinas_answer_lines": "429b5-9 as well (n. 700: «hic ostendit quomodo in actum reducatur»)",
+   "readers_answer_lines": "429a13-18, 429b29-430a2, 430a14-17",
+   "who_is_right_on_the_greek": "Aquinas, in part",
+   "why": "429b5-9 says when mind has become each of its objects as the active knower has, that it is still in a way potential, and that it can then think. That bears on how thinking comes about (429a13), and neither reader has it. It is a part only: it says at what stage, not by what cause."
+  },
+  {
+   "a": 11,
+   "b": 12,
+   "q": "Are there several souls, or one soul with several parts?",
+   "part": "II.2.1.2.2.1.3.2.2",
+   "aquinas_answer_lines": "413b32-414a1, for the form asked at 413b13 (n. 270: «Quibuscumque autem inest unum solum praedictorum, oportet quod illud sit anima. In quibus vero insunt plura, quodlibet est pars animae»)",
+   "readers_answer_lines": "A 413b7-8, 413b24-29; B 411b9-12, 413b16-29, 414b28-32; both answered in part",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "The Greek at 413b32 says only that some animals have all of these, some certain ones, some one, and that this makes the difference between animals. It draws no conclusion about soul or part. But Aquinas does treat 413b13 (is each of these powers a soul, or a part of soul?) as a question distinct from 402b9 (are there many souls?), and the Greek supports that: a plant could have one soul and its one power still be a soul. Both readers noted it. I would split the entry in two; the text is already listed, so it is not counted as missed."
+  },
+  {
+   "a": 12,
+   "b": 13,
+   "q": "Should one look first into the whole soul or into its parts?",
+   "part": "II.1",
+   "aquinas_answer_lines": "412a4-6 (n. 211: «quasi hanc quaestionem determinans, dicit, quod in principio dicendum est, quid est anima»)",
+   "readers_answer_lines": "none; both left open",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "The Greek announces the common account and then proceeds in that order. It does not say that the whole must come before the parts, nor refer back to 402b9. Aquinas himself writes \"as if\" (quasi). At most a leaning shown by practice."
+  },
+  {
+   "a": 3,
+   "b": 3,
+   "q": "If there is no common method, how does one find out what a given thing is: by demonstration, by division, or in some other way?",
+   "part": "I.1.3.1.1",
+   "aquinas_answer_lines": "no lines given (n. 9: «Aristoteles autem voluit, quod componendo»)",
+   "readers_answer_lines": "none; both left open",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "Aquinas supplies Aristotle's view from elsewhere. 402a19-20 names demonstration, division, or some other method, and the De anima does not choose."
+  },
+  {
+   "a": 19,
+   "b": 21,
+   "q": "Is it for the student of nature to study all soul, or only the kind whose affections are in matter?",
+   "part": "I.1.3.2.2.1",
+   "aquinas_answer_lines": "403a27-28 (n. 23: «physici est considerare de anima aut omni simpliciter aut huiusmodi»)",
+   "readers_answer_lines": "A 403a27-28, part; B none, left open",
+   "who_is_right_on_the_greek": "A, with Aquinas",
+   "why": "The Greek asserts that the study belongs to the natural scientist at least for soul of this kind (φυσικοῦ τὸ θεωρῆσαι περὶ ψυχῆς) and leaves all or this kind standing. Aquinas agrees that the rest is left in doubt (reliquerat sub dubio)."
+  },
+  {
+   "a": 61,
+   "b": 63,
+   "q": "Does being alive rest on one of these activities, on several, on all, or on something else?",
+   "part": "I.2.2.3.2.2",
+   "aquinas_answer_lines": "411b27-30 (n. 209: «solvit secundam quaestionem»)",
+   "readers_answer_lines": "A 411b27-30 leans, then 413a22-b2, 415a23-25 answered; B omits 411b27-30 and has the rest",
+   "who_is_right_on_the_greek": "A",
+   "why": "The lines give the ground of the answer (all living things share this source, and it can be without the perceiving one) but say only that the source in plants seems to be a kind of soul. They do not mention being alive. Leaning is the right mark; B could add it. The decision comes at 413b1-2."
+  },
+  {
+   "a": 109,
+   "b": 110,
+   "q": "Is touch one sense or several?",
+   "part": "II.2.2.2.1.2.1.2.1.2.5.1.2.1.1",
+   "aquinas_answer_lines": "422b23-33 and 423a17-21, as settled (n. 519: «Primo ostendit, quod non est unus sensus tactus, sed plures»)",
+   "readers_answer_lines": "A 422b27-32 part, 423a15-21 and 424b22-24 lean; B 422b27-33 part, 423a11-21 lean; both answered in part",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "That each sense has one contrariety is put with δοκεῖ; a partial way out is offered (τινα λύσιν); and the last word is that the one underlying thing is not plain. πλείους at 423a16-17 does lean to several, but the case of the tongue parts taste from touch only."
+  },
+  {
+   "a": 111,
+   "b": 112,
+   "q": "What is the one thing that all objects of touch have in common, as sound is for hearing?",
+   "part": "II.2.2.2.1.2.1.2.1.2.5.1.2.1.3",
+   "aquinas_answer_lines": "422b32-33, as a denial (n. 521: «non potest inveniri aliquid unum, quod sit commune subiectum omnium contrarietatum»)",
+   "readers_answer_lines": "none; both left open",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "The Greek says it is not plain (οὐκ ἔστιν ἔνδηλον), not that there is none."
+  },
+  {
+   "a": null,
+   "b": 113,
+   "q": "Can one thing touch another in water or in air?",
+   "part": "II.2.2.2.1.2.1.2.1.2.5.1.2.2.3",
+   "aquinas_answer_lines": "423a22-b12, as settled: something is always between (nn. 532, 542: «Omnia enim sensibilia sentimus per medium extraneum»)",
+   "readers_answer_lines": "B 423b10-12 leans, answered in part; A folds the lines into A 112 and answers at 423b4-8",
+   "who_is_right_on_the_greek": "Aquinas, for perceiving; B, for touching as such",
+   "why": "423b7 says that we perceive all things through the middle (αἰσθανόμεθά γε πάντων διὰ τοῦ μέσου), which settles that touch has an outside medium. B should add 423b4-8 as a part. Whether one body ever really touches another in water stays under the \"if\" of 423a28."
+  },
+  {
+   "a": 91,
+   "b": 93,
+   "q": "Should we say that a learner is not acted on at all, or that there are two kinds of alteration?",
+   "part": "II.2.2.2.1.2.1.1.2.3.1.3.2.2.2",
+   "aquinas_answer_lines": "417b14-16: he takes the second, two kinds of alteration (n. 369: «Ille igitur, qui addiscit scientiam, non alteratur neque patitur primo modo, sed secundo»)",
+   "readers_answer_lines": "none; both left open",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "The Greek keeps either ... or (ἤτοι οὐδὲ πάσχειν φατέον ... ἢ δύο τρόπους) and does not choose. The words \"sed secundo\" are Aquinas's. 418a1-3 keeps the old words for want of better and does not decide it either."
+  },
+  {
+   "a": 118,
+   "b": 120,
+   "q": "Is there some other body or quality, found in nothing here, for which we lack a sense?",
+   "part": "III.1.1.1.1",
+   "aquinas_answer_lines": "425a9-13, as excluded (n. 574: «Et hoc videtur inconveniens. Unde relinquitur, quod sint quinque sensus tantum»)",
+   "readers_answer_lines": "none; both left open",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "The Greek leaves the condition standing: unless there is some other body or quality, no sense would be missing. \"Inconveniens\" is not in it."
+  },
+  {
+   "a": 139,
+   "b": 140,
+   "q": "Do we judge flesh, and what it is to be flesh, by two different things, or by one thing in two conditions?",
+   "part": "III.3.1.1.1.1.2",
+   "aquinas_answer_lines": "429b16-22: one mind knows both, in two ways (n. 712: «Intellectus igitur utrumque cognoscit, sed alio et alio modo»)",
+   "readers_answer_lines": "A 429b14-17 part; B left open",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "The Greek keeps both choices to the end: ἤτοι χωριστῷ ἢ ὡς ἡ κεκλασμένη (429b16) and ἑτέρῳ ἄρα ἢ ἑτέρως ἔχοντι (429b20-21)."
+  },
+  {
+   "a": 143,
+   "b": 142,
+   "q": "Why does the mind not always think?",
+   "part": "III.3.1.1.1.1.3.2.2.2",
+   "aquinas_answer_lines": "430a6-9 (n. 727: «Quod ideo est, quia in rebus habentibus materiam, species non est intelligibilis secundum actum»)",
+   "readers_answer_lines": "none; both left open",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "430a6-9 answers the worry of 429b27 (will other things have mind?): ὥστ’ ἐκείνοις μὲν οὐχ ὑπάρξει νοῦς. It does not say why mind does not always think. The Greek says that the cause must be examined, in a parenthesis, and goes on."
+  },
+  {
+   "a": 145,
+   "b": 145,
+   "q": "Is there something that has no contrary, and so knows itself and exists apart?",
+   "part": "III.3.1.1.2.2.1.3",
+   "aquinas_answer_lines": "430b24-26, taken as real and as God's mind (n. 759: «ut ostensum est de intellectu Dei in duodecimo metaphysicorum»)",
+   "readers_answer_lines": "none; both left open",
+   "who_is_right_on_the_greek": "The readers",
+   "why": "The Greek has only \"if there is something with no contrary\" and says what would follow. The text is also marked doubtful by the editor here."
+  }
+ ]
+}

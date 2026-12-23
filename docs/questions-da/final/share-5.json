@@ -1,0 +1,1740 @@
+[
+ {
+  "id": "thinking-same-as-perceiving",
+  "q": "Is thinking the same as perceiving?",
+  "main": true,
+  "theme": "Mind",
+  "short": "No. All animals perceive, but few have understanding. Nor is thinking in general the same: one can think falsely, and only what has reason thinks, while a sense is always right about its own objects.",
+  "raised": [
+   {
+    "from": "427a17",
+    "to": "427a22",
+    "line": "427a19",
+    "gr": "δοκεῖ δὲ καὶ τὸ νοεῖν καὶ τὸ φρονεῖν ὥσπερ αἰσθάνεσθαί τι εἶναι",
+    "en": "Thinking both speculative and practical is regarded as akin to a form of perceiving",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "the ancients, Empedocles and Homer among them",
+    "said": "Understanding and perceiving are the same: thinking is bodily too, and in both like is known by like.",
+    "from": "427a21",
+    "to": "427a29",
+    "line": "427a21",
+    "gr": "οἵ γε ἀρχαῖοι τὸ φρονεῖν καὶ τὸ αἰσθάνεσθαι ταὐτὸν εἶναί φασιν",
+    "en": "the ancients go so far as to identify thinking and perceiving",
+    "reply": "They should have spoken about error as well, and the two are plainly not the same.",
+    "reply_line": "427a29",
+    "reply_gr": "ἔδει ἅμα καὶ περὶ τοῦ ἠπατῆσθαι αὐτοὺς λέγειν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "427b6",
+    "to": "427b8",
+    "line": "427b6",
+    "gr": "ὅτι μὲν οὖν οὐ ταὐτόν ἐστι τὸ αἰσθάνεσθαι καὶ τὸ φρονεῖν",
+    "en": "that perceiving and understanding are not the same",
+    "says": "Understanding is not perceiving: all animals share in the one, few in the other.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "427b8",
+    "to": "427b14",
+    "line": "427b11",
+    "gr": "οὐδὲ τοῦτό ἐστι ταὐτὸ τῷ αἰσθάνεσθαι",
+    "en": "nor is this the same as perceiving",
+    "says": "Nor is thinking, right or wrong: it can be false, and it is found only where there is reason.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "427b27",
+    "to": "427b29",
+    "line": "427b27",
+    "gr": "περὶ δὲ τοῦ νοεῖν, ἐπεὶ ἕτερον τοῦ αἰσθάνεσθαι",
+    "en": "Thinking is different from perceiving",
+    "says": "He goes on from there, taking it as settled that thinking is different from perceiving.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "He uses two verbs, νοεῖν and φρονεῖν. Here φρονεῖν is said to belong to few animals and φρόνησις is one kind of right thinking (427b10), so \"understanding\" fits; Smith makes them \"speculative\" and \"practical\" thinking, which the Greek here does not say.",
+  "sure": "high",
+  "a": 127,
+  "b": 129,
+  "differed": ""
+ },
+ {
+  "id": "how-error-comes-about",
+  "q": "How does error come about, which those who make thinking a kind of perceiving leave unexplained?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He shows that they have no good account of it. In his own voice he says where error arises: in putting thoughts together, and in perceiving more than a sense's own objects. He does not offer this as his answer.",
+  "raised": [
+   {
+    "from": "427a29",
+    "to": "427b6",
+    "line": "427a29",
+    "gr": "ἔδει ἅμα καὶ περὶ τοῦ ἠπατῆσθαι αὐτοὺς λέγειν",
+    "en": "they ought at the same time to have accounted for error also",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "Everything that appears is true.",
+    "from": "427b2",
+    "to": "427b3",
+    "line": "427b3",
+    "gr": "ὥσπερ ἔνιοι λέγουσι, πάντα τὰ φαινόμενα εἶναι ἀληθῆ",
+    "en": "whatever seems is true (and there are some who accept this)",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   },
+   {
+    "who": "those who say that like is known by like (a way out he offers them)",
+    "said": "Error is contact with what is unlike.",
+    "from": "427b4",
+    "to": "427b6",
+    "line": "427b4",
+    "gr": "ἢ τὴν τοῦ ἀνομοίου θίξιν ἀπάτην εἶναι",
+    "en": "error is contact with the unlike",
+    "reply": "But error about contraries, like knowledge of them, is held to be one and the same.",
+    "reply_line": "427b5",
+    "reply_gr": "δοκεῖ δὲ καὶ ἡ ἀπάτη καὶ ἡ ἐπιστήμη τῶν ἐναντίων"
+   }
+  ],
+  "answers": [
+   {
+    "from": "428b18",
+    "to": "428b25",
+    "line": "428b20a",
+    "gr": "καὶ ἐνταῦθα ἤδη ἐνδέχεται διαψεύδεσθαι",
+    "en": "in this case certainly we may be deceived",
+    "says": "One is not wrong that there is white, but can be about what the white thing is, and most of all about movement and size.",
+    "part": "part"
+   },
+   {
+    "from": "430a26",
+    "to": "430b4",
+    "line": "430b1",
+    "gr": "τὸ γὰρ ψεῦδος ἐν συνθέσει ἀεί",
+    "en": "For falsehood always involves a synthesis",
+    "says": "In thinking, falsehood is always in a putting together of thoughts.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He says where error can arise, but not why we go wrong when we do, and he does not say that he is answering the demand he made of the others.",
+  "open_words": "",
+  "sure": "medium",
+  "a": 128,
+  "b": 130,
+  "differed": "A took the question to be only how error fits with \"like knows like\"; B took it as asking for an account of error. The words ask them to speak \"about being in error\" (427a29), which is the wider question. A listed the two ways out at 427b2-6 as his answer; they are the ways out he leaves his opponents, so they stand under views, as B had them."
+ },
+ {
+  "id": "imagining-and-supposing",
+  "q": "Is imagining something the same as supposing it to be so?",
+  "main": false,
+  "theme": "Imagination",
+  "short": "No. We can imagine when we wish, but we cannot believe when we wish. And when we believe something is terrible we feel it at once, while in imagining it we are like people looking at a picture.",
+  "raised": [
+   {
+    "from": "427b16",
+    "to": "427b17",
+    "line": "427b16",
+    "gr": "ὅτι δ’ οὐκ ἔστιν ἡ αὐτὴ [νόησις] καὶ ὑπόληψις, φανερόν",
+    "en": "That this activity is not the same kind of thinking as judgement is obvious",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427b17",
+    "to": "427b21",
+    "line": "427b17",
+    "gr": "τοῦτο μὲν γὰρ τὸ πάθος ἐφ’ ἡμῖν ἐστιν, ὅταν βουλώμεθα",
+    "en": "imagining lies within our own power whenever we wish",
+    "says": "Imagining is up to us; believing is not, for one must be either wrong or right.",
+    "part": "whole"
+   },
+   {
+    "from": "427b21",
+    "to": "427b24",
+    "line": "427b23",
+    "gr": "κατὰ δὲ τὴν φαντασίαν ὡσαύτως ἔχομεν ὥσπερ ἂν εἰ θεώμενοι",
+    "en": "but when we merely imagine we remain as unaffected as persons who are looking",
+    "says": "What we believe terrible stirs us at once; what we imagine, no more than a picture does.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "427b16-17 does not name what is being told apart from supposing. The editor brackets \"thinking\" (νόησις) there, and the thing meant must be supplied: \"this affection\" (427b17) is up to us, and what follows speaks of φαντασία, so imagining fits best. ὑπόληψις is taking something to be so; it covers knowledge, belief and understanding (427b25), though the reasons given speak of believing.",
+  "sure": "medium",
+  "a": 129,
+  "b": 131,
+  "differed": ""
+ },
+ {
+  "id": "how-knowledge-and-belief-differ",
+  "q": "How do knowledge, belief and understanding differ from one another?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He gives no answer here. He names them, with their opposites, as kinds of supposing something to be so, and leaves the difference to another discussion.",
+  "raised": [
+   {
+    "from": "427b24",
+    "to": "427b26",
+    "line": "427b26",
+    "gr": "περὶ ὧν τῆς διαφορᾶς ἕτερος ἔστω λόγος",
+    "en": "of the differences between these I must speak elsewhere",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "undecided": "How the three differ. Only in passing does he say that knowledge is always true (428a17) and that belief may be true or false (428a19).",
+  "open_words": "",
+  "sure": "high",
+  "a": 130,
+  "b": 132,
+  "differed": ""
+ },
+ {
+  "id": "what-is-imagination",
+  "q": "What is imagination?",
+  "main": true,
+  "theme": "Imagination",
+  "short": "It is a movement that comes about from a sense at work. It resembles perceiving, is not found without it, and can be true or false.",
+  "raised": [
+   {
+    "from": "427b27",
+    "to": "427b29",
+    "line": "427b29",
+    "gr": "περὶ φαντασίας διορίσαντας οὕτω περὶ θατέρου λεκτέον",
+    "en": "we must therefore first mark off the sphere of imagination",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "428b10",
+    "to": "428b17",
+    "line": "428b11",
+    "gr": "ἡ δὲ φαντασία κίνησίς τις δοκεῖ εἶναι",
+    "en": "imagination is held to be a movement",
+    "says": "It seems to be a movement, not found without perceiving; perceiving at work can cause such a movement, and one that is like it.",
+    "part": "part"
+   },
+   {
+    "from": "428b30",
+    "to": "429a2",
+    "line": "429a1",
+    "gr": "ἡ φαντασία ἂν εἴη κίνησις ὑπὸ τῆς αἰσθήσεως τῆς κατ’ ἐνέργειαν",
+    "en": "imagination must be a movement resulting from an actual exercise of a power of sense",
+    "says": "It would be a movement that comes about from perception at work.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "The definition hangs on εἰ (428b30), \"if nothing but imagination has the features named\". One can hear \"since nothing has\"; at 429a8 he treats the matter as told. There he adds \"and why it is\" (διὰ τί ἐστιν), without saying which remarks gave the why: that it comes from perceiving at work, or that animals act by it when mind is missing or covered over (429a4-8).",
+  "sure": "high",
+  "a": 131,
+  "b": 133,
+  "differed": "B also gave a separate question, why there is imagination. Only the closing line (429a8-9) names it, as already told, so it is noted here."
+ },
+ {
+  "id": "imagination-one-of-the-judging-powers",
+  "q": "Is imagination the same as perception, belief, knowledge or mind?",
+  "main": false,
+  "theme": "Imagination",
+  "short": "No, it is none of the four. Things appear to us in sleep, when we are not perceiving. It can be false, as knowledge and mind cannot. And belief brings conviction, which no beast has, though many beasts have imagination.",
+  "raised": [
+   {
+    "from": "428a1",
+    "to": "428a5",
+    "line": "428a3",
+    "gr": "μία τις ἔστι τούτων δύναμις ἢ ἕξις καθ’ ἃς κρίνομεν",
+    "en": "is it some one of these powers or states by which we judge",
+    "how": "asks",
+    "en_ours": true
+   },
+   {
+    "from": "428a18",
+    "to": "428a19",
+    "line": "428a18",
+    "gr": "λείπεται ἄρα ἰδεῖν εἰ δόξα",
+    "en": "It remains therefore to see if it is opinion",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "428a5",
+    "to": "428a16",
+    "line": "428a5",
+    "gr": "ὅτι μὲν οὖν οὐκ ἔστιν αἴσθησις, δῆλον",
+    "en": "That imagination is not sense is clear",
+    "says": "It is not perception: things appear to us in sleep and with eyes shut, and most of what we imagine is false.",
+    "part": "part"
+   },
+   {
+    "from": "428a16",
+    "to": "428a18",
+    "line": "428a17",
+    "gr": "οὐδὲ τῶν ἀεὶ ἀληθευουσῶν οὐδεμία ἔσται",
+    "en": "Neither is imagination any of the things that are never in error",
+    "says": "It is not knowledge or mind, which are always true, since it can be false.",
+    "part": "part"
+   },
+   {
+    "from": "428a18",
+    "to": "428a24",
+    "line": "428a21",
+    "gr": "τῶν δὲ θηρίων οὐθενὶ ὑπάρχει πίστις, φαντασία δὲ πολλοῖς",
+    "en": "in the brutes though we often find imagination we never find belief",
+    "says": "It is not belief: belief brings conviction, which no beast has, while many have imagination.",
+    "part": "part"
+   },
+   {
+    "from": "428b9",
+    "to": "428b9",
+    "line": "428b9",
+    "gr": "οὔτ’ ἄρα ἕν τι τούτων ἐστὶν οὔτ’ ἐκ τούτων ἡ φαντασία",
+    "en": "Imagination is therefore neither any one of the states enumerated, nor compounded out of them",
+    "says": "It is not any one of these, nor made out of them.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "The word that makes 428a3 a question is added by the editor. Without it the sentence says that imagination is one of the powers \"by which we judge and are right or wrong\". The answer about the four named powers stands either way; whether imagination is a further way of judging is then open.",
+  "sure": "high",
+  "a": 132,
+  "b": 134,
+  "differed": "A made \"Is imagination belief?\" a question of its own. It is the last of the four cases (428a18, \"it remains to see if it is belief\"), so it is one entry with two places."
+ },
+ {
+  "id": "imagination-as-belief-with-perception",
+  "q": "Is imagination belief joined with perception?",
+  "main": false,
+  "theme": "Imagination",
+  "short": "No. The sun appears a foot across, while the person who sees it so believes, rightly, that it is larger than the inhabited world. If appearing were believing what one perceives, that could not happen.",
+  "raised": [
+   {
+    "from": "428a24",
+    "to": "428b2",
+    "line": "428a25",
+    "gr": "οὐδὲ δόξα μετ’ αἰσθήσεως, οὐδὲ δι’ αἰσθήσεως, οὐδὲ συμπλοκὴ δόξης καὶ αἰσθήσεως",
+    "en": "opinion plus sensation, or (2) opinion mediated by sensation, or (3) a blend of opinion and sensation",
+    "how": "against an opponent"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "428b2",
+    "to": "428b9",
+    "line": "428b2",
+    "gr": "φαίνεται δέ γε καὶ ψευδῆ, περὶ ὧν ἅμα ὑπόληψιν ἀληθῆ ἔχει",
+    "en": "But what we imagine is sometimes false though our contemporaneous judgement about it is true",
+    "says": "A thing can appear falsely while one holds a true belief about it, as with the size of the sun.",
+    "part": "part"
+   },
+   {
+    "from": "428b9",
+    "to": "428b9",
+    "line": "428b9",
+    "gr": "οὔτ’ ἄρα ἕν τι τούτων ἐστὶν οὔτ’ ἐκ τούτων ἡ φαντασία",
+    "en": "Imagination is therefore neither any one of the states enumerated, nor compounded out of them",
+    "says": "It is not any one of these, nor made out of them.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "The sentence that closes the argument (428b8), on when a true belief becomes false, is marked by the editor as corrupt. The conclusion does not hang on it. He does not say who holds the view.",
+  "sure": "medium",
+  "a": 134,
+  "b": 135,
+  "differed": ""
+ },
+ {
+  "id": "senses-wrong-about-own-objects",
+  "q": "Can a sense ever be wrong about its own objects, as sight about color?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "Several times he says no: a sense is always right, or cannot be deceived, about its own objects. Once he adds \"or has the least possible falsehood\", and does not explain it.",
+  "raised": [
+   {
+    "from": "428b18",
+    "to": "428b19",
+    "line": "428b18",
+    "gr": "ἀληθής ἐστιν ἢ ὅτι ὀλίγιστον ἔχουσα τὸ ψεῦδος",
+    "en": "is true, or has the least possible falsehood",
+    "how": "left standing",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "418a11",
+    "to": "418a16",
+    "line": "418a12",
+    "gr": "περὶ ὃ μὴ ἐνδέχεται ἀπατηθῆναι",
+    "en": "in respect of which no error is possible",
+    "says": "A sense cannot be deceived about its own object: that there is color. It can be about what the colored thing is, or where.",
+    "part": "part"
+   },
+   {
+    "from": "427b11",
+    "to": "427b13",
+    "line": "427b12",
+    "gr": "αἴσθησις τῶν ἰδίων ἀεὶ ἀληθής",
+    "en": "perception of the special objects of sense is always free from error",
+    "says": "Perceiving a sense's own objects is always true.",
+    "part": "part"
+   },
+   {
+    "from": "428b21",
+    "to": "428b22",
+    "line": "428b21",
+    "gr": "ὅτι μὲν γὰρ λευκόν, οὐ ψεύδεται",
+    "en": "the perception that there is white before us cannot be false",
+    "says": "One is not wrong that there is white, but can be about whether the white thing is this or something else.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether \"or has the least possible falsehood\" (428b19) takes back the flat \"always true\", or only guards it.",
+  "open_words": "\"That it is color\" (418a15) could mean only that there is some color, or that it is this color. At 428b21 the example is a definite color, white.",
+  "sure": "medium",
+  "a": 135,
+  "b": null,
+  "differed": "Only A listed it. He states it and does not ask it, but at 428b18 he leaves two alternatives side by side, against his own \"always\" elsewhere, so the question is a real one."
+ },
+ {
+  "id": "what-marks-off-the-thinking-part",
+  "q": "What sets the thinking part of the soul apart?",
+  "main": true,
+  "theme": "Mind",
+  "short": "Before it thinks it is actually nothing: its only nature is to be able. It is not mixed with the body and has no organ. And strong objects do not dull it, as loud sounds dull hearing.",
+  "raised": [
+   {
+    "from": "429a10",
+    "to": "429a13",
+    "line": "429a12",
+    "gr": "σκεπτέον τίν’ ἔχει διαφοράν, καὶ πῶς ποτὲ γίνεται τὸ νοεῖν",
+    "en": "we have to inquire (1) what differentiates this part, and (2) how thinking can take place",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429a18",
+    "to": "429a24",
+    "line": "429a21",
+    "gr": "μηδ’ αὐτοῦ εἶναι φύσιν μηδεμίαν ἀλλ’ ἢ ταύτην, ὅτι δυνατός",
+    "en": "can have no nature of its own, other than that of having a certain capacity",
+    "says": "Since it thinks all things it is unmixed, and has no nature except that it is able.",
+    "part": "part"
+   },
+   {
+    "from": "429a24",
+    "to": "429a27",
+    "line": "429a24",
+    "gr": "διὸ οὐδὲ μεμῖχθαι εὔλογον αὐτὸν τῷ σώματι",
+    "en": "it cannot reasonably be regarded as blended with the body",
+    "says": "It is not reasonable that it be mixed with the body; it would then have some quality or an organ, and it has none.",
+    "part": "part"
+   },
+   {
+    "from": "429a29",
+    "to": "429b5",
+    "line": "429b4",
+    "gr": "τὸ μὲν γὰρ αἰσθητικὸν οὐκ ἄνευ σώματος, ὁ δὲ χωριστός",
+    "en": "while the faculty of sensation is dependent upon the body, mind is separable from it",
+    "says": "After a strong object it thinks lesser ones even better. What perceives is not without body; mind is separate.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "Whether it is separate in place or only in account, which he sets aside in raising the question (429a11-12).",
+  "open_words": "χωριστός (429b5) can be \"separate\" or \"able to be separate\"; what stands against it is \"not without body\". Smith's \"from it\" is not in the Greek. τίν’ ἔχει διαφοράν (429a12) asks what difference it has: most simply, what marks it off from other parts; some could hear in it also what differences there are within it, and then \"these differences\" in the soul at 430a13-14 would belong here.",
+  "sure": "medium",
+  "a": 136,
+  "b": 137,
+  "differed": "Neither quoted 429b4-5, where he puts the difference between mind and the power of perceiving most directly."
+ },
+ {
+  "id": "how-thinking-comes-about",
+  "q": "How does thinking come about?",
+  "main": true,
+  "theme": "Mind",
+  "short": "Mind, itself unaffected, receives forms; it is potentially all it can think, and thinks the forms in images. The soul must also have a mind that makes all things, as light makes colors. How that works he does not say.",
+  "raised": [
+   {
+    "from": "429a10",
+    "to": "429a13",
+    "line": "429a13",
+    "gr": "πῶς ποτὲ γίνεται τὸ νοεῖν",
+    "en": "how thinking can take place",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429a13",
+    "to": "429a18",
+    "line": "429a15",
+    "gr": "ἀπαθὲς ἄρα δεῖ εἶναι, δεκτικὸν δὲ τοῦ εἴδους",
+    "en": "while impassible, capable of receiving the form of an object",
+    "says": "If thinking is like perceiving, what thinks is unaffected but receives the form, and stands to its objects as what perceives does to its own.",
+    "part": "part"
+   },
+   {
+    "from": "429b29",
+    "to": "430a2",
+    "line": "429b30",
+    "gr": "δυνάμει πώς ἐστι τὰ νοητὰ ὁ νοῦς",
+    "en": "mind is in a sense potentially whatever is thinkable",
+    "says": "Mind is in a way potentially what it thinks, and actually none of it before it thinks, like a tablet with nothing yet written.",
+    "part": "part"
+   },
+   {
+    "from": "430a10",
+    "to": "430a17",
+    "line": "430a14",
+    "gr": "ὁ μὲν τοιοῦτος νοῦς τῷ πάντα γίνεσθαι, ὁ δὲ τῷ πάντα ποιεῖν",
+    "en": "one mind is such by becoming all things, the other by making all things",
+    "says": "In the soul too there must be something like matter and something that makes: a mind that becomes all things, and one that makes all things, as light does colors.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "431a14",
+    "to": "431a17",
+    "line": "431a16",
+    "gr": "διὸ οὐδέποτε νοεῖ ἄνευ φαντάσματος ἡ ψυχή",
+    "en": "That is why the soul never thinks without an image",
+    "says": "The soul never thinks without an image; what thinks, thinks the forms in the images (431b2).",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "What the mind that makes all things does in an act of thinking, and how it, the mind that becomes all things, and images work together.",
+  "open_words": "In III.5 fair readers part ways over the words. (1) \"In the soul\" (430a13): two sides of one person's mind, or two minds, one of which may be more than any one person's. (2) \"Making all things\" (430a15): he does not say what it makes, whether thoughts or things fit to be thought; he only compares light, which makes possible colors actual. (3) χωριστός (430a17), \"separate\" or \"able to be separate\", and from what, is not said. (4) \"Without this nothing thinks\" (430a25): \"this\" may be the mind that makes or the one that is affected, and the words can also mean \"it thinks nothing\".",
+  "sure": "medium",
+  "a": 137,
+  "b": 138,
+  "differed": "The readers agreed on status and on most places. Both passed over 431a16 and 431b2, where he ties all thinking to images."
+ },
+ {
+  "id": "is-thinking-being-acted-on",
+  "q": "Is thinking a matter of being acted on by the thing thought?",
+  "main": false,
+  "theme": "Mind",
+  "short": "Only in a special sense, if at all. Mind must be unaffected and yet able to receive the form. And using knowledge one already has is no alteration, or a different kind of it.",
+  "raised": [
+   {
+    "from": "429a13",
+    "to": "429a15",
+    "line": "429a14",
+    "gr": "ἢ πάσχειν τι ἂν εἴη ὑπὸ τοῦ νοητοῦ ἤ τι τοιοῦτον ἕτερον",
+    "en": "it would be either a being acted on by what is thought, or something else of that sort",
+    "how": "left standing",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "417b5",
+    "to": "417b9",
+    "line": "417b8",
+    "gr": "διὸ οὐ καλῶς ἔχει λέγειν τὸ φρονοῦν, ὅταν φρονῇ, ἀλλοιοῦσθαι",
+    "en": "so it is not right to say that what understands, when it understands, is altered",
+    "says": "Passing from having knowledge to using it is either no alteration or another kind of alteration.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "429a15",
+    "to": "429a18",
+    "line": "429a15",
+    "gr": "ἀπαθὲς ἄρα δεῖ εἶναι, δεκτικὸν δὲ τοῦ εἴδους",
+    "en": "while impassible, capable of receiving the form of an object",
+    "says": "What thinks must be unaffected, but able to receive the form.",
+    "part": "part"
+   },
+   {
+    "from": "429b29",
+    "to": "430a2",
+    "line": "429b29",
+    "gr": "ἢ τὸ μὲν πάσχειν κατὰ κοινόν τι διῄρηται πρότερον",
+    "en": "Have not we already disposed of the difficulty about interaction involving a common element",
+    "says": "Being acted on was sorted out before: mind is potentially what it thinks, and actually nothing before it thinks.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Which he means of thinking: a being acted on in some mild sense, or \"something else of that sort\" (429a15).",
+  "open_words": "\"Or something else of that sort\" may set up a second answer or only loosen the first. At 429b29 \"in virtue of something common\" can go with \"being acted on\" (what was sorted out is being acted on through something shared) or with \"sorted out\" (in a general way).",
+  "sure": "medium",
+  "a": 138,
+  "b": 139,
+  "differed": "They agreed on status. Neither used 417b5-9, which speaks of the one who already knows and passes to using that knowledge; it does not cover the first learning."
+ },
+ {
+  "id": "judging-flesh-and-what-it-is",
+  "q": "Do we judge flesh, and what it is to be flesh, by two powers or by one power in two conditions?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He leaves it open. Hot and cold, of which flesh is a certain ratio, are judged by the power of perceiving. What it is to be flesh is judged by something else, or by the same thing in another condition.",
+  "raised": [
+   {
+    "from": "429b10",
+    "to": "429b13",
+    "line": "429b12",
+    "gr": "τὸ σαρκὶ εἶναι καὶ σάρκα ἢ ἄλλῳ ἢ ἄλλως ἔχοντι κρίνει",
+    "en": "flesh and what it is to be flesh are discriminated either by different faculties, or by the same faculty in two different states",
+    "how": "left standing"
+   },
+   {
+    "from": "429b20",
+    "to": "429b21",
+    "line": "429b20",
+    "gr": "ἑτέρῳ ἄρα ἢ ἑτέρως ἔχοντι κρίνει",
+    "en": "by a different power or by the same power in a different state",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429b14",
+    "to": "429b17",
+    "line": "429b16",
+    "gr": "ἄλλῳ δέ, ἤτοι χωριστῷ ἢ ὡς ἡ κεκλασμένη ἔχει πρὸς αὑτὴν",
+    "en": "by something else, either separate or as the bent line is to itself",
+    "says": "He says \"by something else\", but then divides this again: something separate, or as a bent line stands to itself when straightened.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "left open",
+  "undecided": "Whether there are two powers here, or one in two conditions.",
+  "open_words": "The bent line \"to itself when it is stretched out\" (429b16-17) suggests one thing in two conditions; \"by something else\" (429b16) suggests two things. He puts both in one sentence. He does not name mind as what judges, though the lines around are about mind.",
+  "sure": "high",
+  "a": 139,
+  "b": 140,
+  "differed": "A called it answered in part, B left open. B is right: the same either/or that opens the passage (429b13) comes back unchanged at its end (429b20-21). A's separate entry on the straight and being straight is a second example in this argument."
+ },
+ {
+  "id": "can-mind-be-thought",
+  "q": "Can the mind itself be thought?",
+  "main": true,
+  "theme": "Mind",
+  "short": "Yes, in the same way as the things it thinks: without matter, what thinks and what is thought are the same. Things with matter do not have mind on that account, being thinkable only potentially.",
+  "raised": [
+   {
+    "from": "429b26",
+    "to": "429b29",
+    "line": "429b26",
+    "gr": "ἔτι δ’ εἰ νοητὸς καὶ αὐτός",
+    "en": "and further, whether mind itself can be thought",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "430a2",
+    "to": "430a5",
+    "line": "430a2",
+    "gr": "καὶ αὐτὸς δὲ νοητός ἐστιν ὥσπερ τὰ νοητά",
+    "en": "Mind is itself thinkable in exactly the same way as its objects are",
+    "says": "Mind can be thought as its objects can, for without matter what thinks and what is thought are the same.",
+    "part": "whole"
+   },
+   {
+    "from": "430a6",
+    "to": "430a9",
+    "line": "430a7",
+    "gr": "ὥστ’ ἐκείνοις μὲν οὐχ ὑπάρξει νοῦς",
+    "en": "It follows that while they will not have mind in them",
+    "says": "Things with matter will not have mind, since each is an object of thought only potentially.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "The puzzle had a second side, that mind would have something mixed into it that makes it thinkable (429b28); he does not come back to that in so many words.",
+  "open_words": "The question asks only whether mind too can be thought; Smith adds \"to itself\". That mind is what thinks it comes in with the reason, \"what thinks and what is thought are the same\" (430a3-4).",
+  "sure": "high",
+  "a": 141,
+  "b": 141,
+  "differed": "A made the consequence (will other things have mind, or mind something mixed in?) a question of its own. It is given as the ground of this puzzle (\"for either...\", 429b27), so it is folded in here."
+ },
+ {
+  "id": "why-mind-does-not-always-think",
+  "q": "Why does the mind not always think?",
+  "main": true,
+  "theme": "Mind",
+  "short": "He gives no answer. He says only that the cause must be examined, and nowhere in this work does he take it up as a question.",
+  "raised": [
+   {
+    "from": "430a5",
+    "to": "430a6",
+    "line": "430a5",
+    "gr": "τοῦ δὲ μὴ ἀεὶ νοεῖν τὸ αἴτιον ἐπισκεπτέον",
+    "en": "the cause of its not always thinking must be examined",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "429a5",
+    "to": "429a8",
+    "line": "429a7",
+    "gr": "διὰ τὸ ἐπικαλύπτεσθαι τὸν νοῦν ἐνίοτε πάθει ἢ νόσῳ ἢ ὕπνῳ",
+    "en": "because of the temporary eclipse in them of mind by feeling or disease or sleep",
+    "says": "On another matter, he says that in humans mind is at times covered over by passion, disease or sleep. He does not offer this as the cause asked for.",
+    "part": "leans"
+   }
+  ],
+  "status": "left open",
+  "undecided": "The cause itself.",
+  "open_words": "The Greek of 430a5 does not say what it is that does not always think; mind is the natural subject. It says \"must be examined\", not \"later\", as Smith has it. At 430a22 the words \"but it is not the case that it now thinks and now does not think\" are bracketed by the editor and have no stated subject. If they are kept, they may speak of the mind that makes all things, of knowledge at work, or of mind as a whole; they still give no cause.",
+  "sure": "high",
+  "a": 143,
+  "b": 142,
+  "differed": "They agreed. Neither noticed 429a5-8, which names things that stop mind for a time."
+ },
+ {
+  "id": "thinking-a-length-in-half-the-time",
+  "q": "When we think a length as one whole, what are we thinking in each half of the time?",
+  "main": false,
+  "theme": "Mind",
+  "short": "The question has no answer, because the length has no halves, except potentially, until it is divided. If we think each half separately, we divide the time too.",
+  "raised": [
+   {
+    "from": "430b6",
+    "to": "430b11",
+    "line": "430b10",
+    "gr": "οὔκουν ἔστιν εἰπεῖν ἐν τῷ ἡμίσει τί ἐνόει ἑκατέρῳ",
+    "en": "It is not possible, then, to tell what part of the line it was apprehending in each half of the time",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "430b10",
+    "to": "430b14",
+    "line": "430b11",
+    "gr": "οὐ γὰρ ἔστιν, ἂν μὴ διαιρεθῇ, ἀλλ’ ἢ δυνάμει",
+    "en": "the object has no actual parts until it has been divided",
+    "says": "There is no half there, except potentially, unless a division is made; thinking the halves apart divides the time with them.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "\"For it is not, unless it is divided, except potentially\" (430b11): what \"it\" is, the half of the length or of the time, is not said. He holds that time and length are divided or undivided alike (430b9-10).",
+  "sure": "medium",
+  "a": null,
+  "b": 143,
+  "differed": "Only B listed it. He mentions the question in order to turn it away, so it is a small one, but he does give the reason why it cannot be answered."
+ },
+ {
+  "id": "how-the-bad-is-known",
+  "q": "How do we know what is bad, or what is black?",
+  "main": false,
+  "theme": "Mind",
+  "short": "In a way, by its contrary. He says no more of how this works, and the words that follow, on what must be in the one who knows, are damaged.",
+  "raised": [
+   {
+    "from": "430b21",
+    "to": "430b23",
+    "line": "430b22",
+    "gr": "οἷον πῶς τὸ κακὸν γνωρίζει ἢ τὸ μέλαν",
+    "en": "e.g. how evil or black is cognized",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "430b20c",
+    "to": "430b23",
+    "line": "430b23",
+    "gr": "τῷ ἐναντίῳ γάρ πως γνωρίζει",
+    "en": "they are cognized, in a sense, by means of their contraries",
+    "says": "They are known in a way by the contrary, much as a point is made known in the way a lack is.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "What \"in a way\" (430b23) comes to, and what the knower must have in it.",
+  "open_words": "No subject is given for \"knows\": it may be mind, or whoever knows. The words \"be in it\" (430b24) are marked by the editor as corrupt; Smith's \"one of the contraries must be in it\" goes beyond what is printed.",
+  "sure": "medium",
+  "a": 144,
+  "b": 144,
+  "differed": "A called it answered in part, B answered. The word \"in a way\" (πως, 430b23) and the damaged line after it settle it for A."
+ },
+ {
+  "id": "something-without-a-contrary",
+  "q": "Is there something that has no contrary, and so knows itself and is separate?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He does not say. He says only that if something has no contrary, it knows itself, is activity, and is separate. He names no such thing.",
+  "raised": [
+   {
+    "from": "430b24",
+    "to": "430b26",
+    "line": "430b24",
+    "gr": "εἰ δέ τινι μηδὲν ἔστιν ἐναντίον",
+    "en": "if there is anything that has no contrary",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "left open",
+  "undecided": "Whether there is such a thing, and what it would be.",
+  "open_words": "εἰ (430b24) can leave it open whether there is such a thing, or bring in a case he takes to be real: \"whatever has no contrary\". The editor brackets \"of the causes\" in 430b25; with those words he would be speaking of a cause that has no contrary.",
+  "sure": "medium",
+  "a": 145,
+  "b": 145,
+  "differed": ""
+ },
+ {
+  "id": "can-mind-think-separate-things",
+  "q": "Can the mind think anything that exists separately, if it is not itself separate from what has size?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He gives no answer. He says that it must be examined later, and this work does not come back to it.",
+  "raised": [
+   {
+    "from": "431b17",
+    "to": "431b19",
+    "line": "431b17",
+    "gr": "ἆρα δ’ ἐνδέχεται τῶν κεχωρισμένων τι νοεῖν ὄντα αὐτὸν μὴ κεχωρισμένον μεγέθους",
+    "en": "Whether it is possible for it while not existing separate from spatial conditions to think anything that is separate",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "undecided": "The whole question. At 432a3-5 he says that nothing, as it seems, exists apart from things with size, and that the objects of thought are in the forms of things perceived; he does not connect this with the question.",
+  "open_words": "\"Not separate from size\" is said of mind. From what \"the separate things\" are separate he does not say; size, or matter, is the likely thing. The clause may mean \"although mind is not separate\" or \"if it is not\".",
+  "sure": "high",
+  "a": 146,
+  "b": 146,
+  "differed": "B worded it as things \"separate from size\". The Greek says that only of mind (431b18-19), so A's wording is kept."
+ },
+ {
+  "id": "how-the-soul-is-all-things",
+  "q": "In what way is the soul all the things there are?",
+  "main": true,
+  "theme": "Mind",
+  "short": "By perceiving and knowing. Its powers are potentially what they perceive and know, and at work they match the actual things. But it has in it the forms, not the things: not the stone, but its form.",
+  "raised": [
+   {
+    "from": "431b20",
+    "to": "431b24",
+    "line": "431b23",
+    "gr": "πῶς δὲ τοῦτο, δεῖ ζητεῖν",
+    "en": "in what way we must inquire",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "431b24",
+    "to": "431b28",
+    "line": "431b26",
+    "gr": "τὸ αἰσθητικὸν καὶ τὸ ἐπιστημονικὸν δυνάμει ταὐτά ἐστι",
+    "en": "the faculties of knowledge and sensation are potentially these objects",
+    "says": "The powers of perceiving and knowing are potentially their objects; potential knowledge and perception answer to potential things, actual to actual.",
+    "part": "part"
+   },
+   {
+    "from": "431b28",
+    "to": "432a3",
+    "line": "431b29",
+    "gr": "οὐ γὰρ ὁ λίθος ἐν τῇ ψυχῇ, ἀλλὰ τὸ εἶδος",
+    "en": "it is not the stone which is present in the soul but its form",
+    "says": "They must be either the things themselves or the forms, and they are not the things.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "He says \"in a way\" (πως, 431b21) all things. The step rests on everything there is being an object either of perception or of thought (431b21-22).",
+  "sure": "high",
+  "a": 147,
+  "b": 147,
+  "differed": ""
+ },
+ {
+  "id": "first-thoughts-and-images",
+  "q": "What makes the first and simplest thoughts different from images?",
+  "main": false,
+  "theme": "Mind",
+  "short": "He does not say what the difference is. He suggests only that not even these thoughts are images, though they do not come without images.",
+  "raised": [
+   {
+    "from": "432a12",
+    "to": "432a13",
+    "line": "432a12",
+    "gr": "τὰ δὲ πρῶτα νοήματα τί διοίσει τοῦ μὴ φαντάσματα εἶναι",
+    "en": "In what will the primary concepts differ from images",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "432a13",
+    "to": "432a14",
+    "line": "432a13",
+    "gr": "ἢ οὐδὲ ταῦτα φαντάσματα, ἀλλ’ οὐκ ἄνευ φαντασμάτων",
+    "en": "or are not even these images, though not without images",
+    "says": "Perhaps not even these are images, though they are not without images.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "left open",
+  "undecided": "In what the difference lies, which is what he asked.",
+  "open_words": "\"The first thoughts\" (432a12) may be the simplest, not yet put together into something true or false, or the ones that come first after perceiving. The reply opens with ἤ, \"or is it that...?\", which makes it a suggestion. Smith's \"neither these nor even our other concepts\" is wider than the Greek printed here, which speaks only of \"these\".",
+  "sure": "medium",
+  "a": 148,
+  "b": 148,
+  "differed": "Both called it answered in part, but both marked the only answer as a leaning, and both said that the difference asked for is never given. The question is \"in what will they differ\" (τί διοίσει), so it stays open."
+ },
+ {
+  "id": "what-moves-the-animal",
+  "q": "What in the soul makes an animal move from place to place?",
+  "main": true,
+  "theme": "What moves animals",
+  "short": "The power of desire. Mind moves an animal only along with desire, while desire can move it even against reasoning. First of all comes the thing desired, which moves without being moved, by being thought or imagined.",
+  "raised": [
+   {
+    "from": "432a17",
+    "to": "432a19",
+    "line": "432a18",
+    "gr": "περὶ δὲ τοῦ κινοῦντος, τί ποτέ ἐστι τῆς ψυχῆς, σκεπτέον",
+    "en": "Let us next consider what it is in the soul which originates movement",
+    "how": "sets as a task"
+   },
+   {
+    "from": "432b7",
+    "to": "432b8",
+    "line": "432b8",
+    "gr": "τί τὸ κινοῦν κατὰ τόπον τὸ ζῷόν ἐστιν",
+    "en": "what that is which originates local movement of the animal",
+    "how": "asks"
+   },
+   {
+    "from": "432b13",
+    "to": "432b14",
+    "line": "432b13",
+    "gr": "τί τὸ κινοῦν τὸ ζῷον τὴν πορευτικὴν κίνησιν, σκεπτέον",
+    "en": "asking what it is that originates forward movement in the animal",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "432b14",
+    "to": "432b26",
+    "line": "432b14",
+    "gr": "ὅτι μὲν οὖν οὐχ ἡ θρεπτικὴ δύναμις, δῆλον",
+    "en": "That it is not the nutritive faculty is obvious",
+    "says": "It is not the power that feeds, nor the power of perceiving: many animals perceive and stay in one place.",
+    "part": "part"
+   },
+   {
+    "from": "432b26",
+    "to": "433a8",
+    "line": "432b26",
+    "gr": "οὐδὲ τὸ λογιστικὸν καὶ ὁ καλούμενος νοῦς ἐστιν ὁ κινῶν",
+    "en": "neither can the calculative faculty or what is called ‘mind’ be the cause of such movement",
+    "says": "It is not the reasoning part or what is called mind; nor is desire in control, since self-controlled people follow mind.",
+    "part": "part"
+   },
+   {
+    "from": "433a9",
+    "to": "433a20",
+    "line": "433a13",
+    "gr": "ἄμφω ἄρα ταῦτα κινητικὰ κατὰ τόπον, νοῦς καὶ ὄρεξις",
+    "en": "Both of these then are capable of originating local movement, mind and appetite",
+    "says": "Both can cause movement, mind being the practical mind, which starts from the thing desired.",
+    "part": "part"
+   },
+   {
+    "from": "433a21",
+    "to": "433b1",
+    "line": "433a21",
+    "gr": "ἓν δή τι τὸ κινοῦν, τὸ ὀρεκτικόν",
+    "en": "That which moves therefore is a single faculty and the faculty of appetite",
+    "says": "What moves is one, the power of desire: mind is not seen to move without desire.",
+    "part": "whole"
+   },
+   {
+    "from": "433b10",
+    "to": "433b18",
+    "line": "433b11",
+    "gr": "πρῶτον δὲ πάντων τὸ ὀρεκτόν· τοῦτο γὰρ κινεῖ οὐ κινούμενον",
+    "en": "first of all is the thing desired, for it moves without being moved",
+    "says": "First of all is the thing desired, the good that can be done; it moves unmoved, by being thought or imagined.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "433b27",
+    "to": "433b30",
+    "line": "433b27",
+    "gr": "ᾗ ὀρεκτικὸν τὸ ζῷον, ταύτῃ αὑτοῦ κινητικόν",
+    "en": "inasmuch as an animal is capable of appetite it is capable of self-movement",
+    "says": "In sum: an animal can move itself insofar as it can desire, and it cannot desire without imagination.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "How this fits his earlier remark that desire is not in control of this movement either (433a6-8), which he does not go back to.",
+  "open_words": "\"Desire\" (ὄρεξις) is wide: wish, which goes with reasoning, is a desire too (433a23-25), so a person who follows reason is also moved by desire. He uses \"what moves\" both of the power of desire (433a21) and of the thing desired (433a27-28); at 433b10-12 he orders the two. Smith's words are the other way round from ours: he has \"appetite\" for ὄρεξις (here \"desire\") and \"desire\" for ἐπιθυμία (here \"appetite\").",
+  "sure": "high",
+  "a": 149,
+  "b": 149,
+  "differed": "They agreed. Neither gave the summing up at 433b27-30."
+ },
+ {
+  "id": "mover-one-part-or-whole-soul",
+  "q": "Is what moves the animal one separate part of the soul, or the whole soul?",
+  "main": false,
+  "theme": "What moves animals",
+  "short": "It is one power of the soul, the one called desire, and so not the whole soul. He does not decide whether it is a separate part, in size or in account.",
+  "raised": [
+   {
+    "from": "432a18",
+    "to": "432a20",
+    "line": "432a19",
+    "gr": "πότερον ἕν τι μόριον αὐτῆς χωριστὸν ὂν ἢ μεγέθει ἢ λόγῳ",
+    "en": "Is it a single part of the soul separate either spatially or in definition",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "432b3",
+    "to": "432b4",
+    "line": "432b3",
+    "gr": "ὃ καὶ λόγῳ καὶ δυνάμει ἕτερον ἂν δόξειεν εἶναι πάντων",
+    "en": "which would seem to be distinct both in definition and in power from all hitherto enumerated",
+    "says": "The part that desires would seem to be different from all the others in account and in power. This comes before desire is named as the mover.",
+    "part": "leans"
+   },
+   {
+    "from": "433a31",
+    "to": "433b1",
+    "line": "433a31",
+    "gr": "ἡ τοιαύτη δύναμις κινεῖ τῆς ψυχῆς, ἡ καλουμένη ὄρεξις",
+    "en": "such a power in the soul as has been described, i.e. that called appetite, originates movement",
+    "says": "A power of the soul, the one called desire, moves.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether this power is a part, and if so whether it is separate in size or only in account.",
+  "open_words": "At 433a31 he says \"power\", not \"part\". What follows (433b1-4) is about \"those who divide the parts of the soul\", so he does not here call the power of desire a part in his own name. Smith's \"appetite\" is our \"desire\" (ὄρεξις).",
+  "sure": "medium",
+  "a": 150,
+  "b": 150,
+  "differed": "A split off \"separate in size or only in account\" as a question of its own; in the Greek it is one clause of this one (432a19-20), as B has it."
+ },
+ {
+  "id": "mover-special-part-or-familiar",
+  "q": "If a part of the soul moves the animal, is it a special part, or one of those usually named?",
+  "main": false,
+  "theme": "What moves animals",
+  "short": "He names the mover as the power of desire, which he had already mentioned. He does not say whether that makes it one of the usual parts or one besides them.",
+  "raised": [
+   {
+    "from": "432a21",
+    "to": "432a22",
+    "line": "432a21",
+    "gr": "πότερον ἴδιόν τι παρὰ τὰ εἰωθότα λέγεσθαι καὶ τὰ εἰρημένα",
+    "en": "is that part different from those usually distinguished or already mentioned by us",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "432b3",
+    "to": "432b7",
+    "line": "432b4",
+    "gr": "ἄτοπον δὴ τὸ τοῦτο διασπᾶν",
+    "en": "It is absurd to break up the last-mentioned faculty",
+    "says": "The part that desires should not be torn up, as it would be among the parts others name.",
+    "part": "leans"
+   },
+   {
+    "from": "433a31",
+    "to": "433b4",
+    "line": "433a31",
+    "gr": "ἡ τοιαύτη δύναμις κινεῖ τῆς ψυχῆς, ἡ καλουμένη ὄρεξις",
+    "en": "such a power in the soul as has been described, i.e. that called appetite, originates movement",
+    "says": "It is the power called desire, which stands in a list beside those of feeding, perceiving, thinking and deliberating.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether the power of desire counts as \"one of these\" or as something besides them.",
+  "open_words": "\"Those already mentioned\" (432a22) may take in the power of desire, which he had named among the powers in Book II (414a31-32), next to a power of moving from place to place; then the answer is \"one of these\". It is not one of the parts in the divisions of others, which split desire up. Smith's \"appetite\" is our \"desire\" (ὄρεξις).",
+  "sure": "medium",
+  "a": 152,
+  "b": 151,
+  "differed": "They agreed on status; they pointed to different lines of the same answer."
+ },
+ {
+  "id": "in-what-sense-parts-of-soul",
+  "q": "In what sense should we speak of parts of the soul?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "He leaves the puzzle open. He shows that the divisions others make fail by their own standard and tear desire apart, but he does not say here how one should speak of parts.",
+  "raised": [
+   {
+    "from": "432a22",
+    "to": "432a24",
+    "line": "432a22",
+    "gr": "ἔχει δὲ ἀπορίαν εὐθὺς πῶς τε δεῖ μόρια λέγειν τῆς ψυχῆς",
+    "en": "The problem at once presents itself, in what sense we are to speak of parts of the soul",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "The soul has a reasoning, a spirited and an appetitive part.",
+    "from": "432a24",
+    "to": "432a28",
+    "line": "432a25",
+    "gr": "λογιστικὸν καὶ θυμικὸν καὶ ἐπιθυμητικόν",
+    "en": "the calculative, the passionate, and the desiderative",
+    "reply": "By the differences they divide by, other parts appear that stand further apart than these.",
+    "reply_line": "432a27",
+    "reply_gr": "καὶ ἄλλα φαίνεται μόρια μείζω διάστασιν ἔχοντα τούτων"
+   },
+   {
+    "who": "others",
+    "said": "The soul has a part with reason and a part without.",
+    "from": "432a26",
+    "to": "432a31",
+    "line": "432a26",
+    "gr": "οἱ δὲ τὸ λόγον ἔχον καὶ τὸ ἄλογον",
+    "en": "or with others the rational and the irrational",
+    "reply": "The part that perceives cannot easily be set down as either.",
+    "reply_line": "432a30",
+    "reply_gr": "ὃ οὔτε ὡς ἄλογον οὔτε ὡς λόγον ἔχον θείη"
+   }
+  ],
+  "answers": [
+   {
+    "from": "413b27",
+    "to": "413b31",
+    "line": "413b29",
+    "gr": "τῷ δὲ λόγῳ ὅτι ἕτερα, φανερόν",
+    "en": "though, of course, distinguishable by definition",
+    "says": "In Book II he had said that the parts other than mind are not separate, but differ in account. He does not bring this to bear on the puzzle here.",
+    "part": "leans"
+   },
+   {
+    "from": "432b3",
+    "to": "432b7",
+    "line": "432b4",
+    "gr": "ἄτοπον δὴ τὸ τοῦτο διασπᾶν",
+    "en": "It is absurd to break up the last-mentioned faculty",
+    "says": "A division that puts some desire in every part is absurd.",
+    "part": "leans"
+   }
+  ],
+  "status": "left open",
+  "undecided": "What makes something a part of the soul, and whether the earlier answer, different in account but not separate, is meant to hold here.",
+  "open_words": "\"If one sets down separate parts\" (432b2) may be the supposition he argues against, or only a condition for the puzzle about imagination.",
+  "sure": "medium",
+  "a": 153,
+  "b": 152,
+  "differed": "They agreed on \"left open\", and both mentioned 413b27-29 without listing it. It is listed here as a leaning: it does say how the parts differ, but he raises the puzzle afresh after it."
+ },
+ {
+  "id": "how-many-parts-of-soul",
+  "q": "How many parts does the soul have?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "He gives no number. In a way the parts seem to be without limit, and not only the two or three that others name. If one divides by powers, there turn out to be very many.",
+  "raised": [
+   {
+    "from": "432a22",
+    "to": "432a24",
+    "line": "432a23",
+    "gr": "πῶς τε δεῖ μόρια λέγειν τῆς ψυχῆς καὶ πόσα",
+    "en": "in what sense we are to speak of parts of the soul, or how many we should distinguish",
+    "how": "puzzle"
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "There are three parts: reasoning, spirited and appetitive.",
+    "from": "432a24",
+    "to": "432a28",
+    "line": "432a24",
+    "gr": "οὐ μόνον ἅ τινες λέγουσι διορίζοντες, λογιστικὸν καὶ θυμικὸν καὶ ἐπιθυμητικόν",
+    "en": "it is not enough to distinguish, with some thinkers, the calculative, the passionate, and the desiderative",
+    "reply": "Other parts appear that stand further apart than these.",
+    "reply_line": "432a27",
+    "reply_gr": "καὶ ἄλλα φαίνεται μόρια μείζω διάστασιν ἔχοντα τούτων"
+   },
+   {
+    "who": "others",
+    "said": "There are two: the part with reason and the part without.",
+    "from": "432a26",
+    "to": "432a28",
+    "line": "432a26",
+    "gr": "οἱ δὲ τὸ λόγον ἔχον καὶ τὸ ἄλογον",
+    "en": "or with others the rational and the irrational",
+    "reply": "The same reply: other parts appear that stand further apart.",
+    "reply_line": "432a27",
+    "reply_gr": "καὶ ἄλλα φαίνεται μόρια μείζω διάστασιν ἔχοντα τούτων"
+   }
+  ],
+  "answers": [
+   {
+    "from": "432a24",
+    "to": "432a31",
+    "line": "432a24",
+    "gr": "τρόπον γάρ τινα ἄπειρα φαίνεται",
+    "en": "For in a sense there is an infinity of parts",
+    "says": "In a way they appear to be unlimited; besides those others name there are the ones that feed, perceive, imagine and desire.",
+    "part": "leans"
+   },
+   {
+    "from": "433b1",
+    "to": "433b4",
+    "line": "433b1",
+    "gr": "ἐὰν κατὰ τὰς δυνάμεις διαιρῶσι καὶ χωρίζωσι, πάμπολλα γίνεται",
+    "en": "if they distinguish and divide in accordance with differences of power, find themselves with a very large number of parts",
+    "says": "For those who divide by powers, the parts turn out to be very many.",
+    "part": "leans"
+   }
+  ],
+  "status": "left open",
+  "undecided": "The number, and whether dividing by powers is the right way to count.",
+  "open_words": "\"In a way unlimited\" (432a24) could be taken as his answer: there is no fixed number. But he says only that they appear so, and as a reason why the matter is a puzzle.",
+  "sure": "medium",
+  "a": 154,
+  "b": 153,
+  "differed": ""
+ },
+ {
+  "id": "imagining-part-same-or-different",
+  "q": "Is the part of the soul that imagines the same as one of the other parts?",
+  "main": false,
+  "theme": "Imagination",
+  "short": "He leaves it open. What it is to be the imagining part differs from all the others, he says; but which of them it is the same as or different from is very puzzling, if one sets down separate parts.",
+  "raised": [
+   {
+    "from": "432a31",
+    "to": "432b3",
+    "line": "432b1",
+    "gr": "τίνι δὲ τούτων ταὐτὸν ἢ ἕτερον ἔχει πολλὴν ἀπορίαν",
+    "en": "it is very hard to say with which of the others it is the same or not the same",
+    "how": "puzzle"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "432a31",
+    "to": "432b1",
+    "line": "432b1",
+    "gr": "ὃ τῷ μὲν εἶναι πάντων ἕτερον",
+    "en": "which is, in its being, different from all",
+    "says": "It is different from all in its being. That leaves room for it to be the same as one of them in another way.",
+    "part": "leans"
+   }
+  ],
+  "status": "left open",
+  "undecided": "Which part, if any, it is the same as.",
+  "open_words": "The puzzle is tied to \"if one sets down separate parts\" (432b2). Without that condition it may not arise in this form.",
+  "sure": "high",
+  "a": 155,
+  "b": 154,
+  "differed": "They agreed on status. A counted \"in its being different from all\" (432b1) as part of an answer, B did not; it is given as a leaning, since the question that follows supposes it."
+ },
+ {
+  "id": "causes-of-breathing-and-sleep",
+  "q": "What causes breathing, and sleep and waking?",
+  "main": false,
+  "theme": "What moves animals",
+  "short": "He gives no answer. In asking what moves an animal he sets these aside: they must be examined later, for they too are very puzzling. This work does not come back to them.",
+  "raised": [
+   {
+    "from": "432b11",
+    "to": "432b13",
+    "line": "432b11",
+    "gr": "περὶ δὲ ἀναπνοῆς καὶ ἐκπνοῆς, καὶ ὕπνου καὶ ἐγρηγόρσεως, ὕστερον ἐπισκεπτέον",
+    "en": "inspiration and expiration, sleep and waking, we must consider later",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "put off",
+  "undecided": "The whole question. What breath is used for, the heat inside and the voice, is told at 420b16-27, but not what sets breathing going.",
+  "open_words": "He says only \"about breathing... and sleep\"; that he is asking for the cause comes from the lines around, which ask what brings about each kind of movement.",
+  "sure": "medium",
+  "a": [
+   156,
+   157
+  ],
+  "b": [
+   155,
+   156
+  ],
+  "differed": "Both readers made two entries of it. It is one sentence, with one reason and one promise, so it is one entry."
+ },
+ {
+  "id": "imagination-a-kind-of-thinking",
+  "q": "Should imagination be counted as a kind of thinking?",
+  "main": false,
+  "theme": "Imagination",
+  "short": "Taken strictly, no: he says that it is different from thought, and animals without thinking have it. But he twice lets it be counted as thinking in a wide sense, and never settles that use.",
+  "raised": [
+   {
+    "from": "433a9",
+    "to": "433a12",
+    "line": "433a9",
+    "gr": "εἴ τις τὴν φαντασίαν τιθείη ὡς νόησίν τινα",
+    "en": "if one may venture to regard imagination as a kind of thinking",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427b14",
+    "to": "427b16",
+    "line": "427b14",
+    "gr": "φαντασία γὰρ ἕτερον καὶ αἰσθήσεως καὶ διανοίας",
+    "en": "For imagination is different from either perceiving or discursive thinking",
+    "says": "Imagination is different both from perceiving and from thinking things through.",
+    "part": "part"
+   },
+   {
+    "from": "427b27",
+    "to": "427b29",
+    "line": "427b28",
+    "gr": "τούτου δὲ τὸ μὲν φαντασία δοκεῖ εἶναι τὸ δὲ ὑπόληψις",
+    "en": "and is held to be in part imagination, in part judgement",
+    "says": "Of thinking, one part is thought to be imagination and the other supposing.",
+    "part": "leans"
+   },
+   {
+    "from": "433a10",
+    "to": "433a12",
+    "line": "433a12",
+    "gr": "οὐ νόησις οὐδὲ λογισμὸς ἔστιν, ἀλλὰ φαντασία",
+    "en": "there is no thinking or calculation but only imagination",
+    "says": "The other animals have no thinking or reasoning, but they have imagination.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether there is a wide sense of \"thinking\" in which imagination truly is a kind of it, or whether he only allows people to say so.",
+  "open_words": "νόησις is used in two widths three lines apart: at 433a10 imagination may be set down as a kind of it, at 433a12 animals that have imagination have none. \"Is thought to be\" (δοκεῖ, 427b28) may report what others think or give his own view.",
+  "sure": "medium",
+  "a": 158,
+  "b": 157,
+  "differed": "A said left open, B answered in part. 427b14-15 and 433a12 flatly set imagination apart from thinking in the strict sense, which settles it for B; what they leave open is the wide sense."
+ },
+ {
+  "id": "bodily-tool-of-desire",
+  "q": "With what bodily tool does desire move the animal?",
+  "main": false,
+  "theme": "What moves animals",
+  "short": "He says that it is something bodily, found where a beginning and an end are the same, as in a hinge joint: one side rests and the movement starts there. The full study he sends elsewhere.",
+  "raised": [
+   {
+    "from": "433b19",
+    "to": "433b21",
+    "line": "433b19",
+    "gr": "ᾧ δὲ κινεῖ ὀργάνῳ ἡ ὄρεξις, ἤδη τοῦτο σωματικόν ἐστιν",
+    "en": "The instrument which appetite employs to produce movement is no longer psychical but bodily",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "433b21",
+    "to": "433b27",
+    "line": "433b21",
+    "gr": "τὸ κινοῦν ὀργανικῶς ὅπου ἀρχὴ καὶ τελευτὴ τὸ αὐτό",
+    "en": "that which is the instrument in the production of movement is to be found where a beginning and an end coincide",
+    "says": "In summary: it is where a beginning and an end are the same, as in a hinge; something must stay still, and the movement starts from there.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Which part of the body it is, and how desire sets it moving.",
+  "open_words": "He says \"where\" a beginning and an end are the same: this tells what sort of place to look for, not what the tool is. It is to be studied \"among the works common to body and soul\" (433b20), which may name another writing or only a kind of subject.",
+  "sure": "medium",
+  "a": 159,
+  "b": 158,
+  "differed": "A called it put off, B answered in part. He does send the study elsewhere (433b20), but then says \"for now, to put it in summary\" (433b21) and gives a short account; that settles it for B."
+ },
+ {
+  "id": "what-moves-incomplete-animals",
+  "q": "What moves the incomplete animals, those that have only touch?",
+  "main": false,
+  "theme": "What moves animals",
+  "short": "He does not say outright. They have pain and pleasure and so must have appetite. Perhaps they have imagination too, but in an indefinite way, just as they move in an indefinite way.",
+  "raised": [
+   {
+    "from": "433b31",
+    "to": "434a2",
+    "line": "433b31",
+    "gr": "Σκεπτέον δὲ καὶ περὶ τῶν ἀτελῶν τί τὸ κινοῦν ἐστιν",
+    "en": "We must consider also in the case of imperfect animals",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "433b27",
+    "to": "433b28",
+    "line": "433b27",
+    "gr": "ᾗ ὀρεκτικὸν τὸ ζῷον, ταύτῃ αὑτοῦ κινητικόν",
+    "en": "inasmuch as an animal is capable of appetite it is capable of self-movement",
+    "says": "Just before, he says of animals in general that they move themselves insofar as they can desire.",
+    "part": "part"
+   },
+   {
+    "from": "434a2",
+    "to": "434a3",
+    "line": "434a3",
+    "gr": "εἰ δὲ ταῦτα, καὶ ἐπιθυμίαν ἀνάγκη",
+    "en": "if they have these they must have desire",
+    "says": "They have pain and pleasure, and so must have appetite.",
+    "part": "part"
+   },
+   {
+    "from": "434a4",
+    "to": "434a5",
+    "line": "434a4",
+    "gr": "ἢ ὥσπερ καὶ κινεῖται ἀορίστως, καὶ ταῦτ’ ἔνεστι μέν, ἀορίστως δ’ ἔνεστιν",
+    "en": "Must not we say that, as their movements are indefinite, they have imagination and desire, but indefinitely",
+    "says": "Perhaps, as they move indefinitely, these are in them too, but indefinitely.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether appetite and an indefinite imagination are what moves them; the parts of that answer are there, but he does not put them together.",
+  "open_words": "\"Indefinitely\" (ἀορίστως, 434a4-5) may mean without a set direction, or without a clear object. \"These\" in 434a5 may be imagination and appetite together, or all that has just been named, pain and pleasure too. Smith's words are the other way round from ours: he has \"appetite\" for ὄρεξις (here \"desire\") and \"desire\" for ἐπιθυμία (here \"appetite\"). The answer opens with ἤ, \"or is it that...?\", so it is a suggestion.",
+  "sure": "medium",
+  "a": 160,
+  "b": 159,
+  "differed": "They agreed on status. Neither listed 433b27-28, just before, which holds of any animal."
+ },
+ {
+  "id": "appetite-in-animals-with-only-touch",
+  "q": "Do animals that have only touch have appetite?",
+  "main": false,
+  "theme": "What moves animals",
+  "short": "Yes, they must. They feel pain and pleasure, and where these are there must be appetite, the desire for what is pleasant.",
+  "raised": [
+   {
+    "from": "433b31",
+    "to": "434a2",
+    "line": "434a1",
+    "gr": "πότερον ἐνδέχεται φαντασίαν ὑπάρχειν τούτοις, ἢ οὔ, καὶ ἐπιθυμίαν",
+    "en": "Can they have imagination or not? or desire",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "414b3",
+    "to": "414b6",
+    "line": "414b5",
+    "gr": "οἷς δὲ ταῦτα, καὶ ἐπιθυμία",
+    "en": "wherever these are present, there is desire",
+    "says": "All animals have touch; what perceives has pleasure and pain, and what has these has appetite.",
+    "part": "whole"
+   },
+   {
+    "from": "434a2",
+    "to": "434a3",
+    "line": "434a3",
+    "gr": "εἰ δὲ ταῦτα, καὶ ἐπιθυμίαν ἀνάγκη",
+    "en": "if they have these they must have desire",
+    "says": "Pain and pleasure are seen to be in them, and then appetite must be too.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "In what way they have it: he adds, as a suggestion, that it is in them \"indefinitely\" (434a5).",
+  "open_words": "Smith's words are the other way round from ours: he has \"appetite\" for ὄρεξις (here \"desire\") and \"desire\" for ἐπιθυμία (here \"appetite\").",
+  "sure": "high",
+  "a": 161,
+  "b": 160,
+  "differed": ""
+ },
+ {
+  "id": "which-belief-moves-us-to-act",
+  "q": "What moves us to act: the general belief, the belief about the case at hand, or both?",
+  "main": false,
+  "theme": "What moves animals",
+  "short": "The belief about the case at hand moves us, on either view he offers. Whether the general belief moves us as well, while staying more at rest, he leaves as an alternative.",
+  "raised": [
+   {
+    "from": "434a16",
+    "to": "434a21",
+    "line": "434a19",
+    "gr": "ἢ δὴ αὕτη κινεῖ ἡ δόξα, οὐχ ἡ καθόλου, ἢ ἄμφω",
+    "en": "either it is this belief that moves, not the general one, or both",
+    "how": "left standing",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "434a16",
+    "to": "434a21",
+    "line": "434a19",
+    "gr": "ἢ δὴ αὕτη κινεῖ ἡ δόξα, οὐχ ἡ καθόλου",
+    "en": "either it is this belief that moves, not the general one",
+    "says": "It is the belief about the particular case that moves, not the general one.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "434a20",
+    "to": "434a21",
+    "line": "434a20",
+    "gr": "ἢ ἄμφω, ἀλλ’ ἡ μὲν ἠρεμοῦσα μᾶλλον, ἡ δ’ οὔ",
+    "en": "or both, but the one more at rest, the other not",
+    "says": "Or both move, the general one more at rest, the other not.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether the general belief has any part in moving us.",
+  "open_words": "The second ἤ (434a20) may be \"or\", which leaves two answers standing, or \"or rather\", which corrects the first and settles on both. Smith takes it the second way.",
+  "sure": "medium",
+  "a": 162,
+  "b": 161,
+  "differed": ""
+ },
+ {
+  "id": "moving-body-without-perception",
+  "q": "Could a body that moves about have a soul, or even a mind, but no perception?",
+  "main": false,
+  "theme": "Perceiving",
+  "short": "No. A body that moves about would perish without perception, since it could not feed itself. And there is no reason why it should lack it: that would be better neither for its soul nor for its body.",
+  "raised": [
+   {
+    "from": "434a32",
+    "to": "434b8",
+    "line": "434b3",
+    "gr": "οὐχ οἷόν τε δὲ σῶμα ἔχειν μὲν ψυχὴν καὶ νοῦν κριτικόν",
+    "en": "it is not possible for a body to have a soul and a discerning mind",
+    "how": "sets as a task",
+    "en_ours": true
+   },
+   {
+    "from": "434b4",
+    "to": "434b7",
+    "line": "434b5",
+    "gr": "διὰ τί γὰρ οὐχ ἕξει",
+    "en": "Why should it not have sensation",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "434a32",
+    "to": "434b2",
+    "line": "434a33",
+    "gr": "μὴ ἔχον αἴσθησιν, φθείροιτο ἂν",
+    "en": "would, if unendowed with sensation, perish",
+    "says": "Without perception it would perish before reaching its end, for how would it feed? Things fixed in place have food where they grow.",
+    "part": "part"
+   },
+   {
+    "from": "434b5",
+    "to": "434b7",
+    "line": "434b6",
+    "gr": "νῦν δ’ οὐδέτερον· ἡ μὲν γὰρ οὐ μᾶλλον νοήσει",
+    "en": "But clearly it would not be better for either",
+    "says": "Lacking it is better for neither: the soul will not think more, nor will the body be any better for it.",
+    "part": "part"
+   },
+   {
+    "from": "434b7",
+    "to": "434b8",
+    "line": "434b7",
+    "gr": "οὐθὲν ἄρα ἔχει ψυχὴν σῶμα μὴ μόνιμον <ὂν> ἄνευ αἰσθήσεως",
+    "en": "Therefore no body which is not stationary has soul without sensation",
+    "says": "So no body that is not fixed in place has a soul without perception.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "He extends the claim to a body that has not come to be (ἀγένητον, 434b5). This may be only for the sake of completeness, or may have real bodies in view; he does not say which.",
+  "sure": "medium",
+  "a": 163,
+  "b": 162,
+  "differed": "B also listed \"how will it be fed?\" (434b1) as a place where the question is raised; it is a step in the proof, so it is given with the answer."
+ },
+ {
+  "id": "animal-body-of-one-element",
+  "q": "Could an animal's body be made of a single element?",
+  "main": false,
+  "theme": "Soul and body",
+  "short": "No. An animal must have touch, and touch cannot belong to a body of one element: organs of the other elements perceive only through something in between, and earth cannot take in hot, cold and the rest.",
+  "raised": [
+   {
+    "from": "434b9",
+    "to": "434b11",
+    "line": "434b9",
+    "gr": "ἀνάγκη τὸ σῶμα εἶναι ἢ ἁπλοῦν ἢ μικτόν",
+    "en": "it must be either simple or compound",
+    "how": "sets as a task"
+   },
+   {
+    "from": "435a11",
+    "to": "435a12",
+    "line": "435a11",
+    "gr": "Ὅτι δ’ οὐχ οἷόν τε ἁπλοῦν εἶναι τὸ τοῦ ζῴου σῶμα",
+    "en": "It is clear that the body of an animal cannot be simple",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "434b10",
+    "to": "434b11",
+    "line": "434b10",
+    "gr": "οὐχ οἷόν τε δὲ ἁπλοῦν· ἁφὴν γὰρ οὐχ ἕξει",
+    "en": "And simple it cannot be; for then it could not have touch",
+    "says": "It cannot be simple, for then it would not have touch, which it must have.",
+    "part": "whole"
+   },
+   {
+    "from": "435a14",
+    "to": "435a20",
+    "line": "435a19",
+    "gr": "ὥστε τῶν μὲν τοιούτων στοιχείων οὐθὲν ἂν εἴη σῶμα τοῦ ζῴου",
+    "en": "Consequently no animal body can consist of these other elements",
+    "says": "The elements other than earth make sense organs that perceive through something else; touch is by contact with the thing itself.",
+    "part": "part"
+   },
+   {
+    "from": "435a20",
+    "to": "435b3",
+    "line": "435b3",
+    "gr": "οὐκ ἔστιν οὔτε γῆς οὔτε ἄλλου τῶν στοιχείων οὐδενός",
+    "en": "cannot consist of earth or of any other single element",
+    "says": "Nor of earth: the organ of touch takes in hot, cold and all that can be touched. That is why we do not feel with bone and hair.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "",
+  "sure": "high",
+  "a": 164,
+  "b": 163,
+  "differed": ""
+ },
+ {
+  "id": "can-an-animal-live-without-touch",
+  "q": "Can an animal live without touch?",
+  "main": true,
+  "theme": "The five senses",
+  "short": "No. Its body meets other bodies, and without touch it could not avoid some things and take others, and would not survive. Touch is the only sense whose loss must bring death.",
+  "raised": [
+   {
+    "from": "434b10",
+    "to": "434b14",
+    "line": "434b10",
+    "gr": "ἔστι δὲ ἀνάγκη ταύτην ἔχειν. τοῦτο δὲ ἐκ τῶνδε δῆλον",
+    "en": "which is indispensable. This is clear from what follows",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "434b11",
+    "to": "434b24",
+    "line": "434b23",
+    "gr": "φανερὸν ὅτι οὐχ οἷόν τε ἄνευ ἁφῆς εἶναι ζῷον",
+    "en": "it is clear that without touch it is impossible for an animal to be",
+    "says": "Meeting things without feeling them, it could not avoid some and take others. So there can be no animal without touch.",
+    "part": "whole"
+   },
+   {
+    "from": "435b4",
+    "to": "435b7",
+    "line": "435b4",
+    "gr": "ἀνάγκη μόνης ταύτης στερισκόμενα τῆς αἰσθήσεως τὰ ζῷα ἀποθνήσκειν",
+    "en": "the loss of this one sense alone must bring about the death of an animal",
+    "says": "This is the only sense whose loss must bring death: only animals have it, and it is the only one they must have.",
+    "part": "whole"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "",
+  "sure": "high",
+  "a": 165,
+  "b": null,
+  "differed": "Only A listed it. He does not put it as a question, but he announces a proof (434b11, \"this is clear from the following\"), carries it through, and comes back to it in the last chapter (435b4-19)."
+ }
+]

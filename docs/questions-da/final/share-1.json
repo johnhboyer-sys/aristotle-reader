@@ -1,0 +1,1468 @@
+[
+ {
+  "id": "what-is-soul",
+  "q": "What is the soul?",
+  "main": true,
+  "theme": "What the soul is",
+  "short": "It is the form of a living body: the first actuality of a natural body that has organs, as knowledge is an actuality even when it is not in use. He says this in general, for every soul.",
+  "raised": [
+   {
+    "from": "402a7",
+    "to": "402a8",
+    "line": "402a7",
+    "gr": "ἐπιζητοῦμεν δὲ θεωρῆσαι καὶ γνῶναι τήν τε φύσιν αὐτῆς καὶ τὴν οὐσίαν",
+    "en": "Our aim is to grasp and understand, first its essential nature",
+    "how": "sets as a task"
+   },
+   {
+    "from": "412a3",
+    "to": "412a6",
+    "line": "412a5",
+    "gr": "διορίσαι τί ἐστι ψυχὴ καὶ τίς ἂν εἴη κοινότατος λόγος αὐτῆς",
+    "en": "to give a precise answer to the question, What is soul?",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [
+   {
+    "who": "Democritus",
+    "said": "The soul is a kind of fire and hot, made of round atoms that are always moving.",
+    "from": "403b31",
+    "to": "404a9",
+    "line": "404a1",
+    "gr": "πῦρ τι καὶ θερμόν φησιν αὐτὴν εἶναι",
+    "en": "to say that soul is a sort of fire or hot substance",
+    "reply": "The soul does not appear to move the animal in this way, but by some choice and thinking.",
+    "reply_line": "406b24",
+    "reply_gr": "ὅλως δ’ οὐχ οὕτω φαίνεται κινεῖν ἡ ψυχὴ"
+   },
+   {
+    "who": "those who say it moves itself",
+    "said": "The soul is what moves itself.",
+    "from": "404a20",
+    "to": "404a25",
+    "line": "404a21",
+    "gr": "λέγουσι τὴν ψυχὴν τὸ αὑτὸ κινοῦν",
+    "en": "those who define soul as that which moves itself",
+    "reply": "Perhaps this is not only false: it is impossible that movement should belong to the soul.",
+    "reply_line": "406a2",
+    "reply_gr": "ἕν τι τῶν ἀδυνάτων τὸ ὑπάρχειν αὐτῇ κίνησιν"
+   },
+   {
+    "who": "those who looked to knowing and perceiving, Empedocles and Plato in the Timaeus among them",
+    "said": "The soul is the principles of things, or is made from them, because like is known by like.",
+    "from": "404b8",
+    "to": "404b18",
+    "line": "404b9",
+    "gr": "οὗτοι δὲ λέγουσι τὴν ψυχὴν τὰς ἀρχάς",
+    "en": "identify soul with the principle or principles of Nature",
+    "reply": "Knowing does not belong to the soul because it is made from the elements.",
+    "reply_line": "411a24",
+    "reply_gr": "οὔτε τὸ γινώσκειν ὑπάρχει τῇ ψυχῇ διὰ τὸ ἐκ τῶν στοιχείων εἶναι"
+   },
+   {
+    "who": "supporters of a view he leaves unnamed",
+    "said": "The soul is a kind of harmony, since the body is put together from contraries.",
+    "from": "407b27",
+    "to": "407b32",
+    "line": "407b30",
+    "gr": "ἁρμονίαν γάρ τινα αὐτὴν λέγουσι",
+    "en": "Its supporters say that the soul is a kind of harmony",
+    "reply": "The soul cannot be a harmony.",
+    "reply_line": "408a29",
+    "reply_gr": "οὔθ’ ἁρμονίαν οἷόν τ’ εἶναι τὴν ψυχὴν"
+   },
+   {
+    "who": "those who think it is neither without body nor a body",
+    "said": "The soul is not without body, and is not itself a body.",
+    "from": "414a19",
+    "to": "414a22",
+    "line": "414a19",
+    "gr": "οἷς δοκεῖ μήτ’ ἄνευ σώματος εἶναι μήτε σῶμά τι ἡ ψυχή",
+    "en": "that the soul cannot be without a body, while it cannot be a body",
+    "reply": "They judge well: it is not a body but something of a body.",
+    "reply_line": "414a20",
+    "reply_gr": "σῶμα μὲν γὰρ οὐκ ἔστι, σώματος δέ τι"
+   }
+  ],
+  "answers": [
+   {
+    "from": "412a16",
+    "to": "412a28",
+    "line": "412a27",
+    "gr": "διὸ ἡ ψυχή ἐστιν ἐντελέχεια ἡ πρώτη σώματος φυσικοῦ δυνάμει ζωὴν ἔχοντος",
+    "en": "That is why the soul is the first grade of actuality of a natural body having life potentially in it",
+    "says": "It is the form of a natural body able to live, and so its first actuality: like knowledge one has, not knowledge in use.",
+    "part": "whole"
+   },
+   {
+    "from": "412b4",
+    "to": "412b6",
+    "line": "412b5",
+    "gr": "εἴη ἂν ἐντελέχεια ἡ πρώτη σώματος φυσικοῦ ὀργανικοῦ",
+    "en": "we must describe it as the first grade of actuality of a natural organized body",
+    "says": "If something common to every soul has to be said, it is the first actuality of a natural body with organs.",
+    "part": "whole"
+   },
+   {
+    "from": "412b10",
+    "to": "412b17",
+    "line": "412b10",
+    "gr": "καθόλου μὲν οὖν εἴρηται τί ἐστιν ἡ ψυχή",
+    "en": "so it has been said in general what the soul is",
+    "says": "He declares the general question answered: the soul is what it is to be for a body of this sort.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "413b11",
+    "to": "413b13",
+    "line": "413b11",
+    "gr": "ἐστὶν ἡ ψυχὴ τῶν εἰρημένων τούτων ἀρχὴ καὶ τούτοις ὥρισται",
+    "en": "soul is the source of these phenomena and is characterized by them",
+    "says": "It is the source of feeding, perceiving, thinking and movement, and is marked out by them.",
+    "part": "part"
+   },
+   {
+    "from": "414a12",
+    "to": "414a19",
+    "line": "414a13",
+    "gr": "ὥστε λόγος τις ἂν εἴη καὶ εἶδος, ἀλλ’ οὐχ ὕλη",
+    "en": "so it would be an account of some sort and a form, but not matter",
+    "says": "He reaches the same result again from another side: the soul is that by which, first of all, we live, perceive and think.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "He calls this an outline (413a9); the account proper to each kind of soul still has to be sought (414b32), and he says it is unclear whether the soul is the body's actuality as a sailor is of a ship (413a8).",
+  "open_words": "'First actuality' (ἐντελέχεια ἡ πρώτη) can also be rendered 'first fulfilment'; he explains it only by the likeness to having knowledge without using it. 'Potentially having life' (δυνάμει ζωὴν ἔχοντος) sounds like a body not yet alive, but at 412b25 he says that he means the body that has its soul.",
+  "sure": "medium",
+  "a": 0,
+  "b": 0,
+  "differed": "Both call it answered. B also lists 413a12, where he goes over the soul a second time; that asks for an account that shows the cause, a further question, so it is left out here. A counted 402a23 as a place where this is asked; it is used for the question what kind of being the soul is."
+ },
+ {
+  "id": "what-belongs-to-soul",
+  "q": "Besides what it is, what belongs to the soul, either to itself or, through it, to living things?",
+  "main": false,
+  "theme": "What the soul is",
+  "short": "He names what belongs to the soul or comes about by it: knowing, perceiving, desiring, movement, growth. He never sorts the whole list into what is the soul's own and what belongs to the animal.",
+  "raised": [
+   {
+    "from": "402a7",
+    "to": "402a10",
+    "line": "402a8",
+    "gr": "εἶθ’ ὅσα συμβέβηκε περὶ αὐτήν",
+    "en": "and secondly its properties",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "411a26",
+    "to": "411a30",
+    "line": "411a26",
+    "gr": "ἐπεὶ δὲ τὸ γινώσκειν τῆς ψυχῆς ἐστὶ καὶ τὸ αἰσθάνεσθαί τε",
+    "en": "But since knowing belongs to the soul, and perceiving",
+    "says": "Knowing, perceiving, believing and desiring belong to the soul; animals' movement from place to place, and growth and decay, come about by it.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "403a16",
+    "to": "403a25",
+    "line": "403a16",
+    "gr": "ἔοικε δὲ καὶ τὰ τῆς ψυχῆς πάθη πάντα εἶναι μετὰ σώματος",
+    "en": "It therefore seems that all the affections of soul involve a body",
+    "says": "All the affections of the soul seem to be with body; the ones he lists are emotions.",
+    "part": "part"
+   },
+   {
+    "from": "408b25",
+    "to": "408b29",
+    "line": "408b25",
+    "gr": "τὸ δὲ διανοεῖσθαι καὶ φιλεῖν ἢ μισεῖν οὐκ ἔστιν ἐκείνου πάθη",
+    "en": "Thinking, loving, and hating are affections not of mind",
+    "says": "Thinking things through, loving and hating belong not to mind but to the one who has mind.",
+    "part": "part"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Which of these are the soul's own and which belong to the animal through the soul; he never comes back to the task in these words.",
+  "open_words": "'What belongs to it' (ὅσα συμβέβηκε περὶ αὐτήν) may mean only what follows from its being, or everything true of it. If all he says of the powers in Books II and III counts, the task is carried much further than these places show.",
+  "sure": "low",
+  "a": 1,
+  "b": 1,
+  "differed": "A: left open. B: answered in part. Settled for B's status, but on words neither cited: 411a26-30, where he says in his own voice what belongs to the soul."
+ },
+ {
+  "id": "one-method",
+  "q": "Is there one single method for finding out what anything is?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "He gives no answer. If there is one, it has to be looked for; if there is not, the work is harder, since the way must be found for each thing. He does not say which holds.",
+  "raised": [
+   {
+    "from": "402a11",
+    "to": "402a18",
+    "line": "402a13",
+    "gr": "τάχ’ ἄν τῳ δόξειε μία τις εἶναι μέθοδος κατὰ πάντων",
+    "en": "it might be supposed that there was some single method of inquiry applicable to all objects",
+    "how": "left standing"
+   },
+   {
+    "from": "402a16",
+    "to": "402a18",
+    "line": "402a16",
+    "gr": "εἰ δὲ μὴ ἔστι μία τις καὶ κοινὴ μέθοδος",
+    "en": "if there is no such single and general method",
+    "how": "left standing"
+   }
+  ],
+  "views": [
+   {
+    "who": "someone (it might be thought)",
+    "said": "There is one method for what things are, as demonstration is one for the properties that belong to them.",
+    "from": "402a11",
+    "to": "402a16",
+    "line": "402a13",
+    "gr": "τάχ’ ἄν τῳ δόξειε μία τις εἶναι μέθοδος",
+    "en": "it might be supposed that there was some single method of inquiry",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [],
+  "status": "left open",
+  "undecided": "Whether there is one common method.",
+  "open_words": "",
+  "sure": "high",
+  "a": 2,
+  "b": 2,
+  "differed": ""
+ },
+ {
+  "id": "which-method",
+  "q": "If no one method fits everything, how do we find what a thing is: by demonstration, by division, or otherwise?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "He gives no answer. He says that the way has to be found for each thing, names demonstration and division as examples, and chooses neither.",
+  "raised": [
+   {
+    "from": "402a16",
+    "to": "402a22",
+    "line": "402a18",
+    "gr": "δεήσει γὰρ λαβεῖν περὶ ἕκαστον τίς ὁ τρόπος",
+    "en": "in the case of each different subject we shall have to determine the appropriate process of investigation",
+    "how": "left standing"
+   },
+   {
+    "from": "402a19",
+    "to": "402a20",
+    "line": "402a19",
+    "gr": "πότερον ἀπόδειξίς ἐστιν ἢ διαίρεσις ἢ καί τις ἄλλη μέθοδος",
+    "en": "that the process is demonstration or division, or some other known method",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "402b16",
+    "to": "402b25",
+    "line": "402b21",
+    "gr": "τὰ συμβεβηκότα συμβάλλεται μέγα μέρος πρὸς τὸ εἰδέναι τὸ τί ἐστιν",
+    "en": "the attributes contribute a great part to knowing what a thing is",
+    "says": "Knowing what belongs to a thing helps greatly toward knowing what it is. He does not say that this is the method asked for.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "left open",
+  "undecided": "Which method finds out what the soul is, or what anything is.",
+  "open_words": "",
+  "sure": "high",
+  "a": 3,
+  "b": 3,
+  "differed": "Both leave it open. A mentioned 402b21 in passing; it is given here as the nearest thing to an answer, and no more than that."
+ },
+ {
+  "id": "starting-points",
+  "q": "From what starting points should one look for what a thing is?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "In general he says only that different subjects have different starting points. For the soul he later says where he starts: from what is less clear but more evident, that what has soul is alive.",
+  "raised": [
+   {
+    "from": "402a19",
+    "to": "402a22",
+    "line": "402a20",
+    "gr": "ἔτι πολλὰς ἀπορίας ἔχει καὶ πλάνας, ἐκ τίνων δεῖ ζητεῖν",
+    "en": "there are still many puzzles and ways to go astray: from what things should one inquire?",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "413a11",
+    "to": "413a16",
+    "line": "413a11",
+    "gr": "ἐκ τῶν ἀσαφῶν μὲν φανερωτέρων δὲ γίνεται τὸ σαφὲς",
+    "en": "out of what is unclear but more evident comes what is clear",
+    "says": "What is clear comes out of what is unclear but more evident, and one should try to go over the soul again in that way.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "413a20",
+    "to": "413a22",
+    "line": "413a20",
+    "gr": "ἀρχὴν λαβόντες τῆς σκέψεως, διωρίσθαι τὸ ἔμψυχον τοῦ ἀψύχου τῷ ζῆν",
+    "en": "taking as a start of the inquiry that what has soul is marked off from what has none by living",
+    "says": "He takes as his start that what has soul differs from what has none by being alive.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "403b24",
+    "to": "403b27",
+    "line": "403b24",
+    "gr": "ἀρχὴ δὲ τῆς ζητήσεως προθέσθαι τὰ μάλιστα δοκοῦνθ’ ὑπάρχειν αὐτῇ",
+    "en": "The starting-point of our inquiry is an exposition of those characteristics which have chiefly been held to belong to soul",
+    "says": "Before going through earlier views, he begins from what is most thought to belong to the soul by nature.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "What the starting points are in other subjects, and whether what he starts from in the case of the soul is meant as the answer to this puzzle; he does not say so.",
+  "open_words": "'From what things' (ἐκ τίνων) may ask for the first principles of a subject, as the example of numbers and planes suggests, or simply for a place to begin. On the first reading the question is left open.",
+  "sure": "low",
+  "a": 4,
+  "b": 4,
+  "differed": "Both say answered in part, but B alone gave 415a20 (the objects come first) as an answer. That settles the order in which to study the powers, a separate question, so it is dropped."
+ },
+ {
+  "id": "kind-of-being",
+  "q": "What kind of being is the soul: a substance, a quality, a quantity, or something else?",
+  "main": true,
+  "theme": "What the soul is",
+  "short": "It is a substance. Of the three things called substance (matter, form, and the two together) it is the form, not the matter: the form of a living body.",
+  "raised": [
+   {
+    "from": "402a23",
+    "to": "402a25",
+    "line": "402a24",
+    "gr": "πότερον τόδε τι καὶ οὐσία ἢ ποιὸν ἢ ποσόν",
+    "en": "whether it is a this and a substance, or a quality, or a quantity",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "412a16",
+    "to": "412a21",
+    "line": "412a19",
+    "gr": "ἀναγκαῖον ἄρα τὴν ψυχὴν οὐσίαν εἶναι ὡς εἶδος σώματος φυσικοῦ",
+    "en": "Hence the soul must be a substance in the sense of the form of a natural body",
+    "says": "It must be substance, as the form of a natural body that potentially has life.",
+    "part": "whole"
+   },
+   {
+    "from": "412b10",
+    "to": "412b11",
+    "line": "412b10",
+    "gr": "οὐσία γὰρ ἡ κατὰ τὸν λόγον",
+    "en": "for it is substance in the sense of the account",
+    "says": "It is substance in the sense of the account, not of the material.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "414a12",
+    "to": "414a19",
+    "line": "414a13",
+    "gr": "ὥστε λόγος τις ἂν εἴη καὶ εἶδος, ἀλλ’ οὐχ ὕλη",
+    "en": "so it would be an account of some sort and a form, but not matter",
+    "says": "Substance is said in three ways, as form, as matter and as both together; the soul is form.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "He asked whether it is a substance and \"a this\"; he never says in so many words that the soul is a this.",
+  "open_words": "'A this' (τόδε τι): at 412a8 the form is that by which a thing is called a this. That may make the soul itself a this, or only what makes the living thing one.",
+  "sure": "high",
+  "a": 5,
+  "b": 5,
+  "differed": ""
+ },
+ {
+  "id": "potential-or-actual",
+  "q": "Is the soul something only potential, or is it rather an actuality?",
+  "main": false,
+  "theme": "What the soul is",
+  "short": "It is an actuality, in the first of two senses: as knowledge is in someone who has it but is not using it. That is why the soul is there in sleep as well as in waking.",
+  "raised": [
+   {
+    "from": "402a25",
+    "to": "402b1",
+    "line": "402a25",
+    "gr": "πότερον τῶν ἐν δυνάμει ὄντων ἢ μᾶλλον ἐντελέχειά τις",
+    "en": "does soul belong to the class of potential existents, or is it not rather an actuality?",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "412a21",
+    "to": "412a28",
+    "line": "412a27",
+    "gr": "διὸ ἡ ψυχή ἐστιν ἐντελέχεια ἡ πρώτη σώματος φυσικοῦ",
+    "en": "That is why the soul is the first grade of actuality of a natural body",
+    "says": "It is actuality as knowledge is, not as the use of knowledge is; sleep and waking both require that the soul be there.",
+    "part": "whole"
+   },
+   {
+    "from": "414a16",
+    "to": "414a19",
+    "line": "414a18",
+    "gr": "οὐ τὸ σῶμά ἐστιν ἐντελέχεια ψυχῆς, ἀλλ’ αὕτη σώματός τινος",
+    "en": "the body cannot be the actuality of the soul; it is the soul which is the actuality of a certain kind of body",
+    "says": "Matter is potentiality and form actuality; the soul is the actuality of some body, not the body of the soul.",
+    "part": "whole"
+   },
+   {
+    "from": "412b27",
+    "to": "413a3",
+    "line": "413a1",
+    "gr": "ὡς δ’ ἡ ὄψις καὶ ἡ δύναμις τοῦ ὀργάνου, ἡ ψυχή",
+    "en": "the soul is actuality in the sense corresponding to the power of sight and the power in the tool",
+    "says": "It is an actuality in the way sight and the power of a tool are, not in the way seeing and cutting are.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "'First actuality': it is an actuality of the body, yet he compares it with a power (413a1). So one can say that it is a power when set beside its use.",
+  "sure": "high",
+  "a": 6,
+  "b": 6,
+  "differed": "No difference on the answer. B alone noticed 413a1, where the soul is compared with a power; it is added."
+ },
+ {
+  "id": "soul-parts",
+  "q": "Does the soul have parts?",
+  "main": true,
+  "theme": "Parts and powers",
+  "short": "In a way. He goes on speaking of its parts and says that they differ in account. Except perhaps for mind, he denies that they can exist apart. In what sense they are parts remains a puzzle.",
+  "raised": [
+   {
+    "from": "402b1",
+    "to": "402b1",
+    "line": "402b1",
+    "gr": "σκεπτέον δὲ καὶ εἰ μεριστὴ ἢ ἀμερής",
+    "en": "We must consider also whether soul is divisible or is without parts",
+    "how": "sets as a task"
+   },
+   {
+    "from": "413a4",
+    "to": "413a5",
+    "line": "413a5",
+    "gr": "εἰ μεριστὴ πέφυκεν",
+    "en": "if it is of a nature to have parts",
+    "how": "left standing",
+    "en_ours": true
+   }
+  ],
+  "views": [
+   {
+    "who": "some people",
+    "said": "The soul has parts: one thinks with one of them and desires with another.",
+    "from": "411b5",
+    "to": "411b14",
+    "line": "411b5",
+    "gr": "λέγουσι δή τινες μεριστὴν αὐτήν, καὶ ἄλλῳ μὲν νοεῖν ἄλλῳ δὲ ἐπιθυμεῖν",
+    "en": "Some hold that the soul is divisible, and that one part thinks, another desires",
+    "reply": "What then holds the soul together, if it is by nature divided?",
+    "reply_line": "411b6",
+    "reply_gr": "τί οὖν δή ποτε συνέχει τὴν ψυχήν, εἰ μεριστὴ πέφυκεν"
+   },
+   {
+    "who": "some who mark off its parts",
+    "said": "The parts are the reasoning, the spirited and the desiring; or, for others, what has reason and what has none.",
+    "from": "432a24",
+    "to": "432a31",
+    "line": "432a24",
+    "gr": "ἅ τινες λέγουσι διορίζοντες, λογιστικὸν καὶ θυμικὸν καὶ ἐπιθυμητικόν",
+    "en": "with some thinkers, the calculative, the passionate, and the desiderative",
+    "reply": "By the differences they use, other parts appear that stand further apart than these.",
+    "reply_line": "432a27",
+    "reply_gr": "καὶ ἄλλα φαίνεται μόρια μείζω διάστασιν ἔχοντα τούτων"
+   }
+  ],
+  "answers": [
+   {
+    "from": "413b27",
+    "to": "413b32",
+    "line": "413b28",
+    "gr": "φανερὸν ἐκ τούτων ὅτι οὐκ ἔστι χωριστά, καθάπερ τινές φασιν",
+    "en": "it is plain from this that they are not separable, as some say",
+    "says": "The parts other than mind cannot exist apart, as some say they do, but it is plain that they differ in account.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "411b24",
+    "to": "411b27",
+    "line": "411b27",
+    "gr": "τῇ δ’ ὅλῃ ψυχῇ ὡς οὐ διαιρετῇ οὔσῃ",
+    "en": "and to the whole soul as not being divisible",
+    "says": "When a plant or insect is cut, all the parts of the soul are in each piece; the whole soul is spoken of as not divisible.",
+    "part": "leans",
+    "en_ours": true
+   },
+   {
+    "from": "411b9",
+    "to": "411b14",
+    "line": "411b11",
+    "gr": "διὰ τί οὐκ εὐθέως καὶ ἡ ψυχὴ ἕν",
+    "en": "why not at once admit that ‘the soul’ is one?",
+    "says": "Whatever holds a divided soul together would itself be the soul. If that is one, why not say straight away that the soul is one?",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "In what sense to speak of parts of the soul, and how many there are; at 432a22 he still calls this a puzzle.",
+  "open_words": "'Having parts' and 'divisible' are one Greek word (μεριστή): he can deny that the soul can be cut up and still speak of its parts. At 411b27 the Greek printed here says 'not divisible', where Smith has 'divisible'; and ὡς there can be 'since it is not' or 'as if it were not'. That the parts are 'not separable' (413b28) sits beside 413a31, where the power to feed can be apart from the others, as in plants.",
+  "sure": "medium",
+  "a": 7,
+  "b": 7,
+  "differed": "Same status. B took 411b24-27 as part of the answer, A as a leaning only; settled for A, because ὡς leaves open how far he asserts it and the passage is about creatures that are cut."
+ },
+ {
+  "id": "same-kind",
+  "q": "Is all soul of the same kind?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "What he says points to no. He speaks of several souls, that of a plant, a beast or a human being, and says that one must ask of each what it is. He never says no outright.",
+  "raised": [
+   {
+    "from": "402b1",
+    "to": "402b2",
+    "line": "402b1",
+    "gr": "καὶ πότερον ὁμοειδὴς ἅπασα ψυχὴ ἢ οὔ",
+    "en": "and whether all soul is of the same kind or not",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "414b20",
+    "to": "414b28",
+    "line": "414b22",
+    "gr": "οὔτ’ ἐνταῦθα ψυχὴ παρὰ τὰς εἰρημένας",
+    "en": "so here there is no soul apart from the forms of soul just enumerated",
+    "says": "As there is no figure besides the triangle and those that follow it, there is no soul besides the ones he has named.",
+    "part": "part"
+   },
+   {
+    "from": "414b32",
+    "to": "414b33",
+    "line": "414b32",
+    "gr": "ὥστε καθ’ ἕκαστον ζητητέον, τίς ἑκάστου ψυχή",
+    "en": "Hence we must ask in the case of each order of living things, What is its soul",
+    "says": "One must ask in each case what the soul is, for instance of a plant, and of a human being or a beast.",
+    "part": "part"
+   },
+   {
+    "from": "413b16",
+    "to": "413b22",
+    "line": "413b19",
+    "gr": "οὕτως ὁρῶμεν καὶ περὶ ἑτέρας διαφορὰς τῆς ψυχῆς συμβαῖνον",
+    "en": "so we notice a similar result in other varieties of soul",
+    "says": "After plants he turns to insects as showing other varieties, or differences, of soul.",
+    "part": "leans"
+   },
+   {
+    "from": "413b24",
+    "to": "413b27",
+    "line": "413b25",
+    "gr": "ἔοικε ψυχῆς γένος ἕτερον εἶναι",
+    "en": "it seems to be a widely different kind of soul",
+    "says": "Mind seems to be another kind of soul; he adds that nothing is clear about it yet.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "He never says in words that souls differ in kind, nor how they do.",
+  "open_words": "'Of the same kind' (ὁμοειδής) is one word for having one and the same form. Souls that stand in a series, each containing the one before it, might or might not count as that.",
+  "sure": "medium",
+  "a": 8,
+  "b": 8,
+  "differed": "Same status. B gave 411b19-22 as an answer: the pieces of one cut plant or insect have a soul the same in kind. That is about pieces of one living thing, so it is dropped. A gave 411b27-30, that what is in plants seems to be a sort of soul; it does not say that it is a different kind, so it is dropped too. 413b19, which neither had, is added as a leaning."
+ },
+ {
+  "id": "species-or-genus",
+  "q": "If souls are not all of one kind, do they differ in species or in genus?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "He gives no answer. Two phrases come near it: one speaks of the account that fits the \"indivisible species\", and one says that mind seems to be \"another genus\" of soul.",
+  "raised": [
+   {
+    "from": "402b2",
+    "to": "402b3",
+    "line": "402b2",
+    "gr": "εἰ δὲ μὴ ὁμοειδής, πότερον εἴδει διαφέρουσα ἢ γένει",
+    "en": "if not homogeneous, whether its various forms are different specifically or generically",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "414b25",
+    "to": "414b28",
+    "line": "414b27",
+    "gr": "οὐδὲ κατὰ τὸ οἰκεῖον καὶ ἄτομον εἶδος",
+    "en": "nor according to the proper and indivisible species",
+    "says": "It is absurd to seek a common account that does not fit the proper, indivisible species. This suggests species of soul.",
+    "part": "leans",
+    "en_ours": true
+   },
+   {
+    "from": "413b24",
+    "to": "413b27",
+    "line": "413b25",
+    "gr": "ἔοικε ψυχῆς γένος ἕτερον εἶναι",
+    "en": "it seems to be another genus of soul",
+    "says": "Mind seems to be another kind, or genus, of soul. This is tentative, and about mind alone.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "left open",
+  "undecided": "Whether the difference between souls is one of species or of genus.",
+  "open_words": "γένος at 413b26 may be 'genus' in the strict sense or loosely 'sort'. εἶδος at 414b27 may be 'species' or 'form'.",
+  "sure": "medium",
+  "a": 9,
+  "b": 9,
+  "differed": "Both leave it open and cite 413b25. 414b27, which neither cited, is added as a leaning the other way."
+ },
+ {
+  "id": "one-account",
+  "q": "Is there one account of soul, or a different one for each kind of living thing?",
+  "main": false,
+  "theme": "What the soul is",
+  "short": "There can be one account only as there is one of figure: it fits every soul but is proper to none. So one must ask what the soul of each living thing is.",
+  "raised": [
+   {
+    "from": "402b5",
+    "to": "402b8",
+    "line": "402b5",
+    "gr": "πότερον εἷς ὁ λόγος αὐτῆς ἐστι, καθάπερ ζῴου, ἢ καθ’ ἕκαστον ἕτερος",
+    "en": "whether its account is one, as that of animal is, or a different one for each",
+    "how": "sets as a task",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "414b20",
+    "to": "414b28",
+    "line": "414b20",
+    "gr": "τὸν αὐτὸν τρόπον εἷς ἂν εἴη λόγος ψυχῆς τε καὶ σχήματος",
+    "en": "a single definition can be given of soul only in the same sense as one can be given of figure",
+    "says": "One common account can be given, as of figure. It will fit all souls and be proper to none.",
+    "part": "whole"
+   },
+   {
+    "from": "414b32",
+    "to": "414b33",
+    "line": "414b32",
+    "gr": "ὥστε καθ’ ἕκαστον ζητητέον, τίς ἑκάστου ψυχή",
+    "en": "Hence we must ask in the case of each order of living things, What is its soul",
+    "says": "So one must seek in each case what the soul of that thing is.",
+    "part": "part"
+   },
+   {
+    "from": "415a12",
+    "to": "415a13",
+    "line": "415a12",
+    "gr": "ὁ περὶ τούτων ἑκάστου λόγος, οὗτος οἰκειότατος καὶ περὶ ψυχῆς",
+    "en": "the account of each of these is also the most fitting account of soul",
+    "says": "The account of each of the powers is also the most fitting account of soul.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "412b4",
+    "to": "412b6",
+    "line": "412b4",
+    "gr": "εἰ δή τι κοινὸν ἐπὶ πάσης ψυχῆς δεῖ λέγειν",
+    "en": "if something common has to be said for every soul",
+    "says": "He gives a common account himself, under an \"if\": the first actuality of a natural body with organs.",
+    "part": "part",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "He says when asking that \"animal\" taken universally is either nothing or something later; which of the two it is, he does not decide.",
+  "open_words": "'It is absurd to seek the common account' (414b25): absurd to seek it at all, or absurd to seek it while leaving aside the account proper to each kind. The words 'leaving aside such an account' (ἀφέντας τὸν τοιοῦτον) favor the second; Smith's English does not make this clear.",
+  "sure": "medium",
+  "a": 10,
+  "b": [
+   10,
+   11
+  ],
+  "differed": "B alone gave the common account at 412b4 as part of the answer; kept. B also had a separate entry on whether the universal animal is nothing or something later; it is a remark within this question and is joined to it."
+ },
+ {
+  "id": "souls-or-parts",
+  "q": "Is each power, such as feeding or perceiving, a soul of its own, or a part of one soul?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "He goes on to call the powers other than mind parts of the soul. Mind, he says, seems to be another kind of soul. He never answers in so many words, and he also speaks of \"the feeding soul\".",
+  "raised": [
+   {
+    "from": "402b9",
+    "to": "402b10",
+    "line": "402b9",
+    "gr": "εἰ μὴ πολλαὶ ψυχαὶ ἀλλὰ μόρια",
+    "en": "if what exists is not a plurality of souls, but a plurality of parts of one soul",
+    "how": "left standing"
+   },
+   {
+    "from": "413b13",
+    "to": "413b16",
+    "line": "413b13",
+    "gr": "πότερον δὲ τούτων ἕκαστόν ἐστι ψυχὴ ἢ μόριον ψυχῆς",
+    "en": "Is each of these a soul or a part of a soul?",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "413b27",
+    "to": "413b29",
+    "line": "413b27",
+    "gr": "τὰ δὲ λοιπὰ μόρια τῆς ψυχῆς",
+    "en": "All the other parts of soul",
+    "says": "He calls the powers other than mind \"the remaining parts of the soul\".",
+    "part": "part"
+   },
+   {
+    "from": "413b7",
+    "to": "413b8",
+    "line": "413b7",
+    "gr": "θρεπτικὸν δὲ λέγομεν τὸ τοιοῦτον μόριον τῆς ψυχῆς",
+    "en": "we call feeding that part of the soul",
+    "says": "What feeds is the part of the soul in which plants too share.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "413b24",
+    "to": "413b27",
+    "line": "413b25",
+    "gr": "ἔοικε ψυχῆς γένος ἕτερον εἶναι",
+    "en": "it seems to be a widely different kind of soul",
+    "says": "Mind seems to be another kind of soul.",
+    "part": "leans"
+   },
+   {
+    "from": "415a23",
+    "to": "415a25",
+    "line": "415a23",
+    "gr": "ἡ γὰρ θρεπτικὴ ψυχὴ καὶ τοῖς ἄλλοις ὑπάρχει",
+    "en": "for the nutritive soul is found along with all the others",
+    "says": "Here what feeds is called a soul, and in the same sentence a power of soul.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether mind is a part or a soul of its own, and what it means that in plants the power to feed is the only one there is (413a33).",
+  "open_words": "402b9 and 413b13 may ask two things: whether one living thing has many souls, and whether each named power counts as a soul. 'Part' at 413b27 may be meant strictly or only be the usual word.",
+  "sure": "medium",
+  "a": 11,
+  "b": 12,
+  "differed": "Same status. B added 411b11, 413b18 and 414b29 as answers. The first is about what makes a soul one, the second says that a plant's soul is one until it is cut, the third that the earlier power is potentially in the later; none says whether a power is a soul or a part. Settled for A, with 415a23 added, which neither had."
+ },
+ {
+  "id": "whole-or-parts-first",
+  "q": "Should one look first into the whole soul or into its parts?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "He gives no answer. In fact he gives a common account first (412a4) and then goes through the powers one by one, but he does not say that this order is the right one.",
+  "raised": [
+   {
+    "from": "402b9",
+    "to": "402b10",
+    "line": "402b9",
+    "gr": "πότερον δεῖ ζητεῖν πρότερον τὴν ὅλην ψυχὴν ἢ τὰ μόρια",
+    "en": "which ought we to investigate first, the whole soul or its parts?",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [],
+  "status": "left open",
+  "undecided": "Which of the two should come first, and why.",
+  "open_words": "",
+  "sure": "high",
+  "a": 12,
+  "b": 13,
+  "differed": ""
+ },
+ {
+  "id": "which-parts-differ",
+  "q": "Which parts of the soul are by nature different from one another?",
+  "main": false,
+  "theme": "Parts and powers",
+  "short": "The powers that feed, perceive, think, deliberate and desire differ, he says, more than appetite and spirit do. Where imagination belongs is left a puzzle, and there is no final list.",
+  "raised": [
+   {
+    "from": "402b10",
+    "to": "402b11",
+    "line": "402b10",
+    "gr": "χαλεπὸν δὲ καὶ τούτων διορίσαι ποῖα πέφυκεν ἕτερα ἀλλήλων",
+    "en": "It is also a difficult problem to decide which of these parts are in nature distinct from one another",
+    "how": "sets as a task"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "413b29",
+    "to": "413b32",
+    "line": "413b29",
+    "gr": "τῷ δὲ λόγῳ ὅτι ἕτερα, φανερόν",
+    "en": "but that they are different in account is plain",
+    "says": "Perceiving, believing and each of the other powers named are different in account.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "433b1",
+    "to": "433b4",
+    "line": "433b3",
+    "gr": "ταῦτα γὰρ πλέον διαφέρει ἀλλήλων ἢ ἐπιθυμητικὸν καὶ θυμικόν",
+    "en": "for these are more different from one another than the faculties of desire and passion",
+    "says": "For those who divide the soul by powers, there are very many parts, and these differ more than appetite and spirit do.",
+    "part": "part"
+   },
+   {
+    "from": "431a12",
+    "to": "431a14",
+    "line": "431a13",
+    "gr": "οὐχ ἕτερον τὸ ὀρεκτικὸν καὶ τὸ φευκτικόν, οὔτ’ ἀλλήλων οὔτε τοῦ αἰσθητικοῦ",
+    "en": "the faculty of appetite and avoidance are not different, either from one another or from the faculty of sense-perception",
+    "says": "What desires, what avoids and what perceives are not different things, though what it is to be each is different.",
+    "part": "part"
+   },
+   {
+    "from": "432b3",
+    "to": "432b4",
+    "line": "432b3",
+    "gr": "ὃ καὶ λόγῳ καὶ δυνάμει ἕτερον ἂν δόξειεν εἶναι πάντων",
+    "en": "which would seem to be distinct both in definition and in power from all",
+    "says": "The power of desire would seem to be different from all the others in account and in power.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "With which of the others imagination is the same or not (432b1), and which differences are enough to make a separate part.",
+  "open_words": "'Different' (ἕτερα) may mean different in account only, or different things. 431a13 and 432b3 pull apart unless one keeps these two senses in mind.",
+  "sure": "medium",
+  "a": 13,
+  "b": 14,
+  "differed": "Same status. A gave 432b3, B gave 431a12-14, which seem to pull against each other; both are kept. B's use of 413b25 (mind seems another kind of soul) belongs to other questions and is dropped."
+ },
+ {
+  "id": "parts-or-work-first",
+  "q": "Should one study first the parts of the soul or what they do, for instance the mind or thinking?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "What they do comes first. To say what the power to think or to perceive is, one must first say what thinking and perceiving are, because activities come before powers in account.",
+  "raised": [
+   {
+    "from": "402b11",
+    "to": "402b14",
+    "line": "402b11",
+    "gr": "πότερον τὰ μόρια χρὴ ζητεῖν πρότερον ἢ τὰ ἔργα αὐτῶν",
+    "en": "which ought we to investigate first, these parts or their functions",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "415a16",
+    "to": "415a20",
+    "line": "415a18",
+    "gr": "πρότεραι γάρ εἰσι τῶν δυνάμεων αἱ ἐνέργειαι καὶ αἱ πράξεις",
+    "en": "for activities and actions are prior to powers",
+    "says": "One must first say what thinking and perceiving are, because activities and actions are prior in account to powers.",
+    "part": "whole",
+    "en_ours": true
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "",
+  "sure": "high",
+  "a": 14,
+  "b": 15,
+  "differed": ""
+ },
+ {
+  "id": "objects-first",
+  "q": "Should one study even earlier the objects, for instance what is perceived before the power that perceives?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "Yes, for the same reason: the objects must be looked at before the activities. He keeps to this with food and with the objects of each sense.",
+  "raised": [
+   {
+    "from": "402b14",
+    "to": "402b16",
+    "line": "402b14",
+    "gr": "πάλιν ἄν τις ἀπορήσειεν εἰ τὰ ἀντικείμενα πρότερον τούτων ζητητέον",
+    "en": "again one might be puzzled whether the corresponding objects should be looked into before these",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "415a20",
+    "to": "415a23",
+    "line": "415a21",
+    "gr": "περὶ ἐκείνων πρῶτον ἂν δέοι διορίσαι διὰ τὴν αὐτὴν αἰτίαν",
+    "en": "one would have to settle about those first, for the same reason",
+    "says": "If activities come before powers, the objects come before the activities: food, what is perceived, what is thought.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "418a7",
+    "to": "418a8",
+    "line": "418a7",
+    "gr": "Λεκτέον δὲ καθ’ ἑκάστην αἴσθησιν περὶ τῶν αἰσθητῶν πρῶτον",
+    "en": "In dealing with each of the senses we shall have first to speak of the objects",
+    "says": "He follows the order: for each sense one must speak first of what is perceived.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "'Before these' (402b15) refers to what the parts do, but the examples set the object before the power. At 415a20 the objects come before the activities, and so before the powers too.",
+  "sure": "high",
+  "a": 15,
+  "b": 16,
+  "differed": ""
+ },
+ {
+  "id": "affections-and-body",
+  "q": "Does everything the soul undergoes involve the body too, or is anything proper to the soul alone?",
+  "main": true,
+  "theme": "Soul and body",
+  "short": "Anger, fear and the other emotions involve the body, and so does perceiving. Thinking looks most like an exception. He calls mind unmixed with body, but never comes back to settle this question about thinking.",
+  "raised": [
+   {
+    "from": "403a3",
+    "to": "403a5",
+    "line": "403a3",
+    "gr": "πότερόν ἐστι πάντα κοινὰ καὶ τοῦ ἔχοντος",
+    "en": "whether they are all shared also by what has the soul",
+    "how": "puzzle",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "403a5",
+    "to": "403a7",
+    "line": "403a6",
+    "gr": "τῶν μὲν πλείστων οὐθὲν ἄνευ τοῦ σώματος πάσχειν οὐδὲ ποιεῖν",
+    "en": "in most cases it appears to undergo and do nothing without the body",
+    "says": "In most cases the soul appears to do and undergo nothing without the body: anger, boldness, desire, perceiving in general.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "403a16",
+    "to": "403a25",
+    "line": "403a16",
+    "gr": "ἔοικε δὲ καὶ τὰ τῆς ψυχῆς πάθη πάντα εἶναι μετὰ σώματος",
+    "en": "It therefore seems that all the affections of soul involve a body",
+    "says": "All the affections seem to be with body, because the body undergoes something along with them. The ones he lists are emotions.",
+    "part": "part"
+   },
+   {
+    "from": "403b17",
+    "to": "403b19",
+    "line": "403b17",
+    "gr": "τὰ πάθη τῆς ψυχῆς οὕτως ἀχώριστα τῆς φυσικῆς ὕλης τῶν ζῴων",
+    "en": "the affections of soul are inseparable from the material substratum of animal life",
+    "says": "They cannot be separated from the matter of animals, at least so far as they are such as temper and fear.",
+    "part": "part"
+   },
+   {
+    "from": "408b24",
+    "to": "408b29",
+    "line": "408b25",
+    "gr": "τὸ δὲ διανοεῖσθαι καὶ φιλεῖν ἢ μισεῖν οὐκ ἔστιν ἐκείνου πάθη",
+    "en": "Thinking, loving, and hating are affections not of mind",
+    "says": "Thinking things through, loving and hating belong to the one who has mind, not to mind, which is itself unaffected.",
+    "part": "part"
+   },
+   {
+    "from": "403a8",
+    "to": "403a10",
+    "line": "403a8",
+    "gr": "μάλιστα δ’ ἔοικεν ἰδίῳ τὸ νοεῖν",
+    "en": "Thinking seems the most probable exception",
+    "says": "Thinking looks most like something of the soul's own; but not if it is imagination or cannot be without it.",
+    "part": "leans"
+   },
+   {
+    "from": "429a24",
+    "to": "429a27",
+    "line": "429a24",
+    "gr": "διὸ οὐδὲ μεμῖχθαι εὔλογον αὐτὸν τῷ σώματι",
+    "en": "For this reason it cannot reasonably be regarded as blended with the body",
+    "says": "It is not reasonable that mind should be mixed with the body; it has no organ. This suggests that thinking is an exception.",
+    "part": "leans"
+   },
+   {
+    "from": "431a14",
+    "to": "431a17",
+    "line": "431a16",
+    "gr": "διὸ οὐδέποτε νοεῖ ἄνευ φαντάσματος ἡ ψυχή",
+    "en": "That is why the soul never thinks without an image",
+    "says": "The soul never thinks without an image. By 403a8-10 this suggests that thinking is not without body either.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether thinking is the soul's own; what he says of mind and what he says of images point in different directions, and he does not bring them together.",
+  "open_words": "'All the affections of the soul' (τὰ τῆς ψυχῆς πάθη πάντα, 403a16) may be everything the soul undergoes, and then the question is answered there; or the emotions, his only examples, and then thinking stays open.",
+  "sure": "medium",
+  "a": 16,
+  "b": 17,
+  "differed": "Same status. A gave 431a16 as a leaning, B only mentioned images; kept. On 408b24-29 A said part of an answer, B a leaning; settled for A, because he says outright whose affections these are."
+ },
+ {
+  "id": "thinking-a-kind-of-imagination",
+  "q": "Is thinking a kind of imagination?",
+  "main": false,
+  "theme": "Imagination",
+  "short": "He says that imagination is different from thought and is not mind or knowledge. But one side of thinking, he adds, is held to be imagination; and that the simplest thoughts are not images he only suggests.",
+  "raised": [
+   {
+    "from": "403a8",
+    "to": "403a10",
+    "line": "403a8",
+    "gr": "εἰ δ’ ἐστὶ καὶ τοῦτο φαντασία τις",
+    "en": "if this too proves to be a form of imagination",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "427b14",
+    "to": "427b16",
+    "line": "427b14",
+    "gr": "φαντασία γὰρ ἕτερον καὶ αἰσθήσεως καὶ διανοίας",
+    "en": "For imagination is different from either perceiving or discursive thinking",
+    "says": "Imagination is different both from perceiving and from thinking things through.",
+    "part": "part"
+   },
+   {
+    "from": "428a16",
+    "to": "428a18",
+    "line": "428a16",
+    "gr": "ἀλλὰ μὴν οὐδὲ τῶν ἀεὶ ἀληθευουσῶν οὐδεμία ἔσται, οἷον ἐπιστήμη ἢ νοῦς",
+    "en": "Neither is imagination any of the things that are never in error: e.g. knowledge or intelligence",
+    "says": "Imagination is not knowledge or mind, because there is also false imagination.",
+    "part": "part"
+   },
+   {
+    "from": "432a12",
+    "to": "432a14",
+    "line": "432a13",
+    "gr": "ἢ οὐδὲ ταῦτα φαντάσματα, ἀλλ’ οὐκ ἄνευ φαντασμάτων",
+    "en": "or are not even these images, though not without images?",
+    "says": "The first thoughts are perhaps not images, though they are not without images. He puts it as a question.",
+    "part": "leans",
+    "en_ours": true
+   },
+   {
+    "from": "427b27",
+    "to": "427b29",
+    "line": "427b28",
+    "gr": "τούτου δὲ τὸ μὲν φαντασία δοκεῖ εἶναι τὸ δὲ ὑπόληψις",
+    "en": "and is held to be in part imagination, in part judgement",
+    "says": "On the other side: of thinking, one part is held to be imagination, the other supposing.",
+    "part": "leans"
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Whether imagination is one side of thinking in the wide sense, and just how the simplest thoughts differ from images.",
+  "open_words": "'Thinking' (νοεῖν) is wide at 427b27, where it takes in imagination and supposing; at 403a8 it may be meant more narrowly. 'Is held to be' (δοκεῖ, 427b28) does not say whether he agrees.",
+  "sure": "medium",
+  "a": 17,
+  "b": 18,
+  "differed": "A had one entry for both halves of 403a8-9 and called it answered; B had two. Settled for B: the halves can be answered separately, and only the second is plainly answered."
+ },
+ {
+  "id": "thinking-without-imagination",
+  "q": "Can there be thinking without imagination?",
+  "main": true,
+  "theme": "Mind",
+  "short": "No. The soul never thinks without an image, and whoever contemplates must contemplate some image at the same time. He does not go back to say what this means for thinking without the body.",
+  "raised": [
+   {
+    "from": "403a8",
+    "to": "403a10",
+    "line": "403a8",
+    "gr": "εἰ δ’ ἐστὶ καὶ τοῦτο φαντασία τις ἢ μὴ ἄνευ φαντασίας",
+    "en": "if this too proves to be a form of imagination or to be impossible without imagination",
+    "how": "left standing"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "431a14",
+    "to": "431a17",
+    "line": "431a16",
+    "gr": "διὸ οὐδέποτε νοεῖ ἄνευ φαντάσματος ἡ ψυχή",
+    "en": "That is why the soul never thinks without an image",
+    "says": "For the thinking soul images are there as things perceived are; so the soul never thinks without an image.",
+    "part": "whole"
+   },
+   {
+    "from": "432a7",
+    "to": "432a10",
+    "line": "432a8",
+    "gr": "ὅταν τε θεωρῇ, ἀνάγκη ἅμα φάντασμά τι θεωρεῖν",
+    "en": "whenever one contemplates, one must at the same time contemplate some image",
+    "says": "Whenever one contemplates, one must contemplate an image at the same time.",
+    "part": "whole",
+    "en_ours": true
+   },
+   {
+    "from": "427b14",
+    "to": "427b16",
+    "line": "427b16",
+    "gr": "καὶ ἄνευ ταύτης οὐκ ἔστιν ὑπόληψις",
+    "en": "and without it there is no supposing",
+    "says": "There is no supposing without imagination.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "431b2",
+    "to": "431b2",
+    "line": "431b2",
+    "gr": "τὰ μὲν οὖν εἴδη τὸ νοητικὸν ἐν τοῖς φαντάσμασι νοεῖ",
+    "en": "The faculty of thinking then thinks the forms in the images",
+    "says": "What thinks thinks the forms in the images.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "Whether this also holds of the mind that he calls separate and unaffected (430a17), and what follows for the soul's being without the body.",
+  "open_words": "'The soul never thinks' (431a16) stands where he is speaking of seeking and avoiding, and one could limit it to that; but 432a8 says it of contemplating.",
+  "sure": "medium",
+  "a": 17,
+  "b": 19,
+  "differed": "Same answer. A joined it with the question whether thinking is a kind of imagination; B kept them apart, and so does this list."
+ },
+ {
+  "id": "soul-apart-from-body",
+  "q": "Can the soul exist apart from the body?",
+  "main": true,
+  "theme": "Soul and body",
+  "short": "The soul as the actuality of a body cannot. But nothing prevents some parts from being separable, if they are not the actuality of any body, and it is mind that he later calls separable.",
+  "raised": [
+   {
+    "from": "403a10",
+    "to": "403a16",
+    "line": "403a11",
+    "gr": "εἰ δὲ μηθέν ἐστιν ἴδιον αὐτῆς, οὐκ ἂν εἴη χωριστή",
+    "en": "if there is none, its separate existence is impossible",
+    "how": "left standing"
+   }
+  ],
+  "views": [
+   {
+    "who": "those who think it is neither without body nor a body",
+    "said": "The soul is not without a body and is not a body.",
+    "from": "414a19",
+    "to": "414a22",
+    "line": "414a19",
+    "gr": "οἷς δοκεῖ μήτ’ ἄνευ σώματος εἶναι μήτε σῶμά τι ἡ ψυχή",
+    "en": "that the soul cannot be without a body, while it cannot be a body",
+    "reply": "They judge well.",
+    "reply_line": "414a19",
+    "reply_gr": "καλῶς ὑπολαμβάνουσιν"
+   }
+  ],
+  "answers": [
+   {
+    "from": "413a3",
+    "to": "413a6",
+    "line": "413a4",
+    "gr": "οὐκ ἔστιν ἡ ψυχὴ χωριστὴ τοῦ σώματος, ἢ μέρη τινὰ αὐτῆς",
+    "en": "the soul is not separable from the body, or some parts of it are not",
+    "says": "It is not unclear that the soul, or certain parts of it if it has parts, is not separable from the body.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "414a19",
+    "to": "414a22",
+    "line": "414a19",
+    "gr": "καλῶς ὑπολαμβάνουσιν οἷς δοκεῖ μήτ’ ἄνευ σώματος εἶναι",
+    "en": "they judge well who think that it is not without a body",
+    "says": "The soul is not without a body: it is not a body but something of a body, and so is in a body.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "429b4",
+    "to": "429b5",
+    "line": "429b4",
+    "gr": "τὸ μὲν γὰρ αἰσθητικὸν οὐκ ἄνευ σώματος, ὁ δὲ χωριστός",
+    "en": "for what perceives is not without body, but mind is separable",
+    "says": "The power of perceiving is not without body, but mind is separable.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "430a17",
+    "to": "430a25",
+    "line": "430a22",
+    "gr": "χωρισθεὶς δ’ ἐστὶ μόνον τοῦθ’ ὅπερ ἐστί",
+    "en": "once separated it is only just what it is",
+    "says": "The mind that makes all things is, once separated, only what it is, and this alone is deathless and everlasting.",
+    "part": "part",
+    "en_ours": true
+   },
+   {
+    "from": "413a6",
+    "to": "413a7",
+    "line": "413a6",
+    "gr": "ἔνιά γε οὐθὲν κωλύει, διὰ τὸ μηθενὸς εἶναι σώματος ἐντελεχείας",
+    "en": "some may be separable because they are not the actualities of any body at all",
+    "says": "Nothing prevents some parts from being separable, because they are not the actuality of any body. He does not name them here.",
+    "part": "leans"
+   },
+   {
+    "from": "413b24",
+    "to": "413b27",
+    "line": "413b26",
+    "gr": "καὶ τοῦτο μόνον ἐνδέχεσθαι χωρίζεσθαι, καθάπερ τὸ ἀΐδιον τοῦ φθαρτοῦ",
+    "en": "and that this alone can be separated, as the everlasting from the perishable",
+    "says": "Of mind nothing is clear yet, but it seems that it alone can be separated.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "In what sense mind is separable; and whether the soul has anything of its own, on which he had made the answer hang (403a10), he does not take up again in these words.",
+  "open_words": "'Separable' (χωριστός): able to exist apart from the body, or apart from the other parts, or having no bodily organ. At 429b5 and 430a17 he does not say which. At 413a4 'or some parts of it' leaves open how much of the soul is meant.",
+  "sure": "medium",
+  "a": 18,
+  "b": 20,
+  "differed": "Same status. A took 413a6 as a leaning, B as part of an answer; settled for A, because \"nothing prevents\" says only that it is possible. B alone gave 413b24-27; kept as a leaning."
+ },
+ {
+  "id": "natural-science-all-soul",
+  "q": "Does the student of nature study all soul, or only the kind that is bound up with the body?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "He gives no answer. That the study belongs to the student of nature he asserts, but he adds \"either of all soul or of this kind\" and does not choose.",
+  "raised": [
+   {
+    "from": "403a24",
+    "to": "403a28",
+    "line": "403a28",
+    "gr": "φυσικοῦ τὸ θεωρῆσαι περὶ ψυχῆς, ἢ πάσης ἢ τῆς τοιαύτης",
+    "en": "it belongs to the student of nature to study soul, either all of it or this kind",
+    "how": "left standing",
+    "en_ours": true
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "403b11",
+    "to": "403b16",
+    "line": "403b15",
+    "gr": "ᾗ δὲ κεχωρισμένα, ὁ πρῶτος φιλόσοφος",
+    "en": "and so far as they are separated, the first philosopher",
+    "says": "What is separated belongs to the first philosopher. He does not say that any soul is meant.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "left open",
+  "undecided": "Whether there is a soul, or some of soul, that the student of nature does not study.",
+  "open_words": "'Either all or this kind' may be a real alternative or only a careful aside. 'This kind' points back to affections that cannot be without matter. Smith's 'at least so far as' decides more than the Greek does.",
+  "sure": "medium",
+  "a": 19,
+  "b": 21,
+  "differed": "A: answered in part, since he studies at least this kind. B: left open. Settled for B: the question is \"all or only this kind\", and ἢ πάσης ἢ τῆς τοιαύτης leaves exactly that standing."
+ },
+ {
+  "id": "who-is-student-of-nature",
+  "q": "Who is the real student of nature: the one who states the matter, the form, or both?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "Rather the one who uses both. Anger, for instance, should be defined as a movement of a certain kind of body, from a certain cause and for a certain end. The answer itself is put as a question.",
+  "raised": [
+   {
+    "from": "403b7",
+    "to": "403b9",
+    "line": "403b7",
+    "gr": "τίς οὖν ὁ φυσικὸς τούτων",
+    "en": "Which, then, among these is entitled to be regarded as the genuine physicist?",
+    "how": "asks"
+   }
+  ],
+  "views": [
+   {
+    "who": "the dialectician",
+    "said": "Gives the form and the account: anger is a desire to return pain, or something like that.",
+    "from": "403a29",
+    "to": "403b2",
+    "line": "403a30",
+    "gr": "ὁ μὲν γὰρ ὄρεξιν ἀντιλυπήσεως ἤ τι τοιοῦτον",
+    "en": "the latter would define e.g. anger as the appetite for returning pain for pain",
+    "reply": "The account has to be in matter of a certain kind, if the thing is to be.",
+    "reply_line": "403b3",
+    "reply_gr": "ἀνάγκη δ’ εἶναι τοῦτον ἐν ὕλῃ τοιᾳδί, εἰ ἔσται"
+   },
+   {
+    "who": "the student of nature, as he is first drawn",
+    "said": "Gives the matter: anger is a boiling of the blood and heat around the heart.",
+    "from": "403a31",
+    "to": "403b1",
+    "line": "403a31",
+    "gr": "ὁ δὲ ζέσιν τοῦ περὶ καρδίαν αἵματος καὶ θερμοῦ",
+    "en": "the former would define it as a boiling of the blood or warm substance surrounding the heart",
+    "reply": "",
+    "reply_line": "",
+    "reply_gr": ""
+   }
+  ],
+  "answers": [
+   {
+    "from": "403b7",
+    "to": "403b9",
+    "line": "403b8",
+    "gr": "ἢ μᾶλλον ὁ ἐξ ἀμφοῖν",
+    "en": "Is it not rather the one who combines both in a single formula?",
+    "says": "Not the one who knows only the matter, nor the one who knows only the account, but rather the one who works from both.",
+    "part": "whole"
+   },
+   {
+    "from": "403a24",
+    "to": "403a28",
+    "line": "403a26",
+    "gr": "τὸ ὀργίζεσθαι κίνησίς τις τοῦ τοιουδὶ σώματος ἢ μέρους ἢ δυνάμεως",
+    "en": "anger should be defined as a certain mode of movement of such and such a body",
+    "says": "Definitions of emotions should name body, cause and end together, and for this reason the study belongs to the student of nature.",
+    "part": "part"
+   },
+   {
+    "from": "403b9",
+    "to": "403b12",
+    "line": "403b11",
+    "gr": "ὁ φυσικὸς περὶ ἅπανθ’ ὅσα τοῦ τοιουδὶ σώματος",
+    "en": "The physicist is he who concerns himself with all the properties active and passive of bodies",
+    "says": "He deals with everything that a body and matter of this sort do and undergo.",
+    "part": "part"
+   }
+  ],
+  "status": "answered",
+  "undecided": "",
+  "open_words": "The answer has the form 'or rather the one from both?'. He often answers in this way; read as a real question, it is only a leaning. 403a25-28, which is asserted, speaks for taking it as his answer.",
+  "sure": "medium",
+  "a": 20,
+  "b": 22,
+  "differed": "Same status; both saw that the answer is put as a question. 403a24-28, where he asserts what such definitions are like, is added in support; neither had it."
+ },
+ {
+  "id": "the-other-two",
+  "q": "Who then are the other two, who state only the matter or only the form of an emotion?",
+  "main": false,
+  "theme": "How to study the soul",
+  "short": "He has called the one who states the form a dialectician. In reply he does not match names to the two, but shares out what the student of nature leaves aside: to craftsmen, the mathematician, the first philosopher.",
+  "raised": [
+   {
+    "from": "403b9",
+    "to": "403b16",
+    "line": "403b9",
+    "gr": "ἐκείνων δὲ δὴ τίς ἑκάτερος",
+    "en": "how are we to characterize the other two?",
+    "how": "asks"
+   }
+  ],
+  "views": [],
+  "answers": [
+   {
+    "from": "403a29",
+    "to": "403b2",
+    "line": "403a29",
+    "gr": "διαφερόντως δ’ ἂν ὁρίσαιντο ὁ φυσικὸς [τε] καὶ ὁ διαλεκτικὸς ἕκαστον αὐτῶν",
+    "en": "Hence a physicist would define an affection of soul differently from a dialectician",
+    "says": "Before asking, he has said that the dialectician gives the form and the account.",
+    "part": "part"
+   },
+   {
+    "from": "403b12",
+    "to": "403b16",
+    "line": "403b12",
+    "gr": "ὅσα δὲ μὴ τοιαῦτα, ἄλλος",
+    "en": "attributes not considered as being of this character he leaves to others",
+    "says": "What does not belong to such a body falls to others: a craftsman, the mathematician, the first philosopher. He does not say that these are the two.",
+    "part": "leans"
+   },
+   {
+    "from": "403b9",
+    "to": "403b12",
+    "line": "403b9",
+    "gr": "ἢ οὐκ ἔστιν εἷς ὁ περὶ τὰ πάθη τῆς ὕλης",
+    "en": "or is there no one person who deals with the affections of matter",
+    "says": "Perhaps no one deals with the inseparable affections of matter except the student of nature. This suggests that matter alone is nobody's study.",
+    "part": "leans",
+    "en_ours": true
+   }
+  ],
+  "status": "answered in part",
+  "undecided": "Who it is that states only the matter, and how the craftsman, the mathematician and the first philosopher bear on the two he asked about.",
+  "open_words": "403b9-12 can be taken as 'no one deals with these affections as such, but the student of nature deals with all of them', or as 'there is no one who does so other than the student of nature'. The whole reply is in the form of a question.",
+  "sure": "low",
+  "a": 21,
+  "b": 23,
+  "differed": "Same status, on different grounds. A counted 403b12-16 as part of an answer, B as a leaning; settled for B, since it never names the two. B said that the one who gives only the account is not named; but 403a29-b2 has called him the dialectician."
+ }
+]

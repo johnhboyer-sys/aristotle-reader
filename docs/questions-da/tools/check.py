@@ -76,7 +76,7 @@ class C:
         s.quotes += 1; m = quote_at(line, gr or '')
         if m: return s.bad(at, m)
         n = len(words(gr))
-        if not short <= n <= 12: s.bad(at, f'«{gr}» has {n} words; 2 to 12 wanted')
+        if not short <= n <= top: s.bad(at, f'«{gr}» has {n} words; 2 to 12 wanted')
         if lo and not (IX[lo] <= IX[line] <= IX[hi]): s.bad(at, f'quotation at {line} lies outside {lo} to {hi}')
     def span(s, at, o):
         a, z = o.get('from'), o.get('to')
