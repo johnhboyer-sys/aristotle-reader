@@ -1,0 +1,2546 @@
+[
+{
+"id": "APr-Jenkinson-42b1",
+"n": "42b1",
+"label": "APr/Jenkinson",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+17818
+],
+"rule_stop": 17818,
+"rule_every": 17818,
+"first": 17823,
+"without": [
+17818,
+17818
+],
+"with_rule": [
+17818,
+17818
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 17818,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 5,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "If then syllogisms are",
+"rule": "If then syllogisms are",
+"without a": "If then syllogisms are",
+"without b": "If then syllogisms are",
+"agreed": null
+}
+},
+{
+"id": "EN-1136a25",
+"n": "1136a25",
+"label": "NE/Peters",
+"kind": "R4",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+240
+],
+"rule_stop": 234,
+"rule_every": 236,
+"first": 238,
+"without": [
+246,
+246
+],
+"with_rule": [
+246,
+246
+],
+"with_rule_used": [
+"R7",
+"R7"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 246,
+"off": {
+"rule_stop": 6,
+"rule_every": 4,
+"first": 2,
+"without_a": 6,
+"without_b": 6,
+"with_a": 6,
+"with_b": 6,
+"combined": 6
+},
+"words": {
+"john": "as there are for",
+"rule": "conditions necessary for suffering",
+"without a": "Both what I do",
+"without b": "Both what I do",
+"agreed": null
+}
+},
+{
+"id": "SE-165b25",
+"n": "165b25",
+"label": "SE/Owen",
+"kind": "R4",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+21
+],
+"rule_stop": 22,
+"rule_every": 22,
+"first": 24,
+"without": [
+20,
+19
+],
+"with_rule": [
+22,
+18
+],
+"with_rule_used": [
+"R3",
+"R6"
+],
+"objections": [
+19,
+null
+],
+"agreed": null,
+"combined": null,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 3,
+"without_a": 1,
+"without_b": 2,
+"with_a": 1,
+"with_b": 3,
+"combined": null
+},
+"words": {
+"john": "appearance of elenchus according",
+"rule": "of elenchus according to",
+"without a": "cause appearance of elenchus",
+"without b": "which cause appearance of",
+"agreed": null
+}
+},
+{
+"id": "EN-1125b5",
+"n": "1125b5",
+"label": "NE/Peters",
+"kind": "R4",
+"set": "pilot",
+"john": [
+46
+],
+"rule_stop": 42,
+"rule_every": 42,
+"first": 52,
+"without": [
+46,
+46
+],
+"with_rule": [
+42,
+46
+],
+"with_rule_used": [
+"R4",
+"R6"
+],
+"objections": [
+46,
+null
+],
+"agreed": null,
+"combined": null,
+"off": {
+"rule_stop": 4,
+"rule_every": 4,
+"first": 6,
+"without_a": 0,
+"without_b": 0,
+"with_a": 4,
+"with_b": 0,
+"combined": null
+},
+"words": {
+"john": "but cause us to",
+"rule": "do with great things",
+"without a": "but cause us to",
+"without b": "but cause us to",
+"agreed": null
+}
+},
+{
+"id": "Int-18b1",
+"n": "18b1",
+"label": "Int/Edghill",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+2655
+],
+"rule_stop": 2672,
+"rule_every": 2667,
+"first": 2655,
+"without": [
+2652,
+2654
+],
+"with_rule": [
+2658,
+2658
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+2650,
+2654
+],
+"agreed": null,
+"combined": 2658,
+"off": {
+"rule_stop": 17,
+"rule_every": 12,
+"first": 0,
+"without_a": 3,
+"without_b": 1,
+"with_a": 3,
+"with_b": 3,
+"combined": 3
+},
+"words": {
+"john": "must necessarily be white",
+"rule": "of necessity not be",
+"without a": "is white it must",
+"without b": "it must necessarily be",
+"agreed": null
+}
+},
+{
+"id": "ENross-1118a1",
+"n": "1118a1",
+"label": "NE/Ross",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+168
+],
+"rule_stop": 169,
+"rule_every": 169,
+"first": 162,
+"without": [
+168,
+168
+],
+"with_rule": [
+169,
+169
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 169,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 6,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "nor are those who",
+"rule": "are those who are",
+"without a": "nor are those who",
+"without b": "nor are those who",
+"agreed": null
+}
+},
+{
+"id": "Cat-8b1",
+"n": "8b1",
+"label": "Cat/Edghill",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+7176
+],
+"rule_stop": 7197,
+"rule_every": 7188,
+"first": 7176,
+"without": [
+7185,
+7185
+],
+"with_rule": [
+7179,
+7179
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+7185,
+7176
+],
+"agreed": null,
+"combined": 7179,
+"off": {
+"rule_stop": 21,
+"rule_every": 12,
+"first": 0,
+"without_a": 9,
+"without_b": 9,
+"with_a": 3,
+"with_b": 3,
+"combined": 3
+},
+"words": {
+"john": "relation to something is",
+"rule": "also to which it",
+"without a": "he knows that also",
+"without b": "he knows that also",
+"agreed": null
+}
+},
+{
+"id": "Top-139b1",
+"n": "139b1",
+"label": "Top/Owen",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+201
+],
+"rule_stop": 200,
+"rule_every": 200,
+"first": 193,
+"without": [
+201,
+201
+],
+"with_rule": [
+200,
+200
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 200,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 8,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "for when we show",
+"rule": "true for when we",
+"without a": "for when we show",
+"without b": "for when we show",
+"agreed": null
+}
+},
+{
+"id": "Int-Edghill-24a1",
+"n": "24a1",
+"label": "Int/Edghill",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+9613
+],
+"rule_stop": 9621,
+"rule_every": 9619,
+"first": 9613,
+"without": [
+9613,
+9613
+],
+"with_rule": [
+9611,
+9611
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 9611,
+"off": {
+"rule_stop": 8,
+"rule_every": 6,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 2,
+"with_b": 2,
+"combined": 2
+},
+"words": {
+"john": "that it is not",
+"rule": "contrary judgement is that",
+"without a": "that it is not",
+"without b": "that it is not",
+"agreed": null
+}
+},
+{
+"id": "EN-1125b1",
+"n": "1125b1",
+"label": "NE/Peters",
+"kind": "R3",
+"set": "pilot",
+"john": [
+0
+],
+"rule_stop": 0,
+"rule_every": 0,
+"first": 1,
+"without": [
+0,
+0
+],
+"with_rule": [
+0,
+0
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 0,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 1,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "But it appears as",
+"rule": "But it appears as",
+"without a": "But it appears as",
+"without b": "But it appears as",
+"agreed": null
+}
+},
+{
+"id": "NE-Ross-1135b1",
+"n": "1135b1",
+"label": "NE/Ross",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+286
+],
+"rule_stop": 287,
+"rule_every": 287,
+"first": 284,
+"without": [
+286,
+286
+],
+"with_rule": [
+287,
+287
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 287,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 2,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "both perform and experience",
+"rule": "perform and experience none",
+"without a": "both perform and experience",
+"without b": "both perform and experience",
+"agreed": null
+}
+},
+{
+"id": "APo-75a30",
+"n": "75a30",
+"label": "APo/Mure",
+"kind": "R4",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+5243
+],
+"rule_stop": 5242,
+"rule_every": 5242,
+"first": 5256,
+"without": [
+5243,
+5243
+],
+"with_rule": [
+5242,
+5242
+],
+"with_rule_used": [
+"R4",
+"R4"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 5242,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 13,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "both the conclusions and",
+"rule": "that both the conclusions",
+"without a": "both the conclusions and",
+"without b": "both the conclusions and",
+"agreed": null
+}
+},
+{
+"id": "EN-1104b20",
+"n": "1104b20",
+"label": "NE/Peters",
+"kind": "R4",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+221
+],
+"rule_stop": 224,
+"rule_every": 222,
+"first": 232,
+"without": [
+232,
+232
+],
+"with_rule": [
+222,
+222
+],
+"with_rule_used": [
+"R4",
+"R4"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 222,
+"off": {
+"rule_stop": 3,
+"rule_every": 1,
+"first": 11,
+"without_a": 11,
+"without_b": 11,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "essentially relative to and",
+"rule": "relative to and concerned",
+"without a": "for good or for",
+"without b": "for good or for",
+"agreed": null
+}
+},
+{
+"id": "NE-Peters-1123a1",
+"n": "1123a1",
+"label": "NE/Peters",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+816
+],
+"rule_stop": 809,
+"rule_every": 814,
+"first": 821,
+"without": [
+821,
+821
+],
+"with_rule": [
+814,
+814
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+821,
+820
+],
+"agreed": 820,
+"combined": 820,
+"off": {
+"rule_stop": 7,
+"rule_every": 2,
+"first": 5,
+"without_a": 5,
+"without_b": 5,
+"with_a": 2,
+"with_b": 2,
+"combined": 4
+},
+"words": {
+"john": "when they are such",
+"rule": "private occasions when they",
+"without a": "occur but once in",
+"without b": "occur but once in",
+"agreed": "as occur but once"
+}
+},
+{
+"id": "SE-174b1",
+"n": "174b1",
+"label": "SE/Owen",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+309
+],
+"rule_stop": 311,
+"rule_every": 311,
+"first": 304,
+"without": [
+303,
+303
+],
+"with_rule": [
+311,
+311
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+303,
+303
+],
+"agreed": 303,
+"combined": 303,
+"off": {
+"rule_stop": 2,
+"rule_every": 2,
+"first": 5,
+"without_a": 6,
+"without_b": 6,
+"with_a": 2,
+"with_b": 2,
+"combined": 6
+},
+"words": {
+"john": "by a comparison of",
+"rule": "comparison of the contrary",
+"without a": "we ought to make",
+"without b": "we ought to make",
+"agreed": "we ought to make"
+}
+},
+{
+"id": "ENross-1161a1",
+"n": "1161a1",
+"label": "NE/Ross",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+531
+],
+"rule_stop": 532,
+"rule_every": 531,
+"first": 531,
+"without": [
+531,
+531
+],
+"with_rule": [
+531,
+531
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 531,
+"off": {
+"rule_stop": 1,
+"rule_every": 0,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "not ruling in virtue",
+"rule": "not ruling in virtue",
+"without a": "not ruling in virtue",
+"without b": "not ruling in virtue",
+"agreed": null
+}
+},
+{
+"id": "SE-181b1",
+"n": "181b1",
+"label": "SE/Owen",
+"kind": "R3",
+"set": "pilot",
+"john": [
+53
+],
+"rule_stop": 53,
+"rule_every": 53,
+"first": 53,
+"without": [
+53,
+53
+],
+"with_rule": [
+54,
+54
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 54,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "things equivocal at one",
+"rule": "things equivocal at one",
+"without a": "things equivocal at one",
+"without b": "things equivocal at one",
+"agreed": null
+}
+},
+{
+"id": "DA-421a1",
+"n": "421a1",
+"label": "DA/Smith",
+"kind": "R3",
+"set": "Smith (asked because readers doubted the rule)",
+"john": [
+1624
+],
+"rule_stop": 1630,
+"rule_every": null,
+"first": null,
+"without": [
+1624,
+1624
+],
+"with_rule": [
+1626,
+1626
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 1626,
+"off": {
+"rule_stop": 6,
+"rule_every": null,
+"first": null,
+"without_a": 0,
+"without_b": 0,
+"with_a": 2,
+"with_b": 2,
+"combined": 2
+},
+"words": {
+"john": "in voice the breath",
+"rule": "windpipe is used as",
+"without a": "in voice the breath",
+"without b": "in voice the breath",
+"agreed": null
+}
+},
+{
+"id": "APo-Mure-96a1",
+"n": "96a1",
+"label": "APo/Mure",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+7298
+],
+"rule_stop": 7299,
+"rule_every": 7299,
+"first": 7298,
+"without": [
+7298,
+7298
+],
+"with_rule": [
+7299,
+7299
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 7299,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "This-the convertibility of conclusions",
+"rule": "convertibility of conclusions and",
+"without a": "This-the convertibility of conclusions",
+"without b": "This-the convertibility of conclusions",
+"agreed": null
+}
+},
+{
+"id": "APr-25a1",
+"n": "25a1",
+"label": "APr/Jenkinson",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+573
+],
+"rule_stop": 573,
+"rule_every": 573,
+"first": 627,
+"without": [
+573,
+573
+],
+"with_rule": [
+573,
+573
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 573,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 54,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "Every premiss states that",
+"rule": "Every premiss states that",
+"without a": "Every premiss states that",
+"without b": "Every premiss states that",
+"agreed": null
+}
+},
+{
+"id": "Poet-1455a1",
+"n": "1455a1",
+"label": "Poet/Butcher",
+"kind": "R3",
+"set": "pilot",
+"john": [
+266
+],
+"rule_stop": 266,
+"rule_every": 266,
+"first": 263,
+"without": [
+263,
+262
+],
+"with_rule": [
+266,
+266
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 266,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 3,
+"without_a": 3,
+"without_b": 4,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "some object awakens a",
+"rule": "some object awakens a",
+"without a": "the sight of some",
+"without b": "when the sight of",
+"agreed": null
+}
+},
+{
+"id": "Cat-Edghill-8a35",
+"n": "8a35",
+"label": "Cat/Edghill",
+"kind": "R4",
+"set": "spot-check",
+"john": [
+7106
+],
+"rule_stop": 7115,
+"rule_every": 7115,
+"first": 7121,
+"without": [
+7106,
+7106
+],
+"with_rule": [
+7106,
+7106
+],
+"with_rule_used": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 7106,
+"off": {
+"rule_stop": 9,
+"rule_every": 9,
+"first": 15,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "the fact that a",
+"rule": "to something else does",
+"without a": "the fact that a",
+"without b": "the fact that a",
+"agreed": null
+}
+},
+{
+"id": "Poet-Butcher-1452b1",
+"n": "1452b1",
+"label": "Poet/Butcher",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+203
+],
+"rule_stop": 204,
+"rule_every": 205,
+"first": 199,
+"without": [
+199,
+199
+],
+"with_rule": [
+205,
+205
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+199,
+199
+],
+"agreed": 199,
+"combined": 199,
+"off": {
+"rule_stop": 1,
+"rule_every": 2,
+"first": 4,
+"without_a": 4,
+"without_b": 4,
+"with_a": 2,
+"with_b": 2,
+"combined": 4
+},
+"words": {
+"john": "or fear and actions",
+"rule": "and actions producing these",
+"without a": "will produce either pity",
+"without b": "will produce either pity",
+"agreed": "will produce either pity"
+}
+},
+{
+"id": "Poet-1450a1",
+"n": "1450a1",
+"label": "Poet/Butcher",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+219
+],
+"rule_stop": 218,
+"rule_every": 220,
+"first": 219,
+"without": [
+219,
+219
+],
+"with_rule": [
+217,
+217
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 217,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 2,
+"with_b": 2,
+"combined": 2
+},
+"words": {
+"john": "we qualify actions themselves",
+"rule": "qualify actions themselves and",
+"without a": "we qualify actions themselves",
+"without b": "we qualify actions themselves",
+"agreed": null
+}
+},
+{
+"id": "ENostwald-1097a1",
+"n": "1097a1",
+"label": "NE/Ostwald",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+994
+],
+"rule_stop": 997,
+"rule_every": 996,
+"first": 988,
+"without": [
+987,
+987
+],
+"with_rule": [
+996,
+996
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 996,
+"off": {
+"rule_stop": 3,
+"rule_every": 2,
+"first": 6,
+"without_a": 7,
+"without_b": 7,
+"with_a": 2,
+"with_b": 2,
+"combined": 2
+},
+"words": {
+"john": "for the purpose of",
+"rule": "purpose of attaining and",
+"without a": "of an absolute good",
+"without b": "of an absolute good",
+"agreed": null
+}
+},
+{
+"id": "ENross-1125b5",
+"n": "1125b5",
+"label": "NE/Ross",
+"kind": "R4",
+"set": "pilot",
+"john": [
+47
+],
+"rule_stop": 44,
+"rule_every": 46,
+"first": 54,
+"without": [
+47,
+47
+],
+"with_rule": [
+46,
+47
+],
+"with_rule_used": [
+"R4",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 46,
+"off": {
+"rule_stop": 3,
+"rule_every": 1,
+"first": 7,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 0,
+"combined": 1
+},
+"words": {
+"john": "but both dispose us",
+"rule": "scale but both dispose",
+"without a": "but both dispose us",
+"without b": "but both dispose us",
+"agreed": null
+}
+},
+{
+"id": "DA-435a1",
+"n": "435a1",
+"label": "DA/Smith",
+"kind": "R3",
+"set": "Smith (asked because readers doubted the rule)",
+"john": [
+596
+],
+"rule_stop": 610,
+"rule_every": null,
+"first": null,
+"without": [
+596,
+596
+],
+"with_rule": [
+604,
+604
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+596
+],
+"agreed": null,
+"combined": 604,
+"off": {
+"rule_stop": 14,
+"rule_every": null,
+"first": null,
+"without_a": 0,
+"without_b": 0,
+"with_a": 8,
+"with_b": 8,
+"combined": 8
+},
+"words": {
+"john": "or media for there",
+"rule": "case of alteration except",
+"without a": "or media for there",
+"without b": "or media for there",
+"agreed": null
+}
+},
+{
+"id": "APr-Jenkinson-60a1",
+"n": "60a1",
+"label": "APr/Jenkinson",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+7397
+],
+"rule_stop": 7396,
+"rule_every": 7396,
+"first": 7397,
+"without": [
+7397,
+7397
+],
+"with_rule": [
+7396,
+7396
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 7396,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "Suppose that A has",
+"rule": "all Suppose that A",
+"without a": "Suppose that A has",
+"without b": "Suppose that A has",
+"agreed": null
+}
+},
+{
+"id": "Poet-1449b1",
+"n": "1449b1",
+"label": "Poet/Butcher",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+89
+],
+"rule_stop": 89,
+"rule_every": 88,
+"first": 89,
+"without": [
+89,
+89
+],
+"with_rule": [
+88,
+88
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 88,
+"off": {
+"rule_stop": 0,
+"rule_every": 1,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "at first treated seriously",
+"rule": "not at first treated",
+"without a": "at first treated seriously",
+"without b": "at first treated seriously",
+"agreed": null
+}
+},
+{
+"id": "EN-1125b15",
+"n": "1125b15",
+"label": "NE/Peters",
+"kind": "R4",
+"set": "pilot",
+"john": [
+229
+],
+"rule_stop": 221,
+"rule_every": 221,
+"first": 237,
+"without": [
+227,
+227
+],
+"with_rule": [
+227,
+227
+],
+"with_rule_used": [
+"R6",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 227,
+"off": {
+"rule_stop": 8,
+"rule_every": 8,
+"first": 8,
+"without_a": 2,
+"without_b": 2,
+"with_a": 2,
+"with_b": 2,
+"combined": 2
+},
+"words": {
+"john": "the term fond of",
+"rule": "to be fond of",
+"without a": "and that the term",
+"without b": "and that the term",
+"agreed": null
+}
+},
+{
+"id": "DA-432b1",
+"n": "432b1",
+"label": "DA/Smith",
+"kind": "R3",
+"set": "Smith (asked because readers doubted the rule)",
+"john": [
+212
+],
+"rule_stop": 222,
+"rule_every": null,
+"first": null,
+"without": [
+212,
+212
+],
+"with_rule": [
+215,
+215
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+212,
+212
+],
+"agreed": 212,
+"combined": 212,
+"off": {
+"rule_stop": 10,
+"rule_every": null,
+"first": null,
+"without_a": 0,
+"without_b": 0,
+"with_a": 3,
+"with_b": 3,
+"combined": 0
+},
+"words": {
+"john": "which is in its",
+"rule": "is very hard to",
+"without a": "which is in its",
+"without b": "which is in its",
+"agreed": "which is in its"
+}
+},
+{
+"id": "APo-Mure-75b1",
+"n": "75b1",
+"label": "APo/Mure",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+5404
+],
+"rule_stop": 5405,
+"rule_every": 5406,
+"first": 5408,
+"without": [
+5404,
+5404
+],
+"with_rule": [
+5406,
+5406
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 5406,
+"off": {
+"rule_stop": 1,
+"rule_every": 2,
+"first": 4,
+"without_a": 0,
+"without_b": 0,
+"with_a": 2,
+"with_b": 2,
+"combined": 2
+},
+"words": {
+"john": "whose attributes i e",
+"rule": "i e essential properties",
+"without a": "whose attributes i e",
+"without b": "whose attributes i e",
+"agreed": null
+}
+},
+{
+"id": "ENostwald-1100a1",
+"n": "1100a1",
+"label": "NE/Ostwald",
+"kind": "R3",
+"set": "pilot",
+"john": [
+389
+],
+"rule_stop": 389,
+"rule_every": 388,
+"first": 387,
+"without": [
+387,
+387
+],
+"with_rule": [
+388,
+388
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 388,
+"off": {
+"rule_stop": 0,
+"rule_every": 1,
+"first": 2,
+"without_a": 2,
+"without_b": 2,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "of participating in an",
+"rule": "capable of participating in",
+"without a": "is capable of participating",
+"without b": "is capable of participating",
+"agreed": null
+}
+},
+{
+"id": "SE-Owen-180a1",
+"n": "180a1",
+"label": "SE/Owen",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+735
+],
+"rule_stop": 735,
+"rule_every": 735,
+"first": 741,
+"without": [
+741,
+741
+],
+"with_rule": [
+735,
+735
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 735,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 6,
+"without_a": 6,
+"without_b": 6,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "the elenchus appears to",
+"rule": "the elenchus appears to",
+"without a": "from the multifarious it",
+"without b": "from the multifarious it",
+"agreed": null
+}
+},
+{
+"id": "Top-161b10",
+"n": "161b10",
+"label": "Top/Owen",
+"kind": "R4",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+439
+],
+"rule_stop": 440,
+"rule_every": 440,
+"first": 443,
+"without": [
+443,
+443
+],
+"with_rule": [
+443,
+443
+],
+"with_rule_used": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 443,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 4,
+"without_a": 4,
+"without_b": 4,
+"with_a": 4,
+"with_b": 4,
+"combined": 4
+},
+"words": {
+"john": "syllogisms as some one",
+"rule": "as some one would",
+"without a": "would but such as",
+"without b": "would but such as",
+"agreed": null
+}
+},
+{
+"id": "APr-Jenkinson-27b1",
+"n": "27b1",
+"label": "APr/Jenkinson",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+3106
+],
+"rule_stop": 3098,
+"rule_every": 3102,
+"first": 3121,
+"without": [
+3106,
+3106
+],
+"with_rule": [
+3106,
+3106
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 3106,
+"off": {
+"rule_stop": 8,
+"rule_every": 4,
+"first": 15,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "belong to all O",
+"rule": "all N M must",
+"without a": "belong to all O",
+"without b": "belong to all O",
+"agreed": null
+}
+},
+{
+"id": "DA-422a1",
+"n": "422a1",
+"label": "DA/Smith",
+"kind": "R3",
+"set": "Smith (asked because readers doubted the rule)",
+"john": [
+787
+],
+"rule_stop": 792,
+"rule_every": null,
+"first": null,
+"without": [
+787,
+787
+],
+"with_rule": [
+792,
+792
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+787,
+787
+],
+"agreed": 787,
+"combined": 787,
+"off": {
+"rule_stop": 5,
+"rule_every": null,
+"first": null,
+"without_a": 0,
+"without_b": 0,
+"with_a": 5,
+"with_b": 5,
+"combined": 0
+},
+"words": {
+"john": "is like the eye",
+"rule": "hard-eyed animals uncurtained while",
+"without a": "is like the eye",
+"without b": "is like the eye",
+"agreed": "is like the eye"
+}
+},
+{
+"id": "Cat-2a30",
+"n": "2a30",
+"label": "Cat/Edghill",
+"kind": "R4",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+1002
+],
+"rule_stop": 1003,
+"rule_every": 1010,
+"first": 1017,
+"without": [
+1000,
+1017
+],
+"with_rule": [
+1010,
+1010
+],
+"with_rule_used": [
+"R4",
+"R4"
+],
+"objections": [
+1000,
+1000
+],
+"agreed": 1000,
+"combined": 1000,
+"off": {
+"rule_stop": 1,
+"rule_every": 8,
+"first": 15,
+"without_a": 2,
+"without_b": 15,
+"with_a": 8,
+"with_b": 8,
+"combined": 2
+},
+"words": {
+"john": "the definition is never",
+"rule": "in certain cases to",
+"without a": "Though however the definition",
+"without b": "being used For instance",
+"agreed": "Though however the definition"
+}
+},
+{
+"id": "Poet-Butcher-1450b1",
+"n": "1450b1",
+"label": "Poet/Butcher",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+671
+],
+"rule_stop": 671,
+"rule_every": 669,
+"first": 671,
+"without": [
+671,
+671
+],
+"with_rule": [
+669,
+669
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 669,
+"off": {
+"rule_stop": 0,
+"rule_every": 2,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 2,
+"with_b": 2,
+"combined": 2
+},
+"words": {
+"john": "in painting The most",
+"rule": "is seen in painting",
+"without a": "in painting The most",
+"without b": "in painting The most",
+"agreed": null
+}
+},
+{
+"id": "DA-417b10",
+"n": "417b10",
+"label": "DA/Smith",
+"kind": "R4",
+"set": "Smith (asked because readers doubted the rule)",
+"john": [
+772
+],
+"rule_stop": 772,
+"rule_every": null,
+"first": null,
+"without": [
+767,
+767
+],
+"with_rule": [
+770,
+767
+],
+"with_rule_used": [
+"R4",
+"R6"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": null,
+"off": {
+"rule_stop": 0,
+"rule_every": null,
+"first": null,
+"without_a": 5,
+"without_b": 5,
+"with_a": 2,
+"with_b": 5,
+"combined": null
+},
+"words": {
+"john": "knowing or understanding leads",
+"rule": "knowing or understanding leads",
+"without a": "What in the case",
+"without b": "What in the case",
+"agreed": null
+}
+},
+{
+"id": "ENostwald-1099b1",
+"n": "1099b1",
+"label": "NE/Ostwald",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+844
+],
+"rule_stop": 845,
+"rule_every": 843,
+"first": 844,
+"without": [
+844,
+844
+],
+"with_rule": [
+843,
+843
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 843,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "with the help of",
+"rule": "performed with the help",
+"without a": "with the help of",
+"without b": "with the help of",
+"agreed": null
+}
+},
+{
+"id": "DA-407b1",
+"n": "407b1",
+"label": "DA/Smith",
+"kind": "R3",
+"set": "Smith (asked because readers doubted the rule)",
+"john": [
+1593
+],
+"rule_stop": 1593,
+"rule_every": null,
+"first": null,
+"without": [
+1595,
+1595
+],
+"with_rule": [
+1592,
+1592
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+1595,
+1595
+],
+"agreed": 1595,
+"combined": 1595,
+"off": {
+"rule_stop": 0,
+"rule_every": null,
+"first": null,
+"without_a": 2,
+"without_b": 2,
+"with_a": 1,
+"with_b": 1,
+"combined": 2
+},
+"words": {
+"john": "with blessedness if the",
+"rule": "with blessedness if the",
+"without a": "if the movement of",
+"without b": "if the movement of",
+"agreed": "if the movement of"
+}
+},
+{
+"id": "ENostwald-1100a30",
+"n": "1100a30",
+"label": "NE/Ostwald",
+"kind": "R4",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+265
+],
+"rule_stop": 269,
+"rule_every": 270,
+"first": 280,
+"without": [
+280,
+280
+],
+"with_rule": [
+270,
+270
+],
+"with_rule_used": [
+"R4",
+"R4"
+],
+"objections": [
+265,
+265
+],
+"agreed": 265,
+"combined": 265,
+"off": {
+"rule_stop": 4,
+"rule_every": 5,
+"first": 15,
+"without_a": 15,
+"without_b": 15,
+"with_a": 5,
+"with_b": 5,
+"combined": 0
+},
+"words": {
+"john": "the fortunes of their",
+"rule": "did not affect the",
+"without a": "a short time But",
+"without b": "a short time But",
+"agreed": "the fortunes of their"
+}
+},
+{
+"id": "ENross-1125b1",
+"n": "1125b1",
+"label": "NE/Ross",
+"kind": "R3",
+"set": "pilot",
+"john": [
+0
+],
+"rule_stop": 0,
+"rule_every": 0,
+"first": 1,
+"without": [
+0,
+0
+],
+"with_rule": [
+0,
+0
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 0,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 1,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "There seems to be",
+"rule": "There seems to be",
+"without a": "There seems to be",
+"without b": "There seems to be",
+"agreed": null
+}
+},
+{
+"id": "Cat-Edghill-6a15",
+"n": "6a15",
+"label": "Cat/Edghill",
+"kind": "R4",
+"set": "spot-check",
+"john": [
+4731
+],
+"rule_stop": 4731,
+"rule_every": 4731,
+"first": 4743,
+"without": [
+4730,
+4730
+],
+"with_rule": [
+4730,
+4730
+],
+"with_rule_used": [
+"R1",
+"R1"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 4730,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 12,
+"without_a": 1,
+"without_b": 1,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "farther from the extremities",
+"rule": "farther from the extremities",
+"without a": "is farther from the",
+"without b": "is farther from the",
+"agreed": null
+}
+},
+{
+"id": "EN-1179a1",
+"n": "1179a1",
+"label": "NE/Peters",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+873
+],
+"rule_stop": 874,
+"rule_every": 874,
+"first": 874,
+"without": [
+873,
+873
+],
+"with_rule": [
+873,
+873
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 873,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 1,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "We must not however",
+"rule": "must not however suppose",
+"without a": "We must not however",
+"without b": "We must not however",
+"agreed": null
+}
+},
+{
+"id": "EN-1102b1",
+"n": "1102b1",
+"label": "NE/Peters",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+409
+],
+"rule_stop": 407,
+"rule_every": 405,
+"first": 394,
+"without": [
+409,
+409
+],
+"with_rule": [
+405,
+405
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+409,
+409
+],
+"agreed": 409,
+"combined": 409,
+"off": {
+"rule_stop": 2,
+"rule_every": 4,
+"first": 15,
+"without_a": 0,
+"without_b": 0,
+"with_a": 4,
+"with_b": 4,
+"combined": 0
+},
+"words": {
+"john": "even when they are",
+"rule": "faculty of this kind",
+"without a": "even when they are",
+"without b": "even when they are",
+"agreed": "even when they are"
+}
+},
+{
+"id": "APr-Jenkinson-69a1",
+"n": "69a1",
+"label": "APr/Jenkinson",
+"kind": "R3",
+"set": "spot-check",
+"john": [
+17259
+],
+"rule_stop": 17260,
+"rule_every": 17260,
+"first": 17256,
+"without": [
+17259,
+17259
+],
+"with_rule": [
+17255,
+17255
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 17255,
+"off": {
+"rule_stop": 1,
+"rule_every": 1,
+"first": 3,
+"without_a": 0,
+"without_b": 0,
+"with_a": 4,
+"with_b": 4,
+"combined": 4
+},
+"words": {
+"john": "C Athenians against Thebans",
+"rule": "Athenians against Thebans D",
+"without a": "C Athenians against Thebans",
+"without b": "C Athenians against Thebans",
+"agreed": null
+}
+},
+{
+"id": "Top-124b1",
+"n": "124b1",
+"label": "Top/Owen",
+"kind": "R3",
+"set": "round 3 (used to make R3 and R4)",
+"john": [
+312
+],
+"rule_stop": 310,
+"rule_every": 310,
+"first": 312,
+"without": [
+312,
+312
+],
+"with_rule": [
+310,
+310
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 310,
+"off": {
+"rule_stop": 2,
+"rule_every": 2,
+"first": 0,
+"without_a": 0,
+"without_b": 0,
+"with_a": 2,
+"with_b": 2,
+"combined": 2
+},
+"words": {
+"john": "and to species but",
+"rule": "to genus and to",
+"without a": "and to species but",
+"without b": "and to species but",
+"agreed": null
+}
+},
+{
+"id": "ENross-1125b15",
+"n": "1125b15",
+"label": "NE/Ross",
+"kind": "R4",
+"set": "pilot",
+"john": [
+184
+],
+"rule_stop": 184,
+"rule_every": 184,
+"first": 193,
+"without": [
+181,
+181
+],
+"with_rule": [
+184,
+184
+],
+"with_rule_used": [
+"R4",
+"R4"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 184,
+"off": {
+"rule_stop": 0,
+"rule_every": 0,
+"first": 9,
+"without_a": 3,
+"without_b": 3,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "assign the term 'ambition'",
+"rule": "assign the term 'ambition'",
+"without a": "we do not assign",
+"without b": "we do not assign",
+"agreed": null
+}
+},
+{
+"id": "DA-427b1",
+"n": "427b1",
+"label": "DA/Smith",
+"kind": "R3",
+"set": "Smith (asked because readers doubted the rule)",
+"john": [
+146
+],
+"rule_stop": 161,
+"rule_every": null,
+"first": null,
+"without": [
+146,
+146
+],
+"with_rule": [
+155,
+155
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+150,
+146
+],
+"agreed": null,
+"combined": 155,
+"off": {
+"rule_stop": 15,
+"rule_every": null,
+"first": null,
+"without_a": 0,
+"without_b": 0,
+"with_a": 9,
+"with_b": 9,
+"combined": 9
+},
+"words": {
+"john": "to have accounted for",
+"rule": "and the soul continues",
+"without a": "to have accounted for",
+"without b": "to have accounted for",
+"agreed": null
+}
+},
+{
+"id": "Cat-14b1",
+"n": "14b1",
+"label": "Cat/Edghill",
+"kind": "R3",
+"set": "pilot",
+"john": [
+13057
+],
+"rule_stop": 13054,
+"rule_every": 13067,
+"first": 13051,
+"without": [
+13059,
+13059
+],
+"with_rule": [
+13056,
+13056
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 13056,
+"off": {
+"rule_stop": 3,
+"rule_every": 10,
+"first": 6,
+"without_a": 2,
+"without_b": 2,
+"with_a": 1,
+"with_b": 1,
+"combined": 1
+},
+"words": {
+"john": "to the propositions in",
+"rule": "the alphabet are prior",
+"without a": "propositions in reading and",
+"without b": "propositions in reading and",
+"agreed": null
+}
+},
+{
+"id": "Top-115a1",
+"n": "115a1",
+"label": "Top/Owen",
+"kind": "R3",
+"set": "pilot",
+"john": [
+207
+],
+"rule_stop": 208,
+"rule_every": 207,
+"first": 205,
+"without": [
+207,
+207
+],
+"with_rule": [
+207,
+207
+],
+"with_rule_used": [
+"R3",
+"R3"
+],
+"objections": [
+null,
+null
+],
+"agreed": null,
+"combined": 207,
+"off": {
+"rule_stop": 1,
+"rule_every": 0,
+"first": 2,
+"without_a": 0,
+"without_b": 0,
+"with_a": 0,
+"with_b": 0,
+"combined": 0
+},
+"words": {
+"john": "good and if to",
+"rule": "good and if to",
+"without a": "good and if to",
+"without b": "good and if to",
+"agreed": null
+}
+}
+]

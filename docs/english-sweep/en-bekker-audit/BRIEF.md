@@ -53,6 +53,10 @@ of the line's own words follow in that sentence. **Test it every time you land o
    sentence that begins right after it counts.
 
 Look for earlier words only until the first sentence end (`.` `;` `:` `?` `!` or a dash) or the first word that renders a later line.
+**Count it, every time.** From the place up to and including that last earlier word: *earlier* words render the Greek of an earlier line; *own* words render
+this line's Greek (or both lines'). An article, "of", "to", "in" or a helping verb belongs with the word it goes with. A word the translator supplies, with no Greek
+behind it, counts for neither. More earlier than own: the number moves (if three own words follow). A tie, or fewer: it stays. A line that opens by closing the last
+sentence is where this is most often missed. Where the count is within one, give it in `why`, as "own 2, earlier 3: moves".
 The examples file shows R7 decided on real lines. Read it before you start.
 
 Order: R5 if it applies; else R3 (a column's first line) or R4, with the fraction; else R1/R2, then R6, then R7.
