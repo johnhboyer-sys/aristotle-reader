@@ -63,6 +63,14 @@ for r in rows:
     if r['n'] not in [g[0] for g in C[r['chapter']]['greek']]: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
 order = lambda n: (int(re.match(r'\d+', n).group()), re.search('[ab]', n).group(), int(re.search(r'\d+$', n).group()))
 if ns != sorted(ns, key=order): bad.append('not in Bekker order')
+# a column that opens below line 1 (Mete 338b20), not at a book's start: its first line carries the column break
+col = lambda n: re.match(r'\d+[ab]', n).group(); firsts = {}
+for k in C:
+    for l, x, *_ in C[k]['greek']:
+        if x.strip(): firsts.setdefault((k.split('.')[0], col(l)), l)
+book1 = {}
+for (b_, c_), l in firsts.items(): book1.setdefault(b_, l)
+OPENS = {l for (b_, c_), l in firsts.items() if not re.fullmatch(r'\d+[ab]1', l) and l != book1[b_] and l in ns}
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = []
 for r in rows:
     k = r['chapter']; t = prose[k]; o = pos[k][r['i']] + r['half']
@@ -74,7 +82,7 @@ for r in rows:
     if len(hits) > 1 and (k, o) in hits and not [q for q, _ in hits if q != k and any(g[0].startswith(re.match(r'\d+[ab]', r['n']).group()) for g in C[q]['greek'])] and sum(q == k for q, _ in hits) == 1:
         print('  note:', r['n'], 'stands on the last words of its chapter, and they occur elsewhere too, but only once in its column, where the build looks:', at); hits = [(k, o)]
     if hits != [(k, o)]: bad.append(f"{r['n']}: phrase stands at {hits}, wanted {(k, o)}")
-    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
+    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS else ''))
 os.makedirs(f'{H}/{K}', exist_ok=True); sfx = f'-book{B}' if B else ''
 if not B:
     json.dump(rows, open(f'{H}/{K}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
