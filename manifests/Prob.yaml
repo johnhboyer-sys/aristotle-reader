@@ -24,10 +24,6 @@ chapters:
   source: grc_tei
   grc_tei: "tlg0086.tlg036.1st1K-grc1.xml"
   chapter_subtype: chapter
-  # Openings the division file misprints, or prints without their first words;
-  # each checked on the page scans of Bekker's Berlin edition (1831).
-  starts:
-    - { book: 19, n: 19, bekker: "919a9" }
   # First1KGreek has 889 problem divs, Forster prints 890 problems; 36 of the 38 books agree 1:1.
   # Book 1: the TEI has no div n=6 (its 55 divs are numbered 1-5, 7-56). Bekker's text
   # has the problem at 859b5 ("Διὰ τί τῶν ἀπὸ χολῆς νοσημάτων ἐν τῷ θέρει ... ὀξέα ... ἐν

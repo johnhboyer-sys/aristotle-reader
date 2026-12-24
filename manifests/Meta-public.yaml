@@ -42,13 +42,6 @@ english:
     chapter_marker: part
     strip_quote_repeats: true
     anchors: "meta-ross/anchors.yaml"   # gloss-aligned Bekker ticks (alignment-results/ross/Meta_ross_gloss_map.json)
-    # Lines Ross prints out of the order of their numbers: from..to stand
-    # directly before the line `before`. An undeclared run backwards fails preflight.
-    # 1029b3-12 end VII.3, before VII.4 opens at 1029b1 (the Greek here does the
-    # same). 1070a20, with the end of 19, follows 1070a11 in the English only.
-    moved_lines:
-      - { column: "1029b", from: 3,  to: 12, before: 1 }
-      - { column: "1070a", from: 20, to: 20, before: 12 }
 
 expected_line_gaps:
   - { column: "993a",  after: 27, next: 29 }
