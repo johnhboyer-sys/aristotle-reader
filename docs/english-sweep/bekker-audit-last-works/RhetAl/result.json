@@ -2125,18 +2125,16 @@
 {
 "n": "1424b40",
 "chapter": "1.3",
-"i": 1798,
-"rule": "R1",
-"how": "reread",
-"why": "own 4 (that they are situated), earlier 3 (near at hand): stays",
+"i": 1805,
+"rule": "R7",
+"how": "read by both models",
+"why": "own 2 (are situated), earlier 3 (near at hand): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 1805,
-1805,
-1798,
-1798
+1805
 ],
 "objections": [],
 "sent": [
@@ -2148,8 +2146,8 @@
 "live": 1809,
 "live_chapter": "1.3",
 "greek": "κατοικοῦντας, εἰ δὲ μή, τούτων ἅπερ ἂν ὑπάρχῃ, ταῦτα",
-"words": "that they are situated near at",
-"at": "that they are situated near at hand. If"
+"words": "If all these advantages are not",
+"at": "If all these advantages are not present, you"
 },
 {
 "n": "1425a1",
@@ -2885,21 +2883,15 @@
 {
 "n": "1426b5",
 "chapter": "1.4",
-"i": 681,
-"rule": "R7",
-"how": "reread, third",
-"why": "own 1 (cares), earlier 3 (for his friends = τῶν φίλων, the preposition going with its noun): moves",
-"better": {
-"i": 681,
-"w": "it is natural to",
-"why": "if \"for\" goes with \"friends\", own 1, earlier 3: moves"
-},
+"i": 677,
+"rule": "R1",
+"how": "read by both models",
+"why": "κήδεται; own 2 (cares for), earlier 2 (his friends): tie, stays",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 681,
-681,
-677,
 681
 ],
 "objections": [],
@@ -2912,8 +2904,8 @@
 "live": 679,
 "live_chapter": "1.4",
 "greek": "κήδεται, τοῦτον εἰκὸς καὶ τοὺς αὑτοῦ γονεῖς τιμᾶν· ὅστις δὲ τοὺς",
-"words": "it is natural to suppose that",
-"at": "it is natural to suppose that he honours"
+"words": "cares for his friends it is",
+"at": "cares for his friends, it is natural to"
 },
 {
 "n": "1426b10",
@@ -3425,22 +3417,16 @@
 {
 "n": "1427b20",
 "chapter": "1.6",
-"i": 109,
-"rule": "R1",
-"how": "reread, third",
-"why": "own 5 (he has done; of a, with tendency = φέρον), earlier 4 (anything contradictory or, discreditable): stays",
-"better": {
 "i": 118,
-"w": "tendency or is likely",
-"why": "if \"of a\" goes with \"discreditable\" (εἰς μοχθηρίαν), own 3, earlier 6: moves, and φέρον, the line's first word, is \"tendency\""
-},
+"rule": "R7",
+"how": "read by both models",
+"why": "own 3 (he has done), earlier 6 (anything contradictory or of a discreditable): moves",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 118,
-118,
-109,
-109
+118
 ],
 "objections": [],
 "sent": [
@@ -3452,8 +3438,8 @@
 "live": 115,
 "live_chapter": "1.6",
 "greek": "φέρον} ἔπραξεν ἢ ἔτι πράξειεν ἄν, εἰ καιροὶ παραπέσοιεν",
-"words": "he has done anything contradictory or",
-"at": "he has done anything contradictory or of a"
+"words": "tendency or is likely in the",
+"at": "tendency, or is likely in the future, if"
 },
 {
 "n": "1427b25",

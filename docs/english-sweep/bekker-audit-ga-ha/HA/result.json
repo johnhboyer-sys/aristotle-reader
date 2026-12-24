@@ -1773,18 +1773,16 @@
 {
 "n": "490b25",
 "chapter": "1.6",
-"i": 258,
-"rule": "R1",
-"how": "reread",
-"why": "own 1 (Serpents), earlier 2 (in general), but only two own words (are oviparous) would follow before the semicolon: stays",
+"i": 261,
+"rule": "R7",
+"how": "read by both models",
+"why": "R1 at Serpents (ὄφεις); own 1 (Serpents), earlier 2 (in general, οἱ μὲν ἄλλοι): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 261,
-261,
-258,
-258
+261
 ],
 "objections": [],
 "sent": [
@@ -1796,8 +1794,8 @@
 "live": 261,
 "live_chapter": "1.6",
 "greek": "ᾠοτοκοῦσιν ὄφεις, ἡ δ' ἔχιδνα μόνον ζῳοτοκεῖ. Τὰ μὲν γὰρ",
-"words": "Serpents in general are oviparous the",
-"at": "Serpents in general are oviparous; the adder, an"
+"words": "are oviparous the adder an exceptional",
+"at": "are oviparous; the adder, an exceptional case, is"
 },
 {
 "n": "490b30",
@@ -7090,10 +7088,10 @@
 {
 "n": "503b30",
 "chapter": "2.12",
-"i": 8,
-"rule": "R7",
-"how": "third",
-"why": "ἔχουσι shares 'resemble'; own 1, earlier 2 (the above-mentioned): moves to ζῴοις",
+"i": 5,
+"rule": "R1",
+"how": "read by both models",
+"why": "(ὁμοίως) ἔχουσι = resemble; own 2, earlier 1 (above-mentioned): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -7111,8 +7109,8 @@
 "live": 13,
 "live_chapter": "2.12",
 "greek": "ἔχουσι ζῴοις· καὶ γὰρ κεφαλὴν καὶ αὐχένα πάντ' ἔχει καὶ",
-"words": "animals that is to say they",
-"at": "animals; that is to say, they have in"
+"words": "resemble the above-mentioned animals that is",
+"at": "resemble the above-mentioned animals; that is to say,"
 },
 {
 "n": "503b35",
@@ -7701,21 +7699,15 @@
 {
 "n": "505a20",
 "chapter": "2.13",
-"i": 565,
-"rule": "R1",
-"how": "reread",
-"why": "τοῦτον ἔχει τὸν τρόπον = so much; own 2, earlier 5 or 6 (for the number of gills, in), but fewer than three own words follow in that sentence: stays",
-"better": {
-"i": 575,
-"w": "fishes Again fishes differ",
-"why": "ἰχθύσι, the line's first word, is 'fishes', and the rest of the line is the next sentence"
-},
+"i": 572,
+"rule": "R7",
+"how": "read by both models",
+"why": "from “So much” (τοῦτον ἔχει τὸν τρόπον): own 2 (so much), earlier 5 (for the number of gills): moves to “as found in fishes”",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 575,
-565,
-565,
 565
 ],
 "objections": [
@@ -7731,8 +7723,8 @@
 "live": 574,
 "live_chapter": "2.13",
 "greek": "ἰχθύσι τοῦτον ἔχει τὸν τρόπον. Ἔτι δὲ πρὸς τἆλλα ζῷα οἱ",
-"words": "So much for the number of",
-"at": "So much for the number of gills as"
+"words": "as found in fishes Again fishes",
+"at": "as found in fishes. Again, fishes differ from"
 },
 {
 "n": "505a25",
@@ -15802,10 +15794,10 @@
 {
 "n": "524b20",
 "chapter": "4.1",
-"i": 1205,
-"rule": "R1",
-"how": "third, confirmed",
-"why": "ἔχει = the animal has; own 8 (to the gut), earlier 7 (enveloped in one and the same membrane): stays",
+"i": 1220,
+"rule": "R7",
+"how": "read by both models",
+"why": "own 6 (has the vesicle and the gut), earlier 7 (enveloped in one and the same membrane): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -15823,8 +15815,8 @@
 "live": 1220,
 "live_chapter": "4.1",
 "greek": "ἔχει τὸν πόρον τῷ ἐντέρῳ, καὶ ἀφίησι κατὰ ταὐτὸν τόν τε",
-"words": "the animal has the vesicle and",
-"at": "the animal has the vesicle and the gut"
+"words": "and by the same orifice discharges",
+"at": "and by the same orifice discharges both the"
 },
 {
 "n": "524b25",
@@ -18859,10 +18851,10 @@
 {
 "n": "532b30",
 "chapter": "4.8",
-"i": 9,
-"rule": "R1",
-"how": "third, confirmed",
-"why": "ὑπάρχουσιν = there are, ἁπᾶσιν = in animals; own 2, earlier 1 (diversities): stays",
+"i": 19,
+"rule": "R7",
+"how": "read by both models",
+"why": "from “there are” (ὑπάρχουσιν): own 4 (there are, in animals), earlier 6 (diversities, with regard to the senses): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -18880,8 +18872,8 @@
 "live": 12,
 "live_chapter": "4.8",
 "greek": "ἁπᾶσιν ὑπάρχουσιν, ἀλλὰ τοῖς μὲν πᾶσαι τοῖς δ'",
-"words": "there are diversities in animals with",
-"at": "there are diversities in animals with regard to"
+"words": "seeing that some animals have the",
+"at": "seeing that some animals have the use of"
 },
 {
 "n": "533a1",
@@ -32214,10 +32206,10 @@
 {
 "n": "567b10",
 "chapter": "6.13",
-"i": 353,
-"rule": "R1",
-"how": "third, confirmed",
-"why": "συμβαίνειν μαλακίων = takes place in regard to molluscs: own 6, earlier 2 (in general = ἄλλων): stays",
+"i": 361,
+"rule": "R7",
+"how": "read by both models",
+"why": "own 3 (takes place, molluscs), earlier 5 (in regard to, in general): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -32235,8 +32227,8 @@
 "live": 353,
 "live_chapter": "6.13",
 "greek": "συμβαίνειν μαλακίων, ἀλλ' ἐπὶ τῶν σηπιῶν ὦπται ἐν τῷ",
-"words": "takes place in regard to molluscs",
-"at": "takes place in regard to molluscs in general,"
+"words": "though up to the present time",
+"at": "though up to the present time the phenomenon"
 },
 {
 "n": "567b15",
@@ -40733,18 +40725,16 @@
 {
 "n": "588b5",
 "chapter": "8.1",
-"i": 277,
+"i": 273,
 "rule": "R7",
-"how": "reread",
-"why": "own 1 (Nature), earlier 14 (proceeds little by little ... in such a way = 588b4 incl. Οὕτω): moves; impossible to determine follows",
+"how": "read by both models",
+"why": "own 1 (Nature), earlier 10 (proceeds little by little ... animal life): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 273,
-273,
-277,
-277
+273
 ],
 "objections": [],
 "sent": [
@@ -40756,8 +40746,8 @@
 "live": 262,
 "live_chapter": "8.1",
 "greek": "ἡ φύσις, ὥστε τῇ συνεχείᾳ λανθάνει τὸ μεθόριον αὐτῶν",
-"words": "that it is impossible to determine",
-"at": "that it is impossible to determine the exact"
+"words": "in such a way that it",
+"at": "in such a way that it is impossible"
 },
 {
 "n": "588b10",
@@ -42284,10 +42274,10 @@
 {
 "n": "592b15",
 "chapter": "8.3",
-"i": 228,
-"rule": "R2",
-"how": "third",
-"why": "πάντα = all three; own 2, earlier 2 (are carnivorous): a tie, stays",
+"i": 232,
+"rule": "R7",
+"how": "read by both models",
+"why": "own 1 (all), earlier 2 (are carnivorous): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -42305,8 +42295,8 @@
 "live": 228,
 "live_chapter": "8.3",
 "greek": "πάντα. Εἰσὶ δὲ καὶ τῶν μὴ γαμψωνύχων ἔνιοι",
-"words": "all three are carnivorous Again of",
-"at": "all three are carnivorous. Again, of birds that"
+"words": "Again of birds that have not",
+"at": "Again, of birds that have not crooked talons"
 },
 {
 "n": "592b20",
@@ -43190,10 +43180,10 @@
 {
 "n": "595a20",
 "chapter": "8.6",
-"i": 162,
-"rule": "R7",
-"how": "third",
-"why": "παχύτητα = fat; own 1, earlier 2 (more rapidly): moves to ὡς κατὰ μέγεθος",
+"i": 159,
+"rule": "R1",
+"how": "read by both models",
+"why": "παχύτητα = fat; R7: own 6 (fat, in proportion to its size), earlier 6 (more rapidly, than any other animal): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -43211,8 +43201,8 @@
 "live": 162,
 "live_chapter": "8.6",
 "greek": "παχύτητα ὡς κατὰ μέγεθος· πιαίνεται γὰρ ἐν ἑξήκοντα",
-"words": "in proportion to its size than",
-"at": "in proportion to its size than any other"
+"words": "fat more rapidly in proportion to",
+"at": "fat more rapidly in proportion to its size"
 },
 {
 "n": "595a25",
@@ -50471,10 +50461,10 @@
 {
 "n": "613b15",
 "chapter": "9.8",
-"i": 104,
-"rule": "R1",
-"how": "third",
-"why": "καὶ οἱ πέρδικες; own 5, earlier 11 (when they go to rest ... wings), but the next sentence opens with b16-17's English and has hardly any of this line's words: stays",
+"i": 120,
+"rule": "R7",
+"how": "read by both models",
+"why": "own 5 (and partridges like barn-door hens), earlier 11 (when they go to rest ... wings): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -50492,8 +50482,8 @@
 "live": 105,
 "live_chapter": "9.8",
 "greek": "καὶ οἱ πέρδικες, ὥσπερ αἱ ἀλεκτορίδες. Καὶ οὐκ ἐν τῷ αὐτῷ",
-"words": "and partridges like barn-door hens when",
-"at": "and partridges, like barn-door hens, when they go"
+"words": "Not to be discovered as might",
+"at": "Not to be discovered, as might be the"
 },
 {
 "n": "613b20",

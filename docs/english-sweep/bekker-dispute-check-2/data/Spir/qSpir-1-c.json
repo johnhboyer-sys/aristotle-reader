@@ -1,0 +1,91 @@
+[
+{
+"n": "481a20",
+"i": 296,
+"w": "nutriment, by what passage",
+"rule": "R7",
+"why": "own 2 (there is), earlier 3 (some residue ... all): moves past all",
+"free": false,
+"objection": null
+},
+{
+"n": "481a30",
+"i": 16,
+"w": "in the lungs; for",
+"rule": "R1",
+"why": "ἐν τῷ πνεύμονι = in the lungs; R5 not met",
+"free": false,
+"objection": null
+},
+{
+"n": "481b20",
+"i": 320,
+"w": "to all parts of",
+"rule": "R1",
+"why": "πρὸς τὰ κάτω καὶ τὰ ἄλλα = to all parts ... lower; distributed is the line before",
+"free": false,
+"objection": null
+},
+{
+"n": "482a30",
+"i": 22,
+"w": "others do not even",
+"rule": "R7",
+"why": "own 1 (Democritus), earlier 11 (do not deal ... the process): moves; R5 not met, only 4 words of the line before",
+"free": false,
+"objection": null
+},
+{
+"n": "482b5",
+"i": 209,
+"w": "the most remote parts",
+"rule": "R1",
+"why": "τῶν ἐσχάτων; R7 turned down: own 4 (the most remote parts), earlier 4 (in some different way), tie",
+"free": false,
+"objection": null
+},
+{
+"n": "483a35",
+"i": 245,
+"w": "makes it, and that",
+"rule": "R1",
+"why": "ταύτην ποιοῦν = makes it; or is the line before",
+"free": false,
+"objection": null
+},
+{
+"n": "484a5",
+"i": 771,
+"w": "to that of the",
+"rule": "R5",
+"why": "four words close the sentence, 11 words of the line before remain; fraction 30/34 of 731-775",
+"free": false,
+"objection": {
+"i": 776,
+"w": "Now the heat seems",
+"why": "the line's main matter starts here; the fraction lands in the line before's"
+}
+},
+{
+"n": "485a30",
+"i": 29,
+"w": "power—the power to",
+"rule": "R5",
+"why": "four words close the sentence, 13 words of the line before remain; fraction 21/25 of 0-33",
+"free": false,
+"objection": {
+"i": 34,
+"w": "For in the case",
+"why": "οὐδὲ γὰρ starts here; the fraction lands in the line before's"
+}
+},
+{
+"n": "485a35",
+"i": 111,
+"w": "the coppersmith, the carpenter",
+"rule": "R1",
+"why": "χαλκευτικόν = the coppersmith",
+"free": false,
+"objection": null
+}
+]

@@ -6738,18 +6738,16 @@
 {
 "n": "843a25",
 "chapter": "1.130",
-"i": 255,
-"rule": "R1",
-"how": "reread",
-"why": "ποτὲ μέν; R6 count: own 1 (for = γάρ), later 2 (it appears = διαφαίνεσθαι): stays",
+"i": 252,
+"rule": "R6",
+"how": "read by both models",
+"why": "5 of 7 readings here, 2 on the word before. ποτὲ μὲν γάρ = for ... at one time; own 1 (for), later 1 (appears): back to the clause start",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 252,
-252,
-255,
-255
+252
 ],
 "objections": [],
 "sent": [
@@ -6761,8 +6759,8 @@
 "live": 255,
 "live_chapter": "1.130",
 "greek": "ποτὲ μὲν γὰρ ζοφεράν, ποτὲ δὲ κυανῆν, πολλάκις",
-"words": "at one time dark at another",
-"at": "at one time dark, at another blue, and"
+"words": "for it appears at one time",
+"at": "for it appears at one time dark, at"
 },
 {
 "n": "843a30",

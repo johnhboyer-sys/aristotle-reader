@@ -1,0 +1,611 @@
+{
+ "read": 237,
+ "holds": 223,
+ "move": [
+  {
+   "n": "490b25",
+   "file": 258,
+   "file_words": "Serpents in general are oviparous the adder",
+   "file_rule": "R1",
+   "greek": "ᾠοτοκοῦσιν ὄφεις, ἡ δ' ἔχιδνα μόνον ζῳοτοκεῖ. Τὰ μὲν γὰρ",
+   "readings": [
+    [
+     "1-1-a",
+     261,
+     "R7"
+    ],
+    [
+     "1-1-b",
+     261,
+     "R7"
+    ],
+    [
+     "fHA-1-c",
+     261,
+     "R7"
+    ],
+    [
+     "qHA-1-c",
+     261,
+     "R7"
+    ],
+    [
+     "rHA-5-a",
+     258,
+     "R1"
+    ],
+    [
+     "rHA-5-b",
+     258,
+     "R1"
+    ],
+    [
+     "t1-1-c",
+     261,
+     "R7"
+    ]
+   ],
+   "new": 261,
+   "new_words": "are oviparous the adder an exceptional case",
+   "rule": "R7",
+   "by": "count",
+   "why": "R1 at Serpents (ὄφεις); own 1 (Serpents), earlier 2 (in general, οἱ μὲν ἄλλοι): moves"
+  },
+  {
+   "n": "503b30",
+   "file": 8,
+   "file_words": "animals that is to say they have",
+   "file_rule": "R7",
+   "greek": "ἔχουσι ζῴοις· καὶ γὰρ κεφαλὴν καὶ αὐχένα πάντ' ἔχει καὶ",
+   "readings": [
+    [
+     "2-2-a",
+     8,
+     "R7"
+    ],
+    [
+     "2-2-b",
+     8,
+     "R1"
+    ],
+    [
+     "fHA-1-c",
+     5,
+     "R1"
+    ],
+    [
+     "qHA-1-c",
+     5,
+     "R1"
+    ],
+    [
+     "t2-1-c",
+     8,
+     "R7"
+    ]
+   ],
+   "new": 5,
+   "new_words": "resemble the above-mentioned animals that is to",
+   "rule": "R1",
+   "by": "count",
+   "why": "(ὁμοίως) ἔχουσι = resemble; own 2, earlier 1 (above-mentioned): stays"
+  },
+  {
+   "n": "505a20",
+   "file": 565,
+   "file_words": "So much for the number of gills",
+   "file_rule": "R1",
+   "greek": "ἰχθύσι τοῦτον ἔχει τὸν τρόπον. Ἔτι δὲ πρὸς τἆλλα ζῷα οἱ",
+   "readings": [
+    [
+     "2-2-a",
+     575,
+     "R2"
+    ],
+    [
+     "2-2-b",
+     565,
+     "R2"
+    ],
+    [
+     "fHA-1-c",
+     572,
+     "R7"
+    ],
+    [
+     "qHA-1-c",
+     575,
+     "R1"
+    ],
+    [
+     "rHA-1-a",
+     565,
+     "R1"
+    ],
+    [
+     "rHA-1-b",
+     565,
+     "R1"
+    ],
+    [
+     "t2-1-c",
+     565,
+     "R2"
+    ]
+   ],
+   "new": 572,
+   "new_words": "as found in fishes Again fishes differ",
+   "rule": "R7",
+   "by": "count",
+   "why": "from “So much” (τοῦτον ἔχει τὸν τρόπον): own 2 (so much), earlier 5 (for the number of gills): moves to “as found in fishes”"
+  },
+  {
+   "n": "524b20",
+   "file": 1205,
+   "file_words": "the animal has the vesicle and the",
+   "file_rule": "R1",
+   "greek": "ἔχει τὸν πόρον τῷ ἐντέρῳ, καὶ ἀφίησι κατὰ ταὐτὸν τόν τε",
+   "readings": [
+    [
+     "4-1-a",
+     1220,
+     "R7"
+    ],
+    [
+     "4-1-b",
+     1205,
+     "R1"
+    ],
+    [
+     "dHA-1-c",
+     1205,
+     "R1"
+    ],
+    [
+     "fHA-1-c",
+     1220,
+     "R7"
+    ],
+    [
+     "qHA-1-c",
+     1220,
+     "R7"
+    ],
+    [
+     "t4-1-c",
+     1205,
+     "R1"
+    ]
+   ],
+   "new": 1220,
+   "new_words": "and by the same orifice discharges both",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 6 (has the vesicle and the gut), earlier 7 (enveloped in one and the same membrane): moves"
+  },
+  {
+   "n": "532b30",
+   "file": 9,
+   "file_words": "there are diversities in animals with regard",
+   "file_rule": "R1",
+   "greek": "ἁπᾶσιν ὑπάρχουσιν, ἀλλὰ τοῖς μὲν πᾶσαι τοῖς δ'",
+   "readings": [
+    [
+     "4-2-a",
+     9,
+     "R1"
+    ],
+    [
+     "4-2-b",
+     12,
+     "R1"
+    ],
+    [
+     "dHA-1-c",
+     9,
+     "R1"
+    ],
+    [
+     "fHA-2-c",
+     12,
+     "R1"
+    ],
+    [
+     "qHA-2-c",
+     19,
+     "R7"
+    ],
+    [
+     "t4-1-c",
+     9,
+     "R1"
+    ]
+   ],
+   "new": 19,
+   "new_words": "seeing that some animals have the use",
+   "rule": "R7",
+   "by": "count",
+   "why": "from “there are” (ὑπάρχουσιν): own 4 (there are, in animals), earlier 6 (diversities, with regard to the senses): moves"
+  },
+  {
+   "n": "567b10",
+   "file": 353,
+   "file_words": "takes place in regard to molluscs in",
+   "file_rule": "R1",
+   "greek": "συμβαίνειν μαλακίων, ἀλλ' ἐπὶ τῶν σηπιῶν ὦπται ἐν τῷ",
+   "readings": [
+    [
+     "6-2-a",
+     353,
+     "R1"
+    ],
+    [
+     "6-2-b",
+     361,
+     "R7"
+    ],
+    [
+     "dHA-1-c",
+     361,
+     "R7"
+    ],
+    [
+     "eHA-1-c",
+     353,
+     "R1"
+    ],
+    [
+     "fHA-2-c",
+     361,
+     "R7"
+    ],
+    [
+     "qHA-2-c",
+     361,
+     "R7"
+    ],
+    [
+     "t6-1-c",
+     353,
+     "R1"
+    ]
+   ],
+   "new": 361,
+   "new_words": "though up to the present time the",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 3 (takes place, molluscs), earlier 5 (in regard to, in general): moves"
+  },
+  {
+   "n": "588b5",
+   "file": 277,
+   "file_words": "that it is impossible to determine the",
+   "file_rule": "R7",
+   "greek": "ἡ φύσις, ὥστε τῇ συνεχείᾳ λανθάνει τὸ μεθόριον αὐτῶν",
+   "readings": [
+    [
+     "8-1-a",
+     273,
+     "R7"
+    ],
+    [
+     "8-1-b",
+     273,
+     "R7"
+    ],
+    [
+     "fHA-3-c",
+     273,
+     "R7"
+    ],
+    [
+     "qHA-3-c",
+     273,
+     "R7"
+    ],
+    [
+     "rHA-6-a",
+     277,
+     "R7"
+    ],
+    [
+     "rHA-6-b",
+     277,
+     "R7"
+    ],
+    [
+     "t8-1-c",
+     273,
+     "R7"
+    ]
+   ],
+   "new": 273,
+   "new_words": "in such a way that it is",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 1 (Nature), earlier 10 (proceeds little by little ... animal life): moves"
+  },
+  {
+   "n": "592b15",
+   "file": 228,
+   "file_words": "all three are carnivorous Again of birds",
+   "file_rule": "R2",
+   "greek": "πάντα. Εἰσὶ δὲ καὶ τῶν μὴ γαμψωνύχων ἔνιοι",
+   "readings": [
+    [
+     "8-1-a",
+     228,
+     "R2"
+    ],
+    [
+     "8-1-b",
+     228,
+     "R2"
+    ],
+    [
+     "fHA-3-c",
+     232,
+     "R7"
+    ],
+    [
+     "qHA-3-c",
+     232,
+     "R7"
+    ],
+    [
+     "t8-1-c",
+     228,
+     "R2"
+    ]
+   ],
+   "new": 232,
+   "new_words": "Again of birds that have not crooked",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 1 (all), earlier 2 (are carnivorous): moves"
+  },
+  {
+   "n": "595a20",
+   "file": 162,
+   "file_words": "in proportion to its size than any",
+   "file_rule": "R7",
+   "greek": "παχύτητα ὡς κατὰ μέγεθος· πιαίνεται γὰρ ἐν ἑξήκοντα",
+   "readings": [
+    [
+     "8-2-a",
+     162,
+     "R7"
+    ],
+    [
+     "8-2-b",
+     162,
+     "R7"
+    ],
+    [
+     "fHA-3-c",
+     159,
+     "R1"
+    ],
+    [
+     "qHA-3-c",
+     159,
+     "R1"
+    ],
+    [
+     "t8-1-c",
+     162,
+     "R7"
+    ]
+   ],
+   "new": 159,
+   "new_words": "fat more rapidly in proportion to its",
+   "rule": "R1",
+   "by": "count",
+   "why": "παχύτητα = fat; R7: own 6 (fat, in proportion to its size), earlier 6 (more rapidly, than any other animal): tie, stays"
+  },
+  {
+   "n": "613b15",
+   "file": 104,
+   "file_words": "and partridges like barn-door hens when they",
+   "file_rule": "R1",
+   "greek": "καὶ οἱ πέρδικες, ὥσπερ αἱ ἀλεκτορίδες. Καὶ οὐκ ἐν τῷ αὐτῷ",
+   "readings": [
+    [
+     "9-1-a",
+     104,
+     "R1"
+    ],
+    [
+     "9-1-b",
+     104,
+     "R1"
+    ],
+    [
+     "fHA-3-c",
+     120,
+     "R7"
+    ],
+    [
+     "qHA-3-c",
+     120,
+     "R7"
+    ],
+    [
+     "t9-1-c",
+     104,
+     "R1"
+    ]
+   ],
+   "new": 120,
+   "new_words": "Not to be discovered as might be",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 5 (and partridges like barn-door hens), earlier 11 (when they go to rest ... wings): moves"
+  }
+ ],
+ "record": [
+  {
+   "n": "588b25",
+   "file": 557,
+   "file_words": "the reproduction of their own particular species",
+   "file_rule": "R1",
+   "greek": "πλὴν οἷον αὐτὸ ποιῆσαι πάλιν ἕτερον, ὅσα γίνεται διὰ σπέρματος·",
+   "readings": [
+    [
+     "8-1-a",
+     553,
+     "R4"
+    ],
+    [
+     "8-1-b",
+     557,
+     "R1"
+    ],
+    [
+     "dHA-1-c",
+     557,
+     "R1"
+    ],
+    [
+     "fHA-3-c",
+     553,
+     "R4"
+    ],
+    [
+     "qHA-3-c",
+     553,
+     "R4"
+    ],
+    [
+     "t8-1-c",
+     557,
+     "R1"
+    ]
+   ],
+   "new": 553,
+   "new_words": "function seems to be the reproduction of",
+   "rule": "R4",
+   "by": "readings",
+   "why": "the reproduction of their own comes after ὅσα γίνεται διὰ σπέρματος; 8/18 of words 544-563"
+  },
+  {
+   "n": "602a25",
+   "file": 591,
+   "file_words": "than flat fish with a north wind",
+   "file_rule": "R7",
+   "greek": "ἐν τοῖς βορείοις τῶν μακρῶν καὶ τῶν πλατέων. Οἱ δὲ θύννοι καὶ",
+   "readings": [
+    [
+     "8-3-a",
+     591,
+     "R7"
+    ],
+    [
+     "8-3-b",
+     591,
+     "R7"
+    ],
+    [
+     "fHA-3-c",
+     588,
+     "R4"
+    ],
+    [
+     "qHA-3-c",
+     588,
+     "R4"
+    ],
+    [
+     "t8-1-c",
+     591,
+     "R7"
+    ]
+   ],
+   "new": 588,
+   "new_words": "will be caught than flat fish with",
+   "rule": "R4",
+   "by": "count",
+   "why": "ἐν τοῖς βορείοις = with a north wind blowing comes last; 17/25 of words 566-598"
+  },
+  {
+   "n": "569b5",
+   "file": 363,
+   "file_words": "that in cold weather they are not",
+   "file_rule": "R5",
+   "greek": "ἀνέρχεται· ἁλιευομένων γάρ, ἐὰν μὲν ᾖ ψῦχος, οὐχ ἁλίσκεται,",
+   "readings": [
+    [
+     "6-2-a",
+     363,
+     "R5"
+    ],
+    [
+     "6-2-b",
+     364,
+     "R5"
+    ],
+    [
+     "fHA-2-c",
+     359,
+     "R7"
+    ],
+    [
+     "qHA-2-c",
+     359,
+     "R7"
+    ]
+   ],
+   "new": 359,
+   "new_words": "we have the fact that in cold",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 1 (come), earlier 4 (out of the ground): moves"
+  }
+ ],
+ "stay": [
+  {
+   "n": "513b25",
+   "file": 1077,
+   "file_words": "And that vessel which extends to the",
+   "file_rule": "R6",
+   "greek": "ἐπὶ τὸν σφόνδυλον τοῦ τραχήλου τείνουσα φλὲψ καὶ τὴν ῥάχιν",
+   "readings": [
+    [
+     "3-1-a",
+     1077,
+     "R6"
+    ],
+    [
+     "3-1-b",
+     1077,
+     "R6"
+    ],
+    [
+     "fHA-1-c",
+     1082,
+     "R1"
+    ],
+    [
+     "qHA-1-c",
+     1082,
+     "R1"
+    ],
+    [
+     "s1HA-c",
+     1082,
+     "R1"
+    ],
+    [
+     "t3-1-c",
+     1077,
+     "R6"
+    ]
+   ],
+   "new": 1082,
+   "new_words": "to the vertebra of the neck and",
+   "rule": "R1",
+   "by": "readings",
+   "why": "3 of 6 readings here, 3 on the word before. ἐπὶ τὸν σφόνδυλον; the sentence opens with the line before's Ἡ δ'"
+  }
+ ]
+}

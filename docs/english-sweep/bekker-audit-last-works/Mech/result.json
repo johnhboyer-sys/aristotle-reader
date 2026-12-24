@@ -561,18 +561,16 @@
 {
 "n": "848b25",
 "chapter": "1.2",
-"i": 295,
-"rule": "R6",
-"how": "reread",
-"why": "φέρεσθαι = is moved; clause opens 'it is', own 1 (is), other 1 (necessarily); R7: own 6 (is moved, according to the proportion), earlier 4 (necessarily, of the sides), 'of the parallelogram' supplied: stays",
+"i": 298,
+"rule": "R2",
+"how": "read by both models",
+"why": "from “moved” (φέρεσθαι λόγον): own 5 (moved according to the proportion), earlier 3 (of the sides; “of the parallelogram” is supplied): stays. No R6: “necessarily” is the line before",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 298,
-298,
-295,
-295
+298
 ],
 "objections": [],
 "sent": [
@@ -584,8 +582,8 @@
 "live": 309,
 "live_chapter": "1.2",
 "greek": "φέρεσθαι λόγον. εἰ γὰρ ἄλλον τινά, οὐκ οἰσθήσεται κατὰ",
-"words": "it is necessarily moved according to",
-"at": "it is necessarily moved according to the proportion"
+"words": "moved according to the proportion of",
+"at": "moved according to the proportion of the sides of"
 },
 {
 "n": "848b30",

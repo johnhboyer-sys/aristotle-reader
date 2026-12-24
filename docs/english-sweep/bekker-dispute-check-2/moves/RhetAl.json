@@ -1,0 +1,210 @@
+{
+ "read": 83,
+ "holds": 79,
+ "move": [
+  {
+   "n": "1424b40",
+   "file": 1798,
+   "file_words": "that they are situated near at hand",
+   "file_rule": "R1",
+   "greek": "κατοικοῦντας, εἰ δὲ μή, τούτων ἅπερ ἂν ὑπάρχῃ, ταῦτα",
+   "readings": [
+    [
+     "1-1-a",
+     1805,
+     "R7"
+    ],
+    [
+     "1-1-b",
+     1805,
+     "R7"
+    ],
+    [
+     "fRhetAl-1-c",
+     1805,
+     "R7"
+    ],
+    [
+     "qRhetAl-1-c",
+     1805,
+     "R7"
+    ],
+    [
+     "rRhetAl-1-a",
+     1798,
+     "R1"
+    ],
+    [
+     "rRhetAl-1-b",
+     1798,
+     "R1"
+    ],
+    [
+     "s2RhetAl-c",
+     1805,
+     "R7"
+    ],
+    [
+     "t1-1-c",
+     1805,
+     "R7"
+    ]
+   ],
+   "new": 1805,
+   "new_words": "If all these advantages are not present",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 2 (are situated), earlier 3 (near at hand): moves"
+  },
+  {
+   "n": "1426b5",
+   "file": 681,
+   "file_words": "it is natural to suppose that he",
+   "file_rule": "R7",
+   "greek": "κήδεται, τοῦτον εἰκὸς καὶ τοὺς αὑτοῦ γονεῖς τιμᾶν· ὅστις δὲ τοὺς",
+   "readings": [
+    [
+     "1-1-a",
+     681,
+     "R7"
+    ],
+    [
+     "1-1-b",
+     681,
+     "R7"
+    ],
+    [
+     "fRhetAl-1-c",
+     677,
+     "R1"
+    ],
+    [
+     "qRhetAl-1-c",
+     677,
+     "R7"
+    ],
+    [
+     "rRhetAl-1-a",
+     677,
+     "R1"
+    ],
+    [
+     "rRhetAl-1-b",
+     681,
+     "R7"
+    ],
+    [
+     "rRhetAl-8-c",
+     681,
+     "R7"
+    ],
+    [
+     "t1-1-c",
+     681,
+     "R7"
+    ]
+   ],
+   "new": 677,
+   "new_words": "cares for his friends it is natural",
+   "rule": "R1",
+   "by": "count",
+   "why": "κήδεται; own 2 (cares for), earlier 2 (his friends): tie, stays"
+  },
+  {
+   "n": "1427b20",
+   "file": 109,
+   "file_words": "he has done anything contradictory or of",
+   "file_rule": "R1",
+   "greek": "φέρον} ἔπραξεν ἢ ἔτι πράξειεν ἄν, εἰ καιροὶ παραπέσοιεν",
+   "readings": [
+    [
+     "1-2-a",
+     118,
+     "R7"
+    ],
+    [
+     "1-2-b",
+     118,
+     "R7"
+    ],
+    [
+     "fRhetAl-1-c",
+     118,
+     "R7"
+    ],
+    [
+     "qRhetAl-1-c",
+     118,
+     "R7"
+    ],
+    [
+     "rRhetAl-1-a",
+     109,
+     "R1"
+    ],
+    [
+     "rRhetAl-1-b",
+     109,
+     "R1"
+    ],
+    [
+     "rRhetAl-8-c",
+     109,
+     "R1"
+    ],
+    [
+     "t1-1-c",
+     118,
+     "R7"
+    ]
+   ],
+   "new": 118,
+   "new_words": "tendency or is likely in the future",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 3 (he has done), earlier 6 (anything contradictory or of a discreditable): moves"
+  }
+ ],
+ "record": [
+  {
+   "n": "1443b25",
+   "file": 1974,
+   "file_words": "of which our opponent has informed our",
+   "file_rule": "R1",
+   "greek": "ἃ μὲν εἰδέναι τοὺς ἀκούοντας ἐποίησε, παραλείψομεν,",
+   "readings": [
+    [
+     "1-4-a",
+     1974,
+     "R1"
+    ],
+    [
+     "1-4-b",
+     1974,
+     "R1"
+    ],
+    [
+     "fRhetAl-1-c",
+     1969,
+     "R4"
+    ],
+    [
+     "qRhetAl-1-c",
+     1969,
+     "R4"
+    ],
+    [
+     "t1-1-c",
+     1974,
+     "R1"
+    ]
+   ],
+   "new": 1969,
+   "new_words": "no mention of the accusations of which",
+   "rule": "R4",
+   "by": "readings",
+   "why": "of which he has informed our hearers comes after παραλείψομεν; 3/74 of about 110 words"
+  }
+ ],
+ "stay": []
+}

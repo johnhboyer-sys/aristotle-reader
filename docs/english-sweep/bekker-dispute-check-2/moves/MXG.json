@@ -1,0 +1,142 @@
+{
+ "read": 16,
+ "holds": 13,
+ "move": [
+  {
+   "n": "978a20",
+   "file": 542,
+   "file_words": "limit is unlimited Again if God is",
+   "file_rule": "R7",
+   "greek": "πέρας μέγεθος ὄν, ἄπειρόν ἐστιν. ἔτι δὲ σφαιροειδῆ ὄντα",
+   "readings": [
+    [
+     "1-1-a",
+     542,
+     "R7"
+    ],
+    [
+     "1-1-b",
+     537,
+     "R1"
+    ],
+    [
+     "fMXG-1-c",
+     537,
+     "R1"
+    ],
+    [
+     "qMXG-1-c",
+     537,
+     "R7"
+    ],
+    [
+     "rMXG-1-a",
+     542,
+     "R7"
+    ],
+    [
+     "rMXG-1-b",
+     542,
+     "R7"
+    ],
+    [
+     "s2MXG-c",
+     537,
+     "R1"
+    ],
+    [
+     "t1-1-c",
+     537,
+     "R1"
+    ]
+   ],
+   "new": 537,
+   "new_words": "any magnitude which has no limit is",
+   "rule": "R1",
+   "by": "count",
+   "why": "μέγεθος ὄν = any magnitude; R7: own 2 (any magnitude), earlier 2 (has no): a tie, stays"
+  }
+ ],
+ "record": [
+  {
+   "n": "976b30",
+   "file": 1900,
+   "file_words": "what he has said that precludes a",
+   "file_rule": "R4",
+   "greek": "τῷ αὐτῷ μένοντος τοῦ πράγματος τόπῳ τοῦ εἴδους μεταβολήν,",
+   "readings": [
+    [
+     "1-1-a",
+     1900,
+     "R4"
+    ],
+    [
+     "1-1-b",
+     1900,
+     "R4"
+    ],
+    [
+     "fMXG-1-c",
+     1912,
+     "R6"
+    ],
+    [
+     "qMXG-1-c",
+     1912,
+     "R6"
+    ],
+    [
+     "t1-1-c",
+     1900,
+     "R4"
+    ]
+   ],
+   "new": 1912,
+   "new_words": "consisting in a change of form in",
+   "rule": "R6",
+   "by": "readings",
+   "why": "R1 at the object which remains; the clause opens with a change of form (τοῦ εἴδους μεταβολήν), all this line's"
+  }
+ ],
+ "stay": [
+  {
+   "n": "976a30",
+   "file": 1328,
+   "file_words": "could the One be unlimited Or why",
+   "file_rule": "R1",
+   "greek": "ἄπειρον ἂν εἴη; τί κωλύει πολλὰ καὶ ἐνάριθμα τοιαῦτα",
+   "readings": [
+    [
+     "1-1-a",
+     1328,
+     "R1"
+    ],
+    [
+     "1-1-b",
+     1328,
+     "R1"
+    ],
+    [
+     "fMXG-1-c",
+     1331,
+     "R2"
+    ],
+    [
+     "qMXG-1-c",
+     1331,
+     "R1"
+    ],
+    [
+     "t1-1-c",
+     1328,
+     "R1"
+    ]
+   ],
+   "new": 1331,
+   "new_words": "be unlimited Or why should there not",
+   "rule": "R2",
+   "by": "readings",
+   "why": "2 of 5 readings here, 3 on the word before. ἄπειρον ἂν εἴη = be unlimited; how could is the line before's"
+  }
+ ]
+}

@@ -6481,18 +6481,16 @@
 {
 "n": "729b20",
 "chapter": "1.21",
-"i": 331,
-"rule": "R1",
-"how": "reread",
-"why": "own 5 (gives rise to the embryo), earlier 5 (as being in the embryo): tie, stays",
+"i": 341,
+"rule": "R7",
+"how": "read by both models",
+"why": "from 'embryo': own 1 (embryo), earlier 5 (as being in the embryo): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 341,
-341,
-331,
-331
+341
 ],
 "objections": [],
 "sent": [],
@@ -6502,8 +6500,8 @@
 "live": 341,
 "live_chapter": "1.21",
 "greek": "γεννώμενόν ἐστιν ἀλλ' ὡς ἐκ κινήσαντος καὶ τοῦ εἴδους, ὡς",
-"words": "gives rise to the embryo as",
-"at": "gives rise to the embryo as being in"
+"words": "but only as that which imparts",
+"at": "but only as that which imparts the motion"
 },
 {
 "n": "729b25",
@@ -9491,22 +9489,16 @@
 {
 "n": "736b30",
 "chapter": "2.3",
-"i": 627,
-"rule": "R7",
-"how": "reread, third, confirmed",
-"why": "R1 on the faculty (δύναμις); own 2 (the faculty), earlier 3 (of all kinds = πάσης): moves; R6 not, clause opens with b29's Now it is true that",
-"better": {
-"i": 622,
-"w": "the faculty of all",
-"why": "if the first of is counted with soul, own 3, earlier 2: stays"
-},
+"i": 617,
+"rule": "R6",
+"how": "read by both models",
+"why": "R1 'the faculty'; clause opens with Now = οὖν, 'it is true that' supplied",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 617,
-622,
-627,
-627
+622
 ],
 "objections": [],
 "sent": [
@@ -9518,8 +9510,8 @@
 "live": 617,
 "live_chapter": "2.3",
 "greek": "οὖν ψυχῆς δύναμις ἑτέρου σώματος ἔοικε κεκοινωνηκέναι καὶ",
-"words": "of soul seems to have a",
-"at": "of soul seems to have a connexion with"
+"words": "Now it is true that the",
+"at": "Now it is true that the faculty of"
 },
 {
 "n": "736b35",
@@ -11931,10 +11923,10 @@
 {
 "n": "742b10",
 "chapter": "2.6",
-"i": 810,
-"rule": "R1",
-"how": "third",
-"why": "διελεῖν οὐ ῥᾴδιον = it is not easy to distinguish",
+"i": 820,
+"rule": "R7",
+"how": "read by both models",
+"why": "from 'to distinguish': own 2, earlier 4 (these as compared with): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -11952,8 +11944,8 @@
 "live": 823,
 "live_chapter": "2.6",
 "greek": "τὰ ὀργανικὰ διελεῖν οὐ ῥᾴδιον. καίτοι κατὰ ταύτην τὴν μέθοδον",
-"words": "it is not easy to distinguish",
-"at": "it is not easy to distinguish these as"
+"words": "the organic parts And yet it",
+"at": "the organic parts. And yet it is in"
 },
 {
 "n": "742b15",
@@ -14160,18 +14152,16 @@
 {
 "n": "747b30",
 "chapter": "2.8",
-"i": 551,
+"i": 556,
 "rule": "R7",
-"how": "reread",
-"why": "own 2 (is it), earlier 1 (removed): stays",
+"how": "read by both models",
+"why": "from 'is it' (ἐστὶν): own 2, earlier 3 (removed from the): moves to οἰκείων",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 555,
-554,
-551,
-551
+554
 ],
 "objections": [],
 "sent": [
@@ -14183,8 +14173,8 @@
 "live": 559,
 "live_chapter": "2.8",
 "greek": "οἰκείων ἐστὶν ἀρχῶν. ἔστι δὲ τοιαύτη τις· εἰ γὰρ ἐξ ὁμοειδῶν",
-"words": "is it removed from the special",
-"at": "is it removed from the special principles involved."
+"words": "special principles involved It runs somewhat",
+"at": "special principles involved. It runs somewhat as follows."
 },
 {
 "n": "747b35",
@@ -14375,17 +14365,15 @@
 {
 "n": "748a30",
 "chapter": "2.8",
-"i": 1029,
-"rule": "R6",
-"how": "three of the readings",
-"why": "γίγνεται = the mothers bear; clause opens with 'for' = γάρ; R7: own 4, earlier 4 (at the same season): a tie, stays",
+"i": 1037,
+"rule": "R7",
+"how": "read by both models",
+"why": "from 'for': own 2 (for, bear; 'the mothers' supplied), earlier 4 (at the same season): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 1029,
-1029,
-1037,
 1029
 ],
 "objections": [],
@@ -14396,8 +14384,8 @@
 "live": 1029,
 "live_chapter": "2.8",
 "greek": "γὰρ γίγνεται ἐν ᾗ ἂν ὀχευθῇ· ἐνιαυτὸν γὰρ κύει καὶ ἵππος",
-"words": "for the mothers bear at the",
-"at": "for the mothers bear at the same season"
+"words": "as that in which they are",
+"at": "as that in which they are impregnated, the"
 },
 {
 "n": "748a35",
@@ -23391,18 +23379,16 @@
 {
 "n": "769b5",
 "chapter": "4.3",
-"i": 2137,
+"i": 2134,
 "rule": "R1",
-"how": "reread",
-"why": "θῆλυ καὶ ἄρρεν = sex; 'the distinction of' renders b4's τοῦ γίγνεσθαι; no earlier words follow",
+"how": "read by both models",
+"why": "5 of 7 readings here, 2 on the word before. θῆλυ καὶ ἄρρεν = the distinction of sex",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 2134,
-2134,
-2137,
-2137
+2134
 ],
 "objections": [],
 "sent": [
@@ -23414,8 +23400,8 @@
 "live": 2134,
 "live_chapter": "4.3",
 "greek": "θῆλυ καὶ ἄρρεν, καὶ διὰ τί τὸ μὲν θῆλυ τῷ πατρὶ",
-"words": "sex why the female is often",
-"at": "sex, (2) why the female is often like"
+"words": "the distinction of sex why the",
+"at": "the distinction of sex, (2) why the female"
 },
 {
 "n": "769b10",
@@ -24996,18 +24982,16 @@
 {
 "n": "773a35",
 "chapter": "4.5",
-"i": 34,
-"rule": "R7",
-"how": "reread",
-"why": "R5 fails (3 < 8); own 1 (only), earlier 3 (do so sometimes): moves",
+"i": 30,
+"rule": "R1",
+"how": "read by both models",
+"why": "ποτὲ δ' οὔ = only ... sometimes; R7: own 1, earlier 2 (do so), but only one own word would follow: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 30,
-30,
-34,
-34
+30
 ],
 "objections": [],
 "sent": [
@@ -25019,8 +25003,8 @@
 "live": 34,
 "live_chapter": "4.5",
 "greek": "μὲν ποτὲ δ' οὔ. τοῦ δὲ μὴ ἐπικυΐσκεσθαι αἴτιον ὅτι μονοτόκα",
-"words": "The reason why it does not",
-"at": "The reason why it does not occur in"
+"words": "only do so sometimes The reason",
+"at": "only do so sometimes. The reason why it"
 },
 {
 "n": "773b1",
@@ -30842,21 +30826,15 @@
 {
 "n": "787a5",
 "chapter": "5.7",
-"i": 424,
-"rule": "R7",
-"how": "reread, third",
-"why": "R1 on in like manner (ὡσαύτως); own 3 (in like manner), earlier 4 (some soft-voiced ones are = ἔστι μικρόφωνα): moves",
-"better": {
 "i": 417,
-"w": "in like manner some",
-"why": "if 'ones' (or 'are') counts for neither, 3-3 tie: stays"
-},
+"rule": "R1",
+"how": "read by both models",
+"why": "ὡσαύτως = in like manner; own 3, earlier 3 (some soft-voiced ones): a tie, stays",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 417,
-424,
-424,
 424
 ],
 "objections": [],
@@ -30869,8 +30847,8 @@
 "live": 425,
 "live_chapter": "5.7",
 "greek": "βαρύφωνα ὡσαύτως), ὁμοίως δὲ καὶ κατὰ τὸν μέσον",
-"words": "deep-voiced and the same applies to",
-"at": "deep-voiced, and the same applies to the tones"
+"words": "in like manner some soft-voiced ones",
+"at": "in like manner some soft-voiced ones are deep-voiced,"
 },
 {
 "n": "787a10",

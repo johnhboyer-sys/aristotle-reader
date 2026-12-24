@@ -1,0 +1,62 @@
+{
+ "read": 10,
+ "holds": 9,
+ "move": [
+  {
+   "n": "805a10",
+   "file": 80,
+   "file_words": "soul and their very extensive interaction may",
+   "file_rule": "R7",
+   "greek": "ψυχὴ συμφυῶς ὥστε τῶν πλείστων ἀλλήλοις αἴτια γίνεσθαι",
+   "readings": [
+    [
+     "1-1-a",
+     74,
+     "R1"
+    ],
+    [
+     "1-1-b",
+     74,
+     "R1"
+    ],
+    [
+     "fPhgn-1-c",
+     74,
+     "R1"
+    ],
+    [
+     "qPhgn-1-c",
+     73,
+     "R1"
+    ],
+    [
+     "rPhgn-1-a",
+     80,
+     "R7"
+    ],
+    [
+     "rPhgn-1-b",
+     80,
+     "R7"
+    ],
+    [
+     "s1Phgn-c",
+     80,
+     "R1"
+    ],
+    [
+     "t1-1-c",
+     74,
+     "R1"
+    ]
+   ],
+   "new": 74,
+   "new_words": "the fundamental connexion of body and soul",
+   "rule": "R1",
+   "by": "count",
+   "why": "συμφυῶς = fundamental; own 8, earlier 12 to the sentence end, but none of the line's own words follow there: stays"
+  }
+ ],
+ "record": [],
+ "stay": []
+}

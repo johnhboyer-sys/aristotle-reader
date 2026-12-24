@@ -1,0 +1,29 @@
+[
+ {
+  "n": "481b1",
+  "i": 39,
+  "w": "refuse is ejected again",
+  "rule": "R3",
+  "why": "30 + round(7/14 x 18) = 39; περίττωμα = refuse",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "485b1",
+  "i": 136,
+  "w": "using fire as an",
+  "rule": "R3",
+  "why": "133 + round(2/13 x 18) = 136",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "485b30",
+  "i": 604,
+  "w": "density, and other qualities",
+  "rule": "R1",
+  "why": "πυκνότητι = density",
+  "free": false,
+  "objection": null
+ }
+]

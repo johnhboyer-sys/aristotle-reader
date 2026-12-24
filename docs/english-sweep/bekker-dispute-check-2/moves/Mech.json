@@ -1,0 +1,107 @@
+{
+ "read": 27,
+ "holds": 25,
+ "move": [
+  {
+   "n": "848b25",
+   "file": 295,
+   "file_words": "it is necessarily moved according to the",
+   "file_rule": "R6",
+   "greek": "φέρεσθαι λόγον. εἰ γὰρ ἄλλον τινά, οὐκ οἰσθήσεται κατὰ",
+   "readings": [
+    [
+     "1-1-a",
+     298,
+     "R2"
+    ],
+    [
+     "1-1-b",
+     298,
+     "R2"
+    ],
+    [
+     "fMech-1-c",
+     298,
+     "R2"
+    ],
+    [
+     "qMech-1-c",
+     309,
+     "R7"
+    ],
+    [
+     "rMech-1-a",
+     295,
+     "R6"
+    ],
+    [
+     "rMech-1-b",
+     295,
+     "R6"
+    ],
+    [
+     "s2Mech-c",
+     309,
+     "R7"
+    ],
+    [
+     "t1-1-c",
+     298,
+     "R2"
+    ]
+   ],
+   "new": 298,
+   "new_words": "moved according to the proportion of the",
+   "rule": "R2",
+   "by": "count",
+   "why": "from “moved” (φέρεσθαι λόγον): own 5 (moved according to the proportion), earlier 3 (of the sides; “of the parallelogram” is supplied): stays. No R6: “necessarily” is the line before"
+  }
+ ],
+ "record": [
+  {
+   "n": "851a30",
+   "file": 545,
+   "file_words": "contributes nothing to the forward motion of",
+   "file_rule": "R4",
+   "greek": "συμβάλλεται τῷ πλοίῳ, ὥσπερ ἐλέχθη ἐπὶ ἄνω, ἀλλὰ",
+   "readings": [
+    [
+     "1-1-a",
+     545,
+     "R4"
+    ],
+    [
+     "1-1-b",
+     545,
+     "R4"
+    ],
+    [
+     "fMech-1-c",
+     540,
+     "R1"
+    ],
+    [
+     "qMech-1-c",
+     551,
+     "R7"
+    ],
+    [
+     "s2Mech-c",
+     551,
+     "R7"
+    ],
+    [
+     "t1-1-c",
+     545,
+     "R4"
+    ]
+   ],
+   "new": 540,
+   "new_words": "as we saw above it contributes nothing",
+   "rule": "R1",
+   "by": "count",
+   "why": "συμβάλλεται τῷ πλοίῳ, ὥσπερ ἐλέχθη = as we saw above, it contributes; own 6 before 'nothing': stays"
+  }
+ ],
+ "stay": []
+}

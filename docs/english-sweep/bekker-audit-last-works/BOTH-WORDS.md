@@ -203,7 +203,7 @@ Every number of these works where the two stand more than two words apart. The l
 | Spir 484a5 | to that of the veins Now | Now the heat seems unsuited to | +5 | the rule’s |
 | Spir 485a30 | power the power to cleave For | For in the case of inanimate | +5 | the rule’s |
 
-## R6: the clause’s start (19)
+## R6: the clause’s start (21)
 
 | Number | The rule’s word | The readers’ word | Words apart | In the file |
 |---|---|---|---|---|
@@ -211,12 +211,14 @@ Every number of these works where the two stand more than two words apart. The l
 | Prob 930b10 | because juice of this kind takes | and is divided up into small | +11 | the readers’ |
 | Prob 938a30 | and that which blows at sunset | at sunset dies down when it | +4 | the readers’ |
 | Prob 955a30 | owing to the fact that the | the effect of black bile is | +5 | the readers’ |
+| Prob 956b5 | for these two things can be | by two processes one of composition | +11 | the readers’ |
 | Prob 961b30 | owing to the close proximity to | to the eyes of the region | +5 | the readers’ |
 | RhetAl 1436b30 | When your hearers are neither prejudiced | prejudiced against you nor well disposed | +5 | the readers’ |
 | RhetAl 1438b10 | This is the way in which | way in which we shall remedy | +3 | the readers’ |
 | Oec 1344b20 | One ought to provide sacrifices and | for the sake of slaves than | +8 | the readers’ |
 | Oec 1347b25 | they seized the ships which sailed | sailed into the Black Sea on | +5 | the readers’ |
 | Mech 848a20 | Because a circle moves in two | in two contrary forms of motion | +4 | the readers’ |
+| Mech 848b25 | it is necessarily moved according to | moved according to the proportion of | +3 | the readers’ |
 | Mech 852b35 | An object which traverses a greater | a greater space in the same | +4 | the readers’ |
 | Phgn 806b15 | among the different races of mankind | races of mankind the same combination | +3 | the readers’ |
 | Phgn 811b25 | must neither recede nor protrude an | The eyes therefore must neither recede | -3 | the readers’ |

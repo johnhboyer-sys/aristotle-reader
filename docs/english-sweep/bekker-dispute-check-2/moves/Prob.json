@@ -1,0 +1,734 @@
+{
+ "read": 151,
+ "holds": 136,
+ "move": [
+  {
+   "n": "875b15",
+   "file": 81,
+   "file_words": "the source of its vision so that",
+   "file_rule": "R1",
+   "greek": "γὰρ τὴν ἀρχὴν τῆς ὄψεως, ὥστε μηκέτι εἰς ταὐτὸ συμβάλλειν",
+   "readings": [
+    [
+     "1-5-3-a",
+     81,
+     "R1"
+    ],
+    [
+     "1-5-3-b",
+     78,
+     "R6"
+    ],
+    [
+     "fProb-1-c",
+     78,
+     "R6"
+    ],
+    [
+     "qProb-1-c",
+     78,
+     "R6"
+    ],
+    [
+     "rProb-1-a",
+     81,
+     "R1"
+    ],
+    [
+     "rProb-1-b",
+     78,
+     "R6"
+    ],
+    [
+     "rProb-8-c",
+     81,
+     "R1"
+    ],
+    [
+     "t1-5-1-c",
+     78,
+     "R6"
+    ]
+   ],
+   "new": 78,
+   "new_words": "for this disturbs the source of its",
+   "rule": "R6",
+   "by": "readings",
+   "why": "5 of 8 readings here, 3 on the word before. clause opens with γάρ; up to 'the source' own 1 (for), earlier 1 (disturbs): moves back"
+  },
+  {
+   "n": "909b10",
+   "file": 12,
+   "file_words": "in cold districts courageous Is it because",
+   "file_rule": "R1",
+   "greek": "δὲ ἐν τοῖς ψυχροῖς ἀνδρεῖοι; ἢ ὅτι ἐναντίως τοῖς τόποις καὶ",
+   "readings": [
+    [
+     "12-21-1-a",
+     8,
+     "R6"
+    ],
+    [
+     "12-21-1-b",
+     12,
+     "R1"
+    ],
+    [
+     "fProb-1-c",
+     8,
+     "R6"
+    ],
+    [
+     "qProb-1-c",
+     8,
+     "R6"
+    ],
+    [
+     "rProb-2-a",
+     12,
+     "R1"
+    ],
+    [
+     "rProb-2-b",
+     12,
+     "R1"
+    ],
+    [
+     "t12-21-1-c",
+     8,
+     "R6"
+    ]
+   ],
+   "new": 8,
+   "new_words": "and those who dwell in cold districts",
+   "rule": "R6",
+   "by": "readings",
+   "why": "4 of 7 readings here, 3 on the word before. clause opens with δέ; own 1 (and), earlier 1 (those), 'who dwell' supplied: moves back from 'in cold'"
+  },
+  {
+   "n": "919b30",
+   "file": 69,
+   "file_words": "exists also in the other things which",
+   "file_rule": "R1",
+   "greek": "μὲν γὰρ καὶ τοῖς ἄλλοις ὑπάρχει· κινεῖ γὰρ καὶ τὸ",
+   "readings": [
+    [
+     "12-21-2-a",
+     66,
+     "R6"
+    ],
+    [
+     "12-21-2-b",
+     66,
+     "R6"
+    ],
+    [
+     "fProb-2-c",
+     66,
+     "R6"
+    ],
+    [
+     "qProb-2-c",
+     66,
+     "R6"
+    ],
+    [
+     "rProb-2-a",
+     69,
+     "R1"
+    ],
+    [
+     "rProb-2-b",
+     69,
+     "R1"
+    ],
+    [
+     "t12-21-1-c",
+     66,
+     "R6"
+    ]
+   ],
+   "new": 66,
+   "new_words": "for such movement exists also in the",
+   "rule": "R6",
+   "by": "readings",
+   "why": "5 of 7 readings here, 2 on the word before. ὑπάρχει = exists; clause opens with \"for\" = γάρ; own 1 (for), other 1 (such): moves back"
+  },
+  {
+   "n": "920b35",
+   "file": 80,
+   "file_words": "than disordered and is therefore more in",
+   "file_rule": "R7",
+   "greek": "τεταγμένη κίνησις φύσει τῆς ἀτάκτου, ὥστε καὶ κατὰ φύσιν",
+   "readings": [
+    [
+     "12-21-2-a",
+     72,
+     "R1"
+    ],
+    [
+     "12-21-2-b",
+     72,
+     "R1"
+    ],
+    [
+     "fProb-2-c",
+     72,
+     "R1"
+    ],
+    [
+     "qProb-2-c",
+     72,
+     "R7"
+    ],
+    [
+     "rProb-2-a",
+     80,
+     "R7"
+    ],
+    [
+     "rProb-2-b",
+     80,
+     "R7"
+    ],
+    [
+     "t12-21-1-c",
+     72,
+     "R1"
+    ]
+   ],
+   "new": 72,
+   "new_words": "ordered movement is naturally more akin to",
+   "rule": "R1",
+   "by": "count",
+   "why": "τεταγμένη κίνησις = ordered movement; own 3 (ordered movement naturally), earlier 2 (more akin): stays"
+  },
+  {
+   "n": "922b30",
+   "file": 22,
+   "file_words": "is in its own nature soft and",
+   "file_rule": "R1",
+   "greek": "φύσει μαλακόν ἐστι καὶ ἠρεμαῖον, τῇ δὲ τοῦ ῥυθμοῦ μίξει",
+   "readings": [
+    [
+     "12-21-3-a",
+     26,
+     "R7"
+    ],
+    [
+     "12-21-3-b",
+     26,
+     "R1"
+    ],
+    [
+     "fProb-2-c",
+     26,
+     "R7"
+    ],
+    [
+     "qProb-2-c",
+     26,
+     "R1"
+    ],
+    [
+     "rProb-2-a",
+     22,
+     "R1"
+    ],
+    [
+     "rProb-2-b",
+     22,
+     "R1"
+    ],
+    [
+     "t12-21-1-c",
+     26,
+     "R7"
+    ]
+   ],
+   "new": 26,
+   "new_words": "nature soft and tranquil but becomes harsh",
+   "rule": "R7",
+   "by": "count",
+   "why": "from \"is\": own 1, earlier 3 (in its own): moves to φύσει = nature"
+  },
+  {
+   "n": "937a30",
+   "file": 68,
+   "file_words": "the heat and prevents it from escaping",
+   "file_rule": "R1",
+   "greek": "γὰρ τὸ θερμὸν καὶ κωλύει ἐξιέναι· καὶ ὅλως τοῦ",
+   "readings": [
+    [
+     "22-29-1-a",
+     65,
+     "R6"
+    ],
+    [
+     "22-29-1-b",
+     65,
+     "R6"
+    ],
+    [
+     "fProb-2-c",
+     65,
+     "R6"
+    ],
+    [
+     "qProb-2-c",
+     65,
+     "R6"
+    ],
+    [
+     "rProb-3-a",
+     68,
+     "R6"
+    ],
+    [
+     "rProb-3-b",
+     68,
+     "R1"
+    ],
+    [
+     "t22-29-1-c",
+     65,
+     "R6"
+    ]
+   ],
+   "new": 65,
+   "new_words": "for it encloses the heat and prevents",
+   "rule": "R6",
+   "by": "readings",
+   "why": "5 of 7 readings here, 2 on the word before. τὸ θερμόν = the heat; clause opens with for = γάρ; own 1 (for), earlier 1 (encloses): moves back"
+  },
+  {
+   "n": "953a25",
+   "file": 176,
+   "file_words": "heart out avoiding the pathway of mortals",
+   "file_rule": "R7",
+   "greek": "θυμὸν κατέδων, πάτον ἀνθρώπων ἀλεείνων.\" καὶ ἄλλοι δὲ",
+   "readings": [
+    [
+     "30-38-1-a",
+     173,
+     "R1"
+    ],
+    [
+     "30-38-1-b",
+     173,
+     "R1"
+    ],
+    [
+     "fProb-2-c",
+     173,
+     "R1"
+    ],
+    [
+     "qProb-2-c",
+     173,
+     "R1"
+    ],
+    [
+     "rProb-3-a",
+     176,
+     "R7"
+    ],
+    [
+     "rProb-3-b",
+     176,
+     "R7"
+    ],
+    [
+     "t30-38-1-c",
+     173,
+     "R1"
+    ]
+   ],
+   "new": 173,
+   "new_words": "Eating his own heart out avoiding the",
+   "rule": "R1",
+   "by": "count",
+   "why": "θυμὸν κατέδων = Eating his own heart out"
+  },
+  {
+   "n": "953b35",
+   "file": 752,
+   "file_words": "increases from a small to a large",
+   "file_rule": "R1",
+   "greek": "τὴν αὔξησιν διὰ τὸ ἐμφυσᾶσθαι. καὶ ἔτι πρὶν δύνασθαι",
+   "readings": [
+    [
+     "30-38-1-a",
+     752,
+     "R1"
+    ],
+    [
+     "30-38-1-b",
+     756,
+     "R7"
+    ],
+    [
+     "dProb-1-c",
+     756,
+     "R7"
+    ],
+    [
+     "eProb-1-c",
+     752,
+     "R1"
+    ],
+    [
+     "fProb-2-c",
+     756,
+     "R7"
+    ],
+    [
+     "qProb-2-c",
+     756,
+     "R7"
+    ],
+    [
+     "t30-38-1-c",
+     752,
+     "R1"
+    ]
+   ],
+   "new": 756,
+   "new_words": "to a large size by inflation also",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 1 (increases), earlier 3 (from a small): moves to the rest of αὔξησιν, \"to a large size\""
+  },
+  {
+   "n": "955b10",
+   "file": 14,
+   "file_words": "its length than when we know it",
+   "file_rule": "R1",
+   "greek": "πόση τίς ἐστι βαδίζωμεν, μᾶλλον ἢ ὅταν εἰδότες, ἐὰν",
+   "readings": [
+    [
+     "30-38-1-a",
+     14,
+     "R1"
+    ],
+    [
+     "30-38-1-b",
+     9,
+     "R1"
+    ],
+    [
+     "fProb-2-c",
+     9,
+     "R1"
+    ],
+    [
+     "qProb-2-c",
+     9,
+     "R7"
+    ],
+    [
+     "rProb-3-a",
+     14,
+     "R1"
+    ],
+    [
+     "rProb-3-b",
+     9,
+     "R1"
+    ],
+    [
+     "rProb-8-c",
+     14,
+     "R1"
+    ],
+    [
+     "t30-38-1-c",
+     9,
+     "R1"
+    ]
+   ],
+   "new": 9,
+   "new_words": "we traverse it without knowing its length",
+   "rule": "R1",
+   "by": "count",
+   "why": "βαδίζωμεν = we traverse it, before πόση τις = its length; own 3, earlier 2 (without knowing): stays"
+  },
+  {
+   "n": "956b5",
+   "file": 308,
+   "file_words": "for these two things can be produced",
+   "file_rule": "R6",
+   "greek": "γὰρ γίνεται διττῶς, ἢ συντιθεμένου ἢ φθειρομένου.",
+   "readings": [
+    [
+     "30-38-1-a",
+     319,
+     "R7"
+    ],
+    [
+     "30-38-1-b",
+     308,
+     "R6"
+    ],
+    [
+     "dProb-1-c",
+     308,
+     "R6"
+    ],
+    [
+     "fProb-2-c",
+     319,
+     "R7"
+    ],
+    [
+     "qProb-2-c",
+     319,
+     "R7"
+    ],
+    [
+     "t30-38-1-c",
+     308,
+     "R6"
+    ]
+   ],
+   "new": 319,
+   "new_words": "by two processes one of composition and",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 3 (can be produced), earlier 4 (out of one another): moves to διττῶς = by two processes"
+  },
+  {
+   "n": "962b40",
+   "file": 61,
+   "file_words": "with the voice of the deaf It",
+   "file_rule": "R1",
+   "greek": "ἡ φωνή. βιάζεται οὖν καὶ διὰ τῶν μυκτήρων. βιαζομένη",
+   "readings": [
+    [
+     "30-38-2-a",
+     61,
+     "R1"
+    ],
+    [
+     "30-38-2-b",
+     62,
+     "R1"
+    ],
+    [
+     "fProb-2-c",
+     67,
+     "R7"
+    ],
+    [
+     "qProb-2-c",
+     67,
+     "R7"
+    ],
+    [
+     "rProb-3-a",
+     61,
+     "R7"
+    ],
+    [
+     "rProb-3-b",
+     61,
+     "R1"
+    ],
+    [
+     "rProb-8-c",
+     61,
+     "R1"
+    ]
+   ],
+   "new": 67,
+   "new_words": "It therefore forces its way even through",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 2 (the voice), earlier 3 (of the deaf = ἐκείνοις): moves to βιάζεται"
+  },
+  {
+   "n": "888a20",
+   "file": 267,
+   "file_words": "as suddenly as children who are playing",
+   "file_rule": "R1",
+   "greek": "καὶ καθάπερ τῶν παιδίων τὰ ἀντιτείνοντα εἰς τοὔπισθεν τὰ",
+   "readings": [
+    [
+     "6-11-1-a",
+     267,
+     "R1"
+    ],
+    [
+     "6-11-1-b",
+     258,
+     "R1"
+    ],
+    [
+     "dProb-1-c",
+     267,
+     "R1"
+    ],
+    [
+     "eProb-1-c",
+     267,
+     "R1"
+    ],
+    [
+     "fProb-1-c",
+     258,
+     "R1"
+    ],
+    [
+     "qProb-1-c",
+     258,
+     "R1"
+    ],
+    [
+     "t6-11-1-c",
+     258,
+     "R1"
+    ]
+   ],
+   "new": 258,
+   "new_words": "and the body slips back into its",
+   "rule": "R1",
+   "by": "readings",
+   "why": "4 of 7 readings here, 3 on the word before. καί; the words up to 'as children' are supplied"
+  },
+  {
+   "n": "888a30",
+   "file": 121,
+   "file_words": "to strength for obviously a condition of",
+   "file_rule": "R7",
+   "greek": "ἰσχὺν συμφέρει· ἡ μὲν γὰρ πίων, ἡ δὲ ἀραιὰ φαίνεται οὖσα.",
+   "readings": [
+    [
+     "6-11-1-a",
+     121,
+     "R7"
+    ],
+    [
+     "6-11-1-b",
+     121,
+     "R1"
+    ],
+    [
+     "fProb-1-c",
+     116,
+     "R1"
+    ],
+    [
+     "qProb-1-c",
+     116,
+     "R1"
+    ],
+    [
+     "t6-11-1-c",
+     121,
+     "R7"
+    ]
+   ],
+   "new": 116,
+   "new_words": "conduce both to health and to strength",
+   "rule": "R1",
+   "by": "count",
+   "why": "συμφέρει; own 1, earlier 4 (both to health and), but only two own words (to strength) follow: stays"
+  },
+  {
+   "n": "898a15",
+   "file": 73,
+   "file_words": "and disturbed either in the emission of",
+   "file_rule": "R7",
+   "greek": "σπερμάτων ἀλλήλοις καὶ συγχεομένων ἐν τῇ ἐξόδῳ τῆς",
+   "readings": [
+    [
+     "6-11-2-a",
+     70,
+     "R1"
+    ],
+    [
+     "6-11-2-b",
+     73,
+     "R7"
+    ],
+    [
+     "fProb-1-c",
+     70,
+     "R1"
+    ],
+    [
+     "qProb-1-c",
+     70,
+     "R1"
+    ],
+    [
+     "rProb-2-a",
+     73,
+     "R7"
+    ],
+    [
+     "rProb-2-b",
+     73,
+     "R7"
+    ],
+    [
+     "t6-11-1-c",
+     73,
+     "R7"
+    ]
+   ],
+   "new": 70,
+   "new_words": "semen becomes confused and disturbed either in",
+   "rule": "R1",
+   "by": "count",
+   "why": "σπερμάτων; 'becomes' serves both verbs: own 2, earlier 1 (confused): stays"
+  }
+ ],
+ "record": [],
+ "stay": [
+  {
+   "n": "938b15",
+   "file": 18,
+   "file_words": "holds the liquid and the skins as",
+   "file_rule": "R1",
+   "greek": "τὸ ὑγρὸν δέχεται ὁ πίθος μετὰ τῶν ἀσκῶν, ἀλλὰ καὶ",
+   "readings": [
+    [
+     "22-29-2-a",
+     18,
+     "R1"
+    ],
+    [
+     "22-29-2-b",
+     14,
+     "R1"
+    ],
+    [
+     "dProb-1-c",
+     18,
+     "R1"
+    ],
+    [
+     "fProb-2-c",
+     14,
+     "R1"
+    ],
+    [
+     "qProb-2-c",
+     14,
+     "R6"
+    ],
+    [
+     "t22-29-1-c",
+     18,
+     "R1"
+    ]
+   ],
+   "new": 14,
+   "new_words": "the jar not only holds the liquid",
+   "rule": "R1",
+   "by": "readings",
+   "why": "3 of 6 readings here, 3 on the word before. ὁ πίθος = the jar; own 2, earlier 2 (not only): tie, stays"
+  }
+ ]
+}

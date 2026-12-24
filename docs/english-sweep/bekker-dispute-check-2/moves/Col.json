@@ -1,0 +1,117 @@
+{
+ "read": 21,
+ "holds": 19,
+ "move": [
+  {
+   "n": "793a30",
+   "file": 315,
+   "file_words": "is the original colour of the substance",
+   "file_rule": "R2",
+   "greek": "καὶ τῶν αὐτῶν εἶναι. τοῦ γὰρ προτέρου χρώματος οὐκέτι ὄντος",
+   "readings": [
+    [
+     "1-1-a",
+     314,
+     "R2"
+    ],
+    [
+     "1-1-b",
+     315,
+     "R2"
+    ],
+    [
+     "dCol-1-c",
+     315,
+     "R2"
+    ],
+    [
+     "fCol-1-c",
+     319,
+     "R7"
+    ],
+    [
+     "qCol-1-c",
+     319,
+     "R7"
+    ],
+    [
+     "rCol-1-a",
+     318,
+     "R7"
+    ],
+    [
+     "rCol-1-b",
+     314,
+     "R1"
+    ],
+    [
+     "rCol-8-c",
+     318,
+     "R7"
+    ]
+   ],
+   "new": 319,
+   "new_words": "of the substance The other colour is",
+   "rule": "R7",
+   "by": "count",
+   "why": "own 1 (is), earlier 2 (the original, φύσει): moves to τῶν αὐτῶν"
+  }
+ ],
+ "record": [
+  {
+   "n": "799b20",
+   "file": 1520,
+   "file_words": "this treatise one may best understand the",
+   "file_rule": "R4",
+   "greek": "θεωρίαν μάλιστ' ἄν τις ἐκ τῶν εἰρημένων δύναιτο συνιδεῖν.",
+   "readings": [
+    [
+     "1-1-a",
+     1520,
+     "R4"
+    ],
+    [
+     "1-1-b",
+     1513,
+     "R6"
+    ],
+    [
+     "dCol-1-c",
+     1513,
+     "R6"
+    ],
+    [
+     "eCol-1-c",
+     1520,
+     "R4"
+    ],
+    [
+     "fCol-1-c",
+     1513,
+     "R6"
+    ],
+    [
+     "qCol-1-c",
+     1513,
+     "R6"
+    ],
+    [
+     "s1Col-c",
+     1513,
+     "R6"
+    ],
+    [
+     "t1-1-c",
+     1520,
+     "R4"
+    ]
+   ],
+   "new": 1513,
+   "new_words": "From what has been set forth in",
+   "rule": "R6",
+   "by": "readings",
+   "why": "R1 at one may best; clause opens with ἐκ τῶν εἰρημένων, all this line's"
+  }
+ ],
+ "stay": []
+}

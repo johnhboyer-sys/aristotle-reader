@@ -1,0 +1,38 @@
+[
+ {
+  "n": "800b15",
+  "i": 566,
+  "w": "the string cannot be",
+  "rule": "R7",
+  "why": "own 2 (the string), earlier 1 (cannot): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "801a10",
+  "i": 899,
+  "w": "passage of the breath",
+  "rule": "R1",
+  "why": "φορᾶς, πνεύματος = passage of the breath; 'quick' is τάχος before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "801b1",
+  "i": 1268,
+  "w": "the other a sound",
+  "rule": "R3",
+  "why": "1211 + round(44/49 x 64) = 1268; τὴν δὲ πλησίον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "802a1",
+  "i": 1699,
+  "w": "the conditions of clearness",
+  "rule": "R3",
+  "why": "R3 gives 1702, mid-phrase; αἰτίας = conditions, 3 words earlier",
+  "free": false,
+  "objection": null
+ }
+]
