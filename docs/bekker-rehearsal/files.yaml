@@ -68,7 +68,7 @@ files:
   - { work: Pol, dir: pol-ellis, needs_moved_lines: true, branch: politics, manifest: Pol-public.yaml, slot: secondary, path: docs/english-sweep/pol-bekker-audit/ellis/anchors-proposed.yaml }
   - { work: DA, dir: da-wallace, needs_moved_lines: true, branch: wallace-gc-mete, manifest: DA.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-wallace-gc-mete/DA/anchors-proposed.yaml }
   - { work: GC, dir: gc-joachim, set: { 324b25: "We must go on to discuss how it", 332a3: "Let us nevertheless supplement our theory by" }, branch: wallace-gc-mete, manifest: GC.yaml, slot: primary, path: docs/english-sweep/bekker-audit-wallace-gc-mete/GC/anchors-proposed.yaml }
-  - { work: Mete, dir: mete-webster, branch: wallace-gc-mete, manifest: Mete.yaml, slot: primary, path: docs/english-sweep/bekker-audit-wallace-gc-mete/Mete/anchors-proposed.yaml, replace: { 354b1: inside } }
+  - { work: Mete, dir: mete-webster, branch: wallace-gc-mete, manifest: Mete.yaml, slot: primary, path: docs/english-sweep/bekker-audit-wallace-gc-mete/Mete/anchors-proposed.yaml }
   - { work: EN, dir: ross, needs_moved_lines: true, branch: ethics, manifest: EN.yaml, slot: secondary, path: docs/english-sweep/en-bekker-audit/anchors-ross-proposed.yaml }
   - { work: EN, dir: ostwald, needs_moved_lines: true, branch: ethics, manifest: EN.yaml, slot: third, path: docs/english-sweep/en-bekker-audit/anchors-ostwald-proposed.yaml }
   - { work: EN, dir: en-peters, needs_moved_lines: true, branch: ethics, manifest: EN.yaml, slot: overlays.0, path: docs/english-sweep/en-bekker-audit/anchors-peters-proposed.yaml, set: { 1156b35: "as should be the case with friends." } }     # its English was across the old chapter break (en-chapter-breaks)

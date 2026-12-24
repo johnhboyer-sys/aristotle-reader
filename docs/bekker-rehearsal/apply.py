@@ -4,12 +4,13 @@ usage (repo root, pipeline's python, after the repairs are merged):
   uv run --project pipeline python docs/bekker-rehearsal/apply.py [--rulings FILE [--waiting-only]] [--only DIR,DIR] [--check]
 
 files.yaml names each audit's file, the commit it is read at (git show; its branch is not merged),
-and what the manifest needs. The numbers go in as proposed, but for three things:
+and what the manifest needs. The numbers go in as proposed, but for four things:
   1. a phrase the English repairs changed is set again on the same word of the mended text (it stops
      if the place cannot be told);
   2. the entries of `extra` are added (column breaks, numbers the site lacks);
   3. a number that waits for John stands where waiting.yaml says, today's place for most; with
-     --rulings, on the word he chose (rulings.py).
+     --rulings, on the word he chose (rulings.py);
+  4. the places John gave line by line (johns-places.yaml) go in over all of that.
 Every phrase must be found once in the translation, or nothing is written."""
 import argparse, difflib, json, re, subprocess, sys
 from pathlib import Path
@@ -20,6 +21,7 @@ from aristotle_pipeline import config, stage1_archive, stage1_english, stage1_os
 
 WORD = re.compile(r"[A-Za-z’'-]+")
 WAITING = HERE / 'waiting.yaml'
+JOHNS = HERE / 'johns-places.yaml'
 STARTS = HERE / 'column-starts' / 'places.yaml'
 flat = lambda s: re.sub(r'\s+', ' ', str(s)).strip()
 git = lambda *a: subprocess.run(['git', *a], capture_output=True, text=True, check=True).stdout
@@ -200,8 +202,13 @@ def carry(old, new, key, off):
     return None
 
 
+def johns_of(f):
+    return {e['bekker']: e for e in yaml.safe_load(JOHNS.read_text(encoding='utf-8')) if e['dir'] == f['dir']}
+
+
 def waiting_of(f):
-    return [e for e in yaml.safe_load(WAITING.read_text(encoding='utf-8')) if e['dir'] == f['dir'] and e['bekker'] not in f.get('leave_out', [])]
+    done = {*f.get('leave_out', []), *johns_of(f)}
+    return [e for e in yaml.safe_load(WAITING.read_text(encoding='utf-8')) if e['dir'] == f['dir'] and e['bekker'] not in done]
 
 
 def build_file(f, doc, waiting=True, law=None, used=None):
@@ -272,6 +279,13 @@ def build_file(f, doc, waiting=True, law=None, used=None):
             continue
         notes.append(f"  {r['bekker']}: {why}: {r['at'][:50]!r} -> {p[:50]!r}" + (f' (starts {early} words early)' if early else ''))
         r['at'] = p
+    for n, e in johns_of(f).items():
+        r = next((r for r in rows if r['bekker'] == n), None)
+        hits = places(new, e['at'])
+        if r is None or len(hits) != 1 or not flat(new[hits[0][0]][:hits[0][1]]).endswith(e['after']):
+            bad.append(f"{n}: John's place is not there once: {e['after']!r} | {e['at']!r}")
+        else:
+            r['at'] = e['at']
     if waiting and not bad:                                   # the numbers John has not ruled on, last: their phrases are of this text
         import rulings
         mine = waiting_of(f)

@@ -4,12 +4,13 @@
 
 **This is the full version:** all 59 translations, with `claude/ross-moved-lines` (e4124e05) in, and with 76 chapter breaks put right first, as John asked on 24 December: `docs/english-sweep/chapter-breaks/APPLIED.md`.
 
-**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,346 move, 17,256 of them by more than two words; 159 are new. 230 of them wait for John and stay at today's place, but for six.
+**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,349 move, 17,259 of them by more than two words; 159 are new. 222 of them wait for John and stay at today's place, but for six.
 
 | | |
 |---|---|
-| Placed by John's ruling on R4, provisional | 254 |
-| Still waiting on R4; on R5 | 13; 186 |
+| Placed by John's ruling on R4, provisional | 244 |
+| Placed by John himself, line by line, on 24 December | 32 |
+| Still waiting on R4; on R5 | 12; 179 |
 
 **It needs no other branch merged first,** and it brings `claude/ross-moved-lines` with it. If that branch is merged before this one, merge main in here and build again.
 **Merge by squash:** the history holds several versions of the same work. An ordinary merge gives the same files, but brings all of them along. A smaller version, 42 translations without `ross-moved-lines` and without these chapter breaks, is commit 5da5370a16. Don't merge that one in the ordinary way: Git would think `ross-moved-lines` is in when it isn't.
@@ -20,11 +21,13 @@
 
 | Waits on | Numbers | Stand |
 |---|---|---|
-| R4 | 13 | at today's place |
-| R5 | 186 | at today's place; 3 can't |
+| R4 | 12 | at today's place |
+| R5 | 179 | at today's place; 3 can't |
 | Open, from the audit's `LIST.md` (34, with 3 in Taylor's Categories) | 31 | at today's place; 3 can't |
 
-- **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 254 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. The 13 are twelve that couldn't be settled and GC 334b10, kept as a blind test.
+- **John's own places** are in `johns-places.yaml`, and outrank every rule: thirty lines he tapped in Wallace, Joachim and Webster, and two chapter openings. 17 stood there already; 15 moved. Twenty of them were on this list and are off it.
+- **Where a Meteorology chapter opens with words that aren't in its first Greek line,** the number goes on the chapter's first word (John). That moved 354b1 and 388a10. Every other chapter of the work had its number there already.
+- **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 254 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. Ten of them are among his own places now. The 12 couldn't be settled.
 - **R5 is open.** John, the same day: "I don't know on this. It depends doesn't it". Its numbers don't move.
 - **Three newer rules, "based on clear cases"**, are to replace both. They were tested on his taps and not applied, because one of them does worse than the present rules: `r4/clear-cases/README.md`.
 - *Waiting* means that the rule's word and the readers' differ. Where both agree the number is in, whatever its rule.
@@ -45,16 +48,16 @@ uv run --project pipeline python docs/bekker-rehearsal/apply.py --waiting-only -
 ```
 
 Each run starts from `stands`, so keep all rulings in one file. A word that would meet or pass a neighbour's is not taken, and is listed as KEPT.
-`R4: …` also moves the 254 provisional ones, so a better rule takes one line. Tried on all 59 (`test/`): everything to the rule's word moves 381; everything to the readers' word 211, with Ellis's Politics 1316a1 kept back. Then run `level_check.py`, and build.
+`R4: …` also moves the 244 provisional ones, so a better rule takes one line. Tried on all 59 before his own places went in (`test/`): everything to the rule's word moves 381; everything to the readers' word 211, with Ellis's Politics 1316a1 kept back. Then run `level_check.py`, and build.
 
 ## The check in `stage1_archive.py`
 
-It is restored: a column's first number must open its column, or the build stops. Four entries are excused by name, with `inside: true` in their anchors file:
-Movement of Animals 698a1, Meteorology 354b1, Jowett's Politics 1287a1 and Soph. Ref. 175a1. There the translator opens a chapter with a later line's words ("Elsewhere we have investigated in detail | the movement of animals").
+It is restored: a column's first number must open its column, or the build stops. Three entries are excused by name, with `inside: true` in their anchors file:
+Movement of Animals 698a1, Jowett's Politics 1287a1 and Soph. Ref. 175a1. There the translator opens a chapter with a later line's words ("Elsewhere we have investigated in detail | the movement of animals").
 
-- **What it lets through:** for those four, a number anywhere in the part of the chapter that stands in its column. If one of them were given a wrong phrase in that part, this check would not notice.
+- **What it lets through:** for those three, a number anywhere in the part of the chapter that stands in its column. If one of them were given a wrong phrase in that part, this check would not notice.
 - It still stops if the phrase is in another column or chapter, or if a chapter doesn't open the column; and every number is still checked against its own phrase.
-- To do without it, John would have to accept those four on the chapter's first word, against his ruling that column starts are like any other line.
+- To do without it, John would have to accept those three on the chapter's first word, as he did in the Meteorology.
 
 ## Column starts: R3 is withdrawn
 
@@ -94,7 +97,7 @@ python3 -m http.server 4401 -d app/dist &   NODE_PATH=$(npm root -g) node docs/b
 
 `try-text.sh` runs the text stage alone, in a minute. One full build at a time: three at once run out of memory. On Linux, `mkdir -p /private/tmp` first.
 
-Run on 2026-12-24:
+Run on 2026-12-24, before John's own places went in. After that: the data stage of the three works, `landed.py`, `level_check.py` and the pipeline tests, all clean; no full build yet.
 
 | | |
 |---|---|

@@ -59,6 +59,8 @@ def main():
         for n, r in result.items():
             if r.get('how') == 'open' and f['branch'] == 'second-translations':
                 pairs[n] = ('open', (r['i'], r['words']), (r['other']['i'], r['other']['w']))
+        for n in A.johns_of(f):                               # he has placed these himself
+            pairs.pop(n, None)
         held = []
         for n, (rule, a, b) in pairs.items():
             if n not in order:
