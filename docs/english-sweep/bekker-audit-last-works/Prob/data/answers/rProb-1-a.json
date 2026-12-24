@@ -1,0 +1,707 @@
+[
+ {
+  "n": "859a20",
+  "i": 167,
+  "w": "and of age and",
+  "rule": "R7",
+  "why": "own 1 (changes), earlier 2 (of winds): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "860a30",
+  "i": 220,
+  "w": "such people suffer from",
+  "rule": "R1",
+  "why": "ἁλίσκονται = such people suffer; own 4, earlier 1-2 (from ophthalmia): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "861b15",
+  "i": 186,
+  "w": "immediately kill the patient",
+  "rule": "R7",
+  "why": "own 7 (as I have said, the excretions, do), earlier 8 (in the upper parts of the body, not): moves",
+  "settled": true,
+  "better": {
+   "i": 171,
+   "w": "as I have said",
+   "why": "the line's first words καθάπερ εἴρηται stand here, 15 words sooner, and the count is 8 to 7"
+  }
+ },
+ {
+  "n": "861b20",
+  "i": 236,
+  "w": "in the body and",
+  "rule": "R1",
+  "why": "R7: own 3 (in the body), earlier 3 (and becomes active): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "862a35",
+  "i": 11,
+  "w": "while those who are",
+  "rule": "R6",
+  "why": "while = δέ; R7: own 6 (while those who are ill, more), earlier 4 (are liable to die): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "863a20",
+  "i": 12,
+  "w": "Ought drugs to be",
+  "rule": "R7",
+  "why": "own 1-4 (drugs, to be employed), earlier 6 (and not the knife or cauterization): moves; R5 lacks its 8 words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "864a35",
+  "i": 148,
+  "w": "although they are not",
+  "rule": "R6",
+  "why": "although = μέν, are = ἐστιν; R7: own 2-3, earlier 2 (not concocted): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "864b5",
+  "i": 228,
+  "w": "of the above-mentioned foods",
+  "rule": "R2",
+  "why": "R7: own 4, earlier 2 (are drugs): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "866a25",
+  "i": 231,
+  "w": "and he must rest",
+  "rule": "R1",
+  "why": "R7: own 1-2 (and he), earlier 1 (must): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "866b30",
+  "i": 27,
+  "w": "carries the moisture upwards",
+  "rule": "R2",
+  "why": "R7: own 3, earlier 1 (upwards): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "867b35",
+  "i": 18,
+  "w": "Is it because parts",
+  "rule": "R7",
+  "why": "own 3 (though it is), earlier 4 (far from being fleshy): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "868a20",
+  "i": 67,
+  "w": "Or is it because",
+  "rule": "R7",
+  "why": "own 2 (the moisture), earlier 4 (finds an easier outlet): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "868b5",
+  "i": 107,
+  "w": "but it cannot be",
+  "rule": "R6",
+  "why": "but = δέ; R7: own 3 (but it cannot), earlier at most 3 (be expelled with): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "868b35",
+  "i": 15,
+  "w": "For it would be",
+  "rule": "R7",
+  "why": "own 1 (not), earlier 2 (the face): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "870b25",
+  "i": 116,
+  "w": "a natural process of",
+  "rule": "R7",
+  "why": "own 1 (proportionate), amount supplied, earlier 2 (of moisture): moves",
+  "settled": false,
+  "better": {
+   "i": 112,
+   "w": "proportionate amount of moisture",
+   "why": "if amount is taken with proportionate (τοῦ συμμέτρου), own 2, earlier 2: tie, stays"
+  }
+ },
+ {
+  "n": "871a30",
+  "i": 33,
+  "w": "Yet many people before",
+  "rule": "R7",
+  "why": "own 1 (tremble), earlier 2 (very much): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "871b20",
+  "i": 377,
+  "w": "their vitality is revived",
+  "rule": "R1",
+  "why": "R7: own 2 (their vitality), earlier 2 (is revived): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "871b25",
+  "i": 440,
+  "w": "drunkards become dropsical others",
+  "rule": "R1",
+  "why": "drunkards = αὐτῶν; R7: own 2, earlier 1 (dropsical): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "871b35",
+  "i": 40,
+  "w": "of cold and so",
+  "rule": "R7",
+  "why": "own 1 (forms), earlier 2 (a mass = πολύ): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "872a10",
+  "i": 17,
+  "w": "than when they are",
+  "rule": "R7",
+  "why": "own 3 (and bad water), earlier 4 (when they are drunk): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "872a35",
+  "i": 260,
+  "w": "in the same direction",
+  "rule": "R1",
+  "why": "R7: own 4, earlier 2 (would fail): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "872b5",
+  "i": 11,
+  "w": "at which they are",
+  "rule": "R2",
+  "why": "R7: own 5 (at which they are looking), earlier 5 (sometimes appears to be many): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "873a5",
+  "i": 13,
+  "w": "causes a worse headache",
+  "rule": "R1",
+  "why": "R7: own 4, earlier 3 (the next morning): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "873a20",
+  "i": 102,
+  "w": "and its impetus immediately",
+  "rule": "R7",
+  "why": "from vinous: own 2 (vinous, penetrates), earlier 4 (moisture, into their body): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "873a25",
+  "i": 31,
+  "w": "and the stupid in",
+  "rule": "R2",
+  "why": "R7: own 5 (and the stupid, too little), earlier at most 5 (in a condition of, movement): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "874a30",
+  "i": 38,
+  "w": "just as it penetrates",
+  "rule": "R7",
+  "why": "own 3 (finds its way), earlier 6 (into more parts of the body): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "874b30",
+  "i": 102,
+  "w": "have been stricken with",
+  "rule": "R2",
+  "why": "R7: own 3, earlier 3 (with apoplectic seizures): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "875a10",
+  "i": 349,
+  "w": "of hot water over",
+  "rule": "R1",
+  "why": "of goes with hot water; R7: own 3 (of hot water), earlier 3 (over a person): tie, stays",
+  "settled": false,
+  "better": {
+   "i": 355,
+   "w": "makes his hair bristle",
+   "why": "if the place is hot, without of, own 2 (hot water), earlier 3 (over a person): moves"
+  }
+ },
+ {
+  "n": "875a20",
+  "i": 487,
+  "w": "extinguishes or weakens our",
+  "rule": "R7",
+  "why": "own 3 (the heat being), earlier 4 (considerable in the body): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "875b15",
+  "i": 81,
+  "w": "the source of its",
+  "rule": "R1",
+  "why": "R6: own 1 (for = γάρ), earlier 2 (this disturbs = ἐκίνησε): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "876a20",
+  "i": 65,
+  "w": "the young are more",
+  "rule": "R1",
+  "why": "R7: own 3 (the young are), earlier 1 (more): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "876a35",
+  "i": 68,
+  "w": "The eyes close because",
+  "rule": "R1",
+  "why": "R7: own 2 (the eyes), earlier 1 (close): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "876b20",
+  "i": 330,
+  "w": "because of their nearness",
+  "rule": "R7",
+  "why": "own 2 (have, sensation; in sexual intercourse supplied), earlier 7 (more, than other parts of the body): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "877a25",
+  "i": 21,
+  "w": "yet semen is sometimes",
+  "rule": "R6",
+  "why": "before the place at by those who are: own 3 (semen is emitted), earlier 1 (sometimes): to the clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "877b25",
+  "i": 55,
+  "w": "or less unpleasant taste",
+  "rule": "R1",
+  "why": "R7: own 3, earlier 1 (taste): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "878a25",
+  "i": 381,
+  "w": "that what is generated",
+  "rule": "R7",
+  "why": "own 5 (all such things are produced), earlier 7 (from corruption is proved by the fact): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "879a35",
+  "i": 99,
+  "w": "but a woman’s force",
+  "rule": "R1",
+  "why": "R7: own 3, earlier 1 (force): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "880b20",
+  "i": 60,
+  "w": "and the same movement",
+  "rule": "R7",
+  "why": "own 2 (the change), earlier 3 (provides a rest): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "880b25",
+  "i": 121,
+  "w": "whereas over hilly ground",
+  "rule": "R7",
+  "why": "own 4 (no fatigue is caused), earlier 6 (on flat ground by long-continued motion): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "880b30",
+  "i": 14,
+  "w": "are generally held to",
+  "rule": "R7",
+  "why": "own 2 (who collapse), earlier 3 (after physical exertion): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "881a5",
+  "i": 15,
+  "w": "with which one rubs",
+  "rule": "R7",
+  "why": "own 2 (mixes water), earlier 3 (with the oil): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "881a15",
+  "i": 37,
+  "w": "can be caused either",
+  "rule": "R1",
+  "why": "R7: own 5 or more (can be caused, or, internal), earlier at most 4 (by some external, agency): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "881a25",
+  "i": 173,
+  "w": "it is the latter",
+  "rule": "R1",
+  "why": "R7: own 2 (it is), earlier 2 (the latter = τοῦτο): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "881b5",
+  "i": 80,
+  "w": "so the former jumps",
+  "rule": "R7",
+  "why": "own 1 (arms), earlier 3 (which he swings): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "881b20",
+  "i": 23,
+  "w": "on an uneven road",
+  "rule": "R2",
+  "why": "R7: own 3, earlier 1 (road): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "882a35",
+  "i": 67,
+  "w": "they have been set",
+  "rule": "R1",
+  "why": "R7: own 6 (they have been set in motion), earlier 4 (in a certain way): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "882b35",
+  "i": 113,
+  "w": "but in going downhill",
+  "rule": "R7",
+  "why": "own 1 (desire), earlier 3 (to support oneself): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "883a20",
+  "i": 133,
+  "w": "afflicted with weariness but",
+  "rule": "R7",
+  "why": "own 1 (is), earlier 2 (less often): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "883a30",
+  "i": 8,
+  "w": "we feel the strain",
+  "rule": "R1",
+  "why": "R7: own 4, earlier 4 (most in the thighs): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "883a40",
+  "i": 161,
+  "w": "trunk forms the weight",
+  "rule": "R1",
+  "why": "the = ὁ of the line before; R7: own 2 (trunk forms), earlier 2 (the weight): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "883b35",
+  "i": 26,
+  "w": "and has not yet",
+  "rule": "R7",
+  "why": "own 1 (still), earlier 2 (being purged): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "884a35",
+  "i": 139,
+  "w": "This then does not",
+  "rule": "R7",
+  "why": "own 2 (passes away), earlier 4 (before it becomes corrupt): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "884b20",
+  "i": 119,
+  "w": "whereas if we move",
+  "rule": "R1",
+  "why": "whereas = δέ; R7: own 2 (whereas if), earlier at most 1 (we): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "885a15",
+  "i": 7,
+  "w": "over uneven ground is",
+  "rule": "R1",
+  "why": "R7: own 4, earlier 2 (less fatiguing): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "886b10",
+  "i": 10,
+  "w": "make us shudder for",
+  "rule": "R1",
+  "why": "R7: own 2, earlier 1 (shudder): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "886b15",
+  "i": 81,
+  "w": "and this penetrating into",
+  "rule": "R7",
+  "why": "own 1 (is), earlier 2 (a breath): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "886b30",
+  "i": 282,
+  "w": "The bristling occurs more",
+  "rule": "R1",
+  "why": "R7: own 2, earlier 1 (occurs): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "887a20",
+  "i": 69,
+  "w": "according to their particular",
+  "rule": "R1",
+  "why": "R7: own 5, earlier 3 (receive certain emanations): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "888b20",
+  "i": 55,
+  "w": "Or is it because",
+  "rule": "R7",
+  "why": "own 1 (become), earlier 2 (more upright): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "888b40",
+  "i": 18,
+  "w": "whereas they do not",
+  "rule": "R6",
+  "why": "whereas = δέ, they do not = οὔ, all this line's before if they are warmed; R7: own 4, earlier at most 2 (do so): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "889a20",
+  "i": 69,
+  "w": "and then blush for",
+  "rule": "R7",
+  "why": "own 2 (take in), earlier 4 (breath in large quantities): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "889b30",
+  "i": 47,
+  "w": "for this reason to",
+  "rule": "R2",
+  "why": "R7: own 3, earlier 3 (to return there): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "890b15",
+  "i": 100,
+  "w": "it congealed outside so",
+  "rule": "R1",
+  "why": "R7: own 2, earlier 1 (outside): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "891a5",
+  "i": 43,
+  "w": "are burst a collection",
+  "rule": "R7",
+  "why": "own 1 (any), earlier 2 (small veins): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "891a10",
+  "i": 35,
+  "w": "but in man to",
+  "rule": "R7",
+  "why": "own 4 (most animals the excretion), earlier 6 (is directed to some other part): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "891a30",
+  "i": 47,
+  "w": "of women do so",
+  "rule": "R1",
+  "why": "R7: own 2, earlier at most 2 (do so): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "892a20",
+  "i": 156,
+  "w": "clearly have the limbs",
+  "rule": "R1",
+  "why": "R7: own 4, earlier 2 (of children): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "893a15",
+  "i": 131,
+  "w": "the cold cannot penetrate",
+  "rule": "R1",
+  "why": "R7: own 2, earlier 2 (cannot penetrate): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "893a30",
+  "i": 165,
+  "w": "and it is from",
+  "rule": "R7",
+  "why": "own 3 (all the food), earlier 5 (nourishing, in the flesh, fails): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "893a35",
+  "i": 225,
+  "w": "blood and sweet humours",
+  "rule": "R1",
+  "why": "the = τό of the line before; R7: own 4, earlier 4 (are nearer the surface): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "894a25",
+  "i": 63,
+  "w": "for it quickly and",
+  "rule": "R7",
+  "why": "own 2 (the excretion), earlier 4 (is concocted becomes cold): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "894b5",
+  "i": 78,
+  "w": "is an excretion of",
+  "rule": "R1",
+  "why": "R7: own 3, earlier 2 (of breath): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "895b5",
+  "i": 80,
+  "w": "a stalk to the",
+  "rule": "R1",
+  "why": "a stalk to the bladder = τὸν καυλόν; R7: own 5, earlier 3 (which is narrow): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "895b10",
+  "i": 143,
+  "w": "earthy sediment being unable",
+  "rule": "R1",
+  "why": "the = τά of the line before; R7: own 2, earlier 2 (being unable): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "896a35",
+  "i": 59,
+  "w": "has very thick hair",
+  "rule": "R1",
+  "why": "R7: own 3-4, earlier 3 (upon the head): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "896b25",
+  "i": 231,
+  "w": "even grown men appear",
+  "rule": "R1",
+  "why": "R7: own 3, earlier 3 (appear to us): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "896b30",
+  "i": 17,
+  "w": "than the posterior portion",
+  "rule": "R7",
+  "why": "own 1 (is = ἐστι), earlier 5 (more thickly covered with hair): moves",
+  "settled": true,
+  "better": null
+ }
+]

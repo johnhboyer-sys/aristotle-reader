@@ -1,0 +1,707 @@
+[
+ {
+  "n": "932b10",
+  "i": 20,
+  "w": "Has rarity nothing to",
+  "rule": "R1",
+  "why": "own 2 (has rarity), earlier 1 (nothing = οὐ): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "933a5",
+  "i": 113,
+  "w": "and this sets in",
+  "rule": "R7",
+  "why": "own 4 (they set in motion), earlier 6 (the sea which is near them): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "933b15",
+  "i": 51,
+  "w": "and when salt water",
+  "rule": "R7",
+  "why": "own 2 (the opposite), earlier 3 (of salt water): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "934a10",
+  "i": 127,
+  "w": "passing through easily owing",
+  "rule": "R1",
+  "why": "own 2 (passing through = διαδῦνον), earlier 1 (easily): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "934a15",
+  "i": 28,
+  "w": "the sea grows blacker",
+  "rule": "R7",
+  "why": "own 1 (wind), earlier 3 (begins to blow = ἀρχομένου): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "934b20",
+  "i": 154,
+  "w": "it is then levelled",
+  "rule": "R1",
+  "why": "own 3 (it is levelled), earlier 2 (then, by = δὲ, διὰ): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "934b30",
+  "i": 94,
+  "w": "on the surface both",
+  "rule": "R1",
+  "why": "clause opens with the line before (ὥστε), so no R6; own 3 (on the surface), earlier 3 (of the sea): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "934b35",
+  "i": 150,
+  "w": "stones and earth are",
+  "rule": "R1",
+  "why": "own 7 (stones and earth are formed, and solidifying), earlier 6 (from the drying, of fresh water): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "935b15",
+  "i": 166,
+  "w": "finds another way higher",
+  "rule": "R1",
+  "why": "own 3 (finds another way), earlier 2 (higher up): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "936a35",
+  "i": 37,
+  "w": "heat as it is",
+  "rule": "R1",
+  "why": "own 7 (heat, in the bottom of the vessel), earlier 6 (as it is engendered, is extinguished): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "936b5",
+  "i": 81,
+  "w": "being compressed by the",
+  "rule": "R7",
+  "why": "own 2 (they rise), earlier 3 (smaller in size): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "937a30",
+  "i": 68,
+  "w": "the heat and prevents",
+  "rule": "R1",
+  "why": "R6 turned down: own 1 (for), earlier 2 (it encloses); no earlier words after the place",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "937a35",
+  "i": 9,
+  "w": "is not more wholesome",
+  "rule": "R1",
+  "why": "own 4 (is not more wholesome), earlier 3 (for washing purposes): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "937b20",
+  "i": 103,
+  "w": "the heat in the",
+  "rule": "R1",
+  "why": "own 5 (the heat in the earth), earlier 5 (for a different reason prevailed; over goes with the coldness): tie, stays",
+  "settled": false,
+  "better": {
+   "i": 114,
+   "w": "the coldness of the",
+   "why": "if over is counted with prevailed, earlier is 6 to 5 and the number moves"
+  }
+ },
+ {
+  "n": "937b35",
+  "i": 53,
+  "w": "Or is it because",
+  "rule": "R7",
+  "why": "own 3 (the air presses), earlier 6 (also, upon the limbs enclosed within): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "938a25",
+  "i": 28,
+  "w": "when it either has",
+  "rule": "R7",
+  "why": "own 1 (most), earlier 2 (at rest): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "938a30",
+  "i": 105,
+  "w": "at sunset dies down",
+  "rule": "R1",
+  "why": "R6 turned down: own 1 (and = δέ), earlier 2 (that which = τὸ); dies down is asked for by this line",
+  "settled": false,
+  "better": {
+   "i": 101,
+   "w": "and that which blows",
+   "why": "if which is counted as supplied, 1 to 1 and R6 takes the number to the clause start"
+  }
+ },
+ {
+  "n": "938b30",
+  "i": 217,
+  "w": "saturated if the process",
+  "rule": "R7",
+  "why": "own 1 (becomes), earlier 2 (more thoroughly = μᾶλλον): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "939a30",
+  "i": 11,
+  "w": "For water even when",
+  "rule": "R6",
+  "why": "clause opens with γάρ; own 1 (for), earlier 1 (even = καὶ): moves back; R7 from there own 5 or more, earlier 2: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "940a20",
+  "i": 26,
+  "w": "towards the East are",
+  "rule": "R1",
+  "why": "own 3 (towards the East), earlier 1 (are): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "940a30",
+  "i": 179,
+  "w": "because it ends its",
+  "rule": "R7",
+  "why": "own 1 (wind), earlier 3 (to its source, with return = ἀνάκλασιν): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "940b20",
+  "i": 47,
+  "w": "motion and impetus is",
+  "rule": "R1",
+  "why": "own 3 (motion and impetus), earlier 3 (is not strong): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "941a10",
+  "i": 106,
+  "w": "rest of the air",
+  "rule": "R1",
+  "why": "own 4 (rest of the air = ἄλλος), earlier 2 (quickly densifies): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "941b25",
+  "i": 11,
+  "w": "and why is there",
+  "rule": "R1",
+  "why": "and = καὶ; why is there repeats the question because this line's second subject asks for it, so own 4, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "942a10",
+  "i": 75,
+  "w": "and at the beginning",
+  "rule": "R7",
+  "why": "own 1 (travels), earlier 3 (towards the south): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "942a35",
+  "i": 15,
+  "w": "but when it is",
+  "rule": "R1",
+  "why": "ὅταν δὲ μέγας = but when it is strong; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "942b5",
+  "i": 26,
+  "w": "the sun no longer",
+  "rule": "R1",
+  "why": "own 2 (the sun), earlier 2 (no longer): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "944a35",
+  "i": 55,
+  "w": "it should rise in",
+  "rule": "R1",
+  "why": "own 3 (it should rise), earlier 3 (in the evening): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "944b10",
+  "i": 74,
+  "w": "the winds act similarly",
+  "rule": "R1",
+  "why": "own 2 (the winds), earlier 2 (act similarly): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "944b15",
+  "i": 130,
+  "w": "persons sacrificing leave there",
+  "rule": "R1",
+  "why": "own 2 (persons sacrificing), earlier 2 (leave there): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "944b35",
+  "i": 78,
+  "w": "of its first breath",
+  "rule": "R1",
+  "why": "own 4 (of its first breath), earlier 2 (reaches us): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "945a5",
+  "i": 50,
+  "w": "tend to be broken",
+  "rule": "R1",
+  "why": "own 5 (tend to be broken up), earlier 5 (as they begin to flow): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "946b5",
+  "i": 132,
+  "w": "and in the winter",
+  "rule": "R7",
+  "why": "own 1 (moisture), earlier 2 (to itself): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "946b10",
+  "i": 216,
+  "w": "and would blow in",
+  "rule": "R7",
+  "why": "own 4 (become a West wind), earlier 6 (to the dwellers in the south): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "947a5",
+  "i": 150,
+  "w": "and drive it against",
+  "rule": "R7",
+  "why": "own 3 (bring much cloud), earlier 4 (from the open sea): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "948a20",
+  "i": 111,
+  "w": "heat of this region",
+  "rule": "R1",
+  "why": "the = τὴν of the line before; own 2 (heat, of), earlier 1 (this = τούτου): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "949b5",
+  "i": 270,
+  "w": "a mass of snow",
+  "rule": "R1",
+  "why": "own 4 (a mass of snow), earlier 4 (by the natural heat): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "949b30",
+  "i": 60,
+  "w": "whereby we live requires",
+  "rule": "R1",
+  "why": "own 3 (whereby we live), earlier 3 (requires moisture more): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "950a10",
+  "i": 155,
+  "w": "Now the senses being",
+  "rule": "R6",
+  "why": "now = δέ opens the clause; own 3 (now the senses), earlier 1 (being = οὐσῶν): stays there",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "950a15",
+  "i": 222,
+  "w": "smell of dried fish",
+  "rule": "R1",
+  "why": "own 4 (smell of dried fish), earlier 4 (gives us no pleasure): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "950a30",
+  "i": 36,
+  "w": "does wrong to a",
+  "rule": "R7",
+  "why": "own 1 (robs), earlier 3 (of a deposit); who = ὁ, another supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "950b10",
+  "i": 5,
+  "w": "is more commonly found",
+  "rule": "R1",
+  "why": "own 4 (is more commonly found), earlier 3 (amongst the good): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "952b20",
+  "i": 569,
+  "w": "has fixed heavier penalties",
+  "rule": "R1",
+  "why": "own 4 (has fixed heavier penalties), earlier 3 (for such thieves): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "953a20",
+  "i": 116,
+  "w": "Lysander the Lacedaemonian also",
+  "rule": "R1",
+  "why": "own 3 (Lysander the Lacedaemonian), earlier 3 (also suffered from): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "953a25",
+  "i": 176,
+  "w": "heart out avoiding the",
+  "rule": "R7",
+  "why": "own 1 (eating), earlier 2 (his own = ὃν): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "953b10",
+  "i": 451,
+  "w": "is the permanent character",
+  "rule": "R1",
+  "why": "own 4 (is the permanent character), earlier 2 (of another): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "953b25",
+  "i": 633,
+  "w": "the physicians say that",
+  "rule": "R1",
+  "why": "own 4 (the physicians say that), earlier 3 (flatulence and disorders): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "954a35",
+  "i": 1171,
+  "w": "this heat approaches the",
+  "rule": "R1",
+  "why": "own 2 (this heat), earlier 1 (approaches): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "954b25",
+  "i": 1555,
+  "w": "possess an atrabilious temperament",
+  "rule": "R1",
+  "why": "own 4 (possess an atrabilious temperament), earlier 4 (in a slight degree): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "955a15",
+  "i": 1895,
+  "w": "it gives rise as",
+  "rule": "R1",
+  "why": "own 3 (it gives rise), earlier 1 (as = ὥσπερ): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "955b10",
+  "i": 9,
+  "w": "we traverse it without",
+  "rule": "R1",
+  "why": "own 3 (we traverse it), earlier 2 (without knowing): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "956a40",
+  "i": 211,
+  "w": "for its aim is",
+  "rule": "R7",
+  "why": "own 3 (has to do), earlier 5 (nothing, with such a course = τούτου): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "957a15",
+  "i": 206,
+  "w": "it cannot think And",
+  "rule": "R1",
+  "why": "own 2 (it cannot, which renders both lines), earlier 1 (think): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "957a35",
+  "i": 469,
+  "w": "they cannot sleep",
+  "rule": "R7",
+  "why": "own 2 (when, is = οὔσης), earlier 4 (the movement, too violent): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "957a40",
+  "i": 20,
+  "w": "the eye sheds tears",
+  "rule": "R1",
+  "why": "own 2 (the eye), earlier 2 (sheds tears): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "957b20",
+  "i": 33,
+  "w": "So when one eye",
+  "rule": "R7",
+  "why": "own 3 at most (the two eyes), earlier 5 (are connected at one source): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "958a20",
+  "i": 356,
+  "w": "who have them similarly",
+  "rule": "R1",
+  "why": "own 6 (have them, situated, but do not), earlier 4 at most (similarly, keep them fixed): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "958b10",
+  "i": 20,
+  "w": "mind is less affected",
+  "rule": "R1",
+  "why": "own 2 (mind is), earlier 1 (less): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "958b15",
+  "i": 52,
+  "w": "a single object appears",
+  "rule": "R1",
+  "why": "own 4 (a single object appears), earlier 3 (to be two): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "959a25",
+  "i": 17,
+  "w": "deteriorates whereas it improves",
+  "rule": "R1",
+  "why": "deteriorates renders διατιθέμεθα with χεῖρον; earlier 0 before improves (βέλτιον), a later line's word: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "960a15",
+  "i": 34,
+  "w": "any perversion is very",
+  "rule": "R1",
+  "why": "own 3 (any perversion is), earlier 2 (very obvious): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "960a25",
+  "i": 57,
+  "w": "those very things which",
+  "rule": "R1",
+  "why": "own 1 (those = τὰ), earlier 1 (very = αὐτὰ): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "960b30",
+  "i": 114,
+  "w": "to be a spontaneous",
+  "rule": "R1",
+  "why": "own 2 (to be), earlier 2 (a spontaneous): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "961a5",
+  "i": 72,
+  "w": "wounds close up more",
+  "rule": "R1",
+  "why": "own 5 (wounds close up more readily), earlier 3 (in the young): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "962b40",
+  "i": 61,
+  "w": "with the voice of",
+  "rule": "R1",
+  "why": "own 3 (with the voice), earlier 3 (of the deaf = ἐκείνοις): tie, stays",
+  "settled": false,
+  "better": {
+   "i": 67,
+   "w": "It therefore forces its",
+   "why": "if with is counted as supplied, earlier is 3 to 2 and the number moves to the new sentence"
+  }
+ },
+ {
+  "n": "963a35",
+  "i": 28,
+  "w": "and when they are",
+  "rule": "R7",
+  "why": "own 2 (warm air), earlier 5 (which was previously in them): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "963b15",
+  "i": 60,
+  "w": "of this part is",
+  "rule": "R1",
+  "why": "own 4 (of this part is), earlier 3 (a natural result): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "963b25",
+  "i": 43,
+  "w": "and causes pain",
+  "rule": "R7",
+  "why": "own 1 (overcome), earlier 3 (by the cold): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "963b30",
+  "i": 56,
+  "w": "the heat is scanty",
+  "rule": "R1",
+  "why": "own 2 (the heat), earlier 2 (is scanty): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "964b10",
+  "i": 57,
+  "w": "the ducts contract and",
+  "rule": "R7",
+  "why": "own 1 (fire), earlier 2 (go forth): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "964b25",
+  "i": 57,
+  "w": "unawares and suddenly is",
+  "rule": "R1",
+  "why": "own 3 (unawares and suddenly), earlier 3 (is more frightening): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "964b35",
+  "i": 27,
+  "w": "the same things so",
+  "rule": "R1",
+  "why": "the same things renders τοῖς αὐτοῖς of both lines, so own 3, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "965a30",
+  "i": 108,
+  "w": "we emit it in",
+  "rule": "R1",
+  "why": "own 2 (we emit), earlier 1 (it = τοῦτο): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "966a30",
+  "i": 429,
+  "w": "to walk in the",
+  "rule": "R1",
+  "why": "own 5 (to walk in the sun), earlier 4 (with the chest bare): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "966b5",
+  "i": 41,
+  "w": "This can be seen",
+  "rule": "R7",
+  "why": "own 4 (becomes denser and solider), earlier 5 (the more it is rubbed): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "967b10",
+  "i": 131,
+  "w": "Fire on the other",
+  "rule": "R7",
+  "why": "own 3 (it blackens it), earlier 4 (because it scorches it): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "967b15",
+  "i": 21,
+  "w": "old age and decay",
+  "rule": "R1",
+  "why": "own 5 (old age and decay are), earlier 3 (the same thing = τοῦτο): stays",
+  "settled": true,
+  "better": null
+ }
+]

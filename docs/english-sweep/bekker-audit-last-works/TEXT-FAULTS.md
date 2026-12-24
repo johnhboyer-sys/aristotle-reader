@@ -145,5 +145,11 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Mech 851a22 | "has really, as we saw" | ἄρα τοίνυν τὴν ΑΒ, καὶ οὐχ ἡ τὸ Γ | much fuller than the Greek, which looks corrupt here |
 | Mech 850a1 | "where the root is is heavier" |  | "is" twice (it may be sound: "where the root is, is heavier") |
 | Mech 849b13 | "the point B comes by its natural movement to H" | τὸ κέντρον | perhaps another reading |
+| Mech 857a34 | "Why do they construct 'swipes' by the side of wells by attaching" | τοῦτον τὸν τρόπον | no English for "in this way" |
+| Mech 854a28 | "ΓΘA the fulcrum" | ΓΘΔ | the diagram letters differ from the Greek |
+| Mech 855b22 | "and AH to HK" | ἡ ΑΓ ὀρθὴ πάλιν | the diagram letters differ from the Greek |
+| Mech 856b9 | "crosswise rather than diagonally" | λοξοῖς … ἢ πλαγίοις | perhaps another reading |
+| Mech (throughout) | "pulley :", "weights ;" |  | stray spaces before stops |
+| Mech 854b22 | "let A move along AB to B, and B to A" | τὸ δὲ Β πρὸς τὸ Δ | the second A should be Δ, by the Greek |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).
