@@ -1,0 +1,350 @@
+[
+{
+"n": "973a1",
+"a": {
+"n": "973a1",
+"i": 0,
+"w": "Boreas the North Wind",
+"rule": "R3",
+"why": "0/1, the heading word",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973a1",
+"i": 0,
+"w": "Boreas the North Wind",
+"rule": "R3",
+"why": "fraction 0/1: Βορρᾶς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "973a5",
+"a": {
+"n": "973a5",
+"i": 53,
+"w": "of that place",
+"rule": "R1",
+"why": "αὐτῶν = of that place",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973a5",
+"i": 53,
+"w": "of that place At",
+"rule": "R1",
+"why": "αὐτῶν = of that place",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 53,
+"by": "R1",
+"rules_dot": 53,
+"links": 53,
+"now": 56
+},
+{
+"n": "973a10",
+"a": {
+"n": "973a10",
+"i": 105,
+"w": "north of the Elaitic",
+"rule": "R1",
+"why": "τοῦ ὑπὲρ τὸν Ἐλαιατικὸν = north of the Elaitic",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973a10",
+"i": 105,
+"w": "north of the Elaitic",
+"rule": "R1",
+"why": "τοῦ ὑπὲρ = north of",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 105,
+"by": "R7",
+"rules_dot": 105,
+"links": 102,
+"now": 105
+},
+{
+"n": "973a15",
+"a": {
+"n": "973a15",
+"i": 165,
+"w": "between the mountains of",
+"rule": "R1",
+"why": "ὑπό τε τοῦ Λιβάνου; \"which lies\" is περιεχομένου, the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973a15",
+"i": 165,
+"w": "between the mountains of",
+"rule": "R1",
+"why": "ὑπό τε τοῦ Λιβάνου = between ... Libanus",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 165,
+"by": "R1",
+"rules_dot": 165,
+"links": 165,
+"now": 165
+},
+{
+"n": "973a20",
+"a": {
+"n": "973a20",
+"i": 221,
+"w": "from the village of",
+"rule": "R1",
+"why": "ἀπὸ Μάρσου κώμης",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973a20",
+"i": 221,
+"w": "from the village of",
+"rule": "R1",
+"why": "ἀπὸ Μάρσου κώμης",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 221,
+"by": "R1",
+"rules_dot": 221,
+"links": 221,
+"now": 226
+},
+{
+"n": "973a25",
+"a": {
+"n": "973a25",
+"i": 268,
+"w": "because it blows from",
+"rule": "R6",
+"why": "πνέων = because it blows; R7 own 5 (because it blows, the direction), earlier 3 (from, of Phrygia): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973a25",
+"i": 268,
+"w": "because it blows from",
+"rule": "R6",
+"why": "πνέων = because it blows, clause opens with it; R7: own 5 (because it blows, the direction), earlier 2 (from, Phrygia): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 268,
+"by": "R1",
+"rules_dot": 268,
+"links": 268,
+"now": 276
+},
+{
+"n": "973b1",
+"a": {
+"n": "973b1",
+"i": 284,
+"w": "it blows from the",
+"rule": "R3",
+"why": "5/8 of words 276-288; ἀπὸ itself is two words on",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973b1",
+"i": 284,
+"w": "it blows from the",
+"rule": "R3",
+"why": "276 + round(5/8 x 13)",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 284,
+"by": "R3",
+"rules_dot": 284,
+"links": 286,
+"now": 289
+},
+{
+"n": "973b5",
+"a": {
+"n": "973b5",
+"i": 331,
+"w": "in Phoenicia wherefore some",
+"rule": "R1",
+"why": "κατὰ Φοινίκην",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973b5",
+"i": 331,
+"w": "in Phoenicia wherefore some",
+"rule": "R1",
+"why": "κατὰ Φοινίκην = in Phoenicia",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 331,
+"by": "R1",
+"rules_dot": 331,
+"links": 331,
+"now": 333
+},
+{
+"n": "973b10",
+"a": {
+"n": "973b10",
+"i": 393,
+"w": "Leuconotus the white’ or",
+"rule": "R1",
+"why": "Λευκόνοτος opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973b10",
+"i": 393,
+"w": "Leuconotus the white’ or",
+"rule": "R1",
+"why": "Λευκόνοτος",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 393,
+"by": "R1",
+"rules_dot": 393,
+"links": 393,
+"now": 393
+},
+{
+"n": "973b15",
+"a": {
+"n": "973b15",
+"i": 459,
+"w": "Dorylaeum in Phrygia",
+"rule": "R1",
+"why": "the corrupt name + Φρυγίας; \"At\" is κατὰ of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973b15",
+"i": 459,
+"w": "Dorylaeum in Phrygia it",
+"rule": "R1",
+"why": "Dorylaeum for the corrupt first word; At = κατά of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 458,
+"by": "R6",
+"rules_dot": 458,
+"links": 459,
+"now": 465
+},
+{
+"n": "973b20",
+"a": {
+"n": "973b20",
+"i": 514,
+"w": "and Sicily it is",
+"rule": "R1",
+"why": "καὶ Σικελίᾳ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973b20",
+"i": 514,
+"w": "and Sicily it is",
+"rule": "R1",
+"why": "καὶ Σικελίᾳ = and Sicily",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 514,
+"by": "R1",
+"rules_dot": 514,
+"links": 514,
+"now": 512
+},
+{
+"n": "973b25",
+"a": {
+"n": "973b25",
+"i": 571,
+"w": "they may be presented",
+"rule": "R1",
+"why": "τεθῶσιν = they may be presented; R7 own 4, earlier 3 (to your vision): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "973b25",
+"i": 571,
+"w": "they may be presented",
+"rule": "R1",
+"why": "τεθῶσιν = they may be presented; earlier words follow (to your vision) but nothing of this line after them",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 571,
+"by": "R1",
+"rules_dot": 571,
+"links": 571,
+"now": 569
+}
+]
