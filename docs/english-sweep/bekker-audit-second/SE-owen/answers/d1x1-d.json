@@ -1,0 +1,127 @@
+[
+ {
+  "n": "166a5",
+  "i": 64,
+  "w": "but he is well",
+  "rule": "R7",
+  "why": "the line's κάμνων closes ὁ κάμνων, 'he who was ill': from 'was ill' own 2 (was ill), earlier 5 (and being ill, became well): moves",
+  "settled": true,
+  "better": null,
+  "text": "Owen has 'both he who was ill, and being ill', the reverse of our καὶ κάμνων καὶ ὁ κάμνων"
+ },
+ {
+  "n": "170b25",
+  "i": 64,
+  "w": "If however a person",
+  "rule": "R5",
+  "why": "two words (ἐρωτωμένου διειλεγμένος) close the sentence; R1 is 'discussion' (διειλεγμένος), after which 9 words of 170b24 (will belong to the name, or to the reason) stand: next clause",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "of the person interrogated",
+   "why": "ἐρωτωμένου, the line's first word, stands here with nothing of the line before after it"
+  }
+ },
+ {
+  "n": "173a15",
+  "i": 63,
+  "w": "that which is after",
+  "rule": "R1",
+  "why": "τὸ κατὰ φύσιν, at its clause start; αὐτοῖς is only the fourth word; 'But' is the earlier δέ",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "according to them, that",
+   "why": "'according to them' is αὐτοῖς, this line's own, and is left with the line before"
+  }
+ },
+ {
+  "n": "176a10",
+  "i": 60,
+  "w": "that there is on",
+  "rule": "R6",
+  "why": "R1 is 'this' (τοῦτο); its clause opens 'that there is', which goes with μία ἡ ἐρώτησις; R7: own 3 (there is, this), earlier 2 (on, account): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "177a25",
+  "i": 63,
+  "w": "the interrogation by an",
+  "rule": "R1",
+  "why": "τῇ ἐρωτήσει is the earliest English of the first three words; the clause opens on 'at the end', the line before, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "we must correct the",
+   "why": "'we must correct' is διορθωτέον, this line's own, straight after the earlier line's 'at the end'"
+  }
+ },
+ {
+  "n": "180b1",
+  "i": 65,
+  "w": "but he does not",
+  "rule": "R7",
+  "why": "R1 'alone' (μόνον): own 1, earlier 4 (in a proper manner, εὐορκεῖ of 180a39): moves; under 8 earlier words, so no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "180b10",
+  "i": 60,
+  "w": "to one who does",
+  "rule": "R7",
+  "why": "χρωμένῳ, the dative participle; own 4 (to one who does), earlier 1 (not, μὴ): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "180b35",
+  "i": 60,
+  "w": "those which are unjust",
+  "rule": "R7",
+  "why": "ὄντα; own 3 (those which are), earlier 1 (unjust): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182a1",
+  "i": 60,
+  "w": "and the other to",
+  "rule": "R5",
+  "why": "three words (τῷ σκέλει σημαίνειν) close the sentence; R1 is 'signifying' (47), with at least 8 words of 181b39 after it; fraction 24 + round(24/28 x 42) = 60",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182a20",
+  "i": 63,
+  "w": "Coriscus? and then should",
+  "rule": "R7",
+  "why": "ἐστι is 'Is': own 1, earlier 2 (not he): moves; the quoted question sits inside a sentence that runs on in this line's words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182b25",
+  "i": 63,
+  "w": "different one, of all",
+  "rule": "R5",
+  "why": "four words (τὸ ἕν, ἢ ἕτερον) close the sentence; after 'the one' 11 words of 182b24 stand before 'For'; fraction 29 + round(25/29 x 39) = 63",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "or in a different",
+   "why": "the fraction falls inside 'or in a different one', which is this line's ἢ ἕτερον"
+  }
+ },
+ {
+  "n": "182b30",
+  "i": 60,
+  "w": "and it is not",
+  "rule": "R7",
+  "why": "R1 'arguments' (λόγων): own 1, earlier 8 (will be easy to perceive, but others difficult): moves to 'and' (καί); 182b31's clause is set between it and 'to perceive'",
+  "settled": true,
+  "better": null
+ }
+]

@@ -1,0 +1,460 @@
+[
+ {
+  "n": "71a20",
+  "i": 66,
+  "w": "are equal to two right",
+  "rule": "R1",
+  "why": "ἔχει δυσὶν ὀρθαῖς ἴσας; the subject 'the interior angles of every triangle' is on πᾶν τρίγωνον of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "71b1",
+  "i": 64,
+  "w": "one knows that of which",
+  "rule": "R1",
+  "why": "ἴσασι; 'On the other hand' is καίτοι of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "71b15",
+  "i": 60,
+  "w": "are actually in that position",
+  "rule": "R2",
+  "why": "καὶ ἔχουσιν ends the clause; all that follows to the stop is own or supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "71b25",
+  "i": 63,
+  "w": "produce scientific knowledge",
+  "rule": "R2",
+  "why": "ποιήσει ἐπιστήμην; 'for it will not' is οὐ γάρ of the line before; no R5, no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "71b30",
+  "i": 60,
+  "w": "The premises must be Causal",
+  "rule": "R6",
+  "why": "δεῖ εἶναι with its subject opens the sentence; R7: own must be (2, 4 with the subject), earlier 3 (Causal, Better known), but only 'and Anterior' would follow before the stop: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72a1",
+  "i": 60,
+  "w": "nor yet are things naturally",
+  "rule": "R1",
+  "why": "οὐδὲ γνωριμώτερον",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72a35",
+  "i": 77,
+  "w": "But this will happen unless",
+  "rule": "R6",
+  "why": "δὲ τοῦτο opens the sentence; own 2 (But this), earlier 2 (will happen): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72b20",
+  "i": 75,
+  "w": "is indemonstrable The necessity of",
+  "rule": "R2",
+  "why": "ἀναπόδεικτον closes the clause; own words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74a10",
+  "i": 60,
+  "w": "of part to whole",
+  "rule": "R5",
+  "why": "three words (ἐφ' ᾧ δείκνυται) close the sentence, 12 earlier words follow 'to be demonstrated'; words 11-63: 11 + round(36/39 x 53) = 60",
+  "settled": true,
+  "better": {
+   "i": 64,
+   "w": "In this last case the",
+   "why": "the fraction falls in the earlier line's phrase 'in the relation of part to whole'; this line's main English starts here"
+  }
+ },
+ {
+  "n": "75a20",
+  "i": 65,
+  "w": "It is not in this",
+  "rule": "R1",
+  "why": "ἔστιν ... δεῖξαι is 'It is ... possible to prove'; own 2 (It is), earlier 1 (not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75b1",
+  "i": 60,
+  "w": "whose properties i e essential",
+  "rule": "R1",
+  "why": "οὗ τὰ πάθη",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a1",
+  "i": 61,
+  "w": "distinct in kind Thus we",
+  "rule": "R7",
+  "why": "opens on 'the same arguments' (οἱ λόγοι): own 3, earlier 6 (are of service in other sciences): moves; 'distinct in kind' follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a15",
+  "i": 63,
+  "w": "elementary principles In this case",
+  "rule": "R2",
+  "why": "ἀρχῶν closes the sentence; fewer than 8 earlier words, so no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a20",
+  "i": 60,
+  "w": "and the principles through which",
+  "rule": "R6",
+  "why": "προτέρων γὰρ οἶδεν: 'he learns' at 65; the clause opens on 'and the principles' (γάρ, προτέρων), only 'through which' is earlier (ἐκ τῶν): back to the clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a35",
+  "i": 64,
+  "w": "or Straight or Triangle must",
+  "rule": "R1",
+  "why": "ἢ τί τὸ εὐθύ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b1",
+  "i": 60,
+  "w": "whether it be treated universally",
+  "rule": "R1",
+  "why": "κἂν μὴ κατὰ πάντων",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b5",
+  "i": 60,
+  "w": "arithmetic investigates units geometry points",
+  "rule": "R2",
+  "why": "ἀριθμητική; own 1, earlier 1 (units), 'investigates' supplied, there is no verb in the Greek example: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b40",
+  "i": 71,
+  "w": "saying that though one ought",
+  "rule": "R7",
+  "why": "opens on 'The hypotheses' (ὑποτίθεται): own 5 (The hypotheses, as some assert), earlier 6 (of the geometrician, are not, false): moves",
+  "settled": true,
+  "better": {
+   "i": 67,
+   "w": "as some assert false saying",
+   "why": "ὥσπερ τινὲς ἔφασαν is this line's and is passed over; only 'false' of the earlier line follows it"
+  }
+ },
+ {
+  "n": "77a5",
+  "i": 69,
+  "w": "that there must be Ideas",
+  "rule": "R1",
+  "why": "Εἴδη εἶναι; the clause between, 'if demonstration is to exist', is the next line's, so R6 stops at the comma",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It does not follow if",
+   "why": "the line opens the chapter, and its οὐκ ἀνάγκη is the chapter's first words"
+  }
+ },
+ {
+  "n": "77a10",
+  "i": 66,
+  "w": "that it is impossible both",
+  "rule": "R1",
+  "why": "τὸ μὴ ἐνδέχεσθαι; of 'No demonstration lays down' only 'No' is this line's, so no R6",
+  "settled": true,
+  "better": {
+   "i": 62,
+   "w": "No demonstration lays down that",
+   "why": "the line opens a sentence, and the English sentence opens with its οὐδεμία"
+  }
+ },
+ {
+  "n": "77b5",
+  "i": 63,
+  "w": "but no account need be",
+  "rule": "R6",
+  "why": "clause opens on this line's δέ and λόγον οὐχ ὑφεκτέον",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77b20",
+  "i": 65,
+  "w": "or rather a fallacy which",
+  "rule": "R7",
+  "why": "opens on 'a syllogism': own 2, earlier 10 or, without the supplied words, 5 (formed from premises which contradict the science it belongs to): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "78a30",
+  "i": 77,
+  "w": "E g Planets are proved",
+  "rule": "R7",
+  "why": "opens on 'our demonstration': own 2, earlier 5 (will be through this; 'as a middle' goes with it), closing the sentence: moves to the next",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "78a40",
+  "i": 60,
+  "w": "the demonstration will then be",
+  "rule": "R1",
+  "why": "ἡ ἀπόδειξις; own 2, earlier 2 (will be), 'then' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79a10",
+  "i": 66,
+  "w": "bears the same relation to",
+  "rule": "R1",
+  "why": "ἔχει; 'there is a science' is ἄλλη of the next line, only 'Now' is this line's, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "Now there is a science",
+   "why": "the line opens a sentence and R1 passes over its opening words, 'Now' (δέ) among them"
+  }
+ },
+ {
+  "n": "79a30",
+  "i": 60,
+  "w": "has no need of the",
+  "rule": "R1",
+  "why": "οὐδὲν προσδεῖται; own 6 (has no need of the assistance), earlier 5 (of the two other figures): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a10",
+  "i": 60,
+  "w": "this may happen in the",
+  "rule": "R1",
+  "why": "ἐν τῷ πρώτῳ γίνεται, 'this may happen in the first'; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a30",
+  "i": 60,
+  "w": "and not predicable of any",
+  "rule": "R2",
+  "why": "δ' οὐδενὶ ὑπάρξει; own 6 (and not predicable of any part), earlier 4 (of the other term): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a35",
+  "i": 88,
+  "w": "while it is asserted that",
+  "rule": "R7",
+  "why": "opens on 'some' (τινί): own 4 (some, of B are), earlier 5 (of A and also, C): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81a35",
+  "i": 67,
+  "w": "in how many ways and",
+  "rule": "R1",
+  "why": "Ποσαχῶς; 'possible to see' is φανερόν two lines on",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It is now therefore possible",
+   "why": "the line opens a new sentence and paragraph, and 'therefore' is its οὖν"
+  }
+ },
+ {
+  "n": "81b1",
+  "i": 64,
+  "w": "from universals and induction from",
+  "rule": "R1",
+  "why": "ἐκ τῶν καθόλου",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b15",
+  "i": 69,
+  "w": "what are called its hypotheses",
+  "rule": "R5",
+  "why": "three words (ὑποθέσεις αὗταί εἰσι) close the sentence, 8 earlier words stand between (the principles of demonstration, and, what are called); words 55-73: 55 + round(9/12 x 19) = 69",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "82a30",
+  "i": 60,
+  "w": "the terms intervening between A",
+  "rule": "R1",
+  "why": "μεταξύ is 'the terms intervening between'; own 4, earlier 4 (A and F cannot), and only 'be infinite' would follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "82b1",
+  "i": 60,
+  "w": "is not predicable of any",
+  "rule": "R1",
+  "why": "μηδενὶ ὑπάρχει",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "82b35",
+  "i": 66,
+  "w": "must do so likewise That",
+  "rule": "R2",
+  "why": "ἵσταται, δῆλον of the main clause; 'terminates' is supplied in the εἴπερ clause of the line before, and counting from it R7 also comes here",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83a10",
+  "i": 64,
+  "w": "is white and that stick",
+  "rule": "R7",
+  "why": "opens on 'thing' (τι): own 1, earlier 3 (distinct from stick, still ἕτερον): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83a30",
+  "i": 66,
+  "w": "for man is a species",
+  "rule": "R7",
+  "why": "opens on 'should' (ἴσως): own 1, earlier 2 (rather = ἀλλά, animal), 'be called' supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83a35",
+  "i": 70,
+  "w": "Further if one thing be",
+  "rule": "R5",
+  "why": "one word (εἰσίν) closes the sentence, 9 earlier words stand between: next clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b1",
+  "i": 60,
+  "w": "as if it were a",
+  "rule": "R1",
+  "why": "οἷον ἢ γένος ὄν",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b30",
+  "i": 60,
+  "w": "must in time terminate and",
+  "rule": "R1",
+  "why": "ἵστασθαι with its helping words; 'The process' is τοῦτο of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "84a10",
+  "i": 69,
+  "w": "in demonstrative sciences such as",
+  "rule": "R1",
+  "why": "ἐν ταῖς ἀποδεικτικαῖς, among the first words; 'cannot be' comes later; next follow a later line's words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "84b10",
+  "i": 64,
+  "w": "of A belonging to C",
+  "rule": "R7",
+  "why": "opens on 'which' (ὅ): own 1, earlier 3 (is the cause, καθ'): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85a1",
+  "i": 66,
+  "w": "Immediate Premise in Demonstration and",
+  "rule": "R1",
+  "why": "πρότασις ἄμεσος",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85a10",
+  "i": 69,
+  "w": "and E is the term",
+  "rule": "R7",
+  "why": "opens on 'fall' (πεσεῖται): own 1, or 2 with 'will', earlier 3 (outside of E): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85b1",
+  "i": 66,
+  "w": "Since then universal demonstration is",
+  "rule": "R7",
+  "why": "παρὰ ταῦτά τι is at most 'the universal': own 2, earlier 3 (is, of analogy): moves to the next sentence",
+  "settled": true,
+  "better": null,
+  "text": "ἀλλὰ παρὰ ταῦτά τι has no close English; Bouchier has only 'is the universal of analogy'"
+ },
+ {
+  "n": "85b5",
+  "i": 68,
+  "w": "to particular demonstration If the",
+  "rule": "R7",
+  "why": "opens on 'this last argument' (ἅτερος λόγος): own 3, earlier 4 (rather to universal than), 'favourable' supplied: moves; 'to particular demonstration' (μέρος) follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "86a10",
+  "i": 64,
+  "w": "the more universal is superior",
+  "rule": "R2",
+  "why": "καθόλου; 'that demonstration which is' is ἡ of the line before; own 3, earlier 2 (is superior): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "86b30",
+  "i": 72,
+  "w": "and convincing than the negative",
+  "rule": "R2",
+  "why": "καὶ πιστοτέρα; 'than the negative' is supplied, no earlier words follow",
+  "settled": true,
+  "better": null,
+  "text": "βελτίων has no English of its own; Bouchier has only 'would seem to be prior to, and more comprehensible and convincing'"
+ }
+]

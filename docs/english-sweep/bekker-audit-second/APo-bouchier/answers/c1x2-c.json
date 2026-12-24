@@ -1,0 +1,475 @@
+[
+ {
+  "n": "87b1",
+  "i": 60,
+  "w": "and when the principles of",
+  "rule": "R1",
+  "why": "μήθ' ἅτεραι ἐκ τῶν ἑτέρων",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "87b15",
+  "i": 64,
+  "w": "should be predicable of the",
+  "rule": "R1",
+  "why": "κατὰ μηδετέρου λέγεσθαι; 'of these middle terms' is τῶν μέσων, later in the line and too little of it for R4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88a1",
+  "i": 60,
+  "w": "of an eclipse We should",
+  "rule": "R2",
+  "why": "τῆς ἐκλείψεως closes the sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88a35",
+  "i": 60,
+  "w": "In order to make the",
+  "rule": "R1",
+  "why": "ἁρμόττειν may be 'to make ... suit' (60) or 'to use them' (75), and the English is too free to say; from 60 own 5, earlier 3 (it is necessary): stays",
+  "settled": false,
+  "better": null
+ },
+ {
+  "n": "88b25",
+  "i": 63,
+  "w": "from them differ This however",
+  "rule": "R2",
+  "why": "τωνδὶ ταδί closes the sentence; the English runs the two halves together in 'the conclusions drawn from them differ'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b35",
+  "i": 62,
+  "w": "of the contingent with its",
+  "rule": "R1",
+  "why": "τὰ δυνατὰ ἄλλως ἔχειν is 'the contingent'; 'the necessary' is ἀδύνατα ἄλλως ἔχειν, shared by the two lines: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89a25",
+  "i": 60,
+  "w": "their objects are similar in",
+  "rule": "R1",
+  "why": "οὕτω ... τοῦ αὐτοῦ; own 4, earlier 10 (in which the objects of Truth and Falsity are similar), but nothing of the line but καὶ γάρ is left to follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89a35",
+  "i": 61,
+  "w": "such that its object may",
+  "rule": "R1",
+  "why": "ὥστ' ἐνδέχεσθαι; 'be other than animal' is supplied from the clause before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89b1",
+  "i": 68,
+  "w": "was both contingent and necessary",
+  "rule": "R1",
+  "why": "ἄλλως ἔχειν καὶ μὴ ἄλλως",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89b15",
+  "i": 71,
+  "w": "and minor of the syllogism",
+  "rule": "R4",
+  "why": "τὰ αἴτια τὰ μέσα comes last, after ἰδὼν τὰ ἄκρα ἐγνώρισεν; words 67-88: 67 + round(2/11 x 22) = 71",
+  "settled": true,
+  "better": {
+   "i": 67,
+   "w": "On seeing the major and",
+   "why": "the fraction splits 'the major and minor'; the whole sentence is this line's"
+  }
+ },
+ {
+  "n": "90a35",
+  "i": 66,
+  "w": "that every kind of enquiry",
+  "rule": "R1",
+  "why": "Ὅτι πάντα τὰ ζητούμενα; 'It has now been made clear' is δῆλον of the next line",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It has now been made",
+   "why": "the line opens the chapter and R1 passes over the opening words of its sentence"
+  }
+ },
+ {
+  "n": "90b1",
+  "i": 64,
+  "w": "a point closely connected with",
+  "rule": "R1",
+  "why": "ἥπερ ἐστὶν οἰκειοτάτη; 'We will begin with' is ἀρχὴ ἔστω of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "90b25",
+  "i": 71,
+  "w": "it has been shewn before",
+  "rule": "R1",
+  "why": "δέδεικται πρότερον; own 6 (it has been shewn before, of), earlier 5 (that these principles admit, no): stays; under 8 earlier words, so no R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "91a1",
+  "i": 60,
+  "w": "By this I mean e",
+  "rule": "R1",
+  "why": "no English for the line; this is where it would have stood",
+  "settled": true,
+  "better": null,
+  "text": "Bouchier has nothing for 90b38-91a3, ἔτι ἕτερον τὸ τί ἐστι ... τῆς ὅλης; he goes from 'is figure what superficies is' to 'By this I mean' (τοῦτο δὲ λέγω)"
+ },
+ {
+  "n": "91b1",
+  "i": 60,
+  "w": "and is actually identical with",
+  "rule": "R6",
+  "why": "οὕτως ὡς τὸ αὐτὸ ὄν, a clause of its own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92a10",
+  "i": 60,
+  "w": "the notion of formal cause",
+  "rule": "R6",
+  "why": "(τὸ τί) ἦν εἶναι, one phrase divided by the line break; its English clause opens here",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92b1",
+  "i": 60,
+  "w": "prove the nature of a",
+  "rule": "R1",
+  "why": "(τί) ἐστι δείκνυσιν; 'does not' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92b15",
+  "i": 65,
+  "w": "exists not what it is",
+  "rule": "R2",
+  "why": "ἔστιν closes the sentence; 'not what it is' is supplied, so neither R5 nor R7",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92b25",
+  "i": 65,
+  "w": "If then definition must prove",
+  "rule": "R1",
+  "why": "no English for the line; this is where it would have stood",
+  "settled": true,
+  "better": null,
+  "text": "Bouchier has nothing for 92b23-25, οὔτε γὰρ ὅτι δυνατὸν ... λέγειν τὸ διὰ τί"
+ },
+ {
+  "n": "93b15",
+  "i": 70,
+  "w": "how the nature of a",
+  "rule": "R1",
+  "why": "Ὡς λαμβάνεται τὸ τί ἐστι; 'We have shewn' is εἴρηται of the next line",
+  "settled": true,
+  "better": {
+   "i": 66,
+   "w": "We have then shewn how",
+   "why": "the line opens the sentence, and R1 passes over its opening words, 'then' (τοίνυν) among them"
+  }
+ },
+ {
+  "n": "93b35",
+  "i": 60,
+  "w": "we do not know whether",
+  "rule": "R1",
+  "why": "ἴσμεν; own 3 (we do know), earlier 7 (not, whether a thing exists or not), but only 'except accidentally' would follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94a5",
+  "i": 70,
+  "w": "What is thunder ’ Thunder",
+  "rule": "R1",
+  "why": "τί δ' ἐστὶ βροντή; 'to the question' is supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94a15",
+  "i": 60,
+  "w": "a thing’s essence is demonstrable",
+  "rule": "R1",
+  "why": "(τοῦ τί) ἐστιν, one phrase divided by the line break, then ἀπόδειξις",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94a25",
+  "i": 60,
+  "w": "cannot be demonstrated by means",
+  "rule": "R1",
+  "why": "οὐκ ἔστι, among the first three words; own 6, earlier 1 (one): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94b25",
+  "i": 60,
+  "w": "precede the phenomenon while in",
+  "rule": "R2",
+  "why": "πρῶτον finishes the clause; 'must' is δεῖ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "95a25",
+  "i": 60,
+  "w": "as would appear to be",
+  "rule": "R1",
+  "why": "ὥσπερ δοκεῖ; only χρόνῳ comes late, in 'immediately follow'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "95b10",
+  "i": 67,
+  "w": "that which is now in",
+  "rule": "R7",
+  "why": "opens on 'Infinite past events': own 3, earlier 4 (go to make up, ἐνυπάρχει): moves",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "Infinite past events go to",
+   "why": "ἄπειρα γεγονότα opens the line and the English sentence"
+  }
+ },
+ {
+  "n": "95b30",
+  "i": 60,
+  "w": "in these cases also an",
+  "rule": "R1",
+  "why": "καὶ ἐν τούτοις; own 4, earlier 2 (an infinite): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "95b40",
+  "i": 71,
+  "w": "of them consequences of the",
+  "rule": "R5",
+  "why": "three words (καὶ οἱ ἄκροι) close the sentence, over 8 earlier words follow 'the major and minor'; words 36-76: 36 + round(18/21 x 41) = 71",
+  "settled": true,
+  "better": {
+   "i": 77,
+   "w": "and it is then that",
+   "why": "the fraction falls inside the earlier line's 'each of them consequences of the other'; ἐν γὰρ τούτοις begins here"
+  }
+ },
+ {
+  "n": "96a1",
+  "i": 63,
+  "w": "at the outset Pr An",
+  "rule": "R1",
+  "why": "ἐν τοῖς πρώτοις; 'we proved' is δέδεικται of the line before, only 'Now' is this line's, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "96a20",
+  "i": 65,
+  "w": "how a thing’s essence is",
+  "rule": "R1",
+  "why": "Πῶς τὸ τί ἐστιν; 'It has already been stated' is εἴρηται πρότερον of the next lines",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It has already been stated",
+   "why": "the line opens the chapter, whose first words are passed over"
+  }
+ },
+ {
+  "n": "96b1",
+  "i": 60,
+  "w": "while the last quality of",
+  "rule": "R1",
+  "why": "τὸ δὲ τελευταῖον",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97a10",
+  "i": 68,
+  "w": "know that the former is",
+  "rule": "R2",
+  "why": "(ἕκαστον) εἰδέναι; 'we cannot' is οὐκ εἶναι of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97a15",
+  "i": 60,
+  "w": "in such a way that",
+  "rule": "R1",
+  "why": "ὅτι πᾶν ἐμπίπτει, 'in such a way that every ... must fall'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97b35",
+  "i": 62,
+  "w": "the common attribute of sharpness",
+  "rule": "R1",
+  "why": "τὸ ἐν χρώμασι; 'should take' is supplied",
+  "settled": true,
+  "better": null,
+  "text": "Bouchier joins 'sharpness' with colours, forms and tones; our Greek gives ὀξύ to sound only"
+ },
+ {
+  "n": "98a5",
+  "i": 64,
+  "w": "are the attributes of the",
+  "rule": "R4",
+  "why": "τῶν λοιπῶν τῷ πρώτῳ comes after 'find what are the attributes' (ποῖα ἕπεται); fraction 36/57 of the 111 words that end at 104",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "we should find what are",
+   "why": "the fraction splits 'what are the attributes'; the line's English begins with this main clause"
+  }
+ },
+ {
+  "n": "98a25",
+  "i": 63,
+  "w": "middle term as for instance",
+  "rule": "R7",
+  "why": "opens on 'having' (ἔχειν): own 1, earlier 2 (the same): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98b5",
+  "i": 79,
+  "w": "would be simultaneous and each",
+  "rule": "R1",
+  "why": "ἂν εἴη; own 2, earlier 1 (simultaneous): stays; 'the cause and effect' is supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99a5",
+  "i": 67,
+  "w": "the effect and the subject",
+  "rule": "R1",
+  "why": "καὶ οὗ αἴτιον; 'One may' is ἔστι of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99a15",
+  "i": 67,
+  "w": "or something of the kind",
+  "rule": "R7",
+  "why": "opens on 'a similar' (μίαν): own 2, or 3 with 'convey', earlier 4 (sensation to the senses): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99b1",
+  "i": 65,
+  "w": "is also A but that",
+  "rule": "R7",
+  "why": "παντί is in 'everything': own 1, earlier 3 (which is E): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99b5",
+  "i": 72,
+  "w": "For instance the cause of",
+  "rule": "R7",
+  "why": "opens on 'specifically' (τῷ εἴδει): own 1, earlier 2 (the same), closing the sentence: moves to the next",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99b15",
+  "i": 64,
+  "w": "what syllogism and demonstration are",
+  "rule": "R1",
+  "why": "Περὶ συλλογισμοῦ ... τί ἑκάτερον; 'We have now shewn' is φανερόν of the next line",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "We have now shewn what",
+   "why": "the line opens the chapter, whose first words are passed over"
+  }
+ },
+ {
+  "n": "99b20",
+  "i": 67,
+  "w": "that it is possible to",
+  "rule": "R1",
+  "why": "Ὅτι ... ἐνδέχεται; 'It has already been stated' is εἴρηται πρότερον of the next lines",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It has already I c",
+   "why": "the line opens the sentence, whose first words are passed over"
+  },
+  "text": "'it is possible' leaves out the οὐκ of οὐκ ἐνδέχεται"
+ },
+ {
+  "n": "100a1",
+  "i": 83,
+  "w": "in the mind As these",
+  "rule": "R7",
+  "why": "opens on 'still' (ἔτι): own 1, earlier at least 2 (preserve, perceptions), 6 with the words that go with them: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "100a15",
+  "i": 60,
+  "w": "We will now state again",
+  "rule": "R6",
+  "why": "ἐλέχθη is at 66, but the clause opens with πάλιν εἴπωμεν of the same line; own 8, earlier 6 at most (what has been said, just now): stays; στάντος γάρ follows, so not most of the line stands before and no R4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "100b1",
+  "i": 60,
+  "w": "not with the particular man",
+  "rule": "R7",
+  "why": "opens on 'is concerned' (ἐστίν): own 2, earlier 3 (with the universal): moves",
+  "settled": true,
+  "better": null,
+  "text": "οἷον ἀνθρώπου has no English of its own"
+ },
+ {
+  "n": "100b15",
+  "i": 70,
+  "w": "except Reason Reason would seem",
+  "rule": "R7",
+  "why": "opens on 'we have' (ἔχομεν): own 3 (we have, true), earlier 7 (no, form of thought, other than science): moves",
+  "settled": true,
+  "better": null
+ }
+]
