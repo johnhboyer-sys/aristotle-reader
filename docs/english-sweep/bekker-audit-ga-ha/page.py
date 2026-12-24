@@ -17,7 +17,9 @@ for w in WK:
         first = C[w][r['chapter']]['greek'][0][0] == r['n']
         if first and r['i'] > 2 and not r['untranslated'] and not (r['better'] and r['better']['i'] > 2): r['b'] = 0; pat['open'].append(r); continue
         if r['how'] == 'unsettled': r['b'] = r['better']['i']; single.append(r); continue
-        if r['rule'] == 'R3 overruled': pat['R3'].append(r); continue
+        if r['rule'] == 'R3 overruled':
+            if r['how'] == 'two, against R3': pat['R3'].append(r)
+            continue
         if not r['better'] or abs(r['better']['i'] - r['i']) <= 2 or backing(r, r['better']['i']) < 2: continue
         r['b'] = r['better']['i']
         (pat['R5'] if r['rule'] == 'R5' else pat['R4'] if r['rule'] == 'R4' else pat['R3one'] if COL.search(r['n']) else single).append(r)
@@ -36,7 +38,7 @@ pick = lambda rs, n: next((r for r in rs if r['n'] == n), rs[0]); num = lambda k
 q = [('R5', '738b15', f"A line opens with three or four words that close the last sentence. The rule goes by the fraction (A). On {num('R5')} of the {NR5} such lines the readers found that this falls in the line before’s English. Should the number go to the next clause instead (B)?"),
      ('R4', '515a35', f"A line’s opening words come late in the English, so the rule goes by the fraction (A). On {num('R4')} of {NR4} such lines the readers would rather have the first words of the line that stand together (B). Should B be the rule?"),
      ('open', '778a16', f"A line opens a chapter, but the English puts other words first. The rules name a later word (A). Should the number stand on the chapter’s first word instead (B)? {num('open')} lines."),
-     ('R3', '732a1', f"A column’s first line. On {num('R3')} of {ncol} column starts both blind readers turned down the fraction’s word (A) and agreed on another (B), mostly the line’s own first word. The file has B on those {num('R3')}. Should every column start follow the line’s own first words, like any other line?")]
+     ('R3', '732a1', f"A column’s first line. On {num('R3')} of {ncol} column starts both blind readers turned down the fraction’s word (A) and agreed on another (B), mostly the line’s own first word. The proposed file has B there. Should every column start follow the line’s own first words, like any other line?")]
 for k, (p, ex, ask) in enumerate(q):
     if not pat[p]: continue
     r = pick(pat[p], ex); a, b = (r['script'], r['i']) if p == 'R3' else (r['i'], r['b']); card(r, a, b, id='rule-' + p, ask=ask, key=r['n'], **({'part': 'The rules'} if not D else {}))
