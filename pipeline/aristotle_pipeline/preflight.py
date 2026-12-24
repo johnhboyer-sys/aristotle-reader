@@ -870,10 +870,9 @@ def _validate_chapters(
             previous = current
             # Book divisions do not always align with Bekker column boundaries:
             # a book's opening chapter can begin mid-column in a column that is
-            # emitted under the PREVIOUS book (e.g. Rhetoric, where Freese marks
-            # the I/II and II/III divisions one column before the Greek). When
-            # the same column exists under book-1, treat the anchor as a
-            # legitimate book-boundary offset rather than a dangling reference.
+            # emitted under the PREVIOUS book. When the same column exists under
+            # book-1, treat the anchor as a legitimate book-boundary offset
+            # rather than a dangling reference.
             missing_segment = (book, column) not in segments
             boundary_offset = missing_segment and (book - 1, column) in segments
             if missing_segment and not boundary_offset:

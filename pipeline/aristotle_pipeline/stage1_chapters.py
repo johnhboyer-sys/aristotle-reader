@@ -425,12 +425,11 @@ def extract_chapters_grc(spine: dict, grc_rel: str,
                     widx, after, word_anchor = hit
             if widx is None:
                 continue  # unmatched chapter (surfaced by the caller as a gap)
-        # A grc TEI may divide a book earlier than the spine does (Rhetoric's
-        # book II opens at 1377b16 in the TEI, but the TLG spine cuts book 2 at
-        # 1378a16). The matched words then belong to the PREVIOUS book's spine
-        # segments, so stage7 finds no (book, column) segment to hang the
-        # chapter heading on and silently drops it (Rhet II.1/III.1 had no
-        # heading anchor). Clamp such a chapter forward to its book's first
+        # A grc TEI may divide a book earlier than the spine does (as the
+        # Rhetoric's did for books II and III, until its manifest was put right).
+        # The matched words then belong to the PREVIOUS book's spine segments, so
+        # stage7 finds no (book, column) segment to hang the chapter heading on
+        # and silently drops it. Clamp such a chapter forward to its book's first
         # spine word — the spine's book cut is authoritative for the reader.
         bstart = book_start.get(book)
         if bstart is not None and widx < bstart:
