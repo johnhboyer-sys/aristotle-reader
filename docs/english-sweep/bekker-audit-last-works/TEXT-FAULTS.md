@@ -117,5 +117,6 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Prob 962a38 (33.9) | "reveredassacred" |  | three words run together |
 | Prob 965a28 (35.8) | "an extraordinarily pleasant sensation is caused" | ἡ μὲν ἡδονὴ θερμασία τίς ἐστιν | "pleasure is a kind of heating" has no English of its own |
 | Prob 960b37 (32.6) | "if these parts are filled up, a man becomes deaf" | ἀναπηροῦνται καὶ γίνονται ἐνεοί | perhaps another reading |
+| Prob 964b16 (34.12) | "walk without giving attention" | προσέχοντες | the reverse of the Greek, which has a gap here; perhaps the translator's reading |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).
