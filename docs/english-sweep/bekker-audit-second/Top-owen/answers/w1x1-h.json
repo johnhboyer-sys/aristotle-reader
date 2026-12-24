@@ -1,0 +1,564 @@
+[
+ {
+  "n": "101a1",
+  "i": 73,
+  "w": "have small perception Let",
+  "rule": "R5",
+  "why": "ψεύδους ἐστὶ φύσις closes the sentence with three words and 10 words of 100b30 follow; fraction 17/20 of words 53-75 gives 73",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "the nature of the",
+   "why": "ψεύδους ἐστὶ φύσις is \"the nature of the false\"; the fraction lands in 100b30's English"
+  }
+ },
+ {
+  "n": "101b10",
+  "i": 70,
+  "w": "he sufficiently possesses science",
+  "rule": "R1",
+  "why": "ἱκανῶς αὐτὸν ἔχειν starts at 'he'; 'that' is a conjunction and the clause opens on 101b9, so no step back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "101b35",
+  "i": 60,
+  "w": "and propositions are equal",
+  "rule": "R7",
+  "why": "own 3 (and propositions are), earlier 3 (equal in number): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102a10",
+  "i": 71,
+  "w": "method with definitions but",
+  "rule": "R7",
+  "why": "from 'are' (ὄντα): own 1 (are), earlier 3 (under the same): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102a15",
+  "i": 60,
+  "w": "what is now said",
+  "rule": "R7",
+  "why": "own 4 (what is now said), earlier 3 (is not converted): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102a30",
+  "i": 64,
+  "w": "necessary if any thing",
+  "rule": "R1",
+  "why": "ἀναγκαῖον is 'necessary'; 'not' renders οὐ on 102a29, so no step back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102b1",
+  "i": 69,
+  "w": "genus if however we",
+  "rule": "R1",
+  "why": "γένει is 'genus'; only one closing word and no room for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102b25",
+  "i": 60,
+  "w": "nothing prevents accident from",
+  "rule": "R7",
+  "why": "own 6 (nothing prevents accident from becoming property), earlier 5 (in a certain relation and): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102b30",
+  "i": 62,
+  "w": "under definition as in",
+  "rule": "R1",
+  "why": "ὑπὸ τὸν ὁρισμόν; 'that ... which is' goes with τῷ on 102b29",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "103a15",
+  "i": 66,
+  "w": "from the same fountain",
+  "rule": "R1",
+  "why": "ἀπὸ τῆς αὐτῆς κρήνης starts at 'from'; the clause opens on 103a14",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "103b25",
+  "i": 66,
+  "w": "one of these categories",
+  "rule": "R1",
+  "why": "μιᾷ τούτων; 'in' renders ἐν on 103b24",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "104a5",
+  "i": 68,
+  "w": "every problem as dialectic",
+  "rule": "R1",
+  "why": "πᾶν πρόβλημα; 'nor' is οὐδέ on 104a4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "104a20",
+  "i": 65,
+  "w": "to be similar and",
+  "rule": "R1",
+  "why": "ὅμοια καὶ συγγενῆ is 'similar and akin', stepping back over 'to be'; the clause opens on 104a19",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "104a35",
+  "i": 60,
+  "w": "any one would admit",
+  "rule": "R7",
+  "why": "own 2 (any one), earlier 2 (would admit): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "104b10",
+  "i": 65,
+  "w": "something of this kind",
+  "rule": "R1",
+  "why": "τινα τῶν τοιούτων; 'to' renders πρός on 104b9",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "104b15",
+  "i": 63,
+  "w": "which we have no",
+  "rule": "R1",
+  "why": "ὧν is 'which'; 'And ... about' renders καὶ περί on 104b14",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "105a25",
+  "i": 63,
+  "w": "the consideration of the",
+  "rule": "R1",
+  "why": "ἡ τοῦ ὁμοίου σκέψις; 'and the fourth' belongs to τέταρτον on 105a24",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "105b1",
+  "i": 64,
+  "w": "the apparent and whatever",
+  "rule": "R1",
+  "why": "φαινομέναις, with its article; 'contrary to' is 105a37",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "105b10",
+  "i": 63,
+  "w": "the rest Again whatever",
+  "rule": "R1",
+  "why": "ἄλλων, with its article; 'with' renders ἐπί on 105b9",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "105b15",
+  "i": 65,
+  "w": "animal and about every",
+  "rule": "R1",
+  "why": "ζῴου is 'animal'; 'or about' renders ἢ περί on 105b14",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "105b20",
+  "i": 60,
+  "w": "three parts of propositions",
+  "rule": "R7",
+  "why": "own 2 (three parts), earlier 3 (of propositions and), but only 'of problems' (two own words) is left before the semicolon: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "106a5",
+  "i": 60,
+  "w": "justice and fortitude are",
+  "rule": "R7",
+  "why": "own 5 (justice and fortitude are called), earlier 4 (good in one way): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "106a30",
+  "i": 65,
+  "w": "the same in species",
+  "rule": "R1",
+  "why": "αὐτῶν τῷ εἴδει is 'the same in species'; 'of things which are' renders τῶν on 106a29",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "107b20",
+  "i": 60,
+  "w": "the differences are also",
+  "rule": "R7",
+  "why": "own 3 (the differences, also), earlier 2 (are different): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108a1",
+  "i": 70,
+  "w": "with respect to each",
+  "rule": "R7",
+  "why": "from 'we must investigate': own 3, earlier 4 (in the genera themselves): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108a15",
+  "i": 71,
+  "w": "genus whether something identical",
+  "rule": "R7",
+  "why": "from 'which are' (ὄντα): own 2, earlier 3 (in the same): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108a25",
+  "i": 74,
+  "w": "what object a person",
+  "rule": "R1",
+  "why": "τί is 'what'; 'with' renders ἐπί on 108a24",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108a35",
+  "i": 60,
+  "w": "a thing of this",
+  "rule": "R7",
+  "why": "own 5 (a thing of this kind), earlier 4 (must be altogether avoided): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108b5",
+  "i": 68,
+  "w": "definition of the essence",
+  "rule": "R1",
+  "why": "οὐσίας ἑκάστου λόγον starts at 'definition'; 'the proper' is 108b4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108b20",
+  "i": 60,
+  "w": "the statement of definitions",
+  "rule": "R1",
+  "why": "ὁρισμῶν ἀπόδοσιν, with the article; 'for' renders πρός on 108b19",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108b25",
+  "i": 60,
+  "w": "tranquillity in the sea",
+  "rule": "R7",
+  "why": "own 4 (tranquillity in the sea), earlier 4 (is the same thing; 'as' goes with serenity): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108b35",
+  "i": 7,
+  "w": "particular the universal then",
+  "rule": "R1",
+  "why": "μέρους is 'particular'; no room for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "109a25",
+  "i": 65,
+  "w": "white or just so",
+  "rule": "R1",
+  "why": "λευκὸς ἢ δίκαιος; 'because ... partially' is ὅτι κατά τι on 109a24",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "109b15",
+  "i": 60,
+  "w": "for the investigation will",
+  "rule": "R6",
+  "why": "μᾶλλον is 'more', and the clause opens with this line's γάρ and ἡ σκέψις; then own 4 (for the investigation, more), earlier 3 (in the way): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "109b35",
+  "i": 65,
+  "w": "God can be hurt",
+  "rule": "R1",
+  "why": "βλάπτεσθαι τὸν θεόν; 'since it is impossible that' is 109b34",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "110a25",
+  "i": 68,
+  "w": "predicated if we cannot",
+  "rule": "R1",
+  "why": "λεγομένων is 'predicated'; 'the things multifariously' is 110a24",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "110b1",
+  "i": 64,
+  "w": "enough to discourse about",
+  "rule": "R1",
+  "why": "ἀπόχρη is 'enough'; 'not' renders οὐ on 110a38",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "110b35",
+  "i": 60,
+  "w": "as that this science",
+  "rule": "R1",
+  "why": "οἷον is 'as'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "111a35",
+  "i": 63,
+  "w": "denominated from genus have",
+  "rule": "R1",
+  "why": "λέγεται ἀπὸ τοῦ γένους starts at 'denominated'; 'paronymously' is 111a34",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "112a1",
+  "i": 67,
+  "w": "to a certain thing",
+  "rule": "R1",
+  "why": "πρός τι; 'when ... abduction' renders 111b38, and the clause opens there",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "112a35",
+  "i": 64,
+  "w": "has his soul well",
+  "rule": "R1",
+  "why": "εὖ τὴν ψυχὴν ἔχοντα; 'but ... one who' renders ἀλλὰ τὸν on 112a34",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "112b10",
+  "i": 69,
+  "w": "is from necessity for",
+  "rule": "R7",
+  "why": "from 'he says' (εἴρηκεν): own 2, earlier 5 (the contrary to the general): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "113a25",
+  "i": 60,
+  "w": "contraries must necessarily be",
+  "rule": "R7",
+  "why": "own 2 (contraries, must), earlier 1 (necessarily): stays; even counting 'must' as earlier only 'be inherent' would be left before the semicolon",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "113a30",
+  "i": 64,
+  "w": "all things in us",
+  "rule": "R1",
+  "why": "τὰ ἐν ἡμῖν πάντα; 'it is necessary that' is ἀναγκαῖον on 113a29",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "113b1",
+  "i": 63,
+  "w": "We must consider then",
+  "rule": "R7",
+  "why": "own 1 (anger), earlier 2 (is there, ἐκεῖ): moves to the sentence that begins after it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "113b5",
+  "i": 64,
+  "w": "of ignorance which does",
+  "rule": "R1",
+  "why": "καὶ ἀγνοίας; 'if indeed it is' renders 113b4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "113b10",
+  "i": 60,
+  "w": "we shall have shown",
+  "rule": "R7",
+  "why": "own 3 (we shall have, ἐσόμεθα), earlier 1 (shown): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "113b35",
+  "i": 60,
+  "w": "But the consequence is",
+  "rule": "R6",
+  "why": "back from 'the consequence' to 'But' (δέ, this line); then own 3, earlier 2 (is inverse): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "114a1",
+  "i": 67,
+  "w": "in these is inverse",
+  "rule": "R1",
+  "why": "ἐπὶ τούτων is the earliest of the first words; the clause opens on 113b36, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "114b15",
+  "i": 64,
+  "w": "follows the contrary Moreover",
+  "rule": "R1",
+  "why": "τῷ ἐναντίῳ ἀκολουθεῖν is 'follows the contrary'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "115a30",
+  "i": 60,
+  "w": "a certain thing being",
+  "rule": "R7",
+  "why": "own 5 (a certain thing being added), earlier 4 (to what is inherent): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "116a15",
+  "i": 60,
+  "w": "or good man would",
+  "rule": "R7",
+  "why": "own 3 (or good man), earlier 3 (would rather choose): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "116b10",
+  "i": 63,
+  "w": "to some one who",
+  "rule": "R1",
+  "why": "τινί; 'the other' renders τό on 116b9, so no R6 step back",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "117b1",
+  "i": 64,
+  "w": "were just courage would",
+  "rule": "R7",
+  "why": "own 1 (were), earlier 1 (just): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "117b35",
+  "i": 64,
+  "w": "than horse the best",
+  "rule": "R7",
+  "why": "own 1 (man), earlier 2 (is better): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "118a5",
+  "i": 68,
+  "w": "than to seem to",
+  "rule": "R7",
+  "why": "own 3 (we rather desire), earlier 4 (to benefit our friends): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "118a10",
+  "i": 66,
+  "w": "should be more eligible",
+  "rule": "R1",
+  "why": "καὶ αἱρετώτερα is 'should be more eligible'; 'it is not necessary that' is 118a9",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "118b15",
+  "i": 60,
+  "w": "the saw when conjoined",
+  "rule": "R7",
+  "why": "own 4 (the saw when conjoined), earlier 3 (is more eligible): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "119b5",
+  "i": 63,
+  "w": "is evil and if",
+  "rule": "R7",
+  "why": "own 1 (something), earlier 2 (just also): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "119b10",
+  "i": 71,
+  "w": "is good a certain",
+  "rule": "R7",
+  "why": "from 'which is' (ὄν): own 2, earlier 5 (corruptive of pleasure or science): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "119b15",
+  "i": 60,
+  "w": "has perpetrated will be",
+  "rule": "R7",
+  "why": "own 2 (has perpetrated), earlier 2 (will be): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "119b20",
+  "i": 60,
+  "w": "a certain science is",
+  "rule": "R7",
+  "why": "own 3 (a certain, is), earlier 2 (science, more): stays",
+  "settled": true,
+  "better": null
+ }
+]
