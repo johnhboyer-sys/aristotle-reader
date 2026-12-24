@@ -1,0 +1,127 @@
+diff --git a/manifests/EN.yaml b/manifests/EN.yaml
+index 9d015655e1..f2e04e6b5a 100644
+--- a/manifests/EN.yaml
++++ b/manifests/EN.yaml
+@@ -27,6 +27,13 @@ bekker_range:
+ chapters:
+   grc_tei: "tlg0086.tlg010.perseus-grc2.xml"
+   chapter_subtype: section
++  # VI.2 opens at 1139a17, not at 1138b35 as the TEI has it. Bywater prints two sets of
++  # chapter numbers: his own in Roman numerals, which this site follows in every other
++  # chapter, have II. at 1139a17; the "2" at 1138b35 is Bekker's. Rackham, Ostwald and
++  # Peters open chapter 2 at 1139a17, Ross one sentence before. Evidence:
++  # docs/english-sweep/en-vi2-start/.
++  extra:
++    - { book: 6, n: 2, bekker: "1139a17", word: 6 }   # Τρία δή ἐστιν ἐν τῇ ψυχῇ
+ 
+ # Second (unmarked) translation: W. D. Ross from the MIT Internet Classics
+ # Archive, distributed across the Bekker columns. It carries no Bekker
+diff --git a/pipeline/aristotle_pipeline/__main__.py b/pipeline/aristotle_pipeline/__main__.py
+index 534b0aa506..525d46c404 100644
+--- a/pipeline/aristotle_pipeline/__main__.py
++++ b/pipeline/aristotle_pipeline/__main__.py
+@@ -78,6 +78,7 @@ def _stage1(manifest):
+                 chapters_cfg.get("book_subtype", "book"),
+                 chapters_cfg.get("chapter_marker", "div"),
+                 starts=chapters_cfg.get("starts"),
++                extra=chapters_cfg.get("extra"), skip=chapters_cfg.get("skip"),
+             )
+             print(f"  chapters: {len(override)} (grc-aligned, overriding milestones)")
+         eng_path, align_path = stage1_english.run(manifest, spine, override)
+diff --git a/pipeline/aristotle_pipeline/stage1_chapters.py b/pipeline/aristotle_pipeline/stage1_chapters.py
+index f0aad5723f..9fba045cbf 100644
+--- a/pipeline/aristotle_pipeline/stage1_chapters.py
++++ b/pipeline/aristotle_pipeline/stage1_chapters.py
+@@ -375,7 +375,10 @@ def extract_chapters_grc(spine: dict, grc_rel: str,
+     numbers problem 27's div (n=27) with an opening that won't text-align, so it
+     is skipped and re-pinned via `extra` at its authoritative Bekker start.
+     `starts` ([{book, n, bekker}]) names the line a chapter opens, from its first
+-    word, where the TEI's opening is misprinted or lacks its first words."""
++    word, where the TEI's opening is misprinted or lacks its first words.
++    An `extra` entry for a chapter the TEI has takes the place of the TEI's, and
++    may name the `word` of the line it opens on, as an explicit chapter may
++    (Ethics VI.2 opens at the seventh word of 1139a17)."""
+     grc_path = SOURCES_DIR / grc_rel
+     joined, owner, wstart, book_start = _spine_words(spine)
+     spine_words = joined.split()
+@@ -498,10 +501,18 @@ def extract_chapters_grc(spine: dict, grc_rel: str,
+             column, line = m.group(1), m.group(2)
+             if column not in cols:
+                 print(f"  chapters: extra column {column} absent from spine")
+-            chapters.append({
+-                "book": int(e.get("book", 1)), "chapter": str(e["n"]),
+-                "column": column, "line": line, "wordIndex": 0, "bookstart": False,
+-            })
++            book, chap = int(e.get("book", 1)), str(e["n"])
++            entry = {"book": book, "chapter": chap,
++                     "column": column, "line": line, "wordIndex": 0, "bookstart": False}
++            if "word" in e:
++                word = e["word"]
++                if type(word) is not int or not any(
++                        o[0] == column and str(o[1]) == line and o[2] == word for o in owner):
++                    raise ValueError(f"chapters: extra {ref}: no word {word!r} in that line")
++                entry.update(wordIndex=word, wordAnchor=True)
++            chapters = [c for c in chapters
++                        if (c["book"], c["chapter"]) != (book, chap)]
++            chapters.append(entry)
+         chapters.sort(key=lambda c: (c["book"], line_key(c["column"], int(c["line"])),
+                                      c["wordIndex"]))
+         for c in chapters:
+diff --git a/pipeline/tests/test_extra_chapter_replaces.py b/pipeline/tests/test_extra_chapter_replaces.py
+new file mode 100644
+index 0000000000..ffd68d3c88
+--- /dev/null
++++ b/pipeline/tests/test_extra_chapter_replaces.py
+@@ -0,0 +1,52 @@
++"""`chapters.extra` can take the place of a chapter the grc TEI has, mid-line.
++
++Ethics VI.2: the Perseus TEI opens it at 1138b35, where Bywater prints Bekker's
++chapter number; by Bywater's own numbers, which every other chapter follows, it
++opens at 1139a17, "Τρία δή ἐστιν" (docs/english-sweep/en-vi2-start/).
++"""
++
++from __future__ import annotations
++
++import pytest
++
++from aristotle_pipeline import stage1_chapters, stage1_greek
++from aristotle_pipeline.config import Manifest
++
++
++@pytest.fixture(scope="module")
++def en():
++    m = Manifest.for_work("EN", public=True)
++    return m.data["chapters"], stage1_greek.parse_spine(stage1_greek.spine_source(m), m)
++
++
++def _chapters(en, extra):
++    c, spine = en
++    return stage1_chapters.extract_chapters_grc(
++        spine, c["grc_tei"], c["chapter_subtype"], extra=extra)
++
++
++def _starts(chapters):
++    return {(c["book"], c["chapter"]): (c["column"], c["line"], c["wordIndex"], c.get("wordAnchor"))
++            for c in chapters}
++
++
++def test_vi_2_moves_and_no_other_chapter_does(en):
++    before, after = _chapters(en, None), _chapters(en, en[0]["extra"])
++    b, a = _starts(before), _starts(after)
++    assert b[6, "2"] == ("1138b", "35", 0, True)
++    assert a[6, "2"] == ("1139a", "17", 6, True)
++    assert len(before) == len(after) == 116
++    assert {k: v for k, v in b.items() if k != (6, "2")} == {k: v for k, v in a.items() if k != (6, "2")}
++    assert [(c["book"], c["chapter"], c["bookstart"]) for c in before] == \
++           [(c["book"], c["chapter"], c["bookstart"]) for c in after]
++
++
++def test_the_word_is_the_one_meant(en):
++    line = next(l for s in en[1]["segments"] if s["column"] == "1139a" for l in s["lines"] if l["n"] == 17)
++    assert line["text"].split()[6:8] == ["Τρία", "δή"]
++
++
++@pytest.mark.parametrize("word", [40, -1, "Τρία"])
++def test_a_word_the_line_does_not_have_stops_the_build(en, word):
++    with pytest.raises(ValueError, match="1139a17"):
++        _chapters(en, [{"book": 6, "n": 2, "bekker": "1139a17", "word": word}])
