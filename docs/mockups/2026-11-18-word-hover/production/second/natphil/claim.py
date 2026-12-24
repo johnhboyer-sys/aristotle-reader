@@ -35,7 +35,7 @@ def first(stem, k):
 
 def need(model):
     o = {f: i for i, f in enumerate(FAM)}
-    if model == "opus": o = {f: i for i, f in enumerate(FAM[1:5] + FAM[:1] + FAM[5:])}
+    if model == "opus": o = {f: i for i, f in enumerate(FAM[1:2] + FAM[:1] + FAM[2:])}
     out = []
     for stem, v in REP.items():
         for k in range(1, v["parts"] + 1):
