@@ -13,6 +13,8 @@ Nothing here has been changed.
 | 442b30, 447a30, 447b30, 452a30, 452b30, 668b35 | Greek lines with no number in the live file. |
 | IA 704b | Our Greek for 704b begins at line 4. 704b4 is treated as the column's first line. |
 
-**What the PA III.10/11 fault costs.** 673b1 opens column 673b, and the build opens a column only inside the chapter where the Greek has it. Its English is in Ogle's chapter 10 ("it is of this,
-solidified and coagulated", word 945), so the proposed file holds the number at the second word of chapter 11, the first place the build accepts, 35 words late, and a lone "The" is left in 673a. Better to mend the break first. The other numbers at such edges build as proposed. Mending the chapter break (moving "The purposes, then, for which the
-viscera severally exist … differ from other parts." to the head of chapter 11) would let 673b1 stand on its own words.
+**PA III.10/11 and 673b1.** The first three lines of column 673b stand in Ogle's chapter 10 ("it is of this, solidified and coagulated", word 945 on), in the chapter before the one where the Greek opens
+the column. The build on claude/ross-moved-lines (9b842564) can now reach them, so 673b1 stands on its own words. It needs two things besides the number: the move in `moved-lines.json` (673b1-3 are
+printed at the end of 673a), for the manifest's `moved_lines`; and the entry 673b4 in the proposed file, `cut: true` and `number: false`, which opens 673b at "The viscera are enclosed each in a
+membrane." and prints no number. An older build stops on this file. Moving "The purposes, then, for which the viscera severally exist … differ from other parts." to the head of chapter 11 would mend
+the break itself and make both unnecessary.

@@ -62,4 +62,4 @@ The two ways of counting put the script more than two words apart on 21 numbers.
 
 None missing or doubled; order never runs back; each in its chapter and column, but for the 13 at chapter edges; every phrase found once. `trial.py` puts both files through the real text stage
 (claude/ross-moved-lines, `anchor_cuts: true` set in memory): every number comes out real, on its phrase and in its column, none runs back, and no letter of the English changes. A full site build has
-not been made. To apply them, both manifests need `anchor_cuts: true`. EE 1241a1 is held one word off its true place for the build: see `DATA-FAULTS.md`.
+not been made. To apply them, both manifests need `anchor_cuts: true`. EE 1241a1 stands on its true word, marked `cut: true`: see `DATA-FAULTS.md`. Every chapter-edge number is reached.
