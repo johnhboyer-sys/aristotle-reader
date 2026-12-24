@@ -1,0 +1,4 @@
+# Lines whose English Forster prints out of order: "has neither root nor leaves, and another which has a stalk" stands in the chapter before, ahead of 827a3.
+# moved_lines goes into the manifest's english.primary (needs the pipeline of claude/ross-moved-lines).
+moved_lines:
+  - {column: "827a", from: 10, to: 11, before: 3}

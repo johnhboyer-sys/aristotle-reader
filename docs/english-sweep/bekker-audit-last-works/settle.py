@@ -92,7 +92,14 @@ if len(set(ns)) != len(ns): bad.append('a number twice')
 want = [g[0] for k in C if lo <= int(k.split('.')[0]) <= hi for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0]) and not g[2]]
 if [w for w in want if w not in ns]: bad.append(f'Greek lines 1, 5, 10 ... with no number: {[w for w in want if w not in ns]}')
 base = lambda r: C[r['chapter']]['base'] + r['i']; out = []; shared = []
-for p, r in zip(rows, rows[1:]):
+MV = yaml.safe_load(open(f'{HERE}/moved-lines.yaml')) if os.path.exists(f'{HERE}/moved-lines.yaml') else {}      # lines the translation prints out of order, declared by hand: {column, from, to, before}
+seq = list(rows)
+for v in MV.get('moved_lines', []):
+    num = lambda r: (re.sub(r'\d+$', '', r['n']), int(re.search(r'\d+$', r['n'])[0]))
+    run = [r for r in seq if num(r)[0] == v['column'] and v['from'] <= num(r)[1] <= v['to']]; assert run, v; seq = [r for r in seq if r not in run]
+    at_ = next(i for i, r in enumerate(seq) if num(r)[0] == v.get('into', v['column']) and num(r)[1] >= v['before']); seq[at_:at_] = run; print('moved, as declared:', v, [r['n'] for r in run])
+    for r in run: r['moved_line'] = True
+for p, r in zip(seq, seq[1:]):
     open2 = 'chapter opening' in (p['how'], r['how'])
     if base(r) < base(p) or (base(r) == base(p) and not (p['untranslated'] or r['untranslated'] or open2)): bad.append(f"runs back or shares a word: {p['n']} {p['i']} {p['words']!r} / {r['n']} {r['i']}")
     elif base(r) == base(p): (r if COL.search(p['n']) or r['how'] == 'chapter opening' else p)['dropped'] = True; shared.append((p['n'], r['n']))
@@ -124,7 +131,7 @@ for r in rows:
     elif hits != [own]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS and not COL.search(r['n']) else ''))
 if os.path.exists(f'{HERE}/moved-lines.yaml'):            # column breaks that stand after a moved line: no number, only the break
-    for e in yaml.safe_load(open(f'{HERE}/moved-lines.yaml'))['extra_anchors']:
+    for e in yaml.safe_load(open(f'{HERE}/moved-lines.yaml')).get('extra_anchors', []):
         q = next(i for i, x in enumerate(out) if '"%s"' % re.sub(r'(?<=[ab])\d+$', '1', e['bekker']) in x); out.insert(q + 1, f'- bekker: "{e["bekker"]}"\n  at: {json.dumps(e["at"], ensure_ascii=False)}\n  cut: true\n  number: false\n')
 json.dump(rows, open(f'{HERE}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(f'{HERE}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the English Bekker numbers of {WK} ({cfg["name"]}), books {lo}-{hi}. Nothing reads this file.\n' + ''.join(out))

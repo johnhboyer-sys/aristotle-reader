@@ -1,0 +1,1225 @@
+[
+ {
+  "n": "815a10",
+  "i": 0,
+  "w": "Life is found in",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815a15",
+  "i": 51,
+  "w": "for desire and pleasure",
+  "rule": "R1",
+  "why": "ἐπιθυμίας = desire, \"for\" opens the phrase",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815a20",
+  "i": 98,
+  "w": "while Empedocles held",
+  "rule": "R7",
+  "why": "R1 place 90; own 2 (deducing this), earlier 6 (from the bending of their foliage): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815a25",
+  "i": 144,
+  "w": "I should also like",
+  "rule": "R6",
+  "why": "συσταίη τοῦτο = reach some conclusion; clause opens with this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815a30",
+  "i": 201,
+  "w": "to pass over these",
+  "rule": "R1",
+  "why": "παραλιμπάνειν = pass over; \"the best course\" is 815a31",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815a35",
+  "i": 257,
+  "w": "if plants possess these",
+  "rule": "R7",
+  "why": "R1 place 254; own 1 (shares), earlier 2 (with plants): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815b10",
+  "i": 271,
+  "w": "Let us first examine",
+  "rule": "R6",
+  "why": "φανεροῖς = obvious; Let us examine = ἀκολουθήσωμεν, own 3, other 1 (first)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815b15",
+  "i": 320,
+  "w": "in thus holding that",
+  "rule": "R1",
+  "why": "ὃς ἐδόξασεν = in thus holding; own 9, earlier 3 (was marvellous enough): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815b20",
+  "i": 370,
+  "w": "for desire can only",
+  "rule": "R7",
+  "why": "R1 place 365; own 1 (have), earlier 4 (neither sensation nor desire): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815b25",
+  "i": 417,
+  "w": "or means of approach",
+  "rule": "R1",
+  "why": "οὔτε ὁδὸν = or means; \"movement\" is 815b24",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815b30",
+  "i": 468,
+  "w": "we find a plant",
+  "rule": "R1",
+  "why": "φυτὸν εὑρίσκωμεν = we find a plant; \"when\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "815b35",
+  "i": 533,
+  "w": "These differences of opinion",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816a1",
+  "i": 557,
+  "w": "the absence of life",
+  "rule": "R3",
+  "why": "533 + round(19/22 × 28)",
+  "free": false,
+  "objection": {
+   "i": 561,
+   "w": "Some too will urge",
+   "why": "The words at 557 are 815b36 (τῆς στερήσεως αὐτῆς); the line's Εἴποι δέ τις starts at 561, and all after it is this line's"
+  }
+ },
+ {
+  "n": "816a5",
+  "i": 604,
+  "w": "they do so because",
+  "rule": "R1",
+  "why": "οὕτως, τοῦτο ἐστὶν ὅτι = they do so because",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816a10",
+  "i": 659,
+  "w": "We know that sea-shells",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816a15",
+  "i": 719,
+  "w": "a common cause present",
+  "rule": "R1",
+  "why": "μιᾶς = a; \"on\" is ἐκ in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816a20",
+  "i": 784,
+  "w": "some which produce an",
+  "rule": "R1",
+  "why": "εἰσί τινα = some; \"and\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816a25",
+  "i": 839,
+  "w": "feel no outside influence",
+  "rule": "R1",
+  "why": "ἀπαθῆ εἰσίν; \"the heavenly bodies\" is ἃ in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816a30",
+  "i": 905,
+  "w": "that sensation is common",
+  "rule": "R1",
+  "why": "ὅτι = that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816a35",
+  "i": 960,
+  "w": "and this is the",
+  "rule": "R1",
+  "why": "καὶ τοῦτο ἐστὶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816a40",
+  "i": 1050,
+  "w": "and it is not",
+  "rule": "R1",
+  "why": "ἀλλ’ οὐκ ἔστι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b1",
+  "i": 1065,
+  "w": "pass one by one",
+  "rule": "R3",
+  "why": "1063 + round(2/14 × 11)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b5",
+  "i": 1114,
+  "w": "is not entirely without",
+  "rule": "R1",
+  "why": "οὐκ ἔστιν ἄνευ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b10",
+  "i": 1174,
+  "w": "motion and desire to",
+  "rule": "R1",
+  "why": "γεννᾶσθαι τὰς κινήσεις = motion to arise",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b15",
+  "i": 1227,
+  "w": "two qualities in feeding",
+  "rule": "R1",
+  "why": "δύο ποιοτήτων, among the first words with English; \"employs\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b20",
+  "i": 1267,
+  "w": "food is continuously being",
+  "rule": "R1",
+  "why": "ἡ τροφὴ; \"And so\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b25",
+  "i": 16,
+  "w": "their soul and that",
+  "rule": "R1",
+  "why": "ψυχῆς ἰδίας; \"and\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b30",
+  "i": 65,
+  "w": "an effect of sensation",
+  "rule": "R1",
+  "why": "διαθέσεως τῆς αἰσθήσεως; \"due to\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b35",
+  "i": 113,
+  "w": "its head and it",
+  "rule": "R1",
+  "why": "τὴν κεφαλὴν αὐτοῦ; \"into\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "816b40",
+  "i": 160,
+  "w": "moved The most important",
+  "rule": "R2",
+  "why": "κινουμένου = moved",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a1",
+  "i": 172,
+  "w": "the science of botany",
+  "rule": "R3",
+  "why": "161 + round(10/38 × 40)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a5",
+  "i": 223,
+  "w": "both are mutually separate",
+  "rule": "R1",
+  "why": "ἄμφω = both",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a10",
+  "i": 269,
+  "w": "the two kinds are",
+  "rule": "R1",
+  "why": "τὰ δύο γένη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a15",
+  "i": 327,
+  "w": "when it is produced",
+  "rule": "R7",
+  "why": "from \"only\" (324): own 1, earlier 2 (take place): moves to εἰ μὴ = when",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a20",
+  "i": 391,
+  "w": "it would not require",
+  "rule": "R1",
+  "why": "τὸ ζῷον = it; \"because\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a25",
+  "i": 441,
+  "w": "the generative principle is",
+  "rule": "R1",
+  "why": "ἀρχὴ ἑτέρα τῆς γενέσεως",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a30",
+  "i": 500,
+  "w": "in some other way",
+  "rule": "R1",
+  "why": "ἄλλῳ τινὶ τρόπῳ; οὕτως ἀλλ’ has no English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a35",
+  "i": 560,
+  "w": "lays the egg in",
+  "rule": "R1",
+  "why": "ἐκτίθησι = lays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817a40",
+  "i": 622,
+  "w": "as soon as it",
+  "rule": "R1",
+  "why": "παραυτίκα = as soon as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b1",
+  "i": 637,
+  "w": "hold about the mingling",
+  "rule": "R3",
+  "why": "574 + round(48/72 × 95)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b5",
+  "i": 682,
+  "w": "separate a single offspring",
+  "rule": "R1",
+  "why": "κεχωρισμέναι = separate",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b10",
+  "i": 738,
+  "w": "is the generation of",
+  "rule": "R7",
+  "why": "R1 place 731; own 2 (plants, only), earlier 4 (operation which we find): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b15",
+  "i": 784,
+  "w": "because of its possession",
+  "rule": "R1",
+  "why": "διὰ = because of",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b20",
+  "i": 834,
+  "w": "A plant does not",
+  "rule": "R1",
+  "why": "δεῖται δὲ τὸ φυτὸν; the sentence opens here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b25",
+  "i": 891,
+  "w": "Plants are only created",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b30",
+  "i": 940,
+  "w": "that a plant has",
+  "rule": "R1",
+  "why": "ἵνα τὸ φυτὸν ἔχῃ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b35",
+  "i": 1002,
+  "w": "Empedocles said that plants",
+  "rule": "R1",
+  "why": "μὴν καὶ ἔμπαλιν has no English; Εἶπε ὁ Ἐμπεδοκλῆς is the first that has",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "817b40",
+  "i": 1056,
+  "w": "and plants and all",
+  "rule": "R1",
+  "why": "καὶ φυτὰ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a1",
+  "i": 1068,
+  "w": "is natural heat and",
+  "rule": "R3",
+  "why": "1062 + round(5/23 × 29)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a5",
+  "i": 11,
+  "w": "and myrrh and frankincense",
+  "rule": "R1",
+  "why": "ὡς σμύρναν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a10",
+  "i": 57,
+  "w": "parts of the tree",
+  "rule": "R1",
+  "why": "μέρη τοῦ δένδρου; \"Some\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a15",
+  "i": 120,
+  "w": "leaves pedicels flowers catkins",
+  "rule": "R1",
+  "why": "φύλλα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a20",
+  "i": 186,
+  "w": "fibres are like an",
+  "rule": "R1",
+  "why": "δεσμοὶ = fibres; the article is in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a25",
+  "i": 245,
+  "w": "flesh can be divided",
+  "rule": "R1",
+  "why": "σὰρξ; \"and\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a30",
+  "i": 299,
+  "w": "and leaves are themselves",
+  "rule": "R1",
+  "why": "καὶ τοῖς φύλλοις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a35",
+  "i": 346,
+  "w": "consist of two bodies",
+  "rule": "R1",
+  "why": "εἰσιν ἐκ δύο φλοιῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818a40",
+  "i": 399,
+  "w": "and the period of",
+  "rule": "R1",
+  "why": "καὶ τὸν καιρὸν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b1",
+  "i": 420,
+  "w": "and the power of",
+  "rule": "R3",
+  "why": "368 + round(33/39 × 62)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b5",
+  "i": 462,
+  "w": "the parts of plants",
+  "rule": "R1",
+  "why": "τὰ μέρη τῶν φυτῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b10",
+  "i": 514,
+  "w": "in some cases be",
+  "rule": "R1",
+  "why": "τινὰ μὲν = in some cases; ἐν τοῖς φυτοῖς has no English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b15",
+  "i": 579,
+  "w": "and claws in the",
+  "rule": "R1",
+  "why": "καὶ ὄνυχες",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b20",
+  "i": 647,
+  "w": "are not parts of",
+  "rule": "R7",
+  "why": "R1 place 642; own 2 (by which), earlier 3 (it reaches completion): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b25",
+  "i": 697,
+  "w": "hibernate in hollows underground",
+  "rule": "R1",
+  "why": "κατὰ τὸν χειμερινὸν καιρὸν is in \"hibernate\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b30",
+  "i": 745,
+  "w": "Let us say therefore",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b35",
+  "i": 798,
+  "w": "others it is like",
+  "rule": "R1",
+  "why": "τισὶν = others; \"in\" is ἐν in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "818b40",
+  "i": 858,
+  "w": "others have parts which",
+  "rule": "R1",
+  "why": "τινὰ ἔχει μέρη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a1",
+  "i": 885,
+  "w": "differences of plants are",
+  "rule": "R3",
+  "why": "884 + round(1/11 × 9)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a5",
+  "i": 912,
+  "w": "their inequality of size",
+  "rule": "R1",
+  "why": "ἐν ἰσότητι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a10",
+  "i": 10,
+  "w": "in some plants the",
+  "rule": "R1",
+  "why": "τινῶν μὲν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a15",
+  "i": 74,
+  "w": "some of those which",
+  "rule": "R1",
+  "why": "τινὰ μὲν; \"and\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a20",
+  "i": 127,
+  "w": "root acts as an",
+  "rule": "R1",
+  "why": "ῥίζα; the article is in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a25",
+  "i": 194,
+  "w": "of a tree while",
+  "rule": "R7",
+  "why": "R1 place 190; own 1 (sprout), earlier 3 (from the root): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a30",
+  "i": 239,
+  "w": "fungi for example and",
+  "rule": "R1",
+  "why": "μύκητες",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a35",
+  "i": 282,
+  "w": "and flesh of the",
+  "rule": "R1",
+  "why": "καὶ ἡ σὰρξ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819a40",
+  "i": 330,
+  "w": "being produced from the",
+  "rule": "R1",
+  "why": "γεννῶνται ἐκ σπέρματος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b1",
+  "i": 356,
+  "w": "bushes some are herbs",
+  "rule": "R3",
+  "why": "353 + round(3/4 × 4)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b5",
+  "i": 392,
+  "w": "olive-trees for example and",
+  "rule": "R1",
+  "why": "συκαῖ καὶ ἐλαῖαι, order reversed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b10",
+  "i": 445,
+  "w": "branches rue for example",
+  "rule": "R1",
+  "why": "κλάδους; \"a number of\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b15",
+  "i": 489,
+  "w": "by general inferences and",
+  "rule": "R7",
+  "why": "R1 place 482; own 2 (only indicate), earlier 5 (these various classes of plants): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b20",
+  "i": 529,
+  "w": "of low bushes and",
+  "rule": "R1",
+  "why": "στάχυος; \"in the form\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b25",
+  "i": 572,
+  "w": "It is worth while",
+  "rule": "R1",
+  "why": "πρέπον; the sentence opens here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b30",
+  "i": 632,
+  "w": "Some plants produce fruit",
+  "rule": "R7",
+  "why": "R1 place 629; own 1 (cultivated), earlier 2 (become wild): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b35",
+  "i": 659,
+  "w": "Plants differ greatly in",
+  "rule": "R1",
+  "why": "τῶν φυτῶν; own 1, earlier 1 (differ): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "819b40",
+  "i": 710,
+  "w": "in dry places some",
+  "rule": "R1",
+  "why": "ἐν τόποις ξηροῖς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a1",
+  "i": 743,
+  "w": "grow on the banks",
+  "rule": "R3",
+  "why": "741 + round(2/11 × 12)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a5",
+  "i": 795,
+  "w": "than anywhere else Some",
+  "rule": "R7",
+  "why": "R1 place 792; own 1 (increase), earlier 2 (there better): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a10",
+  "i": 833,
+  "w": "such variations must be",
+  "rule": "R1",
+  "why": "αὐτῶν is the whole line, felt in \"such\"; earlier words follow but no three of its own: R7 cannot move it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a15",
+  "i": 40,
+  "w": "leaves are rough in",
+  "rule": "R1",
+  "why": "φύλλα; the article is in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a20",
+  "i": 100,
+  "w": "thorns like the bramble",
+  "rule": "R1",
+  "why": "ἀκάνθας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a25",
+  "i": 149,
+  "w": "the squill for example",
+  "rule": "R1",
+  "why": "ὡς ἡ σκίλλα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a30",
+  "i": 194,
+  "w": "are drinkable as for",
+  "rule": "R1",
+  "why": "εἰσι ποτοί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a35",
+  "i": 228,
+  "w": "others are hot and",
+  "rule": "R1",
+  "why": "καὶ τινῶν μὲν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820a40",
+  "i": 285,
+  "w": "have rind outside and",
+  "rule": "R1",
+  "why": "ἔχουσιν; own 1, earlier 1 (rind): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820b1",
+  "i": 303,
+  "w": "the seed with the",
+  "rule": "R3",
+  "why": "297 + round(7/22 × 19)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820b5",
+  "i": 341,
+  "w": "can eat certain fruits",
+  "rule": "R1",
+  "why": "βρώσιμοι = can eat; the examples (henbane, hellebore, quails) are not in the English",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "820b10",
+  "i": 371,
+  "w": "dates for instance others",
+  "rule": "R1",
+  "why": "ὡς οἱ τῶν φοινίκων καρποί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820b15",
+  "i": 411,
+  "w": "plants produce their leaves",
+  "rule": "R1",
+  "why": "φυτὰ; \"Some\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820b20",
+  "i": 441,
+  "w": "green throughout another has",
+  "rule": "R1",
+  "why": "χλοάζοντα; own 1, earlier 1 (throughout): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820b25",
+  "i": 472,
+  "w": "angular nor do they",
+  "rule": "R1",
+  "why": "γωνιώδεις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820b30",
+  "i": 45,
+  "w": "spontaneously Those which are",
+  "rule": "R2",
+  "why": "δι’ ἑαυτῶν = spontaneously",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820b35",
+  "i": 91,
+  "w": "Grafting of one on",
+  "rule": "R1",
+  "why": "ἐγκεντρισμὸς; own 5, earlier 2 (is better): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "820b40",
+  "i": 140,
+  "w": "bay for example on",
+  "rule": "R7",
+  "why": "R1 place 136; own 1 (species), earlier 3 (is resorted to): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a1",
+  "i": 156,
+  "w": "and wild trees on",
+  "rule": "R3",
+  "why": "k = 0, the first word of its English, which the translator joins to the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a5",
+  "i": 193,
+  "w": "as in the case",
+  "rule": "R1",
+  "why": "ὡς τὰ ἐξ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a10",
+  "i": 245,
+  "w": "of good producing bad",
+  "rule": "R1",
+  "why": "γενέσθαι ἀγαθόν; own 3, earlier 1 (bad): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a15",
+  "i": 300,
+  "w": "leaves of the female",
+  "rule": "R1",
+  "why": "φύλλοις τοῦ θήλεος; \"to the\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a20",
+  "i": 358,
+  "w": "It will perhaps happen",
+  "rule": "R7",
+  "why": "R1 place 348; own 3 (all, are present), earlier 6 (these, sometimes only some of them): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a25",
+  "i": 417,
+  "w": "similarly wild olives are",
+  "rule": "R6",
+  "why": "clause opens with this line; \"similarly\" has no Greek here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a30",
+  "i": 26,
+  "w": "if plucked up and",
+  "rule": "R1",
+  "why": "τμηθὲν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a35",
+  "i": 67,
+  "w": "and pomegranates change their",
+  "rule": "R1",
+  "why": "καὶ ῥοιὰ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821a40",
+  "i": 104,
+  "w": "Many wild plants are",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b1",
+  "i": 112,
+  "w": "garden plants Position and",
+  "rule": "R3",
+  "why": "104 + round(8/10 × 10)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b5",
+  "i": 153,
+  "w": "very few in the",
+  "rule": "R1",
+  "why": "ὀλίγιστα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b10",
+  "i": 195,
+  "w": "some from their buds",
+  "rule": "R1",
+  "why": "τινὰ ἐκ τῶν οἰκείων κομέων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b15",
+  "i": 262,
+  "w": "period as for instance",
+  "rule": "R1",
+  "why": "χρόνων; \"long\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b20",
+  "i": 320,
+  "w": "pear-trees and holm-oaks Wild",
+  "rule": "R1",
+  "why": "ὄχναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b25",
+  "i": 365,
+  "w": "reach such maturity the",
+  "rule": "R1",
+  "why": "εἰς πέπανσιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b30",
+  "i": 410,
+  "w": "the ancients have said",
+  "rule": "R1",
+  "why": "οἱ παλαιοί; own 2, earlier 2 (have said): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b35",
+  "i": 469,
+  "w": "destroy life All these",
+  "rule": "R2",
+  "why": "φθοροποιούς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "821b40",
+  "i": 530,
+  "w": "odour and juice and",
+  "rule": "R1",
+  "why": "τῶν ὀδμῶν; \"and\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822a1",
+  "i": 543,
+  "w": "and the fact that",
+  "rule": "R3",
+  "why": "516 + round(26/64 × 66)",
+  "free": false,
+  "objection": {
+   "i": 538,
+   "w": "and defects of particular",
+   "why": "The line opens καὶ τὴν κακίαν ἑκάστων = and defects of particular plants, in the same order as the English"
+  }
+ },
+ {
+  "n": "822a5",
+  "i": 582,
+  "w": "and why some fruits",
+  "rule": "R1",
+  "why": "καὶ πῶς τινῶν μὲν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822a12",
+  "i": 0,
+  "w": "A plant has three",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822a15",
+  "i": 33,
+  "w": "from water the unity",
+  "rule": "R1",
+  "why": "ἀπὸ τοῦ ὕδατος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822a20",
+  "i": 84,
+  "w": "until it completes the",
+  "rule": "R1",
+  "why": "ἔστ’ ἂν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822a25",
+  "i": 141,
+  "w": "of moisture owing to",
+  "rule": "R1",
+  "why": "τοῦ ὑγροῦ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822a30",
+  "i": 212,
+  "w": "closely compacted and so",
+  "rule": "R1",
+  "why": "εἰς ἓν = closely; own 1, earlier 1 (compacted): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822a35",
+  "i": 275,
+  "w": "rarity is present and",
+  "rule": "R2",
+  "why": "τῆς ἀραιότητος; \"where\" is ἀπὸ in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822b1",
+  "i": 325,
+  "w": "nor growing There is",
+  "rule": "R3",
+  "why": "313 + round(13/15 × 14)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822b5",
+  "i": 382,
+  "w": "small plants usually come",
+  "rule": "R1",
+  "why": "αἱ μικραὶ βοτάναι, with ὡς ἐπὶ τὸ πλεῖστον = usually just after; \"And so\" is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822b10",
+  "i": 438,
+  "w": "its generation is quick",
+  "rule": "R2",
+  "why": "τούτου γένεσις; own 2, earlier 2 (is quick): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822b15",
+  "i": 498,
+  "w": "of its parts to",
+  "rule": "R1",
+  "why": "ἑτέρου πρὸς ἕτερον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822b20",
+  "i": 556,
+  "w": "attracts the moisture and",
+  "rule": "R1",
+  "why": "τὴν ὑγρότητα ἐφέλκεται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822b25",
+  "i": 606,
+  "w": "lower parts We find",
+  "rule": "R2",
+  "why": "κατώτερα; the article is in the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "822b30",
+  "i": 670,
+  "w": "which were formerly hidden",
+  "rule": "R1",
+  "why": "οἱ πρότερον μὴ φαινόμενοι",
+  "free": false,
+  "objection": null
+ }
+]

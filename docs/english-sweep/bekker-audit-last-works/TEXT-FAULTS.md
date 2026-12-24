@@ -182,5 +182,27 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Plant (throughout) | 815a19, 817b4, 818b9, 818b31–38, 819b5, 820b4–6, 820b7, 822a30 and others |  | the English and the Greek differ in words and examples; Forster seems to translate the Latin and not this Greek, so these are not faults to correct from the Greek |
 | Plant 818b12 | "desert wind). . . . This does not happen in plants" | Οὐ μένουσι δὲ ταῦτα ἐν τῷ φυτῷ | dots in the English; perhaps the translator's mark of a gap |
 | Plant 816b17 | "coldness is always found in dry food" | ἡ θερμότης … ὑγροῖς | "heat in moist food" has no English; perhaps lost, perhaps the Latin |
+| VV 1250a23 | "one chooses bad pleasures, though thinking opposes this" | παρασύρουσι τῇ ἀλογίᾳ τὴν ἐπιθυμίαν ὠθοῦσαν | perhaps another reading |
+| VV 1251b3 | "unamiability, pretence" | φιλανθρωπία προσποίητος | another reading |
+| VV 1251b31–37 | "to hate the bad", "good memory", and the closing words "and its accompaniments the opposites …" |  | no Greek for these words; perhaps another reading |
+| Aud 801b10 | "is less distinct" | σαφεστέρους | the reverse of the Greek; perhaps the translator's reading |
+| Aud 803a1 | "is hard when the iron" | καὶ μαλακός | no English for "and soft" |
+| Aud 803a36 | "in the shorter instruments" | ἐπὶ τῶν βαρυτέρων | the Greek has "deeper"; perhaps another reading (βραχυτέρων) |
+| Aud (throughout) | "the case ;", "‘ tearing’", "‘ perfect ’", "cries— geese", "unpleasing —those" |  | stray spaces at stops, dashes and quotation marks |
+| VV 1250b5 | "readiness to dare, high spirits, and confidence" | εὐτολμία, εὐψυχία, θάρσος, θράσος | four words in the Greek, three in the English |
+| VV 1250b9 | "just ill-repute" | δικαίαν ἄδειαν | the translator seems to have read ἀδοξίαν |
+| Plant 827a10–11 | "[… There is also a class of plant which has neither root nor leaves …]", near the end of 2.6 | ἔχει ῥίζαν ἢ φύλλα· ἔστι καὶ ὅπερ φέρει φιτρὸν ἄνευ καρποῦ | the English of these lines stands in the chapter before |
+| Plant 828b23 | "it will have black wood or anything approximating to white and ebony" | πᾶν τὸ πλησιάζον τῷ φαιῷ | garbled, perhaps |
+| Plant 825a25, 823b7, 827b15 | (the Greek) | Τίνεται, ιὧ, ἐπντάσεως τῆς ὑικῆς | slips in the Greek text itself: Γίνεται, ἐπιτάσεως τῆς ὑλικῆς expected; the second not clear |
+| MXG 979b36, 980a1 | "nothing is . . ." | καὶ ἓν μὲν … μήτε πολλά; εἰ γὰρ μήτε ἓν μήτε πολλά ἐστιν | no English for these words; dots stand there |
+| MXG 975a16, 975b33, 976b10, 978b14, 979a18 | "does not arise from existents …", "and thus by dissolution …", "and to adjoin something else …", "it must be either one or many …" |  | no such words in the Greek printed here; the translator uses a fuller text |
+| Vent 973a6, 973a11 | "Idyreus", "Idyris", "Mallus" | Γαυρεύς, Γαυρίς, Μαλόεντα | the names differ; perhaps another reading |
+| Vent, MXG (throughout) | "‘ the Syrian Gates’", "Syriandus ;", "‘ alteration’", "‘ unmoved’" |  | stray spaces at stops and quotation marks |
+| Col 793b12 | "colours, as also does... (8) Lastly" | καθάπερ καὶ τὸ σκότος | the sentence breaks off; "darkness" has no English |
+| Col 797b4 | "in the other form of life" | ἅπασι | "forms", perhaps; and no English for "all" |
+| Col 798a19 | "for in those parts because, owing to the feebleness of the heat, they cannot draw up" | τῶν γὰρ τόπων οὐ δυναμένων | an "in" too many, perhaps |
+| Col 796a6 | "twigs and shoots and leaves … are crimson" | μέλανα | the Greek has "black"; perhaps the translator's reading |
+| Col 793a30 | "black is the original colour of the substance" | φύσει δὲ καὶ τῶν αὐτῶν εἶναι | no "black" in the Greek; perhaps another reading |
+| Col (throughout) | "‘ The colour", "‘ This hue", "hues— as", "first— but" |  | stray spaces at quotation marks and dashes |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).
