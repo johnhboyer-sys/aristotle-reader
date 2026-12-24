@@ -239,3 +239,9 @@ sweep's `scandiff.py` drops stops and numbers and most one-word changes in long 
 there keeps them. Two scans of one edition, agreeing against our text, is the test that worked; margin
 numbers read as "to" or "so" and italics read as nothing are its false alarms.
 `english-corrections.json` has 3,517 entries.
+
+209 of the 357 were read on the page image, including every one that touches a word or a list number; the rest are stops,
+marks and capitals on which two scans agree. Jowett follows Ross's 1921 revision, Ross's Metaphysics the 1928 second edition,
+Butcher the fourth: the same editions as the scans used, and no mend had to be undone (table in the report). The full public
+build passes on the branch: 7,564 pages, 422,052 links, 0 broken. Waiting for the audits' files: the hyphens printed for
+dashes, and the 39 phrases there that need re-reading.

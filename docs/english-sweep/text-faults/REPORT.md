@@ -11,12 +11,30 @@ compared with its print, stops and list numbers included. **357 places mended in
 | Listed by the audits, the brief or the managing session (142) | 54 (55 entries) | 88 | 0 |
 | Found by the wider search | 302 | see below | 4 |
 
-80 of the 357 were read on the page image; 277 rest on the scans' own text (two scans of the edition agree for 237). By kind: 235 stops, marks and capitals,
+209 of the 357 were read on the page image, among them every one that touches a word or a list number. The other 148 are
+stops, marks and capitals on which two scans of the edition agree. No mend had to be undone. By kind: 235 stops, marks and capitals,
 57 changed words, 47 lost words, 9 stray or doubled, 9 spacing. 92 change the number of words.
 
 Worst: Pol. 1266b34 (a line and a half garbled); EN 1121a ("and falls short in" lost); HA IX.37 ("In marine creatures, also, one" twice);
 Meta. 1002a ("generation and instruction" for "destruction"); Pol. 1286b ("have guards" for "gave guards"), 1298b ("party" for "partly"), 1335a ("in-developed"
 for "ill-developed"); Cael. 308a ("and absolute lightness" lost); "he" for "be" nine times in the Metaphysics.
+
+## Which edition our copies follow
+
+The question is whether a "mend" could be another edition's wording. Three translators have more than one edition. Our
+text as it stood before the mends was compared word by word with two scans of each, reading only the places where the editions differ.
+
+| | Our copy follows | Has that edition's wording against the older one | Has the older wording against it |
+|---|---|---|---|
+| Jowett, *Politics* | Ross's revision, Oxford 1921, in American spelling | 1,271 places | 0 |
+| Ross, *Metaphysics* | the second edition, 1928 | about 3,800 places | 0 |
+| Butcher, *Poetics* | the fourth edition | about 140 places, some of them scan slips | 0 |
+
+- The comparison also printed 64, 267 and 6 places where our text seemed to side with the older edition. The three lists were
+  read through: broken or joined words, page headings and footnotes in the scans, and spelling. None is a difference of wording.
+- Jowett's older text was read in the 1885 Clarendon edition (`politicsofaristo01arisuoft`) and the 1908 reprint (`aristotlespoliti00arisuoft`); Ross's in two scans
+  of 1908 (`workstranslatedi08aris`, `worksaristotle08arisgoog`); Butcher's in the third edition (`in.ernet.dli.2015.93185`, `dli.bengal.10689.14220`) and the first.
+- "most able", "have guards" and "mental wisdom" are in none of the Jowett editions: 1885, 1908 and 1921 print "most liable", "gave" and "wisdom".
 
 ## Listed, but the print has them: left alone
 
