@@ -1,0 +1,165 @@
+[
+ {
+  "n": "75a30",
+  "i": 933,
+  "w": "that both the conclusions",
+  "rule": "R4",
+  "why": "'essential' renders the opening words but follows most of the line's English; 907+round(19/30*41)=933",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75a38",
+  "i": 0,
+  "w": "It follows that we",
+  "rule": "R6",
+  "why": "chapter opening; 'It follows that we cannot' renders the line's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75a40",
+  "i": 29,
+  "w": "what is proved the",
+  "rule": "R1",
+  "why": "'what is proved' renders the line's opening after the numeral (1)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b1",
+  "i": 54,
+  "w": "i e essential properties",
+  "rule": "R3",
+  "why": "column start; 50+round(5/16*13)=54",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b5",
+  "i": 97,
+  "w": "the properties of magnitudes",
+  "rule": "R1",
+  "why": "'the properties of magnitudes' opens the line; 'to' is the earlier line's preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b10",
+  "i": 158,
+  "w": "If this is not",
+  "rule": "R1",
+  "why": "'If this is not so' renders the opening word of the line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b15",
+  "i": 238,
+  "w": "are related as subordinate",
+  "rule": "R1",
+  "why": "'are related' renders the line's first words; 'unless these theorems' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b20",
+  "i": 315,
+  "w": "their peculiar genus but",
+  "rule": "R1",
+  "why": "'their peculiar genus' renders the line's first words; 'in virtue of' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77a5",
+  "i": 0,
+  "w": "So demonstration does not",
+  "rule": "R6",
+  "why": "chapter opening; the clause from 'So' renders this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77b15",
+  "i": 292,
+  "w": "sciences Since there are",
+  "rule": "R2",
+  "why": "'sciences' finishes the sentence; too few words before the next sentence for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "78a10",
+  "i": 793,
+  "w": "I can now since",
+  "rule": "R1",
+  "why": "'I can now ... infer' renders the verb that opens the line; only 'from' is earlier so no R7 move",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "78b30",
+  "i": 640,
+  "w": "as in Anacharsis' account",
+  "rule": "R1",
+  "why": "the first word has no separate English beyond 'making'; 'as in Anacharsis' account' renders the next words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b5",
+  "i": 71,
+  "w": "in virtue of a",
+  "rule": "R1",
+  "why": "'in virtue of a determinate character' is the line's opening, set before the earlier line's words; R7 has no own words after the dash",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "84b30",
+  "i": 427,
+  "w": "'this is that' or",
+  "rule": "R1",
+  "why": "'this is that' renders the opening words; 'denying that' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "90a25",
+  "i": 540,
+  "w": "we inquire because we",
+  "rule": "R5",
+  "why": "one word closes the sentence and 12 words of the earlier line stand before 'we inquire'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "96a1",
+  "i": 1073,
+  "w": "convertibility of conclusions and",
+  "rule": "R3",
+  "why": "column start; 1072+round(1/10*12)=1073",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97a20",
+  "i": 1116,
+  "w": "the division exhausts the",
+  "rule": "R1",
+  "why": "'the division exhausts the genus' renders the opening words; 'to postulate that' belongs to other lines",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "98a25",
+  "i": 9,
+  "w": "they possess an identical",
+  "rule": "R1",
+  "why": "'they possess' renders the line's verb; 'in that' is the line before; own words outnumber 'identical'",
+  "free": false,
+  "objection": null
+ }
+]

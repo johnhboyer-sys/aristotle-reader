@@ -1,0 +1,163 @@
+[
+ {
+  "n": "17a40",
+  "i": 20,
+  "w": "to be predicated of",
+  "rule": "R1",
+  "why": "κατηγορεῖσθαι is 'to be predicated'; R7 tie, own 3 and earlier 3 (of many subjects), stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b25",
+  "i": 373,
+  "w": "for instance 'not every",
+  "rule": "R1",
+  "why": "οἷον opens the line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b30",
+  "i": 450,
+  "w": "it is not always",
+  "rule": "R1",
+  "why": "οὐκ ἀεὶ opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b1",
+  "i": 221,
+  "w": "white if the reverse",
+  "rule": "R3",
+  "why": "column start, 205 + round(8/28 x 57)",
+  "free": false,
+  "objection": {
+   "i": 215,
+   "w": "is white it must",
+   "why": "the line's own λευκόν ἐστιν, ἀνάγκη begins here; the fraction falls on the last word of the clause"
+  }
+ },
+ {
+  "n": "18b15",
+  "i": 529,
+  "w": "that is about to",
+  "rule": "R1",
+  "why": "τὰ ἐσόμενα is 'that is about to be'; no earlier-line English follows, so R5 does not apply",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a10",
+  "i": 1056,
+  "w": "in either direction Such",
+  "rule": "R1",
+  "why": "εἶναι καὶ μή is 'in either direction', inside the same Greek sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a35",
+  "i": 1045,
+  "w": "and he that uses",
+  "rule": "R1",
+  "why": "ὁ δ' εἰπών is 'and he that uses'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b15",
+  "i": 34,
+  "w": "many is really some",
+  "rule": "R5",
+  "why": "four closing words with 8 or more of line 14's words before the next sentence: 0 + round(24/28 x 40)",
+  "free": false,
+  "objection": {
+   "i": 40,
+   "w": "I do not apply",
+   "why": "the fraction falls inside line 14's English; the line's closing words were set at the start of the sentence and its new sentence begins here"
+  }
+ },
+ {
+  "n": "20b25",
+  "i": 172,
+  "w": "to such a question",
+  "rule": "R1",
+  "why": "πρὸς ταῦτα; only 5 earlier words follow so R5 fails, and R7 is own 9 to earlier 5, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b30",
+  "i": 271,
+  "w": "whether man has such",
+  "rule": "R1",
+  "why": "πότερον is 'whether'; 'e.g.' is supplied",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b5",
+  "i": 109,
+  "w": "true to say that",
+  "rule": "R1",
+  "why": "ἀληθὲς εἰπεῖν; R7 is own 4 (true to say that) to earlier 4 (a piece of wood), a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b10",
+  "i": 177,
+  "w": "is walking' If",
+  "rule": "R1",
+  "why": "εἶναι is 'is'; R5 fails and R7 is own 1 to earlier 1 (walking), stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b15",
+  "i": 244,
+  "w": "are not always actual",
+  "rule": "R1",
+  "why": "οὐκ ἀεὶ ἐνεργεῖ is 'are not always actual'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b20",
+  "i": 317,
+  "w": "of what we have",
+  "rule": "R1",
+  "why": "ἐκ τούτων; 'it is a logical consequence' is line 18's συμβαίνει, so R6 does not move back",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a5",
+  "i": 683,
+  "w": "'it is necessary that",
+  "rule": "R1",
+  "why": "ἀναγκαῖον μὴ εἶναι opens the quotation; 'of' is the earlier τοῦ, so R6 does not move back",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a15",
+  "i": 13,
+  "w": "From the proposition 'it",
+  "rule": "R1",
+  "why": "line opens the sentence on τῷ δυνατῷ εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24a1",
+  "i": 941,
+  "w": "not good that it",
+  "rule": "R3",
+  "why": "column start, 930 + round(6/17 x 30)",
+  "free": false,
+  "objection": null
+ }
+]

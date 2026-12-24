@@ -1,0 +1,792 @@
+[
+ {
+  "n": "8b25",
+  "i": 0,
+  "w": "By 'quality' I mean",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b30",
+  "i": 69,
+  "w": "is, it is agreed",
+  "rule": "R1",
+  "why": "δοκεῖ ... εἶναι = 'is, it is agreed'; the words after are own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b35",
+  "i": 117,
+  "w": "By a disposition, on",
+  "rule": "R1",
+  "why": "διαθέσεις δέ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a1",
+  "i": 175,
+  "w": "So it is with",
+  "rule": "R3",
+  "why": "column's first line, k=0: sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a5",
+  "i": 225,
+  "w": "which are of a",
+  "rule": "R7",
+  "why": "R1 at 'to call' (220): own 2 (to call), earlier 3 (those conditions habits): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a10",
+  "i": 292,
+  "w": "difficult to alter. Habits",
+  "rule": "R2",
+  "why": "δυσκινητότερον closes the sentence; too little of the earlier line follows for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a15",
+  "i": 366,
+  "w": "or healthy or sickly",
+  "rule": "R1",
+  "why": "ἢ ὑγιεινούς, at a clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a20",
+  "i": 426,
+  "w": "not in virtue of",
+  "rule": "R1",
+  "why": "οὐ τῷ διακεῖσθαι, at a clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a25",
+  "i": 484,
+  "w": "Hardness is predicated of",
+  "rule": "R1",
+  "why": "ἔχει has no English of its own; σκληρόν is the first word rendered",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a30",
+  "i": 541,
+  "w": "together with all that",
+  "rule": "R7",
+  "why": "R1 at 'sourness' (533): own 1, earlier 7 (are examples of this sort of quality): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a35",
+  "i": 602,
+  "w": "and so in all",
+  "rule": "R6",
+  "why": "ὡσαύτως δὲ καί, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b1",
+  "i": 626,
+  "w": "in any way. Honey",
+  "rule": "R3",
+  "why": "608 + round(11/13 x 21) = 626",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b5",
+  "i": 669,
+  "w": "What is meant is",
+  "rule": "R1",
+  "why": "τι has no separate English; τῷ δέ = 'What is meant is that'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b10",
+  "i": 721,
+  "w": "are not said to",
+  "rule": "R1",
+  "why": "οὐ = 'not', stepping back over 'are' to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b15",
+  "i": 783,
+  "w": "to such affections, arising",
+  "rule": "R1",
+  "why": "τῶν τοιούτων τι παθῶν = 'to such affections'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b20",
+  "i": 858,
+  "w": "if caused by certain",
+  "rule": "R7",
+  "why": "R1 at 'conditions' (853): own 1, earlier 4 (therefore, of this kind): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b25",
+  "i": 912,
+  "w": "and are difficult to",
+  "rule": "R7",
+  "why": "R1 at 'they come about' (904): own 3, earlier 5 (through long disease or sunburn): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b30",
+  "i": 970,
+  "w": "in virtue of them",
+  "rule": "R2",
+  "why": "κατὰ ταῦτα closes the sentence; no earlier words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b35",
+  "i": 1030,
+  "w": "That temper with which",
+  "rule": "R1",
+  "why": "ὅσα opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a1",
+  "i": 1052,
+  "w": "mean such conditions as",
+  "rule": "R3",
+  "why": "1030 + round(17/24 x 31) = 1052",
+  "free": false,
+  "objection": {
+   "i": 1056,
+   "w": "insanity, irascibility, and so",
+   "why": "the fraction splits 'I mean', in the earlier line's English (οἷον); ἔκστασις καὶ ἡ ὀργή begins at 'insanity, irascibility'"
+  }
+ },
+ {
+  "n": "10a5",
+  "i": 1103,
+  "w": "for in virtue of",
+  "rule": "R6",
+  "why": "καὶ τὰ τοιαῦτα has no separate English; ποιοὶ γὰρ κατὰ ταύτας, clause start with γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a10",
+  "i": 1169,
+  "w": "not qualities, but affections",
+  "rule": "R1",
+  "why": "ποιότητες δὲ οὔ = 'not qualities'; nothing of the line is left to follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a15",
+  "i": 1218,
+  "w": "a thing is said",
+  "rule": "R7",
+  "why": "R1 at 'is' (1214, εἶναι): own 1, earlier 3 (triangular or quadrangular): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a20",
+  "i": 1285,
+  "w": "of the parts composing",
+  "rule": "R1",
+  "why": "τῶν μορίων is the earliest of the first words in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a25",
+  "i": 1344,
+  "w": "There may be other",
+  "rule": "R1",
+  "why": "ἴσως ... opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a30",
+  "i": 1420,
+  "w": "Thus the terms 'whiteness'",
+  "rule": "R7",
+  "why": "R1 at 'is' of 'is derived' (1413, λέγεται): own 1, earlier 6 (derived from that of the quality): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a35",
+  "i": 1476,
+  "w": "who is so called",
+  "rule": "R1",
+  "why": "ὁ κατὰ δύναμιν ... λεγόμενος, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b1",
+  "i": 1491,
+  "w": "of any quality; for",
+  "rule": "R3",
+  "why": "1466 + round(14/16 x 28 = 24.5) = 1491",
+  "free": false,
+  "objection": {
+   "i": 1494,
+   "w": "for those capacities have",
+   "why": "the fraction splits 'that of any quality', which is the line before; the line's running English begins at οὐ γὰρ κεῖται"
+  }
+ },
+ {
+  "n": "10b5",
+  "i": 1549,
+  "w": "the name given to",
+  "rule": "R1",
+  "why": "παρωνύμως ... λέγονται = 'the name ... is derived'; 'and' is the earlier line's δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b10",
+  "i": 1640,
+  "w": "which have a name",
+  "rule": "R7",
+  "why": "R1 at 'those things' (1629): own 4 (those things are said), earlier 7 (to be possessed of some specific quality): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b15",
+  "i": 1707,
+  "w": "that which is unjust",
+  "rule": "R1",
+  "why": "ἄδικον, stepping back over 'that which is'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b20",
+  "i": 1781,
+  "w": "justice is the contrary",
+  "rule": "R1",
+  "why": "ἡ δικαιοσύνη; 'granted that' is the earlier line's εἰ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b30",
+  "i": 1889,
+  "w": "Though this is generally",
+  "rule": "R1",
+  "why": "ἀλλὰ τὰ πλεῖστα comes first in the English, then οὐ πάντα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b35",
+  "i": 1952,
+  "w": "but that people vary",
+  "rule": "R6",
+  "why": "μέντοι opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a1",
+  "i": 1968,
+  "w": "is the case with",
+  "rule": "R3",
+  "why": "1937 + round(23/34 x 46) = 1968",
+  "free": false,
+  "objection": {
+   "i": 1965,
+   "w": "and that this is",
+   "why": "the fraction splits 'this is the case'; ὡσαύτως δὲ καί begins at 'and that this'"
+  }
+ },
+ {
+  "n": "11a5",
+  "i": 2035,
+  "w": "and so on. The",
+  "rule": "R7",
+  "why": "R1 at 'more healthy' (2029): own 2, earlier 4 (or just, than another): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a10",
+  "i": 2100,
+  "w": "be said to differ",
+  "rule": "R2",
+  "why": "μᾶλλον ῥηθήσεται = 'be said to differ in degree': own 4, earlier 3 (from one another): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a15",
+  "i": 2160,
+  "w": "Whereas none of the",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a20",
+  "i": 2220,
+  "w": "We must not be",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a25",
+  "i": 2270,
+  "w": "as a genus, is",
+  "rule": "R1",
+  "why": "γένος οὖσα, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a30",
+  "i": 2328,
+  "w": "is said to be",
+  "rule": "R1",
+  "why": "λέγεται τινὸς ἐπιστήμη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a35",
+  "i": 2400,
+  "w": "Those particular branches, therefore",
+  "rule": "R1",
+  "why": "αὗται opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b1",
+  "i": 0,
+  "w": "Action and affection both",
+  "rule": "R3",
+  "why": "column's first line, k=0: sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b5",
+  "i": 37,
+  "w": "of variation of degree",
+  "rule": "R1",
+  "why": "τὸ μᾶλλον καὶ τὸ ἧττον = 'of variation of degree'",
+  "free": false,
+  "objection": {
+   "i": 34,
+   "w": "They also admit of",
+   "why": "passes over the sentence's opening words, which are supplied or a bare καί; all the rest of the sentence is this line"
+  }
+ },
+ {
+  "n": "11b10",
+  "i": 73,
+  "w": "So much, then, is",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b15",
+  "i": 0,
+  "w": "The proposed categories have",
+  "rule": "R1",
+  "why": "the line's first three words are in the chapter before; the rest opens this chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b20",
+  "i": 54,
+  "w": "Let me sketch my",
+  "rule": "R1",
+  "why": "τοιούτων has no English; ὡς τύπῳ εἰπεῖν = 'Let me sketch my meaning in outline'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b25",
+  "i": 128,
+  "w": "are explained by a",
+  "rule": "R1",
+  "why": "λέγεται is the earliest of the first words in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b30",
+  "i": 193,
+  "w": "to its opposite, knowledge",
+  "rule": "R7",
+  "why": "R1 at 'is explained' (188): own 2, earlier 3 (by its relation): moves; four own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b35",
+  "i": 255,
+  "w": "but are contrary the",
+  "rule": "R6",
+  "why": "ἐναντία μέντοι, clause start with μέντοι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a1",
+  "i": 317,
+  "w": "which they are naturally",
+  "rule": "R3",
+  "why": "308 + round(6/23 x 34) = 317",
+  "free": false,
+  "objection": {
+   "i": 313,
+   "w": "that the subjects in",
+   "why": "the fraction splits 'in which'; ὥστε = 'that'"
+  }
+ },
+ {
+  "n": "12a5",
+  "i": 370,
+  "w": "and it is necessary",
+  "rule": "R7",
+  "why": "R1 at 'present' (363): own 1, earlier 6 (in the body of an animal): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a10",
+  "i": 438,
+  "w": "no such necessity obtains",
+  "rule": "R1",
+  "why": "μὴ ἀναγκαῖον; the clause before it is mostly ὧν ('with regard to which')",
+  "free": false,
+  "objection": {
+   "i": 427,
+   "w": "On the other hand",
+   "why": "passes over the sentence's opening words, which render this line's δέ γε and τούτων; only ὧν belongs to the line before"
+  }
+ },
+ {
+  "n": "12a15",
+  "i": 497,
+  "w": "of many other things",
+  "rule": "R1",
+  "why": "ἄλλων πολλῶν with its preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a20",
+  "i": 581,
+  "w": "the other. Some intermediate",
+  "rule": "R2",
+  "why": "σπουδαῖον = 'the other'; no earlier words follow, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a25",
+  "i": 643,
+  "w": "unjust",
+  "rule": "R2",
+  "why": "ἄδικον is the whole line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a30",
+  "i": 705,
+  "w": "when the faculty or",
+  "rule": "R7",
+  "why": "R1 at 'is capable' (694): own 2, earlier 9 (of some particular faculty or possession has suffered privation): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a35",
+  "i": 788,
+  "w": "To be without some",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a40",
+  "i": 855,
+  "w": "equivalent to 'being blind'",
+  "rule": "R1",
+  "why": "ταὐτὸν τῷ τυφλὸν εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b1",
+  "i": 878,
+  "w": "by no means said",
+  "rule": "R3",
+  "why": "867 + round(7/12 x 18 = 10.5) = 878",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b5",
+  "i": 934,
+  "w": "opposed to having sight",
+  "rule": "R2",
+  "why": "ἀντίκειται is the earliest of the first words in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b10",
+  "i": 975,
+  "w": "propositions; yet these two",
+  "rule": "R2",
+  "why": "λόγος closes the sentence; no earlier words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b15",
+  "i": 1026,
+  "w": "also the fact which",
+  "rule": "R1",
+  "why": "καὶ τὸ ... πρᾶγμα; 'so' is the earlier line's οὕτω",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b20",
+  "i": 1105,
+  "w": "said to be blindness",
+  "rule": "R1",
+  "why": "λέγοιτ' ἂν τυφλότης",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b25",
+  "i": 1151,
+  "w": "the sight of blindness",
+  "rule": "R2",
+  "why": "τυφλότητος ὄψις is the whole line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b30",
+  "i": 1215,
+  "w": "for it is those",
+  "rule": "R6",
+  "why": "τούτων γάρ, clause start with γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b35",
+  "i": 1281,
+  "w": "something intermediate between these",
+  "rule": "R1",
+  "why": "own 3 (something intermediate between = ἀνὰ μέσον τι), earlier 2 (these contraries): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b40",
+  "i": 1355,
+  "w": "one or the other",
+  "rule": "R2",
+  "why": "ὁπότερον ἔτυχεν: own 4, earlier 3 (should be present; 'in the subject' is supplied): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a1",
+  "i": 1385,
+  "w": "must needs be present",
+  "rule": "R3",
+  "why": "1373 + round(5/26 x 60) = 1385",
+  "free": false,
+  "objection": {
+   "i": 1381,
+   "w": "one of the two",
+   "why": "the fraction falls on the earlier line's ἀνάγκη; θάτερον αὐτῶν begins at 'one of the two'"
+  }
+ },
+ {
+  "n": "13a5",
+  "i": 1465,
+  "w": "have either the one",
+  "rule": "R1",
+  "why": "θάτερον αὐτῶν ὑπάρχειν = 'have either the one or the other'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a10",
+  "i": 1572,
+  "w": "capable of sight, it",
+  "rule": "R7",
+  "why": "R1 at 'is' (1569, ᾖ): own 1, earlier 2 (by nature): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a15",
+  "i": 1677,
+  "w": "and that in a",
+  "rule": "R1",
+  "why": "καὶ τούτοις ἀφωρισμένως, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a20",
+  "i": 1734,
+  "w": "one of the contraries",
+  "rule": "R1",
+  "why": "τὸ ἕν is the earliest of the first words in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a25",
+  "i": 1804,
+  "w": "and if he should",
+  "rule": "R6",
+  "why": "εἰς τὸ βελτίω εἶναι is absorbed in 'advance'; ἐὰν δέ opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a30",
+  "i": 1882,
+  "w": "in the contrary state",
+  "rule": "R1",
+  "why": "εἰς τὴν ἐναντίαν ἕξιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a35",
+  "i": 1932,
+  "w": "regain his sight; the",
+  "rule": "R7",
+  "why": "R1 at 'The man' (1924, τις): own 3 (The man, does), earlier 5 (who has become blind, not): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b1",
+  "i": 1967,
+  "w": "manifestly to a class",
+  "rule": "R3",
+  "why": "1960 + round(8/15 x 14) = 1967",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b5",
+  "i": 2007,
+  "w": "of correlatives, nor in",
+  "rule": "R2",
+  "why": "more earlier words than own follow (12 to 10), but only one own word (Health) stands in the next sentence: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b10",
+  "i": 2075,
+  "w": "'blindness'. In short, where",
+  "rule": "R2",
+  "why": "τυφλότης closes the sentence; no earlier words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b15",
+  "i": 2144,
+  "w": "but not even of",
+  "rule": "R7",
+  "why": "R1 at 'is the contrary' (2137): own 3, earlier 4 (of 'Socrates is well'): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b20",
+  "i": 2209,
+  "w": "In the case of",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b25",
+  "i": 2295,
+  "w": "able to acquire the",
+  "rule": "R1",
+  "why": "πέφυκεν ἔχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b30",
+  "i": 2340,
+  "w": "of the two propositions",
+  "rule": "R4",
+  "why": "the rest of the line (manifestly, if Socrates exists) stands before its opening ('Socrates is not ill'): 2334 + round(4/24 x 33 = 5.5) = 2340",
+  "free": false,
+  "objection": {
+   "i": 2335,
+   "w": "manifestly, if Socrates exists",
+   "why": "the fraction splits 'one of the two', the next line's English; the line's own words begin at 'manifestly'"
+  },
+  "moved": true
+ },
+ {
+  "n": "13b35",
+  "i": 2401,
+  "w": "are opposite in the",
+  "rule": "R2",
+  "why": "ἀντίκειται is the whole line; no own words follow",
+  "free": false,
+  "objection": null,
+  "moved": true
+ }
+]

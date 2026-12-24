@@ -1,0 +1,371 @@
+[
+ {
+  "n": "25b35",
+  "i": 96,
+  "w": "I call that term",
+  "rule": "R7",
+  "why": "opens on 'by a perfect'; own 1 (perfect), earlier 3 (by a ... syllogism, the preposition and article going with the noun): moves to the new sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "26a15",
+  "i": 381,
+  "w": "a syllogism is possible",
+  "rule": "R1",
+  "why": "own 2 (a syllogism), earlier 2 (is possible = ὄντος): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "26b5",
+  "i": 755,
+  "w": "all C is B",
+  "rule": "R1",
+  "why": "own 2 (all, is), earlier 0 (C and B are supplied; even if counted, a tie): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "27b25",
+  "i": 951,
+  "w": "let M belong to",
+  "rule": "R6",
+  "why": "R1 gives 'to all N', the clause opens on ὑπαρχέτω (let ... belong); own 3 (let, belong, all), earlier 3 (M, to N): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "27b35",
+  "i": 1091,
+  "w": "the premisses are similar",
+  "rule": "R1",
+  "why": "own 3 (the premisses are), earlier 3 (similar in form = ὁμοιοσχήμονες): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "29a25",
+  "i": 71,
+  "w": "for if the premisses",
+  "rule": "R6",
+  "why": "'for' is the line's γάρ and opens the clause; own 3 (for, the premisses), earlier 2 (are converted), 'if' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "29b30",
+  "i": 11,
+  "w": "or may belong to",
+  "rule": "R1",
+  "why": "own 3 (or may belong), earlier 0 ('to something else' is supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "31a15",
+  "i": 565,
+  "w": "which were used in",
+  "rule": "R1",
+  "why": "own 1 (which = οἵπερ), earlier 0 ('were used' is supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "32a35",
+  "i": 275,
+  "w": "'it is possible for",
+  "rule": "R1",
+  "why": "the quoted phrase renders τὸ τινί, its verb supplied; own 5 (to some, into, not, some), earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "34a15",
+  "i": 352,
+  "w": "we speak of the",
+  "rule": "R7",
+  "why": "opens on 'other' (ἄλλως); own 1 (other), earlier 3 (spheres in which = ὁσαχῶς): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "35a20",
+  "i": 1411,
+  "w": "we shall again have",
+  "rule": "R1",
+  "why": "own 2 (we shall, with have = ἔσται), earlier 1 (again = πάλιν): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "35b30",
+  "i": 61,
+  "w": "necessary the conclusion will",
+  "rule": "R1",
+  "why": "own 1 (necessary), earlier 0 ('the conclusion will be' is supplied; ἔσται has its English in the clause before): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "36b5",
+  "i": 700,
+  "w": "the major premiss is",
+  "rule": "R1",
+  "why": "own 3 (the major premiss), earlier 3 at most (is particular, necessary), 'and' supplied: a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "38a15",
+  "i": 16,
+  "w": "a syllogistic conclusion can",
+  "rule": "R1",
+  "why": "own 3 (a syllogistic conclusion), earlier 3 (can be drawn = ἔσται): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "38a25",
+  "i": 148,
+  "w": "may belong to all",
+  "rule": "R1",
+  "why": "own 2 (may belong = ἐνδέχεσθαι), earlier 2 (to all = παντί): a tie, stays; R5 fails, too few words to come",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "47a40",
+  "i": 519,
+  "w": "should be found in",
+  "rule": "R1",
+  "why": "own 3 (should be found), earlier 3 (in both premisses): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "48b40",
+  "i": 600,
+  "w": "we state this universally",
+  "rule": "R1",
+  "why": "own 3 (we state, universally), earlier 3 (this, without qualification = τοῦτο, ἁπλῶς): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "50b25",
+  "i": 232,
+  "w": "to no C for",
+  "rule": "R1",
+  "why": "own 2 (to no = the dative οὐδενί), earlier 1 (C): stays; R5 fails, too few words to come",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "53b30",
+  "i": 361,
+  "w": "it does not matter",
+  "rule": "R1",
+  "why": "own 8 (it does not matter which of the two = ὁποτερασοῦν), earlier 2 at most (is false): stays; R5 fails, the words are the line's own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "54a10",
+  "i": 678,
+  "w": "of the Cs since",
+  "rule": "R7",
+  "why": "opens on 'belonged'; own 1 (belonged), earlier 2 (to none = οὐδενί): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b15",
+  "i": 138,
+  "w": "to all B and",
+  "rule": "R1",
+  "why": "own 2 (to all = the dative παντί), earlier 1 (B): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b35",
+  "i": 389,
+  "w": "but to no pitch",
+  "rule": "R1",
+  "why": "own 3 (but to no), earlier 1 (pitch): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b40",
+  "i": 452,
+  "w": "should belong to some",
+  "rule": "R1",
+  "why": "own 3 (should belong, some = τινί for both), earlier 3 (to B, and): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "56a15",
+  "i": 651,
+  "w": "to some white things",
+  "rule": "R1",
+  "why": "own 2 (to some = the dative τινί), earlier 2 (white things = λευκῷ): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "59b5",
+  "i": 51,
+  "w": "the other premiss should",
+  "rule": "R1",
+  "why": "own 3 (the other premiss = τὴν λοιπήν), earlier 3 (should be destroyed): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "60a35",
+  "i": 284,
+  "w": "but if the conclusion",
+  "rule": "R6",
+  "why": "the 'but if' clause expands ἀντικειμένως δ'; own 6 (but, into its contradictory, both premisses), earlier 0 (the rest is repeated by the translator, so supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62a5",
+  "i": 936,
+  "w": "the impossible does not",
+  "rule": "R1",
+  "why": "own 4 (the impossible, does result), earlier 4 (not, from the hypothesis): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62a30",
+  "i": 120,
+  "w": "the problem in hand",
+  "rule": "R1",
+  "why": "own 4 (the problem in hand), earlier 3 (is not proved): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "64a5",
+  "i": 263,
+  "w": "after taking 'every science",
+  "rule": "R1",
+  "why": "own 2 (after taking = λαβών), earlier 2 (every science = πᾶσαν): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "64b25",
+  "i": 995,
+  "w": "or we must argue",
+  "rule": "R1",
+  "why": "own 1 (or), earlier 0 ('we must argue' is supplied; δεῖ has its English at 956): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "66a10",
+  "i": 683,
+  "w": "the impossibility would result",
+  "rule": "R1",
+  "why": "own 2 (the impossibility), earlier 2 (would result = συμβαίνειν): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "66a40",
+  "i": 208,
+  "w": "whether D belongs to",
+  "rule": "R1",
+  "why": "the translator puts ἀλλ' εἰ τὸ Δ τῷ Ε before the rest of the earlier line; own 4 (whether D, to E), earlier 4 (instead of, whether B), 'asking' and 'belongs' supplied, 'to' going with C: a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "67a35",
+  "i": 875,
+  "w": "to C e g",
+  "rule": "R7",
+  "why": "opens on 'A'; own 1 (A), earlier 3 (does not belong = μὴ ὑπάρχειν): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "68a40",
+  "i": 775,
+  "w": "his love would prefer",
+  "rule": "R1",
+  "why": "own 2 (his love), earlier 2 (would prefer = ἕλοιτο): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "68b5",
+  "i": 860,
+  "w": "it is most dependent",
+  "rule": "R1",
+  "why": "own 1 (most), earlier 0 ('it is' and 'dependent' are supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "68b35",
+  "i": 325,
+  "w": "the major to belong",
+  "rule": "R1",
+  "why": "own 5 (the major, to the middle), earlier 5 (by means of the third), 'to belong' supplied: a tie, stays; R5 fails, only 5 such words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b5",
+  "i": 69,
+  "w": "can be proved only",
+  "rule": "R1",
+  "why": "own 4 (can be proved only), earlier 4 at most (in the first and): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b10",
+  "i": 133,
+  "w": "science the objection may",
+  "rule": "R7",
+  "why": "opens on 'contraries'; own 2 (contraries, of with science), earlier 3 (are, a single = εἶναι, μίαν), 'subjects' supplied: moves; but if 'a' goes with 'science' it is own 3, earlier 2 and stays: 133 or 127",
+  "settled": false,
+  "better": null
+ },
+ {
+  "n": "69b25",
+  "i": 362,
+  "w": "of his opponent's premiss",
+  "rule": "R1",
+  "why": "own 2 (of, premiss; 'his opponent's' supplied), earlier 2 (is universal): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b35",
+  "i": 492,
+  "w": "can be made clear",
+  "rule": "R1",
+  "why": "own 4 (can be made clear), earlier 3 (by other premisses), 'only' supplied: stays; R5 fails, too few words to come",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "70a15",
+  "i": 164,
+  "w": "for to have milk",
+  "rule": "R1",
+  "why": "own 4 (for to have milk), earlier 3 (the middle term), 'is' supplied: stays",
+  "settled": true,
+  "better": null
+ }
+]

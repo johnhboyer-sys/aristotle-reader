@@ -1,0 +1,556 @@
+[
+ {
+  "n": "71a1",
+  "i": 0,
+  "w": "All instruction given",
+  "rule": "R3",
+  "why": "column start, count 0/10",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a25",
+  "i": 348,
+  "w": "or before he actually",
+  "rule": "R1",
+  "why": "ἢ λαβεῖν συλλογισμόν = or before he actually drew a conclusion; words after are own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b5",
+  "i": 594,
+  "w": "or 'every rectilinear figure",
+  "rule": "R1",
+  "why": "ἢ ὃ σὺ οἶδας εὐθύγραμμον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b10",
+  "i": 16,
+  "w": "in the accidental way",
+  "rule": "R1",
+  "why": "σοφιστικὸν τρόπον κατὰ συμβεβηκός = in the accidental way in which the sophist knows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a10",
+  "i": 534,
+  "w": "it assumes either part",
+  "rule": "R6",
+  "why": "λαμβάνουσα ὁποτερονοῦν ὁμοίως; clause start after 'dialectical,'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b25",
+  "i": 311,
+  "w": "so circular demonstration is",
+  "rule": "R6",
+  "why": "κύκλῳ ... ἀδύνατον ἀποδείκνυσθαι stands after the English of 72b26-28; clause start",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "73a20",
+  "i": 769,
+  "w": "everything can be demonstrated",
+  "rule": "R1",
+  "why": "πάντων = everything; 'therefore' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a35",
+  "i": 225,
+  "w": "in its essential nature",
+  "rule": "R1",
+  "why": "τῷ τί ἐστιν, with the preposition that opens the phrase",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b5",
+  "i": 365,
+  "w": "e g musical or",
+  "rule": "R1",
+  "why": "οἷον τὸ μουσικόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a20",
+  "i": 293,
+  "w": "of them all by",
+  "rule": "R1",
+  "why": "κατὰ πάντων; 'could' is ἐνδεχόμενον of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75a15",
+  "i": 703,
+  "w": "Either he will mistake",
+  "rule": "R1",
+  "why": "ἀλλ' ἢ = Either",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75a25",
+  "i": 855,
+  "w": "one's conclusion The solution",
+  "rule": "R2",
+  "why": "συμπέρασμα closes the previous sentence, no earlier English after it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b25",
+  "i": 47,
+  "w": "The proof can only",
+  "rule": "R7",
+  "why": "from 'by strictly' own 2, earlier 5 or more (scientific knowledge, in perishable things): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77b20",
+  "i": 346,
+  "w": "or is it formal",
+  "rule": "R7",
+  "why": "from 'one constructed' own 2, earlier 7 (from premisses opposite to the true premisses): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "78a5",
+  "i": 716,
+  "w": "Sometimes no doubt it",
+  "rule": "R7",
+  "why": "from 'proportion' own 1, earlier 7 (is attributable to fire in its motion): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "78a20",
+  "i": 911,
+  "w": "of C Next let",
+  "rule": "R2",
+  "why": "τοῦ Γ closes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "79b10",
+  "i": 210,
+  "w": "and if G-a term",
+  "rule": "R6",
+  "why": "the clause 'and if G ... is the genus of A' is δ' Α ἐν ὅλῳ ἐστὶ τῷ Θ; back to its start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a30",
+  "i": 638,
+  "w": "for A may very",
+  "rule": "R1",
+  "why": "γὰρ κωλύει τὸ Α, stepping back over 'for'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b15",
+  "i": 59,
+  "w": "these are the fundamentals",
+  "rule": "R1",
+  "why": "αὗταί εἰσι comes first; own 2, earlier 4, but fewer than three own words would follow, so R7 fails",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b20",
+  "i": 129,
+  "w": "our inference is based",
+  "rule": "R1",
+  "why": "γίνεται ὁ συλλογισμός stands first; own 4, earlier 2 (on premisses): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b1",
+  "i": 46,
+  "w": "itself attributable to a",
+  "rule": "R3",
+  "why": "column: 19 + round(21/49 x 64) = 46",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b25",
+  "i": 400,
+  "w": "In the first and",
+  "rule": "R1",
+  "why": "ἐκείνως = in the first and second figures",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "83a5",
+  "i": 97,
+  "w": "I affirm 'the white",
+  "rule": "R1",
+  "why": "φῶ τὸ λευκόν; 'When' is ὅταν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "83b15",
+  "i": 760,
+  "w": "or else is an",
+  "rule": "R1",
+  "why": "ἢ τὰ ἐν τῇ οὐσίᾳ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "83b25",
+  "i": 935,
+  "w": "nor the descending series",
+  "rule": "R4",
+  "why": "ἓν καθ' ἑνός comes after the rest of the line: 927 + round(4/14 x 27) = 935",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "84a15",
+  "i": 1348,
+  "w": "though it is number's",
+  "rule": "R1",
+  "why": "ὃ ὑπάρχει μὲν ἀριθμῷ, second part of the run",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "84b15",
+  "i": 215,
+  "w": "within one subject genus",
+  "rule": "R1",
+  "why": "τῷ αὐτῷ γένει, after the English of εἴπερ ... κοινόν in 84b16",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "85a15",
+  "i": 17,
+  "w": "which form is the",
+  "rule": "R2",
+  "why": "ποτέρα βελτίων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "85b1",
+  "i": 356,
+  "w": "proportionate apart from all",
+  "rule": "R3",
+  "why": "column: 237 + round(96/100 x 124) = 356",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "86b20",
+  "i": 352,
+  "w": "is affirmatively related to",
+  "rule": "R1",
+  "why": "τοῦ Β κατηγορικόν; 'while D' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "86b25",
+  "i": 411,
+  "w": "in a negative syllogism",
+  "rule": "R1",
+  "why": "τοῦ δὲ στερητικοῦ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b1",
+  "i": 53,
+  "w": "the one science from",
+  "rule": "R3",
+  "why": "column: 34 + round(12/17 x 27) = 53",
+  "free": false,
+  "objection": {
+   "i": 48,
+   "w": "nor are derived those",
+   "why": "the fraction falls inside 'those of the one science'; the line's μήθ' ἅτεραι begins at 'nor'"
+  }
+ },
+ {
+  "n": "87b15",
+  "i": 145,
+  "w": "is predicable of the",
+  "rule": "R1",
+  "why": "κατὰ μηδετέρου λέγεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a20",
+  "i": 21,
+  "w": "syllogisms are true and",
+  "rule": "R1",
+  "why": "εἰσι τῶν συλλογισμῶν; 'Some' is οἱ μέν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89a5",
+  "i": 156,
+  "w": "This view also fits",
+  "rule": "R2",
+  "why": "οὕτω = This view; own 2, earlier 2 (also fits): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89b30",
+  "i": 149,
+  "w": "when we know that",
+  "rule": "R1",
+  "why": "εἰδότες = when we know",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "90b15",
+  "i": 266,
+  "w": "essential attribute or accident-did",
+  "rule": "R1",
+  "why": "τῶν καθ' αὑτὸ ὑπαρχόντων comes first; only ἔγνωμεν is late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "91a10",
+  "i": 709,
+  "w": "definition and demonstration are",
+  "rule": "R1",
+  "why": "ὁρισμὸς καὶ ἀπόδειξις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "91a12",
+  "i": 0,
+  "w": "So much then for",
+  "rule": "R1",
+  "why": "Ταῦτα μὲν οὖν, chapter start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "91a30",
+  "i": 296,
+  "w": "But this premiss will",
+  "rule": "R6",
+  "why": "τοῦτο δ' ἔσται, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "91b25",
+  "i": 174,
+  "w": "should not the whole",
+  "rule": "R1",
+  "why": "κωλύει = should not; 'For why' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92a15",
+  "i": 140,
+  "w": "against a doubt as",
+  "rule": "R1",
+  "why": "τὸν ἀμφισβητοῦντα, with its preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b5",
+  "i": 116,
+  "w": "what human-or any other-nature",
+  "rule": "R1",
+  "why": "τί ἐστιν ἄνθρωπος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b15",
+  "i": 265,
+  "w": "and this is the",
+  "rule": "R7",
+  "why": "from 'the being' own 2, earlier 6 (as fact is matter for demonstration): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b30",
+  "i": 661,
+  "w": "assuming that light does",
+  "rule": "R1",
+  "why": "εἴπερ φῶς γίνεται, second part of the run",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "95a1",
+  "i": 775,
+  "w": "a thing's natural tendency",
+  "rule": "R3",
+  "why": "column: 769 + round(5/30 x 37) = 775",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "95a15",
+  "i": 80,
+  "w": "the earth intervened is",
+  "rule": "R2",
+  "why": "ἡ γῆ; own 2, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "96a15",
+  "i": 1261,
+  "w": "since to hold in",
+  "rule": "R6",
+  "why": "τοῦτο γάρ ἐστι τὸ καθόλου, τὸ ἐπὶ παντί; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "96a20",
+  "i": 4,
+  "w": "how essential nature is",
+  "rule": "R1",
+  "why": "Πῶς τὸ τί ἐστιν; the words before are εἴρηται πρότερον of 96a21-22",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "We have already explained",
+   "why": "R1 passes over the four opening words of the chapter"
+  }
+ },
+ {
+  "n": "96b1",
+  "i": 288,
+  "w": "dyad also as well",
+  "rule": "R3",
+  "why": "column: 271 + round(10/19 x 32) = 288",
+  "free": false,
+  "objection": {
+   "i": 284,
+   "w": "the last to the",
+   "why": "the fraction falls inside 'to the dyad'; the line's τὸ δὲ τελευταῖον begins at 'the last'"
+  }
+ },
+ {
+  "n": "96b5",
+  "i": 356,
+  "w": "triad will thus possess",
+  "rule": "R7",
+  "why": "from 'the attributes which we select' own 5, earlier over 20 (to 'essential nature'): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "96b20",
+  "i": 558,
+  "w": "quantity or quality for",
+  "rule": "R1",
+  "why": "ποσῶν ἢ τῶν ποιῶν, second part of the run",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97a15",
+  "i": 1033,
+  "w": "that the two sides",
+  "rule": "R1",
+  "why": "ὅτι πᾶν ἐμπίπτει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97b5",
+  "i": 1486,
+  "w": "are all included because",
+  "rule": "R2",
+  "why": "ἔχονται = are included; own 1, earlier 1 (all): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "98a5",
+  "i": 54,
+  "w": "we next lay down",
+  "rule": "R6",
+  "why": "πάλιν = next, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "98a35",
+  "i": 0,
+  "w": "The question might be",
+  "rule": "R6",
+  "why": "ἀπορήσειε ἄν τις is the same line, clause and chapter start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "98b25",
+  "i": 363,
+  "w": "On the other hand",
+  "rule": "R1",
+  "why": "Ἢ = On the other hand",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "98b30",
+  "i": 456,
+  "w": "that of the effect",
+  "rule": "R1",
+  "why": "τὸ πρᾶγμα ὑπάρχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "99a1",
+  "i": 0,
+  "w": "Can the cause of",
+  "rule": "R3",
+  "why": "column start, count 0/15",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "99a30",
+  "i": 457,
+  "w": "If an explanation in",
+  "rule": "R6",
+  "why": "ζητοῦσι ... ἀποδώσει is the same line; clause start",
+  "free": false,
+  "objection": null
+ }
+]

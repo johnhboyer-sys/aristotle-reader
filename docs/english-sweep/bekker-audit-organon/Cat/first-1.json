@@ -1,0 +1,6849 @@
+[
+{
+"n": "1a1",
+"a": {
+"n": "1a1",
+"i": 0,
+"w": "Things are said to",
+"rule": "R3",
+"why": "column's first line, fraction 0/22",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1a1",
+"i": 0,
+"w": "Things are said to",
+"rule": "R3",
+"why": "column's first line, fraction 0/22 gives the first word",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1,
+"by": "R3",
+"now": 0,
+"john": null
+},
+{
+"n": "1a5",
+"a": {
+"n": "1a5",
+"i": 65,
+"w": "any one define in",
+"rule": "R1",
+"why": "τις ἀποδιδῷ; 'For should' is ἐὰν γάρ of 1a4",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1a5",
+"i": 65,
+"w": "any one define in",
+"rule": "R1",
+"why": "ἀποδιδῷ τις = any one define; 'For should' is the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 65,
+"by": "R1",
+"now": 63,
+"john": null
+},
+{
+"n": "1a10",
+"a": {
+"n": "1a10",
+"i": 137,
+"w": "is the same in",
+"rule": "R2",
+"why": "ὁ αὐτός closes the sentence; 'the definition' is λόγος of 1a9; fewer than 8 earlier words follow, so no R5",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1a10",
+"i": 137,
+"w": "is the same in",
+"rule": "R2",
+"why": "ὁ αὐτός = is the same; 'definition' renders λόγος of the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 137,
+"by": "R6",
+"now": 137,
+"john": null
+},
+{
+"n": "1a15",
+"a": {
+"n": "1a15",
+"i": 202,
+"w": "the courageous man from",
+"rule": "R1",
+"why": "ὁ ἀνδρεῖος comes first in the English; own 3, earlier 2 (from the): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1a15",
+"i": 202,
+"w": "the courageous man from",
+"rule": "R1",
+"why": "ὁ ἀνδρεῖος is the earliest English of the line; own 3, earlier 2: stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 202,
+"by": "R1",
+"now": 203,
+"john": null
+},
+{
+"n": "1a20",
+"a": {
+"n": "1a20",
+"i": 29,
+"w": "Of things themselves some",
+"rule": "R1",
+"why": "Τῶν ὄντων opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1a20",
+"i": 29,
+"w": "Of things themselves some",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 29,
+"by": "R1",
+"now": 29,
+"john": null
+},
+{
+"n": "1a25",
+"a": {
+"n": "1a25",
+"i": 78,
+"w": "but being incapable of",
+"rule": "R7",
+"why": "opens on 'present' (70, ὑπάρχον): own 3 (present, are present), earlier 5 (as parts, in a whole): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1a25",
+"i": 78,
+"w": "but being incapable of",
+"rule": "R7",
+"why": "opens on 'present' (70); own 3 (present, are present), earlier 5 (as parts, in a whole): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 78,
+"by": "R7",
+"now": 78,
+"john": null
+},
+{
+"n": "1b1",
+"a": {
+"n": "1b1",
+"i": 153,
+"w": "of a subject and",
+"rule": "R3",
+"why": "A=147, B=174, 5/25 of 28 = 5.6, so 6",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1b1",
+"i": 153,
+"w": "of a subject and",
+"rule": "R3",
+"why": "A 147, B 174, 5/25 of 28 words = 6",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 157,
+"by": "R3",
+"now": 161,
+"john": null
+},
+{
+"n": "1b5",
+"a": {
+"n": "1b5",
+"i": 203,
+"w": "But to speak more",
+"rule": "R1",
+"why": "the parenthesis οὐδὲν γὰρ τῶν τοιούτων is left out of the English; it would stand after 'horse'",
+"free": true,
+"objection": null
+},
+"b": {
+"n": "1b5",
+"i": 203,
+"w": "But, to speak more",
+"rule": "R1",
+"why": "the parenthesis is left untranslated; the number goes where it would stand, after 'horse'",
+"free": true,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"free"
+],
+"rules": null,
+"by": null,
+"now": 203,
+"john": null
+},
+{
+"n": "1b10",
+"a": {
+"n": "1b10",
+"i": 0,
+"w": "When one thing is",
+"rule": "R1",
+"why": "Ὅταν opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1b10",
+"i": 0,
+"w": "When one thing is",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R1",
+"now": 0,
+"john": null
+},
+{
+"n": "1b15",
+"a": {
+"n": "1b15",
+"i": 46,
+"w": "for the individual man",
+"rule": "R1",
+"why": "ὁ γὰρ τὶς ἄνθρωπος opens the clause",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1b15",
+"i": 46,
+"w": "for the individual man",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 46,
+"by": "R1",
+"now": 46,
+"john": null
+},
+{
+"n": "1b20",
+"a": {
+"n": "1b20",
+"i": 99,
+"w": "One species of knowledge",
+"rule": "R1",
+"why": "ἐπιστήμη is the earliest of the first words; earlier only 'does not'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1b20",
+"i": 99,
+"w": "One species of knowledge",
+"rule": "R1",
+"why": "ἐπιστήμη ἐπιστήμης, among the first three words, comes first in English",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 99,
+"by": "R1",
+"now": 111,
+"john": null
+},
+{
+"n": "1b25",
+"a": {
+"n": "1b25",
+"i": 0,
+"w": "Expressions which are in",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "1b25",
+"i": 0,
+"w": "Expressions which are in",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R1",
+"now": 0,
+"john": null
+},
+{
+"n": "2a1",
+"a": {
+"n": "2a1",
+"i": 55,
+"w": "under the category of",
+"rule": "R3",
+"why": "A=51, B=59, 3/7 of 9 = 3.9, so 4",
+"free": false,
+"objection": {
+"i": 51,
+"w": "'Double' 'half' 'greater' fall",
+"why": "the line's own words are 'Double', 'half', 'greater'; the fraction falls in the English of πρός τι, 1b29"
+}
+},
+"b": {
+"n": "2a1",
+"i": 55,
+"w": "under the category of",
+"rule": "R3",
+"why": "A 51, B 59, 3/7 of 9 words = 4",
+"free": false,
+"objection": {
+"i": 51,
+"w": "'Double', 'half', 'greater', fall",
+"why": "the fraction passes over the line's own opening words and falls in the English of πρός τι, the line before"
+}
+},
+"r3": 51,
+"gap": 0,
+"third": [],
+"rules": 52,
+"by": "R3",
+"now": 51,
+"john": null
+},
+{
+"n": "2a5",
+"a": {
+"n": "2a5",
+"i": 99,
+"w": "No one of these",
+"rule": "R6",
+"why": "R1 is 'of these terms' (101); the clause opens with 'No', οὐδεμιᾷ of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2a5",
+"i": 99,
+"w": "No one of these",
+"rule": "R6",
+"why": "τῶν εἰρημένων = of these terms; the clause opens on 'No' (οὐδεμιᾷ), same line",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 99,
+"by": "R6",
+"now": 99,
+"john": null
+},
+{
+"n": "2a10",
+"a": {
+"n": "2a10",
+"i": 146,
+"w": "such as 'man' 'white'",
+"rule": "R1",
+"why": "οἷον ἄνθρωπος; own 6, earlier 6 (cannot be either true or false): a tie stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2a10",
+"i": 146,
+"w": "such as 'man', 'white',",
+"rule": "R1",
+"why": "οἷον ἄνθρωπος; own 6, earlier 6: a tie, stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 146,
+"by": "R1",
+"now": 146,
+"john": null
+},
+{
+"n": "2a15",
+"a": {
+"n": "2a15",
+"i": 50,
+"w": "substances are included also",
+"rule": "R1",
+"why": "οὐσίαι ... ὑπάρχουσιν; 'the primary' is 2a14",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2a15",
+"i": 50,
+"w": "substances are included; also",
+"rule": "R1",
+"why": "οὐσίαι ὑπάρχουσιν; 'primary' is the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 50,
+"by": "R1",
+"now": 48,
+"john": null
+},
+{
+"n": "2a20",
+"a": {
+"n": "2a20",
+"i": 106,
+"w": "both the name and",
+"rule": "R1",
+"why": "first words are predicate, must, both (καί); 'both' is earliest",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2a20",
+"i": 106,
+"w": "both the name and",
+"rule": "R1",
+"why": "καὶ τοὔνομα stands first in English, before 'predicate must'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 108,
+"by": "R4",
+"now": 115,
+"john": null
+},
+{
+"n": "2a25",
+"a": {
+"n": "2a25",
+"i": 168,
+"w": "for the individual man",
+"rule": "R7",
+"why": "opens on 'will' (160): own 3 (will be predicated), earlier 5 (also, of the individual man): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2a25",
+"i": 168,
+"w": "for the individual man",
+"rule": "R7",
+"why": "opens on 'will be predicated' (160); own 3, earlier 5 (also, of the individual man): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 168,
+"by": "R7",
+"now": 168,
+"john": null
+},
+{
+"n": "2a30",
+"a": {
+"n": "2a30",
+"i": 238,
+"w": "in certain cases to",
+"rule": "R4",
+"why": "κατηγορεῖσθαι ('being used') comes after 'the definition is never predicable'; A=228, B=246, 7/14 of 19 = 9.5, so 10",
+"free": false,
+"objection": {
+"i": 228,
+"w": "Though however the definition",
+"why": "the fraction falls in ἐπ' ἐνίων of 2a29; most of this line, τὸν δὲ λόγον ἀδύνατον, is the clause set first in the sentence"
+}
+},
+"b": {
+"n": "2a30",
+"i": 238,
+"w": "in certain cases to",
+"rule": "R4",
+"why": "κατηγορεῖσθαι ('being used') comes after 'the definition is never predicable'; 7/14 of 19 words from 228 = 10",
+"free": false,
+"objection": {
+"i": 230,
+"w": "the definition is never",
+"why": "the fraction falls in the English of οὐδὲν κωλύει, the line before; most of the line's own English is here, set ahead of it"
+},
+"moved": true
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 238,
+"by": "R4",
+"now": 235,
+"john": [
+230
+]
+},
+{
+"n": "2a35",
+"a": {
+"n": "2a35",
+"i": 290,
+"w": "of a primary substance",
+"rule": "R1",
+"why": "τῶν πρώτων οὐσιῶν, with its 'of a'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2a35",
+"i": 290,
+"w": "of a primary substance",
+"rule": "R1",
+"why": "τῶν πρώτων οὐσιῶν with its preposition",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 294,
+"by": "R1",
+"now": 294,
+"john": null
+},
+{
+"n": "2b1",
+"a": {
+"n": "2b1",
+"i": 338,
+"w": "be predicated of the",
+"rule": "R3",
+"why": "A=310, B=345, 19/24 of 36 = 28.5, so 28",
+"free": false,
+"objection": {
+"i": 335,
+"w": "it could not be",
+"why": "the fraction splits the verb phrase; οὐδὲ κατὰ ἀνθρώπου ὅλως begins at 'it could not'"
+}
+},
+"b": {
+"n": "2b1",
+"i": 339,
+"w": "predicated of the species",
+"rule": "R3",
+"why": "A 310, B 345, 19/24 of 36 words = 28.5, rounded to 29",
+"free": false,
+"objection": {
+"i": 335,
+"w": "it could not be",
+"why": "the fraction falls inside the clause for οὐδὲ κατὰ ἀνθρώπου; its start is the better place"
+}
+},
+"r3": 335,
+"gap": 1,
+"third": [],
+"rules": 327,
+"by": "R3",
+"now": 346,
+"john": null
+},
+{
+"n": "2b5",
+"a": {
+"n": "2b5",
+"i": 388,
+"w": "or is present in",
+"rule": "R7",
+"why": "opens on 'predicated' (384): own 1, earlier 3 (of primary substances): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2b5",
+"i": 388,
+"w": "or is present in",
+"rule": "R7",
+"why": "opens on 'predicated' (384); own 1, earlier 3 (of primary substances): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 388,
+"by": "R7",
+"now": 393,
+"john": null
+},
+{
+"n": "2b10",
+"a": {
+"n": "2b10",
+"i": 456,
+"w": "by stating the species",
+"rule": "R7",
+"why": "opens on 'he would render' (442): own 3, earlier 6 or more (a more instructive, and one more proper): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2b10",
+"i": 456,
+"w": "by stating the species",
+"rule": "R7",
+"why": "opens on 'he would render' (442); own 3, earlier about 10 (more instructive, one more proper to the subject): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 456,
+"by": "R7",
+"now": 456,
+"john": null
+},
+{
+"n": "2b15",
+"a": {
+"n": "2b15",
+"i": 540,
+"w": "Moreover primary substances are",
+"rule": "R1",
+"why": "ἔτι αἱ πρῶται οὐσίαι opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2b15",
+"i": 540,
+"w": "Moreover, primary substances are",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 540,
+"by": "R1",
+"now": 540,
+"john": null
+},
+{
+"n": "2b20",
+"a": {
+"n": "2b20",
+"i": 607,
+"w": "since the genus is",
+"rule": "R7",
+"why": "opens on 'to the genus' (599): own 3, earlier 5 (as subject is to predicate, ὑπόκειται): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2b20",
+"i": 607,
+"w": "since the genus is",
+"rule": "R7",
+"why": "opens on 'to the genus' (599); own 3, earlier 5 (as subject is to predicate): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 607,
+"by": "R7",
+"now": 607,
+"john": null
+},
+{
+"n": "2b25",
+"a": {
+"n": "2b25",
+"i": 674,
+"w": "by stating the species",
+"rule": "R1",
+"why": "τὸν ἄνθρωπον ἀποδιδούς",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2b25",
+"i": 674,
+"w": "by stating the species",
+"rule": "R1",
+"why": "τὸν ἄνθρωπον ἀποδιδούς",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 674,
+"by": "R1",
+"now": 682,
+"john": null
+},
+{
+"n": "2b30",
+"a": {
+"n": "2b30",
+"i": 739,
+"w": "we concede to species",
+"rule": "R6",
+"why": "R1 is 'to species' (741); the clause opens with 'we concede', λέγονται of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2b30",
+"i": 739,
+"w": "we concede to species",
+"rule": "R6",
+"why": "τὰ εἴδη = to species; the clause opens on λέγονται (we concede), same line",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 739,
+"by": "R6",
+"now": 750,
+"john": null
+},
+{
+"n": "2b35",
+"a": {
+"n": "2b35",
+"i": 801,
+"w": "we state such as",
+"rule": "R1",
+"why": "ἀποδιδῷ τις; 'that' is ὅ τι of 2b34",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "2b35",
+"i": 801,
+"w": "we state, such as",
+"rule": "R1",
+"why": "ἀποδιδῷ τις; 'that' is ὅ τι of the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 801,
+"by": "R1",
+"now": 803,
+"john": null
+},
+{
+"n": "3a1",
+"a": {
+"n": "3a1",
+"i": 852,
+"w": "else Now the same",
+"rule": "R3",
+"why": "A=835, B=852, 12/13 of 18 = 16.6, so 17",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3a1",
+"i": 852,
+"w": "else. Now the same",
+"rule": "R3",
+"why": "A 835, B 852, 12/13 of 18 words = 17",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 852,
+"by": "R3",
+"now": 853,
+"john": null
+},
+{
+"n": "3a5",
+"a": {
+"n": "3a5",
+"i": 912,
+"w": "the predicate is applicable",
+"rule": "R6",
+"why": "R1 is 'also' (916); the clause opens with γραμματικὸν ἐρεῖς of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3a5",
+"i": 912,
+"w": "the predicate is applicable",
+"rule": "R6",
+"why": "the clause opens on γραμματικὸν ἐρεῖς, same line",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 912,
+"by": "R6",
+"now": 912,
+"john": null
+},
+{
+"n": "3a10",
+"a": {
+"n": "3a10",
+"i": 971,
+"w": "it is clear from",
+"rule": "R1",
+"why": "φανερόν with its 'it is'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3a10",
+"i": 971,
+"w": "it is clear from",
+"rule": "R1",
+"why": "φανερόν",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 971,
+"by": "R1",
+"now": 971,
+"john": null
+},
+{
+"n": "3a15",
+"a": {
+"n": "3a15",
+"i": 1030,
+"w": "him Again when a",
+"rule": "R2",
+"why": "τῷ τινὶ ἀνθρώπῳ closes the sentence; 'in' is ἐν of 3a14",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3a15",
+"i": 1029,
+"w": "in him. Again, when",
+"rule": "R2",
+"why": "τῷ τινὶ ἀνθρώπῳ closes the sentence before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [],
+"rules": 1029,
+"by": "R1",
+"now": 1031,
+"john": null
+},
+{
+"n": "3a20",
+"a": {
+"n": "3a20",
+"i": 1096,
+"w": "Thus substance cannot be",
+"rule": "R7",
+"why": "opens on 'and that of the genus' (1085): own 5, earlier 6 (with reference to the individual man): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3a20",
+"i": 1096,
+"w": "Thus substance cannot be",
+"rule": "R7",
+"why": "opens on 'and that of the genus' (1085); own 5, earlier 6 (with reference to the individual man): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1096,
+"by": "R7",
+"now": 1085,
+"john": null
+},
+{
+"n": "3a25",
+"a": {
+"n": "3a25",
+"i": 1146,
+"w": "Moreover the definition of",
+"rule": "R7",
+"why": "opens on 'they are' (1141): own 2, earlier 3 (not in man): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3a25",
+"i": 1146,
+"w": "Moreover, the definition of",
+"rule": "R7",
+"why": "opens on 'they are' (1141); own 2, earlier 3 (not in man): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1146,
+"by": "R7",
+"now": 1146,
+"john": null
+},
+{
+"n": "3a30",
+"a": {
+"n": "3a30",
+"i": 1220,
+"w": "lest we should have",
+"rule": "R7",
+"why": "opens on 'to be present in the whole' (1205): own 6, earlier 9 (as in a subject, should not make us apprehensive): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3a30",
+"i": 1220,
+"w": "lest we should have",
+"rule": "R7",
+"why": "opens on 'to be present' (1205); own 6, earlier 9 (as in a subject, should not make us apprehensive): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1197,
+"by": "R1",
+"now": 1220,
+"john": null
+},
+{
+"n": "3a35",
+"a": {
+"n": "3a35",
+"i": 1280,
+"w": "propositions have for their",
+"rule": "R1",
+"why": "κατηγορίαι; 'For all such' is 3a34",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3a35",
+"i": 1280,
+"w": "propositions have for their",
+"rule": "R1",
+"why": "κατηγορίαι",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1280,
+"by": "R1",
+"now": 1282,
+"john": null
+},
+{
+"n": "3b1",
+"a": {
+"n": "3b1",
+"i": 1334,
+"w": "Similarly the differentiae are",
+"rule": "R3",
+"why": "column's first line, fraction 0/14",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3b1",
+"i": 1334,
+"w": "Similarly the differentiae are",
+"rule": "R3",
+"why": "fraction 0/14 gives the sentence's first word",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 1346,
+"john": null
+},
+{
+"n": "3b5",
+"a": {
+"n": "3b5",
+"i": 1379,
+"w": "will be predicated also",
+"rule": "R7",
+"why": "opens on 'is predicated' (1374): own 2, earlier 3 (of the predicate): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3b5",
+"i": 1379,
+"w": "will be predicated also",
+"rule": "R7",
+"why": "opens on 'is predicated' (1374); own 2, earlier 3 (of the predicate): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1379,
+"by": "R7",
+"now": 1379,
+"john": [
+1379
+]
+},
+{
+"n": "3b10",
+"a": {
+"n": "3b10",
+"i": 1446,
+"w": "All substance appears to",
+"rule": "R1",
+"why": "Πᾶσα οὐσία opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3b10",
+"i": 1446,
+"w": "All substance appears to",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1446,
+"by": "R1",
+"now": 1446,
+"john": null
+},
+{
+"n": "3b15",
+"a": {
+"n": "3b15",
+"i": 1498,
+"w": "indicating that which is",
+"rule": "R5",
+"why": "three closing words ('man' or 'animal') pulled back before 17 earlier words; A=1471, B=1502, 17/20 of 32 = 27.2, so 27",
+"free": false,
+"objection": {
+"i": 1503,
+"w": "but the impression is",
+"why": "the fraction falls inside τόδε τι σημαίνειν of 3b14; this line's own οὐ μὴν ἀληθές begins at 'but'"
+}
+},
+"b": {
+"n": "3b15",
+"i": 1498,
+"w": "indicating that which is",
+"rule": "R5",
+"why": "three words close the sentence, 17 words of the line before follow; A 1471, B 1502, 17/20 of 32 words = 27",
+"free": false,
+"objection": {
+"i": 1503,
+"w": "but the impression is",
+"why": "the fraction falls inside the English of τόδε τι σημαίνειν, the line before; the line's next clause starts here"
+}
+},
+"r3": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 1498,
+"by": "R5",
+"now": 1503,
+"john": null
+},
+{
+"n": "3b20",
+"a": {
+"n": "3b20",
+"i": 1568,
+"w": "species and genus determine",
+"rule": "R1",
+"why": "εἶδος καὶ τὸ γένος; 'but' is τὸ δέ of 3b19",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3b20",
+"i": 1568,
+"w": "species and genus determine",
+"rule": "R1",
+"why": "εἶδος καὶ τὸ γένος",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1568,
+"by": "R1",
+"now": 1567,
+"john": null
+},
+{
+"n": "3b25",
+"a": {
+"n": "3b25",
+"i": 1634,
+"w": "What could be the",
+"rule": "R7",
+"why": "opens on 'has' (1631): own 1, earlier 2 (no contrary): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3b25",
+"i": 1634,
+"w": "What could be the",
+"rule": "R7",
+"why": "opens on 'has' (1631); own 1, earlier 2 (no contrary): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1634,
+"by": "R7",
+"now": 1634,
+"john": null
+},
+{
+"n": "3b30",
+"a": {
+"n": "3b30",
+"i": 1692,
+"w": "or of 'three cubits",
+"rule": "R7",
+"why": "opens on 'the contrary' (1686): own 2, earlier 4 (of 'two cubits long'): moves; 'three cubits long' has no Greek here",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3b30",
+"i": 1692,
+"w": "or of 'three cubits",
+"rule": "R7",
+"why": "opens on 'the contrary' (1686); own 2, earlier 4 (of two cubits long): moves",
+"free": false,
+"objection": {
+"i": 1697,
+"w": "or of 'ten', or",
+"why": "'or of three cubits long' has no Greek here and goes with 'two cubits long'; the line's own words resume at 'or of ten'"
+}
+},
+"r3": null,
+"gap": 0,
+"third": [
+"objection",
+"script elsewhere"
+],
+"rules": 1684,
+"by": "R1",
+"now": 1692,
+"john": null
+},
+{
+"n": "3b35",
+"a": {
+"n": "3b35",
+"i": 1757,
+"w": "for it has already",
+"rule": "R6",
+"why": "τοῦτο γὰρ εἴρηται, the whole clause is this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "3b35",
+"i": 1757,
+"w": "for it has already",
+"rule": "R1",
+"why": "τοῦτο γὰρ εἴρηται",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1757,
+"by": "R6",
+"now": 1757,
+"john": null
+},
+{
+"n": "4a1",
+"a": {
+"n": "4a1",
+"i": 1819,
+"w": "or less white than",
+"rule": "R3",
+"why": "A=1803, B=1843, 8/20 of 41 = 16.4, so 16",
+"free": false,
+"objection": {
+"i": 1812,
+"w": "that which is white",
+"why": "the fraction splits 'more or less'; τὸ λευκόν, the line's first words, is 'that which is white'"
+}
+},
+"b": {
+"n": "4a1",
+"i": 1819,
+"w": "or less white than",
+"rule": "R3",
+"why": "A 1803, B 1843, 8/20 of 41 words = 16",
+"free": false,
+"objection": {
+"i": 1812,
+"w": "that which is white",
+"why": "the fraction falls mid-phrase; τὸ λευκόν opens the line here"
+}
+},
+"r3": 1812,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 1844,
+"john": null
+},
+{
+"n": "4a5",
+"a": {
+"n": "4a5",
+"i": 1880,
+"w": "is said to be",
+"rule": "R6",
+"why": "R1 is 'warmer' (1884); the clause opens with λέγεται of this line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4a5",
+"i": 1880,
+"w": "is said to be",
+"rule": "R6",
+"why": "θερμόν = warmer; the clause opens on λέγεται, same line",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1880,
+"by": "R6",
+"now": 1884,
+"john": null
+},
+{
+"n": "4a10",
+"a": {
+"n": "4a10",
+"i": 1944,
+"w": "The most distinctive mark",
+"rule": "R1",
+"why": "Μάλιστα ἴδιον opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4a10",
+"i": 1944,
+"w": "The most distinctive mark",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1944,
+"by": "R1",
+"now": 1944,
+"john": null
+},
+{
+"n": "4a15",
+"a": {
+"n": "4a15",
+"i": 1995,
+"w": "white and black Nor",
+"rule": "R2",
+"why": "λευκὸν καὶ μέλαν; 'cannot be' is 4a14",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4a15",
+"i": 1995,
+"w": "white and black. Nor",
+"rule": "R2",
+"why": "λευκὸν καὶ μέλαν closes the clause before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1995,
+"by": "R1",
+"now": 1995,
+"john": null
+},
+{
+"n": "4a20",
+"a": {
+"n": "4a20",
+"i": 2047,
+"w": "at one time warm",
+"rule": "R7",
+"why": "opens on 'is' (2039): own 1, earlier 7 (at one time white, at another black): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4a20",
+"i": 2047,
+"w": "at one time warm,",
+"rule": "R7",
+"why": "opens on 'is' (2039); own 1, earlier 7 (at one time white, at another black): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 2039,
+"by": "R1",
+"now": 2047,
+"john": null
+},
+{
+"n": "4a25",
+"a": {
+"n": "4a25",
+"i": 2104,
+"w": "yet when the person",
+"rule": "R7",
+"why": "opens on 'he' (2099, τινα): own 1, earlier 4 (is sitting is true): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4a25",
+"i": 2104,
+"w": "yet, when the person",
+"rule": "R7",
+"why": "opens on 'he' (2099); own 1, earlier 4 (is sitting, is true): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2104,
+"by": "R7",
+"now": 2104,
+"john": null
+},
+{
+"n": "4a30",
+"a": {
+"n": "4a30",
+"i": 2170,
+"w": "It is by themselves",
+"rule": "R1",
+"why": "αὐτὰ μεταβάλλοντα, with the 'It is by' that opens it",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4a30",
+"i": 2170,
+"w": "It is by themselves",
+"rule": "R6",
+"why": "αὐτὰ μεταβάλλοντα = by themselves changing; back to the clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2170,
+"by": "R6",
+"now": 2170,
+"john": null
+},
+{
+"n": "4a35",
+"a": {
+"n": "4a35",
+"i": 2240,
+"w": "opinions themselves remain unaltered",
+"rule": "R1",
+"why": "δόξα; 'But statements and' is 4a34",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4a35",
+"i": 2240,
+"w": "opinions themselves remain unaltered",
+"rule": "R1",
+"why": "δόξα",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2240,
+"by": "R1",
+"now": 2237,
+"john": null
+},
+{
+"n": "4b1",
+"a": {
+"n": "4b1",
+"i": 2278,
+"w": "time true at another",
+"rule": "R3",
+"why": "A=2266, B=2285, 13/21 of 20 = 12.4, so 12",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4b1",
+"i": 2278,
+"w": "time true, at another",
+"rule": "R3",
+"why": "A 2266, B 2285, 13/21 of 20 words = 12",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 2296,
+"john": null
+},
+{
+"n": "4b5",
+"a": {
+"n": "4b5",
+"i": 2345,
+"w": "statements and opinions are",
+"rule": "R1",
+"why": "δόξαν καὶ τὸν λόγον, order turned round",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4b5",
+"i": 2345,
+"w": "statements and opinions are",
+"rule": "R1",
+"why": "δόξαν καὶ τὸν λόγον, order reversed in English",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2344,
+"by": "R1",
+"now": 2354,
+"john": null
+},
+{
+"n": "4b10",
+"a": {
+"n": "4b10",
+"i": 2395,
+"w": "and not on any",
+"rule": "R6",
+"why": "οὐ τῷ is 'not on'; the clause is all this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4b10",
+"i": 2396,
+"w": "not on any power",
+"rule": "R1",
+"why": "οὐ τῷ αὐτόν",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [],
+"rules": 2395,
+"by": "R1",
+"now": 2411,
+"john": null
+},
+{
+"n": "4b15",
+"a": {
+"n": "4b15",
+"i": 2481,
+"w": "whiteness or blackness It",
+"rule": "R7",
+"why": "opens on 'admits' (2474): own 1, earlier 4 (either disease or health): moves; three own words follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4b15",
+"i": 2481,
+"w": "whiteness or blackness. It",
+"rule": "R7",
+"why": "opens on 'admits' (2474); own 1, earlier 3 (disease or health): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2481,
+"by": "R7",
+"now": 2481,
+"john": null
+},
+{
+"n": "4b20",
+"a": {
+"n": "4b20",
+"i": 0,
+"w": "Quantity is either discrete",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4b20",
+"i": 0,
+"w": "Quantity is either discrete",
+"rule": "R1",
+"why": "line opens the chapter on 'Quantity'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R1",
+"now": 0,
+"john": null
+},
+{
+"n": "4b25",
+"a": {
+"n": "4b25",
+"i": 55,
+"w": "In the case of",
+"rule": "R6",
+"why": "'In the case of the parts of a number' renders the opening genitive; clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4b25",
+"i": 55,
+"w": "In the case of",
+"rule": "R1",
+"why": "the genitive phrase opens the sentence, 'In the case of the parts of a number'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 55,
+"by": "R1",
+"now": 55,
+"john": null
+},
+{
+"n": "4b30",
+"a": {
+"n": "4b30",
+"i": 105,
+"w": "would it ever be",
+"rule": "R1",
+"why": "ἔχοις λαβεῖν is 'would it ever be possible'; 'Nor, to generalize' is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4b30",
+"i": 105,
+"w": "would it ever be",
+"rule": "R1",
+"why": "'would it ever be possible' renders echois; 'Nor, to generalize' is the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 106,
+"by": "R1",
+"now": 102,
+"john": null
+},
+{
+"n": "4b35",
+"a": {
+"n": "4b35",
+"i": 162,
+"w": "which is vocal",
+"rule": "R2",
+"why": "γιγνόμενον is the 'is' of 'which is vocal'; own 1-2, earlier 1 (vocal): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "4b35",
+"i": 162,
+"w": "which is vocal",
+"rule": "R1",
+"why": "the participle gignomenon is 'which is'; own 2 (which is), earlier 1 (vocal): stays; R5 lacks 8 words between",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 162,
+"by": "R1",
+"now": 171,
+"john": null
+},
+{
+"n": "5a1",
+"a": {
+"n": "5a1",
+"i": 197,
+"w": "A line, on the",
+"rule": "R3",
+"why": "fraction 0/5: first word of the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5a1",
+"i": 197,
+"w": "A line, on",
+"rule": "R3",
+"why": "k=0, the sentence's first word",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 221,
+"john": null
+},
+{
+"n": "5a5",
+"a": {
+"n": "5a5",
+"i": 255,
+"w": "you can find a",
+"rule": "R1",
+"why": "ἔχοις ἂν λαβεῖν; up to 'parts' (5a6) own 6, earlier 4 (in the case of): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5a5",
+"i": 255,
+"w": "you can find a",
+"rule": "R1",
+"why": "echois an labein; own 6 (you can find a common boundary), earlier 4 (in the case of) before 'the parts' of the later line: stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 255,
+"by": "R1",
+"now": 270,
+"john": null
+},
+{
+"n": "5a10",
+"a": {
+"n": "5a10",
+"i": 312,
+"w": "and these have a",
+"rule": "R6",
+"why": "the relative ἃ is 'and these', the clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5a10",
+"i": 312,
+"w": "and these have a",
+"rule": "R6",
+"why": "the relative ha is 'and these', at the clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 312,
+"by": "R1",
+"now": 312,
+"john": null
+},
+{
+"n": "5a15",
+"a": {
+"n": "5a15",
+"i": 364,
+"w": "Quantities consist either of",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5a15",
+"i": 364,
+"w": "Quantities consist either of",
+"rule": "R1",
+"why": "sentence opening; eti is not rendered",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 364,
+"by": "R6",
+"now": 364,
+"john": null
+},
+{
+"n": "5a20",
+"a": {
+"n": "5a20",
+"i": 421,
+"w": "what sort of part",
+"rule": "R1",
+"why": "ποῖον μόριον; 'to' is πρὸς of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5a20",
+"i": 421,
+"w": "what sort of part",
+"rule": "R1",
+"why": "poion morion; the 'to' before it is pros of the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 421,
+"by": "R1",
+"now": 431,
+"john": [
+421
+]
+},
+{
+"n": "5a25",
+"a": {
+"n": "5a25",
+"i": 483,
+"w": "had a relative position",
+"rule": "R1",
+"why": "θέσιν τινὰ ἔχει",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5a25",
+"i": 483,
+"w": "had a relative position",
+"rule": "R1",
+"why": "thesin tina echei",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 483,
+"by": "R1",
+"now": 483,
+"john": null
+},
+{
+"n": "5a30",
+"a": {
+"n": "5a30",
+"i": 551,
+"w": "to another. Similarly with",
+"rule": "R2",
+"why": "τὸ δ' ὕστερον is 'to another'; χρόνου has no English of its own",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5a30",
+"i": 551,
+"w": "to another. Similarly with",
+"rule": "R1",
+"why": "to d' hysteron closes the sentence as 'to another'; R5 lacks 8 words between",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 551,
+"by": "R1",
+"now": 553,
+"john": null
+},
+{
+"n": "5a35",
+"a": {
+"n": "5a35",
+"i": 620,
+"w": "to retain it, so",
+"rule": "R2",
+"why": "λαβεῖν is 'to retain'; own 2, earlier 1 (it): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5a35",
+"i": 620,
+"w": "to retain it, so",
+"rule": "R1",
+"why": "labein is 'to retain'; own 2, earlier 1 (it): stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 620,
+"by": "R1",
+"now": 623,
+"john": null
+},
+{
+"n": "5b1",
+"a": {
+"n": "5b1",
+"i": 685,
+"w": "in mind some one",
+"rule": "R3",
+"why": "680 + round(3/32 x 57) = 685",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5b1",
+"i": 685,
+"w": "in mind some one",
+"rule": "R3",
+"why": "680 + round(3/32 x 57) = 685",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 748,
+"john": null
+},
+{
+"n": "5b5",
+"a": {
+"n": "5b5",
+"i": 751,
+"w": "any one explain how",
+"rule": "R1",
+"why": "τις is 'any one'; own 2, earlier 1 (explain): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5b5",
+"i": 751,
+"w": "any one explain how",
+"rule": "R1",
+"why": "tis is 'any one'; 'should' is ean of the line before; own 2, earlier 1 (explain): stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 751,
+"by": "R1",
+"now": 759,
+"john": null
+},
+{
+"n": "5b10",
+"a": {
+"n": "5b10",
+"i": 833,
+"w": "but, if at all",
+"rule": "R1",
+"why": "ἀλλ' εἰ ἄρα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5b10",
+"i": 833,
+"w": "but, if at all",
+"rule": "R1",
+"why": "all' ei ara",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 833,
+"by": "R1",
+"now": 833,
+"john": null
+},
+{
+"n": "5b15",
+"a": {
+"n": "5b15",
+"i": 881,
+"w": "A man might, indeed",
+"rule": "R1",
+"why": "φαίη τις; own 8 against earlier 3 (much, of little): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5b15",
+"i": 881,
+"w": "A man might, indeed",
+"rule": "R1",
+"why": "phaie tis; own 7 (a man might argue, was the contrary), earlier 4 (that much, of little): stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 881,
+"by": "R1",
+"now": 893,
+"john": null
+},
+{
+"n": "5b20",
+"a": {
+"n": "5b20",
+"i": 952,
+"w": "Thus there is a",
+"rule": "R1",
+"why": "the second τῶν ὁμογενῶν is untranslated ('others of its kind' renders the first, 5b19), so οὐκοῦν is the first word with English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5b20",
+"i": 952,
+"w": "Thus there is a",
+"rule": "R1",
+"why": "the repeated ton homogenon is not rendered again; oukoun is 'Thus'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 952,
+"by": "R1",
+"now": 952,
+"john": null
+},
+{
+"n": "5b25",
+"a": {
+"n": "5b25",
+"i": 1023,
+"w": "and a theatre few",
+"rule": "R7",
+"why": "the line opens on 'many', but own 1 (many), earlier 2 (in it): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5b25",
+"i": 1020,
+"w": "many in it, and",
+"rule": "R1",
+"why": "pollous is 'many'; 'in it' is supplied, repeating 'a house', so own 1, earlier 0: stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 3,
+"third": [
+"differ"
+],
+"rules": 1020,
+"by": "R1",
+"now": 1023,
+"john": null
+},
+{
+"n": "5b30",
+"a": {
+"n": "5b30",
+"i": 1079,
+"w": "Again, whether we define",
+"rule": "R1",
+"why": "ἔτι opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5b30",
+"i": 1079,
+"w": "Again, whether we define",
+"rule": "R1",
+"why": "eti opens the sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1079,
+"by": "R1",
+"now": 1079,
+"john": null
+},
+{
+"n": "5b35",
+"a": {
+"n": "5b35",
+"i": 1144,
+"w": "and that things will",
+"rule": "R1",
+"why": "καὶ αὐτὰ αὑτοῖς",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "5b35",
+"i": 1144,
+"w": "and that things will",
+"rule": "R1",
+"why": "kai auta hautois",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1144,
+"by": "R1",
+"now": 1144,
+"john": null
+},
+{
+"n": "6a1",
+"a": {
+"n": "6a1",
+"i": 1229,
+"w": "that nothing admits contrary",
+"rule": "R3",
+"why": "1220 + round(3/7 x 20) = 1229",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6a1",
+"i": 1229,
+"w": "that nothing admits contrary",
+"rule": "R3",
+"why": "1220 + round(3/7 x 20) = 1229",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1225,
+"by": "R3",
+"now": 1271,
+"john": null
+},
+{
+"n": "6a5",
+"a": {
+"n": "6a5",
+"i": 1292,
+"w": "they would themselves be",
+"rule": "R1",
+"why": "αὐτὰ δ' αὑτοῖς; 'Moreover' is καὶ of the line before and the if-clause is supplied",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6a5",
+"i": 1292,
+"w": "they would themselves be",
+"rule": "R1",
+"why": "auta is 'they ... themselves'; the if-clause before it is supplied",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1292,
+"by": "R1",
+"now": 1292,
+"john": null
+},
+{
+"n": "6a10",
+"a": {
+"n": "6a10",
+"i": 1351,
+"w": "though a man should",
+"rule": "R4",
+"why": "'not relative' comes after most of the line (a man should call these terms): 1333 + round(15/28 x 34) = 1351",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6a10",
+"i": 1351,
+"w": "though a man should",
+"rule": "R4",
+"why": "'not relative' comes after most of the line (a man should call these terms): 1333 + round(15/28 x 34) = 1351",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1358,
+"by": "R1",
+"now": 1349,
+"john": null
+},
+{
+"n": "6a15",
+"a": {
+"n": "6a15",
+"i": 1414,
+"w": "farther from the extremities",
+"rule": "R1",
+"why": "διάστασιν is in 'farther'; only μέσῳ comes late, and the fraction gives the same word",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6a15",
+"i": 1414,
+"w": "farther from the extremities",
+"rule": "R1",
+"why": "diastasin pros is 'farther from'; only meso comes late (centre)",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1414,
+"by": "R4",
+"now": 1427,
+"john": [
+1414
+]
+},
+{
+"n": "6a20",
+"a": {
+"n": "6a20",
+"i": 1470,
+"w": "of variation of degree",
+"rule": "R2",
+"why": "ἧττον is folded into 'of variation of degree', which counts as own",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6a20",
+"i": 1470,
+"w": "of variation of degree",
+"rule": "R1",
+"why": "hetton shares 'variation of degree' with mallon of the line before, so the words are own as well: stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1473,
+"by": "R1",
+"now": 1474,
+"john": null
+},
+{
+"n": "6a25",
+"a": {
+"n": "6a25",
+"i": 1557,
+"w": "The category of quantity",
+"rule": "R1",
+"why": "τὸ ποσὸν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6a25",
+"i": 1557,
+"w": "The category of quantity",
+"rule": "R1",
+"why": "to poson; 'therefore' alone is earlier",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1557,
+"by": "R1",
+"now": 1557,
+"john": null
+},
+{
+"n": "6a30",
+"a": {
+"n": "6a30",
+"i": 1628,
+"w": "that have been mentioned",
+"rule": "R7",
+"why": "ἕκαστον is 'all', but own 1 (all), earlier 4 (those kinds of quantity): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6a30",
+"i": 1623,
+"w": "all those kinds of",
+"rule": "R1",
+"why": "hekaston is 'all', the earliest of the line's first words; 'as indeed' is the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 5,
+"third": [
+"differ"
+],
+"rules": 1625,
+"by": "R4",
+"now": 1584,
+"john": null
+},
+{
+"n": "6a35",
+"a": {
+"n": "6a35",
+"i": 1683,
+"w": "it is the distinctive",
+"rule": "R1",
+"why": "ἂν εἴη ἴδιον; own 5, earlier 2 (of quantity): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6a35",
+"i": 1683,
+"w": "it is the distinctive",
+"rule": "R1",
+"why": "an eie idion; own 5, earlier 2 (of quantity): stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1683,
+"by": "R1",
+"now": 1682,
+"john": null
+},
+{
+"n": "6b1",
+"a": {
+"n": "6b1",
+"i": 61,
+"w": "double of something else",
+"rule": "R3",
+"why": "20/24 of words 27-67 (41 words) = 34",
+"free": false,
+"objection": {
+"i": 57,
+"w": "for it is the",
+"why": "the fraction falls inside the clause that renders the line's opening; 'for it is' is the line's own γὰρ clause"
+}
+},
+"b": {
+"n": "6b1",
+"i": 61,
+"w": "double of something else",
+"rule": "R3",
+"why": "20/24 of words 27-67 gives +34",
+"free": false,
+"objection": {
+"i": 57,
+"w": "for it is the",
+"why": "the line's clause τινὸς γὰρ διπλάσιον begins at 'for'; the fraction falls inside it"
+}
+},
+"r3": 57,
+"gap": 0,
+"third": [],
+"rules": 61,
+"by": "R3",
+"now": 57,
+"john": null
+},
+{
+"n": "6b5",
+"a": {
+"n": "6b5",
+"i": 109,
+"w": "a habit is a",
+"rule": "R1",
+"why": "ἕξις τινὸς ἕξις = 'a habit is a habit'; γάρ skipped",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6b5",
+"i": 108,
+"w": "Thus, a habit is",
+"rule": "R1",
+"why": "Thus = γάρ, a habit = ἕξις, the line's opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [],
+"rules": 109,
+"by": "R6",
+"now": 108,
+"john": null
+},
+{
+"n": "6b10",
+"a": {
+"n": "6b10",
+"i": 200,
+"w": "and all other such",
+"rule": "R7",
+"why": "λέγεται = 'is called'/'must be', own 2; then 'similar to something else' is the earlier line's, 4: moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6b10",
+"i": 200,
+"w": "and all other such",
+"rule": "R7",
+"why": "λέγεται is 'is called' (191); own 2-4, earlier 5-7 (similar ... similar to something else): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 200,
+"by": "R7",
+"now": 200,
+"john": null
+},
+{
+"n": "6b15",
+"a": {
+"n": "6b15",
+"i": 249,
+"w": "It is possible for",
+"rule": "R1",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6b15",
+"i": 249,
+"w": "It is possible for",
+"rule": "R1",
+"why": "line opens the sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 249,
+"by": "R1",
+"now": 249,
+"john": null
+},
+{
+"n": "6b20",
+"a": {
+"n": "6b20",
+"i": 298,
+"w": "relatives can admit of",
+"rule": "R1",
+"why": "ἧττον, ἐπιδέχεσθαι, τὰ πρός τι: the earliest in English is 'relatives'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6b20",
+"i": 299,
+"w": "can admit of variation",
+"rule": "R1",
+"why": "ἐπιδέχεσθαι; 'variation of degree' is shared with the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [],
+"rules": 299,
+"by": "R4",
+"now": 305,
+"john": null
+},
+{
+"n": "6b25",
+"a": {
+"n": "6b25",
+"i": 349,
+"w": "that admits of variation",
+"rule": "R1",
+"why": "ἐπιδέχεται = 'admits', back over 'that'; five words close the sentence, so no R5",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6b25",
+"i": 349,
+"w": "that admits of variation",
+"rule": "R1",
+"why": "ἐπιδέχεται = admits, back over 'that'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 349,
+"by": "R7",
+"now": 341,
+"john": null
+},
+{
+"n": "6b30",
+"a": {
+"n": "6b30",
+"i": 388,
+"w": "by 'double', the double",
+"rule": "R7",
+"why": "δεσπότης = 'the master', own 2; 'of a slave' (δούλου) earlier 3: moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6b30",
+"i": 388,
+"w": "by 'double', the double",
+"rule": "R7",
+"why": "R1 is 'the master' (383): own 2, earlier 3 (of a slave): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 388,
+"by": "R7",
+"now": 388,
+"john": null
+},
+{
+"n": "6b35",
+"a": {
+"n": "6b35",
+"i": 452,
+"w": "that which is to",
+"rule": "R1",
+"why": "ἐπιστήμῃ ἐπιστητόν = 'that which is to be apprehended by knowledge'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "6b35",
+"i": 452,
+"w": "that which is to",
+"rule": "R1",
+"why": "predicate ἐπιστήμῃ ἐπιστητόν = that which is to be apprehended by knowledge",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 457,
+"by": "R1",
+"now": 460,
+"john": [
+452
+]
+},
+{
+"n": "7a1",
+"a": {
+"n": "7a1",
+"i": 552,
+"w": "statement was inaccurate, for",
+"rule": "R3",
+"why": "4/21 of words 546-579 (34 words) = 6",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7a1",
+"i": 552,
+"w": "statement was inaccurate",
+"rule": "R3",
+"why": "4/21 of words 546-579 gives +6",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 556,
+"by": "R3",
+"now": 546,
+"john": null
+},
+{
+"n": "7a5",
+"a": {
+"n": "7a5",
+"i": 606,
+"w": "and of a winged",
+"rule": "R7",
+"why": "second πτερόν has at most 'wing'; 'having reference to a winged creature' is earlier; καὶ τὸ πτερωτόν begins at 'and'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7a5",
+"i": 606,
+"w": "and of a winged",
+"rule": "R7",
+"why": "πτερόν merged in 'a wing'; own 3, earlier 7 (having reference ... winged creature): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 606,
+"by": "R1",
+"now": 618,
+"john": null
+},
+{
+"n": "7a10",
+"a": {
+"n": "7a10",
+"i": 674,
+"w": "have no rudders. Thus",
+"rule": "R1",
+"why": "ἔστι = 'have'; own 2 (have, rudders), earlier 1 (no): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7a10",
+"i": 674,
+"w": "have no rudders",
+"rule": "R1",
+"why": "ἔστι πηδάλια = have rudders; own 2, earlier 1 (no): stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 674,
+"by": "R1",
+"now": 677,
+"john": null
+},
+{
+"n": "7a15",
+"a": {
+"n": "7a15",
+"i": 742,
+"w": "is 'ruddered' in virtue",
+"rule": "R1",
+"why": "πηδαλίῳ πηδαλιωτόν = 'is ruddered in virtue of its rudder'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7a15",
+"i": 742,
+"w": "is 'ruddered' in virtue",
+"rule": "R1",
+"why": "πηδαλίῳ πηδαλιωτόν is the predicate, back over 'is'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 743,
+"by": "R1",
+"now": 749,
+"john": null
+},
+{
+"n": "7a20",
+"a": {
+"n": "7a20",
+"i": 825,
+"w": "and apply it to",
+"rule": "R6",
+"why": "τοῖς πρὸς αὐτά = 'to that with which'; the clause opens with 'and apply it' (τιθείη τὰ ὀνόματα)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7a20",
+"i": 825,
+"w": "and apply it to",
+"rule": "R6",
+"why": "τοῖς πρὸς αὐτά is 'to that' (828); 'apply it' = τιθείη, same line: back to clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 819,
+"by": "R4",
+"now": 825,
+"john": null
+},
+{
+"n": "7a25",
+"a": {
+"n": "7a25",
+"i": 882,
+"w": "the two are not",
+"rule": "R7",
+"why": "λέγεται = 'are related', own 2; 'is stated at haphazard and not accurately' earlier 7: moves; under 8, so no R5",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7a25",
+"i": 882,
+"w": "the two are not",
+"rule": "R7",
+"why": "λέγεται = they are related (872): own 3, earlier 7 (is stated ... accurately): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 882,
+"by": "R6",
+"now": 890,
+"john": [
+882
+]
+},
+{
+"n": "7a30",
+"a": {
+"n": "7a30",
+"i": 958,
+"w": "anything of that sort",
+"rule": "R1",
+"why": "ὁτουοῦν = 'anything'; 'or' is the earlier line's ἢ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7a30",
+"i": 958,
+"w": "anything of that sort",
+"rule": "R1",
+"why": "ὁτουοῦν; 'or' is the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 958,
+"by": "R1",
+"now": 962,
+"john": null
+},
+{
+"n": "7a35",
+"a": {
+"n": "7a35",
+"i": 1033,
+"w": "the correlative of 'the",
+"rule": "R1",
+"why": "δοῦλος πρὸς δεσπότην λέγεται = 'the correlative of the slave'; 'If' is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7a35",
+"i": 1033,
+"w": "the correlative of 'the",
+"rule": "R1",
+"why": "δοῦλος πρός = the correlative of the slave; 'If' is the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1037,
+"by": "R1",
+"now": 1032,
+"john": null
+},
+{
+"n": "7b1",
+"a": {
+"n": "7b1",
+"i": 1097,
+"w": "On the other hand",
+"rule": "R3",
+"why": "0/25: first word of the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7b1",
+"i": 1097,
+"w": "On the other hand",
+"rule": "R3",
+"why": "0/25: the sentence's first word",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1097,
+"by": "R3",
+"now": 1097,
+"john": null
+},
+{
+"n": "7b5",
+"a": {
+"n": "7b5",
+"i": 1163,
+"w": "if the attribute 'master'",
+"rule": "R6",
+"why": "περιῃρήσθω = 'be withdrawn'; its clause is all this line's, back to 'if'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7b5",
+"i": 1163,
+"w": "if the attribute 'master'",
+"rule": "R6",
+"why": "καὶ περιῃρήσθω τὸ δεσπότῃ εἶναι; clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1163,
+"by": "R1",
+"now": 1163,
+"john": null
+},
+{
+"n": "7b10",
+"a": {
+"n": "7b10",
+"i": 1231,
+"w": "Thus it is essential",
+"rule": "R1",
+"why": "line opens the sentence with ὥστε = 'Thus'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7b10",
+"i": 1231,
+"w": "Thus it is essential",
+"rule": "R1",
+"why": "ὥστε δεῖ",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1231,
+"by": "R1",
+"now": 1231,
+"john": null
+},
+{
+"n": "7b15",
+"a": {
+"n": "7b15",
+"i": 1278,
+"w": "Correlatives are thought to",
+"rule": "R6",
+"why": "δοκεῖ = 'are thought'; back to the clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7b15",
+"i": 1278,
+"w": "Correlatives are thought to",
+"rule": "R6",
+"why": "line opens the sentence; clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1278,
+"by": "R1",
+"now": 1278,
+"john": null
+},
+{
+"n": "7b20",
+"a": {
+"n": "7b20",
+"i": 1359,
+"w": "double it follows that",
+"rule": "R1",
+"why": "διπλασίου = 'double'; 'if there is no' is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7b20",
+"i": 1359,
+"w": "double it follows that",
+"rule": "R1",
+"why": "διπλασίου; 'if there is no' is the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1359,
+"by": "R1",
+"now": 1354,
+"john": null
+},
+{
+"n": "7b25",
+"a": {
+"n": "7b25",
+"i": 1413,
+"w": "we acquire knowledge of",
+"rule": "R1",
+"why": "πραγμάτων, ἐπιστήμας, λαμβάνομεν: the earliest in English is 'we acquire'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7b25",
+"i": 1413,
+"w": "we acquire knowledge of",
+"rule": "R1",
+"why": "λαμβάνομεν is the earliest of the first three; own 5, earlier 2: stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1415,
+"by": "R1",
+"now": 1420,
+"john": null
+},
+{
+"n": "7b30",
+"a": {
+"n": "7b30",
+"i": 1493,
+"w": "for there will no",
+"rule": "R6",
+"why": "ἔτι ἔσται = 'there will no longer be'; clause opens with 'for' (this line's γάρ)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7b30",
+"i": 1493,
+"w": "for there will no",
+"rule": "R6",
+"why": "ἔτι ἔσται = there will longer be; clause opens with 'for' = γάρ",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1493,
+"by": "R1",
+"now": 1502,
+"john": null
+},
+{
+"n": "7b35",
+"a": {
+"n": "7b35",
+"i": 1585,
+"w": "This is likewise the",
+"rule": "R7",
+"why": "εἶναι = 'be', own 1; 'many objects of knowledge' earlier 4: moves to the new sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "7b35",
+"i": 1585,
+"w": "This is likewise the",
+"rule": "R7",
+"why": "εἶναι = be (1580): own 1, earlier 4 (many objects of knowledge): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1585,
+"by": "R7",
+"now": 1585,
+"john": null
+},
+{
+"n": "8a1",
+"a": {
+"n": "8a1",
+"i": 1655,
+"w": "follows that the body",
+"rule": "R3",
+"why": "13/35 of words 1632-1692 (61 words) = 23",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8a1",
+"i": 1655,
+"w": "follows that the body",
+"rule": "R3",
+"why": "13/35 of words 1632-1692 gives +23",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1670,
+"by": "R3",
+"now": 1632,
+"john": null
+},
+{
+"n": "8a5",
+"a": {
+"n": "8a5",
+"i": 1718,
+"w": "but perceptibles such as",
+"rule": "R6",
+"why": "αἰσθητὸν δέ = 'but perceptibles'; clause opens with this line's δέ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8a5",
+"i": 1718,
+"w": "but perceptibles such as",
+"rule": "R6",
+"why": "αἰσθητὸν δέ; clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1718,
+"by": "R1",
+"now": 1718,
+"john": null
+},
+{
+"n": "8a10",
+"a": {
+"n": "8a10",
+"i": 1769,
+"w": "out of which the",
+"rule": "R1",
+"why": "ἐξ ὧν = 'out of which'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8a10",
+"i": 1769,
+"w": "out of which the",
+"rule": "R1",
+"why": "ἐξ ὧν",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1769,
+"by": "R1",
+"now": 1769,
+"john": null
+},
+{
+"n": "8a15",
+"a": {
+"n": "8a15",
+"i": 1830,
+"w": "secondary substances. With regard",
+"rule": "R2",
+"why": "τῶν δευτέρων οὐσιῶν = 'secondary substances'; 'certain' is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8a15",
+"i": 1830,
+"w": "secondary substances. With regard",
+"rule": "R2",
+"why": "τῶν δευτέρων οὐσιῶν closes the sentence before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1830,
+"by": "R1",
+"now": 1832,
+"john": null
+},
+{
+"n": "8a20",
+"a": {
+"n": "8a20",
+"i": 1877,
+"w": "or head is not",
+"rule": "R1",
+"why": "hand and head are merged; καὶ ἡ τὶς κεφαλή first shows at 'or head'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8a20",
+"i": 1877,
+"w": "or head is not",
+"rule": "R1",
+"why": "καὶ ἡ τὶς κεφαλή, merged with the hand of the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1877,
+"by": "R1",
+"now": 1874,
+"john": null
+},
+{
+"n": "8a25",
+"a": {
+"n": "8a25",
+"i": 1965,
+"w": "substance is not relative",
+"rule": "R7",
+"why": "ὅτι = 'that', own 1; 'in the cases mentioned' earlier 4: moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8a25",
+"i": 1965,
+"w": "substance is not relative",
+"rule": "R7",
+"why": "ὅτι = that (1960): own 1, earlier 4 (in the cases mentioned): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1965,
+"by": "R7",
+"now": 1969,
+"john": null
+},
+{
+"n": "8a30",
+"a": {
+"n": "8a30",
+"i": 2027,
+"w": "it is very difficult",
+"rule": "R6",
+"why": "χαλεπῶν = 'difficult'; clause opens 'it is' (ἐστί), own 2 of the 3 words before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8a30",
+"i": 2027,
+"w": "it is very difficult",
+"rule": "R6",
+"why": "χαλεπῶν = difficult (2030); 'it is' = ἐστί, same line: 2 of 3 own, back to clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2027,
+"by": "R6",
+"now": 2027,
+"john": null
+},
+{
+"n": "8a35",
+"a": {
+"n": "8a35",
+"i": 2100,
+"w": "to something else does",
+"rule": "R4",
+"why": "αὐτοῖς εἶναι = 'make it essentially' comes after τὸ … λέγεσθαι; 18/26 of words 2081-2108 (28 words) = 19",
+"free": false,
+"objection": {
+"i": 2091,
+"w": "the fact that a",
+"why": "the fraction falls inside 'with reference to something else'; the line's own English begins at 'the fact that' (τὸ … λέγεσθαι)"
+}
+},
+"b": {
+"n": "8a35",
+"i": 2091,
+"w": "the fact that a",
+"rule": "R1",
+"why": "τὸ αὐτὰ ἅπερ ... λέγεσθαι set before the earlier line's 'does not ... relative'",
+"free": false,
+"objection": null,
+"moved": true
+},
+"r3": null,
+"gap": 9,
+"third": [],
+"rules": 2100,
+"by": "R4",
+"now": 2109,
+"john": [
+2091
+]
+},
+{
+"n": "8b1",
+"a": {
+"n": "8b1",
+"i": 2164,
+"w": "is a necessary condition",
+"rule": "R3",
+"why": "20/31 of words 2138-2178 (41 words) = 26",
+"free": false,
+"objection": {
+"i": 2161,
+"w": "relation to something is",
+"why": "πρός τί πως ἔχειν begins at 'relation to something'; the fraction falls after it"
+}
+},
+"b": {
+"n": "8b1",
+"i": 2164,
+"w": "is a necessary condition",
+"rule": "R3",
+"why": "20/31 of words 2138-2178 gives +26",
+"free": false,
+"objection": {
+"i": 2170,
+"w": "he knows that also",
+"why": "the fraction falls in the line before's 'is a necessary condition of existence'; κἀκεῖνο οἶδε, the bulk of this line, begins at 'he knows'"
+}
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2173,
+"by": "R3",
+"now": 2134,
+"john": [
+2161
+]
+},
+{
+"n": "8b5",
+"a": {
+"n": "8b5",
+"i": 2222,
+"w": "'double', he will also",
+"rule": "R1",
+"why": "διπλάσιον = 'double'; 'is' is the earlier line's ἔστι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8b5",
+"i": 2222,
+"w": "'double', he will also",
+"rule": "R1",
+"why": "διπλάσιον",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2222,
+"by": "R1",
+"now": 2223,
+"john": null
+},
+{
+"n": "8b10",
+"a": {
+"n": "8b10",
+"i": 2288,
+"w": "He will not merely",
+"rule": "R1",
+"why": "εἴσεται = 'He will know'; own 3, earlier 2 (not, indefinitely): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8b10",
+"i": 2288,
+"w": "He will not merely",
+"rule": "R1",
+"why": "εἴσεται = he will know; own 3, earlier 3 at most: stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2288,
+"by": "R1",
+"now": 2288,
+"john": null
+},
+{
+"n": "8b15",
+"a": {
+"n": "8b15",
+"i": 2368,
+"w": "he necessarily knows that",
+"rule": "R2",
+"why": "εἰδέναι = 'he knows' is the earliest of the first three; own 6, earlier 5: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8b15",
+"i": 2376,
+"w": "it is related. Now",
+"rule": "R7",
+"why": "εἰδέναι = knows (2370): own 2 (knows, definitely), earlier 4 (that also, to which): moves, three own words follow",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 8,
+"third": [
+"differ",
+"script elsewhere"
+],
+"rules": 2373,
+"by": "R1",
+"now": 2379,
+"john": null
+},
+{
+"n": "8b20",
+"a": {
+"n": "8b20",
+"i": 2434,
+"w": "this being the case",
+"rule": "R1",
+"why": "εἰ δὲ μή ἐστι = 'this being the case'; δέ skipped",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8b20",
+"i": 2433,
+"w": "and, this being the",
+"rule": "R1",
+"why": "εἰ δὲ μή ἐστι = and, this being the case",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [],
+"rules": 2434,
+"by": "R1",
+"now": 2433,
+"john": null
+},
+{
+"n": "8b25",
+"a": {
+"n": "8b25",
+"i": 0,
+"w": "By 'quality' I mean",
+"rule": "R1",
+"why": "opens the chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8b25",
+"i": 0,
+"w": "By 'quality' I mean",
+"rule": "R1",
+"why": "chapter opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R1",
+"now": 0,
+"john": null
+},
+{
+"n": "8b30",
+"a": {
+"n": "8b30",
+"i": 69,
+"w": "is, it is agreed",
+"rule": "R1",
+"why": "δοκεῖ ... εἶναι = 'is, it is agreed'; the words after are own",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8b30",
+"i": 69,
+"w": "is, it is agreed",
+"rule": "R1",
+"why": "dokei ... einai opens on 'is, it is agreed'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 70,
+"by": "R1",
+"now": 69,
+"john": null
+},
+{
+"n": "8b35",
+"a": {
+"n": "8b35",
+"i": 117,
+"w": "By a disposition, on",
+"rule": "R1",
+"why": "διαθέσεις δέ opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "8b35",
+"i": 117,
+"w": "By a disposition",
+"rule": "R1",
+"why": "sentence opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 117,
+"by": "R1",
+"now": 117,
+"john": null
+},
+{
+"n": "9a1",
+"a": {
+"n": "9a1",
+"i": 175,
+"w": "So it is with",
+"rule": "R3",
+"why": "column's first line, k=0: sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9a1",
+"i": 175,
+"w": "So it is with",
+"rule": "R3",
+"why": "column line, k=0: sentence start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 175,
+"by": "R3",
+"now": 175,
+"john": null
+},
+{
+"n": "9a5",
+"a": {
+"n": "9a5",
+"i": 225,
+"w": "which are of a",
+"rule": "R7",
+"why": "R1 at 'to call' (220): own 2 (to call), earlier 3 (those conditions habits): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9a5",
+"i": 225,
+"w": "which are of a",
+"rule": "R7",
+"why": "opens on 'to call'; own 2 (to call), earlier 3 (those conditions habits): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 225,
+"by": "R7",
+"now": 225,
+"john": null
+},
+{
+"n": "9a10",
+"a": {
+"n": "9a10",
+"i": 292,
+"w": "difficult to alter. Habits",
+"rule": "R2",
+"why": "δυσκινητότερον closes the sentence; too little of the earlier line follows for R5",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9a10",
+"i": 292,
+"w": "difficult to alter",
+"rule": "R2",
+"why": "line finishes the previous sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 292,
+"by": "R1",
+"now": 292,
+"john": null
+},
+{
+"n": "9a15",
+"a": {
+"n": "9a15",
+"i": 366,
+"w": "or healthy or sickly",
+"rule": "R1",
+"why": "ἢ ὑγιεινούς, at a clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9a15",
+"i": 366,
+"w": "or healthy or sickly",
+"rule": "R1",
+"why": "e hygieinous",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 366,
+"by": "R1",
+"now": 366,
+"john": null
+},
+{
+"n": "9a20",
+"a": {
+"n": "9a20",
+"i": 426,
+"w": "not in virtue of",
+"rule": "R1",
+"why": "οὐ τῷ διακεῖσθαι, at a clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9a20",
+"i": 426,
+"w": "not in virtue of",
+"rule": "R1",
+"why": "ou to diakeisthai",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 426,
+"by": "R1",
+"now": 426,
+"john": null
+},
+{
+"n": "9a25",
+"a": {
+"n": "9a25",
+"i": 484,
+"w": "Hardness is predicated of",
+"rule": "R1",
+"why": "ἔχει has no English of its own; σκληρόν is the first word rendered",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9a25",
+"i": 484,
+"w": "Hardness is predicated",
+"rule": "R1",
+"why": "echei has no English of its own; next words are 'Hardness'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 478,
+"by": "R1",
+"now": 484,
+"john": null
+},
+{
+"n": "9a30",
+"a": {
+"n": "9a30",
+"i": 541,
+"w": "together with all that",
+"rule": "R7",
+"why": "R1 at 'sourness' (533): own 1, earlier 7 (are examples of this sort of quality): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9a30",
+"i": 541,
+"w": "together with all that",
+"rule": "R7",
+"why": "opens on 'sourness'; own 1, earlier 7 (are examples of this sort of quality): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 541,
+"by": "R7",
+"now": 533,
+"john": null
+},
+{
+"n": "9a35",
+"a": {
+"n": "9a35",
+"i": 602,
+"w": "and so in all",
+"rule": "R6",
+"why": "ὡσαύτως δὲ καί, clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9a35",
+"i": 602,
+"w": "and so in all",
+"rule": "R6",
+"why": "clause start, 'and' renders de kai",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 602,
+"by": "R1",
+"now": 602,
+"john": null
+},
+{
+"n": "9b1",
+"a": {
+"n": "9b1",
+"i": 626,
+"w": "in any way. Honey",
+"rule": "R3",
+"why": "608 + round(11/13 x 21) = 626",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9b1",
+"i": 626,
+"w": "in any way",
+"rule": "R3",
+"why": "608 + round(11/13 x 21) = 626",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 652,
+"john": null
+},
+{
+"n": "9b5",
+"a": {
+"n": "9b5",
+"i": 669,
+"w": "What is meant is",
+"rule": "R1",
+"why": "τι has no separate English; τῷ δέ = 'What is meant is that'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9b5",
+"i": 669,
+"w": "What is meant is",
+"rule": "R1",
+"why": "ti has no English; to de is 'What is meant is that'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 669,
+"by": "R1",
+"now": 678,
+"john": null
+},
+{
+"n": "9b10",
+"a": {
+"n": "9b10",
+"i": 721,
+"w": "are not said to",
+"rule": "R1",
+"why": "οὐ = 'not', stepping back over 'are' to the clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9b10",
+"i": 721,
+"w": "are not said to",
+"rule": "R1",
+"why": "ou, with its helping verb at the clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 722,
+"by": "R1",
+"now": 721,
+"john": null
+},
+{
+"n": "9b15",
+"a": {
+"n": "9b15",
+"i": 783,
+"w": "to such affections, arising",
+"rule": "R1",
+"why": "τῶν τοιούτων τι παθῶν = 'to such affections'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9b15",
+"i": 783,
+"w": "to such affections",
+"rule": "R1",
+"why": "ton toiouton ti pathon",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 795,
+"by": "R7",
+"now": 782,
+"john": null
+},
+{
+"n": "9b20",
+"a": {
+"n": "9b20",
+"i": 858,
+"w": "if caused by certain",
+"rule": "R7",
+"why": "R1 at 'conditions' (853): own 1, earlier 4 (therefore, of this kind): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9b20",
+"i": 858,
+"w": "if caused by certain",
+"rule": "R7",
+"why": "opens on 'conditions'; own 1, earlier 4 (therefore of this kind): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 855,
+"by": "R6",
+"now": 858,
+"john": [
+858
+]
+},
+{
+"n": "9b25",
+"a": {
+"n": "9b25",
+"i": 912,
+"w": "and are difficult to",
+"rule": "R7",
+"why": "R1 at 'they come about' (904): own 3, earlier 5 (through long disease or sunburn): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9b25",
+"i": 912,
+"w": "and are difficult to",
+"rule": "R7",
+"why": "opens on 'they come about'; own 3, earlier 5 (through long disease or sunburn): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 912,
+"by": "R7",
+"now": 912,
+"john": null
+},
+{
+"n": "9b30",
+"a": {
+"n": "9b30",
+"i": 970,
+"w": "in virtue of them",
+"rule": "R2",
+"why": "κατὰ ταῦτα closes the sentence; no earlier words follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9b30",
+"i": 970,
+"w": "in virtue of them",
+"rule": "R2",
+"why": "line finishes the previous sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 970,
+"by": "R1",
+"now": 974,
+"john": null
+},
+{
+"n": "9b35",
+"a": {
+"n": "9b35",
+"i": 1030,
+"w": "That temper with which",
+"rule": "R1",
+"why": "ὅσα opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "9b35",
+"i": 1030,
+"w": "That temper with which",
+"rule": "R1",
+"why": "sentence opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1030,
+"by": "R1",
+"now": 1030,
+"john": null
+},
+{
+"n": "10a1",
+"a": {
+"n": "10a1",
+"i": 1052,
+"w": "mean such conditions as",
+"rule": "R3",
+"why": "1030 + round(17/24 x 31) = 1052",
+"free": false,
+"objection": {
+"i": 1056,
+"w": "insanity, irascibility, and so",
+"why": "the fraction splits 'I mean', in the earlier line's English (οἷον); ἔκστασις καὶ ἡ ὀργή begins at 'insanity, irascibility'"
+}
+},
+"b": {
+"n": "10a1",
+"i": 1052,
+"w": "mean such conditions as",
+"rule": "R3",
+"why": "1030 + round(17/24 x 31) = 1052",
+"free": false,
+"objection": {
+"i": 1055,
+"w": "as insanity, irascibility",
+"why": "the fraction splits 'I mean', which renders the earlier line; the line's own words begin at 'as insanity, irascibility'"
+}
+},
+"r3": 1056,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 1116,
+"john": null
+},
+{
+"n": "10a5",
+"a": {
+"n": "10a5",
+"i": 1103,
+"w": "for in virtue of",
+"rule": "R6",
+"why": "καὶ τὰ τοιαῦτα has no separate English; ποιοὶ γὰρ κατὰ ταύτας, clause start with γάρ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10a5",
+"i": 1103,
+"w": "for in virtue of",
+"rule": "R6",
+"why": "kai ta toiauta has no English of its own; clause start of the next words",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1103,
+"by": "R6",
+"now": 1158,
+"john": null
+},
+{
+"n": "10a10",
+"a": {
+"n": "10a10",
+"i": 1169,
+"w": "not qualities, but affections",
+"rule": "R1",
+"why": "ποιότητες δὲ οὔ = 'not qualities'; nothing of the line is left to follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10a10",
+"i": 1169,
+"w": "not qualities, but affections",
+"rule": "R1",
+"why": "own 2, earlier 2: tie, stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1169,
+"by": "R1",
+"now": 1164,
+"john": [
+1169
+]
+},
+{
+"n": "10a15",
+"a": {
+"n": "10a15",
+"i": 1218,
+"w": "a thing is said",
+"rule": "R7",
+"why": "R1 at 'is' (1214, εἶναι): own 1, earlier 3 (triangular or quadrangular): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10a15",
+"i": 1218,
+"w": "a thing is said",
+"rule": "R7",
+"why": "opens on 'is'; own 1, earlier 3 (triangular or quadrangular): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1212,
+"by": "R6",
+"now": 1227,
+"john": null
+},
+{
+"n": "10a20",
+"a": {
+"n": "10a20",
+"i": 1285,
+"w": "of the parts composing",
+"rule": "R1",
+"why": "τῶν μορίων is the earliest of the first words in the English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10a20",
+"i": 1285,
+"w": "of the parts composing",
+"rule": "R1",
+"why": "ton morion is the earliest of the first words",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1294,
+"by": "R1",
+"now": 1296,
+"john": null
+},
+{
+"n": "10a25",
+"a": {
+"n": "10a25",
+"i": 1344,
+"w": "There may be other",
+"rule": "R1",
+"why": "ἴσως ... opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10a25",
+"i": 1344,
+"w": "There may be other",
+"rule": "R1",
+"why": "sentence opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1344,
+"by": "R1",
+"now": 1344,
+"john": null
+},
+{
+"n": "10a30",
+"a": {
+"n": "10a30",
+"i": 1420,
+"w": "Thus the terms 'whiteness'",
+"rule": "R7",
+"why": "R1 at 'is' of 'is derived' (1413, λέγεται): own 1, earlier 6 (derived from that of the quality): moves to the new sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10a30",
+"i": 1420,
+"w": "Thus the terms",
+"rule": "R7",
+"why": "opens on 'the name'; own 2, earlier more (is derived from that of the quality): moves to the new sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1406,
+"by": "R1",
+"now": 1420,
+"john": null
+},
+{
+"n": "10a35",
+"a": {
+"n": "10a35",
+"i": 1476,
+"w": "who is so called",
+"rule": "R1",
+"why": "ὁ κατὰ δύναμιν ... λεγόμενος, clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10a35",
+"i": 1476,
+"w": "who is so called",
+"rule": "R1",
+"why": "ho kata dynamin ... legomenos",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1476,
+"by": "R1",
+"now": 1476,
+"john": null
+},
+{
+"n": "10b1",
+"a": {
+"n": "10b1",
+"i": 1491,
+"w": "of any quality; for",
+"rule": "R3",
+"why": "1466 + round(14/16 x 28 = 24.5) = 1491",
+"free": false,
+"objection": {
+"i": 1494,
+"w": "for those capacities have",
+"why": "the fraction splits 'that of any quality', which is the line before; the line's running English begins at οὐ γὰρ κεῖται"
+}
+},
+"b": {
+"n": "10b1",
+"i": 1490,
+"w": "that of any quality",
+"rule": "R3",
+"why": "1466 + 14/16 x 28 (24.5, rounded to 24) = 1490",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [
+"objection"
+],
+"rules": null,
+"by": null,
+"now": 1525,
+"john": null
+},
+{
+"n": "10b5",
+"a": {
+"n": "10b5",
+"i": 1549,
+"w": "the name given to",
+"rule": "R1",
+"why": "παρωνύμως ... λέγονται = 'the name ... is derived'; 'and' is the earlier line's δέ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10b5",
+"i": 1548,
+"w": "and the name given",
+"rule": "R6",
+"why": "R1 place 'to those disposed'; the clause before it is this line's legontai (the name given)",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [
+"script elsewhere"
+],
+"rules": 1559,
+"by": "R4",
+"now": 1565,
+"john": null
+},
+{
+"n": "10b10",
+"a": {
+"n": "10b10",
+"i": 1640,
+"w": "which have a name",
+"rule": "R7",
+"why": "R1 at 'those things' (1629): own 4 (those things are said), earlier 7 (to be possessed of some specific quality): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10b10",
+"i": 1640,
+"w": "which have a name",
+"rule": "R7",
+"why": "opens on 'those things are said'; own 4, earlier 7 (to be possessed of some specific quality): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1624,
+"by": "R1",
+"now": 1640,
+"john": null
+},
+{
+"n": "10b15",
+"a": {
+"n": "10b15",
+"i": 1707,
+"w": "that which is unjust",
+"rule": "R1",
+"why": "ἄδικον, stepping back over 'that which is'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10b15",
+"i": 1707,
+"w": "that which is unjust",
+"rule": "R1",
+"why": "adikon, stepping back over 'that which is'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1709,
+"by": "R1",
+"now": 1706,
+"john": null
+},
+{
+"n": "10b20",
+"a": {
+"n": "10b20",
+"i": 1781,
+"w": "justice is the contrary",
+"rule": "R1",
+"why": "ἡ δικαιοσύνη; 'granted that' is the earlier line's εἰ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10b20",
+"i": 1780,
+"w": "that justice is the",
+"rule": "R1",
+"why": "he dikaiosyne, stepping back over 'that'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [],
+"rules": 1781,
+"by": "R1",
+"now": 1779,
+"john": null
+},
+{
+"n": "10b30",
+"a": {
+"n": "10b30",
+"i": 1889,
+"w": "Though this is generally",
+"rule": "R1",
+"why": "ἀλλὰ τὰ πλεῖστα comes first in the English, then οὐ πάντα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10b30",
+"i": 1889,
+"w": "Though this is generally",
+"rule": "R6",
+"why": "alla ta pleista is put first; clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1889,
+"by": "R6",
+"now": 1889,
+"john": null
+},
+{
+"n": "10b35",
+"a": {
+"n": "10b35",
+"i": 1952,
+"w": "but that people vary",
+"rule": "R6",
+"why": "μέντοι opens the clause",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "10b35",
+"i": 1952,
+"w": "but that people vary",
+"rule": "R1",
+"why": "hetton mentoi echein",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1952,
+"by": "R1",
+"now": 1952,
+"john": null
+},
+{
+"n": "11a1",
+"a": {
+"n": "11a1",
+"i": 1968,
+"w": "is the case with",
+"rule": "R3",
+"why": "1937 + round(23/34 x 46) = 1968",
+"free": false,
+"objection": {
+"i": 1965,
+"w": "and that this is",
+"why": "the fraction splits 'this is the case'; ὡσαύτως δὲ καί begins at 'and that this'"
+}
+},
+"b": {
+"n": "11a1",
+"i": 1968,
+"w": "is the case with",
+"rule": "R3",
+"why": "1937 + round(23/34 x 46) = 1968",
+"free": false,
+"objection": {
+"i": 1965,
+"w": "and that this is",
+"why": "the fraction falls inside 'this is the case', which renders this line's hosautos de kai as a whole"
+}
+},
+"r3": 1965,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 1983,
+"john": null
+},
+{
+"n": "11a5",
+"a": {
+"n": "11a5",
+"i": 2035,
+"w": "and so on. The",
+"rule": "R7",
+"why": "R1 at 'more healthy' (2029): own 2, earlier 4 (or just, than another): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11a5",
+"i": 2035,
+"w": "and so on",
+"rule": "R7",
+"why": "opens on 'more healthy'; own 2, earlier 4 (or just than another): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2035,
+"by": "R7",
+"now": 2038,
+"john": null
+},
+{
+"n": "11a10",
+"a": {
+"n": "11a10",
+"i": 2100,
+"w": "be said to differ",
+"rule": "R2",
+"why": "μᾶλλον ῥηθήσεται = 'be said to differ in degree': own 4, earlier 3 (from one another): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11a10",
+"i": 2100,
+"w": "be said to differ",
+"rule": "R2",
+"why": "own 4, earlier 3 (from one another): stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2100,
+"by": "R1",
+"now": 2109,
+"john": null
+},
+{
+"n": "11a15",
+"a": {
+"n": "11a15",
+"i": 2160,
+"w": "Whereas none of the",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11a15",
+"i": 2160,
+"w": "Whereas none of the",
+"rule": "R1",
+"why": "sentence opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2160,
+"by": "R6",
+"now": 2160,
+"john": null
+},
+{
+"n": "11a20",
+"a": {
+"n": "11a20",
+"i": 2220,
+"w": "We must not be",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11a20",
+"i": 2220,
+"w": "We must not be",
+"rule": "R1",
+"why": "sentence opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2220,
+"by": "R6",
+"now": 2220,
+"john": null
+},
+{
+"n": "11a25",
+"a": {
+"n": "11a25",
+"i": 2270,
+"w": "as a genus, is",
+"rule": "R1",
+"why": "γένος οὖσα, clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11a25",
+"i": 2270,
+"w": "as a genus",
+"rule": "R1",
+"why": "genos ousa",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2270,
+"by": "R1",
+"now": 2270,
+"john": null
+},
+{
+"n": "11a30",
+"a": {
+"n": "11a30",
+"i": 2328,
+"w": "is said to be",
+"rule": "R1",
+"why": "λέγεται τινὸς ἐπιστήμη",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11a30",
+"i": 2328,
+"w": "is said to be",
+"rule": "R1",
+"why": "legetai",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2328,
+"by": "R1",
+"now": 2328,
+"john": null
+},
+{
+"n": "11a35",
+"a": {
+"n": "11a35",
+"i": 2400,
+"w": "Those particular branches, therefore",
+"rule": "R1",
+"why": "αὗται opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11a35",
+"i": 2400,
+"w": "Those particular branches",
+"rule": "R1",
+"why": "hautai",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2400,
+"by": "R1",
+"now": 2400,
+"john": null
+},
+{
+"n": "11b1",
+"a": {
+"n": "11b1",
+"i": 0,
+"w": "Action and affection both",
+"rule": "R3",
+"why": "column's first line, k=0: sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11b1",
+"i": 0,
+"w": "Action and affection both",
+"rule": "R3",
+"why": "column line, k=0: chapter opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R3",
+"now": 0,
+"john": null
+},
+{
+"n": "11b5",
+"a": {
+"n": "11b5",
+"i": 37,
+"w": "of variation of degree",
+"rule": "R1",
+"why": "τὸ μᾶλλον καὶ τὸ ἧττον = 'of variation of degree'",
+"free": false,
+"objection": {
+"i": 34,
+"w": "They also admit of",
+"why": "passes over the sentence's opening words, which are supplied or a bare καί; all the rest of the sentence is this line"
+}
+},
+"b": {
+"n": "11b5",
+"i": 37,
+"w": "of variation of degree",
+"rule": "R1",
+"why": "to mallon; 'also' is the earlier line's kai",
+"free": false,
+"objection": {
+"i": 34,
+"w": "They also admit of",
+"why": "R1 passes over the opening of the sentence, whose only earlier word is 'also'"
+}
+},
+"r3": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 38,
+"by": "R1",
+"now": 34,
+"john": null
+},
+{
+"n": "11b10",
+"a": {
+"n": "11b10",
+"i": 73,
+"w": "So much, then, is",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11b10",
+"i": 73,
+"w": "So much, then",
+"rule": "R1",
+"why": "sentence opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 73,
+"by": "R1",
+"now": 73,
+"john": null
+},
+{
+"n": "11b15",
+"a": {
+"n": "11b15",
+"i": 0,
+"w": "The proposed categories have",
+"rule": "R1",
+"why": "the line's first three words are in the chapter before; the rest opens this chapter",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11b15",
+"i": 0,
+"w": "The proposed categories have",
+"rule": "R1",
+"why": "the first three words have no English in this chapter; next words open it",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 0,
+"by": "R1",
+"now": 0,
+"john": null
+},
+{
+"n": "11b20",
+"a": {
+"n": "11b20",
+"i": 54,
+"w": "Let me sketch my",
+"rule": "R1",
+"why": "τοιούτων has no English; ὡς τύπῳ εἰπεῖν = 'Let me sketch my meaning in outline'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11b20",
+"i": 54,
+"w": "Let me sketch my",
+"rule": "R1",
+"why": "hos typo eipein is put first; toiouton has no English of its own",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 54,
+"by": "R1",
+"now": 54,
+"john": null
+},
+{
+"n": "11b25",
+"a": {
+"n": "11b25",
+"i": 128,
+"w": "are explained by a",
+"rule": "R1",
+"why": "λέγεται is the earliest of the first words in the English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11b25",
+"i": 128,
+"w": "are explained by a",
+"rule": "R1",
+"why": "legetai is the earliest of the first words",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 128,
+"by": "R1",
+"now": 128,
+"john": null
+},
+{
+"n": "11b30",
+"a": {
+"n": "11b30",
+"i": 193,
+"w": "to its opposite, knowledge",
+"rule": "R7",
+"why": "R1 at 'is explained' (188): own 2, earlier 3 (by its relation): moves; four own words follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11b30",
+"i": 193,
+"w": "to its opposite, knowledge",
+"rule": "R7",
+"why": "opens on 'is explained'; own 2, earlier 3 (by its relation): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 188,
+"by": "R1",
+"now": 196,
+"john": null
+},
+{
+"n": "11b35",
+"a": {
+"n": "11b35",
+"i": 255,
+"w": "but are contrary the",
+"rule": "R6",
+"why": "ἐναντία μέντοι, clause start with μέντοι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "11b35",
+"i": 255,
+"w": "but are contrary",
+"rule": "R1",
+"why": "enantia mentoi",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 255,
+"by": "R1",
+"now": 255,
+"john": null
+},
+{
+"n": "12a1",
+"a": {
+"n": "12a1",
+"i": 317,
+"w": "which they are naturally",
+"rule": "R3",
+"why": "308 + round(6/23 x 34) = 317",
+"free": false,
+"objection": {
+"i": 313,
+"w": "that the subjects in",
+"why": "the fraction splits 'in which'; ὥστε = 'that'"
+}
+},
+"b": {
+"n": "12a1",
+"i": 317,
+"w": "which they are naturally",
+"rule": "R3",
+"why": "308 + round(6/23 x 34) = 317",
+"free": false,
+"objection": {
+"i": 313,
+"w": "that the subjects in",
+"why": "the fraction splits 'in which'; the line's hoste en hois begins at 'that the subjects'"
+}
+},
+"r3": 313,
+"gap": 0,
+"third": [],
+"rules": 318,
+"by": "R3",
+"now": 308,
+"john": null
+},
+{
+"n": "12a5",
+"a": {
+"n": "12a5",
+"i": 370,
+"w": "and it is necessary",
+"rule": "R7",
+"why": "R1 at 'present' (363): own 1, earlier 6 (in the body of an animal): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12a5",
+"i": 370,
+"w": "and it is necessary",
+"rule": "R7",
+"why": "opens on 'present'; own 1, earlier 6 (in the body of an animal): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 370,
+"by": "R7",
+"now": 371,
+"john": null
+},
+{
+"n": "12a10",
+"a": {
+"n": "12a10",
+"i": 438,
+"w": "no such necessity obtains",
+"rule": "R1",
+"why": "μὴ ἀναγκαῖον; the clause before it is mostly ὧν ('with regard to which')",
+"free": false,
+"objection": {
+"i": 427,
+"w": "On the other hand",
+"why": "passes over the sentence's opening words, which render this line's δέ γε and τούτων; only ὧν belongs to the line before"
+}
+},
+"b": {
+"n": "12a10",
+"i": 438,
+"w": "no such necessity obtains",
+"rule": "R1",
+"why": "me anankaion; 'with regard to which' is the earlier line's hon",
+"free": false,
+"objection": {
+"i": 427,
+"w": "On the other hand",
+"why": "R1 passes over the sentence's opening words, which render this line's de ge"
+}
+},
+"r3": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 438,
+"by": "R1",
+"now": 438,
+"john": null
+},
+{
+"n": "12a15",
+"a": {
+"n": "12a15",
+"i": 497,
+"w": "of many other things",
+"rule": "R1",
+"why": "ἄλλων πολλῶν with its preposition",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12a15",
+"i": 497,
+"w": "of many other things",
+"rule": "R1",
+"why": "allon pollon",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 498,
+"by": "R1",
+"now": 496,
+"john": null
+},
+{
+"n": "12a20",
+"a": {
+"n": "12a20",
+"i": 581,
+"w": "the other. Some intermediate",
+"rule": "R2",
+"why": "σπουδαῖον = 'the other'; no earlier words follow, so no R5",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12a20",
+"i": 581,
+"w": "the other. Some",
+"rule": "R2",
+"why": "line finishes the previous sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 581,
+"by": "R1",
+"now": 583,
+"john": null
+},
+{
+"n": "12a25",
+"a": {
+"n": "12a25",
+"i": 643,
+"w": "unjust",
+"rule": "R2",
+"why": "ἄδικον is the whole line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12a25",
+"i": 643,
+"w": "unjust",
+"rule": "R2",
+"why": "the line's one word",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 643,
+"by": "R1",
+"now": 644,
+"john": null
+},
+{
+"n": "12a30",
+"a": {
+"n": "12a30",
+"i": 705,
+"w": "when the faculty or",
+"rule": "R7",
+"why": "R1 at 'is capable' (694): own 2, earlier 9 (of some particular faculty or possession has suffered privation): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12a30",
+"i": 705,
+"w": "when the faculty or",
+"rule": "R7",
+"why": "opens on 'capable'; own 1, earlier 9 (of some particular faculty or possession has suffered privation): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 705,
+"by": "R7",
+"now": 705,
+"john": null
+},
+{
+"n": "12a35",
+"a": {
+"n": "12a35",
+"i": 788,
+"w": "To be without some",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12a35",
+"i": 788,
+"w": "To be without",
+"rule": "R1",
+"why": "sentence opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 788,
+"by": "R1",
+"now": 788,
+"john": null
+},
+{
+"n": "12a40",
+"a": {
+"n": "12a40",
+"i": 855,
+"w": "equivalent to 'being blind'",
+"rule": "R1",
+"why": "ταὐτὸν τῷ τυφλὸν εἶναι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12a40",
+"i": 855,
+"w": "equivalent to 'being blind'",
+"rule": "R1",
+"why": "tauton to typhlon einai",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 856,
+"by": "R1",
+"now": 855,
+"john": null
+},
+{
+"n": "12b1",
+"a": {
+"n": "12b1",
+"i": 878,
+"w": "by no means said",
+"rule": "R3",
+"why": "867 + round(7/12 x 18 = 10.5) = 878",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b1",
+"i": 877,
+"w": "is by no means",
+"rule": "R3",
+"why": "867 + 7/12 x 18 (10.5, rounded to 10) = 877",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [],
+"rules": 877,
+"by": "R3",
+"now": 885,
+"john": null
+},
+{
+"n": "12b5",
+"a": {
+"n": "12b5",
+"i": 934,
+"w": "opposed to having sight",
+"rule": "R2",
+"why": "ἀντίκειται is the earliest of the first words in the English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b5",
+"i": 934,
+"w": "opposed to having sight",
+"rule": "R2",
+"why": "antikeitai, third word, comes first in the English",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 934,
+"by": "R7",
+"now": 936,
+"john": null
+},
+{
+"n": "12b10",
+"a": {
+"n": "12b10",
+"i": 975,
+"w": "propositions; yet these two",
+"rule": "R2",
+"why": "λόγος closes the sentence; no earlier words follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b10",
+"i": 975,
+"w": "propositions; yet these",
+"rule": "R2",
+"why": "line finishes the previous sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 975,
+"by": "R1",
+"now": 975,
+"john": null
+},
+{
+"n": "12b15",
+"a": {
+"n": "12b15",
+"i": 1026,
+"w": "also the fact which",
+"rule": "R1",
+"why": "καὶ τὸ ... πρᾶγμα; 'so' is the earlier line's οὕτω",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b15",
+"i": 1026,
+"w": "also the fact which",
+"rule": "R1",
+"why": "kai to hyph' hekateron; 'so' is the earlier line's",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1026,
+"by": "R1",
+"now": 1025,
+"john": null
+},
+{
+"n": "12b20",
+"a": {
+"n": "12b20",
+"i": 1105,
+"w": "said to be blindness",
+"rule": "R1",
+"why": "λέγοιτ' ἂν τυφλότης",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b20",
+"i": 1103,
+"w": "is not said to",
+"rule": "R1",
+"why": "legoit' an, with its helping verb",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 2,
+"third": [],
+"rules": 1103,
+"by": "R1",
+"now": 1105,
+"john": null
+},
+{
+"n": "12b25",
+"a": {
+"n": "12b25",
+"i": 1151,
+"w": "the sight of blindness",
+"rule": "R2",
+"why": "τυφλότητος ὄψις is the whole line",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b25",
+"i": 1151,
+"w": "the sight of blindness",
+"rule": "R2",
+"why": "line finishes the previous sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1151,
+"by": "R1",
+"now": 1155,
+"john": [
+1151
+]
+},
+{
+"n": "12b30",
+"a": {
+"n": "12b30",
+"i": 1215,
+"w": "for it is those",
+"rule": "R6",
+"why": "τούτων γάρ, clause start with γάρ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b30",
+"i": 1215,
+"w": "for it is those",
+"rule": "R6",
+"why": "clause start",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1215,
+"by": "R1",
+"now": 1215,
+"john": null
+},
+{
+"n": "12b35",
+"a": {
+"n": "12b35",
+"i": 1281,
+"w": "something intermediate between these",
+"rule": "R1",
+"why": "own 3 (something intermediate between = ἀνὰ μέσον τι), earlier 2 (these contraries): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b35",
+"i": 1286,
+"w": "may very well be",
+"rule": "R7",
+"why": "opens on 'something intermediate'; own 2, earlier 3 (between these contraries): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 5,
+"third": [
+"differ"
+],
+"rules": 1281,
+"by": "R1",
+"now": 1281,
+"john": null
+},
+{
+"n": "12b40",
+"a": {
+"n": "12b40",
+"i": 1355,
+"w": "one or the other",
+"rule": "R2",
+"why": "ὁπότερον ἔτυχεν: own 4, earlier 3 (should be present; 'in the subject' is supplied): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "12b40",
+"i": 1355,
+"w": "one or the other",
+"rule": "R2",
+"why": "own 4, earlier 3 (should be present; 'in the subject' is supplied): stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1365,
+"by": "R7",
+"now": 1355,
+"john": null
+},
+{
+"n": "13a1",
+"a": {
+"n": "13a1",
+"i": 1385,
+"w": "must needs be present",
+"rule": "R3",
+"why": "1373 + round(5/26 x 60) = 1385",
+"free": false,
+"objection": {
+"i": 1381,
+"w": "one of the two",
+"why": "the fraction falls on the earlier line's ἀνάγκη; θάτερον αὐτῶν begins at 'one of the two'"
+}
+},
+"b": {
+"n": "13a1",
+"i": 1385,
+"w": "must needs be present",
+"rule": "R3",
+"why": "1373 + round(5/26 x 60) = 1385",
+"free": false,
+"objection": {
+"i": 1380,
+"w": "that one of the",
+"why": "the fraction parts subject from verb and lands on 'must needs', the earlier line's ananke; this line's thateron auton is 'one of the two'"
+}
+},
+"r3": 1381,
+"gap": 0,
+"third": [],
+"rules": null,
+"by": null,
+"now": 1433,
+"john": null
+},
+{
+"n": "13a5",
+"a": {
+"n": "13a5",
+"i": 1465,
+"w": "have either the one",
+"rule": "R1",
+"why": "θάτερον αὐτῶν ὑπάρχειν = 'have either the one or the other'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13a5",
+"i": 1465,
+"w": "have either the one",
+"rule": "R1",
+"why": "thateron auton hyparchein",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1460,
+"by": "R1",
+"now": 1466,
+"john": null
+},
+{
+"n": "13a10",
+"a": {
+"n": "13a10",
+"i": 1572,
+"w": "capable of sight, it",
+"rule": "R7",
+"why": "R1 at 'is' (1569, ᾖ): own 1, earlier 2 (by nature): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13a10",
+"i": 1572,
+"w": "capable of sight",
+"rule": "R7",
+"why": "opens on 'is'; own 1, earlier 2 (by nature): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1573,
+"by": "R7",
+"now": 1572,
+"john": null
+},
+{
+"n": "13a15",
+"a": {
+"n": "13a15",
+"i": 1677,
+"w": "and that in a",
+"rule": "R1",
+"why": "καὶ τούτοις ἀφωρισμένως, clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13a15",
+"i": 1677,
+"w": "and that in a",
+"rule": "R1",
+"why": "kai toutois aphorismenos; only to hen stands before it",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1677,
+"by": "R1",
+"now": 1670,
+"john": null
+},
+{
+"n": "13a20",
+"a": {
+"n": "13a20",
+"i": 1734,
+"w": "one of the contraries",
+"rule": "R1",
+"why": "τὸ ἕν is the earliest of the first words in the English",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13a20",
+"i": 1734,
+"w": "one of the contraries",
+"rule": "R1",
+"why": "to hen is the earliest of the first words",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1739,
+"by": "R1",
+"now": 1733,
+"john": null
+},
+{
+"n": "13a25",
+"a": {
+"n": "13a25",
+"i": 1804,
+"w": "and if he should",
+"rule": "R6",
+"why": "εἰς τὸ βελτίω εἶναι is absorbed in 'advance'; ἐὰν δέ opens the clause",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13a25",
+"i": 1804,
+"w": "and if he should",
+"rule": "R6",
+"why": "eis to beltio einai has no English of its own; clause start of ean de",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 1804,
+"by": "R1",
+"now": 1804,
+"john": null
+},
+{
+"n": "13a30",
+"a": {
+"n": "13a30",
+"i": 1882,
+"w": "in the contrary state",
+"rule": "R1",
+"why": "εἰς τὴν ἐναντίαν ἕξιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13a30",
+"i": 1874,
+"w": "it will change him",
+"rule": "R6",
+"why": "R1 place 'in the contrary'; the clause before it is mostly this line's apokathistesin (will change him, establish him)",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 8,
+"third": [
+"differ"
+],
+"rules": 1874,
+"by": "R6",
+"now": 1880,
+"john": null
+},
+{
+"n": "13a35",
+"a": {
+"n": "13a35",
+"i": 1932,
+"w": "regain his sight; the",
+"rule": "R7",
+"why": "R1 at 'The man' (1924, τις): own 3 (The man, does), earlier 5 (who has become blind, not): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13a35",
+"i": 1930,
+"w": "does not regain his",
+"rule": "R7",
+"why": "opens on 'The man'; own 2, earlier 4 (who has become blind): moves; 'not' taken with its verb",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 2,
+"third": [],
+"rules": null,
+"by": null,
+"now": 1909,
+"john": null
+},
+{
+"n": "13b1",
+"a": {
+"n": "13b1",
+"i": 1967,
+"w": "manifestly to a class",
+"rule": "R3",
+"why": "1960 + round(8/15 x 14) = 1967",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13b1",
+"i": 1967,
+"w": "manifestly to a class",
+"rule": "R3",
+"why": "1960 + round(8/15 x 14) = 1967",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 1970,
+"by": "R3",
+"now": 1968,
+"john": null
+},
+{
+"n": "13b5",
+"a": {
+"n": "13b5",
+"i": 2007,
+"w": "of correlatives, nor in",
+"rule": "R2",
+"why": "more earlier words than own follow (12 to 10), but only one own word (Health) stands in the next sentence: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13b5",
+"i": 2007,
+"w": "of correlatives, nor",
+"rule": "R1",
+"why": "pros ti",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2006,
+"by": "R1",
+"now": 2008,
+"john": null
+},
+{
+"n": "13b10",
+"a": {
+"n": "13b10",
+"i": 2075,
+"w": "'blindness'. In short, where",
+"rule": "R2",
+"why": "τυφλότης closes the sentence; no earlier words follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13b10",
+"i": 2075,
+"w": "'blindness'. In short",
+"rule": "R2",
+"why": "line finishes the previous sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2075,
+"by": "R1",
+"now": 2076,
+"john": null
+},
+{
+"n": "13b15",
+"a": {
+"n": "13b15",
+"i": 2144,
+"w": "but not even of",
+"rule": "R7",
+"why": "R1 at 'is the contrary' (2137): own 3, earlier 4 (of 'Socrates is well'): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13b15",
+"i": 2144,
+"w": "but not even of",
+"rule": "R7",
+"why": "opens on 'is the contrary'; own 3, earlier 4 (of Socrates is well): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2144,
+"by": "R7",
+"now": 2144,
+"john": [
+2137,
+2144
+]
+},
+{
+"n": "13b20",
+"a": {
+"n": "13b20",
+"i": 2209,
+"w": "In the case of",
+"rule": "R1",
+"why": "opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13b20",
+"i": 2209,
+"w": "In the case of",
+"rule": "R1",
+"why": "sentence opening",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2209,
+"by": "R1",
+"now": 2209,
+"john": null
+},
+{
+"n": "13b25",
+"a": {
+"n": "13b25",
+"i": 2295,
+"w": "able to acquire the",
+"rule": "R1",
+"why": "πέφυκεν ἔχειν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "13b25",
+"i": 2295,
+"w": "able to acquire",
+"rule": "R1",
+"why": "pephyken echein",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2295,
+"by": "R7",
+"now": 2295,
+"john": null
+},
+{
+"n": "13b30",
+"a": {
+"n": "13b30",
+"i": 2340,
+"w": "of the two propositions",
+"rule": "R4",
+"why": "the rest of the line (manifestly, if Socrates exists) stands before its opening ('Socrates is not ill'): 2334 + round(4/24 x 33 = 5.5) = 2340",
+"free": false,
+"objection": {
+"i": 2335,
+"w": "manifestly, if Socrates exists",
+"why": "the fraction splits 'one of the two', the next line's English; the line's own words begin at 'manifestly'"
+},
+"moved": true
+},
+"b": {
+"n": "13b30",
+"i": 2340,
+"w": "of the two propositions",
+"rule": "R4",
+"why": "the opening ('Socrates is not ill') follows the line's 'manifestly, if Socrates exists'; 2334 + round(4/24 x 33) = 2340",
+"free": false,
+"objection": {
+"i": 2335,
+"w": "manifestly, if Socrates exists",
+"why": "the fraction splits 'one of the two'; the line's own words begin at 'manifestly'"
+}
+},
+"r3": null,
+"gap": 0,
+"third": [
+"objection"
+],
+"rules": 2340,
+"by": "R4",
+"now": 2336,
+"john": null
+},
+{
+"n": "13b35",
+"a": {
+"n": "13b35",
+"i": 2401,
+"w": "are opposite in the",
+"rule": "R2",
+"why": "ἀντίκειται is the whole line; no own words follow",
+"free": false,
+"objection": null,
+"moved": true
+},
+"b": {
+"n": "13b35",
+"i": 2401,
+"w": "are opposite in the",
+"rule": "R2",
+"why": "the line's one word; nothing of its own follows the earlier line's English",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 2401,
+"by": "R1",
+"now": 2418,
+"john": null
+},
+{
+"n": "14a1",
+"a": {
+"n": "14a1",
+"i": 19,
+"w": "of courage, cowardice, and",
+"rule": "R3",
+"why": "column line: 0 + round(20/40 x 38) = 19",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14a1",
+"i": 19,
+"w": "of courage, cowardice",
+"rule": "R3",
+"why": "0 + 20/40 of 38 words = 19",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 19,
+"by": "R3",
+"now": 25,
+"john": null
+},
+{
+"n": "14a5",
+"a": {
+"n": "14a5",
+"i": 80,
+"w": "that we see instances",
+"rule": "R6",
+"why": "ἴδοι τις is 'we see'; its clause opens at 'that' after the comma",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14a5",
+"i": 80,
+"w": "that we see instances",
+"rule": "R6",
+"why": "'we see instances of this' is the line; clause opens at 'that' after the comma",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 82,
+"by": "R1",
+"now": 80,
+"john": null
+},
+{
+"n": "14a10",
+"a": {
+"n": "14a10",
+"i": 133,
+"w": "there will be white",
+"rule": "R1",
+"why": "λευκότης ἔσται is 'there will be white'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14a10",
+"i": 133,
+"w": "there will be white",
+"rule": "R1",
+"why": "λευκότης μὲν ἔσται",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 133,
+"by": "R1",
+"now": 133,
+"john": null
+},
+{
+"n": "14a15",
+"a": {
+"n": "14a15",
+"i": 202,
+"w": "It is plain that",
+"rule": "R1",
+"why": "Δῆλον opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14a15",
+"i": 202,
+"w": "It is plain that",
+"rule": "R1",
+"why": "Δῆλον δὲ ὅτι opens the sentence",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 202,
+"by": "R1",
+"now": 202,
+"john": null
+},
+{
+"n": "14a20",
+"a": {
+"n": "14a20",
+"i": 271,
+"w": "or belong to contrary",
+"rule": "R7",
+"why": "εἶναι is 'belong' (266): own 1 (belong), earlier 4 (to the same genus): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14a20",
+"i": 271,
+"w": "or belong to contrary",
+"rule": "R7",
+"why": "εἶναι is 'belong', then own 1 (belong), earlier 4 (to the same genus): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 271,
+"by": "R7",
+"now": 271,
+"john": null
+},
+{
+"n": "14a25",
+"a": {
+"n": "14a25",
+"i": 312,
+"w": "with terms under them",
+"rule": "R1",
+"why": "τινῶν ὄντα closes the chapter as 'with terms under them'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14a25",
+"i": 312,
+"w": "with terms under them",
+"rule": "R1",
+"why": "τινῶν ὄντα closes the chapter",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 312,
+"by": "R7",
+"now": 312,
+"john": [
+312
+]
+},
+{
+"n": "14a30",
+"a": {
+"n": "14a30",
+"i": 58,
+"w": "one thing is said",
+"rule": "R6",
+"why": "δεύτερον is 'Secondly'; the clause after it is this line's, opening on τὸ 'one thing'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14a30",
+"i": 58,
+"w": "one thing is said",
+"rule": "R1",
+"why": "τὸ is 'one thing', first after δεύτερον 'Secondly'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 67,
+"by": "R1",
+"now": 57,
+"john": [
+67
+]
+},
+{
+"n": "14a35",
+"a": {
+"n": "14a35",
+"i": 136,
+"w": "is called 'prior' to",
+"rule": "R5",
+"why": "four closing words pulled back to 'the sequence' (120), 17 earlier words follow: 84 + round(38/42 x 58) = 136",
+"free": false,
+"objection": {
+"i": 142,
+"w": "In the third place",
+"why": "the fraction falls inside the previous line's πρότερον δοκεῖ; the line's own next words, τρίτον δέ, begin at 142"
+}
+},
+"b": {
+"n": "14a35",
+"i": 136,
+"w": "is called 'prior' to",
+"rule": "R5",
+"why": "four words closing the sentence, over 8 earlier words follow; 84 + 38/42 of 58 = 136",
+"free": false,
+"objection": {
+"i": 142,
+"w": "In the third place",
+"why": "the fraction falls inside the previous line's clause; the line's next own words are τρίτον δέ"
+}
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 134,
+"by": "R5",
+"now": 142,
+"john": [
+136
+]
+},
+{
+"n": "14b1",
+"a": {
+"n": "14b1",
+"i": 189,
+"w": "prior to the propositions",
+"rule": "R3",
+"why": "column line: 165 + round(19/45 x 57) = 189",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14b1",
+"i": 189,
+"w": "prior to the propositions",
+"rule": "R3",
+"why": "165 + 19/45 of 57 = 189",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 200,
+"by": "R3",
+"now": 165,
+"john": [
+190
+]
+},
+{
+"n": "14b5",
+"a": {
+"n": "14b5",
+"i": 239,
+"w": "is said to have",
+"rule": "R2",
+"why": "εἶναι τῇ φύσει δοκεῖ is 'is said to have a natural'; only 'priority' is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14b5",
+"i": 239,
+"w": "is said to have",
+"rule": "R1",
+"why": "εἶναι τῇ φύσει δοκεῖ; only 'priority' is earlier",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 241,
+"by": "R1",
+"now": 239,
+"john": [
+241
+]
+},
+{
+"n": "14b10",
+"a": {
+"n": "14b10",
+"i": 286,
+"w": "Yet it would seem",
+"rule": "R5",
+"why": "one closing word, εἰσιν ('are', 275), with 10 earlier words after it: goes to δόξειε δ' ἄν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14b10",
+"i": 286,
+"w": "Yet it would seem",
+"rule": "R5",
+"why": "one closing word (εἰσιν, 'are' 275) with 10 earlier words after it: goes to δόξειε δ' ἄν",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 286,
+"by": "R5",
+"now": 286,
+"john": [
+286
+]
+},
+{
+"n": "14b15",
+"a": {
+"n": "14b15",
+"i": 350,
+"w": "carries with it the",
+"rule": "R1",
+"why": "ἀκολούθησιν πρὸς τὸν ἀληθῆ is 'carries with it the truth'; only 'is reciprocal' is earlier after it",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14b15",
+"i": 350,
+"w": "carries with it the",
+"rule": "R1",
+"why": "ἀκολούθησιν πρὸς is 'carries with it', then the truth of the proposition",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 352,
+"by": "R1",
+"now": 353,
+"john": [
+352
+]
+},
+{
+"n": "14b20",
+"a": {
+"n": "14b20",
+"i": 414,
+"w": "the fact of the",
+"rule": "R1",
+"why": "πρᾶγμα is 'the fact of the man's being'; 'but' is μέντοι of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14b20",
+"i": 414,
+"w": "the fact of the",
+"rule": "R1",
+"why": "πρᾶγμα with its article; 'but' is μέντοι of the line before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 418,
+"by": "R1",
+"now": 420,
+"john": [
+415
+]
+},
+{
+"n": "14b25",
+"a": {
+"n": "14b25",
+"i": 19,
+"w": "is simultaneous with that",
+"rule": "R2",
+"why": "ἐν τῷ αὐτῷ χρόνῳ is 'is simultaneous with'; 'that of the other' fills out αὐτῷ, so no move",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14b25",
+"i": 20,
+"w": "simultaneous with that of",
+"rule": "R2",
+"why": "ἐν τῷ αὐτῷ χρόνῳ is the whole phrase 'simultaneous with that of the other', so own",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 1,
+"third": [],
+"rules": 19,
+"by": "R1",
+"now": 19,
+"john": null
+},
+{
+"n": "14b30",
+"a": {
+"n": "14b30",
+"i": 99,
+"w": "since, if there is",
+"rule": "R7",
+"why": "from 'for' (94): own 2 (for these), earlier 3 (are reciprocally dependent): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14b30",
+"i": 99,
+"w": "since, if there is",
+"rule": "R7",
+"why": "from 'for these' own 2, earlier 3 (are reciprocally dependent): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 99,
+"by": "R7",
+"now": 94,
+"john": null
+},
+{
+"n": "14b35",
+"a": {
+"n": "14b35",
+"i": 163,
+"w": "those species which are",
+"rule": "R1",
+"why": "τὰ is 'those species which'; own 3, earlier 2 (are distinguished): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "14b35",
+"i": 163,
+"w": "those species which are",
+"rule": "R1",
+"why": "τὰ is 'those species which'; own 3, earlier 2 (are distinguished): stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 163,
+"by": "R1",
+"now": 161,
+"john": null
+},
+{
+"n": "15a1",
+"a": {
+"n": "15a1",
+"i": 238,
+"w": "'simultaneous' in nature. Each",
+"rule": "R3",
+"why": "column line: 205 + round(29/32 x 36) = 238",
+"free": false,
+"objection": {
+"i": 232,
+"w": "all such things appear",
+"why": "the fraction falls on ἅμα τῇ φύσει of the line before; τοιαῦτα δοκεῖ εἶναι is 'all such things appear to be'"
+}
+},
+"b": {
+"n": "15a1",
+"i": 238,
+"w": "'simultaneous' in nature",
+"rule": "R3",
+"why": "205 + 29/32 of 36 = 238",
+"free": false,
+"objection": {
+"i": 232,
+"w": "all such things appear",
+"why": "the fraction falls on ἅμα τῇ φύσει of the line before; τοιαῦτα δοκεῖ εἶναι is 'all such things appear to be'"
+}
+},
+"r3": 232,
+"gap": 0,
+"third": [],
+"rules": 238,
+"by": "R3",
+"now": 241,
+"john": null
+},
+{
+"n": "15a5",
+"a": {
+"n": "15a5",
+"i": 291,
+"w": "are prior to species",
+"rule": "R2",
+"why": "πρότερα is 'are prior'; own 2, earlier 2 (to species): a tie stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15a5",
+"i": 295,
+"w": "for the sequence of",
+"rule": "R7",
+"why": "from 'prior' own 1, earlier 2 (to species): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 4,
+"third": [
+"differ"
+],
+"rules": 295,
+"by": "R7",
+"now": 289,
+"john": null
+},
+{
+"n": "15a10",
+"a": {
+"n": "15a10",
+"i": 367,
+"w": "the cause of the",
+"rule": "R7",
+"why": "τὸ ἕτερον is in 'neither' (362): own 2 (neither is), earlier 3 (in any way): moves to αἴτιον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15a10",
+"i": 367,
+"w": "the cause of the",
+"rule": "R7",
+"why": "from 'neither' (τὸ ἕτερον) own 2 (neither is), earlier 3 (in any way): moves to αἴτιον",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 367,
+"by": "R7",
+"now": 367,
+"john": null
+},
+{
+"n": "15a15",
+"a": {
+"n": "15a15",
+"i": 23,
+"w": "that all these sorts",
+"rule": "R7",
+"why": "φανερὸν is 'It is evident' (15): own 3, earlier 5 (in all but one case): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15a15",
+"i": 23,
+"w": "that all these sorts",
+"rule": "R7",
+"why": "from 'It is evident' own 3, earlier 5 (in all but one case): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 15,
+"by": "R6",
+"now": 15,
+"john": null
+},
+{
+"n": "15a20",
+"a": {
+"n": "15a20",
+"i": 67,
+"w": "of the other five",
+"rule": "R2",
+"why": "λοιπῶν κινήσεων is 'of the other five sorts of motion'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15a20",
+"i": 67,
+"w": "of the other five",
+"rule": "R1",
+"why": "λοιπῶν κινήσεων with its opening function words",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 67,
+"by": "R7",
+"now": 74,
+"john": null
+},
+{
+"n": "15a25",
+"a": {
+"n": "15a25",
+"i": 124,
+"w": "is a distinct sort",
+"rule": "R1",
+"why": "εἴη παρὰ τὰς ἄλλας is 'is a distinct sort'; 'Thus' is ὥσθ' of the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15a25",
+"i": 124,
+"w": "is a distinct sort",
+"rule": "R1",
+"why": "εἴη παρὰ τὰς ἄλλας; 'distinct' renders παρά as well as ἑτέρα, so it stays",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 130,
+"by": "R7",
+"now": 122,
+"john": null
+},
+{
+"n": "15a30",
+"a": {
+"n": "15a30",
+"i": 217,
+"w": "alteration. The square, for",
+"rule": "R2",
+"why": "ἀλλοιοῦται closes the sentence as 'alteration'; no earlier words follow",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15a30",
+"i": 217,
+"w": "alteration. The square",
+"rule": "R2",
+"why": "ἀλλοιοῦται closes the sentence before",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 212,
+"by": "R1",
+"now": 218,
+"john": null
+},
+{
+"n": "15b1",
+"a": {
+"n": "15b1",
+"i": 251,
+"w": "Speaking generally, rest is",
+"rule": "R3",
+"why": "column line at the sentence's opening, 0/7",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15b1",
+"i": 251,
+"w": "Speaking generally, rest is",
+"rule": "R3",
+"why": "0/7: the sentence's first word",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 251,
+"by": "R3",
+"now": 251,
+"john": null
+},
+{
+"n": "15b5",
+"a": {
+"n": "15b5",
+"i": 307,
+"w": "thus motion upwards is",
+"rule": "R7",
+"why": "μεταβολή is 'change' (294): own 2 (change, direction), earlier 11 (in the reverse, would seem to be most truly its contrary): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15b5",
+"i": 307,
+"w": "thus motion upwards is",
+"rule": "R7",
+"why": "from 'change' own 2 (change, direction), earlier 11 (in the reverse; would seem to be most truly its contrary): moves",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 307,
+"by": "R7",
+"now": 307,
+"john": null
+},
+{
+"n": "15b10",
+"a": {
+"n": "15b10",
+"i": 376,
+"w": "just as we defined",
+"rule": "R1",
+"why": "καθάπερ is 'just as'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15b10",
+"i": 376,
+"w": "just as we defined",
+"rule": "R1",
+"why": "καθάπερ καὶ ἐπὶ",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"rules": 382,
+"by": "R7",
+"now": 376,
+"john": null
+},
+{
+"n": "15b15",
+"a": {
+"n": "15b15",
+"i": 444,
+"w": "of becoming black; there",
+"rule": "R2",
+"why": "τῷ μέλαν γίγνεσθαι is 'of becoming black'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15b15",
+"i": 444,
+"w": "of becoming black",
+"rule": "R2",
+"why": "τῷ μέλαν γίγνεσθαι",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 444,
+"by": "R1",
+"now": 445,
+"john": null
+},
+{
+"n": "15b20",
+"a": {
+"n": "15b20",
+"i": 46,
+"w": "as, for instance, in",
+"rule": "R1",
+"why": "οἷον is 'as, for instance'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15b20",
+"i": 46,
+"w": "as, for instance, in",
+"rule": "R1",
+"why": "οἷον",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 46,
+"by": "R1",
+"now": 49,
+"john": null
+},
+{
+"n": "15b25",
+"a": {
+"n": "15b25",
+"i": 143,
+"w": "a jar is said",
+"rule": "R1",
+"why": "ἔχειν τὸ κεράμιον λέγεται is 'a jar is said to have'; only 'wine' is earlier",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15b25",
+"i": 143,
+"w": "a jar is said",
+"rule": "R1",
+"why": "ἔχειν τὸ κεράμιον λέγεται; earlier only 'wine'",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 143,
+"by": "R1",
+"now": 143,
+"john": null
+},
+{
+"n": "15b30",
+"a": {
+"n": "15b30",
+"i": 214,
+"w": "we mean simply that",
+"rule": "R2",
+"why": "σημαίνομεν is 'we mean'",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "15b30",
+"i": 214,
+"w": "we mean simply that",
+"rule": "R1",
+"why": "σημαίνομεν",
+"free": false,
+"objection": null
+},
+"r3": null,
+"gap": 0,
+"third": [],
+"rules": 214,
+"by": "R1",
+"now": 224,
+"john": null
+}
+]

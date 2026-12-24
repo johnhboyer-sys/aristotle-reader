@@ -1,0 +1,786 @@
+[
+ {
+  "n": "8b25",
+  "i": 0,
+  "w": "By 'quality' I mean",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b30",
+  "i": 69,
+  "w": "is, it is agreed",
+  "rule": "R1",
+  "why": "dokei ... einai opens on 'is, it is agreed'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8b35",
+  "i": 117,
+  "w": "By a disposition",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a1",
+  "i": 175,
+  "w": "So it is with",
+  "rule": "R3",
+  "why": "column line, k=0: sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a5",
+  "i": 225,
+  "w": "which are of a",
+  "rule": "R7",
+  "why": "opens on 'to call'; own 2 (to call), earlier 3 (those conditions habits): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a10",
+  "i": 292,
+  "w": "difficult to alter",
+  "rule": "R2",
+  "why": "line finishes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a15",
+  "i": 366,
+  "w": "or healthy or sickly",
+  "rule": "R1",
+  "why": "e hygieinous",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a20",
+  "i": 426,
+  "w": "not in virtue of",
+  "rule": "R1",
+  "why": "ou to diakeisthai",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a25",
+  "i": 484,
+  "w": "Hardness is predicated",
+  "rule": "R1",
+  "why": "echei has no English of its own; next words are 'Hardness'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a30",
+  "i": 541,
+  "w": "together with all that",
+  "rule": "R7",
+  "why": "opens on 'sourness'; own 1, earlier 7 (are examples of this sort of quality): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9a35",
+  "i": 602,
+  "w": "and so in all",
+  "rule": "R6",
+  "why": "clause start, 'and' renders de kai",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b1",
+  "i": 626,
+  "w": "in any way",
+  "rule": "R3",
+  "why": "608 + round(11/13 x 21) = 626",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b5",
+  "i": 669,
+  "w": "What is meant is",
+  "rule": "R1",
+  "why": "ti has no English; to de is 'What is meant is that'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b10",
+  "i": 721,
+  "w": "are not said to",
+  "rule": "R1",
+  "why": "ou, with its helping verb at the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b15",
+  "i": 783,
+  "w": "to such affections",
+  "rule": "R1",
+  "why": "ton toiouton ti pathon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b20",
+  "i": 858,
+  "w": "if caused by certain",
+  "rule": "R7",
+  "why": "opens on 'conditions'; own 1, earlier 4 (therefore of this kind): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b25",
+  "i": 912,
+  "w": "and are difficult to",
+  "rule": "R7",
+  "why": "opens on 'they come about'; own 3, earlier 5 (through long disease or sunburn): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b30",
+  "i": 970,
+  "w": "in virtue of them",
+  "rule": "R2",
+  "why": "line finishes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b35",
+  "i": 1030,
+  "w": "That temper with which",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a1",
+  "i": 1052,
+  "w": "mean such conditions as",
+  "rule": "R3",
+  "why": "1030 + round(17/24 x 31) = 1052",
+  "free": false,
+  "objection": {
+   "i": 1055,
+   "w": "as insanity, irascibility",
+   "why": "the fraction splits 'I mean', which renders the earlier line; the line's own words begin at 'as insanity, irascibility'"
+  }
+ },
+ {
+  "n": "10a5",
+  "i": 1103,
+  "w": "for in virtue of",
+  "rule": "R6",
+  "why": "kai ta toiauta has no English of its own; clause start of the next words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a10",
+  "i": 1169,
+  "w": "not qualities, but affections",
+  "rule": "R1",
+  "why": "own 2, earlier 2: tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a15",
+  "i": 1218,
+  "w": "a thing is said",
+  "rule": "R7",
+  "why": "opens on 'is'; own 1, earlier 3 (triangular or quadrangular): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a20",
+  "i": 1285,
+  "w": "of the parts composing",
+  "rule": "R1",
+  "why": "ton morion is the earliest of the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a25",
+  "i": 1344,
+  "w": "There may be other",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a30",
+  "i": 1420,
+  "w": "Thus the terms",
+  "rule": "R7",
+  "why": "opens on 'the name'; own 2, earlier more (is derived from that of the quality): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a35",
+  "i": 1476,
+  "w": "who is so called",
+  "rule": "R1",
+  "why": "ho kata dynamin ... legomenos",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b1",
+  "i": 1490,
+  "w": "that of any quality",
+  "rule": "R3",
+  "why": "1466 + 14/16 x 28 (24.5, rounded to 24) = 1490",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b5",
+  "i": 1548,
+  "w": "and the name given",
+  "rule": "R6",
+  "why": "R1 place 'to those disposed'; the clause before it is this line's legontai (the name given)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b10",
+  "i": 1640,
+  "w": "which have a name",
+  "rule": "R7",
+  "why": "opens on 'those things are said'; own 4, earlier 7 (to be possessed of some specific quality): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b15",
+  "i": 1707,
+  "w": "that which is unjust",
+  "rule": "R1",
+  "why": "adikon, stepping back over 'that which is'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b20",
+  "i": 1780,
+  "w": "that justice is the",
+  "rule": "R1",
+  "why": "he dikaiosyne, stepping back over 'that'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b30",
+  "i": 1889,
+  "w": "Though this is generally",
+  "rule": "R6",
+  "why": "alla ta pleista is put first; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b35",
+  "i": 1952,
+  "w": "but that people vary",
+  "rule": "R1",
+  "why": "hetton mentoi echein",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a1",
+  "i": 1968,
+  "w": "is the case with",
+  "rule": "R3",
+  "why": "1937 + round(23/34 x 46) = 1968",
+  "free": false,
+  "objection": {
+   "i": 1965,
+   "w": "and that this is",
+   "why": "the fraction falls inside 'this is the case', which renders this line's hosautos de kai as a whole"
+  }
+ },
+ {
+  "n": "11a5",
+  "i": 2035,
+  "w": "and so on",
+  "rule": "R7",
+  "why": "opens on 'more healthy'; own 2, earlier 4 (or just than another): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a10",
+  "i": 2100,
+  "w": "be said to differ",
+  "rule": "R2",
+  "why": "own 4, earlier 3 (from one another): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a15",
+  "i": 2160,
+  "w": "Whereas none of the",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a20",
+  "i": 2220,
+  "w": "We must not be",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a25",
+  "i": 2270,
+  "w": "as a genus",
+  "rule": "R1",
+  "why": "genos ousa",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a30",
+  "i": 2328,
+  "w": "is said to be",
+  "rule": "R1",
+  "why": "legetai",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a35",
+  "i": 2400,
+  "w": "Those particular branches",
+  "rule": "R1",
+  "why": "hautai",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b1",
+  "i": 0,
+  "w": "Action and affection both",
+  "rule": "R3",
+  "why": "column line, k=0: chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b5",
+  "i": 37,
+  "w": "of variation of degree",
+  "rule": "R1",
+  "why": "to mallon; 'also' is the earlier line's kai",
+  "free": false,
+  "objection": {
+   "i": 34,
+   "w": "They also admit of",
+   "why": "R1 passes over the opening of the sentence, whose only earlier word is 'also'"
+  }
+ },
+ {
+  "n": "11b10",
+  "i": 73,
+  "w": "So much, then",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b15",
+  "i": 0,
+  "w": "The proposed categories have",
+  "rule": "R1",
+  "why": "the first three words have no English in this chapter; next words open it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b20",
+  "i": 54,
+  "w": "Let me sketch my",
+  "rule": "R1",
+  "why": "hos typo eipein is put first; toiouton has no English of its own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b25",
+  "i": 128,
+  "w": "are explained by a",
+  "rule": "R1",
+  "why": "legetai is the earliest of the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b30",
+  "i": 193,
+  "w": "to its opposite, knowledge",
+  "rule": "R7",
+  "why": "opens on 'is explained'; own 2, earlier 3 (by its relation): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b35",
+  "i": 255,
+  "w": "but are contrary",
+  "rule": "R1",
+  "why": "enantia mentoi",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a1",
+  "i": 317,
+  "w": "which they are naturally",
+  "rule": "R3",
+  "why": "308 + round(6/23 x 34) = 317",
+  "free": false,
+  "objection": {
+   "i": 313,
+   "w": "that the subjects in",
+   "why": "the fraction splits 'in which'; the line's hoste en hois begins at 'that the subjects'"
+  }
+ },
+ {
+  "n": "12a5",
+  "i": 370,
+  "w": "and it is necessary",
+  "rule": "R7",
+  "why": "opens on 'present'; own 1, earlier 6 (in the body of an animal): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a10",
+  "i": 438,
+  "w": "no such necessity obtains",
+  "rule": "R1",
+  "why": "me anankaion; 'with regard to which' is the earlier line's hon",
+  "free": false,
+  "objection": {
+   "i": 427,
+   "w": "On the other hand",
+   "why": "R1 passes over the sentence's opening words, which render this line's de ge"
+  }
+ },
+ {
+  "n": "12a15",
+  "i": 497,
+  "w": "of many other things",
+  "rule": "R1",
+  "why": "allon pollon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a20",
+  "i": 581,
+  "w": "the other. Some",
+  "rule": "R2",
+  "why": "line finishes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a25",
+  "i": 643,
+  "w": "unjust",
+  "rule": "R2",
+  "why": "the line's one word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a30",
+  "i": 705,
+  "w": "when the faculty or",
+  "rule": "R7",
+  "why": "opens on 'capable'; own 1, earlier 9 (of some particular faculty or possession has suffered privation): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a35",
+  "i": 788,
+  "w": "To be without",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a40",
+  "i": 855,
+  "w": "equivalent to 'being blind'",
+  "rule": "R1",
+  "why": "tauton to typhlon einai",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b1",
+  "i": 877,
+  "w": "is by no means",
+  "rule": "R3",
+  "why": "867 + 7/12 x 18 (10.5, rounded to 10) = 877",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b5",
+  "i": 934,
+  "w": "opposed to having sight",
+  "rule": "R2",
+  "why": "antikeitai, third word, comes first in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b10",
+  "i": 975,
+  "w": "propositions; yet these",
+  "rule": "R2",
+  "why": "line finishes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b15",
+  "i": 1026,
+  "w": "also the fact which",
+  "rule": "R1",
+  "why": "kai to hyph' hekateron; 'so' is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b20",
+  "i": 1103,
+  "w": "is not said to",
+  "rule": "R1",
+  "why": "legoit' an, with its helping verb",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b25",
+  "i": 1151,
+  "w": "the sight of blindness",
+  "rule": "R2",
+  "why": "line finishes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b30",
+  "i": 1215,
+  "w": "for it is those",
+  "rule": "R6",
+  "why": "clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b35",
+  "i": 1286,
+  "w": "may very well be",
+  "rule": "R7",
+  "why": "opens on 'something intermediate'; own 2, earlier 3 (between these contraries): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b40",
+  "i": 1355,
+  "w": "one or the other",
+  "rule": "R2",
+  "why": "own 4, earlier 3 (should be present; 'in the subject' is supplied): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a1",
+  "i": 1385,
+  "w": "must needs be present",
+  "rule": "R3",
+  "why": "1373 + round(5/26 x 60) = 1385",
+  "free": false,
+  "objection": {
+   "i": 1380,
+   "w": "that one of the",
+   "why": "the fraction parts subject from verb and lands on 'must needs', the earlier line's ananke; this line's thateron auton is 'one of the two'"
+  }
+ },
+ {
+  "n": "13a5",
+  "i": 1465,
+  "w": "have either the one",
+  "rule": "R1",
+  "why": "thateron auton hyparchein",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a10",
+  "i": 1572,
+  "w": "capable of sight",
+  "rule": "R7",
+  "why": "opens on 'is'; own 1, earlier 2 (by nature): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a15",
+  "i": 1677,
+  "w": "and that in a",
+  "rule": "R1",
+  "why": "kai toutois aphorismenos; only to hen stands before it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a20",
+  "i": 1734,
+  "w": "one of the contraries",
+  "rule": "R1",
+  "why": "to hen is the earliest of the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a25",
+  "i": 1804,
+  "w": "and if he should",
+  "rule": "R6",
+  "why": "eis to beltio einai has no English of its own; clause start of ean de",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a30",
+  "i": 1874,
+  "w": "it will change him",
+  "rule": "R6",
+  "why": "R1 place 'in the contrary'; the clause before it is mostly this line's apokathistesin (will change him, establish him)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a35",
+  "i": 1930,
+  "w": "does not regain his",
+  "rule": "R7",
+  "why": "opens on 'The man'; own 2, earlier 4 (who has become blind): moves; 'not' taken with its verb",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b1",
+  "i": 1967,
+  "w": "manifestly to a class",
+  "rule": "R3",
+  "why": "1960 + round(8/15 x 14) = 1967",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b5",
+  "i": 2007,
+  "w": "of correlatives, nor",
+  "rule": "R1",
+  "why": "pros ti",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b10",
+  "i": 2075,
+  "w": "'blindness'. In short",
+  "rule": "R2",
+  "why": "line finishes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b15",
+  "i": 2144,
+  "w": "but not even of",
+  "rule": "R7",
+  "why": "opens on 'is the contrary'; own 3, earlier 4 (of Socrates is well): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b20",
+  "i": 2209,
+  "w": "In the case of",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b25",
+  "i": 2295,
+  "w": "able to acquire",
+  "rule": "R1",
+  "why": "pephyken echein",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b30",
+  "i": 2340,
+  "w": "of the two propositions",
+  "rule": "R4",
+  "why": "the opening ('Socrates is not ill') follows the line's 'manifestly, if Socrates exists'; 2334 + round(4/24 x 33) = 2340",
+  "free": false,
+  "objection": {
+   "i": 2335,
+   "w": "manifestly, if Socrates exists",
+   "why": "the fraction splits 'one of the two'; the line's own words begin at 'manifestly'"
+  }
+ },
+ {
+  "n": "13b35",
+  "i": 2401,
+  "w": "are opposite in the",
+  "rule": "R2",
+  "why": "the line's one word; nothing of its own follows the earlier line's English",
+  "free": false,
+  "objection": null
+ }
+]

@@ -1,0 +1,570 @@
+[
+ {
+  "n": "16a1",
+  "i": 0,
+  "w": "First we must define",
+  "rule": "R3",
+  "why": "column start, fraction 0/18",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16a10",
+  "i": 111,
+  "w": "thoughts which do not",
+  "rule": "R1",
+  "why": "noema aneu tou aletheuein; the words before in the clause are 16a9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16a20",
+  "i": 10,
+  "w": "which has no reference",
+  "rule": "R1",
+  "why": "aneu chronou, at a clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16a25",
+  "i": 70,
+  "w": "in the latter it",
+  "rule": "R1",
+  "why": "en de toutois",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b5",
+  "i": 275,
+  "w": "or a false",
+  "rule": "R2",
+  "why": "oute pseudetai closes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b15",
+  "i": 147,
+  "w": "since they apply",
+  "rule": "R1",
+  "why": "hoti homoios",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b20",
+  "i": 209,
+  "w": "are substantival and have",
+  "rule": "R1",
+  "why": "esti; own 1, earlier 1 (substantival): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17a1",
+  "i": 135,
+  "w": "natural means by which",
+  "rule": "R3",
+  "why": "127-150, 24 words x 5/15 = 8",
+  "free": false,
+  "objection": {
+   "i": 130,
+   "w": "meaning, not as being",
+   "why": "the line opens on semantikos 'meaning'; the fraction falls inside the phrase 'natural means'"
+  }
+ },
+ {
+  "n": "17a35",
+  "i": 107,
+  "w": "which have the same",
+  "rule": "R1",
+  "why": "ten tou autou kata tou autou",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b1",
+  "i": 28,
+  "w": "that which is not",
+  "rule": "R3",
+  "why": "0-52, 53 words x 29/54 = 28",
+  "free": false,
+  "objection": {
+   "i": 37,
+   "w": "a universal, 'Callias'",
+   "why": "the fraction falls in the English of 17a40 (kath hekaston de ho me); the line opens on 'a universal'"
+  }
+ },
+ {
+  "n": "17b15",
+  "i": 217,
+  "w": "under such circumstances",
+  "rule": "R1",
+  "why": "katholou to katholou kategorethesetai, very freely; own 3, earlier 2 (be true): stays",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "18a1",
+  "i": 609,
+  "w": "particular character of the",
+  "rule": "R3",
+  "why": "583-625, 43 words x 19/32 = 26",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a30",
+  "i": 31,
+  "w": "either when the subject",
+  "rule": "R6",
+  "why": "ton katholou 'when the subject is universal'; back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b5",
+  "i": 326,
+  "w": "nothing is or takes",
+  "rule": "R1",
+  "why": "ouden oute estin; ara is skipped",
+  "free": false,
+  "objection": {
+   "i": 321,
+   "w": "Now if this be",
+   "why": "the sentence opens here and the whole clause 'Now if this be so' renders this line's ara"
+  }
+ },
+ {
+  "n": "18b20",
+  "i": 608,
+  "w": "the opposite would still",
+  "rule": "R1",
+  "why": "ten kataphasin me alethe; the English runs the two halves of the argument together",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "18b35",
+  "i": 832,
+  "w": "the moment in the",
+  "rule": "R4",
+  "why": "ex anankes esesthai comes after 'that which was truly'; 809-846, 38 words x 15/25 = 23",
+  "free": false,
+  "objection": {
+   "i": 826,
+   "w": "that which was truly",
+   "why": "the fraction falls in the English of 18b36 (eipein tote); this line's own words begin at the clause start"
+  }
+ },
+ {
+  "n": "19a5",
+  "i": 991,
+  "w": "it will be, cannot",
+  "rule": "R1",
+  "why": "estai; 'that' is hoti of 19a4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a20",
+  "i": 1180,
+  "w": "the affirmation is no",
+  "rule": "R1",
+  "why": "he kataphasis; own 4 (the affirmation is true), earlier 4 (no more, no more): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a25",
+  "i": 1257,
+  "w": "For there is a",
+  "rule": "R7",
+  "why": "opens on 'non-existence' (1251): own 1, earlier 5 (is the outcome of necessity): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a30",
+  "i": 1342,
+  "w": "A sea-fight must either",
+  "rule": "R1",
+  "why": "ananke esesthai naumachian; 'Let me illustrate' goes with lego of 19a29",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b1",
+  "i": 1493,
+  "w": "plain that it is",
+  "rule": "R3",
+  "why": "1490-1513, 24 words x 2/18 = 3",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b25",
+  "i": 328,
+  "w": "is added either to",
+  "rule": "R1",
+  "why": "proskeisetai, among the first three words, comes first in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b30",
+  "i": 391,
+  "w": "'is not' are added",
+  "rule": "R1",
+  "why": "to ouk estin; 'and' is kai of 19b29",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b35",
+  "i": 459,
+  "w": "Yet here it is",
+  "rule": "R7",
+  "why": "ou dikaios is 'not-just' (454): own 1, earlier 4 (Every man is not-just): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a5",
+  "i": 610,
+  "w": "which applied when the",
+  "rule": "R1",
+  "why": "houto tithemena hos an ei",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a10",
+  "i": 684,
+  "w": "This is plain from",
+  "rule": "R1",
+  "why": "delon de ek toude, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a25",
+  "i": 903,
+  "w": "a certain positive proposition",
+  "rule": "R1",
+  "why": "kataphesai alethes, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a30",
+  "i": 988,
+  "w": "is correct. This last",
+  "rule": "R2",
+  "why": "alethes closes the sentence; no earlier words follow, so R5 does not apply",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b1",
+  "i": 1127,
+  "w": "The conversion of",
+  "rule": "R3",
+  "why": "column start, fraction 0/16",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b5",
+  "i": 1193,
+  "w": "the appropriate contradictory is",
+  "rule": "R1",
+  "why": "apophasis",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b10",
+  "i": 1252,
+  "w": "'man is white'; thus",
+  "rule": "R1",
+  "why": "esti leukos anthropos; 'of the proposition' is tou of 20b9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b20",
+  "i": 107,
+  "w": "of an affirmation, nor",
+  "rule": "R1",
+  "why": "katapheses; the next clause is 20b21, so nothing to pass over",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b35",
+  "i": 350,
+  "w": "'white' as separate predicates",
+  "rule": "R1",
+  "why": "leukon; 'as separate predicates' is supplied and counts for neither",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b40",
+  "i": 466,
+  "w": "a white white man",
+  "rule": "R1",
+  "why": "leukos leukos; own 2, earlier 1 (man): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a1",
+  "i": 478,
+  "w": "combine the predicates 'musical'",
+  "rule": "R3",
+  "why": "474-491, 18 words x 2/9 = 4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a5",
+  "i": 532,
+  "w": "that if a man",
+  "rule": "R1",
+  "why": "hoti, ei tis; 'it is manifest' is delon of 21a6",
+  "free": false,
+  "objection": {
+   "i": 528,
+   "w": "Thus it is manifest",
+   "why": "the place passes over the opening of the sentence and paragraph; 'Thus' is this line's oun"
+  }
+ },
+ {
+  "n": "21a15",
+  "i": 683,
+  "w": "simply that he is",
+  "rule": "R1",
+  "why": "haplos agathos; own 2 (simply, good), earlier 2 (a shoemaker): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a20",
+  "i": 804,
+  "w": "man is a man",
+  "rule": "R1",
+  "why": "anthropon anthropon; 'some one particular' is ton tina of 21a19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a25",
+  "i": 889,
+  "w": "possible, but when they",
+  "rule": "R2",
+  "why": "alethes closes the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a30",
+  "i": 964,
+  "w": "the nouns are expanded",
+  "rule": "R1",
+  "why": "ant onomaton; own 4, earlier 2 (into definitions): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b35",
+  "i": 554,
+  "w": "Thus the propositions",
+  "rule": "R1",
+  "why": "dio, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a1",
+  "i": 599,
+  "w": "never be true of",
+  "rule": "R3",
+  "why": "588-609, 22 words x 5/10 = 11",
+  "free": false,
+  "objection": {
+   "i": 595,
+   "w": "'it cannot be' can",
+   "why": "the line opens on me dynaton einai 'it cannot be'; the fraction passes over it"
+  }
+ },
+ {
+  "n": "22a10",
+  "i": 781,
+  "w": "in making these terms",
+  "rule": "R1",
+  "why": "tauta poiounta; own 4, earlier 4 (into affirmations and denials): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a20",
+  "i": 97,
+  "w": "that it should not",
+  "rule": "R1",
+  "why": "me einai",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a30",
+  "i": 232,
+  "w": "It is not impossible",
+  "rule": "R1",
+  "why": "ouk adynaton me einai, table row",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a35",
+  "i": 312,
+  "w": "The negative of the",
+  "rule": "R1",
+  "why": "he apophasis tou adynatou, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b5",
+  "i": 483,
+  "w": "with a contrary subject",
+  "rule": "R5",
+  "why": "four words close the sentence, 9 earlier words follow 'is equivalent' (479); 450-492, 43 words x 14/18 = 33",
+  "free": false,
+  "objection": {
+   "i": 493,
+   "w": "For when it is",
+   "why": "the fraction falls in the English of 22b4 (enantios); this line's next sentence begins here"
+  }
+ },
+ {
+  "n": "22b35",
+  "i": 999,
+  "w": "and thus it would",
+  "rule": "R1",
+  "why": "hoste estai, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a1",
+  "i": 1084,
+  "w": "which involve a rational",
+  "rule": "R3",
+  "why": "1048-1130, 83 words x 21/48 = 36",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a5",
+  "i": 1145,
+  "w": "thus much has been",
+  "rule": "R1",
+  "why": "touto men toutou charin eiretai; 'However' is alla of 23a4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a15",
+  "i": 1337,
+  "w": "but while we cannot",
+  "rule": "R6",
+  "why": "R1 on 'cannot'; the clause opens with men oun of the same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a25",
+  "i": 1483,
+  "w": "prior to their potentiality",
+  "rule": "R1",
+  "why": "protera",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a30",
+  "i": 34,
+  "w": "in the proposition 'every",
+  "rule": "R1",
+  "why": "the first half is not repeated in the English; toi pas anthropos adikos; 'or' is 23a29",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b5",
+  "i": 290,
+  "w": "concerning a bad thing",
+  "rule": "R1",
+  "why": "kakou hoti kakon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b10",
+  "i": 379,
+  "w": "we must nevertheless refuse",
+  "rule": "R1",
+  "why": "theteon, clause start; own 4 (we must, to treat), earlier 1 (refuse)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b15",
+  "i": 471,
+  "w": "error is a like",
+  "rule": "R2",
+  "why": "apatai; own 1, earlier 1 (like), the rest supplied: a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b35",
+  "i": 815,
+  "w": "good, parallel with the",
+  "rule": "R1",
+  "why": "agathon ends the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b40",
+  "i": 920,
+  "w": "since both qualities might",
+  "rule": "R1",
+  "why": "hama gar kai tauta an eie; 'for this too might be true' is the bracketed clause of 23b39",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24a5",
+  "i": 1007,
+  "w": "will form the contrary",
+  "rule": "R1",
+  "why": "estai; own 2, earlier 2 (the contrary): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24b1",
+  "i": 1087,
+  "w": "not good. If therefore",
+  "rule": "R3",
+  "why": "1077-1088, 12 words x 6/7 = 10",
+  "free": false,
+  "objection": null
+ }
+]

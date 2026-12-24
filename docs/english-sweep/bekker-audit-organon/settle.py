@@ -15,7 +15,7 @@ def answers(pat):
     Y = {}
     for f in sorted(glob.glob(f'{R}/answers/{pat}')): Y.update({x['n']: x for x in json.load(open(f))})
     return Y
-third, D, E = answers('t*-c.json'), answers('d*-d.json'), answers('e*-e.json'); P6, P7 = answers('f*-f.json'), answers('f*-g.json'); need = {t['bekker'] for t in T if F[t['bekker']]['third']}; assert need <= set(third), ('a number that needs a third reader has none', need - set(third))
+third, D, E = answers('t*-c.json'), answers('d*-d.json'), answers('e*-e.json'); P6, P7 = answers('f*-f.json'), answers('f*-g.json'); Q1, Q2 = answers('r*-o.json'), answers('r*-s.json'); need = {t['bekker'] for t in T if F[t['bekker']]['third']}; assert need <= set(third), ('a number that needs a third reader has none', need - set(third))
 FIX = json.load(open(f'{H}/{K}/later.json')) if os.path.exists(f'{H}/{K}/later.json') else {}         # {number: {i, w, rule, why, how}}, each with its reason
 WRE = re.compile(r"[A-Za-z’'-]+"); prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'dir': w_['dir'], 'books': w_['books'], 'chapter_marker': w_['marker']}).items()}; pos = {}
 for k in C:
@@ -39,12 +39,16 @@ for t in T:
     if n in P6 and n in P7:                       # some reader stood against the word: two more, one of another model; the word needs a lead of two readings over any other
         V = [a, b] + [q[n] for q in (third, D, E, P6, P7) if n in q]; y, m_, split = carry(V, t['rules']); m2 = sum(abs(q['i'] - split['i']) <= 2 for q in V if abs(q['i'] - y['i']) > 2) if split else 0
         how = f'{m_} of {len(V)}' if m_ >= m2 + 2 else 'unsettled'; word = word if word and abs(word[0]['i'] - y['i']) <= 2 else None; split = split if how == 'unsettled' else None
-    if n in FIX: y = FIX[n]; how = y['how']; word = None; split = None
+    if n in Q1 and n in Q2:                       # turns on R7's count: two counters, one of each model, made it word by word
+        if abs(Q1[n]['i'] - Q2[n]['i']) <= 2: y = Q1[n]; how = 'counted'; split = None
+        else: y, split = (Q1[n], Q2[n]) if sum(abs(q - Q1[n]['i']) <= 2 for q in (a['i'], b['i'])) >= sum(abs(q - Q2[n]['i']) <= 2 for q in (a['i'], b['i'])) else (Q2[n], Q1[n]); how = 'unsettled'
+        word = word if word and abs(word[0]['i'] - y['i']) <= 2 else None
+    if n in FIX: y = FIX[n]; how = y['how']; word = None; split = y.get('other')
     if t['john'] and n != '55b10':                # he meant to come back to 55b10
         j_ = min(t['john'], key=lambda q: min(abs(q - y['i']), abs(q - (t['rules'] if t['rules'] is not None else y['i'])))); y = dict(i=j_, w=' '.join(W[j_:j_ + 4]), rule=y['rule'], why='his ruling'); how = 'John'; word = None; split = None
     assert agrees(W, y['i'], low(y['w'])), (n, y['i'], y['w']); g = lambda q: dict(i=q['i'], w=q['w'], why=q.get('why'))
     rows.append(dict(n=n, chapter=k, i=y['i'], half=part(k, y['i'], y['w']), rule=y['rule'], how=how, why=y['why'], rule_word=word and g(word[0]), reader_word=word and g(word[1]), other=split and g(split), free=[a['free'], b['free']], moved=[bool(q.get('moved')) for q in (a, b)],
-        readers=[a['i'], b['i']] + [q[n]['i'] for q in (third, D, E, P6, P7) if n in q], john=t['john'], sent=x['third'], script=t['rules'], script_rule=t['by'], script1=t['rules1'], now=t['now'], stored=t['stored'], greek=t['greek'], words=' '.join(W[y['i']:y['i'] + 6])))
+        readers=[a['i'], b['i']] + [q[n]['i'] for q in (third, D, E, P6, P7, Q1, Q2) if n in q], john=t['john'], sent=x['third'], script=t['rules'], script_rule=t['by'], script1=t['rules1'], now=t['now'], stored=t['stored'], greek=t['greek'], words=' '.join(W[y['i']:y['i'] + 6])))
 json.dump([r['n'] for r in rows if r['how'] in ('third, confirmed', 'three of five', 'unsettled') and any(abs(q - r['i']) > 2 for q in r['readers'])], open(f'{R}/against.json', 'w')); json.dump(lone, open(f'{R}/lone.json', 'w')); json.dump(wait, open(f'{R}/wait.json', 'w'))
 if lone: print('  rest on one deciding reader, to be read again:', len(lone))
 if wait: print('  the further reader differs, one more is needed on:', wait)

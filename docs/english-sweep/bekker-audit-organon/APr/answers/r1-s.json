@@ -1,0 +1,371 @@
+[
+ {
+  "n": "25b35",
+  "i": 96,
+  "w": "I call that term",
+  "rule": "R7",
+  "why": "one-word ending, too few earlier words for R5; from 'by a perfect': own 1 (perfect), earlier 2 (a ... syllogism), 'by' supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "26a15",
+  "i": 381,
+  "w": "a syllogism is possible",
+  "rule": "R1",
+  "why": "own 2 (a syllogism), earlier 2 (is possible): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "26b5",
+  "i": 755,
+  "w": "all C is B",
+  "rule": "R1",
+  "why": "own 2 (all, is), earlier 2 (C, B): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "27b25",
+  "i": 951,
+  "w": "let M belong to",
+  "rule": "R6",
+  "why": "clause 'let M belong to all' is mostly this line's; own 4 (let, belong, to all), earlier 2 (M, N): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "27b35",
+  "i": 1091,
+  "w": "the premisses are similar",
+  "rule": "R1",
+  "why": "own 3 (the premisses are), earlier 3 (similar in form): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "29a25",
+  "i": 71,
+  "w": "for if the premisses",
+  "rule": "R6",
+  "why": "'for if' belongs to this line (gar, and the genitive absolute it shares); own 4 (for if the premisses), earlier 2 (are converted): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "29b30",
+  "i": 11,
+  "w": "or may belong to",
+  "rule": "R1",
+  "why": "own 3 (or may belong), 'to something else' at most 3 earlier: not more, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "31a15",
+  "i": 565,
+  "w": "which were used in",
+  "rule": "R1",
+  "why": "'were used' is supplied; own 1 (which), earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "32a35",
+  "i": 275,
+  "w": "'it is possible for",
+  "rule": "R1",
+  "why": "the whole quoted formula unpacks to tini; its supplied words count for neither, no earlier word to move past",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "34a15",
+  "i": 352,
+  "w": "we speak of the",
+  "rule": "R7",
+  "why": "own 1 (other), earlier 3 (spheres in which, hosachos): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "35a20",
+  "i": 1411,
+  "w": "we shall again have",
+  "rule": "R1",
+  "why": "own 2 (we shall), earlier 1 (again): stays; R5 fails for want of earlier words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "35b30",
+  "i": 61,
+  "w": "necessary the conclusion will",
+  "rule": "R1",
+  "why": "'the conclusion will be' goes with this line's genitives or is supplied; no earlier word after 'necessary': stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "36b5",
+  "i": 700,
+  "w": "the major premiss is",
+  "rule": "R1",
+  "why": "own 3 (the major premiss), earlier 3 (is particular, necessary), 'and' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "38a15",
+  "i": 16,
+  "w": "a syllogistic conclusion can",
+  "rule": "R1",
+  "why": "own 3 (a syllogistic conclusion), earlier 3 (can be drawn): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "38a25",
+  "i": 148,
+  "w": "may belong to all",
+  "rule": "R1",
+  "why": "own 2 (may belong), earlier 2 (to all): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "47a40",
+  "i": 519,
+  "w": "should be found in",
+  "rule": "R1",
+  "why": "own 3 (should be found), earlier 3 (in both premisses): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "48b40",
+  "i": 600,
+  "w": "we state this universally",
+  "rule": "R1",
+  "why": "own 3 (we state, universally), earlier 3 (this, without qualification): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "50b25",
+  "i": 232,
+  "w": "to no C for",
+  "rule": "R1",
+  "why": "own 2 (to no), earlier 1 (C): stays; R5 fails for want of earlier words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "53b30",
+  "i": 361,
+  "w": "it does not matter",
+  "rule": "R6",
+  "why": "'it does not matter which' renders hopoterasoun; own 9, earlier at most 1 (false): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "54a10",
+  "i": 678,
+  "w": "of the Cs since",
+  "rule": "R7",
+  "why": "own 1 (belonged), earlier 2 (to none): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b15",
+  "i": 138,
+  "w": "to all B and",
+  "rule": "R1",
+  "why": "own 2 (to all), earlier 1 (B): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b35",
+  "i": 389,
+  "w": "but to no pitch",
+  "rule": "R6",
+  "why": "clause opens on 'but' (de); own 3 (but to no), earlier 1 (pitch): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b40",
+  "i": 452,
+  "w": "should belong to some",
+  "rule": "R1",
+  "why": "own 3 (should belong, some), earlier 3 (to, B, and): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "56a15",
+  "i": 651,
+  "w": "to some white things",
+  "rule": "R1",
+  "why": "own 2 (to some), earlier 2 (white things): tie, stays; the clause before opens with leuko of the line above, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "59b5",
+  "i": 51,
+  "w": "the other premiss should",
+  "rule": "R1",
+  "why": "own 3 (the other premiss), earlier 3 (should be destroyed): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "60a35",
+  "i": 284,
+  "w": "but if the conclusion",
+  "rule": "R6",
+  "why": "the clause 'but if ... contradictory' unpacks antikeimenos d'; repeated words are supplied, own words outnumber earlier: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62a5",
+  "i": 936,
+  "w": "the impossible does not",
+  "rule": "R1",
+  "why": "own 4 (the impossible does, result), earlier 4 (not, from the hypothesis): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62a30",
+  "i": 120,
+  "w": "the problem in hand",
+  "rule": "R1",
+  "why": "own 4 (the problem in hand), earlier 3 (is not proved): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "64a5",
+  "i": 263,
+  "w": "after taking 'every science",
+  "rule": "R1",
+  "why": "own 2 (after taking), earlier 2 ('every science): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "64b25",
+  "i": 995,
+  "w": "or we must argue",
+  "rule": "R1",
+  "why": "'we must' only repeats dei and is supplied; own 'or', no earlier word counted: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "66a10",
+  "i": 683,
+  "w": "the impossibility would result",
+  "rule": "R1",
+  "why": "own 2 (the impossibility), earlier 2 (would result): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "66a40",
+  "i": 208,
+  "w": "whether D belongs to",
+  "rule": "R1",
+  "why": "first three words (G, all', ei) show earliest at 'whether D', set before the earlier clause; fewer than three own words would follow 'belongs' before the semicolon: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "67a35",
+  "i": 875,
+  "w": "to C e g",
+  "rule": "R7",
+  "why": "own 1 (A), earlier 3 (does not belong), 'knowing' supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "68a40",
+  "i": 775,
+  "w": "his love would prefer",
+  "rule": "R1",
+  "why": "own 2 (his love), earlier 2 (would prefer): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "68b5",
+  "i": 860,
+  "w": "it is most dependent",
+  "rule": "R1",
+  "why": "line begins right after 'And if', stepping back over supplied 'it is'; own words not outnumbered by 'dependent': stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "68b35",
+  "i": 325,
+  "w": "the major to belong",
+  "rule": "R1",
+  "why": "only 5-7 earlier words so no R5; own 5 (the major, to the middle), earlier 5 (by means of the third), 'to belong' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b5",
+  "i": 69,
+  "w": "can be proved only",
+  "rule": "R1",
+  "why": "own 4 (can be proved only), earlier 4 (in the first and): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b10",
+  "i": 127,
+  "w": "contraries are subjects of",
+  "rule": "R1",
+  "why": "own 2 (contraries, a), earlier 2 (are, single), 'subjects of' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b25",
+  "i": 362,
+  "w": "of his opponent's premiss",
+  "rule": "R1",
+  "why": "own 4 (of his opponent's premiss), earlier 2 (is universal): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b35",
+  "i": 492,
+  "w": "can be made clear",
+  "rule": "R1",
+  "why": "own 4 (can be made clear), earlier 3 (by other premisses), 'only' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "70a15",
+  "i": 164,
+  "w": "for to have milk",
+  "rule": "R6",
+  "why": "clause opens on 'for' (gar); own 4 (for to have milk), earlier 4 (is the middle term): tie, stays",
+  "settled": true,
+  "better": null
+ }
+]

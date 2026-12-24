@@ -1,0 +1,531 @@
+[
+ {
+  "n": "1a1",
+  "i": 0,
+  "w": "Things are said to",
+  "rule": "R3",
+  "why": "column's first line, fraction 0/22 gives the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a5",
+  "i": 65,
+  "w": "any one define in",
+  "rule": "R1",
+  "why": "ἀποδιδῷ τις = any one define; 'For should' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a10",
+  "i": 137,
+  "w": "is the same in",
+  "rule": "R2",
+  "why": "ὁ αὐτός = is the same; 'definition' renders λόγος of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a15",
+  "i": 202,
+  "w": "the courageous man from",
+  "rule": "R1",
+  "why": "ὁ ἀνδρεῖος is the earliest English of the line; own 3, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a20",
+  "i": 29,
+  "w": "Of things themselves some",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a25",
+  "i": 78,
+  "w": "but being incapable of",
+  "rule": "R7",
+  "why": "opens on 'present' (70); own 3 (present, are present), earlier 5 (as parts, in a whole): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1b1",
+  "i": 153,
+  "w": "of a subject and",
+  "rule": "R3",
+  "why": "A 147, B 174, 5/25 of 28 words = 6",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1b5",
+  "i": 203,
+  "w": "But, to speak more",
+  "rule": "R1",
+  "why": "the parenthesis is left untranslated; the number goes where it would stand, after 'horse'",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1b10",
+  "i": 0,
+  "w": "When one thing is",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1b15",
+  "i": 46,
+  "w": "for the individual man",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1b20",
+  "i": 99,
+  "w": "One species of knowledge",
+  "rule": "R1",
+  "why": "ἐπιστήμη ἐπιστήμης, among the first three words, comes first in English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1b25",
+  "i": 0,
+  "w": "Expressions which are in",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a1",
+  "i": 55,
+  "w": "under the category of",
+  "rule": "R3",
+  "why": "A 51, B 59, 3/7 of 9 words = 4",
+  "free": false,
+  "objection": {
+   "i": 51,
+   "w": "'Double', 'half', 'greater', fall",
+   "why": "the fraction passes over the line's own opening words and falls in the English of πρός τι, the line before"
+  }
+ },
+ {
+  "n": "2a5",
+  "i": 99,
+  "w": "No one of these",
+  "rule": "R6",
+  "why": "τῶν εἰρημένων = of these terms; the clause opens on 'No' (οὐδεμιᾷ), same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a10",
+  "i": 146,
+  "w": "such as 'man', 'white',",
+  "rule": "R1",
+  "why": "οἷον ἄνθρωπος; own 6, earlier 6: a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a15",
+  "i": 50,
+  "w": "substances are included; also",
+  "rule": "R1",
+  "why": "οὐσίαι ὑπάρχουσιν; 'primary' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a20",
+  "i": 106,
+  "w": "both the name and",
+  "rule": "R1",
+  "why": "καὶ τοὔνομα stands first in English, before 'predicate must'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a25",
+  "i": 168,
+  "w": "for the individual man",
+  "rule": "R7",
+  "why": "opens on 'will be predicated' (160); own 3, earlier 5 (also, of the individual man): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a30",
+  "i": 238,
+  "w": "in certain cases to",
+  "rule": "R4",
+  "why": "κατηγορεῖσθαι ('being used') comes after 'the definition is never predicable'; 7/14 of 19 words from 228 = 10",
+  "free": false,
+  "objection": {
+   "i": 230,
+   "w": "the definition is never",
+   "why": "the fraction falls in the English of οὐδὲν κωλύει, the line before; most of the line's own English is here, set ahead of it"
+  },
+  "moved": true
+ },
+ {
+  "n": "2a35",
+  "i": 290,
+  "w": "of a primary substance",
+  "rule": "R1",
+  "why": "τῶν πρώτων οὐσιῶν with its preposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b1",
+  "i": 339,
+  "w": "predicated of the species",
+  "rule": "R3",
+  "why": "A 310, B 345, 19/24 of 36 words = 28.5, rounded to 29",
+  "free": false,
+  "objection": {
+   "i": 335,
+   "w": "it could not be",
+   "why": "the fraction falls inside the clause for οὐδὲ κατὰ ἀνθρώπου; its start is the better place"
+  }
+ },
+ {
+  "n": "2b5",
+  "i": 388,
+  "w": "or is present in",
+  "rule": "R7",
+  "why": "opens on 'predicated' (384); own 1, earlier 3 (of primary substances): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b10",
+  "i": 456,
+  "w": "by stating the species",
+  "rule": "R7",
+  "why": "opens on 'he would render' (442); own 3, earlier about 10 (more instructive, one more proper to the subject): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b15",
+  "i": 540,
+  "w": "Moreover, primary substances are",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b20",
+  "i": 607,
+  "w": "since the genus is",
+  "rule": "R7",
+  "why": "opens on 'to the genus' (599); own 3, earlier 5 (as subject is to predicate): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b25",
+  "i": 674,
+  "w": "by stating the species",
+  "rule": "R1",
+  "why": "τὸν ἄνθρωπον ἀποδιδούς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b30",
+  "i": 739,
+  "w": "we concede to species",
+  "rule": "R6",
+  "why": "τὰ εἴδη = to species; the clause opens on λέγονται (we concede), same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b35",
+  "i": 801,
+  "w": "we state, such as",
+  "rule": "R1",
+  "why": "ἀποδιδῷ τις; 'that' is ὅ τι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a1",
+  "i": 852,
+  "w": "else. Now the same",
+  "rule": "R3",
+  "why": "A 835, B 852, 12/13 of 18 words = 17",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a5",
+  "i": 912,
+  "w": "the predicate is applicable",
+  "rule": "R6",
+  "why": "the clause opens on γραμματικὸν ἐρεῖς, same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a10",
+  "i": 971,
+  "w": "it is clear from",
+  "rule": "R1",
+  "why": "φανερόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a15",
+  "i": 1029,
+  "w": "in him. Again, when",
+  "rule": "R2",
+  "why": "τῷ τινὶ ἀνθρώπῳ closes the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a20",
+  "i": 1096,
+  "w": "Thus substance cannot be",
+  "rule": "R7",
+  "why": "opens on 'and that of the genus' (1085); own 5, earlier 6 (with reference to the individual man): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a25",
+  "i": 1146,
+  "w": "Moreover, the definition of",
+  "rule": "R7",
+  "why": "opens on 'they are' (1141); own 2, earlier 3 (not in man): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a30",
+  "i": 1220,
+  "w": "lest we should have",
+  "rule": "R7",
+  "why": "opens on 'to be present' (1205); own 6, earlier 9 (as in a subject, should not make us apprehensive): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a35",
+  "i": 1280,
+  "w": "propositions have for their",
+  "rule": "R1",
+  "why": "κατηγορίαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b1",
+  "i": 1334,
+  "w": "Similarly the differentiae are",
+  "rule": "R3",
+  "why": "fraction 0/14 gives the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b5",
+  "i": 1379,
+  "w": "will be predicated also",
+  "rule": "R7",
+  "why": "opens on 'is predicated' (1374); own 2, earlier 3 (of the predicate): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b10",
+  "i": 1446,
+  "w": "All substance appears to",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b15",
+  "i": 1498,
+  "w": "indicating that which is",
+  "rule": "R5",
+  "why": "three words close the sentence, 17 words of the line before follow; A 1471, B 1502, 17/20 of 32 words = 27",
+  "free": false,
+  "objection": {
+   "i": 1503,
+   "w": "but the impression is",
+   "why": "the fraction falls inside the English of τόδε τι σημαίνειν, the line before; the line's next clause starts here"
+  }
+ },
+ {
+  "n": "3b20",
+  "i": 1568,
+  "w": "species and genus determine",
+  "rule": "R1",
+  "why": "εἶδος καὶ τὸ γένος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b25",
+  "i": 1634,
+  "w": "What could be the",
+  "rule": "R7",
+  "why": "opens on 'has' (1631); own 1, earlier 2 (no contrary): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b30",
+  "i": 1692,
+  "w": "or of 'three cubits",
+  "rule": "R7",
+  "why": "opens on 'the contrary' (1686); own 2, earlier 4 (of two cubits long): moves",
+  "free": false,
+  "objection": {
+   "i": 1697,
+   "w": "or of 'ten', or",
+   "why": "'or of three cubits long' has no Greek here and goes with 'two cubits long'; the line's own words resume at 'or of ten'"
+  }
+ },
+ {
+  "n": "3b35",
+  "i": 1757,
+  "w": "for it has already",
+  "rule": "R1",
+  "why": "τοῦτο γὰρ εἴρηται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a1",
+  "i": 1819,
+  "w": "or less white than",
+  "rule": "R3",
+  "why": "A 1803, B 1843, 8/20 of 41 words = 16",
+  "free": false,
+  "objection": {
+   "i": 1812,
+   "w": "that which is white",
+   "why": "the fraction falls mid-phrase; τὸ λευκόν opens the line here"
+  }
+ },
+ {
+  "n": "4a5",
+  "i": 1880,
+  "w": "is said to be",
+  "rule": "R6",
+  "why": "θερμόν = warmer; the clause opens on λέγεται, same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a10",
+  "i": 1944,
+  "w": "The most distinctive mark",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a15",
+  "i": 1995,
+  "w": "white and black. Nor",
+  "rule": "R2",
+  "why": "λευκὸν καὶ μέλαν closes the clause before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a20",
+  "i": 2047,
+  "w": "at one time warm,",
+  "rule": "R7",
+  "why": "opens on 'is' (2039); own 1, earlier 7 (at one time white, at another black): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a25",
+  "i": 2104,
+  "w": "yet, when the person",
+  "rule": "R7",
+  "why": "opens on 'he' (2099); own 1, earlier 4 (is sitting, is true): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a30",
+  "i": 2170,
+  "w": "It is by themselves",
+  "rule": "R6",
+  "why": "αὐτὰ μεταβάλλοντα = by themselves changing; back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a35",
+  "i": 2240,
+  "w": "opinions themselves remain unaltered",
+  "rule": "R1",
+  "why": "δόξα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b1",
+  "i": 2278,
+  "w": "time true, at another",
+  "rule": "R3",
+  "why": "A 2266, B 2285, 13/21 of 20 words = 12",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b5",
+  "i": 2345,
+  "w": "statements and opinions are",
+  "rule": "R1",
+  "why": "δόξαν καὶ τὸν λόγον, order reversed in English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b10",
+  "i": 2396,
+  "w": "not on any power",
+  "rule": "R1",
+  "why": "οὐ τῷ αὐτόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b15",
+  "i": 2481,
+  "w": "whiteness or blackness. It",
+  "rule": "R7",
+  "why": "opens on 'admits' (2474); own 1, earlier 3 (disease or health): moves",
+  "free": false,
+  "objection": null
+ }
+]

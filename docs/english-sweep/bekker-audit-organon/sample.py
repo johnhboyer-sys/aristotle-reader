@@ -10,7 +10,7 @@ if '--score' in sys.argv:
     def own(r): y = Y[r['n']]; o = y.get('objection'); return abs((o['i'] if o and r['reader_word'] and r['i'] == r['reader_word']['i'] else y['i']) - r['i']) > 2
     k = sum(map(own, pick)); print(f'{K}: counting its better word where ours is the readers’ over R3, apart {k} of {len(pick)} = {100 * k / len(pick):.0f}%')
     print(f"{K}: same word {sum(Y[r['n']]['i'] == r['i'] for r in pick)}, within 2 {len(pick) - len(bad)}, apart {len(bad)} of {len(pick)} = {100 * len(bad) / len(pick):.0f}%"); sys.exit()
-g = random.Random(f'{K} 2026-12-23 {S}'); import glob; used = {n for q in glob.glob(f'{R}/packets/s*.json') if os.path.basename(q) != f'{S}.json' for n in json.load(open(q))}; pick = g.sample([r for r in rows if r['how'] not in ('unsettled', 'John') and r['n'] not in used], N); pick.sort(key=lambda r: rows.index(r)); out = []
+g = random.Random(f'{K} 2026-12-23 {S}'); import glob; used = {n for q in glob.glob(f'{R}/packets/s*.json') if os.path.basename(q) != f'{S}.json' for n in json.load(open(q))}; pick = g.sample([r for r in rows if r['how'] not in ('unsettled', 'John') and r['n'] not in used], min(N, sum(r['how'] not in ('unsettled', 'John') and r['n'] not in used for r in rows))); pick.sort(key=lambda r: rows.index(r)); out = []
 for r in pick:
     c = C[r['chapter']]; L = [x[0] for x in c['greek']]; j = L.index(r['n']); lo = max(0, r['i'] - g.randint(60, 130)); hi = min(len(c['words']), r['i'] + g.randint(60, 130)); e, p = '', c['wstart'][lo]
     for i in range(lo, hi): e += c['raw'][p:c['wstart'][i]] + (f'‹{i}›' if i % 5 == 0 else ''); p = c['wstart'][i]

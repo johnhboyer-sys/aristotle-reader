@@ -1,0 +1,441 @@
+[
+ {
+  "n": "21a35",
+  "i": 9,
+  "w": "the mutual relation of",
+  "rule": "R1",
+  "why": "πρὸς ἀλλήλας = 'mutual', the first of the line's opening words; R7 own more than earlier (relation, denials)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b1",
+  "i": 59,
+  "w": "Thus the contradictory of",
+  "rule": "R3",
+  "why": "column line: 34 + round(18/66 x 90) = 59",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b5",
+  "i": 109,
+  "w": "true to say that",
+  "rule": "R1",
+  "why": "ἀληθὲς εἰπεῖν = 'true to say'; R7 own 4 (true to say that), earlier 4 (a piece of wood): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b10",
+  "i": 177,
+  "w": "is walking'. If then",
+  "rule": "R2",
+  "why": "εἶναι = 'is'; R7 own 1, earlier 1 (walking): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b15",
+  "i": 244,
+  "w": "are not always actual",
+  "rule": "R1",
+  "why": "οὐκ ἀεὶ ἐνεργεῖ = 'are not always actual'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b20",
+  "i": 317,
+  "w": "of what we have",
+  "rule": "R1",
+  "why": "ἐκ τούτων = 'of what we have said'; words before it render συμβαίνει of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b25",
+  "i": 405,
+  "w": "the contradictory of this",
+  "rule": "R1",
+  "why": "τούτου ἀπόφασις = 'the contradictory of this'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b30",
+  "i": 482,
+  "w": "'is possible', 'is contingent'",
+  "rule": "R1",
+  "why": "δύνασθαι καὶ ἐνδέχεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b35",
+  "i": 554,
+  "w": "Thus the propositions 'it",
+  "rule": "R1",
+  "why": "διό opens the sentence = 'Thus'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a1",
+  "i": 599,
+  "w": "never be true of",
+  "rule": "R3",
+  "why": "column line: 588 + round(5/10 x 22) = 599",
+  "free": false,
+  "objection": {
+   "i": 595,
+   "w": "'it cannot be' can never",
+   "why": "the line opens with μὴ δυνατὸν εἶναι = 'it cannot be'; the fraction splits 'can never'"
+  }
+ },
+ {
+  "n": "22a5",
+  "i": 679,
+  "w": "and the contradictory of",
+  "rule": "R6",
+  "why": "ἀναγκαῖον μὴ εἶναι = 'it is necessary that it should not be'; back to the clause start, 'and' = δέ, 'the contradictory' supplied for this clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a10",
+  "i": 781,
+  "w": "in making these terms",
+  "rule": "R1",
+  "why": "ταῦτα ποιοῦντα; R7 own 4 (in making these terms), earlier 4 (into affirmations and denials), 'we must' repeated by the translator: tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a15",
+  "i": 13,
+  "w": "From the proposition 'it",
+  "rule": "R1",
+  "why": "sentence opening, τῷ δυνατῷ εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a20",
+  "i": 97,
+  "w": "that it should not",
+  "rule": "R1",
+  "why": "μὴ εἶναι = 'that it should not be'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a25",
+  "i": 167,
+  "w": "It is contingent. It",
+  "rule": "R1",
+  "why": "table row ἐνδεχόμενον εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a30",
+  "i": 232,
+  "w": "It is not impossible",
+  "rule": "R1",
+  "why": "table row οὐκ ἀδύνατον μὴ εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a35",
+  "i": 312,
+  "w": "The negative of the",
+  "rule": "R1",
+  "why": "ἡ ἀπόφασις τοῦ ἀδυνάτου; R7 own 8, earlier 6 (upon the proposition 'it may be'): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b1",
+  "i": 402,
+  "w": "necessary that it should",
+  "rule": "R3",
+  "why": "column line: 396 + round(3/12 x 24) = 402",
+  "free": false,
+  "objection": {
+   "i": 397,
+   "w": "the proposition 'it is",
+   "why": "the fraction falls inside the quoted proposition, which is all this line's (τὸ οὐκ ἀνάγκη εἶναι); its start is better"
+  }
+ },
+ {
+  "n": "22b5",
+  "i": 483,
+  "w": "with a contrary subject",
+  "rule": "R5",
+  "why": "four closing words, 10 words of the previous line's English still to come: fraction 450 + round(14/18 x 43) = 483",
+  "free": false,
+  "objection": {
+   "i": 493,
+   "w": "For when it is",
+   "why": "the fraction falls on ἐναντίως, the previous line's English; the line's next sentence, εἰ γὰρ ἀδύνατον, starts cleanly here"
+  }
+ },
+ {
+  "n": "22b10",
+  "i": 583,
+  "w": "Yet perhaps it is",
+  "rule": "R1",
+  "why": "ἢ opens the sentence = 'Yet perhaps'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b15",
+  "i": 660,
+  "w": "be' it follows that",
+  "rule": "R1",
+  "why": "εἶναι closes 'it may be'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b20",
+  "i": 745,
+  "w": "is true, the twofold",
+  "rule": "R2",
+  "why": "ᾖ = 'is'; R7 own 1, earlier 1 (true): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b25",
+  "i": 842,
+  "w": "be'; for 'it cannot",
+  "rule": "R2",
+  "why": "εἶναι closes 'it cannot be'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b30",
+  "i": 928,
+  "w": "If not, the contradictory",
+  "rule": "R5",
+  "why": "two closing words (εἶναι ἕπεται), 9 or more words of the previous line's English follow: to εἴ τε γὰρ μή",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b35",
+  "i": 999,
+  "w": "and thus it would",
+  "rule": "R1",
+  "why": "ὥστε = 'and thus'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a1",
+  "i": 1084,
+  "w": "which involve a rational",
+  "rule": "R3",
+  "why": "column line: 1048 + round(21/48 x 83) = 1084",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a5",
+  "i": 1145,
+  "w": "thus much has been",
+  "rule": "R1",
+  "why": "τοῦτο μέν = 'thus much'; 'However' is ἀλλά of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a10",
+  "i": 1231,
+  "w": "actually realized; in the",
+  "rule": "R1",
+  "why": "κατ' ἐνέργειαν = 'actually realized'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a15",
+  "i": 1337,
+  "w": "but while we cannot",
+  "rule": "R6",
+  "why": "τὸ οὕτω δυνατόν = 'this latter kind of potentiality'; the clause opens with this line's μὲν οὖν ... οὐκ ἀληθές",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a20",
+  "i": 1415,
+  "w": "that all else must",
+  "rule": "R1",
+  "why": "τὰ ἄλλα = 'all else', back over 'that'; 'and' is the line before's καί",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a25",
+  "i": 1483,
+  "w": "prior to their potentiality",
+  "rule": "R1",
+  "why": "πρότερα = 'prior'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a30",
+  "i": 34,
+  "w": "in the proposition 'every",
+  "rule": "R1",
+  "why": "the first πᾶς ἄνθρωπος δίκαιος is not repeated in English; τῷ πᾶς ἄνθρωπος ἄδικος = 'in the proposition every man is unjust'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a35",
+  "i": 111,
+  "w": "the judgement 'every man",
+  "rule": "R4",
+  "why": "ἐπὶ τῶν ἐν τῇ φωνῇ comes after 'the same must needs hold good': fraction 63 + round(28/38 x 65) = 111",
+  "free": false,
+  "objection": {
+   "i": 117,
+   "w": "the same must needs",
+   "why": "the fraction falls in the previous line's English; this clause is all this line's"
+  }
+ },
+ {
+  "n": "23a40",
+  "i": 195,
+  "w": "illustrate. There is a",
+  "rule": "R2",
+  "why": "ὧδε closes 'Let me illustrate'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b1",
+  "i": 214,
+  "w": "that it is not",
+  "rule": "R3",
+  "why": "column line: 196 + round(10/18 x 33) = 214",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b5",
+  "i": 290,
+  "w": "concerning a bad thing",
+  "rule": "R1",
+  "why": "κακοῦ, genitive = 'concerning a bad thing'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b10",
+  "i": 379,
+  "w": "we must nevertheless refuse",
+  "rule": "R1",
+  "why": "θετέον = 'we must ... treat'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b15",
+  "i": 471,
+  "w": "error is a like",
+  "rule": "R2",
+  "why": "ἀπάται = 'error'; R7 own 1, earlier 1 (like = καί), the rest supplied: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b20",
+  "i": 564,
+  "w": "concerning that which is",
+  "rule": "R1",
+  "why": "τοῦ κατὰ συμβεβηκός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b25",
+  "i": 653,
+  "w": "the latter, it seems",
+  "rule": "R1",
+  "why": "αὕτη = 'the latter'; R7 own 2, earlier 2 (it seems = δῆλον ὅτι): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b30",
+  "i": 734,
+  "w": "that judgement is false",
+  "rule": "R1",
+  "why": "περὶ τούτων left out; ἔστι ψευδής = 'that judgement is false'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b35",
+  "i": 815,
+  "w": "good, parallel with the",
+  "rule": "R2",
+  "why": "ἀγαθόν closes 'is not good'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b40",
+  "i": 920,
+  "w": "since both qualities might",
+  "rule": "R1",
+  "why": "ἅμα γὰρ καὶ ταῦτα; 'for this too might be true' is the line before's ἀληθὴς γὰρ καὶ αὕτη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24a1",
+  "i": 941,
+  "w": "not good, that it",
+  "rule": "R3",
+  "why": "column line: 930 + round(6/17 x 30) = 941",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24a5",
+  "i": 1007,
+  "w": "will form the contrary",
+  "rule": "R2",
+  "why": "ἔσται = 'will form'; R7 own 2, earlier 2 (the contrary): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24b1",
+  "i": 1087,
+  "w": "not good. If therefore",
+  "rule": "R3",
+  "why": "column line: 1077 + round(6/7 x 12) = 1087",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24b5",
+  "i": 1135,
+  "w": "good', have for their",
+  "rule": "R2",
+  "why": "ἀγαθός closes 'every man is good'; 'have for their contraries' is supplied, so nothing earlier follows",
+  "free": false,
+  "objection": null
+ }
+]

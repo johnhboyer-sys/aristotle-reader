@@ -1,0 +1,18 @@
+[
+{"n":"73a30","i":125,"w":"of every instance of","rule":"R7","why":"R1 is 'animal' (121), but up to 'predicable' own 1 (animal), earlier 2 (is predicable, the κατά of 73a29): moves to παντός","free":false,"objection":null},
+{"n":"79a40","i":93,"w":"have a genus which","rule":"R7","why":"R1 is 'A' (90); up to 'well' own 1 (A), earlier 2 (may well, ἐγχωρεῖ): moves","free":false,"objection":null},
+{"n":"80a30","i":594,"w":"but premisses in which","rule":"R7","why":"R1 is 'universally denied' (589), R5 fails (under 8 words); own 2 (universally denied), earlier 3 (of the other, θατέρῳ): moves past them","free":false,"objection":null},
+{"n":"82b20","i":331,"w":"which is denied of","rule":"R7","why":"R1 is 'has' (ὑπάρχει, 327); own 1 (has), earlier 3 (a further predicate, ἄλλο): moves","free":false,"objection":null},
+{"n":"87b25","i":67,"w":"general. Consequently, if","rule":"R1","why":"ἐπὶ τὸ πολύ is the 'general' of 'the premisses are general'; only one own word (τοιοῦτον) stands before it","free":false,"objection":null},
+{"n":"88b10","i":379,"w":"since the number of","rule":"R1","why":"ἀπείρων ὄντων opens at 'since'; only πεπερασμένας comes late; R7 own 7, earlier 4 (cannot be identical): stays","free":false,"moved":true,"objection":null},
+{"n":"88b15","i":456,"w":"can be identified with","rule":"R1","why":"γίγνεται ταὐτά; R5 fails (under 8 earlier words); R7 own 3 or more, earlier 3 (in that sense, οὕτω): stays","free":false,"objection":null},
+{"n":"88b20","i":540,"w":"immediate premiss: but if","rule":"R1","why":"ἀμέσου προτάσεως is 'immediate premiss'; 'a new' goes with προσληφθείσης; R5 fails","free":false,"objection":null},
+{"n":"88b25","i":624,"w":"special conclusions. But that","rule":"R1","why":"the second τωνδὶ ταδί has no English of its own; the ταδί side is 'special conclusions'; R5 fails","free":true,"objection":null},
+{"n":"90a35","i":4,"w":"that all questions are","rule":"R1","why":"Ὅτι πάντα is 'that all'; 'It is clear' renders δῆλον of 90a36","free":false,"objection":{"i":0,"w":"It is clear, then","why":"the line opens the chapter and should stand on its first word"}},
+{"n":"92a25","i":295,"w":"to prove definable form","rule":"R1","why":"εἰς τὸ δεῖξαι is 'to prove'; 'as a premiss which is' repeats λαμβάνει; no earlier words follow","free":false,"objection":null},
+{"n":"93a10","i":152,"w":"examined of proving it","rule":"R4","why":"τρόπος ἂν εἴη ('would be one way') comes after most of the line; 148 + round(3/16 × 20) = 152","free":false,"objection":{"i":149,"w":"the method just examined","why":"the fraction falls inside the phrase that renders ὁ νῦν ἐξητασμένος, where the line's matter begins"}},
+{"n":"97a10","i":964,"w":"know each thing without","rule":"R1","why":"ἕκαστον εἰδέναι; R5 fails (4 earlier words); R7 own 3 (know each thing), earlier 3 (without its differentiae; 'knowing' supplied): tie, stays","free":false,"objection":null},
+{"n":"98a30","i":105,"w":"the 'middle' of the","rule":"R1","why":"μέσον ὑπὸ τὸ ἕτερον μέσον begins at 'the middle'; 'in that' renders τῷ τό of 98a29","free":false,"objection":null},
+{"n":"99b10","i":45,"w":"which is proximate to","rule":"R5","why":"four closing words; R1 is 'the several species' (τοῖς καθ' ἕκαστον) with over 8 words of 99b9 after it; 22 + round(15/19 × 29) = 45","free":false,"objection":{"i":50,"w":"species? Clearly the cause","why":"the line's first word ἕκαστον is this 'species'; the fraction falls in 99b9's English"}},
+{"n":"99b20","i":73,"w":"that scientific knowledge through","rule":"R1","why":"Ὅτι is 'that'; 'We have already said' renders εἴρηται πρότερον of 99b21-22","free":false,"objection":null}
+]

@@ -1,0 +1,20 @@
+[
+{"n":"24b20","i":420,"w":"from their being so","rule":"R1","why":"τῷ ταῦτα εἶναι is 'from their being so'; no earlier-line words follow, so R5 and R7 do not apply","free":false,"objection":null},
+{"n":"25a1","i":0,"w":"Every premiss states that","rule":"R3","why":"column start with sentence count 0/65: the sentence's first word","free":false,"objection":null},
+{"n":"27b1","i":603,"w":"belong to all O","rule":"R3","why":"column start: sentence 586-606 is 21 words, 15/19 gives 17","free":false,"objection":null},
+{"n":"36b40","i":139,"w":"or contradictories, and since","rule":"R1","why":"καὶ αἱ ἀντικείμεναι is 'or contradictories'; R7 own 3, earlier 1 (since): stays","free":false,"objection":null},
+{"n":"41a10","i":413,"w":"if we take nothing","rule":"R6","why":"λαμβάνοντας is 'if we take', which opens the clause; R7 own 3, earlier 1 (nothing): stays","free":false,"objection":null},
+{"n":"41a25","i":595,"w":"hypothetically when something impossible","rule":"R7","why":"the line opens on 'prove' (δεικνύουσιν), but own 1 (prove), earlier 3 (the original conclusion): moves","free":false,"objection":null},
+{"n":"42b1","i":630,"w":"If then syllogisms are","rule":"R3","why":"column start with sentence count 0/20: the sentence's first word","free":false,"objection":null},
+{"n":"49b14","i":0,"w":"It is not the","rule":"R1","why":"Οὐκ ἔστι is 'It is not', the chapter's first words","free":false,"objection":null},
+{"n":"49b15","i":11,"w":"that A belongs to","rule":"R6","why":"R1 is 'to all of that' (τούτῳ παντὶ); the clause opens on this line's 'A belongs'; R7 own 6, earlier 4: stays","free":false,"objection":null},
+{"n":"49b20","i":87,"w":"If then A belongs","rule":"R7","why":"ἴσως is 'perhaps', own 1, earlier 5 (to everything that is white): moves to the new sentence; too few words for R5","free":false,"objection":null},
+{"n":"49b25","i":152,"w":"can be said of","rule":"R1","why":"λέγεσθαι is 'can be said'; only 7 earlier words follow, so no R5; R7 own 7, earlier 7 (of all of which B is said): a tie, stays","free":false,"objection":null},
+{"n":"49b30","i":233,"w":"which B is said'","rule":"R5","why":"three closing words (καὶ τὸ Α = 'A' 225), 11 earlier words before the next sentence; sentence 201-236 is 36 words, 26/29 gives 32","free":false,"objection":{"i":237,"w":"And if B is","why":"the fraction falls inside a phrase that renders 49b29; the line's own new sentence begins at 'And if B'"}},
+{"n":"49b35","i":302,"w":"imitate the geometrician who","rule":"R1","why":"ὥσπερ ὁ γεωμέτρης is 'imitate the geometrician'; 'but' is ἀλλ' of the line before","free":false,"objection":null},
+{"n":"57a25","i":784,"w":"should not belong to","rule":"R1","why":"μὴ ὑπάρχειν is 'should not belong'; R7 own 3, earlier 3 (to some C): a tie, stays","free":false,"objection":null},
+{"n":"60a1","i":512,"w":"all. Suppose that A","rule":"R3","why":"column start: sentence 486-512 is 27 words, 18/19 gives 26","free":false,"objection":null},
+{"n":"60b25","i":247,"w":"to no B, and","rule":"R1","why":"Β μηδενί is 'to no B'; 'if A' is the line before; no earlier words follow","free":false,"objection":null},
+{"n":"65a40","i":25,"w":"of a reductio ad","rule":"R1","why":"τοῖς εἰς τὸ ἀδύνατον συλλογισμοῖς is 'a reductio ad impossibile'; 'in the case' is ἐν of the line before","free":false,"objection":null},
+{"n":"69a1","i":56,"w":"making war against neighbours","rule":"R3","why":"column start: sentence 49-67 is 19 words, 11/28 gives 7","free":false,"objection":null}
+]

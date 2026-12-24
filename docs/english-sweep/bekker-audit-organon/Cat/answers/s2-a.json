@@ -1,0 +1,552 @@
+[
+ {
+  "n": "1a1",
+  "i": 0,
+  "w": "Things are said to",
+  "rule": "R3",
+  "why": "column and sentence open here, so the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a15",
+  "i": 205,
+  "w": "from the word 'courage'",
+  "rule": "R4",
+  "why": "courage comes after courageous man; 170 + 23/26 of 39",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a20",
+  "i": 29,
+  "w": "Of things themselves some",
+  "rule": "R1",
+  "why": "chapter and sentence open on Of things",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1a25",
+  "i": 79,
+  "w": "being incapable of existence",
+  "rule": "R1",
+  "why": "being incapable renders the line; but left with the contrast before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2a15",
+  "i": 50,
+  "w": "substances are included also",
+  "rule": "R1",
+  "why": "substances; primary belongs to 2a14",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "2b1",
+  "i": 339,
+  "w": "predicated of the species",
+  "rule": "R3",
+  "why": "310 + 19/24 of 36",
+  "free": false,
+  "objection": {
+   "i": 335,
+   "w": "it could not be",
+   "why": "the fraction cuts the clause; it could not be predicated renders the line"
+  }
+ },
+ {
+  "n": "2b30",
+  "i": 739,
+  "w": "we concede to species",
+  "rule": "R6",
+  "why": "back to clause start we concede; R7 own 6, earlier 1 (alone): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a15",
+  "i": 1030,
+  "w": "him Again when a",
+  "rule": "R2",
+  "why": "him closes the previous sentence; too little left for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3a25",
+  "i": 1146,
+  "w": "Moreover the definition of",
+  "rule": "R7",
+  "why": "from they: own 2 (they are), earlier 3 (not in man): moves past man",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b1",
+  "i": 1334,
+  "w": "Similarly the differentiae are",
+  "rule": "R3",
+  "why": "sentence opens the column",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b15",
+  "i": 1498,
+  "w": "indicating that which is",
+  "rule": "R5",
+  "why": "three closing words; 1471 + 17/20 of 32",
+  "free": false,
+  "objection": {
+   "i": 1503,
+   "w": "but the impression is",
+   "why": "fraction falls in the 3b14 words; the line goes on at but the impression"
+  }
+ },
+ {
+  "n": "3b30",
+  "i": 1692,
+  "w": "or of 'three cubits",
+  "rule": "R7",
+  "why": "from the contrary: own 2, earlier 4 (of two cubits long): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "3b35",
+  "i": 1757,
+  "w": "for it has already",
+  "rule": "R6",
+  "why": "for it has been stated opens the clause with this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a15",
+  "i": 1995,
+  "w": "white and black Nor",
+  "rule": "R1",
+  "why": "white renders the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4a20",
+  "i": 2047,
+  "w": "at one time warm",
+  "rule": "R7",
+  "why": "from is: own 1, earlier 7 (white, black): moves to warm clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b1",
+  "i": 2278,
+  "w": "time true at another",
+  "rule": "R3",
+  "why": "2266 + 13/21 of 20",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b20",
+  "i": 0,
+  "w": "Quantity is either discrete",
+  "rule": "R1",
+  "why": "chapter opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "4b35",
+  "i": 163,
+  "w": "is vocal Moreover it",
+  "rule": "R2",
+  "why": "is renders the closing participle; R7 own 1, vocal 1: tie stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5a5",
+  "i": 255,
+  "w": "you can find a",
+  "rule": "R1",
+  "why": "you can find; R7 own 6, earlier 6 (in the case of a solid): tie",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5a10",
+  "i": 312,
+  "w": "and these have a",
+  "rule": "R6",
+  "why": "and these renders the relative",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5b5",
+  "i": 751,
+  "w": "any one explain how",
+  "rule": "R1",
+  "why": "any one is the first word; R7 own 2, earlier 1 (explain): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5b25",
+  "i": 1023,
+  "w": "and a theatre few",
+  "rule": "R7",
+  "why": "from many: own 1, earlier 2 (in it): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "5b35",
+  "i": 1144,
+  "w": "and that things will",
+  "rule": "R6",
+  "why": "and that opens the clause with this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6a5",
+  "i": 1288,
+  "w": "if these were contraries",
+  "rule": "R1",
+  "why": "if these were contraries takes up the line; Moreover is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6a25",
+  "i": 1557,
+  "w": "The category of quantity",
+  "rule": "R6",
+  "why": "the category of quantity opens the sentence with this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "6a30",
+  "i": 1623,
+  "w": "all those kinds of",
+  "rule": "R1",
+  "why": "all those mentioned renders the first words; as indeed is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7a10",
+  "i": 674,
+  "w": "have no rudders Thus",
+  "rule": "R2",
+  "why": "have rudders closes the previous sentence; R7 own 1, no 1: tie",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7a15",
+  "i": 742,
+  "w": "is 'ruddered' in virtue",
+  "rule": "R1",
+  "why": "is ruddered in virtue of its rudder renders the two closing words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7a30",
+  "i": 958,
+  "w": "anything of that sort",
+  "rule": "R1",
+  "why": "anything renders the first word; or is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7b5",
+  "i": 1163,
+  "w": "if the attribute 'master'",
+  "rule": "R1",
+  "why": "if the attribute be withdrawn renders the opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7b15",
+  "i": 1278,
+  "w": "Correlatives are thought to",
+  "rule": "R1",
+  "why": "sentence and section open",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7b25",
+  "i": 1413,
+  "w": "we acquire knowledge of",
+  "rule": "R1",
+  "why": "we acquire renders the line; R7 own 5, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7b30",
+  "i": 1493,
+  "w": "for there will no",
+  "rule": "R6",
+  "why": "for there opens the clause with this line; earlier only anything",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "7b35",
+  "i": 1585,
+  "w": "This is likewise the",
+  "rule": "R7",
+  "why": "from be: own 1, earlier 4 (many objects of knowledge): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8a5",
+  "i": 1718,
+  "w": "but perceptibles such as",
+  "rule": "R6",
+  "why": "but perceptibles opens the clause with this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "8a15",
+  "i": 1830,
+  "w": "secondary substances With regard",
+  "rule": "R2",
+  "why": "secondary substances closes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b25",
+  "i": 912,
+  "w": "and are difficult to",
+  "rule": "R7",
+  "why": "from they: own 3, earlier 5 (through long disease or sunburn): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "9b30",
+  "i": 970,
+  "w": "in virtue of them",
+  "rule": "R2",
+  "why": "in virtue of them closes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a5",
+  "i": 1103,
+  "w": "for in virtue of",
+  "rule": "R1",
+  "why": "the closing three words have no English; for in virtue is the next words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a20",
+  "i": 1285,
+  "w": "of the parts composing",
+  "rule": "R1",
+  "why": "of the parts is the earliest rendering of the line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10a25",
+  "i": 1344,
+  "w": "There may be other",
+  "rule": "R1",
+  "why": "sentence opens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b5",
+  "i": 1553,
+  "w": "those disposed in this",
+  "rule": "R1",
+  "why": "those disposed renders the line; R7 own more than from: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b15",
+  "i": 1710,
+  "w": "unjust is contrary to",
+  "rule": "R1",
+  "why": "unjust is the first word; that which is goes with the article before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "10b30",
+  "i": 1889,
+  "w": "Though this is generally",
+  "rule": "R1",
+  "why": "Though this is generally the case renders the opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a10",
+  "i": 2100,
+  "w": "be said to differ",
+  "rule": "R2",
+  "why": "be said closes the previous sentence; after another only in degree follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11a30",
+  "i": 2328,
+  "w": "is said to be",
+  "rule": "R1",
+  "why": "is said renders the first word; grammar is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "11b20",
+  "i": 54,
+  "w": "Let me sketch my",
+  "rule": "R1",
+  "why": "Let me sketch renders the first words that have English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a20",
+  "i": 581,
+  "w": "the other Some intermediate",
+  "rule": "R2",
+  "why": "the other closes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a25",
+  "i": 643,
+  "w": "unjust iii 'privatives' and",
+  "rule": "R2",
+  "why": "unjust is the whole Greek of the line before the new section",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12a30",
+  "i": 705,
+  "w": "when the faculty or",
+  "rule": "R7",
+  "why": "from capable: own 1, earlier about 8 (faculty, privation): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b10",
+  "i": 975,
+  "w": "propositions yet these two",
+  "rule": "R2",
+  "why": "propositions closes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "12b30",
+  "i": 1215,
+  "w": "for it is those",
+  "rule": "R1",
+  "why": "sentence opens with for",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13a5",
+  "i": 1465,
+  "w": "have either the one",
+  "rule": "R1",
+  "why": "have either the one renders the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b10",
+  "i": 2075,
+  "w": "'blindness' In short where",
+  "rule": "R2",
+  "why": "blindness closes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "13b30",
+  "i": 2347,
+  "w": "'Socrates is not ill'",
+  "rule": "R1",
+  "why": "Socrates is not ill renders the first words; if he exists is set earlier",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "13b35",
+  "i": 2401,
+  "w": "are opposite in the",
+  "rule": "R1",
+  "why": "are opposite renders the one word; earlier lines follow it",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "14a20",
+  "i": 271,
+  "w": "or belong to contrary",
+  "rule": "R7",
+  "why": "from belong: own 1, earlier 4 (to the same genus): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a30",
+  "i": 217,
+  "w": "alteration The square for",
+  "rule": "R2",
+  "why": "alteration closes the previous sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b20",
+  "i": 46,
+  "w": "as for instance in",
+  "rule": "R1",
+  "why": "as for instance renders the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b30",
+  "i": 214,
+  "w": "we mean simply that",
+  "rule": "R1",
+  "why": "we mean renders the first word; too little left for R5",
+  "free": false,
+  "objection": null
+ }
+]

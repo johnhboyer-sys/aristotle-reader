@@ -1,0 +1,524 @@
+[
+ {
+  "n": "16a5",
+  "i": 37,
+  "w": "Just as all men",
+  "rule": "R1",
+  "why": "line opens on 'and as' = Just as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16a15",
+  "i": 157,
+  "w": "and 'white', as",
+  "rule": "R1",
+  "why": "the line's ἢ λευκόν starts at 'and white'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16a30",
+  "i": 148,
+  "w": "'not-man' is not a",
+  "rule": "R1",
+  "why": "οὐκ ἄνθρωπος; 'The expression' renders the preceding τὸ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b1",
+  "i": 193,
+  "w": "constitute not nouns, but",
+  "rule": "R3",
+  "why": "7/13 of the English sentence 184-200",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b10",
+  "i": 84,
+  "w": "a sign of something",
+  "rule": "R1",
+  "why": "σημεῖον opens the line; 'always' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b30",
+  "i": 67,
+  "w": "But if we separate",
+  "rule": "R7",
+  "why": "from 'It is only when': own 'when other words are added' 5, earlier 'whole will form an affirmation or denial' 8: moves",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "17a5",
+  "i": 182,
+  "w": "Let us therefore dismiss",
+  "rule": "R1",
+  "why": "ἄλλοι ἀφείσθωσαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17a10",
+  "i": 22,
+  "w": "Every proposition must contain",
+  "rule": "R1",
+  "why": "πάντα λόγον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17a15",
+  "i": 101,
+  "w": "that before us. We",
+  "rule": "R5",
+  "why": "three closing words with over 8 words of the earlier line following: fraction 44/47",
+  "free": false,
+  "objection": {
+   "i": 90,
+   "w": "This inquiry, however, finds",
+   "why": "the fraction falls in the earlier line's words; the line's τοῦτο πραγματείας stands at 'This inquiry'"
+  }
+ },
+ {
+  "n": "17a20",
+  "i": 207,
+  "w": "initiation. To return",
+  "rule": "R2",
+  "why": "προαιρούμενον finishes the earlier sentence; R5 not met",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17a25",
+  "i": 0,
+  "w": "An affirmation is a",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17a30",
+  "i": 55,
+  "w": "the present, it would",
+  "rule": "R7",
+  "why": "from 'times': own 1, earlier 3 (which lie outside): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b5",
+  "i": 77,
+  "w": "By the expression 'a",
+  "rule": "R7",
+  "why": "after 'propositions': own 1, earlier 2 (are contrary), 'these two' supplied: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b10",
+  "i": 158,
+  "w": "'man is white', 'man",
+  "rule": "R1",
+  "why": "λευκὸς ἄνθρωπος begins at the first example",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b20",
+  "i": 304,
+  "w": "white'. But propositions are",
+  "rule": "R2",
+  "why": "λευκός closes the earlier example",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b35",
+  "i": 534,
+  "w": "the proposition 'man is",
+  "rule": "R1",
+  "why": "τὸ οὐκ ἔστιν, among the first three words, comes first in English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b40",
+  "i": 591,
+  "w": "the affirmation affirms concerning",
+  "rule": "R1",
+  "why": "ἡ κατάφασις; own 2 against earlier 1, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a5",
+  "i": 693,
+  "w": "'not every man is",
+  "rule": "R1",
+  "why": "ἡ οὐ πᾶς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a10",
+  "i": 753,
+  "w": "contrary are distinct from",
+  "rule": "R1",
+  "why": "ἐναντίαι ἄλλαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a15",
+  "i": 43,
+  "w": "man is white', 'not",
+  "rule": "R1",
+  "why": "ἄνθρωπος; 'every' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a20",
+  "i": 115,
+  "w": "the proposition 'garment is",
+  "rule": "R1",
+  "why": "τὸ ἔστιν ἱμάτιον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a25",
+  "i": 180,
+  "w": "the first proposition either",
+  "rule": "R1",
+  "why": "ἡ πρώτη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a35",
+  "i": 130,
+  "w": "then any given predicate",
+  "rule": "R1",
+  "why": "καὶ ἅπαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b10",
+  "i": 428,
+  "w": "white now, it was",
+  "rule": "R1",
+  "why": "λευκὸν νῦν; 'is' belongs to the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b25",
+  "i": 682,
+  "w": "it would be necessary",
+  "rule": "R1",
+  "why": "δέοι γὰρ ἂν; 'For example' is οἷον above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b30",
+  "i": 752,
+  "w": "and that there are",
+  "rule": "R6",
+  "why": "clause start; own 'and there are' outweighs earlier 'no'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a1",
+  "i": 915,
+  "w": "case if the prediction",
+  "rule": "R3",
+  "why": "13/20 of the English sentence 886-929",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a15",
+  "i": 1124,
+  "w": "unless this were so",
+  "rule": "R5",
+  "why": "one closing word, 8 words of the earlier line follow: next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a35",
+  "i": 1410,
+  "w": "the corresponding affirmation and",
+  "rule": "R1",
+  "why": "ὁμοίως and τὴν ἀντίφασιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b5",
+  "i": 0,
+  "w": "An affirmation is the",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b10",
+  "i": 90,
+  "w": "the expression 'does not",
+  "rule": "R1",
+  "why": "τὸ οὐχ ὑγιαίνει; 'Similarly' is ὥσπερ above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b15",
+  "i": 165,
+  "w": "the primary affirmation and",
+  "rule": "R1",
+  "why": "πρώτη κατάφασις; 'Thus' is ὥστε above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b20",
+  "i": 243,
+  "w": "there can be positive",
+  "rule": "R1",
+  "why": "διχῶς λέγονται αἱ ἀντιθέσεις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a1",
+  "i": 546,
+  "w": "is not-just This is",
+  "rule": "R3",
+  "why": "18/20 of the table sentence 530-547",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a20",
+  "i": 820,
+  "w": "just' and 'some animals",
+  "rule": "R1",
+  "why": "δίκαιον closes the first example",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a40",
+  "i": 1120,
+  "w": "'nothing that is not",
+  "rule": "R5",
+  "why": "four closing words, 8 words of the earlier line follow: fraction 10/14",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a10",
+  "i": 584,
+  "w": "a unity. Take the",
+  "rule": "R2",
+  "why": "ἕν finishes the earlier sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a35",
+  "i": 9,
+  "w": "the mutual relation of",
+  "rule": "R1",
+  "why": "πρὸς ἀλλήλας; own and earlier words tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b1",
+  "i": 59,
+  "w": "Thus the contradictory of",
+  "rule": "R3",
+  "why": "18/66 of the English 34-123",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b25",
+  "i": 405,
+  "w": "the contradictory of this",
+  "rule": "R1",
+  "why": "τούτου ἀπόφασις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21b30",
+  "i": 482,
+  "w": "'is possible', 'is contingent'",
+  "rule": "R1",
+  "why": "δύνασθαι καὶ ἐνδέχεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a25",
+  "i": 167,
+  "w": "It is contingent. It",
+  "rule": "R1",
+  "why": "table entry ἐνδεχόμενον εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b1",
+  "i": 402,
+  "w": "necessary that it should",
+  "rule": "R3",
+  "why": "3/12 of the English sentence 396-419",
+  "free": false,
+  "objection": {
+   "i": 409,
+   "w": "the negative of 'it",
+   "why": "the fraction falls inside the first proposition; ἀπόφασις, the line's first word, is 'the negative'"
+  }
+ },
+ {
+  "n": "22b10",
+  "i": 583,
+  "w": "Yet perhaps it is",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b15",
+  "i": 660,
+  "w": "be' it follows that",
+  "rule": "R1",
+  "why": "εἶναι is the 'be' of 'it may be'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b20",
+  "i": 745,
+  "w": "is true, the twofold",
+  "rule": "R1",
+  "why": "ᾖ; own 1 and earlier 1, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b25",
+  "i": 842,
+  "w": "be'; for 'it cannot",
+  "rule": "R2",
+  "why": "εἶναι finishes the earlier clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b30",
+  "i": 928,
+  "w": "If not, the contradictory",
+  "rule": "R5",
+  "why": "two closing words, over 8 words of the earlier line follow: next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a10",
+  "i": 1231,
+  "w": "actually realized; in the",
+  "rule": "R1",
+  "why": "κατ' ἐνέργειαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a20",
+  "i": 1416,
+  "w": "all else must be",
+  "rule": "R1",
+  "why": "τὰ ἄλλα; 'and' is καὶ above",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a35",
+  "i": 117,
+  "w": "the same must needs",
+  "rule": "R6",
+  "why": "clause opens with this line's ἀνάγκη ὁμοίως ἔχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a40",
+  "i": 195,
+  "w": "illustrate. There is a",
+  "rule": "R2",
+  "why": "ὧδε finishes 'Let me illustrate'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b1",
+  "i": 214,
+  "w": "that it is not",
+  "rule": "R3",
+  "why": "10/18 of the English sentence 196-228",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b20",
+  "i": 564,
+  "w": "concerning that which is",
+  "rule": "R1",
+  "why": "τοῦ κατὰ συμβεβηκός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b25",
+  "i": 653,
+  "w": "the latter, it seems",
+  "rule": "R1",
+  "why": "αὕτη ἂν εἴη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b30",
+  "i": 734,
+  "w": "that judgement is false",
+  "rule": "R1",
+  "why": "περὶ τούτων ... ψευδής",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "24b5",
+  "i": 1140,
+  "w": "the propositions 'nothing good",
+  "rule": "R7",
+  "why": "from 'good': own 1, earlier 4 (have for their contraries): moves",
+  "free": false,
+  "objection": null
+ }
+]

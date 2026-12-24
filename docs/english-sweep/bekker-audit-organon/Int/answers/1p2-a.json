@@ -1,0 +1,472 @@
+[
+ {
+  "n": "18a30",
+  "i": 31,
+  "w": "either when the subject",
+  "rule": "R6",
+  "why": "τῶν καθόλου = 'when the subject is universal'; clause opens at 'either'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a35",
+  "i": 130,
+  "w": "then any given predicate",
+  "rule": "R1",
+  "why": "καὶ ἅπαν ἀνάγκη = 'then any given predicate must'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b1",
+  "i": 221,
+  "w": "white; if the reverse",
+  "rule": "R3",
+  "why": "8/28 of words 205-261: 205+16",
+  "free": false,
+  "objection": {
+   "i": 217,
+   "w": "it must necessarily be",
+   "why": "the fraction falls on the last word of a clause; ἀνάγκη εἶναι λευκόν opens at 'it must necessarily'"
+  }
+ },
+ {
+  "n": "18b5",
+  "i": 326,
+  "w": "nothing is or takes",
+  "rule": "R1",
+  "why": "οὐδὲν = 'nothing'; ἄρα is skipped",
+  "free": false,
+  "objection": {
+   "i": 321,
+   "w": "Now if this be",
+   "why": "the line opens the sentence, and 'Now if this be so' renders its ἄρα; the sentence start is better"
+  }
+ },
+ {
+  "n": "18b10",
+  "i": 428,
+  "w": "white now, it was",
+  "rule": "R1",
+  "why": "λευκὸν νῦν = 'white now'; 'if a thing is' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b15",
+  "i": 529,
+  "w": "that is about to",
+  "rule": "R1",
+  "why": "τὰ ἐσόμενα = 'that is about to be'; 'All' is ἅπαντα of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b20",
+  "i": 608,
+  "w": "the opposite would still",
+  "rule": "R2",
+  "why": "the two halves are merged; τὴν κατάφασιν μὴ ἀληθῆ εἶναι answers best to 'the opposite would still be untrue'",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "18b25",
+  "i": 682,
+  "w": "it would be necessary",
+  "rule": "R1",
+  "why": "δέοι ἄν = 'it would be necessary'; 'For example' is οἷον of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b30",
+  "i": 752,
+  "w": "and that there are",
+  "rule": "R6",
+  "why": "δὲ ὁπότερ' ἔτυχεν εἶναι = 'and that there are ... real alternatives'; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b35",
+  "i": 832,
+  "w": "the moment in the",
+  "rule": "R4",
+  "why": "ἐξ ἀνάγκης ἔσεσθαι comes after 'that which was truly'; 15/25 of words 809-846: 809+23",
+  "free": false,
+  "objection": {
+   "i": 826,
+   "w": "that which was truly",
+   "why": "the fraction falls inside 'at the moment in the past', the next line's English; the line's own English opens at 'that which was truly'"
+  }
+ },
+ {
+  "n": "19a1",
+  "i": 915,
+  "w": "case if the prediction",
+  "rule": "R3",
+  "why": "13/20 of words 886-929: 886+29",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a5",
+  "i": 991,
+  "w": "it will be, cannot",
+  "rule": "R1",
+  "why": "ἔσται = 'it will be'; 'that' is ὅτι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a10",
+  "i": 1056,
+  "w": "in either direction. Such",
+  "rule": "R2",
+  "why": "εἶναι καὶ μή = 'in either direction', finishing the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a15",
+  "i": 1128,
+  "w": "it would not be",
+  "rule": "R5",
+  "why": "one word (δυνατόν) closes the sentence, 8 words of the line before follow it; οὐ γὰρ ἂν ὑπῆρχε = 'it would not be possible'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a20",
+  "i": 1180,
+  "w": "the affirmation is no",
+  "rule": "R1",
+  "why": "ἡ κατάφασις = 'the affirmation'; own 4, earlier 4 (no more, no more): a tie stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a25",
+  "i": 1257,
+  "w": "For there is a",
+  "rule": "R7",
+  "why": "opens on 'non-existence' (own 1), then earlier 5 (is the outcome of necessity): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a30",
+  "i": 1342,
+  "w": "A sea-fight must either",
+  "rule": "R1",
+  "why": "'Let me illustrate' goes with λέγω of the line before; ἀνάγκη ἔσεσθαι ναυμαχίαν = 'A sea-fight must'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a35",
+  "i": 1410,
+  "w": "the corresponding affirmation and",
+  "rule": "R6",
+  "why": "ὁμοίως ἔχειν τὴν ἀντίφασιν; the clause opens with the line's own 'the corresponding affirmation and denial'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b1",
+  "i": 1493,
+  "w": "plain that it is",
+  "rule": "R3",
+  "why": "2/18 of words 1490-1513: 1490+3",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b5",
+  "i": 0,
+  "w": "An affirmation is the",
+  "rule": "R6",
+  "why": "opens the chapter; ἡ κατάφασις stands first in the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b10",
+  "i": 89,
+  "w": "Similarly the expression 'does",
+  "rule": "R6",
+  "why": "(ὥσπερ) καὶ = 'Similarly', which opens the clause; the rest is the line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b15",
+  "i": 165,
+  "w": "the primary affirmation and",
+  "rule": "R1",
+  "why": "πρώτη κατάφασις = 'the primary affirmation'; 'Thus' is ὥστε of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b20",
+  "i": 243,
+  "w": "there can be positive",
+  "rule": "R1",
+  "why": "λέγονται αἱ ἀντιθέσεις = 'there can be positive and negative propositions'; only διχῶς comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b25",
+  "i": 328,
+  "w": "is added either to",
+  "rule": "R1",
+  "why": "προσκείσεται ἢ τῷ δικαίῳ = 'is added either to'; the line's English begins here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b30",
+  "i": 391,
+  "w": "'is not' are added",
+  "rule": "R1",
+  "why": "τὸ οὐκ ἔστιν = 'is not'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b35",
+  "i": 459,
+  "w": "Yet here it is",
+  "rule": "R7",
+  "why": "opens on 'not-just' (own 1), then earlier 4 (Every man is not-just, set last in the table): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a1",
+  "i": 546,
+  "w": "is not-just This is",
+  "rule": "R3",
+  "why": "18/20 of words 527-547: 527+19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a5",
+  "i": 610,
+  "w": "which applied when the",
+  "rule": "R1",
+  "why": "οὕτω τιθέμενα ὡς = 'which applied when'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a10",
+  "i": 684,
+  "w": "This is plain from",
+  "rule": "R1",
+  "why": "δῆλον δὲ ἐκ τοῦδε = 'This is plain from the following'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a20",
+  "i": 819,
+  "w": "is just' and 'some",
+  "rule": "R2",
+  "why": "δίκαιον = 'is just', finishing the first quoted proposition; own 7, earlier 3 (are both true): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a25",
+  "i": 903,
+  "w": "a certain positive proposition",
+  "rule": "R1",
+  "why": "καὶ καταφῆσαι ἀληθές = 'a certain positive proposition is also true'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a30",
+  "i": 988,
+  "w": "is correct. This last",
+  "rule": "R2",
+  "why": "ἀληθές = 'is correct', closing the sentence; the new sentence follows at once",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a35",
+  "i": 1045,
+  "w": "and he that uses",
+  "rule": "R6",
+  "why": "ὁ δ' εἰπών = 'and he that uses'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a40",
+  "i": 1115,
+  "w": "is equivalent to the",
+  "rule": "R1",
+  "why": "ταὐτόν = 'is equivalent', earliest of the first three; nothing of the line follows the last earlier word, so R7 does not move it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b1",
+  "i": 1127,
+  "w": "The conversion of the",
+  "rule": "R3",
+  "why": "0/16: the sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b5",
+  "i": 1193,
+  "w": "the appropriate contradictory is",
+  "rule": "R1",
+  "why": "ἀπόφασις = 'the appropriate contradictory'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b10",
+  "i": 1252,
+  "w": "'man is white'; thus",
+  "rule": "R1",
+  "why": "ἔστι λευκὸς ἄνθρωπος = 'man is white'; 'of the proposition' is τοῦ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b15",
+  "i": 34,
+  "w": "many is really some",
+  "rule": "R5",
+  "why": "four words close the sentence, rendered at its head with far more than 8 earlier words after; 24/28 of words 0-39: 34",
+  "free": false,
+  "objection": {
+   "i": 40,
+   "w": "I do not apply",
+   "why": "the fraction falls inside 'by the many', an earlier line's English; the line's next sentence, λέγω δὲ ἕν, opens at 'I do not apply'"
+  }
+ },
+ {
+  "n": "20b20",
+  "i": 107,
+  "w": "of an affirmation, nor",
+  "rule": "R1",
+  "why": "καταφήσῃ = 'of an affirmation'; the next line's clause follows, no earlier words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b25",
+  "i": 172,
+  "w": "to such a question",
+  "rule": "R2",
+  "why": "πρὸς ταῦτα = 'to such a question as contains the above predicates'; own 9, earlier 5 (cannot be a single proposition): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b30",
+  "i": 271,
+  "w": "whether man has such",
+  "rule": "R1",
+  "why": "πότερον = 'whether'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b35",
+  "i": 350,
+  "w": "'white' as separate predicates",
+  "rule": "R2",
+  "why": "λευκόν = 'white'; 'as separate predicates' is supplied, the rest is the line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b40",
+  "i": 466,
+  "w": "a white white man",
+  "rule": "R1",
+  "why": "λευκὸς λευκός = 'a white white'; own 3, earlier 1 (man): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a1",
+  "i": 478,
+  "w": "combine the predicates 'musical'",
+  "rule": "R3",
+  "why": "2/9 of words 474-491: 474+4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a5",
+  "i": 532,
+  "w": "that if a man",
+  "rule": "R1",
+  "why": "ὅτι = 'that'; 'it is manifest' is δῆλον of the next line",
+  "free": false,
+  "objection": {
+   "i": 528,
+   "w": "Thus it is manifest",
+   "why": "the line opens the sentence and 'Thus' renders its οὖν; the sentence start is better"
+  }
+ },
+ {
+  "n": "21a10",
+  "i": 584,
+  "w": "a unity. Take the",
+  "rule": "R2",
+  "why": "ἕν = 'a unity', closing the sentence; the new sentence follows at once",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a15",
+  "i": 683,
+  "w": "simply that he is",
+  "rule": "R1",
+  "why": "ἁπλῶς ἀγαθός = 'simply that he is a good'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a20",
+  "i": 804,
+  "w": "man is a man",
+  "rule": "R1",
+  "why": "ἄνθρωπον ἄνθρωπον = 'man is a man'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a25",
+  "i": 889,
+  "w": "possible, but when they",
+  "rule": "R2",
+  "why": "ἀληθές = 'possible'; 'never' is ἀεὶ οὐκ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a30",
+  "i": 964,
+  "w": "the nouns are expanded",
+  "rule": "R1",
+  "why": "ἀντ' ὀνομάτων λέγωνται = 'the nouns are expanded'; own 4, earlier 2 (into definitions): stays",
+  "free": false,
+  "objection": null
+ }
+]

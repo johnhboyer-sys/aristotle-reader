@@ -1,0 +1,280 @@
+[
+ {
+  "n": "14a1",
+  "i": 19,
+  "w": "of courage, cowardice",
+  "rule": "R3",
+  "why": "0 + 20/40 of 38 words = 19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a5",
+  "i": 80,
+  "w": "that we see instances",
+  "rule": "R6",
+  "why": "'we see instances of this' is the line; clause opens at 'that' after the comma",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a10",
+  "i": 133,
+  "w": "there will be white",
+  "rule": "R1",
+  "why": "λευκότης μὲν ἔσται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a15",
+  "i": 202,
+  "w": "It is plain that",
+  "rule": "R1",
+  "why": "Δῆλον δὲ ὅτι opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a20",
+  "i": 271,
+  "w": "or belong to contrary",
+  "rule": "R7",
+  "why": "εἶναι is 'belong', then own 1 (belong), earlier 4 (to the same genus): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a25",
+  "i": 312,
+  "w": "with terms under them",
+  "rule": "R1",
+  "why": "τινῶν ὄντα closes the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a30",
+  "i": 58,
+  "w": "one thing is said",
+  "rule": "R1",
+  "why": "τὸ is 'one thing', first after δεύτερον 'Secondly'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14a35",
+  "i": 136,
+  "w": "is called 'prior' to",
+  "rule": "R5",
+  "why": "four words closing the sentence, over 8 earlier words follow; 84 + 38/42 of 58 = 136",
+  "free": false,
+  "objection": {
+   "i": 142,
+   "w": "In the third place",
+   "why": "the fraction falls inside the previous line's clause; the line's next own words are τρίτον δέ"
+  }
+ },
+ {
+  "n": "14b1",
+  "i": 189,
+  "w": "prior to the propositions",
+  "rule": "R3",
+  "why": "165 + 19/45 of 57 = 189",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b5",
+  "i": 239,
+  "w": "is said to have",
+  "rule": "R1",
+  "why": "εἶναι τῇ φύσει δοκεῖ; only 'priority' is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b10",
+  "i": 286,
+  "w": "Yet it would seem",
+  "rule": "R5",
+  "why": "one closing word (εἰσιν, 'are' 275) with 10 earlier words after it: goes to δόξειε δ' ἄν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b15",
+  "i": 350,
+  "w": "carries with it the",
+  "rule": "R1",
+  "why": "ἀκολούθησιν πρὸς is 'carries with it', then the truth of the proposition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b20",
+  "i": 414,
+  "w": "the fact of the",
+  "rule": "R1",
+  "why": "πρᾶγμα with its article; 'but' is μέντοι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b25",
+  "i": 20,
+  "w": "simultaneous with that of",
+  "rule": "R2",
+  "why": "ἐν τῷ αὐτῷ χρόνῳ is the whole phrase 'simultaneous with that of the other', so own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b30",
+  "i": 99,
+  "w": "since, if there is",
+  "rule": "R7",
+  "why": "from 'for these' own 2, earlier 3 (are reciprocally dependent): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "14b35",
+  "i": 163,
+  "w": "those species which are",
+  "rule": "R1",
+  "why": "τὰ is 'those species which'; own 3, earlier 2 (are distinguished): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a1",
+  "i": 238,
+  "w": "'simultaneous' in nature",
+  "rule": "R3",
+  "why": "205 + 29/32 of 36 = 238",
+  "free": false,
+  "objection": {
+   "i": 232,
+   "w": "all such things appear",
+   "why": "the fraction falls on ἅμα τῇ φύσει of the line before; τοιαῦτα δοκεῖ εἶναι is 'all such things appear to be'"
+  }
+ },
+ {
+  "n": "15a5",
+  "i": 295,
+  "w": "for the sequence of",
+  "rule": "R7",
+  "why": "from 'prior' own 1, earlier 2 (to species): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a10",
+  "i": 367,
+  "w": "the cause of the",
+  "rule": "R7",
+  "why": "from 'neither' (τὸ ἕτερον) own 2 (neither is), earlier 3 (in any way): moves to αἴτιον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a15",
+  "i": 23,
+  "w": "that all these sorts",
+  "rule": "R7",
+  "why": "from 'It is evident' own 3, earlier 5 (in all but one case): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a20",
+  "i": 67,
+  "w": "of the other five",
+  "rule": "R1",
+  "why": "λοιπῶν κινήσεων with its opening function words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a25",
+  "i": 124,
+  "w": "is a distinct sort",
+  "rule": "R1",
+  "why": "εἴη παρὰ τὰς ἄλλας; 'distinct' renders παρά as well as ἑτέρα, so it stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15a30",
+  "i": 217,
+  "w": "alteration. The square",
+  "rule": "R2",
+  "why": "ἀλλοιοῦται closes the sentence before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b1",
+  "i": 251,
+  "w": "Speaking generally, rest is",
+  "rule": "R3",
+  "why": "0/7: the sentence's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b5",
+  "i": 307,
+  "w": "thus motion upwards is",
+  "rule": "R7",
+  "why": "from 'change' own 2 (change, direction), earlier 11 (in the reverse; would seem to be most truly its contrary): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b10",
+  "i": 376,
+  "w": "just as we defined",
+  "rule": "R1",
+  "why": "καθάπερ καὶ ἐπὶ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b15",
+  "i": 444,
+  "w": "of becoming black",
+  "rule": "R2",
+  "why": "τῷ μέλαν γίγνεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b20",
+  "i": 46,
+  "w": "as, for instance, in",
+  "rule": "R1",
+  "why": "οἷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b25",
+  "i": 143,
+  "w": "a jar is said",
+  "rule": "R1",
+  "why": "ἔχειν τὸ κεράμιον λέγεται; earlier only 'wine'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "15b30",
+  "i": 214,
+  "w": "we mean simply that",
+  "rule": "R1",
+  "why": "σημαίνομεν",
+  "free": false,
+  "objection": null
+ }
+]

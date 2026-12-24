@@ -1,0 +1,18 @@
+[
+{"n":"73a30","i":121,"w":"animal is truly predicable","rule":"R1","why":"ζῷον is among the first three words; 'if' is the line before; own words outnumber 'is truly predicable'","free":false,"objection":null},
+{"n":"79a40","i":90,"w":"A may well have","rule":"R1","why":"Α εἶναι ἔν τινι ὅλῳ; R7 own 1 (A), earlier 1 (may; 'well' supplied): tie, stays","free":false,"objection":null},
+{"n":"80a30","i":588,"w":"and universally denied of","rule":"R1","why":"δ' οὐδενὶ ὑπάρξει; R7 own 3 (and universally denied), earlier 3 (of the other): tie, stays","free":false,"objection":null},
+{"n":"82b20","i":331,"w":"which is denied of","rule":"R7","why":"opens on 'has' (ὑπάρχει), own 1, then earlier 3 (a further predicate = ἄλλο): moves to ὃ τῷ Γ οὐχ ὑπάρχει","free":false,"objection":null},
+{"n":"87b25","i":62,"w":"general if the premisses","rule":"R1","why":"conclusion 'general' (τοιοῦτον) is the line's earliest word; R7 fails, since only one own word would follow in the sentence","free":false,"objection":null},
+{"n":"88b10","i":379,"w":"since the number of","rule":"R6","why":"ἀπείρων ὄντων τῶν συμπερασμάτων set before the main clause; only πεπερασμένας comes late; R7 own 7, earlier at most 7: stays","free":false,"moved":true,"objection":null},
+{"n":"88b15","i":466,"w":"Nor again can the","rule":"R7","why":"opens on 'can be identified', own 3, then earlier 7 (with everything in that sense of identity = πάντα, οὕτω): moves to the new sentence","free":false,"objection":null},
+{"n":"88b20","i":540,"w":"immediate premiss but if","rule":"R1","why":"προτάσεως ἀμέσου ends the sentence and stays; no earlier words follow","free":false,"objection":null},
+{"n":"88b25","i":626,"w":"But that this cannot","rule":"R5","why":"two closing words (τωνδὶ ταδί), and the 8 words from 'special premisses' render the line before as well: next clause","free":false,"objection":null},
+{"n":"90a35","i":4,"w":"that all questions are","rule":"R1","why":"Ὅτι πάντα; 'It is clear' is δῆλον of the next line and stands in its own comma clause","free":false,"objection":{"i":0,"w":"It is clear then","why":"the line opens the chapter, and the number passes over the chapter's first words"}},
+{"n":"92a25","i":293,"w":"which is to prove","rule":"R1","why":"εἰς τὸ δεῖξαι is 'which is to prove'; the premiss words before it are λαμβάνει","free":false,"objection":null},
+{"n":"93a10","i":149,"w":"the method just examined","rule":"R1","why":"ὁ νῦν ἐξητασμένος (τρόπος) comes first in the English; 'So' is δή of the line before","free":false,"objection":null},
+{"n":"97a10","i":971,"w":"since everything is identical","rule":"R7","why":"opens on 'know each thing', own 3, then earlier 4 (without knowing its differentiae): moves","free":false,"objection":null},
+{"n":"98a30","i":105,"w":"the 'middle' of the","rule":"R1","why":"μέσον with its article; 'Other' and 'in that' are the line before, so no clause start","free":false,"objection":null},
+{"n":"99b10","i":45,"w":"which is proximate to","rule":"R5","why":"four closing words, R1 place at 'in the several species' far back: 22 + round(15/19 × 29) = 45","free":false,"objection":null},
+{"n":"99b20","i":73,"w":"that scientific knowledge through","rule":"R1","why":"Ὅτι οὐκ ἐνδέχεται ἐπίστασθαι; 'We have already said' is εἴρηται πρότερον of later lines","free":false,"objection":{"i":69,"w":"We have already said","why":"the line opens the sentence and paragraph, and the number passes over its opening words"}}
+]

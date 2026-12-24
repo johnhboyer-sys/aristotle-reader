@@ -1,0 +1,169 @@
+[
+ {
+  "n": "24b20",
+  "i": 420,
+  "w": "from their being so",
+  "rule": "R1",
+  "why": "line finishes the sentence on 'from their being so'; only 4 words before the next sentence, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "25a1",
+  "i": 0,
+  "w": "Every premiss states that",
+  "rule": "R3",
+  "why": "column and chapter open the sentence, fraction 0/65",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "27b1",
+  "i": 603,
+  "w": "belong to all O",
+  "rule": "R3",
+  "why": "column start: 586 + round(15/19 x 21)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "36b40",
+  "i": 139,
+  "w": "or contradictories, and since",
+  "rule": "R1",
+  "why": "'or contradictories' renders the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a10",
+  "i": 413,
+  "w": "if we take nothing",
+  "rule": "R6",
+  "why": "clause 'if we take' renders the participle; R7 own 3, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "41a25",
+  "i": 595,
+  "w": "hypothetically when something impossible",
+  "rule": "R7",
+  "why": "from 'prove': own 1, earlier 3 (the original conclusion): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "42b1",
+  "i": 630,
+  "w": "If then syllogisms are",
+  "rule": "R3",
+  "why": "column opens the sentence, fraction 0/20",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b14",
+  "i": 0,
+  "w": "It is not the",
+  "rule": "R1",
+  "why": "chapter opens on the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b15",
+  "i": 12,
+  "w": "A belongs to all",
+  "rule": "R1",
+  "why": "the line's main clause 'A belongs to all of that'; 'that' is the earlier ὅτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b20",
+  "i": 87,
+  "w": "If then A belongs",
+  "rule": "R7",
+  "why": "own 1 (perhaps), earlier 4 or more (to everything that is white): moves to the next sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "49b25",
+  "i": 152,
+  "w": "can be said of",
+  "rule": "R1",
+  "why": "λέγεσθαι at 'can be said'; R7 own 7, earlier 7: tie, stays; R5 not met (7 earlier words)",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "49b30",
+  "i": 233,
+  "w": "which B is",
+  "rule": "R5",
+  "why": "three closing words with 11 earlier-line words before the next sentence: 201 + round(26/29 x 36)",
+  "free": false,
+  "objection": {
+   "i": 237,
+   "w": "And if B is",
+   "why": "the fraction falls inside the earlier line's 'of which B is said'; the line's continuous English starts at 'And if'"
+  }
+ },
+ {
+  "n": "49b35",
+  "i": 302,
+  "w": "imitate the geometrician who",
+  "rule": "R1",
+  "why": "ὥσπερ begins at 'imitate'; 'but' belongs to the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "57a25",
+  "i": 784,
+  "w": "should not belong to",
+  "rule": "R1",
+  "why": "R7 own 3 (should not belong), earlier 3 (to some C): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60a1",
+  "i": 512,
+  "w": "all Suppose that A",
+  "rule": "R3",
+  "why": "column start: 486 + round(18/19 x 27)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "60b25",
+  "i": 247,
+  "w": "to no B",
+  "rule": "R1",
+  "why": "'to no B' renders Β μηδενί; 'if A' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "65a40",
+  "i": 23,
+  "w": "the case of a",
+  "rule": "R1",
+  "why": "τοῖς ... συλλογισμοῖς begins at 'the case'; 'in' is the earlier ἐν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "69a1",
+  "i": 56,
+  "w": "making war against neighbours",
+  "rule": "R3",
+  "why": "column start: 49 + round(11/28 x 19)",
+  "free": false,
+  "objection": null
+ }
+]

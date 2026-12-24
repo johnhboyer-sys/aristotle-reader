@@ -1,0 +1,282 @@
+[
+ {
+  "n": "16b1",
+  "i": 193,
+  "w": "constitute not nouns",
+  "rule": "R3",
+  "why": "column start: 184 + round(7/13 x 17) = 193",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b10",
+  "i": 84,
+  "w": "a sign of something",
+  "rule": "R1",
+  "why": "'sign' renders σημεῖόν; 'always' before it is ἀεὶ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b25",
+  "i": 276,
+  "w": "we cannot form a",
+  "rule": "R1",
+  "why": "οὐκ ἔστι νοῆσαι is 'we cannot form a conception'; only the one word συγκειμένων comes late; R7 own 5, earlier 2 (apart from): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "16b30",
+  "i": 62,
+  "w": "form an affirmation or",
+  "rule": "R5",
+  "why": "three words (ἐάν τι προστεθῇ) close the sentence and 9 words of the line before follow them: 32 + round(18/21 x 35) = 62",
+  "free": false,
+  "objection": {
+   "i": 67,
+   "w": "But if we separate",
+   "why": "the fraction falls inside the English of 16b29; the line's own next sentence starts here, where R7 would also put it"
+  }
+ },
+ {
+  "n": "17a15",
+  "i": 100,
+  "w": "to that before us",
+  "rule": "R5",
+  "why": "three words close the sentence; about 9 words of ἔστι δὲ ἄλλης stand among them: 34 + round(44/47 x 70) = 100",
+  "free": false,
+  "objection": {
+   "i": 104,
+   "w": "We call those propositions",
+   "why": "the fraction falls inside 'foreign to that before us' (ἄλλης, the line before); the line's new sentence starts here"
+  }
+ },
+ {
+  "n": "17a35",
+  "i": 107,
+  "w": "which have the same",
+  "rule": "R1",
+  "why": "τὴν τοῦ αὐτοῦ is 'which have the same subject'; 'said to be contradictory' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "17b15",
+  "i": 217,
+  "w": "under such circumstances",
+  "rule": "R1",
+  "why": "the relative clause is cut down to 'under such circumstances'; R7 own 3, earlier 2 (be true): stays",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "17b35",
+  "i": 534,
+  "w": "the proposition 'man is",
+  "rule": "R1",
+  "why": "τὸ οὐκ ἔστιν is 'the proposition man is not'; 'owing to the fact that' is διὰ τὸ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18a30",
+  "i": 31,
+  "w": "either when the subject",
+  "rule": "R6",
+  "why": "τῶν καθόλου is 'when the subject is universal'; the clause starts at 'either'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b5",
+  "i": 326,
+  "w": "nothing is or takes",
+  "rule": "R1",
+  "why": "οὐδὲν is 'nothing', at a clause start; ἄρα is skipped",
+  "free": false,
+  "objection": {
+   "i": 321,
+   "w": "Now if this be so",
+   "why": "these words render ἄρα and open the sentence, as the line does"
+  }
+ },
+ {
+  "n": "18b20",
+  "i": 608,
+  "w": "the opposite would still",
+  "rule": "R1",
+  "why": "τὴν κατάφασιν συμβαίνει μὴ ἀληθῆ is 'the opposite would still be untrue', shared with the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "18b35",
+  "i": 832,
+  "w": "the moment in the",
+  "rule": "R4",
+  "why": "'will of necessity take place' comes after 'that which was truly': 809 + round(15/25 x 38) = 832",
+  "free": false,
+  "objection": {
+   "i": 826,
+   "w": "that which was truly",
+   "why": "the fraction falls inside the English of τότε in the next line; this line's English starts here"
+  }
+ },
+ {
+  "n": "19a1",
+  "i": 915,
+  "w": "case if the prediction",
+  "rule": "R3",
+  "why": "column start: 886 + round(13/20 x 44) = 915",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19a15",
+  "i": 1128,
+  "w": "it would not be",
+  "rule": "R5",
+  "why": "one word (δυνατόν) closes the sentence and 8 words of the line before follow it: goes to οὐ γὰρ ἂν ὑπῆρχε",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b1",
+  "i": 1493,
+  "w": "plain that it is",
+  "rule": "R3",
+  "why": "column start: 1490 + round(2/18 x 24) = 1493",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "19b10",
+  "i": 89,
+  "w": "Similarly the expression",
+  "rule": "R6",
+  "why": "'Similarly' renders ὥσπερ and this line's καὶ together, and opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a1",
+  "i": 546,
+  "w": "is not-just This is",
+  "rule": "R3",
+  "why": "column start: 530 + round(18/20 x 18) = 546",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20a40",
+  "i": 1120,
+  "w": "'nothing that is not",
+  "rule": "R4",
+  "why": "οὐκ ἄνθρωπος comes after 'is equivalent to', the rest of the line: 1101 + round(10/14 x 26) = 1120",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b20",
+  "i": 107,
+  "w": "of an affirmation",
+  "rule": "R1",
+  "why": "καταφήσῃ is 'of an affirmation'; 'form the subject' is κατὰ τούτων; a later line's English follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "20b35",
+  "i": 350,
+  "w": "'white' as separate predicates",
+  "rule": "R1",
+  "why": "λευκόν is 'white'; five words close the sentence, so no R5; 'as separate predicates' is supplied",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "21a5",
+  "i": 532,
+  "w": "that if a man",
+  "rule": "R1",
+  "why": "ὅτι is 'that'; 'it is manifest' is δῆλον of the next line",
+  "free": false,
+  "objection": {
+   "i": 528,
+   "w": "Thus it is manifest",
+   "why": "'Thus' renders οὖν and opens the sentence and paragraph, as the line does"
+  }
+ },
+ {
+  "n": "21a25",
+  "i": 889,
+  "w": "possible but when they",
+  "rule": "R1",
+  "why": "ἀληθές is 'possible'; 'never' is ἀεὶ οὐκ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22a35",
+  "i": 312,
+  "w": "The negative of the",
+  "rule": "R1",
+  "why": "ἡ ἀπόφασις is 'The negative'; R7 own 8, earlier 8 at most (is consequent upon the proposition it may be): a tie stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "22b5",
+  "i": 483,
+  "w": "with a contrary subject",
+  "rule": "R5",
+  "why": "four words close the sentence and 10 words of the line before stand after 'is equivalent': 450 + round(14/18 x 43) = 483",
+  "free": false,
+  "objection": {
+   "i": 493,
+   "w": "For when it is",
+   "why": "the fraction falls inside ἐναντίως of the line before; the line's next sentence starts here, where R7 would also put it"
+  }
+ },
+ {
+  "n": "23a10",
+  "i": 1231,
+  "w": "actually realized",
+  "rule": "R1",
+  "why": "κατ' ἐνέργειαν is 'actually realized'; 'it is' is ἔστι of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23a35",
+  "i": 111,
+  "w": "the judgement 'every man",
+  "rule": "R4",
+  "why": "'with regard to spoken affirmations' comes after 'the same must needs hold good': 63 + round(28/38 x 65) = 111",
+  "free": false,
+  "objection": {
+   "i": 117,
+   "w": "the same must needs",
+   "why": "the fraction falls inside the English of 23a34; this line's English starts here"
+  }
+ },
+ {
+  "n": "23b1",
+  "i": 214,
+  "w": "that it is not",
+  "rule": "R3",
+  "why": "column start: 196 + round(10/18 x 33) = 214",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "23b35",
+  "i": 815,
+  "w": "good parallel with the",
+  "rule": "R1",
+  "why": "ἀγαθὸν is 'good'; 'is not' is the line before",
+  "free": false,
+  "objection": null
+ }
+]

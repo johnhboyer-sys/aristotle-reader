@@ -38,9 +38,9 @@ false
 "chapter": "1.1",
 "i": 39,
 "half": 0,
-"rule": "R6",
-"how": "two",
-"why": "ὁμοίως is 'so'; clause opens on 'and' (δὲ καί), the line's own",
+"rule": "R1",
+"how": "counted",
+"why": "opens on δὲ καὶ ὁμοίως 'and so'; own 3 (and so are), earlier 0: stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -53,6 +53,8 @@ false,
 false
 ],
 "readers": [
+39,
+39,
 39,
 39
 ],
@@ -378,9 +380,9 @@ false
 "chapter": "1.2",
 "i": 94,
 "half": 0,
-"rule": "R2",
-"how": "third, confirmed",
-"why": "καὶ ἔχουσιν is 'are also actually in the condition'; 'while the latter' is οἱ δ' ἐπιστάμενοι of the line before",
+"rule": "R1",
+"how": "counted",
+"why": "καὶ ἔχουσιν 'are also actually in the condition' (the verb of both lines); own 6 (are also actually in the condition), earlier 1 (described, οὕτως): stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -393,6 +395,8 @@ false,
 false
 ],
 "readers": [
+94,
+94,
 94,
 94,
 94,
@@ -1041,8 +1045,8 @@ false
 "i": 447,
 "half": 6,
 "rule": "R1",
-"how": "two",
-"why": "ῥᾴδιον δεῖξαι; only 'anything' is earlier: stays",
+"how": "counted",
+"why": "ῥᾴδιον δεῖξαι; own 5 (an easy way of proving), earlier 1 (anything, πάντα): stays; too few earlier words for R5",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -1055,6 +1059,8 @@ false,
 false
 ],
 "readers": [
+447,
+447,
 447,
 447
 ],
@@ -1313,15 +1319,11 @@ false
 "i": 125,
 "half": 0,
 "rule": "R7",
-"how": "three of five",
+"how": "5 of 7",
 "why": "opens on 'animal' (own 1); 'is truly predicable' earlier 3: moves",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 121,
-"w": "animal is truly predicable",
-"why": "παντὸς ἀνθρώπου ζῷον begins at animal; 'if' is the line before"
-},
+"other": null,
 "free": [
 false,
 false
@@ -1333,6 +1335,8 @@ false
 "readers": [
 125,
 125,
+125,
+121,
 125,
 121,
 125
@@ -1560,8 +1564,8 @@ false
 "i": 640,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "γραμμῇ",
+"how": "counted",
+"why": "γραμμῇ 'in line'; own 2 (in line), earlier at most 2 (must be, understood from 73b19): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -1574,6 +1578,8 @@ false,
 false
 ],
 "readers": [
+640,
+640,
 640,
 640
 ],
@@ -4709,8 +4715,8 @@ false
 "i": 229,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "ἡ ἀπόδειξις; own 2, earlier 2 (will be): stays",
+"how": "counted",
+"why": "ἡ ἀπόδειξις; own 2 (the demonstration), earlier 2 (will be, ἔσται): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -4723,6 +4729,8 @@ false,
 false
 ],
 "readers": [
+229,
+229,
 229,
 229
 ],
@@ -4818,9 +4826,9 @@ false
 "chapter": "1.13",
 "i": 357,
 "half": 0,
-"rule": "R2",
-"how": "two",
-"why": "τὰς αὐξήσεις τοιαύτας; own 5, earlier 4 (because it is spherical): stays",
+"rule": "R1",
+"how": "counted",
+"why": "τὰς αὐξήσεις τοιαύτας; own 5 (waxes in such a manner), earlier 4 (because it is spherical): stays; only 4 earlier words, so no R5",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -4833,6 +4841,8 @@ false,
 false
 ],
 "readers": [
+357,
+357,
 357,
 357
 ],
@@ -4899,8 +4909,8 @@ true
 "i": 529,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "σύμμετρα εἶναι",
+"how": "counted",
+"why": "σύμμετρα εἶναι; own 2 (their proportion), earlier at most 3 (is the cause, understood from 78b17), but only 2 own words (of health) would follow before the sentence end: stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -4913,6 +4923,8 @@ false,
 false
 ],
 "readers": [
+529,
+529,
 529,
 529
 ],
@@ -5321,9 +5333,9 @@ false
 "chapter": "1.14",
 "i": 153,
 "half": 0,
-"rule": "R2",
-"how": "two",
-"why": "οὐδὲν προσδεῖται; own 3, earlier 3 (of the others): stays",
+"rule": "R1",
+"how": "counted",
+"why": "οὐδὲν προσδεῖται; own 3 (has no need), earlier 3 (of the others, ἐκείνων): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -5336,6 +5348,8 @@ false,
 false
 ],
 "readers": [
+153,
+153,
 153,
 153
 ],
@@ -5421,18 +5435,14 @@ false
 {
 "n": "79a40",
 "chapter": "1.15",
-"i": 90,
+"i": 93,
 "half": 0,
-"rule": "R1",
-"how": "three of five",
-"why": "Α εἶναι ἔν τινι ὅλῳ",
+"rule": "R7",
+"how": "counted",
+"why": "R1 place is 90 'A'; own 1 (A), earlier 2 (may well, ἐγχωρεῖ), and εἶναι ἔν τινι ὅλῳ 'have a genus' follows: moves",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 93,
-"w": "have a genus which",
-"why": "opens on 'A' (90): own 1, earlier 2 (may well = ἐγχωρεῖ): moves"
-},
+"other": null,
 "free": [
 false,
 false
@@ -5446,7 +5456,11 @@ false
 90,
 93,
 90,
-90
+90,
+90,
+93,
+93,
+93
 ],
 "john": null,
 "sent": [
@@ -5458,8 +5472,8 @@ false
 "now": 90,
 "stored": true,
 "greek": "Α εἶναι ἔν τινι ὅλῳ, τὸ δὲ Β μὴ εἶναι ἐν τούτῳ), συλλογισμὸς",
-"words": "A may well have a genus",
-"at": "A may well have a genus which is"
+"words": "have a genus which is not",
+"at": "have a genus which is not the genus"
 },
 {
 "n": "79b1",
@@ -5853,11 +5867,15 @@ false
 "i": 302,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "(διαφέρει) δ' οὐδέν is 'It is equally the case'",
+"how": "unsettled",
+"why": "'It is equally the case' renders διαφέρει δ' οὐδέν as one phrase across the break; own 5 (it is equally the case), earlier 0, 'of course' supplied: stays",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 309,
+"w": "if A-C is not",
+"why": "R1 'equally' = οὐδέν; own 1 (equally), earlier 2 (the case, standing for διαφέρει): moves to 'if A-C is not atomic'"
+},
 "free": [
 false,
 false
@@ -5868,7 +5886,9 @@ false
 ],
 "readers": [
 302,
-302
+302,
+302,
+309
 ],
 "john": null,
 "sent": [],
@@ -6020,14 +6040,18 @@ false
 {
 "n": "80a30",
 "chapter": "1.16",
-"i": 594,
+"i": 588,
 "half": 0,
-"rule": "R7",
-"how": "third, confirmed",
-"why": "R1 is 'universally denied' (589; 'and' is a conjunction, not stepped over): own 2, earlier 3 (of the other = θατέρῳ): moves",
+"rule": "R1",
+"how": "unsettled",
+"why": "δ' οὐδενὶ ὑπάρξει; own 3 (and universally denied), earlier 3 (of the other, θατέρῳ): tie, stays; too few earlier words for R5",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 594,
+"w": "but premisses in which",
+"why": "R1 'universally denied' (not stepping back over 'and'); own 2 (universally denied), earlier 3 (of the other = θατέρῳ): moves past the colon"
+},
 "free": [
 false,
 false
@@ -6040,6 +6064,10 @@ false
 594,
 588,
 594,
+594,
+588,
+594,
+588,
 594
 ],
 "john": null,
@@ -6052,8 +6080,8 @@ false
 "now": 594,
 "stored": true,
 "greek": "δ' οὐδενὶ ὑπάρξει· δεῖ δ' οὕτω λαμβάνειν τὰς προτάσεις",
-"words": "but premisses in which the middle",
-"at": "but premisses in which the middle is affirmed"
+"words": "and universally denied of the other",
+"at": "and universally denied of the other: but premisses"
 },
 {
 "n": "80a35",
@@ -6315,8 +6343,8 @@ false
 "i": 28,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "'only the major ... premisses' is the line's; earlier words prevail (and not both, can be false) but fewer than three own words (I mean) would follow, so it stays",
+"how": "counted",
+"why": "μόνον τὴν πρὸς τῷ μείζονι; own 4 (only the major, premisses), earlier 5 (not both, can be false), but the next sentence has only 2 own words (I mean, λέγω): stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -6329,6 +6357,8 @@ false,
 false
 ],
 "readers": [
+28,
+28,
 28,
 28
 ],
@@ -6969,8 +6999,8 @@ false
 "i": 59,
 "half": 0,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "αὗταί εἰσι = 'these are'; R7 count own 2, earlier 4 (the fundamentals and so-called), but fewer than three own words follow in the sentence: stays",
+"how": "counted",
+"why": "αὗταί εἰσι; own 2 (these are), earlier 4 (the fundamentals and so-called), but only 1 own word (hypotheses) would follow in that sentence: stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -6983,6 +7013,8 @@ false,
 false
 ],
 "readers": [
+59,
+59,
 59,
 59,
 59,
@@ -7007,8 +7039,8 @@ false
 "i": 131,
 "half": 0,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "γίνεται = 'is based'; own 2, earlier 2 (on premisses): a tie, stays",
+"how": "counted",
+"why": "γίνεται 'is based'; own 2 (is based), earlier 2 (on premisses, ἐξ ὧν): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -7021,6 +7053,8 @@ false,
 false
 ],
 "readers": [
+131,
+131,
 131,
 131,
 131,
@@ -7693,8 +7727,8 @@ false
 "i": 331,
 "half": 0,
 "rule": "R7",
-"how": "third, confirmed",
-"why": "opens on 'has' (ὑπάρχει): own 1, earlier 3 (a further predicate = ἄλλο), five own words follow: moves",
+"how": "5 of 6",
+"why": "opens on 'has' (ὑπάρχει): own 1, earlier 3 (a further predicate): moves",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -7710,7 +7744,9 @@ false
 327,
 331,
 331,
-330
+330,
+331,
+331
 ],
 "john": null,
 "sent": [
@@ -8211,11 +8247,15 @@ false
 "i": 676,
 "half": 0,
 "rule": "R6",
-"how": "third, confirmed",
-"why": "αὐτὸ ὅπερ αὐτό τι, back to the start of its clause, which opens on this line's γάρ",
+"how": "unsettled",
+"why": "γὰρ ... ὅπερ; own 2 (for, equate), earlier 1 (would, ἔσται), 'this' supplied: stays",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 680,
+"w": "a genus with one",
+"why": "αὐτὸ ὅπερ αὐτό τι starts at 'a genus', 'for this would equate' being mostly ἔσται of line 9; earlier 0 after it: stays"
+},
 "free": [
 false,
 false
@@ -8228,7 +8268,9 @@ false
 676,
 676,
 676,
-676
+676,
+676,
+680
 ],
 "john": null,
 "sent": [
@@ -9511,11 +9553,15 @@ false
 "i": 682,
 "half": 12,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "οὐδὲν μᾶλλον ἤ, second part of the run; 'we need make a similar supposition' is supplied: stays",
+"how": "unsettled",
+"why": "οὐδὲν μᾶλλον ἤ = 'any more than'; own 3, 'we need make a similar supposition' is supplied for the ellipsis so earlier 0: stays",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 691,
+"w": "in the other cases",
+"why": "R1 place is 682 'any more than'; own 3 (any more than), earlier 5 (we need make a supposition, ἀνάγκη ὑπολαμβάνειν of 85b19 said again), 'similar' supplied: moves"
+},
 "free": [
 false,
 false
@@ -9528,6 +9574,8 @@ false
 682,
 682,
 682,
+682,
+691,
 682
 ],
 "john": null,
@@ -9832,12 +9880,16 @@ false
 "chapter": "1.24",
 "i": 1386,
 "half": 10,
-"rule": "R2",
-"how": "third, confirmed",
-"why": "δυνάμει, second part of the run; to the dash own 2, earlier 1 (grasp): stays",
+"rule": "R1",
+"how": "unsettled",
+"why": "δυνάμει; own 2 (a potential), earlier 1 (grasp, ἔχομεν) up to the dash, which ends the count: stays; too few earlier words for R5",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 1393,
+"w": "For example if one",
+"why": "R1 δυνάμει = 'a potential grasp'; own 3 (a potential grasp), earlier 4 (the posterior as well): moves to 'For example'"
+},
 "free": [
 false,
 false
@@ -9850,7 +9902,9 @@ false
 1386,
 1386,
 1386,
-1386
+1386,
+1386,
+1393
 ],
 "john": null,
 "sent": [
@@ -10394,8 +10448,8 @@ false
 "i": 261,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "τὸ δὲ Α τῷ Β",
+"how": "counted",
+"why": "the quoted proposition 'no B is A' as a whole renders τὸ δὲ Α τῷ Β; own 3 (B is A), earlier at most 1 (no, μὴ understood): stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -10408,6 +10462,8 @@ false,
 false
 ],
 "readers": [
+261,
+261,
 261,
 261
 ],
@@ -10844,14 +10900,14 @@ false
 "i": 62,
 "half": 0,
 "rule": "R1",
-"how": "three of five",
-"why": "ἐπὶ τὸ πολύ and τοιοῦτον are the two 'general's; own 2, earlier 1 (if): stays",
+"how": "unsettled",
+"why": "62 'general' is the line's first English but renders τοιοῦτον, while ἐπὶ τὸ πολύ itself is 66 'are general': 62 or 66. From 62 own 1 (general), earlier 3 (if the premisses), but only 2 own words (are general) would follow: no move by R7",
 "rule_word": null,
 "reader_word": null,
 "other": {
-"i": 67,
-"w": "general Consequently if chance",
-"why": "ἐπὶ τὸ πολύ of the condition, 'if the premisses are' being the line before"
+"i": 66,
+"w": "are general Consequently if",
+"why": "ὡς ἐπὶ τὸ πολύ is the second 'are general' (the first 'general' is τοιοῦτον); earlier 0 after it: stays"
 },
 "free": [
 false,
@@ -10866,7 +10922,11 @@ false
 67,
 67,
 62,
-62
+62,
+62,
+67,
+62,
+66
 ],
 "john": null,
 "sent": [
@@ -11405,8 +11465,8 @@ false
 "i": 379,
 "half": 0,
 "rule": "R6",
-"how": "third, confirmed",
-"why": "ἀπείρων ὄντων, back to the clause start; one late word (limited) is not enough for R4; own 7, earlier 6: stays",
+"how": "5 of 6",
+"why": "ἀπείρων ὄντων, back to the clause start; one late word (limited) is not enough for R4",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -11420,6 +11480,8 @@ true
 ],
 "readers": [
 386,
+379,
+379,
 379,
 379,
 379
@@ -11445,8 +11507,8 @@ true
 "i": 456,
 "half": 0,
 "rule": "R2",
-"how": "third, confirmed",
-"why": "γίγνεται ταὐτά; own 5 (can be identified with everything), earlier at most 5 (in that sense of identity): stays",
+"how": "4 of 6",
+"why": "γίγνεται ταὐτά; own 5, earlier 5 (in that sense of identity): a tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -11462,6 +11524,8 @@ false
 466,
 456,
 456,
+456,
+466,
 456
 ],
 "john": null,
@@ -11483,15 +11547,11 @@ false
 "i": 540,
 "half": 0,
 "rule": "R2",
-"how": "three of five",
+"how": "5 of 7",
 "why": "προτάσεως ἀμέσου",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 537,
-"w": "of a new immediate premiss",
-"why": "προτάσεως ἀμέσου closes the sentence"
-},
+"other": null,
 "free": [
 false,
 false
@@ -11504,6 +11564,8 @@ false
 537,
 540,
 537,
+540,
+540,
 540,
 540
 ],
@@ -11526,15 +11588,11 @@ false
 "i": 626,
 "half": 0,
 "rule": "R5",
-"how": "three of five",
+"how": "5 of 7",
 "why": "two closing words, merged into 'special premisses ... special conclusions', 8 words of the line before: next clause",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 618,
-"w": "special premisses are required",
-"why": "one English clause renders both τωνδὶ ταδί pairs, so its words count as own"
-},
+"other": null,
 "free": [
 true,
 false
@@ -11548,7 +11606,9 @@ false
 626,
 626,
 618,
-626
+626,
+626,
+624
 ],
 "john": null,
 "sent": [
@@ -11672,8 +11732,8 @@ false
 "i": 156,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "οὕτω; own 5, earlier 2: stays",
+"how": "counted",
+"why": "οὕτω 'This view'; own 2 (this view), earlier 2 (also fits, καὶ ὁμολογούμενον): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -11686,6 +11746,8 @@ false,
 false
 ],
 "readers": [
+156,
+156,
 156,
 156
 ],
@@ -12515,7 +12577,7 @@ false
 "i": 4,
 "half": 0,
 "rule": "R1",
-"how": "third, confirmed",
+"how": "4 of 6",
 "why": "hoti; 'It is clear' renders delon of the next line",
 "rule_word": {
 "i": 4,
@@ -12539,6 +12601,8 @@ false
 "readers": [
 0,
 0,
+4,
+4,
 4,
 4
 ],
@@ -13432,8 +13496,8 @@ false
 "i": 338,
 "half": 0,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "epagon isos apodeiknusin; earlier words (not any more than, for oude) do not outnumber own 4: stays",
+"how": "counted",
+"why": "ἐπάγων ἴσως ἀποδείκνυσιν; own 4 (induction perhaps is demonstration), earlier 4 at most (not, any more than, οὐδέ), 'is division' supplied: tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -13446,6 +13510,8 @@ false,
 false
 ],
 "readers": [
+338,
+338,
 338,
 338,
 338,
@@ -13677,9 +13743,9 @@ false
 "chapter": "2.6",
 "i": 293,
 "half": 0,
-"rule": "R1",
-"how": "third, confirmed",
-"why": "eis to deixai; in the clause before it only 'and' is this line's, 'as a premiss' is lambanei, so R6 does not move it",
+"rule": "R2",
+"how": "5 of 6",
+"why": "eis to deixai, with its function words",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -13695,7 +13761,9 @@ false
 289,
 293,
 293,
-293
+293,
+293,
+295
 ],
 "john": null,
 "sent": [
@@ -14029,9 +14097,9 @@ false
 "chapter": "2.7",
 "i": 492,
 "half": 0,
-"rule": "R6",
-"how": "third, confirmed",
-"why": "clause opens on gar, 'since'; own 4 (since even non-existents can), earlier 2 (be signified): stays",
+"rule": "R1",
+"how": "counted",
+"why": "γὰρ ἔστι καὶ τὰ μὴ ὄντα; own 4 (since even non-existents can), earlier 2 (be signified, σημαίνειν), 'by a name' supplied: stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -14044,6 +14112,8 @@ false,
 false
 ],
 "readers": [
+492,
+492,
 492,
 492,
 492,
@@ -14182,7 +14252,7 @@ false
 "i": 152,
 "half": 0,
 "rule": "R4",
-"how": "three of five",
+"how": "unsettled",
 "why": "τρόπος ἂν εἴη, 'would be one way', follows most of the line: 148 + round(3/16 x 20) = 152",
 "rule_word": {
 "i": 152,
@@ -14212,7 +14282,9 @@ false
 152,
 152,
 149,
-149
+149,
+149,
+152
 ],
 "john": null,
 "sent": [
@@ -14626,9 +14698,9 @@ false
 "chapter": "2.9",
 "i": 61,
 "half": 0,
-"rule": "R6",
-"how": "third, confirmed",
-"why": "R1 on 'assumes' (hupotithetai), back to the clause start on its subject",
+"rule": "R1",
+"how": "counted",
+"why": "ὑποτίθεται 'assumes', stepping back over 'who'; own 3 (assumes, the nature, τί ἐστι over the break), earlier at most 1 (both): stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -14641,6 +14713,8 @@ false,
 false
 ],
 "readers": [
+61,
+61,
 61,
 61,
 61,
@@ -15281,8 +15355,8 @@ false
 "i": 730,
 "half": 0,
 "rule": "R1",
-"how": "two",
-"why": "τοιαῦτ' ἔστι, 'there are such'; own 2, earlier 2: tie, stays",
+"how": "counted",
+"why": "ἔστι 'there are'; own 2 (there are), earlier 2 (very many, πλεῖστα): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -15295,6 +15369,8 @@ false,
 false
 ],
 "readers": [
+730,
+730,
 730,
 730
 ],
@@ -15845,8 +15921,8 @@ false
 "i": 927,
 "half": 0,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "kai en toutois; own 3 (here too, the of divisibility), earlier 2 (same infinite): stays",
+"how": "counted",
+"why": "καὶ ἐν τούτοις 'here too'; own 3 (here too, and 'the' with divisibility, ἡ τομή), earlier 2 (same infinite): stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -15859,6 +15935,8 @@ false,
 false
 ],
 "readers": [
+927,
+927,
 927,
 927,
 927,
@@ -16134,9 +16212,9 @@ false
 "chapter": "2.13",
 "i": 65,
 "half": 0,
-"rule": "R2",
-"how": "third, confirmed",
-"why": "pleon finishes 'wider in extent'",
+"rule": "R1",
+"how": "counted",
+"why": "'wider in extent' renders ἐπὶ πλέον over the break, as 'wider extent' does just below; own 3 (wider in extent), earlier 0, 'than it' supplied: stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -16149,6 +16227,8 @@ false,
 false
 ],
 "readers": [
+65,
+65,
 65,
 65,
 65,
@@ -16385,8 +16465,8 @@ false
 "i": 558,
 "half": 8,
 "rule": "R1",
-"how": "two",
-"why": "ποσῶν ἢ τῶν ποιῶν, second part of the run 'belongs-quantity'",
+"how": "counted",
+"why": "ποσῶν ἢ τῶν ποιῶν; own 3 (quantity or quality), earlier 2 (for instance, οἷον) up to the dash: stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -16399,6 +16479,8 @@ false,
 false
 ],
 "readers": [
+558,
+558,
 558,
 558
 ],
@@ -16567,8 +16649,8 @@ false
 "i": 896,
 "half": 0,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "badizonti; own 3, earlier 3 (in this way): a tie, stays",
+"how": "counted",
+"why": "βαδίζοντι; own 3 (if we proceed), earlier 3 (in this way, οὕτω): tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -16581,6 +16663,8 @@ false,
 false
 ],
 "readers": [
+896,
+896,
 896,
 896,
 896,
@@ -16604,16 +16688,12 @@ false
 "chapter": "2.13",
 "i": 964,
 "half": 0,
-"rule": "R2",
-"how": "three of five",
-"why": "ἕκαστον εἰδέναι; own 3, earlier 3 (without, its, differentiae; the second 'knowing' is supplied): tie, stays",
+"rule": "R1",
+"how": "counted",
+"why": "ἕκαστον εἰδέναι; own 3 (know each thing), earlier 3 (without its differentiae), 'knowing' supplied from this line's own εἰδέναι: tie, stays; too few earlier words for R5",
 "rule_word": null,
 "reader_word": null,
-"other": {
-"i": 971,
-"w": "since everything is identical",
-"why": "R1 is 'know each thing' (964); own 3, earlier 4 (without knowing its differentiae): moves"
-},
+"other": null,
 "free": [
 false,
 false
@@ -16627,6 +16707,10 @@ false
 964,
 964,
 971,
+964,
+971,
+964,
+964,
 964
 ],
 "john": null,
@@ -16888,8 +16972,8 @@ false
 "i": 1559,
 "half": 0,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "tauta to eidei; own (to one species, but not specifically) are not outnumbered by earlier (and are generically, identical with): stays",
+"how": "counted",
+"why": "ταὐτὰ τῷ εἴδει; own 3 (to one species), earlier 3 (and are generically); the rest, 'but not specifically identical with the former set', is ἐκείνων δ' ἕτερα: tie, stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -16902,6 +16986,8 @@ false,
 false
 ],
 "readers": [
+1559,
+1559,
 1559,
 1559,
 1559,
@@ -17353,14 +17439,18 @@ false
 {
 "n": "98a30",
 "chapter": "2.15",
-"i": 96,
+"i": 105,
 "half": 0,
-"rule": "R6",
-"how": "third, confirmed",
-"why": "R1 is 105 'the middle'; most words before it in the clause are this line's (connexions that require proof, differ: diapherei ton problematon)",
+"rule": "R1",
+"how": "unsettled",
+"why": "μέσον, back over 'the'; clause opens with 'Other', the line before, and most of the line does not precede",
 "rule_word": null,
 "reader_word": null,
-"other": null,
+"other": {
+"i": 96,
+"w": "Other connexions that require",
+"why": "μέσον = 'middle' at 106, but 'connexions that require proof only differ' before it is this line's (διαφέρει τῶν προβλημάτων)"
+},
 "free": [
 false,
 false
@@ -17373,7 +17463,9 @@ false
 105,
 96,
 96,
-96
+96,
+105,
+105
 ],
 "john": null,
 "sent": [
@@ -17386,8 +17478,8 @@ false
 "now": 105,
 "stored": true,
 "greek": "μέσον ὑπὸ τὸ ἕτερον μέσον εἶναι διαφέρει τῶν προβλημάτων,",
-"words": "Other connexions that require proof only",
-"at": "Other connexions that require proof only differ in"
+"words": "the 'middle' of the one is",
+"at": "the 'middle' of the one is subordinate to"
 },
 {
 "n": "98a35",
@@ -17474,9 +17566,9 @@ false
 "chapter": "2.16",
 "i": 118,
 "half": 0,
-"rule": "R6",
-"how": "two",
-"why": "ἂν εἴη is 'will be', back to the clause start; earlier words (logically coincident) do not outnumber own",
+"rule": "R1",
+"how": "counted",
+"why": "ἂν εἴη; own 3 (they will be), earlier 2 (logically coincident, ἅμ'): stays",
 "rule_word": null,
 "reader_word": null,
 "other": null,
@@ -17489,6 +17581,8 @@ false,
 false
 ],
 "readers": [
+118,
+118,
 118,
 118
 ],
@@ -18100,8 +18194,8 @@ false
 "i": 45,
 "half": 0,
 "rule": "R5",
-"how": "third, confirmed",
-"why": "four words close the sentence and tois kath' stands early ('in the several species', 28-31), with more than 8 earlier words after it; 22 + round(15/19 x 29) = 45",
+"how": "5 of 6",
+"why": "four words close the sentence, the first of them rendered at 'in the several species' (29), 17 earlier words follow: 15/19 of words 22-50 gives +23",
 "rule_word": {
 "i": 45,
 "w": "which is proximate to the",
@@ -18124,6 +18218,8 @@ false
 "readers": [
 45,
 49,
+45,
+45,
 45,
 45
 ],
@@ -18181,8 +18277,8 @@ false
 "i": 73,
 "half": 0,
 "rule": "R1",
-"how": "third, confirmed",
-"why": "hoti; 'We have already said' is eiretai proteron of later lines",
+"how": "5 of 6",
+"why": "ὅτι; 'We have already said' is εἴρηται πρότερον, later lines",
 "rule_word": {
 "i": 73,
 "w": "that scientific knowledge through demonstration",
@@ -18205,6 +18301,8 @@ false
 "readers": [
 73,
 69,
+73,
+73,
 73,
 73
 ],
