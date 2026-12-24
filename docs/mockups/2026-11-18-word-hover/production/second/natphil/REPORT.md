@@ -50,7 +50,8 @@ Merged by `production/merge.py`, unchanged: Literal is what both give; Loose, Su
 
 **What went wrong with Opus** (14): ten times it called too much Literal.
 - A lone auxiliary cut out of a loose phrase: "be" in "comes to be used" (λέγεται, 417b19), "have" in "we have dealt" (εἴρηται, Phys. 242b41), "shall" (ἔσται, 231a8).
-- A word with no Greek behind it: "the" for τριῶν (260a26), "of" for the object τοὔνομα (213b30), "them to" (λαμβάνουσι, 413a27), "partly" for τὰ (188b20).
+- A word the Greek word does not carry: "the" for τριῶν (260a26), "of" for the object τοὔνομα (213b30), "them to" (λαμβάνουσι, 413a27).
+- A loose rendering called Literal: "partly" for τὰ (188b20).
 - The noun an English translator names for a pronoun: "the soul" for δι' ἐκείνην (402a9), which is Supplied.
 - The wrong word: at 402a1 τῶν καλῶν got "something" as Literal and "high" as Loose. At 184a10 "When" for Ἐπειδὴ is Loose at best.
 - Four times it called too little Literal: "maintains" (λέγει, 426b26), "by" for a dative (416a22), "with reference to" (περί, 406a11), "that" with an infinitive (265a4).
