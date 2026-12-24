@@ -344,8 +344,8 @@
 "chapter": "1.1",
 "i": 519,
 "rule": "R5",
-"how": "vote: 3 of 5",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "both": {
 "rule": "R5",
 "rule_word": {
@@ -365,8 +365,13 @@
 "of": 3
 },
 "added": false,
-"why": "ποιεῖται alone closes the sentence; τῷ ἢ = either by ('for he effects his mis-reasoning' is line 17)",
-"better": null,
+"why": "ποιεῖται alone closes the sentence; the next clause opens with τῷ ἢ = either by",
+"better": {
+"i": 514,
+"w": "for he effects his mis-reasoning",
+"why": "the English of the next clause opens at \"for\"",
+"rule": "R5"
+},
 "readers": [
 519,
 514
@@ -22133,12 +22138,17 @@
 "chapter": "6.6",
 "i": 315,
 "rule": "R4",
-"how": "vote: 3 of 5",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "both": null,
 "added": false,
-"why": "ἔχον ἐστίν = possess it, after ἐπεὶ ... ἀπόφασις; 7/33 of 39 words",
-"better": null,
+"why": "ἔχον ἐστίν = possess it, after the rest of the line; 7/33 of 39 words",
+"better": {
+"i": 308,
+"w": "since of everything either an",
+"why": "ἐπεί = since stands in its place",
+"rule": "R1"
+},
 "readers": [
 308,
 315
@@ -26958,12 +26968,17 @@
 "chapter": "7.2",
 "i": 108,
 "rule": "R6",
-"how": "third",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "both": null,
 "added": false,
-"why": "δεῖ ἔχειν = must have, back over τὸν ὁρισμόν = a definition to the clause start ('but' is ἀλλά of the line above); own 4, earlier 4 (also all the other): stays",
-"better": null,
+"why": "δεῖ ἔχειν = must have, back over \"a definition\" to the clause start; own 4, earlier 4 (also all the other): a tie, stays",
+"better": {
+"i": 116,
+"w": "characters already announced",
+"why": "from \"must have\": own 2, earlier 4 (also all the other), so on to τὰ παρηγγελμένα",
+"rule": "R7"
+},
 "readers": [
 110,
 116

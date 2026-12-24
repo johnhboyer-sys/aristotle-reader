@@ -1721,8 +1721,8 @@
 "chapter": "1.6",
 "i": 860,
 "rule": "R4",
-"how": "third",
-"card": null,
+"how": "vote: split",
+"card": "split",
 "both": {
 "rule": "R4",
 "rule_word": {
@@ -1741,8 +1741,13 @@
 "of": 2
 },
 "added": false,
-"why": "ἐπὶ τῶν λόγων = in prose, after 'is essentially the same' = ἔχει τὴν αὐτὴν δύναμιν",
-"better": null,
+"why": "ἐπὶ τῶν λόγων = in prose, after ἔχει τὴν αὐτὴν δύναμιν = is essentially the same",
+"better": {
+"i": 865,
+"w": "in prose Of the other",
+"why": "ἐπὶ τῶν λόγων, the line’s own first words",
+"rule": "R1"
+},
 "readers": [
 865,
 860

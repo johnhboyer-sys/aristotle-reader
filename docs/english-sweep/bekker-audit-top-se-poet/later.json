@@ -3,8 +3,15 @@
   "101a15": {
    "i": 519,
    "rule": "R5",
-   "why": "ποιεῖται alone closes the sentence; τῷ ἢ = either by ('for he effects his mis-reasoning' is line 17)",
-   "how": "vote: 3 of 5",
+   "why": "ποιεῖται alone closes the sentence; the next clause opens with τῷ ἢ = either by",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 514,
+    "w": "for he effects his mis-reasoning",
+    "why": "the English of the next clause opens at \"for\"",
+    "rule": "R5"
+   },
    "was": 514,
    "washow": "third"
   },
@@ -35,8 +42,15 @@
   "143b15": {
    "i": 315,
    "rule": "R4",
-   "why": "ἔχον ἐστίν = possess it, after ἐπεὶ ... ἀπόφασις; 7/33 of 39 words",
-   "how": "vote: 3 of 5",
+   "why": "ἔχον ἐστίν = possess it, after the rest of the line; 7/33 of 39 words",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 308,
+    "w": "since of everything either an",
+    "why": "ἐπεί = since stands in its place",
+    "rule": "R1"
+   },
    "was": 308,
    "washow": "third"
   },
@@ -46,6 +60,21 @@
    "why": "λαμβάνων = pilfering; own 1, earlier 2 (in secret); ἀλλ' ὁ βουλόμενος = but the wish",
    "how": "vote: 3 of 5",
    "was": 441,
+   "washow": "third"
+  },
+  "153a5": {
+   "i": 108,
+   "rule": "R6",
+   "why": "δεῖ ἔχειν = must have, back over \"a definition\" to the clause start; own 4, earlier 4 (also all the other): a tie, stays",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 116,
+    "w": "characters already announced",
+    "why": "from \"must have\": own 2, earlier 4 (also all the other), so on to τὰ παρηγγελμένα",
+    "rule": "R7"
+   },
+   "was": 108,
    "washow": "third"
   }
  },
@@ -127,6 +156,21 @@
    "how": "on the Greek",
    "at": "βᾱδῑ|ζο̄ντᾰ οῡ̓κ ᾱ̓́ν | γ̆' ε̆ρᾰ́με̆νος το̄ν",
    "why": "Fyfe leaves the verse in Greek: the number stands on βαδίζοντα itself, which the word count passes over (word 286 is the first counted one after it)"
+  },
+  "1450b15": {
+   "i": 860,
+   "rule": "R4",
+   "why": "ἐπὶ τῶν λόγων = in prose, after ἔχει τὴν αὐτὴν δύναμιν = is essentially the same",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 865,
+    "w": "in prose Of the other",
+    "why": "ἐπὶ τῶν λόγων, the line’s own first words",
+    "rule": "R1"
+   },
+   "was": 860,
+   "washow": "third"
   }
  }
 }

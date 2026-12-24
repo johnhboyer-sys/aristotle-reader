@@ -38,30 +38,39 @@ The four Topics columns that start in the wrong place on the site, checked first
 |---|---|---|---|
 | first two within two words | 1,062 | 343 | 255 |
 | sent to a third | 102 | 38 | 17 |
-| settled by a vote or a recount after more readings | 6 | 3 | 0 |
-| readings evenly split, left for John | 0 | 3 | 0 |
+| settled by a vote or a recount after more readings | 4 | 3 | 0 |
+| readings evenly split, left for John | 3 | 3 | 1 |
 
-A number that rested on one deciding reader got another blind reading. Topics: 85 of 97 stood, and of the other 12, 6 stood and 6 moved by vote. Sophistical Refutations: 4 stood by vote and 2
-moved; one of those, 182b25, moved back after three further readings (4 of 7). Poetics: one was apart, and stood.
+A number that rested on one deciding reader got another blind reading. Topics: 85 of 97 stood, and of the other 12, 6 stood and 6 moved by vote (two of the six, 101a15 and 143b15, are evenly split since a further reading). Sophistical Refutations: 4 stood by vote and 2
+moved; one of those, 182b25, moved back after three further readings (4 of 7). Poetics: one was apart, and stood. After that the other model read all the weak numbers (below).
 
 ## End checks
 
 60 settled numbers at random each time, no options shown, none drawn twice. "Apart" is over two words out.
 
-| | same model as the readers | another model |
-|---|---|---|
-| Topics | 0 of 60 | 2 of 60 (3.3%) |
-| Sophistical Refutations, first | 0 of 60 | **4 of 60 (6.7%)**, over the limit |
-| Sophistical Refutations, second | not run | **4 of 60 (6.7%)**, still over |
-| Poetics | 0 of 60 | 2 of 60 (3.3%) |
+| | same model as the readers | another model, first | another model, **final files** |
+|---|---|---|---|
+| Topics | 0 of 60 | 2 of 60 (3.3%) | **1 of 60 (1.7%)** |
+| Sophistical Refutations | 0 of 60 | 4 of 60 (6.7%), then 4 of 60 again | **1 of 60 (1.7%)** |
+| Poetics | 0 of 60 | 2 of 60 (3.3%) | **3 of 60 (5.0%)**, over the limit |
 
-- **The same model's 0 of 180 is weak evidence.** It repeats the readers' habits. The other model's figure is the one to go by.
-- **Sophistical Refutations, what was done.** After the first check every number with a close R7 count (`close.py`, 51) and 182b25 were read again by the other model: 47 of 52 stood. The second check then
-  failed at the same rate. The fault was wider than close counts: it lay in numbers that rest on any R7 count, on R5, or on a deciding reader. Of the 120 sampled in the two checks, 40 are of that
-  kind and 7 of the 8 misses fell there; of the other 80, one (171b30). That kind was drawn up after seeing the misses, so the split is a little flattering.
-- The other model has now read all 105 numbers of that kind except those already on John's list, and every miss had one more blind reading or a recount. Outcome: 182b25 and 168a5 moved; three are evenly split and go to John
-  (168a1, 170b25, 171a20); the rest stood. There was no third check. The honest figure for the finished file is somewhere between 1 in 80 and 1 in 15.
-- **The same weak spot was not reread in the Topics and the Poetics**, since both were under the limit. By `close.py` alone they have 172 and 37 close counts. If more reading is wanted, it should start there.
+- **The same model's 0 of 180 is weak evidence.** It repeats the readers' habits. The other model's figure is the one to go by. With 60 numbers a rate is rough: one more or less is 1.7%.
+- **The weak spot** is any number that rests on an R7 count, on R5, or on a deciding reader: 7 of the 8 misses in the Sophistical Refutations' first two checks, though only 40 of those 120 numbers are of that kind.
+  (The kind was drawn up after seeing the misses, so the split is a little flattering.) Rereading only the close counts (`close.py`) did not mend the rate there, so the wider kind was read in all three works.
+- **The other model has read all of that kind**, column starts and John's numbers apart. Where it differed, the R7 count was written out and settled it, a tie leaving the number where it stood.
+
+| | read | over two words apart | moved | evenly split, to John |
+|---|---|---|---|---|
+| Topics | 292 | 18 | 0 | 2 (101a15, 143b15), and 153a5 after the final check |
+| Sophistical Refutations | 85, and the misses of two checks | 8, and 8 | 2 (168a5, 182b25) | 3 (168a1, 170b25, 171a20) |
+| Poetics | 54 | 4 | 0 | 1 (1450b15) |
+
+- **A caution.** These counts were written out by the session that made the file, and in the Topics and the Poetics every one came out for the file's own word. Three Topics numbers turn on how the count is made, and another judge could move them:
+  117a10 ("both may be", or on to "desirable": is "may be" ὄντων of the line before?), 145a20 ("relatively to its natural purpose", or on to "for while": are there 8 earlier words or 6?),
+  151a15 ("e.g. a definition", or back to "to come under the aforesaid division": whose is "the"?).
+- **The Poetics' three misses** are 1449b30, 1450b15 and 1453a30, all of the weak kind and all read before. On two of them (1449b30, 1453a30) the same model had put the number on our word a few minutes earlier, so part of the 5% is
+  the checker's own variation; five readings of six are with the file on both. 1450b15 is three to three. There is nothing of the weak kind left to reread, so the rate is reported as it fell.
+- The other two final misses: Topics 153a5, now three to three; Sophistical Refutations 166a5, where three readings of four and the count (own 3, earlier 7) are with the file.
 
 ## By rule: how often the script was overturned (over two words)
 
@@ -90,9 +99,9 @@ The file has the rule's word. `BOTH-WORDS.md` lists every number where the reade
 - **How the question is put sways this.** In the Physics, readers were asked only to object to a bad R3 word, and two set it aside together on 37 of 253. Asked here for both words, they preferred the other nearly every time.
 - **R5 with three or four closing words** fixes seven numbers: Topics 132b5, 145a20, 150b25, 154a10, 162b20; Sophistical Refutations 173a10; Poetics 1458b15.
 
-## For John: 11 numbers
+## For John: 15 numbers
 
-On the first eight the third reader thinks the rules' word is not the best one; on the last three the readings split evenly. The file has the rules' word. No page of cards has been made.
+On the first eight the third reader thinks the rules' word is not the best one; on the last seven the readings split evenly. The file has the rules' word. No page of cards has been made.
 
 | | the rules' word, in the file | the better word? | why |
 |---|---|---|---|
@@ -104,6 +113,10 @@ On the first eight the third reader thinks the rules' word is not the best one; 
 | Soph. Ref. 177a5 | "we may effect the solution either by" | "or by demolishing something" | the line opens ἢ ἀναιροῦντες; only the verb comes earlier |
 | Soph. Ref. 179b25 | "is trying to establish even a true" | "or a false one" | the line opens ἢ ψεῦδος; only the verb comes earlier |
 | Poetics 1451a35 | "makes no visible difference" | "or absence of a" | the line opens ἢ μὴ προσόν; only "of a thing" is earlier |
+| Topics 101a15 | "either by describing the semicircles" | "for he effects his mis-reasoning" | R5: does the next clause's English open at "for", or at the first Greek word, τῷ? 3 to 3 |
+| Topics 143b15 | "its negation is true" | "since of everything either" | is it R4 when ἔχον ἐστίν comes last but "since" stands in place? 3 to 3 |
+| Topics 153a5 | "a definition must have also" | "characters already announced" | with R6 the count is a tie, without it the number moves on. 3 to 3 |
+| Poetics 1450b15 | "the same in verse and" | "in prose. Of the other" | is it R4 when the opening phrase follows four of the line's words? 3 to 3 |
 | Soph. Ref. 168a1 | "Now in some cases it is easy" | "a single question. Now in" | a column's first line; R5 comes before R3 by exactly 8 words. 3 readings to 3 |
 | Soph. Ref. 170b25 | "If, on the other hand" | "of the person questioned. If" | does R5 apply when only one of two closing words was moved forward? 2 to 2 |
 | Soph. Ref. 171a20 | "speaking of the silent possible" | "or not" | does R7 need three own words when only "or not" follows? 3 to 3 |
@@ -128,6 +141,7 @@ should one verb the translator moved forward, or a short tie of counts, pull the
   The last two need their `moves.json`: the two Poetics moves, and a `cut` mark on 164b20, whose column opens below line 1.
 - **Chapter breaks** differ from ours at two places, both in the Topics: 5.7 and 6.12. The site files 136b15-32 and 149a29-37 under those chapters, but their English stands at the end of 5.6 and 6.11. None differ in the other two.
 - The readers' logs were checked: none opened another's answers, the site's places or the script's.
+- The final rereadings changed no place in the Topics or Poetics files.
 - Repairs by hand in the readers' answer files: Topics 136b15-30, set to the words both readers had named in chapter 5.6; a second entry for Poetics 1459b7, starred twice by a fault in the packet, removed.
 
 ## Files
@@ -135,4 +149,4 @@ should one verb the translator moved forward, or a short tie of counts, pull the
 `prep.py`, `packets.py`, `compare.py`, `third.py`, `r7.py`, `settle.py`, `sample.py` (end checks and rereadings), `contested.py`, `votes.py`, `close.py` (close R7 counts), `missing.py`, `trystage.py`, `both.py`.
 `BRIEF.md`, `THIRD.md`, `TASK.md`: what the readers were given. `FAULTS.md`: faults noticed in the English, for `claude/english-text-faults`; nothing was mended. `later.json`: places set by vote or by hand.
 `<Work>/result.json`: every number, with place, rule, reason, readers, both words and both script places. `data/`: all answers. In `data/answers`, `-a` and `-b` are the first two readers, `t*-c` the third,
-`s2` and `s3` the extra readings, `s6` the end check by the same model, `s7` and `s9` by the other, `s8` the close counts (other model), `s10` and `s12` one more reading of the misses (same model), `s11` the other counted numbers (other model).
+`s2` and `s3` the extra readings, `s6` the end check by the same model, `s7` and `s9` by the other, `s8` the close counts (other model), `s10` and `s12` one more reading of the misses (same model), `s11` the other counted numbers (other model), `s21` to `s25` the weak numbers of the Topics and Poetics, `s30` the final checks (all other model).

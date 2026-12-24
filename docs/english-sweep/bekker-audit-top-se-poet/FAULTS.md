@@ -108,6 +108,8 @@ Text that differs from our Greek (no fault, perhaps)
 - 8.13, 304: involve one other, should be "one another" (3)
 - book 6, ch. 6, line 143b15: moved; its clause "since of everything either an affirmation or its negation is true" stands before the English of 143b14 ("length must always either lack breadth or possess it")
 - book 6, ch. 10, line 148a25: its English (it is not true of any one of the objects) stands after that of 148a26 (if, then, the definition applies)
+- 1.15, 1743: "should, however, have been had the meaning": a comma missing after "been"
+- 4.5, 1243: "wonderment the astonishment": comma missing
 
 ## Sophistical Refutations (Pickard-Cambridge)
 
@@ -191,3 +193,5 @@ Text that differs from our Greek (no fault, perhaps)
 - LINES ch 18: 1456a7-10 (δίκαιον δὲ ... ἀρτικροτεῖσθαι), words 113-154, stands before 1455b32-1456a7
 - LINES ch 20: 1457a7 examples ἀμφί, περί stand with the conjunction, before 1457a6; 1457a8-9 (second definition of ἄρθρον) has no English of its own
 - 26: line 1461b27 (διαπορήσειεν ἄν τις = "The question may be raised") stands before the English of 1461b26
+- ch. 13, 429: "many ... of his end": a word seems to be missing ("of his plays end")
+- ch. 26, 168: "actor’s poses": probably "actors’"
