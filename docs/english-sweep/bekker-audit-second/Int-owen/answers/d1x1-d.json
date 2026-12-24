@@ -1,0 +1,58 @@
+[
+ {
+  "n": "17a30",
+  "i": 60,
+  "w": "and in like manner",
+  "rule": "R6",
+  "why": "R1 is 'times'; the clause before it is mostly this line's (in like manner, ὡσαύτως), so back to its start; R7: own 4 (in like manner, times), earlier 3 (and, about, external): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "17b35",
+  "i": 60,
+  "w": "the assertion man is",
+  "rule": "R1",
+  "why": "τό, one of the first three words, is 'the assertion', the line's earliest English, so R4 does not apply; no earlier line follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "22a15",
+  "i": 60,
+  "w": "it happens to be",
+  "rule": "R4",
+  "why": "δυνατῷ εἶναι ('it is possible to be') comes after most of the line's other English ('it happens to be'); fraction 0/22 is the sentence start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "22a20",
+  "i": 60,
+  "w": "not to be and",
+  "rule": "R1",
+  "why": "μὴ εἶναι; the translator sets these consequents before line 19's antecedents as a whole clause, so the number stays on the line's true words and R7 does not carry it past them",
+  "settled": true,
+  "better": null,
+  "moved": true
+ },
+ {
+  "n": "22b1",
+  "i": 68,
+  "w": "the negation of it",
+  "rule": "R1",
+  "why": "ἀπόφασις; 'is not' is the line before; τὸ οὐκ ἀνάγκη εἶναι is set earlier but is not most of the line, so no R4",
+  "settled": true,
+  "better": null,
+  "moved": true
+ },
+ {
+  "n": "23a20",
+  "i": 66,
+  "w": "we should consider other",
+  "rule": "R7",
+  "why": "R1 'other things', R6 back over 'we should consider' to 'and'; own 0, earlier 1 (and, καί of 23a19): moves past it",
+  "settled": true,
+  "better": null
+ }
+]

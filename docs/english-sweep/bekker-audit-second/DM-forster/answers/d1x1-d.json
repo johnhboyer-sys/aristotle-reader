@@ -1,0 +1,92 @@
+[
+ {
+  "n": "391b1",
+  "i": 60,
+  "w": "they would never marvel",
+  "rule": "R6",
+  "why": "R1 is 'marvel'; 'they would' goes with it and opens the clause, so back to 'they'; R7: own 2 (they would), earlier 1 (never): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "394a7",
+  "i": 64,
+  "w": "with the most remarkable",
+  "rule": "R1",
+  "why": "Περὶ τῶν ἀξιολογωτάτων; 'Let us now deal' is the next line's νῦν λέγωμεν, so R6 does not apply",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "Let us now deal",
+   "why": "the line opens the chapter; the number should stand on its first word"
+  }
+ },
+ {
+  "n": "394b1",
+  "i": 60,
+  "w": "When snow is violent",
+  "rule": "R7",
+  "why": "'When' carries this line's participle and 'snow' is αὕτη; own 2 (When snow), earlier 2 (is violent, Σφοδρὰ): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "394b5",
+  "i": 69,
+  "w": "of the broken fragments",
+  "rule": "R5",
+  "why": "four words (αἵ φοραὶ γίνονται βιαιότεραι) close the sentence and at least 8 words of 394b4 (the size ... of cloud) follow R1 'the fall'; 55 + round(11/16 x 20) = 69",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "the fall more violent",
+   "why": "the fraction falls inside the line before's phrase; the line's own words begin here"
+  }
+ },
+ {
+  "n": "395a20",
+  "i": 60,
+  "w": "the fiery element, travels",
+  "rule": "R7",
+  "why": "τὸ πυρῶδες is the first of the line with English before 'than anything else'; own 3 (the fiery element), earlier 2 (travels faster): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "397b15",
+  "i": 64,
+  "w": "were framed for us",
+  "rule": "R7",
+  "why": "συνέστηκεν; own 2 (were framed), earlier 2 (by God), 'for us' neither: tie, stays",
+  "settled": true,
+  "better": null,
+  "text": "Forster's 'for us' (ἡμῖν) is not in our Greek"
+ },
+ {
+  "n": "398a1",
+  "i": 60,
+  "w": "receive more or less",
+  "rule": "R7",
+  "why": "own 1 (receive), earlier 3 (more or less), but only 2 own words (of benefit; 'divine' supplied) would follow in the sentence: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "399a35",
+  "i": 60,
+  "w": "and again hiding diverse",
+  "rule": "R7",
+  "why": "own 3 (and again hiding), earlier 2 (diverse manners), 'of things' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "399b35",
+  "i": 77,
+  "w": "represented his own features",
+  "rule": "R7",
+  "why": "R1 'his own', R6 back to 'represented'; own 5 (represented his own features; 'of' goes with 'shield'), earlier 4 (in the centre, her): stays",
+  "settled": true,
+  "better": null
+ }
+]

@@ -1,0 +1,502 @@
+[
+ {
+  "n": "39a5",
+  "i": 79,
+  "w": "and when only one",
+  "rule": "R2",
+  "why": "line opens on 'and when only one'; the rest is its own",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39a10",
+  "i": 135,
+  "w": "or simple, if on",
+  "rule": "R2",
+  "why": "opens by finishing the clause, 'or simple'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39a15",
+  "i": 178,
+  "w": "B be contingently present",
+  "rule": "R1",
+  "why": "B is the line's first word",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39a20",
+  "i": 243,
+  "w": "If again A is",
+  "rule": "R1",
+  "why": "'If' = εἰ; 'again' stands for the καὶ before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39a25",
+  "i": 294,
+  "w": "but the propositions being",
+  "rule": "R6",
+  "why": "clause opens with δὲ τῶν προτάσεων; own 3, earlier 2 (being converted)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39a30",
+  "i": 343,
+  "w": "when they are so",
+  "rule": "R1",
+  "why": "ἐχόντων τῶν ὅρων; own 3, earlier 1 (so)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39a35",
+  "i": 406,
+  "w": "is also contingent to",
+  "rule": "R2",
+  "why": "ἐνδέχεται τῷ Β; own 4, earlier 2 (a certain)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b1",
+  "i": 469,
+  "w": "there will not be",
+  "rule": "R1",
+  "why": "οὐκ ἔσται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b5",
+  "i": 516,
+  "w": "animal man white and",
+  "rule": "R1",
+  "why": "ζῷον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b10",
+  "i": 572,
+  "w": "as the previous ones",
+  "rule": "R7",
+  "why": "from 'the terms subsisting': own 3, earlier 4 (in the same manner): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b15",
+  "i": 623,
+  "w": "premise in the first",
+  "rule": "R1",
+  "why": "προτάσεων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b20",
+  "i": 684,
+  "w": "the first figure Now",
+  "rule": "R7",
+  "why": "from 'again': own 1, earlier 2 (there arises): moves, three own words follow",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b25",
+  "i": 741,
+  "w": "there will be as",
+  "rule": "R1",
+  "why": "ἔσται; 'by their conversion' is the earlier line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b30",
+  "i": 783,
+  "w": "the first figure so",
+  "rule": "R2",
+  "why": "πρώτου σχήματος, with its article",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "39b35",
+  "i": 845,
+  "w": "not to be with",
+  "rule": "R2",
+  "why": "μὴ ὑπάρχειν comes first, all of it the line's own",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a1",
+  "i": 892,
+  "w": "When both premises are",
+  "rule": "R1",
+  "why": "sentence start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a5",
+  "i": 929,
+  "w": "the terms being affirmative",
+  "rule": "R1",
+  "why": "κατηγορικῶν ὄντων τῶν ὅρων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a10",
+  "i": 983,
+  "w": "There will not however",
+  "rule": "R6",
+  "why": "οὐκ ἔσται opens the clause; own 6, earlier 4 (however, of the necessary)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a15",
+  "i": 1043,
+  "w": "contingently and not necessarily",
+  "rule": "R4",
+  "why": "τινὶ τῷ Β comes last; 1023 + round(19/27 x 28) = 1043",
+  "free": false,
+  "text": "Owen has 'not necessarily' where our Greek has οὐχ ὑπάρχον (not simply present)",
+  "objection": null
+ },
+ {
+  "n": "40a20",
+  "i": 1096,
+  "w": "to be with no",
+  "rule": "R1",
+  "why": "ὑπάρχειν τῷ Γ; own 4, earlier 1 (no)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a25",
+  "i": 1148,
+  "w": "contingent But if the",
+  "rule": "R2",
+  "why": "ἐνδεχόμενον closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a30",
+  "i": 1205,
+  "w": "the negative premise will",
+  "rule": "R2",
+  "why": "own 3, earlier 3 (will be necessary): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a35",
+  "i": 1272,
+  "w": "as in the former",
+  "rule": "R1",
+  "why": "καθάπερ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40a40",
+  "i": 1342,
+  "w": "partially for both being",
+  "rule": "R7",
+  "why": "from 'to the middle': own 3, earlier 4 (universally, but the other): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b1",
+  "i": 1347,
+  "w": "there will be a",
+  "rule": "R6",
+  "why": "clause start, ἔσται συλλογισμός is the same line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b5",
+  "i": 1395,
+  "w": "there will be the",
+  "rule": "R1",
+  "why": "ἔσται among the first three words; 'for' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b10",
+  "i": 1455,
+  "w": "there will be a",
+  "rule": "R1",
+  "why": "ἔσται συλλογισμός",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b15",
+  "i": 1514,
+  "w": "all also it is",
+  "rule": "R6",
+  "why": "the clause opens with πάντες of the same line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b20",
+  "i": 1557,
+  "w": "but that in short",
+  "rule": "R6",
+  "why": "clause start, δὲ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b25",
+  "i": 1606,
+  "w": "or partially moreover either",
+  "rule": "R2",
+  "why": "ἢ κατὰ μέρος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b30",
+  "i": 1661,
+  "w": "If then it is",
+  "rule": "R1",
+  "why": "sentence start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b35",
+  "i": 1730,
+  "w": "syllogism for there is",
+  "rule": "R2",
+  "why": "συλλογισμός closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "40b40",
+  "i": 1783,
+  "w": "Nor when C is",
+  "rule": "R1",
+  "why": "sentence start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a1",
+  "i": 1805,
+  "w": "belong to B neither",
+  "rule": "R1",
+  "why": "συνάπτῃ; 'none' is μὴ of the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a5",
+  "i": 1854,
+  "w": "For a syllogism is",
+  "rule": "R6",
+  "why": "clause start, γὰρ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a10",
+  "i": 1910,
+  "w": "if we assume nothing",
+  "rule": "R1",
+  "why": "λαμβάνοντας κοινὸν; own 4, earlier 1 (nothing)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a15",
+  "i": 1975,
+  "w": "of B or C",
+  "rule": "R7",
+  "why": "from 'predicate': own 1, earlier 5 (A of C, and C): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a20",
+  "i": 2025,
+  "w": "in many media will",
+  "rule": "R2",
+  "why": "own 3, earlier 4 (will be the same), but nothing of the line's own follows: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a25",
+  "i": 2067,
+  "w": "they prove by hypothesis",
+  "rule": "R1",
+  "why": "δεικνύουσιν ὑποθέσεως; own 4, earlier 3 (the original proposition)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a30",
+  "i": 2130,
+  "w": "since a falsity occurs",
+  "rule": "R1",
+  "why": "ἐπεὶ ψεῦδος",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a35",
+  "i": 2178,
+  "w": "we have before said",
+  "rule": "R1",
+  "why": "πρότερον εἴπομεν; 'and' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41a40",
+  "i": 2225,
+  "w": "but the original proposition",
+  "rule": "R6",
+  "why": "clause start, δ'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b1",
+  "i": 2237,
+  "w": "Now if this is",
+  "rule": "R6",
+  "why": "sentence start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b5",
+  "i": 2277,
+  "w": "to universal syllogisms in",
+  "rule": "R1",
+  "why": "εἰς τοὺς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b10",
+  "i": 2337,
+  "w": "if then any one",
+  "rule": "R1",
+  "why": "εἰ μὲν οὖν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b15",
+  "i": 2423,
+  "w": "Let the lines A",
+  "rule": "R7",
+  "why": "from 'the angles at the base': own 5, earlier 6 (of an isosceles triangle are equal): moves, a new sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b20",
+  "i": 2496,
+  "w": "the remaining angles E",
+  "rule": "R1",
+  "why": "τὰς λοιπὰς before 'equal', all the line's own",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b25",
+  "i": 2550,
+  "w": "if the conclusion be",
+  "rule": "R1",
+  "why": "ἐὰν μὲν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b30",
+  "i": 2600,
+  "w": "in its being affirmative",
+  "rule": "R1",
+  "why": "εἶναι; own 3, earlier 1 (affirmative)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "41b35",
+  "i": 2667,
+  "w": "of the above modes",
+  "rule": "R2",
+  "why": "τῶν εἰρημένων τρόπων",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]
