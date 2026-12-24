@@ -1,0 +1,716 @@
+[
+ {
+  "n": "155b5",
+  "i": 26,
+  "w": "should discover a place",
+  "rule": "R1",
+  "why": "'should discover' opens line; R7 own 2, earlier 2 (a place): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "155b10",
+  "i": 89,
+  "w": "since the whole of",
+  "rule": "R6",
+  "why": "clause 'since the whole of this' opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "155b15",
+  "i": 157,
+  "w": "known and approximate, as",
+  "rule": "R1",
+  "why": "γνώριμα is 'known'; 'especially' renders line 14",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "155b20",
+  "i": 199,
+  "w": "Now those are called",
+  "rule": "R6",
+  "why": "clause start of the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "155b25",
+  "i": 258,
+  "w": "but endeavour through these",
+  "rule": "R1",
+  "why": "ἀλλὰ is 'but'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "155b30",
+  "i": 312,
+  "w": "be advanced immediately, but",
+  "rule": "R1",
+  "why": "'be advanced' renders προτατέον; 'not' is line 29",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "155b35",
+  "i": 387,
+  "w": "contraries particularly, for we",
+  "rule": "R1",
+  "why": "five words close the sentence, so no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156a1",
+  "i": 429,
+  "w": "and induction; and at",
+  "rule": "R1",
+  "why": "καὶ τῇ ἐπαγωγῇ is 'and induction'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156a5",
+  "i": 476,
+  "w": "from singulars to the",
+  "rule": "R1",
+  "why": "ἀπὸ τῶν καθ' ἕκαστον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156a10",
+  "i": 541,
+  "w": "necessary propositions, but some",
+  "rule": "R1",
+  "why": "ἀναγκαίας is 'necessary'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156a15",
+  "i": 603,
+  "w": "and the conclusion is",
+  "rule": "R1",
+  "why": "καὶ is 'and'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156a20",
+  "i": 661,
+  "w": "but the syllogism of",
+  "rule": "R6",
+  "why": "clause start; R7 own 8, earlier 3 (least of all): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156a25",
+  "i": 706,
+  "w": "with the conclusions, for",
+  "rule": "R1",
+  "why": "καὶ ἕτερον συμπέρασμα, stepping back over 'with the'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156a30",
+  "i": 768,
+  "w": "as if they did",
+  "rule": "R7",
+  "why": "after 'the definition': own 2, earlier 5 (is assumed in the conjugate): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156a35",
+  "i": 838,
+  "w": "it frequently happens that",
+  "rule": "R1",
+  "why": "πολλάκις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156b1",
+  "i": 896,
+  "w": "to produce repentance, nevertheless",
+  "rule": "R1",
+  "why": "'and' belongs to line 39",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156b5",
+  "i": 957,
+  "w": "for (respondents) are cautious",
+  "rule": "R5",
+  "why": "one closing word, already rendered in 'propose'; next clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156b10",
+  "i": 1014,
+  "w": "Moreover, we must interrogate",
+  "rule": "R1",
+  "why": "Ἔτι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156b15",
+  "i": 1076,
+  "w": "for there the universal",
+  "rule": "R6",
+  "why": "'for there' opens the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156b20",
+  "i": 1119,
+  "w": "to argue justly, and",
+  "rule": "R1",
+  "why": "ἐπιχειρεῖν; R7 own 2, earlier 1: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156b25",
+  "i": 1192,
+  "w": "also (we should) propose",
+  "rule": "R7",
+  "why": "own 2 (make opposition), earlier 5: moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156b30",
+  "i": 1255,
+  "w": "that also, is assumed",
+  "rule": "R7",
+  "why": "own 1 (this), earlier 2 (is assumed): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "156b35",
+  "i": 1315,
+  "w": "if the result is",
+  "rule": "R1",
+  "why": "ἂν is 'if'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157a1",
+  "i": 1374,
+  "w": "will suffer no inconvenience",
+  "rule": "R1",
+  "why": "οὐδὲν πείσεσθαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157a5",
+  "i": 1422,
+  "w": "things which proposed by",
+  "rule": "R1",
+  "why": "ἃ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157a10",
+  "i": 1487,
+  "w": "to better subjects; and",
+  "rule": "R1",
+  "why": "βελτιόνων, stepping back over 'to'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157a15",
+  "i": 1537,
+  "w": "examples indeed appropriate, and",
+  "rule": "R1",
+  "why": "second παραδείγματα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157a20",
+  "i": 1577,
+  "w": "induction, on the contrary",
+  "rule": "R1",
+  "why": "ἐπαγωγῇ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157a25",
+  "i": 1641,
+  "w": "yet it is one",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157a30",
+  "i": 1706,
+  "w": "so that it may",
+  "rule": "R7",
+  "why": "after 'he': own 1, earlier 6 (must endeavour to assign a name): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157a35",
+  "i": 1767,
+  "w": "then it is fair",
+  "rule": "R1",
+  "why": "τότε",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157b1",
+  "i": 1839,
+  "w": "the first of even",
+  "rule": "R1",
+  "why": "ἀριθμὸς πρῶτος; R7 own 2, earlier 2: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157b5",
+  "i": 1903,
+  "w": "colour, or foot, or",
+  "rule": "R1",
+  "why": "χρῶμα",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157b10",
+  "i": 1965,
+  "w": "it is necessary by",
+  "rule": "R1",
+  "why": "δεῖ; R7 own 3, earlier 2 (by removing): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157b15",
+  "i": 2028,
+  "w": "that, in which the",
+  "rule": "R1",
+  "why": "ἐν ᾧ; R7 own 6, earlier 3 (we must assert): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157b20",
+  "i": 2091,
+  "w": "since disease is a",
+  "rule": "R1",
+  "why": "γὰρ sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157b25",
+  "i": 2163,
+  "w": "without an objection there",
+  "rule": "R1",
+  "why": "ἄνευ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157b30",
+  "i": 2245,
+  "w": "for in these it",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "157b35",
+  "i": 2309,
+  "w": "through the impossible, it",
+  "rule": "R1",
+  "why": "διὰ τοῦ ἀδυνάτου",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158a1",
+  "i": 2366,
+  "w": "except the falsity be",
+  "rule": "R1",
+  "why": "ἂν μὴ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158a5",
+  "i": 2417,
+  "w": "being able to see",
+  "rule": "R1",
+  "why": "'not' renders μὴ of line 4",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158a10",
+  "i": 2472,
+  "w": "and doing this, they",
+  "rule": "R1",
+  "why": "καὶ τοῦτο ποιοῦντες",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158a15",
+  "i": 2530,
+  "w": "as \"what is man",
+  "rule": "R1",
+  "why": "οἷον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158a20",
+  "i": 2587,
+  "w": "for the answer to",
+  "rule": "R6",
+  "why": "own 'for the answer' before 'such things'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158a25",
+  "i": 2645,
+  "w": "Nevertheless, whoever questions for",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158a30",
+  "i": 2706,
+  "w": "reprove him, or depart",
+  "rule": "R1",
+  "why": "'why does he not' is line 29",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158a35",
+  "i": 2754,
+  "w": "from the first, or",
+  "rule": "R1",
+  "why": "ἀπὸ τῶν πρώτων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158b1",
+  "i": 2804,
+  "w": "the proposition is, it",
+  "rule": "R1",
+  "why": "προκείμενον; R7 own 2, earlier 1: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158b5",
+  "i": 2850,
+  "w": "Those also are difficult",
+  "rule": "R1",
+  "why": "sentence opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158b10",
+  "i": 2912,
+  "w": "as at first are",
+  "rule": "R1",
+  "why": "ἃ is 'as'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158b15",
+  "i": 2960,
+  "w": "he is without reprehension",
+  "rule": "R1",
+  "why": "ἔχει ἐπιτίμησιν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158b20",
+  "i": 3012,
+  "w": "of the before-named modes",
+  "rule": "R1",
+  "why": "R7 own 4, earlier 3 (this very thing): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158b25",
+  "i": 3069,
+  "w": "it is not easy",
+  "rule": "R7",
+  "why": "own 2 (the definition), earlier 4 (is not well delivered): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158b30",
+  "i": 3125,
+  "w": "some appear not easily",
+  "rule": "R1",
+  "why": "ἔνια; R7 own 1, earlier 1: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "158b35",
+  "i": 3179,
+  "w": "of the same sentence",
+  "rule": "R1",
+  "why": "τοῦ αὐτοῦ λόγου",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159a1",
+  "i": 3240,
+  "w": "impossible; likewise also in",
+  "rule": "R1",
+  "why": "ἀδύνατον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159a5",
+  "i": 3275,
+  "w": "it is more difficult",
+  "rule": "R6",
+  "why": "own 6 before 'and a proposition', earlier 2: clause start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159a10",
+  "i": 3355,
+  "w": "that axiom) must be",
+  "rule": "R7",
+  "why": "own 2 (to make), earlier 4 (the problem more difficult): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159a15",
+  "i": 3435,
+  "w": "as to how it",
+  "rule": "R1",
+  "why": "Πῶς is 'as to how'",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 3429,
+   "w": "Almost sufficient then, has",
+   "why": "the chapter opens on 'Almost' (σχεδὸν, this same line), which R1 passes over"
+  }
+ },
+ {
+  "n": "159a20",
+  "i": 3491,
+  "w": "of those which are",
+  "rule": "R7",
+  "why": "own 1 (assert), earlier 4 (the most incredible things): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159a25",
+  "i": 3551,
+  "w": "Since the several particulars",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159a30",
+  "i": 3622,
+  "w": "no one attempts to",
+  "rule": "R1",
+  "why": "οὐδεὶς; R7 own 2, earlier 1: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159a35",
+  "i": 3686,
+  "w": "also what to concede",
+  "rule": "R1",
+  "why": "καὶ ποῖα διδόναι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159b1",
+  "i": 3743,
+  "w": "probable, or improbable, as",
+  "rule": "R1",
+  "why": "ἔνδοξον ἢ ἄδοξον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159b5",
+  "i": 3794,
+  "w": "the conclusion be probable",
+  "rule": "R1",
+  "why": "R7 own 3, earlier 1: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159b10",
+  "i": 3859,
+  "w": "what is laid down",
+  "rule": "R1",
+  "why": "τοῦ κειμένου; R7 own 5, earlier 2: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159b15",
+  "i": 3919,
+  "w": "what is less known",
+  "rule": "R1",
+  "why": "ἧττον γνώριμον; R7 own 8, earlier 4: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159b20",
+  "i": 4005,
+  "w": "In like manner, if",
+  "rule": "R1",
+  "why": "ὁμοίως",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159b25",
+  "i": 4073,
+  "w": "simply (true), but if",
+  "rule": "R7",
+  "why": "own 5 (we must make a comparison), earlier 6 (with reference to those which appear): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159b30",
+  "i": 4139,
+  "w": "wherefore they who entertain",
+  "rule": "R1",
+  "why": "διὸ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "159b35",
+  "i": 4203,
+  "w": "what he who lays",
+  "rule": "R1",
+  "why": "ὡς ἂν εἴπειεν; 'since they conjecture' is mostly line 34",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

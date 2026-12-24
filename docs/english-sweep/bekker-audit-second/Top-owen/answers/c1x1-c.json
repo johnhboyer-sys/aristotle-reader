@@ -1,0 +1,549 @@
+[
+ {
+  "n": "100a30",
+  "i": 60,
+  "w": "but the dialectic syllogism",
+  "rule": "R6",
+  "why": "R1 is 'syllogism'; the clause opens on this line's 'but the' ('dialectic' is 100a29); own 3, earlier 1: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "100b30",
+  "i": 60,
+  "w": "of the false in",
+  "rule": "R4",
+  "why": "'even to those who have small perception' follows 'in them is evident', the rest of the line; 51 + 8/20 of 23 = 60",
+  "settled": true,
+  "better": {
+   "i": 63,
+   "w": "in them is evident",
+   "why": "the fraction falls in the next line's 'the nature of the false'; this line's own words begin at 'in them'"
+  }
+ },
+ {
+  "n": "101a1",
+  "i": 72,
+  "w": "have small perception",
+  "rule": "R5",
+  "why": "three words (ψεύδους ἐστὶ φύσις) close the sentence, over 8 words of 100b30 stand before 'Let then'; 52 + 17/20 of 23 = 72",
+  "settled": true,
+  "better": {
+   "i": 75,
+   "w": "Let then the first",
+   "why": "the fraction falls in the last words of the line before; this line's new sentence starts here"
+  }
+ },
+ {
+  "n": "101a30",
+  "i": 60,
+  "w": "we shall be able",
+  "rule": "R1",
+  "why": "δυνησόμεθα is among the first three words and comes first in the English; own 6, earlier 3 (more easily, upon): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "101b20",
+  "i": 72,
+  "w": "but the other does",
+  "rule": "R7",
+  "why": "from 'signifies': own 1, earlier 6 (the very nature of a thing): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102a10",
+  "i": 81,
+  "w": "method with definitions but",
+  "rule": "R7",
+  "why": "from 'are': own 1, earlier 3 (under the same): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102a30",
+  "i": 63,
+  "w": "necessary if any thing",
+  "rule": "R1",
+  "why": "ἀναγκαῖον; 'it is not' carries οὐ γάρ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102b20",
+  "i": 60,
+  "w": "the question arises as",
+  "rule": "R1",
+  "why": "ζήτησις is among the line's first words with English and comes first; own 5 (the question arises, the predicate), earlier 4 (as to which, rather): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "102b25",
+  "i": 60,
+  "w": "nothing prevents accident from",
+  "rule": "R1",
+  "why": "οὐθὲν κωλύει; ποτέ comes later; own 6, earlier 5 (in a certain relation and): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "103a1",
+  "i": 60,
+  "w": "the discussion of the",
+  "rule": "R1",
+  "why": "ἡ διέξοδος; only οἰκείων comes late; own 10, earlier 6 (easy from those things, to each): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "103a20",
+  "i": 60,
+  "w": "is said to be",
+  "rule": "R1",
+  "why": "λέγεται is the earliest of the opening words; own 8, earlier 3 (with all water): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "103b15",
+  "i": 60,
+  "w": "it would be genus",
+  "rule": "R1",
+  "why": "ἂν εἴη comes before διαφορά; own 3, earlier 1 (genus): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "104a20",
+  "i": 60,
+  "w": "these things seem to",
+  "rule": "R4",
+  "why": "'similar and akin' follows 'these things seem to be'; 58 + 2/8 of 10 = 60.5, taken at the phrase start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "106b1",
+  "i": 64,
+  "w": "there is nothing contrary",
+  "rule": "R7",
+  "why": "from 'incommensurable': own 1, earlier 3 (with its side): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108a15",
+  "i": 65,
+  "w": "genus whether something identical",
+  "rule": "R7",
+  "why": "from 'which are': own 2, earlier 3 (in the same): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108a35",
+  "i": 60,
+  "w": "a thing of this",
+  "rule": "R1",
+  "why": "τὸ τοιοῦτον comes first; own 5, earlier 4 (must be altogether avoided): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "108b25",
+  "i": 60,
+  "w": "tranquillity in the sea",
+  "rule": "R1",
+  "why": "γαλήνη ἐν θαλάσσῃ; own 4, earlier 4 (is the same thing): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "109a30",
+  "i": 62,
+  "w": "from saying that what",
+  "rule": "R6",
+  "why": "R1 is 'present'; the clause opens with λέγοντες of this line, and most words before the place are its own; earlier only 'what', 'not': stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "109b15",
+  "i": 60,
+  "w": "for the investigation will",
+  "rule": "R6",
+  "why": "R1 is 'more'; the clause opens with this line's γάρ and σκέψις; own 4, earlier 3 (in the way): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "110a15",
+  "i": 60,
+  "w": "for this is useful",
+  "rule": "R5",
+  "why": "two words (ποῖα οὔ) close the clause, with 8 earlier words among and after them (we ought, to denominate as the multitude do): next clause; R7 agrees, own 2, earlier 8: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "110b1",
+  "i": 63,
+  "w": "enough to discourse about",
+  "rule": "R1",
+  "why": "ἀπόχρη; 'since it is not' carries οὐ γάρ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "112a35",
+  "i": 64,
+  "w": "has his soul well",
+  "rule": "R1",
+  "why": "εὖ τὴν ψυχὴν ἔχοντα; 'one who' is τόν of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "115a25",
+  "i": 70,
+  "w": "from the more the",
+  "rule": "R1",
+  "why": "ἐκ τοῦ μᾶλλον; the clause opens with the next line's 'It is possible', so R6 does not move it",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It is possible then",
+   "why": "the line opens the chapter; 'then' and 'in so many ways', both this line's, stand before 'from'"
+  }
+ },
+ {
+  "n": "115b5",
+  "i": 60,
+  "w": "will neither be said",
+  "rule": "R6",
+  "why": "R1 is 'less'; the clause opens with ῥηθήσεται of this line; own 5 (will be said to be), earlier 3 (neither, more or): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "117a20",
+  "i": 60,
+  "w": "health are not preferable",
+  "rule": "R1",
+  "why": "ὑγίεια; own 1, earlier 0: 'are not preferable' is the translator's repetition and counts for neither: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "118a5",
+  "i": 65,
+  "w": "than to seem to",
+  "rule": "R7",
+  "why": "from 'we rather desire': own 3, earlier 4 (to benefit our friends): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "118b30",
+  "i": 60,
+  "w": "would be more eligible",
+  "rule": "R2",
+  "why": "ὑπάρχοι; own 2 (would be), earlier 2 (more eligible): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "119a1",
+  "i": 60,
+  "w": "We must make then",
+  "rule": "R4",
+  "why": "'comparisons ... with each other' follows the rest of the line ('then, as we have said'); 0/9 gives the sentence's first word",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "119b20",
+  "i": 77,
+  "w": "a certain science is",
+  "rule": "R1",
+  "why": "τις; own 2 (a certain), earlier 2 (science, more), 'is' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "120a1",
+  "i": 64,
+  "w": "not present with any",
+  "rule": "R1",
+  "why": "τινὶ μὴ ὑπάρχειν; the clause opens with 'but if' of the line before, so R6 does not move it",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "it is laid down",
+   "why": "this is κεῖται of the same line, standing just before the place"
+  }
+ },
+ {
+  "n": "120a25",
+  "i": 75,
+  "w": "it has been admitted",
+  "rule": "R1",
+  "why": "ἔθηκεν; own 6 (it has been admitted that, is), earlier 4 (one pleasure only, good): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "120b25",
+  "i": 64,
+  "w": "to it to be",
+  "rule": "R1",
+  "why": "αὐτῇ κινεῖσθαι; 'it is accidental' is συμβέβηκε of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "120b35",
+  "i": 60,
+  "w": "and may not be",
+  "rule": "R1",
+  "why": "καὶ μή comes before τινί; own 3, earlier 2 (be present): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "121a30",
+  "i": 72,
+  "w": "for these alone partake",
+  "rule": "R5",
+  "why": "two words (εἰδῶν ᾖ) close the clause, with 8 earlier words left (one of those, according to the first division): next clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "121b35",
+  "i": 69,
+  "w": "should be either subaltern",
+  "rule": "R6",
+  "why": "ὑπ' ἄλληλα is 'subaltern'; the clause opens with γίγνεσθαι of this line; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "122b20",
+  "i": 60,
+  "w": "a species of number",
+  "rule": "R2",
+  "why": "own 2 (a species), earlier 2 (of number): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "123a15",
+  "i": 60,
+  "w": "co-subverts the genus it",
+  "rule": "R1",
+  "why": "συναναιρεῖ; 'and' is the line before's; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "124a25",
+  "i": 71,
+  "w": "and to corrupt and",
+  "rule": "R7",
+  "why": "from 'So' (ὡσαύτως): own 1, earlier 8 (in those which have the power to generate): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "125b25",
+  "i": 64,
+  "w": "to each so that",
+  "rule": "R7",
+  "why": "from 'such': own 3 (such, as this), earlier 4 (a power, is consequent): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "126a10",
+  "i": 60,
+  "w": "pleasure also is in",
+  "rule": "R1",
+  "why": "καὶ ἡ ἡδονή; own 2, earlier 2 (in this), 'is' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "128a15",
+  "i": 60,
+  "w": "the assigned species is",
+  "rule": "R1",
+  "why": "τοῦ ἀποδοθέντος εἴδους; own 3, earlier 3 (is not one): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "129a25",
+  "i": 63,
+  "w": "separated as to all",
+  "rule": "R1",
+  "why": "χωρίζεται is among the first three words; 'it is not' carries μή of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "129b15",
+  "i": 80,
+  "w": "also that it should",
+  "rule": "R1",
+  "why": "καὶ ὅτι; 'but' is ἀλλά of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "129b25",
+  "i": 81,
+  "w": "of the topics capable",
+  "rule": "R1",
+  "why": "τόπων; own 3 (of the topics), earlier 3 (capable of confirming): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "129b35",
+  "i": 77,
+  "w": "a natural aptitude to",
+  "rule": "R6",
+  "why": "R1 is 'well'; the clause opens with αἰσθάνεσθαι πεφυκός of this line; own 5, earlier 3 (would not be): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "130a25",
+  "i": 60,
+  "w": "that of which the",
+  "rule": "R1",
+  "why": "τοῦτο οὗ; 'multifariously' comes later; own 8, earlier 3 (be not, predicated): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "131a20",
+  "i": 60,
+  "w": "the property of good",
+  "rule": "R2",
+  "why": "own 2, earlier 6 (of good would not be well), but only 'assigned' would follow in the sentence: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "131a30",
+  "i": 63,
+  "w": "be necessarily verified in",
+  "rule": "R4",
+  "why": "'its being inherent' follows the rest of the line; 57 + 5/35 of 39 = 63; no English for 131a32a ὥστ' οὐκ ἂν εἴη καλῶς κείμενον τὸ ἴδιον",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "the name even be",
+   "why": "the line's own words (καὶ τοὔνομα) begin here; the fraction falls inside the phrase"
+  },
+  "text": "Owen has no English for 131a32a, ὥστ' οὐκ ἂν εἴη καλῶς κείμενον τὸ ἴδιον"
+ },
+ {
+  "n": "131a35",
+  "i": 66,
+  "w": "e g since he",
+  "rule": "R7",
+  "why": "from 'the property': own 2, earlier 4 (will not be clear), which close the sentence: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "131b1",
+  "i": 78,
+  "w": "in this respect the",
+  "rule": "R1",
+  "why": "κατὰ τοῦτο comes before καλῶς κείμενον; own 5, earlier 2 (would be): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "131b15",
+  "i": 66,
+  "w": "assigning what is property",
+  "rule": "R1",
+  "why": "ἀποδιδούς; own 3 or 4 (assigning, what is property), earlier 2 (at present): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "132a35",
+  "i": 81,
+  "w": "if it is verified",
+  "rule": "R1",
+  "why": "εἰ κατὰ παντός; 'on the other hand' is the postpositive δέ, a clause of its own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "132b20",
+  "i": 68,
+  "w": "of what is stated",
+  "rule": "R7",
+  "why": "from 'is assigned': own 2, earlier 3 (as the property, 'as' going with its noun): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "133a25",
+  "i": 71,
+  "w": "since that will not",
+  "rule": "R7",
+  "why": "from 'is not the property': own 6 (with 'they are'), earlier 9 (of the same things, so far as, the same): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "133b20",
+  "i": 76,
+  "w": "if man is white",
+  "rule": "R7",
+  "why": "from 'will also be': own 2 (will be), earlier 4 (also, with white man): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "134b5",
+  "i": 60,
+  "w": "He errs therefore who",
+  "rule": "R1",
+  "why": "'He ... who does not add' is μὴ προσθείς, and 'errs, therefore' is this line's too; sentence start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "134b10",
+  "i": 60,
+  "w": "but he errs who",
+  "rule": "R7",
+  "why": "from 'for man': own 2, earlier 4 (to have four fingers): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "135a10",
+  "i": 80,
+  "w": "will not be property",
+  "rule": "R1",
+  "why": "οὐ ἔσται ἴδιον, after a comma; only about half the line stands before it, so not R4",
+  "settled": true,
+  "better": {
+   "i": 74,
+   "w": "for what is stated",
+   "why": "the sentence opens here, and 'for what is stated to be' is all this line's"
+  }
+ }
+]
