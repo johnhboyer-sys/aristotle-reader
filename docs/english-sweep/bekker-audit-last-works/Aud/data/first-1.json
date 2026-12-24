@@ -1,0 +1,2541 @@
+[
+{
+"n": "800a1",
+"a": {
+"n": "800a1",
+"i": 0,
+"w": "ALL sounds, whether articulate",
+"rule": "R3",
+"why": "0/49, opens the work",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800a1",
+"i": 0,
+"w": "ALL sounds whether articulate",
+"rule": "R3",
+"why": "0/49: opens the sentence",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "800a5",
+"a": {
+"n": "800a5",
+"i": 54,
+"w": "or expansion or compression",
+"rule": "R1",
+"why": "καὶ ἐκτεινόμενον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800a5",
+"i": 54,
+"w": "or expansion or compression",
+"rule": "R1",
+"why": "καὶ ἐκτεινόμενον = or expansion",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 54,
+"by": "R1",
+"rules_dot": 54,
+"links": 54,
+"now": 55
+},
+{
+"n": "800a10",
+"a": {
+"n": "800a10",
+"i": 116,
+"w": "unaltered in quality as",
+"rule": "R2",
+"why": "αὐτήν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800a10",
+"i": 116,
+"w": "unaltered in quality as",
+"rule": "R2",
+"why": "τὴν αὐτήν = unaltered",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 117,
+"by": "R1",
+"rules_dot": 117,
+"links": 117,
+"now": 119
+},
+{
+"n": "800a15",
+"a": {
+"n": "800a15",
+"i": 175,
+"w": "but, if they are",
+"rule": "R7",
+"why": "from to have been stifled: own 4, earlier 7 (where they arise, are dim and misty): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800a15",
+"i": 175,
+"w": "but if they are",
+"rule": "R7",
+"why": "own 4 (to have been stifled), earlier 7 (where they arise are dim and misty): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 175,
+"by": "R7",
+"rules_dot": 175,
+"links": 164,
+"now": 175
+},
+{
+"n": "800a20",
+"a": {
+"n": "800a20",
+"i": 223,
+"w": "in its passage from",
+"rule": "R2",
+"why": "πρὸς τὸν ἔξω τόπον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800a20",
+"i": 223,
+"w": "in its passage from",
+"rule": "R2",
+"why": "πρὸς τὸν ἔξω τόπον = in its passage from within",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 226,
+"by": "R1",
+"rules_dot": 226,
+"links": 226,
+"now": 228
+},
+{
+"n": "800a25",
+"a": {
+"n": "800a25",
+"i": 280,
+"w": "and we find the",
+"rule": "R1",
+"why": "καὶ τοὺς αὐτοὺς ὁρῶμεν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800a25",
+"i": 280,
+"w": "and we find the",
+"rule": "R1",
+"why": "καὶ τοὺς αὐτοὺς ὁρῶμεν = and we find the same",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 280,
+"by": "R1",
+"rules_dot": 280,
+"links": 280,
+"now": 280
+},
+{
+"n": "800a30",
+"a": {
+"n": "800a30",
+"i": 332,
+"w": "imitate by these means",
+"rule": "R1",
+"why": "μιμοῦνται; own 10, earlier 3 (which they hear): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800a30",
+"i": 332,
+"w": "imitate by these means",
+"rule": "R1",
+"why": "μιμοῦνται = imitate; own words outnumber 'which they hear'",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 332,
+"by": "R1",
+"rules_dot": 332,
+"links": 332,
+"now": 332
+},
+{
+"n": "800a35",
+"a": {
+"n": "800a35",
+"i": 385,
+"w": "and constricted",
+"rule": "R1",
+"why": "καὶ συνδεδεμένος",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800a35",
+"i": 385,
+"w": "and constricted they do",
+"rule": "R1",
+"why": "καὶ συνδεδεμένος = and constricted",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 385,
+"by": "R1",
+"rules_dot": 385,
+"links": 385,
+"now": 385
+},
+{
+"n": "800b1",
+"a": {
+"n": "800b1",
+"i": 407,
+"w": "after wide distension",
+"rule": "R3",
+"why": "23/43 of words 378-431",
+"free": false,
+"objection": {
+"i": 410,
+"w": "just as we ourselves",
+"why": "\"by contracting after wide distension\" is all the line before; καθάπερ οὐδ᾽ ἡμεῖς is this line"
+}
+},
+"b": {
+"n": "800b1",
+"i": 407,
+"w": "after wide distension just",
+"rule": "R3",
+"why": "23/43 of 378-431",
+"free": false,
+"objection": {
+"i": 410,
+"w": "just as we ourselves",
+"why": "'after wide distension' is the line before's; καθάπερ οὐδ' ἡμεῖς = just as we ourselves is this line's"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 410,
+"rules": 407,
+"by": "R3",
+"rules_dot": 407,
+"links": 401,
+"now": 432
+},
+{
+"n": "800b5",
+"a": {
+"n": "800b5",
+"i": 448,
+"w": "distension contract and violently",
+"rule": "R1",
+"why": "διαστήματος; after wide = ἐκ πολλοῦ, the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800b5",
+"i": 448,
+"w": "distension contract and violently",
+"rule": "R1",
+"why": "διαστήματος = distension; 'after wide' is ἐκ πολλοῦ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 448,
+"by": "R1",
+"rules_dot": 448,
+"links": 448,
+"now": 449
+},
+{
+"n": "800b10",
+"a": {
+"n": "800b10",
+"i": 510,
+"w": "the limb a considerable",
+"rule": "R1",
+"why": "ἑκατέρῳ; unless is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800b10",
+"i": 510,
+"w": "the limb a considerable",
+"rule": "R1",
+"why": "ἑκατέρῳ = the limb",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 510,
+"by": "R1",
+"rules_dot": 510,
+"links": 510,
+"now": 509
+},
+{
+"n": "800b15",
+"a": {
+"n": "800b15",
+"i": 566,
+"w": "the string cannot be",
+"rule": "R1",
+"why": "ἡ νευρά; and = μηδέ, the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800b15",
+"i": 566,
+"w": "the string cannot be",
+"rule": "R1",
+"why": "ἡ νευρὰ, τὴν ἀναγωγὴν = the string ... drawn back",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 566,
+"by": "R1",
+"rules_dot": 566,
+"links": 566,
+"now": 565
+},
+{
+"n": "800b20",
+"a": {
+"n": "800b20",
+"i": 619,
+"w": "and narrow",
+"rule": "R1",
+"why": "καὶ στενή; is goes with long, the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800b20",
+"i": 617,
+"w": "is long and narrow",
+"rule": "R1",
+"why": "ᾖ καὶ στενή = is ... and narrow; own 1 (is), earlier 1 (long): stays",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 616,
+"by": "R1",
+"rules_dot": 616,
+"links": 616,
+"now": 621
+},
+{
+"n": "800b25",
+"a": {
+"n": "800b25",
+"i": 679,
+"w": "every one, for instance",
+"rule": "R1",
+"why": "πάντες γάρ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800b25",
+"i": 679,
+"w": "every one for instance",
+"rule": "R1",
+"why": "πάντες = every one",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 679,
+"by": "R1",
+"rules_dot": 679,
+"links": 679,
+"now": 679
+},
+{
+"n": "800b30",
+"a": {
+"n": "800b30",
+"i": 737,
+"w": "so that the voice",
+"rule": "R1",
+"why": "ὥστε",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800b30",
+"i": 737,
+"w": "so that the voice",
+"rule": "R1",
+"why": "ὥστε = so that",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 737,
+"by": "R1",
+"rules_dot": 737,
+"links": 737,
+"now": 737
+},
+{
+"n": "800b35",
+"a": {
+"n": "800b35",
+"i": 782,
+"w": "but, whilst travelling within",
+"rule": "R1",
+"why": "ἐντὸς δὲ φερόμενον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "800b35",
+"i": 783,
+"w": "whilst travelling within it",
+"rule": "R1",
+"why": "ἐντὸς φερόμενον = whilst travelling within",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 783,
+"by": "R1",
+"rules_dot": 783,
+"links": 783,
+"now": 782
+},
+{
+"n": "801a1",
+"a": {
+"n": "801a1",
+"i": 806,
+"w": "have wide windpipes cannot",
+"rule": "R3",
+"why": "35/49 of words 765-822",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a1",
+"i": 806,
+"w": "have wide windpipes cannot",
+"rule": "R3",
+"why": "35/49 of 765-822; τοὺς τοιούτους",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 806,
+"by": "R3",
+"rules_dot": 806,
+"links": 809,
+"now": 823
+},
+{
+"n": "801a5",
+"a": {
+"n": "801a5",
+"i": 845,
+"w": "their breath must be",
+"rule": "R1",
+"why": "αὐτοῖς ἀνάγκη τὸ πνεῦμα; for is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a5",
+"i": 845,
+"w": "their breath must be",
+"rule": "R1",
+"why": "ἀνωμάλως αὐτοῖς = their ... irregular; 'for' is καὶ γάρ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 845,
+"by": "R1",
+"rules_dot": 845,
+"links": 845,
+"now": 845
+},
+{
+"n": "801a10",
+"a": {
+"n": "801a10",
+"i": 899,
+"w": "passage of the breath",
+"rule": "R2",
+"why": "τοῦ πνεύματος φορᾶς; quick is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a10",
+"i": 899,
+"w": "passage of the breath",
+"rule": "R2",
+"why": "φορᾶς = passage",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 899,
+"by": "R1",
+"rules_dot": 899,
+"links": 899,
+"now": 903
+},
+{
+"n": "801a15",
+"a": {
+"n": "801a15",
+"i": 946,
+"w": "and becomes thick and",
+"rule": "R1",
+"why": "καὶ γίνεσθαι παχύν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a15",
+"i": 946,
+"w": "and becomes thick and",
+"rule": "R1",
+"why": "καὶ γίνεσθαι = and becomes",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 946,
+"by": "R1",
+"rules_dot": 946,
+"links": 946,
+"now": 946
+},
+{
+"n": "801a20",
+"a": {
+"n": "801a20",
+"i": 1016,
+"w": "and the varying condition",
+"rule": "R7",
+"why": "from structural variations: own 2, earlier 5 (in the organs of speech): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a20",
+"i": 1016,
+"w": "and the varying condition",
+"rule": "R7",
+"why": "own 2 (structural variations), earlier 5 (in the organs of speech): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1016,
+"by": "R7",
+"rules_dot": 1016,
+"links": 1009,
+"now": 999
+},
+{
+"n": "801a25",
+"a": {
+"n": "801a25",
+"i": 1064,
+"w": "in a mass",
+"rule": "R7",
+"why": "from is borne along: own 3, earlier 4 (for a certain distance): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a25",
+"i": 1064,
+"w": "in a mass and",
+"rule": "R7",
+"why": "own 3 (is borne along), earlier 4 (for a certain distance): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1064,
+"by": "R7",
+"rules_dot": 1064,
+"links": 1057,
+"now": 1057
+},
+{
+"n": "801a30",
+"a": {
+"n": "801a30",
+"i": 1116,
+"w": "sounds which he utters",
+"rule": "R1",
+"why": "φωναί; the = αἱ, the line before; own 1, earlier 1 (seem): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a30",
+"i": 1116,
+"w": "sounds which he utters",
+"rule": "R1",
+"why": "φωναὶ = sounds; the article stands in the line before; own 1, earlier 1 (seem): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1116,
+"by": "R1",
+"rules_dot": 1116,
+"links": 1116,
+"now": 1116
+},
+{
+"n": "801a35",
+"a": {
+"n": "801a35",
+"i": 1191,
+"w": "of the picture and",
+"rule": "R7",
+"why": "from appears: own 1, earlier 8 (to us to be sunk into the background): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a35",
+"i": 1191,
+"w": "of the picture and",
+"rule": "R7",
+"why": "own 1 (appears), earlier 8 (to us to be sunk into the background): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1191,
+"by": "R7",
+"rules_dot": 1191,
+"links": 1182,
+"now": 1194
+},
+{
+"n": "801a40",
+"a": {
+"n": "801a40",
+"i": 1249,
+"w": "from the ear and",
+"rule": "R1",
+"why": "τῆς ἀκοῆς",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801a40",
+"i": 1249,
+"w": "from the ear and",
+"rule": "R1",
+"why": "τῆς ἀκοῆς = from the ear",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1249,
+"by": "R1",
+"rules_dot": 1249,
+"links": 1249,
+"now": 1252
+},
+{
+"n": "801b1",
+"a": {
+"n": "801b1",
+"i": 1268,
+"w": "the other a sound",
+"rule": "R3",
+"why": "44/49 of words 1211-1274",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b1",
+"i": 1268,
+"w": "the other a sound",
+"rule": "R3",
+"why": "44/49 of 1211-1274; τὴν δὲ πλησίον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1268,
+"by": "R3",
+"rules_dot": 1268,
+"links": 1259,
+"now": null
+},
+{
+"n": "801b5",
+"a": {
+"n": "801b5",
+"i": 1313,
+"w": "unless they are accurately",
+"rule": "R1",
+"why": "ὅταν μή",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b5",
+"i": 1313,
+"w": "unless they are accurately",
+"rule": "R1",
+"why": "ὅταν μὴ = unless",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1313,
+"by": "R1",
+"rules_dot": 1313,
+"links": 1313,
+"now": 1318
+},
+{
+"n": "801b10",
+"a": {
+"n": "801b10",
+"i": 1365,
+"w": "is less distinct",
+"rule": "R7",
+"why": "from in instrumental music the sound: own 5, earlier 8 (by the combination of brass instruments and horns): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b10",
+"i": 1365,
+"w": "is less distinct so",
+"rule": "R7",
+"why": "own 5 (in instrumental music the sound), earlier 9 (produced by ... horns): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1366,
+"by": "R7",
+"rules_dot": 1366,
+"links": 1351,
+"now": 1365
+},
+{
+"n": "801b15",
+"a": {
+"n": "801b15",
+"i": 1407,
+"w": "because the movement to",
+"rule": "R6",
+"why": "αὐτῶν γιγνομένης = they give rise; the whole clause is this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b15",
+"i": 1407,
+"w": "because the movement to",
+"rule": "R6",
+"why": "αὐτῶν γιγνομένης = to which they give rise; 'because the movement' is this line's too",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1407,
+"by": "R1",
+"rules_dot": 1407,
+"links": 1407,
+"now": 1407
+},
+{
+"n": "801b20",
+"a": {
+"n": "801b20",
+"i": 1480,
+"w": "is particularly evident when",
+"rule": "R2",
+"why": "φανερόν ἐστιν; own 1, earlier 1 (particularly): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b20",
+"i": 1480,
+"w": "is particularly evident when",
+"rule": "R2",
+"why": "φανερόν ἐστιν = is evident; own 1 (is), earlier 1 (particularly): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1482,
+"by": "R1",
+"rules_dot": 1482,
+"links": 1482,
+"now": 1482
+},
+{
+"n": "801b25",
+"a": {
+"n": "801b25",
+"i": 1525,
+"w": "are most clearly seen",
+"rule": "R7",
+"why": "from colours: own 1, earlier 5 (which most affect the eye): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b25",
+"i": 1525,
+"w": "are most clearly seen",
+"rule": "R7",
+"why": "own 1 (colours), earlier 5 (which most affect the eye): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1526,
+"by": "R7",
+"rules_dot": 1526,
+"links": 1519,
+"now": 1529
+},
+{
+"n": "801b30",
+"a": {
+"n": "801b30",
+"i": 1584,
+"w": "distinct impressions are produced",
+"rule": "R4",
+"why": "solidest, purest come last; 9/17 of words 1572-1594",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b30",
+"i": 1584,
+"w": "distinct impressions are produced",
+"rule": "R4",
+"why": "πυκνότερα καὶ καθαρώτερα come after 'most distinct ... produced'; 9/17 of 1572-1594",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1584,
+"by": "R4",
+"rules_dot": 1584,
+"links": 1588,
+"now": 1582
+},
+{
+"n": "801b35",
+"a": {
+"n": "801b35",
+"i": 1639,
+"w": "but not so clear",
+"rule": "R6",
+"why": "ὁμοίως δέ; own 1 (but), other 1 (not): moves to clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b35",
+"i": 1639,
+"w": "but not so clear",
+"rule": "R6",
+"why": "ὁμοίως λαμπράν = so clear; clause opens with this line's δέ: own 1 (but), earlier 1 (not)",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1639,
+"by": "R6",
+"rules_dot": 1639,
+"links": 1641,
+"now": 1639
+},
+{
+"n": "801b40",
+"a": {
+"n": "801b40",
+"i": 1693,
+"w": "with more violence",
+"rule": "R7",
+"why": "from breath: own 1, earlier 2 (is emitted): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "801b40",
+"i": 1693,
+"w": "with more violence Such",
+"rule": "R7",
+"why": "own 1 (breath), earlier 2 (is emitted): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1693,
+"by": "R7",
+"rules_dot": 1693,
+"links": 1689,
+"now": 1696
+},
+{
+"n": "802a1",
+"a": {
+"n": "802a1",
+"i": 1702,
+"w": "clearness in the voice",
+"rule": "R3",
+"why": "7/11 of words 1696-1705",
+"free": false,
+"objection": {
+"i": 1706,
+"w": "So voices which are",
+"why": "\"of clearness in the voice\" is the line before; παρὸ καὶ δοκοῦσιν is this line"
+}
+},
+"b": {
+"n": "802a1",
+"i": 1702,
+"w": "clearness in the voice",
+"rule": "R3",
+"why": "7/11 of 1696-1705",
+"free": false,
+"objection": {
+"i": 1706,
+"w": "So voices which are",
+"why": "'clearness in the voice' is the line before's; παρὸ καὶ δοκοῦσιν = So voices ... are considered"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 1706,
+"rules": 1702,
+"by": "R3",
+"rules_dot": 1705,
+"links": 1696,
+"now": 1723
+},
+{
+"n": "802a5",
+"a": {
+"n": "802a5",
+"i": 1751,
+"w": "and at the same",
+"rule": "R7",
+"why": "from marked clearness: own 2, earlier 12 (are the fitting ... years): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802a5",
+"i": 1751,
+"w": "and at the same",
+"rule": "R7",
+"why": "own 2 (marked clearness), earlier 12 (are the fitting accompaniment ... years): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1751,
+"by": "R7",
+"rules_dot": 1751,
+"links": 1737,
+"now": 1751
+},
+{
+"n": "802a10",
+"a": {
+"n": "802a10",
+"i": 1818,
+"w": "For the impacts on",
+"rule": "R6",
+"why": "τοῦ ἔξωθεν; own 2 (For the), other 1 (impacts): moves to clause start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802a10",
+"i": 1821,
+"w": "on the external air",
+"rule": "R1",
+"why": "τοῦ ἔξωθεν ἀέρος = on the external air; R6 turned down: own 1 (For), later 2 (the impacts)",
+"free": false,
+"objection": {
+"i": 1818,
+"w": "For the impacts on",
+"why": "the Greek line opens the sentence with ἀνάγκη γάρ, and For is its word"
+}
+},
+"gap": 3,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 1818,
+"by": "R6",
+"rules_dot": 1818,
+"links": 1821,
+"now": 1818
+},
+{
+"n": "802a15",
+"a": {
+"n": "802a15",
+"i": 1880,
+"w": "juices are weaker when",
+"rule": "R1",
+"why": "οἱ χυλοί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802a15",
+"i": 1880,
+"w": "juices are weaker when",
+"rule": "R1",
+"why": "οἱ χυλοὶ = juices",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1878,
+"by": "R6",
+"rules_dot": 1878,
+"links": 1879,
+"now": 1880
+},
+{
+"n": "802a20",
+"a": {
+"n": "802a20",
+"i": 1942,
+"w": "of whose growth is",
+"rule": "R1",
+"why": "τῆς αὐξήσεως; the nature is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802a20",
+"i": 1942,
+"w": "of whose growth is",
+"rule": "R1",
+"why": "τῆς αὐξήσεως = of whose growth",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1938,
+"by": "R1",
+"rules_dot": 1938,
+"links": 1938,
+"now": 1943
+},
+{
+"n": "802a25",
+"a": {
+"n": "802a25",
+"i": 2005,
+"w": "pores. On the other",
+"rule": "R2",
+"why": "πόρων; the = τῶν, the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802a25",
+"i": 2005,
+"w": "pores On the other",
+"rule": "R2",
+"why": "πόρων = pores",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2004,
+"by": "R1",
+"rules_dot": 2004,
+"links": 2004,
+"now": 2006
+},
+{
+"n": "802a30",
+"a": {
+"n": "802a30",
+"i": 2071,
+"w": "That the direction taken",
+"rule": "R7",
+"why": "from such horns: own 2, earlier 4 (are dull and irregular): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802a30",
+"i": 2071,
+"w": "That the direction taken",
+"rule": "R7",
+"why": "own 2 (such horns), earlier 4 (are dull and irregular): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2071,
+"by": "R7",
+"rules_dot": 2071,
+"links": 2065,
+"now": 2071
+},
+{
+"n": "802a35",
+"a": {
+"n": "802a35",
+"i": 2124,
+"w": "the sound travels along",
+"rule": "R6",
+"why": "προελθὼν = travels; the clause opens here",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802a35",
+"i": 2124,
+"w": "the sound travels along",
+"rule": "R6",
+"why": "προελθὼν = travels; 'the sound' is supplied and opens the clause",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2124,
+"by": "R6",
+"rules_dot": 2124,
+"links": 2126,
+"now": 2124
+},
+{
+"n": "802a40",
+"a": {
+"n": "802a40",
+"i": 2190,
+"w": "gives out a rasping",
+"rule": "R2",
+"why": "ἀφιᾶσι καὶ ψόφον; own 5 (gives out, and causes, a [noise]), earlier 4 (a rasping sound, considerable): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802a40",
+"i": 2190,
+"w": "gives out a rasping",
+"rule": "R2",
+"why": "ἀφιᾶσι = gives out; own 5 (gives out, and causes a), earlier 4 (a rasping sound, considerable): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 2200,
+"by": "R7",
+"rules_dot": 2200,
+"links": 2190,
+"now": 2205
+},
+{
+"n": "802b1",
+"a": {
+"n": "802b1",
+"i": 2225,
+"w": "there checked",
+"rule": "R3",
+"why": "13/15 of words 2213-2226",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b1",
+"i": 2225,
+"w": "there checked The baking",
+"rule": "R3",
+"why": "13/15 of 2213-2226",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2225,
+"by": "R3",
+"rules_dot": 2225,
+"links": 2226,
+"now": 2227
+},
+{
+"n": "802b5",
+"a": {
+"n": "802b5",
+"i": 2268,
+"w": "baked, the sound which",
+"rule": "R2",
+"why": "ὀπτήσῃ; not sufficiently is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b5",
+"i": 2268,
+"w": "baked the sound which",
+"rule": "R2",
+"why": "ὀπτήσῃ = baked",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2268,
+"by": "R7",
+"rules_dot": 2268,
+"links": 2265,
+"now": 2269
+},
+{
+"n": "802b10",
+"a": {
+"n": "802b10",
+"i": 2325,
+"w": "As we have said",
+"rule": "R1",
+"why": "δεῖ δὲ εἶναι, καθάπερ εἴρηται; opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b10",
+"i": 2325,
+"w": "As we have said",
+"rule": "R1",
+"why": "καθάπερ εἴρηται = As we have said",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2325,
+"by": "R1",
+"rules_dot": 2325,
+"links": 2325,
+"now": 2325
+},
+{
+"n": "802b15",
+"a": {
+"n": "802b15",
+"i": 2386,
+"w": "and most even all",
+"rule": "R7",
+"why": "from best: own 1, earlier 3 (which are smoothest): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b15",
+"i": 2386,
+"w": "and most even all",
+"rule": "R7",
+"why": "own 1 (best), earlier 3 (which are smoothest): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2386,
+"by": "R7",
+"rules_dot": 2386,
+"links": 2382,
+"now": 2386
+},
+{
+"n": "802b20",
+"a": {
+"n": "802b20",
+"i": 2435,
+"w": "the breath may pass",
+"rule": "R1",
+"why": "τὸ πνεῦμα; so that = ὅπως, the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b20",
+"i": 2435,
+"w": "the breath may pass",
+"rule": "R1",
+"why": "τὸ πνεῦμα = the breath",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2435,
+"by": "R1",
+"rules_dot": 2435,
+"links": 2435,
+"now": 2435
+},
+{
+"n": "802b25",
+"a": {
+"n": "802b25",
+"i": 2490,
+"w": "the breath itself",
+"rule": "R1",
+"why": "τὸ πνεῦμα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b25",
+"i": 2490,
+"w": "the breath itself when",
+"rule": "R1",
+"why": "τὸ πνεῦμα = the breath; own 2, earlier 1 (itself): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2490,
+"by": "R1",
+"rules_dot": 2490,
+"links": 2490,
+"now": 2490
+},
+{
+"n": "802b30",
+"a": {
+"n": "802b30",
+"i": 2552,
+"w": "upon the hearing",
+"rule": "R1",
+"why": "πρὸς τὴν ἀκοήν; forcibly is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b30",
+"i": 2552,
+"w": "upon the hearing for",
+"rule": "R1",
+"why": "πρὸς τὴν ἀκοὴν = upon the hearing",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2552,
+"by": "R1",
+"rules_dot": 2552,
+"links": 2552,
+"now": 2550
+},
+{
+"n": "802b35",
+"a": {
+"n": "802b35",
+"i": 2612,
+"w": "as do streams when",
+"rule": "R1",
+"why": "φοράν has no word apart from travel; καὶ τὰ ῥεύματα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b35",
+"i": 2612,
+"w": "as do streams when",
+"rule": "R7",
+"why": "own 1 (along), earlier 2 (with force): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2614,
+"by": "R7",
+"rules_dot": 2614,
+"links": 2609,
+"now": 2612
+},
+{
+"n": "802b40",
+"a": {
+"n": "802b40",
+"i": 2661,
+"w": "forceful sounds are hard",
+"rule": "R1",
+"why": "βίαιοι; For clearly all is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "802b40",
+"i": 2661,
+"w": "forceful sounds are hard",
+"rule": "R1",
+"why": "βίαιοι = forceful",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2661,
+"by": "R1",
+"rules_dot": 2661,
+"links": 2661,
+"now": 2661
+},
+{
+"n": "803a1",
+"a": {
+"n": "803a1",
+"i": 2696,
+"w": "when the iron that",
+"rule": "R3",
+"why": "7/17 of words 2687-2708; ὅταν ἐλαύνωσι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a1",
+"i": 2696,
+"w": "when the iron that",
+"rule": "R3",
+"why": "7/17 of 2687-2708; ὅταν = when",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2696,
+"by": "R3",
+"rules_dot": 2696,
+"links": 2696,
+"now": 2728
+},
+{
+"n": "803a5",
+"a": {
+"n": "803a5",
+"i": 2740,
+"w": "those showers which from",
+"rule": "R1",
+"why": "τὰ καλούμενα; own 1, earlier 1 (showers): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a5",
+"i": 2740,
+"w": "those showers which from",
+"rule": "R1",
+"why": "τὰ καλούμενα = those ... we call; own 1 (those), earlier 1 (showers): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2740,
+"by": "R1",
+"rules_dot": 2740,
+"links": 2740,
+"now": 2742
+},
+{
+"n": "803a10",
+"a": {
+"n": "803a10",
+"i": 2812,
+"w": "the voice becomes hard",
+"rule": "R1",
+"why": "τὰς φωνὰς γίγνεσθαι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a10",
+"i": 2811,
+"w": "that the voice becomes",
+"rule": "R1",
+"why": "τὰς φωνὰς γίγνεσθαι = that the voice becomes",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 2812,
+"by": "R1",
+"rules_dot": 2812,
+"links": 2812,
+"now": 2811
+},
+{
+"n": "803a15",
+"a": {
+"n": "803a15",
+"i": 2867,
+"w": "their lungs show variety",
+"rule": "R2",
+"why": "ὁ πνεύμων",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a15",
+"i": 2867,
+"w": "their lungs show variety",
+"rule": "R2",
+"why": "ὁ πνεύμων = their lungs",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2867,
+"by": "R1",
+"rules_dot": 2867,
+"links": 2867,
+"now": 2871
+},
+{
+"n": "803a20",
+"a": {
+"n": "803a20",
+"i": 2933,
+"w": "some people produce soft",
+"rule": "R7",
+"why": "from the breath: own 2, earlier 7 (through the former and through the latter): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a20",
+"i": 2933,
+"w": "some people produce soft",
+"rule": "R7",
+"why": "own 2 (the breath), earlier 7 (through the former and through the latter): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2933,
+"by": "R7",
+"rules_dot": 2933,
+"links": 2924,
+"now": 2933
+},
+{
+"n": "803a25",
+"a": {
+"n": "803a25",
+"i": 2993,
+"w": "when they are revelling",
+"rule": "R1",
+"why": "ὅταν κωμάζωσιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a25",
+"i": 2993,
+"w": "when they are revelling",
+"rule": "R1",
+"why": "ὅταν κωμάζωσιν = when they are revelling",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 2993,
+"by": "R1",
+"rules_dot": 2993,
+"links": 2993,
+"now": 2993
+},
+{
+"n": "803a30",
+"a": {
+"n": "803a30",
+"i": 3052,
+"w": "If one touches the",
+"rule": "R1",
+"why": "κἄν τις ἅπτηται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a30",
+"i": 3052,
+"w": "If one touches the",
+"rule": "R1",
+"why": "κἄν τις = If one",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3052,
+"by": "R1",
+"rules_dot": 3052,
+"links": 3052,
+"now": 3052
+},
+{
+"n": "803a35",
+"a": {
+"n": "803a35",
+"i": 3099,
+"w": "are both slower and",
+"rule": "R7",
+"why": "from impacts: own 1, earlier 3 (upon the air): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a35",
+"i": 3099,
+"w": "are both slower and",
+"rule": "R7",
+"why": "own 1 (impacts), earlier 3 (upon the air): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3099,
+"by": "R7",
+"rules_dot": 3099,
+"links": 3095,
+"now": 3095
+},
+{
+"n": "803a40",
+"a": {
+"n": "803a40",
+"i": 3159,
+"w": "because there is more",
+"rule": "R1",
+"why": "διὰ τὸ μᾶλλον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803a40",
+"i": 3159,
+"w": "because there is more",
+"rule": "R1",
+"why": "διὰ τὸ = because",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3159,
+"by": "R1",
+"rules_dot": 3159,
+"links": 3159,
+"now": 3159
+},
+{
+"n": "803b1",
+"a": {
+"n": "803b1",
+"i": 3191,
+"w": "on a soft material",
+"rule": "R3",
+"why": "3/11 of words 3187-3200; πρὸς μαλακόν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b1",
+"i": 3191,
+"w": "on a soft material",
+"rule": "R3",
+"why": "3/11 of 3187-3200; πρὸς μαλακὸν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3191,
+"by": "R3",
+"rules_dot": 3192,
+"links": 3190,
+"now": 3223
+},
+{
+"n": "803b5",
+"a": {
+"n": "803b5",
+"i": 3231,
+"w": "upon the hearing",
+"rule": "R7",
+"why": "from portion: own 2 (portion, striking), earlier 4 (of the air, separately): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b5",
+"i": 3231,
+"w": "upon the hearing as",
+"rule": "R7",
+"why": "own 2 (portion, striking), earlier 4 (of the air, separately): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3231,
+"by": "R7",
+"rules_dot": 3231,
+"links": 3225,
+"now": 3229
+},
+{
+"n": "803b10",
+"a": {
+"n": "803b10",
+"i": 3285,
+"w": "This can be best",
+"rule": "R1",
+"why": "τοῦτο συμφανές ἐστιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b10",
+"i": 3285,
+"w": "This can be best",
+"rule": "R1",
+"why": "τοῦτο = This",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3285,
+"by": "R1",
+"rules_dot": 3285,
+"links": 3285,
+"now": 3285
+},
+{
+"n": "803b15",
+"a": {
+"n": "803b15",
+"i": 3350,
+"w": "produce stronger tactual impressions",
+"rule": "R2",
+"why": "ποιεῖται; own 1, earlier 1 (stronger): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b15",
+"i": 3350,
+"w": "produce stronger tactual impressions",
+"rule": "R2",
+"why": "ποιεῖται = produce",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3350,
+"by": "R1",
+"rules_dot": 3350,
+"links": 3350,
+"now": 3354
+},
+{
+"n": "803b20",
+"a": {
+"n": "803b20",
+"i": 3409,
+"w": "thin, and those of",
+"rule": "R2",
+"why": "λεπταί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b20",
+"i": 3409,
+"w": "thin and those of",
+"rule": "R2",
+"why": "λεπταί = thin",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3409,
+"by": "R1",
+"rules_dot": 3409,
+"links": 3409,
+"now": 3409
+},
+{
+"n": "803b25",
+"a": {
+"n": "803b25",
+"i": 3473,
+"w": "because the impacts upon",
+"rule": "R1",
+"why": "διὰ τό",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b25",
+"i": 3473,
+"w": "because the impacts upon",
+"rule": "R1",
+"why": "διὰ τὸ = because",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3473,
+"by": "R1",
+"rules_dot": 3473,
+"links": 3473,
+"now": 3473
+},
+{
+"n": "803b30",
+"a": {
+"n": "803b30",
+"i": 3527,
+"w": "one portion of the",
+"rule": "R1",
+"why": "ἕτερος ἀήρ; For is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b30",
+"i": 3527,
+"w": "one portion of the",
+"rule": "R1",
+"why": "ἕτερος = one portion; 'For' is the γάρ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 3530,
+"by": "R1",
+"rules_dot": 3530,
+"links": 3530,
+"now": 3527
+},
+{
+"n": "803b35",
+"a": {
+"n": "803b35",
+"i": 3591,
+"w": "strings are many and",
+"rule": "R1",
+"why": "χορδῶν; from = ὑπό, the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b35",
+"i": 3591,
+"w": "strings are many and",
+"rule": "R1",
+"why": "χορδῶν = strings; 'from' is ὑπὸ τῶν of the line before; own 1, earlier 1 (are): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3591,
+"by": "R1",
+"rules_dot": 3591,
+"links": 3591,
+"now": 3590
+},
+{
+"n": "803b40",
+"a": {
+"n": "803b40",
+"i": 3644,
+"w": "rapidly before our eyes",
+"rule": "R2",
+"why": "ταχέως; before our eyes is supplied",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "803b40",
+"i": 3644,
+"w": "rapidly before our eyes",
+"rule": "R2",
+"why": "ταχέως = rapidly",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 3648,
+"by": "R7",
+"rules_dot": 3648,
+"links": 3644,
+"now": 3648
+},
+{
+"n": "804a1",
+"a": {
+"n": "804a1",
+"i": 3677,
+"w": "same moment, the intermediate",
+"rule": "R3",
+"why": "15/22 of words 3659-3685",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804a1",
+"i": 3677,
+"w": "same moment the intermediate",
+"rule": "R3",
+"why": "15/22 of 3659-3685",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3677,
+"by": "R3",
+"rules_dot": 3677,
+"links": 3675,
+"now": 3686
+},
+{
+"n": "804a5",
+"a": {
+"n": "804a5",
+"i": 3709,
+"w": "the result is that",
+"rule": "R1",
+"why": "συμβαίνει; own 8, earlier 4 (the last note, simultaneously): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804a5",
+"i": 3709,
+"w": "the result is that",
+"rule": "R1",
+"why": "συμβαίνει = the result is; own 8, earlier 4 (the last note, simultaneously): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3709,
+"by": "R1",
+"rules_dot": 3709,
+"links": 3709,
+"now": 3716
+},
+{
+"n": "804a10",
+"a": {
+"n": "804a10",
+"i": 3768,
+"w": "and all together",
+"rule": "R7",
+"why": "from is emitted: own 2, earlier 3 (in great quantity): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804a10",
+"i": 3768,
+"w": "and all together Therefore",
+"rule": "R7",
+"why": "own 2 (is emitted), earlier 3 (in great quantity): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3768,
+"by": "R7",
+"rules_dot": 3768,
+"links": 3764,
+"now": 3771
+},
+{
+"n": "804a15",
+"a": {
+"n": "804a15",
+"i": 3830,
+"w": "stops up the exits",
+"rule": "R1",
+"why": "ἐπιλάβῃ; but if one is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804a15",
+"i": 3830,
+"w": "stops up the exits",
+"rule": "R1",
+"why": "ἐπιλάβῃ = stops up",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3829,
+"by": "R1",
+"rules_dot": 3829,
+"links": 3829,
+"now": 3834
+},
+{
+"n": "804a20",
+"a": {
+"n": "804a20",
+"i": 3895,
+"w": "striking upon it is",
+"rule": "R1",
+"why": "προσκόπτουσαν; but is the line before",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804a20",
+"i": 3895,
+"w": "striking upon it is",
+"rule": "R1",
+"why": "προσκόπτουσαν = striking upon it",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 3898,
+"by": "R7",
+"rules_dot": 3898,
+"links": 3889,
+"now": 3895
+},
+{
+"n": "804a25",
+"a": {
+"n": "804a25",
+"i": 3952,
+"w": "For this piping quality",
+"rule": "R6",
+"why": "opens the sentence with this line's γάρ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804a25",
+"i": 3952,
+"w": "For this piping quality",
+"rule": "R6",
+"why": "clause opens with this line's γάρ and τὸ λιγυρόν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 3952,
+"by": "R6",
+"rules_dot": 3952,
+"links": 3956,
+"now": 3952
+},
+{
+"n": "804a30",
+"a": {
+"n": "804a30",
+"i": 4013,
+"w": "The sound of running",
+"rule": "R1",
+"why": "ὁ ἀπὸ τῶν ὑδάτων ἦχος",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804a30",
+"i": 4013,
+"w": "The sound of running",
+"rule": "R1",
+"why": "ὁ ἀπὸ τῶν ὑδάτων ἦχος = The sound of running water",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4013,
+"by": "R1",
+"rules_dot": 4013,
+"links": 4013,
+"now": 4013
+},
+{
+"n": "804a35",
+"a": {
+"n": "804a35",
+"i": 4080,
+"w": "a blow gives forth",
+"rule": "R7",
+"why": "from when broken: own 2, earlier 4 (as the result of = ἐκ): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804a35",
+"i": 4080,
+"w": "a blow gives forth",
+"rule": "R7",
+"why": "own 2 (when broken), earlier 4 (as the result of = ἐκ): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 4075,
+"by": "R1",
+"rules_dot": 4075,
+"links": 4075,
+"now": 4074
+},
+{
+"n": "804b1",
+"a": {
+"n": "804b1",
+"i": 4141,
+"w": "solid mass up to",
+"rule": "R3",
+"why": "7/35 of words 4132-4178",
+"free": false,
+"objection": {
+"i": 4136,
+"w": "the sound travels in",
+"why": "ὁ ἦχος φέρεται συνεχής = the sound travels in a solid mass, all this line; the fraction falls inside the phrase"
+}
+},
+"b": {
+"n": "804b1",
+"i": 4141,
+"w": "solid mass up to",
+"rule": "R3",
+"why": "7/35 of 4132-4178",
+"free": false,
+"objection": {
+"i": 4136,
+"w": "the sound travels in",
+"why": "ὁ ἦχος φέρεται συνεχής = the sound travels in a solid mass; the fraction falls inside the phrase"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 4136,
+"rules": 4141,
+"by": "R3",
+"rules_dot": 4141,
+"links": 4145,
+"now": 4118
+},
+{
+"n": "804b5",
+"a": {
+"n": "804b5",
+"i": 4183,
+"w": "harsh voices, except that",
+"rule": "R2",
+"why": "τραχείαις",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804b5",
+"i": 4183,
+"w": "harsh voices except that",
+"rule": "R2",
+"why": "τραχείαις = harsh voices",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4183,
+"by": "R1",
+"rules_dot": 4183,
+"links": 4183,
+"now": 4185
+},
+{
+"n": "804b10",
+"a": {
+"n": "804b10",
+"i": 4238,
+"w": "smooth sounds, on the",
+"rule": "R1",
+"why": "ψιλαί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804b10",
+"i": 4238,
+"w": "smooth sounds on the",
+"rule": "R1",
+"why": "ψιλαὶ = smooth sounds",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4238,
+"by": "R1",
+"rules_dot": 4238,
+"links": 4238,
+"now": 4238
+},
+{
+"n": "804b15",
+"a": {
+"n": "804b15",
+"i": 4287,
+"w": "eventually collapse when they",
+"rule": "R1",
+"why": "ἐκλύεσθαι τὸ τελευταῖον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804b15",
+"i": 4287,
+"w": "eventually collapse when they",
+"rule": "R1",
+"why": "ἐκλύεσθαι τὸ τελευταῖον = eventually collapse",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4287,
+"by": "R1",
+"rules_dot": 4287,
+"links": 4287,
+"now": 4287
+},
+{
+"n": "804b20",
+"a": {
+"n": "804b20",
+"i": 4347,
+"w": "but is dispersed",
+"rule": "R1",
+"why": "ἀλλὰ διεσπασμένον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804b20",
+"i": 4347,
+"w": "but is dispersed and",
+"rule": "R1",
+"why": "ἀλλὰ διεσπασμένον = but is dispersed",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4347,
+"by": "R1",
+"rules_dot": 4347,
+"links": 4347,
+"now": 4347
+},
+{
+"n": "804b25",
+"a": {
+"n": "804b25",
+"i": 4412,
+"w": "but they only make",
+"rule": "R7",
+"why": "from impact upon the air: own 4, earlier 7 (does not take place with sufficient energy): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804b25",
+"i": 4412,
+"w": "but they only make",
+"rule": "R7",
+"why": "own 4 (impact upon the air), earlier 7 (does not take place with sufficient energy): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4412,
+"by": "R7",
+"rules_dot": 4412,
+"links": 4401,
+"now": 4412
+},
+{
+"n": "804b30",
+"a": {
+"n": "804b30",
+"i": 4474,
+"w": "keep on repeating the",
+"rule": "R1",
+"why": "(πολὺν) χρόνον λέγουσιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804b30",
+"i": 4474,
+"w": "keep on repeating the",
+"rule": "R1",
+"why": "χρόνον ... λέγουσιν = keep on repeating",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4472,
+"by": "R6",
+"rules_dot": 4472,
+"links": 4475,
+"now": 4472
+},
+{
+"n": "804b35",
+"a": {
+"n": "804b35",
+"i": 4543,
+"w": "so likewise is it",
+"rule": "R1",
+"why": "(τὸν) αὐτὸν τρόπον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "804b35",
+"i": 4543,
+"w": "so likewise is it",
+"rule": "R1",
+"why": "αὐτὸν τρόπον = so likewise",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 4543,
+"by": "R1",
+"rules_dot": 4543,
+"links": 4543,
+"now": 4543
+}
+]
