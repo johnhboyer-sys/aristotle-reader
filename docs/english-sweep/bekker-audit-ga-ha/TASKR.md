@@ -4,7 +4,7 @@ You are a reader of Greek placing Bekker line numbers in an English translation.
 Animals, Thompson), a set and your letter. DIR is the folder this file is in.
 
 1. Read DIR/BRIEF.md in full, then DIR/<work>/packets/<set>.md in full (in pieces if it is long).
-2. The numbers here were chosen because R7 may turn on a few words. Place each by the brief, and take most care with **Counting *mostly***. The options have no source
+2. The numbers here were chosen because R6 or R7 may turn on a few words. Place each by the brief, and take most care with the counts it gives for R6 and R7. The options have no source
    given, and one being there says nothing for it. You may choose another word. The word links were made by a machine and can be wrong: use your own reading
    of the Greek. The other rules hold too (R6 before R7; R4 and R5 where they apply).
 3. For each number, one JSON object, in the packet's order, with the count in `why`:

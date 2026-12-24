@@ -40,6 +40,9 @@ words, the number goes to the English of the next clause (the first Greek word a
 
 **R6. Clause start.** When the English clause that holds the place opens with words that render the same Greek line, and most of the words before the place
 in that clause are that line's, the number moves back to the clause start (at most 15 words). A clause starts after any punctuation mark.
+*Counting it.* Take the words from the clause's first word up to the place. The first of them that renders any Greek must render this line's; here particles do count ("for"
+is this line's word if its γάρ is, "now" or "thus" if its μὲν οὖν is). Then count: words that render this line against words that render other lines, earlier or later; a word
+with no Greek behind it counts for neither. As many or more of this line's: the number moves back to the clause's first word. Fewer: it stays.
 
 **R7. After the earlier line's English.** When the words after an R1, R2 or R6 place are mostly English of earlier lines, up to the sentence end or a later
 line's English, the number goes just after the last of them, so long as at least three of the line's own words follow in that sentence.

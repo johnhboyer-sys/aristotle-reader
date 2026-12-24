@@ -99,6 +99,11 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 573a7 | "a quarter of a pint of liquid or a little less" | ἢ μικρῷ πλέον | "a little more" in the Greek |
 | HA 575a20 | "least salacious of male animals...." |  | stray dots |
 | HA 575b14 | "at the age of four months" | δεκάμηνοι | "ten months" in the Greek |
+| HA 576b20 | "sharp and small" | ὀξὺς καὶ μακρός | "long" in the Greek; perhaps another reading |
+| HA 578a19 | "two and a half years" | ἐνιαυτὸν καὶ ἓξ μῆνας | "a year and six months" in the Greek |
+| HA 579a25 | "Pairing takes Place" |  | a stray capital |
+| HA 579b22-23 | "resembles the organ of the male" | τῷ τῆς θηλείας λεγομένῳ αἰδοίῳ | "female" in the Greek |
+| HA 580a4-5 | "greater part Of the fissipeds" |  | a stray capital |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).

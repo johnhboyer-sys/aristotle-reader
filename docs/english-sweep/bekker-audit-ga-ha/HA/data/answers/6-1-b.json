@@ -1,0 +1,792 @@
+[
+ {
+  "n": "558b8",
+  "i": 0,
+  "w": "So much for the",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "558b10",
+  "i": 15,
+  "w": "Birds without exception lay",
+  "rule": "R1",
+  "why": "Οἱ δ' ὄρνιθες = Birds",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "558b15",
+  "i": 80,
+  "w": "Some hens, even in",
+  "rule": "R1",
+  "why": "ἔνιαι = Some; R7: own 6 (some, even in the high breeds), earlier 6 (lay a large quantity of eggs): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "558b20",
+  "i": 138,
+  "w": "Some domesticated hens lay",
+  "rule": "R1",
+  "why": "οἰκογενεῖς ἔνιαι = Some domesticated",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "558b25",
+  "i": 199,
+  "w": "during the spring-time",
+  "rule": "R1",
+  "why": "τὴν ἐαρινὴν ὥραν = during the spring-time",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "558b30",
+  "i": 266,
+  "w": "and occasionally it lays",
+  "rule": "R1",
+  "why": "ἤδη has no English of its own; τίκτει δὲ καὶ πλείω = and occasionally it lays even more",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559a1",
+  "i": 296,
+  "w": "them in nests but",
+  "rule": "R3",
+  "why": "272 + round(17/27 x 38) = 296",
+  "free": false,
+  "objection": {
+   "i": 299,
+   "w": "but on the ground",
+   "why": "word 296 is inside the line before's clause; by R1/R7 own 5 (the partridge and the quail), earlier 6 (do not lay them in nests), so ἀλλ' ἐν τῇ γῇ is the clean place"
+  }
+ },
+ {
+  "n": "559a5",
+  "i": 347,
+  "w": "Thrushes, like swallows",
+  "rule": "R1",
+  "why": "Αἱ δὲ κίχλαι = Thrushes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559a10",
+  "i": 398,
+  "w": "the hollow of the",
+  "rule": "R1",
+  "why": "στελέχη ἐν τοῖς κοίλοις = the hollow of the trunk; into is εἰς, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559a15",
+  "i": 0,
+  "w": "The egg in the",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559a20",
+  "i": 60,
+  "w": "from those of birds",
+  "rule": "R1",
+  "why": "πρὸς τὰ τῶν = from those of",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559a25",
+  "i": 127,
+  "w": "as the eggs of",
+  "rule": "R1",
+  "why": "οἷον τὰ τῶν = as the eggs of",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559a30",
+  "i": 197,
+  "w": "the narrow end",
+  "rule": "R2",
+  "why": "τὸ ὀξύ = the narrow end; at is κατά, line before; no earlier words follow, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559b1",
+  "i": 210,
+  "w": "mother-bird. In some cases",
+  "rule": "R3",
+  "why": "202 + round(6/21 x 28) = 210",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559b5",
+  "i": 265,
+  "w": "being deposited in warm",
+  "rule": "R1",
+  "why": "κείμενα = being deposited; Instances have occurred is Ἤδη, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559b10",
+  "i": 326,
+  "w": "it becomes pale and",
+  "rule": "R1",
+  "why": "ὠχρόν = pale, stepping back over it becomes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559b15",
+  "i": 404,
+  "w": "that is if there",
+  "rule": "R7",
+  "why": "own 3 (it hardens immediately), earlier 5 (after the process is completed): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559b20",
+  "i": 465,
+  "w": "and of the same",
+  "rule": "R1",
+  "why": "δὲ μέγεθος ἡλίκα = and of the same size",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559b25",
+  "i": 525,
+  "w": "are smaller, less palatable",
+  "rule": "R1",
+  "why": "γίνεται = are; R7: own 1, earlier 1 (smaller): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "559b30",
+  "i": 596,
+  "w": "under brooding hens more",
+  "rule": "R1",
+  "why": "ἐπῳαζουσῶν = under brooding hens",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560a1",
+  "i": 608,
+  "w": "to say, hens hatch",
+  "rule": "R3",
+  "why": "606 + round(2/19 x 20) = 608",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560a5",
+  "i": 652,
+  "w": "Wind-eggs that are called",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560a10",
+  "i": 706,
+  "w": "previous copulation can change",
+  "rule": "R1",
+  "why": "ὀχείας ἤδη ἐνυπάρχοντα = previous copulation; due to is ἐξ, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560a15",
+  "i": 756,
+  "w": "but if the latter",
+  "rule": "R1",
+  "why": "Ἐὰν δ' = but if",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560a20",
+  "i": 828,
+  "w": "the increase in size",
+  "rule": "R1",
+  "why": "ἡ ἐπίδοσις = the increase",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560a25",
+  "i": 882,
+  "w": "does not stiffen",
+  "rule": "R1",
+  "why": "οὐ πήγνυται = does not stiffen; the yolk is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560a30",
+  "i": 958,
+  "w": "two in number",
+  "rule": "R1",
+  "why": "δύο = two; they are is εἰσί, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560b1",
+  "i": 982,
+  "w": "whites and pour them",
+  "rule": "R3",
+  "why": "967 + round(13/38 x 45) = 982",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560b5",
+  "i": 1029,
+  "w": "lay more eggs than",
+  "rule": "R1",
+  "why": "πλείω τίκτουσιν = lay more eggs; and is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560b10",
+  "i": 1083,
+  "w": "pigeons trail their rumps",
+  "rule": "R1",
+  "why": "αἱ δὲ περιστεραί = whereas pigeons, but whereas is run together with laying, the line before's word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560b15",
+  "i": 1141,
+  "w": "for decoy purposes",
+  "rule": "R2",
+  "why": "πρὸς τὰς θήρας = for decoy purposes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560b20",
+  "i": 1208,
+  "w": "copulation sets and matures",
+  "rule": "R1",
+  "why": "ὀχείαν = copulation; R7: own 1, earlier 1 (sets): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560b25",
+  "i": 1295,
+  "w": "A singular phenomenon is",
+  "rule": "R5",
+  "why": "one word (μελλήσασα) closes the sentence, and 8 words of the line before (she can keep the egg back in abeyance) follow it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "560b30",
+  "i": 1364,
+  "w": "Another singularity in these",
+  "rule": "R1",
+  "why": "Καὶ ἔτι = Another; R7: own 1, earlier 1 (singularity): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561a1",
+  "i": 1398,
+  "w": "impregnate one another they",
+  "rule": "R3",
+  "why": "1394 + round(3/24 x 28) = 1398",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561a4",
+  "i": 0,
+  "w": "Generation from the egg",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561a5",
+  "i": 7,
+  "w": "identical manner with all",
+  "rule": "R1",
+  "why": "αὐτὸν τρόπον = identical manner; the article is τόν, end of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561a10",
+  "i": 60,
+  "w": "rising towards the sharp",
+  "rule": "R1",
+  "why": "ἄνω προσεληλυθός = rising",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561a15",
+  "i": 130,
+  "w": "circumjacent integuments",
+  "rule": "R2",
+  "why": "περιεχόντων = circumjacent; R7: own 1, earlier 1 (integuments): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561a20",
+  "i": 181,
+  "w": "lasts on for a",
+  "rule": "R1",
+  "why": "μέχρι πόρρω διατελεῖ = lasts on for a good while",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561a25",
+  "i": 244,
+  "w": "of the chick is",
+  "rule": "R1",
+  "why": "τοῦ νεοττοῦ = of the chick",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561a30",
+  "i": 316,
+  "w": "larger than beans",
+  "rule": "R7",
+  "why": "own 2 (if removed), earlier 7 (about this time, are found to be = περὶ τὸν χρόνον τοῦτον, Γίνονται): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561b1",
+  "i": 351,
+  "w": "condition of the head",
+  "rule": "R3",
+  "why": "348 + round(5/13 x 9) = 351",
+  "free": false,
+  "objection": {
+   "i": 348,
+   "w": "Such is the condition",
+   "why": "Such is the condition is this line's τοῦτον διάκειται τὸν τρόπον, so the whole short sentence is better kept together"
+  }
+ },
+ {
+  "n": "561b5",
+  "i": 387,
+  "w": "are now close to",
+  "rule": "R2",
+  "why": "ἤδη γίνονται = are now; R7: own 2, earlier 2 (close to): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561b10",
+  "i": 445,
+  "w": "and the intervening liquid",
+  "rule": "R2",
+  "why": "καὶ τὸ μεταξύ = and the intervening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561b15",
+  "i": 511,
+  "w": "firm in substance",
+  "rule": "R2",
+  "why": "παχύ = firm in substance",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561b20",
+  "i": 578,
+  "w": "chick comes the yolk",
+  "rule": "R1",
+  "why": "νεοττόν = chick; next after the is ὑπὸ δὲ τόν, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561b25",
+  "i": 641,
+  "w": "which yolk proceeds the",
+  "rule": "R1",
+  "why": "ὅ = which; into is εἰς, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "561b30",
+  "i": 707,
+  "w": "The head is situated",
+  "rule": "R1",
+  "why": "τὴν κεφαλήν = The head",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562a1",
+  "i": 755,
+  "w": "one of the navel-strings",
+  "rule": "R3",
+  "why": "727 + round(16/50 x 89) = 755",
+  "free": false,
+  "objection": {
+   "i": 751,
+   "w": "into which membrane the",
+   "why": "εἰς ὃν ἔτεινεν opens the clause here; 755 is inside its phrase (by R7 too: own 2, the outermost, earlier 4, membrane of the shell)"
+  }
+ },
+ {
+  "n": "562a5",
+  "i": 813,
+  "w": "the big vein",
+  "rule": "R2",
+  "why": "τῆς μεγάλης = the big; R7: own 2, earlier 1 (vein): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562a10",
+  "i": 874,
+  "w": "About this time it",
+  "rule": "R1",
+  "why": "περὶ τὸν χρόνον τοῦτον = About this time, before ἀφίησι = discharges",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562a15",
+  "i": 928,
+  "w": "ten days after hatching",
+  "rule": "R1",
+  "why": "δεκαταίου = ten days; R7: own 2, earlier 2 (after hatching): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562a20",
+  "i": 996,
+  "w": "and the navel together",
+  "rule": "R1",
+  "why": "ἅμα τῷ ὀμφαλῷ = and the navel together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562a25",
+  "i": 1054,
+  "w": "have two yolks",
+  "rule": "R1",
+  "why": "ἔχει = have; R7: own 1, earlier 1 (two): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562a30",
+  "i": 1115,
+  "w": "a hen has been",
+  "rule": "R1",
+  "why": "τις = a hen; For instance is the skipped γάρ; R7: own 7, earlier 2 (eighteen eggs): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562b1",
+  "i": 1150,
+  "w": "always bigger than the",
+  "rule": "R3",
+  "why": "1137 + round(10/20 x 25) = 1150 (12.5 rounded up)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562b3",
+  "i": 0,
+  "w": "Birds of the pigeon",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562b5",
+  "i": 36,
+  "w": "The pigeon, as has",
+  "rule": "R1",
+  "why": "bracketed καὶ φάττα not translated; ἡ μὲν περιστερά = The pigeon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562b10",
+  "i": 103,
+  "w": "it never rears more",
+  "rule": "R1",
+  "why": "ἐξάγει οὐδέποτε = it never rears; but is ἀλλ', line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562b15",
+  "i": 166,
+  "w": "as a rule",
+  "rule": "R1",
+  "why": "ὡς ἐπὶ / τὸ πολύ is one idiom split by the line break; kept whole",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562b20",
+  "i": 226,
+  "w": "and the mother bird",
+  "rule": "R7",
+  "why": "own 1 (egg), earlier 9 (is hatched and brought to birth within twenty days): moves; not R5, only 7 of them are the line just before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562b25",
+  "i": 303,
+  "w": "occasional instances have been",
+  "rule": "R1",
+  "why": "ἤδη δέ τινες = occasional instances",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "562b30",
+  "i": 370,
+  "w": "fourteen days",
+  "rule": "R1",
+  "why": "δέκα καὶ τέτταρας = fourteen",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563a1",
+  "i": 399,
+  "w": "to be overtaken with",
+  "rule": "R3",
+  "why": "383 + round(9/12 x 21) = 399",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563a5",
+  "i": 0,
+  "w": "The vulture builds its",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563a10",
+  "i": 60,
+  "w": "make a sudden appearance",
+  "rule": "R1",
+  "why": "ἐξαίφνης φαίνονται = make a sudden appearance",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563a15",
+  "i": 117,
+  "w": "prick out the eyes",
+  "rule": "R1",
+  "why": "τὰ ὄμματα ἐκκεντήσῃ = prick out the eyes; R7: own 6 (prick out the eyes of swallow), earlier 6 (chicks while they are yet young): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563a17",
+  "i": 0,
+  "w": "The eagle lays three",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563a20",
+  "i": 29,
+  "w": "This is the case",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563a25",
+  "i": 90,
+  "w": "its wings blanch",
+  "rule": "R1",
+  "why": "τὰ πτερά = its wings, before ὀλίγας ἡμέρας; R7: own 7, earlier 5 (its talons get turned awry): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563a30",
+  "i": 163,
+  "w": "twenty days",
+  "rule": "R1",
+  "why": "εἴκοσιν = twenty; about is περί, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563b1",
+  "i": 202,
+  "w": "aver, the raven lays",
+  "rule": "R3",
+  "why": "195 + round(5/14 x 19) = 202",
+  "free": false,
+  "objection": {
+   "i": 195,
+   "w": "It is not true",
+   "why": "οὐ opens the line and = It is not true that; 202 is inside a phrase"
+  }
+ },
+ {
+  "n": "563b5",
+  "i": 246,
+  "w": "Birds of the eagle",
+  "rule": "R1",
+  "why": "τὰ τῶν ἀετῶν γένη = Birds of the eagle species",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563b10",
+  "i": 316,
+  "w": "act in this manner",
+  "rule": "R7",
+  "why": "own 2 (The majority), earlier 13 (of birds other than birds of prey, as has been said, also): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563b14",
+  "i": 0,
+  "w": "The cuckoo is said",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563b15",
+  "i": 8,
+  "w": "a hawk transformed",
+  "rule": "R1",
+  "why": "ἐξ ἱέρακος = a hawk; R7: own 2, earlier 1 (transformed): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563b20",
+  "i": 70,
+  "w": "which the cuckoo has",
+  "rule": "R1",
+  "why": "ὁ δὲ κόκκυξ = which the cuckoo",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563b25",
+  "i": 140,
+  "w": "the smallest of the",
+  "rule": "R1",
+  "why": "τῷ ἐλαχίστῳ = the smallest",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "563b30",
+  "i": 204,
+  "w": "lays eggs, but does",
+  "rule": "R1",
+  "why": "τίκτει = lays; The bird is ὁ, line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "564a1",
+  "i": 244,
+  "w": "devouring the eggs of",
+  "rule": "R3",
+  "why": "202 + round(30/34 x 48) = 244",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "564a5",
+  "i": 292,
+  "w": "palatable and fat",
+  "rule": "R7",
+  "why": "own 1 (young), earlier 4 (of hawks also get): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "564a7",
+  "i": 0,
+  "w": "With most birds, as",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "564a10",
+  "i": 42,
+  "w": "In the goose tribe",
+  "rule": "R7",
+  "why": "own 2 (to provide), earlier 3 (herself with food): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "564a15",
+  "i": 93,
+  "w": "without having to submit",
+  "rule": "R1",
+  "why": "καὶ μή = without",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "564a20",
+  "i": 144,
+  "w": "breakfast-time of the following",
+  "rule": "R1",
+  "why": "ἀκρατίσματος ὥρας = breakfast-time; until is ἕως, line before",
+  "free": false,
+  "objection": null
+ }
+]

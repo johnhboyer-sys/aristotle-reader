@@ -1,0 +1,788 @@
+[
+ {
+  "n": "570a3",
+  "i": 0,
+  "w": "Eels are not the",
+  "rule": "R1",
+  "why": "line opens the chapter; Αἱ ἐγχέλυς = Eels",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570a5",
+  "i": 26,
+  "w": "when cut open found",
+  "rule": "R1",
+  "why": "ἀνασχισθεῖσαι = when cut open; nor is οὔτ' of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570a10",
+  "i": 95,
+  "w": "rain In time of",
+  "rule": "R2",
+  "why": "ὄμβριον = rain, finishing the previous sentence; line before has only a few words here",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570a15",
+  "i": 163,
+  "w": "But this opinion is",
+  "rule": "R7",
+  "why": "R2 place is eels (160): own 1 (eels), earlier 2 (are derived): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570a20",
+  "i": 231,
+  "w": "rivers especially where there",
+  "rule": "R7",
+  "why": "R1 place is Such (221): own 4 (Such earthworms are found), earlier 5 (both in the sea and): moves; in = ἐν τοῖς of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570a25",
+  "i": 0,
+  "w": "Fish do not all",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570a30",
+  "i": 66,
+  "w": "a lesser period but",
+  "rule": "R1",
+  "why": "ἐλάττω χρόνον = a lesser period; with others is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570b1",
+  "i": 107,
+  "w": "and carries its spawn",
+  "rule": "R3",
+  "why": "97 + round(7/12 x 17) = 107; κύει = carries",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570b5",
+  "i": 165,
+  "w": "In some cases they",
+  "rule": "R6",
+  "why": "φέρονται οἰστρῶντες = driven frantic, throw themselves; clause and sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570b10",
+  "i": 224,
+  "w": "for small living grubs",
+  "rule": "R1",
+  "why": "μικρὰ καὶ ἔμψυχα = small living, back over for (γάρ); own 3 (for small living), earlier 3 (get generated there): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570b15",
+  "i": 283,
+  "w": "the atherine and it",
+  "rule": "R1",
+  "why": "ἀθερίνη = the atherine",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570b20",
+  "i": 350,
+  "w": "Next in order of",
+  "rule": "R1",
+  "why": "Μετὰ τούτους = Next in order",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570b25",
+  "i": 422,
+  "w": "but as it lives",
+  "rule": "R4",
+  "why": "τῆς τρίγλης comes last in the English; 413 + round(4/17 x 37) = 422, where διὰ τὸ βιοτεύειν begins",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "570b30",
+  "i": 492,
+  "w": "the sprat of cartilaginous",
+  "rule": "R7",
+  "why": "R1 place is Of (485): own 3 (Of ordinary fishes), earlier 4 (the most prolific is): moves to μαινίς = the sprat",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571a1",
+  "i": 542,
+  "w": "their being viviparous and",
+  "rule": "R3",
+  "why": "529 + round(7/17 x 31) = 542; διὰ τὸ ζῳοτοκεῖν = owing to their being viviparous",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571a5",
+  "i": 596,
+  "w": "The young fish cluster",
+  "rule": "R6",
+  "why": "περικέχυνται = cluster round; clause start; own 7, earlier 5 (like so many young spiders): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571a10",
+  "i": 668,
+  "w": "young tunny fish for",
+  "rule": "R1",
+  "why": "θυννίδων = young tunny fish; the = τῶν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571a15",
+  "i": 738,
+  "w": "young tunny is rapid",
+  "rule": "R2",
+  "why": "θυννίδων = young tunny; the = τῶν of the line before; own 1+, earlier 1 (is): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571a20",
+  "i": 801,
+  "w": "Fishes as a rule",
+  "rule": "R1",
+  "why": "οἱ ἄλλοι πάντες ἰχθύες = Fishes; as a rule renders both σχεδόν and πάντες, so no move",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571a25",
+  "i": 863,
+  "w": "for parturition or for",
+  "rule": "R1",
+  "why": "τόκου = for parturition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571a30",
+  "i": 919,
+  "w": "for the spawn is",
+  "rule": "R1",
+  "why": "ἴσχει γὰρ μακρόν = for the spawn is lanky",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571b1",
+  "i": 983,
+  "w": "with fat but not",
+  "rule": "R3",
+  "why": "979 + round(4/22 x 22) = 983; στέαρ = with fat",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571b3",
+  "i": 0,
+  "w": "We have then treated",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571b5",
+  "i": 32,
+  "w": "to wit of their",
+  "rule": "R6",
+  "why": "περὶ ὀχείας = of their pairing; clause start to wit",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571b10",
+  "i": 108,
+  "w": "derived from copulation The",
+  "rule": "R7",
+  "why": "R1 place is to be most excited (91): own 4, earlier 13 (by the desire ... the pleasure): moves to τὴν ἀπὸ τῆς ὀχείας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571b15",
+  "i": 149,
+  "w": "as the result of",
+  "rule": "R1",
+  "why": "διὰ τὴν ὀχείαν = as the result of copulation; own 5, earlier 4 (are now unusually fierce): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571b20",
+  "i": 211,
+  "w": "with such fury that",
+  "rule": "R1",
+  "why": "οὕτω σφοδρῶς = with such fury",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571b25",
+  "i": 262,
+  "w": "or a camel comes",
+  "rule": "R1",
+  "why": "ἐάν τε κάμηλος = or a camel",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "571b30",
+  "i": 333,
+  "w": "The she-bear is fierce",
+  "rule": "R5",
+  "why": "ζῴων = animals (314), more than 8 words of the line before follow; next clause Χαλεπαὶ αἱ ἄρκτοι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572a1",
+  "i": 390,
+  "w": "topsy-turvy the dwellings of",
+  "rule": "R3",
+  "why": "377 + round(8/18 x 30) = 390; τὰς οἰκήσεις = the dwellings",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572a5",
+  "i": 439,
+  "w": "the new-comers to chastise",
+  "rule": "R2",
+  "why": "τύπτειν τοῖς προσαγομένοις = the new-comers to chastise",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572a10",
+  "i": 502,
+  "w": "the cow In fact",
+  "rule": "R2",
+  "why": "βοῦς = the cow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572a15",
+  "i": 597,
+  "w": "the mare gets into",
+  "rule": "R1",
+  "why": "τοῦτο πάθωσι = the mare gets into this condition; for when is Ὅταν δέ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572a20",
+  "i": 659,
+  "w": "a certain substance called",
+  "rule": "R2",
+  "why": "τι = a certain substance",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572a25",
+  "i": 707,
+  "w": "abnormal in sound and",
+  "rule": "R1",
+  "why": "ἀλλοιοτέραν = abnormal",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572a30",
+  "i": 774,
+  "w": "and frisk with one",
+  "rule": "R1",
+  "why": "καὶ πρὸς αὑτὰς παίζουσιν = and frisk with one another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572b1",
+  "i": 820,
+  "w": "and kine alike when",
+  "rule": "R3",
+  "why": "819 + round(1/28 x 22) = 820",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572b5",
+  "i": 854,
+  "w": "The younger females both",
+  "rule": "R1",
+  "why": "τὰ νεώτερα = The younger females; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572b10",
+  "i": 908,
+  "w": "by the scent the",
+  "rule": "R1",
+  "why": "ταῖς ὀσμαῖς = by the scent, first of the line's words in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572b15",
+  "i": 979,
+  "w": "a close ring runs",
+  "rule": "R1",
+  "why": "ταὐτό = a close ring; into = εἰς of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572b20",
+  "i": 1040,
+  "w": "disappears for three months",
+  "rule": "R1",
+  "why": "[οὐ] φαίνονται = disappears",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572b25",
+  "i": 1096,
+  "w": "will attack even human",
+  "rule": "R1",
+  "why": "ὠθοῦνται = will attack",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "572b30",
+  "i": 1140,
+  "w": "to menstrual discharges but",
+  "rule": "R1",
+  "why": "καταμηνίων = to menstrual; own 1, earlier 1 (discharges): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573a1",
+  "i": 1193,
+  "w": "of parturition arrives the",
+  "rule": "R3",
+  "why": "1177 + round(11/13 x 19) = 1193; μέλλωσι τίκτειν = the period of parturition arrives",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573a5",
+  "i": 1255,
+  "w": "owing to their greater",
+  "rule": "R1",
+  "why": "διὰ τὸ μέγεθος = owing to their greater bulk",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573a10",
+  "i": 1330,
+  "w": "exhibits the least amount",
+  "rule": "R1",
+  "why": "καθαρώτατον = exhibits the least amount; own 5, earlier 3 (discharge after parturition): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573a15",
+  "i": 1407,
+  "w": "takes place with these",
+  "rule": "R2",
+  "why": "γίνεσθαι = takes place; never = οὐκ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573a20",
+  "i": 1471,
+  "w": "but the urine of",
+  "rule": "R6",
+  "why": "ὄνου δέ = but ... of the jackass; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573a25",
+  "i": 1531,
+  "w": "During pregnancy ewes and",
+  "rule": "R7",
+  "why": "R2 place is after (1526): own 1, earlier 4 (parturition it becomes wholesome): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573a30",
+  "i": 1580,
+  "w": "adapted so as to",
+  "rule": "R1",
+  "why": "πρός = adapted so as to ensure",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573b1",
+  "i": 1652,
+  "w": "to put the boar",
+  "rule": "R3",
+  "why": "1643 + round(6/19 x 27) = 1652; ἐπιβιβάσκουσι = they have to put the boar",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573b5",
+  "i": 1696,
+  "w": "dwarfed is called an",
+  "rule": "R1",
+  "why": "[τῷ μεγέθει] πηρωθῇ = dwarfed; or = καί of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573b10",
+  "i": 1783,
+  "w": "to supply the boar",
+  "rule": "R1",
+  "why": "τῷ κάπρῳ παρέχειν = to supply the boar; It is as well = Συμφέρει of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573b15",
+  "i": 1849,
+  "w": "Swine for the most",
+  "rule": "R7",
+  "why": "R2 place is almost sure (1843): own 2, earlier 4 (to die soon afterwards): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573b17",
+  "i": 0,
+  "w": "Ewes conceive after three",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573b20",
+  "i": 33,
+  "w": "two lambs sometimes three",
+  "rule": "R2",
+  "why": "δύο = two",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573b25",
+  "i": 93,
+  "w": "to fifteen years In",
+  "rule": "R2",
+  "why": "καὶ πεντεκαίδεκα = to fifteen years",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "573b30",
+  "i": 157,
+  "w": "the goat the two",
+  "rule": "R4",
+  "why": "ἕως ἂν ζῇ = all their lives long, after the line's other English; 150 + round(4/11 x 18) = 157",
+  "free": false,
+  "objection": {
+   "i": 150,
+   "w": "In the case of",
+   "why": "word 157 is inside a phrase; καὶ πρόβατον καὶ αἴξ of this line opens the sentence"
+  }
+ },
+ {
+  "n": "574a1",
+  "i": 245,
+  "w": "they are apt to",
+  "rule": "R3",
+  "why": "204 + round(24/32 x 54 = 40.5) = 245",
+  "free": false,
+  "objection": {
+   "i": 234,
+   "w": "if they submit to",
+   "why": "βορείοις ὀχευόμενα = if they submit to the male when north winds are blowing; 245 falls after the line's opening words"
+  }
+ },
+ {
+  "n": "574a5",
+  "i": 299,
+  "w": "Lambs are born white",
+  "rule": "R1",
+  "why": "τὰ ἔκγονα = Lambs; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574a10",
+  "i": 370,
+  "w": "after parturition and again",
+  "rule": "R1",
+  "why": "ἐπειδὰν τέκῃ = after parturition",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574a15",
+  "i": 422,
+  "w": "if the younger ones",
+  "rule": "R1",
+  "why": "ἐὰν τὰ νεώτερα = if the younger ones",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574a16",
+  "i": 0,
+  "w": "Of dogs there are",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574a20",
+  "i": 49,
+  "w": "where a dog contrives",
+  "rule": "R1",
+  "why": "τοῖς κλέπτουσι = where a dog contrives; in the case = ἐν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574a25",
+  "i": 109,
+  "w": "in six months but",
+  "rule": "R1",
+  "why": "ἕκτῳ μηνί = in six months",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574a30",
+  "i": 156,
+  "w": "the whelps of these",
+  "rule": "R1",
+  "why": "τὰ σκυλάκια = the whelps; own 5, earlier 1 (blind): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574b1",
+  "i": 210,
+  "w": "the seven days that",
+  "rule": "R3",
+  "why": "192 + round(12/15 x 23) = 210; ταῦτα ἑπτὰ ἡμέραις = the seven days that follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574b5",
+  "i": 240,
+  "w": "and the substance of",
+  "rule": "R6",
+  "why": "ἔστι δ' αὕτη = and the substance of it is; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574b10",
+  "i": 297,
+  "w": "after birth The Laconian",
+  "rule": "R2",
+  "why": "ὅταν τέκωσιν = after birth",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574b15",
+  "i": 363,
+  "w": "just as occurs in",
+  "rule": "R1",
+  "why": "ὥσπερ = just as",
+  "free": false,
+  "objection": {
+   "i": 359,
+   "w": "that is to say",
+   "why": "that is to say renders this line's γάρ and opens the Greek sentence"
+  }
+ },
+ {
+  "n": "574b20",
+  "i": 437,
+  "w": "when six months old",
+  "rule": "R7",
+  "why": "R1 place is as a rule (428): own 3, earlier 6 (lifts his leg to void urine): moves to ὅταν ἑξάμηνοι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574b25",
+  "i": 498,
+  "w": "twelve pups at the",
+  "rule": "R1",
+  "why": "σκυλάκια δώδεκα = twelve pups",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "574b30",
+  "i": 574,
+  "w": "The dog of the",
+  "rule": "R1",
+  "why": "ἡ Λακωνικὴ κύων ὁ ἄρρην = The dog of the Laconian breed; earlier 1 (lives): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575a1",
+  "i": 618,
+  "w": "dog of Ulysses as",
+  "rule": "R3",
+  "why": "604 + round(9/15 x 24) = 618; τὸν κύνα = the dog",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575a5",
+  "i": 671,
+  "w": "The dog sheds no",
+  "rule": "R7",
+  "why": "R2 place is is (668): own 1, earlier 2 (the longer-lived): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575a10",
+  "i": 739,
+  "w": "the shedding of two",
+  "rule": "R1",
+  "why": "τούτους = the shedding of two",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575a13",
+  "i": 0,
+  "w": "The bull impregnates the",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575a15",
+  "i": 25,
+  "w": "the cow must be",
+  "rule": "R7",
+  "why": "R2 place is effort (22): own 1, earlier 2 (be unsuccessful): moves to διαλείπουσα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575a20",
+  "i": 86,
+  "w": "The bull is the",
+  "rule": "R6",
+  "why": "ἐστὶ βοῦς = The bull is; clause start; own 3, earlier 2 (the least): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575a25",
+  "i": 163,
+  "w": "but it is universally",
+  "rule": "R6",
+  "why": "τὸ δὲ μάλισθ' ὁμολογούμενον = but it is universally allowed; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575a30",
+  "i": 248,
+  "w": "very seldom two she",
+  "rule": "R7",
+  "why": "R1 place is as a rule (241): own 3, earlier 4 (bears but one calf): moves to ὀλιγάκις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575b1",
+  "i": 296,
+  "w": "the castrated bulls and",
+  "rule": "R3",
+  "why": "293 + round(2/33 x 48) = 296; τοὺς τομίας = the castrated bulls",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575b5",
+  "i": 353,
+  "w": "the critics to commend",
+  "rule": "R1",
+  "why": "φασι τινές = the critics to commend; which leads = διό of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575b10",
+  "i": 425,
+  "w": "is serviceable after parturition",
+  "rule": "R1",
+  "why": "χρήσιμον γίνεται = is serviceable, before ὅταν τέκῃ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575b15",
+  "i": 495,
+  "w": "Kine in general begin",
+  "rule": "R1",
+  "why": "Ἄρχονται = Kine begin; sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "575b20",
+  "i": 547,
+  "w": "like mares but in",
+  "rule": "R7",
+  "why": "R1 place is Kine (544): own 1, earlier 2 (herd together): moves to ὥσπερ",
+  "free": false,
+  "objection": null
+ }
+]
