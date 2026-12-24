@@ -1,8 +1,10 @@
-# The Bekker numbers of the Nicomachean Ethics, Ostwald, Ross and Peters: audit, 2026-12-24
+# The Bekker numbers of the Nicomachean Ethics, Ostwald, Ross, Peters and Rackham: audit, 2026-12-24
+
+**Rackham was done last and has his own section at the end.** The rest of the report is on the other three.
 
 Every number of the three translations, 1,327 each, was placed by at least two readers working apart, by John's rules R1-R7, blind to the present place, the script's place
 and his answers. The edition's printed numbers were not used. The first readers were all one model, so their agreement is weaker evidence than it looks; a second model
-then read every disputed number, and John's own taps are the outside test. Nothing live has been changed: the three `anchors-*-proposed.yaml` files are proposals.
+then read every disputed number, and John's own taps are the outside test. Nothing live has been changed: the four `anchors-*-proposed.yaml` files are proposals.
 
 ## Result
 
@@ -117,6 +119,37 @@ Readers named a better word than the rule's on more lines than the page shows: 3
 - Eight of the edition's margin numbers are left inside Ostwald's sentences. Another session is taking them out. No phrase here contains one; for that reason 1155a35 stands one word late, on "and so forth".
 - Where a number is a chapter's last word, one word cannot be a phrase found once, so the phrase begins one or two words earlier: Ostwald 1140b30; Ross 1108b10, 1140b30 (John's), 1146b5.
 
+## Rackham
+
+**His live numbers were mostly estimates and mostly wrong. All 1,327 are now placed by the same method, and the last samples found 3 of 120 more than two words out (2.5%).** John has no taps on him, so nothing from outside tests him.
+
+**Before** (`measure.py`, `check-rackham-live.txt`). 351 live numbers are the Perseus page marks (174 column starts, 177 others, nearly all line 20); 899 are spaced out between them; 76 lines have none.
+
+| Live number within two words of | printed marks | estimates | all |
+|---|---|---|---|
+| the script, every stop | 206 of 351 (59%) | 182 of 899 (20%) | 388 of 1,250 (31%) |
+| the nearer of two blind readers, 30 of each at random | 22 of 30 | 7 of 30 | |
+
+**After**
+
+| Settled places against | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest |
+|---|---|---|---|---|---|---|
+| the live site (1,246) | 185 | 230 | 268 | 314 | 249 | 51 |
+| the script, every stop (1,325) | 992 | 170 | 93 | 57 | 13 | 34 |
+
+- Two readers on the same word 1,267, within two 1,300. To a deciding reader 184. R7 reread by two more 149; read a fourth time 40, a fifth 28.
+- The second model read all 183 disputed numbers and agreed with our word on 149.
+- **R7 by the written count:** 31 numbers, in `counts.json`, 24 of them marked close. They are the close ones of the vote and also those where the two R7 counters and the later readers came apart. As before, the counts are not blind.
+- **What most of them turn on:** English that repeats the line before's to fill a gap in the Greek ("we deliberate", 1112b5; "is it of any use", 1143b30). The two counters took it as the earlier line's. I counted it for neither, as in the other
+  translations. That is the R7 question on John's page; if he rules the other way, `counts.json` says where each of these numbers goes.
+- Open: 1137b30, "standard, like the leaden" (503) or "can only be measured" (496). No English for the line: 1132b10.
+- R3's word was left on 49 of 174 column starts; both words are kept.
+- **Last samples, on the finished file:** the first model 1 of 60 apart (1140a10, already listed as close), the second model 2 of 60 (1137b5, 1177b15; on both it had given our word the first time).
+- Every phrase is found once in the source, order never runs back, and all 1,327 land in the build's text stage with the VI.2 change; 1,323 without it. The build has no path yet that reads anchors for the Perseus text; the file is ready for it.
+
+**A fault on the live site, only in Rackham.** Books V and VIII begin at line 3 of their column, and the place of chapter 1 is estimated from that. So the chapter opens about 26 words into his first sentence: "… in what sense Justice is the
+observance | of a mean", "… it is one of the most | indispensable requirements of life". `prep.py` puts the words back in its own copy. The site still needs the fix: chapter 1 of a book starts at the book's first word.
+
 ## Checks
 
 - `settle.py`: none missing or doubled, Bekker order, order never runs back, each in its chapter, each phrase found once. `verify_source.py`: the same against the source text.
@@ -131,5 +164,5 @@ Readers named a better word than the rule's on more lines than the page shows: 3
 
 ## Files
 
-`prep.py` (places, links, John's taps), `packets.py`, `check.py`, `compare.py`, `third.py`, `again.py`, `again3.py`, `lone.py`, `sample.py`, `second.py`, `taptest.py` (packets and scores), `settle.py` (`result-*.json`), `phrases.py` (the anchors files), `counts.json` (close R7 numbers, counted), `fix-*.json` (places set by
+`prep.py` (places, links, John's taps), `packets.py`, `check.py`, `compare.py`, `third.py`, `again.py`, `again3.py`, `lone.py`, `sample.py`, `second.py`, `taptest.py`, `measure.py` (packets and scores), `settle.py` (`result-*.json`), `phrases.py` (the anchors files), `counts.json` (close R7 numbers, counted), `fix-*.json` (places set by
 hand, with the reason), `page.py` with `cards.json`, `r3-test/`. The readers' packets and answers are not here: they quote Ostwald at length.

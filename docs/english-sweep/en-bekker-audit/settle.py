@@ -10,7 +10,7 @@ for f in glob.glob(f'{RD}/answers/{PX}[0-9]*t-c.json'): Y.update({x['n']: x for 
 W2 = {x: {y['n']: y for f in [f'{RD}/answers/{PX}w-{x}.json'] if os.path.exists(f) for y in L(f)} for x in 'ab'}; X = {y['n']: y for f in [f'{RD}/answers/{PX}x-c.json'] if os.path.exists(f) for y in L(f)}      # the R7 reread (again.py), and the reader who decided where the two rereaders differ
 lack = [n for n, x in F.items() if x['third'] and n not in Y]
 G = lone.readings(O, RD, PX); LONE = []; SECOND = []; COUNT = L(f'{H}/counts.json').get(NAME, {}); COUNTED = []      # close R7 numbers, settled by the written count, not the vote
-M2 = {y['n']: y for f in sorted(glob.glob(f'{RD}/answers/{PX}n[0-9]-e.json')) + [f for f in [f'{RD}/answers/{PX}s2-e.json'] if os.path.exists(f)] for y in L(f)}      # the second model's blind readings
+M2 = {y['n']: y for f in sorted(glob.glob(f'{RD}/answers/{PX}n[0-9]-e.json')) + [f for f in [f'{RD}/answers/{PX}s2-e.json'] if os.path.exists(f) and NAME != 'rackham'] for y in L(f)}      # the second model's blind readings (Rackham's s2 was drawn last, as a check on the finished file, so it has no vote)
 for t in T:
     n = t['bekker']; x = F[n]; a, b = x['a'], x['b']; y = Y.get(n) if x['third'] else None; better = None; free = a['free'] or b['free']
     if x['tap']: i, rule, how = x['tap']['i'], 'John', 'John'
