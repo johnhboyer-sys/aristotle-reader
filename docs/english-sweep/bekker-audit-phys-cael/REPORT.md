@@ -20,8 +20,9 @@ The answer is in `Phys/anchors-proposed.yaml` and `Cael/anchors-proposed.yaml`. 
 - Over two words from the site: 399 in the Physics (143 of 161 column starts) and 240 in De caelo (76 of 92). Over 30 words: 58 and 26.
 - The 447 is 225a35, which the site has before 225a10. The script's 78 is 227a7 (below); its next furthest is 18.
 - The script gives no place for three De caelo numbers: 291b10, 310a15, 313a15.
+- 243a11-20 were first filed under chapter 1, which gave 243b1 a wrong count. Two readers read it again with the right one and came within a word of the same place.
 - **Unsettled: 40** (Physics 26, De caelo 14), on John's page: https://claude.ai/artifact/GdBWDgNX657zFFWe8hiM2w. Until he answers, the files hold the rules' word where
-  the readers think another is better (19), the deciding reader's place where four readings split evenly (20), and for 227a7 the place that keeps the order.
+  the readers think another is better (19), the deciding reader's place where four readings split evenly (20), and for 227a7 its true words.
 
 ## How they were settled
 
@@ -76,8 +77,8 @@ A count matters only where a rule uses the share, which left 18 numbers. Two fre
 
 ## Faults in the text or the site, not in the rules
 
-- **Ten Physics lines have no number on the site**: 205a30, 205a35, 227a1, 227a5, 243a15, 243a20, 243a30, 243a35, 243a40, 244b1. All but 244b1 stand in columns the OCT prints out of order or twice. Not added.
-- **227a7**: the OCT moves 227a7-10 to the head of the column; the English keeps the old order, so its words stand before 226b35. On John's page.
+- **Ten Physics lines have no number on the site**: 205a30, 205a35, 227a1, 227a5, 243a15, 243a20, 243a30, 243a35, 243a40, 244b1. All but 244b1 stand in columns the OCT prints out of order or twice. Two blind readers placed them, on the same word each time; they are in `Phys/moves.json`, not in the proposed file.
+- **227a7**: a moved line. The OCT prints 227a7-10 at the head of the column, the English before 226b32. The number stands on its true words, "Now every change implies" (the managing session's decision, told to John). The move is declared for lines 7 to 9 only: line 10 is printed twice, and its number belongs to the second printing, in 227a.
 - **291b10**: the Greek has an empty line 10. The number is an estimate with nothing to place it by. Left where it is; better dropped.
 - **310a15** is one word, τρόπον, translated in the first sentence of the next chapter. It is put on the last word of chapter 4.2, the only place that keeps the order.
 - **De caelo 4.6**: the site's Greek opens it at 313a16, but its English opens with 313a14. 313a15 is placed in the English of 4.6.
@@ -86,7 +87,8 @@ A count matters only where a rule uses the share, which left 18 numbers. Two fre
 ## Checks
 
 - Each work: every number once and none missing, order never runs back, each in its chapter and column by its Greek line, every phrase found once in the whole translation and at its place (`settle.py`, 0 faults). The order and phrase checks each caught a real fault on the way (227a7, 310a15).
-- The proposed files have **not** been put through a build. Column starts are not in the live anchors files at all: the site puts them at the head of each column's English. So applying these needs the build to cut columns at the new places.
+- **Text stage** (`trystage.py`, on `claude/ross-moved-lines` 7a4d4143 with `anchor_cuts` on). De caelo: 695 of 695 on their word. Physics: 1,268 of 1,268, once `Phys/moves.json` is
+  declared: three moves, two `cut` marks (242a and 242b open on line 35) and the ten missing numbers. Without it, 1,253 of 1,258. No text was changed. The chapter breaks agree but for De caelo 4.6 (above).
 - The readers' logs were checked: none opened another's answers, the site's places or the script's.
 - The page was checked at 390 and 1,200 px, with saving tested against a stand-in store. A write to its live database was refused by the session's safety check, so live saving has not been tried. The saving code is the De anima page's, unchanged.
 

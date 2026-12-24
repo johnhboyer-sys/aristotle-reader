@@ -1,16 +1,10 @@
 {
  "Phys": {
   "227a7": {
-   "i": 299,
+   "i": 205,
    "rule": "R1",
-   "how": "order",
-   "card": "order",
-   "why": "the Greek edition moves 227a7-10 up to the head of the column, while the English keeps the old order: its words stand at 205, before 226b35. A number may not run back, so it is held where the English of the column's own first line (227a1) begins",
-   "better": {
-    "i": 205,
-    "w": "Now every change implies",
-    "why": "the English of ἐπεὶ δὲ πᾶσα μεταβολή"
-   }
+   "how": "moved line",
+   "why": "ἐπεὶ δὲ πᾶσα μεταβολή = Now every change. The translator prints 227a7-10 before 226b32, the Greek edition after 226b23-27; the number stands on its true words"
   },
   "185b10": {
    "i": 826,

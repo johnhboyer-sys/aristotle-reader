@@ -34,6 +34,8 @@ want = {l.split()[1]: l.split()[0] for l in open(f'{PROD}/fable/src-2026-12-11.s
 SECOND = {'205a25', '227a10', '226b23', '226b27'}; ONE = {'205b1'}
 # Stocks's chapter 4.6 opens with the English of 313a14, while the site's Greek opens it at 313a16: these lines go with their English.
 CARRY = {('Cael', '4.5', '313a14'), ('Cael', '4.5', '313a15')}
+# 243a is printed 30-40, 11-20: cut.py goes by the number and files 11-20 under chapter 1. They stand in chapter 2, after 243a40.
+CARRY |= {('Phys', '7.1', f'243a{n}') for n in range(11, 21)}
 rows, chapters, carried = [], {}, []
 for b in range(1, int(a.books) + 1):
     p = f'{a.dist}/{WK}/book-{b:02d}.json'; assert hashlib.sha256(open(p, 'rb').read()).hexdigest() == want[f'{WK}-{b:02d}.json'], p
@@ -71,6 +73,9 @@ for b in range(1, int(a.books) + 1):
                 toks[me] = [(f'{me}.{i}', t) for i, t in keep]; TXT[me] = l['text']; start[me] = keep[0][0]; order_ids += [f'{lid}.{i}' for i, _ in keep]
         assert order_ids == [g for g, _ in c['greek']], ('Greek differs from cut.py', b, ch)
         for l, lt, t in reversed(carried): toks[l] = lt; toks.move_to_end(l, last=False); TXT[l] = t; start[l] = 0
+        if '243a40' in toks and any(l == '243a11' for l, _, _ in carried):
+            late = [l for l, _, _ in carried]; ks = [l for l in toks if l not in late]; q = ks.index('243a40') + 1
+            for l in ks[:q] + late + ks[q:]: toks.move_to_end(l)
         carried = [(l, toks.pop(l), TXT[l]) for l in list(toks) if (WK, f'{b}.{ch}', l) in CARRY]
         # beforeLine compares line numbers, so a column whose lines run out of order cuts wrongly; both sides must agree with cut.py
         tokw = {g: lk.get(g.replace('~2', ''), []) for lt in toks.values() for g, _ in lt}; wline = collections.defaultdict(set)
@@ -82,7 +87,7 @@ for b in range(1, int(a.books) + 1):
             for t in s['english'].get('bekker', []):
                 k = s['id'].split(':')[1]
                 if t['offset'] >= len(s['english']['text']) and f"{k}{t['n']}" in toks: ticks.append(('', len(raw) if len(lines) and k == lines[-1][:len(k)] else next(o for _, o, _, g, _ in r['ticks'] if int(g[:-1]) * 2 + (g[-1] == 'b') > int(k[:-1]) * 2 + (k[-1] == 'b')) - 1, t['real'], k, t['n']))
-        ticks = [t for t in ticks if (WK, f'{b}.{ch}', f'{t[3]}{t[4]}') not in CARRY] + [('', 0, True, l[:4], int(l[4:])) for l in toks if any((WK, x, l) in CARRY and x != f'{b}.{ch}' for x in chapters) and re.fullmatch(r'\d+[ab](1|\d*[05])', l)]
+        ticks = [t for t in ticks if (WK, f'{b}.{ch}', f'{t[3]}{t[4]}') not in CARRY] + [('', 0, True, l[:4], int(l[4:])) for l in toks if WK == 'Cael' and any((WK, x, l) in CARRY and x != f'{b}.{ch}' for x in chapters) and re.fullmatch(r'\d+[ab](1|\d*[05])', l)]
         pos_ = {l: i for i, l in enumerate(lines)}; ticks.sort(key=lambda t: (t[1], pos_.get(f'{t[3]}{t[4]}', 0)))
         for lab, off, real, pg, n in ticks:
             num = f'{pg}{n}'; ln = num + '~2' if num in SECOND and num + '~2' in toks else num

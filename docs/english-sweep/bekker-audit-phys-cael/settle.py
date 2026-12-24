@@ -34,7 +34,9 @@ if whole:
     site = {f"{s['id'].split(':')[1]}{t['n']}" for f in glob.glob(f'{os.path.dirname(O)}/dist/{W}/book-*.json') for s in json.load(open(f))['segments'] for t in (s.get('english') or {}).get('bekker', [])}
     if set(ns) != site: bad.append(f'numbers: missing {site - set(ns)}, extra {set(ns) - site}')
     lines = [g[0] for k in C for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0])]; print('Greek lines 1, 5, 10 ... that have no number on the site:', [l for l in dict.fromkeys(lines) if l not in ns])
-back = [(p['n'], p['i'], r['n'], r['i']) for p, r in zip(rows, rows[1:]) if p['chapter'] == r['chapter'] and r['i'] <= p['i']]
+mv = [r['n'] for r in rows if r['how'] == 'moved line']; print('moved lines, on their true words:', mv)
+stay = [r for r in rows if r['how'] != 'moved line']
+back = [(p['n'], p['i'], r['n'], r['i']) for p, r in zip(stay, stay[1:]) if p['chapter'] == r['chapter'] and r['i'] <= p['i']]
 if back: bad.append(f'runs backwards or shares a word: {back}')
 order = lambda r: (int(re.match(r'\d+', r['n'])[0]), re.search('[ab]', r['n'])[0], int(re.split('[ab]', r['n'])[1])); chk = list(C)
 if ns != [r['n'] for r in sorted(rows, key=order)]: bad.append('not in Bekker order')
@@ -49,7 +51,7 @@ rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = [
 for r in rows:
     k = r['chapter']; t = prose[k]; o = base[k] + pos[k][r['i']]; t = joined
     while o and t[o - 1] in '(\'"‘“[': o -= 1
-    w = t[o:o + 1200].split()
+    w = t[o:min(o + 1200, max(base[q] + len(prose[q]) for q in C if q.split('.')[0] == k.split('.')[0]))].split()        # never over a book's end
     for m in range(8, 60):
         at = ' '.join(w[:m]); hits = [h.start() for h in rx(at).finditer(joined)]
         if len(hits) == 1 or m >= len(w): break

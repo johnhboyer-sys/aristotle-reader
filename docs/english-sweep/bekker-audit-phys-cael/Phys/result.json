@@ -17837,16 +17837,12 @@
 {
 "n": "227a7",
 "chapter": "5.3",
-"i": 299,
-"rule": "R1",
-"how": "order",
-"card": "order",
-"why": "the Greek edition moves 227a7-10 up to the head of the column, while the English keeps the old order: its words stand at 205, before 226b35. A number may not run back, so it is held where the English of the column's own first line (227a1) begins",
-"better": {
 "i": 205,
-"w": "Now every change implies",
-"why": "the English of ἐπεὶ δὲ πᾶσα μεταβολή"
-},
+"rule": "R1",
+"how": "moved line",
+"card": null,
+"why": "ἐπεὶ δὲ πᾶσα μεταβολή = Now every change. The translator prints 227a7-10 before 226b32, the Greek edition after 226b23-27; the number stands on its true words",
+"better": null,
 "readers": [
 205,
 205
@@ -17859,12 +17855,12 @@
 "now": 268,
 "estimated": false,
 "greek": "<ἐπεὶ δὲ πᾶσα",
-"words": "there is nothing of the same",
+"words": "Now every change implies a pair",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "there is nothing of the same kind as"
+"at": "(Now every change implies a pair of opposites,"
 },
 {
 "n": "227a10",
@@ -23924,7 +23920,7 @@
 "words": "of rotatory locomotion",
 "sent": [],
 "r3": null,
-"at": "of rotatory locomotion. Everything that is in motion"
+"at": "of rotatory locomotion."
 },
 {
 "n": "241b34",
@@ -24410,9 +24406,9 @@
 251
 ],
 "third": null,
-"script": 251,
+"script": 268,
 "script_rule": "R3",
-"script_fullstop": 251,
+"script_fullstop": 270,
 "script_fullstop_rule": "R3",
 "now": 283,
 "estimated": false,
