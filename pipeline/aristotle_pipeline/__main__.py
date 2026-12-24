@@ -44,6 +44,7 @@ def _stage1(manifest):
                 chapters_cfg.get("grc_book"),
                 chapters_cfg.get("extra"),
                 chapters_cfg.get("skip"),
+                chapters_cfg.get("starts"),
             )
         # Some source TEIs use zero-based or discontinuous chapter labels.  A
         # chapter-anchored archive translation is numbered in reading order, so
@@ -76,6 +77,7 @@ def _stage1(manifest):
                 chapters_cfg.get("chapter_subtype", "chapter"),
                 chapters_cfg.get("book_subtype", "book"),
                 chapters_cfg.get("chapter_marker", "div"),
+                starts=chapters_cfg.get("starts"),
             )
             print(f"  chapters: {len(override)} (grc-aligned, overriding milestones)")
         eng_path, align_path = stage1_english.run(manifest, spine, override)
@@ -97,10 +99,11 @@ def _stage1(manifest):
             # override is present. build_overlay still honours an anchors.yaml
             # (Tier 1) if the secondary later gains one.
             from .stage1_ross import _load_align_map
-            tier0 = (sec.get("model") == "archive"
-                     and sec.get("chapter_marker")
-                     and override is not None
-                     and not _load_align_map(manifest.work_id, sec["id"]))
+            tier0 = override is not None and (
+                sec.get("anchor_cuts")   # its anchors file places everything
+                or (sec.get("model") == "archive"
+                    and sec.get("chapter_marker")
+                    and not _load_align_map(manifest.work_id, sec["id"])))
             if tier0:
                 from . import stage1_archive
                 ross = stage1_archive.build_overlay(spine, override, sec,
