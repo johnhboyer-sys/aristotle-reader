@@ -1,7 +1,7 @@
 # Faults in the English texts, mended against the prints (2026-12-24)
 
 The Bekker audits listed words lost, repeated or garbled in our copies. Each was looked up in a scan of the printed book; then every translation was
-compared with its print, stops and list numbers included. **357 places mended in 29 translations**, each with its scan in
+compared with its print, stops and list numbers included. **416 places mended in 33 translations** (357 to begin with, then 59 after the last works' faults came in: see "The second look"), each with its scan in
 `sources/english-corrections.json`. Not deployed.
 
 ## Counts
@@ -11,7 +11,7 @@ compared with its print, stops and list numbers included. **357 places mended in
 | Listed by the audits, the brief or the managing session (142) | 54 (55 entries) | 88 | 0 |
 | Found by the wider search | 302 | see below | 4 |
 
-209 of the 357 were read on the page image, among them every one that touches a word or a list number. The other 148 are
+Of the first 357, 209 were read on the page image, among them every one that touches a word or a list number. The other 148 are
 stops, marks and capitals on which two scans of the edition agree. No mend had to be undone. By kind: 235 stops, marks and capitals,
 57 changed words, 47 lost words, 9 stray or doubled, 9 spacing. 92 change the number of words.
 
@@ -36,6 +36,29 @@ text as it stood before the mends was compared word by word with two scans of ea
   of 1908 (`workstranslatedi08aris`, `worksaristotle08arisgoog`); Butcher's in the third edition (`in.ernet.dli.2015.93185`, `dli.bengal.10689.14220`) and the first.
 - "most able", "have guards" and "mental wisdom" are in none of the Jowett editions: 1885, 1908 and 1921 print "most liable", "gave" and "wisdom".
 
+## The second look: the last works' faults, and why the first missed a lost ending
+
+**Problems XVI.13** ended in mid-sentence at "it stops alike the moving". The print goes on for 76 words over a page turn, and
+they are back. `fulldiff.py` skipped any run of more than 60 scan words with nothing of ours opposite, which was meant
+for footnotes; a long loss looks the same. `lost.py` has no such limit and tells notes by their smaller type. With XVI.13 cut as it was, it lists it.
+
+- **Every translation was searched again with it** (55, against one or two scans each; Fyfe's scan is another edition, Taylor and Ostwald have none here).
+  XVI.13 is the only lost passage of five words or more. No other chapter ends in mid-sentence; Problems VI.4 has no stop in the print either.
+- **Problems XXXI.24** has lost nothing: Forster's print ends where ours does, with no English for the last clause.
+- **Two scans can share one misreading.** "because *a* beginning" (Prob. 941a10) and "made *a* sound" (921b30) had lost their "a" because it stands beside a margin
+  number and both scans read "10a", "30a"; "movement allows" and "revered as sacred" are set so tight that both read one word; "-and coughs", "-rushes", "-into" and "-The causes" are specks on
+  the page. Each kind was then looked for by itself in every translation.
+- **One scan can be blank where the other is right.** The rule that two must agree hid "Folly's … *rightly* begin alike" (we had "lightly"), "or '*if* the sons of Tyndareus" (Rhetoric II.23), "'*my son*,' 'so and so's son'"
+  and "whilst" (Politics II.3, IV.15). Now one scan is enough to raise a place when no scan supports us; the page decides.
+- Also mended: garbled Greek in English letters in the Rhetoric ("peperhasmeuou" for peperasmenon, and 15 more); Ellis's "sesumnetes", "lapygi", "xeugitai"; "homceomerous" and "egual" in the
+  Physics; 22 compounds that had lost their hyphen and were no longer words ("closepacked", "selforiginated"); stray marks and spaces in the Economics.
+
+**The audits' list for the last works (about 200 rows, read at `claude/bekker-audit-ga-ha` 149b1e1e).** Nearly all are what the print has, so they are Forster's own readings, or his printer's slips, and stay: every line that differs from the Greek in sense; "a centuated", "y a flute" (the letter is missing in both copies seen), "foursided",
+"middled-aged", "Why is that the feet", "Why it is that", "get its name", "by process of", "does possess moral character", "(nete" with its bracket, "the root is is heavier", "of the nature of which we". "Heilenia", "Antariates", "for in those parts because", "colours, as also does . . ." and the rest of the rows for the volume VI works are printed so too. Not touched: slips in the Greek.
+
+Left as they are, and counted: spaces before a stop, thin in the print (Mechanics 35, De Audibilibus 18, De Lineis 15); ordinary compounds our copies join and the print hyphenates (Peters "warship", "moneymaking", Butcher "nonsignificant",
+Jowett "guardhouses", "taxpayers": about 60 places). Printer's slips kept in Bouchier ("rectlinear", "invarably", "specificially"), Wallace ("sensient") and Taylor ("eveidnt").
+
 ## Listed, but the print has them: left alone
 
 - **GA** 743a35, 748b16, 756a23, 757b13, 758a3, 758b26, 758b32, 759b34, 762b15, 762b21, 767a30 ("medical condition"), 771b1, 780a5, 781a35, 783b21 ("this phenomena"), 788b14 ("found").
@@ -59,7 +82,7 @@ text as it stood before the mends was compared word by word with two scans of ea
 ## Slips of the print where our copy already reads better: left alone
 
 Pol. 1328b25 (print "ought to share is every sort"), Pol. 1274a25 ("the first people who"), Meta. 1057a1 ("for if is fewer"), Phys. 219a20 ("in motion identical"), Phys. 234a5 ("is such that that there").
-The print's own, and ours too: Bouchier APo. I.6 no stop after "premises"; MM II.11 "the way, For"; Prob. VI.4 and XVI.13 no closing stop; Rh. Al. 5 "possible,it".
+The print's own, and ours too: Bouchier APo. I.6 no stop after "premises"; MM II.11 "the way, For"; Prob. VI.4 no closing stop.
 
 ## Open: what to look up
 
@@ -115,16 +138,18 @@ Ellis's were not dashes. His print has a semicolon or colon in those places (18 
 - Gloss maps, per-book maps and anchors were moved by the tools in `../apply/`; every anchor phrase found once before is still found once. SE's `paragraphs.yaml` is gone: with its full stop back, the source gives that paragraph.
 - Level columns: `level.py`, run once from main's files (`level-shift.json` has the runs). If a later branch changes `pipeline/data/level`, start from its files and run it once. `--check` fails until it is done.
 - Word links (not on the site) are not moved; `level-shift.json` is what they need.
-- **The audits' proposed files** quote 39 phrases that these changes touch, and must be re-read there (`audit_phrases.py` lists them):
+- **The audits' proposed files** quote 49 phrases that these changes touch, and must be re-read there (`audit_phrases.py` lists them; it reads the branches as they were on 24 December):
 
-- pol-ellis: 1252b15, 1272a10, 1272a35, 1299b35
+- pol-ellis: 1252b15, 1272a10, 1272a35, 1274a20, 1299b35, 1303a5
 - pol-jowett: 1263a20, 1269b15, 1272b30, 1273b1, 1275b25, 1284b10, 1293b30, 1307b35, 1336b1
 - ga-platt: 718a20, 754a10, 780a30, 783a15
 - ha-thompson: 493b5, 506b15, 510a35, 527a5, 579a25, 620b10
-- meta-ross: 1012b35, 1048a1, 1080a1, 1084a25
-- phys-hardie: 220a1, 238a20
+- oec-forster: 1345a5, 1351b15
+- prob-forster: 898a1, 941a10
+- meta-ross: 1012b35, 1048a1, 1051b1, 1080a1, 1084a25
+- phys-hardie: 197a15, 220a1, 238a20
 - gc-joachim: 321a1, 328a20, 331a7, 336b20
-- rhet-roberts: 1406b5
+- rhet-roberts: 1405a1, 1406b5, 1410a30
 - ia-farquharson: 708b30
 - insomn-beare: 459a15
 - ma-farquharson: 702b10
@@ -132,11 +157,11 @@ Ellis's were not dashes. His print has a semicolon or colon in those places (18 
 
 ## Checks
 
-- The new parse is the old one with exactly the 357 recorded changes (`../apply/verify.py`).
+- The new parse is the old one with exactly the 416 recorded changes (`../apply/verify.py`).
 - Pipeline tests 4,776 passed. Scripts 321 passed. App 255 passed, 1 failed; shared 2,205 passed, 4 failed: all five want the whole built corpus or `/private/tmp` (HANDOFF-ENGLISH 8). Two timing tests failed under load and pass alone.
 - The 26 works touched were built before and after (`check_build.py`): 1.84 million English words, 34,791 markers, Greek and all else the same. The full site and link gate were not run.
 - Three placed numbers changed because the column starts are estimates that snap to a full stop: APr. 54a35 now stands on its phrase; **APo. 83b5 lost its place and is estimated** (the false stop we removed had held it); Phys. 226b35, never on its phrase, fell on another sentence. The audits' own column starts cure all three.
 
 ## Files
 
-`fulldiff.py` (words and stops against a scan), `level.py`, `check_build.py`, `audit_phrases.py`, `changes.tsv`, `level-shift.json`.
+`fulldiff.py` (words and stops against a scan; blind to losses over 60 words), `lost.py` (losses of any length), `level.py`, `check_build.py`, `audit_phrases.py`, `changes.tsv`, `level-shift.json`.
