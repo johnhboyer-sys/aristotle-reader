@@ -1,0 +1,434 @@
+[
+ {
+  "n": "930a10",
+  "i": 60,
+  "w": "they are eaten first owing",
+  "rule": "R6",
+  "why": "πρῶτα = first; 'they are eaten' has no Greek of its own and opens the clause",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "930b10",
+  "i": 60,
+  "w": "and is divided up into",
+  "rule": "R7",
+  "why": "from 'takes': own 2 (takes effect), earlier 4 (at many different points = πολλῶν): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "931a25",
+  "i": 25,
+  "w": "absorbent It therefore by its",
+  "rule": "R2",
+  "why": "ὁλκόν = absorbent; 'both hot and' is the line before's",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "934a10",
+  "i": 127,
+  "w": "passing through easily owing to",
+  "rule": "R1",
+  "why": "διαδῦνον = passing through, opens the clause; own 2, earlier 1 (easily): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "934b30",
+  "i": 101,
+  "w": "and of drinking water is",
+  "rule": "R7",
+  "why": "from 'on the surface' (94): own 3, earlier 4 (both of the sea = καὶ τῆς θαλάττης): moves",
+  "settled": true,
+  "better": {
+   "i": 94,
+   "w": "on the surface both of",
+   "why": "ἀπὸ τῶν ἐπιπολῆς, the line's opening, is plain here; at 101 most of the line's English lies before its number"
+  },
+  "r3": null
+ },
+ {
+  "n": "934b35",
+  "i": 150,
+  "w": "stones and earth are formed",
+  "rule": "R1",
+  "why": "λίθους = stones, third word; own 7, earlier 6 (from the drying, of fresh water): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "935b15",
+  "i": 166,
+  "w": "finds another way higher up",
+  "rule": "R1",
+  "why": "ἄλλην ὁδὸν ζητεῖν = finds another way",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "936a35",
+  "i": 50,
+  "w": "by the water Wherefore also",
+  "rule": "R7",
+  "why": "from 'heat' (37): own 4 (heat, in the bottom), earlier 6 (as it is engendered, is extinguished), 'of the vessel' supplied: moves",
+  "settled": true,
+  "better": {
+   "i": 42,
+   "w": "in the bottom of the",
+   "why": "ἐν τῷ πυθμένι ὑπὸ τοῦ ὕδατος runs on from here; at 50 most of the line's English lies before its number"
+  },
+  "r3": null
+ },
+ {
+  "n": "937a30",
+  "i": 65,
+  "w": "for it encloses the heat",
+  "rule": "R6",
+  "why": "τὸ θερμόν = the heat; for = γάρ, own 1, earlier 1 (encloses): moves back",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "937b20",
+  "i": 103,
+  "w": "the heat in the earth",
+  "rule": "R1",
+  "why": "ἡ θερμότης = the heat; own 5, earlier 5 (for a different reason prevailed): tie, stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "938a5",
+  "i": 87,
+  "w": "give forth wind in unusually",
+  "rule": "R1",
+  "why": "πνεῦμα ἀφιᾶσιν = give forth wind; 'or' is the line before's ἤ",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "938a10",
+  "i": 150,
+  "w": "the aperture into an empty",
+  "rule": "R5",
+  "why": "four closing words, 10 words of the line before follow; 103 + round(31/35 × 53)",
+  "settled": true,
+  "better": {
+   "i": 156,
+   "w": "for it is by a",
+   "why": "150 falls inside κατὰ τὸ στόμιον of the line before; καὶ γὰρ ἡ μύκησις, this line's new sentence, opens at 156"
+  },
+  "r3": null
+ },
+ {
+  "n": "938a25",
+  "i": 28,
+  "w": "when it either has the",
+  "rule": "R7",
+  "why": "from 'most' (25): own 1, earlier 2 (at rest = ἕστηκε): moves to ὅταν κρατῇ",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "938a30",
+  "i": 105,
+  "w": "at sunset dies down when",
+  "rule": "R1",
+  "why": "ἀπὸ δυσμῶν = at sunset; own 2, earlier 2 (dies down): tie, stays; R6 fails, 'that which' outnumbers 'and'",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "938b15",
+  "i": 18,
+  "w": "holds the liquid and the",
+  "rule": "R1",
+  "why": "τὸ ὑγρὸν δέχεται = holds the liquid; ὁ πίθος is only the fourth word",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "938b30",
+  "i": 217,
+  "w": "saturated if the process takes",
+  "rule": "R7",
+  "why": "σάττεται = becomes saturated; own 1 (becomes), earlier 2 (more thoroughly = μᾶλλον): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "939a30",
+  "i": 11,
+  "w": "For water even when it",
+  "rule": "R6",
+  "why": "from 'when it is transformed' (14): For = γάρ, own 1, earlier 1 (even = καί): moves back",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "940a30",
+  "i": 175,
+  "w": "wind to its source because",
+  "rule": "R1",
+  "why": "πνεύματος = wind; 'of the' is τοῦ of the line before; 'to its source' is supplied",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "941b25",
+  "i": 11,
+  "w": "and why is there then",
+  "rule": "R1",
+  "why": "καὶ ἀκαιρίαι = and why is there such variability",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "942a35",
+  "i": 15,
+  "w": "but when it is strong",
+  "rule": "R1",
+  "why": "ὅταν δὲ μέγας = but when it is strong",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "943a10",
+  "i": 78,
+  "w": "from the quarter from which",
+  "rule": "R4",
+  "why": "καὶ οἱ ἄλλοι πάντες comes after ὅθεν πνέουσιν; 57 + round(11/18 × 35)",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "943a15",
+  "i": 159,
+  "w": "air like water cools most",
+  "rule": "R1",
+  "why": "ὁ ἀήρ = air; 'that' is διότι of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "943a35",
+  "i": 34,
+  "w": "drive forward the clouds from",
+  "rule": "R2",
+  "why": "ἀναστέλλουσιν = drive forward; own 5 (with from the quarter = ἐνταῦθα), earlier 4 (from which they blow): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "943b5",
+  "i": 12,
+  "w": "from rivers but not from",
+  "rule": "R5",
+  "why": "four closing words, 8 words of the line before follow; round(9/14 × 19)",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "943b30",
+  "i": 118,
+  "w": "North wind for the west",
+  "rule": "R7",
+  "why": "from 'blowing' (114): own 1, earlier 3 (therefore after the = μετὰ οὖν τὸν): moves to βορέαν",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "944b15",
+  "i": 134,
+  "w": "one year are so it",
+  "rule": "R7",
+  "why": "from 'sacrificing' (131; persons = οἱ): own 1, earlier 2 (leave there): moves to προτέρῳ ἔτει",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "946a25",
+  "i": 105,
+  "w": "have to wait for its",
+  "rule": "R1",
+  "why": "ὑπομένει = have to wait; own 7, earlier 1 (as; the rest supplied): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "946b1",
+  "i": 72,
+  "w": "during the night is full",
+  "rule": "R1",
+  "why": "ἐν τῇ νυκτὶ = during the night; R3's word is inside 'full of moisture', κάθυγρον of the line before",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 77,
+   "w": "of moisture is dissolved and"
+  }
+ },
+ {
+  "n": "946b30",
+  "i": 137,
+  "w": "constituting as it does the",
+  "rule": "R6",
+  "why": "ἔχων = constituting as it does, opens the clause of 'end' (142); own 5, earlier 4 (the, of some winds): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "947b1",
+  "i": 98,
+  "w": "the spider being an animal",
+  "rule": "R3",
+  "why": "0/3: start of the English of δύσριγον γὰρ τόδε",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "947b5",
+  "i": 15,
+  "w": "regions but outside them bring",
+  "rule": "R7",
+  "why": "from 'cause clouds' (10): own 2, earlier 3 (in the cold = ἐν τοῖς ψυχροῖς): moves to τόποις",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "948b30",
+  "i": 145,
+  "w": "straightway and without thought of",
+  "rule": "R4",
+  "why": "λογισμοῦ χρώμεθα comes after 'just as the other animals'; 109 + round(18/25 × 50)",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "950a5",
+  "i": 71,
+  "w": "never extended to the pleasures",
+  "rule": "R1",
+  "why": "οὐκέτι = never; own 1, earlier 6 (to the pleasures of sight and), but only 'hearing' would follow: stays",
+  "settled": true,
+  "better": {
+   "i": 79,
+   "w": "hearing Is it because the",
+   "why": "ἀκοήν, the line's first word, is 'hearing', and ἢ διὰ τὸ follows at once; the words before it are the line before's"
+  },
+  "r3": null
+ },
+ {
+  "n": "950a30",
+  "i": 36,
+  "w": "does wrong to a friend",
+  "rule": "R7",
+  "why": "from 'who robs' (30): own 2, earlier 3 (of a deposit = τὴν παρακαταθήκην): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "950b25",
+  "i": 42,
+  "w": "nor would one who has",
+  "rule": "R7",
+  "why": "from 'divulge' (39): own 1, earlier 2 (a secret = τὸ ἀπόρρητον): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "951a30",
+  "i": 140,
+  "w": "recognizing that the defendant has",
+  "rule": "R4",
+  "why": "κατὰ πάντα ταῦτα comes after the line's other English; 137 + round(2/19 × 28)",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "951b25",
+  "i": 600,
+  "w": "consider that he ought to",
+  "rule": "R4",
+  "why": "δι' ἀμφότερα comes after the clause's other English; 590 + round(6/12 × 20)",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "952a5",
+  "i": 820,
+  "w": "or by some other chance",
+  "rule": "R5",
+  "why": "four closing words, 10 words of the line before follow; 788 + round(24/28 × 37)",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "952b5",
+  "i": 346,
+  "w": "it is obvious that all",
+  "rule": "R1",
+  "why": "καταφανεῖς γίνονται = it is obvious; earlier words are more, but only 'to come' would follow: stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "952b20",
+  "i": 569,
+  "w": "has fixed heavier penalties for",
+  "rule": "R1",
+  "why": "μείζοσι ζημίαις ἐκόλασε = has fixed heavier penalties; own 4, earlier 3 (for such thieves): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "953a1",
+  "i": 34,
+  "w": "plaintiff and in a position",
+  "rule": "R7",
+  "why": "διώκοντος = plaintiff; from 'has remained unaffected' own 3, earlier 4 (by the, of the = ὑπὸ τοῦ), where R3's word falls: moves",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 31,
+   "w": "action of the plaintiff and"
+  }
+ }
+]

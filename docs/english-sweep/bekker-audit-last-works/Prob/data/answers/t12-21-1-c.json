@@ -1,0 +1,418 @@
+[
+ {
+  "n": "906a35",
+  "i": 72,
+  "w": "For close at hand it",
+  "rule": "R6",
+  "why": "οὔπω πολύ = has not yet gained strength; the clause opens with this line's γάρ, and close at hand gives its μέν",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "907b30",
+  "i": 48,
+  "w": "no longer perceives the odour",
+  "rule": "R1",
+  "why": "οὐκέθ' = no longer; own 3 (no longer perceives), earlier 3 (the, inside the), odour and mouth supplied: stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "908b30",
+  "i": 4,
+  "w": "the odour of the breath",
+  "rule": "R1",
+  "why": "ἡ ὀσμὴ τοῦ πνεύματος, only βαρυτέρα comes late; R7: own 5, earlier 11, but fewer than three own words would follow: stays",
+  "settled": true,
+  "better": {
+   "i": 20,
+   "w": "oppressive Is it because",
+   "why": "βαρυτέρα, the line's first word; the words from 9 to 18 are nearly all the line before's"
+  },
+  "r3": null
+ },
+ {
+  "n": "909b10",
+  "i": 8,
+  "w": "and those who dwell in",
+  "rule": "R6",
+  "why": "ἐν τοῖς ψυχροῖς = in cold districts; clause opens with δέ = and; own 1, other 1 (those), who dwell supplied: moves back",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "910b15",
+  "i": 61,
+  "w": "by which I mean the",
+  "rule": "R7",
+  "why": "διαιροῦσα = which divides; own 2 (it supplied), earlier 3 (at its joints): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "910b30",
+  "i": 88,
+  "w": "chance that all men invariably",
+  "rule": "R1",
+  "why": "τύχης = chance; the result of is ἀπό of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "911a1",
+  "i": 221,
+  "w": "they count all other things",
+  "rule": "R7",
+  "why": "ἀριθμοῦ = numbers; own 1, earlier 3 (proper to man = τοῦ οἰκείου): moves to the line's own clause; R3's word is inside that phrase",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 218,
+   "w": "proper to man they count"
+  }
+ },
+ {
+  "n": "911a15",
+  "i": 11,
+  "w": "yet the increase and decrease",
+  "rule": "R6",
+  "why": "ἡ αὐτὴ αὔξησις; clause is this line's; own 12, earlier 6 (in any equal period of time): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "911b30",
+  "i": 371,
+  "w": "not on its breadth For",
+  "rule": "R5",
+  "why": "αἱ ὄψεις προσπίπτωσιν: three closing words, over 8 words of the line before follow; 346 + round(19/22 x 29)",
+  "settled": true,
+  "better": {
+   "i": 375,
+   "w": "For when the circumference is",
+   "why": "not on its breadth is the line before's; the line's next sentence, ἐγγὺς μὲν γάρ, opens here"
+  },
+  "r3": null
+ },
+ {
+  "n": "912a30",
+  "i": 29,
+  "w": "to be equidistant when they",
+  "rule": "R4",
+  "why": "πλεῖον ἢ ἔλαττον ἀφέστηκεν comes after seem to be equidistant; 17 + round(8/15 x 22)",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "912a40",
+  "i": 81,
+  "w": "and two positions of the",
+  "rule": "R1",
+  "why": "καὶ οὗ τὸ Δ; own 3 (and, two positions), earlier 3 (of the sun): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "912b25",
+  "i": 209,
+  "w": "but it sheds its light",
+  "rule": "R7",
+  "why": "ἄκρων αὐγὰς εἶναι; own 3 (rays, extremities, are), earlier 4 (from its, not clear-cut): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "913a20",
+  "i": 12,
+  "w": "and if they are placed",
+  "rule": "R7",
+  "why": "own 1 (water; in is ἐν of the line before), earlier 2 (are white): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "914b20",
+  "i": 126,
+  "w": "the air preserving its straight",
+  "rule": "R6",
+  "why": "ἐπ' εὐθείας μένων = preserving its straight course; the air supplied; own 10, earlier 9 (through the holes ... in the water, which are supplied): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "915a1",
+  "i": 404,
+  "w": "air outside the water-clock which",
+  "rule": "R1",
+  "why": "τῆς κλεψύδρας ἀέρα; R3's word is in forcing its way through, βιαζόμενον τόν of the line before",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 401,
+   "w": "way through the air outside"
+  }
+ },
+ {
+  "n": "915b15",
+  "i": 138,
+  "w": "while the farther side would",
+  "rule": "R7",
+  "why": "ἐκινήθη = have moved; own 3, earlier 12 (so as to occupy ... away from him): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "915b30",
+  "i": 189,
+  "w": "moving",
+  "rule": "R1",
+  "why": "not translated: the packet's English breaks off at the moving, so the last word is given",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "915b35",
+  "i": 189,
+  "w": "moving",
+  "rule": "R1",
+  "why": "not translated: the packet's English breaks off before this line, so the last word is given",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "916a35",
+  "i": 235,
+  "w": "link together the beginning to",
+  "rule": "R1",
+  "why": "ἀρχὴν τῷ τέλει προσάψαι = link together the beginning to the end",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "917a5",
+  "i": 38,
+  "w": "that such and such a",
+  "rule": "R1",
+  "why": "ὅτι τύραννος = that such and such a person is a tyrant; the subject is repeated because this line's Greek asks for it",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "917b15",
+  "i": 32,
+  "w": "in events which we discredit",
+  "rule": "R1",
+  "why": "ἐφ' οἷς ἀπιστοῦμεν; no punctuation for R6",
+  "settled": true,
+  "better": {
+   "i": 28,
+   "w": "and take no pleasure in",
+   "why": "δέ and οὐχ ἡδόμεθα are this line's too, and come first"
+  },
+  "r3": null
+ },
+ {
+  "n": "917b25",
+  "i": 81,
+  "w": "that described by a line",
+  "rule": "R7",
+  "why": "τι γράφει = describes a circle; own 3, earlier 4 (not double but quadruple): moves",
+  "settled": true,
+  "better": {
+   "i": 89,
+   "w": "so collective actions have greater",
+   "why": "οὕτω opens the line's own clause; the words between only fill out the comparison"
+  },
+  "r3": null
+ },
+ {
+  "n": "918a1",
+  "i": 78,
+  "w": "to it according to one’s",
+  "rule": "R1",
+  "why": "τῷ ἤθει πρὸς τὴν βούλησιν = to it according to one's purpose; under conditions most akin is the line before's",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 74,
+   "w": "under conditions most akin to"
+  }
+ },
+ {
+  "n": "918b35",
+  "i": 24,
+  "w": "as the other symphonic’ note",
+  "rule": "R7",
+  "why": "ἡ σύμφωνος = one symphonic note; own 3, earlier 4 (is not the same): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "919a15",
+  "i": 23,
+  "w": "unmusical effect is produced not",
+  "rule": "R4",
+  "why": "κατὰ τὸν τῆς μέσης comes after λυπεῖ καὶ φαίνεται; 20/36 of words 0-41",
+  "settled": true,
+  "better": {
+   "i": 17,
+   "w": "the ear is offended and",
+   "why": "clause start and λυπεῖ, this line's; unmusical is the next line's ἀνάρμοστον"
+  },
+  "r3": null
+ },
+ {
+  "n": "919a30",
+  "i": 15,
+  "w": "if they sing out of",
+  "rule": "R1",
+  "why": "ἐὰν ἀπᾴδωσι; only ᾀδόντων comes late",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "919b30",
+  "i": 66,
+  "w": "for such movement exists also",
+  "rule": "R6",
+  "why": "clause opens with γάρ = for; own 2 (for, exists), other 2 (such movement): moves back",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "920b35",
+  "i": 72,
+  "w": "ordered movement is naturally more",
+  "rule": "R1",
+  "why": "τεταγμένη κίνησις; for is the line before's; own 3, earlier 2 (more akin): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "921a25",
+  "i": 225,
+  "w": "that they carry out one",
+  "rule": "R1",
+  "why": "γίνεσθαι = that they carry out; own 3, earlier 3 (one common task): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "921b10",
+  "i": 120,
+  "w": "which are at an interval",
+  "rule": "R1",
+  "why": "δὶς διὰ πασῶν διάλειμμα ἔχοντες",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "922a25",
+  "i": 51,
+  "w": "that which lies between the",
+  "rule": "R6",
+  "why": "νευόντων = verge; clause opens with ἀνὰ μέσον ὄν = that which lies between; own 4, other at most 3",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "922a30",
+  "i": 126,
+  "w": "as has been shown the",
+  "rule": "R1",
+  "why": "ἦν = as has been shown, before μέσον",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "922b25",
+  "i": 208,
+  "w": "we are active and action",
+  "rule": "R7",
+  "why": "own 3 (and Hypophrygian modes), earlier 4 (on the other hand): moves",
+  "settled": true,
+  "better": {
+   "i": 201,
+   "w": "and Hypophrygian modes on the",
+   "why": "the line's first words stand here; on the other hand is only the particle δέ"
+  },
+  "r3": null
+ },
+ {
+  "n": "922b30",
+  "i": 26,
+  "w": "nature soft and tranquil but",
+  "rule": "R7",
+  "why": "from is (ἐστι): own 1, earlier 3 (in its own): moves to nature = φύσει",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "927a5",
+  "i": 23,
+  "w": "by the fact that they",
+  "rule": "R1",
+  "why": "ὅτι = by the fact that; is proved is σημεῖον of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "927b1",
+  "i": 68,
+  "w": "by the salt and it",
+  "rule": "R7",
+  "why": "τὸ ὑγρόν = the moisture; own 2, earlier 6 (is taken up and dried up): moves to ὑπ' αὐτῶν; R3's word is ξηραίνεται of the line before",
+  "settled": true,
+  "better": null,
+  "r3": {
+   "i": 65,
+   "w": "and dried up by the"
+  }
+ },
+ {
+  "n": "928a25",
+  "i": 186,
+  "w": "their mixing resembles the process",
+  "rule": "R1",
+  "why": "ἡ μῖξις αὐτῶν; own 3, earlier 3 (the, of dyeing), process supplied: stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "928b20",
+  "i": 326,
+  "w": "but they only appear so",
+  "rule": "R6",
+  "why": "ὀλίγον δὲ χρόνον = but only for a short time; appear so is repeated because this line's Greek asks for it",
+  "settled": true,
+  "better": null,
+  "r3": null
+ }
+]

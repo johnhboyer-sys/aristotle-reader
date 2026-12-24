@@ -70,5 +70,52 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Prob 924b6, 924b11, 930a1 | "pumpkinplant", "gourdseeds", "wheatenflour" |  | words run together, or hyphens lost |
 | Prob 904a31 (11.45) | "and vice versa" | κάτωθεν δὲ ἄνω προσπεσοῦσα ἀνεκλάσθη κάτω | a shortening; perhaps the translator's own |
 | Prob 900a4 (11.10) | "than hot water poured from the same vessel" |  | no Greek for these words; perhaps the translator's own |
+| Prob 915b30–35 (16.13) | ends at "it stops alike the moving" | καὶ τὴν φορὰν αὐτοῦ … (to the chapter's end) | **the end of the chapter is missing from the English, in mid-sentence** |
+| Prob 919b34 (19.27) | "for 'symphony' does possess moral character" | ἡ συμφωνία οὐκ ἔχει ἦθος | "not" lost |
+| Prob 918a6 (19.5) | "is it because it is less pleasant to learn?" | ἢ ὅτι ἡδὺ τὸ μανθάνειν | "less" has no Greek; perhaps another reading |
+| Prob 918a17 (19.7) | "better than (nete for the high note" |  | the bracket stands one word early |
+| Prob 918a26 (19.9) | "accompanied y a flute" |  | "by", a letter lost |
+| Prob 918a38 (19.12) | "omits paranete" | παραμέσην | perhaps another reading |
+| Prob 918a1 (19.4) | "For one must … with a consciousness" | δεῖ γὰρ μετὰ συννοίας καὶ καταστάσεως | an ellipsis in the English; perhaps the translator's mark of a gap |
+| Prob 919b1 (19.23) | "Why is hypate double nete?" | διπλασία ἡ νήτη τῆς ὑπάτης | the reverse of the Greek; perhaps the translator's reading |
+| Prob 920b27 (19.37) | (nothing) | διὸ τὸ ὀξὺ δυνάμεως σημεῖον | no English for these words |
+| Prob 921b15 (19.42) | "hypate seems to respond" | μόνη | no English for this word |
+| Prob 934a39 (23.27) | (nothing) | πότερον ὅτι μᾶλλον ἔχει γῆν ὁ γλυκύς; | no English for this question |
+| Prob 931b13 (23.3) | "it pushes up the water from below" | ὠθεῖ γὰρ κάτω τὸ ὕδωρ ἄνωθεν | the reverse of the Greek; perhaps another reading |
+| Prob 935b34 (23.40) | "the Lake of Paesus" | Πᾶσα λίμνη | perhaps another reading |
+| Prob 936a31 (24.4) | "and so does not prevent the process of melting" | οὕτω λύει | perhaps another reading |
+| Prob 936a36 (24.5) | "if any liquid is added to them" | ἂν μὴ ψόφος ἐμπέσῃ | perhaps another reading |
+| Prob 934a2 (23.22) | "by moisture or heat" | ὑπὸ τοῦ ὑγροῦ θερμοῦ | no "or" in the Greek; perhaps another reading |
+| Prob 932a32 (23.6) | "the sight cannot penetrate quickly through fresh water and is refracted … but is not refracted from the sea" | διέρχεται ταχύ … καὶ οὐκ ἀνακλᾶται | the reverse of the Greek; perhaps another reading |
+| Prob 936b2 (24.6) | "just as hot in winter as in summer" | ἢ τοῦ ψύχους | perhaps another reading |
+| Prob 939b31 | "Now earth and water can become hot and cold" | γῆ δὲ καὶ ὕδωρ καὶ ἀήρ | no English for "air" |
+| Prob 939b3 | "sets it in motion -rushes upwards" |  | a stray hyphen |
+| Prob 941a10 | "because beginning of the process has already been made" |  | "the" or "a" lost before "beginning" |
+| Prob 944a23 | "the East wind get its name" |  | "gets", a letter lost |
+| Prob 944b33 | "blows immediately in one part of the world" | παρ' ἡμῖν | "one" perhaps for "our" |
+| Prob 941a9 | "thicker than the storm" | παχύτατον … τὸν περὶ τὴν γῆν ἀέρα τοῦ χειμῶνος | perhaps another reading |
+| Prob 941a31 | "blow as much on winter nights" | ἧττον | the Greek has "less"; perhaps another reading |
+| Prob 941b12 | "cannot change into the winds on its right" |  | the Greek has no "not"; perhaps another reading |
+| Prob 928a30 | "Twice-baked bread then undergoes this same process" | ὑγρότατον οὖν τοῦτο | no English for these words |
+| Prob 929b20 | "becoming breath" | οὐ πνεῦμα γινόμενον | the Greek has "not"; perhaps lost or another reading |
+| Prob 927b34 | "of even texture" | διὰ τὸ ἀραιὸν εἶναι | the Greek has "porous"; perhaps another reading |
+| Prob 949b30 (28.5) | "because the heat whereby we live requires moisture more?" | τὸ ξηρὸν | no English for "than the dry"; perhaps lost |
+| Prob 950a12 (28.7) | "the lion rejoices" | ὁ ὁρῶν | the translator seems to have read λέων |
+| Prob 959b34 (31.24) | (nothing) | εἶτα εἰς τὸ δεξιὸν μᾶλλον ἀποτελεῖν δύναται, τοῦ ἀριστεροῦ δυναμένου καὶ καθ' αὑτό | **no English for the chapter's last clause** |
+| Prob 958a12 (31.7) | "their gaze is quite mobile" | μάλιστα ἀκίνητοι | "immobile"; perhaps letters lost |
+| Prob 954a7, 954a10 (30.1) | "thin" | σκληροί | the Greek has "hard"; perhaps another reading |
+| Prob 954b18 (30.1) | "those usually called superficial feelings" | τὰ παλαιὰ λεχθέντα | perhaps another reading |
+| Prob 941a38 (26.12) | "since the sun is not far away" | τοῦ ἡλίου πόρρω ὄντος | the Greek has no "not"; perhaps another reading |
+| Prob 945b14 (26.48) | "This can be seen in the mouth" | ὥσπερ καὶ ἐπὶ τοῦ σώματος | the translator seems to have read στόματος |
+| Prob 947a11, 951b7, 952a14, 952a37 | (the Greek) | ἀλεεινὸ, δινότερον, ὂν ἀδικοῦσιν, ἡματρηκότι | slips in the Greek text itself: ἀλεεινὸν, δεινότερον, ὃν, ἡμαρτηκότι expected |
+| RhetAl 1427b22 | "in making some statement now, he is speaking in contradiction of his former words" | ἢ εἴ τι εἴποι ἐναντίον τοῖς λεγομένοις ἢ τοῖς πρότερον εἰρημένοις | no English for this clause (the Greek marks it as corrupt) |
+| RhetAl 1427b25 | "any intention which contradicts his former words" | προῃρημένοις | the Greek has "former intentions"; perhaps another reading |
+| RhetAl 1427a3 | "if possible,it must" |  | a space lost after the comma |
+| RhetAl 1422a22 | "honourable, easy, practicable, and necessary" | καὶ τὰ ἡδέα | no English for "pleasant" |
+| RhetAl 1424a33 | "the property of deceased persons" | λειτουργησάντων | the translator seems to have read τελευτησάντων |
+| Prob 966b35 (38.3) | "makes men pale skinned … ruddy" | εὔχρους ποιεῖ … ἄχρους | the two colours are swapped in the question |
+| Prob 962a38 (33.9) | "reveredassacred" |  | three words run together |
+| Prob 965a28 (35.8) | "an extraordinarily pleasant sensation is caused" | ἡ μὲν ἡδονὴ θερμασία τίς ἐστιν | "pleasure is a kind of heating" has no English of its own |
+| Prob 960b37 (32.6) | "if these parts are filled up, a man becomes deaf" | ἀναπηροῦνται καὶ γίνονται ἐνεοί | perhaps another reading |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).
