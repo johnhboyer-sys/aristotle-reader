@@ -104,12 +104,30 @@ All 43 proposed files were built together on 2026-12-24 with `anchor_cuts: true`
 | Ethics, Ross and Ostwald | 1139a1 cannot be a break, because of VI.2. The trial left out 1139a1-15, in Peters too |
 | Rhetoric, both | Need the new book starts and the test edit above |
 
-## Chapters still out of place in the Greek
+## Chapter starts in the Greek
 
-Found while mending eight that opened a word out; none of these is mended.
+Ten were mended on 2026-12-24, each read on the page scans of Bekker's Berlin edition of 1831 (archive.org,
+b33521311_0001 and _0002): Politics V.11 (1313a18), VI.5 (1319b33), VIII.7 (1341b19); Rhetoric II.3 (1380a6); Generation of
+Animals I.21 (729a34); De mirabilibus 60, 118, 121 (834b35, 841b15, 842a11); Problems 19.19 (919a9); On the Heavens IV.6
+(313a14). A manifest names them under `chapters.starts`; On the Heavens has its place under `extra`.
 
-- One word late, because the division file drops the first word: Generation of Animals I.21 (729a34), De mirabilibus 60
-  (834b35), 118 (841b15) and 121 (842a11). Four words late: Problems 19.19 (919a9).
-- Lines early, because the opening was not matched and the Perseus line mark stands in: Politics V.11 (at 1313a15, opens
-  1313a18), VI.5 (1319b30, opens 1319b33) and VIII.7 (1341b15, opens 1341b19).
-- Rhetoric II.3 stands at 1380a10, in the middle of a sentence; it opens at 1380a6. Two words run together in the division file.
+Every chapter was then compared with the place where each translation with an anchors file opens it (3,283 openings, on the
+audits' places). These disagree by a line or more in the only such translation of their work. None is changed: the division is the
+edition's or the translator's own.
+
+| Chapter | Our Greek | The translation opens it at | Berlin 1831 |
+|---|---|---|---|
+| Eudemian Ethics II.9, III.2, IV.5, IV.6, IV.7, IV.8 (Solomon) | 1225a34, 1230a34, 1239b3, 1240a5, 1240b38, 1241a34 | 1225a36, 1230a36, 1239b6, 1240a8, 1241a1, 1241a35 | IV.5 with Solomon; the others not read |
+| Generation of Animals III.2, III.5 (Platt) | 752a9, 755a36 | 752a10, 755b1 | not read |
+| Parts of Animals III.11 (Ogle) | 673a32 | 673b4 | new paragraph at 673a32, no number seen |
+| History of Animals VIII.12 (Thompson) | 596b19 | 596b20 | not read |
+| Magna Moralia II.9 (Stock) | 1207b19 | 1207b20 | not read |
+| On Youth 4 (Ross) | 469a27 | 469a23 | new paragraph with ours |
+| On Sense 2 (Beare) | 437a19 | 437a18 | new paragraph with ours |
+| Metaphysics XII.2 (Ross) | 1069b7 | 1069b3 | 1069b7, with ours |
+| Economics II.2 (Forster) | 1346a32 | 1346a25 | no number seen at either |
+| Topics V.7 (Pickard-Cambridge) | 136b15 | 136b33 | new paragraph at both |
+| Topics VI.12 (Pickard-Cambridge) | 149a29 | 149a38 | with ours |
+
+In most of them the translator ends the chapter with the summary sentence ("So much then about ...") that opens ours. Where two
+or more translations have settled places, only Ethics VI.2 disagrees in all of them; it waits for John.
