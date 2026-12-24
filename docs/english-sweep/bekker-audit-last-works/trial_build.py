@@ -11,6 +11,9 @@ man = config.Manifest.load(f'manifests/{WK}.yaml'); spine = json.loads(Path(stag
 chs = stage1_chapters.extract_chapters_grc(spine, cc['grc_tei'], cc.get('chapter_subtype', 'chapter'), cc.get('book_subtype', 'book'), cc.get('chapter_marker', 'div'), cc.get('grc_book'), cc.get('extra'), cc.get('skip'))
 vb = {b['n'] for b in man.books}; chs = [c for c in chs if c['book'] in vb]; cfg = dict(man.data['english']['primary'])
 if MODE != 'live': cfg['anchors'] = str((HERE / WK / 'anchors-proposed.yaml').resolve()); cfg['anchor_cuts'] = '--no-cuts' not in sys.argv      # an absolute path wins over SOURCES_DIR
+import yaml
+mvf = HERE / WK / 'moved-lines.yaml'
+if MODE != 'live' and mvf.exists(): cfg['moved_lines'] = yaml.safe_load(mvf.read_text())['moved_lines']      # needs the pipeline of claude/ross-moved-lines
 cannot = []
 while True:         # a column start the code cannot cut at is taken out and named; the rest must stand
     try: en = stage1_archive.build_english(man, spine, chs, cfg); break
@@ -23,7 +26,7 @@ W = re.compile(r"[A-Za-z’'-]+"); words = sum(len(W.findall(c['text'])) for c i
 C = json.load(open(f'{R}/chapters.json'))['chapters']; allw = [w for c in C.values() for w in c['words']]; got = {}; k = 0; run = []
 for c in en['chunks']:
     st = [m.start() for m in W.finditer(c['text'])]
-    for t in c['bekker']: got[f"{c['column']}{t['n']}"] = (k + sum(s < t['offset'] for s in st), t['real'])
+    for t in c['bekker']: got[f"{t.get('column') or c['column']}{t['n'] % 1000}"] = (k + sum(s < t['offset'] for s in st), t['real'])
     k += len(st); run += W.findall(c['text'])
 print(WK, MODE, 'words', words, 'the site has', len(allw), 'same text', [w.lower() for w in run] == [w.lower() for w in allw], '; ticks', len(got), 'estimated', sum(not v[1] for v in got.values()))
 if MODE != 'live':

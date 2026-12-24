@@ -44,5 +44,31 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Prob 896a5 (10.45) | "sooner or later" | ἢ ἀρτίου, ἢ ποτὲ | perhaps another reading |
 | Prob 874a33 (3.22) | (nothing) | ταὐτὸ δ' ἐστὶ πρόβλημα | no English for these words |
 | Prob 874b11 (3.25) | "(Why is it that those who drink much unmixed wine fall asleep easily?)", and the opening "Why is it that sweet wine … And" |  | English with no Greek here; the opening repeats the question of 3.12 |
+| Prob 903b23 (11.35) | "the organs … are too slow" | βραχύτερα | the Greek has "shorter"; the translator seems to have read βραδύτερα |
+| Prob 903b26 (11.35) | "not so much to the mind" | οὐ τῷ οἴνῳ | the Greek has "wine"; the translator seems to have read τῷ νῷ |
+| Prob 904a1 | "the lower parts of the body become void" | τὰ ἄνω | the Greek has the upper parts; perhaps another reading |
+| Prob 905b40 | "through narrow passages" | διὰ τῶν στέρνων | the Greek has "chest"; the translator seems to have read στενῶν |
+| Prob 907a23 | "more a centuated" | μᾶλλον ἔχον τὰ κατὰ φύσιν | "accentuated", a letter lost |
+| Prob 910b14 | "at its joints? (by which I mean the angles) will be the diameter" | κατὰ τὰς συνθέσεις διαιροῦσα (λέγω δὲ τὰς γωνίας) διάμετρος ἔσται | a stray question mark in mid-sentence |
+| Prob 911a7 | "foursided" | τραπέζια | a hyphen lost |
+| Prob 912b14 | "crescentshaped" | μηνίσκοι | a hyphen lost |
+| Prob 907b13 | "a less strong odour" | θᾶττον … ὄζουσιν | perhaps another reading |
+| Prob 908b22 | "stagnation of fat" | τῆς ὑγρότητος | the Greek has moisture; perhaps another reading |
+| Prob 909a22 | "coldest season" | χώρᾳ | the Greek has "region"; the translator seems to have read ὥρᾳ |
+| Prob 910a9 | "not really hotter" | ξηρότερος | the Greek has "drier"; perhaps another reading |
+| Prob 911a24–31 | the letters ΘΛ, Λ, ΛΕ, ΛΘ | ΘΑ, τὸ Α, ΔΕ, ΔΘ | the diagram letters differ from the Greek |
+| Prob 912b1 | "the line ΔΕ" | τῆς ΓΕ | the diagram letters differ from the Greek |
+| Prob 926b25 (20.34) | "will take with alarm of what is offered them, whether liquid or solid, of those foods, the constriction" | μετὰ ταραχῆς τῶν βρωμάτων προσοίσονται τὸ διδόμενον | garbled syntax |
+| Prob 928b17 (21.13) | "but must be to their strength as what men eat is to theirs" | ἀνάλογον τὸ πλῆθος πρὸς τὴν ἰσχύν | awkward; perhaps words lost |
+| Prob 924a22 (20.12) | "tillage spoils them" | φέρει | the translator seems to have read φθείρει |
+| Prob 922b5 (19.47) | "omitted not nete" | ὑπάτην | the Greek has hypate; perhaps another reading |
+| Prob 922b21 (19.48) | "and most to the Mixolydian" | ἥκιστα δὲ … ἡ ὑποφρυγιστί | no Greek for the Mixolydian; perhaps another reading |
+| Prob 922a33 (19.45) | "dance more slowly" | ἄρχονται | the Greek has "begin"; the translator seems to have read ὀρχοῦνται |
+| Prob 927b15 (21.7) | "of wheaten-flour that which is ground first is whiter" | τῶν ἀλεύρων τὰ ἄλφιτα λαμπρότερα | repeats the question of 21.3 |
+| Prob 929b16 (21.22) | "in the Physics" | ἐν τοῖς Περσικοῖς | another reading (Φυσικοῖς) |
+| Prob 923b21 (20.9) | "windy and sunny localities" | προσηνέμοις καὶ ἑλώδεσι | the Greek has "marshy"; perhaps another reading |
+| Prob 924b6, 924b11, 930a1 | "pumpkinplant", "gourdseeds", "wheatenflour" |  | words run together, or hyphens lost |
+| Prob 904a31 (11.45) | "and vice versa" | κάτωθεν δὲ ἄνω προσπεσοῦσα ἀνεκλάσθη κάτω | a shortening; perhaps the translator's own |
+| Prob 900a4 (11.10) | "than hot water poured from the same vessel" |  | no Greek for these words; perhaps the translator's own |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).

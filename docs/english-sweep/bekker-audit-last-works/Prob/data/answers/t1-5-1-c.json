@@ -1,0 +1,422 @@
+[
+ {
+  "n": "859a1",
+  "i": 0,
+  "w": "Why is it that",
+  "rule": "R3",
+  "why": "not translated: the book heading has no English; the chapter's first word",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "859b20",
+  "i": 56,
+  "w": "they quickly become infected",
+  "rule": "R1",
+  "why": "ταχέως ἁλίσκονται = they quickly become infected; only γινομένης comes late; R7 fails, fewer than three own words follow the earlier line's",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "861a5",
+  "i": 53,
+  "w": "while others have not",
+  "rule": "R6",
+  "why": "αἱ δὲ οὔπω = while others have not yet",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "861b10",
+  "i": 116,
+  "w": "does so in the",
+  "rule": "R6",
+  "why": "τοῦ μετοπώρου ὅσον ἐκζεῖ = does so in the autumn; in the summer is the line before's",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "861b15",
+  "i": 171,
+  "w": "as I have said",
+  "rule": "R1",
+  "why": "καθάπερ εἴρηται; R7 own 7 (as I have said, the excretions, do), earlier 5 (in the upper parts, not): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "863b5",
+  "i": 84,
+  "w": "more serviceable because of",
+  "rule": "R1",
+  "why": "πρὸς κουφότητα χρησιμώτερα = more serviceable because of its lightness",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "864b30",
+  "i": 30,
+  "w": "heat the former by",
+  "rule": "R1",
+  "why": "θερμότητι = heat; external is ἀλλοτρίᾳ of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "865a10",
+  "i": 101,
+  "w": "are not purgative through",
+  "rule": "R5",
+  "why": "three closing words, 10 or more earlier words between; 88 + 6/9 of 20",
+  "settled": true,
+  "better": {
+   "i": 108,
+   "w": "for indeed many foods",
+   "why": "the fraction falls inside the line before's ὅσα μὴ clause; καὶ γὰρ τῆς τροφῆς πολλά starts here"
+  },
+  "r3": null
+ },
+ {
+  "n": "865a35",
+  "i": 39,
+  "w": "off a quantity of",
+  "rule": "R5",
+  "why": "three closing words, 9 earlier words between; 13 + 14/17 of 32",
+  "settled": true,
+  "better": {
+   "i": 45,
+   "w": "Is it better to",
+   "why": "the fraction splits \"draws off\", the line before's; πότερον δὲ τροφήν starts here"
+  },
+  "r3": null
+ },
+ {
+  "n": "866b10",
+  "i": 19,
+  "w": "but rather when it",
+  "rule": "R7",
+  "why": "own 3 (perspiration is caused), earlier 12 or more (neither when ... held in): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "867b35",
+  "i": 11,
+  "w": "though it is far",
+  "rule": "R2",
+  "why": "ὄν = though it is ... being; own 4, earlier 3 (far from, fleshy): stays; R5 fails",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "869a10",
+  "i": 22,
+  "w": "the heat on the",
+  "rule": "R1",
+  "why": "ἡ θερμότης comes first in the English of ὑγρὸν ξηραίνει ἡ θερμότης; own words outnumber in the face: stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "871b35",
+  "i": 40,
+  "w": "of cold and so",
+  "rule": "R7",
+  "why": "from forms (37): own 1 (forms), earlier 2 (a mass = πολύ): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "872a10",
+  "i": 17,
+  "w": "than when they are",
+  "rule": "R7",
+  "why": "from 10: own 3 (and bad water), earlier 4 (when they are drunk = μεθύοντες): moves",
+  "settled": true,
+  "better": {
+   "i": 10,
+   "w": "and bad water when",
+   "why": "the line plainly opens here, καὶ τὰ μοχθηρὰ ὕδατα, and the count is only 4 to 3"
+  },
+  "r3": null
+ },
+ {
+  "n": "873a35",
+  "i": 160,
+  "w": "supple and moist so",
+  "rule": "R1",
+  "why": "εὐκινήτους καὶ ὑγρούς; those who is τοὺς of the line before, and while (its δέ) bars R6",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "874a10",
+  "i": 74,
+  "w": "appears double if one",
+  "rule": "R4",
+  "why": "δύο φαίνεται comes after the same thing happens to those who are drunk; 60 + 8/14 of 24, which falls on φαίνεται itself",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "874a15",
+  "i": 165,
+  "w": "this near movement causes",
+  "rule": "R4",
+  "why": "διάστημα ἐπὶ τῷ ἄκρῳ comes after ποιεῖ ἡ ἐγγὺς αὕτη κίνησις; 148 + 10/19 of 34 = 166, taken one word back to the phrase's start",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "874a30",
+  "i": 29,
+  "w": "finds its way into",
+  "rule": "R1",
+  "why": "εἰσέρχεται; R7 own 3 (finds its way), earlier 3 (into more parts; of the body is supplied): tie, stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "874b25",
+  "i": 34,
+  "w": "that tremble Yet many",
+  "rule": "R1",
+  "why": "τρέμουσιν = that tremble; R5 fails, no earlier words between",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "875a1",
+  "i": 224,
+  "w": "place Thus there is",
+  "rule": "R3",
+  "why": "186 + 26/27 of 39; R1 with R7 gives 225, one word on, so the fraction stands",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "875a10",
+  "i": 355,
+  "w": "makes his hair bristle",
+  "rule": "R7",
+  "why": "own 2 (hot water), earlier 3 (over a person = προσχεομένοις): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "875a20",
+  "i": 487,
+  "w": "extinguishes or weakens our",
+  "rule": "R7",
+  "why": "own 3 (the heat being), earlier 4 (considerable, in the body): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "875a30",
+  "i": 20,
+  "w": "drunk and than the",
+  "rule": "R1",
+  "why": "μεθύοντος = drunk; than one who is more is τοῦ μᾶλλον of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "875a40",
+  "i": 194,
+  "w": "use his judgement aright",
+  "rule": "R1",
+  "why": "κρίνειν = use his judgement; not ... aright is κακῶς of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "875b15",
+  "i": 78,
+  "w": "for this disturbs the",
+  "rule": "R6",
+  "why": "clause opens with γάρ = for; own 1 (for), other 1 (disturbs), this supplied: moves back; R7 a tie, stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "876a25",
+  "i": 129,
+  "w": "wet their beds most",
+  "rule": "R1",
+  "why": "μάλιστα ἐνουροῦσιν; only ὕπνοις comes late; R7 fails, only asleep follows the earlier words",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "877a20",
+  "i": 53,
+  "w": "than all the other",
+  "rule": "R1",
+  "why": "ζῴων μάλιστα = than all the other animals; R5 fails, no earlier words between",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "877a25",
+  "i": 21,
+  "w": "yet semen is sometimes",
+  "rule": "R6",
+  "why": "R1 at by those who (26); clause opens with σπέρμα προέρχεται, own 3 (semen is emitted), other 1 (sometimes): moves back",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "878a25",
+  "i": 381,
+  "w": "that what is generated",
+  "rule": "R7",
+  "why": "from 369: own 5 (all such things are produced), earlier 7 (from corruption, is proved by the fact): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "878b25",
+  "i": 43,
+  "w": "congenital hair which does",
+  "rule": "R4",
+  "why": "γινομένου μὴ αὐξάνονται comes after all the congenital hair; 40 + 2/14 of 19",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "879a10",
+  "i": 80,
+  "w": "of nourishment though itself",
+  "rule": "R7",
+  "why": "own 1 (formed), earlier 4 (from a large amount = ἐκ πολλῆς): moves",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "879b10",
+  "i": 175,
+  "w": "the contraction of that",
+  "rule": "R1",
+  "why": "ἡ συναγωγή is the earliest English of ἐν τῇ συνουσίᾳ ἡ συναγωγή; what precedes is σημεῖον of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "880a5",
+  "i": 640,
+  "w": "occur in the case",
+  "rule": "R4",
+  "why": "ὢν καὶ μαλακός comes last; 634 + 4/12 of 18",
+  "settled": true,
+  "better": {
+   "i": 634,
+   "w": "All this is more",
+   "why": "the English sentence opens with this line's καὶ θᾶττον ἕκαστα τούτων συμβαίνει, which the fraction splits"
+  },
+  "r3": null
+ },
+ {
+  "n": "881a5",
+  "i": 10,
+  "w": "mixes water with the",
+  "rule": "R1",
+  "why": "ὕδωρ συμμίξας; R7 own 2, earlier 3 (with the oil), but only rubs oneself follows: stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "881a10",
+  "i": 71,
+  "w": "drying and hardening effect",
+  "rule": "R4",
+  "why": "πρὸς τοὺς κόπους ἀξύμφορον comes last; 51 + 19/30 of 32",
+  "settled": true,
+  "better": {
+   "i": 75,
+   "w": "and dryness and hardness",
+   "why": "the fraction falls in the line before's ξηραίνει καὶ σκληρύνει; this line's English begins here"
+  },
+  "r3": null
+ },
+ {
+  "n": "881a15",
+  "i": 37,
+  "w": "can be caused either",
+  "rule": "R1",
+  "why": "πάσχοι ἄν; R7 own 3, earlier 3 (by some external), either supplied: tie, stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "881b1",
+  "i": 16,
+  "w": "with a stone in",
+  "rule": "R3",
+  "why": "0 + 9/12 of 21; R1 with R7 gives 15 (own 1 casts, earlier 4 with the hand empty), one word off, so the fraction stands",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "883a10",
+  "i": 94,
+  "w": "breath is formed by",
+  "rule": "R1",
+  "why": "πνεῦμα γίνεται; only of moisture comes late; R7 fails, only two own words follow the separation and rarefaction",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "883a25",
+  "i": 54,
+  "w": "But one travels more",
+  "rule": "R7",
+  "why": "own 1 (rather), earlier 4 (in traversing uneven ground): moves to the next sentence",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "885a15",
+  "i": 7,
+  "w": "over uneven ground is",
+  "rule": "R1",
+  "why": "οἱ ἀνώμαλοι; R7 own 4 (over uneven ground is), earlier 2 (less fatiguing): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ }
+]
