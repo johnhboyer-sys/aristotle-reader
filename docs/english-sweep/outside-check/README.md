@@ -1,5 +1,8 @@
 # The outside check: the Bekker numbers read by models of other makers
 
+> **On hold, 2026-12-24: do not paste the prompt.** Rule 3 (column starts) has been dropped, so the prompt, the 30 or so column starts in the packet and their places in the key are out of date. The packet will be drawn again once the
+> column starts have been placed anew and rules 4 and 5 are answered. Ostwald and Rackham's Ethics (1926) may go into that draw: `manifests/EN.yaml` gives Ostwald as public domain by non-renewal, and Rackham as the site's main English.
+
 Every reader in the audits so far belongs to one maker's models. This packet puts 340 numbers before Grok and Codex. John pastes `prompts/bekker-numbers.txt` into each and brings the answer files back.
 
 - `read/`: the packet, 17 batches of 20. It holds no answer of ours. **Do not edit it by hand**: `draw.py` writes it.
