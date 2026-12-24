@@ -344,7 +344,10 @@ def extract_chapters_grc(spine: dict, grc_rel: str,
     the translation doesn't treat as its own chapter — e.g. Mechanica, where
     First1KGreek splits problem 8's answer into a spurious second div (n=8) and
     numbers problem 27's div (n=27) with an opening that won't text-align, so it
-    is skipped and re-pinned via `extra` at its authoritative Bekker start."""
+    is skipped and re-pinned via `extra` at its authoritative Bekker start.
+    An `extra` entry for a chapter the TEI has takes the place of the TEI's, and
+    may name the `word` of the line it opens on, as an explicit chapter may
+    (Ethics VI.2 opens at the seventh word of 1139a17)."""
     grc_path = SOURCES_DIR / grc_rel
     joined, owner, wstart, book_start = _spine_words(spine)
     spine_words = joined.split()
@@ -464,10 +467,18 @@ def extract_chapters_grc(spine: dict, grc_rel: str,
             column, line = m.group(1), m.group(2)
             if column not in cols:
                 print(f"  chapters: extra column {column} absent from spine")
-            chapters.append({
-                "book": int(e.get("book", 1)), "chapter": str(e["n"]),
-                "column": column, "line": line, "wordIndex": 0, "bookstart": False,
-            })
+            book, chap = int(e.get("book", 1)), str(e["n"])
+            entry = {"book": book, "chapter": chap,
+                     "column": column, "line": line, "wordIndex": 0, "bookstart": False}
+            if "word" in e:
+                word = e["word"]
+                if type(word) is not int or not any(
+                        o[0] == column and str(o[1]) == line and o[2] == word for o in owner):
+                    raise ValueError(f"chapters: extra {ref}: no word {word!r} in that line")
+                entry.update(wordIndex=word, wordAnchor=True)
+            chapters = [c for c in chapters
+                        if (c["book"], c["chapter"]) != (book, chap)]
+            chapters.append(entry)
         chapters.sort(key=lambda c: (c["book"], line_key(c["column"], int(c["line"])),
                                      c["wordIndex"]))
         for c in chapters:
