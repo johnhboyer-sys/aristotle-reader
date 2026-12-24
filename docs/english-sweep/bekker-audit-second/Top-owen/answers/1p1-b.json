@@ -1,0 +1,634 @@
+[
+ {
+  "n": "100a20",
+  "i": 22,
+  "w": "from probabilities, and",
+  "rule": "R1",
+  "why": "'from probabilities' is the line start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "100a25",
+  "i": 67,
+  "w": "A syllogism then",
+  "rule": "R1",
+  "why": "sentence opens the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "100a30",
+  "i": 128,
+  "w": "syllogism is that which",
+  "rule": "R1",
+  "why": "'dialectic' belongs to the line before; no earlier words follow",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "100b20",
+  "i": 157,
+  "w": "to investigate the",
+  "rule": "R1",
+  "why": "R7 own 4, earlier 2 (in scientific): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "100b25",
+  "i": 225,
+  "w": "and which appears to",
+  "rule": "R1",
+  "why": "καὶ ὁ begins at 'and which'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "100b30",
+  "i": 281,
+  "w": "of the false in",
+  "rule": "R4",
+  "why": "'even to those... small perception' follows 'in them is evident'; 8/20 of 272-294",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 284,
+   "w": "in them is evident",
+   "why": "the fraction falls in the next line's 'the nature of the false'"
+  }
+ },
+ {
+  "n": "101a1",
+  "i": 292,
+  "w": "have small perception. Let",
+  "rule": "R5",
+  "why": "three closing words with 11 words of line 100b30 before the next sentence: 17/20 of 272-294",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 280,
+   "w": "nature of the false",
+   "why": "the fraction falls in the previous line's English"
+  }
+ },
+ {
+  "n": "101a5",
+  "i": 335,
+  "w": "Besides all the above-named",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101a10",
+  "i": 387,
+  "w": "nor from the probable",
+  "rule": "R7",
+  "why": "R7 earlier 6 (neither; from the true and primary), own 5 (he who describes falsely, syllogizes): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101a15",
+  "i": 452,
+  "w": "as either by describing",
+  "rule": "R5",
+  "why": "one closing word with 13 words of the line before: next clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101a20",
+  "i": 508,
+  "w": "and those which shall",
+  "rule": "R1",
+  "why": "clause start renders καὶ τῶν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101a25",
+  "i": 566,
+  "w": "It will be consequent",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101a30",
+  "i": 611,
+  "w": "we shall be able",
+  "rule": "R6",
+  "why": "clause opens with δυνησόμεθα; R7 earlier 3, own 6: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101a35",
+  "i": 667,
+  "w": "being able to dispute",
+  "rule": "R1",
+  "why": "δυνάμενοι; 'because' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101b1",
+  "i": 721,
+  "w": "but we must necessarily",
+  "rule": "R7",
+  "why": "R7 own 1 (are), earlier 5 (the first principles of all): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101b5",
+  "i": 754,
+  "w": "We shall possess this",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101b10",
+  "i": 806,
+  "w": "he sufficiently possesses science.",
+  "rule": "R1",
+  "why": "ἱκανῶς αὐτὸν ἔχειν; 'that' is a conjunction, not stepped over",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101b15",
+  "i": 870,
+  "w": "syllogisms are conversant; for",
+  "rule": "R2",
+  "why": "closing words; under 8 words of earlier English follow, so no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101b20",
+  "i": 924,
+  "w": "but the other does",
+  "rule": "R7",
+  "why": "R7 own 1 (signifies), earlier 6 (the very nature of a thing): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101b25",
+  "i": 983,
+  "w": "it happens that all",
+  "rule": "R1",
+  "why": "R7 own 3, earlier 2 (all, four): stays",
+  "free": false,
+  "text": "Owen reads 'property, or definition', reversing our ὅρον ἢ ἴδιον",
+  "objection": null
+ },
+ {
+  "n": "101b30",
+  "i": 1036,
+  "w": "since when it is",
+  "rule": "R6",
+  "why": "clause opens with γάρ and ῥηθέντος; only 'thus' is earlier",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "101b35",
+  "i": 1093,
+  "w": "and propositions are equal",
+  "rule": "R2",
+  "why": "R7 own 3 (and propositions are), earlier 3 (equal in number): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102a1",
+  "i": 1132,
+  "w": "and either a sentence",
+  "rule": "R6",
+  "why": "clause opens with δὲ ἢ; R7 own 4, earlier 2: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102a5",
+  "i": 1189,
+  "w": "definition is a certain",
+  "rule": "R2",
+  "why": "closing words; no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102a10",
+  "i": 1255,
+  "w": "method with definitions, but",
+  "rule": "R7",
+  "why": "R7 own 1 (are), earlier 3 (under the same): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102a15",
+  "i": 1324,
+  "w": "what is now said",
+  "rule": "R2",
+  "why": "R7 own 4, earlier 3 (is not converted): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102a20",
+  "i": 1393,
+  "w": "of a man to",
+  "rule": "R1",
+  "why": "ἀνθρώπου begins at 'of a man'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102a25",
+  "i": 1462,
+  "w": "of this kind should",
+  "rule": "R1",
+  "why": "τῶν τοιούτων is the first English of the line",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102a30",
+  "i": 1537,
+  "w": "necessary if any thing",
+  "rule": "R1",
+  "why": "'not' belongs to the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102a35",
+  "i": 1598,
+  "w": "it is adapted to",
+  "rule": "R1",
+  "why": "R7 own 3, earlier 2 (to man): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102b1",
+  "i": 1673,
+  "w": "genus; if, however,",
+  "rule": "R2",
+  "why": "γένει closes the sentence; 'in the same' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102b5",
+  "i": 1715,
+  "w": "definition, nor property, nor",
+  "rule": "R1",
+  "why": "ὅρος; 'neither' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102b10",
+  "i": 1788,
+  "w": "Now of these definitions",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102b15",
+  "i": 1840,
+  "w": "also let comparisons of",
+  "rule": "R1",
+  "why": "καὶ is 'also'; R7 own more than earlier: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102b20",
+  "i": 1900,
+  "w": "as to which the",
+  "rule": "R4",
+  "why": "line's first words follow 'the question arises'; 7/13 of 1890-1908",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 1903,
+   "w": "the predicate rather happens",
+   "why": "the fraction falls in the previous line's 'as to which'"
+  }
+ },
+ {
+  "n": "102b25",
+  "i": 1965,
+  "w": "nothing prevents accident from",
+  "rule": "R1",
+  "why": "R7 own 6, earlier 5 (in a certain relation and): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102b30",
+  "i": 2023,
+  "w": "under definition, as in",
+  "rule": "R1",
+  "why": "ὑπὸ τὸν ὁρισμόν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "102b35",
+  "i": 2092,
+  "w": "Nevertheless we must not",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103a1",
+  "i": 2145,
+  "w": "the discussion of the",
+  "rule": "R1",
+  "why": "ἡ διέξοδος is the earliest English; R7 own 8, earlier 5: stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103a5",
+  "i": 2203,
+  "w": "to each. We must",
+  "rule": "R2",
+  "why": "πρὸς ἑκάστοις closes the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103a10",
+  "i": 2264,
+  "w": "one, as a garment",
+  "rule": "R2",
+  "why": "ἕν closes the clause",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103a15",
+  "i": 2335,
+  "w": "from the same fountain,",
+  "rule": "R1",
+  "why": "ἀπὸ τῆς αὐτῆς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103a20",
+  "i": 2398,
+  "w": "is said to be",
+  "rule": "R1",
+  "why": "R7 own 8, earlier 3 (with all water): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103a25",
+  "i": 2472,
+  "w": "still we usually attribute",
+  "rule": "R1",
+  "why": "clause start renders δὲ καί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103a30",
+  "i": 2530,
+  "w": "accident, as that which",
+  "rule": "R1",
+  "why": "'from' is ἀπό on the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103a35",
+  "i": 2586,
+  "w": "when he to whom",
+  "rule": "R1",
+  "why": "ὅταν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103b1",
+  "i": 2635,
+  "w": "Let therefore \"same\" be",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103b5",
+  "i": 2679,
+  "w": "it will appear to",
+  "rule": "R1",
+  "why": "φαίνοιτ' ἄν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103b10",
+  "i": 2738,
+  "w": "it signifies what a",
+  "rule": "R1",
+  "why": "σημαίνει; 'since if' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103b15",
+  "i": 2817,
+  "w": "or difference, since definition",
+  "rule": "R1",
+  "why": "'genus' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103b20",
+  "i": 2862,
+  "w": "We must next define",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103b25",
+  "i": 2910,
+  "w": "one of these categories,",
+  "rule": "R1",
+  "why": "μιᾷ; 'in' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103b30",
+  "i": 2966,
+  "w": "he says that the",
+  "rule": "R1",
+  "why": "φῇ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "103b35",
+  "i": 3037,
+  "w": "will signify quantity, and",
+  "rule": "R2",
+  "why": "closing words; no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "104a1",
+  "i": 3103,
+  "w": "are these and so",
+  "rule": "R2",
+  "why": "closing words; no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "104a5",
+  "i": 3154,
+  "w": "every problem as dialectic,",
+  "rule": "R2",
+  "why": "closing words; 'nor' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "104a10",
+  "i": 3228,
+  "w": "either to all or",
+  "rule": "R1",
+  "why": "ἢ πᾶσιν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "104a15",
+  "i": 3290,
+  "w": "opinions are according to",
+  "rule": "R1",
+  "why": "δόξαι; 'whatever' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "104a20",
+  "i": 3360,
+  "w": "things seem to be",
+  "rule": "R4",
+  "why": "'similar and akin' follows 'these things seem to be'; 2/8 of 3357-3366",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "104a25",
+  "i": 3420,
+  "w": "to injure them is",
+  "rule": "R2",
+  "why": "R7 own 2 (to injure), earlier 2 (is contradictory): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "104a30",
+  "i": 3487,
+  "w": "to benefit friends, we",
+  "rule": "R1",
+  "why": "R7 own 2, earlier 1 (friends): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "104a35",
+  "i": 3540,
+  "w": "any one would admit",
+  "rule": "R1",
+  "why": "R7 own 2 (any one), earlier 2 (would admit): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

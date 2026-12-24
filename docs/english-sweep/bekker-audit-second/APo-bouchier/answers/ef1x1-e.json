@@ -1,0 +1,83 @@
+[
+ {
+  "n": "77a5",
+  "i": 69,
+  "w": "that there must be Ideas",
+  "rule": "R1",
+  "why": "Εἴδη εἶναι is 'there must be Ideas', with 'that' opening the phrase. R4 test: of the line's English, only 'It does not follow' (4, οὐκ ἀνάγκη) stands before the opening, while 'or a Unity outside the many individual things' (8) follows: not most, so no R4. R6: the comma after 'exist' starts the clause at 'that', so it goes no further back ('if demonstration is to exist' is 77a6). R7 from 69: that, there, must, be, Ideas, or, a, Unity, outside, the, many, individual, things all own (13; 'individual' perhaps supplied); 'but it does follow' is later; earlier 0: stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It does not follow if",
+   "why": "the line opens the chapter, and 'It does not follow' is its own οὐκ ἀνάγκη; the rule's word leaves the chapter's first nine words before the number"
+  }
+ },
+ {
+  "n": "79a10",
+  "i": 66,
+  "w": "bears the same relation to",
+  "rule": "R1",
+  "why": "ἔχει ... πρὸς τὴν ὀπτικήν is 'bears the same relation to optics'. R6 test on the words before it: Now own (δέ, 1); there, is, a, science, which later (ἄλλη, 79a11) or supplied (5): most are not this line's, so no R6. R4 does not apply: the opening stands before the rest of the line. R7 from 66: bears, the, same, relation, to, optics, as, optics, to, geometry all own (10), earlier 0: stays",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "Now there is a science",
+   "why": "the line opens the sentence, and the rule's word passes over the sentence's opening words, 'Now' (δέ) among them"
+  }
+ },
+ {
+  "n": "80a10",
+  "i": 63,
+  "w": "in the first figure and",
+  "rule": "R1",
+  "why": "the first three words with English are ἐν τῷ πρώτῳ, 'in the first'; γίνεται ('this may happen') is the fourth. R4 test: only 'this may happen' (3) stands before the opening, 'and what the position of the premises must then be' (10) after: no R4. R6: the clause opens 'We will first mention', 80a9: no. R7 from 63: in, the, first own (3), figure supplied, and, what, the, position, of, the, premises, must, then, be own (10); earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83a10",
+  "i": 60,
+  "w": "thing distinct from stick is",
+  "rule": "R1",
+  "why": "τί ἐστι λευκόν opens on 'thing' (τι); 'another' is ἕτερον, 83a9. R7: thing own; distinct earlier (ἕτερον again); from, stick supplied (no Greek for 'than stick'); is, white own; and, that, stick, is, an, accidental, quality, of, it own. Up to the last earlier word, 'distinct': own 1, earlier 1: a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85b1",
+  "i": 66,
+  "w": "Since then universal demonstration is",
+  "rule": "R7",
+  "why": "R5 test: four words (ἀλλὰ παρὰ ταῦτά τι) close the sentence, but only 6 words stand from 60 to 'Since', under 8: no R5. R2 place 60. R7: is earlier (ἔσται, 85a38); the, universal own at most (παρὰ ταῦτά τι, loosely); of, analogy earlier (ἀνὰ λόγον). Own 2, earlier 3: moves past the sentence end; Since (εἰ), then (οὖν), universal (καθόλου) follow, 3 own",
+  "settled": true,
+  "better": null,
+  "text": "ἀλλὰ παρὰ ταῦτά τι has no close English; Bouchier has only 'is the universal of analogy'"
+ },
+ {
+  "n": "85b5",
+  "i": 60,
+  "w": "this last argument favourable rather",
+  "rule": "R1",
+  "why": "ἅτερος λόγος is 'this last argument', the earliest English of the opening. R5 test: four words close the sentence (μέρος ἅτερος λόγος ἐστίν), but from 60 to 'If' only 4 or 5 words are 85b4's, under 8: no R5. R7: this, last, argument own (3); favourable supplied (or ἐπί, earlier); rather, to, universal, than earlier (4); to, particular own (μέρος, which κατὰ μέρος divides); demonstration supplied. Earlier 4 or 5 against own 3, but after 'than' only 2 own words (to particular) follow before the question mark, not three: the move is barred, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92a10",
+  "i": 60,
+  "w": "the notion of formal cause",
+  "rule": "R1",
+  "why": "τὸ τί | ἦν εἶναι is one phrase, 'the notion of formal cause', divided by the line break, so its words render this line also; R6 from 'formal' gives the same word, the clause starting after 'term,'. R5 test: five words close the sentence (ἦν εἶναι καὶ ἐν τούτῳ), more than four: no R5. R7: the own, notion own or supplied, of, formal, cause own (4 or 5); twice, over earlier (πάλιν, 2): earlier fewer, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94a15",
+  "i": 60,
+  "w": "a thing's essence is demonstrable",
+  "rule": "R1",
+  "why": "τοῦ τί | ἐστιν is one phrase, 'a thing's essence', divided by the line break, so its words render this line also; the 'is' of 'is demonstrable' is ἔστι of 94a14, not this line's ἐστιν. R7: a, thing's, essence own (3); is earlier (1); demonstrable, how, far, the, reverse own. Up to the last earlier word: own 3, earlier 1: stays",
+  "settled": true,
+  "better": null
+ }
+]

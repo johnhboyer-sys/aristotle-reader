@@ -1,0 +1,285 @@
+[
+ {
+  "n": "71b30",
+  "i": 60,
+  "w": "The premises must be",
+  "rule": "R6",
+  "why": "δεῖ εἶναι with its supplied subject opens the sentence; own 2 (must be), earlier 3 (Causal, Better known), but only 'and Anterior' stands before the semicolon: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72a35",
+  "i": 77,
+  "w": "But this will happen",
+  "rule": "R6",
+  "why": "clause opens on δὲ τοῦτο; own 2 (But this), earlier 2 (will happen): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a20",
+  "i": 60,
+  "w": "and the principles through",
+  "rule": "R6",
+  "why": "'and' (γάρ) and 'the principles' (τῶν προτέρων) open the clause; 'through' is the only clearly earlier word before 'he learns'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b5",
+  "i": 60,
+  "w": "arithmetic investigates units",
+  "rule": "R2",
+  "why": "ἀριθμητική; own 1 (arithmetic), earlier 1 (units), 'investigates' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b40",
+  "i": 71,
+  "w": "saying that though one",
+  "rule": "R7",
+  "why": "from 'The hypotheses': own 5 (The hypotheses, as some assert), earlier 6 (of the geometrician, are not, false): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77a5",
+  "i": 69,
+  "w": "that there must be",
+  "rule": "R1",
+  "why": "Εἴδη εἶναι; the clause starts after the comma that closes the next line's 'if demonstration is to exist'",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It does not follow",
+   "why": "the line opens the chapter, and οὐκ ἀνάγκη is the chapter's first English"
+  }
+ },
+ {
+  "n": "77b20",
+  "i": 65,
+  "w": "or rather a fallacy",
+  "rule": "R7",
+  "why": "from 'a syllogism': own 2, earlier 5 (formed from premises which contradict), 'the science it belongs to' being the gloss that completes that phrase: moves past it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79a10",
+  "i": 66,
+  "w": "bears the same relation",
+  "rule": "R1",
+  "why": "ἔχει is 'bears'; 'there is a science which' is ἄλλη of the next line, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "Now there is a",
+   "why": "the line opens the sentence, and 'Now' (δέ) is its own"
+  }
+ },
+ {
+  "n": "79a30",
+  "i": 60,
+  "w": "has no need of",
+  "rule": "R1",
+  "why": "οὐδὲν προσδεῖται; own 6 (has no need of the assistance), earlier 5 (of the two other figures): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a10",
+  "i": 63,
+  "w": "in the first figure",
+  "rule": "R1",
+  "why": "ἐν τῷ πρώτῳ, the line's first three words, is 'in the first'; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a35",
+  "i": 88,
+  "w": "while it is asserted",
+  "rule": "R7",
+  "why": "from 'some' (τινί): own 4 (some, of B are), earlier 5 (of A and also, C): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b15",
+  "i": 69,
+  "w": "what are called its",
+  "rule": "R5",
+  "why": "three words close the sentence and 8 words of the line before stand between 'these' and 'When'; 55 + round(9/12 x 19) = 69",
+  "settled": true,
+  "better": {
+   "i": 72,
+   "w": "its hypotheses When the",
+   "why": "ὑποθέσεις, the line's first word; the fraction falls inside the rendering of λεγόμεναι"
+  }
+ },
+ {
+  "n": "83a10",
+  "i": 60,
+  "w": "thing distinct from stick",
+  "rule": "R7",
+  "why": "'thing' is τι; own 1 (thing), earlier 1 (distinct), 'from stick' supplied: tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b30",
+  "i": 60,
+  "w": "must in time terminate",
+  "rule": "R1",
+  "why": "ἵστασθαι with its helping words; 'The process' is τοῦτο of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "84b10",
+  "i": 64,
+  "w": "of A belonging to",
+  "rule": "R7",
+  "why": "from 'which' (ὅ): own 1, earlier 3 (is the cause, καθ'): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85b1",
+  "i": 60,
+  "w": "is the universal of",
+  "rule": "R2",
+  "why": "παρὰ ταῦτά τι is loosely 'the universal'; own 3 (is the universal), earlier 2 (of analogy): stays",
+  "settled": true,
+  "better": null,
+  "text": "Bouchier has no close English for ἀλλὰ παρὰ ταῦτά τι, only 'is the universal of analogy'"
+ },
+ {
+  "n": "85b5",
+  "i": 60,
+  "w": "this last argument favourable",
+  "rule": "R7",
+  "why": "earlier 4 (rather to universal than) outnumber own 3 (this last argument), but only 'to particular' of the line's own follows ('demonstration' supplied): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "86a10",
+  "i": 64,
+  "w": "the more universal is",
+  "rule": "R1",
+  "why": "καθόλου; 'that demonstration which is' is ἡ of the line before; own 3 (the more universal), earlier 2 (is superior): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88a35",
+  "i": 60,
+  "w": "In order to make",
+  "rule": "R1",
+  "why": "'make ... suit' renders ἁρμόττειν; own 5 (In order to make, suit), earlier 3 (it is necessary): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92a10",
+  "i": 63,
+  "w": "formal cause twice over",
+  "rule": "R1",
+  "why": "ἦν εἶναι is 'formal cause'; 'the notion of' goes with τὸ τί of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "93b35",
+  "i": 60,
+  "w": "we do not know",
+  "rule": "R1",
+  "why": "ἴσμεν; own 3 (we do, know), earlier 7 (not, whether a thing exists or not), but only 'except accidentally' follows: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94a15",
+  "i": 63,
+  "w": "is demonstrable how far",
+  "rule": "R1",
+  "why": "ἐστιν ἀπόδειξις is 'is demonstrable'; 'a thing's essence' goes mostly with τοῦ τί of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "96a20",
+  "i": 65,
+  "w": "how a thing's essence",
+  "rule": "R1",
+  "why": "Πῶς τὸ τί ἐστιν; 'It has already been stated' is εἴρηται πρότερον of the later lines",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It has already been",
+   "why": "the line opens the chapter, whose first words are passed over"
+  }
+ },
+ {
+  "n": "97b35",
+  "i": 62,
+  "w": "the common attribute of",
+  "rule": "R1",
+  "why": "τὸ ἐν χρώμασι: 'the common attribute' takes up τό; 'should take' is supplied",
+  "settled": true,
+  "better": null,
+  "text": "Bouchier joins 'sharpness' with colours, forms and tones; our Greek gives ὀξύ to sound only"
+ },
+ {
+  "n": "98a5",
+  "i": 64,
+  "w": "are the attributes of",
+  "rule": "R4",
+  "why": "τῶν λοιπῶν τῷ πρώτῳ follows most of the line's other English ('find what are the attributes'); 36/57 of the sentence's English falls here",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "we should find what",
+   "why": "the fraction splits 'what are the attributes'; the line's English begins with this main clause"
+  }
+ },
+ {
+  "n": "99b15",
+  "i": 64,
+  "w": "what syllogism and demonstration",
+  "rule": "R1",
+  "why": "Περὶ συλλογισμοῦ, stepping back over 'what'; 'We have now shewn' is φανερόν of the next line",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "We have now shewn",
+   "why": "the line opens the chapter, whose first words are passed over"
+  }
+ },
+ {
+  "n": "99b20",
+  "i": 67,
+  "w": "that it is possible",
+  "rule": "R1",
+  "why": "Ὅτι; 'It has already been stated' is εἴρηται πρότερον of the later lines",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "It has already I",
+   "why": "the line opens the sentence and section, whose first words are passed over"
+  },
+  "text": "'it is possible' leaves out the οὐκ of οὐκ ἐνδέχεται"
+ },
+ {
+  "n": "100a15",
+  "i": 60,
+  "w": "We will now state",
+  "rule": "R6",
+  "why": "the clause opens with πάλιν εἴπωμεν of this line, most of the words before 'with some obscurity'; more than four words close the sentence, so no R5",
+  "settled": true,
+  "better": null
+ }
+]

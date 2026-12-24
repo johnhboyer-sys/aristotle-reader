@@ -14,10 +14,10 @@
  },
  {
   "n": "71b25",
-  "i": 60,
-  "w": "it will not produce",
-  "rule": "R1",
-  "why": "ποιήσει is 'it will ... produce'; own 2 (it will), earlier 1 (not): stays",
+  "i": 63,
+  "w": "produce knowledge It is",
+  "rule": "R2",
+  "why": "ποιήσει ἐπιστήμην closes the sentence; 'not' is οὐ of the line before, so no step back to 'it will'; no earlier words follow; R5 lacks 8 words",
   "settled": true,
   "better": null
  },
@@ -295,7 +295,7 @@
   "i": 68,
   "w": "and this is with",
   "rule": "R7",
-  "why": "from 'will' (62) own 2 (will fall), earlier 4 (never external to E): moves; Owen has a negative our Greek lacks",
+  "why": "from 'fall' (64) own 1, earlier 3 (external to E): moves; Owen has a negative our Greek lacks",
   "settled": true,
   "better": null,
   "text": "Owen reads 'with what it need not be present'; our Greek has ᾧ δεῖ ὑπάρχειν without a negative"

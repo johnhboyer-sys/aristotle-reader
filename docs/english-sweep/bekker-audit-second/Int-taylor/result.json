@@ -1,0 +1,5579 @@
+[
+{
+"n": "16a1",
+"book": 1,
+"chapter": "1.1",
+"greek_chapter": "1.1",
+"i": 0,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "Πρῶτον opens the book",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 0,
+"b": 0
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 0,
+"script_rule": "R1",
+"now": 0,
+"words": "In the first place it is",
+"at": "In the first place, it is"
+},
+{
+"n": "16a5",
+"book": 1,
+"chapter": "1.1",
+"greek_chapter": "1.1",
+"i": 57,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "καὶ ὥσπερ opens the sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 57,
+"b": 57
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 57,
+"script_rule": "R1",
+"now": 57,
+"words": "And as there are not the",
+"at": "And as there are not the"
+},
+{
+"n": "16a10",
+"book": 1,
+"chapter": "1.1",
+"greek_chapter": "1.1",
+"i": 133,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "νόημα 'conception', with its article; clause start",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 133,
+"b": 133
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 133,
+"script_rule": "R1",
+"now": 128,
+"words": "a conception is at one time",
+"at": "a conception is at one time"
+},
+{
+"n": "16a15",
+"book": 1,
+"chapter": "1.1",
+"greek_chapter": "1.1",
+"i": 199,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἢ λευκόν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 199,
+"b": 199
+},
+"rules_said": {
+"a": "R1",
+"b": "R6"
+},
+"john": null,
+"sent": [],
+"script": 199,
+"script_rule": "R1",
+"now": 179,
+"words": "or white when something is not",
+"at": "or white, when something is not"
+},
+{
+"n": "16a20",
+"book": 1,
+"chapter": "1.2",
+"greek_chapter": "1.2",
+"i": 9,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἄνευ χρόνου",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 9,
+"b": 9
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 9,
+"script_rule": "R1",
+"now": 9,
+"words": "without time of which no part",
+"at": "without time, of which no part"
+},
+{
+"n": "16a25",
+"book": 1,
+"chapter": "1.2",
+"greek_chapter": "1.2",
+"i": 67,
+"half": 0,
+"rule": "R6",
+"how": "two readers",
+"why": "ἐν δὲ τούτοις, 'but' (δέ) opens the clause",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 67,
+"b": 67
+},
+"rules_said": {
+"a": "R6",
+"b": "R6"
+},
+"john": null,
+"sent": [],
+"script": 67,
+"script_rule": "R1",
+"now": 67,
+"words": "but in the latter a part",
+"at": "but in the latter, a part"
+},
+{
+"n": "16a30",
+"book": 1,
+"chapter": "1.2",
+"greek_chapter": "1.2",
+"i": 132,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὐκ ἄνθρωπος",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 132,
+"b": 132
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 132,
+"script_rule": "R1",
+"now": 139,
+"words": "Not man however is not a",
+"at": "Not man, however, is not a"
+},
+{
+"n": "16b1",
+"book": 1,
+"chapter": "1.2",
+"greek_chapter": "1.2",
+"i": 189,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τοιαῦτα; 'and' is the earlier line's καί",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 189,
+"b": 190
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 188,
+"script_rule": "R1",
+"now": 184,
+"words": "such like words are not nouns",
+"at": "such like words, are not nouns,"
+},
+{
+"n": "16b5",
+"book": 1,
+"chapter": "1.2",
+"greek_chapter": "1.2",
+"i": 277,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὔτε ψεύδεται",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 277,
+"b": 277
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 277,
+"script_rule": "R7",
+"now": 226,
+"words": "or what is false A verb",
+"at": "or what is false."
+},
+{
+"n": "16b10",
+"book": 1,
+"chapter": "1.3",
+"greek_chapter": "1.3",
+"i": 75,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "σημεῖον 'indication' comes first of the opening words; 'it is always' has the earlier line's ἀεί",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": [
+"Taylor reads 'or which are in a subject' (ἢ ἐν ὑποκειμένῳ), and 'which are asserted of something else', not in our Greek",
+"Owen reads \"asserted of something else\" for τῶν ὑπαρχόντων, and adds \"or which are in a subject\", not in our Greek."
+],
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 75,
+"b": 75
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 75,
+"script_rule": "R1",
+"now": 71,
+"words": "an indication of those things which",
+"at": "an indication of those things which are asserted of something else;"
+},
+{
+"n": "16b15",
+"book": 1,
+"chapter": "1.3",
+"greek_chapter": "1.3",
+"i": 150,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ὅτι ὁμοίως",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 150,
+"b": 150
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 150,
+"script_rule": "R1",
+"now": 150,
+"words": "because they are similarly inherent both",
+"at": "because they are similarly inherent, both"
+},
+{
+"n": "16b20",
+"book": 1,
+"chapter": "1.3",
+"greek_chapter": "1.3",
+"i": 222,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἐστι 'are'; R7 count own 1 (are), earlier 1 (nouns): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 222,
+"b": 222
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 222,
+"script_rule": "R1",
+"now": 216,
+"words": "are nouns and signify something for",
+"at": "are nouns[^14], and signify something; (for"
+},
+{
+"n": "16b25",
+"book": 1,
+"chapter": "1.3",
+"greek_chapter": "1.3",
+"i": 307,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὐκ ἔστι; only one opening word (συγκειμένων 'composites') comes late",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 307,
+"b": 307
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 307,
+"script_rule": "R1",
+"now": 307,
+"words": "it is not possible to understand",
+"at": "it is not possible to understand"
+},
+{
+"n": "16b30",
+"book": 1,
+"chapter": "1.4",
+"greek_chapter": "1.4",
+"i": 54,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "ἐάν τι προστεθῇ closes the earlier clause",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 54,
+"b": 54
+},
+"rules_said": {
+"a": "R2",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 54,
+"script_rule": "R1",
+"now": 61,
+"words": "if any thing is added to",
+"at": "if any thing is added to"
+},
+{
+"n": "17a1",
+"book": 1,
+"chapter": "1.4",
+"greek_chapter": "1.4",
+"i": 114,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "σημαντικός",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 114,
+"b": 114
+},
+"rules_said": {
+"a": "R1",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 114,
+"script_rule": "R1",
+"now": 109,
+"words": "significant not as an instrument but",
+"at": "significant, not as an instrument, but"
+},
+{
+"n": "17a5",
+"book": 1,
+"chapter": "1.4",
+"greek_chapter": "1.4",
+"i": 168,
+"half": 0,
+"rule": "R1",
+"how": "3 of 3",
+"why": "ἄλλοι 'other' with its 'of'",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": 2,
+"better": {
+"i": 165,
+"w": "The consideration therefore of other",
+"why": "the Greek sentence opens with this line but for its article, and R1 passes over the English sentence's opening words"
+},
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 168,
+"b": 168,
+"c": 168
+},
+"rules_said": {
+"a": "R1",
+"b": "R1",
+"c": "R1"
+},
+"john": null,
+"sent": [
+"objection"
+],
+"script": 168,
+"script_rule": "R6",
+"now": 150,
+"words": "of other sentences must be omitted",
+"at": "of other sentences must be omitted;"
+},
+{
+"n": "17a10",
+"book": 1,
+"chapter": "1.5",
+"greek_chapter": "1.5",
+"i": 21,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "πάντα λόγον, with the 'that' opening its clause",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 21,
+"b": 22
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 21,
+"script_rule": "R1",
+"now": 17,
+"words": "that every enunciative sentence should be",
+"at": "that every enunciative sentence should be"
+},
+{
+"n": "17a15",
+"book": 1,
+"chapter": "1.5",
+"greek_chapter": "1.5",
+"i": 90,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "τοῦτο εἰπεῖν; R7 count own 4 (to speak of this), earlier 3 (however pertains another): stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 90,
+"b": 90
+},
+"rules_said": {
+"a": "R2",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 90,
+"script_rule": "R1",
+"now": 99,
+"words": "To speak of this however pertains",
+"at": "To speak of this, however, pertains"
+},
+{
+"n": "17a20",
+"book": 1,
+"chapter": "1.5",
+"greek_chapter": "1.5",
+"i": 174,
+"half": 0,
+"rule": "John",
+"how": "John",
+"why": "his tap",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 177,
+"b": 177
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": [
+174
+],
+"sent": [],
+"script": 174,
+"script_rule": "R1",
+"now": 180,
+"words": "that he speaks from deliberate intention",
+"at": "that he speaks from deliberate intention."
+},
+{
+"n": "17a25",
+"book": 1,
+"chapter": "1.6",
+"greek_chapter": "1.6",
+"i": 0,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "κατάφασις δέ opens the chapter",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 0,
+"b": 0
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 0,
+"script_rule": "R1",
+"now": 0,
+"words": "But affirmation is the enunciation of",
+"at": "But affirmation is the enunciation of"
+},
+{
+"n": "17a30",
+"book": 1,
+"chapter": "1.6",
+"greek_chapter": "1.6",
+"i": 77,
+"half": 0,
+"rule": "R7",
+"how": "two readers",
+"why": "R1 falls at 'the times' (χρόνους); own 2 (the times), earlier 3 (which are external): moves",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 77,
+"b": 77
+},
+"rules_said": {
+"a": "R7",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 75,
+"script_rule": "R1",
+"now": 18,
+"words": "to the present this being the",
+"at": "to the present;—this being the case,"
+},
+{
+"n": "17a35",
+"book": 1,
+"chapter": "1.6",
+"greek_chapter": "1.6",
+"i": 137,
+"half": 0,
+"rule": "R6",
+"how": "two readers",
+"why": "τὴν τοῦ αὐτοῦ, clause start; R7 count own 7, earlier 2 (is opposed): stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 137,
+"b": 138
+},
+"rules_said": {
+"a": "R6",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 137,
+"script_rule": "R1",
+"now": 134,
+"words": "that the enunciation of the same",
+"at": "that the enunciation of the same"
+},
+{
+"n": "17a40",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 19,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "κατηγορεῖσθαι; R7 count own 3 (to be predicated), earlier 3 (of many things): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 19,
+"b": 19
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 19,
+"script_rule": "R1",
+"now": 19,
+"words": "to be predicated of many things",
+"at": "to be predicated of many things,"
+},
+{
+"n": "17b1",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 38,
+"half": 0,
+"rule": "R1",
+"how": "3 of 3",
+"why": "τῶν καθόλου",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 38,
+"b": 38,
+"c": 38
+},
+"rules_said": {
+"a": "R1",
+"b": "R1",
+"c": "R1"
+},
+"john": null,
+"sent": [
+"script elsewhere"
+],
+"script": 41,
+"script_rule": "R1",
+"now": 41,
+"words": "is a universal but Callias a",
+"at": "is a universal, but Callias a"
+},
+{
+"n": "17b5",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 94,
+"half": 0,
+"rule": "R7",
+"how": "two readers",
+"why": "R1 falls at 'these enunciations'; own 2, earlier 3 (will be contrary): moves to the next sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 94,
+"b": 94
+},
+"rules_said": {
+"a": "R7",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 94,
+"script_rule": "R7",
+"now": 94,
+"words": "But I say to enunciate universally",
+"at": "But I say, to enunciate universally"
+},
+{
+"n": "17b10",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 150,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "λευκὸς ἄνθρωπος; R7 count own 1 (man), earlier 1 (is): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 150,
+"b": 150
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 150,
+"script_rule": "R1",
+"now": 150,
+"words": "man is white man is not",
+"at": "man is white, man is not white."
+},
+{
+"n": "17b15",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 208,
+"half": 0,
+"rule": "R1",
+"how": "3 of 3",
+"why": "τὸ καθόλου κατηγορηθήσεται; R7 count own 5, earlier 5 (of that which is, predicated): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 208,
+"b": 208,
+"c": 208
+},
+"rules_said": {
+"a": "R1",
+"b": "R7",
+"c": "R1"
+},
+"john": null,
+"sent": [
+"script elsewhere"
+],
+"script": 216,
+"script_rule": "R1",
+"now": 200,
+"words": "the universal is predicated of that",
+"at": "the universal is predicated of that"
+},
+{
+"n": "17b20",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 272,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "λευκός closes the earlier sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 272,
+"b": 272
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 272,
+"script_rule": "R1",
+"now": 273,
+"words": "white But the affirmation of a",
+"at": "white. But the affirmation of a"
+},
+{
+"n": "17b25",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 336,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οἷον οὐ πᾶς",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 336,
+"b": 336
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 336,
+"script_rule": "R1",
+"now": 336,
+"words": "as not every man is white",
+"at": "as, not every man is white,"
+},
+{
+"n": "17b30",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 400,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὐκ ἀεὶ ἡ μέν, 'the one' stands first",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 400,
+"b": 400
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 400,
+"script_rule": "R1",
+"now": 400,
+"words": "the one is not always true",
+"at": "the one is not always true,"
+},
+{
+"n": "17b35",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 468,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τό 'this assertion' comes first of the opening words",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 468,
+"b": 468
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 470,
+"script_rule": "R6",
+"now": 468,
+"words": "this assertion man is not white",
+"at": "this assertion, man is not white,"
+},
+{
+"n": "17b40",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 531,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἡ κατάφασις; R7 count own 1, earlier 1 (affirmed): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 531,
+"b": 531
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 531,
+"script_rule": "R1",
+"now": 533,
+"words": "affirmation affirmed and also from the",
+"at": "affirmation affirmed; and also from the"
+},
+{
+"n": "18a1",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 544,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τινος 'some'; R7 count own 1, earlier 1 (particular): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 544,
+"b": 544
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 543,
+"script_rule": "R1",
+"now": 542,
+"words": "some particular or some universal either",
+"at": "some particular, or some universal, either"
+},
+{
+"n": "18a5",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 602,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἡ 'the enunciation', οὐ πᾶς",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 602,
+"b": 602
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 602,
+"script_rule": "R1",
+"now": 611,
+"words": "the enunciation not every man is",
+"at": "the enunciation, not every man is"
+},
+{
+"n": "18a10",
+"book": 1,
+"chapter": "1.7",
+"greek_chapter": "1.7",
+"i": 665,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἐναντίαι ἄλλαι, with supplied 'there are'",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 665,
+"b": 665
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 667,
+"script_rule": "R1",
+"now": 660,
+"words": "there are other contraries and what",
+"at": "there are other contraries, and what"
+},
+{
+"n": "18a15",
+"book": 1,
+"chapter": "1.8",
+"greek_chapter": "1.8",
+"i": 31,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἄνθρωπος λευκός ἐστιν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 31,
+"b": 31
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 31,
+"script_rule": "R1",
+"now": 31,
+"words": "man is white not every man",
+"at": "man is white, not every man is white; man"
+},
+{
+"n": "18a20",
+"book": 1,
+"chapter": "1.8",
+"greek_chapter": "1.8",
+"i": 102,
+"half": 0,
+"rule": "R4",
+"how": "two readers",
+"why": "'that the garment is white' comes after the rest of the line; sentence 2217-2252, 9/20 of 36 is 16",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 102,
+"b": 102
+},
+"rules_said": {
+"a": "R4",
+"b": "R4"
+},
+"john": null,
+"sent": [],
+"script": 102,
+"script_rule": "R4",
+"now": 86,
+"words": "man the affirmation will not be",
+"at": "man, the affirmation will not be"
+},
+{
+"n": "18a25",
+"book": 1,
+"chapter": "1.8",
+"greek_chapter": "1.8",
+"i": 169,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἡ πρώτη; R7 count own 3, earlier 1 (also): stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 169,
+"b": 169
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 169,
+"script_rule": "R1",
+"now": 155,
+"words": "the first enunciation also either signifies",
+"at": "the first enunciation[^63] also either signifies"
+},
+{
+"n": "18a30",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 32,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τῶν καθόλου; 'in' is the earlier ἐπί; R7 count own 1, earlier 1: tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 32,
+"b": 32
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 31,
+"script_rule": "R1",
+"now": 30,
+"words": "universals indeed as universals that always",
+"at": "universals, indeed, as universals, that always"
+},
+{
+"n": "18a35",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 93,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "καὶ ἅπαν ἀνάγκη",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 93,
+"b": 93
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 93,
+"script_rule": "R1",
+"now": 93,
+"words": "it is also necessary that every",
+"at": "it is also necessary that every"
+},
+{
+"n": "18b1",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 174,
+"half": 0,
+"rule": "R1",
+"how": "3 of 3",
+"why": "λευκόν closing 'white or not white', then ἀνάγκη",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 174,
+"b": 174,
+"c": 174
+},
+"rules_said": {
+"a": "R1",
+"b": "R1",
+"c": "R1"
+},
+"john": null,
+"sent": [
+"script elsewhere"
+],
+"script": 186,
+"script_rule": "R1",
+"now": 186,
+"words": "white it is necessary that it",
+"at": "white, it is necessary that it"
+},
+{
+"n": "18b5",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 246,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὐδὲν ἄρα",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 246,
+"b": 246
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 246,
+"script_rule": "R1",
+"now": 246,
+"words": "Nothing therefore either is or is",
+"at": "Nothing, therefore, either is, or is"
+},
+{
+"n": "18b10",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 331,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "λευκὸν νῦν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 331,
+"b": 331
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 331,
+"script_rule": "R1",
+"now": 331,
+"words": "now white it was true to",
+"at": "now white, it was true to"
+},
+{
+"n": "18b15",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 423,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἀναγκαῖον, third of the opening words, comes first",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 423,
+"b": 423
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 423,
+"script_rule": "R6",
+"now": 423,
+"words": "It is necessary therefore that all",
+"at": "It is necessary, therefore, that all"
+},
+{
+"n": "18b20",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 494,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὔσης; R7 count own 1 (being), earlier 1 (false): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 494,
+"b": 494
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 494,
+"script_rule": "R1",
+"now": 505,
+"words": "being false it will happen that",
+"at": "being false, it will happen that"
+},
+{
+"n": "18b25",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 585,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "δέοι γὰρ ἄν opens the sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 585,
+"b": 585
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 585,
+"script_rule": "R1",
+"now": 585,
+"words": "For it would be requisite that",
+"at": "For it would be requisite that"
+},
+{
+"n": "18b30",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 649,
+"half": 0,
+"rule": "R1",
+"how": "3 of 4",
+"why": "ὁπότερ' ἔτυχεν εἶναι; only 'in things generated' of the line stands before it",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": 3,
+"better": {
+"i": 646,
+"w": "in things generated will be",
+"why": "these are the line's own words too, and the line's English begins here"
+},
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false,
+false
+],
+"readers": {
+"a": 649,
+"b": 646,
+"c": 649,
+"d": 649
+},
+"rules_said": {
+"a": "R1",
+"b": "R1",
+"c": "R1",
+"d": "R1"
+},
+"john": null,
+"sent": [
+"differ",
+"objection"
+],
+"script": 649,
+"script_rule": "R1",
+"now": 644,
+"words": "will be casual but that all",
+"at": "will be casual, but that all"
+},
+{
+"n": "18b35",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 727,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ὥστε ἐξ ἀνάγκης",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 727,
+"b": 727
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 727,
+"script_rule": "R1",
+"now": 699,
+"words": "so that from necessity it will",
+"at": "so that from necessity it will"
+},
+{
+"n": "19a1",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 804,
+"half": 0,
+"rule": "R1",
+"how": "3 of 4",
+"why": "μᾶλλον 'more', third of the opening words, comes first; 'be or not be' is supplied; R7 count own 4, earlier 1 (for): stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": 2,
+"better": {
+"i": 809,
+"w": "for ten thousand years than",
+"why": "the line's opening words μυριοστὸν ἔτος stand here, after supplied words"
+},
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false,
+false
+],
+"readers": {
+"a": 804,
+"b": 810,
+"c": 804,
+"d": 804
+},
+"rules_said": {
+"a": "R1",
+"b": "R7",
+"c": "R1",
+"d": "R1"
+},
+"john": null,
+"sent": [
+"differ"
+],
+"script": 809,
+"script_rule": "R1",
+"now": 801,
+"words": "more be or not be for",
+"at": "more be or not be for"
+},
+{
+"n": "19a5",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 870,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἔσται; 'that' is the earlier ὅτι",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 870,
+"b": 870
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 870,
+"script_rule": "R1",
+"now": 871,
+"words": "it will be it is not",
+"at": "it will be, it is not"
+},
+{
+"n": "19a10",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 941,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "εἶναι καὶ μή",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": [
+"Taylor reads 'similarly' (ὁμοίως) with 'being and not being', not in our Greek"
+],
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 941,
+"b": 941
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 941,
+"script_rule": "R1",
+"now": 941,
+"words": "of similarly being and not being",
+"at": "of similarly being and not being,"
+},
+{
+"n": "19a15",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 1026,
+"half": 0,
+"rule": "R5",
+"how": "two readers",
+"why": "one word (δυνατόν) closes the sentence, and 8 words of the earlier line (that it may not be cut in pieces) follow it",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1026,
+"b": 1026
+},
+"rules_said": {
+"a": "R5",
+"b": "R5"
+},
+"john": null,
+"sent": [],
+"script": 1026,
+"script_rule": "R7",
+"now": 1011,
+"words": "for it would not prior to",
+"at": "for it would not prior to"
+},
+{
+"n": "19a20",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 1100,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἡ κατάφασις; R7 count own 2 (affirmation, is), earlier 2 (not more): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1100,
+"b": 1100
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 1100,
+"script_rule": "R1",
+"now": 1072,
+"words": "affirmation respecting them is not more",
+"at": "affirmation respecting them is not more"
+},
+{
+"n": "19a25",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 1179,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τὸ μὴ ὄν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1179,
+"b": 1179
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1179,
+"script_rule": "R1",
+"now": 1183,
+"words": "non-being should not be For it",
+"at": "non-being should not be. For it"
+},
+{
+"n": "19a30",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 1259,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οἷον ἀνάγκη",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1259,
+"b": 1259
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1259,
+"script_rule": "R1",
+"now": 1257,
+"words": "for instance it is necessary indeed",
+"at": "for instance, it is necessary, indeed,"
+},
+{
+"n": "19a35",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 1338,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἀνάγκη",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1338,
+"b": 1338
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1338,
+"script_rule": "R1",
+"now": 1308,
+"words": "it is necessary that contradiction should",
+"at": "it is necessary that contradiction should"
+},
+{
+"n": "19b1",
+"book": 1,
+"chapter": "1.9",
+"greek_chapter": "1.9",
+"i": 1425,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὐκ ἀνάγκη",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1425,
+"b": 1425
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1426,
+"script_rule": "R1",
+"now": 1422,
+"words": "is not necessary that of every",
+"at": "is not necessary that of every"
+},
+{
+"n": "19b5",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 0,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "Ἐπεὶ δέ opens the chapter",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 0,
+"b": 0
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 0,
+"script_rule": "R1",
+"now": 0,
+"words": "Since however affirmation signifies something of",
+"at": "Since, however[^78], affirmation signifies something of"
+},
+{
+"n": "19b10",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 92,
+"half": 0,
+"rule": "R1",
+"how": "3 of 3",
+"why": "τὸ οὐχ ὑγιαίνει; the line's end, 'all affirmation and negation will be', is set before the parenthesis",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": [
+"Taylor reads 'but an indefinite verb' and 'and negation', not in our Greek",
+"Owen adds \"but an indefinite verb\", not in our Greek, and sets \"all affirmation and negation, will be either from\" (ἔσται πᾶσα κατάφασις) earlier, before the parenthesis.",
+"Taylor reads \"but an indefinite verb\" and \"and negation\", not in our Greek"
+],
+"moved": [
+true,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 92,
+"b": 92,
+"c": 92
+},
+"rules_said": {
+"a": "R1",
+"b": "R1",
+"c": "R1"
+},
+"john": null,
+"sent": [
+"script elsewhere"
+],
+"script": 63,
+"script_rule": "R4",
+"now": 92,
+"words": "is not well is not a",
+"at": "is not well, is not a"
+},
+{
+"n": "19b15",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 157,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "πρώτη κατάφασις",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 157,
+"b": 157
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 157,
+"script_rule": "R1",
+"now": 157,
+"words": "the first affirmation and negation will",
+"at": "the[^83] first affirmation and negation will"
+},
+{
+"n": "19b20",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 212,
+"half": 0,
+"rule": "R6",
+"how": "two readers",
+"why": "αἱ ἀντιθέσεις λέγονται; only διχῶς comes late; clause start",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 212,
+"b": 213
+},
+"rules_said": {
+"a": "R6",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 212,
+"script_rule": "R1",
+"now": 220,
+"words": "then the oppositions are said to",
+"at": "then the oppositions are said to"
+},
+{
+"n": "19b25",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 292,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἢ τῷ δικαίῳ",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 292,
+"b": 292
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 292,
+"script_rule": "R1",
+"now": 292,
+"words": "either is added to the just",
+"at": "either is added to the just,"
+},
+{
+"n": "19b30",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 362,
+"half": 0,
+"rule": "John",
+"how": "John",
+"why": "his tap",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 362,
+"b": 362
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": [
+362
+],
+"sent": [],
+"script": 362,
+"script_rule": "R1",
+"now": 356,
+"words": "is not are added to the",
+"at": "is not are added to the"
+},
+{
+"n": "19b35",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 425,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "οὐ δίκαιος closes the earlier sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 425,
+"b": 425
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 425,
+"script_rule": "R1",
+"now": 427,
+"words": "not just except that it does",
+"at": "not just; except that it does"
+},
+{
+"n": "20a1",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 501,
+"half": 0,
+"rule": "R2",
+"how": "3 of 3",
+"why": "οὐκ ἄνθρωπος closes the earlier sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 501,
+"b": 501,
+"c": 501
+},
+"rules_said": {
+"a": "R2",
+"b": "R2",
+"c": "R2"
+},
+"john": null,
+"sent": [
+"script elsewhere"
+],
+"script": 505,
+"script_rule": "R6",
+"now": 505,
+"words": "which is not man There are",
+"at": "which is not man. There are"
+},
+{
+"n": "20a5",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 555,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὕτω τιθέμενα",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 555,
+"b": 555
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 555,
+"script_rule": "R1",
+"now": 555,
+"words": "when thus posited as if the",
+"at": "when thus posited, as if [the"
+},
+{
+"n": "20a10",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 618,
+"half": 0,
+"rule": "R6",
+"how": "two readers",
+"why": "δῆλον δὲ ἐκ τοῦδε, sentence start",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 618,
+"b": 618
+},
+"rules_said": {
+"a": "R6",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 618,
+"script_rule": "R6",
+"now": 618,
+"words": "But this is evident from what",
+"at": "But this is evident from what"
+},
+{
+"n": "20a20",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 742,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "δίκαιον",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 742,
+"b": 742
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 743,
+"script_rule": "R1",
+"now": 736,
+"words": "is just and some animal is",
+"at": "is just, and some animal is"
+},
+{
+"n": "20a25",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 810,
+"half": 0,
+"rule": "R1",
+"how": "3 of 3",
+"why": "καὶ καταφῆσαι ἀληθές; the bracket before it is supplied",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 810,
+"b": 810,
+"c": 810
+},
+"rules_said": {
+"a": "R1",
+"b": "R1",
+"c": "R1"
+},
+"john": null,
+"sent": [
+"script elsewhere"
+],
+"script": 806,
+"script_rule": "R6",
+"now": 806,
+"words": "is also truly affirmed For instance",
+"at": "is also truly affirmed For instance,"
+},
+{
+"n": "20a30",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 870,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "ἀληθές closes the earlier sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 870,
+"b": 870
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 870,
+"script_rule": "R6",
+"now": 870,
+"words": "is true And this is opposite",
+"at": "is true. And this is opposite,"
+},
+{
+"n": "20a35",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 923,
+"half": 0,
+"rule": "R6",
+"how": "two readers",
+"why": "ὁ δ' εἰπών, sentence start",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 923,
+"b": 923
+},
+"rules_said": {
+"a": "R6",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 923,
+"script_rule": "R1",
+"now": 923,
+"words": "But he who says non-man does",
+"at": "But he who says non-man does"
+},
+{
+"n": "20a40",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 991,
+"half": 0,
+"rule": "R4",
+"how": "two readers",
+"why": "'who is not a man' comes after 'is the same with this'; sentence 4788-4812, 10/14 of 25 is 18",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 991,
+"b": 993
+},
+"rules_said": {
+"a": "R4",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 991,
+"script_rule": "R4",
+"now": 984,
+"words": "is just who is not a",
+"at": "is just who is not a"
+},
+{
+"n": "20b1",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 998,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τὰ ὀνόματα stands first; chapter-like opening of the sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 998,
+"b": 998
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 998,
+"script_rule": "R1",
+"now": 998,
+"words": "Nouns and verbs however when transposed",
+"at": "Nouns and verbs, however, when transposed"
+},
+{
+"n": "20b5",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 1058,
+"half": 0,
+"rule": "R7",
+"how": "two readers",
+"why": "R1 falls at 'the negation'; own 2, earlier 8 (of this assertion he is a white man): moves",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1058,
+"b": 1058
+},
+"rules_said": {
+"a": "R7",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 1058,
+"script_rule": "R7",
+"now": 1059,
+"words": "is he is not a white",
+"at": "is, he is not a white"
+},
+{
+"n": "20b10",
+"book": 1,
+"chapter": "1.10",
+"greek_chapter": "1.10",
+"i": 1125,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἔστι λευκὸς ἄνθρωπος",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": [
+"Taylor has nothing for ὥστε ἔσονται δύο μιᾶς",
+"Owen has nothing for ὥστε ἔσονται δύο μιᾶς."
+],
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1125,
+"b": 1125
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1125,
+"script_rule": "R6",
+"now": 1125,
+"words": "he is a white man It",
+"at": "he is a white man. It"
+},
+{
+"n": "20b15",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 30,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "κατάφασις μία",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 30,
+"b": 30
+},
+"rules_said": {
+"a": "R2",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 30,
+"script_rule": "R1",
+"now": 29,
+"words": "one affirmation nor one negation But",
+"at": "one affirmation, nor one negation. But"
+},
+{
+"n": "20b20",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 98,
+"half": 0,
+"rule": "R7",
+"how": "two readers",
+"why": "R1 falls at 'any one affirms'; own 3, earlier 5 (one certain thing of these): moves",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 98,
+"b": 98
+},
+"rules_said": {
+"a": "R7",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 98,
+"script_rule": "R7",
+"now": 87,
+"words": "is there one affirmation but there",
+"at": "is there one affirmation; but there"
+},
+{
+"n": "20b25",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 166,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "πρὸς ταῦτα; R7 count own 3, earlier 2 (one answer): stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 166,
+"b": 166
+},
+"rules_said": {
+"a": "R2",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 166,
+"script_rule": "R1",
+"now": 171,
+"words": "to these things one answer for",
+"at": "to these things one answer, for"
+},
+{
+"n": "20b30",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 244,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "πότερον τόδε",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 244,
+"b": 244
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 244,
+"script_rule": "R1",
+"now": 244,
+"words": "whether this particular thing is a",
+"at": "whether this particular thing is a"
+},
+{
+"n": "20b35",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 309,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "λευκόν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 309,
+"b": 309
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 309,
+"script_rule": "R1",
+"now": 287,
+"words": "white and these as one thing",
+"at": "white, and these as one thing."
+},
+{
+"n": "20b40",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 395,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "λευκὸς λευκός",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 395,
+"b": 395
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 395,
+"script_rule": "R1",
+"now": 376,
+"words": "white white and this to infinity",
+"at": "white white, and this to infinity."
+},
+{
+"n": "21a1",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 403,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "μουσικὸς λευκός",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": [
+"Taylor adds 'to infinity' after 'frequently conjoined', not in our Greek"
+],
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 403,
+"b": 403
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": null,
+"script_rule": null,
+"now": 413,
+"words": "a musician white walking and these",
+"at": "a musician white walking; and these"
+},
+{
+"n": "21a5",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 442,
+"half": 0,
+"rule": "R1",
+"how": "3 of 3",
+"why": "Ὅτι, εἴ τις; 'It is evident' is δῆλον of the next line",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": 3,
+"better": {
+"i": 438,
+"w": "It is evident therefore that",
+"why": "the line opens the Greek sentence, and R1 passes over the English sentence's opening words"
+},
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 442,
+"b": 442,
+"c": 442
+},
+"rules_said": {
+"a": "R1",
+"b": "R1",
+"c": "R1"
+},
+"john": null,
+"sent": [
+"objection"
+],
+"script": 442,
+"script_rule": "R1",
+"now": 438,
+"words": "that if any one says conjunctions",
+"at": "that if any one says conjunctions"
+},
+{
+"n": "21a10",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 507,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "ἕν closes the earlier sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 507,
+"b": 507
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 507,
+"script_rule": "R1",
+"now": 508,
+"words": "one as for instance man is",
+"at": "one; as, for instance, man is"
+},
+{
+"n": "21a15",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 594,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἁπλῶς ἀγαθός; R7 count own 3, earlier 1 (shoemaker): stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 594,
+"b": 594
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 594,
+"script_rule": "R1",
+"now": 592,
+"words": "simply a good shoemaker but if",
+"at": "simply a good shoemaker; but [if"
+},
+{
+"n": "21a20",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 679,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἄνθρωπον ἄνθρωπον",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 679,
+"b": 679
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 679,
+"script_rule": "R1",
+"now": 679,
+"words": "man is a man or that",
+"at": "man is a man; or that"
+},
+{
+"n": "21a25",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 759,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "ἀληθές closes the earlier clause",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 759,
+"b": 759
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 759,
+"script_rule": "R1",
+"now": 760,
+"words": "true But when it is not",
+"at": "true? But when it is not"
+},
+{
+"n": "21a30",
+"book": 1,
+"chapter": "1.11",
+"greek_chapter": "1.11",
+"i": 827,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "λέγωνται, third of the opening words, comes first",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 827,
+"b": 827
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 827,
+"script_rule": "R1",
+"now": 815,
+"words": "are asserted instead of nouns and",
+"at": "are asserted instead of nouns, and"
+},
+{
+"n": "21a35",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 9,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "καταφάσεις; R7 count own 3, earlier 1 (negations): stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 9,
+"b": 10
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 9,
+"script_rule": "R1",
+"now": 9,
+"words": "the affirmations and negations of that",
+"at": "the affirmations and negations of that"
+},
+{
+"n": "21b1",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 79,
+"half": 0,
+"rule": "R6",
+"how": "two readers",
+"why": "τοῦ εἶναι ἄνθρωπον ἀπόφασις; the clause opens with ἀπόφασις",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 79,
+"b": 79
+},
+"rules_said": {
+"a": "R6",
+"b": "R6"
+},
+"john": null,
+"sent": [],
+"script": 79,
+"script_rule": "R6",
+"now": 79,
+"words": "the negation of this to be",
+"at": "the negation of this, to be a man,"
+},
+{
+"n": "21b5",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 140,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἀληθὲς εἰπεῖν; R7 count own 4, earlier 1 (wood): stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 140,
+"b": 140
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 140,
+"script_rule": "R1",
+"now": 140,
+"words": "true to say that wood is",
+"at": "true to say that wood is"
+},
+{
+"n": "21b10",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 222,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "εἶναι 'is'; R7 count own 1, earlier 1 (walking): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 222,
+"b": 222
+},
+"rules_said": {
+"a": "R2",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 222,
+"script_rule": "R1",
+"now": 209,
+"words": "is walking Hence if this is",
+"at": "is walking. Hence, if this is"
+},
+{
+"n": "21b15",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 308,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὐκ ἀεὶ ἐνεργεῖ",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 308,
+"b": 308
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 309,
+"script_rule": "R1",
+"now": 308,
+"words": "does not always energize so that",
+"at": "does not always energize; so that"
+},
+{
+"n": "21b20",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 376,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἐκ τούτων; 'it happens' is the earlier line's",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 376,
+"b": 376
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 376,
+"script_rule": "R1",
+"now": 373,
+"words": "from these things either that we",
+"at": "from these things, either that we"
+},
+{
+"n": "21b25",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 460,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τούτου ἀπόφασις",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 460,
+"b": 460
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 460,
+"script_rule": "R1",
+"now": 449,
+"words": "the negation of this is not",
+"at": "the negation of this is, not"
+},
+{
+"n": "21b30",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 517,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "δύνασθαι; 'but' is the earlier τὸ δέ",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 517,
+"b": 517
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 518,
+"script_rule": "R1",
+"now": 485,
+"words": "to be possible and to be",
+"at": "to be possible and to be"
+},
+{
+"n": "21b35",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 611,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "διό opens the sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 611,
+"b": 611
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 611,
+"script_rule": "R1",
+"now": 611,
+"words": "Hence these will appear to follow",
+"at": "Hence, these will appear to follow"
+},
+{
+"n": "22a1",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 678,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "μὴ δυνατὸν εἶναι",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 678,
+"b": 678
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 680,
+"script_rule": "R1",
+"now": 671,
+"words": "it is not possible to be",
+"at": "it is not possible to be, are"
+},
+{
+"n": "22a5",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 764,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἀναγκαῖον μὴ εἶναι; 'of this' is the earlier τοῦ",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 764,
+"b": 764
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 766,
+"script_rule": "R1",
+"now": 761,
+"words": "it is necessary not to be",
+"at": "it is necessary not to be, [the"
+},
+{
+"n": "22a10",
+"book": 1,
+"chapter": "1.12",
+"greek_chapter": "1.12",
+"i": 854,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ταῦτα ποιοῦντα",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 854,
+"b": 854
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 854,
+"script_rule": "R1",
+"now": 828,
+"words": "which produce these should be co-arranged",
+"at": "which produce these, should be co-arranged"
+},
+{
+"n": "22a15",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 10,
+"half": 0,
+"rule": "R4",
+"how": "two readers",
+"why": "'it is possible to be' comes after the rest of the line; 0/22 is the sentence's first word",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 10,
+"b": 10
+},
+"rules_said": {
+"a": "R4",
+"b": "R4"
+},
+"john": null,
+"sent": [],
+"script": 12,
+"script_rule": "R4",
+"now": 10,
+"words": "The enunciation it may happen to",
+"at": "The (enunciation), it may happen to"
+},
+{
+"n": "22a20",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 83,
+"half": 0,
+"rule": "R1",
+"how": "3 of 4",
+"why": "μὴ εἶναι; the line's words are set before the earlier 'follow that, it is not possible to be' (own 9, earlier 13), so kept on its true words",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": [
+"Taylor prints 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι",
+"Owen prints \"it is possible to be\" where our Greek has τὸ ἀδύνατον εἶναι (impossible).",
+"Taylor has 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι",
+"Taylor has 'it is possible to be' where our Greek has τὸ ἀδύνατον εἶναι"
+],
+"moved": [
+true,
+false,
+true,
+true
+],
+"free": [
+false,
+false,
+false,
+false
+],
+"readers": {
+"a": 83,
+"b": 106,
+"c": 83,
+"d": 83
+},
+"rules_said": {
+"a": "R1",
+"b": "R7",
+"c": "R1",
+"d": "R1"
+},
+"john": null,
+"sent": [
+"differ",
+"objection"
+],
+"script": 106,
+"script_rule": "R7",
+"now": 80,
+"words": "not to be and it is",
+"at": "not to be, and it is possible"
+},
+{
+"n": "22a25",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 155,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἐνδεχόμενον εἶναι",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": [
+"Taylor sets the table in four groups, so the right-hand half of each line comes later",
+"Owen sets the two-column table column by column, as four numbered groups."
+],
+"moved": [
+true,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 155,
+"b": 155
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 155,
+"script_rule": "R1",
+"now": 155,
+"words": "It may happen to be It",
+"at": "It may happen to be. It"
+},
+{
+"n": "22a30",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 184,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "οὐκ ἀδύνατον μὴ εἶναι",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": [
+"Taylor sets the table in four groups, so the right-hand half of each line comes later"
+],
+"moved": [
+true,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 184,
+"b": 184
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 186,
+"script_rule": "R1",
+"now": 184,
+"words": "It is not impossible not to",
+"at": "It is not impossible not to"
+},
+{
+"n": "22a35",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 271,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἡ ἀπόφασις τοῦ ἀδυνάτου, set before the earlier 'it is possible to be'; R7 count own 12, earlier 5: stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+true,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 271,
+"b": 271
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 271,
+"script_rule": "R1",
+"now": 277,
+"words": "the negation of the impossible viz",
+"at": "the negation of the impossible, viz."
+},
+{
+"n": "22b1",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 361,
+"half": 0,
+"rule": "R4",
+"how": "3 of 4",
+"why": "'the negation of it is necessary' comes after 'it is not necessary to be'; sentence 2212-2231, 3/12 of 20 is 5",
+"rule_word": {
+"i": 361,
+"w": "not necessary to be is",
+"why": "'the negation of it is necessary' comes after 'it is not necessary to be'; sentence 2212-2231, 3/12 of 20 is 5"
+},
+"reader_word": {
+"i": 357,
+"w": "the enunciation it is not",
+"why": "the fraction falls inside the phrase; the line's own English begins here"
+},
+"reader_votes": 3,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false,
+false
+],
+"readers": {
+"a": 361,
+"b": 367,
+"c": 361,
+"d": 361
+},
+"rules_said": {
+"a": "R4",
+"b": "R1",
+"c": "R4",
+"d": "R4"
+},
+"john": null,
+"sent": [
+"differ",
+"objection"
+],
+"script": 366,
+"script_rule": "R1",
+"now": 356,
+"words": "not necessary to be is not",
+"at": "not necessary to be, is not"
+},
+{
+"n": "22b5",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 427,
+"half": 0,
+"rule": "R7",
+"how": "two readers",
+"why": "R1 falls at 'being enunciated'; own 2, earlier 7 (in a way contrary to the necessary): moves",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 427,
+"b": 427
+},
+"rules_said": {
+"a": "R7",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 427,
+"script_rule": "R7",
+"now": 427,
+"words": "signifies the same thing For with",
+"at": "signifies the same thing. For with"
+},
+{
+"n": "22b10",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 511,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἢ ἀδύνατον",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 511,
+"b": 511
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 511,
+"script_rule": "R1",
+"now": 511,
+"words": "Or is it impossible that the",
+"at": "Or is it impossible that the"
+},
+{
+"n": "22b15",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 578,
+"half": 0,
+"rule": "R1",
+"how": "3 of 3",
+"why": "τὸ οὐκ ἀδύνατον εἶναι, set before the earlier 'it is possible'; only εἶναι comes late; R7 count own 9, earlier 4: stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+true,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 578,
+"b": 578,
+"c": 578
+},
+"rules_said": {
+"a": "R1",
+"b": "R1",
+"c": "R1"
+},
+"john": null,
+"sent": [
+"script elsewhere"
+],
+"script": 585,
+"script_rule": "R4",
+"now": 580,
+"words": "the enunciation it is not impossible",
+"at": "the enunciation, it is not impossible"
+},
+{
+"n": "22b20",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 655,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ᾖ 'is'; R7 count own 1, earlier 1 (true): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 655,
+"b": 655
+},
+"rules_said": {
+"a": "R1",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 655,
+"script_rule": "R1",
+"now": 685,
+"words": "is true those will be no",
+"at": "is true, those[^99] will be no"
+},
+{
+"n": "22b25",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 750,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "εἶναι closes the earlier clause",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 750,
+"b": 750
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 750,
+"script_rule": "R1",
+"now": 750,
+"words": "to be since it is impossible",
+"at": "to be; since it is impossible"
+},
+{
+"n": "22b30",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 818,
+"half": 0,
+"rule": "R7",
+"how": "two readers",
+"why": "R1 falls at 'to be, follows'; own 3, earlier 6 (this it is necessary to be): moves to the next sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 818,
+"b": 818
+},
+"rules_said": {
+"a": "R7",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 818,
+"script_rule": "R7",
+"now": 818,
+"words": "For if it does not follow",
+"at": "For if it does not follow,"
+},
+{
+"n": "22b35",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 896,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ὥστε",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 896,
+"b": 896
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 896,
+"script_rule": "R1",
+"now": 870,
+"words": "so that that which necessarily is",
+"at": "so that that which necessarily is,"
+},
+{
+"n": "23a1",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 976,
+"half": 0,
+"rule": "R7",
+"how": "two readers",
+"why": "R1 falls at 'The powers'; own 2, earlier 7 (therefore which subsist in conjunction with reason): moves",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 976,
+"b": 976
+},
+"rules_said": {
+"a": "R7",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 976,
+"script_rule": "R6",
+"now": 976,
+"words": "are the powers of many things",
+"at": "are the powers of many things"
+},
+{
+"n": "23a5",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 1037,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τοῦτο μέν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1037,
+"b": 1037
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1037,
+"script_rule": "R1",
+"now": 1037,
+"words": "This however has been said by",
+"at": "This, however, has been said by"
+},
+{
+"n": "23a10",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 1116,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "κατ' ἐνέργειαν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1116,
+"b": 1116
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1116,
+"script_rule": "R7",
+"now": 1116,
+"words": "in energy which is said to",
+"at": "in energy which is said to"
+},
+{
+"n": "23a15",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 1204,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τὸ μὲν οὖν opens the sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1204,
+"b": 1204
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1205,
+"script_rule": "R1",
+"now": 1204,
+"words": "Hence that which is thus possible",
+"at": "Hence, that which is thus possible[^102],"
+},
+{
+"n": "23a20",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 1279,
+"half": 0,
+"rule": "R4",
+"how": "open",
+"why": "'other things' comes after 'it is necessary to consider'; sentence 3112-3144, 17/24 of 33 is 23",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": {
+"i": 1282,
+"w": "of other things as consequent",
+"why": "τὰ ἄλλα, stepping back over \"of\""
+},
+"text": null,
+"moved": [
+false,
+false,
+false,
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false,
+false,
+false,
+false
+],
+"readers": {
+"a": 1279,
+"b": 1282,
+"c": 1279,
+"d": 1282,
+"e": 1282,
+"f": 1279
+},
+"rules_said": {
+"a": "R4",
+"b": "R1",
+"c": "R4",
+"d": "R1",
+"e": "R1",
+"f": "R4"
+},
+"john": null,
+"sent": [
+"differ"
+],
+"script": 1279,
+"script_rule": "R4",
+"now": 1289,
+"words": "necessary to consider of other things",
+"at": "necessary to consider of other things"
+},
+{
+"n": "23a25",
+"book": 1,
+"chapter": "1.13",
+"greek_chapter": "1.13",
+"i": 1354,
+"half": 0,
+"rule": "R7",
+"how": "two readers",
+"why": "R1 falls at 'prior'; own 1, earlier 2 (by nature): moves",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1354,
+"b": 1354
+},
+"rules_said": {
+"a": "R7",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 1354,
+"script_rule": "R7",
+"now": 1326,
+"words": "but posterior in time and others",
+"at": "but posterior in time; and others"
+},
+{
+"n": "23a30",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 33,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "πᾶς ἄνθρωπος δίκαιος",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 33,
+"b": 33
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 33,
+"script_rule": "R1",
+"now": 45,
+"words": "every man is just contrary to",
+"at": "every man is just, contrary to the sentence every"
+},
+{
+"n": "23a35",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 110,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "καὶ ἐπὶ τῶν; 'if this be the case' is supplied",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 110,
+"b": 110
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 110,
+"script_rule": "R1",
+"now": 110,
+"words": "in the affirmations also enunciated by",
+"at": "in the affirmations also enunciated by"
+},
+{
+"n": "23a40",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 179,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "ὧδε; 'I say' is the earlier λέγω",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 179,
+"b": 179
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 179,
+"script_rule": "R1",
+"now": 179,
+"words": "as follows There is a certain",
+"at": "as follows: There is a certain"
+},
+{
+"n": "23b1",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 198,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ὅτι οὐκ ἀγαθόν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 198,
+"b": 198
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 198,
+"script_rule": "R1",
+"now": 196,
+"words": "that it is not good and",
+"at": "that it is not good; and there is another"
+},
+{
+"n": "23b5",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 265,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "κακοῦ",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 265,
+"b": 265
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 266,
+"script_rule": "R1",
+"now": 266,
+"words": "of evil that it is evil",
+"at": "of evil, that it is evil,"
+},
+{
+"n": "23b10",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 368,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "θετέον",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 368,
+"b": 368
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 368,
+"script_rule": "R1",
+"now": 321,
+"words": "is to be admitted nor such",
+"at": "is to be admitted, nor such"
+},
+{
+"n": "23b15",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 433,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "ἀπάται; R7 count own 1, earlier 1 (also): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 433,
+"b": 433
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 433,
+"script_rule": "R1",
+"now": 435,
+"words": "deceptions also If therefore good is",
+"at": "deceptions also. If, therefore, good is"
+},
+{
+"n": "23b20",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 519,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "τοῦ κατὰ συμβεβηκός",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 519,
+"b": 519
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 519,
+"script_rule": "R1",
+"now": 525,
+"words": "of that which is from accident",
+"at": "of that which is from accident."
+},
+{
+"n": "23b25",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 587,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "αὕτη ἂν εἴη",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 587,
+"b": 587
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 587,
+"script_rule": "R1",
+"now": 587,
+"words": "this will be truly contrary But",
+"at": "this will be [truly] contrary. But"
+},
+{
+"n": "23b30",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 669,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "περὶ τούτων",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 669,
+"b": 669
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 669,
+"script_rule": "R1",
+"now": 659,
+"words": "of these the opinion also is",
+"at": "of these, [the opinion] also is"
+},
+{
+"n": "23b35",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 746,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἀγαθόν",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 746,
+"b": 746
+},
+"rules_said": {
+"a": "R1",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 746,
+"script_rule": "R1",
+"now": 708,
+"words": "good and the opinion of that",
+"at": "good, and the opinion of that which is not good that"
+},
+{
+"n": "23b40",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 860,
+"half": 0,
+"rule": "R6",
+"how": "two readers",
+"why": "ἅμα γάρ, clause start",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 860,
+"b": 860
+},
+"rules_said": {
+"a": "R6",
+"b": "R6"
+},
+"john": null,
+"sent": [],
+"script": 860,
+"script_rule": "R1",
+"now": 860,
+"words": "for at one and the same",
+"at": "for at one and the same"
+},
+{
+"n": "24a1",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 885,
+"half": 0,
+"rule": "R7",
+"how": "3 of 3",
+"why": "R1 falls at 'that' (ὅτι); own 1, earlier 4 (what is not good): moves",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false,
+false
+],
+"free": [
+false,
+false,
+false
+],
+"readers": {
+"a": 885,
+"b": 885,
+"c": 885
+},
+"rules_said": {
+"a": "R7",
+"b": "R7",
+"c": "R7"
+},
+"john": null,
+"sent": [
+"script elsewhere"
+],
+"script": 896,
+"script_rule": "R1",
+"now": 896,
+"words": "is not good is the opinion",
+"at": "is not good, is the opinion"
+},
+{
+"n": "24a5",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 944,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "ἔσται; R7 count own 2, earlier 2 (the contrary): tie, stays",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 944,
+"b": 944
+},
+"rules_said": {
+"a": "R2",
+"b": "R7"
+},
+"john": null,
+"sent": [],
+"script": 944,
+"script_rule": "R1",
+"now": 948,
+"words": "will be the contrary Thus for",
+"at": "will be the contrary. Thus, for"
+},
+{
+"n": "24b1",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 1030,
+"half": 0,
+"rule": "R2",
+"how": "two readers",
+"why": "ἀγαθοῦ closes the earlier sentence",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1030,
+"b": 1030
+},
+"rules_said": {
+"a": "R2",
+"b": "R2"
+},
+"john": null,
+"sent": [],
+"script": 1031,
+"script_rule": "R1",
+"now": 1031,
+"words": "good Hence if this is the",
+"at": "good. Hence, if this is the"
+},
+{
+"n": "24b5",
+"book": 1,
+"chapter": "1.14",
+"greek_chapter": "1.14",
+"i": 1087,
+"half": 0,
+"rule": "R1",
+"how": "two readers",
+"why": "ἀγαθός",
+"rule_word": null,
+"reader_word": null,
+"reader_votes": null,
+"better": null,
+"other": null,
+"text": null,
+"moved": [
+false,
+false
+],
+"free": [
+false,
+false
+],
+"readers": {
+"a": 1087,
+"b": 1087
+},
+"rules_said": {
+"a": "R1",
+"b": "R1"
+},
+"john": null,
+"sent": [],
+"script": 1088,
+"script_rule": "R1",
+"now": 1102,
+"words": "is good this negation is contrary",
+"at": "is good, this negation is contrary,"
+}
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "n": "87a30",
+  "i": 60,
+  "w": "it is also evidently",
+  "rule": "R1",
+  "why": "ἐστι βελτίων is 'it is ... better'; nothing of the line follows the earlier words, so no R7, and the line has no next clause for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "87b1",
+  "i": 60,
+  "w": "nor one from the",
+  "rule": "R1",
+  "why": "μήθ' ἅτεραι ἐκ τῶν ἑτέρων",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b5",
+  "i": 68,
+  "w": "the propositions are principles",
+  "rule": "R2",
+  "why": "προτάσεις; own 2 (the propositions), earlier 2 (are principles): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b25",
+  "i": 60,
+  "w": "different principles different sciences",
+  "rule": "R2",
+  "why": "τωνδὶ ταδί: Owen has one phrase for both pairs, so all four words are own too; nothing earlier follows: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b30",
+  "i": 60,
+  "w": "The object of scientific",
+  "rule": "R1",
+  "why": "τὸ ἐπιστητόν opens the chapter",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b35",
+  "i": 64,
+  "w": "of subsisting otherwise could",
+  "rule": "R4",
+  "why": "the first ἄλλως ἔχειν is 'subsist otherwise' (70), after most of the line; 58 + round(4/10 x 14) = 64",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "things which are capable",
+   "why": "the fraction falls inside 'capable of subsisting otherwise'; the line's own words τὰ δυνατὰ ἄλλως ἔχειν begin here"
+  }
+ },
+ {
+  "n": "89a30",
+  "i": 60,
+  "w": "For to opine truly",
+  "rule": "R6",
+  "why": "R1 gives 'that the diameter' (64), σύμμετρον εἶναι τὴν διάμετρον; of the clause before it 'to opine truly' is this line's ἀληθῶς δοξάζειν, 3 of 4; no earlier words after 'For': stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89b1",
+  "i": 64,
+  "w": "could and could not",
+  "rule": "R1",
+  "why": "ἄλλως ἔχειν καὶ μή; the clause opens far back in the line before, so no R6",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "that the same thing",
+   "why": "the line's own τὸ αὐτό stands here, and nothing of the line before follows"
+  }
+ },
+ {
+  "n": "89b15",
+  "i": 68,
+  "w": "who perceives the extremes",
+  "rule": "R4",
+  "why": "τὰ αἴτια τὰ μέσα (74) comes after the rest of the line; 66 + round(2/11 x 11) = 68",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "90b15",
+  "i": 66,
+  "w": "any of those which",
+  "rule": "R7",
+  "why": "from 'known' (63; 'never' is the line before, so no step back) own 1, earlier 2 (by definition): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "90b25",
+  "i": 60,
+  "w": "it has been shown",
+  "rule": "R1",
+  "why": "δέδεικται πρότερον, earliest of the first three; own 5 (it has been shown before), earlier 4 (there will not be): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "91a15",
+  "i": 65,
+  "w": "somewhat through a medium",
+  "rule": "R7",
+  "why": "from 'shows' (60) own 1, earlier 4 (something in respect of): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "91b1",
+  "i": 60,
+  "w": "as that it is",
+  "rule": "R7",
+  "why": "from 'so' (48, οὕτως) own 1, earlier 11 (assume as a postulate that the soul is number moving itself): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "91b10",
+  "i": 64,
+  "w": "is the definition of",
+  "rule": "R1",
+  "why": "τί ἐστι; 'C' comes only at the end of the clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92a10",
+  "i": 64,
+  "w": "the very nature of",
+  "rule": "R2",
+  "why": "τί ἦν εἶναι, one English phrase over the line break, so own; nothing earlier follows: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92b1",
+  "i": 60,
+  "w": "show what a thing",
+  "rule": "R1",
+  "why": "δείκνυσιν; 'not' is the line before; own 1 (show), earlier 1 (what): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "93b15",
+  "i": 65,
+  "w": "how what a thing",
+  "rule": "R1",
+  "why": "Ὡς; 'We have shown' is εἴρηται of the next line",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "We have shown therefore",
+   "why": "R1 passes over the opening of the English sentence, which holds this line's τοίνυν and nothing of an earlier line"
+  }
+ },
+ {
+  "n": "93b20",
+  "i": 61,
+  "w": "have already observed in",
+  "rule": "R4",
+  "why": "ἐν τοῖς διαπορήμασιν (64) comes after the line's other English; 33 + round(19/23 x 34) = 61",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94a15",
+  "i": 60,
+  "w": "and how there is",
+  "rule": "R1",
+  "why": "καὶ πῶς οὐκ ἔστι stands before 'a demonstration'; own 7, earlier 4 (of what a thing): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94b1",
+  "i": 82,
+  "w": "with the Eretrians attacked",
+  "rule": "R1",
+  "why": "μετ' Ἐρετριέων, earliest of the opening words; 'the latter' is supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "95a15",
+  "i": 60,
+  "w": "the earth was interposed",
+  "rule": "R1",
+  "why": "ἡ γῆ; own 2 (the earth), earlier 2 (was interposed): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "96a20",
+  "i": 64,
+  "w": "how what a thing",
+  "rule": "R1",
+  "why": "Πῶς ... τὸ τί ἐστιν; 'We have before shown' is εἴρηται πρότερον of the next lines",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "We have before shown",
+   "why": "the line opens the chapter, and R1 passes over the chapter's first words"
+  }
+ },
+ {
+  "n": "96b1",
+  "i": 60,
+  "w": "but the last also",
+  "rule": "R1",
+  "why": "τὸ δὲ τελευταῖον",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "96b10",
+  "i": 60,
+  "w": "more widely extended according",
+  "rule": "R1",
+  "why": "ἐπὶ πλέον, which Owen has just rendered 'of wider extension' (96b8); own 3, earlier 3 (according to power): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97a25",
+  "i": 63,
+  "w": "is to arrange these",
+  "rule": "R2",
+  "why": "ἐστι closes the clause of the line before; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97b15",
+  "i": 60,
+  "w": "the question will not",
+  "rule": "R1",
+  "why": "τὸ ζητούμενον, earliest of ἕν, εἶναι, τὸ ζητούμενον (τι has no English); own 2 (the question), earlier 2 (will not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98a25",
+  "i": 60,
+  "w": "from having the same",
+  "rule": "R1",
+  "why": "ἔχειν with its 'from'; own 2 (from having), earlier 2 (the same): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98a30",
+  "i": 60,
+  "w": "Other problems differ from",
+  "rule": "R6",
+  "why": "R1 gives 'from the medium' (63); of the clause before it 'problems differ' is this line's διαφέρει τῶν προβλημάτων, 2 of 3; after that nothing earlier: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98b15",
+  "i": 63,
+  "w": "which sheds its leaf",
+  "rule": "R1",
+  "why": "τὸ φυλλορροοῦν; 'every thing' is ἅπαν of the line before, 2 of the 3 words before the place, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98b20",
+  "i": 60,
+  "w": "the demonstration by cause",
+  "rule": "R1",
+  "why": "ἀπόδειξις; own 2 (the demonstration), earlier 2 (by cause): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98b30",
+  "i": 63,
+  "w": "the existence of the",
+  "rule": "R1",
+  "why": "τὸ πρᾶγμα ὑπάρχειν; 'necessarily' is ἀνάγκη of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99a5",
+  "i": 65,
+  "w": "that of which and",
+  "rule": "R1",
+  "why": "οὗ αἴτιον; 'We may' is ἔστι of the line before, 2 of the 4 words before the place, so no R6",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99b1",
+  "i": 60,
+  "w": "A is present with",
+  "rule": "R1",
+  "why": "Α παντί; own 6 (A is present with every thing), earlier 4 (with which E is): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "99b10",
+  "i": 62,
+  "w": "or that to the",
+  "rule": "R5",
+  "why": "four closing words; τοῖς καθ' ἕκαστον is 'to singulars' (52), 11 earlier words between it and 'Evidently'; 45 + round(15/19 x 22) = 62",
+  "settled": true,
+  "better": {
+   "i": 65,
+   "w": "the singular Evidently the",
+   "why": "the fraction falls on ἢ τὸ πρός of the line before; the line's first word ἕκαστον is 'the singular'"
+  }
+ },
+ {
+  "n": "100a1",
+  "i": 60,
+  "w": "one certain thing in",
+  "rule": "R1",
+  "why": "stands where ἔτι opens the line; Owen reads other Greek",
+  "settled": true,
+  "better": null,
+  "text": "Owen reads 'one certain thing' (ἕν τι), where our Greek has ἔτι"
+ }
+]
