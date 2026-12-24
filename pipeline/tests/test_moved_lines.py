@@ -293,3 +293,11 @@ def test_the_politics_numbers_stand_in_jowetts_order():
     assert b[6][1] == "by the same or"
     assert host[-2:] == [("1315a1", "if men think that"), ("1314b40", "they are less afraid")]
     assert home[0][0] == "1315a5"
+
+
+def test_the_physics_numbers_stand_where_the_translation_has_them():
+    """Greek and English both move 227a7-10, to different places."""
+    host, home = _built("Phys", "226b", "227a")
+    assert [r for r, _ in host][-3:] == ["226b30", "227a7", "226b35"]
+    assert host[-2][1] == "Now every change implies"
+    assert home[:3] == [("227a1", "there is nothing of"), ("227a5", "for one is not"), ("227a10", "The 'continuous' is a")]
