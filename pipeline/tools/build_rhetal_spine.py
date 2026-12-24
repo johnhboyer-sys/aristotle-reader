@@ -48,6 +48,9 @@ from pathlib import Path
 from lxml import etree
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+from aristotle_pipeline.sigma import sigma_forms  # noqa: E402
+
 OUT_DIR = ROOT / "sources" / "rhetal-greek"
 LINES_FILE = OUT_DIR / "bekker1831-lines.json"
 SPINE_FILE = OUT_DIR / "rhetal-bekker-grc.xml"
@@ -331,7 +334,7 @@ def read_fuhrmann(xml_path: Path) -> tuple[list[dict], list[dict], str]:
                 toks = text.split(" ") if text else []
                 for i, t in enumerate(toks):
                     if words and words[-1]["text"].endswith("-") and i == 0 and words[-1]["hy"]:
-                        words[-1]["text"] = words[-1]["text"][:-1] + t
+                        words[-1]["text"] = sigma_forms(words[-1]["text"][:-1] + t)
                         words[-1]["hy"] = False
                         continue
                     words.append({"text": t, "chapter": cn, "hy": i == len(toks) - 1 and t.endswith("-")})
