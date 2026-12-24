@@ -16219,7 +16219,7 @@
 "live_chapter": "10.59",
 "greek": "ξηρά, τὰ δὲ ὑγρά. τὰ μὲν οὖν τῇ φύσει ξηρὰ τῆς ὑγρᾶς",
 "words": "and others moist Animals then which",
-"at": "and others moist, Animals then which are naturally"
+"at": "and others moist. Animals then which are naturally"
 },
 {
 "n": "898a5",
@@ -23843,16 +23843,17 @@
 {
 "n": "915b30",
 "chapter": "16.13",
-"i": 189,
+"i": 191,
 "rule": "R1",
-"how": "third",
-"why": "not translated: the packet's English breaks off at the moving, so the last word is given",
+"how": "read in the mended text",
+"why": "καὶ τὴν φορὰν αὐτοῦ = and its impetus; no words of the line before follow (all three readers)",
 "better": null,
 "r3": null,
-"untranslated": true,
+"untranslated": false,
 "readers": [
-189,
-189
+191,
+191,
+191
 ],
 "objections": [],
 "sent": [
@@ -23861,25 +23862,27 @@
 "script": null,
 "script_rule": null,
 "script_full_stop_only": null,
-"live": 145,
+"live": null,
 "live_chapter": "16.13",
 "greek": "καὶ τὴν φορὰν αὐτοῦ. ὥσπερ οὖν ἐν τοῖς κατόπτροις τὸ ἄκρον",
-"words": "moving",
-"dropped": true
+"words": "and its impetus As then in",
+"at": "and its impetus. As then in a mirror",
+"mended": true
 },
 {
 "n": "915b35",
 "chapter": "16.13",
-"i": 189,
+"i": 258,
 "rule": "R1",
-"how": "third",
-"why": "not translated: the packet's English breaks off before this line, so the last word is given",
+"how": "read in the mended text",
+"why": "ὅτι = that; the clause opens with the line before, and no earlier words follow (all three readers)",
 "better": null,
 "r3": null,
-"untranslated": true,
+"untranslated": false,
 "readers": [
-189,
-189
+258,
+258,
+258
 ],
 "objections": [],
 "sent": [
@@ -23891,8 +23894,9 @@
 "live": null,
 "live_chapter": null,
 "greek": "ὅτι πρὸς ὁμοίας γωνίας ἀνάγκη ἀφάλλεσθαι.",
-"words": "moving",
-"at": "moving"
+"words": "that moving objects must rebound at",
+"at": "that moving objects must rebound at similar angles.",
+"mended": true
 },
 {
 "n": "915b37",
@@ -34411,7 +34415,7 @@
 "live_chapter": "26.8",
 "greek": "ἄλλος διὰ τὸ ἔχειν ἀρχὴν καὶ ἔρεισμα, ὃ δέξεται καὶ",
 "words": "rest of the air quickly densifies",
-"at": "rest of the air quickly densifies, because beginning"
+"at": "rest of the air quickly densifies, because"
 },
 {
 "n": "941a15",

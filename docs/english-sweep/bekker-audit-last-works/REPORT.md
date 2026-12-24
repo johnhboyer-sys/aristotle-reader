@@ -161,11 +161,17 @@ Three columns open at a line other than 1: Rhetoric to Alexander 1420b5, Plants 
 
 **What applying these files needs:** that pipeline; `anchor_cuts: true` in the manifests of the nine works that lack it (Economics, Mechanics, Physiognomonics, Marvellous Things, Virtues and Vices, Melissus, Colours, Things Heard, The Winds); and the `moved_lines` entry for Plants.
 
+## The mended text (added later on 24 December)
+
+`claude/english-text-faults` (fb075cc) restored the end of Problems 16.13. Two blind readers and the second model placed the two numbers there on the mended text, and all three agree: **915b30 at “and its impetus”, 915b35 at “that moving objects must rebound”** (`Prob/mended.json`).
+**The Problems file now needs the mended text:** those two phrases, and 898a1 in its mended wording, are not in the live text. The phrases of Problems 941a10 and Economics 1345a5 and 1351b15 were cut short before a mended word; their places are the same.
+Against the mended text all 1,777 proposed numbers of the Problems and all 174 of the Economics land. The tables and the trial build above are from before this, on the live text; there are now 3,968 proposed numbers, one more than there.
+
 ## Left out of the anchors, or without Greek or English
 
-- Their word is another number's: Problems 880b14, 889b9, 915b30, 931a34, 953a9; Marvellous Things 832b29, 832b31.
+- Their word is another number's: Problems 880b14, 889b9, 931a34, 953a9; Marvellous Things 832b29, 832b31.
 - The site shows these, but the Greek text has no such line, so nothing is proposed: Problems 872b25, 884a25, 901b35, 932a20, 936a10, 949b25, 952b35, 959b30; Rhetoric to Alexander 1432b10; Melissus 979a10; Marvellous Things 840a35.
-- The line has no English: Problems 859a1 (a title), 915b30, 915b35, 959b35; Melissus 974a1 (a title); Indivisible Lines 969b20, 972a1.
+- The line has no English: Problems 859a1 (a title), 959b35; Melissus 974a1 (a title); Indivisible Lines 969b20, 972a1.
 - New numbers, not on the site now: 35, marked `"live": null` in `result.json`.
 
 ## Figures and letters

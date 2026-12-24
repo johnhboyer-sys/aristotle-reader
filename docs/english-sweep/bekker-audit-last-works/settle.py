@@ -117,6 +117,7 @@ def full_span(a, b):            # from places in the text without markers to the
             if x < z - y or (end and x == z - y): return y + x
             x -= z - y
     return fullp[to(a, False):to(b, True)]
+SHORT = json.load(open(f'{HERE}/phrases.json')) if os.path.exists(f'{HERE}/phrases.json') else {}      # phrases cut short before a word that claude/english-text-faults has mended, so that they are found in both texts; or, where that cannot be, in its wording
 far_twins = []; low1 = {}; LEAD = json.load(open(f'{HERE}/lead.json')) if os.path.exists(f'{HERE}/lead.json') else {}      # figures or Greek letters that open the line's English; they are not counted as words, so the number is put before them by hand
 for k in C:
     for g in C[k]['greek']: low1.setdefault(re.sub(r'\d+$', '', g[0]), g[0])
@@ -140,13 +141,20 @@ for r in rows:
     elif hits != [own]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
     h = rx(at).match(allp, own)
     if h and any(own < q < h.end() for q in MARKS): at = ' '.join(full_span(own, h.end()).split())            # the site's text has a note's marker inside the phrase: the phrase must have it too
+    if r['n'] in SHORT: assert at.startswith(SHORT[r['n']]) or not rx(SHORT[r['n']]).search(allp), r['n']; at = SHORT[r['n']]
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS and not COL.search(r['n']) or COL.search(r['n']) and r['i'] == 0 and C[r['chapter']]['greek'][0][0] != r['n'] else ''))
+if os.path.exists(f'{HERE}/mended.json'):            # numbers whose English was restored after the audit: read against the mended text (claude/english-text-faults), so their word numbers and phrases are that text's
+    for n, z in json.load(open(f'{HERE}/mended.json')).items():
+        r = next(r for r in rows if r['n'] == n); r.pop('dropped', None); r.update(i=z['i'], rule=z['rule'], how='read in the mended text', why=z['why'], words=z['words'], at=z['at'], readers=list(z['readings'].values()), untranslated=False, mended=True, better=None, script=None, script_full_stop_only=None, live=None)
+        out[:] = [x for x in out if f'"{n}"' not in x]; ks = [int(re.match(r'- bekker: "(\d+)', x)[1]) * 10000 + (5000 if re.match(r'- bekker: "\d+b', x) else 0) + int(re.match(r'- bekker: "\d+[ab](\d+)', x)[1]) for x in out]; k0 = int(n[:-3]) * 10000 + (5000 if n[-3] == 'b' else 0) + int(n[-2:])
+        out.insert(sum(k < k0 for k in ks), f'- bekker: "{n}"\n  at: {json.dumps(z["at"], ensure_ascii=False)}\n')
 if os.path.exists(f'{HERE}/moved-lines.yaml'):            # column breaks that stand after a moved line: no number, only the break
     for e in yaml.safe_load(open(f'{HERE}/moved-lines.yaml')).get('extra_anchors', []):
         q = next(i for i, x in enumerate(out) if '"%s"' % re.sub(r'(?<=[ab])\d+$', '1', e['bekker']) in x); out.insert(q + 1, f'- bekker: "{e["bekker"]}"\n  at: {json.dumps(e["at"], ensure_ascii=False)}\n  cut: true\n  number: false\n')
 json.dump(rows, open(f'{HERE}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(f'{HERE}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the English Bekker numbers of {WK} ({cfg["name"]}), books {lo}-{hi}. Nothing reads this file.\n' + ''.join(out))
 S = [r for r in rows if r['how'] not in ('unsettled', 'chapter opening')]
+rows = [r for r in rows if not r.get('mended')]            # the checks and tallies below are on the live text
 for r in rows:            # does a line open at a figure or a Greek letter?
     k = C[r['chapter']]; g = k['raw'][k['wend'][r['i'] - 1] if r['i'] else 0:k['wstart'][r['i']]]
     if re.search(r'[0-9\u0370-\u03ff\u1f00-\u1fff]', g): print('after a figure or Greek letter:', r['n'], r.get('lead', '-'), '|', k['raw'][max(0, k['wstart'][r['i']] - 40):k['wstart'][r['i']]], '>>', r['words'], '|', r['greek'])
