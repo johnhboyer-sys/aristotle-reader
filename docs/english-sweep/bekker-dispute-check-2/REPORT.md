@@ -51,7 +51,7 @@ None of the seven was changed.
 ## John's page for GA and HA
 
 Three of its single-number cards are settled by this: GA 787a5 (now the card's second word, “in like manner”), GA 736b30 (now “Now it is true that the faculty”, which the card does not offer) and HA 505a20 (now “as found in fishes”, not offered either).
-John had not answered them on 24 December. The page has not been changed; an answer from John outranks these.
+John had answered no card, so the three were taken off the page on 24 December (85 cards are left: 4 rule questions, 25 single numbers, 56 lines behind the questions). Nothing else on the page changed.
 
 ## Phrases to reword on `claude/bekker-rehearsal`
 
