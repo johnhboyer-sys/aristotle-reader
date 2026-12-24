@@ -120,6 +120,12 @@ for b in range(1, int(a.books) + 1):
         sa, sd = sent(ALL), sent(DOT)
         chapters[f'{b}.{ch}'] = dict(links={w: sorted(v, key=lines.index) for w, v in sorted(wline.items())}, words=W, raw=raw, wstart=r['wstart'], wend=r['wend'], greek=[[l, TXT[l], start[l], sa[l], sd[l]] for l in lines])
         os.remove(f)
+# Pickard-Cambridge opens Topics 5.7 at 136b33 and 6.12 at 149a38; the Greek opens them at 136b15 and 149a29. The lines between go with their English, at the end of the chapter before.
+for wk, k, prev, upto in (('Top', '5.7', '5.6', '136b33'), ('Top', '6.12', '6.11', '149a38')):
+    if wk != WK: continue
+    g = chapters[k]['greek']; q = [x[0] for x in g].index(upto); mv = g[:q]; chapters[prev]['greek'] += mv; chapters[k]['greek'] = g[q:]
+    for r in rows:
+        if r['chapter'] == k and r['line'] in {x[0] for x in mv}: r['chapter'] = prev; r['now'] = None if r['now'] is None else r['now'] + len(chapters[prev]['words'])
 json.dump(rows, open(f'{a.out}/ticks.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); json.dump(chapters, open(f'{a.out}/chapters.json', 'w', encoding='utf-8'), ensure_ascii=False)
 R = [x for x in rows if x['rules'] is not None]; d = [abs(x['rules'] - x['rules_dot']) for x in R]
 print(len(rows), 'numbers', len({x['bekker'] for x in rows}), 'different;', len(R), 'placed by the script', collections.Counter(x['by'] for x in rows), '; estimated on the site', sum(not x['real'] for x in rows))

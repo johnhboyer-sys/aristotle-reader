@@ -9,6 +9,7 @@ for x in F:
         if i is not None: o = opt.setdefault(i, dict(who=[], why=[])); o['who'].append(who); o['why'] += [why] if why else []
     for r in 'ab':
         add(x[r]['i'], 'reader ' + r, f"{x[r]['rule']}: {x[r]['why']}")
+        if x[r].get('other'): add(x[r]['other']['i'], 'other ' + r, f"without {x[r]['rule']}'s word")
         if x[r].get('objection'): add(x[r]['objection']['i'], 'objection ' + r, 'against the rule: ' + str(x[r]['objection'].get('why')))
     for k in ('rules', 'rules_dot', 'links', 'now'): add(t[k], k)
     ks = sorted(opt); AB = 'ABCDEFGHIJ'; key[n] = {AB[k]: dict(i=i, **opt[i]) for k, i in enumerate(ks)}

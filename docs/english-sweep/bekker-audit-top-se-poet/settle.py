@@ -1,9 +1,12 @@
 """The audit's result for one translation, and the checks on the set as a whole. Needs the pipeline's python (yaml).
-python settle.py OUT READ HERE [BOOKS]    writes HERE/<Work>/result.json and anchors-proposed.yaml. The live anchors are read, never written."""
+The file holds the rule's word for R3, R4, R5 and R6; result.json keeps both words and the readers' preference (`both`).
+python settle.py OUT READ HERE [BOOKS] [--other R3,R4]    writes HERE/<Work>/result.json and anchors-proposed.yaml. The live anchors are read, never written."""
 import collections, glob, json, os, re, sys
 sys.path.insert(0, 'pipeline')
 from aristotle_pipeline import stage1_archive
-O, R, HERE = sys.argv[1:4]; W = os.path.basename(O); T = json.load(open(f'{O}/ticks.json')); C = json.load(open(f'{O}/chapters.json')); SRC = {'Phys': ('phys-hardie', 8), 'Cael': ('cael-stocks', 4)}[W]
+OTHER = sys.argv.pop(sys.argv.index('--other') + 1).split(',') if '--other' in sys.argv else []        # R3,R4,R5,R6: write the readers' word for these, once John has ruled
+if OTHER: sys.argv.remove('--other')
+O, R, HERE = sys.argv[1:4]; W = os.path.basename(O); T = json.load(open(f'{O}/ticks.json')); C = json.load(open(f'{O}/chapters.json')); SRC = {'Top': ('top-pickard', 8), 'SE': ('sr-pickard', 1), 'Poet': ('poet-fyfe', 1)}[W]
 # the site's own order is not Bekker's everywhere (225a35 stood before 225a10), so take the Greek's
 T.sort(key=lambda t: (list(C).index(t['chapter']), next((i for i, g in enumerate(C[t['chapter']]['greek']) if g[0] == t['line']), 10**6)))
 bs = sys.argv[4].split(',') if len(sys.argv) > 4 else sorted({k.split('.')[0] for k in C}); T = [t for t in T if t['chapter'].split('.')[0] in bs]; whole = len(sys.argv) <= 4
@@ -18,21 +21,26 @@ for k, t in prose.items():
 rows = []
 for t in T:
     n = t['bekker']; col = n.endswith(('a1', 'b1')); x = F.get(n); y = third.get(n) if n in need else None; card = None; better = None; ws = C[t['chapter']]['words']
-    if not t['greek']: i, rule, how, why = t['now'], None, 'no Greek line', 'the Greek has no such line; the number is left where the site has it'
-    elif y:
-        i, rule, how, why, better = y['i'], y['rule'], 'third', y['why'], y.get('better'); objs = [x[r]['objection']['i'] for r in 'ab' if x[r].get('objection')]
-        if col and better and any(abs(o - better['i']) <= 2 for o in objs): i, how, why, better = better['i'], 'R3 put aside: a reader and the third', better['why'], None
-        if not y['settled']: card = 'unsettled'
+    both = None
+    if not t['greek']: i, rule, how, why = t['now'], None, 'no Greek line', 'the Greek line is empty; the number is left where the site has it'
+    else:
+        v = y or min((x['a'], x['b']), key=lambda v: abs(v['i'] - t['rules']) if t['rules'] is not None else 0); i, rule, how, why, better = v['i'], v['rule'], 'third' if y else 'two', v['why'], v.get('better')
+        vs = [z for z in (x['a'], x['b'], y) if z and z.get('other') and z['rule'] == rule]
+        if v.get('other') or vs:
+            o = v.get('other') or vs[0]['other']; both = dict(rule=rule, rule_word=dict(i=i, w=' '.join(ws[i:i + 5])), other_word=dict(i=o['i'], w=' '.join(ws[o['i']:o['i'] + 5])), prefer=[z['prefer'] for z in vs], agree=sum(abs(z['other']['i'] - o['i']) <= 2 for z in vs), of=len(vs))
+            if rule in OTHER and abs(o['i'] - i) > 2: i, how, why = o['i'], how + ', the line’s own words', why + '; put on the line’s own first words (--other)'
+        if y and not y['settled']: card = 'unsettled'
         elif better: card = 'better'
-    elif x['r3'] == 'both': o = min((x[r]['objection'] for r in 'ab'), key=lambda o: abs(o['i'] - (t['links'] if t['links'] is not None else o['i']))); i, rule, how, why = o['i'], 'R3', 'R3 put aside: both readers', o['why']
-    else: v = min((x['a'], x['b']), key=lambda v: abs(v['i'] - t['rules']) if t['rules'] is not None else 0); i, rule, how, why = v['i'], v['rule'], 'two', v['why']
     if n in LATER: v = LATER[n]; i, why, how, card, better, rule = v['i'], v['why'], v.get('how', 'end check'), v.get('card'), v.get('better'), v.get('rule', rule)
-    rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, card=card, why=why, better=better, readers=[x[r]['i'] for r in 'ab'] if x else [], third=y['i'] if y else None, script=t['rules'], script_rule=t['by'], script_fullstop=t['rules_dot'], script_fullstop_rule=t['by_dot'], now=t['now'], estimated=not t['real'], greek=t['greek'], words=' '.join(ws[i:i + 6]), sent=x['third'] if x else [], r3=x['r3'] if x else None))
+    moved = bool((y or {}).get('moved') if y else x and x.get('moved'))
+    if moved and how in ('two', 'third'): how = 'moved line'
+    rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, card=card, both=both, added=bool(t.get('added')), why=why, better=better, readers=[x[r]['i'] for r in 'ab'] if x else [], third=y['i'] if y else None, script=t['rules'], script_rule=t['by'], script_fullstop=t['rules_dot'], script_fullstop_rule=t['by_dot'], now=t['now'], estimated=not t['real'], greek=t['greek'], words=' '.join(ws[i:i + 6]), sent=x['third'] if x else [], r3=x['r3'] if x else None))
 bad = []; ns = [r['n'] for r in rows]
 if len(set(ns)) != len(ns): bad.append('a number twice')
 if whole:
     site = {f"{s['id'].split(':')[1]}{t['n']}" for f in glob.glob(f'{os.path.dirname(O)}/dist/{W}/book-*.json') for s in json.load(open(f))['segments'] for t in (s.get('english') or {}).get('bekker', [])}
-    if set(ns) != site: bad.append(f'numbers: missing {site - set(ns)}, extra {set(ns) - site}')
+    add = {r['n'] for r in rows if r['added']}; print('added, no number on the site:', sorted(add))
+    if set(ns) - add != site or add & site: bad.append(f'numbers: missing {site - set(ns)}, extra {set(ns) - site}')
     lines = [g[0] for k in C for g in C[k]['greek'] if re.fullmatch(r'\d+[ab](1|\d*[05])', g[0])]; print('Greek lines 1, 5, 10 ... that have no number on the site:', [l for l in dict.fromkeys(lines) if l not in ns])
 mv = [r['n'] for r in rows if r['how'] == 'moved line']; print('moved lines, on their true words:', mv)
 stay = [r for r in rows if r['how'] != 'moved line']
@@ -66,4 +74,6 @@ print('how settled:', dict(collections.Counter(r['how'] for r in rows)), 'sent t
 print('for John:', [(r['n'], r['card'], r['rule'], r['i'], (r['better'] or {}).get('i')) for r in rows if r['card']])
 for k, q in (('script', 'script_rule'), ('script_fullstop', 'script_fullstop_rule')): print(f'{k} overturned (over 2 words), by its rule:', {u: f"{sum(r[q] == u and abs(r['i'] - r[k]) > 2 for r in rows)} of {sum(r[q] == u for r in rows)}" for u in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
 print('column starts:', sum(r['n'].endswith(('a1', 'b1')) for r in rows), 'R3 put aside', sum(r['how'].startswith('R3 put') for r in rows), '| how the readers took R3:', dict(collections.Counter(r['r3'] for r in rows if r['r3'])))
+open_ = [r for r in rows if r['both'] and abs(r['both']['rule_word']['i'] - r['both']['other_word']['i']) > 2]
+print('two words kept, over two words apart, by rule:', {u: (len(v := [r for r in open_ if r['both']['rule'] == u]), 'readers’ votes', dict(collections.Counter(q for r in v for q in r['both']['prefer']))) for u in ('R3', 'R4', 'R5', 'R6')})
 sys.exit(bool(bad))
