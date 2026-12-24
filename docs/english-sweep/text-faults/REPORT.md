@@ -8,7 +8,7 @@ compared with its print, stops and list numbers included. **326 places mended in
 
 | | Mended | The print has it too | No print to settle it |
 |---|---|---|---|
-| Listed by the audits or in the brief (97) | 49 | 48 | 0 |
+| Listed by the audits or in the brief (113) | 48 (49 entries) | 65 | 0 |
 | Found by the wider search | 277 | see below | 4 |
 
 80 of the 326 were read on the page image; 246 rest on the scans' own text (two scans of the edition agree for 214). By kind: 206 stops, marks and capitals,
@@ -16,20 +16,20 @@ compared with its print, stops and list numbers included. **326 places mended in
 
 Worst: Pol. 1266b34 (a line and a half garbled); EN 1121a ("and falls short in" lost); HA IX.37 ("In marine creatures, also, one" twice);
 Meta. 1002a ("generation and instruction" for "destruction"); Pol. 1286b ("have guards" for "gave guards"), 1298b ("party" for "partly"), 1335a ("in-developed"
-for "ill-developed"); Cael. 308a ("and absolute lightness" lost); "he" for "be" seven times in the Metaphysics.
+for "ill-developed"); Cael. 308a ("and absolute lightness" lost); "he" for "be" nine times in the Metaphysics.
 
 ## Listed, but the print has them: left alone
 
 - **GA** 743a35, 748b16, 756a23, 757b13, 758a3, 758b26, 758b32, 759b34, 762b15, 762b21, 767a30 ("medical condition"), 771b1, 780a5, 781a35, 783b21 ("this phenomena"), 788b14 ("found").
-- **HA** 487b4, 488a27, 490b21, 496b22, 498b9, 499a26, 499b31, 502b1, 505a8 ("Morever"), 505a33 (the dots and the repeat), 506a18, 509a21, 513a30, 517a9 (a dash), 517a25,
+- **HA** 487b4, 488a27, 490a1 (the list ends there), 490b21, 496b22, 498b9, 499a26, 499b31, 502b1, 505a8 ("Morever"), 505a33 (the dots and the repeat), 506a18, 509a21, 513a30, 517a9 (a dash), 517a25,
   517b18, 521a24, 521b33, 525a26, 532b12, 533a8, 540a29, 540b10, 541a12, 541a24, 542b9, 543a24, 549b10 ("less then"), 555a17, 558a31, 559a11, 562a7, 562a26 ("yokes"), 566b3, 567a12, 567a13, 568a24,
-  573a7, 575a20, 575b14, 576b20, 578a19, 579b22, 582b3, 582b27, 586a3. (490a1, 492b13 and 585a26 are not counted: a list that ends where Thompson ends it, a dash, and a chapter break.)
+  573a7, 575a20, 575b14, 576b20, 578a19, 579b22, 582b3, 582b27, 586a3. (492b13, a dash, and 585a26, a chapter break, are not counted.)
 - **Ellis** III.5 "there will no inconvenience".
 - The Greek slips in the GA and HA list (718b10, 765b18, 491a10, 548a11, 551b3, ς inside words) are for the Greek text, not this job.
 
 ## Slips of the print where our copy already reads better: left alone
 
-Pol. 1328b24 (print "ought to share is every sort"), Pol. 1274a25 ("the first people who"), Meta. 1057a1 ("for if is fewer"), Phys. 219a20 ("in motion identical"), Phys. 234a8 ("is such that that there").
+Pol. 1328b25 (print "ought to share is every sort"), Pol. 1274a25 ("the first people who"), Meta. 1057a1 ("for if is fewer"), Phys. 219a20 ("in motion identical"), Phys. 234a5 ("is such that that there").
 The print's own, and ours too: Bouchier APo. I.6 no stop after "premises"; MM II.11 "the way, For"; Prob. VI.4 and XVI.13 no closing stop; Rh. Al. 5 "possible,it".
 
 ## Open: what to look up
@@ -78,7 +78,7 @@ Where the scan prints a dash. A low count: a pair is counted only when the scan'
 | ia-farquharson | 1 | 0 |
 | **All** | **1951** | **330** |
 
-Ellis's were not dashes. His print has a semicolon in those places (19 of them), so they were mended.
+Ellis's were not dashes. His print has a semicolon or colon in those places (18 of them), so they were mended.
 
 ## What moved with the text
 
@@ -103,7 +103,7 @@ Ellis's were not dashes. His print has a semicolon in those places (19 of them),
 ## Checks
 
 - The new parse is the old one with exactly the 326 recorded changes (`../apply/verify.py`).
-- Pipeline tests 4,745 passed. Scripts 321 passed. One app test and one shared file fail here for want of the whole built corpus.
+- Pipeline tests 4,745 passed. Scripts 321 passed. App 255 passed, 1 failed; shared 2,205 passed, 4 failed: all five want the whole built corpus or `/private/tmp` (HANDOFF-ENGLISH 8). Two timing tests failed under load and pass alone.
 - The 26 works touched were built before and after (`check_build.py`): 1.84 million English words, 34,791 markers, Greek and all else the same. The full site and link gate were not run.
 - Three placed numbers changed because the column starts are estimates that snap to a full stop: APr. 54a35 now stands on its phrase; **APo. 83b5 lost its place and is estimated** (the false stop we removed had held it); Phys. 226b35, never on its phrase, fell on another sentence. The audits' own column starts cure all three.
 
