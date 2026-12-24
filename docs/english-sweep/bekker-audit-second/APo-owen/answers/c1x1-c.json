@@ -1,0 +1,330 @@
+[
+ {
+  "n": "71a25",
+  "i": 65,
+  "w": "that we possess knowledge",
+  "rule": "R4",
+  "why": "ἢ λαβεῖν συλλογισμόν (75) comes after the rest of the line; 60 + round(3/16 x 26) = 65",
+  "settled": true,
+  "better": {
+   "i": 60,
+   "w": "Perhaps however we must",
+   "why": "the fraction falls inside the line's own clause; everything from the sentence start (ἴσως φατέον) is this line's"
+  }
+ },
+ {
+  "n": "71b25",
+  "i": 60,
+  "w": "it will not produce",
+  "rule": "R1",
+  "why": "ποιήσει is 'it will ... produce'; own 2 (it will), earlier 1 (not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "71b30",
+  "i": 63,
+  "w": "they must be causes",
+  "rule": "R7",
+  "why": "δεῖ εἶναι; own 3 (they must be), earlier 4 (causes and more known), but only 'and prior' follows before the semicolon: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72a5",
+  "i": 78,
+  "w": "and those nearest which",
+  "rule": "R6",
+  "why": "'those ... which are singular' is τὰ καθ' ἕκαστα, 'and' is δέ; own 2, earlier 1 (nearest): stays at the clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72b20",
+  "i": 72,
+  "w": "is indemonstrable And this",
+  "rule": "R2",
+  "why": "ἀναπόδεικτον with its copula; no earlier words follow, too few between for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "73b15",
+  "i": 60,
+  "w": "the wound because he",
+  "rule": "R1",
+  "why": "σφαγήν with its article; 'through' is κατά of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "73b25",
+  "i": 70,
+  "w": "Let then the expressions",
+  "rule": "R6",
+  "why": "sentence start; 'Let ... defined' is this line's διωρίσθω",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74a20",
+  "i": 61,
+  "w": "at least to be",
+  "rule": "R1",
+  "why": "γε has its own English, then δειχθῆναι and κατὰ πάντων; 'possible' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74a25",
+  "i": 60,
+  "w": "to be universally inherent",
+  "rule": "R2",
+  "why": "ὑπάρχειν closes the sentence; own 2 (to be), earlier 1 (universally): stays; R5 lacks 8 words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75a10",
+  "i": 60,
+  "w": "but let it be",
+  "rule": "R7",
+  "why": "opens on 'be present' (53); own 2, earlier 5 (with C not of necessity): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75a20",
+  "i": 60,
+  "w": "it is not possible",
+  "rule": "R1",
+  "why": "ἔστιν is 'it is ... possible'; own 2 (it is), earlier 1 (not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75a30",
+  "i": 73,
+  "w": "per se inherent and",
+  "rule": "R1",
+  "why": "καθ' αὑτὰ ὑπαρχόντων; 'of things' is περὶ τῶν; only 'scientific demonstrations' stands before, so no R4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a1",
+  "i": 68,
+  "w": "not of the same",
+  "rule": "R7",
+  "why": "opens on 'these arguments' (61); own 2, earlier 5 (are adapted to other things): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76a40",
+  "i": 60,
+  "w": "the genus under science",
+  "rule": "R2",
+  "why": "γένει; own 2 (the genus), earlier 2 (under science): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b5",
+  "i": 65,
+  "w": "arithmetic assumes unities and",
+  "rule": "R1",
+  "why": "ἀριθμητική; own 1, earlier 1 (unities), 'assumes' supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77a10",
+  "i": 68,
+  "w": "that it is impossible",
+  "rule": "R1",
+  "why": "τὸ δὲ μὴ ἐνδέχεσθαι; before it only 'no' and 'however' are this line's, 2 of 4, so no R6",
+  "settled": true,
+  "better": {
+   "i": 64,
+   "w": "no demonstration however assumes",
+   "why": "the line opens a Greek sentence, and the English sentence opens here with its οὐδεμία and δέ"
+  }
+ },
+ {
+  "n": "77a15",
+  "i": 60,
+  "w": "in respect of the",
+  "rule": "R2",
+  "why": "τὸ τρίτον, all of 'in respect of the third', closes the sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77b10",
+  "i": 88,
+  "w": "if he demonstrate any",
+  "rule": "R7",
+  "why": "opens on 'It is evident' (68); own 8 (it is evident that he does well, thus), earlier 11 (who disputes with a geometrician, so far as he is such): moves",
+  "settled": true,
+  "better": {
+   "i": 68,
+   "w": "It is evident then",
+   "why": "φανερὸν ὅτι καὶ καλῶς, the greater part of the line, stands here, set before the εἰ-clause of the line before"
+  }
+ },
+ {
+  "n": "79b1",
+  "i": 60,
+  "w": "C is present with",
+  "rule": "R1",
+  "why": "Α παντὶ τὸ Γ; 'for if' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79b5",
+  "i": 63,
+  "w": "way it can be",
+  "rule": "R1",
+  "why": "τρόπον; 'the same' is τὸν αὐτόν of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a30",
+  "i": 65,
+  "w": "but with no individual",
+  "rule": "R6",
+  "why": "clause opens on δ' οὐδενί; own 4, earlier 3 (of the other): stays; 'is present' stands with the earlier clause, which shares the verb",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80b1",
+  "i": 71,
+  "w": "but not present with",
+  "rule": "R7",
+  "why": "from 'C' (62) own 1, earlier 8 (is assumed present with the whole of A): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80b20",
+  "i": 64,
+  "w": "but only the major",
+  "rule": "R7",
+  "why": "from 'propositions' (60) own 1, earlier 3 (cannot be false): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b1",
+  "i": 63,
+  "w": "from universals but induction",
+  "rule": "R1",
+  "why": "ἐκ τῶν καθόλου; 'demonstration is' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b15",
+  "i": 68,
+  "w": "hypotheses since it is",
+  "rule": "R7",
+  "why": "from 'the same are' (60) own 3, earlier 5 (principles and what are called): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "82b35",
+  "i": 67,
+  "w": "is clear but that",
+  "rule": "R7",
+  "why": "from 'the progression stops' (58) own 3, earlier 6 (if it does so in affirmation): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83a1",
+  "i": 60,
+  "w": "are predicated with respect",
+  "rule": "R2",
+  "why": "own 2 (are predicated), earlier 4 (with respect to what), but fewer than three own words follow in the sentence: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83a25",
+  "i": 60,
+  "w": "signify that the thing",
+  "rule": "R1",
+  "why": "σημαίνει, earliest of the first three; own 9 (signify that the thing of which they are predicated), earlier 6 (is that which it is or): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b1",
+  "i": 60,
+  "w": "as being either the",
+  "rule": "R1",
+  "why": "οἷον ἢ γένος ὄν",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "84b30",
+  "i": 63,
+  "w": "that and that this",
+  "rule": "R7",
+  "why": "from 'this' (60) own 1, earlier 2 (is not): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85a1",
+  "i": 60,
+  "w": "an immediate proposition but",
+  "rule": "R1",
+  "why": "πρότασις ἄμεσος",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85a10",
+  "i": 68,
+  "w": "and this is with",
+  "rule": "R7",
+  "why": "from 'will' (62) own 2 (will fall), earlier 4 (never external to E): moves; Owen has a negative our Greek lacks",
+  "settled": true,
+  "better": null,
+  "text": "Owen reads 'with what it need not be present'; our Greek has ᾧ δεῖ ὑπάρχειν without a negative"
+ },
+ {
+  "n": "85b5",
+  "i": 60,
+  "w": "one of these arguments",
+  "rule": "R1",
+  "why": "ἅτερος λόγος; own 6 (one of these arguments does apply), earlier 5 (not more to universal than): stays; R5 lacks 8 words",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "86a10",
+  "i": 60,
+  "w": "the universal is better",
+  "rule": "R2",
+  "why": "καθόλου; own 2 (the universal), earlier 2 (is better): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "87a20",
+  "i": 60,
+  "w": "but that A is",
+  "rule": "R6",
+  "why": "τὸ δὲ Α τῷ Β; the clause opens with this line's δέ",
+  "settled": true,
+  "better": null
+ }
+]

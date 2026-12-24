@@ -1,0 +1,740 @@
+[
+{
+"n": "41b40",
+"i": 111,
+"w": "there is nothing to",
+"rule": "R1",
+"why": "'there is nothing' renders οὐδὲν; R5 fails on 8 words; R7 own 5, earlier 2",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a1",
+"i": 133,
+"w": "many syllogisms; or again",
+"rule": "R1",
+"why": "'many' renders πλείους; R5 fails on 8 words",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a5",
+"i": 184,
+"w": "conclusions, as A and",
+"rule": "R1",
+"why": "'conclusions' renders τὰ συμπεράσματα",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a10",
+"i": 255,
+"w": "as a whole, but",
+"rule": "R1",
+"why": "'as a whole' renders ὡς ὅλον",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a15",
+"i": 318,
+"w": "the syllogism would be",
+"rule": "R1",
+"why": "R7 own 4, earlier 4 (from A B alone): tie, stays",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a20",
+"i": 387,
+"w": "will happen to be",
+"rule": "R1",
+"why": "'will happen' renders συμβαίνει; R7 own 5, earlier 2",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a25",
+"i": 454,
+"w": "not E, but some",
+"rule": "R1",
+"why": "'not E' renders μὴ τὸ Ε",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a30",
+"i": 516,
+"w": "of the primary problem",
+"rule": "R1",
+"why": "'of the primary' renders τοῦ ἐξ ἀρχῆς",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a35",
+"i": 573,
+"w": "for the perfection of",
+"rule": "R1",
+"why": "'for the perfection' renders πρὸς τὴν τελείωσιν",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42a40",
+"i": 629,
+"w": "the thesis. When then",
+"rule": "R1",
+"why": "'the thesis' renders θέσιν; 'to' is earlier",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b1",
+"i": 631,
+"w": "When then the syllogisms",
+"rule": "R6",
+"why": "clause opens on 'When ... are taken' (λαμβανομένων)",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b5",
+"i": 675,
+"w": "When, however, the conclusion",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b10",
+"i": 731,
+"w": "than the terms by",
+"rule": "R1",
+"why": "'than the terms' renders τῶν ὅρων; R7 own 3, earlier 2",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b15",
+"i": 793,
+"w": "the propositions were even",
+"rule": "R1",
+"why": "'the propositions' renders αἱ; 'since' is earlier",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b20",
+"i": 851,
+"w": "the last term alone",
+"rule": "R1",
+"why": "'the last term' renders τὸν ἔσχατον; 'to' renders πρὸς on 42b19",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b25",
+"i": 920,
+"w": "so that the conclusions",
+"rule": "R7",
+"why": "own 2 (a syllogism), earlier 4 (to one term alone): moves",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b30",
+"i": 981,
+"w": "is concluded in many",
+"rule": "R7",
+"why": "R6 to 'for', then own 1 (for), earlier 2 (that which): moves",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b35",
+"i": 1035,
+"w": "through the first in",
+"rule": "R1",
+"why": "'through the first' renders διὰ τοῦ πρώτου",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "42b40",
+"i": 1096,
+"w": "and in the last",
+"rule": "R1",
+"why": "'and in the last' renders καὶ τῷ ἐσχάτῳ",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43a1",
+"i": 1104,
+"w": "it appears most difficult",
+"rule": "R4",
+"why": "'an universal affirmative' comes after the rest of the line; 1/12 of 1103-1118",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43a5",
+"i": 1159,
+"w": "is proved in all",
+"rule": "R6",
+"why": "'is proved' renders δείκνυται and opens the clause",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43a10",
+"i": 1238,
+"w": "for they are in",
+"rule": "R6",
+"why": "clause opens on 'for' (γὰρ)",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43a15",
+"i": 1290,
+"w": "it is easier to",
+"rule": "R1",
+"why": "'it is' renders ἐστὶ; R7 own 5, earlier 4 (to subvert, is plain)",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43a20",
+"i": 1352,
+"w": "how we may always",
+"rule": "R1",
+"why": "'how' renders πῶς; 'We must now describe' is 43a22",
+"free": false,
+"text": null,
+"objection": {
+"i": 1348,
+"w": "We must now describe",
+"why": "R1 passes over the chapter's opening words"
+}
+},
+{
+"n": "43a25",
+"i": 1397,
+"w": "Of all beings then",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43a30",
+"i": 1452,
+"w": "others not previously of",
+"rule": "R1",
+"why": "'others' renders ἄλλα",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43a35",
+"i": 1515,
+"w": "for we sometimes say",
+"rule": "R1",
+"why": "'for we ... say' opens the line",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43a40",
+"i": 1576,
+"w": "singulars be predicated of",
+"rule": "R1",
+"why": "'singulars' renders καθ' ἕκαστα; 'nor' is earlier",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b1",
+"i": 1621,
+"w": "Still it is requisite",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b5",
+"i": 1667,
+"w": "cannot be in it",
+"rule": "R1",
+"why": "'cannot' renders ἐνδέχεται too; R5 fails on 8 words",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b10",
+"i": 1733,
+"w": "any one has of",
+"rule": "R1",
+"why": "'any one has' renders εὐπορῇ τις; R7 own 3, earlier 2",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b15",
+"i": 1803,
+"w": "it is doubtful whether",
+"rule": "R1",
+"why": "'it is doubtful' renders ἄδηλον",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b20",
+"i": 1880,
+"w": "for the other is",
+"rule": "R1",
+"why": "'for' renders καὶ γὰρ",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b25",
+"i": 1946,
+"w": "these—for they were",
+"rule": "R1",
+"why": "'these' renders τούτοις; 'in' renders ἐν on 43b24",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b30",
+"i": 2025,
+"w": "as those which \"man\"",
+"rule": "R1",
+"why": "'as' renders οἷον; R7 own 5, earlier 5: tie, stays",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b35",
+"i": 2082,
+"w": "from propositions, all or",
+"rule": "R1",
+"why": "'from' renders ἐκ",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "43b40",
+"i": 2143,
+"w": "should look to the",
+"rule": "R4",
+"why": "'of what is confirmed' comes after most of the line; 7/26 of 2131-2175",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a1",
+"i": 2214,
+"w": "each follows, for if",
+"rule": "R1",
+"why": "'each' renders ἑκάτερον; R7 tie 1-1",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a5",
+"i": 2280,
+"w": "cannot be with it",
+"rule": "R1",
+"why": "'cannot be with it' renders μὴ ἐνδέχεται αὐτῷ παρεῖναι",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a10",
+"i": 2356,
+"w": "but of that which",
+"rule": "R1",
+"why": "'but of that which' renders ὃ δὲ",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a15",
+"i": 2426,
+"w": "let the things present",
+"rule": "R1",
+"why": "'the things present with E' opens the line; 'again' is earlier",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a20",
+"i": 2494,
+"w": "G are identical, A",
+"rule": "R1",
+"why": "'G' renders τὸ Η; 'C and' is earlier",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a25",
+"i": 2554,
+"w": "again, if B and",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a30",
+"i": 2623,
+"w": "E, so that neither",
+"rule": "R1",
+"why": "'E' renders τὸ Ε",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a35",
+"i": 2700,
+"w": "into a particular one",
+"rule": "R1",
+"why": "'into a particular one' renders τῇ κατὰ μέρος",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44a40",
+"i": 2756,
+"w": "E we must look",
+"rule": "R1",
+"why": "'E' is the line's first word; 'as in the case of' is earlier",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b1",
+"i": 2776,
+"w": "K C than to",
+"rule": "R1",
+"why": "'K C' renders τὸ Κ Γ; 'to' renders εἰς on 44a40",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b5",
+"i": 2843,
+"w": "and if it does",
+"rule": "R7",
+"why": "own 1 (does), earlier 6 (those ... under them): moves",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b10",
+"i": 2899,
+"w": "the middle term, and",
+"rule": "R1",
+"why": "'the middle' renders μέσον",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b15",
+"i": 2970,
+"w": "a negative is converted",
+"rule": "R1",
+"why": "'a negative' renders τὸ στερητικόν; R7 tie 2-2",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b20",
+"i": 3038,
+"w": "and we must not",
+"rule": "R7",
+"why": "own 2 (all syllogisms), earlier 6 (are ... figures): moves",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b25",
+"i": 3082,
+"w": "That other modes of",
+"rule": "R1",
+"why": "sentence and line open together",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b30",
+"i": 3143,
+"w": "the consequents are identical",
+"rule": "R1",
+"why": "'the consequents' renders τὰ ἑπόμενα",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b35",
+"i": 3198,
+"w": "D and H, both",
+"rule": "R1",
+"why": "'D' renders τὸ Δ; 'as' is earlier",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "44b40",
+"i": 3244,
+"w": "because our inspection is",
+"rule": "R1",
+"why": "'because' renders ὅτι",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a1",
+"i": 3265,
+"w": "but what is identical",
+"rule": "R7",
+"why": "own 3 (we must take), earlier 7 (as a middle ... different): moves",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a5",
+"i": 3308,
+"w": "cannot be with the",
+"rule": "R1",
+"why": "'cannot be with' renders ἐνδέχεται ... ὑπάρχειν",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a10",
+"i": 3370,
+"w": "to be with the",
+"rule": "R1",
+"why": "'to be with the same thing' renders τῷ αὐτῷ παρεῖναι",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a15",
+"i": 3440,
+"w": "since every thing is",
+"rule": "R7",
+"why": "own 1 (being), earlier 6 (the same as a certain H): moves",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a20",
+"i": 3480,
+"w": "arises through these. Nevertheless",
+"rule": "R1",
+"why": "'arises through these' renders γίγνεσθαι διὰ τούτων",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a25",
+"i": 3526,
+"w": "through consequents, and those",
+"rule": "R1",
+"why": "'through consequents' renders διὰ τῶν ἑπομένων",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a30",
+"i": 3589,
+"w": "B is with every",
+"rule": "R1",
+"why": "'B' is the line's first word",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a35",
+"i": 3668,
+"w": "demonstration per impossibile will",
+"rule": "R1",
+"why": "'demonstration per impossibile' renders διὰ τοῦ ἀδυνάτου δεῖξις",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45a40",
+"i": 3724,
+"w": "B happens to be",
+"rule": "R1",
+"why": "'B' renders τὸ Β; R7 tie 1-1",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45b1",
+"i": 3752,
+"w": "that A will be",
+"rule": "R1",
+"why": "'that' renders ὅτι",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45b5",
+"i": 3806,
+"w": "assume some common term",
+"rule": "R1",
+"why": "'assume some' renders τινα λαβεῖν; R7 own 2, earlier 1",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45b10",
+"i": 3860,
+"w": "both premises are laid",
+"rule": "R1",
+"why": "'both' renders ἀμφότεραι; R7 own 5, earlier 1",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45b15",
+"i": 3914,
+"w": "to syllogize ostensively, and",
+"rule": "R1",
+"why": "'to syllogize' renders συλλογίζεσθαι; R7 own 5, earlier 5: tie, stays",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45b20",
+"i": 3970,
+"w": "but it is necessary",
+"rule": "R6",
+"why": "clause opens on 'but' (δὲ)",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45b25",
+"i": 4022,
+"w": "E is assumed to",
+"rule": "R1",
+"why": "'E' renders τὸ Ε; R7 own 5, earlier 3",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "45b30",
+"i": 4087,
+"w": "and the syllogism both",
+"rule": "R4",
+"why": "'through terms the same' comes after most of the line; 5/20 of 4081-4104",
+"free": false,
+"text": null,
+"objection": {
+"i": 4090,
+"w": "both of the contingent",
+"why": "the fraction lands on words of 45b29 and 45b31"
+}
+},
+{
+"n": "45b40",
+"i": 4193,
+"w": "and these may not",
+"rule": "R6",
+"why": "clause opens on 'and' (δ')",
+"free": false,
+"text": null,
+"objection": null
+},
+{
+"n": "46a1",
+"i": 4214,
+"w": "the premises and assumption",
+"rule": "R1",
+"why": "'the premises' renders αἱ προτάσεις",
+"free": false,
+"text": null,
+"objection": null
+}
+]

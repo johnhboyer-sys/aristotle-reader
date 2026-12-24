@@ -471,10 +471,10 @@
  },
  {
   "n": "55b15",
-  "i": 2806,
-  "w": "with every B but",
-  "rule": "R1",
-  "why": "R7 count own 2, earlier 1 (B): stays",
+  "i": 2809,
+  "w": "but with no C",
+  "rule": "R7",
+  "why": "own 1 (every), earlier 2 (with B): moves",
   "free": false,
   "text": null,
   "objection": null
@@ -514,7 +514,7 @@
   "i": 3055,
   "w": "but with no pitch",
   "rule": "R6",
-  "why": "'but' renders δ'; R7 own 3, earlier 1 (pitch)",
+  "why": "'but' renders δ'; R7 own 2 (but, no), earlier 2 (with pitch): tie, stays",
   "free": false,
   "text": null,
   "objection": null
@@ -564,7 +564,7 @@
   "i": 3291,
   "w": "but with something white",
   "rule": "R6",
-  "why": "'but' renders δέ; R7 own 3, earlier 1 (white)",
+  "why": "'but' renders δέ; R7 own 2 (but, something), earlier 2 (with white): tie, stays",
   "free": false,
   "text": null,
   "objection": null

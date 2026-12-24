@@ -11,6 +11,7 @@ def load(k, AU, RD):
     for f in glob.glob(f'{O}/starts-*.json'): starts.update(json.load(open(f)))
     for f in sorted(glob.glob(f'{R}/answers/*.json'), key=lambda f: f.rsplit('-', 1)[1]):
         p, r = os.path.basename(f)[:-5].rsplit('-', 1)
+        if p[0] == 's': continue                                  # the end check: scored by sample.py, never a vote here
         for x in json.load(open(f)):
             b, lo = where[p] if p in where else (None, None)
             if b is None: b, lo = starts[p][x['n']]
