@@ -32,6 +32,7 @@ import yaml
 
 from . import greek_lines
 from .refs import ref_key
+from .sigma import sigma_forms
 
 
 def tlg_tokens(xml_path: Path) -> list[dict]:
@@ -58,7 +59,7 @@ def tlg_tokens(xml_path: Path) -> list[dict]:
                 j += 1
             if j == len(lines):
                 raise ValueError(f"hyphenated line with no continuation: {loc}")
-            words[-1] = words[-1][:-1] + lines[j][3].pop(0)
+            words[-1] = sigma_forms(words[-1][:-1] + lines[j][3].pop(0))
     out = []
     for loc, b, c, words in lines:
         for w, text in enumerate(words):

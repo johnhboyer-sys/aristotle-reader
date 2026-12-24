@@ -18,6 +18,7 @@ from pathlib import Path
 
 from . import greek_lines
 from .config import BUILD_DIR, SOURCES_DIR, Manifest
+from .sigma import sigma_forms
 
 
 def _strip_bars(text: str) -> str:
@@ -170,7 +171,8 @@ def parse_spine(path: Path, manifest: Manifest) -> dict:
 def _rejoin_hyphens(flat: list[dict]) -> None:
     """Rejoin hyphenated words: a line ending in "-" takes the first
     whitespace-delimited token of the next line (which may sit in the next
-    column)."""
+    column). A first half that ends in ς (ὥς-) keeps it here; _segments gives
+    the joined word its σ."""
     for i, line in enumerate(flat):
         if not line["text"].endswith("-"):
             continue
@@ -235,7 +237,8 @@ def _parse_sections(rows: list, manifest: Manifest) -> dict:
 
 def _segments(flat: list[dict], headings: list[dict], manifest: Manifest) -> dict:
     """Group flat Bekker lines into per-(book, column) segments, preserving
-    document order."""
+    document order. Every loader ends here, with its words joined, so this is
+    where each sigma takes its form (see sigma.py)."""
     segments: list[dict] = []
     seg_by_key: dict[tuple, dict] = {}
     unassigned: list[dict] = []
@@ -255,7 +258,7 @@ def _segments(flat: list[dict], headings: list[dict], manifest: Manifest) -> dic
             }
             seg_by_key[key] = seg
             segments.append(seg)
-        entry = {"n": line["n"], "text": line["text"]}
+        entry = {"n": line["n"], "text": sigma_forms(line["text"])}
         if line.get("sub"):
             entry["sub"] = line["sub"]
         if line.get("joined"):
