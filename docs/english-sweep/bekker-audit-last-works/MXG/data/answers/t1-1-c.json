@@ -1,0 +1,208 @@
+[
+ {
+  "n": "974a1",
+  "i": 0,
+  "w": "MELISSUS says that, if",
+  "rule": "R3",
+  "why": "not translated: the line is only the Greek title",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "975a30",
+  "i": 184,
+  "w": "Melissus’s sense of the",
+  "rule": "R5",
+  "why": "three words close the sentence and 11 words of the line before follow the R1 place: 143 + round(24/27 x 46)",
+  "settled": true,
+  "better": {
+   "i": 189,
+   "w": "For he himself attributes",
+   "why": "184 stands inside the English of πρὸς ἐκεῖνον προσαγορεῦσαι, the line before; the rest of this line, ἅπαντα γὰρ εἶναι, begins at For"
+  },
+  "r3": null
+ },
+ {
+  "n": "975b15",
+  "i": 515,
+  "w": "but by nature there",
+  "rule": "R7",
+  "why": "from \"and separation\": own 2, earlier at least 3 (many things are, with at any time): moves to τῇ δὲ φύσει",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "975b20",
+  "i": 595,
+  "w": "there would be some",
+  "rule": "R1",
+  "why": "γιγνόμενα ἄττα, with the short words that open the phrase; but = ἀλλὰ of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "975b25",
+  "i": 659,
+  "w": "have contended along these",
+  "rule": "R1",
+  "why": "ἠξιώκασιν = have contended; own 4 (with the All), earlier 4 (along these lines, is): a tie, stays; too few earlier words for R5",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "976a10",
+  "i": 1019,
+  "w": "Fate hath appointed That",
+  "rule": "R1",
+  "why": "εἶναι χρεόν ἐστι (packet μέχρι ὄν ἐστι) = Fate hath appointed; for = γὰρ of the line before; own words not outnumbered: stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "976a30",
+  "i": 1328,
+  "w": "could the One be",
+  "rule": "R1",
+  "why": "ἂν εἴη = could be; how = πῶς of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "976b25",
+  "i": 1825,
+  "w": "can be void; whence",
+  "rule": "R7",
+  "why": "οὐδὲ = Nought; from there own 1, earlier 3 (of the whole): moves, and can be void, whence follow",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "976b30",
+  "i": 1900,
+  "w": "what he has said",
+  "rule": "R4",
+  "why": "τῷ αὐτῷ μένοντος comes after change of form in an object: 1895 + round(4/38 x 52)",
+  "settled": true,
+  "better": {
+   "i": 1912,
+   "w": "consisting in a change",
+   "why": "1900 is ἐκ τῶν εἰρημένων αὐτῷ, a later line; this line's English is the phrase consisting in a change of form in an object which remains"
+  },
+  "r3": null
+ },
+ {
+  "n": "977a10",
+  "i": 2167,
+  "w": "found not merely placed",
+  "rule": "R5",
+  "why": "four words close the sentence and 9 words of the line before follow: 2103 + round(34/38 x 71)",
+  "settled": true,
+  "better": {
+   "i": 2174,
+   "w": "For since there is",
+   "why": "2167 is inside the English of the line before; the greater part of this line, ἐπεὶ γὰρ οὐκ ἔστι σῶμα, begins at For"
+  },
+  "r3": null
+ },
+ {
+  "n": "978a5",
+  "i": 331,
+  "w": "he does not see",
+  "rule": "R1",
+  "why": "ὁρᾷ = he does see; own 2, earlier 1 (not): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "978a15",
+  "i": 478,
+  "w": "God is not necessarily",
+  "rule": "R1",
+  "why": "οὐδὲ τὸν θεὸν ἀνάγκη; only ψιμμύθιον comes late, so not R4; own 8, earlier 3 (any more than): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "978a20",
+  "i": 537,
+  "w": "any magnitude which has",
+  "rule": "R1",
+  "why": "μέγεθος ὄν = any magnitude; own 2, earlier 2 (has no; which is supplied): a tie, stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "978b15",
+  "i": 1059,
+  "w": "Again, as regards Being",
+  "rule": "R5",
+  "why": "one closing word (πεπεράνθαι); the free English of ἐνίοις οὐ συμβαίνει, the line before, runs on for more than 8 words: next clause, πάλιν = Again",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "979a1",
+  "i": 1374,
+  "w": "one another, why should",
+  "rule": "R3",
+  "why": "1357 + round(18/29 x 28); it stands at ἄλληλα, and passing (ἰέναι) is only two words back; by = τῷ of the line before",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "979a5",
+  "i": 1436,
+  "w": "declare that such a",
+  "rule": "R1",
+  "why": "φύσει read as φήσει = declare; own 2, earlier 3 (such a One), but only two own words (is many) would follow: stays",
+  "settled": true,
+  "better": {
+   "i": 1441,
+   "w": "is many. For he",
+   "why": "the line opens πολλὰ εἶναι = is many; the Greek shown has φύσει, so declare answers nothing the reader sees, and such a One is the line before"
+  },
+  "r3": null
+ },
+ {
+  "n": "979a25",
+  "i": 184,
+  "w": "For, he says, if",
+  "rule": "R1",
+  "why": "εἰ μὲν γὰρ = For, if; opens the sentence",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "980b15",
+  "i": 1217,
+  "w": "at the same moment",
+  "rule": "R1",
+  "why": "ἐν τῷ αὐτῷ χρόνῳ; own 4, earlier 4 at most (are not all similar): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ },
+ {
+  "n": "980b20",
+  "i": 1302,
+  "w": "This and all his",
+  "rule": "R1",
+  "why": "καὶ οὕτως (read as οὗτοι) = This and; own 2, earlier 1 (all; his and arguments supplied): stays",
+  "settled": true,
+  "better": null,
+  "r3": null
+ }
+]
