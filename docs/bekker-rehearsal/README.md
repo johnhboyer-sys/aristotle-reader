@@ -4,7 +4,7 @@ Rehearsed 2026-12-24 on `claude/bekker-rehearsal`, from main at d0f86473. That b
 The tools in this folder do the work; copy them from the rehearsal branch first (step 0). Times are for a machine with 4 cores and 15 GB.
 
 **Result.** Four repairs and 27,635 anchor entries in 47 translations went in. Every number stands on its proposed word: none missing, doubled or out of order. 17,016 numbers move and 152 are new.
-The full build has 7,561 pages and 0 broken links, and all suites pass. The Ethics' twelve numbers at 1139a1-15 need the VI.2 change, which is a commit of its own.
+The full build has 7,561 pages and 0 broken links, and all suites pass, with step 7 and without it. The steps below, run again from a fresh main, gave the rehearsal branch file for file. The Ethics' twelve numbers at 1139a1-15 need the VI.2 change, which is a commit of its own.
 
 ## Before starting
 
@@ -74,7 +74,7 @@ Now the checks, and these three:
 
 ```
 uv run --project pipeline python docs/bekker-rehearsal/landed.py ../dist-main build/dist --out docs/bekker-rehearsal/unproposed.tsv     # 30 s; "0 faults"
-npx serve app/dist -l 4401 &   node docs/bekker-rehearsal/pages.mjs http://127.0.0.1:4401 /tmp/pages --shots                             # 1-2 min; "0 with faults"
+python3 -m http.server 4401 -d app/dist &   NODE_PATH=$(npm root -g) node docs/bekker-rehearsal/pages.mjs http://127.0.0.1:4401 /tmp/pages --shots                             # 1 min; needs Playwright; "0 with faults"
 node scripts/make-bundle.mjs --out=/tmp/bundle.tar.gz                                                                                   # 1 min; the leak check and the four other data gates
 ```
 
@@ -109,7 +109,7 @@ Two recorded numbers don't say which word is the rule's (marked `?`, with Physic
 
 ## What changes that nobody proposed
 
-`unproposed.tsv` has all 71, against main:
+`unproposed.tsv` has all 71, against main, before step 7 (59 after it):
 
 | | Numbers | Why |
 |---|---|---|
