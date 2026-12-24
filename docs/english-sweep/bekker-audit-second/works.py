@@ -1,0 +1,14 @@
+"""The eleven translations of this audit. `slot` is the field of the built book file; `links` the set of word links."""
+W = {
+ 'Cat-owen':     dict(work='Cat',  books=1, slot='overlays.owen', mslot='overlays.0', dir='cat-owen',     who='Owen',     links='organon', trans='owen',     marker='part',       title='Categories',                manifest='Cat-public.yaml', also=['Cat.yaml']),
+ 'Cat-taylor':   dict(work='Cat',  books=1, slot='ross',          mslot='secondary',  dir='cat-taylor',   who='Taylor',   links='organon', trans='taylor',   marker='part',       title='Categories',                manifest='Cat-public.yaml', also=['Cat.yaml']),
+ 'Int-owen':     dict(work='Int',  books=1, slot='overlays.owen', mslot='overlays.0', dir='int-owen',     who='Owen',     links='organon', trans='owen',     marker='part',       title='On Interpretation',         manifest='Int-public.yaml', also=['Int.yaml']),
+ 'Int-taylor':   dict(work='Int',  books=1, slot='ross',          mslot='secondary',  dir='int-taylor',   who='Taylor',   links='organon', trans='taylor',   marker='part',       title='On Interpretation',         manifest='Int-public.yaml', also=['Int.yaml']),
+ 'APr-owen':     dict(work='APr',  books=2, slot='ross',          mslot='secondary',  dir='apr-owen',     who='Owen',     links='organon', trans='owen',     marker='part',       title='Prior Analytics',           manifest='APr.yaml'),
+ 'APo-owen':     dict(work='APo',  books=2, slot='third',         mslot='third',      dir='apo-owen',     who='Owen',     links='organon', trans='owen',     marker='part',       title='Posterior Analytics',       manifest='APo.yaml'),
+ 'APo-bouchier': dict(work='APo',  books=2, slot='ross',          mslot='secondary',  dir='apo-bouchier', who='Bouchier', links='organon', trans='bouchier', marker='part',       title='Posterior Analytics',       manifest='APo.yaml'),
+ 'Top-owen':     dict(work='Top',  books=8, slot='ross',          mslot='secondary',  dir='top-owen',     who='Owen',     links='topse/out/Top{b}-{ch:02d}-owen-p*-opus.json',        marker='part', title='Topics', manifest='Top.yaml'),
+ 'SE-owen':      dict(work='SE',   books=1, slot='ross',          mslot='secondary',  dir='se-owen',      who='Owen',     links='topse/out/SE{b}-{ch:02d}-owen-p*-opus.json',         marker='part', title='Sophistical Refutations', manifest='SE.yaml'),
+ 'Poet-butcher': dict(work='Poet', books=1, slot='ross',          mslot='secondary',  dir='poet-butcher', who='Butcher',  links='poetics/out/Poet-{ch:02d}-butcher-p*-opus.json',     marker='part_roman', title='Poetics', manifest='Poet.yaml'),
+ 'DM-forster':   dict(work='DM',   books=1, slot='english',       mslot='primary',    dir='dm-forster',   who='Forster',  links='fable/out/DM-01-{ch:02d}-english-p*-opus.json',      marker='part', title='On the Universe', manifest='DM.yaml'),
+}
