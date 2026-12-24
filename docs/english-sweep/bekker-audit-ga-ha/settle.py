@@ -108,7 +108,8 @@ for r in rows:
     t = prose[r['chapter']]; o = pos[r['chapter']][r['i']]
     while o and t[o - 1] in '(\'"‘“[': o -= 1
     w = allp[at0[r['chapter']] + o:][:1500].split()                # a phrase may run on into the next chapter, as the column's text does
-    for m in range(8, 40):
+    inside = len(t[o:].split())                # the pipeline looks a column start up in one chapter's text, so its phrase stays inside the chapter where that is enough
+    for m in ([inside] if COL.search(r['n']) and inside < 8 and len(rx(' '.join(w[:inside])).findall(allp)) == 1 else range(8, 40)):
         at = ' '.join(w[:m]); hits = [h.start() for h in rx(at).finditer(allp)]
         if len(hits) == 1 or m >= len(w): break
     own = at0[r['chapter']] + o; near = [h for h in hits if abs(h - own) < 9000]      # the site looks a phrase up in its own column, some 2,500 letters
