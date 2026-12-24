@@ -28,7 +28,7 @@ A fresh reader, 60 settled numbers at random, no options shown. Over two words a
 | Jowett | 4 (7%) | 1 (2%): 1263a35 |
 | Ellis | 6 (10%) | 1 (2%): 1314b20 |
 
-Both first checks failed the 4% limit. Eight of the ten misses turn on **R7**, seven of them passed over by the settled reading: a line opens by closing the last sentence, a few earlier words follow, and the reader stops at R1. One was R4 against R1,
+Both first checks failed the 4% limit. Eight of the ten misses turn on **R7**, and in six of them the settled reading had passed it over: a line opens by closing the last sentence, a few earlier words follow, and the reader stops at R1. One was R4 against R1,
 and one was Ellis 1256a1, which opens its chapter and its column and is now on the chapter's first word. What was reread (`pattern.py`, `votes.py`):
 
 - Jowett: 218 numbers that fit the pattern, by two fresh readers, a third where they differed (24). The two moved 12 between them.
@@ -69,7 +69,7 @@ Both need `anchor_cuts: true`, or the column starts miss: the build cuts a colum
 
 | | without | with |
 |---|---|---|
-| Jowett | 115 off their word, 1 without a tick | 1 off: 1314b40, until its move is declared |
+| Jowett | 112 off their word, 1 without a tick | 1 off: 1314b40, until its move is declared |
 | Ellis | 157 off their word | none off |
 
 Ellis is a second translation, and `anchor_cuts` does not reach those yet; the trial ran him through the first translation's code. He also needs an `anchors:` line in the manifest.
