@@ -16,7 +16,7 @@ export const PLACES = [
   ['Phys', 5, '227a', 7, 'Greek and English both move it, across a column'],
   ['Phys', 7, '243a', 15, 'Greek printed out of order; the site had no number'],
   ['Poet', 1, '1456a', 10, 'moved into 1455b'],
-  ['PA', 3, '673b', 1, 'chapter opened a column late'],
+  ['PA', 3, '673b', 1, 'was a chapter opened a column late, until its Greek start moved (chapter-breaks)'],
   ['GA', 3, '755b', 1, 'the same'],
   ['MA', 1, '698a', 1, 'the number stands inside the chapter that opens its column'],
   ['SE', 1, '175a', 1, 'the same'],
@@ -28,6 +28,13 @@ export const PLACES = [
   ['DA', 2, '424b', 1, 'Smith beside Wallace, now with his own column starts', ['smith', 'wallace']],
   ['Prob', 1, '861a', 1, 'I.15 opens on the column start'],
   ['Rhet', 2, '1377b', 20, 'book II opens in mid column; Freese beside Roberts', ['freese', 'roberts']],
+  // Chapter breaks moved on 2026-12-24 (docs/english-sweep/chapter-breaks/APPLIED.md)
+  ['Cael', 4, '310a', 15, 'the number moved with its English, across IV.3'],
+  ['GC', 2, '332a', 5, 'after II.5, where a sentence joined it'],
+  ['EE', 2, '1225a', 35, 'the Greek of II.9 opens a line later'],
+  ['HA', 6, '564b', 15, 'VI.10 opens one sentence later'],
+  ['Cat', 1, '11b', 15, 'chapter 10 opens in mid line; Owen beside Taylor'],
+  ['Pol', 8, '1337b', 25, 'the Greek of VIII.3 opens in mid line; Jowett beside Ellis', ['jowett', 'ellis']],
 ];
 const browser = await chromium.launch();
 const jobs = [];

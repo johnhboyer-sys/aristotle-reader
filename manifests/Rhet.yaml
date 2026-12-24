@@ -39,17 +39,27 @@ bekker_range:
 chapters:
   grc_tei: "tlg0086.tlg038.perseus-grc2.xml"
   chapter_subtype: chapter
+  # Openings the division file misprints, or prints without their first words;
+  # each checked on the page scans of Bekker's Berlin edition (1831).
+  starts:
+    - { book: 2, n: 3, bekker: "1380a6" }
+  extra:
+    # Openings moved on 2026-12-24 to where the translators and the Berlin edition have them: docs/english-sweep/chapter-breaks/.
+    - { book: 3, n: 9, bekker: "1409a24", word: 2 }   # τὴν δὲ λέξιν ἀνάγκη εἶναι; was 1409a22
 
 # Second translation: W. Rhys Roberts (Oxford, 1924), public domain. From the MIT
 # Internet Classics Archive (rhetoric.mb.txt), 3 books of "Part N" chapters
 # matching the Bekker 15/26/19 division. Tier 0: no anchors — chapters pinned to
 # the Greek spine, within-chapter line gutter interpolated (estimates).
 english:
+  primary: { id: freese, anchors: "rhet-freese/anchors.yaml", anchor_cuts: true }
   secondary:
     id: roberts
     name: "W. Rhys Roberts (Oxford, 1924)"
     model: archive
     dir: "rhet-roberts"
+    anchors: "rhet-roberts/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 3
     chapter_marker: part
 

@@ -2,46 +2,27 @@
 
 `claude/bekker-rehearsal`, from main at f2b5ca73, 2026-12-24. The rehearsal that came before, with its merge steps, is this file at b6a9fbf6.
 
-**What the branch puts on the site:** 20,677 numbers in 42 translations. 11,236 move, 7,794 of them by more than two words; 67 are new. 145 of them wait for John and stay at today's place, but for three.
-Seventeen translations wait for `claude/ross-moved-lines`, and stay exactly as they are today.
+**This is the full version:** all 59 translations, with `claude/ross-moved-lines` (e4124e05) in, and with 76 chapter breaks put right first, as John asked on 24 December: `docs/english-sweep/chapter-breaks/APPLIED.md`.
 
-| | This branch | With `claude/ross-moved-lines` as well (commit 4774b7343c) |
-|---|---|---|
-| Translations | 42 | 59 |
-| Numbers placed | 20,677 | 34,043 |
-| Move; by more than two words | 11,236; 7,794 | 22,353; 17,263 |
-| New | 67 | 159 |
-| Placed by John's ruling on R4, provisional | 173 | 254 |
-| Still waiting on R4; on R5 | 9; 131 | 13; 186 |
+**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,346 move, 17,256 of them by more than two words; 159 are new. 230 of them wait for John and stay at today's place, but for six.
 
-## Why seventeen translations wait
+| | |
+|---|---|
+| Placed by John's ruling on R4, provisional | 254 |
+| Still waiting on R4; on R5 | 13; 186 |
 
-Main can break a page's columns at given words only for a work's first translation, and not where that text comes from Perseus. `claude/ross-moved-lines` taught it the rest. Put on main without it, some 4,000 numbers fall off their words. So these wait:
-
-- **Ethics, all four** (Ross, Ostwald, Peters, Rackham); **Rhetoric, both** (Roberts, Freese); Politics (Ellis); De anima (Wallace);
-- the new audit's second translations: Owen's six, Taylor's *On Interpretation*, Bouchier, and Butcher's Poetics.
-
-In the 42, 46 numbers wait for it too (`needs_moved_lines` in `files.yaml`), most at moved lines such as Metaphysics 1029b. They stand as today, but for a few letters in the Problems, and one: **Poetics 1456a10** has no number today and gets one about 80 words late.
-
-**To add them**, once that branch is on main as it is now (e4124e05): set `moved_lines_in: true` in `files.yaml`, then
-
-```
-git checkout 4774b7343c -- pipeline shared/__tests__            # tests and level columns, already carried along
-uv run --project pipeline python docs/bekker-rehearsal/apply.py
-```
-
-and run the checks below. 4774b7343c was built and tested in full; it is the parent of the commit that takes `ross-moved-lines` out.
-**Merge this branch by squash.** Its history contains `ross-moved-lines`, so after an ordinary merge Git would think that branch is in already, and a later merge of it would bring nothing.
+**It needs no other branch merged first,** and it brings `claude/ross-moved-lines` with it. If that branch is merged before this one, merge main in here and build again.
+**Merge by squash:** the history holds several versions of the same work. An ordinary merge gives the same files, but brings all of them along. A smaller version, 42 translations without `ross-moved-lines` and without these chapter breaks, is commit 5da5370a16. Don't merge that one in the ordinary way: Git would think `ross-moved-lines` is in when it isn't.
 
 ## The numbers that wait for John
 
 `waiting.yaml` has them all, each with `today`, `rule` and `readers`: the first words at today's place, at the rule's word, and at the readers'. `stands` is the one in use.
 
-| Waits on | In the 59 | Of them in the 42 | Stand |
-|---|---|---|---|
-| R4 | 13 | 9 | at today's place |
-| R5 | 186 | 131 | at today's place; 3 can't (3 in the 42) |
-| Open, from the audit's `LIST.md` (34, with 3 in Taylor's Categories) | 31 | 5 | at today's place; 3 can't (none in the 42) |
+| Waits on | Numbers | Stand |
+|---|---|---|
+| R4 | 13 | at today's place |
+| R5 | 186 | at today's place; 3 can't |
+| Open, from the audit's `LIST.md` (34, with 3 in Taylor's Categories) | 31 | at today's place; 3 can't |
 
 - **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 254 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. The 13 are twelve that couldn't be settled and GC 334b10, kept as a blind test.
 - **R5 is open.** John, the same day: "I don't know on this. It depends doesn't it". Its numbers don't move.
@@ -51,7 +32,7 @@ and run the checks below. 4774b7343c was built and tested in full; it is the par
 - Five records don't say which word is the rule's (`unclear`): Physics 196b30, Parts of Animals 679a35, Meteorology 389a10, Freese 1356a35 and 1419b30.
 - R6's 28 pairs are listed too, but not held back.
 - **Taylor's Categories** is left out whole (`wait: true`): John placed those numbers by hand.
-- **Ethics VI.2 opens at 1139a17** since 24 December ("Sure"), and five of Ross's and Peters's chapter breaks moved to match the Greek: `docs/english-sweep/en-chapter-breaks/README.md`. Both are in this branch and in the other version; the sixteen numbers at 1139a1-15 go in with the rest of the Ethics.
+- **Ethics VI.2 opens at 1139a17** since 24 December ("Sure"), and five of Ross's and Peters's chapter breaks moved to match the Greek: `docs/english-sweep/en-chapter-breaks/README.md`. The sixteen numbers at 1139a1-15 go in with the rest of the Ethics.
 
 **To apply a ruling**, write it down and run one command. It needs only this repository, not the audit branches:
 
@@ -113,22 +94,20 @@ python3 -m http.server 4401 -d app/dist &   NODE_PATH=$(npm root -g) node docs/b
 
 `try-text.sh` runs the text stage alone, in a minute. One full build at a time: three at once run out of memory. On Linux, `mkdir -p /private/tmp` first.
 
-Run on 2026-12-24, on both versions:
+Run on 2026-12-24:
 
-| | This branch | With `ross-moved-lines` |
-|---|---|---|
-| Site build | 7,564 pages, 0 broken links | the same |
-| Tests: pipeline; scripts; app; shared; type check | 5,100; 321; 270; 2,210; pass | 5,182; 321; 271; 2,244; pass |
-| `landed.py`: numbers off their word, missing, doubled or out of order | 0 | 0 |
-| Held numbers that left today's place | 0 | 0 |
-| Level-column words that slipped, after `--write` | 0 | 0 |
-| The five data gates (`make-bundle.mjs`) | pass | pass |
-| 120 page views, Chromium: numbers printed over each other | 266 (299 on the site before the repairs) | 0 |
-| Level columns, pairs given up, desktop (38 before) | 11 | 8 |
-| Level columns, pairs given up, phone (108 before) | 69 | 66 |
+| | |
+|---|---|
+| Site build | 7,564 pages, 0 broken links |
+| Tests: pipeline; scripts; app; shared; type check | 5,182; 321; 271; 2,244; pass |
+| `landed.py`: numbers off their word, missing, doubled or out of order | 0 |
+| Held numbers that left today's place | 0 |
+| Level-column words that slipped, after `--write` | 0 |
+| The five data gates (`make-bundle.mjs`) | pass |
+| 158 page views, Chromium, phone and desktop: numbers printed over each other, sideways scroll, errors | 0 |
 
-Numbers print over each other on today's site too, where two fall on one line; the mend is in `ross-moved-lines`. For the same reason `pages.mjs` reports faults on this branch: compare it with main, not with 0.
-Twelve more views look for numbers that this branch doesn't have yet (DA 424b1 in Wallace, GA 755b1, Physics 243a15).
+The level columns' own page test (pairs given up) was not run on this version. Before the chapter breaks moved it gave 8 on desktop and 66 on a phone, against 38 and 108 on the site.
+
 Not done: Safari and Firefox (not installed here), `check-redesign`, and timing.
 
 `unproposed.tsv` lists every number that changes though nobody proposed it.
@@ -141,4 +120,4 @@ Revert the squashed commit. After a deploy: check out the newest `deploy/` tag f
 
 - **On Plants** is only a fair guess: Forster's English often leaves this Greek.
 - **A misprint in our Greek:** Parts of Animals 688b1 reads λέγων where the sense needs λέων, "the lion". Check it against the edition; not touched here.
-- The audits are read at the commits in `files.yaml`. Keep their branches until the 59 are in.
+- The audits are read at the commits in `files.yaml`. Keep their branches until this is merged.
