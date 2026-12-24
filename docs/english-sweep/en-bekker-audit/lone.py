@@ -1,7 +1,7 @@
 """Numbers that rest on fewer than three readings within two words of each other, for one more blind reading: python3 -I lone.py OUT READ PREFIX HERE NAME [PARTS] [--round2]
 Readings are every place a reader gave (for a column start whose R3 word was left, a reader's own better word too). Packets PREFIXl<k> (round 2: PREFIXm<k>): no options, no reasons."""
 import glob, json, os, random, re, sys
-O, RD, PX, H, NAME = sys.argv[1:6]; R2 = '--round2' in sys.argv; N = int(sys.argv[6]) if len(sys.argv) > 6 and sys.argv[6].isdigit() else 1; L = lambda p: json.load(open(p))
+O, RD, PX, H, NAME = (sys.argv[1:6] + [''] * 5)[:5]; R2 = '--round2' in sys.argv; N = int(sys.argv[6]) if len(sys.argv) > 6 and sys.argv[6].isdigit() else 1; L = lambda p: json.load(open(p))
 def readings(O, RD, PX):
     """{number: [(who, word)]}, John's lines left out"""
     G = {}

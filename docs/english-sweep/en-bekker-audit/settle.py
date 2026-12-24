@@ -33,8 +33,9 @@ for t in T:
         elif 'fifth' in d:
             best = max(sorted({p for _, p in G[n]}), key=lambda p: (lone.support(G[n], p), sum(q == p for _, q in G[n]), p == i))
             if lone.support(G[n], best) >= 3:
-                how = 'three readings'
-                if abs(best - i) > 2: i, better = best, None; rule = 'R3 left' if t['first'] and abs(i - x['a']['i']) > 2 else 'R7' if t['links'] is not None and i - t['links'] > 2 else 'R1'
+                how = 'three readings'; rival = [q for _, q in G[n] if abs(q - best) > 2 and lone.support(G[n], q) >= 3]      # another word with three readings of its own is a true split
+                if abs(best - i) > 2: i, better = best, None; rule = ('R3 left' if abs(i - x['a']['i']) > 2 else 'R3') if t['first'] else 'R7' if t['links'] is not None and i - t['links'] > 2 else 'R1'
+                if rival: how = 'unsettled'; better = max(rival, key=lambda q: (lone.support(G[n], q), sum(p == q for _, p in G[n])))
             else: how = 'unsettled'; better = better if better is not None and abs(better - i) > 2 else d['fourth']
         else: how = 'WAITS FOR A FIFTH'
         LONE.append((n, how, before4, i))

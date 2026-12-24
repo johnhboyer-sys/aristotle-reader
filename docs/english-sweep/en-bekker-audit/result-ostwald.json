@@ -367,7 +367,7 @@ null
 "chapter": "1.3",
 "i": 244,
 "rule": "R3 left",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -763,7 +763,7 @@ null
 "chapter": "1.5",
 "i": 230,
 "rule": "R1",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -1126,7 +1126,7 @@ null
 "chapter": "1.6",
 "i": 640,
 "rule": "R1",
-"how": "third",
+"how": "three readings",
 "free": false,
 "better": 636,
 "readers": [
@@ -2070,9 +2070,9 @@ null
 "n": "1098b25",
 "before_reread": 241,
 "chapter": "1.8",
-"i": 247,
-"rule": "R7",
-"how": "reread",
+"i": 241,
+"rule": "R1",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -5061,8 +5061,8 @@ null
 "n": "1105b1",
 "before_reread": 251,
 "chapter": "2.4",
-"i": 251,
-"rule": "R3 left",
+"i": 246,
+"rule": "R3",
 "how": "unsettled",
 "free": false,
 "better": 242,
@@ -5185,7 +5185,7 @@ null
 "chapter": "2.5",
 "i": 13,
 "rule": "R6",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -6070,7 +6070,7 @@ null
 "chapter": "2.7",
 "i": 237,
 "rule": "R7",
-"how": "reread",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -6529,7 +6529,7 @@ null
 "chapter": "2.8",
 "i": 51,
 "rule": "R2",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -7025,7 +7025,7 @@ null
 "chapter": "2.9",
 "i": 435,
 "rule": "R6",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -7395,7 +7395,7 @@ null
 "chapter": "3.1",
 "i": 614,
 "rule": "R3 left",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -7515,9 +7515,9 @@ null
 "n": "1110b20",
 "before_reread": 953,
 "chapter": "3.1",
-"i": 947,
-"rule": "R1",
-"how": "reread",
+"i": 953,
+"rule": "R7",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -8735,7 +8735,7 @@ null
 "chapter": "3.5",
 "i": 113,
 "rule": "R7",
-"how": "third",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -9400,11 +9400,11 @@ null
 "n": "1115a15",
 "before_reread": 130,
 "chapter": "3.6",
-"i": 130,
-"rule": "R7",
-"how": "third",
+"i": 121,
+"rule": "R1",
+"how": "three readings",
 "free": false,
-"better": 121,
+"better": null,
 "readers": [
 120,
 121
@@ -10609,7 +10609,7 @@ null
 "chapter": "3.9",
 "i": 303,
 "rule": "R1",
-"how": "reread",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -11521,7 +11521,7 @@ null
 "chapter": "4.1",
 "i": 55,
 "rule": "R1",
-"how": "reread",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -11796,7 +11796,7 @@ null
 "chapter": "4.1",
 "i": 683,
 "rule": "R3 left",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -13424,7 +13424,7 @@ null
 "chapter": "4.3",
 "i": 623,
 "rule": "R4",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -15115,7 +15115,7 @@ null
 "chapter": "4.7",
 "i": 590,
 "rule": "R1",
-"how": "unsettled",
+"how": "three readings",
 "free": false,
 "better": 604,
 "readers": [
@@ -15207,7 +15207,7 @@ null
 "chapter": "4.8",
 "i": 25,
 "rule": "R3 left",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -15301,7 +15301,7 @@ null
 "chapter": "4.8",
 "i": 218,
 "rule": "R1",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -16418,7 +16418,7 @@ null
 "chapter": "5.2",
 "i": 592,
 "rule": "R7",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -16845,7 +16845,7 @@ null
 "chapter": "5.3",
 "i": 653,
 "rule": "R5",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": 657,
 "readers": [
@@ -18660,9 +18660,9 @@ null
 "n": "1135b30",
 "before_reread": 732,
 "chapter": "5.8",
-"i": 721,
-"rule": "R1",
-"how": "reread",
+"i": 732,
+"rule": "R7",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -19176,7 +19176,7 @@ null
 "chapter": "5.9",
 "i": 1123,
 "rule": "R4",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": 1119,
 "readers": [
@@ -20216,7 +20216,7 @@ null
 "chapter": "6.1-2",
 "i": 579,
 "rule": "R7",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -20249,7 +20249,7 @@ null
 "chapter": "6.1-2",
 "i": 659,
 "rule": "R7",
-"how": "reread, decided",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -20613,9 +20613,9 @@ null
 "n": "1140a10",
 "before_reread": 118,
 "chapter": "6.4",
-"i": 115,
+"i": 118,
 "rule": "R1",
-"how": "reread",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -21069,7 +21069,7 @@ null
 "chapter": "6.6",
 "i": 107,
 "rule": "R1",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -22013,7 +22013,7 @@ null
 "chapter": "6.10",
 "i": 240,
 "rule": "R1",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -22168,7 +22168,7 @@ null
 "chapter": "6.11",
 "i": 270,
 "rule": "R3 left",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -22788,7 +22788,7 @@ null
 "chapter": "6.13",
 "i": 311,
 "rule": "R6",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -23454,7 +23454,7 @@ null
 "chapter": "7.2",
 "i": 461,
 "rule": "R6",
-"how": "third",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -23972,7 +23972,7 @@ null
 "chapter": "7.3",
 "i": 795,
 "rule": "R2",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -24524,9 +24524,9 @@ null
 "n": "1148a25",
 "before_reread": 668,
 "chapter": "7.4",
-"i": 668,
-"rule": "R7",
-"how": "third",
+"i": 665,
+"rule": "R1",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -24558,7 +24558,7 @@ null
 "chapter": "7.4",
 "i": 768,
 "rule": "R7",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -24589,11 +24589,11 @@ null
 "n": "1148b1",
 "before_reread": 835,
 "chapter": "7.4",
-"i": 835,
-"rule": "R3 left",
-"how": "third",
+"i": 840,
+"rule": "R3",
+"how": "unsettled",
 "free": false,
-"better": null,
+"better": 835,
 "readers": [
 840,
 840
@@ -24932,7 +24932,7 @@ null
 "chapter": "7.5",
 "i": 600,
 "rule": "R1",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -24962,9 +24962,9 @@ null
 "n": "1149a25",
 "before_reread": 0,
 "chapter": "7.6",
-"i": 0,
-"rule": "R6",
-"how": "third",
+"i": 14,
+"rule": "R7",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -25241,7 +25241,7 @@ null
 "chapter": "7.6",
 "i": 630,
 "rule": "R1",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -26662,7 +26662,7 @@ null
 "chapter": "7.12",
 "i": 6,
 "rule": "R1",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": 0,
 "readers": [
@@ -26816,11 +26816,11 @@ null
 "n": "1153a10",
 "before_reread": 452,
 "chapter": "7.12",
-"i": 448,
-"rule": "R1",
-"how": "reread",
+"i": 452,
+"rule": "R7",
+"how": "unsettled",
 "free": false,
-"better": null,
+"better": 448,
 "readers": [
 452,
 452
@@ -27427,7 +27427,7 @@ null
 "chapter": "7.14",
 "i": 334,
 "rule": "R7",
-"how": "reread",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -27577,9 +27577,9 @@ null
 "n": "1154b20",
 "before_reread": 740,
 "chapter": "7.14",
-"i": 740,
+"i": 747,
 "rule": "R1",
-"how": "third",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -28340,9 +28340,9 @@ null
 "n": "1156a35",
 "before_reread": 449,
 "chapter": "8.3",
-"i": 449,
-"rule": "R2",
-"how": "third",
+"i": 455,
+"rule": "R7",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -28676,9 +28676,9 @@ null
 "n": "1157a10",
 "before_reread": 192,
 "chapter": "8.4",
-"i": 192,
-"rule": "R7",
-"how": "third",
+"i": 187,
+"rule": "R1",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -29735,7 +29735,7 @@ null
 "chapter": "8.8",
 "i": 182,
 "rule": "R1",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -30736,9 +30736,9 @@ null
 "n": "1161a30",
 "before_reread": 332,
 "chapter": "8.11",
-"i": 339,
-"rule": "R7",
-"how": "reread",
+"i": 332,
+"rule": "R1",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -31163,7 +31163,7 @@ null
 "chapter": "8.12",
 "i": 711,
 "rule": "R6",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -31195,7 +31195,7 @@ null
 "chapter": "8.12",
 "i": 775,
 "rule": "R6",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -31437,7 +31437,7 @@ null
 "chapter": "8.13",
 "i": 435,
 "rule": "R7",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -31714,7 +31714,7 @@ null
 "chapter": "8.14",
 "i": 110,
 "rule": "R4",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": 104,
 "readers": [
@@ -33293,7 +33293,7 @@ null
 "chapter": "9.4",
 "i": 755,
 "rule": "R1",
-"how": "reread",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -33601,7 +33601,7 @@ null
 "chapter": "9.5",
 "i": 443,
 "rule": "R1",
-"how": "reread, decided",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -35231,7 +35231,7 @@ null
 "chapter": "9.9",
 "i": 1313,
 "rule": "R7",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -35929,11 +35929,11 @@ null
 "n": "1172a15",
 "before_reread": 306,
 "chapter": "9.12",
-"i": 297,
-"rule": "R1",
-"how": "reread",
+"i": 306,
+"rule": "R7",
+"how": "unsettled",
 "free": false,
-"better": null,
+"better": 297,
 "readers": [
 306,
 306
@@ -37483,7 +37483,7 @@ null
 "chapter": "10.5",
 "i": 365,
 "rule": "R1",
-"how": "reread",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -37545,7 +37545,7 @@ null
 "chapter": "10.5",
 "i": 504,
 "rule": "R1",
-"how": "reread",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -37755,7 +37755,7 @@ null
 "chapter": "10.5",
 "i": 952,
 "rule": "R2",
-"how": "third",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -37877,7 +37877,7 @@ null
 "chapter": "10.6",
 "i": 76,
 "rule": "R1",
-"how": "reread",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -39636,7 +39636,7 @@ null
 "chapter": "10.9",
 "i": 767,
 "rule": "R4",
-"how": "third",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
@@ -39940,9 +39940,9 @@ null
 "n": "1180b25",
 "before_reread": 1435,
 "chapter": "10.9",
-"i": 1430,
-"rule": "R1",
-"how": "reread, decided",
+"i": 1435,
+"rule": "R7",
+"how": "three readings",
 "free": false,
 "better": null,
 "readers": [
