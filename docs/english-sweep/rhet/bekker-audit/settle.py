@@ -9,7 +9,8 @@ How a number is settled:
   three        the fourth reader stood elsewhere, a fifth read it blind too, and three of the readings lie within two words of each other: they carry it
   open         the rules' word is plain, a better one is proposed, and the readers did not agree on it: for John (the file has the rules' word)
   unsettled    no three readings agree: for John
-  fix          FIXES below: settled by a later reading, with the reason"""
+  R7 counted   R7's own and earlier words counted one by one, after two more readings (fixes.json; second.py for Freese)
+  fix          fixes.json: settled by a later reading, with the reason"""
 import collections, itertools, glob, json, os, re, sys, unicodedata
 O, D, H, SL = sys.argv[1:5]; BK = sys.argv[5] if len(sys.argv) > 5 else '123'; T = [t for t in json.load(open(f'{O}/ticks.json')) if t['chapter'][0] in BK]; C = json.load(open(f'{O}/chapters.json')); os.makedirs(f'{H}/{SL}', exist_ok=True)
 F = {x['n']: x for b in BK for x in json.load(open(f'{O}/first-{b}.json'))}; third = {}
