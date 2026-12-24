@@ -395,6 +395,25 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str],
     return amap, breaks
 
 
+def _numbers_inside(rel: str) -> set[str]:
+    """The entries marked `inside: true`: a column's line 1 that stands some words into
+    the chapter that opens the column, because the translator opens the chapter with a
+    later line's words (MA 698a1: "Elsewhere we have investigated in detail | the
+    movement of animals")."""
+    entries = yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []
+    return {str(e["bekker"]).strip() for e in entries if e.get("inside") is True}
+
+
+def _inside_opening_chapter(chunks: list[dict], book: int, col: str, pattern: str) -> bool:
+    """Does the column open with a chapter, and hold the phrase in that chapter?"""
+    c = next((c for c in chunks if (c["book"], c["column"]) == (book, col)), None)
+    heads = [m["offset"] for m in c["markers"] if m["kind"] == "section"] if c else []
+    if not heads or heads[0] != 0:
+        return False
+    end = heads[1] if len(heads) > 1 else len(c["text"])
+    return re.search(pattern, c["text"][:end]) is not None
+
+
 def anchor_places(rel: str, prose: dict) -> list[tuple]:
     """(key, offset, column, line) of every numbered entry of an anchors file, by
     the whole phrase in `prose` ({key: text}). A phrase that is not there exactly
@@ -559,23 +578,11 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
     # build_chunks keeps a proportional cut wherever an anchored one would not
     # advance (out of text order, or its column is not in that chapter), so
     # confirm each column really begins at its anchor.
-    # A column that opens with a chapter begins at the chapter's first word, and
-    # its number may stand further in, as any line's may: it must be in that chapter.
-    by_col = {(c["book"], c["column"]): c for c in chunks}
-
-    def took(book: int, col: str, pattern: str) -> bool:
-        c = by_col.get((book, col))
-        if c is None:
-            return False
-        if re.match(pattern, c["text"].lstrip()):
-            return True
-        heads = [m["offset"] for m in c["markers"] if m["kind"] == "section"]
-        if not heads or heads[0] != 0:
-            return False
-        end = heads[1] if len(heads) > 1 else len(c["text"])
-        return re.search(pattern, c["text"][:end]) is not None
-
-    missed = [ref for book, col, pattern, ref in breaks if not took(book, col, pattern)]
+    by_col = {(c["book"], c["column"]): c["text"] for c in chunks}
+    inside = _numbers_inside(cfg["anchors"]) if breaks else set()
+    missed = [ref for book, col, pattern, ref in breaks
+              if not re.match(pattern, by_col.get((book, col), "").lstrip())
+              and not (ref in inside and _inside_opening_chapter(chunks, book, col, pattern))]
     if missed:
         raise ValueError(f"anchor cuts: {cfg['anchors']}: {missed} did not become "
                          "column breaks")

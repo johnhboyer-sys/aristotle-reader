@@ -78,7 +78,6 @@ def _stage1(manifest):
                 chapters_cfg.get("book_subtype", "book"),
                 chapters_cfg.get("chapter_marker", "div"),
                 starts=chapters_cfg.get("starts"),
-                extra=chapters_cfg.get("extra"), skip=chapters_cfg.get("skip"),
             )
             print(f"  chapters: {len(override)} (grc-aligned, overriding milestones)")
         eng_path, align_path = stage1_english.run(manifest, spine, override)

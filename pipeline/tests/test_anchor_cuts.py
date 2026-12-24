@@ -66,19 +66,31 @@ def test_a_break_that_cannot_be_placed_raises(tmp_path, monkeypatch, anchors):
 
 
 # MA 698a1: "Elsewhere we have investigated in detail the movement of animals" -- the chapter opens
-# the column with words of a later line, and line 1 stands on its own word, as any line does.
-def test_a_number_may_stand_inside_the_chapter_that_opens_its_column(tmp_path, monkeypatch):
-    chunks = _build(tmp_path, monkeypatch, anchor_cuts=True,
-                    anchors='- bekker: "1a1"\n  at: "the first sentence"\n- bekker: "1b1"\n  at: "Alpha two is short."\n')
+# the column with words of a later line. The entry says so; without the mark it stops the build.
+INSIDE = ('- bekker: "1a1"\n  at: "the first sentence"\n  inside: true\n'
+          '- bekker: "1b1"\n  at: "Alpha two is short."\n')
+
+
+def test_a_marked_number_stands_inside_the_chapter_that_opens_its_column(tmp_path, monkeypatch):
+    chunks = _build(tmp_path, monkeypatch, anchor_cuts=True, anchors=INSIDE)
     assert chunks["1a"]["text"] == "Alpha one is the first sentence here."
     one = next(t for t in chunks["1a"]["bekker"] if t["real"] and t["n"] == 1)
     assert chunks["1a"]["text"][one["offset"]:].startswith("the first sentence")
 
 
-def test_but_not_outside_its_column(tmp_path, monkeypatch):
+@pytest.mark.parametrize("anchors", [
+    INSIDE.replace("  inside: true\n", ""),                       # not marked
+    INSIDE.replace("the first sentence", "Beta three."),          # marked, but in the next column
+])
+def test_any_other_number_must_open_its_column(tmp_path, monkeypatch, anchors):
     with pytest.raises(ValueError, match="1a1.*did not become column breaks"):
+        _build(tmp_path, monkeypatch, anchor_cuts=True, anchors=anchors)
+
+
+def test_the_mark_does_not_help_a_column_that_a_chapter_does_not_open(tmp_path, monkeypatch):
+    with pytest.raises(ValueError, match="1b1.*did not become column breaks"):
         _build(tmp_path, monkeypatch, anchor_cuts=True,
-               anchors='- bekker: "1a1"\n  at: "Beta three."\n- bekker: "1b1"\n  at: "Alpha two is short."\n')
+               anchors='- bekker: "1b1"\n  at: "Alpha one is the first"\n  inside: true\n')
 
 
 # De Plantis: Bekker's 815b opens at line 10 (a translator's prologue fills

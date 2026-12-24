@@ -1,22 +1,18 @@
-"""John's rulings on R4-R6, applied to the audits' files without reading anything again.
+"""The audits' two words, and John's rulings on them.
 
-The audits kept two words wherever a rule and its readers part: the rule's word and the readers'.
-both_words() finds the two in each audit's result.json (every audit writes them its own way) and in
-the lists of numbers the second readings only recorded. A rulings file says which to take:
+both_words() finds, in each audit's result.json and in the lists of numbers its second reading only recorded, every number
+where a rule and the readers part: the rule's word and the readers'. waiting.py writes them out with today's place
+(waiting.yaml); until he rules, a number under R4 or R5 stays where the site has it today.
 
-  default: audit            # audit = what the audit's file has; rule; readers
-  rules:   { R4: rule, R5: readers }
-  works:   { Phys: { R5: rule }, pol-ellis: { R4: rule } }      # a work or one translation; wins over rules
-  numbers: { "Meta 1060a25": "rule", "pol-jowett 1260a15": { at: "the words he tapped" } }      # wins over both
+A rulings file, for apply.py --rulings:
 
-R3 is gone (John, 2026-12-24: "column starts are just like any other bekker line"). A column start has two words only
-where R4 or R5 fixed it when it was read again: column-starts/settled.json, not the audits' files.
+  rules:   { R4: readers, R5: rule, R6: rule }                    # rule, readers or today
+  works:   { Phys: { R5: readers }, pol-ellis: { R4: rule } }     # a work or one translation; wins over rules
+  numbers: { "meta-ross 994b25": readers, "apo-owen 93b20": { at: "the words he tapped" } }      # wins over both
 
-usage (repo root): uv run --project pipeline python docs/bekker-rehearsal/rulings.py
-   prints the counts by file and rule and writes both-words.tsv.
-apply.py --rulings FILE applies one."""
+A number no line names stays as it is. R3 is gone (John, 2026-12-24: "column starts are just like any other bekker line"):
+a column start has two words only where R4 or R5 fixed it when it was read again (column-starts/settled.json)."""
 import json, re, sys
-from collections import Counter
 from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent
@@ -168,101 +164,69 @@ def by_piece(f, prose, row, i):
     return (k, starts[j]) if 0 <= j < len(starts) else None
 
 
-def chooser(path):
-    law = yaml.safe_load(Path(path).read_text(encoding='utf-8')) or {}
-    if odd := set(law) - {'default', 'rules', 'works', 'numbers'}:
+def order_kept(order, now, was, j, to):
+    """None, or the neighbour that the place `to` would meet or pass for the entry j of the file's order. `was` is where the
+    audit's file has them all: a moved line stands the other way round there, and is held to that."""
+    for x in (*range(max(0, j - 3), j), *range(j + 1, min(len(order), j + 4))):
+        if now[x] and was[x] and was[j] and ((to == now[x] and was[j] != was[x]) or (to != now[x] and (now[x] < to) != (was[x] < was[j]))):
+            return order[x]
+    return None
+
+
+def law_of(path):
+    law = (yaml.safe_load(Path(path).read_text(encoding='utf-8')) or {}) if path else {}
+    if odd := set(law) - {'rules', 'works', 'numbers'}:
         sys.exit(f'{path}: {sorted(odd)}?')
-    words = {'audit', 'rule', 'readers'}
-    for v in [law.get('default', 'audit'), *(law.get('rules') or {}).values(), *(x for w in (law.get('works') or {}).values() for x in w.values())]:
-        if v not in words:
-            sys.exit(f'{path}: {v!r} is none of {sorted(words)}')
+    if odd := set(law.get('rules') or {}) | {r for w in (law.get('works') or {}).values() for r in w}:
+        if odd - {'R4', 'R5', 'R6'}:
+            sys.exit(f'{path}: a ruling is on R4, R5 or R6, not {sorted(odd)}; an open number is named under numbers')
+    for v in [*(law.get('rules') or {}).values(), *(x for w in (law.get('works') or {}).values() for x in w.values()), *(law.get('numbers') or {}).values()]:
+        if v not in ('rule', 'readers', 'today') and not (isinstance(v, dict) and set(v) == {'at'}):
+            sys.exit(f'{path}: {v!r} is none of rule, readers, today, {{ at: "words" }}')
+    return law
 
-    def ruled(f, n, rule):
-        for key in (f"{f['dir']} {n}", f"{f['work']} {n}"):
-            if key in (law.get('numbers') or {}):
-                return law['numbers'][key]
-        for key in (f['dir'], f['work']):
-            if rule in ((law.get('works') or {}).get(key) or {}):
-                return law['works'][key][rule]
-        return (law.get('rules') or {}).get(rule, law.get('default', 'audit'))
 
-    def choose(f, rows, prose, result):
-        both, notes = both_words(f, result), []
-        by_n = {r['bekker']: j for j, r in enumerate(rows)}
-        first = f['slot'] == 'primary'
-        # a number of its own ruling, whatever rule placed it
-        for key, v in (law.get('numbers') or {}).items():
-            who, n = key.rsplit(' ', 1)
-            if who in (f['dir'], f['work']) and n in by_n and isinstance(v, dict):
-                if len(A.places(prose, v['at'])) != 1:
-                    sys.exit(f"{key}: {v['at']!r} is not found once in {f['dir']}")
-                both[n] = ('tap', None, None, v['at'])
-            elif who in (f['dir'], f['work']) and n in by_n and n not in both:
-                sys.exit(f"{key}: {f['dir']} has no two words to choose from there; name the words with at:")
-        place = [A.places(prose, r['at']) for r in rows]
-        place = [p[0] if len(p) == 1 else A.by_word(f, prose, result[r['bekker']]) if r['bekker'] in result else None
-                 for p, r in zip(place, rows)]
-        before, changed = list(place), {}
-        for n, (rule, a, b, src) in both.items():
-            if n not in by_n:
-                continue
+def place_waiting(f, rows, prose, entries, law, used):
+    """Give each waiting number of the translation its phrase, in place. Returns the notes."""
+    by_n = {r['bekker']: j for j, r in enumerate(rows)}
+    within = {e['bekker']: tuple(map(int, e['chapter'].split('.'))) for e in entries if 'chapter' in e}
+
+    def spot(phrase, n=None):
+        hits = A.places(prose, phrase)
+        if len(hits) > 1 and n in within:                 # a chapter's last words, found in others too
+            hits = [h for h in hits if h[0] == within[n]]
+        return hits[0] if len(hits) == 1 else None
+    was = [spot(r['at'], r['bekker']) for r in rows]
+    order, notes, asked = [r['bekker'] for r in rows], [], {}
+    for e in entries:
+        rows[by_n[e['bekker']]]['at'] = e[e['stands']]
+        works = law.get('works') or {}
+        for take in ((works.get(f['dir']) or {}).get(e['waits_on']), (works.get(f['work']) or {}).get(e['waits_on']), (law.get('rules') or {}).get(e['waits_on'])):
+            if take:
+                asked.setdefault(e['bekker'], take)
+    two = {e['bekker']: e for e in entries}
+    for key, take in (law.get('numbers') or {}).items():
+        who, n = key.rsplit(' ', 1)
+        if who == f['dir']:
+            if n not in by_n or (isinstance(take, str) and take not in two.get(n, {})):
+                sys.exit(f"{key}: {take!r} cannot be taken there")
+            asked[n] = take
+            used.add(key)
+    phrase = {n: t['at'] if isinstance(t, dict) else two[n].get(t) for n, t in asked.items()}
+    old = {n: rows[by_n[n]]['at'] for n in asked}
+    for n, p in phrase.items():
+        if p is None or spot(p, n) is None:
+            sys.exit(f"{f['dir']} {n}: {p!r} is not found once")
+        rows[by_n[n]]['at'] = p
+    again = True
+    while again:                                      # a word that would meet or pass a neighbour's is not taken
+        again = False
+        now = [spot(r['at'], r['bekker']) for r in rows]
+        for n in asked:
             j = by_n[n]
-            if rule == 'tap':
-                to, take = A.places(prose, src)[0], 'tap'
-            else:
-                take = ruled(f, n, rule)
-                if take == 'audit' or rule.endswith('?'):
-                    continue
-                to = find(f, prose, result[n], a if take == 'rule' else b)
-            if to and (m := re.search(r'(?:\b[A-Za-z]\.)+$', prose[to[0]][:to[1]])):
-                to = (to[0], m.start())                               # never inside "e.g."
-            if to is None:
-                notes.append(f"  {n}: KEPT, the {take}'s word was not found")
-            elif before[j] is None:                                    # nothing to hold it against
-                notes.append(f"  {n}: KEPT, its place in the audit's file was not found")
-            elif to != place[j]:
-                changed[j], place[j] = (n, rule, take), to
-        # a word that would cross or meet its neighbour's is not taken
-        again = True
-        while again:
-            again = False
-            for j in list(changed):
-                # the nearest numbers on either side, three deep: a moved line stands before the one it follows in the file
-                near = [x for x in range(max(0, j - 3), min(len(rows), j + 4)) if x != j and place[x] and before[x] and before[j]]
-                bad = any((before[x] < before[j]) != (place[x] < place[j]) or place[x] == place[j] != before[x] for x in near)
-                if bad:
-                    n, rule, take = changed.pop(j)
-                    place[j], again = before[j], True
-                    notes.append(f"  {n}: KEPT, the {take}'s word ({rule}) would stand at or past a neighbour's")
-        for j, (n, rule, take) in changed.items():
-            p, early = A.phrase_at(prose, *place[j], first)
-            if p is None:
-                notes.append(f"  {n}: KEPT, no phrase found once at the {take}'s word ({rule})")
-                continue
-            notes.append(f"  {n}: {rule}, the {take}'s word: {rows[j]['at'][:40]!r} -> {p[:40]!r}")
-            rows[j]['at'] = p
-        return notes
-    return choose
-
-
-if __name__ == '__main__':
-    doc, files = A.load_config()
-    out, tally = ['translation\tnumber\trule\tthe rule\'s word\tthe readers\' word\twords apart\tin the file\tfrom'], Counter()
-    for f in files:
-        result, prose = A.result_of(f), A.prose_of(f, doc['text_before'])
-        for n, (rule, a, b, src) in both_words(f, result).items():
-            row = result[n]
-            words = []
-            for w in (a, b):
-                at = find(f, prose, row, w)
-                words.append(' '.join(prose[at[0]][at[1]:].split()[:5]) if at else '(not found)')
-            here = "the rule's" if src == 'column start' or row['i'] == a[0] else "the readers'" if row['i'] == b[0] else 'neither'
-            out.append('\t'.join([f['dir'], n, rule, *words, f'{b[0] - a[0]:+d}', here, src]))
-            tally[f['dir'], rule, 'all'] += 1
-            tally[f['dir'], rule, 'over two'] += abs(b[0] - a[0]) > 2
-            tally[f['dir'], rule, "readers' now"] += here == "the readers'"
-            tally[f['dir'], rule, 'not found'] += '(not found)' in words
-    (HERE / 'both-words.tsv').write_text('\n'.join(out) + '\n', encoding='utf-8')
-    for d, rule in sorted({k[:2] for k in tally}):
-        print(d, rule, {k: tally[d, rule, k] for k in ('all', 'over two', "readers' now", 'not found') if tally[d, rule, k]})
-    print(len(out) - 1, 'numbers with two words')
+            if rows[j]['at'] != old[n] and (hit := order_kept(order, now, was, j, now[j])):
+                rows[j]['at'], again = old[n], True
+                notes.append(f"  {n}: KEPT, {asked[n]!r} would stand at or past {hit}")
+                break
+    notes += [f"  {n}: ruled {asked[n]!r}: {old[n][:40]!r} -> {rows[by_n[n]]['at'][:40]!r}" for n in asked if rows[by_n[n]]['at'] != old[n]]
+    return notes

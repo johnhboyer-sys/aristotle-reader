@@ -1,5 +1,4 @@
 # a ruling by rule, by work, by translation and for one number
-default: audit
 rules: { R4: rule, R5: readers }
-works: { Phys: { R5: rule }, pol-ellis: { R4: rule } }
-numbers: { "Meta 994b25": readers }
+works: { Phys: { R5: rule }, pol-ellis: { R4: today } }
+numbers: { "meta-ross 994b25": readers, "apo-owen 93b20": readers, "cat-owen 6a10": { at: "should say that these" } }

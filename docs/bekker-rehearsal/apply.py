@@ -1,14 +1,15 @@
 """Put the audits' proposed Bekker numbers into sources/ and manifests/.
 
-usage (repo root, pipeline's python, after the four repairs are merged):
-  uv run --project pipeline python docs/bekker-rehearsal/apply.py [--rulings FILE] [--only DIR,DIR] [--vi2] [--check]
+usage (repo root, pipeline's python, after the repairs are merged):
+  uv run --project pipeline python docs/bekker-rehearsal/apply.py [--rulings FILE [--waiting-only]] [--only DIR,DIR] [--vi2] [--check]
 
 files.yaml names each audit's file, the commit it is read at (git show; its branch is not merged),
 and what the manifest needs. The numbers go in as proposed, but for three things:
   1. a phrase the English repairs changed is set again on the same word of the mended text (it stops
      if the place cannot be told);
   2. the entries of `extra` are added (column breaks, numbers the site lacks);
-  3. with --rulings, a number that turns on R3-R6 takes the rule's word or the readers' (rulings.py).
+  3. a number that waits for John stands where waiting.yaml says, today's place for most; with
+     --rulings, on the word he chose (rulings.py).
 Every phrase must be found once in the translation, or nothing is written."""
 import argparse, difflib, json, re, subprocess, sys
 from pathlib import Path
@@ -18,6 +19,7 @@ sys.path[:0] = ['pipeline', str(HERE)]
 from aristotle_pipeline import config, stage1_archive, stage1_english, stage1_ostwald
 
 WORD = re.compile(r"[A-Za-z’'-]+")
+WAITING = HERE / 'waiting.yaml'
 STARTS = HERE / 'column-starts' / 'places.yaml'
 flat = lambda s: re.sub(r'\s+', ' ', str(s)).strip()
 git = lambda *a: subprocess.run(['git', *a], capture_output=True, text=True, check=True).stdout
@@ -29,6 +31,16 @@ def load_config(only=None, vi2=False):
     for f in out:
         if not vi2 and f.get('until_vi2'):
             f['leave_out'] = [*f.get('leave_out', []), *f['until_vi2']]
+    if not doc['moved_lines_in']:                             # this pipeline cannot place them yet
+        out = [f for f in out if f.get('needs_moved_lines') is not True]
+        for f in out:
+            late = f.get('needs_moved_lines') or []
+            f.pop('moved_lines', None)
+            mine = {str(r['bekker']) for r in f.get('extra', [])}
+            f['extra'] = [r for r in f.get('extra', []) if str(r['bekker']) not in late]
+            f['replace'] = {n: v for n, v in (f.get('replace') or {}).items() if str(n) not in late}
+            f['leave_out'] = [*f.get('leave_out', []), *(n for n in late if n not in mine)]
+            f['as_on_main'] = late
     if only:
         out = [f for f in out if f['dir'] in only]
     if not out:
@@ -191,7 +203,11 @@ def carry(old, new, key, off):
     return None
 
 
-def build_file(f, doc, choose=None):
+def waiting_of(f):
+    return [e for e in yaml.safe_load(WAITING.read_text(encoding='utf-8')) if e['dir'] == f['dir'] and e['bekker'] not in f.get('leave_out', [])]
+
+
+def build_file(f, doc, waiting=True, law=None, used=None):
     """(entries, notes): what goes into sources/<dir>/anchors.yaml."""
     rows = yaml.safe_load(git('show', f"{f['commit']}:{f['path']}"))
     rows = [dict(r, bekker=str(r['bekker']).strip()) for r in rows]
@@ -201,6 +217,10 @@ def build_file(f, doc, choose=None):
         sys.exit(f"{f['dir']}: `extra` repeats {sorted(twice)}")
     if gone := set(f.get('leave_out', [])) - have:
         sys.exit(f"{f['dir']}: `leave_out` names {sorted(gone)}, not in the file")
+    if late := set(f.get('as_on_main', [])):                  # a column's first line cannot keep its own: anchor_cuts would cut there
+        for e in yaml.safe_load(git('show', f"{doc['main']}:sources/{f['dir']}/anchors.yaml")) or []:
+            if str(e['bekker']) in late and not re.search(r'[ab]1$', str(e['bekker'])) and set(e) == {'bekker', 'at'}:
+                extra.append(dict(e, bekker=str(e['bekker'])))
     rows = [r for r in rows if r['bekker'] not in f.get('leave_out', [])] + extra
     for n, flag in (f.get('replace') or {}).items():          # an entry that must also open its column
         next(r for r in rows if r['bekker'] == str(n))[flag] = True
@@ -213,8 +233,6 @@ def build_file(f, doc, choose=None):
     if ruled and not f.get('leave_out'):
         sys.exit(f"{f['dir']}: column starts settled but not in the file: {sorted(ruled)}")
     result, primary = result_of(f), f['slot'] == 'primary' and not f.get('perseus')
-    if choose:
-        notes += choose(f, rows, old, result)
     for r in rows:
         r['at'] = flat(r['at'])
         was = places(old, r['at'])
@@ -252,6 +270,10 @@ def build_file(f, doc, choose=None):
             continue
         notes.append(f"  {r['bekker']}: {why}: {r['at'][:50]!r} -> {p[:50]!r}" + (f' (starts {early} words early)' if early else ''))
         r['at'] = p
+    if waiting and not bad:                                   # the numbers John has not ruled on, last: their phrases are of this text
+        import rulings
+        mine = waiting_of(f)
+        notes += rulings.place_waiting(f, rows, new, mine, law or {}, used if used is not None else set())
     return rows, notes, bad
 
 
@@ -260,10 +282,10 @@ def write_rows(f, rows):
             f"# From {f['path']} at {f['commit'][:8]}, by docs/bekker-rehearsal/apply.py.\n")
     for r in rows:
         text += f'- bekker: "{r["bekker"]}"\n  at: {json.dumps(r["at"], ensure_ascii=False)}\n'
-        for k in ('cut', 'number'):
+        for k in ('cut', 'number', 'inside'):
             if k in r:
                 text += f'  {k}: {str(r[k]).lower()}\n'
-    assert yaml.safe_load(text) == [{k: r[k] for k in ('bekker', 'at', 'cut', 'number') if k in r} for r in rows]
+    assert yaml.safe_load(text) == [{k: r[k] for k in ('bekker', 'at', 'cut', 'number', 'inside') if k in r} for r in rows]
     return text
 
 
@@ -317,16 +339,20 @@ if __name__ == '__main__':
     ap.add_argument('--rulings')
     ap.add_argument('--only', type=lambda s: s.split(','))
     ap.add_argument('--vi2', action='store_true', help='with the VI.2 change in: every number of the Ethics')
+    ap.add_argument('--waiting-only', action='store_true', help='numbers already in: only set the waiting ones again, by --rulings')
     ap.add_argument('--check', action='store_true', help='write nothing')
     a = ap.parse_args()
     doc, files = load_config(a.only, a.vi2)
-    choose = None
-    if a.rulings:
-        import rulings
-        choose = rulings.chooser(a.rulings)
+    import rulings
+    law, used = rulings.law_of(a.rulings), set()
     done, stop = [], []
     for f in files:
-        rows, notes, bad = build_file(f, doc, choose)
+        if a.waiting_only:                                    # nothing but sources/ and waiting.yaml is read
+            rows = [dict(r, bekker=str(r['bekker'])) for r in yaml.safe_load(Path('sources', f['dir'], 'anchors.yaml').read_text(encoding='utf-8'))]
+            mine = waiting_of(f)
+            notes, bad = rulings.place_waiting(f, rows, prose_of(f), mine, law, used), []
+        else:
+            rows, notes, bad = build_file(f, doc, True, law, used)
         dup = sorted({r['bekker'] for r in rows if sum(x['bekker'] == r['bekker'] for x in rows) > 1})
         if dup:
             bad.append(f'doubled: {dup}')
@@ -334,6 +360,8 @@ if __name__ == '__main__':
         print('\n'.join(notes + ['  FAULT ' + b for b in bad]), end='\n' if notes or bad else '')
         stop += bad
         done.append((f, rows))
+    if not a.only and (odd := set(law.get('numbers') or {}) - used):
+        stop.append(f'numbers of no translation: {sorted(odd)}')
     if stop:
         sys.exit(f'{len(stop)} faults; nothing written')
     print(sum(len(r) for _, r in done), 'entries in', len(done), 'files')
@@ -341,4 +369,5 @@ if __name__ == '__main__':
         for f, rows in done:
             Path('sources', f['dir']).mkdir(exist_ok=True)
             Path('sources', f['dir'], 'anchors.yaml').write_text(write_rows(f, rows), encoding='utf-8')
-            edit_manifest(f)
+            if not a.waiting_only:
+                edit_manifest(f)

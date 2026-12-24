@@ -103,10 +103,12 @@ def main():
         else:
             shift = lambda i: i
         entries = [e for e in yaml.safe_load(Path('sources', f['dir'], 'anchors.yaml').read_text(encoding='utf-8')) if e.get('number') is not False]
-        want, vague = {}, []
+        want, vague, late = {}, [], set(f.get('as_on_main', []))      # left as on main: not held to a word here
         for e in entries:
             hits = A.places(prose, e['at'])
             col = str(e['bekker'])
+            if col in late:
+                continue
             if len(hits) != 1:
                 result = A.result_of(f)
                 b, c = result[col]['chapter'].split('.')[-2:]
@@ -128,7 +130,7 @@ def main():
         back = [(x, y) for x, y in zip(line, line[1:]) if key(y) < key(x)]
         moved = A.slot(man, f['slot']).get('moved_lines') or []
         known = {r['column'] for r in moved} | {r['into'] for r in moved if r.get('into')}
-        wrong = [b for b in back if not {re.sub(r'\d+$', '', x) for x in b} & known]
+        wrong = [b for b in back if not {re.sub(r'\d+$', '', x) for x in b} & known and not set(b) & ({*f.get('runs_back', [])} | late)]
         print(f"{f['dir']:16}{len(entries):9}{len(want) - len(missing) - len(off):8}{len(missing):8}{len(doubled):8}{len(off):5}{len(wrong):6}{len(others):7}")
         if back and not wrong:
             print('   declared moves run back at', back)
@@ -149,7 +151,7 @@ def main():
             shift = carry(b[slot][0], c[slot][0])
             x, y = {n: p for n, p, _ in b[slot][1]}, {n: p for n, p, _ in c[slot][1]}
             f = audited.get((w, slot))
-            named = {str(e['bekker']) for e in yaml.safe_load(Path('sources', f['dir'], 'anchors.yaml').read_text(encoding='utf-8'))} if f else set()
+            named = {str(e['bekker']) for e in yaml.safe_load(Path('sources', f['dir'], 'anchors.yaml').read_text(encoding='utf-8'))} - set(f.get('as_on_main', [])) if f else set()
             words = lambda t, i, j: len(re.findall(r"[A-Za-z’'-]+", t[min(i, j):max(i, j)]))
             for n in sorted(set(x) | set(y), key=key):
                 kind = 'gone' if n not in y else 'new' if n not in x else 'moved' if shift(x[n]) != y[n] else None

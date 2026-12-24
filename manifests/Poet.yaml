@@ -51,6 +51,8 @@ english:
     name: "S. H. Butcher (Macmillan, 4th ed. 1907)"
     model: archive
     dir: "poet-butcher"
+    anchors: "poet-butcher/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part_roman
 

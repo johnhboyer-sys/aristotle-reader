@@ -27,13 +27,6 @@ bekker_range:
 chapters:
   grc_tei: "tlg0086.tlg010.perseus-grc2.xml"
   chapter_subtype: section
-  # VI.2 opens at 1139a17, not at 1138b35 as the TEI has it. Bywater prints two sets of
-  # chapter numbers: his own in Roman numerals, which this site follows in every other
-  # chapter, have II. at 1139a17; the "2" at 1138b35 is Bekker's. Rackham, Ostwald and
-  # Peters open chapter 2 at 1139a17, Ross one sentence before. Evidence:
-  # docs/english-sweep/en-vi2-start/.
-  extra:
-    - { book: 6, n: 2, bekker: "1139a17", word: 6 }   # Τρία δή ἐστιν ἐν τῇ ψυχῇ
 
 # Second (unmarked) translation: W. D. Ross from the MIT Internet Classics
 # Archive, distributed across the Bekker columns. It carries no Bekker
