@@ -1,0 +1,74 @@
+{
+ "alone (others' label -> its label)": {
+  "opus": {
+   "lit -> loose": 599,
+   "none -> loose": 492,
+   "loose -> none": 359,
+   "none -> sup": 358,
+   "none -> lit": 294,
+   "loose -> lit": 232,
+   "sup -> loose": 198,
+   "sup -> none": 165,
+   "lit -> none": 85,
+   "loose -> sup": 80,
+   "lit -> sup": 56,
+   "sup -> lit": 18
+  },
+  "fable": {
+   "none -> loose": 648,
+   "lit -> loose": 397,
+   "none -> sup": 349,
+   "none -> lit": 307,
+   "sup -> none": 277,
+   "sup -> loose": 240,
+   "loose -> none": 216,
+   "loose -> lit": 209,
+   "loose -> sup": 94,
+   "lit -> none": 86,
+   "sup -> lit": 70,
+   "lit -> sup": 36
+  },
+  "sonnet": {
+   "loose -> lit": 1027,
+   "loose -> sup": 743,
+   "none -> loose": 669,
+   "none -> sup": 631,
+   "none -> lit": 485,
+   "loose -> none": 430,
+   "lit -> loose": 369,
+   "sup -> none": 352,
+   "sup -> loose": 170,
+   "lit -> none": 128,
+   "sup -> lit": 94,
+   "lit -> sup": 93
+  }
+ },
+ "te kai": {
+  "opus": {
+   "τε otherwise": 86,
+   "τε in a unit with καί": 12
+  },
+  "fable": {
+   "τε otherwise": 60,
+   "τε in a unit with καί": 38
+  },
+  "sonnet": {
+   "τε otherwise": 89,
+   "τε in a unit with καί": 9
+  }
+ },
+ "its unit against the merged one": {
+  "opus": {
+   "larger": 206,
+   "split": 99
+  },
+  "fable": {
+   "larger": 297,
+   "split": 55
+  },
+  "sonnet": {
+   "larger": 535,
+   "split": 72
+  }
+ }
+}

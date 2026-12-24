@@ -1,0 +1,97 @@
+{
+ "total": {
+  "chapters": 30,
+  "tokens": 20982,
+  "words": 32439,
+  "parts": 80,
+  "places": 16419,
+  "places_2_readings": 4389,
+  "alone_fable": 1169,
+  "places_1_readings": 10667,
+  "alone_opus": 1164,
+  "places_3_readings": 1363,
+  "alone_sonnet": 2056
+ },
+ "per_model": {
+  "opus": {
+   "lit": 19320,
+   "loose": 8873,
+   "sup": 4880,
+   "units": 16410,
+   "joined_units": 3746,
+   "no_english": 2454,
+   "no_literal": 4813,
+   "words_unlinked": 3
+  },
+  "fable": {
+   "lit": 19544,
+   "loose": 9009,
+   "sup": 4661,
+   "units": 16325,
+   "joined_units": 3813,
+   "no_english": 2112,
+   "no_literal": 4787,
+   "words_unlinked": 22
+  },
+  "sonnet": {
+   "lit": 20384,
+   "loose": 6773,
+   "sup": 5624,
+   "units": 16211,
+   "joined_units": 3817,
+   "no_english": 2299,
+   "no_literal": 4602,
+   "words_unlinked": 14
+  }
+ },
+ "pairs": {
+  "opus-fable": {
+   "unit_same": 95.6,
+   "all_same": 75.8,
+   "lit": {
+    "same": 84.1,
+    "links": 93.6
+   },
+   "loose": {
+    "same": 49.9,
+    "links": 76.9
+   },
+   "sup": {
+    "same": 56.3,
+    "links": 76.7
+   }
+  },
+  "opus-sonnet": {
+   "unit_same": 93.8,
+   "all_same": 70.1,
+   "lit": {
+    "same": 79.1,
+    "links": 91.3
+   },
+   "loose": {
+    "same": 33.6,
+    "links": 64.7
+   },
+   "sup": {
+    "same": 45.6,
+    "links": 68.6
+   }
+  },
+  "fable-sonnet": {
+   "unit_same": 93.9,
+   "all_same": 70.0,
+   "lit": {
+    "same": 79.9,
+    "links": 91.6
+   },
+   "loose": {
+    "same": 34.6,
+    "links": 66.0
+   },
+   "sup": {
+    "same": 43.2,
+    "links": 66.4
+   }
+  }
+ }
+}

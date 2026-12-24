@@ -2,6 +2,13 @@
 
 Track: Greek ↔ English word hover for the reader and search pages, and the word-level alignment it needs. The work lives in `docs/mockups/2026-11-18-word-hover/`. **Read `PROCESS.md` there first.** It explains the method, John's rulings, and how the review page works.
 
+## Smith's De anima redone by three models (2026-12-24)
+
+- John: "Have opus, fable and sonnet redo smith". Smith's text was corrected in #260, so **the old links, `production/fable/out/DA-*-english-*.json`, no longer fit and are replaced by `production/smith-redo/`** (Wallace stays as he is). Report: `production/smith-redo/REPORT.md`.
+- 240 of 240 parts valid (80 each), cut from main with the final-sigma commit 24b3f294 merged in. The raw sets are in `out/`, the proposed merge in `merged/`.
+- **Open, John's to rule:** Literal where two of three give it (his standing rule is that both of two must); whether τε joins καί when the English has only "and". He has checked no word links in Smith, so no model can be called the most accurate.
+- The second line numbered 430b20 (III.6) has the ids `430b20c.*`. The site code must map them.
+
 ## Fable corpus run (2026-12-11, in progress)
 
 - **Pilot** (SITE-PLAN.md, "Fable pilot"): Fable 5.2 ties Opus on NE I.5 by the scores; John's own verdicts on the differing units, Fable 35, Opus 17. John (2026-12-11): "let's do fable ... the whole corpus that opus hasn't done", "every translation", natural philosophy first, then the Metaphysics; later "Bump it up" (ten workers at once).
