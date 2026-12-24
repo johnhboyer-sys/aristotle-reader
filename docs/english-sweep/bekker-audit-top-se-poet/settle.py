@@ -66,6 +66,9 @@ for r in rows:
         at = ' '.join(w[:m]); hits = [h.start() for h in rx(at).finditer(joined)]
         if len(hits) == 1 or m >= len(w): break
     if hits != [o]: bad.append(f"{r['n']}: phrase stands at {hits}, wanted {o}")
+    if (fixed := LATER.get(r['n'], {}).get('at')):        # the line's words are not counted words (a verse left in Greek): the phrase itself is given
+        at = fixed; q = [h.start() for h in rx(at).finditer(joined)]
+        if len(q) != 1 or not base[k] < q[0] < base[k] + len(prose[k]): bad.append(f"{r['n']}: given phrase stands at {q}")
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
 os.makedirs(f'{HERE}/{W}', exist_ok=True); json.dump(rows, open(f'{HERE}/{W}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 if whole: open(f'{HERE}/{W}/anchors-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the Bekker numbers of sources/{SRC[0]} (audit of December 2026). Nothing reads this file.\n' + ''.join(out))

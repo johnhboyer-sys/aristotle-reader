@@ -1,0 +1,63 @@
+[
+ {
+  "n": "165b25",
+  "i": 25,
+  "w": "appearance of an argument",
+  "rule": "R4",
+  "why": "παρὰ τὴν λέξιν = depend on language, after 8 of the line's other words (of producing … argument), 3 after it (six in number); 19 + round(4/13 × 18) = 25, inside a phrase",
+  "span": [
+   19,
+   36
+  ],
+  "other": {
+   "i": 21,
+   "w": "of producing the false"
+  },
+  "prefer": "other",
+  "moved": false,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "168a1",
+  "i": 1380,
+  "w": "Now in some cases",
+  "rule": "R5",
+  "why": "two closing words, ἀπόκρισις μία = a single answer; exactly 8 words of 167b39 follow (is returned as if to a single question), so R5 comes before R3; R7 gives the same word (own 3, earlier 8); the R3 fraction would be 1351 + round(18/20 × 29) = 1377",
+  "span": null,
+  "other": {
+   "i": 1369,
+   "w": "a single answer is"
+  },
+  "prefer": "rule",
+  "moved": false,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "171a20",
+  "i": 776,
+  "w": "speaking of the silent",
+  "rule": "R1",
+  "why": "λέγειν = speaking; own 1 (speaking), earlier 4 (of the silent, possible), but only 2 own words (or not) follow before the question mark, so R7 fails: stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "175b25",
+  "i": 524,
+  "w": "the simple title",
+  "rule": "R1",
+  "why": "τὸ ἁπλῶς λέγειν = the simple title; R6 to 'he' (516) fails: before the place own 4 (he is to ascribe = ἀποδώσει), earlier 4 (to the one person = τῷ), not most",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "free": false,
+  "objection": null
+ }
+]

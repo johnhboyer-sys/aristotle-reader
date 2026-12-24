@@ -1,0 +1,63 @@
+[
+ {
+  "n": "101a15",
+  "i": 519,
+  "w": "either by describing the",
+  "rule": "R5",
+  "why": "one closing word, ποιεῖται = he conducts; about 15 words of 101a14 (his reasoning … not true) stand before the next clause; τῷ ἢ = either by; 'he effects his mis-reasoning' is 101a17",
+  "span": null,
+  "other": {
+   "i": 497,
+   "w": "he conducts his reasoning"
+  },
+  "prefer": "rule",
+  "moved": false,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "143b15",
+  "i": 315,
+  "w": "its negation is true",
+  "rule": "R4",
+  "why": "opening phrase ἔχον ἐστίν = 'must … possess it' comes after ἐπεὶ … ἀπόφασις; 2 of the first 3 words late, ἐπεί = since in place; 307 + round(7/33 × 39) = 315, inside a phrase",
+  "span": [
+   307,
+   345
+  ],
+  "other": {
+   "i": 308,
+   "w": "since of everything either"
+  },
+  "prefer": "other",
+  "moved": false,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "144b25",
+  "i": 1333,
+  "w": "they both be subordinate",
+  "rule": "R2",
+  "why": "three closing words (same, be, both); R5 fails with 7 earlier words (subordinate members, ought therefore to be added), 'of' going with 'the same genus'; R7: own 7 (they both be, of the same genus), earlier 7: tie, stays. If 'of' is given to ὑπό it is own 6, earlier 8, and R5 would apply",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "149b30",
+  "i": 446,
+  "w": "but the wish to",
+  "rule": "R7",
+  "why": "λαμβάνων = pilfering (443); own 1 (pilfering), earlier 2 (in secret = λάθρᾳ of 149b29): moves; 'the actual' stands before the place",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "free": false,
+  "objection": null
+ }
+]

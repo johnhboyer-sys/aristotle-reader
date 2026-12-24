@@ -44,7 +44,7 @@ def main():
             c = C[k]; out.append(f"# Book {k.split('.')[0]}, chapter {k.split('.')[1]}\n\n## Greek\n")
             for l, text, first, (s, n), _ in c['greek']:
                 txt = ' '.join(text.split()[first:]) if first else text; shown = l.replace('~2', ''); tw = '   (this line number is printed twice in this Greek; the starred printing is the one to place)' if l in star and star[l]['twice'] and True else ''
-                if l in star: mine.append(star[l]['bekker']); out.append(f'* {shown}  {txt}  [s {s}/{n}]{tw}')
+                if l in star and star[l]['chapter'] == k: mine.append(star[l]['bekker']); out.append(f'* {shown}  {txt}  [s {s}/{n}]{tw}')
                 else: out.append(f'  {shown}  {txt}')
             raw = c['raw']; e = ''; p = 0
             for i, s in enumerate(c['wstart']):

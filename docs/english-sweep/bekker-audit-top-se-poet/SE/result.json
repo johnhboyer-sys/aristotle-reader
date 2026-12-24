@@ -6196,13 +6196,13 @@
 {
 "n": "175b25",
 "chapter": "1.17",
-"i": 516,
-"rule": "R6",
-"how": "third",
+"i": 524,
+"rule": "R1",
+"how": "vote: 3 of 5",
 "card": null,
 "both": null,
 "added": false,
-"why": "τὸ ἁπλῶς = the simple title; its clause opens with ἀποδώσει = he is to ascribe; own 4, earlier 3 (to the one; 'person' supplied)",
+"why": "τὸ ἁπλῶς λέγειν Κορίσκον = the simple title 'Coriscus'; only 4 of the 8 words before it in the clause are this line's",
 "better": null,
 "readers": [
 524,
@@ -6216,12 +6216,12 @@
 "now": 524,
 "estimated": false,
 "greek": "μὲν τὸ ἁπλῶς λέγειν Κορίσκον ἀποδώσει, τῷ δὲ προςθήσει",
-"words": "he is to ascribe to the",
+"words": "the simple title 'Coriscus' while to",
 "sent": [
 "differ"
 ],
 "r3": null,
-"at": "he is to ascribe to the one person"
+"at": "the simple title 'Coriscus', while to the other"
 },
 {
 "n": "175b30",
@@ -10030,13 +10030,13 @@
 {
 "n": "182b25",
 "chapter": "1.33",
-"i": 239,
-"rule": "R2",
-"how": "third",
+"i": 247,
+"rule": "R7",
+"how": "vote: 3 of 4",
 "card": null,
 "both": null,
 "added": false,
-"why": "τὸ ἕν = 'One'; own 1, earlier 7 (to 'applications'), but only 'or different' follows before the semicolon, under three own words: stays; 7 is too few for R5",
+"why": "τὸ ἕν = One: own 1, earlier 7 (to \"applications\"); \"or different; for some think\" follows",
 "better": null,
 "readers": [
 247,
@@ -10050,12 +10050,12 @@
 "now": 248,
 "estimated": false,
 "greek": "τὸ ἕν, ἢ ἕτερον· τοῖς μὲν γὰρ δοκεῖ ταὐτὸ σημαίνειν τὸ ὂν",
-"words": "'One' is the same in all",
+"words": "or different for some think that",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "'One' is the same in all their applications"
+"at": "or different; for some think that 'Being' and"
 },
 {
 "n": "182b30",

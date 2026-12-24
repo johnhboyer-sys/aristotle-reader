@@ -1,17 +1,10 @@
 {
  "Top": {
   "101a15": {
-   "i": 514,
+   "i": 519,
    "rule": "R5",
-   "why": "ποιεῖται = conducts, one closing word, with over 8 words of the line before still to come; next clause τῷ γὰρ",
-   "how": "vote: split",
-   "card": "split",
-   "better": {
-    "i": 519,
-    "w": "either by describing the",
-    "why": "ποιεῖται alone closes the sentence; τῷ ἢ = either by ('for he effects his mis-reasoning' is line 17)",
-    "rule": "R5"
-   },
+   "why": "ποιεῖται alone closes the sentence; τῷ ἢ = either by ('for he effects his mis-reasoning' is line 17)",
+   "how": "vote: 3 of 5",
    "was": 514,
    "washow": "third"
   },
@@ -40,49 +33,47 @@
    "washow": "third"
   },
   "143b15": {
-   "i": 308,
-   "rule": "R1",
-   "why": "ἐπεὶ clause set before the earlier line's 'length must always'; only ἔχον ἐστίν (possess it) comes late",
-   "how": "vote: split",
-   "card": "split",
-   "better": {
-    "i": 315,
-    "w": "its negation is true",
-    "why": "ἔχον ἐστίν = possess it, after ἐπεὶ ... ἀπόφασις; 7/33 of 39 words",
-    "rule": "R4"
-   },
+   "i": 315,
+   "rule": "R4",
+   "why": "ἔχον ἐστίν = possess it, after ἐπεὶ ... ἀπόφασις; 7/33 of 39 words",
+   "how": "vote: 3 of 5",
    "was": 308,
    "washow": "third"
   },
-  "144b25": {
-   "i": 1333,
-   "rule": "R2",
-   "why": "ἄμφω = they both; own 8, earlier 6 (subordinate, ought therefore to be added): stays; under 8 earlier words, so no R5",
-   "how": "vote: split",
-   "card": "split",
-   "better": {
-    "i": 1341,
-    "w": "genus' ought therefore to",
-    "why": "ταὐτὸν ὄντων ἄμφω, three closing words from 'both' (1334); 8 earlier words (subordinate members of; ought therefore to be added); 5/8 of 17",
-    "rule": "R5"
-   },
-   "was": 1333,
-   "washow": "third"
-  },
   "149b30": {
-   "i": 441,
-   "rule": "R1",
-   "why": "λαμβάνων = the pilfering; own 2, earlier 2 (in secret): stays",
-   "how": "vote: split",
-   "card": "split",
-   "better": {
-    "i": 446,
-    "w": "but the wish to",
-    "why": "λαμβάνων = pilfering; own 1, earlier 2 (in secret); ἀλλ' ὁ βουλόμενος = but the wish",
-    "rule": "R7"
-   },
+   "i": 446,
+   "rule": "R7",
+   "why": "λαμβάνων = pilfering; own 1, earlier 2 (in secret); ἀλλ' ὁ βουλόμενος = but the wish",
+   "how": "vote: 3 of 5",
    "was": 441,
    "washow": "third"
+  }
+ },
+ "SE": {
+  "175b25": {
+   "i": 524,
+   "rule": "R1",
+   "why": "τὸ ἁπλῶς λέγειν Κορίσκον = the simple title 'Coriscus'; only 4 of the 8 words before it in the clause are this line's",
+   "how": "vote: 3 of 5",
+   "was": 516,
+   "washow": "third"
+  },
+  "182b25": {
+   "i": 247,
+   "rule": "R7",
+   "why": "τὸ ἕν = One: own 1, earlier 7 (to \"applications\"); \"or different; for some think\" follows",
+   "how": "vote: 3 of 4",
+   "was": 239,
+   "washow": "third"
+  }
+ },
+ "Poet": {
+  "1458b10": {
+   "i": 286,
+   "rule": "R1",
+   "how": "on the Greek",
+   "at": "βᾱδῑ|ζο̄ντᾰ οῡ̓κ ᾱ̓́ν | γ̆' ε̆ρᾰ́με̆νος το̄ν",
+   "why": "Fyfe leaves the verse in Greek: the number stands on βαδίζοντα itself, which the word count passes over (word 286 is the first counted one after it)"
   }
  }
 }

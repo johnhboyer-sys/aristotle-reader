@@ -342,10 +342,10 @@
 {
 "n": "101a15",
 "chapter": "1.1",
-"i": 514,
+"i": 519,
 "rule": "R5",
-"how": "vote: split",
-"card": "split",
+"how": "vote: 3 of 5",
+"card": null,
 "both": {
 "rule": "R5",
 "rule_word": {
@@ -365,13 +365,8 @@
 "of": 3
 },
 "added": false,
-"why": "ποιεῖται = conducts, one closing word, with over 8 words of the line before still to come; next clause τῷ γὰρ",
-"better": {
-"i": 519,
-"w": "either by describing the",
 "why": "ποιεῖται alone closes the sentence; τῷ ἢ = either by ('for he effects his mis-reasoning' is line 17)",
-"rule": "R5"
-},
+"better": null,
 "readers": [
 519,
 514
@@ -384,12 +379,12 @@
 "now": 514,
 "estimated": false,
 "greek": "ποιεῖται. τῷ γὰρ ἢ τὰ ἡμικύκλια περιγράφειν",
-"words": "for he effects his mis-reasoning either",
+"words": "either by describing the semicircles wrongly",
 "sent": [
 "differ"
 ],
 "r3": null,
-"at": "for he effects his mis-reasoning either by describing"
+"at": "either by describing the semicircles wrongly or by"
 },
 {
 "n": "101a20",
@@ -22136,19 +22131,14 @@
 {
 "n": "143b15",
 "chapter": "6.6",
-"i": 308,
-"rule": "R1",
-"how": "vote: split",
-"card": "split",
+"i": 315,
+"rule": "R4",
+"how": "vote: 3 of 5",
+"card": null,
 "both": null,
 "added": false,
-"why": "ἐπεὶ clause set before the earlier line's 'length must always'; only ἔχον ἐστίν (possess it) comes late",
-"better": {
-"i": 315,
-"w": "its negation is true",
 "why": "ἔχον ἐστίν = possess it, after ἐπεὶ ... ἀπόφασις; 7/33 of 39 words",
-"rule": "R4"
-},
+"better": null,
 "readers": [
 308,
 315
@@ -22161,13 +22151,13 @@
 "now": 308,
 "estimated": false,
 "greek": "ἔχον ἐστίν, ἐπεὶ κατὰ παντὸς ἢ ἡ κατάφασις ἢ ἡ ἀπόφασις",
-"words": "since of everything either an affirmation",
+"words": "its negation is true length must",
 "sent": [
 "differ",
 "moved?"
 ],
 "r3": null,
-"at": "since of everything either an affirmation or its"
+"at": "its negation is true, length must always either"
 },
 {
 "n": "143b20",
@@ -22682,17 +22672,12 @@
 "chapter": "6.6",
 "i": 1333,
 "rule": "R2",
-"how": "vote: split",
-"card": "split",
+"how": "third",
+"card": null,
 "both": null,
 "added": false,
-"why": "ἄμφω = they both; own 8, earlier 6 (subordinate, ought therefore to be added): stays; under 8 earlier words, so no R5",
-"better": {
-"i": 1341,
-"w": "genus' ought therefore to",
-"why": "ταὐτὸν ὄντων ἄμφω, three closing words from 'both' (1334); 8 earlier words (subordinate members of; ought therefore to be added); 5/8 of 17",
-"rule": "R5"
-},
+"why": "ἄμφω = they both; own 8 (they both be members of the same genus), earlier 6 (subordinate, ought therefore to be added): stays, and too few for R5",
+"better": null,
 "readers": [
 1333,
 1341
@@ -25353,19 +25338,14 @@
 {
 "n": "149b30",
 "chapter": "6.12",
-"i": 441,
-"rule": "R1",
-"how": "vote: split",
-"card": "split",
+"i": 446,
+"rule": "R7",
+"how": "vote: 3 of 5",
+"card": null,
 "both": null,
 "added": false,
-"why": "λαμβάνων = the pilfering; own 2, earlier 2 (in secret): stays",
-"better": {
-"i": 446,
-"w": "but the wish to",
 "why": "λαμβάνων = pilfering; own 1, earlier 2 (in secret); ἀλλ' ὁ βουλόμενος = but the wish",
-"rule": "R7"
-},
+"better": null,
 "readers": [
 446,
 441
@@ -25378,12 +25358,12 @@
 "now": 446,
 "estimated": false,
 "greek": "λαμβάνων ἀλλ' ὁ βουλόμενος λάθρᾳ λαμβάνειν κλέπτης ἐστίν.",
-"words": "the actual pilfering in secret but",
+"words": "but the wish to do it",
 "sent": [
 "differ"
 ],
 "r3": null,
-"at": "the actual pilfering in secret, but the wish"
+"at": "but the wish to do it, that constitutes"
 },
 {
 "n": "149b35",
