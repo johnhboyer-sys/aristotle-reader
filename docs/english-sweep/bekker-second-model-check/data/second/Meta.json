@@ -1,0 +1,562 @@
+[
+ {
+  "n": "980a25",
+  "i": 52,
+  "w": "going to do anything",
+  "rule": "R1",
+  "why": "μέλλοντες πράττειν = are going to do; 'not' belongs to the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "989b15",
+  "i": 837,
+  "w": "all were mixed except",
+  "rule": "R1",
+  "why": "εἶναι μεμιγμένα πάντα = all were mixed; 'he says' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "992a1",
+  "i": 1416,
+  "w": "a prior but this",
+  "rule": "R3",
+  "why": "column start, 10/12 of the sentence from 'Further' to 'a prior'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "992a30",
+  "i": 1832,
+  "w": "we see to be",
+  "rule": "R1",
+  "why": "ἐπιστήμαις ὁρῶμεν: 'we see' is the first of the line's English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "995a1",
+  "i": 15,
+  "w": "the language we are",
+  "rule": "R3",
+  "why": "column start, 2/20 from 'for' to 'unwontedness'",
+  "free": false,
+  "objection": {
+   "i": 13,
+   "w": "we demand the language",
+   "why": "R3's word splits 'we demand the language'; the clause is this line's"
+  }
+ },
+ {
+  "n": "996a18",
+  "i": 0,
+  "w": "First then with regard",
+  "rule": "R1",
+  "why": "chapter and line open together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "998a5",
+  "i": 1774,
+  "w": "spiral orbits in the",
+  "rule": "R1",
+  "why": "ἕλικες = spiral orbits",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1001b30",
+  "i": 44,
+  "w": "and relations and dispositions",
+  "rule": "R1",
+  "why": "καὶ τὰ πρός τι = and relations",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1003a1",
+  "i": 306,
+  "w": "first principles; for the",
+  "rule": "R3",
+  "why": "column start, 10/26 from 'If' to 'actual'",
+  "free": false,
+  "objection": {
+   "i": 308,
+   "w": "for the potency is",
+   "why": "R3's word is inside 'the first principles', the line before; πρότερον γάρ starts here"
+  }
+ },
+ {
+  "n": "1003b25",
+  "i": 456,
+  "w": "though it makes no",
+  "rule": "R6",
+  "why": "διαφέρει δὲ οὐθέν; clause opens with 'though'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1005a15",
+  "i": 1775,
+  "w": "not only substances but",
+  "rule": "R1",
+  "why": "οὐ μόνον τῶν οὐσιῶν = not only substances",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1006a15",
+  "i": 226,
+  "w": "For such a man",
+  "rule": "R6",
+  "why": "ὁ τοιοῦτος = such a man; 'For' opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1006b30",
+  "i": 920,
+  "w": "for this was what",
+  "rule": "R6",
+  "why": "τοῦτο γὰρ ἦν = for this was",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1008b20",
+  "i": 2818,
+  "w": "one thing to be",
+  "rule": "R1",
+  "why": "καὶ τὸ μὲν γλυκύ = one thing to be sweet",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1009b20",
+  "i": 693,
+  "w": "that:- \"So far",
+  "rule": "R1",
+  "why": "ὅτι = that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1011a35",
+  "i": 440,
+  "w": "sense and in the",
+  "rule": "R1",
+  "why": "αἰσθήσει = sense, earliest of the line's words; 'the same' goes with the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1017b25",
+  "i": 204,
+  "w": "being a 'this', is",
+  "rule": "R1",
+  "why": "τόδε τι ὂν = being a 'this'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1018a1",
+  "i": 144,
+  "w": "not belong to them",
+  "rule": "R3",
+  "why": "column start, 7/12 from 'for' to 'nature'",
+  "free": false,
+  "objection": {
+   "i": 141,
+   "w": "but accidents do not",
+   "why": "R3's word splits 'do not belong'; δὲ συμβεβηκότα starts here"
+  }
+ },
+ {
+  "n": "1018a5",
+  "i": 200,
+  "w": "are said to be",
+  "rule": "R1",
+  "why": "λέγεται ταὐτά = are said to be the same; earlier words are the fewer",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1020a10",
+  "i": 36,
+  "w": "is measurable. 'Plurality' means",
+  "rule": "R2",
+  "why": "ᾖ closes the sentence before, so the number stays on it; tie under R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1024a5",
+  "i": 251,
+  "w": "but whose form does",
+  "rule": "R6",
+  "why": "δὲ μορφὴ οὔ; clause opens with 'but'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1026a5",
+  "i": 453,
+  "w": "and also that it",
+  "rule": "R6",
+  "why": "καὶ διότι καί = and also that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1028b33",
+  "i": 0,
+  "w": "The word 'substance' is",
+  "rule": "R1",
+  "why": "chapter and line open together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1030a5",
+  "i": 431,
+  "w": "white man is not",
+  "rule": "R1",
+  "why": "λευκὸς ἄνθρωπος = white man",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1038b35",
+  "i": 534,
+  "w": "it is plain that",
+  "rule": "R6",
+  "why": "φανερὸν ὅτι; clause opens after comma",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1041a10",
+  "i": 48,
+  "w": "a cause, let us",
+  "rule": "R1",
+  "why": "αἰτία τις = a cause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1042b25",
+  "i": 222,
+  "w": "by excess and some",
+  "rule": "R1",
+  "why": "μὲν ὑπεροχῇ = by excess",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1046a20",
+  "i": 405,
+  "w": "of acting and of",
+  "rule": "R1",
+  "why": "τοῦ ποιεῖν = of acting",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1046a25",
+  "i": 494,
+  "w": "can be burnt, and",
+  "rule": "R1",
+  "why": "καυστόν = can be burnt",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1046a35",
+  "i": 679,
+  "w": "have a quality lose",
+  "rule": "R1",
+  "why": "ἔχειν = have",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1051b20",
+  "i": 284,
+  "w": "if it is separated",
+  "rule": "R1",
+  "why": "ἐάν = if",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1053a30",
+  "i": 1336,
+  "w": "and not a unit",
+  "rule": "R7",
+  "why": "μέτρον stands before the earlier line's 'of units is units', so it moves past them",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1053b15",
+  "i": 90,
+  "w": "physical philosophers, of whom",
+  "rule": "R2",
+  "why": "περὶ φύσεως = physical philosophers; the line closes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1054b5",
+  "i": 247,
+  "w": "concrete substance, they are",
+  "rule": "R1",
+  "why": "συγκειμένην = concrete; tie under R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1055b1",
+  "i": 499,
+  "w": "privation and contrariety and",
+  "rule": "R3",
+  "why": "column start, 8/34 from 'Now' to 'same'",
+  "free": false,
+  "objection": {
+   "i": 500,
+   "w": "and contrariety and relation",
+   "why": "R3's word renders στέρησις of the line before"
+  }
+ },
+ {
+  "n": "1058a20",
+  "i": 348,
+  "w": "in the intermediate stages",
+  "rule": "R1",
+  "why": "ἐν τοῖς μεταξύ = in the intermediate stages",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1058a30",
+  "i": 14,
+  "w": "when female and male",
+  "rule": "R1",
+  "why": "genitive absolute = when female and male",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1059b10",
+  "i": 471,
+  "w": "with what sort of",
+  "rule": "R1",
+  "why": "περὶ ποῖα = with what sort",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1059b30",
+  "i": 738,
+  "w": "they are first by",
+  "rule": "R1",
+  "why": "τὸ εἶναι πρῶτα = they are first; 'because' is διά of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1060b5",
+  "i": 544,
+  "w": "for being is predicated",
+  "rule": "R6",
+  "why": "πάντων γάρ: clause opens with 'for'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1061b15",
+  "i": 753,
+  "w": "fall under one science",
+  "rule": "R1",
+  "why": "ὑπὸ ... εἶναι = fall under",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1061b25",
+  "i": 84,
+  "w": "one or two or",
+  "rule": "R1",
+  "why": "ἓν = one; 'in' is ἐφ' of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1064a35",
+  "i": 439,
+  "w": "there is a substance",
+  "rule": "R1",
+  "why": "ὑπάρχει = there is",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1065a30",
+  "i": 659,
+  "w": "Luck is an accidental",
+  "rule": "R5",
+  "why": "two closing words, eight words of the earlier line follow, so to ἡ τύχη = Luck",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1065a35",
+  "i": 729,
+  "w": "of nothing. It is",
+  "rule": "R2",
+  "why": "οὐδενός = of nothing",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1066a10",
+  "i": 546,
+  "w": "one cannot put it",
+  "rule": "R1",
+  "why": "τις = one",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1066b1",
+  "i": 54,
+  "w": "not traversed or limited",
+  "rule": "R3",
+  "why": "column start, 30/32 from 'The' to 'limited'",
+  "free": false,
+  "objection": {
+   "i": 56,
+   "w": "or limited; further,",
+   "why": "R3's word splits 'is not traversed', the line before; ἢ πέρας = or limited"
+  }
+ },
+ {
+  "n": "1066b20",
+  "i": 324,
+  "w": "so, then (as we",
+  "rule": "R1",
+  "why": "οὕτως = so",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1068a30",
+  "i": 298,
+  "w": "some other definite thing",
+  "rule": "R2",
+  "why": "τι ἄλλο = some other",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1068b20",
+  "i": 729,
+  "w": "is said to be",
+  "rule": "R1",
+  "why": "λέγεται = is said",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1069a25",
+  "i": 118,
+  "w": "And the early philosophers",
+  "rule": "R6",
+  "why": "μαρτυροῦσι δὲ καὶ οἱ ἀρχαῖοι; sentence opens with 'And'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1070b20",
+  "i": 389,
+  "w": "each class; e.g.",
+  "rule": "R1",
+  "why": "ἕκαστον γένος = each class",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1075a20",
+  "i": 128,
+  "w": "are least at liberty",
+  "rule": "R1",
+  "why": "ἥκιστα ἔξεστιν = are least at liberty",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1078b1",
+  "i": 788,
+  "w": "order and symmetry and",
+  "rule": "R3",
+  "why": "column start, 5/17 from 'The' to 'degree'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1079b25",
+  "i": 171,
+  "w": "And to say that",
+  "rule": "R6",
+  "why": "δὲ λέγειν = And to say; clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1082b35",
+  "i": 1734,
+  "w": "when we count and",
+  "rule": "R1",
+  "why": "ὅταν ἀριθμῶμεν = when we count",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1085b5",
+  "i": 491,
+  "w": "can consist of the",
+  "rule": "R1",
+  "why": "ἐνδέχεται εἶναι = can consist",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1085b35",
+  "i": 880,
+  "w": "of the sort make",
+  "rule": "R1",
+  "why": "τοιαῦτα = of the sort",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1087a29",
+  "i": 0,
+  "w": "REGARDING this kind of",
+  "rule": "R1",
+  "why": "chapter and line open together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1092a35",
+  "i": 411,
+  "w": "which does persist. Since",
+  "rule": "R2",
+  "why": "ὑπομένοντος = which does persist; closes the sentence before",
+  "free": false,
+  "objection": null
+ }
+]
