@@ -1301,9 +1301,9 @@ null
 "n": "1096b20",
 "before_reread": 689,
 "chapter": "1.6",
-"i": 689,
-"rule": "R1",
-"how": "third",
+"i": 694,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -1331,8 +1331,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 689, b 689, third 689",
-"anchor": 689
+"votes": "a 689, b 689, third 689, reread a 694, reread b 694",
+"anchor": 694
 },
 {
 "n": "1096b25",
@@ -1435,7 +1435,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 940, b 940, third 940",
+"votes": "a 940, b 940, third 940, reread a 940, reread b 940",
 "anchor": 940
 },
 {
@@ -2056,9 +2056,9 @@ null
 "n": "1098a20",
 "before_reread": 1296,
 "chapter": "1.7",
-"i": 1296,
-"rule": "R2",
-"how": "third",
+"i": 1313,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -2085,8 +2085,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 1313, b 1313, third 1296",
-"anchor": 1296
+"votes": "a 1313, b 1313, third 1296, reread a 1313, reread b 1313",
+"anchor": 1313
 },
 {
 "n": "1098a25",
@@ -2221,7 +2221,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 1603, b 1603, reread a 1603, reread b 1603",
 "anchor": 1603
 },
 {
@@ -2330,9 +2330,9 @@ null
 "n": "1098b25",
 "before_reread": 259,
 "chapter": "1.8",
-"i": 259,
-"rule": "R1",
-"how": "third",
+"i": 264,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -2360,8 +2360,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 259, b 259, third 259",
-"anchor": 259
+"votes": "a 259, b 259, third 259, reread a 264, reread b 264",
+"anchor": 264
 },
 {
 "n": "1098b30",
@@ -3553,7 +3553,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 1014, b 1017, third 1017",
+"votes": "a 1014, b 1017, third 1017, reread a 1017, reread b 1017",
 "anchor": 1017
 },
 {
@@ -3623,7 +3623,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 41, b 41, third 41",
+"votes": "a 41, b 41, third 41, reread a 41, reread b 41",
 "anchor": 41
 },
 {
@@ -4176,7 +4176,7 @@ null
 "chapter": "1.13",
 "i": 364,
 "rule": "R1",
-"how": "two",
+"how": "reread, decided",
 "free": false,
 "better": null,
 "readers": [
@@ -4201,7 +4201,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 364, b 364, reread a 364, reread b 368, reread third 364",
 "anchor": 364
 },
 {
@@ -4443,7 +4443,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 886, b 886, third 886",
+"votes": "a 886, b 886, third 886, reread a 886, reread b 886",
 "anchor": 886
 },
 {
@@ -5159,7 +5159,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 489, b 489, reread a 489, reread b 489",
 "anchor": 489
 },
 {
@@ -6389,7 +6389,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 579, b 579, reread a 579, reread b 579",
 "anchor": 579
 },
 {
@@ -7653,7 +7653,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 504, b 504, reread a 504, reread b 504",
 "anchor": 504
 },
 {
@@ -7931,7 +7931,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 446, b 446, reread a 446, reread b 446",
 "anchor": 446
 },
 {
@@ -8001,7 +8001,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 614, b 614, third 614",
+"votes": "a 614, b 614, third 614, reread a 614, reread b 614",
 "anchor": 614
 },
 {
@@ -8250,7 +8250,7 @@ null
 "chapter": "3.1",
 "i": 460,
 "rule": "R1",
-"how": "third",
+"how": "reread, decided",
 "free": false,
 "better": null,
 "readers": [
@@ -8278,7 +8278,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 460, b 460, third 460",
+"votes": "a 460, b 460, third 460, reread a 460, reread b 469, reread third 460",
 "anchor": 460
 },
 {
@@ -8484,7 +8484,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 917, b 917, reread a 917, reread b 916",
 "anchor": 917
 },
 {
@@ -8554,7 +8554,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 1102, b 1098, third 1098",
+"votes": "a 1102, b 1098, third 1098, reread a 1098, reread b 1098",
 "anchor": 1098
 },
 {
@@ -8658,7 +8658,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 1332, b 1332, third 1332",
+"votes": "a 1332, b 1332, third 1332, reread a 1332, reread b 1332",
 "anchor": 1332
 },
 {
@@ -8692,7 +8692,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 1411, b 1411, reread a 1411, reread b 1411",
 "anchor": 1411
 },
 {
@@ -9136,7 +9136,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 567, b 567, reread a 567, reread b 567",
 "anchor": 567
 },
 {
@@ -9313,9 +9313,9 @@ null
 "n": "1112b5",
 "before_reread": 305,
 "chapter": "3.3",
-"i": 305,
-"rule": "R1",
-"how": "third",
+"i": 308,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -9343,8 +9343,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 305, b 305, third 305",
-"anchor": 305
+"votes": "a 305, b 305, third 305, reread a 308, reread b 308",
+"anchor": 308
 },
 {
 "n": "1112b10",
@@ -9513,7 +9513,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 706, b 706, reread a 706, reread b 706",
 "anchor": 706
 },
 {
@@ -9717,7 +9717,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 199, b 199, reread a 199, reread b 199",
 "anchor": 199
 },
 {
@@ -10582,9 +10582,9 @@ null
 "n": "1115a15",
 "before_reread": 127,
 "chapter": "3.6",
-"i": 127,
-"rule": "R1",
-"how": "third",
+"i": 138,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -10612,8 +10612,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 127, b 127, third 127",
-"anchor": 127
+"votes": "a 127, b 127, third 127, reread a 138, reread b 138",
+"anchor": 138
 },
 {
 "n": "1115a20",
@@ -10748,7 +10748,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 456, b 456, reread a 456, reread b 456",
 "anchor": 456
 },
 {
@@ -11088,7 +11088,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 506, b 506, reread a 506, reread b 506",
 "anchor": 506
 },
 {
@@ -11632,7 +11632,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 750, b 750, reread a 750, reread b 750",
 "anchor": 750
 },
 {
@@ -11839,7 +11839,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 87, b 87, reread a 87, reread b 87",
 "anchor": 87
 },
 {
@@ -11975,7 +11975,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 317, b 317, reread a 317, reread b 317",
 "anchor": 317
 },
 {
@@ -12081,7 +12081,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 101, b 101, third 101",
+"votes": "a 101, b 101, third 101, reread a 103, reread b 103",
 "anchor": 101
 },
 {
@@ -12115,7 +12115,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 180, b 180, reread a 180, reread b 180",
 "anchor": 180
 },
 {
@@ -12253,7 +12253,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 380, b 380, third 380",
+"votes": "a 380, b 380, third 380, reread a 380, reread b 380",
 "anchor": 380
 },
 {
@@ -12287,7 +12287,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 448, b 448, reread a 448, reread b 448",
 "anchor": 448
 },
 {
@@ -12571,9 +12571,9 @@ null
 "n": "1118b30",
 "before_reread": 349,
 "chapter": "3.11",
-"i": 349,
-"rule": "R7",
-"how": "third",
+"i": 345,
+"rule": "R1",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -12600,8 +12600,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 349, b 349, third 349",
-"anchor": 349
+"votes": "a 349, b 349, third 349, reread a 345, reread b 345",
+"anchor": 345
 },
 {
 "n": "1119a1",
@@ -12816,9 +12816,9 @@ null
 "n": "1119a30",
 "before_reread": 145,
 "chapter": "3.12",
-"i": 145,
-"rule": "R1",
-"how": "third",
+"i": 148,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -12846,8 +12846,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 145, b 145, third 145",
-"anchor": 145
+"votes": "a 145, b 145, third 145, reread a 148, reread b 148",
+"anchor": 148
 },
 {
 "n": "1119b1",
@@ -13227,9 +13227,9 @@ null
 "n": "1120a25",
 "before_reread": 507,
 "chapter": "4.1",
-"i": 507,
-"rule": "R2",
-"how": "third",
+"i": 516,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -13257,8 +13257,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 507, b 507, third 507",
-"anchor": 507
+"votes": "a 507, b 507, third 507, reread a 516, reread b 516",
+"anchor": 516
 },
 {
 "n": "1120a30",
@@ -13429,7 +13429,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 900, b 900, third 900",
+"votes": "a 900, b 900, third 900, reread a 900, reread b 900",
 "anchor": 900
 },
 {
@@ -14281,7 +14281,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 243, b 243, reread a 243, reread b 243",
 "anchor": 243
 },
 {
@@ -14349,7 +14349,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 326, b 326, reread a 326, reread b 326",
 "anchor": 326
 },
 {
@@ -14417,7 +14417,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 494, b 494, reread a 494, reread b 494",
 "anchor": 494
 },
 {
@@ -14827,7 +14827,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 15, b 15, reread a 15, reread b 15",
 "anchor": 15
 },
 {
@@ -14963,7 +14963,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 238, b 238, reread a 238, reread b 238",
 "anchor": 238
 },
 {
@@ -15405,7 +15405,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 1076, b 1076, reread a 1076, reread b 1076",
 "anchor": 1076
 },
 {
@@ -15439,7 +15439,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 1169, b 1169, reread a 1169, reread b 1169",
 "anchor": 1169
 },
 {
@@ -16026,9 +16026,9 @@ null
 "n": "1125b25",
 "before_reread": 357,
 "chapter": "4.4",
-"i": 357,
-"rule": "R1",
-"how": "third",
+"i": 367,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -16056,8 +16056,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 357, b 357, third 357",
-"anchor": 357
+"votes": "a 357, b 357, third 357, reread a 367, reread b 367",
+"anchor": 367
 },
 {
 "n": "1125b30",
@@ -17082,7 +17082,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 595, b 595, reread a 595, reread b 595",
 "anchor": 595
 },
 {
@@ -17227,7 +17227,7 @@ null
 "chapter": "4.8",
 "i": 191,
 "rule": "R7",
-"how": "third",
+"how": "reread, decided",
 "free": false,
 "better": null,
 "readers": [
@@ -17254,7 +17254,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 191, b 191, third 191",
+"votes": "a 191, b 191, third 191, reread a 191, reread b 185, reread third 191",
 "anchor": 191
 },
 {
@@ -17426,7 +17426,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 561, b 561, third 558",
+"votes": "a 561, b 561, third 558, reread a 558, reread b 558",
 "anchor": 558
 },
 {
@@ -17599,7 +17599,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 129, b 129, reread a 129, reread b 129",
 "anchor": 129
 },
 {
@@ -17772,7 +17772,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 88, b 88, third 88",
+"votes": "a 88, b 88, third 88, reread a 88, reread b 88",
 "anchor": 88
 },
 {
@@ -17808,7 +17808,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 159, b 159, third 159",
+"votes": "a 159, b 159, third 159, reread a 159, reread b 159",
 "anchor": 159
 },
 {
@@ -17883,9 +17883,9 @@ null
 "n": "1129a30",
 "before_reread": 395,
 "chapter": "5.1",
-"i": 395,
-"rule": "R7",
-"how": "third",
+"i": 389,
+"rule": "R1",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -17912,8 +17912,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 395, b 389, third 395",
-"anchor": 395
+"votes": "a 395, b 389, third 395, reread a 389, reread b 389",
+"anchor": 389
 },
 {
 "n": "1129b1",
@@ -18225,9 +18225,9 @@ null
 "n": "1130a10",
 "before_reread": 1141,
 "chapter": "5.1",
-"i": 1141,
-"rule": "R1",
-"how": "third",
+"i": 1144,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -18255,8 +18255,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 1141, b 1141, third 1141",
-"anchor": 1141
+"votes": "a 1141, b 1141, third 1141, reread a 1144, reread b 1144",
+"anchor": 1144
 },
 {
 "n": "1130a15",
@@ -18774,11 +18774,11 @@ null
 "n": "1131a20",
 "before_reread": 177,
 "chapter": "5.3",
-"i": 177,
-"rule": "R7",
-"how": "third",
+"i": 170,
+"rule": "R1",
+"how": "reread",
 "free": false,
-"better": null,
+"better": 177,
 "readers": [
 177,
 170
@@ -18803,8 +18803,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 177, b 170, third 177",
-"anchor": 177
+"votes": "a 177, b 170, third 177, reread a 170, reread b 170",
+"anchor": 170
 },
 {
 "n": "1131a25",
@@ -19425,7 +19425,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 706, b 706, third 706",
+"votes": "a 706, b 706, third 706, reread a 706, reread b 706",
 "anchor": 706
 },
 {
@@ -20594,7 +20594,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 186, b 192, third 192",
+"votes": "a 186, b 192, third 192, reread a 192, reread b 192",
 "anchor": 192
 },
 {
@@ -20730,7 +20730,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 405, b 405, reread a 405, reread b 405",
 "anchor": 405
 },
 {
@@ -21178,7 +21178,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 857, b 857, reread a 857, reread b 857",
 "anchor": 857
 },
 {
@@ -21872,7 +21872,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 42, b 42, reread a 42, reread b 42",
 "anchor": 42
 },
 {
@@ -22080,7 +22080,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 414, b 414, third 414",
+"votes": "a 414, b 414, third 414, reread a 416, reread b 416",
 "anchor": 414
 },
 {
@@ -22322,7 +22322,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 273, b 273, reread a 273, reread b 273",
 "anchor": 273
 },
 {
@@ -22356,7 +22356,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 356, b 356, reread a 356, reread b 356",
 "anchor": 356
 },
 {
@@ -22427,7 +22427,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 508, b 508, third 508",
+"votes": "a 508, b 508, third 508, reread a 508, reread b 508",
 "anchor": 508
 },
 {
@@ -22631,7 +22631,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 172, b 172, reread a 172, reread b 172",
 "anchor": 172
 },
 {
@@ -23389,7 +23389,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 246, b 246, reread a 246, reread b 246",
 "anchor": 246
 },
 {
@@ -23697,7 +23697,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 525, b 525, reread a 525, reread b 525",
 "anchor": 525
 },
 {
@@ -23971,7 +23971,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 213, b 213, reread a 213, reread b 213",
 "anchor": 213
 },
 {
@@ -24075,7 +24075,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 415, b 415, reread a 414, reread b 414",
 "anchor": 415
 },
 {
@@ -24250,7 +24250,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 113, b 113, third 118",
+"votes": "a 113, b 113, third 118, reread a 118, reread b 118",
 "anchor": 118
 },
 {
@@ -24423,7 +24423,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 424, b 424, third 424",
+"votes": "a 424, b 424, third 424, reread a 424, reread b 424",
 "anchor": 424
 },
 {
@@ -24697,7 +24697,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 441, b 441, reread a 441, reread b 441",
 "anchor": 441
 },
 {
@@ -25248,16 +25248,16 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 91, b 91, reread a 91, reread b 91",
 "anchor": 91
 },
 {
 "n": "1143b30",
 "before_reread": 187,
 "chapter": "6.12",
-"i": 187,
-"rule": "R1",
-"how": "third",
+"i": 193,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -25285,8 +25285,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 187, b 187, third 187",
-"anchor": 187
+"votes": "a 187, b 187, third 187, reread a 193, reread b 193",
+"anchor": 193
 },
 {
 "n": "1143b35",
@@ -25424,7 +25424,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 427, b 427, reread a 427, reread b 427",
 "anchor": 427
 },
 {
@@ -25529,7 +25529,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 660, b 660, third 660",
+"votes": "a 660, b 660, third 660, reread a 660, reread b 660",
 "anchor": 660
 },
 {
@@ -25600,7 +25600,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 806, b 806, third 806",
+"votes": "a 806, b 806, third 806, reread a 806, reread b 806",
 "anchor": 806
 },
 {
@@ -25772,7 +25772,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 285, b 285, third 285",
+"votes": "a 285, b 285, third 285, reread a 285, reread b 285",
 "anchor": 285
 },
 {
@@ -25842,7 +25842,7 @@ null,
 ],
 "second_model": null,
 "count": null,
-"votes": "a 420, b 420, third 420",
+"votes": "a 420, b 420, third 420, reread a 420, reread b 420",
 "anchor": 420
 },
 {
@@ -26598,7 +26598,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 530, b 530, reread a 530, reread b 530",
 "anchor": 530
 },
 {
@@ -26632,7 +26632,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 607, b 607, reread a 607, reread b 607",
 "anchor": 607
 },
 {
@@ -26804,7 +26804,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 32, b 32, third 32",
+"votes": "a 32, b 32, third 32, reread a 32, reread b 32",
 "anchor": 32
 },
 {
@@ -27110,7 +27110,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 716, b 716, reread a 716, reread b 716",
 "anchor": 716
 },
 {
@@ -27348,7 +27348,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 1188, b 1188, reread a 1188, reread b 1188",
 "anchor": 1188
 },
 {
@@ -27801,9 +27801,9 @@ null
 "n": "1148b5",
 "before_reread": 757,
 "chapter": "7.4",
-"i": 757,
-"rule": "R2",
-"how": "third",
+"i": 760,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -27831,8 +27831,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 757, b 757, third 757",
-"anchor": 757
+"votes": "a 757, b 757, third 757, reread a 760, reread b 760",
+"anchor": 760
 },
 {
 "n": "1148b10",
@@ -27868,7 +27868,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 831, b 831, third 831",
+"votes": "a 831, b 831, third 831, reread a 831, reread b 831",
 "anchor": 831
 },
 {
@@ -28143,7 +28143,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 469, b 469, third 469",
+"votes": "a 469, b 469, third 469, reread a 469, reread b 469",
 "anchor": 469
 },
 {
@@ -28213,7 +28213,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 13, b 13, third 13",
+"votes": "a 13, b 13, third 13, reread a 13, reread b 13",
 "anchor": 13
 },
 {
@@ -28349,7 +28349,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 223, b 223, reread a 223, reread b 223",
 "anchor": 223
 },
 {
@@ -29275,7 +29275,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 358, b 365, third 358",
+"votes": "a 358, b 365, third 358, reread a 358, reread b 358",
 "anchor": 358
 },
 {
@@ -29889,7 +29889,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 374, b 374, reread a 374, reread b 374",
 "anchor": 374
 },
 {
@@ -30164,7 +30164,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 100, b 100, reread a 100, reread b 100",
 "anchor": 100
 },
 {
@@ -30402,7 +30402,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 633, b 633, reread a 633, reread b 633",
 "anchor": 633
 },
 {
@@ -30744,7 +30744,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 513, b 513, reread a 513, reread b 513",
 "anchor": 513
 },
 {
@@ -30785,9 +30785,9 @@ null
 "n": "1154a5",
 "before_reread": 600,
 "chapter": "7.13",
-"i": 600,
+"i": 605,
 "rule": "R7",
-"how": "third",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -30814,8 +30814,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 600, b 600, third 600",
-"anchor": 600
+"votes": "a 600, b 600, third 600, reread a 605, reread b 605",
+"anchor": 605
 },
 {
 "n": "1154a10",
@@ -30984,7 +30984,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 307, b 307, reread a 307, reread b 307",
 "anchor": 307
 },
 {
@@ -31396,7 +31396,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 281, b 281, reread a 281, reread b 281",
 "anchor": 281
 },
 {
@@ -31570,7 +31570,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 555, b 555, third 555",
+"votes": "a 555, b 555, third 555, reread a 555, reread b 555",
 "anchor": 555
 },
 {
@@ -31674,7 +31674,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 125, b 125, reread a 125, reread b 125",
 "anchor": 125
 },
 {
@@ -31948,7 +31948,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 280, b 280, reread a 280, reread b 280",
 "anchor": 280
 },
 {
@@ -32084,7 +32084,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 484, b 484, reread a 484, reread b 484",
 "anchor": 484
 },
 {
@@ -32329,11 +32329,11 @@ null
 "n": "1157a5",
 "before_reread": 101,
 "chapter": "8.4",
-"i": 101,
-"rule": "R7",
-"how": "third",
+"i": 97,
+"rule": "R1",
+"how": "reread",
 "free": false,
-"better": null,
+"better": 101,
 "readers": [
 101,
 101
@@ -32358,8 +32358,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 101, b 101, third 101",
-"anchor": 101
+"votes": "a 101, b 101, third 101, reread a 97, reread b 97",
+"anchor": 97
 },
 {
 "n": "1157a10",
@@ -32528,16 +32528,16 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 471, b 471, reread a 471, reread b 471",
 "anchor": 471
 },
 {
 "n": "1157a35",
 "before_reread": 564,
 "chapter": "8.4",
-"i": 564,
-"rule": "R1",
-"how": "third",
+"i": 571,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -32565,8 +32565,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 564, b 564, third 564",
-"anchor": 564
+"votes": "a 564, b 564, third 564, reread a 571, reread b 571",
+"anchor": 571
 },
 {
 "n": "1157b1",
@@ -33016,9 +33016,9 @@ null
 "n": "1158a25",
 "before_reread": 381,
 "chapter": "8.6",
-"i": 381,
-"rule": "R1",
-"how": "third",
+"i": 387,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -33046,8 +33046,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 381, b 381, third 381",
-"anchor": 381
+"votes": "a 381, b 381, third 381, reread a 387, reread b 387",
+"anchor": 387
 },
 {
 "n": "1158a30",
@@ -33318,7 +33318,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 200, b 200, reread a 200, reread b 200",
 "anchor": 200
 },
 {
@@ -33388,7 +33388,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 340, b 340, reread a 340, reread b 340",
 "anchor": 340
 },
 {
@@ -33524,7 +33524,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 24, b 24, reread a 24, reread b 24",
 "anchor": 24
 },
 {
@@ -34138,7 +34138,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 500, b 500, reread a 500, reread b 500",
 "anchor": 500
 },
 {
@@ -34863,9 +34863,9 @@ null
 "n": "1161b15",
 "before_reread": 45,
 "chapter": "8.12",
-"i": 45,
+"i": 51,
 "rule": "R1",
-"how": "third",
+"how": "reread, decided",
 "free": false,
 "better": null,
 "readers": [
@@ -34892,8 +34892,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 45, b 51, third 45",
-"anchor": 45
+"votes": "a 45, b 51, third 45, reread a 51, reread b 45, reread third 51",
+"anchor": 51
 },
 {
 "n": "1161b20",
@@ -35232,7 +35232,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 711, b 711, reread a 711, reread b 711",
 "anchor": 711
 },
 {
@@ -35538,7 +35538,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 503, b 503, reread a 503, reread b 503",
 "anchor": 503
 },
 {
@@ -35574,7 +35574,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 598, b 598, third 598",
+"votes": "a 598, b 598, third 598, reread a 598, reread b 598",
 "anchor": 598
 },
 {
@@ -35679,7 +35679,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 794, b 794, third 794",
+"votes": "a 794, b 794, third 794, reread a 794, reread b 794",
 "anchor": 794
 },
 {
@@ -35851,7 +35851,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 166, b 166, third 166",
+"votes": "a 166, b 166, third 166, reread a 166, reread b 166",
 "anchor": 166
 },
 {
@@ -36064,7 +36064,7 @@ null
 "chapter": "9.1",
 "i": 32,
 "rule": "R7",
-"how": "third",
+"how": "reread, decided",
 "free": false,
 "better": null,
 "readers": [
@@ -36091,7 +36091,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 32, b 32, third 32",
+"votes": "a 32, b 32, third 32, reread a 32, reread b 27, reread third 32",
 "anchor": 32
 },
 {
@@ -36332,7 +36332,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 504, b 501, third 504",
+"votes": "a 504, b 501, third 504, reread a 504, reread b 504",
 "anchor": 504
 },
 {
@@ -36913,7 +36913,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 773, b 773, reread a 773, reread b 773",
 "anchor": 773
 },
 {
@@ -37398,9 +37398,9 @@ null
 "n": "1166a25",
 "before_reread": 382,
 "chapter": "9.4",
-"i": 382,
-"rule": "R7",
-"how": "third",
+"i": 375,
+"rule": "R1",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -37427,8 +37427,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 382, b 382, third 382",
-"anchor": 382
+"votes": "a 382, b 382, third 382, reread a 375, reread b 375",
+"anchor": 375
 },
 {
 "n": "1166a30",
@@ -37703,7 +37703,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 863, b 863, reread a 863, reread b 863",
 "anchor": 863
 },
 {
@@ -37977,7 +37977,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 34, b 34, reread a 34, reread b 34",
 "anchor": 34
 },
 {
@@ -38018,9 +38018,9 @@ null
 "n": "1167a35",
 "before_reread": 177,
 "chapter": "9.6",
-"i": 177,
-"rule": "R1",
-"how": "third",
+"i": 188,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -38048,8 +38048,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 177, b 177, third 177",
-"anchor": 177
+"votes": "a 177, b 177, third 177, reread a 188, reread b 188",
+"anchor": 188
 },
 {
 "n": "1167b1",
@@ -39716,7 +39716,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 1055, b 1055, reread a 1055, reread b 1055",
 "anchor": 1055
 },
 {
@@ -40058,7 +40058,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 523, b 523, third 523",
+"votes": "a 523, b 523, third 523, reread a 523, reread b 523",
 "anchor": 523
 },
 {
@@ -40434,7 +40434,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 97, b 97, reread a 97, reread b 97",
 "anchor": 97
 },
 {
@@ -40572,7 +40572,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 290, b 290, third 290",
+"votes": "a 290, b 290, third 290, reread a 289, reread b 289",
 "anchor": 290
 },
 {
@@ -40647,9 +40647,9 @@ null
 "n": "1172a30",
 "before_reread": 158,
 "chapter": "10.1",
-"i": 158,
-"rule": "R1",
-"how": "third",
+"i": 163,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -40677,8 +40677,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 158, b 158, third 158",
-"anchor": 158
+"votes": "a 158, b 158, third 158, reread a 163, reread b 163",
+"anchor": 163
 },
 {
 "n": "1172a35",
@@ -40849,7 +40849,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 102, b 102, reread a 102, reread b 102",
 "anchor": 102
 },
 {
@@ -40954,7 +40954,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 332, b 332, third 332",
+"votes": "a 332, b 332, third 332, reread a 332, reread b 332",
 "anchor": 332
 },
 {
@@ -41234,7 +41234,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 242, b 242, third 242",
+"votes": "a 242, b 242, third 242, reread a 242, reread b 242",
 "anchor": 242
 },
 {
@@ -41406,7 +41406,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 626, b 626, third 626",
+"votes": "a 626, b 626, third 626, reread a 626, reread b 626",
 "anchor": 626
 },
 {
@@ -42095,9 +42095,9 @@ null
 "n": "1175a20",
 "before_reread": 1257,
 "chapter": "10.4",
-"i": 1257,
-"rule": "R1",
-"how": "third",
+"i": 1262,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -42125,8 +42125,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 1257, b 1257, third 1257",
-"anchor": 1257
+"votes": "a 1257, b 1257, third 1257, reread a 1262, reread b 1262",
+"anchor": 1262
 },
 {
 "n": "1175a25",
@@ -42332,7 +42332,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 332, b 327, third 327",
+"votes": "a 332, b 327, third 327, reread a 327, reread b 327",
 "anchor": 327
 },
 {
@@ -42402,7 +42402,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 455, b 455, third 455",
+"votes": "a 455, b 455, third 455, reread a 455, reread b 455",
 "anchor": 455
 },
 {
@@ -42780,7 +42780,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 81, b 81, reread a 81, reread b 81",
 "anchor": 81
 },
 {
@@ -42885,7 +42885,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 244, b 244, third 244",
+"votes": "a 244, b 244, third 244, reread a 244, reread b 244",
 "anchor": 244
 },
 {
@@ -43023,16 +43023,16 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 519, b 519, third 519",
+"votes": "a 519, b 519, third 519, reread a 519, reread b 519",
 "anchor": 519
 },
 {
 "n": "1176b35",
 "before_reread": 590,
 "chapter": "10.6",
-"i": 590,
-"rule": "R6",
-"how": "third",
+"i": 599,
+"rule": "R1",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -43060,8 +43060,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 599, b 590, third 590",
-"anchor": 590
+"votes": "a 599, b 590, third 590, reread a 599, reread b 599",
+"anchor": 599
 },
 {
 "n": "1177a1",
@@ -43203,11 +43203,11 @@ null
 "n": "1177a20",
 "before_reread": 147,
 "chapter": "10.7",
-"i": 147,
-"rule": "R7",
-"how": "third",
+"i": 141,
+"rule": "R1",
+"how": "reread",
 "free": false,
-"better": 141,
+"better": null,
 "readers": [
 147,
 147
@@ -43233,8 +43233,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 147, b 147, third 147",
-"anchor": 147
+"votes": "a 147, b 147, third 147, reread a 141, reread b 141",
+"anchor": 141
 },
 {
 "n": "1177a25",
@@ -43439,7 +43439,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 576, b 580, third 576",
+"votes": "a 576, b 580, third 576, reread a 576, reread b 576",
 "anchor": 576
 },
 {
@@ -43949,7 +43949,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 590, b 590, reread a 590, reread b 590",
 "anchor": 590
 },
 {
@@ -44561,7 +44561,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 398, b 398, reread a 398, reread b 398",
 "anchor": 398
 },
 {
@@ -44598,7 +44598,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 471, b 471, third 471",
+"votes": "a 471, b 471, third 471, reread a 471, reread b 471",
 "anchor": 471
 },
 {
@@ -44634,7 +44634,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 546, b 546, third 546",
+"votes": "a 546, b 546, third 546, reread a 546, reread b 546",
 "anchor": 546
 },
 {
@@ -44702,7 +44702,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 621, b 621, reread a 621, reread b 621",
 "anchor": 621
 },
 {
@@ -44738,7 +44738,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 686, b 686, third 686",
+"votes": "a 686, b 686, third 686, reread a 686, reread b 686",
 "anchor": 686
 },
 {
@@ -44910,7 +44910,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 1047, b 1045, reread a 1045, reread b 1045",
 "anchor": 1045
 },
 {
@@ -45015,7 +45015,7 @@ null
 "why_third": [],
 "second_model": null,
 "count": null,
-"votes": null,
+"votes": "a 1195, b 1195, reread a 1195, reread b 1195",
 "anchor": 1195
 },
 {
@@ -45226,9 +45226,9 @@ null
 "n": "1181a5",
 "before_reread": 1643,
 "chapter": "10.9",
-"i": 1643,
-"rule": "R2",
-"how": "third",
+"i": 1652,
+"rule": "R7",
+"how": "reread",
 "free": false,
 "better": null,
 "readers": [
@@ -45256,8 +45256,8 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 1643, b 1643, third 1643",
-"anchor": 1643
+"votes": "a 1643, b 1643, third 1643, reread a 1652, reread b 1652",
+"anchor": 1652
 },
 {
 "n": "1181a10",
@@ -45293,7 +45293,7 @@ null
 ],
 "second_model": null,
 "count": null,
-"votes": "a 1717, b 1717, third 1717",
+"votes": "a 1717, b 1717, third 1717, reread a 1717, reread b 1717",
 "anchor": 1717
 },
 {
