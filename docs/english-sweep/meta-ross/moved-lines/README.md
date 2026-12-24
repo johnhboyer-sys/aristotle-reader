@@ -12,6 +12,8 @@ How a move is declared: `moved_lines` under `english.primary` in the manifest, o
 
 Where our Greek opens a chapter in a column's first line and the line begins in the chapter before (Generation of Animals
 722a1), nothing is declared: with `anchor_cuts: true` the line-1 anchor breaks the column inside that chapter's English.
+Where the translator opens the chapter on the column's first word, and our Greek in the column before (Eudemian Ethics
+1241a1), that anchor also needs `cut: true`.
 
 `pipeline/aristotle_pipeline/refs.py` (`printed_order`) and `shared/lib/moved-lines.ts` read it. If a column loses its
 first line, its break needs an anchor on the next line: `cut: true`, and `number: false` to print no number there

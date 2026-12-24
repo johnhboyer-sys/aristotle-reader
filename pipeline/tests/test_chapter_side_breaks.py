@@ -1,12 +1,14 @@
 """A column break in the English of the chapter before the one our Greek has there.
 
-Four places from the audits of Platt's Generation of Animals and Ogle's Parts of
-Animals, used as test data only. In two (716a1, 722a1) our Greek opens the next
+Six places from the audits, used as test data only: Platt's Generation of
+Animals, Ogle's Parts of Animals, Thompson's History of Animals and Solomon's
+Eudemian Ethics. In three (GA 716a1, 722a1, HA 511b1) our Greek opens the next
 chapter in the column's first line, and the last words of the chapter before
 belong to that line: `anchor_cuts` breaks the column there and the heading
 follows. In two (755b1, 673b1) the translator opens the chapter a column later
 than our Greek; the lines before his heading are declared `into` the column
-before, at its end. Nothing here is switched on in a manifest.
+before, at its end. In the last (EE 1241a1) he opens the chapter on the
+column's first word: `cut: true` breaks it there. Nothing here is switched on in a manifest.
 """
 
 from __future__ import annotations
@@ -42,7 +44,7 @@ def _load(work):
 
 @pytest.fixture(scope="module")
 def works():
-    return {w: _load(w) for w in ("GA", "PA")}
+    return {w: _load(w) for w in ("GA", "PA", "HA", "EE")}
 
 
 def _build(works, tmp_path, work, entries, **flags):
@@ -60,6 +62,25 @@ def _build(works, tmp_path, work, entries, **flags):
 def _heading(chunk, n):
     [off] = [m["offset"] for m in chunk["markers"] if m["kind"] == "section" and m["n"] == n]
     return chunk["text"][:off], chunk["text"][off:]
+
+
+def test_history_of_animals_511b1(works, tmp_path):
+    chunks = _build(works, tmp_path, "HA", [{"bekker": "511b1", "at": "both parts external and parts internal"}],
+                    anchor_cuts=True)
+    head, tail = _heading(chunks["511b"], "2")
+    assert head.startswith("both parts external and parts internal") and tail.startswith("In sanguineous animals")
+    assert chunks["511b"]["bekker"][0] == {"n": 1, "offset": 0, "real": True}
+
+
+def test_eudemian_ethics_1241a1_breaks_on_the_chapters_first_word(works, tmp_path):
+    entries = [{"bekker": "1240b38", "at": "The various senses then of loving"},
+               {"bekker": "1241a1", "at": "It is appropriate to the inquiry", "cut": True}]
+    chunks = _build(works, tmp_path, "EE", entries, anchor_cuts=True)
+    head, tail = _heading(chunks["1240b"], "7")
+    assert "The various senses then of loving" in head and not tail
+    assert chunks["1241a"]["text"].startswith("It is appropriate to the inquiry")
+    assert chunks["1241a"]["bekker"][0] == {"n": 1, "offset": 0, "real": True}
+    assert chunks["1240b"]["bekker"][-1]["n"] == 38
 
 
 @pytest.mark.parametrize("column, chapter, before, after", [
@@ -83,6 +104,7 @@ def test_a_chapter_the_translator_opens_a_column_later(
     chunks = _build(works, tmp_path, work, entries, anchor_cuts=True, moved_lines=[move])
     head, tail = _heading(chunks[host], chapter)
     assert head.strip().endswith(before) and not tail          # the heading ends the column
+    assert chunks[host]["markers"][-1]["later"] is True
     assert chunks[home]["text"].startswith(after)
     last = chunks[host]["bekker"][-1]
     assert (last["n"], last["column"]) == (1, home)

@@ -224,6 +224,7 @@ def _chapter_starts(seg_column, line_ns, eng, chapters_in_col, range_map) -> lis
         ),
     )
     offsets = resolve_chapter_offsets(eng, ordered)
+    later = {m["n"] for m in (eng or {}).get("markers", []) if m.get("later")}
     starts = []
     for ch, off in zip(ordered, offsets):
         before = int(ch["line"]) if str(ch.get("line", "")).lstrip("-").isdigit() else first_line
@@ -234,6 +235,7 @@ def _chapter_starts(seg_column, line_ns, eng, chapters_in_col, range_map) -> lis
                 "wordIndex": int(ch.get("wordIndex", 0) or 0),
                 "engOffset": off,
                 "bekker": range_map[(ch["book"], ch["chapter"])],
+                **({"later": True} if ch["chapter"] in later else {}),
             }
         )
     return starts

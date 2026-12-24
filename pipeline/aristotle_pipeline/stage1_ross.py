@@ -589,6 +589,8 @@ def build_chunks(spine: dict, chapters: list[dict],
                 "chapter": str(chap),
                 "text": piece,
                 "cont": i > 0,
+                # its first words open the next column (the break at 0 above)
+                **({"later": True} if i == 0 and len(segs) > 1 and cuts[1] == 0 else {}),
                 **({"para": True} if i > 0 and piece.startswith("\n") else {}),
                 "bekker": ticks,
                 "_g": gidx,

@@ -2072,11 +2072,12 @@
   // English has none at the chapter's first word. A later tick for the same
   // line of the same column is dropped: the column has one line of that
   // number. A joined chapter's next column keeps its own.
-  function openFlow(flow: FlowPart[], column: string, block: Block): FlowPart[] {
+  function openFlow(flow: FlowPart[], column: string, block: Block, primary: boolean): FlowPart[] {
     const o = chapterOpen(column, block);
-    // A translator who opens the chapter a column later has this line's English
-    // before the heading, with its number (moved to the column's end).
-    if (!o || block.sources?.[0].seg.english?.moved?.some(r => r.column && r.before === undefined)) return flow;
+    if (!o) return flow;
+    // A translator who opens the chapter a column later (an anchors file's
+    // `cut: true` on his first word) has this line's English before the heading.
+    if (primary && block.sources?.[0].seg.chapterStarts?.some(c => c.chapter === block.chapter && c.later)) return flow;
     const isTick = (p: FlowPart) => p.text === null && p.n !== null && !p.para;
     const firstText = flow.findIndex(p => p.text !== null && p.text !== '\n');
     const lead = firstText === -1 ? flow.length : firstText;
@@ -2312,7 +2313,7 @@
   {/snippet}
 
   {#snippet transFlow(block: Block, transId: string, column: string)}
-    {@const flow = openFlow(transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? []), column, block)}
+    {@const flow = openFlow(transId === engSlot?.id ? block.flow : (block.oflows[transId] ?? []), column, block, transId === engSlot?.id)}
     {#if flow.length}
       <!-- B heads the chapter with the title instead (chapterTitleB). -->
       {@const chTitle = b ? '' : importChapterTitle(transId, block.chapter)}

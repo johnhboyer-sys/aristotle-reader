@@ -504,7 +504,8 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
             if text and not text.endswith(" "):
                 text += " "
             if not p["cont"]:  # a chapter that begins in this column → heading anchor
-                markers.append({"kind": "section", "n": p["chapter"], "offset": len(text)})
+                markers.append({"kind": "section", "n": p["chapter"], "offset": len(text),
+                                **({"later": True} if p.get("later") else {})})
             # Pieces are slices of the chapter's prose in order, so a chapter
             # offset rebases through where this piece starts in that prose. One
             # that falls on a column cut opens the column's row: count it, no marker.

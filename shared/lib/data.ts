@@ -54,6 +54,8 @@ export interface ChapterStart {
                        // (>0 means the chapter starts mid-line → split the line)
   engOffset: number;   // char offset in the English chunk where the chapter begins
   bekker: string;      // Bekker span, e.g. "1097a–1098b" (single column if equal)
+  later?: true;        // the translator opens it in the next column: this one's
+                       // English, and this line's number, end the chapter before
 }
 
 // A slice of an overlay translation paired to a chapter block in this column.
