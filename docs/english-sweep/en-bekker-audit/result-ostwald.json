@@ -401,9 +401,9 @@ null
 "n": "1095a1",
 "before_reread": 244,
 "chapter": "1.3",
-"i": 244,
-"rule": "R3 left",
-"how": "fourth agrees",
+"i": 247,
+"rule": "R3",
+"how": "votes with the second model",
 "free": false,
 "better": null,
 "readers": [
@@ -428,9 +428,9 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 247, b 247, a better 244, third 244, fourth 247, fourth better 244",
-"anchor": 244
+"second_model": "moved",
+"votes": "a 247, b 247, a better 244, third 244, fourth 247, fourth better 244, second model 247",
+"anchor": 247
 },
 {
 "n": "1095a5",
@@ -694,8 +694,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 356, b 356, third 356",
+"second_model": "apart",
+"votes": "a 356, b 356, third 356, second model 361",
 "anchor": 356
 },
 {
@@ -762,8 +762,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 10, b 10, third 10",
+"second_model": "apart",
+"votes": "a 10, b 10, third 10, second model 23",
 "anchor": 10
 },
 {
@@ -864,8 +864,8 @@ null
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 237, b 230, third 230, fourth 230",
+"second_model": "agrees",
+"votes": "a 237, b 230, third 230, fourth 230, second model 230",
 "anchor": 230
 },
 {
@@ -1263,8 +1263,8 @@ null
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 640, b 636, third 640, fourth 636, fifth 640",
+"second_model": "agrees",
+"votes": "a 640, b 636, third 640, fourth 636, fifth 640, second model 640",
 "anchor": 640
 },
 {
@@ -1629,8 +1629,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 241, b 241, third 241, reread a 241, reread b 241",
+"second_model": "agrees",
+"votes": "a 241, b 241, third 241, reread a 241, reread b 241, second model 241",
 "anchor": 241
 },
 {
@@ -2027,8 +2027,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 1267, b 1267, third 1267",
+"second_model": "apart",
+"votes": "a 1267, b 1267, third 1267, second model 1253",
 "anchor": 1267
 },
 {
@@ -2062,8 +2062,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 1334, b 1334, third 1334",
+"second_model": "agrees",
+"votes": "a 1334, b 1334, third 1334, second model 1334",
 "anchor": 1334
 },
 {
@@ -2098,8 +2098,8 @@ null
 "objection",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1405, b 1405, third 1405",
+"second_model": "apart",
+"votes": "a 1405, b 1405, third 1405, second model 1395",
 "anchor": 1405
 },
 {
@@ -2302,8 +2302,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 241, b 241, third 241, reread a 247, reread b 247, fourth 241, fifth 241",
+"second_model": "agrees",
+"votes": "a 241, b 241, third 241, reread a 247, reread b 247, fourth 241, fifth 241, second model 241",
 "anchor": 241
 },
 {
@@ -2337,8 +2337,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 330, b 330, third 330",
+"second_model": "agrees",
+"votes": "a 330, b 330, third 330, second model 330",
 "anchor": 330
 },
 {
@@ -3133,8 +3133,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 395, b 395, third 395",
+"second_model": "agrees",
+"votes": "a 395, b 395, third 395, second model 395",
 "anchor": 395
 },
 {
@@ -4257,8 +4257,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 700, b 700, third 700",
+"second_model": "agrees",
+"votes": "a 700, b 700, third 700, second model 700",
 "anchor": 700
 },
 {
@@ -4326,8 +4326,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 850, b 850, third 850, reread a 850, reread b 850",
+"second_model": "agrees",
+"votes": "a 850, b 850, third 850, reread a 850, reread b 850, second model 850",
 "anchor": 850
 },
 {
@@ -4692,8 +4692,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 470, b 470, third 470, reread a 470, reread b 470",
+"second_model": "agrees",
+"votes": "a 470, b 470, third 470, reread a 470, reread b 470, second model 470",
 "anchor": 470
 },
 {
@@ -5024,8 +5024,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 480, b 480, third 480",
+"second_model": "agrees",
+"votes": "a 480, b 480, third 480, second model 480",
 "anchor": 480
 },
 {
@@ -5224,8 +5224,8 @@ null,
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 222, b 222, third 222",
+"second_model": "agrees",
+"votes": "a 222, b 222, third 222, second model 222",
 "anchor": 222
 },
 {
@@ -5724,8 +5724,8 @@ null,
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 13, b 18, third 13, fourth 15",
+"second_model": "close",
+"votes": "a 13, b 18, third 13, fourth 15, second model 18",
 "anchor": 13
 },
 {
@@ -5792,8 +5792,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 163, b 163, third 163",
+"second_model": "agrees",
+"votes": "a 163, b 163, third 163, second model 163",
 "anchor": 163
 },
 {
@@ -5961,8 +5961,8 @@ null
 "objection",
 "R7"
 ],
-"second_model": null,
-"votes": "a 93, b 86, third 86, reread a 93, reread b 93",
+"second_model": "agrees",
+"votes": "a 93, b 86, third 86, reread a 93, reread b 93, second model 93",
 "anchor": 93
 },
 {
@@ -6161,8 +6161,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 458, b 458, third 458",
+"second_model": "agrees",
+"votes": "a 458, b 458, third 458, second model 458",
 "anchor": 458
 },
 {
@@ -6262,8 +6262,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 651, b 651, third 651",
+"second_model": "agrees",
+"votes": "a 651, b 651, third 651, second model 651",
 "anchor": 651
 },
 {
@@ -6528,8 +6528,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 1129, b 1122, third 1122, reread a 1122, reread b 1122",
+"second_model": "agrees",
+"votes": "a 1129, b 1122, third 1122, reread a 1122, reread b 1122, second model 1124",
 "anchor": 1122
 },
 {
@@ -6668,9 +6668,9 @@ null
 "n": "1107b15",
 "before_reread": 227,
 "chapter": "2.7",
-"i": 237,
-"rule": "R7",
-"how": "fourth agrees",
+"i": 227,
+"rule": "R1",
+"how": "votes with the second model",
 "free": false,
 "better": null,
 "readers": [
@@ -6696,9 +6696,9 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 227, b 227, third 227, reread a 237, reread b 237, fourth 237",
-"anchor": 237
+"second_model": "moved",
+"votes": "a 227, b 227, third 227, reread a 237, reread b 237, fourth 237, second model 227",
+"anchor": 227
 },
 {
 "n": "1107b20",
@@ -6731,8 +6731,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 295, b 291, third 291, reread a 291, reread b 291",
+"second_model": "apart",
+"votes": "a 295, b 291, third 291, reread a 291, reread b 291, second model 295",
 "anchor": 291
 },
 {
@@ -6766,8 +6766,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 352, b 352, third 352",
+"second_model": "agrees",
+"votes": "a 352, b 352, third 352, second model 352",
 "anchor": 352
 },
 {
@@ -7200,8 +7200,8 @@ null
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 55, b 51, third 51, fourth 51",
+"second_model": "agrees",
+"votes": "a 55, b 51, third 51, fourth 51, second model 51",
 "anchor": 51
 },
 {
@@ -7436,8 +7436,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 453, b 449, third 449, reread a 449, reread b 449",
+"second_model": "apart",
+"votes": "a 453, b 449, third 449, reread a 449, reread b 449, second model 453",
 "anchor": 449
 },
 {
@@ -7504,8 +7504,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 5, b 5, third 5",
+"second_model": "agrees",
+"votes": "a 5, b 5, third 5, second model 5",
 "anchor": 5
 },
 {
@@ -7539,8 +7539,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 74, b 74, third 74",
+"second_model": "apart",
+"votes": "a 74, b 74, third 74, second model 78",
 "anchor": 74
 },
 {
@@ -7743,8 +7743,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 439, b 435, third 435, fourth 435",
+"second_model": "agrees",
+"votes": "a 439, b 435, third 435, fourth 435, second model 435",
 "anchor": 435
 },
 {
@@ -7779,8 +7779,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 513, b 512, third 513, reread a 512, reread b 512",
+"second_model": "agrees",
+"votes": "a 513, b 512, third 513, reread a 512, reread b 512, second model 513",
 "anchor": 513
 },
 {
@@ -7880,8 +7880,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 61, b 61, third 61",
+"second_model": "agrees",
+"votes": "a 61, b 61, third 61, second model 61",
 "anchor": 61
 },
 {
@@ -8081,8 +8081,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 472, b 472, third 479, reread a 479, reread b 479",
+"second_model": "close",
+"votes": "a 472, b 472, third 479, reread a 479, reread b 479, second model 472",
 "anchor": 479
 },
 {
@@ -8149,8 +8149,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 617, b 617, a better 614, third 614, fourth 617, fourth better 614",
+"second_model": "agrees",
+"votes": "a 617, b 617, a better 614, third 614, fourth 617, fourth better 614, second model 617, second model better 614",
 "anchor": 614
 },
 {
@@ -8283,8 +8283,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 953, b 953, third 953, reread a 947, reread b 947, fourth 953, fifth 953",
+"second_model": "agrees",
+"votes": "a 953, b 953, third 953, reread a 947, reread b 947, fourth 953, fifth 953, second model 953",
 "anchor": 953
 },
 {
@@ -8319,8 +8319,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 1040, b 1040, third 1040, reread a 1040, reread b 1047, reread third 1040",
+"second_model": "agrees",
+"votes": "a 1040, b 1040, third 1040, reread a 1040, reread b 1047, reread third 1040, second model 1040",
 "anchor": 1040
 },
 {
@@ -8354,8 +8354,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 1130, b 1130, third 1130",
+"second_model": "agrees",
+"votes": "a 1130, b 1130, third 1130, second model 1130",
 "anchor": 1130
 },
 {
@@ -8455,8 +8455,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1352, b 1352, third 1352, reread a 1352, reread b 1352",
+"second_model": "agrees",
+"votes": "a 1352, b 1352, third 1352, reread a 1352, reread b 1352, second model 1352",
 "anchor": 1352
 },
 {
@@ -8589,8 +8589,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1673, b 1673, third 1673",
+"second_model": "agrees",
+"votes": "a 1673, b 1673, third 1673, second model 1673",
 "anchor": 1673
 },
 {
@@ -8855,8 +8855,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 453, b 453, a better 450, third 453",
+"second_model": "agrees",
+"votes": "a 453, b 453, a better 450, third 453, second model 453",
 "anchor": 453
 },
 {
@@ -9256,8 +9256,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 635, b 635, third 635",
+"second_model": "apart",
+"votes": "a 635, b 635, third 635, second model 630",
 "anchor": 635
 },
 {
@@ -9622,8 +9622,8 @@ null
 "differ",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 113, b 117, third 113, fourth 117, fifth 113",
+"second_model": "close",
+"votes": "a 113, b 117, third 113, fourth 117, fifth 113, second model 117",
 "anchor": 113
 },
 {
@@ -9855,8 +9855,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 637, b 637, third 637",
+"second_model": "agrees",
+"votes": "a 637, b 637, third 637, second model 637",
 "anchor": 637
 },
 {
@@ -10088,8 +10088,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 1150, b 1142, third 1142, reread a 1142, reread b 1142",
+"second_model": "agrees",
+"votes": "a 1150, b 1142, third 1142, reread a 1142, reread b 1142, second model 1142",
 "anchor": 1142
 },
 {
@@ -10355,8 +10355,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 120, b 121, third 130, fourth 121, fifth 121",
+"second_model": "agrees",
+"votes": "a 120, b 121, third 130, fourth 121, fifth 121, second model 120",
 "anchor": 121
 },
 {
@@ -10885,8 +10885,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 0, b 0, third 0",
+"second_model": "agrees",
+"votes": "a 0, b 0, third 0, second model 0",
 "anchor": 0
 },
 {
@@ -11514,8 +11514,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 11, b 21, third 11, reread a 11, reread b 11",
+"second_model": "apart",
+"votes": "a 11, b 21, third 11, reread a 11, reread b 11, second model 21",
 "anchor": 11
 },
 {
@@ -11683,8 +11683,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 298, b 297, third 297, reread a 303, reread b 303, fourth 303",
+"second_model": "agrees",
+"votes": "a 298, b 297, third 297, reread a 303, reread b 303, fourth 303, second model 305",
 "anchor": 303
 },
 {
@@ -11784,8 +11784,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 110, b 110, third 110",
+"second_model": "agrees",
+"votes": "a 110, b 110, third 110, second model 110",
 "anchor": 110
 },
 {
@@ -12050,8 +12050,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 561, b 561, third 561",
+"second_model": "agrees",
+"votes": "a 561, b 561, third 561, second model 561",
 "anchor": 561
 },
 {
@@ -12217,8 +12217,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 182, b 182, third 182",
+"second_model": "agrees",
+"votes": "a 182, b 182, third 182, second model 182",
 "anchor": 182
 },
 {
@@ -12483,8 +12483,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 55, b 55, third 52, reread a 52, reread b 52",
+"second_model": "agrees",
+"votes": "a 55, b 55, third 52, reread a 52, reread b 52, second model 51",
 "anchor": 52
 },
 {
@@ -12684,8 +12684,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 52, b 52, third 52, reread a 55, reread b 55, fourth 55",
+"second_model": "agrees",
+"votes": "a 52, b 52, third 52, reread a 55, reread b 55, fourth 55, second model 55",
 "anchor": 55
 },
 {
@@ -12917,8 +12917,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 507, b 507, third 507",
+"second_model": "agrees",
+"votes": "a 507, b 507, third 507, second model 507",
 "anchor": 507
 },
 {
@@ -12958,9 +12958,9 @@ null
 "n": "1120b1",
 "before_reread": 683,
 "chapter": "4.1",
-"i": 683,
-"rule": "R3 left",
-"how": "fourth agrees",
+"i": 686,
+"rule": "R3",
+"how": "votes with the second model",
 "free": false,
 "better": null,
 "readers": [
@@ -12985,9 +12985,9 @@ null,
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 686, b 686, b better 683, third 683, fourth 686, fourth better 683",
-"anchor": 683
+"second_model": "moved",
+"votes": "a 686, b 686, b better 683, third 683, fourth 686, fourth better 683, second model 686",
+"anchor": 686
 },
 {
 "n": "1120b5",
@@ -13020,8 +13020,8 @@ null
 "why_third": [
 "R7"
 ],
-"second_model": null,
-"votes": "a 768, b 768, third 768, reread a 768, reread b 768",
+"second_model": "agrees",
+"votes": "a 768, b 768, third 768, reread a 768, reread b 768, second model 768",
 "anchor": 768
 },
 {
@@ -13484,8 +13484,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1713, b 1713, third 1713",
+"second_model": "agrees",
+"votes": "a 1713, b 1713, third 1713, second model 1713",
 "anchor": 1713
 },
 {
@@ -13519,8 +13519,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 1785, b 1786, third 1786",
+"second_model": "agrees",
+"votes": "a 1785, b 1786, third 1786, second model 1786",
 "anchor": 1786
 },
 {
@@ -14776,8 +14776,8 @@ null
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 628, b 623, third 623, fourth 623",
+"second_model": "agrees",
+"votes": "a 628, b 623, third 623, fourth 623, second model 623",
 "anchor": 623
 },
 {
@@ -15438,8 +15438,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 1997, b 1997, third 1997",
+"second_model": "agrees",
+"votes": "a 1997, b 1997, third 1997, second model 1997",
 "anchor": 1997
 },
 {
@@ -16067,8 +16067,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 785, b 785, third 785",
+"second_model": "agrees",
+"votes": "a 785, b 785, third 785, second model 785",
 "anchor": 785
 },
 {
@@ -16234,8 +16234,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 394, b 394, third 394",
+"second_model": "agrees",
+"votes": "a 394, b 394, third 394, second model 394",
 "anchor": 394
 },
 {
@@ -16533,8 +16533,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 372, b 372, third 372",
+"second_model": "apart",
+"votes": "a 372, b 372, third 372, second model 369",
 "anchor": 372
 },
 {
@@ -16634,8 +16634,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 604, b 590, third 590, fourth 590",
+"second_model": "agrees",
+"votes": "a 604, b 590, third 590, fourth 590, second model 590",
 "anchor": 590
 },
 {
@@ -16735,8 +16735,8 @@ null,
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 29, b 29, b better 25, third 25, fourth 29, fourth better 25",
+"second_model": "agrees",
+"votes": "a 29, b 29, b better 25, third 25, fourth 29, fourth better 25, second model 25",
 "anchor": 25
 },
 {
@@ -16803,8 +16803,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 157, b 157, third 157, reread a 157, reread b 157",
+"second_model": "agrees",
+"votes": "a 157, b 157, third 157, reread a 157, reread b 157, second model 157",
 "anchor": 157
 },
 {
@@ -16839,8 +16839,8 @@ null,
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 218, b 222, third 218, fourth 218",
+"second_model": "agrees",
+"votes": "a 218, b 222, third 218, fourth 218, second model 218",
 "anchor": 218
 },
 {
@@ -17039,8 +17039,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 615, b 615, third 615",
+"second_model": "agrees",
+"votes": "a 615, b 615, third 615, second model 615",
 "anchor": 615
 },
 {
@@ -17767,8 +17767,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1157, b 1157, third 1157, reread a 1157, reread b 1157",
+"second_model": "agrees",
+"votes": "a 1157, b 1157, third 1157, reread a 1157, reread b 1157, second model 1155",
 "anchor": 1157
 },
 {
@@ -18066,8 +18066,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 583, b 592, third 592, fourth 592",
+"second_model": "agrees",
+"votes": "a 583, b 592, third 592, fourth 592, second model 592",
 "anchor": 592
 },
 {
@@ -18267,8 +18267,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 84, b 80, third 84, reread a 80, reread b 80",
+"second_model": "agrees",
+"votes": "a 84, b 80, third 84, reread a 80, reread b 80, second model 80",
 "anchor": 80
 },
 {
@@ -18302,8 +18302,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 175, b 175, third 175",
+"second_model": "agrees",
+"votes": "a 175, b 175, third 175, second model 175",
 "anchor": 175
 },
 {
@@ -18536,8 +18536,8 @@ null
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 653, b 657, third 653, fourth 653",
+"second_model": "close",
+"votes": "a 653, b 657, third 653, fourth 653, second model 657",
 "anchor": 653
 },
 {
@@ -18736,8 +18736,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 338, b 338, third 338, reread a 338, reread b 338",
+"second_model": "agrees",
+"votes": "a 338, b 338, third 338, reread a 338, reread b 338, second model 338",
 "anchor": 338
 },
 {
@@ -19136,8 +19136,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 274, b 274, third 274",
+"second_model": "agrees",
+"votes": "a 274, b 274, third 274, second model 275",
 "anchor": 274
 },
 {
@@ -19435,8 +19435,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 992, b 992, third 992, reread a 992, reread b 992",
+"second_model": "agrees",
+"votes": "a 992, b 992, third 992, reread a 992, reread b 992, second model 992",
 "anchor": 992
 },
 {
@@ -19503,8 +19503,8 @@ null,
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 1132, b 1132, third 1132",
+"second_model": "agrees",
+"votes": "a 1132, b 1132, third 1132, second model 1132",
 "anchor": 1132
 },
 {
@@ -19670,8 +19670,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1465, b 1465, third 1465",
+"second_model": "apart",
+"votes": "a 1465, b 1465, third 1465, second model 1477",
 "anchor": 1465
 },
 {
@@ -19771,8 +19771,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 232, b 232, third 232, reread a 232, reread b 232",
+"second_model": "agrees",
+"votes": "a 232, b 232, third 232, reread a 232, reread b 232, second model 232",
 "anchor": 232
 },
 {
@@ -20532,8 +20532,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 732, b 732, third 732, reread a 721, reread b 721, fourth 732, fifth 732",
+"second_model": "agrees",
+"votes": "a 732, b 732, third 732, reread a 721, reread b 721, fourth 732, fifth 732, second model 732",
 "anchor": 732
 },
 {
@@ -20732,8 +20732,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 216, b 216, third 216, reread a 216, reread b 209, reread third 216",
+"second_model": "agrees",
+"votes": "a 216, b 216, third 216, reread a 216, reread b 209, reread third 216, second model 216",
 "anchor": 216
 },
 {
@@ -21098,8 +21098,8 @@ null,
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 1119, b 1123, third 1123, fourth 1123",
+"second_model": "agrees",
+"votes": "a 1119, b 1123, third 1123, fourth 1123, second model 1123",
 "anchor": 1123
 },
 {
@@ -21133,8 +21133,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1203, b 1203, third 1203",
+"second_model": "agrees",
+"votes": "a 1203, b 1203, third 1203, second model 1203",
 "anchor": 1203
 },
 {
@@ -21202,8 +21202,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 1347, b 1347, third 1347, reread a 1347, reread b 1347",
+"second_model": "agrees",
+"votes": "a 1347, b 1347, third 1347, reread a 1347, reread b 1347, second model 1347",
 "anchor": 1347
 },
 {
@@ -21337,8 +21337,8 @@ null
 "objection",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 127, b 127, third 127",
+"second_model": "apart",
+"votes": "a 127, b 127, third 127, second model 131",
 "anchor": 127
 },
 {
@@ -21771,8 +21771,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 442, b 442, third 442",
+"second_model": "agrees",
+"votes": "a 442, b 442, third 442, second model 444",
 "anchor": 442
 },
 {
@@ -21872,8 +21872,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 585, b 585, third 585",
+"second_model": "apart",
+"votes": "a 585, b 585, third 585, second model 588",
 "anchor": 585
 },
 {
@@ -22006,8 +22006,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 149, b 146, third 146, reread a 146, reread b 146",
+"second_model": "agrees",
+"votes": "a 149, b 146, third 146, reread a 146, reread b 146, second model 146",
 "anchor": 146
 },
 {
@@ -22240,8 +22240,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 579, b 563, third 579, fourth 579",
+"second_model": "agrees",
+"votes": "a 579, b 563, third 579, fourth 579, second model 579",
 "anchor": 579
 },
 {
@@ -22277,8 +22277,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 653, b 659, third 653, reread a 663, reread b 653, reread third 659, fourth 659",
+"second_model": "agrees",
+"votes": "a 653, b 659, third 653, reread a 663, reread b 653, reread third 659, fourth 659, second model 659",
 "anchor": 659
 },
 {
@@ -22642,8 +22642,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 47, b 47, third 47, reread a 47, reread b 47",
+"second_model": "agrees",
+"votes": "a 47, b 47, third 47, reread a 47, reread b 47, second model 47",
 "anchor": 47
 },
 {
@@ -22677,8 +22677,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 118, b 118, third 118, reread a 115, reread b 115, fourth 118, fifth 118",
+"second_model": "agrees",
+"votes": "a 118, b 118, third 118, reread a 115, reread b 115, fourth 118, fifth 118, second model 118",
 "anchor": 118
 },
 {
@@ -22976,8 +22976,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 392, b 392, third 392",
+"second_model": "agrees",
+"votes": "a 392, b 392, third 392, second model 392",
 "anchor": 392
 },
 {
@@ -23177,8 +23177,8 @@ null
 "differ",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 107, b 141, third 107, fourth 107",
+"second_model": "apart",
+"votes": "a 107, b 141, third 107, fourth 107, second model 133",
 "anchor": 107
 },
 {
@@ -23413,8 +23413,8 @@ null
 "objection",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 437, b 437, third 437, reread a 433, reread b 437, reread third 437",
+"second_model": "apart",
+"votes": "a 437, b 437, third 437, reread a 433, reread b 437, reread third 437, second model 433",
 "anchor": 437
 },
 {
@@ -23448,8 +23448,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 508, b 508, third 508",
+"second_model": "agrees",
+"votes": "a 508, b 508, third 508, second model 508",
 "anchor": 508
 },
 {
@@ -23747,8 +23747,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 482, b 482, third 482",
+"second_model": "agrees",
+"votes": "a 482, b 482, third 482, second model 482",
 "anchor": 482
 },
 {
@@ -23980,8 +23980,8 @@ null
 "why_third": [
 "R7"
 ],
-"second_model": null,
-"votes": "a 395, b 395, third 395, reread a 395, reread b 395",
+"second_model": "agrees",
+"votes": "a 395, b 395, third 395, reread a 395, reread b 395, second model 395",
 "anchor": 395
 },
 {
@@ -24214,8 +24214,8 @@ null
 "differ",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 250, b 240, third 240, fourth 240",
+"second_model": "close",
+"votes": "a 250, b 240, third 240, fourth 240, second model 250",
 "anchor": 240
 },
 {
@@ -24315,8 +24315,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 174, b 176, third 176",
+"second_model": "agrees",
+"votes": "a 174, b 176, third 176, second model 176",
 "anchor": 176
 },
 {
@@ -24383,8 +24383,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 281, b 281, a better 290, b better 270, third 270, fourth 281, fourth better 270",
+"second_model": "agrees",
+"votes": "a 281, b 281, a better 290, b better 270, third 270, fourth 281, fourth better 270, second model 281, second model better 270",
 "anchor": 270
 },
 {
@@ -24553,8 +24553,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 110, b 110, third 110, reread a 110, reread b 110",
+"second_model": "agrees",
+"votes": "a 110, b 110, third 110, reread a 110, reread b 110, second model 110",
 "anchor": 110
 },
 {
@@ -24589,8 +24589,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 239, b 239, third 239, reread a 245, reread b 239, reread third 239",
+"second_model": "agrees",
+"votes": "a 239, b 239, third 239, reread a 245, reread b 239, reread third 239, second model 239",
 "anchor": 239
 },
 {
@@ -24691,8 +24691,8 @@ null
 "objection",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 402, b 402, third 402",
+"second_model": "agrees",
+"votes": "a 402, b 402, third 402, second model 402",
 "anchor": 402
 },
 {
@@ -24825,8 +24825,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 745, b 745, third 745",
+"second_model": "agrees",
+"votes": "a 745, b 745, third 745, second model 745",
 "anchor": 745
 },
 {
@@ -24860,8 +24860,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 819, b 819, third 819",
+"second_model": "agrees",
+"votes": "a 819, b 819, third 819, second model 819",
 "anchor": 819
 },
 {
@@ -25028,8 +25028,8 @@ null
 "objection",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 249, b 249, third 249",
+"second_model": "agrees",
+"votes": "a 249, b 249, third 249, second model 249",
 "anchor": 249
 },
 {
@@ -25063,8 +25063,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 311, b 317, third 311, fourth 311",
+"second_model": "close",
+"votes": "a 311, b 317, third 311, fourth 311, second model 317",
 "anchor": 311
 },
 {
@@ -25131,8 +25131,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 464, b 464, third 464, reread a 464, reread b 464",
+"second_model": "agrees",
+"votes": "a 464, b 464, third 464, reread a 464, reread b 464, second model 464",
 "anchor": 464
 },
 {
@@ -25397,8 +25397,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 216, b 211, third 211, reread a 211, reread b 211",
+"second_model": "apart",
+"votes": "a 216, b 211, third 211, reread a 211, reread b 211, second model 215",
 "anchor": 211
 },
 {
@@ -26061,8 +26061,8 @@ null
 "live": 34,
 "first": false,
 "why_third": [],
-"second_model": null,
-"votes": "a 34, b 34, reread a 34, reread b 41, reread third 34",
+"second_model": "agrees",
+"votes": "a 34, b 34, reread a 34, reread b 41, reread third 34, second model 34",
 "anchor": 34
 },
 {
@@ -26162,8 +26162,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 320, b 320, third 320",
+"second_model": "agrees",
+"votes": "a 320, b 320, third 320, second model 320",
 "anchor": 320
 },
 {
@@ -26197,8 +26197,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 407, b 407, third 407, reread a 404, reread b 407, reread third 407",
+"second_model": "agrees",
+"votes": "a 407, b 407, third 407, reread a 404, reread b 407, reread third 407, second model 407",
 "anchor": 407
 },
 {
@@ -26364,8 +26364,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 800, b 795, third 795, fourth 796",
+"second_model": "agrees",
+"votes": "a 800, b 795, third 795, fourth 796, second model 796",
 "anchor": 795
 },
 {
@@ -26399,8 +26399,8 @@ null,
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 880, b 880, third 880",
+"second_model": "agrees",
+"votes": "a 880, b 880, third 880, second model 880",
 "anchor": 880
 },
 {
@@ -26434,8 +26434,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 976, b 976, third 976",
+"second_model": "apart",
+"votes": "a 976, b 976, third 976, second model 972",
 "anchor": 976
 },
 {
@@ -26635,8 +26635,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 1440, b 1440, third 1439, reread a 1439, reread b 1439",
+"second_model": "apart",
+"votes": "a 1440, b 1440, third 1439, reread a 1439, reread b 1439, second model 1450",
 "anchor": 1439
 },
 {
@@ -26670,8 +26670,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 8, b 8, third 8",
+"second_model": "agrees",
+"votes": "a 8, b 8, third 8, second model 8",
 "anchor": 8
 },
 {
@@ -26937,8 +26937,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 597, b 597, third 597, reread a 606, reread b 597, reread third 597",
+"second_model": "agrees",
+"votes": "a 597, b 597, third 597, reread a 606, reread b 597, reread third 597, second model 597",
 "anchor": 597
 },
 {
@@ -26972,8 +26972,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 668, b 665, third 668, fourth 665, fifth 665",
+"second_model": "close",
+"votes": "a 668, b 665, third 668, fourth 665, fifth 665, second model 668",
 "anchor": 665
 },
 {
@@ -27008,8 +27008,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 760, b 768, third 768, fourth 768",
+"second_model": "agrees",
+"votes": "a 760, b 768, third 768, fourth 768, second model 768",
 "anchor": 768
 },
 {
@@ -27079,8 +27079,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 886, b 886, third 886, reread a 898, reread b 886, reread third 886",
+"second_model": "agrees",
+"votes": "a 886, b 886, third 886, reread a 898, reread b 886, reread third 886, second model 886",
 "anchor": 886
 },
 {
@@ -27114,8 +27114,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 993, b 993, third 993, reread a 988, reread b 993, reread third 993",
+"second_model": "agrees",
+"votes": "a 993, b 993, third 993, reread a 988, reread b 993, reread third 993, second model 993",
 "anchor": 993
 },
 {
@@ -27281,8 +27281,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 314, b 314, third 314",
+"second_model": "agrees",
+"votes": "a 314, b 314, third 314, second model 314",
 "anchor": 314
 },
 {
@@ -27382,8 +27382,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 516, b 516, third 516",
+"second_model": "agrees",
+"votes": "a 516, b 516, third 516, second model 515",
 "anchor": 516
 },
 {
@@ -27417,8 +27417,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 604, b 600, third 600, fourth 600",
+"second_model": "agrees",
+"votes": "a 604, b 600, third 600, fourth 600, second model 600",
 "anchor": 600
 },
 {
@@ -27452,8 +27452,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 14, b 0, third 0, fourth 14, fifth 14",
+"second_model": "agrees",
+"votes": "a 14, b 0, third 0, fourth 14, fifth 14, second model 14",
 "anchor": 14
 },
 {
@@ -27487,8 +27487,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 85, b 85, third 85",
+"second_model": "agrees",
+"votes": "a 85, b 85, third 85, second model 85",
 "anchor": 85
 },
 {
@@ -27589,8 +27589,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 220, b 220, third 220, reread a 229, reread b 220, reread third 220",
+"second_model": "agrees",
+"votes": "a 220, b 220, third 220, reread a 229, reread b 220, reread third 220, second model 220",
 "anchor": 220
 },
 {
@@ -27757,8 +27757,8 @@ null,
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 627, b 630, third 630, fourth 630",
+"second_model": "agrees",
+"votes": "a 627, b 630, third 630, fourth 630, second model 630",
 "anchor": 630
 },
 {
@@ -28221,8 +28221,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 725, b 725, third 725",
+"second_model": "agrees",
+"votes": "a 725, b 725, third 725, second model 725",
 "anchor": 725
 },
 {
@@ -29048,8 +29048,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 336, b 336, third 336",
+"second_model": "agrees",
+"votes": "a 336, b 336, third 336, second model 336",
 "anchor": 336
 },
 {
@@ -29149,8 +29149,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 0, b 0, third 0",
+"second_model": "agrees",
+"votes": "a 0, b 0, third 0, second model 0",
 "anchor": 0
 },
 {
@@ -29184,8 +29184,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 58, b 59, third 59",
+"second_model": "agrees",
+"votes": "a 58, b 59, third 59, second model 59",
 "anchor": 59
 },
 {
@@ -29319,8 +29319,8 @@ null,
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 0, b 6, third 6, fourth 6",
+"second_model": "agrees",
+"votes": "a 0, b 6, third 6, fourth 6, second model 6",
 "anchor": 6
 },
 {
@@ -29920,8 +29920,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 540, b 540, third 540",
+"second_model": "agrees",
+"votes": "a 540, b 540, third 540, second model 540",
 "anchor": 540
 },
 {
@@ -30021,8 +30021,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 29, b 29, third 29",
+"second_model": "agrees",
+"votes": "a 29, b 29, third 29, second model 29",
 "anchor": 29
 },
 {
@@ -30057,8 +30057,8 @@ null
 "objection",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 117, b 117, third 117",
+"second_model": "apart",
+"votes": "a 117, b 117, third 117, second model 123",
 "anchor": 117
 },
 {
@@ -30156,8 +30156,8 @@ null
 "live": 335,
 "first": false,
 "why_third": [],
-"second_model": null,
-"votes": "a 328, b 328, reread a 334, reread b 334, fourth 334",
+"second_model": "agrees",
+"votes": "a 328, b 328, reread a 334, reread b 334, fourth 334, second model 334",
 "anchor": 334
 },
 {
@@ -30257,8 +30257,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 580, b 580, third 580",
+"second_model": "agrees",
+"votes": "a 580, b 580, third 580, second model 580",
 "anchor": 580
 },
 {
@@ -30558,8 +30558,8 @@ null,
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 324, b 324, third 324, reread a 324, reread b 324",
+"second_model": "agrees",
+"votes": "a 324, b 324, third 324, reread a 324, reread b 324, second model 324",
 "anchor": 324
 },
 {
@@ -30791,8 +30791,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 52, b 52, third 52",
+"second_model": "agrees",
+"votes": "a 52, b 52, third 52, second model 52",
 "anchor": 52
 },
 {
@@ -30859,8 +30859,8 @@ null
 "why_third": [
 "R7"
 ],
-"second_model": null,
-"votes": "a 245, b 245, third 245, reread a 245, reread b 245",
+"second_model": "agrees",
+"votes": "a 245, b 245, third 245, reread a 245, reread b 245, second model 246",
 "anchor": 245
 },
 {
@@ -31027,8 +31027,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 146, b 157, third 157, reread a 157, reread b 157",
+"second_model": "agrees",
+"votes": "a 146, b 157, third 157, reread a 157, reread b 157, second model 157",
 "anchor": 157
 },
 {
@@ -31095,8 +31095,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 299, b 299, third 299",
+"second_model": "agrees",
+"votes": "a 299, b 299, third 299, second model 299",
 "anchor": 299
 },
 {
@@ -31163,8 +31163,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 455, b 449, third 449, fourth 455, fifth 455",
+"second_model": "agrees",
+"votes": "a 455, b 449, third 449, fourth 455, fifth 455, second model 455",
 "anchor": 455
 },
 {
@@ -31299,8 +31299,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 701, b 704, third 701, reread a 708, reread b 701, reread third 701",
+"second_model": "apart",
+"votes": "a 701, b 704, third 701, reread a 708, reread b 701, reread third 701, second model 704",
 "anchor": 701
 },
 {
@@ -31533,8 +31533,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 187, b 192, third 192, fourth 187, fifth 187",
+"second_model": "agrees",
+"votes": "a 187, b 192, third 192, fourth 187, fifth 187, second model 187",
 "anchor": 187
 },
 {
@@ -32195,8 +32195,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 476, b 476, third 476",
+"second_model": "agrees",
+"votes": "a 476, b 476, third 476, second model 476",
 "anchor": 476
 },
 {
@@ -32461,8 +32461,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 308, b 308, third 308",
+"second_model": "agrees",
+"votes": "a 308, b 308, third 308, second model 308",
 "anchor": 308
 },
 {
@@ -32695,8 +32695,8 @@ null
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 182, b 179, third 182, fourth 182",
+"second_model": "close",
+"votes": "a 182, b 179, third 182, fourth 182, second model 179",
 "anchor": 182
 },
 {
@@ -33062,8 +33062,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 162, b 162, third 162",
+"second_model": "agrees",
+"votes": "a 162, b 162, third 162, second model 162",
 "anchor": 162
 },
 {
@@ -33097,8 +33097,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 241, b 241, third 241",
+"second_model": "agrees",
+"votes": "a 241, b 241, third 241, second model 241",
 "anchor": 241
 },
 {
@@ -33695,8 +33695,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 72, b 72, third 72, reread a 72, reread b 72",
+"second_model": "agrees",
+"votes": "a 72, b 72, third 72, reread a 72, reread b 72, second model 73",
 "anchor": 72
 },
 {
@@ -33797,8 +33797,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 332, b 332, third 332, reread a 339, reread b 339, fourth 332, fifth 332",
+"second_model": "agrees",
+"votes": "a 332, b 332, third 332, reread a 339, reread b 339, fourth 332, fifth 332, second model 332",
 "anchor": 332
 },
 {
@@ -33964,8 +33964,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 57, b 57, third 57, reread a 57, reread b 57",
+"second_model": "agrees",
+"votes": "a 57, b 57, third 57, reread a 57, reread b 57, second model 57",
 "anchor": 57
 },
 {
@@ -34263,8 +34263,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 711, b 715, third 711, fourth 711",
+"second_model": "close",
+"votes": "a 711, b 715, third 711, fourth 711, second model 715",
 "anchor": 711
 },
 {
@@ -34298,8 +34298,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 775, b 782, third 775, fourth 775",
+"second_model": "close",
+"votes": "a 775, b 782, third 775, fourth 775, second model 782",
 "anchor": 775
 },
 {
@@ -34565,8 +34565,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 435, b 427, third 435, fourth 435",
+"second_model": "agrees",
+"votes": "a 435, b 427, third 435, fourth 435, second model 435",
 "anchor": 435
 },
 {
@@ -34633,8 +34633,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 629, b 629, third 629, reread a 624, reread b 629, reread third 629",
+"second_model": "agrees",
+"votes": "a 629, b 629, third 629, reread a 624, reread b 629, reread third 629, second model 629",
 "anchor": 629
 },
 {
@@ -34668,8 +34668,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 661, b 661, a better 658, third 661",
+"second_model": "agrees",
+"votes": "a 661, b 661, a better 658, third 661, second model 661, second model better 659",
 "anchor": 661
 },
 {
@@ -34869,8 +34869,8 @@ null
 "differ",
 "objection"
 ],
-"second_model": null,
-"votes": "a 114, b 110, third 110, fourth 110",
+"second_model": "agrees",
+"votes": "a 114, b 110, third 110, fourth 110, second model 110",
 "anchor": 110
 },
 {
@@ -34905,8 +34905,8 @@ null,
 "objection",
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 195, b 195, third 195, reread a 191, reread b 195, reread third 195",
+"second_model": "agrees",
+"votes": "a 195, b 195, third 195, reread a 191, reread b 195, reread third 195, second model 195",
 "anchor": 195
 },
 {
@@ -35501,8 +35501,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 811, b 811, third 811",
+"second_model": "agrees",
+"votes": "a 811, b 811, third 811, second model 811",
 "anchor": 811
 },
 {
@@ -35801,8 +35801,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 495, b 495, third 495, reread a 504, reread b 495, reread third 495",
+"second_model": "agrees",
+"votes": "a 495, b 495, third 495, reread a 504, reread b 495, reread third 495, second model 495",
 "anchor": 495
 },
 {
@@ -35935,8 +35935,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 835, b 835, third 835",
+"second_model": "apart",
+"votes": "a 835, b 835, third 835, second model 829",
 "anchor": 835
 },
 {
@@ -36465,8 +36465,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 537, b 537, third 537",
+"second_model": "agrees",
+"votes": "a 537, b 537, third 537, second model 537",
 "anchor": 537
 },
 {
@@ -36502,8 +36502,8 @@ null
 "objection",
 "R7"
 ],
-"second_model": null,
-"votes": "a 617, b 620, third 620, reread a 620, reread b 620",
+"second_model": "agrees",
+"votes": "a 617, b 620, third 620, reread a 620, reread b 620, second model 620",
 "anchor": 620
 },
 {
@@ -36603,8 +36603,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 758, b 758, third 758, reread a 755, reread b 755, fourth 756",
+"second_model": "agrees",
+"votes": "a 758, b 758, third 758, reread a 755, reread b 755, fourth 756, second model 756",
 "anchor": 755
 },
 {
@@ -36638,8 +36638,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 822, b 822, third 822",
+"second_model": "agrees",
+"votes": "a 822, b 822, third 822, second model 822",
 "anchor": 822
 },
 {
@@ -36805,8 +36805,8 @@ null,
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 90, b 90, b better 91, third 90",
+"second_model": "agrees",
+"votes": "a 90, b 90, b better 91, third 90, second model 90",
 "anchor": 90
 },
 {
@@ -36840,8 +36840,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 159, b 159, third 159",
+"second_model": "agrees",
+"votes": "a 159, b 159, third 159, second model 160",
 "anchor": 159
 },
 {
@@ -36914,9 +36914,9 @@ null
 "n": "1167a20",
 "before_reread": 447,
 "chapter": "9.5",
-"i": 443,
-"rule": "R1",
-"how": "fourth agrees",
+"i": 447,
+"rule": "R7",
+"how": "votes with the second model",
 "free": false,
 "better": null,
 "readers": [
@@ -36939,9 +36939,9 @@ null
 "live": 448,
 "first": false,
 "why_third": [],
-"second_model": null,
-"votes": "a 447, b 447, reread a 448, reread b 443, reread third 443, fourth 443",
-"anchor": 443
+"second_model": "moved",
+"votes": "a 447, b 447, reread a 448, reread b 443, reread third 443, fourth 443, second model 448",
+"anchor": 447
 },
 {
 "n": "1167a25",
@@ -36975,8 +36975,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 56, b 56, third 56, reread a 65, reread b 56, reread third 56",
+"second_model": "agrees",
+"votes": "a 56, b 56, third 56, reread a 65, reread b 56, reread third 56, second model 56",
 "anchor": 56
 },
 {
@@ -37704,8 +37704,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 339, b 339, third 339, reread a 339, reread b 339",
+"second_model": "agrees",
+"votes": "a 339, b 339, third 339, reread a 339, reread b 339, second model 339",
 "anchor": 339
 },
 {
@@ -38267,8 +38267,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 276, b 276, third 276",
+"second_model": "agrees",
+"votes": "a 276, b 276, third 276, second model 277",
 "anchor": 276
 },
 {
@@ -38734,8 +38734,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 1313, b 1304, third 1313, fourth 1313",
+"second_model": "agrees",
+"votes": "a 1313, b 1304, third 1313, fourth 1313, second model 1313",
 "anchor": 1313
 },
 {
@@ -38902,8 +38902,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 289, b 292, third 289, reread a 289, reread b 289",
+"second_model": "apart",
+"votes": "a 289, b 292, third 289, reread a 289, reread b 289, second model 292",
 "anchor": 289
 },
 {
@@ -38970,8 +38970,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 470, b 470, third 470",
+"second_model": "agrees",
+"votes": "a 470, b 470, third 470, second model 470",
 "anchor": 470
 },
 {
@@ -39368,8 +39368,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 92, b 85, third 85, reread a 92, reread b 85, reread third 85",
+"second_model": "agrees",
+"votes": "a 92, b 85, third 85, reread a 92, reread b 85, reread third 85, second model 86",
 "anchor": 85
 },
 {
@@ -39570,8 +39570,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 65, b 65, third 65",
+"second_model": "apart",
+"votes": "a 65, b 65, third 65, second model 104",
 "anchor": 65
 },
 {
@@ -39704,8 +39704,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 307, b 303, third 307, reread a 307, reread b 307",
+"second_model": "apart",
+"votes": "a 307, b 303, third 307, reread a 307, reread b 307, second model 303",
 "anchor": 307
 },
 {
@@ -39872,8 +39872,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 359, b 351, third 351, reread a 351, reread b 351",
+"second_model": "agrees",
+"votes": "a 359, b 351, third 351, reread a 351, reread b 351, second model 351",
 "anchor": 351
 },
 {
@@ -40072,8 +40072,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 118, b 118, third 118",
+"second_model": "agrees",
+"votes": "a 118, b 118, third 118, second model 118",
 "anchor": 118
 },
 {
@@ -40107,8 +40107,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 204, b 204, third 204",
+"second_model": "apart",
+"votes": "a 204, b 204, third 204, second model 196",
 "anchor": 204
 },
 {
@@ -40345,8 +40345,8 @@ null
 "why_third": [
 "R7"
 ],
-"second_model": null,
-"votes": "a 770, b 770, third 771",
+"second_model": "agrees",
+"votes": "a 770, b 770, third 771, second model 771",
 "anchor": 771
 },
 {
@@ -40974,8 +40974,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1116, b 1116, third 1116",
+"second_model": "agrees",
+"votes": "a 1116, b 1116, third 1116, second model 1116",
 "anchor": 1116
 },
 {
@@ -41180,9 +41180,9 @@ null
 "n": "1175b10",
 "before_reread": 369,
 "chapter": "10.5",
-"i": 365,
-"rule": "R1",
-"how": "fourth agrees",
+"i": 369,
+"rule": "R7",
+"how": "votes with the second model",
 "free": false,
 "better": null,
 "readers": [
@@ -41207,9 +41207,9 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 369, b 369, third 369, reread a 365, reread b 365, fourth 365",
-"anchor": 365
+"second_model": "moved",
+"votes": "a 369, b 369, third 369, reread a 365, reread b 365, fourth 365, second model 369",
+"anchor": 369
 },
 {
 "n": "1175b15",
@@ -41273,8 +41273,8 @@ null
 "live": 508,
 "first": false,
 "why_third": [],
-"second_model": null,
-"votes": "a 508, b 508, reread a 504, reread b 504, fourth 504",
+"second_model": "agrees",
+"votes": "a 508, b 508, reread a 504, reread b 504, fourth 504, second model 504",
 "anchor": 504
 },
 {
@@ -41506,8 +41506,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 952, b 955, third 952, fourth 952",
+"second_model": "agrees",
+"votes": "a 952, b 955, third 952, fourth 952, second model 953",
 "anchor": 952
 },
 {
@@ -41613,9 +41613,9 @@ null
 "n": "1176a35",
 "before_reread": 80,
 "chapter": "10.6",
-"i": 76,
-"rule": "R1",
-"how": "fourth agrees",
+"i": 80,
+"rule": "R7",
+"how": "votes with the second model",
 "free": false,
 "better": null,
 "readers": [
@@ -41640,9 +41640,9 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 80, b 80, third 80, reread a 76, reread b 76, fourth 76",
-"anchor": 76
+"second_model": "moved",
+"votes": "a 80, b 80, third 80, reread a 76, reread b 76, fourth 76, second model 80",
+"anchor": 80
 },
 {
 "n": "1176b1",
@@ -41741,8 +41741,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 219, b 219, third 219",
+"second_model": "agrees",
+"votes": "a 219, b 219, third 219, second model 219",
 "anchor": 219
 },
 {
@@ -41876,8 +41876,8 @@ null
 "differ",
 "R7"
 ],
-"second_model": null,
-"votes": "a 501, b 505, third 505, reread a 504, reread b 504",
+"second_model": "agrees",
+"votes": "a 501, b 505, third 505, reread a 504, reread b 504, second model 505",
 "anchor": 505
 },
 {
@@ -42209,8 +42209,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 427, b 427, third 427, reread a 427, reread b 427",
+"second_model": "agrees",
+"votes": "a 427, b 427, third 427, reread a 427, reread b 427, second model 427",
 "anchor": 427
 },
 {
@@ -42277,8 +42277,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 555, b 555, third 550, reread a 550, reread b 550",
+"second_model": "close",
+"votes": "a 555, b 555, third 550, reread a 550, reread b 550, second model 555",
 "anchor": 550
 },
 {
@@ -42609,8 +42609,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 321, b 321, third 321, reread a 321, reread b 321",
+"second_model": "agrees",
+"votes": "a 321, b 321, third 321, reread a 321, reread b 321, second model 321",
 "anchor": 321
 },
 {
@@ -42777,8 +42777,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 613, b 613, third 616, reread a 616, reread b 616",
+"second_model": "close",
+"votes": "a 613, b 613, third 616, reread a 616, reread b 616, second model 613",
 "anchor": 616
 },
 {
@@ -43505,8 +43505,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 614, b 609, third 614, reread a 614, reread b 614",
+"second_model": "apart",
+"votes": "a 614, b 609, third 614, reread a 614, reread b 614, second model 609",
 "anchor": 614
 },
 {
@@ -43573,8 +43573,8 @@ null
 "why_third": [
 "differ"
 ],
-"second_model": null,
-"votes": "a 764, b 767, third 767, fourth 764, fifth 767",
+"second_model": "agrees",
+"votes": "a 764, b 767, third 767, fourth 764, fifth 767, second model 767",
 "anchor": 767
 },
 {
@@ -43740,8 +43740,8 @@ null,
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 1047, b 1047, b better 1050, third 1047",
+"second_model": "agrees",
+"votes": "a 1047, b 1047, b better 1050, third 1047, second model 1047, second model better 1050",
 "anchor": 1047
 },
 {
@@ -43775,8 +43775,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1098, b 1098, third 1098",
+"second_model": "agrees",
+"votes": "a 1098, b 1098, third 1098, second model 1098",
 "anchor": 1098
 },
 {
@@ -43907,8 +43907,8 @@ null
 "live": 1427,
 "first": false,
 "why_third": [],
-"second_model": null,
-"votes": "a 1435, b 1435, reread a 1430, reread b 1435, reread third 1430, fourth 1435, fifth 1435",
+"second_model": "apart",
+"votes": "a 1435, b 1435, reread a 1430, reread b 1435, reread third 1430, fourth 1435, fifth 1435, second model 1430",
 "anchor": 1435
 },
 {
@@ -43975,8 +43975,8 @@ null
 "why_third": [
 "script elsewhere"
 ],
-"second_model": null,
-"votes": "a 1587, b 1587, third 1587",
+"second_model": "agrees",
+"votes": "a 1587, b 1587, third 1587, second model 1587",
 "anchor": 1587
 },
 {
@@ -44110,8 +44110,8 @@ null
 "script elsewhere",
 "R7"
 ],
-"second_model": null,
-"votes": "a 1815, b 1815, third 1815, reread a 1815, reread b 1815",
+"second_model": "apart",
+"votes": "a 1815, b 1815, third 1815, reread a 1815, reread b 1815, second model 1821",
 "anchor": 1815
 },
 {
@@ -44211,8 +44211,8 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": null,
-"votes": "a 2023, b 2023, third 2023",
+"second_model": "agrees",
+"votes": "a 2023, b 2023, third 2023, second model 2023",
 "anchor": 2023
 },
 {
