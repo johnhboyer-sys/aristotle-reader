@@ -1,7 +1,7 @@
-"""The end check: python3 -I sample.py OUT READ HERE SLOT COUNT [--score] [--second]. Settled numbers at random for a fresh reader; the excerpt is cut off-centre, so the place cannot be guessed from the middle."""
+"""The end check: python3 -I sample.py OUT READ HERE SLOT COUNT [--score] [--second|--third]. Settled numbers at random for a fresh reader; the excerpt is cut off-centre, so the place cannot be guessed from the middle."""
 import json, random, sys
-O, D, H, SL, N = sys.argv[1:6]; Q = 's2' if '--second' in sys.argv else 's1'      # s2: after the reread, from numbers s1 did not draw
-old = set(json.load(open(f'{D}/packets/s1.json'))) if Q == 's2' else set(); R = json.load(open(f'{H}/{SL}/result.json')); C = json.load(open(f'{O}/chapters.json')); g = random.Random(20261223 + (Q == 's2')); pos = {r['n']: k for k, r in enumerate(R)}
+O, D, H, SL, N = sys.argv[1:6]; Q = 's3' if '--third' in sys.argv else 's2' if '--second' in sys.argv else 's1'      # s2: after the reread, from numbers s1 did not draw
+old = {n for q in ('s1', 's2') if q < Q for n in json.load(open(f'{D}/packets/{q}.json'))}; R = json.load(open(f'{H}/{SL}/result.json')); C = json.load(open(f'{O}/chapters.json')); g = random.Random(20261223 + int(Q[1]) - 1); pos = {r['n']: k for k, r in enumerate(R)}
 pick = sorted(g.sample([r for r in R if r['how'] not in ('unsettled', 'open') and r['n'] not in old], int(N)), key=lambda r: pos[r['n']]) if '--score' not in sys.argv else [R[pos[n]] for n in json.load(open(f'{D}/packets/{Q}.json'))]
 if '--score' in sys.argv:
     Y = {x['n']: x for x in json.load(open(f'{D}/answers/{Q}-d.json'))}; bad = []
