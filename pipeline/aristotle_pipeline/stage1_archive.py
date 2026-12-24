@@ -75,10 +75,16 @@ def _resolve_anchors(rel: str, chunks: list[dict],
             if n is not None and r["from"] <= n <= r["to"]:
                 column, n = r["column"], n + FOREIGN
                 break
-        # The whole phrase first, in every chunk of the column: two books can share
-        # one, and a phrase's first words can recur in the book before.
-        hit = next(((chunks[i]["id"], off) for whole in (True, False) for i in by_col.get(column, [])
-                    if (off := _find_phrase(chunks[i]["text"], phrase, whole)) >= 0), None)
+        hit = None
+        # A column that ends one book and opens the next has a chunk for each, and
+        # a phrase cut short can stand in the wrong one: "Why is it that" (Problems).
+        own = by_col.get(column, [])
+        find = _find_phrase if len(own) == 1 else _find_whole
+        for i in own:
+            off = find(chunks[i]["text"], phrase)
+            if off >= 0:
+                hit = (chunks[i]["id"], off)
+                break
         if not hit and n is not None:
             for i in by_col.get(column, []):
                 off = _pin_across_cut(chunks, i, phrase, n)
@@ -140,7 +146,13 @@ def _pin_across_cut(chunks: list[dict], i: int, phrase: str, n: int) -> int | No
 _BEKKER = re.compile(r"^(\d{1,4}[ab])(\d{1,3})$")
 
 
-def _find_phrase(text: str, phrase: str, whole: bool = False) -> int:
+def _find_whole(text: str, phrase: str) -> int:
+    """Offset of the whole of `phrase` in `text`, across line ends, or -1."""
+    m = re.search(r"\s+".join(re.escape(w) for w in phrase.split()), text)
+    return m.start() if m else -1
+
+
+def _find_phrase(text: str, phrase: str) -> int:
     """Offset of `phrase` in `text`, falling back to progressively shorter
     word-prefixes when the full phrase isn't found verbatim — e.g. when the
     proportional column cut split the anchor phrase across two chunks. Returns
@@ -153,13 +165,12 @@ def _find_phrase(text: str, phrase: str, whole: bool = False) -> int:
     on `\\s+` between words fixes 66 of the 68 anchors that genuinely failed to
     resolve corpus-wide (HA 24, Phys 24, DA 8, Mete 3, ...), which were being
     written off as column straddles. The remaining 2 are real straddles.
-    With `whole` no shorter prefix is tried.
     """
     off = text.find(phrase)
     if off >= 0:
         return off
     words = phrase.split()
-    for k in (None,) if whole else (None, 8, 6, 5, 4):
+    for k in (None, 8, 6, 5, 4):
         part = words if k is None else words[:k]
         if k is not None and len(words) <= k:
             continue
@@ -384,6 +395,24 @@ def _column_starts(rel: str, prose: dict[tuple[int, int], str],
     return amap, breaks
 
 
+def anchor_places(rel: str, prose: dict) -> list[tuple]:
+    """(key, offset, column, line) of every numbered entry of an anchors file, by
+    the whole phrase in `prose` ({key: text}). A phrase that is not there exactly
+    once raises; one with `number: false` only places a break."""
+    places, bad = [], []
+    for e in yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []:
+        m = _BEKKER.match(str(e["bekker"]).strip())
+        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
+        hits = [(key, h.start()) for key, text in prose.items() for h in re.finditer(pattern, text)]
+        if not m or len(hits) != 1:
+            bad.append(f"{e['bekker']} ({len(hits)} matches)")
+        elif e.get("number") is not False:
+            places.append((*hits[0], m.group(1), int(m.group(2))))
+    if bad:
+        raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
+    return places
+
+
 def cut_at_anchors(spine: dict, chapters: list[dict], prose: dict[tuple[int, int], str],
                    rel: str) -> dict[str, list[dict]]:
     """Overlay pieces (build_chunks' shape) with `anchor_cuts: true`: each
@@ -412,26 +441,16 @@ def cut_at_anchors(spine: dict, chapters: list[dict], prose: dict[tuple[int, int
                   or not (re.match(pattern, p["text"].lstrip()) if p["cont"] else re.search(pattern, p["text"]))]:
         raise ValueError(f"anchor cuts: {rel}: {missed} did not become column breaks")
 
-    bad, astray, placed = [], [], 0
-    for e in yaml.safe_load((SOURCES_DIR / rel).read_text(encoding="utf-8")) or []:
-        ref = str(e["bekker"]).strip()
-        m = _BEKKER.match(ref)
-        pattern = r"\s+".join(re.escape(w) for w in e["at"].split())
-        hits = [(key, h.start()) for key, text in prose.items() for h in re.finditer(pattern, text)]
-        if not m or len(hits) != 1:
-            bad.append(f"{ref} ({len(hits)} matches)")
-            continue
-        [(key, off)] = hits
+    astray, placed = [], 0
+    for key, off, column_, n in anchor_places(rel, prose):
         for start, end, col, p in spans.get(key, []):
-            if start <= off < end and col == m.group(1):
+            if start <= off < end and col == column_:
                 lead = len(p["text"]) - len(p["text"].lstrip())
-                p["bekker"].append({"n": int(m.group(2)), "offset": lead + off - start, "real": True})
+                p["bekker"].append({"n": n, "offset": lead + off - start, "real": True})
                 placed += 1
                 break
         else:
-            astray.append(ref)
-    if bad:
-        raise ValueError(f"anchor cuts: {rel}: phrase not found exactly once: {bad}")
+            astray.append(f"{column_}{n}")
     for pieces in chunks.values():
         for p in pieces:
             p["bekker"].sort(key=lambda t: t["offset"])

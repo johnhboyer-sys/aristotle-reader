@@ -103,6 +103,9 @@ def both_words(f, result):
                 recorded.append((x['n'], m[1], o, a))
             else:
                 recorded.append((x['n'], m[1] + '?', a, o))
+    if f['dir'] == 'rhet-freese':                                       # recorded in his own audit; the notes say R4, not whose word is whose
+        for n, x in json.loads(A.git('show', f"{f['commit']}:{f['path'].replace('anchors-proposed.yaml', 'second-notes.json')}"))['record'].items():
+            recorded.append((n, 'R4?', (x['settled'], None), (x['other'], None)))
     for n, rule, a, b in recorded:
         if n not in out:
             out[n] = (rule, tuple(a), tuple(b), 'second reading')

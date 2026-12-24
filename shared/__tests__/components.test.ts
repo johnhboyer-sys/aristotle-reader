@@ -1052,6 +1052,16 @@ describe('Reader.svelte', () => {
     expect([...container.querySelectorAll('.english-col .bk-num')].map(t => t.textContent)).toEqual(['1', '2', '3']);
   });
 
+  it('prints no number on an empty line that ends its column, and keeps the others', async () => {
+    window.history.replaceState(null, '', '/APr/book/1');
+    const book = openingBook('1a', [34, 35, 36, 40], 34, [[34, 0]]);
+    for (const n of [35, 40]) Object.assign(book.segments[0].greek.find(l => l.n === n)!, { text: '', tokens: [] });
+    const { container } = render(Reader, { props: { work: 'APr', bookNum: 1, bookData: book, b: true } });
+    await screen.findByText(/Alpha/);
+    expect(container.querySelector('#L1a-35 .line-num')?.textContent).toBe('35');
+    expect(container.querySelector('#L1a-40 .line-num')?.textContent).toBe('');
+  });
+
   it('leaves a non-Bekker work alone', async () => {
     window.history.replaceState(null, '', '/Isa/book/1');
     const book = openingBook('1a', [14, 15, 16, 17], 16, [[14, 0], [16, 11], [17, 21]]);

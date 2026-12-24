@@ -30,8 +30,6 @@ english:
     model: archive
     dir: "ha-thompson"
     anchor_cuts: true   # the anchors file places the column starts too
-    moved_lines:
-      - { column: "511b", from: 1, to: 1, into: "511a" }
     books: 9
     chapter_marker: part
     anchors: "ha-thompson/anchors.yaml"

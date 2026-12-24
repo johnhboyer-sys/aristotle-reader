@@ -792,8 +792,10 @@
   function chitLabel(column: string, line: RLine): string {
     return nonBekker ? lineRef(line.n, line.sub) : `${column.slice(-1)}${lineRef(line.n, line.sub)}`;
   }
-  function lineLabel(column: string, line: RLine, first: boolean): string {
-    if (line.cont) return '';
+  // An empty line that ends its column (Prior Analytics 30b40) prints no number:
+  // it is a sliver of a line, and its number would lie on the next column's label.
+  function lineLabel(column: string, line: RLine, first: boolean, last?: RLine): string {
+    if (line.cont || (b && last && !line.text.trim() && line.n === last.n && line.sub === last.sub)) return '';
     if (!b || nonBekker) return showLineNum(line.n, line.sub);
     if (first || (line.n === 1 && !line.sub)) return `${column}${line.n === 1 && !line.sub ? '' : lineRef(line.n, line.sub)}`;
     return showLineNum(line.n, line.sub);
@@ -2253,7 +2255,7 @@
                   </tbody></table>
                 {:else}
                   {@const opening = li === 0 ? chapterOpen(seg.column, block) : null}
-                  {@const num = opening?.label ?? lineLabel(seg.column, item.line, bi === 0 && li === 0)}
+                  {@const num = opening?.label ?? lineLabel(seg.column, item.line, bi === 0 && li === 0, seg.greek[seg.greek.length - 1])}
                   <!-- No whitespace between the parts below: with Running Greek the
                        lines are inline, and a space between the margin number, the
                        chit and the text would let a line break land between them,

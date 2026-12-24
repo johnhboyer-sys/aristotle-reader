@@ -61,3 +61,73 @@ Eighteen columns whose numbers are misplaced, not moved. In nine the audits' pro
 order: De caelo 270a; Generation of Animals 722b; Metaphysics 1012a; Parts of Animals 652a; Physics 225a; Politics 1276a,
 1277a, 1287a, 1298b. Nine have no audit: Prior Analytics 56a, 70a; De interpretatione 19b, 21b, 22b; Topics 132b, 133a, 136a,
 137a.
+
+## Anchors on the Perseus texts
+
+Freese's Rhetoric and Rackham's Ethics take their columns and numbers from the page and line marks of the Perseus files
+(`stage1_english.py`). So do the private Metaphysics (Tredennick) and Politics (Rackham); the public builds of those
+two use Ross and Jowett. A manifest can now give that path an anchors file:
+
+```yaml
+english:
+  primary: { id: freese, anchors: "rhet-freese/anchors.yaml", anchor_cuts: true }
+```
+
+Column breaks and numbers then come from the file; a column with no entry keeps its Perseus page mark. Notes, paragraph
+breaks and headings keep their words. The build stops if a phrase is not found exactly once, a break would put columns out
+of order, or a chapter heading would leave its column. No manifest asks for it yet. `moved_lines` is not read here.
+
+Trial with the audited file for Freese and the new book starts (`claude/rhetoric-book-starts`): all 1,026 numbers on
+their words, with the 639 notes, 913 paragraph starts and every letter in place.
+
+**For whoever applies the Rhetoric's files.** `test_the_check_sees_the_old_boundaries_lose_freese` rebuilds the old book
+boundaries, which both audited files refuse. In `build()` of `test_rhet_book_starts.py`, after
+`manifest.data["books"] = books`, add:
+
+```python
+        manifest.data["english"].pop("primary", None)
+        for key in ("anchors", "anchor_cuts"):
+            manifest.data["english"]["secondary"].pop(key, None)
+```
+
+## For whoever applies the audited files
+
+All 43 proposed files were built together on 2026-12-24 with `anchor_cuts: true`. These points stopped a build:
+
+| Work | What it needs |
+|---|---|
+| Generation of Animals | `moved_lines: { column: "755b", from: 1, to: 1, into: "755a" }`; keep the 755b2 entry |
+| Parts of Animals | `moved_lines: { column: "673b", from: 1, to: 3, into: "673a" }`; keep the 673b4 entry |
+| History of Animals | Take out the 511b2 entry; it is no longer needed |
+| Politics, Jowett | Add 1315a2, "and they are less disposed to conspire against him", `cut: true`, `number: false` |
+| De mirabilibus | Mark 833a1 `cut: true`: our Greek opens chapter 35 three words before the column |
+| Ethics, Ross and Ostwald | 1139a1 cannot be a break, because of VI.2. The trial left out 1139a1-15, in Peters too |
+| Rhetoric, both | Need the new book starts and the test edit above |
+
+## Chapter starts in the Greek
+
+Ten were mended on 2026-12-24, each read on the page scans of Bekker's Berlin edition of 1831 (archive.org,
+b33521311_0001 and _0002): Politics V.11 (1313a18), VI.5 (1319b33), VIII.7 (1341b19); Rhetoric II.3 (1380a6); Generation of
+Animals I.21 (729a34); De mirabilibus 60, 118, 121 (834b35, 841b15, 842a11); Problems 19.19 (919a9); On the Heavens IV.6
+(313a14). A manifest names them under `chapters.starts`; On the Heavens has its place under `extra`.
+
+Every chapter was then compared with the place where each translation with an anchors file opens it (3,283 openings, on the
+audits' places). These disagree by a line or more in the only such translation of their work. None is changed: the division is the
+edition's or the translator's own.
+
+| Chapter | Our Greek | The translation opens it at | Berlin 1831 |
+|---|---|---|---|
+| Eudemian Ethics II.9, III.2, IV.5, IV.6, IV.7, IV.8 (Solomon) | 1225a34, 1230a34, 1239b3, 1240a5, 1240b38, 1241a34 | 1225a36, 1230a36, 1239b6, 1240a8, 1241a1, 1241a35 | IV.5 with Solomon; the others not read |
+| Generation of Animals III.2, III.5 (Platt) | 752a9, 755a36 | 752a10, 755b1 | not read |
+| Parts of Animals III.11 (Ogle) | 673a32 | 673b4 | new paragraph at 673a32, no number seen |
+| History of Animals VIII.12 (Thompson) | 596b19 | 596b20 | not read |
+| Magna Moralia II.9 (Stock) | 1207b19 | 1207b20 | not read |
+| On Youth 4 (Ross) | 469a27 | 469a23 | new paragraph with ours |
+| On Sense 2 (Beare) | 437a19 | 437a18 | new paragraph with ours |
+| Metaphysics XII.2 (Ross) | 1069b7 | 1069b3 | 1069b7, with ours |
+| Economics II.2 (Forster) | 1346a32 | 1346a25 | no number seen at either |
+| Topics V.7 (Pickard-Cambridge) | 136b15 | 136b33 | new paragraph at both |
+| Topics VI.12 (Pickard-Cambridge) | 149a29 | 149a38 | with ours |
+
+In most of them the translator ends the chapter with the summary sentence ("So much then about ...") that opens ours. Where two
+or more translations have settled places, only Ethics VI.2 disagrees in all of them; it waits for John.

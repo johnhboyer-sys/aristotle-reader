@@ -26,6 +26,10 @@ bekker_range:
 chapters:
   source: grc_tei
   grc_tei: "tlg0086.tlg012.1st1K-grc1.xml"
+  # Openings the division file misprints, or prints without their first words;
+  # each checked on the page scans of Bekker's Berlin edition (1831).
+  starts:
+    - { book: 1, n: 21, bekker: "729a34" }
 
 english:
   primary:

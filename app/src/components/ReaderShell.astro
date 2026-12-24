@@ -275,20 +275,15 @@ const intro =
 </div>
 </div>
 
-<script>
-  // A saved link that names a line now in another book goes to that book.
-  import { fetchColumns } from '@shared/lib/data';
-  import { movedTo } from '../lib/moved-line';
-  const [, prefix, work, book] = /^(.*)\/([^/]+)\/book\/(\d+)\/?$/.exec(location.pathname) ?? [];
+{workId === 'Rhet' && <script>
+  // Old links to the Rhetoric can name a line that has moved to the next book. The
+  // code that sends them on loads only when the linked line is not on this page.
   const cite = new URLSearchParams(location.search).get('loc') ?? location.hash.slice(1);
   const [, column, line] = /^(\d+[ab]):?(\w*)$/.exec(cite) ?? [];
-  if (work && column && !document.getElementById(line ? `L${column}-${line}` : `col-${column}`)) {
-    fetchColumns(work).then((columns) => {
-      const to = movedTo(Number(book), cite, columns);
-      if (to) location.replace(`${prefix}/${work}/book/${to}${location.search}${location.hash}`);
-    }).catch(() => {});
+  if (column && !document.getElementById(line ? `L${column}-${line}` : `col-${column}`)) {
+    import('../lib/moved-line').then(({ followMovedLine }) => followMovedLine(cite)).catch(() => {});
   }
-</script>
+</script>}
 
 <script>
   // Contents drawer, the Book menu, Help, and the head's one-row fit. The

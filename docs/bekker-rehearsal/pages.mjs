@@ -22,6 +22,7 @@ export const PLACES = [
   ['EE', 4, '1241a', 1, 'chapter opens on the column start'],
   ['EN', 3, '1116a', 15, 'Ross beside Ostwald', ['ross', 'ostwald']],
   ['EN', 6, '1139a', 20, 'after VI.2 opens; Ostwald beside Peters', ['ostwald', 'peters']],
+  ['EN', 5, '1129a', 5, 'Rackham, whose book V opens on its first word now; beside Ross', ['ross', 'rackham']],
   ['DA', 2, '424b', 1, 'Smith beside Wallace, now with his own column starts', ['smith', 'wallace']],
   ['Prob', 1, '861a', 1, 'I.15 opens on the column start'],
   ['Rhet', 2, '1377b', 20, 'book II opens in mid column; Freese beside Roberts', ['freese', 'roberts']],

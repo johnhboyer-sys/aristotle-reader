@@ -15,7 +15,7 @@ from pathlib import Path
 import yaml
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = ['pipeline', str(HERE)]
-from aristotle_pipeline import config, stage1_archive, stage1_ostwald
+from aristotle_pipeline import config, stage1_archive, stage1_english, stage1_ostwald
 
 WORD = re.compile(r"[A-Za-z’'-]+")
 flat = lambda s: re.sub(r'\s+', ' ', str(s)).strip()
@@ -38,12 +38,27 @@ def load_config(only=None, vi2=False):
 def slot(manifest, path):
     node = manifest['english']
     for k in path.split('.'):
-        node = node[int(k)] if isinstance(node, list) else node[k]
+        node = node[int(k)] if isinstance(node, list) else node.get(k, {})
     return node
 
 
 def prose_of(f, base=None):
     """{(book, chapter): text} as the build reads it, from the working tree or, with base, from that commit."""
+    if f.get('perseus'):                                      # no repair touches these texts
+        if f['dir'] not in _PERSEUS:
+            m = config.Manifest.for_work(f['work'], public=True)
+            books, heads = {}, {}
+            for c in stage1_english.parse_english(m.perseus_eng(), m)['chunks']:
+                base = len(books[c['book']]) + 1 if books.get(c['book']) else 0
+                books[c['book']] = f"{books[c['book']]} {c['text']}" if base else c['text']
+                heads.setdefault(c['book'], []).extend((base + x['offset'], int(x['n'])) for x in c['markers'] if x['kind'] == 'section')
+            out = {}
+            for b, text in books.items():
+                at = sorted(heads[b])
+                for j, (off, n) in enumerate(at):
+                    out[b, n] = text[0 if j == 0 else off:at[j + 1][0] if j + 1 < len(at) else len(text)]
+            _PERSEUS[f['dir']] = out
+        return _PERSEUS[f['dir']]
     man = Path('manifests', f['manifest'])
     cfg = slot(yaml.safe_load(man.read_text(encoding='utf-8')), f['slot'])
     keep = stage1_archive.SOURCES_DIR
@@ -64,7 +79,7 @@ def prose_of(f, base=None):
         stage1_archive.SOURCES_DIR = keep
 
 
-_INDEX, _OPS, _WORDS = {}, {}, {}
+_INDEX, _OPS, _WORDS, _PERSEUS = {}, {}, {}, {}
 
 
 def _indexed(prose):
@@ -189,7 +204,7 @@ def build_file(f, doc, choose=None):
     for n, flag in (f.get('replace') or {}).items():          # an entry that must also open its column
         next(r for r in rows if r['bekker'] == str(n))[flag] = True
     old, new, notes, bad = prose_of(f, doc['text_before']), prose_of(f), [], []
-    result, primary = result_of(f), f['slot'] == 'primary'
+    result, primary = result_of(f), f['slot'] == 'primary' and not f.get('perseus')
     if choose:
         notes += choose(f, rows, old, result)
     for r in rows:
@@ -251,6 +266,13 @@ def edit_manifest(f):
         p = Path('manifests', name)
         text = p.read_text(encoding='utf-8')
         cfg = slot(yaml.safe_load(text), f['slot'])
+        if f.get('perseus'):
+            if cfg != (want := {'id': f['id'], 'anchors': f"{f['dir']}/anchors.yaml", 'anchor_cuts': True}):
+                assert not cfg and text.count('\nenglish:\n') == 1, name
+                text = text.replace('\nenglish:\n', f'\nenglish:\n  primary: {{ id: {f["id"]}, anchors: "{f["dir"]}/anchors.yaml", anchor_cuts: true }}\n')
+                assert slot(yaml.safe_load(text), 'primary') == want
+                p.write_text(text, encoding='utf-8')
+            continue
         lines = text.split('\n')
         at = next(i for i, l in enumerate(lines) if re.match(r'\s+dir:\s*"?%s"?\s*(#.*)?$' % re.escape(f['dir']), l))
         pad = re.match(r'\s*', lines[at]).group()
@@ -309,5 +331,6 @@ if __name__ == '__main__':
     print(sum(len(r) for _, r in done), 'entries in', len(done), 'files')
     if not a.check:
         for f, rows in done:
+            Path('sources', f['dir']).mkdir(exist_ok=True)
             Path('sources', f['dir'], 'anchors.yaml').write_text(write_rows(f, rows), encoding='utf-8')
             edit_manifest(f)

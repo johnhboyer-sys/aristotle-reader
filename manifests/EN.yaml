@@ -40,6 +40,7 @@ chapters:
 # milestones, so the aligner maps it onto the spine via the Bekker-milestoned
 # Rackham primary as reference; this block tells the pipeline where to read it.
 english:
+  primary: { id: rackham, anchors: "en-rackham/anchors.yaml", anchor_cuts: true }
   secondary:
     id: ross
     name: "W. D. Ross (Oxford, 1925)"
