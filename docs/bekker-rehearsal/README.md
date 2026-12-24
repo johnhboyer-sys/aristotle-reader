@@ -4,12 +4,12 @@
 
 **This is the full version:** all 59 translations, with `claude/ross-moved-lines` (e4124e05) in, and with 76 chapter breaks put right first, as John asked on 24 December: `docs/english-sweep/chapter-breaks/APPLIED.md`.
 
-**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,349 move, 17,259 of them by more than two words; 159 are new. 222 of them wait for John and stay at today's place, but for six.
+**What the branch puts on the site:** 34,028 numbers in 59 translations. 22,346 move, 17,256 of them by more than two words; 159 are new. 222 of them wait for John and stay at today's place, but for six.
 
 | | |
 |---|---|
 | Placed by John's ruling on R4, provisional | 244 |
-| Placed by John himself, line by line, on 24 December | 32 |
+| Placed by John himself, line by line, on 24 December | 36 |
 | Still waiting on R4; on R5 | 12; 179 |
 
 **It needs no other branch merged first,** and it brings `claude/ross-moved-lines` with it. If that branch is merged before this one, merge main in here and build again.
@@ -25,7 +25,7 @@
 | R5 | 179 | at today's place; 3 can't |
 | Open, from the audit's `LIST.md` (34, with 3 in Taylor's Categories) | 31 | at today's place; 3 can't |
 
-- **John's own places** are in `johns-places.yaml`, and outrank every rule: thirty lines he tapped in Wallace, Joachim and Webster, and two chapter openings. 17 stood there already; 15 moved. Twenty of them were on this list and are off it.
+- **John's own places** are in `johns-places.yaml`, and outrank every rule: 34 lines he tapped in Wallace, Joachim and Webster, and two chapter openings. 18 stood there already; 18 moved. Twenty of them were on this list and are off it.
 - **Where a Meteorology chapter opens with words that aren't in its first Greek line,** the number goes on the chapter's first word (John). That moved 354b1 and 388a10. Every other chapter of the work had its number there already.
 - **R4 is settled for now.** John ruled on it on 2026-12-24, with the words "Basically yes" and "Best we have so far that is". 254 numbers went in by it, marked "R4, provisional"; the wording, the measure and the close calls are in `r4/README.md`. Ten of them are among his own places now. The 12 couldn't be settled.
 - **R5 is open.** John, the same day: "I don't know on this. It depends doesn't it". Its numbers don't move.
