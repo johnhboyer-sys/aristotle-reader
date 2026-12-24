@@ -12,8 +12,11 @@
 # chapter-anchors cleanly as a Tier 0 secondary (no anchors file; chapters pinned
 # to the Greek spine, within-chapter gutter interpolated).
 #
-# Book boundaries are the canonical Bekker ranges, derived from the TLG line
-# sequence cut at the grc TEI book-div starts (Stage 2 validates them).
+# Books II and III open mid-column, at 1377b16 (Ἐκ τίνων μὲν οὖν) and 1403b6
+# (Ἐπειδὴ τρία ἐστίν). The grc TEI's book divs give the LINE there but no page, so
+# the first PAGE milestone inside each div is the next column (1378a, 1404a); read
+# as the boundary, that once left the opening of II.1 and III.1 in the book before,
+# and Freese's English for it nowhere. test_rhet_book_starts.py holds both.
 
 work:
   id: Rhet
@@ -51,24 +54,9 @@ english:
     chapter_marker: part
 
 books:
-  - { n: 1, start: "1354a1",  end: "1378a15" }
-  - { n: 2, start: "1378a16", end: "1404a5" }
-  - { n: 3, start: "1404a6",  end: "1420a8" }
-
-# TLG line-numbering gaps (the Greek is continuous across them — verified).
-expected_line_gaps:
-  - { column: "1377b", after: 12, next: 16 }
-  - { column: "1403b", after: 3,  next: 6 }
-
-# Freese's TEI places the book I/II and II/III divisions one column earlier than
-# the Greek (at 1377b and 1403b vs the Bekker 1378a16 / 1404a6), so each boundary
-# leaves an unpaired Greek segment and an unpaired English chunk. Surfaced but
-# tolerated; the reader carries the English from the adjacent column.
-alignment_allow_unmatched:
-  - "1:1378a"
-  - "2:1377b"
-  - "2:1404a"
-  - "3:1403b"
+  - { n: 1, start: "1354a1",  end: "1377b12" }
+  - { n: 2, start: "1377b16", end: "1403b3" }
+  - { n: 3, start: "1403b6",  end: "1420a8" }
 
 # Names frequent enough in the Rhetoric to anchor a cross-language spot check
 # (Stage 2). Greek is matched diacritic-stripped/lowercased. Socrates/Homer are
