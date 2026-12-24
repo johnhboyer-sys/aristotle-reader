@@ -196,6 +196,8 @@ def chooser(path):
                 if take == 'audit' or rule.endswith('?'):
                     continue
                 to = find(f, prose, result[n], a if take == 'rule' else b)
+            if to and (m := re.search(r'(?:\b[A-Za-z]\.)+$', prose[to[0]][:to[1]])):
+                to = (to[0], m.start())                               # never inside "e.g."
             if to is None:
                 notes.append(f"  {n}: KEPT, the {take}'s word was not found")
             elif before[j] is None:                                    # nothing to hold it against
