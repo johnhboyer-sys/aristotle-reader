@@ -41,6 +41,7 @@ english:
     name: "J. Solomon (Oxford, 1915)"
     model: archive
     dir: "dvv-solomon"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "dvv-solomon/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

@@ -47,6 +47,7 @@ english:
     name: "A. J. Jenkinson (Oxford, 1928)"
     model: archive
     dir: "apr-jenkinson"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
     # Real per-line Bekker ticks for Jenkinson, from the gloss/verifier aligner

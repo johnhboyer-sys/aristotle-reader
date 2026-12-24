@@ -39,13 +39,13 @@ def test_no_commentary():
 
 
 def test_every_margin_anchor_is_found_once():
-    # anchors.yaml is Joachim's margin numbers, read from the scan; a phrase that
+    # anchors.yaml is the audit's numbers (docs/bekker-rehearsal); a phrase that
     # stops matching after an edit to the source silently loses its real tick
     # (or, for a {column}1 entry, its column break).
     text = re.sub(r"\s+", " ", _text())
     entries = yaml.safe_load(
         (ROOT / "sources" / "lin-joachim" / "anchors.yaml").read_text(encoding="utf-8"))
-    assert len(entries) == 80
+    assert len(entries) == 112
     for e in entries:
         assert text.count(e["at"]) == 1, e["bekker"]
     # In the text they run in citation order (a swapped bekker value breaks it).

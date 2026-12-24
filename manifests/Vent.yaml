@@ -24,6 +24,7 @@ english:
     name: "E. S. Forster (Oxford, 1913)"
     model: archive
     dir: "vent-forster"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "vent-forster/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

@@ -797,13 +797,7 @@ def _validate_english_bekker(
 # Primary translations whose numbers already ran back when the order check
 # below was added (2026-12). Each is a misplaced anchor or a move nobody has
 # declared; take a line out when its place is settled.
-KNOWN_BACK = {
-    ("APr", "2:56a"),
-    ("APr", "2:70a"),
-    ("Int", "1:19b"),
-    ("Int", "1:21b"),
-    ("Int", "1:22b"),
-}
+KNOWN_BACK: set[tuple[str, str]] = set()
 
 
 def _validate_printed_order(manifest: WorkManifest, file_name: str, segment: dict[str, Any],

@@ -24,6 +24,7 @@ english:
     name: "L. D. Dowdall (Oxford, 1909)"
     model: archive
     dir: "mirab-dowdall"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "mirab-dowdall/anchors.yaml"   # gloss-aligned Bekker ticks (batch runner, 2026-10-25)

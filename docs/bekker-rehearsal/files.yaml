@@ -7,11 +7,11 @@ commits:
   metaphysics: 1af4efcf
   physics-caelo: 42093b0b
   politics: 6040c170
-  wallace-gc-mete: 1d42d1b6
-  ethics: 02c7e60f
+  wallace-gc-mete: e643a685
+  ethics: 8dae863a
   rhetoric: 5da3b13f
-  pa-parva: eea9f141
-  ga-ha: 13c92845
+  pa-parva: df26c79b
+  ga-ha: 88b4cf43
 
 files:
   - { work: Meta, dir: meta-ross, branch: metaphysics, manifest: Meta-public.yaml, slot: primary, path: docs/english-sweep/meta-ross/bekker-audit/anchors-proposed.yaml }
@@ -99,3 +99,20 @@ files:
     by_hand: { 620b10: "In marine creatures, also, one" }     # the first of the two copies was cut; the sentence starts the same
     moved_lines: [ { column: "511b", from: 1, to: 1, into: "511a" } ]     # HA/moved-lines.yaml
   - { work: Prob, dir: prob-forster, branch: ga-ha, manifest: Prob.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Prob/anchors-proposed.yaml, replace: { 861a1: cut } }     # the English opens I.15 here, the Greek in 860b; the audit's file lacks the mark
+  - { work: APr, dir: apr-jenkinson, branch: wallace-gc-mete, manifest: APr.yaml, slot: primary, path: docs/english-sweep/bekker-audit-organon/APr/anchors-proposed.yaml }
+  - { work: APo, dir: apo-mure, branch: wallace-gc-mete, manifest: APo.yaml, slot: primary, path: docs/english-sweep/bekker-audit-organon/APo/anchors-proposed.yaml }
+  - { work: Int, dir: int-edghill, branch: wallace-gc-mete, manifest: Int-public.yaml, also_manifests: [Int.yaml], slot: primary, path: docs/english-sweep/bekker-audit-organon/Int/anchors-proposed.yaml }
+  - { work: Cat, dir: cat-edghill, branch: wallace-gc-mete, manifest: Cat-public.yaml, also_manifests: [Cat.yaml], slot: primary, path: docs/english-sweep/bekker-audit-organon/Cat/anchors-proposed.yaml }
+  - { work: RhetAl, dir: rhetal-forster, branch: ga-ha, manifest: RhetAl.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/RhetAl/anchors-proposed.yaml }
+  - { work: Oec, dir: oec-forster, branch: ga-ha, manifest: Oec.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Oec/anchors-proposed.yaml }
+  - { work: Mech, dir: mech-forster, branch: ga-ha, manifest: Mech.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Mech/anchors-proposed.yaml }
+  - { work: Phgn, dir: phgn-loveday-forster, branch: ga-ha, manifest: Phgn.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Phgn/anchors-proposed.yaml }
+  - { work: Mirab, dir: mirab-dowdall, branch: ga-ha, manifest: Mirab.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Mirab/anchors-proposed.yaml, replace: { 833a1: cut } }
+  - { work: Plant, dir: plant-forster, branch: ga-ha, manifest: Plant.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Plant/anchors-proposed.yaml, moved_lines: [ { column: "827a", from: 10, to: 11, before: 3 } ] }
+  - { work: VV, dir: dvv-solomon, branch: ga-ha, manifest: VV.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/VV/anchors-proposed.yaml }
+  - { work: MXG, dir: mxg-loveday-forster, branch: ga-ha, manifest: MXG.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/MXG/anchors-proposed.yaml }
+  - { work: Col, dir: col-loveday-forster, branch: ga-ha, manifest: Col.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Col/anchors-proposed.yaml }
+  - { work: Aud, dir: aud-loveday-forster, branch: ga-ha, manifest: Aud.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Aud/anchors-proposed.yaml }
+  - { work: Lin, dir: lin-joachim, branch: ga-ha, manifest: Lin.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Lin/anchors-proposed.yaml }
+  - { work: Spir, dir: spir-dobson, branch: ga-ha, manifest: Spir.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Spir/anchors-proposed.yaml }
+  - { work: Vent, dir: vent-forster, branch: ga-ha, manifest: Vent.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Vent/anchors-proposed.yaml }

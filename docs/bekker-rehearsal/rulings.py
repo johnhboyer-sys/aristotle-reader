@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 sys.path[:0] = ['pipeline', str(HERE)]
 import apply as A
 
-RULES = ('R3', 'R4', 'R5', 'R6')
+PIECES = ('gc-joachim', 'mete-webster', 'apr-jenkinson', 'apo-mure', 'int-edghill', 'cat-edghill')      # word numbers that part a dash
 CHECK = 'docs/english-sweep/bekker-second-model-check/moves'
 POL = 'docs/english-sweep/pol-bekker-audit/r4-waiting-ellis.json'
 
@@ -40,6 +40,9 @@ def from_row(f, r):
         if not fam or r['rules_word'] is None or r['readers_better'] is None:
             return None
         return fam[0], (r['rules_word'], None), (r['readers_better'], None)
+    if 'rule_word' in r:                                                # the Organon: its own two words, by name
+        a, b = r['rule_word'], r['reader_word']
+        return (fam[0], (a['i'], a.get('w')), (b['i'], b.get('w'))) if fam and a and b else None
     if r.get('both'):
         x = r['both']
         return x['rule'], (x['rule_word']['i'], x['rule_word']['w']), (x['other_word']['i'], x['other_word']['w'])
@@ -81,7 +84,7 @@ def both_words(f, result):
             recorded.append((x['n'], 'R4', x['rule4'][:2], x['settled'][:2]))
     # the second readings covered one translation of a work: these
     if f['dir'] in ('meta-ross', 'phys-hardie', 'cael-stocks', 'da-wallace', 'gc-joachim', 'mete-webster', 'rhet-roberts',
-                    'pol-jowett') or f['branch'] == 'pa-parva':
+                'pol-jowett') or f['branch'] == 'pa-parva':
         here = f"{CHECK}/{f['work']}.json"
         pin = doc['commits']['pa-parva']
         listed = A.git('ls-tree', '--name-only', pin, here).strip()          # two short works had none to read
@@ -117,7 +120,7 @@ def find(f, prose, row, word):
             return at[0]
     place = None if f['dir'] == 'meta-ross' else A.by_word(f, prose, row, i)
     if not w:
-        return place if f['dir'] not in ('meta-ross', 'gc-joachim', 'mete-webster') else by_piece(f, prose, row, i)
+        return place if f['dir'] not in ('meta-ross', *PIECES) else by_piece(f, prose, row, i)
     want = norm(w)
     if place and norm(prose[place[0]][place[1]:place[1] + 200])[:1] == want[:1]:
         return place                                                   # the first word: Greek between is counted by neither
@@ -176,7 +179,7 @@ def chooser(path):
                 if len(A.places(prose, v['at'])) != 1:
                     sys.exit(f"{key}: {v['at']!r} is not found once in {f['dir']}")
                 both[n] = ('tap', None, None, v['at'])
-        place = [(A.places(prose, r['at']) or [None]) for r in rows]
+        place = [A.places(prose, r['at']) for r in rows]
         place = [p[0] if len(p) == 1 else A.by_word(f, prose, result[r['bekker']]) if r['bekker'] in result else None
                  for p, r in zip(place, rows)]
         before, changed = list(place), {}
@@ -193,6 +196,8 @@ def chooser(path):
                 to = find(f, prose, result[n], a if take == 'rule' else b)
             if to is None:
                 notes.append(f"  {n}: KEPT, the {take}'s word was not found")
+            elif before[j] is None:                                    # nothing to hold it against
+                notes.append(f"  {n}: KEPT, its place in the audit's file was not found")
             elif to != place[j]:
                 changed[j], place[j] = (n, rule, take), to
         # a word that would cross or meet its neighbour's is not taken
@@ -201,7 +206,7 @@ def chooser(path):
             again = False
             for j in list(changed):
                 # the nearest numbers on either side, three deep: a moved line stands before the one it follows in the file
-                near = [x for x in range(max(0, j - 3), min(len(rows), j + 4)) if x != j and place[x] and before[x]]
+                near = [x for x in range(max(0, j - 3), min(len(rows), j + 4)) if x != j and place[x] and before[x] and before[j]]
                 bad = any((before[x] < before[j]) != (place[x] < place[j]) or place[x] == place[j] != before[x] for x in near)
                 if bad:
                     n, rule, take = changed.pop(j)
