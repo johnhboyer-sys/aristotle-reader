@@ -1,0 +1,927 @@
+[
+{
+"n": "608a11",
+"i": 0,
+"w": "Of the animals that",
+"rule": "R1",
+"why": "ἤθη τῶν ζῴων ... opens the sentence",
+"free": false,
+"objection": null
+},
+{
+"n": "608a15",
+"i": 42,
+"w": "to cunning or simplicity",
+"rule": "R1",
+"why": "περί τε φρόνησιν = to cunning; 'the passions' is a14",
+"free": false,
+"objection": null
+},
+{
+"n": "608a20",
+"i": 97,
+"w": "such as can differentiate",
+"rule": "R1",
+"why": "ἀλλ' ὅσα = such as",
+"free": false,
+"objection": null
+},
+{
+"n": "608a25",
+"i": 157,
+"w": "In the case of",
+"rule": "R6",
+"why": "R1 at 'the female' (τῶν θηλειῶν); clause opener 'In the case of these latter' is supplied, rest is this line's",
+"free": false,
+"objection": null
+},
+{
+"n": "608a30",
+"i": 222,
+"w": "elsewhere; but the sheep-dogs",
+"rule": "R2",
+"why": "ἄλλοις = elsewhere; 'as those' renders a29's πρὸς τὸ παρὰ τοῖς",
+"free": false,
+"objection": null
+},
+{
+"n": "608a35",
+"i": 295,
+"w": "the superiority in courage",
+"rule": "R1",
+"why": "ἀνδρειοτέρα = superiority in courage; R7: own 5, earlier 3 (with the female): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "608b1",
+"i": 313,
+"w": "than the male, is",
+"rule": "R3",
+"why": "A=303 B=350, 7/33 of 48 = 10",
+"free": false,
+"objection": {
+"i": 310,
+"w": "softer in disposition than",
+"why": "μαλακώτερα = softer; 313 sits inside the phrase"
+}
+},
+{
+"n": "608b5",
+"i": 357,
+"w": "are more or less",
+"rule": "R1",
+"why": "ἐστιν ἐν πᾶσιν ὡς εἰπεῖν = are more or less visible everywhere",
+"free": false,
+"objection": null
+},
+{
+"n": "608b10",
+"i": 429,
+"w": "more querulous, more apt",
+"rule": "R1",
+"why": "μεμψιμοιρότερον = more querulous",
+"free": false,
+"objection": null
+},
+{
+"n": "608b15",
+"i": 483,
+"w": "a smaller quantity of",
+"rule": "R1",
+"why": "ἐλάττονος = a smaller quantity; R7: own 3, earlier 2 (of nutriment): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "608b20",
+"i": 550,
+"w": "dwell in the same",
+"rule": "R1",
+"why": "τοὺς αὐτούς τε κατέχει τόπους = dwell in the same localities",
+"free": false,
+"objection": null
+},
+{
+"n": "608b25",
+"i": 611,
+"w": "and their young do",
+"rule": "R1",
+"why": "καὶ τὰ σκυμνία = and their young",
+"free": false,
+"objection": null
+},
+{
+"n": "608b30",
+"i": 688,
+"w": "if there were no",
+"rule": "R1",
+"why": "εἰ ἀφθονία τροφῆς εἴη = if there were no lack",
+"free": false,
+"objection": null
+},
+{
+"n": "608b35",
+"i": 748,
+"w": "the very fiercest creatures",
+"rule": "R1",
+"why": "αὐτὰ τὰ ἀγριώτατα; R5 not met; R7: own 4, earlier 3 (live peaceably together): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "609a1",
+"i": 761,
+"w": "by kindness, and in",
+"rule": "R3",
+"why": "A=755 B=778, 5/20 of 24 = 6; 'and in some places' (763) only 2 off",
+"free": false,
+"objection": null
+},
+{
+"n": "609a5",
+"i": 797,
+"w": "the eagle lives on",
+"rule": "R1",
+"why": "ὁ ἀετός = the eagle; R7: own 2, earlier 2 (lives on): tie, stays",
+"free": false,
+"objection": null
+},
+{
+"n": "609a10",
+"i": 866,
+"w": "preys upon the owl's",
+"rule": "R7",
+"why": "R2 at 'day'; own 1 (day), earlier 4 (the crow at midday): moves",
+"free": false,
+"objection": null
+},
+{
+"n": "609a15",
+"i": 927,
+"w": "'admiring him'-buffet him and pluck",
+"rule": "R2",
+"why": "θαυμάζειν = 'admiring him'",
+"free": false,
+"objection": null
+},
+{
+"n": "609a20",
+"i": 1003,
+"w": "and the libyus; and",
+"rule": "R1",
+"why": "καὶ λιβυός = and the libyus",
+"free": false,
+"objection": null
+},
+{
+"n": "609a25",
+"i": 1088,
+"w": "for the buzzard preys",
+"rule": "R1",
+"why": "κατεσθίει γὰρ ὁ τριόρχης = for the buzzard preys",
+"free": false,
+"objection": null
+},
+{
+"n": "609a30",
+"i": 1152,
+"w": "the former preys upon",
+"rule": "R1",
+"why": "ὁ ἀσκαλαβώτης = the former; R7: own 2, earlier 2 (preys upon): tie, stays",
+"free": false,
+"objection": null
+},
+{
+"n": "609a35",
+"i": 1237,
+"w": "to avenge this wrong",
+"rule": "R1",
+"why": "διὰ τὴν βλάβην ταύτην = to avenge this wrong",
+"free": false,
+"objection": null
+},
+{
+"n": "609b1",
+"i": 1249,
+"w": "sore places. The wolf",
+"rule": "R3",
+"why": "A=1234 B=1250, 10/11 of 17 = 15; αὐτοῦ = his (1248), 1 off",
+"free": false,
+"objection": null
+},
+{
+"n": "609b5",
+"i": 1298,
+"w": "maims the animal. And",
+"rule": "R2",
+"why": "ἕλκη ποιεῖ κόπτων = maims; renders both lines",
+"free": false,
+"objection": null
+},
+{
+"n": "609b10",
+"i": 1367,
+"w": "and the oriole (of",
+"rule": "R1",
+"why": "καὶ χλωρίωνι = and the oriole",
+"free": false,
+"objection": null
+},
+{
+"n": "609b15",
+"i": 1453,
+"w": "and the horse will",
+"rule": "R1",
+"why": "ἐξελαύνει γὰρ ὁ ἵππος = and the horse will drive",
+"free": false,
+"objection": null
+},
+{
+"n": "609b20",
+"i": 1531,
+"w": "The ass is at",
+"rule": "R1",
+"why": "ὄνος πολέμιος = The ass is at enmity",
+"free": false,
+"objection": null
+},
+{
+"n": "609b25",
+"i": 1605,
+"w": "it lays its eggs",
+"rule": "R7",
+"why": "R1 at 'during the union' (ὀχεύων); own 3, earlier 9 (and it is said drips blood from its eyes): moves",
+"free": false,
+"objection": null
+},
+{
+"n": "609b30",
+"i": 1672,
+"w": "they live on the",
+"rule": "R2",
+"why": "αὐτῶν ζῶσιν = they live ... same; 'for' is b29's γὰρ; R7: own 3 (they live the), earlier 1 (on): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "609b35",
+"i": 1748,
+"w": "mutual enemies, as being",
+"rule": "R2",
+"why": "σφίσιν αὐτοῖς = mutual; R7: own 1, earlier 1 (enemies): tie, stays",
+"free": false,
+"objection": null
+},
+{
+"n": "610a1",
+"i": 1759,
+"w": "fights with the eagle",
+"rule": "R3",
+"why": "A=1757 B=1770, 1/7 of 14 = 2; 'The vulture' (1757) only 2 off",
+"free": false,
+"objection": null
+},
+{
+"n": "610a5",
+"i": 1832,
+"w": "are enemies; for the",
+"rule": "R2",
+"why": "πολέμιοι = are enemies",
+"free": false,
+"objection": null
+},
+{
+"n": "610a10",
+"i": 1907,
+"w": "lives on the banks",
+"rule": "R1",
+"why": "παρὰ ποταμὸν οἰκεῖ = lives on the banks of rivers",
+"free": false,
+"objection": null
+},
+{
+"n": "610a15",
+"i": 1977,
+"w": "Elephants fight fiercely with",
+"rule": "R1",
+"why": "Μάχονται δὲ καὶ ἐλέφαντες",
+"free": false,
+"objection": null
+},
+{
+"n": "610a20",
+"i": 2028,
+"w": "irrespective of sex; the",
+"rule": "R1",
+"why": "καὶ ταῖς θηλείαις folded into 'irrespective of sex' with a19's τοῖς ἄρρεσι",
+"free": false,
+"objection": null
+},
+{
+"n": "610a25",
+"i": 2088,
+"w": "the elephant in the",
+"rule": "R1",
+"why": "τῶν ἐλεφάντων τοιάδε = the elephant in the following way",
+"free": false,
+"objection": null
+},
+{
+"n": "610a30",
+"i": 2165,
+"w": "they are all tractable",
+"rule": "R7",
+"why": "R1 at 'the driver'; own 2 (the driver), earlier 4 (is on their back): moves",
+"free": false,
+"objection": null
+},
+{
+"n": "610b1",
+"i": 0,
+"w": "Of fishes, such as",
+"rule": "R3",
+"why": "s 0/16: sentence start",
+"free": false,
+"objection": null
+},
+{
+"n": "610b5",
+"i": 55,
+"w": "the horse-mackerel, the coracine",
+"rule": "R1",
+"why": "σαῦροι = the horse-mackerel",
+"free": false,
+"objection": null
+},
+{
+"n": "610b10",
+"i": 121,
+"w": "has been said, when",
+"rule": "R2",
+"why": "εἴρηται = has been said; 'as' is b9's ὥσπερ",
+"free": false,
+"objection": null
+},
+{
+"n": "610b15",
+"i": 178,
+"w": "The grey mullet is",
+"rule": "R1",
+"why": "οἱ κεστρεῖς = The grey mullet; R7: own 6, earlier 6 (is often found alive, lopped off): tie, stays",
+"free": false,
+"objection": null
+},
+{
+"n": "610b20",
+"i": 0,
+"w": "The characters of animals",
+"rule": "R1",
+"why": "Τὰ δ' ἤθη τῶν ζῴων",
+"free": false,
+"objection": null
+},
+{
+"n": "610b25",
+"i": 54,
+"w": "oftentimes in stormy weather",
+"rule": "R1",
+"why": "καὶ πολλάκις χειμῶνος = oftentimes in stormy weather",
+"free": false,
+"objection": null
+},
+{
+"n": "610b30",
+"i": 116,
+"w": "hair-all the companion goats",
+"rule": "R2",
+"why": "θρίξ = hair (word fused with 'all' by the dash)",
+"free": false,
+"objection": null
+},
+{
+"n": "610b35",
+"i": 186,
+"w": "when a thunderstorm comes",
+"rule": "R1",
+"why": "βροντήσαντος = when a thunderstorm comes on; 'for if' is b34",
+"free": false,
+"objection": null
+},
+{
+"n": "611a1",
+"i": 202,
+"w": "it if it be",
+"rule": "R3",
+"why": "A=184 B=207, 9/12 of 24 = 18; ἐὰν τύχῃ κύουσα = if it be (203), 1 off",
+"free": false,
+"objection": null
+},
+{
+"n": "611a5",
+"i": 275,
+"w": "back to back.",
+"rule": "R1",
+"why": "ἀπεστραμμένας ἀπ' ἀλλήλων = back to back",
+"free": false,
+"objection": null
+},
+{
+"n": "611a10",
+"i": 35,
+"w": "When mares with their",
+"rule": "R1",
+"why": "Τῶν δ' ἵππων αἱ σύννομοι = When mares ... pasture together",
+"free": false,
+"objection": null
+},
+{
+"n": "611a15",
+"i": 0,
+"w": "Among wild quadrupeds the",
+"rule": "R1",
+"why": "Τῶν δ' ἀγρίων καὶ τετραπόδων",
+"free": false,
+"objection": null
+},
+{
+"n": "611a20",
+"i": 62,
+"w": "The mother takes its",
+"rule": "R6",
+"why": "R1 at 'takes' (ἄγει); 'The mother' supplied, clause is this line's",
+"free": false,
+"objection": null
+},
+{
+"n": "611a25",
+"i": 131,
+"w": "its fatness facilitates its",
+"rule": "R1",
+"why": "διὰ τὴν παχύτητα = its fatness; 'that' goes with a24's ὡς",
+"free": false,
+"objection": null
+},
+{
+"n": "611a30",
+"i": 198,
+"w": "because it possesses some",
+"rule": "R7",
+"why": "R1 at 'it' (αὐτὸ); own 1 (it), earlier 3 (out of sight): moves",
+"free": false,
+"objection": null
+},
+{
+"n": "611a35",
+"i": 265,
+"w": "in the fourth year",
+"rule": "R1",
+"why": "τῷ δὲ τετάρτῳ = in the fourth year",
+"free": false,
+"objection": null
+},
+{
+"n": "611b1",
+"i": 280,
+"w": "until the creature is",
+"rule": "R3",
+"why": "A=272 B=286, 5/9 of 15 = 8",
+"free": false,
+"objection": {
+"i": 275,
+"w": "go on increasing in",
+"why": "ἐπιδιδόασι = go on increasing; 'until' is μέχρι, mid-line"
+}
+},
+{
+"n": "611b5",
+"i": 339,
+"w": "they have ceased to",
+"rule": "R1",
+"why": "οὐκέτι φύουσιν = they have ceased to grow; R7: own 5, earlier 3 (the pointed tips; 'to their antlers' supplied): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "611b10",
+"i": 399,
+"w": "after shedding, they conceal",
+"rule": "R1",
+"why": "Ὅταν δ' ἀποβάλωσι = after shedding",
+"free": false,
+"objection": null
+},
+{
+"n": "611b15",
+"i": 460,
+"w": "to mature and dry",
+"rule": "R1",
+"why": "ἵν' ἐκπέψωσι καὶ ξηράνωσι",
+"free": false,
+"objection": null
+},
+{
+"n": "611b20",
+"i": 508,
+"w": "it having grown apparently",
+"rule": "R1",
+"why": "ἐμφύντα = it having grown; R7: own 8, earlier 8 (apparently; when the horns were young and tender): tie, stays",
+"free": false,
+"objection": null
+},
+{
+"n": "611b25",
+"i": 576,
+"w": "for the hind catches",
+"rule": "R6",
+"why": "R1 at 'before' (πρὸ); clause 'for the hind catches it' all this line's (γὰρ, αὐταὶ ἅπτονται)",
+"free": false,
+"objection": null
+},
+{
+"n": "611b30",
+"i": 656,
+"w": "the animal has its",
+"rule": "R1",
+"why": "τύχῃ ... ἔχουσα = the animal has; 'If' is b29's Ἐὰν, so no R6",
+"free": false,
+"objection": null
+},
+{
+"n": "611b32",
+"i": 0,
+"w": "When bears are running",
+"rule": "R1",
+"why": "Αἱ δ' ἄρκτοι ὅταν φεύγωσι",
+"free": false,
+"objection": null
+},
+{
+"n": "611b35",
+"i": 38,
+"w": "they at once take",
+"rule": "R1",
+"why": "πρῶτον ... ἐσθίουσιν = they at once take to eating",
+"free": false,
+"objection": null
+},
+{
+"n": "612a1",
+"i": 51,
+"w": "sticks of wood as",
+"rule": "R3",
+"why": "A=33 B=59, 13/19 of 27 = 18; 'and chew' (49) only 2 off",
+"free": false,
+"objection": null
+},
+{
+"n": "612a5",
+"i": 87,
+"w": "to have the property",
+"rule": "R1",
+"why": "ἐκβλητικὸν εἶναι = to have the property of ejecting",
+"free": false,
+"objection": null
+},
+{
+"n": "612a10",
+"i": 134,
+"w": "Hunters hang up human",
+"rule": "R1",
+"why": "κυνηγοὶ κρεμαννύουσιν = Hunters hang up",
+"free": false,
+"objection": null
+},
+{
+"n": "612a15",
+"i": 207,
+"w": "nearer and nearer, and",
+"rule": "R2",
+"why": "γὰρ ἐγγύς = nearer and nearer",
+"free": false,
+"objection": null
+},
+{
+"n": "612a20",
+"i": 273,
+"w": "rolling on the ground",
+"rule": "R1",
+"why": "καλινδοῦνται ἐν τῇ γῇ",
+"free": false,
+"objection": null
+},
+{
+"n": "612a25",
+"i": 343,
+"w": "marjoram; this action has",
+"rule": "R2",
+"why": "τὴν ὀρίγανον = marjoram",
+"free": false,
+"objection": null
+},
+{
+"n": "612a30",
+"i": 413,
+"w": "snake. The dragon, when",
+"rule": "R2",
+"why": "ὄφεσιν = snake; 'the' is a29's τοῖς",
+"free": false,
+"objection": null
+},
+{
+"n": "612a35",
+"i": 462,
+"w": "fighting with the snake",
+"rule": "R1",
+"why": "μάχηται τοῖς ὄφεσι",
+"free": false,
+"objection": null
+},
+{
+"n": "612b1",
+"i": 476,
+"w": "The weasel has a",
+"rule": "R3",
+"why": "s 0/9: sentence start",
+"free": false,
+"objection": null
+},
+{
+"n": "612b5",
+"i": 520,
+"w": "has been observed in",
+"rule": "R1",
+"why": "πολλαχοῦ τεθεωρῆσθαι = has been observed in many places",
+"free": false,
+"objection": null
+},
+{
+"n": "612b10",
+"i": 592,
+"w": "The polecat or marten",
+"rule": "R1",
+"why": "Ἡ δ' ἴκτις",
+"free": false,
+"objection": null
+},
+{
+"n": "612b15",
+"i": 651,
+"w": "like the cat. Its",
+"rule": "R2",
+"why": "ὥσπερ αἱ αἴλουροι",
+"free": false,
+"objection": null
+},
+{
+"n": "612b18",
+"i": 0,
+"w": "In a general way",
+"rule": "R1",
+"why": "Ὅλως",
+"free": false,
+"objection": null
+},
+{
+"n": "612b20",
+"i": 23,
+"w": "in small creatures than",
+"rule": "R1",
+"why": "ἐπὶ τῶν ἐλαττόνων = in small creatures; R6 fails as 'Pre-eminent' renders b21's ἀκρίβειαν",
+"free": false,
+"objection": {
+"i": 17,
+"w": "Pre-eminent intelligence will be",
+"why": "clause 'Pre-eminent intelligence will be seen' is mostly this line's (τῆς διανοίας, ἴδοι τις ἂν)"
+}
+},
+{
+"n": "612b25",
+"i": 73,
+"w": "in the dry dust",
+"rule": "R2",
+"why": "πρὸς τὴν κόνιν; R7: own 4, earlier 3 (with wet feathers): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "612b30",
+"i": 143,
+"w": "first the parents will",
+"rule": "R1",
+"why": "πρῶτον αὐταὶ ἐκβάλλουσιν; 'at' is b29's τὸ; R7: own 5, earlier 2 (of excrement): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "612b35",
+"i": 221,
+"w": "parturition in the female",
+"rule": "R1",
+"why": "ὠδῖνα = parturition; 'At the time of' is b34's περὶ τὴν",
+"free": false,
+"objection": null
+},
+{
+"n": "613a1",
+"i": 233,
+"w": "if the female is",
+"rule": "R3",
+"why": "s 0/15: sentence start",
+"free": false,
+"objection": null
+},
+{
+"n": "613a5",
+"i": 288,
+"w": "to take food. (When",
+"rule": "R2",
+"why": "πρὸς τὴν τροφήν = to take food",
+"free": false,
+"objection": null
+},
+{
+"n": "613a10",
+"i": 342,
+"w": "each other's nests, though",
+"rule": "R2",
+"why": "ἀλλήλων = each other's; R7: own 2, earlier 1 (nests): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "613a15",
+"i": 422,
+"w": "let no other come",
+"rule": "R1",
+"why": "ἄλλον οὐ προσίενται",
+"free": false,
+"objection": null
+},
+{
+"n": "613a20",
+"i": 476,
+"w": "their claws increase in",
+"rule": "R7",
+"why": "R1 at 'they' (αὐτῶν); own 1, earlier 2 (grow old): moves",
+"free": false,
+"objection": null
+},
+{
+"n": "613a25",
+"i": 526,
+"w": "Ring-doves and turtle-doves always",
+"rule": "R1",
+"why": "αἱ φάβες καὶ αἱ τρυγόνες; R7: own 4, earlier 3 (build their nests): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "613a30",
+"i": 591,
+"w": "pointing to the fact",
+"rule": "R1",
+"why": "ποιούμενοι σημεῖον ὅτι",
+"free": false,
+"objection": null
+},
+{
+"n": "613b1",
+"i": 642,
+"w": "amongst the young birds",
+"rule": "R3",
+"why": "A=634 B=658, 5/16 of 25 = 8; νέοις = the young birds (643), 1 off",
+"free": false,
+"objection": null
+},
+{
+"n": "613b5",
+"i": 679,
+"w": "and cold ones in",
+"rule": "R1",
+"why": "δὲ χειμῶνος ἐν τοῖς ψυχροῖς = and cold ones in winter",
+"free": false,
+"objection": null
+},
+{
+"n": "613b6",
+"i": 0,
+"w": "Birds of a heavy",
+"rule": "R1",
+"why": "Οἱ δὲ βαρεῖς τῶν ὀρνίθων",
+"free": false,
+"objection": null
+},
+{
+"n": "613b10",
+"i": 58,
+"w": "with thorns and sticks",
+"rule": "R1",
+"why": "ἄκανθάν τινα καὶ ὕλην = with thorns and sticks",
+"free": false,
+"objection": null
+},
+{
+"n": "613b15",
+"i": 104,
+"w": "and partridges, like barn-door",
+"rule": "R1",
+"why": "καὶ οἱ πέρδικες; R7: own 5, earlier 10 (when they go to rest ... wings) but only 2 own words (not, where) follow in next sentence: stays",
+"free": false,
+"objection": null
+},
+{
+"n": "613b20",
+"i": 195,
+"w": "every one of her",
+"rule": "R2",
+"why": "ἂν διαδράσῃ τῶν νεοττῶν ἕκαστος; 'until' is b19's ἕως",
+"free": false,
+"objection": null
+},
+{
+"n": "613b25",
+"i": 256,
+"w": "each with a hen",
+"rule": "R1",
+"why": "ἕκαστος = each, θηλείας = a hen; R7: own 1, earlier 1 (with): tie, stays",
+"free": false,
+"objection": null
+},
+{
+"n": "613b30",
+"i": 331,
+"w": "then to keep the",
+"rule": "R1",
+"why": "καὶ ὅπως σώζηται = then to keep intact",
+"free": false,
+"objection": null
+},
+{
+"n": "614a1",
+"i": 389,
+"w": "pack take to screaming",
+"rule": "R3",
+"why": "A=375 B=394, 7/10 of 20 = 14",
+"free": false,
+"objection": {
+"i": 393,
+"w": "and fighting; when thus",
+"why": "line opens καὶ μάχονται = and fighting; 389 is inside 'in a pack'"
+}
+},
+{
+"n": "614a5",
+"i": 440,
+"w": "this is so, not",
+"rule": "R1",
+"why": "Γίνεται δὲ τοῦτο οὐκ ἀεί",
+"free": false,
+"objection": null
+},
+{
+"n": "614a10",
+"i": 499,
+"w": "peck at their heads",
+"rule": "R1",
+"why": "καὶ ἐπικορρίζουσι = peck at their heads",
+"free": false,
+"objection": null
+},
+{
+"n": "614a15",
+"i": 564,
+"w": "and the leader of",
+"rule": "R1",
+"why": "δ' ὁ ἡγεμὼν = and the leader; R7: own 7, earlier 4 (give a counter one): stays",
+"free": false,
+"objection": null
+},
+{
+"n": "614a20",
+"i": 637,
+"w": "female, makes her keep",
+"rule": "R2",
+"why": "θήλειαν = female; 'the' is a19's τὴν",
+"free": false,
+"objection": null
+},
+{
+"n": "614a25",
+"i": 700,
+"w": "remain still, so as",
+"rule": "R1",
+"why": "ὑπομένει = remain still",
+"free": false,
+"objection": null
+},
+{
+"n": "614a30",
+"i": 761,
+"w": "and the general nasty",
+"rule": "R1",
+"why": "καὶ περὶ τὴν ἄλλην ... πανουργίαν; συμβαίνει has no English",
+"free": false,
+"objection": null
+}
+]

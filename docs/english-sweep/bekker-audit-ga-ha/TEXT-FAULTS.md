@@ -133,6 +133,9 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 611b23 | "crabs" | τοὺς ὀριγάνους | "marjoram" in the Greek |
 | HA 629b24-25 | "without hurting him" | ἐνοχλῇ δ' αὐτόν | "but annoys him" in the Greek; perhaps another reading |
 | HA 618b20 | "'heron-killer'" | νεβροφόνον | "fawn-killer" in the Greek; another reading or a slip |
+| HA 620b10 | "In marine creatures, also, one In marine creatures, also, one may observe" | ἔστι δὲ καὶ ἐν τοῖς θαλαττίοις ζῴοις | a phrase stands twice |
+| HA 622a29-30 | "this is not the case with the small and young octopus" | μετὰ τὴν γένεσιν | "after their birth" is not translated |
+| HA 624b32 | "it contains either bees only, or grubs only, or drones only" | οἷον ἅπαν μέλι ἢ νεοττοὺς ἢ κηφῆνας | "honey" for "bees" |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).

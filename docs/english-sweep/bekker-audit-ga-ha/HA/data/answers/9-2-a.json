@@ -1,0 +1,912 @@
+[
+ {
+  "n": "614a35",
+  "i": 2,
+  "w": "does not squat on",
+  "rule": "R1",
+  "why": "οὐ καθίζει = does not squat",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b1",
+  "i": 17,
+  "w": "out from under it",
+  "rule": "R3",
+  "why": "6/11 of words 8-23",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b5",
+  "i": 63,
+  "w": "tree its claws are",
+  "rule": "R4",
+  "why": "first words βελτίους τῶν κολοιῶν come after \"For secure hold\" (πρὸς τὴν ἀσφάλειαν); 5/17 of words 58-73",
+  "free": false,
+  "objection": {
+   "i": 66,
+   "w": "are better adapted than",
+   "why": "βελτίους = are better adapted, where the line really opens"
+  }
+ },
+ {
+  "n": "614b10",
+  "i": 114,
+  "w": "than a barn-door hen",
+  "rule": "R7",
+  "why": "R1 at \"is\" (ἐστιν); own 1 (is), earlier 3 (not much smaller): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b15",
+  "i": 174,
+  "w": "was seen to insert",
+  "rule": "R7",
+  "why": "R1 at \"A woodpecker once\" (τις ἤδη); own 3, earlier 4 (in course of domestication): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b18",
+  "i": 0,
+  "w": "Many indications of high",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b20",
+  "i": 22,
+  "w": "to command an extensive",
+  "rule": "R1",
+  "why": "πρὸς τὸ καθορᾶν = to command a view",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b25",
+  "i": 84,
+  "w": "standing first on one",
+  "rule": "R6",
+  "why": "ἑνὸς ποδὸς ἐναλλάξ = first on one leg; \"standing\" has no Greek and opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b30",
+  "i": 150,
+  "w": "they may pick the",
+  "rule": "R1",
+  "why": "ἐξαιροῦντες = they may pick out; own 3 (they may pick), earlier 2 (the flesh): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b31",
+  "i": 0,
+  "w": "Of wild birds the",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "614b35",
+  "i": 50,
+  "w": "Some of these birds",
+  "rule": "R1",
+  "why": "line opens the sentence; οἱ μὲν = Some",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615a1",
+  "i": 62,
+  "w": "as for instance the",
+  "rule": "R3",
+  "why": "10/17 of words 50-69",
+  "free": false,
+  "objection": {
+   "i": 59,
+   "w": "and on cliffs as",
+   "why": "καὶ πέτρας = and on cliffs is this line's and would be cut off"
+  }
+ },
+ {
+  "n": "615a5",
+  "i": 106,
+  "w": "it will never eat",
+  "rule": "R6",
+  "why": "τὴν καρδίαν = the heart; clause \"it will never eat\" is all this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615a10",
+  "i": 202,
+  "w": "the father of Bryson",
+  "rule": "R1",
+  "why": "ὁ Βρύσωνος πατήρ = the father of Bryson; own 6, earlier 1 (says): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615a15",
+  "i": 251,
+  "w": "Some birds live on",
+  "rule": "R1",
+  "why": "Ἔνιοι τῶν ὀρνίθων = Some birds",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615a20",
+  "i": 319,
+  "w": "and the story goes",
+  "rule": "R6",
+  "why": "R1 at \"the eagle\"; clause opens with φασί = the story goes that: own 4, earlier 3 (for this reason): moves back; R7 own 4, earlier 3: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615a25",
+  "i": 49,
+  "w": "as they naturally resort",
+  "rule": "R5",
+  "why": "στεγανόποδες ἅπαντες closes the sentence; 8 words of the line before follow (live near the sea or rivers or pools); next clause γάρ = as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615a30",
+  "i": 106,
+  "w": "it will keep under",
+  "rule": "R1",
+  "why": "μένει = it will keep under water",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615b1",
+  "i": 172,
+  "w": "the better of their",
+  "rule": "R3",
+  "why": "26/34 of words 131-184",
+  "free": false,
+  "objection": {
+   "i": 163,
+   "w": "attacks them they will",
+   "why": "ἄρξηται = attacks; ἀμυνόμενοι νικῶσιν = repel, get the better, all before the fraction's word or cut by it"
+  }
+ },
+ {
+  "n": "615b5",
+  "i": 224,
+  "w": "in mournful strains and",
+  "rule": "R1",
+  "why": "φωνῇ γοώδει = in mournful strains; singing is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615b10",
+  "i": 284,
+  "w": "Chalcis its name with",
+  "rule": "R1",
+  "why": "χαλκίδα = Chalcis",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615b15",
+  "i": 346,
+  "w": "by shepherds it lays",
+  "rule": "R1",
+  "why": "ὑπὸ τῶν νομέων = by shepherds",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615b20",
+  "i": 9,
+  "w": "one might almost say",
+  "rule": "R1",
+  "why": "ὡς εἰπεῖν = one might almost say",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615b25",
+  "i": 75,
+  "w": "a similar story of",
+  "rule": "R1",
+  "why": "ταὐτὸ τοῦτο = a similar story, μέροπας = bee-eater; Some tell is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615b30",
+  "i": 141,
+  "w": "of the wings are",
+  "rule": "R1",
+  "why": "τῶν πτερυγίων = of the wings",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616a1",
+  "i": 198,
+  "w": "nest out of the",
+  "rule": "R3",
+  "why": "18/36 of words 174-221",
+  "free": false,
+  "objection": {
+   "i": 193,
+   "w": "or five eggs builds",
+   "why": "ἢ πέντε = or five; the fraction falls inside \"its nest\""
+  }
+ },
+ {
+  "n": "616a5",
+  "i": 235,
+  "w": "nest of the penduline",
+  "rule": "R1",
+  "why": "νεοττιά = nest; The is ἡ of the line before; own 4 (nest, penduline tit, shows), earlier 3 (great mechanical skill): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616a10",
+  "i": 296,
+  "w": "on the slender top",
+  "rule": "R1",
+  "why": "καὶ ἐν τοῖς θαλλοῖς = on the slender top branches",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616a14",
+  "i": 0,
+  "w": "The halcyon is not",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616a15",
+  "i": 9,
+  "w": "Its colour is dark",
+  "rule": "R6",
+  "why": "χρῶμα = colour; clause opens \"Its\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616a20",
+  "i": 60,
+  "w": "is like sea-balls i",
+  "rule": "R1",
+  "why": "ἐστί = is, σφαίραις θαλαττίαις = sea-balls; own 1 (is), earlier 1 (like): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616a25",
+  "i": 113,
+  "w": "they are roofed over",
+  "rule": "R1",
+  "why": "κατάστεγοι = they are roofed over",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616a30",
+  "i": 191,
+  "w": "hollow channels are like",
+  "rule": "R1",
+  "why": "κοῖλα = hollow channels; the is Τὰ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616a35",
+  "i": 0,
+  "w": "The hoopoe usually constructs",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616b1",
+  "i": 9,
+  "w": "excrement It changes its",
+  "rule": "R3",
+  "why": "10/11 of words 0-9; κόπρου = excrement",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616b5",
+  "i": 53,
+  "w": "lay the largest number",
+  "rule": "R5",
+  "why": "four closing words (τὸν ἐν Λιβύῃ στρουθόν = the ostrich), then 10 or more words of the line before; 10/15 of words 41-58",
+  "free": false,
+  "objection": {
+   "i": 59,
+   "w": "seventeen eggs have been",
+   "why": "ἑώραται ἑπτακαίδεκα = seventeen eggs have been seen; the fraction falls in the earlier line's English"
+  }
+ },
+ {
+  "n": "616b10",
+  "i": 113,
+  "w": "aegithus finds its food",
+  "rule": "R1",
+  "why": "αἴγιθος = aegithus; The is Ὁ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616b15",
+  "i": 29,
+  "w": "among reeds in a",
+  "rule": "R1",
+  "why": "ἐπὶ τῶν δονάκων = among reeds",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616b20",
+  "i": 1,
+  "w": "crake is quarrelsome clever",
+  "rule": "R1",
+  "why": "κρὲξ = crake; The is Ἡ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616b25",
+  "i": 51,
+  "w": "by pecking the bark",
+  "rule": "R1",
+  "why": "ὑλογοποῦσα = by pecking the bark of trees; lives is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616b30",
+  "i": 114,
+  "w": "makes a living with",
+  "rule": "R1",
+  "why": "εὐβίοτος = makes a living with ease",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616b33",
+  "i": 0,
+  "w": "Of the herons the",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "616b35",
+  "i": 34,
+  "w": "and works by day",
+  "rule": "R6",
+  "why": "ἐργάζεται δέ = and works",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617a1",
+  "i": 43,
+  "w": "its excrement is always",
+  "rule": "R3",
+  "why": "5/10 of words 38-47",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617a5",
+  "i": 91,
+  "w": "The speckled heron which",
+  "rule": "R1",
+  "why": "Ὁ δ' ἀστερίας = The speckled heron",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617a10",
+  "i": 159,
+  "w": "it is at war",
+  "rule": "R5",
+  "why": "τῶν ὀρνίθων (than any other bird) closes the sentence; 11 words for ὀφθαλμοβόρος follow; next clause Πολέμιος = it is at war",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617a15",
+  "i": 48,
+  "w": "is like the black",
+  "rule": "R1",
+  "why": "ὅμοιος = is like",
+  "free": false,
+  "objection": {
+   "i": 44,
+   "w": "The laius or blue-thrush",
+   "why": "λαιός = The laius is this line's too; the whole English sentence is the line's"
+  }
+ },
+ {
+  "n": "617a20",
+  "i": 22,
+  "w": "of the jay A",
+  "rule": "R7",
+  "why": "R1 at \"it is\" (ἐστίν); own 2, earlier 3 (about the size): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617a23",
+  "i": 0,
+  "w": "There is a bird",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617a25",
+  "i": 20,
+  "w": "and is somewhat less",
+  "rule": "R6",
+  "why": "Τὸ δὲ μέγεθος ἐλάττων = and is somewhat less; δέ = and",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617a30",
+  "i": 13,
+  "w": "puts in an appearance",
+  "rule": "R1",
+  "why": "φανερὸς γίνεται = puts in an appearance; but is δέ of the line before; own 4, earlier 3 (about the time): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617b1",
+  "i": 54,
+  "w": "falls a prey to",
+  "rule": "R3",
+  "why": "8/11 of words 39-59",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617b5",
+  "i": 101,
+  "w": "by help of the",
+  "rule": "R7",
+  "why": "R1 at \"usually\" (μάλιστα); own 1, earlier 2 (catches it): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617b10",
+  "i": 50,
+  "w": "feeds on the same",
+  "rule": "R1",
+  "why": "τὰ αὐτὰ ἐσθίει = feeds on the same food",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617b15",
+  "i": 114,
+  "w": "go into winter quarters",
+  "rule": "R1",
+  "why": "φωλεῖ = go into winter quarters; never is οὐδέ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617b20",
+  "i": 2,
+  "w": "there are two kinds",
+  "rule": "R1",
+  "why": "ἐστὶ δύο γένη = there are two kinds",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617b25",
+  "i": 17,
+  "w": "it has a long",
+  "rule": "R6",
+  "why": "ῥύγχος μακρόν = long beak; \"it has\" opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "617b30",
+  "i": 22,
+  "w": "in Pelusium the black",
+  "rule": "R1",
+  "why": "ἐν Πηλουσίῳ = in Pelusium; excepting is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a1",
+  "i": 27,
+  "w": "is not sufficiently palatable",
+  "rule": "R3",
+  "why": "14/18 of words 0-34",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a5",
+  "i": 73,
+  "w": "in being fatter it",
+  "rule": "R1",
+  "why": "τῷ πάχει = in being fatter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a8",
+  "i": 0,
+  "w": "The cuckoo as has",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a10",
+  "i": 20,
+  "w": "the nest of the",
+  "rule": "R1",
+  "why": "ταῖς τῶν φαβῶν = the nest of the ring-dove; in is ἐν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a15",
+  "i": 95,
+  "w": "and lets them perish",
+  "rule": "R7",
+  "why": "R1 at \"her own brood\" (αὑτῆς); own 3 at most, earlier 4 (out of the nest): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a20",
+  "i": 148,
+  "w": "Some say that the",
+  "rule": "R7",
+  "why": "R1 at \"in agreement\" (ὡσαύτως λέγουσιν); own 2, earlier 7 (as to the destruction of the young): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a25",
+  "i": 201,
+  "w": "it actually kills the",
+  "rule": "R1",
+  "why": "ἀποκτιννύναι = it actually kills",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a30",
+  "i": 295,
+  "w": "little birds and flies",
+  "rule": "R1",
+  "why": "τῶν μικρῶν ὀρνέων = little birds; by is ὑπό of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618a31",
+  "i": 5,
+  "w": "that the footless bird",
+  "rule": "R1",
+  "why": "ὅτι = that, ἄποδες = the footless bird; the opening words are εἴρηται of the next line",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "It has already been",
+   "why": "the line opens the sentence and the chapter; nothing earlier stands before it"
+  }
+ },
+ {
+  "n": "618a35",
+  "i": 51,
+  "w": "and furnished with a",
+  "rule": "R7",
+  "why": "R1 at \"long\" (μακραῖς); own 1, earlier 4 (cells made of mud): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b1",
+  "i": 67,
+  "w": "of some roofing-under a",
+  "rule": "R3",
+  "why": "4/18 of words 63-80",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b5",
+  "i": 106,
+  "w": "at the most and",
+  "rule": "R1",
+  "why": "πλεῖστον = at the most",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b10",
+  "i": 4,
+  "w": "where the food would",
+  "rule": "R1",
+  "why": "ὅπου = where",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b15",
+  "i": 67,
+  "w": "the districts about Athens",
+  "rule": "R1",
+  "why": "ἐν τοῖς τόποις = the districts",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b18",
+  "i": 0,
+  "w": "Of eagles there are",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b20",
+  "i": 25,
+  "w": "cities some call it",
+  "rule": "R1",
+  "why": "πόλεις = cities; in the neighbourhood of is περί of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b25",
+  "i": 80,
+  "w": "and goes by the",
+  "rule": "R1",
+  "why": "ἐπικαλεῖται δέ = and goes by the name",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b30",
+  "i": 160,
+  "w": "is neat and tidy in",
+  "rule": "R1",
+  "why": "εὐθήμων = is neat and tidy",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "618b35",
+  "i": 217,
+  "w": "has all the bad qualities",
+  "rule": "R1",
+  "why": "κακὰ ταὐτὰ ἔχων = has all the bad qualities",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619a1",
+  "i": 231,
+  "w": "ones for it lets itself",
+  "rule": "R3",
+  "why": "13/14 of words 213-231",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619a5",
+  "i": 285,
+  "w": "a large thick neck curved",
+  "rule": "R1",
+  "why": "μέγαν καὶ παχύν = a large thick; own 3, earlier 1 (neck): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619a10",
+  "i": 336,
+  "w": "that all other birds-eagles hawks",
+  "rule": "R1",
+  "why": "τὰ ἄλλα γένη = that all other birds",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619a15",
+  "i": 395,
+  "w": "for an eagle to be",
+  "rule": "R1",
+  "why": "ἀετῷ = for an eagle",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619a20",
+  "i": 457,
+  "w": "it once was a man",
+  "rule": "R1",
+  "why": "ποτ' ὤν = it once was; own 3, earlier 2 (a man): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619a25",
+  "i": 526,
+  "w": "The nest is built not",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619a30",
+  "i": 579,
+  "w": "The fact is that a",
+  "rule": "R6",
+  "why": "ἓν ζεῦγος = a pair; γάρ = The fact is that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b1",
+  "i": 667,
+  "w": "swoop on it at once",
+  "rule": "R3",
+  "why": "5/13 of words 658-680; also εὐθὺς λαμβάνει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b5",
+  "i": 721,
+  "w": "by reason of the difficulty",
+  "rule": "R7",
+  "why": "R1 at \"It alights\" (καθίζει); own 2, earlier 3 (on high places): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b10",
+  "i": 790,
+  "w": "fawns foxes and in general",
+  "rule": "R1",
+  "why": "νεβρούς = fawns",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b13",
+  "i": 0,
+  "w": "In Scythia there is",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b15",
+  "i": 29,
+  "w": "of a hare or",
+  "rule": "R1",
+  "why": "λαγωοῦ = of a hare",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b18",
+  "i": 0,
+  "w": "The owl and the",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b20",
+  "i": 15,
+  "w": "seek their prey in",
+  "rule": "R1",
+  "why": "τροφὴν πορίζεται = seek their prey; own 3, earlier 3 (in the night): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b25",
+  "i": 75,
+  "w": "and those of the",
+  "rule": "R1",
+  "why": "καὶ τὰ τοῦ ἀετοῦ = and those of the eagle",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "619b30",
+  "i": 149,
+  "w": "when it does grab",
+  "rule": "R1",
+  "why": "ὅταν λάβῃ = when it does grab; own 7, earlier 3 (it grabs it): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "620a1",
+  "i": 237,
+  "w": "a film over its",
+  "rule": "R3",
+  "why": "3/10 of words 234-244",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "620a5",
+  "i": 287,
+  "w": "gets watery eyes in",
+  "rule": "R1",
+  "why": "δακρύσωσιν = gets watery; own 2, earlier 1 (eyes): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "620a10",
+  "i": 352,
+  "w": "intending to rise again",
+  "rule": "R1",
+  "why": "ὡς ἀνακύψων = intending to rise",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "620a13",
+  "i": 0,
+  "w": "The cepphus is caught",
+  "rule": "R1",
+  "why": "line opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "620a15",
+  "i": 33,
+  "w": "their flesh has a",
+  "rule": "R6",
+  "why": "σάρκα = flesh; clause opens \"their\"",
+  "free": false,
+  "objection": null
+ }
+]

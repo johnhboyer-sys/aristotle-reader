@@ -1,0 +1,267 @@
+[
+ {
+  "n": "716a1",
+  "i": 164,
+  "w": "Plants, however, must be",
+  "rule": "R3",
+  "why": "k=0, the line opens its sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "717a11",
+  "i": 160,
+  "w": "Such is the description",
+  "rule": "R4",
+  "why": "εἰρημένα μόρια = the aforesaid parts comes last; fraction 0 = sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "719a30",
+  "i": 163,
+  "w": "and high in others",
+  "rule": "R1",
+  "why": "δὲ ἄνω = and high; R7: own 2 (and high), earlier 2 (in others, τοῖς of 719a29): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "720b15",
+  "i": 126,
+  "w": "cloven on each side",
+  "rule": "R1",
+  "why": "ἔνθεν ἐσχισμένας = cloven on each side",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "721a30",
+  "i": 169,
+  "w": "afterwards Some animals manifestly",
+  "rule": "R2",
+  "why": "ἐν τοῖς ἐχομένοις = afterwards; no earlier words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "722a1",
+  "i": 166,
+  "w": "from all the body",
+  "rule": "R3",
+  "why": "11/14 of the 18 words from 152",
+  "free": false,
+  "objection": {
+   "i": 170,
+   "w": "On examining the question",
+   "why": "the fraction falls inside ἀπὸ παντὸς ἔρχεται of 721b35; the line's own μάλιστα πιστεύουσί τινες stands before it and its main matter, φαίνεται δ' ἐξετάζουσι, starts here"
+  }
+ },
+ {
+  "n": "745b21",
+  "i": 151,
+  "w": "We have now stated",
+  "rule": "R6",
+  "why": "πῶς ἕκαστον = how each; clause opens with this line's εἴρηται and μὲν οὖν, own 4, other 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "752a9",
+  "i": 159,
+  "w": "why some eggs are",
+  "rule": "R1",
+  "why": "διότι = why; clause opens with We have stated = εἴρηται of 752a10, so R6 fails",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "755a6",
+  "i": 156,
+  "w": "in those fish that",
+  "rule": "R1",
+  "why": "περὶ τῶν = in those fish; clause opens with 755a7 (τοῦτον ἔχει τὸν τρόπον), so R6 fails",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "755a36",
+  "i": 159,
+  "w": "So much for the",
+  "rule": "R6",
+  "why": "αὐξάνεται = the growth; So = μὲν οὖν own 1, much (εἴρηται) other 1: moves to clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "769b30",
+  "i": 162,
+  "w": "for monstrosity is also",
+  "rule": "R7",
+  "why": "ζῴων = animals; own 1, earlier 6 (being born defective in any part): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "773a30",
+  "i": 147,
+  "w": "of the production of",
+  "rule": "R1",
+  "why": "περὶ ὀλιγοτοκίας = of the production of few; clause opens with εἴρηται of 773a32, so R6 fails",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "501b5",
+  "i": 163,
+  "w": "sheds none of its",
+  "rule": "R2",
+  "why": "βάλλει = sheds; own 4 (sheds, of its teeth), earlier 3 (none, at all): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "511b1",
+  "i": 157,
+  "w": "both parts external and",
+  "rule": "R3",
+  "why": "10/18 of the 29 words from 141",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "518b35",
+  "i": 165,
+  "w": "as do also the",
+  "rule": "R7",
+  "why": "χηλαί = claws; own 1, earlier 4 (also increase in size): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "527b35",
+  "i": 170,
+  "w": "With the ostracoderma or",
+  "rule": "R5",
+  "why": "one word, τρόπον, closes the sentence; at least 8 words of 527b34 follow So much",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "531b20",
+  "i": 170,
+  "w": "We now proceed to",
+  "rule": "R7",
+  "why": "εἴρηται = So much; own 4 (So much, the internal), earlier 10: moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "546b15",
+  "i": 178,
+  "w": "as copulate We now",
+  "rule": "R5",
+  "why": "three words, ἔχει τὸν τρόπον, close the sentence; 8 words of 546b14 follow; 10/13 of the 10 words from 170",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "585b5",
+  "i": 148,
+  "w": "year and women of",
+  "rule": "R2",
+  "why": "ἐτῶν = year; own words follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "592a28",
+  "i": 162,
+  "w": "And so much for",
+  "rule": "R6",
+  "why": "περὶ = for; clause opens with this line's μὲν οὖν and τοῦτον ἔχει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "595b5",
+  "i": 170,
+  "w": "Cattle feed on corn",
+  "rule": "R7",
+  "why": "ἔχει τὸν τρόπον = So much; own 2, earlier 3 (for these animals): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "596b19",
+  "i": 113,
+  "w": "So much for the",
+  "rule": "R6",
+  "why": "τροφαῖς = the food; clause opens with this line's μὲν οὖν and εἰρημέναις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "599a20",
+  "i": 167,
+  "w": "or extremely hot Insects",
+  "rule": "R2",
+  "why": "καὶ ἐν ταῖς σφόδρα ἀλέαις = or extremely hot",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "599a30",
+  "i": 130,
+  "w": "to lie concealed Several",
+  "rule": "R2",
+  "why": "ἐπικοιτάζεσθαι = to lie concealed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "600a10",
+  "i": 160,
+  "w": "are never seen at",
+  "rule": "R2",
+  "why": "οὐχ ἑωραμένων = are never seen; own 3, earlier 2 (at all, ὅλως): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "605b6",
+  "i": 165,
+  "w": "So much then for",
+  "rule": "R4",
+  "why": "περὶ τῶν τετραπόδων comes last; fraction 0 = sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "611a5",
+  "i": 167,
+  "w": "back to back Cattle",
+  "rule": "R2",
+  "why": "ἀπεστραμμένας ἀπ' ἀλλήλων = back to back; but = ἀλλ' of 611a4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "615a20",
+  "i": 163,
+  "w": "the eagle is at",
+  "rule": "R1",
+  "why": "τὸν ἀετὸν = the eagle; clause opens with and = καὶ of 615a19, so R6 fails",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "629b5",
+  "i": 118,
+  "w": "As regards the disposition",
+  "rule": "R5",
+  "why": "two words, τὸν τρόπον, close the sentence; well over 8 words of 629b4 follow So much",
+  "free": false,
+  "objection": null
+ }
+]
