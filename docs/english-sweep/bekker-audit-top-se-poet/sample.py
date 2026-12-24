@@ -1,7 +1,7 @@
 """The end check: python3 -I sample.py OUT READ HERE [--score] [--round K]. Settled numbers at random, no options shown; the excerpt is cut off-centre, so the place cannot be guessed from the middle."""
 import json, os, random, sys
 O, A, H = sys.argv[1:4]; W = os.path.basename(O); K = sys.argv[sys.argv.index('--round') + 1] if '--round' in sys.argv else '1'; N = 60; C = json.load(open(f'{O}/chapters.json')); T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}; name = f'{W}s{K}a'
-R = json.load(open(f'{H}/{W}/result.json')); g = random.Random(f'{W}{K}'); f = f'{O}/sample-{K}.json'
+R = json.load(open(f'{H}/{W}/result.json')); g = random.Random(f'{W}{K}'); f = f'{O}/' + ('reread' if '--contested' in sys.argv or '--numbers' in sys.argv else 'sample') + f'-{K}.json'
 if '--score' in sys.argv:
     pick = json.load(open(f)); Y = {x['n']: x for x in json.load(open(f'{A}/answers/{name}-s.json'))}; bad = []; w = lambda r, i: ' '.join(C[r['chapter']]['words'][i:i + 5])
     for r in pick:

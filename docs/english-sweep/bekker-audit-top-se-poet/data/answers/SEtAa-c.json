@@ -1,0 +1,544 @@
+[
+ {
+  "n": "164a20",
+  "i": 4,
+  "w": "sophistic refutations i e",
+  "rule": "R1",
+  "why": "Περὶ τῶν σοφιστικῶν ἐλέγχων = sophistic refutations; 'Let us now discuss' is λέγωμεν of a21",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "Let us now discuss",
+   "why": "the work's first line; its number is looked for at the head of the chapter, and only the postponed verb stands before it"
+  }
+ },
+ {
+  "n": "165a35",
+  "i": 664,
+  "w": "in number are the",
+  "rule": "R1",
+  "why": "τὸν ἀριθμὸν = in number; own 2, earlier 2 (of which = ἐκ; 'are the elements' supplied): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "165b25",
+  "i": 25,
+  "w": "appearance of an argument",
+  "rule": "R4",
+  "why": "παρὰ τὴν λέξιν = which depend on language, after 'producing the false appearance of an argument'; 4/13 of 18 words = 6",
+  "span": [
+   19,
+   36
+  ],
+  "other": {
+   "i": 21,
+   "w": "of producing the false"
+  },
+  "prefer": "other",
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "166b35",
+  "i": 88,
+  "w": "they say 'he has",
+  "rule": "R1",
+  "why": "φασὶν ὡμολογηκέναι = they say he has admitted; own 5, earlier 5 (is different from a man; 'Coriscus' supplied): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "168a1",
+  "i": 1380,
+  "w": "Now in some cases",
+  "rule": "R5",
+  "why": "two closing words, ἀπόκρισις μία = a single answer; 8 earlier words follow (is returned as if to a single question); next clause ἐπ' ἐνίων μὲν οὖν",
+  "span": null,
+  "other": {
+   "i": 1369,
+   "w": "a single answer is"
+  },
+  "prefer": "rule",
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "168a5",
+  "i": 1446,
+  "w": "to an apparent refutation",
+  "rule": "R2",
+  "why": "φαίνονται = apparent, stepping back over 'to an'; own 3, earlier 1 (refutation): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "168a35",
+  "i": 277,
+  "w": "For the same definition",
+  "rule": "R7",
+  "why": "φανεροὶ γίνονται = are clear cases; own 3, earlier 6 (when once 'proof' has been defined); too few for R5",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "168b1",
+  "i": 359,
+  "w": "equal to two right-angles",
+  "rule": "R3",
+  "why": "column's first line; 4/25 of 45 words = 7; δυοῖν ὀρθαῖν ἴσας = equal to two right-angles",
+  "span": [
+   352,
+   396
+  ],
+  "other": {
+   "i": 359,
+   "w": "equal to two right-angles"
+  },
+  "prefer": "same",
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "168b25",
+  "i": 724,
+  "w": "the premisses are not",
+  "rule": "R2",
+  "why": "τοῖς ἀναιτίοις = the premisses are not causes; 'where' = ἐν, the line before",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170a5",
+  "i": 385,
+  "w": "last-that which depends upon",
+  "rule": "R7",
+  "why": "μόριον = a branch; own 2, earlier 3 (of the last = τούτου); next is 'that which' (ὁ παρὰ), joined to 'last' in one word",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170b1",
+  "i": 344,
+  "w": "the refutations current on",
+  "rule": "R3",
+  "why": "column's first line; 11/15 of 24 words = 18; ἐξ ὧν οἱ ἔλεγχοι = those of the refutations",
+  "span": [
+   326,
+   349
+  ],
+  "other": {
+   "i": 342,
+   "w": "those of the refutations"
+  },
+  "prefer": "same",
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170b5",
+  "i": 401,
+  "w": "the objections to these",
+  "rule": "R1",
+  "why": "ἐνστάσεις = the objections, λύσεις εἰσίν = are the solutions; own 5, earlier 4 (to these, of them): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170b10",
+  "i": 497,
+  "w": "or apparent i e",
+  "rule": "R1",
+  "why": "ἢ φαινόμενος = or apparent; 'refutation' and 'either real' are the line before",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170b15",
+  "i": 36,
+  "w": "arguments are directed against",
+  "rule": "R1",
+  "why": "πρὸς τοὔνομα λόγους = arguments directed against the expression; own 1 (arguments), earlier 1 (are = εἶναι): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "170b35",
+  "i": 420,
+  "w": "the thought while others",
+  "rule": "R5",
+  "why": "four closing words, εἶναι πάντας, ἄλλους δ' οὔ; 8 words of b34 between; 13/18 of 32 words = 23",
+  "span": [
+   397,
+   428
+  ],
+  "other": {
+   "i": 422,
+   "w": "while others they say"
+  },
+  "prefer": "same",
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "171a20",
+  "i": 776,
+  "w": "speaking of the silent",
+  "rule": "R2",
+  "why": "λέγειν = speaking; own 1, earlier 4 (of the silent possible), but only 'or not' follows before the question mark, under three own words: stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "173a10",
+  "i": 569,
+  "w": "supposed the result to",
+  "rule": "R5",
+  "why": "four closing words, καὶ κατὰ τὸν νόμον = and of the Law; 13 words of a9 follow; 28/32 of 51 words = 45",
+  "span": [
+   524,
+   574
+  ],
+  "other": {
+   "i": 545,
+   "w": "and of the Law"
+  },
+  "prefer": "other",
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "174a5",
+  "i": 409,
+  "w": "between a construction with",
+  "rule": "R1",
+  "why": "τὸ ἔστι καὶ τὸ εἶναι = between a construction with 'is' or with 'being'; only διοίσει stands before it, so no R4",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "174a20",
+  "i": 54,
+  "w": "Moreover there is anger",
+  "rule": "R1",
+  "why": "ἔτι δ' ὀργή = Moreover, there is anger",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "174b35",
+  "i": 907,
+  "w": "some ways of stating",
+  "rule": "R6",
+  "why": "λεχθέντων ἐνίων = some ways of stating it, after the short opener 'while, on the other hand' (δ')",
+  "span": null,
+  "other": {
+   "i": 902,
+   "w": "while on the other"
+  },
+  "prefer": "other",
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "175b10",
+  "i": 299,
+  "w": "would have been fulfilled",
+  "rule": "R1",
+  "why": "ἐγίνετ' ἄν = would have been fulfilled, τὸν ἐρωτώμενον = the person questioned; own 7, earlier 7 (that, should answer either Yes or No): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "175b25",
+  "i": 516,
+  "w": "he is to ascribe",
+  "rule": "R6",
+  "why": "τὸ ἁπλῶς = the simple title; its clause opens with ἀποδώσει = he is to ascribe; own 4, earlier 3 (to the one; 'person' supplied)",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "176a25",
+  "i": 1119,
+  "w": "If on the other",
+  "rule": "R1",
+  "why": "ἂν δέ τι παράδοξον = If, on the other hand",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "176b15",
+  "i": 1614,
+  "w": "was telling a falsehood",
+  "rule": "R7",
+  "why": "ἂν φαῖεν = would say that; own 3, earlier 7 (any one who did not admit them); then ψεύδεσθαι",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "177a5",
+  "i": 233,
+  "w": "we may effect the",
+  "rule": "R1",
+  "why": "λύωμεν = we may effect the solution; own 5, earlier 5 (either by drawing some distinction): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": {
+   "i": 243,
+   "w": "or by demolishing something",
+   "why": "the line opens ἢ ἀναιροῦντες, and that stands here, right after the English of the line before; only λύωμεν was pulled forward"
+  }
+ },
+ {
+  "n": "177a30",
+  "i": 358,
+  "w": "cannot do so' In",
+  "rule": "R7",
+  "why": "ἐπισταμένους = who know; own 2 ('something' supplied), earlier 4 (in this particular manner); then οὐκ ἔστιν = cannot do so",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "178a5",
+  "i": 21,
+  "w": "identical seeing that we",
+  "rule": "R7",
+  "why": "πῶς ἀπαντητέον = how one must meet; own 4, earlier 13 (those fallacies ... not); then ταὐτὰ = identical",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "179a10",
+  "i": 1526,
+  "w": "something of that kind",
+  "rule": "R7",
+  "why": "σημαίνειν = denotes; the words after it up to 'or' are the earlier line's; then τῶν τοιούτων τι",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "179b25",
+  "i": 640,
+  "w": "is trying to establish",
+  "rule": "R1",
+  "why": "ἐπιχειρεῖ συνάγειν = is trying to establish; own 4, earlier 4 (even a true proposition): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": {
+   "i": 648,
+   "w": "or a false one",
+   "why": "the line opens ἢ ψεῦδος, and that stands here, right after the English of the line before"
+  }
+ },
+ {
+  "n": "180a15",
+  "i": 1095,
+  "w": "Something of evils is",
+  "rule": "R1",
+  "why": "εἶναί τι τῶν κακῶν = Something of evils is; before it only διττῶς = a real ambiguity, the line's fourth word",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "180a20",
+  "i": 1169,
+  "w": "a phrase does not",
+  "rule": "R2",
+  "why": "τοῦτο λέγεται πολλαχῶς = a phrase become possessed of a number of meanings; own 10, earlier 6 (not, suppose we express it elliptically): stays; under 8 for R5",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "180b10",
+  "i": 457,
+  "w": "use it aright it",
+  "rule": "R2",
+  "why": "ὀρθῶς χρωμένῳ = use it aright; 'not' is the line before",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "181b10",
+  "i": 229,
+  "w": "that it is true",
+  "rule": "R1",
+  "why": "ὅτι ταῦτα ἀληθὲς εἰπεῖν = that it is true to call these; the lead-in is supplied",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "181b15",
+  "i": 330,
+  "w": "the same things must",
+  "rule": "R1",
+  "why": "τὰ αὐτά = the same things; 'it follows that' is supplied",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182b25",
+  "i": 239,
+  "w": "'One' is the same",
+  "rule": "R2",
+  "why": "τὸ ἕν = 'One'; own 1, earlier 7 (to 'applications'), but only 'or different' follows before the semicolon, under three own words: stays; 7 is too few for R5",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "182b35",
+  "i": 376,
+  "w": "in contentious arguments respecting",
+  "rule": "R1",
+  "why": "ἐν τοῖς ἐριστικοῖς = in contentious arguments; of 'and the other' only 'and' (δ') is this line's, so no R6",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "183a10",
+  "i": 620,
+  "w": "by that whose solution",
+  "rule": "R7",
+  "why": "ἄλλων = of the rest; own 3, earlier 5 (the second place is held); then ὁ δῆλος",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "183b5",
+  "i": 210,
+  "w": "being able to exact",
+  "rule": "R1",
+  "why": "δύνασθαι λαβεῖν = being able to exact; own 4, earlier 2 (an account; 'of any view' supplied): stays",
+  "span": null,
+  "other": null,
+  "prefer": null,
+  "moved": false,
+  "settled": true,
+  "better": null
+ }
+]

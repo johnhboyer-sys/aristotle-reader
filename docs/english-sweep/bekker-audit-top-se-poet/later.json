@@ -1,1 +1,88 @@
-{}
+{
+ "Top": {
+  "101a15": {
+   "i": 514,
+   "rule": "R5",
+   "why": "ποιεῖται = conducts, one closing word, with over 8 words of the line before still to come; next clause τῷ γὰρ",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 519,
+    "w": "either by describing the",
+    "why": "ποιεῖται alone closes the sentence; τῷ ἢ = either by ('for he effects his mis-reasoning' is line 17)",
+    "rule": "R5"
+   },
+   "was": 514,
+   "washow": "third"
+  },
+  "129a30": {
+   "i": 819,
+   "rule": "R1",
+   "why": "πρόβλημα, ἔστι = question is; arguable is the line before",
+   "how": "vote: 3 of 4",
+   "was": 816,
+   "washow": "third"
+  },
+  "132a22": {
+   "i": 0,
+   "rule": "R1",
+   "why": "opens the chapter",
+   "how": "vote: 3 of 4",
+   "was": 3,
+   "washow": "third"
+  },
+  "137b30": {
+   "i": 244,
+   "rule": "R1",
+   "why": "τὸ μᾶλλον = more-P",
+   "how": "vote: 3 of 4",
+   "was": 240,
+   "washow": "third"
+  },
+  "143b15": {
+   "i": 308,
+   "rule": "R1",
+   "why": "ἐπεὶ clause set before the earlier line's 'length must always'; only ἔχον ἐστίν (possess it) comes late",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 315,
+    "w": "its negation is true",
+    "why": "ἔχον ἐστίν = possess it, after ἐπεὶ ... ἀπόφασις; 7/33 of 39 words",
+    "rule": "R4"
+   },
+   "was": 308,
+   "washow": "third"
+  },
+  "144b25": {
+   "i": 1333,
+   "rule": "R2",
+   "why": "ἄμφω = they both; own 8, earlier 6 (subordinate, ought therefore to be added): stays; under 8 earlier words, so no R5",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 1341,
+    "w": "genus' ought therefore to",
+    "why": "ταὐτὸν ὄντων ἄμφω, three closing words from 'both' (1334); 8 earlier words (subordinate members of; ought therefore to be added); 5/8 of 17",
+    "rule": "R5"
+   },
+   "was": 1333,
+   "washow": "third"
+  },
+  "149b30": {
+   "i": 441,
+   "rule": "R1",
+   "why": "λαμβάνων = the pilfering; own 2, earlier 2 (in secret): stays",
+   "how": "vote: split",
+   "card": "split",
+   "better": {
+    "i": 446,
+    "w": "but the wish to",
+    "why": "λαμβάνων = pilfering; own 1, earlier 2 (in secret); ἀλλ' ὁ βουλόμενος = but the wish",
+    "rule": "R7"
+   },
+   "was": 441,
+   "washow": "third"
+  }
+ }
+}
