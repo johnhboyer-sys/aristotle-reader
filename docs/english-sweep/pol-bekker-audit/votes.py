@@ -7,7 +7,7 @@ for f in sorted(glob.glob(f'{A}/answers/[btrq]*.json')):
     for x in json.load(open(f)): Y.setdefault(x['n'], []).append((os.path.basename(f)[:-5], x))
 P = set(json.load(open(f'{A}/again.json'))) if '--pattern' in sys.argv else set(); out = {}; n3 = 0
 for r in R:
-    if r['how'] in ('two', 'both readers against R3', 'order', 'unsettled', 'no English', 'open R3', 'John', 'column and chapter open together', 'again') or 'chapter break' in r['how']:
+    if r['how'] in ('two', 'both readers against R3', 'order', 'moved line', 'unsettled', 'no English', 'open R3', 'John', 'column and chapter open together', 'again') or 'chapter break' in r['how']:
         if not (r['n'] in P and r['how'] == 'two'): continue
     v = []
     for f, x in Y[r['n']]:

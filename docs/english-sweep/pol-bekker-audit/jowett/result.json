@@ -31381,12 +31381,12 @@ false
 "n": "1300b25",
 "chapter": "4.16",
 "greek_chapter": "4.16",
-"g": 12113,
-"i": 156,
-"words": "a premeditated b involuntary c cases",
-"rule": "R4",
-"how": "order",
-"why": "Jowett moves ἐν τοῖς αὐτοῖς δικασταῖς ἄν τ’ ἐν ἄλλοις behind line 30, so its own words (228, readers a and c) would put 25 after 30. Reader b’s word is taken: premeditated = ἐκ προνοίας, this line’s other half, which stands in order.",
+"g": 12185,
+"i": 228,
+"words": "by the same or by different",
+"rule": "R1",
+"how": "moved line",
+"why": "ἐν τοῖς αὐτοῖς δικασταῖς = by the same. Jowett puts this sentence after the English of 1300b30, so the number stands after 30 and needs a declared move (`moved_lines`, claude/ross-moved-lines).",
 "better": null,
 "readers": [
 228,
@@ -31408,7 +31408,7 @@ false
 "differ"
 ],
 "greek": "ἐν τοῖς αὐτοῖς δικασταῖς ἄν τ' ἐν ἄλλοις, περί τε τῶν ἐκ",
-"at": "(a) premeditated, (b) involuntary, (c) cases in which"
+"at": "by the same or by different courts. (7)"
 },
 {
 "readings": [
@@ -40579,7 +40579,7 @@ false
 "words": "afraid of suffering injustice at his",
 "rule": "R3",
 "how": "order",
-"why": "Jowett puts this line’s clause (ἐὰν δεισιδαίμονα νομίζωσιν, 1799, the word both blind readers preferred) before the English of 1314b40 (1814). R3’s word keeps the order.",
+"why": "Jowett puts this line’s clause (ἐὰν δεισιδαίμονα νομίζωσιν, 1799, the word both blind readers preferred) before the English of 1314b40 (1814). R3’s word keeps the order. It cannot be a declared move: that works inside one column, and this one crosses from 1314b to 1315a.",
 "better": null,
 "readers": [
 1817,
