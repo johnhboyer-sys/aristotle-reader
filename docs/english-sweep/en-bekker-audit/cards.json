@@ -1,0 +1,14 @@
+[{"head":"Six lines still open","ask":"The readings divide between two places on these lines.","cards":[
+ {"t":"ostwald","n":"1105b1","i":[246,242]},{"t":"ostwald","n":"1109b10","i":[376,359]},{"t":"ostwald","n":"1112a20","i":[37,44]},{"t":"ostwald","n":"1148b1","i":[840,835]},{"t":"ostwald","n":"1153a10","i":[452,448]},{"t":"ostwald","n":"1172a15","i":[306,297]}]},
+{"head":"English repeated to fill a gap","ask":"The English repeats words from an earlier line that the Greek leaves out. If they count as the earlier line’s, the number goes after them (B). If they count for no line, it stays (A).","cards":[
+ {"t":"ostwald","n":"1165a15","i":[495,504]},{"t":"ostwald","n":"1143b30","i":[239,245]},{"t":"ostwald","n":"1148b5","i":[886,898]}]},
+{"head":"A line that opens with a sentence’s last three or four words","ask":"The rule puts the number part way into the English of the old sentence (A). The other place is where the next sentence or clause begins (B).","cards":[
+ {"t":"ostwald","n":"1158b30","i":[308,312]},{"t":"ostwald","n":"1144a5","i":[402,406]},{"t":"ross","n":"1115a35","i":[406,413]}]},
+{"head":"Opening words, then the earlier line’s English","ask":"The line’s opening words stand together in the English, but more of the words after them belong to the line before. A stays on the opening words. B goes after the earlier line’s words.","cards":[
+ {"t":"ostwald","n":"1098a20","i":[1267,1253]},{"t":"ostwald","n":"1142a20","i":[482,466]},{"t":"ross","n":"1150b15","i":[599,588]}]},
+{"head":"First words that come late","ask":"The line’s first words come late, but the rest of its English runs without a break. A is where that run begins. B is the line’s share of the sentence.","cards":[
+ {"t":"ostwald","n":"1121b10","i":[1786,1780]},{"t":"ostwald","n":"1126b35","i":[394,382]},{"t":"ostwald","n":"1163a30","i":[110,104]}]},
+{"head":"English that adds its own opening","ask":"The Greek line opens a sentence, and the English opens it with words of its own. A is the start of the English sentence. B is the first word that translates the line.","cards":[
+ {"t":"ostwald","n":"1147b20","i":[8,0]},{"t":"ostwald","n":"1152a25","i":[336,327]},{"t":"ostwald","n":"1109a20","i":[5,0]}]},
+{"head":"First and second word turned round","ask":"The line’s second Greek word comes before its first in the English. A is the earlier English word. B is the English of the line’s first word.","cards":[
+ {"t":"ostwald","n":"1110b30","i":[1130,1135]},{"t":"ross","n":"1114b20","i":[1225,1230]}]}]
