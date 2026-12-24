@@ -122,6 +122,17 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | HA 606a19 | "as Homer' words it" |  | a stray quotation mark |
 | HA 607a16, 607a20 | "in Caria" | ἐν τῇ Σκυθίᾳ | "Scythia" in the Greek; perhaps another reading |
 | HA 607a25 | "put into water and drunk off" | ἐν οἴνῳ | "wine" in the Greek |
+| HA 615b13 | "hunts like the eagle" | ὥσπερ οἱ ὦτοι | "eared owls" in the Greek; another reading or a slip |
+| HA 616b27 | "it feeds on two kinds of food" | ἔστι γὰρ ἀθαρσής | "timid" in the Greek; perhaps another reading |
+| HA 617a4 | "lakes and Plains" |  | a stray capital |
+| HA 617a21 | "the Illas" | ἰλιάδα | "Ilias"? |
+| HA 618a11 | "the green linnet. it lays" |  | a small letter opens a sentence |
+| HA 618b27 | "black Plumage" |  | a stray capital |
+| HA 609a2-3 | "And elsewhere also the same phenomenon is to be observed" | καὶ κατὰ μόρια τούτων | the second half is not translated |
+| HA 611a8-9 | "Even bulls, when they are roaming" stands in chapter 3 | Ἀπόλλυνται δὲ καὶ οἱ ταῦροι, in chapter 4 | the chapters part at different places |
+| HA 611b23 | "crabs" | τοὺς ὀριγάνους | "marjoram" in the Greek |
+| HA 629b24-25 | "without hurting him" | ἐνοχλῇ δ' αὐτόν | "but annoys him" in the Greek; perhaps another reading |
+| HA 618b20 | "'heron-killer'" | νεβροφόνον | "fawn-killer" in the Greek; another reading or a slip |
 
 Left out by the translator, so not faults: GA 719b34-720a3 and 726b24-29 (bracketed in the Greek), 744a18 καὶ τὰ σώματα, 746a28 and
 746a34 (editor's supplements), 748a19-20 and 765a20-21 (bracketed).

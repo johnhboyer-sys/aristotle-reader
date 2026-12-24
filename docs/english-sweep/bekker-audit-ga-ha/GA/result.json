@@ -357,28 +357,33 @@
 },
 {
 "n": "716a1",
-"chapter": "1.2",
-"i": 0,
+"chapter": "1.1",
+"i": 723,
 "rule": "R3",
-"how": "two",
-"why": "fraction 0; the line's own English ('Plants, however, must be investigated separately') stands at the end of chapter 1, word 724",
+"how": "seam",
+"why": "line opens the sentence, fraction 0",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
-0,
-0
+723,
+723
 ],
 "objections": [],
 "sent": [],
 "script": null,
 "script_rule": null,
 "script_full_stop_only": null,
-"live": 0,
+"live": 729,
 "live_chapter": "1.2",
 "greek": "Περὶ μὲν οὖν φυτῶν αὐτὰ καθ' αὑτὰ χωρὶς ἐπισκεπτέον.",
-"words": "Of the generation of animals we",
-"at": "Of the generation of animals we must speak"
+"words": "Plants however must be investigated separately",
+"seam": [
+"1.1",
+"1.2"
+],
+"moved_over_seam": true,
+"at": "Plants, however, must be investigated separately. Of the"
 },
 {
 "n": "716a5",
@@ -872,8 +877,8 @@
 "n": "717a11",
 "chapter": "1.4",
 "i": 0,
-"rule": "R1",
-"how": "two",
+"rule": "opening",
+"how": "chapter opening",
 "why": "the line's own English ('Such is the description') stands at the end of chapter 3, word 330; first word of this chapter given",
 "better": null,
 "r3": null,
@@ -891,6 +896,15 @@
 "live_chapter": "1.4",
 "greek": "Τὰ μὲν οὖν εἰρημένα μόρια τοῖς ζῴοις τοῦτον ἔχει τὸν",
 "words": "With regard to the difference of",
+"seam": [
+"1.3",
+"1.4"
+],
+"its_english": [
+"1.3",
+330,
+"Such is the description"
+],
 "at": "With regard to the difference of the spermatic"
 },
 {
@@ -1963,15 +1977,13 @@
 "n": "719a30",
 "chapter": "1.11",
 "i": 411,
-"rule": "R7",
-"how": "reread",
-"why": "own 2 (and high), earlier 2 (in others): tie, stays",
+"rule": "R1",
+"how": "seam",
+"why": "δὲ ἄνω = and high; own 2 (and high), earlier 2 (in others): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
-411,
-411,
 411,
 411
 ],
@@ -1984,6 +1996,11 @@
 "live_chapter": "1.12",
 "greek": "δὲ ἄνω πρὸς τῷ ὑποζώματί εἰσιν εἴρηται. Διότι δὲ τὰς μὲν",
 "words": "and high in others near the",
+"seam": [
+"1.11",
+"1.12"
+],
+"moved_over_seam": false,
 "at": "and high in others near the hypozoma. Why"
 },
 {
@@ -2565,8 +2582,8 @@
 "chapter": "1.14",
 "i": 126,
 "rule": "R1",
-"how": "two",
-"why": "ἔνθεν ἐσχισμένας",
+"how": "seam",
+"why": "ἔνθεν ἐσχισμένας = cloven on each side",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -2583,6 +2600,11 @@
 "live_chapter": "1.15",
 "greek": "ἔνθεν ἐσχισμένας ἐν αἷς ἐγγίγνεται τὸ ᾠόν. Τὰ δὲ μαλάκια",
 "words": "cloven on each side in which",
+"seam": [
+"1.14",
+"1.15"
+],
+"moved_over_seam": false,
 "at": "cloven on each side, in which the egg"
 },
 {
@@ -2872,8 +2894,8 @@
 "chapter": "1.16",
 "i": 309,
 "rule": "R2",
-"how": "two",
-"why": "ἐν τοῖς ἐχομένοις = afterwards",
+"how": "seam",
+"why": "ἐν τοῖς ἐχομένοις = afterwards; no earlier words follow",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -2890,6 +2912,11 @@
 "live_chapter": "1.17",
 "greek": "ἐν τοῖς ἐχομένοις. Τὰ μὲν γὰρ προΐεται φανερῶς σπέρμα",
 "words": "afterwards",
+"seam": [
+"1.16",
+"1.17"
+],
+"moved_over_seam": false,
 "at": "afterwards. Some animals manifestly emit semen, as all"
 },
 {
@@ -3128,10 +3155,10 @@
 {
 "n": "722a1",
 "chapter": "1.17",
-"i": 519,
-"rule": "R3 overruled",
-"how": "two, against R3",
-"why": "πιστεύουσί τινες = some believe; from all the body is the line before",
+"i": 525,
+"rule": "R3",
+"how": "seam",
+"why": "11/14 of words 152-169",
 "better": null,
 "r3": {
 "i": 525,
@@ -3142,10 +3169,7 @@
 525,
 525
 ],
-"objections": [
-519,
-519
-],
+"objections": [],
 "sent": [],
 "script": 524,
 "script_rule": "R3",
@@ -3153,8 +3177,13 @@
 "live": 529,
 "live_chapter": "1.18",
 "greek": "μάλιστα πιστεύουσί τινες. Φαίνεται δ' ἐξετάζουσι τὸν λόγον",
-"words": "some believe that the semen comes",
-"at": "some believe that the semen comes from all"
+"words": "from all the body",
+"seam": [
+"1.17",
+"1.18"
+],
+"moved_over_seam": false,
+"at": "from all the body. On examining the question,"
 },
 {
 "n": "722a5",
@@ -13216,12 +13245,12 @@
 "n": "745b21",
 "chapter": "2.7",
 "i": 0,
-"rule": "R1",
-"how": "third",
+"rule": "opening",
+"how": "chapter opening",
 "why": "not translated in this chapter: its English closes chapter 6; first word after the gap",
 "better": null,
 "r3": null,
-"untranslated": true,
+"untranslated": false,
 "readers": [
 0,
 0
@@ -13237,6 +13266,15 @@
 "live_chapter": "2.7",
 "greek": "Πῶς μὲν οὖν ἕκαστον συνίσταται τῶν μορίων εἴρηται, καὶ",
 "words": "In viviparous animals as said before",
+"seam": [
+"2.6",
+"2.7"
+],
+"its_english": [
+"2.6",
+3848,
+"We have now stated"
+],
 "at": "In viviparous animals, as said before, the embryo"
 },
 {
@@ -15350,15 +15388,21 @@
 {
 "n": "750b25",
 "chapter": "3.1",
+"i": 1359,
+"rule": "R6",
+"how": "reread, third",
+"why": "R1 at 'pleasant' (ἡδέα, 1362); before it 'They' supplied, own 1 (are, going with pleasant), earlier 1 (less = ἧττον): as many, moves to clause start; R7 from there own 1, earlier 1: a tie, stays",
+"better": {
 "i": 1362,
-"rule": "R2",
-"how": "third",
-"why": "ἡδέα = pleasant; 'less' is ἧττον of the line before",
-"better": null,
+"w": "pleasant for food because",
+"why": "if 'They are' is taken as supplied, the first word with Greek is 'less' (ἧττον, line before) and R6 fails"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
 1362,
+1362,
+1359,
 1362
 ],
 "objections": [],
@@ -15371,8 +15415,8 @@
 "live": 1359,
 "live_chapter": "3.1",
 "greek": "ἡδέα διὰ τὸ ἀπεπτότερα εἶναι· ἐν πᾶσι γὰρ τὸ πεπεμμένον",
-"words": "pleasant for food because they are",
-"at": "pleasant for food because they are less concocted,"
+"words": "They are less pleasant for food",
+"at": "They are less pleasant for food because they"
 },
 {
 "n": "750b30",
@@ -15836,12 +15880,12 @@
 "n": "752a9",
 "chapter": "3.2",
 "i": 0,
-"rule": "R1",
-"how": "third",
+"rule": "opening",
+"how": "chapter opening",
 "why": "not translated in this chapter: its English closes chapter 1; first word after the gap",
 "better": null,
 "r3": null,
-"untranslated": true,
+"untranslated": false,
 "readers": [
 0,
 0
@@ -15857,6 +15901,15 @@
 "live_chapter": "3.2",
 "greek": "Διότι μὲν οὖν τὰ μὲν μονόχροα τὰ δὲ δίχροα τῶν",
 "words": "The principle of the male is",
+"seam": [
+"3.1",
+"3.2"
+],
+"its_english": [
+"3.1",
+2478,
+"why some eggs are"
+],
 "dropped": true
 },
 {
@@ -15864,13 +15917,12 @@
 "chapter": "3.2",
 "i": 0,
 "rule": "R5",
-"how": "two",
-"why": "ᾠῶν εἴρηται stands in chapter 1's English; Ἀποκρίνεται ἡ τοῦ ἄρρενος ἀρχή opens this one",
+"how": "seam",
+"why": "ᾠῶν εἴρηται, two words, close the sentence (R1 at 'We have', 155) with 12 words of 752a9 still to come; goes to the next clause, which opens with ἡ τοῦ ἄρρενος ἀρχή, all this line's",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
-0,
 0
 ],
 "objections": [],
@@ -15882,6 +15934,11 @@
 "live_chapter": null,
 "greek": "ᾠῶν εἴρηται. Ἀποκρίνεται δ' ἐν τοῖς ᾠοῖς ἡ τοῦ ἄρρενος ἀρχὴ",
 "words": "The principle of the male is",
+"seam": [
+"3.1",
+"3.2"
+],
+"moved_over_seam": false,
 "at": "The principle of the male is separated off"
 },
 {
@@ -17106,12 +17163,12 @@
 "n": "755a6",
 "chapter": "3.4",
 "i": 0,
-"rule": "R1",
-"how": "third",
+"rule": "opening",
+"how": "chapter opening",
 "why": "not translated in this chapter: its English closes chapter 3; first word after the gap",
 "better": null,
 "r3": null,
-"untranslated": true,
+"untranslated": false,
 "readers": [
 0,
 0
@@ -17127,6 +17184,15 @@
 "live_chapter": "3.4",
 "greek": "Περὶ μὲν οὖν τῶν ἐν αὑτοῖς μὲν ᾠοτοκούντων τέλειον ᾠὸν",
 "words": "Most of the other fish are",
+"seam": [
+"3.3",
+"3.4"
+],
+"its_english": [
+"3.3",
+713,
+"in those fish that"
+],
 "at": "Most of the other fish are externally oviparous,"
 },
 {
@@ -17285,38 +17351,11 @@
 },
 {
 "n": "755a36",
-"chapter": "3.5",
-"i": 0,
+"chapter": "3.4",
+"i": 328,
 "rule": "R1",
-"how": "third",
+"how": "seam",
 "why": "not translated in this chapter: its English closes chapter 4; first word after the gap",
-"better": null,
-"r3": null,
-"untranslated": true,
-"readers": [
-0,
-0
-],
-"objections": [],
-"sent": [
-"free"
-],
-"script": null,
-"script_rule": null,
-"script_full_stop_only": null,
-"live": 0,
-"live_chapter": "3.5",
-"greek": "Ὅτι μὲν οὖν αὐξάνεταί τε καὶ δι' ἣν αἰτίαν τὰ τοιαῦτα",
-"words": "A proof that these fish also",
-"dropped": true
-},
-{
-"n": "755b1",
-"chapter": "3.5",
-"i": 0,
-"rule": "R1",
-"how": "third",
-"why": "τῶν ᾠῶν εἴρηται is at the end of chapter 4's English, so no R3 fraction can be taken; Ὅτι δ' ᾠοτοκοῦσι belongs to this opening sentence",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -17328,14 +17367,50 @@
 "sent": [
 "free"
 ],
-"script": 2,
+"script": null,
+"script_rule": null,
+"script_full_stop_only": null,
+"live": 339,
+"live_chapter": "3.5",
+"greek": "Ὅτι μὲν οὖν αὐξάνεταί τε καὶ δι' ἣν αἰτίαν τὰ τοιαῦτα",
+"words": "So much for the growth of",
+"seam": [
+"3.4",
+"3.5"
+],
+"moved_over_seam": true,
+"at": "So much for the growth of such eggs"
+},
+{
+"n": "755b1",
+"chapter": "3.4",
+"i": 337,
+"rule": "R3",
+"how": "seam",
+"why": "159 + round(11/14 × 11) = 168; R5 with three closing words gives the same fraction; the new sentence at 170 is only two words on",
+"better": null,
+"r3": null,
+"untranslated": false,
+"readers": [
+337
+],
+"objections": [],
+"sent": [
+"free"
+],
+"script": 341,
 "script_rule": "R1",
-"script_full_stop_only": 2,
+"script_full_stop_only": 341,
 "live": null,
 "live_chapter": null,
 "greek": "τῶν ᾠῶν εἴρηται. Ὅτι δ' ᾠοτοκοῦσι καὶ οὗτοι οἱ ἰχθύες",
-"words": "A proof that these fish also",
-"at": "A proof that these fish also are oviparous"
+"words": "its reason",
+"seam": [
+"3.4",
+"3.5"
+],
+"moved_over_seam": true,
+"at": "its reason. A proof that these fish also"
 },
 {
 "n": "755b5",
@@ -23444,8 +23519,8 @@
 "chapter": "4.3",
 "i": 2482,
 "rule": "R7",
-"how": "third",
-"why": "ζῴων = animals, then ἀναπήρων of the line before; καὶ γὰρ τὸ τέρας follows",
+"how": "seam",
+"why": "own 1 (animals), earlier 6 (being born defective in any part): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -23464,6 +23539,11 @@
 "live_chapter": "4.4",
 "greek": "ζῴων· καὶ γὰρ τὸ τέρας ἀναπηρία τίς ἐστιν. Δημόκριτος",
 "words": "for monstrosity is also a kind",
+"seam": [
+"4.3",
+"4.4"
+],
+"moved_over_seam": false,
 "at": "for monstrosity is also a kind of deficiency."
 },
 {
@@ -24880,17 +24960,17 @@
 },
 {
 "n": "773a30",
-"chapter": "4.5",
-"i": 0,
+"chapter": "4.4",
+"i": 3351,
 "rule": "R1",
-"how": "third",
-"why": "not translated: the summary Περὶ μὲν οὖν … εἴρηται is left out",
+"how": "seam",
+"why": "περὶ ὀλιγοτοκίας; the clause opens with εἴρηται of 773a32, so no R6",
 "better": null,
 "r3": null,
-"untranslated": true,
+"untranslated": false,
 "readers": [
-0,
-0
+3351,
+3351
 ],
 "objections": [],
 "sent": [
@@ -24899,11 +24979,16 @@
 "script": null,
 "script_rule": null,
 "script_full_stop_only": null,
-"live": 0,
+"live": 3374,
 "live_chapter": "4.5",
 "greek": "Περὶ μὲν οὖν ὀλιγοτοκίας καὶ πολυτοκίας καὶ περὶ παραφύσεως",
-"words": "Superfoetation does not occur at all",
-"at": "Superfoetation does not occur at all in some"
+"words": "of the production of few and",
+"seam": [
+"4.4",
+"4.5"
+],
+"moved_over_seam": true,
+"at": "of the production of few and many young,"
 },
 {
 "n": "773a35",

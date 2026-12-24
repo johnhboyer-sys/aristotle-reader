@@ -63,6 +63,28 @@ for t in T:
     rows.append(dict(n=n, chapter=t['chapter'], i=i, rule=rule, how=how, why=y['why'], better=y.get('better'), r3=y.get('r3'), untranslated=n in UN,
         readers=rd, objections=[F[n][r]['objection']['i'] for r in 'ab' if F[n][r].get('objection')] if n in F else [], sent=F[n]['third'] if n in F else [], script=t['rules'], script_rule=t['by'], script_full_stop_only=t['rules_dot'], live=t['now'], live_chapter=t['now_chapter'],
         greek=t['greek'], words=' '.join(C[t['chapter']]['words'][i:i + 6])))
+# ---- numbers at a chapter seam, read again with both chapters shown (seams.py). A number that is there only to mark the chapter's opening (not a 1, 5, 10 line) stays on the chapter's first word.
+seam_apart, seam = [], {}
+for SM in sorted(glob.glob(os.path.join(os.path.dirname(R.rstrip('/')), 'SEAM*'))):
+    B = json.load(open(f'{SM}/seams.json')); SC = json.load(open(f'{SM}/chapters.json')); W2 = {k: {g[0] for g in c['greek']} for k, c in SC['chapters'].items()}
+    for f in sorted(glob.glob(f'{SM}/answers/1-1-[a-z].json')):
+        for x in json.load(open(f)):
+            k = next(k for k in B if B[k]['work'] == WK and x['n'] in W2[k] and x['n'] in B[k]['numbers']) if any(b['work'] == WK and x['n'] in b['numbers'] for b in B.values()) else None
+            if k is None: continue
+            b = B[k]; ch, i = (b['first'], x['i'] + b['start']) if x['i'] < b['cut'] else (b['second'], x['i'] - b['cut']); e = seam.setdefault(x['n'], dict(chapters=[b['first'], b['second']], said=[])); e['said'].append(dict(x, chapter=ch, i=i, at=C[ch]['base'] + i))
+for r in rows:
+    n = r['n']; e = seam.get(n)
+    if not e: continue
+    P = [z['at'] for z in e['said']]; near = lambda q: sum(abs(q - v) <= 2 for v in P); best = max(e['said'], key=lambda z: near(z['at'])); r['seam'] = e['chapters']
+    if not re.search(r'[ab](1|\d*[05])$', n): r.update(how='chapter opening', rule='opening', i=0, untranslated=False, better=None, chapter=e['chapters'][1], words=' '.join(C[e['chapters'][1]]['words'][:6]), its_english=[best['chapter'], best['i'], best['w']]); continue
+    if near(best['at']) * 2 <= len(P): seam_apart.append((n, [(z['chapter'], z['i'], z['w']) for z in e['said']])); continue
+    ch, d = best['chapter'], C[r['chapter']]['base'] - C[best['chapter']]['base']; r.update(moved_over_seam=ch != r['chapter'], chapter=ch, i=best['i'], rule=best['rule'], how='seam', why=best['why'], untranslated=False, better=None, words=' '.join(C[ch]['words'][best['i']:best['i'] + 6]),
+        readers=[z['at'] - C[ch]['base'] for z in e['said']], objections=[], **{q: None if r[q] is None else r[q] + d for q in ('live', 'script', 'script_full_stop_only')})
+# an opening's number whose next number stands before the opening goes with its own words after all
+for r, z in zip(rows, rows[1:]):
+    if r.get('its_english') and C[z['chapter']]['base'] + z['i'] <= C[r['chapter']]['base'] + r['i'] and z['how'] == 'seam' and z['chapter'] != r['chapter']:
+        ch, i, _ = r.pop('its_english'); d = C[r['chapter']]['base'] - C[ch]['base']; r.update(moved_over_seam=True, chapter=ch, i=i, how='seam', rule='R1', words=' '.join(C[ch]['words'][i:i + 6]), live=None if r['live'] is None else r['live'] + d, script=None, script_full_stop_only=None)
+if seam_apart: print('SEAM, APART', seam_apart)
 # ---- the set as a whole
 bad = []; ns = [r['n'] for r in rows]
 if len(set(ns)) != len(ns): bad.append('a number twice')
@@ -70,10 +92,11 @@ want = [g[0] for k in C if lo <= int(k.split('.')[0]) <= hi for g in C[k]['greek
 if [w for w in want if w not in ns]: bad.append(f'Greek lines 1, 5, 10 ... with no number: {[w for w in want if w not in ns]}')
 base = lambda r: C[r['chapter']]['base'] + r['i']; out = []; shared = []
 for p, r in zip(rows, rows[1:]):
-    if base(r) < base(p) or (base(r) == base(p) and not (p['untranslated'] or r['untranslated'])): bad.append(f"runs back or shares a word: {p['n']} {p['i']} {p['words']!r} / {r['n']} {r['i']}")
-    elif base(r) == base(p): (r if COL.search(p['n']) else p)['dropped'] = True; shared.append((p['n'], r['n']))
+    open2 = 'chapter opening' in (p['how'], r['how'])
+    if base(r) < base(p) or (base(r) == base(p) and not (p['untranslated'] or r['untranslated'] or open2)): bad.append(f"runs back or shares a word: {p['n']} {p['i']} {p['words']!r} / {r['n']} {r['i']}")
+    elif base(r) == base(p): (r if COL.search(p['n']) or r['how'] == 'chapter opening' else p)['dropped'] = True; shared.append((p['n'], r['n']))
 for r in rows:
-    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']]: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
+    if r['n'] not in [g[0] for g in C[r['chapter']]['greek']] and not r.get('seam'): bad.append(f"{r['n']} is not in chapter {r['chapter']}")
 key = lambda r: (int(re.match(r'\d+', r['n'])[0]), r['n'][3], int(re.sub(r'^\d+[ab]', '', r['n'])))
 if ns != [r['n'] for r in sorted(rows, key=key)]: bad.append('not in Bekker order')
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\n'.join(prose.values()); at0, q = {}, 0
