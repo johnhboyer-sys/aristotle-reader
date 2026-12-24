@@ -23,6 +23,8 @@ The links between the Greek and J. A. Smith's English were made on 11 December f
 
 **DA III.6.** The Greek prints line 430b20 in two halves, round the supplement 20a–20b, and both halves are numbered 20. That gave four ids twice. `cut_input.py` letters the second half "c" in the cutter's input, so ἡ δὲ στιγμὴ καὶ πᾶσα διαίρεσις, καὶ is now `430b20c.0` to `430b20c.6`. All 20,982 ids are now unique. **Whatever puts these links on the site must read `430b20c` as the second line numbered 430b20.**
 
+**Wallace's III.6 names the same line differently.** The natural-philosophy session (`claude/hover-second-natphil`) had the same fault and calls the second line `430b20_2`. Only the name differs: `430b20c.0` to `430b20c.6` here are `430b20_2.0` to `430b20_2.6` there, the same seven words in the same order, and every other id in the chapter is the same. Ours was settled and aligned before that was known, so nothing was run again. To match the two, replace `430b20c.` with `430b20_2.` in `out/` and `merged/`.
+
 ## How the models were run
 
 - Same brief for all (`../fable/WORKER.md` with the model's name and folder changed), same v6 prompts, effort high, four to seven prompts to a worker, a fresh worker for each batch.
