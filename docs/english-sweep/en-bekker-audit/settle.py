@@ -52,7 +52,7 @@ order = lambda r: (int(r['n'][:4]), r['n'][4], int(r['n'][5:]))
 if ns != [r['n'] for r in sorted(rows, key=order)]: bad.append('not in Bekker order')
 flat = {k: ' '.join(c['raw'].split()) for k, c in C.items()}; out = []
 for r in rows:
-    c = C[r['chapter']]; o = c['wstart'][r['i']]; raw = c['raw']
+    c = C[r['chapter']]; r['anchor'] = FIX[r['n']]['i'] if r['how'] == 'John' and r['n'] in FIX else r['i']; o = c['wstart'][r['anchor']]; raw = c['raw']
     while o and raw[o - 1] in '(\'"‘“[': o -= 1
     w = raw[o:].split()
     for m in list(range(5, 40)):
