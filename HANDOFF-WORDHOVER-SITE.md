@@ -44,7 +44,9 @@ refuses it).
   chapter; « » marks what one model gave and the vote dropped), write the exceptions as in `book-01-exceptions.json`, then
   `python3 docs/word-links/tools/correct_book.py 2 <exceptions>`. It puts back every dropped word unless an exception says
   otherwise, so read first.
-- **John's sample is per book** (`sample-site-check.py <dist> <out> <book>`, 40 units, seed 20261224 + book). The page holds Book I.
+- **John's sample is per book**: `python3 -I docs/word-links/tools/sample_page.py build/dist <out.html> <book>` makes the whole page (40 units, seed 20261224 + book; same draw as `sample-site-check.py`). Never commit its output: it holds Ostwald's text. The page now up holds Book I.
+- **The page's format** (John, 24 Dec: he wants the tap to define on every Greek word, and the other words' links): whole sentences, three Greek lines or more each side, Greek left and English right on the phone too. A tap on any Greek word opens its definition at the foot and lights its English; closing it relights the word being judged, which stays red throughout. Taps never save anything. Test it with `sample_page_test.mjs`, which taps every word on every card. For each new book, read what the builder prints: words with no definition go in `word-card-notes.json`.
+- His 19 answers of 18:07 to 18:15 UTC on 24 Dec were given on the older page, without definitions or context.
 - **If only some books go out by Friday,** the switch must be hidden in the others: make `wordLinks` in `works.ts` a list of
   books and test it in `linksOffered`. Not built yet.
 
