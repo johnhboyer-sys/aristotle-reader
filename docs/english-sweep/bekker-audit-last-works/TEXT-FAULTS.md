@@ -151,5 +151,17 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Mech 856b9 | "crosswise rather than diagonally" | λοξοῖς … ἢ πλαγίοις | perhaps another reading |
 | Mech (throughout) | "pulley :", "weights ;" |  | stray spaces before stops |
 | Mech 854b22 | "let A move along AB to B, and B to A" | τὸ δὲ Β πρὸς τὸ Δ | the second A should be Δ, by the Greek |
+| Phgn 809a30 | (nothing) | ἔστι δὲ ὅμοια | no English for these words |
+| Phgn 811b14, 812b9 | (nothing) | ἀναφέρεται ἐπὶ τὸ πάθος | no English for these words, twice |
+| Phgn 812a5 | "as may also be verified by observation" | ὅτι οἱ ὀδυρόμενοι κατηφεῖς | no English for these words |
+| Phgn 810a23 | "web-footed water-birds" | τοὺς ὄρτυγας | no English for "quails" |
+| Phgn 805b29 | "from all animals" | ἐξ ἀνθρώπων | the Greek has "from men"; perhaps another reading |
+| Phgn 808b35 | "in asses and in dogs" | ὄνων τε καὶ συῶν | the Greek has swine; the translator seems to have read κυνῶν |
+| Phgn 810a31 | "loquacity" | λάγνοι | the Greek has "lascivious"; perhaps another reading (λάλοι) |
+| Phgn 811b7 | "if bony, cowardice" | σαρκώδη | the Greek has "fleshy"; perhaps another reading |
+| Phgn 811b32 | "quickness of sense" | ἀναίσθητοι | the reverse of the Greek; perhaps another reading |
+| Phgn 813a12 | "vainglorious" | γαλεαγκῶνες | perhaps another reading |
+| Phgn 813a35, 808a8, 812a19 | (the Greek) | ἀξείαις, κατακεκλαςμένα, δυςκίνητα | slips in the Greek text itself: ὀξείαις, κατακεκλασμένα, δυσκίνητα expected |
+| Mirab 832a24 | "by mice in large numbers" | παρὰ πλειόνων | the translator seems to have read μυῶν |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).
