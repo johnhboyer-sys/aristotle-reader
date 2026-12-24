@@ -2,7 +2,7 @@
 
 **The second model is making more errors than it catches, but the ones it catches lie in one place.** Where the first two readers of an audit had agreed, the audit's word holds: 1 number in 371 went
 against it. Where they had been in dispute, 22 in 292 did (8%), and half of those are R7. So the disputed numbers are worth rereading, the R7 ones first. The agreed numbers are not, and no work needs
-redoing as a whole.
+redoing as a whole. The disputed ones have since been reread, and 45 of them move (see "The rest of the disputed numbers, read again").
 
 Nothing in the other sessions' files was changed.
 
@@ -121,7 +121,54 @@ In brackets: rule and word number in the chapter. "Settled by" is the audit's ow
 | Pol 1302b30 | μάχην κακῶς πολιτευομένων ἡ δημοκρατία διεφθάρη, καὶ | the bad administration of the democracy (R7, 295) | the battle of Oenophyta (R1, 291) | third |
 | Pol 1319a30 | γένος ὡς εἰπεῖν ῥᾳδίως ἐκκλησιάζει· οἱ δὲ γεωργοῦντες διὰ | people of this class can readily (R1, 748) | class can readily come (R2, 751) | again, third |
 
+## The rest of the disputed numbers, read again
+
+After these figures the managing session asked for every disputed number not yet read: 459 more from the eight audits, and 94 of mine from the works in the two folders beside this one. Each was read
+once by each model. The brief (`BRIEF-REST.md`) spelled out the R7 count for a line that opens with a word or two closing a sentence, and gave no hint of the audits' words. With the numbers above, 846 numbers now have a
+second-model reading: 845 disputed, and one agreed, Mete. 389b10, which both later readers had gone against. One Physics number in dispute could not be drawn.
+
+**On 744 of the 846 (88%) at least one later reader gives the audit's word, and it holds. On 102 neither does.** Those were settled one by one:
+
+| | move | both words recorded | stay | |
+|---|---|---|---|---|
+| R7 in play: the words counted, before and after (`counts.json`) | 41 | - | 6 | the count decides, not the vote |
+| no R7: all readings, old and new | 4 | - | 20 | it moves only if another place has more of them than the audit's |
+| R4, R5 or an R6 short opener in play | - | 31 | - | left for John's answers |
+
+By work:
+
+| | read | move | recorded | stay |
+|---|---|---|---|---|
+| Meta | 100 | 5 | 2 | 2 |
+| Phys | 118 | 6 | 4 | 2 |
+| Cael | 61 | 3 | 2 | 3 |
+| DA | 55 | 1 | 1 | 2 |
+| GC | 55 | 2 | 4 | 1 |
+| Mete | 92 | 3 | 4 | 3 |
+| Rhet | 108 | 10 | 1 | 5 |
+| Pol | 163 | 9 | 7 | 5 |
+| Sens | 3 | 1 | 1 | 0 |
+| Mem | 2 | 0 | 0 | 0 |
+| Somn | 1 | 0 | 0 | 0 |
+| Insomn | 5 | 0 | 1 | 0 |
+| Juv | 12 | 2 | 0 | 0 |
+| MA | 4 | 1 | 0 | 0 |
+| IA | 5 | 1 | 0 | 0 |
+| PA | 42 | 1 | 2 | 1 |
+| EE | 9 | 0 | 1 | 0 |
+| MM | 11 | 0 | 1 | 2 |
+
+- **28 of the 41 undo an R7 move the count does not support.** On 19 of them it is a tie, and a tie stays; on the other 9 the earlier line's words are fewer, are supplied by the translator, or too few of the line's own follow.
+- **13 go the other way:** the count calls for an R7 move and the audit had not made it, or had stopped short.
+- **5 of the moves are close** and are marked so: Cael. 270a20, De an. 435b10, Rhet. 1360b30, 1377a25, Pol. 1319b35. Three turn on whether words the translator supplies count, which is on John's page.
+- The counts were made by one reader, who could see the audit's word. The readings were blind; the counts were not. Each count is written out so that it can be checked.
+- On 15 of the 41 the count goes against most of the readings, old and new: Cael 270a20, Meta 1034a10, Mete 341b35, Mete 379a10, Phys 203a25, Phys 244a15, Pol 1278a25, Pol 1253a30, Pol 1277b20, Pol 1300a15, Pol 1303b20, Pol 1319b35, Rhet 1373a35, Rhet 1396a25, Rhet 1418b10.
+- An audit's reason for passing over earlier readings is not weighed in the vote, only the readings.
+
+The moves, with reasons and all readings, are in `moves/`, one file a work, and in one list in `moves/README.md`. In a move settled by count, "stays" means that the number stays on the line's own first words, not on the audit's.
+Only my own works have been changed: six numbers in `../bekker-audit-pn-ma-ia-pa`.
+
 ## Files
 
 `draw.py` (the draws), `score.py` (every figure here: `score.py OUT READ --final`), `pool.py` (how many numbers had been in dispute), `BRIEF.md` and `check.py` (the readers' brief and answer check), `data/` (keys and
-all readings: `second/`, `fresh/`, `again/`).
+all readings: `second/`, `fresh/`, `again/`; `set-p/` and `set-q/`, the main and the second model on the rest; `old.json`, every reading the audits had taken). For the rest: `own.py`, `draw.py … rest`, `pack.py`, `gather.py`, `rest.py`, `moves.py`.

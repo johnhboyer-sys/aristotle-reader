@@ -1,0 +1,92 @@
+{
+ "work": "MM",
+ "read": 11,
+ "move": [],
+ "record": [
+  {
+   "n": "1193a5",
+   "chapter": "1.29",
+   "audit": {
+    "word": 48,
+    "words": "say or do anything before anybody for such",
+    "rule": "R4"
+   },
+   "other": {
+    "word": 45,
+    "words": "is afraid to say or do anything before",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    48,
+    45,
+    48,
+    48,
+    45,
+    45
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  }
+ ],
+ "stay": [
+  {
+   "n": "1184b15",
+   "chapter": "1.3",
+   "audit": {
+    "word": 172,
+    "words": "may be both used and had the using",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 175,
+    "words": "used and had the using is always better",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "3 of 6 readings here, 3 on the audit's word. χρῆσις καὶ ἕξις = used and had",
+   "close": false,
+   "readings": [
+    172,
+    175,
+    172,
+    172,
+    175,
+    175
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  },
+  {
+   "n": "1191b15",
+   "chapter": "1.21",
+   "audit": {
+    "word": 228,
+    "words": "the man who acts for the sake of",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 232,
+    "words": "for the sake of right and nothing else",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "4 of 8 readings here, 4 on the audit's word. τοῦ καλοῦ ἕνεκεν = for the sake of right",
+   "close": false,
+   "readings": [
+    232,
+    228,
+    228,
+    232,
+    228,
+    228,
+    232,
+    232
+   ],
+   "audit_count": 4,
+   "other_count": 4
+  }
+ ]
+}

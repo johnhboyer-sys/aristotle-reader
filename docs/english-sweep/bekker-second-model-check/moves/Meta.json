@@ -1,0 +1,248 @@
+{
+ "work": "Meta",
+ "read": 100,
+ "move": [
+  {
+   "n": "993b10",
+   "chapter": "2.1",
+   "audit": {
+    "word": 153,
+    "words": "blaze of day so is the reason in",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 150,
+    "words": "are to the blaze of day so is",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"are to the blaze of day\": all own, no earlier word follows: stays",
+   "close": false,
+   "readings": [
+    150,
+    153,
+    153,
+    150,
+    150,
+    150
+   ],
+   "audit_count": 2,
+   "other_count": 4
+  },
+  {
+   "n": "1091b15",
+   "chapter": "14.4",
+   "audit": {
+    "word": 396,
+    "words": "they thought its substance lay mainly in its",
+    "rule": "R2"
+   },
+   "other": {
+    "word": 405,
+    "words": "This then is the problem -which of the",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"they thought\": own 4 (they thought, lay mainly), earlier 5 (its substance, in its unity): goes on to the new sentence",
+   "close": false,
+   "readings": [
+    405,
+    405,
+    396,
+    405,
+    405,
+    405
+   ],
+   "audit_count": 1,
+   "other_count": 5
+  },
+  {
+   "n": "1034a10",
+   "chapter": "7.9",
+   "audit": {
+    "word": 16,
+    "words": "e g health while others are not e",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 10,
+    "words": "spontaneously as well as by art e g",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"spontaneously as well as by art\": own 4 (as well as = καί), earlier 2 (by art): stays",
+   "close": false,
+   "readings": [
+    16,
+    16,
+    16,
+    10,
+    10
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1039b10",
+   "chapter": "7.14",
+   "audit": {
+    "word": 309,
+    "words": "for it is after nothing else that the",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 297,
+    "words": "the 'animal' in each species will be the",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the animal in each species\": own 5, earlier 2 to 4 (will be, the substance): stays",
+   "close": false,
+   "readings": [
+    309,
+    297,
+    309,
+    297,
+    297
+   ],
+   "audit_count": 2,
+   "other_count": 3
+  },
+  {
+   "n": "1064b30",
+   "chapter": "11.8",
+   "audit": {
+    "word": 174,
+    "words": "on non-being That a science of the accidental",
+    "rule": "R2"
+   },
+   "other": {
+    "word": 171,
+    "words": "spends his time on non-being That a science",
+    "rule": "R2"
+   },
+   "by": "readings",
+   "why": "3 of 5 readings here, 2 on the audit's word. περὶ τὸ μὴ ὂν διατρίβειν = spends his time on non-being; five closing words, so no R5",
+   "close": false,
+   "readings": [
+    174,
+    171,
+    174,
+    171,
+    171
+   ],
+   "audit_count": 2,
+   "other_count": 3
+  }
+ ],
+ "record": [
+  {
+   "n": "1046a5",
+   "chapter": "9.1",
+   "audit": {
+    "word": 166,
+    "words": "We have pointed out elsewhere that 'potency' and",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 170,
+    "words": "elsewhere that 'potency' and the word 'can' have",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    166,
+    166,
+    166,
+    170,
+    172
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1077a35",
+   "chapter": "13.2",
+   "audit": {
+    "word": 1047,
+    "words": "we have no experience of anything that can",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 1057,
+    "words": "together out of lines or planes or points",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    1047,
+    1057,
+    1047,
+    1057,
+    1063
+   ],
+   "audit_count": 2,
+   "other_count": 2
+  }
+ ],
+ "stay": [
+  {
+   "n": "1025a15",
+   "chapter": "5.30",
+   "audit": {
+    "word": 8,
+    "words": "can be truly asserted but neither of necessity",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 11,
+    "words": "asserted but neither of necessity nor usually e",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "no earlier line's words outnumber the own from either place, so R7 decides nothing; it is a question of R1 (\"can be\" or \"asserted\"), and the readings favour \"can be\", four to three",
+   "close": false,
+   "readings": [
+    11,
+    8,
+    8,
+    8,
+    8,
+    11,
+    11
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  },
+  {
+   "n": "1069b7",
+   "chapter": "12.2",
+   "audit": {
+    "word": 46,
+    "words": "for the contraries do not change Further something",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 0,
+    "words": "Sensible substance is changeable Now if change proceeds",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "2 of 5 readings here, 3 on the audit's word. chapter opens inside this line: its first word",
+   "close": false,
+   "readings": [
+    46,
+    46,
+    46,
+    0,
+    0
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  }
+ ]
+}

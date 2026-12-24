@@ -1,0 +1,587 @@
+[
+ {
+  "n": "Meta 982b20",
+  "i": 632,
+  "w": "to escape from ignorance",
+  "rule": "R1",
+  "why": "τὸ φεύγειν = to escape; 'in order' goes with διά before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 994a15",
+  "i": 179,
+  "w": "the final term is",
+  "rule": "R2",
+  "why": "closing word τελευταῖον; own 3 (the final term), earlier 2 (of none): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1037a10",
+  "i": 811,
+  "w": "the individual is analogous",
+  "rule": "R1",
+  "why": "τὸ καθ' ἕκαστον comes first in English; own 2, earlier 2 (is analogous): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1056b3",
+  "i": 0,
+  "w": "We might raise similar",
+  "rule": "R1",
+  "why": "chapter and line open together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1071a35",
+  "i": 555,
+  "w": "the causes of substances",
+  "rule": "R1",
+  "why": "αἴτια = the causes; own 2, earlier 2 (of substances) at that point and own leads by 'sense': stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1073a10",
+  "i": 964,
+  "w": "have finite magnitude, and",
+  "rule": "R1",
+  "why": "ἂν ἔχοι = have; own 1, earlier 1 (finite): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1086b10",
+  "i": 1481,
+  "w": "gave separate existence to",
+  "rule": "R1",
+  "why": "ἐξέθεσαν with τὰς καθόλου λεγομένας; own more than earlier (these): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 186a30",
+  "i": 385,
+  "w": "over and above what",
+  "rule": "R1",
+  "why": "παρὰ τὸ λευκόν = over and above what is white",
+  "free": false,
+  "objection": {
+   "i": 380,
+   "w": "anything that can exist",
+   "why": "οὐθὲν χωριστόν of this line already stands here"
+  }
+ },
+ {
+  "n": "Phys 227b15",
+  "i": 191,
+  "w": "as to whether a",
+  "rule": "R1",
+  "why": "εἰ = as to whether; 'may be raised' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 236b20",
+  "i": 12,
+  "w": "for the time in",
+  "rule": "R6",
+  "why": "clause opens with 'for' (δ'), rendering this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 238b10",
+  "i": 916,
+  "w": "for the motion of",
+  "rule": "R1",
+  "why": "τὸ ἄπειρον κινηθῆναι; ἄλλως alone comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 240b20",
+  "i": 215,
+  "w": "it cannot be in",
+  "rule": "R2",
+  "why": "closing words; own 3 (it cannot be), earlier 2 (of itself): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 247a10",
+  "i": 960,
+  "w": "that depend upon action",
+  "rule": "R1",
+  "why": "ἐν τῇ πράξει = that depend upon action; 'those' is αἱ before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 247a15",
+  "i": 1028,
+  "w": "the presence in any",
+  "rule": "R1",
+  "why": "ἐγγιγνομένης/ἐγγίγνεται with vice and virtue; own far more than earlier (of pleasure or pain): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 260b5",
+  "i": 270,
+  "w": "we cannot have this",
+  "rule": "R2",
+  "why": "closing words; own 3 (we cannot have), earlier 3 (this without locomotion): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 281a10",
+  "i": 660,
+  "w": "a power to effect",
+  "rule": "R1",
+  "why": "τὰ μόρια δύναται = a power to effect any part; 'also' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 297b30",
+  "i": 1413,
+  "w": "the form of this",
+  "rule": "R1",
+  "why": "τοῦ σχήματος = the form of this line; own far more than earlier (the earth's): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 409a10",
+  "i": 1511,
+  "w": "the same and not",
+  "rule": "R1",
+  "why": "τὴν αὐτὴν ψυχήν = the same ... soul",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 413a5",
+  "i": 1071,
+  "w": "It is not then",
+  "rule": "R6",
+  "why": "clause opens with οὐκ ἄδηλον of this line; own 6, earlier 4 before 'certain'",
+  "free": false,
+  "objection": {
+   "i": 1081,
+   "w": "certain parts of it",
+   "why": "τινὰ αὐτῆς, the line's first words, stand here"
+  }
+ },
+ {
+  "n": "DA 429a10",
+  "i": 0,
+  "w": "We must next discuss",
+  "rule": "R1",
+  "why": "chapter and line open together",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 430b15",
+  "i": 409,
+  "w": "the reason thinks within",
+  "rule": "R1",
+  "why": "νοεῖ = the reason thinks",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 430b20",
+  "i": 519,
+  "w": "But as for the",
+  "rule": "R1",
+  "why": "ἡ δὲ στιγμή opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 336b15",
+  "i": 531,
+  "w": "measure, is a year",
+  "rule": "R4",
+  "why": "μείζων...ἐλάττων come after the rest of the line's English; 6/15 of 521-544",
+  "free": false,
+  "objection": {
+   "i": 540,
+   "w": "longer and to others",
+   "why": "μείζων itself stands here"
+  }
+ },
+ {
+  "n": "Mete 342b25",
+  "i": 6,
+  "w": "the nature of comets",
+  "rule": "R1",
+  "why": "περὶ τῶν κομητῶν; 'Let us go on to explain' is λέγωμεν of the next line",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Let us go on",
+   "why": "chapter's first line would read better at the chapter's first word"
+  }
+ },
+ {
+  "n": "Mete 344b10",
+  "i": 488,
+  "w": "the comet necessarily appears",
+  "rule": "R1",
+  "why": "τὸν κομήτην; own 4 (the comet, to follow), earlier 4 (necessarily appears, the same): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 359a20",
+  "i": 2368,
+  "w": "what we have said",
+  "rule": "R2",
+  "why": "τοῖς εἰρημένοις = what we have said; 'bear out' goes with μαρτύριον before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 363a21",
+  "i": 4,
+  "w": "the position of the",
+  "rule": "R1",
+  "why": "περὶ θέσεως; 'Let us now explain' is νῦν λέγωμεν of a later line",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Let us now explain",
+   "why": "chapter's first line would read better at the chapter's first word"
+  }
+ },
+ {
+  "n": "Mete 365b15",
+  "i": 409,
+  "w": "which are not excessively",
+  "rule": "R1",
+  "why": "διαφέροντας = which are ... subject; own 2, earlier 1 (not): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 366a30",
+  "i": 452,
+  "w": "It is the confined",
+  "rule": "R6",
+  "why": "clause opens with διὰ τὴν στενότητα of this line; only 'these' is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 373a25",
+  "i": 595,
+  "w": "it is clear that",
+  "rule": "R2",
+  "why": "closing στάσιν φανερόν; own more than earlier (no, can): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 389a10",
+  "i": 893,
+  "w": "some wines and urine",
+  "rule": "R1",
+  "why": "ἔνιοι = some; own 1, earlier 1 (wines): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1356b30",
+  "i": 961,
+  "w": "from other statements that",
+  "rule": "R1",
+  "why": "διὰ τοιούτων = from other statements that are so",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1363a15",
+  "i": 1051,
+  "w": "the Corinthians conceived themselves",
+  "rule": "R1",
+  "why": "ὑπέλαβον Κορίνθιοι; own 4, earlier 3 (to be insulted): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1367a5",
+  "i": 779,
+  "w": "not oneself; and services",
+  "rule": "R1",
+  "why": "μὴ περὶ αὑτόν = not oneself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1372b20",
+  "i": 876,
+  "w": "that you want necessaries",
+  "rule": "R1",
+  "why": "ὡς ἀναγκαίου = that you want necessaries",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1379b10",
+  "i": 1290,
+  "w": "that those kindnesses were",
+  "rule": "R2",
+  "why": "ὡς παρὰ ἡττόνων = that ... conferred by inferiors",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1394b30",
+  "i": 474,
+  "w": "the supplement first and",
+  "rule": "R1",
+  "why": "ἐπίλογον = the supplement; own 2, earlier 1 (first): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1403a20",
+  "i": 57,
+  "w": "just as there are",
+  "rule": "R1",
+  "why": "ὥσπερ = just as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1406a25",
+  "i": 341,
+  "w": "school of the Muses",
+  "rule": "R1",
+  "why": "μουσεῖον; own 4, earlier 3 (had he inherited): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1408a20",
+  "i": 122,
+  "w": "This aptness of language",
+  "rule": "R1",
+  "why": "ἡ οἰκεία λέξις; own 4, earlier 3 (makes people believe): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1257a20",
+  "i": 259,
+  "w": "community, indeed, which is",
+  "rule": "R1",
+  "why": "κοινωνίᾳ = community; own 1, earlier 1 (indeed): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1281b10",
+  "i": 158,
+  "w": "among them they understand",
+  "rule": "R2",
+  "why": "closing πάντες = among them they; own 3, earlier 2 (the whole): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1288b40",
+  "i": 377,
+  "w": "would have none but",
+  "rule": "R1",
+  "why": "ζητοῦσι μόνον; own 4, earlier 3 (the most perfect): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1293a5",
+  "i": 329,
+  "w": "receive pay, and therefore",
+  "rule": "R4",
+  "why": "have leisure to exercise comes after 'including the poor'; 28/38 of 289-342",
+  "free": false,
+  "objection": {
+   "i": 325,
+   "w": "including the poor who",
+   "why": "this line's English begins here; R4's word falls inside the phrase"
+  }
+ },
+ {
+  "n": "Pol 1305a35",
+  "i": 633,
+  "w": "These are the principal",
+  "rule": "R6",
+  "why": "clause opens with διὰ ταύτας of this line and the words before are its own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1308b40",
+  "i": 1073,
+  "w": "democracy and aristocracy be",
+  "rule": "R5",
+  "why": "four closing words with 10 words of the earlier line following; 9/13 of 1063-1077",
+  "free": false,
+  "objection": {
+   "i": 1063,
+   "w": "If office brought no",
+   "why": "the line's own words εἰ τοῦτο κατασκευάσειε stand here"
+  }
+ },
+ {
+  "n": "Pol 1316b31",
+  "i": 4,
+  "w": "the varieties of the",
+  "rule": "R1",
+  "why": "Πόσαι διαφοραί = the varieties; 'We have considered' is εἴρηται later",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "We have now considered",
+   "why": "chapter's first line would read better at the chapter's first word"
+  }
+ },
+ {
+  "n": "Pol 1330a20",
+  "i": 685,
+  "w": "while others are so",
+  "rule": "R7",
+  "why": "own 2 (to blows), earlier 3 (with their neighbors): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1341b30",
+  "i": 110,
+  "w": "we would refer the",
+  "rule": "R1",
+  "why": "ἀποδώσομεν with ἀκριβολογίαν; 'to these' is the next line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1341b35",
+  "i": 163,
+  "w": "a mode corresponding to",
+  "rule": "R1",
+  "why": "τῶν ἁρμονιῶν = a mode",
+  "free": false,
+  "objection": {
+   "i": 158,
+   "w": "each having, as they",
+   "why": "this line's English (πρὸς ἕκαστα) begins here"
+  }
+ },
+ {
+  "n": "Pol 1342a5",
+  "i": 285,
+  "w": "For feelings such as",
+  "rule": "R1",
+  "why": "γὰρ ... πάθος = For feelings",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Juv 475a5",
+  "i": 119,
+  "w": "live as long as",
+  "rule": "R7",
+  "why": "own 1 (some), earlier 2 (of which): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 649b20",
+  "i": 160,
+  "w": "strictly and absolutely applicable",
+  "rule": "R2",
+  "why": "τὸ κυρίως καὶ ἁπλῶς; own 3, earlier 1 (applicable): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 657b20",
+  "i": 509,
+  "w": "to have one starting-point",
+  "rule": "R1",
+  "why": "εἶναι = to have; own 2, earlier 2 (one starting-point): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 659b35",
+  "i": 1034,
+  "w": "other animals, and, in",
+  "rule": "R7",
+  "why": "own 3 (nature has made), earlier 5 (man's tongue unlike that of): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 661b25",
+  "i": 394,
+  "w": "strike in fighting, and",
+  "rule": "R1",
+  "why": "πληγῆς = strike; 'such animals as' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 662b35",
+  "i": 128,
+  "w": "There are horns, however",
+  "rule": "R1",
+  "why": "Τῶν δὲ διχαλῶν opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 680b15",
+  "i": 2476,
+  "w": "Now the necessary symmetry",
+  "rule": "R6",
+  "why": "'Now' (μήν) opens the clause; the other words before are supplied or this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 689b5",
+  "i": 3643,
+  "w": "they have a kind",
+  "rule": "R2",
+  "why": "ἔχουσί τινα στόλον; own 7, earlier 6 (at any rate a small representative; 'of it' supplied): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 696b20",
+  "i": 1233,
+  "w": "than such as are",
+  "rule": "R7",
+  "why": "own 2 (act, more), earlier 4 (with force and rapidity): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "MM 1193a5",
+  "i": 45,
+  "w": "is afraid to say",
+  "rule": "R1",
+  "why": "εὐλαβούμενος = is afraid",
+  "free": false,
+  "objection": null
+ }
+]

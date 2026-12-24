@@ -1,0 +1,608 @@
+[
+ {
+  "n": "Meta 997a35",
+  "i": 1240,
+  "w": "or that there are others",
+  "rule": "R7",
+  "why": "φατέον = must we say; own 3 (must we say), earlier 5 (that sensible substances alone exist): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1014a5",
+  "i": 751,
+  "w": "as, for instance, if",
+  "rule": "R7",
+  "why": "ἐγγύτερον = nearer; own 1 (nearer), earlier 2 (than others): moves to οἷον εἰ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1019b20",
+  "i": 635,
+  "w": "kind of capacity there is",
+  "rule": "R1",
+  "why": "δύναμιν = kind of capacity; 'to either' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1028b5",
+  "i": 483,
+  "w": "others more than one",
+  "rule": "R7",
+  "why": "φασιν = assert; own 1 (assert), earlier 3 (to be one): moves to οἱ δὲ πλείω",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1069b7",
+  "i": 0,
+  "w": "Sensible substance is changeable",
+  "rule": "R1",
+  "why": "chapter opens inside this line: its first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1070b15",
+  "i": 321,
+  "w": "e.g. flesh or bone",
+  "rule": "R7",
+  "why": "γίγνεται ἕν = unity which is produced; own 4, earlier 7 (out of the hot and the cold): moves to οἷον σὰρξ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1076b25",
+  "i": 363,
+  "w": "there will be, belonging",
+  "rule": "R6",
+  "why": "ἔσονται = there will be; word after the comma",
+  "free": false,
+  "objection": {
+   "i": 362,
+   "w": "therefore, there will be",
+   "why": "τοίνυν = therefore is this line's own opener"
+  }
+ },
+ {
+  "n": "Meta 1082b30",
+  "i": 1659,
+  "w": "for if we do",
+  "rule": "R7",
+  "why": "λέγειν = say; own 2 (say that), earlier 14 (when we count … given number): moves to οὔτε γὰρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 188a15",
+  "i": 1069,
+  "w": "another in which it is",
+  "rule": "R1",
+  "why": "ὡς οὔ = another in which it is not; 'there is' is ἔστι of the line before (from 'but': own 1, earlier 2)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 196b30",
+  "i": 306,
+  "w": "comes to pass among events",
+  "rule": "R4",
+  "why": "ἕνεκά του γιγνομένοις = events for the sake of something, after 8 of the line's other 14 words; 6/27 of words 297-335",
+  "free": false,
+  "objection": {
+   "i": 301,
+   "w": "a thing of this kind",
+   "why": "the fraction parts 'a thing of this kind' from its verb; this line's English begins at 'a thing'"
+  }
+ },
+ {
+  "n": "Phys 197b20",
+  "i": 311,
+  "w": "have an external cause",
+  "rule": "R1",
+  "why": "ὧν ἔξω τὸ αἴτιον = have an external cause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 226a25",
+  "i": 873,
+  "w": "Quantity, and Place: for",
+  "rule": "R1",
+  "why": "ποσὸν καὶ τὸ ποὺ = Quantity, and Place",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 229b5",
+  "i": 485,
+  "w": "taught as contrary to being",
+  "rule": "R4",
+  "why": "μὴ δι' αὑτοῦ = by another, after 5 of the line's other 7 words; 10/16 of words 467-494",
+  "free": false,
+  "objection": {
+   "i": 493,
+   "w": "by another, it being possible",
+   "why": "'taught as contrary' is the line before's; the line opens at 'by another'"
+  }
+ },
+ {
+  "n": "Phys 235b10",
+  "i": 48,
+  "w": "with changing, is at any",
+  "rule": "R7",
+  "why": "μεταβάλλειν … ἀπολείπειν, earliest at leaving; own 1 (leaving), earlier 3 (if not identical): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 251a20",
+  "i": 574,
+  "w": "that which was capable",
+  "rule": "R1",
+  "why": "τὸ δυνατὸν = that which was capable; only ἐγένετο comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 260a20",
+  "i": 6,
+  "w": "however, if we start afresh",
+  "rule": "R1",
+  "why": "Οὐ μὴν ἀλλὰ = however; the words before render the next line",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "This matter will be made",
+   "why": "the chapter's first line should stand on its first word"
+  }
+ },
+ {
+  "n": "Cael 276a25",
+  "i": 89,
+  "w": "a thing moves by constraint",
+  "rule": "R6",
+  "why": "clause opens with φέρεται βίᾳ of this line",
+  "free": false,
+  "objection": {
+   "i": 85,
+   "w": "On the other hand, a",
+   "why": "δὲ = On the other hand, this line's own opener"
+  }
+ },
+ {
+  "n": "Cael 289b30",
+  "i": 423,
+  "w": "and that the pace of",
+  "rule": "R7",
+  "why": "ἔξω = the outer; own 2 (the outer), earlier 3 (are the swifter), 'stars' supplied: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 297a10",
+  "i": 721,
+  "w": "the jostling of parts greater",
+  "rule": "R6",
+  "why": "ἔλαττον ὑπὸ τοῦ μείζονος ὠθούμενον = the jostling of parts; 'and' is the line before's καὶ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 406a10",
+  "i": 216,
+  "w": "and yet it is not",
+  "rule": "R6",
+  "why": "δὲ … τόδε = and yet it; own 3 (and yet it), earlier 3 (is not true): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 411b15",
+  "i": 2286,
+  "w": "what power is it",
+  "rule": "R1",
+  "why": "τίν' ἔχει δύναμιν = what power",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 419b15",
+  "i": 162,
+  "w": "when struck, but bronze",
+  "rule": "R7",
+  "why": "ἔρια = wool; own 1 (wool), earlier 3 or more (produces no sound): moves to ἂν πληγῇ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 430a10",
+  "i": 4,
+  "w": "as are found in nature",
+  "rule": "R1",
+  "why": "ὥσπερ ἐν ἁπάσῃ τῇ φύσει = as are found in nature as a whole",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "The same differences, however, as",
+   "why": "the chapter's first line should stand on its first word"
+  }
+ },
+ {
+  "n": "GC 315a30",
+  "i": 56,
+  "w": "the conditions under which things",
+  "rule": "R1",
+  "why": "ὅπως ὑπάρχει = the conditions under which; R7 would leave only two own words (and … coming-to-be): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 323a10",
+  "i": 649,
+  "w": "to 'act' and 'suffer action'",
+  "rule": "R2",
+  "why": "ποιητικά = to act; own 3 (to act and), earlier 2 (suffer action): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 327b10",
+  "i": 237,
+  "w": "are clear, the difficulties",
+  "rule": "R1",
+  "why": "ὄντων φανερῶν = are clear",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 336a30",
+  "i": 240,
+  "w": "and they must be contrasted",
+  "rule": "R7",
+  "why": "κινήσεις = The movements; own 2, earlier at least 5 (must be more than one): moves to καὶ ἐναντίας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 357b5",
+  "i": 894,
+  "w": "the flesh in sweat",
+  "rule": "R1",
+  "why": "σαρκῶν = the flesh; own 2, earlier 2 (in sweat): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 371a30",
+  "i": 795,
+  "w": "work in all these cases",
+  "rule": "R5",
+  "why": "three closing words (Such evidence), 16 earlier words follow; 8/11 of words 782-799",
+  "free": false,
+  "objection": {
+   "i": 800,
+   "w": "but we sometimes get direct",
+   "why": "the fraction falls in the line before's English; the line's next sentence opens at 'but'"
+  }
+ },
+ {
+  "n": "Mete 378a20",
+  "i": 756,
+  "w": "kinds of bodies that originate",
+  "rule": "R1",
+  "why": "τὰ εἴδη = kinds; 'two' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1355b10",
+  "i": 1548,
+  "w": "further, that its function",
+  "rule": "R1",
+  "why": "καὶ ὅτι = further, that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1356b20",
+  "i": 853,
+  "w": "Types of oratory, I say",
+  "rule": "R7",
+  "why": "ῥητορείας = of oratory; own 2, earlier 3 (has its advantages): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1359a35",
+  "i": 80,
+  "w": "for this class includes some",
+  "rule": "R1",
+  "why": "ἔστιν γὰρ = for this class includes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1364b10",
+  "i": 1422,
+  "w": "each science being authoritative",
+  "rule": "R2",
+  "why": "ἑκάστη = each science; own 2, earlier 2 (being authoritative): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1364b30",
+  "i": 1765,
+  "w": "least desire to bring about",
+  "rule": "R7",
+  "why": "δὲ = whereas; own 1 (whereas), earlier 3 (those things which, ὅσων): moves to ἧττον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1370b15",
+  "i": 677,
+  "w": "Some pleasant feeling is associated",
+  "rule": "R5",
+  "why": "one closing word (comparatively little), 14 earlier words follow: goes to the next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1373a35",
+  "i": 1760,
+  "w": "in his household or to",
+  "rule": "R7",
+  "why": "ὕβρεις = outrages; own 1 (outrages), earlier 3 (to the women): moves to οἰκείων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1403a5",
+  "i": 753,
+  "w": "the Analytics that no Fallible",
+  "rule": "R2",
+  "why": "Ἀναλυτικῶν = the Analytics; the line has no other words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1258a15",
+  "i": 1300,
+  "w": "the art of wealth-getting which",
+  "rule": "R1",
+  "why": "ἀναγκαίας χρηματιστικῆς = the art of wealth-getting which is unnecessary",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1260b20",
+  "i": 1087,
+  "w": "Of these matters, enough",
+  "rule": "R7",
+  "why": "κοινωνοὶ γίνονται = grow up to be citizens; own 5, earlier 7 (and half the free persons … are women; 'in a state' supplied): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1274a30",
+  "i": 510,
+  "w": "as Charondas was of Zaleucus",
+  "rule": "R6",
+  "why": "δὲ Χαρώνδαν = as Charondas; own 2, earlier 2 (of Zaleucus): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1276a20",
+  "i": 168,
+  "w": "view which considered only",
+  "rule": "R1",
+  "why": "ζήτησις = view",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1285a20",
+  "i": 302,
+  "w": "being more servile in character",
+  "rule": "R1",
+  "why": "δουλικώτεροι εἶναι = being more servile; word after the comma",
+  "free": false,
+  "objection": {
+   "i": 300,
+   "w": "For barbarians, being more servile",
+   "why": "the opener is this line's γὰρ … βάρβαροι"
+  }
+ },
+ {
+  "n": "Pol 1290b30",
+  "i": 519,
+  "w": "I mean different kinds",
+  "rule": "R7",
+  "why": "διαφοραί = differences; own 1, earlier 2 (in them): moves to λέγω δ' οἷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1291b40",
+  "i": 1596,
+  "w": "but a low one",
+  "rule": "R7",
+  "why": "εἶναι = are elected; own 2, earlier 6 (according to a certain property qualification): moves to βραχέων δὲ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1296a5",
+  "i": 789,
+  "w": "out of the middle constitutions",
+  "rule": "R4",
+  "why": "τῶν μέσων καὶ τῶν σύνεγγυς comes after 'it is not so likely' (πολὺ ἧττον), 5 of the other 7 words; 13/20 of words 769-798",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1300a40",
+  "i": 1499,
+  "w": "but more oligarchical than",
+  "rule": "R6",
+  "why": "ὀλιγαρχικώτερον δὲ = but more oligarchical; ὀλιγαρχικόν has no English here (the version says 'characteristic of a polity')",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "Pol 1311b25",
+  "i": 1209,
+  "w": "or attempted to kill officers",
+  "rule": "R4",
+  "why": "οἱ δ' ἐνεχείρησαν comes after 'which they deemed an insult', 5 of the other 7 words; 14/27 of words 1192-1224",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1312a25",
+  "i": 1655,
+  "w": "There are men who will",
+  "rule": "R6",
+  "why": "ἕκαστος προαιρεῖται κινδυνεύειν = men who will … risk their lives; only 'but' of this line would follow at R7: stays",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "Pol 1319a20",
+  "i": 679,
+  "w": "and in many respects similar",
+  "rule": "R7",
+  "why": "βέλτιστος = best; own 1 (best), earlier 3 (to an agricultural): moves",
+  "free": false,
+  "objection": {
+   "i": 684,
+   "w": "are a pastoral people",
+   "why": "'in many respects similar' is the next line's English; this line resumes at 'are a pastoral people'"
+  }
+ },
+ {
+  "n": "Pol 1331b10",
+  "i": 307,
+  "w": "of the city, respectively",
+  "rule": "R1",
+  "why": "ἀστυνομίαν = [care] of the city",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1331b25",
+  "i": 14,
+  "w": "what sort of elements",
+  "rule": "R4",
+  "why": "δεῖ συνεστάναι = should be composed, after all the line's other English; 9/20 of words 0-29",
+  "free": false,
+  "objection": {
+   "i": 18,
+   "w": "the state which is to",
+   "why": "'what sort' is ποίων of the line before; this line's English begins at 'the state'"
+  }
+ },
+ {
+  "n": "Pol 1340a10",
+  "i": 906,
+  "w": "the songs of Olympus exercise",
+  "rule": "R2",
+  "why": "μελῶν = the songs; own 2, earlier 2 (of Olympus), 'exercise' supplied: a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Insomn 462a25",
+  "i": 1444,
+  "w": "Some persons, too, return answers",
+  "rule": "R7",
+  "why": "σαφῶς ἐγνώρισαν = identified these clearly; own 3, earlier 5 (as soon as they awoke), 'with the real sounds' supplied: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Juv 473a20",
+  "i": 65,
+  "w": "and without the latter",
+  "rule": "R7",
+  "why": "καὶ ἡ διὰ τῶν μυκτήρων = Even the breath … nostrils; own 8, earlier 10 (passes through the windpipe out of the chest as well): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Juv 477a5",
+  "i": 297,
+  "w": "employ for this purpose",
+  "rule": "R1",
+  "why": "διὰ τοῦ κοίλου = employ … the hollow; 'for this purpose' supplied",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Juv 477b20",
+  "i": 257,
+  "w": "it in a hot place",
+  "rule": "R5",
+  "why": "four closing words (of ice), 12 earlier words follow; 17/21 of words 236-261",
+  "free": false,
+  "objection": {
+   "i": 262,
+   "w": "for the opposing quality would",
+   "why": "the fraction falls inside a phrase of the line before; ἐφθάρη γὰρ opens at 'for'"
+  }
+ },
+ {
+  "n": "IA 705a20",
+  "i": 203,
+  "w": "change of position by",
+  "rule": "R4",
+  "why": "ἐλαχίστοις χρώμενον μέρεσι = by the use of at least … parts, after 'makes its change of position'; 5/19 of words 194-226",
+  "free": false,
+  "objection": {
+   "i": 201,
+   "w": "makes its change of position",
+   "why": "the fraction falls inside the phrase; ποιεῖται τὴν μεταβολήν opens at 'makes'"
+  }
+ },
+ {
+  "n": "PA 649b35",
+  "i": 425,
+  "w": "In what sense, then",
+  "rule": "R7",
+  "why": "δεῖ τιθέναι τούτοις = We must attribute to such substances; own 6, earlier 11 (the possession … degree): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 667a30",
+  "i": 2294,
+  "w": "the vessels being indistinct",
+  "rule": "R1",
+  "why": "ἀδηλόφλεβα = the vessels being indistinct; own 8, earlier 4 (in all or most): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 675b35",
+  "i": 1903,
+  "w": "lies between the upper cavity",
+  "rule": "R7",
+  "why": "γὰρ = For; own 1 (For), earlier 2 (this jejunum): moves to μεταξὺ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 696b5",
+  "i": 1023,
+  "w": "For an operculum requires",
+  "rule": "R1",
+  "why": "ὅτι = For; the whole clause is this line's",
+  "free": false,
+  "objection": null
+ }
+]

@@ -30,6 +30,7 @@ needs three readings within two words of each other, and it is open if a second 
 
 - 149 soft numbers had one more blind reading: every one still open, close R7 counts, and lines whose first words come late. 4 that two readers had settled came out elsewhere; none is open now, and one of them (1237a5) moved.
 - 20 numbers had rested on a deciding reader with at least one blind reader against. All now have at least four readings. 4 moved: 1221a25, 1231a5, 1235a30, 1243a35.
+- The 20 disputed numbers no second model had read were read once more by each model (`../bekker-second-model-check/moves/`). None moved. Both words are recorded for 1230b10 and 1193a5, which turn on R4; 1184b15 and 1191b15 stay on a tie.
 - 13 numbers at chapter edges were read twice with both chapters' English joined. Both readings gave the same word every time.
 
 ## End check: 120 settled numbers at random, no options shown

@@ -1,0 +1,63 @@
+{
+ "work": "Juv",
+ "read": 12,
+ "move": [
+  {
+   "n": "470b15",
+   "chapter": "1.7",
+   "audit": {
+    "word": 100,
+    "words": "and then there is less need for respiration",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 105,
+    "words": "need for respiration These animals can remain under",
+    "rule": "R2"
+   },
+   "by": "readings",
+   "why": "4 of 7 readings here, 3 on the audit's word. δέονται τῆς ἀναπνοῆς = need for respiration; earlier 0: stays",
+   "close": false,
+   "readings": [
+    105,
+    105,
+    102,
+    100,
+    102,
+    105,
+    105
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  },
+  {
+   "n": "479b15",
+   "chapter": "1.25",
+   "audit": {
+    "word": 85,
+    "words": "or of water The following moreover is the",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 78,
+    "words": "the admission and expulsion of the breath or",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the admission and expulsion\": own 4, earlier 3 (of the breath): stays",
+   "close": false,
+   "readings": [
+    85,
+    85,
+    85,
+    78,
+    78,
+    78
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  }
+ ],
+ "record": [],
+ "stay": []
+}

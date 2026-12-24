@@ -1,0 +1,454 @@
+{
+ "work": "Rhet",
+ "read": 108,
+ "move": [
+  {
+   "n": "1374a20",
+   "chapter": "1.13",
+   "audit": {
+    "word": 812,
+    "words": "the laws have something to say The other",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 804,
+    "words": "We have now discussed the kind about which",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"We have now discussed\": own 4, earlier 4 (the kind about which): a tie, stays",
+   "close": false,
+   "readings": [
+    804,
+    812,
+    804,
+    812,
+    813,
+    804,
+    804,
+    804
+   ],
+   "audit_count": 3,
+   "other_count": 5
+  },
+  {
+   "n": "1360b30",
+   "chapter": "1.5",
+   "audit": {
+    "word": 292,
+    "words": "As we have already ascertained what happiness in",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 309,
+    "words": "what each of these parts of it is",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"As we have already ascertained\": own 3 (As, so, now), earlier 5 (let us try to ascertain = λάβωμεν), \"we have already ascertained what happiness in general is\" supplied: goes after them. Close: the readings are four to four, and it turns on taking those words as supplied",
+   "close": true,
+   "readings": [
+    292,
+    309,
+    292,
+    309,
+    292,
+    309,
+    309,
+    292
+   ],
+   "audit_count": 4,
+   "other_count": 4
+  },
+  {
+   "n": "1377a25",
+   "chapter": "1.15",
+   "audit": {
+    "word": 2078,
+    "words": "in a case where you demand that the",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 2070,
+    "words": "you yourself were unwilling to accept an oath",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"you yourself\": own 2, earlier 2 (were unwilling), \"to accept an oath\" supplied: a tie, stays. Close: turns on taking those words as supplied",
+   "close": true,
+   "readings": [
+    2070,
+    2078,
+    2078,
+    2078,
+    2070,
+    2070,
+    2070
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  },
+  {
+   "n": "1357a10",
+   "chapter": "1.2",
+   "audit": {
+    "word": 1250,
+    "words": "Reasonings of the former kind will necessarily be",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 1241,
+    "words": "are so little accepted that they call for",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"are so little accepted\": own 4, earlier 4 (they call for proof): a tie, stays",
+   "close": false,
+   "readings": [
+    1241,
+    1250,
+    1241,
+    1250,
+    1250,
+    1241,
+    1241
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  },
+  {
+   "n": "1373a35",
+   "chapter": "1.12",
+   "audit": {
+    "word": 1755,
+    "words": "outrages done to the women in his household",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 1760,
+    "words": "in his household or to himself or to",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"outrages\": own 1 or 2 (outrages done), earlier 3 (to the women): goes after them",
+   "close": false,
+   "readings": [
+    1755,
+    1755,
+    1760,
+    1755,
+    1755,
+    1760,
+    1760
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  },
+  {
+   "n": "1382b30",
+   "chapter": "2.5",
+   "audit": {
+    "word": 700,
+    "words": "something destructive will happen to us plainly nobody",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 706,
+    "words": "plainly nobody will be afraid who believes nothing",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"something destructive\": own 2, earlier 4 (will happen to us): goes after them",
+   "close": false,
+   "readings": [
+    700,
+    700,
+    700,
+    706,
+    706,
+    706,
+    706
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  },
+  {
+   "n": "1388a35",
+   "chapter": "2.11",
+   "audit": {
+    "word": 71,
+    "words": "It is therefore a good feeling felt by",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 66,
+    "words": "have not got them ourselves It is therefore",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"have not got them ourselves\": own 2 (have, got), earlier 2 (not, ourselves): a tie, stays",
+   "close": false,
+   "readings": [
+    71,
+    66,
+    71,
+    71,
+    66,
+    65
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  },
+  {
+   "n": "1396a25",
+   "chapter": "2.22",
+   "audit": {
+    "word": 508,
+    "words": "Suppose it to be Achilles whom we are",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 502,
+    "words": "we must do the same thing Suppose it",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"we must do the same thing\": own 3, earlier 3: a tie, stays",
+   "close": false,
+   "readings": [
+    508,
+    508,
+    508,
+    508,
+    508,
+    502,
+    502
+   ],
+   "audit_count": 5,
+   "other_count": 2
+  },
+  {
+   "n": "1396b25",
+   "chapter": "2.22",
+   "audit": {
+    "word": 994,
+    "words": "The demonstrative enthymeme is formed by the conjunction",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 988,
+    "words": "syllogistic proof and disproof in dialectic The demonstrative",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"syllogistic proof and\": own 3, earlier 3 (disproof in dialectic): a tie, stays",
+   "close": false,
+   "readings": [
+    994,
+    988,
+    988,
+    994,
+    994,
+    988,
+    988
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  },
+  {
+   "n": "1418b10",
+   "chapter": "3.17",
+   "audit": {
+    "word": 939,
+    "words": "begin with these like Callistratus in the Messenian",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 927,
+    "words": "the case for the other side contains a",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the case for the other side\": own 6, earlier 6 (contains a great variety of arguments): a tie, stays",
+   "close": false,
+   "readings": [
+    939,
+    939,
+    939,
+    939,
+    927,
+    927
+   ],
+   "audit_count": 4,
+   "other_count": 2
+  }
+ ],
+ "record": [
+  {
+   "n": "1397b15",
+   "chapter": "2.23",
+   "audit": {
+    "word": 573,
+    "words": "a man who strikes his father also strikes",
+    "rule": "R4"
+   },
+   "other": {
+    "word": 580,
+    "words": "strikes his neighbours follows from the principle that",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    573,
+    573,
+    573,
+    573,
+    580,
+    580,
+    580
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  }
+ ],
+ "stay": [
+  {
+   "n": "1368b15",
+   "chapter": "1.10",
+   "audit": {
+    "word": 182,
+    "words": "the bad quality or qualities that he himself",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 185,
+    "words": "or qualities that he himself possesses Thus it",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "3 of 7 readings here, 4 on the audit's word. ἢ μίαν ἢ πλείους = (quality) or qualities; the English is recast",
+   "close": false,
+   "readings": [
+    182,
+    182,
+    182,
+    182,
+    185,
+    185,
+    185
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  },
+  {
+   "n": "1355b10",
+   "chapter": "1.1",
+   "audit": {
+    "word": 1545,
+    "words": "It is clear further that its function is",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 1548,
+    "words": "further that its function is not simply to",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "2 of 6 readings here, 4 on the audit's word. καὶ ὅτι = further, that",
+   "close": false,
+   "readings": [
+    1545,
+    1545,
+    1545,
+    1545,
+    1548,
+    1548
+   ],
+   "audit_count": 4,
+   "other_count": 2
+  },
+  {
+   "n": "1369a30",
+   "chapter": "1.10",
+   "audit": {
+    "word": 847,
+    "words": "are important e g the sense of wealth",
+    "rule": "R2"
+   },
+   "other": {
+    "word": 857,
+    "words": "of being lucky or unlucky This shall be",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"are important\": the sentence ends at the colon and no earlier word stands before it: stays",
+   "close": false,
+   "readings": [
+    847,
+    847,
+    847,
+    847,
+    857,
+    857
+   ],
+   "audit_count": 4,
+   "other_count": 2
+  },
+  {
+   "n": "1397a15",
+   "chapter": "2.23",
+   "audit": {
+    "word": 90,
+    "words": "Then can we owe no gratitude to such",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 98,
+    "words": "As were constrained to do the good they",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "2 of 6 readings here, 4 on the audit's word. MOVED: ἀναγκασθείς τις εὖ δράσῃ = As were constrained to do the good, after the next line's English",
+   "close": false,
+   "readings": [
+    90,
+    90,
+    90,
+    90,
+    98,
+    98
+   ],
+   "audit_count": 4,
+   "other_count": 2
+  },
+  {
+   "n": "1414a5",
+   "chapter": "3.12",
+   "audit": {
+    "word": 553,
+    "words": "and therefore people think that if his name",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 558,
+    "words": "if his name is mentioned many times many",
+    "rule": "R6"
+   },
+   "by": "readings",
+   "why": "2 of 6 readings here, 4 on the audit's word. εἰ … πολλάκις = if his name is mentioned many times, after the comma",
+   "close": false,
+   "readings": [
+    553,
+    553,
+    553,
+    553,
+    558,
+    558
+   ],
+   "audit_count": 4,
+   "other_count": 2
+  }
+ ]
+}

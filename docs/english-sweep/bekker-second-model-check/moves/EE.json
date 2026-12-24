@@ -1,0 +1,35 @@
+{
+ "work": "EE",
+ "read": 9,
+ "move": [],
+ "record": [
+  {
+   "n": "1230b10",
+   "chapter": "3.2",
+   "audit": {
+    "word": 163,
+    "words": "it is clear that it has to do",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 170,
+    "words": "do with certain pleasures and pains and that",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    172,
+    163,
+    163,
+    163,
+    170,
+    172
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  }
+ ],
+ "stay": []
+}

@@ -1,0 +1,214 @@
+{
+ "work": "GC",
+ "read": 55,
+ "move": [
+  {
+   "n": "317b15",
+   "chapter": "1.3",
+   "audit": {
+    "word": 289,
+    "words": "the following concise restatement of our results must",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 296,
+    "words": "must here be offered In one sense things",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "5 of 9 readings here, 3 on the audit's word. νῦν λεκτέον = must here be offered",
+   "close": false,
+   "readings": [
+    296,
+    296,
+    296,
+    289,
+    289,
+    289,
+    296,
+    296,
+    292
+   ],
+   "audit_count": 3,
+   "other_count": 5
+  },
+  {
+   "n": "321a30",
+   "chapter": "1.5",
+   "audit": {
+    "word": 1466,
+    "words": "One might raise a further difficulty What is",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 1472,
+    "words": "What is 'that which grows' Is it that",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"One might raise a further difficulty\": own 2 (One, further), earlier 4 (might raise a difficulty): goes on to the new sentence",
+   "close": false,
+   "readings": [
+    1472,
+    1466,
+    1466,
+    1472,
+    1466,
+    1466,
+    1472,
+    1472,
+    1472
+   ],
+   "audit_count": 4,
+   "other_count": 5
+  }
+ ],
+ "record": [
+  {
+   "n": "322a20",
+   "chapter": "1.5",
+   "audit": {
+    "word": 2530,
+    "words": "come-to-be then by the accession not of quantified-flesh",
+    "rule": "R4"
+   },
+   "other": {
+    "word": 2535,
+    "words": "not of quantified-flesh but of a quantified-something In",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    2530,
+    2530,
+    2530,
+    2530,
+    2530,
+    2535,
+    2538,
+    2535
+   ],
+   "audit_count": 5,
+   "other_count": 2
+  },
+  {
+   "n": "318a25",
+   "chapter": "1.3",
+   "audit": {
+    "word": 1046,
+    "words": "the coming-to-be of this a passing-away of something",
+    "rule": "R4"
+   },
+   "other": {
+    "word": 1025,
+    "words": "is this form of change necessarily ceaseless Is",
+    "rule": "R6"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    1025,
+    1046,
+    1046,
+    1025,
+    1046,
+    1046,
+    1025,
+    1050
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  },
+  {
+   "n": "326b10",
+   "chapter": "1.8",
+   "audit": {
+    "word": 1903,
+    "words": "it would suffer action in the same way",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 1909,
+    "words": "same way even if it had no pores",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    1903,
+    1903,
+    1903,
+    1903,
+    1903,
+    1903,
+    1909,
+    1909
+   ],
+   "audit_count": 6,
+   "other_count": 2
+  },
+  {
+   "n": "329a5",
+   "chapter": "2.1",
+   "audit": {
+    "word": 187,
+    "words": "Now we may agree that the primary materials",
+    "rule": "R5"
+   },
+   "other": {
+    "word": 162,
+    "words": "of things Some for instance postulate Fire and",
+    "rule": "R2"
+   },
+   "by": "readings",
+   "why": "turns on R5",
+   "close": false,
+   "readings": [
+    191,
+    187,
+    191,
+    187,
+    187,
+    162,
+    162
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  }
+ ],
+ "stay": [
+  {
+   "n": "323b5",
+   "chapter": "1.7",
+   "audit": {
+    "word": 37,
+    "words": "neither of two 'likes' is more apt than",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 41,
+    "words": "is more apt than the other either to",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "4 of 8 readings here, 4 on the audit's word. μᾶλλον ... εἶναι = is more",
+   "close": false,
+   "readings": [
+    37,
+    41,
+    37,
+    37,
+    37,
+    41,
+    42,
+    41
+   ],
+   "audit_count": 4,
+   "other_count": 4
+  }
+ ]
+}

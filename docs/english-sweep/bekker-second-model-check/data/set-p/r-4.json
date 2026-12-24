@@ -1,0 +1,595 @@
+[
+ {
+  "n": "Meta 988b20",
+  "i": 520,
+  "w": "the way in which",
+  "rule": "R1",
+  "why": "MOVED: πῶς τούτων ἕκαστος εἴρηκε = the way in which each has spoken, after the next line's \"let us discuss\"",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 994b10",
+  "i": 651,
+  "w": "for the sake",
+  "rule": "R1",
+  "why": "ἕνεκα = for the sake; own 3 (for the sake), earlier 3 (of something else): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 997a20",
+  "i": 1044,
+  "w": "some subject its essential",
+  "rule": "R7",
+  "why": "own 1 (investigates), earlier 3 (with regard to = περί): goes after them, on τι ὑποκείμενον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1000a25",
+  "i": 1009,
+  "w": "most consistently-Empedocles even he",
+  "rule": "R7",
+  "why": "own 2 (one might), earlier 3 (suppose to speak): goes to μάλιστα ὁμολογουμένως",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1023a15",
+  "i": 109,
+  "w": "e g we say",
+  "rule": "R7",
+  "why": "own 3 (is said, that), earlier 12 (to be held by, in which it is as in a container): goes to οἷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1024a20",
+  "i": 149,
+  "w": "things must be such",
+  "rule": "R1",
+  "why": "δεῖ τοιαῦτα εἶναι = things must be such; also the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1039b10",
+  "i": 297,
+  "w": "the 'animal' in each",
+  "rule": "R1",
+  "why": "ἐν ἑκάστῳ ζῷον; own 5 (the animal in each species), earlier 4 (will be the substance): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1044b35",
+  "i": 220,
+  "w": "the matter of vinegar",
+  "rule": "R1",
+  "why": "ὕλη τοῦ ὄξους; no earlier word follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1046a5",
+  "i": 170,
+  "w": "elsewhere that",
+  "rule": "R4",
+  "why": "opening phrase (potency has several senses) follows διώρισται ἡμῖν; 166 + round(4/14 x 14)",
+  "free": false,
+  "objection": {
+   "i": 166,
+   "w": "We have pointed out",
+   "why": "170 is the next line's ἐν ἄλλοις; the sentence opens with this line's διώρισται ἡμῖν"
+  }
+ },
+ {
+  "n": "Meta 1059a20",
+  "i": 21,
+  "w": "the statements of others",
+  "rule": "R2",
+  "why": "εἰρημένα = the statements; own 2, earlier 2 (of others): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1071a20",
+  "i": 296,
+  "w": "The universal causes then",
+  "rule": "R2",
+  "why": "τὰ καθόλου; own 4 (the universal causes, then), earlier 4 (of which we spoke): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1091b25",
+  "i": 531,
+  "w": "For on this view",
+  "rule": "R6",
+  "why": "αἱ μονάδες = the units; the clause opens with this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 186a25",
+  "i": 299,
+  "w": "because it is used",
+  "rule": "R7",
+  "why": "own 6 (his assumption that one is used), earlier 7 (in a single sense only is false): goes to λεγομένου πολλαχῶς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 201b5",
+  "i": 850,
+  "w": "the fulfilment of what",
+  "rule": "R4",
+  "why": "ᾗ δυνατόν (as potential) follows most of the line's other English; 830 + round(13/20 x 31)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 216b35",
+  "i": 180,
+  "w": "the void turns out",
+  "rule": "R1",
+  "why": "αἴτιον τὸ κενόν; own 6 (the void, to be a condition), earlier 6 (turns out, not, of all movement): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 218a10",
+  "i": 231,
+  "w": "it always remain one",
+  "rule": "R6",
+  "why": "ἓν καὶ ταὐτὸν ἀεὶ διαμένει; back to the clause start after the dash",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 222b10",
+  "i": 532,
+  "w": "time which is not",
+  "rule": "R1",
+  "why": "χρόνου τὸ μὴ πόρρω = time which is not far; \"past\" is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 225a25",
+  "i": 1188,
+  "w": "that which is 'not-white'",
+  "rule": "R2",
+  "why": "μὴ λευκόν with its article; own 4 (that which is not-white), earlier 4 (might be a man): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 248a20",
+  "i": 195,
+  "w": "in a circle and",
+  "rule": "R1",
+  "why": "κύκλῳ is the earliest of the line's first three words",
+  "free": false,
+  "objection": {
+   "i": 190,
+   "w": "the motion of one",
+   "why": "\"the motion of one thing\" is this line's too (τουτὶ κινεῖσθαι); 195 cuts the phrase"
+  }
+ },
+ {
+  "n": "Phys 267b5",
+  "i": 1582,
+  "w": "the movent is never",
+  "rule": "R2",
+  "why": "τὸ κινοῦν οὐδεμίαν; own 4 (the movent, never, any), earlier 4 (is subject to change): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 267b25",
+  "i": 1957,
+  "w": "and does cause it",
+  "rule": "R7",
+  "why": "own 2 (a motion), earlier 3 (that is eternal): goes to καὶ ἄπειρον χρόνον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 273b25",
+  "i": 652,
+  "w": "to BD by diminishing",
+  "rule": "R7",
+  "why": "own 2 (a body), earlier 3 (of equal weight): goes to τῷ ΒΔ",
+  "free": false,
+  "objection": {
+   "i": 643,
+   "w": "from the infinite mass",
+   "why": "this line's ἀπὸ τοῦ ἀπείρου stands before the place, and 652 cuts \"equal weight to BD\""
+  }
+ },
+ {
+  "n": "DA 428b5",
+  "i": 1223,
+  "w": "Either we must say",
+  "rule": "R1",
+  "why": "ἤτοι = Either",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 319a25",
+  "i": 2125,
+  "w": "a not-being' when a",
+  "rule": "R7",
+  "why": "own 2 (they speak), earlier 5 (of a coming-to-be out of): goes to μὴ ὄντος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 326b10",
+  "i": 1909,
+  "w": "same way even if",
+  "rule": "R4",
+  "why": "ἔχον ἀλλ' αὐτὸ συνεχὲς ὄν follows all of πάσχοι τὸν αὐτὸν τρόπον; 1893 + round(10/19 x 31)",
+  "free": false,
+  "objection": {
+   "i": 1903,
+   "w": "it would suffer action",
+   "why": "1909 is inside \"in the same way\"; this line's English begins at \"it would suffer action\""
+  }
+ },
+ {
+  "n": "Mete 339a20",
+  "i": 100,
+  "w": "the affections of which",
+  "rule": "R7",
+  "why": "own 3 (the whole world), earlier 4 (surrounding the earth, then): goes after them",
+  "free": false,
+  "objection": {
+   "i": 93,
+   "w": "The whole world surrounding",
+   "why": "100 is the next line's πάθη; ὅλος κόσμος opens the line and the English sentence"
+  }
+ },
+ {
+  "n": "Mete 340b30",
+  "i": 1303,
+  "w": "take the reason why",
+  "rule": "R4",
+  "why": "ἐν τῷ ἄνω τόπῳ follows the rest of the line; 1300 + round(2/23 x 33)",
+  "free": false,
+  "objection": {
+   "i": 1300,
+   "w": "So we must take",
+   "why": "1303 is inside a phrase; the sentence opens with this line's οὖν … ὑποληπτέον"
+  }
+ },
+ {
+  "n": "Mete 345b20",
+  "i": 552,
+  "w": "move and so does",
+  "rule": "R7",
+  "why": "own 2 (the constellations), earlier 8 (included in the circle of the milky way): goes to κινεῖται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 348b25",
+  "i": 764,
+  "w": "For the same reason",
+  "rule": "R7",
+  "why": "τόπον is merged in \"the shortness\"; own 2, earlier 3 (of their fall): goes to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 363b20",
+  "i": 402,
+  "w": "at the winter solstice",
+  "rule": "R4",
+  "why": "ἐναντίος τούτῳ (it is its contrary) follows κατὰ διάμετρον κεῖται; 392 + round(5/12 x 25)",
+  "free": false,
+  "objection": {
+   "i": 407,
+   "w": "is diametrically opposite to",
+   "why": "402 is the line before's English; this line's begins at \"is diametrically opposite\""
+  }
+ },
+ {
+  "n": "Mete 364a30",
+  "i": 922,
+  "w": "to one another may",
+  "rule": "R7",
+  "why": "own 1 (are), earlier 3 (not diametrically opposite): goes to πρὸς ἀλλήλους",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 366a15",
+  "i": 295,
+  "w": "part of the day",
+  "rule": "R7",
+  "why": "own 2 (that, generally), earlier 3 (being, the calmest): goes to τῆς ἡμέρας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 375b25",
+  "i": 97,
+  "w": "the lines from K",
+  "rule": "R1",
+  "why": "προσπεσοῦνται αἱ ἀπὸ τοῦ Κ = the lines from K will fall; also the clause start; own words outnumber earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1368b30",
+  "i": 405,
+  "w": "how many and which",
+  "rule": "R1",
+  "why": "πόσα καὶ ποῖα = how many, and which",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1382a25",
+  "i": 91,
+  "w": "but so near as",
+  "rule": "R7",
+  "why": "own 1 (appear), earlier 2 (not remote): goes to ἀλλὰ σύνεγγυς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1258a20",
+  "i": 14,
+  "w": "getting wealth is the",
+  "rule": "R4",
+  "why": "οἰκονομικοῦ καὶ πολιτικοῦ follows most of the rest; 0 + round(9/61 x 95)",
+  "free": false,
+  "objection": {
+   "i": 11,
+   "w": "the art of getting",
+   "why": "14 is inside a phrase; this line's English begins at ἡ χρηματιστική, \"the art of getting wealth\""
+  }
+ },
+ {
+  "n": "Pol 1265a40",
+  "i": 636,
+  "w": "unlimited and he thinks",
+  "rule": "R7",
+  "why": "own 2 (the population), earlier 3 (is to remain = ἀφεῖναι): goes to ἀόριστον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1265b5",
+  "i": 708,
+  "w": "incapable of division as",
+  "rule": "R4",
+  "why": "μηδὲν ἔχειν (would get nothing) follows the rest of the line; 679 + round(20/31 x 45)",
+  "free": false,
+  "objection": {
+   "i": 717,
+   "w": "whether few or many",
+   "why": "708 is the line before's ἀδιαιρέτων; this line's English begins at \"whether few\""
+  }
+ },
+ {
+  "n": "Pol 1279a30",
+  "i": 104,
+  "w": "but governments which rule",
+  "rule": "R7",
+  "why": "own 3 (forms of government), earlier about 20 (therefore are those … common interest): goes to τὰς δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1286a15",
+  "i": 230,
+  "w": "a government acting according",
+  "rule": "R1",
+  "why": "οὐκ ἔστιν ἡ κατὰ γράμματα … πολιτεία = a government acting according to written laws is not",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1292b35",
+  "i": 180,
+  "w": "the distinction which naturally",
+  "rule": "R2",
+  "why": "ἐχομένην διαίρεσιν; own 8, earlier 0: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1300a15",
+  "i": 1088,
+  "w": "admits of three varieties",
+  "rule": "R2",
+  "why": "εἰσιν = admits of; own 2, earlier 2 (three varieties): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1310b25",
+  "i": 292,
+  "w": "since he had the",
+  "rule": "R7",
+  "why": "own 3 (if he desired), earlier 4 (in creating a tyranny): goes to διὰ τό",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1314a35",
+  "i": 1240,
+  "w": "is to make it",
+  "rule": "R7",
+  "why": "own 2 (the salvation), earlier 3 (of a tyranny): goes to τὸ ποιεῖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1319b25",
+  "i": 1145,
+  "w": "and converted into public",
+  "rule": "R1",
+  "why": "καὶ κοινά; own 1 (and), earlier 1 (converted): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1333b15",
+  "i": 1019,
+  "w": "may be refuted by",
+  "rule": "R1",
+  "why": "κατὰ τὸν λόγον ἐστὶν εὐέλεγκτα = may be refuted by argument",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1338a10",
+  "i": 341,
+  "w": "which we must study",
+  "rule": "R1",
+  "why": "δεῖ = must, stepping back over \"which we\"",
+  "free": false,
+  "objection": {
+   "i": 334,
+   "w": "there are branches of",
+   "why": "\"there are branches of learning\" is already this line's μανθάνειν ἄττα"
+  }
+ },
+ {
+  "n": "Pol 1339b35",
+  "i": 740,
+  "w": "For the end is",
+  "rule": "R7",
+  "why": "own 3 (has a likeness), earlier 5 (to the end of action): goes to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1340a5",
+  "i": 858,
+  "w": "to all ages and",
+  "rule": "R1",
+  "why": "πᾶσιν ἤθεσιν, \"all\" serving both nouns; own 2, earlier 1 (ages): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Sens 438a10",
+  "i": 842,
+  "w": "It is strange too",
+  "rule": "R7",
+  "why": "own 9 (even in his time … knowledge), earlier 14 (of the general subject … reflexion): goes to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Somn 454a10",
+  "i": 417,
+  "w": "it is clear that",
+  "rule": "R7",
+  "why": "own 4 (is, of the soul), earlier 5 (a movement, through the body): goes to φανερόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "IA 706b10",
+  "i": 228,
+  "w": "for man is the",
+  "rule": "R7",
+  "why": "own 1 (man), earlier 2 (par excellence = μάλιστα): goes to μάλιστα γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 647b20",
+  "i": 150,
+  "w": "face in no sense",
+  "rule": "R2",
+  "why": "πρόσωπον οὐδαμῶς; own 4 (face, in no sense), earlier 0, the rest being supplied: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 658a35",
+  "i": 355,
+  "w": "of the body For",
+  "rule": "R7",
+  "why": "own 2 (the condition), earlier 3 (of the rest): goes to σώματος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 670a15",
+  "i": 561,
+  "w": "the great vessel to",
+  "rule": "R1",
+  "why": "φλέβα τὴν μεγάλην; nothing of this line's follows the earlier words, so it stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "EE 1230b10",
+  "i": 170,
+  "w": "do with certain pleasures",
+  "rule": "R4",
+  "why": "τινας καὶ λύπας follows most of the rest; 158 + round(9/28 x 37)",
+  "free": false,
+  "objection": {
+   "i": 163,
+   "w": "it is clear that",
+   "why": "170 is inside \"has to do with\"; the clause opens with this line's φανερόν"
+  }
+ },
+ {
+  "n": "EE 1235a30",
+  "i": 505,
+  "w": "about friendship and when",
+  "rule": "R7",
+  "why": "own 2 (there are), earlier 3 (these two views): goes to περὶ φιλίας",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "EE 1243a35",
+  "i": 1546,
+  "w": "but useful friendship more",
+  "rule": "R7",
+  "why": "own 2 (moral friendship), earlier 3 (is more noble): goes to ἀναγκαιοτέρα δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "MM 1183a10",
+  "i": 1257,
+  "w": "the categories in that",
+  "rule": "R7",
+  "why": "own 1 (occurs), earlier 2 (in all): goes to ταῖς κατηγορίαις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "MM 1190a5",
+  "i": 111,
+  "w": "is good for health",
+  "rule": "R1",
+  "why": "ἀγαθὸν πρὸς ὑγίειαν = is good for health",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "MM 1191b15",
+  "i": 232,
+  "w": "for the sake of",
+  "rule": "R1",
+  "why": "τοῦ καλοῦ ἕνεκεν = for the sake of right",
+  "free": false,
+  "objection": null
+ }
+]

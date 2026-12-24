@@ -8,19 +8,19 @@ the places are in `proposed/*.yaml`, one file a work.
 
 | | numbers | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest | no live number | open | within 2 of the script |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sens | 192 | 55 | 24 | 32 | 29 | 49 | 89 | 3 | 1 | 154 of 192 |
+| Sens | 192 | 54 | 24 | 32 | 30 | 49 | 89 | 3 | 1 | 155 of 192 |
 | Mem | 60 | 18 | 7 | 5 | 10 | 18 | 127 | 2 | 0 | 50 of 60 |
 | Somn | 71 | 32 | 14 | 7 | 6 | 11 | 61 | 1 | 0 | 60 of 71 |
 | Insomn | 62 | 21 | 8 | 14 | 11 | 8 | 55 | 0 | 0 | 52 of 62 |
 | DivSomn | 31 | 13 | 5 | 8 | 3 | 2 | 25 | 0 | 0 | 28 of 31 |
 | Long | 44 | 31 | 2 | 6 | 3 | 2 | 26 | 0 | 0 | 42 of 44 |
-| Juv | 209 | 97 | 33 | 29 | 27 | 23 | 51 | 0 | 1 | 190 of 208 |
-| MA | 104 | 48 | 17 | 16 | 13 | 10 | 28 | 0 | 0 | 88 of 104 |
-| IA | 159 | 80 | 27 | 22 | 16 | 14 | 31 | 0 | 0 | 143 of 159 |
-| PA | 945 | 427 | 134 | 136 | 111 | 135 | 334 | 2 | 3 | 783 of 941 |
-| all | 1877 | 822 | 271 | 275 | 229 | 272 | 334 | 8 | 5 | 1590 of 1872 |
+| Juv | 209 | 97 | 32 | 30 | 26 | 24 | 51 | 0 | 1 | 190 of 208 |
+| MA | 104 | 48 | 16 | 16 | 14 | 10 | 28 | 0 | 0 | 89 of 104 |
+| IA | 159 | 80 | 27 | 23 | 15 | 14 | 31 | 0 | 0 | 142 of 159 |
+| PA | 945 | 426 | 134 | 137 | 111 | 135 | 334 | 2 | 3 | 784 of 941 |
+| all | 1877 | 820 | 269 | 278 | 229 | 273 | 334 | 8 | 5 | 1592 of 1872 |
 
-- 776 numbers move by more than two words. The worst live number is PA 652a35, 334 words off and in the wrong chapter. Next are 453a1 (127) and 452b1 (117).
+- 780 numbers move by more than two words. The worst live number is PA 652a35, 334 words off and in the wrong chapter. Next are 453a1 (127) and 452b1 (117).
 - **Open: 5** (439a5, 471b25, 641a5, 645a35, 687a20). Six to eight readings of each split. The file has one of the two words.
 - The English is too free to fix the line's start within about three words on 646b35, 657b20, 667b25, 668b5, 677b10 and 680b15.
 - The live number 678a20 is left out: our Greek has no line of that number. See `DATA-FAULTS.md`.
@@ -35,15 +35,18 @@ later reading contradicts it. Otherwise it needs three readings within two words
 |---|---|
 | two readers agree | 836 |
 | three or more readings, all agree | 672 |
-| three or more within two words, against others | 93 |
+| three or more within two words, against others | 87 |
 | a column start where the readers' word stands over R3 | 138 |
 | a chapter's first line, on the chapter's first word (a convention, not a reading) | 124 |
 | at a chapter's edge, where the Greek and the English divide differently | 8 |
 | 673b1, on its true words in the chapter before | 1 |
+| moved by the second readings | 6 |
 | open | 5 |
 
 - 84 numbers had rested on a deciding reader with at least one blind reader against. One or two more blind readings were added. **16 of them moved** by more than two words.
 - R7 was read again with its count spelled out (`R7-COUNT.md`) on the 357 close calls. In the short works 6 of 163 came out elsewhere.
+- **Second readings.** The 74 disputed numbers no second model had read were read once more by each model (`../bekker-second-model-check/moves/`). **6 moved**: 440b5, 470b15, 479b15, 703b25, 713a25 and 675b35, all but
+  470b15 by the R7 count. Both words are recorded for 437b25, 461a20, 679a15 and 679a35, which turn on R4 or R5. 657b20 stays.
 - 142 numbers whose first words come late in the English (R4 or not) were read again after the first PA check. 4 came out elsewhere, and none of them moved in the end.
 
 ## End checks: settled numbers at random, a fresh reader, no options shown
@@ -69,7 +72,7 @@ Chapter openings left out. The script counts a full stop, `·` and `;` as senten
 
 | R1 | R3 | R4 | R5 | R6 | R7 |
 |---|---|---|---|---|---|
-| 79 of 1013 | 75 of 227 | 35 of 114 | 8 of 46 | 14 of 129 | 55 of 220 |
+| 79 of 1013 | 75 of 227 | 35 of 114 | 8 of 46 | 14 of 129 | 53 of 220 |
 
 - **R3.** Both blind readers objected to its word on 138 of 237 column starts and their word stands, 75 of them by more than two words. The brief asked for a judgement at every column
   start; other audits asked less and got fewer. `rules_word` in `result.json` keeps R3's word.

@@ -1,0 +1,35 @@
+{
+ "work": "MA",
+ "read": 4,
+ "move": [
+  {
+   "n": "703b25",
+   "chapter": "1.11",
+   "audit": {
+    "word": 253,
+    "words": "an indication that the generative organ too is",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 259,
+    "words": "too is vital is that there flows from",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"that\": own 1, earlier 3 (the generative organ); from the clause start \"while an indication that\" own 3, earlier 4 (while = δέ of the line before): goes after them either way",
+   "close": false,
+   "readings": [
+    253,
+    252,
+    253,
+    259,
+    259,
+    259
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  }
+ ],
+ "record": [],
+ "stay": []
+}

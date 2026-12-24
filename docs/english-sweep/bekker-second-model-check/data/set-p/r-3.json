@@ -1,0 +1,588 @@
+[
+ {
+  "n": "Meta 996a5",
+  "i": 736,
+  "w": "which is hardest of",
+  "rule": "R1",
+  "why": "χαλεπώτατον = hardest, with its opener; own 3, earlier 2 (of all): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 996a35",
+  "i": 210,
+  "w": "the reason always given",
+  "rule": "R6",
+  "why": "λέγεσθαι = the reason given, opens the clause holding βέλτιον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1035a30",
+  "i": 688,
+  "w": "at any rate not",
+  "rule": "R2",
+  "why": "οὔτοι οὕτω γε = at any rate not in this way; no earlier word after: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1047b10",
+  "i": 103,
+  "w": "from the premisses this",
+  "rule": "R1",
+  "why": "τῶν κειμένων = the premisses; own 3, earlier 3 (this necessarily follows): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1061a10",
+  "i": 256,
+  "w": "And since everything that",
+  "rule": "R7",
+  "why": "own 8 (each thing that is is said to be), earlier over 20 (because it is a modification … of the sort): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1063b25",
+  "i": 1115,
+  "w": "We could not be",
+  "rule": "R1",
+  "why": "ἐνδέχεται ἀληθεύειν = we could be right; own 8, earlier 4: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1070b10",
+  "i": 232,
+  "w": "the same elements",
+  "rule": "R7",
+  "why": "own 2 (all things), earlier 3 (then, have not): moves",
+  "free": false,
+  "objection": {
+   "i": 227,
+   "w": "All things, then, have",
+   "why": "the sentence is short and nearly all this line's; its opening is the natural place"
+  }
+ },
+ {
+  "n": "Meta 1073b5",
+  "i": 378,
+  "w": "which must be treated",
+  "rule": "R1",
+  "why": "δεῖ σκοπεῖν = must be treated; earlier words outnumber own, but only two own words (of astronomy) would follow: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1073b15",
+  "i": 509,
+  "w": "if those who study",
+  "rule": "R1",
+  "why": "ἄν τι φαίνηται = if … form an opinion",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 206b20",
+  "i": 675,
+  "w": "every determinate magnitude is",
+  "rule": "R1",
+  "why": "παντὸς ὡρισμένου = every determinate; own at least 2, earlier 2 (is surpassed): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 211a20",
+  "i": 337,
+  "w": "e.g. the parts of",
+  "rule": "R7",
+  "why": "own 4 (by its own nature), earlier 5 (is capable of being moved): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 211b10",
+  "i": 747,
+  "w": "Three of these it",
+  "rule": "R1",
+  "why": "τὰ τρία = Three; only two earlier words (of these) stand among this line's own: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 214b30",
+  "i": 284,
+  "w": "that not a single",
+  "rule": "R7",
+  "why": "own 6 (rather, if one studies the matter), earlier 9 (turns out to be the case, is the opposite): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 229b30",
+  "i": 131,
+  "w": "motion from one of",
+  "rule": "R7",
+  "why": "own 1 (subjects), earlier 5 (between which motion takes place): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 236a15",
+  "i": 781,
+  "w": "the time occupied by",
+  "rule": "R1",
+  "why": "τοῦ χρόνου = the time; own 2, earlier 2 (does not): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 239b15",
+  "i": 130,
+  "w": "this, that in a",
+  "rule": "R1",
+  "why": "οὗτος = this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 244a15",
+  "i": 824,
+  "w": "to move anything either",
+  "rule": "R7",
+  "why": "R6 goes back to Now (δέ); own 1 (Now), earlier 3 (it is impossible): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 258a30",
+  "i": 2978,
+  "w": "or the remainder of",
+  "rule": "R7",
+  "why": "own 2 (of A), earlier 4 (continue to impart motion): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 290b35",
+  "i": 288,
+  "w": "the solid bodies even",
+  "rule": "R1",
+  "why": "τοὺς ὄγκους = the solid bodies; own 3, earlier 3 (even of inanimate): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 296a35",
+  "i": 142,
+  "w": "with the circular movement",
+  "rule": "R1",
+  "why": "ἐγκύκλιον = circular; own 3, earlier 1 (movement): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 313a16",
+  "i": 30,
+  "w": "not difficult to see",
+  "rule": "R2",
+  "why": "οὐ χαλεπὸν ἰδεῖν = not difficult to see; no earlier word after: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 404a5",
+  "i": 257,
+  "w": "he finds the elements",
+  "rule": "R1",
+  "why": "στοιχεῖα λέγει = he finds the elements",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 405a25",
+  "i": 1636,
+  "w": "Heraclitus also identifies the",
+  "rule": "R7",
+  "why": "own 3 (that of movement), earlier 6 (as being of the subtlest nature): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 412b15",
+  "i": 725,
+  "w": "The object in question",
+  "rule": "R1",
+  "why": "νῦν δ' ἔστι = the object in question, however, is as matter of fact",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 316a20",
+  "i": 942,
+  "w": "the same principle will",
+  "rule": "R1",
+  "why": "ὡσαύτως = the same principle will apply; only bisection comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 323b30",
+  "i": 411,
+  "w": "not any things selected",
+  "rule": "R1",
+  "why": "οὐ τὸ τυχόν = not any things selected at random",
+  "free": false,
+  "objection": {
+   "i": 400,
+   "w": "only those things which",
+   "why": "the translator puts ὅσα ἢ ἐναντία first, so this line's English begins here"
+  }
+ },
+ {
+  "n": "Mete 366b10",
+  "i": 591,
+  "w": "causes more of the",
+  "rule": "R1",
+  "why": "ποιεῖ = causes; own 1, earlier 1 (more): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 369a10",
+  "i": 0,
+  "w": "Let us go on",
+  "rule": "R6",
+  "why": "περὶ δέ taken up by the transition 'go on to'; the line opens the chapter and its sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 375b20",
+  "i": 46,
+  "w": "let its centre be",
+  "rule": "R7",
+  "why": "own 1 (A), earlier 10 (be a hemisphere … horizon): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 377a25",
+  "i": 1257,
+  "w": "in the days near",
+  "rule": "R1",
+  "why": "ἡμέραις = in the days; own 3, earlier 3 (near the winter): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 382a22",
+  "i": 0,
+  "w": "A body determined by",
+  "rule": "R4",
+  "why": "ἀνάγκη σκληρὸν ἢ μαλακόν comes after the subject; fraction 0/16 gives the first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1357b25",
+  "i": 1984,
+  "w": "description has been given",
+  "rule": "R1",
+  "why": "MOVED: διώρισται περὶ αὐτῶν = description has been given of these points, ahead of the 'why' clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1385a15",
+  "i": 1611,
+  "w": "we need only consider",
+  "rule": "R6",
+  "why": "ἐκ τῶν ἐναντίων = we need only consider the converse cases; own 8, earlier 1 (plainly): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1388a35",
+  "i": 66,
+  "w": "have not got them",
+  "rule": "R2",
+  "why": "ἔστιν = have got; own 2, earlier 2 (not, ourselves): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1392b20",
+  "i": 635,
+  "w": "does do whatever he",
+  "rule": "R1",
+  "why": "πράττουσιν = does do, within the first three words; only 'whenever' is earlier: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1396a25",
+  "i": 502,
+  "w": "we must do the",
+  "rule": "R6",
+  "why": "δρᾶν = we must do; own 3, earlier 3 (the same thing): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1397b20",
+  "i": 688,
+  "w": "in a case of",
+  "rule": "R1",
+  "why": "μήτε μᾶλλον μήτε ἧττον = in a case of parity",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1254b5",
+  "i": 355,
+  "w": "rules the body with",
+  "rule": "R1",
+  "why": "ἄρχει = rules; only two earlier words (the body) stand among this line's own: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1260a10",
+  "i": 419,
+  "w": "from that in which",
+  "rule": "R7",
+  "why": "own 2 (rules over), earlier 5 (the slave after another manner): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1270b15",
+  "i": 1209,
+  "w": "even the kings have",
+  "rule": "R1",
+  "why": "ἠναγκάζοντο καὶ οἱ βασιλεῖς = even the kings have been compelled; own 6, earlier 2 (to court): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1277b15",
+  "i": 1055,
+  "w": "he should know how",
+  "rule": "R6",
+  "why": "ἄρχειν = how to govern, taken back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1281b15",
+  "i": 232,
+  "w": "Whether this principle can",
+  "rule": "R7",
+  "why": "own 6 (some other feature in another person), earlier 7 (would be fairer than in the picture): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1289b25",
+  "i": 437,
+  "w": "both of constitutions generally",
+  "rule": "R1",
+  "why": "καὶ κοινῇ = both … generally; only two earlier words (of constitutions) stand among own: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1296b5",
+  "i": 1239,
+  "w": "it is not difficult",
+  "rule": "R7",
+  "why": "own 2 (there are), earlier 8 (many kinds of democracy and many of oligarchy): moves",
+  "free": false,
+  "objection": {
+   "i": 1245,
+   "w": "which has the first",
+   "why": "'it is not difficult to see' is 1296b7; ποίαν πρώτην begins here"
+  }
+ },
+ {
+  "n": "Pol 1308a25",
+  "i": 470,
+  "w": "Constitutions are preserved when",
+  "rule": "R1",
+  "why": "αἱ πολιτεῖαι = Constitutions; only two earlier words (are preserved) stand among own: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1309b10",
+  "i": 210,
+  "w": "political ability and is",
+  "rule": "R5",
+  "why": "four closing words, 8 earlier words after them; 11/15 of 19 words = 14",
+  "free": false,
+  "objection": {
+   "i": 215,
+   "w": "since these two qualities",
+   "why": "210 is inside the previous line's English; ποιήσει γὰρ … τὰ δύο begins here"
+  }
+ },
+ {
+  "n": "Pol 1310b10",
+  "i": 103,
+  "w": "of the better classes",
+  "rule": "R1",
+  "why": "ἐπιεικέσι = of the better classes; own 4, earlier 3 (against the people): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1313a40",
+  "i": 271,
+  "w": "viz., that the tyrant",
+  "rule": "R7",
+  "why": "own 3 (of a tyranny), earlier 7 (in so far as this is possible): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1314b10",
+  "i": 1439,
+  "w": "than to leave behind",
+  "rule": "R7",
+  "why": "own 7 (such a policy is much more advantageous), earlier 11 (at all events, for the tyrant when he goes from home): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1320a25",
+  "i": 382,
+  "w": "the expense, even although",
+  "rule": "R7",
+  "why": "own 2 (the rich), earlier 3 (do not fear): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1328a40",
+  "i": 210,
+  "w": "the various qualities of",
+  "rule": "R7",
+  "why": "own 1 (none), earlier 2 (of it), and the clause closes: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1333a10",
+  "i": 466,
+  "w": "as in the end",
+  "rule": "R7",
+  "why": "own 3 (actions, in themselves), earlier 9 (do not differ as honorable or dishonorable, so much): moves",
+  "free": false,
+  "objection": {
+   "i": 462,
+   "w": "in themselves so much",
+   "why": "καθ' αὑτάς is this line's and stands here, before οὕτω"
+  }
+ },
+ {
+  "n": "Pol 1334a5",
+  "i": 1361,
+  "w": "the provision of leisure",
+  "rule": "R4",
+  "why": "ἕνεκεν τάξῃ καὶ τῆς εἰρήνης comes after Facts … prove; 19/29 of 27 words = 18",
+  "free": false,
+  "objection": {
+   "i": 1360,
+   "w": "to the provision of",
+   "why": "the fraction falls inside the phrase that renders ἕνεκεν"
+  }
+ },
+ {
+  "n": "Pol 1342a10",
+  "i": 339,
+  "w": "restored as though they",
+  "rule": "R7",
+  "why": "own 4 (the melodies, the soul), earlier 5 (that excite, to mystic frenzy): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Juv 470b5",
+  "i": 216,
+  "w": "We must proceed-and it",
+  "rule": "R1",
+  "why": "λεκτέον = We must proceed to give an account; only πῶς comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "IA 713a25",
+  "i": 415,
+  "w": "they cannot bend them",
+  "rule": "R1",
+  "why": "οὐχ οἷόν τε = they cannot; own 2, earlier 2 (bend them): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 661b10",
+  "i": 146,
+  "w": "which, in accordance with",
+  "rule": "R7",
+  "why": "own 2 (these, are), earlier 5 (and separating them, the dog-teeth): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 668a15",
+  "i": 557,
+  "w": "stones are thrown down",
+  "rule": "R1",
+  "why": "λίθοι παραβέβληνται = stones are thrown down; own 6, earlier 6 (along, whole, of the foundation walls): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 672b20",
+  "i": 138,
+  "w": "and fence, and so",
+  "rule": "R7",
+  "why": "own 3 (constructing the midriff), earlier 5 (as a kind of partition-wall): moves",
+  "free": false,
+  "objection": {
+   "i": 130,
+   "w": "constructing the midriff as",
+   "why": "ποιήσασα τὰς φρένας opens the clause; the move splits partition-wall and fence"
+  }
+ },
+ {
+  "n": "EE 1231a5",
+  "i": 584,
+  "w": "though all their senses",
+  "rule": "R7",
+  "why": "own 3 (and disagreeable odours), earlier 4 (it is the same): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "EE 1237a5",
+  "i": 1501,
+  "w": "that which is absolutely",
+  "rule": "R1",
+  "why": "ἁπλῶς ἀγαθά = that which is absolutely good; own 5, earlier 4 (is good to him): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "MM 1204b25",
+  "i": 547,
+  "w": "but it is not",
+  "rule": "R7",
+  "why": "own 3 (is a becoming), earlier 6 (because it ensues on the application; 'of the remedy' supplied): moves",
+  "free": false,
+  "objection": null
+ }
+]

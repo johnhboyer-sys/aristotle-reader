@@ -1,0 +1,233 @@
+{
+ "work": "Cael",
+ "read": 61,
+ "move": [
+  {
+   "n": "290a5",
+   "chapter": "2.8",
+   "audit": {
+    "word": 573,
+    "words": "And secondly the fact that the heavens do",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 557,
+    "words": "the revolution of the larger circle should take",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the revolution\": own 6 (the revolution of the larger circle), earlier 5 (should take the same time), \"as that of the smaller\" supplied: stays",
+   "close": false,
+   "readings": [
+    557,
+    573,
+    557,
+    573,
+    573,
+    557,
+    557,
+    557
+   ],
+   "audit_count": 3,
+   "other_count": 5
+  },
+  {
+   "n": "270a20",
+   "chapter": "1.3",
+   "audit": {
+    "word": 522,
+    "words": "nature seems justly to have exempted from contraries",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 516,
+    "words": "no contrary motion to the circular nature seems",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"no contrary motion\": own 3, earlier 3 (to the circular): a tie, stays. Close: \"no\" renders μή of the line before and τιν’ of this one, and so counts as own",
+   "close": true,
+   "readings": [
+    522,
+    522,
+    522,
+    522,
+    516,
+    516
+   ],
+   "audit_count": 4,
+   "other_count": 2
+  },
+  {
+   "n": "287b5",
+   "chapter": "2.4",
+   "audit": {
+    "word": 771,
+    "words": "is seen to be spherical if we take",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 767,
+    "words": "the surface of water is seen to be",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the surface\": own 2, earlier 2 (of water): a tie, stays",
+   "close": false,
+   "readings": [
+    767,
+    767,
+    771,
+    771,
+    767,
+    767
+   ],
+   "audit_count": 2,
+   "other_count": 4
+  }
+ ],
+ "record": [
+  {
+   "n": "293b25",
+   "chapter": "2.13",
+   "audit": {
+    "word": 558,
+    "words": "in addition to the earth each of these",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 562,
+    "words": "earth each of these moving bodies can obstruct",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    558,
+    558,
+    558,
+    558,
+    568,
+    562,
+    562
+   ],
+   "audit_count": 4,
+   "other_count": 2
+  },
+  {
+   "n": "276a25",
+   "chapter": "1.8",
+   "audit": {
+    "word": 85,
+    "words": "On the other hand a thing moves by",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 89,
+    "words": "a thing moves by constraint to a place",
+    "rule": "R6"
+   },
+   "by": "readings",
+   "why": "turns on the R6 short opener \"On the other hand,\"",
+   "close": false,
+   "readings": [
+    85,
+    85,
+    89,
+    85,
+    89,
+    89
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  }
+ ],
+ "stay": [
+  {
+   "n": "273b15",
+   "chapter": "1.6",
+   "audit": {
+    "word": 519,
+    "words": "Again b we may assume weights which are",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 516,
+    "words": "impossibility as before Again b we may assume",
+    "rule": "R2"
+   },
+   "by": "count",
+   "why": "from \"impossibility as before\": own 1 (impossibility), earlier 2 (as before = τὸ αὐτό): goes on to the new sentence, as the audit has it",
+   "close": false,
+   "readings": [
+    519,
+    519,
+    519,
+    519,
+    516,
+    516,
+    516
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  },
+  {
+   "n": "277b10",
+   "chapter": "1.8",
+   "audit": {
+    "word": 1222,
+    "words": "The same could also be shown with the",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 1232,
+    "words": "the discussions which fall under First Philosophy as",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "2 of 7 readings here, 3 on the audit's word. τῆς πρώτης φιλοσοφίας λόγων = the discussions which fall under First Philosophy",
+   "close": false,
+   "readings": [
+    1232,
+    1222,
+    1222,
+    1222,
+    1232,
+    1236,
+    1237
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "301a20",
+   "chapter": "3.2",
+   "audit": {
+    "word": 867,
+    "words": "of unity and combination These arguments make it",
+    "rule": "R2"
+   },
+   "other": {
+    "word": 864,
+    "words": "a previous state of unity and combination These",
+    "rule": "R2"
+   },
+   "by": "readings",
+   "why": "4 of 8 readings here, 4 on the audit's word. ἐξ ἑνὸς καὶ συγκεκριμένου = a previous state of unity and combination",
+   "close": false,
+   "readings": [
+    867,
+    867,
+    864,
+    864,
+    867,
+    864,
+    864,
+    867
+   ],
+   "audit_count": 4,
+   "other_count": 4
+  }
+ ]
+}

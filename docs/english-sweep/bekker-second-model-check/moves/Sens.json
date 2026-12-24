@@ -1,0 +1,66 @@
+{
+ "work": "Sens",
+ "read": 3,
+ "move": [
+  {
+   "n": "440b5",
+   "chapter": "1.3",
+   "audit": {
+    "word": 1584,
+    "words": "the only totals capable of being mixed are",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 1591,
+    "words": "are those which are divisible into minimal parts",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"the only totals\": own 3, earlier 4 (capable of being mixed): goes after them",
+   "close": false,
+   "readings": [
+    1584,
+    1584,
+    1591,
+    1591,
+    1584,
+    1591,
+    1591
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  }
+ ],
+ "record": [
+  {
+   "n": "437b25",
+   "chapter": "1.2",
+   "audit": {
+    "word": 607,
+    "words": "issuing forth from the eye e g in",
+    "rule": "R5"
+   },
+   "other": {
+    "word": 612,
+    "words": "e g in the following passage - As",
+    "rule": "R7"
+   },
+   "by": "readings",
+   "why": "turns on R5",
+   "close": false,
+   "readings": [
+    597,
+    607,
+    607,
+    612,
+    607,
+    607,
+    612,
+    612
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  }
+ ],
+ "stay": []
+}

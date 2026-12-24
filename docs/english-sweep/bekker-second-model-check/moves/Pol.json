@@ -1,0 +1,582 @@
+{
+ "work": "Pol",
+ "read": 163,
+ "move": [
+  {
+   "n": "1278a25",
+   "chapter": "3.5",
+   "audit": {
+    "word": 398,
+    "words": "At Thebes there was a law that no",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 394,
+    "words": "of them are rich At Thebes there was",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"of them are rich\": own 2 (of them), earlier 2 (are rich): a tie, stays",
+   "close": false,
+   "readings": [
+    394,
+    398,
+    398,
+    398,
+    394,
+    394,
+    398
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  },
+  {
+   "n": "1302b30",
+   "chapter": "5.3",
+   "audit": {
+    "word": 295,
+    "words": "the bad administration of the democracy led to",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 291,
+    "words": "the battle of Oenophyta the bad administration of",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the battle of Oenophyta\": own 2, earlier 2: a tie, stays",
+   "close": false,
+   "readings": [
+    295,
+    295,
+    295,
+    291,
+    291,
+    291
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  },
+  {
+   "n": "1253a30",
+   "chapter": "1.2",
+   "audit": {
+    "word": 1037,
+    "words": "and yet he who first founded the state",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 1027,
+    "words": "A social instinct is implanted in all men",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"A social instinct\": own 4 (social, in all men), earlier 4 (A instinct, by nature): a tie, stays. One new reader took \"all men\" (1033) as the start; from there too the number would not go on",
+   "close": false,
+   "readings": [
+    1037,
+    1033,
+    1037,
+    1037,
+    1027,
+    1033
+   ],
+   "audit_count": 3,
+   "other_count": 1
+  },
+  {
+   "n": "1277b20",
+   "chapter": "3.4",
+   "audit": {
+    "word": 1130,
+    "words": "the one qualifying him to rule the other",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 1126,
+    "words": "will comprise distinct kinds the one qualifying him",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"will comprise\": own 2, earlier 2 (distinct kinds): a tie, stays",
+   "close": false,
+   "readings": [
+    1130,
+    1130,
+    1130,
+    1126,
+    1126
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1300a15",
+   "chapter": "4.15",
+   "audit": {
+    "word": 1092,
+    "words": "A All the citizens or B only some",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 1088,
+    "words": "admits of three varieties A All the citizens",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"admits of\": own 2, earlier 2 (three varieties): a tie, stays",
+   "close": false,
+   "readings": [
+    1092,
+    1092,
+    1092,
+    1088,
+    1088
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1303a20",
+   "chapter": "5.3",
+   "audit": {
+    "word": 679,
+    "words": "into a constitutional and democratical government Again the",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 675,
+    "words": "and changed by him into a constitutional and",
+    "rule": "R6"
+   },
+   "by": "readings",
+   "why": "5 of 8 readings here, 3 on the audit's word. πολιτείαν = into a constitutional; clause opens with κατεσκεύασεν = and changed; R7 own 2, earlier 2 (by him): a tie, stays",
+   "close": false,
+   "readings": [
+    679,
+    675,
+    679,
+    679,
+    675,
+    675,
+    675,
+    675
+   ],
+   "audit_count": 3,
+   "other_count": 5
+  },
+  {
+   "n": "1303b20",
+   "chapter": "5.4",
+   "audit": {
+    "word": 23,
+    "words": "as was the case of old at Syracuse",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 19,
+    "words": "they concern the rulers as was the case",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"they concern\": own 2, earlier 2 (the rulers): a tie, stays",
+   "close": false,
+   "readings": [
+    23,
+    23,
+    23,
+    19,
+    19
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1319b35",
+   "chapter": "6.5",
+   "audit": {
+    "word": 26,
+    "words": "for any state however badly constituted may last",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 8,
+    "words": "the only or principal business of the legislator",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the only or principal\": the earlier line's words are more, but only two own words (for, one) follow before the semicolon: stays. Close: it would go on if the sentence were run to its full stop",
+   "close": true,
+   "readings": [
+    26,
+    26,
+    26,
+    8,
+    8
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1333a10",
+   "chapter": "7.14",
+   "audit": {
+    "word": 462,
+    "words": "in themselves so much as in the end",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 466,
+    "words": "as in the end and intention of them",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"actions\": own 3 (actions, in themselves), earlier 9 (do not differ as honorable or dishonorable, so much): goes after the last of them",
+   "close": false,
+   "readings": [
+    462,
+    466,
+    466,
+    462,
+    462,
+    466,
+    466
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  }
+ ],
+ "record": [
+  {
+   "n": "1299a15",
+   "chapter": "4.15",
+   "audit": {
+    "word": 143,
+    "words": "what are to be included under the term",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 150,
+    "words": "term 'offices' That is a question not quite",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    150,
+    143,
+    143,
+    143,
+    150,
+    143,
+    150,
+    150,
+    150
+   ],
+   "audit_count": 4,
+   "other_count": 5
+  },
+  {
+   "n": "1258a20",
+   "chapter": "1.10",
+   "audit": {
+    "word": 19,
+    "words": "of the manager of a household and of",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 14,
+    "words": "getting wealth is the business of the manager",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    16,
+    19,
+    19,
+    14,
+    19,
+    19,
+    14,
+    14
+   ],
+   "audit_count": 4,
+   "other_count": 4
+  },
+  {
+   "n": "1265b5",
+   "chapter": "2.6",
+   "audit": {
+    "word": 717,
+    "words": "whether few or many would get nothing One",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 708,
+    "words": "incapable of division as in the Laws the",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    717,
+    708,
+    717,
+    717,
+    708,
+    717,
+    708,
+    708
+   ],
+   "audit_count": 4,
+   "other_count": 4
+  },
+  {
+   "n": "1274a5",
+   "chapter": "2.12",
+   "audit": {
+    "word": 212,
+    "words": "thought to have destroyed the non-democratic element When",
+    "rule": "R5"
+   },
+   "other": {
+    "word": 219,
+    "words": "When the law courts grew powerful to please",
+    "rule": "R7"
+   },
+   "by": "readings",
+   "why": "turns on R5",
+   "close": false,
+   "readings": [
+    212,
+    212,
+    212,
+    219,
+    219
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1296a5",
+   "chapter": "4.11",
+   "audit": {
+    "word": 781,
+    "words": "but it is not so likely to arise",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 789,
+    "words": "out of the middle constitutions and those akin",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    781,
+    781,
+    781,
+    789,
+    791
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1296b40",
+   "chapter": "4.12",
+   "audit": {
+    "word": 301,
+    "words": "of the others and in that case there",
+    "rule": "R5"
+   },
+   "other": {
+    "word": 304,
+    "words": "and in that case there will be no",
+    "rule": "R7"
+   },
+   "by": "readings",
+   "why": "turns on R5",
+   "close": false,
+   "readings": [
+    301,
+    301,
+    301,
+    304,
+    304
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1334a5",
+   "chapter": "7.14",
+   "audit": {
+    "word": 1365,
+    "words": "and the establishment of peace For most of",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 1361,
+    "words": "the provision of leisure and the establishment of",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    1365,
+    1361,
+    1365,
+    1365,
+    1361,
+    1361,
+    1361
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  }
+ ],
+ "stay": [
+  {
+   "n": "1278a30",
+   "chapter": "3.5",
+   "audit": {
+    "word": 461,
+    "words": "when there is a dearth of population But",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 457,
+    "words": "the law is relaxed when there is a",
+    "rule": "R6"
+   },
+   "by": "readings",
+   "why": "3 of 6 readings here, 3 on the audit's word. ποιοῦνται πολίτας δι' ἔνδειαν loosely = the law is relaxed when there is a dearth",
+   "close": false,
+   "readings": [
+    461,
+    461,
+    461,
+    457,
+    457,
+    457
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  },
+  {
+   "n": "1319a30",
+   "chapter": "6.4",
+   "audit": {
+    "word": 748,
+    "words": "people of this class can readily come to",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 751,
+    "words": "class can readily come to the assembly because",
+    "rule": "R2"
+   },
+   "by": "readings",
+   "why": "3 of 9 readings here, 5 on the audit's word. γένος = class; only two own words would follow an R7 move",
+   "close": false,
+   "readings": [
+    748,
+    748,
+    748,
+    748,
+    771,
+    748,
+    751,
+    751,
+    751
+   ],
+   "audit_count": 5,
+   "other_count": 3
+  },
+  {
+   "n": "1275a30",
+   "chapter": "3.1",
+   "audit": {
+    "word": 494,
+    "words": "question what we want is a common term",
+    "rule": "R2"
+   },
+   "other": {
+    "word": 489,
+    "words": "which is a purely verbal question what we",
+    "rule": "R6"
+   },
+   "by": "readings",
+   "why": "2 of 5 readings here, 3 on the audit's word. ὁ λόγος = question; clause opens with γὰρ = which is a; R7 own 3, earlier 2 (purely verbal): stays",
+   "close": false,
+   "readings": [
+    494,
+    494,
+    494,
+    489,
+    489
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1314b35",
+   "chapter": "5.11",
+   "audit": {
+    "word": 1727,
+    "words": "a drunken and drowsy tyrant is soon despised",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 1739,
+    "words": "he who is temperate and wide awake His",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"a drunken\": the next word that renders a later line is \"drowsy\", and no earlier word stands before it: stays",
+   "close": false,
+   "readings": [
+    1727,
+    1727,
+    1727,
+    1739,
+    1737
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  },
+  {
+   "n": "1341b35",
+   "chapter": "8.7",
+   "audit": {
+    "word": 158,
+    "words": "each having as they say a mode corresponding",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 163,
+    "words": "a mode corresponding to it But we maintain",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "2 of 5 readings here, 3 on the audit's word. τῶν ἁρμονιῶν τὴν φύσιν = a mode; the comma opens its clause",
+   "close": false,
+   "readings": [
+    158,
+    158,
+    158,
+    163,
+    163
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  }
+ ]
+}

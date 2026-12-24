@@ -1,0 +1,583 @@
+[
+ {
+  "n": "Meta 982b20",
+  "i": 628,
+  "w": "they philosophized in order",
+  "rule": "R1",
+  "why": "ἐφιλοσόφησαν = they philosophized; R7: own 2 (they philosophized), earlier 2 (in order): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 994a15",
+  "i": 179,
+  "w": "the final term is",
+  "rule": "R2",
+  "why": "τελευταῖον = the final term; R7: own 3, earlier 2 (of none), 'is the cause' supplied: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1037a10",
+  "i": 811,
+  "w": "the individual is analogous",
+  "rule": "R1",
+  "why": "καθόλου καὶ τὸ καθ' ἕκαστον = the individual … the universal; R7: own 2, earlier 2 (is analogous): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1056b3",
+  "i": 0,
+  "w": "We might raise similar",
+  "rule": "R6",
+  "why": "ὁμοίως = similar; the opening clause is all this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1071a35",
+  "i": 555,
+  "w": "the causes of substances",
+  "rule": "R1",
+  "why": "αἴτια = the causes; R7: own more than earlier: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1073a10",
+  "i": 964,
+  "w": "have finite magnitude and",
+  "rule": "R1",
+  "why": "ἔχοι μέγεθος = have … magnitude; R7: own 1 (have), earlier 1 (finite): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Meta 1086b10",
+  "i": 1481,
+  "w": "gave separate existence to",
+  "rule": "R1",
+  "why": "ἐξέθεσαν = gave separate existence; 'but' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 186a30",
+  "i": 380,
+  "w": "anything that can exist",
+  "rule": "R1",
+  "why": "οὐθέν = anything, third of the line's first words; no earlier word follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 227b15",
+  "i": 191,
+  "w": "as to whether a",
+  "rule": "R1",
+  "why": "εἰ = as to whether; 'raised' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 236b20",
+  "i": 7,
+  "w": "and that in two",
+  "rule": "R1",
+  "why": "λέγεται δ' ἐν χρόνῳ μεταβάλλειν καὶ ὡς = and that in two senses",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 238b10",
+  "i": 916,
+  "w": "for the motion of",
+  "rule": "R1",
+  "why": "τὸ ἄπειρον κινηθῆναι = for the motion of the infinite; only ἄλλως comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 240b20",
+  "i": 215,
+  "w": "it cannot be in",
+  "rule": "R2",
+  "why": "οὐκ ἐνδέχεται = it cannot; R7: own 2, earlier 2 (of itself): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 247a10",
+  "i": 958,
+  "w": "Now those that depend",
+  "rule": "R6",
+  "why": "μὲν οὖν = Now opens the clause; ἐν τῇ πράξει = upon action",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Phys 247a15",
+  "i": 1033,
+  "w": "of moral defect or",
+  "rule": "R1",
+  "why": "ἡ κακία = of moral defect, earliest of the first words; clause opens with the line before (and since)",
+  "free": false,
+  "objection": {
+   "i": 1028,
+   "w": "the presence in any",
+   "why": "'the presence in any one' is this line's ἐγγίγνεται and should not be left to the line before"
+  }
+ },
+ {
+  "n": "Phys 260b5",
+  "i": 270,
+  "w": "we cannot have this",
+  "rule": "R2",
+  "why": "οὐκ ἐνδέχεται ὑπάρχειν = we cannot have; R7: own 3, earlier 3 (this without locomotion): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 281a10",
+  "i": 652,
+  "w": "a power to effect",
+  "rule": "R1",
+  "why": "δύναται = a power to effect; the whole clause after 'though' is this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Cael 297b30",
+  "i": 1413,
+  "w": "the form of this",
+  "rule": "R1",
+  "why": "περιφέρεια τοῦ σχήματος = the form of this line; own outnumber earlier: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 409a10",
+  "i": 1508,
+  "w": "to possess specifically the",
+  "rule": "R1",
+  "why": "ἔχειν = to possess, before τὴν αὐτὴν ψυχήν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 413a5",
+  "i": 1081,
+  "w": "certain parts of it",
+  "rule": "R1",
+  "why": "τινὰ αὐτῆς = certain … of it; R7: own 9, earlier 7: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 429a10",
+  "i": 0,
+  "w": "We must next discuss",
+  "rule": "R6",
+  "why": "opening sentence of the chapter, περί = discuss",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 430b15",
+  "i": 409,
+  "w": "the reason thinks within",
+  "rule": "R1",
+  "why": "νοεῖ = the reason thinks",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "DA 430b20",
+  "i": 519,
+  "w": "But as for the",
+  "rule": "R6",
+  "why": "δέ = But, ἡ στιγμή = the point",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "GC 336b15",
+  "i": 531,
+  "w": "measure is a year",
+  "rule": "R4",
+  "why": "μείζων, τοῖς δὲ ἐλάττων comes after 'the period, which is their measure'; 6/15 of words 521-544",
+  "free": false,
+  "objection": {
+   "i": 538,
+   "w": "it is longer and",
+   "why": "the fraction falls in a phrase; 'it is longer' is where the line starts"
+  }
+ },
+ {
+  "n": "Mete 342b25",
+  "i": 0,
+  "w": "Let us go on",
+  "rule": "R6",
+  "why": "chapter's opening; περὶ τῶν κομητῶν = explain the nature of comets",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 344b10",
+  "i": 488,
+  "w": "the comet necessarily appears",
+  "rule": "R1",
+  "why": "τὸν κομήτην = the comet; R7: own 4, earlier 4 (necessarily appears, the same): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 359a20",
+  "i": 2365,
+  "w": "would bear out what",
+  "rule": "R2",
+  "why": "ἂν εἴη = would (bear out); only two words of the line before follow",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 363a21",
+  "i": 0,
+  "w": "Let us now explain",
+  "rule": "R6",
+  "why": "chapter's opening; περὶ θέσεως = explain the position",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 365b15",
+  "i": 409,
+  "w": "which are not excessively",
+  "rule": "R1",
+  "why": "διαφέροντας = which are … subject; one earlier word (not)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 366a30",
+  "i": 452,
+  "w": "It is the confined",
+  "rule": "R6",
+  "why": "διὰ τὴν στενότητα opens the clause: It is the confined character; τόπους = places",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 373a25",
+  "i": 595,
+  "w": "it is clear that",
+  "rule": "R2",
+  "why": "φανερόν = it is clear; R7: own 3, earlier 2 (no, can) before 'maintain its position' (στάσιν): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Mete 389a10",
+  "i": 892,
+  "w": "are some wines and",
+  "rule": "R6",
+  "why": "ἔνιοι = some; back to the word after the comma",
+  "free": false,
+  "objection": {
+   "i": 889,
+   "w": "Of water too are",
+   "why": "'Of water' is this line's ὕδατος and opens the sentence"
+  }
+ },
+ {
+  "n": "Rhet 1356b30",
+  "i": 961,
+  "w": "from other statements that",
+  "rule": "R1",
+  "why": "διὰ τοιούτων = from other statements that are so; no earlier word before the sentence end",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1363a15",
+  "i": 1051,
+  "w": "the Corinthians conceived themselves",
+  "rule": "R1",
+  "why": "ὑπέλαβον Κορίνθιοι = the Corinthians conceived; R7: own 4, earlier 3 (to be insulted): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1367a5",
+  "i": 779,
+  "w": "not oneself and services",
+  "rule": "R1",
+  "why": "μὴ περὶ αὑτόν = not oneself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1372b20",
+  "i": 876,
+  "w": "that you want necessaries",
+  "rule": "R1",
+  "why": "ὡς ἀναγκαίου = that you want necessaries",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1379b10",
+  "i": 1287,
+  "w": "seem to think that",
+  "rule": "R2",
+  "why": "ὡς παρὰ ἡττόνων = seem to think that … by inferiors; no earlier word follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1394b30",
+  "i": 474,
+  "w": "the supplement first and",
+  "rule": "R1",
+  "why": "ἐπίλογον = the supplement; R7: own 2, earlier 1 (first): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1403a20",
+  "i": 57,
+  "w": "just as there are",
+  "rule": "R1",
+  "why": "ὥσπερ καί = just as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1406a25",
+  "i": 341,
+  "w": "school of the Muses",
+  "rule": "R1",
+  "why": "μουσεῖον = school of the Muses; R7: own 4, earlier 3 (had he inherited): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Rhet 1408a20",
+  "i": 122,
+  "w": "This aptness of language",
+  "rule": "R1",
+  "why": "ἡ οἰκεία λέξις = This aptness of language; R7: own 4, earlier 3 (makes people believe): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1257a20",
+  "i": 259,
+  "w": "community indeed which is",
+  "rule": "R1",
+  "why": "κοινωνίᾳ = community; R7: own 1, earlier 1 (indeed): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1281b10",
+  "i": 158,
+  "w": "among them they understand",
+  "rule": "R2",
+  "why": "πάντες = among them they; R7: own 3, earlier 2 (the whole): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1288b40",
+  "i": 377,
+  "w": "would have none but",
+  "rule": "R1",
+  "why": "ζητοῦσι μόνον = would have none but; R7: own 4, earlier 3 (the most perfect): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1293a5",
+  "i": 331,
+  "w": "and therefore have leisure",
+  "rule": "R6",
+  "why": "διὰ τὸ δύνασθαι σχολάζειν = and therefore have leisure; back to the clause start",
+  "free": false,
+  "objection": {
+   "i": 325,
+   "w": "including the poor who",
+   "why": "'including the poor' is this line's καὶ τοὺς ἀπόρους"
+  }
+ },
+ {
+  "n": "Pol 1305a35",
+  "i": 633,
+  "w": "These are the principal",
+  "rule": "R6",
+  "why": "ταύτας = These opens the clause; μεταβολαί alone comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1308b40",
+  "i": 1078,
+  "w": "for both notables and",
+  "rule": "R7",
+  "why": "εἰ τοῦτο κατασκευάσειέ τις = If office brought no profit; own 5, earlier 10 (then … combined): moves to for both … might",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1316b31",
+  "i": 0,
+  "w": "We have now considered",
+  "rule": "R6",
+  "why": "chapter's opening; πόσαι διαφοραί = considered the varieties",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1330a20",
+  "i": 678,
+  "w": "to come to blows",
+  "rule": "R1",
+  "why": "ἔχθρας = to come to blows; R7: own 4, earlier 3 (with their neighbors): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1341b30",
+  "i": 110,
+  "w": "we would refer the",
+  "rule": "R1",
+  "why": "ἀποδώσομεν = we would refer, before the more exact; 'to these' is the next line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "Pol 1341b35",
+  "i": 163,
+  "w": "a mode corresponding to",
+  "rule": "R1",
+  "why": "τῶν ἁρμονιῶν τὴν φύσιν = a mode; the comma opens its clause",
+  "free": false,
+  "objection": {
+   "i": 158,
+   "w": "each having as they",
+   "why": "'each having' is this line's πρὸς ἕκαστα"
+  }
+ },
+ {
+  "n": "Pol 1342a5",
+  "i": 295,
+  "w": "exist very strongly in",
+  "rule": "R1",
+  "why": "συμβαίνει = exist; the comma before it opens the clause",
+  "free": false,
+  "objection": {
+   "i": 285,
+   "w": "For feelings such as",
+   "why": "'For feelings' is this line's γάρ … πάθος and opens the sentence"
+  }
+ },
+ {
+  "n": "Juv 475a5",
+  "i": 116,
+  "w": "some of which live",
+  "rule": "R1",
+  "why": "ἔνιαι ζῶσι = some of which live",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 649b20",
+  "i": 174,
+  "w": "The same remark applies",
+  "rule": "R7",
+  "why": "own 3 (strictly and absolutely), earlier 11 (applicable to that only … fluid, for κατὰ τὸν αὐτὸν λόγον ἔχει): moves to the next sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 657b20",
+  "i": 509,
+  "w": "to have one starting-point",
+  "rule": "R1",
+  "why": "εἶναι = to have; R7: own 2, earlier 2 (one starting-point): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 659b35",
+  "i": 1026,
+  "w": "nature has made man's",
+  "rule": "R1",
+  "why": "ἐποίησεν ἡ φύσις = nature has made; R7: own 3, earlier 3 (tongue unlike that): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 661b25",
+  "i": 394,
+  "w": "strike in fighting and",
+  "rule": "R1",
+  "why": "πληγῆς = strike",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 662b35",
+  "i": 128,
+  "w": "There are horns however",
+  "rule": "R6",
+  "why": "κέρατα ἔχει = There are horns opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "PA 680b15",
+  "i": 2488,
+  "w": "a continuous ring But",
+  "rule": "R1",
+  "why": "συνεχές = a continuous ring; under R6 only 6 of the 12 words before it are the line's",
+  "free": false,
+  "objection": {
+   "i": 2483,
+   "w": "were the ovum to",
+   "why": "'were the ovum to form' is this line's εἶναι τὸ ᾠόν"
+  }
+ },
+ {
+  "n": "PA 689b5",
+  "i": 3652,
+  "w": "rate a small representative",
+  "rule": "R5",
+  "why": "four closing words, 8 of the line before follow (at any rate … of it); 14/18 of words 3632-3657",
+  "free": false,
+  "objection": {
+   "i": 3643,
+   "w": "they have a kind",
+   "why": "the fraction falls inside 'at any rate'; ἔχουσί τινα στόλον = they have a kind of scut"
+  }
+ },
+ {
+  "n": "PA 696b20",
+  "i": 1228,
+  "w": "with more force and",
+  "rule": "R1",
+  "why": "τὴν φύσιν μᾶλλον = with more force and rapidity",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "MM 1193a5",
+  "i": 45,
+  "w": "is afraid to say",
+  "rule": "R1",
+  "why": "εὐλαβούμενος = is afraid; R7: one earlier word (anything): stays",
+  "free": false,
+  "objection": null
+ }
+]

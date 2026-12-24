@@ -1,0 +1,35 @@
+{
+ "work": "IA",
+ "read": 5,
+ "move": [
+  {
+   "n": "713a25",
+   "chapter": "1.15",
+   "audit": {
+    "word": 419,
+    "words": "otherwise than outwards",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 415,
+    "words": "they cannot bend them otherwise than outwards",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"they cannot\": own 2, earlier 2 (bend them): a tie, stays",
+   "close": false,
+   "readings": [
+    415,
+    419,
+    419,
+    419,
+    415,
+    415
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  }
+ ],
+ "record": [],
+ "stay": []
+}

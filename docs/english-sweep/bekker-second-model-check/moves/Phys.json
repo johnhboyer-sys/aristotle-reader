@@ -1,0 +1,340 @@
+{
+ "work": "Phys",
+ "read": 118,
+ "move": [
+  {
+   "n": "263a10",
+   "chapter": "8.8",
+   "audit": {
+    "word": 1457,
+    "words": "we have reckoned an infinite number which is",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 1446,
+    "words": "we have the result that when the whole",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"we have the result\": own 7 or more (we have the result, we have reckoned), earlier 7 (when the whole distance is traversed, infinite): stays. The audit's place is reached by no count: an R7 move would go past \"infinite\", not to \"we have reckoned\".",
+   "close": false,
+   "readings": [
+    1457,
+    1457,
+    1446,
+    1457,
+    1446,
+    1446,
+    1446
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  },
+  {
+   "n": "199a20",
+   "chapter": "2.8",
+   "audit": {
+    "word": 624,
+    "words": "the earlier terms of the series is the",
+    "rule": "R2"
+   },
+   "other": {
+    "word": 635,
+    "words": "This is most obvious in the animals other",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"the earlier terms\": own 3, earlier 5 (is the same in both), \"of the series\" supplied: goes on to the new sentence",
+   "close": false,
+   "readings": [
+    635,
+    624,
+    624,
+    624,
+    635,
+    635
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  },
+  {
+   "n": "203a25",
+   "chapter": "3.4",
+   "audit": {
+    "word": 439,
+    "words": "that he maintains that once upon a time",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 433,
+    "words": "it is probably for this reason that he",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"it is probably\": own 3, earlier 3 (for this reason): a tie, stays",
+   "close": false,
+   "readings": [
+    439,
+    440,
+    440,
+    433,
+    439,
+    433,
+    433
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  },
+  {
+   "n": "216b35",
+   "chapter": "4.9",
+   "audit": {
+    "word": 192,
+    "words": "but only of movement upwards for the rare",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 180,
+    "words": "the void turns out not to be a",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the void\": own 6 (the void, to be a condition), earlier 6 (turns out, not, of all movement): a tie, stays",
+   "close": false,
+   "readings": [
+    192,
+    192,
+    180,
+    192,
+    180,
+    180
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  },
+  {
+   "n": "244a15",
+   "chapter": "7.2",
+   "audit": {
+    "word": 827,
+    "words": "either from oneself to something else or from",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 824,
+    "words": "to move anything either from oneself to something",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "R6 takes the number back to \"Now\" (δέ); from there own 1 (Now), earlier 3 (it is impossible): goes after them",
+   "close": false,
+   "readings": [
+    827,
+    827,
+    827,
+    827,
+    824,
+    820
+   ],
+   "audit_count": 4,
+   "other_count": 1
+  },
+  {
+   "n": "267b5",
+   "chapter": "8.10",
+   "audit": {
+    "word": 1590,
+    "words": "So too in order that the motion may",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 1582,
+    "words": "the movent is never subject to any change",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"the movent\": own 4 (the movent, never, any), earlier 4 (is subject to change): a tie, stays",
+   "close": false,
+   "readings": [
+    1582,
+    1590,
+    1590,
+    1590,
+    1582,
+    1582
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  }
+ ],
+ "record": [
+  {
+   "n": "240a10",
+   "chapter": "6.9",
+   "audit": {
+    "word": 586,
+    "words": "the first G reaches the last B Secondly",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 581,
+    "words": "at the same moment as the first G",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    586,
+    586,
+    581,
+    586,
+    581,
+    581,
+    581
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  },
+  {
+   "n": "196b30",
+   "chapter": "2.5",
+   "audit": {
+    "word": 300,
+    "words": "when a thing of this kind comes to",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 310,
+    "words": "events which are for the sake of something",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    310,
+    300,
+    300,
+    300,
+    300,
+    300,
+    306,
+    310
+   ],
+   "audit_count": 5,
+   "other_count": 2
+  },
+  {
+   "n": "229b5",
+   "chapter": "5.5",
+   "audit": {
+    "word": 493,
+    "words": "by another it being possible to acquire error",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 485,
+    "words": "taught as contrary to being led into error",
+    "rule": "R4"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    493,
+    493,
+    493,
+    493,
+    485,
+    485
+   ],
+   "audit_count": 4,
+   "other_count": 2
+  },
+  {
+   "n": "260a20",
+   "chapter": "8.7",
+   "audit": {
+    "word": 0,
+    "words": "This matter will be made clearer however if",
+    "rule": "R4"
+   },
+   "other": {
+    "word": 6,
+    "words": "however if we start afresh from another point",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    0,
+    0,
+    6,
+    0,
+    0,
+    6,
+    6
+   ],
+   "audit_count": 4,
+   "other_count": 3
+  }
+ ],
+ "stay": [
+  {
+   "n": "184b25",
+   "chapter": "1.2",
+   "audit": {
+    "word": 141,
+    "words": "So they too are inquiring whether the principle",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 147,
+    "words": "the principle or element is one or many",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "3 of 6 readings here, 3 on the audit's word. τὴν ἀρχὴν = the principle; clause opens with So = ὥστε of the line before",
+   "close": false,
+   "readings": [
+    147,
+    141,
+    141,
+    141,
+    147,
+    147
+   ],
+   "audit_count": 3,
+   "other_count": 3
+  },
+  {
+   "n": "211b10",
+   "chapter": "4.4",
+   "audit": {
+    "word": 750,
+    "words": "it obviously cannot be The shape is supposed",
+    "rule": "R7"
+   },
+   "other": {
+    "word": 747,
+    "words": "Three of these it obviously cannot be The",
+    "rule": "R1"
+   },
+   "by": "count",
+   "why": "from \"Three of these\": own 1 (Three), earlier 2 (of these), and four own words follow: goes after them, as the audit has it",
+   "close": false,
+   "readings": [
+    747,
+    747,
+    750,
+    750,
+    747,
+    747
+   ],
+   "audit_count": 2,
+   "other_count": 4
+  }
+ ]
+}

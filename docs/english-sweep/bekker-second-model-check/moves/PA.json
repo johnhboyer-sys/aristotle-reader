@@ -1,0 +1,120 @@
+{
+ "work": "PA",
+ "read": 42,
+ "move": [
+  {
+   "n": "675b35",
+   "chapter": "3.14",
+   "audit": {
+    "word": 1900,
+    "words": "For this jejunum lies between the upper cavity",
+    "rule": "R6"
+   },
+   "other": {
+    "word": 1903,
+    "words": "lies between the upper cavity which contains the",
+    "rule": "R7"
+   },
+   "by": "count",
+   "why": "from \"For\": own 1, earlier 2 (this jejunum): goes after them",
+   "close": false,
+   "readings": [
+    1900,
+    1900,
+    1903,
+    1903,
+    1900,
+    1903,
+    1903
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  }
+ ],
+ "record": [
+  {
+   "n": "679a15",
+   "chapter": "4.5",
+   "audit": {
+    "word": 854,
+    "words": "These then are the reasons why the ink",
+    "rule": "R5"
+   },
+   "other": {
+    "word": 840,
+    "words": "the only one of the Cephalopoda that does",
+    "rule": "R2"
+   },
+   "by": "readings",
+   "why": "turns on R5",
+   "close": false,
+   "readings": [
+    840,
+    854,
+    854,
+    840,
+    854,
+    840,
+    840
+   ],
+   "audit_count": 3,
+   "other_count": 4
+  },
+  {
+   "n": "679a35",
+   "chapter": "4.5",
+   "audit": {
+    "word": 1170,
+    "words": "if we compare relative sizes is but small",
+    "rule": "R1"
+   },
+   "other": {
+    "word": 1180,
+    "words": "to the body and then a stomach which",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "turns on R4",
+   "close": false,
+   "readings": [
+    1180,
+    1170,
+    1170,
+    1170,
+    1174,
+    1180
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  }
+ ],
+ "stay": [
+  {
+   "n": "657b20",
+   "chapter": "2.13",
+   "audit": {
+    "word": 513,
+    "words": "for nictitation than two and in these birds",
+    "rule": "R2"
+   },
+   "other": {
+    "word": 509,
+    "words": "to have one starting-point for nictitation than two",
+    "rule": "R1"
+   },
+   "by": "readings",
+   "why": "2 of 6 readings here, 3 on the audit's word. εἶναι = to have; R7: own 2, earlier 2 (one starting-point): stays",
+   "close": false,
+   "readings": [
+    513,
+    517,
+    513,
+    513,
+    509,
+    509
+   ],
+   "audit_count": 3,
+   "other_count": 2
+  }
+ ]
+}
