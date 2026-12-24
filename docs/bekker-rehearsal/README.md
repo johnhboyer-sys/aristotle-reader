@@ -10,7 +10,7 @@ On Plants is only a fair guess: Forster's English often leaves this Greek. Its 2
 
 ## Before starting
 
-- John's answers: the VI.2 change (step 7), and the rulings on R3-R6 (step 5). Neither blocks the rest.
+- John's answers: the VI.2 change (step 7), and the rulings on R4-R6 (step 5). Neither blocks the rest.
 - `DIOGENES_DATA` set to the folder with the two pinned inputs (`RESTORE.md`, "From source"), Node 22, `uv sync` in `pipeline/`, `npm ci` in `app/` and `shared/`.
 - `mkdir -p /private/tmp` on Linux, or three tests in `shared` fail there. They fail on main too.
 - One full build at a time. Three at once ran out of memory, and two at once fail the timing tests in `shared`.
@@ -69,7 +69,7 @@ docs/bekker-rehearsal/try-text.sh                                               
 ```
 
 `apply.py` writes `sources/*/anchors.yaml` and the manifests (`anchors`, `anchor_cuts: true`, `moved_lines`). It sets again the phrases that quote mended words (77 at these commits), on the same word, and stops if it can't tell the place.
-Commit. If a branch moves later, change its commit in `files.yaml` and run it again: it always starts from the audits' files.
+It also puts in the column starts John ruled on (`column-starts/places.yaml`, below). Commit. If a branch moves later, change its commit in `files.yaml` and run it again: it always starts from the audits' files.
 
 **6. The tests and the level columns.** 16 tests quote the old places, and `KNOWN_BACK` in `preflight.py` excuses 18 columns that are now in order. Take them from the rehearsal branch, and commit:
 
@@ -101,19 +101,44 @@ npm run build:public; uv run --project pipeline python docs/bekker-rehearsal/lev
 
 **8. Pull request, review, deploy**, on John's word, by `docs/cloudflare.md`. About 3,050 data files change, so the upload is three batches of Cloudflare's limit, some 15 minutes. In that time readers of the old app get new data.
 
-## John's rulings on R3-R6
+## Column starts: R3 is withdrawn
 
-The audits kept two words on 1,592 numbers: the rule's and the readers' (`both-words.tsv`; 899 have the readers' in the file, 688 the rule's). Write his answers in a file and pass it to `apply.py --rulings`:
+On 2026-12-24 John was asked "Shall I drop the special rule for column starts and treat them like every other line?" and answered: **"Yeah column starts are just like any other bekker line."**
+A column's first line now follows R1, R2 and R4 to R7. `column-starts/bekker-tick-rules.md` is the rules document so corrected; the original is on `claude/level-space`, which this branch can't push to.
+
+All 3,717 column starts of the 49 translations were taken again. 798 move, 531 of them by more than two words.
+
+| Settled by | Column starts | Move | Over two words |
+|---|---|---|---|
+| The readers' word and the script's, without R3, within two words: the readers' word | 2,954 | 230 | 114 |
+| Two blind readings, one of each model, within two words | 632 | 492 | 357 |
+| A third reading, where those two differed | 87 | 74 | 58 |
+| John's own taps (15 of them on 24 December) | 37 | 2 | 2 |
+| No English for the line: left alone | 4 | 0 | 0 |
+| Left for John | 3 | 0 | 0 |
+
+- **For John, four numbers.**
+  - *On Youth 474b1.* He tapped "which", but that word already carries 474a30, and it renders the line before (474a31). The number stands at "The region in question", where script and readers have it.
+  - *Politics 1264a1 (Ellis)* and *Prior Analytics 47a1.* The rules' word lies at or before the neighbour's (1263b40, 46b40), because the English turns the lines round. Both stay.
+  - *Politics 1280b1 (Jowett).* Three readings, three places: "there are no magistrates", "who will enforce", "their engagements". It stays between them, at "parties".
+- **R4 and R5** fix 176 column starts (119 and 57), marked `fixed_by` in `column-starts/settled.json`. 40 of them have a second word, and John's ruling on R4 and R5 will move them with the rest.
+- **Fresh check.** 60 drawn at random were read again blind by the second model: 58 within two words, the others 3 and 4 off (Metaphysics 1051a1, De anima 433a1).
+- **One change to the build** (`stage1_archive.py`, with two tests). In MA 698a1, Meteorology 354b1, Politics 1287a1 and Soph. Ref. 175a1 a chapter opens the column and the number stands some words in. A first translation stopped the build there; now it may, as the other translations could already.
+- **Tools**, in order: `table.py`, `sort.py`, `settle.py`; `sort.py --sample 60` draws the fresh check. To put the numbers in, only `places.yaml` is needed.
+
+## John's rulings on R4-R6
+
+The audits kept two words on the numbers where the rule and the readers part: the rule's and the readers'. With R3 gone there are 455 (`both-words.tsv`; 22 have the readers' in the file, the rest the rule's). Write his answers in a file and pass it to `apply.py --rulings`:
 
 ```
 default: audit                       # audit = as the audits' files have it; rule; readers
-rules:   { R3: rule, R5: readers }
-works:   { Phys: { R3: readers }, pol-ellis: { R4: rule } }                  # a work or one translation
-numbers: { "Meta 1015b1": readers, "pol-jowett 1260a15": { at: "the words he tapped" } }
+rules:   { R4: rule, R5: readers }
+works:   { Phys: { R5: rule }, pol-ellis: { R4: rule } }                     # a work or one translation
+numbers: { "Meta 994b25": readers, "pol-jowett 1260a15": { at: "the words he tapped" } }
 ```
 
 The narrower ruling wins. His own taps are never moved. A word that would cross a neighbour's number is not taken, and is listed as KEPT.
-Tested both ways (`test/`): everything to the rule's word switches 905 and keeps 3 (Politics 1315a1, Prior Analytics 47a1, Posterior 79a1); everything to the readers' switches 693 and keeps none. Every audited work was built both ways, and all 29,996 numbers of that build landed both times.
+Tested both ways (`test/`): everything to the rule's word switches 25 and keeps none; everything to the readers' switches 425 and keeps one, Ellis's Politics 1316a1.
 Five recorded numbers don't say which word is the rule's (marked `?`): Physics 196b30, Parts of Animals 679a35, Meteorology 389a10, Freese 1356a35 and 1419b30. No ruling moves them; name them under `numbers`.
 
 ## If the repairs go live first
