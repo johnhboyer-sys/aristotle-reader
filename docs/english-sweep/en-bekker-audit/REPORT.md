@@ -1,54 +1,76 @@
-# The Bekker numbers of the Nicomachean Ethics, Ostwald and Ross: audit, 2026-12-24
+# The Bekker numbers of the Nicomachean Ethics, Ostwald, Ross and Peters: audit, 2026-12-24
 
-Every number of both translations, 1,327 each, was placed by at least two readers working apart, by John's rules R1-R7, blind to the present place, the script's place
-and his answers. The edition's printed numbers were not used. **All readers are one model family**, so agreement between them is weaker evidence than it looks; John's own
-taps are the outside test. Nothing live has been changed: `anchors-ostwald-proposed.yaml` and `anchors-ross-proposed.yaml` are proposals.
+Every number of the three translations, 1,327 each, was placed by at least two readers working apart, by John's rules R1-R7, blind to the present place, the script's place
+and his answers. The edition's printed numbers were not used. The first readers were all one model, so their agreement is weaker evidence than it looks; a second model
+then read every disputed number, and John's own taps are the outside test. Nothing live has been changed: the three `anchors-*-proposed.yaml` files are proposals.
 
 ## Result
 
 | Settled places against | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest |
 |---|---|---|---|---|---|---|
-| Ostwald, the live site (1,319) | 549 | 276 | 236 | 188 | 70 | 257 |
-| Ostwald, the script, every stop | 986 | 152 | 103 | 66 | 10 | 39 |
-| Ross, the live site (1,327) | 666 | 330 | 195 | 111 | 25 | 228 |
-| Ross, the script, every stop | 1,027 | 172 | 81 | 39 | 7 | 18 |
+| Ostwald, the live site (1,325) | 550 | 277 | 235 | 192 | 71 | 257 |
+| Ostwald, the script, every stop | 986 | 153 | 106 | 68 | 10 | 39 |
+| Ross, the live site (1,327) | 667 | 331 | 193 | 111 | 25 | 228 |
+| Ross, the script, every stop | 1,026 | 173 | 81 | 39 | 7 | 18 |
+| Peters, the live site (1,233) | 62 | 93 | 120 | 247 | 711 | 237 |
+| Peters, the script, every stop | 991 | 163 | 113 | 51 | 9 | 16 |
 
-- Unsettled: six in Ostwald (1105b1, 1109b10, 1112a20, 1148b1, 1153a10, 1172a15), none in Ross. The files hold the word with more readings (1109b10 has three each way).
-- No English for the line: Ostwald 1108b10, 1132b10, 1143b10, 1160a20; Ross 1132b10. Each number stands at the gap, not on a translation of the line.
-- The live site lacks 1137a35 and 1155a35 in Ostwald. Both are placed.
-- **Book VI opens wrong on the live site, in both.** 1138b35-1139a15 stand 135 to 257 words late. See "What the site needs".
+- Unsettled: six in Ostwald (1105b1, 1109b10, 1112a20, 1148b1, 1153a10, 1172a15), none in Ross, one in Peters (1169a10). The files hold the word with more readings (1109b10 and 1169a10 have three each way).
+- No English for the line: Ostwald 1108b10, 1132b10, 1143b10, 1160a20; Ross 1132b10. Each number stands at the gap, not on a translation of the line. In Peters, 1142a5 has no clear English, and
+  1156b35's stands mostly at the end of his VIII.3, so its number opens VIII.4.
+- The live site lacks 1137a35 and 1155a35 in Ostwald, and 94 numbers in Peters, whose live places are only estimates. All are placed.
+- **Book VI opens wrong on the live site, in all three.** 1138b35-1139a15 stand 135 to 257 words late in Ostwald and Ross, 201 to 237 in Peters. See "What the site needs".
 
 ## The test on John's taps
 
-He has ruled 24 lines in Ostwald (all book I) and 23 in Ross. None was shown to a reader or used as an example for the translation it belongs to.
+He has ruled 24 lines in Ostwald (all book I), 23 in Ross and 23 in Peters. None was shown to a reader or used as an example for the translation it belongs to.
 
-| Within two words of John | Ostwald, 24 | Ross, 23 |
-|---|---|---|
-| Reader a, reader b | 21, 20 | 20, 19 |
-| Where the two readers agree | 21 of 24 | 18 of 20 |
-| The script (full stop only; every stop) | 19; 20 | 19; 20 |
-| The live site | 5 | 12 |
+| Within two words of John | Ostwald, 24 | Ross, 23 | Peters, 23 |
+|---|---|---|---|
+| Reader a, reader b | 21, 20 | 20, 19 | 17, 18 |
+| The second model, one reader | 20 | 21 | 19 |
+| The script (full stop only; every stop) | 19; 20 | 19; 20 | 18; 19 |
+| The live site | 5 | 12 | 1 |
+
+**No reader is closer to John than another, and none beats the script.** Of his 70 lines reader a has 58, reader b 57, the second model 60, the script 59 (every stop). On six lines both models agree
+with each other against him (1100a30, 1102a30 in Ostwald; 1100b35 in Ross; 1098a10, 1162b20 in Peters; and 1152b30 in Ross with one of our two readers), by 3 to 7 words. There the readers followed
+the rule word by word, and on most of them he kept a few small words at the front of the phrase ("or any other", "though in truth", "of a good"). So a settled number here means "what the rules give",
+and by this test about one in six of the lines he picks out would be placed otherwise by him. His lines are not a random sample, so that is no estimate for the whole.
 
 His lines stand in the files as he ruled them.
 
 ## End check
 
-60 settled numbers at random per translation, a fresh reader, no options shown.
+Two checks per translation, 60 settled numbers each, no options shown: one by a fresh reader of the first model, one on other numbers by the second model. Apart by over two words:
 
-- Ostwald: same word 58, within two words 59, **1 apart (1.7%)**: 1128a1. This was taken before the extra readings below. The same answers against the final places: **2 apart (3.3%)**, 1128a1 and 1140a10.
-- Ross, against the final places: same word 59 and within two words 60, **none apart**. On one of them, 1181a1, the fresh reader gave R3's word and named ours as the better.
+| | Ostwald | Ross | Peters |
+|---|---|---|---|
+| Fresh reader, first model | 1 of 60 | 0 of 60 | **3 of 60 (5%)** |
+| Second model | **6 of 60 (10%)** | **4 of 60 (6.7%)** | **5 of 60 (8.3%)** |
 
-Both are under the 4 percent that would have called for a wider reread.
+Four of the six are over the 4 percent. Those are the counts when the checks were read. **The pattern:** the misses gather on numbers that had been in dispute between our first readers.
+In Ostwald and Ross the second model was apart on 2 of 98 numbers the first two readers had agreed on, and on 7 of 17 disputed ones.
+So it reread every disputed number, blind (206, 141 and 182), and each reading was counted as one vote.
+
+| | Ostwald | Ross | Peters |
+|---|---|---|---|
+| Disputed numbers it agreed on | 160 of 206 | 116 of 141 | 145 of 182 |
+| Numbers moved by the vote | 4: 1107b15, 1167a20, 1175b10, 1176a35 | 2: 1119a25, 1154a30 | 3: 1165a35, 1171a5, 1180a30 |
+| Close: a tie, or ours ahead by one | 17 | 11 | 16 |
+
+- A number moves only when the votes for another word outnumber its own. On a tie it stays. On a column start a reader who objects to R3's word votes for the better word only.
+- `check-*.txt` lists the close ones with the votes. `result-*.json` keeps every reading (`votes`), the script's two places and the second model's verdict.
+- The other weak place is the column starts where both first readers left R3: the second model often keeps R3's word there. The setting says ours stands, so nothing was moved; R3 is John's question.
 
 ## How the readers agreed, and what was read again
 
-| | Ostwald | Ross |
-|---|---|---|
-| Two readers on the same word; within two | 1,212; 1,272 | 1,245; 1,288 |
-| Sent to a deciding reader | 222 | 148 |
-| R7 reread, with the count spelled out (`R7-COUNT.md`), by two more readers | 153 | 141 |
-| Resting on fewer than three readings, so read again blind | 61 | 28 |
-| of these, the fourth reading agreed; needed a fifth; moved over two words | 41; 20; 16 | 21; 7; 7 |
+| | Ostwald | Ross | Peters |
+|---|---|---|---|
+| Two readers on the same word; within two | 1,212; 1,272 | 1,245; 1,288 | 1,216; 1,284 |
+| Sent to a deciding reader | 222 | 148 | 194 |
+| R7 reread, with the count spelled out (`R7-COUNT.md`), by two more readers | 153 | 141 | 159 |
+| Resting on fewer than three readings, so read again blind | 61 | 28 | 42 |
+| of these, needed a fifth; moved over two words | 20; 16 | 7; 7 | 16; 12 |
 
 `settle.py` lets three readings within two words carry a number, and calls it a split if another word has three as well.
 
@@ -56,10 +78,11 @@ Both are under the 4 percent that would have called for a wider reread.
 
 | | R1 | R3 | R4 | R5 | R6 | R7 |
 |---|---|---|---|---|---|---|
-| Ostwald | 65 of 808 | 49 of 173 | 15 of 51 | 4 of 24 | 15 of 97 | 34 of 170 |
-| Ross | 48 of 879 | 33 of 173 | 3 of 27 | 1 of 9 | 11 of 77 | 31 of 161 |
+| Ostwald | 67 of 808 | 49 of 173 | 15 of 51 | 4 of 24 | 15 of 97 | 34 of 170 |
+| Ross | 48 of 879 | 33 of 173 | 3 of 27 | 1 of 9 | 12 of 77 | 30 of 161 |
+| Peters | 58 of 830 | 44 of 172 | 12 of 35 | 1 of 18 | 19 of 105 | 39 of 167 |
 
-- **R3.** Its word was left on 52 of 174 column starts in Ostwald and 36 of 174 in Ross. `r3-test/` shows that two agreeing objections are not a safe reason to leave it. `result-*.json` keeps
+- **R3.** Its word was left on 52 of 174 column starts in Ostwald, 36 in Ross and 44 in Peters. `r3-test/` shows that two agreeing objections are not a safe reason to leave it. `result-*.json` keeps
   both words (`readers` is R3's word, `i` the one chosen), so a ruling can be applied without reading again.
 - **R4** goes wrong mostly when one small word comes late and the line really opens in its place, or when the line's own English runs unbroken from an earlier word.
 - **R5 with three or four closing words.** It fixed the place, or a reader used it, on 11 lines. On 10 a reader preferred another word: mostly the next clause, sometimes the line's own closing word. John
@@ -74,13 +97,14 @@ the every-stop place on 40 of 53 and 29 of 33, but the readers were told to coun
 
 One page, 23 cards: https://claude.ai/artifact/VJLksXtXFBocXzr2FRFhKN. The six open lines, then six questions about the rules with two or three cards each: repeated English (R7), three or four closing words (R5), opening
 words that R7 passes over, first words that come late (R4), a sentence that opens with the translator's own words (R1), and a line whose first two words are turned round (R1). `cards.json` lists them.
-Readers named a better word than the rule's on more lines than the page shows: 32 in Ostwald and 12 in Ross (`better` in `result-*.json`).
+The page covers Ostwald and Ross; Peters's one open line, 1169a10, is not on it.
+Readers named a better word than the rule's on more lines than the page shows: 32 in Ostwald, 12 in Ross and 21 in Peters (`better` in `result-*.json`).
 
 ## What the site needs
 
-- The files were tried in the build's text stage on `claude/ross-moved-lines` (`phrases.py --trial`): every phrase is found once, order never runs back, and all but four lines land.
-- **VI.2.** Our Greek opens the chapter at 1138b35; both translators open it at 1139a16-17. With it as it is, 1139a1 stops the build and 1139a5, a10, a15 fall outside their column. With the chapter opened at 1139a16
-  (tried in memory, not committed), all 1,327 land in both. That break is also why the live site is so far out there. It would go in the manifest's `chapters` (`skip` and `extra`), and touches every translation of the work.
+- The files were tried in the build's text stage on `claude/ross-moved-lines` (`phrases.py --trial`): every phrase is found once, order never runs back, and all but four lines land in each of the three.
+- **VI.2** has to open at 1139a17, not 1138b35. With `docs/english-sweep/en-vi2-start/` applied, all 1,327 land in all three. Without it 1139a1 stops the build and 1139a5, a10, a15 fall outside their column.
+- Peters has no anchors file today. His entry in the manifest would need `anchors` and `anchor_cuts: true`; the code already reads both for him.
 - 1116a15, 1135a15, 1144b1, 1157b5 and 1158a1 begin in one chapter and end in the next. The site gives the number to the later chapter, so it stands at that chapter's start, though the line begins a few words before.
 - Eight of the edition's margin numbers are left inside Ostwald's sentences. Another session is taking them out. No phrase here contains one; for that reason 1155a35 stands one word late, on "and so forth".
 - Where a number is a chapter's last word, one word cannot be a phrase found once, so the phrase begins one or two words earlier: Ostwald 1140b30; Ross 1108b10, 1140b30 (John's), 1146b5.
@@ -90,14 +114,14 @@ Readers named a better word than the rule's on more lines than the page shows: 3
 - `settle.py`: none missing or doubled, Bekker order, order never runs back, each in its chapter, each phrase found once. `verify_source.py`: the same against the source text.
 - Links: every link lands on a real token and word. The texts have not changed since the links were made (the sources' history has nothing for them after 20 November). Ostwald I.3-5 were linked in `test-i3` to `test-i5`.
 - Readers' files were checked: none opened its partner's answers. One reader of Ostwald VI looked at the first 600 characters of another reader's file for book I, for the format.
-- Not done: a full build, and a look at the numbers on the page.
+- Not done: a full build with the anchors in place, and a look at the numbers on the page. The trial is of the build's text stage. (The VI.2 change on its own has had a full build.)
 
 ## Faults in the briefs
 
 - The first packets for Ostwald I counted sentences to full stops only. The same readers redid the lines whose word depends on the count.
-- `BRIEF-ostwald.md` is what Ostwald's readers had. `BRIEF.md`, with R7's count spelled out, is what Ross's readers and all deciding readers after that had.
+- `BRIEF-ostwald.md` is what Ostwald's readers had. `BRIEF.md`, with R7's count spelled out, is what Ross's and Peters's readers and all deciding readers after that had.
 
 ## Files
 
-`prep.py` (places, links, John's taps), `packets.py`, `check.py`, `compare.py`, `third.py`, `again.py`, `again3.py`, `lone.py`, `sample.py` (packets and scores), `settle.py` (`result-*.json`), `phrases.py` (the anchors files), `fix-*.json` (places set by
+`prep.py` (places, links, John's taps), `packets.py`, `check.py`, `compare.py`, `third.py`, `again.py`, `again3.py`, `lone.py`, `sample.py`, `second.py`, `taptest.py` (packets and scores), `settle.py` (`result-*.json`), `phrases.py` (the anchors files), `fix-*.json` (places set by
 hand, with the reason), `page.py` with `cards.json`, `r3-test/`. The readers' packets and answers are not here: they quote Ostwald at length.
