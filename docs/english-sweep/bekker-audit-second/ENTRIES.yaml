@@ -1,0 +1,14 @@
+# under `commits:`
+  second-translations: 73581b4b
+# under `files:`
+  - { work: Cat, dir: cat-owen, branch: second-translations, manifest: Cat-public.yaml, also_manifests: [Cat.yaml], slot: overlays.0, path: docs/english-sweep/bekker-audit-second/Cat-owen/anchors-proposed.yaml }
+  - { work: Cat, dir: cat-taylor, branch: second-translations, manifest: Cat-public.yaml, also_manifests: [Cat.yaml], slot: secondary, path: docs/english-sweep/bekker-audit-second/Cat-taylor/anchors-proposed.yaml }
+  - { work: Int, dir: int-owen, branch: second-translations, manifest: Int-public.yaml, also_manifests: [Int.yaml], slot: overlays.0, path: docs/english-sweep/bekker-audit-second/Int-owen/anchors-proposed.yaml }
+  - { work: Int, dir: int-taylor, branch: second-translations, manifest: Int-public.yaml, also_manifests: [Int.yaml], slot: secondary, path: docs/english-sweep/bekker-audit-second/Int-taylor/anchors-proposed.yaml }
+  - { work: APr, dir: apr-owen, branch: second-translations, manifest: APr.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/APr-owen/anchors-proposed.yaml }
+  - { work: APo, dir: apo-owen, branch: second-translations, manifest: APo.yaml, slot: third, path: docs/english-sweep/bekker-audit-second/APo-owen/anchors-proposed.yaml }
+  - { work: APo, dir: apo-bouchier, branch: second-translations, manifest: APo.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/APo-bouchier/anchors-proposed.yaml }
+  - { work: Top, dir: top-owen, branch: second-translations, manifest: Top.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/Top-owen/anchors-proposed.yaml }
+  - { work: SE, dir: se-owen, branch: second-translations, manifest: SE.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/SE-owen/anchors-proposed.yaml }
+  - { work: Poet, dir: poet-butcher, branch: second-translations, manifest: Poet.yaml, slot: secondary, path: docs/english-sweep/bekker-audit-second/Poet-butcher/anchors-proposed.yaml }
+  - { work: DM, dir: dm-forster, branch: second-translations, manifest: DM.yaml, slot: primary, path: docs/english-sweep/bekker-audit-second/DM-forster/anchors-proposed.yaml }
