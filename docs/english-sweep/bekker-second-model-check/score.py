@@ -48,3 +48,14 @@ if '--final' in sys.argv:
         for w in WORKS: print('  ', w, dict(collections.Counter(side(k) for k in d if k.startswith(w + ' '))))
         print('   by rule', {r: dict(collections.Counter(side(k) for k in d if K[k]['rule'] == r)) for r in ('R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'R7') if any(K[k]['rule'] == r for k in d)})
         for k in d: print('     ', k, side(k), '| audit', K[k]['rule'], K[k]['i'], K[k]['words'], '|', K[k]['how'], '| second', S[k]['rule'], S[k]['i'], S[k]['w'], better(S[k]), '| fresh', Y[k]['rule'], Y[k]['i'], Y[k]['w'], better(Y[k]), '|', K[k]['greek'], '|', S[k]['why'][:110], '|', Y[k]['why'][:110])
+    Z = {}      # the second model's own second reading of the same packets, blind to its first
+    for f in glob.glob(f'{D}/again/f-*.json'): Z.update({x['n']: x for x in json.load(open(f))})
+    if Z:
+        def again(k): return 'back on the audit’s word' if abs(Z[k]['i'] - K[k]['i']) <= 2 else 'its first answer again' if abs(Z[k]['i'] - S[k]['i']) <= 2 else 'names the audit’s word as better' if against(Z[k], K[k]['i']) == 'own' else 'a third place'
+        for t in (False, True):
+            d = [k for k in FK['disputed'] if k in Z and K[k]['top'] == t and against(S[k], K[k]['i']) == 'apart']; print('\nthe second model read again,', 'column starts' if t else 'column starts apart', f'({len(d)}):', dict(collections.Counter(again(k) for k in d)), '| by the fresh reader’s side', {s_: dict(collections.Counter(again(k) for k in d if side(k) == s_)) for s_ in ('audit', 'second', 'neither')})
+        C = [k for k in FK['controls'] if k in Z]; print('controls: the second model, read again, apart from the audit on', sum(against(Z[k], K[k]['i']) == 'apart' for k in C), 'of', len(C), [k for k in C if against(Z[k], K[k]['i']) == 'apart'])
+    dq = lambda ks: f"{len(ks)} read, {sum(against(S[k], K[k]['i']) == 'apart' for k in ks)} apart, {sum(k in Y and against(S[k], K[k]['i']) == 'apart' and side(k) == 'second' for k in ks)} with both later readers against the audit"
+    L = [k for k in S if not K[k]['top']]; print('\nagreed:', dq([k for k in L if not K[k]['disputed']])); D_ = [k for k in L if K[k]['disputed']]; print('in dispute:', dq(D_))
+    for nm, key in (('rule', lambda k: K[k]['rule']), ('how it was settled', lambda k: f"{k.split()[0]}: {K[k]['how']}"), ('work', lambda k: k.split()[0])):
+        print(f'in dispute, by {nm}:'); [print('   ', v, '|', dq([k for k in D_ if key(k) == v])) for v in sorted({key(k) for k in D_})]
