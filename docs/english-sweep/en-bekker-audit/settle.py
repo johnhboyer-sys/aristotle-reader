@@ -1,5 +1,5 @@
 """The audit's result for one translation, books done so far. python3 -I settle.py OUT READ PREFIX HERE NAME BOOK...
-Writes HERE/result-NAME.json (word numbers, no text) and HERE/anchors-NAME-proposed.yaml, and checks the set as a whole. The live anchors are not read or written."""
+Writes HERE/result-NAME.json (word numbers, no text) and checks the set as a whole; phrases.py then writes the anchors file. The live anchors are not read or written."""
 import collections, glob, json, os, re, sys
 O, RD, PX, H, NAME = sys.argv[1:6]; BK = list(map(int, sys.argv[6:])); T = [t for t in json.load(open(f'{O}/ticks.json')) if t['book'] in BK]; C = json.load(open(f'{O}/chapters.json')); rows = []; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import lone; L = lambda p: json.load(open(p))
 FIX = L(f'{H}/fix-{NAME}.json') if os.path.exists(f'{H}/fix-{NAME}.json') else {}      # places changed after the readings, with the reason
@@ -61,7 +61,6 @@ for r in rows:
     if hits != [r['chapter']] or flat[r['chapter']].index(at) != len(' '.join((raw[:o] + '#').split())) - 1: bad.append(f"{r['n']}: phrase stands in {hits}")
     out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
 json.dump(rows, open(f'{H}/result-{NAME}.json', 'w'), ensure_ascii=False, indent=0)
-open(f'{H}/anchors-{NAME}-proposed.yaml', 'w', encoding='utf-8').write(f'# PROPOSED places for the Bekker numbers of the Ethics in {NAME.title()}, books {BK[0]}-{BK[-1]}. Nothing reads this file.\n' + ''.join(out))
 print(NAME, 'books', BK, len(rows), 'numbers;', len(bad), 'faults'); [print('  FAULT', b) for b in bad]
 def tell(name, key, rr=None):
     rr = [r for r in rr or rows if r[key] is not None and r['how'] != 'unsettled']; d = [abs(r['i'] - r[key]) for r in rr]
