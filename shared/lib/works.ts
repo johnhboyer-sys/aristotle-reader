@@ -27,6 +27,8 @@ export interface TranslationRef {
   // below); the public deploy forces it off (and is built from the work's
   // -public manifest, so their text is absent too).
   private?: boolean;
+  // Greek–English word links exist for it (pipeline/data/word-links), so the reader offers the switch.
+  wordLinks?: boolean;
 }
 
 // A gap in a work's book sequence worth annotating in the reader. The Eudemian
@@ -639,7 +641,7 @@ export const WORKS: Work[] = [
       // Public domain (Bobbs-Merrill 1962, copyright not renewed — verified), so
       // it ships in the public build. Bekker-keyed from its inline apparatus and
       // carries Ostwald's 505 footnotes (shown as popups in the reader).
-      { id: 'ostwald', name: 'Martin Ostwald (Bobbs-Merrill, 1962)', short: 'Ostwald', slot: 'third' },
+      { id: 'ostwald', name: 'Martin Ostwald (Bobbs-Merrill, 1962)', short: 'Ostwald', slot: 'third', wordLinks: true },
       // Fourth translation: F. H. Peters, revised text (1893 on), public domain. Tier 0 overlay:
       // chapter divisions match the Greek spine exactly (13/9/12/9/11/13/14/14/12/9).
       { id: 'peters', name: 'F. H. Peters (Kegan Paul, rev. ed. 1893)', short: 'Peters', slot: 'overlay' },

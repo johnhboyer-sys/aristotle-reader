@@ -69,6 +69,7 @@ vi.mock('../lib/data', async (importOriginal) => {
     })),
     fetchQuotations: vi.fn(async () => []),
     fetchLevel: vi.fn(async () => null),
+    fetchWordLinks: vi.fn(async () => null),
     fetchFigures: vi.fn(async () => ({})),
     fetchSidenotes: vi.fn(async () => ({})),
   };
@@ -1225,12 +1226,15 @@ describe('Reader level columns', () => {
   beforeEach(() => {
     window.history.replaceState(null, '', '/EN/book/1?trans=ostwald');
     vi.spyOn(window, 'innerWidth', 'get').mockReturnValue(1152);
+    // The word-links note shares the box; reader-word-links.test.ts covers the two together.
+    localStorage.setItem('reader-word-links-notice', '1');
   });
 
   afterEach(() => {
     vi.unstubAllGlobals();
     localStorage.removeItem('reader-level');
     localStorage.removeItem('reader-level-notice');
+    localStorage.removeItem('reader-word-links-notice');
   });
 
   async function mountLevelReader(fetches = true, b = true) {

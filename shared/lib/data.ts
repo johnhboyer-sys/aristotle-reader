@@ -1,3 +1,4 @@
+import type { WordLinkData } from './word-links';
 import { schemeFor } from './citation';
 // Data-fetch helpers. All paths relative to /data (public symlink to
 // build/dist/ne). Every fetcher is memoised through lib/memo.ts so a single
@@ -536,6 +537,29 @@ export function fetchLevel(work: string, n: number): Promise<LevelData | null> {
   }
   levelCache.set(key, hit);
   while (levelCache.size > 3) levelCache.delete(levelCache.keys().next().value!);
+  return hit;
+}
+
+// Word links (lib/word-links.ts): fetched only while the reader has them on. A failed fetch is not kept.
+const wordLinkCache = new Map<string, Promise<WordLinkData | null>>();
+export function fetchWordLinks(work: string, trans: string, n: number): Promise<WordLinkData | null> {
+  const key = `${work}:${trans}:${n}`;
+  let hit = wordLinkCache.get(key);
+  if (!hit) {
+    hit = (async () => {
+      try {
+        const response = await fetch(`${workBase(work)}/word-links/${trans}-${String(n).padStart(2, '0')}.json`);
+        const data = response.ok ? await response.json() : null;
+        return data?.v === 1 && data.book === n && data.translation === trans && Array.isArray(data.groups) ? data as WordLinkData : null;
+      } catch {
+        return null;
+      }
+    })();
+    const request = hit;
+    void request.then((data) => { if (!data && wordLinkCache.get(key) === request) wordLinkCache.delete(key); });
+    wordLinkCache.set(key, hit);
+    while (wordLinkCache.size > 3) wordLinkCache.delete(wordLinkCache.keys().next().value!);
+  }
   return hit;
 }
 

@@ -252,6 +252,39 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 .dir-b .b-prn { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .dir-b .b-prn button { display: flex; align-items: center; width: 100%; min-height: 40px; border: 0; border-bottom: 1px solid var(--line2); background: none; padding: 0 4px; color: var(--ink); font: 500 15px/1 var(--sans); text-align: left; cursor: pointer; }
 
+/* Greek–English word links: only in the text of a translation that has them, and only while they are on.
+   Literal is filled, Loose underlined, Supplied dashed. None of it changes a width or a height. */
+.frame.dir-b { --wl-fill: #f1dc98; --wl-gold: #a87c10; }
+:root[data-theme="dark"] .frame.dir-b { --wl-fill: #5a4917; --wl-gold: #d9ad3c; }
+.dir-b [data-wl="lit"] { background: var(--wl-fill); color: var(--ink); border-radius: 2px; }
+.dir-b [data-wl="loose"] { box-shadow: inset 0 -2px 0 var(--wl-gold); color: var(--ink); }
+.dir-b [data-wl="sup"] { text-decoration: underline dashed var(--wl-gold) 2px; text-underline-offset: 4px; color: var(--ink); }
+/* A mark that runs on to the next word crosses the space between them, drawn as shadow so that nothing moves. */
+.dir-b .wl-w[data-wl="lit"][data-wl-run] { box-shadow: .26em 0 0 var(--wl-fill); }
+.dir-b .wl-w[data-wl="loose"][data-wl-run] { box-shadow: inset 0 -2px 0 var(--wl-gold), .26em -2px 0 var(--paper), .26em 0 0 var(--wl-gold); }
+/* The :hover and :active rules also tell a touch browser that a word takes a tap; without them it hands a tap near
+   a footnote number to the number. */
+.dir-b .wl-w, .dir-b .wl-w:hover, .dir-b .wl-w:active { cursor: pointer; }
+@media screen {
+  .dir-b .b-text[data-wl-on] .line-text, .dir-b .b-text[data-wl-on] :is(.b-ec, .overlay-col):has(.wl-w) .overlay-prose { color: color-mix(in srgb, var(--ink) 30%, transparent); }
+  .dir-b .b-text[data-wl-on] [data-wl-ctx] { color: var(--ink); }
+  .dir-b .b-text .tok[data-wl], .dir-b .b-text .tok.active[data-wl] { background: var(--wl-fill); color: var(--ink); }
+  .dir-b .b-text :is(.tok, .wl-w)[data-wl-src], .dir-b .b-text .tok.active[data-wl-src] { box-shadow: inset 0 -2px 0 var(--red-ink); }
+}
+.dir-b .wl-edge { position: fixed; z-index: 26; min-height: 44px; max-width: min(60vw, 320px); padding: 0 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: var(--wl-fill); color: var(--ink); border: 1px solid var(--ink); font: 500 16px/1 var(--read); cursor: pointer; }
+.dir-b .wl-key { display: grid; gap: 8px; margin: 0; }
+.dir-b .wl-key div { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 12px; align-items: baseline; }
+.dir-b .wl-key dt { font: 400 17px/1.35 var(--read); color: var(--ink); }
+.dir-b .wl-key dd { margin: 0; font: 400 14.5px/1.35 var(--sans); color: var(--mid); }
+.dir-b .wl-page .wl-key { gap: 16px; margin: 16px 0 8px; }
+.dir-b .wl-page .wl-key div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.dir-b .wl-page .wl-key dt { justify-self: start; font-size: 21px; }
+.dir-b .wl-page .wl-key dd { font: inherit; color: var(--ink); }
+.dir-b .wl-more { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font: 500 14.5px/1 var(--sans); text-decoration: underline 2px var(--red-ink); text-underline-offset: .32em; }
+.dir-b .wl-more:hover { color: var(--red-ink); }
+.dir-b .wl-fail { margin: 8px 0 0; color: var(--red-ink); font: 500 14.5px/1.35 var(--sans); }
+.dir-b .b-pick small.wl-n { color: var(--red-ink); line-height: 1.25; }
+
 /* Contents (R-R3). */
 .dir-b .b-toc { position: fixed; left: 0; top: 0; bottom: 0; z-index: 50; width: 400px; max-width: 86vw; background: var(--paper); color: var(--ink); border-right: 1px solid var(--ink); box-shadow: 10px 0 40px rgba(0,0,0,.14); overflow-y: auto; padding: 22px 26px 30px; font-family: var(--read); }
 .dir-b .b-toc-h { display: flex; justify-content: space-between; align-items: center; font: 600 14.5px/1 var(--sans); }
@@ -591,7 +624,7 @@ body:has(> .pg-reader) { margin: 0; padding: 0; max-width: none; background: var
 @media print {
   .dir-b .b-row > .lc-follower { height: auto; clip-path: none; }
   .dir-b .lc-follower > .lc-content { transform: none; }
-  .dir-b .b-rh, .dir-b .b-toc, .dir-b .b-side, .dir-b .b-note, .dir-b .b-new, .dir-b .skip-to-text { display: none !important; }
+  .dir-b .b-rh, .dir-b .b-toc, .dir-b .b-side, .dir-b .b-note, .dir-b .b-new, .dir-b .wl-edge, .dir-b .skip-to-text { display: none !important; }
   .frame.dir-b.pg-reader { container-type: normal; background: #fff; }
   .dir-b .b-bookh { margin: 0 0 0.9rem; }
   .dir-b .b-bk-k { margin: 0; font: 400 10px/1.4 "DM Mono", monospace; text-transform: uppercase; letter-spacing: 0.2em; color: #8a857c; }
@@ -1023,6 +1056,11 @@ body.home { margin: 0; padding: 0; max-width: none; }
 .dir-b.pg-work .b-facts dt:first-child { margin-top: 0; }
 .dir-b.pg-work .b-edition-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border: 0; border-bottom: 1px solid var(--line2); color: var(--ink); text-decoration: none; }
 .dir-b.pg-work .b-edition-row:first-child { border-top: 1px solid var(--line2); margin-top: 4px; }
+.dir-b.pg-work .b-edition-line { display: flex; align-items: center; gap: 14px; border-bottom: 1px solid var(--line2); }
+.dir-b.pg-work .b-edition-line:first-child { border-top: 1px solid var(--line2); margin-top: 4px; }
+.dir-b.pg-work .b-edition-line .b-edition-row { flex: 1; margin: 0; border: 0; justify-content: flex-start; }
+.dir-b.pg-work .b-facts .b-edition-line .b-wl-about { flex: none; display: inline-flex; align-items: center; min-height: 44px; font: 500 15px/1 var(--sans); white-space: nowrap; color: var(--ink); text-decoration: underline 2px var(--red-ink); text-underline-offset: .32em; }
+.dir-b.pg-work .b-facts .b-edition-line .b-wl-about:hover { color: var(--red-ink); }
 .dir-b.pg-work .b-edition-row:hover { background: var(--soft); color: var(--ink); }
 .dir-b.pg-work .b-translator { text-decoration: underline; text-decoration-color: var(--red-ink); text-decoration-thickness: 2px; text-underline-offset: .32em; }
 .dir-b.pg-work .b-facts .b-opens-first { margin: 0; font: 500 15px/1 var(--sans); color: var(--ink); white-space: nowrap; }
