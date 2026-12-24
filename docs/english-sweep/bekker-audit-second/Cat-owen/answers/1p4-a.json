@@ -1,0 +1,697 @@
+[
+ {
+  "n": "11b15",
+  "i": 57,
+  "w": "are spoken of these",
+  "rule": "R2",
+  "why": "ὑπὲρ αὐτῶν ἐρρήθη closes the sentence; the next follows at once, so no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11b20",
+  "i": 112,
+  "w": "Thus speaking summarily, each",
+  "rule": "R1",
+  "why": "ὡς τύπῳ εἰπεῖν set first; R7 own 6, earlier 4 (each thing, is opposed): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11b25",
+  "i": 164,
+  "w": "with reference to opposites",
+  "rule": "R7",
+  "why": "from 'are said' own 2, earlier 5 (to be what they are): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11b30",
+  "i": 244,
+  "w": "an opposite, namely, knowledge",
+  "rule": "R7",
+  "why": "from 'is said' own 2, earlier 8 (to be what it is, in reference to): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "11b35",
+  "i": 310,
+  "w": "but are said to",
+  "rule": "R6",
+  "why": "ἐναντία μέντοι λέγεται, clause start",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a1",
+  "i": 362,
+  "w": "that one of them",
+  "rule": "R1",
+  "why": "ὥστε = that; a later line's word follows",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a5",
+  "i": 423,
+  "w": "and it is necessary",
+  "rule": "R7",
+  "why": "from 'subsist' own 1, earlier 6 (in the body of an animal): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a10",
+  "i": 481,
+  "w": "contraries, again, have something",
+  "rule": "R4",
+  "why": "'one of them need not' comes after τούτων ἔστι τι ἀνὰ; 480 + round(1/12 x 15) = 481",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a15",
+  "i": 534,
+  "w": "of many others, yet",
+  "rule": "R1",
+  "why": "ἄλλων πολλῶν with its preposition",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a20",
+  "i": 595,
+  "w": "worthy. In some instances",
+  "rule": "R2",
+  "why": "σπουδαῖον ends the sentence; no gap, so no R5",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a25",
+  "i": 657,
+  "w": "unjust. Privation, however",
+  "rule": "R2",
+  "why": "ἄδικον ends the sentence",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a30",
+  "i": 707,
+  "w": "when it is not",
+  "rule": "R7",
+  "why": "from 'capable of receiving' own 3, earlier 5 (habit is deprived of it): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a35",
+  "i": 780,
+  "w": "To be deprived of",
+  "rule": "R1",
+  "why": "τὸ δὲ ἐστερῆσθαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12a40",
+  "i": 838,
+  "w": "the same as being",
+  "rule": "R1",
+  "why": "ταὐτὸν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b1",
+  "i": 859,
+  "w": "yet he is never",
+  "rule": "R6",
+  "why": "δὲ ὁ ἄνθρωπος οὐδαμῶς λέγεται, clause start; R7 own 5, earlier 1",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b5",
+  "i": 903,
+  "w": "opposed to the possession",
+  "rule": "R2",
+  "why": "ὄψιν ἔχειν ἀντίκειται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b10",
+  "i": 941,
+  "w": "a sentence but a",
+  "rule": "R2",
+  "why": "λόγος; '(but a thing)' is supplied",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b15",
+  "i": 986,
+  "w": "that thing which is",
+  "rule": "R1",
+  "why": "τὸ ὑφ' ἑκάτερον πρᾶγμα; 'so' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b20",
+  "i": 1043,
+  "w": "cannot be called the",
+  "rule": "R1",
+  "why": "λέγοιτ' ἂν = can be called",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b25",
+  "i": 1101,
+  "w": "the sight of blindness",
+  "rule": "R2",
+  "why": "τυφλότητος ὄψις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "12b30",
+  "i": 1153,
+  "w": "but between these, there",
+  "rule": "R6",
+  "why": "τούτων γὰρ οὐδὲν, clause start",
+  "free": false,
+  "text": "Owen reads 'but' (as if δέ) where our Greek has γάρ",
+  "objection": null
+ },
+ {
+  "n": "12b35",
+  "i": 1238,
+  "w": "to an intermediate being",
+  "rule": "R1",
+  "why": "ἀνὰ μέσον τι; the clause opens on 'since', the line before, so no R6",
+  "free": false,
+  "text": null,
+  "objection": {
+   "i": 1234,
+   "w": "there is no prevention",
+   "why": "οὐδὲν κωλύει is this line's too, and only 'since' before it is earlier"
+  }
+ },
+ {
+  "n": "12b40",
+  "i": 1296,
+  "w": "in whatever way it",
+  "rule": "R2",
+  "why": "ὁπότερον ἔτυχεν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a1",
+  "i": 1322,
+  "w": "one of them should",
+  "rule": "R1",
+  "why": "θάτερον αὐτῶν; R7 own 5, earlier 3 (in every thing): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a5",
+  "i": 1385,
+  "w": "as what is not",
+  "rule": "R7",
+  "why": "from 'one should be inherent' own 4, earlier 7 (in what is capable of receiving it): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a10",
+  "i": 1461,
+  "w": "to have sight, then",
+  "rule": "R2",
+  "why": "ἔχειν ὄψιν; 'is naturally fitted' goes with πεφυκὸς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a15",
+  "i": 1528,
+  "w": "and in these, one",
+  "rule": "R1",
+  "why": "καὶ τούτοις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a20",
+  "i": 1575,
+  "w": "one is naturally inherent",
+  "rule": "R1",
+  "why": "τὸ ἓν φύσει ὑπάρχει; 'unless' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a25",
+  "i": 1643,
+  "w": "to be better, and",
+  "rule": "R2",
+  "why": "εἰς τὸ βελτίω εἶναι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a30",
+  "i": 1700,
+  "w": "he will at last",
+  "rule": "R6",
+  "why": "clause opens on ἀποκαθίστησιν; R7 own 4, earlier 3 (at last, entirely): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13a35",
+  "i": 1755,
+  "w": "again see, the bald",
+  "rule": "R7",
+  "why": "from 'he' (τις) own 1, earlier 4 (who has become blind): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b1",
+  "i": 1779,
+  "w": "are evidently opposed according",
+  "rule": "R6",
+  "why": "ἀντίκειται opens the clause; R7 own 1, earlier 1 (evidently): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b5",
+  "i": 1824,
+  "w": "in relatives, nor in",
+  "rule": "R2",
+  "why": "πρός τι with its preposition",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b10",
+  "i": 1880,
+  "w": "blindness. In short, nothing",
+  "rule": "R2",
+  "why": "τυφλότης",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b15",
+  "i": 1929,
+  "w": "yet neither in these",
+  "rule": "R7",
+  "why": "from 'is opposed' own 2, earlier 4 (to Socrates is sick): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b20",
+  "i": 1990,
+  "w": "In privation and habit",
+  "rule": "R1",
+  "why": "ἐπὶ δὲ τῆς στερήσεως",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b25",
+  "i": 2046,
+  "w": "naturally fitted to possess",
+  "rule": "R1",
+  "why": "πέφυκεν ἔχειν; 'not' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b30",
+  "i": 2107,
+  "w": "and Socrates is not",
+  "rule": "R1",
+  "why": "καὶ τὸ μὴ νοσεῖν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "13b35",
+  "i": 2164,
+  "w": "opposed will it be",
+  "rule": "R2",
+  "why": "ἀντίκειται; all after it is earlier, but the line has no words left to follow, so no R7",
+  "free": false,
+  "text": null,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "14a1",
+  "i": 2199,
+  "w": "and cowardice to courage",
+  "rule": "R1",
+  "why": "καὶ ἀνδρείᾳ δειλία",
+  "free": false,
+  "text": "Owen has no English for δικαιοσύνῃ ἀδικία; he goes from 'disease to health' to 'cowardice to courage'",
+  "objection": null
+ },
+ {
+  "n": "14a5",
+  "i": 2260,
+  "w": "but in the majority",
+  "rule": "R7",
+  "why": "from 'A man may perceive this' own 5, earlier 6 (in respect of a few instances): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a10",
+  "i": 2308,
+  "w": "there will be whiteness",
+  "rule": "R1",
+  "why": "λευκότης μὲν ἔσται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a15",
+  "i": 2363,
+  "w": "evidently are, by their",
+  "rule": "R1",
+  "why": "δῆλον; 'Contraries' is the next line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a20",
+  "i": 2421,
+  "w": "or in contrary genera",
+  "rule": "R7",
+  "why": "from 'be' own 1, earlier 5 (either in the same genus): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a25",
+  "i": 2478,
+  "w": "of certain things",
+  "rule": "R7",
+  "why": "from 'are' own 1, earlier 3 (themselves the genera): moves, three own words follow",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a30",
+  "i": 2529,
+  "w": "when it does not",
+  "rule": "R1",
+  "why": "τὸ μὴ ἀντιστρέφον; 'Next' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14a35",
+  "i": 2593,
+  "w": "the consequence of existence",
+  "rule": "R2",
+  "why": "ἡ τοῦ εἶναι ἀκολούθησις; R7 own 4, earlier 3 (does not reciprocate): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b1",
+  "i": 2636,
+  "w": "in order, to the",
+  "rule": "R1",
+  "why": "τῇ τάξει stands before διαγραμμάτων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b5",
+  "i": 2673,
+  "w": "appear to be prior",
+  "rule": "R2",
+  "why": "εἶναι δοκεῖ; R7 own 3, earlier 1 (prior): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b10",
+  "i": 2723,
+  "w": "Besides the above-mentioned, there",
+  "rule": "R5",
+  "why": "εἰσιν (are) alone closes the sentence, 8 earlier words follow (the modes of priority which have been enumerated)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b15",
+  "i": 2788,
+  "w": "the consequence of existence",
+  "rule": "R1",
+  "why": "ἀκολούθησιν; R7 own 2, earlier 2 (of existence): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b20",
+  "i": 2847,
+  "w": "in some way, the",
+  "rule": "R1",
+  "why": "πως set before πρᾶγμα φαίνεται; 'but' is the line before",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b25",
+  "i": 2903,
+  "w": "at the same time",
+  "rule": "R1",
+  "why": "ἐν τῷ αὐτῷ χρόνῳ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b30",
+  "i": 2958,
+  "w": "for these reciprocate",
+  "rule": "R6",
+  "why": "γὰρ ταῦτα, clause start; R7 own 2, earlier 1 (reciprocate): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "14b35",
+  "i": 3015,
+  "w": "to each other, which",
+  "rule": "R7",
+  "why": "from 'they' (τὰ) own 1, earlier 7 (are said to have a division opposite): moves to ἀλλήλοις",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a1",
+  "i": 3070,
+  "w": "things of this kind",
+  "rule": "R1",
+  "why": "τοιαῦτα; R7 own 5, earlier 2 (naturally simultaneous): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a5",
+  "i": 3115,
+  "w": "are always prior to",
+  "rule": "R2",
+  "why": "ἀεὶ πρότερα; R7 own 3, earlier 2 (to species): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a10",
+  "i": 3165,
+  "w": "the one is by",
+  "rule": "R1",
+  "why": "τὸ ἕτερον ... ἐστιν; R7 own 3, earlier 3 (by no means): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a15",
+  "i": 3226,
+  "w": "motions then evidently differ",
+  "rule": "R1",
+  "why": "κινήσεις; R7 own 1, earlier 1 (then): tie, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a20",
+  "i": 3278,
+  "w": "of the other motions",
+  "rule": "R7",
+  "why": "from 'be so' own 2, earlier 5 (in respect to some one): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a25",
+  "i": 3332,
+  "w": "alteration will differ from",
+  "rule": "R6",
+  "why": "ἡ ἀλλοίωσις opens the clause of εἴη; R7 own 2, earlier 1 (differ): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15a30",
+  "i": 3395,
+  "w": "so altered, as a",
+  "rule": "R2",
+  "why": "ἀλλοιοῦται",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b1",
+  "i": 3436,
+  "w": "Nevertheless simply, rest is",
+  "rule": "R6",
+  "why": "sentence start, ἔστι δὲ ἁπλῶς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b5",
+  "i": 3472,
+  "w": "as ascent to descent",
+  "rule": "R7",
+  "why": "from 'change' own 2, earlier 6 (to a contrary, seems especially opposed): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b10",
+  "i": 3520,
+  "w": "just as in change",
+  "rule": "R1",
+  "why": "καθάπερ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b15",
+  "i": 3570,
+  "w": "to becoming black, since",
+  "rule": "R2",
+  "why": "τῷ μέλαν γίγνεσθαι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b20",
+  "i": 3616,
+  "w": "as the size which",
+  "rule": "R1",
+  "why": "οἷον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b25",
+  "i": 3683,
+  "w": "for the flagon is",
+  "rule": "R6",
+  "why": "γὰρ τὸ κεράμιον, clause start; R7 own 7, earlier 2 (the wine): stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "15b30",
+  "i": 3757,
+  "w": "than that she cohabits",
+  "rule": "R7",
+  "why": "from 'we mean' own 2, earlier 6 (nothing else by having a wife): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]

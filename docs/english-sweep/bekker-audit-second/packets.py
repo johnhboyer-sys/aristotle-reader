@@ -1,9 +1,6 @@
 """Packets for the blind readers: Greek and English, no places.   python3 -I packets.py KEY AUDIT/KEY READ SIZE
 READ/KEY is a folder apart from the repository. A packet is a run of whole chapters of about SIZE numbers; its English is counted from its own first word."""
 import json, os, shutil, sys
-K, O, R, N = sys.argv[1], sys.argv[2], f'{sys.argv[3]}/{sys.argv[1]}', int(sys.argv[4]); H = os.path.dirname(os.path.abspath(__file__)); BK = json.load(open(f'{O}/book.json')); T = json.load(open(f'{O}/ticks.json')); PAD = 70
-for d in ('packets', 'answers'): os.makedirs(f'{R}/{d}', exist_ok=True)
-for f in ('BRIEF.md', 'THIRD.md', 'R7-COUNT.md', 'check.py'): shutil.copy(f'{H}/{f}', R)
 def english(b, lo, hi, marks={}, start=None, end=None, opens=True):
     """the book's words lo..hi-1 as printed, ‹n› before every fifth, n counted from lo; `marks` {word: letter}"""
     names = list(b['base']); out = ''
@@ -22,6 +19,9 @@ def english(b, lo, hi, marks={}, start=None, end=None, opens=True):
             if j == n - 1: out += raw[b['wen'][c][j]:]
     return out
 if __name__ == '__main__':
+    K, O, R, N = sys.argv[1], sys.argv[2], f'{sys.argv[3]}/{sys.argv[1]}', int(sys.argv[4]); H = os.path.dirname(os.path.abspath(__file__)); BK = json.load(open(f'{O}/book.json')); T = json.load(open(f'{O}/ticks.json')); PAD = 70
+    for d in ('packets', 'answers'): os.makedirs(f'{R}/{d}', exist_ok=True)
+    for f in ('BRIEF.md', 'THIRD.md', 'R7-COUNT.md', 'check.py'): shutil.copy(f'{H}/{f}', R)
     words, done, where = {}, [], {}
     for bn, b in BK.items():
         names = list(b['base']); t_ = [t for t in T if str(t['book']) == bn]; size = {c: sum(t['chapter'] == f'{bn}.{c}' for t in t_) for c in names}; tot = sum(size.values()); parts = max(1, round(tot / N)); groups, run = [[]], 0
