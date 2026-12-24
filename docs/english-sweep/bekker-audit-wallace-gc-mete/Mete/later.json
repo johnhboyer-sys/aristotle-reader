@@ -12,5 +12,26 @@
   "rule": "R1",
   "how": "order",
   "why": "Its first words are part of the chapter’s first sentence, put before the line above; the number stands where the line’s own new sentence begins"
+ },
+ "341b35": {
+  "i": 409,
+  "w": "we get what are",
+  "rule": "R1",
+  "how": "second model",
+  "why": "own 2 (we get), earlier 3 (what are called), but only \"shooting-stars\" is left in the sentence, under three own words: stays"
+ },
+ "379a10": {
+  "i": 401,
+  "w": "and the operation of",
+  "rule": "R7",
+  "how": "second model",
+  "why": "own 1 (were), earlier 2 (their matter, ἐκ τούτων): goes after them"
+ },
+ "384b30": {
+  "i": 69,
+  "w": "in mixed bodies So",
+  "rule": "R7",
+  "how": "second model",
+  "why": "own 1 (all), earlier 3 (four are found, μετέχει αὐτῶν): goes after them"
  }
 }

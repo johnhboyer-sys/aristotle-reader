@@ -79,3 +79,9 @@ The readers' tool logs show none opened a file outside its packet.
 
 `prep.py` (places, links, both sentence counts), `packets.py`, `check.py`, `compare.py`, `third.py`, `reread.py`, `count.py`, `round3.py`, `sample.py` (packets), `settle.py` (result and checks), `rate.py` (end checks), `r5count.py`,
 `page.py` (the page), `BRIEF.md`, `THIRD.md`, `R7-COUNT.md`, and each work's `answers/`. `result-first.json` is the result before the rereading.
+
+## Five numbers moved after a second model's reading (2026-12-24)
+
+A reader of another model and one more fresh reader reread the disputed numbers (`docs/english-sweep/bekker-second-model-check/moves/` on `claude/bekker-audit-pa-parva`). Each written count was
+checked here against the Greek, and all five moves were agreed with: GC 317b15 (289 to 296) and 321a30 (1466 to 1472); Meteorology 341b35 (415 to 409), 379a10 (398 to 401) and 384b30 (65 to 69). They are in
+`later.json`. None is on John's page. De anima 435b10 is held: it turns on whether words the translator supplies count, which John is being asked. The tables above were taken before this.
