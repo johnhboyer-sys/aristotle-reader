@@ -1,0 +1,5 @@
+# a ruling by rule, by work, by translation and for one number
+default: audit
+rules: { R3: rule, R5: readers }
+works: { Phys: { R3: readers }, pol-ellis: { R4: rule } }
+numbers: { "Meta 1015b1": readers }
