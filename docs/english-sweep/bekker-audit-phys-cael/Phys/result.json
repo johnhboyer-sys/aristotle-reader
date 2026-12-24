@@ -6409,11 +6409,11 @@
 {
 "n": "199a20",
 "chapter": "2.8",
-"i": 624,
-"rule": "R2",
-"how": "third",
+"i": 635,
+"rule": "R7",
+"how": "recount, after a second model’s reading",
 "card": null,
-"why": "τὰ πρότερα = the earlier terms of the series; earlier lines' 'is the same in both' is not most of the words after",
+"why": "from \"the earlier terms\": own 3, earlier 5 (is the same in both), \"of the series\" supplied: goes on to the new sentence",
 "better": null,
 "readers": [
 635,
@@ -6427,12 +6427,12 @@
 "now": 625,
 "estimated": false,
 "greek": "τὰ πρότερα. μάλιστα δὲ φανερὸν ἐπὶ τῶν ζῴων τῶν ἄλλων,",
-"words": "the earlier terms of the series",
+"words": "This is most obvious in the",
 "sent": [
 "differ"
 ],
 "r3": null,
-"at": "the earlier terms of the series is the"
+"at": "This is most obvious in the animals other"
 },
 {
 "n": "199a25",
@@ -8205,11 +8205,11 @@
 {
 "n": "203a25",
 "chapter": "3.4",
-"i": 439,
-"rule": "R7",
-"how": "third",
+"i": 433,
+"rule": "R1",
+"how": "recount, after a second model’s reading",
 "card": null,
-"why": "ἔοικε = probably; then line 24's ἐντεῦθεν = for this reason",
+"why": "ἔοικε = it is probably; own 3, earlier 3 (for this reason): a tie, stays",
 "better": null,
 "readers": [
 439,
@@ -8223,12 +8223,12 @@
 "now": 440,
 "estimated": false,
 "greek": "ἔοικε καὶ ὁμοῦ ποτὲ πάντα χρήματα φάναι εἶναι, οἷον ἥδε",
-"words": "that he maintains that once upon",
+"words": "it is probably for this reason",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "that he maintains that once upon a time"
+"at": "it is probably for this reason that he"
 },
 {
 "n": "203a30",
@@ -13863,11 +13863,11 @@
 {
 "n": "216b35",
 "chapter": "4.9",
-"i": 192,
-"rule": "R7",
-"how": "third",
+"i": 180,
+"rule": "R1",
+"how": "recount, after a second model’s reading",
 "card": null,
-"why": "τὸ κενόν = the void (180), then mostly line 34's συμβαίνει, οὐ πάσης κινήσεως; then ἀλλὰ τῆς ἄνω",
+"why": "αἴτιον τὸ κενόν: own 6 (the void, to be a condition), earlier 6 (turns out, not, of all movement): a tie, stays",
 "better": null,
 "readers": [
 192,
@@ -13881,12 +13881,12 @@
 "now": 188,
 "estimated": false,
 "greek": "αἴτιον τὸ κενόν, ἀλλὰ τῆς ἄνω (τὸ γὰρ μανὸν κοῦφον, διὸ",
-"words": "but only of movement upwards for",
+"words": "the void turns out not to",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "but only of movement upwards (for the rare"
+"at": "the void turns out not to be a"
 },
 {
 "n": "217a1",
@@ -31356,11 +31356,11 @@
 {
 "n": "263a10",
 "chapter": "8.8",
-"i": 1457,
-"rule": "R7",
-"how": "third",
+"i": 1446,
+"rule": "R1",
+"how": "recount, after a second model’s reading",
 "card": null,
-"why": "συμβαίνει = we have the result, then line 9's 'when the whole distance is traversed'; ἠριθμηκέναι follows",
+"why": "συμβαίνει = we have the result; own 7 (we have the result, we have reckoned), earlier 7 (when the whole distance is traversed, infinite): a tie, stays",
 "better": null,
 "readers": [
 1457,
@@ -31374,12 +31374,12 @@
 "now": 1457,
 "estimated": false,
 "greek": "συμβαίνει ἠριθμηκέναι ἀριθμόν· τοῦτο δ' ὁμολογουμένως ἐστὶν",
-"words": "we have reckoned an infinite number",
+"words": "we have the result that when",
 "sent": [
 "script elsewhere"
 ],
 "r3": null,
-"at": "we have reckoned an infinite number, which is"
+"at": "we have the result that when the whole"
 },
 {
 "n": "263a15",
@@ -33005,11 +33005,11 @@
 {
 "n": "267b5",
 "chapter": "8.10",
-"i": 1590,
-"rule": "R7",
-"how": "third",
+"i": 1582,
+"rule": "R1",
+"how": "recount, after a second model’s reading",
 "card": null,
-"why": "τὸ κινοῦν = the movent, then line 4's 'is never subject to ... change'; δεῖ δὲ οὐδέ opens the next sentence",
+"why": "τὸ κινοῦν οὐδεμίαν: own 4 (the movent, never, any), earlier 4 (is subject to change): a tie, stays",
 "better": null,
 "readers": [
 1582,
@@ -33023,12 +33023,12 @@
 "now": 1590,
 "estimated": false,
 "greek": "τὸ κινοῦν οὐδεμίαν. δεῖ δὲ οὐδὲ τὸ κινούμενον πρὸς ἐκεῖνο",
-"words": "So too in order that the",
+"words": "the movent is never subject to",
 "sent": [
 "differ"
 ],
 "r3": null,
-"at": "So, too, in order that the motion may"
+"at": "the movent is never subject to any change."
 },
 {
 "n": "267b10",

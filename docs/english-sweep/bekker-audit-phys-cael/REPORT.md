@@ -10,14 +10,14 @@ The answer is in `Phys/anchors-proposed.yaml` and `Cael/anchors-proposed.yaml`. 
 
 | Proposed place against | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest |
 |---|---|---|---|---|---|---|
-| Physics: the site | 656 | 203 | 134 | 110 | 155 | 447 |
+| Physics: the site | 654 | 201 | 133 | 115 | 155 | 447 |
 | Physics: the script, every stop | 968 | 157 | 66 | 59 | 8 | 78 |
 | Physics: the script, full stop only | 903 | 196 | 81 | 67 | 11 | 78 |
-| De caelo: the site | 326 | 128 | 103 | 60 | 77 | 101 |
-| De caelo: the script, every stop | 553 | 81 | 40 | 14 | 4 | 23 |
-| De caelo: the script, full stop only | 508 | 115 | 49 | 16 | 4 | 23 |
+| De caelo: the site | 323 | 128 | 104 | 61 | 78 | 101 |
+| De caelo: the script, every stop | 552 | 81 | 41 | 13 | 5 | 23 |
+| De caelo: the script, full stop only | 507 | 115 | 50 | 15 | 5 | 23 |
 
-- Over two words from the site: 399 in the Physics (143 of 161 column starts) and 240 in De caelo (76 of 92). Over 30 words: 58 and 26.
+- Over two words from the site: 403 in the Physics (143 of 161 column starts) and 243 in De caelo (76 of 92). Over 30 words: 58 and 26.
 - The 447 is 225a35, which the site has before 225a10. The script's 78 is 227a7 (below); its next furthest is 18.
 - The script gives no place for three De caelo numbers: 291b10, 310a15, 313a15.
 - 243a11-20 were first filed under chapter 1, which gave 243b1 a wrong count. Two readers read it again with the right one and came within a word of the same place.
@@ -34,6 +34,15 @@ The answer is in `Phys/anchors-proposed.yaml` and `Cael/anchors-proposed.yaml`. 
 | R3 put aside, two readers on one better word | 25 of 161 | 12 of 92 |
 
 A number went to the third when the two were over two words apart, one objected or found the English too free, or they agreed but the script or an R7 test stood elsewhere.
+
+## Second model's reading, 2026-12-24
+
+A second model and one more fresh reader read every disputed number (`../bekker-second-model-check/` on `claude/bekker-audit-pa-parva`) and nine were put forward to move. Each count was checked again here.
+**Eight moved**, all but 199a20 back to the line's own first words, where an R7 move had been made on a tie or fewer earlier words: Physics 199a20 ("This is most obvious"), 203a25 ("it is probably for this reason"),
+216b35 ("the void turns out"), 263a10 ("we have the result"), 267b5 ("the movent is never subject"); De caelo 270a20 ("no contrary motion", close), 287b5 ("the surface of water"), 290a5 ("the revolution of the larger circle").
+**One left**: Physics 244a15, "either from oneself". The case for "to move anything" needs R6 to take the number back to "Now". But R6 asks that most of the words before the place in that clause be this line's, and they are
+3 (Now, to move) against 3 (it is impossible); "Now" also renders a postpositive, which R1 passes over. The two places are three words apart. None of the nine is on John's page.
+The figures above and below include these moves, except the end checks, which were made before them.
 
 ## End checks
 
@@ -53,10 +62,10 @@ The Physics had no second check after this. Expect about 3 in 100 settled number
 
 | | R1 | R3 | R4 | R5 | R6 | R7 | all |
 |---|---|---|---|---|---|---|---|
-| Physics, every stop | 61 of 834 | 27 of 160 | 9 of 41 | 1 of 15 | 6 of 76 | 28 of 131 | 132 of 1,257 |
-| Physics, full stop only | 63 of 836 | 49 of 160 | 12 of 41 | 0 of 10 | 6 of 76 | 28 of 134 | 158 of 1,257 |
-| De caelo, every stop | 25 of 433 | 14 of 92 | 7 of 28 | 0 of 7 | 5 of 47 | 7 of 85 | 58 of 692 |
-| De caelo, full stop only | 25 of 433 | 24 of 92 | 7 of 28 | 0 of 5 | 5 of 47 | 8 of 87 | 69 of 692 |
+| Physics, every stop | 59 of 834 | 28 of 160 | 9 of 41 | 1 of 15 | 6 of 76 | 29 of 131 | 132 of 1,257 |
+| Physics, full stop only | 61 of 836 | 50 of 160 | 12 of 41 | 0 of 10 | 6 of 76 | 29 of 134 | 158 of 1,257 |
+| De caelo, every stop | 24 of 433 | 14 of 92 | 7 of 28 | 0 of 7 | 5 of 47 | 9 of 85 | 59 of 692 |
+| De caelo, full stop only | 24 of 433 | 24 of 92 | 7 of 28 | 0 of 5 | 5 of 47 | 10 of 87 | 70 of 692 |
 
 227a7 is left out, since order and not a rule fixes it.
 

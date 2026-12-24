@@ -289,6 +289,41 @@
    "rule": "R3",
    "how": "recount",
    "why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good"
+  },
+  "199a20": {
+   "i": 635,
+   "rule": "R7",
+   "why": "from \"the earlier terms\": own 3, earlier 5 (is the same in both), \"of the series\" supplied: goes on to the new sentence",
+   "how": "recount, after a second model’s reading",
+   "was": 624
+  },
+  "203a25": {
+   "i": 433,
+   "rule": "R1",
+   "why": "ἔοικε = it is probably; own 3, earlier 3 (for this reason): a tie, stays",
+   "how": "recount, after a second model’s reading",
+   "was": 439
+  },
+  "216b35": {
+   "i": 180,
+   "rule": "R1",
+   "why": "αἴτιον τὸ κενόν: own 6 (the void, to be a condition), earlier 6 (turns out, not, of all movement): a tie, stays",
+   "how": "recount, after a second model’s reading",
+   "was": 192
+  },
+  "263a10": {
+   "i": 1446,
+   "rule": "R1",
+   "why": "συμβαίνει = we have the result; own 7 (we have the result, we have reckoned), earlier 7 (when the whole distance is traversed, infinite): a tie, stays",
+   "how": "recount, after a second model’s reading",
+   "was": 1457
+  },
+  "267b5": {
+   "i": 1582,
+   "rule": "R1",
+   "why": "τὸ κινοῦν οὐδεμίαν: own 4 (the movent, never, any), earlier 4 (is subject to change): a tie, stays",
+   "how": "recount, after a second model’s reading",
+   "was": 1590
   }
  },
  "Cael": {
@@ -423,6 +458,27 @@
    "rule": "R3",
    "how": "recount",
    "why": "read again by two with the stops after brackets and quotation marks counted; both give R3’s word and find it good"
+  },
+  "270a20": {
+   "i": 516,
+   "rule": "R1",
+   "why": "τιν' ἐναντίαν κίνησιν = no contrary motion; own 3, earlier 3 (to the circular): a tie, stays. Close: \"no\" renders μή of the line before too",
+   "how": "recount, after a second model’s reading",
+   "was": 522
+  },
+  "287b5": {
+   "i": 767,
+   "rule": "R1",
+   "why": "ἐπιφάνεια = the surface; own 2, earlier 2 (of water): a tie, stays",
+   "how": "recount, after a second model’s reading",
+   "was": 771
+  },
+  "290a5": {
+   "i": 557,
+   "rule": "R1",
+   "why": "own 6 (the revolution of the larger circle), earlier 5 (should take the same time), \"as that of the smaller\" supplied: stays",
+   "how": "recount, after a second model’s reading",
+   "was": 573
   }
  }
 }
