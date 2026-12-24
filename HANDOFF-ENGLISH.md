@@ -96,9 +96,14 @@ no translation is removed from the site; every error is fixed; Ostwald waits.
   container (no TLG data), so stage 1-9 and the link gate have not run on
   these changes. The JavaScript tests have not run either (no node_modules);
   the only JS change is five label strings in `shared/lib/works.ts`.
-- **Ostwald's 8 fixes** wait in `docs/english-sweep/ostwald-pending.json`
+- **Ostwald's 7 remaining fixes** wait in `docs/english-sweep/ostwald-pending.json`
   (no free scan; sense-only). Apply them to `sources/ostwald/ostwald-ethics.md`
   and record them like the rest.
+  Eight margin numbers printed inside his sentences were taken out on 2026-12-24
+  (`pipeline/tests/test_ostwald_stray_numbers.py`; the eighth of these fixes was one
+  of them). No other public translation has a stray margin number. The word links in
+  `docs/mockups/2026-11-18-word-hover/production/{out,merged3}/en-6-11*` and `en-7-4*`
+  count the old text: VI.11 is one word too high from word 285 on, VII.4 from 431.
 - **Rights questions for John** (nothing removed): On Dreams 459b27-460a23 and
   Mirabilibus chapters 2, 10 and 12 (the prints give these in Latin; the site's
   English is of unknown origin). The Taylor question (a modernized "CLAA" text,
