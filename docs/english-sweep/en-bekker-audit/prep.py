@@ -1,12 +1,12 @@
 """Every Bekker number of the Ethics in one translation: its word on the live site, and the script's word by R1-R7 (rule code
 read from docs/level-columns on claude/level-space, not copied), counted both ways of ending a Greek sentence.
 
-python3 -I prep.py --dist DIST --prod PRODUCTION --rules LEVEL_COLUMNS_DIR --slot third|ross --out OUT
+python3 -I prep.py --dist DIST --prod PRODUCTION --rules LEVEL_COLUMNS_DIR --slot third|ross|peters --out OUT
 Writes OUT/ticks.json, OUT/chapters.json, OUT/taps.json (John's taps in the same word count; keep it from the readers)."""
 import argparse, bisect, collections, glob, json, os, re, subprocess, sys, unicodedata
 ap = argparse.ArgumentParser()
 for x in ('dist', 'prod', 'rules', 'slot', 'out'): ap.add_argument('--' + x, required=True)
-a = ap.parse_args(); LC, PROD, OST = a.rules, a.prod, a.slot == 'third'; os.makedirs(a.out, exist_ok=True); WH = os.path.dirname(PROD.rstrip('/'))
+a = ap.parse_args(); LC, PROD, OST = a.rules, a.prod, a.slot == 'third'; TR = {'third': 'ostwald'}.get(a.slot, a.slot); os.makedirs(a.out, exist_ok=True); WH = os.path.dirname(PROD.rstrip('/'))
 def part(src, s, e=None):
     i = src.index(s); return src[i:src.index(e, i) if e else len(src)]
 rd = lambda p: open(p, encoding='utf-8').read(); L = lambda p: json.load(open(p, encoding='utf-8')); lineof = lambda g: g.rsplit('.', 1)[0]
@@ -23,8 +23,8 @@ class O: pass
 cases, rows, chapters = {}, [], {}; dots = collections.Counter()
 def stems():
     for b in range(1, 11):
-        fs = glob.glob(f'{PROD}/out/en-{b}-*-p1-claude-opus-5-5.json' if OST else f'{PROD}/ethics/out/EN{b}-*-ross-p1-opus.json')
-        cs = [re.search(r'en-\d+-([\d-]+)-p1' if OST else r'EN\d+-([\d-]+)-ross', f).group(1).split('-') for f in fs]
+        fs = glob.glob(f'{PROD}/out/en-{b}-*-p1-claude-opus-5-5.json' if OST else f'{PROD}/ethics/out/EN{b}-*-{TR}-p1-opus.json')
+        cs = [re.search(r'en-\d+-([\d-]+)-p1' if OST else rf'EN\d+-([\d-]+)-{TR}', f).group(1).split('-') for f in fs]
         if OST and b == 1: cs += [['3'], ['4'], ['5']]
         for c in sorted([str(int(x)) for x in c] for c in cs) and sorted(([str(int(x)) for x in c] for c in cs), key=lambda c: int(c[0])): yield b, c
 def units_of(b, chs, n):
@@ -33,7 +33,7 @@ def units_of(b, chs, n):
         return [dict(u, g=[pg[g[0] == 'b'] + g[1:] for g in u['g']]) for u in L(f)['units']]
     out = []
     for k in range(1, n + 1):
-        out += L(f"{PROD}/out/en-{b}-{'-'.join(chs)}-p{k}-claude-opus-5-5.json" if OST else f"{PROD}/ethics/out/EN{b}-{'-'.join('%02d' % int(c) for c in chs)}-ross-p{k}-opus.json")['units']
+        out += L(f"{PROD}/out/en-{b}-{'-'.join(chs)}-p{k}-claude-opus-5-5.json" if OST else f"{PROD}/ethics/out/EN{b}-{'-'.join('%02d' % int(c) for c in chs)}-{TR}-p{k}-opus.json")['units']
     return out
 bad = []
 for b, chs in stems():
@@ -68,7 +68,7 @@ for b, chs in stems():
             i = lines.index(ln); prv = lines[i - 1] if i else None
             q0 = _orig(F, tokw, wline, toks, ln, prv); CTX[(id(W), ln)] = (F, tokw, wline, toks, prv); q1 = _p2(F, tokw, wline, toks, ln, prv)
             if q0 and q1:
-                case = dict(bekker=ln, label='NE/Ostwald' if OST else 'NE/Ross', win=win, old=q0['pos'], new=q1['pos'], cur=row['live'], flag=q1.get('flag') or [], first=n == 1)
+                case = dict(bekker=ln, label='NE/' + TR.title(), win=win, old=q0['pos'], new=q1['pos'], cur=row['live'], flag=q1.get('flag') or [], first=n == 1)
                 for E, x, y in ((END0, 'rules', 'by'), (END1, 'rules2', 'by2')): END = E; _FR.clear(); row[x], row[y] = place(case); row[x] = min(max(row[x], 0), len(W) - 1)
                 END = END1; ch_ = closing_chunk(case); row['closing'] = sum(1 for g, w in ch_ if norm(w) not in POST) if ch_ else None; _FR.clear(); row['fraction'] = frac(case); row['next'] = next_start(case) if ch_ else None      # for R5: words that close the last sentence, the two places it can give
                 END = END0; _FR.clear(); row['r6'] = place_r6(case)[0]; row['links'] = q0['pos']; cases[ln] = case
@@ -88,7 +88,7 @@ os.remove(f'{a.out}/_cut.json')
 # a line shared by two chapters has its number in the chapter that opens in it, as the site builds it (five lines)
 live = {t['bekker'] for t in rows if t['live'] is not None}; rows = [t for t in rows if t['live'] is not None or t['bekker'] not in live]
 # ---- John's taps on this translation, latest answer first (apply/taps.py): the R7 page, the critique (`final`), then the earlier cards
-A = f'{LC}/apply/'; P = f'{LC}/rules-pilot/'; lab = 'NE/Ostwald' if OST else 'NE/Ross'; pre = 'ENostwald-' if OST else 'ENross-'; J, faults = {}, []; strip = lambda w: w.strip("‘’'\"“”(),.;:—-")
+A = f'{LC}/apply/'; P = f'{LC}/rules-pilot/'; lab = 'NE/' + TR.title(); pre = {'ostwald': 'ENostwald-', 'ross': 'ENross-', 'peters': 'EN-'}[TR]; J, faults = {}, []; strip = lambda w: w.strip("‘’'\"“”(),.;:—-")
 for x in L(f'{LC}/audit/rules3/rows.json'):
     if x['id'].startswith(pre):
         c = cases[x['id'][len(pre):]]; j = c['old'] - x['plain']; J[c['bekker']] = [j]

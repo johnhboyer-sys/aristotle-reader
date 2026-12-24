@@ -1,8 +1,8 @@
-"""The end check: python3 -I sample.py OUT READ PREFIX HERE NAME [--score]. 60 settled numbers at random (none John ruled, none without English), no options
+"""The end check: python3 -I sample.py OUT READ PREFIX HERE NAME [--second] [--score]. --second: 60 other numbers, for a reader of another model. 60 settled numbers at random (none John ruled, none without English), no options
 shown; each excerpt is cut off-centre, so the place cannot be guessed from the middle."""
 import json, random, sys
-O, RD, PX, H, NAME = sys.argv[1:6]; R = json.load(open(f'{H}/result-{NAME}.json')); C = json.load(open(f'{O}/chapters.json')); g = random.Random(20261224)
-pick = g.sample([r for r in R if r['how'] not in ('unsettled', 'John', 'end check') and not r['free'] or r['how'] == 'end check'], 60); pick.sort(key=lambda r: R.index(r)); name = f'{PX}s1'
+O, RD, PX, H, NAME = sys.argv[1:6]; R = json.load(open(f'{H}/result-{NAME}.json')); C = json.load(open(f'{O}/chapters.json')); TWO = '--second' in sys.argv; g = random.Random(20261225 if TWO else 20261224)
+USED = {n for n, _ in json.load(open(f'{RD}/packets/{PX}s1.json'))} if TWO and PX != 'p' else set(); pick = g.sample([r for r in R if r['how'] not in ('unsettled', 'John', 'end check') and not r['free'] or r['how'] == 'end check' if not TWO or r['n'] not in USED], 60); pick.sort(key=lambda r: R.index(r)); name = f'{PX}s2' if TWO else f'{PX}s1'
 if '--score' in sys.argv:
     want = json.load(open(f'{RD}/packets/{name}.json')); by = {r['n']: r for r in R}; Y = {x['n']: x for x in json.load(open(f'{RD}/answers/{name}-e.json'))}; bad = 0; same = 0
     for n, k in want:
