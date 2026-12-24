@@ -8,12 +8,12 @@ then read every disputed number, and John's own taps are the outside test. Nothi
 
 | Settled places against | same word | 1-2 words | 3-5 | 6-11 | over 11 | furthest |
 |---|---|---|---|---|---|---|
-| Ostwald, the live site (1,325) | 550 | 277 | 235 | 192 | 71 | 257 |
-| Ostwald, the script, every stop | 986 | 153 | 106 | 68 | 10 | 39 |
-| Ross, the live site (1,327) | 667 | 331 | 193 | 111 | 25 | 228 |
-| Ross, the script, every stop | 1,026 | 173 | 81 | 39 | 7 | 18 |
+| Ostwald, the live site (1,325) | 550 | 276 | 238 | 190 | 71 | 257 |
+| Ostwald, the script, every stop | 989 | 152 | 104 | 68 | 10 | 39 |
+| Ross, the live site (1,327) | 667 | 330 | 194 | 111 | 25 | 228 |
+| Ross, the script, every stop | 1,026 | 172 | 82 | 39 | 7 | 18 |
 | Peters, the live site (1,233) | 62 | 93 | 120 | 247 | 711 | 237 |
-| Peters, the script, every stop | 991 | 163 | 113 | 51 | 9 | 16 |
+| Peters, the script, every stop | 993 | 163 | 111 | 51 | 9 | 16 |
 
 - Unsettled: six in Ostwald (1105b1, 1109b10, 1112a20, 1148b1, 1153a10, 1172a15), none in Ross, one in Peters (1169a10). The files hold the word with more readings (1109b10 and 1169a10 have three each way).
 - No English for the line: Ostwald 1108b10, 1132b10, 1143b10, 1160a20; Ross 1132b10. Each number stands at the gap, not on a translation of the line. In Peters, 1142a5 has no clear English, and
@@ -33,9 +33,9 @@ He has ruled 24 lines in Ostwald (all book I), 23 in Ross and 23 in Peters. None
 | The live site | 5 | 12 | 1 |
 
 **No reader is closer to John than another, and none beats the script.** Of his 70 lines reader a has 58, reader b 57, the second model 60, the script 59 (every stop). On six lines both models agree
-with each other against him (1100a30, 1102a30 in Ostwald; 1100b35 in Ross; 1098a10, 1162b20 in Peters; and 1152b30 in Ross with one of our two readers), by 3 to 7 words. There the readers followed
-the rule word by word, and on most of them he kept a few small words at the front of the phrase ("or any other", "though in truth", "of a good"). So a settled number here means "what the rules give",
-and by this test about one in six of the lines he picks out would be placed otherwise by him. His lines are not a random sample, so that is no estimate for the whole.
+with each other against him, by 3 to 7 words: 1100a30, 1102a30 in Ostwald; 1100b35 in Ross, and 1152b30 with one of our two readers; 1098a10, 1162b20 in Peters. More readers do not close that gap.
+On some of these he keeps small words at the front of a phrase: `FRONT-WORDS.md` has the lines, a wording for the rule, and what it would move. His lines are not a random sample, so none of this is an
+estimate for the whole.
 
 His lines stand in the files as he ruled them.
 
@@ -55,11 +55,19 @@ So it reread every disputed number, blind (206, 141 and 182), and each reading w
 | | Ostwald | Ross | Peters |
 |---|---|---|---|
 | Disputed numbers it agreed on | 160 of 206 | 116 of 141 | 145 of 182 |
-| Numbers moved by the vote | 4: 1107b15, 1167a20, 1175b10, 1176a35 | 2: 1119a25, 1154a30 | 3: 1165a35, 1171a5, 1180a30 |
+| The vote alone would move | 4 | 2 | 3 |
 | Close: a tie, or ours ahead by one | 17 | 11 | 16 |
+| Of these, R7 at issue: settled by the written count | 12 | 6 | 9 |
+| **Moved in the end** | 2: 1148a25, 1170b30 | 1: 1119a25 | 1: 1180a30 |
 
-- A number moves only when the votes for another word outnumber its own. On a tie it stays. On a column start a reader who objects to R3's word votes for the better word only.
+- **R7 is settled by the count, not the vote**, as in the cross-check of the eight other translations: the words are counted as `R7-COUNT.md` says, and a tie leaves the number where it stands. `counts.json` has
+  all 27 counts, 13 of them marked close, with what they turn on. I made the counts knowing every reading, so they are not blind. The count undid six of the nine moves of the vote.
+- On the other rules a number moves only when the votes for another word outnumber its own. On a column start a reader who objects to R3's word votes for the better word only.
 - `check-*.txt` lists the close ones with the votes. `result-*.json` keeps every reading (`votes`), the script's two places and the second model's verdict.
+- **A last sample, on the final files:** 60 more numbers of each, none from the earlier checks, read by the second model. Apart by over two words: **Ostwald 3 (5%), Ross 0, Peters 6 (10%)**; 9 of 180 in all (5%).
+  Ostwald 1095a1, 1107b20, 1113b10; Peters 1109a35, 1120b20, 1157a15, 1161b15, 1167b20, 1174b30. Six had been in dispute. On 1113b10 it moves the number although only two of the line's words would follow; on 1107b20 the
+  count is a tie if "and" is δέ; on 1157a15 the count supports our word. 1161b15 was already close (R6), and 1120b20 can be argued. Nothing was changed after this sample. Peters is no better by this measure than before
+  (5 of 60), Ostwald and Ross are (6 and 4 before); 60 numbers are too few to tell such rates apart.
 - The other weak place is the column starts where both first readers left R3: the second model often keeps R3's word there. The setting says ours stands, so nothing was moved; R3 is John's question.
 
 ## How the readers agreed, and what was read again
@@ -78,9 +86,9 @@ So it reread every disputed number, blind (206, 141 and 182), and each reading w
 
 | | R1 | R3 | R4 | R5 | R6 | R7 |
 |---|---|---|---|---|---|---|
-| Ostwald | 67 of 808 | 49 of 173 | 15 of 51 | 4 of 24 | 15 of 97 | 34 of 170 |
-| Ross | 48 of 879 | 33 of 173 | 3 of 27 | 1 of 9 | 12 of 77 | 30 of 161 |
-| Peters | 58 of 830 | 44 of 172 | 12 of 35 | 1 of 18 | 19 of 105 | 39 of 167 |
+| Ostwald | 64 of 808 | 49 of 173 | 15 of 51 | 4 of 24 | 15 of 97 | 35 of 170 |
+| Ross | 48 of 879 | 33 of 173 | 3 of 27 | 1 of 9 | 12 of 77 | 31 of 161 |
+| Peters | 58 of 830 | 44 of 172 | 12 of 35 | 1 of 18 | 18 of 105 | 38 of 167 |
 
 - **R3.** Its word was left on 52 of 174 column starts in Ostwald, 36 in Ross and 44 in Peters. `r3-test/` shows that two agreeing objections are not a safe reason to leave it. `result-*.json` keeps
   both words (`readers` is R3's word, `i` the one chosen), so a ruling can be applied without reading again.
@@ -123,5 +131,5 @@ Readers named a better word than the rule's on more lines than the page shows: 3
 
 ## Files
 
-`prep.py` (places, links, John's taps), `packets.py`, `check.py`, `compare.py`, `third.py`, `again.py`, `again3.py`, `lone.py`, `sample.py`, `second.py`, `taptest.py` (packets and scores), `settle.py` (`result-*.json`), `phrases.py` (the anchors files), `fix-*.json` (places set by
+`prep.py` (places, links, John's taps), `packets.py`, `check.py`, `compare.py`, `third.py`, `again.py`, `again3.py`, `lone.py`, `sample.py`, `second.py`, `taptest.py` (packets and scores), `settle.py` (`result-*.json`), `phrases.py` (the anchors files), `counts.json` (close R7 numbers, counted), `fix-*.json` (places set by
 hand, with the reason), `page.py` with `cards.json`, `r3-test/`. The readers' packets and answers are not here: they quote Ostwald at length.
