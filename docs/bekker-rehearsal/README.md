@@ -63,6 +63,7 @@ Gloss maps need nothing in any step. The build makes the indexes itself. The wor
 
 ```
 # files.yaml: set `commits` to the heads John approves
+git checkout origin/claude/bekker-rehearsal -- pipeline/aristotle_pipeline/stage1_archive.py pipeline/tests/test_anchor_cuts.py     # four column starts stop the build without it
 uv run --project pipeline python docs/bekker-rehearsal/apply.py --check            # 20 s; must end with no FAULT
 uv run --project pipeline python docs/bekker-rehearsal/apply.py                    # or with --rulings FILE, below
 docs/bekker-rehearsal/try-text.sh                                                  # 1 min; stops on what the build would stop on
@@ -74,7 +75,7 @@ It also puts in the column starts John ruled on (`column-starts/places.yaml`, be
 **6. The tests and the level columns.** 17 tests quote the old places, and `KNOWN_BACK` in `preflight.py` excuses 18 columns that are now in order. Take them from the rehearsal branch, and commit:
 
 ```
-git checkout origin/claude/bekker-rehearsal -- pipeline/aristotle_pipeline/preflight.py pipeline/aristotle_pipeline/stage1_archive.py pipeline/tests/test_anchor_cuts.py pipeline/tests/test_chapter_side_breaks.py pipeline/tests/test_overlay_anchor_cuts.py \
+git checkout origin/claude/bekker-rehearsal -- pipeline/aristotle_pipeline/preflight.py pipeline/tests/test_chapter_side_breaks.py pipeline/tests/test_overlay_anchor_cuts.py \
   pipeline/tests/test_moved_lines.py pipeline/tests/test_mm_stock_clean.py pipeline/tests/test_rhet_book_starts.py pipeline/tests/test_lin_joachim_clean.py \
   pipeline/tests/test_plant_forster_clean.py pipeline/tests/test_rhetal_forster_clean.py pipeline/tests/test_spir_dobson_clean.py shared/__tests__/s1-round3-real.test.ts
 ```
