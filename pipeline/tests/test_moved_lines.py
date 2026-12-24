@@ -285,7 +285,7 @@ def _built(work, *columns):
 def test_the_poetics_numbers_stand_in_fyfes_order():
     host, home = _built("Poet", "1455b", "1456a")
     assert host[-2][0] == "1455b30" and host[-1] == ("1456a10", "are bad at the")
-    assert home[0] == ("1456a1", "stories of Ajax and") and home[1][0] == "1456a5"
+    assert home[0] == ("1456a1", "Ajax and Ixion; the") and home[1][0] == "1456a5"
 
 
 def test_the_politics_numbers_stand_in_jowetts_order():

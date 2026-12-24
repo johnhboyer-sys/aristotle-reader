@@ -559,9 +559,23 @@ def build_english(manifest: Manifest, spine: dict, chapters: list[dict],
     # build_chunks keeps a proportional cut wherever an anchored one would not
     # advance (out of text order, or its column is not in that chapter), so
     # confirm each column really begins at its anchor.
-    by_col = {(c["book"], c["column"]): c["text"] for c in chunks}
-    missed = [ref for book, col, pattern, ref in breaks
-              if not re.match(pattern, by_col.get((book, col), "").lstrip())]
+    # A column that opens with a chapter begins at the chapter's first word, and
+    # its number may stand further in, as any line's may: it must be in that chapter.
+    by_col = {(c["book"], c["column"]): c for c in chunks}
+
+    def took(book: int, col: str, pattern: str) -> bool:
+        c = by_col.get((book, col))
+        if c is None:
+            return False
+        if re.match(pattern, c["text"].lstrip()):
+            return True
+        heads = [m["offset"] for m in c["markers"] if m["kind"] == "section"]
+        if not heads or heads[0] != 0:
+            return False
+        end = heads[1] if len(heads) > 1 else len(c["text"])
+        return re.search(pattern, c["text"][:end]) is not None
+
+    missed = [ref for book, col, pattern, ref in breaks if not took(book, col, pattern)]
     if missed:
         raise ValueError(f"anchor cuts: {cfg['anchors']}: {missed} did not become "
                          "column breaks")

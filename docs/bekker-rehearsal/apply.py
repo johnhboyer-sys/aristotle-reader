@@ -18,6 +18,7 @@ sys.path[:0] = ['pipeline', str(HERE)]
 from aristotle_pipeline import config, stage1_archive, stage1_english, stage1_ostwald
 
 WORD = re.compile(r"[A-Za-z’'-]+")
+STARTS = HERE / 'column-starts' / 'places.yaml'
 flat = lambda s: re.sub(r'\s+', ' ', str(s)).strip()
 git = lambda *a: subprocess.run(['git', *a], capture_output=True, text=True, check=True).stdout
 
@@ -204,6 +205,13 @@ def build_file(f, doc, choose=None):
     for n, flag in (f.get('replace') or {}).items():          # an entry that must also open its column
         next(r for r in rows if r['bekker'] == str(n))[flag] = True
     old, new, notes, bad = prose_of(f, doc['text_before']), prose_of(f), [], []
+    # John's ruling of 2026-12-24 on column starts: the places settled without R3 (column-starts/)
+    ruled = yaml.safe_load(STARTS.read_text(encoding='utf-8'))['places'].get(f['dir'], {}) if STARTS.exists() else {}
+    for r in rows:
+        if r['bekker'] in ruled:
+            r['at'] = ruled.pop(r['bekker'])
+    if ruled and not f.get('leave_out'):
+        sys.exit(f"{f['dir']}: column starts settled but not in the file: {sorted(ruled)}")
     result, primary = result_of(f), f['slot'] == 'primary' and not f.get('perseus')
     if choose:
         notes += choose(f, rows, old, result)

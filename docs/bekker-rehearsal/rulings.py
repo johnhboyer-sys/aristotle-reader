@@ -1,13 +1,16 @@
-"""John's rulings on R3-R6, applied to the audits' files without reading anything again.
+"""John's rulings on R4-R6, applied to the audits' files without reading anything again.
 
 The audits kept two words wherever a rule and its readers part: the rule's word and the readers'.
 both_words() finds the two in each audit's result.json (every audit writes them its own way) and in
 the lists of numbers the second readings only recorded. A rulings file says which to take:
 
   default: audit            # audit = what the audit's file has; rule; readers
-  rules:   { R3: rule, R4: readers, R5: readers }
-  works:   { Phys: { R3: readers }, pol-ellis: { R4: rule } }      # a work or one translation; wins over rules
+  rules:   { R4: rule, R5: readers }
+  works:   { Phys: { R5: rule }, pol-ellis: { R4: rule } }      # a work or one translation; wins over rules
   numbers: { "Meta 1060a25": "rule", "pol-jowett 1260a15": { at: "the words he tapped" } }      # wins over both
+
+R3 is gone (John, 2026-12-24: "column starts are just like any other bekker line"). A column start has two words only
+where R4 or R5 fixed it when it was read again: column-starts/settled.json, not the audits' files.
 
 usage (repo root): uv run --project pipeline python docs/bekker-rehearsal/rulings.py
    prints the counts by file and rule and writes both-words.tsv.
@@ -22,6 +25,7 @@ import apply as A
 
 PIECES = ('gc-joachim', 'mete-webster', 'apr-jenkinson', 'apo-mure', 'int-edghill', 'cat-edghill')      # word numbers that part a dash
 CHECK = 'docs/english-sweep/bekker-second-model-check/moves'
+STARTS = HERE / 'column-starts' / 'settled.json'
 POL = 'docs/english-sweep/pol-bekker-audit/r4-waiting-ellis.json'
 
 
@@ -76,8 +80,11 @@ def from_row(f, r):
 def both_words(f, result):
     """{number: (rule, rule's, readers', source)}, the two words given as (word number, its first words)."""
     out = {}
+    starts = [r for r in json.loads(STARTS.read_text(encoding='utf-8')) if r['dir'] == f['dir']]
+    # where script and readers agree the audit's own R4 or R5 pair still stands
+    skip = {r['n'] for r in starts if not (r['how'] == 'readers and script agree' and r.get('fixed_by') in ('R4', 'R5') and r['to'] == r['file'])}
     for n, r in result.items():
-        if (x := from_row(f, r)) and x[1][0] != x[2][0]:
+        if n not in skip and (x := from_row(f, r)) and x[0] != 'R3' and x[1][0] != x[2][0]:
             out[n] = (*x, 'audit')
     recorded = []
     doc = yaml.safe_load((HERE / 'files.yaml').read_text(encoding='utf-8'))
@@ -107,8 +114,12 @@ def both_words(f, result):
         for n, x in json.loads(A.git('show', f"{f['commit']}:{f['path'].replace('anchors-proposed.yaml', 'second-notes.json')}"))['record'].items():
             recorded.append((n, 'R4?', (x['settled'], None), (x['other'], None)))
     for n, rule, a, b in recorded:
-        if n not in out:
+        if n not in out and n not in skip:
             out[n] = (rule, tuple(a), tuple(b), 'second reading')
+    for r in starts:
+        if r.get('places'):
+            a, b = (((x[0], x[1]), x[2]) for x in r['places'])
+            out[r['n']] = (r['fixed_by'], (r['to'], a), (r['other'], b), 'column start')
     return out
 
 
@@ -119,6 +130,8 @@ def norm(s):
 def find(f, prose, row, word):
     """The place of a word given by its number, checked against its words where the audit gives them."""
     i, w = word
+    if isinstance(w, tuple):                                            # a column start: its place itself
+        return w
     if i == row['i']:
         at = A.places(prose, row['at']) if row.get('at') else []
         if len(at) == 1:
@@ -184,6 +197,8 @@ def chooser(path):
                 if len(A.places(prose, v['at'])) != 1:
                     sys.exit(f"{key}: {v['at']!r} is not found once in {f['dir']}")
                 both[n] = ('tap', None, None, v['at'])
+            elif who in (f['dir'], f['work']) and n in by_n and n not in both:
+                sys.exit(f"{key}: {f['dir']} has no two words to choose from there; name the words with at:")
         place = [A.places(prose, r['at']) for r in rows]
         place = [p[0] if len(p) == 1 else A.by_word(f, prose, result[r['bekker']]) if r['bekker'] in result else None
                  for p, r in zip(place, rows)]
@@ -241,7 +256,7 @@ if __name__ == '__main__':
             for w in (a, b):
                 at = find(f, prose, row, w)
                 words.append(' '.join(prose[at[0]][at[1]:].split()[:5]) if at else '(not found)')
-            here = "the rule's" if row['i'] == a[0] else "the readers'" if row['i'] == b[0] else 'neither'
+            here = "the rule's" if src == 'column start' or row['i'] == a[0] else "the readers'" if row['i'] == b[0] else 'neither'
             out.append('\t'.join([f['dir'], n, rule, *words, f'{b[0] - a[0]:+d}', here, src]))
             tally[f['dir'], rule, 'all'] += 1
             tally[f['dir'], rule, 'over two'] += abs(b[0] - a[0]) > 2

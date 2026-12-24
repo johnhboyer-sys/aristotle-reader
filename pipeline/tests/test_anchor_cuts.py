@@ -65,6 +65,22 @@ def test_a_break_that_cannot_be_placed_raises(tmp_path, monkeypatch, anchors):
         _build(tmp_path, monkeypatch, anchors=anchors, anchor_cuts=True)
 
 
+# MA 698a1: "Elsewhere we have investigated in detail the movement of animals" -- the chapter opens
+# the column with words of a later line, and line 1 stands on its own word, as any line does.
+def test_a_number_may_stand_inside_the_chapter_that_opens_its_column(tmp_path, monkeypatch):
+    chunks = _build(tmp_path, monkeypatch, anchor_cuts=True,
+                    anchors='- bekker: "1a1"\n  at: "the first sentence"\n- bekker: "1b1"\n  at: "Alpha two is short."\n')
+    assert chunks["1a"]["text"] == "Alpha one is the first sentence here."
+    one = next(t for t in chunks["1a"]["bekker"] if t["real"] and t["n"] == 1)
+    assert chunks["1a"]["text"][one["offset"]:].startswith("the first sentence")
+
+
+def test_but_not_outside_its_column(tmp_path, monkeypatch):
+    with pytest.raises(ValueError, match="1a1.*did not become column breaks"):
+        _build(tmp_path, monkeypatch, anchor_cuts=True,
+               anchors='- bekker: "1a1"\n  at: "Beta three."\n- bekker: "1b1"\n  at: "Alpha two is short."\n')
+
+
 # De Plantis: Bekker's 815b opens at line 10 (a translator's prologue fills
 # lines 1-9 above the work), so the column has no line 1. Its cut is the
 # entry marked `cut: true` on the column's first spine line.
