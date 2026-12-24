@@ -39,6 +39,8 @@ for t in T:
 if short: print(K, 'not finished:', len(short), short[:12]); sys.exit(1)
 bad = []; ab = lambda r: BK[str(r['book'])]['base'][r['chapter'].split('.')[1]] + r['i']
 back = [(p['n'], p['words'], r['n'], r['words'], ab(p) - ab(r)) for p, r in zip(rows, rows[1:]) if p['book'] == r['book'] and (ab(r), r['half']) <= (ab(p), p['half'])]
+MOVES = json.load(open(f'{H}/later.json')).get('_moves', {}).get(K, {}); told = [x for x in back if x[0] in MOVES or x[2] in MOVES]; back = [x for x in back if x not in told]
+if told: print('  out of order, as the translator has it:', [(x[0], x[2]) for x in told])
 if back: bad.append(f'runs back or shares a word: {back}')
 if len({(r['book'], r['n']) for r in rows}) != len(T) or len({r['n'] for r in rows}) != len(T): bad.append('a number twice or missing')
 col = lambda n: re.match(r'\d+[ab]', n).group(); OPENS = set()

@@ -1,0 +1,652 @@
+[
+ {
+  "n": "139a25",
+  "i": 14,
+  "w": "because it is not",
+  "rule": "R1",
+  "why": "first words after the skipped γάρ begin at 'because'; 'for (the latter is reprehended)' is γάρ and supplement",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139a30",
+  "i": 89,
+  "w": "of things in the",
+  "rule": "R1",
+  "why": "τῶν opens on 'of things'; 'since' is previous line's γάρ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139a35",
+  "i": 164,
+  "w": "defined well. Whether, then",
+  "rule": "R1",
+  "why": "'not' is previous line's μή; R5 not met",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139b1",
+  "i": 201,
+  "w": "for when we show",
+  "rule": "R7",
+  "why": "γίνεται='is'; up to 'true or not true' own 1, earlier 7: moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139b5",
+  "i": 244,
+  "w": "must be observed from",
+  "rule": "R1",
+  "why": "ἐπισκεπτέον is among the first three words; R7 own 6, earlier 4, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139b10",
+  "i": 321,
+  "w": "so that reasoning about",
+  "rule": "R1",
+  "why": "ὥστε",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139b15",
+  "i": 375,
+  "w": "and the other, whether",
+  "rule": "R7",
+  "why": "from 'definition is assigned' own 3, earlier 5 (for the sake of knowledge): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139b20",
+  "i": 425,
+  "w": "as that generation is",
+  "rule": "R7",
+  "why": "from 'what is stated' own 3, earlier 5 (is equivocal with any thing): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139b25",
+  "i": 488,
+  "w": "as it will be",
+  "rule": "R6",
+  "why": "ἄδηλον 'dubious'; clause start 'as' renders this line's γάρ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139b30",
+  "i": 560,
+  "w": "to form a syllogism",
+  "rule": "R1",
+  "why": "συλλογισμὸν ποιῆσαι; R5 not met",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "139b35",
+  "i": 623,
+  "w": "It is also possible",
+  "rule": "R1",
+  "why": "ἐνδέχεται δὲ καί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140a1",
+  "i": 668,
+  "w": "the same thing will",
+  "rule": "R1",
+  "why": "ἔσται ταὐτόν; R7 own 5, earlier 3, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140a5",
+  "i": 720,
+  "w": "the marrow, bone-begetter",
+  "rule": "R1",
+  "why": "τὸν μυελόν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140a10",
+  "i": 774,
+  "w": "similitude, as all who",
+  "rule": "R1",
+  "why": "'on account of' is previous line's διά",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140a15",
+  "i": 842,
+  "w": "the generation of which",
+  "rule": "R1",
+  "why": "ἡ γένεσις; R7 own 2, earlier 2, tie stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140a20",
+  "i": 902,
+  "w": "or if it is",
+  "rule": "R1",
+  "why": "ἢ εἰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140a25",
+  "i": 955,
+  "w": "whether any thing is",
+  "rule": "R1",
+  "why": "εἴ τινι",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140a30",
+  "i": 1027,
+  "w": "but what is present",
+  "rule": "R1",
+  "why": "τὸ δέ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140a35",
+  "i": 1078,
+  "w": "e g in the",
+  "rule": "R1",
+  "why": "οἷον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140b1",
+  "i": 1110,
+  "w": "is superfluous, which when",
+  "rule": "R1",
+  "why": "περίεργον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140b5",
+  "i": 1164,
+  "w": "essence when number is",
+  "rule": "R1",
+  "why": "τὴν οὐσίαν; 'does not manifest' is previous line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140b10",
+  "i": 1225,
+  "w": "when this is taken",
+  "rule": "R1",
+  "why": "τούτου ἀφαιρεθέντος; 'since' is previous line's γάρ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140b15",
+  "i": 1295,
+  "w": "it is not the",
+  "rule": "R1",
+  "why": "only ἐστιν; R7 own 2, earlier 6, but no three own words follow; R5 not met",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140b20",
+  "i": 1363,
+  "w": "if any thing true",
+  "rule": "R6",
+  "why": "back from 'any' to clause start 'if', this line's participle",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140b25",
+  "i": 1433,
+  "w": "thing, from four cubits",
+  "rule": "R1",
+  "why": "πράγματος; 'of the' is previous line's τοῦ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "140b30",
+  "i": 1495,
+  "w": "the appetite of the",
+  "rule": "R1",
+  "why": "ὄρεξις",
+  "free": false,
+  "text": "Owen has 'of the pleasant' once in the definition; our Greek has ἡδέος ἡδέος",
+  "objection": null
+ },
+ {
+  "n": "140b35",
+  "i": 1569,
+  "w": "Nevertheless, no absurdity happens",
+  "rule": "R1",
+  "why": "ἀλλ' οὐ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141a1",
+  "i": 1604,
+  "w": "wherefore biped is predicated",
+  "rule": "R7",
+  "why": "from 'biped is predicated' own 3, earlier 4 (about animal pedestrian biped): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141a5",
+  "i": 1644,
+  "w": "that the same name",
+  "rule": "R1",
+  "why": "τὸ δίς; 'Still' is δέ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141a10",
+  "i": 1701,
+  "w": "who say that refrigeration",
+  "rule": "R1",
+  "why": "ὅσοι; 'They also do the same' is previous line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141a15",
+  "i": 1751,
+  "w": "Again, whether what is",
+  "rule": "R1",
+  "why": "Πάλιν εἰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141a20",
+  "i": 1814,
+  "w": "for animal and man",
+  "rule": "R1",
+  "why": "ζῴῳ καὶ ἀνθρώπῳ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141a25",
+  "i": 1873,
+  "w": "is or not, from",
+  "rule": "R1",
+  "why": "εἶναι ἢ οὐχί",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141a30",
+  "i": 1923,
+  "w": "demonstrations, for thus all",
+  "rule": "R1",
+  "why": "ἀποδείξεσιν; 'as in' is previous line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141a35",
+  "i": 1995,
+  "w": "as to each being",
+  "rule": "R6",
+  "why": "back from 'each' to clause start 'as' (γάρ)",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141b1",
+  "i": 2040,
+  "w": "are not the same",
+  "rule": "R1",
+  "why": "οὐ ταὐτά",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141b5",
+  "i": 2097,
+  "w": "more unknown to us",
+  "rule": "R1",
+  "why": "ἡμῖν ἀγνωστοτέρων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141b10",
+  "i": 2163,
+  "w": "sometimes happens, since a",
+  "rule": "R1",
+  "why": "ἐνίοτε; 'the reverse' is previous line's",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141b15",
+  "i": 2220,
+  "w": "Simply then, it is",
+  "rule": "R1",
+  "why": "Ἁπλῶς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141b20",
+  "i": 2281,
+  "w": "point, and of a",
+  "rule": "R1",
+  "why": "στιγμῆς; 'of a' is previous line's τῆς",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141b25",
+  "i": 2350,
+  "w": "to be more known",
+  "rule": "R1",
+  "why": "γνωριμώτερον ὄν; R7 own 4, earlier 2, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141b30",
+  "i": 2411,
+  "w": "for if species is",
+  "rule": "R6",
+  "why": "back from 'species' to clause start 'for'",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "141b35",
+  "i": 2470,
+  "w": "which consist of what",
+  "rule": "R1",
+  "why": "τοὺς ἐκ τῶν; εἶναι has no separate English",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142a1",
+  "i": 2510,
+  "w": "there would be a",
+  "rule": "R1",
+  "why": "ἕτερος ἂν εἴη; R7 own 9, earlier 3, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142a5",
+  "i": 2568,
+  "w": "the same definition have",
+  "rule": "R1",
+  "why": "ὁ αὐτὸς ὁρισμός (ἀεί untranslated); R7 own 8, earlier 4, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142a10",
+  "i": 2638,
+  "w": "but that which is",
+  "rule": "R7",
+  "why": "from main 'is' (ἐστιν) own 3, earlier 5 (not that which, to all): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142a15",
+  "i": 2708,
+  "w": "more known, nor from",
+  "rule": "R1",
+  "why": "γνωριμωτέρων",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142a20",
+  "i": 2765,
+  "w": "what is in motion",
+  "rule": "R1",
+  "why": "τοῦ ἐν κινήσει; not R4, only part of the line's English stands before it",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142a25",
+  "i": 2825,
+  "w": "the same science of",
+  "rule": "R1",
+  "why": "καὶ ἡ αὐτὴ ἐπιστήμη",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142a30",
+  "i": 2890,
+  "w": "it is impossible to",
+  "rule": "R1",
+  "why": "ἀδύνατον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142a35",
+  "i": 2947,
+  "w": "when a person does",
+  "rule": "R1",
+  "why": "ὅταν",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142b1",
+  "i": 2965,
+  "w": "the sun to be",
+  "rule": "R1",
+  "why": "τὸν ἥλιον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142b5",
+  "i": 3022,
+  "w": "earth, mentions the sun",
+  "rule": "R1",
+  "why": "γῆς; 'above the' is previous line's ὑπέρ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142b10",
+  "i": 3080,
+  "w": "are divided oppositely, since",
+  "rule": "R1",
+  "why": "ἀντιδιῄρηται; R5 not met",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142b15",
+  "i": 3144,
+  "w": "are under those. Besides",
+  "rule": "R1",
+  "why": "ἐστίν; R7 own 1, earlier 1, tie stays; R5 not met",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142b20",
+  "i": 3207,
+  "w": "Universally then, one place",
+  "rule": "R1",
+  "why": "Καθόλου",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142b25",
+  "i": 3278,
+  "w": "as having three dimensions",
+  "rule": "R1",
+  "why": "τὸ ἔχον",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142b30",
+  "i": 3339,
+  "w": "Besides, if when the",
+  "rule": "R1",
+  "why": "Ἔτι εἰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "142b35",
+  "i": 3418,
+  "w": "since there cannot be",
+  "rule": "R1",
+  "why": "ἐπειδή",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "143a1",
+  "i": 3432,
+  "w": "the case is really",
+  "rule": "R1",
+  "why": "κατ' ἀλήθειαν ἔχει",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "143a5",
+  "i": 3484,
+  "w": "to produce disease is",
+  "rule": "R1",
+  "why": "τὸ νόσον ποιεῖν (τό among first three); R7 own 3, earlier 2, stays",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "143a10",
+  "i": 3541,
+  "w": "when there are many",
+  "rule": "R7",
+  "why": "from 'refer' own 1, earlier 7 (to the better, but to the worse): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "143a15",
+  "i": 3588,
+  "w": "Moreover, if stepping over",
+  "rule": "R1",
+  "why": "Ἔτι εἰ",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "143a20",
+  "i": 3660,
+  "w": "genus, for he who",
+  "rule": "R7",
+  "why": "from 'placing' own 2 (placing it), earlier 3 (in the nearest): moves",
+  "free": false,
+  "text": null,
+  "objection": null
+ },
+ {
+  "n": "143a25",
+  "i": 3719,
+  "w": "but instead of a",
+  "rule": "R1",
+  "why": "ἀλλ' ἀντί",
+  "free": false,
+  "text": null,
+  "objection": null
+ }
+]
