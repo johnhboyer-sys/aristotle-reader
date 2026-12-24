@@ -1,0 +1,38 @@
+[
+ {
+  "n": "104a20",
+  "i": 60,
+  "w": "these things seem to",
+  "rule": "R4",
+  "why": "the opening ὅμοια καὶ συγγενῆ ('similar and akin', 65) follows most of the line's other English ('these things seem to be' against 'So also those'); fraction 2/8 of 'for...akin' (58-67) is 2.5, taken as 60, the start of the phrase; R6 cannot apply because the clause opens with 104a19's 'for all'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "113b1",
+  "i": 60,
+  "w": "anger is there We",
+  "rule": "R1",
+  "why": "ἡ ὀργή = 'anger'; R5 fails (only 'anger is there' before the next sentence); R7: own 1 (anger), earlier 1 (there), supplied 'is' counts for neither: a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "142a10",
+  "i": 68,
+  "w": "but that which is",
+  "rule": "R7",
+  "why": "R1 is main-verb 'is' (60, ἐστιν); to 'all': own 3 (is, is known), earlier 5 (not, that which, to all): moves to 'but' (ἀλλά)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "151a1",
+  "i": 60,
+  "w": "is by no means",
+  "rule": "R1",
+  "why": "ἐστιν = 'is'; R5 fails (fewer than 8 words before 'If'); R7: own 1 (is), earlier 4 (by no means with), but only 'that' would follow in the sentence, so no move",
+  "settled": true,
+  "better": null
+ }
+]

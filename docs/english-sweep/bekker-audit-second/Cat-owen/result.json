@@ -3704,15 +3704,22 @@ false
 "i": 199,
 "half": 0,
 "rule": "R1",
-"how": "3 of 4",
+"how": "open",
 "why": "λέγεται; own 4 (is said to be), earlier 2 (like somewhat): stays",
 "rule_word": null,
 "reader_word": null,
 "reader_votes": null,
 "better": null,
-"other": null,
+"other": {
+"i": 205,
+"w": "and other things of this",
+"why": "opens on 'is said': own 2 (is said), earlier 4 (to be like somewhat): moves"
+},
 "text": null,
 "moved": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -3722,23 +3729,32 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "readers": {
 "a": 199,
 "b": 199,
 "g": 205,
-"h": 199
+"h": 199,
+"i": 199,
+"j": 205,
+"s": 205
 },
 "rules_said": {
 "a": "R1",
 "b": "R1",
 "g": "R7",
-"h": "R1"
+"h": "R1",
+"i": "R1",
+"j": "R7",
+"s": "R7"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 199,
 "script_rule": "R1",

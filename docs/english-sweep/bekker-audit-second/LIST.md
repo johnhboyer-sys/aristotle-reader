@@ -1,4 +1,4 @@
-# For John: 33 numbers, five questions
+# For John: 34 numbers, five questions
 
 Careful readers of both models split on these, and no further reading would settle them. ‹file› is where the proposed file has the number, ‹other› is the rival place. "5 to 4" is the count of readings.
 An answer to a question settles every number under it.
@@ -14,6 +14,7 @@ R7 counts the words between the two places. The readers part on small words the 
 | Bouchier, Posterior Analytics **85b1** | … in line number solid or plane **‹file›** is the universal of analogy ’ **‹other›** Since then universal demonstration is of … | 3 to 3 |
 | Owen, Prior Analytics **24b10** | … demonstrative if it be true and **‹file›** assumed through hypotheses from the beginning **‹other›** and the dialectic proposition is to … | 3 to 3 |
 | Owen, Prior Analytics **44a40** | … part universal as in the case **‹other›** of E we must look **‹file›** more to K F than only … | 3 to 2 |
+| Owen, Categories **6b10** | … in relation to something and like **‹file›** is said to be like somewhat **‹other›** and other things of this sort … | 4 to 3 |
 | Owen, Categories **10a5** | … difficulty removed or even altogether immovable **‹file›** such are qualities **‹other›** for men are called quales in … | 5 to 4 |
 | Owen, Categories **12a30** | … then that each of the things **‹other›** capable of receiving habit is deprived of it **‹file›** when it is not in that … | 4 to 3 |
 | Taylor, Categories **6b10** | … to be great The similar also **‹file›** is said to be similar to something **‹other›** and other things of this kind … | 4 to 4 |
@@ -71,7 +72,7 @@ By the count, R7 would carry the number over a whole clause that belongs to the 
 | Owen, On Interpretation **22a20** | … to be and it is necessary **‹file›** not to be and it is impossible to be follow it is not possible to be and it does not happen to be **‹other›** but it is necessary to be … | 3 to 3 |
 | Taylor, On Interpretation **22a20** | … be and thus it is necessary **‹file›** not to be and it is possible to be follow that it is not possible to be and does not happen to be **‹other›** But this it is necessary to … | 4 to 3 |
 
-## Two words kept under R4, R5 and R6: 26
+## Two words kept under R4, R5 and R6: 27
 
 Not for a card each. The file has the rule’s word; `apply.py --rulings` switches them by script once he answers on R4 and R5 (R6 has the same two fields).
 
@@ -85,9 +86,10 @@ Not for a card each. The file has the rule’s word; `apply.py --rulings` switch
 | Owen, Prior Analytics 45b30 | R4 | “and the syllogism both of” | “both of the contingent and” | +3 | 2 |
 | Owen, Prior Analytics 65b15 | R4 | “impossible does not conjoin with” | “the syllogism leading to the” | -5 | 3 |
 | Taylor, Categories 3a30 | R4 | “the parts of essences are” | “lest we should be at” | -11 | 4 |
+| Forster, On the Universe 396b25 | R4 | “of the most contrary principles” | “by the mingling of the” | -3 | 1 |
 | Owen, On Interpretation 24a1 | R4 | “remains as a contrary to” | “contrary to the opinion of” | +3 | 1 |
 | Owen, Topics 100b30 | R4 | “of the false in them” | “in them is evident even” | +3 | 2 |
-| Owen, Topics 131a30 | R4 | “be necessarily verified in respect” | “the name even be necessarily” | -3 | 3 |
+| Owen, Topics 131a30 | R4 | “be necessarily verified in respect” | “the name even be necessarily” | -3 | 4 |
 | Owen, Topics 143b20 | R4 | “species is from the difference” | “the definition of species is” | -3 | 3 |
 | Bouchier, Posterior Analytics 74a10 | R5 | “of part to whole In” | “In this last case the” | +4 | 3 |
 | Bouchier, Posterior Analytics 81b15 | R5 | “what are called its hypotheses” | “its hypotheses When the premises” | +3 | 1 |
@@ -100,6 +102,6 @@ Not for a card each. The file has the rule’s word; `apply.py --rulings` switch
 | Owen, Sophistical Refutations 166a20 | R5 | “happen one thing but both” | “but both conjointly many things” | +3 | 2 |
 | Owen, Sophistical Refutations 170b25 | R5 | “If however a person thinks” | “of the person interrogated If” | -4 | 2 |
 | Owen, Sophistical Refutations 182b25 | R5 | “different one of all things” | “or in a different one” | -3 | 4 |
-| Owen, Topics 101a1 | R5 | “have small perception Let then” | “Let then the first of” | +3 | 2 |
+| Owen, Topics 101a1 | R5 | “have small perception Let then” | “Let then the first of” | +3 | 3 |
 | Owen, Topics 145a20 | R5 | “relative is naturally adapted for” | “for some things can only” | +4 | 3 |
 | Bouchier, Posterior Analytics 82a30 | R6 | “the terms intervening between A” | “be infinite It is of” | +8 | 1 |

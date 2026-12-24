@@ -7,7 +7,7 @@ Q = {  # question -> (title, what to ask, {number: the point})
  'most': ('How much of the line must stand before its opening, for R4?', 'The brief says "most of the line’s other English" and also "most of the line". By the first, the number takes the sentence fraction; by the second, it stays on the opening words.', {}),
  'back': ('May R6 step back over a clause’s first word when that word belongs to the line before?', 'The clause opens on "but", "for" or "it", and then has this line’s words, set ahead of its opening.', {}),
  'order': ('The translator turns the lines round: true words, or after the earlier line’s English?', 'By the count, R7 would carry the number over a whole clause that belongs to the line before.', {})}
-KIND = {'APo-bouchier': dict(count='80a35 83a10 85b1', cut='80a10 92a10 94a15'), 'APo-owen': dict(cut='71b25', back='89a30', most='93b20'), 'APr-owen': dict(count='24b10 44a40'), 'Cat-owen': dict(count='10a5 12a30', cut='13b25', most='6a10 12a10', back='4a10 10b35'),
+KIND = {'APo-bouchier': dict(count='80a35 83a10 85b1', cut='80a10 92a10 94a15'), 'APo-owen': dict(cut='71b25', back='89a30', most='93b20'), 'APr-owen': dict(count='24b10 44a40'), 'Cat-owen': dict(count='6b10 10a5 12a30', cut='13b25', most='6a10 12a10', back='4a10 10b35'),
  'Cat-taylor': dict(count='6b10 11a5', back='12a10'), 'DM-forster': dict(count='396a20 399a35 399b35', cut='394b10 401b20'), 'Int-owen': dict(order='22a20'), 'Int-taylor': dict(count='19a1', order='22a20', most='22b1 23a20'), 'Poet-butcher': dict(count='1452a20', cut='1449b10')}
 EXTRA = json.load(open(f'{H}/later.json')).get('_kinds', {})
 for k, d in EXTRA.items():

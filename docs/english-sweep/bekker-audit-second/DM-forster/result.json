@@ -3982,23 +3982,37 @@ false
 "book": 1,
 "chapter": "1.5",
 "greek_chapter": "1.5",
-"i": 284,
+"i": 285,
 "half": 0,
-"rule": "R1",
-"how": "3 of 3",
-"why": "'mingling' renders κράσεως; R7 move leaves under 3 own words",
-"rule_word": null,
-"reader_word": null,
-"reader_votes": null,
+"rule": "R4",
+"how": "4 of 6",
+"why": "'the mingling of principles' follows 'a single harmony orders'; 2378 + round(19/24 x 26) = 2399",
+"rule_word": {
+"i": 285,
+"w": "of the most contrary principles",
+"why": "'the mingling of principles' follows 'a single harmony orders'; 2378 + round(19/24 x 26) = 2399"
+},
+"reader_word": {
+"i": 282,
+"w": "by the mingling of the",
+"why": "the line's true opening, κράσεως; the fraction falls inside the phrase"
+},
+"reader_votes": 1,
 "better": null,
 "other": null,
 "text": null,
 "moved": [
 false,
 true,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false
@@ -4006,22 +4020,29 @@ false
 "readers": {
 "a": 285,
 "b": 284,
-"c": 284
+"c": 284,
+"i": 285,
+"j": 266,
+"s": 266
 },
 "rules_said": {
 "a": "R4",
 "b": "R1",
-"c": "R1"
+"c": "R1",
+"i": "R4",
+"j": "R1",
+"s": "R1"
 },
 "john": null,
 "sent": [
-"objection"
+"objection",
+"missed"
 ],
 "script": 282,
 "script_rule": "R6",
 "now": 282,
-"words": "mingling of the most contrary principles",
-"at": "mingling of the most contrary principles."
+"words": "of the most contrary principles The",
+"at": "of the most contrary principles. The"
 },
 {
 "n": "396b30",
@@ -4316,7 +4337,7 @@ false
 "i": 661,
 "half": 0,
 "rule": "R7",
-"how": "4 of 4",
+"how": "6 of 7",
 "why": "own 1 (changes), earlier 2 (in it, Τούτου), 'which occur' supplied: moves",
 "rule_word": null,
 "reader_word": null,
@@ -4328,9 +4349,15 @@ false
 false,
 false,
 false,
+false,
+false,
+false,
 false
 ],
 "free": [
+false,
+false,
+false,
 false,
 false,
 false,
@@ -4340,17 +4367,23 @@ false
 "a": 661,
 "b": 661,
 "g": 661,
-"h": 661
+"h": 661,
+"i": 661,
+"j": 661,
+"s": 656
 },
 "rules_said": {
 "a": "R7",
 "b": "R7",
 "g": "R7",
-"h": "R7"
+"h": "R7",
+"i": "R7",
+"j": "R7",
+"s": "R1"
 },
 "john": null,
 "sent": [
-"reread"
+"missed"
 ],
 "script": 661,
 "script_rule": "R7",

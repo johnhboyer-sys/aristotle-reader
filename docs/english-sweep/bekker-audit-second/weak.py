@@ -40,16 +40,16 @@ if __name__ == '__main__':
                 r = by[y['n']]; i = y['i'] + q0[y['n']][1]
                 if abs(i - BK[str(r['book'])]['base'][r['chapter'].split('.')[1]] - r['i']) > 2: miss[r['book'], r['n']] = i
         for r in json.load(open(f)):
-            if r['how'] in ('John', 'open') or ('g' in r['readers'] and not only) or (len(r['readers']) >= 4 and (r['book'], r['n']) not in miss): continue
+            if r['how'] in ('John', 'open') or (only and 'i' in r['readers']) or ('g' in r['readers'] and not only) or (len(r['readers']) >= 4 and (r['book'], r['n']) not in miss): continue
             bk = BK[str(r['book'])]; p = bk['base'][r['chapter'].split('.')[1]] + r['i']
             x = [] if only else shapes(bk, r['n'], p)
             if (r['book'], r['n']) in miss: x = x + [('missed', miss[r['book'], r['n']])]
             if x: todo.append((r, p, x))
         import collections; print(k, len(todo), dict(collections.Counter(a for _, _, x in todo for a, _ in x))); tot += len(todo)
         if not pk or not todo: continue
-        O, R = f'{AU}/{k}', f'{RD}/{k}'; parts = max(1, round(len(todo) / size)); words = json.load(open(f'{R}/words.json')); where = json.load(open(f'{O}/where.json')); st = {}
+        O, R = f'{AU}/{k}', f'{RD}/{k}'; no = 1 + len(glob.glob(f'{O}/starts-{run}*.json')); parts = max(1, round(len(todo) / size)); words = json.load(open(f'{R}/words.json')); where = json.load(open(f'{O}/where.json')); st = {}
         for g in range(parts):
-            mine = todo[g * len(todo) // parts:(g + 1) * len(todo) // parts]; q_ = f'{run}1x{g + 1}'; out = []; words[q_] = {}; st[q_] = {}
+            mine = todo[g * len(todo) // parts:(g + 1) * len(todo) // parts]; q_ = f'{run}{no}x{g + 1}'; out = []; words[q_] = {}; st[q_] = {}
             for r, p, x in mine:
                 n, b = r['n'], str(r['book']); bk = BK[b]; opt = {p} | {i for _, i in x}
                 for v in V[r['book'], n]:
@@ -59,5 +59,5 @@ if __name__ == '__main__':
                 out += [f"## {n}   (chapter {r['greek_chapter']}; whole packet: packets/{src}.md)", ''] + [('* ' if i == j else '  ') + f'{L[i][0]}  {L[i][1]}' + (f'   === chapter {L[i][3]} opens ===' if i and L[i][3] != L[i - 1][3] else '') for i in range(max(0, j - 4), min(len(L), j + 5))]
                 out += ['', f'Sentence count: [s {L[j][2][0]}/{L[j][2][1]}]', '', english(bk, lo, hi, mark).strip(), '', 'Options:'] + [f"- [{mark[i]}] {i - lo} “{' '.join(bk['words'][i:i + 5])}”" for i in ks] + ['']
             open(f'{R}/packets/{q_}.md', 'w').write('\n'.join(out)); json.dump([r['n'] for r, _, _ in mine], open(f'{R}/packets/{q_}.json', 'w')); print('  ', q_, len(mine), os.path.getsize(f'{R}/packets/{q_}.md'))
-        json.dump(words, open(f'{R}/words.json', 'w')); json.dump(st, open(f'{O}/starts-{run}1.json', 'w'))
+        json.dump(words, open(f'{R}/words.json', 'w')); json.dump(st, open(f'{O}/starts-{run}{no}.json', 'w'))
     print(tot)
