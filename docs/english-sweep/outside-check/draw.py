@@ -84,8 +84,12 @@ for z, (k, kind) in enumerate(mix, 1):
     k_, n_ = G[j][3:5]; cap = 340 if it['top'] else 190      # the whole Greek sentence should have its English in the passage: about two English words to a Greek one
     lo = max(0, i - cap, min(s - g.randint(3, 25), i - g.randint(45, 95), i - 2 * k_ - g.randint(10, 35))); hi = min(len(W), i + cap, max(e + g.randint(3, 25), i + g.randint(45, 95), i + 2 * (n_ - k_) + g.randint(10, 35))); t, p = '', u['wstart'][lo]
     for q in range(lo, hi): t += raw[p:u['wstart'][q]] + (f'‹{q - lo}›' if (q - lo) % 10 == 0 else ''); p = u['wstart'][q]
-    t = ' '.join((t + raw[p:u['wend'][hi - 1]]).split()); no = f'{z:03d}'; key[no] = dict(it, kind=kind, title=r['title'], lo=lo, word=i - lo, also=[w - lo for w in it.get('also', [])], words=W[lo:hi], greek=G[j][1])
-    blocks.append('\n'.join([f"## {no}   {r['title']}, line {it['n']}" + ('   COLUMN START' if it['top'] else ''), ''] + [('> ' if q == j else '  ') + f'{G[q][0]}  {G[q][1]}' for q in range(max(0, j - 3), min(len(G), j + 4))] + ['', f"The marked line's first word is number {G[j][3]}, counting from 0, of the {G[j][4]} words of its Greek sentence.", '', ('… ' if lo else '') + t + (' …' if hi < len(W) else ''), '']))
+    t = ' '.join((t + raw[p:u['wend'][hi - 1]]).split()); no = f'{z:03d}'; top_, end_ = max(0, j - 3), j
+    if it['top']:      # rule 3 needs the whole Greek sentence
+        while top_ and G[top_][3] and G[top_][4] == G[j][4] or top_ > j: top_ -= 1
+        while end_ < len(G) - 1 and G[end_ + 1][3] and G[end_ + 1][3] > G[end_][3] and G[end_ + 1][4] == n_: end_ += 1
+    key[no] = dict(it, kind=kind, title=r['title'], lo=lo, word=i - lo, also=[w - lo for w in it.get('also', [])], words=W[lo:hi], greek=G[j][1])
+    blocks.append('\n'.join([f"## {no}   {r['title']}, line {it['n']}" + ('   COLUMN START' if it['top'] else ''), ''] + [('> ' if q == j else '  ') + f'{G[q][0]}  {G[q][1]}' for q in range(top_, min(len(G), max(j + 4, end_ + 1)))] + ['', f"The marked line's first word is number {G[j][3]}, counting from 0, of the {G[j][4]} words of its Greek sentence.", '', ('… ' if lo else '') + t + (' …' if hi < len(W) else ''), '']))
 for f in glob.glob(f'{H}/read/batch-*.txt'): os.remove(f)
 for b in range(0, len(blocks), SIZE): open(f'{H}/read/batch-{b // SIZE + 1:02d}.txt', 'w').write(f'Batch {b // SIZE + 1} of {-(-len(blocks) // SIZE)}: numbers {b + 1:03d} to {min(b + SIZE, len(blocks)):03d}\n\n' + '\n'.join(blocks[b:b + SIZE]))
 body = json.dumps(key, ensure_ascii=False, indent=0, sort_keys=True); open(f'{KEY}/key.json', 'w').write(body); print('\n', collections.Counter(v['kind'] for v in key.values()), 'by rule', collections.Counter(v['rule'] for v in key.values())); print('taps', len(taps), collections.Counter(v['id'] for v in key.values() if v['kind'] == 'john'))
