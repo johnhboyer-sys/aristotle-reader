@@ -37,6 +37,7 @@ english:
     name: "W. D. Ross (Oxford, 1928)"
     model: archive
     dir: meta-ross
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 14
     chapter_marker: part
     strip_quote_repeats: true

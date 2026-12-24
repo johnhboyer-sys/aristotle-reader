@@ -93,6 +93,7 @@ english:
     name: "St. G. Stock (Oxford, 1915)"
     model: archive
     dir: "mm-stock"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 2
     chapter_marker: part
     anchors: "mm-stock/anchors.yaml"   # Stock's printed margin numbers

@@ -30,6 +30,7 @@ english:
     name: "W. H. Fyfe (Loeb, 1932)"
     model: archive
     dir: "poet-fyfe"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 1
     chapter_marker: part
     anchors: "poet-fyfe/anchors.yaml"

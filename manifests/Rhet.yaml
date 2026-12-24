@@ -50,6 +50,8 @@ english:
     name: "W. Rhys Roberts (Oxford, 1924)"
     model: archive
     dir: "rhet-roberts"
+    anchors: "rhet-roberts/anchors.yaml"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 3
     chapter_marker: part
 

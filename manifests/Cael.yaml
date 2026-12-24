@@ -26,6 +26,7 @@ english:
     name: "J. L. Stocks (Oxford, 1922)"
     model: archive
     dir: "cael-stocks"
+    anchor_cuts: true   # the anchors file places the column starts too
     books: 4
     chapter_marker: part
     anchors: "cael-stocks/anchors.yaml"
