@@ -42,7 +42,7 @@ later reading contradicts it. Otherwise it needs three readings within two words
 | open | 5 |
 
 - 84 numbers had rested on a deciding reader with at least one blind reader against. One or two more blind readings were added. **16 of them moved** by more than two words.
-- R7 was read again with its count spelled out (`R7-COUNT.md`) on the 291 close calls. In the short works 6 of 163 came out elsewhere.
+- R7 was read again with its count spelled out (`R7-COUNT.md`) on the 357 close calls. In the short works 6 of 163 came out elsewhere.
 - 142 numbers whose first words come late in the English (R4 or not) were read again after the first PA check. 4 came out elsewhere, and none of them moved in the end.
 
 ## End checks: settled numbers at random, a fresh reader, no options shown
@@ -55,7 +55,7 @@ later reading contradicts it. Otherwise it needs three readings within two words
 | PA, 60, other model | 4 (7%) | 3 |
 | PA, 60 others, other model, after the reread | **5 (8%)** | 3 |
 
-- On most of those column starts (12 of 18) the fresh reader names our word as the better one.
+- On most of those column starts (14 of 18) the fresh reader names our word as the better one.
 - **The PA rate by the other model stays above 4 percent.** All five in the last check already had three to five readings, so another reread by the same model would only repeat them.
 - The doubt sits in the hard numbers. Column starts apart, the other model differs on 2 of 126 numbers that two readers settled alone, and on 9 of 66
   that had needed three or more. The same model: 0 of 97 and 3 of 45.
