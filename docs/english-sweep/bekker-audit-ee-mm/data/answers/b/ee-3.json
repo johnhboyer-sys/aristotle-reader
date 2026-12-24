@@ -1,0 +1,930 @@
+[
+ {
+  "n": "1225b17",
+  "i": 0,
+  "w": "Let us next speak",
+  "rule": "R1",
+  "why": "ELSEWHERE: the summing-up on voluntary and involuntary is not in this chapter's English; presumably it closes chapter 9",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1225b20",
+  "i": 17,
+  "w": "what genus it belongs",
+  "rule": "R1",
+  "why": "τῷ γένει πέφυκε = what genus it belongs; \"to\" is ἐν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225b25",
+  "i": 75,
+  "w": "is plain; for then",
+  "rule": "R1",
+  "why": "φανερόν = is plain; too few words between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225b30",
+  "i": 141,
+  "w": "but remain unmoved by",
+  "rule": "R1",
+  "why": "ἀλλὰ καρτεροῦσιν = but remain unmoved",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225b35",
+  "i": 193,
+  "w": "unless ignorant of the",
+  "rule": "R1",
+  "why": "μὴ ἀγνοῶν = unless ignorant",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226a1",
+  "i": 241,
+  "w": "Similarly, choice is not",
+  "rule": "R3",
+  "why": "fraction 0/12, sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226a5",
+  "i": 295,
+  "w": "about matters of practice",
+  "rule": "R1",
+  "why": "τῶν ἐφ' αὑτῷ ὄντων πρακτῶν = about matters of practice in our own power",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226a10",
+  "i": 368,
+  "w": "but to make money",
+  "rule": "R1",
+  "why": "ἀλλὰ χρηματίζεσθαι = but to make money",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226a15",
+  "i": 436,
+  "w": "happy. So that it",
+  "rule": "R2",
+  "why": "(εὖ) πράττειν closes the sentence = happy",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226a20",
+  "i": 490,
+  "w": "is it related to",
+  "rule": "R1",
+  "why": "ἔχει πρὸς = is related to; How is πῶς of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226a25",
+  "i": 550,
+  "w": "other causes; and about",
+  "rule": "R1",
+  "why": "ἄλλας αἰτίας = other causes; \"to\" is δι' of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226a30",
+  "i": 610,
+  "w": "for the first are",
+  "rule": "R6",
+  "why": "γάρ and τὰ μέν open the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226a35",
+  "i": 686,
+  "w": "within their science, but",
+  "rule": "R1",
+  "why": "ἔχουσι τὴν ἐπιστήμην = within their science",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226b1",
+  "i": 738,
+  "w": "perception and action, and",
+  "rule": "R3",
+  "why": "692 + round(29/40 x 63) = 738",
+  "free": false,
+  "objection": {
+   "i": 737,
+   "w": "the perception and action",
+   "why": "τὴν αἴσθησιν opens the line = the perception"
+  }
+ },
+ {
+  "n": "1226b5",
+  "i": 788,
+  "w": "for both are found",
+  "rule": "R6",
+  "why": "ἄμφω γάρ = for both",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226b10",
+  "i": 838,
+  "w": "Now about the end",
+  "rule": "R6",
+  "why": "περὶ μὲν δὴ τοῦ τέλους = Now about the end",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226b15",
+  "i": 909,
+  "w": "whether it is better",
+  "rule": "R1",
+  "why": "εἰ χεῖρον ἢ βέλτιον = whether it is better or worse",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226b20",
+  "i": 980,
+  "w": "consideration is the source",
+  "rule": "R1",
+  "why": "βούλευσίς ἐστι, among the first three words, stands first; own and earlier words tie, so no R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226b25",
+  "i": 1049,
+  "w": "only thinking with consideration",
+  "rule": "R6",
+  "why": "δὲ διὰ λογισμοῦ = only thinking with consideration",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226b30",
+  "i": 1134,
+  "w": "aim fixed have no",
+  "rule": "R1",
+  "why": "σκοπός = aim; one earlier word against one own, no R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1226b35",
+  "i": 1199,
+  "w": "is deliberately chosen, and",
+  "rule": "R7",
+  "why": "not = μή, but \"the voluntary\" is the earlier line's; the number goes after it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227a1",
+  "i": 1254,
+  "w": "for if they are",
+  "rule": "R3",
+  "why": "fraction 0/11, sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227a5",
+  "i": 1300,
+  "w": "as a conclusion from",
+  "rule": "R4",
+  "why": "ἐκ τοῦ βουλεύσασθαι comes last; 1279 + round(17/21 x 26) = 1300",
+  "free": false,
+  "objection": {
+   "i": 1299,
+   "w": "following as a conclusion",
+   "why": "the line's English begins at following (συμπερανθῶσιν)"
+  }
+ },
+ {
+  "n": "1227a10",
+  "i": 1356,
+  "w": "about this shortly in",
+  "rule": "R1",
+  "why": "περὶ αὐτῶν = about this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227a15",
+  "i": 1415,
+  "w": "pleasure, or anything else",
+  "rule": "R1",
+  "why": "ἢ ἡδονή = pleasure",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227a20",
+  "i": 1492,
+  "w": "a drug, or the",
+  "rule": "R1",
+  "why": "φάρμακον = a drug",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227a25",
+  "i": 1557,
+  "w": "visible, nor hear anything",
+  "rule": "R1",
+  "why": "ὄψις = visible",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227a30",
+  "i": 1621,
+  "w": "the good, but contrary",
+  "rule": "R1",
+  "why": "τὸ ἀγαθόν = the good",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227a35",
+  "i": 1691,
+  "w": "that contrary which is",
+  "rule": "R1",
+  "why": "ταῦτα τῶν ἐναντίων = that contrary",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227a40",
+  "i": 1746,
+  "w": "and the more pleasant",
+  "rule": "R1",
+  "why": "καὶ τὸ ἥδιον = and the more pleasant",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b1",
+  "i": 1760,
+  "w": "worse. So that from",
+  "rule": "R3",
+  "why": "1733 + round(22/23 x 28) = 1760, χεῖρον itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b5",
+  "i": 1810,
+  "w": "It follows then, since",
+  "rule": "R1",
+  "why": "ἀνάγκη τοίνυν = It follows then",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b10",
+  "i": 1867,
+  "w": "according as one is",
+  "rule": "R1",
+  "why": "ἢ χαίρων = according as one is pleased; only ἦθος comes late, and own words are not outnumbered",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b12",
+  "i": 0,
+  "w": "These distinctions having been",
+  "rule": "R1",
+  "why": "τούτων δὲ διωρισμένων opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b15",
+  "i": 34,
+  "w": "the reason so. But",
+  "rule": "R2",
+  "why": "λόγον closes the sentence = the reason",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b20",
+  "i": 105,
+  "w": "for the aim to",
+  "rule": "R1",
+  "why": "τὸν μὲν σκοπόν = for the aim",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b25",
+  "i": 168,
+  "w": "reasoning. Let us assume",
+  "rule": "R2",
+  "why": "λόγος closes the sentence = reasoning",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b30",
+  "i": 243,
+  "w": "the end is starting-point",
+  "rule": "R1",
+  "why": "τὸ τέλος ἀρχή = the end is starting-point",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b35",
+  "i": 336,
+  "w": "reason is not the",
+  "rule": "R1",
+  "why": "ὁ λόγος = reason; if is εἰ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1227b40",
+  "i": 411,
+  "w": "on these things I",
+  "rule": "R1",
+  "why": "τούτων = on these things",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228a1",
+  "i": 429,
+  "w": "another faculty; but of",
+  "rule": "R3",
+  "why": "409 + round(12/13 x 22) = 429",
+  "free": false,
+  "objection": {
+   "i": 431,
+   "w": "but of the rightness",
+   "why": "R3's word is the earlier line's ἄλλης inside a phrase; πράττειν was given earlier and the line's body starts at τοῦ δέ"
+  }
+ },
+ {
+  "n": "1228a5",
+  "i": 489,
+  "w": "If, then, a man",
+  "rule": "R7",
+  "why": "the choice = τὴν προαίρεσιν, then the earlier line's words to the sentence end; the new sentence takes the number",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228a10",
+  "i": 544,
+  "w": "virtue praiseworthy. For the",
+  "rule": "R1",
+  "why": "ἀρετὴ ἐπαινετόν = virtue praiseworthy",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228a15",
+  "i": 596,
+  "w": "but no one chooses",
+  "rule": "R1",
+  "why": "προαιρεῖται δ' οὐδείς = but no one chooses",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228a23",
+  "i": 0,
+  "w": "That there are mean",
+  "rule": "R1",
+  "why": "ὅτι μὲν οὖν μεσότητές εἰσι opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228a25",
+  "i": 26,
+  "w": "these are, has been",
+  "rule": "R1",
+  "why": "αὗται = these",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228a30",
+  "i": 92,
+  "w": "to one another. Clearly",
+  "rule": "R2",
+  "why": "ἀλλήλοις closes the sentence = to one another",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228a35",
+  "i": 147,
+  "w": "more confident than he",
+  "rule": "R2",
+  "why": "μᾶλλον ἢ δεῖ = more than he ought; one earlier word only",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228b1",
+  "i": 211,
+  "w": "only not about the",
+  "rule": "R3",
+  "why": "169 + round(36/43 x 50) = 211, πλὴν οὐ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228b5",
+  "i": 256,
+  "w": "the coward prone to",
+  "rule": "R1",
+  "why": "δειλὸς φοβητικός = the coward prone to fear",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228b10",
+  "i": 317,
+  "w": "First, is it the",
+  "rule": "R1",
+  "why": "πρῶτον πότερον = First, is it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228b15",
+  "i": 387,
+  "w": "much and serious fear",
+  "rule": "R1",
+  "why": "μεγάλους φόβους καὶ πολλούς = much and serious fear",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228b20",
+  "i": 442,
+  "w": "or good but absolutely",
+  "rule": "R1",
+  "why": "καὶ ἀγαθά = or good",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228b25",
+  "i": 498,
+  "w": "formidable to the majority",
+  "rule": "R1",
+  "why": "πλείστοις φοβερά = formidable to the majority",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228b30",
+  "i": 562,
+  "w": "for they are so",
+  "rule": "R7",
+  "why": "These things = ταῦτα, then however are terrible is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1228b35",
+  "i": 648,
+  "w": "The sick, then, and",
+  "rule": "R1",
+  "why": "οἱ μὲν οὖν νοσώδεις = The sick, then",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a1",
+  "i": 717,
+  "w": "May we not allow",
+  "rule": "R3",
+  "why": "fraction 0/6, sentence opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a5",
+  "i": 783,
+  "w": "The coward, then, fears",
+  "rule": "R1",
+  "why": "οὖν δειλός = The coward, then",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a10",
+  "i": 869,
+  "w": "while the coward is",
+  "rule": "R7",
+  "why": "ταῦτα θαρρεῖ is outnumbered by even if reason does not bid him, the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a15",
+  "i": 935,
+  "w": "experience and knowledge, not",
+  "rule": "R1",
+  "why": "ἐμπειρίαν καὶ τὸ εἰδέναι = experience and knowledge",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a20",
+  "i": 998,
+  "w": "or those who are",
+  "rule": "R1",
+  "why": "καὶ οἱ μεθύοντες = or those who are drunk",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a25",
+  "i": 1062,
+  "w": "for passion is beside",
+  "rule": "R6",
+  "why": "ἐκστατικὸν γὰρ ὁ θυμός = for passion is beside itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a30",
+  "i": 1124,
+  "w": "But in truth none",
+  "rule": "R6",
+  "why": "κατ' ἀλήθειαν δέ = But in truth",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a35",
+  "i": 1174,
+  "w": "destructive pain. For those",
+  "rule": "R2",
+  "why": "φθαρτικῆς closes the sentence = destructive",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229a40",
+  "i": 1221,
+  "w": "the expectation of pains",
+  "rule": "R7",
+  "why": "fear is this line's, but only and in connexion with are the earlier line's ἐπὶ μόναις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b1",
+  "i": 1232,
+  "w": "life. Therefore men who",
+  "rule": "R3",
+  "why": "1214 + round(15/16 x 19) = 1232, ζῆν itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b5",
+  "i": 1284,
+  "w": "as to be patient",
+  "rule": "R1",
+  "why": "οἷος = as",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b10",
+  "i": 1336,
+  "w": "the latter brave; for",
+  "rule": "R1",
+  "why": "οὗτος δ' ἀνδρεῖος = the latter brave",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b15",
+  "i": 1400,
+  "w": "but only when they",
+  "rule": "R1",
+  "why": "ταῦτα μέντοι = but only",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b20",
+  "i": 1449,
+  "w": "are too strong for",
+  "rule": "R7",
+  "why": "certain = ἐνίας, then other powers is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b25",
+  "i": 1513,
+  "w": "and the very terrible",
+  "rule": "R1",
+  "why": "καὶ τὰ σφόδρα = and the very terrible",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b30",
+  "i": 1589,
+  "w": "the bravery of barbarians",
+  "rule": "R1",
+  "why": "ἀνδρεία = the bravery; only two own words would follow barbarians, no R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b35",
+  "i": 1647,
+  "w": "dying were pleasant, the",
+  "rule": "R1",
+  "why": "ἦν ἡδὺ τὸ ἀποθνήσκειν = dying were pleasant",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1229b40",
+  "i": 1713,
+  "w": "to use Agathon's words",
+  "rule": "R7",
+  "why": "Nor is a man brave is outnumbered by if he seeks death to avoid trouble, as many do, the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230a1",
+  "i": 1718,
+  "w": "men too weak for",
+  "rule": "R3",
+  "why": "1698 + round(17/25 x 30) = 1718",
+  "free": false,
+  "objection": {
+   "i": 1717,
+   "w": "'Bad men too weak",
+   "why": "the verse line and the quotation open at Bad (φαῦλοι)"
+  }
+ },
+ {
+  "n": "1230a5",
+  "i": 1752,
+  "w": "all who face dangers",
+  "rule": "R1",
+  "why": "ὅσοι = all who",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230a10",
+  "i": 1805,
+  "w": "because they know how",
+  "rule": "R1",
+  "why": "ὅτι ἴσασι = because they know",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230a15",
+  "i": 1867,
+  "w": "and a proof of",
+  "rule": "R6",
+  "why": "σημεῖον δέ = and a proof",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230a20",
+  "i": 1930,
+  "w": "and, again, 'Polydamas will",
+  "rule": "R1",
+  "why": "καὶ Πουλυδάμας = and, again, Polydamas",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230a25",
+  "i": 1995,
+  "w": "he does not expect",
+  "rule": "R1",
+  "why": "μὴ νομίζειν = he does not expect",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230a30",
+  "i": 2066,
+  "w": "because it is a",
+  "rule": "R1",
+  "why": "τις οὖσα = because it is a",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230a34",
+  "i": 0,
+  "w": "After this we must",
+  "rule": "R1",
+  "why": "ELSEWHERE: its English closes chapter 1 of book 3 (In regard, then, to what things bravery is a mean state)",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1230a35",
+  "i": 0,
+  "w": "After this we must",
+  "rule": "R1",
+  "why": "ELSEWHERE: its English closes chapter 1 of book 3 (and why, and the meaning of the fearful)",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1230b1",
+  "i": 35,
+  "w": "the same two classes",
+  "rule": "R3",
+  "why": "17 + round(12/21 x 32) = 35",
+  "free": false,
+  "objection": {
+   "i": 32,
+   "w": "divided, and with the",
+   "why": "τετμημένος opens the line = divided; R3's word is inside the phrase with the same two classes"
+  }
+ },
+ {
+  "n": "1230b5",
+  "i": 81,
+  "w": "and that which is",
+  "rule": "R1",
+  "why": "καὶ τὸ πεφυκός = and that which is of a nature",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230b10",
+  "i": 163,
+  "w": "it is clear that",
+  "rule": "R6",
+  "why": "certain = τινας; the clause opens with φανερόν and εἰσί of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230b15",
+  "i": 231,
+  "w": "while others describe them",
+  "rule": "R1",
+  "why": "οἳ δέ = while others",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230b20",
+  "i": 292,
+  "w": "keep aloof from even",
+  "rule": "R1",
+  "why": "οὐδὲ (πλησιάζουσι) = keep aloof from even",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230b25",
+  "i": 349,
+  "w": "taste and touch, or",
+  "rule": "R1",
+  "why": "γευστὸν καὶ τὸ ἁπτόν = taste and touch",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1230b30",
+  "i": 415,
+  "w": "pleasant or disagreeable odours",
+  "rule": "R5",
+  "why": "three closing words, given far back (his temperance is shown); 360 + round(41/44 x 59) = 415",
+  "free": false,
+  "objection": {
+   "i": 419,
+   "w": "Nor is a man",
+   "why": "R3-style word is the earlier line's εὐωδίας; the line's body starts at οὐδὲ γάρ"
+  }
+ },
+ {
+  "n": "1230b35",
+  "i": 481,
+  "w": "profligate any more than",
+  "rule": "R1",
+  "why": "ἀκόλαστος = profligate",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1231a1",
+  "i": 538,
+  "w": "senses alike, e.g.",
+  "rule": "R3",
+  "why": "526 + round(11/18 x 19) = 538",
+  "free": false,
+  "objection": {
+   "i": 540,
+   "w": "e.g. harmony or",
+   "why": "R3's word is the earlier line's αἰσθητῶν inside a phrase; this line resumes at οἷον"
+  }
+ },
+ {
+  "n": "1231a5",
+  "i": 584,
+  "w": "though all their senses",
+  "rule": "R7",
+  "why": "and disagreeable odours is outnumbered by it is the same (ἀλλ' οὐδέ), the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1231a10",
+  "i": 642,
+  "w": "that of eating or",
+  "rule": "R1",
+  "why": "τὴν τοῦ φαγεῖν = that of eating",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1231a15",
+  "i": 714,
+  "w": "than of taste. Therefore",
+  "rule": "R7",
+  "why": "the sensation = τὸ πάθος, then being one of touch rather is the earlier line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1231a20",
+  "i": 767,
+  "w": "gormandizing, and all such",
+  "rule": "R1",
+  "why": "καὶ ὀψοφαγία = gormandizing",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1231a25",
+  "i": 831,
+  "w": "the incontinent are neither",
+  "rule": "R1",
+  "why": "οἱ δ' ἀκρατεῖς = the incontinent",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1231a30",
+  "i": 888,
+  "w": "and neither are nor",
+  "rule": "R1",
+  "why": "καὶ οὐκ εἰσίν = and neither are",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1231a35",
+  "i": 941,
+  "w": "But since there is",
+  "rule": "R6",
+  "why": "ἐπεὶ δ' ἔστιν = But since there is",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1231b1",
+  "i": 1012,
+  "w": "and the defect either",
+  "rule": "R3",
+  "why": "fraction 0/10, sentence opening",
+  "free": false,
+  "objection": null
+ }
+]

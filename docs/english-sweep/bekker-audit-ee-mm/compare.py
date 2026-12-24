@@ -16,7 +16,7 @@ for grp in G.split(','):
         else:
             if d > 2: why.append('differ')
             if a['free'] or b['free']: why.append('free')
-            if oa or ob: why.append('objection')
+            if oa and ob and abs(oa['i'] - ob['i']) > 2: why.append('better words differ')      # where they agree on it, or only one objects, both words are kept and nobody need decide
             if not why and t['rules'] is not None and min(abs(t['rules'] - a['i']), abs(t['rules'] - b['i'])) > 2: why.append('script elsewhere')      # both readers may share a blind spot
             if not why and t['rules'] is None: why.append('script has no place')
         if x['n'] in OPEN: why = []

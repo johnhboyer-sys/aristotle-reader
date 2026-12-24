@@ -1,0 +1,881 @@
+[
+ {
+  "n": "1220a38",
+  "i": 0,
+  "w": "That moral virtue then",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1220b1",
+  "i": 29,
+  "w": "that which is under",
+  "rule": "R3",
+  "why": "14 + round(10/68 x 101)",
+  "free": false,
+  "objection": {
+   "i": 24,
+   "w": "that grows by habit",
+   "why": "ὅτι ἀπὸ ἔθους ἔχει is 'that grows by habit'; R3's word is in the line's second clause"
+  }
+ },
+ {
+  "n": "1220b5",
+  "i": 83,
+  "w": "by compulsion consider then",
+  "rule": "R1",
+  "why": "βίᾳ = by compulsion; 'except' is μή of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1220b10",
+  "i": 176,
+  "w": "either as feeling them",
+  "rule": "R1",
+  "why": "πάσχειν πως ἢ ἀπαθεῖς = either as feeling them or not",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1220b15",
+  "i": 228,
+  "w": "Quality does not depend",
+  "rule": "R1",
+  "why": "ἔστι ποιότης; own and earlier words tie, so R7 does not move it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1220b20",
+  "i": 294,
+  "w": "cowardice intemperance",
+  "rule": "R1",
+  "why": "δειλία = cowardice",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1220b21",
+  "i": 0,
+  "w": "After these distinctions we",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1220b25",
+  "i": 47,
+  "w": "any sort of action",
+  "rule": "R1",
+  "why": "ὁποιᾳοῦν πράξει; 'in' is ἐν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1220b30",
+  "i": 95,
+  "w": "is clear both by",
+  "rule": "R1",
+  "why": "δῆλον = is clear",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1220b35",
+  "i": 156,
+  "w": "a sort of mediety",
+  "rule": "R2",
+  "why": "μεσότητα τινά closes the sentence; nothing earlier follows",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a1",
+  "i": 197,
+  "w": "shamelessness shyness modesty",
+  "rule": "R3",
+  "why": "k = 0, first word of the entry",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a5",
+  "i": 211,
+  "w": "lavishness meanness liberality",
+  "rule": "R1",
+  "why": "ἀσωτία = lavishness",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a10",
+  "i": 232,
+  "w": "vanity meanness of spirit",
+  "rule": "R1",
+  "why": "χαυνότης = vanity",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a15",
+  "i": 268,
+  "w": "For the irascible is",
+  "rule": "R1",
+  "why": "ὀργίλος μὲν γάρ = For the irascible",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a20",
+  "i": 342,
+  "w": "for one prone to",
+  "rule": "R1",
+  "why": "ὁ ἐπιθυμητικός = one prone to sensual desire",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a25",
+  "i": 417,
+  "w": "who pretends to more",
+  "rule": "R1",
+  "why": "προσποιούμενος is among the first three words and comes first in English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a30",
+  "i": 501,
+  "w": "alike has no name",
+  "rule": "R1",
+  "why": "ὁμοίως = alike",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a35",
+  "i": 562,
+  "w": "are the stingy and",
+  "rule": "R1",
+  "why": "ὁ μικροπρεπής = the stingy; 'Similar' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221a40",
+  "i": 624,
+  "w": "when prosperous pain to",
+  "rule": "R1",
+  "why": "εὖ πράττοντες = when prosperous; only 'pain' is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b1",
+  "i": 634,
+  "w": "not so definite a",
+  "rule": "R3",
+  "why": "600 + round(25/52 x 70)",
+  "free": false,
+  "objection": {
+   "i": 639,
+   "w": "he is one who",
+   "why": "ὁ ὑπερβάλλων begins there; R3's word is in the line before's English, inside a phrase"
+  }
+ },
+ {
+  "n": "1221b5",
+  "i": 689,
+  "w": "for no art theoretical",
+  "rule": "R5",
+  "why": "διορίζειν alone closes the sentence, and eleven words of the line before follow it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b10",
+  "i": 736,
+  "w": "But of these states",
+  "rule": "R1",
+  "why": "αὐτῶν δὲ τούτων = But of these",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b15",
+  "i": 793,
+  "w": "through the punishments one",
+  "rule": "R2",
+  "why": "ταῖς κολάσεσι = through the punishments",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b20",
+  "i": 849,
+  "w": "e g the adulterer",
+  "rule": "R1",
+  "why": "οἷον μοιχός = e.g. the adulterer",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b25",
+  "i": 919,
+  "w": "or by compulsion or",
+  "rule": "R1",
+  "why": "ἢ ἀναγκαζόμενοι = or by compulsion",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b27",
+  "i": 0,
+  "w": "Having got so far",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b30",
+  "i": 32,
+  "w": "is truth whether about",
+  "rule": "R1",
+  "why": "ἀλήθεια = is truth",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b35",
+  "i": 93,
+  "w": "the passions powers and",
+  "rule": "R1",
+  "why": "πάθη = the passions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1221b40",
+  "i": 153,
+  "w": "better or worse it",
+  "rule": "R1",
+  "why": "χείρων καὶ βελτίων = better or worse",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a1",
+  "i": 170,
+  "w": "pleasure But we say",
+  "rule": "R3",
+  "why": "144 + round(17/18 x 27); ἡδονή itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a5",
+  "i": 220,
+  "w": "the opposites of these",
+  "rule": "R1",
+  "why": "τῶν ἐναντίων = the opposites",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a6",
+  "i": 0,
+  "w": "But since we have",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a10",
+  "i": 55,
+  "w": "relative to us it",
+  "rule": "R2",
+  "why": "τῆς πρὸς ἡμᾶς = relative to us",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a15",
+  "i": 110,
+  "w": "who is excessive in",
+  "rule": "R1",
+  "why": "ὑπερβάλλων = who is excessive",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a20",
+  "i": 189,
+  "w": "it follows that as",
+  "rule": "R7",
+  "why": "'the defect' (2 own) is outweighed by 'of the same thing' (4 earlier)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a25",
+  "i": 248,
+  "w": "is that the unlikeness",
+  "rule": "R4",
+  "why": "οὐκ ἀεὶ ἐπὶ ταὐτά comes after the rest of the line; 242 + round(5/67 x 77)",
+  "free": false,
+  "objection": {
+   "i": 250,
+   "w": "the unlikeness or likeness",
+   "why": "the line's English begins there; 'is that' is the line before"
+  }
+ },
+ {
+  "n": "1222a30",
+  "i": 304,
+  "w": "than defect and nearer",
+  "rule": "R1",
+  "why": "ἐλλείψεως = than defect",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a35",
+  "i": 370,
+  "w": "will be the man",
+  "rule": "R1",
+  "why": "ὁ ἄπονος = the man who avoids exercise",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222a40",
+  "i": 441,
+  "w": "as the habit opposed",
+  "rule": "R1",
+  "why": "ἕξιν = as the habit; only 'opposed' is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b1",
+  "i": 485,
+  "w": "to the gentle Yet",
+  "rule": "R3",
+  "why": "470 + round(12/14 x 18); τῷ πράῳ itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b5",
+  "i": 538,
+  "w": "And since we have",
+  "rule": "R1",
+  "why": "ἐπεὶ δ' = And since",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b10",
+  "i": 614,
+  "w": "of pleasures and pains",
+  "rule": "R1",
+  "why": "ἡδονῶν καὶ λυπῶν = of pleasures and pains",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b15",
+  "i": 0,
+  "w": "Let us then take",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b20",
+  "i": 53,
+  "w": "for no other animal",
+  "rule": "R7",
+  "why": "'of animals' (2 own) is outweighed by 'is also the source of certain actions' (7 earlier)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b25",
+  "i": 121,
+  "w": "For there too if",
+  "rule": "R7",
+  "why": "'by analogy' (2 own) is outweighed by 'we use the name there also', all λέγεταί γε",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b30",
+  "i": 178,
+  "w": "as elsewhere the source",
+  "rule": "R1",
+  "why": "ὥσπερ ἐν τοῖς ἄλλοις = as elsewhere",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b35",
+  "i": 250,
+  "w": "so must the quadrilateral",
+  "rule": "R1",
+  "why": "καὶ τὸ τετράγωνον = so ... the quadrilateral",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1222b40",
+  "i": 320,
+  "w": "for the triangle's having",
+  "rule": "R1",
+  "why": "τοῦ τὸ τρίγωνον οὕτως ἔχειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a1",
+  "i": 362,
+  "w": "For what results from",
+  "rule": "R3",
+  "why": "k = 0, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a5",
+  "i": 419,
+  "w": "the principle and controller",
+  "rule": "R1",
+  "why": "ἀρχὴ καὶ κύριος = the principle and controller",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a10",
+  "i": 485,
+  "w": "the acts that spring",
+  "rule": "R1",
+  "why": "ἔργα = the acts; earlier words do not outweigh own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a15",
+  "i": 553,
+  "w": "is the cause and",
+  "rule": "R2",
+  "why": "αἴτιος καὶ ἀρχή = is the cause and source",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a20",
+  "i": 627,
+  "w": "vice have to do",
+  "rule": "R1",
+  "why": "κακία = vice",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a21",
+  "i": 0,
+  "w": "We must then ascertain",
+  "rule": "R1",
+  "why": "line opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a25",
+  "i": 47,
+  "w": "or thought that is",
+  "rule": "R1",
+  "why": "ἢ κατὰ διάνοιαν = or thought",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a30",
+  "i": 109,
+  "w": "all the involuntary seems",
+  "rule": "R1",
+  "why": "ἀκούσιον πᾶν = all the involuntary; 'for' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223a35",
+  "i": 182,
+  "w": "forced and involuntary what",
+  "rule": "R2",
+  "why": "βίαιον καὶ ἀκούσιον = forced and involuntary",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223b1",
+  "i": 252,
+  "w": "will act unjustly by",
+  "rule": "R3",
+  "why": "198 + round(36/42 x 63)",
+  "free": false,
+  "objection": {
+   "i": 250,
+   "w": "the incontinent will act",
+   "why": "ἀκρατής opens the line; R3's word parts it from its verb"
+  }
+ },
+ {
+  "n": "1223b5",
+  "i": 303,
+  "w": "the following the opposite",
+  "rule": "R2",
+  "why": "τῶνδε = the following; 'from' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223b10",
+  "i": 374,
+  "w": "both voluntarily and involuntarily",
+  "rule": "R2",
+  "why": "ἑκόντα καὶ ἄκοντα = both voluntarily and involuntarily",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223b15",
+  "i": 430,
+  "w": "to act unjustly is",
+  "rule": "R1",
+  "why": "ἀδικεῖν = to act unjustly",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223b20",
+  "i": 501,
+  "w": "what is contrary to",
+  "rule": "R1",
+  "why": "τὸ παρὰ τὸν θυμόν = what is contrary to our anger",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223b25",
+  "i": 575,
+  "w": "for a man voluntarily",
+  "rule": "R1",
+  "why": "αὐτὸν ἑκόντα = for a man voluntarily",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223b30",
+  "i": 650,
+  "w": "But this too seems",
+  "rule": "R1",
+  "why": "φαίνεται δὲ καὶ τοῦτο = But this too seems",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223b35",
+  "i": 715,
+  "w": "a man becomes incontinent",
+  "rule": "R1",
+  "why": "ἀκρατὴς γένηται = a man becomes incontinent",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1223b37",
+  "i": 0,
+  "w": "But again that action",
+  "rule": "R1",
+  "why": "ELSEWHERE: its English is the last sentence of chapter 7 (word 740, 'That the voluntary then is not action in accordance with desire')",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1224a1",
+  "i": 37,
+  "w": "with wish was not",
+  "rule": "R3",
+  "why": "28 + round(6/27 x 39)",
+  "free": false,
+  "objection": {
+   "i": 39,
+   "w": "was not involuntary but",
+   "why": "οὐκ ἀκούσιον = was not involuntary; R3's word is inside a phrase of the line before"
+  }
+ },
+ {
+  "n": "1224a5",
+  "i": 83,
+  "w": "But if as we",
+  "rule": "R1",
+  "why": "εἰ δέ = But if",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224a10",
+  "i": 141,
+  "w": "To act on compulsion",
+  "rule": "R1",
+  "why": "ποιεῖν is the third word with English and comes first; earlier words (4) do not outweigh own (5)",
+  "free": false,
+  "objection": {
+   "i": 146,
+   "w": "not on compulsion seems",
+   "why": "the line opens with μὴ βίᾳ; 'on compulsion or' before it is the line before"
+  }
+ },
+ {
+  "n": "1224a15",
+  "i": 207,
+  "w": "in the case of",
+  "rule": "R2",
+  "why": "ἐπὶ τῶν πραττομένων = in the case of acts done",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224a20",
+  "i": 275,
+  "w": "for this antithesis but",
+  "rule": "R2",
+  "why": "ἡ ἀντίθεσις = for this antithesis",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224a25",
+  "i": 348,
+  "w": "agree And so with",
+  "rule": "R2",
+  "why": "συμφωνεῖ = agree",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224a30",
+  "i": 421,
+  "w": "to act from reason",
+  "rule": "R2",
+  "why": "διὰ λογισμὸν πράττοντα = to act from reason",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224a35",
+  "i": 476,
+  "w": "appetites for he feels",
+  "rule": "R1",
+  "why": "ἐπιθυμιῶν = appetites",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224b1",
+  "i": 550,
+  "w": "towards what he is",
+  "rule": "R3",
+  "why": "546 + round(3/13 x 18); ἐφ' ἃ πέπεισται itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224b5",
+  "i": 605,
+  "w": "we attribute enforced action",
+  "rule": "R1",
+  "why": "λέγομεν is among the first three and comes first",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224b10",
+  "i": 682,
+  "w": "for they have both",
+  "rule": "R1",
+  "why": "ἄμφω γὰρ ἔχει = for they have both",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224b15",
+  "i": 744,
+  "w": "but when the principle",
+  "rule": "R6",
+  "why": "δ' = but opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224b20",
+  "i": 814,
+  "w": "what he desires but",
+  "rule": "R1",
+  "why": "οὗ ἐπιθυμεῖ = what he desires",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224b25",
+  "i": 868,
+  "w": "men apply the language",
+  "rule": "R1",
+  "why": "μεταφέρουσι = men apply, first in English of the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224b30",
+  "i": 947,
+  "w": "if growth is permitted",
+  "rule": "R1",
+  "why": "ἐωμένης τῆς γενέσεως = if growth is permitted",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1224b35",
+  "i": 1018,
+  "w": "so on So that",
+  "rule": "R2",
+  "why": "τοιαῦτα = so on",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225a1",
+  "i": 1088,
+  "w": "And it is tolerably",
+  "rule": "R3",
+  "why": "k = 0, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225a5",
+  "i": 1136,
+  "w": "but they are threatened",
+  "rule": "R1",
+  "why": "ἀλλ' = but; only the if-clause comes late",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225a10",
+  "i": 1205,
+  "w": "of the acts that",
+  "rule": "R1",
+  "why": "τοιούτων = of the acts",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225a15",
+  "i": 1297,
+  "w": "he would be laughed",
+  "rule": "R1",
+  "why": "γελοῖος ἂν εἴη = he would be laughed at",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225a20",
+  "i": 1386,
+  "w": "many regard love anger",
+  "rule": "R1",
+  "why": "πολλοί is among the opening words and comes first",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225a25",
+  "i": 1446,
+  "w": "to get pleasure For",
+  "rule": "R2",
+  "why": "χαίρῃ = to get pleasure",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225a30",
+  "i": 1520,
+  "w": "or to do what",
+  "rule": "R2",
+  "why": "οὔτε πρᾶξαι = or to do",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225a34",
+  "i": 0,
+  "w": "Since we have finished",
+  "rule": "R1",
+  "why": "ELSEWHERE: its English is near the end of chapter 8 (word 1563, 'So that if the voluntary and involuntary had to be considered')",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1225a35",
+  "i": 0,
+  "w": "Since we have finished",
+  "rule": "R1",
+  "why": "ELSEWHERE: its English is near the end of chapter 8 (word 1589, 'let this be our final distinction')",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "1225b1",
+  "i": 24,
+  "w": "to define it as",
+  "rule": "R3",
+  "why": "0 + round(16/22 x 33); ὁρίσασθαι itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225b5",
+  "i": 94,
+  "w": "takes it to be",
+  "rule": "R1",
+  "why": "ὡς φίλτρον = takes it to be a philtre",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225b10",
+  "i": 177,
+  "w": "voluntariness is this But",
+  "rule": "R2",
+  "why": "ἑκούσιον τοῦτ' ἐστίν = voluntariness is this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1225b15",
+  "i": 258,
+  "w": "if it were something",
+  "rule": "R7",
+  "why": "'might be blamed' (3 own) is outweighed by 'for not having the knowledge' (5 earlier)",
+  "free": false,
+  "objection": null
+ }
+]

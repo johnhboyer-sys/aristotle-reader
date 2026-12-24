@@ -44,7 +44,7 @@ for n, t in T.items():
         put(who, q)
     if n in LATER: i, rule, why = LATER[n][:3]; k = LATER[n][3] if len(LATER[n]) > 3 else k; how = 'by hand'
     elif n in ECH:
-        p, q_ = ECH[n].split('+'); V = {f'edge {z}': dict(w=(e['better']['i'] if e.get('better') and n in ('673b1', '664a12') else e['i']), rule=e['rule'], why=e['why'], own=e['i'], sure=e['settled'], other=None) for z, E in enumerate(EDGES) for e in [E.get(n)] if e}; m = len(C[p]['words'])
+        p, q_ = ECH[n].split('+'); V = {f'edge {z}': dict(w=(e['better']['i'] if e.get('better') and False else e['i']), rule=e['rule'], why=e['why'], own=e['i'], sure=e['settled'], other=None) for z, E in enumerate(EDGES) for e in [E.get(n)] if e}; m = len(C[p]['words'])
         w = next((v['w'] for v in V.values() if len(near(V, v['w'])) >= 2), None); how = 'chapter edge' if w is not None else 'open'; i = list(V.values())[0]['w'] if w is None else w; q = next(v for v in V.values() if v['w'] == i); rule, why = q['rule'], q['why']; i, k = (i, p) if i < m else (i - m, q_)
     elif opening: i, rule, how = 0, a['rule'], 'chapter opening'; why = 'the line opens the chapter'
     else:

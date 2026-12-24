@@ -1,0 +1,903 @@
+[
+ {
+  "n": "1244a1",
+  "i": 0,
+  "w": "As regards the good man",
+  "rule": "R3",
+  "why": "k=0, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244a5",
+  "i": 53,
+  "w": "For if a man",
+  "rule": "R6",
+  "why": "γάρ = For opens the clause of φίλος καὶ σπουδαῖος",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244a10",
+  "i": 150,
+  "w": "the other is a",
+  "rule": "R2",
+  "why": "ἐκεῖνο ἐργωδέστερον = the other is a harder question",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244a15",
+  "i": 227,
+  "w": "all honours but only",
+  "rule": "R2",
+  "why": "πάσας τὰς τιμάς = all honours",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244a20",
+  "i": 310,
+  "w": "And the various definitions",
+  "rule": "R1",
+  "why": "καὶ οἱ … ὅροι = And the various definitions",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244a25",
+  "i": 393,
+  "w": "sympathy in joy and",
+  "rule": "R2",
+  "why": "συναλγεῖν καὶ συγχαίρειν = sympathy in joy and grief",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244a30",
+  "i": 474,
+  "w": "to give it in",
+  "rule": "R1",
+  "why": "ἀνταποδιδόναι = to give it in return",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244a35",
+  "i": 544,
+  "w": "had preferred his wealth",
+  "rule": "R2",
+  "why": "εἵλετο = had preferred",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244b1",
+  "i": 0,
+  "w": "We must also consider",
+  "rule": "R3",
+  "why": "k=0, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244b5",
+  "i": 48,
+  "w": "If the possessor of",
+  "rule": "R1",
+  "why": "εἰ ὁ μετ' ἀρετῆς = If the possessor of virtue",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244b10",
+  "i": 116,
+  "w": "So that the happiest",
+  "rule": "R1",
+  "why": "ὥστε = So that",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244b15",
+  "i": 179,
+  "w": "desirable for society But",
+  "rule": "R2",
+  "why": "συζῆν αἱρετῶν = desirable for society",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244b20",
+  "i": 239,
+  "w": "when independent than when",
+  "rule": "R1",
+  "why": "αὐτάρκεις ὄντες = when independent",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244b25",
+  "i": 303,
+  "w": "and knowledge and therefore",
+  "rule": "R1",
+  "why": "καὶ τὸ γνωρίζειν = and knowledge",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244b30",
+  "i": 357,
+  "w": "mere knowledge and its",
+  "rule": "R1",
+  "why": "καθ' αὑτό = mere; καὶ μή = and its opposite; one earlier word only, a tie",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1244b35",
+  "i": 417,
+  "w": "two things into consideration",
+  "rule": "R1",
+  "why": "δύο ἐν τῷ λόγῳ = two things into consideration",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245a1",
+  "i": 445,
+  "w": "to them If then",
+  "rule": "R3",
+  "why": "413 + round(27/29 × 34) = 445",
+  "free": false,
+  "objection": {
+   "i": 447,
+   "w": "If then of such",
+   "why": "R3's word falls inside \"belongs to them\", the line before's English; the line's new sentence starts at If"
+  }
+ },
+ {
+  "n": "1245a5",
+  "i": 502,
+  "w": "since then we are",
+  "rule": "R5",
+  "why": "βούλεσθαι ἐστίν (is to wish) closes the sentence; eight earlier words follow it, so to ἐπεὶ οὖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245a10",
+  "i": 578,
+  "w": "one always desires to",
+  "rule": "R1",
+  "why": "βούλεται ἀεὶ = one always desires",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245a15",
+  "i": 651,
+  "w": "But even to share",
+  "rule": "R1",
+  "why": "ἀλλὰ μὴν καί = But even",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245a20",
+  "i": 720,
+  "w": "friends as far as",
+  "rule": "R7",
+  "why": "κοινωνοῦμεν = in sharing, then more earlier words (good things with); after them φίλων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245a25",
+  "i": 791,
+  "w": "seems like friendship for",
+  "rule": "R1",
+  "why": "δοκεῖ φιλίᾳ ὅμοιον = seems like friendship",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245a30",
+  "i": 861,
+  "w": "in the words of",
+  "rule": "R1",
+  "why": "ὥσπερ ἡ παροιμία φησίν = in the words of the proverb",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245a35",
+  "i": 952,
+  "w": "a separate self Therefore",
+  "rule": "R7",
+  "why": "εἶναι = to be, then ὥσπερ = as it were (earlier line); after it αὐτὸς διαιρετός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245b1",
+  "i": 1016,
+  "w": "reason is that it",
+  "rule": "R3",
+  "why": "1014 + round(1/11 × 17) = 1016",
+  "free": false,
+  "objection": {
+   "i": 1018,
+   "w": "that it is always",
+   "why": "R3's word falls inside \"the reason is\", the line before's αἴτιον; ὅτι = that"
+  }
+ },
+ {
+  "n": "1245b5",
+  "i": 1089,
+  "w": "and feast in common",
+  "rule": "R1",
+  "why": "καὶ συνευωχεῖσθαι = and feast in common",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245b10",
+  "i": 1152,
+  "w": "society then is right",
+  "rule": "R1",
+  "why": "δεῖ συζῆν = society is right; \"That\" is the line before's ὅτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245b15",
+  "i": 1230,
+  "w": "as to need a",
+  "rule": "R1",
+  "why": "οἷος δεῖσθαι = as to need",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245b20",
+  "i": 1295,
+  "w": "As to our seeking",
+  "rule": "R1",
+  "why": "καὶ τὸ ζητεῖν ἡμῖν = As to our seeking",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245b25",
+  "i": 1372,
+  "w": "to get many friends",
+  "rule": "R1",
+  "why": "κτήσασθαι = to get; two earlier words follow, a tie",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245b30",
+  "i": 1445,
+  "w": "the mother of Heracles",
+  "rule": "R1",
+  "why": "Ἡρακλῆ … ἡ μήτηρ = the mother of Heracles",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1245b35",
+  "i": 1513,
+  "w": "in hardships but of",
+  "rule": "R1",
+  "why": "χαλεπῶν = in hardships",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246a1",
+  "i": 1587,
+  "w": "own interest and choosing",
+  "rule": "R3",
+  "why": "1574 + round(9/17 × 25) = 1587",
+  "free": false,
+  "objection": {
+   "i": 1585,
+   "w": "studying their own interest",
+   "why": "R3's word falls inside a phrase; σκοποῦντες = studying opens the line"
+  }
+ },
+ {
+  "n": "1246a5",
+  "i": 1635,
+  "w": "But since the weight",
+  "rule": "R1",
+  "why": "ἐπεὶ δέ = But since",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246a10",
+  "i": 1708,
+  "w": "alone We have something",
+  "rule": "R2",
+  "why": "χωρίς = alone",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246a15",
+  "i": 1781,
+  "w": "avoid the sight of",
+  "rule": "R4",
+  "why": "ἢ ἐν φαύλῃ ἕξει comes after the rest of the line's English; 1765 + round(11/45 × 67)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246a20",
+  "i": 1851,
+  "w": "This also happens for",
+  "rule": "R1",
+  "why": "καὶ τοῦτο = This also",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246a25",
+  "i": 1926,
+  "w": "he had been happy",
+  "rule": "R1",
+  "why": "εὖ ἔπραττε = he had been happy",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246a26",
+  "i": 0,
+  "w": "Here one might raise",
+  "rule": "R1",
+  "why": "chapter's first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246a30",
+  "i": 52,
+  "w": "Both these uses are",
+  "rule": "R1",
+  "why": "ἄμφω = Both",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246a35",
+  "i": 139,
+  "w": "the hand as a",
+  "rule": "R2",
+  "why": "ταύτῃ ὡς ποδί = the hand as a foot",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246b1",
+  "i": 187,
+  "w": "clear that the virtues",
+  "rule": "R3",
+  "why": "180 + round(5/12 × 16) = 187",
+  "free": false,
+  "objection": {
+   "i": 188,
+   "w": "that the virtues are",
+   "why": "R3's word is the line before's φανερόν; ὅτι = that"
+  }
+ },
+ {
+  "n": "1246b5",
+  "i": 238,
+  "w": "something true it may",
+  "rule": "R1",
+  "why": "ἀληθές τι = something true",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246b10",
+  "i": 295,
+  "w": "how can there be",
+  "rule": "R1",
+  "why": "τίς = how can there be any, the earliest of πασῶν κυρίας τίς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246b15",
+  "i": 390,
+  "w": "it will twist him",
+  "rule": "R7",
+  "why": "ἐπιθυμία = appetite, then three earlier words (to be strong); after them στρέψει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246b20",
+  "i": 457,
+  "w": "vice occurring sometimes in",
+  "rule": "R1",
+  "why": "μοχθηρία ποτὲ ἐγγενομένη = vice occurring sometimes",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246b25",
+  "i": 531,
+  "w": "And therefore we shall",
+  "rule": "R1",
+  "why": "ὥστε = And therefore",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246b30",
+  "i": 594,
+  "w": "but virtue is rather",
+  "rule": "R1",
+  "why": "ἀλλὰ τὴν ἀρετήν = but virtue",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246b35",
+  "i": 664,
+  "w": "But when Socrates said",
+  "rule": "R1",
+  "why": "ἀλλ' ὅτι ἐπιστήμην ἔφη = But when Socrates said this of knowledge",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1246b37",
+  "i": 0,
+  "w": "But since not only",
+  "rule": "R1",
+  "why": "ἐπεὶ δ' οὐ μόνον = But since not only",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247a1",
+  "i": 24,
+  "w": "well-doing and the same",
+  "rule": "R3",
+  "why": "0 + round(20/47 × 57) = 24",
+  "free": false,
+  "objection": {
+   "i": 21,
+   "w": "good fortune produces well-doing",
+   "why": "R3's word falls inside the line's own opening phrase, τῆς εὐτυχίας ποιούσης εὐπραγίαν"
+  }
+ },
+ {
+  "n": "1247a5",
+  "i": 71,
+  "w": "in matters controlled by",
+  "rule": "R1",
+  "why": "ἐν οἷς ἡ τύχη κυρία = in matters controlled by fortune",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247a10",
+  "i": 133,
+  "w": "does nature rather make",
+  "rule": "R6",
+  "why": "φύσις … ποιεῖ = does nature make; clause opens at does",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247a15",
+  "i": 199,
+  "w": "could not say why",
+  "rule": "R1",
+  "why": "οὐκ ἂν ἔχοιεν εἰπεῖν = could not say",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247a20",
+  "i": 262,
+  "w": "owing to his silliness",
+  "rule": "R1",
+  "why": "δι' εὐήθειαν = owing to his silliness",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247a25",
+  "i": 334,
+  "w": "as a worse-built vessel",
+  "rule": "R1",
+  "why": "οἷον πλοῖον κακῶς νεναυπηγημένον = as a worse-built vessel",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247a30",
+  "i": 393,
+  "w": "to nature or intelligence",
+  "rule": "R1",
+  "why": "φύσει ἢ νόῳ = to nature or intelligence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247a35",
+  "i": 463,
+  "w": "the cause of his",
+  "rule": "R1",
+  "why": "εἶναι τὸ αἴτιον = the cause … is; earlier words (not the sort) do not outnumber the line's own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247b1",
+  "i": 548,
+  "w": "for those goods only",
+  "rule": "R3",
+  "why": "k=0, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247b5",
+  "i": 618,
+  "w": "we ought to say",
+  "rule": "R1",
+  "why": "φατέον = we ought to say, the earliest of the opening words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247b10",
+  "i": 686,
+  "w": "why should they not",
+  "rule": "R1",
+  "why": "(διὰ) τί οὐ = why should they not",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247b15",
+  "i": 766,
+  "w": "as Socrates said all",
+  "rule": "R1",
+  "why": "ὥσπερ ἔφη Σωκράτης stands before αἱ ἐπιστῆμαι in the English",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247b20",
+  "i": 830,
+  "w": "For if the impulse",
+  "rule": "R7",
+  "why": "αὗται = the latter, then πρότεραι = being the earlier (line before); after it εἰ γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247b25",
+  "i": 906,
+  "w": "such men are successful",
+  "rule": "R7",
+  "why": "ὅτε = at the time, then seven earlier words; after them οὗτοι κατορθώσουσι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247b30",
+  "i": 972,
+  "w": "and are due to",
+  "rule": "R1",
+  "why": "καὶ προελομένων = and are due to deliberate choice",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1247b35",
+  "i": 1053,
+  "w": "succeeded but the reasoning",
+  "rule": "R2",
+  "why": "κατώρθωσεν = succeeded",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a1",
+  "i": 1125,
+  "w": "appetite But surely the",
+  "rule": "R3",
+  "why": "1106 + round(13/14 × 20) = 1125",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a5",
+  "i": 1188,
+  "w": "But is it luck",
+  "rule": "R7",
+  "why": "εὐτυχίας = of luck, then six earlier words (must be something different from these); after them the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a10",
+  "i": 1250,
+  "w": "and this is contrary",
+  "rule": "R1",
+  "why": "τοῦτο δέ = and this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a15",
+  "i": 1331,
+  "w": "of anything but only",
+  "rule": "R7",
+  "why": "δείκνυσιν = show, then many earlier words; after them οὐθενός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a20",
+  "i": 1400,
+  "w": "nor does one think",
+  "rule": "R1",
+  "why": "οὐδ' ἐνόησε = nor does one think",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a25",
+  "i": 1469,
+  "w": "is this what is",
+  "rule": "R1",
+  "why": "τοῦτ' ἐστί = is this",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a30",
+  "i": 1542,
+  "w": "as I said a",
+  "rule": "R1",
+  "why": "ὃ οἱ πάλαι ἔλεγον = as I said a while ago",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a35",
+  "i": 1611,
+  "w": "of the prudent and",
+  "rule": "R1",
+  "why": "φρονίμων καὶ σοφῶν = of the prudent and wise",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248a40",
+  "i": 1688,
+  "w": "the dreamers of what",
+  "rule": "R2",
+  "why": "εὐθυόνειροι = the dreamers of what is true",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b1",
+  "i": 1703,
+  "w": "the reasoning-power is relaxed",
+  "rule": "R3",
+  "why": "1694 + round(6/9 × 13) = 1703",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b5",
+  "i": 1746,
+  "w": "men of this sort",
+  "rule": "R1",
+  "why": "οὗτος = men of this sort",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b8",
+  "i": 0,
+  "w": "About each virtue by",
+  "rule": "R1",
+  "why": "κατὰ μέρος περὶ ἑκάστης ἀρετῆς = About each virtue by itself",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b10",
+  "i": 17,
+  "w": "we must describe clearly",
+  "rule": "R1",
+  "why": "διαρθρωτέον = we must describe clearly, before the excellence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b15",
+  "i": 78,
+  "w": "but the most numerous",
+  "rule": "R4",
+  "why": "ἀναγκαῖον πάντα ἤ (if not all, must be) comes after most of the rest; 61 + round(11/24 × 36), half up",
+  "free": false,
+  "objection": {
+   "i": 79,
+   "w": "the most numerous and",
+   "why": "\"but\" is the line before's ἀλλά; τὰ πλεῖστα = the most numerous"
+  }
+ },
+ {
+  "n": "1248b20",
+  "i": 131,
+  "w": "existing all of them",
+  "rule": "R1",
+  "why": "ὄντα πάντα = existing all of them",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b25",
+  "i": 187,
+  "w": "These are good but",
+  "rule": "R6",
+  "why": "ἀγαθὰ μέν = These are good, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b30",
+  "i": 235,
+  "w": "but may be to",
+  "rule": "R7",
+  "why": "ἐστίν = are, then two earlier words (naturally good); after them ἐνδέχεται δέ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b35",
+  "i": 300,
+  "w": "those goods which are",
+  "rule": "R1",
+  "why": "ἀγαθῶν τὰ καλά = those goods which are noble",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1248b40",
+  "i": 367,
+  "w": "one should have virtue",
+  "rule": "R1",
+  "why": "τὴν ἀρετὴν δεῖν ἔχειν = one should have virtue",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249a1",
+  "i": 380,
+  "w": "and so such men",
+  "rule": "R3",
+  "why": "k=0, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249a5",
+  "i": 432,
+  "w": "by nature but good",
+  "rule": "R7",
+  "why": "ὄντα = is, then not noble (line before); after it φύσει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249a10",
+  "i": 501,
+  "w": "high birth and power",
+  "rule": "R2",
+  "why": "εὐγένεια δύναμις = high birth and power",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249a15",
+  "i": 571,
+  "w": "he ought to have",
+  "rule": "R1",
+  "why": "ἀρετὰς ἔχειν δεῖν = he ought to have the virtues",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249a20",
+  "i": 638,
+  "w": "will also live most",
+  "rule": "R1",
+  "why": "καὶ ἥδιστα ζήσει = will also live most pleasantly",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249a25",
+  "i": 712,
+  "w": "of what is naturally",
+  "rule": "R1",
+  "why": "τῶν φύσει ἀγαθῶν = of what is naturally good",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249b1",
+  "i": 727,
+  "w": "both of disposition and",
+  "rule": "R3",
+  "why": "705 + round(19/38 × 43) = 727, half up",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249b5",
+  "i": 765,
+  "w": "that the standard should",
+  "rule": "R7",
+  "why": "εἴπειεν = saying, then four earlier words (in regard to diet); after them ὡς",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249b10",
+  "i": 834,
+  "w": "is by nature composed",
+  "rule": "R1",
+  "why": "φύσει συνέστηκεν = is by nature composed",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249b15",
+  "i": 902,
+  "w": "issues its commands the",
+  "rule": "R2",
+  "why": "ἐπιτάττει = issues its commands",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249b20",
+  "i": 961,
+  "w": "or excess hinders one",
+  "rule": "R1",
+  "why": "ἢ δι' ὑπερβολήν = or excess",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "1249b25",
+  "i": 1012,
+  "w": "object of the absolute",
+  "rule": "R4",
+  "why": "τῶν ἁπλῶς ἀγαθῶν comes after ἔστω εἰρημένον = So much; 1002 + round(10/15 × 15)",
+  "free": false,
+  "objection": {
+   "i": 1013,
+   "w": "of the absolute goods",
+   "why": "R4's word is the line before's σκοπός, inside its phrase; τῶν ἁπλῶς ἀγαθῶν = of the absolute goods"
+  }
+ }
+]
