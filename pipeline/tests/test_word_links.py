@@ -1,0 +1,127 @@
+"""The word-link converter (aristotle_pipeline.word_links). The failing cases come first: each gate must
+say no to the fault it is there for, and must fail when it examined nothing."""
+import copy
+import json
+
+import pytest
+
+from aristotle_pipeline import word_links as wl
+
+
+def book(pieces, greek=None):
+    """Segments with one Greek line each; pieces[i] = [(chapter, text), ...] of segment i's Ostwald."""
+    greek = greek or [["Πᾶσα", "τέχνη"], ["καὶ", "πρᾶξις"]]
+    return {"segments": [
+        {"id": f"1:{col}", "column": col,
+         "greek": [{"n": 1, "text": " ".join(g), "tokens": [{"t": t, "o": 0, "k": ""} for t in g]}],
+         "third": [{"chapter": c, "text": t, "cont": False, "bekker": [{"n": 1, "offset": 0, "real": True}]} for c, t in p]}
+        for col, g, p in zip(("1094a", "1094b"), greek, pieces)]}
+
+
+BOOK = book([[("1", "Every art[^1.1] or craft,")], [("1", " and action.")]])
+#             0     1        2  3                       4   5
+SOURCE = {"v": 1, "work": "EN", "translation": "ostwald", "groups": [{
+    "book": 1, "chapters": ["1"], "by": "merged",
+    "greek": "1094a1.0=Πᾶσα 1094a1.1=τέχνη 1094b1.0=καὶ 1094b1.1=πρᾶξις",
+    "words": "".join(wl.word_hash(w) for w in ["Every", "art", "or", "craft", "and", "action"]),
+    "units": [[[0], [0], [], []], [[1], [1], [2, 3], []], [[2], [4], [], []], [[3], [5], [], [4]]]}]}
+
+
+def convert(b, source=SOURCE):
+    return wl.convert_book(source, 1, b, slot="third")
+
+
+def test_a_shifted_file_is_refused():
+    data, _ = convert(BOOK)
+    bad = copy.deepcopy(data)
+    for g in bad["groups"]:
+        for u in g["units"]:
+            for kind in u[1:]:
+                for w in kind:
+                    w[0] += 1
+    with pytest.raises(wl.WordLinkError, match="English"):
+        wl.verify(bad, BOOK, slot="third")
+
+
+def test_a_greek_word_the_book_lacks_is_refused():
+    data, _ = convert(BOOK)
+    for at, value in ((0, "1094a2"), (1, 7), (2, "ἄλλο")):
+        bad = copy.deepcopy(data)
+        bad["groups"][0]["units"][0][0][0][at] = value
+        with pytest.raises(wl.WordLinkError, match="Greek"):
+            wl.verify(bad, BOOK, slot="third")
+
+
+def test_a_wrong_word_count_is_refused():
+    data, _ = convert(BOOK)
+    data["groups"][0]["words"][0] += 1
+    with pytest.raises(wl.WordLinkError, match="count"):
+        wl.verify(data, BOOK, slot="third")
+
+
+def test_examining_nothing_is_a_failure():
+    data, _ = convert(BOOK)
+    with pytest.raises(wl.WordLinkError, match="nothing"):
+        wl.verify({**data, "groups": []}, BOOK, slot="third")
+    with pytest.raises(wl.WordLinkError, match="nothing"):
+        wl.convert_book({**SOURCE, "groups": []}, 1, BOOK, slot="third")
+
+
+def test_losing_many_links_is_a_failure():
+    with pytest.raises(wl.WordLinkError, match="kept"):
+        convert(book([[("1", "All skill and")], [("1", " practice.")]]))
+
+
+def test_a_gated_or_unknown_translation_is_refused():
+    for t in ("rackham", "ackrill", "irwin", "tredennick", "ross"):
+        with pytest.raises(wl.WordLinkError, match="not cleared"):
+            wl.convert_book({**SOURCE, "translation": t}, 1, BOOK, slot="third")
+
+
+def test_positions_and_words():
+    data, report = convert(BOOK)
+    [g] = data["groups"]
+    assert (g["chapters"], g["words"]) == (["1"], [6])
+    assert g["units"][1] == [[["1094a1", 1, "τέχνη"]], [[1, "art"]], [[2, "or"], [3, "craft"]], []]
+    assert (report["kept"], report["moved"], report["dropped"]) == (7, 0, 0)
+    assert wl.verify(data, BOOK, slot="third") == 7
+
+
+def test_positions_do_not_depend_on_where_the_columns_or_ticks_stand():
+    moved = book([[("1", "Every art[^1.1] or")], [("1", " craft, and action.")]])
+    moved["segments"][1]["third"][0]["bekker"] = [{"n": 5, "offset": 9, "real": False}]
+    assert convert(moved)[0] == convert(BOOK)[0]
+
+
+def test_a_changed_word_loses_only_its_own_links():
+    big = [[("1", "Every art[^1.1] or skill,")], [("1", " and so action.")]]
+    src = copy.deepcopy(SOURCE)
+    data, report = wl.convert_book(src, 1, book(big), slot="third", floor=0.5)
+    units = data["groups"][0]["units"]
+    assert units[1][2] == [[2, "or"]]                 # craft → skill: dropped
+    assert units[3][1] == [[6, "action"]]             # one word added before it: moved
+    assert (report["kept"], report["moved"], report["dropped"]) == (6, 1, 1)
+    assert wl.verify(data, book(big), slot="third") == 6
+
+
+def test_a_corrected_sigma_keeps_its_link():
+    b = book([[("1", "Every art[^1.1] or craft,")], [("1", " and action.")]], [["Πᾶσα", "τέχνη"], ["καὶ", "πρᾶξισ"]])
+    assert convert(b)[0]["groups"][0]["units"][3][0] == [["1094b1", 1, "πρᾶξισ"]]
+
+
+def test_joined_chapters_count_through():
+    """VI.1-2: the Greek and Ostwald divide them differently, so one group holds both."""
+    src = copy.deepcopy(SOURCE); src["groups"][0]["chapters"] = ["1", "2"]
+    data, _ = wl.convert_book(src, 1, book([[("1", "Every art[^1.1] or craft,")], [("2", "and action.")]]), slot="third")
+    assert data["groups"][0]["words"] == [4, 2]
+    assert data["groups"][0]["units"][3][1] == [[5, "action"]]
+
+
+def test_the_checked_in_ethics_source():
+    src = json.loads((wl.SOURCE_DIR / "EN" / "ostwald.json").read_text(encoding="utf-8"))
+    assert len(src["groups"]) == 115 and {g["book"] for g in src["groups"]} == set(range(1, 11))
+    assert [(g["book"], g["chapters"]) for g in src["groups"] if g["by"] == "john"] == [(1, ["3"]), (1, ["4"]), (1, ["5"])]
+    for g in src["groups"]:
+        n = len(g["greek"].split(" "))
+        assert sorted(t for u in g["units"] for t in u[0]) == list(range(n))
+        assert len(g["words"]) % 4 == 0 and set(g) == {"book", "chapters", "by", "greek", "words", "units"}
