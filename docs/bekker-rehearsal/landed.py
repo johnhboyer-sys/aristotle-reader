@@ -1,7 +1,7 @@
 """Where every English number stands in a built corpus, against the proposals and against another build.
 
 usage (repo root, after the build):
-  uv run --project pipeline python docs/bekker-rehearsal/landed.py BEFORE AFTER [--out changes.tsv] [--compare]
+  uv run --project pipeline python docs/bekker-rehearsal/landed.py BEFORE AFTER [--out unproposed.tsv] [--compare]
 BEFORE and AFTER are copies of build/dist (main's, and the one with the numbers in). AFTER is measured
 against sources/<dir>/anchors.yaml as it stands. Exits 1 if a number is missing, doubled, off its word or
 out of an order the manifest declares, if a translation's words are not the source's, or if it examined nothing.
@@ -163,7 +163,7 @@ def main():
         if r[4] == 'not proposed':
             print('   ', *r)
     if a.out:
-        Path(a.out).write_text('\n'.join(['work\tslot\tnumber\twhat\tproposed\tletters before, then\tnow\tstands at'] + ['\t'.join(r) for r in rows]) + '\n', encoding='utf-8')
+        Path(a.out).write_text('\n'.join(['work\tslot\tnumber\twhat\tproposed\tletters before, then\tnow\tstands at'] + ['\t'.join(r) for r in rows if r[4] == 'not proposed']) + '\n', encoding='utf-8')
     if not works or not (seen or a.compare):
         faults.append('examined nothing')
     print(f'{seen} numbers examined; {len(faults)} faults', *faults, sep='\n  ')

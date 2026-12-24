@@ -98,7 +98,7 @@ files:
     path: docs/english-sweep/bekker-audit-ga-ha/HA/anchors-proposed.yaml
     by_hand: { 620b10: "In marine creatures, also, one" }     # the first of the two copies was cut; the sentence starts the same
     moved_lines: [ { column: "511b", from: 1, to: 1, into: "511a" } ]     # HA/moved-lines.yaml
-  - { work: Prob, dir: prob-forster, branch: ga-ha, manifest: Prob.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Prob/anchors-proposed.yaml, replace: { 861a1: cut } }     # the English opens I.15 here, the Greek in 860b; the audit's file lacks the mark
+  - { work: Prob, dir: prob-forster, branch: ga-ha, manifest: Prob.yaml, slot: primary, path: docs/english-sweep/bekker-audit-last-works/Prob/anchors-proposed.yaml, replace: { 861a1: cut }, leave_out: ['915b35'] }     # the English opens I.15 here, the Greek in 860b; the audit's file lacks the mark
   - { work: APr, dir: apr-jenkinson, branch: wallace-gc-mete, manifest: APr.yaml, slot: primary, path: docs/english-sweep/bekker-audit-organon/APr/anchors-proposed.yaml }
   - { work: APo, dir: apo-mure, branch: wallace-gc-mete, manifest: APo.yaml, slot: primary, path: docs/english-sweep/bekker-audit-organon/APo/anchors-proposed.yaml }
   - { work: Int, dir: int-edghill, branch: wallace-gc-mete, manifest: Int-public.yaml, also_manifests: [Int.yaml], slot: primary, path: docs/english-sweep/bekker-audit-organon/Int/anchors-proposed.yaml }

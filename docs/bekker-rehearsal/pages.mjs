@@ -12,7 +12,7 @@ const shots = flags.includes('--shots');
 export const PLACES = [
   ['Meta', 7, '1029b', 5, 'moved lines, and VII.4 opens after them'],
   ['Pol', 4, '1300b', 25, 'a moved line in its column'],
-  ['Pol', 5, '1315a', 1, 'a line moved into the column before; Jowett beside Ellis', ['english', 'ross']],
+  ['Pol', 5, '1315a', 1, 'a line moved into the column before; Jowett beside Ellis', ['jowett', 'ellis']],
   ['Phys', 5, '227a', 7, 'Greek and English both move it, across a column'],
   ['Phys', 7, '243a', 15, 'Greek printed out of order; the site had no number'],
   ['Poet', 1, '1456a', 10, 'moved into 1455b'],
@@ -24,7 +24,7 @@ export const PLACES = [
   ['EN', 6, '1139a', 20, 'after VI.2 opens; Ostwald beside Peters', ['ostwald', 'peters']],
   ['DA', 2, '424b', 1, 'Smith beside Wallace, now with his own column starts', ['smith', 'wallace']],
   ['Prob', 1, '861a', 1, 'I.15 opens on the column start'],
-  ['Rhet', 2, '1377b', 20, 'book II opens in mid column; Freese beside Roberts', ['english', 'roberts']],
+  ['Rhet', 2, '1377b', 20, 'book II opens in mid column; Freese beside Roberts', ['freese', 'roberts']],
 ];
 const browser = await chromium.launch();
 const jobs = [];
@@ -40,12 +40,9 @@ async function run(j) {
   const p = await ctx.newPage();
   p.on('pageerror', e => errors.push(String(e)));
   const view = j.view === 'compare' ? 'english' : j.view;
-  await p.goto(`${base}/${j.work}/book/${j.book}/?loc=${j.col}:${j.line}&view=${view}`, { waitUntil: 'load' });
-  if (j.view === 'compare') {
-    const ids = await p.evaluate(() => [...document.querySelectorAll('select option, [data-trans]')].map(o => o.value ?? o.dataset.trans));
-    j.ids = [...new Set(ids)];
-    await p.goto(`${base}/${j.work}/book/${j.book}/?loc=${j.col}:${j.line}&view=both&trans=compare`, { waitUntil: 'load' });
-  }
+  if (j.pair) await ctx.addInitScript(([w, l, r]) => { localStorage.setItem(`reader-cmpl-${w}`, l); localStorage.setItem(`reader-cmpr-${w}`, r); }, [j.work, ...j.pair]);
+  const trans = j.view === 'compare' ? '&trans=compare' : j.pair ? `&trans=${j.pair[1]}` : '';
+  await p.goto(`${base}/${j.work}/book/${j.book}/?view=${view}${view === 'greek' ? '' : trans}&loc=${j.col}:${j.line}`, { waitUntil: 'load' });
   await p.waitForTimeout(1200);
   const r = await p.evaluate(({ col, line }) => {
     const seen = e => { const s = getComputedStyle(e), b = e.getBoundingClientRect(); return b.width > 0 && b.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05; };
@@ -69,7 +66,7 @@ async function run(j) {
   }, j);
   const name = `${j.work}-${j.col}${j.line}-${j.view}-${j.width}`;
   if (shots) await p.screenshot({ path: `${out}/${name}.jpg`, type: 'jpeg', quality: 70 });
-  rows.push({ name, why: j.why, ...r, errors, ids: j.ids });
+  rows.push({ name, why: j.why, ...r, errors });
   await ctx.close();
 }
 const todo = [...jobs];
