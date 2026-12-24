@@ -12,3 +12,7 @@ Nothing here has been changed.
 | 456b1, 686b1 | Column starts with no number in the live file and no entry in the anchors. |
 | 442b30, 447a30, 447b30, 452a30, 452b30, 668b35 | Greek lines with no number in the live file. |
 | IA 704b | Our Greek for 704b begins at line 4. 704b4 is treated as the column's first line. |
+
+**What the PA III.10/11 fault costs.** 673b1 opens column 673b, and the build opens a column only inside the chapter where the Greek has it. Its English is in Ogle's chapter 10 ("it is of this,
+solidified and coagulated", word 945), so the proposed file holds the number at the second word of chapter 11, the first place the build accepts, 35 words late, and a lone "The" is left in 673a. Better to mend the break first. The other numbers at such edges build as proposed. Mending the chapter break (moving "The purposes, then, for which the
+viscera severally exist … differ from other parts." to the head of chapter 11) would let 673b1 stand on its own words.

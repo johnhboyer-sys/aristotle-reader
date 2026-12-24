@@ -38,7 +38,8 @@ later reading contradicts it. Otherwise it needs three readings within two words
 | three or more within two words, against others | 93 |
 | a column start where the readers' word stands over R3 | 138 |
 | a chapter's first line, on the chapter's first word (a convention, not a reading) | 124 |
-| at a chapter's edge, where the Greek and the English divide differently | 9 |
+| at a chapter's edge, where the Greek and the English divide differently | 8 |
+| 673b1, held where the build accepts it | 1 |
 | open | 5 |
 
 - 84 numbers had rested on a deciding reader with at least one blind reader against. One or two more blind readings were added. **16 of them moved** by more than two words.
@@ -86,7 +87,8 @@ counted every stop, so this favours that way and does not decide it. `script` an
 ## Checks on the whole set
 
 None missing or doubled; order never runs back; each in its chapter and column, but for five put in the neighbouring chapter on purpose; every phrase found once in its work, except 684b5
-("concerning Animals."), which is too near its chapter's end and is found once in its chapter. A build with the proposed files has not been made.
+("concerning Animals."), which is too near its chapter's end and is found once in its chapter. `trial.py` puts the proposed files through the real text stage (claude/ross-moved-lines, with `anchor_cuts: true`): all ten works run, every number comes out real,
+on its phrase and in its own column, none runs back, and no letter of the English changes. 673b1 is held off its true word for this (`DATA-FAULTS.md`). A full site build has not been made.
 
 ## Files
 

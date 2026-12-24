@@ -97,7 +97,7 @@ for wk in dict.fromkeys(r['work'] for r in rows):
             if len(hits) == 1 or m >= len(w): break
         if len(hits) > 1 and m >= len(w) and [h for h in hits if h[0] == k] == [(k, o)]: print(f"  {r['n']}: too near the chapter's end for a phrase found once in the work: “{at}” (once in its chapter; the build looks only in the number's own column)")
         elif hits != [(k, o)]: fault(f"{r['n']}: its phrase stands at {hits}, wanted {(k, o)}")
-        r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
+        r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['top'] and not re.search(r'[ab]1$', r['n']) else ''))      # a column whose Greek opens below line 1
     (HERE / 'proposed' / f'{SRC[wk]}.yaml').write_text(f'# PROPOSED places for the English Bekker numbers of {wk}. Nothing reads this file.\n' + ''.join(out), encoding='utf-8')
 json.dump(rows, open(HERE / 'result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 def tell(R, name):

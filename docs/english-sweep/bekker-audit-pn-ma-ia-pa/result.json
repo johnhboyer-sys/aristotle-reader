@@ -55142,37 +55142,40 @@
 {
 "n": "673b1",
 "work": "PA",
-"chapter": "PA.3.10",
+"chapter": "PA.3.11",
 "greek_chapter": "PA.3.11",
-"i": 944,
+"i": 1,
 "rule": "R3",
-"how": "chapter edge",
-"why": "930 + round(8/18 × 30)",
-"rules_word": 944,
+"how": "by hand",
+"why": "held at the second word of chapter 11 (the first the build accepts): its English (it is of this, solidified and coagulated) stands in Ogle's chapter 10, word 945, and the build can only open a column inside the chapter where the Greek column opens. It moves there if the chapter break is mended.",
+"rules_word": 1,
 "readers_better": null,
 "better_votes": 0,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
-"edge 0": 944,
-"edge 1": 944
+"a": 0,
+"b": 0
 },
 "own": {
-"edge 0": 943,
-"edge 1": 943
+"a": 0,
+"b": 0
 },
-"unsure": [],
+"unsure": [
+"a",
+"b"
+],
 "script": null,
 "script_rule": null,
 "script_full_stops": null,
-"now": 1006,
+"now": 27,
 "now_chapter": "PA.3.11",
 "top": true,
 "closing": 0,
 "greek": "ἐξ ἧς συνισταμένης καὶ πηγνυμένης γίνεσθαι τὸ",
-"words": "and it is of this solidified",
+"words": "viscera are enclosed each in a",
 "sent": [],
-"at": "and it is of this, solidified and coagulated,"
+"at": "viscera are enclosed each in a membrane. For"
 },
 {
 "n": "673b5",
