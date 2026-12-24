@@ -21,6 +21,9 @@ from pathlib import Path
 from lxml import etree
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+from aristotle_pipeline.sigma import sigma_forms  # noqa: E402  (a letter's shape, no part of the loader)
+
 EXPORT = ROOT / "build" / "export" / "Diogenes-Resources" / "xml" / "tlg" / "tlg0086003.xml"
 OUT = ROOT / "sources" / "athpol-greek-starts.yaml"
 WORDS = 3
@@ -50,7 +53,7 @@ def starts(secs) -> dict[str, str]:
         words = " ".join(lines).split()
         if prev_hyphen:
             words = words[1:]
-        got[f"{chap}a{sec}"] = " ".join(words[:WORDS])
+        got[f"{chap}a{sec}"] = " ".join(sigma_forms(" ".join(words)).split()[:WORDS])
         prev_hyphen = bool(lines) and lines[-1].endswith(("-", "-]"))
     return got
 
