@@ -1,0 +1,154 @@
+{
+ "title": "Bekker ticks — short natural works, Parts of Animals",
+ "search": "A ruling page of Greek lines from Aristotle's short natural works and the Parts of Animals, each with its English and two marks, A and B, for where the line could begin. The reader picks one or taps another word.",
+ "lead": "Each group is one question about the rules. Tap A, B or another word. Tap a Greek word for its parse and definition.",
+ "groups": [
+  {
+   "head": "R4: how far along, or the line’s own words",
+   "text": "The line’s first words come late in the English. A counts how far along the Greek sentence the line starts (R4). B is where the line’s own words start. The readers prefer another word to A on 17 of 70 lines; these five differ most.",
+   "cards": [
+    [
+     "663a5",
+     207,
+     220
+    ],
+    [
+     "448a15",
+     1164,
+     1152
+    ],
+    [
+     "472b25",
+     279,
+     289
+    ],
+    [
+     "691b30",
+     1196,
+     1208
+    ],
+    [
+     "671a30",
+     60,
+     73
+    ]
+   ]
+  },
+  {
+   "head": "R5: three or four words left over",
+   "text": "The line opens with the last three or four words of a sentence. A counts how far along (R5). B is the next clause, as R5 already does for one or two words. The readers prefer another word to A on 9 of 12 lines.",
+   "cards": [
+    [
+     "662b30",
+     74,
+     81
+    ],
+    [
+     "666a25",
+     1057,
+     1063
+    ],
+    [
+     "674b5",
+     446,
+     450
+    ]
+   ]
+  },
+  {
+   "head": "R7: do words the translator adds count?",
+   "text": "A leaves them out of R7’s count. B counts them. This decides about 20 lines, most by three to six words.",
+   "cards": [
+    [
+     "456b15",
+     286,
+     270
+    ],
+    [
+     "462a25",
+     1444,
+     1432
+    ],
+    [
+     "448b5",
+     1554,
+     1562
+    ]
+   ]
+  },
+  {
+   "head": "R6: a comma after the opening words",
+   "text": "A starts after the comma, since R6 counts every comma as the start of a clause. B starts at the opening words. This decides 12 lines.",
+   "cards": [
+    [
+     "702b35",
+     303,
+     297
+    ],
+    [
+     "446a15",
+     745,
+     740
+    ],
+    [
+     "442b10",
+     1641,
+     1637
+    ]
+   ]
+  },
+  {
+   "head": "R7: may it cross a full stop, dash or bracket?",
+   "text": "A is the line’s first word, where R7 stops. B passes over the earlier lines’ English to the rest of this line.",
+   "cards": [
+    [
+     "706b25",
+     104,
+     123
+    ],
+    [
+     "711b15",
+     419,
+     437
+    ],
+    [
+     "703a5",
+     9,
+     17
+    ]
+   ]
+  },
+  {
+   "head": "R7: a long run of the line’s own words first",
+   "text": "A moves the number past ten of this line’s own words, because more of the earlier line’s follow. B stays with the line’s own.",
+   "cards": [
+    [
+     "641b25",
+     3275,
+     3249
+    ]
+   ]
+  },
+  {
+   "head": "Not settled",
+   "text": "Six readings split three and three on each of these.",
+   "cards": [
+    [
+     "439a5",
+     1644,
+     1659
+    ],
+    [
+     "641a5",
+     2262,
+     2267
+    ],
+    [
+     "687a20",
+     1376,
+     1381
+    ]
+   ]
+  }
+ ]
+}

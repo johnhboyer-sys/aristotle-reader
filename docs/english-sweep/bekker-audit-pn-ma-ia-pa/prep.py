@@ -79,6 +79,8 @@ for wk, b in WORKS:
                     row['rules' + suf], row['by' + suf] = place(dict(bekker=ln, work=wk, label=wk, win=win, old=q0['pos'], new=q1['pos'], cur=None, flag=q1.get('flag') or [], first=int(m[1]) == 1 or ln in tops)); row['links'] = q0['pos']
             # how many words (postpositives left out) of the line close the sentence before it: R5's one-or-two and three-or-four
             END = END_ALL; ch5 = closing_chunk(dict(bekker=ln, work=wk, win=win)); row['closing'] = sum(1 for g, w in ch5 if norm(w) not in POST) if ch5 else 0
+            # the line's first linked word stands well after the line's own earliest English
+            own_ = [min(x) for g, w in toks[ln] if norm(w) not in POST for x in [tokw.get(g)] if x]; row['late'] = bool(own_) and own_[0] - min(own_) >= 4 and sum(y < own_[0] for y in own_) >= 2
             row['greek'] = r['lines'][ln]; mine.append(row)
         sent = {}
         for nm, E in (('all', END_ALL), ('fs', END_FS)):

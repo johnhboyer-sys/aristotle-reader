@@ -3,7 +3,8 @@ COUNT settled numbers at random from WORKS (Sens,Mem or PA); no option shown, an
 Chapter openings are left out: a convention fixes them, not a reading.
 python3 -I sample.py OUT READ NAME open 0   one more blind reading: the numbers settle.py leaves open, in the same form (NAME x1-..., x2-...)"""
 import json, os, random, sys
-O, D, NM, WK, N = sys.argv[1:6]; H = os.path.dirname(os.path.abspath(__file__)); R = json.load(open(f'{H}/result.json')); C = json.load(open(f'{O}/chapters.json')); g = random.Random('20261224' + NM); WK = WK.split(',')
+O, D, NM, WK, N = sys.argv[1:6]; H = os.path.dirname(os.path.abspath(__file__)); R = json.load(open(os.environ.get('RESULT') or f'{H}/result.json'));      # RESULT: the places as they stood before the check
+C = json.load(open(f'{O}/chapters.json')); g = random.Random('20261224' + NM); WK = WK.split(',')
 f = f'{D}/packets/{NM}'
 if '--score' in sys.argv:
     want = json.load(open(f + '.json'))['want']; Y = {x['n']: x for x in json.load(open(sys.argv[-1]))}; pick = [r for r in R if r['n'] in want]

@@ -19,7 +19,7 @@ def answers(pat):
     for f in sorted(glob.glob(f'{D}/{pat}')): out.update({x['n']: x for x in json.load(open(f))})
     return out
 # the readings after the third: r7-* (R7 counted out), s-* (the end check, a blind reading like the rest), x1-*, x2-* (one more blind reading each, for what is not yet carried)
-MORE = {'recount': answers('c/r7-*.json'), 'end check': answers('c/s-*.json'), 'extra 1': answers('c/x1-[0-9]*.json'), 'extra 2': answers('c/x2-[0-9]*.json'), 'extra 3': answers('c/x3-*.json')}
+MORE = {'recount': answers('c/r7-*.json'), 'end check': answers('c/s-*.json'), 'extra 1': answers('c/x1-[0-9]*.json'), 'extra 2': answers('c/x2-[0-9]*.json'), 'extra 3': answers('c/x3-*.json'), 'end check, other model': answers('d/s-*.json'), 'late words': answers('c/m1-*.json'), 'late words 2': answers('c/m2-*.json')}
 EDGES = [answers('c/t-chap-1.json'), answers('c/x1-chap.json'), answers('c/x2-chap.json')]; ECH = json.load(open(f'{D}/packets/t-chap-1.json'))['chapter'] if EDGES[0] else {}
 near = lambda V, w: [k for k, v in V.items() if abs(v['w'] - w) <= 2]
 def carry(V, script):
@@ -38,7 +38,10 @@ for n, t in T.items():
     def put(who, q):
         if q: v = word(q); V[who] = dict(w=v['i'], rule=q['rule'], why=v.get('why') or q['why'], own=q['i'], sure=q.get('settled', True) and not q.get('free'), other=(q.get('better') or q.get('objection') or {}).get('i'))
     put('a', a); put('b', b); put('third', y)
-    for who, A_ in MORE.items(): put(who, A_.get(n))
+    for who, A_ in MORE.items():
+        q = A_.get(n)      # both blind readers' better word stands by John's setting; a later reader who gives R3's own word and no better one says nothing against it
+        if R3over and q and not (q.get('objection') or q.get('better')) and abs(oa['i'] - ob['i']) <= 2: continue
+        put(who, q)
     if n in LATER: i, rule, why = LATER[n][:3]; k = LATER[n][3] if len(LATER[n]) > 3 else k; how = 'by hand'
     elif n in ECH:
         p, q_ = ECH[n].split('+'); V = {f'edge {z}': dict(w=(e['better']['i'] if e.get('better') and n in ('673b1', '664a12') else e['i']), rule=e['rule'], why=e['why'], own=e['i'], sure=e['settled'], other=None) for z, E in enumerate(EDGES) for e in [E.get(n)] if e}; m = len(C[p]['words'])
@@ -46,7 +49,8 @@ for n, t in T.items():
     elif opening: i, rule, how = 0, a['rule'], 'chapter opening'; why = 'the line opens the chapter'
     else:
         two = abs(V['a']['w'] - V['b']['w']) <= 2 and not (t['rules'] is None and not y); w0 = t['rules'] if t['rules'] in (V['a']['w'], V['b']['w']) else V['a']['w']; rest = [v for who, v in V.items() if who not in 'ab']
-        if two and all(min(abs(v['w'] - V['a']['w']), abs(v['w'] - V['b']['w'])) <= 2 for v in rest): i, how = w0, 'two agree' if not rest else 'all agree'
+        if R3over and abs(oa['i'] - ob['i']) <= 2: i, how = w0, 'two agree' if not rest else 'all agree' if all(abs(v['w'] - w0) <= 2 for v in rest) else 'two agree, a later reader apart'
+        elif two and all(min(abs(v['w'] - V['a']['w']), abs(v['w'] - V['b']['w'])) <= 2 for v in rest): i, how = w0, 'two agree' if not rest else 'all agree'
         else: w = carry(V, t['rules']); i, how = (w, 'three or more') if w is not None else ((y and V['third']['w']) if y else w0, 'open')
         if R3over and how != 'open': how += ', over R3'
         q = next((v for v in V.values() if v['w'] == i), V['a']); rule, why = q['rule'], q['why']

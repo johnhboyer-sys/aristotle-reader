@@ -86,12 +86,14 @@
 "readings": {
 "a": 116,
 "b": 116,
-"end check": 116
+"end check": 116,
+"end check, other model": 116
 },
 "own": {
 "a": 116,
 "b": 116,
-"end check": 116
+"end check": 116,
+"end check, other model": 116
 },
 "unsure": [],
 "script": 116,
@@ -235,14 +237,16 @@
 "b": 316,
 "third": 316,
 "recount": 316,
-"end check": 309
+"end check": 309,
+"end check, other model": 316
 },
 "own": {
 "a": 312,
 "b": 316,
 "third": 316,
 "recount": 316,
-"end check": 309
+"end check": 309,
+"end check, other model": 316
 },
 "unsure": [],
 "script": 316,
@@ -563,13 +567,15 @@
 "a": 39,
 "b": 39,
 "recount": 39,
-"end check": 39
+"end check": 39,
+"end check, other model": 39
 },
 "own": {
 "a": 39,
 "b": 39,
 "recount": 39,
-"end check": 39
+"end check": 39,
+"end check, other model": 39
 },
 "unsure": [],
 "script": 39,
@@ -779,13 +785,15 @@
 "a": 461,
 "b": 461,
 "third": 461,
-"end check": 461
+"end check": 461,
+"end check, other model": 461
 },
 "own": {
 "a": 461,
 "b": 461,
 "third": 461,
-"end check": 461
+"end check": 461,
+"end check, other model": 461
 },
 "unsure": [],
 "script": 465,
@@ -848,24 +856,28 @@
 "greek_chapter": "Sens.1.2",
 "i": 607,
 "rule": "R5",
-"how": "open",
+"how": "three or more",
 "why": "three words close the sentence, eight of b24's words stand after \"vision\" (597); 10/13 of words 590 to 611",
 "rules_word": 607,
 "readers_better": 612,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 597,
 "b": 607,
 "third": 607,
-"extra 1": 612
+"extra 1": 612,
+"extra 2": 607,
+"extra 3": 607
 },
 "own": {
 "a": 597,
 "b": 607,
 "third": 607,
-"extra 1": 612
+"extra 1": 612,
+"extra 2": 607,
+"extra 3": 607
 },
 "unsure": [],
 "script": 605,
@@ -1087,12 +1099,14 @@
 "readings": {
 "a": 972,
 "b": 972,
-"end check": 972
+"end check": 972,
+"end check, other model": 972
 },
 "own": {
 "a": 972,
 "b": 972,
-"end check": 972
+"end check": 972,
+"end check, other model": 972
 },
 "unsure": [],
 "script": 972,
@@ -1159,12 +1173,14 @@
 "readings": {
 "a": 1129,
 "b": 1129,
-"end check": 1129
+"end check": 1129,
+"end check, other model": 1129
 },
 "own": {
 "a": 1129,
 "b": 1129,
-"end check": 1129
+"end check": 1129,
+"end check, other model": 1129
 },
 "unsure": [],
 "script": 1129,
@@ -1231,12 +1247,14 @@
 "readings": {
 "a": 1193,
 "b": 1193,
-"end check": 1193
+"end check": 1193,
+"end check, other model": 1193
 },
 "own": {
 "a": 1193,
 "b": 1193,
-"end check": 1193
+"end check": 1193,
+"end check, other model": 1193
 },
 "unsure": [],
 "script": 1193,
@@ -1483,13 +1501,17 @@
 "a": 1644,
 "b": 1644,
 "third": 1659,
-"extra 1": 1659
+"extra 1": 1659,
+"extra 2": 1644,
+"extra 3": 1659
 },
 "own": {
 "a": 1644,
 "b": 1644,
 "third": 1659,
-"extra 1": 1659
+"extra 1": 1659,
+"extra 2": 1644,
+"extra 3": 1659
 },
 "unsure": [],
 "script": 1655,
@@ -1671,12 +1693,14 @@
 "readings": {
 "a": 271,
 "b": 271,
-"end check": 271
+"end check": 271,
+"end check, other model": 271
 },
 "own": {
 "a": 271,
 "b": 271,
-"end check": 271
+"end check": 271,
+"end check, other model": 271
 },
 "unsure": [],
 "script": 271,
@@ -1782,12 +1806,14 @@
 "readings": {
 "a": 492,
 "b": 492,
-"end check": 492
+"end check": 492,
+"end check, other model": 492
 },
 "own": {
 "a": 492,
 "b": 492,
-"end check": 492
+"end check": 492,
+"end check, other model": 492
 },
 "unsure": [],
 "script": 492,
@@ -1998,18 +2024,20 @@
 "why": "τὸ ἁλουργὸν = purple; the fraction falls inside the list",
 "rules_word": 959,
 "readers_better": 956,
-"better_votes": 3,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 956,
 "b": 956,
-"end check": 956
+"end check": 956,
+"end check, other model": 956
 },
 "own": {
 "a": 959,
 "b": 959,
-"end check": 959
+"end check": 959,
+"end check, other model": 957
 },
 "unsure": [],
 "script": 959,
@@ -2078,14 +2106,16 @@
 "b": 1104,
 "third": 1104,
 "recount": 1104,
-"end check": 1104
+"end check": 1104,
+"end check, other model": 1095
 },
 "own": {
 "a": 1095,
 "b": 1104,
 "third": 1104,
 "recount": 1104,
-"end check": 1104
+"end check": 1104,
+"end check, other model": 1095
 },
 "unsure": [],
 "script": 1104,
@@ -2790,7 +2820,7 @@
 "greek_chapter": "Sens.1.4",
 "i": 586,
 "rule": "R3",
-"how": "all agree, over R3",
+"how": "two agree, over R3",
 "why": "'evidently' is φαίνονται of the line before; ὑπάρχοντες = exist",
 "rules_word": 585,
 "readers_better": 586,
@@ -2799,13 +2829,11 @@
 "sentence_opener": null,
 "readings": {
 "a": 586,
-"b": 586,
-"end check": 585
+"b": 586
 },
 "own": {
 "a": 585,
-"b": 585,
-"end check": 585
+"b": 585
 },
 "unsure": [],
 "script": 585,
@@ -2837,12 +2865,14 @@
 "readings": {
 "a": 633,
 "b": 633,
-"end check": 633
+"end check": 633,
+"end check, other model": 633
 },
 "own": {
 "a": 633,
 "b": 633,
-"end check": 633
+"end check": 633,
+"end check, other model": 633
 },
 "unsure": [],
 "script": 633,
@@ -3452,13 +3482,15 @@
 "a": 1781,
 "b": 1781,
 "recount": 1781,
-"end check": 1781
+"end check": 1781,
+"end check, other model": 1781
 },
 "own": {
 "a": 1781,
 "b": 1781,
 "recount": 1781,
-"end check": 1781
+"end check": 1781,
+"end check, other model": 1781
 },
 "unsure": [],
 "script": 1781,
@@ -4177,12 +4209,14 @@
 "readings": {
 "a": 1119,
 "b": 1119,
-"end check": 1119
+"end check": 1119,
+"end check, other model": 1119
 },
 "own": {
 "a": 1119,
 "b": 1119,
-"end check": 1119
+"end check": 1119,
+"end check, other model": 1119
 },
 "unsure": [],
 "script": 1119,
@@ -4319,12 +4353,14 @@
 "readings": {
 "a": 1376,
 "b": 1376,
-"end check": 1376
+"end check": 1376,
+"end check, other model": 1376
 },
 "own": {
 "a": 1376,
 "b": 1376,
-"end check": 1376
+"end check": 1376,
+"end check, other model": 1376
 },
 "unsure": [],
 "script": 1376,
@@ -4538,13 +4574,15 @@
 "a": 1773,
 "b": 1773,
 "recount": 1773,
-"end check": 1773
+"end check": 1773,
+"end check, other model": 1773
 },
 "own": {
 "a": 1773,
 "b": 1773,
 "recount": 1773,
-"end check": 1773
+"end check": 1773,
+"end check, other model": 1773
 },
 "unsure": [],
 "script": 1773,
@@ -4647,13 +4685,15 @@
 "a": 1962,
 "b": 1962,
 "third": 1962,
-"end check": 1962
+"end check": 1962,
+"end check, other model": 1962
 },
 "own": {
 "a": 1962,
 "b": 1962,
 "third": 1962,
-"end check": 1962
+"end check": 1962,
+"end check, other model": 1962
 },
 "unsure": [],
 "script": 1969,
@@ -4761,12 +4801,14 @@
 "readings": {
 "a": 2188,
 "b": 2188,
-"end check": 2188
+"end check": 2188,
+"end check, other model": 2188
 },
 "own": {
 "a": 2188,
 "b": 2188,
-"end check": 2188
+"end check": 2188,
+"end check, other model": 2188
 },
 "unsure": [],
 "script": 2188,
@@ -5224,12 +5266,14 @@
 "readings": {
 "a": 635,
 "b": 635,
-"end check": 635
+"end check": 635,
+"end check, other model": 635
 },
 "own": {
 "a": 635,
 "b": 635,
-"end check": 635
+"end check": 635,
+"end check, other model": 635
 },
 "unsure": [],
 "script": 635,
@@ -5557,12 +5601,14 @@
 "readings": {
 "a": 1413,
 "b": 1413,
-"end check": 1413
+"end check": 1413,
+"end check, other model": 1413
 },
 "own": {
 "a": 1413,
 "b": 1413,
-"end check": 1413
+"end check": 1413,
+"end check, other model": 1413
 },
 "unsure": [],
 "script": 1414,
@@ -6028,12 +6074,14 @@
 "readings": {
 "a": 517,
 "b": 517,
-"end check": 517
+"end check": 517,
+"end check, other model": 517
 },
 "own": {
 "a": 517,
 "b": 517,
-"end check": 517
+"end check": 517,
+"end check, other model": 517
 },
 "unsure": [],
 "script": 517,
@@ -6246,14 +6294,16 @@
 "b": 980,
 "third": 980,
 "recount": 980,
-"end check": 980
+"end check": 980,
+"end check, other model": 980
 },
 "own": {
 "a": 980,
 "b": 980,
 "third": 980,
 "recount": 980,
-"end check": 980
+"end check": 980,
+"end check, other model": 980
 },
 "unsure": [],
 "script": 976,
@@ -6399,13 +6449,15 @@
 "a": 1348,
 "b": 1348,
 "recount": 1348,
-"end check": 1348
+"end check": 1348,
+"end check, other model": 1348
 },
 "own": {
 "a": 1348,
 "b": 1348,
 "recount": 1348,
-"end check": 1348
+"end check": 1348,
+"end check, other model": 1348
 },
 "unsure": [],
 "script": 1348,
@@ -6437,12 +6489,14 @@
 "readings": {
 "a": 1441,
 "b": 1441,
-"end check": 1441
+"end check": 1441,
+"end check, other model": 1441
 },
 "own": {
 "a": 1441,
 "b": 1441,
-"end check": 1441
+"end check": 1441,
+"end check, other model": 1441
 },
 "unsure": [],
 "script": 1441,
@@ -6464,9 +6518,9 @@
 "greek_chapter": "Sens.1.7",
 "i": 1474,
 "rule": "R3",
-"how": "all agree, over R3",
+"how": "two agree, a later reader apart, over R3",
 "why": "R3's word is in the English of 448b2-3 (εἴπερ ἔστι τι μέγεθος); οὔτε χρόνος οὔτε πρᾶγμα starts here",
-"rules_word": 1455,
+"rules_word": 1457,
 "readers_better": 1474,
 "better_votes": 4,
 "over_r3": true,
@@ -6475,13 +6529,15 @@
 "a": 1474,
 "b": 1474,
 "third": 1474,
-"end check": 1474
+"end check": 1474,
+"end check, other model": 1470
 },
 "own": {
 "a": 1455,
 "b": 1455,
 "third": 1457,
-"end check": 1457
+"end check": 1457,
+"end check, other model": 1457
 },
 "unsure": [],
 "script": 1457,
@@ -6730,7 +6786,7 @@
 "why": "φαίη and διαφόρους of this line begin here; R3's word splits the clause",
 "rules_word": 2228,
 "readers_better": 2225,
-"better_votes": 3,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
@@ -6738,14 +6794,16 @@
 "b": 2236,
 "third": 2236,
 "end check": 2224,
-"extra 1": 2224
+"extra 1": 2224,
+"end check, other model": 2224
 },
 "own": {
 "a": 2228,
 "b": 2228,
 "third": 2228,
 "end check": 2228,
-"extra 1": 2228
+"extra 1": 2228,
+"end check, other model": 2228
 },
 "unsure": [],
 "script": 2228,
@@ -7396,12 +7454,14 @@
 "readings": {
 "a": 706,
 "b": 706,
-"end check": 706
+"end check": 706,
+"end check, other model": 706
 },
 "own": {
 "a": 706,
 "b": 706,
-"end check": 706
+"end check": 706,
+"end check, other model": 706
 },
 "unsure": [],
 "script": 706,
@@ -7789,24 +7849,28 @@
 "greek_chapter": "Mem.1.1",
 "i": 1568,
 "rule": "R3",
-"how": "open",
+"how": "three or more, over R3",
 "why": "1575 falls inside the translator's added clause; after 'a painted figure' (line before) 'so in the case of memory' opens this line's half of the comparison",
 "rules_word": 1575,
 "readers_better": 1568,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 1568,
 "b": 1580,
 "third": 1568,
-"extra 1": 1580
+"extra 1": 1580,
+"extra 2": 1568,
+"extra 3": 1568
 },
 "own": {
 "a": 1575,
 "b": 1575,
 "third": 1575,
-"extra 1": 1575
+"extra 1": 1575,
+"extra 2": 1575,
+"extra 3": 1575
 },
 "unsure": [],
 "script": 1575,
@@ -8486,12 +8550,14 @@
 "readings": {
 "a": 1311,
 "b": 1311,
-"end check": 1309
+"end check": 1309,
+"end check, other model": 1311
 },
 "own": {
 "a": 1311,
 "b": 1311,
-"end check": 1309
+"end check": 1309,
+"end check, other model": 1311
 },
 "unsure": [],
 "script": 1312,
@@ -8710,12 +8776,14 @@
 "readings": {
 "a": 1871,
 "b": 1871,
-"end check": 1871
+"end check": 1871,
+"end check, other model": 1871
 },
 "own": {
 "a": 1871,
 "b": 1871,
-"end check": 1871
+"end check": 1871,
+"end check, other model": 1871
 },
 "unsure": [],
 "script": 1870,
@@ -8922,12 +8990,14 @@
 "readings": {
 "a": 2329,
 "b": 2329,
-"end check": 2329
+"end check": 2329,
+"end check, other model": 2329
 },
 "own": {
 "a": 2329,
 "b": 2329,
-"end check": 2329
+"end check": 2329,
+"end check, other model": 2329
 },
 "unsure": [],
 "script": 2329,
@@ -9600,13 +9670,15 @@
 "a": 721,
 "b": 721,
 "recount": 721,
-"end check": 721
+"end check": 721,
+"end check, other model": 721
 },
 "own": {
 "a": 721,
 "b": 721,
 "recount": 721,
-"end check": 721
+"end check": 721,
+"end check, other model": 721
 },
 "unsure": [],
 "script": 721,
@@ -9673,12 +9745,14 @@
 "readings": {
 "a": 836,
 "b": 836,
-"end check": 836
+"end check": 836,
+"end check, other model": 836
 },
 "own": {
 "a": 836,
 "b": 836,
-"end check": 836
+"end check": 836,
+"end check, other model": 836
 },
 "unsure": [],
 "script": 836,
@@ -9850,12 +9924,14 @@
 "readings": {
 "a": 1169,
 "b": 1169,
-"end check": 1169
+"end check": 1169,
+"end check, other model": 1169
 },
 "own": {
 "a": 1169,
 "b": 1169,
-"end check": 1169
+"end check": 1169,
+"end check, other model": 1169
 },
 "unsure": [],
 "script": 1169,
@@ -10275,13 +10351,15 @@
 "a": 707,
 "b": 707,
 "third": 707,
-"end check": 707
+"end check": 707,
+"end check, other model": 707
 },
 "own": {
 "a": 707,
 "b": 707,
 "third": 707,
-"end check": 707
+"end check": 707,
+"end check, other model": 707
 },
 "unsure": [],
 "script": 710,
@@ -10416,18 +10494,20 @@
 "why": "R3's word is inside \"in another work\", the next line's English; ἀπὸ τοῦ αὐτοῦ μέρους = in the same part",
 "rules_word": 1013,
 "readers_better": 1019,
-"better_votes": 3,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 1019,
 "b": 1019,
-"end check": 1019
+"end check": 1019,
+"end check, other model": 1019
 },
 "own": {
 "a": 1013,
 "b": 1013,
-"end check": 1013
+"end check": 1013,
+"end check, other model": 1013
 },
 "unsure": [],
 "script": 1012,
@@ -11103,12 +11183,14 @@
 "readings": {
 "a": 780,
 "b": 780,
-"end check": 780
+"end check": 780,
+"end check, other model": 780
 },
 "own": {
 "a": 780,
 "b": 780,
-"end check": 780
+"end check": 780,
+"end check, other model": 780
 },
 "unsure": [],
 "script": 781,
@@ -11142,14 +11224,16 @@
 "b": 868,
 "third": 865,
 "recount": 865,
-"end check": 865
+"end check": 865,
+"end check, other model": 865
 },
 "own": {
 "a": 865,
 "b": 868,
 "third": 865,
 "recount": 865,
-"end check": 865
+"end check": 865,
+"end check, other model": 865
 },
 "unsure": [],
 "script": 865,
@@ -11253,12 +11337,14 @@
 "readings": {
 "a": 1088,
 "b": 1088,
-"end check": 1088
+"end check": 1088,
+"end check, other model": 1088
 },
 "own": {
 "a": 1088,
 "b": 1088,
-"end check": 1088
+"end check": 1088,
+"end check, other model": 1088
 },
 "unsure": [],
 "script": 1088,
@@ -11290,12 +11376,14 @@
 "readings": {
 "a": 1160,
 "b": 1160,
-"end check": 1160
+"end check": 1160,
+"end check, other model": 1160
 },
 "own": {
 "a": 1160,
 "b": 1160,
-"end check": 1160
+"end check": 1160,
+"end check, other model": 1160
 },
 "unsure": [],
 "script": 1161,
@@ -11404,13 +11492,15 @@
 "a": 1384,
 "b": 1384,
 "third": 1384,
-"end check": 1384
+"end check": 1384,
+"end check, other model": 1384
 },
 "own": {
 "a": 1384,
 "b": 1384,
 "third": 1384,
-"end check": 1384
+"end check": 1384,
+"end check, other model": 1384
 },
 "unsure": [],
 "script": 1390,
@@ -12156,12 +12246,14 @@
 "readings": {
 "a": 780,
 "b": 780,
-"end check": 780
+"end check": 780,
+"end check, other model": 780
 },
 "own": {
 "a": 780,
 "b": 780,
-"end check": 780
+"end check": 780,
+"end check, other model": 780
 },
 "unsure": [],
 "script": 779,
@@ -12447,12 +12539,14 @@
 "readings": {
 "a": 411,
 "b": 411,
-"end check": 411
+"end check": 411,
+"end check, other model": 411
 },
 "own": {
 "a": 411,
 "b": 411,
-"end check": 411
+"end check": 411,
+"end check, other model": 411
 },
 "unsure": [],
 "script": 411,
@@ -12472,11 +12566,11 @@
 "work": "Insomn",
 "chapter": "Insomn.1.2",
 "greek_chapter": "Insomn.1.2",
-"i": 477,
+"i": 468,
 "rule": "R7",
-"how": "open",
-"why": "ῥεόντων = which flow, then 'very rapidly' and the expansion of μεταβάλλουσιν are earlier; τὰ ἠρεμοῦντα κινούμενα φαίνεται = things at rest are seen moving",
-"rules_word": 477,
+"how": "three or more",
+"why": "ῥεόντων = flow, then the previous line's 'very rapidly'; φαίνεται = they find",
+"rules_word": 468,
 "readers_better": null,
 "better_votes": 0,
 "over_r3": false,
@@ -12485,13 +12579,17 @@
 "a": 464,
 "b": 468,
 "third": 477,
-"extra 1": 468
+"extra 1": 468,
+"extra 2": 468,
+"extra 3": 468
 },
 "own": {
 "a": 464,
 "b": 468,
 "third": 477,
-"extra 1": 468
+"extra 1": 468,
+"extra 2": 468,
+"extra 3": 468
 },
 "unsure": [],
 "script": 477,
@@ -12502,11 +12600,11 @@
 "top": false,
 "closing": 5,
 "greek": "ῥεόντων, φαίνεται [γὰρ] τὰ ἠρεμοῦντα κινούμενα. γίνονται δὲ",
-"words": "for the things really at rest",
+"words": "they find that the visual stimulations",
 "sent": [
 "differ"
 ],
-"at": "for the things really at rest are then"
+"at": "they find that the visual stimulations still present"
 },
 {
 "n": "459b25",
@@ -12560,12 +12658,14 @@
 "readings": {
 "a": 602,
 "b": 602,
-"end check": 602
+"end check": 602,
+"end check, other model": 602
 },
 "own": {
 "a": 602,
 "b": 602,
-"end check": 602
+"end check": 602,
+"end check, other model": 602
 },
 "unsure": [],
 "script": 602,
@@ -12921,13 +13021,15 @@
 "a": 1120,
 "b": 1120,
 "recount": 1120,
-"end check": 1120
+"end check": 1120,
+"end check, other model": 1120
 },
 "own": {
 "a": 1120,
 "b": 1120,
 "recount": 1120,
-"end check": 1120
+"end check": 1120,
+"end check, other model": 1120
 },
 "unsure": [],
 "script": 1120,
@@ -13099,12 +13201,14 @@
 "readings": {
 "a": 21,
 "b": 21,
-"end check": 21
+"end check": 21,
+"end check, other model": 21
 },
 "own": {
 "a": 21,
 "b": 21,
-"end check": 21
+"end check": 21,
+"end check, other model": 21
 },
 "unsure": [],
 "script": 21,
@@ -13266,11 +13370,11 @@
 "work": "Insomn",
 "chapter": "Insomn.1.3",
 "greek_chapter": "Insomn.1.3",
-"i": 332,
-"rule": "R4",
-"how": "open",
-"why": "μείζονος οὔσης τῆς εἰρημένης κινήσεως comes after ἀφανίζονται πάμπαν; 50/77 of the sentence",
-"rules_word": 332,
+"i": 325,
+"rule": "R6",
+"how": "three or more",
+"why": "clause opens with ἀφανίζονται πάμπαν, before τῆς εἰρημένης κινήσεως",
+"rules_word": 325,
 "readers_better": 325,
 "better_votes": 2,
 "over_r3": false,
@@ -13279,13 +13383,17 @@
 "a": 325,
 "b": 332,
 "third": 332,
-"extra 1": 325
+"extra 1": 325,
+"extra 2": 325,
+"extra 3": 325
 },
 "own": {
 "a": 325,
 "b": 332,
 "third": 332,
-"extra 1": 325
+"extra 1": 325,
+"extra 2": 325,
+"extra 3": 325
 },
 "unsure": [],
 "script": 325,
@@ -13296,12 +13404,12 @@
 "top": false,
 "closing": 0,
 "greek": "μείζονος οὔσης τῆς εἰρημένης κινήσεως ἀφανίζονται πάμπαν,",
-"words": "described motion when too violent while",
+"words": "become sometimes quite obliterated by the",
 "sent": [
 "differ",
 "objection"
 ],
-"at": "described motion when too violent; while at other"
+"at": "become sometimes quite obliterated by the above described"
 },
 {
 "n": "461a25",
@@ -13433,12 +13541,14 @@
 "readings": {
 "a": 582,
 "b": 582,
-"end check": 582
+"end check": 582,
+"end check, other model": 582
 },
 "own": {
 "a": 582,
 "b": 582,
-"end check": 582
+"end check": 582,
+"end check, other model": 582
 },
 "unsure": [],
 "script": 582,
@@ -13619,13 +13729,15 @@
 "a": 1000,
 "b": 1000,
 "recount": 1000,
-"end check": 1000
+"end check": 1000,
+"end check, other model": 1000
 },
 "own": {
 "a": 1000,
 "b": 1000,
 "recount": 1000,
-"end check": 1000
+"end check": 1000,
+"end check, other model": 1000
 },
 "unsure": [],
 "script": 1000,
@@ -13762,12 +13874,14 @@
 "readings": {
 "a": 1278,
 "b": 1278,
-"end check": 1278
+"end check": 1278,
+"end check, other model": 1278
 },
 "own": {
 "a": 1278,
 "b": 1278,
-"end check": 1278
+"end check": 1278,
+"end check, other model": 1278
 },
 "unsure": [],
 "script": 1278,
@@ -14269,13 +14383,15 @@
 "a": 458,
 "b": 458,
 "recount": 458,
-"end check": 458
+"end check": 458,
+"end check, other model": 458
 },
 "own": {
 "a": 458,
 "b": 458,
 "recount": 458,
-"end check": 458
+"end check": 458,
+"end check, other model": 458
 },
 "unsure": [],
 "script": 458,
@@ -14482,12 +14598,14 @@
 "readings": {
 "a": 845,
 "b": 845,
-"end check": 845
+"end check": 845,
+"end check, other model": 845
 },
 "own": {
 "a": 845,
 "b": 845,
-"end check": 845
+"end check": 845,
+"end check, other model": 845
 },
 "unsure": [],
 "script": 845,
@@ -14727,18 +14845,20 @@
 "why": "ἐχόντων ἀρχὰς ἐνυπνίων = dreams which involve beginnings; R3's word is inside a bracketed gloss",
 "rules_word": 345,
 "readers_better": 339,
-"better_votes": 3,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 339,
 "b": 340,
-"end check": 340
+"end check": 340,
+"end check, other model": 341
 },
 "own": {
 "a": 345,
 "b": 345,
-"end check": 345
+"end check": 345,
+"end check, other model": 345
 },
 "unsure": [],
 "script": 345,
@@ -15095,12 +15215,14 @@
 "readings": {
 "a": 1046,
 "b": 1046,
-"end check": 1046
+"end check": 1046,
+"end check, other model": 1046
 },
 "own": {
 "a": 1046,
 "b": 1046,
-"end check": 1046
+"end check": 1046,
+"end check, other model": 1046
 },
 "unsure": [],
 "script": 1046,
@@ -15453,14 +15575,16 @@
 "b": 101,
 "third": 101,
 "recount": 101,
-"end check": 101
+"end check": 101,
+"end check, other model": 101
 },
 "own": {
 "a": 101,
 "b": 101,
 "third": 101,
 "recount": 101,
-"end check": 101
+"end check": 101,
+"end check, other model": 101
 },
 "unsure": [],
 "script": 104,
@@ -15704,12 +15828,14 @@
 "readings": {
 "a": 258,
 "b": 258,
-"end check": 258
+"end check": 258,
+"end check, other model": 258
 },
 "own": {
 "a": 258,
 "b": 258,
-"end check": 258
+"end check": 258,
+"end check, other model": 258
 },
 "unsure": [],
 "script": 258,
@@ -16165,12 +16291,14 @@
 "readings": {
 "a": 380,
 "b": 380,
-"end check": 380
+"end check": 380,
+"end check, other model": 380
 },
 "own": {
 "a": 380,
 "b": 380,
-"end check": 380
+"end check": 380,
+"end check, other model": 380
 },
 "unsure": [],
 "script": 380,
@@ -17333,13 +17461,15 @@
 "a": 36,
 "b": 36,
 "recount": 36,
-"end check": 36
+"end check": 36,
+"end check, other model": 36
 },
 "own": {
 "a": 36,
 "b": 36,
 "recount": 36,
-"end check": 36
+"end check": 36,
+"end check, other model": 36
 },
 "unsure": [],
 "script": 36,
@@ -17591,12 +17721,14 @@
 "readings": {
 "a": 491,
 "b": 491,
-"end check": 491
+"end check": 491,
+"end check, other model": 491
 },
 "own": {
 "a": 491,
 "b": 491,
-"end check": 491
+"end check": 491,
+"end check, other model": 491
 },
 "unsure": [],
 "script": 491,
@@ -17700,14 +17832,16 @@
 "b": 80,
 "third": 80,
 "recount": 78,
-"end check": 80
+"end check": 80,
+"end check, other model": 80
 },
 "own": {
 "a": 78,
 "b": 80,
 "third": 80,
 "recount": 78,
-"end check": 80
+"end check": 80,
+"end check, other model": 80
 },
 "unsure": [],
 "script": 85,
@@ -17987,13 +18121,15 @@
 "a": 135,
 "b": 135,
 "recount": 135,
-"end check": 135
+"end check": 135,
+"end check, other model": 135
 },
 "own": {
 "a": 135,
 "b": 135,
 "recount": 135,
-"end check": 135
+"end check": 135,
+"end check, other model": 135
 },
 "unsure": [],
 "script": 133,
@@ -18748,12 +18884,14 @@
 "readings": {
 "a": 264,
 "b": 264,
-"end check": 264
+"end check": 264,
+"end check, other model": 264
 },
 "own": {
 "a": 264,
 "b": 264,
-"end check": 264
+"end check": 264,
+"end check, other model": 264
 },
 "unsure": [],
 "script": 264,
@@ -19059,7 +19197,7 @@
 "greek_chapter": "Juv.1.9",
 "i": 496,
 "rule": "R2",
-"how": "open",
+"how": "three or more",
 "why": "τῶν ἐντός = with the internal",
 "rules_word": 496,
 "readers_better": 500,
@@ -19071,14 +19209,20 @@
 "b": 496,
 "recount": 493,
 "end check": 493,
-"extra 1": 500
+"extra 1": 500,
+"extra 2": 496,
+"extra 3": 493,
+"end check, other model": 497
 },
 "own": {
 "a": 496,
 "b": 496,
 "recount": 493,
 "end check": 493,
-"extra 1": 500
+"extra 1": 500,
+"extra 2": 496,
+"extra 3": 493,
+"end check, other model": 497
 },
 "unsure": [
 "recount"
@@ -19421,18 +19565,20 @@
 "why": "'enter' is εἰσιόν of the line before; κωλύειν = annul",
 "rules_word": 471,
 "readers_better": 473,
-"better_votes": 3,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 473,
 "b": 473,
-"end check": 473
+"end check": 473,
+"end check, other model": 473
 },
 "own": {
 "a": 471,
 "b": 471,
-"end check": 471
+"end check": 471,
+"end check, other model": 471
 },
 "unsure": [],
 "script": 471,
@@ -19465,13 +19611,15 @@
 "a": 527,
 "b": 527,
 "recount": 527,
-"end check": 527
+"end check": 527,
+"end check, other model": 527
 },
 "own": {
 "a": 527,
 "b": 527,
 "recount": 527,
-"end check": 527
+"end check": 527,
+"end check, other model": 527
 },
 "unsure": [],
 "script": 527,
@@ -19608,12 +19756,14 @@
 "readings": {
 "a": 197,
 "b": 197,
-"end check": 197
+"end check": 197,
+"end check, other model": 197
 },
 "own": {
 "a": 197,
 "b": 197,
-"end check": 197
+"end check": 197,
+"end check, other model": 197
 },
 "unsure": [],
 "script": 197,
@@ -20357,12 +20507,14 @@
 "readings": {
 "a": 676,
 "b": 676,
-"end check": 676
+"end check": 676,
+"end check, other model": 676
 },
 "own": {
 "a": 676,
 "b": 676,
-"end check": 676
+"end check": 676,
+"end check, other model": 676
 },
 "unsure": [],
 "script": 677,
@@ -20686,12 +20838,14 @@
 "readings": {
 "a": 51,
 "b": 51,
-"end check": 51
+"end check": 51,
+"end check, other model": 51
 },
 "own": {
 "a": 51,
 "b": 51,
-"end check": 51
+"end check": 51,
+"end check, other model": 51
 },
 "unsure": [],
 "script": 51,
@@ -20957,12 +21111,14 @@
 "readings": {
 "a": 430,
 "b": 430,
-"end check": 430
+"end check": 430,
+"end check, other model": 430
 },
 "own": {
 "a": 430,
 "b": 430,
-"end check": 430
+"end check": 430,
+"end check, other model": 430
 },
 "unsure": [],
 "script": 430,
@@ -21441,7 +21597,7 @@
 "greek_chapter": "Juv.1.17",
 "i": 97,
 "rule": "R7",
-"how": "all agree",
+"how": "three or more",
 "why": "φύσις is taken up in \"created\", then \"for this purpose\" is earlier; new sentence πῶς μὲν οὖν",
 "rules_word": 97,
 "readers_better": null,
@@ -21452,13 +21608,15 @@
 "a": 97,
 "b": 97,
 "third": 97,
-"end check": 97
+"end check": 97,
+"end check, other model": 102
 },
 "own": {
 "a": 97,
 "b": 97,
 "third": 97,
-"end check": 97
+"end check": 97,
+"end check, other model": 102
 },
 "unsure": [
 "a"
@@ -21599,12 +21757,14 @@
 "readings": {
 "a": 318,
 "b": 318,
-"end check": 318
+"end check": 318,
+"end check, other model": 318
 },
 "own": {
 "a": 318,
 "b": 318,
-"end check": 318
+"end check": 318,
+"end check, other model": 318
 },
 "unsure": [],
 "script": 318,
@@ -22245,12 +22405,14 @@
 "readings": {
 "a": 188,
 "b": 188,
-"end check": 188
+"end check": 188,
+"end check, other model": 188
 },
 "own": {
 "a": 188,
 "b": 188,
-"end check": 188
+"end check": 188,
+"end check, other model": 188
 },
 "unsure": [],
 "script": 188,
@@ -22324,12 +22486,14 @@
 "readings": {
 "a": 327,
 "b": 327,
-"end check": 327
+"end check": 327,
+"end check, other model": 327
 },
 "own": {
 "a": 327,
 "b": 327,
-"end check": 327
+"end check": 327,
+"end check, other model": 327
 },
 "unsure": [],
 "script": 327,
@@ -22361,12 +22525,14 @@
 "readings": {
 "a": 418,
 "b": 418,
-"end check": 418
+"end check": 418,
+"end check, other model": 418
 },
 "own": {
 "a": 418,
 "b": 418,
-"end check": 418
+"end check": 418,
+"end check, other model": 418
 },
 "unsure": [],
 "script": 418,
@@ -22608,12 +22774,14 @@
 "readings": {
 "a": 172,
 "b": 172,
-"end check": 172
+"end check": 172,
+"end check, other model": 172
 },
 "own": {
 "a": 172,
 "b": 172,
-"end check": 172
+"end check": 172,
+"end check, other model": 172
 },
 "unsure": [],
 "script": 172,
@@ -22747,19 +22915,21 @@
 "how": "all agree",
 "why": "16/25 of words 116-143",
 "rules_word": 134,
-"readers_better": null,
-"better_votes": 0,
+"readers_better": 130,
+"better_votes": 1,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 134,
 "b": 134,
-"end check": 134
+"end check": 134,
+"end check, other model": 134
 },
 "own": {
 "a": 134,
 "b": 134,
-"end check": 134
+"end check": 134,
+"end check, other model": 134
 },
 "unsure": [],
 "script": 134,
@@ -23077,20 +23247,22 @@
 "why": "26/35 of words 174-220",
 "rules_word": 209,
 "readers_better": 202,
-"better_votes": 1,
+"better_votes": 2,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 209,
 "b": 209,
 "third": 209,
-"end check": 209
+"end check": 209,
+"end check, other model": 209
 },
 "own": {
 "a": 209,
 "b": 209,
 "third": 209,
-"end check": 209
+"end check": 209,
+"end check, other model": 209
 },
 "unsure": [],
 "script": 206,
@@ -23408,12 +23580,14 @@
 "readings": {
 "a": 108,
 "b": 108,
-"end check": 108
+"end check": 108,
+"end check, other model": 108
 },
 "own": {
 "a": 108,
 "b": 108,
-"end check": 108
+"end check": 108,
+"end check, other model": 108
 },
 "unsure": [],
 "script": 108,
@@ -23733,12 +23907,14 @@
 "readings": {
 "a": 266,
 "b": 266,
-"end check": 266
+"end check": 266,
+"end check, other model": 266
 },
 "own": {
 "a": 266,
 "b": 266,
-"end check": 266
+"end check": 266,
+"end check, other model": 266
 },
 "unsure": [],
 "script": 266,
@@ -24698,24 +24874,28 @@
 "greek_chapter": "MA.1.2",
 "i": 272,
 "rule": "R3",
-"how": "open",
+"how": "three or more, over R3",
 "why": "ῥιπτῇ τις = \"one blew\"; R3 cuts between \"or\" and \"so stoutly\"",
 "rules_word": 276,
 "readers_better": 272,
-"better_votes": 2,
+"better_votes": 3,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 272,
 "b": 275,
 "third": 272,
-"extra 1": 275
+"extra 1": 275,
+"extra 2": 275,
+"extra 3": 272
 },
 "own": {
 "a": 276,
 "b": 276,
 "third": 276,
-"extra 1": 276
+"extra 1": 276,
+"extra 2": 276,
+"extra 3": 276
 },
 "unsure": [],
 "script": 276,
@@ -25200,11 +25380,11 @@
 "work": "MA",
 "chapter": "MA.1.4",
 "greek_chapter": "MA.1.4",
-"i": 116,
-"rule": "R4",
-"how": "open",
-"why": "ὑφ' ἡμῶν = by us (140), after the line's other English; fraction 21/23 of 78-119",
-"rules_word": 116,
+"i": 120,
+"rule": "R5",
+"how": "three or more",
+"why": "ὑφ' ἡμῶν closes the sentence and is drawn into \"we ... see\"; next clause τὸ μέν = the former",
+"rules_word": 120,
 "readers_better": 120,
 "better_votes": 2,
 "over_r3": false,
@@ -25213,13 +25393,17 @@
 "a": 116,
 "b": 120,
 "third": 116,
-"extra 1": 120
+"extra 1": 120,
+"extra 2": 120,
+"extra 3": 120
 },
 "own": {
 "a": 116,
 "b": 120,
 "third": 116,
-"extra 1": 120
+"extra 1": 120,
+"extra 2": 120,
+"extra 3": 120
 },
 "unsure": [
 "b"
@@ -25232,13 +25416,13 @@
 "top": false,
 "closing": 2,
 "greek": "ὑφ' ἡμῶν· τὸ μὲν γὰρ ἐξ ἀνάγκης, τὸ δὲ πεφυκὸς ὁρᾶσθαι",
-"words": "senses of the word the former",
+"words": "the former is of necessity the",
 "sent": [
 "differ",
 "free",
 "objection"
 ],
-"at": "senses of the word; the former is of"
+"at": "the former is of necessity, the latter, though"
 },
 {
 "n": "699b25",
@@ -25656,12 +25840,14 @@
 "readings": {
 "a": 143,
 "b": 143,
-"end check": 143
+"end check": 143,
+"end check, other model": 143
 },
 "own": {
 "a": 143,
 "b": 143,
-"end check": 143
+"end check": 143,
+"end check, other model": 143
 },
 "unsure": [],
 "script": 143,
@@ -25835,12 +26021,14 @@
 "readings": {
 "a": 139,
 "b": 139,
-"end check": 139
+"end check": 139,
+"end check, other model": 139
 },
 "own": {
 "a": 139,
 "b": 139,
-"end check": 139
+"end check": 139,
+"end check, other model": 139
 },
 "unsure": [],
 "script": 139,
@@ -25942,12 +26130,14 @@
 "readings": {
 "a": 341,
 "b": 341,
-"end check": 341
+"end check": 341,
+"end check, other model": 341
 },
 "own": {
 "a": 341,
 "b": 341,
-"end check": 341
+"end check": 341,
+"end check, other model": 341
 },
 "unsure": [],
 "script": 341,
@@ -26008,18 +26198,20 @@
 "why": "ὄρεξις = \"desire\"; R3 cuts \"desire and its faculty\"",
 "rules_word": 430,
 "readers_better": 428,
-"better_votes": 3,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 428,
 "b": 428,
-"end check": 428
+"end check": 428,
+"end check, other model": 428
 },
 "own": {
 "a": 430,
 "b": 430,
-"end check": 430
+"end check": 430,
+"end check, other model": 430
 },
 "unsure": [],
 "script": 430,
@@ -27410,12 +27602,14 @@
 "readings": {
 "a": 159,
 "b": 158,
-"end check": 159
+"end check": 159,
+"end check, other model": 159
 },
 "own": {
 "a": 159,
 "b": 158,
-"end check": 159
+"end check": 159,
+"end check, other model": 159
 },
 "unsure": [],
 "script": 159,
@@ -27482,12 +27676,14 @@
 "readings": {
 "a": 298,
 "b": 298,
-"end check": 298
+"end check": 298,
+"end check, other model": 298
 },
 "own": {
 "a": 298,
 "b": 298,
-"end check": 298
+"end check": 298,
+"end check, other model": 298
 },
 "unsure": [],
 "script": 299,
@@ -28065,13 +28261,15 @@
 "a": 75,
 "b": 75,
 "recount": 75,
-"end check": 75
+"end check": 75,
+"end check, other model": 75
 },
 "own": {
 "a": 75,
 "b": 75,
 "recount": 75,
-"end check": 75
+"end check": 75,
+"end check, other model": 75
 },
 "unsure": [],
 "script": 75,
@@ -28313,12 +28511,14 @@
 "readings": {
 "a": 41,
 "b": 41,
-"end check": 41
+"end check": 41,
+"end check, other model": 41
 },
 "own": {
 "a": 41,
 "b": 41,
-"end check": 41
+"end check": 41,
+"end check, other model": 41
 },
 "unsure": [],
 "script": 41,
@@ -28609,7 +28809,7 @@
 "greek_chapter": "IA.1.3",
 "i": 282,
 "rule": "R7",
-"how": "open",
+"how": "three or more",
 "why": "ἐν αὑτῷ διάληψιν = in it the distinction, then πεισομένου of the line before; next is ποιήσοντος",
 "rules_word": 282,
 "readers_better": null,
@@ -28620,13 +28820,17 @@
 "a": 282,
 "b": 271,
 "third": 282,
-"extra 1": 271
+"extra 1": 271,
+"extra 2": 282,
+"extra 3": 282
 },
 "own": {
 "a": 282,
 "b": 271,
 "third": 282,
-"extra 1": 271
+"extra 1": 271,
+"extra 2": 282,
+"extra 3": 282
 },
 "unsure": [],
 "script": 281,
@@ -28695,12 +28899,14 @@
 "readings": {
 "a": 37,
 "b": 37,
-"end check": 37
+"end check": 37,
+"end check, other model": 37
 },
 "own": {
 "a": 37,
 "b": 37,
-"end check": 37
+"end check": 37,
+"end check, other model": 37
 },
 "unsure": [],
 "script": 37,
@@ -29014,12 +29220,14 @@
 "readings": {
 "a": 550,
 "b": 550,
-"end check": 550
+"end check": 550,
+"end check, other model": 550
 },
 "own": {
 "a": 550,
 "b": 550,
-"end check": 550
+"end check": 550,
+"end check, other model": 550
 },
 "unsure": [],
 "script": 548,
@@ -29127,12 +29335,14 @@
 "readings": {
 "a": 740,
 "b": 740,
-"end check": 740
+"end check": 740,
+"end check, other model": 741
 },
 "own": {
 "a": 740,
 "b": 740,
-"end check": 740
+"end check": 740,
+"end check, other model": 741
 },
 "unsure": [],
 "script": 742,
@@ -29381,13 +29591,15 @@
 "a": 284,
 "b": 284,
 "third": 284,
-"end check": 284
+"end check": 284,
+"end check, other model": 284
 },
 "own": {
 "a": 284,
 "b": 284,
 "third": 284,
-"end check": 284
+"end check": 284,
+"end check, other model": 284
 },
 "unsure": [],
 "script": 292,
@@ -29602,12 +29814,14 @@
 "readings": {
 "a": 247,
 "b": 247,
-"end check": 247
+"end check": 247,
+"end check, other model": 247
 },
 "own": {
 "a": 247,
 "b": 247,
-"end check": 247
+"end check": 247,
+"end check, other model": 247
 },
 "unsure": [],
 "script": 247,
@@ -30419,12 +30633,14 @@
 "readings": {
 "a": 315,
 "b": 315,
-"end check": 315
+"end check": 315,
+"end check, other model": 315
 },
 "own": {
 "a": 315,
 "b": 315,
-"end check": 315
+"end check": 315,
+"end check, other model": 315
 },
 "unsure": [],
 "script": 315,
@@ -30857,12 +31073,14 @@
 "readings": {
 "a": 551,
 "b": 551,
-"end check": 551
+"end check": 551,
+"end check, other model": 551
 },
 "own": {
 "a": 551,
 "b": 551,
-"end check": 551
+"end check": 551,
+"end check, other model": 551
 },
 "unsure": [],
 "script": 551,
@@ -30964,12 +31182,14 @@
 "readings": {
 "a": 709,
 "b": 711,
-"end check": 711
+"end check": 711,
+"end check, other model": 709
 },
 "own": {
 "a": 709,
 "b": 711,
-"end check": 711
+"end check": 711,
+"end check, other model": 709
 },
 "unsure": [],
 "script": 711,
@@ -31072,13 +31292,15 @@
 "a": 66,
 "b": 66,
 "recount": 66,
-"end check": 66
+"end check": 66,
+"end check, other model": 66
 },
 "own": {
 "a": 66,
 "b": 66,
 "recount": 66,
-"end check": 66
+"end check": 66,
+"end check, other model": 66
 },
 "unsure": [],
 "script": 66,
@@ -32293,12 +32515,14 @@
 "readings": {
 "a": 146,
 "b": 147,
-"end check": 147
+"end check": 147,
+"end check, other model": 147
 },
 "own": {
 "a": 146,
 "b": 147,
-"end check": 147
+"end check": 147,
+"end check, other model": 147
 },
 "unsure": [],
 "script": 147,
@@ -32401,13 +32625,15 @@
 "a": 14,
 "b": 14,
 "recount": 14,
-"end check": 14
+"end check": 14,
+"end check, other model": 14
 },
 "own": {
 "a": 14,
 "b": 14,
 "recount": 14,
-"end check": 14
+"end check": 14,
+"end check, other model": 14
 },
 "unsure": [],
 "script": 15,
@@ -33549,13 +33775,15 @@
 "a": 90,
 "b": 90,
 "recount": 90,
-"end check": 90
+"end check": 90,
+"end check, other model": 90
 },
 "own": {
 "a": 90,
 "b": 90,
 "recount": 90,
-"end check": 90
+"end check": 90,
+"end check, other model": 90
 },
 "unsure": [],
 "script": 90,
@@ -33622,12 +33850,14 @@
 "readings": {
 "a": 28,
 "b": 28,
-"end check": 28
+"end check": 28,
+"end check, other model": 28
 },
 "own": {
 "a": 28,
 "b": 28,
-"end check": 28
+"end check": 28,
+"end check, other model": 28
 },
 "unsure": [],
 "script": 28,
@@ -33696,12 +33926,14 @@
 "readings": {
 "a": 154,
 "b": 154,
-"end check": 154
+"end check": 154,
+"end check, other model": 154
 },
 "own": {
 "a": 154,
 "b": 154,
-"end check": 154
+"end check": 154,
+"end check, other model": 154
 },
 "unsure": [],
 "script": 154,
@@ -33968,26 +34200,30 @@
 "work": "PA",
 "chapter": "PA.1.1",
 "greek_chapter": "PA.1.1",
-"i": 421,
+"i": 431,
 "rule": "R3",
-"how": "open",
-"why": "432 splits 'For instance' and stands after this line's κατ' εἶδος διαφορᾷ = specific differences",
+"how": "three or more, over R3",
+"why": "432 splits 'For instance' (οἷον)",
 "rules_word": 432,
-"readers_better": 421,
-"better_votes": 2,
+"readers_better": 431,
+"better_votes": 3,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 421,
 "b": 418,
 "third": 421,
-"extra 1": 431
+"extra 1": 431,
+"extra 2": 431,
+"extra 3": 431
 },
 "own": {
 "a": 432,
 "b": 421,
 "third": 432,
-"extra 1": 432
+"extra 1": 432,
+"extra 2": 432,
+"extra 3": 432
 },
 "unsure": [],
 "script": 432,
@@ -33998,12 +34234,12 @@
 "top": true,
 "closing": 9,
 "greek": "δὲ τῇ κατ' εἶδος διαφορᾷ, οἷον ἡ τῶν ζῴων πορεία· οὐ γὰρ",
-"words": "specific differences yet come under one",
+"words": "For instance flying swimming walking creeping",
 "sent": [
 "differ",
 "objection"
 ],
-"at": "specific differences, yet come under one and the"
+"at": "For instance, flying, swimming, walking, creeping, are plainly"
 },
 {
 "n": "639b5",
@@ -34136,13 +34372,17 @@
 "a": 746,
 "b": 745,
 "third": 745,
-"recount": 745
+"recount": 745,
+"end check": 745,
+"end check, other model": 745
 },
 "own": {
 "a": 746,
 "b": 745,
 "third": 745,
-"recount": 745
+"recount": 745,
+"end check": 745,
+"end check, other model": 745
 },
 "unsure": [],
 "script": 762,
@@ -34236,20 +34476,24 @@
 "greek_chapter": "PA.1.1",
 "i": 934,
 "rule": "R3",
-"how": "two agree, over R3",
+"how": "all agree, over R3",
 "why": "937 is inside the phrase 'The mode of necessity', which opens this line",
 "rules_word": 937,
 "readers_better": 934,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 934,
-"b": 934
+"b": 934,
+"end check": 934,
+"end check, other model": 934
 },
 "own": {
 "a": 937,
-"b": 937
+"b": 937,
+"end check": 937,
+"end check, other model": 937
 },
 "unsure": [],
 "script": 937,
@@ -34524,20 +34768,24 @@
 "greek_chapter": "PA.1.1",
 "i": 1609,
 "rule": "R3",
-"how": "two agree, over R3",
+"how": "two agree, a later reader apart, over R3",
 "why": "1611 is inside the clause that renders οὕτως, 'that they should be there'",
 "rules_word": 1611,
 "readers_better": 1609,
-"better_votes": 2,
+"better_votes": 3,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 1609,
-"b": 1609
+"b": 1609,
+"end check": 1614,
+"end check, other model": 1610
 },
 "own": {
 "a": 1611,
-"b": 1611
+"b": 1611,
+"end check": 1611,
+"end check, other model": 1611
 },
 "unsure": [],
 "script": 1611,
@@ -34853,20 +35101,24 @@
 "why": "three closing words, 9 earlier words (I mean; is really an eye or a hand) before the next sentence; 15/18 of the 27 words 2240-2266 = 22.5, taken up",
 "rules_word": 2263,
 "readers_better": 2267,
-"better_votes": 1,
+"better_votes": 2,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 2267,
 "b": 2262,
 "third": 2263,
-"extra 1": 2267
+"extra 1": 2267,
+"extra 2": 2262,
+"extra 3": 2267
 },
 "own": {
 "a": 2267,
 "b": 2262,
 "third": 2263,
-"extra 1": 2267
+"extra 1": 2267,
+"extra 2": 2262,
+"extra 3": 2267
 },
 "unsure": [],
 "script": 2262,
@@ -34960,7 +35212,7 @@
 "greek_chapter": "PA.1.1",
 "i": 2588,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "λείπεται = remain, then 'what they were before' = τὸ αὐτό of the line before",
 "rules_word": 2588,
 "readers_better": null,
@@ -34969,11 +35221,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 2588,
-"b": 2588
+"b": 2588,
+"end check": 2588,
+"end check, other model": 2588
 },
 "own": {
 "a": 2588,
-"b": 2588
+"b": 2588,
+"end check": 2588,
+"end check, other model": 2588
 },
 "unsure": [],
 "script": 2588,
@@ -35622,7 +35878,7 @@
 "greek_chapter": "PA.1.1",
 "i": 3982,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τὴν χρήσιμον ἀρετὴν comes last; 56/65 of words 3890-3996",
 "rules_word": 3982,
 "readers_better": null,
@@ -35631,11 +35887,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 3982,
-"b": 3982
+"b": 3982,
+"end check": 3982,
+"end check, other model": 3982
 },
 "own": {
 "a": 3982,
-"b": 3982
+"b": 3982,
+"end check": 3982,
+"end check, other model": 3982
 },
 "unsure": [],
 "script": 3982,
@@ -36441,7 +36701,7 @@
 "greek_chapter": "PA.1.3",
 "i": 1044,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὸ μὲν ἄπτερον τὸ δὲ πτερωτόν = Feathered and Featherless",
 "rules_word": 1044,
 "readers_better": null,
@@ -36450,11 +36710,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1044,
-"b": 1044
+"b": 1044,
+"end check": 1044,
+"end check, other model": 1044
 },
 "own": {
 "a": 1044,
-"b": 1044
+"b": 1044,
+"end check": 1044,
+"end check, other model": 1044
 },
 "unsure": [],
 "script": 1044,
@@ -37519,24 +37783,28 @@
 "greek_chapter": "PA.1.5",
 "i": 598,
 "rule": "R3",
-"how": "open",
+"how": "three or more, over R3",
 "why": "593 is inside 'The course of exposition' (Ἀναγκαῖον, the line before); πρῶτον = first",
 "rules_word": 593,
 "readers_better": 598,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 598,
 "b": 592,
 "third": 598,
-"extra 1": 592
+"extra 1": 592,
+"extra 2": 598,
+"extra 3": 598
 },
 "own": {
 "a": 593,
 "b": 593,
 "third": 593,
-"extra 1": 593
+"extra 1": 593,
+"extra 2": 593,
+"extra 3": 593
 },
 "unsure": [],
 "script": 593,
@@ -37570,12 +37838,16 @@
 "readings": {
 "a": 629,
 "b": 629,
-"third": 629
+"third": 629,
+"end check": 629,
+"end check, other model": 629
 },
 "own": {
 "a": 629,
 "b": 629,
-"third": 629
+"third": 629,
+"end check": 629,
+"end check, other model": 629
 },
 "unsure": [],
 "script": 625,
@@ -38029,11 +38301,11 @@
 "work": "PA",
 "chapter": "PA.2.1",
 "greek_chapter": "PA.2.1",
-"i": 275,
-"rule": "R1",
-"how": "open",
-"why": "ἐπαγωγῆς = induction, \"by\" is ἐκ τῆς of the line before",
-"rules_word": 275,
+"i": 317,
+"rule": "R7",
+"how": "three or more",
+"why": "\"induction required to show this\" is mostly the line before's; own ἀλλὰ καὶ κατὰ τὸν λόγον follows",
+"rules_word": 317,
 "readers_better": 310,
 "better_votes": 2,
 "over_r3": false,
@@ -38042,13 +38314,17 @@
 "a": 317,
 "b": 275,
 "third": 275,
-"extra 1": 317
+"extra 1": 317,
+"extra 2": 317,
+"extra 3": 317
 },
 "own": {
 "a": 317,
 "b": 275,
 "third": 275,
-"extra 1": 317
+"extra 1": 317,
+"extra 2": 317,
+"extra 3": 317
 },
 "unsure": [],
 "script": 275,
@@ -38059,12 +38335,12 @@
 "top": false,
 "closing": 6,
 "greek": "ἐπαγωγῆς, ἀλλὰ καὶ κατὰ τὸν λόγον· πᾶν γὰρ τὸ γινόμενον",
-"words": "induction for a house does not",
+"words": "it is included in our conception",
 "sent": [
 "differ",
 "objection"
 ],
-"at": "induction; for a house does not exist for"
+"at": "it is included in our conception of generation."
 },
 {
 "n": "646a35",
@@ -38154,13 +38430,17 @@
 "a": 472,
 "b": 475,
 "third": 472,
-"recount": 472
+"recount": 472,
+"end check": 472,
+"end check, other model": 472
 },
 "own": {
 "a": 472,
 "b": 475,
 "third": 472,
-"recount": 472
+"recount": 472,
+"end check": 472,
+"end check, other model": 472
 },
 "unsure": [],
 "script": 475,
@@ -38375,7 +38655,7 @@
 "greek_chapter": "PA.2.1",
 "i": 879,
 "rule": "R7",
-"how": "all agree",
+"how": "three or more",
 "why": "the line's sentence is fused with the one before (homogeneous out of heterogeneous); its own words begin again at Διὰ μὲν οὖν",
 "rules_word": 879,
 "readers_better": 868,
@@ -38385,17 +38665,23 @@
 "readings": {
 "a": 879,
 "b": 879,
-"third": 879
+"third": 879,
+"end check": 879,
+"end check, other model": 870
 },
 "own": {
 "a": 879,
 "b": 879,
-"third": 879
+"third": 879,
+"end check": 879,
+"end check, other model": 870
 },
 "unsure": [
 "a",
 "b",
-"third"
+"third",
+"end check",
+"end check, other model"
 ],
 "script": 879,
 "script_rule": "R1",
@@ -38564,7 +38850,7 @@
 "greek_chapter": "PA.2.1",
 "i": 1145,
 "rule": "R4",
-"how": "two agree",
+"how": "three or more",
 "why": "flesh and its analogue come after the rest; 1133 + round(5/14 x 33)",
 "rules_word": 1145,
 "readers_better": null,
@@ -38573,11 +38859,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1145,
-"b": 1145
+"b": 1145,
+"end check": 1145,
+"end check, other model": 1150
 },
 "own": {
 "a": 1145,
-"b": 1145
+"b": 1145,
+"end check": 1145,
+"end check, other model": 1150
 },
 "unsure": [],
 "script": 1145,
@@ -38634,7 +38924,7 @@
 "greek_chapter": "PA.2.1",
 "i": 1284,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "ἀνομοιομερῶν = heterogeneous parts",
 "rules_word": 1284,
 "readers_better": null,
@@ -38643,11 +38933,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1284,
-"b": 1284
+"b": 1284,
+"end check": 1282,
+"end check, other model": 1284
 },
 "own": {
 "a": 1284,
-"b": 1284
+"b": 1284,
+"end check": 1282,
+"end check, other model": 1284
 },
 "unsure": [],
 "script": 1283,
@@ -38978,13 +39272,17 @@
 "a": 396,
 "b": 396,
 "third": 387,
-"extra 1": 396
+"end check": 396,
+"extra 1": 396,
+"end check, other model": 396
 },
 "own": {
 "a": 396,
 "b": 396,
 "third": 387,
-"extra 1": 396
+"end check": 396,
+"extra 1": 396,
+"end check, other model": 396
 },
 "unsure": [],
 "script": 384,
@@ -39483,7 +39781,7 @@
 "greek_chapter": "PA.2.2",
 "i": 1284,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "τούτους τοὺς τρόπους comes last; fraction 0/9 gives the sentence start",
 "rules_word": 1284,
 "readers_better": null,
@@ -39492,11 +39790,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1284,
-"b": 1284
+"b": 1284,
+"end check": 1284,
+"end check, other model": 1284
 },
 "own": {
 "a": 1284,
-"b": 1284
+"b": 1284,
+"end check": 1284,
+"end check, other model": 1284
 },
 "unsure": [],
 "script": 1284,
@@ -39870,20 +40172,24 @@
 "greek_chapter": "PA.2.2",
 "i": 1962,
 "rule": "R3",
-"how": "two agree, over R3",
+"how": "all agree, over R3",
 "why": "οὐ τὸν αὐτὸν τρόπον begins here; R3's word splits \"no one substance\"",
 "rules_word": 1965,
 "readers_better": 1962,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 1962,
-"b": 1962
+"b": 1962,
+"end check": 1962,
+"end check, other model": 1962
 },
 "own": {
 "a": 1965,
-"b": 1965
+"b": 1965,
+"end check": 1965,
+"end check, other model": 1965
 },
 "unsure": [],
 "script": 1965,
@@ -40253,13 +40559,17 @@
 "a": 486,
 "b": 475,
 "third": 475,
-"recount": 475
+"recount": 475,
+"end check": 475,
+"end check, other model": 475
 },
 "own": {
 "a": 486,
 "b": 475,
 "third": 475,
-"recount": 475
+"recount": 475,
+"end check": 475,
+"end check, other model": 475
 },
 "unsure": [],
 "script": 473,
@@ -40396,7 +40706,7 @@
 "greek_chapter": "PA.2.3",
 "i": 783,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "after \"a stomachal sac\" comes the line before's οἷον γῆν ἐν αὑτοῖς; the roots comparison follows",
 "rules_word": 783,
 "readers_better": null,
@@ -40405,11 +40715,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 783,
-"b": 783
+"b": 783,
+"end check": 783,
+"end check, other model": 783
 },
 "own": {
 "a": 783,
-"b": 783
+"b": 783,
+"end check": 783,
+"end check, other model": 783
 },
 "unsure": [],
 "script": 783,
@@ -40466,7 +40780,7 @@
 "greek_chapter": "PA.2.3",
 "i": 938,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ζῴοις τοῖς ἐναίμοις = in such animals as have it",
 "rules_word": 938,
 "readers_better": null,
@@ -40475,11 +40789,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 938,
-"b": 938
+"b": 938,
+"end check": 938,
+"end check, other model": 938
 },
 "own": {
 "a": 938,
-"b": 938
+"b": 938,
+"end check": 938,
+"end check, other model": 938
 },
 "unsure": [],
 "script": 939,
@@ -40764,12 +41082,16 @@
 "readings": {
 "a": 240,
 "b": 240,
-"recount": 240
+"recount": 240,
+"end check": 240,
+"end check, other model": 240
 },
 "own": {
 "a": 240,
 "b": 240,
-"recount": 240
+"recount": 240,
+"end check": 240,
+"end check, other model": 240
 },
 "unsure": [],
 "script": 240,
@@ -40861,7 +41183,7 @@
 "greek_chapter": "PA.2.4",
 "i": 394,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τούτων τῶν ἰνῶν = these fibres; \"If\" is the line before's",
 "rules_word": 394,
 "readers_better": null,
@@ -40870,11 +41192,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 394,
-"b": 394
+"b": 394,
+"end check": 394,
+"end check, other model": 394
 },
 "own": {
 "a": 394,
-"b": 394
+"b": 394,
+"end check": 394,
+"end check, other model": 394
 },
 "unsure": [],
 "script": 394,
@@ -40931,7 +41257,7 @@
 "greek_chapter": "PA.2.4",
 "i": 559,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "ἡ ἐσχάτη τροφή = the ultimate nutriment",
 "rules_word": 559,
 "readers_better": null,
@@ -40940,11 +41266,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 559,
-"b": 559
+"b": 559,
+"end check": 559,
+"end check, other model": 559
 },
 "own": {
 "a": 559,
-"b": 559
+"b": 559,
+"end check": 559,
+"end check, other model": 559
 },
 "unsure": [],
 "script": 559,
@@ -41361,7 +41691,7 @@
 "greek_chapter": "PA.2.6",
 "i": 284,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "δέ = But opens the clause of ὤν = were",
 "rules_word": 284,
 "readers_better": null,
@@ -41370,11 +41700,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 284,
-"b": 284
+"b": 284,
+"end check": 284,
+"end check, other model": 284
 },
 "own": {
 "a": 284,
-"b": 284
+"b": 284,
+"end check": 284,
+"end check, other model": 284
 },
 "unsure": [],
 "script": 284,
@@ -42235,7 +42569,7 @@
 "greek_chapter": "PA.2.7",
 "i": 1075,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "θερμότατον καὶ ἐναιμότατον = hotter and richer in blood",
 "rules_word": 1075,
 "readers_better": null,
@@ -42244,11 +42578,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1075,
-"b": 1075
+"b": 1075,
+"end check": 1075,
+"end check, other model": 1075
 },
 "own": {
 "a": 1075,
-"b": 1075
+"b": 1075,
+"end check": 1075,
+"end check, other model": 1075
 },
 "unsure": [],
 "script": 1075,
@@ -42595,7 +42933,7 @@
 "greek_chapter": "PA.2.8",
 "i": 311,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "first phrase has no English; ἐν δὲ τοῖς μὴ ἔχουσι = and in animals that have no bones",
 "rules_word": 311,
 "readers_better": null,
@@ -42604,11 +42942,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 311,
-"b": 311
+"b": 311,
+"end check": 311,
+"end check, other model": 311
 },
 "own": {
 "a": 311,
-"b": 311
+"b": 311,
+"end check": 311,
+"end check, other model": 311
 },
 "unsure": [],
 "script": 311,
@@ -42959,20 +43301,24 @@
 "greek_chapter": "PA.2.9",
 "i": 75,
 "rule": "R3",
-"how": "two agree, over R3",
+"how": "all agree, over R3",
 "why": "71 is still χρῆται of the line before; καὶ ὡς ἑνί = either as though",
 "rules_word": 71,
 "readers_better": 75,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 75,
-"b": 75
+"b": 75,
+"end check": 75,
+"end check, other model": 75
 },
 "own": {
 "a": 71,
-"b": 71
+"b": 71,
+"end check": 71,
+"end check, other model": 71
 },
 "unsure": [],
 "script": 71,
@@ -43438,7 +43784,7 @@
 "greek_chapter": "PA.2.9",
 "i": 1004,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "δεῖ καί = again requires",
 "rules_word": 1004,
 "readers_better": null,
@@ -43447,11 +43793,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1004,
-"b": 1005
+"b": 1005,
+"end check": 1005,
+"end check, other model": 1005
 },
 "own": {
 "a": 1004,
-"b": 1005
+"b": 1005,
+"end check": 1005,
+"end check, other model": 1005
 },
 "unsure": [],
 "script": 1004,
@@ -43660,12 +44010,16 @@
 "readings": {
 "a": 1389,
 "b": 1389,
-"recount": 1389
+"recount": 1389,
+"end check": 1389,
+"end check, other model": 1389
 },
 "own": {
 "a": 1389,
 "b": 1389,
-"recount": 1389
+"recount": 1389,
+"end check": 1389,
+"end check, other model": 1389
 },
 "unsure": [],
 "script": 1389,
@@ -43732,12 +44086,16 @@
 "readings": {
 "a": 1555,
 "b": 1555,
-"recount": 1555
+"recount": 1555,
+"end check": 1555,
+"end check, other model": 1555
 },
 "own": {
 "a": 1555,
 "b": 1555,
-"recount": 1555
+"recount": 1555,
+"end check": 1555,
+"end check, other model": 1555
 },
 "unsure": [],
 "script": 1556,
@@ -44335,7 +44693,7 @@
 "greek_chapter": "PA.2.10",
 "i": 1061,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐν τοῖς ἔμπροσθεν = in the front part",
 "rules_word": 1061,
 "readers_better": null,
@@ -44344,11 +44702,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1061,
-"b": 1061
+"b": 1061,
+"end check": 1061,
+"end check, other model": 1061
 },
 "own": {
 "a": 1061,
-"b": 1061
+"b": 1061,
+"end check": 1061,
+"end check, other model": 1061
 },
 "unsure": [],
 "script": 1061,
@@ -44370,7 +44732,7 @@
 "greek_chapter": "PA.2.10",
 "i": 1159,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ὁρᾷ γάρ = because sight",
 "rules_word": 1159,
 "readers_better": null,
@@ -44379,11 +44741,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1159,
-"b": 1159
+"b": 1159,
+"end check": 1159,
+"end check, other model": 1159
 },
 "own": {
 "a": 1159,
-"b": 1159
+"b": 1159,
+"end check": 1159,
+"end check, other model": 1159
 },
 "unsure": [],
 "script": 1159,
@@ -44475,7 +44841,7 @@
 "greek_chapter": "PA.2.10",
 "i": 1349,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "τρόπον κειμένη = Were ... otherwise disposed, back to clause start",
 "rules_word": 1349,
 "readers_better": null,
@@ -44484,11 +44850,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1349,
-"b": 1349
+"b": 1349,
+"end check": 1349,
+"end check, other model": 1349
 },
 "own": {
 "a": 1349,
-"b": 1349
+"b": 1349,
+"end check": 1349,
+"end check, other model": 1349
 },
 "unsure": [],
 "script": 1349,
@@ -45608,12 +45978,16 @@
 "readings": {
 "a": 73,
 "b": 73,
-"recount": 73
+"recount": 73,
+"end check": 73,
+"end check, other model": 73
 },
 "own": {
 "a": 73,
 "b": 73,
-"recount": 73
+"recount": 73,
+"end check": 73,
+"end check, other model": 73
 },
 "unsure": [],
 "script": 73,
@@ -46336,11 +46710,11 @@
 "work": "PA",
 "chapter": "PA.2.16",
 "greek_chapter": "PA.2.16",
-"i": 1034,
-"rule": "R7",
-"how": "open",
-"why": "ἐποίησεν ἡ φύσις = nature has made, then 'man's tongue unlike that of' of b34",
-"rules_word": 1034,
+"i": 1026,
+"rule": "R1",
+"how": "three or more",
+"why": "own 3 (nature has made), earlier 2 (tongue unlike), \"man's\" supplied: stays",
+"rules_word": 1026,
 "readers_better": null,
 "better_votes": 0,
 "over_r3": false,
@@ -46349,13 +46723,17 @@
 "a": 1034,
 "b": 1034,
 "recount": 1026,
-"extra 1": 1026
+"extra 1": 1026,
+"extra 2": 1026,
+"extra 3": 1026
 },
 "own": {
 "a": 1034,
 "b": 1034,
 "recount": 1026,
-"extra 1": 1026
+"extra 1": 1026,
+"extra 2": 1026,
+"extra 3": 1026
 },
 "unsure": [],
 "script": 1032,
@@ -46366,9 +46744,9 @@
 "top": false,
 "closing": 0,
 "greek": "ἄλλοις ἐποίησεν ἡ φύσις, πρὸς ἐργασίας δύο καταχρησαμένη,",
-"words": "other animals and in accordance with",
+"words": "nature has made man's tongue unlike",
 "sent": [],
-"at": "other animals, and, in accordance with what I"
+"at": "nature has made man's tongue unlike that of"
 },
 {
 "n": "660a1",
@@ -46879,7 +47257,7 @@
 "greek_chapter": "PA.2.17",
 "i": 696,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ὧν ἡ φύσις = which are of a",
 "rules_word": 696,
 "readers_better": null,
@@ -46888,11 +47266,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 696,
-"b": 696
+"b": 696,
+"end check": 696,
+"end check, other model": 696
 },
 "own": {
 "a": 696,
-"b": 696
+"b": 696,
+"end check": 696,
+"end check, other model": 696
 },
 "unsure": [],
 "script": 696,
@@ -46955,7 +47337,7 @@
 "greek_chapter": "PA.2.17",
 "i": 838,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τῶν ἰχθύων = of the fishes",
 "rules_word": 838,
 "readers_better": null,
@@ -46964,11 +47346,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 838,
-"b": 838
+"b": 838,
+"end check": 838,
+"end check, other model": 838
 },
 "own": {
 "a": 838,
-"b": 838
+"b": 838,
+"end check": 838,
+"end check, other model": 838
 },
 "unsure": [],
 "script": 838,
@@ -47099,7 +47485,7 @@
 "greek_chapter": "PA.2.17",
 "i": 1062,
 "rule": "R7",
-"how": "two agree",
+"how": "all agree",
 "why": "καὶ πολύποσιν = and the Poulps, then seven earlier words; new sentence Τῶν δ' ἐντόμων",
 "rules_word": 1062,
 "readers_better": null,
@@ -47108,11 +47494,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1062,
-"b": 1062
+"b": 1062,
+"end check": 1062,
+"end check, other model": 1062
 },
 "own": {
 "a": 1062,
-"b": 1062
+"b": 1062,
+"end check": 1062,
+"end check, other model": 1062
 },
 "unsure": [],
 "script": 1062,
@@ -47134,7 +47524,7 @@
 "greek_chapter": "PA.2.17",
 "i": 1140,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "μυιῶν καὶ μελιττῶν = flies and bees",
 "rules_word": 1140,
 "readers_better": null,
@@ -47143,11 +47533,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1140,
-"b": 1140
+"b": 1140,
+"end check": 1140,
+"end check, other model": 1140
 },
 "own": {
 "a": 1140,
-"b": 1140
+"b": 1140,
+"end check": 1140,
+"end check, other model": 1140
 },
 "unsure": [],
 "script": 1141,
@@ -47431,13 +47825,17 @@
 "a": 232,
 "b": 227,
 "third": 227,
-"recount": 227
+"recount": 227,
+"end check": 227,
+"end check, other model": 232
 },
 "own": {
 "a": 232,
 "b": 227,
 "third": 227,
-"recount": 227
+"recount": 227,
+"end check": 227,
+"end check, other model": 232
 },
 "unsure": [],
 "script": 232,
@@ -47677,7 +48075,7 @@
 "greek_chapter": "PA.3.1",
 "i": 719,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "τροφῇ = the food; \"with\" is ἅμα of the line before",
 "rules_word": 719,
 "readers_better": null,
@@ -47686,11 +48084,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 719,
-"b": 719
+"b": 719,
+"end check": 718,
+"end check, other model": 720
 },
 "own": {
 "a": 719,
-"b": 719
+"b": 719,
+"end check": 718,
+"end check, other model": 720
 },
 "unsure": [],
 "script": 720,
@@ -47924,7 +48326,7 @@
 "greek_chapter": "PA.3.1",
 "i": 1220,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "διὸ καὶ τοὺς ὄνυχας = these latter also",
 "rules_word": 1220,
 "readers_better": null,
@@ -47933,11 +48335,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1220,
-"b": 1220
+"b": 1220,
+"end check": 1220,
+"end check, other model": 1220
 },
 "own": {
 "a": 1220,
-"b": 1220
+"b": 1220,
+"end check": 1220,
+"end check, other model": 1220
 },
 "unsure": [],
 "script": 1220,
@@ -49071,7 +49477,7 @@
 "greek_chapter": "PA.3.3",
 "i": 220,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τὴν ἀναπνοήν = in respiration",
 "rules_word": 220,
 "readers_better": null,
@@ -49080,11 +49486,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 220,
-"b": 220
+"b": 220,
+"end check": 220,
+"end check, other model": 220
 },
 "own": {
 "a": 220,
-"b": 220
+"b": 220,
+"end check": 220,
+"end check, other model": 220
 },
 "unsure": [],
 "script": 220,
@@ -49176,7 +49586,7 @@
 "greek_chapter": "PA.3.3",
 "i": 375,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "τι παρεισρυῇ = a morsel … slips",
 "rules_word": 375,
 "readers_better": null,
@@ -49185,11 +49595,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 375,
-"b": 375
+"b": 375,
+"end check": 375,
+"end check, other model": 375
 },
 "own": {
 "a": 375,
-"b": 375
+"b": 375,
+"end check": 375,
+"end check, other model": 375
 },
 "unsure": [],
 "script": 375,
@@ -50624,20 +51038,24 @@
 "greek_chapter": "PA.3.4",
 "i": 1825,
 "rule": "R3",
-"how": "two agree, over R3",
+"how": "all agree, over R3",
 "why": "καὶ θερμότατον starts here; most abundant is πλεῖστον of the line before",
 "rules_word": 1823,
 "readers_better": 1825,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 1825,
-"b": 1825
+"b": 1825,
+"end check": 1825,
+"end check, other model": 1825
 },
 "own": {
 "a": 1823,
-"b": 1823
+"b": 1823,
+"end check": 1823,
+"end check, other model": 1823
 },
 "unsure": [],
 "script": 1823,
@@ -51595,7 +52013,7 @@
 "greek_chapter": "PA.3.5",
 "i": 1010,
 "rule": "R2",
-"how": "two agree",
+"how": "all agree",
 "why": "ποιῷ = qualitative",
 "rules_word": 1010,
 "readers_better": null,
@@ -51604,11 +52022,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1010,
-"b": 1010
+"b": 1010,
+"end check": 1010,
+"end check, other model": 1010
 },
 "own": {
 "a": 1010,
-"b": 1010
+"b": 1010,
+"end check": 1010,
+"end check, other model": 1010
 },
 "unsure": [],
 "script": 1010,
@@ -52246,13 +52668,17 @@
 "a": 25,
 "b": 20,
 "third": 25,
-"extra 1": 25
+"end check": 25,
+"extra 1": 25,
+"end check, other model": 25
 },
 "own": {
 "a": 25,
 "b": 20,
 "third": 25,
-"extra 1": 25
+"end check": 25,
+"extra 1": 25,
+"end check, other model": 25
 },
 "unsure": [],
 "script": 25,
@@ -52383,7 +52809,7 @@
 "greek_chapter": "PA.3.7",
 "i": 350,
 "rule": "R7",
-"how": "all agree",
+"how": "three or more",
 "why": "having is followed by two livers, of the line before; then καθάπερ τῶν ἰχθύων",
 "rules_word": 350,
 "readers_better": 347,
@@ -52393,12 +52819,16 @@
 "readings": {
 "a": 350,
 "b": 350,
-"recount": 350
+"recount": 350,
+"end check": 346,
+"end check, other model": 350
 },
 "own": {
 "a": 350,
 "b": 350,
-"recount": 350
+"recount": 350,
+"end check": 346,
+"end check, other model": 350
 },
 "unsure": [
 "recount"
@@ -52868,7 +53298,7 @@
 "greek_chapter": "PA.3.7",
 "i": 1199,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "εἰς τὴν κύστιν ἀθροιζομένης comes after κατὰ τὴν ἰδίαν φύσιν; 4/29 of 1193-1236",
 "rules_word": 1199,
 "readers_better": null,
@@ -52877,11 +53307,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1199,
-"b": 1199
+"b": 1199,
+"end check": 1199,
+"end check, other model": 1199
 },
 "own": {
 "a": 1199,
-"b": 1199
+"b": 1199,
+"end check": 1199,
+"end check, other model": 1199
 },
 "unsure": [],
 "script": 1199,
@@ -53679,7 +54113,7 @@
 "greek_chapter": "PA.3.9",
 "i": 807,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "σωτηρίας = to ensure the safety",
 "rules_word": 807,
 "readers_better": null,
@@ -53688,11 +54122,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 807,
-"b": 807
+"b": 807,
+"end check": 809,
+"end check, other model": 806
 },
 "own": {
 "a": 807,
-"b": 807
+"b": 807,
+"end check": 809,
+"end check, other model": 806
 },
 "unsure": [],
 "script": 809,
@@ -53794,12 +54232,16 @@
 "readings": {
 "a": 1047,
 "b": 1047,
-"recount": 1047
+"recount": 1047,
+"end check": 1047,
+"end check, other model": 1047
 },
 "own": {
 "a": 1047,
 "b": 1047,
-"recount": 1047
+"recount": 1047,
+"end check": 1047,
+"end check, other model": 1047
 },
 "unsure": [],
 "script": 1047,
@@ -56820,24 +57262,28 @@
 "work": "PA",
 "chapter": "PA.4.2",
 "greek_chapter": "PA.4.2",
-"i": 867,
+"i": 872,
 "rule": "R3",
-"how": "open",
-"why": "falls inside \"on its character\" (ποιάν τιν' οὖσαν)",
+"how": "three or more, over R3",
+"why": "R3's word is in the line before's English (ποιάν τιν'); τοῦ ζῆν ἐλάττω ἢ πλείω starts here",
 "rules_word": 868,
-"readers_better": 867,
-"better_votes": 2,
+"readers_better": 870,
+"better_votes": 3,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 867,
 "b": 870,
-"third": 867
+"third": 867,
+"extra 2": 872,
+"extra 3": 872
 },
 "own": {
 "a": 868,
 "b": 868,
-"third": 868
+"third": 868,
+"extra 2": 868,
+"extra 3": 868
 },
 "unsure": [],
 "script": 868,
@@ -56848,11 +57294,11 @@
 "top": true,
 "closing": 7,
 "greek": "οὖσαν, τοῦ ζῆν ἐλάττω ἢ πλείω χρόνον. Καὶ τὸ τούτου",
-"words": "on its character should depend the",
+"words": "the length or the shortness of",
 "sent": [
 "objection"
 ],
-"at": "on its character should depend the length or"
+"at": "the length or the shortness of life. Nor"
 },
 {
 "n": "677b5",
@@ -57189,20 +57635,24 @@
 "greek_chapter": "PA.4.4",
 "i": 18,
 "rule": "R3",
-"how": "two agree",
+"how": "all agree",
 "why": "18/42 of 43 words = 18; exactly μεγάλην",
 "rules_word": 18,
-"readers_better": null,
-"better_votes": 0,
+"readers_better": 16,
+"better_votes": 1,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 18,
-"b": 18
+"b": 18,
+"end check": 18,
+"end check, other model": 18
 },
 "own": {
 "a": 18,
-"b": 18
+"b": 18,
+"end check": 18,
+"end check, other model": 18
 },
 "unsure": [],
 "script": 18,
@@ -57555,12 +58005,16 @@
 "readings": {
 "a": 249,
 "b": 249,
-"recount": 249
+"recount": 249,
+"end check": 249,
+"end check, other model": 249
 },
 "own": {
 "a": 249,
 "b": 249,
-"recount": 249
+"recount": 249,
+"end check": 249,
+"end check, other model": 249
 },
 "unsure": [],
 "script": 249,
@@ -57866,7 +58320,7 @@
 "greek_chapter": "PA.4.5",
 "i": 854,
 "rule": "R5",
-"how": "open",
+"how": "three or more",
 "why": "one word (μόνον) closes the sentence, more than 8 words follow; πλείω μὲν οὖν ἔχει = These then are the reasons",
 "rules_word": 854,
 "readers_better": null,
@@ -57876,12 +58330,16 @@
 "readings": {
 "a": 840,
 "b": 854,
-"third": 854
+"third": 854,
+"extra 2": 840,
+"extra 3": 854
 },
 "own": {
 "a": 840,
 "b": 854,
-"third": 854
+"third": 854,
+"extra 2": 840,
+"extra 3": 854
 },
 "unsure": [],
 "script": 854,
@@ -58265,7 +58723,7 @@
 "greek_chapter": "PA.4.5",
 "i": 1612,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "sentence start",
 "rules_word": 1612,
 "readers_better": null,
@@ -58274,11 +58732,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1612,
-"b": 1612
+"b": 1612,
+"end check": 1612,
+"end check, other model": 1612
 },
 "own": {
 "a": 1612,
-"b": 1612
+"b": 1612,
+"end check": 1612,
+"end check, other model": 1612
 },
 "unsure": [],
 "script": 1612,
@@ -58730,7 +59192,7 @@
 "greek_chapter": "PA.4.5",
 "i": 2476,
 "rule": "R6",
-"how": "open",
+"how": "three or more",
 "why": "μὴν οὐδὲ συνεχὲς = Now ... were the ovum to form a continuous ring; clause start, the rest supplied",
 "rules_word": 2476,
 "readers_better": null,
@@ -58740,16 +59202,21 @@
 "readings": {
 "a": 2488,
 "b": 2476,
-"third": 2476
+"third": 2476,
+"extra 2": 2476,
+"extra 3": 2476
 },
 "own": {
 "a": 2488,
 "b": 2476,
-"third": 2476
+"third": 2476,
+"extra 2": 2476,
+"extra 3": 2476
 },
 "unsure": [
 "a",
-"b"
+"b",
+"extra 3"
 ],
 "script": 2476,
 "script_rule": "R6",
@@ -58885,7 +59352,7 @@
 "greek_chapter": "PA.4.5",
 "i": 2839,
 "rule": "R1",
-"how": "two agree",
+"how": "three or more",
 "why": "πενταχῇ διῃρῆσθαι = five divisions, ahead of πρὸς ἑκάστῳ (one for each)",
 "rules_word": 2839,
 "readers_better": null,
@@ -58894,11 +59361,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 2837,
-"b": 2839
+"b": 2839,
+"end check": 2837,
+"end check, other model": 2844
 },
 "own": {
 "a": 2837,
-"b": 2839
+"b": 2839,
+"end check": 2837,
+"end check, other model": 2844
 },
 "unsure": [],
 "script": 2839,
@@ -59272,7 +59743,7 @@
 "greek_chapter": "PA.4.5",
 "i": 3562,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἐκχυμίζει = suck out its juices",
 "rules_word": 3562,
 "readers_better": null,
@@ -59281,11 +59752,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 3562,
-"b": 3562
+"b": 3562,
+"end check": 3562,
+"end check, other model": 3561
 },
 "own": {
 "a": 3562,
-"b": 3562
+"b": 3562,
+"end check": 3562,
+"end check, other model": 3561
 },
 "unsure": [],
 "script": 3561,
@@ -61074,22 +61549,26 @@
 "greek_chapter": "PA.4.9",
 "i": 51,
 "rule": "R5",
-"how": "open",
+"how": "three or more",
 "why": "four words close the sentence, 8 words of ἐντὸς τῶν ὀφθαλμῶν follow; 24/28 of 38 words (18-55) = 33",
 "rules_word": 51,
 "readers_better": 56,
-"better_votes": 2,
+"better_votes": 3,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 50,
 "b": 56,
-"third": 51
+"third": 51,
+"extra 2": 56,
+"extra 3": 51
 },
 "own": {
 "a": 50,
 "b": 56,
-"third": 51
+"third": 51,
+"extra 2": 56,
+"extra 3": 51
 },
 "unsure": [],
 "script": 51,
@@ -61398,7 +61877,7 @@
 "greek_chapter": "PA.4.9",
 "i": 603,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "διὰ τό = owing to",
 "rules_word": 603,
 "readers_better": null,
@@ -61407,11 +61886,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 603,
-"b": 603
+"b": 603,
+"end check": 603,
+"end check, other model": 603
 },
 "own": {
 "a": 603,
-"b": 603
+"b": 603,
+"end check": 603,
+"end check, other model": 603
 },
 "unsure": [],
 "script": 603,
@@ -62357,7 +62840,7 @@
 "greek_chapter": "PA.4.10",
 "i": 934,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "ἄνδρας = adults",
 "rules_word": 934,
 "readers_better": null,
@@ -62366,11 +62849,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 934,
-"b": 934
+"b": 934,
+"end check": 933,
+"end check, other model": 934
 },
 "own": {
 "a": 934,
-"b": 934
+"b": 934,
+"end check": 933,
+"end check, other model": 934
 },
 "unsure": [],
 "script": 934,
@@ -62497,22 +62984,26 @@
 "greek_chapter": "PA.4.10",
 "i": 1110,
 "rule": "R1",
-"how": "open",
+"how": "three or more",
 "why": "εἴρηται; R7 as written stops at the first semicolon, where none of this line's words follow",
 "rules_word": 1110,
 "readers_better": 1136,
-"better_votes": 2,
+"better_votes": 3,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 1136,
 "b": 1110,
-"third": 1110
+"third": 1110,
+"extra 2": 1136,
+"extra 3": 1110
 },
 "own": {
 "a": 1136,
 "b": 1110,
-"third": 1110
+"third": 1110,
+"extra 2": 1136,
+"extra 3": 1110
 },
 "unsure": [],
 "script": 1110,
@@ -62622,13 +63113,17 @@
 "a": 1381,
 "b": 1376,
 "third": 1376,
-"recount": 1381
+"recount": 1381,
+"extra 2": 1381,
+"extra 3": 1376
 },
 "own": {
 "a": 1381,
 "b": 1376,
 "third": 1376,
-"recount": 1381
+"recount": 1381,
+"extra 2": 1381,
+"extra 3": 1376
 },
 "unsure": [],
 "script": 1377,
@@ -63888,22 +64383,26 @@
 "greek_chapter": "PA.4.10",
 "i": 3652,
 "rule": "R5",
-"how": "open",
+"how": "three or more",
 "why": "four words close the sentence and eight words of σημείου γ' follow; 14/18 of 3632-3657",
 "rules_word": 3652,
 "readers_better": 3658,
-"better_votes": 1,
+"better_votes": 2,
 "over_r3": false,
 "sentence_opener": null,
 "readings": {
 "a": 3652,
 "b": 3643,
-"third": 3652
+"third": 3652,
+"extra 2": 3643,
+"extra 3": 3652
 },
 "own": {
 "a": 3652,
 "b": 3643,
-"third": 3652
+"third": 3652,
+"extra 2": 3643,
+"extra 3": 3652
 },
 "unsure": [],
 "script": 3652,
@@ -64142,11 +64641,11 @@
 "work": "PA",
 "chapter": "PA.4.10",
 "greek_chapter": "PA.4.10",
-"i": 4112,
-"rule": "R6",
-"how": "open",
-"why": "αὐτῶν = of these animals; clause opens with γάρ = For",
-"rules_word": 4112,
+"i": 4115,
+"rule": "R1",
+"how": "three or more",
+"why": "αὐτῶν = of these animals; in some = τὰ μέν, line before",
+"rules_word": 4115,
 "readers_better": null,
 "better_votes": 0,
 "over_r3": false,
@@ -64155,13 +64654,17 @@
 "a": 4112,
 "b": 4115,
 "third": 4112,
-"recount": 4115
+"recount": 4115,
+"extra 2": 4112,
+"extra 3": 4115
 },
 "own": {
 "a": 4112,
 "b": 4115,
 "third": 4112,
-"recount": 4115
+"recount": 4115,
+"extra 2": 4112,
+"extra 3": 4115
 },
 "unsure": [],
 "script": 4115,
@@ -64172,11 +64675,11 @@
 "top": false,
 "closing": 0,
 "greek": "γὰρ μώνυχα αὐτῶν ἐστι τὰ δὲ διχηλὰ τὰ δὲ πολυσχιδῆ,",
-"words": "For in some of these animals",
+"words": "of these animals there is a",
 "sent": [
 "differ"
 ],
-"at": "For in some of these animals there is"
+"at": "of these animals there is a solid hoof,"
 },
 {
 "n": "690a10",
@@ -65059,7 +65562,7 @@
 "greek_chapter": "PA.4.11",
 "i": 1039,
 "rule": "R1",
-"how": "two agree",
+"how": "all agree",
 "why": "καὶ δακεῖν = and biting",
 "rules_word": 1039,
 "readers_better": null,
@@ -65068,11 +65571,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 1039,
-"b": 1039
+"b": 1039,
+"end check": 1039,
+"end check, other model": 1039
 },
 "own": {
 "a": 1039,
-"b": 1039
+"b": 1039,
+"end check": 1039,
+"end check, other model": 1039
 },
 "unsure": [],
 "script": 1039,
@@ -65170,20 +65677,24 @@
 "greek_chapter": "PA.4.11",
 "i": 1242,
 "rule": "R3",
-"how": "two agree, over R3",
+"how": "all agree, over R3",
 "why": "εἰς τοὔπισθεν = backwards; their head is the line before's",
 "rules_word": 1240,
 "readers_better": 1242,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 1242,
-"b": 1242
+"b": 1242,
+"end check": 1242,
+"end check, other model": 1242
 },
 "own": {
 "a": 1240,
-"b": 1240
+"b": 1240,
+"end check": 1240,
+"end check, other model": 1240
 },
 "unsure": [],
 "script": 1240,
@@ -65495,7 +66006,7 @@
 "greek_chapter": "PA.4.12",
 "i": 95,
 "rule": "R6",
-"how": "two agree",
+"how": "all agree",
 "why": "clause opens with this line's words",
 "rules_word": 95,
 "readers_better": null,
@@ -65504,11 +66015,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 95,
-"b": 95
+"b": 95,
+"end check": 95,
+"end check, other model": 95
 },
 "own": {
 "a": 95,
-"b": 95
+"b": 95,
+"end check": 95,
+"end check, other model": 95
 },
 "unsure": [],
 "script": 97,
@@ -65810,22 +66325,26 @@
 "greek_chapter": "PA.4.12",
 "i": 656,
 "rule": "R3",
-"how": "open",
+"how": "three or more, over R3",
 "why": "653 is inside the line before's phrase; διόπερ ἀντὶ ὠμοπλάτης, nearly all the line, starts at 656",
 "rules_word": 653,
 "readers_better": 656,
-"better_votes": 2,
+"better_votes": 4,
 "over_r3": true,
 "sentence_opener": null,
 "readings": {
 "a": 652,
 "b": 656,
-"third": 656
+"third": 656,
+"extra 2": 656,
+"extra 3": 656
 },
 "own": {
 "a": 653,
 "b": 653,
-"third": 653
+"third": 653,
+"extra 2": 653,
+"extra 3": 653
 },
 "unsure": [],
 "script": 653,
@@ -66544,12 +67063,16 @@
 "readings": {
 "a": 2045,
 "b": 2045,
-"recount": 2045
+"recount": 2045,
+"end check": 2045,
+"end check, other model": 2045
 },
 "own": {
 "a": 2045,
 "b": 2045,
-"recount": 2045
+"recount": 2045,
+"end check": 2045,
+"end check, other model": 2045
 },
 "unsure": [],
 "script": 2045,
@@ -66818,7 +67341,7 @@
 "greek_chapter": "PA.4.13",
 "i": 193,
 "rule": "R4",
-"how": "two agree",
+"how": "all agree",
 "why": "μὴ σαρκῶδες εἶναι comes after τὸ πλάτος τὸ ἐμπρόσθιον; 1/24 of words 191-231",
 "rules_word": 193,
 "readers_better": null,
@@ -66827,11 +67350,15 @@
 "sentence_opener": null,
 "readings": {
 "a": 193,
-"b": 193
+"b": 193,
+"end check": 193,
+"end check, other model": 191
 },
 "own": {
 "a": 193,
-"b": 193
+"b": 193,
+"end check": 193,
+"end check, other model": 191
 },
 "unsure": [],
 "script": 193,
@@ -67003,12 +67530,16 @@
 "readings": {
 "a": 525,
 "b": 525,
-"recount": 525
+"recount": 525,
+"end check": 524,
+"end check, other model": 525
 },
 "own": {
 "a": 525,
 "b": 525,
-"recount": 525
+"recount": 525,
+"end check": 524,
+"end check, other model": 525
 },
 "unsure": [],
 "script": 526,
@@ -67213,7 +67744,7 @@
 "greek_chapter": "PA.4.13",
 "i": 1023,
 "rule": "R1",
-"how": "open",
+"how": "three or more",
 "why": "ὅτι = For opens the sentence",
 "rules_word": 1023,
 "readers_better": 1023,
@@ -67223,12 +67754,16 @@
 "readings": {
 "a": 1027,
 "b": 1023,
-"third": 1023
+"third": 1023,
+"extra 2": 1023,
+"extra 3": 1023
 },
 "own": {
 "a": 1027,
 "b": 1023,
-"third": 1023
+"third": 1023,
+"extra 2": 1023,
+"extra 3": 1023
 },
 "unsure": [],
 "script": 1027,
@@ -67327,7 +67862,7 @@
 "greek_chapter": "PA.4.13",
 "i": 1228,
 "rule": "R2",
-"how": "open",
+"how": "three or more",
 "why": "τὴν φύσιν μᾶλλον = with more force and rapidity",
 "rules_word": 1228,
 "readers_better": null,
@@ -67338,13 +67873,17 @@
 "a": 1233,
 "b": 1228,
 "third": 1228,
-"recount": 1233
+"recount": 1233,
+"extra 2": 1228,
+"extra 3": 1228
 },
 "own": {
 "a": 1233,
 "b": 1228,
 "third": 1228,
-"recount": 1233
+"recount": 1233,
+"extra 2": 1228,
+"extra 3": 1228
 },
 "unsure": [],
 "script": 1233,
