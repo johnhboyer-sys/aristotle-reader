@@ -27,8 +27,8 @@ for work in sys.argv[3:]:
     for e in E:
         if e['bekker'] not in got or not got[e['bekker']][1]['real']: miss.append(e['bekker']); continue
         c, t = got[e['bekker']]
-        rest = c['text'][t['offset']:].split()[:6]      # the column may end within six words
-        if not rest or rest != e['at'].split()[:len(rest)]: off.append((e['bekker'], c['text'][t['offset']:][:40], e['at'][:40]))
+        want_ = e['at'].split()[:6]; rest = c['text'][t['offset']:].split()[:len(want_)]      # the column, or the phrase, may end within six words
+        if not rest or rest != want_[:len(rest)]: off.append((e['bekker'], c['text'][t['offset']:][:40], e['at'][:40]))
     back = [(c['column'], a['n'], b['n']) for c in new['chunks'] for a, b in zip(c['bekker'], c['bekker'][1:]) if b['n'] <= a['n'] or b['offset'] < a['offset']]; extra = [k for k, (c, t) in got.items() if k not in {e['bekker'] for e in E}]
     same = letters(old) == letters(new); bad += bool(miss or off or not same or back and work not in MOVED)
     print(f"{work}: {len(E)} in the file, {len(E) - len(miss) - len(off)} on their phrase; missing {miss}; elsewhere {off[:4]}{'…' if len(off) > 4 else ''}; run back {back}; numbers of the stage's own {extra}; same English {same} ({len(words(new))} words)")
