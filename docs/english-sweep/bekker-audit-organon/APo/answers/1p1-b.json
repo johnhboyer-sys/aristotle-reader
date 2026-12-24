@@ -1,0 +1,548 @@
+[
+ {
+  "n": "71a1",
+  "i": 0,
+  "w": "All instruction given or",
+  "rule": "R3",
+  "why": "column's first line, opens the sentence and chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a5",
+  "i": 39,
+  "w": "and so are the",
+  "rule": "R6",
+  "why": "homoios de kai = 'and so', clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a10",
+  "i": 98,
+  "w": "use either example",
+  "rule": "R1",
+  "why": "dia = 'use', the first word not of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a15",
+  "i": 163,
+  "w": "that 'triangle' means so",
+  "rule": "R1",
+  "why": "hoti = 'that'; only 'triangle' is earlier, own words outnumber it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a20",
+  "i": 243,
+  "w": "the student knew beforehand",
+  "rule": "R6",
+  "why": "R1 is 'are equal' (253), but the clause opens with 'the student knew beforehand', proeidei of this line; earlier 4 (that, of every triangle), own 6 (the student knew beforehand the angles): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a25",
+  "i": 348,
+  "w": "or before he actually",
+  "rule": "R1",
+  "why": "e labein = 'or before he actually drew'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a30",
+  "i": 432,
+  "w": "either a man will",
+  "rule": "R1",
+  "why": "e gar = 'either', after the colon",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b1",
+  "i": 532,
+  "w": "they know to be",
+  "rule": "R3",
+  "why": "530 + round(1/29 x 47) = 532",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b5",
+  "i": 594,
+  "w": "or 'every rectilinear figure",
+  "rule": "R1",
+  "why": "e ho su oidas = 'or every'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b9",
+  "i": 0,
+  "w": "We suppose ourselves to",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b10",
+  "i": 16,
+  "w": "in the accidental way",
+  "rule": "R1",
+  "why": "tropon ton kata symbebekos = 'in the accidental way'; 'sophist' follows in the same phrase",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b15",
+  "i": 94,
+  "w": "are also actually, in",
+  "rule": "R2",
+  "why": "kai echousin = 'are also actually'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b20",
+  "i": 180,
+  "w": "is correct, the premisses",
+  "rule": "R7",
+  "why": "R1 is 'my thesis' (171): own 2 (my thesis), earlier 5 (the nature of scientific knowing): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b25",
+  "i": 238,
+  "w": "productive of scientific knowledge",
+  "rule": "R2",
+  "why": "own 4 (productive of scientific knowledge), earlier 4 (will not be demonstration): tie, stays; too few between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b30",
+  "i": 327,
+  "w": "and prior to it",
+  "rule": "R7",
+  "why": "R1 is 'must be' (316): own 2, earlier 6 (the causes, better known than it): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a1",
+  "i": 398,
+  "w": "and what is prior",
+  "rule": "R3",
+  "why": "381 + round(10/15 x 26) = 398",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a5",
+  "i": 449,
+  "w": "and they are thus",
+  "rule": "R7",
+  "why": "R1 is 'particular causes' (443): own 2, earlier 4 (are nearest to sense): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a10",
+  "i": 534,
+  "w": "it assumes either part",
+  "rule": "R6",
+  "why": "homoios lambanousa = 'it assumes', clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a15",
+  "i": 611,
+  "w": "of syllogism a 'thesis'",
+  "rule": "R7",
+  "why": "R1 is 'I call' (605): own 2, earlier 4 (an immediate basic truth): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a20",
+  "i": 692,
+  "w": "i.e. asserts either",
+  "rule": "R1",
+  "why": "hoion lego = 'i.e. asserts'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a25",
+  "i": 765,
+  "w": "Now since the required",
+  "rule": "R1",
+  "why": "opens the sentence and paragraph",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a30",
+  "i": 843,
+  "w": "e.g. the cause",
+  "rule": "R1",
+  "why": "hoion = 'e.g.'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a35",
+  "i": 939,
+  "w": "this paradox if a",
+  "rule": "R1",
+  "why": "touto = 'this paradox'; 'we are faced with' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b1",
+  "i": 1011,
+  "w": "being demonstrated: more than",
+  "rule": "R3",
+  "why": "972 + round(23/50 x 84) = 1011",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b5",
+  "i": 0,
+  "w": "Some hold that, owing",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b10",
+  "i": 65,
+  "w": "if behind the prior",
+  "rule": "R1",
+  "why": "hon me esti prota = 'if behind the prior stands no primary', set before the earlier line's clause; own 7, earlier 7: tie, stays",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "72b15",
+  "i": 151,
+  "w": "rests on the mere",
+  "rule": "R2",
+  "why": "ex hypotheseos = 'rests on the mere supposition'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b20",
+  "i": 218,
+  "w": "is independent of demonstration",
+  "rule": "R2",
+  "why": "anapodeikton = 'is independent of demonstration'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b25",
+  "i": 312,
+  "w": "circular demonstration is clearly",
+  "rule": "R1",
+  "why": "kykloi = 'circular'; translator puts the grounds (72b26-28) first",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "72b30",
+  "i": 362,
+  "w": "But if we accept",
+  "rule": "R6",
+  "why": "ei d' houtos = 'But if', sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b35",
+  "i": 447,
+  "w": "an easy way of",
+  "rule": "R2",
+  "why": "rhaidion deixai = 'an easy way of proving'; own 5, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a1",
+  "i": 518,
+  "w": "and if B is",
+  "rule": "R3",
+  "why": "508 + round(11/26 x 24) = 518",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a5",
+  "i": 575,
+  "w": "that if A is",
+  "rule": "R7",
+  "why": "R1 is 'demonstration' (568): own 1, earlier 6 (are in the position of saying): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a10",
+  "i": 628,
+  "w": "two premisses constitute the",
+  "rule": "R1",
+  "why": "ek dyo = 'two premisses'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a15",
+  "i": 705,
+  "w": "But it has also",
+  "rule": "R1",
+  "why": "dedeiktai de kai = 'But it has also been shown'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a20",
+  "i": 769,
+  "w": "everything can be demonstrated",
+  "rule": "R1",
+  "why": "panton = 'everything'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a21",
+  "i": 0,
+  "w": "Since the object of",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a25",
+  "i": 48,
+  "w": "what are the premisses",
+  "rule": "R1",
+  "why": "ek tinon = 'what'; 'we must consider' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a30",
+  "i": 125,
+  "w": "of every instance of",
+  "rule": "R7",
+  "why": "R1 is 'animal' (121): own 1, earlier 2 or 3 (is truly predicable = kata): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a35",
+  "i": 225,
+  "w": "in its essential nature",
+  "rule": "R1",
+  "why": "toi ti estin = 'in its essential nature'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a40",
+  "i": 295,
+  "w": "even, prime and compound",
+  "rule": "R1",
+  "why": "artion = 'even'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b1",
+  "i": 301,
+  "w": "oblong, to number",
+  "rule": "R3",
+  "why": "214 + round(67/69 x 90) = 301",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b5",
+  "i": 365,
+  "w": "e.g. musical or",
+  "rule": "R1",
+  "why": "hoion = 'e.g.'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b10",
+  "i": 450,
+  "w": "In another sense again",
+  "rule": "R1",
+  "why": "eti d' allon tropon, sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b15",
+  "i": 530,
+  "w": "the cutting, because the",
+  "rule": "R2",
+  "why": "sphagen = 'the cutting'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b20",
+  "i": 640,
+  "w": "in line must be",
+  "rule": "R1",
+  "why": "grammei = 'in line'; 'e.g.' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b25",
+  "i": 718,
+  "w": "Thus, then, we have",
+  "rule": "R6",
+  "why": "men oun = 'Thus, then', sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b30",
+  "i": 791,
+  "w": "point and straight belong",
+  "rule": "R1",
+  "why": "hyparchei stigme = 'point ... belong'; own 4, earlier 3 (to line essentially): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b35",
+  "i": 888,
+  "w": "that a figure has",
+  "rule": "R1",
+  "why": "kata schematos hoti = 'that a figure'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b40",
+  "i": 966,
+  "w": "can be shown to",
+  "rule": "R1",
+  "why": "deiknytai = 'can be shown'; only proton comes late, so not R4; own words outnumber earlier: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a1",
+  "i": 1001,
+  "w": "question belongs commensurately and",
+  "rule": "R3",
+  "why": "964 + round(14/41 x 109) = 1001",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a4",
+  "i": 0,
+  "w": "We must not fail",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a5",
+  "i": 12,
+  "w": "because our conclusion is",
+  "rule": "R1",
+  "why": "kai me hyparchein to deiknymenon = 'because our conclusion is not'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a10",
+  "i": 88,
+  "w": "of a larger whole",
+  "rule": "R5",
+  "why": "three words close the sentence, 12 of the earlier line's words follow: fraction, 34 + round(36/39 x 58) = 88",
+  "free": false,
+  "objection": {
+   "i": 92,
+   "w": "for then the demonstration",
+   "why": "the fraction falls inside 'a part of a larger whole', the English of 74a9; the line's own new sentence begins at 'for then'"
+  }
+ },
+ {
+  "n": "74a15",
+  "i": 197,
+  "w": "is true of every",
+  "rule": "R2",
+  "why": "epi pason einai = 'is true of every instance'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a20",
+  "i": 293,
+  "w": "of them all by",
+  "rule": "R1",
+  "why": "kata panton = 'of them all'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a25",
+  "i": 365,
+  "w": "possessing universally. Hence, even",
+  "rule": "R2",
+  "why": "hyparchein = 'possessing'; own 1, earlier 1 (universally): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a30",
+  "i": 441,
+  "w": "other species of triangle",
+  "rule": "R2",
+  "why": "trigonon heteron = 'other species of triangle'; own 4, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a35",
+  "i": 543,
+  "w": "and the attribute belongs",
+  "rule": "R6",
+  "why": "hyparchei d' = 'and the attribute belongs', clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74b1",
+  "i": 650,
+  "w": "and the attribute remains",
+  "rule": "R3",
+  "why": "631 + round(14/17 x 23) = 650",
+  "free": false,
+  "objection": null
+ }
+]

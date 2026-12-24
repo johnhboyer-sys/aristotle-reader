@@ -1,0 +1,300 @@
+[
+ {
+  "n": "81b15",
+  "i": 59,
+  "w": "these are the fundamentals",
+  "rule": "R1",
+  "why": "αὗταί εἰσι = 'these are'; R7 count own 2, earlier 4 (the fundamentals and so-called), but fewer than three own words follow in the sentence: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81b20",
+  "i": 131,
+  "w": "is based on premisses",
+  "rule": "R1",
+  "why": "γίνεται = 'is based'; own 2, earlier 2 (on premisses): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "82a21",
+  "i": 4,
+  "w": "that if the predications",
+  "rule": "R1",
+  "why": "Ὅτι = 'that'; 'it is clear' is δῆλον of the next line",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "Now it is clear",
+   "why": "the line opens the chapter and 'Now' is its own μὲν οὖν"
+  }
+ },
+ {
+  "n": "82a36",
+  "i": 11,
+  "w": "clearly it will terminate",
+  "rule": "R1",
+  "why": "Φανερόν = 'clearly', set after the next line's if-clause",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "Further if in affirmative",
+   "why": "the line opens the chapter and 'Further' is its own δὲ καί"
+  }
+ },
+ {
+  "n": "82b1",
+  "i": 46,
+  "w": "itself attributable to a",
+  "rule": "R3",
+  "why": "column's first line: 19 + round(21/49 x 64) = 46",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "82b20",
+  "i": 331,
+  "w": "which is denied of",
+  "rule": "R7",
+  "why": "opens on 'has' (ὑπάρχει): own 1, earlier 3 (a further predicate = ἄλλο), five own words follow: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b5",
+  "i": 615,
+  "w": "of a further subject",
+  "rule": "R2",
+  "why": "κατ' ἄλλου finishes the clause; own 11, earlier 2 (is infinite): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b10",
+  "i": 676,
+  "w": "for this would equate",
+  "rule": "R6",
+  "why": "αὐτὸ ὅπερ αὐτό τι, back to the start of its clause, which opens on this line's γάρ",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "83b25",
+  "i": 935,
+  "w": "nor the descending series",
+  "rule": "R4",
+  "why": "ἓν καθ' ἑνός comes after οὔτ' εἰς τὸ κάτω and the verb: 927 + round(4/14 x 27) = 935",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "84b5",
+  "i": 28,
+  "w": "of all instances of",
+  "rule": "R4",
+  "why": "'of one another' (θατέρου κατὰ θατέρου) follows the rest of the line: 0 + round(22/38 x 48) = 28",
+  "settled": true,
+  "better": {
+   "i": 22,
+   "w": "either not at all",
+   "why": "the fraction falls inside 'not of all instances'; the line's own English begins at 'either'"
+  }
+ },
+ {
+  "n": "84b15",
+  "i": 216,
+  "w": "one subject genus and",
+  "rule": "R1",
+  "why": "τῷ αὐτῷ γένει; 'within' is ἐν of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "84b20",
+  "i": 259,
+  "w": "there is a middle",
+  "rule": "R4",
+  "why": "ἔστι τι μέσον follows 'this can be demonstrated': 244 + round(11/33 x 45) = 259",
+  "settled": true,
+  "better": {
+   "i": 254,
+   "w": "this can be demonstrated",
+   "why": "the line's own English begins at this clause start (ἔστι δεῖξαι)"
+  }
+ },
+ {
+  "n": "85a1",
+  "i": 569,
+  "w": "and in the knowledge",
+  "rule": "R3",
+  "why": "column's first line: 531 + round(31/40 x 49) = 569",
+  "settled": true,
+  "better": {
+   "i": 566,
+   "w": "an immediate premiss and",
+   "why": "the fraction passes over πρότασις ἄμεσος, the line's opening words"
+  }
+ },
+ {
+  "n": "85a5",
+  "i": 640,
+  "w": "all B is C",
+  "rule": "R1",
+  "why": "τῷ μὲν Β παντὶ τὸ Γ; 'the premisses required are' is supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85a10",
+  "i": 709,
+  "w": "and E is the",
+  "rule": "R7",
+  "why": "opens on 'will' (πεσεῖται): own 2 (will, fall), earlier 3 (never, beyond E): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85a30",
+  "i": 225,
+  "w": "rather than the commensurately",
+  "rule": "R1",
+  "why": "καθόλου μᾶλλον; own 5, earlier 2 (so demonstrates): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85b5",
+  "i": 409,
+  "w": "universal than to particular",
+  "rule": "R5",
+  "why": "four closing words, R1 place 'The first argument' (400) with 9 earlier words after it: 396 + round(11/15 x 18) = 409",
+  "settled": true,
+  "better": {
+   "i": 412,
+   "w": "particular demonstration If equality",
+   "why": "409 splits 'commensurate and universal', the line before; μέρος, the line's first word, is 'particular'"
+  }
+ },
+ {
+  "n": "85b20",
+  "i": 682,
+  "w": "any more than we",
+  "rule": "R1",
+  "why": "οὐδὲν μᾶλλον ἤ, second part of the run; 'we need make a similar supposition' is supplied: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "85b30",
+  "i": 845,
+  "w": "the last step of",
+  "rule": "R1",
+  "why": "τὸ ἔσχατον comes before πέρας; the words that follow are mostly the line's own: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "86a25",
+  "i": 1386,
+  "w": "a potential grasp-of the",
+  "rule": "R2",
+  "why": "δυνάμει, second part of the run; to the dash own 2, earlier 1 (grasp): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "86b1",
+  "i": 119,
+  "w": "suppose two demonstrations of",
+  "rule": "R3",
+  "why": "column's first line: 92 + round(20/40 x 54) = 119",
+  "settled": true,
+  "better": {
+   "i": 136,
+   "w": "B C and D",
+   "why": "the fraction falls on ἔστω of the line before; Β Γ Δ opens the line"
+  }
+ },
+ {
+  "n": "87b25",
+  "i": 67,
+  "w": "general Consequently if chance",
+  "rule": "R2",
+  "why": "ἐπὶ τὸ πολύ is the 'general' of the condition; the earlier 'general' (62) is τοιοῦτον, later in the line",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88a1",
+  "i": 188,
+  "w": "of the eclipse we",
+  "rule": "R3",
+  "why": "column's first line: 166 + round(16/18 x 25) = 188",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88a35",
+  "i": 217,
+  "w": "fit in as middle",
+  "rule": "R1",
+  "why": "μέσα ἁρμόττειν; 'could only' is ἀνάγκη of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b10",
+  "i": 379,
+  "w": "since the number of",
+  "rule": "R6",
+  "why": "ἀπείρων ὄντων, back to the clause start; one late word (limited) is not enough for R4; own 7, earlier 6: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b15",
+  "i": 456,
+  "w": "can be identified with",
+  "rule": "R2",
+  "why": "γίγνεται ταὐτά; own 5 (can be identified with everything), earlier at most 5 (in that sense of identity): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b20",
+  "i": 537,
+  "w": "of a new immediate",
+  "rule": "R2",
+  "why": "προτάσεως ἀμέσου closes the sentence; 'of a' goes with 'premiss'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "88b25",
+  "i": 626,
+  "w": "But that this cannot",
+  "rule": "R5",
+  "why": "one English clause renders both τωνδὶ ταδί pairs: if its 8 words count as the line before's, R5 moves to 626; if as this line's own, R2 keeps 618",
+  "settled": false,
+  "better": null
+ },
+ {
+  "n": "89a25",
+  "i": 446,
+  "w": "it is only in",
+  "rule": "R1",
+  "why": "οὕτω καὶ ἐπιστήμη καὶ δόξα, set before the ὥσπερ clause; earlier words outnumber own, but no three own words follow them: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "89b1",
+  "i": 687,
+  "w": "thing as both capable",
+  "rule": "R3",
+  "why": "column's first line: 680 + round(6/13 x 16) = 687",
+  "settled": true,
+  "better": null
+ }
+]

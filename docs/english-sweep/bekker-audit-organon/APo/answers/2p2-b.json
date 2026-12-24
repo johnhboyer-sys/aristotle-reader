@@ -1,0 +1,432 @@
+[
+ {
+  "n": "92a34",
+  "i": 0,
+  "w": "How then by definition",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92a35",
+  "i": 9,
+  "w": "essential nature We cannot",
+  "rule": "R1",
+  "why": "ἐστιν closes τὸ τί ἐστιν, 'essential nature'; too few words between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b1",
+  "i": 60,
+  "w": "the essential nature of",
+  "rule": "R3",
+  "why": "55 + round(3/12 x 21) = 60",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b5",
+  "i": 116,
+  "w": "what human-or any",
+  "rule": "R1",
+  "why": "τί ἐστιν ἄνθρωπος; 'He who knows' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b10",
+  "i": 196,
+  "w": "and demonstration another single",
+  "rule": "R7",
+  "why": "R1 on 'exhibits' (192): own 1 (exhibits), earlier 3 (one single thing): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b15",
+  "i": 265,
+  "w": "and this is the",
+  "rule": "R5",
+  "why": "one word (ἔστιν, 'the being') closes the sentence, 8 words of the earlier line between; next clause ὅπερ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b20",
+  "i": 345,
+  "w": "definition does not prove",
+  "rule": "R1",
+  "why": "δεικνύουσιν οἱ ὁριζόμενοι; 'that' is ὡς; own 2 (definition, does), earlier 1 (not): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b25",
+  "i": 426,
+  "w": "ask why",
+  "rule": "R1",
+  "why": "λέγειν; 'one can always' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b30",
+  "i": 492,
+  "w": "since even non-existents can",
+  "rule": "R6",
+  "why": "R1 on 'even'; clause opens with 'since' (γάρ), the line's own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b35",
+  "i": 573,
+  "w": "from these considerations that",
+  "rule": "R1",
+  "why": "ἐκ τούτων; 'It appears' is φαίνεται of the next line",
+  "free": false,
+  "objection": {
+   "i": 570,
+   "w": "It appears then from",
+   "why": "the line opens the sentence, and the number would pass over the sentence's first words"
+  }
+ },
+ {
+  "n": "93a1",
+  "i": 0,
+  "w": "We must now start",
+  "rule": "R3",
+  "why": "0/28: sentence start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93a5",
+  "i": 59,
+  "w": "and the proof of",
+  "rule": "R6",
+  "why": "λόγος δὲ τούτου; clause opens with 'and' (δέ)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93a10",
+  "i": 152,
+  "w": "examined of proving it",
+  "rule": "R4",
+  "why": "τρόπος ἂν εἴη ('would be one way') follows most of the line; 148 + round(3/16 x 20) = 152",
+  "free": false,
+  "objection": {
+   "i": 149,
+   "w": "the method just examined",
+   "why": "the fraction falls inside the phrase ὁ νῦν ἐξητασμένος, which begins at 'the method'"
+  }
+ },
+ {
+  "n": "93a15",
+  "i": 236,
+  "w": "it is actually a",
+  "rule": "R5",
+  "why": "one word (πρότερον, 'before') closes the sentence, 10 or more earlier words between; next clause ἀλλ' ἔστι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93a20",
+  "i": 308,
+  "w": "that it exists since",
+  "rule": "R1",
+  "why": "ὅτι ἔστιν; nothing between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93a25",
+  "i": 387,
+  "w": "we have accidental knowledge",
+  "rule": "R1",
+  "why": "κατὰ συμβεβηκὸς οἴδαμεν; 'As often as' is ὅσα",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93a30",
+  "i": 505,
+  "w": "Let A be eclipse",
+  "rule": "R5",
+  "why": "one word (ὧδε, 'the following') closes the sentence, over 8 earlier words between; next clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93a35",
+  "i": 588,
+  "w": "or not equal to",
+  "rule": "R1",
+  "why": "ἢ τοῦ μή is the earliest of the first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b1",
+  "i": 676,
+  "w": "is attributable A to",
+  "rule": "R3",
+  "why": "660 + round(11/40 x 59) = 676",
+  "free": false,
+  "objection": {
+   "i": 666,
+   "w": "shadows in spite of",
+   "why": "the fraction falls in τῷ Γ ὑπάρχει of the line before; σκιὰν μηδενός begins at 'shadows'"
+  }
+ },
+ {
+  "n": "93b5",
+  "i": 743,
+  "w": "what is the nature",
+  "rule": "R1",
+  "why": "τὸ Β τί ἐστι; 'we are inquiring' is ζητεῖν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b10",
+  "i": 825,
+  "w": "B the quenching of",
+  "rule": "R1",
+  "why": "ἀπόσβεσις πυρὸς τὸ Β",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b15",
+  "i": 885,
+  "w": "how essential nature is",
+  "rule": "R1",
+  "why": "ὡς; 'We have stated' is εἴρηται of the next line",
+  "free": false,
+  "objection": {
+   "i": 881,
+   "w": "We have stated then",
+   "why": "the line opens the paragraph and the number would pass over its first words"
+  }
+ },
+ {
+  "n": "93b20",
+  "i": 954,
+  "w": "in our preliminary discussions",
+  "rule": "R1",
+  "why": "ἐν τοῖς διαπορήμασιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b21",
+  "i": 0,
+  "w": "Now while some things",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b25",
+  "i": 61,
+  "w": "who assumes both the",
+  "rule": "R6",
+  "why": "R1 on 'assumes' (ὑποτίθεται); clause opens with its subject 'who'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b29",
+  "i": 0,
+  "w": "Since definition is said",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b30",
+  "i": 13,
+  "w": "one kind of definition",
+  "rule": "R1",
+  "why": "ὁ μέν τις; 'obviously' is φανερόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b35",
+  "i": 103,
+  "w": "Moreover a statement may",
+  "rule": "R7",
+  "why": "R1 on 'we' (93): own 4 (we only know accidentally), earlier 6 (whether or not the thing exists): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a1",
+  "i": 162,
+  "w": "proving but the latter",
+  "rule": "R3",
+  "why": "157 + round(5/25 x 26) = 162",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a5",
+  "i": 215,
+  "w": "while the statement of",
+  "rule": "R6",
+  "why": "R1 on 'what'; clause opens with 'while' (δέ), 'the statement of' is supplied",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a10",
+  "i": 284,
+  "w": "an indemonstrable positing of",
+  "rule": "R1",
+  "why": "ἀναπόδεικτος; no words of the line are left for R7, too few between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a15",
+  "i": 339,
+  "w": "the essential nature is",
+  "rule": "R1",
+  "why": "ἐστιν closes τοῦ τί ἐστιν, then ἀπόδειξις",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a20",
+  "i": 0,
+  "w": "We think we have",
+  "rule": "R1",
+  "why": "opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a25",
+  "i": 53,
+  "w": "does not hold if",
+  "rule": "R1",
+  "why": "οὐκ ἔστι is the earliest of the first words; own 4, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a30",
+  "i": 146,
+  "w": "Then B is the",
+  "rule": "R7",
+  "why": "R1 on 'C' (140): own 1 (C), earlier 5 (the angle in a semicircle): moves to the new sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a35",
+  "i": 230,
+  "w": "since it is what",
+  "rule": "R1",
+  "why": "τῷ τοῦτο σημαίνειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b1",
+  "i": 278,
+  "w": "they raided Sardis with",
+  "rule": "R3",
+  "why": "277 + round(1/6 x 7) = 278",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b5",
+  "i": 320,
+  "w": "the unjust aggressor So",
+  "rule": "R1",
+  "why": "ἀδικήσασιν, back over 'the'; own 2, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b10",
+  "i": 396,
+  "w": "For the preservation of",
+  "rule": "R1",
+  "why": "ὅπως σῴζηται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b15",
+  "i": 459,
+  "w": "preventing food from rising",
+  "rule": "R1",
+  "why": "μὴ ἐπιπολάζειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b20",
+  "i": 529,
+  "w": "for A will be",
+  "rule": "R6",
+  "why": "R1 on 'A'; clause opens with 'for' (γάρ)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b25",
+  "i": 604,
+  "w": "first whereas in the",
+  "rule": "R1",
+  "why": "πρῶτον; nothing between for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b30",
+  "i": 661,
+  "w": "assuming that light does",
+  "rule": "R1",
+  "why": "εἴπερ φῶς, second part of the run",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94b35",
+  "i": 730,
+  "w": "there are very many",
+  "rule": "R1",
+  "why": "ἔστι; own 2 (there are), earlier 2 (very many): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "95a1",
+  "i": 775,
+  "w": "a thing's natural tendency",
+  "rule": "R3",
+  "why": "769 + round(5/30 x 37) = 775",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "95a5",
+  "i": 833,
+  "w": "others such as health",
+  "rule": "R7",
+  "why": "R1 on 'necessity' (819): own 6 (necessity but always to an end), earlier 8 (as for example a house or a statue): moves",
+  "free": false,
+  "objection": null
+ }
+]

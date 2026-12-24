@@ -1,0 +1,378 @@
+[
+ {
+  "n": "89b36",
+  "i": 0,
+  "w": "These then are the four",
+  "rule": "R1",
+  "why": "opens the chapter; 'These' and the question we ask are this line's",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "90a30",
+  "i": 629,
+  "w": "the earth's screening the sun's",
+  "rule": "R5",
+  "why": "three words close the sentence (608 'the present fact of an eclipse'), far more than 8 earlier words follow; 607 + round(10/13 x 28) = 629",
+  "settled": true,
+  "better": {
+   "i": 635,
+   "w": "and from this would arise",
+   "why": "the fraction falls in the English of the line before (antiphrattei); this line's next clause, ek de toutou, begins here"
+  }
+ },
+ {
+  "n": "90a35",
+  "i": 4,
+  "w": "that all questions are a",
+  "rule": "R1",
+  "why": "hoti; 'It is clear' renders delon of the next line",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "It is clear then that",
+   "why": "the line opens the chapter and the number would pass over its first words"
+  }
+ },
+ {
+  "n": "90b1",
+  "i": 59,
+  "w": "point most intimately connected with",
+  "rule": "R3",
+  "why": "51 + round(5/11 x 17) = 59",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "90b5",
+  "i": 125,
+  "w": "some conclusions are negative and",
+  "rule": "R1",
+  "why": "sullogismoi eisin hoi men; the clause starts after the comma",
+  "settled": true,
+  "better": {
+   "i": 120,
+   "w": "whereas on the other hand",
+   "why": "these words render the line's own de and open its sentence"
+  }
+ },
+ {
+  "n": "91a15",
+  "i": 49,
+  "w": "of a subject through the",
+  "rule": "R7",
+  "why": "R1 is 46 'proves': own 1 (proves), earlier 2 (an attribute): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "91b35",
+  "i": 338,
+  "w": "induction perhaps is not demonstration",
+  "rule": "R1",
+  "why": "epagon isos apodeiknusin; earlier words (not any more than, for oude) do not outnumber own 4: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92a15",
+  "i": 141,
+  "w": "a doubt as to its",
+  "rule": "R1",
+  "why": "ton amphisbetounta; 'against' is pros of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92a25",
+  "i": 293,
+  "w": "which is to prove definable",
+  "rule": "R1",
+  "why": "eis to deixai; in the clause before it only 'and' is this line's, 'as a premiss' is lambanei, so R6 does not move it",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92b1",
+  "i": 60,
+  "w": "the essential nature of a",
+  "rule": "R3",
+  "why": "55 + round(3/12 x 21) = 60",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92b10",
+  "i": 196,
+  "w": "and demonstration another single thing",
+  "rule": "R7",
+  "why": "R1 is 192 'exhibits': own 1, earlier 3 (one single thing): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92b30",
+  "i": 492,
+  "w": "since even non-existents can be",
+  "rule": "R6",
+  "why": "clause opens on gar, 'since'; own 4 (since even non-existents can), earlier 2 (be signified): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "92b35",
+  "i": 573,
+  "w": "from these considerations that neither",
+  "rule": "R1",
+  "why": "ek touton; 'It appears' is phainetai of the next line",
+  "settled": true,
+  "better": {
+   "i": 570,
+   "w": "It appears then from these",
+   "why": "the line opens the sentence and section; the number would pass over its first words"
+  }
+ },
+ {
+  "n": "93a10",
+  "i": 152,
+  "w": "examined of proving it through",
+  "rule": "R4",
+  "why": "tropos an eie ('would be one way') follows most of the line; 148 + round(3/16 x 20) = 152",
+  "settled": true,
+  "better": {
+   "i": 149,
+   "w": "the method just examined of",
+   "why": "the fraction splits the phrase ho nun exetasmenos, all this line's, which begins here"
+  }
+ },
+ {
+  "n": "93b15",
+  "i": 885,
+  "w": "how essential nature is discovered",
+  "rule": "R1",
+  "why": "hos; 'We have stated' is eiretai of the next line",
+  "settled": true,
+  "better": {
+   "i": 881,
+   "w": "We have stated then how",
+   "why": "the line opens the paragraph and the number would pass over its first words"
+  }
+ },
+ {
+  "n": "93b25",
+  "i": 61,
+  "w": "who assumes both the nature",
+  "rule": "R6",
+  "why": "R1 on 'assumes' (hupotithetai), back to the clause start on its subject",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "94a1",
+  "i": 162,
+  "w": "proving but the latter will",
+  "rule": "R3",
+  "why": "157 + round(5/25 x 26) = 162",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "95a1",
+  "i": 775,
+  "w": "a thing's natural tendency or",
+  "rule": "R3",
+  "why": "769 + round(5/30 x 37) = 775",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "95a35",
+  "i": 417,
+  "w": "And the same argument applies",
+  "rule": "R7",
+  "why": "from 406 'though': own 5 (though A has already occurred), earlier 6 (the latter statement will be false): moves; too few earlier words for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "95a40",
+  "i": 508,
+  "w": "can be neither indefinite nor",
+  "rule": "R1",
+  "why": "endechetai einai is the earliest English of the first three words",
+  "settled": true,
+  "better": {
+   "i": 505,
+   "w": "the time interval can be",
+   "why": "'the time interval' is also this line's (ton chronon ton metaxu) and heads its clause"
+  }
+ },
+ {
+  "n": "95b30",
+  "i": 927,
+  "w": "here too the same infinite",
+  "rule": "R1",
+  "why": "kai en toutois; own 3 (here too, the of divisibility), earlier 2 (same infinite): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "96a20",
+  "i": 4,
+  "w": "how essential nature is set",
+  "rule": "R1",
+  "why": "pos; 'We have already explained' is eiretai proteron of later lines",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "We have already explained how",
+   "why": "the line opens the chapter and the number would pass over its first words"
+  }
+ },
+ {
+  "n": "96a25",
+  "i": 65,
+  "w": "wider in extent than it",
+  "rule": "R2",
+  "why": "pleon finishes 'wider in extent'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "96b35",
+  "i": 764,
+  "w": "the elements we assume have",
+  "rule": "R2",
+  "why": "aiteisthai is 'the elements we assume'; earlier only 1 (necessarily): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97a5",
+  "i": 896,
+  "w": "if we proceed in this",
+  "rule": "R1",
+  "why": "badizonti; own 3, earlier 3 (in this way): a tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97a10",
+  "i": 964,
+  "w": "know each thing without knowing",
+  "rule": "R2",
+  "why": "hekaston eidenai; own 3, earlier 3 (without, its differentiae; 'knowing' is supplied): a tie, stays; too few earlier words for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97b10",
+  "i": 1559,
+  "w": "to one species and are",
+  "rule": "R1",
+  "why": "tauta to eidei; own (to one species, but not specifically) are not outnumbered by earlier (and are generically, identical with): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97b15",
+  "i": 1639,
+  "w": "be one thing but must",
+  "rule": "R1",
+  "why": "hen ti einai",
+  "settled": true,
+  "better": {
+   "i": 1636,
+   "w": "the definiendum cannot be one",
+   "why": "'the definiendum' is also this line's (to zetoumenon); only 'cannot' is the line before"
+  }
+ },
+ {
+  "n": "97b20",
+  "i": 1722,
+  "w": "Achilles to wrath and Ajax",
+  "rule": "R1",
+  "why": "ho d' emenisen",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "97b30",
+  "i": 1847,
+  "w": "this for the further reason",
+  "rule": "R6",
+  "why": "R1 at 'equivocation'; the clause after the dash opens with gar (this for the reason that)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98a30",
+  "i": 96,
+  "w": "Other connexions that require proof",
+  "rule": "R6",
+  "why": "R1 is 105 'the middle'; most words before it in the clause are this line's (connexions that require proof, differ: diapherei ton problematon)",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "98b1",
+  "i": 59,
+  "w": "in the latter case in",
+  "rule": "R3",
+  "why": "51 + round(8/18 x 18) = 59",
+  "settled": true,
+  "better": {
+   "i": 55,
+   "w": "leaves let us say in",
+   "why": "the fraction falls on 'in the latter case', touto of the line before; phulla is 'leaves'"
+  }
+ },
+ {
+  "n": "99b1",
+  "i": 649,
+  "w": "is predicable while E is",
+  "rule": "R3",
+  "why": "632 + round(11/21 x 32) = 649",
+  "settled": true,
+  "better": {
+   "i": 641,
+   "w": "A is predicable of all",
+   "why": "the fraction splits 'E is predicable', the line before; A panti is 'A is predicable of all'"
+  }
+ },
+ {
+  "n": "99b10",
+  "i": 45,
+  "w": "which is proximate to the",
+  "rule": "R5",
+  "why": "four words close the sentence and tois kath' stands early ('in the several species', 28-31), with more than 8 earlier words after it; 22 + round(15/19 x 29) = 45",
+  "settled": true,
+  "better": {
+   "i": 49,
+   "w": "the species Clearly the cause",
+   "why": "the fraction falls in the English of the line before; the line's first word, hekaston, is 'the species'"
+  }
+ },
+ {
+  "n": "99b20",
+  "i": 73,
+  "w": "that scientific knowledge through demonstration",
+  "rule": "R1",
+  "why": "hoti; 'We have already said' is eiretai proteron of later lines",
+  "settled": true,
+  "better": {
+   "i": 69,
+   "w": "We have already said that",
+   "why": "the line opens the paragraph and the number would pass over its first words"
+  }
+ },
+ {
+  "n": "100b1",
+  "i": 621,
+  "w": "content is universal-is man for",
+  "rule": "R3",
+  "why": "589 + round(23/30 x 42) = 621",
+  "settled": true,
+  "better": null
+ }
+]

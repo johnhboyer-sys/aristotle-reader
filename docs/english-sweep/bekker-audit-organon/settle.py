@@ -15,7 +15,7 @@ def answers(pat):
     Y = {}
     for f in sorted(glob.glob(f'{R}/answers/{pat}')): Y.update({x['n']: x for x in json.load(open(f))})
     return Y
-third, D, E = answers('t*-c.json'), answers('d*-d.json'), answers('e*-e.json'); need = {t['bekker'] for t in T if F[t['bekker']]['third']}; assert need <= set(third), ('a number that needs a third reader has none', need - set(third))
+third, D, E = answers('t*-c.json'), answers('d*-d.json'), answers('e*-e.json'); P6, P7 = answers('f*-f.json'), answers('f*-g.json'); need = {t['bekker'] for t in T if F[t['bekker']]['third']}; assert need <= set(third), ('a number that needs a third reader has none', need - set(third))
 FIX = json.load(open(f'{H}/{K}/later.json')) if os.path.exists(f'{H}/{K}/later.json') else {}         # {number: {i, w, rule, why, how}}, each with its reason
 WRE = re.compile(r"[A-Za-z’'-]+"); prose = {f'{b}.{c}': t for (b, c), t in stage1_archive._load_prose({'dir': w_['dir'], 'books': w_['books'], 'chapter_marker': w_['marker']}).items()}; pos = {}
 for k in C:
@@ -36,13 +36,16 @@ for t in T:
         elif n not in E: wait.append(n)
         else: y, m_, split = carry([a, b, c, D[n], E[n]], t['rules']); how = 'three of five' if m_ >= 3 else 'unsettled'; word = word if word and abs(word[0]['i'] - y['i']) <= 2 else None
     else: y = b if b['i'] == t['rules'] and a['i'] != t['rules'] else a; how = 'two'
+    if n in P6 and n in P7:                       # some reader stood against the word: two more, one of another model; the word needs a lead of two readings over any other
+        V = [a, b] + [q[n] for q in (third, D, E, P6, P7) if n in q]; y, m_, split = carry(V, t['rules']); m2 = sum(abs(q['i'] - split['i']) <= 2 for q in V if abs(q['i'] - y['i']) > 2) if split else 0
+        how = f'{m_} of {len(V)}' if m_ >= m2 + 2 else 'unsettled'; word = word if word and abs(word[0]['i'] - y['i']) <= 2 else None; split = split if how == 'unsettled' else None
     if n in FIX: y = FIX[n]; how = y['how']; word = None; split = None
     if t['john'] and n != '55b10':                # he meant to come back to 55b10
         j_ = min(t['john'], key=lambda q: min(abs(q - y['i']), abs(q - (t['rules'] if t['rules'] is not None else y['i'])))); y = dict(i=j_, w=' '.join(W[j_:j_ + 4]), rule=y['rule'], why='his ruling'); how = 'John'; word = None; split = None
     assert agrees(W, y['i'], low(y['w'])), (n, y['i'], y['w']); g = lambda q: dict(i=q['i'], w=q['w'], why=q.get('why'))
     rows.append(dict(n=n, chapter=k, i=y['i'], half=part(k, y['i'], y['w']), rule=y['rule'], how=how, why=y['why'], rule_word=word and g(word[0]), reader_word=word and g(word[1]), other=split and g(split), free=[a['free'], b['free']], moved=[bool(q.get('moved')) for q in (a, b)],
-        readers=[a['i'], b['i']] + [q[n]['i'] for q in (third, D, E) if n in q], john=t['john'], sent=x['third'], script=t['rules'], script_rule=t['by'], script1=t['rules1'], now=t['now'], stored=t['stored'], greek=t['greek'], words=' '.join(W[y['i']:y['i'] + 6])))
-json.dump(lone, open(f'{R}/lone.json', 'w')); json.dump(wait, open(f'{R}/wait.json', 'w'))
+        readers=[a['i'], b['i']] + [q[n]['i'] for q in (third, D, E, P6, P7) if n in q], john=t['john'], sent=x['third'], script=t['rules'], script_rule=t['by'], script1=t['rules1'], now=t['now'], stored=t['stored'], greek=t['greek'], words=' '.join(W[y['i']:y['i'] + 6])))
+json.dump([r['n'] for r in rows if r['how'] in ('third, confirmed', 'three of five', 'unsettled') and any(abs(q - r['i']) > 2 for q in r['readers'])], open(f'{R}/against.json', 'w')); json.dump(lone, open(f'{R}/lone.json', 'w')); json.dump(wait, open(f'{R}/wait.json', 'w'))
 if lone: print('  rest on one deciding reader, to be read again:', len(lone))
 if wait: print('  the further reader differs, one more is needed on:', wait)
 bad = []; ns = [r['n'] for r in rows]; cur = {str(e['bekker']) for e in yaml.safe_load(open(f"sources/{w_['dir']}/anchors.yaml", encoding='utf-8'))}; ch = lambda k: not B or k[0] in B
@@ -57,6 +60,15 @@ for r in rows:
     if r['n'] not in [g[0] for g in C[r['chapter']]['greek']]: bad.append(f"{r['n']} is not in chapter {r['chapter']}")
 order = lambda n: (int(re.match(r'\d+', n).group()), re.search('[ab]', n).group(), int(re.search(r'\d+$', n).group()))
 if ns != sorted(ns, key=order): bad.append('not in Bekker order')
+# a column that opens below line 1 (APr 24b10), not at a book's start: its first line carries the column break
+col = lambda n: re.match(r'\d+[ab]', n).group(); firsts = {}
+for k in C:
+    for l, x, *_ in C[k]['greek']:
+        if x.strip(): firsts.setdefault((k.split('.')[0], col(l)), l)
+book1 = {}
+for (b_, c_), l in firsts.items(): book1.setdefault(b_, l)
+OPENS = {l for (b_, c_), l in firsts.items() if not re.fullmatch(r'\d+[ab]1', l) and l != book1[b_] and l in ns}
+if [l for (b_, c_), l in firsts.items() if not re.fullmatch(r'\d+[ab]1', l) and l != book1[b_] and l not in ns]: bad.append('a column opens on a line with no number')
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); out = []
 for r in rows:
     k = r['chapter']; t = prose[k]; o = pos[k][r['i']] + r['half']
@@ -68,7 +80,7 @@ for r in rows:
     if len(hits) > 1 and (k, o) in hits and not [q for q, _ in hits if q != k and any(g[0].startswith(re.match(r'\d+[ab]', r['n']).group()) for g in C[q]['greek'])] and sum(q == k for q, _ in hits) == 1:
         print('  note:', r['n'], 'stands on the last words of its chapter, and they occur elsewhere too, but only once in its column, where the build looks:', at); hits = [(k, o)]
     if hits != [(k, o)]: bad.append(f"{r['n']}: phrase stands at {hits}, wanted {(k, o)}")
-    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
+    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS else ''))
 os.makedirs(f'{H}/{K}', exist_ok=True); sfx = f'-book{B}' if B else ''
 if not B:
     json.dump(rows, open(f'{H}/{K}/result.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)

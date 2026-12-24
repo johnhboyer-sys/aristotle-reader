@@ -1,8 +1,8 @@
 """Packets for the deciding reader: python3 -I third.py OUT READ BOOKS PARTS   (after compare.py)
 Every candidate is a lettered option in the order of the text. What gave it stays in OUT/third-key-<books>.json."""
 import json, sys
-O, R, B, N = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]); C = json.load(open(f'{O}/chapters.json')); T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}
-F = [x for x in json.load(open(f'{O}/first-{B}.json')) if x['third']]; key, blocks = {}, []
+O, R, B = sys.argv[1:4]; C = json.load(open(f'{O}/chapters.json')); T = {t['bekker']: t for t in json.load(open(f'{O}/ticks.json'))}
+F = [x for x in json.load(open(f"{O}/first-{B}.json")) if x["third"]]; N = int(sys.argv[4]) if len(sys.argv) > 4 else max(1, round(len(F) / 32)); key, blocks = {}, []
 def block(n, opt, C=C, T=T):
     t = T[n]; c = C[t['chapter']]; W = c['words']; L = [g[0] for g in c['greek']]; j = L.index(n); ks = sorted(opt); lo, hi = max(0, min(ks) - 45), min(len(W), max(ks) + 45); e, p = '', c['wstart'][lo]
     for i in range(lo, hi):

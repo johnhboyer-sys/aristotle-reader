@@ -1,0 +1,299 @@
+[
+ {
+  "n": "36b5",
+  "i": 700,
+  "w": "the major premiss is particular",
+  "rule": "R1",
+  "why": "opens on 'the major premiss' (πρὸς τῷ μείζονι ἄκρῳ); own 3, earlier 3 (is particular, necessary; the second 'and' is supplied): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "37a10",
+  "i": 286,
+  "w": "i e by claiming assent",
+  "rule": "R7",
+  "why": "opens on 'the convertibility'; own 2, earlier 5 (by a reductio ad absurdum), 'of these propositions' supplied: moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "37a15",
+  "i": 380,
+  "w": "A should be B For",
+  "rule": "R7",
+  "why": "ἀνάγκη τινὶ ὑπάρχειν is 'some A is necessarily B', own 5, then earlier 7 (if it is not possible that no): moves to the words for τὸ Β τῷ Α. Not R4: 'For the latter expression' still follows, so most of the line does not stand before its opening",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "38a1",
+  "i": 233,
+  "w": "no syllogism is possible",
+  "rule": "R3",
+  "why": "223 + round(9/39 x 43) = 233",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "38a25",
+  "i": 148,
+  "w": "may belong to all",
+  "rule": "R2",
+  "why": "ἐνδέχεσθαι is 'may belong'; own 2, earlier 2 (to all): tie, stays; too few earlier words for R5",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "38a35",
+  "i": 243,
+  "w": "Clearly then we cannot",
+  "rule": "R1",
+  "why": "φανερόν is 'Clearly'; only six earlier words follow, so no R5; earlier outnumber own, but fewer than three own words are left after 'problematic', so no R7",
+  "settled": true,
+  "better": {
+   "i": 251,
+   "w": "for that which is",
+   "why": "six of the eight words from 'Clearly' are the line before; the bulk of the line, τὸ γὰρ ἐξ ἀνάγκης, begins here"
+  }
+ },
+ {
+  "n": "38b15",
+  "i": 487,
+  "w": "Clearly the conclusion cannot",
+  "rule": "R6",
+  "why": "ὑπάρχειν is 'assertoric', but its clause opens on φανερὸν ὅτι οὐκ; own 3 (Clearly, cannot be), earlier 2 (a negative): stays at the clause start",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "40a40",
+  "i": 406,
+  "w": "to the middle the",
+  "rule": "R1",
+  "why": "πρὸς τὸ μέσον comes before 'in part'; own 3, earlier 2 (the other): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "40b1",
+  "i": 418,
+  "w": "the conclusion will be",
+  "rule": "R3",
+  "why": "413 + round(5/26 x 26) = 418",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "40b17",
+  "i": 8,
+  "w": "that the syllogisms in",
+  "rule": "R1",
+  "why": "Ὅτι οἱ ἐν τούτοις; the words before render δῆλον ἐκ τῶν εἰρημένων, 40b19",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "It is clear from",
+   "why": "the line opens the chapter, and R1 passes over the chapter's first eight words"
+  }
+ },
+ {
+  "n": "41a1",
+  "i": 293,
+  "w": "connexion however being made",
+  "rule": "R3",
+  "why": "277 + round(11/23 x 34) = 293",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "41a20",
+  "i": 538,
+  "w": "whether there is one",
+  "rule": "R2",
+  "why": "the whole clause 'whether there is one middle term or many' expands ἐπὶ τῶν πολλῶν; nothing in it is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "42a20",
+  "i": 372,
+  "w": "we saw to be",
+  "rule": "R5",
+  "why": "three words close the sentence and 14 earlier words follow 'happens'; 333 + 21/24 x 44 (38.5, rounded up) = 372",
+  "settled": true,
+  "better": {
+   "i": 377,
+   "w": "But if iii the",
+   "why": "the fraction falls inside ὡς ἐνεδέχετο of the line before; the line's next clause, εἰ δ' ἄλλο τι, begins here"
+  }
+ },
+ {
+  "n": "42b40",
+  "i": 162,
+  "w": "in the second in",
+  "rule": "R4",
+  "why": "'in the third' comes after 'in two moods' and 'in three moods'; 145 + round(21/32 x 26) = 162",
+  "settled": true,
+  "better": {
+   "i": 159,
+   "w": "in two moods in",
+   "why": "the fraction falls on ἐν τῷ μέσῳ of the line before; the line's own English begins here"
+  }
+ },
+ {
+  "n": "43a1",
+  "i": 172,
+  "w": "is clear then that",
+  "rule": "R3",
+  "why": "171 + round(1/12 x 17) = 172",
+  "settled": true,
+  "better": {
+   "i": 175,
+   "w": "that the universal affirmative",
+   "why": "the fraction falls inside 'It is clear', φανερόν of the line before; ὅτι τὸ καθόλου begins here"
+  }
+ },
+ {
+  "n": "43a20",
+  "i": 4,
+  "w": "how we may ourselves",
+  "rule": "R1",
+  "why": "πῶς δ' εὐπορήσομεν; 'We must now state' is λεκτέον, 43a22",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "We must now state",
+   "why": "the line opens the chapter, and R1 passes over its opening words"
+  }
+ },
+ {
+  "n": "43b5",
+  "i": 336,
+  "w": "cannot belong to it",
+  "rule": "R2",
+  "why": "ἐνδέχεται αὐτῷ ὑπάρχειν ends the sentence; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "44a10",
+  "i": 231,
+  "w": "attributes which cannot possibly",
+  "rule": "R1",
+  "why": "μὴ ὑπάρχειν is left out, so of the line's first words with English ἃ μὴ δυνατόν comes earliest; only ὅ ('the predicate') comes late, and all from here is the line's own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "44b1",
+  "i": 659,
+  "w": "must look to KC",
+  "rule": "R3",
+  "why": "618 + round(35/43 x 50) = 659",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "45a1",
+  "i": 1185,
+  "w": "be not diverse but",
+  "rule": "R3",
+  "why": "1147 + round(30/34 x 43) = 1185",
+  "settled": true,
+  "better": {
+   "i": 1188,
+   "w": "but identical Secondly wherever",
+   "why": "the fraction falls inside 'be not diverse', οὐχ ἕτερον of the line before; ἀλλὰ ταὐτόν begins here"
+  }
+ },
+ {
+  "n": "45b1",
+  "i": 258,
+  "w": "clear that A will",
+  "rule": "R3",
+  "why": "241 + round(14/21 x 25) = 258",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "45b25",
+  "i": 566,
+  "w": "E should be assumed",
+  "rule": "R1",
+  "why": "τὸ Ε is among the first three words; own 6 (E, to belong, to the Gs), earlier 4 (should be assumed, only): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "46a31",
+  "i": 5,
+  "w": "that division into classes",
+  "rule": "R1",
+  "why": "Ὅτι ἡ διαίρεσις; 'It is easy to see' is ῥᾴδιον ἰδεῖν, 46a32",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "It is easy to",
+   "why": "the line opens the chapter, and R1 passes over its opening words"
+  }
+ },
+ {
+  "n": "46b1",
+  "i": 132,
+  "w": "must always be inferior",
+  "rule": "R3",
+  "why": "111 + round(18/29 x 34) = 132",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "46b35",
+  "i": 586,
+  "w": "B for 'length' C",
+  "rule": "R7",
+  "why": "from 'A' (580): own 1, earlier 5 (stand for incommensurate or commensurate): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "46b40",
+  "i": 6,
+  "w": "how we can reduce",
+  "rule": "R1",
+  "why": "ἐκ τῶν εἰρημένων is in the chapter before; here the line opens on πῶς δ' ἀνάξομεν, and the words before render 47a1",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "Our next business is",
+   "why": "the line opens the chapter, and R1 passes over its opening words"
+  }
+ },
+ {
+  "n": "47b10",
+  "i": 663,
+  "w": "of thesis is established",
+  "rule": "R4",
+  "why": "'in each figure' comes after 'of thesis is established', most of the line's other English; 658 + round(4/35 x 44) = 663",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "51b40",
+  "i": 512,
+  "w": "but they will never",
+  "rule": "R7",
+  "why": "opens on 'B' (507); own 1, earlier 4 (will belong to everything): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "52a1",
+  "i": 552,
+  "w": "is true to say",
+  "rule": "R3",
+  "why": "539 + round(10/23 x 30) = 552",
+  "settled": true,
+  "better": null
+ }
+]

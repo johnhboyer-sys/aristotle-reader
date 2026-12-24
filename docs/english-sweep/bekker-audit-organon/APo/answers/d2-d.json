@@ -1,0 +1,471 @@
+[
+ {
+  "n": "85b30",
+  "i": 845,
+  "w": "the last step of",
+  "rule": "R1",
+  "why": "τὸ ἔσχατον is 'the last step'; only 'the end and' after it is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "86a25",
+  "i": 1386,
+  "w": "a potential grasp-of",
+  "rule": "R1",
+  "why": "δυνάμει is 'a potential grasp'; the dash ends the stretch, so R7 has no earlier words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "86b1",
+  "i": 119,
+  "w": "suppose two demonstrations of",
+  "rule": "R3",
+  "why": "92 + round(20/40 x 54)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b25",
+  "i": 62,
+  "w": "general if the premisses",
+  "rule": "R1",
+  "why": "ἐπὶ τὸ πολύ ... τοιοῦτον is 'general if the premisses are general'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a1",
+  "i": 188,
+  "w": "of the eclipse",
+  "rule": "R3",
+  "why": "166 + round(16/18 x 25)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a35",
+  "i": 217,
+  "w": "fit in as middle",
+  "rule": "R1",
+  "why": "μέσα ἁρμόττειν is 'fit in as middle terms'; 'could only' is ἀνάγκη",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b10",
+  "i": 379,
+  "w": "since the number of",
+  "rule": "R1",
+  "why": "ἀπείρων ὄντων opens at 'since'; only one word (limited) comes late; R7 own 7, earlier 6: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b15",
+  "i": 456,
+  "w": "can be identified with",
+  "rule": "R1",
+  "why": "γίγνεται ταὐτά is 'can be identified with'; R7 own 4, earlier 4: stays; under 8 words for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b20",
+  "i": 540,
+  "w": "immediate premiss: but if",
+  "rule": "R2",
+  "why": "προτάσεως ἀμέσου closes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b25",
+  "i": 618,
+  "w": "special premisses are required",
+  "rule": "R1",
+  "why": "'special premisses ... special conclusions' renders both τωνδὶ ταδί pairs, so it is the line's own too",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89a25",
+  "i": 446,
+  "w": "it is only in",
+  "rule": "R1",
+  "why": "οὕτω καὶ ἐπιστήμη καὶ δόξα τοῦ αὐτοῦ stands before the ὥσπερ clause of the earlier line; no three own words follow for R7",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "89b1",
+  "i": 687,
+  "w": "thing as both capable",
+  "rule": "R3",
+  "why": "680 + round(6/13 x 16)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89b36",
+  "i": 0,
+  "w": "These, then, are the",
+  "rule": "R6",
+  "why": "chapter opening; ταῦτα and ἃ ζητοῦμεν fill the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "90a30",
+  "i": 629,
+  "w": "the earth's screening the",
+  "rule": "R5",
+  "why": "three closing words (ὅτι νῦν ἐκλείπει), over 8 earlier words follow: 607 + round(10/13 x 28)",
+  "free": false,
+  "objection": {
+   "i": 635,
+   "w": "and from this would",
+   "why": "the fraction falls inside the earlier line's ἀντιφράττει; the line's next sentence starts here"
+  }
+ },
+ {
+  "n": "90a35",
+  "i": 4,
+  "w": "that all questions are",
+  "rule": "R1",
+  "why": "ὅτι πάντα; 'It is clear' is δῆλον of the next line",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "It is clear, then",
+   "why": "R1 passes over the opening words of the chapter"
+  }
+ },
+ {
+  "n": "90b1",
+  "i": 59,
+  "w": "point most intimately connected",
+  "rule": "R3",
+  "why": "51 + round(5/11 x 17)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "90b5",
+  "i": 125,
+  "w": "some conclusions are negative",
+  "rule": "R1",
+  "why": "συλλογισμοὶ οἱ μὲν στερητικοί; the clause starts after the comma",
+  "free": false,
+  "objection": {
+   "i": 120,
+   "w": "whereas, on the other",
+   "why": "the sentence opens here, and these words render the line's own δέ"
+  }
+ },
+ {
+  "n": "91a15",
+  "i": 49,
+  "w": "of a subject through",
+  "rule": "R7",
+  "why": "R1 is 'proves' (46); own 1 (proves), earlier 2 (an attribute): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "91b35",
+  "i": 338,
+  "w": "induction, perhaps, is not",
+  "rule": "R1",
+  "why": "ἐπάγων ἴσως; 'any more than is division' is supplied, so R7 does not move it",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92a15",
+  "i": 141,
+  "w": "a doubt as to",
+  "rule": "R1",
+  "why": "τὸν ἀμφισβητοῦντα; 'against' is πρὸς of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92a25",
+  "i": 293,
+  "w": "which is to prove",
+  "rule": "R1",
+  "why": "εἰς τὸ δεῖξαι; 'as a premiss' is λαμβάνει of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b1",
+  "i": 60,
+  "w": "the essential nature of",
+  "rule": "R3",
+  "why": "55 + round(3/12 x 21)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b10",
+  "i": 196,
+  "w": "and demonstration another single",
+  "rule": "R7",
+  "why": "R1 is 'exhibits' (192); own 1, earlier 3 (one single thing): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b30",
+  "i": 492,
+  "w": "since even non-existents can",
+  "rule": "R6",
+  "why": "γὰρ ἔστι καὶ τὰ μὴ ὄντα; 'since' opens the clause and is the line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "92b35",
+  "i": 573,
+  "w": "from these considerations that",
+  "rule": "R1",
+  "why": "Ἐκ τούτων; 'It appears' is φαίνεται of the next line",
+  "free": false,
+  "objection": {
+   "i": 570,
+   "w": "It appears then from",
+   "why": "R1 passes over the opening words of the sentence and paragraph"
+  }
+ },
+ {
+  "n": "93a10",
+  "i": 149,
+  "w": "the method just examined",
+  "rule": "R1",
+  "why": "τρόπος ὁ νῦν ἐξητασμένος; 'So' is δή of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "93b15",
+  "i": 885,
+  "w": "how essential nature is",
+  "rule": "R1",
+  "why": "Ὡς λαμβάνεται τὸ τί ἐστι; 'We have stated' is εἴρηται of the next line",
+  "free": false,
+  "objection": {
+   "i": 881,
+   "w": "We have stated then",
+   "why": "R1 passes over the opening words of the sentence and paragraph"
+  }
+ },
+ {
+  "n": "93b25",
+  "i": 61,
+  "w": "who assumes both the",
+  "rule": "R6",
+  "why": "ὑποτίθεται is 'assumes', back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "94a1",
+  "i": 162,
+  "w": "proving, but the latter",
+  "rule": "R3",
+  "why": "157 + round(5/25 x 26)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "95a1",
+  "i": 775,
+  "w": "a thing's natural tendency",
+  "rule": "R3",
+  "why": "769 + round(5/30 x 37)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "95a35",
+  "i": 417,
+  "w": "And the same argument",
+  "rule": "R7",
+  "why": "R1/R6 is 'though A has already occurred' (406); own 5, earlier 6 (the latter statement will be false): moves; under 8 for R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "95a40",
+  "i": 508,
+  "w": "can be neither indefinite",
+  "rule": "R1",
+  "why": "ἀόριστον ἐνδέχεται εἶναι; earliest is 'can'",
+  "free": false,
+  "objection": {
+   "i": 505,
+   "w": "the time interval can",
+   "why": "'the time interval' is the line's own τὸν χρόνον τὸν μεταξύ and opens its English"
+  }
+ },
+ {
+  "n": "95b30",
+  "i": 927,
+  "w": "here too the same",
+  "rule": "R1",
+  "why": "τομὴ καὶ ἐν τούτοις; 'here too' is earliest; own 3, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "96a20",
+  "i": 4,
+  "w": "how essential nature is",
+  "rule": "R1",
+  "why": "Πῶς τὸ τί ἐστιν; 'We have already explained' is εἴρηται πρότερον of later lines",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "We have already explained",
+   "why": "R1 passes over the opening words of the chapter"
+  }
+ },
+ {
+  "n": "96a25",
+  "i": 65,
+  "w": "wider in extent than",
+  "rule": "R1",
+  "why": "ἐπὶ πλέον is 'wider in extent'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "96b35",
+  "i": 763,
+  "w": "then the elements we",
+  "rule": "R6",
+  "why": "αἰτεῖσθαι is 'the elements we assume', back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97a5",
+  "i": 896,
+  "w": "if we proceed in",
+  "rule": "R1",
+  "why": "βαδίζοντι; R7 own 3, earlier 3 (in this way): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97a10",
+  "i": 971,
+  "w": "since everything is identical",
+  "rule": "R7",
+  "why": "R1 is 'know each thing' (964); own 3, earlier 4 (without knowing its differentiae): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97b10",
+  "i": 1559,
+  "w": "to one species and",
+  "rule": "R1",
+  "why": "ταὐτὰ τῷ εἴδει; R7 own 3, earlier 3 (and are generically): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97b15",
+  "i": 1639,
+  "w": "be one thing but",
+  "rule": "R1",
+  "why": "ἕν τι εἶναι; 'cannot' is οὐκ ἂν εἴη of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97b20",
+  "i": 1722,
+  "w": "Achilles to wrath, and",
+  "rule": "R1",
+  "why": "ὁ δ' ἐμήνισεν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "97b30",
+  "i": 1847,
+  "w": "this for the further",
+  "rule": "R6",
+  "why": "γάρ is 'for the reason that', which opens the clause after the dash",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "98a30",
+  "i": 96,
+  "w": "Other connexions that require",
+  "rule": "R6",
+  "why": "R1 is 'the middle' (105); before it 'connexions that require proof ... differ' is προβλημάτων, διαφέρει: 5 of 9 own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "98b1",
+  "i": 59,
+  "w": "in the latter case",
+  "rule": "R3",
+  "why": "51 + round(8/18 x 18)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "99b1",
+  "i": 649,
+  "w": "is predicable, while E",
+  "rule": "R3",
+  "why": "632 + round(11/21 x 32)",
+  "free": false,
+  "objection": {
+   "i": 641,
+   "w": "A is predicable of",
+   "why": "the fraction falls inside the earlier line's ᾧ τὸ Ε; τὸ Α παντί starts here"
+  }
+ },
+ {
+  "n": "99b10",
+  "i": 45,
+  "w": "which is proximate to",
+  "rule": "R5",
+  "why": "four closing words, over 8 earlier words follow 'in the several species': 22 + round(15/19 x 29)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "99b20",
+  "i": 73,
+  "w": "that scientific knowledge through",
+  "rule": "R1",
+  "why": "Ὅτι ἐπίστασθαι; 'We have already said' is εἴρηται πρότερον of later lines",
+  "free": false,
+  "objection": {
+   "i": 69,
+   "w": "We have already said",
+   "why": "R1 passes over the opening words of the sentence and paragraph"
+  }
+ },
+ {
+  "n": "100b1",
+  "i": 621,
+  "w": "content is universal-is man",
+  "rule": "R3",
+  "why": "589 + round(23/30 x 42)",
+  "free": false,
+  "objection": null
+ }
+]

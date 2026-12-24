@@ -1,0 +1,421 @@
+[
+ {
+  "n": "80b17",
+  "i": 0,
+  "w": "In the case of",
+  "rule": "R1",
+  "why": "chapter opening, first words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80b20",
+  "i": 28,
+  "w": "only the major and",
+  "rule": "R1",
+  "why": "'only the major ... premisses' is the line's; earlier words prevail (and not both, can be false) but fewer than three own words (I mean) would follow, so it stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80b25",
+  "i": 90,
+  "w": "for its quality is",
+  "rule": "R6",
+  "why": "clause opens on γάρ and ἀντιστρέφεται; only 'not' is earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80b30",
+  "i": 164,
+  "w": "the quality of A-D",
+  "rule": "R1",
+  "why": "ἑτέραν ἀντιστρέφεσθαι; 'but' is δ' of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80b35",
+  "i": 228,
+  "w": "because if there is",
+  "rule": "R6",
+  "why": "ληπτέαι is 'both must be posited', clause opens with γάρ and εἰ μέλλει of the same line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80b40",
+  "i": 291,
+  "w": "When, however, (ii) the",
+  "rule": "R1",
+  "why": "ὅταν δὲ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a1",
+  "i": 301,
+  "w": "A, A-D will be",
+  "rule": "R3",
+  "why": "13/23 of words 291-307 (17 words) = 10",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a5",
+  "i": 337,
+  "w": "When the erroneous inference",
+  "rule": "R1",
+  "why": "sentence opening, all the line's own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a10",
+  "i": 395,
+  "w": "C is actually an",
+  "rule": "R1",
+  "why": "τὸ Γ ... ὑπάρχει; 'if' is εἰ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a15",
+  "i": 459,
+  "w": "in cases where the",
+  "rule": "R1",
+  "why": "the if-clause stands after the English of 81a16 (we have stated when)",
+  "free": false,
+  "objection": {
+   "i": 446,
+   "w": "We have stated when",
+   "why": "R1 passes over the opening of the paragraph and sentence that this line opens in Greek"
+  },
+  "moved": true
+ },
+ {
+  "n": "81a20",
+  "i": 514,
+  "w": "is changed, will always",
+  "rule": "R4",
+  "why": "ἀεὶ ἔσται ψευδής comes after 'the quality of which is changed'; 4/7 of words 507-519 (13 words) = 7",
+  "free": false,
+  "objection": {
+   "i": 510,
+   "w": "the quality of which",
+   "why": "the fraction falls inside the phrase that is this line's own English; its start is here"
+  }
+ },
+ {
+  "n": "81a25",
+  "i": 580,
+  "w": "D is subordinate to",
+  "rule": "R1",
+  "why": "ᾖ τὸ Δ ὑπὸ τὸ Α; 'if' is ἐὰν of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a30",
+  "i": 638,
+  "w": "for A may very",
+  "rule": "R6",
+  "why": "clause opens with γάρ, then κωλύει τὸ Α",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a35",
+  "i": 709,
+  "w": "how many varieties of",
+  "rule": "R1",
+  "why": "ποσαχῶς; 'we have made it clear' is φανερόν of 81a37",
+  "free": false,
+  "objection": {
+   "i": 703,
+   "w": "Thus we have made",
+   "why": "R1 passes over the opening of the paragraph, where 'Thus' is this line's οὖν"
+  },
+  "moved": true
+ },
+ {
+  "n": "81a38",
+  "i": 0,
+  "w": "It is also clear",
+  "rule": "R1",
+  "why": "φανερὸν δὲ καὶ ὅτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a40",
+  "i": 25,
+  "w": "we learn either by",
+  "rule": "R1",
+  "why": "μανθάνομεν; own 8 (we learn ... demonstration), earlier 5 (this knowledge cannot be acquired): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b1",
+  "i": 41,
+  "w": "from universals, induction from",
+  "rule": "R3",
+  "why": "27/75 of words 0-114 (115 words) = 41",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b5",
+  "i": 71,
+  "w": "in virtue of a",
+  "rule": "R1",
+  "why": "ᾗ τοιονδὶ is 'in virtue of a determinate mathematical character'; earlier words then prevail, but no own words follow the dash, so R7 cannot move it",
+  "free": false,
+  "objection": {
+   "i": 105,
+   "w": "But induction is impossible",
+   "why": "the larger part of the line (ἐπαχθῆναι δὲ μὴ ἔχοντας αἴσθησιν) stands here, after all the English of 81b2-4"
+  },
+  "moved": true
+ },
+ {
+  "n": "81b10",
+  "i": 0,
+  "w": "Every syllogism is effected",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b15",
+  "i": 59,
+  "w": "these are the fundamentals",
+  "rule": "R1",
+  "why": "αὗταί εἰσι; own 3 (these are, hypotheses), earlier 4 (the fundamentals and so-called), but only one own word would follow: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b20",
+  "i": 131,
+  "w": "is based on premisses",
+  "rule": "R1",
+  "why": "γίνεται; own 6 (is based, as credible as possible), earlier 2 (on premisses): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b25",
+  "i": 199,
+  "w": "coincidentally-not, that is, in",
+  "rule": "R1",
+  "why": "συμβεβηκός opens the line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b30",
+  "i": 270,
+  "w": "Suppose, then, C such",
+  "rule": "R1",
+  "why": "ἔστω δὴ τὸ Γ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b35",
+  "i": 340,
+  "w": "is predicated primarily of",
+  "rule": "R1",
+  "why": "ὑπάρχει πρώτῳ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b40",
+  "i": 408,
+  "w": "ascend to infinity",
+  "rule": "R1",
+  "why": "τὸ ἄνω εἰς ἄπειρον ἰέναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a1",
+  "i": 416,
+  "w": "whether one can start",
+  "rule": "R3",
+  "why": "33/50 of words 375-436 (62 words) = 41",
+  "free": false,
+  "objection": {
+   "i": 422,
+   "w": "which is a predicate",
+   "why": "the fraction falls in the English of 81b40 (ἀρξάμενον ἀπὸ τοιούτου); the line's ὃ αὐτὸ μὲν starts here"
+  }
+ },
+ {
+  "n": "82a5",
+  "i": 471,
+  "w": "but between B and",
+  "rule": "R6",
+  "why": "clause opens with δὲ, then B and A",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a10",
+  "i": 533,
+  "w": "and premisses",
+  "rule": "R1",
+  "why": "καὶ προτάσεων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a15",
+  "i": 619,
+  "w": "One cannot ask the",
+  "rule": "R6",
+  "why": "'in the case of reciprocating terms' follows οὐχ ὁμοίως ἔχει of the same line, back to clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a20",
+  "i": 702,
+  "w": "by accidental predication in",
+  "rule": "R1",
+  "why": "τὸ μὲν ὡς συμβεβηκός",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a21",
+  "i": 4,
+  "w": "that if the predications",
+  "rule": "R1",
+  "why": "ὅτι; 'it is clear' is δῆλον of 82a22",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Now, it is clear",
+   "why": "R1 passes over the opening words of the chapter; 'Now' is this line's μὲν οὖν"
+  }
+ },
+ {
+  "n": "82a25",
+  "i": 50,
+  "w": "F, and that the",
+  "rule": "R1",
+  "why": "τοῦ Ζ; 'of' is κατὰ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a30",
+  "i": 111,
+  "w": "be an infinity of",
+  "rule": "R1",
+  "why": "ἄπειρα εἶναι μεταξύ; 'cannot' is ἀδύνατον of the line before; own 6, earlier 3 (A and F): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a35",
+  "i": 198,
+  "w": "for the succeeding terms",
+  "rule": "R6",
+  "why": "clause opens with γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a36",
+  "i": 11,
+  "w": "clearly it will terminate",
+  "rule": "R1",
+  "why": "φανερὸν; the if-clause before it is 82a37",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Further, if in affirmative",
+   "why": "R1 passes over the opening words of the chapter"
+  },
+  "moved": true
+ },
+ {
+  "n": "82b1",
+  "i": 46,
+  "w": "itself attributable to a",
+  "rule": "R3",
+  "why": "21/49 of words 19-82 (64 words) = 27",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b5",
+  "i": 109,
+  "w": "In the first figure",
+  "rule": "R5",
+  "why": "one word (ὑπάρχον) closes the sentence, 8 words of the line before follow (negative, can be proved in all three figures): next clause; R7 gives the same word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b10",
+  "i": 177,
+  "w": "and if the major",
+  "rule": "R1",
+  "why": "καὶ εἰ πάλιν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b15",
+  "i": 247,
+  "w": "plainly it may be",
+  "rule": "R1",
+  "why": "δῆλον ὅτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b20",
+  "i": 327,
+  "w": "has a further predicate",
+  "rule": "R1",
+  "why": "ὑπάρχει; own 6 (has, which is denied of C), earlier 3 (a further predicate): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b25",
+  "i": 400,
+  "w": "In the first and",
+  "rule": "R1",
+  "why": "ἐκείνως μὲν δὴ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b30",
+  "i": 480,
+  "w": "now in the first",
+  "rule": "R1",
+  "why": "ὁτὲ μὲν ἐκ τοῦ πρώτου",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b35",
+  "i": 547,
+  "w": "That in fact the",
+  "rule": "R5",
+  "why": "two words (ἵσταται, δῆλον) close the sentence, over 8 words of the line before follow: next clause, ὅτι",
+  "free": false,
+  "objection": null
+ }
+]

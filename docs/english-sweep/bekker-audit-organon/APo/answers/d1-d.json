@@ -1,0 +1,466 @@
+[
+ {
+  "n": "71b15",
+  "i": 94,
+  "w": "are also actually",
+  "rule": "R1",
+  "why": "καὶ ἔχουσιν = are also actually in the condition; no sentence end follows, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a1",
+  "i": 398,
+  "w": "and what is prior",
+  "rule": "R3",
+  "why": "381 to 406, 10/15 of 26 = 17",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b1",
+  "i": 1011,
+  "w": "being demonstrated: more than",
+  "rule": "R3",
+  "why": "972 to 1055, 23/50 of 84 = 39",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b10",
+  "i": 65,
+  "w": "if behind the prior",
+  "rule": "R1",
+  "why": "ὧν μὴ ἔστι πρῶτα is set before the know-clause; R7 own 7 (if ... primary), earlier 7 (we ... through): tie, stays",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "73a30",
+  "i": 121,
+  "w": "animal is truly predicable",
+  "rule": "R1",
+  "why": "παντὸς ἀνθρώπου ζῷον begins at animal; 'if' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b40",
+  "i": 966,
+  "w": "can be shown to",
+  "rule": "R1",
+  "why": "δείκνυται = can be shown; R7 earlier 6 (in any random instance of itself), own more: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a10",
+  "i": 88,
+  "w": "of a larger whole",
+  "rule": "R5",
+  "why": "three words close the sentence, 12 words of the line before follow; 34 to 91, 36/39 of 58 = 54",
+  "free": false,
+  "objection": {
+   "i": 92,
+   "w": "for then the demonstration",
+   "why": "the fraction falls inside the line before's 'part of a larger whole'; the line's next sentence starts here"
+  }
+ },
+ {
+  "n": "74b1",
+  "i": 650,
+  "w": "and the attribute remains",
+  "rule": "R3",
+  "why": "631 to 653, 14/17 of 23 = 19",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74b15",
+  "i": 139,
+  "w": "and then infer",
+  "rule": "R7",
+  "why": "ἔχειν = be; own 1 (be), earlier 4 (other than it is): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74b20",
+  "i": 204,
+  "w": "that a premiss of",
+  "rule": "R1",
+  "why": "ὅτι οὐκ ἀνάγκη = that ... not a necessary truth",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75a10",
+  "i": 632,
+  "w": "but necessarily of B",
+  "rule": "R7",
+  "why": "from 'be predicated': own 2, earlier 3 (non-necessarily of C): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b30",
+  "i": 120,
+  "w": "only be that a",
+  "rule": "R1",
+  "why": "ἀλλ' ὅτι νῦν = only be that ... at the moment, before καθόλου",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "75b40",
+  "i": 35,
+  "w": "does not constitute knowledge",
+  "rule": "R5",
+  "why": "δειχθῇ καὶ ἀμέσων closes the sentence, 8 words of the line before still stand; 0 to 38, 30/33 of 39 = 35",
+  "free": false,
+  "objection": {
+   "i": 39,
+   "w": "Such proofs are like",
+   "why": "the fraction falls on the line before's οὐκ ἔστι τὸ ἐπίστασθαι; the line's next sentence starts here"
+  }
+ },
+ {
+  "n": "76a35",
+  "i": 70,
+  "w": "straight, and triangular",
+  "rule": "R1",
+  "why": "τὸ εὐθύ = straight; the meaning of unity is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "76b25",
+  "i": 515,
+  "w": "but to the discourse",
+  "rule": "R1",
+  "why": "ἀλλὰ πρὸς τὸν ἐν τῇ ψυχῇ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77a25",
+  "i": 320,
+  "w": "to which the man",
+  "rule": "R1",
+  "why": "ὃ γένος ... φέρει = to which; only the short parenthesis stands before it, so no R4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77b10",
+  "i": 227,
+  "w": "confines himself to geometry",
+  "rule": "R1",
+  "why": "οὕτως = confines himself to geometry",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "77b40",
+  "i": 644,
+  "w": "arguments formally illogical do",
+  "rule": "R6",
+  "why": "ἀσυλλογίστως = formally illogical, back to the clause start",
+  "free": false,
+  "objection": {
+   "i": 640,
+   "w": "On the other hand",
+   "why": "opening words of the sentence, rendering this line's δέ, are passed over"
+  }
+ },
+ {
+  "n": "78b15",
+  "i": 421,
+  "w": "strict cause is not",
+  "rule": "R5",
+  "why": "λέγεται τὸ αἴτιον closes a sentence, over 8 words of the line before follow; 420 to 425, 1/5 of 6 = 1",
+  "free": false,
+  "objection": {
+   "i": 439,
+   "w": "For example, the question",
+   "why": "the fraction splits 'the strict cause', set ahead of the line before's demonstration clause; the rest of the line starts here"
+  },
+  "moved": true
+ },
+ {
+  "n": "78b40",
+  "i": 757,
+  "w": "e.g. mathematical and nautical",
+  "rule": "R7",
+  "why": "own 4 (Some of these sciences), earlier 5 (bear almost the same name): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "79a40",
+  "i": 90,
+  "w": "A may well have",
+  "rule": "R1",
+  "why": "Α εἶναι ἔν τινι ὅλῳ; R7 own 2 (A, may with have), earlier 1 (well): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80a1",
+  "i": 244,
+  "w": "the major A-C since",
+  "rule": "R3",
+  "why": "226 to 246, 13/15 of 21 = 18",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80a30",
+  "i": 594,
+  "w": "but premisses in which",
+  "rule": "R7",
+  "why": "own 2 (universally denied), earlier 3 (of the other): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80a35",
+  "i": 668,
+  "w": "some B is C",
+  "rule": "R1",
+  "why": "τῷ Β τινὶ = some B",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "80b15",
+  "i": 985,
+  "w": "false but also when",
+  "rule": "R1",
+  "why": "ψευδῶν = false; the greater part of the line follows, so no R4",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a1",
+  "i": 301,
+  "w": "A, A-D will be",
+  "rule": "R3",
+  "why": "291 to 307, 13/23 of 17 = 10",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a15",
+  "i": 459,
+  "w": "in cases where the",
+  "rule": "R1",
+  "why": "ἐὰν στερητικὸς ᾖ = in cases where ... negative, set after the next line's main clause",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "81a20",
+  "i": 514,
+  "w": "is changed, will always",
+  "rule": "R4",
+  "why": "will always be false comes after 'the quality of which is changed'; 507 to 519, 4/7 of 13 = 7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81a35",
+  "i": 709,
+  "w": "how many varieties of",
+  "rule": "R1",
+  "why": "ποσαχῶς = how many; 'we have made it clear' is φανερόν, a later line",
+  "free": false,
+  "objection": {
+   "i": 703,
+   "w": "Thus we have made",
+   "why": "opening words of the sentence, with this line's οὖν, are passed over"
+  }
+ },
+ {
+  "n": "81b15",
+  "i": 59,
+  "w": "these are the fundamentals",
+  "rule": "R1",
+  "why": "αὗταί εἰσι = these are; R7 own 2, earlier 4, but fewer than three own words would follow: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "81b20",
+  "i": 131,
+  "w": "is based on premisses",
+  "rule": "R1",
+  "why": "γίνεται = is based; R7 own 2, earlier 2 (on premisses): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82a21",
+  "i": 4,
+  "w": "that if the predications",
+  "rule": "R1",
+  "why": "ὅτι = that; 'it is clear' is δῆλον of the next line",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Now, it is clear",
+   "why": "opening words of the chapter are passed over"
+  }
+ },
+ {
+  "n": "82a36",
+  "i": 11,
+  "w": "clearly it will terminate",
+  "rule": "R1",
+  "why": "φανερόν = clearly, set after the next line's if-clause",
+  "free": false,
+  "objection": {
+   "i": 0,
+   "w": "Further, if in affirmative",
+   "why": "opening words of the chapter are passed over"
+  },
+  "moved": true
+ },
+ {
+  "n": "82b1",
+  "i": 46,
+  "w": "itself attributable to a",
+  "rule": "R3",
+  "why": "19 to 82, 21/49 of 64 = 27",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "82b20",
+  "i": 330,
+  "w": "predicate which is denied",
+  "rule": "R7",
+  "why": "from 'has': own 1, earlier 2 (a further): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "83b5",
+  "i": 615,
+  "w": "of a further. subject",
+  "rule": "R1",
+  "why": "κατ' ἄλλου = of a further; Callias is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "83b10",
+  "i": 676,
+  "w": "for this would equate",
+  "rule": "R6",
+  "why": "αὐτὸ ὅπερ αὐτό τι = equate a genus with one of its species, back to 'for' (γάρ)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "83b25",
+  "i": 935,
+  "w": "nor the descending series",
+  "rule": "R4",
+  "why": "ἓν καθ' ἑνός comes after the line's other English; 927 to 953, 4/14 of 27 = 8",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "84b5",
+  "i": 28,
+  "w": "of all instances, of",
+  "rule": "R4",
+  "why": "of one another comes after the line's other English; 0 to 47, 22/38 of 48 = 28",
+  "free": false,
+  "objection": {
+   "i": 22,
+   "w": "either not at all",
+   "why": "the fraction falls on the next line's παντός; the line's own English starts here"
+  }
+ },
+ {
+  "n": "84b15",
+  "i": 215,
+  "w": "within one subject genus",
+  "rule": "R1",
+  "why": "τῷ αὐτῷ γένει = within one genus, set after the next line's if-clause",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "84b20",
+  "i": 259,
+  "w": "there is a middle",
+  "rule": "R4",
+  "why": "ἔστι τι μέσον comes after 'this can be demonstrated'; 244 to 288, 11/33 of 45 = 15, the R1 word too",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "85a1",
+  "i": 569,
+  "w": "and in the knowledge",
+  "rule": "R3",
+  "why": "531 to 579, 31/40 of 49 = 38",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "85a5",
+  "i": 640,
+  "w": "all B is C",
+  "rule": "R1",
+  "why": "τῷ μὲν Β παντὶ τὸ Γ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "85a10",
+  "i": 709,
+  "w": "and E is the",
+  "rule": "R7",
+  "why": "from 'will never fall': own 2 (will fall), earlier 3 (never, beyond E): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "85a30",
+  "i": 225,
+  "w": "rather than the commensurately",
+  "rule": "R1",
+  "why": "καθόλου μᾶλλον; R7 own 5, earlier 2 (so demonstrates): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "85b5",
+  "i": 409,
+  "w": "universal than to particular",
+  "rule": "R5",
+  "why": "four words close the sentence, 9 words of the line before still stand; 396 to 413, 11/15 of 18 = 13",
+  "free": false,
+  "objection": {
+   "i": 412,
+   "w": "particular demonstration. If equality",
+   "why": "the fraction splits 'commensurate and universal', the line before's; μέρος is here"
+  }
+ },
+ {
+  "n": "85b20",
+  "i": 682,
+  "w": "any more than",
+  "rule": "R1",
+  "why": "οὐδὲν μᾶλλον ἤ",
+  "free": false,
+  "objection": null
+ }
+]

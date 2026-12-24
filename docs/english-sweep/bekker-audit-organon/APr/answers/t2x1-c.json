@@ -1,0 +1,430 @@
+[
+ {
+  "n": "52b38",
+  "i": 4,
+  "w": "the number of the",
+  "rule": "R1",
+  "why": "poson schemasi is 'the number of the figures'; the words before render 53a3",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "We have already explained",
+   "why": "the line opens the chapter and the rule passes over its opening words"
+  }
+ },
+ {
+  "n": "53a35",
+  "i": 471,
+  "w": "there will be no",
+  "rule": "R1",
+  "why": "ouk estai is the earliest of the opening words; own 6, earlier 4 (what is subordinate to): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "53b1",
+  "i": 569,
+  "w": "subordinate can be proved",
+  "rule": "R3",
+  "why": "557 + round(8/30 x 46) = 569",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "53b30",
+  "i": 361,
+  "w": "it does not matter",
+  "rule": "R2",
+  "why": "hopoterasoun closes the sentence and is all of 'it does not matter which of the two'; no earlier English follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "54a10",
+  "i": 678,
+  "w": "of the Cs since",
+  "rule": "R7",
+  "why": "opens on 'belonged' (675): own 1, earlier 2 (to none): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "54b1",
+  "i": 1097,
+  "w": "to the art of",
+  "rule": "R3",
+  "why": "1081 + round(9/12 x 21) = 1097",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55a1",
+  "i": 1590,
+  "w": "C the premiss AB",
+  "rule": "R3",
+  "why": "1576 + round(14/32 x 32) = 1590",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b1",
+  "i": 2101,
+  "w": "not belong to some",
+  "rule": "R3",
+  "why": "2082 + round(17/21 x 24) = 2101",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b10",
+  "i": 80,
+  "w": "For if A belongs",
+  "rule": "R5",
+  "why": "one word (syllogismon) closes the sentence, its English pulled far back: next clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "55b40",
+  "i": 452,
+  "w": "should belong to some",
+  "rule": "R1",
+  "why": "hyparchein is among the opening three; own 4, earlier 2 (B and): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "56a15",
+  "i": 647,
+  "w": "and does not belong",
+  "rule": "R6",
+  "why": "tini is 'to some' (651); its clause opens on 'and' (de) with a supplied verb; own 3, earlier 2 (white things): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "56a40",
+  "i": 968,
+  "w": "does not belong to",
+  "rule": "R1",
+  "why": "me hyparchein; 'though B' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "57a10",
+  "i": 573,
+  "w": "the other partly false",
+  "rule": "R7",
+  "why": "opens on 'is' (ouses): own 1, earlier 2 (wholly true): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "57a30",
+  "i": 859,
+  "w": "may come through what",
+  "rule": "R1",
+  "why": "estai dia pseudon; own 6, earlier 4 (in every possible way): stays",
+  "settled": true,
+  "better": {
+   "i": 856,
+   "w": "a true conclusion may",
+   "why": "alethes of this same line, standing just before the rule's word"
+  }
+ },
+ {
+  "n": "57a35",
+  "i": 919,
+  "w": "what belongs to some",
+  "rule": "R5",
+  "why": "four words close the sentence, pulled back to 900; 894 + round(15/19 x 32) = 919",
+  "settled": true,
+  "better": {
+   "i": 926,
+   "w": "The same applies to",
+   "why": "the fraction falls inside the English of 57a34; the line's next sentence starts here"
+  }
+ },
+ {
+  "n": "57b5",
+  "i": 1077,
+  "w": "it is impossible that",
+  "rule": "R4",
+  "why": "'since A is white' follows most of the line's English; 1072 + round(4/25 x 30) = 1077",
+  "settled": true,
+  "better": {
+   "i": 1080,
+   "w": "that B should necessarily",
+   "why": "the fraction falls on supplied words; the line's own English starts here"
+  }
+ },
+ {
+  "n": "58b10",
+  "i": 927,
+  "w": "does not belong' otherwise",
+  "rule": "R7",
+  "why": "earliest is 'B' (916): own 4 (B belongs to some), earlier 7 (of that to some of which A): moves; three own words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "59a30",
+  "i": 449,
+  "w": "is it possible by",
+  "rule": "R7",
+  "why": "opens on 'In no' (445): own 1 (no), earlier 3 (in, other way = allos): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "59b5",
+  "i": 57,
+  "w": "For if it should",
+  "rule": "R7",
+  "why": "opens on 'the other' (51): own 2, 'premiss' supplied, earlier 3 (should be destroyed): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "60a35",
+  "i": 284,
+  "w": "but if the conclusion",
+  "rule": "R6",
+  "why": "antikeimenos is 'into its contradictory'; the clause opens on 'but' (de), the words between are supplied",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "61a1",
+  "i": 489,
+  "w": "then B belongs to",
+  "rule": "R3",
+  "why": "478 + round(10/16 x 17) = 489",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "61a17",
+  "i": 4,
+  "w": "what conversion is how",
+  "rule": "R1",
+  "why": "ti esti to antistrephein; 'It is clear' renders phaneron of 61a18, so no R6",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "It is clear then",
+   "why": "the line opens the chapter and the rule passes over its opening words"
+  }
+ },
+ {
+  "n": "61b30",
+  "i": 715,
+  "w": "Similarly if the other",
+  "rule": "R5",
+  "why": "two words close the sentence; 8 words of the line before (if it does not belong to all B) stand between",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "61b40",
+  "i": 832,
+  "w": "the hypothesis is that",
+  "rule": "R1",
+  "why": "hypotethei is the earliest of the opening three; own at least 4, earlier 4 (not to all but): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62a5",
+  "i": 936,
+  "w": "the impossible does not",
+  "rule": "R1",
+  "why": "adynaton is earliest; own 4, earlier 4 (not, from the hypothesis): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62a30",
+  "i": 120,
+  "w": "the problem in hand",
+  "rule": "R2",
+  "why": "protethen; own 4, earlier 3 (is not proved): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62b1",
+  "i": 304,
+  "w": "and to no C",
+  "rule": "R3",
+  "why": "289 + round(12/15 x 19) = 304",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "62b20",
+  "i": 232,
+  "w": "A belongs not to",
+  "rule": "R5",
+  "why": "four closing words, 12 words of the line before between; 204 + round(19/23 x 34) = 232",
+  "settled": true,
+  "better": {
+   "i": 238,
+   "w": "For if A belongs",
+   "why": "the fraction falls inside the English of 62b19; the line's next sentence starts here"
+  }
+ },
+ {
+  "n": "63a1",
+  "i": 155,
+  "w": "in the first figure",
+  "rule": "R3",
+  "why": "150 + round(5/31 x 31) = 155",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "63b1",
+  "i": 697,
+  "w": "B and the original",
+  "rule": "R3",
+  "why": "685 + round(10/25 x 29) = 697",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "64b25",
+  "i": 995,
+  "w": "or we must argue",
+  "rule": "R2",
+  "why": "e ek dyo syllogismon; no earlier English follows",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "65b1",
+  "i": 33,
+  "w": "proposition which was being",
+  "rule": "R3",
+  "why": "0 + round(28/35 x 41) = 33",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "65b40",
+  "i": 556,
+  "w": "are negative It is",
+  "rule": "R2",
+  "why": "onton is 'are'; own 1, earlier 1 (negative): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "66a10",
+  "i": 683,
+  "w": "the impossibility would result",
+  "rule": "R2",
+  "why": "adynaton; own 2, earlier 2 (would result): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "66a40",
+  "i": 208,
+  "w": "whether D belongs to",
+  "rule": "R1",
+  "why": "ei to D toi E is the earliest of the opening words; own 7 with 'instead of', earlier 4 (whether B belongs): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "67a25",
+  "i": 710,
+  "w": "e g that the",
+  "rule": "R7",
+  "why": "opens on 'we know' (705): own 2, earlier 3 (some things directly): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "67a35",
+  "i": 875,
+  "w": "to C e g",
+  "rule": "R7",
+  "why": "opens on 'A' (871): own 1, earlier 3 (does not belong): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "68b8",
+  "i": 4,
+  "w": "how the terms are",
+  "rule": "R1",
+  "why": "pos; 'It is clear' renders phaneron of 68b9, so no R6",
+  "settled": true,
+  "better": {
+   "i": 0,
+   "w": "It is clear then",
+   "why": "the line opens the chapter and the rule passes over its opening words"
+  }
+ },
+ {
+  "n": "68b35",
+  "i": 325,
+  "w": "the major to belong",
+  "rule": "R2",
+  "why": "own 5 (the major, to the middle), 'to belong' supplied, earlier 5 (by means of the third): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b5",
+  "i": 69,
+  "w": "can be proved only",
+  "rule": "R2",
+  "why": "perainontai is the earliest of the opening three; own 4, earlier 4 (in the first and): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b25",
+  "i": 368,
+  "w": "e g he will",
+  "rule": "R7",
+  "why": "opens on 'premiss' (365), 'his opponent's' supplied: own 1, earlier 2 (is universal): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "69b30",
+  "i": 439,
+  "w": "in these figures only",
+  "rule": "R1",
+  "why": "ek monon touton; the clause opens on dio of the line before, so no R6",
+  "settled": true,
+  "better": {
+   "i": 436,
+   "w": "we bring objections in",
+   "why": "pheromen of this same line, standing just before the rule's word"
+  }
+ },
+ {
+  "n": "70a1",
+  "i": 559,
+  "w": "a particular objection cannot",
+  "rule": "R3",
+  "why": "536 + round(21/36 x 40) = 559",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "70b15",
+  "i": 688,
+  "w": "e g courage to",
+  "rule": "R7",
+  "why": "opens on 'an affection' (679): own 2, earlier 8 (which belongs properly to an individual kind): moves",
+  "settled": true,
+  "better": null
+ }
+]

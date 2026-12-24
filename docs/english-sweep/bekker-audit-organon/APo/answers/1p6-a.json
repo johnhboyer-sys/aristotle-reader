@@ -1,0 +1,480 @@
+[
+ {
+  "n": "87a1",
+  "i": 0,
+  "w": "Since affirmative demonstration is",
+  "rule": "R3",
+  "why": "column line at k=0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a5",
+  "i": 55,
+  "w": "If these premisses are assumed",
+  "rule": "R1",
+  "why": "οὕτω ληφθέντων opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a10",
+  "i": 125,
+  "w": "impossibility; and we then infer",
+  "rule": "R2",
+  "why": "ἀδύνατον closes the sentence; next sentence follows at once, so no R5",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a15",
+  "i": 191,
+  "w": "the falsity of the conclusion",
+  "rule": "R1",
+  "why": "'When' is ὅταν of the line before; the rest of the clause is this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a20",
+  "i": 261,
+  "w": "'no B is A' one",
+  "rule": "R1",
+  "why": "τὸ δὲ Α τῷ Β",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a25",
+  "i": 319,
+  "w": "to one another. Now",
+  "rule": "R2",
+  "why": "ἀλλήλας closes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a30",
+  "i": 381,
+  "w": "will consequently be superior",
+  "rule": "R1",
+  "why": "ἐστι βελτίων; fewer than three own words follow, so no R7",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a31",
+  "i": 0,
+  "w": "The science which is",
+  "rule": "R1",
+  "why": "ἐπιστήμη, among the first three words, opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a35",
+  "i": 89,
+  "w": "prior to geometry, which",
+  "rule": "R5",
+  "why": "three words close the sentence, with over 8 words of the line before still to come: 0 + 40/43 of 96",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a38",
+  "i": 0,
+  "w": "A single science is",
+  "rule": "R1",
+  "why": "Μία ἐπιστήμη opens the chapter",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87a40",
+  "i": 34,
+  "w": "One science differs from",
+  "rule": "R6",
+  "why": "ἐπιστήμη ἐστὶν ἑτέρας, back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b1",
+  "i": 53,
+  "w": "the one science from",
+  "rule": "R3",
+  "why": "34 + 12/17 of 27",
+  "free": false,
+  "objection": {
+   "i": 48,
+   "w": "nor are derived those",
+   "why": "the fraction falls inside a phrase; μήθ' ἅτεραι ἐκ τῶν ἑτέρων begins at 'nor'"
+  }
+ },
+ {
+  "n": "87b5",
+  "i": 0,
+  "w": "One can have several",
+  "rule": "R6",
+  "why": "chapter opening, all this line's words",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b10",
+  "i": 71,
+  "w": "of B and A",
+  "rule": "R1",
+  "why": "τοῦ Β",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b15",
+  "i": 145,
+  "w": "is predicable of the",
+  "rule": "R1",
+  "why": "κατὰ μηδετέρου λέγεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b19",
+  "i": 0,
+  "w": "There is no knowledge",
+  "rule": "R6",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b20",
+  "i": 9,
+  "w": "for chance conjunctions exist",
+  "rule": "R6",
+  "why": "οὔτε is 'neither', but the clause before it is τὸ ἀπὸ τύχης of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b25",
+  "i": 62,
+  "w": "general if the premisses",
+  "rule": "R1",
+  "why": "ἐπὶ τὸ πολύ and τοιοῦτον are the two 'general's; own 2, earlier 1 (if): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b28",
+  "i": 0,
+  "w": "Scientific knowledge is not",
+  "rule": "R6",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b30",
+  "i": 28,
+  "w": "one must at any",
+  "rule": "R1",
+  "why": "γε ἀναγκαῖον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b35",
+  "i": 109,
+  "w": "nay, it is obvious",
+  "rule": "R7",
+  "why": "ἔστιν is in 'cannot'; own 1, earlier 8 (obtain scientific knowledge by the act of perception): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "87b40",
+  "i": 174,
+  "w": "saw the earth shutting",
+  "rule": "R1",
+  "why": "ἑωρῶμεν ἀντιφράττουσαν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a1",
+  "i": 188,
+  "w": "of the eclipse: we",
+  "rule": "R3",
+  "why": "166 + 16/18 of 25",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a5",
+  "i": 255,
+  "w": "The commensurate universal is precious",
+  "rule": "R7",
+  "why": "own 5 (the commensurate universal is elicited), earlier 6 (from the several groups of singulars): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a10",
+  "i": 320,
+  "w": "unless the term perception",
+  "rule": "R7",
+  "why": "own 3 (of things demonstrable), earlier 5 (cannot be acquired by perception): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a15",
+  "i": 397,
+  "w": "and the light passing",
+  "rule": "R7",
+  "why": "own 2 (we saw), earlier 5 (the pores in the glass): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a18",
+  "i": 0,
+  "w": "All syllogisms cannot have",
+  "rule": "R4",
+  "why": "τὰς αὐτὰς ἀρχὰς comes after the rest of the line; fraction 0 gives the chapter's first word",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a20",
+  "i": 21,
+  "w": "syllogisms are true and",
+  "rule": "R1",
+  "why": "εἰσι τῶν συλλογισμῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a25",
+  "i": 73,
+  "w": "they will be false",
+  "rule": "R1",
+  "why": "ἔσονται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a30",
+  "i": 139,
+  "w": "and 'man is ox'",
+  "rule": "R1",
+  "why": "ἢ βοῦν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88a35",
+  "i": 217,
+  "w": "fit in as middle",
+  "rule": "R1",
+  "why": "μέσα ἁρμόττειν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b1",
+  "i": 250,
+  "w": "as the law of",
+  "rule": "R3",
+  "why": "247 + 3/9 of 9",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b5",
+  "i": 322,
+  "w": "the premisses, and the",
+  "rule": "R2",
+  "why": "προτάσεις finishes the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b10",
+  "i": 386,
+  "w": "the basic truths cannot",
+  "rule": "R4",
+  "why": "πεπερασμένας (limited) comes after the genitive absolute: 370 + 8/13 of 26",
+  "free": false,
+  "objection": {
+   "i": 379,
+   "w": "since the number of conclusions",
+   "why": "the fraction falls on the English of the line before; this line's own words begin with the genitive absolute at 'since'"
+  }
+ },
+ {
+  "n": "88b15",
+  "i": 466,
+  "w": "Nor again can the",
+  "rule": "R7",
+  "why": "own 4 (can be identified with), earlier 6 (everything in that sense of identity): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b20",
+  "i": 537,
+  "w": "of a new immediate premiss",
+  "rule": "R2",
+  "why": "προτάσεως ἀμέσου closes the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b25",
+  "i": 618,
+  "w": "special premisses are required",
+  "rule": "R2",
+  "why": "one English clause renders both τωνδὶ ταδί pairs, so its words count as own",
+  "free": true,
+  "objection": null
+ },
+ {
+  "n": "88b30",
+  "i": 0,
+  "w": "Scientific knowledge and its",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "88b35",
+  "i": 58,
+  "w": "things which can be",
+  "rule": "R1",
+  "why": "ἄλλως ἔχειν τὰ δυνατά; own 5, earlier 3: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89a1",
+  "i": 101,
+  "w": "intuition, science, and opinion",
+  "rule": "R3",
+  "why": "98 + 2/13 of 22",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89a5",
+  "i": 156,
+  "w": "This view also fits",
+  "rule": "R1",
+  "why": "οὕτω; own 5, earlier 2: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89a10",
+  "i": 233,
+  "w": "while the necessary is",
+  "rule": "R6",
+  "why": "τοῦ δ' ἀναγκαίου, clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89a15",
+  "i": 330,
+  "w": "the former knows, he",
+  "rule": "R1",
+  "why": "ἐκεῖνος οἶδε, set after the English of ὥσπερ γὰρ … μέσον",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "89a20",
+  "i": 393,
+  "w": "in virtue of the",
+  "rule": "R7",
+  "why": "own 2 (as inhering), earlier 5 (in their subjects, but not): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89a25",
+  "i": 446,
+  "w": "it is only in",
+  "rule": "R1",
+  "why": "οὕτω καὶ ἐπιστήμη καὶ δόξα τοῦ αὐτοῦ, set before the ὥσπερ clause; too few own words follow that clause for R7",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "89a30",
+  "i": 532,
+  "w": "to have a true opinion",
+  "rule": "R6",
+  "why": "first words at 'the diagonal', but the clause opens on ἀληθῶς δοξάζειν of this line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89a35",
+  "i": 614,
+  "w": "as capable of being",
+  "rule": "R1",
+  "why": "ὥστ' ἐνδέχεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89b1",
+  "i": 687,
+  "w": "thing as both capable",
+  "rule": "R3",
+  "why": "680 + 6/13 of 16",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89b5",
+  "i": 738,
+  "w": "cannot be other than",
+  "rule": "R1",
+  "why": "μὴ ἐνδέχεσθαι εἶναι μὴ ζῷον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89b10",
+  "i": 0,
+  "w": "Quick wit is a",
+  "rule": "R1",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89b15",
+  "i": 81,
+  "w": "he has seen the",
+  "rule": "R4",
+  "why": "τὰ αἴτια τὰ μέσα comes last in the English: 77 + 2/11 of 20",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "89b20",
+  "i": 146,
+  "w": "through B",
+  "rule": "R1",
+  "why": "διὰ τοῦ Β",
+  "free": false,
+  "objection": null
+ }
+]

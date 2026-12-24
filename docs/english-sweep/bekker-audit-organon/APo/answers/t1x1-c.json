@@ -1,0 +1,294 @@
+[
+ {
+  "n": "71b15",
+  "i": 94,
+  "w": "are also actually in",
+  "rule": "R2",
+  "why": "καὶ ἔχουσιν is 'are also actually in the condition'; 'while the latter' is οἱ δ' ἐπιστάμενοι of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72a1",
+  "i": 398,
+  "w": "and what is prior",
+  "rule": "R3",
+  "why": "column start: 381 + round(10/15 x 26) = 398",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72b1",
+  "i": 1011,
+  "w": "being demonstrated more than",
+  "rule": "R3",
+  "why": "column start: 972 + round(23/50 x 84) = 1011; the line's own words begin only two words on",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "72b10",
+  "i": 65,
+  "w": "if behind the prior",
+  "rule": "R1",
+  "why": "ὧν μὴ ἔστι πρῶτα is set before the earlier line's clause; own 7, earlier 7 (we could not know the posterior through): a tie, stays",
+  "settled": true,
+  "better": null,
+  "moved": true
+ },
+ {
+  "n": "73a30",
+  "i": 125,
+  "w": "of every instance of",
+  "rule": "R7",
+  "why": "R1 is 'animal' (121): own 1, earlier 3 (is truly predicable = κατά): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "73b40",
+  "i": 966,
+  "w": "can be shown to",
+  "rule": "R1",
+  "why": "δείκνυται is 'can be shown'; only πρῶτον comes late, and the line's own words outnumber the earlier",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74a10",
+  "i": 88,
+  "w": "of a larger whole",
+  "rule": "R5",
+  "why": "three words close the sentence and more than 8 earlier words follow: 34 + round(36/39 x 58) = 88",
+  "settled": true,
+  "better": {
+   "i": 92,
+   "w": "for then the demonstration",
+   "why": "the fraction falls inside 'a part of a larger whole', English of 74a9; the line's own new sentence begins at 'for then'"
+  }
+ },
+ {
+  "n": "74b1",
+  "i": 650,
+  "w": "and the attribute remains",
+  "rule": "R3",
+  "why": "column start: 631 + round(14/17 x 23) = 650",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74b15",
+  "i": 139,
+  "w": "and then infer that",
+  "rule": "R7",
+  "why": "opens on 'be' (ἔχειν): own 1, earlier 4 (other than it is = ἄλλως): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "74b20",
+  "i": 204,
+  "w": "that a premiss of",
+  "rule": "R1",
+  "why": "ὅτι οὐκ ἀνάγκη is 'that a premiss of it is not a necessary truth'; all own",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75a10",
+  "i": 632,
+  "w": "but necessarily of B",
+  "rule": "R7",
+  "why": "opens on 'predicated' (ὑπάρχειν): own 1, earlier 3 (non-necessarily of C): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75b30",
+  "i": 120,
+  "w": "only be that a",
+  "rule": "R1",
+  "why": "ἀλλ' ὅτι is 'only be that'; καθόλου alone comes late, so not R4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "75b40",
+  "i": 35,
+  "w": "does not constitute knowledge",
+  "rule": "R5",
+  "why": "three words close the sentence and 8 earlier words stand between 'a proof' and 'Such': 0 + round(30/33 x 39) = 35",
+  "settled": true,
+  "better": {
+   "i": 39,
+   "w": "Such proofs are like",
+   "why": "the fraction falls in the English of 75b39 (οὐκ ἔστι τὸ ἐπίστασθαι); the line's new sentence begins at 'Such'"
+  }
+ },
+ {
+  "n": "76a35",
+  "i": 70,
+  "w": "straight and triangular but",
+  "rule": "R1",
+  "why": "τὸ εὐθὺ καὶ τρίγωνον; 'the meaning alike of unity' already renders τί μονάς of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "76b25",
+  "i": 515,
+  "w": "but to the discourse",
+  "rule": "R1",
+  "why": "ἀλλὰ πρὸς τὸν ἐν τῇ ψυχῇ; 'not to the spoken word' is the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77a25",
+  "i": 320,
+  "w": "to which the man",
+  "rule": "R1",
+  "why": "ὃ γένος τὰς ἀποδείξεις φέρει; the parenthesis before it is the line's close, set early",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77b10",
+  "i": 227,
+  "w": "confines himself to geometry",
+  "rule": "R1",
+  "why": "οὕτως is 'confines himself to geometry', so the opening is not late and R4 does not apply",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "77b40",
+  "i": 644,
+  "w": "arguments formally illogical do",
+  "rule": "R6",
+  "why": "ἐνίους ἀσυλλογίστως λέγειν; back to the clause start after the comma",
+  "settled": true,
+  "better": {
+   "i": 640,
+   "w": "On the other hand",
+   "why": "the Greek sentence and paragraph open here, and the words render the line's own δέ"
+  }
+ },
+ {
+  "n": "78b15",
+  "i": 421,
+  "w": "strict cause is not",
+  "rule": "R5",
+  "why": "three words close the sentence and 13 earlier words follow: 420 + round(1/5 x 6) = 421",
+  "settled": true,
+  "better": {
+   "i": 439,
+   "w": "For example the question",
+   "why": "the fraction splits 'the strict cause' and leaves 13 words of 78b14 after the number; the line's next sentence, οἷον διὰ τί, starts here"
+  }
+ },
+ {
+  "n": "78b40",
+  "i": 757,
+  "w": "e g mathematical and",
+  "rule": "R7",
+  "why": "from 'Some of these sciences': own 4, earlier 5 (bear almost the same name): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "79a40",
+  "i": 93,
+  "w": "have a genus which",
+  "rule": "R7",
+  "why": "opens on 'A' (90): own 1, earlier 2 (may well = ἐγχωρεῖ): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a1",
+  "i": 244,
+  "w": "the major A-C since",
+  "rule": "R3",
+  "why": "column start: 226 + round(13/15 x 21) = 244",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a30",
+  "i": 594,
+  "w": "but premisses in which",
+  "rule": "R7",
+  "why": "R1 is 'universally denied' (589; 'and' is a conjunction, not stepped over): own 2, earlier 3 (of the other = θατέρῳ): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80a35",
+  "i": 668,
+  "w": "some B is C",
+  "rule": "R2",
+  "why": "τῷ Β τινὶ ὑπάρχοι; 'and' is καί of the line before. From the shared 'some' at 663 R7 would bring it here too",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "80b15",
+  "i": 985,
+  "w": "false but also when",
+  "rule": "R1",
+  "why": "ψευδῶν; only 5 of the line's words stand before it and 7 after, so not R4",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81a1",
+  "i": 301,
+  "w": "A A-D will be",
+  "rule": "R3",
+  "why": "column start: 291 + round(13/23 x 17) = 301",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "81a15",
+  "i": 459,
+  "w": "in cases where the",
+  "rule": "R1",
+  "why": "ἐὰν στερητικὸς ᾖ is set after the main clause of 81a16",
+  "settled": true,
+  "better": {
+   "i": 446,
+   "w": "We have stated when",
+   "why": "the line opens the Greek sentence and paragraph; the rule passes over the paragraph's opening clause"
+  },
+  "moved": true
+ },
+ {
+  "n": "81a20",
+  "i": 514,
+  "w": "is changed will always",
+  "rule": "R4",
+  "why": "'will always be false' comes after 6 of the line's other 10 words: 507 + round(4/7 x 13) = 514",
+  "settled": true,
+  "better": {
+   "i": 510,
+   "w": "the quality of which",
+   "why": "the fraction falls inside the line's own relative clause; its English begins here"
+  }
+ },
+ {
+  "n": "81a35",
+  "i": 709,
+  "w": "how many varieties of",
+  "rule": "R1",
+  "why": "ποσαχῶς; 'we have made it clear' is φανερόν of 81a37, set first",
+  "settled": true,
+  "better": {
+   "i": 703,
+   "w": "Thus we have made",
+   "why": "the line opens the Greek sentence and paragraph, and 'Thus' is its own οὖν"
+  },
+  "moved": true
+ }
+]

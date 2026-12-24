@@ -1,0 +1,548 @@
+[
+ {
+  "n": "71a1",
+  "i": 0,
+  "w": "All instruction given",
+  "rule": "R3",
+  "why": "column's first line, opens the sentence, fraction 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a5",
+  "i": 39,
+  "w": "and so are the",
+  "rule": "R6",
+  "why": "ὁμοίως is 'so'; clause opens on 'and' (δὲ καί), the line's own",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a10",
+  "i": 98,
+  "w": "use either example",
+  "rule": "R1",
+  "why": "διὰ παραδειγμάτων is 'use ... example'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a15",
+  "i": 163,
+  "w": "that 'triangle' means so",
+  "rule": "R1",
+  "why": "ὅτι is 'that'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a20",
+  "i": 243,
+  "w": "the student knew beforehand",
+  "rule": "R6",
+  "why": "line starts at 'the angles ... are equal'; the clause opens with its own προῄδει",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a25",
+  "i": 348,
+  "w": "or before he actually",
+  "rule": "R1",
+  "why": "ἢ λαβεῖν is 'or before he drew'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71a30",
+  "i": 432,
+  "w": "either a man will",
+  "rule": "R1",
+  "why": "ἢ γὰρ οὐδὲν μαθήσεται",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b1",
+  "i": 532,
+  "w": "they know to be",
+  "rule": "R3",
+  "why": "530 + round(1/29 x 47) = 532",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b5",
+  "i": 594,
+  "w": "or 'every rectilinear figure",
+  "rule": "R1",
+  "why": "ἢ ὃ σὺ οἶδας εὐθύγραμμον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b9",
+  "i": 0,
+  "w": "We suppose ourselves",
+  "rule": "R6",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b10",
+  "i": 16,
+  "w": "in the accidental way",
+  "rule": "R1",
+  "why": "κατὰ συμβεβηκός and τρόπον come first; steps back over 'in the'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b15",
+  "i": 94,
+  "w": "are also actually",
+  "rule": "R1",
+  "why": "καὶ ἔχουσιν is 'are also actually in the condition'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b20",
+  "i": 180,
+  "w": "is correct, the premisses",
+  "rule": "R7",
+  "why": "opens on 'my thesis' (own 2); 'of scientific knowing' earlier 3: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b25",
+  "i": 237,
+  "w": "being productive of scientific",
+  "rule": "R1",
+  "why": "ποιήσει ἐπιστήμην; own 5, earlier 4 (will not be demonstration): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "71b30",
+  "i": 327,
+  "w": "and prior to it",
+  "rule": "R7",
+  "why": "opens on 'must be' (own 2); 'the causes ... better known than it' earlier at least 4: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a1",
+  "i": 398,
+  "w": "and what is prior",
+  "rule": "R3",
+  "why": "381 + round(10/15 x 26) = 398",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a5",
+  "i": 449,
+  "w": "and they are thus",
+  "rule": "R7",
+  "why": "opens on 'particular causes' (own 2); 'are nearest to sense' earlier 4: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a10",
+  "i": 534,
+  "w": "it assumes either part",
+  "rule": "R6",
+  "why": "λαμβάνουσα is 'it assumes', which opens the clause",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a15",
+  "i": 611,
+  "w": "of syllogism a 'thesis'",
+  "rule": "R7",
+  "why": "opens on 'I call' (own 2); 'an immediate basic truth' earlier 4: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a20",
+  "i": 692,
+  "w": "i.e. asserts either",
+  "rule": "R1",
+  "why": "οἷον λέγω is 'i.e. asserts'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a25",
+  "i": 765,
+  "w": "Now since the required",
+  "rule": "R6",
+  "why": "ἐπεὶ δέ opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a30",
+  "i": 843,
+  "w": "e.g. the cause",
+  "rule": "R1",
+  "why": "οἷον is 'e.g.'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72a35",
+  "i": 938,
+  "w": "with this paradox if",
+  "rule": "R1",
+  "why": "τοῦτο is 'this paradox'; steps back over 'with'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b1",
+  "i": 1011,
+  "w": "being demonstrated: more than",
+  "rule": "R3",
+  "why": "972 + round(23/50 x 84) = 1011",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b5",
+  "i": 0,
+  "w": "Some hold that",
+  "rule": "R6",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b10",
+  "i": 65,
+  "w": "if behind the prior",
+  "rule": "R1",
+  "why": "ὧν μὴ ἔστι πρῶτα, set before line b9's clause; own 7, earlier 7: a tie, stays",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "72b15",
+  "i": 151,
+  "w": "rests on the mere",
+  "rule": "R1",
+  "why": "ἐξ ὑποθέσεως is 'rests on the mere supposition'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b20",
+  "i": 218,
+  "w": "is independent of demonstration",
+  "rule": "R1",
+  "why": "ἀναπόδεικτον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b25",
+  "i": 312,
+  "w": "circular demonstration is clearly",
+  "rule": "R1",
+  "why": "κύκλῳ ἀποδείκνυσθαι; the translator sets the reasons of the next lines first",
+  "free": false,
+  "objection": null,
+  "moved": true
+ },
+ {
+  "n": "72b30",
+  "i": 362,
+  "w": "But if we accept",
+  "rule": "R6",
+  "why": "εἰ δ' οὕτως",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "72b35",
+  "i": 447,
+  "w": "an easy way of",
+  "rule": "R1",
+  "why": "ῥᾴδιον δεῖξαι; only 'anything' is earlier: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a1",
+  "i": 518,
+  "w": "and if B is",
+  "rule": "R3",
+  "why": "508 + round(11/26 x 24) = 518",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a5",
+  "i": 575,
+  "w": "that if A is",
+  "rule": "R7",
+  "why": "opens on 'demonstration' (own 1); 'are in the position of saying' earlier 6: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a10",
+  "i": 628,
+  "w": "two premisses constitute",
+  "rule": "R1",
+  "why": "ἐκ δύο θέσεων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a15",
+  "i": 705,
+  "w": "But it has also",
+  "rule": "R6",
+  "why": "δέδεικται δὲ καί; clause opens on 'But'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a20",
+  "i": 769,
+  "w": "everything can be demonstrated",
+  "rule": "R1",
+  "why": "πάντων ἐνδέχεσθαι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a21",
+  "i": 0,
+  "w": "Since the object",
+  "rule": "R6",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a25",
+  "i": 48,
+  "w": "what are the premisses",
+  "rule": "R1",
+  "why": "ἐκ τίνων; 'we must consider' is the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a30",
+  "i": 125,
+  "w": "of every instance of",
+  "rule": "R7",
+  "why": "opens on 'animal' (own 1); 'is truly predicable' earlier 3: moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a35",
+  "i": 225,
+  "w": "in its essential nature",
+  "rule": "R1",
+  "why": "τῷ τί ἐστιν, back over 'in its'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73a40",
+  "i": 295,
+  "w": "even, prime and compound",
+  "rule": "R1",
+  "why": "ἄρτιον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b1",
+  "i": 301,
+  "w": "oblong, to number",
+  "rule": "R3",
+  "why": "214 + round(67/69 x 90) = 301",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b5",
+  "i": 365,
+  "w": "e.g. musical or",
+  "rule": "R1",
+  "why": "οἷον τὸ μουσικόν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b10",
+  "i": 450,
+  "w": "In another sense again",
+  "rule": "R1",
+  "why": "ἔτι δ' ἄλλον τρόπον",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b15",
+  "i": 529,
+  "w": "with the cutting, because",
+  "rule": "R1",
+  "why": "σφαγήν, back over 'with the'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b20",
+  "i": 640,
+  "w": "in line must be",
+  "rule": "R1",
+  "why": "γραμμῇ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b25",
+  "i": 718,
+  "w": "Thus, then, we have",
+  "rule": "R6",
+  "why": "opening words 'Thus, then, we have established' are all this line's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b30",
+  "i": 791,
+  "w": "point and straight belong",
+  "rule": "R1",
+  "why": "ὑπάρχει στιγμὴ καὶ τὸ εὐθύ; own 4, earlier 3 (to line essentially): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b35",
+  "i": 888,
+  "w": "that a figure has",
+  "rule": "R1",
+  "why": "κατὰ σχήματος ὅτι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "73b40",
+  "i": 966,
+  "w": "can be shown to",
+  "rule": "R1",
+  "why": "δείκνυται is among the first words; own words follow in number",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a1",
+  "i": 1001,
+  "w": "question belongs commensurately",
+  "rule": "R3",
+  "why": "964 + round(14/41 x 109) = 1001",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a4",
+  "i": 0,
+  "w": "We must not fail",
+  "rule": "R6",
+  "why": "chapter opening",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a5",
+  "i": 12,
+  "w": "because our conclusion is",
+  "rule": "R1",
+  "why": "καὶ μὴ ὑπάρχειν, καί given as 'because'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a10",
+  "i": 88,
+  "w": "of a larger whole",
+  "rule": "R5",
+  "why": "three words close the sentence, 12 earlier words follow: 34 + round(36/39 x 58) = 88",
+  "free": false,
+  "objection": {
+   "i": 92,
+   "w": "for then the demonstration",
+   "why": "the fraction falls inside 'a part of a larger whole', the line before's English; the line's next sentence starts here"
+  }
+ },
+ {
+  "n": "74a15",
+  "i": 197,
+  "w": "is true of every",
+  "rule": "R1",
+  "why": "ἐπὶ πασῶν εἶναι",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a20",
+  "i": 293,
+  "w": "of them all by",
+  "rule": "R1",
+  "why": "κατὰ πάντων",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a25",
+  "i": 365,
+  "w": "possessing universally",
+  "rule": "R1",
+  "why": "ὑπάρχειν; own 1, earlier 1: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a30",
+  "i": 441,
+  "w": "other species of triangle",
+  "rule": "R1",
+  "why": "τρίγωνον ἕτερον; own more than earlier (but these): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74a35",
+  "i": 543,
+  "w": "and the attribute belongs",
+  "rule": "R6",
+  "why": "ὑπάρχει δ'; 'and' is δ'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "74b1",
+  "i": 650,
+  "w": "and the attribute remains",
+  "rule": "R3",
+  "why": "631 + round(14/17 x 23) = 650",
+  "free": false,
+  "objection": null
+ }
+]
