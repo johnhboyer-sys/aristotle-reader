@@ -45,12 +45,13 @@ for t in T:
     if n in M2 and how not in ('John', 'no English', 'phrase') and n not in FIX:
         y = M2[n]; G[n].append(('second model', y['i'])); own = [y['i']]
         if t['first'] and y.get('objection'): G[n].append(('second model better', y['objection']['i'])); own.append(y['objection']['i'])
-        v = lambda p: lone.support(G[n], p); best = max(sorted({p for _, p in G[n]}), key=lambda p: (v(p), sum(q == p for _, q in G[n]), p == i)); was = i
+        g = dict(G[n]); V = [g.get(w + ' better', p) for w, p in G[n] if not w.endswith(' better')]      # one vote each: on a column start, for the better word where a reader named one
+        v = lambda p: sum(abs(q - p) <= 2 for q in V); best = max(sorted(set(V)), key=lambda p: (v(p), V.count(p), p == i)); was = i
         if min(abs(p - i) for p in own) <= 2: second = 'agrees'
         elif v(best) > v(i) and abs(best - i) > 2:
             second = 'moved'; i, better, how = best, None, 'votes with the second model'; rule = ('R3 left' if abs(i - x['a']['i']) > 2 else 'R3') if t['first'] else 'R7' if t['links'] is not None and i - t['links'] > 2 else 'R1'
         else: second = 'close' if v(own[-1]) >= v(i) or v(i) - v(own[-1]) == 1 else 'apart'
-        SECOND.append((n, second, was, i, own[-1], v(was), v(own[-1])))
+        SECOND.append((n, second, was, i, own[-1], v(was), v(own[-1]), v(i)))
     rows.append(dict(n=n, before_reread=first_place, chapter=t['chapter'], i=i, rule=rule, how=how, free=free, better=better, readers=[a['i'], b['i']], readers_rule=[a['rule'], b['rule']], objections=[(r.get('objection') or {}).get('i') for r in (a, b)], script=t['rules'], script_rule=t['by'], script_every_stop=t['rules2'], rule_every_stop=t['by2'], closing=t.get('closing'), live=t['live'], first=t['first'], why_third=x['why'], second_model=second, votes=None if x['tap'] or len(G[n]) < 3 else ', '.join(f'{w} {p}' for w, p in G[n])))
 bad = [f'needs a third reader: {lack}'] if lack else []; ns = [r['n'] for r in rows]
 if len(set(ns)) != len(ns): bad.append('a number twice')
@@ -78,7 +79,7 @@ def tell(name, key, rr=None):
     rr = [r for r in rr or rows if r[key] is not None and r['how'] != 'unsettled']; d = [abs(r['i'] - r[key]) for r in rr]
     if d: print(f' {name}: {len(d)}; same word {sum(v == 0 for v in d)}, 1-2 {sum(1 <= v <= 2 for v in d)}, 3-5 {sum(3 <= v <= 5 for v in d)}, 6-11 {sum(6 <= v <= 11 for v in d)}, over 11 {sum(v > 11 for v in d)}, furthest {max(d)}')
 print(' the R7 reread: read', sum(r['n'] in W2['a'] for r in rows), 'moved over two words', [(r['n'], r['before_reread'], r['i']) for r in rows if abs(r['before_reread'] - r['i']) > 2]); print(' resting on fewer than three readings, read again:', len(LONE), dict(collections.Counter(h for _, h, _, _ in LONE)), 'moved over two words', [(n, a, b) for n, h, a, b in LONE if abs(a - b) > 2]); print(' settled by', dict(collections.Counter(r['how'] for r in rows)), '| too free', [r['n'] for r in rows if r['free']], '| unsettled', [r['n'] for r in rows if r['how'] == 'unsettled'])
-print(' second model: read', len(SECOND), dict(collections.Counter(q[1] for q in SECOND)), '| moved (number, was, now, votes was, votes now)', [(q[0], q[2], q[3], q[5], lone.support(G[q[0]], q[3])) for q in SECOND if q[1] == 'moved'], '| close (number, ours, its, votes)', [(q[0], q[2], q[4], q[5], q[6]) for q in SECOND if q[1] == 'close'])
+print(' second model: read', len(SECOND), dict(collections.Counter(q[1] for q in SECOND)), '| moved (number, was, now, votes was, votes now)', [(q[0], q[2], q[3], q[5], q[7]) for q in SECOND if q[1] == 'moved'], '| close (number, ours, its, votes)', [(q[0], q[2], q[4], q[5], q[6]) for q in SECOND if q[1] == 'close'])
 tell('from the live site', 'live'); tell('from the script', 'script'); tell('from the script, every stop', 'script_every_stop'); cs = [r for r in rows if r['first']]; tell('column starts from the live site', 'live', cs)
 for k, s in (('script_rule', 'script'), ('rule_every_stop', 'script_every_stop')): print(f' {s} overturned by over two words:', {q: f"{sum(r[k] == q and abs(r['i'] - r[s]) > 2 for r in rows)} of {sum(r[k] == q for r in rows)}" for q in ('R1', 'R3', 'R4', 'R5', 'R6', 'R7')})
 print(' rule that fixed the place', dict(collections.Counter(r['rule'] for r in rows)), '| R3 left', [r['n'] for r in rows if r['rule'] == 'R3 left'], '| better than the rule’s', [(r['n'], r['rule']) for r in rows if r['better'] is not None and r['how'] != 'unsettled'])

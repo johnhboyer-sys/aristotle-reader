@@ -401,9 +401,9 @@ null
 "n": "1095a1",
 "before_reread": 244,
 "chapter": "1.3",
-"i": 247,
-"rule": "R3",
-"how": "votes with the second model",
+"i": 244,
+"rule": "R3 left",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -428,9 +428,9 @@ null
 "why_third": [
 "objection"
 ],
-"second_model": "moved",
+"second_model": "close",
 "votes": "a 247, b 247, a better 244, third 244, fourth 247, fourth better 244, second model 247",
-"anchor": 247
+"anchor": 244
 },
 {
 "n": "1095a5",
@@ -12958,9 +12958,9 @@ null
 "n": "1120b1",
 "before_reread": 683,
 "chapter": "4.1",
-"i": 686,
-"rule": "R3",
-"how": "votes with the second model",
+"i": 683,
+"rule": "R3 left",
+"how": "fourth agrees",
 "free": false,
 "better": null,
 "readers": [
@@ -12985,9 +12985,9 @@ null,
 "why_third": [
 "objection"
 ],
-"second_model": "moved",
+"second_model": "close",
 "votes": "a 686, b 686, b better 683, third 683, fourth 686, fourth better 683, second model 686",
-"anchor": 686
+"anchor": 683
 },
 {
 "n": "1120b5",
