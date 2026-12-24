@@ -101,7 +101,10 @@ for r in rows:
 key = lambda r: (int(re.match(r'\d+', r['n'])[0]), re.sub(r'\d', '', r['n'])[0], int(re.sub(r'^\d+[ab]', '', r['n'])))
 if ns != [r['n'] for r in sorted(rows, key=key)]: bad.append('not in Bekker order')
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\n'.join(prose.values()); at0, q = {}, 0
-far_twins = []
+far_twins = []; low1 = {}
+for k in C:
+    for g in C[k]['greek']: low1.setdefault(re.sub(r'\d+$', '', g[0]), g[0])
+OPENS = set(list(low1.values())[1:])            # a column that opens at another line than 1 (RhetAl 1420b5) needs its break declared
 for k, t in prose.items(): at0[k] = q; q += len(t) + 1
 for r in rows:
     if r.get('dropped'): continue
@@ -112,10 +115,13 @@ for r in rows:
     for m in ([inside] if COL.search(r['n']) and inside < 8 and len(rx(' '.join(w[:inside])).findall(allp)) == 1 else range(8, 120)):
         at = ' '.join(w[:m]); hits = [h.start() for h in rx(at).finditer(allp)]
         if len(hits) == 1 or m >= len(w): break
+    kk = list(C); nx = kk.index(r['chapter']) + 1; last = nx == len(kk) or kk[nx].split('.')[0] != r['chapter'].split('.')[0]
+    if last and inside < m:            # a phrase that runs on into the next book is not found: it ends with the book, if its own column has it only once
+        at = ' '.join(w[:inside]); hits = [h.start() for h in rx(at).finditer(allp) if abs(h.start() - at0[r['chapter']] - o) < 5000]
     own = at0[r['chapter']] + o; near = [h for h in hits if abs(h - own) < 9000]      # the site looks a phrase up in its own column, some 2,500 letters
     if len(hits) > 1 and near == [own]: far_twins.append(r['n'])
     elif hits != [own]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
-    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n')
+    r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS and not COL.search(r['n']) else ''))
 if os.path.exists(f'{HERE}/moved-lines.yaml'):            # column breaks that stand after a moved line: no number, only the break
     for e in yaml.safe_load(open(f'{HERE}/moved-lines.yaml'))['extra_anchors']:
         q = next(i for i, x in enumerate(out) if '"%s"' % re.sub(r'(?<=[ab])\d+$', '1', e['bekker']) in x); out.insert(q + 1, f'- bekker: "{e["bekker"]}"\n  at: {json.dumps(e["at"], ensure_ascii=False)}\n  cut: true\n  number: false\n')

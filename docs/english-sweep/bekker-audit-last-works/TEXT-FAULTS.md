@@ -118,5 +118,25 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Prob 965a28 (35.8) | "an extraordinarily pleasant sensation is caused" | ἡ μὲν ἡδονὴ θερμασία τίς ἐστιν | "pleasure is a kind of heating" has no English of its own |
 | Prob 960b37 (32.6) | "if these parts are filled up, a man becomes deaf" | ἀναπηροῦνται καὶ γίνονται ἐνεοί | perhaps another reading |
 | Prob 964b16 (34.12) | "walk without giving attention" | προσέχοντες | the reverse of the Greek, which has a gap here; perhaps the translator's reading |
+| RhetAl 1433b32 | "or of asking questions or of an enumeration" | ἢ εἰρωνευόμενοι | no English for irony (an editor's addition in the Greek) |
+| RhetAl 1436a23 | "the qualities which are common to every kind of oratory and their uses" | καὶ τὰς διαφορὰς | no English for "and the differences" |
+| RhetAl 1436b10 | "easy and honest" | ἡδέα | the Greek has "pleasant"; perhaps another reading |
+| RhetAl 1437a27 | "just and expedient" | δίκαια καὶ συμφέροντα καὶ καλὰ | no English for "honourable" |
+| RhetAl 1438b30 | "are of the nature of which we have undertaken to prove them to be" | οἵας ὑπεθέμεθα δείξειν | an "of" too many |
+| RhetAl 1439b32 | "have been deprived of advantages" | ἢ στερομένους ἢ στερησομένους | no English for these words (an editor's addition in the Greek) |
+| RhetAl 1441b35 | "in the defensive style as we employed in the persuasive style" | ἐν τῷ προτρεπτικῷ καὶ ἐν τῷ ἀποτρεπτικῷ | the Greek has "dissuasive"; perhaps a slip |
+| RhetAl 1442b26 | "those which concern a man's public life" | τὰς δὲ κοινὰς πᾶσι τοῖς εἴδεσιν | the Greek has those common to all the kinds |
+| Oec 1343a21 | "a house, then a wife..., for" | βοῦν τ' ἀροτῆρα | "and an ox for the plough" left out, marked with dots in the English |
+| Oec 1345a9 | "especially when trust is delegated" | οὔτ' ἐν τοῖς ἄλλοις | no English for these words |
+| Oec 1350b16 | "Didales" (the whole passage) | Δατάμης | the Greek has Datames; another reading |
+| Oec 1350b24 | "carrying solid silver. The soldiers" | ἐβάδιζεν | no English for "he marched on" |
+| Oec 1351a4 | "spent on their temple ] and to lend" | καὶ εἰς αὑτὸν | a stray bracket, and no English for these words |
+| Oec 1352b26 | "put by Alexander in charge of the roads round Babylon" | ἡμιόλιος … γενομένου Ἀλεξάνδρου περὶ Βαβυλῶνα | another reading |
+| Oec (1344–1353) | "' His master's eye '", "' omitted ' days", "'to good luck '" |  | stray spaces inside quotation marks |
+| Oec 1344a12 | "seated at the hearth '.'" |  | a stray quotation mark and full stop |
+| Oec 1351a24 | "Peirinthians" | Περίνθιοι | "Perinthians", a letter too many |
+| Oec 1351b19 | "Charidemus of Orus" | Ὠρείτης | the Greek has "of Oreus"; perhaps a slip |
+| Oec 1346a4 | "derived from other sources" | ἀπὸ τῶν ἀνθρώπων | perhaps another reading |
+| Oec 1353b22 | "crowns of silver" |  | no silver in the Greek; perhaps another reading |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).
