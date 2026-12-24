@@ -42,7 +42,7 @@ def _build(da, tmp_path, places, **flags):
     spine, chapters, cfg = da
     path = tmp_path / "anchors.yaml"      # absolute, so it wins over SOURCES_DIR
     path.write_text(yaml.safe_dump([{"bekker": b, "at": at} for b, at in places.items()]), encoding="utf-8")
-    return stage1_archive.build_overlay(spine, chapters, {**cfg, "anchors": str(path), **flags}, "DA")
+    return stage1_archive.build_overlay(spine, chapters, {**cfg, "anchor_cuts": False, "anchors": str(path), **flags}, "DA")
 
 
 def _on_their_words(chunks, places):
