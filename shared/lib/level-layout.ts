@@ -63,84 +63,35 @@ function proseNodes(column: HTMLElement): Text[] {
   return nodes;
 }
 
-const markerObservers = new WeakMap<HTMLElement, { observer: ResizeObserver; remeasure: () => void; count: number }>();
+const markerObservers = new WeakMap<HTMLElement, { observer: ResizeObserver; count: number }>();
 
-const STEP_GAP = 6;  // px between two numbers that share a margin
-const ROOM_GAP = 4;  // px kept clear of the next column or the window's edge
-
-function printedWidth(el: HTMLElement) {
-  const range = document.createRange();
-  range.selectNodeContents(el);
-  return range.getBoundingClientRect?.().width ?? 0;
-}
-
-// The width numbers can take beside this text's line, measured from where they stand: to the column on that side,
-// else to the window's edge.
-function marginRoom(prose: HTMLElement, slot: DOMRect, left: boolean) {
-  const text = prose.getBoundingClientRect();
-  const own = prose.closest('.english-col');
-  let edge = left ? 0 : document.documentElement.clientWidth;
-  for (const column of own?.parentElement?.children ?? []) {
-    if (column === own) continue;
-    const { left: l, right: r, top, bottom } = column.getBoundingClientRect();
-    if (r <= l || bottom <= slot.top || top >= slot.bottom) continue;
-    if (left && r <= text.left) edge = Math.max(edge, r);
-    if (!left && l >= text.right) edge = Math.min(edge, l);
-  }
-  return Math.abs(edge - (left ? slot.right : slot.left)) - ROOM_GAP;
-}
-
-// Two numbers can fall on one line of the prose. They stand side by side in the order of the text where the margin
-// has room; where it has not, the lesser is hidden. A column start outranks a chapter's opening reference, and that an
-// ordinary tick; of two alike, the first column start, or else the later line, stays.
 function markOverprintedTicks(prose: HTMLElement) {
-  const ticks = Array.from(prose.querySelectorAll<HTMLElement>('.bk-num'));
-  for (const el of ticks) {
-    if (el.style.getPropertyValue('--bk-step')) el.style.removeProperty('--bk-step');
-  }
-  const markers = ticks.map(el => ({ el, rect: el.getBoundingClientRect() }))
+  const markers = Array.from(prose.querySelectorAll<HTMLElement>('.bk-num'), el =>
+    ({ el, rect: el.getBoundingClientRect() }))
     .filter(({ rect }) => rect.width && rect.height)
     .sort((a, b) => a.rect.top - b.rect.top);
-  const lines: (typeof markers)[] = [];
-  for (const marker of markers) {
-    const line = lines.at(-1);
-    if (line && marker.rect.top - line[0].rect.top <= 0.5) line.push(marker);
-    else lines.push([marker]);
-  }
-  const steps: [HTMLElement, number][] = [];
-  const hidden = new Set<HTMLElement>();
-  for (const line of lines) {
-    if (line.length < 2) continue;
-    const number = (el: HTMLElement) => Number(el.dataset.bekkerLine);
-    const rank = (el: HTMLElement) => number(el) === 1 ? 2 : 'bekkerOpen' in el.dataset ? 1 : 0;
-    const ranked = line.map(({ el }) => el).sort((a, b) =>
-      rank(b) - rank(a) || (rank(a) === 2 ? 0 : number(b) - number(a)));
-    const slot = line[0].rect;
-    const left = slot.left < prose.getBoundingClientRect().left;
-    const room = marginRoom(prose, slot, left);
-    const widths = new Map(ranked.map(el => [el, printedWidth(el)]));
-    const shown = new Set([ranked[0]]);
-    let used = widths.get(ranked[0])!;
-    for (const el of ranked.slice(1)) {
-      const width = widths.get(el)!;
-      if (used && width && used + STEP_GAP + width <= room) { shown.add(el); used += STEP_GAP + width; }
-      else hidden.add(el);
+  let lineTop = -Infinity;
+  let previous: HTMLElement | undefined;
+  for (const { el, rect } of markers) {
+    if (rect.top - lineTop > 0.5) {
+      lineTop = rect.top;
+      previous = undefined;
     }
-    // The number nearest the text keeps its place and the others step away from it. The page's order, not the sort's:
-    // two tops can differ by a fraction of a pixel.
-    const across = ticks.filter(el => shown.has(el));
-    if (left) across.reverse();
-    let step = 0;
-    for (const el of across) {
-      if (step) steps.push([el, left ? -step : step]);
-      step += widths.get(el)! + STEP_GAP;
+    const line = Number(el.dataset.bekkerLine);
+    const priorLine = Number(previous?.dataset.bekkerLine);
+    // A column start takes precedence over a tick carried over from the preceding column,
+    // and a chapter's opening reference over an ordinary tick.
+    const rank = (tick: HTMLElement | undefined, n: number) => n === 1 ? 2 : tick && 'bekkerOpen' in tick.dataset ? 1 : 0;
+    const priorRank = rank(previous, priorLine);
+    const elRank = rank(el, line);
+    if (previous && (priorRank > elRank || (priorRank === elRank && (priorLine === 1 || (line !== 1 && priorLine > line))))) {
+      el.dataset.overprinted = '';
+    } else {
+      if (previous) previous.dataset.overprinted = '';
+      delete el.dataset.overprinted;
+      previous = el;
     }
   }
-  for (const { el } of markers) {
-    if (hidden.has(el)) el.dataset.overprinted = '';
-    else delete el.dataset.overprinted;
-  }
-  for (const [el, step] of steps) el.style.setProperty('--bk-step', `${step}px`);
 }
 
 // The prose can wrap differently after a resize or a font change, even with levelling off.
@@ -149,21 +100,17 @@ export function watchBekkerTick(el: HTMLElement, enabled = true) {
   if (!enabled || !prose || typeof ResizeObserver === 'undefined') return;
   let group = markerObservers.get(prose);
   if (!group) {
-    const remeasure = () => markOverprintedTicks(prose);
-    group = { observer: new ResizeObserver(remeasure), remeasure, count: 0 };
-    // The numbers' own font can arrive without changing the prose's size.
-    document.fonts?.addEventListener?.('loadingdone', remeasure);
+    group = { observer: new ResizeObserver(() => markOverprintedTicks(prose)), count: 0 };
     markerObservers.set(prose, group);
   }
   group.count++;
-  const { observer, remeasure } = group;
+  const { observer } = group;
   // Reobserve when the set of markers changes so a same-height replacement also gets measured.
   observer.unobserve(prose);
   observer.observe(prose);
   return { destroy() {
     if (--group.count === 0) {
       observer.disconnect();
-      document.fonts?.removeEventListener?.('loadingdone', remeasure);
       markerObservers.delete(prose);
     } else {
       observer.unobserve(prose);

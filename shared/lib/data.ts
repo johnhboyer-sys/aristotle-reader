@@ -35,16 +35,9 @@ export interface EnglishChunk {
   markers: { kind: string; n: string; offset: number }[];
   // Bekker line ticks for the English gutter; `real` = a true TEI milestone
   // (column start / ~line 20), otherwise a proportional estimate.
-  // `column` is given where it is not the segment's own: a line printed here
-  // out of its column (lib/moved-lines.ts).
-  bekker?: { n: number; offset: number; real: boolean; column?: string }[];
+  bekker?: { n: number; offset: number; real: boolean }[];
   // [start, end) of each run the print sets in italics (lib/italics.ts).
   italics?: [number, number][];
-  // Lines printed out of the order of their numbers (lib/moved-lines.ts).
-  // A run with a `column` is that column's; `away` is this column's own lines
-  // that the translation prints in another.
-  moved?: { from: number; to: number; before?: number; column?: string }[];
-  away?: { from: number; to: number; column: string }[];
 }
 
 export interface ChapterStart {
@@ -54,8 +47,6 @@ export interface ChapterStart {
                        // (>0 means the chapter starts mid-line → split the line)
   engOffset: number;   // char offset in the English chunk where the chapter begins
   bekker: string;      // Bekker span, e.g. "1097a–1098b" (single column if equal)
-  later?: true;        // the translator opens it in the next column: this one's
-                       // English, and this line's number, end the chapter before
 }
 
 // A slice of an overlay translation paired to a chapter block in this column.
@@ -103,8 +94,6 @@ export interface ChapterRef {
   column: string;
   line: string;
   bekker: string;
-  // Its last lines, where their numbers pass the next chapter's first (tailChapter).
-  tail?: { column: string; from: number; to: number };
 }
 
 export interface BookData {

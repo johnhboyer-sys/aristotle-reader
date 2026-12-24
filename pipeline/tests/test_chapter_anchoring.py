@@ -24,13 +24,10 @@ already respects `after`; the line-milestone branch simply forgot to.
 import pathlib
 import sys
 
-import pytest
-
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
-from aristotle_pipeline import stage1_chapters, stage1_greek
-from aristotle_pipeline.config import Manifest
+from aristotle_pipeline import stage1_chapters
 
 
 def _chapters(tmp_path, spine, tei):
@@ -283,69 +280,3 @@ def test_a_rejected_step_back_tries_the_window_again_further_on(tmp_path):
     chapters = _chapters(tmp_path, spine, tei)
     assert [(c["chapter"], c["line"], c["wordIndex"]) for c in chapters] == [
         ("1", "1", 0), ("2", "2", 1), ("3", "4", 0)]
-
-
-# --- a word more or less in the TEI's opening -------------------------------
-
-@pytest.mark.parametrize("opening", ["dia ti de ean boreion genetai to theros", "dia ean boreion genetai to theros",
-                                     "dia ti ean boreion genetai to theros"])
-def test_a_chapter_opens_on_its_first_word_whatever_the_tei_adds_or_drops(tmp_path, opening):
-    """Stepping back by the TEI's count of words landed a word early when it
-    has one more than the spine (Prob I.11), a word late when it has one less
-    (Juv 26)."""
-    spine = {"work": "TST", "segments": [{"id": "1:1a", "book": 1, "column": "1a", "lines": [
-        {"n": 1, "text": "alpha beta gamma delta"}, {"n": 2, "text": "ai phthoai ginontai"},
-        {"n": 3, "text": "dia ti ean boreion genetai to theros"}]}]}
-    tei = f"""<TEI><text><body><div subtype="book" n="1">
-<div subtype="chapter" n="1"><p>alpha beta gamma delta</p></div>
-<div subtype="chapter" n="2"><p>{opening}</p></div>
-</div></body></text></TEI>"""
-    chapter = _chapters(tmp_path, spine, tei)[1]
-    assert (chapter["line"], chapter["wordIndex"]) == ("3", 0)
-
-
-@pytest.mark.parametrize("work, places", [
-    ("Prob", {(1, "11"): "860b8", (1, "15"): "861a1", (10, "34"): "894b7", (19, "17"): "918b34", (23, "8"): "932b8"}),
-    ("HA", {(9, "23"): "617b6"}), ("Juv", {(1, "26"): "479b17"}), ("DM", {(1, "6"): "397b9"}),
-])
-def test_chapters_that_opened_a_word_out(work, places):
-    manifest = Manifest.for_work(work, public=True)
-    spine = stage1_greek.parse_spine(stage1_greek.spine_source(manifest), manifest)
-    c = manifest.data["chapters"]
-    got = {(q["book"], q["chapter"]): (q["column"] + q["line"], q["wordIndex"])
-           for q in stage1_chapters.extract_chapters_grc(
-               spine, c["grc_tei"], skip=c.get("skip"), extra=c.get("extra"))}
-    assert {k: got[k] for k in places} == {k: (ref, 0) for k, ref in places.items()}
-
-
-@pytest.mark.parametrize("work, places", [
-    ("Pol", {(5, "11"): "1313a18", (6, "5"): "1319b33", (8, "7"): "1341b19"}), ("Rhet", {(2, "3"): "1380a6"}),
-    ("GA", {(1, "21"): "729a34"}), ("Mirab", {(1, "60"): "834b35", (1, "118"): "841b15", (1, "121"): "842a11"}),
-    ("Prob", {(19, "19"): "919a9"}), ("Cael", {(4, "6"): "313a14"}),
-])
-def test_chapters_open_where_the_berlin_edition_prints_them(work, places):
-    manifest = Manifest.for_work(work, public=True)
-    spine = stage1_greek.parse_spine(stage1_greek.spine_source(manifest), manifest)
-    c = manifest.data["chapters"]
-    got = {(q["book"], q["chapter"]): (q["column"] + q["line"], q["wordIndex"])
-           for q in stage1_chapters.extract_chapters_grc(
-               spine, c["grc_tei"], c.get("chapter_subtype", "chapter"), c.get("book_subtype", "book"),
-               c.get("chapter_marker", "div"), skip=c.get("skip"), extra=c.get("extra"), starts=c.get("starts"))}
-    assert {k: got[k] for k in places} == {k: (ref, 0) for k, ref in places.items()}
-
-
-@pytest.mark.parametrize("start, says", [
-    ({"n": 3, "bekker": "1a2"}, "no such chapter"), ({"n": 2, "bekker": "1a9"}, "no such chapter or line"),
-    ({"n": 2, "bekker": "1a2"}, "opens there already"), ({"n": 1, "bekker": "1a3"}, "out of order"),
-])
-def test_a_named_start_that_cannot_be_right_stops_the_build(tmp_path, start, says):
-    spine = {"work": "TST", "segments": [{"id": "1:1a", "book": 1, "column": "1a", "lines": [
-        {"n": 1, "text": "alpha beta gamma delta"}, {"n": 2, "text": "epsilon zeta eta theta"},
-        {"n": 3, "text": "iota kappa lamda mu"}]}]}
-    path = tmp_path / "chapters.xml"
-    path.write_text("""<TEI><text><body><div subtype="book" n="1">
-<div subtype="chapter" n="1"><p>alpha beta gamma delta</p></div>
-<div subtype="chapter" n="2"><p>epsilon zeta eta theta</p></div>
-</div></body></text></TEI>""", encoding="utf-8")
-    with pytest.raises(ValueError, match=says):
-        stage1_chapters.extract_chapters_grc(spine, str(path), starts=[start])

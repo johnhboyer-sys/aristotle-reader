@@ -156,23 +156,3 @@ def test_phrase_absent_or_beyond_the_neighbours(tmp_path, monkeypatch, capsys, a
     chunks = _chunks("Alpha one. Beta two.", "Gamma three.", "Delta.")
     assert _resolve(tmp_path, monkeypatch, chunks, "1a5", at) == {}
     assert "1 unresolved: ['1a5']" in capsys.readouterr().out
-
-
-@pytest.mark.parametrize("texts, offset", [
-    (("Why is it that the sea is salt? Then the first book ends.", "Why is it that rivers are sweet?"), 0),
-    (("The first book ends.", "It opens so. Why is it that rivers are sweet?"), 13),
-])
-def test_a_column_of_two_books_takes_only_the_whole_phrase(tmp_path, monkeypatch, texts, offset):
-    """880b15, Problems: book IV ends in that column with a "Why is it that" of
-    its own, and book V's phrase, cut to four words, was found there first."""
-    chunks = [{"id": f"{book}:1a", "book": book, "column": "1a", "text": text}
-              for book, text in enumerate(texts, 1)]
-    got = _resolve(tmp_path, monkeypatch, chunks, "1a15", "Why is it that rivers are sweet?")
-    assert got == {"2:1a": [(15, offset)]}
-
-
-def test_a_phrase_that_no_book_of_the_column_holds_is_unresolved(tmp_path, monkeypatch, capsys):
-    chunks = [{"id": f"{book}:1a", "book": book, "column": "1a", "text": "Why is it that the sea is salt?"}
-              for book in (1, 2)]
-    assert _resolve(tmp_path, monkeypatch, chunks, "1a15", "Why is it that rivers are sweet?") == {}
-    assert "1a15" in capsys.readouterr().out

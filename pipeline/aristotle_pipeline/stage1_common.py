@@ -78,11 +78,9 @@ def carry_trailing_paragraphs(chunks: list[dict], keep) -> list[dict]:
     marker at the very end of the previous column's text; the paragraph itself
     starts the next column, so that column gets `paraStart`. A paragraph start
     on a chunk that is dropped (an empty column) passes to the next kept chunk
-    of the same book, and so does a chapter heading there: Rackham's Ethics V and
-    VIII open their first chapter before the page mark of its column."""
+    of the same book."""
     out: list[dict] = []
     pending = False
-    heads: list[dict] = []
     for i, c in enumerate(chunks):
         prev = chunks[i - 1] if i else None
         if prev is not None and prev.get("book") == c.get("book"):
@@ -91,14 +89,9 @@ def carry_trailing_paragraphs(chunks: list[dict], keep) -> list[dict]:
                 c["paraStart"] = True
         elif prev is not None:
             pending = False   # a new book always breaks
-            heads = []
         if not keep(c):
             pending = pending or bool(c.get("paraStart"))
-            heads += [m for m in c["markers"] if m["kind"] == "section"]
             continue
-        if heads:
-            c["markers"] = [{**m, "offset": 0} for m in heads] + c["markers"]
-            heads = []
         if pending:
             c["paraStart"] = True
             pending = False

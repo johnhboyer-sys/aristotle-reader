@@ -1,13 +1,11 @@
 # The new Bekker numbers
 
-> **This commit is the right-hand column below:** all 59 translations, with `claude/ross-moved-lines` in. The next commit takes that branch out. "This commit" below is this one.
-
 `claude/bekker-rehearsal`, from main at f2b5ca73, 2026-12-24. The rehearsal that came before, with its merge steps, is this file at b6a9fbf6.
 
 **What the branch puts on the site:** 20,677 numbers in 42 translations. 11,236 move, 7,794 of them by more than two words; 67 are new. 145 of them wait for John and stay at today's place, but for three.
 Seventeen translations wait for `claude/ross-moved-lines`, and stay exactly as they are today.
 
-| | This branch | With `claude/ross-moved-lines` as well (this commit) |
+| | This branch | With `claude/ross-moved-lines` as well (commit 4774b7343c) |
 |---|---|---|
 | Translations | 42 | 59 |
 | Numbers placed | 20,677 | 34,043 |
@@ -28,11 +26,11 @@ In the 42, 46 numbers wait for it too (`needs_moved_lines` in `files.yaml`), mos
 **To add them**, once that branch is on main as it is now (e4124e05): set `moved_lines_in: true` in `files.yaml`, then
 
 ```
-git checkout <this commit> -- pipeline shared/__tests__            # tests and level columns, already carried along
+git checkout 4774b7343c -- pipeline shared/__tests__            # tests and level columns, already carried along
 uv run --project pipeline python docs/bekker-rehearsal/apply.py
 ```
 
-and run the checks below. This commit was built and tested in full; it is the parent of the commit that takes `ross-moved-lines` out.
+and run the checks below. 4774b7343c was built and tested in full; it is the parent of the commit that takes `ross-moved-lines` out.
 **Merge this branch by squash.** Its history contains `ross-moved-lines`, so after an ordinary merge Git would think that branch is in already, and a later merge of it would bring nothing.
 
 ## The numbers that wait for John

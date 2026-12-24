@@ -1,5 +1,4 @@
 import type { BookData, OverlayPiece } from './data';
-import { FOREIGN, awayColumn, placeIn, placedTicks, printedOrder } from './moved-lines';
 import type { Work } from './works';
 
 export interface ResumePassage { greek: string; english: string | null; chapter: string | null; }
@@ -61,16 +60,11 @@ export function resumePassage(data: BookData | null | undefined, work: Pick<Work
     if (translation && !translation.private) {
       let text = '', start = 0;
       if (translation.slot === 'english' && seg.english) {
-        // A line the translation prints in another column is read there.
-        const away = data.segments.findIndex(s => s.column === awayColumn(seg, line));
-        const at = away < 0 ? index : away, host = data.segments[at];
-        text = host.english?.text ?? '';
-        const order = printedOrder(host), place = placeIn(order);
-        start = chapter?.engOffset ?? lineOffset(text, placedTicks(order, host.english?.bekker ?? [], text.length),
-          place(away < 0 ? line : FOREIGN + line), order ? order.length - 1 : host.greek.at(-1)?.n || line);
-        const before = data.segments.slice(0,at).map(s => s.english?.text || '').join(' ');
+        text = seg.english.text;
+        start = chapter?.engOffset ?? lineOffset(text, seg.english.bekker, line, seg.greek.at(-1)?.n || line);
+        const before = data.segments.slice(0,index).map(s => s.english?.text || '').join(' ');
         if (before) { start += before.length + 1; text = before + ' ' + text; }
-        text += ' ' + data.segments.slice(at + 1).map(s => s.english?.text || '').join(' ');
+        text += ' ' + data.segments.slice(index + 1).map(s => s.english?.text || '').join(' ');
       } else {
         const piecesOf = (s: typeof seg): OverlayPiece[] => translation.slot === 'secondary' ? s.secondary ?? s.ross ?? []
           : translation.slot === 'third' ? s.third ?? [] : s.overlays?.[translation.id] ?? [];
