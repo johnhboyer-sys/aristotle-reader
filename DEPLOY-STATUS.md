@@ -15,6 +15,28 @@ The env var is `PUBLIC_SHOW_PRIVATE` (unset or `0` = private translations hidden
 
 **Before committing an app-only deploy, restore every live file the local `build/dist` does not have.** `rsync --delete` stages them for deletion and the count alone will not tell you: read the deletions BY CATEGORY. Two are known — `data/reports` (76 of 88 files, pipeline output, untracked, caught 2026-08-19) and `data/Meta/quotations.json` (generated in the quirky-sanderson worktree on 2026-08-22 and never landed in the main checkout, caught 2026-08-30). Both are restored with `git checkout HEAD -- <path>` inside the gh-pages clone. Expect a third: anything a past deploy built in a worktree lives only on the live site.
 
+## 2026-12-24 — DEPLOYED to Cloudflare: main at f2b5ca7393 (#260, #261, #262, #263)
+
+John: "Make a new build from the newest main (f2b5ca7) … Run the deploy rehearsal and the check for in-copyright text. If both
+pass, deploy it from my laptop." The full build ran in a cloud session. The laptop took the corpus data from CI's
+`aristotle-bundle` for the same commit (all 9,885 files identical to the cloud build) and ran the app-only build, on Node 22.23.5,
+in a worktree since removed.
+
+**What shipped:** #260, Smith's *De anima* as printed, with our own Bekker numbers; #261, no final sigma inside a Greek word, and
+bracketed words that can be tapped; #262, 590 English repairs; #263, *Rhetoric* II and III begun at 1377b16 and 1403b6.
+
+**Gates (the script's):** link integrity 0 broken (7,564 pages, 422,055 links); leak check, gated slots, held works, search indexes,
+and search shards all ok. Data: 1,504 files uploaded and read back (0 new); the 24 keys in the bucket and not the build are kept.
+Each work serves the same translation slots as before. Worker version `d03df6ae`. Tag `deploy/2026-12-24` at f2b5ca7393, pushed by
+the script.
+
+**Live-verified:** all 9,885 data files match the build by MD5. 216 pages (every work and book page, and seven others) match the
+rehearsed build, leaving out Cloudflare's beacon script and three generated names; `/bonitz/` 404; `/Rhet/book/1?loc=1377b:20` goes
+to Book II; no page errors in Chromium on five book pages.
+
+**To know:** builds of one commit in two folders differ in some `svelte-…` class names, `astro-island` uids, and the hashed names of a
+few `_astro` files, because these come from the folder's path. Set those aside before comparing two builds.
+
 ## 2026-12-23 — DEPLOYED to Cloudflare: main at 13fffe1b70 (#258)
 
 John: "Do it all", then "Great" to putting it on all the sites. App-only build in the worktree `.claude/worktrees/ai-visibility`, with `build/dist` a clone of the
