@@ -16,8 +16,10 @@ const CLOSER = /[>\]]/;
 // stays byte-identical to the source. Null when the word really isn't there.
 export function locateToken(text: string, t: string, from: number): { start: number; end: number } | null {
   const plain = text.indexOf(t, from);
-  if (plain >= 0) return { start: plain, end: plain + t.length };
-  for (let s = from; s < text.length; s += 1) {
+  // A bracketed printing that comes first is the word; the plain one is a later
+  // occurrence (Ath. Pol. 66.2 "ἑκάσ[τη, … ἑκάστη").
+  const stop = plain >= 0 ? plain : text.length;
+  for (let s = from; s < stop; s += 1) {
     if (text[s] !== t[0]) continue;
     let i = s;
     let k = 0;
@@ -36,7 +38,7 @@ export function locateToken(text: string, t: string, from: number): { start: num
     while (open > 0 && i < text.length && CLOSER.test(text[i])) { open -= 1; i += 1; }
     return { start: s, end: i };
   }
-  return null;
+  return plain >= 0 ? { start: plain, end: plain + t.length } : null;
 }
 
 // The tokens hold bare words (for the popup lookup); the line `text` keeps the
