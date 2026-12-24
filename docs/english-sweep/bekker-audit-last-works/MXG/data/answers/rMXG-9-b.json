@@ -1,0 +1,38 @@
+[
+ {
+  "n": "976a20",
+  "i": 1185,
+  "w": "is not unlimited for",
+  "rule": "R1",
+  "why": "οὐκ ἄπειρόν ἐστιν = is not unlimited; R6 fails: the clause's first Greek word is 'each', the line before; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "977b15",
+  "i": 589,
+  "w": "would be more than",
+  "rule": "R1",
+  "why": "εἶναι = would be; R6 fails: 'the One' is αὐτόν, the line before; R7 own 2 (would be), earlier 1 (more): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "978a25",
+  "i": 613,
+  "w": "For if Not-being is",
+  "rule": "R6",
+  "why": "before 'Not-being': own 1 (For, γάρ), earlier 1 (if, εἰ): tie, moves back to For; R7 own 1, earlier 1: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "979b15",
+  "i": 309,
+  "w": "But if To-Be and",
+  "rule": "R6",
+  "why": "before 'To-Be': own 1 (But, δέ), earlier 1 (if, εἰ): tie, moves back to But; R7 own 1, earlier 1: stays",
+  "settled": true,
+  "better": null
+ }
+]

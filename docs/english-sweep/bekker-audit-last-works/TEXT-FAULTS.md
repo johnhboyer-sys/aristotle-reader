@@ -204,5 +204,15 @@ Nothing here has been changed. The right words must come from a printed copy or 
 | Col 796a6 | "twigs and shoots and leaves … are crimson" | μέλανα | the Greek has "black"; perhaps the translator's reading |
 | Col 793a30 | "black is the original colour of the substance" | φύσει δὲ καὶ τῶν αὐτῶν εἶναι | no "black" in the Greek; perhaps another reading |
 | Col (throughout) | "‘ The colour", "‘ This hue", "hues— as", "first— but" |  | stray spaces at quotation marks and dashes |
+| Col 794b33 | "as it cools, dries up of itself" | διὰ τὸ καθ' αὑτὰ μὴ ξηραίνεσθαι | the Greek has "not"; perhaps lost or another reading |
+| Col 795b18 | "finally the dye all turns purple" | καὶ τότε ἅπαν γίνεται | no "purple" in the Greek; perhaps another reading |
+| Lin 969b19 | "to invent indivisible lines: and yet to pay no attention" | εἰς τὴν ἡμιόλιον κίνησιν … μεῖζον ἡμικύκλιον κινεῖσθαι | no English for this passage; perhaps the translator leaves it out |
+| Lin 972a1 | item (h), "[ἐπιστήμη Zᵃ]", "PZᵃ", "NWᵃ" |  | printed in Greek between daggers with an apparatus; not translated |
+| Lin 972b29 | "(which explains the verse of Empedocles)" | διὸ δεῖ ὀρθῶς | the verse itself has no English |
+| Lin 970a4 | "the square on any line will always be rational" | διαιρετὸν ἔσται τὸ τετράγωνον | the Greek has "divisible"; perhaps another reading |
+| Lin 972b25 | "Lastly, the point is not" | ὅτι οὐκ ἔστιν | the translator seems to have read ἔτι |
+| Spir 482a19 | "or if there is a drawing in, how the entry takes place" | ἢ εἰ μὴ ὁλκή | the Greek has "not"; perhaps lost |
+| Spir 484b29 | "we should not be able to turn the palm down or up nor lift nor bend the feet" | ἄνευ ταύτης | no English for "without this" |
+| Spir 483a34 | "or in this sense makes it" | ἢ οὐ, <ἀλλὰ> τὸ ταύτην ποιοῦν | perhaps another reading |
 
 Left out by the translator, so not faults: Prob 859a1 (the section's title).

@@ -106,7 +106,7 @@
 "chapter": "1.1",
 "i": 264,
 "rule": "R1",
-"how": "third",
+"how": "third, confirmed",
 "why": "τὸ θηρίον προΐεται = the animal discharges; own 3, earlier 5 (a large quantity of this), but only 'excretion' follows: stays",
 "better": null,
 "r3": null,
@@ -2271,15 +2271,12 @@
 {
 "n": "834b1",
 "chapter": "1.54",
-"i": 28,
-"rule": "R3 overruled",
-"how": "third",
-"why": "from 'all the wells': own 3, earlier 6 (are dried up in the winter): moves; R3's word opens the earlier line's χειμῶνος",
+"i": 19,
+"rule": "R1",
+"how": "three of the readings",
+"why": "πάντα τὰ φρέατα = all the wells, a clear opening; R3's word 25 'in the winter' is the line before's",
 "better": null,
-"r3": {
-"i": 25,
-"w": "in the winter so that"
-},
+"r3": null,
 "untranslated": false,
 "readers": [
 25,
@@ -2298,8 +2295,8 @@
 "live": 48,
 "live_chapter": "1.55",
 "greek": "πάντα τὰ φρέατα ὥστε μὴ ἐνδέχεσθαι βάψαι τὸ ἀγγεῖον,",
-"words": "so that one cannot dip a",
-"at": "so that one cannot dip a pitcher into"
+"words": "all the wells are dried up",
+"at": "all the wells are dried up in the"
 },
 {
 "n": "834b4",
@@ -4802,10 +4799,10 @@
 {
 "n": "839a25",
 "chapter": "1.102",
-"i": 127,
-"rule": "R1",
-"how": "third",
-"why": "γίνεσθαι = there is; own 2, earlier 5 (a large number of swans), but only 'in it' follows: stays",
+"i": 131,
+"rule": "R4",
+"how": "three of the readings",
+"why": "ἐν αὐτῇ = in it comes last, after there is = γίνεσθαι; 119 + round(7/10 × 17) = 131",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -4826,8 +4823,8 @@
 "live": 127,
 "live_chapter": "1.102",
 "greek": "ἐν αὐτῇ γίνεσθαι.",
-"words": "there is a large number of",
-"at": "there is a large number of swans in"
+"words": "number of swans in it",
+"at": "number of swans in it. They say that"
 },
 {
 "n": "839a26",

@@ -1,0 +1,42 @@
+[
+ {
+  "n": "792a10",
+  "i": 68,
+  "w": "that black mixed with",
+  "rule": "R1",
+  "why": "τὸ μέλαν μιγνύμενον = (that) black mixed; R6: own 1 (For), later 3 (observation teaches us = θεωροῦμεν): stays",
+  "settled": true,
+  "better": {
+   "i": 64,
+   "w": "For observation teaches us",
+   "why": "the Greek line opens the sentence, and For is its γάρ"
+  }
+ },
+ {
+  "n": "792a25",
+  "i": 207,
+  "w": "which get a purple",
+  "rule": "R6",
+  "why": "ἐντεινόμενα = if extended (212); clause opens with which = the γάρ link; own 3 (which, a purple), later 2 (get, colour): moves back; no earlier words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "794b25",
+  "i": 133,
+  "w": "So it is intelligible",
+  "rule": "R6",
+  "why": "συμβαίνει = it is; clause opens with So = δέ; nothing of another line before it: moves back; R7: own 3 (So it is), earlier 1 (intelligible): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "798b15",
+  "i": 892,
+  "w": "fails and matures too",
+  "rule": "R1",
+  "why": "ὑπολειπούσης = fails; R6: when the nutriment in them is the line before's: stays; R7: own 5, earlier 6 (turn reddish before they grow grey), but only two own words (but finally) would follow: stays",
+  "settled": true,
+  "better": null
+ }
+]

@@ -1,0 +1,306 @@
+[
+ {
+  "n": "815a25",
+  "i": 144,
+  "w": "I should also like",
+  "rule": "R1",
+  "why": "τῷ ἐπιθυμεῖν = I should like, συσταίη τοῦτο = reach some conclusion; no earlier majority: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "815a35",
+  "i": 257,
+  "w": "if plants possess these",
+  "rule": "R7",
+  "why": "own 1 (shares), earlier 2 (with plants): moves to the next clause",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "815b10",
+  "i": 271,
+  "w": "Let us first examine",
+  "rule": "R6",
+  "why": "sentence opens with ἀκολουθήσωμεν; before 'obvious' own 3 (Let us examine), earlier 2 at most (first, their): back; R7 stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "817a10",
+  "i": 269,
+  "w": "the two kinds are",
+  "rule": "R1",
+  "why": "own 3 (the two kinds), earlier 2 (are found): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "817a15",
+  "i": 327,
+  "w": "when it is produced",
+  "rule": "R7",
+  "why": "own 1 (only), earlier 2 (take place): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "817a25",
+  "i": 441,
+  "w": "the generative principle is",
+  "rule": "R1",
+  "why": "ἀρχὴ ἑτέρα τῆς γενέσεως; own 3, earlier 2 at most (is derived): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "817a40",
+  "i": 622,
+  "w": "as soon as it",
+  "rule": "R1",
+  "why": "παραυτίκα; own 3 (as soon as), earlier 3 (it is born): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "817b20",
+  "i": 834,
+  "w": "A plant does not",
+  "rule": "R1",
+  "why": "own 3 (A plant does), earlier 1 (not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "818b20",
+  "i": 647,
+  "w": "are not parts of",
+  "rule": "R7",
+  "why": "own 2 (by which), earlier 3 (it reaches completion): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "818b35",
+  "i": 798,
+  "w": "others it is like",
+  "rule": "R1",
+  "why": "τισίν; 'in' is ἐν at the end of the line before; own 3 (others, like pitch), earlier 2 (it is): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "819a25",
+  "i": 194,
+  "w": "of a tree while",
+  "rule": "R7",
+  "why": "own 2 at most (which sprout), earlier 3 (from the root): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "819b30",
+  "i": 632,
+  "w": "Some plants produce fruit",
+  "rule": "R7",
+  "why": "own 1 (cultivated), earlier 2 (become wild): moves to the new sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "820a5",
+  "i": 795,
+  "w": "than anywhere else Some",
+  "rule": "R7",
+  "why": "own 1 (increase), earlier 2 (there better): moves; three own words follow",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "820b40",
+  "i": 140,
+  "w": "bay for example on",
+  "rule": "R7",
+  "why": "own 1 (species), earlier 3 (is resorted to): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "821a10",
+  "i": 245,
+  "w": "of good producing bad",
+  "rule": "R1",
+  "why": "γενέσθαι ἀγαθόν with its 'of'; own 3 (of good producing), earlier 1 (bad): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "821a20",
+  "i": 348,
+  "w": "all these conditions are",
+  "rule": "R1",
+  "why": "own 4 (all these, are present), earlier 4 (sometimes, some of them), 'only' and 'conditions' supplied: tie, stays",
+  "settled": false,
+  "better": {
+   "i": 358,
+   "w": "It will perhaps happen",
+   "why": "if 'these' is counted to τούτων, own 3, earlier 5, and the number moves to the new sentence"
+  }
+ },
+ {
+  "n": "821b30",
+  "i": 417,
+  "w": "and examine the works",
+  "rule": "R7",
+  "why": "own 2 (the ancients), earlier 5 (have said, on these points = περὶ τῶν βοτανῶν): moves",
+  "settled": false,
+  "better": {
+   "i": 410,
+   "w": "the ancients have said",
+   "why": "if 'on these points' is supplied, own 2, earlier 2: tie, stays"
+  }
+ },
+ {
+  "n": "822b10",
+  "i": 438,
+  "w": "its generation is quick",
+  "rule": "R1",
+  "why": "τούτου γένεσις; own 2 (its generation), earlier 2 (is quick): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "823a35",
+  "i": 414,
+  "w": "and makes its way",
+  "rule": "R7",
+  "why": "own 1 (moisture), earlier 2 (to rise): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "824a25",
+  "i": 1211,
+  "w": "can uphold the weight",
+  "rule": "R1",
+  "why": "δύνανται; 'uphold the weight' repeats the earlier words because δύνανται asks for them: own 4, earlier 0: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "824a35",
+  "i": 1319,
+  "w": "and we have shown",
+  "rule": "R7",
+  "why": "own 1 (is), earlier 3 (the natural water): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "824a40",
+  "i": 1375,
+  "w": "the air will remain",
+  "rule": "R1",
+  "why": "own 2 (the air), earlier 2 (will remain): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "825b25",
+  "i": 288,
+  "w": "but contrary process the",
+  "rule": "R1",
+  "why": "πλὴν ἐκ τοῦ ἐναντίου; own 2 (but contrary), earlier 1 (process): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "826a15",
+  "i": 609,
+  "w": "in cold high positions",
+  "rule": "R7",
+  "why": "own 1 (species), earlier 2 (are produced): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "826b15",
+  "i": 211,
+  "w": "the wind will invade",
+  "rule": "R1",
+  "why": "ἄνεμος; own 2 (the wind), earlier 2 (will invade): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "826b30",
+  "i": 379,
+  "w": "A kind of plant",
+  "rule": "R1",
+  "why": "γένους τοῦ φυτοῦ; own 4 (A kind of plant), earlier 1 (grows): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "827a25",
+  "i": 188,
+  "w": "has assimilated the moisture",
+  "rule": "R1",
+  "why": "πέψιν λάβῃ; 'the heat' is supplied and 'When' is the line before; own 2 (has assimilated), earlier 2 (the moisture): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "827b15",
+  "i": 526,
+  "w": "its parts increase as",
+  "rule": "R1",
+  "why": "μέρη αὐτοῦ; own 2 (its parts), earlier 1 (increase): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "828a10",
+  "i": 428,
+  "w": "make their appearance fully",
+  "rule": "R1",
+  "why": "συμβαίνει ἀπὸ τῆς δευτέρας, freely; own 5 (make their appearance fully matured), earlier 5 (are distributed through the plant): tie, stays",
+  "settled": false,
+  "better": {
+   "i": 439,
+   "w": "and do not undergo",
+   "why": "if 'fully matured' is supplied, own 3, earlier 5, and the number moves"
+  }
+ },
+ {
+  "n": "828b5",
+  "i": 161,
+  "w": "fruit will be produced",
+  "rule": "R1",
+  "why": "καρποφορία = fruit produced, with γίνεται in the same verb; own 4 (fruit will be produced), earlier 0: stays",
+  "settled": false,
+  "better": {
+   "i": 165,
+   "w": "once a year when",
+   "why": "if 'will be produced' is γίνεται alone, own 1, earlier 3, and the number moves"
+  }
+ },
+ {
+  "n": "829a25",
+  "i": 860,
+  "w": "will become sometimes green",
+  "rule": "R1",
+  "why": "γίνονται; own 2 (will become), earlier 1 (sometimes): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "829b30",
+  "i": 390,
+  "w": "and moisture and when",
+  "rule": "R7",
+  "why": "own 2 (takes place), earlier 3 (in the heat): moves",
+  "settled": true,
+  "better": null
+ }
+]

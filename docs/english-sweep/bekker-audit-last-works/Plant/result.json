@@ -78,15 +78,17 @@
 "n": "815a25",
 "chapter": "1.1",
 "i": 144,
-"rule": "R6",
-"how": "third",
-"why": "συσταίη τοῦτο = reach some conclusion; the whole lead-in stands for the Greek sentence this line opens",
+"rule": "R1",
+"how": "reread",
+"why": "τῷ ἐπιθυμεῖν = I should like, συσταίη τοῦτο = reach some conclusion; no earlier majority: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 144,
-152
+152,
+144,
+144
 ],
 "objections": [
 144
@@ -134,12 +136,14 @@
 "chapter": "1.1",
 "i": 257,
 "rule": "R7",
-"how": "two",
-"why": "R1 at 254; own 1 (shares), earlier 2 (with plants): moves",
+"how": "reread",
+"why": "own 1 (shares), earlier 2 (with plants): moves to the next clause",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+257,
+257,
 257,
 257
 ],
@@ -159,12 +163,14 @@
 "chapter": "1.1",
 "i": 271,
 "rule": "R6",
-"how": "two",
-"why": "R1 at obvious; clause opens with ἀκολουθήσωμεν (let us examine, own 3) against first, their (2)",
+"how": "reread",
+"why": "sentence opens with ἀκολουθήσωμεν; before 'obvious' own 3 (Let us examine), earlier 2 at most (first, their): back; R7 stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+271,
+271,
 271,
 271
 ],
@@ -815,12 +821,14 @@
 "chapter": "1.2",
 "i": 269,
 "rule": "R1",
-"how": "two",
-"why": "τὰ δύο γένη; own 3, earlier 2 (are found): stays",
+"how": "reread",
+"why": "own 3 (the two kinds), earlier 2 (are found): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+269,
+269,
 269,
 269
 ],
@@ -840,12 +848,14 @@
 "chapter": "1.2",
 "i": 327,
 "rule": "R7",
-"how": "two",
-"why": "R1 at only (εἰ μή); own 1, earlier 2 (take place): moves",
+"how": "reread",
+"why": "own 1 (only), earlier 2 (take place): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+327,
+327,
 327,
 327
 ],
@@ -890,12 +900,14 @@
 "chapter": "1.2",
 "i": 441,
 "rule": "R1",
-"how": "two",
-"why": "ἀρχὴ ἑτέρα τῆς γενέσεως",
+"how": "reread",
+"why": "ἀρχὴ ἑτέρα τῆς γενέσεως; own 3, earlier 2 at most (is derived): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+441,
+441,
 441,
 441
 ],
@@ -965,12 +977,14 @@
 "chapter": "1.2",
 "i": 622,
 "rule": "R1",
-"how": "two",
-"why": "παραυτίκα; own 3, earlier 3 (it is born): a tie, stays",
+"how": "reread",
+"why": "παραυτίκα; own 3 (as soon as), earlier 3 (it is born): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+622,
+622,
 622,
 622
 ],
@@ -1090,12 +1104,14 @@
 "chapter": "1.2",
 "i": 834,
 "rule": "R1",
-"how": "two",
-"why": "δεῖται δὲ τὸ φυτόν",
+"how": "reread",
+"why": "own 3 (A plant does), earlier 1 (not): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+834,
+834,
 834,
 834
 ],
@@ -1540,12 +1556,14 @@
 "chapter": "1.3",
 "i": 647,
 "rule": "R7",
-"how": "two",
-"why": "R1 at 642; own 2 (by which), earlier 3 (it reaches completion): moves",
+"how": "reread",
+"why": "own 2 (by which), earlier 3 (it reaches completion): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+647,
+647,
 647,
 647
 ],
@@ -1615,12 +1633,14 @@
 "chapter": "1.3",
 "i": 798,
 "rule": "R1",
-"how": "two",
-"why": "τισὶν = others; \"in\" is ἐν in the line before",
+"how": "reread",
+"why": "τισίν = others; 'in' is the ἐν at the end of the line before; own words follow: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+798,
+798,
 798,
 798
 ],
@@ -1790,12 +1810,14 @@
 "chapter": "1.4",
 "i": 194,
 "rule": "R7",
-"how": "two",
-"why": "R1 at 190; own 1 (sprout), earlier 3 (from the root): moves",
+"how": "reread",
+"why": "own 2 at most (which sprout), earlier 3 (from the root): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+194,
+194,
 194,
 194
 ],
@@ -2040,12 +2062,14 @@
 "chapter": "1.4",
 "i": 632,
 "rule": "R7",
-"how": "two",
-"why": "R1 at 629; own 1 (cultivated), earlier 2 (become wild): moves",
+"how": "reread",
+"why": "own 1 (cultivated), earlier 2 (become wild): moves to the new sentence",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+632,
+632,
 632,
 632
 ],
@@ -2140,12 +2164,14 @@
 "chapter": "1.4",
 "i": 795,
 "rule": "R7",
-"how": "two",
-"why": "R1 at 792; own 1 (increase), earlier 2 (there better): moves",
+"how": "reread",
+"why": "own 1 (increase), earlier 2 (there better): moves; three own words follow",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+795,
+795,
 795,
 795
 ],
@@ -2365,7 +2391,7 @@
 "chapter": "1.5",
 "i": 338,
 "rule": "R7",
-"how": "third",
+"how": "third, confirmed",
 "why": "βρώσιμοι = can eat (331); own 2, earlier 5 (certain fruits while others cannot): moves; the example clause ὡς ... stands here, loosely",
 "better": null,
 "r3": null,
@@ -2543,12 +2569,14 @@
 "chapter": "1.6",
 "i": 140,
 "rule": "R7",
-"how": "two",
-"why": "R1 at 136; own 1 (species), earlier 3 (is resorted to, ἔστι): moves",
+"how": "reread",
+"why": "own 1 (species), earlier 3 (is resorted to): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+140,
+140,
 140,
 140
 ],
@@ -2618,12 +2646,14 @@
 "chapter": "1.6",
 "i": 245,
 "rule": "R1",
-"how": "two",
-"why": "γενέσθαι ἀγαθόν; own 3, earlier 1 (bad): stays",
+"how": "reread",
+"why": "own 3 (of good producing), earlier 1 (bad = πονηροῦ): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+245,
+245,
 245,
 245
 ],
@@ -2641,10 +2671,10 @@
 {
 "n": "821a15",
 "chapter": "1.6",
-"i": 296,
+"i": 300,
 "rule": "R1",
-"how": "third",
-"why": "συντεθείη = be applied, with φύλλοις τοῦ θήλεος after it; own 2, earlier 2 (to the = τοῖς): a tie, stays",
+"how": "three of the readings",
+"why": "φύλλοις τοῦ θήλεος = leaves of the female; τοῖς stands in the line before",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -2662,22 +2692,28 @@
 "live": 301,
 "live_chapter": "1.6",
 "greek": "φύλλοις τοῦ θήλεος συντεθείη, ἵνα πως συναφθῶσι, ταχέως",
-"words": "be applied to the leaves of",
-"at": "be applied to the leaves of the female"
+"words": "leaves of the female palm so",
+"at": "leaves of the female palm so as to"
 },
 {
 "n": "821a20",
 "chapter": "1.6",
+"i": 348,
+"rule": "R1",
+"how": "reread, third",
+"why": "ἐκ πάντων συμβαίνει; own at least 4 (all these, are present), earlier 4 (sometimes, some of them), 'only' supplied: stays",
+"better": {
 "i": 358,
-"rule": "R7",
-"how": "third",
-"why": "R1 at 348; own 3 (all, are present), earlier 5 (these, only some of them): moves, and Τυχὸν δέ opens the next sentence",
-"better": null,
+"w": "It will perhaps happen",
+"why": "if 'these' is counted to τούτων, own 3, earlier 5, and the number moves to the new sentence"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
 358,
-358
+358,
+348,
+348
 ],
 "objections": [],
 "sent": [
@@ -2689,8 +2725,8 @@
 "live": 353,
 "live_chapter": "1.6",
 "greek": "ἐκ πάντων συμβαίνει. Τυχὸν δὲ καὶ εἰ ἐκ τῆς εὐωδίας τοῦ",
-"words": "It will perhaps happen that the",
-"at": "It will perhaps happen that the wind will"
+"words": "all these conditions are present sometimes",
+"at": "all these conditions are present, sometimes only some"
 },
 {
 "n": "821a25",
@@ -2947,14 +2983,20 @@
 "chapter": "1.7",
 "i": 410,
 "rule": "R1",
-"how": "third",
-"why": "οἱ παλαιοί = the ancients; own 2, earlier 2 (have said), on these points supplied: a tie, stays",
-"better": null,
+"how": "reread, third",
+"why": "οἱ παλαιοί; own 2 (the ancients), earlier 2 (have said), 'on these points' supplied, since περὶ τῶν βοτανῶν is already 'in the case of small herbs': tie, stays",
+"better": {
+"i": 417,
+"w": "and examine the works",
+"why": "if 'on these points' is given to the line before, earlier 5: moves"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
 410,
-410
+410,
+410,
+417
 ],
 "objections": [],
 "sent": [
@@ -3279,13 +3321,15 @@
 "n": "822b10",
 "chapter": "2.1",
 "i": 438,
-"rule": "R2",
-"how": "two",
-"why": "τούτου γένεσις; own 2, earlier 2 (is quick): a tie, stays",
+"rule": "R1",
+"how": "reread",
+"why": "τούτου γένεσις; own 2 (its generation), earlier 2 (is quick): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+438,
+438,
 438,
 438
 ],
@@ -3556,13 +3600,15 @@
 "n": "823a25",
 "chapter": "2.2",
 "i": 308,
-"rule": "R1",
-"how": "two",
-"why": "οὐδὲ διά; ξύλον has no English in place (gold coin instead)",
+"rule": "R7",
+"how": "reread",
+"why": "own 3 at most (A gold coin, for ξύλον), earlier 9 (sinks not because of its leaf-like form): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+308,
+308,
 308,
 308
 ],
@@ -3607,13 +3653,15 @@
 "chapter": "2.2",
 "i": 414,
 "rule": "R7",
-"how": "third",
-"why": "own 1 (moisture), earlier 2 (to rise): moves; and makes its way ... of air stands where καθὼς παρέπεται ... τοῦ ἔαρος does (read as ἀέρος), so it is this line's",
+"how": "reread",
+"why": "own 1 (moisture), earlier 2 (to rise): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 423,
+414,
+414,
 414
 ],
 "objections": [],
@@ -4010,13 +4058,15 @@
 "chapter": "2.2",
 "i": 1211,
 "rule": "R1",
-"how": "third",
-"why": "δύνανται = can uphold; the infinitive and its object are repeated because δύνανται asks for them, so earlier 0: stays",
+"how": "reread, third",
+"why": "δύνανται; own 4 ('uphold the weight' repeated because δύνανται asks for it), earlier 0: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 1211,
+1211,
+1215,
 1211
 ],
 "objections": [],
@@ -4062,12 +4112,14 @@
 "chapter": "2.2",
 "i": 1319,
 "rule": "R7",
-"how": "two",
+"how": "reread",
 "why": "own 1 (is), earlier 3 (the natural water): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1319,
+1319,
 1319,
 1319
 ],
@@ -4087,12 +4139,14 @@
 "chapter": "2.2",
 "i": 1375,
 "rule": "R1",
-"how": "two",
-"why": "ἀὴρ ἐγκεκλεισμένος; own 2 (the air), earlier 2 (will remain): stays",
+"how": "reread",
+"why": "own 2 (the air), earlier 2 (will remain): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1375,
+1375,
 1375,
 1375
 ],
@@ -4705,12 +4759,14 @@
 "chapter": "2.4",
 "i": 288,
 "rule": "R1",
-"how": "two",
-"why": "πλὴν ἐκ τοῦ ἐναντίου; own 2, earlier 1 (process): stays",
+"how": "reread",
+"why": "πλὴν ἐκ τοῦ ἐναντίου; own 2 (but contrary), earlier 1 (process): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+288,
+288,
 288,
 288
 ],
@@ -4888,12 +4944,14 @@
 "chapter": "2.4",
 "i": 609,
 "rule": "R7",
-"how": "two",
+"how": "reread",
 "why": "own 1 (species), earlier 2 (are produced): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+609,
+609,
 609,
 609
 ],
@@ -5117,12 +5175,14 @@
 "chapter": "2.6",
 "i": 211,
 "rule": "R1",
-"how": "two",
-"why": "ἄνεμος; own 2, earlier 2 (will invade): stays",
+"how": "reread",
+"why": "ἄνεμος; own 2 (the wind), earlier 2 (will invade): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+211,
+211,
 211,
 211
 ],
@@ -5192,12 +5252,14 @@
 "chapter": "2.6",
 "i": 379,
 "rule": "R1",
-"how": "two",
-"why": "γένους τοῦ φυτοῦ",
+"how": "reread",
+"why": "γένους τοῦ φυτοῦ; own 4 (A kind of plant), earlier 1 (grows): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+379,
+379,
 379,
 379
 ],
@@ -5400,12 +5462,14 @@
 "chapter": "2.7",
 "i": 71,
 "rule": "R1",
-"how": "two",
-"why": "τε καὶ ζέει",
+"how": "reread",
+"why": "καὶ ζέει; the clause before it is ῥώννυται of the line before, so R6 does not move it",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+71,
+71,
 71,
 71
 ],
@@ -5450,12 +5514,14 @@
 "chapter": "2.7",
 "i": 188,
 "rule": "R1",
-"how": "two",
-"why": "πέψιν λάβῃ = has assimilated; own 2, earlier 2 (the moisture): stays",
+"how": "reread",
+"why": "πέψιν λάβῃ; 'the heat' has no Greek; own 2 (has assimilated), earlier 2 (the moisture): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+188,
+188,
 188,
 188
 ],
@@ -5625,12 +5691,14 @@
 "chapter": "2.7",
 "i": 526,
 "rule": "R1",
-"how": "two",
-"why": "μέρη αὐτοῦ",
+"how": "reread",
+"why": "μέρη αὐτοῦ; own 2 (its parts), earlier 1 (increase): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+526,
+526,
 526,
 526
 ],
@@ -5823,19 +5891,21 @@
 {
 "n": "828a10",
 "chapter": "2.8",
-"i": 439,
-"rule": "R7",
-"how": "unsettled",
-"why": "too free: if make their appearance is γίνεται, own 2 (fully matured), earlier 5 (are distributed through the plant): moves to οὐκ ἀπὸ τῆς πρώτης πέψεως; if it is συμβαίνει, own 5, earlier 5: stays at 428",
-"better": {
 "i": 428,
-"w": "make their appearance fully matured",
-"why": "the place if συμβαίνει ἀπὸ τῆς δευτέρας = make their appearance fully matured"
+"rule": "R1",
+"how": "reread, third",
+"why": "συμβαίνει ἀπὸ τῆς δευτέρας, freely; own 5 (make their appearance fully matured), earlier 5 at most (are distributed through the plant): stays",
+"better": {
+"i": 439,
+"w": "and do not undergo",
+"why": "if 'make their appearance' is given to γίνεται of the line before, the earlier words are more: moves"
 },
 "r3": null,
 "untranslated": false,
 "readers": [
 439,
+428,
+428,
 428
 ],
 "objections": [],
@@ -5849,8 +5919,8 @@
 "live": 443,
 "live_chapter": "2.8",
 "greek": "συμβαίνει ἀπὸ τῆς δευτέρας, οὐκ ἀπὸ τῆς πρώτης πέψεως. Ἡ",
-"words": "and do not undergo a third",
-"at": "and do not undergo a third assimilation. In"
+"words": "make their appearance fully matured and",
+"at": "make their appearance fully matured and are distributed"
 },
 {
 "n": "828a15",
@@ -6042,13 +6112,19 @@
 "chapter": "2.9",
 "i": 161,
 "rule": "R1",
-"how": "third",
-"why": "καρποφορία = fruit ... produced; own 2, earlier at most 2 (will be = γίνεται): stays",
-"better": null,
+"how": "reread, third",
+"why": "καρποφορία = fruit produced; own 2 (fruit, produced, the latter also γίνεται), earlier 2 (will be) at most: stays",
+"better": {
+"i": 165,
+"w": "once a year when",
+"why": "if 'will be produced' is γίνεται alone, own 1, earlier 3, and the number moves"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
 161,
+161,
+165,
 161
 ],
 "objections": [],
@@ -6350,16 +6426,18 @@
 {
 "n": "829a20",
 "chapter": "2.9",
-"i": 791,
-"rule": "R6",
-"how": "two",
-"why": "ῥεῖ = flows; \"Gum which\" is supplied, so the clause opens with this line",
+"i": 793,
+"rule": "R1",
+"how": "reread",
+"why": "ῥεῖ = flows; 'which' is ὅτε of the line before; own words follow: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 793,
-791
+791,
+793,
+793
 ],
 "objections": [],
 "sent": [],
@@ -6369,20 +6447,22 @@
 "live": 800,
 "live_chapter": "2.9",
 "greek": "στράγγα ῥεῖ, μένον ἐν τῷ οἰκείῳ εἴδει γίνεται ὡς τὸ λεγόμενον",
-"words": "Gum which flows drop by drop",
-"at": "Gum which flows drop by drop keeps its"
+"words": "flows drop by drop keeps its",
+"at": "flows drop by drop keeps its form, as"
 },
 {
 "n": "829a25",
 "chapter": "2.9",
 "i": 860,
 "rule": "R1",
-"how": "two",
-"why": "γίνονται χλοερά; \"and\" is the line before",
+"how": "reread",
+"why": "γίνονται; own 2 (will become), earlier 1 (sometimes): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+860,
+860,
 860,
 860
 ],
@@ -6633,12 +6713,14 @@
 "chapter": "2.10",
 "i": 390,
 "rule": "R7",
-"how": "two",
-"why": "from \"takes place\" (ἐστί): own 2, earlier 3 (in the heat): moves",
+"how": "reread",
+"why": "own 2 (takes place), earlier 3 (in the heat): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+390,
+390,
 390,
 390
 ],
@@ -6683,12 +6765,14 @@
 "chapter": "2.10",
 "i": 501,
 "rule": "R1",
-"how": "third",
-"why": "πόρους = the ducts; own 2, earlier 2 (to contract = ἕλκει): a tie, stays; will cause is the line before's, so no R6",
+"how": "reread",
+"why": "πόρους; 'will cause to contract' is ἕλκει of the line before; own 2 (the ducts), earlier 2 (to contract): tie, stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+501,
+501,
 501,
 501
 ],

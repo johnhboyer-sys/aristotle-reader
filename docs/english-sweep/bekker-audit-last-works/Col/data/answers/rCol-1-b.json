@@ -1,0 +1,159 @@
+[
+ {
+  "n": "791a10",
+  "i": 117,
+  "w": "is the proper colour",
+  "rule": "R1",
+  "why": "συνακολουθεῖ = is proper; own 2 (is proper), earlier 2 (the colour): tie, stays; R6 barred by 'Black'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "791a15",
+  "i": 169,
+  "w": "black light is always",
+  "rule": "R1",
+  "why": "φῶς μέλαν ἀνακλᾶται = black light is reflected; R6 barred by 'for' (γάρ of the line before); own 3 before 'always', earlier 1: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "793a30",
+  "i": 314,
+  "w": "black is the original",
+  "rule": "R1",
+  "why": "τῶν αὐτῶν εἶναι = black is; own 2, earlier 1 (original, φύσει), 2 at most: stays; R6 barred by 'and'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "794a30",
+  "i": 175,
+  "w": "the dyeing produces a",
+  "rule": "R1",
+  "why": "τῇ βαφῇ ποιοῦσι = the dyeing produces; own 3, earlier 2 (a great): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "795a10",
+  "i": 345,
+  "w": "But the colour of",
+  "rule": "R7",
+  "why": "own 2 (by blending), earlier 3 (with pure black): moves, to the new sentence",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "795b5",
+  "i": 662,
+  "w": "be due to the",
+  "rule": "R7",
+  "why": "own 1 (must), earlier 2 (certainly also, φανερόν, καί): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "795b10",
+  "i": 719,
+  "w": "some quickly and some",
+  "rule": "R7",
+  "why": "R1 is 'colours' ('of the' is τῶν of the line before); own 1 (colours), earlier 2 (forms separately): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "795b15",
+  "i": 761,
+  "w": "colour is noticeable in",
+  "rule": "R1",
+  "why": "χρωμάτων φανερόν ἐστι; own 3 (colour is noticeable), earlier 3 (in the dye): tie, stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "796a10",
+  "i": 1042,
+  "w": "come into existence at",
+  "rule": "R1",
+  "why": "ἐν τῇ γενέσει προτερεῖ = come into existence at an earlier stage; R6 fails: the clause opens with 'Now', δέ of the line before",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "796a20",
+  "i": 1139,
+  "w": "change in the colour",
+  "rule": "R1",
+  "why": "τὸ χρῶμα τῶν καρπῶν μεταβάλλει; own 7, earlier 12 (by the formation ... earlier one), but only 2 own words (from the) would follow: stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "797a15",
+  "i": 1802,
+  "w": "because owing to the",
+  "rule": "R7",
+  "why": "own 2 (turn yellow), earlier 3 (in the end): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "797a25",
+  "i": 1904,
+  "w": "is continually becoming weaker",
+  "rule": "R1",
+  "why": "ἀεὶ γινομένου; R6 own 1 (since), earlier 2 (the black): stays; R7 own 3, earlier 1 (weaker): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "797b15",
+  "i": 166,
+  "w": "white leprosy has broken",
+  "rule": "R1",
+  "why": "ἐξανθήσῃ λεύκη; own 5 (white leprosy has broken out), earlier 3 (over some part): stays; R6 barred by 'and if'",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "798a20",
+  "i": 578,
+  "w": "owing to the feebleness",
+  "rule": "R1",
+  "why": "own 8 (owing to the feebleness of the heat, nourishment), earlier 7 (they cannot draw up as much, as; 'the rest of the body' supplied): stays",
+  "settled": false,
+  "better": {
+   "i": 598,
+   "w": "the moisture quickly dries",
+   "why": "if 'the rest of the body' counts as ὁμοίως, earlier 12 against own 8: moves, with quickly dries up following"
+  }
+ },
+ {
+  "n": "798b25",
+  "i": 1017,
+  "w": "and that they would",
+  "rule": "R7",
+  "why": "own 1 (heat), earlier 3 (predominates in them): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "799b5",
+  "i": 1368,
+  "w": "because all such colours",
+  "rule": "R7",
+  "why": "own 1 (colour), earlier 3 (of that kind): moves",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "799b10",
+  "i": 1412,
+  "w": "no feathers have their",
+  "rule": "R1",
+  "why": "οὐδὲν γίνεται τοιοῦτον; own 5 (no, have their distinctive colouring), earlier 3 (feathers, at first): stays",
+  "settled": true,
+  "better": null
+ }
+]

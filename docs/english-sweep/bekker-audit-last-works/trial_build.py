@@ -35,6 +35,6 @@ for c in en['chunks']:
     k += len(st); run += W.findall(c['text'])
 print(WK, MODE, 'words', words, 'the site has', len(allw), 'same text', [w.lower() for w in run] == [w.lower() for w in allw], '; ticks', len(got), 'estimated', sum(not v[1] for v in got.values()))
 if MODE != 'live':
-    res = json.load(open(HERE / WK / 'result.json')); want = {r['n']: C[r['chapter']]['base'] + r['i'] for r in res if not r.get('dropped')}
+    res = json.load(open(HERE / WK / 'result.json')); want = {r['n']: C[r['chapter']]['base'] + r['i'] - len(W.findall(r.get('lead', ''))) for r in res if not r.get('dropped')}
     miss = [n for n in want if n not in got]; off = [(n, got[n][0] - want[n]) for n in want if n in got and got[n][0] != want[n]]; print('  proposed', len(want), 'on the proposed word', len(want) - len(miss) - len(off), '; not on the page', miss, '; elsewhere', off, '; ticks nobody proposed', [n for n in got if n not in want])
 shutil.rmtree(tmp)

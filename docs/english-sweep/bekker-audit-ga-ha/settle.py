@@ -101,12 +101,13 @@ for r in rows:
 key = lambda r: (int(re.match(r'\d+', r['n'])[0]), r['n'][3], int(re.sub(r'^\d+[ab]', '', r['n'])))
 if ns != [r['n'] for r in sorted(rows, key=key)]: bad.append('not in Bekker order')
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\n'.join(prose.values()); at0, q = {}, 0
-far_twins = []
+far_twins = []; LEAD = json.load(open(f'{HERE}/lead.json')) if os.path.exists(f'{HERE}/lead.json') else {}      # an item's figure before its first word
 for k, t in prose.items(): at0[k] = q; q += len(t) + 1
 for r in rows:
     if r.get('dropped'): continue
     t = prose[r['chapter']]; o = pos[r['chapter']][r['i']]
     while o and t[o - 1] in '(\'"‘“[': o -= 1
+    if r['n'] in LEAD: assert t[:o].endswith(LEAD[r['n']]), r['n']; o -= len(LEAD[r['n']]); r['lead'] = LEAD[r['n']]
     w = allp[at0[r['chapter']] + o:][:1500].split()                # a phrase may run on into the next chapter, as the column's text does
     inside = len(t[o:].split())                # the pipeline looks a column start up in one chapter's text, so its phrase stays inside the chapter where that is enough
     for m in ([inside] if COL.search(r['n']) and inside < 8 and len(rx(' '.join(w[:inside])).findall(allp)) == 1 else range(8, 40)):

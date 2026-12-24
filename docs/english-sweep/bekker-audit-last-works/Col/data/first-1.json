@@ -1,0 +1,3848 @@
+[
+{
+"n": "791a1",
+"a": {
+"n": "791a1",
+"i": 0,
+"w": "SIMPLE colours are the",
+"rule": "R3",
+"why": "0/16, sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791a1",
+"i": 0,
+"w": "SIMPLE colours are the",
+"rule": "R3",
+"why": "sentence opens the column",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R3",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "791a5",
+"a": {
+"n": "791a5",
+"i": 36,
+"w": "The variety of hues",
+"rule": "R1",
+"why": "πολύχρους = variety of hues; own 6, earlier 3 (is due to = παρά): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791a5",
+"i": 36,
+"w": "The variety of hues",
+"rule": "R1",
+"why": "πολύχρους = the variety of hues, opens its sentence; R7: own 5, earlier 3 (earth, due to): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 36,
+"by": "R6",
+"rules_dot": 36,
+"links": 41,
+"now": 36
+},
+{
+"n": "791a10",
+"a": {
+"n": "791a10",
+"i": 117,
+"w": "is the proper colour",
+"rule": "R1",
+"why": "συνακολουθεῖ = is the proper colour; \"Black\" is line 9's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791a10",
+"i": 117,
+"w": "is the proper colour",
+"rule": "R1",
+"why": "συνακολουθεῖ = is the proper colour of; Black is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 117,
+"by": "R1",
+"rules_dot": 117,
+"links": 117,
+"now": 116
+},
+{
+"n": "791a15",
+"a": {
+"n": "791a15",
+"i": 170,
+"w": "light is always reflected",
+"rule": "R1",
+"why": "ἀνακλᾶταί τι φῶς; \"for\" is line 14's γάρ, so no R6",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791a15",
+"i": 169,
+"w": "black light is always",
+"rule": "R1",
+"why": "ἀνακλᾶταί τι φῶς μέλαν = black light is reflected; \"for\" is the line before's γάρ",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 170,
+"by": "R1",
+"rules_dot": 170,
+"links": 170,
+"now": 168
+},
+{
+"n": "791a20",
+"a": {
+"n": "791a20",
+"i": 225,
+"w": "shadows appear black",
+"rule": "R2",
+"why": "σκιαὶ φαίνονται μέλαιναι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791a20",
+"i": 225,
+"w": "shadows appear black It",
+"rule": "R2",
+"why": "σκιαὶ φαίνονται μέλαιναι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 225,
+"by": "R1",
+"rules_dot": 225,
+"links": 225,
+"now": 218
+},
+{
+"n": "791a25",
+"a": {
+"n": "791a25",
+"i": 277,
+"w": "The same principle applies",
+"rule": "R1",
+"why": "κατὰ τὰ αὐτὰ τούτοις; own 4 (also renders διὰ τοῦτο), earlier 4 (to very dense cloud): tie, stays",
+"free": false,
+"objection": {
+"i": 285,
+"w": "and to masses of",
+"why": "the cloud and its διὰ τοῦτο are line 24; line 25's water and air begin here"
+}
+},
+"b": {
+"n": "791a25",
+"i": 285,
+"w": "and to masses of",
+"rule": "R7",
+"why": "own 3 (the same principle), earlier 4 (to very dense cloud): moves",
+"free": false,
+"objection": null
+},
+"gap": 8,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 285,
+"by": "R1",
+"rules_dot": 285,
+"links": 285,
+"now": 285
+},
+{
+"n": "791b1",
+"a": {
+"n": "791b1",
+"i": 316,
+"w": "the rays reflected",
+"rule": "R3",
+"why": "298 + 13/15 of 21; τὰς ἀκτῖνας exactly",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791b1",
+"i": 316,
+"w": "the rays reflected the",
+"rule": "R3",
+"why": "298 + round(13/15 x 21); τὰς ἀκτῖνας exactly",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 316,
+"by": "R3",
+"rules_dot": 315,
+"links": 315,
+"now": 335
+},
+{
+"n": "791b5",
+"a": {
+"n": "791b5",
+"i": 363,
+"w": "is never perceived",
+"rule": "R1",
+"why": "αἰσθητὸν εἶναι = is perceived; own 1, earlier 1 (never): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791b5",
+"i": 363,
+"w": "is never perceived as",
+"rule": "R1",
+"why": "αἰσθητὸν εἶναι = is perceived; own 1 (is), earlier 1 (never): a tie, stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 363,
+"by": "R1",
+"rules_dot": 363,
+"links": 363,
+"now": 365
+},
+{
+"n": "791b10",
+"a": {
+"n": "791b10",
+"i": 411,
+"w": "But there is this",
+"rule": "R6",
+"why": "δέ = But; ἐπισκεπτέον τοῦτο",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791b10",
+"i": 411,
+"w": "But there is this",
+"rule": "R1",
+"why": "ἐπισκεπτέον δὲ τοῦτο, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 411,
+"by": "R1",
+"rules_dot": 411,
+"links": 411,
+"now": 411
+},
+{
+"n": "791b15",
+"a": {
+"n": "791b15",
+"i": 492,
+"w": "Anyhow, it is only",
+"rule": "R6",
+"why": "γοῦν = Anyhow; opens the sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791b15",
+"i": 492,
+"w": "Anyhow it is only",
+"rule": "R1",
+"why": "γοῦν = Anyhow, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 493,
+"by": "R6",
+"rules_dot": 493,
+"links": 495,
+"now": 492
+},
+{
+"n": "791b20",
+"a": {
+"n": "791b20",
+"i": 546,
+"w": "and charcoal when the",
+"rule": "R1",
+"why": "καὶ ἄνθρακες",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791b20",
+"i": 546,
+"w": "and charcoal when the",
+"rule": "R1",
+"why": "καὶ ἄνθρακες",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 546,
+"by": "R1",
+"rules_dot": 546,
+"links": 546,
+"now": 546
+},
+{
+"n": "791b25",
+"a": {
+"n": "791b25",
+"i": 604,
+"w": "Again, things turn black",
+"rule": "R7",
+"why": "ποιεῖν = is at most; own 1, earlier 2 (most continuous): moves to the new sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "791b25",
+"i": 604,
+"w": "Again things turn black",
+"rule": "R7",
+"why": "own 1 (is = ποιεῖν), earlier 2 or more (most continuous in them): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 595,
+"by": "R1",
+"rules_dot": 595,
+"links": 595,
+"now": 604
+},
+{
+"n": "792a1",
+"a": {
+"n": "792a1",
+"i": 639,
+"w": "to stones under water",
+"rule": "R3",
+"why": "634 + 4/7 of 9",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792a1",
+"i": 639,
+"w": "to stones under water",
+"rule": "R3",
+"why": "634 + round(4/7 x 9); stones under water is this line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 639,
+"by": "R3",
+"rules_dot": 638,
+"links": 640,
+"now": 625
+},
+{
+"n": "792a4",
+"a": {
+"n": "792a4",
+"i": 0,
+"w": "From these primary colours",
+"rule": "R1",
+"why": "sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792a4",
+"i": 0,
+"w": "From these primary colours",
+"rule": "R1",
+"why": "chapter and sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "792a5",
+"a": {
+"n": "792a5",
+"i": 6,
+"w": "are derived in all",
+"rule": "R1",
+"why": "γιγνόμενα = are derived; πολλάς = in all their variety",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792a5",
+"i": 6,
+"w": "are derived in all",
+"rule": "R1",
+"why": "γιγνόμενα πολλάς = are derived in all their variety; only ἧττον comes late",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 15,
+"by": "R4",
+"rules_dot": 15,
+"links": 24,
+"now": 8
+},
+{
+"n": "792a10",
+"a": {
+"n": "792a10",
+"i": 68,
+"w": "that black mixed with",
+"rule": "R1",
+"why": "μέλαν μιγνύμενον; R6 fails: for 1 own, observation teaches us 3 of line 11",
+"free": false,
+"objection": {
+"i": 64,
+"w": "For observation teaches us",
+"why": "the line opens the Greek sentence and its γάρ is For; nothing of line 9 stands here"
+}
+},
+"b": {
+"n": "792a10",
+"i": 68,
+"w": "that black mixed with",
+"rule": "R1",
+"why": "τὸ μέλαν μιγνύμενον; R6 turned down: own 1 (For), other 3 (observation teaches us = θεωροῦμεν)",
+"free": false,
+"objection": {
+"i": 64,
+"w": "For observation teaches us",
+"why": "the Greek line opens the sentence, and \"For\" is its γάρ"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 69,
+"by": "R1",
+"rules_dot": 69,
+"links": 69,
+"now": 64
+},
+{
+"n": "792a15",
+"a": {
+"n": "792a15",
+"i": 113,
+"w": "But a vivid bright",
+"rule": "R6",
+"why": "δέ = But, ἁλουργὲς εὐανθές",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792a15",
+"i": 113,
+"w": "But a vivid bright",
+"rule": "R6",
+"why": "δ' = But; the clause opens with this line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 113,
+"by": "R1",
+"rules_dot": 113,
+"links": 113,
+"now": 113
+},
+{
+"n": "792a20",
+"a": {
+"n": "792a20",
+"i": 150,
+"w": "the air being dusky",
+"rule": "R1",
+"why": "ὄντα τὸν ἀέρα; own 5 (the air being, the impinging), earlier 3 (dusky, rays, feeble): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792a20",
+"i": 150,
+"w": "the air being dusky",
+"rule": "R2",
+"why": "ὄντα τὸν ἀέρα = the air being; own 5, earlier 3 (dusky, rays feeble): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 150,
+"by": "R1",
+"rules_dot": 150,
+"links": 150,
+"now": 159
+},
+{
+"n": "792a25",
+"a": {
+"n": "792a25",
+"i": 212,
+"w": "if extended against the",
+"rule": "R1",
+"why": "γιγνόμενον has no English; ἐντεινόμενα; \"get\" is line 26's, so no R6",
+"free": false,
+"objection": {
+"i": 207,
+"w": "which get a purple",
+"why": "the clause of the new Greek sentence opens here and purple is this line's"
+}
+},
+"b": {
+"n": "792a25",
+"i": 207,
+"w": "which get a purple",
+"rule": "R6",
+"why": "\"which\" links as γάρ does; a purple = ἁλουργές; own 3, other 2 (get, colour)",
+"free": false,
+"objection": null
+},
+"gap": 5,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 212,
+"by": "R1",
+"rules_dot": 212,
+"links": 212,
+"now": 207
+},
+{
+"n": "792a30",
+"a": {
+"n": "792a30",
+"i": 258,
+"w": "it is after this",
+"rule": "R1",
+"why": "οὕτως = after this fashion; For is line 29's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792a30",
+"i": 258,
+"w": "it is after this",
+"rule": "R1",
+"why": "οὕτως ληπτέον = it is after this fashion; For is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 265,
+"by": "R1",
+"rules_dot": 265,
+"links": 265,
+"now": 257
+},
+{
+"n": "792b1",
+"a": {
+"n": "792b1",
+"i": 344,
+"w": "the compound product, we",
+"rule": "R3",
+"why": "299 + 29/39 of 60 = 45",
+"free": false,
+"objection": {
+"i": 337,
+"w": "And when the constituents",
+"why": "the line opens καὶ μὴ εὔσημον, just this clause"
+}
+},
+"b": {
+"n": "792b1",
+"i": 344,
+"w": "the compound product we",
+"rule": "R3",
+"why": "299 + round(29/39 x 60)",
+"free": false,
+"objection": {
+"i": 337,
+"w": "And when the constituents",
+"why": "the line καὶ μὴ εὔσημον begins with this clause"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 337,
+"rules": 344,
+"by": "R3",
+"rules_dot": 344,
+"links": 337,
+"now": 337
+},
+{
+"n": "792b5",
+"a": {
+"n": "792b5",
+"i": 399,
+"w": "they look dissimilar",
+"rule": "R2",
+"why": "ὁμοίαν ἔμφασιν ποιεῖν; even though = καὶ μή of line 4",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792b5",
+"i": 399,
+"w": "they look dissimilar So",
+"rule": "R2",
+"why": "ὁμοίαν ἔμφασιν ποιεῖν; \"even though\" is the line before's καί",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 400,
+"by": "R1",
+"rules_dot": 400,
+"links": 400,
+"now": 402
+},
+{
+"n": "792b10",
+"a": {
+"n": "792b10",
+"i": 448,
+"w": "they ripen; for, as",
+"rule": "R2",
+"why": "πεπαίνεσθαι; \"as\" = ἐν τῷ of line 9",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792b10",
+"i": 448,
+"w": "they ripen for as",
+"rule": "R2",
+"why": "πεπαίνεσθαι; \"as\" is ἐν τῷ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 449,
+"by": "R1",
+"rules_dot": 449,
+"links": 449,
+"now": 450
+},
+{
+"n": "792b15",
+"a": {
+"n": "792b15",
+"i": 498,
+"w": "a given origin and",
+"rule": "R1",
+"why": "τινί = a given",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792b15",
+"i": 498,
+"w": "a given origin and",
+"rule": "R1",
+"why": "τινὶ = a given; earlier only origin",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 500,
+"by": "R1",
+"rules_dot": 500,
+"links": 500,
+"now": 501
+},
+{
+"n": "792b20",
+"a": {
+"n": "792b20",
+"i": 543,
+"w": "of investigating the true",
+"rule": "R1",
+"why": "θεωρῆσαι κατὰ φύσιν; best way is line 19's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792b20",
+"i": 543,
+"w": "of investigating the true",
+"rule": "R1",
+"why": "κατὰ φύσιν θεωρῆσαι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 543,
+"by": "R1",
+"rules_dot": 543,
+"links": 543,
+"now": 538
+},
+{
+"n": "792b25",
+"a": {
+"n": "792b25",
+"i": 601,
+"w": "At the same time",
+"rule": "R7",
+"why": "from \"of nearly\": own 3 (of nearly, colours), earlier about 13 (all, in blends ... water): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792b25",
+"i": 601,
+"w": "At the same time",
+"rule": "R7",
+"why": "own 3 (of nearly colours), earlier about 15 (all, in blends of different strengths of sunlight ... water): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 601,
+"by": "R7",
+"rules_dot": 601,
+"links": 583,
+"now": 601
+},
+{
+"n": "792b30",
+"a": {
+"n": "792b30",
+"i": 648,
+"w": "of chromatic effects",
+"rule": "R2",
+"why": "μεταβολὰς χρωμάτων; great variety is line 29's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792b30",
+"i": 648,
+"w": "of chromatic effects And",
+"rule": "R2",
+"why": "μεταβολὰς χρωμάτων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 649,
+"by": "R1",
+"rules_dot": 649,
+"links": 649,
+"now": 651
+},
+{
+"n": "792b33",
+"a": {
+"n": "792b33",
+"i": 0,
+"w": "We must not omit",
+"rule": "R1",
+"why": "sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "792b33",
+"i": 0,
+"w": "We must not omit",
+"rule": "R1",
+"why": "chapter start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "793a1",
+"a": {
+"n": "793a1",
+"i": 24,
+"w": "found that variations of",
+"rule": "R3",
+"why": "21 + 2/14 of 22 = 3",
+"free": false,
+"objection": {
+"i": 30,
+"w": "Because colours are introcepted",
+"why": "ἤτοι διὰ τὸ τῷ φωτί begins here; found is line 34's"
+}
+},
+"b": {
+"n": "793a1",
+"i": 24,
+"w": "found that variations of",
+"rule": "R3",
+"why": "21 + round(2/14 x 22)",
+"free": false,
+"objection": {
+"i": 30,
+"w": "Because colours are introcepted",
+"why": "ἤτοι διὰ τό begins here; the fraction falls in εὑρήσομεν"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 30,
+"rules": 24,
+"by": "R3",
+"rules_dot": 23,
+"links": 30,
+"now": 21
+},
+{
+"n": "793a5",
+"a": {
+"n": "793a5",
+"i": 66,
+"w": "the tints of the",
+"rule": "R1",
+"why": "χρωμάτων (μεταβολάς = alter)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793a5",
+"i": 66,
+"w": "the tints of the",
+"rule": "R1",
+"why": "χρωμάτων = the tints; alter = ποιοῦσι μεταβολάς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 68,
+"by": "R1",
+"rules_dot": 68,
+"links": 68,
+"now": 73
+},
+{
+"n": "793a10",
+"a": {
+"n": "793a10",
+"i": 111,
+"w": "purity",
+"rule": "R2",
+"why": "εἰλικρίνειαν; \"and\" is at the end of line 9",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793a10",
+"i": 111,
+"w": "purity Difference of hue",
+"rule": "R2",
+"why": "εἰλικρίνειαν; \"and\" is the line before's",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 111,
+"by": "R1",
+"rules_dot": 111,
+"links": 111,
+"now": 112
+},
+{
+"n": "793a15",
+"a": {
+"n": "793a15",
+"i": 162,
+"w": "pigeons' necks and drops",
+"rule": "R1",
+"why": "περιστερῶν τράχηλοι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793a15",
+"i": 162,
+"w": "pigeons’ necks and drops",
+"rule": "R1",
+"why": "περιστερῶν τράχηλοι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 162,
+"by": "R1",
+"rules_dot": 162,
+"links": 162,
+"now": 159
+},
+{
+"n": "793a20",
+"a": {
+"n": "793a20",
+"i": 211,
+"w": "give rise to different",
+"rule": "R1",
+"why": "ποιεῖ χρόας; own 3, earlier 1 (different): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793a20",
+"i": 211,
+"w": "give rise to different",
+"rule": "R1",
+"why": "ποιεῖ χρόας; own 4, earlier 1 (different): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 211,
+"by": "R1",
+"rules_dot": 211,
+"links": 211,
+"now": 211
+},
+{
+"n": "793a25",
+"a": {
+"n": "793a25",
+"i": 265,
+"w": "so that finally the",
+"rule": "R6",
+"why": "ἄλλην ἐσχηκέναι ... φαντασίαν = appears to be of that colour; the clause is this line's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793a25",
+"i": 265,
+"w": "so that finally the",
+"rule": "R6",
+"why": "ἐσχηκέναι φαντασίαν = appears to be; the words before it in the clause render no other line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 265,
+"by": "R6",
+"rules_dot": 265,
+"links": 271,
+"now": 265
+},
+{
+"n": "793a30",
+"a": {
+"n": "793a30",
+"i": 314,
+"w": "black is the original",
+"rule": "R2",
+"why": "καὶ τῶν αὐτῶν εἶναι; own 2, earlier 2 (the original = φύσει): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793a30",
+"i": 315,
+"w": "is the original colour",
+"rule": "R2",
+"why": "εἶναι = is, τῶν αὐτῶν = of the substance; own 4, earlier 2 (the original): stays",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 314,
+"by": "R1",
+"rules_dot": 314,
+"links": 314,
+"now": 322
+},
+{
+"n": "793b1",
+"a": {
+"n": "793b1",
+"i": 375,
+"w": "get back their other",
+"rule": "R3",
+"why": "355 + 14/29 of 41 = 20",
+"free": false,
+"objection": {
+"i": 369,
+"w": "touchstone, they lose their",
+"why": "βασάνους, ἀποβάλλοντα; get back is the line's third word"
+}
+},
+"b": {
+"n": "793b1",
+"i": 375,
+"w": "get back their other",
+"rule": "R3",
+"why": "355 + round(14/29 x 41)",
+"free": false,
+"objection": {
+"i": 369,
+"w": "touchstone they lose their",
+"why": "βασάνους, ἀποβάλλοντα begin the line"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 369,
+"rules": 375,
+"by": "R3",
+"rules_dot": 375,
+"links": 369,
+"now": 367
+},
+{
+"n": "793b5",
+"a": {
+"n": "793b5",
+"i": 416,
+"w": "which are dark in",
+"rule": "R4",
+"why": "λεπτὸς καὶ ἀεροειδής comes after dark in colour; 396 + 18/45 of 51 = 20",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793b5",
+"i": 416,
+"w": "which are dark in",
+"rule": "R4",
+"why": "λεπτὸς καὶ ἀεροειδής comes after are dark in colour; 396 + round(18/45 x 51)",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 416,
+"by": "R4",
+"rules_dot": 416,
+"links": 421,
+"now": 416
+},
+{
+"n": "793b10",
+"a": {
+"n": "793b10",
+"i": 468,
+"w": "For these last, owing",
+"rule": "R6",
+"why": "καὶ γὰρ ταῦτα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793b10",
+"i": 468,
+"w": "For these last owing",
+"rule": "R1",
+"why": "καὶ γὰρ ταῦτα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 468,
+"by": "R1",
+"rules_dot": 468,
+"links": 468,
+"now": 468
+},
+{
+"n": "793b15",
+"a": {
+"n": "793b15",
+"i": 513,
+"w": "with rays of light",
+"rule": "R1",
+"why": "φωτὸς αὐγαῖς; then = γε of line 14",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793b15",
+"i": 513,
+"w": "with rays of light",
+"rule": "R1",
+"why": "φωτὸς αὐγαῖς; \"then\" is γε of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 514,
+"by": "R1",
+"rules_dot": 514,
+"links": 514,
+"now": 512
+},
+{
+"n": "793b20",
+"a": {
+"n": "793b20",
+"i": 576,
+"w": "moonlight or torchlight",
+"rule": "R1",
+"why": "τῇ σελήνῃ; \"or\" = καί at the end of line 19",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793b20",
+"i": 576,
+"w": "moonlight or torchlight because",
+"rule": "R1",
+"why": "τῇ σελήνῃ; \"or\" is the line before's καί",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 576,
+"by": "R1",
+"rules_dot": 576,
+"links": 576,
+"now": 576
+},
+{
+"n": "793b25",
+"a": {
+"n": "793b25",
+"i": 638,
+"w": "falls on another colour",
+"rule": "R1",
+"why": "προσπέσῃ πρὸς ἕτερόν τι χρῶμα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793b25",
+"i": 638,
+"w": "falls on another colour",
+"rule": "R1",
+"why": "προσπέσῃ πρὸς ἕτερόν τι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 638,
+"by": "R1",
+"rules_dot": 638,
+"links": 638,
+"now": 638
+},
+{
+"n": "793b30",
+"a": {
+"n": "793b30",
+"i": 695,
+"w": "This is why objects",
+"rule": "R5",
+"why": "τὴν αἴσθησιν ends the sentence; produced ... predominant in the blend (8 or more of line 29) stands between",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "793b30",
+"i": 695,
+"w": "This is why objects",
+"rule": "R5",
+"why": "τὴν αἴσθησιν closes the sentence; 9 words of the line before follow it (produced, but of some colour predominant in the blend)",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 695,
+"by": "R5",
+"rules_dot": 695,
+"links": 679,
+"now": 695
+},
+{
+"n": "794a1",
+"a": {
+"n": "794a1",
+"i": 748,
+"w": "or air), and underlying",
+"rule": "R3",
+"why": "733 + 20/34 of 26 = 15; καὶ τοῦ ἀέρος exactly",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794a1",
+"i": 748,
+"w": "or air and underlying",
+"rule": "R3",
+"why": "733 + round(20/34 x 26); καὶ τοῦ ἀέρος exactly",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 748,
+"by": "R3",
+"rules_dot": 748,
+"links": 748,
+"now": 733
+},
+{
+"n": "794a5",
+"a": {
+"n": "794a5",
+"i": 778,
+"w": "like water or glass",
+"rule": "R1",
+"why": "καθάπερ ἐπὶ τοῦ ὕδατος; only ἀχλύς comes late",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794a5",
+"i": 778,
+"w": "like water or glass",
+"rule": "R1",
+"why": "καθάπερ ἐπὶ τοῦ ὕδατος; only ἀχλύς comes late",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 781,
+"by": "R4",
+"rules_dot": 780,
+"links": 789,
+"now": 778
+},
+{
+"n": "794a10",
+"a": {
+"n": "794a10",
+"i": 832,
+"w": "that it yields and",
+"rule": "R1",
+"why": "κρατεῖται = yields; own 9, earlier 3 (rays of light): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794a10",
+"i": 833,
+"w": "it yields and gives",
+"rule": "R1",
+"why": "κρατεῖται = it yields",
+"free": false,
+"objection": null
+},
+"gap": 1,
+"third": [],
+"stand": null,
+"rules": 833,
+"by": "R1",
+"rules_dot": 833,
+"links": 833,
+"now": 834
+},
+{
+"n": "794a15",
+"a": {
+"n": "794a15",
+"i": 881,
+"w": "is, like water, the",
+"rule": "R1",
+"why": "ἐστιν = is; own 3, earlier 4 (like water, of things) but nothing follows the last: stays",
+"free": false,
+"objection": {
+"i": 884,
+"w": "the whitest of things",
+"why": "λευκότατον opens the line; like water is line 14's"
+}
+},
+"b": {
+"n": "794a15",
+"i": 884,
+"w": "the whitest of things",
+"rule": "R1",
+"why": "λευκότατον; only the copula stands earlier",
+"free": false,
+"objection": null
+},
+"gap": 3,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 880,
+"by": "R6",
+"rules_dot": 880,
+"links": 881,
+"now": 878
+},
+{
+"n": "794a16",
+"a": {
+"n": "794a16",
+"i": 0,
+"w": "Coloration may also be",
+"rule": "R1",
+"why": "sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794a16",
+"i": 0,
+"w": "Coloration may also be",
+"rule": "R1",
+"why": "chapter start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "794a20",
+"a": {
+"n": "794a20",
+"i": 41,
+"w": "foam, and metallic inks",
+"rule": "R1",
+"why": "ἀφρῷ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794a20",
+"i": 41,
+"w": "foam and metallic inks",
+"rule": "R1",
+"why": "ἀφρῷ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 41,
+"by": "R1",
+"rules_dot": 41,
+"links": 41,
+"now": 41
+},
+{
+"n": "794a25",
+"a": {
+"n": "794a25",
+"i": 103,
+"w": "of its own may",
+"rule": "R7",
+"why": "from \"has\": own 1 (has), earlier 2 (a colour): moves to ἰδίας",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794a25",
+"i": 100,
+"w": "has a colour of",
+"rule": "R2",
+"why": "ἔχει = has; own 4 (has, of its own), earlier 2 (a colour): stays",
+"free": false,
+"objection": null
+},
+"gap": 3,
+"third": [
+"differ"
+],
+"stand": null,
+"rules": 117,
+"by": "R5",
+"rules_dot": 117,
+"links": 100,
+"now": 113
+},
+{
+"n": "794a30",
+"a": {
+"n": "794a30",
+"i": 175,
+"w": "the dyeing produces a",
+"rule": "R1",
+"why": "τῇ βαφῇ; during = ἐν of line 29",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794a30",
+"i": 175,
+"w": "the dyeing produces a",
+"rule": "R1",
+"why": "τῇ βαφῇ; \"during\" is ἐν of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 182,
+"by": "R7",
+"rules_dot": 182,
+"links": 175,
+"now": 175
+},
+{
+"n": "794b1",
+"a": {
+"n": "794b1",
+"i": 256,
+"w": "between the pores do",
+"rule": "R3",
+"why": "215 + 29/35 of 49 = 41",
+"free": false,
+"objection": {
+"i": 252,
+"w": "intervals of solid hair",
+"why": "διαστήματα τῆς τριχός; between is μεταξύ of line 34"
+}
+},
+"b": {
+"n": "794b1",
+"i": 256,
+"w": "between the pores do",
+"rule": "R3",
+"why": "215 + round(29/35 x 49)",
+"free": false,
+"objection": {
+"i": 252,
+"w": "intervals of solid hair",
+"why": "διαστήματα τῆς τριχός begins the line"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 252,
+"rules": 256,
+"by": "R3",
+"rules_dot": 256,
+"links": 253,
+"now": 233
+},
+{
+"n": "794b5",
+"a": {
+"n": "794b5",
+"i": 300,
+"w": "a more vivid brown",
+"rule": "R1",
+"why": "ὄρφνιον εὐανθέστερον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794b5",
+"i": 300,
+"w": "a more vivid brown",
+"rule": "R1",
+"why": "ὄρφνιον εὐανθέστερον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 301,
+"by": "R1",
+"rules_dot": 301,
+"links": 301,
+"now": 300
+},
+{
+"n": "794b10",
+"a": {
+"n": "794b10",
+"i": 353,
+"w": "parallel cases",
+"rule": "R2",
+"why": "τῶν τοιούτων; other = τῶν ἄλλων of line 9",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794b10",
+"i": 353,
+"w": "parallel cases These then",
+"rule": "R2",
+"why": "τῶν τοιούτων; \"other\" is the line before's ἄλλων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 350,
+"by": "R1",
+"rules_dot": 350,
+"links": 350,
+"now": 355
+},
+{
+"n": "794b12",
+"a": {
+"n": "794b12",
+"i": 0,
+"w": "As for hair and",
+"rule": "R1",
+"why": "sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794b12",
+"i": 0,
+"w": "As for hair and",
+"rule": "R1",
+"why": "chapter start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R1",
+"rules_dot": 0,
+"links": 0,
+"now": 0
+},
+{
+"n": "794b15",
+"a": {
+"n": "794b15",
+"i": 28,
+"w": "process of maturation",
+"rule": "R5",
+"why": "three words end the sentence, all the changes of colour which they undergo (8 of line 14) follows; 0 + 27/30 of 31 = 28",
+"free": false,
+"objection": {
+"i": 31,
+"w": "But what the origins",
+"why": "process of maturation is line 13's; the line's next clause begins here"
+}
+},
+"b": {
+"n": "794b15",
+"i": 28,
+"w": "process of maturation But",
+"rule": "R5",
+"why": "φανερὸν ἐκ πολλῶν, three words, with 8 of the line before following (all the changes of colour which they undergo); 0 + round(27/30 x 31)",
+"free": false,
+"objection": {
+"i": 31,
+"w": "But what the origins",
+"why": "τίνες δέ begins here; the fraction falls in the English of 794b13"
+}
+},
+"gap": 0,
+"third": [
+"objection"
+],
+"stand": null,
+"rules": 28,
+"by": "R5",
+"rules_dot": 31,
+"links": 12,
+"now": 31
+},
+{
+"n": "794b20",
+"a": {
+"n": "794b20",
+"i": 89,
+"w": "plants the original colour",
+"rule": "R1",
+"why": "φυτοῖς ἀρχή",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794b20",
+"i": 89,
+"w": "plants the original colour",
+"rule": "R1",
+"why": "φυτοῖς ἀρχή; In all is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 87,
+"by": "R6",
+"rules_dot": 87,
+"links": 89,
+"now": 87
+},
+{
+"n": "794b25",
+"a": {
+"n": "794b25",
+"i": 139,
+"w": "is the first colour",
+"rule": "R1",
+"why": "τὸ πρῶτον; R6 fails: own 2 (So, herb-green), other 3 (it is intelligible)",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794b25",
+"i": 137,
+"w": "why herb-green is the",
+"rule": "R1",
+"why": "συμβαίνει τὸ πρῶτον = why ... is the first; R6 turned down: own 1 (So), earlier 3 (it is intelligible)",
+"free": false,
+"objection": null
+},
+"gap": 2,
+"third": [],
+"stand": null,
+"rules": 137,
+"by": "R1",
+"rules_dot": 137,
+"links": 137,
+"now": 133
+},
+{
+"n": "794b30",
+"a": {
+"n": "794b30",
+"i": 182,
+"w": "as has already been",
+"rule": "R1",
+"why": "ὥσπερ εἴρηται",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "794b30",
+"i": 182,
+"w": "as has already been",
+"rule": "R1",
+"why": "ὥσπερ εἴρηται; earlier only moisture",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 182,
+"by": "R1",
+"rules_dot": 182,
+"links": 182,
+"now": 182
+},
+{
+"n": "795a1",
+"a": {
+"n": "795a1",
+"i": 239,
+"w": "off, and which is",
+"rule": "R3",
+"why": "208 + 25/38 of 47 = 31",
+"free": false,
+"objection": {
+"i": 232,
+"w": "from which the water",
+"why": "ἀπαντλούμενον = from which the water has been drawn off"
+}
+},
+"b": {
+"n": "795a1",
+"i": 239,
+"w": "off and which is",
+"rule": "R3",
+"why": "208 + round(25/38 x 47)",
+"free": false,
+"objection": {
+"i": 234,
+"w": "the water has been",
+"why": "ἀπαντλούμενον begins the line"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 232,
+"rules": 239,
+"by": "R3",
+"rules_dot": 238,
+"links": 232,
+"now": 255
+},
+{
+"n": "795a5",
+"a": {
+"n": "795a5",
+"i": 284,
+"w": "are much blacker than",
+"rule": "R1",
+"why": "μᾶλλόν εἰσι μέλανες; own 1, earlier 1 (much = πολύ): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795a5",
+"i": 284,
+"w": "are much blacker than",
+"rule": "R1",
+"why": "εἰσι = are; own 1, earlier 1 (much): a tie, stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 284,
+"by": "R1",
+"rules_dot": 284,
+"links": 284,
+"now": 286
+},
+{
+"n": "795a10",
+"a": {
+"n": "795a10",
+"i": 345,
+"w": "But the colour of",
+"rule": "R7",
+"why": "from \"by blending\": own 2, earlier 3 (with pure black): moves to the new sentence",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795a10",
+"i": 345,
+"w": "But the colour of",
+"rule": "R7",
+"why": "own 2 (by blending), earlier 3 (with pure black): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 345,
+"by": "R7",
+"rules_dot": 345,
+"links": 340,
+"now": 345
+},
+{
+"n": "795a15",
+"a": {
+"n": "795a15",
+"i": 412,
+"w": "The shoots, too, are",
+"rule": "R1",
+"why": "καὶ οἱ βλαστοί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795a15",
+"i": 412,
+"w": "The shoots too are",
+"rule": "R1",
+"why": "καὶ οἱ βλαστοί, sentence start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 412,
+"by": "R1",
+"rules_dot": 412,
+"links": 412,
+"now": 412
+},
+{
+"n": "795a20",
+"a": {
+"n": "795a20",
+"i": 473,
+"w": "of the fruit",
+"rule": "R2",
+"why": "τὴν τῶν καρπῶν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795a20",
+"i": 473,
+"w": "of the fruit But",
+"rule": "R2",
+"why": "τὴν τῶν καρπῶν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 473,
+"by": "R1",
+"rules_dot": 473,
+"links": 473,
+"now": 476
+},
+{
+"n": "795a25",
+"a": {
+"n": "795a25",
+"i": 523,
+"w": "the sun and the",
+"rule": "R1",
+"why": "τοῦ ἡλίου; by = ὑπό of line 24",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795a25",
+"i": 523,
+"w": "the sun and the",
+"rule": "R1",
+"why": "τοῦ ἡλίου; \"by\" is ὑπό of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 523,
+"by": "R1",
+"rules_dot": 523,
+"links": 523,
+"now": 523
+},
+{
+"n": "795a30",
+"a": {
+"n": "795a30",
+"i": 591,
+"w": "This explanation agrees with",
+"rule": "R7",
+"why": "from \"change\": own 1, earlier 6 (their colour with the changing seasons): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795a30",
+"i": 591,
+"w": "This explanation agrees with",
+"rule": "R7",
+"why": "own 1 (change), earlier 6 (their colour with the changing seasons): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 591,
+"by": "R7",
+"rules_dot": 591,
+"links": 584,
+"now": 557
+},
+{
+"n": "795b1",
+"a": {
+"n": "795b1",
+"i": 630,
+"w": "crimson and wine-coloured and",
+"rule": "R3",
+"why": "616 + 14/28 of 27; φοινικιοῖ exactly",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795b1",
+"i": 630,
+"w": "crimson and wine-coloured and",
+"rule": "R3",
+"why": "616 + round(14/28 x 27); φοινικιοῖ exactly",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 630,
+"by": "R3",
+"rules_dot": 630,
+"links": 630,
+"now": 591
+},
+{
+"n": "795b5",
+"a": {
+"n": "795b5",
+"i": 659,
+"w": "must certainly also be",
+"rule": "R1",
+"why": "ἀνάγκη",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795b5",
+"i": 659,
+"w": "must certainly also be",
+"rule": "R1",
+"why": "ἀνάγκη = must certainly; own 2, earlier 1 (also): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 662,
+"by": "R7",
+"rules_dot": 662,
+"links": 659,
+"now": 659
+},
+{
+"n": "795b10",
+"a": {
+"n": "795b10",
+"i": 719,
+"w": "some quickly and some",
+"rule": "R7",
+"why": "from \"colours\": own 1, earlier 2 (forms separately): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795b10",
+"i": 719,
+"w": "some quickly and some",
+"rule": "R7",
+"why": "own 1 (colours), earlier 2 (forms separately): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 715,
+"by": "R1",
+"rules_dot": 715,
+"links": 715,
+"now": 719
+},
+{
+"n": "795b15",
+"a": {
+"n": "795b15",
+"i": 761,
+"w": "colour is noticeable in",
+"rule": "R1",
+"why": "χρωμάτων φανερόν ἐστι; own 3, earlier 3 (in the dye): tie, stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795b15",
+"i": 761,
+"w": "colour is noticeable in",
+"rule": "R1",
+"why": "χρωμάτων φανερόν ἐστι; own 3, earlier 3 (in the dye): a tie, stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 761,
+"by": "R1",
+"rules_dot": 761,
+"links": 761,
+"now": 761
+},
+{
+"n": "795b20",
+"a": {
+"n": "795b20",
+"i": 813,
+"w": "when the colours are",
+"rule": "R6",
+"why": "συνεψηθέντων = when ... boiled up together",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795b20",
+"i": 813,
+"w": "when the colours are",
+"rule": "R1",
+"why": "συνεψηθέντων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 813,
+"by": "R1",
+"rules_dot": 813,
+"links": 813,
+"now": 813
+},
+{
+"n": "795b25",
+"a": {
+"n": "795b25",
+"i": 864,
+"w": "changes from one to",
+"rule": "R6",
+"why": "ἐξ ἑτέρων εἰς ἕτερα; changes = μεταβάλλουσιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795b25",
+"i": 864,
+"w": "changes from one to",
+"rule": "R6",
+"why": "μεταβάλλουσιν opens the clause before ἐξ ἑτέρων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 864,
+"by": "R6",
+"rules_dot": 864,
+"links": 865,
+"now": 864
+},
+{
+"n": "795b30",
+"a": {
+"n": "795b30",
+"i": 919,
+"w": "of pure black",
+"rule": "R7",
+"why": "from \"mixed\": own 1, earlier 4 (with a large quantity): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "795b30",
+"i": 919,
+"w": "of pure black For",
+"rule": "R7",
+"why": "own 2 (is mixed), earlier 5 (finally, with a large quantity): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 915,
+"by": "R1",
+"rules_dot": 915,
+"links": 915,
+"now": 922
+},
+{
+"n": "796a1",
+"a": {
+"n": "796a1",
+"i": 949,
+"w": "has already been remarked",
+"rule": "R3",
+"why": "942 + 6/34 of 42 = 7; εἴρηται exactly",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796a1",
+"i": 949,
+"w": "has already been remarked",
+"rule": "R3",
+"why": "942 + round(6/34 x 42); inside εἴρηται",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 949,
+"by": "R3",
+"rules_dot": 952,
+"links": 949,
+"now": 935
+},
+{
+"n": "796a5",
+"a": {
+"n": "796a5",
+"i": 996,
+"w": "and shoots and leaves",
+"rule": "R1",
+"why": "καὶ τὰ ἔρια",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796a5",
+"i": 996,
+"w": "and shoots and leaves",
+"rule": "R1",
+"why": "καὶ τὰ ἔρια",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 996,
+"by": "R1",
+"rules_dot": 996,
+"links": 996,
+"now": 997
+},
+{
+"n": "796a10",
+"a": {
+"n": "796a10",
+"i": 1042,
+"w": "come into existence at",
+"rule": "R1",
+"why": "ἐν τῇ γενέσει προτερεῖ; Now and hues are line 9's",
+"free": false,
+"objection": {
+"i": 1038,
+"w": "Now the crimson hues",
+"why": "nearly the whole sentence is this line's and crimson is among it"
+}
+},
+"b": {
+"n": "796a10",
+"i": 1039,
+"w": "the crimson hues come",
+"rule": "R1",
+"why": "φοινικιᾶ, γενέσει, προτερεῖ, in English order; Now and hues are the line before",
+"free": false,
+"objection": null
+},
+"gap": 3,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 1042,
+"by": "R1",
+"rules_dot": 1042,
+"links": 1042,
+"now": 1038
+},
+{
+"n": "796a15",
+"a": {
+"n": "796a15",
+"i": 1099,
+"w": "blood had lately been",
+"rule": "R1",
+"why": "αἵματος ἀρτίως; as though = ὡς ἄν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796a15",
+"i": 1099,
+"w": "blood had lately been",
+"rule": "R1",
+"why": "αἵματος ἀρτίως; \"as though\" is ὡς of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1099,
+"by": "R1",
+"rules_dot": 1099,
+"links": 1099,
+"now": 1093
+},
+{
+"n": "796a20",
+"a": {
+"n": "796a20",
+"i": 1139,
+"w": "change in the colour",
+"rule": "R1",
+"why": "χρῶμα τῶν καρπῶν μεταβάλλει; own 7, earlier 12 (by the formation ... earlier one), but only \"from the\" of this line follows: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796a20",
+"i": 1139,
+"w": "change in the colour",
+"rule": "R1",
+"why": "τὸ χρῶμα τῶν καρπῶν μεταβάλλει; R7: own 7, earlier 12 (by the formation ... earlier one), but only 2 of the line's own follow (from the): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1158,
+"by": "R7",
+"rules_dot": 1158,
+"links": 1140,
+"now": 1160
+},
+{
+"n": "796a25",
+"a": {
+"n": "796a25",
+"i": 1204,
+"w": "violet and crimson hues",
+"rule": "R2",
+"why": "τοῦ ἁλουργοῦ; to = εἰς τό of line 24",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796a25",
+"i": 1204,
+"w": "violet and crimson hues",
+"rule": "R2",
+"why": "τοῦ ἁλουργοῦ; \"to\" is εἰς of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1204,
+"by": "R1",
+"rules_dot": 1204,
+"links": 1204,
+"now": 1204
+},
+{
+"n": "796a30",
+"a": {
+"n": "796a30",
+"i": 1251,
+"w": "and finally mingling with",
+"rule": "R6",
+"why": "τὸ δὲ τελευταῖον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796a30",
+"i": 1251,
+"w": "and finally mingling with",
+"rule": "R1",
+"why": "τὸ δὲ τελευταῖον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1251,
+"by": "R1",
+"rules_dot": 1251,
+"links": 1251,
+"now": 1251
+},
+{
+"n": "796b1",
+"a": {
+"n": "796b1",
+"i": 1299,
+"w": "predominant at that end",
+"rule": "R3",
+"why": "1266 + 27/36 of 44 = 33",
+"free": false,
+"objection": {
+"i": 1296,
+"w": "colour is already predominant",
+"why": "χρώματος is the line's first word"
+}
+},
+"b": {
+"n": "796b1",
+"i": 1299,
+"w": "predominant at that end",
+"rule": "R3",
+"why": "1266 + round(27/36 x 44)",
+"free": false,
+"objection": {
+"i": 1296,
+"w": "colour is already predominant",
+"why": "χρώματος ἐν αὐτοῖς begins the line"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 1296,
+"rules": 1299,
+"by": "R3",
+"rules_dot": 1298,
+"links": 1296,
+"now": 1266
+},
+{
+"n": "796b5",
+"a": {
+"n": "796b5",
+"i": 1334,
+"w": "the fruit always keeps",
+"rule": "R1",
+"why": "οἱ καρποὶ διαμένουσιν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796b5",
+"i": 1334,
+"w": "the fruit always keeps",
+"rule": "R1",
+"why": "οἱ καρποί",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1334,
+"by": "R1",
+"rules_dot": 1334,
+"links": 1334,
+"now": 1334
+},
+{
+"n": "796b10",
+"a": {
+"n": "796b10",
+"i": 1379,
+"w": "but sometimes they are",
+"rule": "R7",
+"why": "from \"blossoms\": own 1, earlier 5 (of which are both crimson): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796b10",
+"i": 1379,
+"w": "but sometimes they are",
+"rule": "R7",
+"why": "own 1 (blossoms), earlier 4 (of which are crimson): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1379,
+"by": "R7",
+"rules_dot": 1379,
+"links": 1373,
+"now": 1379
+},
+{
+"n": "796b15",
+"a": {
+"n": "796b15",
+"i": 1426,
+"w": "fruit is yellow",
+"rule": "R2",
+"why": "καρπὸς ξανθός; while its = ὁ δέ of line 14",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796b15",
+"i": 1426,
+"w": "fruit is yellow In",
+"rule": "R2",
+"why": "καρπὸς ξανθός; \"while its\" is ὁ δέ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1426,
+"by": "R1",
+"rules_dot": 1426,
+"links": 1426,
+"now": 1429
+},
+{
+"n": "796b20",
+"a": {
+"n": "796b20",
+"i": 1481,
+"w": "as they ripen",
+"rule": "R2",
+"why": "ἅμα τῇ πέψει; λαμβάνουσιν is taken up in differ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796b20",
+"i": 1481,
+"w": "as they ripen This",
+"rule": "R2",
+"why": "ἅμα τῇ πέψει",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1481,
+"by": "R1",
+"rules_dot": 1481,
+"links": 1481,
+"now": 1484
+},
+{
+"n": "796b25",
+"a": {
+"n": "796b25",
+"i": 1534,
+"w": "purplish",
+"rule": "R2",
+"why": "πορφυροειδές; part = τὸ δέ of line 24",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796b25",
+"i": 1534,
+"w": "purplish The best example",
+"rule": "R2",
+"why": "πορφυροειδές; \"part\" is τὸ δέ of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1534,
+"by": "R1",
+"rules_dot": 1534,
+"links": 1534,
+"now": 1535
+},
+{
+"n": "796b30",
+"a": {
+"n": "796b30",
+"i": 1581,
+"w": "whilst the parts near",
+"rule": "R6",
+"why": "τὰ δὲ πρὸς ταῖς ἀρχαῖς",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "796b30",
+"i": 1581,
+"w": "whilst the parts near",
+"rule": "R1",
+"why": "τὰ δὲ πρὸς ταῖς ἀρχαῖς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1581,
+"by": "R6",
+"rules_dot": 1581,
+"links": 1582,
+"now": 1581
+},
+{
+"n": "797a1",
+"a": {
+"n": "797a1",
+"i": 1643,
+"w": "presence of only a",
+"rule": "R3",
+"why": "1637 + 4/27 of 43 = 6",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a1",
+"i": 1643,
+"w": "presence of only a",
+"rule": "R3",
+"why": "1637 + round(4/27 x 43); within μικρότητα τῆς τροφῆς",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1643,
+"by": "R3",
+"rules_dot": 1643,
+"links": 1644,
+"now": 1616
+},
+{
+"n": "797a5",
+"a": {
+"n": "797a5",
+"i": 1695,
+"w": "When in dyeing purple",
+"rule": "R1",
+"why": "ὅταν βάπτοντες; only at first comes late",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a5",
+"i": 1695,
+"w": "When in dyeing purple",
+"rule": "R1",
+"why": "sentence start; ὅταν βάπτοντες; only ἐξ ἀρχῆς comes late",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1695,
+"by": "R4",
+"rules_dot": 1695,
+"links": 1711,
+"now": 1695
+},
+{
+"n": "797a10",
+"a": {
+"n": "797a10",
+"i": 1753,
+"w": "and that some pass",
+"rule": "R1",
+"why": "καὶ τὰ μὲν ὑπερβαίνειν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a10",
+"i": 1753,
+"w": "and that some pass",
+"rule": "R1",
+"why": "καὶ τὰ μὲν ὑπερβαίνειν",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1753,
+"by": "R1",
+"rules_dot": 1753,
+"links": 1753,
+"now": 1753
+},
+{
+"n": "797a15",
+"a": {
+"n": "797a15",
+"i": 1802,
+"w": "because, owing to the",
+"rule": "R7",
+"why": "from \"turn yellow\": own 2, earlier 3 (in the end): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a15",
+"i": 1802,
+"w": "because owing to the",
+"rule": "R7",
+"why": "own 2 (turn yellow), earlier 3 (in the end): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1802,
+"by": "R7",
+"rules_dot": 1802,
+"links": 1797,
+"now": 1915
+},
+{
+"n": "797a20",
+"a": {
+"n": "797a20",
+"i": 1847,
+"w": "all plants turn yellow",
+"rule": "R2",
+"why": "φυόμενα πάντα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a20",
+"i": 1847,
+"w": "all plants turn yellow",
+"rule": "R2",
+"why": "φυόμενα πάντα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1847,
+"by": "R1",
+"rules_dot": 1847,
+"links": 1847,
+"now": null
+},
+{
+"n": "797a25",
+"a": {
+"n": "797a25",
+"i": 1904,
+"w": "is continually becoming weaker",
+"rule": "R1",
+"why": "ἀεὶ γινομένου; own 3, earlier 1: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a25",
+"i": 1904,
+"w": "is continually becoming weaker",
+"rule": "R1",
+"why": "ἀεὶ γινομένου; own 3, earlier 1 (weaker): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 1901,
+"by": "R1",
+"rules_dot": 1901,
+"links": 1901,
+"now": 1918
+},
+{
+"n": "797a30",
+"a": {
+"n": "797a30",
+"i": 1949,
+"w": "the nutriment fails before",
+"rule": "R2",
+"why": "τὴν τροφὴν ὑπολείπειν; because = διὰ τό of line 29",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a30",
+"i": 1949,
+"w": "the nutriment fails before",
+"rule": "R2",
+"why": "τὴν τροφὴν ὑπολείπειν; own 3, earlier 1 (before): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1948,
+"by": "R6",
+"rules_dot": 1948,
+"links": 1949,
+"now": 1949
+},
+{
+"n": "797a33",
+"a": {
+"n": "797a33",
+"i": 0,
+"w": "The hairs, feathers, and",
+"rule": "R1",
+"why": "sentence start",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a33",
+"i": 0,
+"w": "The hairs feathers and",
+"rule": "R1",
+"why": "chapter start",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 0,
+"by": "R4",
+"rules_dot": 0,
+"links": 18,
+"now": 0
+},
+{
+"n": "797a35",
+"a": {
+"n": "797a35",
+"i": 10,
+"w": "human beings, or any",
+"rule": "R1",
+"why": "ἀνθρώπων",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797a35",
+"i": 10,
+"w": "human beings or any",
+"rule": "R1",
+"why": "ἀνθρώπων",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 10,
+"by": "R1",
+"rules_dot": 10,
+"links": 10,
+"now": null
+},
+{
+"n": "797b1",
+"a": {
+"n": "797b1",
+"i": 31,
+"w": "when the moisture which",
+"rule": "R3",
+"why": "0 + 27/75 of 86 = 31",
+"free": false,
+"objection": {
+"i": 20,
+"w": "grey, reddish, or black",
+"why": "φαιὰ καὶ πυρρὰ καὶ μέλανα opens the line; when the moisture is line 2's"
+}
+},
+"b": {
+"n": "797b1",
+"i": 31,
+"w": "when the moisture which",
+"rule": "R3",
+"why": "0 + round(27/75 x 86)",
+"free": false,
+"objection": {
+"i": 20,
+"w": "grey reddish or black",
+"why": "φαιὰ καὶ πυρρὰ καὶ μέλανα begins the line; the fraction falls in 797b2"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 20,
+"rules": 31,
+"by": "R3",
+"rules_dot": 29,
+"links": 20,
+"now": 28
+},
+{
+"n": "797b5",
+"a": {
+"n": "797b5",
+"i": 74,
+"w": "settles and becomes stale",
+"rule": "R7",
+"why": "ἅπασι at most = form of life: own 3, earlier 10 (when ... in the skin): moves to παλαιούμενον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797b5",
+"i": 74,
+"w": "settles and becomes stale",
+"rule": "R1",
+"why": "παλαιούμενον καὶ χρονιζόμενον; ἅπασι has no English of its own",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 74,
+"by": "R1",
+"rules_dot": 74,
+"links": 74,
+"now": 74
+},
+{
+"n": "797b10",
+"a": {
+"n": "797b10",
+"i": 118,
+"w": "Where the process has",
+"rule": "R7",
+"why": "from \"the moisture\": own 2, earlier 6 (in them has completely turned black): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797b10",
+"i": 118,
+"w": "Where the process has",
+"rule": "R7",
+"why": "own 2 (the moisture), earlier 6 (in them has completely turned black): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 110,
+"by": "R1",
+"rules_dot": 110,
+"links": 110,
+"now": null
+},
+{
+"n": "797b15",
+"a": {
+"n": "797b15",
+"i": 166,
+"w": "white leprosy has broken",
+"rule": "R1",
+"why": "ἐξανθήσῃ λεύκη; own 5, earlier 5 (over some part of the): tie, stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797b15",
+"i": 166,
+"w": "white leprosy has broken",
+"rule": "R1",
+"why": "ἐξανθήσῃ λεύκη; own 5, earlier 5 (over some part of the): a tie, stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 174,
+"by": "R7",
+"rules_dot": 174,
+"links": 169,
+"now": null
+},
+{
+"n": "797b20",
+"a": {
+"n": "797b20",
+"i": 220,
+"w": "beaks, and horns",
+"rule": "R1",
+"why": "ῥύγχη καὶ κέρατα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797b20",
+"i": 220,
+"w": "beaks and horns in",
+"rule": "R1",
+"why": "καὶ ῥύγχη καὶ κέρατα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 220,
+"by": "R1",
+"rules_dot": 220,
+"links": 220,
+"now": null
+},
+{
+"n": "797b25",
+"a": {
+"n": "797b25",
+"i": 268,
+"w": "is reddish owing to",
+"rule": "R1",
+"why": "γίνονται πυρραί; ἀρχάς has no English of its own",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797b25",
+"i": 268,
+"w": "is reddish owing to",
+"rule": "R1",
+"why": "γίνονται πυρραί; ἀρχάς has no clear English",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 268,
+"by": "R1",
+"rules_dot": 268,
+"links": 268,
+"now": null
+},
+{
+"n": "797b30",
+"a": {
+"n": "797b30",
+"i": 318,
+"w": "So, too, with the",
+"rule": "R1",
+"why": "ὁμοίως δὲ καί",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797b30",
+"i": 318,
+"w": "So too with the",
+"rule": "R1",
+"why": "ὁμοίως δὲ καί",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 318,
+"by": "R1",
+"rules_dot": 318,
+"links": 318,
+"now": 318
+},
+{
+"n": "797b35",
+"a": {
+"n": "797b35",
+"i": 375,
+"w": "the rest of the",
+"rule": "R1",
+"why": "τοῦ σώματος; on = ἐπί of line 34",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "797b35",
+"i": 375,
+"w": "the rest of the",
+"rule": "R1",
+"why": "τοῦ σώματος; \"on\" is ἐπί of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 378,
+"by": "R1",
+"rules_dot": 378,
+"links": 378,
+"now": 371
+},
+{
+"n": "798a1",
+"a": {
+"n": "798a1",
+"i": 385,
+"w": "time owing to lack",
+"rule": "R3",
+"why": "371 + 12/34 of 41 = 14",
+"free": false,
+"objection": {
+"i": 389,
+"w": "of nutriment; for as",
+"why": "τῆς τροφῆς, ἐπεί; time owing to lack is line 35 of the page before"
+}
+},
+"b": {
+"n": "798a1",
+"i": 385,
+"w": "time owing to lack",
+"rule": "R3",
+"why": "371 + round(12/34 x 41)",
+"free": false,
+"objection": {
+"i": 389,
+"w": "of nutriment for as",
+"why": "τῆς τροφῆς begins the line"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 389,
+"rules": 385,
+"by": "R3",
+"rules_dot": 385,
+"links": 389,
+"now": 412
+},
+{
+"n": "798a5",
+"a": {
+"n": "798a5",
+"i": 426,
+"w": "blacker near the body",
+"rule": "R1",
+"why": "πρὸς τῷ σώματι μελάντερα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798a5",
+"i": 426,
+"w": "blacker near the body",
+"rule": "R1",
+"why": "πρὸς τῷ σώματι μελάντερα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 427,
+"by": "R1",
+"rules_dot": 427,
+"links": 427,
+"now": 426
+},
+{
+"n": "798a10",
+"a": {
+"n": "798a10",
+"i": 475,
+"w": "in all cases darker",
+"rule": "R1",
+"why": "σώματι μελάντερα πάντων",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798a10",
+"i": 475,
+"w": "in all cases darker",
+"rule": "R1",
+"why": "σώματι μελάντερα πάντων; own 4, earlier 1 (near): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 478,
+"by": "R1",
+"rules_dot": 478,
+"links": 478,
+"now": 474
+},
+{
+"n": "798a15",
+"a": {
+"n": "798a15",
+"i": 527,
+"w": "nutriment again fails and",
+"rule": "R1",
+"why": "τροφὴν ὑπολείπουσαν; \"the\" is line 14's",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798a15",
+"i": 527,
+"w": "nutriment again fails and",
+"rule": "R2",
+"why": "τροφὴν ὑπολείπουσαν; own 1, earlier 1 (again): a tie, stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 525,
+"by": "R6",
+"rules_dot": 525,
+"links": 527,
+"now": 526
+},
+{
+"n": "798a20",
+"a": {
+"n": "798a20",
+"i": 578,
+"w": "owing to the feebleness",
+"rule": "R1",
+"why": "διὰ τὴν ἀσθένειαν; own 8 (with nourishment), earlier 7 (they cannot draw up as much as; the rest of the body is supplied): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798a20",
+"i": 578,
+"w": "owing to the feebleness",
+"rule": "R1",
+"why": "διὰ τὴν ἀσθένειαν; own 8, earlier 7 (they cannot draw up, as much as), the rest of the body supplied: stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 584,
+"by": "R4",
+"rules_dot": 584,
+"links": 591,
+"now": 578
+},
+{
+"n": "798a25",
+"a": {
+"n": "798a25",
+"i": 650,
+"w": "of deviation from natural",
+"rule": "R2",
+"why": "παραλλάξῃ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798a25",
+"i": 650,
+"w": "of deviation from natural",
+"rule": "R2",
+"why": "παραλλάξῃ; \"in instances\" is ὅταν of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 650,
+"by": "R1",
+"rules_dot": 650,
+"links": 650,
+"now": 655
+},
+{
+"n": "798a30",
+"a": {
+"n": "798a30",
+"i": 711,
+"w": "white",
+"rule": "R2",
+"why": "λευκά; turn = γίνεται of line 29",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798a30",
+"i": 711,
+"w": "white Similarly some infants",
+"rule": "R2",
+"why": "λευκά; \"turn\" is the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 711,
+"by": "R1",
+"rules_dot": 711,
+"links": 711,
+"now": 712
+},
+{
+"n": "798b1",
+"a": {
+"n": "798b1",
+"i": 747,
+"w": "in most classes of",
+"rule": "R3",
+"why": "746 + 1/12 of 14 = 1",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798b1",
+"i": 747,
+"w": "in most classes of",
+"rule": "R3",
+"why": "746 + round(1/12 x 14); τὰ πλεῖστα exactly",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 747,
+"by": "R3",
+"rules_dot": 747,
+"links": 747,
+"now": 746
+},
+{
+"n": "798b5",
+"a": {
+"n": "798b5",
+"i": 785,
+"w": "for fruit is still",
+"rule": "R6",
+"why": "καὶ γὰρ οὗτοι",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798b5",
+"i": 785,
+"w": "for fruit is still",
+"rule": "R1",
+"why": "καὶ γὰρ οὗτοι",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 785,
+"by": "R6",
+"rules_dot": 785,
+"links": 788,
+"now": 785
+},
+{
+"n": "798b10",
+"a": {
+"n": "798b10",
+"i": 845,
+"w": "but being absorbed in",
+"rule": "R1",
+"why": "ἀλλ' ἀναλισκόμενον",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798b10",
+"i": 845,
+"w": "but being absorbed in",
+"rule": "R1",
+"why": "ἀλλ' ἀναλισκόμενον",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 845,
+"by": "R1",
+"rules_dot": 845,
+"links": 845,
+"now": 845
+},
+{
+"n": "798b15",
+"a": {
+"n": "798b15",
+"i": 892,
+"w": "fails and matures too",
+"rule": "R1",
+"why": "ὑπολειπούσης; own 5, earlier 6 (turn reddish before they grow grey), but only \"but finally\" of this line follows: stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798b15",
+"i": 892,
+"w": "fails and matures too",
+"rule": "R1",
+"why": "ὑπολειπούσης; own 5, earlier 6 (turn reddish before they grow grey), but only 2 of the line's own follow (but finally): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [
+"script elsewhere"
+],
+"stand": null,
+"rules": 887,
+"by": "R1",
+"rules_dot": 887,
+"links": 887,
+"now": 892
+},
+{
+"n": "798b20",
+"a": {
+"n": "798b20",
+"i": 952,
+"w": "dogs, for example",
+"rule": "R1",
+"why": "οἷον κύνες",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798b20",
+"i": 952,
+"w": "dogs for example and",
+"rule": "R1",
+"why": "οἷον κύνες",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 952,
+"by": "R1",
+"rules_dot": 952,
+"links": 952,
+"now": 952
+},
+{
+"n": "798b25",
+"a": {
+"n": "798b25",
+"i": 1017,
+"w": "and that they would",
+"rule": "R7",
+"why": "from \"heat\": own 1, earlier 3 (predominates in them): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798b25",
+"i": 1017,
+"w": "and that they would",
+"rule": "R7",
+"why": "own 1 (heat), earlier 3 (predominates in them): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1019,
+"by": "R7",
+"rules_dot": 1019,
+"links": 1013,
+"now": 1017
+},
+{
+"n": "798b30",
+"a": {
+"n": "798b30",
+"i": 1073,
+"w": "at first have an",
+"rule": "R1",
+"why": "πλείστην ἔχει κατ' ἀρχάς; which = ὅσα of line 29",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "798b30",
+"i": 1073,
+"w": "at first have an",
+"rule": "R1",
+"why": "ἔχει κατ' ἀρχάς; \"which\" is ὅσα of the line before",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1073,
+"by": "R1",
+"rules_dot": 1073,
+"links": 1073,
+"now": 1072
+},
+{
+"n": "799a1",
+"a": {
+"n": "799a1",
+"i": 1116,
+"w": "prime. Similarly birds change",
+"rule": "R3",
+"why": "1106 + 12/25 of 21 = 10",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "799a1",
+"i": 1116,
+"w": "prime Similarly birds change",
+"rule": "R3",
+"why": "1106 + round(12/25 x 21); one word before καθάπερ",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1116,
+"by": "R3",
+"rules_dot": 1116,
+"links": 1117,
+"now": 1106
+},
+{
+"n": "799a5",
+"a": {
+"n": "799a5",
+"i": 1166,
+"w": "for it is clear",
+"rule": "R6",
+"why": "δῆλον δέ",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "799a5",
+"i": 1166,
+"w": "for it is clear",
+"rule": "R6",
+"why": "δῆλον δέ; the clause opens with this line",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1166,
+"by": "R6",
+"rules_dot": 1166,
+"links": 1169,
+"now": 1166
+},
+{
+"n": "799a10",
+"a": {
+"n": "799a10",
+"i": 1223,
+"w": "At first its seeds",
+"rule": "R7",
+"why": "ἐστιν = is: own 1, earlier 6 (to be found in the pomegranate): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "799a10",
+"i": 1223,
+"w": "At first its seeds",
+"rule": "R7",
+"why": "own 1 (is), earlier 6 (to be found in the pomegranate): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1223,
+"by": "R7",
+"rules_dot": 1223,
+"links": 1216,
+"now": 1223
+},
+{
+"n": "799a15",
+"a": {
+"n": "799a15",
+"i": 1278,
+"w": "and the colour reverts",
+"rule": "R1",
+"why": "πάλιν γίνεται τὸ χρῶμα",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "799a15",
+"i": 1278,
+"w": "and the colour reverts",
+"rule": "R1",
+"why": "πάλιν γίνεται τὸ χρῶμα",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1279,
+"by": "R1",
+"rules_dot": 1279,
+"links": 1279,
+"now": 1279
+},
+{
+"n": "799a20",
+"a": {
+"n": "799a20",
+"i": 1327,
+"w": "is at its whitest",
+"rule": "R1",
+"why": "λευκότατα γίνεται; own 6, earlier 4 (varies in different cases): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "799a20",
+"i": 1327,
+"w": "is at its whitest",
+"rule": "R1",
+"why": "λευκότατα γίνεται; own 6, earlier 4 (varies in different cases): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1328,
+"by": "R4",
+"rules_dot": 1328,
+"links": 1328,
+"now": 1284
+},
+{
+"n": "799b1",
+"a": {
+"n": "799b1",
+"i": 1335,
+"w": "different cases; for even",
+"rule": "R3",
+"why": "1320 + 15/32 of 32 = 15",
+"free": false,
+"objection": {
+"i": 1338,
+"w": "even ravens' feathers turn",
+"why": "καὶ τῶν κοράκων; different cases is line 19 of the page before"
+}
+},
+"b": {
+"n": "799b1",
+"i": 1335,
+"w": "different cases for even",
+"rule": "R3",
+"why": "1320 + round(15/32 x 32)",
+"free": false,
+"objection": {
+"i": 1338,
+"w": "even ravens’ feathers turn",
+"why": "καὶ τῶν κοράκων begins the line"
+}
+},
+"gap": 0,
+"third": [],
+"stand": 1338,
+"rules": 1335,
+"by": "R3",
+"rules_dot": 1335,
+"links": 1338,
+"now": 1320
+},
+{
+"n": "799b5",
+"a": {
+"n": "799b5",
+"i": 1368,
+"w": "because all such colours",
+"rule": "R7",
+"why": "from \"colour\": own 1, earlier 3 (of that kind): moves",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "799b5",
+"i": 1368,
+"w": "because all such colours",
+"rule": "R7",
+"why": "own 1 (colour), earlier 3 (of that kind): moves",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1368,
+"by": "R7",
+"rules_dot": 1368,
+"links": 1364,
+"now": 1368
+},
+{
+"n": "799b10",
+"a": {
+"n": "799b10",
+"i": 1412,
+"w": "no feathers have their",
+"rule": "R1",
+"why": "οὐδὲν γίνεται; own 5, earlier 3 (feathers, at first): stays",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "799b10",
+"i": 1412,
+"w": "no feathers have their",
+"rule": "R1",
+"why": "οὐδὲν γίνεται; own 5, earlier 3 (feathers, at first): stays",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1412,
+"by": "R1",
+"rules_dot": 1412,
+"links": 1412,
+"now": 1412
+},
+{
+"n": "799b15",
+"a": {
+"n": "799b15",
+"i": 1470,
+"w": "as in plants, the",
+"rule": "R1",
+"why": "συμβαίνει has no English; καθάπερ ἐπὶ τῶν φυτῶν",
+"free": false,
+"objection": null
+},
+"b": {
+"n": "799b15",
+"i": 1470,
+"w": "as in plants the",
+"rule": "R1",
+"why": "καθάπερ καὶ ἐπὶ τῶν φυτῶν; συμβαίνει comes late",
+"free": false,
+"objection": null
+},
+"gap": 0,
+"third": [],
+"stand": null,
+"rules": 1470,
+"by": "R1",
+"rules_dot": 1470,
+"links": 1470,
+"now": 1467
+},
+{
+"n": "799b20",
+"a": {
+"n": "799b20",
+"i": 1520,
+"w": "this treatise one may",
+"rule": "R4",
+"why": "one, best, theory follow most of the line's English; 1513 + 6/15 of 18 = 7",
+"free": false,
+"objection": {
+"i": 1513,
+"w": "From what has been",
+"why": "all the sentence but \"of colours\" is this line's"
+}
+},
+"b": {
+"n": "799b20",
+"i": 1513,
+"w": "From what has been",
+"rule": "R6",
+"why": "ἐκ τῶν εἰρημένων opens the clause that holds μάλιστ' ἄν τις (one may best)",
+"free": false,
+"objection": null
+},
+"gap": 7,
+"third": [
+"differ",
+"objection"
+],
+"stand": null,
+"rules": 1520,
+"by": "R4",
+"rules_dot": 1520,
+"links": 1522,
+"now": 1513
+}
+]

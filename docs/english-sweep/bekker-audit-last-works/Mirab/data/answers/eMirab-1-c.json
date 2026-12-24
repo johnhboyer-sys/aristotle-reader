@@ -1,0 +1,33 @@
+[
+ {
+  "n": "830a25",
+  "i": 264,
+  "w": "the animal discharges a",
+  "rule": "R1",
+  "why": "τὸ θηρίον = the animal; only 'excretion' comes late; own 3, earlier 4 (a large quantity, this) but fewer than three own words follow: stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "834b1",
+  "i": 19,
+  "w": "all the wells are",
+  "rule": "R1",
+  "why": "πάντα τὰ φρέατα = all the wells; the fraction gives 25, 'in the winter', which is the line before's",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "839a25",
+  "i": 131,
+  "w": "number of swans in",
+  "rule": "R4",
+  "why": "ἐν αὐτῇ = in it, moved to the end after γίνεσθαι = there is; 119 + round(0.7 x 17)",
+  "free": false,
+  "objection": {
+   "i": 134,
+   "w": "in it",
+   "why": "the line's own opening words, ἐν αὐτῇ; the fraction falls inside the phrase of the line before"
+  }
+ }
+]

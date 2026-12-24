@@ -108,6 +108,15 @@ for r in rows:
 key = lambda r: (int(re.match(r'\d+', r['n'])[0]), re.sub(r'\d', '', r['n'])[0], int(re.sub(r'^\d+[ab]', '', r['n'])))
 if ns != [r['n'] for r in sorted(rows, key=key)]: bad.append('not in Bekker order')
 rx = lambda p: re.compile(r'\s+'.join(re.escape(w) for w in p.split())); allp = '\n'.join(prose.values()); at0, q = {}, 0
+MARKS, at_, full = [], 0, stage1_archive._load_prose(cfg); fullp = '\n'.join(full.values()); keep = []; q_ = 0
+for m_ in re.finditer(r'\[\^[^\]]+\]|\[\[[^\]]+\]\]', fullp): keep.append((q_, m_.start())); q_ = m_.end(); MARKS.append(sum(z - y for y, z in keep))
+keep.append((q_, len(fullp)))
+def full_span(a, b):            # from places in the text without markers to the site's text
+    def to(x, end):
+        for y, z in keep:
+            if x < z - y or (end and x == z - y): return y + x
+            x -= z - y
+    return fullp[to(a, False):to(b, True)]
 far_twins = []; low1 = {}; LEAD = json.load(open(f'{HERE}/lead.json')) if os.path.exists(f'{HERE}/lead.json') else {}      # figures or Greek letters that open the line's English; they are not counted as words, so the number is put before them by hand
 for k in C:
     for g in C[k]['greek']: low1.setdefault(re.sub(r'\d+$', '', g[0]), g[0])
@@ -129,6 +138,8 @@ for r in rows:
     own = at0[r['chapter']] + o; near = [h for h in hits if abs(h - own) < 9000]      # the site looks a phrase up in its own column, some 2,500 letters
     if len(hits) > 1 and near == [own]: far_twins.append(r['n'])
     elif hits != [own]: bad.append(f"{r['n']}: phrase stands at {len(hits)} places, not once at its own")
+    h = rx(at).match(allp, own)
+    if h and any(own < q < h.end() for q in MARKS): at = ' '.join(full_span(own, h.end()).split())            # the site's text has a note's marker inside the phrase: the phrase must have it too
     r['at'] = at; out.append(f'- bekker: "{r["n"]}"\n  at: {json.dumps(at, ensure_ascii=False)}\n' + ('  cut: true\n' if r['n'] in OPENS and not COL.search(r['n']) else ''))
 if os.path.exists(f'{HERE}/moved-lines.yaml'):            # column breaks that stand after a moved line: no number, only the break
     for e in yaml.safe_load(open(f'{HERE}/moved-lines.yaml')).get('extra_anchors', []):

@@ -1,0 +1,141 @@
+[
+ {
+  "n": "974a10",
+  "i": 123,
+  "w": "it has no beginning",
+  "rule": "R1",
+  "why": "ἔχει ἀρχὴν; 'for' renders ὅτι on the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "974a15",
+  "i": 194,
+  "w": "and alike throughout, the",
+  "rule": "R1",
+  "why": "καὶ ὅμοιον = and alike",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "974b15",
+  "i": 568,
+  "w": "not all that appears",
+  "rule": "R1",
+  "why": "μὴ πάντα; 'But if' is εἰ δὲ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "975a25",
+  "i": 102,
+  "w": "in a circular process",
+  "rule": "R1",
+  "why": "κύκλῳ opens the line",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "975b5",
+  "i": 371,
+  "w": "water, earth, and air",
+  "rule": "R1",
+  "why": "καὶ ὕδωρ; 'fire' is πῦρ on the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "975b15",
+  "i": 512,
+  "w": "at any time, but",
+  "rule": "R7",
+  "why": "own 2 (and separation), earlier 3 (many things are): moves",
+  "free": false,
+  "objection": {
+   "i": 507,
+   "w": "and separation many things",
+   "why": "καὶ τῇ διακρίσει is this line's opening and the count pushes the number past it"
+  }
+ },
+ {
+  "n": "976b35",
+  "i": 1974,
+  "w": "Thus neither are all",
+  "rule": "R1",
+  "why": "ὥστε οὔτε = Thus neither",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "977a1",
+  "i": 2032,
+  "w": "is one, the movement",
+  "rule": "R3",
+  "why": "2008 + round(16/32 × 48); 'if Being' opens only two words earlier",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "977a25",
+  "i": 176,
+  "w": "there were two or",
+  "rule": "R1",
+  "why": "δύο ... εἶεν; 'For if' is εἰ γὰρ of the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "978a10",
+  "i": 415,
+  "w": "white lead that it",
+  "rule": "R1",
+  "why": "ψιμμύθιον; its article stands on the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "978a20",
+  "i": 537,
+  "w": "any magnitude which has",
+  "rule": "R1",
+  "why": "μέγεθος ὄν; own 2, earlier 2 (has no): tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "979a1",
+  "i": 1374,
+  "w": "one another, why should",
+  "rule": "R3",
+  "why": "1357 + round(18/29 × 28); within two words of 'into one another'",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "980a1",
+  "i": 622,
+  "w": "Nor, he says, can",
+  "rule": "R1",
+  "why": "πολλά ἐστιν has no English of its own; οὐδ' ἂν κινηθῆναί φησιν = Nor, he says (R3 gives 625, 'can anything move', poor)",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "980a20",
+  "i": 941,
+  "w": "to another? For how",
+  "rule": "R2",
+  "why": "ἄλλῳ closes the question before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "980b1",
+  "i": 979,
+  "w": "For just as the",
+  "rule": "R1",
+  "why": "ὥσπερ γὰρ opens the sentence",
+  "free": false,
+  "objection": null
+ }
+]

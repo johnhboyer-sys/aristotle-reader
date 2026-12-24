@@ -52,16 +52,18 @@
 {
 "n": "1249b26",
 "chapter": "1.1",
-"i": 77,
-"rule": "R6",
-"how": "two",
-"why": "ἡ φρόνησις = prudence; \"then\" opens the clause and has no Greek",
+"i": 78,
+"rule": "R1",
+"how": "reread",
+"why": "φρόνησις; 'then' has no Greek of this line; own 4 (prudence is the virtue), earlier 3 (of the rational): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 77,
-77
+77,
+77,
+78
 ],
 "objections": [],
 "sent": [],
@@ -71,20 +73,22 @@
 "live": 64,
 "live_chapter": "1.1",
 "greek": "ἀρετή ἐστιν ἡ φρόνησις, τοῦ δὲ θυμοειδοῦς ἥ τε πραότης καὶ",
-"words": "then prudence is the virtue of",
-"at": "then prudence is the virtue of the rational,"
+"words": "prudence is the virtue of the",
+"at": "prudence is the virtue of the rational, gentleness"
 },
 {
 "n": "1249b30",
 "chapter": "1.1",
 "i": 112,
 "rule": "R7",
-"how": "two",
-"why": "own 1 (Folly), earlier 3 (is the vice): moves",
+"how": "reread",
+"why": "own 1 (Folly), earlier 3 (is the vice): moves; λογιστικοῦ follows",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+112,
+112,
 112,
 112
 ],
@@ -637,12 +641,14 @@
 "chapter": "1.5",
 "i": 268,
 "rule": "R6",
-"how": "two",
-"why": "ἁπλοῦς τῷ ἤθει = in disposition simple; 'but' is this line's δέ",
+"how": "reread",
+"why": "'but' is δέ; before the place own 2 (but, in), other 1 at most (is); R7 own 1, earlier 1 at most: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+268,
+268,
 268,
 268
 ],
@@ -837,14 +843,20 @@
 "chapter": "1.6",
 "i": 249,
 "rule": "R1",
-"how": "two",
-"why": "κρεῖττον εἶναι; R6 back to \"to partake\": own 4, others 5: stays",
-"better": null,
+"how": "reread, third",
+"why": "κρεῖττον εἶναι; R6 back to 'to partake': own 4 (to partake of them), others 5 (none the less = 1251a26, though believing = ὑπολαμβάνοντα): stays",
+"better": {
+"i": 249,
+"w": "it to be better",
+"why": "if 'though' is counted to δέ or to 'believing', own 4, others 5, and the number stays at κρεῖττον εἶναι"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
 249,
-250
+250,
+249,
+240
 ],
 "objections": [],
 "sent": [],
@@ -887,12 +899,14 @@
 "chapter": "1.7",
 "i": 49,
 "rule": "R7",
-"how": "two",
+"how": "reread",
 "why": "own 2 (in providing), earlier 3 (pleasure for oneself): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+49,
+49,
 49,
 49
 ],
@@ -1012,12 +1026,14 @@
 "chapter": "1.7",
 "i": 278,
 "rule": "R7",
-"how": "two",
+"how": "reread",
 "why": "own 5 (to be unable to bear), earlier 6 (even the smallest deprivation of honour): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+278,
+278,
 278,
 278
 ],

@@ -1,0 +1,280 @@
+[
+ {
+  "n": "830a5",
+  "i": 0,
+  "w": "MEN say that in",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "831a19",
+  "i": 0,
+  "w": "The she-goats in Cephallenia",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "831b15",
+  "i": 9,
+  "w": "are born white, which",
+  "rule": "R2",
+  "why": "γίνεσθαι = are born; own 2, earlier 1 (white): stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "832a14",
+  "i": 0,
+  "w": "They relate that in",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "832b25",
+  "i": 46,
+  "w": "he never lost it",
+  "rule": "R6",
+  "why": "ἀπώλεσεν = he lost; own 1 (he), other 1 (never): back to the clause start",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "832b30",
+  "i": 0,
+  "w": "People say that in",
+  "rule": "R1",
+  "why": "λέγουσιν = People say; own 4 (People say that, island), earlier 4 (in the, of Lipara): a tie, stays",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "834a6",
+  "i": 0,
+  "w": "They say that the",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "835a10",
+  "i": 13,
+  "w": "no tin being mixed",
+  "rule": "R7",
+  "why": "εἶναι = is; own 1 (is), earlier 4 (very brilliant and white): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "835b5",
+  "i": 0,
+  "w": "Among the Indians, in",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "835b33",
+  "i": 0,
+  "w": "It is said that",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "835b35",
+  "i": 18,
+  "w": "potent that, if it",
+  "rule": "R1",
+  "why": "δύναμιν ὥστε = potent that; 'so' is τοιαύτην, the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "836b10",
+  "i": 219,
+  "w": "the Pelasgians, who had",
+  "rule": "R4",
+  "why": "ἐπ' αὐτούς = against them, moved later; 215 + round(3/19 x 24), which is also Πελασγῶν",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "839a25",
+  "i": 131,
+  "w": "number of swans in",
+  "rule": "R4",
+  "why": "ἐν αὐτῇ = in it, moved to the end after γίνεσθαι = there is; 119 + round(0.7 x 17)",
+  "free": false,
+  "objection": {
+   "i": 134,
+   "w": "in it",
+   "why": "the line's own opening words, ἐν αὐτῇ; the fraction falls inside the phrase of the line before"
+  }
+ },
+ {
+  "n": "839a34",
+  "i": 0,
+  "w": "It is stated that",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "840a1",
+  "i": 304,
+  "w": "As regards the",
+  "rule": "R3",
+  "why": "opens the sentence, k = 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "840b30",
+  "i": 57,
+  "w": "spring-time strew their beds",
+  "rule": "R1",
+  "why": "ἐαρινὴν ὥραν = spring-time; 'in the' is κατὰ τὴν, the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "841a25",
+  "i": 78,
+  "w": "it sends forth the",
+  "rule": "R1",
+  "why": "τὸ πῦρ ἀνιέναι = it sends forth the fire; 'but' is ἀλλά, the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "843a1",
+  "i": 0,
+  "w": "Concerning the Sicilian Strait",
+  "rule": "R3",
+  "why": "opens the sentence, k = 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "843b20",
+  "i": 62,
+  "w": "of their guest friends",
+  "rule": "R1",
+  "why": "τῶν ξένων = of their guest friends; 'to some' is τισι, the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "844a1",
+  "i": 210,
+  "w": "With this inscription both",
+  "rule": "R3",
+  "why": "opens the sentence, k = 0",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "844a10",
+  "i": 50,
+  "w": "itself, as is recorded",
+  "rule": "R4",
+  "why": "αὐτῆς τῆς Καρχηδόνος = before Carthage itself, after the line's number; round(35/68 x 98)",
+  "free": false,
+  "objection": {
+   "i": 43,
+   "w": "two hundred and eighty-seven",
+   "why": "all this line's English, two hundred ... Carthage itself, stands together from here; the fraction falls on its last word"
+  }
+ },
+ {
+  "n": "844a20",
+  "i": 42,
+  "w": "able to keep or",
+  "rule": "R1",
+  "why": "ἔχειν δύνασθαι = able to keep; 'no longer' is μηκέτι, the line before",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "844b20",
+  "i": 132,
+  "w": "for they supply them",
+  "rule": "R6",
+  "why": "ἁλίζουσι γάρ = for they supply with salt; clause opens with this line's γάρ",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "844b23",
+  "i": 0,
+  "w": "In Argos they say",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "844b25",
+  "i": 23,
+  "w": "it attacks him, and",
+  "rule": "R1",
+  "why": "ἀνθίσταται αὐτῷ = it attacks him",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "845a30",
+  "i": 25,
+  "w": "He does not indeed",
+  "rule": "R7",
+  "why": "φάγῃ = he eats; own 2 (he eats), earlier 3 (any of it): moves",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "846a15",
+  "i": 78,
+  "w": "in this direction, another",
+  "rule": "R1",
+  "why": "ἔνθα = in this direction",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "846a25",
+  "i": 0,
+  "w": "Men say that the",
+  "rule": "R1",
+  "why": "opens the sentence",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "846a35",
+  "i": 10,
+  "w": "resembling chick-pea, and that",
+  "rule": "R1",
+  "why": "παραπλησίαν ἐρεβίνθῳ = resembling chick-pea",
+  "free": false,
+  "objection": null
+ },
+ {
+  "n": "847a1",
+  "i": 0,
+  "w": "Near the river Lycormas",
+  "rule": "R3",
+  "why": "opens the sentence, k = 0",
+  "free": false,
+  "objection": null
+ }
+]

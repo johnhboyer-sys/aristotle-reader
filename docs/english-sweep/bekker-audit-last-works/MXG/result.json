@@ -640,16 +640,18 @@
 {
 "n": "975b20",
 "chapter": "1.2",
-"i": 595,
+"i": 598,
 "rule": "R1",
-"how": "third",
-"why": "γιγνόμενα ἄττα, with the short words that open the phrase; but = ἀλλὰ of the line before",
+"how": "reread",
+"why": "ἄττα γιγνόμενα = some things coming to be; 'but there would be' is ἀλλά and εἴη of the line before, so R6 is barred",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 595,
-595
+595,
+598,
+598
 ],
 "objections": [],
 "sent": [
@@ -661,20 +663,26 @@
 "live": 595,
 "live_chapter": "1.2",
 "greek": "καὶ γιγνόμενα ἄττα καὶ γενόμενά τ' ἐξ ὄντων καὶ φθειρόμενα",
-"words": "there would be some things coming",
-"at": "there would be some things coming to be"
+"words": "some things coming to be and",
+"at": "some things coming to be and having come"
 },
 {
 "n": "975b25",
 "chapter": "1.2",
 "i": 659,
 "rule": "R1",
-"how": "third",
-"why": "ἠξιώκασιν = have contended; own 4 (with the All), earlier 4 (along these lines, is): a tie, stays; too few earlier words for R5",
-"better": null,
+"how": "reread, third",
+"why": "ἠξιώκασιν = have contended; R5 fails (fewer than 8 earlier words); R7 own 5 (have contended, the All, one), earlier 5 at most (along these lines, is, why): stays",
+"better": {
+"i": 671,
+"w": "this by assuming various",
+"why": "if 'and why' is counted as line 21's κωλύει (and 'that' as εἶναι's), the earlier words are more and the number moves to τοῦτο"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
+659,
+659,
 659,
 659
 ],
@@ -721,12 +729,14 @@
 "chapter": "1.2",
 "i": 810,
 "rule": "R1",
-"how": "two",
-"why": "συγχωροίη = were to make concessions",
+"how": "reread",
+"why": "συγχωροίη = were to make concessions; own 3 (were to make), earlier 1 (these): stays; R6 barred by 'But if one'",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+810,
+810,
 810,
 810
 ],
@@ -796,12 +806,14 @@
 "chapter": "1.2",
 "i": 1019,
 "rule": "R1",
-"how": "third",
-"why": "εἶναι χρεόν ἐστι (packet μέχρι ὄν ἐστι) = Fate hath appointed; for = γὰρ of the line before; own words not outnumbered: stays",
+"how": "reread",
+"why": "the quotation's εἶναι χρεόν ἐστι = Fate hath appointed ... be; R7: own 8 (Fate hath appointed, here nor there, should be), earlier 6 (neither, it, either, greater or smaller): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1019,
+1019,
 1019,
 1019
 ],
@@ -848,12 +860,14 @@
 "chapter": "1.2",
 "i": 1185,
 "rule": "R1",
-"how": "two",
-"why": "οὐκ ἄπειρον = is not unlimited",
+"how": "reread",
+"why": "οὐκ ἄπειρόν ἐστιν = is not unlimited; R6 fails: the clause's first Greek word is 'each', the line before; no earlier words follow",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1185,
+1185,
 1185,
 1185
 ],
@@ -873,12 +887,14 @@
 "chapter": "1.2",
 "i": 1261,
 "rule": "R1",
-"how": "two",
-"why": "ἂν ἔχοι = it would have",
+"how": "reread",
+"why": "ἂν ἔχοι = it would have; own 3, earlier 1 (many): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1261,
+1261,
 1261,
 1261
 ],
@@ -1344,13 +1360,15 @@
 "n": "977a30",
 "chapter": "1.3",
 "i": 238,
-"rule": "R6",
-"how": "two",
+"rule": "R1",
+"how": "reread",
 "why": "οὖν ὄντων = Now if there were; own 4, earlier 2 (several gods): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+238,
+238,
 238,
 238
 ],
@@ -1470,12 +1488,14 @@
 "chapter": "1.3",
 "i": 589,
 "rule": "R1",
-"how": "two",
-"why": "εἶναι = would be; own 2, earlier 1 (more): stays",
+"how": "reread",
+"why": "εἶναι = would be; R6 fails: 'the One' is αὐτόν, the line before; R7 own 2 (would be), earlier 1 (more): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+589,
+589,
 589,
 589
 ],
@@ -1643,10 +1663,10 @@
 {
 "n": "978a5",
 "chapter": "1.4",
-"i": 331,
+"i": 334,
 "rule": "R1",
-"how": "third",
-"why": "ὁρᾷ = he does see; own 2, earlier 1 (not): stays",
+"how": "three of the readings",
+"why": "τῇδ' ὁρᾷ = see in one part; 'if he does not' is the line before's",
 "better": null,
 "r3": null,
 "untranslated": false,
@@ -1664,8 +1684,8 @@
 "live": 330,
 "live_chapter": "1.4",
 "greek": "τῇδ' ὁρᾷ, χεῖρον ὁρᾷ ταύτῃ, ἀλλ' οὐχ ὁρᾷ. ἀλλ' ἴσως τοῦτο",
-"words": "he does not see in one",
-"at": "he does not see in one part, he"
+"words": "see in one part he does",
+"at": "see in one part, he does not see"
 },
 {
 "n": "978a10",
@@ -1722,16 +1742,18 @@
 {
 "n": "978a20",
 "chapter": "1.4",
-"i": 537,
-"rule": "R1",
-"how": "third",
-"why": "μέγεθος ὄν = any magnitude; own 2, earlier 2 (has no; which is supplied): a tie, stays",
+"i": 542,
+"rule": "R7",
+"how": "reread",
+"why": "from 'any magnitude': own 2 (any magnitude), earlier 3 (which has no, ἂν μὴ ἔχῃ): moves; limit is unlimited follow",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 542,
-537
+537,
+542,
+542
 ],
 "objections": [],
 "sent": [
@@ -1743,20 +1765,22 @@
 "live": 537,
 "live_chapter": "1.4",
 "greek": "πέρας μέγεθος ὄν, ἄπειρόν ἐστιν. ἔτι δὲ σφαιροειδῆ ὄντα",
-"words": "any magnitude which has no limit",
-"at": "any magnitude which has no limit is unlimited."
+"words": "limit is unlimited Again if God",
+"at": "limit is unlimited. Again, if God is spherical,"
 },
 {
 "n": "978a25",
 "chapter": "1.4",
 "i": 613,
 "rule": "R6",
-"how": "two",
-"why": "For = γάρ opens the clause; own 1, line before 1 (if)",
+"how": "reread",
+"why": "before 'Not-being': own 1 (For, γάρ), earlier 1 (if, εἰ): tie, moves back to For; R7 own 1, earlier 1: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+613,
+613,
 613,
 613
 ],
@@ -1901,7 +1925,7 @@
 "chapter": "1.4",
 "i": 1059,
 "rule": "R5",
-"how": "third",
+"how": "third, confirmed",
 "why": "one closing word (πεπεράνθαι); the free English of ἐνίοις οὐ συμβαίνει, the line before, runs on for more than 8 words: next clause, πάλιν = Again",
 "better": null,
 "r3": null,
@@ -1953,12 +1977,14 @@
 "chapter": "1.4",
 "i": 1186,
 "rule": "R1",
-"how": "two",
-"why": "ἀκίνητον = unmoved; own 7, earlier 1 (cannot): stays",
+"how": "reread",
+"why": "ἀκίνητον = unmoved; own 6 (unmoved, which means the same thing), earlier 4 (cannot belong to it): stays; R5 fails (4 earlier words)",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1186,
+1186,
 1186,
 1186
 ],
@@ -2028,7 +2054,7 @@
 "chapter": "1.4",
 "i": 1374,
 "rule": "R3",
-"how": "third",
+"how": "third, confirmed",
 "why": "1357 + round(18/29 x 28); it stands at ἄλληλα, and passing (ἰέναι) is only two words back; by = τῷ of the line before",
 "better": null,
 "r3": null,
@@ -2055,15 +2081,11 @@
 {
 "n": "979a5",
 "chapter": "1.4",
-"i": 1436,
-"rule": "R1",
-"how": "third",
-"why": "φύσει read as φήσει = declare; own 2, earlier 3 (such a One), but only two own words (is many) would follow: stays",
-"better": {
 "i": 1441,
-"w": "is many. For he",
-"why": "the line opens πολλὰ εἶναι = is many; the Greek shown has φύσει, so declare answers nothing the reader sees, and such a One is the line before"
-},
+"rule": "R2",
+"how": "three of the readings",
+"why": "πολλὰ εἶναι = is many, closing the sentence",
+"better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
@@ -2080,8 +2102,8 @@
 "live": 1443,
 "live_chapter": "1.4",
 "greek": "πολλὰ εἶναι φύσει. αὐτὸς γὰρ σῶμα λέγει εἶναι τὸν",
-"words": "declare that such a One is",
-"at": "declare that such a One is many. For"
+"words": "is many For he himself asserts",
+"at": "is many. For he himself asserts that God"
 },
 {
 "n": "979a12",
@@ -2190,12 +2212,14 @@
 "chapter": "1.5",
 "i": 232,
 "rule": "R1",
-"how": "two",
-"why": "προσήκει = it follows; own 4, earlier 2 (To-Be, not): stays",
+"how": "reread",
+"why": "προσήκει = it follows; own 3 (it follows, is), earlier 2 (To-Be, not): stays; R5 fails",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+232,
+232,
 232,
 232
 ],
@@ -2340,12 +2364,14 @@
 "chapter": "1.6",
 "i": 309,
 "rule": "R6",
-"how": "two",
-"why": "But = δέ opens the clause; own 1, line before 1 (if)",
+"how": "reread",
+"why": "before 'To-Be': own 1 (But, δέ), earlier 1 (if, εἰ): tie, moves back to But; R7 own 1, earlier 1: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+309,
+309,
 309,
 309
 ],
@@ -2671,12 +2697,14 @@
 "chapter": "1.6",
 "i": 1217,
 "rule": "R1",
-"how": "third",
-"why": "ἐν τῷ αὐτῷ χρόνῳ; own 4, earlier 4 at most (are not all similar): stays",
+"how": "reread",
+"why": "ἐν τῷ αὐτῷ χρόνῳ; R7: own 4 (at the same moment), earlier 4 (are not all similar): tie, stays; the second 'he perceives' is asked for by ἀλλ' ἕτερα",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1217,
+1217,
 1217,
 1217
 ],
@@ -2698,14 +2726,16 @@
 "chapter": "1.6",
 "i": 1302,
 "rule": "R1",
-"how": "third",
-"why": "καὶ οὕτως (read as οὗτοι) = This and; own 2, earlier 1 (all; his and arguments supplied): stays",
+"how": "reread",
+"why": "καὶ οὕτως = This and; R7: own 2 (This and), earlier 1 (all = ἅπαντες), 'his ... arguments' supplied: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 1302,
-1308
+1308,
+1302,
+1302
 ],
 "objections": [],
 "sent": [

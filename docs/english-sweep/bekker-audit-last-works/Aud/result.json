@@ -287,12 +287,14 @@
 "chapter": "1.1",
 "i": 566,
 "rule": "R1",
-"how": "two",
-"why": "ἡ νευρὰ, τὴν ἀναγωγὴν = the string ... drawn back",
+"how": "reread",
+"why": "ἡ νευρά; 'and' is μηδέ of the line before; own 2 (the string), earlier 1 (cannot): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+566,
+566,
 566,
 566
 ],
@@ -537,12 +539,14 @@
 "chapter": "1.1",
 "i": 1064,
 "rule": "R7",
-"how": "two",
+"how": "reread",
 "why": "own 3 (is borne along), earlier 4 (for a certain distance): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1064,
+1064,
 1064,
 1064
 ],
@@ -812,12 +816,14 @@
 "chapter": "1.1",
 "i": 1639,
 "rule": "R6",
-"how": "two",
-"why": "ὁμοίως λαμπράν = so clear; clause opens with this line's δέ: own 1 (but), earlier 1 (not)",
+"how": "reread",
+"why": "'but' is δέ; before 'so' own 1 (but), earlier 1 (not = οὐχ): back; R7 own 1, earlier 1: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1639,
+1639,
 1639,
 1639
 ],
@@ -837,12 +843,14 @@
 "chapter": "1.1",
 "i": 1693,
 "rule": "R7",
-"how": "two",
-"why": "own 1 (breath), earlier 2 (is emitted): moves",
+"how": "reread",
+"why": "own 1 (breath), earlier 2 (is emitted): moves; three own words follow",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1693,
+1693,
 1693,
 1693
 ],
@@ -918,7 +926,7 @@
 "chapter": "1.1",
 "i": 1818,
 "rule": "R6",
-"how": "third",
+"how": "third, confirmed",
 "why": "R1 at on the external air; clause opens with this line's γάρ; own 2 (For, the = τὰς), later 1 (impacts): moves to clause start",
 "better": null,
 "r3": null,
@@ -948,12 +956,14 @@
 "chapter": "1.1",
 "i": 1880,
 "rule": "R1",
-"how": "two",
-"why": "οἱ χυλοί",
+"how": "reread",
+"why": "'just as' is καθάπερ of the line before; 'are weaker' is a predicate repeated for οἱ χυλοί, so own 3, earlier 0: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+1880,
+1880,
 1880,
 1880
 ],
@@ -1025,12 +1035,14 @@
 "chapter": "1.1",
 "i": 2071,
 "rule": "R7",
-"how": "two",
-"why": "own 2 (such horns), earlier 4 (are dull and irregular): moves",
+"how": "reread",
+"why": "own 2 (such horns), earlier 4 (are dull and irregular): moves to the new sentence",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+2071,
+2071,
 2071,
 2071
 ],
@@ -1073,16 +1085,18 @@
 {
 "n": "802a40",
 "chapter": "1.1",
-"i": 2190,
-"rule": "R2",
-"how": "third",
-"why": "ἀφιᾶσι = gives out; up to considerable: own 4 (gives out, and causes), earlier 4 (a rasping sound, considerable), noise = ψόφον: a tie, stays",
+"i": 2200,
+"rule": "R7",
+"how": "reread",
+"why": "own 3 (gives out, causes), earlier 6 (a rasping sound, a considerable noise): moves to the new clause",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
 2190,
-2190
+2190,
+2200,
+2200
 ],
 "objections": [],
 "sent": [
@@ -1094,8 +1108,8 @@
 "live": 2205,
 "live_chapter": "1.1",
 "greek": "ἀφιᾶσι καὶ ψόφον. ἂν δέ τις αὐτὰ ταινίᾳ διαδήσῃ,",
-"words": "gives out a rasping sound and",
-"at": "gives out a rasping sound and causes a"
+"words": "but the sound immediately ceases if",
+"at": "but the sound immediately ceases if you tie"
 },
 {
 "n": "802b1",
@@ -1177,12 +1191,14 @@
 "chapter": "1.1",
 "i": 2386,
 "rule": "R7",
-"how": "two",
+"how": "reread",
 "why": "own 1 (best), earlier 3 (which are smoothest): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+2386,
+2386,
 2386,
 2386
 ],
@@ -1227,12 +1243,14 @@
 "chapter": "1.1",
 "i": 2490,
 "rule": "R1",
-"how": "two",
-"why": "τὸ πνεῦμα = the breath; own 2, earlier 1 (itself): stays",
+"how": "reread",
+"why": "τὸ πνεῦμα; own 2 (the breath), earlier 1 (itself): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+2490,
+2490,
 2490,
 2490
 ],
@@ -1502,12 +1520,14 @@
 "chapter": "1.1",
 "i": 3099,
 "rule": "R7",
-"how": "two",
+"how": "reread",
 "why": "own 1 (impacts), earlier 3 (upon the air): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+3099,
+3099,
 3099,
 3099
 ],
@@ -1577,12 +1597,14 @@
 "chapter": "1.1",
 "i": 3231,
 "rule": "R7",
-"how": "two",
+"how": "reread",
 "why": "own 2 (portion, striking), earlier 4 (of the air, separately): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+3231,
+3231,
 3231,
 3231
 ],
@@ -1602,12 +1624,14 @@
 "chapter": "1.1",
 "i": 3285,
 "rule": "R1",
-"how": "two",
-"why": "τοῦτο = This",
+"how": "reread",
+"why": "τοῦτο; own 3 (This can be), earlier 1 (best): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+3285,
+3285,
 3285,
 3285
 ],
@@ -1729,12 +1753,14 @@
 "chapter": "1.1",
 "i": 3591,
 "rule": "R1",
-"how": "two",
-"why": "χορδῶν = strings; 'from' is ὑπὸ τῶν of the line before; own 1, earlier 1 (are): stays",
+"how": "reread",
+"why": "χορδῶν; own 3 (strings, many, and), earlier 2 (are, are): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+3591,
+3591,
 3591,
 3591
 ],
@@ -1752,16 +1778,22 @@
 {
 "n": "803b40",
 "chapter": "1.1",
+"i": 3648,
+"rule": "R7",
+"how": "reread, third",
+"why": "own 1 (rapidly), earlier 3 (before our eyes = ἡμῖν): moves to the new sentence",
+"better": {
 "i": 3644,
-"rule": "R2",
-"how": "third",
-"why": "ταχέως = rapidly; before our eyes is supplied, so no R7 move; too few words between for R5",
-"better": null,
+"w": "rapidly before our eyes",
+"why": "if 'before our eyes' is supplied it counts for neither, and the number stays"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
 3644,
-3644
+3644,
+3648,
+3648
 ],
 "objections": [],
 "sent": [
@@ -1773,8 +1805,8 @@
 "live": 3648,
 "live_chapter": "1.1",
 "greek": "ταχέως. τὸ δὲ αὐτὸ συμβαίνει τοῦτο καὶ περὶ τὰς συμφωνίας.",
-"words": "rapidly before our eyes The same",
-"at": "rapidly before our eyes. The same thing happens,"
+"words": "The same thing happens too when",
+"at": "The same thing happens, too, when two notes"
 },
 {
 "n": "804a1",
@@ -1806,12 +1838,14 @@
 "chapter": "1.1",
 "i": 3709,
 "rule": "R1",
-"how": "two",
-"why": "συμβαίνει = the result is; own 8, earlier 4 (the last note, simultaneously): stays",
+"how": "reread",
+"why": "συμβαίνει; own 8 (the result is that, strikes upon our hearing), earlier 4 (the last note, simultaneously): stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+3709,
+3709,
 3709,
 3709
 ],
@@ -1831,12 +1865,14 @@
 "chapter": "1.1",
 "i": 3768,
 "rule": "R7",
-"how": "two",
-"why": "own 2 (is emitted), earlier 3 (in great quantity): moves",
+"how": "reread",
+"why": "own 1 (emitted), earlier 3 (in great quantity): moves",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+3768,
+3768,
 3768,
 3768
 ],
@@ -1881,13 +1917,19 @@
 "chapter": "1.1",
 "i": 3895,
 "rule": "R1",
-"how": "third",
-"why": "προσκόπτουσαν = striking upon; does not escape, but is the line before; own 2 (striking upon), earlier 1 (it = αὐτοῦ): stays",
-"better": null,
+"how": "reread, third",
+"why": "προσκόπτουσαν; own 2 (striking upon = προσ-κόπτουσαν), earlier 1 at most (it = αὐτοῦ): stays",
+"better": {
+"i": 3895,
+"w": "striking upon it is",
+"why": "if 'striking upon' is taken together as προσκόπτουσαν, own 2, earlier 1: stays"
+},
 "r3": null,
 "untranslated": false,
 "readers": [
 3895,
+3895,
+3898,
 3895
 ],
 "objections": [],
@@ -2166,12 +2208,14 @@
 "chapter": "1.1",
 "i": 4543,
 "rule": "R1",
-"how": "two",
-"why": "αὐτὸν τρόπον = so likewise",
+"how": "reread",
+"why": "αὐτὸν τρόπον; own 2 (so likewise) and then κατὰ μέρος; no earlier majority: stays",
 "better": null,
 "r3": null,
 "untranslated": false,
 "readers": [
+4543,
+4543,
 4543,
 4543
 ],

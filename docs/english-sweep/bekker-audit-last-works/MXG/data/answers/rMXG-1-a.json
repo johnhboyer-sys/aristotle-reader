@@ -1,0 +1,105 @@
+[
+ {
+  "n": "975b20",
+  "i": 598,
+  "w": "some things coming to",
+  "rule": "R1",
+  "why": "γιγνόμενα ἄττα = some things coming to be; 'but' is ἀλλά of the line before and 'there would be' takes up its εἴη",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "975b25",
+  "i": 659,
+  "w": "have contended along these",
+  "rule": "R1",
+  "why": "ἠξιώκασιν = have contended; R5 fails (under 8 earlier words); R7 up to 'is': own 4 (have contended, the All), earlier 4 (along these lines, is): tie, stays",
+  "settled": false,
+  "better": {
+   "i": 671,
+   "w": "this by assuming various",
+   "why": "if 'and why' is counted as line 21's κωλύει (and 'that' as εἶναι's), the earlier words are more and the number moves to τοῦτο"
+  }
+ },
+ {
+  "n": "975b35",
+  "i": 810,
+  "w": "were to make these",
+  "rule": "R1",
+  "why": "συγχωροίη = were to make concessions; R7: own 3 (were to make), earlier 1 (these): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "976a10",
+  "i": 1019,
+  "w": "Fate hath appointed That",
+  "rule": "R1",
+  "why": "the quotation's εἶναι χρεόν ἐστι = Fate hath appointed ... be; R7: own 8 (Fate hath appointed, here nor there, should be), earlier 6 (neither, it, either, greater or smaller): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "976a25",
+  "i": 1261,
+  "w": "it would have many",
+  "rule": "R1",
+  "why": "ἂν ἔχοι = it would have; R7: own 3, earlier 1 (many): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "977a30",
+  "i": 238,
+  "w": "Now if there were",
+  "rule": "R6",
+  "why": "ὄντων = there were; the clause opens with Now = οὖν, no other line's word before the place; R7: own 4 (Now if there were), earlier 2 at most (several gods): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "978a20",
+  "i": 542,
+  "w": "limit is unlimited Again",
+  "rule": "R7",
+  "why": "μέγεθος = magnitude; own 1 (magnitude; 2 with 'any'), earlier 3 (which has no = ἂν μὴ ἔχῃ): moves, to πέρας itself",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "978b25",
+  "i": 1186,
+  "w": "unmoved’ which means the",
+  "rule": "R1",
+  "why": "ἀκίνητον = unmoved; R5 fails (only 4 earlier words); R7: own 6 (unmoved which means the same thing), earlier 4 (cannot belong to it): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "979a30",
+  "i": 232,
+  "w": "it follows that To-Be",
+  "rule": "R1",
+  "why": "προσήκει = it follows; R5 fails (only 2 earlier words); R7: own 4 (it follows that, is), earlier 2 (To-Be, not): stays",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "980b15",
+  "i": 1217,
+  "w": "at the same moment",
+  "rule": "R1",
+  "why": "ἐν τῷ αὐτῷ χρόνῳ; R7: own 4 (at the same moment), earlier 4 (are not all similar): tie, stays; the second 'he perceives' is asked for by ἀλλ' ἕτερα",
+  "settled": true,
+  "better": null
+ },
+ {
+  "n": "980b20",
+  "i": 1302,
+  "w": "This and all his",
+  "rule": "R1",
+  "why": "καὶ οὕτως = This and; R7: own 2 (This and), earlier 1 (all = ἅπαντες), 'his ... arguments' supplied: stays",
+  "settled": true,
+  "better": null
+ }
+]
