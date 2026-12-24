@@ -13,7 +13,7 @@ taps are the outside test. Nothing live has been changed: `anchors-ostwald-propo
 | Ross, the live site (1,327) | 666 | 330 | 195 | 111 | 25 | 228 |
 | Ross, the script, every stop | 1,027 | 172 | 81 | 39 | 7 | 18 |
 
-- Unsettled: six in Ostwald (1105b1, 1109b10, 1112a20, 1148b1, 1153a10, 1172a15), none in Ross. The files hold the word with more readings.
+- Unsettled: six in Ostwald (1105b1, 1109b10, 1112a20, 1148b1, 1153a10, 1172a15), none in Ross. The files hold the word with more readings (1109b10 has three each way).
 - No English for the line: Ostwald 1108b10, 1132b10, 1143b10, 1160a20; Ross 1132b10. Each number stands at the gap, not on a translation of the line.
 - The live site lacks 1137a35 and 1155a35 in Ostwald. Both are placed.
 - **Book VI opens wrong on the live site, in both.** 1138b35-1139a15 stand 135 to 257 words late. See "What the site needs".

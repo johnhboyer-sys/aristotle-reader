@@ -7,12 +7,12 @@ from aristotle_pipeline import stage1_ostwald, stage1_ross
 H = Path('docs/english-sweep/en-bekker-audit'); ok = True
 def ostwald():
     prose, *_, titles = stage1_ostwald.parse_ostwald(Path('sources/ostwald/ostwald-ethics.md')); stage1_ostwald.renumber_by_book(prose, titles, {})
-    return {k: stage1_ostwald._without_refs(t)[0] for k, t in prose.items()}
+    return prose      # note marks stay in: the build matches phrases with them
 def ross():
     from aristotle_pipeline.align.reference import default_target
     return default_target('EN')[1]
 for name, f in (('ostwald', ostwald), ('ross', ross)):
-    prose = {k: re.sub(r'\[\^[^\]]+\]|\[\[[^\]]+\]\]', '', t) for k, t in f().items()}; E = yaml.safe_load(open(H / f'anchors-{name}-proposed.yaml', encoding='utf-8')); bad, last, back = [], (0, 0, -1), []
+    prose = f(); E = yaml.safe_load(open(H / f'anchors-{name}-proposed.yaml', encoding='utf-8')); bad, last, back = [], (0, 0, -1), []
     for e in E:
         rx = r'\s+'.join(re.escape(w) for w in e['at'].split()); hits = [(k[0], k[1], m.start()) for k, t in prose.items() for m in re.finditer(rx, t)]
         if len(hits) != 1: bad.append((e['bekker'], len(hits), e['at'])); continue
